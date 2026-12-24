@@ -1,0 +1,45 @@
+{
+ "id": "com-352",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 378,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le miroir à plier",
+ "badge": "Mon jeu préféré",
+ "accroche": "La moitié devient entier",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le miroir à plier !",
+   "dessin": {
+    "type": "question",
+    "texte": "La moitié devient entier"
+   }
+  },
+  {
+   "texte": "La moitié devient entier. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le miroir à plier",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le miroir à plier",
+  "texte": "La moitié devient entier",
+  "kit": "miroir-magique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 378,
+ "pays": "ne",
+ "relu": false,
+ "date": "2027-12-18"
+}

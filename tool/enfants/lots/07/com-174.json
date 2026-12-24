@@ -1,0 +1,45 @@
+{
+ "id": "com-174",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 467,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Chacun chez soi",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui habite où ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Chacun chez soi !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui habite où ?"
+   }
+  },
+  {
+   "texte": "Qui habite où ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chacun chez soi",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Chacun chez soi",
+  "texte": "Qui habite où ?",
+  "kit": "milieux-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 467,
+ "pays": "td",
+ "relu": false,
+ "date": "2027-06-23"
+}

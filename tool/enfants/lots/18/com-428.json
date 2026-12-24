@@ -1,0 +1,43 @@
+{
+ "id": "com-428",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 430,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les récits des origines",
+ "badge": "Léo présente son cours",
+ "accroche": "Les récits des origines",
+ "pages": [
+  {
+   "texte": "D'où viennent le ciel, la mer et les humains ?",
+   "dessin": {
+    "type": "image",
+    "src": 430
+   }
+  },
+  {
+   "texte": "Depuis très longtemps, les peuples répondent avec des récits des origines.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "récits des origines"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot genèse vient du grec et veut dire naissance, origine.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 430,
+ "pays": "ve",
+ "relu": false,
+ "date": "2028-03-03"
+}

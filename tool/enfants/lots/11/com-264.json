@@ -1,0 +1,54 @@
+{
+ "id": "com-264",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 334,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les fossiles racontent le passé",
+ "badge": "Lina présente son cours",
+ "accroche": "Les fossiles racontent le passé",
+ "pages": [
+  {
+   "texte": "Un fossile est un reste ou une trace d'un être vivant très ancien, conservé dans la roche :",
+   "dessin": {
+    "type": "image",
+    "src": 334
+   }
+  },
+  {
+   "texte": "une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
+   "dessin": {
+    "type": "image",
+    "src": 334,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les sédiments.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sédiments"
+    ]
+   }
+  },
+  {
+   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 334,
+ "pays": "gm",
+ "relu": false,
+ "date": "2027-09-21"
+}

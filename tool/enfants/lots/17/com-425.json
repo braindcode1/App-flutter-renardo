@@ -1,0 +1,56 @@
+{
+ "id": "com-425",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 17,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mes premiers mots d'anglais",
+ "badge": "Lucía présente son cours",
+ "accroche": "Mes premiers mots d'anglais",
+ "pages": [
+  {
+   "texte": "Les animaux, la nourriture, Noël…",
+   "dessin": {
+    "type": "image",
+    "src": 17
+   }
+  },
+  {
+   "texte": "Une IA peut te proposer une petite liste de mots en anglais sur ton thème préféré,",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "avec une phrase pour chacun.",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Christmas veut dire Noël en anglais, et Santa Claus c'est le Père Noël !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 17,
+ "pays": "de",
+ "relu": false,
+ "date": "2028-02-29"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "com-395",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 11,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Poli avec l'IA ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Poli avec l'IA ?",
+ "pages": [
+  {
+   "texte": "Une IA n'est pas triste si tu ne dis pas merci : elle n'a pas de sentiments.",
+   "dessin": {
+    "type": "image",
+    "src": 11
+   }
+  },
+  {
+   "texte": "Mais tes habitudes, elles, te suivent partout !",
+   "dessin": {
+    "type": "image",
+    "src": 11,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si tu t'entraînes à être clair et poli avec une machine, tu le seras aussi avec les gens.",
+   "dessin": {
+    "type": "image",
+    "src": 11,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Une IA qui répond gentiment n'est pas ton amie pour de vrai.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 11,
+ "pays": "se",
+ "relu": false,
+ "date": "2028-01-30"
+}

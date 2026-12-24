@@ -1,0 +1,45 @@
+{
+ "id": "com-065",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 483,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte de la Préhistoire",
+ "badge": "Mon jeu préféré",
+ "accroche": "Vrai ou faux dans la grotte ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La cocotte de la Préhistoire !",
+   "dessin": {
+    "type": "question",
+    "texte": "Vrai ou faux dans la grotte ?"
+   }
+  },
+  {
+   "texte": "Vrai ou faux dans la grotte ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La cocotte de la Préhistoire",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La cocotte de la Préhistoire",
+  "texte": "Vrai ou faux dans la grotte ?",
+  "kit": "grotte",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 483,
+ "pays": "sb",
+ "relu": false,
+ "date": "2027-03-06"
+}

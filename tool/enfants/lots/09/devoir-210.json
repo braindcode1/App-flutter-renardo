@@ -1,0 +1,141 @@
+{
+ "id": "devoir-210",
+ "serie": "devoir",
+ "lecon": 210,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Manger équilibré",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Manger équilibré",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Manger équilibré.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 210,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Pour bien grandir, ton corps a besoin de plusieurs familles d'aliments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 210
+   }
+  },
+  {
+   "texte": "Les fruits et légumes apportent des vitamines : on en mange au moins cinq par jour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fruits et légumes"
+    ]
+   }
+  },
+  {
+   "texte": "Les féculents (pâtes, riz, pain, pommes de terre) donnent de l'énergie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "féculents",
+     "énergie"
+    ]
+   }
+  },
+  {
+   "texte": "La viande, le poisson, les œufs et les lentilles apportent des protéines pour construire les muscles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "protéines"
+    ]
+   }
+  },
+  {
+   "texte": "Les produits laitiers donnent du calcium pour les os.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "produits laitiers",
+     "calcium"
+    ]
+   }
+  },
+  {
+   "texte": "Les aliments très sucrés, salés ou gras (bonbons, chips, frites) sont à garder pour de temps en temps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sucrés",
+     "salés",
+     "gras"
+    ]
+   }
+  },
+  {
+   "texte": "La seule boisson indispensable, c'est l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau"
+    ]
+   }
+  },
+  {
+   "texte": "La pomme de terre ne compte pas parmi les cinq fruits et légumes par jour : c'est un féculent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fruits et légumes",
+     "féculents",
+     "énergie",
+     "protéines",
+     "produits laitiers",
+     "calcium"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 210,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-29"
+}

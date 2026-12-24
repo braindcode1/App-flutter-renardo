@@ -1,0 +1,139 @@
+{
+ "id": "devoir-306",
+ "serie": "devoir",
+ "lecon": 306,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Décrire un paysage",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Décrire un paysage",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Décrire un paysage.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 306,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Un paysage, c'est tout ce que l'on voit quand on regarde autour de soi, ou sur une photo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 306
+   }
+  },
+  {
+   "texte": "Pour le décrire, on le découpe en plans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plans"
+    ]
+   }
+  },
+  {
+   "texte": "Au premier plan, il y a ce qui est le plus près : un chemin, une barrière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "premier plan"
+    ]
+   }
+  },
+  {
+   "texte": "Au second plan, un peu plus loin : un village, des champs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "second plan"
+    ]
+   }
+  },
+  {
+   "texte": "À l'arrière-plan, tout au fond : des collines, le ciel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "arrière-plan"
+    ]
+   }
+  },
+  {
+   "texte": "On cherche ensuite les éléments naturels, comme une rivière, une montagne ou la mer,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "éléments naturels"
+    ]
+   }
+  },
+  {
+   "texte": "et les éléments construits par les humains, comme les maisons, les routes ou les ponts.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 306,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « paysage » vient du mot « pays ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "paysage",
+     "plans",
+     "premier plan",
+     "second plan",
+     "arrière-plan",
+     "éléments naturels"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 306,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-02"
+}

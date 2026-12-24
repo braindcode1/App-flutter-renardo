@@ -1,0 +1,47 @@
+{
+ "id": "com-392",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 155,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Corée du Nord",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Corée du Nord !",
+ "pages": [
+  {
+   "texte": "Capitale : Pyongyang. On y parle : coréen.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-kp.webp",
+    "legende": "Corée du Nord"
+   }
+  },
+  {
+   "texte": "Le taekwondo se pratique dans les deux Corées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pyongyang",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Naengmyeon, nouilles froides.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Naengmyeon,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 155,
+ "pays": "kp",
+ "relu": false,
+ "date": "2028-01-27"
+}

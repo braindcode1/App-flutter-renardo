@@ -1,0 +1,45 @@
+{
+ "id": "com-349",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 327,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les barres de la forêt",
+ "badge": "Mon jeu préféré",
+ "accroche": "De la plus petite à la plus grande",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les barres de la forêt !",
+   "dessin": {
+    "type": "question",
+    "texte": "De la plus petite à la plus grande"
+   }
+  },
+  {
+   "texte": "De la plus petite à la plus grande. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les barres de la forêt",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les barres de la forêt",
+  "texte": "De la plus petite à la plus grande",
+  "kit": "diagramme-foret",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 327,
+ "pays": "tt",
+ "relu": false,
+ "date": "2027-12-15"
+}

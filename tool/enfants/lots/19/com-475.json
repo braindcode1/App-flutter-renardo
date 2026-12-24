@@ -1,0 +1,45 @@
+{
+ "id": "com-475",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 600,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Si je suis perdu",
+ "badge": "Mon jeu préféré",
+ "accroche": "Je sais quoi faire",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Si je suis perdu !",
+   "dessin": {
+    "type": "question",
+    "texte": "Je sais quoi faire"
+   }
+  },
+  {
+   "texte": "Je sais quoi faire. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Si je suis perdu",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Si je suis perdu",
+  "texte": "Je sais quoi faire",
+  "kit": "perdu-trouve",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 600,
+ "pays": "rs",
+ "relu": false,
+ "date": "2028-04-19"
+}

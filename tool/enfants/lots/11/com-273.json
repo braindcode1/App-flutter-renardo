@@ -1,0 +1,47 @@
+{
+ "id": "com-273",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 442,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Venezuela",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Venezuela !",
+ "pages": [
+  {
+   "texte": "Capitale : Caracas. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ve.webp",
+    "legende": "Venezuela"
+   }
+  },
+  {
+   "texte": "Son orchestre El Sistema fait jouer les enfants.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Caracas",
+     "Amérique du Sud"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Arepa.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Arepa"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 442,
+ "pays": "ve",
+ "relu": false,
+ "date": "2027-09-30"
+}

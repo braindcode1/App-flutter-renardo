@@ -1,0 +1,43 @@
+{
+ "id": "com-337",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 238,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Dire ce que je ressens",
+ "badge": "Fatou présente son cours",
+ "accroche": "Dire ce que je ressens",
+ "pages": [
+  {
+   "texte": "Quand une émotion est très forte, elle peut déborder, comme une rivière.",
+   "dessin": {
+    "type": "image",
+    "src": 238
+   }
+  },
+  {
+   "texte": "Pour aller mieux, on peut la dire avec des mots.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dire avec des mots"
+    ]
+   }
+  },
+  {
+   "texte": "Respirer lentement et profondément aide vraiment à se calmer : cela ralentit les battements du cœur.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 238,
+ "pays": "at",
+ "relu": false,
+ "date": "2027-12-03"
+}

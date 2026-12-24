@@ -1,0 +1,47 @@
+{
+ "id": "com-189",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 498,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Sainte-Lucie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Sainte-Lucie !",
+ "pages": [
+  {
+   "texte": "Capitale : Castries. On y parle : anglais, créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-lc.webp",
+    "legende": "Sainte-Lucie"
+   }
+  },
+  {
+   "texte": "Deux prix Nobel y sont nés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Castries",
+     "Caraïbes"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Figues vertes et poisson salé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Figues vertes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 498,
+ "pays": "lc",
+ "relu": false,
+ "date": "2027-07-08"
+}

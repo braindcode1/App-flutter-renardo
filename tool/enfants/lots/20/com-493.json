@@ -1,0 +1,53 @@
+{
+ "id": "com-493",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 617,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Du chant grégorien au jazz",
+ "badge": "Emma présente son cours",
+ "accroche": "Du chant grégorien au jazz",
+ "pages": [
+  {
+   "texte": "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument.",
+   "dessin": {
+    "type": "image",
+    "src": 617
+   }
+  },
+  {
+   "texte": "À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "baroque"
+    ]
+   }
+  },
+  {
+   "texte": "et le violon : c'est le temps de Vivaldi et de Bach.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Vivaldi",
+     "Bach"
+    ]
+   }
+  },
+  {
+   "texte": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 617,
+ "pays": "jm",
+ "relu": false,
+ "date": "2028-05-07"
+}

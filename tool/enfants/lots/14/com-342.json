@@ -1,0 +1,45 @@
+{
+ "id": "com-342",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 208,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La fusée des tables",
+ "badge": "Mon jeu préféré",
+ "accroche": "Compte et décolle !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La fusée des tables !",
+   "dessin": {
+    "type": "question",
+    "texte": "Compte et décolle !"
+   }
+  },
+  {
+   "texte": "Compte et décolle ! On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La fusée des tables",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La fusée des tables",
+  "texte": "Compte et décolle !",
+  "kit": "fusee-tables",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 208,
+ "pays": "ma",
+ "relu": false,
+ "date": "2027-12-08"
+}

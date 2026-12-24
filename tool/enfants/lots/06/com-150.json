@@ -1,0 +1,54 @@
+{
+ "id": "com-150",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 505,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La cellule vue au microscope",
+ "badge": "Sofia présente son cours",
+ "accroche": "La cellule vue au microscope",
+ "pages": [
+  {
+   "texte": "Observe une fine peau d'oignon au microscope :",
+   "dessin": {
+    "type": "image",
+    "src": 505
+   }
+  },
+  {
+   "texte": "tu vois des cases collées les unes aux autres, comme des briques.",
+   "dessin": {
+    "type": "image",
+    "src": 505,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chaque case est une cellule.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cellule"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « cellule » a été choisi par le savant anglais Robert Hooke en 1665.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 505,
+ "pays": "bt",
+ "relu": false,
+ "date": "2027-05-30"
+}

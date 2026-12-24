@@ -1,0 +1,157 @@
+{
+ "id": "devoir-189",
+ "serie": "devoir",
+ "lecon": 189,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "¿Qué tiempo hace? La météo",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "¿Qué tiempo hace? La météo",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : ¿Qué tiempo hace? La météo.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 189,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? (ké tièm-po a-cé).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 189
+   }
+  },
+  {
+   "texte": "En espagnol, le h ne se prononce jamais.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "h"
+    ]
+   }
+  },
+  {
+   "texte": "On répond souvent avec hace : hace sol (a-cé sol), il fait soleil ; hace calor (a-cé ca-lor),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "h",
+     "hace",
+     "hace sol",
+     "hace calor"
+    ]
+   }
+  },
+  {
+   "texte": "il fait chaud ; hace frío (a-cé fri-o), il fait froid ; hace viento (a-cé bièn-to), il y a du vent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "h",
+     "hace",
+     "hace frío",
+     "hace viento"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la pluie et la neige, un seul mot suffit : llueve (you-é-bé), il pleut ; nieva (niè-ba), il neige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "llueve",
+     "nieva"
+    ]
+   }
+  },
+  {
+   "texte": "Quand le ciel est gris, on dit está nublado (èss-ta nou-bla-do), c'est nuageux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "está nublado"
+    ]
+   }
+  },
+  {
+   "texte": "Regarde par la fenêtre et réponds : ¿qué tiempo hace hoy?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "h",
+     "hace"
+    ]
+   }
+  },
+  {
+   "texte": "En Argentine, où l'on parle espagnol, il fait chaud en décembre :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "c'est l'été, car ce pays se trouve dans l'hémisphère Sud.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 189,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Qué tiempo hace?",
+     "h",
+     "hace",
+     "hace sol",
+     "hace calor",
+     "hace frío"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 189,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-08"
+}

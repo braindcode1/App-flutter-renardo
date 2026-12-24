@@ -1,0 +1,52 @@
+{
+ "id": "com-445",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 499,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "L'écosystème de la mare",
+ "badge": "Sofia présente son cours",
+ "accroche": "L'écosystème de la mare",
+ "pages": [
+  {
+   "texte": "Un écosystème, c'est un milieu, les êtres vivants qui l'habitent et toutes leurs relations.",
+   "dessin": {
+    "type": "image",
+    "src": 499
+   }
+  },
+  {
+   "texte": "Prenons la mare. Le milieu, c'est ce qui n'est pas vivant : l'eau, la lumière, la température, la vase.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milieu"
+    ]
+   }
+  },
+  {
+   "texte": "Les habitants se répartissent.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "habitants"
+    ]
+   }
+  },
+  {
+   "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 499,
+ "pays": "kp",
+ "relu": false,
+ "date": "2028-03-20"
+}

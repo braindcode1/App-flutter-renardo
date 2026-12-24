@@ -1,0 +1,141 @@
+{
+ "id": "devoir-371",
+ "serie": "devoir",
+ "lecon": 371,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Si je suis perdu",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Si je suis perdu",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Si je suis perdu.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 371,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "Parfois, dans un magasin, un parc ou une fête, on ne voit plus son adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 371
+   }
+  },
+  {
+   "texte": "C'est normal d'avoir un peu peur, mais il y a toujours une solution.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "peur"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, je m'arrête et je respire : je ne cours pas partout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "m'arrête"
+    ]
+   }
+  },
+  {
+   "texte": "Puis je demande de l'aide à une personne de confiance : une caissière ou un caissier, une vendeuse",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "personne de confiance"
+    ]
+   }
+  },
+  {
+   "texte": "ou un vendeur avec un badge, une policière ou un policier, ou un parent avec des enfants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 371,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Je dis mon prénom, mon nom et, si je le connais, le numéro de téléphone de mon adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prénom",
+     "nom",
+     "numéro de téléphone"
+    ]
+   }
+  },
+  {
+   "texte": "Je ne pars jamais avec quelqu'un hors du magasin ou dans une voiture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jamais"
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 est un numéro d'urgence gratuit qui fonctionne dans tous les pays de l'Union européenne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "peur",
+     "m'arrête",
+     "personne de confiance",
+     "prénom",
+     "nom",
+     "numéro de téléphone"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 371,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-06"
+}

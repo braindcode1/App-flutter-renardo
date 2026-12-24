@@ -1,0 +1,47 @@
+{
+ "id": "com-441",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 330,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Guinée équatoriale",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Guinée équatoriale !",
+ "pages": [
+  {
+   "texte": "Capitale : Ciudad de la Paz. On y parle : espagnol, français, portugais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gq.webp",
+    "legende": "Guinée équatoriale"
+   }
+  },
+  {
+   "texte": "C'est le seul pays d'Afrique où l'espagnol est langue officielle.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ciudad de la Paz",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Poulet à la sauce d'arachide.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poulet à la"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 330,
+ "pays": "gq",
+ "relu": false,
+ "date": "2028-03-16"
+}

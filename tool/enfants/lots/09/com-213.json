@@ -1,0 +1,44 @@
+{
+ "id": "com-213",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 549,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Capteurs et actionneurs",
+ "badge": "Aya présente son cours",
+ "accroche": "Capteurs et actionneurs",
+ "pages": [
+  {
+   "texte": "Une porte automatique suit toujours le même chemin.",
+   "dessin": {
+    "type": "image",
+    "src": 549
+   }
+  },
+  {
+   "texte": "D'abord, un capteur mesure ou détecte quelque chose autour de lui : ici, une présence.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "capteur",
+     "mesure ou détecte"
+    ]
+   }
+  },
+  {
+   "texte": "Un téléphone contient de nombreux capteurs :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 549,
+ "pays": "lk",
+ "relu": false,
+ "date": "2027-08-01"
+}

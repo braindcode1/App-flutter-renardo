@@ -1,0 +1,47 @@
+{
+ "id": "com-168",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 512,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Azerbaïdjan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Azerbaïdjan !",
+ "pages": [
+  {
+   "texte": "Capitale : Bakou. On y parle : azéri.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-az.webp",
+    "legende": "Azerbaïdjan"
+   }
+  },
+  {
+   "texte": "On l'appelle « le pays du feu » : du gaz y brûle sur une colline.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bakou",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Plov, riz au safran.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plov, riz au safran"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 512,
+ "pays": "az",
+ "relu": false,
+ "date": "2027-06-17"
+}

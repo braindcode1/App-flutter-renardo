@@ -1,0 +1,54 @@
+{
+ "id": "com-094",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 580,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Rouler, glisser, tenir l'équilibre",
+ "badge": "Kenji présente son cours",
+ "accroche": "Rouler, glisser, tenir l'équilibre",
+ "pages": [
+  {
+   "texte": "Sur une trottinette, des rollers ou un vélo, ton corps cherche toujours l'équilibre.",
+   "dessin": {
+    "type": "image",
+    "src": 580
+   }
+  },
+  {
+   "texte": "Trois secrets t'aident. Un : plie un peu les genoux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plie un peu les genoux"
+    ]
+   }
+  },
+  {
+   "texte": "Ils deviennent des ressorts et ton corps est plus stable.",
+   "dessin": {
+    "type": "image",
+    "src": 580,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 580,
+ "pays": "ss",
+ "relu": false,
+ "date": "2027-04-04"
+}

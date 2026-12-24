@@ -1,0 +1,45 @@
+{
+ "id": "com-282",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 434,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Conducteur ou isolant ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le courant passe-t-il ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Conducteur ou isolant ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le courant passe-t-il ?"
+   }
+  },
+  {
+   "texte": "Le courant passe-t-il ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Conducteur ou isolant ?",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Conducteur ou isolant ?",
+  "texte": "Le courant passe-t-il ?",
+  "kit": "conducteur-isolant",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 434,
+ "pays": "iq",
+ "relu": false,
+ "date": "2027-10-09"
+}

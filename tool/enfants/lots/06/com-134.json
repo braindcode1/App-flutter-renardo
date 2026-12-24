@@ -1,0 +1,45 @@
+{
+ "id": "com-134",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 595,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je chante Frère Jacques",
+ "badge": "Priya présente son cours",
+ "accroche": "Je chante Frère Jacques",
+ "pages": [
+  {
+   "texte": "Pour apprendre une chanson, on fait comme un écho :",
+   "dessin": {
+    "type": "image",
+    "src": 595
+   }
+  },
+  {
+   "texte": "l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "phrase",
+     "écoutes",
+     "répètes"
+    ]
+   }
+  },
+  {
+   "texte": "On chante « Frère Jacques » dans beaucoup de langues.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 595,
+ "pays": "ug",
+ "relu": false,
+ "date": "2027-05-14"
+}

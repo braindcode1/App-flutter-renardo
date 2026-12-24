@@ -1,0 +1,52 @@
+{
+ "id": "com-130",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 581,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Attaquer et défendre",
+ "badge": "Noé présente son cours",
+ "accroche": "Attaquer et défendre",
+ "pages": [
+  {
+   "texte": "Dans un jeu de ballon, tout dépend d'une question : qui a le ballon ?",
+   "dessin": {
+    "type": "image",
+    "src": 581
+   }
+  },
+  {
+   "texte": "Si c'est ton équipe, tu es attaquant, même si le ballon n'est pas dans tes mains.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attaquant"
+    ]
+   }
+  },
+  {
+   "texte": "Ton but : avancer vers la cible et marquer.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avancer"
+    ]
+   }
+  },
+  {
+   "texte": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 581,
+ "pays": "li",
+ "relu": false,
+ "date": "2027-05-10"
+}

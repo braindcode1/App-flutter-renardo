@@ -1,0 +1,47 @@
+{
+ "id": "com-343",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 603,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Brésil",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Brésil !",
+ "pages": [
+  {
+   "texte": "Capitale : Brasilia. On y parle : portugais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-br.webp",
+    "legende": "Brésil"
+   }
+  },
+  {
+   "texte": "Samba et carnaval font danser tout le pays.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Brasilia",
+     "Amérique du Sud"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Feijoada, haricots noirs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Feijoada, haricots noirs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 603,
+ "pays": "br",
+ "relu": false,
+ "date": "2027-12-09"
+}

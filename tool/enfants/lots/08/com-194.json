@@ -1,0 +1,56 @@
+{
+ "id": "com-194",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 16,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le quiz du détective",
+ "badge": "Zoé présente son cours",
+ "accroche": "Le quiz du détective",
+ "pages": [
+  {
+   "texte": "Après avoir lu un chapitre de ton livre préféré,",
+   "dessin": {
+    "type": "image",
+    "src": 16
+   }
+  },
+  {
+   "texte": "demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire :",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "qui ? où ? quand ? pourquoi ?",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Se poser des questions après une lecture aide à mieux retenir l'histoire.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 16,
+ "pays": "sm",
+ "relu": false,
+ "date": "2027-07-13"
+}

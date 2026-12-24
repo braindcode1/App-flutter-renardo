@@ -1,0 +1,45 @@
+{
+ "id": "com-373",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 112,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les planètes dans l'ordre",
+ "badge": "Mon jeu préféré",
+ "accroche": "De la plus proche à la plus loin",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les planètes dans l'ordre !",
+   "dessin": {
+    "type": "question",
+    "texte": "De la plus proche à la plus loin"
+   }
+  },
+  {
+   "texte": "De la plus proche à la plus loin. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les planètes dans l'ordre",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les planètes dans l'ordre",
+  "texte": "De la plus proche à la plus loin",
+  "kit": "voyage-planetes",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 112,
+ "pays": "nz",
+ "relu": false,
+ "date": "2028-01-08"
+}

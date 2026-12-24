@@ -1,0 +1,128 @@
+{
+ "id": "devoir-134",
+ "serie": "devoir",
+ "lecon": 134,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Mesurer des longueurs",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Mesurer des longueurs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mesurer des longueurs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 134,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour savoir quel objet est le plus long, on peut les poser côte à côte, en partant du même bout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 134
+   }
+  },
+  {
+   "texte": "Pour mesurer, on utilise une règle graduée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règle graduée"
+    ]
+   }
+  },
+  {
+   "texte": "On place le zéro au bout de l'objet, puis on lit le nombre à l'autre bout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "zéro"
+    ]
+   }
+  },
+  {
+   "texte": "L'unité, c'est le centimètre, qu'on écrit cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centimètre",
+     "cm"
+    ]
+   }
+  },
+  {
+   "texte": "Un crayon neuf mesure environ 18 cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cm"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer des masses, on utilise une balance : le plateau le plus lourd descend.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "balance"
+    ]
+   }
+  },
+  {
+   "texte": "Ta main ouverte, du pouce au petit doigt, mesure environ 15 cm : c'est ton empan !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "long",
+     "règle graduée",
+     "zéro",
+     "centimètre",
+     "cm",
+     "balance"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 134,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-14"
+}

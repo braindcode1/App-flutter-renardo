@@ -1,0 +1,156 @@
+{
+ "id": "devoir-044",
+ "serie": "devoir",
+ "lecon": 44,
+ "matiere": "temps",
+ "eleve": "mei",
+ "titre": "Hier, aujourd'hui, demain",
+ "badge": "Mon devoir : Le temps",
+ "accroche": "Hier, aujourd'hui, demain",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Hier, aujourd'hui, demain.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 44,
+    "legende": "Le temps"
+   }
+  },
+  {
+   "texte": "Le temps avance toujours dans le même sens : on ne peut pas revenir en arrière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 44
+   }
+  },
+  {
+   "texte": "Hier et avant-hier sont dans le passé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Hier",
+     "avant-hier",
+     "passé"
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, c'est le présent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Aujourd'hui",
+     "présent"
+    ]
+   }
+  },
+  {
+   "texte": "Demain et après-demain sont dans le futur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Demain",
+     "après-demain",
+     "futur"
+    ]
+   }
+  },
+  {
+   "texte": "Pour ranger des moments dans l'ordre, on dessine une frise :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frise"
+    ]
+   }
+  },
+  {
+   "texte": "une ligne où l'on place les évènements du plus ancien au plus récent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 44,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Un arbre généalogique montre les générations d'une famille : grands-parents, parents, enfants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "arbre généalogique"
+    ]
+   }
+  },
+  {
+   "texte": "Tes grands-parents étaient des enfants, eux aussi !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Demande-leur à quoi ils jouaient.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 44,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Hier",
+     "avant-hier",
+     "passé",
+     "Aujourd'hui",
+     "présent",
+     "Demain"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 44,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-13"
+}

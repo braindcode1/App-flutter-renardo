@@ -1,0 +1,45 @@
+{
+ "id": "com-075",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 382,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Repérer une publicité",
+ "badge": "Tom présente son cours",
+ "accroche": "Repérer une publicité",
+ "pages": [
+  {
+   "texte": "Une publicité sert à te donner envie d'acheter un produit.",
+   "dessin": {
+    "type": "image",
+    "src": 382
+   }
+  },
+  {
+   "texte": "On en voit à la télévision, sur les affiches, dans les magazines, dans les vidéos et dans les jeux.",
+   "dessin": {
+    "type": "image",
+    "src": 382,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 382,
+ "pays": "cn",
+ "relu": false,
+ "date": "2027-03-16"
+}

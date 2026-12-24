@@ -1,0 +1,148 @@
+{
+ "id": "devoir-188",
+ "serie": "devoir",
+ "lecon": 188,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Les mois et mon anniversaire",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les mois et mon anniversaire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les mois et mon anniversaire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 188,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "L'année compte douze mois : enero (é-né-ro), janvier ; febrero, février ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 188
+   }
+  },
+  {
+   "texte": "marzo, mars ; abril, avril ; mayo (ma-yo), mai ; junio (khou-nio),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marzo",
+     "abril",
+     "mayo",
+     "junio"
+    ]
+   }
+  },
+  {
+   "texte": "juin ; julio (khou-lio), juillet ; agosto, août ; septiembre,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "julio",
+     "agosto",
+     "septiembre"
+    ]
+   }
+  },
+  {
+   "texte": "septembre ; octubre, octobre ; noviembre, novembre ; diciembre, décembre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "octubre",
+     "noviembre",
+     "diciembre"
+    ]
+   }
+  },
+  {
+   "texte": "Pour parler d'un anniversaire, on demande :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 188,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "¿Cuándo es tu cumpleaños? (couann-do èss tou coum-plé-a-gnoss), « quand est ton anniversaire ? ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Cuándo es tu cumpleaños?",
+     "ñ"
+    ]
+   }
+  },
+  {
+   "texte": "On répond : Mi cumpleaños es el cinco de mayo (sinn-co dé ma-yo), « mon anniversaire est le cinq mai ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mayo",
+     "ñ"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot cumpleaños vient de l'expression « cumplir años », qui signifie « avoir un an de plus ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "douze mois",
+     "enero",
+     "febrero",
+     "marzo",
+     "abril",
+     "mayo"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 188,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-07"
+}

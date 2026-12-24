@@ -1,0 +1,161 @@
+{
+ "id": "devoir-426",
+ "serie": "devoir",
+ "lecon": 426,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "L'attribut du sujet",
+ "badge": "Mon devoir : Le français",
+ "accroche": "L'attribut du sujet",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'attribut du sujet.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 426,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Dans « La mer est calme », le mot calme dit comment est la mer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 426
+   }
+  },
+  {
+   "texte": "C'est un attribut du sujet. Il vient après un verbe d'état :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attribut du sujet",
+     "verbe d'état",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "être, paraître, sembler, devenir, rester, avoir l'air.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "être",
+     "paraître",
+     "sembler",
+     "devenir"
+    ]
+   }
+  },
+  {
+   "texte": "L'attribut peut être un adjectif (« Elle semble fatiguée »)",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "être",
+     "adjectif",
+     "fatiguée"
+    ]
+   }
+  },
+  {
+   "texte": "ou un groupe nominal (« Mon oncle est un bon cuisinier »).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "groupe nominal",
+     "un bon cuisinier",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "C'est comme un miroir du sujet : ils parlent de la même personne ou de la même chose.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "miroir",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "L'adjectif attribut s'accorde avec le sujet : les vagues deviennent hautes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "adjectif",
+     "s'accorde",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "Pour faire le test, remplace le verbe par être : « elle reste calme » devient « elle est calme ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Le sens est proche ? C'est un attribut.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 426,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "est calme",
+     "attribut du sujet",
+     "verbe d'état",
+     "être",
+     "paraître",
+     "sembler"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 426,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-01"
+}

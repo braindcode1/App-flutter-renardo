@@ -1,0 +1,148 @@
+{
+ "id": "devoir-439",
+ "serie": "devoir",
+ "lecon": 439,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "D'où viennent nos mots ?",
+ "badge": "Mon devoir : Le français",
+ "accroche": "D'où viennent nos mots ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : D'où viennent nos mots ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 439,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Les mots ont une histoire : c'est leur étymologie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 439
+   }
+  },
+  {
+   "texte": "Le français vient surtout du latin, la langue des Romains, parlée en Gaule il y a environ deux mille ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "latin"
+    ]
+   }
+  },
+  {
+   "texte": "Aqua, l'eau, a donné aquatique et aquarium, mais aussi, en se transformant beaucoup, le mot eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aqua",
+     "aqua",
+     "eau"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres mots viennent du grec, surtout en sciences : on assemble des racines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grec",
+     "racines"
+    ]
+   }
+  },
+  {
+   "texte": "Bio veut dire vie, géo, terre, télé, loin, phone, voix ou son, graphie, écriture, et logie, étude.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bio",
+     "géo",
+     "télé",
+     "phone"
+    ]
+   }
+  },
+  {
+   "texte": "La biologie étudie la vie. Le téléphone porte la voix au loin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bio",
+     "télé",
+     "phone",
+     "logie"
+    ]
+   }
+  },
+  {
+   "texte": "La géographie décrit la Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "géo",
+     "graphie",
+     "géographie"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot école vient d'un mot grec, skholê, qui voulait d'abord dire loisir : le temps libre pour apprendre !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "histoire",
+     "étymologie",
+     "latin",
+     "aqua",
+     "eau",
+     "grec"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 439,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-14"
+}

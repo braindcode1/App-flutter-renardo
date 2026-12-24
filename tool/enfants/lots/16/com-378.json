@@ -1,0 +1,47 @@
+{
+ "id": "com-378",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 372,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Turquie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Turquie !",
+ "pages": [
+  {
+   "texte": "Capitale : Ankara. On y parle : turc.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tr.webp",
+    "legende": "Turquie"
+   }
+  },
+  {
+   "texte": "Istanbul s'étend sur deux continents.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ankara",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Kebabs et baklavas.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Kebabs et baklavas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 372,
+ "pays": "tr",
+ "relu": false,
+ "date": "2028-01-13"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "com-435",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 301,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Nord, sud, est, ouest",
+ "badge": "Lucía présente son cours",
+ "accroche": "Nord, sud, est, ouest",
+ "pages": [
+  {
+   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux.",
+   "dessin": {
+    "type": "image",
+    "src": 301
+   }
+  },
+  {
+   "texte": "Ce sont le nord, le sud, l'est et l'ouest.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nord",
+     "sud",
+     "est",
+     "ouest"
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, le Soleil se lève du côté de l'est.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "est",
+     "est"
+    ]
+   }
+  },
+  {
+   "texte": "L'aiguille d'une boussole est un petit aimant : c'est pour cela qu'elle se tourne toujours vers le nord.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 301,
+ "pays": "tv",
+ "relu": false,
+ "date": "2028-03-10"
+}

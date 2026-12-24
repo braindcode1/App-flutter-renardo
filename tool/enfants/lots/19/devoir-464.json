@@ -1,0 +1,139 @@
+{
+ "id": "devoir-464",
+ "serie": "devoir",
+ "lecon": 464,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Diviser : quotient et reste",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Diviser : quotient et reste",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Diviser : quotient et reste.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 464,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Je range 50 œufs dans des boîtes de 6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 464
+   }
+  },
+  {
+   "texte": "6 × 8 = 48, et il reste 2 œufs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 × 8 = 48"
+    ]
+   }
+  },
+  {
+   "texte": "J'écris : 50 = 6 × 8 + 2. C'est la division euclidienne :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "50 = 6 × 8 + 2",
+     "division euclidienne"
+    ]
+   }
+  },
+  {
+   "texte": "8 est le quotient et 2 le reste, toujours plus petit que 6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quotient",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "Combien de boîtes faut-il pour tout ranger ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tout"
+    ]
+   }
+  },
+  {
+   "texte": "Pas 8, mais 9, car il faut une boîte pour les 2 derniers œufs !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "9"
+    ]
+   }
+  },
+  {
+   "texte": "Maintenant, 4 amis partagent 50 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "50 €"
+    ]
+   }
+  },
+  {
+   "texte": "La division « euclidienne » porte le nom d'Euclide, un mathématicien grec qui a vécu il y a environ 2 300 ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "50 œufs",
+     "50 = 6 × 8 + 2",
+     "division euclidienne",
+     "quotient",
+     "reste",
+     "tout"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 464,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-08"
+}

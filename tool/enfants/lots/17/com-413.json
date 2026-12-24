@@ -1,0 +1,47 @@
+{
+ "id": "com-413",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 141,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Palestine",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Palestine !",
+ "pages": [
+  {
+   "texte": "Capitale : Ramallah (siège du gouvernement). On y parle : arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ps.webp",
+    "legende": "Palestine"
+   }
+  },
+  {
+   "texte": "La broderie tatreez change selon le village.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ramallah (siège du gouvernement)",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Maqlouba, riz renversé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Maqlouba, riz renversé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 141,
+ "pays": "ps",
+ "relu": false,
+ "date": "2028-02-17"
+}

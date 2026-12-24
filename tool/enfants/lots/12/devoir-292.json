@@ -1,0 +1,155 @@
+{
+ "id": "devoir-292",
+ "serie": "devoir",
+ "lecon": 292,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Un algorithme, c'est une recette",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "Un algorithme, c'est une recette",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Un algorithme, c'est une recette.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Un algorithme est une suite d'instructions précises, rangées dans un ordre, pour résoudre un problème.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 292
+   }
+  },
+  {
+   "texte": "Une recette de cuisine en est un bon exemple : casser les œufs, ajouter la farine, mélanger, faire cuire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si on change l'ordre, le gâteau est raté !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ordre"
+    ]
+   }
+  },
+  {
+   "texte": "Un algorithme peut contenir une boucle : « répète 3 fois : fais un pas ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "algorithme",
+     "boucle"
+    ]
+   }
+  },
+  {
+   "texte": "Il peut aussi contenir une condition : « s'il pleut, alors prends ton parapluie, sinon prends ta casquette ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "condition"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on écrit un algorithme dans un langage que la machine comprend, on obtient un programme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "algorithme",
+     "programme"
+    ]
+   }
+  },
+  {
+   "texte": "L'ordinateur obéit exactement, sans jamais deviner : chaque instruction doit donc être claire et complète.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "algorithme",
+     "instructions",
+     "ordre",
+     "boucle",
+     "condition",
+     "programme"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 292,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-19"
+}

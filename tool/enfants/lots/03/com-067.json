@@ -1,0 +1,58 @@
+{
+ "id": "com-067",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 103,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Un, une, des : masculin, féminin, pluriel",
+ "badge": "Léo présente son cours",
+ "accroche": "Un, une, des : masculin, féminin, pluriel",
+ "pages": [
+  {
+   "texte": "On dit un ballon : c'est masculin.",
+   "dessin": {
+    "type": "image",
+    "src": 103
+   }
+  },
+  {
+   "texte": "On dit une balle : c'est féminin.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un",
+     "une",
+     "féminin",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Au féminin, on ajoute souvent un e : petit, petite ; grand, grande ; rond, ronde.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un",
+     "féminin",
+     "e",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Le s du pluriel est souvent muet : on ne l'entend pas, mais on doit l'écrire !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 103,
+ "pays": "tj",
+ "relu": false,
+ "date": "2027-03-08"
+}

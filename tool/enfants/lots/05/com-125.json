@@ -1,0 +1,45 @@
+{
+ "id": "com-125",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 257,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Cube et pyramide",
+ "badge": "Mon jeu préféré",
+ "accroche": "Deux solides à monter",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Cube et pyramide !",
+   "dessin": {
+    "type": "question",
+    "texte": "Deux solides à monter"
+   }
+  },
+  {
+   "texte": "Deux solides à monter. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cube et pyramide",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Cube et pyramide",
+  "texte": "Deux solides à monter",
+  "kit": "solides",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 257,
+ "pays": "hr",
+ "relu": false,
+ "date": "2027-05-05"
+}

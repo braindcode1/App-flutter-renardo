@@ -1,0 +1,45 @@
+{
+ "id": "com-223",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 54,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les règles de la classe",
+ "badge": "Mon jeu préféré",
+ "accroche": "Oui, ou non ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les règles de la classe !",
+   "dessin": {
+    "type": "question",
+    "texte": "Oui, ou non ?"
+   }
+  },
+  {
+   "texte": "Oui, ou non ? On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les règles de la classe",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les règles de la classe",
+  "texte": "Oui, ou non ?",
+  "kit": "regles-classe",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 54,
+ "pays": "ca",
+ "relu": false,
+ "date": "2027-08-11"
+}

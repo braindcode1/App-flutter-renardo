@@ -1,0 +1,45 @@
+{
+ "id": "com-034",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 579,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le chemin du robot",
+ "badge": "Mon jeu préféré",
+ "accroche": "Programme tes pas",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le chemin du robot !",
+   "dessin": {
+    "type": "question",
+    "texte": "Programme tes pas"
+   }
+  },
+  {
+   "texte": "Programme tes pas. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le chemin du robot",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le chemin du robot",
+  "texte": "Programme tes pas",
+  "kit": "robot",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 579,
+ "pays": "ar",
+ "relu": false,
+ "date": "2027-02-03"
+}

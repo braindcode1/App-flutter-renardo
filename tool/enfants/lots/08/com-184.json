@@ -1,0 +1,45 @@
+{
+ "id": "com-184",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 14,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les maillons de la chaîne",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui est mangé par qui ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les maillons de la chaîne !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui est mangé par qui ?"
+   }
+  },
+  {
+   "texte": "Qui est mangé par qui ? On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les maillons de la chaîne",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les maillons de la chaîne",
+  "texte": "Qui est mangé par qui ?",
+  "kit": "chaine-alimentaire",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 14,
+ "pays": "et",
+ "relu": false,
+ "date": "2027-07-03"
+}

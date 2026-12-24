@@ -1,0 +1,148 @@
+{
+ "id": "devoir-160",
+ "serie": "devoir",
+ "lecon": 160,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "La division posée",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La division posée",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La division posée.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 160,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 160
+   }
+  },
+  {
+   "texte": "On cherche le quotient et le reste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quotient",
+     "reste",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "En 15 dizaines, combien de fois 4 ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 160,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "3 fois (12), il reste 3 dizaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "reste",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "On abaisse le 7 : en 37, combien de fois 4 ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 160,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "9 fois (36), il reste 1. Donc 157 = (4 × 39) + 1 : chaque écureuil a 39 glands et il en reste 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "reste",
+     "157 = (4 × 39) + 1",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "Le reste est toujours plus petit que le diviseur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "diviseur",
+     "reste",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "Nos chiffres et le calcul posé ont été popularisés en Europe par un livre italien de 1202, écrit par Fibonacci.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "157 par 4",
+     "dividende",
+     "diviseur",
+     "quotient",
+     "reste",
+     "157 = (4 × 39) + 1"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 160,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-09"
+}

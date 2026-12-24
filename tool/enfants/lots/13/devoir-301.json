@@ -1,0 +1,150 @@
+{
+ "id": "devoir-301",
+ "serie": "devoir",
+ "lecon": 301,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Nord, sud, est, ouest",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Nord, sud, est, ouest",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Nathan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Nord, sud, est, ouest.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 301,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 301
+   }
+  },
+  {
+   "texte": "Ce sont le nord, le sud, l'est et l'ouest.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nord",
+     "sud",
+     "est",
+     "ouest"
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, le Soleil se lève du côté de l'est.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "est",
+     "est"
+    ]
+   }
+  },
+  {
+   "texte": "Le soir, il se couche du côté de l'ouest.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "est",
+     "ouest",
+     "est",
+     "ouest"
+    ]
+   }
+  },
+  {
+   "texte": "En France, au milieu de la journée, il est du côté du sud.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sud",
+     "est",
+     "est",
+     "sud"
+    ]
+   }
+  },
+  {
+   "texte": "Sur la plupart des cartes, le nord est en haut, le sud en bas, l'est à droite et l'ouest à gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nord",
+     "sud",
+     "est",
+     "ouest"
+    ]
+   }
+  },
+  {
+   "texte": "Ces directions sont dessinées sur une rose des vents, une étoile à quatre branches.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rose des vents"
+    ]
+   }
+  },
+  {
+   "texte": "L'aiguille d'une boussole est un petit aimant : c'est pour cela qu'elle se tourne toujours vers le nord.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "points cardinaux",
+     "nord",
+     "sud",
+     "est",
+     "ouest",
+     "en haut"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 301,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-28"
+}

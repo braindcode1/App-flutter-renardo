@@ -1,0 +1,55 @@
+{
+ "id": "com-375",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 346,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Récupérer : boire, respirer, dormir",
+ "badge": "Kenji présente son cours",
+ "accroche": "Récupérer : boire, respirer, dormir",
+ "pages": [
+  {
+   "texte": "Après l'effort vient la récupération.",
+   "dessin": {
+    "type": "image",
+    "src": 346
+   }
+  },
+  {
+   "texte": "D'abord, bois de l'eau : quand tu bouges, tu transpires et ton corps perd de l'eau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois de l'eau",
+     "transpires"
+    ]
+   }
+  },
+  {
+   "texte": "Bois par petites gorgées, avant, pendant et après le sport.",
+   "dessin": {
+    "type": "image",
+    "src": 346,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "C'est surtout pendant le sommeil profond",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 346,
+ "pays": "is",
+ "relu": false,
+ "date": "2028-01-10"
+}

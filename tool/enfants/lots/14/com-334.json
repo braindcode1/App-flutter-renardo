@@ -1,0 +1,52 @@
+{
+ "id": "com-334",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 280,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Les outils et leur usage",
+ "badge": "Malik présente son cours",
+ "accroche": "Les outils et leur usage",
+ "pages": [
+  {
+   "texte": "Un outil est un objet qui aide à faire un travail.",
+   "dessin": {
+    "type": "image",
+    "src": 280
+   }
+  },
+  {
+   "texte": "Chaque outil a un usage précis.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "outil"
+    ]
+   }
+  },
+  {
+   "texte": "Le marteau sert à enfoncer un clou.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marteau"
+    ]
+   }
+  },
+  {
+   "texte": "Les premiers outils étaient des pierres taillées :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 280,
+ "pays": "in",
+ "relu": false,
+ "date": "2027-11-30"
+}

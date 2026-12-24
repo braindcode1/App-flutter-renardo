@@ -1,0 +1,54 @@
+{
+ "id": "com-382",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 166,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les unités de mesure",
+ "badge": "Jade présente son cours",
+ "accroche": "Les unités de mesure",
+ "pages": [
+  {
+   "texte": "Les unités ont des préfixes qui disent combien elles valent :",
+   "dessin": {
+    "type": "image",
+    "src": 166
+   }
+  },
+  {
+   "texte": "kilo veut dire mille, centi un centième, milli un millième.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "kilo",
+     "centi",
+     "milli"
+    ]
+   }
+  },
+  {
+   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 000 mm"
+    ]
+   }
+  },
+  {
+   "texte": "Le préfixe « kilo » vient du grec et veut dire « mille ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 166,
+ "pays": "nr",
+ "relu": false,
+ "date": "2028-01-17"
+}

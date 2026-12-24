@@ -1,0 +1,45 @@
+{
+ "id": "com-310",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 287,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le petit jardinier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Bon ou mauvais pour elle ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le petit jardinier !",
+   "dessin": {
+    "type": "question",
+    "texte": "Bon ou mauvais pour elle ?"
+   }
+  },
+  {
+   "texte": "Bon ou mauvais pour elle ? On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le petit jardinier",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le petit jardinier",
+  "texte": "Bon ou mauvais pour elle ?",
+  "kit": "jardinier-plante",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 287,
+ "pays": "lu",
+ "relu": false,
+ "date": "2027-11-06"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "devoir-190",
+ "serie": "devoir",
+ "lecon": 190,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "La comida : ce que j'aime manger",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "La comida : ce que j'aime manger",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La comida : ce que j'aime manger.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 190,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu aimes, on utilise me gusta (mé gouss-ta), « j'aime ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 190
+   }
+  },
+  {
+   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "no me gusta"
+    ]
+   }
+  },
+  {
+   "texte": "Exemples : Me gusta el pan (èl pann), « j'aime le pain » ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "Me gusta el pan"
+    ]
+   }
+  },
+  {
+   "texte": "No me gusta el pescado (èl pèss-ca-do), « je n'aime pas le poisson ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "no me gusta",
+     "No me gusta el pescado"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres mots utiles : la manzana (la mann-ssa-na), la pomme ; el queso (èl ké-sso),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la manzana",
+     "el queso"
+    ]
+   }
+  },
+  {
+   "texte": "le fromage ; la leche (la lé-tché), le lait ; el agua (èl a-goua), l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la leche",
+     "el agua"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 heures, plus tard qu'en France.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "no me gusta",
+     "Me gusta el pan",
+     "No me gusta el pescado",
+     "la manzana",
+     "el queso"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 190,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-09"
+}

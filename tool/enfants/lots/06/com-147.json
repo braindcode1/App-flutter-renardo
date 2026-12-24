@@ -1,0 +1,47 @@
+{
+ "id": "com-147",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 526,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Côte d'Ivoire",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Côte d'Ivoire !",
+ "pages": [
+  {
+   "texte": "Capitale : Yamoussoukro. On y parle : français, baoulé, dioula.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ci.webp",
+    "legende": "Côte d'Ivoire"
+   }
+  },
+  {
+   "texte": "C'est le premier producteur de cacao du monde.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Yamoussoukro",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Attiéké, semoule de manioc.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Attiéké,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 526,
+ "pays": "ci",
+ "relu": false,
+ "date": "2027-05-27"
+}

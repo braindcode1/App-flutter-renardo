@@ -1,0 +1,45 @@
+{
+ "id": "com-139",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 495,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Los números en dominó",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un mot, un nombre",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Los números en dominó !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un mot, un nombre"
+   }
+  },
+  {
+   "texte": "Un mot, un nombre. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Los números en dominó",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Los números en dominó",
+  "texte": "Un mot, un nombre",
+  "kit": "numeros-estrellas",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 495,
+ "pays": "in",
+ "relu": false,
+ "date": "2027-05-19"
+}

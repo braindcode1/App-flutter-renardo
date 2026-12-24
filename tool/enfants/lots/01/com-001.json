@@ -1,0 +1,55 @@
+{
+ "id": "com-001",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 501,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Manger selon ses besoins",
+ "badge": "Kenji présente son cours",
+ "accroche": "Manger selon ses besoins",
+ "pages": [
+  {
+   "texte": "Ton corps dépense de l'énergie tout le temps,",
+   "dessin": {
+    "type": "image",
+    "src": 501
+   }
+  },
+  {
+   "texte": "même quand tu dors : ton cœur bat, tu respires, tu restes au chaud.",
+   "dessin": {
+    "type": "image",
+    "src": 501,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Cette énergie vient des aliments.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "énergie",
+     "aliments"
+    ]
+   }
+  },
+  {
+   "texte": "Pour rester en bonne santé, il est conseillé aux enfants de bouger au moins une heure par jour.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 501,
+ "pays": "cy",
+ "relu": false,
+ "date": "2027-01-01"
+}

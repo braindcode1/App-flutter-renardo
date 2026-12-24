@@ -1,0 +1,54 @@
+{
+ "id": "com-313",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 277,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "À quoi sert cet objet ?",
+ "badge": "Malik présente son cours",
+ "accroche": "À quoi sert cet objet ?",
+ "pages": [
+  {
+   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe.",
+   "dessin": {
+    "type": "image",
+    "src": 277
+   }
+  },
+  {
+   "texte": "Un objet est fabriqué par les humains.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fabriqué"
+    ]
+   }
+  },
+  {
+   "texte": "Un caillou ou une feuille d'arbre ne sont pas des objets fabriqués : on les trouve dans la nature.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "objets",
+     "fabriqué",
+     "nature"
+    ]
+   }
+  },
+  {
+   "texte": "Les premières cuillères n'étaient pas en métal :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 277,
+ "pays": "us",
+ "relu": false,
+ "date": "2027-11-09"
+}

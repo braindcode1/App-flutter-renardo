@@ -1,0 +1,45 @@
+{
+ "id": "com-093",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 336,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory anglais",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un animal, son nom",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory anglais !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un animal, son nom"
+   }
+  },
+  {
+   "texte": "Un animal, son nom. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory anglais",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory anglais",
+  "texte": "Un animal, son nom",
+  "kit": "pont-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 336,
+ "pays": "np",
+ "relu": false,
+ "date": "2027-04-03"
+}

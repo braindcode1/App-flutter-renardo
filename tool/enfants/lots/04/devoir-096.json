@@ -1,0 +1,141 @@
+{
+ "id": "devoir-096",
+ "serie": "devoir",
+ "lecon": 96,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Excuse me, where is the museum ?",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Excuse me, where is the museum ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Excuse me, where is the museum ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 96,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour aborder quelqu'un poliment : Excuse me, please. (excusez-moi, s'il vous plaît).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 96
+   }
+  },
+  {
+   "texte": "Pour demander son chemin : Can you tell me the way to the museum? (pouvez-vous m'indiquer le chemin du musée ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 96,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les réponses : Go straight ahead. (allez tout droit),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Go straight ahead."
+    ]
+   }
+  },
+  {
+   "texte": "Turn left. (tournez à gauche), Turn right. (tournez à droite).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Turn left.",
+     "Turn right."
+    ]
+   }
+  },
+  {
+   "texte": "Pour situer : It's next to the park. (c'est à côté du parc),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "It's next to the park."
+    ]
+   }
+  },
+  {
+   "texte": "on the left (sur la gauche), on the right (sur la droite).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "on the left",
+     "on the right"
+    ]
+   }
+  },
+  {
+   "texte": "On n'oublie pas de remercier : Thank you so much!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Thank you so much!"
+    ]
+   }
+  },
+  {
+   "texte": "À Londres, l'entrée du British Museum est gratuite : on peut y voir des trésors venus du monde entier.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Excuse me, please.",
+     "Go straight ahead.",
+     "Turn left.",
+     "Turn right.",
+     "It's next to the park.",
+     "on the left"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 96,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-06"
+}

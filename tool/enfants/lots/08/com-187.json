@@ -1,0 +1,54 @@
+{
+ "id": "com-187",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 575,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "L'art de l'Antiquité",
+ "badge": "Hugo présente son cours",
+ "accroche": "L'art de l'Antiquité",
+ "pages": [
+  {
+   "texte": "Les vases grecs étaient des objets de tous les jours.",
+   "dessin": {
+    "type": "image",
+    "src": 575
+   }
+  },
+  {
+   "texte": "Dans l'amphore, à deux anses, on gardait du vin ou de l'huile.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "amphore"
+    ]
+   }
+  },
+  {
+   "texte": "Leur décor raconte souvent des mythes.",
+   "dessin": {
+    "type": "image",
+    "src": 575,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les statues antiques n'étaient pas toutes blanches :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 575,
+ "pays": "nr",
+ "relu": false,
+ "date": "2027-07-06"
+}

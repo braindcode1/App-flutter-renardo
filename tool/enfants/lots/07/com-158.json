@@ -1,0 +1,54 @@
+{
+ "id": "com-158",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 557,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Stop aux discriminations",
+ "badge": "Mei présente son cours",
+ "accroche": "Stop aux discriminations",
+ "pages": [
+  {
+   "texte": "Un préjugé, c'est une idée toute faite sur un groupe de personnes, sans les connaître.",
+   "dessin": {
+    "type": "image",
+    "src": 557
+   }
+  },
+  {
+   "texte": "Il devient une discrimination quand on traite quelqu'un moins bien à cause de ce qu'il est :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "discrimination"
+    ]
+   }
+  },
+  {
+   "texte": "lui refuser un logement, un travail, une place dans une équipe.",
+   "dessin": {
+    "type": "image",
+    "src": 557,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En France, une institution indépendante, le Défenseur des droits,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 557,
+ "pays": "om",
+ "relu": false,
+ "date": "2027-06-07"
+}

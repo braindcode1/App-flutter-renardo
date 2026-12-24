@@ -1,0 +1,45 @@
+{
+ "id": "com-356",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 446,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le potager en carrés",
+ "badge": "Mon jeu préféré",
+ "accroche": "Combien de carreaux ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le potager en carrés !",
+   "dessin": {
+    "type": "question",
+    "texte": "Combien de carreaux ?"
+   }
+  },
+  {
+   "texte": "Combien de carreaux ? On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le potager en carrés",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le potager en carrés",
+  "texte": "Combien de carreaux ?",
+  "kit": "potager-aires",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 446,
+ "pays": "na",
+ "relu": false,
+ "date": "2027-12-22"
+}

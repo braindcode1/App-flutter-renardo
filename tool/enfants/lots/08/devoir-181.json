@@ -1,0 +1,150 @@
+{
+ "id": "devoir-181",
+ "serie": "devoir",
+ "lecon": 181,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Les couleurs : rojo, azul, verde…",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les couleurs : rojo, azul, verde…",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les couleurs : rojo, azul, verde….",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 181,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Voici des couleurs en espagnol : rojo (ro-kho) rouge, azul (a-soul) bleu, verde (bèr-dé) vert,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 181
+   }
+  },
+  {
+   "texte": "amarillo (a-ma-ri-yo) jaune, blanco (blann-ko) blanc,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "amarillo",
+     "blanco",
+     "j",
+     "blanco"
+    ]
+   }
+  },
+  {
+   "texte": "negro (né-gro) noir, rosa (ro-sa) rose, naranja (na-rann-kha) orange.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "negro",
+     "rosa",
+     "naranja",
+     "j"
+    ]
+   }
+  },
+  {
+   "texte": "Le j espagnol se dit en soufflant fort au fond de la gorge.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "j"
+    ]
+   }
+  },
+  {
+   "texte": "Certaines couleurs ressemblent au français : verde, blanco, rosa.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "verde",
+     "blanco",
+     "rosa",
+     "verde"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres sont très différentes : azul veut dire bleu, et amarillo veut dire jaune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "azul",
+     "amarillo",
+     "j",
+     "azul"
+    ]
+   }
+  },
+  {
+   "texte": "Pour t'entraîner, regarde autour de toi : montre une feuille d'arbre et dis « verde » !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "verde",
+     "verde"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau de l'Espagne a deux couleurs principales : le rouge et le jaune, rojo y amarillo.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rojo",
+     "azul",
+     "verde",
+     "amarillo",
+     "blanco",
+     "negro"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 181,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-30"
+}

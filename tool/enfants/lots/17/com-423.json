@@ -1,0 +1,55 @@
+{
+ "id": "com-423",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 253,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "La loi et la justice",
+ "badge": "Fatou présente son cours",
+ "accroche": "La loi et la justice",
+ "pages": [
+  {
+   "texte": "Une loi est une règle obligatoire pour tous.",
+   "dessin": {
+    "type": "image",
+    "src": 253
+   }
+  },
+  {
+   "texte": "En France, les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "loi",
+     "Parlement"
+    ]
+   }
+  },
+  {
+   "texte": "Elles protègent les personnes et leurs biens.",
+   "dessin": {
+    "type": "image",
+    "src": 253,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En France, les jugements sont rendus « au nom du peuple français » :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 253,
+ "pays": "no",
+ "relu": false,
+ "date": "2028-02-27"
+}

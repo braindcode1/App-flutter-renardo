@@ -1,0 +1,55 @@
+{
+ "id": "com-047",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 541,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Pourquoi les saisons ?",
+ "badge": "Lina présente son cours",
+ "accroche": "Pourquoi les saisons ?",
+ "pages": [
+  {
+   "texte": "La Terre tourne autour du Soleil en un an.",
+   "dessin": {
+    "type": "image",
+    "src": 541
+   }
+  },
+  {
+   "texte": "Son axe est incliné, et il garde la même direction pendant tout le voyage.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe",
+     "incliné",
+     "même direction"
+    ]
+   }
+  },
+  {
+   "texte": "En juin, l'hémisphère nord penche vers le Soleil.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "juin",
+     "vers le Soleil"
+    ]
+   }
+  },
+  {
+   "texte": "À Paris, il y a environ seize heures de jour vers le 21 juin,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 541,
+ "pays": "ng",
+ "relu": false,
+ "date": "2027-02-16"
+}

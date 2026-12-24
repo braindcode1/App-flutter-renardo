@@ -1,0 +1,45 @@
+{
+ "id": "com-419",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 271,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le pont des contraires",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un mot, son contraire",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le pont des contraires !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un mot, son contraire"
+   }
+  },
+  {
+   "texte": "Un mot, son contraire. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le pont des contraires",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le pont des contraires",
+  "texte": "Un mot, son contraire",
+  "kit": "pont-contraires",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 271,
+ "pays": "ua",
+ "relu": false,
+ "date": "2028-02-23"
+}

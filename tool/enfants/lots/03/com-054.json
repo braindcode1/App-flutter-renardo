@@ -1,0 +1,54 @@
+{
+ "id": "com-054",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 579,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Dans l'eau, je flotte",
+ "badge": "Awa présente son cours",
+ "accroche": "Dans l'eau, je flotte",
+ "pages": [
+  {
+   "texte": "À la piscine, on apprend pas à pas, toujours avec un adulte dans l'eau ou tout près.",
+   "dessin": {
+    "type": "image",
+    "src": 579
+   }
+  },
+  {
+   "texte": "D'abord, on entre dans l'eau doucement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "entre"
+    ]
+   }
+  },
+  {
+   "texte": "On s'habitue : c'est frais, ça chatouille !",
+   "dessin": {
+    "type": "image",
+    "src": 579,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "On flotte un peu mieux dans la mer que dans une piscine, parce que l'eau de mer est salée.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 579,
+ "pays": "uz",
+ "relu": false,
+ "date": "2027-02-23"
+}

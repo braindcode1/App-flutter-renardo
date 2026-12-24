@@ -1,0 +1,108 @@
+{
+ "id": "devoir-016",
+ "serie": "devoir",
+ "lecon": 16,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le quiz du détective",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Le quiz du détective",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le quiz du détective.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Après avoir lu un chapitre de ton livre préféré,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 16
+   }
+  },
+  {
+   "texte": "demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire : qui ? où ? quand ? pourquoi ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Réponds sans regarder le livre, puis vérifie dans le texte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Tu deviens un vrai détective de la lecture !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 16,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Se poser des questions après une lecture aide à mieux retenir l'histoire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le quiz du détective"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 16,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-16"
+}

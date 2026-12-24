@@ -1,0 +1,34 @@
+{
+ "id": "com-165",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 596,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "La pulsation",
+ "badge": "Emma présente son cours",
+ "accroche": "La pulsation",
+ "pages": [
+  {
+   "texte": "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul.",
+   "dessin": {
+    "type": "image",
+    "src": 596
+   }
+  },
+  {
+   "texte": "Le métronome à balancier a été breveté par Johann Maelzel en 1815.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 596,
+ "pays": "tl",
+ "relu": false,
+ "date": "2027-06-14"
+}

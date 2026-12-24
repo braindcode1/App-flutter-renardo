@@ -1,0 +1,129 @@
+{
+ "id": "devoir-155",
+ "serie": "devoir",
+ "lecon": 155,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'axe de symétrie",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "L'axe de symétrie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'axe de symétrie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 155,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une figure a un axe de symétrie si, quand on la plie le long de cette ligne,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 155
+   }
+  },
+  {
+   "texte": "les deux moitiés se superposent parfaitement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 155,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un papillon, une feuille d'arbre, un cœur ont un axe de symétrie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe de symétrie"
+    ]
+   }
+  },
+  {
+   "texte": "Le carré en a 4, le rectangle 2, le cercle une infinité !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 155,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Sur un quadrillage, pour compléter une figure symétrique,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quadrillage"
+    ]
+   }
+  },
+  {
+   "texte": "on compte les carreaux jusqu'à l'axe et on reporte la même distance de l'autre côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la même distance"
+    ]
+   }
+  },
+  {
+   "texte": "Ton visage est presque symétrique… mais pas tout à fait : personne n'est parfaitement symétrique !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe de symétrie",
+     "plie",
+     "quadrillage",
+     "la même distance"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 155,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-04"
+}

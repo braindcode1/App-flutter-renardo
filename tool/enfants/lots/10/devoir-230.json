@@ -1,0 +1,139 @@
+{
+ "id": "devoir-230",
+ "serie": "devoir",
+ "lecon": 230,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Le cycle de l'eau dans la nature",
+ "badge": "Mon devoir : La matière",
+ "accroche": "Le cycle de l'eau dans la nature",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le cycle de l'eau dans la nature.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 230,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "L'eau de la Terre voyage sans cesse : c'est le cycle de l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 230
+   }
+  },
+  {
+   "texte": "Le Soleil chauffe les mers, les lacs et les rivières :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soleil"
+    ]
+   }
+  },
+  {
+   "texte": "une partie de l'eau s'évapore et monte dans l'air sous forme de vapeur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "évapore"
+    ]
+   }
+  },
+  {
+   "texte": "Les plantes rejettent aussi de la vapeur par leurs feuilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 230,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En altitude, l'air est froid : la vapeur se condense en minuscules gouttelettes",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "condense"
+    ]
+   }
+  },
+  {
+   "texte": "ou en petits cristaux de glace qui forment les nuages.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nuages"
+    ]
+   }
+  },
+  {
+   "texte": "Quand les gouttes grossissent, elles tombent : ce sont les précipitations (pluie, neige, grêle).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "précipitations"
+    ]
+   }
+  },
+  {
+   "texte": "Environ 97 % de l'eau de la Terre est salée : elle se trouve dans les mers et les océans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cycle de l'eau",
+     "Soleil",
+     "évapore",
+     "condense",
+     "nuages",
+     "précipitations"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 230,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-18"
+}

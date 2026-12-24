@@ -1,0 +1,141 @@
+{
+ "id": "devoir-090",
+ "serie": "devoir",
+ "lecon": 90,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Une carte postale d'Australie",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Une carte postale d'Australie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Une carte postale d'Australie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 90,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Voici une carte postale envoyée d'Australie : Hello everyone!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 90
+   }
+  },
+  {
+   "texte": "I am in Australia. At the zoo, I can see kangaroos, koalas, snakes and crocodiles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "koala",
+     "crocodile",
+     "kangaroo"
+    ]
+   }
+  },
+  {
+   "texte": "See you soon. Tom. En français : « Bonjour à tous ! Je suis en Australie. Au zoo,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 90,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "je peux voir des kangourous, des koalas,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "koala"
+    ]
+   }
+  },
+  {
+   "texte": "des serpents et des crocodiles. À bientôt. Tom. » Beaucoup de mots ressemblent au français :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "crocodile"
+    ]
+   }
+  },
+  {
+   "texte": "koala, crocodile, kangaroo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "koala",
+     "crocodile",
+     "kangaroo"
+    ]
+   }
+  },
+  {
+   "texte": "Sur une carte de vœux, on écrit : Happy New Year! (bonne année !).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Happy New Year!"
+    ]
+   }
+  },
+  {
+   "texte": "En Australie, les saisons sont à l'envers des nôtres : à Noël, c'est l'été !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "koala",
+     "crocodile",
+     "kangaroo",
+     "Happy New Year!"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 90,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-31"
+}

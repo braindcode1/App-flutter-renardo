@@ -1,0 +1,53 @@
+{
+ "id": "com-164",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 358,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je retiens en me posant des questions",
+ "badge": "Lucas présente son cours",
+ "accroche": "Je retiens en me posant des questions",
+ "pages": [
+  {
+   "texte": "Relire une leçon plusieurs fois donne l'impression de la connaître… mais ce n'est pas suffisant.",
+   "dessin": {
+    "type": "image",
+    "src": 358
+   }
+  },
+  {
+   "texte": "Le meilleur moyen de retenir, c'est de se tester.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "retenir",
+     "se tester"
+    ]
+   }
+  },
+  {
+   "texte": "Lis ta leçon, puis ferme ton cahier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ferme ton cahier"
+    ]
+   }
+  },
+  {
+   "texte": "Des chercheurs ont montré que se tester sur une leçon aide davantage à la retenir",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 358,
+ "pays": "sd",
+ "relu": false,
+ "date": "2027-06-13"
+}

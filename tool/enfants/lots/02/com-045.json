@@ -1,0 +1,56 @@
+{
+ "id": "com-045",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 512,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Le sablier",
+ "badge": "Adam présente son cours",
+ "accroche": "Le sablier",
+ "pages": [
+  {
+   "texte": "Un sablier mesure une durée : le temps qui passe entre un début et une fin.",
+   "dessin": {
+    "type": "image",
+    "src": 512
+   }
+  },
+  {
+   "texte": "Il ne donne pas l'heure ! Pour en fabriquer un,",
+   "dessin": {
+    "type": "image",
+    "src": 512,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "on prend deux petites bouteilles en plastique bien sèches.",
+   "dessin": {
+    "type": "image",
+    "src": 512,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, les marins utilisaient des sabliers sur les bateaux",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 512,
+ "pays": "tv",
+ "relu": false,
+ "date": "2027-02-14"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-013",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 222,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le bocal à lucioles",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ce qui brille, et le reste",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le bocal à lucioles !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ce qui brille, et le reste"
+   }
+  },
+  {
+   "texte": "Ce qui brille, et le reste. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le bocal à lucioles",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le bocal à lucioles",
+  "texte": "Ce qui brille, et le reste",
+  "kit": "lucioles",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 222,
+ "pays": "be",
+ "relu": false,
+ "date": "2027-01-13"
+}

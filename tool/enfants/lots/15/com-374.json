@@ -1,0 +1,44 @@
+{
+ "id": "com-374",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 244,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "La Marseillaise et le 14 Juillet",
+ "badge": "Fatou présente son cours",
+ "accroche": "La Marseillaise et le 14 Juillet",
+ "pages": [
+  {
+   "texte": "La Marseillaise est l'hymne national de la France : le chant officiel du pays.",
+   "dessin": {
+    "type": "image",
+    "src": 244
+   }
+  },
+  {
+   "texte": "Elle a été écrite en 1792 à Strasbourg par Rouget de Lisle, pour les soldats.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1792",
+     "Rouget de Lisle"
+    ]
+   }
+  },
+  {
+   "texte": "Le 14 juillet est la fête nationale de la France depuis 1880.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 244,
+ "pays": "ru",
+ "relu": false,
+ "date": "2028-01-09"
+}

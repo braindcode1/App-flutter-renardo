@@ -1,0 +1,53 @@
+{
+ "id": "com-365",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 163,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le périmètre",
+ "badge": "Jade présente son cours",
+ "accroche": "Le périmètre",
+ "pages": [
+  {
+   "texte": "Le périmètre d'une figure, c'est la longueur de son tour.",
+   "dessin": {
+    "type": "image",
+    "src": 163
+   }
+  },
+  {
+   "texte": "Pour un polygone, on additionne les longueurs de tous ses côtés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "polygone",
+     "longueur"
+    ]
+   }
+  },
+  {
+   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 + 5 + 3 = 16"
+    ]
+   }
+  },
+  {
+   "texte": "La grande muraille de Chine fait plus de 20 000 km de long.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 163,
+ "pays": "th",
+ "relu": false,
+ "date": "2027-12-31"
+}

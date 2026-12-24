@@ -1,0 +1,45 @@
+{
+ "id": "com-240",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 343,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je réagis",
+ "badge": "Mon jeu préféré",
+ "accroche": "Que faire dans ces cas-là ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Je réagis !",
+   "dessin": {
+    "type": "question",
+    "texte": "Que faire dans ces cas-là ?"
+   }
+  },
+  {
+   "texte": "Que faire dans ces cas-là ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Je réagis",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Je réagis",
+  "texte": "Que faire dans ces cas-là ?",
+  "kit": "non-harcelement",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 343,
+ "pays": "tv",
+ "relu": false,
+ "date": "2027-08-28"
+}

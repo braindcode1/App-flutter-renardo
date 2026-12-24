@@ -1,0 +1,46 @@
+{
+ "id": "com-228",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 118,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le complément qu'on peut déplacer",
+ "badge": "Léo présente son cours",
+ "accroche": "Le complément qu'on peut déplacer",
+ "pages": [
+  {
+   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ;",
+   "dessin": {
+    "type": "image",
+    "src": 118
+   }
+  },
+  {
+   "texte": "le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le boulanger",
+     "le pain",
+     "sujet",
+     "le boulanger"
+    ]
+   }
+  },
+  {
+   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 118,
+ "pays": "no",
+ "relu": false,
+ "date": "2027-08-16"
+}

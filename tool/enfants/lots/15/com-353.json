@@ -1,0 +1,55 @@
+{
+ "id": "com-353",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 536,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Habiter un désert, une île, une montagne",
+ "badge": "Jade présente son cours",
+ "accroche": "Habiter un désert, une île, une montagne",
+ "pages": [
+  {
+   "texte": "Certains lieux imposent des contraintes : la sécheresse, la pente, l'isolement.",
+   "dessin": {
+    "type": "image",
+    "src": 536
+   }
+  },
+  {
+   "texte": "Les habitants trouvent des solutions.",
+   "dessin": {
+    "type": "image",
+    "src": 536,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans le désert, la contrainte est le manque d'eau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "désert",
+     "eau"
+    ]
+   }
+  },
+  {
+   "texte": "Les habitants des Andes vivent à très haute altitude, où l'air contient moins d'oxygène.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 536,
+ "pays": "om",
+ "relu": false,
+ "date": "2027-12-19"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "devoir-365",
+ "serie": "devoir",
+ "lecon": 365,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je me prépare à une évaluation",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je me prépare à une évaluation",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je me prépare à une évaluation.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 365,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Pour bien me préparer, je révise en plusieurs fois :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 365
+   }
+  },
+  {
+   "texte": "un peu chaque jour vaut mieux qu'une longue séance la veille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 365,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Je ne fais pas que relire : je me teste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me teste"
+    ]
+   }
+  },
+  {
+   "texte": "Je cache la leçon et je la redis, ou je demande à l'adulte de me poser des questions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 365,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Je refais un exercice déjà corrigé pour m'entraîner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "m'entraîner"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux faire une carte mentale : le titre au centre, les idées autour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "carte mentale"
+    ]
+   }
+  },
+  {
+   "texte": "La veille, je dors bien : le sommeil aide à retenir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dors bien"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant le sommeil, le cerveau trie et range ce",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "que l'on a appris dans la journée : bien dormir aide à mieux retenir.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 365,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me teste",
+     "m'entraîner",
+     "carte mentale",
+     "dors bien",
+     "relis"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 365,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-31"
+}

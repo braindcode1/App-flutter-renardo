@@ -1,0 +1,44 @@
+{
+ "id": "com-185",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 548,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "Le cahier des charges",
+ "badge": "Léo présente son cours",
+ "accroche": "Le cahier des charges",
+ "pages": [
+  {
+   "texte": "Avant de créer un objet, on écrit son cahier des charges :",
+   "dessin": {
+    "type": "image",
+    "src": 548
+   }
+  },
+  {
+   "texte": "la liste de ce qu'il doit faire et de ce qu'il doit respecter.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "doit faire",
+     "respecter"
+    ]
+   }
+  },
+  {
+   "texte": "Dans une entreprise, le cahier des charges sert d'accord écrit entre ceux",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 548,
+ "pays": "sy",
+ "relu": false,
+ "date": "2027-07-04"
+}

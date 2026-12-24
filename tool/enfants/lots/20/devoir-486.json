@@ -1,0 +1,148 @@
+{
+ "id": "devoir-486",
+ "serie": "devoir",
+ "lecon": 486,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "La ropa y los colores",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "La ropa y los colores",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La ropa y los colores.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 486,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Les vêtements se disent la ropa (ro-pa).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 486
+   }
+  },
+  {
+   "texte": "Voici la camiseta (ka-mi-sé-ta), le tee-shirt ; el pantalón, le pantalon ; la falda, la jupe ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la camiseta",
+     "el pantalón",
+     "la falda",
+     "-s"
+    ]
+   }
+  },
+  {
+   "texte": "el jersey (khèr-séï), le pull ; los zapatos (sa-pa-tos), les chaussures ; los calcetines, les chaussettes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el jersey",
+     "los zapatos",
+     "los calcetines",
+     "-s"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu portes : Llevo (yé-bo), « je porte ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Llevo"
+    ]
+   }
+  },
+  {
+   "texte": "La couleur se met après le nom et s'accorde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "après",
+     "s'accorde"
+    ]
+   }
+  },
+  {
+   "texte": "Les couleurs en -o changent au féminin : un jersey rojo, una camiseta roja.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-o",
+     "un jersey rojo",
+     "una camiseta roja"
+    ]
+   }
+  },
+  {
+   "texte": "Au pluriel, on ajoute -s : los zapatos negros.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "los zapatos",
+     "-s",
+     "los zapatos negros"
+    ]
+   }
+  },
+  {
+   "texte": "Ropa ressemble à robe, mais c'est un faux ami : ropa veut dire vêtements, et une robe se dit un vestido.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la ropa",
+     "la camiseta",
+     "el pantalón",
+     "la falda",
+     "el jersey",
+     "los zapatos"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 486,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-30"
+}

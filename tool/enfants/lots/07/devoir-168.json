@@ -1,0 +1,132 @@
+{
+ "id": "devoir-168",
+ "serie": "devoir",
+ "lecon": 168,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Prendre une fraction d'une quantité",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Prendre une fraction d'une quantité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Prendre une fraction d'une quantité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 168,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Au CM2, une fraction peut agir sur une quantité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 168
+   }
+  },
+  {
+   "texte": "Les 3/4 de 20 : je partage 20 en 4 parts égales (20 ÷ 4 = 5), puis je prends 3 parts (3 × 5 = 15).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "20 ÷ 4 = 5",
+     "3 × 5 = 15"
+    ]
+   }
+  },
+  {
+   "texte": "La moitié de 30 kg, c'est 15 kg ; le tiers de 30 kg, c'est 10 kg.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer ou additionner des fractions,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 168,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "on les écrit avec le même dénominateur : 1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "même dénominateur",
+     "3/4"
+    ]
+   }
+  },
+  {
+   "texte": "Au CM2, les dénominateurs vont jusqu'à 60.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 168,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Un quart d'heure, c'est 15 minutes : le quart de 60 minutes !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "agir",
+     "3/4 de 20",
+     "15",
+     "même dénominateur",
+     "3/4"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 168,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-17"
+}

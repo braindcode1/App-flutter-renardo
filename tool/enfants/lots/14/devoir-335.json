@@ -1,0 +1,131 @@
+{
+ "id": "devoir-335",
+ "serie": "devoir",
+ "lecon": 335,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Tempêtes et inondations : se protéger",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Tempêtes et inondations : se protéger",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Tempêtes et inondations : se protéger.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 335,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Une tempête est un vent très violent, avec des rafales",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 335
+   }
+  },
+  {
+   "texte": "qui peuvent dépasser 100 km/h : des arbres tombent, des toits s'envolent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 335,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une inondation se produit quand l'eau recouvre des terres habituellement sèches : après de fortes pluies,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "inondation"
+    ]
+   }
+  },
+  {
+   "texte": "une rivière en crue déborde de son lit, ou la mer envahit la côte pendant une tempête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tempête",
+     "crue"
+    ]
+   }
+  },
+  {
+   "texte": "Ces risques naturels sont annoncés à l'avance sur la carte de vigilance :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "risques naturels",
+     "carte de vigilance"
+    ]
+   }
+  },
+  {
+   "texte": "vert, jaune, orange, et rouge pour le danger le plus fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge"
+    ]
+   }
+  },
+  {
+   "texte": "Trente centimètres d'eau qui coule suffisent à emporter une voiture.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tempête",
+     "inondation",
+     "crue",
+     "risques naturels",
+     "carte de vigilance",
+     "rouge"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 335,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-01"
+}

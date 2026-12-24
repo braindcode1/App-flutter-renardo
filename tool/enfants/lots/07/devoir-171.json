@@ -1,0 +1,119 @@
+{
+ "id": "devoir-171",
+ "serie": "devoir",
+ "lecon": 171,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les problèmes en plusieurs étapes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les problèmes en plusieurs étapes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les problèmes en plusieurs étapes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 171,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour un problème en plusieurs étapes : 1. je reformule l'histoire avec mes mots ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 171
+   }
+  },
+  {
+   "texte": "2. je cherche les questions intermédiaires (ce qu'il faut trouver avant) ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "questions intermédiaires"
+    ]
+   }
+  },
+  {
+   "texte": "3. je fais un schéma en barres ; 4. je calcule étape par étape ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "schéma en barres"
+    ]
+   }
+  },
+  {
+   "texte": "5. je vérifie si le résultat est réaliste ; 6. je réponds par une phrase.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vérifie",
+     "phrase"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : 3 billets à 12 € et un goûter à 5 € : 3 × 12 = 36, puis 36 + 5 = 41 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 12 = 36",
+     "36 + 5 = 41"
+    ]
+   }
+  },
+  {
+   "texte": "Les grands chercheurs aussi découpent les gros problèmes en petits morceaux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs étapes",
+     "reformule",
+     "schéma en barres",
+     "vérifie",
+     "phrase",
+     "41 €"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 171,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-20"
+}

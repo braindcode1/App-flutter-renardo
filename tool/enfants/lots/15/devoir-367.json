@@ -1,0 +1,151 @@
+{
+ "id": "devoir-367",
+ "serie": "devoir",
+ "lecon": 367,
+ "matiere": "securite",
+ "eleve": "hugo",
+ "titre": "Traverser la rue avec un adulte",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Traverser la rue avec un adulte",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Traverser la rue avec un adulte.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 367,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "Dans la rue, je donne la main à l'adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 367
+   }
+  },
+  {
+   "texte": "Sur le trottoir, je marche du côté des maisons, loin des voitures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trottoir",
+     "voiture"
+    ]
+   }
+  },
+  {
+   "texte": "Pour traverser, je cherche un passage pour piétons : ce sont les grandes bandes blanches.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "passage pour piétons"
+    ]
+   }
+  },
+  {
+   "texte": "Je m'arrête au bord du trottoir et je regarde à gauche, à droite, puis encore à gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trottoir"
+    ]
+   }
+  },
+  {
+   "texte": "Je traverse quand les voitures sont arrêtées, en marchant, sans courir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marchant",
+     "voiture"
+    ]
+   }
+  },
+  {
+   "texte": "Je ne passe jamais entre deux voitures garées : les conductrices et les conducteurs ne me verraient pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voiture"
+    ]
+   }
+  },
+  {
+   "texte": "Le soir, des vêtements clairs et des bandes réfléchissantes aident à être vu de loin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bandes réfléchissantes"
+    ]
+   }
+  },
+  {
+   "texte": "Même en freinant fort, une voiture a besoin de plusieurs mètres pour s'arrêter :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "c'est pour cela qu'on attend qu'elle soit bien arrêtée avant de traverser.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 367,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "main",
+     "trottoir",
+     "passage pour piétons",
+     "marchant",
+     "bandes réfléchissantes",
+     "voiture"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 367,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-02"
+}

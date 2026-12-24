@@ -1,0 +1,142 @@
+{
+ "id": "devoir-299",
+ "serie": "devoir",
+ "lecon": 299,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Devant, derrière, à gauche, à droite",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Devant, derrière, à gauche, à droite",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Devant, derrière, à gauche, à droite.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 299,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Pour dire où se trouve un objet, on utilise des mots de position.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 299
+   }
+  },
+  {
+   "texte": "Le lapin est devant l'arbre, l'écureuil est derrière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "devant",
+     "derrière"
+    ]
+   }
+  },
+  {
+   "texte": "Le hibou est au-dessus du buisson, la souris est au-dessous.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "au-dessus",
+     "au-dessous"
+    ]
+   }
+  },
+  {
+   "texte": "Le crayon est entre la gomme et la règle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "entre"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la gauche et la droite, on part de son propre corps : lève ta main droite, puis ta main gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gauche",
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Pour t'aider, tu peux mettre une gommette sur ta main droite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : si un ami est en face de toi, sa main droite est du côté de ta main gauche !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gauche",
+     "droite",
+     "en face"
+    ]
+   }
+  },
+  {
+   "texte": "Environ neuf personnes sur dix écrivent avec la main droite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mots de position",
+     "devant",
+     "derrière",
+     "au-dessus",
+     "au-dessous",
+     "entre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 299,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-26"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-039",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 388,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Les fruits et légumes de saison",
+ "badge": "Aya présente son cours",
+ "accroche": "Les fruits et légumes de saison",
+ "pages": [
+  {
+   "texte": "Les fruits et les légumes poussent chacun à leur saison,",
+   "dessin": {
+    "type": "image",
+    "src": 388
+   }
+  },
+  {
+   "texte": "quand il fait assez chaud ou assez frais pour eux.",
+   "dessin": {
+    "type": "image",
+    "src": 388,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "printemps"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les savants qui étudient les plantes, la tomate est un fruit, car elle contient des graines.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 388,
+ "pays": "tz",
+ "relu": false,
+ "date": "2027-02-08"
+}

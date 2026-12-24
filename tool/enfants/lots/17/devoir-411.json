@@ -1,0 +1,142 @@
+{
+ "id": "devoir-411",
+ "serie": "devoir",
+ "lecon": 411,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Je dis un poème",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Je dis un poème",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je dis un poème.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 411,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un poème joue avec les mots et les sons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 411
+   }
+  },
+  {
+   "texte": "En voici un tout petit : « Petite lune dans la nuit, / Tu veilles sur mon lit. / Le vent se tait sans bruit,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 411,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "/ Et moi, je te souris. » Chaque ligne s'appelle un vers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin des vers, on entend le même son, « i » : ce sont des rimes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "rimes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour l'apprendre, dis le premier vers trois fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers"
+    ]
+   }
+  },
+  {
+   "texte": "Ajoute le deuxième, puis le troisième, puis le dernier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 411,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Ferme les yeux et imagine la lune et le lit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "imagine"
+    ]
+   }
+  },
+  {
+   "texte": "On apprend bien un poème en le disant le soir, puis en le redisant le lendemain matin.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poème",
+     "vers",
+     "rimes",
+     "imagine",
+     "regarde",
+     "pas trop vite"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 411,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-15"
+}

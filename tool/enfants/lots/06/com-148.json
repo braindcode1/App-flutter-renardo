@@ -1,0 +1,52 @@
+{
+ "id": "com-148",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 406,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les métiers d'hier et de demain",
+ "badge": "Nathan présente son cours",
+ "accroche": "Les métiers d'hier et de demain",
+ "pages": [
+  {
+   "texte": "Les métiers changent avec le temps et les inventions.",
+   "dessin": {
+    "type": "image",
+    "src": 406
+   }
+  },
+  {
+   "texte": "Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "allumeur de réverbères"
+    ]
+   }
+  },
+  {
+   "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons : aujourd'hui, l'eau arrive au robinet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "porteur d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "Avant l'éclairage électrique,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 406,
+ "pays": "ni",
+ "relu": false,
+ "date": "2027-05-28"
+}

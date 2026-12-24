@@ -1,0 +1,53 @@
+{
+ "id": "com-190",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 583,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Savoir nager en sécurité",
+ "badge": "Kenji présente son cours",
+ "accroche": "Savoir nager en sécurité",
+ "pages": [
+  {
+   "texte": "L'attestation du savoir-nager en sécurité se passe en CM1, en CM2 ou en sixième.",
+   "dessin": {
+    "type": "image",
+    "src": 583
+   }
+  },
+  {
+   "texte": "C'est un parcours à faire sans lunettes, sans s'accrocher et sans temps limité.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "parcours",
+     "accrocher"
+    ]
+   }
+  },
+  {
+   "texte": "Voici les étapes. Tu entres dans l'eau en chute arrière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "entres"
+    ]
+   }
+  },
+  {
+   "texte": "Le parcours n'est pas une course.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 583,
+ "pays": "by",
+ "relu": false,
+ "date": "2027-07-09"
+}

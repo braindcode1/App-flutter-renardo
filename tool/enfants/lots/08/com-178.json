@@ -1,0 +1,54 @@
+{
+ "id": "com-178",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 506,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Classer et lire un arbre de parenté",
+ "badge": "Awa présente son cours",
+ "accroche": "Classer et lire un arbre de parenté",
+ "pages": [
+  {
+   "texte": "Pour classer les êtres vivants, on cherche les attributs qu'ils partagent :",
+   "dessin": {
+    "type": "image",
+    "src": 506
+   }
+  },
+  {
+   "texte": "squelette interne, quatre membres, plumes, poils.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "squelette interne",
+     "quatre membres",
+     "poils"
+    ]
+   }
+  },
+  {
+   "texte": "Deux espèces qui ont en commun un attribut hérité ont aussi un ancêtre commun.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ancêtre commun"
+    ]
+   }
+  },
+  {
+   "texte": "Le crocodile est plus proche parent du moineau que du lézard !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 506,
+ "pays": "nz",
+ "relu": false,
+ "date": "2027-06-27"
+}

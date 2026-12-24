@@ -1,0 +1,52 @@
+{
+ "id": "com-484",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 457,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le diagramme circulaire",
+ "badge": "Jade présente son cours",
+ "accroche": "Le diagramme circulaire",
+ "pages": [
+  {
+   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts.",
+   "dessin": {
+    "type": "image",
+    "src": 457
+   }
+  },
+  {
+   "texte": "Le disque entier montre le total.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "total"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque part, ou secteur, montre une réponse : plus la part est grande, plus la réponse est fréquente.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "secteur"
+    ]
+   }
+  },
+  {
+   "texte": "On l'appelle aussi « camembert », comme le fromage rond !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 457,
+ "pays": "ss",
+ "relu": false,
+ "date": "2028-04-28"
+}

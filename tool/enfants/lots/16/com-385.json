@@ -1,0 +1,47 @@
+{
+ "id": "com-385",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 575,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Ouzbékistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Ouzbékistan !",
+ "pages": [
+  {
+   "texte": "Capitale : Tachkent. On y parle : ouzbek.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-uz.webp",
+    "legende": "Ouzbékistan"
+   }
+  },
+  {
+   "texte": "Samarcande brille de mosaïques bleues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tachkent",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Plov.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plov"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 575,
+ "pays": "uz",
+ "relu": false,
+ "date": "2028-01-20"
+}

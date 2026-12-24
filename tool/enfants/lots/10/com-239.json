@@ -1,0 +1,54 @@
+{
+ "id": "com-239",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 331,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les satellites et les robots de l'espace",
+ "badge": "Lina présente son cours",
+ "accroche": "Les satellites et les robots de l'espace",
+ "pages": [
+  {
+   "texte": "Un satellite est un objet qui tourne autour d'une planète.",
+   "dessin": {
+    "type": "image",
+    "src": 331
+   }
+  },
+  {
+   "texte": "La Lune est le satellite naturel de la Terre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "satellite",
+     "Lune"
+    ]
+   }
+  },
+  {
+   "texte": "Les humains ont aussi lancé des milliers de satellites artificiels.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "satellite",
+     "satellites artificiels"
+    ]
+   }
+  },
+  {
+   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 331,
+ "pays": "id",
+ "relu": false,
+ "date": "2027-08-27"
+}

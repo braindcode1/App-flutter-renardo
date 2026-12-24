@@ -1,0 +1,44 @@
+{
+ "id": "com-033",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 349,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Déduire avec des indices",
+ "badge": "Chloé présente son cours",
+ "accroche": "Déduire avec des indices",
+ "pages": [
+  {
+   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil.",
+   "dessin": {
+    "type": "image",
+    "src": 349
+   }
+  },
+  {
+   "texte": "Il y a une carotte, une pomme et une noisette, une pour chacun.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "noisette",
+     "pomme"
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil roux cache des noisettes pour l'hiver",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 349,
+ "pays": "no",
+ "relu": false,
+ "date": "2027-02-02"
+}

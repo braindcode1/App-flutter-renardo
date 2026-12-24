@@ -1,0 +1,55 @@
+{
+ "id": "com-383",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 211,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le sommeil, les dents et l'hygiène",
+ "badge": "Sofia présente son cours",
+ "accroche": "Le sommeil, les dents et l'hygiène",
+ "pages": [
+  {
+   "texte": "Pour être en bonne santé, il faut aussi prendre soin de son corps.",
+   "dessin": {
+    "type": "image",
+    "src": 211
+   }
+  },
+  {
+   "texte": "Le sommeil est indispensable : un enfant de ton âge a besoin de 9 à 12 heures de sommeil par nuit.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sommeil",
+     "9 à 12 heures"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant que tu dors, ton corps grandit et ton cerveau range ce que tu as appris.",
+   "dessin": {
+    "type": "image",
+    "src": 211,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Un enfant a vingt dents de lait ; un adulte peut avoir jusqu'à trente-deux dents définitives.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 211,
+ "pays": "au",
+ "relu": false,
+ "date": "2028-01-18"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "devoir-147",
+ "serie": "devoir",
+ "lecon": 147,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les milliers",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les milliers",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les milliers.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 147,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Dix centaines font un millier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 147
+   }
+  },
+  {
+   "texte": "Dans 4 250 : 4 milliers, 2 centaines, 5 dizaines, 0 unité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millier",
+     "4 250"
+    ]
+   }
+  },
+  {
+   "texte": "4 250 = 4 000 + 200 + 50. On laisse un petit espace entre les milliers et les centaines pour bien lire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millier",
+     "4 250",
+     "espace"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer, on commence par le chiffre le plus à gauche : 5 012 > 4 998.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 147,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Dix milliers font dix mille (10 000).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millier",
+     "dix mille"
+    ]
+   }
+  },
+  {
+   "texte": "Le zéro est très important : il garde la place d'un rang vide !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 147,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "La tour Eiffel est faite d'environ 18 000 pièces de métal.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millier",
+     "4 250",
+     "espace",
+     "dix mille"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 147,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-27"
+}

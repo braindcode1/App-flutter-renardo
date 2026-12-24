@@ -1,0 +1,45 @@
+{
+ "id": "com-387",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 350,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La roue du détective",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ai-je bien vérifié ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue du détective !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ai-je bien vérifié ?"
+   }
+  },
+  {
+   "texte": "Ai-je bien vérifié ? On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La roue du détective",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La roue du détective",
+  "texte": "Ai-je bien vérifié ?",
+  "kit": "trois-sources",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 350,
+ "pays": "kw",
+ "relu": false,
+ "date": "2028-01-22"
+}

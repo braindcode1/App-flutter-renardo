@@ -1,0 +1,43 @@
+{
+ "id": "com-173",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 139,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le signe ×",
+ "badge": "Jade présente son cours",
+ "accroche": "Le signe ×",
+ "pages": [
+  {
+   "texte": "Quand on ajoute plusieurs fois le même nombre, on peut multiplier.",
+   "dessin": {
+    "type": "image",
+    "src": 139
+   }
+  },
+  {
+   "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20, c'est 7 × 20 (« sept fois vingt ») = 140.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "7 × 20"
+    ]
+   }
+  },
+  {
+   "texte": "Le signe × a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 139,
+ "pays": "cl",
+ "relu": false,
+ "date": "2027-06-22"
+}

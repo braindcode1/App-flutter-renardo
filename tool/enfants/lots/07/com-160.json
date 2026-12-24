@@ -1,0 +1,45 @@
+{
+ "id": "com-160",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 229,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "El memory del cuerpo",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le corps en espagnol",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El memory del cuerpo !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le corps en espagnol"
+   }
+  },
+  {
+   "texte": "Le corps en espagnol. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "El memory del cuerpo",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "El memory del cuerpo",
+  "texte": "Le corps en espagnol",
+  "kit": "cuerpo-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 229,
+ "pays": "kn",
+ "relu": false,
+ "date": "2027-06-09"
+}

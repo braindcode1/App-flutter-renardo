@@ -1,0 +1,167 @@
+{
+ "id": "devoir-314",
+ "serie": "devoir",
+ "lecon": 314,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Internet relie le monde",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Internet relie le monde",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Internet relie le monde.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 314,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Internet est un immense réseau qui relie des milliards d'ordinateurs,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 314
+   }
+  },
+  {
+   "texte": "de tablettes et de téléphones dans le monde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 314,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu envoies un message, il voyage très vite, sous forme de signaux, dans des câbles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "câbles"
+    ]
+   }
+  },
+  {
+   "texte": "Certains câbles sont en fibre optique : la lumière y transporte les informations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "câbles",
+     "fibre optique"
+    ]
+   }
+  },
+  {
+   "texte": "D'énormes câbles sous-marins traversent les océans pour relier les continents.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "câbles",
+     "câbles sous-marins"
+    ]
+   }
+  },
+  {
+   "texte": "Les vidéos et les photos sont stockées dans des centres de données,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centres de données"
+    ]
+   }
+  },
+  {
+   "texte": "de grands bâtiments remplis d'ordinateurs qui consomment beaucoup d'électricité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 314,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Presque toutes les informations",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "qui passent d'un continent à l'autre sur Internet voyagent dans des câbles posés au fond des océans,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 314,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "et non par satellite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 314,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Internet",
+     "réseau",
+     "câbles",
+     "fibre optique",
+     "câbles sous-marins",
+     "centres de données"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 314,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-10"
+}

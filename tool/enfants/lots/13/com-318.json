@@ -1,0 +1,52 @@
+{
+ "id": "com-318",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 265,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Van Gogh et les tournesols",
+ "badge": "Rayan présente son cours",
+ "accroche": "Van Gogh et les tournesols",
+ "pages": [
+  {
+   "texte": "Vincent van Gogh est un peintre né aux Pays-Bas en 1853.",
+   "dessin": {
+    "type": "image",
+    "src": 265
+   }
+  },
+  {
+   "texte": "Il a vécu en France, notamment à Arles, en Provence, où le soleil est très lumineux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Arles"
+    ]
+   }
+  },
+  {
+   "texte": "Là-bas, il a peint plusieurs tableaux de tournesols dans un vase.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tournesols dans un vase"
+    ]
+   }
+  },
+  {
+   "texte": "Van Gogh a peint ses tournesols à Arles",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 265,
+ "pays": "co",
+ "relu": false,
+ "date": "2027-11-14"
+}

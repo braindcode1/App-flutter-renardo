@@ -1,0 +1,143 @@
+{
+ "id": "devoir-447",
+ "serie": "devoir",
+ "lecon": 447,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Je code un déplacement",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Je code un déplacement",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je code un déplacement.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 447,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour guider un robot sur un tapis quadrillé, on écrit un code : une suite de flèches.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 447
+   }
+  },
+  {
+   "texte": "Chaque flèche fait avancer d'une case. → veut dire « une case à droite »,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une case"
+    ]
+   }
+  },
+  {
+   "texte": "← « à gauche », ↑ « en haut » et ↓ « en bas ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 447,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : → → ↑ → veut dire : deux cases à droite, une en haut, une à droite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 447,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On lit les flèches de gauche à droite, comme une phrase, sans en oublier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "de gauche à droite"
+    ]
+   }
+  },
+  {
+   "texte": "En tout, le robot a fait 4 pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 447,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "S'il y a un obstacle, on le contourne : on choisit un autre chemin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "obstacle"
+    ]
+   }
+  },
+  {
+   "texte": "Le même départ et la même arrivée peuvent avoir plusieurs codes : → ↑ et ↑ → mènent à la même case.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "code",
+     "une case",
+     "de gauche à droite",
+     "obstacle",
+     "vérifier",
+     "retour"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 447,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-22"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-050",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 544,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Du besoin au croquis",
+ "badge": "Malik présente son cours",
+ "accroche": "Du besoin au croquis",
+ "pages": [
+  {
+   "texte": "Le besoin : aider des mésanges à trouver un abri pour leur nid.",
+   "dessin": {
+    "type": "image",
+    "src": 544
+   }
+  },
+  {
+   "texte": "Avant de fabriquer, on cherche plusieurs solutions.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs solutions",
+     "B"
+    ]
+   }
+  },
+  {
+   "texte": "Idée A : une boîte en bois au toit plat.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "B"
+    ]
+   }
+  },
+  {
+   "texte": "Un trou d'environ 3 centimètres suffit à une mésange.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 544,
+ "pays": "pw",
+ "relu": false,
+ "date": "2027-02-19"
+}

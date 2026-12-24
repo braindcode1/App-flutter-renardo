@@ -1,0 +1,45 @@
+{
+ "id": "com-230",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 173,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte tricolore",
+ "badge": "Mon jeu préféré",
+ "accroche": "Connais-tu la République ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La cocotte tricolore !",
+   "dessin": {
+    "type": "question",
+    "texte": "Connais-tu la République ?"
+   }
+  },
+  {
+   "texte": "Connais-tu la République ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La cocotte tricolore",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La cocotte tricolore",
+  "texte": "Connais-tu la République ?",
+  "kit": "drapeau-tricolore",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 173,
+ "pays": "de",
+ "relu": false,
+ "date": "2027-08-18"
+}

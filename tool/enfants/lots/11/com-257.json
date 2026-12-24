@@ -1,0 +1,52 @@
+{
+ "id": "com-257",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 484,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Mi día : ma journée",
+ "badge": "Noé présente son cours",
+ "accroche": "Mi día : ma journée",
+ "pages": [
+  {
+   "texte": "Pour raconter ta journée, commence par por la mañana (por la ma-gna-na), le matin.",
+   "dessin": {
+    "type": "image",
+    "src": 484
+   }
+  },
+  {
+   "texte": "Me levanto a las siete (mé lé-vann-to a las sié-té) : je me lève à sept heures.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me levanto a las siete"
+    ]
+   }
+  },
+  {
+   "texte": "Me ducho (dou-tcho) : je me douche.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me ducho"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on mange souvent plus tard qu'en France :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 484,
+ "pays": "gq",
+ "relu": false,
+ "date": "2027-09-14"
+}

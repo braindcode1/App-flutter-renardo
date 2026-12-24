@@ -1,0 +1,54 @@
+{
+ "id": "com-183",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 325,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les phases de la Lune",
+ "badge": "Lina présente son cours",
+ "accroche": "Les phases de la Lune",
+ "pages": [
+  {
+   "texte": "La Lune ne produit pas de lumière : elle est éclairée par le Soleil.",
+   "dessin": {
+    "type": "image",
+    "src": 325
+   }
+  },
+  {
+   "texte": "Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "D",
+     "C"
+    ]
+   }
+  },
+  {
+   "texte": "La Lune tourne autour de la Terre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tourne autour de la Terre",
+     "D"
+    ]
+   }
+  },
+  {
+   "texte": "La Lune montre toujours la même face à la Terre : depuis chez nous, on ne voit jamais sa face cachée.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 325,
+ "pays": "cd",
+ "relu": false,
+ "date": "2027-07-02"
+}

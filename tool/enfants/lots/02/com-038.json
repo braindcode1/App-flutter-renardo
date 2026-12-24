@@ -1,0 +1,43 @@
+{
+ "id": "com-038",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 379,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Comparer des prix",
+ "badge": "Tom présente son cours",
+ "accroche": "Comparer des prix",
+ "pages": [
+  {
+   "texte": "Un prix se dit en euros et en centimes : 1 euro = 100 centimes.",
+   "dessin": {
+    "type": "image",
+    "src": 379
+   }
+  },
+  {
+   "texte": "« 2 € 50 c » se lit « deux euros cinquante ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "euros"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe huit pièces en euros : 1, 2, 5, 10, 20 et 50 centimes, puis 1 euro et 2 euros.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 379,
+ "pays": "ve",
+ "relu": false,
+ "date": "2027-02-07"
+}

@@ -1,0 +1,153 @@
+{
+ "id": "devoir-121",
+ "serie": "devoir",
+ "lecon": 121,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Lire et rapprocher deux documents",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Lire et rapprocher deux documents",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Lire et rapprocher deux documents.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 121,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un document composite mêle plusieurs éléments : un titre,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 121
+   }
+  },
+  {
+   "texte": "un texte, une image avec sa légende, un schéma, un tableau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "texte",
+     "image",
+     "légende",
+     "schéma"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien le lire, on se demande d'abord quelle est sa nature (article,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nature"
+    ]
+   }
+  },
+  {
+   "texte": "carte, photo…) et sa source (d'où il vient).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "source"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi rapprocher deux documents de genres différents :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rapprocher deux documents"
+    ]
+   }
+  },
+  {
+   "texte": "par exemple, un article sur les abeilles et un schéma de la ruche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "schéma"
+    ]
+   }
+  },
+  {
+   "texte": "Le texte explique que les ouvrières fabriquent le miel ; le schéma montre où il est stocké : dans les alvéoles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "texte",
+     "schéma"
+    ]
+   }
+  },
+  {
+   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "c'est le petit texte qui explique l'image !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 121,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "document composite",
+     "titre",
+     "texte",
+     "image",
+     "légende",
+     "schéma"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 121,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-01"
+}

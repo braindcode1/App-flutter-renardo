@@ -1,0 +1,47 @@
+{
+ "id": "com-007",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 204,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Slovénie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Slovénie !",
+ "pages": [
+  {
+   "texte": "Capitale : Ljubljana. On y parle : slovène.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-si.webp",
+    "legende": "Slovénie"
+   }
+  },
+  {
+   "texte": "On y peint des façades de ruches.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ljubljana",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Potica, gâteau roulé aux noix.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Potica, gâteau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 204,
+ "pays": "si",
+ "relu": false,
+ "date": "2027-01-07"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-138",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 88,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "My house, my family",
+ "badge": "Emma présente son cours",
+ "accroche": "My house, my family",
+ "pages": [
+  {
+   "texte": "Les pièces de la maison : the kitchen (la cuisine),",
+   "dessin": {
+    "type": "image",
+    "src": 88
+   }
+  },
+  {
+   "texte": "the bedroom (la chambre), the living room (le salon).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "the bedroom",
+     "the living room"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire où l'on est : I'm in the kitchen. (je suis dans la cuisine).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "the kitchen",
+     "I'm in the kitchen."
+    ]
+   }
+  },
+  {
+   "texte": "Mum, c'est maman en Angleterre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 88,
+ "pays": "es",
+ "relu": false,
+ "date": "2027-05-18"
+}

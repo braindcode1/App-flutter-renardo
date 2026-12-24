@@ -1,0 +1,132 @@
+{
+ "id": "devoir-105",
+ "serie": "devoir",
+ "lecon": 105,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "J'écris ma première phrase",
+ "badge": "Mon devoir : Le français",
+ "accroche": "J'écris ma première phrase",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'écris ma première phrase.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 105,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Pour écrire une phrase, on peut partir d'un modèle : J'ai un chat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 105
+   }
+  },
+  {
+   "texte": "On garde le début et on change un mot : J'ai un vélo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "J'ai un vélo."
+    ]
+   }
+  },
+  {
+   "texte": "J'ai un ballon. On commence par une majuscule, on laisse un espace entre les mots, et on finit par un point.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "J'ai un ballon.",
+     "majuscule",
+     "espace",
+     "point"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant que tu écris, dis doucement ce que tu écris : cela t'aide à ne pas oublier de son.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dis"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, relis ta phrase avec un adulte pour vérifier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "relis"
+    ]
+   }
+  },
+  {
+   "texte": "On n'écrit pas toujours comme on parle : à l'oral,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "on dit souvent « j'ai pas », mais à l'écrit, on écrit « je n'ai pas ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 105,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "modèle",
+     "J'ai un chat.",
+     "J'ai un vélo.",
+     "J'ai un ballon.",
+     "majuscule",
+     "espace"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 105,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-15"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "devoir-129",
+ "serie": "devoir",
+ "lecon": 129,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Ajouter et retirer",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Ajouter et retirer",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ajouter et retirer.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 129,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Ajouter, c'est mettre ensemble : 5 + 3 = 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 = 8"
+    ]
+   }
+  },
+  {
+   "texte": "Retirer, c'est enlever : 8 - 3 = 5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "8 - 3 = 5"
+    ]
+   }
+  },
+  {
+   "texte": "La soustraction défait l'addition : si 32 + 15 = 47, alors 47 - 15 = 32.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "32 + 15 = 47",
+     "47 - 15 = 32"
+    ]
+   }
+  },
+  {
+   "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 + 5 = 5"
+    ]
+   }
+  },
+  {
+   "texte": "Mais dans une soustraction, si !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 129,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le signe = veut dire « vaut autant que » : on le met seulement entre deux choses égales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "="
+    ]
+   }
+  },
+  {
+   "texte": "Il faut connaître par cœur les compléments à 10 : 7 + 3, 6 + 4, 8 + 2…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "compléments à 10"
+    ]
+   }
+  },
+  {
+   "texte": "Le signe = a été inventé en 1557 par un savant gallois : deux traits pareils, « rien n'est plus égal ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ajouter",
+     "Retirer",
+     "=",
+     "compléments à 10"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 129,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-09"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-485",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 147,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Besoin ou envie ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "On peut s'en passer ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Besoin ou envie ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "On peut s'en passer ?"
+   }
+  },
+  {
+   "texte": "On peut s'en passer ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Besoin ou envie ?",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Besoin ou envie ?",
+  "texte": "On peut s'en passer ?",
+  "kit": "besoin-envie",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 147,
+ "pays": "za",
+ "relu": false,
+ "date": "2028-04-29"
+}

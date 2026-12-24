@@ -1,0 +1,136 @@
+{
+ "id": "devoir-055",
+ "serie": "devoir",
+ "lecon": 55,
+ "matiere": "histoire",
+ "eleve": "fatou",
+ "titre": "Paysans, villes et Église",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Paysans, villes et Église",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Paysans, villes et Église.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 55,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "La plupart des gens sont paysans :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 55
+   }
+  },
+  {
+   "texte": "leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 55,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans les villes, on trouve des marchés, des foires et des artisans : forgerons, cordonniers, tisserands.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "villes",
+     "marchés",
+     "foires",
+     "artisans"
+    ]
+   }
+  },
+  {
+   "texte": "L'Église encadre toute la vie, dans la paroisse, du baptême à l'enterrement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Église",
+     "paroisse"
+    ]
+   }
+  },
+  {
+   "texte": "Elle aide les pauvres, soigne les malades et enseigne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 55,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les moines vivent dans des abbayes, comme celle de Cluny.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "abbayes",
+     "Cluny"
+    ]
+   }
+  },
+  {
+   "texte": "La dîme était une part des récoltes, environ un dixième, que les paysans donnaient à l'Église.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "paysans",
+     "villes",
+     "marchés",
+     "foires",
+     "artisans",
+     "Église"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 55,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-24"
+}

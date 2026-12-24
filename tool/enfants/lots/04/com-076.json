@@ -1,0 +1,45 @@
+{
+ "id": "com-076",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 47,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La frise de la Révolution",
+ "badge": "Mon jeu préféré",
+ "accroche": "Remets 1789 en ordre",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La frise de la Révolution !",
+   "dessin": {
+    "type": "question",
+    "texte": "Remets 1789 en ordre"
+   }
+  },
+  {
+   "texte": "Remets 1789 en ordre. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La frise de la Révolution",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La frise de la Révolution",
+  "texte": "Remets 1789 en ordre",
+  "kit": "doleances",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 47,
+ "pays": "bb",
+ "relu": false,
+ "date": "2027-03-17"
+}

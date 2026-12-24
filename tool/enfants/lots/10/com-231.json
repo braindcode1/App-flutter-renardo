@@ -1,0 +1,47 @@
+{
+ "id": "com-231",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 470,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Madagascar",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Madagascar !",
+ "pages": [
+  {
+   "texte": "Capitale : Antananarivo. On y parle : malgache, français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-mg.webp",
+    "legende": "Madagascar"
+   }
+  },
+  {
+   "texte": "On invite les ancêtres à la fête.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Antananarivo",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Romazava, bouillon de brèdes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Romazava,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 470,
+ "pays": "mg",
+ "relu": false,
+ "date": "2027-08-19"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "com-325",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 76,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Athènes et la démocratie",
+ "badge": "Hugo présente son cours",
+ "accroche": "Athènes et la démocratie",
+ "pages": [
+  {
+   "texte": "Au Ve siècle avant Jésus-Christ, Athènes est très puissante, sous Périclès, et domine d'autres cités.",
+   "dessin": {
+    "type": "image",
+    "src": 76
+   }
+  },
+  {
+   "texte": "Elle est une démocratie : le pouvoir appartient au peuple des citoyens.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "démocratie",
+     "citoyens"
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 76,
+ "pays": "li",
+ "relu": false,
+ "date": "2027-11-21"
+}

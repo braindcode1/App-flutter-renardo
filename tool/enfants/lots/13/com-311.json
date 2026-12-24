@@ -1,0 +1,52 @@
+{
+ "id": "com-311",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 521,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Masse et volume selon le matériau",
+ "badge": "Adam présente son cours",
+ "accroche": "Masse et volume selon le matériau",
+ "pages": [
+  {
+   "texte": "Voici trois cubes identiques de 2 cm d'arête.",
+   "dessin": {
+    "type": "image",
+    "src": 521
+   }
+  },
+  {
+   "texte": "Ils ont le même volume : 2 × 2 × 2 = 8 cm³.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 × 2 × 2 = 8"
+    ]
+   }
+  },
+  {
+   "texte": "Mais leur masse est très différente !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "masse"
+    ]
+   }
+  },
+  {
+   "texte": "« Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 521,
+ "pays": "sc",
+ "relu": false,
+ "date": "2027-11-07"
+}

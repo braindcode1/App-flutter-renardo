@@ -1,0 +1,155 @@
+{
+ "id": "devoir-331",
+ "serie": "devoir",
+ "lecon": 331,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "Les satellites et les robots de l'espace",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les satellites et les robots de l'espace",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les satellites et les robots de l'espace.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 331,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Un satellite est un objet qui tourne autour d'une planète.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 331
+   }
+  },
+  {
+   "texte": "La Lune est le satellite naturel de la Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "satellite",
+     "Lune"
+    ]
+   }
+  },
+  {
+   "texte": "Les humains ont aussi lancé des milliers de satellites artificiels.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "satellite",
+     "satellites artificiels"
+    ]
+   }
+  },
+  {
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et des images de télévision,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "météo"
+    ]
+   }
+  },
+  {
+   "texte": "à se repérer sur une carte ou à surveiller les forêts et les glaces.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 331,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour aller plus loin, on envoie des sondes spatiales : ce sont des robots sans personne à bord.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sondes spatiales"
+    ]
+   }
+  },
+  {
+   "texte": "Des sondes ont visité toutes les planètes du système solaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 331,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Elle continue de voyager loin du Soleil.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 331,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "satellite",
+     "Lune",
+     "satellites artificiels",
+     "météo",
+     "sondes spatiales",
+     "Mars"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 331,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-27"
+}

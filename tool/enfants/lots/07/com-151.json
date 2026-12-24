@@ -1,0 +1,54 @@
+{
+ "id": "com-151",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 515,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "La masse se conserve",
+ "badge": "Adam présente son cours",
+ "accroche": "La masse se conserve",
+ "pages": [
+  {
+   "texte": "Je pèse un verre d'eau, une cuillère et une coupelle de sel, tout ensemble.",
+   "dessin": {
+    "type": "image",
+    "src": 515
+   }
+  },
+  {
+   "texte": "La balance affiche par exemple 460 g.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "460 g"
+    ]
+   }
+  },
+  {
+   "texte": "Je verse le sel dans l'eau et je remue.",
+   "dessin": {
+    "type": "image",
+    "src": 515,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le savant français Antoine Lavoisier, au XVIIIe siècle, est célèbre",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 515,
+ "pays": "eg",
+ "relu": false,
+ "date": "2027-05-31"
+}

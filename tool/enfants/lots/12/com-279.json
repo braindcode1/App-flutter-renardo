@@ -1,0 +1,45 @@
+{
+ "id": "com-279",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 383,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "De quoi c'est fait ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Touche la matière",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : De quoi c'est fait ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Touche la matière"
+   }
+  },
+  {
+   "texte": "Touche la matière. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "De quoi c'est fait ?",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "De quoi c'est fait ?",
+  "texte": "Touche la matière",
+  "kit": "matieres-objets",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 383,
+ "pays": "ga",
+ "relu": false,
+ "date": "2027-10-06"
+}

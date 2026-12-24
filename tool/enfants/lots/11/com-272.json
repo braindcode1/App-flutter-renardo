@@ -1,0 +1,45 @@
+{
+ "id": "com-272",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 264,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le puzzle de la grotte",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une peinture en morceaux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le puzzle de la grotte !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une peinture en morceaux"
+   }
+  },
+  {
+   "texte": "Une peinture en morceaux. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le puzzle de la grotte",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le puzzle de la grotte",
+  "texte": "Une peinture en morceaux",
+  "kit": "grotte-peinte",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 264,
+ "pays": "mt",
+ "relu": false,
+ "date": "2027-09-29"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-444",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 442,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Je me repère sur un quadrillage",
+ "badge": "Jade présente son cours",
+ "accroche": "Je me repère sur un quadrillage",
+ "pages": [
+  {
+   "texte": "Un quadrillage est une grille faite de cases.",
+   "dessin": {
+    "type": "image",
+    "src": 442
+   }
+  },
+  {
+   "texte": "Les cases rangées de gauche à droite forment une ligne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ligne"
+    ]
+   }
+  },
+  {
+   "texte": "Les cases rangées de bas en haut forment une colonne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "colonne"
+    ]
+   }
+  },
+  {
+   "texte": "À la bataille navale, les joueurs utilisent aussi une lettre et un numéro pour désigner une case.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 442,
+ "pays": "uz",
+ "relu": false,
+ "date": "2028-03-19"
+}

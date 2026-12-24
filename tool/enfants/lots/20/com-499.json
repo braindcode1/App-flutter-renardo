@@ -1,0 +1,45 @@
+{
+ "id": "com-499",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 385,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le stand de la kermesse",
+ "badge": "Mon jeu préféré",
+ "accroche": "Vends, rends la monnaie, compte",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le stand de la kermesse !",
+   "dessin": {
+    "type": "question",
+    "texte": "Vends, rends la monnaie, compte"
+   }
+  },
+  {
+   "texte": "Vends, rends la monnaie, compte. On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le stand de la kermesse",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le stand de la kermesse",
+  "texte": "Vends, rends la monnaie, compte",
+  "kit": "kermesse-ecole",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 385,
+ "pays": "pt",
+ "relu": false,
+ "date": "2028-05-13"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "devoir-282",
+ "serie": "devoir",
+ "lecon": 282,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "La pile et l'ampoule",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "La pile et l'ampoule",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La pile et l'ampoule.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 282,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Une pile est une petite réserve d'électricité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 282
+   }
+  },
+  {
+   "texte": "La pile plate a deux bornes : deux lamelles de métal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile",
+     "bornes"
+    ]
+   }
+  },
+  {
+   "texte": "La lamelle courte est la borne +, la longue est la borne −.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "+",
+     "−"
+    ]
+   }
+  },
+  {
+   "texte": "L'ampoule a deux contacts : le culot, la partie en métal sur le côté,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ampoule",
+     "culot"
+    ]
+   }
+  },
+  {
+   "texte": "et le plot, le petit bout de métal tout en bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plot"
+    ]
+   }
+  },
+  {
+   "texte": "À l'intérieur, un fil très fin, le filament, chauffe et brille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "filament"
+    ]
+   }
+  },
+  {
+   "texte": "Pour allumer l'ampoule, une borne de la pile doit toucher le culot et l'autre borne doit toucher le plot.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile",
+     "ampoule",
+     "culot",
+     "plot"
+    ]
+   }
+  },
+  {
+   "texte": "La pile a été inventée vers 1800 par le savant italien Alessandro Volta.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Le « volt », l'unité qui mesure la force d'une pile, porte son nom.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 282,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile",
+     "bornes",
+     "+",
+     "−",
+     "ampoule",
+     "culot"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 282,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-09"
+}

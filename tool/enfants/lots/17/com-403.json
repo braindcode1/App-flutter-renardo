@@ -1,0 +1,54 @@
+{
+ "id": "com-403",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 539,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Le climat change : s'adapter",
+ "badge": "Jade présente son cours",
+ "accroche": "Le climat change : s'adapter",
+ "pages": [
+  {
+   "texte": "Depuis plus d'un siècle, la température moyenne de la Terre augmente.",
+   "dessin": {
+    "type": "image",
+    "src": 539
+   }
+  },
+  {
+   "texte": "La cause principale : les gaz à effet de serre rejetés par nos activités,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gaz à effet de serre"
+    ]
+   }
+  },
+  {
+   "texte": "surtout quand on brûle du charbon, du pétrole et du gaz.",
+   "dessin": {
+    "type": "image",
+    "src": 539,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Un arbre rafraîchit de deux façons : il fait de l'ombre,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 539,
+ "pays": "be",
+ "relu": false,
+ "date": "2028-02-07"
+}

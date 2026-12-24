@@ -1,0 +1,45 @@
+{
+ "id": "com-300",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 117,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le robot et ses sens",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un capteur, une mesure",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le robot et ses sens !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un capteur, une mesure"
+   }
+  },
+  {
+   "texte": "Un capteur, une mesure. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le robot et ses sens",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le robot et ses sens",
+  "texte": "Un capteur, une mesure",
+  "kit": "capteurs-robot",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 117,
+ "pays": "sk",
+ "relu": false,
+ "date": "2027-10-27"
+}

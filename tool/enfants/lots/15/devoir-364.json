@@ -1,0 +1,153 @@
+{
+ "id": "devoir-364",
+ "serie": "devoir",
+ "lecon": 364,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Je lis bien la consigne",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je lis bien la consigne",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je lis bien la consigne.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 364,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Une consigne dit ce que je dois faire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 364
+   }
+  },
+  {
+   "texte": "Je la lis en entier, parfois deux fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en entier"
+    ]
+   }
+  },
+  {
+   "texte": "Je cherche d'abord le verbe d'action : entoure, souligne, relie, colorie, écris, calcule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "verbe d'action"
+    ]
+   }
+  },
+  {
+   "texte": "Puis je repère les mots importants : « Entoure en rouge les noms » ne veut pas dire « Souligne tous les mots » !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mots importants"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il y a deux actions : « Lis le texte",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 364,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "puis réponds aux questions. » Je peux redire la consigne avec mes mots pour vérifier que j'ai compris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "consigne",
+     "avec mes mots"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je relis la consigne et je contrôle mon travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "consigne",
+     "relis"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les consignes, le verbe est souvent conjugué à l'impératif : « entoure », « relie », « écris ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Ce mode sert à donner un ordre ou un conseil.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 364,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "consigne",
+     "en entier",
+     "verbe d'action",
+     "mots importants",
+     "avec mes mots",
+     "relis"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 364,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-30"
+}

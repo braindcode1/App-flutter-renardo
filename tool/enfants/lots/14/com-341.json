@@ -1,0 +1,55 @@
+{
+ "id": "com-341",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 603,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Couplet et refrain",
+ "badge": "Tom présente son cours",
+ "accroche": "Couplet et refrain",
+ "pages": [
+  {
+   "texte": "Beaucoup de chansons sont construites comme une ronde.",
+   "dessin": {
+    "type": "image",
+    "src": 603
+   }
+  },
+  {
+   "texte": "Le refrain est la partie qui revient : mêmes paroles, même musique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "refrain",
+     "revient"
+    ]
+   }
+  },
+  {
+   "texte": "C'est souvent le morceau qu'on retient en premier !",
+   "dessin": {
+    "type": "image",
+    "src": 603,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le vrai pont d'Avignon, le pont Saint-Bénézet,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 603,
+ "pays": "vc",
+ "relu": false,
+ "date": "2027-12-07"
+}

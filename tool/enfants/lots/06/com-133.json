@@ -1,0 +1,47 @@
+{
+ "id": "com-133",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 120,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Sri Lanka",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Sri Lanka !",
+ "pages": [
+  {
+   "texte": "Capitale : Sri Jayawardenepura Kotte. On y parle : cingalais, tamoul.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-lk.webp",
+    "legende": "Sri Lanka"
+   }
+  },
+  {
+   "texte": "Son thé est célèbre dans le monde entier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sri Jayawardenepura Kotte",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Riz et currys.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Riz et currys"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 120,
+ "pays": "lk",
+ "relu": false,
+ "date": "2027-05-13"
+}

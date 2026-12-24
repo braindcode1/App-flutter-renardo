@@ -1,0 +1,45 @@
+{
+ "id": "com-317",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 406,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le voyage de la pomme",
+ "badge": "Mon jeu préféré",
+ "accroche": "Dans ton corps, tout droit !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le voyage de la pomme !",
+   "dessin": {
+    "type": "question",
+    "texte": "Dans ton corps, tout droit !"
+   }
+  },
+  {
+   "texte": "Dans ton corps, tout droit ! On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le voyage de la pomme",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le voyage de la pomme",
+  "texte": "Dans ton corps, tout droit !",
+  "kit": "voyage-pomme",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 406,
+ "pays": "pl",
+ "relu": false,
+ "date": "2027-11-13"
+}

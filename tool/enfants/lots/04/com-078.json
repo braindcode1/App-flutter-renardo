@@ -1,0 +1,52 @@
+{
+ "id": "com-078",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 391,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Goûter avec les cinq sens",
+ "badge": "Aya présente son cours",
+ "accroche": "Goûter avec les cinq sens",
+ "pages": [
+  {
+   "texte": "Quand on mange, on utilise ses cinq sens.",
+   "dessin": {
+    "type": "image",
+    "src": 391
+   }
+  },
+  {
+   "texte": "Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vue"
+    ]
+   }
+  },
+  {
+   "texte": "Le toucher : sa peau est lisse et ferme.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toucher"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 391,
+ "pays": "pg",
+ "relu": false,
+ "date": "2027-03-19"
+}

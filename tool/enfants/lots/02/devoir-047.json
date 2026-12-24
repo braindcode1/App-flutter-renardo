@@ -1,0 +1,123 @@
+{
+ "id": "devoir-047",
+ "serie": "devoir",
+ "lecon": 47,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les traces du passé",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Les traces du passé",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les traces du passé.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 47,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Le passé laisse des traces : des fossiles, des ossements, des grottes peintes, des ruines, des monuments,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 47
+   }
+  },
+  {
+   "texte": "des objets, des écrits, des images, des œuvres d'art et les témoignages des personnes âgées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "objets",
+     "écrits",
+     "images",
+     "œuvres d'art"
+    ]
+   }
+  },
+  {
+   "texte": "L'archéologue fouille la terre pour retrouver des objets anciens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "objets",
+     "archéologue"
+    ]
+   }
+  },
+  {
+   "texte": "L'historien ou l'historienne étudie les traces pour raconter le passé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "traces",
+     "historien",
+     "historienne"
+    ]
+   }
+  },
+  {
+   "texte": "L'archiviste garde et range les vieux documents.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "archiviste"
+    ]
+   }
+  },
+  {
+   "texte": "Un archéologue fouille très doucement, avec un petit pinceau, pour ne rien abîmer.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "traces",
+     "fossiles",
+     "ossements",
+     "grottes",
+     "ruines",
+     "monuments"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 47,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-16"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-015",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 588,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Je prépare mon entrée en 6e",
+ "badge": "Mei présente son cours",
+ "accroche": "Je prépare mon entrée en 6e",
+ "pages": [
+  {
+   "texte": "En sixième, tu entres au collège.",
+   "dessin": {
+    "type": "image",
+    "src": 588
+   }
+  },
+  {
+   "texte": "Qu'est-ce qui change ? Tu as plusieurs professeurs, un par matière ou presque.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs professeurs"
+    ]
+   }
+  },
+  {
+   "texte": "Tu changes souvent de salle.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "salle"
+    ]
+   }
+  },
+  {
+   "texte": "La sixième appartient au même cycle que le CM1 et le CM2 : le cycle 3.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 588,
+ "pays": "cm",
+ "relu": false,
+ "date": "2027-01-15"
+}

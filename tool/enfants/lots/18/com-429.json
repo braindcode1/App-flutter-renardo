@@ -1,0 +1,45 @@
+{
+ "id": "com-429",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 441,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le facteur du quartier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Porte la lettre à temps",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le facteur du quartier !",
+   "dessin": {
+    "type": "question",
+    "texte": "Porte la lettre à temps"
+   }
+  },
+  {
+   "texte": "Porte la lettre à temps. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le facteur du quartier",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le facteur du quartier",
+  "texte": "Porte la lettre à temps",
+  "kit": "facteur-quartier",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 441,
+ "pays": "tz",
+ "relu": false,
+ "date": "2028-03-04"
+}

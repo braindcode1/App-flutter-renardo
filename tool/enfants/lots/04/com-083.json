@@ -1,0 +1,45 @@
+{
+ "id": "com-083",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 166,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La machine à voyager",
+ "badge": "Mon jeu préféré",
+ "accroche": "Place les grands moments",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La machine à voyager !",
+   "dessin": {
+    "type": "question",
+    "texte": "Place les grands moments"
+   }
+  },
+  {
+   "texte": "Place les grands moments. On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La machine à voyager",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La machine à voyager",
+  "texte": "Place les grands moments",
+  "kit": "machine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 166,
+ "pays": "cf",
+ "relu": false,
+ "date": "2027-03-24"
+}

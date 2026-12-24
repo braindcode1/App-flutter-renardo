@@ -1,0 +1,47 @@
+{
+ "id": "com-021",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 610,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Guatemala",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Guatemala !",
+ "pages": [
+  {
+   "texte": "Capitale : Guatemala. On y parle : espagnol et langues mayas.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gt.webp",
+    "legende": "Guatemala"
+   }
+  },
+  {
+   "texte": "Ses tissages mayas ont mille couleurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Guatemala",
+     "Amérique centrale"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pepián, ragoût épicé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pepián, ragoût épicé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 610,
+ "pays": "gt",
+ "relu": false,
+ "date": "2027-01-21"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-290",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 533,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Pourquoi ici et pas ailleurs ?",
+ "badge": "Jade présente son cours",
+ "accroche": "Pourquoi ici et pas ailleurs ?",
+ "pages": [
+  {
+   "texte": "Pourquoi les humains se sont-ils installés ici plutôt qu'ailleurs ?",
+   "dessin": {
+    "type": "image",
+    "src": 533
+   }
+  },
+  {
+   "texte": "Il y a plusieurs raisons. D'abord, la nature.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nature"
+    ]
+   }
+  },
+  {
+   "texte": "Une plaine avec de l'eau et une terre fertile permet de cultiver, comme le delta du Nil, en Égypte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "delta du Nil",
+     "delta"
+    ]
+   }
+  },
+  {
+   "texte": "En Égypte, presque tous les habitants vivent près du Nil.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 533,
+ "pays": "za",
+ "relu": false,
+ "date": "2027-10-17"
+}

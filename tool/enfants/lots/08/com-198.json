@@ -1,0 +1,45 @@
+{
+ "id": "com-198",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 252,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Flotte ou coule ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Devine, puis essaie vraiment",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Flotte ou coule ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Devine, puis essaie vraiment"
+   }
+  },
+  {
+   "texte": "Devine, puis essaie vraiment. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Flotte ou coule ?",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Flotte ou coule ?",
+  "texte": "Devine, puis essaie vraiment",
+  "kit": "flotte-coule",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 252,
+ "pays": "uy",
+ "relu": false,
+ "date": "2027-07-17"
+}

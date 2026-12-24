@@ -1,0 +1,52 @@
+{
+ "id": "com-277",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 70,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Une humanité plurielle",
+ "badge": "Hugo présente son cours",
+ "accroche": "Une humanité plurielle",
+ "pages": [
+  {
+   "texte": "Les premiers humains apparaissent en Afrique.",
+   "dessin": {
+    "type": "image",
+    "src": 70
+   }
+  },
+  {
+   "texte": "Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "migrations"
+    ]
+   }
+  },
+  {
+   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plurielle"
+    ]
+   }
+  },
+  {
+   "texte": "Néandertal et Homo sapiens ont vécu à la même époque :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 70,
+ "pays": "zm",
+ "relu": false,
+ "date": "2027-10-04"
+}

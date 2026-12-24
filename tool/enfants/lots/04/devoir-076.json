@@ -1,0 +1,131 @@
+{
+ "id": "devoir-076",
+ "serie": "devoir",
+ "lecon": 76,
+ "matiere": "histoire",
+ "eleve": "fatou",
+ "titre": "Athènes et la démocratie",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Athènes et la démocratie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Athènes et la démocratie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 76,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Au Ve siècle avant Jésus-Christ, Athènes est très puissante, sous Périclès, et domine d'autres cités.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 76
+   }
+  },
+  {
+   "texte": "Elle est une démocratie : le pouvoir appartient au peuple des citoyens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "démocratie",
+     "citoyens"
+    ]
+   }
+  },
+  {
+   "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droits",
+     "Assemblée"
+    ]
+   }
+  },
+  {
+   "texte": "et décider de la paix ou de la guerre ; être tiré au sort pour juger ou gouverner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 76,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Il a aussi des devoirs : défendre la cité et participer aux fêtes religieuses.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "devoirs"
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'agora, on se rencontre et on discute.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "agora"
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Athènes",
+     "Périclès",
+     "démocratie",
+     "citoyens",
+     "droits",
+     "Assemblée"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 76,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-17"
+}

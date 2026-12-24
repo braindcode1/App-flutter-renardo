@@ -1,0 +1,54 @@
+{
+ "id": "com-421",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 295,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Concevoir un objet : du croquis au prototype",
+ "badge": "Malik présente son cours",
+ "accroche": "Concevoir un objet : du croquis au prototype",
+ "pages": [
+  {
+   "texte": "Avant de fabriquer un objet, on part d'un besoin : par exemple, nourrir les oiseaux en hiver.",
+   "dessin": {
+    "type": "image",
+    "src": 295
+   }
+  },
+  {
+   "texte": "On écrit ensuite un cahier des charges : la liste de ce que l'objet doit faire",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cahier des charges"
+    ]
+   }
+  },
+  {
+   "texte": "et de ses contraintes (résister à la pluie, être solide, ne pas coûter cher).",
+   "dessin": {
+    "type": "image",
+    "src": 295,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "La bande auto-agrippante a été inventée par un ingénieur suisse, Georges de Mestral,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 295,
+ "pays": "il",
+ "relu": false,
+ "date": "2028-02-25"
+}

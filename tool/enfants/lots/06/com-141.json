@@ -1,0 +1,46 @@
+{
+ "id": "com-141",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 109,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Mots de sens proche et expressions",
+ "badge": "Léo présente son cours",
+ "accroche": "Mots de sens proche et expressions",
+ "pages": [
+  {
+   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche,",
+   "dessin": {
+    "type": "image",
+    "src": 109
+   }
+  },
+  {
+   "texte": "un synonyme : la voiture, l'automobile, le véhicule.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "synonyme",
+     "voiture",
+     "automobile",
+     "véhicule"
+    ]
+   }
+  },
+  {
+   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 109,
+ "pays": "ws",
+ "relu": false,
+ "date": "2027-05-21"
+}

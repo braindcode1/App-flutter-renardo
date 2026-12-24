@@ -1,0 +1,47 @@
+{
+ "id": "com-252",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 456,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Allemagne",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Allemagne !",
+ "pages": [
+  {
+   "texte": "Capitale : Berlin. On y parle : allemand.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-de.webp",
+    "legende": "Allemagne"
+   }
+  },
+  {
+   "texte": "Bach, Beethoven et les frères Grimm y sont nés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Berlin",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Bretzels et saucisses.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bretzels et saucisses"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 456,
+ "pays": "de",
+ "relu": false,
+ "date": "2027-09-09"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "com-283",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 151,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les tableaux et les diagrammes",
+ "badge": "Jade présente son cours",
+ "accroche": "Les tableaux et les diagrammes",
+ "pages": [
+  {
+   "texte": "Pour présenter des données, on peut faire un tableau : des lignes et des colonnes.",
+   "dessin": {
+    "type": "image",
+    "src": 151
+   }
+  },
+  {
+   "texte": "Dans un tableau à double entrée, on lit une case au croisement d'une ligne et d'une colonne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tableau",
+     "tableau à double entrée"
+    ]
+   }
+  },
+  {
+   "texte": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 151,
+ "pays": "ml",
+ "relu": false,
+ "date": "2027-10-10"
+}

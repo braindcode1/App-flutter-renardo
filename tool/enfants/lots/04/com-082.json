@@ -1,0 +1,53 @@
+{
+ "id": "com-082",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 513,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "La balance et la tare",
+ "badge": "Chloé présente son cours",
+ "accroche": "La balance et la tare",
+ "pages": [
+  {
+   "texte": "Avec une balance à plateaux, je compare deux objets : le plateau du plus lourd descend.",
+   "dessin": {
+    "type": "image",
+    "src": 513
+   }
+  },
+  {
+   "texte": "Si les plateaux restent à la même hauteur, il y a équilibre : les masses sont égales.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équilibre"
+    ]
+   }
+  },
+  {
+   "texte": "Pour connaître une masse, je pose des masses marquées de l'autre côté, jusqu'à l'équilibre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équilibre",
+     "masses marquées"
+    ]
+   }
+  },
+  {
+   "texte": "La balance à plateaux est un instrument très ancien :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 513,
+ "pays": "zm",
+ "relu": false,
+ "date": "2027-03-23"
+}

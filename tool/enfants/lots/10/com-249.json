@@ -1,0 +1,56 @@
+{
+ "id": "com-249",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 22,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "J'imagine un personnage",
+ "badge": "Zoé présente son cours",
+ "accroche": "J'imagine un personnage",
+ "pages": [
+  {
+   "texte": "Un bon personnage a un nom, une apparence, un caractère et un rêve.",
+   "dessin": {
+    "type": "image",
+    "src": 22
+   }
+  },
+  {
+   "texte": "L'IA peut te poser des questions pour t'aider à l'imaginer : que mange-t-il ? de quoi a-t-il peur ?",
+   "dessin": {
+    "type": "image",
+    "src": 22,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Mais c'est toi qui décides de tout, et c'est toi qui le dessines !",
+   "dessin": {
+    "type": "image",
+    "src": 22,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Riko a été imaginé avec ses lunettes, son sweat vert",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 22,
+ "pays": "uz",
+ "relu": false,
+ "date": "2027-09-06"
+}

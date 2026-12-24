@@ -1,0 +1,56 @@
+{
+ "id": "com-312",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 534,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Habiter une métropole",
+ "badge": "Nathan présente son cours",
+ "accroche": "Habiter une métropole",
+ "pages": [
+  {
+   "texte": "Une métropole est une très grande ville qui commande et attire :",
+   "dessin": {
+    "type": "image",
+    "src": 534
+   }
+  },
+  {
+   "texte": "sièges d'entreprises, universités, grands hôpitaux, musées, aéroport.",
+   "dessin": {
+    "type": "image",
+    "src": 534,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Vue d'en haut, on distingue plusieurs espaces.",
+   "dessin": {
+    "type": "image",
+    "src": 534,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, près de la moitié des humains vivent dans des villes.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 534,
+ "pays": "gn",
+ "relu": false,
+ "date": "2027-11-08"
+}

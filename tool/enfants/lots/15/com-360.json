@@ -1,0 +1,52 @@
+{
+ "id": "com-360",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 604,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je découvre la batterie",
+ "badge": "Priya présente son cours",
+ "accroche": "Je découvre la batterie",
+ "pages": [
+  {
+   "texte": "La batterie réunit plusieurs instruments à percussion, joués par une seule personne assise.",
+   "dessin": {
+    "type": "image",
+    "src": 604
+   }
+  },
+  {
+   "texte": "La grosse caisse, posée au sol, fait un son grave : « poum ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grosse caisse"
+    ]
+   }
+  },
+  {
+   "texte": "On la frappe avec une pédale, au pied.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pédale"
+    ]
+   }
+  },
+  {
+   "texte": "La batterie est née vers 1900 aux États-Unis :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 604,
+ "pays": "tl",
+ "relu": false,
+ "date": "2027-12-26"
+}

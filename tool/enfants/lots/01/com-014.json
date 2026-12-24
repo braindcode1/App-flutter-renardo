@@ -1,0 +1,47 @@
+{
+ "id": "com-014",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 407,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Chypre",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Chypre !",
+ "pages": [
+  {
+   "texte": "Capitale : Nicosie. On y parle : grec, turc.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cy.webp",
+    "legende": "Chypre"
+   }
+  },
+  {
+   "texte": "Selon le mythe, Aphrodite y est née.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Nicosie",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Halloumi, fromage grillé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Halloumi, fromage grillé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 407,
+ "pays": "cy",
+ "relu": false,
+ "date": "2027-01-14"
+}

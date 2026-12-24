@@ -1,0 +1,146 @@
+{
+ "id": "devoir-454",
+ "serie": "devoir",
+ "lecon": 454,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Heures et minutes : calculer des durées",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Heures et minutes : calculer des durées",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Heures et minutes : calculer des durées.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le train part à 9 h 45 et arrive à 11 h 20.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 454
+   }
+  },
+  {
+   "texte": "Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "durée",
+     "bonds"
+    ]
+   }
+  },
+  {
+   "texte": "De 9 h 45 à 10 h : 15 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En tout : 1 h et 15 + 20 = 35 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "15 + 20 = 35"
+    ]
+   }
+  },
+  {
+   "texte": "Le voyage dure 1 h 35. Pour trouver l'heure de fin, j'ajoute la durée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "durée",
+     "1 h 35",
+     "heure de fin"
+    ]
+   }
+  },
+  {
+   "texte": "Un train part à 14 h 50 et roule 35 minutes : 10 minutes pour aller à 15 h, puis encore 25 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "durée",
+     "bonds",
+     "1 h 35",
+     "heure de fin",
+     "15 h 25",
+     "heure de début"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 454,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-29"
+}

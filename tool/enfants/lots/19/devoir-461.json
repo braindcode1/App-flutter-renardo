@@ -1,0 +1,151 @@
+{
+ "id": "devoir-461",
+ "serie": "devoir",
+ "lecon": 461,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Milliards et grands nombres",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Milliards et grands nombres",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Milliards et grands nombres.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 461,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Après la classe des millions vient la classe des milliards.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 461
+   }
+  },
+  {
+   "texte": "Un milliard, c'est mille millions : 1 000 000 000, un 1 suivi de 9 zéros.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 000 000 000"
+    ]
+   }
+  },
+  {
+   "texte": "Pour lire un grand nombre, je sépare les chiffres par paquets de trois en partant de la droite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "par paquets de trois"
+    ]
+   }
+  },
+  {
+   "texte": "3 472 050 000 se lit « 3 milliards 472 millions 50 mille ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milliards",
+     "3 milliards"
+    ]
+   }
+  },
+  {
+   "texte": "Souvent, on n'a pas besoin de tous les chiffres : on arrondit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "arrondit"
+    ]
+   }
+  },
+  {
+   "texte": "Pour arrondir au milliard, je regarde le chiffre des centaines de millions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centaines de millions"
+    ]
+   }
+  },
+  {
+   "texte": "S'il vaut 0, 1, 2, 3 ou 4, je garde le milliard : 3 472 050 000 est proche de 3 milliards.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milliards",
+     "3 milliards"
+    ]
+   }
+  },
+  {
+   "texte": "Un milliard de secondes, c'est presque 32 ans !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Un million de secondes, c'est moins de 12 jours.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 461,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milliards",
+     "1 000 000 000",
+     "par paquets de trois",
+     "arrondit",
+     "centaines de millions",
+     "3 milliards"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 461,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-05"
+}

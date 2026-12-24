@@ -1,0 +1,56 @@
+{
+ "id": "com-368",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 217,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Solide, liquide ou gaz ?",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Solide, liquide ou gaz ?",
+ "pages": [
+  {
+   "texte": "La matière peut être solide, liquide ou gazeuse.",
+   "dessin": {
+    "type": "image",
+    "src": 217
+   }
+  },
+  {
+   "texte": "Un solide garde sa forme : une pierre, un glaçon, une cuillère.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "solide",
+     "solide",
+     "solide"
+    ]
+   }
+  },
+  {
+   "texte": "On peut le prendre dans la main.",
+   "dessin": {
+    "type": "image",
+    "src": 217,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Il existe un métal liquide : le mercure.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 217,
+ "pays": "cl",
+ "relu": false,
+ "date": "2028-01-03"
+}

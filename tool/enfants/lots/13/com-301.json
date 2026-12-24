@@ -1,0 +1,47 @@
+{
+ "id": "com-301",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 8,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Sénégal",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Sénégal !",
+ "pages": [
+  {
+   "texte": "Capitale : Dakar. On y parle : français, wolof.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sn.webp",
+    "legende": "Sénégal"
+   }
+  },
+  {
+   "texte": "La lutte y est aussi aimée que le football.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Dakar",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Thiéboudiène, riz au poisson.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Thiéboudiène,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 8,
+ "pays": "sn",
+ "relu": false,
+ "date": "2027-10-28"
+}

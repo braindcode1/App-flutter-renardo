@@ -1,0 +1,55 @@
+{
+ "id": "com-327",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 157,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les grands nombres",
+ "badge": "Jade présente son cours",
+ "accroche": "Les grands nombres",
+ "pages": [
+  {
+   "texte": "On range les chiffres par classes de trois : la classe des mille et la classe des unités simples.",
+   "dessin": {
+    "type": "image",
+    "src": 157
+   }
+  },
+  {
+   "texte": "642 130 se lit « six cent quarante-deux mille cent trente ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mille",
+     "642 130",
+     "mille"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mille",
+     "mille"
+    ]
+   }
+  },
+  {
+   "texte": "Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 157,
+ "pays": "do",
+ "relu": false,
+ "date": "2027-11-23"
+}

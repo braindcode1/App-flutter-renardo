@@ -1,0 +1,157 @@
+{
+ "id": "devoir-319",
+ "serie": "devoir",
+ "lecon": 319,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "Les étoiles et les constellations",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les étoiles et les constellations",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les étoiles et les constellations.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 319,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Les étoiles sont d'énormes boules de gaz très chaudes, comme le Soleil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 319
+   }
+  },
+  {
+   "texte": "Elles sont tellement loin qu'elles nous paraissent toutes petites, comme des points lumineux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "loin"
+    ]
+   }
+  },
+  {
+   "texte": "Le jour, elles sont toujours là, mais la lumière du Soleil est trop forte pour qu'on les voie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 319,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Depuis très longtemps, les gens relient des étoiles en imaginant des dessins : ce sont les constellations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoiles",
+     "constellations"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la Grande Ourse, sept étoiles brillantes dessinent une casserole.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoiles",
+     "Grande Ourse",
+     "casserole"
+    ]
+   }
+  },
+  {
+   "texte": "En prolongeant le bord de la casserole, on trouve l'étoile Polaire, qui montre la direction du nord.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "casserole",
+     "étoile Polaire",
+     "nord"
+    ]
+   }
+  },
+  {
+   "texte": "Pour voir beaucoup d'étoiles, il faut une nuit sans nuages, loin des lumières de la ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoiles",
+     "loin"
+    ]
+   }
+  },
+  {
+   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger »,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "n'est pas une étoile : c'est une planète éclairée par le Soleil.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 319,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoiles",
+     "loin",
+     "constellations",
+     "Grande Ourse",
+     "casserole",
+     "étoile Polaire"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 319,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-15"
+}

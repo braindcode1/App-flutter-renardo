@@ -1,0 +1,129 @@
+{
+ "id": "devoir-163",
+ "serie": "devoir",
+ "lecon": 163,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Le périmètre",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le périmètre",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le périmètre.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 163,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le périmètre d'une figure, c'est la longueur de son tour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 163
+   }
+  },
+  {
+   "texte": "Pour un polygone, on additionne les longueurs de tous ses côtés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "polygone",
+     "longueur"
+    ]
+   }
+  },
+  {
+   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 + 5 + 3 = 16"
+    ]
+   }
+  },
+  {
+   "texte": "Un carré de 4 cm de côté : 4 × 4 = 16 cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 4 = 16"
+    ]
+   }
+  },
+  {
+   "texte": "Le périmètre s'exprime dans une unité de longueur : mm, cm, m, km.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périmètre",
+     "longueur"
+    ]
+   }
+  },
+  {
+   "texte": "On peut avoir le même périmètre avec des formes très différentes !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périmètre"
+    ]
+   }
+  },
+  {
+   "texte": "La grande muraille de Chine fait plus de 20 000 km de long.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périmètre",
+     "longueur de son tour",
+     "polygone",
+     "16 m",
+     "16 cm",
+     "longueur"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 163,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-12"
+}

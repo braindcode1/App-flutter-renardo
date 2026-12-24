@@ -1,0 +1,56 @@
+{
+ "id": "com-319",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 337,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Je m'échauffe",
+ "badge": "Kenji présente son cours",
+ "accroche": "Je m'échauffe",
+ "pages": [
+  {
+   "texte": "Avant de faire du sport, on s'échauffe.",
+   "dessin": {
+    "type": "image",
+    "src": 337
+   }
+  },
+  {
+   "texte": "L'échauffement prépare le corps : le cœur bat plus vite,",
+   "dessin": {
+    "type": "image",
+    "src": 337,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "les muscles deviennent plus chauds et plus souples.",
+   "dessin": {
+    "type": "image",
+    "src": 337,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le cœur est un muscle : quand tu cours, il bat plus vite pour envoyer plus de sang à tes muscles.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 337,
+ "pays": "tg",
+ "relu": false,
+ "date": "2027-11-15"
+}

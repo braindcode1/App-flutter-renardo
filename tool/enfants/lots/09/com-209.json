@@ -1,0 +1,45 @@
+{
+ "id": "com-209",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 439,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La roue des températures",
+ "badge": "Mon jeu préféré",
+ "accroche": "Froid, doux ou brûlant ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue des températures !",
+   "dessin": {
+    "type": "question",
+    "texte": "Froid, doux ou brûlant ?"
+   }
+  },
+  {
+   "texte": "Froid, doux ou brûlant ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La roue des températures",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La roue des températures",
+  "texte": "Froid, doux ou brûlant ?",
+  "kit": "thermometre",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 439,
+ "pays": "mw",
+ "relu": false,
+ "date": "2027-07-28"
+}

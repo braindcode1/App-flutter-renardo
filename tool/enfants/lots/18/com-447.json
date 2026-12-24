@@ -1,0 +1,45 @@
+{
+ "id": "com-447",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 124,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Échec et mat, à emporter",
+ "badge": "Mon jeu préféré",
+ "accroche": "Protège ton roi !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Échec et mat, à emporter !",
+   "dessin": {
+    "type": "question",
+    "texte": "Protège ton roi !"
+   }
+  },
+  {
+   "texte": "Protège ton roi ! On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Échec et mat, à emporter",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Échec et mat, à emporter",
+  "texte": "Protège ton roi !",
+  "kit": "echec-et-mat",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 124,
+ "pays": "bn",
+ "relu": false,
+ "date": "2028-03-22"
+}

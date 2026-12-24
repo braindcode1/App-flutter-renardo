@@ -1,0 +1,52 @@
+{
+ "id": "com-159",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 574,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Ressembler ou inventer ?",
+ "badge": "Rayan présente son cours",
+ "accroche": "Ressembler ou inventer ?",
+ "pages": [
+  {
+   "texte": "Un artiste peut chercher la ressemblance.",
+   "dessin": {
+    "type": "image",
+    "src": 574
+   }
+  },
+  {
+   "texte": "En 1502, l'Allemand Albrecht Dürer peint un lièvre avec tant de détails qu'on croit voir chaque poil.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Dürer"
+    ]
+   }
+  },
+  {
+   "texte": "Mais ressembler n'est pas obligatoire !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "obligatoire"
+    ]
+   }
+  },
+  {
+   "texte": "Le Louvre possède quatre tableaux d'Arcimboldo sur les saisons :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 574,
+ "pays": "ec",
+ "relu": false,
+ "date": "2027-06-08"
+}

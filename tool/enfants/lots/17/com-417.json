@@ -1,0 +1,55 @@
+{
+ "id": "com-417",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 226,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Évaporation : où va l'eau ?",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Évaporation : où va l'eau ?",
+ "pages": [
+  {
+   "texte": "Ce matin, il y avait une flaque devant le terrier du lapin.",
+   "dessin": {
+    "type": "image",
+    "src": 226
+   }
+  },
+  {
+   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue :",
+   "dessin": {
+    "type": "image",
+    "src": 226,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vapeur d'eau",
+     "gaz invisible"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 226,
+ "pays": "mk",
+ "relu": false,
+ "date": "2028-02-21"
+}

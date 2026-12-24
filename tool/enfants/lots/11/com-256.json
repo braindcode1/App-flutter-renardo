@@ -1,0 +1,54 @@
+{
+ "id": "com-256",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 148,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La multiplication posée",
+ "badge": "Jade présente son cours",
+ "accroche": "La multiplication posée",
+ "pages": [
+  {
+   "texte": "Au CE2, on connaît les tables de multiplication.",
+   "dessin": {
+    "type": "image",
+    "src": 148
+   }
+  },
+  {
+   "texte": "Dans 6 × 7 = 42, 6 et 7 sont les facteurs et 42 est le produit.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 × 7 = 42, 6"
+    ]
+   }
+  },
+  {
+   "texte": "Pour poser 124 × 3 : 3 × 4 = 12, j'écris 2 et je retiens 1 ; 3 × 2 = 6, plus 1 = 7 ; 3 × 1 = 3.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 : 3 × 4 = 12",
+     "3 × 2 = 6",
+     "3 × 1 = 3"
+    ]
+   }
+  },
+  {
+   "texte": "Les tables de multiplication sont apprises par cœur depuis plus de 2 000 ans, déjà en Chine ancienne.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 148,
+ "pays": "tn",
+ "relu": false,
+ "date": "2027-09-13"
+}

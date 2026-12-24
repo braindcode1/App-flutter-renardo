@@ -1,0 +1,45 @@
+{
+ "id": "com-167",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 348,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le menu des animaux",
+ "badge": "Mon jeu préféré",
+ "accroche": "Plantes, viande, ou les deux ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le menu des animaux !",
+   "dessin": {
+    "type": "question",
+    "texte": "Plantes, viande, ou les deux ?"
+   }
+  },
+  {
+   "texte": "Plantes, viande, ou les deux ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le menu des animaux",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le menu des animaux",
+  "texte": "Plantes, viande, ou les deux ?",
+  "kit": "menu-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 348,
+ "pays": "zw",
+ "relu": false,
+ "date": "2027-06-16"
+}

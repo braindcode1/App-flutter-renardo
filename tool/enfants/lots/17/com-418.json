@@ -1,0 +1,52 @@
+{
+ "id": "com-418",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 298,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Le chemin de l'école",
+ "badge": "Lucía présente son cours",
+ "accroche": "Le chemin de l'école",
+ "pages": [
+  {
+   "texte": "Pour aller à l'école, tu fais un trajet : tu as un point de départ et un point d'arrivée.",
+   "dessin": {
+    "type": "image",
+    "src": 298
+   }
+  },
+  {
+   "texte": "Sur ce chemin, tu vois des repères : un grand arbre, une boulangerie, un parc, une fontaine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "repères"
+    ]
+   }
+  },
+  {
+   "texte": "Les repères t'aident à ne pas te perdre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "repères"
+    ]
+   }
+  },
+  {
+   "texte": "Au Royaume-Uni, on appelle le passage piéton « zebra crossing »,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 298,
+ "pays": "ca",
+ "relu": false,
+ "date": "2028-02-22"
+}

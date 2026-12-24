@@ -1,0 +1,53 @@
+{
+ "id": "com-291",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 552,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Comment circulent les données ?",
+ "badge": "Aya présente son cours",
+ "accroche": "Comment circulent les données ?",
+ "pages": [
+  {
+   "texte": "Un réseau, ce sont des appareils reliés pour échanger des données : textes, images, sons.",
+   "dessin": {
+    "type": "image",
+    "src": 552
+   }
+  },
+  {
+   "texte": "Ils sont reliés par des câbles ou par des ondes, comme le wifi.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "câbles",
+     "ondes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu envoies une photo, elle est découpée en petits paquets numérotés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "paquets"
+    ]
+   }
+  },
+  {
+   "texte": "Entre les continents, presque toutes les données voyagent dans des câbles posés au fond des mers,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 552,
+ "pays": "md",
+ "relu": false,
+ "date": "2027-10-18"
+}

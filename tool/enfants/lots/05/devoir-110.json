@@ -1,0 +1,138 @@
+{
+ "id": "devoir-110",
+ "serie": "devoir",
+ "lecon": 110,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "J'écris en changeant des mots",
+ "badge": "Mon devoir : Le français",
+ "accroche": "J'écris en changeant des mots",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'écris en changeant des mots.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 110,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "On peut écrire en transformant une phrase modèle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 110
+   }
+  },
+  {
+   "texte": "Le petit chat est dans la cour de la ferme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "Avec les mots poules, grosses et maison, on écrit : Les grosses poules sont dans la cour de la maison.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les",
+     "es",
+     "es",
+     "sont"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : quand on passe au pluriel, d'autres mots changent aussi : les, grosses, poules, sont.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pluriel",
+     "les",
+     "es",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "Pour raconter dans l'ordre, on relie les phrases avec des mots comme D'abord…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les",
+     "es",
+     "es",
+     "D'abord"
+    ]
+   }
+  },
+  {
+   "texte": "Puis… Enfin… Chaque phrase commence par une majuscule et finit par un point.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Puis",
+     "Enfin"
+    ]
+   }
+  },
+  {
+   "texte": "Les écrivains font des brouillons : ils écrivent une première fois, puis ils corrigent et améliorent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transformant",
+     "pluriel",
+     "les",
+     "es",
+     "sont",
+     "D'abord"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 110,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-20"
+}

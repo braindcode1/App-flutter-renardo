@@ -1,0 +1,162 @@
+{
+ "id": "devoir-257",
+ "serie": "devoir",
+ "lecon": 257,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Les couleurs primaires",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Les couleurs primaires",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les couleurs primaires.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 257,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "En peinture, il existe trois couleurs primaires : le rouge, le jaune et le bleu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 257
+   }
+  },
+  {
+   "texte": "On les appelle « primaires » parce qu'on ne peut pas les fabriquer en mélangeant d'autres couleurs :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 257,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "il faut les avoir dans son pot de peinture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 257,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Avec ces trois couleurs, on peut ensuite fabriquer beaucoup d'autres couleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 257,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Regarde autour de toi : une fraise est rouge, un citron est jaune, le ciel d'été est bleu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "jaune",
+     "bleu"
+    ]
+   }
+  },
+  {
+   "texte": "Le vert, l'orange et le violet ne sont pas des couleurs primaires : on les obtient en mélangeant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleurs primaires",
+     "vert",
+     "orange",
+     "violet"
+    ]
+   }
+  },
+  {
+   "texte": "Le blanc et le noir ne sont pas des couleurs primaires non plus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleurs primaires",
+     "blanc",
+     "noir"
+    ]
+   }
+  },
+  {
+   "texte": "Sur un écran, ce ne sont pas les mêmes couleurs de base :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "la lumière fabrique toutes les couleurs avec du rouge, du vert et du bleu.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 257,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleurs primaires",
+     "rouge",
+     "jaune",
+     "bleu",
+     "vert",
+     "orange"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 257,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-14"
+}

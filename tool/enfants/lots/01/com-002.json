@@ -1,0 +1,45 @@
+{
+ "id": "com-002",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 35,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La machine à trier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Animal ou objet ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La machine à trier !",
+   "dessin": {
+    "type": "question",
+    "texte": "Animal ou objet ?"
+   }
+  },
+  {
+   "texte": "Animal ou objet ? On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La machine à trier",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La machine à trier",
+  "texte": "Animal ou objet ?",
+  "kit": "tri",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 35,
+ "pays": "gt",
+ "relu": false,
+ "date": "2027-01-02"
+}

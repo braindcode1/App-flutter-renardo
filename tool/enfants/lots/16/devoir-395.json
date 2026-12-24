@@ -1,0 +1,151 @@
+{
+ "id": "devoir-395",
+ "serie": "devoir",
+ "lecon": 395,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Moins gaspiller",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Moins gaspiller",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Moins gaspiller.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 395,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Le gaspillage alimentaire, c'est jeter de la nourriture qu'on aurait pu manger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 395
+   }
+  },
+  {
+   "texte": "Pour l'éviter, on fait une liste de courses et on achète seulement ce qu'il faut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "liste de courses"
+    ]
+   }
+  },
+  {
+   "texte": "On se sert une petite portion et on se ressert si on a encore faim.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petite portion"
+    ]
+   }
+  },
+  {
+   "texte": "On range les aliments au bon endroit, par exemple les yaourts au réfrigérateur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réfrigérateur"
+    ]
+   }
+  },
+  {
+   "texte": "On lit les dates : « à consommer jusqu'au » est une date limite à respecter ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "à consommer jusqu'au"
+    ]
+   }
+  },
+  {
+   "texte": "« à consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 395,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Les restes deviennent de nouveaux plats : le pain rassis devient du pain perdu, les légumes fanés une soupe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "restes"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un composteur, les épluchures se transforment en compost en quelques mois,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "grâce aux vers de terre et à de minuscules êtres vivants.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 395,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gaspillage alimentaire",
+     "liste de courses",
+     "petite portion",
+     "réfrigérateur",
+     "à consommer jusqu'au",
+     "restes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 395,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-30"
+}

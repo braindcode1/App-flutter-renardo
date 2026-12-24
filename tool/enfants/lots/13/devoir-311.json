@@ -1,0 +1,144 @@
+{
+ "id": "devoir-311",
+ "serie": "devoir",
+ "lecon": 311,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Tourisme et loisirs en France",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Tourisme et loisirs en France",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Tourisme et loisirs en France.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 311,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Pendant les vacances et les week-ends, beaucoup de personnes voyagent",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 311
+   }
+  },
+  {
+   "texte": "pour se reposer et découvrir de nouveaux lieux : c'est le tourisme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tourisme"
+    ]
+   }
+  },
+  {
+   "texte": "La France attire énormément de touristes, venus de France et du monde entier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 311,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "L'été, beaucoup vont au bord de la mer, sur le littoral, pour se baigner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bord de la mer",
+     "littoral"
+    ]
+   }
+  },
+  {
+   "texte": "L'hiver, on part à la montagne pour faire du ski ; l'été, on y fait de la randonnée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "montagne"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres visitent les villes et leurs monuments, ou se promènent à la campagne et dans les parcs naturels.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "villes",
+     "monuments",
+     "campagne",
+     "parcs naturels"
+    ]
+   }
+  },
+  {
+   "texte": "Le tourisme crée de nombreux emplois dans les hôtels, les campings, les restaurants ou les stations de ski.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tourisme",
+     "emplois"
+    ]
+   }
+  },
+  {
+   "texte": "La France est le pays qui accueille le plus de touristes étrangers au monde : environ 100 millions chaque année.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vacances",
+     "tourisme",
+     "bord de la mer",
+     "littoral",
+     "montagne",
+     "villes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 311,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-07"
+}

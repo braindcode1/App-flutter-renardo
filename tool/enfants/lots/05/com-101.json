@@ -1,0 +1,55 @@
+{
+ "id": "com-101",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 52,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les premiers rois de France",
+ "badge": "Hugo présente son cours",
+ "accroche": "Les premiers rois de France",
+ "pages": [
+  {
+   "texte": "En 987, les grands seigneurs élisent Hugues Capet roi des Francs.",
+   "dessin": {
+    "type": "image",
+    "src": 52
+   }
+  },
+  {
+   "texte": "Son royaume est encore tout petit autour de Paris.",
+   "dessin": {
+    "type": "image",
+    "src": 52,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ses descendants, les Capétiens, forment une dynastie : une famille où le pouvoir passe de père en fils.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Capétiens",
+     "dynastie"
+    ]
+   }
+  },
+  {
+   "texte": "Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 52,
+ "pays": "fr",
+ "relu": false,
+ "date": "2027-04-11"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "devoir-326",
+ "serie": "devoir",
+ "lecon": 326,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "La station météo",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "La station météo",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La station météo.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 326,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Pour décrire le temps qu'il fait, on utilise des instruments de mesure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 326
+   }
+  },
+  {
+   "texte": "Le thermomètre mesure la température de l'air en degrés Celsius (°C) ; on le place à l'ombre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "thermomètre",
+     "température",
+     "degrés Celsius"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau gèle à 0 °C. Le pluviomètre recueille la pluie : on mesure la hauteur d'eau tombée en millimètres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pluviomètre",
+     "millimètres"
+    ]
+   }
+  },
+  {
+   "texte": "La girouette indique la direction du vent et l'anémomètre mesure sa vitesse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "girouette",
+     "direction du vent",
+     "anémomètre",
+     "vitesse"
+    ]
+   }
+  },
+  {
+   "texte": "Le baromètre mesure la pression de l'air.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "baromètre",
+     "pression de l'air"
+    ]
+   }
+  },
+  {
+   "texte": "Les météorologues relèvent ces mesures chaque jour, à la même heure et au même endroit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 326,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Ils les notent dans un tableau pour comparer les jours et les saisons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tableau"
+    ]
+   }
+  },
+  {
+   "texte": "Un millimètre de pluie correspond à un litre d'eau tombé sur un mètre carré de sol.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "instruments de mesure",
+     "thermomètre",
+     "température",
+     "degrés Celsius",
+     "pluviomètre",
+     "millimètres"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 326,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-22"
+}

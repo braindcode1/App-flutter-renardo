@@ -1,0 +1,56 @@
+{
+ "id": "com-320",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 602,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Je découvre le piano",
+ "badge": "Emma présente son cours",
+ "accroche": "Je découvre le piano",
+ "pages": [
+  {
+   "texte": "Le piano a un clavier avec des touches blanches et noires.",
+   "dessin": {
+    "type": "image",
+    "src": 602
+   }
+  },
+  {
+   "texte": "À gauche, les sons sont graves ; à droite, ils sont aigus.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gauche",
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Regarde bien les touches noires : elles sont rangées par groupes de deux et de trois.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "touches",
+     "noires",
+     "deux",
+     "trois"
+    ]
+   }
+  },
+  {
+   "texte": "Un grand piano moderne a 88 touches : 52 blanches et 36 noires.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 602,
+ "pays": "hr",
+ "relu": false,
+ "date": "2027-11-16"
+}

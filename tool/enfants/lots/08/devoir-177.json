@@ -1,0 +1,139 @@
+{
+ "id": "devoir-177",
+ "serie": "devoir",
+ "lecon": 177,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Hola, adiós : saluer en espagnol",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Hola, adiós : saluer en espagnol",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Hola, adiós : saluer en espagnol.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 177,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour saluer en espagnol, on dit ¡Hola! (o-la) : bonjour ou salut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 177
+   }
+  },
+  {
+   "texte": "Attention, le h ne se prononce pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "h ne se prononce pas"
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, on peut dire buenos días (boué-noss di-ass),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "buenos días"
+    ]
+   }
+  },
+  {
+   "texte": "l'après-midi buenas tardes (boué-nass tar-dèss) et le soir buenas noches (boué-nass no-tchèss).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "buenas tardes",
+     "buenas noches"
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander si ça va, on dit ¿Qué tal? (ké tal).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Qué tal?"
+    ]
+   }
+  },
+  {
+   "texte": "On répond bien (biène) : ça va bien.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bien"
+    ]
+   }
+  },
+  {
+   "texte": "Pour partir, on dit ¡Adiós! (a-dioss) : au revoir, ou ¡Hasta luego! (as-ta loué-go) : à plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¡Adiós!",
+     "¡Hasta luego!"
+    ]
+   }
+  },
+  {
+   "texte": "L'espagnol est la langue officielle d'une vingtaine de pays, en Europe et surtout en Amérique.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¡Hola!",
+     "h ne se prononce pas",
+     "buenos días",
+     "buenas tardes",
+     "buenas noches",
+     "¿Qué tal?"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 177,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-26"
+}

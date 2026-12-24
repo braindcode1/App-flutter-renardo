@@ -1,0 +1,52 @@
+{
+ "id": "com-220",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 364,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je lis bien la consigne",
+ "badge": "Lucas présente son cours",
+ "accroche": "Je lis bien la consigne",
+ "pages": [
+  {
+   "texte": "Une consigne dit ce que je dois faire.",
+   "dessin": {
+    "type": "image",
+    "src": 364
+   }
+  },
+  {
+   "texte": "Je la lis en entier, parfois deux fois.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en entier"
+    ]
+   }
+  },
+  {
+   "texte": "Je cherche d'abord le verbe d'action : entoure, souligne, relie, colorie, écris, calcule.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "verbe d'action"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les consignes, le verbe est souvent conjugué à l'impératif : « entoure », « relie », « écris ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 364,
+ "pays": "sz",
+ "relu": false,
+ "date": "2027-08-08"
+}

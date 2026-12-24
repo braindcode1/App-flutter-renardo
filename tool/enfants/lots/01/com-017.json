@@ -1,0 +1,53 @@
+{
+ "id": "com-017",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 592,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Ma voix parlée, ma voix chantée",
+ "badge": "Priya présente son cours",
+ "accroche": "Ma voix parlée, ma voix chantée",
+ "pages": [
+  {
+   "texte": "Ta voix est ton premier instrument !",
+   "dessin": {
+    "type": "image",
+    "src": 592
+   }
+  },
+  {
+   "texte": "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voix parlée"
+    ]
+   }
+  },
+  {
+   "texte": "Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voix chantée",
+     "notes"
+    ]
+   }
+  },
+  {
+   "texte": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 592,
+ "pays": "vu",
+ "relu": false,
+ "date": "2027-01-17"
+}

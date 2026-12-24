@@ -1,0 +1,43 @@
+{
+ "id": "com-129",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 573,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "L'image animée",
+ "badge": "Inès présente son cours",
+ "accroche": "L'image animée",
+ "pages": [
+  {
+   "texte": "Dans un dessin animé, rien ne bouge vraiment !",
+   "dessin": {
+    "type": "image",
+    "src": 573
+   }
+  },
+  {
+   "texte": "On montre très vite des images presque pareilles, et notre cerveau voit un mouvement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mouvement"
+    ]
+   }
+  },
+  {
+   "texte": "En 1908, le Français Émile Cohl a créé Fantasmagorie,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 573,
+ "pays": "hn",
+ "relu": false,
+ "date": "2027-05-09"
+}

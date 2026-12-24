@@ -1,0 +1,56 @@
+{
+ "id": "com-285",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 510,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Pain et yaourt : des microbes utiles",
+ "badge": "Kenji présente son cours",
+ "accroche": "Pain et yaourt : des microbes utiles",
+ "pages": [
+  {
+   "texte": "Certains microbes sont de vrais cuisiniers !",
+   "dessin": {
+    "type": "image",
+    "src": 510
+   }
+  },
+  {
+   "texte": "Quand ils transforment les sucres d'un aliment sans avoir besoin d'air, on parle de fermentation.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sucres",
+     "fermentation"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la pâte à pain, des levures consomment des sucres et rejettent un gaz, le dioxyde de carbone.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sucres",
+     "pâte à pain",
+     "levures",
+     "dioxyde de carbone"
+    ]
+   }
+  },
+  {
+   "texte": "En France, un produit ne peut s'appeler « yaourt »",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 510,
+ "pays": "ro",
+ "relu": false,
+ "date": "2027-10-12"
+}

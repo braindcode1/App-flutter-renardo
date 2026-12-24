@@ -1,0 +1,45 @@
+{
+ "id": "com-059",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 593,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Le bruit, le son, le silence",
+ "badge": "Emma présente son cours",
+ "accroche": "Le bruit, le son, le silence",
+ "pages": [
+  {
+   "texte": "Un son naît quand quelque chose vibre, c'est-à-dire bouge très vite.",
+   "dessin": {
+    "type": "image",
+    "src": 593
+   }
+  },
+  {
+   "texte": "Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ».",
+   "dessin": {
+    "type": "image",
+    "src": 593,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'espace, entre les planètes, on n'entend rien :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 593,
+ "pays": "cv",
+ "relu": false,
+ "date": "2027-02-28"
+}

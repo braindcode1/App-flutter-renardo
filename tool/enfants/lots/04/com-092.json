@@ -1,0 +1,53 @@
+{
+ "id": "com-092",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 572,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "Le musée imaginaire",
+ "badge": "Hugo présente son cours",
+ "accroche": "Le musée imaginaire",
+ "pages": [
+  {
+   "texte": "Un musée imaginaire, c'est réunir des images d'œuvres du monde entier.",
+   "dessin": {
+    "type": "image",
+    "src": 572
+   }
+  },
+  {
+   "texte": "Pour le ranger, on peut suivre le temps.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "temps"
+    ]
+   }
+  },
+  {
+   "texte": "Préhistoire : les chevaux de Lascaux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Préhistoire",
+     "Lascaux"
+    ]
+   }
+  },
+  {
+   "texte": "L'écrivain André Malraux a rendu célèbre l'idée de musée imaginaire dans un livre publié en 1947.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 572,
+ "pays": "mh",
+ "relu": false,
+ "date": "2027-04-02"
+}

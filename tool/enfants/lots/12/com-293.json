@@ -1,0 +1,45 @@
+{
+ "id": "com-293",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 621,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le memory des machines",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une machine, une aide",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des machines !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une machine, une aide"
+   }
+  },
+  {
+   "texte": "Une machine, une aide. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des machines",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des machines",
+  "texte": "Une machine, une aide",
+  "kit": "poulie-puits",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 621,
+ "pays": "ao",
+ "relu": false,
+ "date": "2027-10-20"
+}

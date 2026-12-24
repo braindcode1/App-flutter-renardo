@@ -1,0 +1,143 @@
+{
+ "id": "devoir-206",
+ "serie": "devoir",
+ "lecon": 206,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Chaque animal dans son milieu",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Chaque animal dans son milieu",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Chaque animal dans son milieu.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 206,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Le milieu de vie d'un animal, c'est l'endroit où il vit : la forêt,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 206
+   }
+  },
+  {
+   "texte": "la mare, la prairie, la montagne, l'océan, le désert ou la banquise.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 206,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chaque milieu lui apporte de la nourriture, de l'eau et un abri pour se cacher et élever ses petits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nourriture",
+     "abri"
+    ]
+   }
+  },
+  {
+   "texte": "Le corps des animaux est adapté à leur milieu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "adapté"
+    ]
+   }
+  },
+  {
+   "texte": "L'ours polaire a une épaisse couche de graisse et un pelage dense pour supporter le froid.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 206,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le canard a des pattes palmées pour nager.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pattes palmées"
+    ]
+   }
+  },
+  {
+   "texte": "La taupe a de larges pattes avant en forme de pelle pour creuser la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 206,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sous son pelage blanc, l'ours polaire a la peau noire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milieu de vie",
+     "nourriture",
+     "abri",
+     "adapté",
+     "pattes palmées"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 206,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-25"
+}

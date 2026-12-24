@@ -1,0 +1,45 @@
+{
+ "id": "com-216",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 558,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des dangers",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un signe, un danger",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des dangers !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un signe, un danger"
+   }
+  },
+  {
+   "texte": "Un signe, un danger. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des dangers",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des dangers",
+  "texte": "Un signe, un danger",
+  "kit": "pictogrammes",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 558,
+ "pays": "gd",
+ "relu": false,
+ "date": "2027-08-04"
+}

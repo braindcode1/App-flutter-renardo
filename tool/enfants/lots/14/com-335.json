@@ -1,0 +1,45 @@
+{
+ "id": "com-335",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 89,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les dominos des dizaines",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un nombre, ses paquets",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos des dizaines !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un nombre, ses paquets"
+   }
+  },
+  {
+   "texte": "Un nombre, ses paquets. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les dominos des dizaines",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les dominos des dizaines",
+  "texte": "Un nombre, ses paquets",
+  "kit": "paquets-de-dix",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 89,
+ "pays": "la",
+ "relu": false,
+ "date": "2027-12-01"
+}

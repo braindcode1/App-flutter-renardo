@@ -1,0 +1,137 @@
+{
+ "id": "devoir-050",
+ "serie": "devoir",
+ "lecon": 50,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Vivre à Rome",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Vivre à Rome",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Vivre à Rome.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 50,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Il y a environ 2 000 ans, Rome est la capitale d'un très grand empire autour de la mer Méditerranée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 50
+   }
+  },
+  {
+   "texte": "Le premier empereur s'appelle Auguste (de 27 avant Jésus-Christ à 14 après Jésus-Christ).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Auguste"
+    ]
+   }
+  },
+  {
+   "texte": "Au forum, on fait du commerce et on discute des affaires de la ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "forum"
+    ]
+   }
+  },
+  {
+   "texte": "On se lave et on se retrouve aux thermes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "thermes"
+    ]
+   }
+  },
+  {
+   "texte": "On assiste aux spectacles dans l'amphithéâtre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "amphithéâtre"
+    ]
+   }
+  },
+  {
+   "texte": "Les aqueducs amènent l'eau. La société est très inégale :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aqueducs"
+    ]
+   }
+  },
+  {
+   "texte": "il y a des citoyens riches, des pauvres et de nombreux esclaves, privés de liberté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "esclaves"
+    ]
+   }
+  },
+  {
+   "texte": "Le Colisée de Rome pouvait accueillir environ 50 000 spectateurs !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Rome",
+     "empire",
+     "Auguste",
+     "forum",
+     "thermes",
+     "amphithéâtre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 50,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-19"
+}

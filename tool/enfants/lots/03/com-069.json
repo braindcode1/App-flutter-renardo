@@ -1,0 +1,45 @@
+{
+ "id": "com-069",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 551,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Chez les Romains ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Romain, ou pas encore ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Chez les Romains ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Romain, ou pas encore ?"
+   }
+  },
+  {
+   "texte": "Romain, ou pas encore ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chez les Romains ?",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Chez les Romains ?",
+  "texte": "Romain, ou pas encore ?",
+  "kit": "voie",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 551,
+ "pays": "gm",
+ "relu": false,
+ "date": "2027-03-10"
+}

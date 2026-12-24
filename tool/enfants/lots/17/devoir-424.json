@@ -1,0 +1,157 @@
+{
+ "id": "devoir-424",
+ "serie": "devoir",
+ "lecon": 424,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Les héros et les héroïnes",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les héros et les héroïnes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les héros et les héroïnes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 424,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Le héros ou l'héroïne, c'est d'abord le personnage principal d'un récit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 424
+   }
+  },
+  {
+   "texte": "On suit ses aventures du début à la fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 424,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il a des qualités. Certains sont courageux, d'autres rusés, généreux ou patients.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "qualités"
+    ]
+   }
+  },
+  {
+   "texte": "Il a aussi des faiblesses : un héros peut avoir peur, douter ou se tromper.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "héros",
+     "faiblesses"
+    ]
+   }
+  },
+  {
+   "texte": "C'est même ce qui nous le rend proche !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 424,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Souvent, il doit faire un choix difficile, et à la fin il a changé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "choix difficile",
+     "changé"
+    ]
+   }
+  },
+  {
+   "texte": "Pour faire son portrait, regarde ce qu'il fait, ce qu'il dit, et ce que les autres pensent de lui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fait",
+     "dit",
+     "pensent de lui"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la Grèce antique, le mot héros désignait souvent un être plus fort",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "que les humains, né d'un dieu et d'un humain.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 424,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "héros",
+     "héroïne",
+     "personnage principal",
+     "qualités",
+     "faiblesses",
+     "choix difficile"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 424,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-28"
+}

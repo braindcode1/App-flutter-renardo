@@ -1,0 +1,47 @@
+{
+ "id": "com-294",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 428,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Monaco",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Monaco !",
+ "pages": [
+  {
+   "texte": "Capitale : Monaco. On y parle : français, monégasque.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-mc.webp",
+    "legende": "Monaco"
+   }
+  },
+  {
+   "texte": "Des voitures de course y roulent dans les rues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Monaco",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Barbajuan, petit beignet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Barbajuan, petit beignet"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 428,
+ "pays": "mc",
+ "relu": false,
+ "date": "2027-10-21"
+}

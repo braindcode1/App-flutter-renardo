@@ -1,0 +1,45 @@
+{
+ "id": "com-339",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 274,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Les monuments : châteaux et cathédrales",
+ "badge": "Rayan présente son cours",
+ "accroche": "Les monuments : châteaux et cathédrales",
+ "pages": [
+  {
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre :",
+   "dessin": {
+    "type": "image",
+    "src": 274
+   }
+  },
+  {
+   "texte": "un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "donjon",
+     "créneaux",
+     "pont-levis"
+    ]
+   }
+  },
+  {
+   "texte": "Le château de Chambord possède un célèbre escalier à double révolution :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 274,
+ "pays": "me",
+ "relu": false,
+ "date": "2027-12-05"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "com-182",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 295,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Eswatini",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Eswatini !",
+ "pages": [
+  {
+   "texte": "Capitale : Mbabane. On y parle : swati, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sz.webp",
+    "legende": "Eswatini"
+   }
+  },
+  {
+   "texte": "Il s'appelait Swaziland jusqu'en 2018.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mbabane",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Porridge de maïs et haricots.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Porridge de"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 295,
+ "pays": "sz",
+ "relu": false,
+ "date": "2027-07-01"
+}

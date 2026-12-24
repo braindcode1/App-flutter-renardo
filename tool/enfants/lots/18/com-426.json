@@ -1,0 +1,45 @@
+{
+ "id": "com-426",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 390,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La gare des temps",
+ "badge": "Mon jeu préféré",
+ "accroche": "Hier, aujourd'hui, demain",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La gare des temps !",
+   "dessin": {
+    "type": "question",
+    "texte": "Hier, aujourd'hui, demain"
+   }
+  },
+  {
+   "texte": "Hier, aujourd'hui, demain. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La gare des temps",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La gare des temps",
+  "texte": "Hier, aujourd'hui, demain",
+  "kit": "gare-des-temps",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 390,
+ "pays": "bz",
+ "relu": false,
+ "date": "2028-03-01"
+}

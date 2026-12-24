@@ -1,0 +1,52 @@
+{
+ "id": "com-064",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 49,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les premiers agriculteurs",
+ "badge": "Hugo présente son cours",
+ "accroche": "Les premiers agriculteurs",
+ "pages": [
+  {
+   "texte": "Vers 10 000 avant Jésus-Christ, des humains commencent à cultiver des plantes",
+   "dessin": {
+    "type": "image",
+    "src": 49
+   }
+  },
+  {
+   "texte": "et à élever des animaux : c'est la naissance de l'agriculture.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "agriculture"
+    ]
+   }
+  },
+  {
+   "texte": "On appelle cette période le Néolithique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Néolithique"
+    ]
+   }
+  },
+  {
+   "texte": "Ötzi est un homme qui a vécu il y a plus de 5 000 ans, vers 3200 avant Jésus-Christ.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 49,
+ "pays": "bj",
+ "relu": false,
+ "date": "2027-03-05"
+}

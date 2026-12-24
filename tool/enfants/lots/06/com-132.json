@@ -1,0 +1,45 @@
+{
+ "id": "com-132",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 376,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La roue de l'électricité",
+ "badge": "Mon jeu préféré",
+ "accroche": "Tourne et réponds",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue de l'électricité !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tourne et réponds"
+   }
+  },
+  {
+   "texte": "Tourne et réponds. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La roue de l'électricité",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La roue de l'électricité",
+  "texte": "Tourne et réponds",
+  "kit": "circuit-ampoule",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 376,
+ "pays": "do",
+ "relu": false,
+ "date": "2027-05-12"
+}

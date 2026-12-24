@@ -1,0 +1,45 @@
+{
+ "id": "com-366",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 616,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le théâtre d'ombres",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une lampe, un mur, une histoire",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le théâtre d'ombres !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une lampe, un mur, une histoire"
+   }
+  },
+  {
+   "texte": "Une lampe, un mur, une histoire. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le théâtre d'ombres",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le théâtre d'ombres",
+  "texte": "Une lampe, un mur, une histoire",
+  "kit": "theatre-ombres",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 616,
+ "pays": "bd",
+ "relu": false,
+ "date": "2028-01-01"
+}

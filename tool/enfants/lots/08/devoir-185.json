@@ -1,0 +1,151 @@
+{
+ "id": "devoir-185",
+ "serie": "devoir",
+ "lecon": 185,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "En clase : les objets de l'école",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "En clase : les objets de l'école",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : En clase : les objets de l'école.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 185,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Le cartable se dit la mochila (mo-tchi-la).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 185
+   }
+  },
+  {
+   "texte": "Dedans, il y a el libro (li-bro), le livre ; el cuaderno (koua-dèr-no),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el libro",
+     "el cuaderno",
+     "u",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "le cahier ; el estuche (ès-tou-tché), la trousse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el estuche",
+     "u",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la trousse, on trouve el lápiz (la-pis), le crayon ; la goma (go-ma),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el lápiz",
+     "la goma",
+     "u",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "la gomme ; la regla (ré-gla), la règle ; las tijeras (ti-khé-ras), les ciseaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la regla",
+     "las tijeras",
+     "u",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, le u se dit « ou » et le e se dit « é ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "u",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu as : « Tengo un lápiz » (tén-go : j'ai un crayon).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "u",
+     "e",
+     "Tengo un lápiz"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot espagnol « lápiz » vient du latin « lapis », qui veut dire « pierre ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la mochila",
+     "el libro",
+     "el cuaderno",
+     "el estuche",
+     "el lápiz",
+     "la goma"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 185,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-04"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-116",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 403,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Ulysse et le Minotaure",
+ "badge": "Nathan présente son cours",
+ "accroche": "Ulysse et le Minotaure",
+ "pages": [
+  {
+   "texte": "Attention, ce sont deux héros différents !",
+   "dessin": {
+    "type": "image",
+    "src": 403
+   }
+  },
+  {
+   "texte": "Ulysse est le roi rusé de l'île d'Ithaque.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ulysse",
+     "Ithaque"
+    ]
+   }
+  },
+  {
+   "texte": "Après la guerre de Troie, il met dix ans à rentrer chez lui.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dix ans"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « odyssée » désigne aujourd'hui un long voyage plein d'aventures :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 403,
+ "pays": "sc",
+ "relu": false,
+ "date": "2027-04-26"
+}

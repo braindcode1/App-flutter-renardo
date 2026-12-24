@@ -1,0 +1,45 @@
+{
+ "id": "com-248",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 599,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Le timbre : qui joue ?",
+ "badge": "Emma présente son cours",
+ "accroche": "Le timbre : qui joue ?",
+ "pages": [
+  {
+   "texte": "Quand quelqu'un que tu aimes t'appelle, tu sais qui c'est sans le voir : tu reconnais sa voix.",
+   "dessin": {
+    "type": "image",
+    "src": 599
+   }
+  },
+  {
+   "texte": "Pour les instruments, c'est pareil !",
+   "dessin": {
+    "type": "image",
+    "src": 599,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 599,
+ "pays": "tr",
+ "relu": false,
+ "date": "2027-09-05"
+}

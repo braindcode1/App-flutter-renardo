@@ -1,0 +1,45 @@
+{
+ "id": "com-391",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 418,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le coffre aux secrets",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ce qui reste entre nous",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le coffre aux secrets !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ce qui reste entre nous"
+   }
+  },
+  {
+   "texte": "Ce qui reste entre nous. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le coffre aux secrets",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le coffre aux secrets",
+  "texte": "Ce qui reste entre nous",
+  "kit": "coffre-secrets",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 418,
+ "pays": "cy",
+ "relu": false,
+ "date": "2028-01-26"
+}

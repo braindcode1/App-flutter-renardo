@@ -1,0 +1,144 @@
+{
+ "id": "devoir-373",
+ "serie": "devoir",
+ "lecon": 373,
+ "matiere": "securite",
+ "eleve": "hugo",
+ "titre": "Les produits à ne pas toucher",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Les produits à ne pas toucher",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les produits à ne pas toucher.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 373,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "Dans la maison, certains produits sont dangereux : l'eau de Javel, la lessive,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 373
+   }
+  },
+  {
+   "texte": "le liquide vaisselle, le déboucheur d'évier, et aussi les médicaments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "médicaments"
+    ]
+   }
+  },
+  {
+   "texte": "Ils peuvent ressembler à du jus ou à des bonbons, mais ils peuvent rendre très malade.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 373,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'emballage, un pictogramme de danger te prévient : un dessin noir dans un losange au bord rouge.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pictogramme de danger",
+     "losange au bord rouge"
+    ]
+   }
+  },
+  {
+   "texte": "La règle : on ne touche pas, on ne sent pas, on ne goûte pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 373,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les médicaments, c'est seulement un adulte qui les donne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "médicaments",
+     "seulement un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "On ne verse jamais un produit dans une bouteille d'eau ou de jus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 373,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, il existe des centres antipoison : des médecins y répondent au téléphone jour et nuit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dangereux",
+     "médicaments",
+     "pictogramme de danger",
+     "losange au bord rouge",
+     "seulement un adulte"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 373,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-08"
+}

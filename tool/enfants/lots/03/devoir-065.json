@@ -1,0 +1,138 @@
+{
+ "id": "devoir-065",
+ "serie": "devoir",
+ "lecon": 65,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "La Première Guerre mondiale",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La Première Guerre mondiale",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Première Guerre mondiale.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 65,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "La Première Guerre mondiale dure de 1914 à 1918.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 65
+   }
+  },
+  {
+   "texte": "En France, les combats ont lieu surtout dans le nord et l'est du pays.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nord",
+     "est"
+    ]
+   }
+  },
+  {
+   "texte": "Les soldats français, appelés les poilus,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poilus"
+    ]
+   }
+  },
+  {
+   "texte": "vivent pendant des mois dans des tranchées, dans la boue, le froid et le danger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tranchées"
+    ]
+   }
+  },
+  {
+   "texte": "Une grande bataille a lieu à Verdun, en 1916.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Verdun"
+    ]
+   }
+  },
+  {
+   "texte": "Toute la population participe : les femmes remplacent les hommes dans les champs",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "femmes"
+    ]
+   }
+  },
+  {
+   "texte": "et les usines, et des soldats viennent des colonies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "colonies"
+    ]
+   }
+  },
+  {
+   "texte": "Le bleuet est la fleur du souvenir en France : il rappelle la couleur de l'uniforme des jeunes soldats de 1915.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1914 à 1918",
+     "nord",
+     "est",
+     "poilus",
+     "tranchées",
+     "Verdun"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 65,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-06"
+}

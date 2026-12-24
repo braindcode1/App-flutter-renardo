@@ -1,0 +1,45 @@
+{
+ "id": "com-275",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 315,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "À quoi ça sert ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un objet, un usage",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : À quoi ça sert ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un objet, un usage"
+   }
+  },
+  {
+   "texte": "Un objet, un usage. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "À quoi ça sert ?",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "À quoi ça sert ?",
+  "texte": "Un objet, un usage",
+  "kit": "objet-fonction",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 315,
+ "pays": "rw",
+ "relu": false,
+ "date": "2027-10-02"
+}

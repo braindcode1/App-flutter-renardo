@@ -1,0 +1,45 @@
+{
+ "id": "com-113",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 385,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Partager et aider",
+ "badge": "Tom présente son cours",
+ "accroche": "Partager et aider",
+ "pages": [
+  {
+   "texte": "Être solidaire, c'est aider ceux qui en ont besoin.",
+   "dessin": {
+    "type": "image",
+    "src": 385
+   }
+  },
+  {
+   "texte": "Il y a mille façons d'aider, et l'argent n'est pas la seule.",
+   "dessin": {
+    "type": "image",
+    "src": 385,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « bénévole » vient du latin « benevolus », qui veut dire « qui veut du bien ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 385,
+ "pays": "gr",
+ "relu": false,
+ "date": "2027-04-23"
+}

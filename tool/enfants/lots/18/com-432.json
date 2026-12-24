@@ -1,0 +1,52 @@
+{
+ "id": "com-432",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 229,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "La condensation : la buée",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "La condensation : la buée",
+ "pages": [
+  {
+   "texte": "L'air contient de la vapeur d'eau, mais on ne la voit pas.",
+   "dessin": {
+    "type": "image",
+    "src": 229
+   }
+  },
+  {
+   "texte": "Quand elle touche une surface froide, elle se refroidit",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "froide"
+    ]
+   }
+  },
+  {
+   "texte": "et redevient de l'eau liquide : c'est la condensation.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "condensation"
+    ]
+   }
+  },
+  {
+   "texte": "Ton souffle contient de la vapeur d'eau : c'est",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 229,
+ "pays": "sn",
+ "relu": false,
+ "date": "2028-03-07"
+}

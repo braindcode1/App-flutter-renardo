@@ -1,0 +1,54 @@
+{
+ "id": "com-117",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 504,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Agir pour la biodiversité",
+ "badge": "Kenji présente son cours",
+ "accroche": "Agir pour la biodiversité",
+ "pages": [
+  {
+   "texte": "Aider la biodiversité, cela se prépare comme un vrai projet.",
+   "dessin": {
+    "type": "image",
+    "src": 504
+   }
+  },
+  {
+   "texte": "Étape 1 : observer. Choisis un lieu, comme un coin de jardin,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "observer"
+    ]
+   }
+  },
+  {
+   "texte": "de cour ou un balcon, et note les plantes et les animaux que tu vois.",
+   "dessin": {
+    "type": "image",
+    "src": 504,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "La plupart des abeilles sauvages vivent seules, sans ruche.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 504,
+ "pays": "gn",
+ "relu": false,
+ "date": "2027-04-27"
+}

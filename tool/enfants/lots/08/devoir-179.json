@@ -1,0 +1,153 @@
+{
+ "id": "devoir-179",
+ "serie": "devoir",
+ "lecon": 179,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Les nombres de 1 à 10",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les nombres de 1 à 10",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les nombres de 1 à 10.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 179,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Voici les nombres de 1 à 10 en espagnol : uno (ou-no) 1, dos (doss) 2, tres (trèss) 3, cuatro (koua-tro) 4,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 179
+   }
+  },
+  {
+   "texte": "cinco (sinn-ko) 5, seis (sé-iss) 6, siete (sié-té) 7, ocho (o-tcho) 8, nueve (noué-bé) 9, diez (diéss) 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cinco",
+     "seis",
+     "siete",
+     "ocho"
+    ]
+   }
+  },
+  {
+   "texte": "Certains nombres ressemblent au français : dos ressemble à deux, tres à trois, cinco à cinq.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dos",
+     "tres",
+     "cinco",
+     "dos"
+    ]
+   }
+  },
+  {
+   "texte": "Attention au piège : seis veut dire 6, et siete veut dire 7.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "seis",
+     "siete",
+     "seis",
+     "siete"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien compter, touche chaque objet en disant son nombre : « uno, dos, tres… ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "uno",
+     "dos",
+     "tres",
+     "dos"
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple, devant 3 champignons, tu dis tres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tres",
+     "tres",
+     "tres"
+    ]
+   }
+  },
+  {
+   "texte": "Les mots « cinco » et « cinq » se ressemblent parce qu'ils",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "viennent tous les deux du même mot latin : « quinque ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 179,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "uno",
+     "dos",
+     "tres",
+     "cuatro",
+     "cinco",
+     "seis"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 179,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-28"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "devoir-213",
+ "serie": "devoir",
+ "lecon": 213,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Classer les animaux par ce qu'ils ont",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Classer les animaux par ce qu'ils ont",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Classer les animaux par ce qu'ils ont.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 213,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Les scientifiques classent les animaux selon ce qu'ils ont, pas selon ce qu'ils font.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 213
+   }
+  },
+  {
+   "texte": "Le hibou, la chauve-souris et le papillon volent, mais cela ne suffit pas pour les ranger ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 213,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On cherche des attributs : un squelette interne avec une colonne vertébrale (ce sont les vertébrés),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attributs",
+     "squelette interne",
+     "vertébrés"
+    ]
+   }
+  },
+  {
+   "texte": "des poils, des plumes, des écailles, six pattes…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poils",
+     "plumes",
+     "écailles",
+     "six pattes"
+    ]
+   }
+  },
+  {
+   "texte": "La chauve-souris a des poils, comme le lapin : elle est plus proche du lapin que du hibou, qui a des plumes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poils",
+     "plumes"
+    ]
+   }
+  },
+  {
+   "texte": "Le papillon a six pattes et un squelette externe : il est rangé avec la fourmi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "six pattes"
+    ]
+   }
+  },
+  {
+   "texte": "La chauve-souris est le seul animal à poils capable de voler vraiment, en battant des ailes.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ce qu'ils ont",
+     "attributs",
+     "squelette interne",
+     "vertébrés",
+     "poils",
+     "plumes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 213,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-01"
+}

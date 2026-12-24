@@ -1,0 +1,58 @@
+{
+ "id": "com-414",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 172,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'aire du rectangle",
+ "badge": "Jade présente son cours",
+ "accroche": "L'aire du rectangle",
+ "pages": [
+  {
+   "texte": "Un rectangle de 5 cm sur 3 cm contient 3 rangées de 5 carreaux de 1 cm² : son aire est 5 × 3 = 15 cm².",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 3 = 15"
+    ]
+   }
+  },
+  {
+   "texte": "Aire du rectangle = longueur × largeur.",
+   "dessin": {
+    "type": "image",
+    "src": 172,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aire du carré = côté × côté.",
+   "dessin": {
+    "type": "image",
+    "src": 172,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Un terrain de football mesure environ 7 000 m².",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 172,
+ "pays": "dm",
+ "relu": false,
+ "date": "2028-02-18"
+}

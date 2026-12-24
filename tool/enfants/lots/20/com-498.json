@@ -1,0 +1,52 @@
+{
+ "id": "com-498",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 469,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les angles du triangle",
+ "badge": "Jade présente son cours",
+ "accroche": "Les angles du triangle",
+ "pages": [
+  {
+   "texte": "Dessine un triangle, découpe-le, puis déchire ses trois coins.",
+   "dessin": {
+    "type": "image",
+    "src": 469
+   }
+  },
+  {
+   "texte": "Place-les côte à côte, pointe contre pointe : ils forment un angle plat, comme une ligne droite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle plat"
+    ]
+   }
+  },
+  {
+   "texte": "Un angle plat mesure 180°. Dans tous les triangles, la somme des trois angles est 180°.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle plat"
+    ]
+   }
+  },
+  {
+   "texte": "Un triangle ne peut pas avoir deux angles droits :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 469,
+ "pays": "bo",
+ "relu": false,
+ "date": "2028-05-12"
+}

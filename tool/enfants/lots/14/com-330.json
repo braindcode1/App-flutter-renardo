@@ -1,0 +1,54 @@
+{
+ "id": "com-330",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 202,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Que mangent les animaux ?",
+ "badge": "Sofia présente son cours",
+ "accroche": "Que mangent les animaux ?",
+ "pages": [
+  {
+   "texte": "Tous les animaux doivent manger pour vivre et grandir.",
+   "dessin": {
+    "type": "image",
+    "src": 202
+   }
+  },
+  {
+   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits,",
+   "dessin": {
+    "type": "image",
+    "src": 202,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "herbivores"
+    ]
+   }
+  },
+  {
+   "texte": "L'estomac de la vache a quatre compartiments : la panse, le bonnet, le feuillet et la caillette.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 202,
+ "pays": "ir",
+ "relu": false,
+ "date": "2027-11-26"
+}

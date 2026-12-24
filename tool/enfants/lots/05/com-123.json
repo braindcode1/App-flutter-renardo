@@ -1,0 +1,54 @@
+{
+ "id": "com-123",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 319,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les étoiles et les constellations",
+ "badge": "Lina présente son cours",
+ "accroche": "Les étoiles et les constellations",
+ "pages": [
+  {
+   "texte": "Les étoiles sont d'énormes boules de gaz très chaudes, comme le Soleil.",
+   "dessin": {
+    "type": "image",
+    "src": 319
+   }
+  },
+  {
+   "texte": "Elles sont tellement loin qu'elles nous paraissent toutes petites, comme des points lumineux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "loin"
+    ]
+   }
+  },
+  {
+   "texte": "Le jour, elles sont toujours là, mais la lumière du Soleil est trop forte pour qu'on les voie.",
+   "dessin": {
+    "type": "image",
+    "src": 319,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger »,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 319,
+ "pays": "co",
+ "relu": false,
+ "date": "2027-05-03"
+}

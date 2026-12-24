@@ -1,0 +1,54 @@
+{
+ "id": "com-122",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 527,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Paris et les grandes villes de France",
+ "badge": "Jade présente son cours",
+ "accroche": "Paris et les grandes villes de France",
+ "pages": [
+  {
+   "texte": "Paris, la capitale, se trouve dans le nord du pays, sur la Seine.",
+   "dessin": {
+    "type": "image",
+    "src": 527
+   }
+  },
+  {
+   "texte": "C'est la ville la plus peuplée de France :",
+   "dessin": {
+    "type": "image",
+    "src": 527,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "plus de deux millions d'habitants, et bien plus avec sa banlieue.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux millions"
+    ]
+   }
+  },
+  {
+   "texte": "Marseille est l'une des plus vieilles villes de France :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 527,
+ "pays": "pl",
+ "relu": false,
+ "date": "2027-05-02"
+}

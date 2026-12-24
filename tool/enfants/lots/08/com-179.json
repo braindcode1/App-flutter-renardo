@@ -1,0 +1,54 @@
+{
+ "id": "com-179",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 516,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "Le volume par déplacement d'eau",
+ "badge": "Chloé présente son cours",
+ "accroche": "Le volume par déplacement d'eau",
+ "pages": [
+  {
+   "texte": "Comment mesurer le volume d'un caillou ?",
+   "dessin": {
+    "type": "image",
+    "src": 516
+   }
+  },
+  {
+   "texte": "Il n'a pas une forme simple.",
+   "dessin": {
+    "type": "image",
+    "src": 516,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Mais il prend de la place, alors il pousse l'eau !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pousse l'eau"
+    ]
+   }
+  },
+  {
+   "texte": "On raconte qu'Archimède, un savant grec,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 516,
+ "pays": "ru",
+ "relu": false,
+ "date": "2027-06-28"
+}

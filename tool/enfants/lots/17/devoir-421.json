@@ -1,0 +1,146 @@
+{
+ "id": "devoir-421",
+ "serie": "devoir",
+ "lecon": 421,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "J'écris une petite histoire",
+ "badge": "Mon devoir : Le français",
+ "accroche": "J'écris une petite histoire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'écris une petite histoire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 421,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Une bonne histoire tient sur trois pieds.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 421
+   }
+  },
+  {
+   "texte": "Le début répond à qui, où et quand : « Un matin,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "qui",
+     "où",
+     "quand"
+    ]
+   }
+  },
+  {
+   "texte": "Lili trouve une vieille carte dans le jardin. » Ensuite arrive un problème :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "problème"
+    ]
+   }
+  },
+  {
+   "texte": "« Mais une partie de la carte est déchirée ! » C'est le moment le plus important :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 421,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "sans problème, il n'y a pas d'aventure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "problème"
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, la fin donne la solution : « Lili regarde le vieux puits, reconnaît le dessin",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fin",
+     "solution"
+    ]
+   }
+  },
+  {
+   "texte": "et creuse au bon endroit. » Avant d'écrire, remplis un plan avec trois cases : début, problème, fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "problème",
+     "fin",
+     "plan"
+    ]
+   }
+  },
+  {
+   "texte": "Dans L'Île au trésor, un roman écrit il y a plus de cent ans, l'aventure commence aussi avec une carte.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "qui",
+     "où",
+     "quand",
+     "problème",
+     "fin"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 421,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-25"
+}

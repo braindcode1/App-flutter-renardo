@@ -1,0 +1,52 @@
+{
+ "id": "com-411",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 427,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Lire un article de presse",
+ "badge": "Léo présente son cours",
+ "accroche": "Lire un article de presse",
+ "pages": [
+  {
+   "texte": "Un article de presse raconte un fait réel et récent.",
+   "dessin": {
+    "type": "image",
+    "src": 427
+   }
+  },
+  {
+   "texte": "Il est écrit par un ou une journaliste.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "journaliste"
+    ]
+   }
+  },
+  {
+   "texte": "En haut, le titre annonce le sujet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titre"
+    ]
+   }
+  },
+  {
+   "texte": "L'un des premiers journaux français, La Gazette, a été créé par Théophraste Renaudot en 1631.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 427,
+ "pays": "gd",
+ "relu": false,
+ "date": "2028-02-15"
+}

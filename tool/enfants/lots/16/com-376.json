@@ -1,0 +1,54 @@
+{
+ "id": "com-376",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 605,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Je découvre la flûte à bec",
+ "badge": "Emma présente son cours",
+ "accroche": "Je découvre la flûte à bec",
+ "pages": [
+  {
+   "texte": "La flûte à bec est un instrument à vent de la famille des bois.",
+   "dessin": {
+    "type": "image",
+    "src": 605
+   }
+  },
+  {
+   "texte": "Elle a un bec où l'on pose les lèvres, et des trous : sept devant et un derrière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bec",
+     "trous"
+    ]
+   }
+  },
+  {
+   "texte": "On place la main gauche en haut et la main droite en bas.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gauche en haut",
+     "la"
+    ]
+   }
+  },
+  {
+   "texte": "L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 605,
+ "pays": "mn",
+ "relu": false,
+ "date": "2028-01-11"
+}

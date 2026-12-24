@@ -1,0 +1,155 @@
+{
+ "id": "devoir-408",
+ "serie": "devoir",
+ "lecon": 408,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Les lettres qu'on n'entend pas",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les lettres qu'on n'entend pas",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les lettres qu'on n'entend pas.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 408,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "À la fin de certains mots, il y a une lettre que l'on écrit mais que l'on n'entend pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 408
+   }
+  },
+  {
+   "texte": "C'est une lettre muette. Dans petit, on n'entend pas le t.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "lettre muette",
+     "petit",
+     "t"
+    ]
+   }
+  },
+  {
+   "texte": "Dans grand, on n'entend pas le d.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "t",
+     "grand",
+     "d"
+    ]
+   }
+  },
+  {
+   "texte": "Dans gros, on n'entend pas le s.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "t",
+     "d",
+     "gros"
+    ]
+   }
+  },
+  {
+   "texte": "Comment la deviner ? Voici une astuce : cherche un mot de la même famille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "t",
+     "d",
+     "s",
+     "même famille"
+    ]
+   }
+  },
+  {
+   "texte": "Petit, petite : j'entends le t !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petit",
+     "t",
+     "d",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "Grand, grande : j'entends le d !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "t",
+     "grand",
+     "d",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "La lettre h est muette elle aussi : on l'écrit au début de hibou, mais on ne l'entend pas.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "lettre muette",
+     "petit",
+     "t",
+     "grand",
+     "d"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 408,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-12"
+}

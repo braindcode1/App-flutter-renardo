@@ -1,0 +1,45 @@
+{
+ "id": "com-181",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 586,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Mon assiette équilibrée",
+ "badge": "Mon jeu préféré",
+ "accroche": "Remplis bien ton assiette",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mon assiette équilibrée !",
+   "dessin": {
+    "type": "question",
+    "texte": "Remplis bien ton assiette"
+   }
+  },
+  {
+   "texte": "Remplis bien ton assiette. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mon assiette équilibrée",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Mon assiette équilibrée",
+  "texte": "Remplis bien ton assiette",
+  "kit": "assiette-equilibree",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 586,
+ "pays": "mn",
+ "relu": false,
+ "date": "2027-06-30"
+}

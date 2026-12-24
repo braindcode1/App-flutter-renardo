@@ -1,0 +1,139 @@
+{
+ "id": "devoir-082",
+ "serie": "devoir",
+ "lecon": 82,
+ "matiere": "anglais",
+ "eleve": "rayan",
+ "titre": "My name's… Je me présente",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "My name's… Je me présente",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : My name's… Je me présente.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 82,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour demander le prénom de quelqu'un : What's your name?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 82
+   }
+  },
+  {
+   "texte": "On répond : My name's Charlie. (je m'appelle Charlie).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "My name's Charlie."
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire son âge : I'm seven years old. (j'ai sept ans) :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I'm seven years old."
+    ]
+   }
+  },
+  {
+   "texte": "en anglais, on utilise le verbe être, mot à mot « je suis sept ans ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 82,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander où l'on habite : Where do you live?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Where do you live?"
+    ]
+   }
+  },
+  {
+   "texte": "On répond : I live in Lyon. (j'habite à Lyon).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I live in Lyon."
+    ]
+   }
+  },
+  {
+   "texte": "Pour présenter un ami : This is my friend. (voici mon ami).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "This is my friend."
+    ]
+   }
+  },
+  {
+   "texte": "Le prénom se dit first name en anglais, et le nom de famille, surname.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "What's your name?",
+     "My name's Charlie.",
+     "I'm seven years old.",
+     "Where do you live?",
+     "I live in Lyon.",
+     "This is my friend."
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 82,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-23"
+}

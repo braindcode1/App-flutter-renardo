@@ -1,0 +1,56 @@
+{
+ "id": "com-439",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 20,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Ma bande dessinée",
+ "badge": "Lucía présente son cours",
+ "accroche": "Ma bande dessinée",
+ "pages": [
+  {
+   "texte": "Une BD raconte une histoire en cases.",
+   "dessin": {
+    "type": "image",
+    "src": 20
+   }
+  },
+  {
+   "texte": "Chaque case montre un moment : le début, l'action, le problème, la fin.",
+   "dessin": {
+    "type": "image",
+    "src": 20,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
+   "dessin": {
+    "type": "image",
+    "src": 20,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Dans une BD, les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 20,
+ "pays": "ee",
+ "relu": false,
+ "date": "2028-03-14"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-297",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 587,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Créer un enchaînement",
+ "badge": "Noé présente son cours",
+ "accroche": "Créer un enchaînement",
+ "pages": [
+  {
+   "texte": "En acrobatie à plusieurs, on crée des figures que l'on ne peut pas faire seul.",
+   "dessin": {
+    "type": "image",
+    "src": 587
+   }
+  },
+  {
+   "texte": "Chacun a un rôle. Le porteur est en bas : il est solide et bien placé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rôle",
+     "porteur"
+    ]
+   }
+  },
+  {
+   "texte": "Le voltigeur monte ou s'appuie : il est léger et précis.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voltigeur"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les cirques et les gymnases,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 587,
+ "pays": "ie",
+ "relu": false,
+ "date": "2027-10-24"
+}

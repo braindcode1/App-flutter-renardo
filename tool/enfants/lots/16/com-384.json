@@ -1,0 +1,45 @@
+{
+ "id": "com-384",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 299,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Devine avec un seul indice",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comme une I.A., mais en mieux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Devine avec un seul indice !",
+   "dessin": {
+    "type": "question",
+    "texte": "Comme une I.A., mais en mieux"
+   }
+  },
+  {
+   "texte": "Comme une I.A., mais en mieux. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Devine avec un seul indice",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Devine avec un seul indice",
+  "texte": "Comme une I.A., mais en mieux",
+  "kit": "oeil-machine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 299,
+ "pays": "qa",
+ "relu": false,
+ "date": "2028-01-19"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "devoir-329",
+ "serie": "devoir",
+ "lecon": 329,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "La Terre tourne autour du Soleil",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "La Terre tourne autour du Soleil",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Terre tourne autour du Soleil.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 329,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "En plus de tourner sur elle-même, la Terre tourne autour du Soleil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 329
+   }
+  },
+  {
+   "texte": "Ce grand voyage s'appelle la révolution.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "révolution"
+    ]
+   }
+  },
+  {
+   "texte": "Il dure environ 365 jours et un quart : c'est une année.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "365 jours et un quart",
+     "année"
+    ]
+   }
+  },
+  {
+   "texte": "Comme on ne compte pas les quarts de jour, on ajoute un jour tous les quatre ans : le 29 février.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "29 février"
+    ]
+   }
+  },
+  {
+   "texte": "Cette année de 366 jours s'appelle une année bissextile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "année",
+     "année bissextile"
+    ]
+   }
+  },
+  {
+   "texte": "L'axe de la Terre est penché.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "penché"
+    ]
+   }
+  },
+  {
+   "texte": "Début janvier, en plein hiver pour la France, la Terre est un peu plus proche du Soleil qu'en juillet.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "révolution",
+     "365 jours et un quart",
+     "année",
+     "29 février",
+     "année bissextile",
+     "penché"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 329,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-25"
+}

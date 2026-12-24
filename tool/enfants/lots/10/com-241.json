@@ -1,0 +1,54 @@
+{
+ "id": "com-241",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 550,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Le circuit en symboles",
+ "badge": "Malik présente son cours",
+ "accroche": "Le circuit en symboles",
+ "pages": [
+  {
+   "texte": "Pour dessiner un circuit, on utilise des symboles identiques partout : c'est un schéma normalisé.",
+   "dessin": {
+    "type": "image",
+    "src": 550
+   }
+  },
+  {
+   "texte": "La pile : deux traits parallèles, un long pour la borne + et un court pour la borne −.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile",
+     "long",
+     "court"
+    ]
+   }
+  },
+  {
+   "texte": "La lampe : un rond avec une croix.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lampe"
+    ]
+   }
+  },
+  {
+   "texte": "Grâce aux mêmes symboles, un élève français",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 550,
+ "pays": "gy",
+ "relu": false,
+ "date": "2027-08-29"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-234",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 508,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Les décomposeurs du sol",
+ "badge": "Sofia présente son cours",
+ "accroche": "Les décomposeurs du sol",
+ "pages": [
+  {
+   "texte": "En forêt, les feuilles tombent chaque automne, et pourtant elles ne s'empilent pas sans fin.",
+   "dessin": {
+    "type": "image",
+    "src": 508
+   }
+  },
+  {
+   "texte": "Elles sont mangées et transformées par les décomposeurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "décomposeurs"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, de petits animaux, comme les cloportes et les vers de terre, découpent les feuilles en miettes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "découpent"
+    ]
+   }
+  },
+  {
+   "texte": "Le champignon que tu vois en forêt n'est qu'une partie de l'être vivant :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 508,
+ "pays": "tz",
+ "relu": false,
+ "date": "2027-08-22"
+}

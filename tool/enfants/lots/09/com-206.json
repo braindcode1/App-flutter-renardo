@@ -1,0 +1,54 @@
+{
+ "id": "com-206",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 507,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "De la fleur au fruit",
+ "badge": "Kenji présente son cours",
+ "accroche": "De la fleur au fruit",
+ "pages": [
+  {
+   "texte": "Regarde une fleur de cerisier.",
+   "dessin": {
+    "type": "image",
+    "src": 507
+   }
+  },
+  {
+   "texte": "Autour, les pétales attirent les insectes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pétales"
+    ]
+   }
+  },
+  {
+   "texte": "À l'intérieur, les étamines portent le pollen, une poudre souvent jaune.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étamines",
+     "pollen",
+     "vent"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les scientifiques, la tomate, la courgette et le concombre sont des fruits :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 507,
+ "pays": "ht",
+ "relu": false,
+ "date": "2027-07-25"
+}

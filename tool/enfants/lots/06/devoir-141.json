@@ -1,0 +1,132 @@
+{
+ "id": "devoir-141",
+ "serie": "devoir",
+ "lecon": 141,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les fractions d'un tout",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les fractions d'un tout",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fractions d'un tout.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 141,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Quand on partage un tout en parts égales, chaque part est une fraction du tout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 141
+   }
+  },
+  {
+   "texte": "Partagé en 2 : chaque part est un demi (1/2).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un demi"
+    ]
+   }
+  },
+  {
+   "texte": "En 3 : un tiers (1/3). En 4 : un quart (1/4).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un tiers",
+     "un quart"
+    ]
+   }
+  },
+  {
+   "texte": "Si une tarte est coupée en 8 parts égales et que j'en mange 3, j'ai mangé trois huitièmes (3/8) de la tarte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "parts égales",
+     "trois huitièmes"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : plus on coupe de parts, plus chaque part est petite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 141,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Un quart est plus petit qu'un demi !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un demi",
+     "un quart"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « fraction » vient du latin frangere, qui veut dire « casser ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "parts égales",
+     "fraction",
+     "un demi",
+     "un tiers",
+     "un quart",
+     "trois huitièmes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 141,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-21"
+}

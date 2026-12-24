@@ -1,0 +1,45 @@
+{
+ "id": "com-128",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 308,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Vivant ou pas ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Il naît, il grandit, il meurt",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Vivant ou pas ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Il naît, il grandit, il meurt"
+   }
+  },
+  {
+   "texte": "Il naît, il grandit, il meurt. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Vivant ou pas ?",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Vivant ou pas ?",
+  "texte": "Il naît, il grandit, il meurt",
+  "kit": "vivant-ou-pas",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 308,
+ "pays": "ph",
+ "relu": false,
+ "date": "2027-05-08"
+}

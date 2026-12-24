@@ -1,0 +1,54 @@
+{
+ "id": "com-221",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 598,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Vite ou lentement : le tempo",
+ "badge": "Priya présente son cours",
+ "accroche": "Vite ou lentement : le tempo",
+ "pages": [
+  {
+   "texte": "Le tempo, c'est la vitesse de la musique, donc la vitesse de sa pulsation.",
+   "dessin": {
+    "type": "image",
+    "src": 598
+   }
+  },
+  {
+   "texte": "Une berceuse a un tempo lent, pour s'endormir.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tempo",
+     "lent"
+    ]
+   }
+  },
+  {
+   "texte": "Une musique de course a un tempo rapide.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tempo",
+     "rapide"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « tempo » vient de l'italien et veut dire « temps ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 598,
+ "pays": "lc",
+ "relu": false,
+ "date": "2027-08-09"
+}

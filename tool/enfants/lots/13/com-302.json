@@ -1,0 +1,55 @@
+{
+ "id": "com-302",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 73,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "L'Égypte des pharaons",
+ "badge": "Hugo présente son cours",
+ "accroche": "L'Égypte des pharaons",
+ "pages": [
+  {
+   "texte": "L'Égypte s'étend le long du Nil.",
+   "dessin": {
+    "type": "image",
+    "src": 73
+   }
+  },
+  {
+   "texte": "Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver.",
+   "dessin": {
+    "type": "image",
+    "src": 73,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Vers 3000 avant Jésus-Christ naît le premier royaume unifié d'Égypte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Égypte",
+     "3000 avant Jésus-Christ"
+    ]
+   }
+  },
+  {
+   "texte": "Le tombeau de Ramsès II a été creusé dans la roche, dans la vallée des Rois, près de Thèbes.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 73,
+ "pays": "ly",
+ "relu": false,
+ "date": "2027-10-29"
+}

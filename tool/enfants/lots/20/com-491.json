@@ -1,0 +1,52 @@
+{
+ "id": "com-491",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 463,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Multiplier deux décimaux",
+ "badge": "Jade présente son cours",
+ "accroche": "Multiplier deux décimaux",
+ "pages": [
+  {
+   "texte": "Un rectangle mesure 1,2 dm sur 0,3 dm.",
+   "dessin": {
+    "type": "image",
+    "src": 463
+   }
+  },
+  {
+   "texte": "Quelle est son aire ? En centimètres, c'est 12 cm sur 3 cm : 12 × 3 = 36 petits carrés de 1 cm².",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "12 × 3 = 36"
+    ]
+   }
+  },
+  {
+   "texte": "Or 100 cm² font 1 dm², donc l'aire est de 36 centièmes : 1,2 × 0,3 = 0,36.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1,2 × 0,3 = 0,36"
+    ]
+   }
+  },
+  {
+   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 463,
+ "pays": "fr",
+ "relu": false,
+ "date": "2028-05-05"
+}

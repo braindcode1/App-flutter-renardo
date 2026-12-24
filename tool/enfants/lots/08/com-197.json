@@ -1,0 +1,54 @@
+{
+ "id": "com-197",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 61,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "1789 : les droits de l'Homme",
+ "badge": "Hugo présente son cours",
+ "accroche": "1789 : les droits de l'Homme",
+ "pages": [
+  {
+   "texte": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges :",
+   "dessin": {
+    "type": "image",
+    "src": 61
+   }
+  },
+  {
+   "texte": "la noblesse et le clergé perdent leurs avantages.",
+   "dessin": {
+    "type": "image",
+    "src": 61,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "26 août 1789"
+    ]
+   }
+  },
+  {
+   "texte": "La Déclaration de 1789 est toujours inscrite dans notre Constitution d'aujourd'hui.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 61,
+ "pays": "gt",
+ "relu": false,
+ "date": "2027-07-16"
+}

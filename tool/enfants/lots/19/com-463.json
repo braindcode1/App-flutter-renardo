@@ -1,0 +1,45 @@
+{
+ "id": "com-463",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 26,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon image, mon choix",
+ "badge": "Lucía présente son cours",
+ "accroche": "Mon image, mon choix",
+ "pages": [
+  {
+   "texte": "Une photo de ton visage est une information personnelle.",
+   "dessin": {
+    "type": "image",
+    "src": 26
+   }
+  },
+  {
+   "texte": "Une fois envoyée sur internet ou à une IA, on ne sait pas toujours où elle va.",
+   "dessin": {
+    "type": "image",
+    "src": 26,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, chacun a un droit sur son image :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 26,
+ "pays": "mx",
+ "relu": false,
+ "date": "2028-04-07"
+}

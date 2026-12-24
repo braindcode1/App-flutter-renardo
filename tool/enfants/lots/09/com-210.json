@@ -1,0 +1,47 @@
+{
+ "id": "com-210",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 484,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Ukraine",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Ukraine !",
+ "pages": [
+  {
+   "texte": "Capitale : Kiev (Kyiv). On y parle : ukrainien.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ua.webp",
+    "legende": "Ukraine"
+   }
+  },
+  {
+   "texte": "On y peint des œufs de Pâques, les pyssanky.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Kiev (Kyiv)",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Bortsch.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bortsch"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 484,
+ "pays": "ua",
+ "relu": false,
+ "date": "2027-07-29"
+}

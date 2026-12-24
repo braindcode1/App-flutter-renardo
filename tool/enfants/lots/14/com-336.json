@@ -1,0 +1,47 @@
+{
+ "id": "com-336",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 400,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Nigeria",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Nigeria !",
+ "pages": [
+  {
+   "texte": "Capitale : Abuja. On y parle : anglais, haoussa, yoruba, igbo.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ng.webp",
+    "legende": "Nigeria"
+   }
+  },
+  {
+   "texte": "Nollywood tourne des milliers de films.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Abuja",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Jollof et suya.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jollof et suya"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 400,
+ "pays": "ng",
+ "relu": false,
+ "date": "2027-12-02"
+}

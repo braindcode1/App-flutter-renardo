@@ -1,0 +1,45 @@
+{
+ "id": "com-107",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 574,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les dominos des syllabes",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le mot, puis ses morceaux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos des syllabes !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le mot, puis ses morceaux"
+   }
+  },
+  {
+   "texte": "Le mot, puis ses morceaux. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les dominos des syllabes",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les dominos des syllabes",
+  "texte": "Le mot, puis ses morceaux",
+  "kit": "peche-syllabes",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 574,
+ "pays": "ly",
+ "relu": false,
+ "date": "2027-04-17"
+}

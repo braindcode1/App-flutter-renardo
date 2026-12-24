@@ -1,0 +1,47 @@
+{
+ "id": "com-042",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 596,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Suède",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Suède !",
+ "pages": [
+  {
+   "texte": "Capitale : Stockholm. On y parle : suédois.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-se.webp",
+    "legende": "Suède"
+   }
+  },
+  {
+   "texte": "Elle remet les prix Nobel.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Stockholm",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Boulettes de viande.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Boulettes de viande"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 596,
+ "pays": "se",
+ "relu": false,
+ "date": "2027-02-11"
+}

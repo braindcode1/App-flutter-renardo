@@ -1,0 +1,99 @@
+{
+ "id": "devoir-022",
+ "serie": "devoir",
+ "lecon": 22,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "J'imagine un personnage",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "J'imagine un personnage",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'imagine un personnage.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 22,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Un bon personnage a un nom, une apparence, un caractère et un rêve.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 22
+   }
+  },
+  {
+   "texte": "L'IA peut te poser des questions pour t'aider à l'imaginer : que mange-t-il ? de quoi a-t-il peur ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 22,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Mais c'est toi qui décides de tout, et c'est toi qui le dessines !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 22,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Riko a été imaginé avec ses lunettes, son sweat vert et ses grandes oreilles pour donner envie d'apprendre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nom",
+     "apparence",
+     "caractère",
+     "rêve"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 22,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-22"
+}

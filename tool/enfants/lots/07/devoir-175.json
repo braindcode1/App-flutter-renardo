@@ -1,0 +1,120 @@
+{
+ "id": "devoir-175",
+ "serie": "devoir",
+ "lecon": 175,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "La symétrie",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La symétrie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La symétrie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 175,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 175
+   }
+  },
+  {
+   "texte": "à la même distance, sur une ligne perpendiculaire à l'axe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe",
+     "même distance",
+     "perpendiculaire"
+    ]
+   }
+  },
+  {
+   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe"
+    ]
+   }
+  },
+  {
+   "texte": "Avec un axe oblique (en diagonale des carreaux), on compte en suivant les diagonales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe",
+     "oblique"
+    ]
+   }
+  },
+  {
+   "texte": "La figure symétrique a la même forme et la même taille, mais elle est « retournée », comme dans un miroir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "symétrique"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "symétrie axiale",
+     "symétrique",
+     "axe",
+     "même distance",
+     "perpendiculaire",
+     "oblique"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 175,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-24"
+}

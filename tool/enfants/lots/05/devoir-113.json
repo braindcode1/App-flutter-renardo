@@ -1,0 +1,138 @@
+{
+ "id": "devoir-113",
+ "serie": "devoir",
+ "lecon": 113,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les accords dans le groupe nominal",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les accords dans le groupe nominal",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les accords dans le groupe nominal.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 113,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Le groupe nominal, c'est le nom avec les mots qui l'accompagnent : les petites filles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 113
+   }
+  },
+  {
+   "texte": "Le déterminant, le nom et l'adjectif s'accordent ensemble : c'est la chaîne d'accords.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chaîne d'accords",
+     "s",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Au pluriel, on ajoute souvent un s ; au féminin, un e.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Mais il y a des cas particuliers : un jeu, des jeux ; un oiseau, des oiseaux ; un cheval, des chevaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s",
+     "e",
+     "x",
+     "x"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, le féminin s'entend : un lecteur, une lectrice ; joyeux, joyeuse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s",
+     "e",
+     "x",
+     "x"
+    ]
+   }
+  },
+  {
+   "texte": "Un bocal, des bocaux ; un journal, des journaux : beaucoup de mots en -al font leur pluriel en -aux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Mais on dit des festivals !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "groupe nominal",
+     "les petites filles",
+     "chaîne d'accords",
+     "s",
+     "e",
+     "x"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 113,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-23"
+}

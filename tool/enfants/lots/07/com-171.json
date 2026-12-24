@@ -1,0 +1,54 @@
+{
+ "id": "com-171",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 91,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Can I ? You can't !",
+ "badge": "Emma présente son cours",
+ "accroche": "Can I ? You can't !",
+ "pages": [
+  {
+   "texte": "Pour dire qu'on peut faire quelque chose, on utilise can ; pour dire qu'on ne peut pas, can't.",
+   "dessin": {
+    "type": "image",
+    "src": 91
+   }
+  },
+  {
+   "texte": "À la piscine : You can't run in the swimming pool. (tu ne peux pas courir à la piscine).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "can",
+     "can't"
+    ]
+   }
+  },
+  {
+   "texte": "Can you jump in the water? (peux-tu sauter dans l'eau ?) Yes, you can. (oui, tu peux).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "can",
+     "Yes, you can."
+    ]
+   }
+  },
+  {
+   "texte": "Can sert aussi pour ce qu'on sait faire : I can swim, je sais nager.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 91,
+ "pays": "bd",
+ "relu": false,
+ "date": "2027-06-20"
+}

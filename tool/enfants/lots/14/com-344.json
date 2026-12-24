@@ -1,0 +1,45 @@
+{
+ "id": "com-344",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 2,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Robot ou IA ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Robot ou IA ?",
+ "pages": [
+  {
+   "texte": "Un robot est une machine qui bouge : un bras",
+   "dessin": {
+    "type": "image",
+    "src": 2
+   }
+  },
+  {
+   "texte": "qui fabrique des voitures, un aspirateur qui roule tout seul.",
+   "dessin": {
+    "type": "image",
+    "src": 2,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 2,
+ "pays": "al",
+ "relu": false,
+ "date": "2027-12-10"
+}

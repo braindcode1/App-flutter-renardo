@@ -1,0 +1,54 @@
+{
+ "id": "com-236",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 531,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Je me repère sur le planisphère",
+ "badge": "Nathan présente son cours",
+ "accroche": "Je me repère sur le planisphère",
+ "pages": [
+  {
+   "texte": "Sur un planisphère, on trace des lignes imaginaires.",
+   "dessin": {
+    "type": "image",
+    "src": 531
+   }
+  },
+  {
+   "texte": "L'équateur fait le tour de la Terre, à égale distance des deux pôles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équateur"
+    ]
+   }
+  },
+  {
+   "texte": "Il la partage en deux hémisphères : le nord, où se trouve l'Europe, et le sud, où se trouve l'Australie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hémisphères",
+     "nord",
+     "sud"
+    ]
+   }
+  },
+  {
+   "texte": "Le tour de la Terre à l'équateur mesure environ 40 000 kilomètres.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 531,
+ "pays": "mc",
+ "relu": false,
+ "date": "2027-08-24"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "com-026",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 79,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "One, two, three ! Les nombres et les couleurs",
+ "badge": "Emma présente son cours",
+ "accroche": "One, two, three ! Les nombres et les couleurs",
+ "pages": [
+  {
+   "texte": "Pour compter en anglais : one (1), two (2), three (3), four (4), five (5).",
+   "dessin": {
+    "type": "image",
+    "src": 79
+   }
+  },
+  {
+   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "one",
+     "two",
+     "One, two, buckle my shoe"
+    ]
+   }
+  },
+  {
+   "texte": "j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "three",
+     "four"
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, la couleur se place avant le mot : on dit a red apple, mot à mot « une rouge pomme » !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 79,
+ "pays": "lc",
+ "relu": false,
+ "date": "2027-01-26"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "devoir-139",
+ "serie": "devoir",
+ "lecon": 139,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Le signe ×",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le signe ×",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le signe ×.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 139,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Quand on ajoute plusieurs fois le même nombre, on peut multiplier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 139
+   }
+  },
+  {
+   "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20, c'est 7 × 20 (« sept fois vingt ») = 140.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "7 × 20"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 139,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "mais aussi 4 rangées de 8 salades : 8 × 4 = 4 × 8 = 32.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "8 × 4 = 4"
+    ]
+   }
+  },
+  {
+   "texte": "L'ordre ne change pas le résultat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 139,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On apprend les tables de 2, de 5 et de 10 au CE1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tables"
+    ]
+   }
+  },
+  {
+   "texte": "Le signe × a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "multiplier",
+     "7 × 20",
+     "8 × 4 = 4 × 8 = 32",
+     "tables"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 139,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-19"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-500",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 619,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je compose une mélodie",
+ "badge": "Priya présente son cours",
+ "accroche": "Je compose une mélodie",
+ "pages": [
+  {
+   "texte": "Une mélodie est une suite de notes que l'on peut chanter.",
+   "dessin": {
+    "type": "image",
+    "src": 619
+   }
+  },
+  {
+   "texte": "Comme un texte, elle est faite de phrases, avec des respirations.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "phrases"
+    ]
+   }
+  },
+  {
+   "texte": "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cinq notes",
+     "do"
+    ]
+   }
+  },
+  {
+   "texte": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 619,
+ "pays": "sg",
+ "relu": false,
+ "date": "2028-05-14"
+}

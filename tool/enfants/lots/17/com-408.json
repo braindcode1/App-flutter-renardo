@@ -1,0 +1,45 @@
+{
+ "id": "com-408",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 84,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mr Wolf's clock",
+ "badge": "Mon jeu préféré",
+ "accroche": "What's the time?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mr Wolf's clock !",
+   "dessin": {
+    "type": "question",
+    "texte": "What's the time?"
+   }
+  },
+  {
+   "texte": "What's the time? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mr Wolf's clock",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Mr Wolf's clock",
+  "texte": "What's the time?",
+  "kit": "wolf-time",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 84,
+ "pays": "lk",
+ "relu": false,
+ "date": "2028-02-12"
+}

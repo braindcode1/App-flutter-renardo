@@ -1,0 +1,147 @@
+{
+ "id": "devoir-491",
+ "serie": "devoir",
+ "lecon": 491,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Madrid, México, Buenos Aires",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Madrid, México, Buenos Aires",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Madrid, México, Buenos Aires.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 491,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Madrid est la capitale de l'Espagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 491
+   }
+  },
+  {
+   "texte": "On s'y promène sur la Plaza Mayor et dans le grand parc du Retiro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plaza Mayor",
+     "Retiro"
+    ]
+   }
+  },
+  {
+   "texte": "Mexico, en espagnol Ciudad de México (siou-dad dé mé-khi-ko), est la capitale du Mexique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mexico",
+     "Ciudad de México",
+     "Mexique",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "Sa place immense s'appelle le Zócalo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Zócalo"
+    ]
+   }
+  },
+  {
+   "texte": "Buenos Aires est la capitale de l'Argentine, en Amérique du Sud.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Buenos Aires",
+     "Argentine",
+     "es"
+    ]
+   }
+  },
+  {
+   "texte": "Sur la Plaza de Mayo se trouve la Casa Rosada, la maison rose où travaille le président ou la présidente.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plaza de Mayo",
+     "Casa Rosada",
+     "où"
+    ]
+   }
+  },
+  {
+   "texte": "La ville de Mexico est construite là où se trouvait Tenochtitlan,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "la capitale des Aztèques, bâtie sur une île au milieu d'un lac.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 491,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Madrid",
+     "Espagne",
+     "Plaza Mayor",
+     "Retiro",
+     "Mexico",
+     "Ciudad de México"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 491,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-05-05"
+}

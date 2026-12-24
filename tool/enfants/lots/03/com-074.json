@@ -1,0 +1,52 @@
+{
+ "id": "com-074",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 370,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Au bord de l'eau",
+ "badge": "Inès présente son cours",
+ "accroche": "Au bord de l'eau",
+ "pages": [
+  {
+   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière,",
+   "dessin": {
+    "type": "image",
+    "src": 370
+   }
+  },
+  {
+   "texte": "un adulte me surveille toujours, sans me quitter des yeux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "adulte me surveille"
+    ]
+   }
+  },
+  {
+   "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jamais seul"
+    ]
+   }
+  },
+  {
+   "texte": "Les brassards flottent parce qu'ils sont remplis d'air, qui est beaucoup plus léger que l'eau.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 370,
+ "pays": "pk",
+ "relu": false,
+ "date": "2027-03-15"
+}

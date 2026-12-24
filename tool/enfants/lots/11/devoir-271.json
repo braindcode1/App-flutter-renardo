@@ -1,0 +1,144 @@
+{
+ "id": "devoir-271",
+ "serie": "devoir",
+ "lecon": 271,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Mozart, un enfant musicien",
+ "badge": "Mon devoir : La musique",
+ "accroche": "Mozart, un enfant musicien",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mozart, un enfant musicien.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 271,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "Wolfgang Amadeus Mozart est un compositeur : il invente de la musique et l'écrit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 271
+   }
+  },
+  {
+   "texte": "Il est né en 1756 à Salzbourg, une ville qui se trouve aujourd'hui en Autriche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1756",
+     "Salzbourg"
+    ]
+   }
+  },
+  {
+   "texte": "Très jeune, il joue du clavecin et du violon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 271,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Vers 5 ans, il compose ses premiers petits morceaux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5 ans"
+    ]
+   }
+  },
+  {
+   "texte": "Avec son père et sa sœur Nannerl, il voyage dans toute l'Europe",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 271,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "et joue devant des rois et des reines : on l'appelle un enfant prodige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "enfant prodige"
+    ]
+   }
+  },
+  {
+   "texte": "Mozart a écrit douze variations sur la mélodie d'une chanson française, « Ah ! vous dirai-je, maman ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Il n'a pas inventé l'air, mais il l'a transformé de mille façons.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 271,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Wolfgang Amadeus Mozart",
+     "compositeur",
+     "1756",
+     "Salzbourg",
+     "5 ans",
+     "enfant prodige"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 271,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-28"
+}

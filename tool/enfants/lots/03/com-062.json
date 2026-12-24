@@ -1,0 +1,45 @@
+{
+ "id": "com-062",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 432,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La frise des périodes",
+ "badge": "Mon jeu préféré",
+ "accroche": "Du plus ancien au plus récent",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La frise des périodes !",
+   "dessin": {
+    "type": "question",
+    "texte": "Du plus ancien au plus récent"
+   }
+  },
+  {
+   "texte": "Du plus ancien au plus récent. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La frise des périodes",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La frise des périodes",
+  "texte": "Du plus ancien au plus récent",
+  "kit": "frise",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 432,
+ "pays": "gq",
+ "relu": false,
+ "date": "2027-03-03"
+}

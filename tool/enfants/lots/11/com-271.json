@@ -1,0 +1,45 @@
+{
+ "id": "com-271",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 586,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Lire une carte d'orientation",
+ "badge": "Kenji présente son cours",
+ "accroche": "Lire une carte d'orientation",
+ "pages": [
+  {
+   "texte": "Une carte d'orientation est très précise.",
+   "dessin": {
+    "type": "image",
+    "src": 586
+   }
+  },
+  {
+   "texte": "Trois outils t'aident à la lire.",
+   "dessin": {
+    "type": "image",
+    "src": 586,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans une course, chaque balise porte un code.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 586,
+ "pays": "bb",
+ "relu": false,
+ "date": "2027-09-28"
+}

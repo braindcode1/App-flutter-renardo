@@ -1,0 +1,137 @@
+{
+ "id": "devoir-404",
+ "serie": "devoir",
+ "lecon": 404,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les métiers qui soignent et protègent",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les métiers qui soignent et protègent",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Nathan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les métiers qui soignent et protègent.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 404,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Certains métiers servent à soigner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 404
+   }
+  },
+  {
+   "texte": "La médecin ou le médecin examine les malades.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "médecin"
+    ]
+   }
+  },
+  {
+   "texte": "L'infirmière ou l'infirmier fait les pansements et donne les soins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "infirmière"
+    ]
+   }
+  },
+  {
+   "texte": "La pharmacienne ou le pharmacien délivre les médicaments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pharmacienne"
+    ]
+   }
+  },
+  {
+   "texte": "La vétérinaire ou le vétérinaire soigne les animaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vétérinaire"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres métiers servent à protéger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "protéger"
+    ]
+   }
+  },
+  {
+   "texte": "La pompière ou le pompier éteint les incendies et porte secours.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pompière"
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 est un numéro d'urgence gratuit qui fonctionne dans tous les pays de l'Union européenne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "soigner",
+     "médecin",
+     "infirmière",
+     "pharmacienne",
+     "vétérinaire",
+     "protéger"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 404,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-08"
+}

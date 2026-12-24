@@ -1,0 +1,56 @@
+{
+ "id": "com-222",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 19,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "J'invente une histoire",
+ "badge": "Zoé présente son cours",
+ "accroche": "J'invente une histoire",
+ "pages": [
+  {
+   "texte": "Une histoire a un héros, un lieu, un problème et une solution.",
+   "dessin": {
+    "type": "image",
+    "src": 19
+   }
+  },
+  {
+   "texte": "Choisis-les toi-même ! L'IA peut ensuite t'aider à trouver des idées",
+   "dessin": {
+    "type": "image",
+    "src": 19,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "pour la suite ou des mots pour décrire.",
+   "dessin": {
+    "type": "image",
+    "src": 19,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les auteurs de livres réécrivent souvent leur histoire plusieurs fois avant d'être contents.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 19,
+ "pays": "mk",
+ "relu": false,
+ "date": "2027-08-10"
+}

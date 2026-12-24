@@ -1,0 +1,45 @@
+{
+ "id": "com-188",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 82,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Plumes, poils ou écailles ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Touche avec les yeux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Plumes, poils ou écailles ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Touche avec les yeux"
+   }
+  },
+  {
+   "texte": "Touche avec les yeux. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plumes, poils ou écailles ?",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Plumes, poils ou écailles ?",
+  "texte": "Touche avec les yeux",
+  "kit": "classer-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 82,
+ "pays": "au",
+ "relu": false,
+ "date": "2027-07-07"
+}

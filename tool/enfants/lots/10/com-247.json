@@ -1,0 +1,45 @@
+{
+ "id": "com-247",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 462,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La roue des mélanges",
+ "badge": "Mon jeu préféré",
+ "accroche": "Deux couleurs, une surprise",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue des mélanges !",
+   "dessin": {
+    "type": "question",
+    "texte": "Deux couleurs, une surprise"
+   }
+  },
+  {
+   "texte": "Deux couleurs, une surprise. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La roue des mélanges",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La roue des mélanges",
+  "texte": "Deux couleurs, une surprise",
+  "kit": "primaires-melange",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 462,
+ "pays": "fm",
+ "relu": false,
+ "date": "2027-09-04"
+}

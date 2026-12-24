@@ -1,0 +1,142 @@
+{
+ "id": "devoir-352",
+ "serie": "devoir",
+ "lecon": 352,
+ "matiere": "logique",
+ "eleve": "adam",
+ "titre": "L'échiquier et ses cases",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "L'échiquier et ses cases",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'échiquier et ses cases.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 352,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "L'échiquier est un grand carré de 64 cases : 8 rangées de 8 cases.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 352
+   }
+  },
+  {
+   "texte": "Les cases sont tour à tour claires et foncées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "claires",
+     "foncées"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien le poser, retiens ceci : la case du coin en bas à droite est toujours claire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en bas à droite"
+    ]
+   }
+  },
+  {
+   "texte": "Les lignes qui vont de gauche à droite s'appellent les rangées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rangées"
+    ]
+   }
+  },
+  {
+   "texte": "Elles sont numérotées de 1 à 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 352,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les lignes qui vont de bas en haut s'appellent les colonnes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "colonnes"
+    ]
+   }
+  },
+  {
+   "texte": "Elles sont nommées de a à h.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 352,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au début d'une partie, la moitié des cases est occupée : 32 pièces sont posées sur les 64 cases.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "échiquier",
+     "64 cases",
+     "claires",
+     "foncées",
+     "en bas à droite",
+     "rangées"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 352,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-18"
+}

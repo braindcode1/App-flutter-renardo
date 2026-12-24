@@ -1,0 +1,53 @@
+{
+ "id": "com-460",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 611,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Musiques du monde",
+ "badge": "Emma présente son cours",
+ "accroche": "Musiques du monde",
+ "pages": [
+  {
+   "texte": "Il existe des milliers d'instruments dans le monde.",
+   "dessin": {
+    "type": "image",
+    "src": 611
+   }
+  },
+  {
+   "texte": "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Afrique de l'Ouest",
+     "kora"
+    ]
+   }
+  },
+  {
+   "texte": "Le djembé est un tambour que l'on frappe à mains nues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "djembé"
+    ]
+   }
+  },
+  {
+   "texte": "Le steel drum, des îles de Trinité-et-Tobago,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 611,
+ "pays": "hu",
+ "relu": false,
+ "date": "2028-04-04"
+}

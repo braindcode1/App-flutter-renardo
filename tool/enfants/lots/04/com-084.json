@@ -1,0 +1,47 @@
+{
+ "id": "com-084",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 568,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Haïti",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Haïti !",
+ "pages": [
+  {
+   "texte": "Capitale : Port-au-Prince. On y parle : créole, français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ht.webp",
+    "legende": "Haïti"
+   }
+  },
+  {
+   "texte": "Ses peintures sont très colorées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Port-au-Prince",
+     "Caraïbes"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Griot et riz djon-djon.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Griot et riz djon-djon"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 568,
+ "pays": "ht",
+ "relu": false,
+ "date": "2027-03-25"
+}

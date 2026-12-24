@@ -1,0 +1,47 @@
+{
+ "id": "com-070",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 162,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Burundi",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Burundi !",
+ "pages": [
+  {
+   "texte": "Capitale : Gitega. On y parle : kirundi, français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bi.webp",
+    "legende": "Burundi"
+   }
+  },
+  {
+   "texte": "Ses tambours royaux sont célèbres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Gitega",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Haricots rouges aux bananes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Haricots rouges"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 162,
+ "pays": "bi",
+ "relu": false,
+ "date": "2027-03-11"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-338",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 140,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La marchande de Riko",
+ "badge": "Mon jeu préféré",
+ "accroche": "Des pièces, des billets, des prix",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La marchande de Riko !",
+   "dessin": {
+    "type": "question",
+    "texte": "Des pièces, des billets, des prix"
+   }
+  },
+  {
+   "texte": "Des pièces, des billets, des prix. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La marchande de Riko",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La marchande de Riko",
+  "texte": "Des pièces, des billets, des prix",
+  "kit": "marche-monnaie",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 140,
+ "pays": "st",
+ "relu": false,
+ "date": "2027-12-04"
+}

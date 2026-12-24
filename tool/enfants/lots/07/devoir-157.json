@@ -1,0 +1,124 @@
+{
+ "id": "devoir-157",
+ "serie": "devoir",
+ "lecon": 157,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Les grands nombres",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les grands nombres",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les grands nombres.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 157,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "On range les chiffres par classes de trois : la classe des mille et la classe des unités simples.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 157
+   }
+  },
+  {
+   "texte": "642 130 se lit « six cent quarante-deux mille cent trente ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mille",
+     "642 130",
+     "mille"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mille",
+     "mille"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer : d'abord le nombre de chiffres, puis les chiffres de gauche à droite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 157,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un nombre est divisible par 2 s'il est pair, par 5 s'il finit par 0 ou 5, par 10 s'il finit par 0.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "divisible par 2",
+     "par 5",
+     "par 10"
+    ]
+   }
+  },
+  {
+   "texte": "Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classes",
+     "mille",
+     "unités simples",
+     "642 130",
+     "divisible par 2",
+     "par 5"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 157,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-06"
+}

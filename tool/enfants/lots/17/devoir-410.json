@@ -1,0 +1,155 @@
+{
+ "id": "devoir-410",
+ "serie": "devoir",
+ "lecon": 410,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "J'écris en attaché",
+ "badge": "Mon devoir : Le français",
+ "accroche": "J'écris en attaché",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'écris en attaché.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 410,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "L'écriture attachée s'appelle aussi l'écriture cursive.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 410
+   }
+  },
+  {
+   "texte": "Les lettres d'un mot se tiennent : on lève le crayon le moins possible.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "e",
+     "i",
+     "m"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, regarde la hauteur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hauteur",
+     "a",
+     "e",
+     "o"
+    ]
+   }
+  },
+  {
+   "texte": "Les petites lettres comme a, e, i, m, o restent dans le premier étage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "e",
+     "i",
+     "m"
+    ]
+   }
+  },
+  {
+   "texte": "Les lettres à grande boucle, comme l, b, h, montent très haut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "e",
+     "m",
+     "o"
+    ]
+   }
+  },
+  {
+   "texte": "Les lettres g, j, y descendent sous la ligne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "e",
+     "i",
+     "o"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, pense au sens. Pour a, o, d et g, commence le rond en haut et tourne vers la gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "e",
+     "i",
+     "m"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot cursive vient d'un mot latin qui veut dire courir : le crayon court sur la ligne !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cursive",
+     "hauteur",
+     "a",
+     "e",
+     "i",
+     "m"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 410,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-14"
+}

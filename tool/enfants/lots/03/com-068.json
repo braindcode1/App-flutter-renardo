@@ -1,0 +1,52 @@
+{
+ "id": "com-068",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 130,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'addition en colonnes",
+ "badge": "Jade présente son cours",
+ "accroche": "L'addition en colonnes",
+ "pages": [
+  {
+   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre :",
+   "dessin": {
+    "type": "image",
+    "src": 130
+   }
+  },
+  {
+   "texte": "les unités sous les unités, les dizaines sous les dizaines.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "unités sous les unités"
+    ]
+   }
+  },
+  {
+   "texte": "On commence par la droite : 5 + 7 = 12.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 7 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « retenue » vient de « retenir » : on garde le chiffre en mémoire pour la colonne suivante.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 130,
+ "pays": "dz",
+ "relu": false,
+ "date": "2027-03-09"
+}

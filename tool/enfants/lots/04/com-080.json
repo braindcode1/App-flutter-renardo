@@ -1,0 +1,43 @@
+{
+ "id": "com-080",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 400,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les héros et leurs épreuves",
+ "badge": "Nathan présente son cours",
+ "accroche": "Les héros et leurs épreuves",
+ "pages": [
+  {
+   "texte": "Le héros ou l'héroïne d'un conte doit souvent quitter sa maison",
+   "dessin": {
+    "type": "image",
+    "src": 400
+   }
+  },
+  {
+   "texte": "pour réussir une mission : c'est la quête.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quête"
+    ]
+   }
+  },
+  {
+   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 400,
+ "pays": "rw",
+ "relu": false,
+ "date": "2027-03-21"
+}

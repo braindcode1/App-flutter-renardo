@@ -1,0 +1,124 @@
+{
+ "id": "devoir-172",
+ "serie": "devoir",
+ "lecon": 172,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "L'aire du rectangle",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "L'aire du rectangle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'aire du rectangle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 172,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un rectangle de 5 cm sur 3 cm contient 3 rangées de 5 carreaux de 1 cm² : son aire est 5 × 3 = 15 cm².",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 3 = 15"
+    ]
+   }
+  },
+  {
+   "texte": "Aire du rectangle = longueur × largeur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 172,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aire du carré = côté × côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 172,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les unités d'aire : le centimètre carré (cm²), le décimètre carré (dm²) et le mètre carré (m²).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centimètre carré",
+     "décimètre carré",
+     "mètre carré"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : 1 m² = 100 dm² et 1 dm² = 100 cm², car un carré de 1 dm de côté contient 10 × 10 carrés de 1 cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 m² = 100 dm²"
+    ]
+   }
+  },
+  {
+   "texte": "Un terrain de football mesure environ 7 000 m².",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5 × 3 = 15 cm²",
+     "centimètre carré",
+     "décimètre carré",
+     "mètre carré",
+     "1 m² = 100 dm²"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 172,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-21"
+}

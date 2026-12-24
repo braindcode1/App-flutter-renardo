@@ -1,0 +1,45 @@
+{
+ "id": "com-268",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 196,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le dé du chef d'orchestre",
+ "badge": "Mon jeu préféré",
+ "accroche": "À toi la baguette !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé du chef d'orchestre !",
+   "dessin": {
+    "type": "question",
+    "texte": "À toi la baguette !"
+   }
+  },
+  {
+   "texte": "À toi la baguette ! On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le dé du chef d'orchestre",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le dé du chef d'orchestre",
+  "texte": "À toi la baguette !",
+  "kit": "orchestre-chef",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 196,
+ "pays": "mx",
+ "relu": false,
+ "date": "2027-09-25"
+}

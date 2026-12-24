@@ -1,0 +1,44 @@
+{
+ "id": "com-088",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 545,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "Choisir le bon matériau",
+ "badge": "Léo présente son cours",
+ "accroche": "Choisir le bon matériau",
+ "pages": [
+  {
+   "texte": "Pour choisir un matériau, on part de la contrainte : ce que l'objet doit respecter.",
+   "dessin": {
+    "type": "image",
+    "src": 545
+   }
+  },
+  {
+   "texte": "Ensuite, on cherche la propriété qui répond à cette contrainte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "contrainte",
+     "propriété"
+    ]
+   }
+  },
+  {
+   "texte": "La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 545,
+ "pays": "ml",
+ "relu": false,
+ "date": "2027-03-29"
+}

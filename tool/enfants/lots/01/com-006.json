@@ -1,0 +1,45 @@
+{
+ "id": "com-006",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 103,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Cherche l'intrus",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trois vont ensemble, pas le quatrième",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Cherche l'intrus !",
+   "dessin": {
+    "type": "question",
+    "texte": "Trois vont ensemble, pas le quatrième"
+   }
+  },
+  {
+   "texte": "Trois vont ensemble, pas le quatrième. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cherche l'intrus",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Cherche l'intrus",
+  "texte": "Trois vont ensemble, pas le quatrième",
+  "kit": "intrus",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 103,
+ "pays": "cu",
+ "relu": false,
+ "date": "2027-01-06"
+}

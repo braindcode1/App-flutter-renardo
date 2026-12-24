@@ -1,0 +1,45 @@
+{
+ "id": "com-010",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 553,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Égaux en droit, égaux en dignité",
+ "badge": "Fatou présente son cours",
+ "accroche": "Égaux en droit, égaux en dignité",
+ "pages": [
+  {
+   "texte": "Regarde autour d'une table : chacun est différent.",
+   "dessin": {
+    "type": "image",
+    "src": 553
+   }
+  },
+  {
+   "texte": "L'un porte des lunettes, une autre utilise un fauteuil roulant.",
+   "dessin": {
+    "type": "image",
+    "src": 553,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'alphabet braille permet de lire avec les doigts.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 553,
+ "pays": "sa",
+ "relu": false,
+ "date": "2027-01-10"
+}

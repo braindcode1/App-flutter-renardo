@@ -1,0 +1,52 @@
+{
+ "id": "com-474",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 313,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Se déplacer en France et dans le monde",
+ "badge": "Lucía présente son cours",
+ "accroche": "Se déplacer en France et dans le monde",
+ "pages": [
+  {
+   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail",
+   "dessin": {
+    "type": "image",
+    "src": 313
+   }
+  },
+  {
+   "texte": "ou faire les courses : c'est la mobilité du quotidien.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mobilité du quotidien"
+    ]
+   }
+  },
+  {
+   "texte": "On peut marcher, prendre le vélo, la voiture ou les transports en commun (bus, tramway, métro).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transports en commun"
+    ]
+   }
+  },
+  {
+   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 313,
+ "pays": "ga",
+ "relu": false,
+ "date": "2028-04-18"
+}

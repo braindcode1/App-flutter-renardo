@@ -1,0 +1,52 @@
+{
+ "id": "com-473",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 451,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Trois fois plus, trois fois moins",
+ "badge": "Jade présente son cours",
+ "accroche": "Trois fois plus, trois fois moins",
+ "pages": [
+  {
+   "texte": "Une petite tour a 6 cubes. Une grande tour en a trois fois plus.",
+   "dessin": {
+    "type": "image",
+    "src": 451
+   }
+  },
+  {
+   "texte": "C'est comme si on empilait 3 petites tours : 3 × 6 = 18 cubes.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 6 = 18"
+    ]
+   }
+  },
+  {
+   "texte": "À l'envers, la petite tour a trois fois moins de cubes que la grande : 18 ÷ 3 = 6 cubes.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "18 ÷ 3 = 6"
+    ]
+   }
+  },
+  {
+   "texte": "Pour « deux fois plus », on dit aussi « le double ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 451,
+ "pays": "cf",
+ "relu": false,
+ "date": "2028-04-17"
+}

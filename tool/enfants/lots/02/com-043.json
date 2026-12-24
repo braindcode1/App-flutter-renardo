@@ -1,0 +1,54 @@
+{
+ "id": "com-043",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 502,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le cœur et le sang au travail",
+ "badge": "Sofia présente son cours",
+ "accroche": "Le cœur et le sang au travail",
+ "pages": [
+  {
+   "texte": "Ton cœur est un muscle creux qui pompe le sang, jour et nuit.",
+   "dessin": {
+    "type": "image",
+    "src": 502
+   }
+  },
+  {
+   "texte": "Le sang circule dans des tuyaux, les vaisseaux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sang",
+     "vaisseaux"
+    ]
+   }
+  },
+  {
+   "texte": "Les artères partent du cœur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cœur",
+     "artères"
+    ]
+   }
+  },
+  {
+   "texte": "Le sang n'est jamais bleu ! Quand il transporte moins d'oxygène, il est rouge foncé.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 502,
+ "pays": "va",
+ "relu": false,
+ "date": "2027-02-12"
+}

@@ -1,0 +1,141 @@
+{
+ "id": "devoir-098",
+ "serie": "devoir",
+ "lecon": 98,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Les fêtes des pays anglophones",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Les fêtes des pays anglophones",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fêtes des pays anglophones.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 98,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Au Royaume-Uni, le repas de Noël comporte souvent de la turkey (dinde),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 98
+   }
+  },
+  {
+   "texte": "des sprouts (choux de Bruxelles) et un Christmas pudding, un gâteau aux fruits secs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sprouts",
+     "Christmas pudding"
+    ]
+   }
+  },
+  {
+   "texte": "Le jour de Mardi gras, c'est Pancake Day.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pancake Day"
+    ]
+   }
+  },
+  {
+   "texte": "Le 17 mars, l'Irlande fête Saint Patrick's Day, avec des danses traditionnelles et beaucoup de vert.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "17 mars",
+     "Irlande",
+     "Saint Patrick's Day"
+    ]
+   }
+  },
+  {
+   "texte": "Aux États-Unis, on fête Thanksgiving en famille à la fin de l'automne,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "États-Unis",
+     "Thanksgiving"
+    ]
+   }
+  },
+  {
+   "texte": "avec souvent une tarte, comme l'apple pie (tarte aux pommes).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "apple pie"
+    ]
+   }
+  },
+  {
+   "texte": "Et pour un anniversaire, on chante Happy birthday!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Happy birthday!"
+    ]
+   }
+  },
+  {
+   "texte": "Le jour de la Saint-Patrick, on porte du vert, la couleur de l'Irlande, et on voit partout des trèfles.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Royaume-Uni",
+     "turkey",
+     "sprouts",
+     "Christmas pudding",
+     "Pancake Day",
+     "17 mars"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 98,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-08"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "com-371",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 169,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Micronésie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Micronésie !",
+ "pages": [
+  {
+   "texte": "Capitale : Palikir. On y parle : anglais et langues des îles.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-fm.webp",
+    "legende": "Micronésie"
+   }
+  },
+  {
+   "texte": "À Yap, d'énormes pierres rondes servaient de monnaie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Palikir",
+     "Océanie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Poisson, taro et fruit à pain.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poisson, taro"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 169,
+ "pays": "fm",
+ "relu": false,
+ "date": "2028-01-06"
+}

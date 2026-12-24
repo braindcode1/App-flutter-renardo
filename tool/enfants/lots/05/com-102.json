@@ -1,0 +1,46 @@
+{
+ "id": "com-102",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 85,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Pancake Day : des crêpes en anglais",
+ "badge": "Emma présente son cours",
+ "accroche": "Pancake Day : des crêpes en anglais",
+ "pages": [
+  {
+   "texte": "Au Royaume-Uni, le jour de Mardi gras s'appelle Pancake Day : on y mange des pancakes, des crêpes.",
+   "dessin": {
+    "type": "image",
+    "src": 85
+   }
+  },
+  {
+   "texte": "Pour la pâte, you need (il te faut) : flour (de la farine), eggs (des œufs) et milk (du lait).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "you need",
+     "flour",
+     "eggs",
+     "milk"
+    ]
+   }
+  },
+  {
+   "texte": "À Londres, le jour de Pancake Day,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 85,
+ "pays": "ie",
+ "relu": false,
+ "date": "2027-04-12"
+}

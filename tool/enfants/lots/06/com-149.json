@@ -1,0 +1,45 @@
+{
+ "id": "com-149",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 42,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mi casa de papel",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une maison en espagnol",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mi casa de papel !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une maison en espagnol"
+   }
+  },
+  {
+   "texte": "Une maison en espagnol. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mi casa de papel",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Mi casa de papel",
+  "texte": "Une maison en espagnol",
+  "kit": "casa-pieces",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 42,
+ "pays": "al",
+ "relu": false,
+ "date": "2027-05-29"
+}

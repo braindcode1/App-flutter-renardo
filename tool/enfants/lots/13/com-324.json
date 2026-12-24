@@ -1,0 +1,45 @@
+{
+ "id": "com-324",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 525,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "J'appelle les secours",
+ "badge": "Mon jeu préféré",
+ "accroche": "Les bons gestes, dans l'ordre",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : J'appelle les secours !",
+   "dessin": {
+    "type": "question",
+    "texte": "Les bons gestes, dans l'ordre"
+   }
+  },
+  {
+   "texte": "Les bons gestes, dans l'ordre. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "J'appelle les secours",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "J'appelle les secours",
+  "texte": "Les bons gestes, dans l'ordre",
+  "kit": "appel-112",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 525,
+ "pays": "hn",
+ "relu": false,
+ "date": "2027-11-20"
+}

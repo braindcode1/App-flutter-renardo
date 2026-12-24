@@ -1,0 +1,47 @@
+{
+ "id": "com-098",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 351,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Belgique",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Belgique !",
+ "pages": [
+  {
+   "texte": "Capitale : Bruxelles. On y parle : néerlandais, français, allemand.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-be.webp",
+    "legende": "Belgique"
+   }
+  },
+  {
+   "texte": "C'est le pays de Tintin et des Schtroumpfs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bruxelles",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Moules-frites et gaufres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Moules-frites et gaufres"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 351,
+ "pays": "be",
+ "relu": false,
+ "date": "2027-04-08"
+}

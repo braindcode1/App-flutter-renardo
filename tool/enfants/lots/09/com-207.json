@@ -1,0 +1,52 @@
+{
+ "id": "com-207",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 517,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Fusion, solidification, vaporisation",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Fusion, solidification, vaporisation",
+ "pages": [
+  {
+   "texte": "La matière peut être solide, liquide ou gazeuse.",
+   "dessin": {
+    "type": "image",
+    "src": 517
+   }
+  },
+  {
+   "texte": "Quand elle passe d'un état à un autre, c'est un changement d'état, et chacun a un nom.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "changement d'état"
+    ]
+   }
+  },
+  {
+   "texte": "Du solide au liquide : c'est la fusion.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fusion"
+    ]
+   }
+  },
+  {
+   "texte": "La cire, le beurre et le chocolat changent aussi d'état :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 517,
+ "pays": "kg",
+ "relu": false,
+ "date": "2027-07-26"
+}

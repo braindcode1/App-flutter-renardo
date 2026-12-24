@@ -1,0 +1,55 @@
+{
+ "id": "com-479",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 454,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Heures et minutes : calculer des durées",
+ "badge": "Jade présente son cours",
+ "accroche": "Heures et minutes : calculer des durées",
+ "pages": [
+  {
+   "texte": "Le train part à 9 h 45 et arrive à 11 h 20.",
+   "dessin": {
+    "type": "image",
+    "src": 454
+   }
+  },
+  {
+   "texte": "Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "durée",
+     "bonds"
+    ]
+   }
+  },
+  {
+   "texte": "De 9 h 45 à 10 h : 15 minutes.",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 454,
+ "pays": "dj",
+ "relu": false,
+ "date": "2028-04-23"
+}

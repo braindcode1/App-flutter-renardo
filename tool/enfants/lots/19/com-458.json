@@ -1,0 +1,53 @@
+{
+ "id": "com-458",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 235,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Les pictogrammes de danger à la maison",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Les pictogrammes de danger à la maison",
+ "pages": [
+  {
+   "texte": "Certains produits de la maison sont dangereux : produits ménagers, déboucheur, eau de Javel, colles.",
+   "dessin": {
+    "type": "image",
+    "src": 235
+   }
+  },
+  {
+   "texte": "Leur étiquette porte un pictogramme : un losange bordé de rouge avec un dessin noir.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pictogramme",
+     "losange bordé de rouge"
+    ]
+   }
+  },
+  {
+   "texte": "La flamme veut dire que le produit prend feu facilement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flamme"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe neuf pictogrammes de danger, et tous ont la même forme : un losange blanc bordé de rouge.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 235,
+ "pays": "dz",
+ "relu": false,
+ "date": "2028-04-02"
+}

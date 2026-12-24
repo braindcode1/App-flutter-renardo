@@ -1,0 +1,45 @@
+{
+ "id": "com-331",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 21,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le dé de la pente",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une rampe, six essais",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé de la pente !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une rampe, six essais"
+   }
+  },
+  {
+   "texte": "Une rampe, six essais. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le dé de la pente",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le dé de la pente",
+  "texte": "Une rampe, six essais",
+  "kit": "rampe-inclinee",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 21,
+ "pays": "mm",
+ "relu": false,
+ "date": "2027-11-27"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-040",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 397,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Comment un conte est-il construit ?",
+ "badge": "Nathan présente son cours",
+ "accroche": "Comment un conte est-il construit ?",
+ "pages": [
+  {
+   "texte": "Un conte suit souvent le même chemin.",
+   "dessin": {
+    "type": "image",
+    "src": 397
+   }
+  },
+  {
+   "texte": "Au début, on présente le héros, le lieu et le moment : « Il était une fois une petite poule",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "Il était une fois"
+    ]
+   }
+  },
+  {
+   "texte": "qui vivait près d'un moulin. » Puis arrive un problème : un jour, le moulin s'arrête.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "problème",
+     "un jour"
+    ]
+   }
+  },
+  {
+   "texte": "Avant d'être écrits dans des livres, les contes étaient racontés à voix haute,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 397,
+ "pays": "jp",
+ "relu": false,
+ "date": "2027-02-09"
+}

@@ -1,0 +1,141 @@
+{
+ "id": "devoir-340",
+ "serie": "devoir",
+ "lecon": 340,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Danser et suivre un rythme",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Danser et suivre un rythme",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Danser et suivre un rythme.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Danser, c'est s'exprimer avec son corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 340
+   }
+  },
+  {
+   "texte": "On peut bouger vite ou lentement, se faire grand ou petit, être léger comme une plume ou lourd comme un ours.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour danser en musique, on écoute le rythme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rythme"
+    ]
+   }
+  },
+  {
+   "texte": "Le battement régulier de la musique s'appelle la pulsation :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pulsation"
+    ]
+   }
+  },
+  {
+   "texte": "on peut frapper dans ses mains ou taper du pied sur chaque temps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Une danse est faite d'une suite de mouvements que l'on peut répéter : c'est un enchaînement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "enchaînement"
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple : deux pas à droite, deux pas à gauche, un tour sur soi, puis on salue.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles dansent en dessinant une sorte de huit pour indiquer à leurs compagnes où trouver des fleurs.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rythme",
+     "pulsation",
+     "enchaînement",
+     "public"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 340,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-06"
+}

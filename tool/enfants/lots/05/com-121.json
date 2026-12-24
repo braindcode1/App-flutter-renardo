@@ -1,0 +1,45 @@
+{
+ "id": "com-121",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 189,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les trois ports",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où, quand, pourquoi ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les trois ports !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où, quand, pourquoi ?"
+   }
+  },
+  {
+   "texte": "Où, quand, pourquoi ? On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les trois ports",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les trois ports",
+  "texte": "Où, quand, pourquoi ?",
+  "kit": "ports-complements",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 189,
+ "pays": "my",
+ "relu": false,
+ "date": "2027-05-01"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-284",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 487,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Una carta a un amigo",
+ "badge": "Noé présente son cours",
+ "accroche": "Una carta a un amigo",
+ "pages": [
+  {
+   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do)",
+   "dessin": {
+    "type": "image",
+    "src": 487
+   }
+  },
+  {
+   "texte": "pour un garçon, Querida pour une fille : « cher », « chère ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Querida"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, on met ensuite deux points : Querida Ana:.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Querida",
+     "deux points",
+     "Querida Ana:"
+    ]
+   }
+  },
+  {
+   "texte": "Una carta est une lettre. Une carte postale se dit una postal,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 487,
+ "pays": "dj",
+ "relu": false,
+ "date": "2027-10-11"
+}

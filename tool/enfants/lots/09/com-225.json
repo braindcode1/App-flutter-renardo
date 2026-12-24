@@ -1,0 +1,54 @@
+{
+ "id": "com-225",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 64,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Le temps des trains et des usines",
+ "badge": "Hugo présente son cours",
+ "accroche": "Le temps des trains et des usines",
+ "pages": [
+  {
+   "texte": "Au XIXe siècle, la machine à vapeur, qui fonctionne au charbon, change tout.",
+   "dessin": {
+    "type": "image",
+    "src": 64
+   }
+  },
+  {
+   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Stephenson",
+     "locomotive",
+     "chemin de fer"
+    ]
+   }
+  },
+  {
+   "texte": "On construit de grandes usines.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usines"
+    ]
+   }
+  },
+  {
+   "texte": "En 1885, Pasteur a sauvé un petit garçon, Joseph Meister, mordu par un chien enragé, grâce à son vaccin.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 64,
+ "pays": "sv",
+ "relu": false,
+ "date": "2027-08-13"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-029",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 100,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les sons et les lettres",
+ "badge": "Léo présente son cours",
+ "accroche": "Les sons et les lettres",
+ "pages": [
+  {
+   "texte": "Quand on parle, on fait des sons.",
+   "dessin": {
+    "type": "image",
+    "src": 100
+   }
+  },
+  {
+   "texte": "Pour les écrire, on utilise des lettres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lettres",
+     "i",
+     "l",
+     "ou"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, une seule lettre écrit un son : a, i, l, m.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "i",
+     "l",
+     "m"
+    ]
+   }
+  },
+  {
+   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 100,
+ "pays": "ua",
+ "relu": false,
+ "date": "2027-01-29"
+}

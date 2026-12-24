@@ -1,0 +1,147 @@
+{
+ "id": "devoir-063",
+ "serie": "devoir",
+ "lecon": 63,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "La France devient républicaine",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La France devient républicaine",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La France devient républicaine.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 63,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "En 1848, la IIe République crée le suffrage universel masculin : tous les hommes peuvent voter.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 63
+   }
+  },
+  {
+   "texte": "Elle abolit définitivement l'esclavage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 63,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À partir de 1870, la IIIe République vote de grandes lois : la liberté de la presse,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 63,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "puis les lois Ferry (1882) qui rendent l'école gratuite, obligatoire et laïque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lois Ferry",
+     "1882",
+     "gratuite",
+     "obligatoire"
+    ]
+   }
+  },
+  {
+   "texte": "Le 9 décembre 1905, la loi sépare les Églises et l'État : c'est la laïcité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "9 décembre 1905",
+     "laïcité"
+    ]
+   }
+  },
+  {
+   "texte": "La République a ses symboles : le drapeau tricolore, le 14 juillet,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "symboles"
+    ]
+   }
+  },
+  {
+   "texte": "Marianne, La Marseillaise et la devise « Liberté, Égalité, Fraternité ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 63,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les femmes ont dû attendre 1944 pour obtenir le droit de vote en France.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1848",
+     "lois Ferry",
+     "1882",
+     "gratuite",
+     "obligatoire",
+     "laïque"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 63,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-04"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-106",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 133,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les figures planes",
+ "badge": "Jade présente son cours",
+ "accroche": "Les figures planes",
+ "pages": [
+  {
+   "texte": "Les figures planes sont toutes plates, on les dessine sur une feuille.",
+   "dessin": {
+    "type": "image",
+    "src": 133
+   }
+  },
+  {
+   "texte": "Le triangle a 3 côtés. Le carré a 4 côtés de la même longueur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "triangle",
+     "3 côtés",
+     "carré"
+    ]
+   }
+  },
+  {
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangle"
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles construisent leurs alvéoles avec des formes à six côtés : des hexagones !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 133,
+ "pays": "ag",
+ "relu": false,
+ "date": "2027-04-16"
+}

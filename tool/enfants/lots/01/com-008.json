@@ -1,0 +1,55 @@
+{
+ "id": "com-008",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 543,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Un objet qui consomme de l'énergie",
+ "badge": "Aya présente son cours",
+ "accroche": "Un objet qui consomme de l'énergie",
+ "pages": [
+  {
+   "texte": "Pour éclairer, bouger ou chauffer, un objet a besoin d'énergie.",
+   "dessin": {
+    "type": "image",
+    "src": 543
+   }
+  },
+  {
+   "texte": "D'où vient-elle ? On cherche sa source d'énergie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "énergie",
+     "source d'énergie"
+    ]
+   }
+  },
+  {
+   "texte": "La lampe de poche utilise l'énergie d'une pile.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "énergie",
+     "lampe de poche",
+     "pile"
+    ]
+   }
+  },
+  {
+   "texte": "Depuis très longtemps, les moulins à vent",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 543,
+ "pays": "ls",
+ "relu": false,
+ "date": "2027-01-08"
+}

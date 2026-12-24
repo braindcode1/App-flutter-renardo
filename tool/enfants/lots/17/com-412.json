@@ -1,0 +1,45 @@
+{
+ "id": "com-412",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 152,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Walk to the museum",
+ "badge": "Mon jeu préféré",
+ "accroche": "Tourne, avance, demande",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Walk to the museum !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tourne, avance, demande"
+   }
+  },
+  {
+   "texte": "Tourne, avance, demande. On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Walk to the museum",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Walk to the museum",
+  "texte": "Tourne, avance, demande",
+  "kit": "city-walk",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 152,
+ "pays": "it",
+ "relu": false,
+ "date": "2028-02-16"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-394",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 469,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La ronde des mois",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un mois, une fête",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La ronde des mois !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un mois, une fête"
+   }
+  },
+  {
+   "texte": "Un mois, une fête. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La ronde des mois",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La ronde des mois",
+  "texte": "Un mois, une fête",
+  "kit": "ronde-des-mois",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 469,
+ "pays": "ae",
+ "relu": false,
+ "date": "2028-01-29"
+}

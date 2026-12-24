@@ -1,0 +1,56 @@
+{
+ "id": "com-379",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 8,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Explique-moi comme si j'avais 8 ans",
+ "badge": "Lucía présente son cours",
+ "accroche": "Explique-moi comme si j'avais 8 ans",
+ "pages": [
+  {
+   "texte": "Parfois, une explication est pleine de mots compliqués.",
+   "dessin": {
+    "type": "image",
+    "src": 8
+   }
+  },
+  {
+   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans »,",
+   "dessin": {
+    "type": "image",
+    "src": 8,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "« Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
+   "dessin": {
+    "type": "image",
+    "src": 8,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 8,
+ "pays": "et",
+ "relu": false,
+ "date": "2028-01-14"
+}

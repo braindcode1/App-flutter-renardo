@@ -1,0 +1,47 @@
+{
+ "id": "com-455",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 113,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Bénin",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Bénin !",
+ "pages": [
+  {
+   "texte": "Capitale : Porto-Novo. On y parle : français, fon, yoruba.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bj.webp",
+    "legende": "Bénin"
+   }
+  },
+  {
+   "texte": "Ganvié est un village bâti sur l'eau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Porto-Novo",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Amiwo, pâte de maïs rouge.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Amiwo, pâte"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 113,
+ "pays": "bj",
+ "relu": false,
+ "date": "2028-03-30"
+}

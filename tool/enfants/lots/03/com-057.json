@@ -1,0 +1,52 @@
+{
+ "id": "com-057",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 589,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Plusieurs professeurs, un seul agenda",
+ "badge": "Lucas présente son cours",
+ "accroche": "Plusieurs professeurs, un seul agenda",
+ "pages": [
+  {
+   "texte": "Avec plusieurs professeurs, personne ne voit tous tes devoirs à la fois… sauf toi !",
+   "dessin": {
+    "type": "image",
+    "src": 589
+   }
+  },
+  {
+   "texte": "Ton agenda est donc ton meilleur allié.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "agenda"
+    ]
+   }
+  },
+  {
+   "texte": "Règle numéro un : écris le devoir à la page du jour où il faut le rendre, pas du jour où il est donné.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rendre"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot agenda vient du latin et veut dire « les choses qui doivent être faites ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 589,
+ "pays": "bn",
+ "relu": false,
+ "date": "2027-02-26"
+}

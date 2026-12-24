@@ -1,0 +1,52 @@
+{
+ "id": "com-085",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 526,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Communes, départements, régions",
+ "badge": "Lucía présente son cours",
+ "accroche": "Communes, départements, régions",
+ "pages": [
+  {
+   "texte": "Pour s'occuper d'un grand pays, on le découpe.",
+   "dessin": {
+    "type": "image",
+    "src": 526
+   }
+  },
+  {
+   "texte": "La plus petite part est la commune : une ville ou un village.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "commune"
+    ]
+   }
+  },
+  {
+   "texte": "La France en compte près de 35 000.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "près de 35 000"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un département, le préfet représente l'État.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 526,
+ "pays": "rs",
+ "relu": false,
+ "date": "2027-03-26"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-298",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 601,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Do, ré, mi, fa, sol, la, si",
+ "badge": "Priya présente son cours",
+ "accroche": "Do, ré, mi, fa, sol, la, si",
+ "pages": [
+  {
+   "texte": "Pour ranger les sons, les musiciens leur ont donné des noms : do, ré, mi, fa, sol, la, si.",
+   "dessin": {
+    "type": "image",
+    "src": 601
+   }
+  },
+  {
+   "texte": "Ce sont les sept notes. Imagine un escalier : do est la première marche, puis on monte jusqu'au si.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "notes",
+     "escalier",
+     "do"
+    ]
+   }
+  },
+  {
+   "texte": "À chaque marche, le son devient un peu plus aigu.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu"
+    ]
+   }
+  },
+  {
+   "texte": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 601,
+ "pays": "jm",
+ "relu": false,
+ "date": "2027-10-25"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "com-193",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 597,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Des objets qui chantent",
+ "badge": "Tom présente son cours",
+ "accroche": "Des objets qui chantent",
+ "pages": [
+  {
+   "texte": "Pas besoin d'instrument pour faire de la musique !",
+   "dessin": {
+    "type": "image",
+    "src": 597
+   }
+  },
+  {
+   "texte": "Beaucoup d'objets peuvent chanter.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "objets",
+     "eau"
+    ]
+   }
+  },
+  {
+   "texte": "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 597,
+ "pays": "am",
+ "relu": false,
+ "date": "2027-07-12"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-237",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 292,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le vote pas à pas",
+ "badge": "Mon jeu préféré",
+ "accroche": "On vote pour de vrai",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le vote pas à pas !",
+   "dessin": {
+    "type": "question",
+    "texte": "On vote pour de vrai"
+   }
+  },
+  {
+   "texte": "On vote pour de vrai. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le vote pas à pas",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le vote pas à pas",
+  "texte": "On vote pour de vrai",
+  "kit": "vote-classe",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 292,
+ "pays": "sn",
+ "relu": false,
+ "date": "2027-08-25"
+}

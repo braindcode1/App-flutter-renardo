@@ -1,0 +1,47 @@
+{
+ "id": "com-063",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 582,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Lesotho",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Lesotho !",
+ "pages": [
+  {
+   "texte": "Capitale : Maseru. On y parle : sotho, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ls.webp",
+    "legende": "Lesotho"
+   }
+  },
+  {
+   "texte": "On s'enveloppe dans de belles couvertures de laine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Maseru",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Papa et moroho, maïs et légumes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Papa et moroho,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 582,
+ "pays": "ls",
+ "relu": false,
+ "date": "2027-03-04"
+}

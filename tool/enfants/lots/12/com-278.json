@@ -1,0 +1,53 @@
+{
+ "id": "com-278",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 481,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "London, New York, Sydney",
+ "badge": "Emma présente son cours",
+ "accroche": "London, New York, Sydney",
+ "pages": [
+  {
+   "texte": "London (Londres) est la capitale du Royaume-Uni, en Europe.",
+   "dessin": {
+    "type": "image",
+    "src": 481
+   }
+  },
+  {
+   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "There is"
+    ]
+   }
+  },
+  {
+   "texte": "On y voit Big Ben et Tower Bridge.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Big Ben",
+     "Tower Bridge"
+    ]
+   }
+  },
+  {
+   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 481,
+ "pays": "cf",
+ "relu": false,
+ "date": "2027-10-05"
+}

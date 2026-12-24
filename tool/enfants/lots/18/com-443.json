@@ -1,0 +1,45 @@
+{
+ "id": "com-443",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 56,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mon petit échiquier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Les pièces et leurs chemins",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mon petit échiquier !",
+   "dessin": {
+    "type": "question",
+    "texte": "Les pièces et leurs chemins"
+   }
+  },
+  {
+   "texte": "Les pièces et leurs chemins. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mon petit échiquier",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Mon petit échiquier",
+  "texte": "Les pièces et leurs chemins",
+  "kit": "chemin-cavalier",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 56,
+ "pays": "tr",
+ "relu": false,
+ "date": "2028-03-18"
+}

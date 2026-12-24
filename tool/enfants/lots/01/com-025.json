@@ -1,0 +1,53 @@
+{
+ "id": "com-025",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 46,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les grandes périodes de l'histoire",
+ "badge": "Hugo présente son cours",
+ "accroche": "Les grandes périodes de l'histoire",
+ "pages": [
+  {
+   "texte": "Pour s'y retrouver, les historiens ont découpé l'histoire en grandes périodes.",
+   "dessin": {
+    "type": "image",
+    "src": 46
+   }
+  },
+  {
+   "texte": "La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Préhistoire"
+    ]
+   }
+  },
+  {
+   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Antiquité",
+     "écriture"
+    ]
+   }
+  },
+  {
+   "texte": "Ce découpage est une convention utilisée en Europe :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 46,
+ "pays": "sz",
+ "relu": false,
+ "date": "2027-01-25"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-363",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 565,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Du champ à l'assiette",
+ "badge": "Mon jeu préféré",
+ "accroche": "D'où ça vient ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Du champ à l'assiette !",
+   "dessin": {
+    "type": "question",
+    "texte": "D'où ça vient ?"
+   }
+  },
+  {
+   "texte": "D'où ça vient ? On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Du champ à l'assiette",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Du champ à l'assiette",
+  "texte": "D'où ça vient ?",
+  "kit": "champ-assiette",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 565,
+ "pays": "bh",
+ "relu": false,
+ "date": "2027-12-29"
+}

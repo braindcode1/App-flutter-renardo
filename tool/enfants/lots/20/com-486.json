@@ -1,0 +1,45 @@
+{
+ "id": "com-486",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 615,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Les accords : plusieurs notes ensemble",
+ "badge": "Tom présente son cours",
+ "accroche": "Les accords : plusieurs notes ensemble",
+ "pages": [
+  {
+   "texte": "Une mélodie, ce sont des notes jouées l'une après l'autre.",
+   "dessin": {
+    "type": "image",
+    "src": 615
+   }
+  },
+  {
+   "texte": "Un accord, ce sont au moins trois notes différentes jouées en même temps.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "accord",
+     "trois notes",
+     "en même temps"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 615,
+ "pays": "md",
+ "relu": false,
+ "date": "2028-04-30"
+}

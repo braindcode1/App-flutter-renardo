@@ -1,0 +1,47 @@
+{
+ "id": "com-308",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 211,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Vatican",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Vatican !",
+ "pages": [
+  {
+   "texte": "Capitale : Cité du Vatican. On y parle : italien, latin.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-va.webp",
+    "legende": "Vatican"
+   }
+  },
+  {
+   "texte": "Michel-Ange a peint le plafond de la chapelle Sixtine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cité du Vatican",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Cuisine romaine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cuisine romaine"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 211,
+ "pays": "va",
+ "relu": false,
+ "date": "2027-11-04"
+}

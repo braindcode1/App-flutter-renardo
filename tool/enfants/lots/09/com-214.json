@@ -1,0 +1,55 @@
+{
+ "id": "com-214",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 559,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Du délégué au Parlement européen",
+ "badge": "Fatou présente son cours",
+ "accroche": "Du délégué au Parlement européen",
+ "pages": [
+  {
+   "texte": "Nous sommes trop nombreux pour décider de tout tous ensemble.",
+   "dessin": {
+    "type": "image",
+    "src": 559
+   }
+  },
+  {
+   "texte": "Alors, on élit des représentants : ils parlent et décident en notre nom, pour une durée limitée.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "élit des représentants",
+     "en notre nom",
+     "durée limitée"
+    ]
+   }
+  },
+  {
+   "texte": "Première marche, le collège : chaque classe élit deux délégués, qui participent au conseil de classe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "collège",
+     "délégués"
+    ]
+   }
+  },
+  {
+   "texte": "Le Parlement européen compte 720 députés depuis 2024, dont 81 élus en France.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 559,
+ "pays": "ba",
+ "relu": false,
+ "date": "2027-08-02"
+}

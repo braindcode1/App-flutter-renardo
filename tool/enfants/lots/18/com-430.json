@@ -1,0 +1,54 @@
+{
+ "id": "com-430",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 175,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La symétrie",
+ "badge": "Jade présente son cours",
+ "accroche": "La symétrie",
+ "pages": [
+  {
+   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe,",
+   "dessin": {
+    "type": "image",
+    "src": 175
+   }
+  },
+  {
+   "texte": "à la même distance, sur une ligne perpendiculaire à l'axe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe",
+     "même distance",
+     "perpendiculaire"
+    ]
+   }
+  },
+  {
+   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 175,
+ "pays": "jp",
+ "relu": false,
+ "date": "2028-03-05"
+}

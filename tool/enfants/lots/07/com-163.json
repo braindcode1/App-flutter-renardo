@@ -1,0 +1,45 @@
+{
+ "id": "com-163",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 280,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La plante pas à pas",
+ "badge": "Mon jeu préféré",
+ "accroche": "De la graine à la graine",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La plante pas à pas !",
+   "dessin": {
+    "type": "question",
+    "texte": "De la graine à la graine"
+   }
+  },
+  {
+   "texte": "De la graine à la graine. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La plante pas à pas",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La plante pas à pas",
+  "texte": "De la graine à la graine",
+  "kit": "graine-plante",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 280,
+ "pays": "lv",
+ "relu": false,
+ "date": "2027-06-12"
+}

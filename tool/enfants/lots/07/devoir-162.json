@@ -1,0 +1,111 @@
+{
+ "id": "devoir-162",
+ "serie": "devoir",
+ "lecon": 162,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Perpendiculaires et parallèles",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Perpendiculaires et parallèles",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Perpendiculaires et parallèles.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 162,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Deux droites qui se coupent en formant un angle droit sont perpendiculaires : on le vérifie avec l'équerre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 162
+   }
+  },
+  {
+   "texte": "Deux droites qui ne se coupent jamais, même si on les prolonge, sont parallèles, comme les rails d'un train.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ne se coupent jamais",
+     "parallèles",
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tracer une parallèle, on peut tracer deux perpendiculaires à une même droite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "perpendiculaires",
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "On note (AB) la droite qui passe par A et B, et [AB] le segment qui va de A à B.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droite",
+     "segment"
+    ]
+   }
+  },
+  {
+   "texte": "Les lignes d'un cahier sont parallèles, et la marge leur est perpendiculaire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle droit",
+     "perpendiculaires",
+     "ne se coupent jamais",
+     "parallèles",
+     "droite",
+     "segment"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 162,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-11"
+}

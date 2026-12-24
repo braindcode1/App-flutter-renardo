@@ -1,0 +1,53 @@
+{
+ "id": "com-036",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 367,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Traverser la rue avec un adulte",
+ "badge": "Inès présente son cours",
+ "accroche": "Traverser la rue avec un adulte",
+ "pages": [
+  {
+   "texte": "Dans la rue, je donne la main à l'adulte.",
+   "dessin": {
+    "type": "image",
+    "src": 367
+   }
+  },
+  {
+   "texte": "Sur le trottoir, je marche du côté des maisons, loin des voitures.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trottoir",
+     "voiture"
+    ]
+   }
+  },
+  {
+   "texte": "Pour traverser, je cherche un passage pour piétons : ce sont les grandes bandes blanches.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "passage pour piétons"
+    ]
+   }
+  },
+  {
+   "texte": "Même en freinant fort, une voiture a besoin de plusieurs mètres pour s'arrêter :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 367,
+ "pays": "bz",
+ "relu": false,
+ "date": "2027-02-05"
+}

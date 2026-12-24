@@ -1,0 +1,133 @@
+{
+ "id": "devoir-176",
+ "serie": "devoir",
+ "lecon": 176,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Programme de construction",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Programme de construction",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Programme de construction.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 176,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un programme de construction est une liste d'instructions précises pour tracer une figure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 176
+   }
+  },
+  {
+   "texte": "Exemple : « Trace un segment [AB] de 6 cm. Trace le cercle de centre A",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre"
+    ]
+   }
+  },
+  {
+   "texte": "et de rayon 3 cm. Trace la droite perpendiculaire à (AB) passant par B. » On suit les étapes dans l'ordre,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rayon",
+     "perpendiculaire",
+     "dans l'ordre"
+    ]
+   }
+  },
+  {
+   "texte": "avec la règle, l'équerre et le compas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 176,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "C'est comme programmer un robot : chaque mot compte !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 176,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi écrire soi-même un programme pour qu'un camarade reproduise sa figure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 176,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Les architectes et les ingénieurs utilisent des programmes de construction pour dessiner des plans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre",
+     "rayon",
+     "perpendiculaire",
+     "dans l'ordre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 176,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-25"
+}

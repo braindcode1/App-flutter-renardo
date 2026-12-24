@@ -1,0 +1,45 @@
+{
+ "id": "com-401",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 588,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les dominos romains",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un chiffre, deux écritures",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos romains !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un chiffre, deux écritures"
+   }
+  },
+  {
+   "texte": "Un chiffre, deux écritures. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les dominos romains",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les dominos romains",
+  "texte": "Un chiffre, deux écritures",
+  "kit": "colonnes-romaines",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 588,
+ "pays": "ht",
+ "relu": false,
+ "date": "2028-02-05"
+}

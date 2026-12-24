@@ -1,0 +1,140 @@
+{
+ "id": "devoir-231",
+ "serie": "devoir",
+ "lecon": 231,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "L'eau potable et les eaux usées",
+ "badge": "Mon devoir : La matière",
+ "accroche": "L'eau potable et les eaux usées",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'eau potable et les eaux usées.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 231,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "L'eau potable est une eau qu'on peut boire sans danger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 231
+   }
+  },
+  {
+   "texte": "Une eau claire n'est pas forcément potable : elle peut contenir des microbes invisibles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "potable",
+     "microbes"
+    ]
+   }
+  },
+  {
+   "texte": "On prélève l'eau dans une rivière ou dans une nappe souterraine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 231,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Dans une usine de traitement, on la filtre et on la désinfecte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usine de traitement"
+    ]
+   }
+  },
+  {
+   "texte": "Elle est stockée dans un château d'eau, puis arrive au robinet par des tuyaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "château d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "Après la douche, la vaisselle ou les toilettes, l'eau est sale : ce sont les eaux usées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eaux usées"
+    ]
+   }
+  },
+  {
+   "texte": "Elles partent par les égouts jusqu'à la station d'épuration, qui les nettoie avant de les rendre à la rivière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "station d'épuration"
+    ]
+   }
+  },
+  {
+   "texte": "En France, chaque habitant utilise en moyenne environ 150 litres d'eau potable par jour à la maison.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "potable",
+     "microbes",
+     "usine de traitement",
+     "château d'eau",
+     "eaux usées",
+     "station d'épuration"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 231,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-19"
+}

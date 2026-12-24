@@ -1,0 +1,47 @@
+{
+ "id": "com-397",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 169,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Calculer avec les décimaux",
+ "badge": "Jade présente son cours",
+ "accroche": "Calculer avec les décimaux",
+ "pages": [
+  {
+   "texte": "Pour poser une addition ou une soustraction de décimaux, on aligne les virgules : 2,50 + 1,75 = 4,25.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2,50 + 1,75 = 4,25"
+    ]
+   }
+  },
+  {
+   "texte": "On peut ajouter des zéros à droite pour avoir autant de chiffres.",
+   "dessin": {
+    "type": "image",
+    "src": 169,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 169,
+ "pays": "tm",
+ "relu": false,
+ "date": "2028-02-01"
+}

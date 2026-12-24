@@ -1,0 +1,53 @@
+{
+ "id": "com-143",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 136,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les jours et les mois",
+ "badge": "Jade présente son cours",
+ "accroche": "Les jours et les mois",
+ "pages": [
+  {
+   "texte": "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "dessin": {
+    "type": "image",
+    "src": 136
+   }
+  },
+  {
+   "texte": "Une année a 12 mois, de janvier à décembre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "année",
+     "12 mois"
+    ]
+   }
+  },
+  {
+   "texte": "Sur un calendrier, on lit la date : par exemple « mardi 3 mars ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "calendrier"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « lundi » vient de la Lune, et « mardi » de Mars, une planète.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 136,
+ "pays": "st",
+ "relu": false,
+ "date": "2027-05-23"
+}

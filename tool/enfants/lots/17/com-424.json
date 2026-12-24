@@ -1,0 +1,52 @@
+{
+ "id": "com-424",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 608,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Mon premier rythme écrit",
+ "badge": "Emma présente son cours",
+ "accroche": "Mon premier rythme écrit",
+ "pages": [
+  {
+   "texte": "Pour écrire un rythme, les musiciens utilisent des signes.",
+   "dessin": {
+    "type": "image",
+    "src": 608
+   }
+  },
+  {
+   "texte": "La noire a une petite tête pleine et une queue :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "noire"
+    ]
+   }
+  },
+  {
+   "texte": "elle dure un temps, c'est-à-dire un battement de la pulsation.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un temps"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il y a une seule croche, elle porte un petit crochet au bout de sa queue :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 608,
+ "pays": "ar",
+ "relu": false,
+ "date": "2028-02-28"
+}

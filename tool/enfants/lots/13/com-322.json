@@ -1,0 +1,47 @@
+{
+ "id": "com-322",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 617,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Tuvalu",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Tuvalu !",
+ "pages": [
+  {
+   "texte": "Capitale : Funafuti. On y parle : tuvaluan, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tv.webp",
+    "legende": "Tuvalu"
+   }
+  },
+  {
+   "texte": "La mer qui monte menace ses îles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Funafuti",
+     "Océanie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pulaka, un gros tubercule.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pulaka, un"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 617,
+ "pays": "tv",
+ "relu": false,
+ "date": "2027-11-18"
+}

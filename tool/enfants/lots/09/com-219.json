@@ -1,0 +1,45 @@
+{
+ "id": "com-219",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 609,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le théâtre des émotions",
+ "badge": "Mon jeu préféré",
+ "accroche": "Joue ce que tu ressens",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le théâtre des émotions !",
+   "dessin": {
+    "type": "question",
+    "texte": "Joue ce que tu ressens"
+   }
+  },
+  {
+   "texte": "Joue ce que tu ressens. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le théâtre des émotions",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le théâtre des émotions",
+  "texte": "Joue ce que tu ressens",
+  "kit": "emotions-amis",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 609,
+ "pays": "dm",
+ "relu": false,
+ "date": "2027-08-07"
+}

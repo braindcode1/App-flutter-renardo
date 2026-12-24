@@ -1,0 +1,58 @@
+{
+ "id": "com-281",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 124,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+ "badge": "Léo présente son cours",
+ "accroche": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+ "pages": [
+  {
+   "texte": "Les compléments circonstanciels donnent des précisions sur l'action.",
+   "dessin": {
+    "type": "image",
+    "src": 124
+   }
+  },
+  {
+   "texte": "Le complément de temps répond à la question quand ? : hier, chaque matin, en hiver.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "temps",
+     "quand ?",
+     "hier",
+     "chaque matin"
+    ]
+   }
+  },
+  {
+   "texte": "Le complément de lieu répond à la question où ? : au parc, dans la forêt, sous la table.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lieu",
+     "où ?",
+     "au parc",
+     "dans la forêt"
+    ]
+   }
+  },
+  {
+   "texte": "Un complément circonstanciel peut être un seul mot, comme « hier »",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 124,
+ "pays": "vn",
+ "relu": false,
+ "date": "2027-10-08"
+}

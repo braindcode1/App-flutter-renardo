@@ -1,0 +1,55 @@
+{
+ "id": "com-332",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 522,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "De quoi est fait l'air ?",
+ "badge": "Chloé présente son cours",
+ "accroche": "De quoi est fait l'air ?",
+ "pages": [
+  {
+   "texte": "L'air n'est pas un seul gaz : c'est un mélange de gaz invisibles.",
+   "dessin": {
+    "type": "image",
+    "src": 522
+   }
+  },
+  {
+   "texte": "Imagine 100 billes pour représenter l'air sec.",
+   "dessin": {
+    "type": "image",
+    "src": 522,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "78 billes bleues : c'est le diazote, souvent appelé azote.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "78",
+     "diazote"
+    ]
+   }
+  },
+  {
+   "texte": "Sans aucun effet de serre naturel, la Terre serait glacée.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 522,
+ "pays": "dk",
+ "relu": false,
+ "date": "2027-11-28"
+}

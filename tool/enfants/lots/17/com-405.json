@@ -1,0 +1,45 @@
+{
+ "id": "com-405",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 33,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La pyramide du pharaon",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quatre faces, un secret",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La pyramide du pharaon !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quatre faces, un secret"
+   }
+  },
+  {
+   "texte": "Quatre faces, un secret. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La pyramide du pharaon",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La pyramide du pharaon",
+  "texte": "Quatre faces, un secret",
+  "kit": "pyramide-pharaon",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 33,
+ "pays": "cm",
+ "relu": false,
+ "date": "2028-02-09"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-009",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 154,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des lampions",
+ "badge": "Mon jeu préféré",
+ "accroche": "Retrouve les lampions jumeaux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des lampions !",
+   "dessin": {
+    "type": "question",
+    "texte": "Retrouve les lampions jumeaux"
+   }
+  },
+  {
+   "texte": "Retrouve les lampions jumeaux. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des lampions",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des lampions",
+  "texte": "Retrouve les lampions jumeaux",
+  "kit": "memoire",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 154,
+ "pays": "bi",
+ "relu": false,
+ "date": "2027-01-09"
+}

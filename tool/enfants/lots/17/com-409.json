@@ -1,0 +1,54 @@
+{
+ "id": "com-409",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 607,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Le carnaval des sons d'animaux",
+ "badge": "Priya présente son cours",
+ "accroche": "Le carnaval des sons d'animaux",
+ "pages": [
+  {
+   "texte": "En 1886, le compositeur français Camille Saint-Saëns écrit Le Carnaval des animaux.",
+   "dessin": {
+    "type": "image",
+    "src": 607
+   }
+  },
+  {
+   "texte": "Chaque petit morceau fait le portrait d'un animal, sans paroles !",
+   "dessin": {
+    "type": "image",
+    "src": 607,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le lion marche fièrement et on entend ses rugissements au piano.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lion"
+    ]
+   }
+  },
+  {
+   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 607,
+ "pays": "ba",
+ "relu": false,
+ "date": "2028-02-13"
+}

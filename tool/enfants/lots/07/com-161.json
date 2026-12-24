@@ -1,0 +1,47 @@
+{
+ "id": "com-161",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 309,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Italie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Italie !",
+ "pages": [
+  {
+   "texte": "Capitale : Rome. On y parle : italien.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-it.webp",
+    "legende": "Italie"
+   }
+  },
+  {
+   "texte": "C'est le pays de Léonard de Vinci.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Rome",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pizza et pâtes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pizza et pâtes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 309,
+ "pays": "it",
+ "relu": false,
+ "date": "2027-06-10"
+}

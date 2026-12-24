@@ -1,0 +1,45 @@
+{
+ "id": "com-023",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 392,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les perles en suite",
+ "badge": "Mon jeu préféré",
+ "accroche": "Continue le collier",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les perles en suite !",
+   "dessin": {
+    "type": "question",
+    "texte": "Continue le collier"
+   }
+  },
+  {
+   "texte": "Continue le collier. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les perles en suite",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les perles en suite",
+  "texte": "Continue le collier",
+  "kit": "suite",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 392,
+ "pays": "az",
+ "relu": false,
+ "date": "2027-01-23"
+}

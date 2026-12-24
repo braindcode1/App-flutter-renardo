@@ -1,0 +1,58 @@
+{
+ "id": "com-071",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 181,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Les couleurs : rojo, azul, verde…",
+ "badge": "Noé présente son cours",
+ "accroche": "Les couleurs : rojo, azul, verde…",
+ "pages": [
+  {
+   "texte": "Voici des couleurs en espagnol : rojo (ro-kho) rouge, azul (a-soul) bleu, verde (bèr-dé) vert,",
+   "dessin": {
+    "type": "image",
+    "src": 181
+   }
+  },
+  {
+   "texte": "amarillo (a-ma-ri-yo) jaune, blanco (blann-ko) blanc,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "amarillo",
+     "blanco",
+     "j",
+     "blanco"
+    ]
+   }
+  },
+  {
+   "texte": "negro (né-gro) noir, rosa (ro-sa) rose, naranja (na-rann-kha) orange.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "negro",
+     "rosa",
+     "naranja",
+     "j"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau de l'Espagne a deux couleurs principales : le rouge et le jaune, rojo y amarillo.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 181,
+ "pays": "kh",
+ "relu": false,
+ "date": "2027-03-12"
+}

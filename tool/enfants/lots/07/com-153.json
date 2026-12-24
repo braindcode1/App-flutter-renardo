@@ -1,0 +1,45 @@
+{
+ "id": "com-153",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 110,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "El tren de la semana",
+ "badge": "Mon jeu préféré",
+ "accroche": "Sept wagons, sept jours",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El tren de la semana !",
+   "dessin": {
+    "type": "question",
+    "texte": "Sept wagons, sept jours"
+   }
+  },
+  {
+   "texte": "Sept wagons, sept jours. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "El tren de la semana",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "El tren de la semana",
+  "texte": "Sept wagons, sept jours",
+  "kit": "semana-train",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 110,
+ "pays": "sl",
+ "relu": false,
+ "date": "2027-06-02"
+}

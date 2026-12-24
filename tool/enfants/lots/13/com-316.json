@@ -1,0 +1,45 @@
+{
+ "id": "com-316",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 563,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Cyberharcèlement : réagir et appeler le 3018",
+ "badge": "Mei présente son cours",
+ "accroche": "Cyberharcèlement : réagir et appeler le 3018",
+ "pages": [
+  {
+   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne :",
+   "dessin": {
+    "type": "image",
+    "src": 563
+   }
+  },
+  {
+   "texte": "insultes, moqueries, rumeurs, photos humiliantes.",
+   "dessin": {
+    "type": "image",
+    "src": 563,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le 3018 existe aussi sous forme d'application.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 563,
+ "pays": "my",
+ "relu": false,
+ "date": "2027-11-12"
+}

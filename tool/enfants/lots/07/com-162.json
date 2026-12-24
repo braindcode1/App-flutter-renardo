@@ -1,0 +1,53 @@
+{
+ "id": "com-162",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 582,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Gérer son effort",
+ "badge": "Awa présente son cours",
+ "accroche": "Gérer son effort",
+ "pages": [
+  {
+   "texte": "Courir vite et courir longtemps, ce n'est pas le même effort.",
+   "dessin": {
+    "type": "image",
+    "src": 582
+   }
+  },
+  {
+   "texte": "Si tu pars trop fort, tu es vite essoufflé et tu dois t'arrêter.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vite"
+    ]
+   }
+  },
+  {
+   "texte": "Le secret, c'est l'allure régulière : la même vitesse du début à la fin.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vite",
+     "allure régulière"
+    ]
+   }
+  },
+  {
+   "texte": "Le marathon est une course de 42 kilomètres et 195 mètres.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 582,
+ "pays": "ad",
+ "relu": false,
+ "date": "2027-06-11"
+}

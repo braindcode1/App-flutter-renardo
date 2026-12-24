@@ -1,0 +1,45 @@
+{
+ "id": "com-369",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 537,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Nourrir et aménager : terrasses et irrigation",
+ "badge": "Nathan présente son cours",
+ "accroche": "Nourrir et aménager : terrasses et irrigation",
+ "pages": [
+  {
+   "texte": "Pour nourrir la population, il faut parfois transformer un lieu : on dit qu'on l'aménage.",
+   "dessin": {
+    "type": "image",
+    "src": 537
+   }
+  },
+  {
+   "texte": "Sur une pente, l'eau et la terre glissent.",
+   "dessin": {
+    "type": "image",
+    "src": 537,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Environ un quart des Pays-Bas se trouve sous le niveau de la mer.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 537,
+ "pays": "td",
+ "relu": false,
+ "date": "2028-01-04"
+}

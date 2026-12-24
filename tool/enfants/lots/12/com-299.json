@@ -1,0 +1,56 @@
+{
+ "id": "com-299",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 28,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "L'IA ne remplace pas les gens",
+ "badge": "Zoé présente son cours",
+ "accroche": "L'IA ne remplace pas les gens",
+ "pages": [
+  {
+   "texte": "Une IA peut répondre à des questions et proposer des idées.",
+   "dessin": {
+    "type": "image",
+    "src": 28
+   }
+  },
+  {
+   "texte": "Mais elle ne te connaît pas vraiment, elle ne s'inquiète pas pour toi et elle ne peut pas te consoler.",
+   "dessin": {
+    "type": "image",
+    "src": 28,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Tes parents, ta famille, tes amis, ta maîtresse ou ton maître sont là pour ça.",
+   "dessin": {
+    "type": "image",
+    "src": 28,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 28,
+ "pays": "bs",
+ "relu": false,
+ "date": "2027-10-26"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "com-469",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 519,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Costa Rica",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Costa Rica !",
+ "pages": [
+  {
+   "texte": "Capitale : San José. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cr.webp",
+    "legende": "Costa Rica"
+   }
+  },
+  {
+   "texte": "Il n'a plus d'armée depuis 1948.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "San José",
+     "Amérique centrale"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Gallo pinto, riz et haricots.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Gallo pinto,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 519,
+ "pays": "cr",
+ "relu": false,
+ "date": "2028-04-13"
+}

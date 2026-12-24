@@ -1,0 +1,45 @@
+{
+ "id": "com-468",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 481,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je traverse bien",
+ "badge": "Mon jeu préféré",
+ "accroche": "Pas à pas, sans courir",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Je traverse bien !",
+   "dessin": {
+    "type": "question",
+    "texte": "Pas à pas, sans courir"
+   }
+  },
+  {
+   "texte": "Pas à pas, sans courir. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Je traverse bien",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Je traverse bien",
+  "texte": "Pas à pas, sans courir",
+  "kit": "traverse-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 481,
+ "pays": "pg",
+ "relu": false,
+ "date": "2028-04-12"
+}

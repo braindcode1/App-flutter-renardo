@@ -1,0 +1,45 @@
+{
+ "id": "com-478",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 28,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La maison sans danger",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trouve les pièges",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La maison sans danger !",
+   "dessin": {
+    "type": "question",
+    "texte": "Trouve les pièges"
+   }
+  },
+  {
+   "texte": "Trouve les pièges. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La maison sans danger",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La maison sans danger",
+  "texte": "Trouve les pièges",
+  "kit": "maison-dangers",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 28,
+ "pays": "ml",
+ "relu": false,
+ "date": "2028-04-22"
+}

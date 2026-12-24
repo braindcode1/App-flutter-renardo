@@ -1,0 +1,129 @@
+{
+ "id": "devoir-193",
+ "serie": "devoir",
+ "lecon": 193,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Les fêtes : los Reyes, el Día de Muertos",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les fêtes : los Reyes, el Día de Muertos",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fêtes : los Reyes, el Día de Muertos.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 193,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "En Espagne, une grande fête des enfants, c'est los Reyes Magos (los ré-yès ma-goss), les Rois mages.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 193
+   }
+  },
+  {
+   "texte": "Le 6 janvier, Melchor, Gaspar et Baltasar apportent des cadeaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "6 janvier",
+     "cadeaux"
+    ]
+   }
+  },
+  {
+   "texte": "La veille, un grand défilé, la cabalgata (ca-bal-ga-ta), traverse les villes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cabalgata"
+    ]
+   }
+  },
+  {
+   "texte": "On mange une couronne briochée, le roscón de Reyes (ros-conn dé ré-yès).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roscón de Reyes"
+    ]
+   }
+  },
+  {
+   "texte": "Au Mexique, el Día de Muertos (el di-a dé mouèr-toss), le jour des Morts, se fête le 1er et le 2 novembre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el Día de Muertos",
+     "1er et le 2 novembre"
+    ]
+   }
+  },
+  {
+   "texte": "C'est une fête joyeuse : les familles se souviennent de leurs proches disparus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "joyeuse"
+    ]
+   }
+  },
+  {
+   "texte": "Le Día de Muertos est inscrit au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "los Reyes Magos",
+     "6 janvier",
+     "cadeaux",
+     "cabalgata",
+     "roscón de Reyes",
+     "el Día de Muertos"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 193,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-12"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "com-061",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 40,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Les capitales",
+ "badge": "Adam présente son cours",
+ "accroche": "Les capitales",
+ "pages": [
+  {
+   "texte": "La capitale d'un pays est la ville où se trouvent son gouvernement et son parlement.",
+   "dessin": {
+    "type": "image",
+    "src": 40
+   }
+  },
+  {
+   "texte": "La capitale de la France est Paris.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "capitale",
+     "Paris"
+    ]
+   }
+  },
+  {
+   "texte": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 40,
+ "pays": "tn",
+ "relu": false,
+ "date": "2027-03-02"
+}

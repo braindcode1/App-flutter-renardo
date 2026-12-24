@@ -1,0 +1,106 @@
+{
+ "id": "devoir-014",
+ "serie": "devoir",
+ "lecon": 14,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Ma dictée sur mesure",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Ma dictée sur mesure",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ma dictée sur mesure.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 14,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Ta maîtresse ou ton maître t'a donné des mots à apprendre ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 14
+   }
+  },
+  {
+   "texte": "Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tes"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 14,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Tu t'entraînes sur tes mots, à ton niveau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tes",
+     "ton"
+    ]
+   }
+  },
+  {
+   "texte": "Écrire un mot à la main aide à mieux retenir son orthographe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tes",
+     "ton"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 14,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-14"
+}

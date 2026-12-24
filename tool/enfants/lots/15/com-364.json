@@ -1,0 +1,47 @@
+{
+ "id": "com-364",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 589,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Tchéquie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Tchéquie !",
+ "pages": [
+  {
+   "texte": "Capitale : Prague. On y parle : tchèque.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cz.webp",
+    "legende": "Tchéquie"
+   }
+  },
+  {
+   "texte": "Elle est célèbre pour ses marionnettes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Prague",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Goulasch et knedlíky.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Goulasch et knedlíky"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 589,
+ "pays": "cz",
+ "relu": false,
+ "date": "2027-12-30"
+}

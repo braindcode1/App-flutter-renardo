@@ -1,0 +1,45 @@
+{
+ "id": "com-450",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 175,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le phare de l'attention",
+ "badge": "Mon jeu préféré",
+ "accroche": "Il t'aide à te concentrer",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le phare de l'attention !",
+   "dessin": {
+    "type": "question",
+    "texte": "Il t'aide à te concentrer"
+   }
+  },
+  {
+   "texte": "Il t'aide à te concentrer. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le phare de l'attention",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le phare de l'attention",
+  "texte": "Il t'aide à te concentrer",
+  "kit": "phare-attention",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 175,
+ "pays": "fi",
+ "relu": false,
+ "date": "2028-03-25"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-304",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 409,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le point et la majuscule",
+ "badge": "Léo présente son cours",
+ "accroche": "Le point et la majuscule",
+ "pages": [
+  {
+   "texte": "Une phrase ressemble à un petit train.",
+   "dessin": {
+    "type": "image",
+    "src": 409
+   }
+  },
+  {
+   "texte": "Devant, il y a une grande lettre : la majuscule.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "majuscule",
+     "L",
+     ".",
+     "I"
+    ]
+   }
+  },
+  {
+   "texte": "Derrière, il y a un point : le train s'arrête.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "point",
+     "L",
+     ".",
+     "I"
+    ]
+   }
+  },
+  {
+   "texte": "Les noms de villes et de pays prennent aussi une majuscule : Paris, Lyon, la France.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 409,
+ "pays": "pt",
+ "relu": false,
+ "date": "2027-10-31"
+}

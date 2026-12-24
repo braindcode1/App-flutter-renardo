@@ -1,0 +1,45 @@
+{
+ "id": "com-218",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 584,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Arbitrer",
+ "badge": "Noé présente son cours",
+ "accroche": "Arbitrer",
+ "pages": [
+  {
+   "texte": "Sans arbitre, un match peut vite devenir une dispute !",
+   "dessin": {
+    "type": "image",
+    "src": 584
+   }
+  },
+  {
+   "texte": "L'arbitre connaît les règles, observe le jeu et prend des décisions.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "arbitre",
+     "règles",
+     "décisions"
+    ]
+   }
+  },
+  {
+   "texte": "Au football, les cartons jaune et rouge servent depuis 1970 :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 584,
+ "pays": "az",
+ "relu": false,
+ "date": "2027-08-06"
+}

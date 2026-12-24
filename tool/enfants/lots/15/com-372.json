@@ -1,0 +1,54 @@
+{
+ "id": "com-372",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 286,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Les dangers de l'électricité",
+ "badge": "Malik présente son cours",
+ "accroche": "Les dangers de l'électricité",
+ "pages": [
+  {
+   "texte": "L'électricité d'une petite pile plate n'est pas dangereuse.",
+   "dessin": {
+    "type": "image",
+    "src": 286
+   }
+  },
+  {
+   "texte": "Mais celle des prises de la maison est très forte :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prises"
+    ]
+   }
+  },
+  {
+   "texte": "si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
+   "dessin": {
+    "type": "image",
+    "src": 286,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Un éclair est une gigantesque étincelle électrique",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 286,
+ "pays": "ch",
+ "relu": false,
+ "date": "2028-01-07"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-226",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 105,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Liberté, Égalité, Fraternité",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trois mots, trois boîtes",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Liberté, Égalité, Fraternité !",
+   "dessin": {
+    "type": "question",
+    "texte": "Trois mots, trois boîtes"
+   }
+  },
+  {
+   "texte": "Trois mots, trois boîtes. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Liberté, Égalité, Fraternité",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Liberté, Égalité, Fraternité",
+  "texte": "Trois mots, trois boîtes",
+  "kit": "devise-republique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 105,
+ "pays": "il",
+ "relu": false,
+ "date": "2027-08-14"
+}

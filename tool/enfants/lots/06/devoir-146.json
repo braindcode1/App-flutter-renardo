@@ -1,0 +1,135 @@
+{
+ "id": "devoir-146",
+ "serie": "devoir",
+ "lecon": 146,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Lire l'heure",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Lire l'heure",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Lire l'heure.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 146,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Sur une horloge, la petite aiguille montre l'heure et la grande aiguille les minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 146
+   }
+  },
+  {
+   "texte": "Quand la grande aiguille est sur le 12, c'est l'heure pile : 3 heures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "heure",
+     "grande aiguille"
+    ]
+   }
+  },
+  {
+   "texte": "Quand elle est sur le 6, c'est « et demie » : 3 h 30.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 146,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "1 heure = 60 minutes, et 1 jour = 24 heures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "heure",
+     "minutes",
+     "1 heure = 60 minutes",
+     "1 jour = 24 heures"
+    ]
+   }
+  },
+  {
+   "texte": "Si le goûter commence à 4 h et dure 30 minutes, il finit à 4 h 30.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "minutes"
+    ]
+   }
+  },
+  {
+   "texte": "Les horloges tournent « dans le sens des aiguilles d'une montre »… parce",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "que l'ombre des cadrans solaires tournait comme ça !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 146,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petite aiguille",
+     "heure",
+     "grande aiguille",
+     "minutes",
+     "1 heure = 60 minutes",
+     "1 jour = 24 heures"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 146,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-26"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "com-406",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 561,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Brunei",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Brunei !",
+ "pages": [
+  {
+   "texte": "Capitale : Bandar Seri Begawan. On y parle : malais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bn.webp",
+    "legende": "Brunei"
+   }
+  },
+  {
+   "texte": "Un grand village sur pilotis borde la capitale.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bandar Seri Begawan",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Ambuyat, pâte de sagou.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ambuyat, pâte de sagou"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 561,
+ "pays": "bn",
+ "relu": false,
+ "date": "2028-02-10"
+}

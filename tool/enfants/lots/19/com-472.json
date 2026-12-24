@@ -1,0 +1,43 @@
+{
+ "id": "com-472",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 29,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Qui me parle derrière l'écran ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Qui me parle derrière l'écran ?",
+ "pages": [
+  {
+   "texte": "Dans un jeu ou une application, des messages peuvent venir d'une IA (un « robot",
+   "dessin": {
+    "type": "image",
+    "src": 29
+   }
+  },
+  {
+   "texte": "qui discute ») ou d'une vraie personne qu'on ne connaît pas.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vraie personne"
+    ]
+   }
+  },
+  {
+   "texte": "Un programme qui discute par écrit s'appelle un « chatbot » :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 29,
+ "pays": "zm",
+ "relu": false,
+ "date": "2028-04-16"
+}

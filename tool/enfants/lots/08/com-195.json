@@ -1,0 +1,45 @@
+{
+ "id": "com-195",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 201,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le voyage du glaçon",
+ "badge": "Mon jeu préféré",
+ "accroche": "De la glace au nuage",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le voyage du glaçon !",
+   "dessin": {
+    "type": "question",
+    "texte": "De la glace au nuage"
+   }
+  },
+  {
+   "texte": "De la glace au nuage. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le voyage du glaçon",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le voyage du glaçon",
+  "texte": "De la glace au nuage",
+  "kit": "glacon-fond",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 201,
+ "pays": "si",
+ "relu": false,
+ "date": "2027-07-14"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-019",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 34,
+ "matiere": "citoyennete",
+ "eleve": "awa",
+ "titre": "Qui décide dans mon pays ?",
+ "badge": "Awa présente son cours",
+ "accroche": "Qui décide dans mon pays ?",
+ "pages": [
+  {
+   "texte": "La France est une République : ce sont les citoyens",
+   "dessin": {
+    "type": "image",
+    "src": 34
+   }
+  },
+  {
+   "texte": "qui choisissent, par le vote, les personnes qui décident.",
+   "dessin": {
+    "type": "image",
+    "src": 34,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À la mairie, on déclare les naissances, on se marie et on s'inscrit pour voter.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 34,
+ "pays": "ba",
+ "relu": false,
+ "date": "2027-01-19"
+}

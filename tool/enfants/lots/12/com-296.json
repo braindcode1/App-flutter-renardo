@@ -1,0 +1,45 @@
+{
+ "id": "com-296",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 49,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La mission du robot",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une instruction à la fois",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La mission du robot !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une instruction à la fois"
+   }
+  },
+  {
+   "texte": "Une instruction à la fois. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La mission du robot",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La mission du robot",
+  "texte": "Une instruction à la fois",
+  "kit": "robot-chemin",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 49,
+ "pays": "fr",
+ "relu": false,
+ "date": "2027-10-23"
+}

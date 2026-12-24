@@ -1,0 +1,54 @@
+{
+ "id": "com-166",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 13,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mes tables en s'amusant",
+ "badge": "Zoé présente son cours",
+ "accroche": "Mes tables en s'amusant",
+ "pages": [
+  {
+   "texte": "L'IA peut poser des questions de calcul sans s'arrêter, une par une, et te dire si ta réponse est juste.",
+   "dessin": {
+    "type": "image",
+    "src": 13
+   }
+  },
+  {
+   "texte": "Le secret : c'est toi qui calcules dans ta tête ou sur ton cahier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toi"
+    ]
+   }
+  },
+  {
+   "texte": "Demande-lui de poser une seule question à la fois et d'attendre ta réponse.",
+   "dessin": {
+    "type": "image",
+    "src": 13,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Répéter un peu chaque jour aide mieux à retenir que réviser beaucoup une seule fois.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 13,
+ "pays": "lr",
+ "relu": false,
+ "date": "2027-06-15"
+}

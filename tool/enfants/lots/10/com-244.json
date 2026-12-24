@@ -1,0 +1,45 @@
+{
+ "id": "com-244",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 411,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les écrans malins",
+ "badge": "Mon jeu préféré",
+ "accroche": "Bonne idée, ou pas ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les écrans malins !",
+   "dessin": {
+    "type": "question",
+    "texte": "Bonne idée, ou pas ?"
+   }
+  },
+  {
+   "texte": "Bonne idée, ou pas ? On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les écrans malins",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les écrans malins",
+  "texte": "Bonne idée, ou pas ?",
+  "kit": "ecrans-malins",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 411,
+ "pays": "ee",
+ "relu": false,
+ "date": "2027-09-01"
+}

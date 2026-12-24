@@ -1,0 +1,47 @@
+{
+ "id": "com-427",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 547,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Finlande",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Finlande !",
+ "pages": [
+  {
+   "texte": "Capitale : Helsinki. On y parle : finnois, suédois.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-fi.webp",
+    "legende": "Finlande"
+   }
+  },
+  {
+   "texte": "Le sauna y est une tradition nationale.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Helsinki",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Soupe de saumon.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soupe de saumon"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 547,
+ "pays": "fi",
+ "relu": false,
+ "date": "2028-03-02"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-186",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 558,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "La Charte de la laïcité",
+ "badge": "Lucas présente son cours",
+ "accroche": "La Charte de la laïcité",
+ "pages": [
+  {
+   "texte": "Dans ton école publique, une affiche présente la Charte de la laïcité.",
+   "dessin": {
+    "type": "image",
+    "src": 558
+   }
+  },
+  {
+   "texte": "Ses quinze articles parlent de la République, puis de l'École.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quinze articles"
+    ]
+   }
+  },
+  {
+   "texte": "Pourquoi l'école est-elle laïque ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laïque"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque année, le 9 décembre est la journée de la laïcité.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 558,
+ "pays": "lb",
+ "relu": false,
+ "date": "2027-07-05"
+}

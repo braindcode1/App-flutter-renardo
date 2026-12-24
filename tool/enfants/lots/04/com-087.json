@@ -1,0 +1,53 @@
+{
+ "id": "com-087",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 542,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "Lire un paysage",
+ "badge": "Samuel présente son cours",
+ "accroche": "Lire un paysage",
+ "pages": [
+  {
+   "texte": "Un géologue regarde un paysage comme un enquêteur.",
+   "dessin": {
+    "type": "image",
+    "src": 542
+   }
+  },
+  {
+   "texte": "Premier indice, le relief : la forme du terrain.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "relief"
+    ]
+   }
+  },
+  {
+   "texte": "Une vallée est souvent creusée par une rivière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vallée",
+     "vent"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de galets sont ronds parce que l'eau les a roulés",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 542,
+ "pays": "iq",
+ "relu": false,
+ "date": "2027-03-28"
+}

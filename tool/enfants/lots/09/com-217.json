@@ -1,0 +1,47 @@
+{
+ "id": "com-217",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 64,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Salvador",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Salvador !",
+ "pages": [
+  {
+   "texte": "Capitale : San Salvador. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sv.webp",
+    "legende": "Salvador"
+   }
+  },
+  {
+   "texte": "Le surf y attire le monde entier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "San Salvador",
+     "Amérique centrale"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pupusa, galette farcie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pupusa, galette farcie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 64,
+ "pays": "sv",
+ "relu": false,
+ "date": "2027-08-05"
+}

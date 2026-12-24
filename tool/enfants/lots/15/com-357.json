@@ -1,0 +1,47 @@
+{
+ "id": "com-357",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 386,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Palaos",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Palaos !",
+ "pages": [
+  {
+   "texte": "Capitale : Ngerulmud. On y parle : paluan, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-pw.webp",
+    "legende": "Palaos"
+   }
+  },
+  {
+   "texte": "Elles ont créé le premier sanctuaire de requins.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ngerulmud",
+     "Océanie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Poisson et taro.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poisson et taro"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 386,
+ "pays": "pw",
+ "relu": false,
+ "date": "2027-12-23"
+}

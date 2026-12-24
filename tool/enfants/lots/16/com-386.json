@@ -1,0 +1,52 @@
+{
+ "id": "com-386",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 220,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Les matériaux : bois, métal, verre, plastique",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Les matériaux : bois, métal, verre, plastique",
+ "pages": [
+  {
+   "texte": "Les objets sont faits de matériaux.",
+   "dessin": {
+    "type": "image",
+    "src": 220
+   }
+  },
+  {
+   "texte": "Le bois vient des arbres : il est solide, on peut le scier, et il flotte souvent.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois"
+    ]
+   }
+  },
+  {
+   "texte": "Le métal est dur et souvent brillant : une casserole, une clé, une cuillère.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "métal"
+    ]
+   }
+  },
+  {
+   "texte": "Le verre est fabriqué avec du sable chauffé à une température très élevée, jusqu'à ce qu'il fonde.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 220,
+ "pays": "jo",
+ "relu": false,
+ "date": "2028-01-21"
+}

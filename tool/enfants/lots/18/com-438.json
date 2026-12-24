@@ -1,0 +1,52 @@
+{
+ "id": "com-438",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 609,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "La portée et la clé de sol",
+ "badge": "Tom présente son cours",
+ "accroche": "La portée et la clé de sol",
+ "pages": [
+  {
+   "texte": "La musique s'écrit sur une portée : cinq lignes et quatre interlignes, que l'on compte de bas en haut.",
+   "dessin": {
+    "type": "image",
+    "src": 609
+   }
+  },
+  {
+   "texte": "Plus une note est placée haut, plus elle est aiguë.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aiguë"
+    ]
+   }
+  },
+  {
+   "texte": "Au début, on dessine une clé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "clé"
+    ]
+   }
+  },
+  {
+   "texte": "La clé de sol vient de la lettre G : au Moyen Âge,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 609,
+ "pays": "br",
+ "relu": false,
+ "date": "2028-03-13"
+}

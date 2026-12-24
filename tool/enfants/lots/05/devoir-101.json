@@ -1,0 +1,142 @@
+{
+ "id": "devoir-101",
+ "serie": "devoir",
+ "lecon": 101,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Je lis des syllabes et des mots",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Je lis des syllabes et des mots",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je lis des syllabes et des mots.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 101,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Pour lire, on assemble les sons : l et a font la, l et u font lu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 101
+   }
+  },
+  {
+   "texte": "Avec des syllabes, on lit des mots : la lune, un ami.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "la",
+     "l"
+    ]
+   }
+  },
+  {
+   "texte": "Certains mots reviennent très souvent, comme le et la : à force de les lire, on les reconnaît tout de suite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "la",
+     "l"
+    ]
+   }
+  },
+  {
+   "texte": "Une phrase se termine par un point : quand tu lis à voix haute, tu fais une petite pause sur le point.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "l",
+     "u"
+    ]
+   }
+  },
+  {
+   "texte": "Attention aux lettres muettes : on écrit le t de chat, mais on ne l'entend pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "l",
+     "u"
+    ]
+   }
+  },
+  {
+   "texte": "On l'entend dans chaton !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "l",
+     "t"
+    ]
+   }
+  },
+  {
+   "texte": "La lettre muette de « gros » s'entend dans « grossir » : un mot de la même famille aide à savoir comment écrire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l",
+     "a",
+     "la",
+     "u",
+     "lu",
+     "la lune"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 101,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-11"
+}

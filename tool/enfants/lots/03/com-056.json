@@ -1,0 +1,47 @@
+{
+ "id": "com-056",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 379,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Turkménistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Turkménistan !",
+ "pages": [
+  {
+   "texte": "Capitale : Achgabat. On y parle : turkmène.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tm.webp",
+    "legende": "Turkménistan"
+   }
+  },
+  {
+   "texte": "Ses chevaux akhal-teke ont un poil doré.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Achgabat",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Plov.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Plov"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 379,
+ "pays": "tm",
+ "relu": false,
+ "date": "2027-02-25"
+}

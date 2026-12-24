@@ -1,0 +1,45 @@
+{
+ "id": "com-286",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 502,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le memory des leviers",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un outil, son geste",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des leviers !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un outil, son geste"
+   }
+  },
+  {
+   "texte": "Un outil, son geste. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des leviers",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des leviers",
+  "texte": "Un outil, son geste",
+  "kit": "levier-balance",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 502,
+ "pays": "er",
+ "relu": false,
+ "date": "2027-10-13"
+}

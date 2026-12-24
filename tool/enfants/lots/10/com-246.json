@@ -1,0 +1,54 @@
+{
+ "id": "com-246",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 585,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Mon carnet de performances",
+ "badge": "Awa présente son cours",
+ "accroche": "Mon carnet de performances",
+ "pages": [
+  {
+   "texte": "Un carnet de performances sert à voir tes progrès, pas à te comparer aux autres.",
+   "dessin": {
+    "type": "image",
+    "src": 585
+   }
+  },
+  {
+   "texte": "Pour qu'une mesure soit utile, il faut garder les mêmes conditions :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mêmes conditions"
+    ]
+   }
+  },
+  {
+   "texte": "même distance, même terrain, même façon de mesurer.",
+   "dessin": {
+    "type": "image",
+    "src": 585,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 585,
+ "pays": "cz",
+ "relu": false,
+ "date": "2027-09-03"
+}

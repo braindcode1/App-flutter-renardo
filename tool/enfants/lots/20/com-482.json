@@ -1,0 +1,45 @@
+{
+ "id": "com-482",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 96,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le memory des secours",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un numéro, une aide",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des secours !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un numéro, une aide"
+   }
+  },
+  {
+   "texte": "Un numéro, une aide. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des secours",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des secours",
+  "texte": "Un numéro, une aide",
+  "kit": "numeros-urgence",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 96,
+ "pays": "mh",
+ "relu": false,
+ "date": "2028-04-26"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "com-077",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 365,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Arabie saoudite",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Arabie saoudite !",
+ "pages": [
+  {
+   "texte": "Capitale : Riyad. On y parle : arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sa.webp",
+    "legende": "Arabie saoudite"
+   }
+  },
+  {
+   "texte": "La Mecque y reçoit des millions de pèlerins.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Riyad",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Kabsa, riz à la viande.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Kabsa, riz à la viande"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 365,
+ "pays": "sa",
+ "relu": false,
+ "date": "2027-03-18"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-180",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 529,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "D'où vient l'eau du robinet ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "D'où vient l'eau du robinet ?",
+ "pages": [
+  {
+   "texte": "L'eau du robinet fait un long voyage.",
+   "dessin": {
+    "type": "image",
+    "src": 529
+   }
+  },
+  {
+   "texte": "1. Le captage : on la pompe dans une rivière, un lac",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "captage"
+    ]
+   }
+  },
+  {
+   "texte": "ou une nappe souterraine, une réserve d'eau cachée dans les roches.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nappe souterraine"
+    ]
+   }
+  },
+  {
+   "texte": "En France, une personne utilise chez elle environ 150 litres d'eau par jour :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 529,
+ "pays": "is",
+ "relu": false,
+ "date": "2027-06-29"
+}

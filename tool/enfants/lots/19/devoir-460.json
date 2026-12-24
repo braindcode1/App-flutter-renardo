@@ -1,0 +1,149 @@
+{
+ "id": "devoir-460",
+ "serie": "devoir",
+ "lecon": 460,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Trapèze, pentagone, hexagone",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Trapèze, pentagone, hexagone",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Trapèze, pentagone, hexagone.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 460
+   }
+  },
+  {
+   "texte": "Son nom dépend souvent du nombre de côtés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un quadrilatère en a 4, un pentagone 5 et un hexagone 6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quadrilatère",
+     "pentagone",
+     "hexagone"
+    ]
+   }
+  },
+  {
+   "texte": "Le trapèze est un quadrilatère qui a deux côtés parallèles, appelés les bases.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quadrilatère",
+     "trapèze",
+     "parallèles",
+     "bases"
+    ]
+   }
+  },
+  {
+   "texte": "Vu de côté, un abat-jour a souvent cette forme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "S'il a en plus des angles droits, c'est un trapèze rectangle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trapèze",
+     "trapèze rectangle"
+    ]
+   }
+  },
+  {
+   "texte": "« Penta » veut dire cinq en grec, et « hexa » veut dire six.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "C'est pour cela que la France, qui a à peu près six côtés, est surnommée l'Hexagone.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "polygone",
+     "quadrilatère",
+     "pentagone",
+     "hexagone",
+     "trapèze",
+     "parallèles"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 460,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-04"
+}

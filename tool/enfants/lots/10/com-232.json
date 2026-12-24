@@ -1,0 +1,54 @@
+{
+ "id": "com-232",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 196,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Décrire quelqu'un : alto, bajo, simpático",
+ "badge": "Noé présente son cours",
+ "accroche": "Décrire quelqu'un : alto, bajo, simpático",
+ "pages": [
+  {
+   "texte": "Pour décrire quelqu'un, on utilise es (èss) : « il est » ou « elle est ».",
+   "dessin": {
+    "type": "image",
+    "src": 196
+   }
+  },
+  {
+   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "El oso es alto"
+    ]
+   }
+  },
+  {
+   "texte": "La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "La tortuga es baja"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, largo veut dire long, et non large : c'est un faux ami.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 196,
+ "pays": "sr",
+ "relu": false,
+ "date": "2027-08-20"
+}

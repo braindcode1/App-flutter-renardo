@@ -1,0 +1,96 @@
+{
+ "id": "devoir-023",
+ "serie": "devoir",
+ "lecon": 23,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mon jeu de société",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Mon jeu de société",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mon jeu de société.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 23,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Un jeu de société a un but (arriver le premier, gagner des points), un plateau ou des cartes, et des règles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 23
+   }
+  },
+  {
+   "texte": "Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règles"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, tu fabriques le jeu avec du papier, des crayons et des dés !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 23,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les créateurs de jeux testent leurs règles des dizaines de fois avec des joueurs avant de les terminer.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "but",
+     "plateau",
+     "règles"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 23,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-23"
+}

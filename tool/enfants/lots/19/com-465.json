@@ -1,0 +1,54 @@
+{
+ "id": "com-465",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 439,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "D'où viennent nos mots ?",
+ "badge": "Léo présente son cours",
+ "accroche": "D'où viennent nos mots ?",
+ "pages": [
+  {
+   "texte": "Les mots ont une histoire : c'est leur étymologie.",
+   "dessin": {
+    "type": "image",
+    "src": 439
+   }
+  },
+  {
+   "texte": "Le français vient surtout du latin, la langue des Romains,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "latin"
+    ]
+   }
+  },
+  {
+   "texte": "parlée en Gaule il y a environ deux mille ans.",
+   "dessin": {
+    "type": "image",
+    "src": 439,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le mot école vient d'un mot grec, skholê,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 439,
+ "pays": "cn",
+ "relu": false,
+ "date": "2028-04-09"
+}

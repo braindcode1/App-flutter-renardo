@@ -1,0 +1,152 @@
+{
+ "id": "devoir-458",
+ "serie": "devoir",
+ "lecon": 458,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Deux chances sur six",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Deux chances sur six",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Deux chances sur six.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 458,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un dé a 6 faces, et chacune a autant de chances de sortir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 458
+   }
+  },
+  {
+   "texte": "Je gagne si je fais 5 ou 6. Je compte les résultats qui me font gagner : il y en a 2.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "2",
+     "6"
+    ]
+   }
+  },
+  {
+   "texte": "Je compte tous les résultats possibles : il y en a 6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "6"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai donc 2 chances sur 6 de gagner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "2",
+     "6",
+     "2 chances sur 6"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un sac, il y a 3 jetons rouges et 5 jetons bleus : 3 + 5 = 8 jetons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 + 5 = 8"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai 3 chances sur 8 de tirer un rouge et 5 chances sur 8 de tirer un bleu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3 chances sur 8"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : le dé n'a pas de mémoire !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'a pas de mémoire"
+    ]
+   }
+  },
+  {
+   "texte": "Pour que « a chances sur b » soit juste,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "chaque résultat doit avoir la même chance : un dé abîmé ou truqué ne convient pas.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 458,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "autant de chances",
+     "2",
+     "6",
+     "2 chances sur 6",
+     "3 chances sur 8",
+     "n'a pas de mémoire"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 458,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-02"
+}

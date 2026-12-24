@@ -1,0 +1,45 @@
+{
+ "id": "com-016",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 273,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les devinettes à emporter",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui suis-je ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les devinettes à emporter !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui suis-je ?"
+   }
+  },
+  {
+   "texte": "Qui suis-je ? On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les devinettes à emporter",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les devinettes à emporter",
+  "texte": "Qui suis-je ?",
+  "kit": "devinette",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 273,
+ "pays": "gh",
+ "relu": false,
+ "date": "2027-01-16"
+}

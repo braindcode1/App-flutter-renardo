@@ -1,0 +1,52 @@
+{
+ "id": "com-022",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 37,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "La Terre, ses continents et ses océans",
+ "badge": "Adam présente son cours",
+ "accroche": "La Terre, ses continents et ses océans",
+ "pages": [
+  {
+   "texte": "La Terre est une planète en forme de boule.",
+   "dessin": {
+    "type": "image",
+    "src": 37
+   }
+  },
+  {
+   "texte": "Pour la représenter, on utilise un globe (une boule,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "globe"
+    ]
+   }
+  },
+  {
+   "texte": "comme la vraie Terre) ou un planisphère (une carte à plat).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "planisphère"
+    ]
+   }
+  },
+  {
+   "texte": "L'Antarctique est un continent presque entièrement recouvert de glace.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 37,
+ "pays": "it",
+ "relu": false,
+ "date": "2027-01-22"
+}

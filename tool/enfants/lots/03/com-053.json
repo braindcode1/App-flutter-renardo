@@ -1,0 +1,53 @@
+{
+ "id": "com-053",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 571,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "La perspective",
+ "badge": "Rayan présente son cours",
+ "accroche": "La perspective",
+ "pages": [
+  {
+   "texte": "Une feuille est plate. Pourtant, on peut faire croire qu'elle est profonde !",
+   "dessin": {
+    "type": "image",
+    "src": 571
+   }
+  },
+  {
+   "texte": "Premier secret : ce qui est loin se dessine plus petit",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "loin",
+     "plus petit"
+    ]
+   }
+  },
+  {
+   "texte": "et souvent plus haut sur la feuille, près de l'horizon.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plus haut"
+    ]
+   }
+  },
+  {
+   "texte": "À Florence, en Italie, au quinzième siècle,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 571,
+ "pays": "tr",
+ "relu": false,
+ "date": "2027-02-22"
+}

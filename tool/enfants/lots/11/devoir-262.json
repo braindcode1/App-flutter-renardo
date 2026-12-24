@@ -1,0 +1,143 @@
+{
+ "id": "devoir-262",
+ "serie": "devoir",
+ "lecon": 262,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "Le portrait",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Le portrait",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le portrait.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 262,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Un portrait est une œuvre qui représente une personne : son visage, et parfois tout son corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 262
+   }
+  },
+  {
+   "texte": "Le peintre observe la forme des yeux, du nez et de la bouche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 262,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il observe aussi l'expression : joyeuse, triste ou sérieuse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expression"
+    ]
+   }
+  },
+  {
+   "texte": "Le modèle peut être de face, de profil (on ne voit qu'un côté du visage) ou de trois quarts.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "de face",
+     "de profil"
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'artiste se représente lui-même, c'est un autoportrait.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "portrait",
+     "autoportrait"
+    ]
+   }
+  },
+  {
+   "texte": "Un portrait très célèbre est La Joconde, peinte par Léonard de Vinci il y a plus de cinq cents ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "portrait",
+     "La Joconde",
+     "Léonard de Vinci"
+    ]
+   }
+  },
+  {
+   "texte": "On peut l'admirer au musée du Louvre, à Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "musée du Louvre"
+    ]
+   }
+  },
+  {
+   "texte": "La Joconde n'est pas peinte sur une toile, mais sur un panneau de bois de peuplier.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "portrait",
+     "expression",
+     "de face",
+     "de profil",
+     "autoportrait",
+     "La Joconde"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 262,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-19"
+}

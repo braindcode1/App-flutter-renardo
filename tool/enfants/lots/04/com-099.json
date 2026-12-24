@@ -1,0 +1,56 @@
+{
+ "id": "com-099",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 7,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La bonne question",
+ "badge": "Zoé présente son cours",
+ "accroche": "La bonne question",
+ "pages": [
+  {
+   "texte": "Quand on écrit à une IA, on lui donne une consigne.",
+   "dessin": {
+    "type": "image",
+    "src": 7
+   }
+  },
+  {
+   "texte": "Plus elle est précise, meilleure est la réponse.",
+   "dessin": {
+    "type": "image",
+    "src": 7,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "« Parle-moi des animaux » est trop vague.",
+   "dessin": {
+    "type": "image",
+    "src": 7,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les grands appellent cette consigne un « prompt ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 7,
+ "pays": "bw",
+ "relu": false,
+ "date": "2027-04-09"
+}

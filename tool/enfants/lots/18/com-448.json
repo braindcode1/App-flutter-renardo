@@ -1,0 +1,47 @@
+{
+ "id": "com-448",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 533,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Lituanie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Lituanie !",
+ "pages": [
+  {
+   "texte": "Capitale : Vilnius. On y parle : lituanien.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-lt.webp",
+    "legende": "Lituanie"
+   }
+  },
+  {
+   "texte": "Les croix en bois y sont un art.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Vilnius",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Cepelinai, boulettes de pommes de terre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cepelinai, boulettes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 533,
+ "pays": "lt",
+ "relu": false,
+ "date": "2028-03-23"
+}

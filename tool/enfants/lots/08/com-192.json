@@ -1,0 +1,43 @@
+{
+ "id": "com-192",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 361,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je fais une vraie pause",
+ "badge": "Lucas présente son cours",
+ "accroche": "Je fais une vraie pause",
+ "pages": [
+  {
+   "texte": "Après un moment de travail, ton cerveau se fatigue : tu bâilles, tu gigotes, tu relis la même ligne.",
+   "dessin": {
+    "type": "image",
+    "src": 361
+   }
+  },
+  {
+   "texte": "C'est le signal d'une pause.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pause"
+    ]
+   }
+  },
+  {
+   "texte": "Les dauphins dorment avec une seule moitié de leur cerveau à la fois :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 361,
+ "pays": "kw",
+ "relu": false,
+ "date": "2027-07-11"
+}

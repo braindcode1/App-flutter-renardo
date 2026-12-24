@@ -1,0 +1,54 @@
+{
+ "id": "com-201",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 142,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'angle droit et l'équerre",
+ "badge": "Jade présente son cours",
+ "accroche": "L'angle droit et l'équerre",
+ "pages": [
+  {
+   "texte": "Le coin d'une feuille, d'un livre ou d'une porte forme un angle droit.",
+   "dessin": {
+    "type": "image",
+    "src": 142
+   }
+  },
+  {
+   "texte": "Pour vérifier qu'un angle est droit, on place l'équerre :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équerre"
+    ]
+   }
+  },
+  {
+   "texte": "son coin droit doit se coller parfaitement à l'angle.",
+   "dessin": {
+    "type": "image",
+    "src": 142,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 142,
+ "pays": "cu",
+ "relu": false,
+ "date": "2027-07-20"
+}

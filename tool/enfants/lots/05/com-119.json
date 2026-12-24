@@ -1,0 +1,47 @@
+{
+ "id": "com-119",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 337,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Ghana",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Ghana !",
+ "pages": [
+  {
+   "texte": "Capitale : Accra. On y parle : anglais, akan.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gh.webp",
+    "legende": "Ghana"
+   }
+  },
+  {
+   "texte": "Le tissu kente est tissé en bandes de couleurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Accra",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Jollof, riz à la tomate.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jollof, riz à la tomate"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 337,
+ "pays": "gh",
+ "relu": false,
+ "date": "2027-04-29"
+}

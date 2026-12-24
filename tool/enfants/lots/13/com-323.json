@@ -1,0 +1,54 @@
+{
+ "id": "com-323",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 31,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les règles de mon jeu",
+ "badge": "Zoé présente son cours",
+ "accroche": "Les règles de mon jeu",
+ "pages": [
+  {
+   "texte": "Dans un jeu vidéo, rien n'arrive par magie.",
+   "dessin": {
+    "type": "image",
+    "src": 31
+   }
+  },
+  {
+   "texte": "Quelqu'un a écrit des règles : « si la ligne est pleine, elle disparaît »,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règles"
+    ]
+   }
+  },
+  {
+   "texte": "« si je touche l'étoile, je gagne un point », « à zéro vie, la partie s'arrête ».",
+   "dessin": {
+    "type": "image",
+    "src": 31,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Une suite de règles à suivre dans l'ordre s'appelle un « algorithme ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 31,
+ "pays": "ph",
+ "relu": false,
+ "date": "2027-11-19"
+}

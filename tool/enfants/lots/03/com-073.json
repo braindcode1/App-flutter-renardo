@@ -1,0 +1,53 @@
+{
+ "id": "com-073",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 352,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "L'échiquier et ses cases",
+ "badge": "Chloé présente son cours",
+ "accroche": "L'échiquier et ses cases",
+ "pages": [
+  {
+   "texte": "L'échiquier est un grand carré de 64 cases : 8 rangées de 8 cases.",
+   "dessin": {
+    "type": "image",
+    "src": 352
+   }
+  },
+  {
+   "texte": "Les cases sont tour à tour claires et foncées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "claires",
+     "foncées"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien le poser, retiens ceci : la case du coin en bas à droite est toujours claire.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en bas à droite"
+    ]
+   }
+  },
+  {
+   "texte": "Au début d'une partie, la moitié des cases est occupée : 32 pièces sont posées sur les 64 cases.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 352,
+ "pays": "mx",
+ "relu": false,
+ "date": "2027-03-14"
+}

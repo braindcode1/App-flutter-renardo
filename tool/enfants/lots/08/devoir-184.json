@@ -1,0 +1,155 @@
+{
+ "id": "devoir-184",
+ "serie": "devoir",
+ "lecon": 184,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Mi casa : les pièces de la maison",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Mi casa : les pièces de la maison",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mi casa : les pièces de la maison.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 184,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Ma maison se dit mi casa (mi ka-sa).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 184
+   }
+  },
+  {
+   "texte": "Voici les pièces : la cocina (ko-si-na), la cuisine ; el salón (sa-lonn), le salon ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la cocina",
+     "el salón"
+    ]
+   }
+  },
+  {
+   "texte": "el dormitorio (dor-mi-to-rio), la chambre ; el baño (ba-gno),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el dormitorio",
+     "el baño",
+     "ñ"
+    ]
+   }
+  },
+  {
+   "texte": "la salle de bains ; el jardín (khar-dinn), le jardin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el jardín"
+    ]
+   }
+  },
+  {
+   "texte": "Le ñ de « baño » se prononce comme « gn » dans « montagne ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ñ"
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander où est quelqu'un, on dit : « ¿Dónde está papá? » (donn-dé ès-ta : où est papa ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Dónde está papá?",
+     "¿",
+     "?"
+    ]
+   }
+  },
+  {
+   "texte": "On répond : « Está en la cocina » (il est dans la cuisine).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la cocina",
+     "Está en la cocina"
+    ]
+   }
+  },
+  {
+   "texte": "La lettre ñ s'appelle « eñe » (é-gné) : elle n'existe pas en français,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "mais elle fait partie de l'alphabet espagnol.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 184,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mi casa",
+     "la cocina",
+     "el salón",
+     "el dormitorio",
+     "el baño",
+     "el jardín"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 184,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-03"
+}

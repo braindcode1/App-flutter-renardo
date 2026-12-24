@@ -1,0 +1,143 @@
+{
+ "id": "devoir-320",
+ "serie": "devoir",
+ "lecon": 320,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Quel temps fait-il ?",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Quel temps fait-il ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Quel temps fait-il ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 320,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Le temps qu'il fait, c'est la météo : il peut faire beau,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 320
+   }
+  },
+  {
+   "texte": "ou le temps peut être nuageux, pluvieux, venteux ou neigeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nuageux",
+     "pluvieux",
+     "venteux",
+     "neigeux"
+    ]
+   }
+  },
+  {
+   "texte": "Il peut aussi y avoir un orage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "orage"
+    ]
+   }
+  },
+  {
+   "texte": "Pour savoir s'il fait chaud ou froid, on utilise un thermomètre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "thermomètre"
+    ]
+   }
+  },
+  {
+   "texte": "Il mesure la température en degrés : à 5 degrés, il fait froid ; à 25 degrés, il fait chaud.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "température"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque jour, tu peux remplir un tableau météo avec des symboles :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "météo",
+     "tableau météo"
+    ]
+   }
+  },
+  {
+   "texte": "un soleil, un nuage, des gouttes de pluie ou un flocon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 320,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'eau se transforme en glace quand la température descend à 0 degré.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "temps qu'il fait",
+     "météo",
+     "beau",
+     "nuageux",
+     "pluvieux",
+     "venteux"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 320,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-16"
+}

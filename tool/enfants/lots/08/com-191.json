@@ -1,0 +1,45 @@
+{
+ "id": "com-191",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 133,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Solide, liquide ou gaz ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trois boîtes, trois états",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Solide, liquide ou gaz ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Trois boîtes, trois états"
+   }
+  },
+  {
+   "texte": "Trois boîtes, trois états. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Solide, liquide ou gaz ?",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Solide, liquide ou gaz ?",
+  "texte": "Trois boîtes, trois états",
+  "kit": "trois-etats",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 133,
+ "pays": "jo",
+ "relu": false,
+ "date": "2027-07-10"
+}

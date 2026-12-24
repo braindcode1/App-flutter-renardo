@@ -1,0 +1,45 @@
+{
+ "id": "com-258",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 26,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon petit musée",
+ "badge": "Mon jeu préféré",
+ "accroche": "Des tableaux qui tiennent debout",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mon petit musée !",
+   "dessin": {
+    "type": "question",
+    "texte": "Des tableaux qui tiennent debout"
+   }
+  },
+  {
+   "texte": "Des tableaux qui tiennent debout. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mon petit musée",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Mon petit musée",
+  "texte": "Des tableaux qui tiennent debout",
+  "kit": "musee-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 26,
+ "pays": "lt",
+ "relu": false,
+ "date": "2027-09-15"
+}

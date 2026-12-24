@@ -1,0 +1,46 @@
+{
+ "id": "com-255",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 121,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Lire et rapprocher deux documents",
+ "badge": "Léo présente son cours",
+ "accroche": "Lire et rapprocher deux documents",
+ "pages": [
+  {
+   "texte": "Un document composite mêle plusieurs éléments : un titre,",
+   "dessin": {
+    "type": "image",
+    "src": 121
+   }
+  },
+  {
+   "texte": "un texte, une image avec sa légende, un schéma, un tableau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "texte",
+     "image",
+     "légende",
+     "schéma"
+    ]
+   }
+  },
+  {
+   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 121,
+ "pays": "fi",
+ "relu": false,
+ "date": "2027-09-12"
+}

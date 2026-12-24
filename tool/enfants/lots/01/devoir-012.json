@@ -1,0 +1,120 @@
+{
+ "id": "devoir-012",
+ "serie": "devoir",
+ "lecon": 12,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Quand l'IA ne sait pas",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Quand l'IA ne sait pas",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Quand l'IA ne sait pas.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 12,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une IA préfère souvent répondre quelque chose plutôt que rien.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 12
+   }
+  },
+  {
+   "texte": "Tu peux l'aider en lui demandant : « Si tu n'es pas sûr, dis-le » ou « Indique ce que je dois vérifier ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 12,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ainsi, tu sais quelles parties de la réponse sont solides",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 12,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "et lesquelles il faut vérifier avec un adulte ou un livre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 12,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les scientifiques disent souvent « je ne sais pas encore ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "C'est comme ça que commencent les découvertes !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 12,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Quand l'IA ne sait pas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 12,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-12"
+}

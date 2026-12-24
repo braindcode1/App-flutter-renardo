@@ -1,0 +1,53 @@
+{
+ "id": "com-005",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 540,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "Pourquoi le jour et la nuit ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "Pourquoi le jour et la nuit ?",
+ "pages": [
+  {
+   "texte": "Pour comprendre un phénomène trop grand,",
+   "dessin": {
+    "type": "image",
+    "src": 540
+   }
+  },
+  {
+   "texte": "les scientifiques fabriquent un modèle : une version simple et petite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "modèle"
+    ]
+   }
+  },
+  {
+   "texte": "Ici, la lampe joue le Soleil et la balle joue la Terre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lampe",
+     "balle"
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'équateur, le sol tourne avec la Terre à plus de 1 600 kilomètres à l'heure !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 540,
+ "pays": "se",
+ "relu": false,
+ "date": "2027-01-05"
+}

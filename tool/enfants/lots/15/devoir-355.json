@@ -1,0 +1,155 @@
+{
+ "id": "devoir-355",
+ "serie": "devoir",
+ "lecon": 355,
+ "matiere": "logique",
+ "eleve": "adam",
+ "titre": "Échec et mat",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Échec et mat",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Échec et mat.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 355,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Quand une pièce menace de prendre le roi, on dit que le roi est en échec.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 355
+   }
+  },
+  {
+   "texte": "Le joueur doit alors le sauver tout de suite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 355,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il a trois solutions : déplacer le roi sur une case sûre, prendre la pièce",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "déplacer le roi",
+     "prendre"
+    ]
+   }
+  },
+  {
+   "texte": "qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "placer une pièce entre"
+    ]
+   }
+  },
+  {
+   "texte": "Si aucune solution ne marche, c'est échec et mat : la partie est finie et le joueur qui a fait mat a gagné.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "échec et mat"
+    ]
+   }
+  },
+  {
+   "texte": "On ne prend jamais le roi. Attention au pat : le roi n'est pas en échec,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en échec",
+     "pat"
+    ]
+   }
+  },
+  {
+   "texte": "mais le joueur ne peut faire aucun coup permis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 355,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'expression « échec et mat » vient du persan « shah mat ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "« Shah » veut dire « roi » ; on traduit souvent l'expression par « le roi est vaincu ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 355,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en échec",
+     "déplacer le roi",
+     "prendre",
+     "placer une pièce entre",
+     "échec et mat",
+     "pat"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 355,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-21"
+}

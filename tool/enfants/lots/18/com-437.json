@@ -1,0 +1,52 @@
+{
+ "id": "com-437",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 256,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Protéger la planète au quotidien",
+ "badge": "Fatou présente son cours",
+ "accroche": "Protéger la planète au quotidien",
+ "pages": [
+  {
+   "texte": "Chaque jour, nos petits gestes comptent pour protéger la planète.",
+   "dessin": {
+    "type": "image",
+    "src": 256
+   }
+  },
+  {
+   "texte": "D'abord, on peut réduire ses déchets : une gourde plutôt que des bouteilles en plastique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réduire"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on réutilise : un pot de confiture vide devient une boîte à crayons.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réutilise"
+    ]
+   }
+  },
+  {
+   "texte": "Une bouteille en plastique jetée dans la nature peut mettre des centaines d'années à se dégrader.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 256,
+ "pays": "ng",
+ "relu": false,
+ "date": "2028-03-12"
+}

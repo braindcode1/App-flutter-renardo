@@ -1,0 +1,45 @@
+{
+ "id": "com-370",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 61,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Ma station météo",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le temps qu'il fait, chaque jour",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Ma station météo !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le temps qu'il fait, chaque jour"
+   }
+  },
+  {
+   "texte": "Le temps qu'il fait, chaque jour. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ma station météo",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Ma station météo",
+  "texte": "Le temps qu'il fait, chaque jour",
+  "kit": "station-meteo",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 61,
+ "pays": "mr",
+ "relu": false,
+ "date": "2028-01-05"
+}

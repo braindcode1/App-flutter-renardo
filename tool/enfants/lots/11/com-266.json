@@ -1,0 +1,47 @@
+{
+ "id": "com-266",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 239,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Suriname",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Suriname !",
+ "pages": [
+  {
+   "texte": "Capitale : Paramaribo. On y parle : néerlandais, sranan tongo.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sr.webp",
+    "legende": "Suriname"
+   }
+  },
+  {
+   "texte": "Une mosquée et une synagogue y sont voisines.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Paramaribo",
+     "Amérique du Sud"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pom, gratin de taro et poulet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pom, gratin de"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 239,
+ "pays": "sr",
+ "relu": false,
+ "date": "2027-09-23"
+}

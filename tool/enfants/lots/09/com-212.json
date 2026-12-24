@@ -1,0 +1,45 @@
+{
+ "id": "com-212",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 490,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le tour de la goutte",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le voyage qui recommence",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le tour de la goutte !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le voyage qui recommence"
+   }
+  },
+  {
+   "texte": "Le voyage qui recommence. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le tour de la goutte",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le tour de la goutte",
+  "texte": "Le voyage qui recommence",
+  "kit": "cycle-eau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 490,
+ "pays": "vu",
+ "relu": false,
+ "date": "2027-07-31"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "devoir-343",
+ "serie": "devoir",
+ "lecon": 343,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Les cinq sens",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Les cinq sens",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les cinq sens.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 343,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Ton corps a cinq sens pour découvrir le monde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 343
+   }
+  },
+  {
+   "texte": "La vue, avec les yeux : tu vois le ballon arriver.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vue"
+    ]
+   }
+  },
+  {
+   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ouïe"
+    ]
+   }
+  },
+  {
+   "texte": "L'odorat, avec le nez : tu sens l'herbe coupée du stade.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "odorat"
+    ]
+   }
+  },
+  {
+   "texte": "Le goût, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "goût"
+    ]
+   }
+  },
+  {
+   "texte": "Le toucher, avec la peau : tu sens si le ballon est lisse ou rugueux, chaud ou froid.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toucher"
+    ]
+   }
+  },
+  {
+   "texte": "Les organes des sens envoient des informations au cerveau, qui les comprend.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "organes des sens",
+     "cerveau"
+    ]
+   }
+  },
+  {
+   "texte": "La peau est le plus grand organe du corps humain : c'est grâce à elle que tu peux toucher.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cinq sens",
+     "vue",
+     "ouïe",
+     "odorat",
+     "goût",
+     "toucher"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 343,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-09"
+}

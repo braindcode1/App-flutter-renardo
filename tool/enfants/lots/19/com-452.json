@@ -1,0 +1,53 @@
+{
+ "id": "com-452",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 23,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon jeu de société",
+ "badge": "Lucía présente son cours",
+ "accroche": "Mon jeu de société",
+ "pages": [
+  {
+   "texte": "Un jeu de société a un but (arriver le premier,",
+   "dessin": {
+    "type": "image",
+    "src": 23
+   }
+  },
+  {
+   "texte": "gagner des points), un plateau ou des cartes, et des règles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plateau",
+     "règles"
+    ]
+   }
+  },
+  {
+   "texte": "Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règles"
+    ]
+   }
+  },
+  {
+   "texte": "Les créateurs de jeux testent leurs règles des dizaines de fois avec des joueurs avant de les terminer.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 23,
+ "pays": "gq",
+ "relu": false,
+ "date": "2028-03-27"
+}

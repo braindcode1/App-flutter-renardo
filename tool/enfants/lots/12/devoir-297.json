@@ -1,0 +1,143 @@
+{
+ "id": "devoir-297",
+ "serie": "devoir",
+ "lecon": 297,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Le plan de ma classe",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Le plan de ma classe",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le plan de ma classe.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 297,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Un plan, c'est le dessin d'un lieu vu de dessus, comme si tu étais un oiseau perché au plafond.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 297
+   }
+  },
+  {
+   "texte": "Sur le plan de la classe, on ne dessine pas les pieds des tables.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan"
+    ]
+   }
+  },
+  {
+   "texte": "On voit seulement leur dessus : des rectangles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangles"
+    ]
+   }
+  },
+  {
+   "texte": "Le plan est beaucoup plus petit que la vraie classe, mais chaque chose reste à sa place.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan",
+     "petit"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comprendre un plan, on lit la légende.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan",
+     "légende"
+    ]
+   }
+  },
+  {
+   "texte": "Elle explique ce que veut dire chaque couleur ou chaque dessin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 297,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple, un rectangle marron, c'est une table, et un trait bleu, c'est une fenêtre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 297,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant de construire une maison ou une école, des architectes dessinent son plan vu de dessus.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan",
+     "vu de dessus",
+     "rectangles",
+     "petit",
+     "légende",
+     "porte"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 297,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-24"
+}

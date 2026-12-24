@@ -1,0 +1,45 @@
+{
+ "id": "com-265",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 145,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Aigu ou grave ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Écoute avec ta voix",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Aigu ou grave ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "Écoute avec ta voix"
+   }
+  },
+  {
+   "texte": "Écoute avec ta voix. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Aigu ou grave ?",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Aigu ou grave ?",
+  "texte": "Écoute avec ta voix",
+  "kit": "aigu-grave",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 145,
+ "pays": "hu",
+ "relu": false,
+ "date": "2027-09-22"
+}

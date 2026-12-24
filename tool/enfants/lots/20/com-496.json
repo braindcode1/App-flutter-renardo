@@ -1,0 +1,45 @@
+{
+ "id": "com-496",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 334,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Pub ou information ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "L'œil du détective",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Pub ou information ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "L'œil du détective"
+   }
+  },
+  {
+   "texte": "L'œil du détective. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pub ou information ?",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Pub ou information ?",
+  "texte": "L'œil du détective",
+  "kit": "detective-pub",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 334,
+ "pays": "ag",
+ "relu": false,
+ "date": "2028-05-10"
+}

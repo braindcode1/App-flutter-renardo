@@ -1,0 +1,45 @@
+{
+ "id": "com-114",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 70,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des accords",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un, puis plusieurs",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des accords !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un, puis plusieurs"
+   }
+  },
+  {
+   "texte": "Un, puis plusieurs. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des accords",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des accords",
+  "texte": "Un, puis plusieurs",
+  "kit": "collier-accords",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 70,
+ "pays": "km",
+ "relu": false,
+ "date": "2027-04-24"
+}

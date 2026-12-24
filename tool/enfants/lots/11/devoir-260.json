@@ -1,0 +1,153 @@
+{
+ "id": "devoir-260",
+ "serie": "devoir",
+ "lecon": 260,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Lignes et formes",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Lignes et formes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Lignes et formes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 260,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Avec un crayon, on peut tracer plusieurs sortes de lignes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 260
+   }
+  },
+  {
+   "texte": "Une ligne droite va tout droit, comme un fil tendu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Une ligne courbe est arrondie, comme un arc-en-ciel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "courbe",
+     "rond"
+    ]
+   }
+  },
+  {
+   "texte": "Une ligne brisée fait des pointes, comme un éclair ou les dents d'une scie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "brisée"
+    ]
+   }
+  },
+  {
+   "texte": "Une ligne ondulée fait des vagues, comme un serpent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ondulée"
+    ]
+   }
+  },
+  {
+   "texte": "Quand une ligne se referme, elle dessine une forme : le rond n'a pas de coin,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "forme",
+     "rond"
+    ]
+   }
+  },
+  {
+   "texte": "le carré a 4 côtés égaux, le rectangle a 4 côtés, deux longs et deux courts, le triangle a 3 côtés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "carré",
+     "rectangle",
+     "triangle"
+    ]
+   }
+  },
+  {
+   "texte": "Le peintre Vassily Kandinsky a peint des tableaux remplis de cercles,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "de triangles et de lignes, sans représenter d'objet réel.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 260,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lignes",
+     "droite",
+     "courbe",
+     "brisée",
+     "ondulée",
+     "forme"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 260,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-17"
+}

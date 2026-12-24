@@ -1,0 +1,135 @@
+{
+ "id": "devoir-052",
+ "serie": "devoir",
+ "lecon": 52,
+ "matiere": "histoire",
+ "eleve": "fatou",
+ "titre": "Les premiers rois de France",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Les premiers rois de France",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les premiers rois de France.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 52,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "En 987, les grands seigneurs élisent Hugues Capet roi des Francs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 52
+   }
+  },
+  {
+   "texte": "Son royaume est encore tout petit autour de Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 52,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ses descendants, les Capétiens, forment une dynastie : une famille où le pouvoir passe de père en fils.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Capétiens",
+     "dynastie"
+    ]
+   }
+  },
+  {
+   "texte": "Pour montrer que son pouvoir vient de Dieu, le roi est sacré dans la cathédrale de Reims :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sacré",
+     "Reims"
+    ]
+   }
+  },
+  {
+   "texte": "on lui donne la couronne, le sceptre et l'épée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 52,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Peu à peu, les rois agrandissent le royaume, lèvent des impôts et frappent leur propre monnaie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 52,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "987",
+     "élisent",
+     "Capétiens",
+     "dynastie",
+     "sacré",
+     "Reims"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 52,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-21"
+}

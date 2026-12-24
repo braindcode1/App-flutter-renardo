@@ -1,0 +1,45 @@
+{
+ "id": "com-467",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 310,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Travailler aux champs, à l'usine, au bureau",
+ "badge": "Lucía présente son cours",
+ "accroche": "Travailler aux champs, à l'usine, au bureau",
+ "pages": [
+  {
+   "texte": "En France, les gens font des métiers très variés.",
+   "dessin": {
+    "type": "image",
+    "src": 310
+   }
+  },
+  {
+   "texte": "On les classe en trois grands groupes.",
+   "dessin": {
+    "type": "image",
+    "src": 310,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France ;",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 310,
+ "pays": "mt",
+ "relu": false,
+ "date": "2028-04-11"
+}

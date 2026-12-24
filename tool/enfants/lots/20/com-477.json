@@ -1,0 +1,55 @@
+{
+ "id": "com-477",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 613,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "J'écris les paroles d'une chanson",
+ "badge": "Priya présente son cours",
+ "accroche": "J'écris les paroles d'une chanson",
+ "pages": [
+  {
+   "texte": "Pour écrire une chanson, choisis d'abord un sujet : la pluie, un ami, un voyage.",
+   "dessin": {
+    "type": "image",
+    "src": 613
+   }
+  },
+  {
+   "texte": "Écris ensuite le refrain : deux à quatre lignes courtes,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "refrain",
+     "courtes"
+    ]
+   }
+  },
+  {
+   "texte": "faciles à retenir, qui disent l'idée principale.",
+   "dessin": {
+    "type": "image",
+    "src": 613,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de chansons anciennes n'ont pas d'auteur connu :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 613,
+ "pays": "iq",
+ "relu": false,
+ "date": "2028-04-21"
+}

@@ -1,0 +1,137 @@
+{
+ "id": "devoir-053",
+ "serie": "devoir",
+ "lecon": 53,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Capétiens et Valois",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Capétiens et Valois",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Capétiens et Valois.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 53,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Les rois agrandissent le royaume en se battant, en se mariant ou en achetant des terres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 53
+   }
+  },
+  {
+   "texte": "Philippe Auguste agrandit beaucoup le royaume.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Philippe Auguste"
+    ]
+   }
+  },
+  {
+   "texte": "Des femmes jouent un grand rôle : Aliénor d'Aquitaine, très puissante, est reine de France",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Aliénor d'Aquitaine"
+    ]
+   }
+  },
+  {
+   "texte": "puis d'Angleterre ; Blanche de Castille gouverne le royaume pendant l'enfance de son fils, Saint Louis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Blanche de Castille"
+    ]
+   }
+  },
+  {
+   "texte": "Au XIVe siècle, une nouvelle famille, les Valois, monte sur le trône.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Valois"
+    ]
+   }
+  },
+  {
+   "texte": "Aux XIVe et XVe siècles, la guerre de Cent Ans oppose la France et l'Angleterre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "guerre de Cent Ans"
+    ]
+   }
+  },
+  {
+   "texte": "Jeanne d'Arc aide le roi Charles VII.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jeanne d'Arc"
+    ]
+   }
+  },
+  {
+   "texte": "La guerre de Cent Ans a en réalité duré plus de cent ans, avec de longues périodes de paix entre les batailles.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Philippe Auguste",
+     "Aliénor d'Aquitaine",
+     "Blanche de Castille",
+     "Valois",
+     "guerre de Cent Ans",
+     "Jeanne d'Arc"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 53,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-22"
+}

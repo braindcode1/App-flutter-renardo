@@ -1,0 +1,121 @@
+{
+ "id": "devoir-173",
+ "serie": "devoir",
+ "lecon": 173,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Mesurer les angles",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Mesurer les angles",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mesurer les angles.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 173,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Les angles se mesurent en degrés (°).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 173
+   }
+  },
+  {
+   "texte": "Un angle droit mesure 90°. Un demi-tour fait 180° et un tour complet 360°.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle droit",
+     "90°",
+     "360°"
+    ]
+   }
+  },
+  {
+   "texte": "On peut construire un angle égal à la somme de deux angles en les plaçant côte à côte, sommet contre sommet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "somme"
+    ]
+   }
+  },
+  {
+   "texte": "En pliant un angle en deux, on obtient sa moitié : la moitié d'un angle droit mesure 45°.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle droit",
+     "pliant",
+     "moitié"
+    ]
+   }
+  },
+  {
+   "texte": "Les angles s'écrivent avec un petit chapeau sur la lettre du sommet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "somme"
+    ]
+   }
+  },
+  {
+   "texte": "On compte 360 degrés dans un tour : un nombre choisi par les astronomes de Babylone.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "degrés",
+     "angle droit",
+     "90°",
+     "360°",
+     "somme",
+     "pliant"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 173,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-22"
+}

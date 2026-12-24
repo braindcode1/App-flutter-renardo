@@ -1,0 +1,122 @@
+{
+ "id": "devoir-043",
+ "serie": "devoir",
+ "lecon": 43,
+ "matiere": "temps",
+ "eleve": "ibrahim",
+ "titre": "Le calendrier",
+ "badge": "Mon devoir : Le temps",
+ "accroche": "Le calendrier",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le calendrier.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 43,
+    "legende": "Le temps"
+   }
+  },
+  {
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 43
+   }
+  },
+  {
+   "texte": "Une année a 12 mois, de janvier à décembre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "année",
+     "12 mois"
+    ]
+   }
+  },
+  {
+   "texte": "Un mois est fait de semaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "semaine"
+    ]
+   }
+  },
+  {
+   "texte": "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "semaine",
+     "7 jours"
+    ]
+   }
+  },
+  {
+   "texte": "Une journée dure 24 heures. Pour mesurer le temps, on utilise une montre, un réveil, une pendule ou un sablier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "journée",
+     "24 heures",
+     "montre",
+     "réveil"
+    ]
+   }
+  },
+  {
+   "texte": "Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "calendrier",
+     "année",
+     "12 mois",
+     "semaine",
+     "7 jours",
+     "journée"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 43,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-12"
+}

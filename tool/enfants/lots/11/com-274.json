@@ -1,0 +1,54 @@
+{
+ "id": "com-274",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 600,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Long ou court : la durée",
+ "badge": "Tom présente son cours",
+ "accroche": "Long ou court : la durée",
+ "pages": [
+  {
+   "texte": "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau.",
+   "dessin": {
+    "type": "image",
+    "src": 600
+   }
+  },
+  {
+   "texte": "Ce sont des sons courts. D'autres restent longtemps dans l'air :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "courts"
+    ]
+   }
+  },
+  {
+   "texte": "une grosse cloche, une sirène, une voix qui tient « aaaah ».",
+   "dessin": {
+    "type": "image",
+    "src": 600,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "L'alphabet morse a été inventé au XIXe siècle",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 600,
+ "pays": "ge",
+ "relu": false,
+ "date": "2027-10-01"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-461",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 362,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le cartable de demain",
+ "badge": "Mon jeu préféré",
+ "accroche": "Dedans ou dehors ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le cartable de demain !",
+   "dessin": {
+    "type": "question",
+    "texte": "Dedans ou dehors ?"
+   }
+  },
+  {
+   "texte": "Dedans ou dehors ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le cartable de demain",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le cartable de demain",
+  "texte": "Dedans ou dehors ?",
+  "kit": "cartable-demain",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 362,
+ "pays": "kh",
+ "relu": false,
+ "date": "2028-04-05"
+}

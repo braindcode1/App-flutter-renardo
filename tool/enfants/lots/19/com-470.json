@@ -1,0 +1,52 @@
+{
+ "id": "com-470",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 612,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Beethoven et l'Ode à la joie",
+ "badge": "Tom présente son cours",
+ "accroche": "Beethoven et l'Ode à la joie",
+ "pages": [
+  {
+   "texte": "Ludwig van Beethoven naît à Bonn, en Allemagne, en 1770.",
+   "dessin": {
+    "type": "image",
+    "src": 612
+   }
+  },
+  {
+   "texte": "C'est un grand pianiste et un compositeur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "compositeur"
+    ]
+   }
+  },
+  {
+   "texte": "Vers 30 ans, il comprend qu'il devient sourd.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sourd"
+    ]
+   }
+  },
+  {
+   "texte": "La mélodie de l'Ode à la joie est l'hymne européen.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 612,
+ "pays": "rw",
+ "relu": false,
+ "date": "2028-04-14"
+}

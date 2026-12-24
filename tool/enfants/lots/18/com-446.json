@@ -1,0 +1,54 @@
+{
+ "id": "com-446",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 232,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Transformation : on ne peut pas revenir en arrière",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Transformation : on ne peut pas revenir en arrière",
+ "pages": [
+  {
+   "texte": "Quand un glaçon fond, l'eau change d'état mais reste de l'eau.",
+   "dessin": {
+    "type": "image",
+    "src": 232
+   }
+  },
+  {
+   "texte": "Si on la remet au congélateur, on retrouve de la glace.",
+   "dessin": {
+    "type": "image",
+    "src": 232,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est un changement d'état : on peut revenir en arrière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "changement d'état"
+    ]
+   }
+  },
+  {
+   "texte": "La rouille se forme quand le fer est en contact avec l'air et l'eau :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 232,
+ "pays": "af",
+ "relu": false,
+ "date": "2028-03-21"
+}

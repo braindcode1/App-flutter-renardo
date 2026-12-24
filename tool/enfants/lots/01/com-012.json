@@ -1,0 +1,53 @@
+{
+ "id": "com-012",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 578,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Je m'oriente avec un plan",
+ "badge": "Noé présente son cours",
+ "accroche": "Je m'oriente avec un plan",
+ "pages": [
+  {
+   "texte": "Un plan montre un lieu vu d'en haut.",
+   "dessin": {
+    "type": "image",
+    "src": 578
+   }
+  },
+  {
+   "texte": "Pour suivre un parcours, tu fais comme un petit explorateur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "explorateur"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, tu cherches où tu es sur le plan : à côté du banc ? près de la porte ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan",
+     "où tu es"
+    ]
+   }
+  },
+  {
+   "texte": "La course d'orientation est un vrai sport :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 578,
+ "pays": "kg",
+ "relu": false,
+ "date": "2027-01-12"
+}

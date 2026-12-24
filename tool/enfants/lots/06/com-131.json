@@ -1,0 +1,53 @@
+{
+ "id": "com-131",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 591,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Travailler en groupe",
+ "badge": "Mei présente son cours",
+ "accroche": "Travailler en groupe",
+ "pages": [
+  {
+   "texte": "Travailler en groupe, ce n'est pas laisser un seul élève tout faire !",
+   "dessin": {
+    "type": "image",
+    "src": 591
+   }
+  },
+  {
+   "texte": "Commencez par relire la consigne ensemble : que faut-il rendre, et pour quand ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "relire la consigne"
+    ]
+   }
+  },
+  {
+   "texte": "Puis partagez les rôles. Le gardien du temps regarde l'heure.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rôles",
+     "gardien du temps"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu expliques une idée à un camarade,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 591,
+ "pays": "cg",
+ "relu": false,
+ "date": "2027-05-11"
+}

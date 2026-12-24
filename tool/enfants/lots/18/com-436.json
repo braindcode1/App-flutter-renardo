@@ -1,0 +1,45 @@
+{
+ "id": "com-436",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 560,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le sudoku des fruits",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quatre fruits, une seule place",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le sudoku des fruits !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quatre fruits, une seule place"
+   }
+  },
+  {
+   "texte": "Quatre fruits, une seule place. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le sudoku des fruits",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le sudoku des fruits",
+  "texte": "Quatre fruits, une seule place",
+  "kit": "sudoku-fruits",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 560,
+ "pays": "gy",
+ "relu": false,
+ "date": "2028-03-11"
+}

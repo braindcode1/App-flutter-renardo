@@ -1,0 +1,47 @@
+{
+ "id": "com-245",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 253,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Argentine",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Argentine !",
+ "pages": [
+  {
+   "texte": "Capitale : Buenos Aires. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ar.webp",
+    "legende": "Argentine"
+   }
+  },
+  {
+   "texte": "Elle a inventé le tango.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Buenos Aires",
+     "Amérique du Sud"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Asado, viande grillée.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Asado, viande grillée"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 253,
+ "pays": "ar",
+ "relu": false,
+ "date": "2027-09-02"
+}

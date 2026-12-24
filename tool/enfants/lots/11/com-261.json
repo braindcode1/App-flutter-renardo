@@ -1,0 +1,45 @@
+{
+ "id": "com-261",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 77,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Les familles d'instruments",
+ "badge": "Mon jeu préféré",
+ "accroche": "Cordes, vents ou percussions ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les familles d'instruments !",
+   "dessin": {
+    "type": "question",
+    "texte": "Cordes, vents ou percussions ?"
+   }
+  },
+  {
+   "texte": "Cordes, vents ou percussions ? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les familles d'instruments",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les familles d'instruments",
+  "texte": "Cordes, vents ou percussions ?",
+  "kit": "familles-instruments",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 77,
+ "pays": "cr",
+ "relu": false,
+ "date": "2027-09-18"
+}

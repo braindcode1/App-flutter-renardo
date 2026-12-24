@@ -1,0 +1,106 @@
+{
+ "id": "devoir-028",
+ "serie": "devoir",
+ "lecon": 28,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "L'IA ne remplace pas les gens",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "L'IA ne remplace pas les gens",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'IA ne remplace pas les gens.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 28,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une IA peut répondre à des questions et proposer des idées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 28
+   }
+  },
+  {
+   "texte": "Mais elle ne te connaît pas vraiment, elle ne s'inquiète pas pour toi et elle ne peut pas te consoler.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 28,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Tes parents, ta famille, tes amis, ta maîtresse ou ton maître sont là pour ça.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 28,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu es triste, inquiet ou que quelque chose te gêne, parle à une vraie personne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vraie personne"
+    ]
+   }
+  },
+  {
+   "texte": "Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vraie personne"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 28,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-28"
+}

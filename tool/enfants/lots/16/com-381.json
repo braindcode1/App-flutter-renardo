@@ -1,0 +1,34 @@
+{
+ "id": "com-381",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 421,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "J'écris une petite histoire",
+ "badge": "Léo présente son cours",
+ "accroche": "J'écris une petite histoire",
+ "pages": [
+  {
+   "texte": "Une bonne histoire tient sur trois pieds.",
+   "dessin": {
+    "type": "image",
+    "src": 421
+   }
+  },
+  {
+   "texte": "Dans L'Île au trésor, un roman écrit il y a plus de cent ans, l'aventure commence aussi avec une carte.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 421,
+ "pays": "lb",
+ "relu": false,
+ "date": "2028-01-16"
+}

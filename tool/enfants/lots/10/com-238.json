@@ -1,0 +1,47 @@
+{
+ "id": "com-238",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 50,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Norvège",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Norvège !",
+ "pages": [
+  {
+   "texte": "Capitale : Oslo. On y parle : norvégien, same.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-no.webp",
+    "legende": "Norvège"
+   }
+  },
+  {
+   "texte": "Le ski y est né il y a des milliers d'années.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Oslo",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Saumon et brunost.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Saumon et brunost"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 50,
+ "pays": "no",
+ "relu": false,
+ "date": "2027-08-26"
+}

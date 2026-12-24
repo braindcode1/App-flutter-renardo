@@ -1,0 +1,52 @@
+{
+ "id": "com-402",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 223,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Le sucre disparaît-il dans l'eau ?",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Le sucre disparaît-il dans l'eau ?",
+ "pages": [
+  {
+   "texte": "Le blaireau verse du sucre dans un verre d'eau et remue.",
+   "dessin": {
+    "type": "image",
+    "src": 223
+   }
+  },
+  {
+   "texte": "Les grains deviennent de plus en plus petits, puis on ne les voit plus : le sucre s'est dissous.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dissous"
+    ]
+   }
+  },
+  {
+   "texte": "Il n'a pas disparu ! Goûte l'eau : elle est sucrée.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sucrée"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau de mer est salée parce que du sel y est dissous :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 223,
+ "pays": "kg",
+ "relu": false,
+ "date": "2028-02-06"
+}

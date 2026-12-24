@@ -1,0 +1,45 @@
+{
+ "id": "com-440",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 5,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La dernière étoile",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ne la prends surtout pas !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La dernière étoile !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ne la prends surtout pas !"
+   }
+  },
+  {
+   "texte": "Ne la prends surtout pas ! On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La dernière étoile",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La dernière étoile",
+  "texte": "Ne la prends surtout pas !",
+  "kit": "derniere-etoile",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 5,
+ "pays": "pw",
+ "relu": false,
+ "date": "2028-03-15"
+}

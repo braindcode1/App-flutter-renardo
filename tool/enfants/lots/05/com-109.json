@@ -1,0 +1,45 @@
+{
+ "id": "com-109",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 355,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Échec et mat",
+ "badge": "Chloé présente son cours",
+ "accroche": "Échec et mat",
+ "pages": [
+  {
+   "texte": "Quand une pièce menace de prendre le roi, on dit que le roi est en échec.",
+   "dessin": {
+    "type": "image",
+    "src": 355
+   }
+  },
+  {
+   "texte": "Le joueur doit alors le sauver tout de suite.",
+   "dessin": {
+    "type": "image",
+    "src": 355,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'expression « échec et mat » vient du persan « shah mat ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 355,
+ "pays": "pt",
+ "relu": false,
+ "date": "2027-04-19"
+}

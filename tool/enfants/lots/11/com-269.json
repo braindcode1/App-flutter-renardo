@@ -1,0 +1,54 @@
+{
+ "id": "com-269",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 561,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Liberté de conscience et neutralité de l'État",
+ "badge": "Lucas présente son cours",
+ "accroche": "Liberté de conscience et neutralité de l'État",
+ "pages": [
+  {
+   "texte": "La laïcité tient en deux idées.",
+   "dessin": {
+    "type": "image",
+    "src": 561
+   }
+  },
+  {
+   "texte": "Première idée, la liberté de conscience :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "liberté de conscience"
+    ]
+   }
+  },
+  {
+   "texte": "chacun choisit de croire, de ne pas croire ou de changer d'avis.",
+   "dessin": {
+    "type": "image",
+    "src": 561,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En Alsace et en Moselle, certaines règles sont différentes :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 561,
+ "pays": "pk",
+ "relu": false,
+ "date": "2027-09-26"
+}

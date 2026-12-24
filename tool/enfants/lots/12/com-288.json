@@ -1,0 +1,53 @@
+{
+ "id": "com-288",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 520,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Huile et eau : des liquides qui ne se mélangent pas",
+ "pages": [
+  {
+   "texte": "L'eau et le sirop se mélangent : on dit qu'ils sont miscibles.",
+   "dessin": {
+    "type": "image",
+    "src": 520
+   }
+  },
+  {
+   "texte": "L'eau et l'huile, non : elles sont non miscibles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "miscibles",
+     "non miscibles"
+    ]
+   }
+  },
+  {
+   "texte": "Si je secoue le flacon fermé, je vois des gouttes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gouttes"
+    ]
+   }
+  },
+  {
+   "texte": "La vinaigrette se sépare toute seule, car l'huile remonte.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 520,
+ "pays": "np",
+ "relu": false,
+ "date": "2027-10-15"
+}

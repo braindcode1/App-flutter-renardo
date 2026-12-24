@@ -1,0 +1,45 @@
+{
+ "id": "com-377",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 180,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le fossile en morceaux",
+ "badge": "Mon jeu préféré",
+ "accroche": "Reconstitue la découverte",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le fossile en morceaux !",
+   "dessin": {
+    "type": "question",
+    "texte": "Reconstitue la découverte"
+   }
+  },
+  {
+   "texte": "Reconstitue la découverte. On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le fossile en morceaux",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le fossile en morceaux",
+  "texte": "Reconstitue la découverte",
+  "kit": "petit-paleontologue",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 180,
+ "pays": "pa",
+ "relu": false,
+ "date": "2028-01-12"
+}

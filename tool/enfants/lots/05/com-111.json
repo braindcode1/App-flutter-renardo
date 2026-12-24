@@ -1,0 +1,45 @@
+{
+ "id": "com-111",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 19,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Les trois caisses de mots",
+ "badge": "Mon jeu préféré",
+ "accroche": "Nom, verbe ou adjectif ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les trois caisses de mots !",
+   "dessin": {
+    "type": "question",
+    "texte": "Nom, verbe ou adjectif ?"
+   }
+  },
+  {
+   "texte": "Nom, verbe ou adjectif ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les trois caisses de mots",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les trois caisses de mots",
+  "texte": "Nom, verbe ou adjectif ?",
+  "kit": "caisses-mots",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 19,
+ "pays": "fj",
+ "relu": false,
+ "date": "2027-04-21"
+}

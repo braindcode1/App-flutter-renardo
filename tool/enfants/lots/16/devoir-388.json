@@ -1,0 +1,140 @@
+{
+ "id": "devoir-388",
+ "serie": "devoir",
+ "lecon": 388,
+ "matiere": "cuisine",
+ "eleve": "leo",
+ "titre": "Les fruits et légumes de saison",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Les fruits et légumes de saison",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fruits et légumes de saison.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 388,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Les fruits et les légumes poussent chacun à leur saison, quand il fait assez chaud ou assez frais pour eux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 388
+   }
+  },
+  {
+   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "printemps"
+    ]
+   }
+  },
+  {
+   "texte": "En été, c'est le temps des tomates, des courgettes, des melons et des abricots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "été"
+    ]
+   }
+  },
+  {
+   "texte": "En automne, on récolte les pommes, les poires, le raisin et le potiron.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "automne"
+    ]
+   }
+  },
+  {
+   "texte": "En hiver, on mange des poireaux, des choux, des endives et des clémentines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hiver"
+    ]
+   }
+  },
+  {
+   "texte": "Un fruit de saison a mûri au soleil, sur sa plante : il est souvent plus savoureux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "saison",
+     "savoureux"
+    ]
+   }
+  },
+  {
+   "texte": "Il vient aussi souvent de moins loin, donc il fait moins de trajet en camion ou en bateau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 388,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour les savants qui étudient les plantes, la tomate est un fruit, car elle contient des graines.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "saison",
+     "printemps",
+     "été",
+     "automne",
+     "hiver",
+     "savoureux"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 388,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-23"
+}

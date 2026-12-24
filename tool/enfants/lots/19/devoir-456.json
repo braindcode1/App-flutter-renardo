@@ -1,0 +1,140 @@
+{
+ "id": "devoir-456",
+ "serie": "devoir",
+ "lecon": 456,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les millièmes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les millièmes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les millièmes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 456,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Partage un mètre en 1 000 parts égales : chaque part mesure 1 millimètre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 456
+   }
+  },
+  {
+   "texte": "C'est un millième de mètre : 1/1 000 = 0,001.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un millième",
+     "0,001"
+    ]
+   }
+  },
+  {
+   "texte": "Après la virgule, il y a les dixièmes, puis les centièmes, puis les millièmes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millièmes"
+    ]
+   }
+  },
+  {
+   "texte": "Dans 2,375, il y a 2 unités, 3 dixièmes, 7 centièmes et 5 millièmes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millièmes",
+     "2,375"
+    ]
+   }
+  },
+  {
+   "texte": "On peut lire « 2 unités et 375 millièmes ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millièmes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer 2,4 et 2,375, on n'écoute pas le nombre de chiffres !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "2,375",
+     "comparer"
+    ]
+   }
+  },
+  {
+   "texte": "On ajoute des zéros : 2,4 = 2,400.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "400"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les courses de luge ou de cyclisme sur piste, les temps se mesurent au millième de seconde.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 millimètre",
+     "un millième",
+     "0,001",
+     "millièmes",
+     "2,375",
+     "comparer"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 456,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-31"
+}

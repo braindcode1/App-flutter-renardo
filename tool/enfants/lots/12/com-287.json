@@ -1,0 +1,47 @@
+{
+ "id": "com-287",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 225,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Japon",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Japon !",
+ "pages": [
+  {
+   "texte": "Capitale : Tokyo. On y parle : japonais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-jp.webp",
+    "legende": "Japon"
+   }
+  },
+  {
+   "texte": "Il a inventé les mangas et l'origami.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tokyo",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Sushis et ramen.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sushis et ramen"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 225,
+ "pays": "jp",
+ "relu": false,
+ "date": "2027-10-14"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "devoir-238",
+ "serie": "devoir",
+ "lecon": 238,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Dire ce que je ressens",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Dire ce que je ressens",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Dire ce que je ressens.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 238,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Quand une émotion est très forte, elle peut déborder, comme une rivière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 238
+   }
+  },
+  {
+   "texte": "Pour aller mieux, on peut la dire avec des mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dire avec des mots"
+    ]
+   }
+  },
+  {
+   "texte": "On commence par « Je » : « Je suis en colère parce que tu as pris mon crayon. » « Je suis triste parce",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Je"
+    ]
+   }
+  },
+  {
+   "texte": "que je n'ai pas gagné. » On dit ce qu'on ressent et pourquoi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Je",
+     "pourquoi"
+    ]
+   }
+  },
+  {
+   "texte": "On ne tape pas, on ne crie pas, on n'insulte pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 238,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si la colère est trop grosse, on peut d'abord respirer lentement,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "respirer"
+    ]
+   }
+  },
+  {
+   "texte": "comme si on soufflait sur une plume, ou aller au coin calme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "coin calme"
+    ]
+   }
+  },
+  {
+   "texte": "Respirer lentement et profondément aide vraiment à se calmer : cela ralentit les battements du cœur.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dire avec des mots",
+     "Je",
+     "pourquoi",
+     "respirer",
+     "coin calme",
+     "adulte de confiance"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 238,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-26"
+}

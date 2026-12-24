@@ -1,0 +1,53 @@
+{
+ "id": "com-292",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 562,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Ma vie privée et mon image",
+ "badge": "Fatou présente son cours",
+ "accroche": "Ma vie privée et mon image",
+ "pages": [
+  {
+   "texte": "Ta vie privée, c'est ce qui n'appartient qu'à toi : ta famille, ta santé, tes messages, tes secrets.",
+   "dessin": {
+    "type": "image",
+    "src": 562
+   }
+  },
+  {
+   "texte": "La loi la protège. Une donnée personnelle permet de te reconnaître : ton nom, ton adresse, ta photo.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "protège",
+     "donnée personnelle"
+    ]
+   }
+  },
+  {
+   "texte": "Ton visage t'appartient aussi : c'est le droit à l'image.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droit à l'image"
+    ]
+   }
+  },
+  {
+   "texte": "Une photo prise avec un téléphone peut contenir des informations cachées,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 562,
+ "pays": "nl",
+ "relu": false,
+ "date": "2027-10-19"
+}

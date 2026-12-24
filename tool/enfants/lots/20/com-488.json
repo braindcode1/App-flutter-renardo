@@ -1,0 +1,53 @@
+{
+ "id": "com-488",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 616,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Majeur ou mineur : l'humeur de la musique",
+ "badge": "Priya présente son cours",
+ "accroche": "Majeur ou mineur : l'humeur de la musique",
+ "pages": [
+  {
+   "texte": "Joue do-mi-sol : c'est un accord majeur.",
+   "dessin": {
+    "type": "image",
+    "src": 616
+   }
+  },
+  {
+   "texte": "Remplace le mi par le mi bémol, la touche noire juste à sa gauche :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mi bémol"
+    ]
+   }
+  },
+  {
+   "texte": "do-mi bémol-sol est un accord mineur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mi bémol",
+     "mineur"
+    ]
+   }
+  },
+  {
+   "texte": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 616,
+ "pays": "ao",
+ "relu": false,
+ "date": "2028-05-02"
+}

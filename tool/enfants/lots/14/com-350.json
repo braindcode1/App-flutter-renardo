@@ -1,0 +1,47 @@
+{
+ "id": "com-350",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 183,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Estonie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Estonie !",
+ "pages": [
+  {
+   "texte": "Capitale : Tallinn. On y parle : estonien.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ee.webp",
+    "legende": "Estonie"
+   }
+  },
+  {
+   "texte": "On y vote même par Internet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tallinn",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Pain noir et harengs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pain noir et harengs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 183,
+ "pays": "ee",
+ "relu": false,
+ "date": "2027-12-16"
+}

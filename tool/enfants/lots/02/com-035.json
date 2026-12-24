@@ -1,0 +1,47 @@
+{
+ "id": "com-035",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 393,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Émirats arabes unis",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Émirats arabes unis !",
+ "pages": [
+  {
+   "texte": "Capitale : Abou Dabi. On y parle : arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ae.webp",
+    "legende": "Émirats arabes unis"
+   }
+  },
+  {
+   "texte": "La fauconnerie est un art très ancien.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Abou Dabi",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Machboos, riz épicé.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Machboos, riz épicé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 393,
+ "pays": "ae",
+ "relu": false,
+ "date": "2027-02-04"
+}

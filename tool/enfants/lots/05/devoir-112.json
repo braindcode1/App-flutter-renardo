@@ -1,0 +1,161 @@
+{
+ "id": "devoir-112",
+ "serie": "devoir",
+ "lecon": 112,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Comprendre un texte documentaire",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Comprendre un texte documentaire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comprendre un texte documentaire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 112,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un texte documentaire donne des informations sur le monde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 112
+   }
+  },
+  {
+   "texte": "Les titres, les sous-titres et les paragraphes aident à trouver ce qu'on cherche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titres",
+     "sous-titres",
+     "paragraphes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on rencontre un mot inconnu, on cherche des indices.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot inconnu",
+     "indices"
+    ]
+   }
+  },
+  {
+   "texte": "Lis : « La chauve-souris géante d'Inde est frugivore. Elle se nourrit surtout de mangues,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frugivore",
+     "fru",
+     "fru"
+    ]
+   }
+  },
+  {
+   "texte": "figues, goyaves et bananes. » La deuxième phrase donne un indice : elle mange des fruits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fruits",
+     "fru",
+     "fru"
+    ]
+   }
+  },
+  {
+   "texte": "Et frugivore ressemble à fruit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frugivore",
+     "fru",
+     "fru"
+    ]
+   }
+  },
+  {
+   "texte": "Frugivore veut donc dire « qui mange des fruits ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frugivore",
+     "fruits",
+     "fru",
+     "fru"
+    ]
+   }
+  },
+  {
+   "texte": "Un animal qui mange de la viande est carnivore ; un animal",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 112,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "texte documentaire",
+     "informations",
+     "titres",
+     "sous-titres",
+     "paragraphes",
+     "mot inconnu"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 112,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-22"
+}

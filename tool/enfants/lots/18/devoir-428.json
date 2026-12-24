@@ -1,0 +1,144 @@
+{
+ "id": "devoir-428",
+ "serie": "devoir",
+ "lecon": 428,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les images des poètes",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les images des poètes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les images des poètes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 428,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Les poètes aiment rapprocher deux choses qui se ressemblent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 428
+   }
+  },
+  {
+   "texte": "Avec un mot-outil comme comme, tel ou pareil à, c'est une comparaison :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot-outil",
+     "comme",
+     "tel",
+     "pareil à"
+    ]
+   }
+  },
+  {
+   "texte": "« Le nuage est rond comme une baleine. » Sans mot-outil,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot-outil",
+     "comme",
+     "comme"
+    ]
+   }
+  },
+  {
+   "texte": "c'est une métaphore : « Une baleine blanche glisse dans le ciel. » Le poète ne ment pas :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "métaphore"
+    ]
+   }
+  },
+  {
+   "texte": "il nous fait voir le nuage autrement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voir"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comprendre une image, cherche le point commun : la forme, la couleur, le mouvement…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "point commun"
+    ]
+   }
+  },
+  {
+   "texte": "Victor Hugo écrit que la lune est une « faucille d'or dans le champ des étoiles ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 428,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La faucille d'or se trouve dans Booz endormi, un poème du recueil La Légende des siècles, publié en 1859.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot-outil",
+     "comme",
+     "tel",
+     "pareil à",
+     "comparaison",
+     "métaphore"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 428,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-03"
+}

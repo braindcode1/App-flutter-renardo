@@ -1,0 +1,45 @@
+{
+ "id": "com-314",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 355,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La métamorphose",
+ "badge": "Mon jeu préféré",
+ "accroche": "La chenille change tout",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La métamorphose !",
+   "dessin": {
+    "type": "question",
+    "texte": "La chenille change tout"
+   }
+  },
+  {
+   "texte": "La chenille change tout. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La métamorphose",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La métamorphose",
+  "texte": "La chenille change tout",
+  "kit": "metamorphose",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 355,
+ "pays": "ki",
+ "relu": false,
+ "date": "2027-11-10"
+}

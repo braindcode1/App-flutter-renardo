@@ -1,0 +1,47 @@
+{
+ "id": "com-483",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 302,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Algérie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Algérie !",
+ "pages": [
+  {
+   "texte": "Capitale : Alger. On y parle : arabe, tamazight.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-dz.webp",
+    "legende": "Algérie"
+   }
+  },
+  {
+   "texte": "Des peintures de 8 000 ans ornent le Tassili.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Alger",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Couscous.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Couscous"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 302,
+ "pays": "dz",
+ "relu": false,
+ "date": "2028-04-27"
+}

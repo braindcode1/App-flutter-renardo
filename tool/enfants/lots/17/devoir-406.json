@@ -1,0 +1,139 @@
+{
+ "id": "devoir-406",
+ "serie": "devoir",
+ "lecon": 406,
+ "matiere": "contes",
+ "eleve": "jade",
+ "titre": "Les métiers d'hier et de demain",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les métiers d'hier et de demain",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les métiers d'hier et de demain.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 406,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Les métiers changent avec le temps et les inventions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 406
+   }
+  },
+  {
+   "texte": "Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "allumeur de réverbères"
+    ]
+   }
+  },
+  {
+   "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons : aujourd'hui, l'eau arrive au robinet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "porteur d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "La rémouleuse ou le rémouleur passait dans les villages pour aiguiser les couteaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rémouleur"
+    ]
+   }
+  },
+  {
+   "texte": "Certains métiers existent toujours mais ont évolué :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "évolué"
+    ]
+   }
+  },
+  {
+   "texte": "la forgeronne ou le forgeron travaille encore le métal chauffé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "forgeron"
+    ]
+   }
+  },
+  {
+   "texte": "Avant l'éclairage électrique,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "des allumeurs de réverbères allumaient chaque soir les lampes à gaz des rues et les éteignaient le matin.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 406,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "changent",
+     "inventions",
+     "allumeur de réverbères",
+     "porteur d'eau",
+     "rémouleur",
+     "évolué"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 406,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-10"
+}

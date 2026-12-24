@@ -1,0 +1,139 @@
+{
+ "id": "devoir-075",
+ "serie": "devoir",
+ "lecon": 75,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "Le monde grec",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Le monde grec",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le monde grec.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 75,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Le monde grec est fait de nombreuses cités-États indépendantes, autour de la mer Égée et de la Méditerranée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 75
+   }
+  },
+  {
+   "texte": "Elles se font souvent la guerre, mais partagent une culture commune :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "culture commune"
+    ]
+   }
+  },
+  {
+   "texte": "la même langue, les mêmes dieux, les mêmes mythes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mythes"
+    ]
+   }
+  },
+  {
+   "texte": "Au VIIIe siècle avant Jésus-Christ, on met par écrit les poèmes d'Homère, l'Iliade et l'Odyssée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Iliade",
+     "Odyssée"
+    ]
+   }
+  },
+  {
+   "texte": "Tous les Grecs se retrouvent dans des sanctuaires communs, comme Olympie,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sanctuaires",
+     "Olympie"
+    ]
+   }
+  },
+  {
+   "texte": "où ont lieu les Jeux olympiques, une fête en l'honneur de Zeus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jeux olympiques"
+    ]
+   }
+  },
+  {
+   "texte": "Ces sociétés sont esclavagistes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "esclavagistes"
+    ]
+   }
+  },
+  {
+   "texte": "Les Grecs fondent aussi des colonies tout autour de la Méditerranée, comme Massalia, l'actuelle Marseille.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cités-États",
+     "mer Égée",
+     "Méditerranée",
+     "culture commune",
+     "mythes",
+     "Iliade"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 75,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-16"
+}

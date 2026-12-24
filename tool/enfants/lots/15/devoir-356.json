@@ -1,0 +1,142 @@
+{
+ "id": "devoir-356",
+ "serie": "devoir",
+ "lecon": 356,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Bien jouer et respecter l'autre",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Bien jouer et respecter l'autre",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Bien jouer et respecter l'autre.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 356,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Aux échecs, on joue avec l'autre, pas seulement contre lui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 356
+   }
+  },
+  {
+   "texte": "Au début et à la fin de la partie, on se serre la main et on se dit bonjour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "serre la main"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant la partie, on reste silencieux pour laisser l'autre réfléchir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "silencieux"
+    ]
+   }
+  },
+  {
+   "texte": "Une règle importante : pièce touchée, pièce jouée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 356,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Si tu touches exprès une de tes pièces, tu dois la jouer, si c'est possible.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 356,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour seulement la remettre au milieu de sa case, dis d'abord « j'adoube ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "j'adoube"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on gagne, on ne se moque pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 356,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La Fédération internationale des échecs a été créée à Paris en 1924.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avec",
+     "serre la main",
+     "silencieux",
+     "j'adoube",
+     "félicite"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 356,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-22"
+}

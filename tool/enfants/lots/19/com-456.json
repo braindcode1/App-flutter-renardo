@@ -1,0 +1,55 @@
+{
+ "id": "com-456",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 445,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le schéma en barres",
+ "badge": "Jade présente son cours",
+ "accroche": "Le schéma en barres",
+ "pages": [
+  {
+   "texte": "Quand un problème est difficile, on peut le dessiner avec des barres.",
+   "dessin": {
+    "type": "image",
+    "src": 445
+   }
+  },
+  {
+   "texte": "Exemple : « Il y a 35 billes, des rouges",
+   "dessin": {
+    "type": "image",
+    "src": 445,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grande barre",
+     "tout"
+    ]
+   }
+  },
+  {
+   "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 445,
+ "pays": "cr",
+ "relu": false,
+ "date": "2028-03-31"
+}

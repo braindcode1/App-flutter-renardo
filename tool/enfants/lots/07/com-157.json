@@ -1,0 +1,54 @@
+{
+ "id": "com-157",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 547,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Tester et corriger un programme",
+ "badge": "Malik présente son cours",
+ "accroche": "Tester et corriger un programme",
+ "pages": [
+  {
+   "texte": "Un programme marche rarement du premier coup, et c'est normal !",
+   "dessin": {
+    "type": "image",
+    "src": 547
+   }
+  },
+  {
+   "texte": "Voici un robot et un mur. Entre eux, il y a 3 cases libres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3 cases libres"
+    ]
+   }
+  },
+  {
+   "texte": "Le programme dit : « répéter 5 fois : avancer d'une case ».",
+   "dessin": {
+    "type": "image",
+    "src": 547,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les programmeurs professionnels passent beaucoup de temps à tester et à corriger.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 547,
+ "pays": "ne",
+ "relu": false,
+ "date": "2027-06-06"
+}

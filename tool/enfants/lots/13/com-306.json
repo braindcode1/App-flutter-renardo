@@ -1,0 +1,55 @@
+{
+ "id": "com-306",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 490,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Leyendas de América",
+ "badge": "Noé présente son cours",
+ "accroche": "Leyendas de América",
+ "pages": [
+  {
+   "texte": "Une leyenda (lé-yèn-da) est un récit ancien, transmis de bouche à oreille.",
+   "dessin": {
+    "type": "image",
+    "src": 490
+   }
+  },
+  {
+   "texte": "Au Mexique, on raconte celle du lapin de la lune, el conejo en la luna (ko-né-kho).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mexique",
+     "lapin de la lune",
+     "el conejo en la luna"
+    ]
+   }
+  },
+  {
+   "texte": "Un jour, le dieu Quetzalcóatl, le serpent à plumes, voyage sur la Terre sous l'apparence d'un homme.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Quetzalcóatl",
+     "serpent à plumes"
+    ]
+   }
+  },
+  {
+   "texte": "Les taches sombres de la lune sont de grandes plaines de lave refroidie.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 490,
+ "pays": "fj",
+ "relu": false,
+ "date": "2027-11-02"
+}

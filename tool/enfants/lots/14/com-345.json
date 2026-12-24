@@ -1,0 +1,45 @@
+{
+ "id": "com-345",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 259,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Léger ou lourd ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "En grammes ou en kilos ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Léger ou lourd ? !",
+   "dessin": {
+    "type": "question",
+    "texte": "En grammes ou en kilos ?"
+   }
+  },
+  {
+   "texte": "En grammes ou en kilos ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Léger ou lourd ?",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Léger ou lourd ?",
+  "texte": "En grammes ou en kilos ?",
+  "kit": "balance-kilos",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 259,
+ "pays": "bt",
+ "relu": false,
+ "date": "2027-12-11"
+}

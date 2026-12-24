@@ -1,0 +1,47 @@
+{
+ "id": "com-140",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 323,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Bosnie-Herzégovine",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Bosnie-Herzégovine !",
+ "pages": [
+  {
+   "texte": "Capitale : Sarajevo. On y parle : bosniaque, croate, serbe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ba.webp",
+    "legende": "Bosnie-Herzégovine"
+   }
+  },
+  {
+   "texte": "Mosquées, églises et synagogue se côtoient.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sarajevo",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Ćevapi, petites saucisses grillées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ćevapi, petites"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 323,
+ "pays": "ba",
+ "relu": false,
+ "date": "2027-05-20"
+}

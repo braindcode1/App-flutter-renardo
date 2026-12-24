@@ -1,0 +1,45 @@
+{
+ "id": "com-449",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 304,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Vivre à la montagne ou au bord de la mer",
+ "badge": "Lucía présente son cours",
+ "accroche": "Vivre à la montagne ou au bord de la mer",
+ "pages": [
+  {
+   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid.",
+   "dessin": {
+    "type": "image",
+    "src": 304
+   }
+  },
+  {
+   "texte": "En hiver, il neige beaucoup.",
+   "dessin": {
+    "type": "image",
+    "src": 304,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mont Blanc, dans les Alpes, est le plus haut sommet de France : il mesure environ 4 800 mètres.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 304,
+ "pays": "cv",
+ "relu": false,
+ "date": "2028-03-24"
+}

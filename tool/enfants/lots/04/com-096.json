@@ -1,0 +1,45 @@
+{
+ "id": "com-096",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 594,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "J'écoute sans bouger",
+ "badge": "Tom présente son cours",
+ "accroche": "J'écoute sans bouger",
+ "pages": [
+  {
+   "texte": "Écouter, ce n'est pas seulement entendre.",
+   "dessin": {
+    "type": "image",
+    "src": 594
+   }
+  },
+  {
+   "texte": "Entendre arrive tout seul ; écouter, c'est faire attention.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "entendre",
+     "écouter",
+     "attention"
+    ]
+   }
+  },
+  {
+   "texte": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 594,
+ "pays": "md",
+ "relu": false,
+ "date": "2027-04-06"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-433",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 509,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "L'enquête de la forêt",
+ "badge": "Mon jeu préféré",
+ "accroche": "Lis l'indice, trouve le coupable",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : L'enquête de la forêt !",
+   "dessin": {
+    "type": "question",
+    "texte": "Lis l'indice, trouve le coupable"
+   }
+  },
+  {
+   "texte": "Lis l'indice, trouve le coupable. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "L'enquête de la forêt",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "L'enquête de la forêt",
+  "texte": "Lis l'indice, trouve le coupable",
+  "kit": "enquete-foret",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 509,
+ "pays": "va",
+ "relu": false,
+ "date": "2028-03-08"
+}

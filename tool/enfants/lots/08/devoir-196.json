@@ -1,0 +1,145 @@
+{
+ "id": "devoir-196",
+ "serie": "devoir",
+ "lecon": 196,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Décrire quelqu'un : alto, bajo, simpático",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Décrire quelqu'un : alto, bajo, simpático",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Décrire quelqu'un : alto, bajo, simpático.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 196,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour décrire quelqu'un, on utilise es (èss) : « il est » ou « elle est ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 196
+   }
+  },
+  {
+   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "El oso es alto"
+    ]
+   }
+  },
+  {
+   "texte": "La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "La tortuga es baja"
+    ]
+   }
+  },
+  {
+   "texte": "Les adjectifs en -o changent au féminin : alto → alta, bajo → baja,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "-o",
+     "alto → alta",
+     "bajo → baja"
+    ]
+   }
+  },
+  {
+   "texte": "simpático → simpática (sim-pa-ti-co), sympathique, gentil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "simpático → simpática"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les cheveux et les yeux, on utilise tiene (tié-né), « il a » ou « elle a ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "tiene"
+    ]
+   }
+  },
+  {
+   "texte": "Tiene el pelo largo (el pé-lo lar-go) : il a les cheveux longs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "tiene",
+     "Tiene el pelo largo"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, largo veut dire long, et non large : c'est un faux ami.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "es",
+     "El oso es alto",
+     "La tortuga es baja",
+     "-o",
+     "alto → alta",
+     "bajo → baja"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 196,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-15"
+}

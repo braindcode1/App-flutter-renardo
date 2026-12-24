@@ -1,0 +1,161 @@
+{
+ "id": "devoir-438",
+ "serie": "devoir",
+ "lecon": 438,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Les classes et les fonctions des mots",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les classes et les fonctions des mots",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les classes et les fonctions des mots.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 438,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un mot a deux « étiquettes ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 438
+   }
+  },
+  {
+   "texte": "Sa classe (ou nature) dit ce qu'il est : on la trouve dans le dictionnaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classe",
+     "ce qu'il est",
+     "dans"
+    ]
+   }
+  },
+  {
+   "texte": "Certaines classes varient : le nom, le déterminant, l'adjectif, le pronom, le verbe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classe",
+     "varient",
+     "nom"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres sont invariables : l'adverbe (vite), la préposition (dans), la conjonction (mais).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "invariables",
+     "vite",
+     "dans",
+     "mais"
+    ]
+   }
+  },
+  {
+   "texte": "Sa fonction dit ce qu'il fait dans la phrase : sujet,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dans",
+     "fonction",
+     "ce qu'il fait"
+    ]
+   }
+  },
+  {
+   "texte": "complément d'objet, attribut du sujet, complément circonstanciel…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 438,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "La classe reste la même, la fonction change !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classe",
+     "fonction"
+    ]
+   }
+  },
+  {
+   "texte": "Un même mot écrit peut avoir deux classes : ferme est un nom dans « la ferme »,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "un verbe dans « il ferme » et un adjectif dans « un sol ferme ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 438,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classe",
+     "ce qu'il est",
+     "varient",
+     "invariables",
+     "vite",
+     "dans"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 438,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-13"
+}

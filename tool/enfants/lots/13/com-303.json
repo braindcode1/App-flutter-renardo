@@ -1,0 +1,45 @@
+{
+ "id": "com-303",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 168,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Dedans, dehors, l'ordinateur",
+ "badge": "Mon jeu préféré",
+ "accroche": "Il entre, il sort, il calcule",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Dedans, dehors, l'ordinateur !",
+   "dessin": {
+    "type": "question",
+    "texte": "Il entre, il sort, il calcule"
+   }
+  },
+  {
+   "texte": "Il entre, il sort, il calcule. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Dedans, dehors, l'ordinateur",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Dedans, dehors, l'ordinateur",
+  "texte": "Il entre, il sort, il calcule",
+  "kit": "puzzle-images",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 168,
+ "pays": "bo",
+ "relu": false,
+ "date": "2027-10-30"
+}

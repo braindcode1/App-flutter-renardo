@@ -1,0 +1,43 @@
+{
+ "id": "com-215",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 576,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "L'objet devient œuvre",
+ "badge": "Inès présente son cours",
+ "accroche": "L'objet devient œuvre",
+ "pages": [
+  {
+   "texte": "Un artiste peut créer sans peinture ni marbre, avec des objets !",
+   "dessin": {
+    "type": "image",
+    "src": 576
+   }
+  },
+  {
+   "texte": "En 1913, Marcel Duchamp fixe une roue de vélo sur un tabouret.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Duchamp"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot anglais ready-made se prononce à peu près « rédi-mèïd ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 576,
+ "pays": "ci",
+ "relu": false,
+ "date": "2027-08-03"
+}

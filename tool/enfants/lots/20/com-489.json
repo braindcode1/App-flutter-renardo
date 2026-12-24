@@ -1,0 +1,45 @@
+{
+ "id": "com-489",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 215,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Du moins cher au plus cher",
+ "badge": "Mon jeu préféré",
+ "accroche": "Range les étiquettes",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Du moins cher au plus cher !",
+   "dessin": {
+    "type": "question",
+    "texte": "Range les étiquettes"
+   }
+  },
+  {
+   "texte": "Range les étiquettes. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Du moins cher au plus cher",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Du moins cher au plus cher",
+  "texte": "Range les étiquettes",
+  "kit": "juste-prix",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 215,
+ "pays": "bw",
+ "relu": false,
+ "date": "2028-05-03"
+}

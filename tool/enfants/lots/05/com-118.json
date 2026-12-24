@@ -1,0 +1,45 @@
+{
+ "id": "com-118",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 138,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La grue des phrases",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trie les morceaux",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La grue des phrases !",
+   "dessin": {
+    "type": "question",
+    "texte": "Trie les morceaux"
+   }
+  },
+  {
+   "texte": "Trie les morceaux. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La grue des phrases",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La grue des phrases",
+  "texte": "Trie les morceaux",
+  "kit": "grue-phrases",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 138,
+ "pays": "us",
+ "relu": false,
+ "date": "2027-04-28"
+}

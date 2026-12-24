@@ -1,0 +1,127 @@
+{
+ "id": "devoir-070",
+ "serie": "devoir",
+ "lecon": 70,
+ "matiere": "histoire",
+ "eleve": "fatou",
+ "titre": "Une humanité plurielle",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Une humanité plurielle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Une humanité plurielle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 70,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Les premiers humains apparaissent en Afrique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 70
+   }
+  },
+  {
+   "texte": "Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "migrations"
+    ]
+   }
+  },
+  {
+   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plurielle"
+    ]
+   }
+  },
+  {
+   "texte": "En Europe vivait l'homme de Néandertal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Néandertal"
+    ]
+   }
+  },
+  {
+   "texte": "Les plus anciennes traces d'Homo sapiens, notre espèce,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Homo sapiens"
+    ]
+   }
+  },
+  {
+   "texte": "datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Maroc"
+    ]
+   }
+  },
+  {
+   "texte": "Néandertal et Homo sapiens ont vécu à la même époque : ils se sont rencontrés en Europe et au Proche-Orient.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "premiers humains",
+     "Afrique",
+     "migrations",
+     "plurielle",
+     "Néandertal",
+     "Homo sapiens"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 70,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-11"
+}

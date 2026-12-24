@@ -1,0 +1,56 @@
+{
+ "id": "com-347",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 160,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La division posée",
+ "badge": "Jade présente son cours",
+ "accroche": "La division posée",
+ "pages": [
+  {
+   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur.",
+   "dessin": {
+    "type": "image",
+    "src": 160
+   }
+  },
+  {
+   "texte": "On cherche le quotient et le reste.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quotient",
+     "reste",
+     "reste"
+    ]
+   }
+  },
+  {
+   "texte": "En 15 dizaines, combien de fois 4 ?",
+   "dessin": {
+    "type": "image",
+    "src": 160,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Nos chiffres et le calcul posé ont été popularisés en",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 160,
+ "pays": "py",
+ "relu": false,
+ "date": "2027-12-13"
+}

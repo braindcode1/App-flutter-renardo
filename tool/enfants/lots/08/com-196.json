@@ -1,0 +1,47 @@
+{
+ "id": "com-196",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 78,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Macédoine du Nord",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Macédoine du Nord !",
+ "pages": [
+  {
+   "texte": "Capitale : Skopje. On y parle : macédonien, albanais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-mk.webp",
+    "legende": "Macédoine du Nord"
+   }
+  },
+  {
+   "texte": "Mère Teresa est née à Skopje.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Skopje",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Tavče gravče, haricots au four.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tavče gravče,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 78,
+ "pays": "mk",
+ "relu": false,
+ "date": "2027-07-15"
+}

@@ -1,0 +1,142 @@
+{
+ "id": "devoir-432",
+ "serie": "devoir",
+ "lecon": 432,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Le théâtre : jouer un dialogue",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Le théâtre : jouer un dialogue",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le théâtre : jouer un dialogue.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 432,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Une pièce de théâtre est écrite pour être jouée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 432
+   }
+  },
+  {
+   "texte": "Il n'y a souvent pas de narrateur : ce sont les personnages qui parlent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 432,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce que dit un personnage s'appelle une réplique ; son nom est écrit juste avant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réplique"
+    ]
+   }
+  },
+  {
+   "texte": "Les didascalies sont les indications de l'auteur, souvent en italique ou entre parenthèses : gestes, ton, décor.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "didascalies"
+    ]
+   }
+  },
+  {
+   "texte": "On ne les dit pas, on les fait.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fait"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : « LÉO (à voix basse). — Quelqu'un vient ! » La pièce est découpée en actes, puis en scènes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "(à voix basse)",
+     "actes",
+     "scènes"
+    ]
+   }
+  },
+  {
+   "texte": "Une longue réplique est une tirade.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réplique",
+     "tirade"
+    ]
+   }
+  },
+  {
+   "texte": "Au théâtre, on dit côté jardin pour la gauche vue de la salle, et côté cour pour la droite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "théâtre",
+     "jouée",
+     "réplique",
+     "didascalies",
+     "fait",
+     "(à voix basse)"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 432,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-07"
+}

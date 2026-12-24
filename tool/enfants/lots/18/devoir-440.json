@@ -1,0 +1,152 @@
+{
+ "id": "devoir-440",
+ "serie": "devoir",
+ "lecon": 440,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les doubles et les amis de 10",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les doubles et les amis de 10",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les doubles et les amis de 10.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 440,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Deux nombres sont amis de 10 quand ils font 10 ensemble : 1 et 9, 2 et 8, 3 et 7, 4 et 6, 5 et 5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 440
+   }
+  },
+  {
+   "texte": "Regarde une boîte de dix œufs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 440,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "S'il y a 7 œufs, il reste 3 places vides, car 7 + 3 = 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "7 + 3 = 10"
+    ]
+   }
+  },
+  {
+   "texte": "Le double d'un nombre, c'est ce nombre ajouté à lui-même.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "double"
+    ]
+   }
+  },
+  {
+   "texte": "Le double de 6, c'est 6 + 6 = 12.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 + 6 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "Avec ces calculs connus, on va plus vite !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 440,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Pour faire 8 + 5, je remplis d'abord la boîte : 8 + 2 = 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "8 + 2 = 10"
+    ]
+   }
+  },
+  {
+   "texte": "Cinq est un nombre spécial : il est son propre ami de 10, car 5 + 5 = 10.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "C'est donc aussi un double !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 440,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "amis de 10",
+     "double",
+     "8 + 5",
+     "6 + 7",
+     "par cœur"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 440,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-15"
+}

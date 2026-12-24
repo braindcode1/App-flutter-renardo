@@ -1,0 +1,47 @@
+{
+ "id": "com-224",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 267,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Israël",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Israël !",
+ "pages": [
+  {
+   "texte": "Capitale : Jérusalem (statut disputé). On y parle : hébreu, arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-il.webp",
+    "legende": "Israël"
+   }
+  },
+  {
+   "texte": "Jérusalem est sainte pour trois religions.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jérusalem (statut disputé)",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Falafels et houmous.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Falafels et houmous"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 267,
+ "pays": "il",
+ "relu": false,
+ "date": "2027-08-12"
+}

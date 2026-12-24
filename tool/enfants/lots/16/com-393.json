@@ -1,0 +1,53 @@
+{
+ "id": "com-393",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 606,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Je découvre la guitare",
+ "badge": "Tom présente son cours",
+ "accroche": "Je découvre la guitare",
+ "pages": [
+  {
+   "texte": "La guitare est un instrument à cordes pincées.",
+   "dessin": {
+    "type": "image",
+    "src": 606
+   }
+  },
+  {
+   "texte": "Elle a le plus souvent six cordes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "six cordes"
+    ]
+   }
+  },
+  {
+   "texte": "Les plus épaisses donnent des sons graves, les plus fines des sons aigus.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "graves",
+     "aigus"
+    ]
+   }
+  },
+  {
+   "texte": "Une guitare acoustique n'a pas besoin d'électricité.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 606,
+ "pays": "uy",
+ "relu": false,
+ "date": "2028-01-28"
+}

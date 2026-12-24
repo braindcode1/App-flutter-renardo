@@ -1,0 +1,45 @@
+{
+ "id": "com-027",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 460,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La boîte à cachette",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où est l'étoile ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La boîte à cachette !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est l'étoile ?"
+   }
+  },
+  {
+   "texte": "Où est l'étoile ? On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La boîte à cachette",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La boîte à cachette",
+  "texte": "Où est l'étoile ?",
+  "kit": "gobelet",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 460,
+ "pays": "mk",
+ "relu": false,
+ "date": "2027-01-27"
+}

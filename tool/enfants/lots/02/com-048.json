@@ -1,0 +1,45 @@
+{
+ "id": "com-048",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 194,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory de la République",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui travaille où ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory de la République !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui travaille où ?"
+   }
+  },
+  {
+   "texte": "Qui travaille où ? On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory de la République",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory de la République",
+  "texte": "Qui travaille où ?",
+  "kit": "republique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 194,
+ "pays": "br",
+ "relu": false,
+ "date": "2027-02-17"
+}

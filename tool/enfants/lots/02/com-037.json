@@ -1,0 +1,45 @@
+{
+ "id": "com-037",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 7,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le puzzle des briques",
+ "badge": "Mon jeu préféré",
+ "accroche": "Emboîte tout !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le puzzle des briques !",
+   "dessin": {
+    "type": "question",
+    "texte": "Emboîte tout !"
+   }
+  },
+  {
+   "texte": "Emboîte tout ! On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le puzzle des briques",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le puzzle des briques",
+  "texte": "Emboîte tout !",
+  "kit": "blocs",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 7,
+ "pays": "sr",
+ "relu": false,
+ "date": "2027-02-06"
+}

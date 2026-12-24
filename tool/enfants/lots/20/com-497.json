@@ -1,0 +1,47 @@
+{
+ "id": "com-497",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 85,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Hongrie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Hongrie !",
+ "pages": [
+  {
+   "texte": "Capitale : Budapest. On y parle : hongrois.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-hu.webp",
+    "legende": "Hongrie"
+   }
+  },
+  {
+   "texte": "Le Rubik's Cube y est né.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Budapest",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Goulash, soupe au paprika.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Goulash, soupe"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 85,
+ "pays": "hu",
+ "relu": false,
+ "date": "2028-05-11"
+}

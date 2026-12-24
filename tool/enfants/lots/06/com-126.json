@@ -1,0 +1,47 @@
+{
+ "id": "com-126",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 540,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Vanuatu",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Vanuatu !",
+ "pages": [
+  {
+   "texte": "Capitale : Port-Vila. On y parle : bichelamar, anglais, français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-vu.webp",
+    "legende": "Vanuatu"
+   }
+  },
+  {
+   "texte": "Le saut du Gol a inspiré le saut à l'élastique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Port-Vila",
+     "Océanie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Laplap, gâteau de tubercules.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Laplap, gâteau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 540,
+ "pays": "vu",
+ "relu": false,
+ "date": "2027-05-06"
+}

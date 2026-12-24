@@ -1,0 +1,57 @@
+{
+ "id": "com-253",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 478,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "What are you doing ?",
+ "badge": "Emma présente son cours",
+ "accroche": "What are you doing ?",
+ "pages": [
+  {
+   "texte": "Pour dire ce qui se passe en ce moment, il faut deux morceaux :",
+   "dessin": {
+    "type": "image",
+    "src": 478
+   }
+  },
+  {
+   "texte": "le verbe be (am, is, are) et un verbe avec -ing.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "be",
+     "am",
+     "is",
+     "are"
+    ]
+   }
+  },
+  {
+   "texte": "I am reading. (je suis en train de lire).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "am",
+     "is",
+     "I am reading."
+    ]
+   }
+  },
+  {
+   "texte": "Nous disons parking et camping en français, mais en anglais,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 478,
+ "pays": "ps",
+ "relu": false,
+ "date": "2027-09-10"
+}

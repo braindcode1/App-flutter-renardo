@@ -1,0 +1,153 @@
+{
+ "id": "devoir-333",
+ "serie": "devoir",
+ "lecon": 333,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "Les séismes",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les séismes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les séismes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 333,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "La surface de la Terre est découpée en grandes plaques",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 333
+   }
+  },
+  {
+   "texte": "qui bougent très lentement, de quelques centimètres par an.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 333,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand deux plaques se poussent ou frottent, les roches se tordent, puis cassent d'un coup le long d'une faille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plaques",
+     "faille"
+    ]
+   }
+  },
+  {
+   "texte": "Le sol vibre : c'est un séisme, ou tremblement de terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "séisme"
+    ]
+   }
+  },
+  {
+   "texte": "Le point où la roche casse, en profondeur, est le foyer ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "foyer"
+    ]
+   }
+  },
+  {
+   "texte": "le point de la surface juste au-dessus est l'épicentre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "épicentre"
+    ]
+   }
+  },
+  {
+   "texte": "Un sismomètre enregistre les secousses et permet de mesurer leur force, la magnitude.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sismomètre",
+     "magnitude"
+    ]
+   }
+  },
+  {
+   "texte": "Les plaques de la Terre se déplacent à peu près à la vitesse à laquelle poussent nos ongles :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "quelques centimètres par an.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 333,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plaques",
+     "faille",
+     "séisme",
+     "foyer",
+     "épicentre",
+     "sismomètre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 333,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-29"
+}

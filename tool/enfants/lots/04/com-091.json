@@ -1,0 +1,47 @@
+{
+ "id": "com-091",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 148,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Kirghizistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Kirghizistan !",
+ "pages": [
+  {
+   "texte": "Capitale : Bichkek. On y parle : kirghiz, russe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-kg.webp",
+    "legende": "Kirghizistan"
+   }
+  },
+  {
+   "texte": "Le poème Manas est l'un des plus longs du monde.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bichkek",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Beshbarmak, nouilles à la viande.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Beshbarmak,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 148,
+ "pays": "kg",
+ "relu": false,
+ "date": "2027-04-01"
+}

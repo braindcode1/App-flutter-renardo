@@ -1,0 +1,54 @@
+{
+ "id": "com-270",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 259,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Couleurs chaudes et froides",
+ "badge": "Rayan présente son cours",
+ "accroche": "Couleurs chaudes et froides",
+ "pages": [
+  {
+   "texte": "Certaines couleurs nous font penser à la chaleur : ce sont les couleurs chaudes.",
+   "dessin": {
+    "type": "image",
+    "src": 259
+   }
+  },
+  {
+   "texte": "Le rouge, l'orange et le jaune rappellent le feu, le soleil et les feuilles d'automne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "orange",
+     "jaune"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres couleurs nous font penser au froid ou à la fraîcheur : ce sont les couleurs froides.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleurs froides"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 259,
+ "pays": "cn",
+ "relu": false,
+ "date": "2027-09-27"
+}

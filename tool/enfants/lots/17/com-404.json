@@ -1,0 +1,56 @@
+{
+ "id": "com-404",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 292,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Un algorithme, c'est une recette",
+ "badge": "Malik présente son cours",
+ "accroche": "Un algorithme, c'est une recette",
+ "pages": [
+  {
+   "texte": "Un algorithme est une suite d'instructions précises, rangées dans un ordre, pour résoudre un problème.",
+   "dessin": {
+    "type": "image",
+    "src": 292
+   }
+  },
+  {
+   "texte": "Une recette de cuisine en est un bon exemple :",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "casser les œufs, ajouter la farine, mélanger, faire cuire.",
+   "dessin": {
+    "type": "image",
+    "src": 292,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 292,
+ "pays": "mw",
+ "relu": false,
+ "date": "2028-02-08"
+}

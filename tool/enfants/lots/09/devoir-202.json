@@ -1,0 +1,139 @@
+{
+ "id": "devoir-202",
+ "serie": "devoir",
+ "lecon": 202,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Que mangent les animaux ?",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Que mangent les animaux ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Que mangent les animaux ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 202,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Tous les animaux doivent manger pour vivre et grandir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 202
+   }
+  },
+  {
+   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 202,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "herbivores"
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui mangent d'autres animaux sont carnivores : le loup, la chouette, le brochet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "carnivores"
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui mangent à la fois des végétaux et des animaux sont omnivores : le sanglier, le blaireau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "omnivores"
+    ]
+   }
+  },
+  {
+   "texte": "On peut être plus précis : la chauve-souris de nos régions est insectivore,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "insectivore"
+    ]
+   }
+  },
+  {
+   "texte": "elle chasse les insectes ; la tourterelle est granivore, elle mange surtout des graines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "granivore"
+    ]
+   }
+  },
+  {
+   "texte": "L'estomac de la vache a quatre compartiments : la panse, le bonnet, le feuillet et la caillette.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "herbivores",
+     "carnivores",
+     "omnivores",
+     "insectivore",
+     "granivore",
+     "crocs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 202,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-21"
+}

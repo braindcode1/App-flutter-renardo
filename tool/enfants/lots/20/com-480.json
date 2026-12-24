@@ -1,0 +1,54 @@
+{
+ "id": "com-480",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 316,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "L'Union européenne",
+ "badge": "Lucía présente son cours",
+ "accroche": "L'Union européenne",
+ "pages": [
+  {
+   "texte": "L'Union européenne est un groupe de 27 pays d'Europe qui travaillent ensemble.",
+   "dessin": {
+    "type": "image",
+    "src": 316
+   }
+  },
+  {
+   "texte": "La France en fait partie, avec par exemple l'Allemagne, l'Italie, l'Espagne ou la Belgique.",
+   "dessin": {
+    "type": "image",
+    "src": 316,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ces pays ont décidé de coopérer pour vivre en paix et commercer plus facilement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "paix"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 316,
+ "pays": "ro",
+ "relu": false,
+ "date": "2028-04-24"
+}

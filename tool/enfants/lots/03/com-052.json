@@ -1,0 +1,54 @@
+{
+ "id": "com-052",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 554,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Être citoyen français",
+ "badge": "Mei présente son cours",
+ "accroche": "Être citoyen français",
+ "pages": [
+  {
+   "texte": "Être citoyen français, c'est appartenir à la communauté politique de la France.",
+   "dessin": {
+    "type": "image",
+    "src": 554
+   }
+  },
+  {
+   "texte": "Il faut avoir la nationalité française.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nationalité"
+    ]
+   }
+  },
+  {
+   "texte": "On peut l'avoir dès la naissance, par exemple si l'un de ses parents est français.",
+   "dessin": {
+    "type": "image",
+    "src": 554,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Sur la carte d'électeur, on peut lire que voter est un droit et que c'est aussi un devoir civique.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 554,
+ "pays": "fm",
+ "relu": false,
+ "date": "2027-02-21"
+}

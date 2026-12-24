@@ -1,0 +1,45 @@
+{
+ "id": "com-079",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 98,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le petit train à vapeur",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une locomotive et ses wagons",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le petit train à vapeur !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une locomotive et ses wagons"
+   }
+  },
+  {
+   "texte": "Une locomotive et ses wagons. On y joue dès 10 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le petit train à vapeur",
+     "dès 10 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le petit train à vapeur",
+  "texte": "Une locomotive et ses wagons",
+  "kit": "train",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 98,
+ "pays": "ge",
+ "relu": false,
+ "date": "2027-03-20"
+}

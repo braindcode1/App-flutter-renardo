@@ -1,0 +1,58 @@
+{
+ "id": "com-326",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 412,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Devant m, b, p",
+ "badge": "Léo présente son cours",
+ "accroche": "Devant m, b, p",
+ "pages": [
+  {
+   "texte": "Les sons an, en, in et on s'écrivent le plus souvent avec un n : manteau, vent, pinceau, montagne.",
+   "dessin": {
+    "type": "image",
+    "src": 412
+   }
+  },
+  {
+   "texte": "Mais devant trois lettres, m, b et p, le n devient un m.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n",
+     "n",
+     "n",
+     "n"
+    ]
+   }
+  },
+  {
+   "texte": "On écrit donc : chambre, tambour, lampe, ampoule ; emmener, temps ; timbre, grimper ; nombre, pompier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n",
+     "n",
+     "n",
+     "n"
+    ]
+   }
+  },
+  {
+   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 412,
+ "pays": "cg",
+ "relu": false,
+ "date": "2027-11-22"
+}

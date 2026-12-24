@@ -1,0 +1,47 @@
+{
+ "id": "com-259",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 36,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Belize",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Belize !",
+ "pages": [
+  {
+   "texte": "Capitale : Belmopan. On y parle : anglais, créole, espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bz.webp",
+    "legende": "Belize"
+   }
+  },
+  {
+   "texte": "On y trouve de grandes pyramides mayas.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Belmopan",
+     "Amérique centrale"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Riz et haricots au coco.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Riz et haricots au coco"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 36,
+ "pays": "bz",
+ "relu": false,
+ "date": "2027-09-16"
+}

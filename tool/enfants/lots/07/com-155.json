@@ -1,0 +1,54 @@
+{
+ "id": "com-155",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 322,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "D'où vient la lumière ?",
+ "badge": "Lina présente son cours",
+ "accroche": "D'où vient la lumière ?",
+ "pages": [
+  {
+   "texte": "Une source de lumière produit sa propre lumière : le Soleil,",
+   "dessin": {
+    "type": "image",
+    "src": 322
+   }
+  },
+  {
+   "texte": "la flamme d'une bougie, une lampe allumée, une luciole.",
+   "dessin": {
+    "type": "image",
+    "src": 322,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On l'appelle aussi source primaire.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "source primaire"
+    ]
+   }
+  },
+  {
+   "texte": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 322,
+ "pays": "gw",
+ "relu": false,
+ "date": "2027-06-04"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "com-115",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 394,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Cuisiner avec un adulte",
+ "badge": "Aya présente son cours",
+ "accroche": "Cuisiner avec un adulte",
+ "pages": [
+  {
+   "texte": "En cuisine, on prépare d'abord son poste de travail :",
+   "dessin": {
+    "type": "image",
+    "src": 394
+   }
+  },
+  {
+   "texte": "on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lave les mains",
+     "tablier"
+    ]
+   }
+  },
+  {
+   "texte": "Le couteau, le four et les plaques de cuisson s'utilisent toujours avec un adulte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couteau",
+     "four",
+     "plaques de cuisson",
+     "avec un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "En Europe, quatorze allergènes principaux, comme le lait, les œufs ou les arachides,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 394,
+ "pays": "lu",
+ "relu": false,
+ "date": "2027-04-25"
+}

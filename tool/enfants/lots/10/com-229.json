@@ -1,0 +1,53 @@
+{
+ "id": "com-229",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 145,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Grammes et kilogrammes",
+ "badge": "Jade présente son cours",
+ "accroche": "Grammes et kilogrammes",
+ "pages": [
+  {
+   "texte": "La masse dit si un objet est lourd ou léger.",
+   "dessin": {
+    "type": "image",
+    "src": 145
+   }
+  },
+  {
+   "texte": "On la mesure avec une balance.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "balance"
+    ]
+   }
+  },
+  {
+   "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "masse",
+     "grammes"
+    ]
+   }
+  },
+  {
+   "texte": "Un litre d'eau pèse presque exactement un kilogramme.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 145,
+ "pays": "ar",
+ "relu": false,
+ "date": "2027-08-17"
+}

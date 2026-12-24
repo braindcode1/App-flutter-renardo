@@ -1,0 +1,142 @@
+{
+ "id": "devoir-305",
+ "serie": "devoir",
+ "lecon": 305,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Vivre dans le froid ou dans le désert",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Vivre dans le froid ou dans le désert",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Vivre dans le froid ou dans le désert.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 305,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Certaines personnes vivent dans des lieux aux conditions difficiles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 305
+   }
+  },
+  {
+   "texte": "Dans le Grand Nord, près du pôle Nord, l'hiver est très long et très froid, et la mer gèle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Grand Nord"
+    ]
+   }
+  },
+  {
+   "texte": "Les Inuits y vivent depuis très longtemps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Inuits"
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, ils chassaient le phoque et construisaient parfois des igloos en blocs de neige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "igloos"
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, ils habitent dans des maisons chauffées et se déplacent souvent en motoneige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 305,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dans le désert, comme le Sahara, il pleut très peu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "désert",
+     "Sahara"
+    ]
+   }
+  },
+  {
+   "texte": "Il fait très chaud le jour et froid la nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 305,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le Sahara, en Afrique, est le plus grand désert chaud du monde.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "conditions difficiles",
+     "Grand Nord",
+     "Inuits",
+     "igloos",
+     "désert",
+     "Sahara"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 305,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-01"
+}

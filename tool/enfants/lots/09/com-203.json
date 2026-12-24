@@ -1,0 +1,47 @@
+{
+ "id": "com-203",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 281,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Canada",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Canada !",
+ "pages": [
+  {
+   "texte": "Capitale : Ottawa. On y parle : anglais, français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ca.webp",
+    "legende": "Canada"
+   }
+  },
+  {
+   "texte": "La feuille d'érable orne son drapeau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ottawa",
+     "Amérique du Nord"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Poutine et sirop d'érable.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poutine et"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 281,
+ "pays": "ca",
+ "relu": false,
+ "date": "2027-07-22"
+}

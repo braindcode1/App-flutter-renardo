@@ -1,0 +1,45 @@
+{
+ "id": "com-289",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 553,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les engrenages en carton",
+ "badge": "Mon jeu préféré",
+ "accroche": "Tourne la petite, regarde la grande",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les engrenages en carton !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tourne la petite, regarde la grande"
+   }
+  },
+  {
+   "texte": "Tourne la petite, regarde la grande. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les engrenages en carton",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les engrenages en carton",
+  "texte": "Tourne la petite, regarde la grande",
+  "kit": "engrenages",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 553,
+ "pays": "ss",
+ "relu": false,
+ "date": "2027-10-16"
+}

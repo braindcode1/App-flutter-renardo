@@ -1,0 +1,55 @@
+{
+ "id": "com-235",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 518,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Mouvement droit ou circulaire ?",
+ "badge": "Adam présente son cours",
+ "accroche": "Mouvement droit ou circulaire ?",
+ "pages": [
+  {
+   "texte": "Un mouvement est rectiligne quand l'objet avance en ligne droite,",
+   "dessin": {
+    "type": "image",
+    "src": 518
+   }
+  },
+  {
+   "texte": "comme un train sur une voie bien droite.",
+   "dessin": {
+    "type": "image",
+    "src": 518,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il est circulaire quand l'objet suit un cercle, comme une cabine de grande roue autour du centre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "circulaire",
+     "un cercle"
+    ]
+   }
+  },
+  {
+   "texte": "Tu te crois immobile sur ta chaise ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 518,
+ "pays": "jp",
+ "relu": false,
+ "date": "2027-08-23"
+}

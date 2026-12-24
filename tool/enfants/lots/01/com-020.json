@@ -1,0 +1,45 @@
+{
+ "id": "com-020",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 341,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le dé qui bouge",
+ "badge": "Mon jeu préféré",
+ "accroche": "Lance, saute, ris !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé qui bouge !",
+   "dessin": {
+    "type": "question",
+    "texte": "Lance, saute, ris !"
+   }
+  },
+  {
+   "texte": "Lance, saute, ris ! On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le dé qui bouge",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le dé qui bouge",
+  "texte": "Lance, saute, ris !",
+  "kit": "saut",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 341,
+ "pays": "ci",
+ "relu": false,
+ "date": "2027-01-20"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "com-095",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 590,
+ "matiere": "apprendre",
+ "eleve": "ibrahim",
+ "titre": "Prendre des notes",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Prendre des notes",
+ "pages": [
+  {
+   "texte": "Prendre des notes, ce n'est pas tout recopier : c'est choisir.",
+   "dessin": {
+    "type": "image",
+    "src": 590
+   }
+  },
+  {
+   "texte": "Écoute d'abord la phrase, puis écris les mots-clés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mots-clés"
+    ]
+   }
+  },
+  {
+   "texte": "Léonard de Vinci remplissait des carnets entiers de notes",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 590,
+ "pays": "za",
+ "relu": false,
+ "date": "2027-04-05"
+}

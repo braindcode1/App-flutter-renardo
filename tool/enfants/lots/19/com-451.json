@@ -1,0 +1,52 @@
+{
+ "id": "com-451",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 610,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Le canon : chanter à plusieurs",
+ "badge": "Priya présente son cours",
+ "accroche": "Le canon : chanter à plusieurs",
+ "pages": [
+  {
+   "texte": "Un canon est une façon de chanter à plusieurs.",
+   "dessin": {
+    "type": "image",
+    "src": 610
+   }
+  },
+  {
+   "texte": "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps :",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la même mélodie"
+    ]
+   }
+  },
+  {
+   "texte": "le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un peu après"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot canon vient d'un mot grec qui veut dire « règle ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 610,
+ "pays": "tn",
+ "relu": false,
+ "date": "2028-03-26"
+}

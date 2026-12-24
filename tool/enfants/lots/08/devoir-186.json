@@ -1,0 +1,155 @@
+{
+ "id": "devoir-186",
+ "serie": "devoir",
+ "lecon": 186,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Les nombres de 11 à 20",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les nombres de 11 à 20",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les nombres de 11 à 20.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 186,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Après diez (diès), 10, viennent once (onn-sé), 11 ; doce (do-sé), 12 ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 186
+   }
+  },
+  {
+   "texte": "trece (tré-sé), 13 ; catorce (ka-tor-sé), 14 ; quince (kinn-sé), 15.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trece",
+     "catorce",
+     "quince"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on commence par dieci, qui veut dire « dix et » : dieciséis (dié-si-séis), 16 ;",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dieci",
+     "dieciséis"
+    ]
+   }
+  },
+  {
+   "texte": "diecisiete (dié-si-sié-té), 17 ; dieciocho (dié-si-o-tcho), 18 ; diecinueve (dié-si-noué-bé), 19.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dieci",
+     "diecisiete",
+     "dieciocho",
+     "diecinueve"
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, 20 se dit veinte (béinn-té).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "veinte"
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander l'âge : « ¿Cuántos años tienes? » (kouann-tos a-gnos tié-nès : quel âge as-tu ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Cuántos años tienes?"
+    ]
+   }
+  },
+  {
+   "texte": "On répond : « Tengo ocho años » (J'ai huit ans).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tengo ocho años"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, seize, dix-sept, dix-huit et dix-neuf s'écrivent en un seul mot,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "sans trait d'union : dieciséis, diecisiete, dieciocho, diecinueve.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 186,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "diez",
+     "once",
+     "doce",
+     "trece",
+     "catorce",
+     "quince"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 186,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-05"
+}

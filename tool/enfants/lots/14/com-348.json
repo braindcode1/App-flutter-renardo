@@ -1,0 +1,53 @@
+{
+ "id": "com-348",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 205,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La métamorphose du papillon et de la grenouille",
+ "badge": "Sofia présente son cours",
+ "accroche": "La métamorphose du papillon et de la grenouille",
+ "pages": [
+  {
+   "texte": "Certains animaux changent complètement de forme en grandissant : c'est la métamorphose.",
+   "dessin": {
+    "type": "image",
+    "src": 205
+   }
+  },
+  {
+   "texte": "Le papillon pond des œufs sur une feuille.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "œufs",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "De chaque œuf sort une chenille qui mange beaucoup et grandit.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chenille"
+    ]
+   }
+  },
+  {
+   "texte": "La chenille mange des feuilles, alors",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 205,
+ "pays": "sl",
+ "relu": false,
+ "date": "2027-12-14"
+}

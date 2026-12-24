@@ -1,0 +1,47 @@
+{
+ "id": "com-105",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 554,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Malawi",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Malawi !",
+ "pages": [
+  {
+   "texte": "Capitale : Lilongwe. On y parle : anglais, chichewa.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-mw.webp",
+    "legende": "Malawi"
+   }
+  },
+  {
+   "texte": "La danse masquée gule wamkulu est très ancienne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lilongwe",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Nsima, pâte de maïs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Nsima, pâte de maïs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 554,
+ "pays": "mw",
+ "relu": false,
+ "date": "2027-04-15"
+}

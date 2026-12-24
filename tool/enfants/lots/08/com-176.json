@@ -1,0 +1,44 @@
+{
+ "id": "com-176",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 190,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "La comida : ce que j'aime manger",
+ "badge": "Noé présente son cours",
+ "accroche": "La comida : ce que j'aime manger",
+ "pages": [
+  {
+   "texte": "Pour dire ce que tu aimes, on utilise me gusta (mé gouss-ta), « j'aime ».",
+   "dessin": {
+    "type": "image",
+    "src": 190
+   }
+  },
+  {
+   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "no me gusta"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 heures, plus tard qu'en France.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 190,
+ "pays": "pe",
+ "relu": false,
+ "date": "2027-06-25"
+}

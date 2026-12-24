@@ -1,0 +1,136 @@
+{
+ "id": "devoir-152",
+ "serie": "devoir",
+ "lecon": 152,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Faces, sommets, arêtes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Faces, sommets, arêtes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Faces, sommets, arêtes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 152,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Sur un solide, une face est une partie plate,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 152
+   }
+  },
+  {
+   "texte": "une arête est un bord où deux faces se rencontrent, un sommet est un coin pointu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "arête",
+     "sommet"
+    ]
+   }
+  },
+  {
+   "texte": "Le cube a 6 faces carrées, 12 arêtes et 8 sommets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "arête",
+     "sommet",
+     "cube"
+    ]
+   }
+  },
+  {
+   "texte": "Le pavé a 6 faces rectangulaires (parfois deux carrées).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "pavé"
+    ]
+   }
+  },
+  {
+   "texte": "La pyramide a une base et des faces triangulaires qui se rejoignent en haut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "pyramide"
+    ]
+   }
+  },
+  {
+   "texte": "La boule, elle, n'a ni face plate, ni arête, ni sommet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "arête",
+     "sommet"
+    ]
+   }
+  },
+  {
+   "texte": "Les pyramides d'Égypte ont une base carrée et quatre faces triangulaires.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "face",
+     "arête",
+     "sommet",
+     "cube",
+     "pavé",
+     "pyramide"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 152,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-01"
+}

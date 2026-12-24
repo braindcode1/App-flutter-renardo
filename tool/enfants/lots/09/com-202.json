@@ -1,0 +1,45 @@
+{
+ "id": "com-202",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 320,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "L'eau devient claire",
+ "badge": "Mon jeu préféré",
+ "accroche": "Les étapes du filtre",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : L'eau devient claire !",
+   "dessin": {
+    "type": "question",
+    "texte": "Les étapes du filtre"
+   }
+  },
+  {
+   "texte": "Les étapes du filtre. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "L'eau devient claire",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "L'eau devient claire",
+  "texte": "Les étapes du filtre",
+  "kit": "filtre-eau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 320,
+ "pays": "tm",
+ "relu": false,
+ "date": "2027-07-21"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "devoir-140",
+ "serie": "devoir",
+ "lecon": 140,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Pair ou impair",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Pair ou impair",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Pair ou impair.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 140,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un nombre est pair si on peut faire des paires sans qu'il reste personne : 8 lapins font 4 paires.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 140
+   }
+  },
+  {
+   "texte": "Il est impair s'il reste quelqu'un tout seul : 7 lapins font 3 paires et il en reste 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pair",
+     "impair"
+    ]
+   }
+  },
+  {
+   "texte": "Un nombre pair se termine par 0, 2, 4, 6 ou 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pair",
+     "0, 2, 4, 6 ou 8"
+    ]
+   }
+  },
+  {
+   "texte": "Le double de 6, c'est 12 ; la moitié de 12, c'est 6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "double",
+     "moitié"
+    ]
+   }
+  },
+  {
+   "texte": "Les nombres pairs entre 767 et 778 sont : 768, 770, 772, 774, 776.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pair"
+    ]
+   }
+  },
+  {
+   "texte": "Un dé normal a autant de faces paires que de faces impaires : trois de chaque.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pair",
+     "impair",
+     "0, 2, 4, 6 ou 8",
+     "double",
+     "moitié"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 140,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-20"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-177",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 518,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le puzzle du squelette",
+ "badge": "Mon jeu préféré",
+ "accroche": "Remets les os en place",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le puzzle du squelette !",
+   "dessin": {
+    "type": "question",
+    "texte": "Remets les os en place"
+   }
+  },
+  {
+   "texte": "Remets les os en place. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le puzzle du squelette",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le puzzle du squelette",
+  "texte": "Remets les os en place",
+  "kit": "squelette-puzzle",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 518,
+ "pays": "ch",
+ "relu": false,
+ "date": "2027-06-26"
+}

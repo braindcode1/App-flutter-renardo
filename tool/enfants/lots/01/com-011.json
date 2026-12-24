@@ -1,0 +1,55 @@
+{
+ "id": "com-011",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 570,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "Raconter avec des images",
+ "badge": "Inès présente son cours",
+ "accroche": "Raconter avec des images",
+ "pages": [
+  {
+   "texte": "On peut raconter sans presque écrire, avec des images.",
+   "dessin": {
+    "type": "image",
+    "src": 570
+   }
+  },
+  {
+   "texte": "Dans une bande dessinée, chaque image est une case.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bande dessinée",
+     "case"
+    ]
+   }
+  },
+  {
+   "texte": "On la lit de gauche à droite, puis de haut en bas.",
+   "dessin": {
+    "type": "image",
+    "src": 570,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "La tapisserie de Bayeux raconte en images la conquête de l'Angleterre en 1066.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 570,
+ "pays": "ht",
+ "relu": false,
+ "date": "2027-01-11"
+}

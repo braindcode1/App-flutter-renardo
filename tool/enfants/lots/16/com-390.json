@@ -1,0 +1,54 @@
+{
+ "id": "com-390",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 247,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Coopérer pour réussir",
+ "badge": "Fatou présente son cours",
+ "accroche": "Coopérer pour réussir",
+ "pages": [
+  {
+   "texte": "Coopérer, c'est travailler ensemble vers un but commun.",
+   "dessin": {
+    "type": "image",
+    "src": 247
+   }
+  },
+  {
+   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rôle"
+    ]
+   }
+  },
+  {
+   "texte": "le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
+   "dessin": {
+    "type": "image",
+    "src": 247,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Certaines fourmis s'accrochent les unes aux autres",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 247,
+ "pays": "si",
+ "relu": false,
+ "date": "2028-01-25"
+}

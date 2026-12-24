@@ -1,0 +1,45 @@
+{
+ "id": "com-135",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 427,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "El memory de los amigos",
+ "badge": "Mon jeu préféré",
+ "accroche": "Salue en espagnol",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El memory de los amigos !",
+   "dessin": {
+    "type": "question",
+    "texte": "Salue en espagnol"
+   }
+  },
+  {
+   "texte": "Salue en espagnol. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "El memory de los amigos",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "El memory de los amigos",
+  "texte": "Salue en espagnol",
+  "kit": "hola-amigos",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 427,
+ "pays": "ir",
+ "relu": false,
+ "date": "2027-05-15"
+}

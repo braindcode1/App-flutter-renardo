@@ -1,0 +1,54 @@
+{
+ "id": "com-250",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 67,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "La France depuis 1945",
+ "badge": "Hugo présente son cours",
+ "accroche": "La France depuis 1945",
+ "pages": [
+  {
+   "texte": "Après la guerre, la France reconstruit et crée la Sécurité sociale, qui aide à se soigner.",
+   "dessin": {
+    "type": "image",
+    "src": 67
+   }
+  },
+  {
+   "texte": "En 1944, les femmes obtiennent le droit de vote.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1944",
+     "droit de vote"
+    ]
+   }
+  },
+  {
+   "texte": "En 1958, le général de Gaulle fonde la Ve République, celle d'aujourd'hui.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1958",
+     "Ve République"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau européen a douze étoiles : ce nombre est un symbole de perfection",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 67,
+ "pays": "kp",
+ "relu": false,
+ "date": "2027-09-07"
+}

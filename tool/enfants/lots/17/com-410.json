@@ -1,0 +1,54 @@
+{
+ "id": "com-410",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 14,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Ma dictée sur mesure",
+ "badge": "Lucía présente son cours",
+ "accroche": "Ma dictée sur mesure",
+ "pages": [
+  {
+   "texte": "Ta maîtresse ou ton maître t'a donné des mots à apprendre ?",
+   "dessin": {
+    "type": "image",
+    "src": 14
+   }
+  },
+  {
+   "texte": "Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tes"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble.",
+   "dessin": {
+    "type": "image",
+    "src": 14,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Écrire un mot à la main aide à mieux retenir son orthographe.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 14,
+ "pays": "ci",
+ "relu": false,
+ "date": "2028-02-14"
+}

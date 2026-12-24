@@ -1,0 +1,55 @@
+{
+ "id": "com-351",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 523,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Vite, lentement, de plus en plus vite",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Vite, lentement, de plus en plus vite",
+ "pages": [
+  {
+   "texte": "Deux cyclistes roulent pendant la même durée.",
+   "dessin": {
+    "type": "image",
+    "src": 523
+   }
+  },
+  {
+   "texte": "Celle qui parcourt la plus grande distance est la plus rapide.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plus grande distance",
+     "rapide"
+    ]
+   }
+  },
+  {
+   "texte": "S'ils font la même distance, le plus rapide est celui qui met le moins de temps.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rapide",
+     "la même distance",
+     "le moins de temps"
+    ]
+   }
+  },
+  {
+   "texte": "Vers 1880, le savant français Étienne-Jules Marey prenait",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 523,
+ "pays": "kr",
+ "relu": false,
+ "date": "2027-12-17"
+}

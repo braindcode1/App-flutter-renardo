@@ -1,0 +1,43 @@
+{
+ "id": "com-267",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 551,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "La vie d'un objet",
+ "badge": "Léo présente son cours",
+ "accroche": "La vie d'un objet",
+ "pages": [
+  {
+   "texte": "Un téléphone a une vie, comme tous les objets.",
+   "dessin": {
+    "type": "image",
+    "src": 551
+   }
+  },
+  {
+   "texte": "On l'appelle son cycle de vie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cycle de vie"
+    ]
+   }
+  },
+  {
+   "texte": "Un téléphone contient plusieurs dizaines de matières différentes,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 551,
+ "pays": "bf",
+ "relu": false,
+ "date": "2027-09-24"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "com-032",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 178,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Me llamo… : dire son prénom",
+ "badge": "Noé présente son cours",
+ "accroche": "Me llamo… : dire son prénom",
+ "pages": [
+  {
+   "texte": "Pour dire son prénom, on dit Me llamo… (mé ya-mo) : je m'appelle.",
+   "dessin": {
+    "type": "image",
+    "src": 178
+   }
+  },
+  {
+   "texte": "Par exemple : « Me llamo Tomatina. » Les deux ll ensemble se prononcent comme un y.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ll",
+     "y"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant longtemps, le « ll » a été considéré comme une lettre à part entière de l'alphabet espagnol.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 178,
+ "pays": "mg",
+ "relu": false,
+ "date": "2027-02-01"
+}

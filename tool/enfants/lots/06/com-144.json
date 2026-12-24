@@ -1,0 +1,34 @@
+{
+ "id": "com-144",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 187,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Los días de la semana",
+ "badge": "Noé présente son cours",
+ "accroche": "Los días de la semana",
+ "pages": [
+  {
+   "texte": "En espagnol, la semaine compte sept jours.",
+   "dessin": {
+    "type": "image",
+    "src": 187
+   }
+  },
+  {
+   "texte": "Plusieurs jours espagnols viennent des noms des astres :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 187,
+ "pays": "me",
+ "relu": false,
+ "date": "2027-05-24"
+}

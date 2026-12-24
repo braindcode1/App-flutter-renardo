@@ -1,0 +1,54 @@
+{
+ "id": "com-136",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 10,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mes secrets restent secrets",
+ "badge": "Zoé présente son cours",
+ "accroche": "Mes secrets restent secrets",
+ "pages": [
+  {
+   "texte": "Ce qu'on écrit à une IA peut être enregistré et lu par d'autres personnes.",
+   "dessin": {
+    "type": "image",
+    "src": 10
+   }
+  },
+  {
+   "texte": "Alors certaines informations restent toujours secrètes : ton nom de famille, ton adresse,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toujours secrètes"
+    ]
+   }
+  },
+  {
+   "texte": "le nom de ton école, ton numéro de téléphone, tes mots de passe, et les photos de toi ou de ta famille.",
+   "dessin": {
+    "type": "image",
+    "src": 10,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Un bon mot de passe ne se partage qu'avec ses parents, jamais avec ses copains ni avec une machine.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 10,
+ "pays": "mm",
+ "relu": false,
+ "date": "2027-05-16"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-354",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 283,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Le circuit fermé",
+ "badge": "Malik présente son cours",
+ "accroche": "Le circuit fermé",
+ "pages": [
+  {
+   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet :",
+   "dessin": {
+    "type": "image",
+    "src": 283
+   }
+  },
+  {
+   "texte": "elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
+   "dessin": {
+    "type": "image",
+    "src": 283,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "circuit électrique"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 283,
+ "pays": "ec",
+ "relu": false,
+ "date": "2027-12-20"
+}

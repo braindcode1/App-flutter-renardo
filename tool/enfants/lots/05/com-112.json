@@ -1,0 +1,47 @@
+{
+ "id": "com-112",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 134,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Cameroun",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Cameroun !",
+ "pages": [
+  {
+   "texte": "Capitale : Yaoundé. On y parle : français, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cm.webp",
+    "legende": "Cameroun"
+   }
+  },
+  {
+   "texte": "On y parle plus de 250 langues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Yaoundé",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Ndolé, feuilles aux arachides.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ndolé, feuilles"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 134,
+ "pays": "cm",
+ "relu": false,
+ "date": "2027-04-22"
+}

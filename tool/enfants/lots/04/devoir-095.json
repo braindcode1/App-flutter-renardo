@@ -1,0 +1,150 @@
+{
+ "id": "devoir-095",
+ "serie": "devoir",
+ "lecon": 95,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Bigger, the biggest : je compare",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Bigger, the biggest : je compare",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Bigger, the biggest : je compare.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 95,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour dire ce que l'on préfère : I prefer chocolate ice cream. (je préfère la glace au chocolat).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 95
+   }
+  },
+  {
+   "texte": "Pour comparer, on ajoute -er à l'adjectif et on dit than (que) :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-er",
+     "than"
+    ]
+   }
+  },
+  {
+   "texte": "A dog is bigger than a cat. (un chien est plus grand qu'un chat).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "than",
+     "gg",
+     "gg",
+     "big"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire « le plus », on ajoute -est : the biggest (le plus grand).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-est",
+     "the biggest",
+     "gg",
+     "gg"
+    ]
+   }
+  },
+  {
+   "texte": "Avec big, on double le g : bigger, biggest.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gg",
+     "gg",
+     "big"
+    ]
+   }
+  },
+  {
+   "texte": "Quelques adjectifs utiles : big (grand), small (petit), fast (rapide), slow (lent).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "big",
+     "small",
+     "fast",
+     "slow"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, good (bon) est spécial : il devient better (meilleur).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "good",
+     "better"
+    ]
+   }
+  },
+  {
+   "texte": "La baleine bleue est le plus grand animal qui ait jamais vécu sur Terre : the biggest animal !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-er",
+     "than",
+     "-est",
+     "the biggest",
+     "gg",
+     "big"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 95,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-05"
+}

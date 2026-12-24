@@ -1,0 +1,34 @@
+{
+ "id": "com-018",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 1,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Une IA, c'est quoi ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "Une IA, c'est quoi ?",
+ "pages": [
+  {
+   "texte": "« IA » veut dire intelligence artificielle.",
+   "dessin": {
+    "type": "image",
+    "src": 1
+   }
+  },
+  {
+   "texte": "Le mot « artificiel » veut dire « fabriqué par les humains ».",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 1,
+ "pays": "lk",
+ "relu": false,
+ "date": "2027-01-18"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "com-089",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 555,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Les impôts, à quoi ça sert ?",
+ "badge": "Lucas présente son cours",
+ "accroche": "Les impôts, à quoi ça sert ?",
+ "pages": [
+  {
+   "texte": "Une école, un hôpital, une route, des pompiers : tout cela coûte cher.",
+   "dessin": {
+    "type": "image",
+    "src": 555
+   }
+  },
+  {
+   "texte": "Alors, on met de l'argent en commun : ce sont les impôts et les cotisations.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en commun",
+     "impôts",
+     "cotisations"
+    ]
+   }
+  },
+  {
+   "texte": "Il en existe plusieurs sortes.",
+   "dessin": {
+    "type": "image",
+    "src": 555,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 555,
+ "pays": "dj",
+ "relu": false,
+ "date": "2027-03-30"
+}

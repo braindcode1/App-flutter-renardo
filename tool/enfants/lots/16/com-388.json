@@ -1,0 +1,43 @@
+{
+ "id": "com-388",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 538,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+ "badge": "Lucía présente son cours",
+ "accroche": "Vivre avec le risque : cyclones, inondations, séismes",
+ "pages": [
+  {
+   "texte": "Un aléa, c'est un phénomène naturel qui peut se produire : un séisme, un cyclone, une inondation.",
+   "dessin": {
+    "type": "image",
+    "src": 538
+   }
+  },
+  {
+   "texte": "Il y a un risque quand des personnes ou des maisons peuvent être touchées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "risque"
+    ]
+   }
+  },
+  {
+   "texte": "Le Japon connaît beaucoup de séismes.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 538,
+ "pays": "am",
+ "relu": false,
+ "date": "2028-01-23"
+}

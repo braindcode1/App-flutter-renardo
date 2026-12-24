@@ -1,0 +1,141 @@
+{
+ "id": "devoir-437",
+ "serie": "devoir",
+ "lecon": 437,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Donner son avis et le défendre",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Donner son avis et le défendre",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Donner son avis et le défendre.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 437,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Donner son avis, c'est bien ; l'expliquer, c'est mieux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 437
+   }
+  },
+  {
+   "texte": "Un bon texte d'avis a quatre parties.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quatre parties"
+    ]
+   }
+  },
+  {
+   "texte": "1. Mon avis, clairement : « Je pense qu'il faut un jardin au collège. » 2.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1. Mon avis"
+    ]
+   }
+  },
+  {
+   "texte": "Une première raison : « D'abord, on y apprend comment poussent les plantes. » 3.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "D'abord",
+     "raison"
+    ]
+   }
+  },
+  {
+   "texte": "Une deuxième raison, avec un exemple : « Ensuite,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ensuite",
+     "raison"
+    ]
+   }
+  },
+  {
+   "texte": "on travaille ensemble. Par exemple, chaque groupe peut arroser une semaine. » 4.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Par exemple"
+    ]
+   }
+  },
+  {
+   "texte": "Une conclusion : « C'est pourquoi ce jardin serait utile à tous. » Une raison s'appelle aussi un argument.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "C'est pourquoi",
+     "raison",
+     "argument"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la Grèce antique, à Athènes, des citoyens débattaient en public sur une colline appelée la Pnyx.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expliquer",
+     "quatre parties",
+     "1. Mon avis",
+     "2. Une première raison",
+     "D'abord",
+     "Ensuite"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 437,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-12"
+}

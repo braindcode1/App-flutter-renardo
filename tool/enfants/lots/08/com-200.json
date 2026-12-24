@@ -1,0 +1,55 @@
+{
+ "id": "com-200",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 115,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Écrire sans répéter",
+ "badge": "Léo présente son cours",
+ "accroche": "Écrire sans répéter",
+ "pages": [
+  {
+   "texte": "Quand on écrit, on pense à son lecteur : le message doit être clair et bien orthographié.",
+   "dessin": {
+    "type": "image",
+    "src": 115
+   }
+  },
+  {
+   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "synonymes"
+    ]
+   }
+  },
+  {
+   "texte": "ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "généraux",
+     "le lion",
+     "le félin",
+     "le carnivore"
+    ]
+   }
+  },
+  {
+   "texte": "Un même mot peut avoir un sens propre et un sens figuré :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 115,
+ "pays": "se",
+ "relu": false,
+ "date": "2027-07-19"
+}

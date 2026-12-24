@@ -1,0 +1,55 @@
+{
+ "id": "com-309",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 199,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Les besoins d'une plante",
+ "badge": "Sofia présente son cours",
+ "accroche": "Les besoins d'une plante",
+ "pages": [
+  {
+   "texte": "Une plante est vivante : elle a des besoins.",
+   "dessin": {
+    "type": "image",
+    "src": 199
+   }
+  },
+  {
+   "texte": "Elle a besoin d'eau : ses racines la puisent dans la terre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "racines"
+    ]
+   }
+  },
+  {
+   "texte": "Sans eau, elle se fane. Elle a besoin de lumière : grâce à elle, ses feuilles fabriquent sa nourriture.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "lumière",
+     "feuilles"
+    ]
+   }
+  },
+  {
+   "texte": "Une plante posée près d'une fenêtre se penche peu à peu vers la lumière.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 199,
+ "pays": "km",
+ "relu": false,
+ "date": "2027-11-05"
+}

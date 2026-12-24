@@ -1,0 +1,56 @@
+{
+ "id": "com-487",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 460,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Trapèze, pentagone, hexagone",
+ "badge": "Jade présente son cours",
+ "accroche": "Trapèze, pentagone, hexagone",
+ "pages": [
+  {
+   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits.",
+   "dessin": {
+    "type": "image",
+    "src": 460
+   }
+  },
+  {
+   "texte": "Son nom dépend souvent du nombre de côtés.",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un quadrilatère en a 4, un pentagone 5 et un hexagone 6.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quadrilatère",
+     "pentagone",
+     "hexagone"
+    ]
+   }
+  },
+  {
+   "texte": "« Penta » veut dire cinq en grec, et « hexa » veut dire six.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 460,
+ "pays": "nl",
+ "relu": false,
+ "date": "2028-05-01"
+}

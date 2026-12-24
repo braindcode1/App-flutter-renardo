@@ -1,0 +1,45 @@
+{
+ "id": "com-044",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 126,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le grand prix des karts",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le premier au drapeau",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le grand prix des karts !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le premier au drapeau"
+   }
+  },
+  {
+   "texte": "Le premier au drapeau. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le grand prix des karts",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le grand prix des karts",
+  "texte": "Le premier au drapeau",
+  "kit": "kart",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 126,
+ "pays": "id",
+ "relu": false,
+ "date": "2027-02-13"
+}

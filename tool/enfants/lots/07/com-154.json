@@ -1,0 +1,47 @@
+{
+ "id": "com-154",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 106,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Grenade",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Grenade !",
+ "pages": [
+  {
+   "texte": "Capitale : Saint-Georges. On y parle : anglais, créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gd.webp",
+    "legende": "Grenade"
+   }
+  },
+  {
+   "texte": "On l'appelle « l'île aux épices ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Saint-Georges",
+     "Caraïbes"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Oil down, ragoût au coco.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Oil down, ragoût au coco"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 106,
+ "pays": "gd",
+ "relu": false,
+ "date": "2027-06-03"
+}

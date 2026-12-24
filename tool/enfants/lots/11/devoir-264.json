@@ -1,0 +1,142 @@
+{
+ "id": "devoir-264",
+ "serie": "devoir",
+ "lecon": 264,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "La nature morte",
+ "badge": "Mon devoir : L'art",
+ "accroche": "La nature morte",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La nature morte.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 264,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Une nature morte est une œuvre qui représente des objets immobiles :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 264
+   }
+  },
+  {
+   "texte": "des fruits, des fleurs coupées, un vase, des légumes, une cruche ou des livres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 264,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aucun personnage ne bouge. L'artiste choisit ses objets et les dispose sur une table : c'est la composition.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dispose",
+     "composition"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, il observe les formes et les couleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "formes",
+     "couleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Il regarde aussi la lumière : de quel côté éclaire-t-elle ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lumière"
+    ]
+   }
+  },
+  {
+   "texte": "Où se trouve l'ombre ? Le peintre français Paul Cézanne",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ombre",
+     "Paul Cézanne"
+    ]
+   }
+  },
+  {
+   "texte": "a peint de très nombreuses natures mortes avec des pommes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ombre"
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, une nature morte se dit « still life », ce qui veut dire « vie immobile ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nature morte",
+     "objets immobiles",
+     "dispose",
+     "composition",
+     "formes",
+     "couleurs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 264,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-21"
+}

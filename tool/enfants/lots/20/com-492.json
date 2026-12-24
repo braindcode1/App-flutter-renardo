@@ -1,0 +1,45 @@
+{
+ "id": "com-492",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 266,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La tirelire de mon projet",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un peu chaque semaine",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La tirelire de mon projet !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un peu chaque semaine"
+   }
+  },
+  {
+   "texte": "Un peu chaque semaine. On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La tirelire de mon projet",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La tirelire de mon projet",
+  "texte": "Un peu chaque semaine",
+  "kit": "tirelire-projet",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 266,
+ "pays": "ie",
+ "relu": false,
+ "date": "2028-05-06"
+}

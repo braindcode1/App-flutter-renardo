@@ -1,0 +1,47 @@
+{
+ "id": "com-049",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 176,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Cuba",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Cuba !",
+ "pages": [
+  {
+   "texte": "Capitale : La Havane. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cu.webp",
+    "legende": "Cuba"
+   }
+  },
+  {
+   "texte": "La salsa et le son y sont nés.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La Havane",
+     "Caraïbes"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Ropa vieja, bœuf effiloché.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ropa vieja,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 176,
+ "pays": "cu",
+ "relu": false,
+ "date": "2027-02-18"
+}

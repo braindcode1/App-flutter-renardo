@@ -1,0 +1,152 @@
+{
+ "id": "devoir-351",
+ "serie": "devoir",
+ "lecon": 351,
+ "matiere": "logique",
+ "eleve": "sofia",
+ "titre": "Choisir une bonne stratégie",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Choisir une bonne stratégie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Choisir une bonne stratégie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 351,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Une stratégie, c'est un plan qu'on choisit pour réussir, au lieu de jouer au hasard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 351
+   }
+  },
+  {
+   "texte": "Voici le jeu des bâtonnets : chacun son tour, on prend 1 ou 2 bâtonnets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jeu des bâtonnets",
+     "1 ou 2 bâtonnets"
+    ]
+   }
+  },
+  {
+   "texte": "Celui qui prend le dernier gagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dernier"
+    ]
+   }
+  },
+  {
+   "texte": "L'astuce : laisser 3 bâtonnets à l'autre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3 bâtonnets"
+    ]
+   }
+  },
+  {
+   "texte": "S'il en prend 1, tu prends les 2 derniers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dernier"
+    ]
+   }
+  },
+  {
+   "texte": "S'il en prend 2, tu prends le dernier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dernier"
+    ]
+   }
+  },
+  {
+   "texte": "Tu gagnes à chaque fois ! S'il y a 4 bâtonnets devant toi, prends-en 1 : il en reste 3 pour l'autre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 351,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le jeu des bâtonnets est un jeu très ancien.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Une de ses versions s'appelle le jeu de Nim.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 351,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "stratégie",
+     "jeu des bâtonnets",
+     "1 ou 2 bâtonnets",
+     "dernier",
+     "3 bâtonnets",
+     "essaie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 351,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-17"
+}

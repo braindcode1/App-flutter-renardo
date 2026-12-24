@@ -1,0 +1,139 @@
+{
+ "id": "devoir-237",
+ "serie": "devoir",
+ "lecon": 237,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Joie, peur, colère, tristesse",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Joie, peur, colère, tristesse",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Joie, peur, colère, tristesse.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 237,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Une émotion, c'est ce que tu ressens à l'intérieur, dans ton cœur et dans ton corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 237
+   }
+  },
+  {
+   "texte": "Il y a quatre grandes émotions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "émotion"
+    ]
+   }
+  },
+  {
+   "texte": "La joie : tu souris, tu as envie de sauter, comme l'écureuil qui trouve une noisette.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "joie"
+    ]
+   }
+  },
+  {
+   "texte": "La peur : ton cœur bat vite, tu veux te cacher, comme le lapin qui entend un bruit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "peur"
+    ]
+   }
+  },
+  {
+   "texte": "La colère : tu serres les poings, ton visage devient tout rouge, comme quand on fait tomber ta tour de cubes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "colère",
+     "visage"
+    ]
+   }
+  },
+  {
+   "texte": "La tristesse : tu as envie de pleurer, comme quand ton ami part loin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tristesse"
+    ]
+   }
+  },
+  {
+   "texte": "Toutes les émotions sont normales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "émotion",
+     "normales"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu as peur, ton corps fabrique de l'adrénaline : c'est elle qui fait battre ton cœur plus vite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "émotion",
+     "joie",
+     "peur",
+     "colère",
+     "tristesse",
+     "normales"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 237,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-25"
+}

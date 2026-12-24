@@ -1,0 +1,43 @@
+{
+ "id": "com-066",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 82,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "My name's… Je me présente",
+ "badge": "Emma présente son cours",
+ "accroche": "My name's… Je me présente",
+ "pages": [
+  {
+   "texte": "Pour demander le prénom de quelqu'un : What's your name?",
+   "dessin": {
+    "type": "image",
+    "src": 82
+   }
+  },
+  {
+   "texte": "On répond : My name's Charlie. (je m'appelle Charlie).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "My name's Charlie."
+    ]
+   }
+  },
+  {
+   "texte": "Le prénom se dit first name en anglais, et le nom de famille, surname.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 82,
+ "pays": "cr",
+ "relu": false,
+ "date": "2027-03-07"
+}

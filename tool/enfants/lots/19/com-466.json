@@ -1,0 +1,44 @@
+{
+ "id": "com-466",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 448,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les tables de 6, 7, 8 et 9",
+ "badge": "Jade présente son cours",
+ "accroche": "Les tables de 6, 7, 8 et 9",
+ "pages": [
+  {
+   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10.",
+   "dessin": {
+    "type": "image",
+    "src": 448
+   }
+  },
+  {
+   "texte": "Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "10 résultats",
+     "9"
+    ]
+   }
+  },
+  {
+   "texte": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 448,
+ "pays": "bb",
+ "relu": false,
+ "date": "2028-04-10"
+}

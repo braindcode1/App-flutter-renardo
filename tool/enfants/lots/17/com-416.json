@@ -1,0 +1,52 @@
+{
+ "id": "com-416",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 493,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Mes articulations",
+ "badge": "Sofia présente son cours",
+ "accroche": "Mes articulations",
+ "pages": [
+  {
+   "texte": "Ton corps n'est pas tout raide comme un bâton.",
+   "dessin": {
+    "type": "image",
+    "src": 493
+   }
+  },
+  {
+   "texte": "Il bouge grâce à ses articulations.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "articulations"
+    ]
+   }
+  },
+  {
+   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux os se rejoignent"
+    ]
+   }
+  },
+  {
+   "texte": "Ton pouce peut toucher le bout de tous les autres doigts.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 493,
+ "pays": "lc",
+ "relu": false,
+ "date": "2028-02-20"
+}

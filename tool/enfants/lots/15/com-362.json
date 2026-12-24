@@ -1,0 +1,58 @@
+{
+ "id": "com-362",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 418,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le futur et l'imparfait",
+ "badge": "Léo présente son cours",
+ "accroche": "Le futur et l'imparfait",
+ "pages": [
+  {
+   "texte": "Pour raconter avant, on utilise souvent l'imparfait.",
+   "dessin": {
+    "type": "image",
+    "src": 418
+   }
+  },
+  {
+   "texte": "Ses terminaisons sont toujours les mêmes : je jouais,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ais",
+     "ais",
+     "ai",
+     "a"
+    ]
+   }
+  },
+  {
+   "texte": "tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ais",
+     "ais",
+     "ait",
+     "ions"
+    ]
+   }
+  },
+  {
+   "texte": "Les fins du futur ressemblent au verbe avoir : j'ai,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 418,
+ "pays": "zw",
+ "relu": false,
+ "date": "2027-12-28"
+}

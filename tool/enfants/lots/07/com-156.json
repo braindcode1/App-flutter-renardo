@@ -1,0 +1,45 @@
+{
+ "id": "com-156",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 161,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La rueda del tiempo",
+ "badge": "Mon jeu préféré",
+ "accroche": "¿Qué tiempo hace?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La rueda del tiempo !",
+   "dessin": {
+    "type": "question",
+    "texte": "¿Qué tiempo hace?"
+   }
+  },
+  {
+   "texte": "¿Qué tiempo hace? On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La rueda del tiempo",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La rueda del tiempo",
+  "texte": "¿Qué tiempo hace?",
+  "kit": "tiempo-meteo",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 161,
+ "pays": "kr",
+ "relu": false,
+ "date": "2027-06-05"
+}

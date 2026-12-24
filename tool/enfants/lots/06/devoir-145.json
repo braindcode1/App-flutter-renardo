@@ -1,0 +1,130 @@
+{
+ "id": "devoir-145",
+ "serie": "devoir",
+ "lecon": 145,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Grammes et kilogrammes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Grammes et kilogrammes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Grammes et kilogrammes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 145,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "La masse dit si un objet est lourd ou léger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 145
+   }
+  },
+  {
+   "texte": "On la mesure avec une balance.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "balance"
+    ]
+   }
+  },
+  {
+   "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "masse",
+     "grammes"
+    ]
+   }
+  },
+  {
+   "texte": "Les plus grandes en kilogrammes (kg) : un paquet de farine pèse 1 kg.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grammes",
+     "kilogrammes"
+    ]
+   }
+  },
+  {
+   "texte": "1 kg = 1 000 g. Attention : un gros objet n'est pas toujours lourd !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 kg = 1 000 g"
+    ]
+   }
+  },
+  {
+   "texte": "Un ballon gonflé est gros mais léger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 145,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Un litre d'eau pèse presque exactement un kilogramme.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "masse",
+     "balance",
+     "grammes",
+     "kilogrammes",
+     "1 kg = 1 000 g"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 145,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-25"
+}

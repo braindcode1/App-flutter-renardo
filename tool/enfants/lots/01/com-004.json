@@ -1,0 +1,55 @@
+{
+ "id": "com-004",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 524,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Riches et pauvres : les inégalités dans le monde",
+ "badge": "Jade présente son cours",
+ "accroche": "Riches et pauvres : les inégalités dans le monde",
+ "pages": [
+  {
+   "texte": "Une inégalité, c'est quand certaines personnes ont beaucoup plus",
+   "dessin": {
+    "type": "image",
+    "src": 524
+   }
+  },
+  {
+   "texte": "que d'autres : plus d'argent, de confort, de soins ou de choix.",
+   "dessin": {
+    "type": "image",
+    "src": 524,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a des inégalités entre les pays.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "inégalité",
+     "entre les pays"
+    ]
+   }
+  },
+  {
+   "texte": "L'extrême pauvreté a beaucoup reculé :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 524,
+ "pays": "ae",
+ "relu": false,
+ "date": "2027-01-04"
+}

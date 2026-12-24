@@ -1,0 +1,45 @@
+{
+ "id": "com-055",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 313,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les cartes postales",
+ "badge": "Mon jeu préféré",
+ "accroche": "Mer, montagne, ville, campagne",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les cartes postales !",
+   "dessin": {
+    "type": "question",
+    "texte": "Mer, montagne, ville, campagne"
+   }
+  },
+  {
+   "texte": "Mer, montagne, ville, campagne. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les cartes postales",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les cartes postales",
+  "texte": "Mer, montagne, ville, campagne",
+  "kit": "paysages",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 313,
+ "pays": "kp",
+ "relu": false,
+ "date": "2027-02-24"
+}

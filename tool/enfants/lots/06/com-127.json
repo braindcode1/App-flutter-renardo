@@ -1,0 +1,54 @@
+{
+ "id": "com-127",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 556,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Mes droits et mes libertés",
+ "badge": "Fatou présente son cours",
+ "accroche": "Mes droits et mes libertés",
+ "pages": [
+  {
+   "texte": "Nos droits sont écrits dans de grands textes.",
+   "dessin": {
+    "type": "image",
+    "src": 556
+   }
+  },
+  {
+   "texte": "Le 26 août 1789, pendant la Révolution,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "26 août 1789"
+    ]
+   }
+  },
+  {
+   "texte": "les députés adoptent la Déclaration des droits de l'homme et du citoyen.",
+   "dessin": {
+    "type": "image",
+    "src": 556,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 556,
+ "pays": "mu",
+ "relu": false,
+ "date": "2027-05-07"
+}

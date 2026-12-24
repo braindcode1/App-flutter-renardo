@@ -1,0 +1,132 @@
+{
+ "id": "devoir-001",
+ "serie": "devoir",
+ "lecon": 1,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Une IA, c'est quoi ?",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Une IA, c'est quoi ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Une IA, c'est quoi ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "« IA » veut dire intelligence artificielle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 1
+   }
+  },
+  {
+   "texte": "C'est un programme d'ordinateur qui a regardé des milliers et des milliers d'exemples (des textes, des images,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "des sons) pour apprendre à faire une tâche : répondre à une question, reconnaître un dessin, traduire un mot…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Une IA ne pense pas comme toi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Elle n'a pas de sentiments, pas de souvenirs de vacances et elle ne sait pas vraiment ce qui est vrai.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « artificiel » veut dire « fabriqué par les humains ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Une fleur en plastique est une fleur artificielle !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Une IA, c'est quoi ?"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 1,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-01-01"
+}

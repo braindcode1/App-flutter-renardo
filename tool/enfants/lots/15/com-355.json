@@ -1,0 +1,54 @@
+{
+ "id": "com-355",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 241,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Fille ou garçon, tous égaux",
+ "badge": "Fatou présente son cours",
+ "accroche": "Fille ou garçon, tous égaux",
+ "pages": [
+  {
+   "texte": "Les filles et les garçons ont les mêmes droits.",
+   "dessin": {
+    "type": "image",
+    "src": 241
+   }
+  },
+  {
+   "texte": "C'est écrit dans la loi : on parle d'égalité.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "égalité"
+    ]
+   }
+  },
+  {
+   "texte": "À l'école, tout le monde apprend les mêmes choses : lire, compter, faire du sport.",
+   "dessin": {
+    "type": "image",
+    "src": 241,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En France, les femmes ont voté pour la première fois en 1945.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 241,
+ "pays": "kn",
+ "relu": false,
+ "date": "2027-12-21"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "com-494",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 466,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Pourcentages",
+ "badge": "Jade présente son cours",
+ "accroche": "Pourcentages",
+ "pages": [
+  {
+   "texte": "Le signe % se lit « pour cent ».",
+   "dessin": {
+    "type": "image",
+    "src": 466
+   }
+  },
+  {
+   "texte": "25 %, c'est 25 parts sur 100, donc 25/100 = 0,25.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "%",
+     "25 %",
+     "25 %"
+    ]
+   }
+  },
+  {
+   "texte": "C'est aussi un quart ! Certains pourcentages se calculent très vite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un quart",
+     "quart"
+    ]
+   }
+  },
+  {
+   "texte": "Pour 8 élèves sur 20 qui ont un vélo, on peut dire 40 % : 8 sur 20, c'est comme 40 sur 100.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 466,
+ "pays": "bs",
+ "relu": false,
+ "date": "2028-05-08"
+}

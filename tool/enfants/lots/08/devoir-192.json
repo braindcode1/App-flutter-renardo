@@ -1,0 +1,141 @@
+{
+ "id": "devoir-192",
+ "serie": "devoir",
+ "lecon": 192,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Les pays où l'on parle espagnol",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Les pays où l'on parle espagnol",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les pays où l'on parle espagnol.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 192,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "L'espagnol se dit el español (el es-pa-gnol).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 192
+   }
+  },
+  {
+   "texte": "C'est la langue officielle d'une vingtaine de pays.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une vingtaine de pays"
+    ]
+   }
+  },
+  {
+   "texte": "En Europe, il y a España (es-pa-gna), l'Espagne, avec sa capitale Madrid.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "España",
+     "Madrid"
+    ]
+   }
+  },
+  {
+   "texte": "En Amérique, il y a México (mé-khi-co), le Mexique, mais aussi Cuba,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "México"
+    ]
+   }
+  },
+  {
+   "texte": "la Colombie, le Pérou, le Chili ou l'Argentina (ar-khèn-ti-na), l'Argentine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Argentina"
+    ]
+   }
+  },
+  {
+   "texte": "Le x de México et le g d'Argentina se disent en raclant le fond de la gorge, comme un « kh ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "México",
+     "Argentina"
+    ]
+   }
+  },
+  {
+   "texte": "En Afrique, on parle aussi espagnol en Guinée équatoriale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 192,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le Mexique est le pays qui compte le plus d'habitants parlant espagnol, bien plus que l'Espagne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el español",
+     "une vingtaine de pays",
+     "España",
+     "Madrid",
+     "México",
+     "Argentina"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 192,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-07-11"
+}

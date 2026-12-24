@@ -1,0 +1,56 @@
+{
+ "id": "com-340",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 340,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Danser et suivre un rythme",
+ "badge": "Kenji présente son cours",
+ "accroche": "Danser et suivre un rythme",
+ "pages": [
+  {
+   "texte": "Danser, c'est s'exprimer avec son corps.",
+   "dessin": {
+    "type": "image",
+    "src": 340
+   }
+  },
+  {
+   "texte": "On peut bouger vite ou lentement, se faire grand ou petit,",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "être léger comme une plume ou lourd comme un ours.",
+   "dessin": {
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles dansent en dessinant une sorte de huit",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 340,
+ "pays": "kz",
+ "relu": false,
+ "date": "2027-12-06"
+}

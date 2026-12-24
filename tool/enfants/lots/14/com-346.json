@@ -1,0 +1,58 @@
+{
+ "id": "com-346",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 415,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Ranger les mots : l'alphabet et le dictionnaire",
+ "badge": "Léo présente son cours",
+ "accroche": "Ranger les mots : l'alphabet et le dictionnaire",
+ "pages": [
+  {
+   "texte": "L'alphabet a 26 lettres, toujours dans le même ordre.",
+   "dessin": {
+    "type": "image",
+    "src": 415
+   }
+  },
+  {
+   "texte": "Le dictionnaire range les mots dans cet ordre : c'est l'ordre alphabétique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dictionnaire",
+     "ordre alphabétique",
+     "a",
+     "b"
+    ]
+   }
+  },
+  {
+   "texte": "Pour ranger ballon, chat et arbre, regarde la première lettre : arbre, ballon, chat.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a",
+     "b",
+     "c",
+     "a"
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 415,
+ "pays": "eg",
+ "relu": false,
+ "date": "2027-12-12"
+}

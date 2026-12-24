@@ -1,0 +1,45 @@
+{
+ "id": "com-454",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 243,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La boîte à mémoire",
+ "badge": "Mon jeu préféré",
+ "accroche": "Questions devant, réponses derrière",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La boîte à mémoire !",
+   "dessin": {
+    "type": "question",
+    "texte": "Questions devant, réponses derrière"
+   }
+  },
+  {
+   "texte": "Questions devant, réponses derrière. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La boîte à mémoire",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La boîte à mémoire",
+  "texte": "Questions devant, réponses derrière",
+  "kit": "palais-memoire",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 243,
+ "pays": "bj",
+ "relu": false,
+ "date": "2028-03-29"
+}

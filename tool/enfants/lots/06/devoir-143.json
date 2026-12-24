@@ -1,0 +1,124 @@
+{
+ "id": "devoir-143",
+ "serie": "devoir",
+ "lecon": 143,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Carré, rectangle et cercle",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Carré, rectangle et cercle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Carré, rectangle et cercle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 143,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le rectangle a 4 angles droits et ses côtés opposés ont la même longueur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 143
+   }
+  },
+  {
+   "texte": "Le carré a 4 angles droits et 4 côtés de même longueur : c'est un rectangle très spécial !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangle",
+     "4 angles droits",
+     "carré",
+     "4 côtés de même longueur"
+    ]
+   }
+  },
+  {
+   "texte": "Le triangle rectangle a un angle droit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangle",
+     "triangle rectangle"
+    ]
+   }
+  },
+  {
+   "texte": "Le cercle se trace avec un compas : on pique la pointe au centre et on tourne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cercle",
+     "compas",
+     "centre"
+    ]
+   }
+  },
+  {
+   "texte": "Tous les points du cercle sont à la même distance du centre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cercle",
+     "centre"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « compas » vient du latin et veut dire « mesurer avec le pas ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangle",
+     "4 angles droits",
+     "carré",
+     "triangle rectangle",
+     "cercle",
+     "compas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 143,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-23"
+}

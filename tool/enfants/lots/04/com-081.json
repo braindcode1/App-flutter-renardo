@@ -1,0 +1,54 @@
+{
+ "id": "com-081",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 503,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Les organes de la reproduction et les règles",
+ "badge": "Awa présente son cours",
+ "accroche": "Les organes de la reproduction et les règles",
+ "pages": [
+  {
+   "texte": "Pour parler du corps, on utilise les mots justes.",
+   "dessin": {
+    "type": "image",
+    "src": 503
+   }
+  },
+  {
+   "texte": "Chez la femme, les deux ovaires contiennent les ovules.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ovaires",
+     "ovules"
+    ]
+   }
+  },
+  {
+   "texte": "Des trompes les relient à l'utérus, où un bébé peut grandir.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trompes",
+     "utérus"
+    ]
+   }
+  },
+  {
+   "texte": "L'ovule est l'une des plus grosses cellules du corps humain :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 503,
+ "pays": "ye",
+ "relu": false,
+ "date": "2027-03-22"
+}

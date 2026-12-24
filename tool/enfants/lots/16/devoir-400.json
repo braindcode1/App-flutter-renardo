@@ -1,0 +1,153 @@
+{
+ "id": "devoir-400",
+ "serie": "devoir",
+ "lecon": 400,
+ "matiere": "contes",
+ "eleve": "jade",
+ "titre": "Les héros et leurs épreuves",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les héros et leurs épreuves",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les héros et leurs épreuves.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 400,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Le héros ou l'héroïne d'un conte doit souvent quitter sa maison pour réussir une mission : c'est la quête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 400
+   }
+  },
+  {
+   "texte": "Sur son chemin, il passe des épreuves : traverser une forêt sombre, répondre à une énigme, échapper à un ogre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "épreuves"
+    ]
+   }
+  },
+  {
+   "texte": "Souvent, les épreuves vont par trois, et la dernière est la plus difficile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "épreuves",
+     "trois"
+    ]
+   }
+  },
+  {
+   "texte": "Le héros rencontre des alliés qui l'aident, comme une fée ou un animal reconnaissant,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "héros",
+     "alliés"
+    ]
+   }
+  },
+  {
+   "texte": "et des ennemis qui veulent l'arrêter, comme un loup ou une sorcière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ennemis"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il reçoit un objet magique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "objet magique"
+    ]
+   }
+  },
+  {
+   "texte": "Le Petit Poucet, lui, réussit grâce à sa ruse : il sème des cailloux blancs pour retrouver son chemin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 400,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "un seul pas ferait près de trente kilomètres !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 400,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "héros",
+     "héroïne",
+     "quête",
+     "épreuves",
+     "trois",
+     "alliés"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 400,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-02-04"
+}

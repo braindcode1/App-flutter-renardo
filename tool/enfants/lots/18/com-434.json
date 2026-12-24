@@ -1,0 +1,47 @@
+{
+ "id": "com-434",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 127,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Tunisie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Tunisie !",
+ "pages": [
+  {
+   "texte": "Capitale : Tunis. On y parle : arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tn.webp",
+    "legende": "Tunisie"
+   }
+  },
+  {
+   "texte": "Ses villages bleus et blancs sont célèbres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tunis",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Couscous et bricks.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Couscous et bricks"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 127,
+ "pays": "tn",
+ "relu": false,
+ "date": "2028-03-09"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-003",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 511,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "L'eau gelée prend plus de place",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "L'eau gelée prend plus de place",
+ "pages": [
+  {
+   "texte": "Le hérisson verse de l'eau dans une bouteille en plastique, sans la remplir jusqu'en haut.",
+   "dessin": {
+    "type": "image",
+    "src": 511
+   }
+  },
+  {
+   "texte": "Il fait un trait au feutre pour marquer le niveau, puis il pèse la bouteille fermée.",
+   "dessin": {
+    "type": "image",
+    "src": 511,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une nuit au congélateur… Le lendemain, l'eau est devenue de la glace, et la glace dépasse le trait !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "glace"
+    ]
+   }
+  },
+  {
+   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 511,
+ "pays": "uy",
+ "relu": false,
+ "date": "2027-01-03"
+}

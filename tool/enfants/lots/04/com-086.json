@@ -1,0 +1,45 @@
+{
+ "id": "com-086",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 217,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La tablette du scribe",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un mot, son sens",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La tablette du scribe !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un mot, son sens"
+   }
+  },
+  {
+   "texte": "Un mot, son sens. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La tablette du scribe",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La tablette du scribe",
+  "texte": "Un mot, son sens",
+  "kit": "scribe",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 217,
+ "pays": "vn",
+ "relu": false,
+ "date": "2027-03-27"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "devoir-117",
+ "serie": "devoir",
+ "lecon": 117,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Synonymes, antonymes et mots à plusieurs sens",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Synonymes, antonymes et mots à plusieurs sens",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Synonymes, antonymes et mots à plusieurs sens.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 117,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Des synonymes ont un sens proche : content et joyeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 117
+   }
+  },
+  {
+   "texte": "Des antonymes ont un sens contraire : content et triste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "content",
+     "antonymes",
+     "content",
+     "triste"
+    ]
+   }
+  },
+  {
+   "texte": "Certains mots ont plusieurs sens : on dit qu'ils sont polysémiques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs sens",
+     "polysémiques"
+    ]
+   }
+  },
+  {
+   "texte": "Une souris, c'est un petit animal, mais aussi l'objet qui fait bouger la flèche sur l'écran.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "souris"
+    ]
+   }
+  },
+  {
+   "texte": "Une feuille pousse sur un arbre, ou se glisse dans un cahier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "feuille",
+     "re"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver le bon sens, on regarde le contexte, c'est-à-dire les mots autour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "contexte",
+     "re"
+    ]
+   }
+  },
+  {
+   "texte": "Les mots se construisent aussi avec un radical et des préfixes ou des suffixes : faire, refaire, défaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "radical",
+     "préfixes",
+     "suffixes",
+     "re"
+    ]
+   }
+  },
+  {
+   "texte": "En mathématiques, une « opération » est un calcul ; à l'hôpital,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "c'est une intervention du chirurgien : un mot change de sens selon la discipline.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 117,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "synonymes",
+     "content",
+     "joyeux",
+     "antonymes",
+     "triste",
+     "plusieurs sens"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 117,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-04-27"
+}

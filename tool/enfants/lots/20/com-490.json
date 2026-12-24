@@ -1,0 +1,47 @@
+{
+ "id": "com-490",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 505,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Gambie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Gambie !",
+ "pages": [
+  {
+   "texte": "Capitale : Banjul. On y parle : anglais, mandingue, wolof.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gm.webp",
+    "legende": "Gambie"
+   }
+  },
+  {
+   "texte": "Les griots racontent l'histoire en jouant de la kora.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Banjul",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Domoda, ragoût à l'arachide.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Domoda, ragoût"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 505,
+ "pays": "gm",
+ "relu": false,
+ "date": "2028-05-04"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-358",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 343,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Les cinq sens",
+ "badge": "Kenji présente son cours",
+ "accroche": "Les cinq sens",
+ "pages": [
+  {
+   "texte": "Ton corps a cinq sens pour découvrir le monde.",
+   "dessin": {
+    "type": "image",
+    "src": 343
+   }
+  },
+  {
+   "texte": "La vue, avec les yeux : tu vois le ballon arriver.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vue"
+    ]
+   }
+  },
+  {
+   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ouïe"
+    ]
+   }
+  },
+  {
+   "texte": "La peau est le plus grand organe du corps humain : c'est grâce à elle que tu peux toucher.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 343,
+ "pays": "lv",
+ "relu": false,
+ "date": "2027-12-24"
+}

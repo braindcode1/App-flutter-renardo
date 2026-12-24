@@ -1,0 +1,56 @@
+{
+ "id": "com-060",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 4,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "IA ou pas IA ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "IA ou pas IA ?",
+ "pages": [
+  {
+   "texte": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage",
+   "dessin": {
+    "type": "image",
+    "src": 4
+   }
+  },
+  {
+   "texte": "pour se déverrouiller, l'application qui propose la prochaine chanson,",
+   "dessin": {
+    "type": "image",
+    "src": 4,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "le correcteur qui souligne les fautes.",
+   "dessin": {
+    "type": "image",
+    "src": 4,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Une calculatrice ne se trompe pas en calcul, mais elle ne saura jamais te raconter une histoire.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 4,
+ "pays": "fi",
+ "relu": false,
+ "date": "2027-03-01"
+}

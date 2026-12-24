@@ -1,0 +1,54 @@
+{
+ "id": "com-242",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 560,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "L'intérêt général",
+ "badge": "Mei présente son cours",
+ "accroche": "L'intérêt général",
+ "pages": [
+  {
+   "texte": "Une commune a un terrain vide.",
+   "dessin": {
+    "type": "image",
+    "src": 560
+   }
+  },
+  {
+   "texte": "Un adolescent veut un terrain de sport, une voisine veut un parking, un commerçant veut un marché.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "terrain de sport",
+     "parking",
+     "marché"
+    ]
+   }
+  },
+  {
+   "texte": "Chacun pense d'abord à son intérêt personnel, et c'est normal.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "intérêt personnel"
+    ]
+   }
+  },
+  {
+   "texte": "Les musées, les bibliothèques publiques",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 560,
+ "pays": "ng",
+ "relu": false,
+ "date": "2027-08-30"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-124",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 546,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Je fabrique ma maquette",
+ "badge": "Aya présente son cours",
+ "accroche": "Je fabrique ma maquette",
+ "pages": [
+  {
+   "texte": "Une maquette est un objet en petit qui sert à montrer ou à tester une idée.",
+   "dessin": {
+    "type": "image",
+    "src": 546
+   }
+  },
+  {
+   "texte": "Pour fabriquer un pont en carton, on s'organise.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "organise"
+    ]
+   }
+  },
+  {
+   "texte": "1. On prépare le plan avec les mesures.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan"
+    ]
+   }
+  },
+  {
+   "texte": "Regarde un pont métallique ou une grue :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 546,
+ "pays": "tg",
+ "relu": false,
+ "date": "2027-05-04"
+}

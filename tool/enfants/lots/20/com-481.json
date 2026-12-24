@@ -1,0 +1,56 @@
+{
+ "id": "com-481",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 614,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Mon paysage sonore",
+ "badge": "Emma présente son cours",
+ "accroche": "Mon paysage sonore",
+ "pages": [
+  {
+   "texte": "Un paysage sonore, c'est l'ensemble des sons d'un lieu.",
+   "dessin": {
+    "type": "image",
+    "src": 614
+   }
+  },
+  {
+   "texte": "Au bord de la mer, on entend les vagues, le vent et les mouettes.",
+   "dessin": {
+    "type": "image",
+    "src": 614,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans une gare, des pas, des annonces et des trains.",
+   "dessin": {
+    "type": "image",
+    "src": 614,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 614,
+ "pays": "er",
+ "relu": false,
+ "date": "2028-04-25"
+}

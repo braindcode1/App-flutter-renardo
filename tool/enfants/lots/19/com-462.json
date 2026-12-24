@@ -1,0 +1,47 @@
+{
+ "id": "com-462",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 316,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Îles Salomon",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Îles Salomon !",
+ "pages": [
+  {
+   "texte": "Capitale : Honiara. On y parle : anglais, pijin.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sb.webp",
+    "legende": "Îles Salomon"
+   }
+  },
+  {
+   "texte": "On jouait de la flûte de Pan en orchestre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Honiara",
+     "Océanie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Poi, taro fermenté.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poi, taro fermenté"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 316,
+ "pays": "sb",
+ "relu": false,
+ "date": "2028-04-06"
+}

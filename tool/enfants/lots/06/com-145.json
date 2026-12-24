@@ -1,0 +1,62 @@
+{
+ "id": "com-145",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 376,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Les numéros d'urgence",
+ "badge": "Inès présente son cours",
+ "accroche": "Les numéros d'urgence",
+ "pages": [
+  {
+   "texte": "En cas d'urgence, on appelle des numéros gratuits :",
+   "dessin": {
+    "type": "image",
+    "src": 376
+   }
+  },
+  {
+   "texte": "le 15 pour le SAMU (un malaise, une blessure grave), le 17",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15",
+     "17"
+    ]
+   }
+  },
+  {
+   "texte": "pour la police ou la gendarmerie, le 18 pour les pompiers (un feu,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "18"
+    ]
+   }
+  },
+  {
+   "texte": "un accident) et le 112, le numéro d'urgence européen.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "112"
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 fonctionne dans tous les pays de l'Union européenne, depuis un téléphone fixe ou portable.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 376,
+ "pays": "kz",
+ "relu": false,
+ "date": "2027-05-25"
+}

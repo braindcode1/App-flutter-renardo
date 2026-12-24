@@ -1,0 +1,121 @@
+{
+ "id": "devoir-156",
+ "serie": "devoir",
+ "lecon": 156,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Litres et durées",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Litres et durées",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Litres et durées.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 156,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "La contenance, c'est la quantité de liquide qu'un récipient peut contenir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 156
+   }
+  },
+  {
+   "texte": "On la mesure en litres (L) : une grande bouteille d'eau contient 1 L ou 1,5 L.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "litres"
+    ]
+   }
+  },
+  {
+   "texte": "Les petites contenances s'expriment en centilitres (cL) : 1 L = 100 cL, et un verre contient environ 20 cL.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "contenance",
+     "litres",
+     "centilitres",
+     "1 L = 100 cL"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les durées : 1 h = 60 min, 1 min = 60 s.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1 h = 60 min",
+     "1 min = 60 s"
+    ]
+   }
+  },
+  {
+   "texte": "Si un film commence à 14 h 15 et dure 1 h 30, il finit à 15 h 45.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15 h 45"
+    ]
+   }
+  },
+  {
+   "texte": "Une baignoire pleine contient environ 150 litres d'eau.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "contenance",
+     "litres",
+     "centilitres",
+     "1 L = 100 cL",
+     "1 h = 60 min",
+     "1 min = 60 s"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 156,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-06-05"
+}

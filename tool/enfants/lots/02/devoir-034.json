@@ -1,0 +1,130 @@
+{
+ "id": "devoir-034",
+ "serie": "devoir",
+ "lecon": 34,
+ "matiere": "citoyennete",
+ "eleve": "noe",
+ "titre": "Qui décide dans mon pays ?",
+ "badge": "Mon devoir : Citoyenneté",
+ "accroche": "Qui décide dans mon pays ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Qui décide dans mon pays ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 34,
+    "legende": "Citoyenneté"
+   }
+  },
+  {
+   "texte": "La France est une République : ce sont les citoyens qui choisissent, par le vote, les personnes qui décident.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 34
+   }
+  },
+  {
+   "texte": "Dans chaque commune, les habitants élisent le conseil municipal pour 6 ans,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "conseil municipal"
+    ]
+   }
+  },
+  {
+   "texte": "et le conseil municipal élit le maire, qui travaille à la mairie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "conseil municipal",
+     "maire",
+     "mairie"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tout le pays, les citoyens élisent le président de la République",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République"
+    ]
+   }
+  },
+  {
+   "texte": "pour 5 ans : il travaille au palais de l'Élysée, à Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Élysée"
+    ]
+   }
+  },
+  {
+   "texte": "Ils élisent aussi 577 députés pour 5 ans, qui siègent à l'Assemblée nationale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "députés",
+     "Assemblée nationale"
+    ]
+   }
+  },
+  {
+   "texte": "À la mairie, on déclare les naissances, on se marie et on s'inscrit pour voter.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "conseil municipal",
+     "maire",
+     "mairie",
+     "Élysée",
+     "députés"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 34,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-02-03"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "com-495",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 618,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Le blues et le jazz",
+ "badge": "Tom présente son cours",
+ "accroche": "Le blues et le jazz",
+ "pages": [
+  {
+   "texte": "À la fin du XIXe siècle, dans le sud des États-Unis,",
+   "dessin": {
+    "type": "image",
+    "src": 618
+   }
+  },
+  {
+   "texte": "les descendants des Africains réduits en esclavage chantent leurs peines",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "esclavage"
+    ]
+   }
+  },
+  {
+   "texte": "et leurs espoirs : c'est le blues.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "blues"
+    ]
+   }
+  },
+  {
+   "texte": "Le saxophone a été inventé par un Belge, Adolphe Sax,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 618,
+ "pays": "sk",
+ "relu": false,
+ "date": "2028-05-09"
+}

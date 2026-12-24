@@ -1,0 +1,55 @@
+{
+ "id": "com-172",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 112,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Comprendre un texte documentaire",
+ "badge": "Léo présente son cours",
+ "accroche": "Comprendre un texte documentaire",
+ "pages": [
+  {
+   "texte": "Un texte documentaire donne des informations sur le monde.",
+   "dessin": {
+    "type": "image",
+    "src": 112
+   }
+  },
+  {
+   "texte": "Les titres, les sous-titres et les paragraphes aident à trouver ce qu'on cherche.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titres",
+     "sous-titres",
+     "paragraphes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on rencontre un mot inconnu, on cherche des indices.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot inconnu",
+     "indices"
+    ]
+   }
+  },
+  {
+   "texte": "Un animal qui mange de la viande est carnivore ; un animal",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 112,
+ "pays": "mv",
+ "relu": false,
+ "date": "2027-06-21"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "com-407",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 250,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Dire non au harcèlement",
+ "badge": "Fatou présente son cours",
+ "accroche": "Dire non au harcèlement",
+ "pages": [
+  {
+   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée :",
+   "dessin": {
+    "type": "image",
+    "src": 250
+   }
+  },
+  {
+   "texte": "moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
+   "dessin": {
+    "type": "image",
+    "src": 250,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur.",
+   "dessin": {
+    "type": "image",
+    "src": 250,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "En France, une journée nationale de lutte contre le",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 250,
+ "pays": "vu",
+ "relu": false,
+ "date": "2028-02-11"
+}

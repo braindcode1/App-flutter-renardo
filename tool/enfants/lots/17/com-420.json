@@ -1,0 +1,47 @@
+{
+ "id": "com-420",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 344,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Cap-Vert",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Cap-Vert !",
+ "pages": [
+  {
+   "texte": "Capitale : Praia. On y parle : portugais, créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cv.webp",
+    "legende": "Cap-Vert"
+   }
+  },
+  {
+   "texte": "La morna est une musique douce et nostalgique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Praia",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Cachupa, ragoût de maïs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Cachupa, ragoût de maïs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 344,
+ "pays": "cv",
+ "relu": false,
+ "date": "2028-02-24"
+}

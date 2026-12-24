@@ -1,0 +1,140 @@
+{
+ "id": "devoir-452",
+ "serie": "devoir",
+ "lecon": 452,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le nombre mystère",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le nombre mystère",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le nombre mystère.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une balance est en équilibre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452
+   }
+  },
+  {
+   "texte": "À gauche, il y a une boîte fermée et 17 billes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "7"
+    ]
+   }
+  },
+  {
+   "texte": "À droite, il y a 45 billes. On écrit : ? + 17 = 45.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "? + 17 = 45",
+     "7"
+    ]
+   }
+  },
+  {
+   "texte": "Que contient la boîte ? Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "45 - 17 = 28"
+    ]
+   }
+  },
+  {
+   "texte": "La boîte contient 28 billes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "28 billes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver un nombre mystère, on utilise l'opération inverse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "opération inverse"
+    ]
+   }
+  },
+  {
+   "texte": "L'inverse d'ajouter, c'est enlever.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le signe = est comme une balance : ce qui est à gauche doit valoir autant que ce qui est à droite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équilibre",
+     "? + 17 = 45",
+     "28 billes",
+     "opération inverse",
+     "7",
+     "23"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 452,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-03-27"
+}

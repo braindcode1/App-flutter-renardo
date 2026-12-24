@@ -1,0 +1,45 @@
+{
+ "id": "com-471",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 532,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le permis vélo",
+ "badge": "Mon jeu préféré",
+ "accroche": "Roule prudemment jusqu'au bout",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le permis vélo !",
+   "dessin": {
+    "type": "question",
+    "texte": "Roule prudemment jusqu'au bout"
+   }
+  },
+  {
+   "texte": "Roule prudemment jusqu'au bout. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le permis vélo",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le permis vélo",
+  "texte": "Roule prudemment jusqu'au bout",
+  "kit": "permis-velo",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 532,
+ "pays": "ye",
+ "relu": false,
+ "date": "2028-04-15"
+}

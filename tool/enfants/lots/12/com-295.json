@@ -1,0 +1,54 @@
+{
+ "id": "com-295",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 262,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Le portrait",
+ "badge": "Rayan présente son cours",
+ "accroche": "Le portrait",
+ "pages": [
+  {
+   "texte": "Un portrait est une œuvre qui représente une personne : son visage, et parfois tout son corps.",
+   "dessin": {
+    "type": "image",
+    "src": 262
+   }
+  },
+  {
+   "texte": "Le peintre observe la forme des yeux, du nez et de la bouche.",
+   "dessin": {
+    "type": "image",
+    "src": 262,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il observe aussi l'expression : joyeuse, triste ou sérieuse.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expression"
+    ]
+   }
+  },
+  {
+   "texte": "La Joconde n'est pas peinte sur une toile, mais sur un panneau de bois de peuplier.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 262,
+ "pays": "so",
+ "relu": false,
+ "date": "2027-10-22"
+}

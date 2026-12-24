@@ -1,0 +1,55 @@
+{
+ "id": "com-169",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 58,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les grands voyages",
+ "badge": "Hugo présente son cours",
+ "accroche": "Les grands voyages",
+ "pages": [
+  {
+   "texte": "Au XVe siècle, les Européens cherchent de nouvelles routes vers l'Asie pour acheter des épices.",
+   "dessin": {
+    "type": "image",
+    "src": 58
+   }
+  },
+  {
+   "texte": "Des inventions leur permettent d'aller au grand large : la caravelle, un bateau rapide, la boussole,",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grand large",
+     "caravelle",
+     "boussole"
+    ]
+   }
+  },
+  {
+   "texte": "qui indique le nord, l'astrolabe, qui aide à se repérer avec les étoiles, et de meilleures cartes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "astrolabe",
+     "cartes"
+    ]
+   }
+  },
+  {
+   "texte": "Magellan est mort pendant le voyage : seuls 18 marins environ,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 58,
+ "pays": "mz",
+ "relu": false,
+ "date": "2027-06-18"
+}

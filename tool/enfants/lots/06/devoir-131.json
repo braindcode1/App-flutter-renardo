@@ -1,0 +1,121 @@
+{
+ "id": "devoir-131",
+ "serie": "devoir",
+ "lecon": 131,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Mes premiers problèmes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Mes premiers problèmes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mes premiers problèmes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 131,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour résoudre un problème : 1. je lis l'histoire deux fois ; 2. je dessine",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 131
+   }
+  },
+  {
+   "texte": "ou je fais un schéma ; 3. je choisis le calcul ; 4. je réponds par une phrase.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "calcul",
+     "phrase"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : « Jan a 3 paquets de 20 biscuits. Combien a-t-il de",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 131,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "biscuits ? » Jan a trois fois vingt biscuits : 20 + 20 + 20 = 60.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "20 + 20 + 20 = 60"
+    ]
+   }
+  },
+  {
+   "texte": "Il a 60 biscuits. Le mot « fois » annonce la multiplication, que tu apprendras au CE1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 131,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les plus vieux problèmes de maths connus ont été écrits en Égypte il y a près de 4 000 ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lis",
+     "dessine",
+     "calcul",
+     "phrase",
+     "trois fois vingt"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 131,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-05-11"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "com-431",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 496,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La vie cachée du sol",
+ "badge": "Sofia présente son cours",
+ "accroche": "La vie cachée du sol",
+ "pages": [
+  {
+   "texte": "Sous tes pieds, le sol est plein de vie.",
+   "dessin": {
+    "type": "image",
+    "src": 496
+   }
+  },
+  {
+   "texte": "En surface, il y a une couche de feuilles mortes : la litière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "litière"
+    ]
+   }
+  },
+  {
+   "texte": "Dessous, la terre est sombre et humide.",
+   "dessin": {
+    "type": "image",
+    "src": 496,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 496,
+ "pays": "mc",
+ "relu": false,
+ "date": "2028-03-06"
+}

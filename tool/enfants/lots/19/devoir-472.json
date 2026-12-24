@@ -1,0 +1,156 @@
+{
+ "id": "devoir-472",
+ "serie": "devoir",
+ "lecon": 472,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Aires et volumes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Aires et volumes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Aires et volumes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 472,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "L'aire mesure une surface plate.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 472
+   }
+  },
+  {
+   "texte": "Pour un rectangle : longueur × largeur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 472,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un rectangle de 8 cm sur 5 cm a une aire de 8 × 5 = 40 cm².",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "8 × 5 = 40"
+    ]
+   }
+  },
+  {
+   "texte": "Le volume mesure la place occupée dans l'espace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "volume",
+     "dans l'espace"
+    ]
+   }
+  },
+  {
+   "texte": "Son unité est le centimètre cube : 1 cm³ est le volume d'un cube de 1 cm d'arête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "volume",
+     "centimètre cube",
+     "cm³"
+    ]
+   }
+  },
+  {
+   "texte": "Je remplis une boîte de 4 cm de long, 3 cm de large et 2 cm de haut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 472,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Sur le fond, je pose 4 × 3 = 12 cubes : c'est une couche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 3 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "Un cube de 10 cm d'arête contient 10 × 10 × 10 = 1 000 petits cubes de 1 cm³.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "On peut y verser exactement 1 litre d'eau.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 472,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aire",
+     "40 cm²",
+     "volume",
+     "dans l'espace",
+     "centimètre cube",
+     "12 cubes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 472,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-04-16"
+}

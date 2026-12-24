@@ -1,0 +1,154 @@
+{
+ "id": "devoir-243",
+ "serie": "devoir",
+ "lecon": 243,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Le drapeau tricolore et Marianne",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Le drapeau tricolore et Marianne",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le drapeau tricolore et Marianne.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 243,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Le drapeau tricolore est l'emblème de la France.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 243
+   }
+  },
+  {
+   "texte": "Il a trois bandes verticales de même largeur : bleu, blanc, rouge, le bleu étant du côté du mât.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bleu, blanc, rouge"
+    ]
+   }
+  },
+  {
+   "texte": "Il est né pendant la Révolution française : le bleu",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Révolution française"
+    ]
+   }
+  },
+  {
+   "texte": "et le rouge étaient les couleurs de Paris, le blanc celle du roi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 243,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On le voit flotter sur les mairies, les écoles et lors des cérémonies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 243,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Marianne est une femme qui représente la République.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Marianne",
+     "République"
+    ]
+   }
+  },
+  {
+   "texte": "Elle porte souvent un bonnet phrygien, un bonnet rouge qui symbolise la liberté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bonnet phrygien"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau européen a toujours douze étoiles :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "ce nombre ne change pas quand un nouveau pays entre dans l'Union européenne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 243,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "drapeau tricolore",
+     "bleu, blanc, rouge",
+     "Révolution française",
+     "Marianne",
+     "République",
+     "bonnet phrygien"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 243,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-31"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "devoir-350",
+ "serie": "devoir",
+ "lecon": 350,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Le sudoku des images",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Le sudoku des images",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le sudoku des images.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 350,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Un sudoku en images est une grille de 4 cases sur 4.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 350
+   }
+  },
+  {
+   "texte": "On utilise 4 images : un gland, une feuille, un champignon et une pomme de pin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pomme de pin"
+    ]
+   }
+  },
+  {
+   "texte": "La règle : chaque image apparaît une seule fois dans chaque ligne,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une seule fois",
+     "ligne"
+    ]
+   }
+  },
+  {
+   "texte": "dans chaque colonne et dans chaque carré de 4 cases.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "colonne",
+     "carré"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver une case vide, on regarde ce qui manque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "manque"
+    ]
+   }
+  },
+  {
+   "texte": "Si une ligne contient déjà un gland, une feuille et un champignon, la case vide est forcément une pomme de pin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ligne",
+     "pomme de pin"
+    ]
+   }
+  },
+  {
+   "texte": "On commence toujours par la ligne, la colonne ou le carré où il manque le moins d'images.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ligne",
+     "colonne",
+     "carré",
+     "manque"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « sudoku » vient du japonais.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Ce jeu de logique se résout sans faire aucun calcul.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 350,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sudoku",
+     "une seule fois",
+     "ligne",
+     "colonne",
+     "carré",
+     "manque"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 350,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-12-16"
+}

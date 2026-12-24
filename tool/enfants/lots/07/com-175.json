@@ -1,0 +1,47 @@
+{
+ "id": "com-175",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 92,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Dominique",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Dominique !",
+ "pages": [
+  {
+   "texte": "Capitale : Roseau. On y parle : anglais, créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-dm.webp",
+    "legende": "Dominique"
+   }
+  },
+  {
+   "texte": "Le peuple kalinago y vit toujours.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Roseau",
+     "Caraïbes"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Callaloo, soupe de feuilles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Callaloo, soupe"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 92,
+ "pays": "dm",
+ "relu": false,
+ "date": "2027-06-24"
+}

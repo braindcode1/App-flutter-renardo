@@ -1,0 +1,131 @@
+{
+ "id": "devoir-221",
+ "serie": "devoir",
+ "lecon": 221,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Ça flotte ou ça coule ?",
+ "badge": "Mon devoir : La matière",
+ "accroche": "Ça flotte ou ça coule ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ça flotte ou ça coule ?.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 221,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "Dans l'eau, certains objets flottent : ils restent à la surface.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 221
+   }
+  },
+  {
+   "texte": "D'autres coulent : ils tombent au fond.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "coulent"
+    ]
+   }
+  },
+  {
+   "texte": "Un bouchon en liège, une pomme, un morceau de bois flottent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flottent"
+    ]
+   }
+  },
+  {
+   "texte": "Une bille en verre, un caillou, une clé en métal coulent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "coulent"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : ce n'est pas seulement une question de taille !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 221,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Un gros tronc d'arbre flotte, alors qu'un petit caillou coule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 221,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "La glace flotte sur l'eau : c'est pour cela que les icebergs flottent sur la mer.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flottent",
+     "coulent",
+     "matériau",
+     "forme",
+     "barque",
+     "devine"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 221,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-08-09"
+}

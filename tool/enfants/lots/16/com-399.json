@@ -1,0 +1,47 @@
+{
+ "id": "com-399",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 358,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Afghanistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Afghanistan !",
+ "pages": [
+  {
+   "texte": "Capitale : Kaboul. On y parle : pachto, dari.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-af.webp",
+    "legende": "Afghanistan"
+   }
+  },
+  {
+   "texte": "Au Nouvel An, on fait voler des cerfs-volants.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Kaboul",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Kabuli palaw, riz aux carottes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Kabuli palaw,"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 358,
+ "pays": "af",
+ "relu": false,
+ "date": "2028-02-03"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-100",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 455,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le train de ma journée",
+ "badge": "Mon jeu préféré",
+ "accroche": "My day, in order",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le train de ma journée !",
+   "dessin": {
+    "type": "question",
+    "texte": "My day, in order"
+   }
+  },
+  {
+   "texte": "My day, in order. On y joue dès 9 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le train de ma journée",
+     "dès 9 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le train de ma journée",
+  "texte": "My day, in order",
+  "kit": "wagons-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 455,
+ "pays": "so",
+ "relu": false,
+ "date": "2027-04-10"
+}

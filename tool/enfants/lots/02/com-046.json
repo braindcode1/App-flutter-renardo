@@ -1,0 +1,53 @@
+{
+ "id": "com-046",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 525,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "L'eau, l'école, la santé : pas pareil partout",
+ "badge": "Nathan présente son cours",
+ "accroche": "L'eau, l'école, la santé : pas pareil partout",
+ "pages": [
+  {
+   "texte": "Pour bien vivre, tout le monde a besoin d'eau potable, d'une école et de soins.",
+   "dessin": {
+    "type": "image",
+    "src": 525
+   }
+  },
+  {
+   "texte": "Mais l'accès à ces besoins n'est pas le même partout.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "soins",
+     "accès"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau : dans beaucoup de pays, elle coule au robinet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "L'eau"
+    ]
+   }
+  },
+  {
+   "texte": "En 2024, environ une personne sur quatre dans le monde n'avait pas chez elle une eau vraiment sûre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 525,
+ "pays": "gy",
+ "relu": false,
+ "date": "2027-02-15"
+}

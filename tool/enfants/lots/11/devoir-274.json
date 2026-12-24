@@ -1,0 +1,151 @@
+{
+ "id": "devoir-274",
+ "serie": "devoir",
+ "lecon": 274,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "Les monuments : châteaux et cathédrales",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Les monuments : châteaux et cathédrales",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les monuments : châteaux et cathédrales.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 274,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 274
+   }
+  },
+  {
+   "texte": "un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "donjon",
+     "créneaux",
+     "pont-levis"
+    ]
+   }
+  },
+  {
+   "texte": "On bâtit aussi des églises. Les églises romanes ont des murs épais, de petites fenêtres et des arcs arrondis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "romanes"
+    ]
+   }
+  },
+  {
+   "texte": "Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut : leurs arcs sont brisés,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gothiques"
+    ]
+   }
+  },
+  {
+   "texte": "c'est-à-dire pointus, et de grandes fenêtres sont décorées de vitraux, des images en verre coloré.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vitraux"
+    ]
+   }
+  },
+  {
+   "texte": "À la Renaissance, les rois font construire des châteaux plus confortables,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Renaissance"
+    ]
+   }
+  },
+  {
+   "texte": "avec de grandes fenêtres et des jardins, comme Chambord, parmi les châteaux de la Loire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chambord"
+    ]
+   }
+  },
+  {
+   "texte": "Le château de Chambord possède un célèbre escalier à double révolution :",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "deux personnes peuvent monter et descendre en même temps sans jamais se croiser.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 274,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Moyen Âge",
+     "châteaux forts",
+     "donjon",
+     "créneaux",
+     "pont-levis",
+     "romanes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 274,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-10-01"
+}

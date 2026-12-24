@@ -1,0 +1,151 @@
+{
+ "id": "devoir-312",
+ "serie": "devoir",
+ "lecon": 312,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Du champ à l'assiette",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Du champ à l'assiette",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Du champ à l'assiette.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 312,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Nos aliments viennent de l'agriculture (blé, fruits, légumes), de l'élevage (lait, viande, œufs) et de la pêche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 312
+   }
+  },
+  {
+   "texte": "Le blé est récolté, puis moulu en farine, et le boulanger en fait du pain : c'est la transformation.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transformation"
+    ]
+   }
+  },
+  {
+   "texte": "Des camions, des trains et des bateaux transportent ensuite les produits jusqu'aux magasins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transportent"
+    ]
+   }
+  },
+  {
+   "texte": "Certains aliments viennent de loin : la banane ou le cacao poussent dans des pays chauds, ils sont importés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "importés"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres sont achetés directement à l'agriculteur, au marché",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 312,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "ou à la ferme : c'est un circuit court, avec moins de transport.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "circuit court"
+    ]
+   }
+  },
+  {
+   "texte": "Manger des fruits et des légumes de saison, produits près de chez soi, limite la pollution.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "saison"
+    ]
+   }
+  },
+  {
+   "texte": "Le cacao du chocolat ne pousse pas en France : il vient surtout d'Afrique de l'Ouest,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "et la Côte d'Ivoire en est le premier producteur au monde.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 312,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "agriculture",
+     "élevage",
+     "pêche",
+     "transformation",
+     "transportent",
+     "importés"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 312,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-11-08"
+}

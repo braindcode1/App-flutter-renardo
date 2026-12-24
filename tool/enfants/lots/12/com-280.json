@@ -1,0 +1,47 @@
+{
+ "id": "com-280",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 22,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Tanzanie",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Tanzanie !",
+ "pages": [
+  {
+   "texte": "Capitale : Dodoma. On y parle : swahili, anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tz.webp",
+    "legende": "Tanzanie"
+   }
+  },
+  {
+   "texte": "On chante « Hakuna matata » en swahili.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Dodoma",
+     "Afrique"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Ugali et poisson.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ugali et poisson"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 22,
+ "pays": "tz",
+ "relu": false,
+ "date": "2027-10-07"
+}

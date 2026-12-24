@@ -1,0 +1,53 @@
+{
+ "id": "com-024",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 43,
+ "matiere": "temps",
+ "eleve": "mei",
+ "titre": "Le calendrier",
+ "badge": "Mei présente son cours",
+ "accroche": "Le calendrier",
+ "pages": [
+  {
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "dessin": {
+    "type": "image",
+    "src": 43
+   }
+  },
+  {
+   "texte": "Une année a 12 mois, de janvier à décembre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "année",
+     "12 mois"
+    ]
+   }
+  },
+  {
+   "texte": "Un mois est fait de semaines.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "semaine"
+    ]
+   }
+  },
+  {
+   "texte": "Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 43,
+ "pays": "dm",
+ "relu": false,
+ "date": "2027-01-24"
+}

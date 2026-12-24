@@ -1,0 +1,45 @@
+{
+ "id": "com-398",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 537,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte romaine",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ave, petit savant !",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La cocotte romaine !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ave, petit savant !"
+   }
+  },
+  {
+   "texte": "Ave, petit savant ! On y joue dès 8 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La cocotte romaine",
+     "dès 8 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "La cocotte romaine",
+  "texte": "Ave, petit savant !",
+  "kit": "mosaique-romaine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 537,
+ "pays": "ls",
+ "relu": false,
+ "date": "2028-02-02"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-442",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 433,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "La poésie : jouer avec les sons et les mots",
+ "badge": "Léo présente son cours",
+ "accroche": "La poésie : jouer avec les sons et les mots",
+ "pages": [
+  {
+   "texte": "Un poème est souvent écrit en vers.",
+   "dessin": {
+    "type": "image",
+    "src": 433
+   }
+  },
+  {
+   "texte": "Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "strophe",
+     "quatrain",
+     "e"
+    ]
+   }
+  },
+  {
+   "texte": "Le rythme vient du nombre de syllabes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rythme",
+     "syllabes",
+     "e",
+     "re"
+    ]
+   }
+  },
+  {
+   "texte": "Un vers de douze syllabes s'appelle un alexandrin.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 433,
+ "pays": "fm",
+ "relu": false,
+ "date": "2028-03-17"
+}

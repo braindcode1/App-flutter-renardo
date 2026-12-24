@@ -1,0 +1,45 @@
+{
+ "id": "com-041",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 75,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les dominos de fruits",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un fruit, sa couleur dedans",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos de fruits !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un fruit, sa couleur dedans"
+   }
+  },
+  {
+   "texte": "Un fruit, sa couleur dedans. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Les dominos de fruits",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Les dominos de fruits",
+  "texte": "Un fruit, sa couleur dedans",
+  "kit": "fruits",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 75,
+ "pays": "mc",
+ "relu": false,
+ "date": "2027-02-10"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "com-453",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 436,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les temps du récit",
+ "badge": "Léo présente son cours",
+ "accroche": "Les temps du récit",
+ "pages": [
+  {
+   "texte": "Dans un récit au passé, deux temps travaillent ensemble.",
+   "dessin": {
+    "type": "image",
+    "src": 436
+   }
+  },
+  {
+   "texte": "L'imparfait peint le décor : ce qui dure ou se répète.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "imparfait",
+     "décor",
+     "a"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 436,
+ "pays": "lt",
+ "relu": false,
+ "date": "2028-03-28"
+}

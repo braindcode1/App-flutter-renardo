@@ -1,0 +1,45 @@
+{
+ "id": "com-415",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 203,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le chantier de la phrase",
+ "badge": "Mon jeu préféré",
+ "accroche": "Des briques, une phrase",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le chantier de la phrase !",
+   "dessin": {
+    "type": "question",
+    "texte": "Des briques, une phrase"
+   }
+  },
+  {
+   "texte": "Des briques, une phrase. On y joue dès 6 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le chantier de la phrase",
+     "dès 6 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le chantier de la phrase",
+  "texte": "Des briques, une phrase",
+  "kit": "chantier-phrase",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 203,
+ "pays": "sz",
+ "relu": false,
+ "date": "2028-02-19"
+}

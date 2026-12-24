@@ -1,0 +1,47 @@
+{
+ "id": "com-028",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 190,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Uruguay",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Uruguay !",
+ "pages": [
+  {
+   "texte": "Capitale : Montevideo. On y parle : espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-uy.webp",
+    "legende": "Uruguay"
+   }
+  },
+  {
+   "texte": "Il a gagné la première Coupe du monde de football.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Montevideo",
+     "Amérique du Sud"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Chivito, sandwich géant.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chivito, sandwich géant"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 190,
+ "pays": "uy",
+ "relu": false,
+ "date": "2027-01-28"
+}

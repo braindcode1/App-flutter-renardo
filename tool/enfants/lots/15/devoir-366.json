@@ -1,0 +1,154 @@
+{
+ "id": "devoir-366",
+ "serie": "devoir",
+ "lecon": 366,
+ "matiere": "apprendre",
+ "eleve": "ibrahim",
+ "titre": "Je demande de l'aide",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je demande de l'aide",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je demande de l'aide.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 366,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Quand je suis bloqué, j'essaie d'abord seul : je relis la consigne,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 366
+   }
+  },
+  {
+   "texte": "je regarde ma leçon, un exemple ou un affichage de la classe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 366,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si je reste bloqué, je demande de l'aide : ce n'est pas une honte, c'est une façon d'apprendre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "demande de l'aide"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux demander à la maîtresse ou au maître, à un camarade, ou à un adulte à la maison.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 366,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour être bien aidé, je dis précisément ce qui me bloque :",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "précisément"
+    ]
+   }
+  },
+  {
+   "texte": "« Je ne comprends pas ce mot » ou « Je ne sais pas par où commencer ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 366,
+    "zoom": [
+     30,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Je demande poliment et au bon moment.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poliment"
+    ]
+   }
+  },
+  {
+   "texte": "Les oies sauvages volent en V : chacune profite de l'air soulevé par celle de devant,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "et elles se relaient à la tête du groupe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 366,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "seul",
+     "demande de l'aide",
+     "précisément",
+     "poliment",
+     "remercie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 366,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2028-01-01"
+}

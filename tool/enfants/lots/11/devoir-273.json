@@ -1,0 +1,152 @@
+{
+ "id": "devoir-273",
+ "serie": "devoir",
+ "lecon": 273,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "Les sculptures",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Les sculptures",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les sculptures.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 273,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Une sculpture est une œuvre en volume : elle a une hauteur, une largeur et une épaisseur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 273
+   }
+  },
+  {
+   "texte": "Si on peut tourner autour, c'est une ronde-bosse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ronde-bosse"
+    ]
+   }
+  },
+  {
+   "texte": "Si elle reste attachée à un mur, c'est un bas-relief.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bas-relief"
+    ]
+   }
+  },
+  {
+   "texte": "Le sculpteur peut tailler : il enlève de la matière dans la pierre, le marbre ou le bois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tailler"
+    ]
+   }
+  },
+  {
+   "texte": "Il peut modeler : il façonne de l'argile avec ses mains.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "modeler"
+    ]
+   }
+  },
+  {
+   "texte": "Il peut aussi mouler : il verse du métal fondu, comme le bronze, dans un moule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mouler",
+     "bronze"
+    ]
+   }
+  },
+  {
+   "texte": "Exemples célèbres : la Vénus de Milo, en marbre, au musée du Louvre, et Le Penseur d'Auguste Rodin, en bronze.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bronze",
+     "Vénus de Milo",
+     "Le Penseur"
+    ]
+   }
+  },
+  {
+   "texte": "La statue de la Liberté, à New York, a été imaginée par le sculpteur français Bartholdi,",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "et sa structure intérieure a été conçue par Gustave Eiffel.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "image",
+    "src": 273,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sculpture",
+     "volume",
+     "ronde-bosse",
+     "bas-relief",
+     "tailler",
+     "modeler"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 273,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-09-30"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "com-152",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 528,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "La France des outre-mer",
+ "badge": "Nathan présente son cours",
+ "accroche": "La France des outre-mer",
+ "pages": [
+  {
+   "texte": "La France ne se trouve pas seulement en Europe.",
+   "dessin": {
+    "type": "image",
+    "src": 528
+   }
+  },
+  {
+   "texte": "Les outre-mer sont des territoires français situés loin de l'Hexagone, dans plusieurs océans.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "outre-mer"
+    ]
+   }
+  },
+  {
+   "texte": "La plus longue frontière terrestre de la France n'est pas en Europe :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 528,
+ "pays": "py",
+ "relu": false,
+ "date": "2027-06-01"
+}

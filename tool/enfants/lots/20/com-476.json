@@ -1,0 +1,47 @@
+{
+ "id": "com-476",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 99,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Tadjikistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Direction : Tadjikistan !",
+ "pages": [
+  {
+   "texte": "Capitale : Douchanbé. On y parle : tadjik.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tj.webp",
+    "legende": "Tadjikistan"
+   }
+  },
+  {
+   "texte": "Ses broderies suzani sont célèbres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Douchanbé",
+     "Asie"
+    ]
+   }
+  },
+  {
+   "texte": "À table ! Qurutob, pain au yaourt.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Qurutob, pain au yaourt"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai globe-trotteur !"
+ },
+ "carte": 99,
+ "pays": "tj",
+ "relu": false,
+ "date": "2028-04-20"
+}

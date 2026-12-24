@@ -1,0 +1,44 @@
+{
+ "id": "com-367",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 208,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le trajet des aliments : la digestion",
+ "badge": "Sofia présente son cours",
+ "accroche": "Le trajet des aliments : la digestion",
+ "pages": [
+  {
+   "texte": "La digestion transforme les aliments en tout petits morceaux utiles à ton corps.",
+   "dessin": {
+    "type": "image",
+    "src": 208
+   }
+  },
+  {
+   "texte": "Tout commence dans la bouche : les dents broient et la salive mouille la nourriture.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bouche",
+     "salive"
+    ]
+   }
+  },
+  {
+   "texte": "On peut avaler même la tête en bas : les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 208,
+ "pays": "mv",
+ "relu": false,
+ "date": "2028-01-02"
+}

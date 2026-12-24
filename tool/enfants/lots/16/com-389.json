@@ -1,0 +1,44 @@
+{
+ "id": "com-389",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 289,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Les engrenages",
+ "badge": "Malik présente son cours",
+ "accroche": "Les engrenages",
+ "pages": [
+  {
+   "texte": "Un engrenage, ce sont au moins deux roues dentées dont les dents s'emboîtent.",
+   "dessin": {
+    "type": "image",
+    "src": 289
+   }
+  },
+  {
+   "texte": "Quand une roue tourne, elle entraîne l'autre, qui tourne dans le sens inverse.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sens inverse",
+     "un"
+    ]
+   }
+  },
+  {
+   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 289,
+ "pays": "sm",
+ "relu": false,
+ "date": "2028-01-24"
+}

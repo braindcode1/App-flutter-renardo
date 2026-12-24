@@ -1,0 +1,146 @@
+{
+ "id": "devoir-086",
+ "serie": "devoir",
+ "lecon": 86,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "La chenille qui avait toujours faim",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "La chenille qui avait toujours faim",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La chenille qui avait toujours faim.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 86,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Dans l'album The Very Hungry Caterpillar d'Eric Carle,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 86
+   }
+  },
+  {
+   "texte": "une petite chenille mange chaque jour un peu plus : On Monday,",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "he ate through one apple (lundi, il a mangé une pomme de part en part),",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 86,
+    "zoom": [
+     50,
+     70
+    ]
+   }
+  },
+  {
+   "texte": "but he was still hungry (mais il avait encore faim).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "but he was still hungry",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "On Tuesday (mardi) : two pears (deux poires).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "On Tuesday",
+     "two pears",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "On Wednesday (mercredi) : three plums (trois prunes).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "On Wednesday",
+     "three plums",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "On Thursday (jeudi) : four strawberries (quatre fraises).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "On Thursday",
+     "four strawberries",
+     "s"
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, les jours de la semaine finissent tous par day, qui veut dire « jour » : Monday, Tuesday, Friday…",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Le savais-tu ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "but he was still hungry",
+     "On Tuesday",
+     "two pears",
+     "On Wednesday",
+     "three plums",
+     "On Thursday"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 86,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "date": "2027-03-27"
+}

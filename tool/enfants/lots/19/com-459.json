@@ -1,0 +1,55 @@
+{
+ "id": "com-459",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 307,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Où vivent les habitants de la France ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Où vivent les habitants de la France ?",
+ "pages": [
+  {
+   "texte": "La France compte environ 68 millions d'habitants.",
+   "dessin": {
+    "type": "image",
+    "src": 307
+   }
+  },
+  {
+   "texte": "Ils ne sont pas répartis de la même façon partout.",
+   "dessin": {
+    "type": "image",
+    "src": 307,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La plupart vivent en ville : on dit que la population est surtout urbaine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en ville",
+     "urbaine"
+    ]
+   }
+  },
+  {
+   "texte": "La France compte près de 35 000 communes :",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 307,
+ "pays": "gm",
+ "relu": false,
+ "date": "2028-04-03"
+}

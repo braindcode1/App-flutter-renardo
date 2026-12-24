@@ -1,0 +1,45 @@
+{
+ "id": "com-090",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 285,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le temple grec",
+ "badge": "Mon jeu préféré",
+ "accroche": "Bâtis ton Parthénon",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le temple grec !",
+   "dessin": {
+    "type": "question",
+    "texte": "Bâtis ton Parthénon"
+   }
+  },
+  {
+   "texte": "Bâtis ton Parthénon. On y joue dès 11 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le temple grec",
+     "dès 11 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le temple grec",
+  "texte": "Bâtis ton Parthénon",
+  "kit": "oppidum",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 285,
+ "pays": "ro",
+ "relu": false,
+ "date": "2027-03-31"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "com-227",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 97,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "I love swimming : mes loisirs et mon avis",
+ "badge": "Emma présente son cours",
+ "accroche": "I love swimming : mes loisirs et mon avis",
+ "pages": [
+  {
+   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager),",
+   "dessin": {
+    "type": "image",
+    "src": 97
+   }
+  },
+  {
+   "texte": "I really like music. (j'aime beaucoup la musique),",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I really like music."
+    ]
+   }
+  },
+  {
+   "texte": "I like football. (j'aime le foot), I don't like rugby. (je n'aime pas le rugby).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I like football.",
+     "I don't like rugby."
+    ]
+   }
+  },
+  {
+   "texte": "Le football se dit football en Angleterre,",
+   "dessin": {
+    "type": "question",
+    "texte": "Tu le savais ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé est super clair !"
+ },
+ "carte": 97,
+ "pays": "mg",
+ "relu": false,
+ "date": "2027-08-15"
+}

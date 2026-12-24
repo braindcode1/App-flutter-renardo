@@ -1,0 +1,45 @@
+{
+ "id": "com-058",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 364,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le memory des drapeaux",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un drapeau, un pays",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des drapeaux !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un drapeau, un pays"
+   }
+  },
+  {
+   "texte": "Un drapeau, un pays. On y joue dès 7 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le memory des drapeaux",
+     "dès 7 ans"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'y joue avec Riko !",
+  "titre": "Le memory des drapeaux",
+  "texte": "Un drapeau, un pays",
+  "kit": "drapeaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu apprends en jouant !"
+ },
+ "carte": 364,
+ "pays": "ps",
+ "relu": false,
+ "date": "2027-02-27"
+}
