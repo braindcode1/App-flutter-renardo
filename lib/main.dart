@@ -112,6 +112,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
                     pages: pagesAccueil,
                     progres: widget.progres,
                     demanderSurnom: true,
+                    creerAvatar: true,
                     // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)
                     onFini: () async {
                       await widget.progres.demanderVisite();

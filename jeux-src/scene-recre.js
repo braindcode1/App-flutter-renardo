@@ -143,7 +143,7 @@ function foot() {
     tir = plonge = null; vol = 0; etape = 'choix'; cible.visible = false; b.position.set(0, 0.13, 0);
     const T = perso[tireur()], G = perso[gardien()];
     T.groupe.position.set(-0.42, 0, 0.75); T.groupe.rotation.set(0, PI - 0.25, 0); G.groupe.position.set(0, 0, Z + 0.25); G.groupe.rotation.set(0, 0, 0); T.pilote.lancer(REPOS, true); G.pilote.lancer(REPOS, true);
-    if (vueGardien()) regarder(0, 3.7, Z - 3.6, 0, 0.35, -1.6); else regarder(1.1, 1.9, 4.6, 0, 0.8, Z);
+    if (vueGardien()) regarder(0, 3.7, Z - 3.6, 0, 0.35, -1.6); else regarder(0.6, 2.35, 5.3, 0, 0.75, Z);
     toile.visible = !vueGardien(); afficher(tireur());
     if (mode === 'deux') { texte(`${noms[gardien()]}, choisis ton côté en secret !`); boutons([['Gauche', -1.5], ['Milieu', 0], ['Droite', 1.5]].map(([t, x]) => [t, () => { plonger(x); boutons(); texte(`${noms[tireur()]}, touche le but pour tirer !`); }])); }
     else if (ici(tireur())) texte('Touche le but, là où tu veux tirer !');
@@ -172,7 +172,7 @@ function foot() {
         b.position.set(tir.x * k, 0.13 + (tir.y - 0.13) * k + 0.35 * sin(k * PI), (Z + 0.1) * k); b.rotation.x -= dt * 14;
         if (k >= 1) arrivee();
       }
-      if (etape === 'vol' || etape === 'fin') { const c = plonge ?? 0; G.position.x += (c - G.position.x) * min(1, dt * 7); const s = borne((c - G.position.x) * 1.1 + c * 0.28, -1.1, 1.1); G.rotation.z += (-s - G.rotation.z) * min(1, dt * 8); G.position.y = 0; }
+      if (etape === 'vol' || etape === 'fin') { const c = plonge ?? 0; G.position.x += (c - G.position.x) * min(1, dt * 7); const s = borne((c - G.position.x) * 1.1 + c * 0.28, -1.1, 1.1); G.rotation.z += (-s - G.rotation.z) * min(1, dt * 8); G.position.y = 0; if (vueGardien()) oeil.x = vise.x = G.position.x * 0.75; }
     },
     appui(e) {
       if (vueGardien()) { if (etape === 'choix' && mode === 'solo') return; const p = touche(e, [0, 0, 1], Z); if (p && plonge === null && etape !== 'fin') { plonger(p.x); emettre({ k: 'plonge', x: p.x }); if (mode === 'ligne' && !tir) texte('Et maintenant, le tir…'); } return; }
@@ -286,6 +286,7 @@ function echanges(genre) {
         const d = cible[i] - x[i], v = ordi(i) ? (loin ? 4.4 : 2.6) : 14; x[i] += borne(d, -v * dt, v * dt) * (ordi(i) ? 1 : min(1, dt * 18 + 0.25)); elan[i] *= 1 - min(1, dt * 3.5);
         const g = perso[i].groupe; g.position.set(x[i], 0, S(i) * t.Z); g.rotation.set(0, i ? 0 : PI, borne(-d * 0.25 * S(i) * S(i), -0.18, 0.18));
       }
+      if (loin && mode !== 'deux') oeil.x = vise.x = x[moi] * 0.6; // sur un téléphone, le court est plus large que l'écran : la caméra suit le joueur
       if (etape === 'service' || etape === 'elan') { b.position.set(x[sert] + S(sert) * t.portee * 0.35, t.frappe + 0.04 * sin(performance.now() / 180), S(sert) * t.Z * 0.96 - S(sert) * 0.1); marque.visible = false; }
       if (vol) {
         vol.u += dt / vol.T; const p = balle(t, vol.i, vol.xa, vol.xb, min(vol.u, 1)), r = 1 - vol.i; b.position.set(p.x, p.y, p.z); if (vol.u > 1) { b.position.z -= S(vol.i) * (vol.u - 1) * t.Z; b.position.y = max(t.balle, p.y - (vol.u - 1) * 2); }
@@ -309,7 +310,7 @@ function echanges(genre) {
     recu(m) { const lui = 1 - moi; if (m.k === 'x') cible[lui] = borne(m.x, -t.marge, t.marge); if (m.k === 'frappe' && etape !== 'point' && (vol ? vol.i === moi : sert === lui)) envol(lui, borne(m.a, -t.marge * 1.6, t.marge * 1.6), borne(m.b, -t.l, t.l), borne(m.T, t.temps[1], t.temps[0])); if (m.k === 'rate' && vol?.i === moi) perdu(lui); },
     manche: () => nm, etat: () => ({ etape, sert, x: [...x], vol: vol && { i: vol.i, u: vol.u, xc: vol.xc }, echange }),
   };
-  function suivre(i, e) { const p = touche(e, [0, 0, 1], S(i) * t.Z * 0.8); if (!p) return; const v = borne(p.x * 1.15, -t.marge, t.marge); elan[i] = borne(elan[i] + (v - cible[i]) * (loin ? 0.9 : 2), -1, 1); cible[i] = v; }
+  function suivre(i, e) { const p = touche(e, [0, 0, 1], S(i) * t.Z * 0.8); if (!p) return; const v = borne((p.x - (loin && mode !== 'deux' ? camera.position.x : 0)) * 1.15, -t.marge, t.marge); elan[i] = borne(elan[i] + (v - cible[i]) * (loin ? 0.9 : 2), -1, 1); cible[i] = v; }
 }
 
 // ---------- la cour, pour discuter

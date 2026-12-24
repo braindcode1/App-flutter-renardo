@@ -86,10 +86,10 @@ void main() {
         await expectLater(find.byType(RenardeauApp), matchesGoldenFile('../build/premiere/$taille-$nom.png'));
       }
 
-      for (demo = 0; demo <= pagesAccueil.length;) {
+      for (demo = 0; demo <= pagesAccueil.length + pagesAvatar.length;) {
         await t.pumpAndSettle();
         await photo('page-$demo');
-        if (demo++ == pagesAccueil.length) SceneWeb.rendu = null;
+        if (demo++ == pagesAccueil.length + pagesAvatar.length) SceneWeb.rendu = null;
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }

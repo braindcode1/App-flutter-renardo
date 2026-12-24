@@ -128,32 +128,56 @@ class CarteAvatar extends StatelessWidget {
   final int amis;
   final ui.Image? photo;
 
+  static const _dore = LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFFFFE9A8), Color(0xFFF2B33D), Color(0xFFB9770E), Color(0xFFFFD873), Color(0xFFC98A17)], stops: [0, .28, .5, .74, 1]);
+
   @override
   Widget build(BuildContext context) {
-    final couleur = pulls[tenue.pull].couleur;
+    final objets = tenue.accessoires.length;
+    Widget puce(IconData icone, String texte) => Container(
+          padding: const EdgeInsets.fromLTRB(8, 4, 11, 4),
+          decoration: BoxDecoration(color: Colors.white.withValues(alpha: .16), borderRadius: BorderRadius.circular(20)),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            Icon(icone, size: 17, color: Couleurs.or),
+            const SizedBox(width: 5),
+            Text(texte, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13, height: 1.2)),
+          ]),
+        );
     return Container(
-      width: 270,
-      height: 400,
-      padding: const EdgeInsets.all(10),
-      decoration: BoxDecoration(borderRadius: BorderRadius.circular(26), gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [couleur, Color.lerp(couleur, Couleurs.encre, .35)!])),
+      width: 290,
+      height: 440,
+      padding: const EdgeInsets.all(8),
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(30), gradient: _dore, boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 16, offset: Offset(0, 6))]),
       child: Container(
         clipBehavior: Clip.antiAlias,
-        decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(18)),
-        child: Column(children: [
-          const SizedBox(height: 8),
-          Text('MON AVATAR', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, letterSpacing: 2, color: Color.lerp(couleur, Couleurs.encre, .45))),
-          Expanded(
-            child: Container(
-              width: double.infinity,
-              margin: const EdgeInsets.fromLTRB(10, 4, 10, 6),
-              padding: const EdgeInsets.only(top: 6),
-              decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [const Color(0xFFBFE6FF), Color.lerp(couleur, Colors.white, .65)!])),
-              child: photo == null ? Image.asset(eleve.image, fit: BoxFit.contain) : RawImage(image: photo, fit: BoxFit.contain, filterQuality: FilterQuality.medium),
-            ),
+        decoration: BoxDecoration(color: const Color(0xFF2B2160), borderRadius: BorderRadius.circular(23)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          SizedBox(
+            height: 328,
+            child: Stack(alignment: Alignment.topCenter, children: [
+              const Positioned.fill(child: Image(image: AssetImage('assets/jeux/images/fond-carte.webp'), fit: BoxFit.cover)),
+              // les pieds sur le podium
+              Positioned(top: 34, height: 246, child: photo == null ? Image.asset(eleve.image, fit: BoxFit.contain) : RawImage(image: photo, fit: BoxFit.contain, filterQuality: FilterQuality.medium)),
+              Positioned(
+                top: 10,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 3),
+                  decoration: BoxDecoration(gradient: _dore, borderRadius: BorderRadius.circular(20)),
+                  child: const Text('MON AVATAR', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, height: 1.3, letterSpacing: 2, color: Couleurs.encre)),
+                ),
+              ),
+            ]),
           ),
-          Text(eleve.nom, style: Theme.of(context).textTheme.headlineSmall),
-          Text(amis == 0 ? 'Élève de L\'école de Riko' : '$amis ${amis > 1 ? 'copains' : 'copain'} à l\'école', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
-          const SizedBox(height: 10),
+          Container(height: 4, decoration: const BoxDecoration(gradient: _dore)),
+          Expanded(
+            child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Text(eleve.nom, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.1, color: Colors.white)),
+              const SizedBox(height: 6),
+              Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                puce(amis == 0 ? Icons.school_rounded : Icons.favorite_rounded, amis == 0 ? 'L\'école de Riko' : '$amis ${amis > 1 ? 'copains' : 'copain'}'),
+                if (objets > 0) ...[const SizedBox(width: 8), puce(Icons.checkroom_rounded, '$objets ${objets > 1 ? 'accessoires' : 'accessoire'}')],
+              ]),
+            ]),
+          ),
         ]),
       ),
     );

@@ -10,6 +10,15 @@ const jeuxRecre = <({String id, String nom, String regle})>[
   (id: 'billes', nom: 'Billes', regle: 'Sors les billes du rond'),
 ];
 
+/// Comment on joue : la phrase dite par la voix `jeu-recre-<id>` et par la vidéo `tuto-recre-<id>`.
+const reglesRecre = {
+  'foot': 'Le foot ! Touche le but, là où tu veux tirer. Quand tu es gardien, touche le côté où va le ballon.',
+  'basket': 'Le basket ! Regarde bien la barre qui monte et qui descend. Lance le ballon quand elle est dans le vert.',
+  'pingpong': "Le ping-pong ! Touche l'écran pour servir. Puis glisse ton doigt pour suivre la balle : ta raquette frappe toute seule.",
+  'tennis': "Le tennis ! Touche l'écran pour servir, puis cours vers le rond jaune en glissant ton doigt. Le premier à cinq points gagne.",
+  'billes': 'Les billes ! Tire ta grosse bille en arrière, vise bien, puis lâche. Chaque bille sortie du rond te donne un point.',
+};
+
 /// Seul contre un copain de la classe, à deux sur ce téléphone, ou chacun sur le sien.
 enum ModeRecre { solo, deux, ligne }
 

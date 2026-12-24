@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/personnages.dart';
+import 'package:renardeau/data/eleves.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/ecrans/activite.dart';
@@ -229,7 +230,7 @@ void main() {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesAccueil, ...pagesCreerJeu, ...pagesCartes]) {
+      for (final p in [...pagesAccueil, ...pagesAvatar, ...pagesCreerJeu, ...pagesCartes]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
       for (final e in [...etapesVisite, ...etapesVisiteCours(quiz: true), ...etapesVisiteCours(quiz: false)]) {
@@ -349,12 +350,16 @@ void main() {
   group('écrans', () {
     testWidgets('première ouverture : présentation, surnom, visite des vrais boutons, puis accueil', (t) async {
       telephone(t);
+      addTearDown(() {
+        Equipe.guide.value = 'riko';
+        Equipe.tenues.value = const {};
+      });
       final p = await progresAvec({});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
       expect(find.text(pagesAccueil.first.texte), findsOneWidget);
-      for (var i = 0; i < pagesAccueil.length; i++) {
+      for (var i = 0; i < pagesAccueil.length + pagesAvatar.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }
@@ -383,8 +388,48 @@ void main() {
       }
       expect(bulle, findsNothing);
       expect(p.visite, isFalse);
+      // la page est revenue en haut
       expect(find.text('Bonjour Zorro\u00a0!'), findsOneWidget);
+      await t.scrollUntilVisible(find.byKey(const Key('jouer')), 200, scrollable: find.byType(Scrollable).first);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    testWidgets('première ouverture : l\'enfant construit son avatar, et le garde', (t) async {
+      telephone(t);
+      addTearDown(() {
+        Equipe.guide.value = 'riko';
+        Equipe.tenues.value = const {};
+      });
+      final p = await progresAvec({});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      for (var i = 0; i < pagesAccueil.length; i++) {
+        await t.tap(find.byKey(const Key('suivant')));
+        await t.pumpAndSettle();
+      }
+      expect(find.text(pagesAvatar[0].titre), findsOneWidget);
+      expect(find.byKey(const Key('podium-avatar')), findsNothing);
+      await t.tap(find.byKey(const Key('visage-awa')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('podium-avatar')), findsOneWidget);
+      expect(Equipe.guide.value, 'awa');
+      await t.tap(find.byKey(const Key('suivant')));
+      await t.pumpAndSettle();
+      expect(find.text(pagesAvatar[1].titre), findsOneWidget);
+      await t.tap(find.byKey(const Key('creer-pull-0')));
+      await t.tap(find.byKey(const Key('creer-tete-bonnet')));
+      await t.pumpAndSettle();
+      final awa = eleves.firstWhere((e) => e.id == 'awa');
+      expect(Equipe.tenue(awa).pull, 0);
+      expect(Equipe.tenue(awa).accessoires['tete']?.id, 'bonnet');
+      // un second appui l'enlève
+      await t.tap(find.byKey(const Key('creer-tete-bonnet')));
+      await t.pumpAndSettle();
+      expect(Equipe.tenue(awa).accessoires, isEmpty);
+      // l'application le retrouve à la prochaine ouverture
+      Equipe.guide.value = 'riko';
+      Equipe.lire(p);
+      expect(Equipe.guide.value, 'awa');
+      expect(Equipe.tenue(awa).pull, 0);
     });
 
     testWidgets('présentation et visite : le doigt tourne les pages, un bouton revient en arrière', (t) async {

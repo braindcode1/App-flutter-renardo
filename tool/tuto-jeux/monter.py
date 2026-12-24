@@ -41,7 +41,17 @@ def jeux():
         yield m[1], dict(titre=s[0], accroche=s[1], regle=s[2], pose=m[5], couleur='#' + COUL[m[6]], activite=m[8] and int(m[8]))
 
 
+def recre():
+    """Les jeux de la récré : toujours ouverts, sans cours ni icône de catalogue."""
+    voix = json.loads((R / 'assets/voix/index.json').read_text())
+    teintes = dict(re.findall(r"'(\w+)': (?:const )?Color\(0xFF(\w{6})\)", re.search(r'_teintes = \{(.*?)\};', (R / 'lib/ecrans/recre.dart').read_text())[1])) | {'pingpong': COUL['bleu'], 'billes': COUL['violet']}
+    for i, nom, regle in re.findall(r"\(id: '(\w+)', nom: '([^']+)', regle: '([^']+)'\)", (R / 'lib/jeux/recre.dart').read_text()):
+        yield f'recre-{i}', dict(titre=nom, accroche=regle, regle=voix[f'jeu-recre-{i}'].split('! ', 1)[1], pose='', couleur='#' + teintes[i], activite=None)
+
+
 def musique(j):
+    if j.startswith('recre-'):
+        return R / 'assets/musique/action.mp3'
     if j in re.search(r'jeuxSansMusique = \{(.*?)\}', CAT)[1]:
         return None
     for nom, bloc in re.findall(r"^  '([\w/-]+)': \{(.*?)\}", CAT, re.S | re.M):
@@ -70,6 +80,14 @@ def sons_du_jeu(film, T, voix, sortie):
     piste = np.zeros(int(T * H) + 1, np.float32)
     n = film['images'] / 20
     for s in film['musique']:
+        if 'f' in s:  # un petit son fabriqué par la page de la récré : la note glisse de f à vers, et s'éteint
+            t = np.arange(int(s['d'] * H)) / H
+            phase = np.cumsum(s['f'] * (s['vers'] / s['f']) ** (t / s['d'])) / H % 1
+            v = {'sine': np.sin(2 * np.pi * phase), 'triangle': 4 * np.abs(phase - .5) - 1, 'square': np.where(phase < .5, 1., -1.)}[s['type']] * s['vol'] * (.001 / s['vol']) ** (t / s['d'])
+            a = int((INTRO + s['t']) * H)
+            if s['t'] >= 0 and s['t'] + s['d'] < n:
+                piste[a:a + len(v)] += v[:len(piste) - a]
+            continue
         o = onde(s['nom'])
         duree_o = len(o) / H / s['taux']
         a = max(0, s['t'])
@@ -104,7 +122,9 @@ def sons_du_jeu(film, T, voix, sortie):
 TYPES = {a['num']: a['type'] for a in json.loads((R / 'assets/data/ia-enfants.json').read_text())['activites']}
 
 
-def ouvrir(j):
+def ouvrir(j, i=''):
+    if i.startswith('recre-'):
+        return 'Toujours ouvert : c’est la récré !'
     if not j['activite']:
         return 'Fais tes activités pour débloquer le jeu.'
     return f"Fais le cours et {'le quiz' if TYPES[j['activite']] == 'vraifaux' else 'l’activité'} pour débloquer le jeu."
@@ -113,18 +133,20 @@ def ouvrir(j):
 def page(j, i, vue, phrases, actif):
     e = lambda x: html.escape(re.sub(r' ([?!:;»%€])', '\u00a0\\1', x).replace('« ', '«\u00a0'))
     a = lambda p: (R / 'assets' / p).as_uri()
-    icone = R / f'assets/jeux/icones/icone-{i}.webp'
+    rec = i.startswith('recre-') and i[6:]
+    icone = R / (f'assets/jeux/images/icone-{rec}.webp' if rec else f'assets/jeux/icones/icone-{i}.webp')
+    affiche = f'jeux/images/terrain-{rec}.webp' if rec else f'jeux/affiches/affiche-{i}.webp'
     vignette = f'<div class=ic><img src="{icone.as_uri()}"></div>' if icone.exists() else ''
     lignes = ''.join(f'<li class="{"oui" if k == actif else "" if k < actif else "apres"}"><b>{k + 1}</b><span>{e(p)}</span></li>' for k, p in enumerate(phrases))
     corps = {
         'debut': f'<div class=milieu>{vignette}<h2>Comment jouer ?</h2><h1>{e(j["titre"])}</h1><p>{e(j["accroche"])}</p></div>',
         'jeu': f'<div class=gauche><div class=tete>{vignette}<h1>{e(j["titre"])}</h1></div><ol class="n{len(phrases)}{" long" if len(j["regle"]) > 150 else ""}">{lignes}</ol></div>{"" if len(phrases) > 2 or len(j["regle"]) > 130 else f"<img class=ami src={portrait(j).as_uri()}>"}<div class=tel></div>',
-        'fin': f'<div class=milieu>{vignette}<h1>À toi de jouer !</h1><p class=cle><span>🔓</span>{e(ouvrir(j))}</p></div>',
+        'fin': f'<div class=milieu>{vignette}<h1>À toi de jouer !</h1><p class=cle><span>🔓</span>{e(ouvrir(j, i))}</p></div>',
     }[vue]
     return f'''<meta charset=utf-8><style>
 @font-face{{font-family:B;src:url({a("fonts/Baloo2-800.ttf")})}}*{{box-sizing:border-box;margin:0}}
 body{{width:1280px;height:720px;overflow:hidden;font-family:B;color:#23324A;background:#FFF8EC;--c:{j["couleur"]}}}
-.fond{{position:absolute;inset:-40px;background:url({a(f"jeux/affiches/affiche-{i}.webp")}) center/cover;filter:blur(14px)}}
+.fond{{position:absolute;inset:-40px;background:url({a(affiche)}) center/cover;filter:blur(14px)}}
 .voile{{position:absolute;inset:0;background:#FFF8EC;opacity:{".80" if vue == "jeu" else ".62"}}}
 .ic{{width:118px;height:118px;flex:none;border-radius:30px;border:5px solid var(--c);background:#fff;padding:9px}}.ic img{{width:100%;height:100%;object-fit:contain}}
 h1{{color:var(--c);line-height:1.02}}
@@ -145,7 +167,7 @@ def monter(nav, i, j):
     d = R / 'build/tuto-jeux' / i
     film = json.loads((d / 'film.json').read_text())
     voix = R / f'assets/voix/jeu-{i}.mp3'
-    j = {**j, 'regle': json.loads((R / 'assets/voix/index.json').read_text()).get(f'jeu-{i}', j['regle']).replace('I.A.', 'IA')}  # à l'écran : ce que dit la voix
+    j = {**j, 'regle': json.loads((R / 'assets/voix/index.json').read_text()).get(f'jeu-{i}', j['regle']).replace('I.A.', 'IA')} if not i.startswith('recre-') else j  # à l'écran : ce que dit la voix
     # une phrase par étape ; au-delà de trois, les dernières vont ensemble
     ph = re.split(r'(?<=[.!?])\s+(?=[A-ZÀÉÊÎ«0-9])', j['regle'])
     if len(ph) > 3:
@@ -224,7 +246,7 @@ def monter(nav, i, j):
 
 
 if __name__ == '__main__':
-    tous = dict(jeux())
+    tous = dict(jeux()) | dict(recre())
     with sync_playwright() as p:
         nav = p.chromium.launch(executable_path='/opt/pw-browsers/chromium' if Path('/opt/pw-browsers/chromium').exists() else None)
         for i in sys.argv[1:]:
