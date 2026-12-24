@@ -1,0 +1,20 @@
+# Range dans la version « videos-riko » des vidéos déjà faites et relues : branche claude/amazing-bohr-8oa55n, dossier videos-pretes/.
+# Lancé quand tool/riko/lots/pretes.txt change (un nom de fichier par ligne).
+name: Vidéos prêtes
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/pretes.txt]
+permissions:
+  contents: write
+jobs:
+  ranger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          git fetch -q --depth 1 origin claude/amazing-bohr-8oa55n
+          git archive FETCH_HEAD videos-pretes | tar -x
+          while read -r f; do [ -z "$f" ] || gh release upload videos-riko "videos-pretes/$f" --clobber -R "$GITHUB_REPOSITORY"; done < tool/riko/lots/pretes.txt
