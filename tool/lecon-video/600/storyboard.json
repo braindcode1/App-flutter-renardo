@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 60,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 55,
  "deja_dit": "assets/voix/cours-600.mp3",
  "a_enregistrer": [
   "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons longs.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.06,
+     "au": 4.111,
      "mot": "dure",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 5.26,
+     "au": 6.171,
      "mot": "court",
      "texte": "Court ou long ?",
      "x": 0.337,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 9.03,
+     "au": 8.32,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-600-2-suite",
-    "au": 8.05,
+    "au": 7.04,
     "mot": "restent"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.37,
+     "au": 3.02,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-600-3-suite",
-    "au": 4.12,
+    "au": 3.912,
     "mot": "trait"
    }
   },
@@ -112,7 +112,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.6,
+     "au": 2.763,
      "mot": "rythme",
      "texte": "Longs + courts = un rythme",
      "x": 0.23,
@@ -133,14 +133,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.93,
+     "au": 4.52,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.66,
+     "au": 1.547,
      "mot": "morse",
      "texte": "L'alphabet morse",
      "x": 0.317,
@@ -157,7 +157,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.38,
      "mot": "duree",
      "geste": "Idee"
     },
@@ -173,17 +173,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.2,
+     "au": 1.38,
      "mot": "duree",
      "texte": "La durée d'un son",
      "x": 0.314,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.0
+     "fin": 6.46
     },
     {
      "type": "badge",
-     "au": 8.0,
+     "au": 6.46,
      "mot": "rythme",
      "texte": "Sons longs et courts : un rythme",
      "x": 0.184,

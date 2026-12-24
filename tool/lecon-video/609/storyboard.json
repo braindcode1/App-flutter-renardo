@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 68,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 60,
  "deja_dit": "assets/voix/cours-609.mp3",
  "a_enregistrer": [
   "La musique s'écrit sur une portée : cinq lignes et quatre interlignes, que l'on compte de bas en haut. Plus une note est placée haut, plus elle est aiguë.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.77,
+     "au": 4.571,
      "mot": "ecriture",
      "geste": "PresenterEcran"
     },
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 6.12,
+     "au": 5.17,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.63,
+     "au": 2.551,
      "mot": "lignes",
      "texte": "5 lignes, comptées de bas en haut",
      "x": 0.172,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.9
+     "fin": 6.025
     },
     {
      "type": "badge",
-     "au": 6.9,
+     "au": 6.025,
      "mot": "plus",
      "texte": "Plus haut : plus aigu",
      "x": 0.293,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-609-2-suite",
-    "au": 6.9,
+    "au": 6.025,
     "mot": "plus"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.68,
+     "au": 3.1,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.5,
+     "au": 1.854,
      "mot": "deuxieme",
      "texte": "Sur la deuxième ligne",
      "x": 0.28,
@@ -123,7 +123,7 @@
    ],
    "image2": {
     "nom": "lecon-609-3-suite",
-    "au": 3.66,
+    "au": 3.343,
     "mot": "note"
    }
   },
@@ -139,24 +139,24 @@
      "geste": "Idee"
     },
     {
-     "au": 8.41,
+     "au": 7.5,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.76,
+     "au": 2.259,
      "mot": "montant",
      "texte": "En montant : la, si, do",
      "x": 0.282,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 10.2
+     "fin": 9.298
     },
     {
      "type": "badge",
-     "au": 10.2,
+     "au": 9.298,
      "mot": "fa",
      "texte": "En descendant : fa, mi, ré",
      "x": 0.25,
@@ -166,7 +166,7 @@
    ],
    "image2": {
     "nom": "lecon-609-4-suite",
-    "au": 3.28,
+    "au": 3.284,
     "mot": "la"
    }
   },
@@ -182,14 +182,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.98,
+     "au": 6.24,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 1.835,
      "mot": "vient",
      "texte": "Le sol s'appelait G",
      "x": 0.311,
@@ -206,7 +206,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.85,
+     "au": 1.758,
      "mot": "posent",
      "geste": "Idee"
     },
@@ -222,17 +222,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.47,
+     "au": 2.838,
      "mot": "entre",
      "texte": "Sur les lignes ou entre les lignes",
      "x": 0.185,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.92
+     "fin": 4.738
     },
     {
      "type": "badge",
-     "au": 5.92,
+     "au": 4.738,
      "mot": "cle",
      "texte": "La clé montre le sol",
      "x": 0.299,

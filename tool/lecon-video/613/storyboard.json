@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 63,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 56,
  "deja_dit": "assets/voix/cours-613.mp3",
  "a_enregistrer": [
   "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale. Puis viennent les couplets, qui racontent les détails.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.88,
+     "au": 1.211,
      "mot": "idee",
      "geste": "Idee"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.51,
+     "au": 4.691,
      "mot": "chanson",
      "texte": "J'écris ma chanson",
      "x": 0.304,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.35,
+     "au": 5.27,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-613-2-suite",
-    "au": 8.26,
+    "au": 7.008,
     "mot": "couplets"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.75,
+     "au": 3.78,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.24,
+     "au": 1.863,
      "mot": "rimes",
      "texte": "Le même son à la fin",
      "x": 0.29,
@@ -114,24 +114,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.69,
+     "au": 4.87,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.05,
+     "au": 3.816,
      "mot": "suivante",
      "texte": "8 syllabes, puis 8 syllabes",
      "x": 0.242,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.54
+     "fin": 6.758
     },
     {
      "type": "badge",
-     "au": 7.54,
+     "au": 6.758,
      "mot": "tombent",
      "texte": "Bien sur la pulsation",
      "x": 0.288,
@@ -152,24 +152,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.94,
+     "au": 5.54,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.0,
+     "au": 5.198,
      "mot": "bouche",
      "texte": "De bouche en bouche",
      "x": 0.28,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 10.52
+     "fin": 8.601
     },
     {
      "type": "badge",
-     "au": 10.52,
+     "au": 8.601,
      "mot": "traditionnelles",
      "texte": "Chansons traditionnelles",
      "x": 0.246,
@@ -186,7 +186,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.343,
      "mot": "choisis",
      "geste": "Idee"
     },
@@ -202,27 +202,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.91,
+     "au": 1.803,
      "mot": "sujet",
      "texte": "1. Un sujet",
      "x": 0.381,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.08
+     "fin": 2.963
     },
     {
      "type": "badge",
-     "au": 3.08,
+     "au": 2.963,
      "mot": "refrain",
      "texte": "2. Un refrain",
      "x": 0.361,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 4.64
+     "fin": 4.123
     },
     {
      "type": "badge",
-     "au": 4.64,
+     "au": 4.123,
      "mot": "couplets",
      "texte": "3. Des couplets",
      "x": 0.337,

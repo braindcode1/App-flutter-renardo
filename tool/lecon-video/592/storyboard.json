@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 56,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-592.mp3",
  "a_enregistrer": [
   "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes. Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.46,
+     "au": 2.171,
      "mot": "chuchote",
      "geste": "LeverLaMain"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 2.3,
+     "au": 3.271,
      "mot": "chante",
      "texte": "Ma voix sait tout faire !",
      "x": 0.266,
@@ -63,14 +63,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 6.47,
+     "au": 5.26,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-592-2-suite",
-    "au": 5.86,
+    "au": 5.018,
     "mot": "chantee"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.26,
+     "au": 4.82,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.07,
+     "au": 0.796,
      "mot": "nez",
      "texte": "Doucement, par le nez",
      "x": 0.273,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.73
+     "fin": 4.681
     },
     {
      "type": "badge",
-     "au": 5.73,
+     "au": 4.681,
      "mot": "sirene",
      "texte": "La sirène toute douce",
      "x": 0.278,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-592-3-suite",
-    "au": 5.73,
+    "au": 4.681,
     "mot": "sirene"
    }
   },
@@ -132,7 +132,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.02,
+     "au": 3.119,
      "mot": "fatigue",
      "texte": "Crier fatigue la gorge",
      "x": 0.281,
@@ -153,24 +153,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.07,
+     "au": 4.13,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.02,
+     "au": 2.778,
      "mot": "vibrent",
      "texte": "Ils vibrent très vite",
      "x": 0.301,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.7
+     "fin": 5.677
     },
     {
      "type": "badge",
-     "au": 6.7,
+     "au": 5.677,
      "mot": "appelle",
      "texte": "Les cordes vocales",
      "x": 0.303,
@@ -180,7 +180,7 @@
    ],
    "image2": {
     "nom": "lecon-592-5-suite",
-    "au": 3.02,
+    "au": 2.778,
     "mot": "vibrent"
    }
   },
@@ -192,7 +192,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.59,
+     "au": 1.524,
      "mot": "chante",
      "geste": "Idee"
     },
@@ -208,17 +208,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.3,
+     "au": 2.224,
      "mot": "tiens",
      "texte": "Je tiens les sons",
      "x": 0.326,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.92
+     "fin": 5.204
     },
     {
      "type": "badge",
-     "au": 5.92,
+     "au": 5.204,
      "mot": "reveille",
      "texte": "Je réveille ma voix",
      "x": 0.307,

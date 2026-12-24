@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 65,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 57,
  "deja_dit": "assets/voix/cours-607.mp3",
  "a_enregistrer": [
   "En 1886, le compositeur français Camille Saint-Saëns écrit Le Carnaval des animaux. Chaque petit morceau fait le portrait d'un animal, sans paroles !",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.81,
+     "au": 1.171,
      "mot": "lion",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.7,
+     "au": 5.191,
      "mot": "devine",
      "texte": "Devine l'animal !",
      "x": 0.325,
@@ -63,14 +63,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 5.96,
+     "au": 4.53,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.67,
+     "au": 5.68,
      "mot": "portrait",
      "texte": "Le portrait d'un animal",
      "x": 0.268,
@@ -91,7 +91,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 7.63,
+     "au": 5.87,
      "geste": "Idee"
     }
    ],
@@ -109,14 +109,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.8,
+     "au": 4.25,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-607-4-suite",
-    "au": 7.36,
+    "au": 6.522,
     "mot": "lentement"
    }
   },
@@ -132,14 +132,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.54,
+     "au": 4.68,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 8.32,
+     "au": 6.775,
      "mot": "sauf",
      "texte": "« Le Cygne » : publié de son vivant",
      "x": 0.167,
@@ -156,7 +156,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.11,
+     "au": 1.955,
      "mot": "dessiner",
      "geste": "Idee"
     },
@@ -172,7 +172,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 5.66,
+     "au": 4.975,
      "mot": "vitesse",
      "texte": "J'écoute la vitesse, le timbre",
      "x": 0.219,

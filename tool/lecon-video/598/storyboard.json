@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 58,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-598.mp3",
  "a_enregistrer": [
   "Le tempo, c'est la vitesse de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo lent, pour s'endormir. Une musique de course a un tempo rapide.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.63,
+     "au": 2.951,
      "mot": "lievre",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.83,
+     "au": 5.171,
      "mot": "vitesse",
      "texte": "La musique a sa vitesse",
      "x": 0.261,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.66,
+     "au": 5.45,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-2-suite",
-    "au": 9.48,
+    "au": 7.883,
     "mot": "course"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.03,
+     "au": 3.3,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-3-suite",
-    "au": 4.64,
+    "au": 3.998,
     "mot": "allegro"
    }
   },
@@ -109,14 +109,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.37,
+     "au": 4.01,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.9,
+     "au": 6.387,
      "mot": "douce",
      "texte": "Rapide, mais toute douce",
      "x": 0.246,
@@ -126,7 +126,7 @@
    ],
    "image2": {
     "nom": "lecon-598-4-suite",
-    "au": 6.9,
+    "au": 6.387,
     "mot": "douce"
    }
   },
@@ -142,14 +142,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.74,
+     "au": 5.64,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-5-suite",
-    "au": 7.23,
+    "au": 7.445,
     "mot": "60"
    }
   },
@@ -161,7 +161,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.367,
      "mot": "vitesse",
      "geste": "Idee"
     },
@@ -177,17 +177,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.47,
+     "au": 2.887,
      "mot": "tempo",
      "texte": "Le tempo : la vitesse",
      "x": 0.29,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.4
+     "fin": 4.787
     },
     {
      "type": "badge",
-     "au": 5.4,
+     "au": 4.787,
      "mot": "lent",
      "texte": "Lent ou rapide",
      "x": 0.342,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 59,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-610.mp3",
  "a_enregistrer": [
   "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.85,
+     "au": 2.151,
      "mot": "suis",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.44,
+     "au": 4.291,
      "mot": "canon",
      "texte": "C'est un canon !",
      "x": 0.332,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.94,
+     "au": 5.54,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-610-2-suite",
-    "au": 5.54,
+    "au": 4.846,
     "mot": "deuxieme"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 4.26,
+     "au": 3.6,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.98,
+     "au": 1.786,
      "mot": "quatre",
      "texte": "4 voix",
      "x": 0.417,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.06
+     "fin": 5.301
     },
     {
      "type": "badge",
-     "au": 6.06,
+     "au": 5.301,
      "mot": "phrase",
      "texte": "J'entre à la phrase suivante",
      "x": 0.228,
@@ -124,7 +124,7 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.34,
+     "au": 3.69,
      "geste": "PresenterEcran"
     }
    ],
@@ -142,14 +142,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.27,
+     "au": 5.13,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.49,
+     "au": 7.522,
      "mot": "imitent",
      "texte": "Les autres voix imitent la première",
      "x": 0.161,
@@ -166,7 +166,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.89,
+     "au": 2.482,
      "mot": "chante",
      "geste": "Idee"
     },
@@ -182,17 +182,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.53,
+     "au": 2.922,
      "mot": "meme",
      "texte": "La même mélodie",
      "x": 0.315,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.93
+     "fin": 4.902
     },
     {
      "type": "badge",
-     "au": 5.93,
+     "au": 4.902,
      "mot": "tour",
      "texte": "Chacun part à son tour",
      "x": 0.269,

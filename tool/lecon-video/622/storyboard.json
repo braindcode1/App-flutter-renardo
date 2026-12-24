@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 54,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-622.mp3",
  "a_enregistrer": [
   "La hauteur : grave ou aigu. Plus la fréquence est grande, plus le son est aigu.",
@@ -24,7 +24,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.37,
+     "au": 2.291,
      "mot": "regler",
      "geste": "PresenterEcran"
     },
@@ -64,14 +64,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.2,
+     "au": 3.03,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.46,
+     "au": 3.458,
      "mot": "grande",
      "texte": "Plus de vibrations : plus aigu",
      "x": 0.216,
@@ -81,7 +81,7 @@
    ],
    "image2": {
     "nom": "lecon-622-2-suite",
-    "au": 5.02,
+    "au": 4.791,
     "mot": "aigu@2"
    }
   },
@@ -97,14 +97,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.13,
+     "au": 3.33,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-622-3-suite",
-    "au": 1.91,
+    "au": 2.394,
     "mot": "intensite"
    }
   },
@@ -118,16 +118,12 @@
     {
      "au": 0.6,
      "geste": "TopLa"
-    },
-    {
-     "au": 3.21,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.94,
+     "au": 1.419,
      "mot": "couleur",
      "texte": "La couleur du son",
      "x": 0.314,
@@ -151,7 +147,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.95,
+     "au": 2.154,
      "mot": "hauteur",
      "texte": "Même hauteur",
      "x": 0.341,
@@ -161,7 +157,7 @@
    ],
    "image2": {
     "nom": "lecon-622-5-suite",
-    "au": 1.72,
+    "au": 1.26,
     "mot": "fort"
    }
   },
@@ -177,7 +173,7 @@
      "geste": "Surpris"
     },
     {
-     "au": 3.95,
+     "au": 3.47,
      "geste": "Idee"
     }
    ],
@@ -191,7 +187,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.379,
      "mot": "hauteur",
      "geste": "Idee"
     },
@@ -207,27 +203,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.2,
+     "au": 1.379,
      "mot": "hauteur",
      "texte": "Hauteur : grave ou aigu",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.11
+     "fin": 3.859
     },
     {
      "type": "badge",
-     "au": 4.11,
+     "au": 3.859,
      "mot": "intensite",
      "texte": "Intensité : fort ou doux",
      "x": 0.265,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 7.08
+     "fin": 6.719
     },
     {
      "type": "badge",
-     "au": 7.08,
+     "au": 6.719,
      "mot": "duree",
      "texte": "Durée et timbre",
      "x": 0.33,

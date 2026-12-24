@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 58,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-620.mp3",
  "a_enregistrer": [
   "Imagine une porte qui s'ouvre lentement. Avec une musique grave et tenue, on a peur. Avec une mélodie sautillante, on s'attend à une blague !",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.94,
+     "au": 1.211,
      "mot": "image",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 3.02,
+     "au": 3.491,
      "mot": "film",
      "texte": "La musique change le film",
      "x": 0.239,
@@ -63,24 +63,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.8,
+     "au": 4.73,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.47,
+     "au": 4.338,
      "mot": "peur",
      "texte": "On a peur",
      "x": 0.385,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 9.22
+     "fin": 7.416
     },
     {
      "type": "badge",
-     "au": 9.22,
+     "au": 7.416,
      "mot": "blague",
      "texte": "On attend une blague",
      "x": 0.279,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-620-2-suite",
-    "au": 4.11,
+    "au": 3.107,
     "mot": "grave"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.76,
+     "au": 3.08,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.61,
+     "au": 4.694,
      "mot": "leitmotiv",
      "texte": "C'est un leitmotiv",
      "x": 0.314,
@@ -134,14 +134,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.45,
+     "au": 3.77,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-620-4-suite",
-    "au": 5.22,
+    "au": 4.842,
     "mot": "seuls"
    }
   },
@@ -157,14 +157,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 7.37,
+     "au": 6.05,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 10.53,
+     "au": 8.884,
      "mot": "premieres",
      "texte": "L'une des toutes premières",
      "x": 0.23,
@@ -181,7 +181,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.332,
      "mot": "cinema",
      "geste": "Idee"
     },
@@ -197,17 +197,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.4,
+     "au": 3.092,
      "mot": "images",
      "texte": "Ce que l'image ne dit pas",
      "x": 0.252,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.09
+     "fin": 4.772
     },
     {
      "type": "badge",
-     "au": 5.09,
+     "au": 4.772,
      "mot": "peur",
      "texte": "La peur, la joie, le danger",
      "x": 0.25,

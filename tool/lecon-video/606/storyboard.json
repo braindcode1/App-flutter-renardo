@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 55,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 48,
  "deja_dit": "assets/voix/cours-606.mp3",
  "a_enregistrer": [
   "Elle a le plus souvent six cordes. Les plus épaisses donnent des sons graves, les plus fines des sons aigus.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.69,
+     "au": 3.031,
      "mot": "pince",
      "geste": "PresenterEcran"
     },
@@ -63,24 +63,24 @@
      "geste": "Idee"
     },
     {
-     "au": 4.41,
+     "au": 3.44,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 1.39,
      "mot": "cordes",
      "texte": "6 cordes",
      "x": 0.395,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.99
+     "fin": 4.734
     },
     {
      "type": "badge",
-     "au": 5.99,
+     "au": 4.734,
      "mot": "fines",
      "texte": "Fine : son aigu",
      "x": 0.344,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-606-2-suite",
-    "au": 3.2,
+    "au": 2.631,
     "mot": "epaisses"
    }
   },
@@ -106,24 +106,24 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.03,
+     "au": 3.03,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.31,
+     "au": 3.323,
      "mot": "courte",
      "texte": "Plus courte",
      "x": 0.37,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.32
+     "fin": 4.749
     },
     {
      "type": "badge",
-     "au": 6.32,
+     "au": 4.749,
      "mot": "aigue",
      "texte": "Plus aiguë",
      "x": 0.379,
@@ -133,7 +133,7 @@
    ],
    "image2": {
     "nom": "lecon-606-3-suite",
-    "au": 4.31,
+    "au": 3.323,
     "mot": "courte"
    }
   },
@@ -149,14 +149,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.48,
+     "au": 3.33,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.81,
+     "au": 0.66,
      "mot": "grave",
      "texte": "De la plus grave à la plus aiguë",
      "x": 0.199,
@@ -177,14 +177,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.82,
+     "au": 5.48,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-606-5-suite",
-    "au": 5.4,
+    "au": 4.356,
     "mot": "electrique"
    }
   },
@@ -196,7 +196,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.4,
+     "au": 1.335,
      "mot": "appuie",
      "geste": "Idee"
     },
@@ -212,17 +212,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.4,
+     "au": 1.335,
      "mot": "appuie",
      "texte": "J'appuie : corde plus courte",
      "x": 0.229,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.16
+     "fin": 5.695
     },
     {
      "type": "badge",
-     "au": 7.16,
+     "au": 5.695,
      "mot": "aigue",
      "texte": "Note plus aiguë",
      "x": 0.332,

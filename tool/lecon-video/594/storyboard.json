@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 57,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 50,
  "deja_dit": "assets/voix/cours-594.mp3",
  "a_enregistrer": [
   "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.02,
+     "au": 2.671,
      "mot": "pose",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 3.02,
+     "au": 2.671,
      "mot": "pose",
      "texte": "Je me pose",
      "x": 0.373,
@@ -63,14 +63,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.06,
+     "au": 3.57,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-594-2-suite",
-    "au": 6.12,
+    "au": 5.514,
     "mot": "attention"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.51,
+     "au": 5.54,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-594-3-suite",
-    "au": 9.81,
+    "au": 8.465,
     "mot": "fermer"
    }
   },
@@ -123,24 +123,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.36,
+     "au": 5.42,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.22,
+     "au": 4.368,
      "mot": "aucune",
      "texte": "Aucune note jouée",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 9.5
+     "fin": 8.047
     },
     {
      "type": "badge",
-     "au": 9.5,
+     "au": 8.047,
      "mot": "sons",
      "texte": "On écoute la salle !",
      "x": 0.303,
@@ -157,7 +157,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.85,
+     "au": 1.761,
      "mot": "yeux",
      "geste": "Idee"
     },
@@ -173,17 +173,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 1.761,
      "mot": "yeux",
      "texte": "Les yeux fermés, sans parler",
      "x": 0.216,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.37
+     "fin": 4.441
     },
     {
      "type": "badge",
-     "au": 4.37,
+     "au": 4.441,
      "mot": "raconte",
      "texte": "Après, je raconte",
      "x": 0.32,

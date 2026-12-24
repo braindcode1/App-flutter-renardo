@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 56,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-604.mp3",
  "a_enregistrer": [
   "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.24,
+     "au": 3.211,
      "mot": "batterie",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.96,
+     "au": 5.291,
      "mot": "orchestre",
      "texte": "Tout un orchestre de tambours",
      "x": 0.194,
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.68,
+     "au": 3.97,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.95,
+     "au": 2.568,
      "mot": "grave",
      "texte": "Son grave : « poum »",
      "x": 0.288,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.09
+     "fin": 5.654
     },
     {
      "type": "badge",
-     "au": 5.09,
+     "au": 5.654,
      "mot": "pedale",
      "texte": "Avec le pied",
      "x": 0.364,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-604-2-suite",
-    "au": 5.09,
+    "au": 5.654,
     "mot": "pedale"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.79,
+     "au": 3.21,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.98,
+     "au": 1.458,
      "mot": "sec",
      "texte": "Un son sec : « tchac »",
      "x": 0.283,
@@ -134,14 +134,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.33,
+     "au": 4.1,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-604-4-suite",
-    "au": 4.63,
+    "au": 3.565,
     "mot": "rythme"
    }
   },
@@ -157,14 +157,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.28,
+     "au": 5.23,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 9.17,
+     "au": 7.753,
      "mot": "pedale",
      "texte": "Grâce à la pédale",
      "x": 0.319,
@@ -181,7 +181,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.15,
+     "au": 2.842,
      "mot": "pied",
      "geste": "Idee"
     },
@@ -197,27 +197,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.15,
+     "au": 2.842,
      "mot": "pied",
      "texte": "Grosse caisse : le pied",
      "x": 0.275,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.22
+     "fin": 4.522
     },
     {
      "type": "badge",
-     "au": 5.22,
+     "au": 4.522,
      "mot": "baguette",
      "texte": "Caisse claire : la baguette",
      "x": 0.244,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 6.38
+     "fin": 5.502
     },
     {
      "type": "badge",
-     "au": 6.38,
+     "au": 5.502,
      "mot": "cymbales",
      "texte": "Cymbales : elles résonnent",
      "x": 0.232,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 66,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 58,
  "deja_dit": "assets/voix/cours-617.mp3",
  "a_enregistrer": [
   "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument. À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
@@ -22,7 +22,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.82,
+     "au": 2.431,
      "mot": "promenade",
      "geste": "PresenterEcran"
     },
@@ -62,14 +62,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 9.04,
+     "au": 8.04,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-617-2-suite",
-    "au": 7.54,
+    "au": 6.779,
     "mot": "baroque"
    }
   },
@@ -85,14 +85,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 8.61,
+     "au": 6.83,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-617-3-suite",
-    "au": 9.1,
+    "au": 7.362,
     "mot": "romantiques"
    }
   },
@@ -108,34 +108,34 @@
      "geste": "TopLa"
     },
     {
-     "au": 8.68,
+     "au": 7.16,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.17,
+     "au": 2.033,
      "mot": "nait",
      "texte": "Le jazz naît aux États-Unis",
      "x": 0.238,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.57
+     "fin": 5.451
     },
     {
      "type": "badge",
-     "au": 6.57,
+     "au": 5.451,
      "mot": "rock",
      "texte": "Rock, musiques électroniques",
      "x": 0.203,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 11.81
+     "fin": 9.435
     },
     {
      "type": "badge",
-     "au": 11.81,
+     "au": 9.435,
      "mot": "anciennes",
      "texte": "On les joue toutes aujourd'hui",
      "x": 0.202,
@@ -152,7 +152,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.63,
+     "au": 2.546,
      "mot": "chantent",
      "geste": "Idee"
     },
@@ -168,17 +168,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.59,
+     "au": 1.606,
      "mot": "age",
      "texte": "Moyen Âge : une seule mélodie",
      "x": 0.197,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.31
+     "fin": 5.506
     },
     {
      "type": "badge",
-     "au": 6.31,
+     "au": 5.506,
      "mot": "jazz",
      "texte": "Puis naît le jazz",
      "x": 0.334,

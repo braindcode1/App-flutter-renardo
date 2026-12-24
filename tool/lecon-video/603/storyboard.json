@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 49,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 43,
  "deja_dit": "assets/voix/cours-603.mp3",
  "a_enregistrer": [
   "Le refrain est la partie qui revient : mêmes paroles, même musique.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.5,
+     "au": 2.471,
      "mot": "revient",
      "geste": "LeverLaMain"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.18,
+     "au": 3.991,
      "mot": "refrain",
      "texte": "Le refrain revient toujours",
      "x": 0.234,
@@ -66,7 +66,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-603-2-suite",
-    "au": 2.89,
+    "au": 2.749,
     "mot": "paroles"
    }
   },
@@ -82,24 +82,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.14,
+     "au": 3.36,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 1.328,
      "mot": "ressemble",
      "texte": "La même musique",
      "x": 0.31,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.66
+     "fin": 2.735
     },
     {
      "type": "badge",
-     "au": 3.66,
+     "au": 2.735,
      "mot": "changent",
      "texte": "… mais d'autres paroles",
      "x": 0.262,
@@ -118,16 +118,12 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.71,
-     "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-603-4-suite",
-    "au": 4.51,
+    "au": 3.487,
     "mot": "carre"
    }
   },
@@ -143,14 +139,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.84,
+     "au": 4.3,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.16,
+     "au": 6.534,
      "mot": "quatre",
      "texte": "4 arches seulement",
      "x": 0.296,
@@ -167,7 +163,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.43,
+     "au": 2.321,
      "mot": "couplets",
      "geste": "Idee"
     },
@@ -183,17 +179,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.43,
+     "au": 2.321,
      "mot": "couplets",
      "texte": "Couplets : l'histoire",
      "x": 0.299,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.89
+     "fin": 4.141
     },
     {
      "type": "badge",
-     "au": 4.89,
+     "au": 4.141,
      "mot": "refrain",
      "texte": "Refrain : il revient",
      "x": 0.312,

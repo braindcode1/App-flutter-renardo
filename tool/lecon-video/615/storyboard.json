@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 60,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-615.mp3",
  "a_enregistrer": [
   "Une mélodie, ce sont des notes jouées l'une après l'autre. Un accord, ce sont au moins trois notes différentes jouées en même temps.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.28,
+     "au": 3.691,
      "mot": "notes",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 5.79,
+     "au": 5.611,
      "mot": "accord",
      "texte": "C'est un accord !",
      "x": 0.326,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.34,
+     "au": 4.16,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-615-2-suite",
-    "au": 4.37,
+    "au": 3.574,
     "mot": "accord"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 5.93,
+     "au": 5.33,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.66,
+     "au": 3.004,
      "mot": "saute",
      "texte": "Je saute une note",
      "x": 0.314,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 9.43
+     "fin": 8.541
     },
     {
      "type": "badge",
-     "au": 9.43,
+     "au": 8.541,
      "mot": "majeur",
      "texte": "L'accord de do majeur",
      "x": 0.277,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-615-3-suite",
-    "au": 5.03,
+    "au": 4.173,
     "mot": "mi"
    }
   },
@@ -129,14 +129,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.68,
+     "au": 3.11,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-615-4-suite",
-    "au": 5.15,
+    "au": 4.303,
     "mot": "sol@1"
    }
   },
@@ -152,14 +152,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.7,
+     "au": 5.31,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.03,
+     "au": 7.156,
      "mot": "notes",
      "texte": "Un arpège : note après note",
      "x": 0.225,
@@ -176,7 +176,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.7,
+     "au": 3.709,
      "mot": "ensemble",
      "geste": "Idee"
     },
@@ -192,17 +192,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.69,
+     "au": 2.309,
      "mot": "trois",
      "texte": "3 notes ensemble",
      "x": 0.314,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.32
+     "fin": 6.409
     },
     {
      "type": "badge",
-     "au": 8.32,
+     "au": 6.409,
      "mot": "couleur",
      "texte": "Il donne une couleur",
      "x": 0.289,

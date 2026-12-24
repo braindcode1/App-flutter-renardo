@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 55,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-624.mp3",
  "a_enregistrer": [
   "Quand une musique revient, on reprend la même lettre. La forme ABA : une première partie, une partie différente, puis le retour de la première.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.73,
+     "au": 4.631,
      "mot": "cubes",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 1.9,
+     "au": 2.271,
      "mot": "encore",
      "texte": "A, B, puis encore A",
      "x": 0.308,
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.69,
+     "au": 5.12,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.04,
+     "au": 1.637,
      "mot": "reprend",
      "texte": "Même musique : même lettre",
      "x": 0.214,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.06
+     "fin": 7.503
     },
     {
      "type": "badge",
-     "au": 8.06,
+     "au": 7.503,
      "mot": "retour",
      "texte": "La première revient",
      "x": 0.296,
@@ -104,7 +104,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.88,
+     "au": 1.385,
      "mot": "refrain",
      "texte": "A : le refrain",
      "x": 0.363,
@@ -125,14 +125,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.1,
+     "au": 4.07,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-624-4-suite",
-    "au": 3.92,
+    "au": 3.686,
     "mot": "transforme"
    }
   },
@@ -148,14 +148,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.89,
+     "au": 5.22,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.64,
+     "au": 3.669,
      "mot": "douze",
      "texte": "12 variations",
      "x": 0.357,
@@ -172,7 +172,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.79,
+     "au": 3.321,
      "mot": "cherche",
      "geste": "Reflechir"
     },
@@ -188,27 +188,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 4.77,
+     "au": 3.961,
      "mot": "revient",
      "texte": "Ce qui revient",
      "x": 0.348,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.8
+     "fin": 4.921
     },
     {
      "type": "badge",
-     "au": 5.8,
+     "au": 4.921,
      "mot": "change",
      "texte": "Ce qui change",
      "x": 0.347,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 7.16
+     "fin": 5.961
     },
     {
      "type": "badge",
-     "au": 7.16,
+     "au": 5.961,
      "mot": "nouveau",
      "texte": "Ce qui est nouveau",
      "x": 0.302,

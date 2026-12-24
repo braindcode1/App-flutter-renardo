@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 55,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-623.mp3",
  "a_enregistrer": [
   "On regarde d'abord la clé, puis le chiffrage, par exemple 4/4 : le chiffre du haut dit qu'il y a quatre temps par mesure, celui du bas qu'un temps vaut une noire.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.62,
+     "au": 1.011,
      "mot": "cle",
      "geste": "PresenterEcran"
     },
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.47,
+     "au": 5.55,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-623-2-suite",
-    "au": 5.35,
+    "au": 5.093,
     "mot": "haut"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.96,
+     "au": 5.18,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-623-3-suite",
-    "au": 5.21,
+    "au": 4.624,
     "mot": "ronde"
    }
   },
@@ -107,16 +107,12 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.25,
-     "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.31,
+     "au": 3.672,
      "mot": "silences",
      "texte": "Les silences comptent aussi",
      "x": 0.222,
@@ -137,14 +133,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.21,
+     "au": 3.0,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.7,
+     "au": 4.57,
      "mot": "lentement",
      "texte": "Lentement !",
      "x": 0.364,
@@ -161,7 +157,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.11,
+     "au": 2.101,
      "mot": "lit",
      "geste": "PresenterEcran"
     },
@@ -177,17 +173,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.11,
+     "au": 2.101,
      "mot": "lit",
      "texte": "De gauche à droite",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.11
+     "fin": 3.801
     },
     {
      "type": "badge",
-     "au": 4.11,
+     "au": 3.801,
      "mot": "mesure",
      "texte": "Mesure : un groupe de temps",
      "x": 0.214,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 65,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 58,
  "deja_dit": "assets/voix/cours-616.mp3",
  "a_enregistrer": [
   "Joue do-mi-sol : c'est un accord majeur. Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.72,
+     "au": 1.791,
      "mot": "note",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 3.92,
+     "au": 3.671,
      "mot": "pluie",
      "texte": "Une seule note change",
      "x": 0.268,
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 5.73,
+     "au": 5.18,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-616-2-suite",
-    "au": 4.5,
+    "au": 4.188,
     "mot": "bemol"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 7.72,
+     "au": 6.81,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.44,
+     "au": 4.177,
      "mot": "associe",
      "texte": "Souvent joyeux, souvent triste",
      "x": 0.196,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 11.43
+     "fin": 10.121
     },
     {
      "type": "badge",
-     "au": 11.43,
+     "au": 10.121,
      "mot": "habitude",
      "texte": "Une habitude, pas une loi",
      "x": 0.246,
@@ -122,10 +122,6 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.02,
-     "geste": "Idee"
     }
    ],
    "elements": []
@@ -142,14 +138,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.98,
+     "au": 5.63,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-616-5-suite",
-    "au": 4.64,
+    "au": 3.938,
     "mot": "diese"
    }
   },
@@ -161,7 +157,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.59,
+     "au": 1.516,
      "mot": "majeur",
      "geste": "Idee"
     },
@@ -177,27 +173,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.59,
+     "au": 1.516,
      "mot": "majeur",
      "texte": "Majeur : souvent joyeux",
      "x": 0.258,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.89
+     "fin": 4.416
     },
     {
      "type": "badge",
-     "au": 4.89,
+     "au": 4.416,
      "mot": "mineur",
      "texte": "Mineur : souvent plus doux",
      "x": 0.23,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 10.0
+     "fin": 8.496
     },
     {
      "type": "badge",
-     "au": 10.0,
+     "au": 8.496,
      "mot": "absolue",
      "texte": "Pas une règle absolue",
      "x": 0.276,

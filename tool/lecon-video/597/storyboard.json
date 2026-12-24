@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 59,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-597.mp3",
  "a_enregistrer": [
   "Il y a plusieurs gestes pour les réveiller : frapper une boîte avec une cuillère en bois, frotter deux morceaux de carton, secouer un pot fermé rempli de riz.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.81,
+     "au": 1.211,
      "mot": "verre",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.44,
+     "au": 4.391,
      "mot": "orchestre",
      "texte": "Ma cuisine est un orchestre",
      "x": 0.226,
@@ -63,7 +63,7 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 6.13,
+     "au": 4.97,
      "geste": "PresenterEcran"
     }
    ],
@@ -99,14 +99,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.42,
+     "au": 4.6,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.51,
+     "au": 4.178,
      "mot": "eau",
      "texte": "Plus d'eau : plus grave",
      "x": 0.275,
@@ -116,7 +116,7 @@
    ],
    "image2": {
     "nom": "lecon-597-4-suite",
-    "au": 6.9,
+    "au": 6.139,
     "mot": "grave"
    }
   },
@@ -132,24 +132,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.94,
+     "au": 5.78,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 8.01,
+     "au": 6.955,
      "mot": "doigts",
      "texte": "Les doigts mouillés frottent",
      "x": 0.222,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 10.2
+     "fin": 8.7
     },
     {
      "type": "badge",
-     "au": 10.2,
+     "au": 8.7,
      "mot": "harmonica",
      "texte": "L'harmonica de verre",
      "x": 0.284,
@@ -166,7 +166,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.372,
      "mot": "tape",
      "geste": "LeverLaMain"
     },
@@ -182,17 +182,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.2,
+     "au": 1.372,
      "mot": "tape",
      "texte": "Je tape, je frotte, je secoue",
      "x": 0.232,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.99
+     "fin": 5.992
     },
     {
      "type": "badge",
-     "au": 5.99,
+     "au": 5.992,
      "mot": "son@1",
      "texte": "Chaque objet a son propre son",
      "x": 0.199,

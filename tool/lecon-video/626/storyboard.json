@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 54,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 49,
  "deja_dit": "assets/voix/cours-626.mp3",
  "a_enregistrer": [
   "Quand il joue de la lyre, les animaux s'approchent et les arbres se penchent pour l'écouter.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.98,
+     "au": 2.511,
      "mot": "charme",
      "geste": "PresenterEcran"
     },
@@ -61,16 +61,12 @@
     {
      "au": 0.6,
      "geste": "Idee"
-    },
-    {
-     "au": 3.64,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.41,
+     "au": 4.025,
      "mot": "ecouter",
      "texte": "Ils s'approchent pour écouter",
      "x": 0.208,
@@ -91,14 +87,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 7.83,
+     "au": 6.33,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 9.81,
+     "au": 7.629,
      "mot": "condition",
      "texte": "Ne pas se retourner",
      "x": 0.295,
@@ -108,7 +104,7 @@
    ],
    "image2": {
     "nom": "lecon-626-3-suite",
-    "au": 3.91,
+    "au": 3.212,
     "mot": "descend"
    }
   },
@@ -127,7 +123,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.81,
+     "au": 2.51,
      "mot": "perd",
      "texte": "Perdue pour toujours",
      "x": 0.28,
@@ -146,16 +142,12 @@
     {
      "au": 0.6,
      "geste": "TopLa"
-    },
-    {
-     "au": 3.37,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.7,
+     "au": 4.241,
      "mot": "grands",
      "texte": "Un des premiers grands opéras",
      "x": 0.193,
@@ -172,7 +164,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 5.08,
+     "au": 4.862,
      "mot": "mythe",
      "geste": "Idee"
     },
@@ -188,17 +180,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.92,
+     "au": 3.762,
      "mot": "retourner",
      "texte": "Ne pas se retourner !",
      "x": 0.285,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.28
+     "fin": 6.302
     },
     {
      "type": "badge",
-     "au": 7.28,
+     "au": 6.302,
      "mot": "opera",
      "texte": "1607 : un des premiers opéras",
      "x": 0.208,

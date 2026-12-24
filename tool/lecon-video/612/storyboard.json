@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 64,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 59,
  "deja_dit": "assets/voix/cours-612.mp3",
  "a_enregistrer": [
   "Vers 30 ans, il comprend qu'il devient sourd. Mais il continue de composer : il entend la musique dans sa tête.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.81,
+     "au": 1.171,
      "mot": "entendait",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 4.51,
+     "au": 4.251,
      "mot": "musiques",
      "texte": "L'Ode à la joie",
      "x": 0.349,
@@ -63,14 +63,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.45,
+     "au": 3.87,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.09,
+     "au": 6.189,
      "mot": "tete",
      "texte": "La musique est dans sa tête",
      "x": 0.224,
@@ -80,7 +80,7 @@
    ],
    "image2": {
     "nom": "lecon-612-2-suite",
-    "au": 7.09,
+    "au": 6.189,
     "mot": "tete"
    }
   },
@@ -96,14 +96,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.78,
+     "au": 5.41,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.77,
+     "au": 5.866,
      "mot": "poeme",
      "texte": "Un poème de Schiller",
      "x": 0.283,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-612-3-suite",
-    "au": 4.76,
+    "au": 4.171,
     "mot": "chante"
    }
   },
@@ -129,14 +129,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.54,
+     "au": 6.16,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.12,
+     "au": 5.845,
      "mot": "commence",
      "texte": "Des notes voisines",
      "x": 0.303,
@@ -146,7 +146,7 @@
    ],
    "image2": {
     "nom": "lecon-612-4-suite",
-    "au": 7.09,
+    "au": 7.17,
     "mot": "mi@1"
    }
   },
@@ -162,24 +162,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.04,
+     "au": 5.27,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.66,
+     "au": 3.097,
      "mot": "europeen",
      "texte": "L'hymne européen",
      "x": 0.306,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.6
+     "fin": 4.768
     },
     {
      "type": "badge",
-     "au": 5.6,
+     "au": 4.768,
      "mot": "paroles",
      "texte": "Sans paroles",
      "x": 0.356,
@@ -196,7 +196,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.56,
+     "au": 4.479,
      "mot": "fraternite",
      "geste": "Coeur"
     },
@@ -212,17 +212,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.02,
+     "au": 3.179,
      "mot": "joie",
      "texte": "Ludwig van Beethoven",
      "x": 0.268,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.7
+     "fin": 6.219
     },
     {
      "type": "badge",
-     "au": 6.7,
+     "au": 6.219,
      "mot": "hymne",
      "texte": "L'hymne de l'Europe",
      "x": 0.293,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 59,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 50,
  "deja_dit": "assets/voix/cours-629.mp3",
  "a_enregistrer": [
   "Certains créent : la compositrice ou le compositeur invente la musique, la parolière ou le parolier écrit les textes.",
@@ -24,7 +24,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.83,
+     "au": 3.931,
      "mot": "voit",
      "geste": "PresenterEcran"
     },
@@ -42,7 +42,7 @@
     },
     {
      "type": "badge",
-     "au": 3.53,
+     "au": 3.291,
      "mot": "metiers",
      "texte": "Des dizaines de métiers",
      "x": 0.259,
@@ -64,7 +64,7 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.53,
+     "au": 3.63,
      "geste": "PouceLeve"
     }
    ],
@@ -82,14 +82,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.37,
+     "au": 3.59,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-629-3-suite",
-    "au": 6.52,
+    "au": 5.48,
     "mot": "accordeur"
    }
   },
@@ -103,16 +103,12 @@
     {
      "au": 0.6,
      "geste": "Idee"
-    },
-    {
-     "au": 3.13,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.14,
+     "au": 0.768,
      "mot": "son",
      "texte": "Ingénieure, ingénieur du son",
      "x": 0.215,
@@ -122,7 +118,7 @@
    ],
    "image2": {
     "nom": "lecon-629-4-suite",
-    "au": 3.99,
+    "au": 2.967,
     "mot": "enregistre"
    }
   },
@@ -136,10 +132,6 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
-    },
-    {
-     "au": 3.17,
-     "geste": "PresenterEcran"
     }
    ],
    "elements": []
@@ -156,7 +148,7 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.3,
+     "au": 3.67,
      "geste": "Idee"
     }
    ],
@@ -170,7 +162,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.78,
+     "au": 1.848,
      "mot": "fabrique",
      "geste": "PresenterEcran"
     },
@@ -186,27 +178,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.2,
+     "au": 1.428,
      "mot": "luthiere",
      "texte": "Elle fabrique le violon",
      "x": 0.276,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.08
+     "fin": 3.008
     },
     {
      "type": "badge",
-     "au": 3.08,
+     "au": 3.008,
      "mot": "ingenieur",
      "texte": "Il règle les micros",
      "x": 0.315,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 5.67
+     "fin": 5.168
     },
     {
      "type": "badge",
-     "au": 5.67,
+     "au": 5.168,
      "mot": "cheffe",
      "texte": "Elle dirige l'orchestre",
      "x": 0.281,

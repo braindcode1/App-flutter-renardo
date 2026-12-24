@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 67,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 60,
  "deja_dit": "assets/voix/cours-618.mp3",
  "a_enregistrer": [
   "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues. Une phrase est souvent chantée deux fois, puis une autre lui répond.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.85,
+     "au": 4.751,
      "mot": "batterie",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 2.23,
+     "au": 3.211,
      "mot": "saxophone",
      "texte": "Le saxophone invente !",
      "x": 0.265,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 9.04,
+     "au": 7.4,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.81,
+     "au": 6.072,
      "mot": "peines",
      "texte": "Des peines et des espoirs",
      "x": 0.244,
@@ -80,7 +80,7 @@
    ],
    "image2": {
     "nom": "lecon-618-2-suite",
-    "au": 10.91,
+    "au": 9.232,
     "mot": "phrase"
    }
   },
@@ -96,14 +96,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.35,
+     "au": 4.62,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-618-3-suite",
-    "au": 8.14,
+    "au": 7.072,
     "mot": "jazz"
    }
   },
@@ -119,14 +119,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.42,
+     "au": 4.38,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.15,
+     "au": 4.394,
      "mot": "inventent",
      "texte": "Ils inventent en jouant",
      "x": 0.269,
@@ -136,7 +136,7 @@
    ],
    "image2": {
     "nom": "lecon-618-4-suite",
-    "au": 3.02,
+    "au": 2.271,
     "mot": "improvisent"
    }
   },
@@ -152,14 +152,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.5,
+     "au": 4.58,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.83,
+     "au": 4.309,
      "mot": "depose",
      "texte": "Son brevet : 1846",
      "x": 0.319,
@@ -176,7 +176,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 6.9,
+     "au": 5.782,
      "mot": "improvise",
      "geste": "Idee"
     },
@@ -192,17 +192,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 4.38,
+     "au": 3.602,
      "mot": "noirs",
      "texte": "Créés par des musiciens noirs",
      "x": 0.206,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.9
+     "fin": 5.782
     },
     {
      "type": "badge",
-     "au": 6.9,
+     "au": 5.782,
      "mot": "improvise",
      "texte": "Improviser : inventer en jouant",
      "x": 0.195,

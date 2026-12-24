@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 58,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-605.mp3",
  "a_enregistrer": [
   "La flûte à bec est un instrument à vent de la famille des bois. Elle a un bec où l'on pose les lèvres, et des trous : sept devant et un derrière.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.82,
+     "au": 2.491,
      "mot": "flute",
      "geste": "PresenterEcran"
     },
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.77,
+     "au": 4.98,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-605-2-suite",
-    "au": 7.87,
+    "au": 7.031,
     "mot": "sept"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 6.51,
+     "au": 6.26,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.79,
+     "au": 2.989,
      "mot": "grave",
      "texte": "Plus de trous : plus grave",
      "x": 0.248,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.02
+     "fin": 4.162
     },
     {
      "type": "badge",
-     "au": 5.02,
+     "au": 4.162,
      "mot": "pouce",
      "texte": "Le pouce, derrière",
      "x": 0.31,
@@ -138,14 +138,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.47,
+     "au": 5.23,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 9.42,
+     "au": 7.58,
      "mot": "grotte",
      "texte": "Trouvée dans une grotte",
      "x": 0.252,
@@ -162,7 +162,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.3,
+     "au": 2.21,
      "mot": "bouche",
      "geste": "Idee"
     },
@@ -178,17 +178,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.3,
+     "au": 2.21,
      "mot": "bouche",
      "texte": "Mes doigts bouchent les trous",
      "x": 0.202,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.44
+     "fin": 5.27
     },
     {
      "type": "badge",
-     "au": 6.44,
+     "au": 5.27,
      "mot": "grave",
      "texte": "Plus de trous bouchés : plus grave",
      "x": 0.168,

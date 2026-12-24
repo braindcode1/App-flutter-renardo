@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 61,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-611.mp3",
  "a_enregistrer": [
   "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse. Le djembé est un tambour que l'on frappe à mains nues.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.15,
+     "au": 3.571,
      "mot": "flute",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 5.41,
+     "au": 5.631,
      "mot": "tour",
      "texte": "La musique fait le tour du monde",
      "x": 0.177,
@@ -63,24 +63,24 @@
      "geste": "Idee"
     },
     {
-     "au": 5.69,
+     "au": 4.37,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.24,
+     "au": 1.863,
      "mot": "21",
      "texte": "21 cordes",
      "x": 0.388,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.18
+     "fin": 4.898
     },
     {
      "type": "badge",
-     "au": 6.18,
+     "au": 4.898,
      "mot": "djembe",
      "texte": "À mains nues",
      "x": 0.353,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-611-2-suite",
-    "au": 6.18,
+    "au": 4.898,
     "mot": "djembe"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 5.07,
+     "au": 4.27,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-611-3-suite",
-    "au": 3.91,
+    "au": 3.398,
     "mot": "japon"
    }
   },
@@ -127,16 +127,12 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.83,
-     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.31,
+     "au": 3.592,
      "mot": "tuyaux",
      "texte": "Des tuyaux de longueurs différentes",
      "x": 0.143,
@@ -157,14 +153,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.89,
+     "au": 4.71,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.83,
+     "au": 4.185,
      "mot": "fabrique",
      "texte": "Des bidons martelés",
      "x": 0.288,
@@ -181,7 +177,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.37,
+     "au": 2.294,
      "mot": "fabriquent",
      "geste": "Idee"
     },
@@ -197,17 +193,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 6.71,
+     "au": 5.134,
      "mot": "bois",
      "texte": "Du bois, des peaux",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.01
+     "fin": 6.454
     },
     {
      "type": "badge",
-     "au": 8.01,
+     "au": 6.454,
      "mot": "metal",
      "texte": "Du métal, des roseaux",
      "x": 0.274,

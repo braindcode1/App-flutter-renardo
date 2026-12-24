@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 64,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 56,
  "deja_dit": "assets/voix/cours-625.mp3",
  "a_enregistrer": [
   "Quand on entend plusieurs voix différentes en même temps, c'est une polyphonie.",
@@ -24,7 +24,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.92,
+     "au": 3.231,
      "mot": "accorde",
      "geste": "PresenterEcran"
     },
@@ -62,10 +62,6 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.13,
-     "geste": "LeverLaMain"
     }
    ],
    "elements": []
@@ -82,24 +78,24 @@
      "geste": "Idee"
     },
     {
-     "au": 4.96,
+     "au": 4.47,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.4,
+     "au": 1.719,
      "mot": "tient",
      "texte": "Une seule note, tenue",
      "x": 0.277,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.87
+     "fin": 7.143
     },
     {
      "type": "badge",
-     "au": 7.87,
+     "au": 7.143,
      "mot": "motif",
      "texte": "Un petit motif répété",
      "x": 0.282,
@@ -109,7 +105,7 @@
    ],
    "image2": {
     "nom": "lecon-625-3-suite",
-    "au": 4.82,
+    "au": 4.358,
     "mot": "ostinato"
    }
   },
@@ -125,14 +121,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.14,
+     "au": 3.93,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-625-4-suite",
-    "au": 4.04,
+    "au": 3.888,
     "mot": "contrepoint"
    }
   },
@@ -148,7 +144,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.14,
+     "au": 3.93,
      "geste": "Idee"
     }
    ],
@@ -166,14 +162,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.52,
+     "au": 4.95,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.58,
+     "au": 5.413,
      "mot": "inscrit",
      "texte": "Un trésor de l'UNESCO",
      "x": 0.273,
@@ -190,7 +186,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.37,
+     "au": 2.336,
      "mot": "chanter",
      "geste": "Idee"
     },
@@ -206,17 +202,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 4.12,
+     "au": 3.456,
      "mot": "voix",
      "texte": "Plusieurs voix différentes",
      "x": 0.238,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.8
+     "fin": 6.296
     },
     {
      "type": "badge",
-     "au": 7.8,
+     "au": 6.296,
      "mot": "ecoute",
      "texte": "Je tiens ma voix et j'écoute",
      "x": 0.232,

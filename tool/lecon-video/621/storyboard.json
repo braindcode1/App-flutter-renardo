@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 61,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-621.mp3",
  "a_enregistrer": [
   "À Strasbourg, un officier, Claude Joseph Rouget de Lisle, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ».",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.98,
+     "au": 2.051,
      "mot": "strasbourg",
      "geste": "PresenterEcran"
     },
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 6.28,
+     "au": 5.41,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 8.07,
+     "au": 6.958,
      "mot": "chant@2",
      "texte": "Pour l'armée du Rhin",
      "x": 0.287,
@@ -91,14 +91,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.84,
+     "au": 3.67,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.26,
+     "au": 4.951,
      "mot": "appellent",
      "texte": "« La Marseillaise »",
      "x": 0.307,
@@ -108,7 +108,7 @@
    ],
    "image2": {
     "nom": "lecon-621-3-suite",
-    "au": 3.34,
+    "au": 2.296,
     "mot": "arrivant"
    }
   },
@@ -124,14 +124,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.11,
+     "au": 3.85,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-621-4-suite",
-    "au": 6.9,
+    "au": 5.283,
     "mot": "hymne"
    }
   },
@@ -147,14 +147,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.73,
+     "au": 4.08,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.48,
+     "au": 4.864,
      "mot": "hymne",
      "texte": "C'est écrit dans la Constitution",
      "x": 0.197,
@@ -171,7 +171,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 6.0,
+     "au": 4.673,
      "mot": "revolution",
      "geste": "Idee"
     },
@@ -187,17 +187,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.04,
+     "au": 2.033,
      "mot": "nait",
      "texte": "Avril 1792",
      "x": 0.387,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.19
+     "fin": 6.373
     },
     {
      "type": "badge",
-     "au": 8.19,
+     "au": 6.373,
      "mot": "hymne",
      "texte": "L'hymne national de la France",
      "x": 0.207,

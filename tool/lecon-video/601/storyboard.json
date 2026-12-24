@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 57,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-601.mp3",
  "a_enregistrer": [
   "Pour ranger les sons, les musiciens leur ont donné des noms : do, ré, mi, fa, sol, la, si. Ce sont les sept notes.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.12,
+     "au": 4.511,
      "mot": "monter",
      "geste": "LeverLesBras"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 2.43,
+     "au": 3.351,
      "mot": "sept",
      "texte": "7 petites marches",
      "x": 0.313,
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.57,
+     "au": 4.79,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.9,
+     "au": 7.453,
      "mot": "sept@1",
      "texte": "7 notes",
      "x": 0.406,
@@ -91,14 +91,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.99,
+     "au": 4.39,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-601-3-suite",
-    "au": 8.0,
+    "au": 7.058,
     "mot": "aigu"
    }
   },
@@ -114,14 +114,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.84,
+     "au": 3.86,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.67,
+     "au": 6.135,
      "mot": "gamme",
      "texte": "C'est une gamme",
      "x": 0.32,
@@ -142,14 +142,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.39,
+     "au": 5.83,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-601-5-suite",
-    "au": 9.1,
+    "au": 7.712,
     "mot": "disait"
    }
   },
@@ -161,7 +161,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.78,
+     "au": 1.813,
      "mot": "noms",
      "geste": "PresenterEcran"
     },
@@ -177,17 +177,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.46,
+     "au": 1.533,
      "mot": "sept",
      "texte": "7 notes, toujours dans l'ordre",
      "x": 0.21,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.92
+     "fin": 5.113
     },
     {
      "type": "badge",
-     "au": 5.92,
+     "au": 5.113,
      "mot": "recommence",
      "texte": "Après si, on recommence : do",
      "x": 0.213,

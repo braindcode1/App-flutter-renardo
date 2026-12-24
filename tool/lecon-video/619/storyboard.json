@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 46,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 47,
  "deja_dit": "assets/voix/cours-619.mp3",
  "a_enregistrer": [
   "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.81,
+     "au": 1.191,
      "mot": "melodie",
      "geste": "LeverLaMain"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 1.91,
+     "au": 1.951,
      "mot": "question",
      "texte": "Question… et réponse !",
      "x": 0.265,
@@ -66,7 +66,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.53,
+     "au": 1.303,
      "mot": "choisis",
      "texte": "Je choisis 5 notes",
      "x": 0.315,
@@ -87,14 +87,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.03,
+     "au": 3.36,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.19,
+     "au": 5.227,
      "mot": "termine",
      "texte": "Ce n'est pas terminé…",
      "x": 0.278,
@@ -115,14 +115,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.51,
+     "au": 3.39,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.4,
+     "au": 5.181,
      "mot": "arrive",
      "texte": "On se sent arrivé !",
      "x": 0.31,
@@ -143,14 +143,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.09,
+     "au": 4.79,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-619-5-suite",
-    "au": 2.81,
+    "au": 4.298,
     "mot": "reponse"
    }
   },
@@ -162,7 +162,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.51,
+     "au": 3.699,
      "mot": "question",
      "geste": "Reflechir"
     },
@@ -178,17 +178,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.28,
+     "au": 2.719,
      "mot": "suspens",
      "texte": "La question reste en suspens",
      "x": 0.211,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.6
+     "fin": 4.739
     },
     {
      "type": "badge",
-     "au": 5.6,
+     "au": 4.739,
      "mot": "reponse",
      "texte": "La réponse se termine",
      "x": 0.273,

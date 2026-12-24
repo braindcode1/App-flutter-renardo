@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 63,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 55,
  "deja_dit": "assets/voix/cours-614.mp3",
  "a_enregistrer": [
   "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.79,
+     "au": 4.131,
      "mot": "ferme",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 5.74,
+     "au": 5.651,
      "mot": "foret",
      "texte": "Tu es dans la forêt !",
      "x": 0.297,
@@ -63,14 +63,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.91,
+     "au": 4.06,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-614-2-suite",
-    "au": 6.12,
+    "au": 5.071,
     "mot": "vagues"
    }
   },
@@ -86,7 +86,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.19,
+     "au": 4.33,
      "geste": "LeverLaMain"
     }
    ],
@@ -104,14 +104,14 @@
      "geste": "Idee"
     },
     {
-     "au": 5.03,
+     "au": 4.42,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.71,
+     "au": 5.934,
      "mot": "temps",
      "texte": "De gauche à droite",
      "x": 0.304,
@@ -121,7 +121,7 @@
    ],
    "image2": {
     "nom": "lecon-614-4-suite",
-    "au": 3.86,
+    "au": 3.321,
     "mot": "vague"
    }
   },
@@ -137,14 +137,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 7.33,
+     "au": 5.45,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 8.26,
+     "au": 6.348,
      "mot": "eleves",
      "texte": "Une promenade à écouter",
      "x": 0.24,
@@ -161,7 +161,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.17,
+     "au": 2.258,
      "mot": "raconte",
      "geste": "Idee"
     },
@@ -177,17 +177,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.89,
+     "au": 2.918,
      "mot": "lieu",
      "texte": "Un lieu raconté en sons",
      "x": 0.263,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.64
+     "fin": 5.838
     },
     {
      "type": "badge",
-     "au": 6.64,
+     "au": 5.838,
      "mot": "ordre",
      "texte": "Je les range dans l'ordre",
      "x": 0.256,

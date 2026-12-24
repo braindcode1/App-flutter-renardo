@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 53,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 46,
  "deja_dit": "assets/voix/cours-627.mp3",
  "a_enregistrer": [
   "Chaque piste contient un instrument ou une voix. Une boucle est un petit extrait qui se répète sans coupure.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 5.22,
+     "au": 4.771,
      "mot": "studio",
      "geste": "PresenterEcran"
     },
@@ -63,24 +63,24 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.41,
+     "au": 3.28,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.55,
+     "au": 0.4,
      "mot": "piste",
      "texte": "Une piste",
      "x": 0.386,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.78
+     "fin": 2.937
     },
     {
      "type": "badge",
-     "au": 3.78,
+     "au": 2.937,
      "mot": "boucle",
      "texte": "Une boucle qui se répète",
      "x": 0.251,
@@ -101,14 +101,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.38,
+     "au": 4.27,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 8.45,
+     "au": 6.75,
      "mot": "melodie",
      "texte": "Batterie, basse, mélodie",
      "x": 0.255,
@@ -118,7 +118,7 @@
    ],
    "image2": {
     "nom": "lecon-627-3-suite",
-    "au": 6.18,
+    "au": 4.774,
     "mot": "batterie"
    }
   },
@@ -134,7 +134,7 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.48,
+     "au": 3.01,
      "geste": "PouceLeve"
     }
    ],
@@ -152,7 +152,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.37,
+     "au": 3.71,
      "geste": "LeverLaMain"
     }
    ],
@@ -166,7 +166,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.389,
      "mot": "pose",
      "geste": "Idee"
     },
@@ -182,17 +182,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.78,
+     "au": 1.789,
      "mot": "boucles",
      "texte": "Des boucles sur des pistes",
      "x": 0.235,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.44
+     "fin": 3.849
     },
     {
      "type": "badge",
-     "au": 4.44,
+     "au": 3.849,
      "mot": "volume",
      "texte": "Le mixage : régler les volumes",
      "x": 0.204,

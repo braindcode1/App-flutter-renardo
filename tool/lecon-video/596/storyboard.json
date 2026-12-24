@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 62,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 55,
  "deja_dit": "assets/voix/cours-596.mp3",
  "a_enregistrer": [
   "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.11,
+     "au": 4.371,
      "mot": "marche",
      "geste": "LeverLesBras"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 2.56,
+     "au": 3.091,
      "mot": "petit",
      "texte": "Un petit cœur qui bat",
      "x": 0.282,
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 8.84,
+     "au": 7.86,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-596-2-suite",
-    "au": 7.8,
+    "au": 6.637,
     "mot": "regulier"
    }
   },
@@ -84,10 +84,6 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
-    },
-    {
-     "au": 3.21,
-     "geste": "PresenterEcran"
     }
    ],
    "elements": []
@@ -104,14 +100,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.49,
+     "au": 3.77,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-596-4-suite",
-    "au": 5.09,
+    "au": 3.814,
     "mot": "toc"
    }
   },
@@ -127,14 +123,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.77,
+     "au": 4.48,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.51,
+     "au": 5.244,
      "mot": "beethoven",
      "texte": "Beethoven s'en est servi",
      "x": 0.253,
@@ -151,7 +147,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.95,
+     "au": 2.604,
      "mot": "regulier",
      "geste": "Idee"
     },
@@ -167,17 +163,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.95,
+     "au": 2.604,
      "mot": "regulier",
      "texte": "Un battement régulier",
      "x": 0.272,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.04
+     "fin": 3.824
     },
     {
      "type": "badge",
-     "au": 4.04,
+     "au": 3.824,
      "mot": "marche",
      "texte": "Un pas à chaque battement",
      "x": 0.227,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 49,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 44,
  "deja_dit": "assets/voix/cours-602.mp3",
  "a_enregistrer": [
   "À gauche, les sons sont graves ; à droite, ils sont aigus.",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 4.44,
+     "au": 4.051,
      "mot": "piano",
      "geste": "PresenterEcran"
     },
@@ -66,7 +66,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-602-2-suite",
-    "au": 2.24,
+    "au": 2.554,
     "mot": "droite"
    }
   },
@@ -82,24 +82,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.31,
+     "au": 5.19,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.66,
+     "au": 3.219,
      "mot": "groupes",
      "texte": "Les noires : mon repère",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.48
+     "fin": 6.248
     },
     {
      "type": "badge",
-     "au": 7.48,
+     "au": 6.248,
      "mot": "gauche",
      "texte": "Le do est ici",
      "x": 0.366,
@@ -109,7 +109,7 @@
    ],
    "image2": {
     "nom": "lecon-602-3-suite",
-    "au": 7.48,
+    "au": 6.248,
     "mot": "gauche"
    }
   },
@@ -123,16 +123,12 @@
     {
      "au": 0.6,
      "geste": "TopLa"
-    },
-    {
-     "au": 3.71,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-602-4-suite",
-    "au": 3.34,
+    "au": 2.565,
     "mot": "frappe"
    }
   },
@@ -151,7 +147,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-602-5-suite",
-    "au": 3.28,
+    "au": 3.46,
     "mot": "52"
    }
   },
@@ -163,7 +159,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 6.38,
+     "au": 5.025,
      "mot": "trouve",
      "geste": "Idee"
     },
@@ -179,7 +175,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 1.985,
      "mot": "touche",
      "texte": "Le do : à gauche des deux noires",
      "x": 0.186,

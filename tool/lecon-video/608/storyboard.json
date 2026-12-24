@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
- "duree_estimee": 53,
+ "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-608.mp3",
  "a_enregistrer": [
   "La noire a une petite tête pleine et une queue : elle dure un temps, c'est-à-dire un battement de la pulsation. On peut dire « ta ».",
@@ -23,7 +23,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.88,
+     "au": 1.191,
      "mot": "noire",
      "geste": "PresenterEcran"
     },
@@ -41,7 +41,7 @@
     },
     {
      "type": "badge",
-     "au": 2.11,
+     "au": 2.451,
      "mot": "croches",
      "texte": "Tu sais lire un rythme !",
      "x": 0.269,
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.11,
+     "au": 4.57,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-608-2-suite",
-    "au": 8.0,
+    "au": 6.851,
     "mot": "dire"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.53,
+     "au": 4.27,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-608-3-suite",
-    "au": 6.9,
+    "au": 6.294,
     "mot": "dit"
    }
   },
@@ -109,14 +109,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.76,
+     "au": 3.43,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.96,
+     "au": 4.747,
      "mot": "compte",
      "texte": "Je compte dans ma tête",
      "x": 0.261,
@@ -137,14 +137,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.36,
+     "au": 3.73,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.18,
+     "au": 4.174,
      "mot": "dit",
      "texte": "Ta, ta, ti-ti, ta",
      "x": 0.353,
@@ -161,7 +161,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.2,
+     "au": 1.379,
      "mot": "noire",
      "geste": "Idee"
     },
@@ -177,27 +177,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.2,
+     "au": 1.379,
      "mot": "noire",
      "texte": "La noire : 1 temps",
      "x": 0.318,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.14
+     "fin": 3.079
     },
     {
      "type": "badge",
-     "au": 3.14,
+     "au": 3.079,
      "mot": "croches",
      "texte": "2 croches : 1 temps",
      "x": 0.305,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 6.04
+     "fin": 5.119
     },
     {
      "type": "badge",
-     "au": 6.04,
+     "au": 5.119,
      "mot": "soupir",
      "texte": "Le soupir : 1 temps de silence",
      "x": 0.214,
