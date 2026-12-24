@@ -418,8 +418,8 @@ void main() {
       });
     }
   }, timeout: const Timeout(Duration(minutes: 4)));
-  // les films de la fête, image par image (build/site/fete-…/), pour les regarder
-  for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {
+  // les films de la fête, image par image (build/site/fete-…/) : 345 images, montées en vidéo par tool/riko/demo-fete.sh
+  for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 96), ('argent', 2, 155, 99), ('or', 3, 48, 150)]) {
     testWidgets('film $metal', (t) async {
       final p = await famille();
       await p.noter(num, etoiles);
