@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../data/accessoires.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../jeux/serveur.dart';
@@ -89,8 +90,11 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
 
   /// Change la tenue de l'élève [e] sans recharger la scène.
   void habiller(Eleve e, Tenue t) => envoyer('habiller', [
-        {'cheveux': _hex(t.teinte(e)), 'pull': _hex(pulls[t.pull].couleur), 'tenue': '/3d/tenue/pull-${t.pull}.webp', 'lunettes': t.lunettes},
+        {'cheveux': _hex(t.teinte(e)), 'pull': _hex(pulls[t.pull].couleur), 'tenue': '/3d/tenue/pull-${t.pull}.webp', 'lunettes': t.lunettes, 'porte': {for (final a in t.accessoires.entries) '${a.key}_${a.value.id}': _hex(encres[a.value.encre].couleur)}},
       ]);
+
+  /// L'école en images animées autour de lui (jeux-src/demo.js) ; null : rien. Sans scène 3D, il ne se passe rien.
+  void demo(String? nom) => envoyer('demo', [nom]);
 
   static String _hex(Color c) => '#${(c.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}';
 

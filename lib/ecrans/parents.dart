@@ -89,7 +89,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.15.0';
+  static const version = '1.16.0';
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
@@ -456,6 +456,14 @@ class Parents extends StatelessWidget {
     (
       'Voix et jeux',
       'La voix de Riko et les jeux 3D sont enregistrés dans l\'application. Les jeux passent par un petit serveur interne au téléphone, jamais par Internet.',
+    ),
+    (
+      'Récré à deux téléphones',
+      'Après une question réservée aux parents, deux téléphones du même Wi-Fi peuvent jouer ensemble avec un code. Ils se parlent directement, sans Internet ni compte, et s\'échangent seulement l\'élève choisi, ses vêtements, les coups du jeu et des mots tout faits. Rien n\'est gardé.',
+    ),
+    (
+      'Emporter son avatar',
+      'La carte et le fichier 3D de l\'avatar ne sortent de l\'application que si un adulte répond à la question, puis choisit où les envoyer. Ils ne portent ni prénom ni information sur l\'enfant.',
     ),
     Version.horsLigne
         ? ('Vidéos de cours', 'Les vidéos de cours sont dans l\'application. Elle ne se connecte jamais à Internet.')

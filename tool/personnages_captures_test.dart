@@ -90,7 +90,7 @@ void main() {
     Widget habits(Progres p) => EcranVestiaire(progres: p, eleve: Equipe.de('awa') as Eleve);
     await capture(t, 'vetements', habits, 'awa', tel, lecons: 6, tenue: const Tenue(2, 3, true));
     await capture(t, 'cheveux', habits, 'awa', tel, tenue: const Tenue(2, 3, true), onglet: 'cheveux');
-    await capture(t, 'lunettes', habits, 'awa', tel, tenue: const Tenue(2, 3, true), onglet: 'lunettes');
+    await capture(t, 'lunettes', habits, 'awa', tel, tenue: const Tenue(2, 3, true), onglet: 'yeux');
     await capture(t, 'vetements-petit', habits, 'awa', const Size(320, 568), tenue: const Tenue(2, 3, true));
   });
 }

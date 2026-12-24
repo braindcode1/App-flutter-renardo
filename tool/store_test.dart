@@ -59,6 +59,7 @@ void main() {
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     for (final (famille, fichiers) in const [
       ('Baloo2', ['fonts/Baloo2-600', 'fonts/Baloo2-700', 'fonts/Baloo2-800']),
+      ('Musique', ['fonts/Musique']),
       ('Nunito', ['fonts/Nunito-400', 'fonts/Nunito-600', 'fonts/Nunito-700', 'fonts/Nunito-800']),
     ]) {
       final l = FontLoader(famille);
@@ -143,12 +144,14 @@ void main() {
           return Image.memory(image, fit: BoxFit.fill, width: c.maxWidth, height: c.maxHeight);
         });
     addTearDown(() => SceneWeb.rendu = null);
+    debugDisableShadows = false; // les vraies ombres, pas des contours noirs
     await t.pumpWidget(ecran);
     await t.pump();
     if (avant != null) await avant();
     await images(t);
     await t.pump(const Duration(milliseconds: 400));
     await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../$dossier/brut/$format-$nom.png'));
+    debugDisableShadows = true;
     await t.pumpWidget(const SizedBox.shrink());
     await t.pump(const Duration(seconds: 10));
   }

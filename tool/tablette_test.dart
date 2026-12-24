@@ -41,10 +41,15 @@ import 'package:shared_preferences/shared_preferences.dart';
 const tailles = {
   '10v': Size(800, 1280), // 10 pouces, 16:10
   '10h': Size(1280, 800),
+  'tel': Size(412, 915), // téléphones
+  'petit': Size(360, 740),
   '11v': Size(834, 1194), // 11 pouces, 4:3
   '11h': Size(1194, 834),
 };
 const seule = String.fromEnvironment('TAILLE');
+
+/// Un seul écran : `--dart-define=ECRAN=accueil`.
+const seul = String.fromEnvironment('ECRAN');
 
 void main() {
   late Contenu contenu;
@@ -58,6 +63,7 @@ void main() {
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     for (final (famille, fichiers) in const [
       ('Baloo2', ['fonts/Baloo2-600', 'fonts/Baloo2-700', 'fonts/Baloo2-800']),
+      ('Musique', ['fonts/Musique']),
       ('Nunito', ['fonts/Nunito-400', 'fonts/Nunito-600', 'fonts/Nunito-700', 'fonts/Nunito-800']),
     ]) {
       final l = FontLoader(famille);
@@ -121,10 +127,12 @@ void main() {
   for (final MapEntry(key: taille, value: dp) in tailles.entries) {
     if (seule.isNotEmpty && seule != taille) continue;
     for (final MapEntry(key: nom, value: ecran) in ecrans.entries) {
+      if (seul.isNotEmpty ? seul != nom : dp.shortestSide < 600) continue; // les téléphones : seulement sur demande
       testWidgets('$taille-$nom', (t) async {
         t.view.physicalSize = dp;
         t.view.devicePixelRatio = 1;
         addTearDown(t.view.reset);
+        debugDisableShadows = false; // les vraies ombres, pas des contours noirs
         await t.pumpWidget(ecran(await progres(neuf: nom == 'bienvenue')));
         await t.pump(const Duration(seconds: 1));
         for (var i = 0; i < 2; i++) {
@@ -136,6 +144,7 @@ void main() {
           await t.pump(const Duration(milliseconds: 500));
         }
         await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../build/tablette/$taille-$nom.png'));
+        debugDisableShadows = true;
         await t.pumpWidget(const SizedBox.shrink());
         await t.pump(const Duration(seconds: 10));
       });

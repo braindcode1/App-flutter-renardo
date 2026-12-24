@@ -8,6 +8,7 @@
 // `d` les doigts pliés de 0 à 1 (un nombre, ou [pouce, index, majeur, annulaire, auriculaire]), `tete: true` si la main
 // suit la tête, `c` où part le coude. Sans description, le bras garde la pose de repos.
 import * as THREE from 'three';
+import { gestesAvatar } from './gestes-avatar.js';
 
 const V = (a) => new THREE.Vector3(...a);
 const { sin, cos, PI, max, min, abs } = Math;
@@ -191,6 +192,8 @@ export const GESTES = {
   },
 };
 
+Object.assign(GESTES, gestesAvatar({ doux, monte, palier, onde, vers, HANCHE, OUVERTE, VENTRE, POING_HAUT, DOIGTS, JOIE, RIRE }));
+
 /** Il montre un écran posé à côté de lui : le bras de ce côté tendu, paume ouverte, l'autre main sur la hanche. */
 function presenter(cote, autre, b, vite) {
   const s = cote === 'G' ? 1 : -1;
@@ -359,6 +362,8 @@ function preparer(racine, repos) {
       if (c.tete) { tourner(os.Neck, c.tete, 0.35); tourner(os.Head, c.tete, 0.65); }
       for (const { p, ou, sens } of pieds) {
         ou.y += saut;
+        const [ex, ey, ez] = c[p === 'Left' ? 'tirG' : 'tirD'] || [0, 0, 0];
+        ou.add(V([p === 'Left' ? ex : -ex, ey, ez]));
         const L = os[`${p}UpLeg`], G = os[`${p}Leg`], F = os[`${p}Foot`];
         plier(L, G, F, ou, new THREE.Vector3(p === 'Left' ? 0.35 : -0.35, 0, 1), [D0[`${p}UpLeg`].q, D0[`${p}Leg`].q]);
         const pointe = saut ? min(28, saut * 3) : -(p === 'Right' ? c.piedD || 0 : c.piedG || 0);
