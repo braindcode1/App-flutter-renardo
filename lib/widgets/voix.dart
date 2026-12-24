@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:audioplayers/audioplayers.dart';
@@ -87,11 +88,44 @@ class Voix extends ChangeNotifier {
 
   /// Lit [texte], s'il a un enregistrement ; sinon, silence. Un second appui sur le même texte arrête la lecture.
   /// [clip] force un enregistrement précis (sinon il est retrouvé par le texte).
-  Future<void> dire(String texte, {String? clip}) async {
+  Future<void> dire(String texte, {String? clip}) {
+    _suite++;
+    return _dire(texte, clip: clip);
+  }
+
+  /// La suite en cours ([direSuite]) : dire autre chose, ou se taire, l'arrête.
+  int _suite = 0;
+
+  /// Joue plusieurs enregistrements l'un après l'autre. Le fil du bouton d'aide des devoirs : « Je suis là », le cours…
+  /// Se termine à la fin du dernier, ou dès qu'autre chose est dit.
+  Future<void> direSuite(List<String> clips) async {
+    if (!disponible) return;
+    await arreter();
+    final moi = ++_suite;
+    await preparer();
+    for (final clip in clips) {
+      final texte = _phraseDe[clip];
+      if (moi != _suite) return;
+      if (texte == null) continue;
+      await _dire(texte, clip: clip);
+      while (moi == _suite && enCours == texte) {
+        final change = Completer<void>();
+        void signal() => change.isCompleted ? null : change.complete();
+        addListener(signal);
+        await change.future;
+        removeListener(signal);
+      }
+    }
+  }
+
+  Future<void> _dire(String texte, {String? clip}) async {
     if (!disponible) return;
     try {
       await preparer();
-      if (enCours == texte) return await arreter();
+      if (enCours == texte) {
+        await _taire();
+        return _fin();
+      }
       await _taire();
       enPause = sonne = false;
       final nom = _nom(texte, clip);
@@ -140,6 +174,7 @@ class Voix extends ChangeNotifier {
   }
 
   Future<void> arreter() async {
+    _suite++;
     enPause = false;
     await _taire();
     _fin();

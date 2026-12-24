@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import '../jeux/catalogue.dart';
 import 'contenu.dart';
+import 'devoirs.dart';
 import 'kits.dart';
 import 'progres.dart';
 import 'revisions.dart';
@@ -64,6 +65,7 @@ class EtatAventure {
     return {
       'pieces': n('pieces'),
       'depense': n('depense'),
+      'devoirs': n('devoirs').clamp(0, 5000),
       'karts': l('karts'),
       'kart': brut['kart'] is String ? brut['kart'] : 'renardeau',
       'artefacts': l('artefacts'),
@@ -162,6 +164,7 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
     ...e.versJson(),
     'prenom': progres.surnom,
     'etoiles': progres.total,
+    'cadeaux': progres.cadeauxDevoirs((e.sac['devoirs'] as int?) ?? 0),
     // ses propres jeux, à poser en panneaux dans le décor de son île
     'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
     'jeux': jeuxAventure(contenu, progres),

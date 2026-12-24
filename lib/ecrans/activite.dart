@@ -12,10 +12,12 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/jeu_du_cours.dart';
 import '../widgets/lecon_animee.dart';
+import '../widgets/perfect.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
+import 'devoir.dart';
 import '../jeux/catalogue.dart';
 import 'jeux.dart';
 import 'quiz.dart';
@@ -53,7 +55,11 @@ class _EcranActiviteState extends State<EcranActivite> {
     await Voix.instance.arreter();
     if (!mounted) return;
     await EcranQuiz.ouvrir(context, activite: a, progres: widget.progres, couleur: couleur, clair: clair, contenu: widget.contenu);
+    await _perfect();
   }
+
+  /// La cinquième carte de la famille vient d'arriver : la fusion.
+  Future<void> _perfect() async => mounted ? Perfect.feter(context, widget.contenu, widget.progres, lecon: a.num) : null;
 
   Future<void> _terminer() async {
     final nb = etapesFaites.where((e) => e).length;
@@ -102,6 +108,7 @@ class _EcranActiviteState extends State<EcranActivite> {
       ]),
     );
     await Voix.instance.arreter();
+    await _perfect();
   }
 
   late final jeu = jeuxDesCours(widget.contenu)[a.num]!;
@@ -116,6 +123,7 @@ class _EcranActiviteState extends State<EcranActivite> {
     await Voix.instance.arreter();
     if (!mounted) return;
     await FicheJeu.ouvrir(context, jeu: jeu, contenu: widget.contenu, progres: widget.progres, versActivites: () {});
+    await _perfect();
   }
 
   late final clipCours = 'cours-${a.num.toString().padLeft(2, '0')}';
@@ -306,6 +314,8 @@ class _EcranActiviteState extends State<EcranActivite> {
                 listenable: widget.progres,
                 builder: (_, _) => JeuDuCours(key: _carteJeu, jeu: jeu, quiz: a.quiz, ouvert: widget.progres.ouvert(jeu, widget.contenu), etoiles: widget.progres.etoilesJeu(jeu.id), tuto: widget.contenu.tutos[jeu.id], onJouer: _jouer, versQuiz: a.quiz ? _quiz : _terminer),
               ),
+              const SizedBox(height: 14),
+              CarteLeDevoir(key: const Key('devoir'), activite: a, contenu: widget.contenu, progres: widget.progres, couleur: couleur),
             ]),
           ),
         ],
