@@ -2,6 +2,7 @@
 // Une dispute, trois phrases : celle qui apaise pose une planche du pont. Une phrase qui blesse est expliquée, sans rien casser.
 // Le pont fini, Renardeau et le hérisson (modèles officiels) se retrouvent. Pont, rivière et collines sont dessinés en code.
 import { creerPanneau, boutons } from '../panneau.js';
+import { avecVoix } from '../voix-jeu.js';
 
 // situation, [phrase qui apaise, pourquoi], [phrase qui blesse, pourquoi], [phrase qui blesse, pourquoi]
 const DISPUTES = [
@@ -13,6 +14,8 @@ const DISPUTES = [
   ['Vous cherchez, mais vous n’êtes toujours pas d’accord.', ['On demande de l’aide.', 'Un médiateur ou un adulte écoute les deux, sans choisir de gagnant.'], ['On se bat, on verra bien.', 'Frapper fait mal et ne règle rien.'], ['Je dirai du mal de toi à tous.', 'Les autres n’ont pas à être mêlés. Cela blesse encore plus.']],
   ['Quelqu’un se moque de toi chaque jour.', ['J’en parle vite à un adulte.', 'Ce n’est plus une dispute, et ce n’est pas ta faute. Un adulte doit t’aider.'], ['Je me tais, ça passera.', 'Tu n’as pas à porter cela tout seul. Parles-en.'], ['Je me moque encore plus fort.', 'Se venger fait durer le mal. Un adulte peut l’arrêter.']],
 ];
+/** Tout ce que dit le jeu, pour l'enregistrement (tool/voix/a_enregistrer.py). */
+export const PHRASES = ['Deux amis se sont disputés. Chaque phrase qui apaise pose une planche. Aide-les à se retrouver !', ...DISPUTES.flatMap(([s, ...p]) => [s, ...p.map((x) => x[1])]), 'Le pont est fini : ils peuvent se parler et se retrouver.'];
 const LARGE = 2.6, H = 0.62; // largeur de la rivière, hauteur des rives
 
 // tenu couché, le panneau prend la droite de l'écran : la caméra se décale pour garder la scène entière à gauche
@@ -36,6 +39,7 @@ export default {
     const { THREE, scene, renard, hud } = api;
     const avant = new Set(scene.children);
     const m = await creerPanneau(api, { ami: ['animal', 'herisson', 0.85], haut: 42, cadre: { debout: [[0, 3.0, 8.6], [0, -0.75, 0]], couche: [[decale(0, 7.4), 2.4, 7.4], [decale(0, 7.4), 0.75, 0]] } });
+    const { question } = avecVoix(api, m);
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
     // l'estrade ronde laisse la place à la rivière
     for (const o of scene.children.filter((x) => !avant.has(x) && x.geometry?.type === 'CylinderGeometry' && x.geometry.parameters.radiusTop > 2)) { scene.remove(o); o.geometry.dispose(); o.material.dispose(); }
@@ -80,11 +84,11 @@ export default {
     let temps = 0;
     return m.lancer(async () => {
       hud.consigne('Le pont de la paix');
-      hud.question('Deux amis se sont disputés. Chaque phrase qui apaise pose une planche. Aide-les à se retrouver !');
+      question('Deux amis se sont disputés. Chaque phrase qui apaise pose une planche. Aide-les à se retrouver !');
       await m.bouton1('Je construis le pont');
       for (const [i, [situation, ...phrases]] of DISPUTES.entries()) {
         hud.consigne(`Planche ${i + 1} / ${DISPUTES.length}`);
-        hud.question('Quelle phrase apaise ?');
+        question('Quelle phrase apaise ?', situation);
         m.panneau(`<div class="carte situation">${situation}</div>${boutons(api.melanger([0, 1, 2]).map((n, j) => [`p${n}`, `« ${phrases[n][0]} »`, ['#2864B7', '#7754BC', '#0E7490'][j]]), { colonnes: 1, hauteur: innerWidth > innerHeight ? Math.min(56, innerHeight * 0.112) : Math.min(74, innerHeight * 0.085), taille: 19 })}`);
         const bien = await m.reponse('p0', (k) => phrases[Number(k.slice(1))][1]);
         m.manche(bien, DISPUTES.length);
@@ -95,7 +99,7 @@ export default {
       // les deux amis se rejoignent au milieu du pont
       m.zone.innerHTML = '';
       hud.consigne('');
-      hud.question('Le pont est fini : ils peuvent se parler et se retrouver.');
+      question('Le pont est fini : ils peuvent se parler et se retrouver.');
       renard.groupe.rotation.y = Math.PI / 2;
       api.jouer('Walking');
       if (ami) { ami.rotation.y = -Math.PI / 2; api.tween(ami.position, { x: 0.5 }, 2, 'lineaire'); }

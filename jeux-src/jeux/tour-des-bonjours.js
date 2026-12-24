@@ -2,6 +2,7 @@
 // Un bonjour s'affiche : l'enfant choisit sa langue, puis le globe tourne vers des pays où on la parle.
 // « Montre-moi où » fait tourner le globe avant la réponse, sans rien enlever. Ni chrono, ni vies, ni drapeau.
 import { creerPanneau, boutons } from '../panneau.js';
+import { avecVoix } from '../voix-jeu.js';
 import { creerMonde } from '../monde.js';
 
 // langue : [bonjour, écriture d'origine (code langue, texte), comment le lire, lieu dit à l'enfant, centre du globe, pays éclairés, petit savoir]
@@ -17,6 +18,11 @@ const LANGUES = {
   japonais: { mot: 'konnichiwa', ecrit: ['ja', 'こんにちは'], lire: 'kon-ni-tchi-wa', ou: 'au Japon', centre: [37, 138], pays: ['Japan'], savoir: 'On le dit surtout dans la journée.' },
   swahili: { mot: 'jambo', lire: 'djam-bo', ou: 'dans l’est de l’Afrique', centre: [-3, 36], pays: ['Tanzania', 'Kenya', 'Uganda'], savoir: 'On le parle en Tanzanie et au Kenya.' },
 };
+// le mot est dit par une voix de sa langue (les mêmes enregistrements que la leçon 633)
+for (const [l, clip] of Object.entries({ chinois: 'zh-ni-hao', arabe: 'ar-marhaban', portugais: 'pt-ola', italien: 'it-ciao', allemand: 'de-hallo', hindi: 'hi-namaste', espagnol: 'es-hola', anglais: 'en-hello', japonais: 'ja-konnichiwa', swahili: 'sw-jambo' })) LANGUES[l].clip = clip;
+const dit = ({ ou, savoir }) => `On le dit ${ou}. ${savoir}`;
+/** Tout ce que dit le jeu, pour l'enregistrement (tool/voix/a_enregistrer.py). */
+export const PHRASES = ['Partout, on se dit bonjour, mais pas avec les mêmes mots. Trouve la langue de chaque bonjour !', ...Object.values(LANGUES).flatMap((l) => [`Regarde le globe : on le dit ${l.ou}.`, dit(l)])];
 const TOUTES = Object.keys(LANGUES);
 const maj1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const de = (l) => (/^[aeiouh]/.test(l) ? 'de l’' : 'du ') + l;
@@ -44,6 +50,10 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     const m = await creerPanneau(api, { sol: '#7754BC', haut: 47, cadre: { debout: [[0, 1.75, 7.6], [0, 0.02, 0]], couche: [[decale(-0.1, 5.4), 1.5, 5.4], [decale(-0.1, 5.4), 1.05, 0]] } });
+    const { question } = avecVoix(api, m);
+    // les bonjours s'écoutent dès que les dix langues sont enregistrées (l'application en donne la liste)
+    const son = Object.values(LANGUES).every((l) => api.config.mots?.includes(l.clip));
+    const entendre = (l) => { if (son) api.ecouter(LANGUES[l].clip); };
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
 
     // le globe sur son pied (dessinés en code), Renardeau le présente
@@ -72,7 +82,7 @@ export default {
 
     return m.lancer(async () => {
       hud.consigne('Le tour des bonjours');
-      hud.question('Partout, on se dit bonjour, mais pas avec les mêmes mots. Trouve la langue de chaque bonjour !');
+      question('Partout, on se dit bonjour, mais pas avec les mêmes mots. Trouve la langue de chaque bonjour !');
       monde.tournerVers(20, 10, 4, 1);
       await m.bouton1('Je pars !');
       const tour = api.melanger(TOUTES);
@@ -80,25 +90,28 @@ export default {
         const { mot, ou, centre, savoir, epingles = [centre] } = LANGUES[l];
         monde.eteindre();
         hud.consigne(`Bonjour ${i + 1} / ${tour.length}`);
-        hud.question('Dans quelle langue dit-on ce bonjour ?');
+        hud.question('Dans quelle langue dit-on ce bonjour ?');
+        entendre(l);
         // olá et hola se ressemblent : on les compare plus tard, jamais dans les mêmes choix
         const autres = api.melanger(TOUTES.filter((x) => x !== l && !(['portugais', 'espagnol'].includes(l) && ['portugais', 'espagnol'].includes(x)))).slice(0, 2);
-        m.panneau(bulle(l) + boutons(api.melanger([l, ...autres]).map((x) => [x, maj1(x)]), { hauteur: Math.min(74, innerHeight * 0.15), taille: innerWidth < 380 || (innerWidth > innerHeight && innerWidth < 700) ? 17 : 20 }) + boutons([['ou', 'Montre-moi où sur le globe', '#23324A']], { hauteur: Math.min(52, innerHeight * 0.115), taille: 18 }));
+        m.panneau(bulle(l) + boutons(api.melanger([l, ...autres]).map((x) => [x, maj1(x)]), { hauteur: Math.min(74, innerHeight * 0.15), taille: innerWidth < 380 || (innerWidth > innerHeight && innerWidth < 700) ? 17 : 20 }) + boutons([...(son ? [['son', 'Réécoute', '#0E7490']] : []), ['ou', son ? 'Où est-ce ?' : 'Montre-moi où sur le globe', '#23324A']], { hauteur: Math.min(52, innerHeight * 0.115), taille: 18 }));
         let premier = true;
         for (;;) {
           const k = await m.clic(null, l);
           if (k === l) break;
+          if (k === 'son') { entendre(l); continue; }
           m.bouton(k).disabled = true;
-          if (k === 'ou') { montrer(l, 1.2); hud.question(`Regarde le globe : on le dit ${ou}.`); continue; }
+          if (k === 'ou') { montrer(l, 1.2); question(`Regarde le globe : on le dit ${ou}.`); continue; }
           premier = false;
-          m.verdict(false, `En ${k}, on dit « ${LANGUES[k].mot} ». Cherche encore, tu vas trouver !`);
+          m.verdict(false, `En ${k}, on dit « ${LANGUES[k].mot} ». Cherche encore, tu vas trouver !`, '');
+          entendre(k);
         }
         m.manche(premier, tour.length);
         montrer(l, 1.4).then(() => { for (const [lat, lon] of epingles) monde.epingle(lat, lon, '#E8731A'); api.etinceler(monde.position3D(centre[0], centre[1], R * 1.1)); });
-        m.verdict(true, `« ${maj1(mot)} », on le dit ${ou}. ${savoir}`);
+        m.verdict(true, `« ${maj1(mot)} », on le dit ${ou}. ${savoir}`, dit(LANGUES[l]));
         // l'enfant répète le mot, puis repart quand il est prêt
-        m.panneau(bulle(l, true) + boutons([['ok', i + 1 < tour.length ? 'Je le répète, puis je repars' : 'Je le répète, puis je rentre', '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.18), taille: 21 }));
-        await m.clic(['ok']);
+        m.panneau(bulle(l, true) + boutons([...(son ? [['son', 'Réécoute', '#0E7490']] : []), ['ok', i + 1 < tour.length ? (son ? 'Je repars' : 'Je le répète, puis je repars') : (son ? 'Je rentre' : 'Je le répète, puis je rentre'), '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.18), taille: 21 }));
+        while ((await m.clic(['ok', 'son'])) === 'son') entendre(l);
       }
       monde.eteindre();
       hud.consigne('');

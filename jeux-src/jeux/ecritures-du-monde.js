@@ -2,6 +2,7 @@
 // 1) une montgolfière porte un mot : l'enfant reconnaît son écriture ; 2) il trie des étiquettes : toutes celles d'une même écriture.
 // Les mots sont affichés avec les polices du téléphone. Si une écriture n'y est pas, elle est laissée de côté : jamais de carré vide.
 import { creerPanneau, boutons } from '../panneau.js';
+import { avecVoix } from '../voix-jeu.js';
 
 // indice : ce qui aide à la reconnaître ; mots : la même chose dite dans chaque écriture (voir SENS)
 const SENS = ['soleil', 'eau', 'livre', 'lune', 'maison', 'ami', 'paix'];
@@ -14,6 +15,9 @@ const ECRITURES = {
   cyrillique: { nom: 'Cyrillique', la: 'l’écriture cyrillique', langue: 'ru', couleur: '#0E7490', indice: 'on y voit des lettres comme д, и ou л', savoir: 'Elle sert à écrire le russe, l’ukrainien ou le bulgare.', mots: ['солнце', 'вода', 'книга', 'луна', 'дом', 'друг', 'мир'] },
   braille: { nom: 'Braille', la: 'le braille', langue: 'fr', couleur: '#A97400', indice: 'ce sont des points, pas des traits', savoir: 'Les points sont en relief : on les lit avec les doigts.', mots: ['⠎⠕⠇⠑⠊⠇', '⠑⠁⠥', '⠇⠊⠧⠗⠑', '⠇⠥⠝⠑', '⠍⠁⠊⠎⠕⠝', '⠁⠍⠊', '⠏⠁⠊⠭'] },
 };
+const cest = (e) => `C’est ${e.la} : ${e.indice}.`, compare = (e) => `${e.nom} : ${e.indice}. Compare avec ce mot !`, touche = (e) => `Touche les deux étiquettes : ${e.nom.toLowerCase()}. Indice : ${e.indice}.`;
+/** Tout ce que dit le jeu, pour l'enregistrement (tool/voix/a_enregistrer.py). */
+export const PHRASES = ['Il existe beaucoup de façons d’écrire. Chaque montgolfière porte un mot : reconnais son écriture !', 'Quelle est cette écriture ?', ...Object.values(ECRITURES).flatMap((e) => [cest(e), compare(e), touche(e), e.savoir])];
 const POLICE = 'system-ui, "Noto Sans", "Noto Sans CJK SC", "Noto Naskh Arabic", "Noto Sans Devanagari", "Noto Sans Symbols2", sans-serif';
 
 /** Vrai si le téléphone sait dessiner tous ces signes : on compare chacun au dessin d'un signe qui n'existe pas. */
@@ -49,6 +53,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     const m = await creerPanneau(api, { sol: '#2864B7', haut: 44, cadre: { debout: [[0, 2.0, 8.4], [0, 0.35, 0]], couche: [[decale(0, 7.4), 2.0, 7.4], [decale(0, 7.4), 1.65, 0]] } });
+    const { question } = avecVoix(api, m);
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
     renard.groupe.position.set(-1.15, 0.04, 0.5);
     renard.groupe.rotation.y = 0.35;
@@ -96,22 +101,22 @@ export default {
     return m.lancer(async () => {
       const tour = api.melanger(cles), RANGS = Math.min(3, cles.length - 1), TOTAL = tour.length + RANGS;
       hud.consigne('Les écritures du monde');
-      hud.question('Il existe beaucoup de façons d’écrire. Chaque montgolfière porte un mot : reconnais son écriture !');
+      question('Il existe beaucoup de façons d’écrire. Chaque montgolfière porte un mot : reconnais son écriture !');
       await m.bouton1('On s’envole !');
 
       for (const [i, k] of tour.entries()) {
         const n = i % SENS.length, e = ECRITURES[k];
         hud.consigne(`Montgolfière ${i + 1} / ${tour.length}`);
-        hud.question('Quelle est cette écriture ?');
+        question('Quelle est cette écriture ?');
         const b = montgolfiere(k, n);
         b.position.set(0.75, -0.6, 0.6);
         b.scale.setScalar(1.25);
         api.tween(b.position, { y: 0.75 }, 0.9, 'sortie');
         const autres = api.melanger(cles.filter((x) => x !== k)).slice(0, 2);
         m.panneau(`<div class="carte mot">${mot(k, n)}</div>${boutons(api.melanger([k, ...autres]).map((x) => [x, ECRITURES[x].nom, '#23324A']), { hauteur: 84, taille: innerWidth < 700 && innerWidth > innerHeight ? 16 : 18 })}`);
-        const bien = await m.reponse(k, (x) => `${ECRITURES[x].nom} : ${ECRITURES[x].indice}. Compare avec ce mot !`);
+        const bien = await m.reponse(k, (x) => compare(ECRITURES[x]));
         m.manche(bien, TOTAL);
-        m.verdict(true, `C’est ${e.la} : ${e.indice}.`);
+        m.verdict(true, cest(e));
         m.panneau(`<div class="carte mot">${mot(k, n)}<div>Ce mot veut dire « ${SENS[n]} ». ${e.savoir}</div></div>${boutons([['ok', 'Montgolfière, envole-toi !', '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.17), taille: 21 })}`);
         await m.clic(['ok']);
         const [x, y, z] = place(i);
@@ -125,7 +130,7 @@ export default {
       for (const [i, k] of demandees.entries()) {
         const e = ECRITURES[k];
         hud.consigne(`Le tri ${i + 1} / ${RANGS} — ${e.nom}`);
-        hud.question(`Touche les deux étiquettes : ${e.nom.toLowerCase()}. Indice : ${e.indice}.`);
+        question(touche(e));
         const autres = api.melanger(cles.filter((x) => x !== k));
         const nums = api.melanger(SENS.map((_, n) => n));
         const cartes = api.melanger([[k, nums[0]], [k, nums[1]], ...[0, 1, 2, 3].map((j) => [autres[j % autres.length], nums[2 + j]])]);
@@ -142,11 +147,11 @@ export default {
           } else {
             bien = false;
             m.bouton(c).classList.remove('net');
-            m.verdict(false, `Ici, c’est ${ECRITURES[x].la} : ${ECRITURES[x].indice}.`);
+            m.verdict(false, `Ici, c’est ${ECRITURES[x].la} : ${ECRITURES[x].indice}.`, cest(ECRITURES[x]));
           }
         }
         m.manche(bien, TOTAL);
-        m.verdict(true, `« ${SENS[nums[0]]} » et « ${SENS[nums[1]]} » : c’est ${e.la}. ${e.savoir}`);
+        m.verdict(true, `« ${SENS[nums[0]]} » et « ${SENS[nums[1]]} » : c’est ${e.la}. ${e.savoir}`, e.savoir);
         await api.attendre(0.9);
         await m.bouton1(i + 1 < RANGS ? 'Tri suivant' : 'J’ai fini !');
       }

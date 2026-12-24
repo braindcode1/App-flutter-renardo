@@ -2,6 +2,7 @@
 // L'enfant choisit deux pays. Pour chacun : une fiche (langue, monnaie, bonjour), quatre objets utiles à mettre dans la valise,
 // puis trois bons gestes de respect qui deviennent des étiquettes. Chaque choix est expliqué. Valise et objets : dessinés en code.
 import { creerPanneau, boutons } from '../panneau.js';
+import { avecVoix } from '../voix-jeu.js';
 
 // objets : [texte, forme, couleur, utile ?, pourquoi] ; gestes : [situation, [bon geste, pourquoi], [autre, pourquoi], [autre, pourquoi]]
 const PAYS = {
@@ -86,6 +87,8 @@ const PAYS = {
     ],
   },
 };
+/** Tout ce que dit le jeu, pour l'enregistrement (tool/voix/a_enregistrer.py). */
+export const PHRASES = ['Un bon voyageur emporte peu de choses, et beaucoup de respect. Prépare deux voyages !', 'Où veux-tu aller ?', ...Object.values(PAYS).flatMap((p) => [`Choisis quatre objets utiles ${p.au}.`, ...p.objets.map((o) => o[4]), ...p.gestes.flatMap(([s, ...c]) => [s, ...c.map((x) => x[1])])])];
 const TOTAL = 14;
 
 // tenu couché, le panneau prend la droite de l'écran : la caméra se décale pour garder la scène entière à gauche
@@ -110,6 +113,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     const m = await creerPanneau(api, { sol: '#0E7490', haut: 46, cadre: { debout: [[0, 2.7, 6.9], [0, -0.35, 0]], couche: [[decale(0.15, 5.9), 2.3, 5.9], [decale(0.15, 5.9), 0.75, 0]] } });
+    const { question } = avecVoix(api, m);
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
     renard.groupe.position.set(-1.1, 0.04, 0);
     renard.groupe.rotation.y = 0.4;
@@ -193,13 +197,13 @@ export default {
 
     return m.lancer(async () => {
       hud.consigne('La valise du voyageur');
-      hud.question('Un bon voyageur emporte peu de choses, et beaucoup de respect. Prépare deux voyages !');
+      question('Un bon voyageur emporte peu de choses, et beaucoup de respect. Prépare deux voyages !');
       await m.bouton1('J’ouvre la valise');
       api.tween(couvercle.rotation, { x: OUVERT }, 0.8, 'sortie');
       const faits = [];
       for (let v = 0; v < 2; v++) {
         hud.consigne(`Voyage ${v + 1} / 2`);
-        hud.question('Où veux-tu aller ?');
+        question('Où veux-tu aller ?');
         const libres = Object.keys(PAYS).filter((k) => !faits.includes(k));
         m.panneau(`<div style="flex:1"></div>${boutons(libres.map((k) => [k, PAYS[k].nom.replace(/^l/, 'L'), PAYS[k].couleur]), { colonnes: 2, hauteur: couche ? Math.min(60, innerHeight * 0.14) : 78, taille: 22 })}`);
         const cle = await m.clic(null, libres[v]), p = PAYS[cle];
@@ -213,7 +217,7 @@ export default {
         const objets = api.melanger(p.objets.map((o, i) => [`o${i}`, ...o]));
         const utiles = objets.filter((o) => o[4]).map((o) => o[0]);
         hud.consigne(`Voyage ${v + 1} / 2 — quatre objets utiles`);
-        hud.question(`Choisis quatre objets utiles ${p.au}.`);
+        question(`Choisis quatre objets utiles ${p.au}.`);
         m.panneau(boutons(objets.map(([k, t]) => [k, t, '#2864B7']), { colonnes: 2, hauteur: couche ? Math.min(66, innerHeight * 0.14) : Math.min(92, innerHeight * 0.118), taille: couche ? 16 : 18 }));
         let bien = true;
         while (utiles.length) {
@@ -227,7 +231,7 @@ export default {
             m.manche(bien, TOTAL);
             bien = true;
             hud.bandeau('Utile !', '#1F5B45', 800);
-            hud.question(`${pourquoi}${utiles.length ? ` Encore ${utiles.length} !` : ''}`);
+            question(`${pourquoi}${utiles.length ? ` Encore ${utiles.length} !` : ''}`, pourquoi);
             void lancer(forme, couleur, true);
           } else {
             bien = false;
@@ -241,7 +245,7 @@ export default {
         // les gestes de respect
         for (const [i, [situation, ...choix]] of p.gestes.entries()) {
           hud.consigne(`Voyage ${v + 1} / 2 — geste ${i + 1} / 3`);
-          hud.question('Quel est le bon geste ?');
+          question('Quel est le bon geste ?', situation);
           m.panneau(`<div class="carte situation">${situation}</div>${boutons(api.melanger([0, 1, 2]).map((n, j) => [`g${n}`, choix[n][0], ['#2864B7', '#7754BC', '#0E7490'][j]]), { colonnes: 1, hauteur: couche ? Math.min(56, innerHeight * 0.112) : Math.min(76, innerHeight * 0.09), taille: 19 })}`);
           m.manche(await m.reponse('g0', (k) => choix[Number(k.slice(1))][1]), TOTAL);
           m.verdict(true, choix[0][1]);

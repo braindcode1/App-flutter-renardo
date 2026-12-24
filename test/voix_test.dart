@@ -16,6 +16,8 @@ void main() {
   // pas encore enregistrées : écrites à l'écran, en silence (tool/voix/a_enregistrer.py)
   final manquent = jsonDecode(File('tool/voix/a-enregistrer.json').readAsStringSync()) as Map<String, dynamic>;
 
+  final mots = jsonDecode(File('tool/voix/mots-a-enregistrer.json').readAsStringSync()) as Map<String, dynamic>;
+
   test('jamais la voix du téléphone', () {
     expect(File('pubspec.yaml').readAsStringSync(), isNot(contains('flutter_tts')));
     expect(File('android/app/src/main/AndroidManifest.xml').readAsStringSync(), isNot(contains('TTS_SERVICE')));
@@ -37,7 +39,8 @@ void main() {
     for (final a in contenu.activites) {
       expect(connus, contains('cours-${a.num.toString().padLeft(2, '0')}'));
       for (final p in a.anglais) {
-        expect(index, contains(p.clip));
+        // les langues du monde attendent une voix de chaque langue : la carte se lit, sans bouton pour écouter
+        expect(p.anglaise ? index : {...index, ...mots}, contains(p.clip));
       }
     }
     for (final j in jeux) {

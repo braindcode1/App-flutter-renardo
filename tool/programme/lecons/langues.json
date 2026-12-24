@@ -144,7 +144,24 @@
    "voix": "En chinois, bonjour se dit ni hao, et merci se dit sié-sié. La voix monte et descend, comme une petite musique.",
    "type": "vraifaux",
    "num": 666,
-   "image": "assets/images/langues/cours-666.webp"
+   "image": "assets/images/langues/cours-666.webp",
+   "anglais": [
+    [
+     "nǐ hǎo · 你好",
+     "bonjour",
+     "zh-ni-hao"
+    ],
+    [
+     "xièxie · 谢谢",
+     "merci",
+     "zh-xiexie"
+    ],
+    [
+     "zàijiàn · 再见",
+     "au revoir",
+     "zh-zaijian"
+    ]
+   ]
   },
   {
    "chap": 145,
@@ -180,7 +197,59 @@
    "voix": "Un trait, deux traits, trois traits : i, ar, sane. En chinois, onze se dit dix-un, et douze se dit dix-deux. C'est logique !",
    "type": "vraifaux",
    "num": 667,
-   "image": "assets/images/langues/cours-667.webp"
+   "image": "assets/images/langues/cours-667.webp",
+   "anglais": [
+    [
+     "yī · 一",
+     "un",
+     "zh-yi"
+    ],
+    [
+     "èr · 二",
+     "deux",
+     "zh-er"
+    ],
+    [
+     "sān · 三",
+     "trois",
+     "zh-san"
+    ],
+    [
+     "sì · 四",
+     "quatre",
+     "zh-si"
+    ],
+    [
+     "wǔ · 五",
+     "cinq",
+     "zh-wu"
+    ],
+    [
+     "liù · 六",
+     "six",
+     "zh-liu"
+    ],
+    [
+     "qī · 七",
+     "sept",
+     "zh-qi"
+    ],
+    [
+     "bā · 八",
+     "huit",
+     "zh-ba"
+    ],
+    [
+     "jiǔ · 九",
+     "neuf",
+     "zh-jiu"
+    ],
+    [
+     "shí · 十",
+     "dix",
+     "zh-shi"
+    ]
+   ]
   },
   {
    "chap": 145,
@@ -216,7 +285,49 @@
    "voix": "Baba, papa. Mama, maman. En chinois, il y a un mot pour le grand frère et un autre pour le petit frère.",
    "type": "vraifaux",
    "num": 668,
-   "image": "assets/images/langues/cours-668.webp"
+   "image": "assets/images/langues/cours-668.webp",
+   "anglais": [
+    [
+     "bàba · 爸爸",
+     "papa",
+     "zh-baba"
+    ],
+    [
+     "māma · 妈妈",
+     "maman",
+     "zh-mama"
+    ],
+    [
+     "gēge · 哥哥",
+     "grand frère",
+     "zh-gege"
+    ],
+    [
+     "dìdi · 弟弟",
+     "petit frère",
+     "zh-didi"
+    ],
+    [
+     "jiějie · 姐姐",
+     "grande sœur",
+     "zh-jiejie"
+    ],
+    [
+     "mèimei · 妹妹",
+     "petite sœur",
+     "zh-meimei"
+    ],
+    [
+     "yéye · 爷爷",
+     "grand-père (le papa de papa)",
+     "zh-yeye"
+    ],
+    [
+     "nǎinai · 奶奶",
+     "grand-mère (la maman de papa)",
+     "zh-nainai"
+    ]
+   ]
   },
   {
    "chap": 145,
@@ -252,7 +363,44 @@
    "voix": "Un arbre, deux arbres font un bois, trois arbres font une forêt. Les caractères chinois se combinent comme des briques.",
    "type": "vraifaux",
    "num": 669,
-   "image": "assets/images/langues/cours-669.webp"
+   "image": "assets/images/langues/cours-669.webp",
+   "anglais": [
+    [
+     "rén · 人",
+     "une personne",
+     "zh-ren"
+    ],
+    [
+     "shān · 山",
+     "une montagne",
+     "zh-shan"
+    ],
+    [
+     "mù · 木",
+     "un arbre, le bois",
+     "zh-mu"
+    ],
+    [
+     "rì · 日",
+     "le soleil, le jour",
+     "zh-ri"
+    ],
+    [
+     "yuè · 月",
+     "la lune, le mois",
+     "zh-yue"
+    ],
+    [
+     "lín · 林",
+     "un bois",
+     "zh-lin"
+    ],
+    [
+     "míng · 明",
+     "clair",
+     "zh-ming"
+    ]
+   ]
   },
   {
    "chap": 145,
@@ -288,7 +436,34 @@
    "voix": "La Chine a inventé le papier et la boussole. À la fête du Printemps, on se réunit, on mange des raviolis et l'on accroche du rouge.",
    "type": "vraifaux",
    "num": 670,
-   "image": "assets/images/langues/cours-670.webp"
+   "image": "assets/images/langues/cours-670.webp",
+   "anglais": [
+    [
+     "Zhōngguó · 中国",
+     "la Chine",
+     "zh-zhongguo"
+    ],
+    [
+     "Běijīng · 北京",
+     "Pékin",
+     "zh-beijing"
+    ],
+    [
+     "chá · 茶",
+     "le thé",
+     "zh-cha"
+    ],
+    [
+     "jiǎozi · 饺子",
+     "les raviolis",
+     "zh-jiaozi"
+    ],
+    [
+     "Chūnjié · 春节",
+     "la fête du Printemps",
+     "zh-chunjie"
+    ]
+   ]
   },
   {
    "chap": 145,
@@ -324,7 +499,34 @@
    "voix": "Wo djiao : je m'appelle. En chinois, le verbe ne se conjugue pas, mais la musique de la voix change le sens des mots.",
    "type": "vraifaux",
    "num": 671,
-   "image": "assets/images/langues/cours-671.webp"
+   "image": "assets/images/langues/cours-671.webp",
+   "anglais": [
+    [
+     "Wǒ jiào Lìlì. · 我叫丽丽。",
+     "Je m'appelle Lili.",
+     "zh-wo-jiao-lili"
+    ],
+    [
+     "Wǒ shíyī suì. · 我十一岁。",
+     "J'ai onze ans.",
+     "zh-wo-shiyi-sui"
+    ],
+    [
+     "Wǒ zhù zài Fǎguó. · 我住在法国。",
+     "J'habite en France.",
+     "zh-wo-zhu-zai-faguo"
+    ],
+    [
+     "Wǒ xǐhuan yīnyuè. · 我喜欢音乐。",
+     "J'aime la musique.",
+     "zh-wo-xihuan-yinyue"
+    ],
+    [
+     "Nǐ hǎo ma? · 你好吗？",
+     "Tu vas bien ?",
+     "zh-ni-hao-ma"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -360,7 +562,29 @@
    "voix": "En arabe, bonjour se dit marhaban, et merci se dit choukran. Le h se souffle, comme pour faire de la buée sur une vitre.",
    "type": "vraifaux",
    "num": 672,
-   "image": "assets/images/langues/cours-672.webp"
+   "image": "assets/images/langues/cours-672.webp",
+   "anglais": [
+    [
+     "marhaban · مَرْحَبًا",
+     "bonjour",
+     "ar-marhaban"
+    ],
+    [
+     "as-salâmu 'alaykum · السَّلَامُ عَلَيْكُمْ",
+     "la paix sur vous",
+     "ar-as-salamu-alaykum"
+    ],
+    [
+     "choukran · شُكْرًا",
+     "merci",
+     "ar-choukran"
+    ],
+    [
+     "ma'a s-salâma · مَعَ السَّلَامَة",
+     "au revoir",
+     "ar-maa-s-salama"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -396,7 +620,59 @@
    "voix": "Ouahid, ithnane, thalatha : un, deux, trois en arabe. Nos chiffres sont nés en Inde, et les savants arabes les ont fait voyager.",
    "type": "vraifaux",
    "num": 673,
-   "image": "assets/images/langues/cours-673.webp"
+   "image": "assets/images/langues/cours-673.webp",
+   "anglais": [
+    [
+     "wâhid · وَاحِد",
+     "un",
+     "ar-wahid"
+    ],
+    [
+     "ithnân · اِثْنَان",
+     "deux",
+     "ar-ithnan"
+    ],
+    [
+     "thalâtha · ثَلَاثَة",
+     "trois",
+     "ar-thalatha"
+    ],
+    [
+     "arba'a · أَرْبَعَة",
+     "quatre",
+     "ar-arbaa"
+    ],
+    [
+     "khamsa · خَمْسَة",
+     "cinq",
+     "ar-khamsa"
+    ],
+    [
+     "sitta · سِتَّة",
+     "six",
+     "ar-sitta"
+    ],
+    [
+     "sab'a · سَبْعَة",
+     "sept",
+     "ar-saba"
+    ],
+    [
+     "thamâniya · ثَمَانِيَة",
+     "huit",
+     "ar-thamaniya"
+    ],
+    [
+     "tis'a · تِسْعَة",
+     "neuf",
+     "ar-tisa"
+    ],
+    [
+     "'achara · عَشَرَة",
+     "dix",
+     "ar-achara"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -432,7 +708,49 @@
    "voix": "Oumm, maman. Ab, papa. Pour dire ma maman, on ajoute un i : oummi. En arabe, mon et ma se mettent à la fin.",
    "type": "vraifaux",
    "num": 674,
-   "image": "assets/images/langues/cours-674.webp"
+   "image": "assets/images/langues/cours-674.webp",
+   "anglais": [
+    [
+     "oumm · أُمّ",
+     "maman, mère",
+     "ar-oumm"
+    ],
+    [
+     "ab · أَب",
+     "papa, père",
+     "ar-ab"
+    ],
+    [
+     "akh · أَخ",
+     "frère",
+     "ar-akh"
+    ],
+    [
+     "oukht · أُخْت",
+     "sœur",
+     "ar-oukht"
+    ],
+    [
+     "jadd · جَدّ",
+     "grand-père",
+     "ar-jadd"
+    ],
+    [
+     "jadda · جَدَّة",
+     "grand-mère",
+     "ar-jadda"
+    ],
+    [
+     "oummî · أُمِّي",
+     "ma maman",
+     "ar-oummi"
+    ],
+    [
+     "akhî · أَخِي",
+     "mon frère",
+     "ar-akhi"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -468,7 +786,34 @@
    "voix": "L'arabe s'écrit de droite à gauche, avec vingt-huit lettres et pas de majuscules. Une lettre peut changer de forme dans le mot.",
    "type": "vraifaux",
    "num": 675,
-   "image": "assets/images/langues/cours-675.webp"
+   "image": "assets/images/langues/cours-675.webp",
+   "anglais": [
+    [
+     "alif · أَلِف",
+     "la première lettre : ا",
+     "ar-alif"
+    ],
+    [
+     "bâ' · بَاء",
+     "la lettre ب, un point dessous",
+     "ar-ba"
+    ],
+    [
+     "tâ' · تَاء",
+     "la lettre ت, deux points dessus",
+     "ar-ta"
+    ],
+    [
+     "thâ' · ثَاء",
+     "la lettre ث, trois points dessus",
+     "ar-tha"
+    ],
+    [
+     "bâb · بَاب",
+     "une porte",
+     "ar-bab"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -504,7 +849,34 @@
    "voix": "Du Maroc à l'Irak, on parle arabe dans plus de vingt pays. Arabe, c'est une langue et une culture. Musulman, c'est une religion.",
    "type": "vraifaux",
    "num": 676,
-   "image": "assets/images/langues/cours-676.webp"
+   "image": "assets/images/langues/cours-676.webp",
+   "anglais": [
+    [
+     "al-Maghrib · المَغْرِب",
+     "le Maroc",
+     "ar-al-maghrib"
+    ],
+    [
+     "al-Jazâ'ir · الجَزَائِر",
+     "l'Algérie",
+     "ar-al-jazair"
+    ],
+    [
+     "Toûnis · تُونِس",
+     "la Tunisie",
+     "ar-tounis"
+    ],
+    [
+     "Misr · مِصْر",
+     "l'Égypte",
+     "ar-misr"
+    ],
+    [
+     "Loubnân · لُبْنَان",
+     "le Liban",
+     "ar-loubnan"
+    ]
+   ]
   },
   {
    "chap": 146,
@@ -540,7 +912,34 @@
    "voix": "Ismi : je m'appelle. En arabe, au présent, on ne dit pas le verbe être, et l'on ne parle pas pareil à un garçon et à une fille.",
    "type": "vraifaux",
    "num": 677,
-   "image": "assets/images/langues/cours-677.webp"
+   "image": "assets/images/langues/cours-677.webp",
+   "anglais": [
+    [
+     "Ismî Lina. · اِسْمِي لِينَا.",
+     "Je m'appelle Lina.",
+     "ar-ismi-lina"
+    ],
+    [
+     "Anâ tilmîdh. · أَنَا تِلْمِيذ.",
+     "Je suis élève (un garçon).",
+     "ar-ana-tilmidh"
+    ],
+    [
+     "Anâ tilmîdha. · أَنَا تِلْمِيذَة.",
+     "Je suis élève (une fille).",
+     "ar-ana-tilmidha"
+    ],
+    [
+     "Askounou fî Faransâ. · أَسْكُنُ فِي فَرَنْسَا.",
+     "J'habite en France.",
+     "ar-askounou-fi-faransa"
+    ],
+    [
+     "Ouhibbou l-qirâ'a. · أُحِبُّ القِرَاءَة.",
+     "J'aime la lecture.",
+     "ar-ouhibbou-l-qiraa"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -576,7 +975,39 @@
    "voix": "En portugais, bonjour se dit ola. Pour dire merci, un garçon dit obrigado et une fille dit obrigada.",
    "type": "vraifaux",
    "num": 678,
-   "image": "assets/images/langues/cours-678.webp"
+   "image": "assets/images/langues/cours-678.webp",
+   "anglais": [
+    [
+     "olá",
+     "bonjour, salut",
+     "pt-ola"
+    ],
+    [
+     "bom dia",
+     "bonjour, le matin",
+     "pt-bom-dia"
+    ],
+    [
+     "tchau",
+     "au revoir",
+     "pt-tchau"
+    ],
+    [
+     "obrigado",
+     "merci, dit un garçon",
+     "pt-obrigado"
+    ],
+    [
+     "obrigada",
+     "merci, dit une fille",
+     "pt-obrigada"
+    ],
+    [
+     "por favor",
+     "s'il te plaît",
+     "pt-por-favor"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -612,7 +1043,59 @@
    "voix": "Oun, doïch, tréch : un, deux, trois en portugais. Ces mots ressemblent aux nôtres, car le portugais vient du latin.",
    "type": "vraifaux",
    "num": 679,
-   "image": "assets/images/langues/cours-679.webp"
+   "image": "assets/images/langues/cours-679.webp",
+   "anglais": [
+    [
+     "um",
+     "un",
+     "pt-um"
+    ],
+    [
+     "dois",
+     "deux",
+     "pt-dois"
+    ],
+    [
+     "três",
+     "trois",
+     "pt-tres"
+    ],
+    [
+     "quatro",
+     "quatre",
+     "pt-quatro"
+    ],
+    [
+     "cinco",
+     "cinq",
+     "pt-cinco"
+    ],
+    [
+     "seis",
+     "six",
+     "pt-seis"
+    ],
+    [
+     "sete",
+     "sept",
+     "pt-sete"
+    ],
+    [
+     "oito",
+     "huit",
+     "pt-oito"
+    ],
+    [
+     "nove",
+     "neuf",
+     "pt-nove"
+    ],
+    [
+     "dez",
+     "dix",
+     "pt-dez"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -648,7 +1131,49 @@
    "voix": "Maïn, maman. Paï, papa. Attention : un petit accent change le grand-père en grand-mère !",
    "type": "vraifaux",
    "num": 680,
-   "image": "assets/images/langues/cours-680.webp"
+   "image": "assets/images/langues/cours-680.webp",
+   "anglais": [
+    [
+     "mãe",
+     "maman, mère",
+     "pt-mae"
+    ],
+    [
+     "pai",
+     "papa, père",
+     "pt-pai"
+    ],
+    [
+     "irmão",
+     "frère",
+     "pt-irmao"
+    ],
+    [
+     "irmã",
+     "sœur",
+     "pt-irma"
+    ],
+    [
+     "avô",
+     "grand-père",
+     "pt-avo"
+    ],
+    [
+     "avó",
+     "grand-mère",
+     "pt-avo-2"
+    ],
+    [
+     "filho",
+     "fils",
+     "pt-filho"
+    ],
+    [
+     "filha",
+     "fille",
+     "pt-filha"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -684,7 +1209,44 @@
    "voix": "Pao, le pain. Mao, la main. En portugais, une petite vague sur la lettre fait parler du nez, et les mots en tion finissent en çao.",
    "type": "vraifaux",
    "num": 681,
-   "image": "assets/images/langues/cours-681.webp"
+   "image": "assets/images/langues/cours-681.webp",
+   "anglais": [
+    [
+     "pão",
+     "le pain",
+     "pt-pao"
+    ],
+    [
+     "mão",
+     "la main",
+     "pt-mao"
+    ],
+    [
+     "coração",
+     "le cœur",
+     "pt-coracao"
+    ],
+    [
+     "banho",
+     "le bain",
+     "pt-banho"
+    ],
+    [
+     "folha",
+     "la feuille",
+     "pt-folha"
+    ],
+    [
+     "natação",
+     "la natation",
+     "pt-natacao"
+    ],
+    [
+     "gato",
+     "le chat",
+     "pt-gato"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -720,7 +1282,34 @@
    "voix": "On parle portugais dans neuf pays, sur quatre continents. Du fado à la samba, chaque pays a sa musique et sa culture.",
    "type": "vraifaux",
    "num": 682,
-   "image": "assets/images/langues/cours-682.webp"
+   "image": "assets/images/langues/cours-682.webp",
+   "anglais": [
+    [
+     "Portugal",
+     "le Portugal",
+     "pt-portugal"
+    ],
+    [
+     "Brasil",
+     "le Brésil",
+     "pt-brasil"
+    ],
+    [
+     "Angola",
+     "l'Angola",
+     "pt-angola"
+    ],
+    [
+     "Moçambique",
+     "le Mozambique",
+     "pt-mocambique"
+    ],
+    [
+     "Cabo Verde",
+     "le Cap-Vert",
+     "pt-cabo-verde"
+    ]
+   ]
   },
   {
    "chap": 147,
@@ -756,7 +1345,39 @@
    "voix": "Chamo-me : je m'appelle. Le portugais a deux verbes être : un pour ce qui dure, et un pour ce qui passe.",
    "type": "vraifaux",
    "num": 683,
-   "image": "assets/images/langues/cours-683.webp"
+   "image": "assets/images/langues/cours-683.webp",
+   "anglais": [
+    [
+     "Chamo-me Rita.",
+     "Je m'appelle Rita.",
+     "pt-chamo-me-rita"
+    ],
+    [
+     "Tenho onze anos.",
+     "J'ai onze ans.",
+     "pt-tenho-onze-anos"
+    ],
+    [
+     "Moro em França.",
+     "J'habite en France.",
+     "pt-moro-em-franca"
+    ],
+    [
+     "Gosto de música.",
+     "J'aime la musique.",
+     "pt-gosto-de-musica"
+    ],
+    [
+     "Sou francês.",
+     "Je suis français.",
+     "pt-sou-frances"
+    ],
+    [
+     "Sou francesa.",
+     "Je suis française.",
+     "pt-sou-francesa"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -792,7 +1413,39 @@
    "voix": "En italien, ciao se dit pour arriver et pour repartir. Merci se dit gratsié. Et tu connais déjà pizza et piano !",
    "type": "vraifaux",
    "num": 684,
-   "image": "assets/images/langues/cours-684.webp"
+   "image": "assets/images/langues/cours-684.webp",
+   "anglais": [
+    [
+     "ciao",
+     "salut",
+     "it-ciao"
+    ],
+    [
+     "buongiorno",
+     "bonjour",
+     "it-buongiorno"
+    ],
+    [
+     "buonasera",
+     "bonsoir",
+     "it-buonasera"
+    ],
+    [
+     "grazie",
+     "merci",
+     "it-grazie"
+    ],
+    [
+     "per favore",
+     "s'il te plaît",
+     "it-per-favore"
+    ],
+    [
+     "arrivederci",
+     "au revoir",
+     "it-arrivederci"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -828,7 +1481,59 @@
    "voix": "Ouno, doué, tré, couattro, tchinecoué ! Quand une lettre est double, en italien, on la fait durer un peu plus longtemps.",
    "type": "vraifaux",
    "num": 685,
-   "image": "assets/images/langues/cours-685.webp"
+   "image": "assets/images/langues/cours-685.webp",
+   "anglais": [
+    [
+     "uno",
+     "un",
+     "it-uno"
+    ],
+    [
+     "due",
+     "deux",
+     "it-due"
+    ],
+    [
+     "tre",
+     "trois",
+     "it-tre"
+    ],
+    [
+     "quattro",
+     "quatre",
+     "it-quattro"
+    ],
+    [
+     "cinque",
+     "cinq",
+     "it-cinque"
+    ],
+    [
+     "sei",
+     "six",
+     "it-sei"
+    ],
+    [
+     "sette",
+     "sept",
+     "it-sette"
+    ],
+    [
+     "otto",
+     "huit",
+     "it-otto"
+    ],
+    [
+     "nove",
+     "neuf",
+     "it-nove"
+    ],
+    [
+     "dieci",
+     "dix",
+     "it-dieci"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -864,7 +1569,49 @@
    "voix": "Mamma, papà, nonno, nonna : la famille en italien. Souvent, le masculin finit par o et le féminin finit par a.",
    "type": "vraifaux",
    "num": 686,
-   "image": "assets/images/langues/cours-686.webp"
+   "image": "assets/images/langues/cours-686.webp",
+   "anglais": [
+    [
+     "mamma",
+     "maman",
+     "it-mamma"
+    ],
+    [
+     "papà",
+     "papa",
+     "it-papa"
+    ],
+    [
+     "fratello",
+     "frère",
+     "it-fratello"
+    ],
+    [
+     "sorella",
+     "sœur",
+     "it-sorella"
+    ],
+    [
+     "nonno",
+     "grand-père",
+     "it-nonno"
+    ],
+    [
+     "nonna",
+     "grand-mère",
+     "it-nonna"
+    ],
+    [
+     "bambino",
+     "un enfant",
+     "it-bambino"
+    ],
+    [
+     "bambina",
+     "une enfant",
+     "it-bambina"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -900,7 +1647,44 @@
    "voix": "En italien, c devant i se dit tch : ciao. Avec un h, il se dit k : chiave. Et gn se dit comme dans montagne.",
    "type": "vraifaux",
    "num": 687,
-   "image": "assets/images/langues/cours-687.webp"
+   "image": "assets/images/langues/cours-687.webp",
+   "anglais": [
+    [
+     "cena",
+     "le dîner",
+     "it-cena"
+    ],
+    [
+     "chiave",
+     "la clé",
+     "it-chiave"
+    ],
+    [
+     "gelato",
+     "la glace",
+     "it-gelato"
+    ],
+    [
+     "spaghetti",
+     "les spaghettis",
+     "it-spaghetti"
+    ],
+    [
+     "gnocchi",
+     "les gnocchis",
+     "it-gnocchi"
+    ],
+    [
+     "famiglia",
+     "la famille",
+     "it-famiglia"
+    ],
+    [
+     "bruschetta",
+     "la bruschetta",
+     "it-bruschetta"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -936,7 +1720,34 @@
    "voix": "Rome et son Colisée, Venise et ses masques, Florence et ses artistes. Et en janvier, la Befana apporte des friandises !",
    "type": "vraifaux",
    "num": 688,
-   "image": "assets/images/langues/cours-688.webp"
+   "image": "assets/images/langues/cours-688.webp",
+   "anglais": [
+    [
+     "Roma",
+     "Rome",
+     "it-roma"
+    ],
+    [
+     "Venezia",
+     "Venise",
+     "it-venezia"
+    ],
+    [
+     "Firenze",
+     "Florence",
+     "it-firenze"
+    ],
+    [
+     "il carnevale",
+     "le carnaval",
+     "it-il-carnevale"
+    ],
+    [
+     "il vulcano",
+     "le volcan",
+     "it-il-vulcano"
+    ]
+   ]
   },
   {
    "chap": 148,
@@ -972,7 +1783,39 @@
    "voix": "Mi kiamo : je m'appelle. O oundici anni : j'ai onze ans. En italien, la fin du verbe dit déjà qui parle.",
    "type": "vraifaux",
    "num": 689,
-   "image": "assets/images/langues/cours-689.webp"
+   "image": "assets/images/langues/cours-689.webp",
+   "anglais": [
+    [
+     "Mi chiamo Luca.",
+     "Je m'appelle Luca.",
+     "it-mi-chiamo-luca"
+    ],
+    [
+     "Ho undici anni.",
+     "J'ai onze ans.",
+     "it-ho-undici-anni"
+    ],
+    [
+     "Abito in Francia.",
+     "J'habite en France.",
+     "it-abito-in-francia"
+    ],
+    [
+     "Mi piace la musica.",
+     "J'aime la musique.",
+     "it-mi-piace-la-musica"
+    ],
+    [
+     "Come ti chiami?",
+     "Comment t'appelles-tu ?",
+     "it-come-ti-chiami"
+    ],
+    [
+     "Quanti anni hai?",
+     "Quel âge as-tu ?",
+     "it-quanti-anni-hai"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1008,7 +1851,49 @@
    "voix": "En allemand, bonjour se dit hallo, en soufflant le h. Merci se dit dannkeu, et salut, en partant, se dit tchuss !",
    "type": "vraifaux",
    "num": 690,
-   "image": "assets/images/langues/cours-690.webp"
+   "image": "assets/images/langues/cours-690.webp",
+   "anglais": [
+    [
+     "hallo",
+     "salut",
+     "de-hallo"
+    ],
+    [
+     "guten Morgen",
+     "bonjour, le matin",
+     "de-guten-morgen"
+    ],
+    [
+     "guten Tag",
+     "bonjour",
+     "de-guten-tag"
+    ],
+    [
+     "guten Abend",
+     "bonsoir",
+     "de-guten-abend"
+    ],
+    [
+     "gute Nacht",
+     "bonne nuit",
+     "de-gute-nacht"
+    ],
+    [
+     "danke",
+     "merci",
+     "de-danke"
+    ],
+    [
+     "bitte",
+     "s'il te plaît",
+     "de-bitte"
+    ],
+    [
+     "tschüss",
+     "salut, en partant",
+     "de-tschuss"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1044,7 +1929,59 @@
    "voix": "Aïnss, tsvaï, draï : un, deux, trois en allemand ! La lettre z se dit tss, et vier, quatre, se dit fir.",
    "type": "vraifaux",
    "num": 691,
-   "image": "assets/images/langues/cours-691.webp"
+   "image": "assets/images/langues/cours-691.webp",
+   "anglais": [
+    [
+     "eins",
+     "un",
+     "de-eins"
+    ],
+    [
+     "zwei",
+     "deux",
+     "de-zwei"
+    ],
+    [
+     "drei",
+     "trois",
+     "de-drei"
+    ],
+    [
+     "vier",
+     "quatre",
+     "de-vier"
+    ],
+    [
+     "fünf",
+     "cinq",
+     "de-funf"
+    ],
+    [
+     "sechs",
+     "six",
+     "de-sechs"
+    ],
+    [
+     "sieben",
+     "sept",
+     "de-sieben"
+    ],
+    [
+     "acht",
+     "huit",
+     "de-acht"
+    ],
+    [
+     "neun",
+     "neuf",
+     "de-neun"
+    ],
+    [
+     "zehn",
+     "dix",
+     "de-zehn"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1080,7 +2017,44 @@
    "voix": "Mouteur, la mère. Fateur, le père. Et pour mamie et papi : Oma et Opa. En allemand, tous les noms ont une majuscule.",
    "type": "vraifaux",
    "num": 692,
-   "image": "assets/images/langues/cours-692.webp"
+   "image": "assets/images/langues/cours-692.webp",
+   "anglais": [
+    [
+     "die Mutter",
+     "la mère",
+     "de-die-mutter"
+    ],
+    [
+     "der Vater",
+     "le père",
+     "de-der-vater"
+    ],
+    [
+     "der Bruder",
+     "le frère",
+     "de-der-bruder"
+    ],
+    [
+     "die Schwester",
+     "la sœur",
+     "de-die-schwester"
+    ],
+    [
+     "Oma",
+     "mamie",
+     "de-oma"
+    ],
+    [
+     "Opa",
+     "papi",
+     "de-opa"
+    ],
+    [
+     "das Kind",
+     "l'enfant",
+     "de-das-kind"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1116,7 +2090,44 @@
    "voix": "En allemand, on colle les mots : hannt, la main, et chou, la chaussure, donnent hanntchou, le gant ! Commence toujours par la fin.",
    "type": "vraifaux",
    "num": 693,
-   "image": "assets/images/langues/cours-693.webp"
+   "image": "assets/images/langues/cours-693.webp",
+   "anglais": [
+    [
+     "das Wasser",
+     "l'eau",
+     "de-das-wasser"
+    ],
+    [
+     "die Schule",
+     "l'école",
+     "de-die-schule"
+    ],
+    [
+     "die Straße",
+     "la rue",
+     "de-die-strasse"
+    ],
+    [
+     "die Hand",
+     "la main",
+     "de-die-hand"
+    ],
+    [
+     "der Schuh",
+     "la chaussure",
+     "de-der-schuh"
+    ],
+    [
+     "der Handschuh",
+     "le gant",
+     "de-der-handschuh"
+    ],
+    [
+     "der Kühlschrank",
+     "le réfrigérateur",
+     "de-der-kuhlschrank"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1152,7 +2163,39 @@
    "voix": "On parle allemand en Allemagne, en Autriche, en Suisse et dans trois autres pays. Le mur de Berlin est tombé en 1989.",
    "type": "vraifaux",
    "num": 694,
-   "image": "assets/images/langues/cours-694.webp"
+   "image": "assets/images/langues/cours-694.webp",
+   "anglais": [
+    [
+     "Deutschland",
+     "l'Allemagne",
+     "de-deutschland"
+    ],
+    [
+     "Österreich",
+     "l'Autriche",
+     "de-osterreich"
+    ],
+    [
+     "die Schweiz",
+     "la Suisse",
+     "de-die-schweiz"
+    ],
+    [
+     "Berlin",
+     "Berlin",
+     "de-berlin"
+    ],
+    [
+     "Wien",
+     "Vienne",
+     "de-wien"
+    ],
+    [
+     "die Schultüte",
+     "le cornet surprise de la rentrée",
+     "de-die-schultute"
+    ]
+   ]
   },
   {
    "chap": 149,
@@ -1188,7 +2231,39 @@
    "voix": "Ich haïsseu : je m'appelle. En allemand, on ne dit pas « j'ai onze ans », mais « je suis onze ans » : ich bine elf yareu alt.",
    "type": "vraifaux",
    "num": 695,
-   "image": "assets/images/langues/cours-695.webp"
+   "image": "assets/images/langues/cours-695.webp",
+   "anglais": [
+    [
+     "Ich heiße Emma.",
+     "Je m'appelle Emma.",
+     "de-ich-heisse-emma"
+    ],
+    [
+     "Ich bin elf Jahre alt.",
+     "J'ai onze ans.",
+     "de-ich-bin-elf-jahre-alt"
+    ],
+    [
+     "Ich wohne in Lyon.",
+     "J'habite à Lyon.",
+     "de-ich-wohne-in-lyon"
+    ],
+    [
+     "Ich komme aus Frankreich.",
+     "Je viens de France.",
+     "de-ich-komme-aus-frankreich"
+    ],
+    [
+     "Ich spiele gern Fußball.",
+     "J'aime jouer au football.",
+     "de-ich-spiele-gern-fussball"
+    ],
+    [
+     "Heute spiele ich.",
+     "Aujourd'hui, je joue.",
+     "de-heute-spiele-ich"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1224,7 +2299,34 @@
    "voix": "En hindi, bonjour se dit namasté, les mains jointes. Et merci se dit dane-ya-vade. L'Inde a beaucoup de langues !",
    "type": "vraifaux",
    "num": 696,
-   "image": "assets/images/langues/cours-696.webp"
+   "image": "assets/images/langues/cours-696.webp",
+   "anglais": [
+    [
+     "namasté · नमस्ते",
+     "bonjour, au revoir",
+     "hi-namaste"
+    ],
+    [
+     "dhanyavad · धन्यवाद",
+     "merci",
+     "hi-dhanyavad"
+    ],
+    [
+     "shoukriya · शुक्रिया",
+     "merci",
+     "hi-shoukriya"
+    ],
+    [
+     "han · हाँ",
+     "oui",
+     "hi-han"
+    ],
+    [
+     "nahin · नहीं",
+     "non",
+     "hi-nahin"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1260,7 +2362,59 @@
    "voix": "Èk, do, tine : un, deux, trois en hindi ! Nos chiffres viennent de l'Inde. Ils ont beaucoup voyagé avant d'arriver chez nous.",
    "type": "vraifaux",
    "num": 697,
-   "image": "assets/images/langues/cours-697.webp"
+   "image": "assets/images/langues/cours-697.webp",
+   "anglais": [
+    [
+     "ek · एक",
+     "un",
+     "hi-ek"
+    ],
+    [
+     "do · दो",
+     "deux",
+     "hi-do"
+    ],
+    [
+     "tin · तीन",
+     "trois",
+     "hi-tin"
+    ],
+    [
+     "char · चार",
+     "quatre",
+     "hi-char"
+    ],
+    [
+     "panch · पाँच",
+     "cinq",
+     "hi-panch"
+    ],
+    [
+     "chhah · छह",
+     "six",
+     "hi-chhah"
+    ],
+    [
+     "sat · सात",
+     "sept",
+     "hi-sat"
+    ],
+    [
+     "ath · आठ",
+     "huit",
+     "hi-ath"
+    ],
+    [
+     "nau · नौ",
+     "neuf",
+     "hi-nau"
+    ],
+    [
+     "das · दस",
+     "dix",
+     "hi-das"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1296,7 +2450,49 @@
    "voix": "Dada et dadi : les parents de papa. Nana et nani : les parents de maman. En hindi, chaque grand-parent a son mot !",
    "type": "vraifaux",
    "num": 698,
-   "image": "assets/images/langues/cours-698.webp"
+   "image": "assets/images/langues/cours-698.webp",
+   "anglais": [
+    [
+     "man · माँ",
+     "maman",
+     "hi-man"
+    ],
+    [
+     "pita · पिता",
+     "père",
+     "hi-pita"
+    ],
+    [
+     "bhaï · भाई",
+     "frère",
+     "hi-bhai"
+    ],
+    [
+     "bahan · बहन",
+     "sœur",
+     "hi-bahan"
+    ],
+    [
+     "dada · दादा",
+     "grand-père (le papa de papa)",
+     "hi-dada"
+    ],
+    [
+     "dadi · दादी",
+     "grand-mère (la maman de papa)",
+     "hi-dadi"
+    ],
+    [
+     "nana · नाना",
+     "grand-père (le papa de maman)",
+     "hi-nana"
+    ],
+    [
+     "nani · नानी",
+     "grand-mère (la maman de maman)",
+     "hi-nani"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1332,7 +2528,44 @@
    "voix": "La dévanagari est l'écriture du hindi. Ses lettres pendent sous une ligne, et chaque consonne porte déjà un petit a.",
    "type": "vraifaux",
    "num": 699,
-   "image": "assets/images/langues/cours-699.webp"
+   "image": "assets/images/langues/cours-699.webp",
+   "anglais": [
+    [
+     "ka · क",
+     "la lettre ka",
+     "hi-ka"
+    ],
+    [
+     "ma · म",
+     "la lettre ma",
+     "hi-ma"
+    ],
+    [
+     "ki · कि",
+     "ka avec le signe du i",
+     "hi-ki"
+    ],
+    [
+     "kou · कु",
+     "ka avec le signe du ou",
+     "hi-kou"
+    ],
+    [
+     "ké · के",
+     "ka avec le signe du é",
+     "hi-ke"
+    ],
+    [
+     "ko · को",
+     "ka avec le signe du o",
+     "hi-ko"
+    ],
+    [
+     "kamal · कमल",
+     "le lotus",
+     "hi-kamal"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1368,7 +2601,34 @@
    "voix": "Parler indien ? Cette langue n'existe pas ! En Inde, on parle hindi, bengali, tamoul, et beaucoup d'autres langues.",
    "type": "vraifaux",
    "num": 700,
-   "image": "assets/images/langues/cours-700.webp"
+   "image": "assets/images/langues/cours-700.webp",
+   "anglais": [
+    [
+     "Bharat · भारत",
+     "l'Inde",
+     "hi-bharat"
+    ],
+    [
+     "Naï Dilli · नई दिल्ली",
+     "New Delhi",
+     "hi-nai-dilli"
+    ],
+    [
+     "hindi · हिन्दी",
+     "le hindi",
+     "hi-hindi"
+    ],
+    [
+     "baghh · बाघ",
+     "le tigre",
+     "hi-baghh"
+    ],
+    [
+     "mor · मोर",
+     "le paon",
+     "hi-mor"
+    ]
+   ]
   },
   {
    "chap": 150,
@@ -1404,7 +2664,39 @@
    "voix": "Méra namm : mon nom. En hindi, le verbe attend la fin de la phrase. J'habite se dit rèta pour un garçon, rèti pour une fille.",
    "type": "vraifaux",
    "num": 701,
-   "image": "assets/images/langues/cours-701.webp"
+   "image": "assets/images/langues/cours-701.webp",
+   "anglais": [
+    [
+     "Méra nam Tara hè. · मेरा नाम तारा है।",
+     "Je m'appelle Tara.",
+     "hi-mera-nam-tara-he"
+    ],
+    [
+     "Main gyarah sal ka houn. · मैं ग्यारह साल का हूँ।",
+     "J'ai onze ans (un garçon).",
+     "hi-main-gyarah-sal-ka-houn"
+    ],
+    [
+     "Main gyarah sal ki houn. · मैं ग्यारह साल की हूँ।",
+     "J'ai onze ans (une fille).",
+     "hi-main-gyarah-sal-ki-houn"
+    ],
+    [
+     "Main France mén rahta houn. · मैं फ़्रांस में रहता हूँ।",
+     "J'habite en France (un garçon).",
+     "hi-main-france-men-rahta-houn"
+    ],
+    [
+     "Main France mén rahti houn. · मैं फ़्रांस में रहती हूँ।",
+     "J'habite en France (une fille).",
+     "hi-main-france-men-rahti-houn"
+    ],
+    [
+     "Moudjhé sanguit passand hè. · मुझे संगीत पसंद है।",
+     "J'aime la musique.",
+     "hi-moudjhe-sanguit-passand-he"
+    ]
+   ]
   }
  ],
  "reponses": {

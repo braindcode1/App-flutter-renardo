@@ -27,6 +27,9 @@ class Voix extends ChangeNotifier {
   /// nom du clip → piste labiale (tool/bouches.py) : 20 images par seconde, un caractère par image.
   final Map<String, String> _boucheDe = {};
 
+  /// Les enregistrements des « Langues du monde », dits par une voix de la langue : `zh-ni-hao`, `pt-ola`…
+  static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi)-[a-z0-9-]+$');
+
   static String _propre(String s) => s.replaceAll(RegExp(r'<[^>]+>'), '').replaceAll('IA', 'I.A.').replaceAll('\u00a0', ' ').trim();
 
   static bool _melange = false;
@@ -44,6 +47,9 @@ class Voix extends ChangeNotifier {
   /// Le texte d'un clip enregistré (pour l'afficher), ou null s'il n'existe pas.
   String? phrase(String clip) => _phraseDe[clip];
 
+  /// Les mots étrangers déjà enregistrés (`en-…`, `zh-…`).
+  List<String> get mots => [for (final c in _phraseDe.keys) if (c.startsWith('en-') || motEtranger.hasMatch(c)) c];
+
   /// Vrai si [texte] (ou [clip]) a un enregistrement. Vrai aussi dans les tests sans son, où rien n'est chargé.
   bool existe(String texte, {String? clip}) => !disponible || _nom(texte, clip) != null;
 
@@ -57,7 +63,8 @@ class Voix extends ChangeNotifier {
       final index = jsonDecode(await rootBundle.loadString('assets/voix/index.json')) as Map<String, dynamic>;
       index.forEach((clip, texte) {
         _phraseDe[clip] = '$texte';
-        _clipDe[_propre('$texte')] = clip;
+        // un mot étranger se joue par son nom : écrit pareil, il ne remplace pas une phrase française
+        if (!motEtranger.hasMatch(clip)) _clipDe[_propre('$texte')] = clip;
       });
       final bouches = jsonDecode(await rootBundle.loadString('assets/voix/bouches.json')) as Map<String, dynamic>;
       bouches.forEach((clip, piste) => _boucheDe[clip] = '$piste');

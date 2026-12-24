@@ -141,7 +141,7 @@ void main() {
     }
   });
 
-  test('vingt-quatre cartes magiques, puis la carte suprême', () async {
+  test('vingt-six cartes magiques, puis la carte suprême', () async {
     final a = Album(contenu, await reunie(12)), magies = CarteMagique.toutes(a);
     expect(magies.length, objetsMagiques.length);
     expect(magies.fold(0, (n, m) => n + m.total), contenu.activites.length);

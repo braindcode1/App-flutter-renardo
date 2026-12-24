@@ -409,7 +409,7 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _lancer() async {
     try {
-      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites});
+      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots});
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))
@@ -452,9 +452,9 @@ class _EcranJeuState extends State<EcranJeu> {
           }
         }
       case 'clip':
-        // jeux d'anglais : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
+        // jeux de langues : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
         final nom = '${m['nom'] ?? ''}';
-        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom)) Voix.instance.direClip(nom);
+        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom) || Voix.motEtranger.hasMatch(nom)) Voix.instance.direClip(nom);
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':

@@ -43,9 +43,13 @@ Raccourcies par montage, sans nouvelle génération (l'air et le vent étaient c
 
 ## « Le monde et nous » et « Les langues du monde » : à enregistrer
 
-Voix de Simon. Tout est dans `tool/voix/a-enregistrer.json` (nom du fichier et phrase exacte), écrit par `python3 tool/voix/a_enregistrer.py` :
-72 leçons (`cours-630` à `cours-701`), quatre présentations (`presente-…`, `salle-…`) et quatre règles de jeux (`jeu-…`).
-Les mots étrangers gagnent à être dits par une voix de chaque langue (listes dans `JEUX-MONDE.md`).
+Deux listes, écrites par `node jeux-src/phrases.mjs` puis `python3 tool/voix/a_enregistrer.py` :
 
-À refaire aussi : `cartes-supreme`, car il y a maintenant vingt-six cartes magiques :
-« Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême ! ». L'application n'utilise plus l'ancien enregistrement.
+| Liste | Voix | Contenu |
+|---|---|---|
+| `tool/voix/a-enregistrer.json` | Simon | 72 leçons (`cours-…`), présentations (`presente-…`, `salle-…`), règles (`jeu-…`) et phrases (`dit-…`) des quatre jeux, `cartes-ether`, `cartes-supreme-26` |
+| `tool/voix/mots-a-enregistrer.json` | une voix de chaque langue (`langue`) | les mots des leçons de langue ; `texte` est ce que la voix doit lire, dans l'écriture d'origine |
+
+Pour chaque son : `assets/voix/<nom>.mp3`, une ligne dans `assets/voix/index.json` (pour un mot étranger : la valeur `affiche`), et la bouche
+dans `bouches.json` pour la voix de Simon. Ensuite relancer `a_enregistrer.py`. Les boutons pour écouter apparaissent tout seuls dans les leçons ;
+dans « Le tour des bonjours », quand les dix bonjours sont là. Faire relire les mots par une personne qui parle la langue.

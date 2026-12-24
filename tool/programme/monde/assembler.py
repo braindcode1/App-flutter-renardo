@@ -8,6 +8,7 @@ magique, C conseil, cinq lignes + (vrai) ou - (faux), V voix, R réponse de l'I.
 """
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
@@ -52,7 +53,35 @@ def lire():
     return lecons
 
 
+def mots():
+    """mots.txt : {leçon: [[affiché, français, enregistrement]]} ; écrit aussi tool/voix/mots.json, à faire dire par une voix de chaque langue."""
+    par, voix, num, langue = {}, {}, None, None
+    for t in (ICI / 'mots.txt').read_text(encoding='utf-8').splitlines():
+        if not t.strip() or t.startswith('#'):
+            continue
+        if t.startswith('@'):
+            num, langue = t[1:].split()
+            continue
+        l = langue
+        if langue == 'xx':
+            l, t = t.split(': ', 1)
+        mot, fr = (x.strip() for x in t.split('|'))
+        lecture, _, ecrit = mot.partition(' · ')
+        plat = unicodedata.normalize('NFD', lecture.lower().replace('ß', 'ss'))
+        base = f"{l}-" + '-'.join(re.sub(r"[^a-z0-9 -]", '', plat).replace('-', ' ').split())
+        clip, n, dit = base, 1, ecrit or lecture
+        while clip in voix and voix[clip]['texte'] != dit:  # avô et avó, par exemple
+            n += 1
+            clip = f'{base}-{n}'
+        voix[clip] = {'langue': l, 'texte': dit, 'affiche': mot}
+        par.setdefault(int(num), []).append([mot, fr, clip])
+    (R / 'tool/voix/mots.json').write_text(json.dumps(voix, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print(len(voix), 'mots étrangers,', sum(len(v['texte']) for v in voix.values()), 'signes')
+    return par
+
+
 def main():
+    a_dire = mots()
     lecons, plan_f = lire(), R / 'docs/programme/plan.json'
     plan = json.loads(plan_f.read_text(encoding='utf-8'))
     plan['lecons'] = [x for x in plan['lecons'] if x['matiere'] not in MATIERES]
@@ -70,7 +99,8 @@ def main():
                 l = lecons[i]
                 s['lecons'].append({'chap': n, 'titre': l['titre'], 'pose': l['pose'], 'age': f"dès {AGES[l['classe']]} ans", 'duree': l['duree'], 'bulle': l['B'], 'apprendre': l['O'],
                                     'explication': l['E'], 'savais': l['S'], 'etapes': [l['1'], l['2'], 'Réponds aux phrases : vrai ou faux ?'], 'magique': l['M'], 'conseil': l['C'],
-                                    'items': l['items'], 'reponses': l['reponses'], 'voix': l['V'], 'type': 'vraifaux', 'num': i, 'image': f'assets/images/{m}/cours-{i}.webp'})
+                                    'items': l['items'], 'reponses': l['reponses'], 'voix': l['V'], 'type': 'vraifaux', 'num': i, 'image': f'assets/images/{m}/cours-{i}.webp'}
+                                   | ({'anglais': a_dire[i]} if i in a_dire else {}))
                 s['reponses'][str(i)] = l['R'].strip()
                 plan['lecons'].append({'num': i, 'chapitre': n, 'matiere': m, 'classe': l['classe'], 'titre': l['titre'], 'objectif': l['O'], 'image': l['I'], 'fichier': f'cours-{i}.webp'})
         (R / f'tool/programme/lecons/{m}.json').write_text(json.dumps(s, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
