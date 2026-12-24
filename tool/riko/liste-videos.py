@@ -14,15 +14,17 @@ DEPOT = 'braindcode1/App-flutter-renardo'
 
 def fichiers():
     api = lambda chemin: json.loads(subprocess.run(['gh', 'api', chemin], capture_output=True, text=True, check=True).stdout)
-    v, page, tout = api(f'repos/{DEPOT}/releases/tags/videos-riko')['id'], 1, []
-    while lot := api(f'repos/{DEPOT}/releases/{v}/assets?per_page=100&page={page}'):
-        tout += lot
-        page += 1
+    tout = []
+    for v in api(f'repos/{DEPOT}/releases?per_page=100'):
+        page = 1
+        while v['tag_name'] in ('videos-riko', 'videos-riko-2') and (lot := api(f"repos/{DEPOT}/releases/{v['id']}/assets?per_page=100&page={page}")):
+            tout += lot
+            page += 1
     return [a for a in tout if a['state'] == 'uploaded' and (a.get('digest') or '').startswith('sha256:')]
 
 
 def fiche(a):
-    return {'chemin': f"https://github.com/{DEPOT}/releases/download/videos-riko/{a['name']}", 'taille': a['size'], 'sha256': a['digest'][7:]}
+    return {'chemin': a['browser_download_url'], 'taille': a['size'], 'sha256': a['digest'][7:]}
 
 
 def duree(url):
