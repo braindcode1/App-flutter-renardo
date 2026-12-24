@@ -40,3 +40,12 @@ Voix de Simon, une seule génération par phrase. En attendant, l'application le
 
 Raccourcies par montage, sans nouvelle génération (l'air et le vent étaient confondus) : `cartes-air`, `cartes-elements`,
 `contes/vent-8` (le monde de l'Air) et `contes/air-9` (le monde de l'Éther).
+
+## « Le monde et nous » et « Les langues du monde » : à enregistrer
+
+Voix de Simon. Tout est dans `tool/voix/a-enregistrer.json` (nom du fichier et phrase exacte), écrit par `python3 tool/voix/a_enregistrer.py` :
+72 leçons (`cours-630` à `cours-701`), quatre présentations (`presente-…`, `salle-…`) et quatre règles de jeux (`jeu-…`).
+Les mots étrangers gagnent à être dits par une voix de chaque langue (listes dans `JEUX-MONDE.md`).
+
+À refaire aussi : `cartes-supreme`, car il y a maintenant vingt-six cartes magiques :
+« Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême ! ». L'application n'utilise plus l'ancien enregistrement.

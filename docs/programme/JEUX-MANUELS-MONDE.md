@@ -1,6 +1,6 @@
 # Six jeux à fabriquer : « Le monde et nous » et « Les langues du monde »
 
-État : textes prêts, **pas encore dans l'application**. `assets/data/kits.json` n'a pas été modifié.
+État : le memory des bonjours et le voyage des fêtes sont dans l'application, gagnés avec les jeux `tour-des-bonjours` et `valise-du-voyageur`. Deux autres y sont aussi : la roue des écritures (`ecritures-du-monde`) et les mots qui apaisent (`pont-de-la-paix`). **La lanterne, le masque, l'awalé et le passeport restent à intégrer** : il leur faut un patron ou un mode d'emploi.
 
 Pourquoi : `test/kits_test.dart` exige un jeu en papier par jeu 3D (`lib/jeux/catalogue.dart`), et une image `assets/kits/kit-<id>.webp` pour chacun. Cette matière n'a pas encore de jeu 3D au catalogue.
 

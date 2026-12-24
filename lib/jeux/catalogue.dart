@@ -234,6 +234,11 @@ const jeux = [
   Jeu(id: 'assemblee-delegues', titre: "Le conseil des délégués", accroche: "Décide pour tous !", regle: "Écoute chaque demande, puis choisis la décision qui est bonne pour tous.", pose: 'famille', couleur: Couleurs.orange, icone: Icons.how_to_vote_rounded, seuil: 1, activite: 560),
   Jeu(id: 'terre-saisons', titre: "La Terre et les saisons", accroche: "Voyage dans l'année !", regle: "Déplace la Terre autour du Soleil pour trouver la bonne saison.", pose: 'eleve-tablette', couleur: Couleurs.violet, icone: Icons.wb_sunny_rounded, seuil: 1, activite: 541),
   Jeu(id: 'mercado-pregunta', titre: "El mercado", accroche: "¡Hola! ¿Qué quieres?", regle: "Demande poliment en espagnol, comprends le prix, puis paie le bon compte.", pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.storefront_rounded, seuil: 1, activite: 485),
+  // Le monde et nous
+  Jeu(id: 'tour-des-bonjours', titre: "Le tour des bonjours", accroche: "Dix langues, dix bonjours !", regle: "Lis le bonjour, puis touche sa langue. Le globe tourne pour te montrer où on la parle.", pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.waving_hand_rounded, seuil: 1, activite: 633),
+  Jeu(id: 'ecritures-du-monde', titre: "Les écritures du monde", accroche: "Fais voler les mots !", regle: "Reconnais l'écriture portée par chaque montgolfière, puis trie les étiquettes.", pose: 'dictee', couleur: Couleurs.bleu, icone: Icons.translate_rounded, seuil: 1, activite: 641),
+  Jeu(id: 'pont-de-la-paix', titre: "Le pont de la paix", accroche: "Des mots qui rapprochent", regle: "Lis la dispute, puis choisis la phrase qui apaise. Chaque bonne phrase pose une planche du pont.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.handshake_rounded, seuil: 1, activite: 643),
+  Jeu(id: 'valise-du-voyageur', titre: "La valise du voyageur", accroche: "Prépare ton voyage !", regle: "Choisis deux pays. Pour chacun, prends quatre objets utiles, puis trouve les gestes de respect.", pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.luggage_rounded, seuil: 1, activite: 659),
 ];
 
 /// Le jeu de chaque leçon (numéro → jeu) : le sien s'il y en a un ; sinon un jeu de son chapitre, à tour de rôle ;
@@ -311,6 +316,7 @@ const ambiances = {
   'langues': {
     'pont-anglais', 'montgolfiere-anglais', 'wagons-anglais', 'cuisine-anglais', 'hola-amigos', 'numeros-estrellas', 'colores-lampions', 'granja-espanol',
     'casa-pieces', 'semana-train', 'tiempo-meteo', 'cuerpo-renardeau', 'mercado-comida', 'wolf-time', 'city-walk', 'ronde-des-mois', 'mercado-pregunta',
+    'tour-des-bonjours', 'ecritures-du-monde',
   },
   'nature': {
     'saisons', 'vivant-ou-pas', 'graine-plante', 'menu-animaux', 'cycle-poule', 'milieux-animaux', 'squelette-puzzle', 'assiette-equilibree', 'chaine-alimentaire', 'classer-animaux', 'jardinier-plante', 'metamorphose', 'voyage-pomme', 'tri-dechets', 'potager-aires', 'champ-assiette', 'station-meteo', 'cycle-eau', 'glacon-fond', 'thermometre', 'abeille-pollen', 'eau-robinet', 'microscope-cellules',
@@ -318,8 +324,8 @@ const ambiances = {
   'atelier': {
     'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village', 'colonne-liquides',
   },
-  'ambiances/ambiance-scene': {'theatre-repliques', 'assemblee-delegues'},
-  'ambiances/ambiance-monde': {'metropole-batisseur', 'terre-saisons', 'marche-pourcentages'},
+  'ambiances/ambiance-scene': {'theatre-repliques', 'assemblee-delegues', 'pont-de-la-paix'},
+  'ambiances/ambiance-monde': {'metropole-batisseur', 'terre-saisons', 'marche-pourcentages', 'valise-du-voyageur'},
 };
 
 /// Les jeux où il faut écouter des sons : pas de musique.

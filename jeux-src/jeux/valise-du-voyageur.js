@@ -54,12 +54,12 @@ const PAYS = {
     ],
   },
   inde: {
-    nom: 'l’Inde', au: 'en Inde', couleur: '#7754BC', fiche: ['hindi, anglais et beaucoup d’autres', 'la roupie', 'namaste'],
+    nom: 'l’Inde', au: 'en Inde', couleur: '#7754BC', fiche: ['hindi, anglais et beaucoup d’autres', 'la roupie', 'namasté'],
     objets: [
       ['Un foulard léger', 'tissu', '#C0392B', true, 'Dans certains lieux religieux, on se couvre la tête ou les épaules.'],
       ['Des chaussures faciles à enlever', 'chaussure', '#8A5A33', true, 'On les laisse à l’entrée des temples, et souvent des maisons.'],
       ['Une gourde', 'gourde', '#2864B7', true, 'On la remplit d’eau potable, avec l’aide d’un adulte.'],
-      ['Un carnet de mots', 'livre', '#2E8B57', true, 'Namaste, dhanyavad : bonjour, merci en hindi.'],
+      ['Un carnet de mots', 'livre', '#2E8B57', true, 'Namasté, dhanyavad : bonjour, merci en hindi.'],
       ['Un seul mot pour toute l’Inde', 'boite', '#F2B33D', false, 'Impossible ! L’Inde compte des centaines de langues.'],
       ['Des skis', 'long', '#6B7480', false, 'Pour visiter les villes et les villages, ils ne servent à rien.'],
     ],
