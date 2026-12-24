@@ -1,0 +1,224 @@
+{
+ "num": 620,
+ "titre": "La musique au cinéma",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-620.mp3",
+ "a_enregistrer": [
+  "Imagine une porte qui s'ouvre lentement. Avec une musique grave et tenue, on a peur. Avec une mélodie sautillante, on s'attend à une blague !",
+  "Certains personnages ont leur propre thème, qui revient à chaque apparition : c'est un leitmotiv.",
+  "Parfois, les personnages entendent la musique, par exemple à la radio ; parfois, seuls les spectateurs l'entendent.",
+  "En 1908, le compositeur Camille Saint-Saëns a écrit une musique spécialement pour un film muet, « L'Assassinat du duc de Guise ». C'est l'une des toutes premières musiques de film."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 620",
+   "texte": "Bonjour ! Même image, autre musique : et tout le film change ! C'est parti !",
+   "image": "assets/images/musique/cours-620.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.94,
+     "mot": "image",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La musique au cinéma"
+    },
+    {
+     "type": "badge",
+     "au": 3.02,
+     "mot": "film",
+     "texte": "La musique change le film",
+     "x": 0.239,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La même porte",
+   "texte": "Imagine une porte qui s'ouvre lentement. Avec une musique grave et tenue, on a peur. Avec une mélodie sautillante, on s'attend à une blague !",
+   "image": "lecon-620-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.8,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.47,
+     "mot": "peur",
+     "texte": "On a peur",
+     "x": 0.385,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.22
+    },
+    {
+     "type": "badge",
+     "au": 9.22,
+     "mot": "blague",
+     "texte": "On attend une blague",
+     "x": 0.279,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-620-2-suite",
+    "au": 4.11,
+    "mot": "grave"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un thème à soi",
+   "texte": "Certains personnages ont leur propre thème, qui revient à chaque apparition : c'est un leitmotiv.",
+   "image": "lecon-620-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.76,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.61,
+     "mot": "leitmotiv",
+     "texte": "C'est un leitmotiv",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Qui l'entend ?",
+   "texte": "Parfois, les personnages entendent la musique, par exemple à la radio ; parfois, seuls les spectateurs l'entendent.",
+   "image": "lecon-620-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.45,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-620-4-suite",
+    "au": 5.22,
+    "mot": "seuls"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En 1908, le compositeur Camille Saint-Saëns a écrit une musique spécialement pour un film muet, « L'Assassinat du duc de Guise ». C'est l'une des toutes premières musiques de film.",
+   "image": "lecon-620-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 7.37,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 10.53,
+     "mot": "premieres",
+     "texte": "L'une des toutes premières",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Au cinéma, la musique dit ce que les images ne montrent pas : la peur, la joie, le danger qui approche. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-620.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.2,
+     "mot": "cinema",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.4,
+     "mot": "images",
+     "texte": "Ce que l'image ne dit pas",
+     "x": 0.252,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.09
+    },
+    {
+     "type": "badge",
+     "au": 5.09,
+     "mot": "peur",
+     "texte": "La peur, la joie, le danger",
+     "x": 0.25,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

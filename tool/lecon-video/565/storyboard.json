@@ -1,0 +1,201 @@
+{
+ "num": 565,
+ "titre": "Les secrets qu'on peut dire à un adulte",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 50,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "Chut, c'est une surprise ! Mais un secret qui serre le ventre, lui, je le raconte.",
+  "Une surprise fait sourire. Un secret trop lourd, je peux toujours le dire à un adulte de confiance.",
+  "Et il y a des secrets trop lourds. Ils rendent triste, ils font peur ou ils serrent le ventre.",
+  "Un secret comme cela, tu as le droit de le dire, même si on t'a demandé de te taire. Même si tu as promis.",
+  "À qui le dire ? À un adulte de confiance : quelqu'un qui t'écoute, qui te croit et qui t'aide.",
+  "Tu peux aussi appeler le 119 : c'est gratuit, et on t'écoute le jour comme la nuit."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 565",
+   "texte": "Bonjour ! Chut, c'est une surprise ! Mais un secret qui serre le ventre, lui, je le raconte. C'est parti !",
+   "image": "lecon-565-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.66,
+     "mot": "surprise",
+     "geste": "TopLa"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les secrets qu'on peut dire à un adulte"
+    },
+    {
+     "type": "badge",
+     "au": 5.28,
+     "mot": "raconte",
+     "texte": "Je le raconte",
+     "x": 0.358,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un secret trop lourd",
+   "texte": "Et il y a des secrets trop lourds. Ils rendent triste, ils font peur ou ils serrent le ventre.",
+   "image": "lecon-565-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.86,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'ai le droit de le dire",
+   "texte": "Un secret comme cela, tu as le droit de le dire, même si on t'a demandé de te taire. Même si tu as promis.",
+   "image": "lecon-565-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.33,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.77,
+     "mot": "promis",
+     "texte": "Même si j'ai promis",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-565-3-suite",
+    "au": 2.89,
+    "mot": "dire"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un adulte de confiance",
+   "texte": "À qui le dire ? À un adulte de confiance : quelqu'un qui t'écoute, qui te croit et qui t'aide.",
+   "image": "lecon-565-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.56,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le 119",
+   "texte": "Tu peux aussi appeler le 119 : c'est gratuit, et on t'écoute le jour comme la nuit.",
+   "image": "lecon-565-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.21,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.12,
+     "mot": "jour",
+     "texte": "Le jour comme la nuit",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une surprise fait sourire. Un secret trop lourd, je peux toujours le dire à un adulte de confiance. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-565-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.17,
+     "mot": "sourire",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.27,
+     "mot": "surprise",
+     "texte": "Une surprise fait sourire",
+     "x": 0.252,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.73
+    },
+    {
+     "type": "badge",
+     "au": 5.73,
+     "mot": "dire",
+     "texte": "Un secret trop lourd, je le dis",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

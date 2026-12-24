@@ -1,0 +1,234 @@
+{
+ "num": 593,
+ "titre": "Le bruit, le son, le silence",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-593.mp3",
+ "a_enregistrer": [
+  "Un son naît quand quelque chose vibre, c'est-à-dire bouge très vite. Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ».",
+  "On dit souvent bruit pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier.",
+  "Le silence, c'est le moment où l'on n'entend presque rien. En musique aussi, le silence est important : il laisse la musique respirer.",
+  "Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 593",
+   "texte": "Bonjour ! Chut… Tu entends ? Même quand tout est calme, il y a des sons ! C'est parti !",
+   "image": "assets/images/musique/cours-593.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.45,
+     "mot": "entends",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le bruit, le son, le silence"
+    },
+    {
+     "type": "badge",
+     "au": 3.27,
+     "mot": "calme",
+     "texte": "Chut… Écoute !",
+     "x": 0.34,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ça vibre !",
+   "texte": "Un son naît quand quelque chose vibre, c'est-à-dire bouge très vite. Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ».",
+   "image": "lecon-593-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.69,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.17,
+     "mot": "vibre",
+     "texte": "Vibrer : bouger très vite",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.44
+    },
+    {
+     "type": "badge",
+     "au": 6.44,
+     "mot": "tremble",
+     "texte": "« Ding »",
+     "x": 0.399,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-593-2-suite",
+    "au": 6.44,
+    "mot": "tremble"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un bruit",
+   "texte": "On dit souvent bruit pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier.",
+   "image": "lecon-593-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.81,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le silence",
+   "texte": "Le silence, c'est le moment où l'on n'entend presque rien. En musique aussi, le silence est important : il laisse la musique respirer.",
+   "image": "lecon-593-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.32,
+     "mot": "respirer",
+     "texte": "Le silence fait partie de la musique",
+     "x": 0.161,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-593-4-suite",
+    "au": 4.37,
+    "mot": "musique"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles.",
+   "image": "lecon-593-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.96,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.15,
+     "mot": "air",
+     "texte": "Pas d'air, pas de son",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une cloche fait un son, une feuille froissée fait un bruit. Et le silence, c'est quand rien ne sonne. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-593.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.27,
+     "mot": "cloche",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.27,
+     "mot": "cloche",
+     "texte": "La cloche : un son",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.82
+    },
+    {
+     "type": "badge",
+     "au": 2.82,
+     "mot": "feuille",
+     "texte": "La feuille : un bruit",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.53
+    },
+    {
+     "type": "badge",
+     "au": 5.53,
+     "mot": "silence",
+     "texte": "Le silence : rien ne sonne",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

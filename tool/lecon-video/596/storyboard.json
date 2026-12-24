@@ -1,0 +1,194 @@
+{
+ "num": 596,
+ "titre": "La pulsation",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 62,
+ "deja_dit": "assets/voix/cours-596.mp3",
+ "a_enregistrer": [
+  "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
+  "Pour la trouver, écoute d'abord, puis balance-toi, marche ou tape sur tes genoux.",
+  "Pour s'entraîner, les musiciens utilisent un métronome, un appareil qui fait « toc, toc, toc » sans jamais se tromper.",
+  "Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 596",
+   "texte": "Bonjour ! Toc, toc, toc : la musique a un petit cœur qui bat. Marche avec elle ! C'est parti !",
+   "image": "assets/images/musique/cours-596.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.11,
+     "mot": "marche",
+     "geste": "LeverLesBras"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La pulsation"
+    },
+    {
+     "type": "badge",
+     "au": 2.56,
+     "mot": "petit",
+     "texte": "Un petit cœur qui bat",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un battement régulier",
+   "texte": "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
+   "image": "lecon-596-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.84,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-596-2-suite",
+    "au": 7.8,
+    "mot": "regulier"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je la trouve",
+   "texte": "Pour la trouver, écoute d'abord, puis balance-toi, marche ou tape sur tes genoux.",
+   "image": "lecon-596-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.21,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le métronome",
+   "texte": "Pour s'entraîner, les musiciens utilisent un métronome, un appareil qui fait « toc, toc, toc » sans jamais se tromper.",
+   "image": "lecon-596-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.49,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-596-4-suite",
+    "au": 5.09,
+    "mot": "toc"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir.",
+   "image": "lecon-596-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.77,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.51,
+     "mot": "beethoven",
+     "texte": "Beethoven s'en est servi",
+     "x": 0.253,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La pulsation est un battement régulier. Je marche, un pas à chaque battement, sans aller plus vite ni plus lentement. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-596.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.95,
+     "mot": "regulier",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "mot": "regulier",
+     "texte": "Un battement régulier",
+     "x": 0.272,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.04
+    },
+    {
+     "type": "badge",
+     "au": 4.04,
+     "mot": "marche",
+     "texte": "Un pas à chaque battement",
+     "x": 0.227,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

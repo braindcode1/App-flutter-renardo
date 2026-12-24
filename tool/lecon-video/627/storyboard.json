@@ -1,0 +1,209 @@
+{
+ "num": 627,
+ "titre": "Créer un morceau sur ordinateur",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-627.mp3",
+ "a_enregistrer": [
+  "Chaque piste contient un instrument ou une voix. Une boucle est un petit extrait qui se répète sans coupure.",
+  "Commence par choisir le tempo, en battements par minute (BPM). Pose ensuite une boucle de batterie, puis une basse, puis une mélodie.",
+  "Pour finir, fais le mixage : règle le volume de chaque piste pour que tout s'entende bien.",
+  "Attention au droit d'auteur : utilise des sons fournis avec le logiciel, les tiens, ou des sons libres de droits."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 627",
+   "texte": "Bonjour ! Une piste pour la batterie, une pour la basse, une pour la mélodie : ton studio est prêt ! C'est parti !",
+   "image": "assets/images/musique/cours-627.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 5.22,
+     "mot": "studio",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Créer un morceau sur ordinateur"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "piste@1",
+     "texte": "Une piste par instrument",
+     "x": 0.247,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pistes et boucles",
+   "texte": "Chaque piste contient un instrument ou une voix. Une boucle est un petit extrait qui se répète sans coupure.",
+   "image": "lecon-627-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.41,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.55,
+     "mot": "piste",
+     "texte": "Une piste",
+     "x": 0.386,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.78
+    },
+    {
+     "type": "badge",
+     "au": 3.78,
+     "mot": "boucle",
+     "texte": "Une boucle qui se répète",
+     "x": 0.251,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je construis",
+   "texte": "Commence par choisir le tempo, en battements par minute (BPM). Pose ensuite une boucle de batterie, puis une basse, puis une mélodie.",
+   "image": "lecon-627-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.38,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.45,
+     "mot": "melodie",
+     "texte": "Batterie, basse, mélodie",
+     "x": 0.255,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-627-3-suite",
+    "au": 6.18,
+    "mot": "batterie"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le mixage",
+   "texte": "Pour finir, fais le mixage : règle le volume de chaque piste pour que tout s'entende bien.",
+   "image": "lecon-627-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le droit d'auteur",
+   "texte": "Attention au droit d'auteur : utilise des sons fournis avec le logiciel, les tiens, ou des sons libres de droits.",
+   "image": "lecon-627-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.37,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je pose des boucles sur des pistes, puis je règle le volume de chacune. C'est le mixage. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-627.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.2,
+     "mot": "pose",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.78,
+     "mot": "boucles",
+     "texte": "Des boucles sur des pistes",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.44
+    },
+    {
+     "type": "badge",
+     "au": 4.44,
+     "mot": "volume",
+     "texte": "Le mixage : régler les volumes",
+     "x": 0.204,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

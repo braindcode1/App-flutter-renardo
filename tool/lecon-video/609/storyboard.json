@@ -1,0 +1,249 @@
+{
+ "num": 609,
+ "titre": "La portée et la clé de sol",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 68,
+ "deja_dit": "assets/voix/cours-609.mp3",
+ "a_enregistrer": [
+  "La musique s'écrit sur une portée : cinq lignes et quatre interlignes, que l'on compte de bas en haut. Plus une note est placée haut, plus elle est aiguë.",
+  "La clé de sol s'enroule autour de la deuxième ligne : la note posée sur cette ligne est un sol.",
+  "À partir du sol, on trouve les autres en montant : la dans l'interligne au-dessus, si sur la troisième ligne, do dans l'interligne suivant. En descendant : fa, puis mi sur la première ligne, ré juste sous la portée.",
+  "La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 609",
+   "texte": "Bonjour ! Cinq lignes, une clé qui s'enroule, et des petites boules : c'est l'écriture de la musique ! C'est parti !",
+   "image": "assets/images/musique/cours-609.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.77,
+     "mot": "ecriture",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La portée et la clé de sol"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "lignes",
+     "texte": "5 lignes, une clé, des notes",
+     "x": 0.234,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La portée",
+   "texte": "La musique s'écrit sur une portée : cinq lignes et quatre interlignes, que l'on compte de bas en haut. Plus une note est placée haut, plus elle est aiguë.",
+   "image": "lecon-609-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 6.12,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.63,
+     "mot": "lignes",
+     "texte": "5 lignes, comptées de bas en haut",
+     "x": 0.172,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.9
+    },
+    {
+     "type": "badge",
+     "au": 6.9,
+     "mot": "plus",
+     "texte": "Plus haut : plus aigu",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-609-2-suite",
+    "au": 6.9,
+    "mot": "plus"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La clé de sol",
+   "texte": "La clé de sol s'enroule autour de la deuxième ligne : la note posée sur cette ligne est un sol.",
+   "image": "lecon-609-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.68,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.5,
+     "mot": "deuxieme",
+     "texte": "Sur la deuxième ligne",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-609-3-suite",
+    "au": 3.66,
+    "mot": "note"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je trouve les autres",
+   "texte": "À partir du sol, on trouve les autres en montant : la dans l'interligne au-dessus, si sur la troisième ligne, do dans l'interligne suivant. En descendant : fa, puis mi sur la première ligne, ré juste sous la portée.",
+   "image": "lecon-609-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.41,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.76,
+     "mot": "montant",
+     "texte": "En montant : la, si, do",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 10.2
+    },
+    {
+     "type": "badge",
+     "au": 10.2,
+     "mot": "fa",
+     "texte": "En descendant : fa, mi, ré",
+     "x": 0.25,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-609-4-suite",
+    "au": 3.28,
+    "mot": "la"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
+   "image": "lecon-609-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.98,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "vient",
+     "texte": "Le sol s'appelait G",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Les notes se posent sur les lignes ou entre les lignes de la portée. La clé de sol montre où se trouve le sol. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-609.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.85,
+     "mot": "posent",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.47,
+     "mot": "entre",
+     "texte": "Sur les lignes ou entre les lignes",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.92
+    },
+    {
+     "type": "badge",
+     "au": 5.92,
+     "mot": "cle",
+     "texte": "La clé montre le sol",
+     "x": 0.299,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

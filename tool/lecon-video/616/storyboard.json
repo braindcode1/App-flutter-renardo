@@ -1,0 +1,214 @@
+{
+ "num": 616,
+ "titre": "Majeur ou mineur : l'humeur de la musique",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 65,
+ "deja_dit": "assets/voix/cours-616.mp3",
+ "a_enregistrer": [
+  "Joue do-mi-sol : c'est un accord majeur. Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
+  "Une seule note a baissé, et l'humeur change ! Dans notre culture, on associe souvent le majeur à la joie et le mineur à la tristesse ou au mystère. Mais attention : c'est une habitude, pas une loi.",
+  "L'émotion dépend aussi du tempo, des nuances, du timbre et de tes souvenirs.",
+  "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 616",
+   "texte": "Bonjour ! Une seule petite note change, et le soleil devient pluie ! C'est parti !",
+   "image": "assets/images/musique/cours-616.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.72,
+     "mot": "note",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Majeur ou mineur : l'humeur de la musique"
+    },
+    {
+     "type": "badge",
+     "au": 3.92,
+     "mot": "pluie",
+     "texte": "Une seule note change",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Majeur, puis mineur",
+   "texte": "Joue do-mi-sol : c'est un accord majeur. Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
+   "image": "lecon-616-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.73,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-616-2-suite",
+    "au": 4.5,
+    "mot": "bemol"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Deux humeurs",
+   "texte": "Une seule note a baissé, et l'humeur change ! Dans notre culture, on associe souvent le majeur à la joie et le mineur à la tristesse ou au mystère. Mais attention : c'est une habitude, pas une loi.",
+   "image": "lecon-616-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.72,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.44,
+     "mot": "associe",
+     "texte": "Souvent joyeux, souvent triste",
+     "x": 0.196,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 11.43
+    },
+    {
+     "type": "badge",
+     "au": 11.43,
+     "mot": "habitude",
+     "texte": "Une habitude, pas une loi",
+     "x": 0.246,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'émotion vient aussi…",
+   "texte": "L'émotion dépend aussi du tempo, des nuances, du timbre et de tes souvenirs.",
+   "image": "lecon-616-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.02,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises.",
+   "image": "lecon-616-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.98,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-616-5-suite",
+    "au": 4.64,
+    "mot": "diese"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : L'accord majeur sonne souvent clair et joyeux. L'accord mineur sonne souvent plus doux ou plus triste. Mais ce n'est pas une règle absolue. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-616.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.59,
+     "mot": "majeur",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.59,
+     "mot": "majeur",
+     "texte": "Majeur : souvent joyeux",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.89
+    },
+    {
+     "type": "badge",
+     "au": 4.89,
+     "mot": "mineur",
+     "texte": "Mineur : souvent plus doux",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 10.0
+    },
+    {
+     "type": "badge",
+     "au": 10.0,
+     "mot": "absolue",
+     "texte": "Pas une règle absolue",
+     "x": 0.276,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

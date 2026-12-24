@@ -1,0 +1,214 @@
+{
+ "num": 621,
+ "titre": "La Marseillaise, histoire d'un chant",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 61,
+ "deja_dit": "assets/voix/cours-621.mp3",
+ "a_enregistrer": [
+  "À Strasbourg, un officier, Claude Joseph Rouget de Lisle, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ».",
+  "Des volontaires venus de Marseille le chantent en arrivant à Paris pendant l'été : les Parisiens l'appellent La Marseillaise.",
+  "Il devient chant national le 14 juillet 1795, puis, après de longues périodes d'oubli ou d'interdiction, l'hymne national en 1879.",
+  "La Marseillaise est inscrite dans la Constitution : l'article 2 dit que l'hymne national est « La Marseillaise »."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 621",
+   "texte": "Bonjour ! Écrite en une nuit à Strasbourg, elle porte pourtant le nom de Marseille ! C'est parti !",
+   "image": "assets/images/musique/cours-621.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.98,
+     "mot": "strasbourg",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La Marseillaise, histoire d'un chant"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "nuit",
+     "texte": "Écrite en une nuit",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une nuit à Strasbourg",
+   "texte": "À Strasbourg, un officier, Claude Joseph Rouget de Lisle, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ».",
+   "image": "lecon-621-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.28,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.07,
+     "mot": "chant@2",
+     "texte": "Pour l'armée du Rhin",
+     "x": 0.287,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "De Marseille à Paris",
+   "texte": "Des volontaires venus de Marseille le chantent en arrivant à Paris pendant l'été : les Parisiens l'appellent La Marseillaise.",
+   "image": "lecon-621-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.84,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.26,
+     "mot": "appellent",
+     "texte": "« La Marseillaise »",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-621-3-suite",
+    "au": 3.34,
+    "mot": "arrivant"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'hymne national",
+   "texte": "Il devient chant national le 14 juillet 1795, puis, après de longues périodes d'oubli ou d'interdiction, l'hymne national en 1879.",
+   "image": "lecon-621-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.11,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-621-4-suite",
+    "au": 6.9,
+    "mot": "hymne"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La Marseillaise est inscrite dans la Constitution : l'article 2 dit que l'hymne national est « La Marseillaise ».",
+   "image": "lecon-621-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.73,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.48,
+     "mot": "hymne",
+     "texte": "C'est écrit dans la Constitution",
+     "x": 0.197,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La Marseillaise naît en avril mille sept cent quatre-vingt-douze, pendant la Révolution. C'est aujourd'hui l'hymne national de la France. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-621.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 6.0,
+     "mot": "revolution",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.04,
+     "mot": "nait",
+     "texte": "Avril 1792",
+     "x": 0.387,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.19
+    },
+    {
+     "type": "badge",
+     "au": 8.19,
+     "mot": "hymne",
+     "texte": "L'hymne national de la France",
+     "x": 0.207,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

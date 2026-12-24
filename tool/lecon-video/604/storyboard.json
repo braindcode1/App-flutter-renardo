@@ -1,0 +1,234 @@
+{
+ "num": 604,
+ "titre": "Je découvre la batterie",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 56,
+ "deja_dit": "assets/voix/cours-604.mp3",
+ "a_enregistrer": [
+  "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
+  "La caisse claire fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour.",
+  "Le batteur ou la batteuse garde la pulsation pour tout le groupe. Rythme de base : poum, tchac, poum, tchac !",
+  "La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 604",
+   "texte": "Bonjour ! Poum, tchac, tss ! Avec la batterie, une seule personne joue tout un orchestre de tambours. C'est parti !",
+   "image": "assets/images/musique/cours-604.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.24,
+     "mot": "batterie",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je découvre la batterie"
+    },
+    {
+     "type": "badge",
+     "au": 4.96,
+     "mot": "orchestre",
+     "texte": "Tout un orchestre de tambours",
+     "x": 0.194,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La grosse caisse",
+   "texte": "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
+   "image": "lecon-604-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.68,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "mot": "grave",
+     "texte": "Son grave : « poum »",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.09
+    },
+    {
+     "type": "badge",
+     "au": 5.09,
+     "mot": "pedale",
+     "texte": "Avec le pied",
+     "x": 0.364,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-604-2-suite",
+    "au": 5.09,
+    "mot": "pedale"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La caisse claire",
+   "texte": "La caisse claire fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour.",
+   "image": "lecon-604-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.79,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.98,
+     "mot": "sec",
+     "texte": "Un son sec : « tchac »",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le rythme de base",
+   "texte": "Le batteur ou la batteuse garde la pulsation pour tout le groupe. Rythme de base : poum, tchac, poum, tchac !",
+   "image": "lecon-604-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.33,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-604-4-suite",
+    "au": 4.63,
+    "mot": "rythme"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied.",
+   "image": "lecon-604-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.28,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.17,
+     "mot": "pedale",
+     "texte": "Grâce à la pédale",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La grosse caisse se joue avec le pied, la caisse claire avec une baguette. Les cymbales brillent et résonnent. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-604.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.15,
+     "mot": "pied",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.15,
+     "mot": "pied",
+     "texte": "Grosse caisse : le pied",
+     "x": 0.275,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.22
+    },
+    {
+     "type": "badge",
+     "au": 5.22,
+     "mot": "baguette",
+     "texte": "Caisse claire : la baguette",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.38
+    },
+    {
+     "type": "badge",
+     "au": 6.38,
+     "mot": "cymbales",
+     "texte": "Cymbales : elles résonnent",
+     "x": 0.232,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

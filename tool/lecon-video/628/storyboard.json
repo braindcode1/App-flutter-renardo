@@ -1,0 +1,210 @@
+{
+ "num": 628,
+ "titre": "Protéger ses oreilles",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-628.mp3",
+ "a_enregistrer": [
+  "Une conversation fait environ 60 dB. À partir d'environ 80 dB, le danger dépend du temps : plus le son est fort, moins on peut l'écouter longtemps.",
+  "Dans l'oreille interne, des milliers de cellules ciliées transforment les vibrations en messages pour le cerveau. Détruites, elles ne repoussent pas.",
+  "Les bons gestes : volume à la moitié au casque, pauses régulières, distance avec les haut-parleurs et protections au concert.",
+  "Si un sifflement dure, on en parle vite à un adulte et à un médecin."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 628",
+   "texte": "Bonjour ! Tes oreilles ne se referment jamais, même la nuit. Prends-en soin ! C'est parti !",
+   "image": "assets/images/musique/cours-628.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.53,
+     "mot": "nuit",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Protéger ses oreilles"
+    },
+    {
+     "type": "badge",
+     "au": 4.82,
+     "mot": "soin",
+     "texte": "Je prends soin de mes oreilles",
+     "x": 0.204,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les décibels",
+   "texte": "Une conversation fait environ 60 dB. À partir d'environ 80 dB, le danger dépend du temps : plus le son est fort, moins on peut l'écouter longtemps.",
+   "image": "lecon-628-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.85,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.1,
+     "mot": "longtemps",
+     "texte": "Plus fort = moins longtemps",
+     "x": 0.22,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-628-2-suite",
+    "au": 3.98,
+    "mot": "80"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des cellules fragiles",
+   "texte": "Dans l'oreille interne, des milliers de cellules ciliées transforment les vibrations en messages pour le cerveau. Détruites, elles ne repoussent pas.",
+   "image": "lecon-628-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 6.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.03,
+     "mot": "repoussent",
+     "texte": "Elles ne repoussent pas",
+     "x": 0.26,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-628-3-suite",
+    "au": 9.03,
+    "mot": "repoussent"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les bons gestes",
+   "texte": "Les bons gestes : volume à la moitié au casque, pauses régulières, distance avec les haut-parleurs et protections au concert.",
+   "image": "lecon-628-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.84,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "J'en parle vite",
+   "texte": "Si un sifflement dure, on en parle vite à un adulte et à un médecin.",
+   "image": "lecon-628-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.02,
+     "mot": "adulte",
+     "texte": "À un adulte et à un médecin",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un son trop fort ou trop long abîme l'oreille, et les cellules détruites ne repoussent pas. Je baisse, je m'éloigne, je fais des pauses. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-628.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.95,
+     "mot": "abime",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.34,
+     "mot": "oreille",
+     "texte": "Trop fort ou trop long : danger",
+     "x": 0.201,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.41
+    },
+    {
+     "type": "badge",
+     "au": 7.41,
+     "mot": "baisse",
+     "texte": "Je baisse, je m'éloigne, je m'arrête",
+     "x": 0.17,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

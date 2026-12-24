@@ -1,0 +1,230 @@
+{
+ "num": 599,
+ "titre": "Le timbre : qui joue ?",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-599.mp3",
+ "a_enregistrer": [
+  "Une flûte et un piano peuvent jouer la même note, aussi fort l'une que l'autre, et pourtant on les distingue. Cette différence s'appelle le timbre : c'est la « couleur » du son.",
+  "Le timbre dépend de la matière et de la forme de l'instrument, et de la façon d'en jouer : souffler, frotter, pincer ou frapper.",
+  "Les voix aussi ont un timbre : le tien n'appartient qu'à toi !",
+  "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 599",
+   "texte": "Bonjour ! Je ferme les yeux et je sais qui joue ! Chaque instrument a sa voix. C'est parti !",
+   "image": "assets/images/musique/cours-599.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.5,
+     "mot": "qui",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le timbre : qui joue ?"
+    },
+    {
+     "type": "badge",
+     "au": 3.53,
+     "mot": "instrument",
+     "texte": "Chaque instrument a sa voix",
+     "x": 0.218,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Même note, autre son",
+   "texte": "Une flûte et un piano peuvent jouer la même note, aussi fort l'une que l'autre, et pourtant on les distingue. Cette différence s'appelle le timbre : c'est la « couleur » du son.",
+   "image": "lecon-599-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 6.86,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.63,
+     "mot": "meme",
+     "texte": "La même note…",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.42
+    },
+    {
+     "type": "badge",
+     "au": 9.42,
+     "mot": "timbre",
+     "texte": "… mais un autre timbre",
+     "x": 0.267,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Quatre façons de jouer",
+   "texte": "Le timbre dépend de la matière et de la forme de l'instrument, et de la façon d'en jouer : souffler, frotter, pincer ou frapper.",
+   "image": "lecon-599-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.96,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.59,
+     "mot": "matiere",
+     "texte": "La matière et la forme",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.77
+    },
+    {
+     "type": "badge",
+     "au": 4.77,
+     "mot": "facon",
+     "texte": "La façon d'en jouer",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ta voix à toi",
+   "texte": "Les voix aussi ont un timbre : le tien n'appartient qu'à toi !",
+   "image": "lecon-599-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.66,
+     "mot": "toi",
+     "texte": "Ton timbre est unique",
+     "x": 0.276,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat.",
+   "image": "lecon-599-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.4,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.46,
+     "mot": "conte",
+     "texte": "« Pierre et le Loup »",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Le timbre, c'est la couleur d'un son. Grâce au timbre, je reconnais un piano, une flûte ou une guitare. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-599.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.3,
+     "mot": "couleur",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.3,
+     "mot": "couleur",
+     "texte": "La couleur d'un son",
+     "x": 0.298,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.02
+    },
+    {
+     "type": "badge",
+     "au": 5.02,
+     "mot": "reconnais",
+     "texte": "Je reconnais l'instrument",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

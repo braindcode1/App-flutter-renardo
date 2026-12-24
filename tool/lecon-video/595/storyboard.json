@@ -1,0 +1,220 @@
+{
+ "num": 595,
+ "titre": "Je chante Frère Jacques",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-595.mp3",
+ "a_enregistrer": [
+  "Pour apprendre une chanson, on fait comme un écho : l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
+  "Chaque phrase est chantée deux fois. C'est facile à retenir !",
+  "Le frère Jacques de la chanson est un moine. Il doit sonner les cloches très tôt pour réveiller les autres, mais… il dort encore !",
+  "On chante « Frère Jacques » dans beaucoup de langues. En anglais, la chanson commence par « Are you sleeping? », c'est-à-dire « Dors-tu ? »."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 595",
+   "texte": "Bonjour ! Frère Jacques, dormez-vous ? Ding, daing, dong ! Chante avec moi. C'est parti !",
+   "image": "assets/images/musique/cours-595.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.53,
+     "mot": "chante",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je chante Frère Jacques"
+    },
+    {
+     "type": "badge",
+     "au": 2.37,
+     "mot": "ding",
+     "texte": "Ding, daing, dong !",
+     "x": 0.306,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Comme un écho",
+   "texte": "Pour apprendre une chanson, on fait comme un écho : l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
+   "image": "lecon-595-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.37,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.35,
+     "mot": "ecoutes",
+     "texte": "J'écoute",
+     "x": 0.397,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.77
+    },
+    {
+     "type": "badge",
+     "au": 6.77,
+     "mot": "repetes",
+     "texte": "Je répète",
+     "x": 0.389,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-595-2-suite",
+    "au": 6.77,
+    "mot": "repetes"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque phrase deux fois",
+   "texte": "Chaque phrase est chantée deux fois. C'est facile à retenir !",
+   "image": "lecon-595-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.78,
+     "mot": "deux",
+     "texte": "2 fois chaque phrase",
+     "x": 0.286,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il dort encore !",
+   "texte": "Le frère Jacques de la chanson est un moine. Il doit sonner les cloches très tôt pour réveiller les autres, mais… il dort encore !",
+   "image": "lecon-595-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.38,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.92,
+     "mot": "reveiller",
+     "texte": "Il doit réveiller les autres",
+     "x": 0.247,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? On chante « Frère Jacques » dans beaucoup de langues. En anglais, la chanson commence par « Are you sleeping? », c'est-à-dire « Dors-tu ? ».",
+   "image": "lecon-595-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.73,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-595-5-suite",
+    "au": 9.02,
+    "mot": "dors"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : J'écoute une phrase, puis je la répète. Petit bout par petit bout, je connais toute la chanson. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-595.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.01,
+     "mot": "ecoute",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.01,
+     "mot": "ecoute",
+     "texte": "J'écoute",
+     "x": 0.397,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.08
+    },
+    {
+     "type": "badge",
+     "au": 3.08,
+     "mot": "repete",
+     "texte": "Je répète",
+     "x": 0.389,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

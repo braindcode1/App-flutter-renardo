@@ -1,0 +1,196 @@
+{
+ "num": 602,
+ "titre": "Je découvre le piano",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 49,
+ "deja_dit": "assets/voix/cours-602.mp3",
+ "a_enregistrer": [
+  "À gauche, les sons sont graves ; à droite, ils sont aigus.",
+  "Regarde bien les touches noires : elles sont rangées par groupes de deux et de trois. La touche blanche juste à gauche d'un groupe de deux noires, c'est un do.",
+  "Quand tu appuies sur une touche, un petit marteau frappe des cordes cachées dans l'instrument.",
+  "Un grand piano moderne a 88 touches : 52 blanches et 36 noires."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 602",
+   "texte": "Bonjour ! Des touches blanches, des touches noires : je te présente le piano ! C'est parti !",
+   "image": "assets/images/musique/cours-602.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.44,
+     "mot": "piano",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je découvre le piano"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "blanches",
+     "texte": "Des touches blanches et noires",
+     "x": 0.193,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Grave ou aigu",
+   "texte": "À gauche, les sons sont graves ; à droite, ils sont aigus.",
+   "image": "lecon-602-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-602-2-suite",
+    "au": 2.24,
+    "mot": "droite"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Où est le do ?",
+   "texte": "Regarde bien les touches noires : elles sont rangées par groupes de deux et de trois. La touche blanche juste à gauche d'un groupe de deux noires, c'est un do.",
+   "image": "lecon-602-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.31,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.66,
+     "mot": "groupes",
+     "texte": "Les noires : mon repère",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.48
+    },
+    {
+     "type": "badge",
+     "au": 7.48,
+     "mot": "gauche",
+     "texte": "Le do est ici",
+     "x": 0.366,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-602-3-suite",
+    "au": 7.48,
+    "mot": "gauche"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le marteau caché",
+   "texte": "Quand tu appuies sur une touche, un petit marteau frappe des cordes cachées dans l'instrument.",
+   "image": "lecon-602-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.71,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-602-4-suite",
+    "au": 3.34,
+    "mot": "frappe"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un grand piano moderne a 88 touches : 52 blanches et 36 noires.",
+   "image": "lecon-602-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-602-5-suite",
+    "au": 3.28,
+    "mot": "52"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Le do est la touche blanche juste à gauche d'un groupe de deux touches noires. Trouve-le, et tu trouves tout ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-602.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 6.38,
+     "mot": "trouve",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "touche",
+     "texte": "Le do : à gauche des deux noires",
+     "x": 0.186,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

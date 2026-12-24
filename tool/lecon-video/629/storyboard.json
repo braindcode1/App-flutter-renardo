@@ -1,0 +1,223 @@
+{
+ "num": 629,
+ "titre": "Les métiers de la musique",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 59,
+ "deja_dit": "assets/voix/cours-629.mp3",
+ "a_enregistrer": [
+  "Certains créent : la compositrice ou le compositeur invente la musique, la parolière ou le parolier écrit les textes.",
+  "La luthière ou le luthier fabrique et répare les violons et les guitares ; pour le piano, on appelle l'accordeur.",
+  "L'ingénieure du son ou l'ingénieur du son place les micros, enregistre et mixe.",
+  "Tous ces métiers demandent de l'écoute, de la précision et du travail en équipe.",
+  "Le mot « luthier » vient du luth, un instrument à cordes très joué au Moyen Âge et à la Renaissance."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 629",
+   "texte": "Bonjour ! Derrière une chanson, il y a des dizaines de métiers que l'on ne voit pas ! C'est parti !",
+   "image": "assets/images/musique/cours-629.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.83,
+     "mot": "voit",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les métiers de la musique"
+    },
+    {
+     "type": "badge",
+     "au": 3.53,
+     "mot": "metiers",
+     "texte": "Des dizaines de métiers",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ceux qui créent",
+   "texte": "Certains créent : la compositrice ou le compositeur invente la musique, la parolière ou le parolier écrit les textes.",
+   "image": "lecon-629-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.53,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ceux qui réparent",
+   "texte": "La luthière ou le luthier fabrique et répare les violons et les guitares ; pour le piano, on appelle l'accordeur.",
+   "image": "lecon-629-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.37,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-629-3-suite",
+    "au": 6.52,
+    "mot": "accordeur"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Au studio",
+   "texte": "L'ingénieure du son ou l'ingénieur du son place les micros, enregistre et mixe.",
+   "image": "lecon-629-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.14,
+     "mot": "son",
+     "texte": "Ingénieure, ingénieur du son",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-629-4-suite",
+    "au": 3.99,
+    "mot": "enregistre"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "En équipe",
+   "texte": "Tous ces métiers demandent de l'écoute, de la précision et du travail en équipe.",
+   "image": "lecon-629-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.17,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot « luthier » vient du luth, un instrument à cordes très joué au Moyen Âge et à la Renaissance.",
+   "image": "lecon-629-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La luthière fabrique le violon, l'ingénieur du son règle les micros, la cheffe dirige l'orchestre. Tous travaillent ensemble. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-629.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.78,
+     "mot": "fabrique",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "mot": "luthiere",
+     "texte": "Elle fabrique le violon",
+     "x": 0.276,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.08
+    },
+    {
+     "type": "badge",
+     "au": 3.08,
+     "mot": "ingenieur",
+     "texte": "Il règle les micros",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.67
+    },
+    {
+     "type": "badge",
+     "au": 5.67,
+     "mot": "cheffe",
+     "texte": "Elle dirige l'orchestre",
+     "x": 0.281,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

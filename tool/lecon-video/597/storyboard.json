@@ -1,0 +1,209 @@
+{
+ "num": 597,
+ "titre": "Des objets qui chantent",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 59,
+ "deja_dit": "assets/voix/cours-597.mp3",
+ "a_enregistrer": [
+  "Il y a plusieurs gestes pour les réveiller : frapper une boîte avec une cuillère en bois, frotter deux morceaux de carton, secouer un pot fermé rempli de riz.",
+  "Écoute bien : le métal tinte, le bois fait « toc », le plastique fait un son plus sourd.",
+  "Avec des verres solides, on peut même obtenir des notes : plus il y a d'eau dans le verre, plus le son est grave quand on le tape doucement.",
+  "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre qui tournent : on les frotte avec les doigts mouillés. Il s'appelle l'harmonica de verre."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 597",
+   "texte": "Bonjour ! Un verre qui tinte, une boîte qui gronde : ma cuisine est un orchestre ! C'est parti !",
+   "image": "assets/images/musique/cours-597.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.81,
+     "mot": "verre",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Des objets qui chantent"
+    },
+    {
+     "type": "badge",
+     "au": 4.44,
+     "mot": "orchestre",
+     "texte": "Ma cuisine est un orchestre",
+     "x": 0.226,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois gestes",
+   "texte": "Il y a plusieurs gestes pour les réveiller : frapper une boîte avec une cuillère en bois, frotter deux morceaux de carton, secouer un pot fermé rempli de riz.",
+   "image": "lecon-597-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.13,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque matière sonne",
+   "texte": "Écoute bien : le métal tinte, le bois fait « toc », le plastique fait un son plus sourd.",
+   "image": "lecon-597-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.21,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'orgue de verres",
+   "texte": "Avec des verres solides, on peut même obtenir des notes : plus il y a d'eau dans le verre, plus le son est grave quand on le tape doucement.",
+   "image": "lecon-597-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 5.42,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.51,
+     "mot": "eau",
+     "texte": "Plus d'eau : plus grave",
+     "x": 0.275,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-597-4-suite",
+    "au": 6.9,
+    "mot": "grave"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre qui tournent : on les frotte avec les doigts mouillés. Il s'appelle l'harmonica de verre.",
+   "image": "lecon-597-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.94,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.01,
+     "mot": "doigts",
+     "texte": "Les doigts mouillés frottent",
+     "x": 0.222,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 10.2
+    },
+    {
+     "type": "badge",
+     "au": 10.2,
+     "mot": "harmonica",
+     "texte": "L'harmonica de verre",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je tape, je frotte ou je secoue un objet, tout doucement. Chaque objet a son propre son. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-597.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.2,
+     "mot": "tape",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "mot": "tape",
+     "texte": "Je tape, je frotte, je secoue",
+     "x": 0.232,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.99
+    },
+    {
+     "type": "badge",
+     "au": 5.99,
+     "mot": "son@1",
+     "texte": "Chaque objet a son propre son",
+     "x": 0.199,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

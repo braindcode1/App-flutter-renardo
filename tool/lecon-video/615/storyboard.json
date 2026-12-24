@@ -1,0 +1,219 @@
+{
+ "num": 615,
+ "titre": "Les accords : plusieurs notes ensemble",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 60,
+ "deja_dit": "assets/voix/cours-615.mp3",
+ "a_enregistrer": [
+  "Une mélodie, ce sont des notes jouées l'une après l'autre. Un accord, ce sont au moins trois notes différentes jouées en même temps.",
+  "Pour construire un accord facile au piano, pars de do, saute une note, joue mi, saute encore une note, joue sol : do-mi-sol, c'est l'accord de do majeur.",
+  "Avec la même recette, en partant de fa, tu obtiens fa-la-do, et en partant de sol, sol-si-ré.",
+  "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 615",
+   "texte": "Bonjour ! Do, mi et sol jouées en même temps : trois notes, une seule couleur. C'est un accord ! C'est parti !",
+   "image": "assets/images/musique/cours-615.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.28,
+     "mot": "notes",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les accords : plusieurs notes ensemble"
+    },
+    {
+     "type": "badge",
+     "au": 5.79,
+     "mot": "accord",
+     "texte": "C'est un accord !",
+     "x": 0.326,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mélodie ou accord",
+   "texte": "Une mélodie, ce sont des notes jouées l'une après l'autre. Un accord, ce sont au moins trois notes différentes jouées en même temps.",
+   "image": "lecon-615-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-615-2-suite",
+    "au": 4.37,
+    "mot": "accord"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Do majeur",
+   "texte": "Pour construire un accord facile au piano, pars de do, saute une note, joue mi, saute encore une note, joue sol : do-mi-sol, c'est l'accord de do majeur.",
+   "image": "lecon-615-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.93,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.66,
+     "mot": "saute",
+     "texte": "Je saute une note",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.43
+    },
+    {
+     "type": "badge",
+     "au": 9.43,
+     "mot": "majeur",
+     "texte": "L'accord de do majeur",
+     "x": 0.277,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-615-3-suite",
+    "au": 5.03,
+    "mot": "mi"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La même recette",
+   "texte": "Avec la même recette, en partant de fa, tu obtiens fa-la-do, et en partant de sol, sol-si-ré.",
+   "image": "lecon-615-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.68,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-615-4-suite",
+    "au": 5.15,
+    "mot": "sol@1"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre.",
+   "image": "lecon-615-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.7,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.03,
+     "mot": "notes",
+     "texte": "Un arpège : note après note",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un accord, c'est au moins trois notes différentes jouées ensemble. Il accompagne la mélodie et lui donne une couleur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-615.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.7,
+     "mot": "ensemble",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.69,
+     "mot": "trois",
+     "texte": "3 notes ensemble",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.32
+    },
+    {
+     "type": "badge",
+     "au": 8.32,
+     "mot": "couleur",
+     "texte": "Il donne une couleur",
+     "x": 0.289,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

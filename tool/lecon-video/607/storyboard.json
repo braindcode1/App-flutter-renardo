@@ -1,0 +1,189 @@
+{
+ "num": 607,
+ "titre": "Le carnaval des sons d'animaux",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 65,
+ "deja_dit": "assets/voix/cours-607.mp3",
+ "a_enregistrer": [
+  "En 1886, le compositeur français Camille Saint-Saëns écrit Le Carnaval des animaux. Chaque petit morceau fait le portrait d'un animal, sans paroles !",
+  "Le lion marche fièrement et on entend ses rugissements au piano. L'éléphant danse une valse avec la contrebasse, très grave. Le cygne glisse sur l'eau grâce au violoncelle, calme et doux.",
+  "Pour les tortues, le compositeur s'amuse : il prend un air de danse très rapide, le cancan, et le fait jouer très lentement !",
+  "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne »."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 607",
+   "texte": "Bonjour ! Un lion qui rugit au piano, un cygne qui glisse au violoncelle : devine l'animal ! C'est parti !",
+   "image": "assets/images/musique/cours-607.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.81,
+     "mot": "lion",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le carnaval des sons d'animaux"
+    },
+    {
+     "type": "badge",
+     "au": 4.7,
+     "mot": "devine",
+     "texte": "Devine l'animal !",
+     "x": 0.325,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Carnaval des animaux",
+   "texte": "En 1886, le compositeur français Camille Saint-Saëns écrit Le Carnaval des animaux. Chaque petit morceau fait le portrait d'un animal, sans paroles !",
+   "image": "lecon-607-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.96,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.67,
+     "mot": "portrait",
+     "texte": "Le portrait d'un animal",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Trois portraits",
+   "texte": "Le lion marche fièrement et on entend ses rugissements au piano. L'éléphant danse une valse avec la contrebasse, très grave. Le cygne glisse sur l'eau grâce au violoncelle, calme et doux.",
+   "image": "lecon-607-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.63,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les tortues dansent",
+   "texte": "Pour les tortues, le compositeur s'amuse : il prend un air de danse très rapide, le cancan, et le fait jouer très lentement !",
+   "image": "lecon-607-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.8,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-607-4-suite",
+    "au": 7.36,
+    "mot": "lentement"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne ».",
+   "image": "lecon-607-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.54,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.32,
+     "mot": "sauf",
+     "texte": "« Le Cygne » : publié de son vivant",
+     "x": 0.167,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une musique peut dessiner un animal sans aucune parole. J'écoute la vitesse, le timbre et les sons graves ou aigus. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-607.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.11,
+     "mot": "dessiner",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.66,
+     "mot": "vitesse",
+     "texte": "J'écoute la vitesse, le timbre",
+     "x": 0.219,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

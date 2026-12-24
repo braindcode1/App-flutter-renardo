@@ -1,0 +1,204 @@
+{
+ "num": 598,
+ "titre": "Vite ou lentement : le tempo",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-598.mp3",
+ "a_enregistrer": [
+  "Le tempo, c'est la vitesse de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo lent, pour s'endormir. Une musique de course a un tempo rapide.",
+  "Les musiciens utilisent des mots italiens : adagio veut dire lentement, allegro veut dire vif et rapide.",
+  "Attention à ne pas confondre : rapide ne veut pas dire fort ! Une souris qui trottine est rapide, mais toute douce.",
+  "Le mot « tempo » vient de l'italien et veut dire « temps ». On mesure le tempo en battements par minute : à 60, il y a un battement par seconde."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 598",
+   "texte": "Bonjour ! La tortue avance lentement, le lièvre file : la musique aussi a sa vitesse ! C'est parti !",
+   "image": "assets/images/musique/cours-598.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.63,
+     "mot": "lievre",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Vite ou lentement : le tempo"
+    },
+    {
+     "type": "badge",
+     "au": 4.83,
+     "mot": "vitesse",
+     "texte": "La musique a sa vitesse",
+     "x": 0.261,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Lent ou rapide",
+   "texte": "Le tempo, c'est la vitesse de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo lent, pour s'endormir. Une musique de course a un tempo rapide.",
+   "image": "lecon-598-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.66,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-598-2-suite",
+    "au": 9.48,
+    "mot": "course"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots italiens",
+   "texte": "Les musiciens utilisent des mots italiens : adagio veut dire lentement, allegro veut dire vif et rapide.",
+   "image": "lecon-598-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-598-3-suite",
+    "au": 4.64,
+    "mot": "allegro"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Rapide n'est pas fort",
+   "texte": "Attention à ne pas confondre : rapide ne veut pas dire fort ! Une souris qui trottine est rapide, mais toute douce.",
+   "image": "lecon-598-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.37,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.9,
+     "mot": "douce",
+     "texte": "Rapide, mais toute douce",
+     "x": 0.246,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-598-4-suite",
+    "au": 6.9,
+    "mot": "douce"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot « tempo » vient de l'italien et veut dire « temps ». On mesure le tempo en battements par minute : à 60, il y a un battement par seconde.",
+   "image": "lecon-598-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.74,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-598-5-suite",
+    "au": 7.23,
+    "mot": "60"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La vitesse de la musique s'appelle le tempo. Un tempo peut être lent ou rapide, et il peut changer. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-598.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.2,
+     "mot": "vitesse",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.47,
+     "mot": "tempo",
+     "texte": "Le tempo : la vitesse",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.4
+    },
+    {
+     "type": "badge",
+     "au": 5.4,
+     "mot": "lent",
+     "texte": "Lent ou rapide",
+     "x": 0.342,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

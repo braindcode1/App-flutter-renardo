@@ -1,0 +1,209 @@
+{
+ "num": 610,
+ "titre": "Le canon : chanter à plusieurs",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 59,
+ "deja_dit": "assets/voix/cours-610.mp3",
+ "a_enregistrer": [
+  "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
+  "« Frère Jacques » est un canon à quatre voix : chaque groupe entre quand le précédent arrive à la phrase suivante.",
+  "Ensuite, chacun tient sa partie : on écoute les autres sans se laisser entraîner, et on garde la même pulsation.",
+  "Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !"
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 610",
+   "texte": "Bonjour ! Je commence, tu me suis, et nos voix se répondent : c'est un canon ! C'est parti !",
+   "image": "assets/images/musique/cours-610.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.85,
+     "mot": "suis",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le canon : chanter à plusieurs"
+    },
+    {
+     "type": "badge",
+     "au": 4.44,
+     "mot": "canon",
+     "texte": "C'est un canon !",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chacun part à son tour",
+   "texte": "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
+   "image": "lecon-610-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.94,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-610-2-suite",
+    "au": 5.54,
+    "mot": "deuxieme"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Frère Jacques",
+   "texte": "« Frère Jacques » est un canon à quatre voix : chaque groupe entre quand le précédent arrive à la phrase suivante.",
+   "image": "lecon-610-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.26,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.98,
+     "mot": "quatre",
+     "texte": "4 voix",
+     "x": 0.417,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.06
+    },
+    {
+     "type": "badge",
+     "au": 6.06,
+     "mot": "phrase",
+     "texte": "J'entre à la phrase suivante",
+     "x": 0.228,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je tiens ma partie",
+   "texte": "Ensuite, chacun tient sa partie : on écoute les autres sans se laisser entraîner, et on garde la même pulsation.",
+   "image": "lecon-610-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.34,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !",
+   "image": "lecon-610-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.27,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.49,
+     "mot": "imitent",
+     "texte": "Les autres voix imitent la première",
+     "x": 0.161,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Dans un canon, tout le monde chante la même mélodie, mais chacun part à son tour. Il faut bien tenir sa partie. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-610.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.89,
+     "mot": "chante",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.53,
+     "mot": "meme",
+     "texte": "La même mélodie",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.93
+    },
+    {
+     "type": "badge",
+     "au": 5.93,
+     "mot": "tour",
+     "texte": "Chacun part à son tour",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

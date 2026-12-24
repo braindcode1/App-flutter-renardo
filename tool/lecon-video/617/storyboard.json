@@ -1,0 +1,195 @@
+{
+ "num": 617,
+ "titre": "Du chant grégorien au jazz",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 66,
+ "deja_dit": "assets/voix/cours-617.mp3",
+ "a_enregistrer": [
+  "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument. À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
+  "À l'époque classique, à la fin du XVIIIe siècle, Mozart écrit des mélodies claires et équilibrées. Au XIXe siècle, les musiciens romantiques, comme Chopin, expriment des émotions fortes, et l'orchestre grandit.",
+  "Au début du XXe siècle, le jazz naît aux États-Unis, à La Nouvelle-Orléans. Ensuite viennent le rock, puis les musiques électroniques. Une nouvelle musique n'efface pas les anciennes : on les joue toutes aujourd'hui."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 617",
+   "texte": "Bonjour ! Mille ans de musique en une seule promenade : on y va ? C'est parti !",
+   "image": "assets/images/musique/cours-617.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.82,
+     "mot": "promenade",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Du chant grégorien au jazz"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "mille",
+     "texte": "1 000 ans de musique",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Du chant au violon",
+   "texte": "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument. À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
+   "image": "lecon-617-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.04,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-617-2-suite",
+    "au": 7.54,
+    "mot": "baroque"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mozart, puis Chopin",
+   "texte": "À l'époque classique, à la fin du XVIIIe siècle, Mozart écrit des mélodies claires et équilibrées. Au XIXe siècle, les musiciens romantiques, comme Chopin, expriment des émotions fortes, et l'orchestre grandit.",
+   "image": "lecon-617-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 8.61,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-617-3-suite",
+    "au": 9.1,
+    "mot": "romantiques"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le jazz, puis le rock",
+   "texte": "Au début du XXe siècle, le jazz naît aux États-Unis, à La Nouvelle-Orléans. Ensuite viennent le rock, puis les musiques électroniques. Une nouvelle musique n'efface pas les anciennes : on les joue toutes aujourd'hui.",
+   "image": "lecon-617-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 8.68,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.17,
+     "mot": "nait",
+     "texte": "Le jazz naît aux États-Unis",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.57
+    },
+    {
+     "type": "badge",
+     "au": 6.57,
+     "mot": "rock",
+     "texte": "Rock, musiques électroniques",
+     "x": 0.203,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 11.81
+    },
+    {
+     "type": "badge",
+     "au": 11.81,
+     "mot": "anciennes",
+     "texte": "On les joue toutes aujourd'hui",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Au Moyen Âge, les moines chantent d'une seule voix. Des siècles plus tard, le jazz naît aux États-Unis. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-617.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.63,
+     "mot": "chantent",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.59,
+     "mot": "age",
+     "texte": "Moyen Âge : une seule mélodie",
+     "x": 0.197,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.31
+    },
+    {
+     "type": "badge",
+     "au": 6.31,
+     "mot": "jazz",
+     "texte": "Puis naît le jazz",
+     "x": 0.334,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "num": 606,
+ "titre": "Je découvre la guitare",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 55,
+ "deja_dit": "assets/voix/cours-606.mp3",
+ "a_enregistrer": [
+  "Elle a le plus souvent six cordes. Les plus épaisses donnent des sons graves, les plus fines des sons aigus.",
+  "Si on appuie dans une case, la corde vibre sur une longueur plus courte et la note devient plus aiguë.",
+  "De la plus grave à la plus aiguë, les cordes à vide s'appellent mi, la, ré, sol, si, mi.",
+  "Une guitare acoustique n'a pas besoin d'électricité. Une guitare électrique a une caisse souvent pleine : il lui faut un amplificateur pour être bien entendue."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 606",
+   "texte": "Bonjour ! Six cordes et une caisse creuse : pince une corde, et la guitare chante ! C'est parti !",
+   "image": "assets/images/musique/cours-606.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.69,
+     "mot": "pince",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je découvre la guitare"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "six",
+     "texte": "6 cordes et une caisse creuse",
+     "x": 0.211,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Six cordes",
+   "texte": "Elle a le plus souvent six cordes. Les plus épaisses donnent des sons graves, les plus fines des sons aigus.",
+   "image": "lecon-606-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.41,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "cordes",
+     "texte": "6 cordes",
+     "x": 0.395,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.99
+    },
+    {
+     "type": "badge",
+     "au": 5.99,
+     "mot": "fines",
+     "texte": "Fine : son aigu",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-606-2-suite",
+    "au": 3.2,
+    "mot": "epaisses"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'appuie dans une case",
+   "texte": "Si on appuie dans une case, la corde vibre sur une longueur plus courte et la note devient plus aiguë.",
+   "image": "lecon-606-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.31,
+     "mot": "courte",
+     "texte": "Plus courte",
+     "x": 0.37,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.32
+    },
+    {
+     "type": "badge",
+     "au": 6.32,
+     "mot": "aigue",
+     "texte": "Plus aiguë",
+     "x": 0.379,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-606-3-suite",
+    "au": 4.31,
+    "mot": "courte"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le nom des cordes",
+   "texte": "De la plus grave à la plus aiguë, les cordes à vide s'appellent mi, la, ré, sol, si, mi.",
+   "image": "lecon-606-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.48,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.81,
+     "mot": "grave",
+     "texte": "De la plus grave à la plus aiguë",
+     "x": 0.199,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Une guitare acoustique n'a pas besoin d'électricité. Une guitare électrique a une caisse souvent pleine : il lui faut un amplificateur pour être bien entendue.",
+   "image": "lecon-606-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.82,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-606-5-suite",
+    "au": 5.4,
+    "mot": "electrique"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Quand j'appuie sur une corde, sa partie qui vibre devient plus courte, et la note devient plus aiguë. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-606.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.4,
+     "mot": "appuie",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.4,
+     "mot": "appuie",
+     "texte": "J'appuie : corde plus courte",
+     "x": 0.229,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.16
+    },
+    {
+     "type": "badge",
+     "au": 7.16,
+     "mot": "aigue",
+     "texte": "Note plus aiguë",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

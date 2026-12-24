@@ -1,0 +1,225 @@
+{
+ "num": 624,
+ "titre": "La forme : ABA, rondo, variations",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 55,
+ "deja_dit": "assets/voix/cours-624.mp3",
+ "a_enregistrer": [
+  "Quand une musique revient, on reprend la même lettre. La forme ABA : une première partie, une partie différente, puis le retour de la première.",
+  "Le rondo : un refrain A revient entre des couplets toujours nouveaux, ABACA.",
+  "Le thème et variations : on entend un thème, puis il revient transformé : plus rapide, plus orné, en mineur.",
+  "Mozart avait vingt-cinq ans environ quand il a écrit ses douze variations sur « Ah ! vous dirai-je, maman », un air français déjà connu de tous."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 624",
+   "texte": "Bonjour ! A, B, puis encore A : les compositeurs jouent aux cubes avec la musique ! C'est parti !",
+   "image": "assets/images/musique/cours-624.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.73,
+     "mot": "cubes",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La forme : ABA, rondo, variations"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "encore",
+     "texte": "A, B, puis encore A",
+     "x": 0.308,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La forme ABA",
+   "texte": "Quand une musique revient, on reprend la même lettre. La forme ABA : une première partie, une partie différente, puis le retour de la première.",
+   "image": "lecon-624-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 5.69,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.04,
+     "mot": "reprend",
+     "texte": "Même musique : même lettre",
+     "x": 0.214,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.06
+    },
+    {
+     "type": "badge",
+     "au": 8.06,
+     "mot": "retour",
+     "texte": "La première revient",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le rondo",
+   "texte": "Le rondo : un refrain A revient entre des couplets toujours nouveaux, ABACA.",
+   "image": "lecon-624-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.88,
+     "mot": "refrain",
+     "texte": "A : le refrain",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Thème et variations",
+   "texte": "Le thème et variations : on entend un thème, puis il revient transformé : plus rapide, plus orné, en mineur.",
+   "image": "lecon-624-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.1,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-624-4-suite",
+    "au": 3.92,
+    "mot": "transforme"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Mozart avait vingt-cinq ans environ quand il a écrit ses douze variations sur « Ah ! vous dirai-je, maman », un air français déjà connu de tous.",
+   "image": "lecon-624-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.89,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.64,
+     "mot": "douze",
+     "texte": "12 variations",
+     "x": 0.357,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour comprendre la forme d'une musique, je cherche ce qui revient, ce qui change et ce qui est nouveau. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-624.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.79,
+     "mot": "cherche",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.77,
+     "mot": "revient",
+     "texte": "Ce qui revient",
+     "x": 0.348,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.8
+    },
+    {
+     "type": "badge",
+     "au": 5.8,
+     "mot": "change",
+     "texte": "Ce qui change",
+     "x": 0.347,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.16
+    },
+    {
+     "type": "badge",
+     "au": 7.16,
+     "mot": "nouveau",
+     "texte": "Ce qui est nouveau",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

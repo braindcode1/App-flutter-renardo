@@ -1,0 +1,210 @@
+{
+ "num": 603,
+ "titre": "Couplet et refrain",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 49,
+ "deja_dit": "assets/voix/cours-603.mp3",
+ "a_enregistrer": [
+  "Le refrain est la partie qui revient : mêmes paroles, même musique.",
+  "La musique des couplets se ressemble, mais les paroles changent : elles racontent l'histoire petit à petit.",
+  "Pour noter la forme, on peut dessiner un rond pour le refrain et un carré pour chaque couplet.",
+  "Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 603",
+   "texte": "Bonjour ! Tiens, ce morceau de chanson revient toujours ! C'est le refrain. C'est parti !",
+   "image": "assets/images/musique/cours-603.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.5,
+     "mot": "revient",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Couplet et refrain"
+    },
+    {
+     "type": "badge",
+     "au": 4.18,
+     "mot": "refrain",
+     "texte": "Le refrain revient toujours",
+     "x": 0.234,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le refrain",
+   "texte": "Le refrain est la partie qui revient : mêmes paroles, même musique.",
+   "image": "lecon-603-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-603-2-suite",
+    "au": 2.89,
+    "mot": "paroles"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les couplets",
+   "texte": "La musique des couplets se ressemble, mais les paroles changent : elles racontent l'histoire petit à petit.",
+   "image": "lecon-603-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.14,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "ressemble",
+     "texte": "La même musique",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.66
+    },
+    {
+     "type": "badge",
+     "au": 3.66,
+     "mot": "changent",
+     "texte": "… mais d'autres paroles",
+     "x": 0.262,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je dessine la forme",
+   "texte": "Pour noter la forme, on peut dessiner un rond pour le refrain et un carré pour chaque couplet.",
+   "image": "lecon-603-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.71,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-603-4-suite",
+    "au": 4.51,
+    "mot": "carre"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches.",
+   "image": "lecon-603-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.84,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.16,
+     "mot": "quatre",
+     "texte": "4 arches seulement",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Dans une chanson, les couplets racontent l'histoire. Le refrain, lui, revient avec les mêmes paroles. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-603.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.43,
+     "mot": "couplets",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.43,
+     "mot": "couplets",
+     "texte": "Couplets : l'histoire",
+     "x": 0.299,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.89
+    },
+    {
+     "type": "badge",
+     "au": 4.89,
+     "mot": "refrain",
+     "texte": "Refrain : il revient",
+     "x": 0.312,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

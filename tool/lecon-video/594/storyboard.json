@@ -1,0 +1,200 @@
+{
+ "num": 594,
+ "titre": "J'écoute sans bouger",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 57,
+ "deja_dit": "assets/voix/cours-594.mp3",
+ "a_enregistrer": [
+  "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
+  "Pour bien écouter une musique, je prends la posture de l'écoute : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas. Je peux fermer les yeux.",
+  "Quand la musique s'arrête, je garde un petit silence, puis je raconte.",
+  "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !"
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 594",
+   "texte": "Bonjour ! Pour bien écouter une musique, je me pose, comme un chat sur un coussin. C'est parti !",
+   "image": "assets/images/musique/cours-594.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.02,
+     "mot": "pose",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "J'écoute sans bouger"
+    },
+    {
+     "type": "badge",
+     "au": 3.02,
+     "mot": "pose",
+     "texte": "Je me pose",
+     "x": 0.373,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Entendre ou écouter",
+   "texte": "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
+   "image": "lecon-594-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.06,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-594-2-suite",
+    "au": 6.12,
+    "mot": "attention"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ma posture",
+   "texte": "Pour bien écouter une musique, je prends la posture de l'écoute : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas. Je peux fermer les yeux.",
+   "image": "lecon-594-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.51,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-594-3-suite",
+    "au": 9.81,
+    "mot": "fermer"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Après la musique",
+   "texte": "Quand la musique s'arrête, je garde un petit silence, puis je raconte.",
+   "image": "lecon-594-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !",
+   "image": "lecon-594-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.36,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.22,
+     "mot": "aucune",
+     "texte": "Aucune note jouée",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.5
+    },
+    {
+     "type": "badge",
+     "au": 9.5,
+     "mot": "sons",
+     "texte": "On écoute la salle !",
+     "x": 0.303,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je ferme les yeux et je ne parle pas. Après, je raconte ce que j'ai entendu et ce que j'ai ressenti. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-594.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.85,
+     "mot": "yeux",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "yeux",
+     "texte": "Les yeux fermés, sans parler",
+     "x": 0.216,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.37
+    },
+    {
+     "type": "badge",
+     "au": 4.37,
+     "mot": "raconte",
+     "texte": "Après, je raconte",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

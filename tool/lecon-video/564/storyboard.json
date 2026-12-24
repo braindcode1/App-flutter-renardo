@@ -1,0 +1,236 @@
+{
+ "num": 564,
+ "titre": "Mon corps est à moi",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 61,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "Mon corps est à moi. Un bisou, un câlin ? J'ai le droit de dire oui, ou de dire non.",
+  "Mon corps est à moi. J'ai le droit de dire non. Si quelque chose me gêne, je le dis à un adulte de confiance.",
+  "Certaines parties sont intimes : ce sont celles que cache le maillot de bain. On ne les montre pas à tout le monde, et personne ne doit les toucher pour jouer ou en secret.",
+  "Pour te laver ou te soigner, un parent ou un docteur peut t'aider. Il t'explique ce qu'il fait, et tu peux poser des questions.",
+  "Tu n'as pas envie d'un bisou ? Tu peux dire : « Non, je n'ai pas envie. » Tu peux faire un signe de la main à la place.",
+  "Si quelqu'un ne t'écoute pas ou si tu es gêné, dis-le à un adulte de confiance. Ce n'est jamais ta faute."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 564",
+   "texte": "Bonjour ! Mon corps est à moi. Un bisou, un câlin ? J'ai le droit de dire oui, ou de dire non. C'est parti !",
+   "image": "lecon-564-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.42,
+     "mot": "bisou",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mon corps est à moi"
+    },
+    {
+     "type": "badge",
+     "au": 3.98,
+     "mot": "droit",
+     "texte": "J'ai le droit de dire non",
+     "x": 0.27,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon intimité",
+   "texte": "Certaines parties sont intimes : ce sont celles que cache le maillot de bain. On ne les montre pas à tout le monde, et personne ne doit les toucher pour jouer ou en secret.",
+   "image": "lecon-564-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 6.82,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.92,
+     "mot": "maillot",
+     "texte": "Sous le maillot : parties intimes",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Se laver, se soigner",
+   "texte": "Pour te laver ou te soigner, un parent ou un docteur peut t'aider. Il t'explique ce qu'il fait, et tu peux poser des questions.",
+   "image": "lecon-564-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.15,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.89,
+     "mot": "explique",
+     "texte": "On m'explique",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.93
+    },
+    {
+     "type": "badge",
+     "au": 7.93,
+     "mot": "questions",
+     "texte": "Je peux poser des questions",
+     "x": 0.219,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je peux dire non",
+   "texte": "Tu n'as pas envie d'un bisou ? Tu peux dire : « Non, je n'ai pas envie. » Tu peux faire un signe de la main à la place.",
+   "image": "lecon-564-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.52,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.5,
+     "mot": "dire",
+     "texte": "Je le dis clairement",
+     "x": 0.3,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "J'en parle",
+   "texte": "Si quelqu'un ne t'écoute pas ou si tu es gêné, dis-le à un adulte de confiance. Ce n'est jamais ta faute.",
+   "image": "lecon-564-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.29,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.57,
+     "mot": "confiance",
+     "texte": "À un adulte de confiance",
+     "x": 0.251,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.77
+    },
+    {
+     "type": "badge",
+     "au": 6.77,
+     "mot": "faute",
+     "texte": "Ce n'est jamais ta faute",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Mon corps est à moi. J'ai le droit de dire non. Si quelque chose me gêne, je le dis à un adulte de confiance. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-564-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.72,
+     "mot": "dire",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.04,
+     "mot": "moi",
+     "texte": "Mon corps est à moi",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.91
+    },
+    {
+     "type": "badge",
+     "au": 5.91,
+     "mot": "gene",
+     "texte": "Je le dis à un adulte",
+     "x": 0.298,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
