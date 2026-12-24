@@ -44,7 +44,7 @@ const ouverture = [
     return scene(a, +(a + pas).toFixed(2), { ...decorDe(c), objets: ['foret-printemps', 'foret-automne', 'jardin-fleurs'].includes(c.decor[0]) ? bois(i + 2) : [], persos: { [c.id]: c.fait(c.saute || c.voix ? [0, 0] : [x * .9, 0]), ...(c.chapeau ? { chapeau: objet('chapeau', [0, 0], { sur: c.id, haut: .93, h: .38, penche: -.12 }) } : {}) } },
       [{ titre: c.nom, petit: c.surnom, d: pas }, ...(c.saute || c.voix ? saut(c, 0, pas) : [{ va: c.id, a: [0, 0], d: .55 }, { geste: c.id, nom: c.geste, retard: .5 }]), { plan: c.voix ? [[0, 0]] : [c.id], type: c.voix ? 'tresLarge' : 'taille', suit: !c.saute && !c.voix, angle: x * 9, tourne: -x * 14, avance: .22, haut: .04 }, { fx: c.fx || 'poussiere', sur: c.id, R: 1.8, h: 1.2, n: 60 }, ...(c.voix ? [{ fx: 'halo', sur: c.id, y: .4, R: 3 }] : [])], c.geste ? [c.id] : ['-']) }),
   scene(tf, 40.05, { decor: decor('ecole-foret', .6), persos: equipe() },
-    [...fete(), ...fete(2.4), { plan: C.filter(c => !c.voix).map(c => c.id), type: 'large', zoom: .84, avance: .04, haut: .04, tourne: 10 }, { fx: 'lumieres' }, { fx: 'poussiere', sur: C[0].id, R: 3, h: 1.6, n: 110 }, { eclat: true }], C.filter(c => c.geste).map(c => c.id)),
+    [...fete(), ...fete(2.4), { plan: C.filter(c => !c.voix).map(c => c.id), type: 'large', zoom: 1.12, avance: .08, haut: .04, tourne: 10 }, { fx: 'lumieres' }, { fx: 'poussiere', sur: C[0].id, R: 3, h: 1.6, n: 110 }, { eclat: true }], C.filter(c => c.geste).map(c => c.id)),
 ]
 { const f = ouverture.at(-1); f.script.unshift({ attend: 36.4 - tf }, { titre: TITRES[EP].titre, petit: `Épisode ${n}`, d: 3.7 }, { attend: tf - 36.4 }) }
 const voix = nom => (VOIX[nom] || [''])[0].replace(/ \(.*/, ''), fin = [
