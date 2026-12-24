@@ -21,6 +21,7 @@ import 'package:renardeau/ecrans/presentation.dart';
 import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/ecrans/visite.dart';
+import 'package:renardeau/widgets/geste.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
@@ -228,12 +229,14 @@ void main() {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesPresentation, ...pagesCreerJeu, ...pagesCartes]) {
+      for (final p in [...pagesAccueil, ...pagesCreerJeu, ...pagesCartes]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
-      for (final e in etapesVisite) {
+      for (final e in [...etapesVisite, ...etapesVisiteCours(quiz: true), ...etapesVisiteCours(quiz: false)]) {
+        if (e.clip != null) expect(index[e.clip], e.texte, reason: e.titre);
         final clip = index.entries.where((v) => v.value == e.texte).map((v) => v.key);
-        expect(clip, isNotEmpty, reason: e.titre);
+        expect(clip.isEmpty, e.sansVoix, reason: '${e.titre} : enlever « sansVoix » dès que la phrase est enregistrée');
+        if (e.sansVoix) continue;
         expect(File('assets/voix/${clip.first}.mp3').existsSync(), isTrue, reason: clip.first);
       }
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
@@ -350,8 +353,8 @@ void main() {
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
-      expect(find.text(pagesPresentation.first.texte), findsOneWidget);
-      for (var i = 0; i < pagesPresentation.length; i++) {
+      expect(find.text(pagesAccueil.first.texte), findsOneWidget);
+      for (var i = 0; i < pagesAccueil.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }
@@ -382,6 +385,60 @@ void main() {
       expect(p.visite, isFalse);
       expect(find.text('Bonjour Zorro\u00a0!'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    testWidgets('présentation et visite : le doigt tourne les pages, un bouton revient en arrière', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('page-avant')), findsNothing);
+      await t.fling(find.byKey(const Key('suivant')), const Offset(-300, 0), 1200);
+      await t.pumpAndSettle();
+      expect(find.text(pagesAccueil[1].titre), findsOneWidget);
+      await t.tap(find.byKey(const Key('page-avant')));
+      await t.pumpAndSettle();
+      expect(find.text(pagesAccueil[0].titre), findsOneWidget);
+      await t.tap(find.byKey(const Key('passer')));
+      await t.pumpAndSettle();
+      final bulle = find.byKey(const Key('visite'));
+      final glisse = etapesVisite.indexWhere((e) => e.geste == Geste.glisserHaut);
+      for (var i = 0; i < glisse; i++) {
+        await t.tap(find.byKey(const Key('visite-suivant')));
+        await t.pumpAndSettle();
+      }
+      expect(find.byType(MainQuiMontre), findsOneWidget);
+      // un geste de travers ne compte pas, le bon geste fait avancer
+      await t.dragFrom(const Offset(206, 150), const Offset(0, 90));
+      await t.pumpAndSettle();
+      expect(find.descendant(of: bulle, matching: find.text(etapesVisite[glisse].titre)), findsOneWidget);
+      await t.dragFrom(const Offset(206, 250), const Offset(0, -120));
+      await t.pumpAndSettle();
+      expect(find.descendant(of: bulle, matching: find.text(etapesVisite[glisse + 1].titre)), findsOneWidget);
+      await t.tap(find.byKey(const Key('visite-avant')));
+      await t.pumpAndSettle();
+      expect(find.descendant(of: bulle, matching: find.text(etapesVisite[glisse].titre)), findsOneWidget);
+    });
+
+    test('la présentation animée a toutes ses images, et GSAP avec elle', () {
+      final source = File('jeux-src/demo-images.js').readAsStringSync(), demo = File('jeux-src/demo.js').readAsStringSync();
+      List<String> liste(String nom) => RegExp("'([a-z0-9-]+)'").allMatches(RegExp('$nom: \\[([^\\]]*)\\]').firstMatch(source)!.group(1)!).map((m) => m.group(1)!).toList();
+      final adresses = [
+        '/gsap.min.js',
+        '/aventure/carte.webp',
+        for (final n in liste('profs')) '/profs/$n.webp',
+        for (final n in liste('jeux')) '/affiches/affiche-$n.webp',
+        for (final n in liste('elements')) '/carnets/element-$n.webp',
+        for (final n in liste('cartes')) '/cartes/$n.webp',
+        for (final n in liste('livres')) '/carnets/$n.webp',
+      ];
+      expect(adresses.length, greaterThan(40));
+      for (final a in adresses) {
+        expect(File(ServeurJeux.fichier(a) ?? '').existsSync(), isTrue, reason: a);
+      }
+      for (final p in pagesAccueil) {
+        expect(demo, contains('  ${p.demo}(t) {'), reason: p.titre);
+      }
     });
 
     testWidgets('la visite se passe d\'un appui, et se revoit depuis l\'espace Parents', (t) async {

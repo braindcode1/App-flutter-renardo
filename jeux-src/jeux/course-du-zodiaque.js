@@ -36,13 +36,13 @@ export const PHRASES = [ACCUEIL, REGLE, ...ORDRE.flatMap((k) => [ANIMAUX[k].indi
 const TOTAL = ORDRE.length + QUESTIONS.length;
 
 const STYLE = `
-#question { font-size: 19px; padding: 9px 12px; }
+@media (max-width: 599px), (max-height: 599px) { #question { font-size: 19px; padding: 9px 12px; } }
 /* l'indice reste écrit pendant que l'enfant cherche */
 .indice { flex: 1; display: flex; align-items: center; justify-content: center; }
 .animaux { flex: none; display: flex; gap: 8px; height: min(150px, 19vh); }
 .animaux .mb { --c: #FFF8EC; --t: #23324A; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 4px 10px; font-size: 20px; border: 4px solid var(--b); }
 .animaux img { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; pointer-events: none; }
-@media (orientation: landscape) {
+@media (orientation: landscape) and (max-height: 599px) {
   #bandeau { left: 23%; top: 34%; }
   #consigne { left: 46%; top: 52px; font-size: 16px; }
   #question { left: 46%; top: 76px; font-size: 17px; line-height: 1.15; padding: 6px 10px; border-width: 3px; }

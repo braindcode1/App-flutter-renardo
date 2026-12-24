@@ -1,0 +1,325 @@
+{
+ "num": 679,
+ "titre": "Compter jusqu'à dix en portugais",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-679.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 679",
+   "texte": "Bonjour ! Um, dois, três… la vague arrive : prêt à sauter ? C'est parti !",
+   "image": "assets/images/langues/cours-679.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Compter jusqu'à dix en portugais"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Um",
+       2.84
+      ],
+      [
+       "Dois",
+       2.96
+      ],
+      [
+       "Três",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Um, dois, três : un, deux, trois en portugais.",
+   "image": "assets/images/langues/cours-679.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.49,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.09,
+     "mot": "Um",
+     "texte": "Um : un",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 0.79
+    },
+    {
+     "type": "badge",
+     "au": 0.99,
+     "mot": "dois",
+     "texte": "Dois : deux",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.69
+    },
+    {
+     "type": "badge",
+     "au": 1.89,
+     "mot": "três",
+     "texte": "Três : trois",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots cousins",
+   "texte": "Ces mots ressemblent aux nôtres, car le portugais vient du latin.",
+   "image": "assets/images/cultures/cours-647.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.895,
+     "mot": "latin",
+     "texte": "Le portugais vient du latin",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📞",
+     "texte": "Meia : six !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Six se dit seis. Mais au Brésil, on dit souvent meia, « demi », au téléphone : six, c'est une demi-douzaine !"
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.37,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.39,
+     "fin": 3.97,
+     "emoji": "1️⃣",
+     "texte": "um",
+     "dit": "",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.27,
+     "repete": 5.28,
+     "fin": 7.14,
+     "emoji": "2️⃣",
+     "texte": "dois",
+     "dit": "",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 7.44,
+     "repete": 8.36,
+     "fin": 10.13,
+     "emoji": "3️⃣",
+     "texte": "três",
+     "dit": "",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 10.43,
+     "repete": 11.34,
+     "fin": 13.1,
+     "emoji": "4️⃣",
+     "texte": "quatro",
+     "dit": "",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 13.4,
+     "repete": 14.42,
+     "emoji": "5️⃣",
+     "texte": "cinco",
+     "dit": "",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! um. um. dois. dois. três. três. quatro. quatro. cinco. cinco."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le portugais vient du latin.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.47,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-679.webp",
+       "texte": "Un, deux, trois",
+       "detail": "Um : un",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-647.webp",
+       "texte": "Des mots cousins",
+       "detail": "Le portugais vient du l…",
+       "au": 5.8
+      },
+      {
+       "emoji": "📞",
+       "texte": "Le savais-tu ?",
+       "detail": "Meia : six !",
+       "au": 6.559
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.835
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Um, dois, três : un, deux, trois en portugais. Ces mots ressemblent aux nôtres, car le portugais vient du latin."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-679.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

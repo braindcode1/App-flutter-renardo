@@ -1,0 +1,38 @@
+# Monte des leçons avec leur prof (tool/lecon-video/lots-profs/monde.txt : « <num> <prof> » par ligne), sur 20 machines.
+# Rien n'est mis en ligne : vidéos et images de contrôle restent 90 jours dans les fichiers du calcul.
+name: Leçons du monde
+on:
+  push:
+    branches: [claude/cours-programme-6e]
+    paths: [tool/lecon-video/lots-profs/monde.txt]
+permissions:
+  contents: read
+concurrency:
+  group: lecons-monde
+jobs:
+  monter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      # écritures chinoise, arabe et hindi des étiquettes
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy fonts-noto-cjk fonts-noto-core fonts-noto-color-emoji >/dev/null
+      - run: npm ci && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/renardeau-lecon.js
+        working-directory: jeux-src
+      - name: Monter les leçons de cette part
+        run: |
+          awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/lecon-video/lots-profs/monde.txt > /tmp/part.txt
+          # deux passages : le second ne refait que les leçons ratées
+          CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt
+          CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt
+          while read -r n prof; do [ -s "build/neuves/lecon-$n-$prof.mp4" ] || { echo "::warning::leçon $n à revoir"; rate=1; }; done < /tmp/part.txt
+          rm -f build/neuves/*.log; exit ${rate:-0}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'lecons-monde-${{ matrix.part }}', path: build/neuves, retention-days: 90 }

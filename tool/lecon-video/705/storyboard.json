@@ -1,0 +1,295 @@
+{
+ "num": 705,
+ "titre": "Joyeux anniversaire !",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-705.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 705",
+   "texte": "Bonjour ! Souffle les bougies… et une année de plus, une ! C'est parti !",
+   "image": "assets/images/cultures/cours-705.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Joyeux anniversaire !"
+    },
+    {
+     "type": "badge",
+     "au": 3.125,
+     "mot": "plus",
+     "texte": "Une année de plus !",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jour de ta naissance",
+   "texte": "Ton anniversaire fête le jour de ta naissance.",
+   "image": "assets/images/cultures/cours-706.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.235,
+     "mot": "anniversaire",
+     "texte": "Ton anniversaire",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque pays fête",
+   "texte": "Gâteau, piñata ou nouilles : chaque pays a sa façon de faire.",
+   "image": "assets/images/cultures/cours-705.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Gâteau",
+       0.08
+      ],
+      [
+       "Piñata",
+       0.72
+      ],
+      [
+       "Nouilles",
+       1.52
+      ]
+     ],
+     "au": 0.08
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "jour:29 février",
+     "texte": "29 février"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Les personnes nées un 29 février n'ont leur vraie date que tous les quatre ans. Elles fêtent souvent leur anniversaire le 28 février ou le 1er mars."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.35,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🎂",
+     "texte": "Happy birthday !",
+     "image": "assets/images/anglais/cours-98.webp",
+     "fin": 3.28
+    },
+    {
+     "type": "fait",
+     "au": 3.43,
+     "emoji": "🎉",
+     "texte": "¡Feliz cumpleaños!",
+     "image": "assets/images/espagnol/cours-188.webp",
+     "fin": 7.01
+    },
+    {
+     "type": "fait",
+     "au": 7.16,
+     "emoji": "🎈",
+     "texte": "Joyeux anniversaire !",
+     "image": "assets/images/espagnol/cours-188.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Et pour un anniversaire, on chante Happy birthday ! Et le jour de la fête, on chante : ¡Feliz cumpleaños! Joyeux anniversaire !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un anniversaire revient chaque année.",
+     "vrai": true,
+     "reponse": 6.475
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.52,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On doit se moquer d'un cadeau qu'on a déjà.",
+     "vrai": false,
+     "reponse": 4.515
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.74,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-706.webp",
+       "texte": "Le jour de ta naissance",
+       "detail": "Ton anniversaire",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-705.webp",
+       "texte": "Chaque pays fête",
+       "detail": "Gâteau",
+       "au": 3.86
+      },
+      {
+       "emoji": "jour:29 février",
+       "texte": "Le savais-tu ?",
+       "detail": "29 février",
+       "au": 5.688
+      },
+      {
+       "emoji": "🎂",
+       "texte": "Et aussi",
+       "detail": "Happy birthday !",
+       "au": 6.794
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Ton anniversaire fête le jour de ta naissance. Gâteau, piñata ou nouilles : chaque pays a sa façon de faire."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-705.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

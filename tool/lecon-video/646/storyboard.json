@@ -1,0 +1,300 @@
+{
+ "num": 646,
+ "titre": "Croire ou ne pas croire : chacun est libre",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-646.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 646",
+   "texte": "Bonjour ! Mon ami prie, moi non. On joue ensemble quand même ? Bien sûr ! C'est parti !",
+   "image": "assets/images/cultures/cours-646.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Croire ou ne pas croire : chacun est libre"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "prie",
+     "texte": "Prier, ou pas",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chacun est libre",
+   "texte": "Croire, ne pas croire, changer d'avis : chacun est libre.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Croire",
+       0.045
+      ],
+      [
+       "Ne pas croire",
+       0.845
+      ],
+      [
+       "Changer d'avis",
+       1.805
+      ]
+     ],
+     "au": 0.045
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Toujours le respect",
+   "texte": "Personne ne peut obliger quelqu'un, et l'on respecte toujours les personnes.",
+   "image": "assets/images/cultures/cours-643.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.85,
+     "mot": "obliger",
+     "texte": "Personne ne peut obliger",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.01
+    },
+    {
+     "type": "badge",
+     "au": 2.21,
+     "mot": "respecte",
+     "texte": "Je respecte les personnes",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📜",
+     "texte": "La loi de 1905"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En France, la loi qui sépare les Églises et l'État date du 9 décembre 1905."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.44,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "💭",
+     "texte": "Chacun choisit",
+     "image": "assets/images/emc/cours-561.webp",
+     "fin": 3.66
+    },
+    {
+     "type": "fait",
+     "au": 3.81,
+     "emoji": "⚖️",
+     "texte": "En respectant la loi",
+     "image": "assets/images/emc/cours-561.webp",
+     "fin": 6.92
+    },
+    {
+     "type": "fait",
+     "au": 7.07,
+     "emoji": "🤝",
+     "texte": "On respecte chacun"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Chacun choisit de croire, de ne pas croire, ou de changer d'avis. On peut aussi pratiquer sa religion, si l'on respecte la loi. On peut croire ou ne pas croire. On respecte chacun."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut obliger un ami à croire comme nous.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une personne athée pense qu'il n'y a pas de dieu.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.44,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-640.webp",
+       "texte": "Chacun est libre",
+       "detail": "Croire",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-643.webp",
+       "texte": "Toujours le respect",
+       "detail": "Personne ne peut obliger",
+       "au": 5.18
+      },
+      {
+       "emoji": "📜",
+       "texte": "Le savais-tu ?",
+       "detail": "La loi de 1905",
+       "au": 6.523
+      },
+      {
+       "emoji": "💭",
+       "texte": "Et aussi",
+       "detail": "Chacun choisit",
+       "au": 7.792
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Croire, ne pas croire, changer d'avis : chacun est libre. Personne ne peut obliger quelqu'un, et l'on respecte toujours les personnes."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-646.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/personnages.dart';
@@ -140,7 +141,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: Couleurs.creme,
-        body: SafeArea(
+        body: Colonne(child: SafeArea(
           child: Stack(children: [
             Column(children: [
               _barreHaut(),
@@ -148,7 +149,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
             ]),
             if (!fini && reponse == true && juste || fini && etoiles == 3) Positioned.fill(key: ValueKey('confettis-$i-$fini'), child: const Confettis(nombre: 60)),
           ]),
-        ),
+        )),
       );
 
   Widget _barreHaut() => Padding(

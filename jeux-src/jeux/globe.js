@@ -21,7 +21,7 @@ export default {
   async creer(api) {
     const { THREE, renard, hud } = api;
     ciel(api);
-    api.cadrer({ debout: [[0, 0, 12], [0, 0, 0]], couche: [[0, -1.5, 15], [0, -1.5, 0]] });
+    api.cadrer({ debout: [[0, 0, 12], [0, 0, 0]], couche: [[0, -0.3, 15.4], [0, -0.3, 0]] });
     const monde = creerMonde(api, { rayon: 3.05, position: [0, 0.85, 0], depart: [25, 10] });
     // Renardeau présente, sous le globe, sur sa petite estrade
     const SOL = -4.42;

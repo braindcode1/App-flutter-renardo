@@ -1,0 +1,276 @@
+{
+ "num": 703,
+ "titre": "La fête des pères",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-703.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 703",
+   "texte": "Bonjour ! Un nœud papillon en papier, et voilà un héros bien habillé ! C'est parti !",
+   "image": "assets/images/cultures/cours-703.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "La fête des pères"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "papillon",
+     "texte": "Un nœud papillon en papier",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "En juin",
+   "texte": "La fête des pères, c'est en juin, en France.",
+   "image": "assets/images/cultures/cours-703.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.19,
+     "mot": "juin",
+     "texte": "En juin, en France",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Dire merci",
+   "texte": "On dit merci à un papa, ou à un adulte de confiance, avec une attention.",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Un papa",
+       0.87
+      ],
+      [
+       "Un adulte de confiance",
+       1.87
+      ]
+     ],
+     "au": 0.87
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🐧",
+     "texte": "Papa manchot"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Chez les manchots empereurs, c'est le père qui garde l'œuf au chaud sur ses pattes, pendant environ deux mois."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.2,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un moment ensemble peut être un cadeau.",
+     "vrai": true,
+     "reponse": 8.203
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Tous les pays fêtent les pères le même jour.",
+     "vrai": false,
+     "reponse": 6.243
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "En France, la fête des pères est en juin.",
+     "vrai": true,
+     "reponse": 6.243
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.98,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-703.webp",
+       "texte": "En juin",
+       "detail": "En juin, en France",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-704.webp",
+       "texte": "Dire merci",
+       "detail": "Un papa",
+       "au": 3.98
+      },
+      {
+       "emoji": "🐧",
+       "texte": "Le savais-tu ?",
+       "detail": "Papa manchot",
+       "au": 5.976
+      },
+      {
+       "emoji": "✅",
+       "texte": "Le défi",
+       "detail": "vrai ou faux",
+       "au": 7.138
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La fête des pères, c'est en juin, en France. On dit merci à un papa, ou à un adulte de confiance, avec une attention."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-703.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

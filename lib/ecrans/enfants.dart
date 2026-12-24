@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/controle_parental.dart';
 import '../data/profils.dart';
@@ -107,7 +108,7 @@ class EcranEnfants extends StatelessWidget {
         appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Mes enfants')),
         body: ListenableBuilder(
           listenable: progres,
-          builder: (context, _) => ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
+          builder: (context, _) => Colonne(child: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
             Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps.', style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 14),
             for (final p in progres.profils) ...[
@@ -149,7 +150,7 @@ class EcranEnfants extends StatelessWidget {
                   if (s != null) await progres.ajouterProfil(s);
                 },
               ),
-          ]),
+          ])),
         ),
       );
 }

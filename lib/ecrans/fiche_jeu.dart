@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
@@ -121,7 +122,7 @@ class _FicheJeuState extends State<FicheJeu> {
           final lecon = leconDuJeu(jeu, widget.contenu);
           return Scaffold(
             backgroundColor: Colors.white,
-            body: SafeArea(
+            body: Colonne(child: SafeArea(
               bottom: false,
               child: Column(children: [
                 Padding(
@@ -171,7 +172,7 @@ class _FicheJeuState extends State<FicheJeu> {
                   ])),
                 ),
               ]),
-            ),
+            )),
           );
         },
       );

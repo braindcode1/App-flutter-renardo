@@ -1,0 +1,285 @@
+{
+ "num": 722,
+ "titre": "L'horoscope : croire ou savoir ?",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-722.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 722",
+   "texte": "Bonjour ! « Aujourd'hui, tu auras de la chance. » Ah oui ? Et comment le sait-on ? C'est parti !",
+   "image": "assets/images/cultures/cours-722.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "L'horoscope : croire ou savoir ?"
+    },
+    {
+     "type": "badge",
+     "au": 3.605,
+     "mot": "sait-on",
+     "texte": "Comment le sait-on ?",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'astronomie",
+   "texte": "L'astronomie étudie les étoiles et vérifie.",
+   "image": "assets/images/cultures/cours-722.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.15,
+     "mot": "vérifie",
+     "texte": "Une science : elle vérifie",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'horoscope",
+   "texte": "L'horoscope est une croyance : on peut en rire, mais on ne décide pas avec.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.815,
+     "mot": "croyance",
+     "texte": "Une croyance",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.405
+    },
+    {
+     "type": "badge",
+     "au": 2.605,
+     "mot": "décide",
+     "texte": "On ne décide pas avec",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "✨",
+     "texte": "Treize constellations"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Vu de la Terre, le Soleil passe en fait devant treize constellations. La treizième s'appelle le Serpentaire."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.61,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌌",
+     "texte": "Des dessins d'étoiles",
+     "fin": 5.58
+    },
+    {
+     "type": "fait",
+     "au": 5.73,
+     "emoji": "😄",
+     "texte": "Pas une science"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Depuis très longtemps, les gens relient des étoiles en imaginant des dessins : ce sont les constellations. Non : c’est une tradition amusante, pas une science. Ton caractère, c’est toi !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les horoscopes ont été prouvés par la science.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une constellation est un dessin imaginé entre des étoiles.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.82,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-722.webp",
+       "texte": "L'astronomie",
+       "detail": "Une science : elle véri…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-663.webp",
+       "texte": "L'horoscope",
+       "detail": "Une croyance",
+       "au": 3.95
+      },
+      {
+       "emoji": "✨",
+       "texte": "Le savais-tu ?",
+       "detail": "Treize constellations",
+       "au": 5.789
+      },
+      {
+       "emoji": "🌌",
+       "texte": "Et aussi",
+       "detail": "Des dessins d'étoiles",
+       "au": 6.914
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'astronomie étudie les étoiles et vérifie. L'horoscope est une croyance : on peut en rire, mais on ne décide pas avec."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-722.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

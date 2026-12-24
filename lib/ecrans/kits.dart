@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 
 import '../app/impression.dart';
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
@@ -188,7 +189,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
         listenable: widget.progres,
         builder: (context, _) {
           final gagne = widget.progres.kitGagne(k);
-          return ListView(padding: const EdgeInsets.fromLTRB(18, 14, 18, 28), children: [
+          return Colonne(largeur: 760, child: ListView(padding: const EdgeInsets.fromLTRB(18, 14, 18, 28), children: [
             AspectRatio(
               aspectRatio: 1.05,
               child: ClipRRect(
@@ -298,7 +299,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
                 Text(k.regle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35)),
               ]),
             ),
-          ]);
+          ]));
         },
       ),
     );

@@ -1,0 +1,315 @@
+{
+ "num": 651,
+ "titre": "Judaïsme, christianisme, islam",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-651.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 651",
+   "texte": "Bonjour ! Trois religions, trois livres, et un même ancêtre dans leurs récits : Abraham. C'est parti !",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Judaïsme, christianisme, islam"
+    },
+    {
+     "type": "badge",
+     "au": 2.84,
+     "mot": "livres",
+     "texte": "Trois livres",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 4.26
+    },
+    {
+     "type": "badge",
+     "au": 4.46,
+     "mot": "Abraham",
+     "texte": "Un même ancêtre : Abraham",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois religions",
+   "texte": "Judaïsme, christianisme, islam : trois religions d'un seul Dieu, trois livres, une longue histoire.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.64,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Judaïsme",
+       0.06
+      ],
+      [
+       "Christianisme",
+       0.86
+      ],
+      [
+       "Islam",
+       1.86
+      ]
+     ],
+     "au": 0.06,
+     "fin": 3.38
+    },
+    {
+     "type": "badge",
+     "au": 3.58,
+     "mot": "seul",
+     "texte": "Un seul Dieu",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pour se comprendre",
+   "texte": "On les étudie pour mieux se comprendre.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.335,
+     "mot": "étudie",
+     "texte": "On les étudie",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🕊️",
+     "texte": "Jérusalem"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Jérusalem est une ville importante pour les juifs, les chrétiens et les musulmans."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.5,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🕎",
+     "texte": "Le judaïsme",
+     "image": "assets/images/histoire/cours-74.webp",
+     "fin": 3.62
+    },
+    {
+     "type": "fait",
+     "au": 3.77,
+     "emoji": "📖",
+     "texte": "Étudier sans prier",
+     "image": "assets/images/emc/cours-558.webp",
+     "fin": 7.77
+    },
+    {
+     "type": "fait",
+     "au": 7.92,
+     "emoji": "💭",
+     "texte": "Chacun est libre",
+     "image": "assets/images/emc/cours-561.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le judaïsme est encore pratiqué aujourd'hui, dans le monde entier. On peut étudier l'histoire des religions, comme un savoir, sans prier. Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Ces trois religions croient en un seul Dieu.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "À l'école publique, on doit choisir une religion.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.92,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-640.webp",
+       "texte": "Trois religions",
+       "detail": "Judaïsme",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-651.webp",
+       "texte": "Pour se comprendre",
+       "detail": "On les étudie",
+       "au": 7.87
+      },
+      {
+       "emoji": "🕊️",
+       "texte": "Le savais-tu ?",
+       "detail": "Jérusalem",
+       "au": 7.106
+      },
+      {
+       "emoji": "🕎",
+       "texte": "Et aussi",
+       "detail": "Le judaïsme",
+       "au": 8.488
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Judaïsme, christianisme, islam : trois religions d'un seul Dieu, trois livres, une longue histoire. On les étudie pour mieux se comprendre."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-651.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

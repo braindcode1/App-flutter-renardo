@@ -1,7 +1,9 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
@@ -22,6 +24,7 @@ import '../jeux/catalogue.dart';
 import 'jeux.dart';
 import 'quiz.dart';
 import 'video_lecon.dart';
+import 'visite.dart';
 import '../data/personnages.dart';
 
 export 'quiz.dart' show etoilesQuiz;
@@ -128,11 +131,25 @@ class _EcranActiviteState extends State<EcranActivite> {
 
   late final clipCours = 'cours-${a.num.toString().padLeft(2, '0')}';
 
+  final _defile = ScrollController();
+  late bool visite = widget.progres.visiteCours;
+
+  Future<void> _ouvrirVisite() async {
+    await Voix.instance.arreter();
+    if (mounted) setState(() => visite = true);
+  }
+
+  void _finirVisite() {
+    unawaited(widget.progres.terminerVisiteCours());
+    setState(() => visite = false);
+    if (_defile.hasClients) _defile.jumpTo(0); // la leçon commence en haut de la page
+  }
+
   @override
   void initState() {
     super.initState();
     // avec une vidéo de cours, Renardeau ne lit pas toute la leçon avant : il la raconte dans la vidéo
-    if (widget.progres.lectureAuto && a.video == null) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
+    if (widget.progres.lectureAuto && a.video == null && !visite) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
   }
 
   Future<void> _pleinEcran() async {
@@ -144,11 +161,19 @@ class _EcranActiviteState extends State<EcranActivite> {
   @override
   void dispose() {
     Voix.instance.arreter();
+    _defile.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+    return Stack(children: [
+      Positioned.fill(child: ExcludeSemantics(excluding: visite, child: Builder(builder: _page))),
+      if (visite) Positioned.fill(child: VisiteGuidee(progres: widget.progres, racine: context, etapes: etapesVisiteCours(quiz: a.quiz), page: true, onFini: _finirVisite)),
+    ]);
+  }
+
+  Widget _page(BuildContext context) {
     final t = Theme.of(context).textTheme;
     return Scaffold(
       backgroundColor: Couleurs.creme,
@@ -159,12 +184,12 @@ class _EcranActiviteState extends State<EcranActivite> {
         actions: [Padding(padding: const EdgeInsets.only(right: 14), child: ListenableBuilder(listenable: widget.progres, builder: (_, _) => Etoiles(widget.progres.etoiles(a.num), taille: 26)))],
       ),
       body: ListView(
+        controller: _defile,
         padding: EdgeInsets.zero,
         children: [
           Container(
             color: couleur,
-            padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            child: Colonne(child: Container(width: double.infinity, padding: const EdgeInsets.fromLTRB(18, 0, 18, 18), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('Chapitre ${chap.n} · ${chap.titre}'.toUpperCase(), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: 12.5, letterSpacing: 1, color: Colors.white)),
               Text(a.titre, style: t.headlineMedium!.copyWith(color: Colors.white)),
               const SizedBox(height: 10),
@@ -173,9 +198,17 @@ class _EcranActiviteState extends State<EcranActivite> {
                 Pastille(a.duree, couleur: couleur),
                 Pastille('avec un adulte', couleur: couleur),
               ]),
-            ]),
+              const SizedBox(height: 10),
+              OutlinedButton.icon(
+                key: const Key('comment-ca-marche'),
+                style: OutlinedButton.styleFrom(foregroundColor: Colors.white, side: const BorderSide(color: Colors.white, width: 2), minimumSize: const Size(0, 48)),
+                onPressed: _ouvrirVisite,
+                icon: const Icon(Icons.help_rounded),
+                label: const Text('Comment ça marche ?', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17)),
+              ),
+            ]))),
           ),
-          Padding(
+          Colonne(child: Padding(
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
@@ -186,7 +219,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               const SizedBox(height: 6),
               ListenableBuilder(listenable: widget.progres, builder: (_, _) => EtapesDuCours(jeu: jeu, quiz: a.quiz, faite: widget.progres.faite(a.num), ouvert: widget.progres.ouvert(jeu, widget.contenu), couleur: couleur, clair: clair, versJeu: _voirJeu)),
               const SizedBox(height: 12),
-              Entree(ordre: 1, child: Bulle(a.bulle, lu: a.parole, clip: clipCours, couleur: couleur, taille: 17.5)),
+              Entree(ordre: 1, child: Bulle(a.bulle, key: const Key('bulle-cours'), lu: a.parole, clip: clipCours, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
               // la vidéo de cours si elle est prête, sinon la leçon en dessin animé, à la place du long texte
               Entree(
@@ -317,7 +350,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               const SizedBox(height: 14),
               CarteLeDevoir(key: const Key('devoir'), activite: a, contenu: widget.contenu, progres: widget.progres, couleur: couleur),
             ]),
-          ),
+          )),
         ],
       ),
     );

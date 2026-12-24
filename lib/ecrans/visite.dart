@@ -6,46 +6,79 @@ import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/geste.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 
 /// Une étape de la visite : ce que dit Renardeau, et le vrai bouton qu'il montre.
 class EtapeVisite {
-  const EtapeVisite({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, required this.icone, this.cible});
+  const EtapeVisite({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, required this.icone, this.cible, this.geste = Geste.toucher, this.sansVoix = false, this.clip});
   final String titre, texte, animation, pose;
   final Color couleur;
   final IconData icone;
 
   /// La clé du bouton montré ; null : l'étape explique un geste qui se fait sur un autre écran.
   final String? cible;
+
+  /// Le geste que la main refait : sur le bouton montré, ou au milieu de l'écran s'il se fait ailleurs.
+  final Geste geste;
+
+  /// Pas encore enregistrée : la phrase s'affiche, Riko la montre sans la dire.
+  final bool sansVoix;
+
+  /// L'enregistrement à jouer, quand la même phrase existe avec deux voix.
+  final String? clip;
 }
 
 /// Le tutoriel de la première utilisation. Chaque texte a son enregistrement dans `assets/voix/`.
 const etapesVisite = [
   EtapeVisite(cible: 'ecouter-accueil', titre: 'Je te lis tout', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
-  EtapeVisite(cible: 'matieres-autour', titre: 'Les matières', texte: 'Les bulles autour de moi, ce sont les matières. Touche une bulle, et tu vois toutes ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.vert, icone: Icons.bubble_chart_rounded),
+  EtapeVisite(cible: 'matieres-haut', titre: 'Les matières', texte: 'Les bulles autour de moi, ce sont les matières. Touche une bulle, et tu vois toutes ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.vert, icone: Icons.bubble_chart_rounded),
+  EtapeVisite(cible: 'aventure', titre: 'L\'aventure', texte: 'Avec moi, pars explorer six mondes !', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, icone: Icons.explore_rounded),
+  EtapeVisite(titre: 'Glisse ton doigt', texte: 'Glisse ton doigt vers le haut pour voir la suite.', geste: Geste.glisserHaut, sansVoix: true, animation: Animations3D.montrerEnHaut, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.swipe_up_rounded),
+  EtapeVisite(cible: 'choisir-perso', titre: 'Choisis ton copain', texte: 'Touche ici pour changer de copain, ou pour habiller ton élève.', sansVoix: true, animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.checkroom_rounded),
   EtapeVisite(cible: 'presentation', titre: 'La visite en 3D', texte: 'Avec ce bouton jaune, je te fais la visite en 3D. Je te présente les matières et les jeux, un par un.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.or, icone: Icons.view_in_ar_rounded),
   EtapeVisite(cible: 'jouer', titre: 'Appuie sur le gros bouton', texte: 'Sur l\'accueil, le gros bouton orange lance ta prochaine activité. Un seul appui, et c\'est parti !', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
   EtapeVisite(cible: 'album', titre: 'Ton album', texte: 'Voici ton album. Tu y retrouves tes cartes, tes équipes, tes diplômes et la carte du monde.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.style_rounded),
   EtapeVisite(titre: 'Les petites révisions', texte: 'Chaque jour, je te repose quelques questions déjà vues. C\'est comme ça qu\'on n\'oublie pas !', animation: Animations3D.reflechir, pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.replay_rounded),
-  EtapeVisite(titre: 'Coche ce que tu as fait', texte: 'Dans chaque activité, il y a trois étapes. Coche-les une par une, puis appuie sur « J\'ai terminé ».', animation: Animations3D.compter, pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.check_circle_rounded),
   EtapeVisite(cible: 'onglet-0', titre: 'La petite maison', texte: 'La petite maison te ramène toujours ici, à l\'accueil. Si tu es perdu, appuie dessus !', animation: Animations3D.montrerEnBas, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.home_rounded),
   EtapeVisite(cible: 'onglet-1', titre: 'Mon école', texte: 'Ici, c\'est la carte de mon école. Choisis une classe, entre, et fais ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.bleu, icone: Icons.map_rounded),
+  EtapeVisite(titre: 'Bouge la carte', texte: 'Sur la carte, glisse un doigt pour avancer. Écarte deux doigts pour t\'approcher.', geste: Geste.pincer, sansVoix: true, animation: Animations3D.presenterEcran, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.pinch_rounded),
   EtapeVisite(cible: 'onglet-2', titre: 'Ouvre mes jeux 3D', texte: 'Chaque activité terminée te rapproche d\'un jeu. Dans l\'onglet Jeux, cours, trie et choisis la bonne porte avec moi !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.rouge, icone: Icons.sports_esports_rounded),
   EtapeVisite(cible: 'onglet-3', titre: 'Ma classe', texte: 'Dans Ma classe, tu choisis ton niveau, du CP à la terminale. Demande à un adulte de regarder avec toi.', animation: Animations3D.leverLaMain, pose: 'tableau', couleur: Couleurs.sapin, icone: Icons.school_rounded),
+  EtapeVisite(cible: 'onglet-3', titre: 'Le défi du jour', texte: 'Un cours et un jeu, chaque jour : c\'est ton défi du jour !', sansVoix: true, animation: Animations3D.compter, pose: 'eleve-trophee', couleur: Couleurs.orange, icone: Icons.today_rounded),
   EtapeVisite(cible: 'onglet-4', titre: 'À toi de jouer !', texte: 'Tu peux revoir ce tutoriel quand tu veux, dans l\'espace Parents. Allez, on y va !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.family_restroom_rounded),
+];
+
+/// La visite de la page d'un cours, à la première leçon ouverte puis avec le bouton « Comment ça marche ? ».
+/// Que des phrases déjà enregistrées : aucune nouvelle voix. L'ordre suit la page, de haut en bas.
+/// [quiz] : la leçon a un quiz ; sinon on coche des étapes, puis « J'ai terminé ».
+List<EtapeVisite> etapesVisiteCours({required bool quiz}) => [
+  const EtapeVisite(cible: 'cartes-a-gagner', clip: 'cartes-bienvenue', titre: 'Les cartes à gagner', texte: 'Bienvenue dans le jeu des cartes de Riko ! Chaque leçon cache une famille de cinq cartes.', animation: Animations3D.coucou, pose: 'eleve-trophee', couleur: Couleurs.or, icone: Icons.style_rounded),
+  const EtapeVisite(cible: 'bulle-cours', clip: 'page-06', titre: 'Écoute la leçon', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
+  if (!quiz) const EtapeVisite(cible: 'etape-0', clip: 'page-07', titre: 'Coche ce que tu as fait', texte: 'Dans chaque activité, il y a trois étapes. Coche-les une par une, puis appuie sur « J\'ai terminé ».', animation: Animations3D.compter, pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.check_circle_rounded),
+  EtapeVisite(cible: quiz ? 'quiz' : 'terminer', clip: 'cartes-etoiles', titre: 'Gagne des étoiles', texte: 'Une étoile, tu gagnes l\'animal. Deux étoiles, le Végéfruité. Trois étoiles, le pays !', animation: Animations3D.compter, pose: 'eleve-trophee', couleur: Couleurs.orange, icone: Icons.star_rounded),
+  const EtapeVisite(cible: 'devoir', clip: 'cartes-devoir', titre: 'Le devoir et le jeu', texte: 'Fais ton devoir pour gagner la carte nature. Joue au jeu du cours pour gagner l\'élément.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.sapin, icone: Icons.edit_note_rounded),
+  const EtapeVisite(clip: 'aide-bouton', titre: 'Pendant ton devoir', texte: 'Besoin d\'aide ? Appuie sur le bouton !', animation: Animations3D.leverLaMain, pose: 'tableau', couleur: Couleurs.vert, icone: Icons.support_agent_rounded),
+  const EtapeVisite(clip: 'cartes-evolution', titre: 'Tes cartes évoluent', texte: 'Avec tes étoiles, tes cartes se métamorphosent : Éveil, Énergie, puis Super !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.violet, icone: Icons.auto_awesome_rounded),
+  const EtapeVisite(clip: 'cartes-perfect', titre: 'La famille réunie', texte: 'Toute la famille est réunie ? Perfect ! Les cinq cartes fusionnent.', animation: Animations3D.bravo, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.diversity_1_rounded),
+  const EtapeVisite(clip: 'aide-toi', titre: 'On commence !', texte: 'À toi maintenant ! Tu peux le faire !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
 ];
 
 /// Le tutoriel, posé par-dessus la vraie application : l'écran s'assombrit, le bouton expliqué reste éclairé, et
 /// Renardeau en dit une phrase. Toucher le bouton éclairé, ou « Suivant », passe à la suite (rien ne s'ouvre).
 class VisiteGuidee extends StatefulWidget {
-  const VisiteGuidee({super.key, required this.progres, required this.racine, required this.onFini});
+  const VisiteGuidee({super.key, required this.progres, required this.racine, required this.onFini, this.etapes = etapesVisite, this.page = false});
   final Progres progres;
 
   /// Le contexte de l'application, où chercher les boutons.
   final BuildContext racine;
   final VoidCallback onFini;
+  final List<EtapeVisite> etapes;
+
+  /// Une longue page : on la fait défiler pour poser ce qu'on montre en bas de l'écran, et la bulle passe en haut.
+  final bool page;
   @override
   State<VisiteGuidee> createState() => _VisiteGuideeState();
 }
@@ -57,7 +90,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
   final _minuteurs = <Timer>[];
   late final _pouls = AnimationController(vsync: this, duration: const Duration(milliseconds: 900));
 
-  EtapeVisite get etape => etapesVisite[i];
+  EtapeVisite get etape => widget.etapes[i];
 
   @override
   void initState() {
@@ -117,8 +150,11 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     if (!mounted) return;
     final e = etape.cible == null ? null : _trouver(etape.cible!);
     final r = _place(e), h = context.size!.height;
-    if (e != null && r != null && Scrollable.maybeOf(e) != null && (r.top < 0 || r.bottom > h - 110)) {
-      await Scrollable.ensureVisible(e, alignment: .5, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
+    // dans une page : en bas de l'écran, ou en haut si c'est trop près du début pour descendre
+    final defile = e == null ? null : Scrollable.maybeOf(e)?.position;
+    final debut = widget.page && r != null && defile != null && defile.pixels + r.bottom < h;
+    if (e != null && r != null && Scrollable.maybeOf(e) != null && (widget.page || r.top < 0 || r.bottom > h - 110)) {
+      await Scrollable.ensureVisible(e, alignment: !widget.page ? .5 : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
       await WidgetsBinding.instance.endOfFrame;
       if (!mounted) return;
     }
@@ -129,7 +165,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
         _minuteurs.add(Timer(Duration(milliseconds: ms), _mesurer));
       }
     }
-    if (widget.progres.lectureAuto) unawaited(renard.lire(etape.texte));
+    if (widget.progres.lectureAuto) unawaited(etape.sansVoix ? Voix.instance.arreter() : renard.lire(etape.texte, clip: etape.clip));
     final t = trou;
     if (t != null) renard.regarder(((t.center.dx / context.size!.width) * 2 - .6).clamp(-1, 1), _enHaut ? -1 : 1);
   }
@@ -138,9 +174,31 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
   bool get _enHaut => trou != null && trou!.center.dy > (context.size?.height ?? 0) / 2;
 
   Future<void> _suivant() async {
-    if (i == etapesVisite.length - 1) return _finir();
-    setState(() => i++);
+    if (i == widget.etapes.length - 1) return _finir();
+    _aller(i + 1);
+  }
+
+  void _aller(int etape) {
+    setState(() => i = etape);
     WidgetsBinding.instance.addPostFrameCallback((_) => _montrer());
+  }
+
+  double _ecart = 1;
+  Offset _chemin = Offset.zero;
+
+  /// L'enfant refait le geste montré : c'est réussi, on passe à la suite. Sinon, glisser de côté tourne la page.
+  void _finDuGeste(ScaleEndDetails _) {
+    final d = _chemin;
+    final reussi = switch (etape.geste) {
+      Geste.glisserHaut => d.dy < -50,
+      Geste.pincer => _ecart > 1.15 || d.distance > 50,
+      _ => d.dx < -60 && d.dx.abs() > d.dy.abs(),
+    };
+    if (reussi) {
+      _suivant();
+    } else if (d.dx > 60 && d.dx.abs() > d.dy.abs() && i > 0) {
+      _aller(i - 1);
+    }
   }
 
   Future<void> _finir() async {
@@ -155,6 +213,14 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     return LayoutBuilder(builder: (context, c) {
       final ecran = Offset.zero & c.biggest;
       final vise = trou?.inflate(6).intersect(ecran.deflate(3));
+      final auMilieu = e.geste != Geste.toucher; // un geste qui se fait n'importe où : la bulle lui laisse le haut de l'écran
+      final main = auMilieu ? Offset(c.maxWidth / 2, c.maxHeight * .24) : vise == null
+              ? null
+              : vise.center.dy > c.maxHeight - 100
+                  ? vise.topCenter.translate(0, 8) // l'icône de l'onglet reste visible
+                  : vise.width > 200
+                      ? vise.centerLeft.translate(vise.width * .7, 0)
+                      : vise.center;
       final enHaut = vise != null && vise.center.dy > c.maxHeight / 2;
       return Material(
         type: MaterialType.transparency,
@@ -166,6 +232,15 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
               onTapUp: (d) {
                 if (vise != null && vise.contains(d.localPosition)) _suivant();
               },
+              onScaleStart: (_) {
+                _ecart = 1;
+                _chemin = Offset.zero;
+              },
+              onScaleUpdate: (d) {
+                _ecart = d.scale;
+                _chemin += d.focalPointDelta;
+              },
+              onScaleEnd: _finDuGeste,
               child: TweenAnimationBuilder<Rect?>(
                 duration: duree,
                 curve: Curves.easeInOutCubic,
@@ -174,11 +249,17 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
               ),
             ),
           ),
+          if (main != null)
+            Positioned(
+              left: main.dx - MainQuiMontre.taille / 2,
+              top: main.dy - MainQuiMontre.taille / 2,
+              child: MainQuiMontre(e.geste, key: ValueKey('main-$i'), couleur: e.couleur, renversee: main.dy > c.maxHeight - 100),
+            ),
           // une seule bulle pour toute la visite : la scène 3D de Renardeau n'est jamais rechargée
           AnimatedAlign(
             duration: duree,
             curve: Curves.easeInOutCubic,
-            alignment: vise == null ? Alignment.center : (enHaut ? Alignment.topCenter : Alignment.bottomCenter),
+            alignment: vise == null ? (auMilieu ? Alignment.bottomCenter : Alignment.center) : (enHaut ? Alignment.topCenter : Alignment.bottomCenter),
             child: SafeArea(
               minimum: const EdgeInsets.all(12),
               child: ConstrainedBox(constraints: BoxConstraints(maxWidth: 520, maxHeight: c.maxHeight * .58), child: _bulle(e)),
@@ -190,7 +271,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
   }
 
   Widget _bulle(EtapeVisite e) {
-    final dernier = i == etapesVisite.length - 1;
+    final dernier = i == widget.etapes.length - 1;
     return Semantics(
       container: true,
       liveRegion: true,
@@ -212,7 +293,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
                   Row(children: [
                     Expanded(child: Text(e.titre, style: Theme.of(context).textTheme.titleLarge)),
-                    BoutonEcouter(e.texte, couleur: e.couleur, taille: 40),
+                    BoutonEcouter(e.texte, clip: e.clip, couleur: e.couleur, taille: 40),
                   ]),
                   const SizedBox(height: 4),
                   Text(e.texte, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.3, color: Couleurs.encre)),
@@ -221,15 +302,18 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
             ]),
             const SizedBox(height: 8),
             Semantics(
-              label: 'Étape ${i + 1} sur ${etapesVisite.length}',
+              label: 'Étape ${i + 1} sur ${widget.etapes.length}',
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(6),
-                child: LinearProgressIndicator(value: (i + 1) / etapesVisite.length, minHeight: 8, color: e.couleur, backgroundColor: Colors.black12),
+                child: LinearProgressIndicator(value: (i + 1) / widget.etapes.length, minHeight: 8, color: e.couleur, backgroundColor: Colors.black12),
               ),
             ),
             const SizedBox(height: 8),
             Row(children: [
-              Icon(e.icone, color: e.couleur, size: 34),
+              if (i > 0)
+                IconButton(key: const Key('visite-avant'), tooltip: 'Revenir', onPressed: () => _aller(i - 1), icon: Icon(Icons.arrow_back_rounded, color: e.couleur, size: 30))
+              else
+                Icon(e.icone, color: e.couleur, size: 34),
               const Spacer(),
               if (!dernier) TextButton(key: const Key('visite-passer'), onPressed: _finir, child: const Text('Passer', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
               const SizedBox(width: 4),

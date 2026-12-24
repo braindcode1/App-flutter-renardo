@@ -1,28 +1,39 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/geste.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 
 /// Une page racontée par Renardeau.
 class PageRenardeau {
-  const PageRenardeau({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone});
+  const PageRenardeau({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone, this.demo});
   final String titre, texte, animation, pose;
   final Color couleur;
   final IconData? icone;
+
+  /// La présentation animée jouée autour de Riko (jeux-src/demo.js).
+  final String? demo;
 }
 
-const pagesPresentation = [
-  PageRenardeau(titre: 'Coucou, moi c\'est Riko !', texte: 'Je suis très curieux. Avec moi, tu vas découvrir l\'I.A. en t\'amusant.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange),
-  PageRenardeau(titre: 'C\'est quoi, une I.A. ?', texte: 'C\'est une machine qui a beaucoup appris. Elle peut répondre, dessiner et inventer des histoires. Mais elle peut aussi se tromper !', animation: Animations3D.parle, pose: 'reflechit', couleur: Couleurs.bleu),
-  PageRenardeau(titre: 'Toujours avec un adulte', texte: 'L\'I.A., on l\'utilise à deux. Demande à un adulte de rester à côté de toi pour chaque activité.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert),
-  PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),
-  PageRenardeau(titre: 'Gagne des cartes !', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.saute, pose: 'eleve-marche', couleur: Couleurs.rouge, icone: Icons.style_rounded),
+/// Tout ce que Riko raconte à la première ouverture : son école en images animées (jeux-src/demo.js) pendant qu'il parle.
+const pagesAccueil = [
+  PageRenardeau(titre: 'Bienvenue à l\'école !', texte: 'Coucou, moi, c\'est Riko ! Bienvenue dans mon école.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, demo: 'bonjour'),
+  PageRenardeau(titre: 'Un prof par matière', texte: 'Ici, chaque matière a son prof. Il t\'explique la leçon en vidéo, tout doucement.', animation: Animations3D.presenterADroite, pose: 'tableau', couleur: Couleurs.bleu, demo: 'profs'),
+  PageRenardeau(titre: 'Apprends, puis joue !', texte: 'Quand tu as compris, tu gagnes un jeu. Et il y en a cent quatre-vingt-seize !', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.rouge, demo: 'jeux'),
+  PageRenardeau(titre: 'Pars à l\'aventure', texte: 'Avec moi, pars explorer six mondes, et découvre les fêtes et les langues de toute la Terre.', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, demo: 'mondes'),
+  PageRenardeau(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
+  pageCarnets,
+  PageRenardeau(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
 ];
+
+/// Les deux carnets en papier, pour travailler sans écran.
+const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');
 
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
@@ -70,7 +81,13 @@ class _ParcoursState extends State<Parcours> {
   @override
   void initState() {
     super.initState();
+    _demo();
     WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
+  }
+
+  /// L'école s'anime autour de lui, page après page.
+  void _demo() {
+    if (widget.pages.any((p) => p.demo != null)) renard.demo(surSurnom ? null : widget.pages[i].demo);
   }
 
   /// Renardeau en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
@@ -81,13 +98,22 @@ class _ParcoursState extends State<Parcours> {
     renard.lire(surSurnom ? _surnomTexte : widget.pages[i].texte);
   }
 
+  void _aller(int page) {
+    setState(() => i = page);
+    _demo();
+    // après la nouvelle image : le geste de la page part d'abord, la parole suit
+    WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
+  }
+
+  /// Le doigt glisse vers la gauche : page suivante ; vers la droite : page d'avant. Le surnom se valide au bouton.
+  void _glisser(DragEndDetails d) {
+    final v = d.primaryVelocity ?? 0;
+    if (v < -150 && i < total - 1) _aller(i + 1);
+    if (v > 150 && i > 0) _aller(i - 1);
+  }
+
   Future<void> _suivant() async {
-    if (i < total - 1) {
-      setState(() => i++);
-      // après la nouvelle image : le geste de la page part d'abord, la parole suit
-      WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
-      return;
-    }
+    if (i < total - 1) return _aller(i + 1);
     await Voix.instance.arreter();
     if (widget.demanderSurnom) await widget.progres.changerSurnom(champ.text);
     widget.onFini();
@@ -106,10 +132,13 @@ class _ParcoursState extends State<Parcours> {
     final texte = p?.texte ?? _surnomTexte;
     return Scaffold(
       backgroundColor: Couleurs.creme,
-      body: SafeArea(
+      body: GestureDetector(
+        behavior: HitTestBehavior.translucent,
+        onHorizontalDragEnd: _glisser,
+        child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
-          child: Column(children: [
+          child: Colonne(largeur: 720, child: Column(children: [
             Row(children: [
               Expanded(
                 child: Row(children: [
@@ -136,6 +165,7 @@ class _ParcoursState extends State<Parcours> {
             ]),
             // Renardeau en grand : une seule scène 3D pour toutes les pages, l'animation change en fondu
             Expanded(
+              child: SizedBox.expand( // toute la largeur pour la scène
               child: Stack(alignment: Alignment.center, children: [
                 AnimatedContainer(
                   duration: const Duration(milliseconds: 400),
@@ -148,6 +178,8 @@ class _ParcoursState extends State<Parcours> {
                     builder: (context, c) => Renardeau3D(controleur: renard, animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight),
                   ),
                 ),
+                // la première page montre le geste pour avancer
+                if (i == 0 && p?.demo != null) const Positioned(right: -10, bottom: -10, child: Entree(ordre: 40, child: MainQuiMontre(Geste.glisserCote))),
                 if (p?.icone != null)
                   Positioned(
                     right: 6,
@@ -167,6 +199,7 @@ class _ParcoursState extends State<Parcours> {
                     ),
                   ),
               ]),
+              ),
             ),
             // le texte, réduit en sous-titre lisible (avec son haut-parleur)
             KeyedSubtree(
@@ -203,8 +236,18 @@ class _ParcoursState extends State<Parcours> {
               ]),
             ),
             const SizedBox(height: 14),
-            SizedBox(
-              width: double.infinity,
+            Row(children: [
+              if (i > 0) ...[
+                IconButton.filled(
+                  key: const Key('page-avant'),
+                  tooltip: 'Page d\'avant',
+                  onPressed: () => _aller(i - 1),
+                  style: IconButton.styleFrom(backgroundColor: Colors.white, foregroundColor: couleur, fixedSize: const Size.square(62), side: BorderSide(color: couleur, width: 3)),
+                  icon: const Icon(Icons.arrow_back_rounded, size: 32),
+                ),
+                const SizedBox(width: 12),
+              ],
+              Expanded(
               child: GrosBouton(
                 key: const Key('suivant'),
                 texte: i < total - 1 ? 'Suivant' : "C'est parti !",
@@ -212,9 +255,11 @@ class _ParcoursState extends State<Parcours> {
                 couleur: couleur,
                 onTap: _suivant,
               ),
-            ),
-          ]),
+              ),
+            ]),
+          ])),
         ),
+      ),
       ),
     );
   }

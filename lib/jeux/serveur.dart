@@ -33,6 +33,9 @@ class ServeurJeux {
     if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
     if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
+    // la présentation de la première ouverture (jeux-src/demo.js)
+    if (chemin == '/gsap.min.js') return 'assets/jeux/gsap.min.js';
+    if (RegExp(r'^/(profs|carnets)/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/circuit') return 'assets/jeux/circuit.html';
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';

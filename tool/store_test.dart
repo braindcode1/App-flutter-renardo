@@ -4,15 +4,18 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/app/tablette.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/aventure.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/ecrans/personnages.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/circuit.dart';
 import 'package:renardeau/main.dart';
@@ -22,13 +25,24 @@ import 'package:renardeau/widgets/scene_web.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Les 8 captures de la fiche Google Play (play/captures/, 1080 × 2160) : `tool/captures-store.sh`.
+/// Les vrais écrans de la fiche Google Play : `tool/captures-store.sh`.
 /// Ce sont les vrais écrans, avec une progression d'exemple. Les scènes 3D sont rendues dans Chromium par
 /// jeux-src/captures-store.cjs, à partir des mêmes données (écrites ici dans build/store/*.json), et prennent la place
 /// de la WebView, absente des tests ([SceneWeb.rendu]).
 /// Étape 1 (données) : `--dart-define=ETAPE=donnees` ; étape 2 (captures) : `--update-goldens`.
 const etape = String.fromEnvironment('ETAPE');
 const dossier = 'build/store';
+
+/// L'appareil : téléphone, ou tablette de 10 et 11 pouces, debout (v) ou couchée (h). Sortie : `build/store/brut/<format>-<écran>.png`,
+/// ensuite habillée pour la fiche par tool/fiche-store.cjs. Les scènes 3D qui manquent sont notées dans `besoins-<format>.txt`.
+const format = String.fromEnvironment('FORMAT', defaultValue: 'tel');
+const appareils = {
+  'tel': (Size(1080, 2160), 2.625),
+  '10v': (Size(1600, 2560), 2.0),
+  '10h': (Size(2560, 1600), 2.0),
+  '11v': (Size(1668, 2388), 2.0),
+  '11h': (Size(2388, 1668), 2.0),
+};
 
 /// La leçon expliquée : Divali et Holi, les lumières et les couleurs.
 Activite lecon(Contenu c) => c.activites.firstWhere((a) => a.num == 717);
@@ -45,6 +59,7 @@ void main() {
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     for (final (famille, fichiers) in const [
       ('Baloo2', ['fonts/Baloo2-600', 'fonts/Baloo2-700', 'fonts/Baloo2-800']),
+      ('Musique', ['fonts/Musique']),
       ('Nunito', ['fonts/Nunito-400', 'fonts/Nunito-600', 'fonts/Nunito-700', 'fonts/Nunito-800']),
     ]) {
       final l = FontLoader(famille);
@@ -97,6 +112,9 @@ void main() {
     return;
   }
 
+  final besoins = <String>{};
+  tearDownAll(() => File('$dossier/besoins-$format.txt').writeAsStringSync(besoins.map((b) => '$b\n').join()));
+
   Future<void> images(WidgetTester t) async {
     await t.runAsync(() async {
       for (final e in find.byType(Image, skipOffstage: false).evaluate()) {
@@ -108,35 +126,42 @@ void main() {
 
   /// [scenes] : objet de la scène → image de build/store/.
   Future<void> capturer(WidgetTester t, String nom, Widget ecran, Map<String, String> scenes, {Future<void> Function()? avant}) async {
-    t.view.physicalSize = const Size(1080, 2160);
-    t.view.devicePixelRatio = 2.625;
+    final (taille, densite) = appareils[format]!;
+    t.view.physicalSize = taille;
+    t.view.devicePixelRatio = densite;
     addTearDown(t.view.reset);
     // lues d'avance : une lecture de fichier ne finirait pas dans la fausse horloge des tests
-    final rendus = {for (final f in scenes.values) f: File('$dossier/$f.png').readAsBytesSync()};
+    final rendus = {for (final f in Directory(dossier).listSync().whereType<File>()) if (f.path.endsWith('.png')) f.uri.pathSegments.last: f.readAsBytesSync()};
     SceneWeb.rendu = (objet) => LayoutBuilder(builder: (context, c) {
           final f = scenes[objet];
           if (f == null) return const SizedBox.shrink();
-          // la scène doit avoir la taille de sa place à l'écran, au pixel près : jamais étirée
-          expect(f, endsWith('-${c.maxWidth.round()}x${c.maxHeight.round()}'), reason: 'taille de la scène « $objet »');
-          return Image.memory(rendus[f]!, fit: BoxFit.cover, width: c.maxWidth, height: c.maxHeight);
+          // la scène a la taille de sa place à l'écran, au pixel près : jamais étirée
+          final nomScene = '$f-${c.maxWidth.round()}x${c.maxHeight.round()}.png', image = rendus[nomScene];
+          if (image == null) {
+            besoins.add('$f ${c.maxWidth.round()} ${c.maxHeight.round()} $densite');
+            return const ColoredBox(color: Colors.pink);
+          }
+          return Image.memory(image, fit: BoxFit.fill, width: c.maxWidth, height: c.maxHeight);
         });
     addTearDown(() => SceneWeb.rendu = null);
+    debugDisableShadows = false; // les vraies ombres, pas des contours noirs
     await t.pumpWidget(ecran);
     await t.pump();
     if (avant != null) await avant();
     await images(t);
     await t.pump(const Duration(milliseconds: 400));
-    await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../play/captures/$nom.png'));
+    await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../$dossier/brut/$format-$nom.png'));
+    debugDisableShadows = true;
     await t.pumpWidget(const SizedBox.shrink());
     await t.pump(const Duration(seconds: 10));
   }
 
-  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: home);
+  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (_, e) => TexteTablette(child: e!), home: home);
 
   for (final (nom, scene) in const [('01-aventure', 'aventure'), ('02-course', 'course')]) {
     testWidgets(nom, (t) async {
       final p = await progres();
-      await capturer(t, nom, app(EcranAventure(contenu: contenu, progres: p, allerA: (_) {})), {'aventure': '$scene-411x823'});
+      await capturer(t, nom, app(EcranAventure(contenu: contenu, progres: p, allerA: (_) {})), {'aventure': scene});
     });
   }
   testWidgets('05-cartes', (t) async {
@@ -148,27 +173,39 @@ void main() {
   });
   testWidgets('03-ecole', (t) async {
     final p = await progres();
-    await capturer(t, '03-ecole', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole-411x743'});
+    await capturer(t, '03-ecole', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole'});
   });
   testWidgets('08-accueil', (t) async {
     final p = await progres();
-    await capturer(t, '08-accueil', RenardeauApp(contenu: contenu, progres: p), {'renardeau': 'accueil-223x250'});
+    await capturer(t, '08-accueil', RenardeauApp(contenu: contenu, progres: p), {'renardeau': 'accueil'});
   });
   testWidgets('04-lecon', (t) async {
     final a = lecon(contenu);
-    await capturer(t, '04-lecon', app(EcranExplication(parole: a.parole, image: a.image, couleur: couleurHex(contenu.chapitre(a.chap).couleur), pose2d: a.pose)), {'renardeau': 'lecon-411x823'}, avant: () async {
+    await capturer(t, '04-lecon', app(EcranExplication(parole: a.parole, image: a.image, couleur: couleurHex(contenu.chapitre(a.chap).couleur), pose2d: a.pose)), {'renardeau': 'lecon'}, avant: () async {
       await t.tap(find.byKey(const Key('sous-titres')));
       await t.pump();
     });
   });
   testWidgets('07-circuit', (t) async {
     final p = await progres();
-    await capturer(t, '07-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit-411x743'});
+    await capturer(t, '07-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit'});
   });
-  for (final (nom, id) in const [('06-jeu-zodiaque', 'course-du-zodiaque')]) {
+  for (final (nom, id) in const [('06-jeu-zodiaque', 'course-du-zodiaque'), ('09-jeu-pizzas', 'pizzeria-fractions')]) {
     testWidgets(nom, (t) async {
       final p = await progres();
-      await capturer(t, nom, app(EcranJeu(jeu: jeux.firstWhere((j) => j.id == id), contenu: contenu, progres: p)), {'jeu': '$id-411x823'});
+      await capturer(t, nom, app(EcranJeu(jeu: jeux.firstWhere((j) => j.id == id), contenu: contenu, progres: p)), {'jeu': id});
     });
   }
+  testWidgets('10-personnages', (t) async {
+    final p = await progres();
+    await capturer(t, '10-personnages', app(EcranPersonnages(progres: p)), {'renardeau': 'accueil'});
+  });
+  testWidgets('11-parents', (t) async {
+    final p = await progres();
+    await capturer(t, '11-parents', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4), {});
+  });
+  testWidgets('12-activite', (t) async {
+    final p = await progres();
+    await capturer(t, '12-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 717))), {'renardeau': 'mouton'});
+  });
 }

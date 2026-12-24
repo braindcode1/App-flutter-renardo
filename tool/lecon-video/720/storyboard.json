@@ -1,0 +1,285 @@
+{
+ "num": 720,
+ "titre": "Le Nouvel An chinois",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-720.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 720",
+   "texte": "Bonjour ! On balaie, on accroche du rouge, et le dragon entre en scène ! C'est parti !",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.47,
+     "texte": "Le Nouvel An chinois"
+    },
+    {
+     "type": "badge",
+     "au": 3.45,
+     "mot": "dragon",
+     "texte": "Le dragon entre en scène !",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Nouvel An chinois",
+   "texte": "Pour le Nouvel An chinois, on nettoie, on se réunit et on accroche du rouge.",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "On nettoie",
+       1.305
+      ],
+      [
+       "On se réunit",
+       2.265
+      ],
+      [
+       "Du rouge",
+       3.705
+      ]
+     ],
+     "au": 1.305
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Quinze jours après",
+   "texte": "Quinze jours plus tard, on allume les lanternes.",
+   "image": "assets/images/cultures/cours-718.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.02,
+     "mot": "lanternes",
+     "texte": "La fête des Lanternes",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🐉",
+     "texte": "Le dragon porte chance"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le dragon chinois n'est pas méchant : il apporte la pluie, la force et la chance."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.46,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌙",
+     "texte": "La Lune décide",
+     "fin": 4.74
+    },
+    {
+     "type": "fait",
+     "au": 4.89,
+     "emoji": "🔄",
+     "texte": "La date change"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le Nouvel An lunaire tombe fin janvier ou en février. La Lune décide du jour ! Le Nouvel An lunaire suit la Lune : sa date change chaque année."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.19,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le Nouvel An chinois est toujours le 1er janvier.",
+     "vrai": false,
+     "reponse": 7.19
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.23,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le rouge est la couleur de la joie en Chine.",
+     "vrai": true,
+     "reponse": 5.23
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.95,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-670.webp",
+       "texte": "Le Nouvel An chinois",
+       "detail": "On nettoie",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-718.webp",
+       "texte": "Quinze jours après",
+       "detail": "La fête des Lanternes",
+       "au": 5.74
+      },
+      {
+       "emoji": "🐉",
+       "texte": "Le savais-tu ?",
+       "detail": "Le dragon porte chance",
+       "au": 5.94
+      },
+      {
+       "emoji": "🌙",
+       "texte": "Et aussi",
+       "detail": "La Lune décide",
+       "au": 7.095
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Pour le Nouvel An chinois, on nettoie, on se réunit et on accroche du rouge. Quinze jours plus tard, on allume les lanternes."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-720.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}
