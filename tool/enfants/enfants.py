@@ -263,8 +263,8 @@ def fabriquer(C):
     if (normales(r0+0,t[:len(tris())])[70]*[0,-1,0]).sum()<0: t=t[:,::-1]
     pose('bouche',r0,t,no,co,cib)
     if C.get('lunettes'):
-        for s in(-1,1): c=OEIL(s); pts=[(c[0]+.066*np.cos(q),c[1]-.041+.03*abs(np.cos(q))*(np.cos(q)*s>0),c[2]+.064*np.sin(q)) for q in np.linspace(0,2*np.pi,44,endpoint=False)]; pose('lunettes',*tube(pts,.0045,True),hx('#22252c')); pose('lunettes',*tube([(s*.144,-.21,.88),(s*.19,-.15,.882),(s*.212,-.03,.88)],.004),hx('#22252c'))
-        pose('lunettes',*tube([(-.014,-.241,.88),(0,-.25,.886),(.014,-.241,.88)],.0042),hx('#22252c'))
+        for s in(-1,1): c=OEIL(s); pts=[(c[0]+.066*np.cos(q),c[1]-.041+.03*abs(np.cos(q))*(np.cos(q)*s>0),c[2]+.064*np.sin(q)) for q in np.linspace(0,2*np.pi,44,endpoint=False)]; pose('verres',*tube(pts,.0045,True),hx('#22252c')); pose('verres',*tube([(s*.144,-.21,.88),(s*.19,-.15,.882),(s*.212,-.03,.88)],.004),hx('#22252c'))
+        pose('verres',*tube([(-.014,-.241,.88),(0,-.25,.886),(.014,-.241,.88)],.0042),hx('#22252c'))
     if C['coupe']=='puffs':
         for s in(-1,1):
             c=np.array([s*.128,-.004,1.045]); d=np.array([s*.55,.02,.83]); d/=np.linalg.norm(d); e1=np.cross(d,[0,1,0]); e2=np.cross(d,e1); pose('lunettes',*tube([c+.06*(np.cos(q)*e1/np.linalg.norm(e1)+np.sin(q)*e2/np.linalg.norm(e2)) for q in np.linspace(0,2*np.pi,30,endpoint=False)],.0125,True),hx(C['boucle']))
@@ -273,7 +273,7 @@ def fabriquer(C):
     for sg,av,ma in((1,'mixamorig:LeftForeArm','mixamorig:LeftHand'),(-1,'mixamorig:RightForeArm','mixamorig:RightHand')):
         c=np.array([.333,-.084,.462]) if sg>0 else np.array([-.321,-.077,.46]); ax_=np.array([sg*.83,-.13,-.54]); ax_/=np.linalg.norm(ax_); e1=np.cross(ax_,[0,1.,0]); e1/=np.linalg.norm(e1); e2=np.cross(ax_,e1); an=np.linspace(0,2*np.pi,48,endpoint=False); r1,r2=.041,.05
         for off,gr in((-.012,.0135),(.004,.0135)): v1,t1,n1=tube([c+ax_*off+e1*np.cos(q)*r1+e2*np.sin(q)*r2 for q in an],gr*(1+.07*np.sin(an*16)),True); pose('tissu',v1,t1,n1,hx(C['pull'])*.96,None,av)
-    MT=dict(peau=mat('Peau',.62),cheveux=mat('Cheveux',.55),oeil=mat('Oeil',.18),reflet=mat('Reflet',.3,emissiveFactor=[1,1,1]),paupiere=mat('Paupiere',.62),bouche=mat('Bouche',.5),levres=mat('Levres',.38),tissu=mat('Tissu',.85),lunettes=mat('Accessoires',.4))
+    MT=dict(peau=mat('Peau',.62),cheveux=mat('Cheveux',.55),oeil=mat('Oeil',.18),reflet=mat('Reflet',.3,emissiveFactor=[1,1,1]),paupiere=mat('Paupiere',.62),bouche=mat('Bouche',.5),levres=mat('Levres',.38),tissu=mat('Tissu',.85),lunettes=mat('Accessoires',.4),verres=mat('Lunettes',.4))
     noeud=next(i for i,x in enumerate(g['nodes']) if x.get('mesh')==0)
     pere=next((x for x in g['nodes'] if noeud in x.get('children',[])),None)
     def fini(nom,groupes,tete_=True):
@@ -296,7 +296,7 @@ def fabriquer(C):
         m=dict(name=nom,primitives=ps); cl=prims[groupes[0]][0][4]
         if cl: m['weights']=[0]*len(cl); m['extras']=dict(targetNames=list(cl))
         g['meshes'].append(m); v=dict(g['nodes'][noeud],mesh=len(g['meshes'])-1,name=nom); v.pop('children',None); g['nodes'].append(v); (pere['children'] if pere else g['scenes'][0]['nodes']).append(len(g['nodes'])-1)
-    fini('Tete',['peau','cheveux','oeil','lunettes']); fini('Paupieres',['paupiere','reflet']); fini('Bouche',['bouche','levres']); fini('Poignets',['tissu'],False)
+    fini('Tete',['peau','cheveux','oeil','lunettes','verres']); fini('Paupieres',['paupiere','reflet']); fini('Bouche',['bouche','levres']); fini('Poignets',['tissu'],False)
     use=sorted({a['bufferView'] for a in ac if 'bufferView' in a}|{i['bufferView'] for i in g['images']}); neuf=bytearray(); carte={}; nb=[]
     for i in use:
         v=dict(bv[i])

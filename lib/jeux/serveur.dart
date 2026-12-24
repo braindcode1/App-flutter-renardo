@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 
+import '../data/eleves.dart';
 import '../data/personnages.dart';
 
 /// Petit serveur local (127.0.0.1 uniquement) qui sert les jeux 3D et leurs
@@ -36,6 +37,7 @@ class ServeurJeux {
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
+    if (RegExp(r'^/3d/tenue/pull-[0-9]\.webp$').hasMatch(chemin)) return 'assets/3d/eleves/${chemin.substring(10, 16)}.bin'; // le pull d'un élève
     if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Renardeau
     if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/|aventure/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
@@ -67,8 +69,14 @@ class ServeurJeux {
       });
 
   /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
+  /// Pour un élève, dit à la scène s'il porte ses lunettes.
+  static String lunettes(String? perso) => switch (Equipe.de(perso ?? Equipe.guide.value)) {
+        final Eleve e => '&lunettes=${Equipe.tenue(e).lunettes ? 1 : 0}',
+        _ => '',
+      };
+
   /// [perso] : le personnage à montrer ; par défaut le guide choisi par l'enfant.
-  Uri adresseScene({String cadre = 'boite', bool entree = false, String? perso}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}${perso == null ? '' : '&perso=$perso'}');
+  Uri adresseScene({String cadre = 'boite', bool entree = false, String? perso}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}${lunettes(perso)}${perso == null ? '' : '&perso=$perso'}');
 
   /// Adresse de la carte « Mon école » (jeux-src/scene-carte.js).
   Uri adresseCarte() => Uri.parse('http://127.0.0.1:${_serveur.port}/carte');
@@ -112,9 +120,16 @@ class ServeurJeux {
         // le personnage : celui demandé, sinon le guide choisi ; son fichier, puis les gestes communs à tous
         r.headers.set('content-type', _types['glb']!);
         r.headers.set('cache-control', 'no-store');
-        for (final f in [Equipe.de(q.uri.queryParameters['perso'] ?? Equipe.guide.value).id, 'gestes']) {
-          final octets = await rootBundle.load('assets/3d/profs/$f.bin');
-          r.add(octets.buffer.asUint8List(octets.offsetInBytes, octets.lengthInBytes));
+        Future<Uint8List> lire(String f) async => Uint8List.sublistView(await rootBundle.load('assets/3d/$f.bin'));
+        final p = Equipe.de(q.uri.queryParameters['perso'] ?? Equipe.guide.value);
+        if (p is Eleve) {
+          final tenue = Equipe.tenue(p);
+          r.add(habiller(await lire('eleves/${p.id}'), p, tenue, garderLunettes: q.uri.queryParameters.containsKey('lunettes')));
+          r.add(await lire('eleves/pull-${tenue.pull}'));
+          r.add(await lire('eleves/commun'));
+        } else {
+          r.add(await lire('profs/${p.id}'));
+          r.add(await lire('profs/gestes'));
         }
       } else {
         final f = fichier(q.uri.path);
@@ -122,7 +137,7 @@ class ServeurJeux {
           r.statusCode = HttpStatus.notFound;
         } else {
           final octets = await rootBundle.load(f);
-          r.headers.set('content-type', _types[f.split('.').last] ?? 'application/octet-stream');
+          r.headers.set('content-type', _types[(f.endsWith('.bin') ? q.uri.path : f).split('.').last] ?? 'application/octet-stream');
           r.add(octets.buffer.asUint8List(octets.offsetInBytes, octets.lengthInBytes));
         }
       }

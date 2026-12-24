@@ -110,24 +110,30 @@ class EcranAventureState extends State<EcranAventure> {
     }
   }
 
+  /// Le personnage et la tenue avec lesquels la forêt est chargée.
+  String _vu = '';
+
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: const Color(0xFF173A5E),
         body: SafeArea(
           bottom: false,
           child: Stack(fit: StackFit.expand, children: [
-            ValueListenableBuilder(
-              // un autre personnage choisi dans la maison : la forêt se recharge avec lui
-              valueListenable: Equipe.guide,
-              builder: (context, perso, _) => SceneWeb(
-              key: ValueKey('aventure-$perso'),
+            ListenableBuilder(
+              // un autre personnage ou une autre tenue, choisis dans la maison : la forêt se recharge avec lui, une seule fois, au retour
+              listenable: Listenable.merge([Equipe.guide, Equipe.tenues]),
+              builder: (context, _) {
+              if (ModalRoute.of(context)?.isCurrent ?? true) _vu = Equipe.apparence(Equipe.guide.value);
+              return SceneWeb(
+              key: ValueKey('aventure-$_vu'),
               controleur: scene,
               adresse: (s) => s.adresseAventure(),
               onMessage: recevoir,
               delai: const Duration(seconds: 40),
               chargement: Image.asset('assets/jeux/aventure/arbre.webp', fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
               repli: ListenableBuilder(listenable: p, builder: (_, _) => _ListeMondes(contenu: widget.contenu, progres: p, onLecon: _lecon)),
-              ),
+              );
+              },
             ),
             Positioned(
               left: 12,

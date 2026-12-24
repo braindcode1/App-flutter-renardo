@@ -45,11 +45,26 @@ function teindrePaupieres(paupieres, front, image) {
   clartes.forEach((l, i) => { const o = Math.min(1.25, l / milieu); couleur.setXYZ(i, Math.min(1, r * o), Math.min(1, v * o), Math.min(1, b * o)); });
 }
 
+/** Les élèves (tool/enfants/enfants.py) ont déjà leurs lèvres et leurs paupières mobiles ; null pour les autres personnages. */
+function visageEleve(racine) {
+  const mailles = [];
+  racine.traverse((m) => { if (m.isMesh && m.morphTargetDictionary) mailles.push(m); });
+  if (!mailles.some((m) => 'clignement' in m.morphTargetDictionary)) return null;
+  return (poids) => {
+    const p = (f) => poids[f] || 0;
+    const rire = Math.min(p('sourire'), p('ouvert'));
+    const formes = { rire, ouverte: p('ouvert') - rire, ronde: p('rond'), large: p('etire'), clignement: Math.max(p('hautG'), p('hautD')) > 0.45 ? 1 : 0 }; // à demi fermée, la paupière passerait dans l'œil
+    for (const m of mailles) for (const [f, i] of Object.entries(m.morphTargetDictionary)) m.morphTargetInfluences[i] = formes[f] || 0;
+  };
+}
+
 /**
  * Pose le visage mobile sur le modèle chargé. Renvoie `regler({ ouvert, hausse, … })` (formes de tool/bouche.py, de
  * 0 à 1, 0 si absentes), ou null si la pièce manque ou ne va pas avec ce modèle : Renardeau garde alors sa bouche fermée d'origine.
  */
 export async function poserBouche(racine, adresse = '/3d/bouche.json') {
+  const eleve = visageEleve(racine);
+  if (eleve) return eleve;
   let d;
   try {
     const r = await fetch(adresse);
