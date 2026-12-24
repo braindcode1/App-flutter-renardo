@@ -1,7 +1,7 @@
 """Vidéos de la version sans Internet : python3 tool/videos-hors-ligne.py  → assets/videos-cours/lecon-<n>.mp4 et tuto-<jeu>.mp4
 
 Celles de assets/data/videos-cours.json et tutos-jeux.json, en copies HEVC environ 40 % plus légères : même image, même durée. Les copies
-sont gardées dans la version GitHub « videos-legeres » (paquets de vidéos et liste.json, rangée par empreinte de l'original) ; les originaux
+sont gardées dans la version GitHub « videos-legeres » (paquets de vidéos et liste.json, rangée par empreinte de l'original ; les 654 premières sont dans tool/videos-legeres.json) ; les originaux
 en ligne ne changent jamais. Une vidéo qui n'a pas encore de copie est compressée ici : les agents n'ont rien à faire pour cela.
 À lancer avant `flutter build … --flavor horsligne`. S'arrête en erreur s'il manque une vidéo ou si l'ensemble est trop lourd.
   --envoyer      range les nouvelles copies dans la version GitHub (il faut `gh` et le droit d'écrire)
@@ -24,6 +24,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE, D = RACINE / 'assets/videos-cours', RACINE / 'build/videos-legeres'
 DEPOT = 'braindcode1/App-flutter-renardo'
+BASE = RACINE / 'tool/videos-legeres.json'
 COPIES = f'https://github.com/{DEPOT}/releases/download/videos-legeres/'
 QUALITE = {'lecon': '33', 'tuto': '32'}  # plus grand = plus léger
 PAR_PAQUET, LIMITE = 100, 1_900_000_000  # GitHub refuse un fichier de plus de 2 Gio, et l'application pèse 240 Mo sans ses vidéos
@@ -50,13 +51,19 @@ def telecharger(url, empreinte, f):
     raise RuntimeError(f'{url} : {erreur}')
 
 
+def avec_base(liste):
+    """La liste du projet (les 654 premières copies) complétée par celle qui est en ligne (les suivantes)."""
+    base = json.loads(BASE.read_text())
+    return {k: base[k] | liste[k] for k in ('paquets', 'videos')}
+
+
 def liste_en_ligne():
     try:
         with urllib.request.urlopen(COPIES + 'liste.json', timeout=60) as r:
-            return json.load(r)
+            return avec_base(json.load(r))
     except urllib.error.HTTPError as e:
         if e.code == 404:
-            return {'paquets': {}, 'videos': {}}
+            return avec_base({'paquets': {}, 'videos': {}})
         raise
 
 
@@ -94,11 +101,16 @@ def prendre(v, fin):
 
 def envoyer(faites):
     gh = lambda *a: subprocess.run(['gh', *a, '-R', DEPOT], check=True)
-    if subprocess.run(['gh', 'release', 'view', 'videos-legeres', '-R', DEPOT], capture_output=True).returncode:
+    vue = subprocess.run(['gh', 'release', 'view', 'videos-legeres', '-R', DEPOT, '--json', 'assets', '-q', '.assets[].name'], capture_output=True, text=True)
+    if vue.returncode:
         gh('release', 'create', 'videos-legeres', '--prerelease', '--title', 'Copies légères des vidéos (version sans Internet)',
            '--notes', 'Écrit par tool/videos-hors-ligne.py. Ne rien y ranger à la main : voir tool/COMPRESSION.md.')
+    # lue une seule fois : juste après un envoi, GitHub rend encore l'ancienne liste, et les paquets précédents seraient oubliés
+    liste = avec_base({'paquets': {}, 'videos': {}})
+    if 'liste.json' in vue.stdout.split():
+        liste = avec_base(json.loads(subprocess.check_output(['gh', 'release', 'download', 'videos-legeres', '-R', DEPOT, '-p', 'liste.json', '-O', '-'])))
     for i in range(0, len(faites), PAR_PAQUET):
-        lot, liste = faites[i:i + PAR_PAQUET], liste_en_ligne()
+        lot = faites[i:i + PAR_PAQUET]
         z = D / 'paquet.zip'
         with zipfile.ZipFile(z, 'w', zipfile.ZIP_STORED) as p:
             for _, source, f in lot:
