@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 50,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-629.mp3",
  "a_enregistrer": [
   "Certains créent : la compositrice ou le compositeur invente la musique, la parolière ou le parolier écrit les textes.",
@@ -64,7 +64,7 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.63,
+     "au": 4.42,
      "geste": "PouceLeve"
     }
    ],
@@ -82,14 +82,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.59,
+     "au": 3.65,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-629-3-suite",
-    "au": 5.48,
+    "au": 5.362,
     "mot": "accordeur"
    }
   },
@@ -108,7 +108,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.768,
+     "au": 0.796,
      "mot": "son",
      "texte": "Ingénieure, ingénieur du son",
      "x": 0.215,
@@ -118,7 +118,7 @@
    ],
    "image2": {
     "nom": "lecon-629-4-suite",
-    "au": 2.967,
+    "au": 3.356,
     "mot": "enregistre"
    }
   },
@@ -148,7 +148,7 @@
      "geste": "Surpris"
     },
     {
-     "au": 3.67,
+     "au": 3.9,
      "geste": "Idee"
     }
    ],
