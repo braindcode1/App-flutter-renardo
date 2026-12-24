@@ -1,0 +1,33 @@
+# Monte les 50 vidéos d'un lot quand une session pousse son lot relu (branche claude/enfants-lot-NN) → fichiers « videos-lot-NN » et « planches-lot-NN ».
+name: Vidéos des enfants
+on:
+  push:
+    branches: ['claude/enfants-lot-*']
+    paths: ['tool/enfants/lots/**']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: videos-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  monter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: npm i --silent --prefix tool/enfants/outils gsap playwright && npx --prefix tool/enfants/outils playwright install --with-deps chromium
+      - run: echo "LOT=${GITHUB_REF_NAME##*-}" >> "$GITHUB_ENV"
+      - run: python3 tool/enfants/verifier-lot.py "$LOT"
+      - run: bash tool/enfants/telecharger-scenes.sh
+      - run: NODE_PATH="$PWD/tool/enfants/outils/node_modules" bash tool/enfants/lot.sh "$LOT" 3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'planches-lot-${{ env.LOT }}', path: tool/enfants/plans/*.jpg, retention-days: 90 }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'videos-lot-${{ env.LOT }}', path: "tool/enfants/plans/*.mp4\ntool/enfants/plans/*.temps.json", retention-days: 90, compression-level: 0 }
