@@ -1,0 +1,33 @@
+// Les dessins animés courts : LECON=037 COURTS=<sortie de voix-courts.py> node dessin.mjs episodes/court.mjs sortie.mp4
+// La petite histoire : deux amis courent vers la pancarte VRAI ou FAUX. Celui qui se trompe reçoit le nuage grognon sur la tête.
+// Chacun se trompe une fois ; à la dernière phrase, ils réfléchissent ensemble, trouvent, et partagent la surprise.
+import { readFileSync } from 'fs'
+import { decor, eleve, carte, chose, objet, nature, son, effet, musique } from '../commun.mjs'
+const { COURTS, LECON } = process.env, TOUT = JSON.parse(readFileSync(COURTS + '/lecons.json')), k = TOUT.findIndex(l => l.num == LECON), L = TOUT[k], choix = (t, d = 0) => t[(k + d) % t.length]
+// le décor suit le chapitre
+const D = { 7: ['ville', 'marche'], 8: ['mer', 'montagne', 'desert', 'ville'], 9: ['foret-automne'], 10: ['musee'], 16: ['ville'], 17: ['jardin-fleurs'], 21: ['bibliotheque'], 22: ['bibliotheque'], 26: ['ecole-foret', 'marche'], 27: ['ville-antique', 'temple'], 28: ['marche'], 36: ['village-champignons', 'ville'], 40: ['foret-printemps', 'jardin-fleurs', 'potager'], 44: ['laboratoire', 'montagne', 'grotte'], 48: ['jardin-fleurs', 'village-champignons'], 52: ['musee', 'jardin-fleurs'], 54: ['scene-fete'], 56: ['forge', 'laboratoire'], 60: ['ecole-foret', 'ville', 'montagne'], 64: ['espace', 'ciel'], 68: ['foret-printemps', 'jardin-fleurs'], 70: ['temple'], 72: ['bibliotheque', 'ecole-foret'], 74: ['ville'], 78: ['potager', 'marche'], 80: ['chateau-brumes', 'foret-nuit', 'bibliotheque'], 82: ['ecole-foret', 'bibliotheque'], 88: ['marche', 'village-champignons'], 97: ['ecole-foret'], 133: ['scene-fete', 'musee'] }
+const E = 'lina noe awa adam mei kenji sofia tom ines malik emma rayan aya hugo priya leo fatou lucas jade ibrahim zoe samuel lucia nathan chloe wei yuki arjun'.split(' '), a = E[k * 2 % 28], b = E[(k * 2 + 1 + 2 * Math.floor(k / 14)) % 28]
+// trois phrases courtes, avec au moins une vraie et une fausse ; la dernière est la plus surprenante (fausse si possible)
+const tri = L.durees.map((s, i) => [s, i]).sort((x, y) => x[0] - y[0]).map(x => x[1]), vr = tri.filter(i => L.reponses[i]), fx = tri.filter(i => !L.reponses[i]), Q = (vr.length && fx.length ? [vr[0], fx[0], ...tri.filter(i => i != vr[0] && i != fx[0])] : tri).slice(0, 3); if (k % 2) [Q[0], Q[1]] = [Q[1], Q[0]]
+const X = 1.02, cote = v => v ? -X : X, ca = -.52, cb = .52
+const manche = (i, n) => { const v = L.reponses[i], s = cote(v), bon = n ? b : a, nul = n ? a : b, cn = n ? ca : cb, cb_ = n ? cb : ca, ens = n == 2, dit = 'q' + (i + 1), d = L.durees[i]
+  const pose = (c, x, z) => ({ va: c, a: [x * .72, z], d: .95 })
+  return [{ regarde: a, vers: 'mascotte' }, { regarde: b, vers: 'mascotte' }, { geste: 'mascotte', nom: choix(['Parle_Question', 'Raconte', 'Parle_Explique'], n), retard: .1 }, { plan: [a, 'mascotte', b], type: n == 1 ? 'taille' : 'moyen', angle: [7, -6, 4][n], avance: .12 },
+    ...(ens ? [{ regarde: a, vers: b, retard: d * .55 }, { regarde: b, vers: a, retard: d * .55 }, { geste: a, nom: 'Reflechir', retard: .3 }, { geste: b, nom: 'Reflechir', retard: .5 }] : [{ geste: bon, nom: 'Reflechir', retard: .4 }]),
+    { dit, a: false, pause: .1 }, ...(ens ? [{ plan: [a, b], type: 'taille', avance: .15 }, { geste: a, nom: 'Idee' }, { attend: .7 }, { geste: b, nom: 'OuiOui' }, { attend: .7 }] : []),
+    { plan: [a, b, 'vrai', 'faux'], type: 'large', haut: .03 }, pose(n == 1 ? b : a, ens ? s - .26 : n ? cote(v) : cote(v), .3), pose(n == 1 ? a : b, ens ? s + .3 : cote(!v), .36), { attend: 1.05 }, { regarde: a, vers: 'mascotte' }, { regarde: b, vers: 'mascotte' }, { attend: .35 },
+    { son: son('etoile-' + (n + 1)) }, { fx: 'halo', sur: v ? 'vrai' : 'faux', y: 1.18, R: 2.2, d: 2.2 }, { mot: v ? 'VRAI !' : 'FAUX !', sur: v ? 'vrai' : 'faux', d: 2, fond: v ? '#cdf5b4' : '#ffc9c2' }, { geste: 'mascotte', nom: 'Saut_De_Joie' },
+    ...(ens ? [{ humeur: [a, b], est: 'joie' }, { geste: a, nom: 'Hourra' }, { geste: b, nom: 'Hourra', retard: .15 }, { plan: [a, b, v ? 'vrai' : 'faux'], type: 'taille', haut: .04, avance: .1 }, { dit: 'oui', a: false, pause: .2 }]
+      : [{ humeur: bon, est: 'joie' }, { geste: bon, nom: choix(['Hourra', 'LeverLesBras', 'SuperHeros'], n) }, { humeur: nul, est: 'surpris' }, { va: 'nuage', a: [cote(!v) * .72, .34, 1.32], d: .55, retard: .25 }, { attend: .75 },
+        { plan: [nul, 'nuage'], type: 'taille', haut: .05, avance: .12 }, { fx: 'poussiere', sur: nul, R: .5, h: 1, n: 70, d: 1.7, couleur: '#6fc4ff' }, { son: effet('pluie'), v: .35 }, { geste: nul, nom: n ? 'JaiPeur' : 'Surpris' }, { attend: 1.45 }, { humeur: nul, est: 'content' }, { va: 'nuage', a: [n ? 3.4 : -3.4, -.3, 1.7], d: 1 },
+        { va: a, a: [ca, .2], d: .9 }, { va: b, a: [cb, .2], d: .9 }, { attend: .35 }])] }
+export default {
+  titre: L.titre, voix: `${COURTS}/${L.num}`, musique: musique(choix(['course', 'conte', 'foret', 'monde'])), volume: .3, qui: { Voix: '-' },
+  scenes: [{
+    decor: decor(choix(D[L.chap] || ['foret-printemps', 'ecole-foret']), .6), debut: .1, fondu: .01, fin: .2,
+    persos: { [a]: eleve(a, [-2.3, .25]), [b]: eleve(b, [2.3, .25]), mascotte: carte(L.mascotte, .82, [0, -.2]), vrai: objet('pancarte', [-X, -.35], { texte: 'VRAI', fond: '#1f8a3f', ry: 8 }), faux: objet('pancarte', [X, -.35], { texte: 'FAUX', fond: '#c92f25', ry: -8 }), nuage: { ...chose('vilain-nuage', .42, [3.4, -.3, 1.7]), dodo: 2 }, cadeau: { ...chose('boite-surprise', .42, [0, .5]), taille: 0 } },
+    script: [{ titre: L.titre.replace(/ (?=[?!:])/g, '\u00a0'), petit: 'Vrai ou faux ?', d: 2.6 }, { plan: [a, 'mascotte', b], type: 'moyen', zoom: .92, avance: .12 }, { va: a, a: [ca, .2], d: 1.7 }, { va: b, a: [cb, .2], d: 1.8 }, { geste: 'mascotte', nom: 'Coucou', retard: .3 }, { attend: 1.5 }, { dit: 'question', a: false, pause: .15 },
+      ...Q.flatMap(manche),
+      { va: a, a: [-.55, .25], d: .9 }, { va: b, a: [.55, .25], d: .9 }, { plan: [[-.55, .25], [.55, .25]], type: 'moyen', avance: .12, haut: .05 }, { taille: 'cadeau', a: 1, d: .35, retard: .5 }, { son: son('or'), retard: .5 }, { fx: 'coeur', sur: 'cadeau', d: 1.4, R: 1.3, y: .4, retard: .6 }, { fx: 'poussiere', sur: 'cadeau', R: 1.8, h: 1.3, n: 90, d: 4, retard: .6 }, { regarde: a, vers: 'cadeau', retard: .4 }, { regarde: b, vers: 'cadeau', retard: .4 }, { attend: 1 }, { geste: a, nom: 'Applaudir' }, { geste: b, nom: 'Hourra' }, { geste: 'mascotte', nom: 'Saut_De_Joie' }, { regarde: a, vers: b, retard: .6 }, { regarde: b, vers: a, retard: .6 }, { dit: 'fin' + k % 3, a: false, pause: .1 }, { titre: 'Et toi, tu savais ?', petit: "L'école de Riko", d: 1.8 }, { attend: 1.6 }],
+  }],
+}

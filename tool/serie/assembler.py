@@ -132,6 +132,20 @@ for i,(s,num,titre,dec,acc,pb,lina,res) in enumerate(brut):
     PS+=[dict(nom=c['nom'],role=f"carte animal : {c['animal']}",glb=slug(c['nom']) in GLB_PRETS),dict(nom=v['nom'],role=f"carte Végéfruité : {v['animal']}",glb=slug(v['nom']) in GLB_PRETS)]
     neuf=sum(len(r['texte']) for r in S if 'existe' not in r and 'commune' not in r)
     E.append(dict(id=f's{s:02d}e{ep:02d}',n=i+1,saison=s,episode=ep,titre=titre,element=elt,resume=f'{acc} {pb}',fin=res,lecon=dict(num=num,titre=a['titre'].replace("'","’"),matiere=MATIERE[m],objectif=a['apprendre'].replace("'","’"),**({'reprise':True} if reprise else {})),decor=dict(nom=dn,fichier=df),cartes=dict(animal=c['nom'],vege=v['nom'],pouvoir=c['pouvoir']),personnages=PS,script=S,storyboard=P,duree=sum(p['s'] for p in P),aEnregistrer=neuf))
+# les épisodes déjà mis en scène (episodes/*.mjs) : le vrai script et les vraies scènes remplacent l'ébauche
+FAITS=lis(ICI+'/realises.json')
+for e in E:
+    if e['id'] not in FAITS: continue
+    f=FAITS[e['id']]; D=lis(f"{ICI}/dialogues/{e['id']}.json"); qui={k:(n,t) for n,L in D.items() if isinstance(L,dict) for k,t in L.items()}
+    ordre=re.findall(r"dit: '(\w+)'",open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read()); blocs=open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read().split('persos: {')[1:]
+    n=len(f['scenes']); assert set(ordre)==set(qui),(e['id'],set(qui)^set(ordre)); assert len(blocs)==n,(e['id'],len(blocs))
+    S=[];P=[]
+    for i,b in enumerate(blocs):
+        ids=re.findall(r"dit: '(\w+)'",b); seq=1+i*3//n; a=len(S)
+        S+=[dict(seq=seq,qui=qui[k][0],texte=re.sub(r'\[[^\]]*\] ?','',qui[k][1]).replace("'",'’'),enregistre=True) for k in ids]
+        P.append(dict(seq=seq,cadre=f'Scène {i+1}',qui=list(dict.fromkeys(r['qui'] for r in S[a:] if r['qui']!='Narrateur')),geste='Marche, parle avec les mains',action=f['scenes'][i],son='Piano et accordéon doux',repliques=list(range(a,len(S))),s=round(sum(len(r['texte'])/CPS+.5 for r in S[a:])+2)))
+    noms=list(dict.fromkeys(r['qui'] for r in S if r['qui']!='Narrateur'))
+    e.update(resume=f['resume'],fin=f['fin'],decor=dict(nom=f['decor'][0],fichier=f['decor'][1]),script=S,storyboard=P,duree=sum(x['s'] for x in P),aEnregistrer=0,filme=True,personnages=[dict(nom=x,role='élève' if x in('Lina','Noé') else 'professeur' if x in PROF.values() else 'personnage',glb=x!='Solène') for x in noms])
 if __name__=='__main__':
     dest=sys.argv[1]; os.makedirs(dest,exist_ok=True)
     com=sum(len(t) for _,t in communes)

@@ -7,6 +7,7 @@
 //   { geste: 'lina', nom, v, d }  { regarde: 'lina', vers: 'noe' | [x, z] | degrés }  { humeur: 'lina', est: 'joie' }
 //   { plan: ['lina', 'noe'], type: 'gros|taille|moyen|large|tresLarge', angle, haut, avance, tourne, suit }
 //   { attend: 1 }  { son: fichier, v }  { fx: type, d, sur, … }  { taille: 'roi', a: 0.3, d: 1 }  { gris: 1, d: 2 }
+//   { chante: 'texte', mots: [[mot, début, fin]], par: ['lina'] }  { defile: [[rôle, nom]], d: 12 }   (génériques)
 //   { mot: 'Vivant !', sur: 'lina', d: 2 }  { panneau: [...], }  { coche: 0, ok: true }  { finPanneau: true }  { titre, petit, d }  { tremble: .03, d }  { eclat: true }
 import { createServer } from 'http'; import { existsSync, readFileSync, mkdtempSync, rmSync, writeFileSync } from 'fs'; import { createRequire } from 'module'
 import { resolve, dirname, join } from 'path'; import { fileURLToPath, pathToFileURL } from 'url'; import { spawn, execFileSync } from 'child_process'; import { tmpdir } from 'os'
@@ -26,6 +27,8 @@ for (const p of S.scenes) {
       if (!a.avec) t = T + d + (a.pause ?? .3); fin = Math.max(fin, T + d) }
     else if (k == 'va') { const c = P[a.va].chemin, q = c.at(-1), d = a.d ?? Math.hypot(a.a[0] - q[1], a.a[1] - q[2]) / .62, T = Math.max(t + (a.retard || 0), q[0]); if (T > q[0]) c.push([T, ...q.slice(1)]); c.push([T + d, ...a.a]); fin = Math.max(fin, a.dehors ? 0 : T + d); if (a.attend) t = T + d }
     else if (k == 'attend') t += a.attend
+    else if (k == 'chante') { const m = a.mots, T = t + (a.retard || 0), d = m.at(-1)[2] + .1, env = Array.from({ length: Math.ceil(d * F) }, (_, i) => m.some(q => i / F >= q[1] && i / F < q[2]) ? .5 + .35 * Math.abs(Math.sin(i * 1.1)) : 0); for (const par of a.par || ['-']) p.voix.push({ par, t: T, d, env, mots: m, texte: a.chante }) }   // la chanson est dans la musique : ici, seulement les bouches et les paroles
+    else if (k == 'defile') p.defile = { lignes: a.defile, t0: t, d: a.d }
     else if (k == 'plan') p.cadres.push({ ...a, sur: a.plan, t0: t + (a.retard || 0) })
     else if (k == 'geste') P[a.geste].gestes.push([t + (a.retard || 0), a.nom, a.v || 1, a.d])
     else if (k == 'regarde') P[a.regarde].regards.push([t + (a.retard || 0), a.vers])
@@ -71,7 +74,8 @@ try {
     writeFileSync(join(dos, 'l.txt'), bouts.map(f => `file '${f}'`).join('\n'))
     const en = ['-f', 'concat', '-safe', '0', '-i', join(dos, 'l.txt'), '-stream_loop', '-1', '-i', S.musique]; for (const x of son) en.push('-i', x.f)
     const f = son.map((x, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,volume=${x.v}${x.echo ? ',aecho=0.8:0.7:90|180:0.35|0.2' : ''},adelay=${Math.round(x.t * 1000)}:all=1[s${i}]`), V = son.map((x, i) => x.voix ? `[s${i}]` : '').join(''), E = son.map((x, i) => x.voix ? '' : `[s${i}]`).join(''), nv = son.filter(x => x.voix).length, ne = son.length - nv
-    f.push(`${V}amix=inputs=${nv}:normalize=0:duration=longest,apad,atrim=0:${D},asplit[v1][v2]`, `[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${S.volume ?? .3},atrim=0:${D},afade=t=out:st=${D - 2}:d=2[m]`, '[m][v2]sidechaincompress=threshold=0.03:ratio=5:attack=80:release=600[md]', `[v1][md]${E}amix=inputs=${2 + ne}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]`)
+if (!nv) f.push(`[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${S.volume ?? 1},atrim=0:${D}[m]`, `[m]${E}amix=inputs=${1 + ne}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]`)
+    else f.push(`${V}amix=inputs=${nv}:normalize=0:duration=longest,apad,atrim=0:${D},asplit[v1][v2]`, `[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${S.volume ?? .3},atrim=0:${D},afade=t=out:st=${D - 2}:d=2[m]`, '[m][v2]sidechaincompress=threshold=0.03:ratio=5:attack=80:release=600[md]', `[v1][md]${E}amix=inputs=${2 + ne}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]`)
     execFileSync('ffmpeg', ['-v', 'error', '-y', ...en, '-filter_complex', f.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', D.toFixed(3), so], { stdio: 'inherit' })
   }
 } finally { await Promise.all(nav.map(b => b.close())); srv.close(); rmSync(dos, { recursive: true, force: true }) }
