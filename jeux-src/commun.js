@@ -297,7 +297,7 @@ export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
 export function tempsLisse(plafond = 0.05) {
   let avant = null, moyenne = 1 / 60, reste = 0;
   return (t) => {
-    const brut = avant === null || t - avant > 400 ? 1 / 60 : Math.max(0, (t - avant) / 1000);
+    const brut = avant === null ? 1 / 60 : t - avant > 400 ? plafond : Math.max(0, (t - avant) / 1000); // très lent ou retour de veille : un pas entier
     if (avant === null || t - avant > 400) { moyenne = brut; reste = 0; }
     avant = t; moyenne += (brut - moyenne) * 0.15; reste += brut;
     const dt = Math.min(plafond, Math.max(0.001, moyenne + (reste - moyenne) * 0.2));
