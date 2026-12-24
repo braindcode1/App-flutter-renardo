@@ -16,7 +16,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
@@ -67,11 +67,15 @@ jobs:
           PROPS
 
       - name: APK de test
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
           mkdir -p dist
           flutter build apk --release --flavor internet --build-number=${{ github.run_number }}
           cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
-          python3 tool/videos-hors-ligne.py
+          # copies allégées des vidéos ; les nouvelles sont compressées puis rangées dans la version « videos-legeres » (tool/COMPRESSION.md)
+          python3 tool/videos-hors-ligne.py ${{ github.ref == 'refs/heads/main' && '--envoyer' || '' }}
           # téléphones 64 bits seulement : 37 Mo de moins, l'APK reste assez léger pour être envoyé
           flutter build apk --release --flavor horsligne --target-platform android-arm64 --build-number=${{ github.run_number }}
           cp build/app/outputs/flutter-apk/app-horsligne-release.apk dist/renardeau-sans-internet.apk
