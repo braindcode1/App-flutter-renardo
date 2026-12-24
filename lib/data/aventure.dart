@@ -3,6 +3,7 @@ import 'dart:convert';
 import '../jeux/catalogue.dart';
 import 'contenu.dart';
 import 'devoirs.dart';
+import 'familles.dart';
 import 'kits.dart';
 import 'progres.dart';
 import 'revisions.dart';
@@ -165,6 +166,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
     'prenom': progres.surnom,
     'etoiles': progres.total,
     'cadeaux': progres.cadeauxDevoirs((e.sac['devoirs'] as int?) ?? 0),
+    // le jeu des cartes est fini : tous les objets lui sont offerts
+    'fin': progres.finVue,
     // ses propres jeux, à poser en panneaux dans le décor de son île
     'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
     'jeux': jeuxAventure(contenu, progres),

@@ -24,71 +24,44 @@ IconData iconeDevoir(FamilleDevoir f) => switch (f) {
     };
 Color couleurDevoir(FamilleDevoir f) => _cadre(f).$1;
 
-/// La carte gagnée avec un devoir : une plante, un objet, ou un trésor du jeu des cinq éléments. [gagnee] : sinon,
-/// l'ombre de la carte, avec un cadenas.
+/// La carte gagnée avec un devoir : une plante, un objet, ou un trésor du jeu des cinq éléments, dans le même cadre que
+/// les autres cartes de sa leçon. [gagnee] : sinon, l'ombre de la carte, avec un cadenas.
 class RectoDevoir extends StatelessWidget {
-  const RectoDevoir(this.carte, {super.key, this.gagnee = true});
-  final CarteDevoir carte;
+  const RectoDevoir(this.famille, {super.key, this.gagnee = true, this.toujours = false});
+
+  /// La famille de sa leçon : elle donne le professeur, le métal et les forces.
+  final FamilleCartes famille;
   final bool gagnee;
+
+  /// En or même sans étoiles (les règles du jeu).
+  final bool toujours;
 
   @override
   Widget build(BuildContext context) {
+    final f = famille, carte = f.nature!, prof = f.animal!.prof;
     final (c, clair, sombre) = _cadre(carte.famille);
-    Widget image = Image.asset(carte.image, fit: BoxFit.cover, width: double.infinity, height: double.infinity, excludeFromSemantics: true, errorBuilder: (_, _, _) => Center(child: Icon(iconeDevoir(carte.famille), size: 130, color: c)));
-    if (!gagnee) image = ColorFiltered(colorFilter: ColorFilter.mode(sombre.withValues(alpha: .82), BlendMode.srcATop), child: image);
+    final metal = Metal.desEtoiles(f.etoiles) ?? (toujours ? Metal.or : Metal.bronze), forces = CarteDuel.nature(f, metal, const {}).forces;
+    Widget image = Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.2), width: double.infinity, height: double.infinity, excludeFromSemantics: true, errorBuilder: (_, _, _) => Center(child: Icon(iconeDevoir(carte.famille), size: 130, color: c)));
+    if (!gagnee) image = Stack(fit: StackFit.expand, children: [ColorFiltered(colorFilter: ColorFilter.mode(sombre.withValues(alpha: .82), BlendMode.srcATop), child: image), const Center(child: Icon(Icons.lock_rounded, size: 84, color: Colors.white))]);
     return Semantics(
       label: gagnee ? 'Carte ${carte.nom}. ${carte.savais}' : 'Carte à gagner avec un devoir',
       child: ExcludeSemantics(
-        child: ALEchelle(
-          child: Container(
-            padding: const EdgeInsets.all(11),
-            decoration: BoxDecoration(borderRadius: BorderRadius.circular(26), gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [c, clair, c, sombre, c, clair, c], stops: const [0, .16, .34, .5, .66, .84, 1])),
-            child: Container(
-              padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
-              decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(17)),
-              child: Column(children: [
-                SizedBox(height: 48, child: Center(child: FittedBox(child: Text(gagnee ? carte.nom : 'Mystère…', style: titreCarte.copyWith(fontSize: 29, color: sombre))))),
-                const SizedBox(height: 4),
-                Expanded(
-                  child: Container(
-                    clipBehavior: Clip.antiAlias,
-                    decoration: BoxDecoration(color: clair, borderRadius: BorderRadius.circular(16), border: Border.all(color: c, width: 3)),
-                    child: Stack(fit: StackFit.expand, children: [
-                      image,
-                      if (!gagnee) const Center(child: Icon(Icons.lock_rounded, size: 84, color: Colors.white)),
-                      Positioned(
-                        left: 7,
-                        bottom: 7,
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
-                          decoration: BoxDecoration(color: Colors.white.withValues(alpha: .92), borderRadius: BorderRadius.circular(14)),
-                          child: Row(mainAxisSize: MainAxisSize.min, children: [
-                            Icon(iconeDevoir(carte.famille), size: 18, color: c),
-                            const SizedBox(width: 4),
-                            ConstrainedBox(constraints: const BoxConstraints(maxWidth: 215), child: Text(gagnee ? carte.rayon : carte.famille.nom, maxLines: 1, overflow: TextOverflow.ellipsis, style: texteCarte.copyWith(fontSize: 14))),
-                          ]),
-                        ),
-                      ),
-                    ]),
-                  ),
-                ),
-                if (carte.latin.isNotEmpty && gagnee) SizedBox(height: 22, child: FittedBox(child: Text(carte.latin, style: texteCarte.copyWith(fontSize: 14, fontStyle: FontStyle.italic, color: sombre)))),
-                const SizedBox(height: 4),
-                SizedBox(
-                  height: 74,
-                  child: Container(
-                    width: double.infinity,
-                    alignment: Alignment.center,
-                    padding: const EdgeInsets.symmetric(horizontal: 9),
-                    decoration: BoxDecoration(color: clair, borderRadius: BorderRadius.circular(14)),
-                    child: Text(gagnee ? carte.savais : 'Fais le devoir n° ${carte.num} pour la gagner.', textAlign: TextAlign.center, maxLines: 4, overflow: TextOverflow.ellipsis, style: texteCarte.copyWith(fontSize: 15.5, height: 1.15)),
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text('L\'école de Riko · Devoir ${carte.num}', style: texteCarte.copyWith(fontSize: 12.5, color: sombre)),
-              ]),
-            ),
-          ),
+        child: CadreCarte(
+          metal: metal,
+          couleur: c,
+          clair: clair,
+          numero: '${carte.num}',
+          nom: gagnee ? carte.nom : 'Mystère…',
+          pastille: EtoilesCarte(metal),
+          scene: image,
+          prof: prof,
+          ruban: nomDuProf(prof),
+          genre: !gagnee ? carte.famille.gain : carte.latin.isEmpty ? '${carte.rayon} · ${f.matiere.titre}' : '${carte.latin} · ${carte.rayon}',
+          icone: iconeDevoir(carte.famille),
+          pouvoir: gagnee ? carte.pouvoir : 'À gagner',
+          effet: gagnee ? carte.savais : 'Fais le devoir n° ${carte.num} pour la gagner.',
+          forces: [for (final x in Force.values) (x.nom, !gagnee ? '?' : switch (x) { Force.savoir => forces.$1, Force.courage => forces.$2, Force.vitesse => forces.$3 }, x.couleur)],
+          pied: 'Devoir ${carte.num} · ${f.lecon.titre}',
         ),
       ),
     );

@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '../..'), S = process.argv[2], esbuild = require(R + '/jeux-src/node_modules/esbuild');
 const L = { foret: 'kart-foret', feu: 'kart-feu', eau: 'kart-eau', vent: 'kart-vent', nuage: 'kart-nuage' };
-for (const n of ['arc-ballons', 'fontaine', 'tribune', 'tunnel-tronc', 'maison-citrouille', 'carrousel', 'phare', 'dragon-bois', 'fusee-jeu', 'grande-roue', 'chateau']) L[n] = n;
+for (const n of ['arc-ballons', 'fontaine', 'tribune', 'tunnel-tronc', 'maison-citrouille', 'carrousel', 'phare', 'dragon-bois', 'fusee-jeu', 'grande-roue', 'chateau', 'boite-surprise', 'montgolfiere', 'moulin', 'pierre-runes', 'arbre-livre', 'lanterne']) L[n] = n;
 const src = `import * as THREE from 'three';import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(832,832);r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;r.toneMapping=THREE.ACESFilmicToneMapping;r.toneMappingExposure=1.15;const env=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
 window.photo=async(f)=>{const g=(await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('/m/'+f)).scene,s=new THREE.Scene();s.environment=env;s.environmentIntensity=.55;

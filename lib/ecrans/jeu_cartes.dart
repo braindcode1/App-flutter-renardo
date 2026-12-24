@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
-import '../data/devoirs.dart';
+
 import '../data/familles.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
@@ -15,6 +15,7 @@ import '../widgets/carte_devoir.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/carte_ultra.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/fin_du_jeu.dart';
 import '../widgets/perfect.dart';
 import '../widgets/sons.dart';
 import '../widgets/voix.dart';
@@ -52,6 +53,10 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
           builder: (context, _) {
             final toutes = FamilleCartes.toutes(Album(widget.contenu, widget.progres));
             final reunies = toutes.where((f) => f.complete).length;
+            // les cartes magiques les plus avancées d'abord
+            final magies = CarteMagique.toutes(Album(widget.contenu, widget.progres), toutes);
+            final rang = {for (final (i, m) in magies.indexed) m: m.gagnee ? -1.0 : 1 - m.reunies / m.total + i / 1000};
+            magies.sort((a, b) => rang[a]!.compareTo(rang[b]!));
             final liste = [for (final f in toutes) if (element == null || f.element == element) f];
             // les familles réunies d'abord, puis les plus avancées
             final ordre = {for (final (i, f) in liste.indexed) f: i};
@@ -66,6 +71,36 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   const SizedBox(height: 12),
                   GrosBouton(key: const Key('regles-cartes'), texte: 'Comment on joue ?', icone: Icons.school_rounded, couleur: ElementCarte.air.couleur, hauteur: 60, onTap: () => Navigator.of(context).push(_page(ReglesCartes(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 18),
+                  Text('Mes cartes magiques', style: _titre.copyWith(fontSize: 26)),
+                  Row(children: [
+                    Expanded(child: Text('${magies.where((m) => m.gagnee).length} sur ${magies.length}. Réunis toutes les familles d\'une matière !', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15))),
+                    BoutonInfo(key: const Key('info-magie'), clips: const ['cartes-magique'], couleur: ElementCarte.air.couleur),
+                  ]),
+                  const SizedBox(height: 10),
+                  SizedBox(
+                    height: 224,
+                    child: ListView.separated(
+                      scrollDirection: Axis.horizontal,
+                      itemCount: magies.length,
+                      separatorBuilder: (_, _) => const SizedBox(width: 12),
+                      itemBuilder: (context, i) => GestureDetector(
+                        key: Key('magie-${magies[i].id}'),
+                        onTap: () => voirCarteMagique(context, magies[i]),
+                        child: AspectRatio(aspectRatio: tailleCarte.aspectRatio, child: magies[i].gagnee ? CarteRelief(vivante: false, enfant: (p, t) => CarteMagie(magies[i], penche: p, t: t)) : MagieCachee(magies[i])),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  ListTile(
+                    key: const Key('carte-supreme'),
+                    tileColor: const Color(0x33FFFFFF),
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: const BorderSide(color: Couleurs.or, width: 2)),
+                    leading: Icon(widget.progres.finVue ? Icons.emoji_events_rounded : Icons.lock_rounded, color: Couleurs.or, size: 34),
+                    title: Text('La carte suprême', style: _titre.copyWith(fontSize: 19)),
+                    subtitle: Text(widget.progres.finVue ? 'Touche pour revoir la fin du jeu.' : 'Réunis les ${magies.length} cartes magiques : Riko se transforme !', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+                    onTap: () => widget.progres.finVue ? FeteFinale.montrer(context, FinDuJeu(magies)) : unawaited(Voix.instance.direClip('cartes-supreme')),
+                  ),
+                  const SizedBox(height: 22),
                   Text('Mes familles', style: _titre.copyWith(fontSize: 26)),
                   Text('$reunies sur ${toutes.length} réunies. Une famille réunie fait apparaître la carte $nomUltra.', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15)),
                   const SizedBox(height: 10),
@@ -150,6 +185,43 @@ class UltraCachee extends StatelessWidget {
   }
 }
 
+/// Une carte magique pas encore gagnée : son ombre, et les familles qu'il reste à réunir.
+class MagieCachee extends StatelessWidget {
+  const MagieCachee(this.carte, {super.key});
+  final CarteMagique carte;
+  @override
+  Widget build(BuildContext context) {
+    final e = carte.element;
+    return Semantics(
+      label: 'Carte magique de la matière ${carte.matiere.titre}, ${carte.reunies} familles sur ${carte.total}',
+      child: ExcludeSemantics(
+        child: ALEchelle(
+          child: Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(borderRadius: BorderRadius.circular(28), border: Border.all(color: Couleurs.or, width: 5), gradient: RadialGradient(colors: [e.couleur, e.sombre])),
+            child: Column(children: [
+              Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [Icon(e.icone, color: e.clair, size: 36), const Icon(Icons.lock_rounded, color: Colors.white70, size: 34)]),
+              Expanded(child: FittedBox(child: ColorFiltered(colorFilter: ColorFilter.mode(e.sombre.withValues(alpha: .85), BlendMode.srcIn), child: const Icon(Icons.auto_fix_high_rounded, size: 190)))),
+              SizedBox(height: 62, child: Center(child: Text(carte.matiere.titre, maxLines: 2, textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 26, color: Colors.white)))),
+              const SizedBox(height: 8),
+              ClipRRect(borderRadius: BorderRadius.circular(9), child: LinearProgressIndicator(value: carte.reunies / carte.total, minHeight: 16, color: Couleurs.or, backgroundColor: Colors.black38)),
+              const SizedBox(height: 6),
+              SizedBox(height: 30, child: FittedBox(child: Text('${carte.reunies} sur ${carte.total} familles', style: titreCarte.copyWith(fontSize: 22, color: const Color(0xFFFFE28A))))),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// La carte magique en grand.
+Future<void> voirCarteMagique(BuildContext context, CarteMagique m) => _grande(
+      context,
+      SizedBox(width: 290, child: m.gagnee ? CarteRelief(aura: m.element, enfant: (p, t) => CarteMagie(m, penche: p, t: t)) : MagieCachee(m)),
+      info: BoutonInfo(clips: [m.gagnee ? 'cartes-voici-magique' : 'cartes-magique', 'cartes-${m.element.name}'], couleur: m.element.couleur),
+    );
+
 /// Une famille : la carte réunie (ou son ombre), ses cinq cartes, et ce qu'il reste à faire.
 class EcranFamille extends StatelessWidget {
   const EcranFamille({super.key, required this.lecon, required this.contenu, required this.progres});
@@ -217,7 +289,7 @@ class EcranFamille extends StatelessWidget {
       case Membre.vege:
         unawaited(voirCarte(context, progres, f.vege!, metal));
       case Membre.nature:
-        unawaited(voirCarteDevoir(context, f.nature!, f.element));
+        unawaited(voirCarteDevoir(context, f));
       case Membre.pays:
         unawaited(_grande(context, CarteARetourner(recto: RectoPays(f.pays!), verso: VersoPays(f.pays!), mystere: VersoPays(f.pays!), eclat: Couleurs.or)));
       case Membre.element:
@@ -238,15 +310,18 @@ Future<void> _grande(BuildContext context, Widget carte, {Widget? info}) => show
     );
 
 /// La carte d'un devoir en grand : son dos dit tout, et le professeur l'explique.
-Future<void> voirCarteDevoir(BuildContext context, CarteDevoir c, ElementCarte e) => _grande(
+Future<void> voirCarteDevoir(BuildContext context, FamilleCartes f) {
+  final c = f.nature!, e = f.element;
+  return _grande(
       context,
-      CarteARetourner(recto: RectoDevoir(c), verso: VersoDevoir(c, element: e), mystere: const VersoCarte(), eclat: couleurDevoir(c.famille)),
+      CarteARetourner(recto: RectoDevoir(f), verso: VersoDevoir(c, element: e), mystere: const VersoCarte(), eclat: couleurDevoir(c.famille)),
       info: Column(children: [
         const Text('Touche la carte pour la retourner', textAlign: TextAlign.center, style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
         const SizedBox(height: 10),
         BoutonInfo(key: const Key('info-devoir'), clips: [c.famille.nature ? 'cartes-nature' : 'cartes-materiel', 'cartes-${e.name}', 'cartes-effet-${c.effet}'], couleur: couleurDevoir(c.famille)),
       ]),
     );
+}
 
 /// Le bouton « i » d'une carte : le professeur explique ses règles et son pouvoir.
 class BoutonInfo extends StatelessWidget {
@@ -284,6 +359,7 @@ const reglesCartes = [
   RegleCarte('cartes-trois-points', 'Gagner', 'Le premier à trois points gagne le duel.'),
   RegleCarte('cartes-perfect', 'Perfect !', 'Toute la famille est réunie ? Perfect ! Les cinq cartes fusionnent.'),
   RegleCarte('cartes-ultra', nomUltra, 'Et voici la carte la plus forte : la carte Ultra Instinct !'),
+  RegleCarte('cartes-magique', 'La carte magique', 'Réunis toutes les familles d\'une matière, et tu gagnes sa carte magique ! Une fois par duel, elle ajoute trente points.'),
 ];
 
 /// Le tutoriel : une règle par page, dite par le professeur et montrée avec de vraies cartes.
@@ -398,6 +474,7 @@ class _ReglesCartesState extends State<ReglesCartes> {
             const Entree(ordre: 11, echelle: 0, child: Icon(Icons.auto_awesome_rounded, color: Color(0xFFFFE28A), size: 90)),
           ]),
         ),
+      'cartes-magique' => SizedBox(width: carte(1, 1, 70), child: CarteRelief(aura: f.element, enfant: (p, t) => CarteMagie(CarteMagique(f.matiere, [f]), penche: p, t: t))),
       _ => SizedBox(width: carte(1, 1, 70), child: CarteRelief(aura: f.element, enfant: (p, t) => CarteUltra(f, penche: p, t: t))),
     };
   }
@@ -469,6 +546,9 @@ class _EcranDuelState extends State<EcranDuel> {
   int? resultat;
   CarteDuel? face;
 
+  /// La carte magique est posée pour cette manche.
+  bool magie = false;
+
   @override
   void initState() {
     super.initState();
@@ -493,7 +573,8 @@ class _EcranDuelState extends State<EcranDuel> {
 
   void _jouer(Force f) {
     final c = choisie!, contre = duel.enFace;
-    final r = duel.jouer(c, f);
+    magie = magie && duel.magiePrete;
+    final r = duel.jouer(c, f, avecMagie: magie);
     setState(() {
       force = f;
       face = contre;
@@ -508,6 +589,7 @@ class _EcranDuelState extends State<EcranDuel> {
     setState(() {
       if (duel.finie) duel = Duel(Album(widget.contenu, widget.progres), hasard: widget.hasard);
       choisie = face = null;
+      magie = false;
       force = null;
       resultat = null;
     });
@@ -577,6 +659,20 @@ class _EcranDuelState extends State<EcranDuel> {
     return Column(children: [
       Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(c.element.icone, color: c.element.clair), const SizedBox(width: 6), Flexible(child: Text('Élément ${c.element.nom}${c.aidee ? ' · animal ami +10' : ''}', style: _titre.copyWith(fontSize: 17, color: c.element.clair)))]),
       Text(effetsDuel[c.effet]!, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14.5)),
+      if (duel.magiePrete)
+        Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: FilledButton.icon(
+            key: const Key('jouer-magie'),
+            style: FilledButton.styleFrom(backgroundColor: magie ? Couleurs.or : Colors.white24, foregroundColor: magie ? Couleurs.encre : Colors.white, side: const BorderSide(color: Couleurs.or, width: 2)),
+            onPressed: () {
+              setState(() => magie = !magie);
+              if (magie) unawaited(Sons.jouer('son-etoile-3'));
+            },
+            icon: Icon(magie ? Icons.check_circle_rounded : Icons.auto_fix_high_rounded, size: 22),
+            label: Text('Carte magique +${Duel.magie}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
+          ),
+        ),
       const SizedBox(height: 8),
       Row(children: [
         for (final f in Force.values)
@@ -600,7 +696,7 @@ class _EcranDuelState extends State<EcranDuel> {
   }
 
   Widget _fin() {
-    final c = choisie!, r = resultat!, f = force!, a = c.contre(face!, f), b = face!.contre(c, f);
+    final c = choisie!, r = resultat!, f = force!, a = c.contre(face!, f) + (magie ? Duel.magie : 0), b = face!.contre(c, f);
     final texte = r > 0 ? 'Manche gagnée !' : r == 0 ? 'Égalité ! On continue.' : 'Riko gagne cette manche.';
     final pourquoi = c.element.bat(face!.element) ? '${c.element.avecArticle} est plus fort${c.element == ElementCarte.eau || c.element == ElementCarte.terre ? 'e' : ''} : +20 pour toi !' : face!.element.bat(c.element) ? '${face!.element.avecArticle} donne +20 à Riko.' : null;
     return Column(children: [

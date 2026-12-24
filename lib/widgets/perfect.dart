@@ -12,6 +12,7 @@ import '../data/progres.dart';
 import 'anim.dart';
 import 'carte_collection.dart';
 import 'carte_ultra.dart';
+import 'fin_du_jeu.dart';
 import 'sons.dart';
 import 'voix.dart';
 
@@ -19,8 +20,11 @@ import 'voix.dart';
 /// arrivent, tournent en ronde, s'envolent en spirale vers le centre et fusionnent ; un éclair, le mot « PERFECT ! »,
 /// puis la carte la plus forte apparaît en tournoyant dans son aura. Toucher l'écran va droit à la fin.
 class Perfect extends StatefulWidget {
-  const Perfect(this.famille, {super.key});
+  const Perfect(this.famille, {super.key, this.magique});
   final FamilleCartes famille;
+
+  /// La fête d'une matière entière : ses cartes les plus fortes fusionnent en une carte magique.
+  final CarteMagique? magique;
 
   /// Fête chaque famille réunie que l'enfant n'a pas encore vue. À appeler après une leçon, un devoir ou un jeu.
   static Future<void> feter(BuildContext context, Contenu contenu, Progres progres, {int? lecon}) async {
@@ -33,10 +37,22 @@ class Perfect extends StatefulWidget {
       if (!context.mounted) return;
       await montrer(context, f);
       if (!context.mounted) return;
+      final m = f.matiere;
+      if (progres.magiesVues.contains(m.id) || !objetsMagiques.containsKey(m.id)) continue;
+      final magie = CarteMagique.toutes(album, [for (final x in FamilleCartes.toutes(album)) if (x.matiere.id == m.id) x]).single;
+      if (!magie.gagnee) continue;
+      await progres.voirMagie(m.id);
+      if (!context.mounted) return;
+      await montrerMagie(context, magie);
+      if (!context.mounted) return;
+      await FeteFinale.feter(context, FinDuJeu.de(album), progres);
+      if (!context.mounted) return;
     }
   }
 
-  static Future<void> montrer(BuildContext context, FamilleCartes f) => Navigator.of(context).push(PageRouteBuilder<void>(opaque: false, transitionDuration: const Duration(milliseconds: 250), pageBuilder: (_, _, _) => Perfect(f), transitionsBuilder: (_, a, _, w) => FadeTransition(opacity: a, child: w)));
+  static Future<void> montrer(BuildContext context, FamilleCartes f) => _ouvrir(context, Perfect(f));
+  static Future<void> montrerMagie(BuildContext context, CarteMagique m) => _ouvrir(context, Perfect(m.familles.first, magique: m));
+  static Future<void> _ouvrir(BuildContext context, Perfect fete) => Navigator.of(context).push(PageRouteBuilder<void>(opaque: false, transitionDuration: const Duration(milliseconds: 250), pageBuilder: (_, _, _) => fete, transitionsBuilder: (_, a, _, w) => FadeTransition(opacity: a, child: w)));
 
   @override
   State<Perfect> createState() => _PerfectState();
@@ -47,6 +63,10 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
   static const _pas = .28, _ronde = 2.0, _fusion = 3.9, _eclair = 5.2, _mot = 5.3, _carte = 6.6, _total = 9.0;
   late final _temps = AnimationController(vsync: this, duration: Duration(milliseconds: (_total * 1000).round()));
   FamilleCartes get f => widget.famille;
+  CarteMagique? get magie => widget.magique;
+
+  /// Les cartes qui tournent : la famille, ou les cartes les plus fortes de la matière.
+  late final _cartes = magie == null ? [for (final m in Membre.values) CarteDeFamille(f, m, toujours: true)] : [for (final x in magie!.familles.take(5)) CarteUltra(x)];
   bool _parti = false;
   int _joue = 0;
   static const _sons = [(.05, 'son-rideau'), (.1, 'son-etoile-1'), (.4, 'son-etoile-2'), (.7, 'son-etoile-3'), (1.0, 'son-etoile-1'), (1.25, 'son-etoile-2'), (_fusion, 'son-monde'), (_eclair - .05, 'son-or'), (_carte, 'son-carte'), (_carte + .8, 'son-or')];
@@ -59,7 +79,7 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
     super.didChangeDependencies();
     if (_parti) return;
     _parti = true;
-    unawaited(Voix.instance.direSuite(['cartes-reunie', 'cartes-cri', 'cartes-voici-ultra']));
+    unawaited(Voix.instance.direSuite(magie == null ? const ['cartes-reunie', 'cartes-cri', 'cartes-voici-ultra'] : const ['cartes-cri', 'cartes-voici-magique']));
     if (!Anim.permises(context)) {
       _temps.value = 1;
       return;
@@ -110,7 +130,7 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
         Positioned.fill(child: DecoratedBox(decoration: BoxDecoration(gradient: RadialGradient(center: const Alignment(0, -.12), radius: 1.1, colors: [Color.lerp(e.sombre, e.couleur, k(_fusion, 1.3))!, e.sombre, const Color(0xFF070B1D)])))),
         Positioned.fill(child: CustomPaint(painter: _Energie(e, t, k(_ronde, 3), centre))),
         if (t < _eclair + .1)
-          for (final (i, m) in Membre.values.indexed) _volante(i, m, centre, large, s),
+          for (var i = 0; i < _cartes.length; i++) _volante(i, centre, large, s),
         if (t > _fusion && t < _eclair + .3)
           Positioned(left: centre.dx - 150, top: centre.dy - 150, width: 300, height: 300, child: Transform.scale(scale: .1 + 1.5 * k(_fusion, 1.3, Curves.easeInCubic), child: DecoratedBox(decoration: BoxDecoration(shape: BoxShape.circle, gradient: RadialGradient(colors: [Colors.white, e.clair, e.clair.withValues(alpha: 0)], stops: const [.15, .45, 1]))))),
         if (t > _carte)
@@ -124,7 +144,7 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
                 ..setEntry(3, 2, .0013)
                 ..scaleByDouble(sort, sort, 1, 1)
                 ..rotateY((1 - k(_carte, 1.3, Curves.easeOutCubic)) * 4 * pi),
-              child: cos((1 - k(_carte, 1.3, Curves.easeOutCubic)) * 4 * pi) < 0 ? DosUltra(e) : CarteRelief(aura: e, brillance: .55, enfant: (p, b) => CarteUltra(f, penche: p, t: b)),
+              child: cos((1 - k(_carte, 1.3, Curves.easeOutCubic)) * 4 * pi) < 0 ? DosUltra(e) : CarteRelief(aura: e, brillance: .55, enfant: (p, b) => magie == null ? CarteUltra(f, penche: p, t: b) : CarteMagie(magie!, penche: p, t: b)),
             ),
           ),
         if (t > _mot) _perfect(s, centre),
@@ -144,10 +164,10 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
     );
   }
 
-  Widget _volante(int i, Membre m, Offset centre, double large, Size s) {
+  Widget _volante(int i, Offset centre, double large, Size s) {
     final arrive = k(.1 + i * _pas, .8, Curves.easeOutBack);
     final tour = k(_ronde - .4, _eclair - _ronde + .4, Curves.easeInCubic) * 3.2 * pi;
-    final angle = -pi / 2 + i * 2 * pi / 5 + tour;
+    final angle = -pi / 2 + i * 2 * pi / _cartes.length + tour;
     final fusion = k(_fusion, _eclair - _fusion, Curves.easeInCubic);
     final rayon = Offset(min(s.width * .34, 230), min(s.height * .27, 260)) * (1 + 2.2 * (1 - arrive)) * (1 - fusion);
     final p = centre + Offset(cos(angle) * rayon.dx, sin(angle) * rayon.dy), taille = large * (1 - .72 * fusion);
@@ -164,7 +184,7 @@ class _PerfectState extends State<Perfect> with SingleTickerProviderStateMixin {
             ..setEntry(3, 2, .002)
             ..rotateY(tourne)
             ..rotateZ(sin(t * 2 + i) * .06),
-          child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(12), boxShadow: [BoxShadow(color: f.element.clair, blurRadius: 8 + 30 * k(_ronde, 2))]), child: cos(tourne) < 0 ? DosUltra(f.element) : CarteDeFamille(f, m, toujours: true)),
+          child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(12), boxShadow: [BoxShadow(color: f.element.clair, blurRadius: 8 + 30 * k(_ronde, 2))]), child: cos(tourne) < 0 ? DosUltra(f.element) : _cartes[i]),
         ),
       ),
     );

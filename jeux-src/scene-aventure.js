@@ -524,7 +524,16 @@ async function route(plan) {
 }
 function gagnerPieces(n) { donnees.pieces += n; sons.piece(); $('#pieces b').textContent = donnees.pieces; const p = $('#pieces'); p.classList.remove('bouge'); void p.offsetWidth; p.classList.add('bouge'); garder(); }
 /** Range dans le sac les crédits et les objets gagnés avec les devoirs (lib/data/devoirs.dart), une seule fois chacun. Un objet déjà à lui est remplacé par son prix. Renvoie la phrase à montrer. */
-function rangerCadeaux() {
+function rangerCadeaux() { const a = rangerDevoirs(), b = offrirTout(); return b || a; }
+/** La carte suprême (lib/widgets/fin_du_jeu.dart) offre tous les karts, les artefacts et l'équipement, une seule fois. */
+function offrirTout() {
+  if (!donnees.fin) return ''; let neuf = false; const moteurs = donnees.moteurs || (donnees.moteurs = {});
+  for (const k of K.KARTS) { if (!donnees.karts.includes(k.id)) { donnees.karts.push(k.id); neuf = true; } if ((moteurs[k.id] || 0) < 3) { moteurs[k.id] = 3; neuf = true; } }
+  for (const x of ARTEFACTS) if (!donnees.artefacts.includes(x.id)) { donnees.artefacts.push(x.id); neuf = true; }
+  for (const e of ['baskets', 'ressorts']) if (donnees[e] < 3) { donnees[e] = 3; neuf = true; }
+  if (neuf) garder(); return neuf ? 'Tout est débloqué ! Les karts, les chaussures et les artefacts sont à toi.' : '';
+}
+function rangerDevoirs() {
   const neufs = (donnees.cadeaux || []).filter((c) => c.n > donnees.devoirs); if (!neufs.length) return ''; let pieces = 0; const objets = [];
   for (const c of neufs) {
     pieces += c.pieces; if (!c.sorte) continue; const liste = { kart: donnees.karts, artefact: donnees.artefacts }[c.sorte];

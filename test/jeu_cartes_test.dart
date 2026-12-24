@@ -20,6 +20,7 @@ import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_devoir.dart';
 import 'package:renardeau/widgets/carte_ultra.dart';
+import 'package:renardeau/widgets/fin_du_jeu.dart';
 import 'package:renardeau/widgets/perfect.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/scene_web.dart';
@@ -139,6 +140,35 @@ void main() {
     }
   });
 
+  test('vingt-quatre cartes magiques, puis la carte suprême', () async {
+    final a = Album(contenu, await reunie(12)), magies = CarteMagique.toutes(a);
+    expect(magies.length, objetsMagiques.length);
+    expect(magies.fold(0, (n, m) => n + m.total), contenu.activites.length);
+    for (final m in magies) {
+      expect(File(m.image).existsSync(), isTrue, reason: m.image);
+      expect(m.gagnee, isFalse);
+    }
+    expect(FinDuJeu(magies).finie, isFalse);
+    final p = await avec();
+    for (final f in FamilleCartes.toutes(Album(contenu, p)).where((f) => f.matiere.id == 'temps')) {
+      await p.noter(f.num, 3);
+      await p.terminerDevoir(f.num);
+      if (jeuxDesCours(contenu)[f.num] case final j?) await p.noterJeu(j.id, etoiles: 3, score: 5);
+    }
+    final gagnee = CarteMagique.toutes(Album(contenu, p)).where((m) => m.gagnee).toList();
+    expect(gagnee.map((m) => m.id), ['temps']);
+    expect(FinDuJeu(gagnee).finie, isTrue);
+    final d = Duel(Album(contenu, p), hasard: Random(1));
+    expect(d.magiePrete, isTrue);
+    d.jouer(d.main.first, Force.savoir, avecMagie: true);
+    expect(d.magiePrete, isFalse);
+    await p.voirFin();
+    expect(donneesAventure(contenu, p)['fin'], isTrue);
+    for (final c in ['cartes-magique', 'cartes-voici-magique', 'cartes-supreme', 'fin-reunies', 'fin-supreme', 'fin-merci', 'fin-college', 'fin-debloque']) {
+      expect(voix.containsKey(c) && File('assets/voix/$c.mp3').existsSync(), isTrue, reason: c);
+    }
+  });
+
   test('mille duels : cinq cartes, jamais deux fois la même, et une fin', () async {
     final debutant = Album(contenu, await avec()), fort = Album(contenu, await reunie(12));
     var gagnes = 0;
@@ -179,6 +209,9 @@ void main() {
       expect(find.byType(CarteUltra), findsWidgets);
       await page(EcranFamille(lecon: contenu.activites.firstWhere((a) => a.num == 12), contenu: contenu, progres: p));
       expect(find.byKey(const Key('revoir-perfect')), findsOneWidget);
+      await page(FeteFinale(FinDuJeu.de(Album(contenu, p))));
+      expect(find.byKey(const Key('fin-du-jeu-fini')), findsOneWidget);
+      expect(t.takeException(), isNull);
       await page(ReglesCartes(contenu: contenu, progres: p));
       for (var i = 0; i < reglesCartes.length - 1; i++) {
         expect(t.takeException(), isNull, reason: reglesCartes[i].clip);

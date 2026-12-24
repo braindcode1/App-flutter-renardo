@@ -17,7 +17,10 @@ import 'package:renardeau/ecrans/devoir.dart';
 import 'package:renardeau/ecrans/jeu_cartes.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/carte_devoir.dart';
+import 'package:renardeau/widgets/carte_ultra.dart';
+import 'package:renardeau/widgets/fin_du_jeu.dart';
 import 'package:renardeau/widgets/perfect.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/scene_web.dart';
@@ -129,6 +132,20 @@ void main() {
     await t.pumpWidget(const SizedBox());
   });
 
+  testWidgets('fin', (t) async {
+    await ouvrir(t, FeteFinale(FinDuJeu.de(Album(contenu, await progres()))), animee: true);
+    var vu = 500;
+    for (final ms in [3000, 5500, 9500, 16000, 22000, 30000]) {
+      while (vu < ms) {
+        await t.pump(const Duration(milliseconds: 100));
+        vu += 100;
+      }
+      await photo(t, 'fin-$ms');
+      vu += 20;
+    }
+    await t.pumpWidget(const SizedBox());
+  });
+
   testWidgets('perfect', (t) async {
     final f = FamilleCartes(lecon(12), Album(contenu, await progres()));
     await ouvrir(t, Perfect(f), animee: true);
@@ -144,14 +161,25 @@ void main() {
     await t.pumpWidget(const SizedBox());
   });
 
-  testWidgets('dos des cartes', (t) async {
-    await ouvrir(t, const SizedBox());
-    final cs = [for (final f in FamilleDevoir.values) CarteDevoir.de(f).first, CarteDevoir.de(FamilleDevoir.values.first).elementAt(80), CarteDevoir.toutes[12]!];
-    await ouvrir(t, Scaffold(backgroundColor: const Color(0xFF101A3C), body: GridView.count(crossAxisCount: 2, padding: const EdgeInsets.all(8), mainAxisSpacing: 8, crossAxisSpacing: 8, childAspectRatio: 315 / 440, children: [for (final c in cs.take(6)) VersoDevoir(c, element: ElementCarte.values[c.num % 5])])));
-    await photo(t, '20-dos');
-    await ouvrir(t, Scaffold(backgroundColor: const Color(0xFF101A3C), body: GridView.count(crossAxisCount: 2, padding: const EdgeInsets.all(8), mainAxisSpacing: 8, crossAxisSpacing: 8, childAspectRatio: 315 / 440, children: [for (final c in cs.take(6)) RectoDevoir(c)])));
-    await photo(t, '21-recto');
-    await t.pumpWidget(const SizedBox());
+  testWidgets('cartes', (t) async {
+    final a = Album(contenu, await progres());
+    FamilleCartes f(int n) => FamilleCartes(lecon(n), a);
+    Future<void> planche(String nom, List<Widget> cartes) async {
+      await ouvrir(t, const SizedBox());
+      await ouvrir(t, Scaffold(backgroundColor: const Color(0xFF101A3C), body: GridView.count(crossAxisCount: 2, padding: const EdgeInsets.all(8), mainAxisSpacing: 8, crossAxisSpacing: 8, childAspectRatio: 315 / 440, children: cartes)));
+      await photo(t, nom);
+      await t.pumpWidget(const SizedBox());
+    }
+
+    final nature = [for (final x in FamilleDevoir.values) CarteDevoir.de(x).first.num, CarteDevoir.de(FamilleDevoir.arbre).elementAt(80).num, 12];
+    await planche('20-dos', [for (final n in nature) VersoDevoir(CarteDevoir.toutes[n]!, element: ElementCarte.eau)]);
+    await planche('21-recto', [for (final n in nature) RectoDevoir(f(n), toujours: true)]);
+    await planche('22-ultra', [RectoCarte(f(12).animal!, Metal.or), for (final n in [12, 60, 130, 210, 320]) CarteUltra(f(n))]);
+    final magies = CarteMagique.toutes(a);
+    for (var i = 0; i < magies.length; i += 6) {
+      await planche('23-magie-${i ~/ 6}', [for (final m in magies.skip(i).take(6)) CarteMagie(m)]);
+    }
+    await planche('24-supreme', [CarteSupreme(FinDuJeu.de(a)), MagieCachee(magies.first)]);
   });
 
   testWidgets('devoir', (t) async {

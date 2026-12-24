@@ -227,11 +227,11 @@ class _EcranAlbumState extends State<EcranAlbum> {
         ]),
       ]),
       _grille(190, tailleCarte.aspectRatio, liste.length, (context, i) {
-        final c = liste[i], g = faits.contains(c.id);
+        final c = liste[i], g = faits.contains(c.id), f = FamilleCartes(widget.contenu.activites.firstWhere((a) => a.num == c.num), Album(widget.contenu, p));
         return GestureDetector(
           key: Key('carte-devoir-${c.num}'),
-          onTap: !g ? null : () => voirCarteDevoir(context, c, FamilleCartes(widget.contenu.activites.firstWhere((a) => a.num == c.num), Album(widget.contenu, p)).element),
-          child: RectoDevoir(c, gagnee: g),
+          onTap: !g ? null : () => voirCarteDevoir(context, f),
+          child: RectoDevoir(f, gagnee: g),
         );
       }),
     ];

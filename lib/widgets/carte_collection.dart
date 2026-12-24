@@ -76,8 +76,161 @@ class TeteRonde extends StatelessWidget {
       );
 }
 
-/// Le recto : le bandeau de la matière avec le nom, la scène dans une fenêtre arrondie, le prof de la matière devant,
-/// le pouvoir et les trois forces, dans un cadre de bronze, d'argent ou d'or.
+/// Une force au bas d'une carte : son nom, sa valeur et sa couleur.
+typedef ForceCarte = (String nom, Object valeur, Color couleur);
+
+/// Le cadre commun de toutes les cartes à collectionner : le bandeau de couleur avec le numéro, le nom et une pastille,
+/// la scène dans une fenêtre arrondie, le ruban avec le professeur devant, le pouvoir et trois forces, dans un métal
+/// poli. [grande] : une fenêtre plus haute (les cartes les plus fortes).
+class CadreCarte extends StatelessWidget {
+  const CadreCarte({super.key, required this.metal, required this.couleur, required this.clair, required this.numero, required this.nom, required this.pastille, required this.scene, required this.ruban, required this.genre, required this.pouvoir, required this.effet, required this.forces, required this.pied, this.reflets, this.prof, this.surScene, this.icone = Icons.flash_on_rounded, this.grande = false});
+  final Metal metal;
+
+  /// Le métal du cadre, s'il n'est pas de bronze, d'argent ou d'or.
+  final Gradient? reflets;
+  final Color couleur, clair;
+  final String numero, nom, genre, pouvoir, effet, pied;
+  final Widget pastille, scene, ruban;
+
+  /// Le professeur dont le buste sort de la scène, à gauche du ruban.
+  final Personnage? prof;
+
+  /// Ce qui dépasse de la scène, sous le ruban.
+  final Widget? surScene;
+  final List<ForceCarte> forces;
+  final IconData icone;
+  final bool grande;
+
+  /// La fenêtre de la scène : son haut et sa hauteur.
+  static const haut = 50.0;
+  static double hauteur(bool grande) => grande ? 206 : 196;
+
+  @override
+  Widget build(BuildContext context) {
+    // un peu plus foncée que la matière : le texte blanc reste lisible, même sur l'orange
+    final bandeau = Color.lerp(couleur, Colors.black, .14)!, sombre = Color.lerp(couleur, Colors.black, .3)!;
+    final bas = haut + hauteur(grande) - 12;
+    return ALEchelle(
+      child: Container(
+        padding: const EdgeInsets.all(9),
+        decoration: BoxDecoration(borderRadius: BorderRadius.circular(28), gradient: reflets ?? reflet(metal), border: Border.all(color: metal.sombre, width: 1.5)),
+        child: Container(
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(20)),
+          child: Stack(children: [
+            // la couleur de la matière, en vague derrière la scène
+            Positioned.fill(child: CustomPaint(painter: _Vague(bandeau, clair))),
+            Positioned(
+              left: 10,
+              right: 10,
+              top: 9,
+              height: 34,
+              child: Row(children: [
+                PastilleCarte(couleur: Colors.white, bord: Colors.white, child: Text(numero, style: titreCarte.copyWith(fontSize: 17, color: sombre))),
+                const SizedBox(width: 7),
+                Expanded(child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: Text(nom, style: titreCarte.copyWith(fontSize: 27, color: Colors.white))))),
+                const SizedBox(width: 7),
+                pastille,
+              ]),
+            ),
+            Positioned(
+              left: 11,
+              right: 11,
+              top: haut,
+              height: hauteur(grande),
+              child: Container(
+                clipBehavior: Clip.antiAlias,
+                foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 4)),
+                decoration: BoxDecoration(color: clair, borderRadius: BorderRadius.circular(20)),
+                child: Stack(fit: StackFit.expand, children: [scene, if (metal != Metal.bronze) CustomPaint(painter: Paillettes(metal))]),
+              ),
+            ),
+            ?surScene,
+            // le prof : son buste sort de la scène, son nom et son rôle à côté
+            Positioned(
+              left: 11,
+              right: 11,
+              top: bas,
+              height: 40,
+              child: Container(
+                padding: EdgeInsets.only(left: prof == null ? 12 : 96, right: 12),
+                decoration: BoxDecoration(color: bandeau, borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 3)),
+                child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: ruban)),
+              ),
+            ),
+            if (prof case final p?) Positioned(left: 8, width: 96, top: bas + 37 - 116, height: 116, child: FittedBox(alignment: Alignment.bottomCenter, child: Buste(p, hauteur: 116))),
+            Positioned(
+              left: 13,
+              right: 13,
+              top: bas + 43,
+              bottom: 6,
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                FittedBox(fit: BoxFit.scaleDown, child: Text(genre, style: texteCarte.copyWith(fontSize: 13, fontWeight: FontWeight.w800, color: sombre))),
+                Expanded(
+                  child: Row(children: [
+                    Container(width: 34, height: 34, decoration: const BoxDecoration(shape: BoxShape.circle, color: Couleurs.or), child: Icon(icone, size: 24, color: Couleurs.encre)),
+                    const SizedBox(width: 8),
+                    // jamais coupé : un texte plus long s'écrit un peu plus petit
+                    Expanded(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: SizedBox(
+                          width: 229,
+                          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                            FittedBox(fit: BoxFit.scaleDown, child: Text(pouvoir, style: titreCarte.copyWith(fontSize: 18))),
+                            Text(effet, style: texteCarte.copyWith(fontSize: 12.5, height: 1.1)),
+                          ]),
+                        ),
+                      ),
+                    ),
+                  ]),
+                ),
+                Row(children: [
+                  for (final (i, (nom, valeur, c)) in forces.indexed) ...[
+                    if (i > 0) const SizedBox(width: 6),
+                    Expanded(
+                      child: Container(
+                        padding: const EdgeInsets.only(top: 3, bottom: 2),
+                        decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), color: c),
+                        child: Column(children: [
+                          Text('$valeur', style: titreCarte.copyWith(fontSize: 23, height: 1, color: Colors.white)),
+                          Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 11, height: 1.15, color: Colors.white)),
+                        ]),
+                      ),
+                    ),
+                  ],
+                ]),
+                const SizedBox(height: 4),
+                Text(pied, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 10.5)),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// Le nom et le rôle d'un professeur, sur le ruban d'une carte.
+Widget nomDuProf(Personnage prof) => Text.rich(
+      TextSpan(children: [TextSpan(text: prof.nom, style: titreCarte.copyWith(fontSize: 19, color: Colors.white)), TextSpan(text: '  ${prof.role}', style: texteCarte.copyWith(fontSize: 13.5, fontWeight: FontWeight.w800, color: Colors.white))]),
+      maxLines: 1,
+    );
+
+/// Les étoiles d'une carte : une en bronze, deux en argent, trois en or.
+class EtoilesCarte extends StatelessWidget {
+  const EtoilesCarte(this.metal, {super.key});
+  final Metal metal;
+  @override
+  Widget build(BuildContext context) => PastilleCarte(
+        couleur: metal.sombre,
+        bord: metal.eclat,
+        child: Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i <= metal.index; i++) Icon(Icons.star_rounded, size: 18, color: metal.eclat)]),
+      );
+}
+
+/// Le recto d'une carte de l'album : l'animal ou le Végéfruité d'une leçon, ou le professeur d'une matière.
 class RectoCarte extends StatelessWidget {
   const RectoCarte(this.carte, this.metal, {super.key});
   final CarteAlbum carte;
@@ -85,130 +238,25 @@ class RectoCarte extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final couleur = couleurHex(carte.matiere.couleur), clair = couleurHex(carte.matiere.clair);
-    // un peu plus foncée que la matière : le texte blanc reste lisible, même sur l'orange
-    final bandeau = Color.lerp(couleur, Colors.black, .14)!;
-    final sombre = Color.lerp(couleur, Colors.black, .3)!;
-    final prof = carte.prof;
+    final couleur = couleurHex(carte.matiere.couleur), m = carte.maitresse, prof = carte.prof;
     return Semantics(
       label: 'Carte ${carte.nom}, ${metal.nom}',
-      child: ALEchelle(
-        child: Container(
-          padding: const EdgeInsets.all(9),
-          decoration: BoxDecoration(borderRadius: BorderRadius.circular(28), gradient: reflet(metal), border: Border.all(color: metal.sombre, width: 1.5)),
-          child: Container(
-            clipBehavior: Clip.antiAlias,
-            decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(20)),
-            child: Stack(children: [
-              // la couleur de la matière, en vague derrière la scène
-              Positioned.fill(child: CustomPaint(painter: _Vague(bandeau, clair))),
-              Positioned(
-                left: 10,
-                right: 10,
-                top: 9,
-                height: 34,
-                child: Row(children: [
-                  PastilleCarte(couleur: Colors.white, bord: Colors.white, child: Text(carte.maitresse ? 'C' : carte.numero, style: titreCarte.copyWith(fontSize: 17, color: sombre))),
-                  const SizedBox(width: 7),
-                  Expanded(child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: Text(carte.nom, style: titreCarte.copyWith(fontSize: 27, color: Colors.white))))),
-                  const SizedBox(width: 7),
-                  PastilleCarte(
-                    couleur: metal.sombre,
-                    bord: metal.eclat,
-                    child: Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i <= metal.index; i++) Icon(Icons.star_rounded, size: 18, color: metal.eclat)]),
-                  ),
-                ]),
-              ),
-              // la scène
-              Positioned(
-                left: 11,
-                right: 11,
-                top: 50,
-                height: 196,
-                child: Container(
-                  clipBehavior: Clip.antiAlias,
-                  foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 4)),
-                  decoration: BoxDecoration(color: clair, borderRadius: BorderRadius.circular(20)),
-                  child: Stack(fit: StackFit.expand, children: [
-                    if (carte.maitresse)
-                      CustomPaint(painter: _Rayons(Couleurs.creme, Color.lerp(couleur, Colors.white, .35)!))
-                    else
-                      Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.85), errorBuilder: (_, _, _) => const SizedBox.shrink()),
-                    if (metal != Metal.bronze) CustomPaint(painter: Paillettes(metal)),
-                  ]),
-                ),
-              ),
-              if (carte.maitresse) Positioned(left: 0, right: 0, bottom: 422 - 242, child: Center(child: Buste(prof, hauteur: 184, part: .52))),
-              // le prof : son buste sort de la scène, son nom et son rôle à côté
-              Positioned(
-                left: 11,
-                right: 11,
-                top: 234,
-                height: 40,
-                child: Container(
-                  padding: EdgeInsets.only(left: carte.maitresse ? 12 : 96, right: 12),
-                  decoration: BoxDecoration(color: bandeau, borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 3)),
-                  child: Center(
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: carte.maitresse
-                          ? Text(prof.role, style: titreCarte.copyWith(fontSize: 21, color: Colors.white))
-                          : Text.rich(
-                              TextSpan(children: [TextSpan(text: prof.nom, style: titreCarte.copyWith(fontSize: 19, color: Colors.white)), TextSpan(text: '  ${prof.role}', style: texteCarte.copyWith(fontSize: 13.5, fontWeight: FontWeight.w800, color: Colors.white))]),
-                              maxLines: 1,
-                            ),
-                    ),
-                  ),
-                ),
-              ),
-              if (!carte.maitresse) Positioned(left: 8, width: 96, bottom: 422 - 271, height: 116, child: FittedBox(alignment: Alignment.bottomCenter, child: Buste(prof, hauteur: 116))),
-              Positioned(
-                left: 13,
-                right: 13,
-                top: 277,
-                bottom: 6,
-                child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  FittedBox(fit: BoxFit.scaleDown, child: Text('${carte.espece} · ${carte.matiere.titre}', style: texteCarte.copyWith(fontSize: 13, fontWeight: FontWeight.w800, color: sombre))),
-                  Expanded(
-                    child: Row(children: [
-                      Container(width: 34, height: 34, decoration: const BoxDecoration(shape: BoxShape.circle, color: Couleurs.or), child: const Icon(Icons.flash_on_rounded, size: 24, color: Couleurs.encre)),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-                          FittedBox(fit: BoxFit.scaleDown, child: Text(carte.maitresse ? carte.espece : carte.pouvoir, style: titreCarte.copyWith(fontSize: 18))),
-                          Text(carte.effet, maxLines: 2, overflow: TextOverflow.ellipsis, style: texteCarte.copyWith(fontSize: 12.5, height: 1.1)),
-                        ]),
-                      ),
-                    ]),
-                  ),
-                  Row(children: [
-                    for (final (i, (nom, valeur, c)) in carte.forcesEn(metal).indexed) ...[
-                      if (i > 0) const SizedBox(width: 6),
-                      Expanded(
-                        child: Container(
-                          padding: const EdgeInsets.only(top: 3, bottom: 2),
-                          decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), color: c),
-                          child: Column(children: [
-                            Text('$valeur', style: titreCarte.copyWith(fontSize: 23, height: 1, color: Colors.white)),
-                            Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 11, height: 1.15, color: Colors.white)),
-                          ]),
-                        ),
-                      ),
-                    ],
-                  ]),
-                  const SizedBox(height: 4),
-                  Text(
-                    carte.maitresse ? carte.lecon : 'Leçon ${carte.numero} · ${carte.lecon}',
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    textAlign: TextAlign.center,
-                    style: texteCarte.copyWith(fontSize: 10.5),
-                  ),
-                ]),
-              ),
-            ]),
-          ),
-        ),
+      child: CadreCarte(
+        metal: metal,
+        couleur: couleur,
+        clair: couleurHex(carte.matiere.clair),
+        numero: m ? 'C' : carte.numero,
+        nom: carte.nom,
+        pastille: EtoilesCarte(metal),
+        scene: m ? CustomPaint(painter: _Rayons(Couleurs.creme, Color.lerp(couleur, Colors.white, .35)!)) : Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.85), errorBuilder: (_, _, _) => const SizedBox.shrink()),
+        surScene: m ? Positioned(left: 0, right: 0, bottom: 422 - 242, child: Center(child: Buste(prof, hauteur: 184, part: .52))) : null,
+        prof: m ? null : prof,
+        ruban: m ? Text(prof.role, style: titreCarte.copyWith(fontSize: 21, color: Colors.white)) : nomDuProf(prof),
+        genre: '${carte.espece} · ${carte.matiere.titre}',
+        pouvoir: m ? carte.espece : carte.pouvoir,
+        effet: carte.effet,
+        forces: carte.forcesEn(metal),
+        pied: m ? carte.lecon : 'Leçon ${carte.numero} · ${carte.lecon}',
       ),
     );
   }

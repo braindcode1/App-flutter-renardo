@@ -130,8 +130,88 @@ class FamilleCartes {
   static List<FamilleCartes> toutes(Album a) => [for (final l in a.contenu.activites) if (Album.catalogue.containsKey('${l.num}')) FamilleCartes(l, a)];
 }
 
+/// Les cartes magiques : un kart, des chaussures ou un artefact du jeu des cinq éléments, transformé, pour chaque matière.
+const objetsMagiques = {
+  'biologie': 'Le kart de la forêt',
+  'cuisine': 'La maison citrouille',
+  'histoire': 'Le château',
+  'geographie': 'Le tunnel du vieux tronc',
+  'techno': 'Le bolide de feu',
+  'ia': 'La fusée de jeu',
+  'art': 'L\'arc de ballons',
+  'sport': 'Les baskets de vent',
+  'securite': 'Le phare',
+  'chimie': 'La fontaine à l\'étoile',
+  'maths': 'Le kart des vagues',
+  'argent': 'La boîte surprise',
+  'emc': 'La grande roue',
+  'francais': 'Le kart du vent',
+  'anglais': 'La montgolfière',
+  'espagnol': 'Le grand manège',
+  'contes': 'Le dragon de bois',
+  'musique': 'La tribune',
+  'terre': 'Le kart des nuages',
+  'temps': 'Le moulin',
+  'logique': 'La pierre des énigmes',
+  'apprendre': 'L\'Arbre-Livre',
+  'monde': 'Les semelles à ressorts',
+  'citoyennete': 'La lanterne',
+};
+
+/// La carte magique d'une matière : elle se gagne quand toutes les familles de la matière sont réunies. Dans un duel,
+/// elle ajoute [Duel.magie] points, une seule fois.
+class CarteMagique {
+  CarteMagique(this.matiere, this.familles);
+  final MatiereEcole matiere;
+  final List<FamilleCartes> familles;
+
+  late final int reunies = familles.where((f) => f.complete).length;
+  int get total => familles.length;
+  bool get gagnee => reunies == total;
+  String get id => matiere.id;
+  String get nom => objetsMagiques[id]!;
+  ElementCarte get element => ElementCarte.deMatiere(id);
+  String get image => 'assets/cartes/ultra/magie-$id.webp';
+
+  static List<CarteMagique> toutes(Album a, [List<FamilleCartes>? familles]) {
+    final par = <String, List<FamilleCartes>>{};
+    for (final f in familles ?? FamilleCartes.toutes(a)) {
+      (par[f.matiere.id] ??= []).add(f);
+    }
+    return [for (final l in par.values) if (objetsMagiques.containsKey(l.first.matiere.id)) CarteMagique(l.first.matiere, l)];
+  }
+}
+
+/// La fin du jeu : toutes les cartes magiques réunies font apparaître la carte suprême, et tous les objets de
+/// l'aventure sont offerts.
+class FinDuJeu {
+  FinDuJeu(this.magies);
+  FinDuJeu.de(Album a) : this(CarteMagique.toutes(a));
+  final List<CarteMagique> magies;
+  static const image = 'assets/cartes/ultra/supreme-riko.webp', ciel = 'assets/cartes/ultra/fin-ciel.webp';
+
+  int get total => magies.length;
+  late final int gagnees = magies.where((m) => m.gagnee).length, familles = magies.fold(0, (n, m) => n + m.total);
+  bool get finie => total > 0 && gagnees == total;
+}
+
 extension Familles on Progres {
-  static const cleUltras = 'ultras_v1', cleDuels = 'duels_v1';
+  static const cleUltras = 'ultras_v1', cleDuels = 'duels_v1', cleMagies = 'magies_v1', cleFin = 'fin_v1';
+
+  /// Les cartes magiques dont l'enfant a déjà vu la fête.
+  Set<String> get magiesVues => {...?prefs.getStringList(cle(cleMagies))};
+  Future<void> voirMagie(String matiere) async {
+    await prefs.setStringList(cle(cleMagies), [...{...magiesVues, matiere}]);
+    rafraichir();
+  }
+
+  /// L'enfant a vu la fin du jeu : la carte suprême est à lui, et l'aventure lui offre tous ses objets.
+  bool get finVue => prefs.getBool(cle(cleFin)) ?? false;
+  Future<void> voirFin() async {
+    await prefs.setBool(cle(cleFin), true);
+    await consigner('fin-du-jeu');
+    rafraichir();
+  }
 
   /// Les familles réunies dont l'enfant a déjà vu la fête.
   Set<int> get ultrasVues => {for (final e in prefs.getStringList(cle(cleUltras)) ?? const <String>[]) ?int.tryParse(e)};
@@ -216,6 +296,8 @@ const effetsDuel = {
 class Duel {
   Duel(Album album, {Random? hasard}) : _hasard = hasard ?? Random() {
     final familles = FamilleCartes.toutes(album);
+    magies = CarteMagique.toutes(album, familles).where((m) => m.gagnee).toList();
+    supreme = album.progres.finVue;
     final mesFamilles = [for (final f in familles) if (f.gagnees.isNotEmpty) f];
     final amis = {for (final f in mesFamilles) if (f.gagnees.contains(Membre.animal)) (Album.catalogue['${f.num}'] as Map)['fiche'] as String};
     final possibles = [
@@ -238,7 +320,15 @@ class Duel {
       riko.add(_hasard.nextBool() ? CarteDuel.animal(f, Metal.values[niveau.round()]) : CarteDuel.vege(f, Metal.values[niveau.round()]));
     }
   }
-  static const taille = 5, but = 3;
+  static const taille = 5, but = 3, magie = 30;
+
+  /// Les cartes magiques de l'enfant : une seule se joue, une fois par duel.
+  late final List<CarteMagique> magies;
+  bool magieJouee = false;
+
+  /// Avec la carte suprême, la carte magique se joue à chaque manche.
+  late final bool supreme;
+  bool get magiePrete => magies.isNotEmpty && !magieJouee;
   final Random _hasard;
   final main = <CarteDuel>[], riko = <CarteDuel>[];
   late final int pretees;
@@ -251,8 +341,10 @@ class Duel {
   bool get gagne => moi > lui;
 
   /// Joue une manche : 1 gagnée, 0 égalité, -1 perdue.
-  int jouer(CarteDuel c, Force f) {
-    final face = enFace, a = c.contre(face, f), b = face.contre(c, f);
+  int jouer(CarteDuel c, Force f, {bool avecMagie = false}) {
+    final aide = avecMagie && magiePrete;
+    if (aide && !supreme) magieJouee = true;
+    final face = enFace, a = c.contre(face, f) + (aide ? magie : 0), b = face.contre(c, f);
     main.remove(c);
     manche++;
     if (a > b) {

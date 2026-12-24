@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/devoirs.dart';
 import '../data/familles.dart';
@@ -49,6 +50,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
   late final couleur = couleurHex(chap.couleur), clair = couleurHex(chap.clair);
   late final prof = Equipe.presentateur(chap.matiere);
   late final carte = CarteDevoir.toutes[a.num];
+  FamilleCartes get famille => FamilleCartes(a, Album(widget.contenu, widget.progres));
 
   /// Les phrases du devoir se disent avec la voix du cours : Antoine jusqu'à la leçon 296, Simon ensuite.
   late final _suffixe = a.num <= 296 ? '-a' : '';
@@ -208,7 +210,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
                 bord: Couleurs.or,
                 padding: const EdgeInsets.all(12),
                 child: Row(children: [
-                  SizedBox(width: 104, child: RectoDevoir(carte!, gagnee: dejaFait)),
+                  SizedBox(width: 104, child: RectoDevoir(famille, gagnee: dejaFait)),
                   const SizedBox(width: 14),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -276,7 +278,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
             const SizedBox(height: 4),
             Text(dejaFait ? 'Tu l\'avais déjà fait : tu deviens de plus en plus fort !' : 'Tu as gagné :', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
             const SizedBox(height: 10),
-            if (carte != null) Center(child: SizedBox(width: 235, child: dejaFait ? RectoDevoir(carte!) : CarteARetourner(recto: RectoDevoir(carte!), verso: VersoDevoir(carte!, element: ElementCarte.deMatiere(widget.contenu.salleDuChapitre(a.chap).matiere.id)), mystere: const VersoCarte(), eclat: couleurDevoir(carte!.famille)))),
+            if (carte != null) Center(child: SizedBox(width: 235, child: dejaFait ? RectoDevoir(famille) : CarteARetourner(recto: RectoDevoir(famille), verso: VersoDevoir(carte!, element: ElementCarte.deMatiere(widget.contenu.salleDuChapitre(a.chap).matiere.id)), mystere: const VersoCarte(), eclat: couleurDevoir(carte!.famille)))),
             const SizedBox(height: 12),
             if (!dejaFait) ...[
               const Center(child: Credits('+ ${Devoirs.credits} crédits pour l\'aventure', taille: 19)),
@@ -345,7 +347,7 @@ class CarteLeDevoir extends StatelessWidget {
             bord: Couleurs.or,
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Row(children: [
-                if (carte != null) ...[SizedBox(width: 92, child: RectoDevoir(carte, gagnee: fait)), const SizedBox(width: 14)],
+                if (carte != null) ...[SizedBox(width: 92, child: RectoDevoir(FamilleCartes(activite, Album(contenu, progres)), gagnee: fait)), const SizedBox(width: 14)],
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text('Le devoir', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: couleur)),

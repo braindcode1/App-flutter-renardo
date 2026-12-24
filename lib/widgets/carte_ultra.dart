@@ -188,7 +188,72 @@ class _Rayons extends CustomPainter {
   bool shouldRepaint(_Rayons a) => a.t != t || a.e != e;
 }
 
-/// La carte la plus forte : la famille réunie sur une seule carte, avec un élève transformé dans son aura.
+/// L'or et l'arc-en-ciel des cartes les plus fortes : ils tournent doucement autour de la carte.
+SweepGradient _precieux(double t, Offset p) => SweepGradient(transform: GradientRotation(t * 2 * pi + p.dx), colors: const [Color(0xFFE0A21B), Color(0xFFFFF0B8), Color(0xFFFF8FB0), Color(0xFFFFD84D), Color(0xFFFFF8DC), Color(0xFF7FD8FF), Color(0xFFE0A21B), Color(0xFFFFF0B8), Color(0xFFB79BFF), Color(0xFFE0A21B)]);
+
+/// Une carte la plus forte : le même cadre que les autres, plus précieux, avec une scène qui bouge en relief.
+class _CadreUltra extends StatelessWidget {
+  const _CadreUltra({required this.element, required this.image, required this.numero, required this.nom, required this.pastille, required this.genre, required this.icone, required this.pouvoir, required this.effet, required this.forces, required this.pied, required this.penche, required this.t, this.cadrage = const Alignment(0, -.55), this.medaillons = const [], this.entiere = false});
+  final ElementCarte element;
+  final String image, numero, nom, genre, pouvoir, effet, pied;
+  final Widget pastille;
+  final IconData icone;
+  final List<ForceCarte> forces;
+  final Offset penche;
+  final double t;
+  final Alignment cadrage;
+
+  /// Montre l'image presque entière, fondue dans son propre fond (les objets).
+  final bool entiere;
+
+  /// Deux ronds de chaque côté de la scène.
+  final List<Widget> medaillons;
+
+  @override
+  Widget build(BuildContext context) {
+    final e = element;
+    Offset couche(double z) => Offset(penche.dx * z, penche.dy * z);
+    return DecoratedBox(
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(20), boxShadow: [BoxShadow(color: e.clair, blurRadius: 14)]),
+      child: CadreCarte(
+        grande: true,
+        metal: Metal.or,
+        reflets: _precieux(t, penche),
+        couleur: e.couleur,
+        clair: e.clair,
+        numero: numero,
+        nom: nom,
+        pastille: pastille,
+        scene: Stack(fit: StackFit.expand, children: [
+          Transform.scale(scale: 1.07, child: Transform.translate(offset: couche(-6), child: Image.asset(image, fit: BoxFit.cover, alignment: cadrage, excludeFromSemantics: true, errorBuilder: (_, _, _) => Image.asset(e.decor, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink())))),
+          if (entiere)
+            Transform.translate(
+              offset: couche(5),
+              child: ShaderMask(
+                blendMode: BlendMode.dstIn,
+                shaderCallback: (r) => const LinearGradient(colors: [Colors.transparent, Colors.white, Colors.white, Colors.transparent], stops: [.12, .28, .72, .88]).createShader(r),
+                child: Transform.scale(scale: 1.32, child: Image.asset(image, fit: BoxFit.contain, excludeFromSemantics: true, errorBuilder: (_, _, _) => const SizedBox.shrink())),
+              ),
+            ),
+          CustomPaint(painter: _Rayons(e, t)),
+          for (final (i, m) in medaillons.indexed) Align(alignment: Alignment(i.isEven ? -.93 : .93, i < 2 ? -.72 : .16), child: Transform.translate(offset: couche(9), child: _Medaillon(e, m))),
+        ]),
+        ruban: _Titre(nomUltra.toUpperCase(), e),
+        genre: genre,
+        icone: icone,
+        pouvoir: pouvoir,
+        effet: effet,
+        forces: forces,
+        pied: pied,
+      ),
+    );
+  }
+}
+
+/// L'élément d'une carte, dans la pastille du bandeau.
+Widget _pastilleElement(ElementCarte e) => PastilleCarte(couleur: e.sombre, bord: Metal.or.eclat, child: Icon(e.icone, size: 19, color: e.clair));
+
+/// La carte la plus forte d'une leçon : la famille réunie sur une seule carte, avec un élève transformé.
 class CarteUltra extends StatelessWidget {
   const CarteUltra(this.famille, {super.key, this.penche = Offset.zero, this.t = 0});
   final FamilleCartes famille;
@@ -198,90 +263,101 @@ class CarteUltra extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final f = famille, e = f.element, eleve = f.eleve;
-    Offset couche(double z) => Offset(penche.dx * z, penche.dy * z);
     return Semantics(
       label: 'Carte $nomUltra de ${eleve.nom}, ${f.lecon.titre}. ${f.animal!.nom}, ${f.vege!.nom}, ${f.nature?.nom ?? ''}, ${f.pays?.nom ?? ''}, élément ${e.nom}',
       child: ExcludeSemantics(
-        child: ALEchelle(
-          child: Container(
-            padding: const EdgeInsets.all(8),
-            decoration: BoxDecoration(borderRadius: BorderRadius.circular(27), gradient: SweepGradient(transform: GradientRotation(t * 2 * pi + penche.dx), colors: _arc), boxShadow: [BoxShadow(color: e.clair, blurRadius: 14)]),
-            child: Container(
-              clipBehavior: Clip.antiAlias,
-              foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 2.5)),
-              decoration: BoxDecoration(borderRadius: BorderRadius.circular(20), gradient: RadialGradient(center: const Alignment(0, -.1), radius: 1.05, colors: [Colors.white, e.clair, e.couleur, e.sombre], stops: const [0, .22, .6, 1])),
-              child: Stack(alignment: Alignment.center, children: [
-                Positioned.fill(child: Transform.scale(scale: 1.1, child: Transform.translate(offset: couche(-7), child: Image.asset(eleve.image, fit: BoxFit.cover, alignment: const Alignment(0, -.3), excludeFromSemantics: true, errorBuilder: (_, _, _) => Image.asset(e.decor, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()))))),
-                Positioned.fill(child: CustomPaint(painter: _Rayons(e, t))),
-                // les cartes de la famille, en médaillons
-                for (final (x, y, z, w) in [
-                  (-1.0, -.42, 13.0, _image(f.animal!.image)),
-                  (1.0, -.42, 13.0, _image(f.vege!.image)),
-                  (-1.0, .2, 11.0, f.nature == null ? const SizedBox.shrink() : _image(f.nature!.image, iconeDevoir(f.nature!.famille))),
-                  (1.0, .2, 11.0, f.pays == null ? const SizedBox.shrink() : _image(f.pays!.drapeau)),
-                ])
-                  Align(alignment: Alignment(x * .93, y), child: Transform.translate(offset: couche(z), child: _Medaillon(e, w))),
-                Positioned(
-                  left: 9,
-                  right: 9,
-                  top: 9,
-                  child: Transform.translate(
-                    offset: couche(4),
-                    child: Row(children: [
-                      Container(width: 40, height: 40, decoration: BoxDecoration(shape: BoxShape.circle, color: e.couleur, border: Border.all(color: Colors.white, width: 2.5)), child: Icon(e.icone, color: Colors.white, size: 25)),
-                      const SizedBox(width: 6),
-                      Expanded(child: FittedBox(child: _Titre(nomUltra.toUpperCase(), e))),
-                      const SizedBox(width: 6),
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 5),
-                        decoration: BoxDecoration(color: e.sombre, borderRadius: BorderRadius.circular(16), border: Border.all(color: Colors.white, width: 2)),
-                        child: Text('${f.num}', style: titreCarte.copyWith(fontSize: 17, color: Colors.white)),
-                      ),
-                    ]),
-                  ),
-                ),
-                Positioned(
-                  left: 9,
-                  right: 9,
-                  bottom: 9,
-                  child: Transform.translate(
-                    offset: couche(4),
-                    child: Column(children: [
-                      Container(
-                        height: 34,
-                        width: double.infinity,
-                        padding: const EdgeInsets.symmetric(horizontal: 10),
-                        decoration: BoxDecoration(color: e.sombre.withValues(alpha: .9), borderRadius: BorderRadius.circular(17), border: Border.all(color: e.clair, width: 2)),
-                        child: Center(child: FittedBox(child: Text('${eleve.nom} · ${f.lecon.titre}', style: titreCarte.copyWith(fontSize: 18, color: Colors.white)))),
-                      ),
-                      const SizedBox(height: 5),
-                      Row(children: [
-                        for (final (i, v) in [f.forces.$1, f.forces.$2, f.forces.$3].indexed) ...[
-                          if (i > 0) const SizedBox(width: 6),
-                          Expanded(
-                            child: Container(
-                              padding: const EdgeInsets.only(top: 3, bottom: 1),
-                              decoration: BoxDecoration(color: Force.values[i].couleur, borderRadius: BorderRadius.circular(13), border: Border.all(color: Colors.white, width: 2)),
-                              child: Column(children: [
-                                Text('$v', style: titreCarte.copyWith(fontSize: 23, height: 1, color: Colors.white)),
-                                Text(Force.values[i].nom, style: texteCarte.copyWith(fontSize: 11, height: 1.15, fontWeight: FontWeight.w800, color: Colors.white)),
-                              ]),
-                            ),
-                          ),
-                        ],
-                      ]),
-                    ]),
-                  ),
-                ),
-              ]),
-            ),
-          ),
+        child: _CadreUltra(
+          element: e,
+          image: eleve.image,
+          penche: penche,
+          t: t,
+          numero: '${f.num}',
+          nom: eleve.nom,
+          pastille: _pastilleElement(e),
+          medaillons: [
+            _image(f.animal!.image),
+            _image(f.vege!.image),
+            f.nature == null ? const SizedBox.shrink() : _image(f.nature!.image, iconeDevoir(f.nature!.famille)),
+            f.pays == null ? const SizedBox.shrink() : _image(f.pays!.drapeau),
+          ],
+          genre: 'Élément ${e.nom} · ${f.matiere.titre}',
+          icone: Icons.auto_awesome_rounded,
+          pouvoir: 'Famille réunie',
+          effet: 'La manche gagnée vaut deux points.',
+          forces: [for (final (i, n) in [f.forces.$1, f.forces.$2, f.forces.$3].indexed) (Force.values[i].nom, n, Force.values[i].couleur)],
+          pied: 'Leçon ${f.num} · ${f.lecon.titre}',
         ),
       ),
     );
   }
 
   static Widget _image(String chemin, [IconData? sinon]) => Image.asset(chemin, fit: BoxFit.cover, alignment: const Alignment(0, -.5), width: double.infinity, height: double.infinity, excludeFromSemantics: true, errorBuilder: (_, _, _) => Icon(sinon ?? Icons.star_rounded, size: 40));
+}
+
+/// La carte magique d'une matière : un objet du jeu des cinq éléments, transformé.
+class CarteMagie extends StatelessWidget {
+  const CarteMagie(this.carte, {super.key, this.penche = Offset.zero, this.t = 0});
+  final CarteMagique carte;
+  final Offset penche;
+  final double t;
+
+  @override
+  Widget build(BuildContext context) {
+    final e = carte.element;
+    return Semantics(
+      label: 'Carte magique $nomUltra : ${carte.nom}, ${carte.matiere.titre}, élément ${e.nom}',
+      child: ExcludeSemantics(
+        child: _CadreUltra(
+          element: e,
+          image: carte.image,
+          cadrage: Alignment.center,
+          entiere: true,
+          penche: penche,
+          t: -t,
+          numero: 'M',
+          nom: carte.nom,
+          pastille: _pastilleElement(e),
+          genre: 'Carte magique · ${carte.matiere.titre}',
+          icone: Icons.auto_fix_high_rounded,
+          pouvoir: 'Matière réunie',
+          effet: 'Pose-la avec une carte de ta main.',
+          forces: [('Points', '+${Duel.magie}', Force.savoir.couleur), ('Par duel', '1 fois', Force.courage.couleur), ('Familles', carte.total, Force.vitesse.couleur)],
+          pied: 'Toutes les leçons : ${carte.matiere.titre}',
+        ),
+      ),
+    );
+  }
+}
+
+/// La carte suprême : Riko transformé, gagné avec toutes les matières. C'est la fin du jeu.
+class CarteSupreme extends StatelessWidget {
+  const CarteSupreme(this.fin, {super.key, this.penche = Offset.zero, this.t = 0});
+  final FinDuJeu fin;
+  final Offset penche;
+  final double t;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        label: 'Carte suprême : Riko $nomUltra, toutes les matières réunies',
+        child: ExcludeSemantics(
+          child: _CadreUltra(
+            element: ElementCarte.terre,
+            image: FinDuJeu.image,
+            cadrage: const Alignment(0, -.7),
+            penche: penche,
+            t: t,
+            numero: 'R',
+            nom: 'Riko',
+            pastille: PastilleCarte(couleur: ElementCarte.terre.sombre, bord: Metal.or.eclat, child: Row(mainAxisSize: MainAxisSize.min, children: [for (final e in ElementCarte.values) Icon(e.icone, size: 13, color: e.clair)])),
+            genre: 'Carte suprême · Les cinq éléments',
+            icone: Icons.emoji_events_rounded,
+            pouvoir: 'Toute l\'école réunie',
+            effet: 'La carte magique, à chaque manche !',
+            forces: [('Matières', fin.total, Force.savoir.couleur), ('Familles', fin.familles, Force.courage.couleur), ('Par manche', '+${Duel.magie}', Force.vitesse.couleur)],
+            pied: 'L\'école de Riko · Le jeu est fini, bravo !',
+          ),
+        ),
+      );
 }
 
 /// Une image floutée (l'aura d'un personnage).
@@ -299,10 +375,10 @@ class _Medaillon extends StatelessWidget {
   final Widget child;
   @override
   Widget build(BuildContext context) => Container(
-        width: 74,
-        height: 74,
+        width: 62,
+        height: 62,
         clipBehavior: Clip.antiAlias,
-        foregroundDecoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 3.5)),
+        foregroundDecoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 3)),
         decoration: BoxDecoration(shape: BoxShape.circle, color: e.clair, boxShadow: [BoxShadow(color: e.sombre.withValues(alpha: .7), blurRadius: 9, offset: const Offset(0, 4)), BoxShadow(color: e.clair, blurRadius: 12)]),
         child: child,
       );
@@ -382,7 +458,7 @@ class CarteDeFamille extends StatelessWidget {
     return switch (membre) {
       Membre.animal => RectoCarte(f.animal!, metal),
       Membre.vege => RectoCarte(f.vege!, metal),
-      Membre.nature => f.nature == null ? CarteCachee(membre) : RectoDevoir(f.nature!),
+      Membre.nature => f.nature == null ? CarteCachee(membre) : RectoDevoir(f, toujours: toujours),
       Membre.pays => f.pays == null ? CarteCachee(membre) : RectoPays(f.pays!),
       Membre.element => RectoElement(f.element),
     };
@@ -418,6 +494,6 @@ Widget rectoDuel(CarteDuel c) => c.ultra
     ? CarteUltra(c.famille)
     : switch (c.membre!) {
         Membre.vege => RectoCarte(c.famille.vege!, c.metal),
-        Membre.nature => RectoDevoir(c.famille.nature!),
+        Membre.nature => RectoDevoir(c.famille),
         _ => RectoCarte(c.famille.animal!, c.metal),
       };
