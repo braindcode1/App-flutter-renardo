@@ -12,7 +12,7 @@ export const REGLES = [
   ['Explore', 'Glisse ton doigt à gauche pour marcher. À droite, tourne la vue. Le gros bouton vert te fait sauter.'],
   ['Apprends', 'Chaque pierre levée est une leçon. Réussis-la : la pierre s\'allume, et tu gagnes des étoiles.'],
   ['Saute sur les vilains', 'Hop, sur leur tête : ils sourient et te donnent des pièces. La Piquante, elle, on la contourne !'],
-  ['Trouve les pouvoirs', 'La fleur lance de la lumière. L\'étoile et le petit Renardeau te rendent invincible.'],
+  ['Trouve les pouvoirs', 'La fleur lance de la lumière. L\'étoile et le petit Riko te rendent invincible.'],
   ['Prends le volant', 'Roule dans tous les mondes. Les boîtes donnent un objet : touche le bouton pour le lancer.'],
   ['Gagne la coupe', 'Cours contre tes amis, dans les cinq mondes. Trois niveaux : Tout doux, Vif et Champion.'],
   ['Construis ton île', 'Achète des artefacts avec tes pièces et tes étoiles, dessine ta piste, et pose tes jeux préférés.'],
@@ -29,7 +29,7 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- le menu
   function menu() {
     if (S.occupe()) return; ouvrir('Mon aventure', 'Que veux-tu faire ?', 'tuiles');
-    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Renardeau', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Renardeau', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
+    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Riko', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Riko', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
       const b = el('button'); b.style.background = coul; b.innerHTML = S.svg(ic); b.append(el('b', '', nom), el('small', '', mot)); b.onclick = action; corps.append(b);
     }
   }
@@ -116,7 +116,7 @@ export function creerMenus(S) {
 
   // ---------------------------------------------------------------- les contes déjà vus se revoient ; les autres attendent dans leur monde
   function contes() {
-    ouvrir('Les contes', 'Cinq petits riens, racontés par Renardeau', 'niveaux');
+    ouvrir('Les contes', 'Cinq petits riens, racontés par Riko', 'niveaux');
     for (const [id, k] of Object.entries(CONTES)) { const vu = S.donnees.contes.includes(id), b = el('button', vu ? '' : 'loin'); b.append(el('b', '', vu ? k.titre : 'Un conte à découvrir'), el('small', '', vu ? k.sous : `Il t'attend : ${S.nom(id)}`), el('em', '', vu ? '▶' : '')); b.onclick = async () => { if (!vu) { sons.verrou(); return; } fermer(); if (S.monde.id !== id) await S.aller(id); S.raconter(id, true); }; corps.append(b); }
   }
 
@@ -128,7 +128,7 @@ export function creerMenus(S) {
       a.replaceChildren(); rang.forEach((r, g) => { a.append(el('h2', '', r)); const l = el('div', 'rang'); for (const m of FAMILLE.filter((x) => x.g === g)) { const b = el('button', places.has(m.id) ? 'mis' : ''); b.dataset.id = m.id; if (places.has(m.id)) b.append(img(m.id), el('small', '', m.nom)); else b.append(el('i', '', '?'), el('small', '', m.role.replace(/^l'|^la |^le /, ''))); b.onclick = () => poser(m.id); l.append(b); } a.append(l); });
       reserve.replaceChildren(...FAMILLE.filter((m) => !places.has(m.id)).sort((x, y) => (x.id < y.id ? -1 : 1)).map((m) => { const b = el('button', main === m.id ? 'ici' : ''); b.dataset.p = m.id; b.append(img(m.id), el('small', '', m.nom)); b.onclick = () => { main = m.id; sons.clic(); $('#fsous').textContent = `${m.nom} : « ${m.mot} »`; dessiner(); }; return b; }));
     };
-    const poser = (id) => { if (!main || places.has(id)) return; const m = membre(main), ok = id === main || membre(id).role === m.role; if (!ok) { sons.verrou(); $('#fsous').textContent = `Pas tout à fait. ${m.nom}, c'est ${m.role}.`; return; } places.add(main); sons.pose(); $('#fsous').textContent = `${m.nom}, c'est ${m.role} de Renardeau. Bravo !`; main = null; dessiner(); if (places.size === FAMILLE.length) { sons.fanfare(); if (!S.donnees.eclats.includes('arbre-famille')) { S.gagnerEclat('arbre-famille'); S.gagnerPieces(20); } setTimeout(() => quiz(0, 0), 1700); } };
+    const poser = (id) => { if (!main || places.has(id)) return; const m = membre(main), ok = id === main || membre(id).role === m.role; if (!ok) { sons.verrou(); $('#fsous').textContent = `Pas tout à fait. ${m.nom}, c'est ${m.role}.`; return; } places.add(main); sons.pose(); $('#fsous').textContent = `${m.nom}, c'est ${m.role} de Riko. Bravo !`; main = null; dessiner(); if (places.size === FAMILLE.length) { sons.fanfare(); if (!S.donnees.eclats.includes('arbre-famille')) { S.gagnerEclat('arbre-famille'); S.gagnerPieces(20); } setTimeout(() => quiz(0, 0), 1700); } };
     dessiner(); corps.append(reserve, a, bouton('Passer au quiz de la famille', () => quiz(0, 0), 'grand gris'));
   }
   function quiz(k, bons) {

@@ -13,7 +13,7 @@ export const MONDES = {
   vent: { nom: 'Le monde du Vent', rayon: 48, base: 5, relief: 3.2, mer: -6, terrasses: 1.2 },
   air: { nom: "Le monde de l'Air", rayon: 56, base: 0, relief: 0, mer: -14, flottant: true },
   harmonie: { nom: "Le jardin de l'Harmonie", rayon: 28, base: 2, relief: 0.8, mer: -8 },
-  famille: { nom: 'Le village des Renardeau', rayon: 30, base: 1.5, relief: 1.1, mer: 0 },
+  famille: { nom: 'Le village de Riko', rayon: 30, base: 1.5, relief: 1.1, mer: 0 },
   ile: { nom: 'Mon île', rayon: 52, base: 1.7, relief: 1.6, mer: 0 },
 };
 

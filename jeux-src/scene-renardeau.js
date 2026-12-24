@@ -195,7 +195,7 @@ function image(dt) {
 async function demarrer() {
   try {
     preparerScene();
-    const gltf = await charger('/3d/renardeau.glb');
+    const gltf = await charger(`/3d/renardeau.glb${new URLSearchParams(location.search).has('perso') ? `?perso=${new URLSearchParams(location.search).get('perso')}` : ''}`);
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
     preparerConfettis();

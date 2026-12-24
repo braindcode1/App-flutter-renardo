@@ -19,6 +19,7 @@ import 'ecrans/visite.dart';
 import 'widgets/sons.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
+import 'data/personnages.dart';
 
 /// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
 final clefNavigation = GlobalKey<NavigatorState>();
@@ -30,6 +31,8 @@ Future<void> main() async {
   final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
   Sons.permis = () => progres.sonsCircuit;
+  Equipe.lire(progres);
+  progres.addListener(() => Equipe.lire(progres)); // un autre enfant : son guide
   await Album.charger();
   await chargerKits();
   await Monde.charger();
@@ -45,7 +48,7 @@ class RenardeauApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'Renardeau',
+        title: 'L\'école de Riko',
         debugShowCheckedModeBanner: false,
         theme: themeRenardeau(),
         // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
@@ -241,7 +244,7 @@ class _OuvertureState extends State<Ouverture> with SingleTickerProviderStateMix
                 opacity: titre.value.clamp(0, 1),
                 child: Transform.scale(
                   scale: .6 + .4 * titre.value,
-                  child: const Text('Renardeau', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 46, color: Couleurs.orange)),
+                  child: const Text("L'école de Riko", style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 40, color: Couleurs.orange)),
                 ),
               ),
               Opacity(

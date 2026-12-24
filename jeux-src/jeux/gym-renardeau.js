@@ -13,7 +13,7 @@ const MOUVEMENTS = [
 ];
 const LONGUEURS = [2, 2, 3, 3, 3, 4, 4];
 const N = LONGUEURS.length;
-const IDEE = "Une danse est une suite de mouvements qu'on peut répéter : c'est un enchaînement. Regarde Renardeau, puis refais son enchaînement dans l'ordre.";
+const IDEE = "Une danse est une suite de mouvements qu'on peut répéter : c'est un enchaînement. Regarde Riko, puis refais son enchaînement dans l'ordre.";
 const Y_CARTES = 3.4;
 
 export default {
@@ -213,11 +213,11 @@ export default {
       api.apres(5.5, nouvelle);
     };
 
-    hud.consigne('La gym de Renardeau');
+    hud.consigne('La gym de Riko');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);
-    api.dire(`La gym de Renardeau ! ${IDEE}`);
+    api.dire(`La gym de Riko ! ${IDEE}`);
     exposer();
     api.apres(6.5, nouvelle);
 

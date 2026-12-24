@@ -3,6 +3,8 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 
+import '../data/personnages.dart';
+
 /// Petit serveur local (127.0.0.1 uniquement) qui sert les jeux 3D et leurs
 /// modèles depuis les fichiers embarqués dans l'application. Rien ne sort du
 /// téléphone : les jeux n'ont besoin d'aucune connexion.
@@ -65,7 +67,8 @@ class ServeurJeux {
       });
 
   /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
-  Uri adresseScene({String cadre = 'boite', bool entree = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}');
+  /// [perso] : le personnage à montrer ; par défaut le guide choisi par l'enfant.
+  Uri adresseScene({String cadre = 'boite', bool entree = false, String? perso}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}${perso == null ? '' : '&perso=$perso'}');
 
   /// Adresse de la carte « Mon école » (jeux-src/scene-carte.js).
   Uri adresseCarte() => Uri.parse('http://127.0.0.1:${_serveur.port}/carte');
@@ -105,6 +108,14 @@ class ServeurJeux {
       if (q.uri.path == '/config.json' || q.uri.path == '/3d/carte/liste.json') {
         r.headers.set('content-type', _types['json']!);
         r.add(utf8.encode(jsonEncode(q.uri.path == '/config.json' ? config : await modelesCarte())));
+      } else if (q.uri.path == '/3d/renardeau.glb') {
+        // le personnage : celui demandé, sinon le guide choisi ; son fichier, puis les gestes communs à tous
+        r.headers.set('content-type', _types['glb']!);
+        r.headers.set('cache-control', 'no-store');
+        for (final f in [Equipe.de(q.uri.queryParameters['perso'] ?? Equipe.guide.value).id, 'gestes']) {
+          final octets = await rootBundle.load('assets/3d/profs/$f.bin');
+          r.add(octets.buffer.asUint8List(octets.offsetInBytes, octets.lengthInBytes));
+        }
       } else {
         final f = fichier(q.uri.path);
         if (f == null) {

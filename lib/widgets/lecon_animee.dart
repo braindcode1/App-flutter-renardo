@@ -148,7 +148,7 @@ class _LeconAnimeeState extends State<LeconAnimee> with TickerProviderStateMixin
           top: 10,
           child: IconButton.filled(
             key: const Key('voir-video'),
-            tooltip: 'Voir en grand avec Renardeau',
+            tooltip: 'Voir en grand avec Riko',
             style: IconButton.styleFrom(backgroundColor: Colors.black38, minimumSize: const Size(48, 48)),
             onPressed: () {
               if (lancee && !temps.isCompleted) _jouer();

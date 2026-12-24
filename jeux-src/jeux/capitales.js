@@ -41,7 +41,7 @@ export default {
     api.jouer('Wave_One_Hand');
 
     hud.temps(0);
-    hud.consigne('Écoute Renardeau, puis choisis la capitale.');
+    hud.consigne('Écoute Riko, puis choisis la capitale.');
     api.dire("La capitale, c'est la ville où se trouvent le gouvernement et le parlement d'un pays. Ce n'est pas toujours la plus grande ville\u00a0!");
     monde.verrou = true;
     monde.tournerVers(30, 10, 3.2, 1);

@@ -16,7 +16,7 @@ import 'livre.dart';
 
 /// Ce que Renardeau dit en présentant son école (clip → phrase).
 const phrasesEcole = {
-  'ecole-intro': "Bienvenue dans mon école ! Je suis Renardeau, et ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
+  'ecole-intro': "Bienvenue à l'école de Riko ! Ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
   'ecole-visite': "C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.",
   'ecole-fin': "Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?",
 };
@@ -314,7 +314,7 @@ class _Entete extends StatelessWidget {
             ],
             if (visiter != null) ...[
               const SizedBox(width: 8),
-              _Rond(cle: 'visiter', icone: Icons.flag_rounded, couleur: Couleurs.orange, aide: 'Visiter mon école avec Renardeau', onTap: visiter!),
+              _Rond(cle: 'visiter', icone: Icons.flag_rounded, couleur: Couleurs.orange, aide: 'Visiter mon école avec Riko', onTap: visiter!),
             ],
             if (basculer != null) ...[
               const SizedBox(width: 8),

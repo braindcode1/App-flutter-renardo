@@ -14,6 +14,7 @@ import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 import 'explication.dart';
 import 'livre.dart';
+import '../data/personnages.dart';
 
 /// Une étape de la visite guidée.
 class EtapePresentation {
@@ -52,7 +53,7 @@ class EcranPresentation extends StatefulWidget {
       EtapePresentation(
         titre: surnom.isEmpty ? 'Bienvenue dans ma forêt !' : 'Bienvenue, $surnom !',
         clip: 'presente-bonjour',
-        texte: "Coucou ! Je suis Renardeau. Dans mon appli, il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?",
+        texte: "Coucou ! Bienvenue à l'école de Riko. Ici, il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?",
         couleur: Couleurs.orange,
         geste: Animations3D.coucou,
       ),
@@ -206,7 +207,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
               child: Image.asset(e.image!, fit: BoxFit.cover, width: double.infinity, height: double.infinity, color: Colors.white24, colorBlendMode: BlendMode.lighten, errorBuilder: (_, _, _) => const SizedBox.shrink()),
             ),
           ),
-        SceneRenardeau(controleur: controleur, pose2d: e.matiere?.pose ?? 'eleve-marche', plein: true, entree: true),
+        SceneRenardeau(controleur: controleur, perso: Equipe.guide.value, pose2d: e.matiere?.pose ?? 'eleve-marche', plein: true, entree: true),
         SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 14),

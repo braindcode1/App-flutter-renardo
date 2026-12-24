@@ -277,14 +277,14 @@ function brumes(plan, questions) {
         m.visible = false; if (coeurs < 3) { coeurs++; majHud(); }
       } else {
         geste('Confused_Scratch'); coeurs--; majHud(true); sons.verrou();
-        await dialogue('Renardeau', `Presque ! La bonne réponse : ${q.vrai ? "c'est vrai" : "c'est faux"}. On apprend en se trompant.`, ["D'accord"]);
+        await dialogue('Riko', `Presque ! La bonne réponse : ${q.vrai ? "c'est vrai" : "c'est faux"}. On apprend en se trompant.`, ["D'accord"]);
         if (coeurs <= 0) await repos();
       }
     }, { icone: 'brume', type: 'brume' });
   });
 }
 async function repos() {
-  await dialogue('Renardeau', "Je suis un peu fatigué. Une petite pause sous un arbre, et on repart ! Tu n'as rien perdu.", ['On se repose']);
+  await dialogue('Riko', "Je suis un peu fatigué. Une petite pause sous un arbre, et on repart ! Tu n'as rien perdu.", ['On se repose']);
   await fondu(true); coeurs = 3; majHud(); [joueur.x, joueur.z] = monde.plan.place; await fondu(false);
 }
 
@@ -375,13 +375,13 @@ const PLACES_FAMILLE = { meme: [0, -1.2], papi: [-1.7, 2.2], mamie: [1.7, 2.2], 
 async function village2(plan) {
   const [g, maison, fontaine] = await Promise.all([gabarit('aventure/famille'), sculpte('maison-citrouille', 9), sculpte('fontaine', 3.4)]); if (monde.plan !== plan) return; monde.gens = {};
   if (maison) { poser(maison, 0, -9.5, 0, -0.05); mur(0, -9.5, 4); } if (fontaine) { poser(fontaine, 9, 0, 0, -0.05); mur(9, 0, 2); }
-  const enseigne = texte('Chez les Renardeau', 'quatre générations', '#c43d5e'); enseigne.position.set(0, plan.base + 10.4, -8.5); monde.groupe.add(horsFilm(enseigne));
+  const enseigne = texte('Chez les Riko', 'quatre générations', '#c43d5e'); enseigne.position.set(0, plan.base + 10.4, -8.5); monde.groupe.add(horsFilm(enseigne));
   if (g) for (const [id, [x, z]] of Object.entries(PLACES_FAMILLE)) {
     const m = membre(id), c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), id), cap = Math.atan2(-x * 0.35, 14 - z); o.traverse((q) => { if (q.isMesh) q.receiveShadow = true; }); poser(o, x, z, cap); mur(x, z, 0.45);
     const mx = new THREE.AnimationMixer(o), A = (n) => mx.clipAction(g.animations.find((a) => a.name === n)), repos = A('Idle_11'); repos.play(); repos.time = Math.abs(x * 0.7 + z) % 3; monde.mixers.push(mx); monde.gens[id] = { x, z, t: m.t };
     let salue = 0; const geste2 = (n) => { const a = A(n); a.reset().setLoop(THREE.LoopOnce, 1); a.clampWhenFinished = false; a.play(); repos.crossFadeTo(a, 0.25, false); setTimeout(() => { repos.reset().play(); a.crossFadeTo(repos, 0.3, false); }, Math.max(700, a.getClip().duration * 1000 - 350)); };
     monde.majs.push((t) => { if (m.dos) o.userData.colonne.rotation.x += m.dos; if (t > salue && !cinema.actif() && Math.hypot(x - joueur.x, z - joueur.z) < 4) { salue = t + 25; geste2('Wave_One_Hand'); } });
-    objet(x + Math.sin(cap) * 0.6, z + Math.cos(cap) * 0.6, 2.4, ['Parler', m.nom], async () => { regarder({ x, z }); sons.clic(); geste2('Talk_with_Hands_Open'); await dialogue(`${m.nom}, ${m.role} de Renardeau`, m.mot, ['Merci !']); if (!donnees.famille.includes(id)) { donnees.famille.push(id); garder(); const reste = Object.keys(PLACES_FAMILLE).filter((k) => !donnees.famille.includes(k)).length; if (reste) { gagnerPieces(3); bandeau('Un portrait de plus !', `Encore ${reste} à rencontrer`); } else { gagnerPieces(20); sons.fanfare(); if (!donnees.eclats.includes('famille')) gagnerEclat('famille'); bandeau('Toute la famille !', "L'arbre généalogique t'attend"); } } }, { icone: 'parler', type: 'ami' });
+    objet(x + Math.sin(cap) * 0.6, z + Math.cos(cap) * 0.6, 2.4, ['Parler', m.nom], async () => { regarder({ x, z }); sons.clic(); geste2('Talk_with_Hands_Open'); await dialogue(`${m.nom}, ${m.role} de Riko`, m.mot, ['Merci !']); if (!donnees.famille.includes(id)) { donnees.famille.push(id); garder(); const reste = Object.keys(PLACES_FAMILLE).filter((k) => !donnees.famille.includes(k)).length; if (reste) { gagnerPieces(3); bandeau('Un portrait de plus !', `Encore ${reste} à rencontrer`); } else { gagnerPieces(20); sons.fanfare(); if (!donnees.eclats.includes('famille')) gagnerEclat('famille'); bandeau('Toute la famille !', "L'arbre généalogique t'attend"); } } }, { icone: 'parler', type: 'ami' });
   }
   poser(D.etabli(), -9, 1, 0.8); mur(-9, 1, 0.9); objet(-8.4, 2, 2.8, ['Ranger', "L'arbre de la famille"], () => menus.arbre(), { icone: 'coeur', type: 'atelier' });
 }

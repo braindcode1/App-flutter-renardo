@@ -209,7 +209,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
             const SizedBox(height: 14),
             GrosBouton(
               key: const Key('tutoriel-kit'),
-              texte: 'Renardeau te montre',
+              texte: 'Riko te montre',
               sousTexte: 'pas à pas, avec sa voix',
               icone: Icons.play_circle_fill_rounded,
               couleur: c,

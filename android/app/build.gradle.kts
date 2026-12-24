@@ -41,12 +41,12 @@ android {
     productFlavors {
         create("internet") {
             dimension = "connexion"
-            manifestPlaceholders["nom"] = "Renardeau"
+            manifestPlaceholders["nom"] = "L'école de Riko"
         }
         create("horsligne") {
             dimension = "connexion"
             applicationIdSuffix = ".horsligne" // les deux versions s'installent côte à côte pour les comparer
-            manifestPlaceholders["nom"] = "Renardeau sans Internet"
+            manifestPlaceholders["nom"] = "L'école de Riko sans Internet"
         }
     }
 

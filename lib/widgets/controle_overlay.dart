@@ -69,7 +69,7 @@ class _ControleOverlayState extends State<ControleOverlay> with WidgetsBindingOb
     if (_prevenu || reste <= 0 || ecran == null) return;
     _prevenu = true;
     ScaffoldMessenger.maybeOf(ecran)?.showSnackBar(
-      const SnackBar(duration: Duration(seconds: 8), content: Text('Encore deux minutes avec Renardeau : finis ce que tu fais !')),
+      const SnackBar(duration: Duration(seconds: 8), content: Text('Encore deux minutes avec Riko : finis ce que tu fais !')),
     );
   }
 

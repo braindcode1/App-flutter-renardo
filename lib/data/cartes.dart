@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import 'contenu.dart';
+import 'personnages.dart';
 import 'progres.dart';
 import 'revisions.dart';
 
@@ -141,13 +142,13 @@ class Album {
   CarteAlbum deMatiere(Salle s) => CarteAlbum(
         cle: 'matiere-${s.id}',
         numero: '★',
-        nom: 'Renardeau',
+        nom: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).nom,
         espece: 'Carte maîtresse',
-        pouvoir: 'Maître renard',
+        pouvoir: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).role,
         effet: 'Une fois par partie, gagne la manche sans comparer.',
         lecon: '${s.activites.length} leçons',
         matiere: s.matiere,
-        image: 'assets/renardeau/renardeau-${s.matiere.pose}.webp',
+        image: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).image,
         forces: const (80, 80, 80),
         maitresse: true,
         collection: collection,

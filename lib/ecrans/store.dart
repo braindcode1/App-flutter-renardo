@@ -709,7 +709,7 @@ class CarteVideo extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(jeu.titre, maxLines: petite ? 1 : 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: petite ? 16 : 18, height: 1.15, color: Couleurs.encre)),
-                  Text('Renardeau · ${nomMatiere(ileDuJeu(jeu, contenu))}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: _gris)),
+                  Text('Riko · ${nomMatiere(ileDuJeu(jeu, contenu))}', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: _gris)),
                 ]),
               ),
             ]),

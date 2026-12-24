@@ -322,9 +322,9 @@ export default {
     api.boutons([]);
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Le potager de Renardeau');
+    hud.consigne('Le potager de Riko');
     hud.question(IDEE);
-    api.dire(`Le potager de Renardeau ! ${IDEE}`);
+    api.dire(`Le potager de Riko ! ${IDEE}`);
     dessiner();
     exposer();
     api.apres(5, nouvelle);

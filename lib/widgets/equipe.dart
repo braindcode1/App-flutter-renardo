@@ -80,7 +80,7 @@ class Capitaine extends StatelessWidget {
       Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
         decoration: BoxDecoration(color: m?.couleur ?? const Color(0xFF6F8579), borderRadius: BorderRadius.circular(12)),
-        child: Text(m == null ? 'Capitaine Renardeau' : 'Capitaine en ${m.nom.toLowerCase()}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Colors.white)),
+        child: Text(m == null ? 'Capitaine Riko' : 'Capitaine en ${m.nom.toLowerCase()}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Colors.white)),
       ),
     ]);
   }
@@ -152,7 +152,7 @@ class CouvertureAlbum extends StatelessWidget {
                   padding: const EdgeInsets.fromLTRB(40, 56, 40, 50),
                   child: Column(children: [
                     Text('Les équipes de', style: _gros.copyWith(fontSize: 46, color: const Color(0xFFFFE9A8))),
-                    Text('Renardeau', style: _gros.copyWith(fontSize: 116)),
+                    Text('Riko', style: _gros.copyWith(fontSize: 116)),
                     const Spacer(),
                     const Renardeau('eleve-trophee', hauteur: 430),
                     const Spacer(),

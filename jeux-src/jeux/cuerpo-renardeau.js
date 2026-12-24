@@ -76,7 +76,7 @@ export default {
     exposer();
 
     api.touchable(renard.groupe, () => {
-      if (ouvert) { const p = tirage[manche]; api.dire(`Renardeau montre ${p.montre}. Touche le mot espagnol.`); montrer(p); }
+      if (ouvert) { const p = tirage[manche]; api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`); montrer(p); }
     });
 
     const finir = () => {
@@ -108,7 +108,7 @@ export default {
         const faux = choix[i];
         hud.bandeau(`C'était « ${p.es} »`, '#C0392B', 2200);
         hud.question(`${cap(p.fr)} = ${p.es}\n(« ${faux.es} », ce sont ${faux.fr})`);
-        api.dire(`Pas tout à fait : tu as touché le mot pour ${faux.fr}. Renardeau montrait ${p.fr}. En espagnol, ça se dit : ${p.son}.`);
+        api.dire(`Pas tout à fait : tu as touché le mot pour ${faux.fr}. Riko montrait ${p.fr}. En espagnol, ça se dit : ${p.son}.`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         api.apres(5.5, nouvelle);
       }
@@ -123,8 +123,8 @@ export default {
       bon = choix.indexOf(p);
       api.boutons(choix.map((c, k) => ({ html: c.es, classe: `texte ${COULEURS[k]}`, action: () => choisir(k), touche: String(k + 1) })));
       hud.consigne(`Mot ${manche + 1} / ${MANCHES} — touche le mot espagnol`);
-      hud.question(`Renardeau montre ${p.montre}. En espagnol ?`);
-      api.dire(`Renardeau montre ${p.montre}. Touche le mot espagnol.`);
+      hud.question(`Riko montre ${p.montre}. En espagnol ?`);
+      api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`);
       montrer(p);
       api.apres(0.6, () => { ouvert = true; exposer(); });
     };
@@ -134,7 +134,7 @@ export default {
     hud.temps(0);
     hud.consigne('Regarde, puis touche le bon mot.');
     hud.question('El cuerpo = le corps');
-    api.dire(`El cuerpo ! ${IDEE} Regarde ce que Renardeau montre, puis touche le bon mot.`);
+    api.dire(`El cuerpo ! ${IDEE} Regarde ce que Riko montre, puis touche le bon mot.`);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     api.apres(6, nouvelle);
 

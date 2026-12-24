@@ -71,13 +71,13 @@ export const CONTES = {
     { p: 'survol', t: 'Chaque étoile gagnée devient un phare, un manège, un château.' },
     { p: 'large2', t: 'Ici, c\'est toi qui dessines le monde.' },
   ] },
-  famille: { titre: 'Les lunettes rondes', sous: 'L\'histoire de la famille Renardeau', plans: [
-    { p: 'large', t: 'Chez les Renardeau, tout le monde porte des lunettes rondes. Personne ne sait plus qui a commencé.' },
+  famille: { titre: 'Les lunettes rondes', sous: 'L\'histoire de la famille Riko', plans: [
+    { p: 'large', t: 'Chez les Riko, tout le monde porte des lunettes rondes. Personne ne sait plus qui a commencé.' },
     { p: 'proche', qui: ['meme'], t: 'Mémé Violette aime : le bruit des pages qu\'on tourne. Elle n\'aime pas : les escaliers.' },
     { p: 'proche', qui: ['papi', 'mamie'], t: 'Son fils, Papi Marron, a rencontré Mamie Mirabelle dans une file d\'attente. La file n\'avançait pas. Eux, si.' },
     { p: 'proche', qui: ['papa', 'maman'], t: 'Leur fils, Papa Rouvre, a épousé Maman Églantine. Ils lisent le même livre, chacun par un bout.' },
     { p: 'proche', qui: ['tonton', 'tata'], t: 'Leur autre fils, Tonton Basile, a épousé Tata Capucine, un jour de grand vent.' },
-    { p: 'proche', qui: ['tilleul', 'myrtille'], t: 'Tilleul, Prunelle et Myrtille sont leurs enfants. Ce sont donc les cousins de Renardeau.' },
+    { p: 'proche', qui: ['tilleul', 'myrtille'], t: 'Tilleul, Prunelle et Myrtille sont leurs enfants. Ce sont donc les cousins de Riko.' },
     { p: 'proche', qui: ['soeur', 'bebe'], t: 'Luciole, sa petite sœur, pose 97 questions par jour. Noisette, le bébé, ne répond à aucune.' },
     { p: 'large2', t: 'Une famille, à quoi ça sert ? À savoir d\'où l\'on vient, pour oser aller plus loin. Et il y a mille façons d\'en être une.' },
   ] },

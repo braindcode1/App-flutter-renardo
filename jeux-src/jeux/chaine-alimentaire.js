@@ -364,7 +364,7 @@ export default {
 
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Écoute Renardeau.');
+    hud.consigne('Écoute Riko.');
     hud.question(IDEE);
     api.dire(`Qui mange qui ? ${IDEE} La flèche veut dire : est mangé par. Touche les êtres vivants dans le bon ordre.`);
     exposer();

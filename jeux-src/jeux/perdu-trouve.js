@@ -8,7 +8,7 @@
 
 const SITUATIONS = [
   {
-    q: "Au parc, Renardeau ne voit plus son adulte. Que fait-il d'abord ?",
+    q: "Au parc, Riko ne voit plus son adulte. Que fait-il d'abord ?",
     bien: "Oui ! D'abord, on s'arrête et on respire. On ne court pas partout.",
     choix: [
       { t: "S'arrêter", bon: true },
@@ -17,7 +17,7 @@ const SITUATIONS = [
     ],
   },
   {
-    q: 'Renardeau a un peu peur. Avoir un peu peur, c\'est…',
+    q: 'Riko a un peu peur. Avoir un peu peur, c\'est…',
     bien: "Oui, c'est normal d'avoir un peu peur. Et il y a toujours une solution.",
     choix: [
       { t: 'Normal', bon: true },
@@ -216,7 +216,7 @@ export default {
       ouvert = false;
       api.boutons([]);
       hud.consigne('');
-      const texte = "Renardeau a retrouvé son adulte ! On s'arrête, on demande de l'aide, et on ne suit personne.";
+      const texte = "Riko a retrouvé son adulte ! On s'arrête, on demande de l'aide, et on ne suit personne.";
       hud.question(texte);
       api.dire(texte);
       api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });

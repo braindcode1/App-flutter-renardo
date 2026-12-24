@@ -260,7 +260,7 @@ class BoutonAventure extends StatelessWidget {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
                       const Text('Les cinq éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
-                      Text(n == 0 ? 'Pars à l\'aventure avec Renardeau !' : '$n lumière${n > 1 ? 's' : ''} sur 5 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
+                      Text(n == 0 ? 'Pars à l\'aventure avec Riko !' : '$n lumière${n > 1 ? 's' : ''} sur 5 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
                     ]),
                   ),
                   const CircleAvatar(radius: 28, backgroundColor: Couleurs.orange, child: Icon(Icons.play_arrow_rounded, size: 40, color: Colors.white)),

@@ -17,6 +17,8 @@ import 'onboarding.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/saisie_code.dart';
 import '../widgets/voix.dart';
+import '../data/personnages.dart';
+import 'personnages.dart';
 
 /// Espace parents : mode d'emploi, règles d'or, lexique, confidentialité.
 class Parents extends StatelessWidget {
@@ -225,11 +227,20 @@ class Parents extends StatelessWidget {
                 onTap: () => _surnom(context),
               ),
               const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('personnage'),
+                leading: const _Pastille(Icons.face_rounded, Couleurs.sapin),
+                title: const Text('Personnage et profs', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: Text('${Equipe.de(Equipe.guide.value).nom} accompagne votre enfant'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => EcranPersonnages.ouvrir(context, progres),
+              ),
+              const Divider(height: 1, indent: 72),
               SwitchListTile(
                 key: const Key('rappel-defi'),
                 secondary: const _Pastille(Icons.notifications_active_rounded, Couleurs.orange),
                 title: const Text('Rappel du défi à 17 h', style: TextStyle(fontWeight: FontWeight.w800)),
-                subtitle: const Text('« 1 jour, 1 leçon, 1 jeu » : Renardeau le rappelle chaque jour. Programmé dans le téléphone, sans Internet.'),
+                subtitle: const Text('« 1 jour, 1 leçon, 1 jeu » : Riko le rappelle chaque jour. Programmé dans le téléphone, sans Internet.'),
                 value: progres.rappelDefi,
                 activeThumbColor: Couleurs.orange,
                 onChanged: (v) async {
@@ -245,7 +256,7 @@ class Parents extends StatelessWidget {
                 key: const Key('musique'),
                 secondary: const _Pastille(Icons.music_note_rounded, Couleurs.violet),
                 title: const Text('Musique de fond', style: TextStyle(fontWeight: FontWeight.w800)),
-                subtitle: const Text('Douce pendant les activités, différente selon les jeux. Elle baisse quand Renardeau parle.'),
+                subtitle: const Text('Douce pendant les activités, différente selon les jeux. Elle baisse quand Riko parle.'),
                 value: progres.musique,
                 activeThumbColor: Couleurs.orange,
                 onChanged: (v) async {
@@ -256,7 +267,7 @@ class Parents extends StatelessWidget {
               const Divider(height: 1, indent: 72),
               SwitchListTile(
                 secondary: const _Pastille(Icons.volume_up_rounded, Couleurs.bleu),
-                title: const Text('Renardeau lit à voix haute', style: TextStyle(fontWeight: FontWeight.w800)),
+                title: const Text('Riko lit à voix haute', style: TextStyle(fontWeight: FontWeight.w800)),
                 subtitle: const Text("Lecture automatique à l'ouverture d'une activité. Voix enregistrée dans l'application, sans Internet."),
                 value: progres.lectureAuto,
                 activeThumbColor: Couleurs.orange,
@@ -267,7 +278,7 @@ class Parents extends StatelessWidget {
                 key: const Key('revoir-tutoriel'),
                 leading: const _Pastille(Icons.school_rounded, Couleurs.vert),
                 title: const Text('Revoir le tutoriel', style: TextStyle(fontWeight: FontWeight.w800)),
-                subtitle: const Text('Renardeau se présente, puis remontre chaque bouton'),
+                subtitle: const Text('Riko se présente, puis remontre chaque bouton'),
                 trailing: const Icon(Icons.play_arrow_rounded),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
@@ -411,7 +422,7 @@ class Parents extends StatelessWidget {
         ),
         const SizedBox(height: 16),
         const Center(
-          child: Text('Renardeau · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
+          child: Text('L\'école de Riko · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
         ),
       ],
     );
@@ -433,13 +444,13 @@ class Parents extends StatelessWidget {
     ),
     (
       'Voix et jeux',
-      'La voix de Renardeau et les jeux 3D sont enregistrés dans l\'application. Les jeux passent par un petit serveur interne au téléphone, jamais par Internet.',
+      'La voix de Riko et les jeux 3D sont enregistrés dans l\'application. Les jeux passent par un petit serveur interne au téléphone, jamais par Internet.',
     ),
     Version.horsLigne
         ? ('Vidéos de cours', 'Les vidéos de cours sont dans l\'application. Elle ne se connecte jamais à Internet.')
         : (
               'Vidéos de cours',
-              'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis le site de Renardeau quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur du site voit alors l\'adresse Internet de l\'appareil.',
+              'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis le site de Riko quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur du site voit alors l\'adresse Internet de l\'appareil.',
             ),
     ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
     ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),

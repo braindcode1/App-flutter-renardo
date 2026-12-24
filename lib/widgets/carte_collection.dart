@@ -355,7 +355,7 @@ class VersoCarte extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(14, 16, 14, 12),
               child: Column(children: [
                 Text(vege ? 'Les Végéfruités de' : 'Les cartes de', style: titreCarte.copyWith(fontSize: 19, color: const Color(0xFFFFE28A))),
-                Text('Renardeau', style: titreCarte.copyWith(fontSize: 42, color: Colors.white, shadows: const [Shadow(color: Colors.black45, blurRadius: 5, offset: Offset(0, 2))])),
+                Text('Riko', style: titreCarte.copyWith(fontSize: 42, color: Colors.white, shadows: const [Shadow(color: Colors.black45, blurRadius: 5, offset: Offset(0, 2))])),
                 const Spacer(),
                 Container(
                   width: 184,
@@ -440,7 +440,7 @@ class VersoFiche extends StatelessWidget {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Renardeau raconte', style: titreCarte.copyWith(fontSize: 14, color: const Color(0xFFFFE28A))),
+                      Text('Riko raconte', style: titreCarte.copyWith(fontSize: 14, color: const Color(0xFFFFE28A))),
                       FittedBox(fit: BoxFit.scaleDown, child: Text(carte.espece, style: titreCarte.copyWith(fontSize: 30, color: Colors.white))),
                     ]),
                   ),
@@ -645,7 +645,7 @@ class FeuilleDiplome extends StatelessWidget {
                       const SizedBox(height: 8),
                       SizedBox(height: 70, width: 620, child: Ruban(titre, couleur: couleur, bord: metal, taille: 38)),
                       const SizedBox(height: 14),
-                      Text('Renardeau félicite', style: petit),
+                      Text('Riko félicite', style: petit),
                       // sans surnom : une ligne pour l'écrire au stylo
                       if (surnom.isEmpty)
                         const SizedBox(height: 74)
@@ -842,7 +842,7 @@ extension FeuillesAlbum on Album {
 
   /// Le grand diplôme, toujours disponible : le score total Renardeau.
   FeuilleDiplome get grandDiplome => FeuilleDiplome(
-        titre: 'École de Renardeau',
+        titre: 'École de Riko',
         joueurs: _joueurs(gagnees),
         surnom: progres.surnom,
         texte: 'a gagné ${gagnees.length} carte${gagnees.length > 1 ? 's' : ''} et terminé ${progres.terminees} leçon${progres.terminees > 1 ? 's' : ''}.',

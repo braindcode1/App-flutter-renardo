@@ -84,7 +84,7 @@ CarteAImprimer carteDeKit(Kit k) => (recto: RectoKit(k), verso: VersoKit(k), ima
 /// Les cartes sur des feuilles A4, neuf par page (63 × 88 mm), chaque page suivie de son verso. Le verso est en miroir :
 /// imprimé en recto verso « bord long », chaque dos tombe derrière sa carte. [avance] : de 0 à 1.
 Future<Uint8List> pdfCartes(BuildContext context, List<CarteAImprimer> cartes, {void Function(double)? avance}) async {
-  final doc = pw.Document(title: 'Les cartes de Renardeau');
+  final doc = pw.Document(title: 'Les cartes de Riko');
   for (var i = 0; i < cartes.length; i += _parFeuille) {
     final rectos = <pw.ImageProvider>[], versos = <pw.ImageProvider>[];
     for (final (k, c) in cartes.skip(i).take(_parFeuille).indexed) {
@@ -104,7 +104,7 @@ Future<Uint8List> pdfCartes(BuildContext context, List<CarteAImprimer> cartes, {
 /// La carte du monde en affiche, sur une feuille A4 couchée.
 Future<Uint8List> pdfPlanisphere(BuildContext context, AfficheMonde affiche) async {
   final image = pw.MemoryImage(await dessiner(context, affiche, tailleDiplome, echelle: 2.6, assets: const ['assets/renardeau/renardeau-eleve-trophee.webp']));
-  final doc = pw.Document(title: 'Le monde de Renardeau')
+  final doc = pw.Document(title: 'Le monde de Riko')
     ..addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
   return doc.save();
 }
@@ -134,7 +134,7 @@ pw.Page _feuille(List<pw.ImageProvider> images, {required bool miroir}) {
 
 /// L'album en papier : la couverture, puis les pages de chaque équipe.
 Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles, {bool couverture = true, void Function(double)? avance}) async {
-  final doc = pw.Document(title: 'L\'album de Renardeau');
+  final doc = pw.Document(title: 'L\'album de Riko');
   final pages = [for (final s in salles) for (var i = 0; i < PageEquipe.pages(album, s); i++) PageEquipe(salle: s, album: album, page: i)];
   Future<void> ajouter(Widget w, List<String> assets) async {
     final image = pw.MemoryImage(await dessiner(context, w, taillePage, echelle: 2, assets: assets));
@@ -152,7 +152,7 @@ Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles
 
 /// Un ou plusieurs diplômes, un par feuille A4 couchée.
 Future<Uint8List> pdfDiplomes(BuildContext context, List<FeuilleDiplome> diplomes) async {
-  final doc = pw.Document(title: 'Diplômes de Renardeau');
+  final doc = pw.Document(title: 'Diplômes de Riko');
   for (final d in diplomes) {
     if (!context.mounted) return Uint8List(0);
     final image = pw.MemoryImage(await dessiner(context, d, tailleDiplome, echelle: 2, assets: ['assets/renardeau/renardeau-${d.pose}.webp', ...d.joueurs]));
@@ -163,7 +163,7 @@ Future<Uint8List> pdfDiplomes(BuildContext context, List<FeuilleDiplome> diplome
 
 /// Les jeux en papier : le mode d'emploi, puis les patrons à taille réelle.
 Future<Uint8List> pdfKits(BuildContext context, List<Kit> liste, {void Function(double)? avance}) async {
-  final doc = pw.Document(title: 'Les jeux en papier de Renardeau');
+  final doc = pw.Document(title: 'Les jeux en papier de Riko');
   final pages = [
     for (final k in liste) ...[
       (ModeEmploi(k) as Widget, [k.image, 'assets/renardeau/renardeau-eleve-marche.webp']),
@@ -181,7 +181,7 @@ Future<Uint8List> pdfKits(BuildContext context, List<Kit> liste, {void Function(
 
 /// L'album des jeux en papier : six cartes par page, à coller ou déjà gagnées.
 Future<Uint8List> pdfAlbumKits(BuildContext context, Progres progres, {void Function(double)? avance}) async {
-  final doc = pw.Document(title: 'L\'album des jeux de Renardeau');
+  final doc = pw.Document(title: 'L\'album des jeux de Riko');
   final pages = PageAlbumKits.pages(progres);
   for (var i = 0; i < pages; i++) {
     if (!context.mounted) return Uint8List(0);

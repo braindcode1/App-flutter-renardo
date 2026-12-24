@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../data/personnages.dart';
 import '../jeux/serveur.dart';
 import 'anim.dart';
 import 'communs.dart';
@@ -95,7 +96,10 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
 /// animations s'enchaînent en fondu. Tant que la scène charge, ou si WebGL ou le modèle échouent, l'image
 /// officielle 2D ([pose2d]) est affichée à sa place.
 class SceneRenardeau extends StatelessWidget {
-  const SceneRenardeau({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d});
+  const SceneRenardeau({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d, this.perso});
+
+  /// Le personnage à montrer (prof de la matière) ; null : le guide choisi par l'enfant.
+  final String? perso;
   final ControleurRenardeau controleur;
   final String pose2d;
 
@@ -113,13 +117,16 @@ class SceneRenardeau extends StatelessWidget {
   static set actif(bool v) => SceneWeb.actif = v;
 
   @override
-  Widget build(BuildContext context) => _SuitLeDoigt(
+  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: _scene);
+
+  Widget _scene(BuildContext context, String guide, Widget? _) => _SuitLeDoigt(
         controleur: controleur,
         child: SceneWeb(
+          key: ValueKey(perso ?? guide), // un autre personnage : une nouvelle scène
           controleur: controleur,
-          adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree),
+          adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree, perso: perso ?? guide),
           repli: LayoutBuilder(
-            builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
+            builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, perso: perso, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
           ),
         ),
       );

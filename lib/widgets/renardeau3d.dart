@@ -8,7 +8,10 @@ import 'voix.dart';
 /// [animation] enchaîne la nouvelle animation en fondu, sans recharger le modèle. Tant que la 3D charge, ou si elle
 /// n'est pas disponible, l'image officielle 2D ([pose2d]) prend sa place.
 class Renardeau3D extends StatefulWidget {
-  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche', this.controleur, this.suitVoix = false, this.montre});
+  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche', this.controleur, this.suitVoix = false, this.montre, this.perso});
+
+  /// Le prof à montrer ; null : le guide choisi par l'enfant.
+  final String? perso;
   final String animation, pose2d;
   final double hauteur;
 
@@ -66,7 +69,7 @@ class _Renardeau3DState extends State<Renardeau3D> with AutomaticKeepAliveClient
     super.build(context);
     return SizedBox(
       height: widget.hauteur,
-      child: SceneRenardeau(controleur: controleur, pose2d: widget.pose2d, hauteur2d: widget.hauteur),
+      child: SceneRenardeau(controleur: controleur, perso: widget.perso, pose2d: widget.pose2d, hauteur2d: widget.hauteur),
     );
   }
 }

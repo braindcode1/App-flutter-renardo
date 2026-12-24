@@ -20,6 +20,7 @@ import '../jeux/catalogue.dart';
 import 'jeux.dart';
 import 'quiz.dart';
 import 'video_lecon.dart';
+import '../data/personnages.dart';
 
 export 'quiz.dart' show etoilesQuiz;
 
@@ -40,6 +41,7 @@ class EcranActivite extends StatefulWidget {
 
 class _EcranActiviteState extends State<EcranActivite> {
   late final a = widget.activite;
+  late final prof = Equipe.presentateur(widget.contenu.chapitres.where((c) => c.n == a.chap).firstOrNull?.matiere);
   late final chap = widget.contenu.chapitre(a.chap);
   late final couleur = couleurHex(chap.couleur);
   late final clair = couleurHex(chap.clair);
@@ -79,7 +81,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 child: SizedBox(
                   width: 300,
                   child: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Renardeau3D(animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
+                    Renardeau3D(perso: prof, animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
                     Text(nb == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     const SizedBox(height: 4),
                     Row(mainAxisSize: MainAxisSize.min, children: [
@@ -172,7 +174,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               CartesDuJeu(contenu: widget.contenu, progres: widget.progres, lecon: a),
               const SizedBox(height: 10),
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
-              Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
+              Renardeau3D(key: const Key('presentateur'), perso: prof, animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),
               ListenableBuilder(listenable: widget.progres, builder: (_, _) => EtapesDuCours(jeu: jeu, quiz: a.quiz, faite: widget.progres.faite(a.num), ouvert: widget.progres.ouvert(jeu, widget.contenu), couleur: couleur, clair: clair, versJeu: _voirJeu)),
               const SizedBox(height: 12),
@@ -246,7 +248,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 Carte(
                   bord: clair,
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text('Le quiz de Renardeau', style: t.titleLarge!.copyWith(color: couleur)),
+                    Text('Le quiz de Riko', style: t.titleLarge!.copyWith(color: couleur)),
                     Text('${a.items.length} questions, une à la fois : vrai ou faux ?', style: const TextStyle(fontWeight: FontWeight.w700)),
                     const SizedBox(height: 10),
                     GrosBouton(key: const Key('quiz'), texte: 'Jouer au quiz', icone: Icons.quiz_rounded, couleur: couleur, hauteur: 72, onTap: _quiz),
@@ -289,7 +291,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Le conseil de Renardeau', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: couleur, fontSize: 15.5)),
+                      Text('Le conseil de Riko', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: couleur, fontSize: 15.5)),
                       Text(a.conseil, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, height: 1.3)),
                     ]),
                   ),

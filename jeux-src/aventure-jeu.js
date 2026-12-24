@@ -35,7 +35,7 @@ export function creerJeu(S) {
   function donner(type) {
     pouvoir.type = type; pouvoir.reste = DUREE[type]; sons.avaler(); S.geste(null);
     if (type === 'etoile') { kart.etoile = DUREE.etoile; S.bandeau('Étoile arc-en-ciel !', 'Rien ne peut t\'arrêter'); }
-    if (type === 'renardeau') { kart.etoile = DUREE.renardeau; S.bandeau('Le petit Renardeau !', 'Invincible, et les pièces viennent à toi'); if (!mini) { mini = cloner(S.modeleRenardeau()); mini.scale.multiplyScalar(0.34); const m = new THREE.AnimationMixer(mini); m.clipAction(S.animations().find((a) => a.name === 'Running')).play(); mini.userData.mixer = m; } S.scene.add(mini); }
+    if (type === 'renardeau') { kart.etoile = DUREE.renardeau; S.bandeau('Le petit Riko !', 'Invincible, et les pièces viennent à toi'); if (!mini) { mini = cloner(S.modeleRenardeau()); mini.scale.multiplyScalar(0.34); const m = new THREE.AnimationMixer(mini); m.clipAction(S.animations().find((a) => a.name === 'Running')).play(); mini.userData.mixer = m; } S.scene.add(mini); }
     if (type === 'fleur') S.bandeau('Fleur de lumière !', 'Lance des boules de lumière');
     for (const c of ARC) S.eclabousser(joueur.x, joueur.y + 1.2, joueur.z, c, 8); majBoutons();
   }
@@ -162,12 +162,12 @@ export function creerJeu(S) {
       const N = NIVEAUX[c.niveau], n = Math.round(PRIX[place - 1] * N.prix); musique('victoire'); ambiance = 'victoire'; for (const x of ARC) S.eclabousser(joueur.x, joueur.y + 2.5, joueur.z, x, 18); S.gagnerPieces(n);
       const cle = `course-${S.monde.id}-${c.niveau}`, etoile = place === 1 && !S.donnees.eclats.includes(cle); if (etoile) S.gagnerEclat(cle);
       await S.dialogue(place === 1 ? 'Victoire !' : 'Belle course !', `Tu finis ${RANG[place - 1]} et tu gagnes ${n} pièces${etoile ? ' et une étoile' : ''}.${place === 1 ? '' : ' Attrape les boîtes surprises pour rattraper tes amis !'}`, [coupe ? 'Voir le classement' : 'Super !']);
-      if (coupe) { const ordre = c.pilotes.map((p, i) => ({ nom: AMIS[p.nom], d: c.c.amis[i].fini ? 1e6 - i : c.c.amis[i].d })).sort((a, b) => b.d - a.d).map((x) => x.nom); ordre.splice(place - 1, 0, 'Renardeau'); coupe.resultats.push(ordre); for (const p of c.pilotes) g.remove(p.g); return suiteCoupe(); }
+      if (coupe) { const ordre = c.pilotes.map((p, i) => ({ nom: AMIS[p.nom], d: c.c.amis[i].fini ? 1e6 - i : c.c.amis[i].d })).sort((a, b) => b.d - a.d).map((x) => x.nom); ordre.splice(place - 1, 0, 'Riko'); coupe.resultats.push(ordre); for (const p of c.pilotes) g.remove(p.g); return suiteCoupe(); }
     }
     for (const p of c.pilotes) g.remove(p.g); ambiance = null;
   }
   async function suiteCoupe() {
-    const cl = classementCoupe(coupe.resultats), rang = cl.findIndex((x) => x.nom === 'Renardeau'), texte = cl.map((x, i) => `${i + 1}. ${x.nom} : ${x.points}`).join('\n');
+    const cl = classementCoupe(coupe.resultats), rang = cl.findIndex((x) => x.nom === 'Riko'), texte = cl.map((x, i) => `${i + 1}. ${x.nom} : ${x.points}`).join('\n');
     if (++coupe.i < MONDES_COUPE.length) { const r = await S.dialogue(`Coupe : course ${coupe.i} sur 5`, texte, ['Course suivante', 'Arrêter']); if (r === 1) { coupe = null; ambiance = null; return; } await S.aller(MONDES_COUPE[coupe.i]); return lancerCourse(); }
     const n = Math.round([150, 90, 60, 40][rang] * NIVEAUX[coupe.niveau].prix), neuve = rang === 0 && !S.donnees.coupes.includes(coupe.niveau); S.gagnerPieces(n); if (neuve) { S.donnees.coupes.push(coupe.niveau); for (let i = 1; i <= 3; i++) S.gagnerEclat(`coupe-${coupe.niveau}-${i}`); S.garder(); } S.geste('Victory_Cheer'); sons.fanfare();
     await S.dialogue(rang === 0 ? 'Tu gagnes la coupe des cinq éléments !' : 'La coupe est finie', `${texte}\nTu gagnes ${n} pièces${neuve ? ' et 3 étoiles' : ''}.`, ['Hourra !']); coupe = null; ambiance = null;

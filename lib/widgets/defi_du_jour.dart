@@ -104,7 +104,7 @@ class CarteDefi extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 8),
               child: Text(
-                'Défi réussi, bravo ! Renardeau te prépare celui de demain.',
+                'Défi réussi, bravo ! Riko te prépare celui de demain.',
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.titleSmall!.copyWith(color: Couleurs.vert),
               ),
@@ -283,7 +283,7 @@ class _Rappel extends StatelessWidget {
       if (context.mounted) {
         ScaffoldMessenger.of(
           context,
-        ).showSnackBar(const SnackBar(content: Text('Les notifications sont coupées pour Renardeau dans les réglages du téléphone.')));
+        ).showSnackBar(const SnackBar(content: Text('Les notifications sont coupées pour Riko dans les réglages du téléphone.')));
       }
       return;
     }
@@ -301,7 +301,7 @@ class _Rappel extends StatelessWidget {
               Icon(Icons.notifications_active_rounded, color: Couleurs.vert, size: 20),
               SizedBox(width: 6),
               Text(
-                'Renardeau te rappelle le défi à 17 h',
+                'Riko te rappelle le défi à 17 h',
                 style: TextStyle(fontWeight: FontWeight.w800, color: Couleurs.vert),
               ),
             ],

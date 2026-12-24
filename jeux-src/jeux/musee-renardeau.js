@@ -311,7 +311,7 @@ export default {
 
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Écoute Renardeau, puis choisis.');
+    hud.consigne('Écoute Riko, puis choisis.');
     hud.question(IDEE);
     api.dire(`Bienvenue au musée ! ${IDEE}`);
     exposer();

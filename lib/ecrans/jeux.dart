@@ -242,7 +242,7 @@ class _Chargement extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Flotte(child: Renardeau('eleve-trophee', hauteur: 200)),
             SizedBox(height: 12),
-            Text('Renardeau prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
+            Text('Riko prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
           ]),
         ),
       );

@@ -4,7 +4,7 @@ import { graine } from './aventure-plan.js';
 
 /** Les karts du garage : le premier est offert, les autres s'ouvrent avec des pièces. `v` : vitesse, `t` : tenue de route. */
 export const KARTS = [
-  { id: 'renardeau', nom: 'Le kart de Renardeau', prix: 0, ch: 60, v: 11, t: 2.5, fichier: 'circuit/kart-renardeau' },
+  { id: 'renardeau', nom: 'Le kart de Riko', prix: 0, ch: 60, v: 11, t: 2.5, fichier: 'circuit/kart-renardeau' },
   { id: 'foret', nom: 'Le kart de la forêt', prix: 60, ch: 70, v: 11.5, t: 2.8, fichier: 'aventure/kart-foret' },
   { id: 'feu', nom: 'Le bolide de feu', prix: 120, ch: 110, v: 13, t: 2.2, fichier: 'aventure/kart-feu' },
   { id: 'eau', nom: 'Le kart des vagues', prix: 180, ch: 85, v: 12, t: 2.8, fichier: 'aventure/kart-eau' },

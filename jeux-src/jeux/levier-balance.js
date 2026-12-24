@@ -316,7 +316,7 @@ export default {
 
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Le levier : écoute Renardeau.');
+    hud.consigne('Le levier : écoute Riko.');
     hud.question(IDEE);
     api.dire(`Le levier ! ${IDEE} Le chiffre sur chaque animal, c'est son poids dans le jeu.`);
     api.apres(1.2, () => api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }));

@@ -175,10 +175,10 @@ class _EcranAlbumState extends State<EcranAlbum> {
     final pages = entamees.fold(1, (n, s) => n + PageEquipe.pages(a, s));
     return [
       _bloc([
-        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; Renardeau est le capitaine !', style: t.bodyMedium),
+        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; Riko est le capitaine !', style: t.bodyMedium),
         if (entamees.isNotEmpty) ...[
           const SizedBox(height: 12),
-          Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Renardeau', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
+          Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Riko', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
           const SizedBox(height: 6),
           Text('Mon album en papier : la couverture et mes équipes, $pages pages.', textAlign: TextAlign.center, style: t.bodySmall),
         ],
@@ -230,16 +230,16 @@ class _EcranAlbumState extends State<EcranAlbum> {
       _bloc([
         Carte(
           child: Column(children: [
-            GestureDetector(key: const Key('grand-diplome'), onTap: () => _voirDiplome(a.grandDiplome, 'Diplome-Renardeau'), child: FeuilleAffichee(a.grandDiplome)),
+            GestureDetector(key: const Key('grand-diplome'), onTap: () => _voirDiplome(a.grandDiplome, 'Diplome-Riko'), child: FeuilleAffichee(a.grandDiplome)),
             const SizedBox(height: 12),
-            Sorties(cle: 'grand-diplome', onTap: (i) => _diplomes([a.grandDiplome], 'Diplome-Renardeau', i)),
+            Sorties(cle: 'grand-diplome', onTap: (i) => _diplomes([a.grandDiplome], 'Diplome-Riko', i)),
           ]),
         ),
         const SizedBox(height: 14),
         Text('Complète une équipe pour gagner son diplôme, avec ta note et tes étoiles.', style: Theme.of(context).textTheme.bodyMedium),
         if (gagnes.length > 1) ...[
           const SizedBox(height: 10),
-          Sorties(cle: 'diplomes', onTap: (i) => _diplomes([for (final d in gagnes) a.feuille(d)], 'Diplomes-Renardeau', i)),
+          Sorties(cle: 'diplomes', onTap: (i) => _diplomes([for (final d in gagnes) a.feuille(d)], 'Diplomes-Riko', i)),
         ],
       ]),
       _grille(150, 1, ordre.length, (context, i) => _VignetteDiplome(ordre[i], onTap: ordre[i].gagne ? () => _voirDiplome(a.feuille(ordre[i]), 'Diplome-${ordre[i].matiere.id}') : null)),
@@ -278,7 +278,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
         ),
         if (gagnees.isNotEmpty) ...[
           const SizedBox(height: 10),
-          Sorties(cle: 'cartes', onTap: (i) => _cartes(gagnees, 'Cartes-Renardeau${salle == null ? '' : '-${salle.id}'}', i)),
+          Sorties(cle: 'cartes', onTap: (i) => _cartes(gagnees, 'Cartes-Riko${salle == null ? '' : '-${salle.id}'}', i)),
           const SizedBox(height: 6),
           Text(
             '${gagnees.length} carte${gagnees.length > 1 ? 's' : ''}, ${(gagnees.length / 9).ceil()} feuille${gagnees.length > 9 ? 's' : ''} A4. Pour le dos des cartes, choisissez « recto verso, bord long ».',
@@ -381,7 +381,7 @@ class _Score extends StatelessWidget {
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Text('Score total Renardeau', style: TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w800)),
+                const Text('Score total Riko', style: TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w800)),
                 Text('${a.score}', key: const Key('score'), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 52, height: 1, color: Couleurs.or)),
                 for (final (nom, n) in a.detailScore)
                   if (n > 0) Text('$nom : $n', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13)),

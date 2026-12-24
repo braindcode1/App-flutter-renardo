@@ -1,18 +1,23 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/personnages.dart';
 
-/// Image officielle de Renardeau (assets/renardeau/, jamais redessinée).
+/// Riko en image (assets/renardeau/), dans une pose ; un autre personnage n'a qu'une image, celle de l'équipe.
 class Renardeau extends StatelessWidget {
-  const Renardeau(this.pose, {super.key, this.hauteur = 120});
+  const Renardeau(this.pose, {super.key, this.hauteur = 120, this.perso});
   final String pose;
   final double hauteur;
+
+  /// null : le guide choisi par l'enfant.
+  final String? perso;
   @override
-  Widget build(BuildContext context) => Image.asset(
-        'assets/renardeau/renardeau-$pose.webp',
-        height: hauteur,
-        fit: BoxFit.contain,
-        semanticLabel: 'Renardeau',
+  Widget build(BuildContext context) => ValueListenableBuilder(
+        valueListenable: Equipe.guide,
+        builder: (context, guide, _) {
+          final p = Equipe.de(perso ?? guide);
+          return Image.asset(p.id == 'riko' || pose == 'famille' ? 'assets/renardeau/renardeau-$pose.webp' : p.image, height: hauteur, fit: BoxFit.contain, semanticLabel: p.nom);
+        },
       );
 }
 

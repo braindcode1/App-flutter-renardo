@@ -39,7 +39,7 @@ class EcranBilan extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(progres.profil.nom, style: t.headlineSmall!.copyWith(color: Colors.white)),
                   Text(
-                    b.vide ? 'Rien cette semaine : une leçon ce soir ?' : '${b.joursActifs} jour${b.joursActifs > 1 ? 's' : ''} avec Renardeau sur 7',
+                    b.vide ? 'Rien cette semaine : une leçon ce soir ?' : '${b.joursActifs} jour${b.joursActifs > 1 ? 's' : ''} avec Riko sur 7',
                     style: const TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w700),
                   ),
                 ]),
