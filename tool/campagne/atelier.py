@@ -40,7 +40,7 @@ if quoi == 'prepare':
     L += [(f, 'fond-' + os.path.basename(f), {}) for f in glob.glob(S + '/livre/brochure/tmp/fonds/*.jpg')] + [(f, 'scene-prof-' + os.path.basename(f), {}) for f in glob.glob(S + '/livre/profs/*.jpg')] + [(f, 'scene-' + os.path.basename(f), {}) for f in glob.glob(S + '/livre/eleves/*.jpg')]
     L += [(f, 'livre-couverture-' + os.path.basename(f), dict(jpg=84)) for f in glob.glob(S + '/livre/brochure/tmp/couv/*.jpg')] + [(f"{E}assets/musique/{m}.mp3", f'musique-{m}.mp3', {}) for m in 'action atelier aventure langues nature reflexion'.split()]
     L += [(f, 'modele-' + os.path.basename(f), {}) for f in glob.glob(S + '/camp/modeles/*.jpg')] + [(f, 'reseau-' + os.path.basename(f), {}) for f in glob.glob(S + '/camp/feed/*.jpg') if re.match(r'(bulle|rond|liste|avatar|banniere)', os.path.basename(f))]
-    L += [(f, 'ecran-' + os.path.basename(f)[3:-4] + '.jpg', dict(jpg=82, max=2000)) for f in glob.glob(S + '/livre/captures4/*.png')] + [(f, os.path.basename(f), {}) for f in glob.glob(S + '/camp/feed/*.jpg') if re.match(r'(couv|mini)-', os.path.basename(f))]
+    L += [(f, 'ecran-' + os.path.basename(f)[3:-4] + '.jpg', dict(jpg=82, max=2000)) for f in glob.glob(S + '/livre/captures4/*.png')] + [(f, os.path.basename(f), {}) for f in glob.glob(S + '/camp/feed/*.jpg') if re.match(r'(couv|mini|devoir-\d+-post)', os.path.basename(f))]
     L += [(f, os.path.basename(f), {}) for f in glob.glob(S + '/camp/img/livre-*.jpg')]
     with ThreadPoolExecutor(3) as e: list(e.map(lambda x: met(x[0], x[1], **x[2]), L))
     # petites vignettes de la page des feeds
@@ -53,16 +53,20 @@ if quoi == 'prepare':
         d = A + 'feed-large-' + os.path.basename(f)[5:-4] + '.webp'
         if not os.path.exists(d) or os.path.getmtime(d) < os.path.getmtime(f): Image.open(f).resize((480, 270), Image.LANCZOS).save(d, quality=74)
     list(map(mini2, glob.glob(S + '/camp/feed/mini-*.jpg')))
-    for f in glob.glob(S + '/camp/img/livre-*-post.jpg'):
-        d = A + 'feed-post-' + os.path.basename(f)[:9] + '.webp'
+    for f in glob.glob(S + '/camp/img/livre-*-post.jpg') + glob.glob(S + '/camp/feed/devoir-*-post.jpg'):
+        d = A + 'feed-post-' + os.path.basename(f)[:-9] + '.webp'
         if not os.path.exists(d) or os.path.getmtime(d) < os.path.getmtime(f): Image.open(f).resize((360, 450), Image.LANCZOS).save(d, quality=74)
     print(len(os.listdir(A)), 'fichiers', round(sum(os.path.getsize(A + f) for f in os.listdir(A)) / 1e6), 'Mo')
 else:
-    O = S + '/camp/paquets/'; shutil.rmtree(O, ignore_errors=True); os.makedirs(O); ordre = ['feed', 'reseau', 'couv', 'mini', 'perso', 'fond', 'modele', 'musique', 'scene', 'livre', 'ecran', 'lecon', 'carte', 'glb', 'video']; tri = lambda n: (ordre.index(n.split('-')[0]), [int(x) if x.isdigit() else 0 for x in re.split(r'(\d+)', n)], n)
-    idx = []; F = [(n, A + n) for n in sorted(os.listdir(A), key=tri)] + [(os.path.basename(f), f) for f in sorted(glob.glob(S + '/camp/final/livre-*.mp4'))]; paq = None; t = 0
+    O = S + '/camp/paquets/'; ordre = ['feed', 'reseau', 'couv', 'mini', 'devoir', 'perso', 'fond', 'modele', 'musique', 'scene', 'livre', 'ecran', 'lecon', 'carte', 'glb', 'video']; tri = lambda n: (ordre.index(n.split('-')[0]), [int(x) if x.isdigit() else 0 for x in re.split(r'(\d+)', n)], n)
+    # les paquets déjà en ligne (S/camp/figes.json) ne changent plus : les nouveaux fichiers vont dans de nouveaux paquets
+    idx = lire(S + '/camp/figes.json') if os.path.exists(S + '/camp/figes.json') else []; deja = {n for x in idx for n, _ in x['e']}; F = [(n, A + n) for n in sorted(os.listdir(A), key=tri)] + [(os.path.basename(f), f) for f in sorted(glob.glob(S + '/camp/final/livre-*.mp4'))]; paq = None; t = 0
     for n, f in F:
+        if n in deja: continue
         o = os.path.getsize(f)
         if paq is None or t + o > 20e6 or (n.endswith('.mp4') and not idx[-1]['e'][0][0].endswith('.mp4')): paq and paq.close(); idx.append(dict(f=f'atelier-{len(idx) + 1:02d}.bin', e=[])); paq = open(O + idx[-1]['f'], 'wb'); t = 0
         paq.write(open(f, 'rb').read()); t += o; idx[-1]['e'].append([n, o])
-    paq.close(); json.dump(idx, open(SITE + 'atelier.json', 'w'), ensure_ascii=False, separators=(',', ':')); T = {n: titre(n) for n, _ in F if not re.match(r'(feed|couv|mini|livre-\d)', n)}; json.dump(T, open(SITE + 'atelier-titres.json', 'w'), ensure_ascii=False, indent=0); print(len(idx), 'paquets', len(F), 'fichiers', len(T), 'titres')
-    for k in ['perso-riko', 'glb-prof', 'lecon-1.', 'carte-animal-12.', 'carte-pays-cn', 'carte-magie-m', 'carte-ultra-1.', 'carte-supreme', 'scene-prof-ia', 'ecran']: print(next(((n, v) for n, v in T.items() if n.startswith(k)), k))
+    paq and paq.close()
+
+    for f in [] if not os.path.exists(S + '/dev/PRET') else sorted(glob.glob(S + '/dev/mp4/devoir-*.mp4')): idx.append(dict(f=os.path.basename(f), e=[[os.path.basename(f), os.path.getsize(f)]]))
+    json.dump(idx, open(SITE + 'atelier.json', 'w'), ensure_ascii=False, separators=(',', ':')); T = {n: titre(n) for n, _ in F if not re.match(r'(feed|couv|mini|devoir|livre-\d)', n)}; json.dump(T, open(SITE + 'atelier-titres.json', 'w'), ensure_ascii=False, indent=0); print(len(idx), 'paquets', len(F), 'fichiers', len(T), 'titres')

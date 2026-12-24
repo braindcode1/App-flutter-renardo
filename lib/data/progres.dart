@@ -78,7 +78,14 @@ class Progres extends ChangeNotifier {
   /// La visite guidée des boutons est à faire : après la présentation, ou redemandée dans l'espace Parents.
   bool get visite => _prefs.getBool('visite_v1') ?? false;
   Future<void> demanderVisite() => _changerVisite(true);
-  Future<void> terminerVisite() => _changerVisite(false);
+  Future<void> terminerVisite() async {
+    await _prefs.setBool('visite_cours_v1', true); // la suite : la page d'un cours, à la première leçon ouverte
+    await _changerVisite(false);
+  }
+
+  /// La visite de la page d'un cours est à faire à la prochaine leçon ouverte.
+  bool get visiteCours => _prefs.getBool('visite_cours_v1') ?? false;
+  Future<void> terminerVisiteCours() => _prefs.setBool('visite_cours_v1', false);
   Future<void> _changerVisite(bool v) async {
     await _prefs.setBool('visite_v1', v);
     notifyListeners();
