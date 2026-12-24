@@ -92,6 +92,9 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
         {'cheveux': _hex(t.teinte(e)), 'pull': _hex(pulls[t.pull].couleur), 'tenue': '/3d/tenue/pull-${t.pull}.webp', 'lunettes': t.lunettes},
       ]);
 
+  /// L'école en images animées autour de lui (jeux-src/demo.js) ; null : rien. Sans scène 3D, il ne se passe rien.
+  void demo(String? nom) => envoyer('demo', [nom]);
+
   static String _hex(Color c) => '#${(c.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}';
 
   /// Fond de la scène : une couleur et/ou l'illustration d'une leçon (assets/images/…), floutée.

@@ -59,13 +59,6 @@ class Accueil extends StatelessWidget {
         void ouvrirJeu(Jeu j) => progres.ouvert(j, contenu)
             ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
-        // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
-        final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;
-        final dessous = presentes.skip(autour.length).toList();
-        final serre = presentes.length > 8;
-        final gauche = autour.take((autour.length + 1) ~/ 2).toList();
-        final droite = autour.skip(gauche.length).toList();
-
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
@@ -96,32 +89,21 @@ class Accueil extends StatelessWidget {
                     BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
                   const SizedBox(height: 6),
-                  Row(key: const Key('matieres-autour'), crossAxisAlignment: CrossAxisAlignment.center, children: [
-                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: serre, onTap: () => matiere(m))]),
-                    Expanded(
-                      child: Semantics(
-                        button: true,
-                        label: 'Riko te présente l\'appli',
-                        child: GestureDetector(
-                          key: const Key('renardeau-centre'),
-                          onTap: presenter,
-                          child: const Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: 250),
-                        ),
+                  _Ronde(
+                    key: const Key('matieres-autour'),
+                    matieres: presentes,
+                    onTap: matiere,
+                    parole: _BulleParole(contenu: contenu, matieres: presentes),
+                    riko: (hauteur) => Semantics(
+                      button: true,
+                      label: 'Riko te présente l\'appli',
+                      child: GestureDetector(
+                        key: const Key('renardeau-centre'),
+                        onTap: presenter,
+                        child: Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: hauteur),
                       ),
                     ),
-                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: serre, onTap: () => matiere(m))]),
-                  ]),
-                  if (dessous.isNotEmpty)
-                    // une rangée qui défile du bout du doigt
-                    SingleChildScrollView(
-                      key: const Key('autres-matieres'),
-                      scrollDirection: Axis.horizontal,
-                      child: Row(children: [
-                        for (final (i, m) in dessous.indexed) _BulleMatiere(matiere: m, ordre: i + autour.length, serre: true, onTap: () => matiere(m)),
-                      ]),
-                    ),
-                  const SizedBox(height: 6),
-                  _BulleParole(contenu: contenu, matieres: presentes),
+                  ),
                   const SizedBox(height: 12),
                   BoutonPersonnage(key: const Key('choisir-perso'), progres: progres),
                   const SizedBox(height: 10),
@@ -257,50 +239,99 @@ class _CarteRevisions extends StatelessWidget {
       );
 }
 
+/// Toutes les matières en cadre autour de Riko : une rangée en haut, une en bas, le reste sur les côtés. Riko parle au milieu.
+class _Ronde extends StatelessWidget {
+  const _Ronde({super.key, required this.matieres, required this.onTap, required this.parole, required this.riko});
+  final List<Matiere> matieres;
+  final ValueChanged<Matiere> onTap;
+  final Widget parole;
+  final Widget Function(double hauteur) riko;
+
+  static const hauteurParole = 112.0;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
+        final large = c.maxWidth >= 520;
+        final largeur = c.maxWidth.clamp(0.0, 1100.0);
+        final colonnes = c.maxWidth >= 900 ? 9 : large ? 7 : 5;
+        final cote = largeur / colonnes; // la place d'une bulle
+        final rond = large ? 58.0 : 44.0;
+        final rang = large ? 88.0 : 62.0;
+        final n = matieres.length;
+        // peu de matières : seulement les deux côtés
+        final haut = n > 12 ? colonnes : 0;
+        final lignes = ((n - 2 * haut) / 2).ceil().clamp(1, 99);
+        Widget bulle(int i) => SizedBox(width: cote, height: rang, child: i < n ? _BulleMatiere(matiere: matieres[i], ordre: i, rond: rond, onTap: () => onTap(matieres[i])) : null);
+        Widget rangee(int de) => Row(mainAxisSize: MainAxisSize.min, children: [for (var i = de; i < de + colonnes; i++) bulle(i)]);
+        Widget colonne(int de, int a, double h) => SizedBox(height: h, child: Column(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [for (var i = de; i < a; i++) bulle(i)]));
+        final milieu = (rang * lignes).clamp(hauteurParole + 200, double.infinity);
+        final droite = haut + lignes, bas = (haut + 2 * lignes).clamp(0, n);
+        return Center(
+          child: SizedBox(
+            width: largeur,
+            child: Column(children: [
+              if (haut > 0) KeyedSubtree(key: const Key('matieres-haut'), child: rangee(0)),
+              Row(children: [
+                colonne(haut, droite, milieu),
+                Expanded(
+                  child: SizedBox(
+                    height: milieu,
+                    child: Column(children: [
+                      SizedBox(height: hauteurParole, child: Center(child: parole)),
+                      Expanded(child: riko(milieu - hauteurParole)),
+                    ]),
+                  ),
+                ),
+                colonne(droite, bas, milieu),
+              ]),
+              if (haut > 0) rangee(bas),
+            ]),
+          ),
+        );
+      });
+}
+
 /// Une matière en petite bulle flottante, autour de Renardeau.
 class _BulleMatiere extends StatelessWidget {
-  const _BulleMatiere({required this.matiere, required this.ordre, required this.onTap, this.serre = false});
+  const _BulleMatiere({required this.matiere, required this.ordre, required this.rond, required this.onTap});
   final Matiere matiere;
   final int ordre;
-
-  /// Beaucoup de matières : bulles plus petites.
-  final bool serre;
-
+  final double rond;
   final VoidCallback onTap;
   @override
-  Widget build(BuildContext context) => Padding(
-        padding: EdgeInsets.symmetric(vertical: serre ? 2 : 5),
-        child: Entree(
-          ordre: 2 + ordre,
-          echelle: .4,
-          child: Flotte(
-            amplitude: 3 + (ordre % 3).toDouble(),
-            duree: Duration(milliseconds: 2200 + 300 * ordre),
-            child: Semantics(
-              button: true,
-              label: matiere.titre,
-              child: GestureDetector(
-                key: Key('bulle-${matiere.id}'),
-                onTap: onTap,
-                child: SizedBox(
-                  width: serre ? 66 : 74,
-                  child: Column(children: [
-                    Container(
-                      width: serre ? 42 : 54,
-                      height: serre ? 42 : 54,
-                      decoration: BoxDecoration(
-                        color: matiere.couleur,
-                        shape: BoxShape.circle,
-                        border: Border.all(color: Colors.white, width: 3),
-                        boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 3))],
-                      ),
-                      child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
-                    ),
-                    SizedBox(height: 3),
-                    FittedBox(fit: BoxFit.scaleDown, child: Text(matiere.court, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white))),
-                  ]),
+  Widget build(BuildContext context) => Entree(
+        ordre: 2 + ordre ~/ 3,
+        echelle: .4,
+        child: Flotte(
+          amplitude: 2 + (ordre % 3).toDouble(),
+          duree: Duration(milliseconds: 2200 + 300 * (ordre % 8)),
+          child: Semantics(
+            button: true,
+            label: matiere.titre,
+            child: GestureDetector(
+              key: Key('bulle-${matiere.id}'),
+              behavior: HitTestBehavior.opaque,
+              onTap: onTap,
+              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                Container(
+                  width: rond,
+                  height: rond,
+                  decoration: BoxDecoration(
+                    color: matiere.couleur,
+                    shape: BoxShape.circle,
+                    border: Border.all(color: Colors.white, width: 3),
+                    boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 3))],
+                  ),
+                  child: Icon(matiere.icone, color: Colors.white, size: rond * .52),
                 ),
-              ),
+                const SizedBox(height: 2),
+                Flexible(
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 2),
+                    child: FittedBox(fit: BoxFit.scaleDown, child: Text(matiere.court, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: rond * .29, height: 1.1, color: Colors.white))),
+                  ),
+                ),
+              ]),
             ),
           ),
         ),
@@ -343,12 +374,12 @@ class _BulleParoleState extends State<_BulleParole> {
   Widget build(BuildContext context) {
     final p = _phrases[i % _phrases.length];
     return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      margin: const EdgeInsets.symmetric(horizontal: 4),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
       child: AnimatedSwitcher(
         duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero,
-        child: Text(p, key: ValueKey(p), textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: 16.5, height: 1.2, color: Couleurs.encre)),
+        child: Text(p, key: ValueKey(p), textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: 14.5, height: 1.15, color: Couleurs.encre)),
       ),
     );
   }

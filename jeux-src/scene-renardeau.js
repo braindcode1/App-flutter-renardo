@@ -4,11 +4,13 @@
 //
 // Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
 // .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }), .habiller({ cheveux, pull, tenue, lunettes }).
+// .demo(nom) : la présentation animée autour de lui (demo.js).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
 import { animerBouche, poserBouche } from './bouche.js';
+import { demo } from './demo.js';
 import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, BRAVOS, REPOS } from './commun.js';
 
 const HAUTEUR = 1.7;
@@ -53,6 +55,8 @@ const commandes = {
   /** Réaction à une réponse : bravo ou encouragement, une seule fois. */
   reagir: differer((juste) => pilote.reagir(juste)),
   habiller: differer(habiller),
+  /** L'école en images autour de lui, à la première ouverture ; null : rien. */
+  demo(nom = null) { void demo(nom); },
   /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
   regarder(x, y) { if (pilote && entreeFinie) pilote.regarder(x, y); },
   /** L'enfant touche Renardeau : sa queue remue et il répond par un geste. */
