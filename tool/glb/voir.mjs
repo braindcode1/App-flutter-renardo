@@ -1,0 +1,15 @@
+// node voir.mjs <sortie.png> <largeur> <hauteur> <colonnes> perso.glb:Geste:temps[:angle[:zoom]] … : planche de contrôle.
+import { createServer } from 'http'; import { readFileSync, existsSync } from 'fs'; import { createRequire } from 'module'; import { resolve, dirname } from 'path'; import { fileURLToPath } from 'url'
+const ici = dirname(fileURLToPath(import.meta.url)), rac = resolve(ici, '../..'), { chromium } = createRequire(import.meta.url)('playwright')
+const [so, l, h, col, ...v] = process.argv.slice(2), L = +l, H = +h, K = +col, page = `<body style="margin:0;background:#fff"><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script><script type="module">
+import * as T from 'three'; import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'; import {eclairer} from '/ici/lumiere.js'
+const V=${JSON.stringify(v)},L=${L},H=${H},K=${K}; const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(L*K,H*Math.ceil(V.length/K)); document.body.append(r.domElement); r.setScissorTest(true)
+const g=new GLTFLoader(), cache={}; for(const [i,x] of V.entries()){ const [f,a,t,an=0,z=1]=x.split(':'); const s=new T.Scene(); s.background=new T.Color('#e9ddc6'); eclairer(T,s,r)
+ const o=await g.loadAsync('/abs'+f), p=o.scene; p.rotation.y=an*Math.PI/180; s.add(p); p.traverse(m=>{m.frustumCulled=false; m.castShadow=m.isMesh; m.receiveShadow=m.isMesh}); const sol=new T.Mesh(new T.CircleGeometry(2,40),new T.MeshStandardMaterial({color:'#d9c59c'})); sol.rotation.x=-Math.PI/2; sol.receiveShadow=true; s.add(sol)
+ if(a){const c=o.animations.find(k=>k.name==a); if(!c) throw a; const m=new T.AnimationMixer(p); m.clipAction(c).play(); m.setTime(Math.min(+t*c.duration,c.duration-.001))}
+ const c=new T.PerspectiveCamera(26/z,L/H,.05,30); c.position.set(0,.72,3.3); c.lookAt(0,z>1.5?.72:.56,0); const x0=(i%K)*L, y0=Math.floor(i/K)*H, HT=H*Math.ceil(V.length/K); r.setViewport(x0,HT-y0-H,L,H); r.setScissor(x0,HT-y0-H,L,H); r.render(s,c)}
+window.fini=1</script>`
+const t = { js: 'text/javascript', html: 'text/html', glb: 'model/gltf-binary' }
+const s = createServer((q, a) => { const u = decodeURIComponent(q.url); const f = u == '/' ? null : u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/ici/') ? ici + u.slice(4) : u.slice(4); if (!f) return a.writeHead(200, { 'content-type': 'text/html' }).end(page); if (!existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': t[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) }).listen(0, '127.0.0.1', async () => {
+  const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: L * K, height: H * Math.ceil(v.length / K) } }); p.on('pageerror', e => console.log('ERREUR', e)); p.on('console', m => /error/i.test(m.type()) && console.log(m.text()))
+  await p.goto(`http://127.0.0.1:${s.address().port}/`); await p.waitForFunction('window.fini', null, { timeout: 240000 }); await p.screenshot({ path: so }); await b.close(); s.close() })
