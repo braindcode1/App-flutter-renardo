@@ -11,7 +11,6 @@ import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/devoirs.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/app/carnets_pdf.dart';
 import 'package:renardeau/ecrans/carnets.dart';
 import 'package:renardeau/ecrans/livre_cartes.dart';
 import 'package:renardeau/ecrans/activite.dart';
