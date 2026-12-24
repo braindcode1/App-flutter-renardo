@@ -31,12 +31,12 @@ const de = (l) => (/^[aeiouh]/.test(l) ? 'de l’' : 'du ') + l;
 const decale = (x, distance) => x + 0.29 * distance * (Math.max(innerWidth, innerHeight) / Math.min(innerWidth, innerHeight));
 
 const STYLE = `
-#question { font-size: 19px; padding: 9px 12px; }
+@media (max-width: 599px), (max-height: 599px) { #question { font-size: 19px; padding: 9px 12px; } }
 .bj { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
 .bj b { font-size: 42px; line-height: 1; color: #7754BC; }
 .bj .ecrit { font: 700 25px/1.2 system-ui, sans-serif; }
 .bj small { font-size: 18px; }
-@media (orientation: landscape) {
+@media (orientation: landscape) and (max-height: 599px) {
   #bandeau { left: 23%; top: 34%; }
   #consigne { left: 46%; top: 52px; font-size: 16px; }
   #question { left: 46%; top: 76px; font-size: 17px; line-height: 1.15; padding: 6px 10px; border-width: 3px; }

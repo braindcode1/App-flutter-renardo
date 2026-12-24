@@ -38,9 +38,9 @@ const TOTAL = Object.keys(FETES).length + 4;
 const Cap = (s) => s[0].toUpperCase() + s.slice(1);
 
 const STYLE = `
-#question { font-size: 19px; padding: 9px 12px; }
+@media (max-width: 599px), (max-height: 599px) { #question { font-size: 19px; padding: 9px 12px; } }
 #mus .nom { flex: none; font-size: 23px; padding: 10px 12px; color: #7754BC; margin-top: auto; }
-@media (orientation: landscape) {
+@media (orientation: landscape) and (max-height: 599px) {
   #bandeau { left: 23%; top: 34%; }
   #consigne { left: 46%; top: 52px; font-size: 16px; }
   #question { left: 46%; top: 76px; font-size: 17px; line-height: 1.15; padding: 6px 10px; border-width: 3px; }

@@ -22,10 +22,10 @@ const LARGE = 2.6, H = 0.62; // largeur de la rivière, hauteur des rives
 const decale = (x, distance) => x + 0.29 * distance * (Math.max(innerWidth, innerHeight) / Math.min(innerWidth, innerHeight));
 
 const STYLE = `
-#question { font-size: 19px; padding: 9px 12px; }
+@media (max-width: 599px), (max-height: 599px) { #question { font-size: 19px; padding: 9px 12px; } }
 /* la dispute reste écrite pendant que l'enfant cherche */
 .situation { flex: 1; display: flex; align-items: center; justify-content: center; }
-@media (orientation: landscape) {
+@media (orientation: landscape) and (max-height: 599px) {
   #bandeau { left: 23%; top: 34%; }
   #consigne { left: 46%; top: 52px; font-size: 16px; }
   #question { left: 46%; top: 76px; font-size: 17px; line-height: 1.15; padding: 6px 10px; border-width: 3px; }

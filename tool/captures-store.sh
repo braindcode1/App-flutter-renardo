@@ -9,9 +9,9 @@ flutter test tool/store_test.dart --dart-define=ETAPE=donnees
 for f in ${*:-tel 10v 10h 11v 11h}; do
   flutter test tool/store_test.dart --dart-define=FORMAT=$f --update-goldens
   [ -s "build/store/besoins-$f.txt" ] || continue
-  (cd jeux-src && xargs -P "${PARALLELE:-3}" -L1 sh -c '
-    case $0 in ecole) page=carte adr=;; lecon) page=scene adr="/?cadre=plein";; accueil|mouton) page=scene adr="/?cadre=boite";; circuit) page=circuit adr=;; aventure|course) page=aventure adr=/;; *) page=$0 adr=;; esac
+  (cd jeux-src && xargs -P "${PARALLELE:-1}" -L1 sh -c '
+    case $0 in ecole) page=carte adr=;; lecon) page=scene adr="/?cadre=plein";; accueil|mouton) page=scene adr="/?cadre=boite";; circuit) page=circuit adr=;; aventure) page=aventure adr=/;; course) page=aventure adr=/; [ $1 -gt 600 ] && ECH=1;; *) page=$0 adr=;; esac
     [ $0 = mouton ] && export PERSO=mouton
-    CAPTURE=$0 LARGEUR=$1 HAUTEUR=$2 ECHELLE=$3 ADRESSE=$adr timeout 400 node tester.js $page 2>&1 | tail -1' < "../build/store/besoins-$f.txt")
+    CAPTURE=$0 LARGEUR=$1 HAUTEUR=$2 ECHELLE=${ECH:-$3} ADRESSE=$adr timeout 400 node tester.js $page 2>&1 | tail -1' < "../build/store/besoins-$f.txt")
   flutter test tool/store_test.dart --dart-define=FORMAT=$f --update-goldens
 done

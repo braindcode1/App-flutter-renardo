@@ -38,6 +38,18 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; fon
 #compte.pop { animation: compte .7s cubic-bezier(.34,1.56,.64,1); }
 @keyframes compte { from { transform: scale(.2); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 #chargement { position: fixed; inset: 0; display: grid; place-items: center; background: #FFF8EC; font-size: 26px; color: #E8731A; text-align: center; padding: 30px; }
+/* tablette : tout plus grand, et jamais étiré sur toute la largeur */
+@media (min-width: 600px) and (min-height: 600px) {
+  .pastille { font-size: 32px; } #vies { font-size: 28px; } #barre { height: 20px; }
+  #consigne { top: 66px; font-size: 25px; }
+  #question { top: 108px; left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); padding: 14px 22px; font-size: 28px; text-wrap: balance; }
+  #jauge { top: 108px; left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); font-size: 21px; }
+  #bas { left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); }
+  #bandeau { font-size: 40px; }
+}
+@media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
+  #question { left: max(14px, 50% - 620px); right: max(14px, 50% - 620px); padding: 10px 22px; font-size: 25px; }
+}
 [hidden] { display: none !important; }
 </style>
 </head>
@@ -50,7 +62,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; fon
 <div id="bandeau"></div>
 <div id="compte"></div>
 <div id="bas"></div>
-<div id="chargement">Renardeau arrive…</div>
+<div id="chargement">Ton jeu arrive…</div>
 <script src="/jeu.bundle.js"></script>
 </body>
 </html>
