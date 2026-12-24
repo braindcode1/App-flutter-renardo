@@ -109,7 +109,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
             : presentation
                 ? Parcours(
                     key: const ValueKey('presentation'),
-                    pages: pagesPresentation,
+                    pages: pagesAccueil,
                     progres: widget.progres,
                     demanderSurnom: true,
                     // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)

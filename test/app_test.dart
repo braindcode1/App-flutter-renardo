@@ -351,7 +351,7 @@ void main() {
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
       expect(find.text(pagesPresentation.first.texte), findsOneWidget);
-      for (var i = 0; i < pagesPresentation.length; i++) {
+      for (var i = 0; i < pagesAccueil.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }

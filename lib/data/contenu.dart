@@ -71,6 +71,9 @@ class Activite {
         conseil = j['conseil'] as String,
         items = List<String>.from((j['items'] as List?) ?? const []),
         reponses = List<bool>.from((j['reponses'] as List?) ?? const []),
+        lignes = List<String>.from((j['lignes'] as List?) ?? const []),
+        colonnes = List<String>.from((j['colonnes'] as List?) ?? const []),
+        legende = j['legende'] as String? ?? '',
         anglais = [for (final p in (j['anglais'] as List?) ?? const []) PaireAnglaise(p[0] as String, p[1] as String)];
   final int num, chap;
   /// Ce que Renardeau dit à voix haute : l'idée, en mots courts et simples.
@@ -89,6 +92,10 @@ class Activite {
   final VideoSite? video;
   final List<String> etapes, items;
   final List<bool> reponses;
+
+  /// Les exercices à écrire ou à dessiner sur le carnet en papier.
+  final List<String> lignes, colonnes;
+  final String legende;
 
   /// Activités d'anglais : les mots et phrases à écouter, avec leur traduction.
   final List<PaireAnglaise> anglais;

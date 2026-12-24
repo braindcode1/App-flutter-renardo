@@ -24,6 +24,12 @@ const pagesPresentation = [
   PageRenardeau(titre: 'Gagne des cartes !', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.saute, pose: 'eleve-marche', couleur: Couleurs.rouge, icone: Icons.style_rounded),
 ];
 
+/// Les deux carnets en papier, pour travailler sans écran.
+const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.presenterEcran, pose: 'eleve-livre', couleur: Couleurs.sapin, icone: Icons.menu_book_rounded);
+
+/// Tout ce que Riko raconte à la première ouverture.
+const pagesAccueil = [...pagesPresentation, pageCarnets];
+
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
 const pagesCreerJeu = [
