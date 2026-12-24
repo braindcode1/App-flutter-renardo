@@ -38,13 +38,12 @@
    "texte": "Il y a des mots magiques : bonjour et au revoir quand on arrive et quand on part.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
+    "type": "mots",
+    "mots": [
+     "mots magiques",
      "bonjour",
-     "au revoir quand on arrive",
-     "quand on part"
-    ],
-    "puces": true
+     "au revoir"
+    ]
    }
   },
   {

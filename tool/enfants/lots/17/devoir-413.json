@@ -73,14 +73,12 @@
    "texte": "Si un mot finit déjà par s, x ou z, il ne change pas : une souris, des souris ; une voix, des voix ; un nez, des nez.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une souris",
-     "des souris ; une voix",
-     "des voix ; un nez",
-     "des nez"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 413,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {

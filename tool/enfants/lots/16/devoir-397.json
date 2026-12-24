@@ -60,13 +60,13 @@
    "texte": "Ensuite viennent les aventures : la poule cherche de l'aide, elle demande au hérisson, puis au castor.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "la poule cherche de l'aide",
-     "elle demande au hérisson",
-     "au castor"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "aventures",
+    "src": 397,
+    "zoom": [
+     25,
+     65
+    ]
    }
   },
   {

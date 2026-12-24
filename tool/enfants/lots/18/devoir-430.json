@@ -73,14 +73,13 @@
    "texte": "Ces récits ont des points communs : au début, tout est vide ou mélangé, puis le monde s'organise.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "au début",
-     "tout est vide",
-     "mélangé",
-     "le monde s'organise"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "points communs",
+    "src": 430,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {

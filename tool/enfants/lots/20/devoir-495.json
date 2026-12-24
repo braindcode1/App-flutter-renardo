@@ -51,13 +51,11 @@
    "texte": "Un muscle sait faire une seule chose : se contracter, c'est-à-dire se raccourcir et tirer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "se contracter",
-     "c'est-à-dire se raccourcir",
+    "type": "mots",
+    "mots": [
+     "contracter",
      "tirer"
-    ],
-    "puces": true
+    ]
    }
   },
   {

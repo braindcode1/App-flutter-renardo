@@ -63,13 +63,13 @@
    "texte": "Il peut aussi contenir une condition : « s'il pleut, alors prends ton parapluie, sinon prends ta casquette ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "s'il pleut",
-     "alors prends ton parapluie",
-     "sinon prends ta casquette"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "condition",
+    "src": 292,
+    "zoom": [
+     25,
+     65
+    ]
    }
   },
   {

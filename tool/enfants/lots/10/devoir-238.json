@@ -85,11 +85,12 @@
    "texte": "On peut aussi parler à un adulte de confiance : un parent, la maîtresse ou le maître.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "un parent",
-     "la maîtresse",
-     "le maître"
+    "type": "mot",
+    "mot": "adulte de confiance",
+    "src": 238,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -135,11 +136,11 @@
     "type": "mots",
     "mots": [
      "dire avec des mots",
+     "Je",
      "pourquoi",
      "respirer",
      "coin calme",
-     "adulte de confiance",
-     "écoute"
+     "adulte de confiance"
     ]
    }
   }

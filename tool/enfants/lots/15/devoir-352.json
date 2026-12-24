@@ -100,14 +100,12 @@
    "texte": "Chaque joueur reçoit 16 pièces : 8 pions, 2 tours, 2 cavaliers, 2 fous, 1 dame et 1 roi.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "8 pions",
-     "2 tours",
-     "2 cavaliers",
-     "2 fous",
-     "1 dame",
-     "1 roi"
+    "type": "mot",
+    "mot": "16 pièces",
+    "src": 352,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

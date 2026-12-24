@@ -50,13 +50,13 @@
    "texte": "Pour comparer, on compare d'abord la partie entière, puis les dixièmes, puis les centièmes : 3,4 > 3,25, car 4 dixièmes, c'est plus que 2 dixièmes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "3,4 > 3,25",
-     "car 4 dixièmes",
-     "c'est plus que 2 dixièmes"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "3,25",
+     "dixièmes",
+     "centièmes",
+     "3,4 > 3,25"
+    ]
    }
   },
   {

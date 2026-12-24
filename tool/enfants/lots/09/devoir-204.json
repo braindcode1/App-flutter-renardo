@@ -72,15 +72,11 @@
    "texte": "D'autres petits grandissent dans le ventre de leur mère et naissent vivants : ces animaux sont vivipares, comme le chat, le lapin, la vache ou la baleine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "ces animaux sont vivipares",
-     "comme le chat",
-     "le lapin",
-     "la vache",
-     "la baleine"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "ventre de leur mère",
+     "vivipares"
+    ]
    }
   },
   {

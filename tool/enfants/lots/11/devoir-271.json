@@ -75,14 +75,11 @@
    "texte": "Mozart meurt à Vienne en 1791, à 35 ans seulement, mais il laisse plus de 600 œuvres : des symphonies, des concertos et des opéras, comme La Flûte enchantée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "des symphonies",
-     "des concertos",
-     "des opéras",
-     "comme La Flûte enchantée"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "600 œuvres",
+     "La Flûte enchantée"
+    ]
    }
   },
   {

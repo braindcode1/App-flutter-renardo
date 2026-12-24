@@ -19,11 +19,12 @@
   {
    "texte": "Voici « Frère Jacques » : « Frère Jacques, frère Jacques, dormez-vous ? Dormez-vous ? Sonnez les matines ! Sonnez les matines ! Ding, daing, dong ! Ding, daing, dong ! »",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Frère Jacques",
-     "frère Jacques",
-     "dormez-vous"
+    "type": "mot",
+    "mot": "matines",
+    "src": 595,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

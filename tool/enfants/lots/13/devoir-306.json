@@ -71,12 +71,11 @@
    "texte": "Pour situer les choses, on utilise des mots : à gauche, à droite, au centre, au fond.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "à gauche",
-     "à droite",
-     "au centre",
-     "au fond"
+    "type": "image",
+    "src": 306,
+    "zoom": [
+     75,
+     30
     ]
    }
   },

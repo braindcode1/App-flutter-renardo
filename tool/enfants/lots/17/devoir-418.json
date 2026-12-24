@@ -38,14 +38,11 @@
    "texte": "Ses terminaisons sont toujours les mêmes : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "je jouais",
-     "tu jouais",
-     "il jouait",
-     "nous jouions",
-     "vous jouiez",
-     "ils jouaient"
+    "type": "image",
+    "src": 418,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -64,14 +61,11 @@
    "texte": "Avec les verbes en -er, on garde tout l'infinitif et on ajoute la fin : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "je jouerai",
-     "tu joueras",
-     "il jouera",
-     "nous jouerons",
-     "vous jouerez",
-     "ils joueront"
+    "type": "image",
+    "src": 418,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -96,10 +90,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "autrefois",
      "avant",
-     "bien demain",
-     "plus tard"
+     "plus tard",
+     "autrefois",
+     "demain"
     ]
    }
   },

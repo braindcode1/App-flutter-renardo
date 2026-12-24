@@ -38,15 +38,14 @@
    "texte": "Ils sont placés en demi-cercle selon leur famille : les cordes devant, les bois au milieu, les cuivres et les percussions au fond, car ils sonnent plus fort.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "les cordes devant",
-     "les bois au milieu",
-     "les cuivres",
-     "les percussions au fond",
-     "car ils sonnent plus fort"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "demi-cercle",
+     "cordes",
+     "bois",
+     "cuivres",
+     "percussions"
+    ]
    }
   },
   {

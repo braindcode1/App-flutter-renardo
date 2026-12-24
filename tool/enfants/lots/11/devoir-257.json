@@ -62,13 +62,12 @@
    "texte": "Regarde autour de toi : une fraise est rouge, un citron est jaune, le ciel d'été est bleu.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une fraise est rouge",
-     "un citron est jaune",
-     "le ciel d'été est bleu"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "jaune",
+     "bleu"
+    ]
    }
   },
   {

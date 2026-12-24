@@ -31,13 +31,13 @@
   {
    "texte": "Les effets se voient déjà : plus de canicules, glaciers qui fondent, mer qui monte. Il faut agir de deux façons.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "plus de canicules",
-     "glaciers qui fondent",
-     "mer qui monte"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "deux façons",
+    "src": 539,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

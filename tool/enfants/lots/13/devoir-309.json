@@ -38,28 +38,23 @@
    "texte": "Le centre-ville est souvent la partie la plus ancienne : on y trouve la mairie, des monuments, des rues étroites et beaucoup de commerces.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on y trouve la mairie",
-     "des monuments",
-     "des rues étroites",
-     "beaucoup de commerces"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "centre-ville",
+     "mairie",
+     "commerces"
+    ]
    }
   },
   {
    "texte": "Les quartiers résidentiels servent surtout à habiter : on y voit des maisons, des immeubles, des écoles et des parcs.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on y voit des maisons",
-     "des immeubles",
-     "des écoles",
-     "des parcs"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "quartiers",
+     "quartiers résidentiels"
+    ]
    }
   },
   {

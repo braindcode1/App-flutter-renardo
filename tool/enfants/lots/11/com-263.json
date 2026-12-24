@@ -31,15 +31,12 @@
   {
    "texte": "Les plus grands sont en Asie : l'Asie du Sud, autour de l'Inde, et l'Asie de l'Est, avec l'est de la Chine et le Japon.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "l'Asie du Sud",
-     "autour de l'Inde",
-     "l'Asie de l'Est",
-     "avec l'est de la Chine",
-     "le Japon"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "Asie",
+     "Asie du Sud",
+     "Asie de l'Est"
+    ]
    }
   },
   {

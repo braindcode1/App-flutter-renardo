@@ -38,12 +38,12 @@
    "texte": "Au féminin, on ajoute souvent un e : petit, petite ; grand, grande ; rond, ronde.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "petit",
-     "petite ; grand",
-     "grande ; rond",
-     "ronde"
+    "type": "mot",
+    "mot": "féminin",
+    "src": 103,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -64,9 +64,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "deux lapins",
-     "des pommes",
-     "mes amis"
+     "plusieurs",
+     "pluriel"
     ]
    }
   },

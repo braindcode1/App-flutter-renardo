@@ -38,14 +38,12 @@
    "texte": "Des inventions leur permettent d'aller au grand large : la caravelle, un bateau rapide, et la boussole, qui indique le nord.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "la caravelle",
-     "un bateau rapide",
-     "la boussole",
-     "qui indique le nord"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "grand large",
+     "caravelle",
+     "boussole"
+    ]
    }
   },
   {

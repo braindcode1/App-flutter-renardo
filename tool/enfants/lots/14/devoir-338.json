@@ -38,27 +38,26 @@
    "texte": "Courir vite : on part au signal, on regarde droit devant, on lève les genoux et on balance les bras.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on part au signal",
-     "on regarde droit devant",
-     "on lève les genoux",
-     "on balance les bras"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "Courir vite",
+    "src": 338,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
    "texte": "Courir longtemps, c'est différent : on va moins vite, à son rythme, pour ne pas s'essouffler.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on va moins vite",
-     "à son rythme",
-     "pour ne pas s'essouffler"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "longtemps",
+    "src": 338,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

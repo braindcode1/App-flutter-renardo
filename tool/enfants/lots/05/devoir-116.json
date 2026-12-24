@@ -46,7 +46,7 @@
    }
   },
   {
-   "texte": "Lis : « Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue.",
+   "texte": "Lis : « Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -57,7 +57,7 @@
    }
   },
   {
-   "texte": "Elle file se réchauffer près du radiateur. »",
+   "texte": "« Elle file se réchauffer près du radiateur. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mot",
@@ -85,14 +85,11 @@
    "texte": "Pour lire ce texte à voix haute, on le prépare : on repère la ponctuation et les groupes de mots, et on règle sa voix, ni trop vite ni trop bas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on repère la ponctuation",
-     "les groupes de mots",
-     "on règle sa voix",
-     "ni trop vite ni trop bas"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "prépare",
+     "groupes de mots"
+    ]
    }
   },
   {

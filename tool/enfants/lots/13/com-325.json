@@ -29,15 +29,11 @@
   {
    "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "se réunir à l'Assemblée",
-     "sur la colline de la Pnyx",
-     "pour voter les lois",
-     "décider de la paix",
-     "de la guerre"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "droits",
+     "Assemblée"
+    ]
    }
   },
   {

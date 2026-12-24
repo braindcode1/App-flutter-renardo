@@ -52,13 +52,12 @@
    "texte": "Certains nombres ressemblent au français : dos ressemble à deux, tres à trois, cinco à cinq.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "dos ressemble à deux",
-     "tres à trois",
-     "cinco à cinq"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "dos",
+     "tres",
+     "cinco"
+    ]
    }
   },
   {

@@ -38,11 +38,12 @@
    "texte": "D'abord, le contexte : relis la phrase, et celles d'avant et d'après.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "relis la phrase",
-     "celles d'avant",
-     "d'après"
+    "type": "mot",
+    "mot": "contexte",
+    "src": 122,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -50,13 +51,13 @@
    "texte": "Ensuite, la construction du mot : cherche son radical, son préfixe, son suffixe.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "cherche son radical",
-     "son préfixe",
-     "son suffixe"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "construction du mot",
+     "radical",
+     "préfixe",
+     "suffixe"
+    ]
    }
   },
   {
@@ -98,11 +99,11 @@
    "texte": "Chaque domaine a ses mots précis : en sciences, en histoire, en sport…",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "en sciences",
-     "en histoire",
-     "en sport"
+    "type": "image",
+    "src": 122,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

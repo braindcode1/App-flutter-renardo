@@ -10,20 +10,21 @@
  "accroche": "Le complément qu'on peut déplacer",
  "pages": [
   {
-   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare. Le sujet est le boulanger.",
+   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ; le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
    "dessin": {
     "type": "image",
     "src": 118
    }
   },
   {
-   "texte": "Le pain complète le verbe : c'est un complément d'objet. Et « chaque matin » ?",
+   "texte": "Et « chaque matin » ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Chaque matin",
-     "le pain",
-     "complément d'objet"
+    "type": "mot",
+    "mot": "Chaque matin",
+    "src": 118,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

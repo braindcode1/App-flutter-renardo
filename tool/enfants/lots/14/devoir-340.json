@@ -89,12 +89,11 @@
    "texte": "Par exemple : deux pas à droite, deux pas à gauche, un tour sur soi, puis on salue.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux pas à droite",
-     "deux pas à gauche",
-     "un tour sur soi",
-     "on salue"
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     50,
+     50
     ]
    }
   },

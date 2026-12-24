@@ -31,11 +31,12 @@
   {
    "texte": "On peut donner des objets : vêtements, livres, jouets en bon état.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vêtements",
-     "livres",
-     "jouets en bon état"
+    "type": "mot",
+    "mot": "objets",
+    "src": 385,
+    "zoom": [
+     30,
+     45
     ]
    }
   },

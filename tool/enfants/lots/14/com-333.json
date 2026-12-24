@@ -30,13 +30,11 @@
   {
    "texte": "Tokyo est une métropole riche et déjà très équipée : nombreux trains, eau potable partout, tours solides.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "nombreux trains",
-     "eau potable partout",
-     "tours solides"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "Tokyo",
+     "riche"
+    ]
    }
   },
   {

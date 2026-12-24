@@ -63,27 +63,24 @@
    "texte": "Mais il y a des cas particuliers : un jeu, des jeux ; un oiseau, des oiseaux ; un cheval, des chevaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un jeu",
-     "des jeux ; un oiseau",
-     "des oiseaux ; un cheval",
-     "des chevaux"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     25,
+     65
+    ]
    }
   },
   {
    "texte": "Parfois, le féminin s'entend : un lecteur, une lectrice ; joyeux, joyeuse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un lecteur",
-     "une lectrice ; joyeux",
-     "joyeuse"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {

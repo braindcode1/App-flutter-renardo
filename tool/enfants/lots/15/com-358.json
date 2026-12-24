@@ -29,14 +29,13 @@
   {
    "texte": "Le goût, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "tu reconnais le sucré",
-     "le salé",
-     "l'acide",
-     "l'amer"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "goût",
+    "src": 343,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

@@ -48,34 +48,24 @@
    }
   },
   {
-   "texte": "Pour toutes les autres heures, on dit son las : son las dos (sonn lass doss), « il est deux heures ».",
+   "texte": "Pour toutes les autres heures, on dit son las : son las dos (sonn lass doss), « il est deux heures » ; son las cinco (sonn lass sinn-co), « il est cinq heures ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "son las",
-     "son las dos"
+     "son las dos",
+     "son las cinco"
     ]
    }
   },
   {
-   "texte": "Son las cinco (sonn lass sinn-co), « il est cinq heures ». Pour les minutes, on ajoute : y cuarto (i couar-to), « et quart ».",
+   "texte": "Pour les minutes, on ajoute : y cuarto (i couar-to), « et quart » ; y media (i mé-dia), « et demie » ; menos cuarto (mé-noss couar-to), « moins le quart ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "son las",
-     "son las cinco",
-     "y cuarto"
-    ]
-   }
-  },
-  {
-   "texte": "Y media (i mé-dia), « et demie ». Menos cuarto (mé-noss couar-to), « moins le quart ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "y cuarto",
      "y media",
      "menos cuarto"
     ]
@@ -85,13 +75,12 @@
    "texte": "Exemple : son las tres y media, « il est trois heures et demie ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "son las tres y media",
-     "il est trois heures",
-     "demie"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "son las",
+     "y media",
+     "son las tres y media"
+    ]
    }
   },
   {

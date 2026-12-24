@@ -30,13 +30,12 @@
   {
    "texte": "Les musiciens utilisent des mots italiens : adagio veut dire lentement, allegro veut dire vif et rapide.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "adagio veut dire lentement",
-     "allegro veut dire vif",
-     "rapide"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "rapide",
+     "adagio",
+     "allegro"
+    ]
    }
   },
   {

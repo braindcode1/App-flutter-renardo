@@ -30,12 +30,12 @@
   {
    "texte": "Maintenant, suivons un seul cycliste et notons sa position chaque seconde. Sur le plat : 0 m, 4 m, 8 m, 12 m.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "0 m",
-     "4 m",
-     "8 m",
-     "12 m"
+    "type": "mot",
+    "mot": "chaque seconde",
+    "src": 523,
+    "zoom": [
+     30,
+     45
     ]
    }
   },

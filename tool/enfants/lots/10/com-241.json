@@ -19,13 +19,13 @@
   {
    "texte": "La pile : deux traits parallèles, un long pour la borne + et un court pour la borne −. La lampe : un rond avec une croix.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "deux traits parallèles",
-     "un long pour la borne +",
-     "un court pour la borne −"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "pile",
+     "long",
+     "court",
+     "lampe"
+    ]
    }
   },
   {

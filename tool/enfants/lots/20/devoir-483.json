@@ -48,48 +48,24 @@
    }
   },
   {
-   "texte": "On te répond : Sigue todo recto (si-gué to-do rèk-to), « continue tout droit ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mot",
-    "mot": "Sigue todo recto",
-    "src": 483,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Gira a la derecha (khi-ra a la dé-ré-tcha), « tourne à droite ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mot",
-    "mot": "Gira a la derecha",
-    "src": 483,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Gira a la izquierda (is-kièr-da), « tourne à gauche ». Pour situer un lieu : está cerca (sèr-ka), c'est près.",
+   "texte": "On te répond : Sigue todo recto (si-gué to-do rèk-to), « continue tout droit » ; Gira a la derecha (khi-ra a la dé-ré-tcha), « tourne à droite » ; Gira a la izquierda (is-kièr-da), « tourne à gauche ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Gira a la izquierda",
-     "está cerca"
+     "Sigue todo recto",
+     "Gira a la derecha",
+     "Gira a la izquierda"
     ]
    }
   },
   {
-   "texte": "Está lejos (lé-khos), c'est loin. Al lado del parque, à côté du parc.",
+   "texte": "Pour situer un lieu : está cerca (sèr-ka), c'est près. Está lejos (lé-khos), c'est loin. Al lado del parque, à côté du parc.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "está cerca",
      "está lejos",
      "al lado del parque"
     ]

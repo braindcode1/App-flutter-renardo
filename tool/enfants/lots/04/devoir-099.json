@@ -38,13 +38,12 @@
    "texte": "Voici une invitation : Dear friend, I will see you on Friday, 7th of May at 8 a.m., in Kensington Gardens, next to Peter Pan statue.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "Dear friend",
-     "I will see you on Friday",
-     "7th of May at 8 a"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "Friday",
+     "8 a.m",
+     "Kensington Gardens"
+    ]
    }
   },
   {

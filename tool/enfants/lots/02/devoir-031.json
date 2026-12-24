@@ -64,14 +64,14 @@
    "texte": "Fabriquer un jeu, c'est donc d'abord choisir de bonnes règles : un but, des gestes pour jouer, et ce qui fait gagner ou perdre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un but",
-     "des gestes pour jouer",
-     "ce qui fait gagner",
+    "type": "mots",
+    "mots": [
+     "règles",
+     "but",
+     "gestes",
+     "gagner",
      "perdre"
-    ],
-    "puces": true
+    ]
    }
   },
   {

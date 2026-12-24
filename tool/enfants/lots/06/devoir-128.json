@@ -51,13 +51,13 @@
    "texte": "Pour comparer deux nombres, on regarde d'abord les dizaines : 52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "52 est plus grand que 48",
-     "car 5 dizaines",
-     "c'est plus que 4 dizaines"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "dizaines",
+    "src": 128,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
@@ -101,6 +101,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "47",
      "dizaines",
      "unités",
      "40 + 7",

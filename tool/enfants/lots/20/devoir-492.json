@@ -64,8 +64,9 @@
     "mots": [
      "Soy curioso",
      "curiosa",
-     "je suis curieux",
-     "curieuse"
+     "Tengo un hermano",
+     "tengo",
+     "soy"
     ]
    }
   },
@@ -73,14 +74,13 @@
    "texte": "6. Tes goûts : Me gusta leer, pero no me gusta correr, « j'aime lire, mais je n'aime pas courir ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "Me gusta leer",
-     "pero no me gusta correr",
-     "j'aime lire",
-     "mais je n'aime pas courir"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "pero",
+    "src": 492,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
@@ -100,9 +100,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "pour l'âge",
-     "on dit tengo",
-     "jamais soy"
+     "tengo",
+     "soy",
+     "doucement"
     ]
    }
   },

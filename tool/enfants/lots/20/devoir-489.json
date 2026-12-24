@@ -64,11 +64,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "comer",
+     "-er",
+     "-ir",
+     "-í",
      "comí",
-     "j'ai mangé ; salir",
      "salí",
-     "je suis sorti"
+     "ir"
     ]
    }
   },
@@ -87,13 +88,12 @@
    "texte": "Ayer fui al parque y jugué con mi prima : hier, je suis allé au parc et j'ai joué avec ma cousine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "hier",
-     "je suis allé au parc",
-     "j'ai joué avec ma cousine"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "ayer",
+     "jugué",
+     "fui"
+    ]
    }
   },
   {
@@ -102,9 +102,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "accent",
      "canto",
-     "je chante ; canté",
-     "j'ai chanté"
+     "canté"
     ]
    }
   },
@@ -140,8 +140,8 @@
      "ayer",
      "el sábado pasado",
      "-ar",
-     "jugué",
-     "visité"
+     "-é",
+     "jugué"
     ]
    }
   }

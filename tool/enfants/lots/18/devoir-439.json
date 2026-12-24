@@ -100,13 +100,11 @@
    "texte": "Le français a aussi emprunté à d'autres langues : sucre vient de l'arabe, par l'italien, et pyjama de l'Inde.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "sucre vient de l'arabe",
-     "par l'italien",
-     "pyjama de l'Inde"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "sucre",
+     "pyjama"
+    ]
    }
   },
   {

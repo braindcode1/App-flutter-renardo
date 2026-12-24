@@ -75,13 +75,12 @@
    "texte": "Les artistes choisissent leurs couleurs pour donner une impression : un dessin plein de rouge et d'orange semble joyeux et chaleureux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un dessin plein de rouge",
-     "d'orange semble joyeux",
-     "chaleureux"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "orange",
+     "impression"
+    ]
    }
   },
   {

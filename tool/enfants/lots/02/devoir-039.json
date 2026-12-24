@@ -60,25 +60,22 @@
    "texte": "Le drapeau de la France a trois bandes verticales : bleu, blanc, rouge, le bleu du côté du mât.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "bleu",
-     "blanc",
-     "rouge",
-     "le bleu du côté du mât"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "drapeau",
+     "bleu, blanc, rouge"
+    ]
    }
   },
   {
    "texte": "Celui de l'Italie est vert, blanc, rouge. Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "noir",
-     "rouge",
-     "or"
+    "type": "image",
+    "src": 39,
+    "zoom": [
+     75,
+     30
     ]
    }
   },

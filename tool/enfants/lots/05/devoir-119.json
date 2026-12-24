@@ -52,11 +52,12 @@
    "texte": "La marque de la personne : nous chantons, vous chantez, ils chantent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nous chantons",
-     "vous chantez",
-     "ils chantent"
+    "type": "mot",
+    "mot": "marque de la personne",
+    "src": 119,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -131,8 +132,8 @@
      "marque du temps",
      "-ai-",
      "-i-",
-     "-r-",
-     "marque de la personne"
+     "ai",
+     "-r-"
     ]
    }
   }

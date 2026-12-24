@@ -64,11 +64,12 @@
    "texte": "Le jaune y domine : jaune citron, jaune d'or, orangé.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jaune citron",
-     "jaune d'or",
-     "orangé"
+    "type": "mot",
+    "mot": "jaune",
+    "src": 265,
+    "zoom": [
+     25,
+     65
     ]
    }
   },

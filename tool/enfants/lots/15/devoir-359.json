@@ -88,13 +88,13 @@
    "texte": "Avec un calendrier, tu peux prévoir quand réviser : le premier jour, le lendemain, puis quelques jours plus tard.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "le premier jour",
-     "le lendemain",
-     "quelques jours plus tard"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "calendrier",
+    "src": 359,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {

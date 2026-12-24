@@ -71,13 +71,11 @@
    "texte": "Avant de poser, on peut toujours estimer : 45 + 37, c'est environ 40 + 40, donc à peu près 80.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
+    "type": "mots",
+    "mots": [
      "45 + 37",
-     "c'est environ 40 + 40",
-     "donc à peu près 80"
-    ],
-    "puces": true
+     "estimer"
+    ]
    }
   },
   {
@@ -111,6 +109,7 @@
      "45 + 37",
      "unités sous les unités",
      "1 dizaine en retenue",
+     "82",
      "estimer"
     ]
    }

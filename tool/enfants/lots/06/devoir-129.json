@@ -32,7 +32,8 @@
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "5 + 3 = 8"
+     "5 + 3 = 8",
+     "8 − 3 = 5"
     ]
    }
   },
@@ -42,7 +43,8 @@
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "32 + 15 = 47"
+     "32 + 15 = 47",
+     "47 − 15 = 32"
     ]
    }
   },
@@ -50,9 +52,11 @@
    "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3. Mais dans une soustraction, si !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "3 + 5 = 5"
+    "type": "image",
+    "src": 129,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -72,11 +76,12 @@
    "texte": "Il faut connaître par cœur les compléments à 10 : 7 + 3, 6 + 4, 8 + 2…",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "7 + 3",
-     "6 + 4",
-     "8 + 2"
+    "type": "mot",
+    "mot": "compléments à 10",
+    "src": 129,
+    "zoom": [
+     75,
+     30
     ]
    }
   },

@@ -38,28 +38,22 @@
    "texte": "Quand on ne voit qu'une seule chose à l'œil nu, le mélange est homogène : l'eau avec du sirop, par exemple, a partout la même couleur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "l'eau avec du sirop",
-     "par exemple",
-     "a partout la même couleur"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "mélange",
+     "homogène"
+    ]
    }
   },
   {
    "texte": "Quand on voit au moins deux parties différentes, le mélange est hétérogène : l'eau et le sable, l'eau et l'huile, ou du riz avec des lentilles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "l'eau",
-     "le sable",
-     "l'eau",
-     "l'huile",
-     "du riz avec des lentilles"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "mélange",
+     "hétérogène"
+    ]
    }
   },
   {

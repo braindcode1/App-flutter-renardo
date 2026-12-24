@@ -75,14 +75,11 @@
    "texte": "Les aqueducs amènent l'eau. La société est très inégale : il y a des citoyens riches, des pauvres et de nombreux esclaves, privés de liberté.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il y a des citoyens riches",
-     "des pauvres",
-     "de nombreux esclaves",
-     "privés de liberté"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "aqueducs",
+     "esclaves"
+    ]
    }
   },
   {

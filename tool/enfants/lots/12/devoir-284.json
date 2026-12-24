@@ -84,13 +84,12 @@
    "texte": "On trouve des interrupteurs partout : sur la lampe de chevet, la lampe de poche ou les jouets électriques.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "sur la lampe de chevet",
-     "la lampe de poche",
-     "les jouets électriques"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 284,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {

@@ -49,13 +49,12 @@
    "texte": "On varie les verbes de parole : dit, demande, répond, s'écrie, murmure.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dit",
-     "demande",
-     "répond",
-     "s'écrie",
-     "murmure"
+    "type": "mot",
+    "mot": "verbes de parole",
+    "src": 126,
+    "zoom": [
+     30,
+     45
     ]
    }
   },

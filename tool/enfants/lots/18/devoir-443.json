@@ -87,11 +87,9 @@
    "texte": "On peut aussi répondre à des questions. Combien de poires de plus que de pommes ? 6 - 4 = 2. Combien de fruits en tout ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 443,
-    "zoom": [
-     50,
-     50
+    "type": "calcul",
+    "etapes": [
+     "6 − 4 = 2"
     ]
    }
   },

@@ -49,14 +49,12 @@
    "texte": "Au marché, elle voit : un gâteau à 6 €, des jus de fruits à 3 €, des ballons à 2 € et une guirlande à 5 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un gâteau à 6 €",
-     "des jus de fruits à 3 €",
-     "des ballons à 2 €",
-     "une guirlande à 5 €"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 380,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

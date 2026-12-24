@@ -112,14 +112,13 @@
    "texte": "Cette légende explique les taches sombres de la lune et transmet une leçon : el conejo es pequeño, pero generoso, il est petit, mais généreux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "el conejo es pequeño",
-     "pero generoso",
-     "il est petit",
-     "mais généreux"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "explique",
+    "src": 490,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

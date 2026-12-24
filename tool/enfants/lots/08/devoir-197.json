@@ -54,8 +54,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "il naît",
-     "mange de l'herbe",
+     "naît",
      "grandit"
     ]
    }
@@ -76,13 +75,11 @@
    "texte": "Un caillou, lui, n'est pas vivant : il ne mange pas, il ne grandit pas, il n'a pas de petits.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il ne mange pas",
-     "il ne grandit pas",
-     "il n'a pas de petits"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "grandit",
+     "pas vivant"
+    ]
    }
   },
   {

@@ -19,13 +19,13 @@
   {
    "texte": "Alors certaines informations restent toujours secrètes : ton nom de famille, ton adresse, le nom de ton école.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "ton nom de famille",
-     "ton adresse",
-     "le nom de ton école"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "toujours secrètes",
+    "src": 10,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

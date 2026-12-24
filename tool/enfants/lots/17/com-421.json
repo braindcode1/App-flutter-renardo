@@ -31,12 +31,12 @@
   {
    "texte": "Puis on dessine un croquis : un dessin rapide, à main levée, avec des légendes et des mesures.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "un dessin rapide",
-     "à main levée",
-     "avec des légendes",
-     "des mesures"
+    "type": "mot",
+    "mot": "croquis",
+    "src": 295,
+    "zoom": [
+     30,
+     45
     ]
    }
   },

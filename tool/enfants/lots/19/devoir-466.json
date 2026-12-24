@@ -84,10 +84,9 @@
    "texte": "Je paie 60 - 15 = 45 €. Attention : un pourcentage est toujours un pourcentage de quelque chose.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "45 €",
-     "de quelque chose"
+    "type": "calcul",
+    "etapes": [
+     "60 − 15 = 45"
     ]
    }
   },

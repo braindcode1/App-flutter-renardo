@@ -71,26 +71,17 @@
    }
   },
   {
-   "texte": "Pour décrire une ville : Es una ciudad grande, « c'est une grande ville ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Es una ciudad grande",
-     "es"
-    ]
-   }
-  },
-  {
-   "texte": "Hay muchos museos, « il y a beaucoup de musées ». Está en Argentina, « elle est en Argentine ».",
+   "texte": "Pour décrire une ville : Es una ciudad grande, « c'est une grande ville » ; Hay muchos museos, « il y a beaucoup de musées » ; Está en Argentina, « elle est en Argentine ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Argentine",
+     "Es una ciudad grande",
      "Hay muchos museos",
      "Está en Argentina",
-     "está"
+     "está",
+     "es"
     ]
    }
   },
@@ -98,13 +89,13 @@
    "texte": "Retiens : está dit où c'est, es dit comment c'est ou ce que c'est.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "está dit où c'est",
-     "es dit comment c'est",
-     "ce que c'est"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "está",
+     "où",
+     "es",
+     "comment"
+    ]
    }
   },
   {

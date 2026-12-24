@@ -19,13 +19,13 @@
   {
    "texte": "Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ».",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une grosse cloche",
-     "une sirène",
-     "une voix qui tient « aaaah"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "courts",
+    "src": 600,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

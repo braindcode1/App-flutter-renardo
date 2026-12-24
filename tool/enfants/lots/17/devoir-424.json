@@ -51,13 +51,11 @@
    "texte": "Il a aussi des faiblesses : un héros peut avoir peur, douter ou se tromper. C'est même ce qui nous le rend proche !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un héros peut avoir peur",
-     "douter",
-     "se tromper"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "héros",
+     "faiblesses"
+    ]
    }
   },
   {

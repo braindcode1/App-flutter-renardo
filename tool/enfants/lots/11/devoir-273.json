@@ -75,28 +75,23 @@
    "texte": "Il peut aussi mouler : il verse du métal fondu, comme le bronze, dans un moule.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il verse du métal fondu",
-     "comme le bronze",
-     "dans un moule"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "mouler",
+     "bronze"
+    ]
    }
   },
   {
    "texte": "Exemples célèbres : la Vénus de Milo, en marbre, au musée du Louvre, et Le Penseur d'Auguste Rodin, en bronze.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "la Vénus de Milo",
-     "en marbre",
-     "au musée du Louvre",
-     "Le Penseur d'Auguste Rodin",
-     "en bronze"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "bronze",
+     "Vénus de Milo",
+     "Le Penseur"
+    ]
    }
   },
   {

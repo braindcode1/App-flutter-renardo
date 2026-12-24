@@ -38,14 +38,13 @@
    "texte": "Je regarde mon emploi du temps : demain, il y a mathématiques, lecture et sport ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "demain",
-     "il y a mathématiques",
-     "lecture",
-     "sport"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "emploi du temps",
+    "src": 362,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

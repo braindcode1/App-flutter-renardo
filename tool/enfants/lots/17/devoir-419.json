@@ -38,10 +38,12 @@
    "texte": "Lis : « Zoé trouve un chaton. Elle le caresse et lui donne de l'eau. » Qui est elle ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Elle le",
-     "lui"
+    "type": "mot",
+    "mot": "lui",
+    "src": 419,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -145,11 +147,11 @@
     "type": "mots",
     "mots": [
      "pronom",
-     "Elle le",
      "lui",
      "au chaton",
      "reviens en arrière",
-     "remplace"
+     "remplace",
+     "déterminant"
     ]
    }
   }

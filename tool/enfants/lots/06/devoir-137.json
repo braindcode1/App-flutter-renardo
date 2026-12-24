@@ -38,13 +38,13 @@
    "texte": "Dans 345 : le 3 compte les centaines, le 4 les dizaines, le 5 les unités.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "le 3 compte les centaines",
-     "le 4 les dizaines",
-     "le 5 les unités"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "345",
+     "centaines",
+     "dizaines",
+     "unités"
+    ]
    }
   },
   {

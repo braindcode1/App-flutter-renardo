@@ -74,11 +74,12 @@
    "texte": "Avant d'écrire, regarde la lettre qui suit : est-ce un m, un b ou un p ? Alors j'écris m. Il y a quelques exceptions.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "est-ce un m",
-     "un b",
-     "un p"
+    "type": "mot",
+    "mot": "lettre qui suit",
+    "src": 412,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -123,6 +124,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "am",
+     "em",
+     "im",
+     "om",
      "lettre qui suit",
      "bonbon"
     ]

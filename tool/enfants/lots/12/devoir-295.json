@@ -51,12 +51,12 @@
    "texte": "Puis on dessine un croquis : un dessin rapide, à main levée, avec des légendes et des mesures.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "un dessin rapide",
-     "à main levée",
-     "avec des légendes",
-     "des mesures"
+    "type": "mot",
+    "mot": "croquis",
+    "src": 295,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -64,11 +64,12 @@
    "texte": "On choisit les matériaux : bois, carton, plastique recyclé…",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bois",
-     "carton",
-     "plastique recyclé"
+    "type": "mot",
+    "mot": "matériaux",
+    "src": 295,
+    "zoom": [
+     25,
+     65
     ]
    }
   },

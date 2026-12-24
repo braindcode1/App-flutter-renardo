@@ -51,9 +51,12 @@
    "texte": "Ainsi, 4 ÷ 5 = 4/5. La fraction est le quotient : le résultat exact de la division du haut par le bas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "4 ÷ 5 = 4"
+    "type": "mots",
+    "mots": [
+     "4/5",
+     "4 ÷ 5 = 4/5",
+     "quotient",
+     "exact"
     ]
    }
   },

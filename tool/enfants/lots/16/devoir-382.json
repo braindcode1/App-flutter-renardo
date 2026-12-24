@@ -50,15 +50,13 @@
    "texte": "Elle utilise des astuces : une musique joyeuse, des couleurs vives, des enfants qui rient, des mots comme « nouveau » ou « offert ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une musique joyeuse",
-     "des couleurs vives",
-     "des enfants qui rient",
-     "des mots comme « nouveau",
-     "offert"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "astuces",
+    "src": 382,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

@@ -19,12 +19,12 @@
   {
    "texte": "Il dépend des conditions de vie : température, lumière, humidité, nourriture.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "température",
-     "lumière",
-     "humidité",
-     "nourriture"
+    "type": "mot",
+    "mot": "conditions de vie",
+    "src": 509,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

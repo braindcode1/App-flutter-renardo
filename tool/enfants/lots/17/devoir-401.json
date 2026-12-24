@@ -79,7 +79,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "« Il était une fois »",
+     "Il était une fois",
      "un jour",
      "alors",
      "soudain",
@@ -103,13 +103,12 @@
    "texte": "Ton conte n'a pas besoin d'être long : il doit avoir un début, un problème et une fin.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il doit avoir un début",
-     "un problème",
-     "une fin"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "début",
+     "problème",
+     "fin"
+    ]
    }
   },
   {
@@ -141,11 +140,11 @@
     "type": "mots",
     "mots": [
      "cinq questions",
+     "Où",
      "Quel problème",
      "Qui l'aide",
      "Comment ça finit",
-     "« Il était une fois »",
-     "un jour"
+     "Il était une fois"
     ]
    }
   }

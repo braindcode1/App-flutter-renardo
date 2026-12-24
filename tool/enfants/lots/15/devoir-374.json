@@ -51,13 +51,13 @@
    "texte": "Si l'alarme sonne : tu préviens les adultes et tu sors tout de suite, sans prendre tes jouets.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "tu préviens les adultes",
-     "tu sors tout de suite",
-     "sans prendre tes jouets"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "sors tout de suite",
+    "src": 374,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
@@ -154,7 +154,8 @@
      "briquets",
      "détecteur de fumée",
      "sors tout de suite",
-     "baisses"
+     "baisses",
+     "18"
     ]
    }
   }

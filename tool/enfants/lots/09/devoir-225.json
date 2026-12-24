@@ -87,14 +87,12 @@
    "texte": "Avec l'eau et l'huile, c'est pareil : on attend, et l'huile, plus légère, remonte au-dessus de l'eau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "on attend",
-     "l'huile",
-     "plus légère",
-     "remonte au-dessus de l'eau"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 225,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {

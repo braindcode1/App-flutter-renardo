@@ -63,13 +63,11 @@
    "texte": "Souvent, l'aliment est transformé avant d'arriver dans ton assiette : le blé est moulu en farine, puis la farine devient du pain ou des pâtes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "le blé est moulu en farine",
-     "la farine devient du pain",
-     "des pâtes"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "transformé",
+     "farine"
+    ]
    }
   },
   {

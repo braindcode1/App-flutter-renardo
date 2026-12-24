@@ -51,9 +51,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "play",
-     "played ; watch",
-     "watched ; visit",
+     "-ed",
+     "played",
+     "watched",
      "visited"
     ]
    }
@@ -75,10 +75,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "go",
-     "went ; see",
-     "saw ; have",
-     "had ; eat",
+     "went",
+     "saw",
+     "had",
      "ate"
     ]
    }
@@ -100,11 +99,12 @@
    "texte": "Bonne nouvelle : la forme est la même avec toutes les personnes : I went, she went, they went.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "I went",
-     "she went",
-     "they went"
+    "type": "mot",
+    "mot": "went",
+    "src": 479,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

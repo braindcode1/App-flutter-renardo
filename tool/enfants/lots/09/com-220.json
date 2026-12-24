@@ -19,14 +19,12 @@
   {
    "texte": "Je cherche d'abord le verbe d'action : entoure, souligne, relie, colorie, écris, calcule.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "entoure",
-     "souligne",
-     "relie",
-     "colorie",
-     "écris",
-     "calcule"
+    "type": "mot",
+    "mot": "verbe d'action",
+    "src": 364,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

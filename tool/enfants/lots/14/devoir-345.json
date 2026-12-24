@@ -87,11 +87,12 @@
    "texte": "À pied, traverse sur le passage piéton : regarde à gauche, à droite, puis encore à gauche.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "regarde à gauche",
-     "à droite",
-     "encore à gauche"
+    "type": "mot",
+    "mot": "passage piéton",
+    "src": 345,
+    "zoom": [
+     50,
+     50
     ]
    }
   },

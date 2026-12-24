@@ -74,7 +74,7 @@
    }
   },
   {
-   "texte": "On lit les dates : « à consommer jusqu'au » est une date limite à respecter.",
+   "texte": "On lit les dates : « à consommer jusqu'au » est une date limite à respecter ; « à consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mot",
@@ -87,18 +87,6 @@
    }
   },
   {
-   "texte": "« à consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 395,
-    "zoom": [
-     50,
-     50
-    ]
-   }
-  },
-  {
    "texte": "Les restes deviennent de nouveaux plats : le pain rassis devient du pain perdu, les légumes fanés une soupe.",
    "etape": "3. J'explique",
    "dessin": {
@@ -106,8 +94,8 @@
     "mot": "restes",
     "src": 395,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -119,7 +107,7 @@
     "mot": "compost",
     "src": 395,
     "zoom": [
-     30,
+     70,
      45
     ]
    }

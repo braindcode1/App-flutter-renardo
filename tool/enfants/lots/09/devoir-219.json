@@ -49,13 +49,12 @@
    "texte": "Le vent, c'est de l'air qui se déplace. L'air prend de la place : il gonfle un ballon, une bulle de savon, un pneu de vélo.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il gonfle un ballon",
-     "une bulle de savon",
-     "un pneu de vélo"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "air",
+     "vent",
+     "prend de la place"
+    ]
    }
   },
   {

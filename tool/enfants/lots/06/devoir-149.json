@@ -49,13 +49,11 @@
    "texte": "Parfois, il reste quelque chose : 25 noisettes pour 6 amis, chacun en a 4 et il en reste 1. On écrit 25 = (6 × 4) + 1.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "25 noisettes pour 6 amis",
-     "chacun en a 4",
-     "il en reste 1"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "reste",
+     "reste 1"
+    ]
    }
   },
   {

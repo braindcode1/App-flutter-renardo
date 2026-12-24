@@ -19,13 +19,13 @@
   {
    "texte": "Pour qu'une mesure soit utile, il faut garder les mêmes conditions : même distance, même terrain, même façon de mesurer.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "même distance",
-     "même terrain",
-     "même façon de mesurer"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "mêmes conditions",
+    "src": 585,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

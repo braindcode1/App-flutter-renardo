@@ -86,14 +86,11 @@
    "texte": "Le total est donc 4 min 15 s. Attention aux virgules : une demi-heure, c'est 0,5 heure, mais c'est 30 minutes, pas 50 !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une demi-heure",
-     "c'est 0,5 heure",
-     "mais c'est 30 minutes",
-     "pas 50"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "4 min 15 s",
+     "30 minutes"
+    ]
    }
   },
   {

@@ -89,15 +89,12 @@
    "texte": "Des indices montrent une transformation : un changement de couleur, une nouvelle odeur, des bulles de gaz, de la chaleur ou de la lumière.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "un changement de couleur",
-     "une nouvelle odeur",
-     "des bulles de gaz",
-     "de la chaleur",
-     "de la lumière"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "changement de couleur",
+     "nouvelle odeur",
+     "bulles de gaz"
+    ]
    }
   },
   {

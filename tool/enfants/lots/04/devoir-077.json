@@ -63,13 +63,11 @@
    "texte": "Ce sont d'habiles agriculteurs et artisans : ils travaillent le fer, le bronze et l'or. Leurs prêtres sont les druides.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "ils travaillent le fer",
-     "le bronze",
-     "l'or"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "artisans",
+     "druides"
+    ]
    }
   },
   {

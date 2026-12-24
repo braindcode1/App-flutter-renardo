@@ -88,14 +88,13 @@
    "texte": "La société est divisée en trois ordres : le clergé, la noblesse et le tiers état, composé surtout de paysans.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "le clergé",
-     "la noblesse",
-     "le tiers état",
-     "composé surtout de paysans"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "trois ordres",
+     "clergé",
+     "noblesse",
+     "tiers état"
+    ]
    }
   },
   {

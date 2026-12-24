@@ -51,14 +51,13 @@
    "texte": "Des femmes jouent un grand rôle : Aliénor d'Aquitaine, très puissante, est reine de France puis d'Angleterre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "Aliénor d'Aquitaine",
-     "très puissante",
-     "est reine de France",
-     "d'Angleterre"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "Aliénor d'Aquitaine",
+    "src": 53,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {

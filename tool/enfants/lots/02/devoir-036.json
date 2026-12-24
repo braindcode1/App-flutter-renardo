@@ -75,13 +75,12 @@
    "texte": "Avant de choisir, les adultes s'informent : ils lisent, écoutent et comparent les idées.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "ils lisent",
-     "écoutent",
-     "comparent les idées"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 36,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {

@@ -111,12 +111,12 @@
    "texte": "Un enfant fait en général quatre repas : petit-déjeuner, déjeuner, goûter et dîner.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "petit-déjeuner",
-     "déjeuner",
-     "goûter",
-     "dîner"
+    "type": "mot",
+    "mot": "quatre repas",
+    "src": 210,
+    "zoom": [
+     30,
+     45
     ]
    }
   },

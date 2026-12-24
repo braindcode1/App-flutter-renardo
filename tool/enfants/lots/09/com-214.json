@@ -19,13 +19,12 @@
   {
    "texte": "Alors, on élit des représentants : ils parlent et décident en notre nom, pour une durée limitée.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "ils parlent",
-     "décident en notre nom",
-     "pour une durée limitée"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "élit des représentants",
+     "en notre nom",
+     "durée limitée"
+    ]
    }
   },
   {

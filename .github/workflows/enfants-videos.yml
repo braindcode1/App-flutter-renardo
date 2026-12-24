@@ -1,4 +1,4 @@
-# Monte les vidéos des enfants : les lots écrits dans tool/enfants/a-monter.txt (un numéro par ligne), une machine par lot → fichiers « videos-lot-NN » et « planches-lot-NN ».
+# Monte les vidéos des enfants : les lots écrits dans tool/enfants/a-monter.txt (un numéro par ligne ; « 01-8 » = essai de 8 vidéos), une machine par lot → fichiers « videos-lot-NN » et « planches-lot-NN ».
 name: Vidéos des enfants
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
         with: { node-version: '22' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: npm i --silent --prefix tool/enfants/outils gsap playwright && npx --prefix tool/enfants/outils playwright install --with-deps chromium
-      - run: python3 tool/enfants/verifier-lot.py "$LOT"
+      - run: python3 tool/enfants/verifier-lot.py "${LOT%%-*}"
       - run: bash tool/enfants/telecharger-scenes.sh
       - run: NODE_PATH="$PWD/tool/enfants/outils/node_modules" bash tool/enfants/lot.sh "$LOT" 4
       - uses: actions/upload-artifact@v4

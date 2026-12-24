@@ -51,11 +51,12 @@
    "texte": "Donne ensuite la liste du matériel : deux chaises, un drap, des coussins.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux chaises",
-     "un drap",
-     "des coussins"
+    "type": "mot",
+    "mot": "matériel",
+    "src": 425,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -89,11 +90,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "placer",
-     "étendre",
-     "fixer",
-     "au lieu de « faire",
-     "mettre"
+     "faire",
+     "verbes précis"
     ]
    }
   },

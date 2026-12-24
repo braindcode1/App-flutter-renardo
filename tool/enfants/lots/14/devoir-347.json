@@ -101,13 +101,12 @@
    "texte": "Avec 3, 6, 9 : de 3 à 6, on ajoute 3 ; de 6 à 9, on ajoute 3 aussi.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "de 3 à 6",
-     "on ajoute 3 ; de 6 à 9",
-     "on ajoute 3 aussi"
-    ],
-    "puces": true
+    "type": "image",
+    "src": 347,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

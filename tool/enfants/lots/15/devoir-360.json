@@ -74,9 +74,11 @@
    "texte": "Par exemple, si tu écris « 7 + 5 = 11 », recompte sur tes doigts : tu trouves 12.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "7 + 5 = 11"
+    "type": "image",
+    "src": 360,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -136,6 +138,7 @@
      "trompe",
      "erreur",
      "respire",
+     "où",
      "corrige",
      "encore"
     ]

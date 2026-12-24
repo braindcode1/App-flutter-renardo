@@ -47,27 +47,27 @@
    }
   },
   {
-   "texte": "Pour connaître le prix : ¿Cuánto cuesta? (kouann-to kouès-ta), « combien ça coûte ? », pour une chose.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mot",
-    "mot": "¿Cuánto cuesta?",
-    "src": 485,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "¿Cuánto cuestan? pour plusieurs. Réponse : Son dos euros (sonn dos é-ou-ros), « ça fait deux euros ».",
+   "texte": "Pour connaître le prix : ¿Cuánto cuesta? (kouann-to kouès-ta), « combien ça coûte ? », pour une chose ; ¿Cuánto cuestan? pour plusieurs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "¿Cuánto cuesta?",
      "¿Cuánto cuestan?",
-     "plusieurs",
-     "Son dos euros"
+     "plusieurs"
+    ]
+   }
+  },
+  {
+   "texte": "Réponse : Son dos euros (sonn dos é-ou-ros), « ça fait deux euros ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Son dos euros",
+    "src": 485,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -75,15 +75,13 @@
    "texte": "Des mots utiles : las naranjas, les oranges ; los plátanos, les bananes ; las fresas, les fraises ; el pan, le pain.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
+    "type": "mots",
+    "mots": [
      "las naranjas",
-     "les oranges ; los plátanos",
-     "les bananes ; las fresas",
-     "les fraises ; el pan",
-     "le pain"
-    ],
-    "puces": true
+     "los plátanos",
+     "las fresas",
+     "el pan"
+    ]
    }
   },
   {

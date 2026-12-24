@@ -19,14 +19,12 @@
   {
    "texte": "Il la partage en deux hémisphères : le nord, où se trouve l'Europe, et le sud, où se trouve l'Australie.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "le nord",
-     "où se trouve l'Europe",
-     "le sud",
-     "où se trouve l'Australie"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "hémisphères",
+     "nord",
+     "sud"
+    ]
    }
   },
   {

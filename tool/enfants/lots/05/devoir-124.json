@@ -40,6 +40,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "temps",
+     "quand ?",
      "hier",
      "chaque matin",
      "en hiver"
@@ -52,6 +54,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "lieu",
+     "où ?",
      "au parc",
      "dans la forêt",
      "sous la table"
@@ -62,13 +66,14 @@
    "texte": "Le complément de cause répond à la question pourquoi ? : à cause de la pluie, grâce à son courage, par peur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
+    "type": "mots",
+    "mots": [
+     "cause",
+     "pourquoi ?",
      "à cause de la pluie",
      "grâce à son courage",
      "par peur"
-    ],
-    "puces": true
+    ]
    }
   },
   {

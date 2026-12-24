@@ -38,13 +38,13 @@
    "texte": "Vers 3000 avant Jésus-Christ, les premières cités-États y apparaissent, comme Ur ou Uruk : une ville et les terres qui l'entourent, gouvernées par un roi.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "une ville",
-     "les terres qui l'entourent",
-     "gouvernées par un roi"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "3000 avant Jésus-Christ",
+     "cités-États",
+     "Ur",
+     "Uruk"
+    ]
    }
   },
   {
@@ -77,13 +77,13 @@
    "texte": "Le scribe sait écrire : il compte les récoltes, note les lois et les impôts.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il compte les récoltes",
-     "note les lois",
-     "les impôts"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "scribe",
+    "src": 72,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {

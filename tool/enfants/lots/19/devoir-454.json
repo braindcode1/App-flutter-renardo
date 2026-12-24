@@ -83,25 +83,25 @@
    "texte": "Un film finit à 16 h 10 et dure 1 h 30 : je recule d'1 heure, 15 h 10, puis de 30 minutes, 14 h 40.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "je recule d'1 heure",
-     "15 h 10",
-     "de 30 minutes",
-     "14 h 40"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "14 h 40",
+    "src": 454,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
    "texte": "Attention : une heure, c'est 60 minutes, pas 100 !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "une heure",
-     "c'est 60 minutes",
-     "pas 100"
+    "type": "mot",
+    "mot": "60",
+    "src": 454,
+    "zoom": [
+     70,
+     45
     ]
    }
   },

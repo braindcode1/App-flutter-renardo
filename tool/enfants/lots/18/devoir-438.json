@@ -64,14 +64,11 @@
    "texte": "Sa fonction dit ce qu'il fait dans la phrase : sujet, complément d'objet, attribut du sujet, complément circonstanciel…",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "sujet",
-     "complément d'objet",
-     "attribut du sujet",
-     "complément circonstanciel"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "fonction",
+     "ce qu'il fait"
+    ]
    }
   },
   {
@@ -103,13 +100,13 @@
    "texte": "Chat est toujours un nom. C'est comme un joueur : il reste la même personne, qu'il soit gardien ou attaquant.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "il reste la même personne",
-     "qu'il soit gardien",
-     "attaquant"
-    ],
-    "puces": true
+    "type": "mot",
+    "mot": "nom",
+    "src": 438,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {

@@ -61,15 +61,12 @@
    "texte": "Voici comment faire : mouille tes mains, prends du savon, puis frotte pendant environ 30 secondes : les paumes, le dessus des mains, entre les doigts, les ongles et les poignets.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "les paumes",
-     "le dessus des mains",
-     "entre les doigts",
-     "les ongles",
-     "les poignets"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "savon",
+     "30 secondes",
+     "entre les doigts"
+    ]
    }
   },
   {

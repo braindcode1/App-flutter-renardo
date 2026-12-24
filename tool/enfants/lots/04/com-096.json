@@ -19,14 +19,11 @@
   {
    "texte": "Pour bien écouter une musique, je prends la posture de l'écoute : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "je m'assois",
-     "je m'allonge",
-     "mes mains sont tranquilles",
-     "je ne parle pas"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "écouter",
+     "posture de l'écoute"
+    ]
    }
   },
   {

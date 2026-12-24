@@ -26,7 +26,7 @@ def pages(t,m,n):
     """Des pages faites de phrases entières : rien n'est coupé au milieu, rien n'est oublié. Les phrases courtes vont ensemble ; une phrase trop longue se partage seulement à un point-virgule."""
     P=[]
     for p in phrases(t):
-        q=re.split(r'\s*;\s+',p) if len(p)>m else [p]
+        q=re.split(r'\s*;\s+',p) if len(p)>m and '«' not in p else [p]
         if len(q)>1: q=[x.rstrip('.')+'.' if k<len(q)-1 else x for k,x in enumerate(q)]; q=[x[0].upper()+x[1:] for x in q]
         P+=q
     lim=m
@@ -38,19 +38,43 @@ def pages(t,m,n):
         if len(O)<=n or lim>210: return O
         lim+=10
 OUTILS=set('le la les un une des de du et ou à au aux en on il elle ils elles ne pas plus que qui ce cette ces son sa ses mon ma mes ton ta tes avec pour par sur dans est sont a ont se'.split())
+def plat(t):
+    """Le nom du plat, entier : « Porridge de maïs et légumes » ou « Potica », jamais « Porridge de »."""
+    for x in (t.rstrip('.'),re.split(r',\s|\s:\s|\s\(',t)[0].rstrip('.'),re.split(r'\s(?:et|aux?|à la|à)\s',re.split(r',\s',t)[0])[0]):
+        if len(x)<=26: return x
+    return 'Un plat du pays'
+def propre(L):
+    """Mots clés propres : sans guillemets ouverts, sans mot de liaison à la fin, sans répétition."""
+    O=[]
+    for x in L:
+        x=re.sub(r'\s+',' ',x).strip(' ,.:;')
+        if re.fullmatch(r'«[^«»]*»',x): x=x.strip('« »')
+        if not x or x.count('«')!=x.count('»') or x.count('(')!=x.count(')') or not re.match(r'[\w¡¿π-]',x) or len(x)>26: continue
+        if ' ' in x and x.split()[-1].lower() in('le','la','les','de','du','des','et','ou','un','une','à','que','qui'): continue
+        if x.lower() not in [y.lower() for y in O]: O.append(x)
+    return O
 def enumere(p):
     """« … : a, b, c et d. » → [a, b, c, d] quand ce sont de petits groupes de mots."""
     m_=re.search(r'\s?:\s([^:.!?]{12,150})[.!?…]',p)
     if not m_: return None
     L=[x.strip(' «»') for x in re.split(r',\s+(?:et |ou |puis )?|\s+(?:et|ou|puis)\s+',m_[1]) if x.strip()]
+    if len(propre(L))!=len(L) or any(re.search(r"^(car|c'est|qui|que|donc|mais|puis|enfin)\b|[;=«»\d]",x) for x in L): return None
+    s=[re.match(r"(?:l'|le |la |les )|(?:un |une |des |du )|(?:d')|",x)[0].strip() for x in L]; g=[0 if a in("l'",'le','la','les') else 1 if a in('un','une','des','du') else 2 if a else 3 for a in s]
+    inf=[bool(re.match(r"(?:se |s'|ne pas |bien |ne jamais )?\w+(?:er|ir|re)\b",x)) for x in L]
+    if len(set(g))>1 or (any(inf) and not all(inf)) or (g[0]==3 and not all(inf) and any(' ' in x for x in L)): return None
     return L if 3<=len(L)<=6 and all(2<=len(x)<=26 for x in L) and not any('(' in x or ')' in x for x in L) else None
+def juste(x):
+    """Un calcul n'est écrit au tableau que s'il est exact."""
+    g,d=x.replace(' ','').replace(',','.').replace('×','*').replace('÷','/').replace('−','-').split('=')
+    try: return re.fullmatch(r'[\d.+*/-]+',g) and abs(eval(g)-float(d))<1e-9
+    except Exception: return False
 def dessins(P,gras,num):
     """Un dessin par page, choisi d'après la phrase : calcul, liste, mots clés, mot à la craie avec l'image, ou l'image du cours."""
     O=[]; zooms=[[50,50],[70,45],[30,45],[25,65],[75,30]]; vus=set(); im=0
     for i,p in enumerate(P):
-        e=[re.sub(r'\s+',' ',x.strip(' ,.')) for x in re.findall(r'(?<![\d,])\d[\d ]*(?:,\d+)?(?:\s?[+−×÷]\s?\d[\d ]*(?:,\d+)?)+\s?=\s?\d[\d ]*(?:,\d+)?',p)]; e=[x for x in e if len(x)<=26][:3]
+        e=[re.sub(r'\s+',' ',x.strip(' ,.')) for x in re.findall(r'(?<![\d,])\d[\d ]*(?:,\d+)?(?:\s?[+−×÷-]\s?\d[\d ]*(?:,\d+)?)+\s?=\s?\d[\d ]*(?:,\d+)?(?![\d,]*\s?[+−×÷=/-])',p)]; e=[x.replace(' - ',' − ') for x in e if len(x)<=26 and juste(x)][:3]
         g=[]; [g.append(b.strip(' .,:')) for b in gras if re.search(r'(?<!\w)'+re.escape(b.lower())+r'(?!\w)',p.lower()) and 1<len(b.strip(' .,:'))<=26 and b.lower() not in OUTILS and b.strip(' .,:').lower() not in [x.lower() for x in g]]
-        l=enumere(p); an=re.search(r'\b(1\d{3}|20\d\d)\b',p)
+        g=propre(g); l=enumere(p); an=re.search(r'\b(1\d{3}|20\d\d)\b',p)
         if e: d=dict(type='calcul',etapes=e)
         elif i and l and max(map(len,l))<=18 : d=dict(type='mots',mots=l)
         elif i and l and len(l)<=5: d=dict(type='liste',lignes=l,puces=True)
@@ -67,9 +91,11 @@ PAYS=sorted(MO,key=lambda k:(hash_(k)) ) if False else sorted(MO,key=lambda k:su
 def base(num,serie,i):
     a=A[num]; m=CH[a['chap']]['matiere']; return a,m,eleve(m,num+i)
 def cles(a,g):
-    L=[]; [L.append(x.strip(' .,:')) for x in g if 2<len(x.strip(' .,:'))<=24 and x.lower() not in OUTILS and x.strip(' .,:').lower() not in [y.lower() for y in L]]
-    if len(L)<2: L+=[x for x in re.findall(r'«\s?([^»]{3,24}?)\s?»',net(a['explication'])) if x not in L]
-    return (L or ([a['titre']] if len(a['titre'])<=26 else ['Mon sujet',"Un exemple","Ce que j'ai appris"]))[:6]
+    L=[x for x in propre(g) if 2<=len(x)<=24 and x.lower() not in OUTILS]
+    if len(L)<2:
+        for p in phrases(texte(a,'explication')): L=propre(L+(enumere(p) or []))
+    if len(L)<2: L=propre(L+[x for x in re.findall(r'«\s?([^»]{3,24}?)\s?»',net(a['explication']))])
+    return (L if len(L)>1 else L+['Mon sujet',"Un exemple","Ce que j'ai appris"])[:6]
 def devoir(i,num):
     a,m,e=base(num,'devoir',0); t=texte(a,'explication'); g=[net(x) for x in re.findall(r'<b>(.*?)</b>',a['explication'])]; P=pages(t,125,8); n=E[e]['nom']; mat=M[m]['titre']
     pg=[dict(texte=f"Bonjour à tous ! Je m'appelle {n}.",etape='1. Je dis bonjour',dessin=dict(type='question',texte=f"Je regarde la classe et je souris")),
@@ -89,7 +115,7 @@ def com(i,genre,x):
         k=x; m='ia'; x=sorted(A)[(i*17)%623]; e=list(E)[(i*7)%25]; prof='riko'
         return dict(id=f'com-{i:03}',serie='com',genre='jeu',lecon=x,matiere=m,eleve=M[m]['eleves'][i%3],titre=k['titre'],badge='Mon jeu préféré',accroche=k['accroche'],pages=[dict(texte=f"Aujourd'hui, je vous montre un jeu de l'école de Riko : {k['titre']} !",dessin=dict(type='question',texte=k['accroche'])),dict(texte=f"{k['accroche'] if k['accroche'][-1] in '.!?' else k['accroche']+'.'} On y joue dès {k['age']} ans !",dessin=dict(type='liste',lignes=[k['titre'][:34],f"Dès {k['age']} ans"],puces=True))],jeu=dict(intro="J'y joue avec Riko !",titre=k['titre'],texte=k['accroche'],kit=k['id'],debut=9,duree=8),bravo=dict(texte='Tu apprends en jouant !'),carte=x,pays=pays,relu=False,controle='auto')
     p=MO[x]; m='monde'; n=sorted(A)[(i*29)%623]
-    return dict(id=f'com-{i:03}',serie='com',genre='monde',lecon=n,matiere=m,eleve=eleve(m,i),titre=p['nom'],badge='Je découvre le monde',accroche=f"Direction : {p['nom']} !",pages=[dict(texte=f"Capitale : {p['capitale']}. On y parle : {p['langues']}.",dessin=dict(type='image',src=f'assets/monde/pays-{x}.webp',legende=p['nom'])),dict(texte=couper(p['culture'],110)[0],dessin=dict(type='mots',mots=[p['capitale'].split(' (')[0],p['continent']])),dict(texte=f"À table ! {couper(p['plat'],80)[0]}.".replace('..','.'),dessin=dict(type='mots',mots=[couper(p['plat'],24)[0]]))],bravo=dict(texte='Un vrai globe-trotteur !'),carte=n,pays=x,relu=False,controle='auto')
+    return dict(id=f'com-{i:03}',serie='com',genre='monde',lecon=n,matiere=m,eleve=eleve(m,i),titre=p['nom'],badge='Je découvre le monde',accroche=f"Direction : {p['nom']} !",pages=[dict(texte=f"Capitale : {p['capitale']}. On y parle : {p['langues']}.",dessin=dict(type='image',src=f'assets/monde/pays-{x}.webp',legende=p['nom'])),dict(texte=couper(p['culture'],110)[0],dessin=dict(type='mots',mots=[p['capitale'].split(' (')[0],p['continent']])),dict(texte=f"À table ! {p['plat'].rstrip('.')}.".replace('..','.'),dessin=dict(type='mots',mots=[plat(p['plat'])]))],bravo=dict(texte='Un vrai globe-trotteur !'),carte=n,pays=x,relu=False,controle='auto')
 def tout():
     nums=sorted(A); O=[devoir(i,n) for i,n in enumerate(nums[:500],1)]
     # communication : 7 jours = 4 cours, 2 jeux, 1 pays. Les 123 leçons sans devoir passent d'abord, puis une leçon sur trois.
