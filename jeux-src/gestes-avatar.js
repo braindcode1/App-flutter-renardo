@@ -66,7 +66,7 @@ export function gestesAvatar({ doux, monte, palier, onde, vers, HANCHE, OUVERTE,
       corps: (t) => { const b = (1 + cos(t * 2 * PI * 1.7)) / 2; return main(t, 2.4, { p: [19, 40 + b * 13, 27], f: [-0.1, -0.15, 1], n: [0, -1, 0], d: 0.25, c: [1, -0.5, -0.5] }, { tete: [9 - b * 5, 0, 6], dos: [9, 0, 0], bassin: [0, -4 + b * 2, 0] }); },
     },
     CopainCopain: { // les deux index se rapprochent
-      duree: 2.8, mot: 'Tu veux être mon copain ?', visage: (t) => ({ sourire: 0.9, hausse: 0.6, ouvert: parle(t) }),
+      duree: 2.8, mot: 'On devient copains ?', visage: (t) => ({ sourire: 0.9, hausse: 0.6, ouvert: parle(t) }),
       corps: (t) => { const e = 1 - palier(t, 0.7, 1.1, 2, 2.3) + 0.12 * abs(onde(t, 1.4)); return deux(t, 2.8, { p: [9 + e * 12, 59, 30], f: [-0.95, 0.1, 0.25], n: [0, 0, -1], d: DOIGTS[0], c: [1, -0.4, 0] }, { tete: [3, 0, onde(t, 0.7) * 8], bassin: [onde(t, 0.7) * 1.5, -0.5, 0] }); },
     },
     TapeLa: { // le poing contre le poing

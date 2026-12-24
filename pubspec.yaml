@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.16.0+18
+version: 1.17.0+19
 
 environment:
   sdk: ^3.10.0
@@ -17,6 +17,7 @@ dependencies:
   path_provider: ^2.1.5
   pdf: ^3.14.0
   printing: ^6.0.0
+  share_plus: ^13.3.1
   shared_preferences: ^2.5.3
   timezone: ^0.11.2
   video_player: ^2.14.1

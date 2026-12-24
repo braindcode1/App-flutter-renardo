@@ -15,6 +15,7 @@ import '../widgets/defi_du_jour.dart';
 import '../widgets/jeu_du_cours.dart';
 import 'atelier.dart';
 import 'fiche_jeu.dart';
+import 'recre.dart';
 
 const _gris = Color(0xFF5B6575);
 const _trait = Color(0xFFDDE1E8);
@@ -252,6 +253,7 @@ class _StoreJeuxState extends State<StoreJeux> {
     Widget b(Widget w) => SliverToBoxAdapter(child: w);
     return [
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: BandeauCreer(progres: progres))),
+      b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteRecre(progres: progres))),
       b(const TitreRang('À la une')),
       b(SizedBox(
         height: 180 + MediaQuery.textScalerOf(context).scale(66),

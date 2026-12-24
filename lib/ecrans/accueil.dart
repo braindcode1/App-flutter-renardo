@@ -24,6 +24,7 @@ import 'livre.dart';
 import 'presentation.dart';
 import 'quiz.dart';
 import 'personnages.dart';
+import 'recre.dart';
 
 /// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
@@ -129,6 +130,10 @@ class Accueil extends StatelessWidget {
             ],
             const SizedBox(height: 14),
             Entree(ordre: 4, child: _CarteAlbum(album: Album(contenu, progres), onTap: album)),
+            const SizedBox(height: 14),
+            Entree(ordre: 4, child: CarteRecre(progres: progres)),
+            const SizedBox(height: 12),
+            Entree(ordre: 4, child: CarteRecre(progres: progres, avatar: true)),
             const SizedBox(height: 18),
 
             // ——— Tous les cours ———

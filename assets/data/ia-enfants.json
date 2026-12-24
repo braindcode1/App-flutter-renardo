@@ -30064,6 +30064,42 @@
    "type": "vraifaux",
    "num": 725,
    "image": "assets/images/cultures/cours-725.webp"
+  },
+  {
+   "chap": 6,
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "num": 726,
+   "titre": "Je donne vie à mon avatar",
+   "pose": "eleve-tablette",
+   "type": "vraifaux",
+   "bulle": "Ton avatar sait déjà saluer et jouer. Et si une IA en faisait un petit film ? On le fait avec un parent !",
+   "apprendre": "Comprendre ce qu'est un fichier 3D, et bien décrire une scène à une IA pour animer son avatar, avec un parent.",
+   "explication": "Ton avatar est un personnage en trois dimensions. Il est rangé dans un fichier <b>.glb</b> : dedans, il y a sa <b>forme</b>, ses <b>couleurs</b>, et un <b>squelette</b> qui le fait bouger. Pour en faire une vidéo avec une IA, un parent lui donne la carte « Mon avatar », puis un <b>prompt</b> : un texte qui dit qui on voit, où, ce qui se passe et le style voulu. L'IA ne connaît pas ton avatar : si tu ne demandes pas de garder le même visage et les mêmes vêtements, elle peut les changer. On regarde donc le résultat, on trouve ce qui ne va pas, et on précise. Et on ne donne jamais son vrai prénom, sa photo ou sa voix : l'avatar est là pour ça !",
+   "savais": "Dans les films d'animation en 3D aussi, les personnages ont un squelette caché : on le bouge, et tout le corps suit.",
+   "etapes": [
+    "Ouvre « Mon avatar », habille-le, puis touche le bouton de sa carte.",
+    "Avec un parent, emporte la carte et le fichier 3D, puis copie le prompt.",
+    "Regardez la vidéo ensemble et changez une seule chose dans le prompt pour l'améliorer."
+   ],
+   "magique": "Voici la carte de mon avatar, un personnage 3D inventé. Fais une vidéo de 8 secondes : il arrive dans une cour d'école ensoleillée, salue de la main, puis tape dans un ballon et saute de joie. Garde le même visage, la même coiffure et les mêmes vêtements. Style dessin animé 3D doux, sans texte et sans vraie personne.",
+   "conseil": "Beaucoup d'outils d'IA sont interdits avant 13 ou 18 ans : c'est à l'adulte de s'en servir, avec son compte. Certains sont payants : regardez le prix avant de lancer une vidéo.",
+   "items": [
+    "Un fichier .glb peut contenir un personnage en 3D.",
+    "Le squelette du personnage sert à le faire bouger.",
+    "Je peux donner ma photo et mon prénom à l'IA pour aller plus vite.",
+    "Un bon prompt dit qui on voit, où, et ce qui se passe.",
+    "L'IA garde toujours le même visage, même si je ne le demande pas."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un prompt dit qui on voit, où, et ce qui se passe. Demande à l'I.A. de garder le même visage, et regarde le résultat avec un parent.",
+   "image": "assets/images/ia/cours-726.webp"
   }
  ],
  "regles": [

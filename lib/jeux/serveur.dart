@@ -23,6 +23,7 @@ class ServeurJeux {
     if (chemin.contains('..')) return null;
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
+    if (chemin == '/recre') return 'assets/jeux/recre.html'; // la cour de récré : l'avatar et les jeux
     if (chemin == '/carte') return 'assets/jeux/carte.html';
     // le grand monde : page, image de la carte et de l'attente
     if (chemin == '/aventure') return 'assets/jeux/aventure.html';
@@ -31,7 +32,7 @@ class ServeurJeux {
     if (RegExp(r'^/musique/[a-z]+\.ogg$').hasMatch(chemin)) return 'assets/musique/aventure${chemin.substring(8)}';
     // la voix de Renardeau qui raconte les contes
     if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
     // la présentation de la première ouverture (jeux-src/demo.js)
     if (chemin == '/gsap.min.js') return 'assets/jeux/gsap.min.js';
@@ -95,6 +96,15 @@ class ServeurJeux {
   /// Adresse de l'aventure (jeux-src/scene-aventure.js).
   Uri adresseAventure() => Uri.parse('http://127.0.0.1:${_serveur.port}/aventure');
 
+  /// Adresse de la cour de récré (jeux-src/scene-recre.js). [tenues] : ce que portent les deux élèves, quand ce n'est pas la tenue gardée ici.
+  Uri adresseRecre({required String jeu, String mode = 'solo', int cote = 0, required Eleve a, Eleve? b, String? tenueA, String? tenueB}) => Uri(
+        scheme: 'http',
+        host: '127.0.0.1',
+        port: _serveur.port,
+        path: '/recre',
+        queryParameters: {'jeu': jeu, 'mode': mode, 'cote': '$cote', 'a': a.id, 'na': a.nom, if (b != null) ...{'b': b.id, 'nb': b.nom}, 'ta': ?tenueA, 'tb': ?tenueB},
+      );
+
   /// Adresse du circuit des jeux.
   Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');
 
@@ -126,7 +136,8 @@ class ServeurJeux {
         Future<Uint8List> lire(String f) async => Uint8List.sublistView(await rootBundle.load('assets/3d/$f.bin'));
         final p = Equipe.de(q.uri.queryParameters['perso'] ?? Equipe.guide.value);
         if (p is Eleve) {
-          final tenue = Equipe.tenue(p);
+          final code = q.uri.queryParameters['tenue']; // un copain venu d'un autre téléphone garde ses vêtements
+          final tenue = code == null ? Equipe.tenue(p) : Tenue.lire(code, p);
           final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), tout: q.uri.queryParameters.containsKey('tout'));
           r.add(h.debut);
           r.add(await lire('eleves/pull-${tenue.pull}'));
