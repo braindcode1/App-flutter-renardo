@@ -1,0 +1,58 @@
+# Une seule fois : compresse toutes les vidéos en parallèle et remplit la version « videos-legeres ». Branche à ne pas fusionner.
+name: Compression ponctuelle
+on:
+  push:
+    branches: [claude/compression-ponctuelle]
+permissions:
+  contents: read
+jobs:
+  compresser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Compresser une part
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          python3 - <<'PY'
+          import importlib.util, json, os, time, urllib.parse
+          from concurrent.futures import ThreadPoolExecutor
+          s = importlib.util.spec_from_file_location('v', 'tool/videos-hors-ligne.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+          m.D.mkdir(parents=True, exist_ok=True); m.SORTIE.mkdir(parents=True, exist_ok=True)
+          videos = []
+          for genre, f in (('lecon', 'videos-cours.json'), ('tuto', 'tutos-jeux.json')):
+              j = json.loads((m.RACINE / 'assets/data' / f).read_text())
+              videos += [(genre, f'{genre}-{c}', urllib.parse.urljoin(j['site'], v['chemin']), v['sha256']) for c, v in j['videos'].items()]
+          with ThreadPoolExecutor(3) as t:
+              print(len(list(t.map(lambda v: m.prendre(v, time.time() + 3000), videos[int(os.environ['PART'])::16]))), 'vidéos')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: build/videos-legeres/*.mp4
+          compression-level: 0
+          retention-days: 2
+          if-no-files-found: error
+  ranger:
+    needs: compresser
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          merge-multiple: true
+          path: build/videos-legeres
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tool/videos-hors-ligne.py --envoyer --minutes 30
