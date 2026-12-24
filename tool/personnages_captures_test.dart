@@ -47,6 +47,7 @@ void main() {
   });
 
   Future<void> capture(WidgetTester t, String nom, Widget Function(Progres) ecran, String guide, Size taille, {int lecons = 0, Tenue? tenue, String? onglet}) async {
+    // ignore: invalid_use_of_visible_for_testing_member
     SharedPreferences.setMockInitialValues({});
     final p = await Progres.charger();
     for (var i = 1; i <= lecons; i++) {
