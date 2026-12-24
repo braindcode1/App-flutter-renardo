@@ -10,7 +10,7 @@ enum FamilleDevoir {
   arbre('Arbres', 'Une carte nature'),
   fleur('Fleurs', 'Une carte nature'),
   objet('Matériel', 'Une carte matériel'),
-  jeu('Jeu des 5 éléments', 'Un objet pour ton aventure');
+  jeu('Jeu des 6 éléments', 'Un objet pour ton aventure');
 
   const FamilleDevoir(this.nom, this.gain);
   final String nom, gain;
@@ -51,7 +51,7 @@ class CarteDevoir {
   final String rayon;
   final FamilleDevoir famille;
 
-  /// Pour un objet du jeu des cinq éléments : « kart », « artefact », « baskets » ou « ressorts », son nom dans le jeu,
+  /// Pour un objet du jeu des éléments : « kart », « artefact », « baskets » ou « ressorts », son nom dans le jeu,
   /// et ce qu'il y coûte.
   final String? sorte, cle;
   final int prix;
@@ -73,7 +73,7 @@ class CarteDevoir {
 extension Devoirs on Progres {
   static const cleDevoirs = 'devoirs_v1';
 
-  /// Les crédits (pièces du jeu des cinq éléments) gagnés avec chaque devoir.
+  /// Les crédits (pièces du jeu des éléments) gagnés avec chaque devoir.
   static const credits = 20;
 
   /// Les leçons dont le devoir est fait, dans l'ordre.

@@ -282,7 +282,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
             const SizedBox(height: 12),
             if (!dejaFait) ...[
               const Center(child: Credits('+ ${Devoirs.credits} crédits pour l\'aventure', taille: 19)),
-              if (carte?.famille == FamilleDevoir.jeu) const Padding(padding: EdgeInsets.only(top: 8), child: Text('Ton nouvel objet t\'attend dans le jeu des cinq éléments !', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800))),
+              if (carte?.famille == FamilleDevoir.jeu) const Padding(padding: EdgeInsets.only(top: 8), child: Text('Ton nouvel objet t\'attend dans le jeu des éléments !', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800))),
             ],
             const SizedBox(height: 16),
             GrosBouton(key: const Key('voir-cartes-devoirs'), texte: 'Voir mes cartes', icone: Icons.style_rounded, couleur: Couleurs.vert, hauteur: 60, onTap: () => Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => EcranAlbum(contenu: widget.contenu, progres: widget.progres, vue: Vue.devoirs)))),

@@ -26,3 +26,17 @@ Pas encore utilisés : `faux-depart` et `ambiance-musique` (non inclus dans l'ap
 Essai fait sur « Frère Jacques » : bonnes paroles et bon tempo, mais l'air chanté n'est pas celui de la chanson, et les
 syllabes ne tombent pas au bon moment. L'essai avec notre mélodie en modèle a échoué chez ElevenLabs. Les autres chansons n'ont
 pas été demandées. Les karaokés gardent leur mélodie jouée ; pour une voix guide, il faut un vrai enregistrement chanté.
+
+## Les six éléments : quatre phrases à enregistrer
+
+Voix de Simon, une seule génération par phrase. En attendant, l'application les écrit à l'écran, sans voix.
+
+| Fichier dans `assets/voix/` | Phrase |
+| --- | --- |
+| `cartes-ether.mp3` (et `index.json`) | Son élément est l'Éther. Il est fort contre la terre. |
+| `contes/air-ether.mp3` | Autrefois, les savants appelaient « éther » ce qui remplit le ciel, tout là-haut. Aujourd'hui, on dit : l'espace. |
+| `contes/harmonie-amour.mp3` | Terre, Feu, Eau, Air, Éther. Il manquait le sixième élément. Il ne bat personne, il réunit : c'est l'Amour. |
+| `contes/harmonie-connaissance.mp3` | Et l'arbre qui les relie tous, c'est l'esprit : tout ce que tu sais, et tout ce que tu comprends. La connaissance. |
+
+Raccourcies par montage, sans nouvelle génération (l'air et le vent étaient confondus) : `cartes-air`, `cartes-elements`,
+`contes/vent-8` (le monde de l'Air) et `contes/air-9` (le monde de l'Éther).

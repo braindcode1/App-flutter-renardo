@@ -39,10 +39,10 @@ export function creerMenus(S) {
     ouvrir('Les courses', 'Toi contre trois amis, pilotés par le jeu', 'courses'); const r = { ...S.jeu.reglage() };
     const dessiner = () => {
       corps.replaceChildren(el('h2', '', 'La piste')); const p = el('div', 'pistes');
-      for (const [id, nom] of [['terre', 'Terre'], ['feu', 'Feu'], ['eau', 'Eau'], ['vent', 'Vent'], ['air', 'Air'], ['ile', 'Mon île']]) { const b = el('button', r.monde === id ? 'ici' : ''); b.dataset.m = id; b.innerHTML = `<i style="background:${S.couleur(id)}">${S.svg(id === 'ile' ? 'maison' : id)}</i>`; const g = Object.keys(NIVEAUX).filter((n) => S.donnees.eclats.includes(`course-${id}-${n}`)).length; b.append(el('b', '', nom), el('small', '', '★'.repeat(g) + '☆'.repeat(3 - g))); b.onclick = () => { r.monde = id; sons.clic(); dessiner(); }; p.append(b); }
+      for (const [id, nom] of [['terre', 'Terre'], ['feu', 'Feu'], ['eau', 'Eau'], ['vent', 'Air'], ['air', 'Éther'], ['ile', 'Mon île']]) { const b = el('button', r.monde === id ? 'ici' : ''); b.dataset.m = id; b.innerHTML = `<i style="background:${S.couleur(id)}">${S.svg(id === 'ile' ? 'maison' : id)}</i>`; const g = Object.keys(NIVEAUX).filter((n) => S.donnees.eclats.includes(`course-${id}-${n}`)).length; b.append(el('b', '', nom), el('small', '', '★'.repeat(g) + '☆'.repeat(3 - g))); b.onclick = () => { r.monde = id; sons.clic(); dessiner(); }; p.append(b); }
       corps.append(p, el('h2', '', 'Le niveau')); const n = el('div', 'niveaux');
       for (const [id, N] of Object.entries(NIVEAUX)) { const b = el('button', r.niveau === id ? 'ici' : ''); b.dataset.n = id; b.append(el('b', '', N.nom), el('small', '', N.mot), el('em', '', S.donnees.coupes.includes(id) ? 'coupe gagnée !' : `pièces × ${String(N.prix).replace('.', ',')}`)); b.onclick = () => { r.niveau = id; sons.clic(); dessiner(); }; n.append(b); }
-      corps.append(n, bouton('Une course', () => { fermer(); S.jeu.demarrerCourse({ ...r }); }), bouton('La coupe des cinq éléments', () => { fermer(); S.jeu.demarrerCourse({ ...r, enCoupe: true }); }, 'grand or'));
+      corps.append(n, bouton('Une course', () => { fermer(); S.jeu.demarrerCourse({ ...r }); }), bouton('La grande coupe des éléments', () => { fermer(); S.jeu.demarrerCourse({ ...r, enCoupe: true }); }, 'grand or'));
     }; dessiner();
   }
 
@@ -59,7 +59,7 @@ export function creerMenus(S) {
     };
     const grille = (id, titre) => { const l = tous.filter((j) => j.salle === id).sort((a, b) => ouvert(b) - ouvert(a)); if (!l.length) return; if (titre) corps.append(el('h2', '', titre)); const g = el('div', 'grille'); g.append(...l.map(carte)); corps.append(g); };
     if (village) return grille(village);
-    const peindre = () => { const r = el('div', 'onglets'); r.append(...lieux.map(([m]) => { const b = el('button', m === ici ? 'ici' : '', { arbre: 'La forêt', terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Vent', air: 'Air' }[m] || m); b.dataset.m = m; b.onclick = () => { ici = m; sons.clic(); peindre(); }; return b; })); corps.replaceChildren(r); for (const [id, t] of lieux.find((l) => l[0] === ici)[1]) grille(id, t); };
+    const peindre = () => { const r = el('div', 'onglets'); r.append(...lieux.map(([m]) => { const b = el('button', m === ici ? 'ici' : '', { arbre: 'La forêt', terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Air', air: 'Éther' }[m] || m); b.dataset.m = m; b.onclick = () => { ici = m; sons.clic(); peindre(); }; return b; })); corps.replaceChildren(r); for (const [id, t] of lieux.find((l) => l[0] === ici)[1]) grille(id, t); };
     peindre();
   }
 

@@ -1,7 +1,9 @@
-// Le plan des mondes de l'aventure « Renardeau et les cinq éléments », sans aucun dessin : où sont les villages, les
+// Le plan des mondes de l'aventure « Riko et les six éléments », sans aucun dessin : où sont les villages, les
 // chemins, le temple, les îlots, et la hauteur du sol en chaque point. Testé par aventure-plan.test.mjs.
 // Repère : y vers le haut, Renardeau arrive au sud (z positif) et marche vers le nord (z négatif). Mètres.
 
+// `vent` et `air` sont d'anciens noms, gardés car ils sont écrits dans les sauvegardes : `vent` est le monde de l'Air,
+// `air` celui de l'Éther (le ciel des étoiles), et `harmonie` le jardin du sixième élément, l'Amour.
 export const ELEMENTS = ['terre', 'feu', 'eau', 'vent', 'air'];
 
 /** Ce qui rend chaque monde différent. `mer` : niveau de l'eau, de la lave ou des nuages, sous lequel on ne marche pas. */
@@ -10,9 +12,9 @@ export const MONDES = {
   terre: { nom: 'Le monde de la Terre', rayon: 50, base: 1.6, relief: 2.6, mer: 0 },
   feu: { nom: 'Le monde du Feu', rayon: 50, base: 1.8, relief: 3.4, mer: 0, terrasses: 1.7 },
   eau: { nom: "Le monde de l'Eau", rayon: 50, base: 1.1, relief: 1.2, mer: 0, lagons: 2.9 },
-  vent: { nom: 'Le monde du Vent', rayon: 48, base: 5, relief: 3.2, mer: -6, terrasses: 1.2 },
-  air: { nom: "Le monde de l'Air", rayon: 56, base: 0, relief: 0, mer: -14, flottant: true },
-  harmonie: { nom: "Le jardin de l'Harmonie", rayon: 28, base: 2, relief: 0.8, mer: -8 },
+  vent: { nom: "Le monde de l'Air", rayon: 48, base: 5, relief: 3.2, mer: -6, terrasses: 1.2 },
+  air: { nom: "Le monde de l'Éther", rayon: 56, base: 0, relief: 0, mer: -14, flottant: true },
+  harmonie: { nom: "Le jardin de l'Amour", rayon: 28, base: 2, relief: 0.8, mer: -8 },
   famille: { nom: 'Le village de Riko', rayon: 30, base: 1.5, relief: 1.1, mer: 0 },
   ile: { nom: 'Mon île', rayon: 52, base: 1.7, relief: 1.6, mer: 0 },
 };
@@ -136,14 +138,14 @@ export function pierresDuVillage(lieu, combien) {
 export const MELANGES = {
   'eau+terre': ["de l'argile", 'Il faut modeler une brique pour réparer le temple.'],
   'feu+terre': ['de la lave', 'Il faut faire fondre la roche qui bouche la porte.'],
-  'terre+vent': ['du sable', 'Il faut du sable fin pour remplir le grand sablier.'],
-  'air+terre': ['une graine qui pousse', "Il faut faire pousser l'arbre-échelle : une graine a besoin de terre et d'air."],
+  'terre+vent': ['une graine qui pousse', "Il faut faire pousser l'arbre-échelle : une graine a besoin de terre et d'air."],
+  'air+terre': ['une météorite', 'Il faut une pierre tombée du ciel pour finir le mur.'],
   'eau+feu': ['de la vapeur', 'Il faut de la vapeur pour faire tourner la grande roue.'],
   'feu+vent': ['une forge', 'Il faut attiser les braises de la forge pour ouvrir la porte.'],
-  'air+feu': ['une montgolfière', "Il faut s'envoler : l'air chaud monte !"],
+  'air+feu': ['une étoile', 'Il faut allumer une étoile pour éclairer le chemin.'],
   'eau+vent': ['une vague', 'Il faut une vague pour pousser le bateau.'],
-  'air+eau': ['un nuage', 'Il faut un nuage de gouttes pour lever un arc-en-ciel.'],
-  'air+vent': ['le grand souffle', "Il faut le grand souffle : le vent, c'est de l'air qui bouge."],
+  'air+eau': ['une comète', 'Il faut une comète : une boule de glace qui voyage entre les planètes.'],
+  'air+vent': ['le ciel bleu', "Il faut le ciel bleu : l'air entoure la Terre, et plus haut commence l'espace."],
 };
 /** Le mélange demandé par le temple de chaque monde. */
 export const EPREUVES = { terre: 'eau+terre', feu: 'feu+vent', eau: 'eau+feu', vent: 'eau+vent', air: 'air+feu' };

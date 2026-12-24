@@ -1,7 +1,7 @@
 """Assemble les 623 cartes des devoirs (une par leçon) : assets/data/cartes-devoirs.json et la liste des dessins.
 
 Sources : arbres.txt et fleurs.txt (nom|nom latin|où|à savoir), materiel.txt (nom|à savoir, par rayon), jeu.txt (les
-22 objets du jeu des cinq éléments : sorte|cle|niveau|prix|nom|à savoir). L'ordre est stable : une leçon garde sa carte.
+22 objets du jeu des éléments : sorte|cle|niveau|prix|nom|à savoir). L'ordre est stable : une leçon garde sa carte.
 """
 import json, os, re, unicodedata
 ICI = os.path.dirname(os.path.abspath(__file__)); RAC = os.path.join(ICI, '..', '..')
@@ -99,7 +99,7 @@ if __name__ == '__main__':
     A, F, M, J = plantes('arbres.txt', 'arbre'), plantes('fleurs.txt', 'fleur'), materiel(), jeu()
     dos(A, 'dos-arbres.txt'); dos(F, 'dos-fleurs.txt'); M = alterner(dos(M, 'dos-materiel.txt'), 'rayon')
     for c, pays in zip(J, PAYS_JEU):
-        c.update(pays='nz' if pays == 'pf' else pays, energie='tes crédits', sert='jouer au jeu des cinq éléments', matiere='imagination', pouvoir={'baskets': 'Vent aux pieds', 'ressorts': 'Bond géant', 'kart': 'Plein gaz', 'artefact': 'Décor magique'}[c['sorte']])
+        c.update(pays='nz' if pays == 'pf' else pays, energie='tes crédits', sert='jouer au jeu des éléments', matiere='imagination', pouvoir={'baskets': 'Vent aux pieds', 'ressorts': 'Bond géant', 'kart': 'Plein gaz', 'artefact': 'Décor magique'}[c['sorte']])
     cartes = etaler(A, F, M, J)
     ids = [c['id'] for c in cartes]
     assert len(set(ids)) == len(ids) == len(nums) == 623, (len(set(ids)), len(ids), len(nums), {i for i in ids if ids.count(i) > 1})

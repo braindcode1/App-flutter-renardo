@@ -294,7 +294,7 @@ class CarteUltra extends StatelessWidget {
   static Widget _image(String chemin, [IconData? sinon]) => Image.asset(chemin, fit: BoxFit.cover, alignment: const Alignment(0, -.5), width: double.infinity, height: double.infinity, excludeFromSemantics: true, errorBuilder: (_, _, _) => Icon(sinon ?? Icons.star_rounded, size: 40));
 }
 
-/// La carte magique d'une matière : un objet du jeu des cinq éléments, transformé.
+/// La carte magique d'une matière : un objet du jeu des éléments, transformé.
 class CarteMagie extends StatelessWidget {
   const CarteMagie(this.carte, {super.key, this.penche = Offset.zero, this.t = 0});
   final CarteMagique carte;
@@ -348,8 +348,8 @@ class CarteSupreme extends StatelessWidget {
             t: t,
             numero: 'R',
             nom: 'Riko',
-            pastille: PastilleCarte(couleur: ElementCarte.terre.sombre, bord: Metal.or.eclat, child: Row(mainAxisSize: MainAxisSize.min, children: [for (final e in ElementCarte.values) Icon(e.icone, size: 13, color: e.clair)])),
-            genre: 'Carte suprême · Les cinq éléments',
+            pastille: PastilleCarte(couleur: ElementCarte.terre.sombre, bord: Metal.or.eclat, child: Row(mainAxisSize: MainAxisSize.min, children: [for (final e in ElementCarte.values) Icon(e.icone, size: 12, color: e.clair), Icon(amour.icone, size: 12, color: amour.clair)])),
+            genre: 'Carte suprême · Les six éléments',
             icone: Icons.emoji_events_rounded,
             pouvoir: 'Toute l\'école réunie',
             effet: 'La carte magique, à chaque manche !',

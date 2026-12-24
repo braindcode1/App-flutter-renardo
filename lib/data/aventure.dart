@@ -8,10 +8,15 @@ import 'kits.dart';
 import 'progres.dart';
 import 'revisions.dart';
 
-/// Un des cinq mondes de l'aventure « Renardeau et les cinq éléments » : ses villages sont des matières.
+/// Un des cinq mondes de l'aventure « Riko et les six éléments » : ses villages sont des matières. Le sixième élément,
+/// l'Amour, est le jardin qui s'ouvre quand les cinq lumières brillent.
+///
+/// Les identifiants `vent` et `air` datent de la première version : ils restent, car ils sont écrits dans les sauvegardes
+/// des enfants. `vent` est le monde de l'Air (moulins, cerfs-volants), `air` celui de l'Éther (le ciel des étoiles).
 class MondeElement {
-  const MondeElement(this.id, this.nom, this.matieres, this.kit);
+  const MondeElement(this.id, this.element, this.nom, this.matieres, this.kit);
   final String id, nom;
+  final ElementCarte element;
 
   /// Les matières (salles de « Mon école »), dans l'ordre des villages.
   final List<String> matieres;
@@ -21,11 +26,11 @@ class MondeElement {
 }
 
 const mondesElements = [
-  MondeElement('terre', 'Le monde de la Terre', ['biologie', 'geographie', 'histoire', 'cuisine'], 'kart'),
-  MondeElement('feu', 'Le monde du Feu', ['techno', 'ia', 'art', 'sport', 'securite'], 'train'),
-  MondeElement('eau', 'Le monde de l\'Eau', ['chimie', 'maths', 'argent', 'emc'], 'bateau'),
-  MondeElement('vent', 'Le monde du Vent', ['francais', 'anglais', 'espagnol', 'contes', 'musique'], 'avion'),
-  MondeElement('air', 'Le monde de l\'Air', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete'], 'fusee-tables'),
+  MondeElement('terre', ElementCarte.terre, 'Le monde de la Terre', ['biologie', 'geographie', 'histoire', 'cuisine'], 'kart'),
+  MondeElement('feu', ElementCarte.feu, 'Le monde du Feu', ['techno', 'ia', 'art', 'sport', 'securite'], 'train'),
+  MondeElement('eau', ElementCarte.eau, 'Le monde de l\'Eau', ['chimie', 'maths', 'argent', 'emc'], 'bateau'),
+  MondeElement('vent', ElementCarte.air, 'Le monde de l\'Air', ['francais', 'anglais', 'espagnol', 'contes', 'musique'], 'avion'),
+  MondeElement('air', ElementCarte.ether, 'Le monde de l\'Éther', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete'], 'fusee-tables'),
 ];
 
 /// Le bâtiment des matières qui n'ont pas de salle à elles : les îles du circuit des jeux.

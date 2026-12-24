@@ -1,4 +1,4 @@
-// « Renardeau et les cinq éléments » : le grand monde de l'application. L'enfant dirige Renardeau (modèle officiel
+// « Riko et les six éléments » : le grand monde de l'application. L'enfant dirige Renardeau (modèle officiel
 // assets/3d/renardeau.glb, jamais modifié) dans la forêt de l'Arbre-Livre et cinq mondes. Pilotée par
 // lib/ecrans/aventure.dart ; les lieux viennent de aventure-plan.js, le décor de aventure-decor.js.
 //
@@ -11,6 +11,7 @@
 //       pierres: [{ num, titre, metal|null, guide }], jeu: { id, titre } | null }], questions: [{ lecon, q, phrase, vrai }] } } }
 // Messages (page → Flutter, canal « Renardeau ») : pret, monde { id }, pierre { num }, jeu { id }, maison, atelier { monde },
 //   reponse { lecon, question, juste }, ami { id }, eclat { id }, enigme { id }, cristal { id }, sac { sac }, erreur { message }.
+import { CHEFS } from './aventure-vilains.js';
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { envoyer, charger, normaliser, creerRendu, piloteRenardeau, boucleImages, animateur, creerAnimateur, ombreDouce, REPOS } from './commun.js';
@@ -30,7 +31,7 @@ import { sons, debloquer, regler } from './circuit-sons.js';
 const $ = (s) => document.querySelector(s);
 const FRUITS = ['fraise', 'carotte', 'citrouille', 'melon', 'orange', 'banane', 'poireau', 'citron'];
 const GARDIENS = { terre: 'ours', feu: 'lion', eau: 'tortue', vent: 'chouette', air: 'faon' };
-const NOMS = { terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Vent', air: 'Air', harmonie: 'Harmonie', arbre: 'Arbre-Livre', ile: 'Mon île', famille: 'Ma famille' };
+const NOMS = { terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Air', air: 'Éther', harmonie: 'Amour', arbre: 'Arbre-Livre', ile: 'Mon île', famille: 'Ma famille' };
 const PAPIER = { terre: ['ton kart', 'Le grand prix des karts'], feu: ['ton petit train', 'Le petit train à vapeur'], eau: ['ton bateau', 'La caravelle en papier'], vent: ['ton avion', "L'avion du tour du monde"], air: ['ta fusée', 'La fusée des tables'] };
 /** En mètres par seconde. Avec les meilleures baskets et le sprint, il reste juste derrière le plus lent des karts (11). */
 const VITESSE = { pas: 1.6, trot: 3.8, course: 7.6, sprint: 1.15 };
@@ -334,20 +335,32 @@ async function cristalGagne(e, x, z) {
   const c = D.cristal(D.COULEURS[e], 2.4), y = sol(joueur.x, joueur.z); c.position.set(x, y + 9, z + 5); monde.groupe.add(c); sons.fanfare(); geste('Victory_Cheer');
   await animer(2.4, (k) => { c.rotation.y = k * 12; c.position.set(x + (joueur.x - x) * k, y + 9 - 5.6 * k, z + 5 + (joueur.z - z - 5) * k); });
   eclabousser(joueur.x, y + 3, joueur.z, D.COULEURS[e], 60); parle = false; majHud();
-  await dialogue(`Le cristal ${CRISTAL[e]}`, donnees.cristaux.length >= 5 ? "Les cinq lumières sont réunies ! Le jardin de l'Harmonie s'est ouvert." : `Tu as rallumé une lumière de l'Arbre-Livre ! Encore ${5 - donnees.cristaux.length} à trouver. Le gardien est réveillé.`, ['Hourra !']);
+  await dialogue(`Le cristal ${CRISTAL[e]}`, donnees.cristaux.length >= 5 ? "Les cinq lumières sont réunies ! Il en manque une, la plus douce : l'Amour. Son jardin s'est ouvert." : `Tu as rallumé une lumière de l'Arbre-Livre ! Encore ${5 - donnees.cristaux.length} à trouver. Le gardien est réveillé.`, ['Hourra !']);
   await aller(donnees.cristaux.length >= 5 ? 'harmonie' : 'arbre');
+}
+
+/** La sixième lumière : l'Amour. Elle ne se gagne pas dans une épreuve, elle réunit les cinq autres. */
+async function lumiereAmour() {
+  parle = true; majInterface(); const y = sol(joueur.x, joueur.z), rond = ELEMENTS.map((e) => { const c = D.cristal(D.COULEURS[e], 1.3); monde.groupe.add(c); return c; });
+  geste('Victory_Cheer'); sons.fanfare();
+  await animer(3, (k) => rond.forEach((c, i) => { const a = i / 5 * Math.PI * 2 + k * 9, l = 3.4 * (1 - k * k); c.position.set(joueur.x + Math.cos(a) * l, y + 1 + k * 3.2, joueur.z + Math.sin(a) * l); c.rotation.y = a; }));
+  for (const c of rond) monde.groupe.remove(c); for (const e of [...ELEMENTS, 'harmonie']) eclabousser(joueur.x, y + 3.6, joueur.z, D.COULEURS[e], 26);
+  parle = false; await dialogue("L'Amour, le sixième élément", 'La Terre, le Feu, l\'Eau, l\'Air et l\'Éther se réunissent. L\'Amour ne bat personne : il relie, et même le Grand Brumeux sourit. Tout ce que tu as appris vit dans l\'Arbre-Livre : c\'est la connaissance.', ['Hourra !']);
+  donnees.cristaux.push('harmonie'); envoyer('cristal', { id: 'harmonie' }); majHud();
+  if (!donnees.eclats.includes('harmonie-roi')) { gagnerPieces(CHEFS.harmonie.pieces); gagnerEclat('harmonie-roi'); } // l'Amour console aussi le Grand Brumeux
+  void aller('harmonie', true);
 }
 
 async function forets(plan) {
   const [corps, porche] = await Promise.all([sculpte('arbre-livre', 21), sculpte('arche-pierre', 5.6)]); if (monde.plan !== plan) return;
   const arbre = D.arbreLivre(donnees.cristaux, corps); poser(arbre, 0, 0, corps ? -0.12 : 0, corps ? -0.35 : 0); mur(0, 0, corps ? 6 : 3.5);
   objet(0, corps ? 7 : 4.6, 2.6, ['Entrer', "La maison dans l'arbre"], () => { sons.clic(); envoyer('maison'); }, { icone: 'maison', type: 'maison' });
-  // six arches en demi-cercle devant l'arbre : les cinq mondes, et le jardin de l'Harmonie quand tout est rallumé
+  // six arches en demi-cercle devant l'arbre : les cinq mondes, et le jardin de l'Amour quand tout est rallumé
   const fini = donnees.cristaux.length >= 5;
   [...ELEMENTS, 'harmonie'].forEach((e, i) => {
     const a = [-1.95, -1.32, -0.72, 0.72, 1.32, 1.95][i], x = Math.sin(a) * 13.5, z = Math.cos(a) * 11.5 + 1.5, o = D.arche(e, donnees.cristaux.includes(e) || (e === 'harmonie' && fini), porche && cloner(porche));
     poser(o, x, z, Math.atan2(-x * 0.7, 19 - z)); for (const c of [-1.5, 1.5]) mur(x + Math.cos(o.rotation.y) * c, z - Math.sin(o.rotation.y) * c, 0.55);
-    objet(x, z, 2.2, e === 'harmonie' && !fini ? ['Regarder', "Le jardin de l'Harmonie dort"] : ['Partir', D_NOM(e)], () => (e === 'harmonie' && !fini ? dialogue("Le jardin de l'Harmonie", "Cette arche s'ouvrira quand les cinq lumières brilleront dans l'arbre.", ["D'accord"]) : aller(e)), { icone: e === 'harmonie' ? 'etoile' : e, type: 'arche', monde: e });
+    objet(x, z, 2.2, e === 'harmonie' && !fini ? ['Regarder', "Le jardin de l'Amour dort"] : ['Partir', D_NOM(e)], () => (e === 'harmonie' && !fini ? dialogue("Le jardin de l'Amour", "Cette arche s'ouvrira quand les cinq lumières brilleront dans l'arbre.", ["D'accord"]) : aller(e)), { icone: e === 'harmonie' ? 'coeur' : e, type: 'arche', monde: e });
   });
   const kg = await modele('circuit/stand-jeu', 4.6, true); if (kg && monde.plan === plan) { poser(D.aplatir(kg.objet) || kg.objet, 6.4, 18.5, -0.9); mur(6.4, 18.5, 1.9); objet(4.6, 17.6, 2.8, ['Ouvrir', 'Le garage des karts'], garage, { icone: 'kart', type: 'garage' }); const e = texte('Le garage', 'des karts', '#d5271f'); e.position.set(6.4, plan.base + 4.6, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e)); }
   if (donnees.jeux.length) { // la porte de tous les jeux, face au garage
@@ -360,14 +373,14 @@ async function forets(plan) {
   })();
   await Promise.all([['ecureuil', -4.6, 15], ['herisson', 5.6, 8.5], ['lapin', -5.4, 7.5]].filter(([id]) => !equipe.some((a) => a.id === id)).map(([id, x, z]) => animal(id, x, z, '')));
 }
-const D_NOM = (e) => ({ terre: 'Le monde de la Terre', feu: 'Le monde du Feu', eau: "Le monde de l'Eau", vent: 'Le monde du Vent', air: "Le monde de l'Air", harmonie: "Le jardin de l'Harmonie" }[e]);
-const CRISTAL = { terre: 'de la Terre', feu: 'du Feu', eau: "de l'Eau", vent: 'du Vent', air: "de l'Air" };
+const D_NOM = (e) => ({ terre: 'Le monde de la Terre', feu: 'Le monde du Feu', eau: "Le monde de l'Eau", vent: "Le monde de l'Air", air: "Le monde de l'Éther", harmonie: "Le jardin de l'Amour" }[e]);
+const CRISTAL = { terre: 'de la Terre', feu: 'du Feu', eau: "de l'Eau", vent: "de l'Air", air: "de l'Éther" };
 async function jardin(plan) {
   const corps = await sculpte('arbre-livre', 21); if (monde.plan !== plan) return;
   let a, large = 1.6; if (corps) { a = new THREE.Group(); const arbre = D.arbreLivre(ELEMENTS, corps); arbre.scale.setScalar(0.72); a.add(arbre); a.userData.maj = arbre.userData.maj; large = 4.2; const lum = M.lueur?.('#ffe9a8', 13); if (lum) { lum.position.y = 9; a.add(lum); } } else { a = new THREE.Group(); a.add(D.forme('tube', '#a9754a', [0, 3, 0], [1.1, 6.4, 1.1])); ELEMENTS.forEach((e, i) => { const t = i / 5 * Math.PI * 2; a.add(D.forme('boule', D.COULEURS[e], [Math.cos(t) * 2.5, 7.4, Math.sin(t) * 2.5], 2.5, { lueur: 0.35 })); }); }
   poser(a, 0, 0, 0, corps ? -0.25 : 0); mur(0, 0, large);
   await Promise.all(['ours', 'lion', 'chouette', 'tortue', 'lapin', 'ecureuil', 'herisson', 'faon', 'castor', 'blaireau', 'canard', 'souris', 'loup'].map(async (id, i, l) => { const m = await modele(`animaux/${id}`, 1.4), t = i / l.length * Math.PI * 2; if (!m || monde.plan !== plan) return; const x = Math.cos(t) * 7.5, z = Math.sin(t) * 7.5; poser(m.objet, x, z, Math.atan2(x, z)); if (m.anim) { monde.mixers.push(m.anim.mixer); const fete = () => { if (monde?.plan === plan) { m.anim.jouer(['Danse', 'Saut', 'Bravo'][(i + Math.floor(temps)) % 3]); setTimeout(fete, 3500 + i * 330); } }; setTimeout(fete, i * 200); } }));
-  objet(0, corps ? 5.6 : 3.4, 3, ['Fêter', "L'Harmonie"], () => { geste('Bubble_Dance'); sons.fanfare(); for (const e of ELEMENTS) eclabousser((Math.random() - 0.5) * 8, plan.base + 5, (Math.random() - 0.5) * 8, D.COULEURS[e], 24); bandeau("L'Harmonie !", "Le monde n'oublie plus"); }, { icone: 'etoile', type: 'fete' });
+  objet(0, corps ? 5.6 : 3.4, 3, [donnees.cristaux.includes('harmonie') ? 'Fêter' : 'Allumer', "L'Amour"], async () => { if (!donnees.cristaux.includes('harmonie')) return lumiereAmour(); geste('Bubble_Dance'); sons.fanfare(); for (const e of ELEMENTS) eclabousser((Math.random() - 0.5) * 8, plan.base + 5, (Math.random() - 0.5) * 8, D.COULEURS[e], 24); bandeau('Bravo !', 'La connaissance relie tous les éléments'); }, { icone: 'coeur', type: 'fete' });
 }
 
 /** Des éclats de lumière à ramasser, et des Végéfruités qui rechargent les cœurs. */
@@ -444,7 +457,7 @@ async function batir(id) {
 const placerDepart = () => { [joueur.x, joueur.z] = monde.plan.depart; joueur.y = sol(joueur.x, joueur.z); joueur.cap = Math.PI; cam.lacet = 0; };
 async function aller(id, refaire = false) {
   if (transition || (id === monde.id && !refaire)) return;
-  if (id === 'harmonie' && donnees.cristaux.length < 5) { bandeau("Le jardin de l'Harmonie", 'Il faut les cinq cristaux'); return; }
+  if (id === 'harmonie' && donnees.cristaux.length < 5) { bandeau("Le jardin de l'Amour", 'Il faut les cinq cristaux'); return; }
   transition = true; if (jeu.enCourse()) jeu.finirCourse(null); fermerCarte(); sons.turbo(); await fondu(true); donnees.monde = id;
   try { await construire(id); } catch (e) { console.error(e); envoyer('erreur', { message: String(e?.message || e) }); }
   envoyer('monde', { id }); await fondu(false); transition = false; bandeau(monde.plan.nom, conseil()); jeu.ecouter(); await raconter(id); if (id !== 'arbre' && !donnees.vu) menus.regles();
@@ -457,10 +470,10 @@ async function raconter(id, encore = false) {
 /** Ce qu'il faut faire maintenant, en une phrase. */
 function conseil() {
   const id = monde.id;
-  if (id === 'arbre') return donnees.cristaux.length ? `${donnees.cristaux.length} lumière${donnees.cristaux.length > 1 ? 's' : ''} sur 5 rallumée${donnees.cristaux.length > 1 ? 's' : ''}` : 'Choisis une arche pour partir';
+  if (id === 'arbre') return donnees.cristaux.length ? `${donnees.cristaux.length} lumière${donnees.cristaux.length > 1 ? 's' : ''} sur 6 rallumée${donnees.cristaux.length > 1 ? 's' : ''}` : 'Choisis une arche pour partir';
   if (id === 'ile') return Object.keys(reparer(donnees.piste).poses).length ? 'Ta piste, tes décors, tes jeux' : 'Touche « Construire » pour la décorer';
   if (id === 'famille') { const n = Object.keys(PLACES_FAMILLE).length - donnees.famille.length; return n > 0 ? `Encore ${n} personne${n > 1 ? 's' : ''} à rencontrer` : "Range l'arbre de la famille"; }
-  if (id === 'harmonie') return "Tous tes amis t'attendent";
+  if (id === 'harmonie') return donnees.cristaux.includes('harmonie') ? "Tous tes amis t'attendent" : 'Allume la sixième lumière, au pied de l\'arbre';
   const d = donnees.mondes[id];
   if (donnees.cristaux.includes(id)) return 'Le temple est rallumé, continue les villages !';
   return d.faites >= donnees.seuil ? 'Le temple est ouvert, au nord !' : `${d.faites} pierre${d.faites > 1 ? 's' : ''} sur ${donnees.seuil} pour ouvrir le temple`;
@@ -701,7 +714,7 @@ const ICONES = {
   maison: '<path d="M24 5 4 23h6v19h10V30h8v12h10V23h6z" fill="#fff"/>', coeur: '<path d="M24 42C8 30 4 22 4 16a10 10 0 0 1 20-2 10 10 0 0 1 20 2c0 6-4 14-20 26z" fill="#fff"/>',
   etoile: '<path d="m24 4 6 13 14 1.600-10.400 9.600L36.500 42 24 35 11.500 42l2.900-13.800L4 18.600 18 17z" fill="#fff"/>',
   terre: '<path d="M4 38 17 15l8 12 6-9 13 20z" fill="#fff"/>', feu: '<path d="M25 4c3 9 13 13 13 25a14 14 0 0 1-28 0c0-7 4-10 6-15 2 3 3 5 5 6 2-5 3-9 4-16z" fill="#fff"/>',
-  eau: '<path d="M24 4c7 11 14 18 14 26a14 14 0 0 1-28 0C10 22 17 15 24 4z" fill="#fff"/>', air: '<path d="M13 37a9 9 0 0 1 0-18 12 12 0 0 1 23-1 9.500 9.500 0 0 1-1 19z" fill="#fff"/>',
+  eau: '<path d="M24 4c7 11 14 18 14 26a14 14 0 0 1-28 0C10 22 17 15 24 4z" fill="#fff"/>', air: '<g fill="#fff"><path d="M24 5l4.500 13.500L42 23l-13.500 4.500L24 41l-4.500-13.500L6 23l13.500-4.500z"/><path d="M39 5l1.600 4.400L45 11l-4.400 1.600L39 17l-1.600-4.400L33 11l4.400-1.600z"/><path d="M9 33l1.300 3.700L14 38l-3.700 1.300L9 43l-1.300-3.700L4 38l3.700-1.300z"/></g>',
   vent: '<g fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round"><path d="M4 18h24a6 6 0 1 0-6-6"/><path d="M4 27h34a6 6 0 1 1-6 6"/><path d="M4 36h16a5 5 0 1 1-5 5"/></g>',
 };
 const svg = (n) => `<svg viewBox="0 0 48 48" aria-hidden="true">${ICONES[n] || ICONES.etoile}</svg>`;
@@ -727,7 +740,7 @@ function majHud(secousse) {
   $('#coeurs').innerHTML = [0, 1, 2].map((i) => `<svg viewBox="0 0 48 48"><path d="M24 42C8 30 4 22 4 16a10 10 0 0 1 20-2 10 10 0 0 1 20 2c0 6-4 14-20 26z" fill="${i < coeurs ? '#ff5470' : '#5b6880'}" stroke="#fff" stroke-width="3"/></svg>`).join('') + `<b>${etoiles()}</b><svg viewBox="0 0 48 48"><path d="m24 4 6 13 14 1.600-10.400 9.600L36.500 42 24 35 11.500 42l2.900-13.800L4 18.600 18 17z" fill="#ffc53d"/></svg>`;
   if (secousse) { $('#coeurs').classList.remove('bouge'); void $('#coeurs').offsetWidth; $('#coeurs').classList.add('bouge'); }
   $('#pieces b').textContent = donnees.pieces;
-  $('#cristaux').innerHTML = ELEMENTS.map((e) => `<i style="background:${donnees.cristaux.includes(e) ? D.COULEURS[e] : '#0004'}"></i>`).join('');
+  $('#cristaux').innerHTML = [...ELEMENTS, 'harmonie'].map((e) => `<i style="background:${donnees.cristaux.includes(e) ? D.COULEURS[e] : '#0004'}"></i>`).join('');
 }
 function majInterface() { document.body.classList.toggle('parle', parle); }
 function majBouton() {
@@ -756,7 +769,7 @@ function ouvrirCarte() {
   if (parle || transition) return; parle = true; majInterface(); sons.clic(); const l = $('#lieux'); l.replaceChildren();
   for (const [e, x, y] of [['arbre', 50, 37], ['terre', 13, 21], ['feu', 60, 17], ['eau', 15, 50], ['vent', 86, 50], ['air', 86, 25], ['harmonie', 50, 64], ['ile', 84, 72], ['famille', 17, 73]]) {
     if (e === 'harmonie' && donnees.cristaux.length < 5) continue;
-    const b = document.createElement('button'), d = donnees.mondes[e]; b.style.cssText = `left:${x}%;top:${y}%`; b.innerHTML = `<i style="background:${D.COULEURS[e] || '#e8731a'}">${svg(e === 'famille' ? 'coeur' : e === 'arbre' || e === 'ile' ? 'maison' : e === 'harmonie' ? 'etoile' : e)}</i><b>${NOMS[e]}</b>${d ? `<small>${donnees.cristaux.includes(e) ? 'rallumé !' : `${d.faites} sur ${d.total}`}</small>` : ''}`;
+    const b = document.createElement('button'), d = donnees.mondes[e]; b.style.cssText = `left:${x}%;top:${y}%`; b.innerHTML = `<i style="background:${D.COULEURS[e] || '#e8731a'}">${svg(e === 'famille' ? 'coeur' : e === 'arbre' || e === 'ile' ? 'maison' : e === 'harmonie' ? 'coeur' : e)}</i><b>${NOMS[e]}</b>${d ? `<small>${donnees.cristaux.includes(e) ? 'rallumé !' : `${d.faites} sur ${d.total}`}</small>` : ''}`;
     if (e === monde.id) b.classList.add('ici'); b.onclick = () => { if (e === monde.id) fermerCarte(); else void aller(e); }; l.append(b);
   }
   $('#carte').classList.add('la');
@@ -873,7 +886,7 @@ async function demarrer() {
     modeleRenardeau: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
     derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
-  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'harmonie' ? "dans le jardin de l'Harmonie" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
+  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
   cadrer(); addEventListener('resize', cadrer); commandes(); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image, 0.1);
   envoyer('pret');
 }

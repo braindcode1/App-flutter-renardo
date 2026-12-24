@@ -25,7 +25,7 @@ class ControleurAventure extends ControleurScene {
   void pause(bool oui) => envoyer('pause', [oui]);
 }
 
-/// « Renardeau et les cinq éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
+/// « Riko et les six éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
 /// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
 /// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
 class EcranAventure extends StatefulWidget {
@@ -249,7 +249,7 @@ class BoutonAventure extends StatelessWidget {
     final n = progres.aventure.cristaux.length;
     return Semantics(
       button: true,
-      label: 'L\'aventure des cinq éléments',
+      label: 'L\'aventure des six éléments',
       child: GestureDetector(
         key: const Key('aventure'),
         onTap: onTap,
@@ -267,8 +267,8 @@ class BoutonAventure extends StatelessWidget {
                 child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-                      const Text('Les cinq éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
-                      Text(n == 0 ? 'Pars à l\'aventure avec Riko !' : '$n lumière${n > 1 ? 's' : ''} sur 5 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
+                      const Text('Les six éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
+                      Text(n == 0 ? 'Pars à l\'aventure avec Riko !' : '$n lumière${n > 1 ? 's' : ''} sur 6 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
                     ]),
                   ),
                   const CircleAvatar(radius: 28, backgroundColor: Couleurs.orange, child: Icon(Icons.play_arrow_rounded, size: 40, color: Colors.white)),
