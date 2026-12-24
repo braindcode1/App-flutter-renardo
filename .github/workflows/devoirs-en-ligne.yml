@@ -1,0 +1,48 @@
+# Met en ligne les 500 vidéos « Mon devoir » (une par leçon, 1 à 500) déjà montées et relues par « Vidéos des enfants » :
+# compressées (tool/COMPRESSION.md), puis rangées dans la version « videos-devoirs » sous le nom mon-devoir-<leçon>.mp4.
+# Lancé quand tool/enfants/devoirs-en-ligne.txt change (le numéro du calcul à reprendre).
+name: Devoirs en ligne
+on:
+  push:
+    branches: [claude/videos-riko-300]
+    paths: [tool/enfants/devoirs-en-ligne.txt]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: devoirs-en-ligne
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - run: |
+          gh release view videos-devoirs -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create videos-devoirs -R "$GITHUB_REPOSITORY" --prerelease --title 'Vidéos « Mon devoir »' --notes 'Le professeur explique, puis chacun lit et présente : une vidéo par leçon (1 à 500).'
+  ranger:
+    needs: version
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        lot: ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20']
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: tool/enfants/devoirs-en-ligne.txt, sparse-checkout-cone-mode: false }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          rate=0; mkdir -p s
+          gh run download "$(grep -oE '^[0-9]+' tool/enfants/devoirs-en-ligne.txt)" -n videos-lot-${{ matrix.lot }}-devoir -D v -R "$GITHUB_REPOSITORY"
+          while read -r f; do
+            n=$((10#$(basename "$f" .mp4 | grep -oE '[0-9]+'))); o=s/mon-devoir-$n.mp4
+            for q in 28 30 32; do
+              ffmpeg -nostdin -v error -y -i "$f" -c:v libx264 -profile:v high -pix_fmt yuv420p -preset slow -tune animation -crf $q -c:a aac -b:a 96k -movflags +faststart "$o"
+              [ "$(stat -c %s "$o")" -le 9000000 ] && break
+            done
+            a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$o")
+            awk "BEGIN{exit !($a-$b<0.3 && $b-$a<0.3)}" || { echo "::warning::$o : durée différente ($a / $b)"; rate=1; continue; }
+            gh release upload videos-devoirs "$o" --clobber -R "$GITHUB_REPOSITORY" < /dev/null || { sleep 20; gh release upload videos-devoirs "$o" --clobber -R "$GITHUB_REPOSITORY" < /dev/null; } || rate=1
+            echo "$o $(stat -c %s "$f") $(stat -c %s "$o") $b"
+          done < <(find v -name 'devoir-*.mp4' | sort)
+          exit $rate
