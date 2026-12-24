@@ -10,27 +10,32 @@
  "accroche": "Plusieurs professeurs, un seul agenda",
  "pages": [
   {
-   "texte": "Avec plusieurs professeurs, personne ne voit tous tes devoirs à la fois… sauf toi !",
+   "texte": "Avec plusieurs professeurs, personne ne voit tous tes devoirs à la fois… sauf toi ! Ton agenda est donc ton meilleur allié.",
    "dessin": {
     "type": "image",
     "src": 589
    }
   },
   {
-   "texte": "Ton agenda est donc ton meilleur allié.",
+   "texte": "Règle numéro un : écris le devoir à la page du jour où il faut le rendre, pas du jour où il est donné.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "agenda"
+    "type": "mot",
+    "mot": "rendre",
+    "src": 589,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Règle numéro un : écris le devoir à la page du jour où il faut le rendre, pas du jour où il est donné.",
+   "texte": "Règle numéro deux : note trois choses : la matière, le travail exact et la page.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rendre"
+     "la matière",
+     "le travail exact",
+     "la page"
     ]
    }
   },
@@ -48,5 +53,6 @@
  "carte": 589,
  "pays": "bn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-26"
 }

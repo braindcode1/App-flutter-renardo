@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Donner son avis, c'est bien ; l'expliquer, c'est mieux !",
+   "texte": "Donner son avis, c'est bien ; l'expliquer, c'est mieux ! Un bon texte d'avis a quatre parties.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "Un bon texte d'avis a quatre parties.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "quatre parties"
-    ]
-   }
-  },
-  {
    "texte": "1. Mon avis, clairement : « Je pense qu'il faut un jardin au collège. » 2.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "1. Mon avis"
+    "type": "mot",
+    "mot": "1. Mon avis",
+    "src": 437,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -66,23 +59,14 @@
    }
   },
   {
-   "texte": "Une deuxième raison, avec un exemple : « Ensuite,",
+   "texte": "Une deuxième raison, avec un exemple : « Ensuite, on travaille ensemble. Par exemple, chaque groupe peut arroser une semaine. » 4.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Ensuite",
+     "Par exemple",
      "raison"
-    ]
-   }
-  },
-  {
-   "texte": "on travaille ensemble. Par exemple, chaque groupe peut arroser une semaine. » 4.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Par exemple"
     ]
    }
   },
@@ -99,11 +83,41 @@
    }
   },
   {
+   "texte": "« Parce que c'est bien » n'en est pas un : dis en quoi c'est bien.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "en quoi",
+    "src": 437,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux aussi répondre à l'avis contraire : « Certes, cela demande du temps, mais… » On critique une idée, jamais une personne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Certes",
+     "mais",
+     "idée"
+    ]
+   }
+  },
+  {
    "texte": "Dans la Grèce antique, à Athènes, des citoyens débattaient en public sur une colline appelée la Pnyx.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 437,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +151,6 @@
  "carte": 437,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-12"
 }

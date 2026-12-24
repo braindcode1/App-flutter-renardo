@@ -10,23 +10,36 @@
  "accroche": "Les récits des origines",
  "pages": [
   {
-   "texte": "D'où viennent le ciel, la mer et les humains ?",
+   "texte": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples répondent avec des récits des origines.",
    "dessin": {
     "type": "image",
     "src": 430
    }
   },
   {
-   "texte": "Depuis très longtemps, les peuples répondent avec des récits des origines.",
+   "texte": "Chez les Grecs, le poète Hésiode raconte qu'au début il y avait Chaos, un grand vide, puis que Gaïa, la Terre, est apparue.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "récits des origines"
+     "Grecs",
+     "Hésiode",
+     "Chaos",
+     "Gaïa"
     ]
    }
   },
   {
-   "texte": "Le mot genèse vient du grec et veut dire naissance, origine.",
+   "texte": "Dans la Bible, le livre de la Genèse raconte que Dieu crée le monde en six jours et se repose le septième.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bible",
+     "Genèse"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot genèse vient du grec et veut dire naissance, origine. On parle aussi de la genèse d'un livre ou d'un film.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 430,
  "pays": "ve",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-03"
 }

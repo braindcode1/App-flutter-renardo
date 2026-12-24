@@ -27,6 +27,18 @@
    }
   },
   {
+   "texte": "Un diagramme en barres montre les nombres par des barres : plus la barre est haute, plus le nombre est grand.",
+   "dessin": {
+    "type": "mot",
+    "mot": "diagramme en barres",
+    "src": 151,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
    "dessin": {
     "type": "question",
@@ -40,5 +52,6 @@
  "carte": 151,
  "pays": "ml",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-10"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans la rue, je donne la main à l'adulte.",
+   "texte": "Dans la rue, je donne la main à l'adulte. Sur le trottoir, je marche du côté des maisons, loin des voitures.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,71 @@
    }
   },
   {
-   "texte": "Sur le trottoir, je marche du côté des maisons, loin des voitures.",
+   "texte": "Pour traverser, je cherche un passage pour piétons : ce sont les grandes bandes blanches.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "passage pour piétons",
+    "src": 367,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Je m'arrête au bord du trottoir et je regarde à gauche, à droite, puis encore à gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "trottoir",
+    "src": 367,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Je traverse quand les voitures sont arrêtées, en marchant, sans courir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "marchant",
+    "src": 367,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Je ne passe jamais entre deux voitures garées : les conductrices et les conducteurs ne me verraient pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 367,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le soir, des vêtements clairs et des bandes réfléchissantes aident à être vu de loin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bandes réfléchissantes",
+    "src": 367,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En voiture, je m'attache toujours, assis sur mon rehausseur, et je descends du côté du trottoir.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -46,69 +110,11 @@
    }
   },
   {
-   "texte": "Pour traverser, je cherche un passage pour piétons : ce sont les grandes bandes blanches.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "passage pour piétons"
-    ]
-   }
-  },
-  {
-   "texte": "Je m'arrête au bord du trottoir et je regarde à gauche, à droite, puis encore à gauche.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "trottoir"
-    ]
-   }
-  },
-  {
-   "texte": "Je traverse quand les voitures sont arrêtées, en marchant, sans courir.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "marchant",
-     "voiture"
-    ]
-   }
-  },
-  {
-   "texte": "Je ne passe jamais entre deux voitures garées : les conductrices et les conducteurs ne me verraient pas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "voiture"
-    ]
-   }
-  },
-  {
-   "texte": "Le soir, des vêtements clairs et des bandes réfléchissantes aident à être vu de loin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "bandes réfléchissantes"
-    ]
-   }
-  },
-  {
-   "texte": "Même en freinant fort, une voiture a besoin de plusieurs mètres pour s'arrêter :",
+   "texte": "Même en freinant fort, une voiture a besoin de plusieurs mètres pour s'arrêter : c'est pour cela qu'on attend qu'elle soit bien arrêtée avant de traverser.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "c'est pour cela qu'on attend qu'elle soit bien arrêtée avant de traverser.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 367,
     "zoom": [
      60,
@@ -147,5 +153,6 @@
  "carte": 367,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-02"
 }

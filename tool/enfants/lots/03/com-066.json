@@ -10,18 +10,31 @@
  "accroche": "My name's… Je me présente",
  "pages": [
   {
-   "texte": "Pour demander le prénom de quelqu'un : What's your name?",
+   "texte": "Pour demander le prénom de quelqu'un : What's your name? On répond : My name's Charlie. (je m'appelle Charlie).",
    "dessin": {
     "type": "image",
     "src": 82
    }
   },
   {
-   "texte": "On répond : My name's Charlie. (je m'appelle Charlie).",
+   "texte": "Pour dire son âge : I'm seven years old. (j'ai sept ans) : en anglais, on utilise le verbe être, mot à mot « je suis sept ans ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "I'm seven years old",
+    "src": 82,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander où l'on habite : Where do you live? On répond : I live in Lyon. (j'habite à Lyon).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "My name's Charlie."
+     "Where do you live?",
+     "I live in Lyon"
     ]
    }
   },
@@ -39,5 +52,6 @@
  "carte": 82,
  "pays": "cr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-07"
 }

@@ -10,23 +10,36 @@
  "accroche": "Qui me parle derrière l'écran ?",
  "pages": [
   {
-   "texte": "Dans un jeu ou une application, des messages peuvent venir d'une IA (un « robot",
+   "texte": "Dans un jeu ou une application, des messages peuvent venir d'une IA (un « robot qui discute ») ou d'une vraie personne qu'on ne connaît pas.",
    "dessin": {
     "type": "image",
     "src": 29
    }
   },
   {
-   "texte": "qui discute ») ou d'une vraie personne qu'on ne connaît pas.",
+   "texte": "Dans les deux cas, les règles sont les mêmes : on ne donne pas ses informations secrètes, on n'accepte pas de rendez-vous, on n'envoie pas de photo.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vraie personne"
+    "type": "image",
+    "src": 29,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Un programme qui discute par écrit s'appelle un « chatbot » :",
+   "texte": "Et si un message te met mal à l'aise, tu arrêtes et tu le montres à un adulte.",
+   "dessin": {
+    "type": "image",
+    "src": 29,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un programme qui discute par écrit s'appelle un « chatbot » : « chat » veut dire « bavarder » en anglais et « bot » vient de « robot ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 29,
  "pays": "zm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-16"
 }

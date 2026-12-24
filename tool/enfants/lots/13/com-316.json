@@ -10,16 +10,17 @@
  "accroche": "Cyberharcèlement : réagir et appeler le 3018",
  "pages": [
   {
-   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne :",
+   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne : insultes, moqueries, rumeurs, photos humiliantes.",
    "dessin": {
     "type": "image",
     "src": 563
    }
   },
   {
-   "texte": "insultes, moqueries, rumeurs, photos humiliantes.",
+   "texte": "Quand beaucoup de personnes envoient chacune un seul message contre quelqu'un, c'est aussi du harcèlement.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "aussi",
     "src": 563,
     "zoom": [
      70,
@@ -28,7 +29,18 @@
    }
   },
   {
-   "texte": "Le 3018 existe aussi sous forme d'application.",
+   "texte": "La loi le punit, et la victime n'est jamais coupable. Que faire ? 1. Ne pas répondre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "loi le punit",
+     "jamais coupable",
+     "Ne pas répondre"
+    ]
+   }
+  },
+  {
+   "texte": "Le 3018 existe aussi sous forme d'application. On peut y discuter par écrit et y garder ses preuves à l'abri.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 563,
  "pays": "my",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-12"
 }

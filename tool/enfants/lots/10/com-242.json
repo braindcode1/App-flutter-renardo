@@ -30,14 +30,17 @@
   {
    "texte": "Chacun pense d'abord à son intérêt personnel, et c'est normal.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "intérêt personnel"
+    "type": "mot",
+    "mot": "intérêt personnel",
+    "src": 560,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les musées, les bibliothèques publiques",
+   "texte": "Les musées, les bibliothèques publiques et les hôpitaux publics sont des exemples de services créés pour l'intérêt général.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 560,
  "pays": "ng",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-30"
 }

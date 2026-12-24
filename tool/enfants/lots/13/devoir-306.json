@@ -35,64 +35,48 @@
    }
   },
   {
-   "texte": "Pour le décrire, on le découpe en plans.",
+   "texte": "Pour le décrire, on le découpe en plans. Au premier plan, il y a ce qui est le plus près : un chemin, une barrière.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "plans"
-    ]
-   }
-  },
-  {
-   "texte": "Au premier plan, il y a ce qui est le plus près : un chemin, une barrière.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "plans",
      "premier plan"
     ]
    }
   },
   {
-   "texte": "Au second plan, un peu plus loin : un village, des champs.",
+   "texte": "Au second plan, un peu plus loin : un village, des champs. À l'arrière-plan, tout au fond : des collines, le ciel.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "second plan"
-    ]
-   }
-  },
-  {
-   "texte": "À l'arrière-plan, tout au fond : des collines, le ciel.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "second plan",
      "arrière-plan"
     ]
    }
   },
   {
-   "texte": "On cherche ensuite les éléments naturels, comme une rivière, une montagne ou la mer,",
+   "texte": "On cherche ensuite les éléments naturels, comme une rivière, une montagne ou la mer, et les éléments construits par les humains, comme les maisons, les routes ou les ponts.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "éléments naturels"
+     "éléments naturels",
+     "construits par les humains"
     ]
    }
   },
   {
-   "texte": "et les éléments construits par les humains, comme les maisons, les routes ou les ponts.",
+   "texte": "Pour situer les choses, on utilise des mots : à gauche, à droite, au centre, au fond.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 306,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "à gauche",
+     "à droite",
+     "au centre",
+     "au fond"
     ]
    }
   },
@@ -100,8 +84,13 @@
    "texte": "Le mot « paysage » vient du mot « pays ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 306,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +124,6 @@
  "carte": 306,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-02"
 }

@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Résumer, c'est dire l'essentiel d'un texte en beaucoup moins de mots.",
+   "texte": "Résumer, c'est dire l'essentiel d'un texte en beaucoup moins de mots. Commence par lire le texte deux fois.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 434
-   }
-  },
-  {
-   "texte": "Commence par lire le texte deux fois.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux fois"
-    ]
    }
   },
   {
@@ -50,50 +40,57 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "qui",
      "problème",
      "finit"
     ]
    }
   },
   {
-   "texte": "Ensuite, trie. Garde les événements qui font avancer l'histoire.",
+   "texte": "Ensuite, trie. Garde les événements qui font avancer l'histoire. Enlève les détails, les descriptions, les exemples et les dialogues.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "qui",
-     "trie"
-    ]
-   }
-  },
-  {
-   "texte": "Enlève les détails, les descriptions, les exemples et les dialogues.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "trie",
      "détails"
     ]
    }
   },
   {
-   "texte": "Puis écris avec tes mots, sans recopier de phrases.",
+   "texte": "Puis écris avec tes mots, sans recopier de phrases. Garde l'ordre du texte et relie tes phrases : d'abord, mais, alors, finalement.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "avec tes mots"
+     "d'abord",
+     "mais",
+     "alors",
+     "finalement"
     ]
    }
   },
   {
-   "texte": "Garde l'ordre du texte et relie tes phrases : d'abord, mais, alors, finalement.",
+   "texte": "On utilise souvent le présent et la troisième personne. Ne donne pas ton avis : « J'ai adoré » n'a pas sa place dans un résumé.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ordre"
+     "présent",
+     "troisième personne",
+     "avis"
+    ]
+   }
+  },
+  {
+   "texte": "Pour vérifier, demande-toi si quelqu'un qui n'a pas lu le texte comprendrait.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pas lu",
+    "src": 434,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -101,8 +98,13 @@
    "texte": "Au dos d'un livre, le texte n'est pas un vrai résumé : il ne raconte pas la fin, pour donner envie de lire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 434,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,9 +125,9 @@
      "Résumer",
      "essentiel",
      "deux fois",
-     "qui",
      "problème",
-     "finit"
+     "finit",
+     "trie"
     ]
    }
   }
@@ -136,5 +138,6 @@
  "carte": 434,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-09"
 }

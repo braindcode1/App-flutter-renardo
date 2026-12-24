@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "En espagnol, la semaine compte sept jours.",
+   "texte": "En espagnol, la semaine compte sept jours. Écoute et répète : lunes (lou-nèss), lundi. Martes (mar-tèss), mardi.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,38 +35,28 @@
    }
   },
   {
-   "texte": "Écoute et répète : lunes (lou-nèss), lundi ; martes (mar-tèss), mardi ; miércoles (mi-èr-co-lèss), mercredi ;",
+   "texte": "Miércoles (mi-èr-co-lèss), mercredi. Jueves (khoué-bèss), jeudi. Viernes (bi-èr-nèss), vendredi. Sábado (sa-ba-do), samedi.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "lunes",
-     "martes",
-     "miércoles"
-    ]
-   }
-  },
-  {
-   "texte": "jueves (khoué-bèss), jeudi ; viernes (bi-èr-nèss), vendredi ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "miércoles",
      "jueves",
      "viernes",
-     "j",
-     "v"
+     "sábado"
     ]
    }
   },
   {
-   "texte": "sábado (sa-ba-do), samedi ; domingo (do-min-go), dimanche.",
+   "texte": "Domingo (do-min-go), dimanche.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sábado",
-     "domingo"
+    "type": "mot",
+    "mot": "domingo",
+    "src": 187,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -74,10 +64,11 @@
    "texte": "Le j espagnol se prononce en raclant le fond de la gorge, comme un « kh », et le v se dit presque comme un b.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "j",
-     "v"
+    "type": "image",
+    "src": 187,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -85,11 +76,12 @@
    "texte": "Comme en français, les jours s'écrivent avec une minuscule.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "j",
-     "v",
-     "minuscule"
+    "type": "mot",
+    "mot": "minuscule",
+    "src": 187,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -100,24 +92,41 @@
     "type": "mots",
     "mots": [
      "lunes",
-     "j",
      "Hoy es lunes"
     ]
    }
   },
   {
-   "texte": "Plusieurs jours espagnols viennent des noms des astres :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour le demander : ¿Qué día es hoy? (ké di-a èss oï), « quel jour sommes-nous ? ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "¿Qué día es hoy?",
+    "src": 187,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "lunes vient de la Lune, martes de la planète Mars et viernes de la planète Vénus.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "En espagnol, une question commence par un point d'interrogation à l'envers.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 187,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Plusieurs jours espagnols viennent des noms des astres : lunes vient de la Lune, martes de la planète Mars et viernes de la planète Vénus.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 187,
     "zoom": [
      60,
@@ -156,5 +165,6 @@
  "carte": 187,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-06"
 }

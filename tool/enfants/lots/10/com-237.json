@@ -19,11 +19,12 @@
   {
    "texte": "On vote pour de vrai. On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le vote pas à pas",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 292,
  "pays": "sn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-25"
 }

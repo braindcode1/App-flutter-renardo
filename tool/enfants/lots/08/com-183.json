@@ -19,20 +19,23 @@
   {
    "texte": "Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "D",
-     "C"
+    "type": "image",
+    "src": 325,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "La Lune tourne autour de la Terre.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tourne autour de la Terre",
-     "D"
+    "type": "mot",
+    "mot": "tourne autour de la Terre",
+    "src": 325,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -50,5 +53,6 @@
  "carte": 325,
  "pays": "cd",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-02"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "D'où viennent le ciel, la mer et les humains ?",
+   "texte": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples répondent avec des récits des origines.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,33 +35,14 @@
    }
   },
   {
-   "texte": "Depuis très longtemps, les peuples répondent avec des récits des origines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "récits des origines"
-    ]
-   }
-  },
-  {
-   "texte": "Chez les Grecs, le poète Hésiode raconte qu'au début il y avait Chaos,",
+   "texte": "Chez les Grecs, le poète Hésiode raconte qu'au début il y avait Chaos, un grand vide, puis que Gaïa, la Terre, est apparue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Grecs",
      "Hésiode",
-     "Chaos"
-    ]
-   }
-  },
-  {
-   "texte": "un grand vide, puis que Gaïa, la Terre, est apparue.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Chaos",
      "Gaïa"
     ]
    }
@@ -92,9 +73,24 @@
    "texte": "Ces récits ont des points communs : au début, tout est vide ou mélangé, puis le monde s'organise.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "liste",
+    "lignes": [
+     "au début",
+     "tout est vide",
+     "mélangé",
+     "le monde s'organise"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ils ne donnent pas une explication scientifique. Certains sont sacrés pour des croyants : on les lit tous avec respect.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "points communs"
+     "scientifique",
+     "sacrés"
     ]
    }
   },
@@ -102,20 +98,21 @@
    "texte": "Le mot genèse vient du grec et veut dire naissance, origine.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 430,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "On parle aussi de la genèse d'un livre ou d'un film.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 430,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -149,5 +146,6 @@
  "carte": 430,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-05"
 }

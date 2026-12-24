@@ -38,19 +38,25 @@
    "texte": "Pour réussir, on coopère : on se fait des passes, on s'aide et on se replace.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "coopère"
-    ]
+    "type": "liste",
+    "lignes": [
+     "on se fait des passes",
+     "on s'aide",
+     "on se replace"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Chaque jeu a des règles : elles disent comment on gagne, ce qui est permis et ce qui est interdit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règles"
+    "type": "mot",
+    "mot": "règles",
+    "src": 341,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -78,24 +84,15 @@
    }
   },
   {
-   "texte": "Être fair-play, c'est jouer sans tricher, ne pas se moquer,",
+   "texte": "Être fair-play, c'est jouer sans tricher, ne pas se moquer, aider un joueur tombé et dire « bravo » à la fin, qu'on gagne ou qu'on perde.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fair-play"
-    ]
-   }
-  },
-  {
-   "texte": "aider un joueur tombé et dire « bravo » à la fin, qu'on gagne ou qu'on perde.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "fair-play",
     "src": 341,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -103,8 +100,13 @@
    "texte": "Le mot « fair-play » vient de l'anglais et signifie « jeu loyal ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 341,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +140,6 @@
  "carte": 341,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-07"
 }

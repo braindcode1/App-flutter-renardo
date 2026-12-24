@@ -10,16 +10,17 @@
  "accroche": "Habiter une métropole",
  "pages": [
   {
-   "texte": "Une métropole est une très grande ville qui commande et attire :",
+   "texte": "Une métropole est une très grande ville qui commande et attire : sièges d'entreprises, universités, grands hôpitaux, musées, aéroport.",
    "dessin": {
     "type": "image",
     "src": 534
    }
   },
   {
-   "texte": "sièges d'entreprises, universités, grands hôpitaux, musées, aéroport.",
+   "texte": "Vue d'en haut, on distingue plusieurs espaces. Le centre concentre des monuments, des commerces et des bureaux.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "centre",
     "src": 534,
     "zoom": [
      70,
@@ -28,18 +29,19 @@
    }
   },
   {
-   "texte": "Vue d'en haut, on distingue plusieurs espaces.",
+   "texte": "Dans certaines métropoles, des tours forment un quartier d'affaires.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "quartier d'affaires",
     "src": 534,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Aujourd'hui, près de la moitié des humains vivent dans des villes.",
+   "texte": "Aujourd'hui, près de la moitié des humains vivent dans des villes. En 1950, c'était seulement un sur cinq.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +54,6 @@
  "carte": 534,
  "pays": "gn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-08"
 }

@@ -38,9 +38,12 @@
    "texte": "Un milliard, c'est mille millions : 1 000 000 000, un 1 suivi de 9 zéros.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 000 000 000"
+    "type": "mot",
+    "mot": "1 000 000 000",
+    "src": 461,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,30 +51,24 @@
    "texte": "Pour lire un grand nombre, je sépare les chiffres par paquets de trois en partant de la droite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "par paquets de trois"
+    "type": "mot",
+    "mot": "par paquets de trois",
+    "src": 461,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "3 472 050 000 se lit « 3 milliards 472 millions 50 mille ».",
+   "texte": "3 472 050 000 se lit « 3 milliards 472 millions 50 mille ». Souvent, on n'a pas besoin de tous les chiffres : on arrondit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "milliards",
+     "arrondit",
      "3 milliards"
-    ]
-   }
-  },
-  {
-   "texte": "Souvent, on n'a pas besoin de tous les chiffres : on arrondit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "arrondit"
     ]
    }
   },
@@ -79,9 +76,12 @@
    "texte": "Pour arrondir au milliard, je regarde le chiffre des centaines de millions.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "centaines de millions"
+    "type": "mot",
+    "mot": "centaines de millions",
+    "src": 461,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -97,18 +97,33 @@
    }
   },
   {
-   "texte": "Un milliard de secondes, c'est presque 32 ans !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "S'il vaut 5 ou plus, je passe au milliard suivant : 7 860 000 000 est proche de 8 milliards.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "milliards",
+     "8 milliards"
+    ]
    }
   },
   {
-   "texte": "Un million de secondes, c'est moins de 12 jours.",
+   "texte": "Et 2 500 000 000 peut aussi s'écrire 2,5 milliards.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "milliards",
+     "2,5 milliards"
+    ]
+   }
+  },
+  {
+   "texte": "Un milliard de secondes, c'est presque 32 ans ! Un million de secondes, c'est moins de 12 jours.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 461,
     "zoom": [
      60,
@@ -147,5 +162,6 @@
  "carte": 461,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-05"
 }

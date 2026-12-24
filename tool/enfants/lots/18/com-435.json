@@ -10,31 +10,33 @@
  "accroche": "Nord, sud, est, ouest",
  "pages": [
   {
-   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux.",
+   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux. Ce sont le nord, le sud, l'est et l'ouest.",
    "dessin": {
     "type": "image",
     "src": 301
    }
   },
   {
-   "texte": "Ce sont le nord, le sud, l'est et l'ouest.",
+   "texte": "Le matin, le Soleil se lève du côté de l'est. Le soir, il se couche du côté de l'ouest.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nord",
-     "sud",
-     "est",
-     "ouest"
+    "type": "mot",
+    "mot": "ouest",
+    "src": 301,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le matin, le Soleil se lève du côté de l'est.",
+   "texte": "En France, au milieu de la journée, il est du côté du sud.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "est",
-     "est"
+    "type": "mot",
+    "mot": "sud",
+    "src": 301,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -52,5 +54,6 @@
  "carte": 301,
  "pays": "tv",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-10"
 }

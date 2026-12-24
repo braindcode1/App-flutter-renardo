@@ -22,18 +22,19 @@
     "type": "mots",
     "mots": [
      "mille",
-     "642 130",
-     "mille"
+     "642 130"
     ]
    }
   },
   {
    "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mille",
-     "mille"
+    "type": "mot",
+    "mot": "mille",
+    "src": 157,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -51,5 +52,6 @@
  "carte": 157,
  "pays": "do",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-23"
 }

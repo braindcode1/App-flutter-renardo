@@ -17,26 +17,30 @@
    }
   },
   {
-   "texte": "Premier secret : ce qui est loin se dessine plus petit",
+   "texte": "Premier secret : ce qui est loin se dessine plus petit et souvent plus haut sur la feuille, près de l'horizon.",
    "dessin": {
     "type": "mots",
     "mots": [
      "loin",
-     "plus petit"
-    ]
-   }
-  },
-  {
-   "texte": "et souvent plus haut sur la feuille, près de l'horizon.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "plus petit",
      "plus haut"
     ]
    }
   },
   {
-   "texte": "À Florence, en Italie, au quinzième siècle,",
+   "texte": "Deuxième secret : un objet proche cache une partie de ce qui est derrière.",
+   "dessin": {
+    "type": "mot",
+    "mot": "cache",
+    "src": 571,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À Florence, en Italie, au quinzième siècle, l'architecte Brunelleschi a fait des expériences célèbres sur la perspective.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +53,6 @@
  "carte": 571,
  "pays": "tr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-22"
 }

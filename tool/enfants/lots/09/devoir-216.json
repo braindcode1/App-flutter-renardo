@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Au fil des saisons, la température, la durée du jour et la nourriture changent.",
+   "texte": "Au fil des saisons, la température, la durée du jour et la nourriture changent. Les êtres vivants s'adaptent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,32 +35,37 @@
    }
   },
   {
-   "texte": "Les êtres vivants s'adaptent.",
+   "texte": "En hiver, le hérisson, la marmotte et le loir hibernent : ils dorment longtemps, leur corps se refroidit et leur cœur ralentit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "liste",
+    "lignes": [
+     "ils dorment longtemps",
+     "leur corps se refroidit",
+     "leur cœur ralentit"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'écureuil, lui, n'hiberne pas : il se repose beaucoup et mange les réserves cachées à l'automne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réserves",
     "src": 216,
     "zoom": [
-     70,
+     30,
      45
     ]
    }
   },
   {
-   "texte": "En hiver, le hérisson, la marmotte et le loir hibernent :",
+   "texte": "L'hirondelle migre vers l'Afrique, où elle trouve des insectes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "hibernent"
-    ]
-   }
-  },
-  {
-   "texte": "ils dorment longtemps, leur corps se refroidit et leur cœur ralentit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "migre",
     "src": 216,
     "zoom": [
      25,
@@ -69,48 +74,62 @@
    }
   },
   {
-   "texte": "L'écureuil, lui, n'hiberne pas : il se repose beaucoup et mange les réserves cachées à l'automne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "réserves"
-    ]
-   }
-  },
-  {
-   "texte": "L'hirondelle migre vers l'Afrique, où elle trouve des insectes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "migre"
-    ]
-   }
-  },
-  {
    "texte": "Certains animaux changent de pelage, comme le lièvre variable qui devient blanc.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pelage"
+    "type": "mot",
+    "mot": "pelage",
+    "src": 216,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Chaque automne, l'hirondelle rustique parcourt des milliers de kilomètres",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les arbres à feuilles caduques, comme l'érable, perdent leurs feuilles en automne ; le sapin garde ses aiguilles.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "à feuilles caduques",
+    "src": 216,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "pour passer l'hiver en Afrique, puis elle revient au printemps.",
+   "texte": "Beaucoup de plantes passent l'hiver sous forme de graines, de bulbes ou de bourgeons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "graines",
+    "src": 216,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps, tout repart : bourgeons, fleurs et naissances.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bourgeons",
+     "fleurs",
+     "naissances"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque automne, l'hirondelle rustique parcourt des milliers de kilomètres pour passer l'hiver en Afrique, puis elle revient au printemps.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 216,
     "zoom": [
      60,
@@ -149,5 +168,6 @@
  "carte": 216,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-04"
 }

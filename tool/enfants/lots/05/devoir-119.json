@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "La marque du temps : -ai- ou -i- pour l'imparfait (je chantais,",
+   "texte": "La marque du temps : -ai- ou -i- pour l'imparfait (je chantais, nous chantions), -r- pour le futur (nous chanterons).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -43,20 +43,8 @@
      "marque du temps",
      "-ai-",
      "-i-",
-     "ai"
-    ]
-   }
-  },
-  {
-   "texte": "nous chantions), -r- pour le futur (nous chanterons).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "i",
-     "-r-",
-     "r",
-     "ons"
+     "ai",
+     "-r-"
     ]
    }
   },
@@ -66,36 +54,24 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "i",
-     "r",
-     "marque de la personne",
-     "ons"
+     "nous chantons",
+     "vous chantez",
+     "ils chantent"
     ]
    }
   },
   {
-   "texte": "Le passé composé a deux parties : un auxiliaire, être",
+   "texte": "Le passé composé a deux parties : un auxiliaire, être ou avoir, et un participe passé : j'ai chanté, elle est venue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "ai",
-     "i",
-     "r",
-     "passé composé"
-    ]
-   }
-  },
-  {
-   "texte": "ou avoir, et un participe passé : j'ai chanté, elle est venue.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ai",
-     "i",
-     "r",
-     "participe passé"
+     "passé composé",
+     "auxiliaire",
+     "participe passé",
+     "ai chanté",
+     "est venue"
     ]
    }
   },
@@ -106,9 +82,20 @@
     "type": "mots",
     "mots": [
      "ai",
-     "i",
-     "r",
-     "ent"
+     "auxiliaire"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : il élève (verbe) et une élève (nom) s'écrivent pareil, mais au pluriel : ils élèvent, des élèves.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "élève",
+    "src": 119,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -116,8 +103,13 @@
    "texte": "Les verbes en -ger gardent un e devant a et o, pour garder le son « j » : nous mangeons, je mangeais.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 119,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,8 +131,8 @@
      "marque du temps",
      "-ai-",
      "-i-",
-     "ai",
-     "i"
+     "-r-",
+     "marque de la personne"
     ]
    }
   }
@@ -151,5 +143,6 @@
  "carte": 119,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-29"
 }

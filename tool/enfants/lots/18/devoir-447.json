@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Chaque flèche fait avancer d'une case. → veut dire « une case à droite »,",
+   "texte": "Chaque flèche fait avancer d'une case. → veut dire « une case à droite », ← « à gauche », ↑ « en haut » et ↓ « en bas ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "une case"
-    ]
-   }
-  },
-  {
-   "texte": "← « à gauche », ↑ « en haut » et ↓ « en bas ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "une case",
     "src": 447,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -60,7 +51,21 @@
    "texte": "Exemple : → → ↑ → veut dire : deux cases à droite, une en haut, une à droite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "liste",
+    "lignes": [
+     "deux cases à droite",
+     "une en haut",
+     "une à droite"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On lit les flèches de gauche à droite, comme une phrase, sans en oublier. En tout, le robot a fait 4 pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "de gauche à droite",
     "src": 447,
     "zoom": [
      25,
@@ -69,34 +74,37 @@
    }
   },
   {
-   "texte": "On lit les flèches de gauche à droite, comme une phrase, sans en oublier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "de gauche à droite"
-    ]
-   }
-  },
-  {
-   "texte": "En tout, le robot a fait 4 pas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 447,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "S'il y a un obstacle, on le contourne : on choisit un autre chemin.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "obstacle",
+    "src": 447,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour vérifier son code, on déplace un jouet case par case.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "obstacle"
+     "code",
+     "vérifier"
+    ]
+   }
+  },
+  {
+   "texte": "Pour faire le chemin du retour, on lit le code à l'envers et on change le sens de chaque flèche : ← ↓ ← ←.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "code",
+     "retour"
     ]
    }
   },
@@ -104,8 +112,13 @@
    "texte": "Le même départ et la même arrivée peuvent avoir plusieurs codes : → ↑ et ↑ → mènent à la même case.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 447,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +152,6 @@
  "carte": 447,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-22"
 }

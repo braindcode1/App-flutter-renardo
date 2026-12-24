@@ -52,8 +52,8 @@
     "type": "image",
     "src": 360,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -87,8 +87,8 @@
     "type": "image",
     "src": 360,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
@@ -96,25 +96,21 @@
    "texte": "Et au lieu de dire « Je n'y arrive pas », dis « Je n'y arrive pas encore » : ce petit mot change tout.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "encore"
+    "type": "mot",
+    "mot": "encore",
+    "src": 360,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le mot « erreur » vient du latin « errare », qui veut dire « s'égarer » : se tromper,",
+   "texte": "Le mot « erreur » vient du latin « errare », qui veut dire « s'égarer » : se tromper, c'est un peu prendre un mauvais chemin… qu'on peut toujours quitter pour retrouver le bon.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "c'est un peu prendre un mauvais chemin… qu'on peut toujours quitter pour retrouver le bon.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 360,
     "zoom": [
      60,
@@ -140,7 +136,6 @@
      "trompe",
      "erreur",
      "respire",
-     "où",
      "corrige",
      "encore"
     ]
@@ -153,5 +148,6 @@
  "carte": 360,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-26"
 }

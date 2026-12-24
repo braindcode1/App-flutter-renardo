@@ -41,8 +41,7 @@
     "type": "mots",
     "mots": [
      "mille",
-     "642 130",
-     "mille"
+     "642 130"
     ]
    }
   },
@@ -50,10 +49,12 @@
    "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mille",
-     "mille"
+    "type": "mot",
+    "mot": "mille",
+    "src": 157,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -85,8 +86,13 @@
    "texte": "Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 157,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,5 +126,6 @@
  "carte": 157,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-06"
 }

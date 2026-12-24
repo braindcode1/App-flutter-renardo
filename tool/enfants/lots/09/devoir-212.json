@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une chaîne alimentaire montre qui mange qui.",
+   "texte": "Une chaîne alimentaire montre qui mange qui. La flèche veut dire « est mangé par » : gland → écureuil → martre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,62 +35,11 @@
    }
   },
   {
-   "texte": "La flèche veut dire « est mangé par » : gland → écureuil → martre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "est mangé par"
-    ]
-   }
-  },
-  {
    "texte": "Au début de la chaîne, il y a toujours un végétal.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "végétal"
-    ]
-   }
-  },
-  {
-   "texte": "C'est un producteur : il fabrique sa propre matière grâce à la lumière,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "producteur"
-    ]
-   }
-  },
-  {
-   "texte": "à l'eau, aux sels minéraux et au gaz carbonique de l'air.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 212,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "Les animaux sont des consommateurs : ils mangent d'autres êtres vivants.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "consommateurs"
-    ]
-   }
-  },
-  {
-   "texte": "Exemple : herbe → criquet → grenouille → héron.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "végétal",
     "src": 212,
     "zoom": [
      70,
@@ -99,18 +48,75 @@
    }
   },
   {
-   "texte": "Le héron cendré peut rester immobile de longues minutes",
-   "etape": "4. Le savais-tu ?",
+   "texte": "C'est un producteur : il fabrique sa propre matière grâce à la lumière, à l'eau, aux sels minéraux et au gaz carbonique de l'air.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "producteur",
+    "src": 212,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
-   "texte": "dans l'eau avant d'attraper une grenouille ou un poisson.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les animaux sont des consommateurs : ils mangent d'autres êtres vivants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "consommateurs",
+    "src": 212,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : herbe → criquet → grenouille → héron. Plusieurs chaînes qui se croisent forment un réseau alimentaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réseau alimentaire",
+    "src": 212,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si un maillon disparaît, toute la chaîne est perturbée : sans criquets, les grenouilles ont moins à manger.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 212,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les décomposeurs, comme les champignons, les bactéries et certains petits animaux du sol, transforment les feuilles mortes et les cadavres en sels minéraux utiles aux plantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "décomposeurs",
+    "src": 212,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le héron cendré peut rester immobile de longues minutes dans l'eau avant d'attraper une grenouille ou un poisson.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 212,
     "zoom": [
      60,
@@ -149,5 +155,6 @@
  "carte": 212,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-31"
 }

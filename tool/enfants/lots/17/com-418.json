@@ -21,21 +21,26 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "repères"
+     "un grand arbre",
+     "une boulangerie",
+     "un parc",
+     "une fontaine"
     ]
    }
   },
   {
-   "texte": "Les repères t'aident à ne pas te perdre.",
+   "texte": "Les repères t'aident à ne pas te perdre. On peut raconter le trajet dans l'ordre.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "repères"
+     "trajet",
+     "repères",
+     "ordre"
     ]
    }
   },
   {
-   "texte": "Au Royaume-Uni, on appelle le passage piéton « zebra crossing »,",
+   "texte": "Au Royaume-Uni, on appelle le passage piéton « zebra crossing », le passage zèbre, à cause de ses bandes blanches.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +53,6 @@
  "carte": 298,
  "pays": "ca",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-22"
 }

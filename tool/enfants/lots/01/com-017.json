@@ -10,19 +10,10 @@
  "accroche": "Ma voix parlée, ma voix chantée",
  "pages": [
   {
-   "texte": "Ta voix est ton premier instrument !",
+   "texte": "Ta voix est ton premier instrument ! Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes.",
    "dessin": {
     "type": "image",
     "src": 592
-   }
-  },
-  {
-   "texte": "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "voix parlée"
-    ]
    }
   },
   {
@@ -36,7 +27,19 @@
    }
   },
   {
-   "texte": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes.",
+   "texte": "Avant de chanter, il faut s'échauffer, comme avant de courir. Tiens-toi debout, les épaules basses.",
+   "dessin": {
+    "type": "mot",
+    "mot": "échauffer",
+    "src": 592,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 592,
  "pays": "vu",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-17"
 }

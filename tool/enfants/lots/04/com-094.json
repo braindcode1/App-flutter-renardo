@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Trois secrets t'aident. Un : plie un peu les genoux.",
+   "texte": "Trois secrets t'aident. Un : plie un peu les genoux. Ils deviennent des ressorts et ton corps est plus stable.",
+   "dessin": {
+    "type": "mot",
+    "mot": "plie un peu les genoux",
+    "src": 580,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Deux : regarde loin devant toi, pas tes pieds. Ton corps va là où vont tes yeux ! Trois : garde un peu d'élan.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "plie un peu les genoux"
+     "regarde loin",
+     "élan"
     ]
    }
   },
   {
-   "texte": "Ils deviennent des ressorts et ton corps est plus stable.",
-   "dessin": {
-    "type": "image",
-    "src": 580,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche.",
+   "texte": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche. Il aide ton cerveau à garder l'équilibre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 580,
  "pays": "ss",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-04"
 }

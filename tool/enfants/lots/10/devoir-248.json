@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un débat, c'est une discussion organisée où chacun donne son avis sur une question,",
+   "texte": "Un débat, c'est une discussion organisée où chacun donne son avis sur une question, par exemple : « Faut-il une récréation plus longue ? ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,35 +35,28 @@
    }
   },
   {
-   "texte": "par exemple : « Faut-il une récréation plus longue ? ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 248,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
    "texte": "Pour bien débattre, on respecte des règles : on lève la main, on attend son tour et on ne coupe pas la parole.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "débat",
-     "règles"
-    ]
+    "type": "liste",
+    "lignes": [
+     "on lève la main",
+     "on attend son tour",
+     "on ne coupe pas la parole"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "On écoute vraiment les autres, même quand on n'est pas d'accord.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "écoute"
+    "type": "mot",
+    "mot": "écoute",
+    "src": 248,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -85,8 +78,8 @@
     "type": "image",
     "src": 248,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -94,9 +87,24 @@
    "texte": "Un président de séance distribue la parole et un secrétaire note les idées.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "président de séance",
+    "src": 248,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On a le droit de changer d'avis après avoir écouté un bon argument !",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "président de séance"
+     "avis",
+     "argument",
+     "changer d'avis"
     ]
    }
   },
@@ -104,8 +112,13 @@
    "texte": "En France, à l'Assemblée nationale, les députés débattent des lois avant de les voter.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 248,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +152,6 @@
  "carte": 248,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-05"
 }

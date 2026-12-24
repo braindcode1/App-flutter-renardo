@@ -10,20 +10,10 @@
  "accroche": "My house, my family",
  "pages": [
   {
-   "texte": "Les pièces de la maison : the kitchen (la cuisine),",
+   "texte": "Les pièces de la maison : the kitchen (la cuisine), the bedroom (la chambre), the living room (le salon).",
    "dessin": {
     "type": "image",
     "src": 88
-   }
-  },
-  {
-   "texte": "the bedroom (la chambre), the living room (le salon).",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "the bedroom",
-     "the living room"
-    ]
    }
   },
   {
@@ -32,12 +22,23 @@
     "type": "mots",
     "mots": [
      "the kitchen",
-     "I'm in the kitchen."
+     "I'm in the kitchen"
     ]
    }
   },
   {
-   "texte": "Mum, c'est maman en Angleterre.",
+   "texte": "Pour dire ce que l'on fait en ce moment : I'm sleeping. (je dors), I'm watching TV. (je regarde la télé), I'm cooking dinner. (je prépare le dîner).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I'm sleeping",
+     "I'm watching TV",
+     "I'm cooking dinner"
+    ]
+   }
+  },
+  {
+   "texte": "Mum, c'est maman en Angleterre. Aux États-Unis, on dit plutôt mom ou mommy.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +51,6 @@
  "carte": 88,
  "pays": "es",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-18"
 }

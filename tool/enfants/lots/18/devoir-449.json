@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Certains problèmes ressemblent à un escalier de deux marches :",
+   "texte": "Certains problèmes ressemblent à un escalier de deux marches : il faut monter la première pour atteindre la seconde.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "il faut monter la première pour atteindre la seconde.",
+   "texte": "Exemple : « Lila achète 4 paquets de 6 images. Elle en donne 9. Combien lui en reste-t-il ? »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,38 +47,14 @@
    }
   },
   {
-   "texte": "Exemple : « Lila achète 4 paquets de 6 images. Elle en donne 9.",
+   "texte": "Je ne peux pas enlever 9 tout de suite, car je ne sais pas combien elle a d'images.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 449,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Combien lui en reste-t-il ? » Je ne peux pas enlever 9 tout de suite,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 449,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "car je ne sais pas combien elle a d'images.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 449,
-    "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -94,7 +70,7 @@
    }
   },
   {
-   "texte": "4 × 6 = 24. Marche 2 : j'enlève les images données.",
+   "texte": "4 × 6 = 24. Marche 2 : j'enlève les images données. 24 - 9 = 15. Il lui reste 15 images.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -104,18 +80,36 @@
    }
   },
   {
-   "texte": "Parfois, un problème contient un nombre qui ne sert à rien.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour trouver la première marche, je me demande : « Que dois-je savoir avant de répondre ? » J'écris une petite phrase après chaque calcul, pour ne pas me perdre.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Que dois-je savoir",
+    "src": 449,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "Il faut alors trier les informations, comme un détective !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "À la fin, je relis la question.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 449,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, un problème contient un nombre qui ne sert à rien. Il faut alors trier les informations, comme un détective !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 449,
     "zoom": [
      60,
@@ -153,5 +147,6 @@
  "carte": 449,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-24"
 }

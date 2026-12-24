@@ -10,21 +10,10 @@
  "accroche": "L'Égypte des pharaons",
  "pages": [
   {
-   "texte": "L'Égypte s'étend le long du Nil.",
+   "texte": "L'Égypte s'étend le long du Nil. Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver.",
    "dessin": {
     "type": "image",
     "src": 73
-   }
-  },
-  {
-   "texte": "Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver.",
-   "dessin": {
-    "type": "image",
-    "src": 73,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -34,6 +23,18 @@
     "mots": [
      "Égypte",
      "3000 avant Jésus-Christ"
+    ]
+   }
+  },
+  {
+   "texte": "Il est dirigé par le pharaon, un roi considéré comme le lien entre les dieux et les humains.",
+   "dessin": {
+    "type": "mot",
+    "mot": "pharaon",
+    "src": 73,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -51,5 +52,6 @@
  "carte": 73,
  "pays": "ly",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-29"
 }

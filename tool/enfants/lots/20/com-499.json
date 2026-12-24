@@ -19,11 +19,12 @@
   {
    "texte": "Vends, rends la monnaie, compte. On y joue dès 10 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le stand de la kermesse",
-     "dès 10 ans"
-    ]
+     "Dès 10 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 385,
  "pays": "pt",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-13"
 }

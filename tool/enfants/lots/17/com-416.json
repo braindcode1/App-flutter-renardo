@@ -10,32 +10,36 @@
  "accroche": "Mes articulations",
  "pages": [
   {
-   "texte": "Ton corps n'est pas tout raide comme un bâton.",
+   "texte": "Ton corps n'est pas tout raide comme un bâton. Il bouge grâce à ses articulations.",
    "dessin": {
     "type": "image",
     "src": 493
    }
   },
   {
-   "texte": "Il bouge grâce à ses articulations.",
+   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent. Certaines articulations servent surtout à plier.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "articulations"
+     "articulations",
+     "deux os se rejoignent",
+     "plier"
     ]
    }
   },
   {
-   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent.",
+   "texte": "Ton coude plie ton bras. Ton genou plie ta jambe. Tes doigts plient aussi pour attraper un crayon.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "deux os se rejoignent"
+     "coude",
+     "genou",
+     "doigts"
     ]
    }
   },
   {
-   "texte": "Ton pouce peut toucher le bout de tous les autres doigts.",
+   "texte": "Ton pouce peut toucher le bout de tous les autres doigts. C'est très pratique pour tenir un crayon ou fermer un bouton !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 493,
  "pays": "lc",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-20"
 }

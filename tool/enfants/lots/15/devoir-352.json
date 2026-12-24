@@ -49,27 +49,34 @@
    "texte": "Pour bien le poser, retiens ceci : la case du coin en bas à droite est toujours claire.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "en bas à droite"
+    "type": "mot",
+    "mot": "en bas à droite",
+    "src": 352,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les lignes qui vont de gauche à droite s'appellent les rangées.",
+   "texte": "Les lignes qui vont de gauche à droite s'appellent les rangées. Elles sont numérotées de 1 à 8.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rangées"
+    "type": "mot",
+    "mot": "rangées",
+    "src": 352,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Elles sont numérotées de 1 à 8.",
+   "texte": "Les lignes qui vont de bas en haut s'appellent les colonnes. Elles sont nommées de a à h.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "colonnes",
     "src": 352,
     "zoom": [
      75,
@@ -78,23 +85,41 @@
    }
   },
   {
-   "texte": "Les lignes qui vont de bas en haut s'appellent les colonnes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "colonnes"
-    ]
-   }
-  },
-  {
-   "texte": "Elles sont nommées de a à h.",
+   "texte": "Chaque case a donc un nom, comme a1 ou e4.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 352,
     "zoom": [
-     70,
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Chaque joueur reçoit 16 pièces : 8 pions, 2 tours, 2 cavaliers, 2 fous, 1 dame et 1 roi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "8 pions",
+     "2 tours",
+     "2 cavaliers",
+     "2 fous",
+     "1 dame",
+     "1 roi"
+    ]
+   }
+  },
+  {
+   "texte": "Au départ, la dame se place sur une case de sa couleur. Les Blancs jouent toujours en premier, puis chacun joue à son tour.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Blancs",
+    "src": 352,
+    "zoom": [
+     30,
      45
     ]
    }
@@ -103,8 +128,13 @@
    "texte": "Au début d'une partie, la moitié des cases est occupée : 32 pièces sont posées sur les 64 cases.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 352,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +168,6 @@
  "carte": 352,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-18"
 }

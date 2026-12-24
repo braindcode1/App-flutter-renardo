@@ -19,9 +19,12 @@
   {
    "texte": "Le secret : c'est toi qui calcules dans ta tête ou sur ton cahier.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "toi"
+    "type": "mot",
+    "mot": "toi",
+    "src": 13,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -31,8 +34,8 @@
     "type": "image",
     "src": 13,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -50,5 +53,6 @@
  "carte": 13,
  "pays": "lr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-15"
 }

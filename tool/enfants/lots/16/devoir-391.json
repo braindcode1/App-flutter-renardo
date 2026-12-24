@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand on mange, on utilise ses cinq sens.",
+   "texte": "Quand on mange, on utilise ses cinq sens. Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,51 +35,23 @@
    }
   },
   {
-   "texte": "Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
+   "texte": "Le toucher : sa peau est lisse et ferme. L'odorat : je sens son parfum avec mon nez.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "vue"
-    ]
-   }
-  },
-  {
-   "texte": "Le toucher : sa peau est lisse et ferme.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "toucher"
-    ]
-   }
-  },
-  {
-   "texte": "L'odorat : je sens son parfum avec mon nez.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "toucher",
      "odorat"
     ]
    }
   },
   {
-   "texte": "L'ouïe : j'entends le « crac » quand je la croque.",
+   "texte": "L'ouïe : j'entends le « crac » quand je la croque. Le goût : sur ma langue, elle est sucrée et un peu acide.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ouïe"
-    ]
-   }
-  },
-  {
-   "texte": "Le goût : sur ma langue, elle est sucrée et un peu acide.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "ouïe",
      "goût"
     ]
    }
@@ -88,25 +60,34 @@
    "texte": "Le nez aide beaucoup la langue : une grande partie de ce qu'on appelle le goût vient en réalité de l'odeur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "goût"
+    "type": "mot",
+    "mot": "goût",
+    "src": 391,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour bien décrire un aliment, on peut dire sa couleur, sa forme, son odeur, son bruit et sa saveur : c'est comme être un vrai goûteur !",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "goûteur",
+    "src": 391,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "car l'odorat aide beaucoup à les reconnaître.",
+   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût, car l'odorat aide beaucoup à les reconnaître.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 391,
     "zoom": [
      60,
@@ -145,5 +126,6 @@
  "carte": 391,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-26"
 }

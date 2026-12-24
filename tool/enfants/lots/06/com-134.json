@@ -10,25 +10,35 @@
  "accroche": "Je chante Frère Jacques",
  "pages": [
   {
-   "texte": "Pour apprendre une chanson, on fait comme un écho :",
+   "texte": "Pour apprendre une chanson, on fait comme un écho : l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
    "dessin": {
     "type": "image",
     "src": 595
    }
   },
   {
-   "texte": "l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
+   "texte": "Voici « Frère Jacques » : « Frère Jacques, frère Jacques, dormez-vous ? Dormez-vous ? Sonnez les matines ! Sonnez les matines ! Ding, daing, dong ! Ding, daing, dong ! »",
    "dessin": {
     "type": "mots",
     "mots": [
-     "phrase",
-     "écoutes",
-     "répètes"
+     "Frère Jacques",
+     "frère Jacques",
+     "dormez-vous"
     ]
    }
   },
   {
-   "texte": "On chante « Frère Jacques » dans beaucoup de langues.",
+   "texte": "As-tu remarqué ? Chaque phrase est chantée deux fois. C'est facile à retenir ! Le frère Jacques de la chanson est un moine.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "phrase",
+     "deux fois"
+    ]
+   }
+  },
+  {
+   "texte": "On chante « Frère Jacques » dans beaucoup de langues. En anglais, la chanson commence par « Are you sleeping? », c'est-à-dire « Dors-tu ? ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +51,6 @@
  "carte": 595,
  "pays": "ug",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-14"
 }

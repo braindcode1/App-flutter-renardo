@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour dire j'aime, on dit I like.",
+   "texte": "Pour dire j'aime, on dit I like. Pour dire je n'aime pas : I don't like.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,30 +35,7 @@
    }
   },
   {
-   "texte": "Pour dire je n'aime pas : I don't like.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "je n'aime pas",
-     "I don't like"
-    ]
-   }
-  },
-  {
-   "texte": "Par exemple : I like apples. (j'aime les pommes),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "j'aime",
-     "I like",
-     "I like apples."
-    ]
-   }
-  },
-  {
-   "texte": "I don't like bananas. (je n'aime pas les bananes), I like blue. (j'aime le bleu).",
+   "texte": "Par exemple : I like apples. (j'aime les pommes), I don't like bananas. (je n'aime pas les bananes), I like blue. (j'aime le bleu).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -66,7 +43,9 @@
      "j'aime",
      "I like",
      "je n'aime pas",
-     "I don't like"
+     "I don't like",
+     "I like apples",
+     "I don't like bananas"
     ]
    }
   },
@@ -74,45 +53,32 @@
    "texte": "Au Royaume-Uni, beaucoup d'enfants apportent à l'école une lunch box, une boîte-déjeuner.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "lunch box"
+    "type": "mot",
+    "mot": "lunch box",
+    "src": 81,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On peut dire ce qu'il y a dedans : In my lunch box, I have an apple. (dans ma boîte-déjeuner,",
+   "texte": "On peut dire ce qu'il y a dedans : In my lunch box, I have an apple. (dans ma boîte-déjeuner, j'ai une pomme) ou a chicken sandwich (un sandwich au poulet).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "lunch box"
-    ]
-   }
-  },
-  {
-   "texte": "j'ai une pomme) ou a chicken sandwich (un sandwich au poulet).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "lunch box",
      "a chicken sandwich"
     ]
    }
   },
   {
-   "texte": "Sandwich est un mot anglais !",
+   "texte": "Sandwich est un mot anglais ! On raconte qu'il vient d'un lord anglais, le comte de Sandwich.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "On raconte qu'il vient d'un lord anglais, le comte de Sandwich.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 81,
     "zoom": [
      60,
@@ -139,8 +105,8 @@
      "I like",
      "je n'aime pas",
      "I don't like",
-     "I like apples.",
-     "I don't like bananas."
+     "I like apples",
+     "I don't like bananas"
     ]
    }
   }
@@ -151,5 +117,6 @@
  "carte": 81,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-22"
 }

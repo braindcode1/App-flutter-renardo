@@ -19,24 +19,28 @@
   {
    "texte": "Commencez par relire la consigne ensemble : que faut-il rendre, et pour quand ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "relire la consigne"
+    "type": "mot",
+    "mot": "relire la consigne",
+    "src": 591,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Puis partagez les rôles. Le gardien du temps regarde l'heure.",
+   "texte": "Puis partagez les rôles. Le gardien du temps regarde l'heure. Le secrétaire écrit les idées.",
    "dessin": {
     "type": "mots",
     "mots": [
      "rôles",
-     "gardien du temps"
+     "gardien du temps",
+     "secrétaire"
     ]
    }
   },
   {
-   "texte": "Quand tu expliques une idée à un camarade,",
+   "texte": "Quand tu expliques une idée à un camarade, tu la comprends mieux toi-même : aider les autres te fait apprendre aussi !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +53,6 @@
  "carte": 591,
  "pays": "cg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-11"
 }

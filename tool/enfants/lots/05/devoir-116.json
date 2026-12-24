@@ -46,37 +46,31 @@
    }
   },
   {
-   "texte": "Lis : « Lina pousse la porte, pose son parapluie qui dégouline",
+   "texte": "Lis : « Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "parapluie"
-    ]
-   }
-  },
-  {
-   "texte": "et retire ses bottes pleines de boue. Elle file se réchauffer près",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "parapluie",
      "bottes"
     ]
    }
   },
   {
-   "texte": "du radiateur. » Le texte ne dit pas qu'il pleut ni qu'il fait froid,",
+   "texte": "Elle file se réchauffer près du radiateur. »",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "radiateur"
+    "type": "mot",
+    "mot": "radiateur",
+    "src": 116,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "mais le parapluie qui dégouline, les bottes et le radiateur le font comprendre.",
+   "texte": "Le texte ne dit pas qu'il pleut ni qu'il fait froid, mais le parapluie qui dégouline, les bottes et le radiateur le font comprendre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -88,18 +82,25 @@
    }
   },
   {
-   "texte": "Les auteurs de romans policiers cachent des indices partout :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour lire ce texte à voix haute, on le prépare : on repère la ponctuation et les groupes de mots, et on règle sa voix, ni trop vite ni trop bas.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "liste",
+    "lignes": [
+     "on repère la ponctuation",
+     "les groupes de mots",
+     "on règle sa voix",
+     "ni trop vite ni trop bas"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "un lecteur attentif peut trouver le coupable avant la fin !",
+   "texte": "Les auteurs de romans policiers cachent des indices partout : un lecteur attentif peut trouver le coupable avant la fin !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 116,
     "zoom": [
      60,
@@ -138,5 +139,6 @@
  "carte": 116,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-26"
 }

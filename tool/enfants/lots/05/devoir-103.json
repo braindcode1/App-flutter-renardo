@@ -27,24 +27,11 @@
    }
   },
   {
-   "texte": "On dit un ballon : c'est masculin.",
+   "texte": "On dit un ballon : c'est masculin. On dit une balle : c'est féminin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 103
-   }
-  },
-  {
-   "texte": "On dit une balle : c'est féminin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "un",
-     "une",
-     "féminin",
-     "e"
-    ]
    }
   },
   {
@@ -53,10 +40,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
-     "féminin",
-     "e",
-     "e"
+     "petit",
+     "petite ; grand",
+     "grande ; rond",
+     "ronde"
     ]
    }
   },
@@ -66,36 +53,20 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
-     "e",
-     "e",
-     "e"
+     "un seul",
+     "singulier"
     ]
    }
   },
   {
-   "texte": "Quand il y en a plusieurs, c'est le pluriel : on ajoute souvent un s,",
+   "texte": "Quand il y en a plusieurs, c'est le pluriel : on ajoute souvent un s, qu'on n'entend pas : deux lapins, des pommes, mes amis.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
-     "e",
-     "e",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "qu'on n'entend pas : deux lapins, des pommes, mes amis.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "e",
-     "e",
-     "e"
+     "deux lapins",
+     "des pommes",
+     "mes amis"
     ]
    }
   },
@@ -103,12 +74,24 @@
    "texte": "Les mots qui vont ensemble changent ensemble : des ballons ronds.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "e",
-     "e",
-     "e"
+    "type": "mot",
+    "mot": "des ballons ronds",
+    "src": 103,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour les actions aussi : le chat miaule, les chats miaulent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 103,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -116,8 +99,13 @@
    "texte": "Le s du pluriel est souvent muet : on ne l'entend pas, mais on doit l'écrire !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 103,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,12 +123,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
      "masculin",
-     "une",
      "féminin",
-     "e",
-     "un seul"
+     "un seul",
+     "singulier",
+     "plusieurs",
+     "pluriel"
     ]
    }
   }
@@ -151,5 +139,6 @@
  "carte": 103,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-13"
 }

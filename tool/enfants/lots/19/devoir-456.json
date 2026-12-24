@@ -35,28 +35,19 @@
    }
   },
   {
-   "texte": "C'est un millième de mètre : 1/1 000 = 0,001.",
+   "texte": "C'est un millième de mètre : 1/1 000 = 0,001. Après la virgule, il y a les dixièmes, puis les centièmes, puis les millièmes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "un millième",
-     "0,001"
-    ]
-   }
-  },
-  {
-   "texte": "Après la virgule, il y a les dixièmes, puis les centièmes, puis les millièmes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "0,001",
      "millièmes"
     ]
    }
   },
   {
-   "texte": "Dans 2,375, il y a 2 unités, 3 dixièmes, 7 centièmes et 5 millièmes.",
+   "texte": "Dans 2,375, il y a 2 unités, 3 dixièmes, 7 centièmes et 5 millièmes. On peut lire « 2 unités et 375 millièmes ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -67,33 +58,50 @@
    }
   },
   {
-   "texte": "On peut lire « 2 unités et 375 millièmes ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "millièmes"
-    ]
-   }
-  },
-  {
-   "texte": "Pour comparer 2,4 et 2,375, on n'écoute pas le nombre de chiffres !",
+   "texte": "Pour comparer 2,4 et 2,375, on n'écoute pas le nombre de chiffres ! On ajoute des zéros : 2,4 = 2,400.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "2,375",
-     "comparer"
+     "comparer",
+     "400"
     ]
    }
   },
   {
-   "texte": "On ajoute des zéros : 2,4 = 2,400.",
+   "texte": "Or 400 millièmes, c'est plus que 375 millièmes : 2,4 est plus grand.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "400"
+     "millièmes",
+     "400",
+     "2,4 est plus grand"
+    ]
+   }
+  },
+  {
+   "texte": "Sur une droite graduée, 2,375 se place entre 2,37 et 2,38, juste au milieu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "2,375",
+     "entre 2,37 et 2,38"
+    ]
+   }
+  },
+  {
+   "texte": "Il faut 10 millièmes pour faire 1 centième, et 1 000 millièmes pour faire 1 unité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "millièmes",
+    "src": 456,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -101,8 +109,13 @@
    "texte": "Dans les courses de luge ou de cyclisme sur piste, les temps se mesurent au millième de seconde.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 456,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +149,6 @@
  "carte": 456,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-31"
 }

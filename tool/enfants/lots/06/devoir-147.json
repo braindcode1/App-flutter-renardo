@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Dix centaines font un millier.",
+   "texte": "Dix centaines font un millier. Dans 4 250 : 4 milliers, 2 centaines, 5 dizaines, 0 unité.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 147
-   }
-  },
-  {
-   "texte": "Dans 4 250 : 4 milliers, 2 centaines, 5 dizaines, 0 unité.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "millier",
-     "4 250"
-    ]
    }
   },
   {
@@ -51,14 +40,26 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "millier",
      "4 250",
      "espace"
     ]
    }
   },
   {
-   "texte": "Pour comparer, on commence par le chiffre le plus à gauche : 5 012 > 4 998.",
+   "texte": "Pour comparer, on commence par le chiffre le plus à gauche : 5 012 > 4 998. Dix milliers font dix mille (10 000).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dix mille",
+    "src": 147,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le zéro est très important : il garde la place d'un rang vide !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -70,34 +71,16 @@
    }
   },
   {
-   "texte": "Dix milliers font dix mille (10 000).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "millier",
-     "dix mille"
-    ]
-   }
-  },
-  {
-   "texte": "Le zéro est très important : il garde la place d'un rang vide !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 147,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "La tour Eiffel est faite d'environ 18 000 pièces de métal.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 147,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +112,6 @@
  "carte": 147,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-27"
 }

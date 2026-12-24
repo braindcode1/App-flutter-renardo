@@ -10,34 +10,37 @@
  "accroche": "La vie cachée du sol",
  "pages": [
   {
-   "texte": "Sous tes pieds, le sol est plein de vie.",
+   "texte": "Sous tes pieds, le sol est plein de vie. En surface, il y a une couche de feuilles mortes : la litière.",
    "dessin": {
     "type": "image",
     "src": 496
    }
   },
   {
-   "texte": "En surface, il y a une couche de feuilles mortes : la litière.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "litière"
-    ]
-   }
-  },
-  {
-   "texte": "Dessous, la terre est sombre et humide.",
+   "texte": "Dessous, la terre est sombre et humide. Beaucoup d'animaux y vivent, à l'abri de la lumière et de la sécheresse.",
    "dessin": {
     "type": "image",
     "src": 496,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes !",
+   "texte": "Pour les reconnaître, on compte leurs pattes.",
+   "dessin": {
+    "type": "mot",
+    "mot": "pattes",
+    "src": 496,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes ! La plupart en ont de quelques dizaines à quelques centaines.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 496,
  "pays": "mc",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-06"
 }

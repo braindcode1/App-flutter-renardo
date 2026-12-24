@@ -38,9 +38,12 @@
    "texte": "Quand tu appuies sur un bout, l'autre bout se soulève et peut lever une charge.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "charge"
+    "type": "mot",
+    "mot": "charge",
+    "src": 287,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -56,7 +59,7 @@
    }
   },
   {
-   "texte": "Sur une bascule, le hérisson léger peut faire monter le blaireau lourd si le blaireau s'assoit près du milieu",
+   "texte": "Sur une bascule, le hérisson léger peut faire monter le blaireau lourd si le blaireau s'assoit près du milieu et le hérisson tout au bout.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -68,31 +71,31 @@
    }
   },
   {
-   "texte": "et le hérisson tout au bout.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 287,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "Les leviers sont partout : la balançoire à bascule, le pied-de-biche,",
+   "texte": "Les leviers sont partout : la balançoire à bascule, le pied-de-biche, le décapsuleur, la brouette, les ciseaux ou la pince.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "levier",
      "balançoire à bascule",
      "pied-de-biche"
     ]
    }
   },
   {
-   "texte": "le décapsuleur, la brouette, les ciseaux ou la pince.",
+   "texte": "Attention : un levier ne fabrique pas de force.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "levier",
+    "src": 287,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Il la rend plus efficace : on force moins, mais on appuie sur une plus grande distance.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,18 +107,11 @@
    }
   },
   {
-   "texte": "On raconte que le savant grec Archimède, il y a plus de 2 000 ans,",
+   "texte": "On raconte que le savant grec Archimède, il y a plus de 2 000 ans, aurait dit : « Donnez-moi un point d'appui et je soulèverai le monde. »",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "aurait dit : « Donnez-moi un point d'appui et je soulèverai le monde. »",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 287,
     "zoom": [
      60,
@@ -154,5 +150,6 @@
  "carte": 287,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-14"
 }

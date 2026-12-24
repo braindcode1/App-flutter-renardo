@@ -17,22 +17,26 @@
    }
   },
   {
-   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes.",
+   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes. On construit de grandes usines.",
    "dessin": {
     "type": "mots",
     "mots": [
      "Stephenson",
      "locomotive",
-     "chemin de fer"
+     "chemin de fer",
+     "usines"
     ]
    }
   },
   {
-   "texte": "On construit de grandes usines.",
+   "texte": "Les ouvriers et les ouvrières, et même des enfants, travaillent très dur et très longtemps dans les usines et les mines.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "usines"
+     "usines",
+     "ouvriers",
+     "ouvrières",
+     "mines"
     ]
    }
   },
@@ -50,5 +54,6 @@
  "carte": 64,
  "pays": "sv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-13"
 }

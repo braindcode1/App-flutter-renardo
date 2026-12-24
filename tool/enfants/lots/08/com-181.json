@@ -2,7 +2,7 @@
  "id": "com-181",
  "serie": "com",
  "genre": "jeu",
- "lecon": 586,
+ "lecon": 592,
  "matiere": "ia",
  "eleve": "samuel",
  "titre": "Mon assiette équilibrée",
@@ -19,11 +19,12 @@
   {
    "texte": "Remplis bien ton assiette. On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Mon assiette équilibrée",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 586,
+ "carte": 592,
  "pays": "mn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-30"
 }

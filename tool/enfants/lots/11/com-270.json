@@ -30,14 +30,17 @@
   {
    "texte": "D'autres couleurs nous font penser au froid ou à la fraîcheur : ce sont les couleurs froides.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "couleurs froides"
+    "type": "mot",
+    "mot": "couleurs froides",
+    "src": 259,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes",
+   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes que les étoiles rouges : en vrai, le bleu peut être très chaud !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 259,
  "pays": "cn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-27"
 }

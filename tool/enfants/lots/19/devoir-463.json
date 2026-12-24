@@ -66,23 +66,12 @@
    }
   },
   {
-   "texte": "Pour calculer 2,4 × 1,5, j'oublie d'abord les virgules : 24 × 15 = 360.",
+   "texte": "Pour calculer 2,4 × 1,5, j'oublie d'abord les virgules : 24 × 15 = 360. Ce sont des centièmes : 360 centièmes = 3,6.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
      "24 × 15 = 360"
-    ]
-   }
-  },
-  {
-   "texte": "Ce sont des centièmes : 360 centièmes = 3,6.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "centièmes",
-     "3,6"
     ]
    }
   },
@@ -97,18 +86,37 @@
    }
   },
   {
-   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le résultat 3,6 est possible, mais 36 ne l'est pas !",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "3,6",
+    "src": 463,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "Par exemple, 45 × 0,1 = 4,5.",
+   "texte": "Surprise : multiplier par un nombre plus petit que 1 donne un résultat plus petit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plus petit",
+    "src": 463,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. Par exemple, 45 × 0,1 = 4,5.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 463,
     "zoom": [
      60,
@@ -147,5 +155,6 @@
  "carte": 463,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-07"
 }

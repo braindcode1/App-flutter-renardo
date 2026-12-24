@@ -10,28 +10,32 @@
  "accroche": "Mon jeu de société",
  "pages": [
   {
-   "texte": "Un jeu de société a un but (arriver le premier,",
+   "texte": "Un jeu de société a un but (arriver le premier, gagner des points), un plateau ou des cartes, et des règles.",
    "dessin": {
     "type": "image",
     "src": 23
    }
   },
   {
-   "texte": "gagner des points), un plateau ou des cartes, et des règles.",
+   "texte": "Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plateau",
-     "règles"
+    "type": "mot",
+    "mot": "règles",
+    "src": 23,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires.",
+   "texte": "Ensuite, tu fabriques le jeu avec du papier, des crayons et des dés !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règles"
+    "type": "image",
+    "src": 23,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +53,6 @@
  "carte": 23,
  "pays": "gq",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-27"
 }

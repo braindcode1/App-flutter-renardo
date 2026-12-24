@@ -38,9 +38,12 @@
    "texte": "Pour monter une caisse lourde dans un camion, on peut la soulever tout droit… ou la pousser sur une rampe.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rampe"
+    "type": "mot",
+    "mot": "rampe",
+    "src": 291,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -72,31 +75,25 @@
    "texte": "C'est pourquoi les routes de montagne font des lacets.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "lacets"
-    ]
-   }
-  },
-  {
-   "texte": "Tu vois des plans inclinés partout : la rampe d'accès pour les fauteuils roulants,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "rampe"
-    ]
-   }
-  },
-  {
-   "texte": "le toboggan, la passerelle d'un bateau ou le chemin qui grimpe la colline.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "lacets",
     "src": 291,
     "zoom": [
-     70,
-     45
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Tu vois des plans inclinés partout : la rampe d'accès pour les fauteuils roulants, le toboggan, la passerelle d'un bateau ou le chemin qui grimpe la colline.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "rampe",
+    "src": 291,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -104,8 +101,13 @@
    "texte": "Une vis est un plan incliné enroulé autour d'une tige : son filet tourne comme une route de montagne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 291,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +141,6 @@
  "carte": 291,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-18"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les moments de la journée : in the morning (le matin), at lunchtime (à midi),",
+   "texte": "Les moments de la journée : in the morning (le matin), at lunchtime (à midi), in the afternoon (l'après-midi), in the evening (le soir).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,36 +35,13 @@
    }
   },
   {
-   "texte": "in the afternoon (l'après-midi), in the evening (le soir).",
+   "texte": "Pour raconter ses habitudes : I wake up at 7 o'clock. (je me réveille à 7 heures), I have breakfast. (je prends mon petit-déjeuner).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "in the afternoon",
-     "in the evening",
-     "s"
-    ]
-   }
-  },
-  {
-   "texte": "Pour raconter ses habitudes : I wake up at 7 o'clock. (je me réveille à 7 heures),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I wake up at 7 o'clock.",
-     "s"
-    ]
-   }
-  },
-  {
-   "texte": "I have breakfast. (je prends mon petit-déjeuner),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I have breakfast.",
-     "s"
+     "I wake up at 7 o'clock",
+     "I have breakfast"
     ]
    }
   },
@@ -74,31 +51,30 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I go to school.",
-     "I play basketball.",
-     "s"
+     "I go to school",
+     "I play basketball"
     ]
    }
   },
   {
-   "texte": "Pour parler de quelqu'un d'autre, on ajoute un s au verbe :",
+   "texte": "Pour parler de quelqu'un d'autre, on ajoute un s au verbe : He wakes up at 8 o'clock. (il se réveille à 8 heures), She goes to school. (elle va à l'école).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "s"
+     "He wakes up at 8 o'clock",
+     "She goes to school"
     ]
    }
   },
   {
-   "texte": "He wakes up at 8 o'clock. (il se réveille à 8 heures), She goes to school. (elle va à l'école).",
+   "texte": "Pour relier deux phrases : and (et), or (ou).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "s",
-     "He wakes up at 8 o'clock.",
-     "She goes to school."
+     "and",
+     "or"
     ]
    }
   },
@@ -106,8 +82,13 @@
    "texte": "En anglais, on dit in the morning pour le matin, mais at night pour la nuit !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 92,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,8 +110,8 @@
      "at lunchtime",
      "in the afternoon",
      "in the evening",
-     "I wake up at 7 o'clock.",
-     "I have breakfast."
+     "I wake up at 7 o'clock",
+     "I have breakfast"
     ]
    }
   }
@@ -141,5 +122,6 @@
  "carte": 92,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-02"
 }

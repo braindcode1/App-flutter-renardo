@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "On peut écrire en transformant une phrase modèle.",
+   "texte": "On peut écrire en transformant une phrase modèle. Le petit chat est dans la cour de la ferme.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,26 +35,14 @@
    }
   },
   {
-   "texte": "Le petit chat est dans la cour de la ferme.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "es",
-     "es"
-    ]
-   }
-  },
-  {
    "texte": "Avec les mots poules, grosses et maison, on écrit : Les grosses poules sont dans la cour de la maison.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "les",
-     "es",
-     "es",
-     "sont"
+    "type": "image",
+    "src": 110,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -64,10 +52,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "pluriel",
      "les",
-     "es",
-     "es"
+     "grosses",
+     "poules",
+     "sont"
     ]
    }
   },
@@ -75,12 +63,12 @@
    "texte": "Pour raconter dans l'ordre, on relie les phrases avec des mots comme D'abord…",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "les",
-     "es",
-     "es",
-     "D'abord"
+    "type": "mot",
+    "mot": "D'abord",
+    "src": 110,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -99,8 +87,13 @@
    "texte": "Les écrivains font des brouillons : ils écrivent une première fois, puis ils corrigent et améliorent.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 110,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,10 +113,9 @@
     "mots": [
      "transformant",
      "pluriel",
-     "les",
-     "es",
-     "sont",
-     "D'abord"
+     "D'abord",
+     "Puis",
+     "Enfin"
     ]
    }
   }
@@ -134,5 +126,6 @@
  "carte": 110,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-20"
 }

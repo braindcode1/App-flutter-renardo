@@ -10,36 +10,36 @@
  "accroche": "Dire non au harcèlement",
  "pages": [
   {
-   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée :",
+   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée : moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
    "dessin": {
     "type": "image",
     "src": 250
    }
   },
   {
-   "texte": "moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
+   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur. Le harcèlement est interdit par la loi.",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "harcèlement",
+     "interdit par la loi"
+    ]
+   }
+  },
+  {
+   "texte": "Si tu en es victime, parle à un adulte de confiance : un parent, ton enseignant.",
+   "dessin": {
+    "type": "mot",
+    "mot": "parle",
     "src": 250,
     "zoom": [
-     70,
+     30,
      45
     ]
    }
   },
   {
-   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur.",
-   "dessin": {
-    "type": "image",
-    "src": 250,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "En France, une journée nationale de lutte contre le",
+   "texte": "En France, une journée nationale de lutte contre le harcèlement à l'école a lieu chaque année en novembre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 250,
  "pays": "vu",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-11"
 }

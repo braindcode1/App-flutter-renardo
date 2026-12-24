@@ -58,72 +58,61 @@
    }
   },
   {
-   "texte": "Lis : « La chauve-souris géante d'Inde est frugivore. Elle se nourrit surtout de mangues,",
+   "texte": "Lis : « La chauve-souris géante d'Inde est frugivore. Elle se nourrit surtout de mangues, figues, goyaves et bananes. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "frugivore",
+    "src": 112,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La deuxième phrase donne un indice : elle mange des fruits. Et frugivore ressemble à fruit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "frugivore",
-     "fru",
-     "fru"
+     "fruits"
     ]
    }
   },
   {
-   "texte": "figues, goyaves et bananes. » La deuxième phrase donne un indice : elle mange des fruits.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "fruits",
-     "fru",
-     "fru"
-    ]
-   }
-  },
-  {
-   "texte": "Et frugivore ressemble à fruit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "frugivore",
-     "fru",
-     "fru"
-    ]
-   }
-  },
-  {
-   "texte": "Frugivore veut donc dire « qui mange des fruits ».",
+   "texte": "Frugivore veut donc dire « qui mange des fruits ». On peut vérifier dans le dictionnaire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "frugivore",
      "fruits",
-     "fru",
-     "fru"
+     "vérifier",
+     "dictionnaire"
     ]
    }
   },
   {
-   "texte": "Un animal qui mange de la viande est carnivore ; un animal",
+   "texte": "Un animal qui mange de la viande est carnivore.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 112,
     "zoom": [
      60,
      40
     ]
+   }
+  },
+  {
+   "texte": "Un animal qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -157,5 +146,6 @@
  "carte": 112,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-22"
 }

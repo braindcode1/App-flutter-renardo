@@ -38,9 +38,12 @@
    "texte": "Dans le Grand Nord, près du pôle Nord, l'hiver est très long et très froid, et la mer gèle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Grand Nord"
+    "type": "mot",
+    "mot": "Grand Nord",
+    "src": 305,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Les Inuits y vivent depuis très longtemps.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Inuits"
+    "type": "mot",
+    "mot": "Inuits",
+    "src": 305,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,9 +64,12 @@
    "texte": "Autrefois, ils chassaient le phoque et construisaient parfois des igloos en blocs de neige.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "igloos"
+    "type": "mot",
+    "mot": "igloos",
+    "src": 305,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -77,7 +86,7 @@
    }
   },
   {
-   "texte": "Dans le désert, comme le Sahara, il pleut très peu.",
+   "texte": "Dans le désert, comme le Sahara, il pleut très peu. Il fait très chaud le jour et froid la nuit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -88,10 +97,11 @@
    }
   },
   {
-   "texte": "Il fait très chaud le jour et froid la nuit.",
+   "texte": "Les habitants s'installent près des oasis, des lieux où il y a de l'eau et des palmiers.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "oasis",
     "src": 305,
     "zoom": [
      70,
@@ -100,11 +110,29 @@
    }
   },
   {
+   "texte": "Certains sont nomades : ils se déplacent avec leurs tentes et leurs dromadaires.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nomades",
+    "src": 305,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Le Sahara, en Afrique, est le plus grand désert chaud du monde.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 305,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +166,6 @@
  "carte": 305,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-01"
 }

@@ -17,21 +17,23 @@
    }
   },
   {
-   "texte": "Puis on écrit quelques phrases simples : I am in London. (je suis à Londres),",
+   "texte": "Puis on écrit quelques phrases simples : I am in London. (je suis à Londres), It's sunny. (il fait beau), I like the parks. (j'aime les parcs).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "I am in London."
+     "I am in London",
+     "It's sunny",
+     "I like the parks"
     ]
    }
   },
   {
-   "texte": "It's sunny. (il fait beau), I like the parks. (j'aime les parcs).",
+   "texte": "On termine par See you soon! (à bientôt !) ou Love, (bisous) et son prénom.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "It's sunny.",
-     "I like the parks."
+     "See you soon!",
+     "Love"
     ]
    }
   },
@@ -49,5 +51,6 @@
  "carte": 94,
  "pays": "ae",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-18"
 }

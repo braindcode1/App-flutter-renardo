@@ -38,12 +38,11 @@
    "texte": "Mais devant trois lettres, m, b et p, le n devient un m.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "image",
+    "src": 412,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,12 +50,11 @@
    "texte": "On écrit donc : chambre, tambour, lampe, ampoule ; emmener, temps ; timbre, grimper ; nombre, pompier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "image",
+    "src": 412,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -64,38 +62,23 @@
    "texte": "Le son ne change pas, c'est seulement l'écriture qui change.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "image",
+    "src": 412,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Avant d'écrire, regarde la lettre qui suit : est-ce un m, un b ou un p ?",
+   "texte": "Avant d'écrire, regarde la lettre qui suit : est-ce un m, un b ou un p ? Alors j'écris m. Il y a quelques exceptions.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
-    ]
-   }
-  },
-  {
-   "texte": "Alors j'écris m. Il y a quelques exceptions.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+     "est-ce un m",
+     "un b",
+     "un p"
     ]
    }
   },
@@ -103,28 +86,21 @@
    "texte": "La plus gourmande est bonbon : elle garde son n devant le b !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "mot",
+    "mot": "bonbon",
+    "src": 412,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois.",
+   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois. C'est un bon moyen de retenir ces trois lettres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "C'est un bon moyen de retenir ces trois lettres.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 412,
     "zoom": [
      60,
@@ -147,12 +123,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "n",
-     "m",
-     "b",
-     "p",
-     "am",
-     "em"
+     "lettre qui suit",
+     "bonbon"
     ]
    }
   }
@@ -163,5 +135,6 @@
  "carte": 412,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-16"
 }

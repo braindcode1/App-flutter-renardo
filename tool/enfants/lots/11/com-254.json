@@ -2,7 +2,7 @@
  "id": "com-254",
  "serie": "com",
  "genre": "jeu",
- "lecon": 581,
+ "lecon": 587,
  "matiere": "ia",
  "eleve": "zoe",
  "titre": "Le dé du rythme",
@@ -19,11 +19,12 @@
   {
    "texte": "Tape, frappe, écoute. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le dé du rythme",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 581,
+ "carte": 587,
  "pays": "cv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-11"
 }

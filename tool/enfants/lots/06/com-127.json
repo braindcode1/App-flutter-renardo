@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "Le 26 août 1789, pendant la Révolution,",
+   "texte": "Le 26 août 1789, pendant la Révolution, les députés adoptent la Déclaration des droits de l'homme et du citoyen.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "26 août 1789"
-    ]
-   }
-  },
-  {
-   "texte": "les députés adoptent la Déclaration des droits de l'homme et du citoyen.",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "26 août 1789",
     "src": 556,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes.",
+   "texte": "Elle affirme que les hommes naissent « libres et égaux en droits ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "libres et égaux en droits",
+    "src": 556,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes. En 1791, Olympe de Gouges a écrit une déclaration pour les réclamer.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 556,
  "pays": "mu",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-07"
 }

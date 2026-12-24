@@ -19,23 +19,27 @@
   {
    "texte": "Quand elle passe d'un état à un autre, c'est un changement d'état, et chacun a un nom.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "changement d'état"
+    "type": "mot",
+    "mot": "changement d'état",
+    "src": 517,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Du solide au liquide : c'est la fusion.",
+   "texte": "Du solide au liquide : c'est la fusion. Un glaçon fond. Du liquide au solide : c'est la solidification.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "fusion"
+     "fusion",
+     "solidification"
     ]
    }
   },
   {
-   "texte": "La cire, le beurre et le chocolat changent aussi d'état :",
+   "texte": "La cire, le beurre et le chocolat changent aussi d'état : ils fondent quand il fait chaud et durcissent quand il fait frais.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 517,
  "pays": "kg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-26"
 }

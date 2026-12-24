@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Évaporation : où va l'eau ?.",
+   "texte": "Aujourd'hui, je vous présente : Évaporation : où va l'eau ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,19 +35,7 @@
    }
   },
   {
-   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 226,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
+   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue : elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -61,9 +49,12 @@
    "texte": "C'est l'évaporation. Le linge mouillé sèche de la même façon.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "évaporation"
+    "type": "mot",
+    "mot": "évaporation",
+    "src": 226,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -79,38 +70,33 @@
    }
   },
   {
-   "texte": "L'évaporation sert aussi à séparer :",
+   "texte": "L'évaporation sert aussi à séparer : si on laisse de l'eau salée dans une assiette, l'eau s'évapore et le sel reste.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "évaporation"
-    ]
-   }
-  },
-  {
-   "texte": "si on laisse de l'eau salée dans une assiette, l'eau s'évapore et le sel reste.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "évaporation",
      "sel"
     ]
    }
   },
   {
-   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Dans les marais salants, on récolte ainsi le sel de la mer.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "sel",
+     "marais salants"
+    ]
    }
   },
   {
-   "texte": "et le vent font s'évaporer l'eau de mer, et on récolte le sel qui reste.",
+   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil et le vent font s'évaporer l'eau de mer, et on récolte le sel qui reste.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 226,
     "zoom": [
      60,
@@ -149,5 +135,6 @@
  "carte": 226,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-14"
 }

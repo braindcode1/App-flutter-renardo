@@ -19,11 +19,12 @@
   {
    "texte": "Une instruction à la fois. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La mission du robot",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 49,
  "pays": "fr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-23"
 }

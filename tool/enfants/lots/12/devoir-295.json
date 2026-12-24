@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "On écrit ensuite un cahier des charges : la liste de ce que l'objet doit faire",
+   "texte": "On écrit ensuite un cahier des charges : la liste de ce que l'objet doit faire et de ses contraintes (résister à la pluie, être solide, ne pas coûter cher).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cahier des charges"
-    ]
-   }
-  },
-  {
-   "texte": "et de ses contraintes (résister à la pluie, être solide, ne pas coûter cher).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "cahier des charges",
     "src": 295,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -62,7 +53,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "croquis"
+     "un dessin rapide",
+     "à main levée",
+     "avec des légendes",
+     "des mesures"
     ]
    }
   },
@@ -72,7 +66,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "matériaux"
+     "bois",
+     "carton",
+     "plastique recyclé"
     ]
    }
   },
@@ -80,35 +76,44 @@
    "texte": "Ensuite, on fabrique un prototype, un premier modèle pour essayer l'idée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "prototype"
+    "type": "mot",
+    "mot": "prototype",
+    "src": 295,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "On le teste : les graines tombent-elles bien ?",
+   "texte": "On le teste : les graines tombent-elles bien ? L'eau entre-t-elle ? Enfin, on l'améliore.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "teste"
+     "teste",
+     "améliore"
     ]
    }
   },
   {
-   "texte": "La bande auto-agrippante a été inventée par un ingénieur suisse, Georges de Mestral,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les ingénieurs recommencent souvent plusieurs fois : chaque erreur aide à trouver une meilleure solution.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 295,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "après avoir observé des fruits de bardane accrochés aux poils de son chien.",
+   "texte": "La bande auto-agrippante a été inventée par un ingénieur suisse, Georges de Mestral, après avoir observé des fruits de bardane accrochés aux poils de son chien.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 295,
     "zoom": [
      60,
@@ -147,5 +152,6 @@
  "carte": 295,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-22"
 }

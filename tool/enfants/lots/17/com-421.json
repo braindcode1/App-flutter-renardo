@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "On écrit ensuite un cahier des charges : la liste de ce que l'objet doit faire",
+   "texte": "On écrit ensuite un cahier des charges : la liste de ce que l'objet doit faire et de ses contraintes (résister à la pluie, être solide, ne pas coûter cher).",
+   "dessin": {
+    "type": "mot",
+    "mot": "cahier des charges",
+    "src": 295,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Puis on dessine un croquis : un dessin rapide, à main levée, avec des légendes et des mesures.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "cahier des charges"
+     "un dessin rapide",
+     "à main levée",
+     "avec des légendes",
+     "des mesures"
     ]
    }
   },
   {
-   "texte": "et de ses contraintes (résister à la pluie, être solide, ne pas coûter cher).",
-   "dessin": {
-    "type": "image",
-    "src": 295,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "La bande auto-agrippante a été inventée par un ingénieur suisse, Georges de Mestral,",
+   "texte": "La bande auto-agrippante a été inventée par un ingénieur suisse, Georges de Mestral, après avoir observé des fruits de bardane accrochés aux poils de son chien.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 295,
  "pays": "il",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-25"
 }

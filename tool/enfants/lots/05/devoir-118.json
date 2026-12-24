@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ;",
+   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare. Le sujet est le boulanger.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,20 +35,19 @@
    }
   },
   {
-   "texte": "le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
+   "texte": "Le pain complète le verbe : c'est un complément d'objet. Et « chaque matin » ?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "le boulanger",
+     "Chaque matin",
      "le pain",
-     "sujet",
-     "le boulanger"
+     "complément d'objet"
     ]
    }
   },
   {
-   "texte": "Et chaque matin ? On peut le déplacer (« Le boulanger prépare le pain chaque matin. »)",
+   "texte": "On peut le déplacer (« Le boulanger prépare le pain chaque matin. ») ou le supprimer (« Le boulanger prépare le pain. ») : la phrase garde son sens.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -56,20 +55,9 @@
      "Chaque matin",
      "le boulanger",
      "prépare",
-     "le pain"
-    ]
-   }
-  },
-  {
-   "texte": "ou le supprimer (« Le boulanger prépare le pain. ») : la phrase garde son sens.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "le boulanger",
-     "prépare",
      "le pain",
-     "prépare"
+     "déplacer",
+     "supprimer"
     ]
    }
   },
@@ -77,9 +65,12 @@
    "texte": "C'est un complément circonstanciel.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "complément circonstanciel"
+    "type": "mot",
+    "mot": "complément circonstanciel",
+    "src": 118,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,7 +83,7 @@
      "le boulanger",
      "prépare",
      "le pain",
-     "prépare"
+     "complément d'objet"
     ]
    }
   },
@@ -109,18 +100,11 @@
    }
   },
   {
-   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer :",
+   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer : « le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "« le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 118,
     "zoom": [
      60,
@@ -159,5 +143,6 @@
  "carte": 118,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-28"
 }

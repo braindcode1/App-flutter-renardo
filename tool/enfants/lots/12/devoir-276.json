@@ -49,29 +49,23 @@
    "texte": "Plus tard, Henri Matisse a découpé des formes dans des papiers peints à la gouache.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Henri Matisse"
+    "type": "mot",
+    "mot": "Henri Matisse",
+    "src": 276,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le street art, ou art urbain, est un art créé dans la rue :",
+   "texte": "Le street art, ou art urbain, est un art créé dans la rue : grandes fresques sur les murs, graffitis, mosaïques, affiches collées.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "street art",
-     "rue"
-    ]
-   }
-  },
-  {
-   "texte": "grandes fresques sur les murs, graffitis, mosaïques, affiches collées.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "rue",
      "fresques"
     ]
    }
@@ -80,35 +74,34 @@
    "texte": "Beaucoup d'artistes utilisent le pochoir : un carton découpé qui permet de peindre plusieurs fois la même forme.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pochoir"
+    "type": "mot",
+    "mot": "pochoir",
+    "src": 276,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Attention : on ne peint que sur des murs autorisés.",
+   "texte": "Attention : on ne peint que sur des murs autorisés. Aujourd'hui, des villes invitent des artistes à décorer leurs murs.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "autorisés"
+    "type": "mot",
+    "mot": "autorisés",
+    "src": 276,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "À la fin de sa vie, Henri Matisse, malade, créait surtout avec des ciseaux :",
+   "texte": "À la fin de sa vie, Henri Matisse, malade, créait surtout avec des ciseaux : il découpait des formes dans des papiers peints à la gouache.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il découpait des formes dans des papiers peints à la gouache.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 276,
     "zoom": [
      60,
@@ -147,5 +140,6 @@
  "carte": 276,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-03"
 }

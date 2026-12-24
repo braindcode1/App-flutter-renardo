@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "C'est une lettre muette. Dans petit, on n'entend pas le t.",
+   "texte": "C'est une lettre muette. Dans petit, on n'entend pas le t. Dans grand, on n'entend pas le d. Dans gros, on n'entend pas le s.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -43,72 +43,42 @@
      "n'entend pas",
      "lettre muette",
      "petit",
-     "t"
-    ]
-   }
-  },
-  {
-   "texte": "Dans grand, on n'entend pas le d.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "n'entend pas",
-     "t",
      "grand",
-     "d"
-    ]
-   }
-  },
-  {
-   "texte": "Dans gros, on n'entend pas le s.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "n'entend pas",
-     "t",
-     "d",
      "gros"
     ]
    }
   },
   {
-   "texte": "Comment la deviner ? Voici une astuce : cherche un mot de la même famille.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "t",
-     "d",
-     "s",
-     "même famille"
-    ]
-   }
-  },
-  {
-   "texte": "Petit, petite : j'entends le t !",
+   "texte": "Comment la deviner ? Voici une astuce : cherche un mot de la même famille. Petit, petite : j'entends le t !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "petit",
-     "t",
-     "d",
-     "s"
+     "même famille"
     ]
    }
   },
   {
-   "texte": "Grand, grande : j'entends le d !",
+   "texte": "Grand, grande : j'entends le d ! Dent, dentiste : j'entends le t ! L'astuce ne marche pas toujours.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "t",
      "grand",
-     "d",
-     "s"
+     "toujours"
+    ]
+   }
+  },
+  {
+   "texte": "Pour des mots comme souris ou toujours, il faut apprendre le mot par cœur et bien le regarder.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "souris",
+     "toujours",
+     "apprendre"
     ]
    }
   },
@@ -116,8 +86,13 @@
    "texte": "La lettre h est muette elle aussi : on l'écrit au début de hibou, mais on ne l'entend pas.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 408,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,9 +113,9 @@
      "n'entend pas",
      "lettre muette",
      "petit",
-     "t",
      "grand",
-     "d"
+     "gros",
+     "même famille"
     ]
    }
   }
@@ -151,5 +126,6 @@
  "carte": 408,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-12"
 }

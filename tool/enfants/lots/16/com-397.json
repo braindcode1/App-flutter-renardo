@@ -30,7 +30,16 @@
    }
   },
   {
-   "texte": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre :",
+   "texte": "Pour multiplier par 10, chaque chiffre prend une valeur dix fois plus grande : 3,45 × 10 = 34,5 ; × 100 = 345.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3,45 × 10 = 34,5"
+    ]
+   }
+  },
+  {
+   "texte": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre : 8,95 m pour le record du monde.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -43,5 +52,6 @@
  "carte": 169,
  "pays": "tm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-01"
 }

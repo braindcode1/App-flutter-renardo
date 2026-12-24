@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Mais à la maison, une IA peut t'aider à la revoir d'une autre façon :",
+   "texte": "Mais à la maison, une IA peut t'aider à la revoir d'une autre façon : avec une histoire, un exemple de la vie de tous les jours, ou une petite devinette.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,19 +47,19 @@
    }
   },
   {
-   "texte": "avec une histoire, un exemple de la vie de tous les jours, ou une petite devinette.",
+   "texte": "Attention : c'est toujours la leçon de ton cahier qui compte.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 15,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Attention : c'est toujours la leçon de ton cahier qui compte.",
+   "texte": "Si l'IA dit autre chose, c'est ton cahier qui a raison !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -71,23 +71,16 @@
    }
   },
   {
-   "texte": "Si l'IA dit autre chose, c'est ton cahier qui a raison !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 15,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
    "texte": "Chez Riko, une leçon suit toujours le même chemin : expliquer, montrer, faire, corriger, puis continuer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 15,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -116,5 +109,6 @@
  "carte": 15,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-15"
 }

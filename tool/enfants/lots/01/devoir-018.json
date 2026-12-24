@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Recopier une réponse de l'IA,",
+   "texte": "Recopier une réponse de l'IA, c'est comme demander à quelqu'un de faire ton sport à ta place : tu ne deviens pas plus fort !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,17 +35,7 @@
    }
   },
   {
-   "texte": "c'est comme demander à quelqu'un de faire ton sport à ta place : tu ne deviens pas plus fort !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ton"
-    ]
-   }
-  },
-  {
-   "texte": "L'IA peut t'aider à comprendre une consigne ou te donner un indice.",
+   "texte": "L'IA peut t'aider à comprendre une consigne ou te donner un indice. Mais la réponse, c'est toi qui la trouves.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -56,40 +46,23 @@
    }
   },
   {
-   "texte": "Mais la réponse, c'est toi qui la trouves.",
+   "texte": "Et ta maîtresse ou ton maître veut voir ton travail, même avec des erreurs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 18,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Et ta maîtresse ou ton maître veut voir ton travail, même avec des erreurs.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ton"
-    ]
-   }
-  },
-  {
-   "texte": "Chez Riko, on donne d'abord un petit indice, puis un plus grand,",
+   "texte": "Chez Riko, on donne d'abord un petit indice, puis un plus grand, avant de montrer la réponse : c'est comme ça qu'on apprend.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "avant de montrer la réponse : c'est comme ça qu'on apprend.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 18,
     "zoom": [
      60,
@@ -113,8 +86,7 @@
     "type": "mots",
     "mots": [
      "comprendre",
-     "indice",
-     "ton"
+     "indice"
     ]
    }
   }
@@ -125,5 +97,6 @@
  "carte": 18,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-18"
 }

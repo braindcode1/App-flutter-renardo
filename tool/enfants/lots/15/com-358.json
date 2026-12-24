@@ -10,28 +10,33 @@
  "accroche": "Les cinq sens",
  "pages": [
   {
-   "texte": "Ton corps a cinq sens pour découvrir le monde.",
+   "texte": "Ton corps a cinq sens pour découvrir le monde. La vue, avec les yeux : tu vois le ballon arriver.",
    "dessin": {
     "type": "image",
     "src": 343
    }
   },
   {
-   "texte": "La vue, avec les yeux : tu vois le ballon arriver.",
+   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet. L'odorat, avec le nez : tu sens l'herbe coupée du stade.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "vue"
+     "ouïe",
+     "odorat"
     ]
    }
   },
   {
-   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet.",
+   "texte": "Le goût, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ouïe"
-    ]
+    "type": "liste",
+    "lignes": [
+     "tu reconnais le sucré",
+     "le salé",
+     "l'acide",
+     "l'amer"
+    ],
+    "puces": true
    }
   },
   {
@@ -48,5 +53,6 @@
  "carte": 343,
  "pays": "lv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-24"
 }

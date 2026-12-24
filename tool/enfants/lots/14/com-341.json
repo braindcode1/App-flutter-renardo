@@ -10,35 +10,36 @@
  "accroche": "Couplet et refrain",
  "pages": [
   {
-   "texte": "Beaucoup de chansons sont construites comme une ronde.",
+   "texte": "Beaucoup de chansons sont construites comme une ronde. Le refrain est la partie qui revient : mêmes paroles, même musique.",
    "dessin": {
     "type": "image",
     "src": 603
    }
   },
   {
-   "texte": "Le refrain est la partie qui revient : mêmes paroles, même musique.",
+   "texte": "C'est souvent le morceau qu'on retient en premier ! Entre deux refrains, il y a les couplets.",
+   "dessin": {
+    "type": "mot",
+    "mot": "couplets",
+    "src": 603,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La musique des couplets se ressemble, mais les paroles changent : elles racontent l'histoire petit à petit.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "refrain",
-     "revient"
+     "couplets",
+     "paroles changent"
     ]
    }
   },
   {
-   "texte": "C'est souvent le morceau qu'on retient en premier !",
-   "dessin": {
-    "type": "image",
-    "src": 603,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Le vrai pont d'Avignon, le pont Saint-Bénézet,",
+   "texte": "Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 603,
  "pays": "vc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-07"
 }

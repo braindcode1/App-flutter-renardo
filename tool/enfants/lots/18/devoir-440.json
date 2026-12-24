@@ -35,19 +35,7 @@
    }
   },
   {
-   "texte": "Regarde une boîte de dix œufs.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 440,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "S'il y a 7 œufs, il reste 3 places vides, car 7 + 3 = 10.",
+   "texte": "Regarde une boîte de dix œufs. S'il y a 7 œufs, il reste 3 places vides, car 7 + 3 = 10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -57,17 +45,7 @@
    }
   },
   {
-   "texte": "Le double d'un nombre, c'est ce nombre ajouté à lui-même.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "double"
-    ]
-   }
-  },
-  {
-   "texte": "Le double de 6, c'est 6 + 6 = 12.",
+   "texte": "Le double d'un nombre, c'est ce nombre ajouté à lui-même. Le double de 6, c'est 6 + 6 = 12.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -77,19 +55,7 @@
    }
   },
   {
-   "texte": "Avec ces calculs connus, on va plus vite !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 440,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "Pour faire 8 + 5, je remplis d'abord la boîte : 8 + 2 = 10.",
+   "texte": "Avec ces calculs connus, on va plus vite ! Pour faire 8 + 5, je remplis d'abord la boîte : 8 + 2 = 10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -99,18 +65,35 @@
    }
   },
   {
-   "texte": "Cinq est un nombre spécial : il est son propre ami de 10, car 5 + 5 = 10.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Il reste 3 à ajouter : 10 + 3 = 13. Pour faire 6 + 7, je pense au double : 6 + 6 = 12, et encore 1, ça fait 13.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "calcul",
+    "etapes": [
+     "10 + 3 = 13",
+     "6 + 6 = 12"
+    ]
    }
   },
   {
-   "texte": "C'est donc aussi un double !",
+   "texte": "Plus tu connais ces paires par cœur, plus c'est facile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "par cœur",
+    "src": 440,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Cinq est un nombre spécial : il est son propre ami de 10, car 5 + 5 = 10. C'est donc aussi un double !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 440,
     "zoom": [
      60,
@@ -148,5 +131,6 @@
  "carte": 440,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-15"
 }

@@ -10,27 +10,33 @@
  "accroche": "Lire un article de presse",
  "pages": [
   {
-   "texte": "Un article de presse raconte un fait réel et récent.",
+   "texte": "Un article de presse raconte un fait réel et récent. Il est écrit par un ou une journaliste.",
    "dessin": {
     "type": "image",
     "src": 427
    }
   },
   {
-   "texte": "Il est écrit par un ou une journaliste.",
+   "texte": "En haut, le titre annonce le sujet. Juste dessous, un petit texte, le chapô, résume l'essentiel.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "journaliste"
+     "titre",
+     "chapô"
     ]
    }
   },
   {
-   "texte": "En haut, le titre annonce le sujet.",
+   "texte": "Une photo a souvent une légende. Pour comprendre, pose cinq questions : qui ?, quoi ?, où ?, quand ?, pourquoi ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "titre"
+     "photo",
+     "légende",
+     "qui ?",
+     "quoi ?",
+     "où ?",
+     "quand ?"
     ]
    }
   },
@@ -48,5 +54,6 @@
  "carte": 427,
  "pays": "gd",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-15"
 }

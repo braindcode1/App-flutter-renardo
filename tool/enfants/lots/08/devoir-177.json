@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour saluer en espagnol, on dit ¡Hola! (o-la) : bonjour ou salut.",
+   "texte": "Pour saluer en espagnol, on dit ¡Hola! (o-la) : bonjour ou salut. Attention, le h ne se prononce pas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,52 +35,24 @@
    }
   },
   {
-   "texte": "Attention, le h ne se prononce pas.",
+   "texte": "Le matin, on peut dire buenos días (boué-noss di-ass), l'après-midi buenas tardes (boué-nass tar-dèss) et le soir buenas noches (boué-nass no-tchèss).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "h ne se prononce pas"
-    ]
-   }
-  },
-  {
-   "texte": "Le matin, on peut dire buenos días (boué-noss di-ass),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "buenos días"
-    ]
-   }
-  },
-  {
-   "texte": "l'après-midi buenas tardes (boué-nass tar-dèss) et le soir buenas noches (boué-nass no-tchèss).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "buenos días",
      "buenas tardes",
      "buenas noches"
     ]
    }
   },
   {
-   "texte": "Pour demander si ça va, on dit ¿Qué tal? (ké tal).",
+   "texte": "Pour demander si ça va, on dit ¿Qué tal? (ké tal). On répond bien (biène) : ça va bien.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "¿Qué tal?"
-    ]
-   }
-  },
-  {
-   "texte": "On répond bien (biène) : ça va bien.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "¿Qué tal?",
      "bien"
     ]
    }
@@ -97,11 +69,42 @@
    }
   },
   {
+   "texte": "Pour être poli, on dit gracias (gra-siass) : merci.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gracias",
+    "src": 177,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Petite remarque : en espagnol, une phrase qui s'exclame commence par un ¡ à l'envers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¡ à l'envers",
+    "src": 177,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
    "texte": "L'espagnol est la langue officielle d'une vingtaine de pays, en Europe et surtout en Amérique.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 177,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +138,6 @@
  "carte": 177,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-26"
 }

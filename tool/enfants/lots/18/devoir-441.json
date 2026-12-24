@@ -72,9 +72,12 @@
    "texte": "Pour t'en souvenir, imagine un crocodile gourmand : sa bouche s'ouvre toujours vers le plus grand nombre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plus grand"
+    "type": "mot",
+    "mot": "plus grand",
+    "src": 441,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -82,9 +85,12 @@
    "texte": "Si le plus petit est écrit en premier, le crocodile se retourne, et le signe se lit « est plus petit que ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "signe"
+    "type": "mot",
+    "mot": "signe",
+    "src": 441,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -94,24 +100,30 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "plus grand",
-     "ordre croissant"
+     "25",
+     "48",
+     "52",
+     "63"
     ]
    }
   },
   {
-   "texte": "Le mot « croissant » veut dire « qui grandit ».",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Du plus grand au plus petit, c'est l'ordre décroissant.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "plus grand",
+     "ordre décroissant"
+    ]
    }
   },
   {
-   "texte": "C'est pour cela que l'ordre croissant va du plus petit au plus grand.",
+   "texte": "Le mot « croissant » veut dire « qui grandit ». C'est pour cela que l'ordre croissant va du plus petit au plus grand.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 441,
     "zoom": [
      60,
@@ -150,5 +162,6 @@
  "carte": 441,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-16"
 }

@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Une poulie est une petite roue qui tourne autour d'un axe.",
+   "texte": "Une poulie est une petite roue qui tourne autour d'un axe. Sur son bord, une rainure appelée gorge guide une corde.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 290
-   }
-  },
-  {
-   "texte": "Sur son bord, une rainure appelée gorge guide une corde.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "gorge"
-    ]
    }
   },
   {
@@ -64,8 +54,8 @@
     "type": "image",
     "src": 290,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -75,7 +65,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "poulie",
      "palan",
      "moins",
      "plus de corde"
@@ -83,24 +72,14 @@
    }
   },
   {
-   "texte": "On utilise des poulies pour remonter le seau d'un puits, hisser un drapeau,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "poulie"
-    ]
-   }
-  },
-  {
-   "texte": "lever une voile ou soulever de lourdes charges avec une grue.",
+   "texte": "On utilise des poulies pour remonter le seau d'un puits, hisser un drapeau, lever une voile ou soulever de lourdes charges avec une grue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 290,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
@@ -108,8 +87,13 @@
    "texte": "Les Romains utilisaient déjà des grues équipées de plusieurs poulies pour soulever de lourdes pierres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 290,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -143,5 +127,6 @@
  "carte": 290,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-17"
 }

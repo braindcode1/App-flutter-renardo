@@ -19,18 +19,24 @@
   {
    "texte": "D'abord, on peut réduire ses déchets : une gourde plutôt que des bouteilles en plastique.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réduire"
+    "type": "mot",
+    "mot": "réduire",
+    "src": 256,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "Ensuite, on réutilise : un pot de confiture vide devient une boîte à crayons.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réutilise"
+    "type": "mot",
+    "mot": "réutilise",
+    "src": 256,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -48,5 +54,6 @@
  "carte": 256,
  "pays": "ng",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-12"
 }

@@ -17,18 +17,7 @@
    }
   },
   {
-   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue :",
-   "dessin": {
-    "type": "image",
-    "src": 226,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
+   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue : elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -38,7 +27,19 @@
    }
   },
   {
-   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil",
+   "texte": "C'est l'évaporation. Le linge mouillé sèche de la même façon.",
+   "dessin": {
+    "type": "mot",
+    "mot": "évaporation",
+    "src": 226,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil et le vent font s'évaporer l'eau de mer, et on récolte le sel qui reste.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 226,
  "pays": "mk",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-21"
 }

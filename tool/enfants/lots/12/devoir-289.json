@@ -38,31 +38,25 @@
    "texte": "Quand une roue tourne, elle entraîne l'autre, qui tourne dans le sens inverse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sens inverse",
-     "un"
+    "type": "mot",
+    "mot": "sens inverse",
+    "src": 289,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La taille compte : si une petite roue de 10 dents entraîne une grande roue de 20 dents,",
+   "texte": "La taille compte : si une petite roue de 10 dents entraîne une grande roue de 20 dents, la petite fait 2 tours pendant que la grande n'en fait qu'un.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "un"
-    ]
-   }
-  },
-  {
-   "texte": "la petite fait 2 tours pendant que la grande n'en fait qu'un.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "2 tours",
-     "un"
+    "type": "mot",
+    "mot": "2 tours",
+    "src": 289,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -70,9 +64,12 @@
    "texte": "La grande roue tourne donc moins vite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "moins vite"
+    "type": "mot",
+    "mot": "moins vite",
+    "src": 289,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -80,9 +77,11 @@
    "texte": "Tu trouves des engrenages dans le batteur à œufs à manivelle, l'horloge, la boîte à musique ou le moulin à eau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "engrenage"
+    "type": "image",
+    "src": 289,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -92,25 +91,17 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
      "chaîne",
      "même sens"
     ]
    }
   },
   {
-   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce,",
+   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce, a plus de 2 000 ans et contient déjà des dizaines de roues dentées.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "a plus de 2 000 ans et contient déjà des dizaines de roues dentées.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 289,
     "zoom": [
      60,
@@ -137,8 +128,8 @@
      "roues dentées",
      "sens inverse",
      "2 tours",
-     "un",
-     "moins vite"
+     "moins vite",
+     "chaîne"
     ]
    }
   }
@@ -149,5 +140,6 @@
  "carte": 289,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-16"
 }

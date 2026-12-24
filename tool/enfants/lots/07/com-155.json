@@ -10,29 +10,29 @@
  "accroche": "D'où vient la lumière ?",
  "pages": [
   {
-   "texte": "Une source de lumière produit sa propre lumière : le Soleil,",
+   "texte": "Une source de lumière produit sa propre lumière : le Soleil, la flamme d'une bougie, une lampe allumée, une luciole.",
    "dessin": {
     "type": "image",
     "src": 322
    }
   },
   {
-   "texte": "la flamme d'une bougie, une lampe allumée, une luciole.",
+   "texte": "On l'appelle aussi source primaire. D'autres objets ne produisent pas de lumière : ils renvoient celle qu'ils reçoivent.",
    "dessin": {
-    "type": "image",
-    "src": 322,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "source primaire",
+     "renvoient"
     ]
    }
   },
   {
-   "texte": "On l'appelle aussi source primaire.",
+   "texte": "C'est le cas de la Lune, d'un miroir ou d'une feuille blanche. Ce sont des objets éclairés.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "source primaire"
+     "Lune",
+     "objets éclairés"
     ]
    }
   },
@@ -50,5 +50,6 @@
  "carte": 322,
  "pays": "gw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-04"
 }

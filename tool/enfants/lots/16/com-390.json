@@ -17,27 +17,30 @@
    }
   },
   {
-   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit,",
+   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit, le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
+   "dessin": {
+    "type": "mot",
+    "mot": "rôle",
+    "src": 247,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien coopérer, on écoute les idées des autres, on partage le matériel et on accepte les erreurs de chacun.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rôle"
+     "Coopérer",
+     "écoute",
+     "partage"
     ]
    }
   },
   {
-   "texte": "le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
-   "dessin": {
-    "type": "image",
-    "src": 247,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Certaines fourmis s'accrochent les unes aux autres",
+   "texte": "Certaines fourmis s'accrochent les unes aux autres pour former des ponts vivants et traverser un trou ensemble.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 247,
  "pays": "si",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-25"
 }

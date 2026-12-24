@@ -10,37 +10,38 @@
  "accroche": "What are you doing ?",
  "pages": [
   {
-   "texte": "Pour dire ce qui se passe en ce moment, il faut deux morceaux :",
+   "texte": "Pour dire ce qui se passe en ce moment, il faut deux morceaux : le verbe be (am, is, are) et un verbe avec -ing.",
    "dessin": {
     "type": "image",
     "src": 478
    }
   },
   {
-   "texte": "le verbe be (am, is, are) et un verbe avec -ing.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "be",
-     "am",
-     "is",
-     "are"
-    ]
-   }
-  },
-  {
-   "texte": "I am reading. (je suis en train de lire).",
+   "texte": "I am reading. (je suis en train de lire). She is playing. (elle joue). They are running. (ils courent).",
    "dessin": {
     "type": "mots",
     "mots": [
      "am",
      "is",
-     "I am reading."
+     "are",
+     "I am reading",
+     "She is playing",
+     "They are running"
     ]
    }
   },
   {
-   "texte": "Nous disons parking et camping en français, mais en anglais,",
+   "texte": "La question : What are you doing? (qu'es-tu en train de faire ?).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "are",
+     "What are you doing?"
+    ]
+   }
+  },
+  {
+   "texte": "Nous disons parking et camping en français, mais en anglais, ces lieux s'appellent a car park et a campsite !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -53,5 +54,6 @@
  "carte": 478,
  "pays": "ps",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-10"
 }

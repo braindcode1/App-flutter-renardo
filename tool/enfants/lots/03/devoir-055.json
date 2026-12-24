@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "La plupart des gens sont paysans :",
+   "texte": "La plupart des gens sont paysans : leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 55
-   }
-  },
-  {
-   "texte": "leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 55,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -52,10 +40,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "villes",
-     "marchés",
-     "foires",
-     "artisans"
+     "forgerons",
+     "cordonniers",
+     "tisserands"
     ]
    }
   },
@@ -71,19 +58,7 @@
    }
   },
   {
-   "texte": "Elle aide les pauvres, soigne les malades et enseigne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 55,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "Les moines vivent dans des abbayes, comme celle de Cluny.",
+   "texte": "Elle aide les pauvres, soigne les malades et enseigne. Les moines vivent dans des abbayes, comme celle de Cluny.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -94,11 +69,28 @@
    }
   },
   {
+   "texte": "On construit d'abord des églises romanes (murs épais, petites fenêtres), puis des cathédrales gothiques, très hautes et lumineuses, comme Notre-Dame de Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "romanes",
+     "gothiques",
+     "Notre-Dame de Paris"
+    ]
+   }
+  },
+  {
    "texte": "La dîme était une part des récoltes, environ un dixième, que les paysans donnaient à l'Église.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 55,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -132,5 +124,6 @@
  "carte": 55,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-24"
 }

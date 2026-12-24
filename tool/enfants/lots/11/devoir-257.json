@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "On les appelle « primaires » parce qu'on ne peut pas les fabriquer en mélangeant d'autres couleurs :",
+   "texte": "On les appelle « primaires » parce qu'on ne peut pas les fabriquer en mélangeant d'autres couleurs : il faut les avoir dans son pot de peinture.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,26 +47,14 @@
    }
   },
   {
-   "texte": "il faut les avoir dans son pot de peinture.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 257,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
    "texte": "Avec ces trois couleurs, on peut ensuite fabriquer beaucoup d'autres couleurs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 257,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -74,12 +62,13 @@
    "texte": "Regarde autour de toi : une fraise est rouge, un citron est jaune, le ciel d'été est bleu.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rouge",
-     "jaune",
-     "bleu"
-    ]
+    "type": "liste",
+    "lignes": [
+     "une fraise est rouge",
+     "un citron est jaune",
+     "le ciel d'été est bleu"
+    ],
+    "puces": true
    }
   },
   {
@@ -108,18 +97,11 @@
    }
   },
   {
-   "texte": "Sur un écran, ce ne sont pas les mêmes couleurs de base :",
+   "texte": "Sur un écran, ce ne sont pas les mêmes couleurs de base : la lumière fabrique toutes les couleurs avec du rouge, du vert et du bleu.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "la lumière fabrique toutes les couleurs avec du rouge, du vert et du bleu.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 257,
     "zoom": [
      60,
@@ -158,5 +140,6 @@
  "carte": 257,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-14"
 }

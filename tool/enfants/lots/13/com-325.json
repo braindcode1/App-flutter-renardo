@@ -27,7 +27,21 @@
    }
   },
   {
-   "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon,",
+   "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "se réunir à l'Assemblée",
+     "sur la colline de la Pnyx",
+     "pour voter les lois",
+     "décider de la paix",
+     "de la guerre"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +54,6 @@
  "carte": 76,
  "pays": "li",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-21"
 }

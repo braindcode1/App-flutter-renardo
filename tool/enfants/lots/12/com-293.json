@@ -2,7 +2,7 @@
  "id": "com-293",
  "serie": "com",
  "genre": "jeu",
- "lecon": 621,
+ "lecon": 627,
  "matiere": "ia",
  "eleve": "zoe",
  "titre": "Le memory des machines",
@@ -19,11 +19,12 @@
   {
    "texte": "Une machine, une aide. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le memory des machines",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 621,
+ "carte": 627,
  "pays": "ao",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-20"
 }

@@ -38,32 +38,25 @@
    "texte": "Les bons réflexes : tenir la rampe, marcher sans courir, ranger ses jouets.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "tenir la rampe",
+     "marcher sans courir",
      "ranger ses jouets"
-    ]
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "On ne grimpe jamais sur le rebord d'une fenêtre",
+   "texte": "On ne grimpe jamais sur le rebord d'une fenêtre ou sur la rambarde d'un balcon, et on ne pousse ni chaise ni meuble devant.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fenêtre"
-    ]
-   }
-  },
-  {
-   "texte": "ou sur la rambarde d'un balcon, et on ne pousse ni chaise ni meuble devant.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "fenêtre",
     "src": 375,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -85,8 +78,8 @@
     "type": "image",
     "src": 375,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -94,25 +87,21 @@
    "texte": "Si un verre se casse, tu ne ramasses pas les morceaux : tu restes à l'écart et tu appelles un adulte.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "appelles un adulte"
+    "type": "mot",
+    "mot": "appelles un adulte",
+    "src": 375,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Chez les enfants, les chutes sont les accidents les plus fréquents à la maison :",
+   "texte": "Chez les enfants, les chutes sont les accidents les plus fréquents à la maison : ranger et tenir la rampe suffit souvent à les éviter.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "ranger et tenir la rampe suffit souvent à les éviter.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 375,
     "zoom": [
      60,
@@ -151,5 +140,6 @@
  "carte": 375,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-10"
 }

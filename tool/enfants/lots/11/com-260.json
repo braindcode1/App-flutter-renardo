@@ -21,21 +21,27 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "conditions de vie"
+     "température",
+     "lumière",
+     "humidité",
+     "nourriture"
     ]
    }
   },
   {
    "texte": "Regarde un étang. Au printemps, l'eau se réchauffe : les grenouilles pondent, les roseaux poussent.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "printemps"
+    "type": "mot",
+    "mot": "printemps",
+    "src": 509,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Quand un étang gèle, la glace flotte en surface.",
+   "texte": "Quand un étang gèle, la glace flotte en surface. Dessous, l'eau reste liquide : c'est ainsi que les poissons passent l'hiver.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 509,
  "pays": "sb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-17"
 }

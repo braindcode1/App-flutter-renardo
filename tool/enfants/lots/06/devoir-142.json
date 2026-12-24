@@ -38,9 +38,12 @@
    "texte": "Pour vérifier qu'un angle est droit, on place l'équerre : son coin droit doit se coller parfaitement à l'angle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "équerre"
+    "type": "mot",
+    "mot": "équerre",
+    "src": 142,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -71,9 +74,12 @@
    "texte": "On peut fabriquer une équerre en pliant deux fois une feuille !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "équerre"
+    "type": "mot",
+    "mot": "équerre",
+    "src": 142,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -81,8 +87,13 @@
    "texte": "On raconte que les bâtisseurs de l'Égypte ancienne vérifiaient les angles droits avec une corde à 13 nœuds.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 142,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -113,5 +124,6 @@
  "carte": 142,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-22"
 }

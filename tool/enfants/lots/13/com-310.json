@@ -19,11 +19,12 @@
   {
    "texte": "Bon ou mauvais pour elle ? On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le petit jardinier",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 287,
  "pays": "lu",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-06"
 }

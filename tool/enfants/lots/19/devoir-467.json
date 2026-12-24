@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une recette pour 4 personnes demande 200 g de farine.",
+   "texte": "Une recette pour 4 personnes demande 200 g de farine. Nous serons 10. Comment passer de 4 à 10 ?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,28 +35,7 @@
    }
   },
   {
-   "texte": "Nous serons 10. Comment passer de 4 à 10 ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "10"
-    ]
-   }
-  },
-  {
-   "texte": "Je cherche d'abord pour 1 personne : c'est le retour à l'unité.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 personne",
-     "retour à l'unité"
-    ]
-   }
-  },
-  {
-   "texte": "200 ÷ 4 = 50 g par personne.",
+   "texte": "Je cherche d'abord pour 1 personne : c'est le retour à l'unité. 200 ÷ 4 = 50 g par personne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -76,38 +55,56 @@
    }
   },
   {
-   "texte": "Je range tout dans un tableau : une ligne pour les personnes (4,",
+   "texte": "Je range tout dans un tableau : une ligne pour les personnes (4, 1, 10), une ligne pour la farine en grammes (200, 50, 500).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "10",
      "tableau"
     ]
    }
   },
   {
-   "texte": "1, 10), une ligne pour la farine en grammes (200, 50, 500).",
+   "texte": "Même chose pour le lait : 30 cL pour 4, donc 30 ÷ 4 = 7,5 cL pour une personne et 75 cL pour 10.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "10"
+    "type": "calcul",
+    "etapes": [
+     "30 ÷ 4 = 7,5"
     ]
    }
   },
   {
-   "texte": "Au magasin, l'étiquette indique souvent le prix au kilo ou au litre :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le « prix au kilo » est aussi un retour à l'unité. Si 3 kg de pommes coûtent 6 €, un kilo coûte 2 €, donc 7 kg coûtent 14 €.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "retour à l'unité",
+     "prix au kilo"
+    ]
    }
   },
   {
-   "texte": "il permet de comparer deux paquets de tailles différentes.",
+   "texte": "Avant tout, je vérifie que la situation est bien proportionnelle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "proportionnelle",
+    "src": 467,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au magasin, l'étiquette indique souvent le prix au kilo ou au litre : il permet de comparer deux paquets de tailles différentes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 467,
     "zoom": [
      60,
@@ -131,11 +128,11 @@
     "type": "mots",
     "mots": [
      "4 personnes",
-     "10",
      "1 personne",
      "retour à l'unité",
      "50 g",
-     "500 g"
+     "500 g",
+     "tableau"
     ]
    }
   }
@@ -146,5 +143,6 @@
  "carte": 467,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-11"
 }

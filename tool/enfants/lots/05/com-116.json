@@ -10,33 +10,38 @@
  "accroche": "Ulysse et le Minotaure",
  "pages": [
   {
-   "texte": "Attention, ce sont deux héros différents !",
+   "texte": "Attention, ce sont deux héros différents ! Ulysse est le roi rusé de l'île d'Ithaque.",
    "dessin": {
     "type": "image",
     "src": 403
    }
   },
   {
-   "texte": "Ulysse est le roi rusé de l'île d'Ithaque.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ulysse",
-     "Ithaque"
-    ]
-   }
-  },
-  {
    "texte": "Après la guerre de Troie, il met dix ans à rentrer chez lui.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dix ans"
+    "type": "mot",
+    "mot": "dix ans",
+    "src": 403,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le mot « odyssée » désigne aujourd'hui un long voyage plein d'aventures :",
+   "texte": "Un poème très ancien, l'Odyssée, attribué à Homère, raconte son voyage.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Odyssée",
+    "src": 403,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « odyssée » désigne aujourd'hui un long voyage plein d'aventures : il vient du poème qui raconte le retour d'Ulysse.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +54,6 @@
  "carte": 403,
  "pays": "sc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-26"
 }

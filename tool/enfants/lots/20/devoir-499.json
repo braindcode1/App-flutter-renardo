@@ -35,41 +35,25 @@
    }
   },
   {
-   "texte": "Prenons la mare. Le milieu, c'est ce qui n'est pas vivant : l'eau, la lumière, la température, la vase.",
+   "texte": "Prenons la mare. Le milieu, c'est ce qui n'est pas vivant : l'eau, la lumière, la température, la vase. Les habitants se répartissent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "milieu"
+     "l'eau",
+     "la lumière",
+     "la température",
+     "la vase"
     ]
    }
   },
   {
-   "texte": "Les habitants se répartissent.",
+   "texte": "Au bord, il y a les roseaux. À la surface, les nénuphars et les gerris, des insectes qui glissent sur l'eau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "habitants"
-    ]
-   }
-  },
-  {
-   "texte": "Au bord, il y a les roseaux.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "roseaux"
-    ]
-   }
-  },
-  {
-   "texte": "À la surface, les nénuphars et les gerris, des insectes qui glissent sur l'eau.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "roseaux",
      "gerris"
     ]
    }
@@ -78,9 +62,12 @@
    "texte": "Dans l'eau, les têtards et les larves de libellules.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "libellules"
+    "type": "mot",
+    "mot": "libellules",
+    "src": 499,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -88,9 +75,37 @@
    "texte": "Tous sont liés. La grenouille mange des insectes : c'est une relation de nourriture.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "nourriture",
+    "src": 499,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La libellule se pose sur le roseau : il lui sert de support. Les plantes sous l'eau donnent de l'oxygène et des cachettes.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "nourriture"
+     "support",
+     "oxygène",
+     "cachettes"
+    ]
+   }
+  },
+  {
+   "texte": "Si l'on change une chose, par exemple si la mare sèche trop tôt, tout l'écosystème est touché.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écosystème",
+    "src": 499,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -98,20 +113,21 @@
    "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 499,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Selon l'espèce, cela dure de quelques mois à plusieurs années !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 499,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -145,5 +161,6 @@
  "carte": 499,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-13"
 }

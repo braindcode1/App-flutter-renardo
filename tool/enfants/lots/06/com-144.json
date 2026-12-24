@@ -10,14 +10,38 @@
  "accroche": "Los días de la semana",
  "pages": [
   {
-   "texte": "En espagnol, la semaine compte sept jours.",
+   "texte": "En espagnol, la semaine compte sept jours. Écoute et répète : lunes (lou-nèss), lundi. Martes (mar-tèss), mardi.",
    "dessin": {
     "type": "image",
     "src": 187
    }
   },
   {
-   "texte": "Plusieurs jours espagnols viennent des noms des astres :",
+   "texte": "Miércoles (mi-èr-co-lèss), mercredi. Jueves (khoué-bèss), jeudi. Viernes (bi-èr-nèss), vendredi. Sábado (sa-ba-do), samedi.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "miércoles",
+     "jueves",
+     "viernes",
+     "sábado"
+    ]
+   }
+  },
+  {
+   "texte": "Domingo (do-min-go), dimanche.",
+   "dessin": {
+    "type": "mot",
+    "mot": "domingo",
+    "src": 187,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Plusieurs jours espagnols viennent des noms des astres : lunes vient de la Lune, martes de la planète Mars et viernes de la planète Vénus.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -30,5 +54,6 @@
  "carte": 187,
  "pays": "me",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-24"
 }

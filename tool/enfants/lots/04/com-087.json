@@ -10,33 +10,34 @@
  "accroche": "Lire un paysage",
  "pages": [
   {
-   "texte": "Un géologue regarde un paysage comme un enquêteur.",
+   "texte": "Un géologue regarde un paysage comme un enquêteur. Premier indice, le relief : la forme du terrain.",
    "dessin": {
     "type": "image",
     "src": 542
    }
   },
   {
-   "texte": "Premier indice, le relief : la forme du terrain.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "relief"
-    ]
-   }
-  },
-  {
-   "texte": "Une vallée est souvent creusée par une rivière.",
+   "texte": "Une vallée est souvent creusée par une rivière. Deuxième indice, les roches.",
    "dessin": {
     "type": "mots",
     "mots": [
      "vallée",
-     "vent"
+     "roches"
     ]
    }
   },
   {
-   "texte": "Beaucoup de galets sont ronds parce que l'eau les a roulés",
+   "texte": "On les voit bien là où le sol est à nu, comme sur une falaise : c'est un affleurement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "falaise",
+     "affleurement"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de galets sont ronds parce que l'eau les a roulés et frottés les uns contre les autres pendant très longtemps.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +50,6 @@
  "carte": 542,
  "pays": "iq",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-28"
 }

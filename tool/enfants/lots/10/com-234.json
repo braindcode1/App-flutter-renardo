@@ -19,23 +19,29 @@
   {
    "texte": "Elles sont mangées et transformées par les décomposeurs.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "décomposeurs"
+    "type": "mot",
+    "mot": "décomposeurs",
+    "src": 508,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "D'abord, de petits animaux, comme les cloportes et les vers de terre, découpent les feuilles en miettes.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "découpent"
+    "type": "mot",
+    "mot": "découpent",
+    "src": 508,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le champignon que tu vois en forêt n'est qu'une partie de l'être vivant :",
+   "texte": "Le champignon que tu vois en forêt n'est qu'une partie de l'être vivant : dans le sol, il a de longs filaments très fins, le mycélium.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 508,
  "pays": "tz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-22"
 }

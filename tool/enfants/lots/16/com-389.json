@@ -19,15 +19,29 @@
   {
    "texte": "Quand une roue tourne, elle entraîne l'autre, qui tourne dans le sens inverse.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sens inverse",
-     "un"
+    "type": "mot",
+    "mot": "sens inverse",
+    "src": 289,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce,",
+   "texte": "La taille compte : si une petite roue de 10 dents entraîne une grande roue de 20 dents, la petite fait 2 tours pendant que la grande n'en fait qu'un.",
+   "dessin": {
+    "type": "mot",
+    "mot": "2 tours",
+    "src": 289,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce, a plus de 2 000 ans et contient déjà des dizaines de roues dentées.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +54,6 @@
  "carte": 289,
  "pays": "sm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-24"
 }

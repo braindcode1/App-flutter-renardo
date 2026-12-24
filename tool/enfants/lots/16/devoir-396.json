@@ -57,22 +57,13 @@
    }
   },
   {
-   "texte": "Au Maghreb, le couscous est fait de semoule de blé.",
+   "texte": "Au Maghreb, le couscous est fait de semoule de blé. En Italie, la pizza est née à Naples.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Maghreb",
-     "couscous"
-    ]
-   }
-  },
-  {
-   "texte": "En Italie, la pizza est née à Naples.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "couscous",
      "Italie"
     ]
    }
@@ -84,8 +75,8 @@
     "type": "image",
     "src": 396,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -93,25 +84,47 @@
    "texte": "Les épices donnent du goût : le cumin et le curcuma sont très utilisés en Inde.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "épices"
+    "type": "mot",
+    "mot": "épices",
+    "src": 396,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le repas gastronomique des Français est inscrit depuis 2010",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Goûter un plat d'ailleurs, c'est découvrir une autre culture.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "culture",
+    "src": 396,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+   "texte": "Avant de goûter, on pense toujours aux allergies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "allergies",
+    "src": 396,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le repas gastronomique des Français est inscrit depuis 2010 au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 396,
     "zoom": [
      60,
@@ -150,5 +163,6 @@
  "carte": 396,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-31"
 }

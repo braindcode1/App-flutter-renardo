@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "L'espagnol se dit el español (el es-pa-gnol).",
+   "texte": "L'espagnol se dit el español (el es-pa-gnol). C'est la langue officielle d'une vingtaine de pays.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 192
-   }
-  },
-  {
-   "texte": "C'est la langue officielle d'une vingtaine de pays.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "une vingtaine de pays"
-    ]
    }
   },
   {
@@ -56,21 +46,12 @@
    }
   },
   {
-   "texte": "En Amérique, il y a México (mé-khi-co), le Mexique, mais aussi Cuba,",
+   "texte": "En Amérique, il y a México (mé-khi-co), le Mexique, mais aussi Cuba, la Colombie, le Pérou, le Chili ou l'Argentina (ar-khèn-ti-na), l'Argentine.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "México"
-    ]
-   }
-  },
-  {
-   "texte": "la Colombie, le Pérou, le Chili ou l'Argentina (ar-khèn-ti-na), l'Argentine.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "México",
      "Argentina"
     ]
    }
@@ -87,14 +68,26 @@
    }
   },
   {
-   "texte": "En Afrique, on parle aussi espagnol en Guinée équatoriale.",
+   "texte": "En Afrique, on parle aussi espagnol en Guinée équatoriale. Attention : au Brésil, on parle portugais !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "Brésil",
+     "portugais"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire d'où tu viens : Soy de Francia (soï dé fran-ssia), « je suis de France ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Soy de Francia",
     "src": 192,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -102,8 +95,13 @@
    "texte": "Le Mexique est le pays qui compte le plus d'habitants parlant espagnol, bien plus que l'Espagne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 192,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +135,6 @@
  "carte": 192,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-11"
 }

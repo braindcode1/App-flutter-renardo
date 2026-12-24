@@ -55,17 +55,7 @@
    }
   },
   {
-   "texte": "Attention à ne pas confondre avec « 3 de plus » !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "3 de plus"
-    ]
-   }
-  },
-  {
-   "texte": "Une tour qui a 3 cubes de plus que la petite en a seulement 6 + 3 = 9.",
+   "texte": "Attention à ne pas confondre avec « 3 de plus » ! Une tour qui a 3 cubes de plus que la petite en a seulement 6 + 3 = 9.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -78,25 +68,55 @@
    "texte": "Le petit mot « fois » change tout.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "fois",
+    "src": 451,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Méfie-toi aussi des phrases à l'envers : « Lila a 24 images. Elle en a trois fois plus que Tom. » C'est Lila qui en a le plus.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
+     "trois fois plus",
      "fois"
     ]
    }
   },
   {
-   "texte": "Pour « deux fois plus », on dit aussi « le double ».",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Tom en a donc trois fois moins : 24 ÷ 3 = 8.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 3 = 8"
+    ]
    }
   },
   {
-   "texte": "Pour « trois fois plus », on dit « le triple ».",
+   "texte": "Pour ne pas te tromper, dessine une petite barre et une barre faite de 3 petites barres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3 petites barres",
+    "src": 451,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour « deux fois plus », on dit aussi « le double ». Pour « trois fois plus », on dit « le triple ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 451,
     "zoom": [
      60,
@@ -135,5 +155,6 @@
  "carte": 451,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-26"
 }

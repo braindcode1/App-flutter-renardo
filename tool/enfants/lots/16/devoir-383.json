@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Beaucoup de jeux sont dits gratuits, mais ils proposent des achats intégrés :",
+   "texte": "Beaucoup de jeux sont dits gratuits, mais ils proposent des achats intégrés : un costume, une vie en plus, un niveau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 383
-   }
-  },
-  {
-   "texte": "un costume, une vie en plus, un niveau.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 383,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -52,7 +40,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "monnaie virtuelle"
+     "pièces",
+     "gemmes",
+     "diamants"
     ]
    }
   },
@@ -60,9 +50,12 @@
    "texte": "Attention : ces pièces s'achètent avec de vrais euros.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vrais euros"
+    "type": "mot",
+    "mot": "vrais euros",
+    "src": 383,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -73,8 +66,8 @@
     "type": "image",
     "src": 383,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -82,14 +75,29 @@
    "texte": "Certains jeux vendent des boîtes surprises : on paie sans savoir ce qu'on va recevoir, c'est le hasard.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "boîtes surprises"
+    "type": "mot",
+    "mot": "boîtes surprises",
+    "src": 383,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
    "texte": "Sur Internet, la règle d'or est simple : jamais d'achat sans un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 383,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ne donne jamais de mot de passe, de numéro de carte ni d'adresse.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -101,18 +109,24 @@
    }
   },
   {
-   "texte": "En France, pour la plupart des achats faits sur Internet,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Et si un message dit « Vite, plus que 2 minutes ! », c'est une astuce pour te presser : prends ton temps.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Vite, plus que 2 minutes !",
+    "src": 383,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
-   "texte": "on dispose de 14 jours pour changer d'avis : c'est le droit de rétractation.",
+   "texte": "En France, pour la plupart des achats faits sur Internet, on dispose de 14 jours pour changer d'avis : c'est le droit de rétractation.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 383,
     "zoom": [
      60,
@@ -150,5 +164,6 @@
  "carte": 383,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-18"
 }

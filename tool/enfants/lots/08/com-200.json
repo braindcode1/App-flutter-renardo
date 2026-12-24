@@ -17,28 +17,33 @@
    }
   },
   {
-   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes",
+   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "synonymes"
-    ]
-   }
-  },
-  {
-   "texte": "ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "généraux",
+    "type": "liste",
+    "lignes": [
      "le lion",
      "le félin",
-     "le carnivore"
+     "le carnivore",
+     "le roi de la savane"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin. On prépare ses idées sur un brouillon.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "d'abord",
+     "ensuite",
+     "alors",
+     "parce que",
+     "enfin"
     ]
    }
   },
   {
-   "texte": "Un même mot peut avoir un sens propre et un sens figuré :",
+   "texte": "Un même mot peut avoir un sens propre et un sens figuré : on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +56,6 @@
  "carte": 115,
  "pays": "se",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-19"
 }

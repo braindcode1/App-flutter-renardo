@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Une tablette de chocolat a 8 carrés égaux.",
+   "texte": "Une tablette de chocolat a 8 carrés égaux. Chaque carré, c'est un huitième de la tablette : 1/8.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 450
-   }
-  },
-  {
-   "texte": "Chaque carré, c'est un huitième de la tablette : 1/8.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "un huitième"
-    ]
    }
   },
   {
@@ -69,47 +59,71 @@
    "texte": "Le dénominateur, le nombre du bas, ne change pas : ce sont toujours des huitièmes !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dénominateur"
-    ]
-   }
-  },
-  {
-   "texte": "C'est comme 3 pommes + 2 pommes = 5 pommes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "dénominateur",
     "src": 450,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Pour enlever, c'est pareil : 7/8 - 4/8 = 3/8.",
+   "texte": "C'est comme 3 pommes + 2 pommes = 5 pommes. Pour enlever, c'est pareil : 7/8 - 4/8 = 3/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3/8",
+    "src": 450,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer deux fractions de même dénominateur, je regarde le haut : 5/8 > 3/8.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "5/8",
+     "dénominateur",
+     "3/8",
+     "comparer"
+    ]
+   }
+  },
+  {
+   "texte": "Et la tablette entière ? Ce sont les 8 carrés : 8/8 = 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "8/8 = 1",
+    "src": 450,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "S'il reste 3/8 de la tablette, on en a mangé 5/8, car 5/8 + 3/8 = 8/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5/8",
      "3/8"
     ]
    }
   },
   {
-   "texte": "Le mot « numérateur » vient de « nombre » : il compte les parts.",
+   "texte": "Le mot « numérateur » vient de « nombre » : il compte les parts. Le dénominateur, lui, donne leur nom.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Le dénominateur, lui, donne leur nom.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 450,
     "zoom": [
      60,
@@ -148,5 +162,6 @@
  "carte": 450,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-25"
 }

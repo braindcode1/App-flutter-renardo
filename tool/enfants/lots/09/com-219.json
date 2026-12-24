@@ -2,7 +2,7 @@
  "id": "com-219",
  "serie": "com",
  "genre": "jeu",
- "lecon": 609,
+ "lecon": 615,
  "matiere": "ia",
  "eleve": "lucia",
  "titre": "Le théâtre des émotions",
@@ -19,11 +19,12 @@
   {
    "texte": "Joue ce que tu ressens. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le théâtre des émotions",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 609,
+ "carte": 615,
  "pays": "dm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-07"
 }

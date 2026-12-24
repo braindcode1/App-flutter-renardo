@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "La cause principale : les gaz à effet de serre rejetés par nos activités,",
+   "texte": "La cause principale : les gaz à effet de serre rejetés par nos activités, surtout quand on brûle du charbon, du pétrole et du gaz.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "gaz à effet de serre"
-    ]
-   }
-  },
-  {
-   "texte": "surtout quand on brûle du charbon, du pétrole et du gaz.",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "gaz à effet de serre",
     "src": 539,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Un arbre rafraîchit de deux façons : il fait de l'ombre,",
+   "texte": "Les effets se voient déjà : plus de canicules, glaciers qui fondent, mer qui monte. Il faut agir de deux façons.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "plus de canicules",
+     "glaciers qui fondent",
+     "mer qui monte"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un arbre rafraîchit de deux façons : il fait de l'ombre, et ses feuilles rejettent de la vapeur d'eau dans l'air.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 539,
  "pays": "be",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-07"
 }

@@ -38,30 +38,23 @@
    "texte": "« 2 € 50 c » se lit « deux euros cinquante ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "euros"
+    "type": "mot",
+    "mot": "euros",
+    "src": 379,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Pour comparer, on regarde d'abord les euros : 3 € 20 c,",
+   "texte": "Pour comparer, on regarde d'abord les euros : 3 € 20 c, c'est plus cher que 2 € 90 c, car 3 euros, c'est plus que 2 euros.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "euros",
      "comparer"
-    ]
-   }
-  },
-  {
-   "texte": "c'est plus cher que 2 € 90 c, car 3 euros, c'est plus que 2 euros.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "euros"
     ]
    }
   },
@@ -78,24 +71,28 @@
    }
   },
   {
-   "texte": "Attention à la quantité ! Le hérisson vend un sachet de 2 pommes",
+   "texte": "Attention à la quantité ! Le hérisson vend un sachet de 2 pommes pour 1 € ; le blaireau vend un sachet de 4 pommes pour 3 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "quantité"
+    "type": "mot",
+    "mot": "quantité",
+    "src": 379,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "pour 1 € ; le blaireau vend un sachet de 4 pommes pour 3 €.",
+   "texte": "Avec deux sachets du hérisson, j'ai 4 pommes pour 2 €. C'est moins cher que chez le blaireau !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "moins cher",
     "src": 379,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -103,8 +100,13 @@
    "texte": "Il existe huit pièces en euros : 1, 2, 5, 10, 20 et 50 centimes, puis 1 euro et 2 euros.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 379,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +140,6 @@
  "carte": 379,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-14"
 }

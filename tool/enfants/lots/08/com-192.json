@@ -19,14 +19,30 @@
   {
    "texte": "C'est le signal d'une pause.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pause"
+    "type": "mot",
+    "mot": "pause",
+    "src": 361,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Les dauphins dorment avec une seule moitié de leur cerveau à la fois :",
+   "texte": "Une vraie pause, ce sont quelques minutes pour bouger (t'étirer, sauter sur place), boire de l'eau, regarder par la fenêtre ou respirer lentement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pause",
+     "vraie pause",
+     "bouger",
+     "boire de l'eau",
+     "respirer"
+    ]
+   }
+  },
+  {
+   "texte": "Les dauphins dorment avec une seule moitié de leur cerveau à la fois : l'autre moitié reste éveillée pour qu'ils pensent à remonter respirer à la surface.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +55,6 @@
  "carte": 361,
  "pays": "kw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-11"
 }

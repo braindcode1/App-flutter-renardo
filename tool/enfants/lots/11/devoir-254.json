@@ -47,24 +47,15 @@
    }
   },
   {
-   "texte": "Ensuite, j'alerte un adulte ou j'appelle les secours.",
+   "texte": "Ensuite, j'alerte un adulte ou j'appelle les secours. Le 112 est le numéro d'urgence européen : il est gratuit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "alerte",
-     "secours"
-    ]
-   }
-  },
-  {
-   "texte": "Le 112 est le numéro d'urgence européen : il est gratuit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "112",
-     "gratuit"
+     "gratuit",
+     "secours"
     ]
    }
   },
@@ -81,26 +72,27 @@
    }
   },
   {
-   "texte": "Au téléphone, je dis qui je suis, où je suis et ce qui s'est passé.",
+   "texte": "Au téléphone, je dis qui je suis, où je suis et ce qui s'est passé. Je ne raccroche que lorsqu'on me le dit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 254,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Je ne raccroche que lorsqu'on me le dit.",
+   "texte": "Enfin, je secours : je ne déplace pas la victime, je lui parle, je la couvre pour qu'elle n'ait pas froid et j'attends les secours avec elle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "secours",
     "src": 254,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -108,8 +100,13 @@
    "texte": "Le 112 fonctionne dans tous les pays de l'Union européenne, et l'appel est gratuit.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 254,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -143,5 +140,6 @@
  "carte": 254,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-11"
 }

@@ -19,12 +19,13 @@
   {
    "texte": "Alors, on élit des représentants : ils parlent et décident en notre nom, pour une durée limitée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "élit des représentants",
-     "en notre nom",
-     "durée limitée"
-    ]
+    "type": "liste",
+    "lignes": [
+     "ils parlent",
+     "décident en notre nom",
+     "pour une durée limitée"
+    ],
+    "puces": true
    }
   },
   {
@@ -38,7 +39,7 @@
    }
   },
   {
-   "texte": "Le Parlement européen compte 720 députés depuis 2024, dont 81 élus en France.",
+   "texte": "Le Parlement européen compte 720 députés depuis 2024, dont 81 élus en France. Ils sont élus pour cinq ans.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 559,
  "pays": "ba",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-02"
 }

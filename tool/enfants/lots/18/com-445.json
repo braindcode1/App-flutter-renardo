@@ -21,21 +21,25 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "milieu"
+     "l'eau",
+     "la lumière",
+     "la température",
+     "la vase"
     ]
    }
   },
   {
-   "texte": "Les habitants se répartissent.",
+   "texte": "Les habitants se répartissent. Au bord, il y a les roseaux.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "habitants"
+     "habitants",
+     "roseaux"
     ]
    }
   },
   {
-   "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve.",
+   "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve. Selon l'espèce, cela dure de quelques mois à plusieurs années !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 499,
  "pays": "kp",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-20"
 }

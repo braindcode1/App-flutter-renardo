@@ -10,32 +10,36 @@
  "accroche": "Je prépare mon entrée en 6e",
  "pages": [
   {
-   "texte": "En sixième, tu entres au collège.",
+   "texte": "En sixième, tu entres au collège. Qu'est-ce qui change ? Tu as plusieurs professeurs, un par matière ou presque.",
    "dessin": {
     "type": "image",
     "src": 588
    }
   },
   {
-   "texte": "Qu'est-ce qui change ? Tu as plusieurs professeurs, un par matière ou presque.",
+   "texte": "Tu changes souvent de salle. Ton emploi du temps n'est pas le même chaque jour.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "plusieurs professeurs"
+     "salle",
+     "emploi du temps"
     ]
    }
   },
   {
-   "texte": "Tu changes souvent de salle.",
+   "texte": "Des adultes sont là pour t'aider : le professeur principal suit ta classe.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "salle"
+    "type": "mot",
+    "mot": "professeur principal",
+    "src": 588,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "La sixième appartient au même cycle que le CM1 et le CM2 : le cycle 3.",
+   "texte": "La sixième appartient au même cycle que le CM1 et le CM2 : le cycle 3. On continue ce qu'on a commencé à l'école.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 588,
  "pays": "cm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-15"
 }

@@ -10,14 +10,7 @@
  "accroche": "Masse et volume selon le matériau",
  "pages": [
   {
-   "texte": "Voici trois cubes identiques de 2 cm d'arête.",
-   "dessin": {
-    "type": "image",
-    "src": 521
-   }
-  },
-  {
-   "texte": "Ils ont le même volume : 2 × 2 × 2 = 8 cm³.",
+   "texte": "Voici trois cubes identiques de 2 cm d'arête. Ils ont le même volume : 2 × 2 × 2 = 8 cm³.",
    "dessin": {
     "type": "calcul",
     "etapes": [
@@ -28,14 +21,28 @@
   {
    "texte": "Mais leur masse est très différente !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "masse"
+    "type": "mot",
+    "mot": "masse",
+    "src": 521,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "« Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre !",
+   "texte": "Le cube en fer pèse environ 63 g, celui en pin, un bois léger, environ 4 g, et celui en liège environ 2 g.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fer",
+     "pin",
+     "liège"
+    ]
+   }
+  },
+  {
+   "texte": "« Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre ! Mais les plumes prennent beaucoup plus de place.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +55,6 @@
  "carte": 521,
  "pays": "sc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-07"
 }

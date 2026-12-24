@@ -35,28 +35,15 @@
    }
   },
   {
-   "texte": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet,",
+   "texte": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet, comme un adjectif : il est parti, elle est partie, ils sont partis, elles sont parties.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "auxiliaire",
-     "participe passé",
-     "être",
-     "sujet"
-    ]
-   }
-  },
-  {
-   "texte": "comme un adjectif : il est parti, elle est partie, ils sont partis, elles sont parties.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "s",
-     "es",
-     "ont"
+     "il est parti",
+     "elle est partie",
+     "ils sont partis",
+     "elles sont parties"
     ]
    }
   },
@@ -68,34 +55,20 @@
     "mots": [
      "auxiliaire",
      "sujet",
-     "e",
-     "s"
+     "avoir"
     ]
    }
   },
   {
-   "texte": "Dans « Les fleurs sont fanées. », fanées dit comment sont les fleurs :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "s",
-     "es",
-     "ont"
-    ]
-   }
-  },
-  {
-   "texte": "c'est un attribut du sujet, relié au sujet par le verbe être, et il s'accorde avec lui.",
+   "texte": "Dans « Les fleurs sont fanées. », fanées dit comment sont les fleurs : c'est un attribut du sujet, relié au sujet par le verbe être, et il s'accorde avec lui.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "être",
      "sujet",
-     "e",
-     "s"
+     "fanées",
+     "attribut du sujet"
     ]
    }
   },
@@ -105,26 +78,17 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
-     "s",
-     "es",
-     "ont"
+     "les abeilles",
+     "complément d'objet"
     ]
    }
   },
   {
-   "texte": "Le plus-que-parfait ressemble au passé composé,",
+   "texte": "Le plus-que-parfait ressemble au passé composé, mais avec l'auxiliaire à l'imparfait : elle était partie, ils avaient mangé.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "mais avec l'auxiliaire à l'imparfait : elle était partie, ils avaient mangé.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 125,
     "zoom": [
      60,
@@ -163,5 +127,6 @@
  "carte": 125,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-05"
 }

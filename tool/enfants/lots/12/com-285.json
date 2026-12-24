@@ -39,7 +39,7 @@
    }
   },
   {
-   "texte": "En France, un produit ne peut s'appeler « yaourt »",
+   "texte": "En France, un produit ne peut s'appeler « yaourt » que s'il est fabriqué avec deux bactéries bien précises, encore vivantes dans le pot.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 510,
  "pays": "ro",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-12"
 }

@@ -19,29 +19,27 @@
   {
    "texte": "Mais devant trois lettres, m, b et p, le n devient un m.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "image",
+    "src": 412,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "On écrit donc : chambre, tambour, lampe, ampoule ; emmener, temps ; timbre, grimper ; nombre, pompier.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "n",
-     "n",
-     "n",
-     "n"
+    "type": "image",
+    "src": 412,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois.",
+   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois. C'est un bon moyen de retenir ces trois lettres.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +52,6 @@
  "carte": 412,
  "pays": "cg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-22"
 }

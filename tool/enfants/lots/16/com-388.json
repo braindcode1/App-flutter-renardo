@@ -19,14 +19,27 @@
   {
    "texte": "Il y a un risque quand des personnes ou des maisons peuvent être touchées.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "risque"
+    "type": "mot",
+    "mot": "risque",
+    "src": 538,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le Japon connaît beaucoup de séismes.",
+   "texte": "On ne peut pas empêcher un séisme, mais on peut se préparer : construire des bâtiments solides, prévenir la population, s'entraîner à l'école.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "se préparer",
+     "séisme"
+    ]
+   }
+  },
+  {
+   "texte": "Le Japon connaît beaucoup de séismes. Les élèves y font souvent des exercices, et de nombreux immeubles sont construits pour bouger sans tomber.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 538,
  "pays": "am",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-23"
 }

@@ -38,9 +38,12 @@
    "texte": "On la mesure en litres (L) : une grande bouteille d'eau contient 1 L ou 1,5 L.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "litres"
+    "type": "mot",
+    "mot": "litres",
+    "src": 156,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -50,30 +53,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "contenance",
-     "litres",
      "centilitres",
      "1 L = 100 cL"
     ]
    }
   },
   {
-   "texte": "Pour les durées : 1 h = 60 min, 1 min = 60 s.",
+   "texte": "Pour les durées : 1 h = 60 min, 1 min = 60 s. Si un film commence à 14 h 15 et dure 1 h 30, il finit à 15 h 45.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "1 h = 60 min",
-     "1 min = 60 s"
-    ]
-   }
-  },
-  {
-   "texte": "Si un film commence à 14 h 15 et dure 1 h 30, il finit à 15 h 45.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "1 min = 60 s",
      "15 h 45"
     ]
    }
@@ -82,8 +74,13 @@
    "texte": "Une baignoire pleine contient environ 150 litres d'eau.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 156,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -117,5 +114,6 @@
  "carte": 156,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-05"
 }

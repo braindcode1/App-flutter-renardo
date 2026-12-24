@@ -35,23 +35,14 @@
    }
   },
   {
-   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "There is"
-    ]
-   }
-  },
-  {
-   "texte": "On y voit Big Ben et Tower Bridge.",
+   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise). On y voit Big Ben et Tower Bridge.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Big Ben",
-     "Tower Bridge"
+     "Tower Bridge",
+     "There is"
     ]
    }
   },
@@ -68,22 +59,14 @@
    }
   },
   {
-   "texte": "There are many skyscrapers. (il y a beaucoup de gratte-ciel).",
+   "texte": "There are many skyscrapers. (il y a beaucoup de gratte-ciel). La Statue of Liberty se dresse sur une île.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "There are many skyscrapers",
+     "Statue of Liberty",
      "There are"
-    ]
-   }
-  },
-  {
-   "texte": "La Statue of Liberty se dresse sur une île.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Statue of Liberty"
     ]
    }
   },
@@ -100,18 +83,37 @@
    }
   },
   {
-   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "There is a famous opera house. (il y a un opéra célèbre), avec un toit qui ressemble à des voiles.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "There is",
+    "src": 481,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "Elle a été inaugurée à New York en 1886.",
+   "texte": "Retiens : There is pour une seule chose, There are pour plusieurs. Pour situer : Sydney is in Australia.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sydney",
+     "There is",
+     "There are",
+     "Sydney is in Australia"
+    ]
+   }
+  },
+  {
+   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis. Elle a été inaugurée à New York en 1886.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 481,
     "zoom": [
      60,
@@ -150,5 +152,6 @@
  "carte": 481,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-25"
 }

@@ -38,29 +38,33 @@
    "texte": "Pour garder un souvenir, il faut le revoir plusieurs fois, en laissant passer du temps entre les révisions.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "revoir"
+    "type": "mot",
+    "mot": "revoir",
+    "src": 359,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Imagine un écureuil qui arrose son jeune arbre :",
+   "texte": "Imagine un écureuil qui arrose son jeune arbre : un peu d'eau chaque jour vaut mieux qu'un grand seau une seule fois.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 359,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "un peu d'eau chaque jour vaut mieux qu'un grand seau une seule fois.",
+   "texte": "Pour une poésie, tu peux la réciter un peu le lundi, le mardi, puis le jeudi. On appelle cela espacer les révisions.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "espacer",
     "src": 359,
     "zoom": [
      25,
@@ -69,7 +73,7 @@
    }
   },
   {
-   "texte": "Pour une poésie, tu peux la réciter un peu le lundi, le mardi, puis le jeudi.",
+   "texte": "À chaque fois, tu te souviens plus vite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -81,17 +85,20 @@
    }
   },
   {
-   "texte": "On appelle cela espacer les révisions.",
+   "texte": "Avec un calendrier, tu peux prévoir quand réviser : le premier jour, le lendemain, puis quelques jours plus tard.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "espacer"
-    ]
+    "type": "liste",
+    "lignes": [
+     "le premier jour",
+     "le lendemain",
+     "quelques jours plus tard"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "À chaque fois, tu te souviens plus vite.",
+   "texte": "Réviser 10 minutes par jour pendant 3 jours marche mieux que 30 minutes d'un coup la veille.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -103,18 +110,11 @@
    }
   },
   {
-   "texte": "Au XIXe siècle, le chercheur allemand Hermann Ebbinghaus a étudié sa propre mémoire :",
+   "texte": "Au XIXe siècle, le chercheur allemand Hermann Ebbinghaus a étudié sa propre mémoire : il a montré qu'on oublie vite, mais que des révisions espacées aident à retenir.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il a montré qu'on oublie vite, mais que des révisions espacées aident à retenir.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 359,
     "zoom": [
      60,
@@ -151,5 +151,6 @@
  "carte": 359,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-25"
 }

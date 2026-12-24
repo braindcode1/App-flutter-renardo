@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand on écrit à une IA, on lui donne une consigne.",
+   "texte": "Quand on écrit à une IA, on lui donne une consigne. Plus elle est précise, meilleure est la réponse.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Plus elle est précise, meilleure est la réponse.",
+   "texte": "« Parle-moi des animaux » est trop vague.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,26 +47,14 @@
    }
   },
   {
-   "texte": "« Parle-moi des animaux » est trop vague.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 7,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
    "texte": "« Donne-moi 3 animaux qui vivent dans la neige et dis où ils vivent » est beaucoup mieux !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 7,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -83,18 +71,11 @@
    }
   },
   {
-   "texte": "Les grands appellent cette consigne un « prompt ».",
+   "texte": "Les grands appellent cette consigne un « prompt ». C'est un mot anglais qui veut dire « inciter, pousser à ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "C'est un mot anglais qui veut dire « inciter, pousser à ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 7,
     "zoom": [
      60,
@@ -131,5 +112,6 @@
  "carte": 7,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-07"
 }

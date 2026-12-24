@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans « Léo parle à Léa », le verbe est parle.",
+   "texte": "Dans « Léo parle à Léa », le verbe est parle. Pour trouver qui fait l'action, on se demande : qui parle ?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,63 +35,41 @@
    }
   },
   {
-   "texte": "Pour trouver qui fait l'action, on se demande : qui parle ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "parle",
-     "qui",
-     "parl"
-    ]
-   }
-  },
-  {
-   "texte": "C'est Léo : c'est le sujet. Si le sujet change, la fin du verbe change :",
+   "texte": "C'est Léo : c'est le sujet. Si le sujet change, la fin du verbe change : tu parles, nous parlons, vous parlez, ils parlent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Léo",
      "sujet",
-     "es"
-    ]
-   }
-  },
-  {
-   "texte": "tu parles, nous parlons, vous parlez, ils parlent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "parle",
      "tu",
-     "es",
-     "nous"
+     "nous",
+     "vous"
     ]
    }
   },
   {
-   "texte": "Le début, parl, ne bouge pas : c'est le radical.",
+   "texte": "Le début, parl, ne bouge pas : c'est le radical. La fin qui change, c'est la terminaison.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "es",
      "parl",
-     "radical"
+     "radical",
+     "terminaison"
     ]
    }
   },
   {
-   "texte": "La fin qui change, c'est la terminaison.",
+   "texte": "Pour nommer un verbe, on utilise son infinitif : ils plieront, tu as plié, vous pliez… c'est toujours le verbe plier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "qui",
-     "es",
-     "terminaison"
+     "tu",
+     "vous",
+     "infinitif",
+     "plier"
     ]
    }
   },
@@ -99,8 +77,13 @@
    "texte": "Avec ils et elles, on écrit -ent à la fin du verbe, mais on ne l'entend pas : les chats miaulent.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 108,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,10 +103,10 @@
     "mots": [
      "Léo parle",
      "parle",
-     "qui",
      "Léo",
      "sujet",
-     "tu"
+     "nous",
+     "ons"
     ]
    }
   }
@@ -134,5 +117,6 @@
  "carte": 108,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-18"
 }

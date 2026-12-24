@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Le sucre disparaît-il dans l'eau ?.",
+   "texte": "Aujourd'hui, je vous présente : Le sucre disparaît-il dans l'eau ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -38,9 +38,12 @@
    "texte": "Les grains deviennent de plus en plus petits, puis on ne les voit plus : le sucre s'est dissous.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dissous"
+    "type": "mot",
+    "mot": "dissous",
+    "src": 223,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Il n'a pas disparu ! Goûte l'eau : elle est sucrée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sucrée"
+    "type": "mot",
+    "mot": "sucrée",
+    "src": 223,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,37 +64,44 @@
    "texte": "Si on pèse l'eau et le sucre avant de mélanger, puis l'eau sucrée, on trouve la même masse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sucrée"
+    "type": "mot",
+    "mot": "sucrée",
+    "src": 223,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Le sucre et le sel sont solubles dans l'eau.",
+   "texte": "Le sucre et le sel sont solubles dans l'eau. Le sable, lui, est insoluble : il reste au fond.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "solubles"
-    ]
-   }
-  },
-  {
-   "texte": "Le sable, lui, est insoluble : il reste au fond.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "solubles",
      "insoluble"
     ]
    }
   },
   {
-   "texte": "Le sucre se dissout plus vite dans l'eau chaude.",
+   "texte": "Le sucre se dissout plus vite dans l'eau chaude. Si on en met beaucoup trop, il en reste au fond.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 223,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Attention : se dissoudre, ce n'est pas fondre. Un glaçon fond : la glace devient de l'eau liquide grâce à la chaleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fondre",
     "src": 223,
     "zoom": [
      70,
@@ -100,8 +113,13 @@
    "texte": "L'eau de mer est salée parce que du sel y est dissous : on ne le voit pas, mais on le sent bien sur la langue !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 223,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -134,5 +152,6 @@
  "carte": 223,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-11"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "L'année compte douze mois : enero (é-né-ro), janvier ; febrero, février ;",
+   "texte": "L'année compte douze mois : enero (é-né-ro), janvier. Febrero, février. Marzo, mars. Abril, avril. Mayo (ma-yo), mai.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,47 +35,49 @@
    }
   },
   {
-   "texte": "marzo, mars ; abril, avril ; mayo (ma-yo), mai ; junio (khou-nio),",
+   "texte": "Junio (khou-nio), juin. Julio (khou-lio), juillet. Agosto, août. Septiembre, septembre. Octubre, octobre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "marzo",
-     "abril",
-     "mayo",
-     "junio"
-    ]
-   }
-  },
-  {
-   "texte": "juin ; julio (khou-lio), juillet ; agosto, août ; septiembre,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "junio",
      "julio",
      "agosto",
-     "septiembre"
+     "septiembre",
+     "octubre"
     ]
    }
   },
   {
-   "texte": "septembre ; octubre, octobre ; noviembre, novembre ; diciembre, décembre.",
+   "texte": "Noviembre, novembre. Diciembre, décembre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "octubre",
      "noviembre",
      "diciembre"
     ]
    }
   },
   {
-   "texte": "Pour parler d'un anniversaire, on demande :",
+   "texte": "Pour parler d'un anniversaire, on demande : ¿Cuándo es tu cumpleaños? (couann-do èss tou coum-plé-a-gnoss), « quand est ton anniversaire ? ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "¿Cuándo es tu cumpleaños?",
+    "src": 188,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On répond : Mi cumpleaños es el cinco de mayo (sinn-co dé ma-yo), « mon anniversaire est le cinq mai ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "mayo",
     "src": 188,
     "zoom": [
      75,
@@ -84,24 +86,27 @@
    }
   },
   {
-   "texte": "¿Cuándo es tu cumpleaños? (couann-do èss tou coum-plé-a-gnoss), « quand est ton anniversaire ? ».",
+   "texte": "Le ñ se prononce « gn », comme dans « montagne ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿Cuándo es tu cumpleaños?",
-     "ñ"
+    "type": "image",
+    "src": 188,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "On répond : Mi cumpleaños es el cinco de mayo (sinn-co dé ma-yo), « mon anniversaire est le cinq mai ».",
+   "texte": "Le jour de la fête, on chante : ¡Feliz cumpleaños! (fé-liss coum-plé-a-gnoss), « joyeux anniversaire ! ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mayo",
-     "ñ"
+    "type": "mot",
+    "mot": "¡Feliz cumpleaños!",
+    "src": 188,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -109,8 +114,13 @@
    "texte": "Le mot cumpleaños vient de l'expression « cumplir años », qui signifie « avoir un an de plus ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 188,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -144,5 +154,6 @@
  "carte": 188,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-07"
 }

@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Madrid est la capitale de l'Espagne.",
+   "texte": "Madrid est la capitale de l'Espagne. On s'y promène sur la Plaza Mayor et dans le grand parc du Retiro.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 491
-   }
-  },
-  {
-   "texte": "On s'y promène sur la Plaza Mayor et dans le grand parc du Retiro.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Plaza Mayor",
-     "Retiro"
-    ]
    }
   },
   {
@@ -53,30 +42,19 @@
     "mots": [
      "Mexico",
      "Ciudad de México",
-     "Mexique",
-     "es"
+     "Mexique"
     ]
    }
   },
   {
-   "texte": "Sa place immense s'appelle le Zócalo.",
+   "texte": "Sa place immense s'appelle le Zócalo. Buenos Aires est la capitale de l'Argentine, en Amérique du Sud.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Zócalo"
-    ]
-   }
-  },
-  {
-   "texte": "Buenos Aires est la capitale de l'Argentine, en Amérique du Sud.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Zócalo",
      "Buenos Aires",
-     "Argentine",
-     "es"
+     "Argentine"
     ]
    }
   },
@@ -93,18 +71,48 @@
    }
   },
   {
-   "texte": "La ville de Mexico est construite là où se trouvait Tenochtitlan,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour décrire une ville : Es una ciudad grande, « c'est une grande ville ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "Es una ciudad grande",
+     "es"
+    ]
    }
   },
   {
-   "texte": "la capitale des Aztèques, bâtie sur une île au milieu d'un lac.",
+   "texte": "Hay muchos museos, « il y a beaucoup de musées ». Está en Argentina, « elle est en Argentine ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Argentine",
+     "Hay muchos museos",
+     "Está en Argentina",
+     "está"
+    ]
+   }
+  },
+  {
+   "texte": "Retiens : está dit où c'est, es dit comment c'est ou ce que c'est.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "está dit où c'est",
+     "es dit comment c'est",
+     "ce que c'est"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La ville de Mexico est construite là où se trouvait Tenochtitlan, la capitale des Aztèques, bâtie sur une île au milieu d'un lac.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 491,
     "zoom": [
      60,
@@ -143,5 +151,6 @@
  "carte": 491,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-05"
 }

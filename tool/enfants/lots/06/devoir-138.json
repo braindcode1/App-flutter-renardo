@@ -38,9 +38,12 @@
    "texte": "On commence par les unités : 2 - 8, impossible !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "unités"
+    "type": "mot",
+    "mot": "unités",
+    "src": 138,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -56,18 +59,7 @@
    }
   },
   {
-   "texte": "12 - 8 = 4, puis 6 - 3 = 3. Résultat : 34.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "12 - 8 = 4",
-     "6 - 3 = 3"
-    ]
-   }
-  },
-  {
-   "texte": "Pour vérifier, on fait l'addition : 34 + 38 = 72.",
+   "texte": "12 - 8 = 4, puis 6 - 3 = 3. Résultat : 34. Pour vérifier, on fait l'addition : 34 + 38 = 72.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -83,8 +75,8 @@
     "type": "image",
     "src": 138,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -92,8 +84,13 @@
    "texte": "La soustraction et l'addition sont des opérations « inverses » : l'une défait ce que fait l'autre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 138,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -114,7 +111,6 @@
      "72 - 38",
      "unités",
      "casse une dizaine",
-     "34",
      "vérifier"
     ]
    }
@@ -126,5 +122,6 @@
  "carte": 138,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-18"
 }

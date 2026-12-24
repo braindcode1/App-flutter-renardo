@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "La cuisine est un vrai laboratoire.",
+   "texte": "La cuisine est un vrai laboratoire. Quand on verse du sucre dans l'eau et qu'on remue, il devient invisible : il se dissout.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 233
-   }
-  },
-  {
-   "texte": "Quand on verse du sucre dans l'eau et qu'on remue, il devient invisible : il se dissout.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dissout"
-    ]
    }
   },
   {
@@ -51,8 +41,8 @@
     "type": "image",
     "src": 233,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -60,31 +50,25 @@
    "texte": "Quand le beurre fond dans la casserole, il change d'état : au frais, il redevient solide.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fond"
-    ]
-   }
-  },
-  {
-   "texte": "Mais quand le gâteau cuit, la pâte devient moelleuse et dorée :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "cuit"
-    ]
-   }
-  },
-  {
-   "texte": "impossible de retrouver la farine, les œufs et le sucre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "fond",
     "src": 233,
     "zoom": [
      30,
-     40
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Mais quand le gâteau cuit, la pâte devient moelleuse et dorée : impossible de retrouver la farine, les œufs et le sucre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cuit",
+    "src": 233,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,25 +76,47 @@
    "texte": "C'est une transformation chimique.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "transformation chimique"
+    "type": "mot",
+    "mot": "transformation chimique",
+    "src": 233,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Quand on mélange du bicarbonate de soude et du vinaigre,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le sucre chauffé longtemps devient du caramel, brun et parfumé : c'est aussi une transformation.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "caramel",
+    "src": 233,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "les bulles qui apparaissent sont un gaz : du dioxyde de carbone.",
+   "texte": "Attention : le four, les plaques et le caramel brûlent, alors on chauffe toujours avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "caramel",
+    "src": 233,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand on mélange du bicarbonate de soude et du vinaigre, les bulles qui apparaissent sont un gaz : du dioxyde de carbone.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 233,
     "zoom": [
      60,
@@ -149,5 +155,6 @@
  "carte": 233,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-21"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les unités ont des préfixes qui disent combien elles valent :",
+   "texte": "Les unités ont des préfixes qui disent combien elles valent : kilo veut dire mille, centi un centième, milli un millième.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,29 +35,33 @@
    }
   },
   {
-   "texte": "kilo veut dire mille, centi un centième, milli un millième.",
+   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm. Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "kilo",
-     "centi",
-     "milli"
+    "type": "mot",
+    "mot": "1 000 mm",
+    "src": 166,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm.",
+   "texte": "Contenances : 1 L = 100 cL = 1 000 mL, et 1 hL = 100 L.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 000 mm"
+    "type": "mot",
+    "mot": "1 000 mL",
+    "src": 166,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg.",
+   "texte": "On choisit l'unité adaptée : la masse d'une fourmi en milligrammes, celle d'un camion en tonnes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -69,31 +73,16 @@
    }
   },
   {
-   "texte": "Contenances : 1 L = 100 cL = 1 000 mL, et 1 hL = 100 L.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 000 mL"
-    ]
-   }
-  },
-  {
-   "texte": "On choisit l'unité adaptée : la masse d'une fourmi en milligrammes, celle d'un camion en tonnes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "milli"
-    ]
-   }
-  },
-  {
    "texte": "Le préfixe « kilo » vient du grec et veut dire « mille ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 166,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +115,6 @@
  "carte": 166,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-15"
 }

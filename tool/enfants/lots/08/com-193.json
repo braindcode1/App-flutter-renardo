@@ -10,24 +10,37 @@
  "accroche": "Des objets qui chantent",
  "pages": [
   {
-   "texte": "Pas besoin d'instrument pour faire de la musique !",
+   "texte": "Pas besoin d'instrument pour faire de la musique ! Beaucoup d'objets peuvent chanter.",
    "dessin": {
     "type": "image",
     "src": 597
    }
   },
   {
-   "texte": "Beaucoup d'objets peuvent chanter.",
+   "texte": "Il y a plusieurs gestes pour les réveiller : frapper une boîte avec une cuillère en bois, frotter deux morceaux de carton, secouer un pot fermé rempli de riz.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "objets",
-     "eau"
+     "frapper",
+     "frotter",
+     "secouer",
+     "bois"
     ]
    }
   },
   {
-   "texte": "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre",
+   "texte": "Écoute bien : le métal tinte, le bois fait « toc », le plastique fait un son plus sourd.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "métal",
+     "bois",
+     "plastique"
+    ]
+   }
+  },
+  {
+   "texte": "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre qui tournent : on les frotte avec les doigts mouillés. Il s'appelle l'harmonica de verre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +53,6 @@
  "carte": 597,
  "pays": "am",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-12"
 }

@@ -52,7 +52,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "expression"
+     "joyeuse",
+     "triste",
+     "sérieuse"
     ]
    }
   },
@@ -71,10 +73,12 @@
    "texte": "Quand l'artiste se représente lui-même, c'est un autoportrait.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "portrait",
-     "autoportrait"
+    "type": "mot",
+    "mot": "autoportrait",
+    "src": 262,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -91,12 +95,15 @@
    }
   },
   {
-   "texte": "On peut l'admirer au musée du Louvre, à Paris.",
+   "texte": "On peut l'admirer au musée du Louvre, à Paris. Son sourire mystérieux intrigue le monde entier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "musée du Louvre"
+    "type": "mot",
+    "mot": "musée du Louvre",
+    "src": 262,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -104,8 +111,13 @@
    "texte": "La Joconde n'est pas peinte sur une toile, mais sur un panneau de bois de peuplier.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 262,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +151,6 @@
  "carte": 262,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-19"
 }

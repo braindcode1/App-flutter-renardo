@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière,",
+   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière, un adulte me surveille toujours, sans me quitter des yeux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "un adulte me surveille toujours, sans me quitter des yeux.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "adulte me surveille"
-    ]
-   }
-  },
-  {
    "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jamais seul"
+    "type": "mot",
+    "mot": "jamais seul",
+    "src": 370,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -58,14 +51,17 @@
    "texte": "Je me baigne dans les endroits surveillés, où travaillent des maîtres-nageuses et des maîtres-nageurs.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "surveillés"
+    "type": "mot",
+    "mot": "surveillés",
+    "src": 370,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Je regarde les drapeaux : le drapeau vert veut dire que la baignade est surveillée ;",
+   "texte": "Je regarde les drapeaux : le drapeau vert veut dire que la baignade est surveillée.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -76,7 +72,7 @@
    }
   },
   {
-   "texte": "le drapeau rouge veut dire que la baignade est interdite.",
+   "texte": "Le drapeau rouge veut dire que la baignade est interdite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -90,9 +86,37 @@
    "texte": "J'entre dans l'eau doucement, petit à petit, surtout si j'ai eu chaud au soleil.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "doucement"
+    "type": "mot",
+    "mot": "doucement",
+    "src": 370,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les brassards m'aident à flotter, mais ils ne remplacent pas l'adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "brassards",
+    "src": 370,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si je suis fatigué ou si j'ai froid, je sors de l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 370,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -100,8 +124,13 @@
    "texte": "Les brassards flottent parce qu'ils sont remplis d'air, qui est beaucoup plus léger que l'eau.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 370,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +164,6 @@
  "carte": 370,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-05"
 }

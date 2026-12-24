@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La masse dit si un objet est lourd ou léger.",
+   "texte": "La masse dit si un objet est lourd ou léger. On la mesure avec une balance.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "On la mesure avec une balance.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "balance"
-    ]
-   }
-  },
-  {
    "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "masse",
-     "grammes"
+    "type": "mot",
+    "mot": "grammes",
+    "src": 145,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -59,32 +51,25 @@
    "texte": "Les plus grandes en kilogrammes (kg) : un paquet de farine pèse 1 kg.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "grammes",
-     "kilogrammes"
-    ]
-   }
-  },
-  {
-   "texte": "1 kg = 1 000 g. Attention : un gros objet n'est pas toujours lourd !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 kg = 1 000 g"
-    ]
-   }
-  },
-  {
-   "texte": "Un ballon gonflé est gros mais léger.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "kilogrammes",
     "src": 145,
     "zoom": [
      30,
-     40
+     45
+    ]
+   }
+  },
+  {
+   "texte": "1 kg = 1 000 g. Attention : un gros objet n'est pas toujours lourd ! Un ballon gonflé est gros mais léger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 kg = 1 000 g",
+    "src": 145,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,8 +77,13 @@
    "texte": "Un litre d'eau pèse presque exactement un kilogramme.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 145,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +116,6 @@
  "carte": 145,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-25"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une balance est en équilibre.",
+   "texte": "Une balance est en équilibre. À gauche, il y a une boîte fermée et 17 billes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,61 +35,11 @@
    }
   },
   {
-   "texte": "À gauche, il y a une boîte fermée et 17 billes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "7"
-    ]
-   }
-  },
-  {
    "texte": "À droite, il y a 45 billes. On écrit : ? + 17 = 45.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "? + 17 = 45",
-     "7"
-    ]
-   }
-  },
-  {
-   "texte": "Que contient la boîte ? Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "45 - 17 = 28"
-    ]
-   }
-  },
-  {
-   "texte": "La boîte contient 28 billes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "28 billes"
-    ]
-   }
-  },
-  {
-   "texte": "Pour trouver un nombre mystère, on utilise l'opération inverse.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "opération inverse"
-    ]
-   }
-  },
-  {
-   "texte": "L'inverse d'ajouter, c'est enlever.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "? + 17 = 45",
     "src": 452,
     "zoom": [
      70,
@@ -98,11 +48,73 @@
    }
   },
   {
+   "texte": "Que contient la boîte ? Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "équilibre",
+    "src": 452,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La boîte contient 28 billes. Pour trouver un nombre mystère, on utilise l'opération inverse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "28 billes",
+     "opération inverse"
+    ]
+   }
+  },
+  {
+   "texte": "L'inverse d'ajouter, c'est enlever. L'inverse de multiplier, c'est diviser.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dans ? × 6 = 42, le nombre mystère est 42 ÷ 6 = 7. Dans ? - 8 = 15, on a enlevé 8 : je les rends, 15 + 8 = 23.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "42 ÷ 6 = 7",
+     "15 + 8 = 23"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je vérifie toujours en remettant le nombre à sa place : 28 + 17 = 45, c'est juste !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "28 + 17 = 45"
+    ]
+   }
+  },
+  {
    "texte": "Le signe = est comme une balance : ce qui est à gauche doit valoir autant que ce qui est à droite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 452,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -124,8 +136,7 @@
      "? + 17 = 45",
      "28 billes",
      "opération inverse",
-     "7",
-     "23"
+     "vérifie"
     ]
    }
   }
@@ -136,5 +147,6 @@
  "carte": 452,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-27"
 }

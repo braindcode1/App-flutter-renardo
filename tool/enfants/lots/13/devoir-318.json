@@ -38,9 +38,12 @@
    "texte": "Elle tourne autour de la Terre et fait un tour en un peu moins d'un mois.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tourne autour de la Terre"
+    "type": "mot",
+    "mot": "tourne autour de la Terre",
+    "src": 318,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,29 +54,19 @@
     "type": "image",
     "src": 318,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Ce sont les phases de la Lune.",
+   "texte": "Ce sont les phases de la Lune. À la nouvelle lune, on ne la voit presque pas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Lune",
-     "phases de la Lune"
-    ]
-   }
-  },
-  {
-   "texte": "À la nouvelle lune, on ne la voit presque pas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Lune",
+     "phases de la Lune",
      "nouvelle lune"
     ]
    }
@@ -98,6 +91,19 @@
     "type": "image",
     "src": 318,
     "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et devine : on peut parfois voir la Lune en plein jour, le matin ou l'après-midi !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Lune",
+    "src": 318,
+    "zoom": [
      70,
      45
     ]
@@ -107,8 +113,13 @@
    "texte": "La Lune montre toujours la même face à la Terre : on ne voit jamais son autre côté depuis chez nous.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 318,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +153,6 @@
  "carte": 318,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-14"
 }

@@ -10,22 +10,10 @@
  "accroche": "Un, une, des : masculin, féminin, pluriel",
  "pages": [
   {
-   "texte": "On dit un ballon : c'est masculin.",
+   "texte": "On dit un ballon : c'est masculin. On dit une balle : c'est féminin.",
    "dessin": {
     "type": "image",
     "src": 103
-   }
-  },
-  {
-   "texte": "On dit une balle : c'est féminin.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "un",
-     "une",
-     "féminin",
-     "e"
-    ]
    }
   },
   {
@@ -33,10 +21,20 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "un",
-     "féminin",
-     "e",
-     "e"
+     "petit",
+     "petite ; grand",
+     "grande ; rond",
+     "ronde"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il y en a un seul, c'est le singulier.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un seul",
+     "singulier"
     ]
    }
   },
@@ -54,5 +52,6 @@
  "carte": 103,
  "pays": "tj",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-08"
 }

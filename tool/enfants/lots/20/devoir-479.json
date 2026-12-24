@@ -51,9 +51,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "-ed",
-     "played",
-     "watched",
+     "play",
+     "played ; watch",
+     "watched ; visit",
      "visited"
     ]
    }
@@ -65,7 +65,7 @@
     "type": "mots",
     "mots": [
      "visited",
-     "I visited my grandma."
+     "I visited my grandma"
     ]
    }
   },
@@ -75,33 +75,48 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "went",
-     "saw",
-     "had",
+     "go",
+     "went ; see",
+     "saw ; have",
+     "had ; eat",
      "ate"
     ]
    }
   },
   {
-   "texte": "We went to the beach. (nous sommes allés à la plage).",
+   "texte": "We went to the beach. (nous sommes allés à la plage). Pour décrire : It was great! (c'était super).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "went",
-     "We went to the beach.",
-     "be"
+     "We went to the beach",
+     "It was great!",
+     "was"
     ]
    }
   },
   {
-   "texte": "Pour décrire : It was great! (c'était super).",
+   "texte": "Bonne nouvelle : la forme est la même avec toutes les personnes : I went, she went, they went.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "It was great!",
-     "was"
+     "I went",
+     "she went",
+     "they went"
+    ]
+   }
+  },
+  {
+   "texte": "Seul be en a deux : I was, they were.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "be",
+     "was",
+     "were"
     ]
    }
   },
@@ -109,8 +124,13 @@
    "texte": "Le -ed se prononce de trois façons : « t » dans watched, « d » dans played, et « id » dans visited.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 479,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -144,5 +164,6 @@
  "carte": 479,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-23"
 }

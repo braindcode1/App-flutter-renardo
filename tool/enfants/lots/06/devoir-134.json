@@ -35,27 +35,18 @@
    }
   },
   {
-   "texte": "Pour mesurer, on utilise une règle graduée.",
+   "texte": "Pour mesurer, on utilise une règle graduée. On place le zéro au bout de l'objet, puis on lit le nombre à l'autre bout.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "règle graduée"
-    ]
-   }
-  },
-  {
-   "texte": "On place le zéro au bout de l'objet, puis on lit le nombre à l'autre bout.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "règle graduée",
      "zéro"
     ]
    }
   },
   {
-   "texte": "L'unité, c'est le centimètre, qu'on écrit cm.",
+   "texte": "L'unité, c'est le centimètre, qu'on écrit cm. Un crayon neuf mesure environ 18 cm.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -66,22 +57,15 @@
    }
   },
   {
-   "texte": "Un crayon neuf mesure environ 18 cm.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "cm"
-    ]
-   }
-  },
-  {
    "texte": "Pour comparer des masses, on utilise une balance : le plateau le plus lourd descend.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "balance"
+    "type": "mot",
+    "mot": "balance",
+    "src": 134,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -89,8 +73,13 @@
    "texte": "Ta main ouverte, du pouce au petit doigt, mesure environ 15 cm : c'est ton empan !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 134,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -112,7 +101,6 @@
      "règle graduée",
      "zéro",
      "centimètre",
-     "cm",
      "balance"
     ]
    }
@@ -124,5 +112,6 @@
  "carte": 134,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-14"
 }

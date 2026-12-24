@@ -19,11 +19,12 @@
   {
    "texte": "Des briques, une phrase. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le chantier de la phrase",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 203,
  "pays": "sz",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-19"
 }

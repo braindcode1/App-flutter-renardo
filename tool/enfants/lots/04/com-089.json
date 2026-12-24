@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Alors, on met de l'argent en commun : ce sont les impôts et les cotisations.",
+   "texte": "Alors, on met de l'argent en commun : ce sont les impôts et les cotisations. Il en existe plusieurs sortes.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -28,18 +28,17 @@
    }
   },
   {
-   "texte": "Il en existe plusieurs sortes.",
+   "texte": "L'impôt sur le revenu dépend de ce que l'on gagne. La TVA est comprise dans le prix de presque tout ce que l'on achète.",
    "dessin": {
-    "type": "image",
-    "src": 555,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "impôt sur le revenu",
+     "TVA"
     ]
    }
   },
   {
-   "texte": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation.",
+   "texte": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation. Plus de la moitié servait à la santé, aux retraites et aux aides.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +51,6 @@
  "carte": 555,
  "pays": "dj",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-30"
 }

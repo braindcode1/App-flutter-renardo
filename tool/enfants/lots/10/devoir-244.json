@@ -46,24 +46,15 @@
    }
   },
   {
-   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris :",
+   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris : c'est pour cela qu'on l'appelle la Marseillaise.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Marseillaise",
     "src": 244,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "c'est pour cela qu'on l'appelle la Marseillaise.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Marseillaise"
+     30,
+     45
     ]
    }
   },
@@ -74,8 +65,8 @@
     "type": "image",
     "src": 244,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -91,11 +82,39 @@
    }
   },
   {
+   "texte": "Il rappelle la prise de la Bastille, le 14 juillet 1789, au début de la Révolution française, et la fête de la Fédération, un an plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "14 juillet",
+     "prise de la Bastille"
+    ]
+   }
+  },
+  {
+   "texte": "Ce jour-là, il y a un défilé militaire à Paris, des bals et des feux d'artifice.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 244,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Le 14 juillet est la fête nationale de la France depuis 1880.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 244,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +148,6 @@
  "carte": 244,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-01"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Où habite-t-on sur la Terre ?.",
+   "texte": "Aujourd'hui, je vous présente : Où habite-t-on sur la Terre ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Sur la Terre, il y a plus de 8 milliards d'êtres humains.",
+   "texte": "Sur la Terre, il y a plus de 8 milliards d'êtres humains. Mais ils ne vivent pas partout de la même façon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "Mais ils ne vivent pas partout de la même façon.",
+   "texte": "Certains lieux sont très peuplés : il y a beaucoup d'habitants, comme dans les grandes villes ou dans les plaines près des fleuves.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "très peuplés",
     "src": 302,
     "zoom": [
      70,
@@ -47,18 +48,20 @@
    }
   },
   {
-   "texte": "Certains lieux sont très peuplés : il y a beaucoup d'habitants,",
+   "texte": "D'autres lieux sont presque vides : les grands déserts, les très hautes montagnes et les régions glacées.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "très peuplés",
-     "eau"
-    ]
+    "type": "liste",
+    "lignes": [
+     "les grands déserts",
+     "les très hautes montagnes",
+     "les régions glacées"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "comme dans les grandes villes ou dans les plaines près des fleuves.",
+   "texte": "Il y fait trop chaud, trop froid ou trop sec pour que beaucoup de gens s'y installent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -66,26 +69,6 @@
     "zoom": [
      25,
      65
-    ]
-   }
-  },
-  {
-   "texte": "D'autres lieux sont presque vides : les grands déserts, les très hautes montagnes et les régions glacées.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "presque vides"
-    ]
-   }
-  },
-  {
-   "texte": "Il y fait trop chaud, trop froid ou trop sec pour que beaucoup de gens s'y installent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau"
     ]
    }
   },
@@ -101,18 +84,36 @@
    }
   },
   {
-   "texte": "En Antarctique, le continent glacé du pôle Sud, personne n'habite toute sa vie :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Beaucoup habitent aussi au bord de la mer.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "bord de la mer",
+    "src": 302,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "seuls des scientifiques y séjournent quelques mois dans des bases.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Par exemple, il y a beaucoup d'habitants le long des côtes, mais très peu au milieu du Sahara.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 302,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En Antarctique, le continent glacé du pôle Sud, personne n'habite toute sa vie : seuls des scientifiques y séjournent quelques mois dans des bases.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 302,
     "zoom": [
      60,
@@ -151,5 +152,6 @@
  "carte": 302,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-29"
 }

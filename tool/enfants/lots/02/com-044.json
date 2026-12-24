@@ -19,11 +19,12 @@
   {
    "texte": "Le premier au drapeau. On y joue dès 11 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le grand prix des karts",
-     "dès 11 ans"
-    ]
+     "Dès 11 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 126,
  "pays": "id",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-13"
 }

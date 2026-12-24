@@ -53,8 +53,8 @@
     "type": "image",
     "src": 357,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -70,29 +70,32 @@
    }
   },
   {
-   "texte": "Éteins les écrans autour de toi.",
+   "texte": "Éteins les écrans autour de toi. Dis dans ta tête ce que tu vas faire : « Je lis la page 12. »",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Éteins les écrans"
+    "type": "mot",
+    "mot": "Éteins les écrans",
+    "src": 357,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Dis dans ta tête ce que tu vas faire : « Je lis la page 12. » Si ta pensée s'envole vers un oiseau",
+   "texte": "Si ta pensée s'envole vers un oiseau ou un jeu, ce n'est pas grave.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 357,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "ou un jeu, ce n'est pas grave : remarque-le et ramène doucement ta lampe sur ton travail.",
+   "texte": "Remarque-le et ramène doucement ta lampe sur ton travail.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,11 +107,27 @@
    }
   },
   {
+   "texte": "L'attention, c'est comme un muscle : plus tu t'entraînes, plus elle tient longtemps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attention",
+     "muscle"
+    ]
+   }
+  },
+  {
    "texte": "Le cerveau humain contient environ 86 milliards de neurones, des cellules qui se transmettent des messages.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 357,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -141,5 +160,6 @@
  "carte": 357,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-23"
 }

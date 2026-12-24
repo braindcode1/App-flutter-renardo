@@ -10,25 +10,38 @@
  "accroche": "Les monuments : châteaux et cathédrales",
  "pages": [
   {
-   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre :",
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre : un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
    "dessin": {
     "type": "image",
     "src": 274
    }
   },
   {
-   "texte": "un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
+   "texte": "On bâtit aussi des églises. Les églises romanes ont des murs épais, de petites fenêtres et des arcs arrondis.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "donjon",
-     "créneaux",
-     "pont-levis"
+    "type": "mot",
+    "mot": "romanes",
+    "src": 274,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le château de Chambord possède un célèbre escalier à double révolution :",
+   "texte": "Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut.",
+   "dessin": {
+    "type": "mot",
+    "mot": "gothiques",
+    "src": 274,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le château de Chambord possède un célèbre escalier à double révolution : deux personnes peuvent monter et descendre en même temps sans jamais se croiser.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +54,6 @@
  "carte": 274,
  "pays": "me",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-05"
 }

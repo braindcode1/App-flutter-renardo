@@ -46,21 +46,12 @@
    }
   },
   {
-   "texte": "La flamme veut dire que le produit prend feu facilement.",
+   "texte": "La flamme veut dire que le produit prend feu facilement. La tête de mort signale un produit toxique, qui peut tuer.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "flamme"
-    ]
-   }
-  },
-  {
-   "texte": "La tête de mort signale un produit toxique, qui peut tuer.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "flamme",
      "tête de mort",
      "toxique"
     ]
@@ -70,9 +61,12 @@
    "texte": "Une main et une surface rongées par un liquide indiquent un produit corrosif, qui brûle la peau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "corrosif"
+    "type": "mot",
+    "mot": "corrosif",
+    "src": 235,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -80,9 +74,12 @@
    "texte": "Le point d'exclamation signale un produit qui peut irriter ou rendre malade.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "point d'exclamation"
+    "type": "mot",
+    "mot": "point d'exclamation",
+    "src": 235,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -90,9 +87,24 @@
    "texte": "L'arbre et le poisson morts montrent un danger pour la nature.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nature"
+    "type": "mot",
+    "mot": "nature",
+    "src": 235,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les bons réflexes : ne jamais toucher ni respirer ces produits, ne jamais les verser dans une bouteille d'eau, et prévenir un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 235,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -100,8 +112,13 @@
    "texte": "Il existe neuf pictogrammes de danger, et tous ont la même forme : un losange blanc bordé de rouge.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 235,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +152,6 @@
  "carte": 235,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-23"
 }

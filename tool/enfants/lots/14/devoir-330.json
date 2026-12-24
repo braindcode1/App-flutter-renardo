@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "Ses moteurs brûlent du carburant et rejettent des gaz très chauds vers le bas :",
+   "texte": "Ses moteurs brûlent du carburant et rejettent des gaz très chauds vers le bas : cela pousse la fusée vers le haut, comme un ballon de baudruche qu'on lâche.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "fusée",
     "src": 330,
     "zoom": [
      70,
@@ -47,27 +48,20 @@
    }
   },
   {
-   "texte": "cela pousse la fusée vers le haut, comme un ballon de baudruche qu'on lâche.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "fusée"
-    ]
-   }
-  },
-  {
    "texte": "Pour tourner autour de la Terre sans retomber, elle doit atteindre environ 28 000 km/h !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "28 000 km/h"
+    "type": "mot",
+    "mot": "28 000 km/h",
+    "src": 330,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les astronautes (on dit aussi spationautes) vivent dans la Station spatiale internationale,",
+   "texte": "Les astronautes (on dit aussi spationautes) vivent dans la Station spatiale internationale, à environ 400 km au-dessus de nous.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -78,22 +72,34 @@
    }
   },
   {
-   "texte": "à environ 400 km au-dessus de nous.",
+   "texte": "Elle fait le tour de la Terre en une heure et demie environ.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 330,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Elle fait le tour de la Terre en une heure et demie environ.",
+   "texte": "À bord, tout flotte : les astronautes boivent avec une paille dans des poches fermées et dorment dans des sacs de couchage attachés au mur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "astronautes",
+     "flotte"
+    ]
+   }
+  },
+  {
+   "texte": "En 1961, Youri Gagarine est le premier humain à voyager dans l'espace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1961",
     "src": 330,
     "zoom": [
      70,
@@ -102,23 +108,37 @@
    }
   },
   {
-   "texte": "Dans l'espace, les astronautes grandissent de quelques centimètres,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "En 1969, Neil Armstrong est le premier à marcher sur la Lune.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Lune",
+    "src": 330,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
-   "texte": "car leur dos n'est plus tassé par leur poids.",
+   "texte": "Dans l'espace, les astronautes grandissent de quelques centimètres, car leur dos n'est plus tassé par leur poids.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 330,
     "zoom": [
      60,
      40
     ]
+   }
+  },
+  {
+   "texte": "Ils retrouvent leur taille en revenant sur Terre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -152,5 +172,6 @@
  "carte": 330,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-26"
 }

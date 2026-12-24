@@ -38,28 +38,22 @@
    "texte": "1. Je choisis une question claire, avec des réponses simples : « Comment viens-tu à l'école ? ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "question claire"
+    "type": "mot",
+    "mot": "question claire",
+    "src": 473,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "2. Je recueille les réponses.",
+   "texte": "2. Je recueille les réponses. Je trace un bâton par réponse, par paquets de 5 pour compter vite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "recueille"
-    ]
-   }
-  },
-  {
-   "texte": "Je trace un bâton par réponse, par paquets de 5 pour compter vite.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "recueille",
      "bâton"
     ]
    }
@@ -68,24 +62,17 @@
    "texte": "Je ne note pas les noms : une bonne enquête respecte la vie privée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "enquête"
+    "type": "mot",
+    "mot": "enquête",
+    "src": 473,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "3. Je range les nombres dans un tableau : à pied 11, à vélo 6, en bus 5, en voiture 3.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "range"
-    ]
-   }
-  },
-  {
-   "texte": "Total : 11 + 6 + 5 + 3 = 25 élèves.",
+   "texte": "3. Je range les nombres dans un tableau : à pied 11, à vélo 6, en bus 5, en voiture 3. Total : 11 + 6 + 5 + 3 = 25 élèves.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -95,11 +82,38 @@
    }
   },
   {
+   "texte": "4. Je présente un graphique avec un titre, puis je conclus : à pied, c'est la réponse la plus fréquente, avec 11 sur 25, soit 44 %.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "présente",
+     "conclus"
+    ]
+   }
+  },
+  {
+   "texte": "Attention à ne pas aller trop loin ! Mon résultat parle de ces 25 élèves, pas de tous les enfants du pays.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "25 élèves",
+     "ces 25 élèves"
+    ]
+   }
+  },
+  {
    "texte": "En France, l'Insee mène de grandes enquêtes, dont le recensement, qui sert à compter les habitants.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 473,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -133,5 +147,6 @@
  "carte": 473,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-17"
 }

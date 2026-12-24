@@ -38,26 +38,17 @@
    "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20, c'est 7 × 20 (« sept fois vingt ») = 140.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "7 × 20"
-    ]
-   }
-  },
-  {
-   "texte": "Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "7 × 20",
     "src": 139,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "mais aussi 4 rangées de 8 salades : 8 × 4 = 4 × 8 = 32.",
+   "texte": "Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades, mais aussi 4 rangées de 8 salades : 8 × 4 = 4 × 8 = 32.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -67,24 +58,15 @@
    }
   },
   {
-   "texte": "L'ordre ne change pas le résultat.",
+   "texte": "L'ordre ne change pas le résultat. On apprend les tables de 2, de 5 et de 10 au CE1.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "tables",
     "src": 139,
     "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "On apprend les tables de 2, de 5 et de 10 au CE1.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "tables"
+     25,
+     65
     ]
    }
   },
@@ -92,8 +74,13 @@
    "texte": "Le signe × a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 139,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +112,6 @@
  "carte": 139,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-19"
 }

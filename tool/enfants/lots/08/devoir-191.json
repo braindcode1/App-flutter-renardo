@@ -38,14 +38,17 @@
    "texte": "Pour une heure, on répond es la una (èss la ou-na), « il est une heure ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "es la una"
+    "type": "mot",
+    "mot": "es la una",
+    "src": 191,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Pour toutes les autres heures, on dit son las : son las dos (sonn lass doss),",
+   "texte": "Pour toutes les autres heures, on dit son las : son las dos (sonn lass doss), « il est deux heures ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -56,28 +59,19 @@
    }
   },
   {
-   "texte": "« il est deux heures » ; son las cinco (sonn lass sinn-co), « il est cinq heures ».",
+   "texte": "Son las cinco (sonn lass sinn-co), « il est cinq heures ». Pour les minutes, on ajoute : y cuarto (i couar-to), « et quart ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "son las",
-     "son las cinco"
-    ]
-   }
-  },
-  {
-   "texte": "Pour les minutes, on ajoute : y cuarto (i couar-to), « et quart » ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "son las cinco",
      "y cuarto"
     ]
    }
   },
   {
-   "texte": "y media (i mé-dia), « et demie » ; menos cuarto (mé-noss couar-to), « moins le quart ».",
+   "texte": "Y media (i mé-dia), « et demie ». Menos cuarto (mé-noss couar-to), « moins le quart ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,27 +85,33 @@
    "texte": "Exemple : son las tres y media, « il est trois heures et demie ».",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "liste",
+    "lignes": [
+     "son las tres y media",
+     "il est trois heures",
+     "demie"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Quand l'heure est pile, on dit en punto (ènn poun-to) : son las ocho en punto, « il est huit heures pile ».",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
      "son las",
-     "y media",
-     "son las tres y media"
+     "en punto",
+     "son las ocho en punto"
     ]
    }
   },
   {
-   "texte": "En Espagne, le soir du 31 décembre, on mange douze grains de raisin,",
+   "texte": "En Espagne, le soir du 31 décembre, on mange douze grains de raisin, un à chaque coup de minuit, pour porter chance.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "un à chaque coup de minuit, pour porter chance.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 191,
     "zoom": [
      60,
@@ -150,5 +150,6 @@
  "carte": 191,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-10"
 }

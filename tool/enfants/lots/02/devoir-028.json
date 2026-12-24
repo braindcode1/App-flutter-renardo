@@ -53,8 +53,8 @@
     "type": "image",
     "src": 28,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -62,9 +62,12 @@
    "texte": "Quand tu es triste, inquiet ou que quelque chose te gêne, parle à une vraie personne.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vraie personne"
+    "type": "mot",
+    "mot": "vraie personne",
+    "src": 28,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -72,8 +75,13 @@
    "texte": "Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 28,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -102,5 +110,6 @@
  "carte": 28,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-28"
 }

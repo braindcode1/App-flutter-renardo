@@ -10,32 +10,38 @@
  "accroche": "Le diagramme circulaire",
  "pages": [
   {
-   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts.",
+   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts. Le disque entier montre le total.",
    "dessin": {
     "type": "image",
     "src": 457
    }
   },
   {
-   "texte": "Le disque entier montre le total.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "total"
-    ]
-   }
-  },
-  {
    "texte": "Chaque part, ou secteur, montre une réponse : plus la part est grande, plus la réponse est fréquente.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "secteur"
+    "type": "mot",
+    "mot": "secteur",
+    "src": 457,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "On l'appelle aussi « camembert », comme le fromage rond !",
+   "texte": "Exemple : 24 élèves disent comment ils viennent à l'école. La moitié du disque est verte : à pied.",
+   "dessin": {
+    "type": "mot",
+    "mot": "moitié",
+    "src": 457,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On l'appelle aussi « camembert », comme le fromage rond ! C'est un petit surnom, le vrai nom est diagramme circulaire.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 457,
  "pays": "ss",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-28"
 }

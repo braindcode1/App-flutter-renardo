@@ -17,21 +17,24 @@
    }
   },
   {
-   "texte": "Une année a 12 mois, de janvier à décembre.",
+   "texte": "Une année a 12 mois, de janvier à décembre. Sur un calendrier, on lit la date : par exemple « mardi 3 mars ».",
    "dessin": {
     "type": "mots",
     "mots": [
      "année",
-     "12 mois"
+     "12 mois",
+     "calendrier"
     ]
    }
   },
   {
-   "texte": "Sur un calendrier, on lit la date : par exemple « mardi 3 mars ».",
+   "texte": "Hier, aujourd'hui, demain : ces mots disent si un jour est passé, présent ou à venir.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "calendrier"
+    "type": "image",
+    "src": 136,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +52,6 @@
  "carte": 136,
  "pays": "st",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-23"
 }

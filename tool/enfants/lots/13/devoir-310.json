@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "En France, les gens font des métiers très variés.",
+   "texte": "En France, les gens font des métiers très variés. On les classe en trois grands groupes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 310
-   }
-  },
-  {
-   "texte": "On les classe en trois grands groupes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 310,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -64,8 +52,8 @@
     "type": "image",
     "src": 310,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -87,8 +75,8 @@
     "type": "image",
     "src": 310,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -96,30 +84,60 @@
    "texte": "Enfin, la plupart des personnes travaillent dans les services : elles rendent service aux autres.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "services"
+    "type": "mot",
+    "mot": "services",
+    "src": 310,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France ;",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Ce sont les enseignants, les médecins, les vendeurs, les chauffeurs de bus ou les employés de bureau.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "bureau",
+    "src": 310,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "aujourd'hui, c'est moins de trois sur cent.",
+   "texte": "Aujourd'hui, environ trois travailleurs sur quatre travaillent dans les services, surtout en ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "services",
+    "src": 310,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 310,
     "zoom": [
      60,
      40
     ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, c'est moins de trois sur cent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -153,5 +171,6 @@
  "carte": 310,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-06"
 }

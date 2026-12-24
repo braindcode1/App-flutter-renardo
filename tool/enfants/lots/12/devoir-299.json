@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "Le lapin est devant l'arbre, l'écureuil est derrière.",
+   "texte": "Le lapin est devant l'arbre, l'écureuil est derrière. Le hibou est au-dessus du buisson, la souris est au-dessous.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "devant",
-     "derrière"
-    ]
-   }
-  },
-  {
-   "texte": "Le hibou est au-dessus du buisson, la souris est au-dessous.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "derrière",
      "au-dessus",
      "au-dessous"
     ]
@@ -60,9 +51,12 @@
    "texte": "Le crayon est entre la gomme et la règle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "entre"
+    "type": "mot",
+    "mot": "entre",
+    "src": 299,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,9 +75,12 @@
    "texte": "Pour t'aider, tu peux mettre une gommette sur ta main droite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "droite"
+    "type": "mot",
+    "mot": "droite",
+    "src": 299,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -100,11 +97,28 @@
    }
   },
   {
+   "texte": "Pour être d'accord, mettez-vous côte à côte, tournés dans le même sens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 299,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Environ neuf personnes sur dix écrivent avec la main droite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 299,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +152,6 @@
  "carte": 299,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-26"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "L'aire mesure une surface plate.",
+   "texte": "L'aire mesure une surface plate. Pour un rectangle : longueur × largeur.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,35 +35,12 @@
    }
   },
   {
-   "texte": "Pour un rectangle : longueur × largeur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 472,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Un rectangle de 8 cm sur 5 cm a une aire de 8 × 5 = 40 cm².",
+   "texte": "Un rectangle de 8 cm sur 5 cm a une aire de 8 × 5 = 40 cm². Le volume mesure la place occupée dans l'espace.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
      "8 × 5 = 40"
-    ]
-   }
-  },
-  {
-   "texte": "Le volume mesure la place occupée dans l'espace.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "volume",
-     "dans l'espace"
     ]
    }
   },
@@ -86,34 +63,54 @@
     "type": "image",
     "src": 472,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Sur le fond, je pose 4 × 3 = 12 cubes : c'est une couche.",
+   "texte": "Sur le fond, je pose 4 × 3 = 12 cubes : c'est une couche. Il y a 2 couches : 12 × 2 = 24.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "4 × 3 = 12"
+     "4 × 3 = 12",
+     "12 × 2 = 24"
     ]
    }
   },
   {
-   "texte": "Un cube de 10 cm d'arête contient 10 × 10 × 10 = 1 000 petits cubes de 1 cm³.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le volume est de 24 cm³. Pour une forme bizarre faite de cubes, je les compte, sans oublier les cubes cachés derrière !",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "volume",
+     "24 cm³",
+     "cubes cachés",
+     "cm³"
+    ]
    }
   },
   {
-   "texte": "On peut y verser exactement 1 litre d'eau.",
+   "texte": "Retiens bien : une longueur s'écrit en cm, une aire en cm² et un volume en cm³.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une longueur s'écrit en cm",
+     "une aire en cm²",
+     "un volume en cm³"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un cube de 10 cm d'arête contient 10 × 10 × 10 = 1 000 petits cubes de 1 cm³. On peut y verser exactement 1 litre d'eau.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 472,
     "zoom": [
      60,
@@ -152,5 +149,6 @@
  "carte": 472,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-16"
 }

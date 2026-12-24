@@ -38,31 +38,25 @@
    "texte": "Il a trois bandes verticales de même largeur : bleu, blanc, rouge, le bleu étant du côté du mât.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bleu, blanc, rouge"
-    ]
-   }
-  },
-  {
-   "texte": "Il est né pendant la Révolution française : le bleu",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Révolution française"
-    ]
-   }
-  },
-  {
-   "texte": "et le rouge étaient les couleurs de Paris, le blanc celle du roi.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "bleu, blanc, rouge",
     "src": 243,
     "zoom": [
-     25,
-     65
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il est né pendant la Révolution française : le bleu et le rouge étaient les couleurs de Paris, le blanc celle du roi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Révolution française",
+    "src": 243,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -73,8 +67,8 @@
     "type": "image",
     "src": 243,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -93,25 +87,46 @@
    "texte": "Elle porte souvent un bonnet phrygien, un bonnet rouge qui symbolise la liberté.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bonnet phrygien"
+    "type": "mot",
+    "mot": "bonnet phrygien",
+    "src": 243,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le drapeau européen a toujours douze étoiles :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Son buste se trouve dans les mairies, et son visage apparaît sur les timbres.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 243,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "ce nombre ne change pas quand un nouveau pays entre dans l'Union européenne.",
+   "texte": "À côté du drapeau français flotte souvent le drapeau européen, bleu avec douze étoiles jaunes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "drapeau européen",
+    "src": 243,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau européen a toujours douze étoiles : ce nombre ne change pas quand un nouveau pays entre dans l'Union européenne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 243,
     "zoom": [
      60,
@@ -150,5 +165,6 @@
  "carte": 243,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-31"
 }

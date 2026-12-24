@@ -21,22 +21,24 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "protège",
-     "donnée personnelle"
+     "ton nom",
+     "ton adresse",
+     "ta photo"
     ]
    }
   },
   {
-   "texte": "Ton visage t'appartient aussi : c'est le droit à l'image.",
+   "texte": "Ton visage t'appartient aussi : c'est le droit à l'image. Avant de diffuser une photo de quelqu'un, on demande son accord.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "droit à l'image"
+     "droit à l'image",
+     "accord"
     ]
    }
   },
   {
-   "texte": "Une photo prise avec un téléphone peut contenir des informations cachées,",
+   "texte": "Une photo prise avec un téléphone peut contenir des informations cachées, comme la date et parfois l'endroit exact où elle a été prise.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 562,
  "pays": "nl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-19"
 }

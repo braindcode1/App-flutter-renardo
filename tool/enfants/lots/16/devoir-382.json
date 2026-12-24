@@ -47,17 +47,22 @@
    }
   },
   {
-   "texte": "Elle utilise des astuces : une musique joyeuse, des couleurs vives,",
+   "texte": "Elle utilise des astuces : une musique joyeuse, des couleurs vives, des enfants qui rient, des mots comme « nouveau » ou « offert ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "astuces"
-    ]
+    "type": "liste",
+    "lignes": [
+     "une musique joyeuse",
+     "des couleurs vives",
+     "des enfants qui rient",
+     "des mots comme « nouveau",
+     "offert"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "des enfants qui rient, des mots comme « nouveau » ou « offert ».",
+   "texte": "Elle montre les qualités du produit, jamais ses défauts.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -69,10 +74,11 @@
    }
   },
   {
-   "texte": "Elle montre les qualités du produit, jamais ses défauts.",
+   "texte": "Parfois, elle est cachée : une personne qui présente un jouet dans une vidéo peut être payée par l'entreprise.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "cachée",
     "src": 382,
     "zoom": [
      75,
@@ -81,38 +87,49 @@
    }
   },
   {
-   "texte": "Parfois, elle est cachée : une personne qui présente un jouet dans une vidéo peut être payée par l'entreprise.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "cachée"
-    ]
-   }
-  },
-  {
    "texte": "Elle doit alors l'indiquer, par exemple avec le mot « publicité ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "publicité"
+    "type": "mot",
+    "mot": "publicité",
+    "src": 382,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour être un consommateur malin, pose-toi trois questions : qui veut me vendre quelque chose ?",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "consommateur malin",
+    "src": 382,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "de publicité pendant les programmes destinés aux enfants de moins de 12 ans.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Qu'est-ce qu'on ne me montre pas ? En ai-je vraiment besoin ?",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 382,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus de publicité pendant les programmes destinés aux enfants de moins de 12 ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 382,
     "zoom": [
      60,
@@ -150,5 +167,6 @@
  "carte": 382,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-17"
 }

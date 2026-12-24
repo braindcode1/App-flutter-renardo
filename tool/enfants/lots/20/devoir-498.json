@@ -51,9 +51,12 @@
    "texte": "Quand un spermatozoïde rencontre un ovule et s'unit à lui, c'est la fécondation.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fécondation"
+    "type": "mot",
+    "mot": "fécondation",
+    "src": 498,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -69,7 +72,7 @@
    }
   },
   {
-   "texte": "Chez la poule et la jument, la fécondation a lieu dans le corps de la femelle.",
+   "texte": "Chez la poule et la jument, la fécondation a lieu dans le corps de la femelle. Chez la truite, elle a lieu dans l'eau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -80,14 +83,39 @@
    }
   },
   {
-   "texte": "Chez la truite, elle a lieu dans l'eau.",
+   "texte": "Ensuite, tout change ! La poule est ovipare : l'embryon grandit dans l'œuf pondu et se nourrit de ses réserves, surtout du jaune.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "embryon",
+     "ovipare",
+     "réserves"
+    ]
+   }
+  },
+  {
+   "texte": "La jument est vivipare : le petit grandit dans son utérus, et reçoit nourriture et oxygène de sa mère par le cordon ombilical.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vivipare",
+     "utérus",
+     "cordon ombilical"
+    ]
+   }
+  },
+  {
+   "texte": "Le poulain naît après environ onze mois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "onze mois",
     "src": 498,
     "zoom": [
      30,
-     40
+     45
     ]
    }
   },
@@ -95,8 +123,13 @@
    "texte": "Les œufs de poule que l'on mange n'ont en général pas été fécondés : ils ne peuvent donc pas donner de poussin.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 498,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,5 +163,6 @@
  "carte": 498,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-12"
 }

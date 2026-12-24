@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps :",
+   "texte": "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "la même mélodie"
-    ]
-   }
-  },
-  {
-   "texte": "le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "la même mélodie",
      "un peu après"
     ]
    }
   },
   {
-   "texte": "Le mot canon vient d'un mot grec qui veut dire « règle ».",
+   "texte": "Les phrases se superposent et sonnent bien ensemble.",
+   "dessin": {
+    "type": "mot",
+    "mot": "superposent",
+    "src": 610,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 610,
  "pays": "tn",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-26"
 }

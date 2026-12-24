@@ -17,18 +17,20 @@
    }
   },
   {
-   "texte": "Des inventions leur permettent d'aller au grand large : la caravelle, un bateau rapide, la boussole,",
+   "texte": "Des inventions leur permettent d'aller au grand large : la caravelle, un bateau rapide, et la boussole, qui indique le nord.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "grand large",
-     "caravelle",
-     "boussole"
-    ]
+    "type": "liste",
+    "lignes": [
+     "la caravelle",
+     "un bateau rapide",
+     "la boussole",
+     "qui indique le nord"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "qui indique le nord, l'astrolabe, qui aide à se repérer avec les étoiles, et de meilleures cartes.",
+   "texte": "Il y a aussi l'astrolabe, qui aide à se repérer avec les étoiles, et de meilleures cartes.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -38,7 +40,7 @@
    }
   },
   {
-   "texte": "Magellan est mort pendant le voyage : seuls 18 marins environ,",
+   "texte": "Magellan est mort pendant le voyage : seuls 18 marins environ, sur près de 240 au départ, sont revenus en Espagne.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +53,6 @@
  "carte": 58,
  "pays": "mz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-18"
 }

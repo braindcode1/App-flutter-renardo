@@ -17,27 +17,30 @@
    }
   },
   {
-   "texte": "Pour qu'une mesure soit utile, il faut garder les mêmes conditions :",
+   "texte": "Pour qu'une mesure soit utile, il faut garder les mêmes conditions : même distance, même terrain, même façon de mesurer.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "même distance",
+     "même terrain",
+     "même façon de mesurer"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Note la date, l'activité, le résultat avec son unité (secondes, mètres, tours) et ta sensation : facile, moyen, dur.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "mêmes conditions"
+     "facile",
+     "moyen",
+     "dur"
     ]
    }
   },
   {
-   "texte": "même distance, même terrain, même façon de mesurer.",
-   "dessin": {
-    "type": "image",
-    "src": 585,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel.",
+   "texte": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel. Tomber en arrière coûte donc des centimètres !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 585,
  "pays": "cz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-03"
 }

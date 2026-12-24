@@ -95,9 +95,12 @@
    "texte": "Quand tu cours, tu respires plus vite : tes muscles réclament plus d'oxygène.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "oxygène"
+    "type": "mot",
+    "mot": "oxygène",
+    "src": 209,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -105,8 +108,13 @@
    "texte": "Le poumon gauche est un peu plus petit que le poumon droit : il laisse de la place au cœur.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 209,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +148,6 @@
  "carte": 209,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-28"
 }

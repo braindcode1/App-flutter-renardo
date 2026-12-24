@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "L'Égypte s'étend le long du Nil.",
+   "texte": "L'Égypte s'étend le long du Nil. Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 73
-   }
-  },
-  {
-   "texte": "Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 73,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -61,9 +49,12 @@
    "texte": "Il est dirigé par le pharaon, un roi considéré comme le lien entre les dieux et les humains.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pharaon"
+    "type": "mot",
+    "mot": "pharaon",
+    "src": 73,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -79,22 +70,27 @@
    }
   },
   {
-   "texte": "Les Égyptiens sont polythéistes : ils prient de nombreux dieux.",
+   "texte": "Les Égyptiens sont polythéistes : ils prient de nombreux dieux. Ils écrivent avec des hiéroglyphes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "polythéistes"
+     "polythéistes",
+     "hiéroglyphes"
     ]
    }
   },
   {
-   "texte": "Ils écrivent avec des hiéroglyphes.",
+   "texte": "Ramsès II est un pharaon bâtisseur : il fait creuser le temple d'Abou Simbel. Les grandes villes sont Memphis et Thèbes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "hiéroglyphes"
+     "pharaon",
+     "Ramsès II",
+     "Abou Simbel",
+     "Memphis",
+     "Thèbes"
     ]
    }
   },
@@ -102,8 +98,13 @@
    "texte": "Le tombeau de Ramsès II a été creusé dans la roche, dans la vallée des Rois, près de Thèbes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 73,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +138,6 @@
  "carte": 73,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-14"
 }

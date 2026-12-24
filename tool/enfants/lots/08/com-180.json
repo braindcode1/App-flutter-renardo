@@ -17,25 +17,28 @@
    }
   },
   {
-   "texte": "1. Le captage : on la pompe dans une rivière, un lac",
+   "texte": "1. Le captage : on la pompe dans une rivière, un lac ou une nappe souterraine, une réserve d'eau cachée dans les roches.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "captage"
-    ]
-   }
-  },
-  {
-   "texte": "ou une nappe souterraine, une réserve d'eau cachée dans les roches.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "captage",
      "nappe souterraine"
     ]
    }
   },
   {
-   "texte": "En France, une personne utilise chez elle environ 150 litres d'eau par jour :",
+   "texte": "En France, environ deux tiers de l'eau du robinet viennent du sous-sol.",
+   "dessin": {
+    "type": "image",
+    "src": 529,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, une personne utilise chez elle environ 150 litres d'eau par jour : douche, toilettes, vaisselle, lessive, cuisine…",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +51,6 @@
  "carte": 529,
  "pays": "is",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-29"
 }

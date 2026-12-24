@@ -35,63 +35,31 @@
    }
   },
   {
-   "texte": "Divise cette longueur par le diamètre.",
+   "texte": "Divise cette longueur par le diamètre. Petite assiette ou grande roue, tu trouves toujours un peu plus de 3 !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "diamètre"
-    ]
-   }
-  },
-  {
-   "texte": "Petite assiette ou grande roue, tu trouves toujours un peu plus de 3 !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "diamètre",
     "src": 471,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Ce nombre s'appelle pi et s'écrit π.",
+   "texte": "Ce nombre s'appelle pi et s'écrit π. Il vaut environ 3,14, mais ses chiffres après la virgule ne s'arrêtent jamais.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "pi",
-     "π"
-    ]
-   }
-  },
-  {
-   "texte": "Il vaut environ 3,14, mais ses chiffres après la virgule ne s'arrêtent jamais.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "3,14"
     ]
    }
   },
   {
-   "texte": "La formule : périmètre = π × diamètre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "périmètre",
-     "diamètre",
-     "π",
-     "périmètre = π × diamètre"
-    ]
-   }
-  },
-  {
-   "texte": "Pour un cercle de 10 cm de diamètre : 3,14 × 10 = 31,4, donc environ 31,4 cm.",
+   "texte": "La formule : périmètre = π × diamètre. Pour un cercle de 10 cm de diamètre : 3,14 × 10 = 31,4, donc environ 31,4 cm.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -101,18 +69,33 @@
    }
   },
   {
-   "texte": "Le symbole π est une lettre grecque.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Si je connais le rayon, je le double d'abord. Rayon 3 cm : le diamètre est 6 cm, et 3,14 × 6 = 18,84, donc environ 18,84 cm.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "calcul",
+    "etapes": [
+     "3,14 × 6 = 18,84"
+    ]
    }
   },
   {
-   "texte": "C'est la première lettre du mot grec qui veut dire « périmètre ».",
+   "texte": "Si le diamètre double, le périmètre double aussi : ils sont proportionnels.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périmètre",
+     "diamètre",
+     "double"
+    ]
+   }
+  },
+  {
+   "texte": "Le symbole π est une lettre grecque. C'est la première lettre du mot grec qui veut dire « périmètre ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 471,
     "zoom": [
      60,
@@ -138,9 +121,9 @@
      "un tour",
      "périmètre",
      "diamètre",
-     "pi",
-     "π",
-     "3,14"
+     "3,14",
+     "périmètre = π × diamètre",
+     "31,4 cm"
     ]
    }
   }
@@ -151,5 +134,6 @@
  "carte": 471,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-15"
 }

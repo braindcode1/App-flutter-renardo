@@ -10,14 +10,36 @@
  "accroche": "Mi casa : les pièces de la maison",
  "pages": [
   {
-   "texte": "Ma maison se dit mi casa (mi ka-sa).",
+   "texte": "Ma maison se dit mi casa (mi ka-sa). Voici les pièces : la cocina (ko-si-na), la cuisine. El salón (sa-lonn), le salon.",
    "dessin": {
     "type": "image",
     "src": 184
    }
   },
   {
-   "texte": "La lettre ñ s'appelle « eñe » (é-gné) : elle n'existe pas en français,",
+   "texte": "El dormitorio (dor-mi-to-rio), la chambre. El baño (ba-gno), la salle de bains. El jardín (khar-dinn), le jardin.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el dormitorio",
+     "el baño",
+     "el jardín"
+    ]
+   }
+  },
+  {
+   "texte": "Le ñ de « baño » se prononce comme « gn » dans « montagne ».",
+   "dessin": {
+    "type": "image",
+    "src": 184,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La lettre ñ s'appelle « eñe » (é-gné) : elle n'existe pas en français, mais elle fait partie de l'alphabet espagnol.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -30,5 +52,6 @@
  "carte": 184,
  "pays": "bo",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-18"
 }

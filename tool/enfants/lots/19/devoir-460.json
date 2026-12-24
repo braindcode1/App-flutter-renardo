@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits.",
+   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits. Son nom dépend souvent du nombre de côtés.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 460
-   }
-  },
-  {
-   "texte": "Son nom dépend souvent du nombre de côtés.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 460,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -72,19 +60,7 @@
    }
   },
   {
-   "texte": "Vu de côté, un abat-jour a souvent cette forme.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 460,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "S'il a en plus des angles droits, c'est un trapèze rectangle.",
+   "texte": "Vu de côté, un abat-jour a souvent cette forme. S'il a en plus des angles droits, c'est un trapèze rectangle.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -95,23 +71,73 @@
    }
   },
   {
+   "texte": "Un pentagone ou un hexagone est régulier quand tous ses côtés ont la même longueur et tous ses angles la même mesure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pentagone",
+     "hexagone",
+     "régulier"
+    ]
+   }
+  },
+  {
+   "texte": "Mais une figure à 6 côtés inégaux est aussi un hexagone !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "hexagone",
+    "src": 460,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour nommer un polygone, je compte ses côtés : il a autant de sommets que de côtés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "polygone",
+     "compte ses côtés",
+     "sommets"
+    ]
+   }
+  },
+  {
+   "texte": "On écrit une lettre à chaque sommet, par exemple ABCDE.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 460,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "« Penta » veut dire cinq en grec, et « hexa » veut dire six.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 460,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "C'est pour cela que la France, qui a à peu près six côtés, est surnommée l'Hexagone.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 460,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -145,5 +171,6 @@
  "carte": 460,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-04"
 }

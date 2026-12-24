@@ -47,7 +47,7 @@
    }
   },
   {
-   "texte": "Exemples : Me gusta nadar (na-dar), j'aime nager ; Me gusta dibujar (di-bou-khar),",
+   "texte": "Exemples : Me gusta nadar (na-dar), j'aime nager. Me gusta dibujar (di-bou-khar), j'aime dessiner.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -59,7 +59,7 @@
    }
   },
   {
-   "texte": "j'aime dessiner ; No me gusta bailar (baï-lar), je n'aime pas danser.",
+   "texte": "No me gusta bailar (baï-lar), je n'aime pas danser. On dit aussi Me gusta el fútbol (el fout-bol), j'aime le football.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -67,41 +67,33 @@
      "Me gusta",
      "No me gusta",
      "No me gusta bailar",
+     "Me gusta el fútbol",
      "No"
     ]
    }
   },
   {
-   "texte": "On dit aussi Me gusta el fútbol (el fout-bol), j'aime le football.",
+   "texte": "Avec plusieurs choses, on ajoute un « n » : Me gustan los animales (mé gous-tann los a-ni-ma-lès), j'aime les animaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Me gusta",
-     "Me gusta el fútbol"
-    ]
-   }
-  },
-  {
-   "texte": "Avec plusieurs choses, on ajoute un « n » :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Me gustan los animales",
     "src": 195,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Me gustan los animales (mé gous-tann los a-ni-ma-lès), j'aime les animaux.",
+   "texte": "Pour poser la question : ¿Te gusta cantar? (té gous-ta can-tar), « aimes-tu chanter ? ». On répond Sí (si) ou No (no).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Me gusta",
-     "Me gustan los animales"
+     "¿Te gusta cantar?",
+     "Sí",
+     "No"
     ]
    }
   },
@@ -109,8 +101,13 @@
    "texte": "En espagnol, une question commence par un point d'interrogation à l'envers : ¿Te gusta cantar?",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 195,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -144,5 +141,6 @@
  "carte": 195,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-14"
 }

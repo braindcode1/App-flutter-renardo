@@ -49,9 +49,12 @@
    "texte": "Les océans couvrent environ 70 % de la Terre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "70 %"
+    "type": "mot",
+    "mot": "70 %",
+    "src": 37,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -64,40 +67,33 @@
      "Pacifique",
      "Atlantique",
      "Indien",
-     "Arctique"
-    ]
-   }
-  },
-  {
-   "texte": "Les grandes terres s'appellent les continents : l'Europe,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "continents",
-     "Europe"
-    ]
-   }
-  },
-  {
-   "texte": "l'Afrique, l'Asie, l'Amérique, l'Océanie et l'Antarctique.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "Arctique",
-     "Afrique",
-     "Asie",
-     "Amérique"
+     "Austral"
     ]
    }
   },
   {
-   "texte": "On sépare souvent l'Amérique en deux : l'Amérique du Nord et l'Amérique du Sud.",
+   "texte": "Les grandes terres s'appellent les continents : l'Europe, l'Afrique, l'Asie, l'Amérique, l'Océanie et l'Antarctique.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "l'Europe",
+     "l'Afrique",
+     "l'Asie",
+     "l'Amérique",
+     "l'Océanie",
+     "l'Antarctique"
+    ]
+   }
+  },
+  {
+   "texte": "On sépare souvent l'Amérique en deux : l'Amérique du Nord et l'Amérique du Sud. La France se trouve en Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Europe",
      "Amérique"
     ]
    }
@@ -106,20 +102,21 @@
    "texte": "L'Antarctique est un continent presque entièrement recouvert de glace.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 37,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Personne n'y habite toute l'année, à part des scientifiques.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 37,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -153,5 +150,6 @@
  "carte": 37,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-06"
 }

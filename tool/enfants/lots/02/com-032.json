@@ -19,10 +19,24 @@
   {
    "texte": "Par exemple : « Me llamo Tomatina. » Les deux ll ensemble se prononcent comme un y.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ll",
-     "y"
+    "type": "mot",
+    "mot": "ll",
+    "src": 178,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander le prénom de quelqu'un, on dit ¿Cómo te llamas? (ko-mo té ya-mass) : comment t'appelles-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Cómo te llamas?",
+    "src": 178,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -40,5 +54,6 @@
  "carte": 178,
  "pays": "mg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-01"
 }

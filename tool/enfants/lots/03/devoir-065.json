@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La Première Guerre mondiale dure de 1914 à 1918.",
+   "texte": "La Première Guerre mondiale dure de 1914 à 1918. En France, les combats ont lieu surtout dans le nord et l'est du pays.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,32 +35,12 @@
    }
   },
   {
-   "texte": "En France, les combats ont lieu surtout dans le nord et l'est du pays.",
+   "texte": "Les soldats français, appelés les poilus, vivent pendant des mois dans des tranchées, dans la boue, le froid et le danger.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "nord",
-     "est"
-    ]
-   }
-  },
-  {
-   "texte": "Les soldats français, appelés les poilus,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "poilus"
-    ]
-   }
-  },
-  {
-   "texte": "vivent pendant des mois dans des tranchées, dans la boue, le froid et le danger.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "poilus",
      "tranchées"
     ]
    }
@@ -69,29 +49,45 @@
    "texte": "Une grande bataille a lieu à Verdun, en 1916.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Verdun"
+    "type": "mot",
+    "mot": "Verdun",
+    "src": 65,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Toute la population participe : les femmes remplacent les hommes dans les champs",
+   "texte": "Toute la population participe : les femmes remplacent les hommes dans les champs et les usines, et des soldats viennent des colonies.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "femmes"
-    ]
-   }
-  },
-  {
-   "texte": "et les usines, et des soldats viennent des colonies.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "femmes",
      "colonies"
+    ]
+   }
+  },
+  {
+   "texte": "L'armistice, qui arrête les combats, est signé le 11 novembre 1918.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "armistice",
+     "11 novembre 1918"
+    ]
+   }
+  },
+  {
+   "texte": "La guerre a fait environ 10 millions de morts au combat, dont 1,4 million de Français.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "10 millions de morts",
+     "1,4 million de Français"
     ]
    }
   },
@@ -99,8 +95,13 @@
    "texte": "Le bleuet est la fleur du souvenir en France : il rappelle la couleur de l'uniforme des jeunes soldats de 1915.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 65,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -118,9 +119,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "Première Guerre mondiale",
      "1914 à 1918",
      "nord",
-     "est",
      "poilus",
      "tranchées",
      "Verdun"
@@ -134,5 +135,6 @@
  "carte": 65,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-06"
 }

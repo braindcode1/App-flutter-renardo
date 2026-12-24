@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand on mélange deux couleurs primaires, on obtient une couleur secondaire.",
+   "texte": "Quand on mélange deux couleurs primaires, on obtient une couleur secondaire. Rouge + jaune = orange, comme une carotte.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,31 +35,12 @@
    }
   },
   {
-   "texte": "Rouge + jaune = orange, comme une carotte.",
+   "texte": "Jaune + bleu = vert, comme une feuille. Bleu + rouge = violet, comme une prune.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Rouge + jaune = orange"
-    ]
-   }
-  },
-  {
-   "texte": "Jaune + bleu = vert, comme une feuille.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Jaune + bleu = vert"
-    ]
-   }
-  },
-  {
-   "texte": "Bleu + rouge = violet, comme une prune.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Jaune + bleu = vert",
      "Bleu + rouge = violet"
     ]
    }
@@ -71,8 +52,8 @@
     "type": "image",
     "src": 258,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -99,18 +80,23 @@
    }
   },
   {
-   "texte": "En français, le mot « orange » a d'abord désigné le fruit ;",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Astuce : mélange sur une palette ou une vieille assiette, et rince ton pinceau entre deux couleurs.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 258,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "c'est plus tard qu'il est devenu le nom de la couleur.",
+   "texte": "En français, le mot « orange » a d'abord désigné le fruit ; c'est plus tard qu'il est devenu le nom de la couleur.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 258,
     "zoom": [
      60,
@@ -149,5 +135,6 @@
  "carte": 258,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-15"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Vrai, faux ou on ne sait pas ?.",
+   "texte": "Aujourd'hui, je vous présente : Vrai, faux ou on ne sait pas ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,62 +35,11 @@
    }
   },
   {
-   "texte": "Écoute : « Tous les écureuils de la ronde portent un bonnet rouge.",
+   "texte": "Écoute : « Tous les écureuils de la ronde portent un bonnet rouge. Noisette est un écureuil de la ronde. » Noisette porte un bonnet rouge ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tous"
-    ]
-   }
-  },
-  {
-   "texte": "Noisette est un écureuil de la ronde. » Noisette porte un bonnet rouge ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 348,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Vrai, c'est sûr. Le bonnet de Noisette est vert ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Vrai"
-    ]
-   }
-  },
-  {
-   "texte": "Faux, car il est rouge. Noisette porte des bottes ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Faux"
-    ]
-   }
-  },
-  {
-   "texte": "On ne sait pas : le texte ne parle pas de bottes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "On ne sait pas"
-    ]
-   }
-  },
-  {
-   "texte": "On ne devine pas et on n'invente pas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "tous",
     "src": 348,
     "zoom": [
      70,
@@ -99,18 +48,60 @@
    }
   },
   {
-   "texte": "L'autruche est le plus grand oiseau du monde.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Vrai, c'est sûr. Le bonnet de Noisette est vert ? Faux, car il est rouge. Noisette porte des bottes ?",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "Vrai",
+     "Faux"
+    ]
    }
   },
   {
-   "texte": "Elle ne vole pas, mais elle court très vite.",
+   "texte": "On ne sait pas : le texte ne parle pas de bottes. On ne devine pas et on n'invente pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "On ne sait pas",
+    "src": 348,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les petits mots tous, aucun et certains sont très importants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tous",
+     "aucun",
+     "certains"
+    ]
+   }
+  },
+  {
+   "texte": "« Certains oiseaux ne volent pas » est une phrase vraie : l'autruche et le manchot ne volent pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "certains",
+    "src": 348,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'autruche est le plus grand oiseau du monde. Elle ne vole pas, mais elle court très vite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 348,
     "zoom": [
      60,
@@ -149,5 +140,6 @@
  "carte": 348,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-14"
 }

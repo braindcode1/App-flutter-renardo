@@ -35,53 +35,25 @@
    }
   },
   {
-   "texte": "Voici le jeu des bâtonnets : chacun son tour, on prend 1 ou 2 bâtonnets.",
+   "texte": "Voici le jeu des bâtonnets : chacun son tour, on prend 1 ou 2 bâtonnets. Celui qui prend le dernier gagne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "jeu des bâtonnets",
-     "1 ou 2 bâtonnets"
+     "chacun son tour",
+     "on prend 1",
+     "2 bâtonnets"
     ]
    }
   },
   {
-   "texte": "Celui qui prend le dernier gagne.",
+   "texte": "L'astuce : laisser 3 bâtonnets à l'autre. S'il en prend 1, tu prends les 2 derniers. S'il en prend 2, tu prends le dernier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "dernier"
-    ]
-   }
-  },
-  {
-   "texte": "L'astuce : laisser 3 bâtonnets à l'autre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "dernier",
      "3 bâtonnets"
-    ]
-   }
-  },
-  {
-   "texte": "S'il en prend 1, tu prends les 2 derniers.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dernier"
-    ]
-   }
-  },
-  {
-   "texte": "S'il en prend 2, tu prends le dernier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dernier"
     ]
    }
   },
@@ -92,24 +64,42 @@
     "type": "image",
     "src": 351,
     "zoom": [
-     70,
-     45
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Le jeu des bâtonnets est un jeu très ancien.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Avec 6, c'est pareil : tu laisses 6, puis 3.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 351,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "Une de ses versions s'appelle le jeu de Nim.",
+   "texte": "Pour trouver une stratégie, on essaie, on observe ce qui marche, et on change de plan si besoin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "stratégie",
+     "essaie",
+     "observe",
+     "change"
+    ]
+   }
+  },
+  {
+   "texte": "Le jeu des bâtonnets est un jeu très ancien. Une de ses versions s'appelle le jeu de Nim.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 351,
     "zoom": [
      60,
@@ -148,5 +138,6 @@
  "carte": 351,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-17"
 }

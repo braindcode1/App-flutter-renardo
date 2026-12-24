@@ -17,26 +17,29 @@
    }
   },
   {
-   "texte": "Avant de fabriquer, on cherche plusieurs solutions.",
+   "texte": "Avant de fabriquer, on cherche plusieurs solutions. Idée A : une boîte en bois au toit plat.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plusieurs solutions",
-     "B"
+    "type": "mot",
+    "mot": "plusieurs solutions",
+    "src": 544,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Idée A : une boîte en bois au toit plat.",
+   "texte": "Idée B : une boîte en bois au toit penché. Idée C : une boîte en carton. On dessine un croquis de chaque idée.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "B"
+     "toit penché",
+     "croquis"
     ]
    }
   },
   {
-   "texte": "Un trou d'environ 3 centimètres suffit à une mésange.",
+   "texte": "Un trou d'environ 3 centimètres suffit à une mésange. Un trou plus grand laisserait entrer des oiseaux plus gros.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 544,
  "pays": "pw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-19"
 }

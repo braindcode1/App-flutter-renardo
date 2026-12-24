@@ -19,11 +19,12 @@
   {
    "texte": "De la glace au nuage. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le voyage du glaçon",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 201,
  "pays": "si",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-14"
 }

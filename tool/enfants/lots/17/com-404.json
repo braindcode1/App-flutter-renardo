@@ -17,29 +17,30 @@
    }
   },
   {
-   "texte": "Une recette de cuisine en est un bon exemple :",
+   "texte": "Une recette de cuisine en est un bon exemple : casser les œufs, ajouter la farine, mélanger, faire cuire.",
    "dessin": {
-    "type": "image",
-    "src": 292,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "casser les œufs",
+     "ajouter la farine",
+     "mélanger",
+     "faire cuire"
     ]
    }
   },
   {
-   "texte": "casser les œufs, ajouter la farine, mélanger, faire cuire.",
+   "texte": "Si on change l'ordre, le gâteau est raté ! Un algorithme peut contenir une boucle : « répète 3 fois : fais un pas ».",
    "dessin": {
-    "type": "image",
-    "src": 292,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "algorithme",
+     "ordre",
+     "boucle"
     ]
    }
   },
   {
-   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle,",
+   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +53,6 @@
  "carte": 292,
  "pays": "mw",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-08"
 }

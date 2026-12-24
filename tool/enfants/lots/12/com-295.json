@@ -32,7 +32,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "expression"
+     "joyeuse",
+     "triste",
+     "sérieuse"
     ]
    }
   },
@@ -50,5 +52,6 @@
  "carte": 262,
  "pays": "so",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-22"
 }

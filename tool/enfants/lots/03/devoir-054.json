@@ -35,22 +35,12 @@
    }
   },
   {
-   "texte": "Aux XIe, XIIe et XIIIe siècles, les campagnes sont organisées en seigneuries :",
+   "texte": "Aux XIe, XIIe et XIIIe siècles, les campagnes sont organisées en seigneuries : un seigneur domine un territoire et les gens qui y vivent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "seigneuries",
-     "seigneur"
-    ]
-   }
-  },
-  {
-   "texte": "un seigneur domine un territoire et les gens qui y vivent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "seigneur"
     ]
    }
@@ -75,29 +65,33 @@
     "type": "image",
     "src": 54,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Ils doivent au seigneur des redevances (une part des récoltes",
+   "texte": "Ils doivent au seigneur des redevances (une part des récoltes ou de l'argent) et des corvées : des journées de travail gratuit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "seigneur",
-     "redevances"
+     "redevances",
+     "corvées"
     ]
    }
   },
   {
-   "texte": "ou de l'argent) et des corvées : des journées de travail gratuit.",
+   "texte": "En échange, le seigneur doit les protéger.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "corvées"
+    "type": "mot",
+    "mot": "seigneur",
+    "src": 54,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -105,8 +99,13 @@
    "texte": "Le donjon est la plus haute tour du château : c'était le dernier refuge en cas d'attaque.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 54,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +139,6 @@
  "carte": 54,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-23"
 }

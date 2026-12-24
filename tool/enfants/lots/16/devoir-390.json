@@ -47,7 +47,7 @@
    }
   },
   {
-   "texte": "On se lave les mains avant de manger et de cuisiner, et après être allé aux toilettes,",
+   "texte": "On se lave les mains avant de manger et de cuisiner, et après être allé aux toilettes, avoir joué dehors, s'être mouché ou avoir caressé un animal.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -58,45 +58,41 @@
    }
   },
   {
-   "texte": "avoir joué dehors, s'être mouché ou avoir caressé un animal.",
+   "texte": "Voici comment faire : mouille tes mains, prends du savon, puis frotte pendant environ 30 secondes : les paumes, le dessus des mains, entre les doigts, les ongles et les poignets.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 390,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Voici comment faire : mouille tes mains, prends du savon, puis frotte pendant environ 30 secondes :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "savon",
-     "30 secondes"
-    ]
-   }
-  },
-  {
-   "texte": "les paumes, le dessus des mains, entre les doigts, les ongles et les poignets.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "entre les doigts"
-    ]
+    "type": "liste",
+    "lignes": [
+     "les paumes",
+     "le dessus des mains",
+     "entre les doigts",
+     "les ongles",
+     "les poignets"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Rince bien sous l'eau, puis sèche tes mains avec une serviette propre.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "sèche",
+    "src": 390,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "L'eau seule ne suffit pas : c'est le savon qui aide à décoller la saleté et les microbes.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "sèche"
+     "microbes",
+     "savon"
     ]
    }
   },
@@ -104,8 +100,13 @@
    "texte": "Les microbes sont si petits qu'il faut un microscope pour les voir.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 390,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +140,6 @@
  "carte": 390,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-25"
 }

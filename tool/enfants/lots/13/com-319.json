@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "L'échauffement prépare le corps : le cœur bat plus vite,",
+   "texte": "L'échauffement prépare le corps : le cœur bat plus vite, les muscles deviennent plus chauds et plus souples.",
    "dessin": {
     "type": "image",
     "src": 337,
@@ -28,13 +28,14 @@
    }
   },
   {
-   "texte": "les muscles deviennent plus chauds et plus souples.",
+   "texte": "Sans échauffement, on risque de se faire mal. On commence doucement : on marche, puis on trottine.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "doucement",
     "src": 337,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -52,5 +53,6 @@
  "carte": 337,
  "pays": "tg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-15"
 }

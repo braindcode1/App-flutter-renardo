@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une tempête est un vent très violent, avec des rafales",
+   "texte": "Une tempête est un vent très violent, avec des rafales qui peuvent dépasser 100 km/h : des arbres tombent, des toits s'envolent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,68 @@
    }
   },
   {
-   "texte": "qui peuvent dépasser 100 km/h : des arbres tombent, des toits s'envolent.",
+   "texte": "Une inondation se produit quand l'eau recouvre des terres habituellement sèches.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "inondation",
+    "src": 335,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Après de fortes pluies, une rivière en crue déborde de son lit, ou la mer envahit la côte pendant une tempête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tempête",
+     "crue"
+    ]
+   }
+  },
+  {
+   "texte": "Ces risques naturels sont annoncés à l'avance sur la carte de vigilance : vert, jaune, orange, et rouge pour le danger le plus fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "risques naturels",
+     "carte de vigilance",
+     "rouge"
+    ]
+   }
+  },
+  {
+   "texte": "Les bons réflexes : rester à l'abri, écouter la radio, ne pas s'approcher des rivières, monter à l'étage si l'eau entre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 335,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Ne traverse jamais une route inondée, à pied ou en voiture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "jamais",
+    "src": 335,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Si tu es à l'école, tes parents ne viennent pas te chercher : l'école te protège.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,53 +108,16 @@
    }
   },
   {
-   "texte": "Une inondation se produit quand l'eau recouvre des terres habituellement sèches : après de fortes pluies,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "inondation"
-    ]
-   }
-  },
-  {
-   "texte": "une rivière en crue déborde de son lit, ou la mer envahit la côte pendant une tempête.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "tempête",
-     "crue"
-    ]
-   }
-  },
-  {
-   "texte": "Ces risques naturels sont annoncés à l'avance sur la carte de vigilance :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "risques naturels",
-     "carte de vigilance"
-    ]
-   }
-  },
-  {
-   "texte": "vert, jaune, orange, et rouge pour le danger le plus fort.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "rouge"
-    ]
-   }
-  },
-  {
    "texte": "Trente centimètres d'eau qui coule suffisent à emporter une voiture.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 335,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +151,6 @@
  "carte": 335,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-01"
 }

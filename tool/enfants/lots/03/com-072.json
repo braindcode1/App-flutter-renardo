@@ -2,7 +2,7 @@
  "id": "com-072",
  "serie": "com",
  "genre": "jeu",
- "lecon": 602,
+ "lecon": 608,
  "matiere": "ia",
  "eleve": "lucia",
  "titre": "Le memory des rois",
@@ -19,11 +19,12 @@
   {
    "texte": "Un nom, une histoire. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le memory des rois",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 602,
+ "carte": 608,
  "pays": "bf",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-13"
 }

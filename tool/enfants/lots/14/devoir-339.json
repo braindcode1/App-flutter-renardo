@@ -35,43 +35,25 @@
    }
   },
   {
-   "texte": "Plus on a d'appuis au sol, plus c'est facile : debout sur deux pieds,",
+   "texte": "Plus on a d'appuis au sol, plus c'est facile : debout sur deux pieds, c'est simple ; sur un seul pied, c'est plus difficile.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "appuis"
-    ]
-   }
-  },
-  {
-   "texte": "c'est simple ; sur un seul pied, c'est plus difficile.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "appuis",
     "src": 339,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Pour bien tenir, on gaine son corps : on serre le ventre et les fesses,",
+   "texte": "Pour bien tenir, on gaine son corps : on serre le ventre et les fesses, on regarde un point fixe devant soi et on écarte les bras.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "gaine"
-    ]
-   }
-  },
-  {
-   "texte": "on regarde un point fixe devant soi et on écarte les bras.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "gaine",
      "point fixe"
     ]
    }
@@ -83,8 +65,32 @@
     "type": "image",
     "src": 339,
     "zoom": [
-     30,
-     40
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En gymnastique, on apprend aussi la roulade avant : on pose les mains sur le tapis, on rentre bien le menton contre la poitrine et on roule sur le dos arrondi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roulade avant",
+     "tapis"
+    ]
+   }
+  },
+  {
+   "texte": "On fait toujours les roulades sur un tapis, avec un adulte à côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tapis",
+    "src": 339,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -92,8 +98,13 @@
    "texte": "Au fond de ton oreille, un petit organe appelé le vestibule aide ton cerveau à garder l'équilibre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 339,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +138,6 @@
  "carte": 339,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-05"
 }

@@ -19,23 +19,29 @@
   {
    "texte": "Il a vécu en France, notamment à Arles, en Provence, où le soleil est très lumineux.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Arles"
+    "type": "mot",
+    "mot": "Arles",
+    "src": 265,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "Là-bas, il a peint plusieurs tableaux de tournesols dans un vase.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tournesols dans un vase"
+    "type": "mot",
+    "mot": "tournesols dans un vase",
+    "src": 265,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Van Gogh a peint ses tournesols à Arles",
+   "texte": "Van Gogh a peint ses tournesols à Arles pour décorer la chambre de son ami peintre, Paul Gauguin, qui venait le rejoindre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 265,
  "pays": "co",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-14"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Avec un adulte, on peut demander à une IA d'écrire le programme d'un petit jeu.",
+   "texte": "Avec un adulte, on peut demander à une IA d'écrire le programme d'un petit jeu. Mais elle a besoin d'une description claire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,59 +35,27 @@
    }
   },
   {
-   "texte": "Mais elle a besoin d'une description claire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 32,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Dis-lui : qui est le héros, quel est le but, comment on joue (toucher, glisser le doigt,",
+   "texte": "Dis-lui : qui est le héros, quel est le but, comment on joue (toucher, glisser le doigt, appuyer sur un bouton), ce qui rapporte des points et ce qu'il faut éviter.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "qui",
      "quel est le but",
-     "comment on joue"
-    ]
-   }
-  },
-  {
-   "texte": "appuyer sur un bouton), ce qui rapporte des points et ce qu'il faut éviter.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "qui",
+     "comment on joue",
+     "ce qui rapporte des points",
      "ce qu'il faut éviter"
     ]
    }
   },
   {
-   "texte": "Demande une petite chose à la fois : d'abord le héros",
+   "texte": "Demande une petite chose à la fois : d'abord le héros qui bouge, ensuite les fruits qui sautent, ensuite le score.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 32,
     "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "qui bouge, ensuite les fruits qui sautent, ensuite le score.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "qui"
+     30,
+     45
     ]
    }
   },
@@ -98,8 +66,8 @@
     "type": "image",
     "src": 32,
     "zoom": [
-     70,
-     45
+     25,
+     65
     ]
    }
   },
@@ -107,20 +75,21 @@
    "texte": "Les personnes qui fabriquent des jeux écrivent d'abord leur idée sur une seule page.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 32,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Si l'idée ne tient pas sur une page, elle est trop compliquée !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 32,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -139,7 +108,6 @@
     "type": "mots",
     "mots": [
      "programme",
-     "qui",
      "quel est le but",
      "comment on joue",
      "ce qu'il faut éviter"
@@ -153,5 +121,6 @@
  "carte": 32,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-01"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les vêtements se disent la ropa (ro-pa).",
+   "texte": "Les vêtements se disent la ropa (ro-pa). Voici la camiseta (ka-mi-sé-ta), le tee-shirt. El pantalón, le pantalon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,47 +35,25 @@
    }
   },
   {
-   "texte": "Voici la camiseta (ka-mi-sé-ta), le tee-shirt ; el pantalón, le pantalon ; la falda, la jupe ;",
+   "texte": "La falda, la jupe. El jersey (khèr-séï), le pull. Los zapatos (sa-pa-tos), les chaussures. Los calcetines, les chaussettes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "la camiseta",
-     "el pantalón",
      "la falda",
-     "-s"
-    ]
-   }
-  },
-  {
-   "texte": "el jersey (khèr-séï), le pull ; los zapatos (sa-pa-tos), les chaussures ; los calcetines, les chaussettes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "el jersey",
      "los zapatos",
-     "los calcetines",
-     "-s"
+     "los calcetines"
     ]
    }
   },
   {
-   "texte": "Pour dire ce que tu portes : Llevo (yé-bo), « je porte ».",
+   "texte": "Pour dire ce que tu portes : Llevo (yé-bo), « je porte ». La couleur se met après le nom et s'accorde.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Llevo"
-    ]
-   }
-  },
-  {
-   "texte": "La couleur se met après le nom et s'accorde.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Llevo",
      "après",
      "s'accorde"
     ]
@@ -94,14 +72,29 @@
    }
   },
   {
-   "texte": "Au pluriel, on ajoute -s : los zapatos negros.",
+   "texte": "Au pluriel, on ajoute -s : los zapatos negros. Verde et azul sont pareils au masculin et au féminin : una falda azul.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "los zapatos",
      "-s",
-     "los zapatos negros"
+     "los zapatos negros",
+     "Verde",
+     "azul",
+     "una falda azul"
+    ]
+   }
+  },
+  {
+   "texte": "Au pluriel, azul devient azules. Exemple : Llevo una camiseta blanca y un pantalón azul.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Llevo",
+     "azul",
+     "azules"
     ]
    }
   },
@@ -109,8 +102,13 @@
    "texte": "Ropa ressemble à robe, mais c'est un faux ami : ropa veut dire vêtements, et une robe se dit un vestido.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 486,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -144,5 +142,6 @@
  "carte": 486,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-30"
 }

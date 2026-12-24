@@ -10,29 +10,31 @@
  "accroche": "La symétrie",
  "pages": [
   {
-   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe,",
+   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe, à la même distance, sur une ligne perpendiculaire à l'axe.",
    "dessin": {
     "type": "image",
     "src": 175
    }
   },
   {
-   "texte": "à la même distance, sur une ligne perpendiculaire à l'axe.",
+   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe",
-     "même distance",
-     "perpendiculaire"
+    "type": "mot",
+    "mot": "axe",
+    "src": 175,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
+   "texte": "Avec un axe oblique (en diagonale des carreaux), on compte en suivant les diagonales.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "axe"
+     "axe",
+     "oblique"
     ]
    }
   },
@@ -50,5 +52,6 @@
  "carte": 175,
  "pays": "jp",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-05"
 }

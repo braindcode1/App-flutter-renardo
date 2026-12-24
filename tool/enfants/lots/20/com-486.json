@@ -28,7 +28,20 @@
    }
   },
   {
-   "texte": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument,",
+   "texte": "Pour construire un accord facile au piano, pars de do, saute une note, joue mi, saute encore une note, joue sol : do-mi-sol, c'est l'accord de do majeur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "accord",
+     "do",
+     "mi",
+     "sol",
+     "accord de do majeur"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +54,6 @@
  "carte": 615,
  "pays": "md",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-30"
 }

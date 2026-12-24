@@ -10,27 +10,33 @@
  "accroche": "Au bord de l'eau",
  "pages": [
   {
-   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière,",
+   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière, un adulte me surveille toujours, sans me quitter des yeux.",
    "dessin": {
     "type": "image",
     "src": 370
    }
   },
   {
-   "texte": "un adulte me surveille toujours, sans me quitter des yeux.",
+   "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "adulte me surveille"
+    "type": "mot",
+    "mot": "jamais seul",
+    "src": 370,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
+   "texte": "Je me baigne dans les endroits surveillés, où travaillent des maîtres-nageuses et des maîtres-nageurs.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jamais seul"
+    "type": "mot",
+    "mot": "surveillés",
+    "src": 370,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -48,5 +54,6 @@
  "carte": 370,
  "pays": "pk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-15"
 }

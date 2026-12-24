@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour un problème en plusieurs étapes : 1. je reformule l'histoire avec mes mots ;",
+   "texte": "Pour un problème en plusieurs étapes : 1. je reformule l'histoire avec mes mots.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,27 +35,18 @@
    }
   },
   {
-   "texte": "2. je cherche les questions intermédiaires (ce qu'il faut trouver avant) ;",
+   "texte": "2. je cherche les questions intermédiaires (ce qu'il faut trouver avant). 3. je fais un schéma en barres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "questions intermédiaires"
-    ]
-   }
-  },
-  {
-   "texte": "3. je fais un schéma en barres ; 4. je calcule étape par étape ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "questions intermédiaires",
      "schéma en barres"
     ]
    }
   },
   {
-   "texte": "5. je vérifie si le résultat est réaliste ; 6. je réponds par une phrase.",
+   "texte": "4. je calcule étape par étape. 5. je vérifie si le résultat est réaliste. 6. je réponds par une phrase.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -80,8 +71,13 @@
    "texte": "Les grands chercheurs aussi découpent les gros problèmes en petits morceaux.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 171,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -101,10 +97,10 @@
     "mots": [
      "plusieurs étapes",
      "reformule",
+     "questions intermédiaires",
      "schéma en barres",
      "vérifie",
-     "phrase",
-     "41 €"
+     "phrase"
     ]
    }
   }
@@ -115,5 +111,6 @@
  "carte": 171,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-20"
 }

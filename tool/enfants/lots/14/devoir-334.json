@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un fossile est un reste ou une trace d'un être vivant très ancien, conservé dans la roche :",
+   "texte": "Un fossile est un reste ou une trace d'un être vivant très ancien, conservé dans la roche : une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
+   "texte": "Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les sédiments.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "sédiments",
     "src": 334,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les sédiments.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "sédiments"
     ]
    }
   },
@@ -63,8 +54,8 @@
     "type": "image",
     "src": 334,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -83,26 +74,45 @@
    "texte": "Les roches se déposent en couches : en général, les plus profondes sont les plus anciennes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "roche",
-     "couches"
+    "type": "mot",
+    "mot": "couches",
+    "src": 334,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les fossiles prouvent que des espèces ont disparu, comme les ammonites ou les grands dinosaures, disparus il y a environ 66 millions d'années.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "disparu",
+     "ammonites"
+    ]
    }
   },
   {
-   "texte": "ces roches se sont formées au fond d'une ancienne mer.",
+   "texte": "Le paléontologue étudie les fossiles pour raconter l'histoire de la vie sur Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "paléontologue",
+    "src": 334,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest : ces roches se sont formées au fond d'une ancienne mer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 334,
     "zoom": [
      60,
@@ -141,5 +151,6 @@
  "carte": 334,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-30"
 }

@@ -10,19 +10,10 @@
  "accroche": "Je découvre la guitare",
  "pages": [
   {
-   "texte": "La guitare est un instrument à cordes pincées.",
+   "texte": "La guitare est un instrument à cordes pincées. Elle a le plus souvent six cordes.",
    "dessin": {
     "type": "image",
     "src": 606
-   }
-  },
-  {
-   "texte": "Elle a le plus souvent six cordes.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "six cordes"
-    ]
    }
   },
   {
@@ -36,7 +27,19 @@
    }
   },
   {
-   "texte": "Une guitare acoustique n'a pas besoin d'électricité.",
+   "texte": "La caisse est creuse : elle fait résonner le son.",
+   "dessin": {
+    "type": "mot",
+    "mot": "caisse",
+    "src": 606,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une guitare acoustique n'a pas besoin d'électricité. Une guitare électrique a une caisse souvent pleine : il lui faut un amplificateur pour être bien entendue.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 606,
  "pays": "uy",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-28"
 }

@@ -10,32 +10,37 @@
  "accroche": "Le blues et le jazz",
  "pages": [
   {
-   "texte": "À la fin du XIXe siècle, dans le sud des États-Unis,",
+   "texte": "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues.",
    "dessin": {
     "type": "image",
     "src": 618
    }
   },
   {
-   "texte": "les descendants des Africains réduits en esclavage chantent leurs peines",
+   "texte": "Une phrase est souvent chantée deux fois, puis une autre lui répond.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "esclavage"
+    "type": "mot",
+    "mot": "deux fois",
+    "src": 618,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "et leurs espoirs : c'est le blues.",
+   "texte": "Au début du XXe siècle, à La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le jazz est né.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "blues"
+     "blues",
+     "La Nouvelle-Orléans",
+     "jazz"
     ]
    }
   },
   {
-   "texte": "Le saxophone a été inventé par un Belge, Adolphe Sax,",
+   "texte": "Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +53,6 @@
  "carte": 618,
  "pays": "sk",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-09"
 }

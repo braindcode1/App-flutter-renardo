@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un article de presse raconte un fait réel et récent.",
+   "texte": "Un article de presse raconte un fait réel et récent. Il est écrit par un ou une journaliste.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,52 +35,24 @@
    }
   },
   {
-   "texte": "Il est écrit par un ou une journaliste.",
+   "texte": "En haut, le titre annonce le sujet. Juste dessous, un petit texte, le chapô, résume l'essentiel.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "journaliste"
-    ]
-   }
-  },
-  {
-   "texte": "En haut, le titre annonce le sujet.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "titre"
-    ]
-   }
-  },
-  {
-   "texte": "Juste dessous, un petit texte, le chapô, résume l'essentiel.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "titre",
      "chapô"
     ]
    }
   },
   {
-   "texte": "Une photo a souvent une légende.",
+   "texte": "Une photo a souvent une légende. Pour comprendre, pose cinq questions : qui ?, quoi ?, où ?, quand ?, pourquoi ?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "photo",
-     "légende"
-    ]
-   }
-  },
-  {
-   "texte": "Pour comprendre, pose cinq questions : qui ?, quoi ?, où ?, quand ?, pourquoi ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "légende",
      "qui ?",
      "quoi ?",
      "où ?",
@@ -89,11 +61,55 @@
    }
   },
   {
+   "texte": "Exemple inventé : « Samedi, à Belle-Rive, trente habitants ont planté des arbres pour donner de l'ombre à la cour de l'école. » Qui ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "qui ?",
+    "src": 427,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Des habitants. Quoi ? Ils ont planté des arbres. Où ? À Belle-Rive. Quand ? Samedi. Pourquoi ? Pour avoir de l'ombre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quoi ?",
+     "où ?",
+     "quand ?",
+     "pourquoi ?"
+    ]
+   }
+  },
+  {
+   "texte": "Regarde aussi la date et la source. Et sépare le fait (« trente habitants ») de l'opinion (« c'est la plus belle cour ! »).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "date",
+     "source",
+     "fait",
+     "opinion"
+    ]
+   }
+  },
+  {
    "texte": "L'un des premiers journaux français, La Gazette, a été créé par Théophraste Renaudot en 1631.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 427,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +143,6 @@
  "carte": 427,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-02"
 }

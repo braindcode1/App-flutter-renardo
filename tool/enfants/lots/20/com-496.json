@@ -19,11 +19,12 @@
   {
    "texte": "L'œil du détective. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Pub ou information ?",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 334,
  "pays": "ag",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-10"
 }

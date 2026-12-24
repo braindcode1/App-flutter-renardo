@@ -38,10 +38,11 @@
    "texte": "Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "D",
-     "C"
+    "type": "image",
+    "src": 325,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -49,10 +50,12 @@
    "texte": "La Lune tourne autour de la Terre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tourne autour de la Terre",
-     "D"
+    "type": "mot",
+    "mot": "tourne autour de la Terre",
+    "src": 325,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -60,11 +63,12 @@
    "texte": "Selon sa position, on voit une partie plus ou moins grande de sa face éclairée : ce sont les phases de la Lune.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "phases",
-     "D",
-     "C"
+    "type": "mot",
+    "mot": "phases",
+    "src": 325,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -72,9 +76,12 @@
    "texte": "À la nouvelle lune, on ne la voit presque pas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nouvelle lune"
+    "type": "mot",
+    "mot": "nouvelle lune",
+    "src": 325,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -86,19 +93,32 @@
     "mots": [
      "premier quartier",
      "pleine lune",
-     "dernier quartier",
-     "D"
+     "dernier quartier"
     ]
    }
   },
   {
-   "texte": "Il se passe environ 29 jours et demi entre deux pleines lunes.",
+   "texte": "Il se passe environ 29 jours et demi entre deux pleines lunes. Astuce : la Lune est « menteuse » !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "29 jours et demi",
-     "D"
+    "type": "mot",
+    "mot": "29 jours et demi",
+    "src": 325,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand elle forme un D, elle croît ; quand elle forme un C, elle décroît.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 325,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -106,8 +126,13 @@
    "texte": "La Lune montre toujours la même face à la Terre : depuis chez nous, on ne voit jamais sa face cachée.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 325,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -141,5 +166,6 @@
  "carte": 325,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-21"
 }

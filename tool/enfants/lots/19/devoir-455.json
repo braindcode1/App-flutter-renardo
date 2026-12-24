@@ -59,9 +59,12 @@
    "texte": "Je peux aussi prendre la moitié : 2 pains coûtent 3 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "moitié"
+    "type": "mot",
+    "mot": "moitié",
+    "src": 455,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -76,17 +79,20 @@
    }
   },
   {
-   "texte": "Mais attention, tout n'est pas proportionnel !",
+   "texte": "Mais attention, tout n'est pas proportionnel ! Une musicienne joue une chanson en 3 minutes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "proportionnel"
+    "type": "mot",
+    "mot": "proportionnel",
+    "src": 455,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Une musicienne joue une chanson en 3 minutes.",
+   "texte": "Trois musiciennes ensemble la jouent aussi en 3 minutes, pas en 9 !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -98,18 +104,22 @@
    }
   },
   {
-   "texte": "Une promotion comme « 2 achetés, le 3e offert » casse la proportionnalité :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Avant de calculer, je me demande : « Si j'en prends deux fois plus, est-ce que l'autre nombre double aussi ? »",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "deux fois plus",
+     "double"
+    ]
    }
   },
   {
-   "texte": "trois objets coûtent alors le prix de deux.",
+   "texte": "Une promotion comme « 2 achetés, le 3e offert » casse la proportionnalité : trois objets coûtent alors le prix de deux.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 455,
     "zoom": [
      60,
@@ -148,5 +158,6 @@
  "carte": 455,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-30"
 }

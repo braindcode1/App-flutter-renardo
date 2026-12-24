@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Voici une étoile à 5 branches faite avec des bâtonnets.",
+   "texte": "Voici une étoile à 5 branches faite avec des bâtonnets. À l'étape 1, chaque branche a 1 bâtonnet : il y en a 5.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 453
-   }
-  },
-  {
-   "texte": "À l'étape 1, chaque branche a 1 bâtonnet : il y en a 5.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 453,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -52,7 +40,7 @@
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "2 : 5 × 2 = 10"
+     "5 × 2 = 10"
     ]
    }
   },
@@ -62,29 +50,17 @@
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "3 : 5 × 3 = 15"
+     "5 × 3 = 15"
     ]
    }
   },
   {
-   "texte": "Je peux donc prévoir l'étape 20 sans dessiner : 5 × 20 = 100 !",
+   "texte": "Je peux donc prévoir l'étape 20 sans dessiner : 5 × 20 = 100 ! Autre motif : des carrés collés en ligne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
      "5 × 20 = 100"
-    ]
-   }
-  },
-  {
-   "texte": "Autre motif : des carrés collés en ligne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 453,
-    "zoom": [
-     30,
-     40
     ]
    }
   },
@@ -95,24 +71,51 @@
     "type": "image",
     "src": 453,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Beaucoup de frises et de carrelages suivent une règle :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "On ajoute 3 à chaque fois, car un côté est déjà posé.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 453,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "quand on connaît le motif, on peut continuer aussi loin qu'on veut.",
+   "texte": "Pour 10 carrés, je compte 1 bâtonnet de départ, puis 3 par carré : 1 + 10 × 3 = 31.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 + 10 × 3 = 31"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver une règle, je cherche ce qui change et ce qui ne change pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règle",
+     "change",
+     "ne change pas"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de frises et de carrelages suivent une règle : quand on connaît le motif, on peut continuer aussi loin qu'on veut.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 453,
     "zoom": [
      60,
@@ -138,9 +141,8 @@
      "5 branches",
      "règle",
      "sans dessiner",
-     "3",
-     "31",
-     "change"
+     "change",
+     "ne change pas"
     ]
    }
   }
@@ -151,5 +153,6 @@
  "carte": 453,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-28"
 }

@@ -46,7 +46,7 @@
    }
   },
   {
-   "texte": "Chaque pays a un drapeau, qui sert à le reconnaître :",
+   "texte": "Chaque pays a un drapeau, qui sert à le reconnaître : sur les bâtiments officiels, pendant les compétitions de sport…",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -57,45 +57,49 @@
    }
   },
   {
-   "texte": "sur les bâtiments officiels, pendant les compétitions de sport…",
+   "texte": "Le drapeau de la France a trois bandes verticales : bleu, blanc, rouge, le bleu du côté du mât.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 39,
-    "zoom": [
-     25,
-     65
-    ]
+    "type": "liste",
+    "lignes": [
+     "bleu",
+     "blanc",
+     "rouge",
+     "le bleu du côté du mât"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le drapeau de la France a trois bandes verticales : bleu, blanc, rouge, le bleu du côté du mât.",
+   "texte": "Celui de l'Italie est vert, blanc, rouge. Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "drapeau",
-     "bleu, blanc, rouge"
+     "noir",
+     "rouge",
+     "or"
     ]
    }
   },
   {
-   "texte": "Celui de l'Italie est vert, blanc, rouge.",
+   "texte": "Celui du Japon est blanc avec un disque rouge, qui représente le soleil.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 39,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or.",
+   "texte": "Attention aux drapeaux qui se ressemblent : les Pays-Bas ont les mêmes couleurs que la France, mais en bandes horizontales.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "pays",
     "src": 39,
     "zoom": [
      70,
@@ -104,18 +108,11 @@
    }
   },
   {
-   "texte": "Presque tous les drapeaux sont des rectangles.",
+   "texte": "Presque tous les drapeaux sont des rectangles. Celui de la Suisse est carré !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Celui de la Suisse est carré !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 39,
     "zoom": [
      60,
@@ -153,5 +150,6 @@
  "carte": 39,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-08"
 }

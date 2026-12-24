@@ -19,11 +19,12 @@
   {
    "texte": "Un fruit, sa couleur dedans. On y joue dès 11 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les dominos de fruits",
-     "dès 11 ans"
-    ]
+     "Dès 11 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 75,
  "pays": "mc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-10"
 }

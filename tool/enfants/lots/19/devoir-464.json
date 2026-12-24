@@ -27,15 +27,7 @@
    }
   },
   {
-   "texte": "Je range 50 œufs dans des boîtes de 6.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 464
-   }
-  },
-  {
-   "texte": "6 × 8 = 48, et il reste 2 œufs.",
+   "texte": "Je range 50 œufs dans des boîtes de 6. 6 × 8 = 48, et il reste 2 œufs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -45,54 +37,61 @@
    }
   },
   {
-   "texte": "J'écris : 50 = 6 × 8 + 2. C'est la division euclidienne :",
+   "texte": "J'écris : 50 = 6 × 8 + 2. C'est la division euclidienne : 8 est le quotient et 2 le reste, toujours plus petit que 6.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "50 = 6 × 8 + 2",
-     "division euclidienne"
-    ]
-   }
-  },
-  {
-   "texte": "8 est le quotient et 2 le reste, toujours plus petit que 6.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "division euclidienne",
      "quotient",
      "reste"
     ]
    }
   },
   {
-   "texte": "Combien de boîtes faut-il pour tout ranger ?",
+   "texte": "Combien de boîtes faut-il pour tout ranger ? Pas 8, mais 9, car il faut une boîte pour les 2 derniers œufs !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tout"
+    "type": "mot",
+    "mot": "tout",
+    "src": 464,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Pas 8, mais 9, car il faut une boîte pour les 2 derniers œufs !",
+   "texte": "Maintenant, 4 amis partagent 50 €. 4 × 12 = 48, il reste 2 €. Mais des euros, on peut les couper en centimes !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "9"
+    "type": "calcul",
+    "etapes": [
+     "4 × 12 = 48"
     ]
    }
   },
   {
-   "texte": "Maintenant, 4 amis partagent 50 €.",
+   "texte": "2 € = 20 dixièmes d'euro, et 20 ÷ 4 = 5 dixièmes. Donc 50 ÷ 4 = 12,5 : chacun reçoit 12,50 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "20 ÷ 4 = 5",
+     "50 ÷ 4 = 12,5"
+    ]
+   }
+  },
+  {
+   "texte": "C'est la division décimale. Avant de diviser, je me demande : « Est-ce que je peux couper ce qui reste ? »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "50 €"
+     "reste",
+     "couper",
+     "division décimale"
     ]
    }
   },
@@ -100,8 +99,13 @@
    "texte": "La division « euclidienne » porte le nom d'Euclide, un mathématicien grec qui a vécu il y a environ 2 300 ans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 464,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +139,6 @@
  "carte": 464,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-08"
 }

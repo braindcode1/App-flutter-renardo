@@ -10,20 +10,10 @@
  "accroche": "Les besoins d'une plante",
  "pages": [
   {
-   "texte": "Une plante est vivante : elle a des besoins.",
+   "texte": "Une plante est vivante : elle a des besoins. Elle a besoin d'eau : ses racines la puisent dans la terre.",
    "dessin": {
     "type": "image",
     "src": 199
-   }
-  },
-  {
-   "texte": "Elle a besoin d'eau : ses racines la puisent dans la terre.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau",
-     "racines"
-    ]
    }
   },
   {
@@ -34,6 +24,17 @@
      "eau",
      "lumière",
      "feuilles"
+    ]
+   }
+  },
+  {
+   "texte": "Enfermée dans un placard, elle jaunit et pousse mal.",
+   "dessin": {
+    "type": "image",
+    "src": 199,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -51,5 +52,6 @@
  "carte": 199,
  "pays": "km",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-05"
 }

@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Ce sont des sons courts. D'autres restent longtemps dans l'air :",
+   "texte": "Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ».",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une grosse cloche",
+     "une sirène",
+     "une voix qui tient « aaaah"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce sont des sons longs. Le temps pendant lequel on entend un son s'appelle sa durée.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "courts"
+     "longs",
+     "durée"
     ]
    }
   },
   {
-   "texte": "une grosse cloche, une sirène, une voix qui tient « aaaah ».",
-   "dessin": {
-    "type": "image",
-    "src": 600,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "L'alphabet morse a été inventé au XIXe siècle",
+   "texte": "L'alphabet morse a été inventé au XIXe siècle pour envoyer des messages à distance avec seulement des signaux courts et des signaux longs.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 600,
  "pays": "ge",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-01"
 }

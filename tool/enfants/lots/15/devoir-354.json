@@ -38,33 +38,23 @@
    "texte": "Elle se déplace comme une tour et comme un fou : en ligne droite ou en diagonale, aussi loin qu'elle veut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "et",
-     "roi",
-     "L"
-    ]
+    "type": "liste",
+    "lignes": [
+     "en ligne droite",
+     "en diagonale",
+     "aussi loin qu'elle veut"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le roi est la pièce la plus précieuse.",
+   "texte": "Le roi est la pièce la plus précieuse. Il avance d'une seule case, dans toutes les directions.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "roi",
-     "L"
-    ]
-   }
-  },
-  {
-   "texte": "Il avance d'une seule case, dans toutes les directions.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "une seule case",
-     "L"
+     "une seule case"
     ]
    }
   },
@@ -72,10 +62,11 @@
    "texte": "Il n'a pas le droit d'aller sur une case attaquée par l'adversaire.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "roi",
-     "L"
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -83,11 +74,12 @@
    "texte": "Le cavalier se déplace en L : deux cases tout droit, puis une case sur le côté.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "roi",
-     "cavalier",
-     "L"
+    "type": "mot",
+    "mot": "cavalier",
+    "src": 354,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -95,10 +87,36 @@
    "texte": "C'est la seule pièce qui peut sauter par-dessus les autres.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "L",
-     "sauter"
+    "type": "mot",
+    "mot": "sauter",
+    "src": 354,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Depuis une case claire, il arrive toujours sur une case foncée, et inversement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans un coin, il n'a que 2 cases possibles ; au centre de l'échiquier, il peut en avoir 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -106,20 +124,21 @@
    "texte": "Il existe un coup spécial appelé le roque : le roi et une tour bougent en même temps.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 354,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "C'est le seul coup où le roi se déplace de deux cases.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 354,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -138,11 +157,10 @@
     "type": "mots",
     "mots": [
      "dame",
-     "et",
      "roi",
      "une seule case",
      "cavalier",
-     "L"
+     "sauter"
     ]
    }
   }
@@ -153,5 +171,6 @@
  "carte": 354,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-20"
 }

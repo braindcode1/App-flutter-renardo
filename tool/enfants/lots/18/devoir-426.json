@@ -35,19 +35,7 @@
    }
   },
   {
-   "texte": "C'est un attribut du sujet. Il vient après un verbe d'état :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "attribut du sujet",
-     "verbe d'état",
-     "es"
-    ]
-   }
-  },
-  {
-   "texte": "être, paraître, sembler, devenir, rester, avoir l'air.",
+   "texte": "C'est un attribut du sujet. Il vient après un verbe d'état : être, paraître, sembler, devenir, rester, avoir l'air.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -55,31 +43,23 @@
      "être",
      "paraître",
      "sembler",
-     "devenir"
+     "devenir",
+     "rester",
+     "avoir l'air"
     ]
    }
   },
   {
-   "texte": "L'attribut peut être un adjectif (« Elle semble fatiguée »)",
+   "texte": "L'attribut peut être un adjectif (« Elle semble fatiguée ») ou un groupe nominal (« Mon oncle est un bon cuisinier »).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "être",
      "adjectif",
-     "fatiguée"
-    ]
-   }
-  },
-  {
-   "texte": "ou un groupe nominal (« Mon oncle est un bon cuisinier »).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "fatiguée",
      "groupe nominal",
-     "un bon cuisinier",
-     "es"
+     "un bon cuisinier"
     ]
    }
   },
@@ -87,10 +67,12 @@
    "texte": "C'est comme un miroir du sujet : ils parlent de la même personne ou de la même chose.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "miroir",
-     "es"
+    "type": "mot",
+    "mot": "miroir",
+    "src": 426,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -101,8 +83,32 @@
     "type": "mots",
     "mots": [
      "adjectif",
-     "s'accorde",
-     "es"
+     "s'accorde"
+    ]
+   }
+  },
+  {
+   "texte": "Ne le confonds pas avec le complément d'objet. Dans « Mon oncle appelle un cuisinier », il y a deux personnes différentes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "complément d'objet",
+    "src": 426,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Dans « Mon oncle est un cuisinier », il n'y en a qu'une !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 426,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -110,20 +116,21 @@
    "texte": "Pour faire le test, remplace le verbe par être : « elle reste calme » devient « elle est calme ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 426,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Le sens est proche ? C'est un attribut.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 426,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -157,5 +164,6 @@
  "carte": 426,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-01"
 }

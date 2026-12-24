@@ -27,7 +27,19 @@
    }
   },
   {
-   "texte": "La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres :",
+   "texte": "Des bottes doivent garder les pieds au sec : il faut un matériau étanche, qui ne laisse pas passer l'eau, comme le caoutchouc.",
+   "dessin": {
+    "type": "mot",
+    "mot": "étanche",
+    "src": 545,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres : l'air immobile est un très bon isolant.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +52,6 @@
  "carte": 545,
  "pays": "ml",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-29"
 }

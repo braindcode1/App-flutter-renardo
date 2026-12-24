@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Une consigne dit ce que je dois faire.",
+   "texte": "Une consigne dit ce que je dois faire. Je la lis en entier, parfois deux fois.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 364
-   }
-  },
-  {
-   "texte": "Je la lis en entier, parfois deux fois.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "en entier"
-    ]
    }
   },
   {
@@ -50,7 +40,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "verbe d'action"
+     "entoure",
+     "souligne",
+     "relie",
+     "colorie",
+     "écris",
+     "calcule"
     ]
    }
   },
@@ -58,26 +53,17 @@
    "texte": "Puis je repère les mots importants : « Entoure en rouge les noms » ne veut pas dire « Souligne tous les mots » !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mots importants"
-    ]
-   }
-  },
-  {
-   "texte": "Parfois, il y a deux actions : « Lis le texte",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "mots importants",
     "src": 364,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "puis réponds aux questions. » Je peux redire la consigne avec mes mots pour vérifier que j'ai compris.",
+   "texte": "Parfois, il y a deux actions : « Lis le texte puis réponds aux questions. » Je peux redire la consigne avec mes mots pour vérifier que j'ai compris.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -102,20 +88,21 @@
    "texte": "Dans les consignes, le verbe est souvent conjugué à l'impératif : « entoure », « relie », « écris ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 364,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Ce mode sert à donner un ordre ou un conseil.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 364,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -149,5 +136,6 @@
  "carte": 364,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-30"
 }

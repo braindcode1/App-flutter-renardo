@@ -10,29 +10,30 @@
  "accroche": "Dans l'eau, je flotte",
  "pages": [
   {
-   "texte": "À la piscine, on apprend pas à pas, toujours avec un adulte dans l'eau ou tout près.",
+   "texte": "À la piscine, on apprend pas à pas, toujours avec un adulte dans l'eau ou tout près. D'abord, on entre dans l'eau doucement.",
    "dessin": {
     "type": "image",
     "src": 579
    }
   },
   {
-   "texte": "D'abord, on entre dans l'eau doucement.",
+   "texte": "On s'habitue : c'est frais, ça chatouille ! Puis on met la bouche dans l'eau et on souffle des bulles.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "entre"
+     "bouche",
+     "souffle"
     ]
    }
   },
   {
-   "texte": "On s'habitue : c'est frais, ça chatouille !",
+   "texte": "Après, on met toute la tête sous l'eau, un petit moment. Surprise : ton corps remonte ! L'eau te pousse vers le haut.",
    "dessin": {
-    "type": "image",
-    "src": 579,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "tête",
+     "remonte",
+     "pousse vers le haut"
     ]
    }
   },
@@ -50,5 +51,6 @@
  "carte": 579,
  "pays": "uz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-23"
 }

@@ -35,21 +35,12 @@
    }
   },
   {
-   "texte": "Si on peut tourner autour, c'est une ronde-bosse.",
+   "texte": "Si on peut tourner autour, c'est une ronde-bosse. Si elle reste attachée à un mur, c'est un bas-relief.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ronde-bosse"
-    ]
-   }
-  },
-  {
-   "texte": "Si elle reste attachée à un mur, c'est un bas-relief.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "ronde-bosse",
      "bas-relief"
     ]
    }
@@ -58,9 +49,12 @@
    "texte": "Le sculpteur peut tailler : il enlève de la matière dans la pierre, le marbre ou le bois.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tailler"
+    "type": "mot",
+    "mot": "tailler",
+    "src": 273,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -68,9 +62,12 @@
    "texte": "Il peut modeler : il façonne de l'argile avec ses mains.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "modeler"
+    "type": "mot",
+    "mot": "modeler",
+    "src": 273,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -78,38 +75,36 @@
    "texte": "Il peut aussi mouler : il verse du métal fondu, comme le bronze, dans un moule.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mouler",
-     "bronze"
-    ]
+    "type": "liste",
+    "lignes": [
+     "il verse du métal fondu",
+     "comme le bronze",
+     "dans un moule"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Exemples célèbres : la Vénus de Milo, en marbre, au musée du Louvre, et Le Penseur d'Auguste Rodin, en bronze.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bronze",
-     "Vénus de Milo",
-     "Le Penseur"
-    ]
+    "type": "liste",
+    "lignes": [
+     "la Vénus de Milo",
+     "en marbre",
+     "au musée du Louvre",
+     "Le Penseur d'Auguste Rodin",
+     "en bronze"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "La statue de la Liberté, à New York, a été imaginée par le sculpteur français Bartholdi,",
+   "texte": "La statue de la Liberté, à New York, a été imaginée par le sculpteur français Bartholdi, et sa structure intérieure a été conçue par Gustave Eiffel.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "et sa structure intérieure a été conçue par Gustave Eiffel.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 273,
     "zoom": [
      60,
@@ -148,5 +143,6 @@
  "carte": 273,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-30"
 }

@@ -19,7 +19,7 @@
    }
   },
   {
-   "texte": "Aire du rectangle = longueur × largeur.",
+   "texte": "Aire du rectangle = longueur × largeur. Aire du carré = côté × côté.",
    "dessin": {
     "type": "image",
     "src": 172,
@@ -30,13 +30,13 @@
    }
   },
   {
-   "texte": "Aire du carré = côté × côté.",
+   "texte": "Les unités d'aire : le centimètre carré (cm²), le décimètre carré (dm²) et le mètre carré (m²).",
    "dessin": {
-    "type": "image",
-    "src": 172,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "centimètre carré",
+     "décimètre carré",
+     "mètre carré"
     ]
    }
   },
@@ -54,5 +54,6 @@
  "carte": 172,
  "pays": "dm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-18"
 }

@@ -40,9 +40,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "budget",
-     "dépenses",
-     "ingrédients"
+     "ingrédients 18 €",
+     "gobelets 6 €",
+     "soit 24 €"
     ]
    }
   },
@@ -50,9 +50,12 @@
    "texte": "Les recettes, c'est l'argent qui entre : 40 parts vendues à 1 € rapportent 40 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "recettes"
+    "type": "mot",
+    "mot": "recettes",
+    "src": 386,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -70,9 +73,12 @@
    "texte": "Au stand, il faut rendre la monnaie : pour 3 parts payées avec un billet de 5 €, on rend 2 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rendre la monnaie"
+    "type": "mot",
+    "mot": "rendre la monnaie",
+    "src": 386,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -83,8 +89,8 @@
     "type": "image",
     "src": 386,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
@@ -100,18 +106,11 @@
    }
   },
   {
-   "texte": "Le mot « kermesse » vient du néerlandais :",
+   "texte": "Le mot « kermesse » vient du néerlandais : il désignait la fête de l'église d'un village, de « kerk » (église) et « mis » (messe).",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il désignait la fête de l'église d'un village, de « kerk » (église) et « mis » (messe).",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 386,
     "zoom": [
      60,
@@ -150,5 +149,6 @@
  "carte": 386,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-21"
 }

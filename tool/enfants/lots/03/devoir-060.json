@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "Des penseurs, les philosophes des Lumières, comme Voltaire",
+   "texte": "Des penseurs, les philosophes des Lumières, comme Voltaire ou Montesquieu, défendent la liberté, l'égalité et l'usage de la raison.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Lumières",
-     "Voltaire"
-    ]
-   }
-  },
-  {
-   "texte": "ou Montesquieu, défendent la liberté, l'égalité et l'usage de la raison.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Voltaire",
      "Montesquieu",
      "liberté",
      "égalité"
@@ -73,9 +64,12 @@
    "texte": "Partout, les Français rédigent des cahiers de doléances pour dire ce qui ne va pas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cahiers de doléances"
+    "type": "mot",
+    "mot": "cahiers de doléances",
+    "src": 60,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -94,8 +88,13 @@
    "texte": "Le 14 juillet est devenu la fête nationale française en 1880.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 60,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +128,6 @@
  "carte": 60,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-01"
 }

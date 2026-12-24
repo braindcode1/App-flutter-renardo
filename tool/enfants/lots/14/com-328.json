@@ -2,7 +2,7 @@
  "id": "com-328",
  "serie": "com",
  "genre": "jeu",
- "lecon": 593,
+ "lecon": 599,
  "matiere": "ia",
  "eleve": "samuel",
  "titre": "Le tangram de Riko",
@@ -19,11 +19,12 @@
   {
    "texte": "Sept pièces, mille dessins. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le tangram de Riko",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 593,
+ "carte": 599,
  "pays": "gb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-24"
 }

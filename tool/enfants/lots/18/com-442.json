@@ -10,38 +10,37 @@
  "accroche": "La poésie : jouer avec les sons et les mots",
  "pages": [
   {
-   "texte": "Un poème est souvent écrit en vers.",
+   "texte": "Un poème est souvent écrit en vers. Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
    "dessin": {
     "type": "image",
     "src": 433
    }
   },
   {
-   "texte": "Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
+   "texte": "Le rythme vient du nombre de syllabes. Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ».",
    "dessin": {
     "type": "mots",
     "mots": [
      "vers",
-     "strophe",
-     "quatrain",
-     "e"
+     "rythme",
+     "syllabes"
     ]
    }
   },
   {
-   "texte": "Le rythme vient du nombre de syllabes.",
+   "texte": "Chacun a six syllabes. Le e compte devant une consonne (pleu-re-dans), mais pas devant une voyelle ni à la fin du vers (ville).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rythme",
+     "vers",
      "syllabes",
-     "e",
+     "six syllabes",
      "re"
     ]
    }
   },
   {
-   "texte": "Un vers de douze syllabes s'appelle un alexandrin.",
+   "texte": "Un vers de douze syllabes s'appelle un alexandrin. Un sonnet est un poème de quatorze vers.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +53,6 @@
  "carte": 433,
  "pays": "fm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-17"
 }

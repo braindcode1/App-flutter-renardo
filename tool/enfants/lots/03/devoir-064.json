@@ -35,45 +35,27 @@
    }
   },
   {
-   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes.",
+   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes. On construit de grandes usines.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Stephenson",
      "locomotive",
-     "chemin de fer"
-    ]
-   }
-  },
-  {
-   "texte": "On construit de grandes usines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "chemin de fer",
      "usines"
     ]
    }
   },
   {
-   "texte": "Les ouvriers et les ouvrières, et même des enfants,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ouvriers",
-     "ouvrières"
-    ]
-   }
-  },
-  {
-   "texte": "travaillent très dur et très longtemps dans les usines et les mines.",
+   "texte": "Les ouvriers et les ouvrières, et même des enfants, travaillent très dur et très longtemps dans les usines et les mines.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "usines",
+     "ouvriers",
+     "ouvrières",
      "mines"
     ]
    }
@@ -101,11 +83,39 @@
    }
   },
   {
+   "texte": "La médecine progresse : à la fin du siècle, Pasteur invente le vaccin contre la rage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pasteur",
+     "vaccin contre la rage"
+    ]
+   }
+  },
+  {
+   "texte": "La France reste pourtant surtout rurale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 64,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
    "texte": "En 1885, Pasteur a sauvé un petit garçon, Joseph Meister, mordu par un chien enragé, grâce à son vaccin.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 64,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +149,6 @@
  "carte": 64,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-05"
 }

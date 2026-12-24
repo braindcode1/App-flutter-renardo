@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Après diez (diès), 10, viennent once (onn-sé), 11 ; doce (do-sé), 12 ;",
+   "texte": "Après diez (diès), 10, viennent once (onn-sé), 11. Doce (do-sé), 12. Trece (tré-sé), 13. Catorce (ka-tor-sé), 14.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,35 +35,23 @@
    }
   },
   {
-   "texte": "trece (tré-sé), 13 ; catorce (ka-tor-sé), 14 ; quince (kinn-sé), 15.",
+   "texte": "Quince (kinn-sé), 15. Ensuite, on commence par dieci, qui veut dire « dix et » : dieciséis (dié-si-séis), 16.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "trece",
-     "catorce",
-     "quince"
-    ]
-   }
-  },
-  {
-   "texte": "Ensuite, on commence par dieci, qui veut dire « dix et » : dieciséis (dié-si-séis), 16 ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "quince",
      "dieci",
      "dieciséis"
     ]
    }
   },
   {
-   "texte": "diecisiete (dié-si-sié-té), 17 ; dieciocho (dié-si-o-tcho), 18 ; diecinueve (dié-si-noué-bé), 19.",
+   "texte": "Diecisiete (dié-si-sié-té), 17. Dieciocho (dié-si-o-tcho), 18. Diecinueve (dié-si-noué-bé), 19.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "dieci",
      "diecisiete",
      "dieciocho",
      "diecinueve"
@@ -74,9 +62,12 @@
    "texte": "Enfin, 20 se dit veinte (béinn-té).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "veinte"
+    "type": "mot",
+    "mot": "veinte",
+    "src": 186,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -84,9 +75,12 @@
    "texte": "Pour demander l'âge : « ¿Cuántos años tienes? » (kouann-tos a-gnos tié-nès : quel âge as-tu ?).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿Cuántos años tienes?"
+    "type": "mot",
+    "mot": "¿Cuántos años tienes?",
+    "src": 186,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -94,25 +88,21 @@
    "texte": "On répond : « Tengo ocho años » (J'ai huit ans).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Tengo ocho años"
+    "type": "mot",
+    "mot": "Tengo ocho años",
+    "src": 186,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "En espagnol, seize, dix-sept, dix-huit et dix-neuf s'écrivent en un seul mot,",
+   "texte": "En espagnol, seize, dix-sept, dix-huit et dix-neuf s'écrivent en un seul mot, sans trait d'union : dieciséis, diecisiete, dieciocho, diecinueve.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "sans trait d'union : dieciséis, diecisiete, dieciocho, diecinueve.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 186,
     "zoom": [
      60,
@@ -151,5 +141,6 @@
  "carte": 186,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-05"
 }

@@ -19,11 +19,12 @@
   {
    "texte": "Bouge en musique. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le dé de la gym",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 231,
  "pays": "sy",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-15"
 }

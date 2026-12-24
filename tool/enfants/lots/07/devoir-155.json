@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une figure a un axe de symétrie si, quand on la plie le long de cette ligne,",
+   "texte": "Une figure a un axe de symétrie si, quand on la plie le long de cette ligne, les deux moitiés se superposent parfaitement.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "les deux moitiés se superposent parfaitement.",
+   "texte": "Un papillon, une feuille d'arbre, un cœur ont un axe de symétrie.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "axe de symétrie",
     "src": 155,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Un papillon, une feuille d'arbre, un cœur ont un axe de symétrie.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe de symétrie"
     ]
    }
   },
@@ -63,27 +54,18 @@
     "type": "image",
     "src": 155,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Sur un quadrillage, pour compléter une figure symétrique,",
+   "texte": "Sur un quadrillage, pour compléter une figure symétrique, on compte les carreaux jusqu'à l'axe et on reporte la même distance de l'autre côté.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "quadrillage"
-    ]
-   }
-  },
-  {
-   "texte": "on compte les carreaux jusqu'à l'axe et on reporte la même distance de l'autre côté.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "quadrillage",
      "la même distance"
     ]
    }
@@ -92,8 +74,13 @@
    "texte": "Ton visage est presque symétrique… mais pas tout à fait : personne n'est parfaitement symétrique !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 155,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +112,6 @@
  "carte": 155,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-04"
 }

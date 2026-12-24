@@ -40,10 +40,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "noms",
-     "chat",
-     "trousse",
-     "peur"
+     "un chat",
+     "une trousse",
+     "la peur"
     ]
    }
   },
@@ -53,35 +52,22 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "déterminant",
      "le",
      "la",
-     "un"
-    ]
-   }
-  },
-  {
-   "texte": "Les noms qui commencent par une majuscule, comme Marseille,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "noms",
-     "le",
-     "un",
-     "Marseille"
-    ]
-   }
-  },
-  {
-   "texte": "sont des noms propres : ils désignent une personne ou un lieu précis.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "noms",
      "un",
      "des",
+     "cette"
+    ]
+   }
+  },
+  {
+   "texte": "Les noms qui commencent par une majuscule, comme Marseille, sont des noms propres : ils désignent une personne ou un lieu précis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "noms",
+     "Marseille",
      "noms propres"
     ]
    }
@@ -92,39 +78,31 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "le",
-     "un",
      "adjectif",
-     "rusé"
+     "rusé",
+     "sévère"
     ]
    }
   },
   {
-   "texte": "Le verbe dit souvent une action : le chat dort, Léo chante.",
+   "texte": "Le verbe dit souvent une action : le chat dort, Léo chante. Il change avec la personne : je chante, nous chantons.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "chat",
-     "le",
-     "un",
-     "verbe"
+     "verbe",
+     "dort",
+     "chante"
     ]
    }
   },
   {
-   "texte": "Le même mot peut changer de classe : dans « le dîner »,",
+   "texte": "Le même mot peut changer de classe : dans « le dîner », dîner est un nom ; dans « je vais dîner », c'est un verbe.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "dîner est un nom ; dans « je vais dîner », c'est un verbe.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 107,
     "zoom": [
      60,
@@ -163,5 +141,6 @@
  "carte": 107,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-17"
 }

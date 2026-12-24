@@ -10,20 +10,32 @@
  "accroche": "Partager et aider",
  "pages": [
   {
-   "texte": "Être solidaire, c'est aider ceux qui en ont besoin.",
+   "texte": "Être solidaire, c'est aider ceux qui en ont besoin. Il y a mille façons d'aider, et l'argent n'est pas la seule.",
    "dessin": {
     "type": "image",
     "src": 385
    }
   },
   {
-   "texte": "Il y a mille façons d'aider, et l'argent n'est pas la seule.",
+   "texte": "On peut donner son temps : expliquer un exercice à un camarade, aider un voisin à porter ses courses avec un adulte.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "temps",
     "src": 385,
     "zoom": [
      70,
      45
+    ]
+   }
+  },
+  {
+   "texte": "On peut donner des objets : vêtements, livres, jouets en bon état.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vêtements",
+     "livres",
+     "jouets en bon état"
     ]
    }
   },
@@ -41,5 +53,6 @@
  "carte": 385,
  "pays": "gr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-23"
 }

@@ -57,36 +57,28 @@
    }
   },
   {
-   "texte": "Avant de partir, je vérifie mon vélo avec l'adulte :",
+   "texte": "Avant de partir, je vérifie mon vélo avec l'adulte : les deux freins marchent, la sonnette sonne, les lumières s'allument.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 369,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "les deux freins marchent, la sonnette sonne, les lumières s'allument.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "freins",
-     "sonnette",
-     "lumières"
-    ]
+    "type": "liste",
+    "lignes": [
+     "les deux freins marchent",
+     "la sonnette sonne",
+     "les lumières s'allument"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Les catadioptres sont de petits réflecteurs qui renvoient la lumière des phares.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "catadioptres"
+    "type": "mot",
+    "mot": "catadioptres",
+    "src": 369,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -94,25 +86,45 @@
    "texte": "Avant 8 ans, je peux rouler sur le trottoir, doucement, à la vitesse d'un piéton, sans gêner les gens.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "trottoir"
+    "type": "mot",
+    "mot": "trottoir",
+    "src": 369,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Depuis 2017, en France, le casque est obligatoire à vélo",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Je roule toujours avec un adulte et je m'arrête dès qu'il me le demande.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 369,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "pour les enfants de moins de 12 ans, qu'ils pédalent ou qu'ils soient passagers.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour tourner, je regarde et je tends le bras.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 369,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2017, en France, le casque est obligatoire à vélo pour les enfants de moins de 12 ans, qu'ils pédalent ou qu'ils soient passagers.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 369,
     "zoom": [
      60,
@@ -151,5 +163,6 @@
  "carte": 369,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-04"
 }

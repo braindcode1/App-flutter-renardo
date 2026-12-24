@@ -19,11 +19,12 @@
   {
    "texte": "Un numéro, une aide. On y joue dès 7 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le memory des secours",
-     "dès 7 ans"
-    ]
+     "Dès 7 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 96,
  "pays": "mh",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-26"
 }

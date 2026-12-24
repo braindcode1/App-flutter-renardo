@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Ajouter, c'est mettre ensemble : 5 + 3 = 8.",
+   "texte": "Ajouter, c'est mettre ensemble : 5 + 3 = 8. Retirer, c'est enlever : 8 - 3 = 5.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -37,28 +37,17 @@
    }
   },
   {
-   "texte": "Retirer, c'est enlever : 8 - 3 = 5.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "8 - 3 = 5"
-    ]
-   }
-  },
-  {
    "texte": "La soustraction défait l'addition : si 32 + 15 = 47, alors 47 - 15 = 32.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "32 + 15 = 47",
-     "47 - 15 = 32"
+     "32 + 15 = 47"
     ]
    }
   },
   {
-   "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3.",
+   "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3. Mais dans une soustraction, si !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -68,24 +57,14 @@
    }
   },
   {
-   "texte": "Mais dans une soustraction, si !",
+   "texte": "Le signe = veut dire « vaut autant que » : on le met seulement entre deux choses égales.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 129,
     "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "Le signe = veut dire « vaut autant que » : on le met seulement entre deux choses égales.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "="
+     25,
+     65
     ]
    }
   },
@@ -95,7 +74,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "compléments à 10"
+     "7 + 3",
+     "6 + 4",
+     "8 + 2"
     ]
    }
   },
@@ -103,8 +84,13 @@
    "texte": "Le signe = a été inventé en 1557 par un savant gallois : deux traits pareils, « rien n'est plus égal ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 129,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -124,7 +110,6 @@
     "mots": [
      "Ajouter",
      "Retirer",
-     "=",
      "compléments à 10"
     ]
    }
@@ -136,5 +121,6 @@
  "carte": 129,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-09"
 }

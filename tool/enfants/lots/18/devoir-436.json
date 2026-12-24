@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans un récit au passé, deux temps travaillent ensemble.",
+   "texte": "Dans un récit au passé, deux temps travaillent ensemble. L'imparfait peint le décor : ce qui dure ou se répète.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,19 +35,7 @@
    }
   },
   {
-   "texte": "L'imparfait peint le décor : ce qui dure ou se répète.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "imparfait",
-     "décor",
-     "a"
-    ]
-   }
-  },
-  {
-   "texte": "« Le vent soufflait, la forêt dormait. » Le passé simple fait avancer l'histoire :",
+   "texte": "« Le vent soufflait, la forêt dormait. » Le passé simple fait avancer l'histoire : il raconte les actions qui se suivent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -60,66 +48,65 @@
    }
   },
   {
-   "texte": "il raconte les actions qui se suivent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a"
-    ]
-   }
-  },
-  {
-   "texte": "« Soudain, une branche craqua. Tom courut et ferma la porte. » Des mots t'aident : chaque jour",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "craqua",
-     "courut",
-     "ferma",
-     "chaque jour"
-    ]
-   }
-  },
-  {
-   "texte": "et pendant que vont souvent avec l'imparfait ; soudain et tout à coup, avec le passé simple.",
+   "texte": "« Soudain, une branche craqua. Tom courut et ferma la porte. » Des mots t'aident : chaque jour et pendant que vont souvent avec l'imparfait.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "imparfait",
-     "passé simple",
-     "pendant que",
-     "soudain"
+     "craqua",
+     "courut",
+     "ferma",
+     "chaque jour",
+     "pendant que"
     ]
    }
   },
   {
-   "texte": "Pour les verbes en -er, retiens surtout il ferma, ils fermèrent.",
+   "texte": "Soudain et tout à coup, avec le passé simple. Pour les verbes en -er, retiens surtout il ferma, ils fermèrent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "passé simple",
      "ferma",
-     "a",
-     "èrent"
+     "soudain",
+     "tout à coup"
     ]
    }
   },
   {
-   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "À apprendre : il fit, il dit, il prit, il vit, il vint, il put, il voulut.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "fit",
+     "dit",
+     "prit",
+     "vit",
+     "vint",
+     "put"
+    ]
    }
   },
   {
-   "texte": "c'est court, mais très utile dans les romans.",
+   "texte": "Le passé simple s'écrit surtout ; à l'oral, on préfère le passé composé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "passé simple",
+     "passé composé"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut : c'est court, mais très utile dans les romans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 436,
     "zoom": [
      60,
@@ -158,5 +145,6 @@
  "carte": 436,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-11"
 }

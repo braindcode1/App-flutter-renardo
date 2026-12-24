@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un outil est un objet qui aide à faire un travail.",
+   "texte": "Un outil est un objet qui aide à faire un travail. Chaque outil a un usage précis. Le marteau sert à enfoncer un clou.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,41 +35,12 @@
    }
   },
   {
-   "texte": "Chaque outil a un usage précis.",
+   "texte": "Le tournevis sert à visser ou à dévisser une vis. La scie sert à couper le bois.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "outil"
-    ]
-   }
-  },
-  {
-   "texte": "Le marteau sert à enfoncer un clou.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "marteau"
-    ]
-   }
-  },
-  {
-   "texte": "Le tournevis sert à visser ou à dévisser une vis.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "tournevis"
-    ]
-   }
-  },
-  {
-   "texte": "La scie sert à couper le bois.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "tournevis",
      "scie"
     ]
    }
@@ -78,9 +49,49 @@
    "texte": "Au jardin, la pelle sert à creuser et l'arrosoir sert à arroser.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "pelle",
+    "src": 280,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En classe aussi, tu as des outils : la règle pour tracer un trait droit, le taille-crayon pour tailler ton crayon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "règle",
+    "src": 280,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La forme de l'outil est adaptée à son travail : la scie a des dents pour couper, le marteau a une tête lourde pour taper fort.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "pelle"
+     "outil",
+     "marteau",
+     "scie",
+     "forme"
+    ]
+   }
+  },
+  {
+   "texte": "Il faut choisir le bon outil pour chaque travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "outil",
+     "bon outil"
     ]
    }
   },
@@ -88,8 +99,13 @@
    "texte": "Les premiers outils étaient des pierres taillées : ils ont été fabriqués il y a plus de deux millions d'années.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 280,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,5 +139,6 @@
  "carte": 280,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-07"
 }

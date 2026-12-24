@@ -17,7 +17,30 @@
    }
   },
   {
-   "texte": "Le mot « artificiel » veut dire « fabriqué par les humains ».",
+   "texte": "C'est un programme d'ordinateur qui a regardé des milliers et des milliers d'exemples (des textes, des images, des sons).",
+   "dessin": {
+    "type": "image",
+    "src": 1,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Elle apprend ainsi à faire une tâche : répondre à une question, reconnaître un dessin, traduire un mot…",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "répondre à une question",
+     "reconnaître un dessin",
+     "traduire un mot"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le mot « artificiel » veut dire « fabriqué par les humains ». Une fleur en plastique est une fleur artificielle !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -30,5 +53,6 @@
  "carte": 1,
  "pays": "lk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-18"
 }

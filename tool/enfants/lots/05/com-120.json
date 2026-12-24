@@ -19,9 +19,12 @@
   {
    "texte": "Pour bien décrire son déplacement, il lui faut deux mesures.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "déplacement"
+    "type": "mot",
+    "mot": "déplacement",
+    "src": 514,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -37,7 +40,7 @@
    }
   },
   {
-   "texte": "Lors des grandes courses d'athlétisme, une caméra spéciale filme la ligne d'arrivée",
+   "texte": "Lors des grandes courses d'athlétisme, une caméra spéciale filme la ligne d'arrivée pour connaître l'ordre et les temps avec précision.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 514,
  "pays": "bg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-30"
 }

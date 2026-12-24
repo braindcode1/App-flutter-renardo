@@ -38,29 +38,39 @@
    "texte": "Philippe Auguste agrandit beaucoup le royaume.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Philippe Auguste"
+    "type": "mot",
+    "mot": "Philippe Auguste",
+    "src": 53,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Des femmes jouent un grand rôle : Aliénor d'Aquitaine, très puissante, est reine de France",
+   "texte": "Des femmes jouent un grand rôle : Aliénor d'Aquitaine, très puissante, est reine de France puis d'Angleterre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Aliénor d'Aquitaine"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Aliénor d'Aquitaine",
+     "très puissante",
+     "est reine de France",
+     "d'Angleterre"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "puis d'Angleterre ; Blanche de Castille gouverne le royaume pendant l'enfance de son fils, Saint Louis.",
+   "texte": "Blanche de Castille gouverne le royaume pendant l'enfance de son fils, Saint Louis.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Blanche de Castille"
+    "type": "mot",
+    "mot": "Blanche de Castille",
+    "src": 53,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -68,29 +78,35 @@
    "texte": "Au XIVe siècle, une nouvelle famille, les Valois, monte sur le trône.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Valois"
+    "type": "mot",
+    "mot": "Valois",
+    "src": 53,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Aux XIVe et XVe siècles, la guerre de Cent Ans oppose la France et l'Angleterre.",
+   "texte": "Aux XIVe et XVe siècles, la guerre de Cent Ans oppose la France et l'Angleterre. Jeanne d'Arc aide le roi Charles VII.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "guerre de Cent Ans"
-    ]
-   }
-  },
-  {
-   "texte": "Jeanne d'Arc aide le roi Charles VII.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "guerre de Cent Ans",
      "Jeanne d'Arc"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, le royaume de France est plus grand et plus fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 53,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -98,8 +114,13 @@
    "texte": "La guerre de Cent Ans a en réalité duré plus de cent ans, avec de longues périodes de paix entre les batailles.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 53,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -133,5 +154,6 @@
  "carte": 53,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-22"
 }

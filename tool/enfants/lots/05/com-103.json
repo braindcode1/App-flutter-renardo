@@ -10,32 +10,31 @@
  "accroche": "Comprendre une histoire",
  "pages": [
   {
-   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim.",
+   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim. Le roi de la savane part chercher à manger. »",
    "dessin": {
     "type": "image",
     "src": 106
    }
   },
   {
-   "texte": "Le roi de la savane part chercher à manger. » Les mots il",
+   "texte": "Les mots il et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Il",
      "Le roi de la savane",
-     "il",
-     "le roi de la savane"
+     "lion"
     ]
    }
   },
   {
-   "texte": "et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
+   "texte": "Un texte ne dit pas tout : il faut parfois deviner grâce aux indices.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Le roi de la savane",
-     "le roi de la savane",
-     "lion"
+    "type": "mot",
+    "mot": "deviner",
+    "src": 106,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -53,5 +52,6 @@
  "carte": 106,
  "pays": "jm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-13"
 }

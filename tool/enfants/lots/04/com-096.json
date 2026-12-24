@@ -10,25 +10,38 @@
  "accroche": "J'écoute sans bouger",
  "pages": [
   {
-   "texte": "Écouter, ce n'est pas seulement entendre.",
+   "texte": "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
    "dessin": {
     "type": "image",
     "src": 594
    }
   },
   {
-   "texte": "Entendre arrive tout seul ; écouter, c'est faire attention.",
+   "texte": "Pour bien écouter une musique, je prends la posture de l'écoute : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "entendre",
-     "écouter",
-     "attention"
+    "type": "liste",
+    "lignes": [
+     "je m'assois",
+     "je m'allonge",
+     "mes mains sont tranquilles",
+     "je ne parle pas"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je peux fermer les yeux. Pendant la musique, je cherche : est-ce qu'elle est rapide ou lente ?",
+   "dessin": {
+    "type": "image",
+    "src": 594,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes",
+   "texte": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +54,6 @@
  "carte": 594,
  "pays": "md",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-06"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Météo ou climat ?.",
+   "texte": "Aujourd'hui, je vous présente : Météo ou climat ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "On mesure la température avec un thermomètre, la pluie avec un pluviomètre,",
+   "texte": "On mesure la température avec un thermomètre, la pluie avec un pluviomètre, la vitesse du vent avec un anémomètre et sa direction avec une girouette.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "température",
-     "pluviomètre"
-    ]
-   }
-  },
-  {
-   "texte": "la vitesse du vent avec un anémomètre et sa direction avec une girouette.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "pluviomètre",
      "anémomètre",
      "girouette"
     ]
@@ -60,14 +51,17 @@
    "texte": "Le climat, c'est le temps habituel d'une région, calculé sur de nombreuses années.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "climat"
+    "type": "mot",
+    "mot": "climat",
+    "src": 336,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "En France, le climat océanique de la Bretagne est doux",
+   "texte": "En France, le climat océanique de la Bretagne est doux et humide.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -78,25 +72,36 @@
    }
   },
   {
-   "texte": "et humide ; le climat méditerranéen a des étés chauds et secs ;",
+   "texte": "Le climat méditerranéen a des étés chauds et secs. Le climat continental de l'Est a des hivers froids.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "climat",
-     "méditerranéen"
+     "méditerranéen",
+     "continental"
     ]
    }
   },
   {
-   "texte": "le climat continental de l'Est a des hivers froids ; le climat montagnard est frais, avec de la neige en hiver.",
+   "texte": "Le climat montagnard est frais, avec de la neige en hiver. Une journée froide ne change pas le climat.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "climat",
-     "continental",
      "montagnard"
+    ]
+   }
+  },
+  {
+   "texte": "Mais depuis plus d'un siècle, le climat de la Terre se réchauffe, surtout à cause des activités humaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "climat",
+     "réchauffe"
     ]
    }
   },
@@ -104,8 +109,13 @@
    "texte": "Pour décrire le climat d'un lieu, les scientifiques font des moyennes sur au moins trente ans de mesures.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 336,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +149,6 @@
  "carte": 336,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-02"
 }

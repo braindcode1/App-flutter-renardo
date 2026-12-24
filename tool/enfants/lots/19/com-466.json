@@ -10,24 +10,35 @@
  "accroche": "Les tables de 6, 7, 8 et 9",
  "pages": [
   {
-   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10.",
+   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10. Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
    "dessin": {
     "type": "image",
     "src": 448
    }
   },
   {
-   "texte": "Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
+   "texte": "Les voici : 6 × 6 = 36, 6 × 7 = 42, 6 × 8 = 48, 6 × 9 = 54, 7 × 7 = 49, 7 × 8 = 56, 7 × 9 = 63, 8 × 8 = 64, 8 × 9 = 72 et 9 × 9 = 81.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "10 résultats",
-     "9"
+    "type": "calcul",
+    "etapes": [
+     "6 × 6 = 36",
+     "6 × 7 = 42",
+     "6 × 8 = 48"
     ]
    }
   },
   {
-   "texte": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9.",
+   "texte": "Des astuces t'aident. La table de 8, c'est le double de la table de 4 : 4 × 6 = 24, donc 8 × 6 = 48.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 6 = 24",
+     "8 × 6 = 48"
+    ]
+   }
+  },
+  {
+   "texte": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9. Pour 63 : 6 + 3 = 9.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +51,6 @@
  "carte": 448,
  "pays": "bb",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-10"
 }

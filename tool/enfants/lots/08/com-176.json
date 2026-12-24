@@ -17,12 +17,24 @@
    }
   },
   {
-   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta).",
+   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta). Exemples : Me gusta el pan (èl pann), « j'aime le pain ».",
    "dessin": {
     "type": "mots",
     "mots": [
      "me gusta",
-     "no me gusta"
+     "no me gusta",
+     "Me gusta el pan"
+    ]
+   }
+  },
+  {
+   "texte": "No me gusta el pescado (èl pèss-ca-do), « je n'aime pas le poisson ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me gusta",
+     "no me gusta",
+     "No me gusta el pescado"
     ]
    }
   },
@@ -40,5 +52,6 @@
  "carte": 190,
  "pays": "pe",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-25"
 }

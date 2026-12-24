@@ -10,20 +10,31 @@
  "accroche": "Qui décide dans mon pays ?",
  "pages": [
   {
-   "texte": "La France est une République : ce sont les citoyens",
+   "texte": "La France est une République : ce sont les citoyens qui choisissent, par le vote, les personnes qui décident.",
    "dessin": {
     "type": "image",
     "src": 34
    }
   },
   {
-   "texte": "qui choisissent, par le vote, les personnes qui décident.",
+   "texte": "Dans chaque commune, les habitants élisent le conseil municipal pour 6 ans, et le conseil municipal élit le maire, qui travaille à la mairie.",
    "dessin": {
-    "type": "image",
-    "src": 34,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "conseil municipal",
+     "maire",
+     "mairie"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tout le pays, les citoyens élisent le président de la République pour 5 ans : il travaille au palais de l'Élysée, à Paris.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "président de la République",
+     "Élysée"
     ]
    }
   },
@@ -41,5 +52,6 @@
  "carte": 34,
  "pays": "ba",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-19"
 }

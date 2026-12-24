@@ -17,7 +17,29 @@
    }
   },
   {
-   "texte": "Le métronome à balancier a été breveté par Johann Maelzel en 1815.",
+   "texte": "Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pulsation",
+     "régulier"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la trouver, écoute d'abord, puis balance-toi, marche ou tape sur tes genoux.",
+   "dessin": {
+    "type": "mot",
+    "mot": "balance-toi",
+    "src": 596,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -30,5 +52,6 @@
  "carte": 596,
  "pays": "tl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-14"
 }

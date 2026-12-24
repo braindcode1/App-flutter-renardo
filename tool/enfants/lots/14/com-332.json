@@ -17,18 +17,7 @@
    }
   },
   {
-   "texte": "Imagine 100 billes pour représenter l'air sec.",
-   "dessin": {
-    "type": "image",
-    "src": 522,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "78 billes bleues : c'est le diazote, souvent appelé azote.",
+   "texte": "Imagine 100 billes pour représenter l'air sec. 78 billes bleues : c'est le diazote, souvent appelé azote.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -38,7 +27,17 @@
    }
   },
   {
-   "texte": "Sans aucun effet de serre naturel, la Terre serait glacée.",
+   "texte": "21 billes rouges : c'est le dioxygène, l'oxygène dont notre corps a besoin pour vivre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "21",
+     "dioxygène"
+    ]
+   }
+  },
+  {
+   "texte": "Sans aucun effet de serre naturel, la Terre serait glacée. Mais quand ces gaz augmentent trop, le climat se réchauffe.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +50,6 @@
  "carte": 522,
  "pays": "dk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-28"
 }

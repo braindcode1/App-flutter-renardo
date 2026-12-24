@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : a ou à ? et ou est ?.",
+   "texte": "Aujourd'hui, je vous présente : a ou à ? et ou est ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Certains mots se prononcent pareil, ou presque, mais ne s'écrivent pas pareil :",
+   "texte": "Certains mots se prononcent pareil, ou presque, mais ne s'écrivent pas pareil : ce sont des homophones. a sans accent, c'est le verbe avoir.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,64 +35,38 @@
    }
   },
   {
-   "texte": "ce sont des homophones. a sans accent, c'est le verbe avoir.",
+   "texte": "Astuce : je peux le remplacer par avait. « Léo a un vélo » : Léo avait un vélo, ça marche !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "homophones",
-     "a",
-     "avoir",
-     "a"
+    "type": "mot",
+    "mot": "avait",
+    "src": 417,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Astuce : je peux le remplacer par avait.",
+   "texte": "à avec un accent est un petit mot qui ne change jamais : « Il va à l'école. » On ne peut pas dire « il va avait l'école ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "avait",
-     "a"
+    "type": "mot",
+    "mot": "avait",
+    "src": 417,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "« Léo a un vélo » : Léo avait un vélo, ça marche ! à avec un accent est un petit mot qui ne change jamais :",
+   "texte": "est, c'est le verbe être. Astuce : je le remplace par était.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "avait",
-     "a",
-     "à"
-    ]
-   }
-  },
-  {
-   "texte": "« Il va à l'école. » On ne peut pas dire « il va avait l'école ». est, c'est le verbe être.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "avait",
-     "a",
-     "à"
-    ]
-   }
-  },
-  {
-   "texte": "Astuce : je le remplace par était.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "a",
+     "être",
      "était"
     ]
    }
@@ -103,10 +77,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "a",
-     "à",
-     "à"
+     "était",
+     "ajouter"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux le remplacer par et puis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "et puis",
+    "src": 417,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -114,8 +99,13 @@
    "texte": "L'accent posé sur le mot à s'appelle un accent grave : il descend de la gauche vers la droite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 417,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -134,11 +124,11 @@
     "type": "mots",
     "mots": [
      "homophones",
-     "a",
      "avoir",
      "avait",
-     "à",
-     "est"
+     "être",
+     "était",
+     "ajouter"
     ]
    }
   }
@@ -149,5 +139,6 @@
  "carte": 417,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-21"
 }

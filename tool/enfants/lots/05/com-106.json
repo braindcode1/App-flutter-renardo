@@ -28,11 +28,12 @@
    }
   },
   {
-   "texte": "Le rectangle a 4 côtés, deux longs et deux courts.",
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts. Le disque est rond, sans côté droit.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rectangle"
+     "rectangle",
+     "disque"
     ]
    }
   },
@@ -50,5 +51,6 @@
  "carte": 133,
  "pays": "ag",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-16"
 }

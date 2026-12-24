@@ -19,14 +19,27 @@
   {
    "texte": "En 1913, Marcel Duchamp fixe une roue de vélo sur un tabouret.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Duchamp"
+    "type": "mot",
+    "mot": "Duchamp",
+    "src": 576,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le mot anglais ready-made se prononce à peu près « rédi-mèïd ».",
+   "texte": "Plus tard, il appelle ready-made, « déjà fait », ce genre d'œuvre : l'artiste choisit un objet et nous le fait voir autrement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ready-made",
+     "choisit"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot anglais ready-made se prononce à peu près « rédi-mèïd ». On l'emploie aussi en français pour parler d'art.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 576,
  "pays": "ci",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-03"
 }

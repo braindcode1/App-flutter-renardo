@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une phrase ressemble à un petit train.",
+   "texte": "Une phrase ressemble à un petit train. Devant, il y a une grande lettre : la majuscule.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,41 +35,15 @@
    }
   },
   {
-   "texte": "Devant, il y a une grande lettre : la majuscule.",
+   "texte": "Derrière, il y a un point : le train s'arrête. Lis ces mots : « le chat dort il est fatigué ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "majuscule",
-     "L",
-     ".",
-     "I"
-    ]
-   }
-  },
-  {
-   "texte": "Derrière, il y a un point : le train s'arrête.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "point",
-     "L",
-     ".",
-     "I"
-    ]
-   }
-  },
-  {
-   "texte": "Lis ces mots : « le chat dort il est fatigué ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "L",
-     ".",
-     "I",
-     "."
+    "type": "mot",
+    "mot": "point",
+    "src": 409,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -77,37 +51,45 @@
    "texte": "C'est difficile, car tout est collé !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "L",
-     "I",
-     "L"
+    "type": "image",
+    "src": 409,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Il y a en fait deux phrases : « Le chat dort. Il est fatigué. » Pour les trouver,",
+   "texte": "Il y a en fait deux phrases : « Le chat dort. Il est fatigué. » Pour les trouver, lis à voix haute : quand l'idée est finie, ta voix descend et tu respires.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "deux phrases",
-     "L",
-     ".",
-     "I"
+     "descend"
     ]
    }
   },
   {
-   "texte": "lis à voix haute : quand l'idée est finie, ta voix descend et tu respires.",
+   "texte": "C'est là que tu mets le point. Le mot qui vient après le point prend une majuscule.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "L",
-     ".",
-     "I",
-     "."
+     "majuscule",
+     "point",
+     "après le point"
+    ]
+   }
+  },
+  {
+   "texte": "Les prénoms aussi prennent une majuscule, même au milieu de la phrase : « Je joue avec Léa. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "majuscule",
+     "prénoms"
     ]
    }
   },
@@ -115,8 +97,13 @@
    "texte": "Les noms de villes et de pays prennent aussi une majuscule : Paris, Lyon, la France.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 409,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,9 +124,9 @@
      "majuscule",
      "point",
      "deux phrases",
-     "L",
-     ".",
-     "I"
+     "descend",
+     "après le point",
+     "prénoms"
     ]
    }
   }
@@ -150,5 +137,6 @@
  "carte": 409,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-13"
 }

@@ -49,26 +49,17 @@
    "texte": "La moitié de 30 kg, c'est 15 kg ; le tiers de 30 kg, c'est 10 kg.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "15"
-    ]
-   }
-  },
-  {
-   "texte": "Pour comparer ou additionner des fractions,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "15",
     "src": 168,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "on les écrit avec le même dénominateur : 1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
+   "texte": "Pour comparer ou additionner des fractions, on les écrit avec le même dénominateur : 1/2 + 1/4 = 2/4 + 1/4 = 3/4.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -85,8 +76,8 @@
     "type": "image",
     "src": 168,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -94,8 +85,13 @@
    "texte": "Un quart d'heure, c'est 15 minutes : le quart de 60 minutes !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 168,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -115,7 +111,6 @@
     "mots": [
      "agir",
      "3/4 de 20",
-     "15",
      "même dénominateur",
      "3/4"
     ]
@@ -128,5 +123,6 @@
  "carte": 168,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-17"
 }

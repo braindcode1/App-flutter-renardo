@@ -38,27 +38,17 @@
    "texte": "En France, les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "loi",
-     "Parlement"
-    ]
-   }
-  },
-  {
-   "texte": "Elles protègent les personnes et leurs biens.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Parlement",
     "src": 253,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Quand quelqu'un ne respecte pas la loi, c'est la justice qui intervient.",
+   "texte": "Elles protègent les personnes et leurs biens. Quand quelqu'un ne respecte pas la loi, c'est la justice qui intervient.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -83,9 +73,12 @@
    "texte": "Chacun a droit à un avocat pour le défendre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "avocat"
+    "type": "mot",
+    "mot": "avocat",
+    "src": 253,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -93,25 +86,45 @@
    "texte": "Toute personne est présumée innocente tant qu'on n'a pas prouvé qu'elle est coupable.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "présumée innocente"
+    "type": "mot",
+    "mot": "présumée innocente",
+    "src": 253,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "En France, les jugements sont rendus « au nom du peuple français » :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour les mineurs, il existe un juge des enfants.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "juge",
+     "juge des enfants"
+    ]
    }
   },
   {
-   "texte": "cette formule est écrite en tête des décisions de justice.",
+   "texte": "Personne n'a le droit de se faire justice soi-même : si quelqu'un te fait du tort, tu en parles à un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "justice",
+    "src": 253,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, les jugements sont rendus « au nom du peuple français » : cette formule est écrite en tête des décisions de justice.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 253,
     "zoom": [
      60,
@@ -150,5 +163,6 @@
  "carte": 253,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-10"
 }

@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Pour les conjuguer au présent, on enlève -er : il reste le radical, saut-.",
+   "texte": "Pour les conjuguer au présent, on enlève -er : il reste le radical, saut-. Puis on ajoute la bonne terminaison.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -43,20 +43,7 @@
      "-er",
      "présent",
      "radical",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "Puis on ajoute la bonne terminaison.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "terminaison",
-     "e",
-     "e",
-     "s"
+     "terminaison"
     ]
    }
   },
@@ -64,65 +51,57 @@
    "texte": "Je saute, tu sautes, il ou elle saute, nous sautons, vous sautez, ils ou elles sautent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "es",
-     "e",
-     "ons"
+    "type": "mot",
+    "mot": "tu",
+    "src": 414,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Écoute bien : saute, sautes et sautent se prononcent pareil !",
+   "texte": "Écoute bien : saute, sautes et sautent se prononcent pareil ! Il faut donc chercher qui fait l'action.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pareil",
+    "src": 414,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Avec tu, il y a un s. Avec ils ou elles, on écrit -ent. Chanter et jouer suivent le même modèle : tu chantes, ils jouent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
-     "es",
-     "e",
-     "ent"
+     "ent",
+     "tu",
+     "-ent"
     ]
    }
   },
   {
-   "texte": "Il faut donc chercher qui fait l'action.",
+   "texte": "Attention : le verbe aller finit par -er, mais il est spécial : je vais.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
-     "e"
+     "-er",
+     "aller"
     ]
    }
   },
   {
-   "texte": "Avec tu, il y a un s. Avec ils ou elles, on écrit -ent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "es",
-     "e",
-     "ent"
-    ]
-   }
-  },
-  {
-   "texte": "Avec nous, le verbe manger garde son e : nous mangeons.",
+   "texte": "Avec nous, le verbe manger garde son e : nous mangeons. Sans ce e, on lirait « mangons » !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Sans ce e, on lirait « mangons » !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 414,
     "zoom": [
      60,
@@ -149,8 +128,8 @@
      "présent",
      "radical",
      "terminaison",
-     "e",
-     "es"
+     "ons",
+     "ent"
     ]
    }
   }
@@ -161,5 +140,6 @@
  "carte": 414,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-18"
 }

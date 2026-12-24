@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre :",
+   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 130
-   }
-  },
-  {
-   "texte": "les unités sous les unités, les dizaines sous les dizaines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "unités sous les unités"
-    ]
    }
   },
   {
@@ -58,9 +48,12 @@
    "texte": "On écrit 2 et on garde 1 dizaine en retenue, qu'on pose en haut de la colonne des dizaines.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 dizaine en retenue"
+    "type": "mot",
+    "mot": "1 dizaine en retenue",
+    "src": 130,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -78,19 +71,26 @@
    "texte": "Avant de poser, on peut toujours estimer : 45 + 37, c'est environ 40 + 40, donc à peu près 80.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "45 + 37",
-     "estimer"
-    ]
+     "c'est environ 40 + 40",
+     "donc à peu près 80"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Le mot « retenue » vient de « retenir » : on garde le chiffre en mémoire pour la colonne suivante.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 130,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -111,7 +111,6 @@
      "45 + 37",
      "unités sous les unités",
      "1 dizaine en retenue",
-     "82",
      "estimer"
     ]
    }
@@ -123,5 +122,6 @@
  "carte": 130,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-10"
 }

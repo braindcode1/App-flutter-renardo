@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Je suis le traducteur !.",
+   "texte": "Aujourd'hui, je vous présente : Je suis le traducteur !",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,56 +35,63 @@
    }
   },
   {
-   "texte": "Voici une invitation : Dear friend, I will see you on Friday,",
+   "texte": "Voici une invitation : Dear friend, I will see you on Friday, 7th of May at 8 a.m., in Kensington Gardens, next to Peter Pan statue.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Friday"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Dear friend",
+     "I will see you on Friday",
+     "7th of May at 8 a"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "7th of May at 8 a.m., in Kensington Gardens, next to Peter Pan statue.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "8 a.m.",
-     "Kensington Gardens"
-    ]
-   }
-  },
-  {
-   "texte": "See you soon! Pour la traduire, cherche les informations importantes :",
+   "texte": "See you soon!",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 99,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "le jour (Friday, vendredi 7 mai), l'heure (8 a.m.,",
+   "texte": "Pour la traduire, cherche les informations importantes : le jour (Friday, vendredi 7 mai), l'heure (8 a.m., 8 heures du matin).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Friday",
-     "8 a.m."
+     "8 a.m"
     ]
    }
   },
   {
-   "texte": "8 heures du matin) et le lieu (Kensington Gardens, un grand parc de Londres, à côté de la statue de Peter Pan).",
+   "texte": "Cherche aussi le lieu (Kensington Gardens, un grand parc de Londres, à côté de la statue de Peter Pan).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Kensington Gardens",
+    "src": 99,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi dire ce dont un ami a besoin : He's hungry. (il a faim), She's cold. (elle a froid), Can you help me? (peux-tu m'aider ?).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Kensington Gardens"
+     "He's hungry",
+     "She's cold",
+     "Can you help me?"
     ]
    }
   },
@@ -92,8 +99,13 @@
    "texte": "Peter Pan, le garçon qui ne voulait pas grandir, a sa statue dans le parc de Kensington Gardens, à Londres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 99,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -113,10 +125,10 @@
     "mots": [
      "médiateur",
      "Friday",
-     "8 a.m.",
+     "8 a.m",
      "Kensington Gardens",
-     "He's hungry.",
-     "She's cold."
+     "He's hungry",
+     "She's cold"
     ]
    }
   }
@@ -127,5 +139,6 @@
  "carte": 99,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-09"
 }

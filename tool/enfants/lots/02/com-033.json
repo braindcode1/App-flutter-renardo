@@ -10,24 +10,39 @@
  "accroche": "Déduire avec des indices",
  "pages": [
   {
-   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil.",
+   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil. Il y a une carotte, une pomme et une noisette, une pour chacun.",
    "dessin": {
     "type": "image",
     "src": 349
    }
   },
   {
-   "texte": "Il y a une carotte, une pomme et une noisette, une pour chacun.",
+   "texte": "Indice 1 : « Le lapin mange la carotte. » Indice 2 : « L'écureuil ne mange pas la pomme. » On fait un tableau et on barre les cases impossibles.",
    "dessin": {
     "type": "mots",
     "mots": [
+     "lapin",
+     "écureuil",
+     "tableau",
+     "barre",
+     "pomme"
+    ]
+   }
+  },
+  {
+   "texte": "La carotte est au lapin. Il reste la pomme et la noisette. L'écureuil ne mange pas la pomme : il mange donc la noisette.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin",
+     "écureuil",
      "noisette",
      "pomme"
     ]
    }
   },
   {
-   "texte": "L'écureuil roux cache des noisettes pour l'hiver",
+   "texte": "L'écureuil roux cache des noisettes pour l'hiver et en oublie certaines : elles peuvent devenir de nouveaux arbres.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +55,6 @@
  "carte": 349,
  "pays": "no",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-02"
 }

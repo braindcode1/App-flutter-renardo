@@ -35,28 +35,15 @@
    }
   },
   {
-   "texte": "Pose la question « quoi ? » après le sujet et le verbe : Lina regarde quoi ?",
+   "texte": "Pose la question « quoi ? » après le sujet et le verbe : Lina regarde quoi ? Un film : c'est le complément d'objet.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "regarde",
      "« quoi ? »",
-     "le",
-     "la"
-    ]
-   }
-  },
-  {
-   "texte": "Un film : c'est le complément d'objet.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "Un film",
-     "complément d'objet",
-     "le",
-     "le"
+     "complément d'objet"
     ]
    }
   },
@@ -67,34 +54,18 @@
     "type": "mots",
     "mots": [
      "« qui ? »",
-     "Sa grand-mère",
-     "de"
+     "Sa grand-mère"
     ]
    }
   },
   {
-   "texte": "Sa grand-mère. Pour vérifier, remplace-le par le, la ou les,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Sa grand-mère",
-     "le",
-     "la",
-     "les"
-    ]
-   }
-  },
-  {
-   "texte": "juste devant le verbe : « Lina le regarde », « Lina l'écoute ».",
+   "texte": "Sa grand-mère. Pour vérifier, remplace-le par le, la ou les, juste devant le verbe : « Lina le regarde », « Lina l'écoute ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "regarde",
-     "le",
-     "le",
-     "l'"
+     "Sa grand-mère"
     ]
    }
   },
@@ -104,26 +75,28 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "le",
-     "le",
-     "à",
-     "de"
+     "à son frère",
+     "« à qui ? »"
     ]
    }
   },
   {
-   "texte": "Un même verbe peut avoir ou non un complément d'objet : « Je lis »",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Attention au piège ! Certains verbes n'ont pas de complément d'objet : « Le lion dort. » Et dans « Elle mange le soir », le soir répond à la question « quand ? ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "complément d'objet",
+     "le soir"
+    ]
    }
   },
   {
-   "texte": "et « Je lis une bande dessinée » sont deux phrases correctes.",
+   "texte": "Un même verbe peut avoir ou non un complément d'objet : « Je lis » et « Je lis une bande dessinée » sont deux phrases correctes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 423,
     "zoom": [
      60,
@@ -162,5 +135,6 @@
  "carte": 423,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-27"
 }

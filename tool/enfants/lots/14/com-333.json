@@ -17,26 +17,30 @@
    }
   },
   {
-   "texte": "Tokyo, au Japon, et Dacca, au Bangladesh, comptent chacune,",
+   "texte": "Tokyo, au Japon, et Dacca, au Bangladesh, comptent chacune, avec leur banlieue, plus de trente millions d'habitants.",
    "dessin": {
     "type": "mots",
     "mots": [
      "Tokyo",
-     "Dacca"
-    ]
-   }
-  },
-  {
-   "texte": "avec leur banlieue, plus de trente millions d'habitants.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Dacca",
      "plus de trente millions"
     ]
    }
   },
   {
-   "texte": "Selon l'ONU, la ville la plus peuplée du monde en 2025 est Jakarta, en Indonésie, devant Dacca et Tokyo.",
+   "texte": "Tokyo est une métropole riche et déjà très équipée : nombreux trains, eau potable partout, tours solides.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "nombreux trains",
+     "eau potable partout",
+     "tours solides"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Selon l'ONU, la ville la plus peuplée du monde en 2025 est Jakarta, en Indonésie, devant Dacca et Tokyo. Avant, Tokyo était première.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +53,6 @@
  "carte": 535,
  "pays": "es",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-29"
 }

@@ -35,52 +35,27 @@
    }
   },
   {
-   "texte": "Les lettres o et u font ou, comme dans hibou.",
+   "texte": "Les lettres o et u font ou, comme dans hibou. Les lettres o et n font on, comme dans savon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ou",
      "hibou",
-     "on",
-     "an"
+     "savon"
     ]
    }
   },
   {
-   "texte": "Les lettres o et n font on, comme dans savon.",
+   "texte": "Les lettres a et n font an, comme dans ruban. Les lettres i et n font in, comme dans lapin et sapin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "on",
-     "savon",
-     "an"
-    ]
-   }
-  },
-  {
-   "texte": "Les lettres a et n font an, comme dans ruban.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "on",
      "an",
-     "ruban"
-    ]
-   }
-  },
-  {
-   "texte": "Les lettres i et n font in, comme dans lapin et sapin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "on",
-     "an",
+     "ruban",
      "in",
-     "lapin"
+     "lapin",
+     "sapin"
     ]
    }
   },
@@ -90,10 +65,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "ou",
-     "on",
-     "an",
-     "mouton"
+     "mouton",
+     "mou"
     ]
    }
   },
@@ -101,10 +74,25 @@
    "texte": "Pour lire, garde les deux lettres ensemble : ne dis pas « o » puis « u », dis tout de suite « ou ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ou",
-     "deux lettres"
+    "type": "mot",
+    "mot": "deux lettres",
+    "src": 407,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu écris, dis le mot lentement, écoute le son, puis écris ses deux lettres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "deux lettres",
+    "src": 407,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -112,8 +100,13 @@
    "texte": "Le son « an » peut aussi s'écrire avec les lettres e et n, comme dans le mot vent.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 407,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -132,11 +125,11 @@
     "type": "mots",
     "mots": [
      "un seul son",
-     "ou",
      "hibou",
-     "on",
      "savon",
-     "an"
+     "ruban",
+     "lapin",
+     "sapin"
     ]
    }
   }
@@ -147,5 +140,6 @@
  "carte": 407,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-11"
 }

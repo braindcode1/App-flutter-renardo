@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour résoudre un problème : 1. je lis l'histoire deux fois ; 2. je dessine",
+   "texte": "Pour résoudre un problème : 1. je lis l'histoire deux fois. 2. je dessine ou je fais un schéma. 3. je choisis le calcul.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,30 +35,20 @@
    }
   },
   {
-   "texte": "ou je fais un schéma ; 3. je choisis le calcul ; 4. je réponds par une phrase.",
+   "texte": "4. je réponds par une phrase.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "calcul",
-     "phrase"
-    ]
-   }
-  },
-  {
-   "texte": "Exemple : « Jan a 3 paquets de 20 biscuits. Combien a-t-il de",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "phrase",
     "src": 131,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "biscuits ? » Jan a trois fois vingt biscuits : 20 + 20 + 20 = 60.",
+   "texte": "Exemple : « Jan a 3 paquets de 20 biscuits. Combien a-t-il de biscuits ? » Jan a trois fois vingt biscuits : 20 + 20 + 20 = 60.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -74,8 +64,8 @@
     "type": "image",
     "src": 131,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -83,8 +73,13 @@
    "texte": "Les plus vieux problèmes de maths connus ont été écrits en Égypte il y a près de 4 000 ans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 131,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -117,5 +112,6 @@
  "carte": 131,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-11"
 }

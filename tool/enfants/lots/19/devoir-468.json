@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Pour mesurer un angle : 1. je pose le centre du rapporteur sur le sommet de l'angle ;",
+   "texte": "Pour mesurer un angle : 1. je pose le centre du rapporteur sur le sommet de l'angle.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -48,12 +48,15 @@
    }
   },
   {
-   "texte": "2. j'aligne un zéro sur un côté de l'angle ; 3. je lis le nombre sur l'autre côté, en partant de ce zéro.",
+   "texte": "2. j'aligne un zéro sur un côté de l'angle. 3. je lis le nombre sur l'autre côté, en partant de ce zéro.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "zéro"
+    "type": "mot",
+    "mot": "zéro",
+    "src": 468,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -61,29 +64,22 @@
    "texte": "Beaucoup de rapporteurs ont deux graduations : laquelle choisir ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rapporteur",
-     "deux graduations"
+    "type": "mot",
+    "mot": "deux graduations",
+    "src": 468,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Je regarde l'angle. S'il est aigu, il mesure moins de 90°.",
+   "texte": "Je regarde l'angle. S'il est aigu, il mesure moins de 90°. S'il est obtus, il mesure entre 90° et 180°.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "aigu"
-    ]
-   }
-  },
-  {
-   "texte": "S'il est obtus, il mesure entre 90° et 180°.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "aigu",
      "obtus"
     ]
    }
@@ -95,24 +91,42 @@
     "type": "image",
     "src": 468,
     "zoom": [
-     70,
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour tracer un angle de 50° : je trace une demi-droite, je pose le centre sur son origine et le zéro dessus, je marque un petit point en face de 50, puis je relie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre",
+     "zéro",
+     "tracer"
+    ]
+   }
+  },
+  {
+   "texte": "Si les côtés sont trop courts, je les prolonge à la règle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "prolonge",
+    "src": 468,
+    "zoom": [
+     30,
      45
     ]
    }
   },
   {
-   "texte": "Sur un rapporteur à deux graduations,",
+   "texte": "Sur un rapporteur à deux graduations, les deux nombres placés au même endroit font toujours 180 ensemble, comme 50 et 130.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "les deux nombres placés au même endroit font toujours 180 ensemble, comme 50 et 130.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 468,
     "zoom": [
      60,
@@ -151,5 +165,6 @@
  "carte": 468,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-12"
 }

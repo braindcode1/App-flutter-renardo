@@ -49,14 +49,17 @@
    "texte": "Les minuscules gouttes forment la buée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "buée"
+    "type": "mot",
+    "mot": "buée",
+    "src": 229,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Exemples : le miroir de la salle de bain après la douche, la vitre sur laquelle tu souffles en hiver,",
+   "texte": "Exemples : le miroir de la salle de bain après la douche, la vitre sur laquelle tu souffles en hiver, une bouteille sortie du réfrigérateur qui se couvre de gouttes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -68,31 +71,7 @@
    }
   },
   {
-   "texte": "une bouteille sortie du réfrigérateur qui se couvre de gouttes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 229,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "L'eau ne traverse pas la bouteille : elle vient de l'air !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 229,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "Le matin, l'herbe froide se couvre de rosée, pour la même raison.",
+   "texte": "L'eau ne traverse pas la bouteille : elle vient de l'air ! Le matin, l'herbe froide se couvre de rosée, pour la même raison.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -103,18 +82,34 @@
    }
   },
   {
-   "texte": "Ton souffle contient de la vapeur d'eau : c'est",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le petit nuage blanc au-dessus d'une casserole n'est pas de la vapeur : ce sont des gouttelettes déjà condensées.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 229,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "pour cela qu'en hiver, on dirait que tu fais de la fumée en respirant.",
+   "texte": "Quand la buée disparaît, l'eau s'évapore à nouveau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "buée",
+     "évapore"
+    ]
+   }
+  },
+  {
+   "texte": "Ton souffle contient de la vapeur d'eau : c'est pour cela qu'en hiver, on dirait que tu fais de la fumée en respirant.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 229,
     "zoom": [
      60,
@@ -153,5 +148,6 @@
  "carte": 229,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-17"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une pièce de théâtre est écrite pour être jouée.",
+   "texte": "Une pièce de théâtre est écrite pour être jouée. Il n'y a souvent pas de narrateur : ce sont les personnages qui parlent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Il n'y a souvent pas de narrateur : ce sont les personnages qui parlent.",
+   "texte": "Ce que dit un personnage s'appelle une réplique ; son nom est écrit juste avant.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "réplique",
     "src": 432,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Ce que dit un personnage s'appelle une réplique ; son nom est écrit juste avant.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "réplique"
     ]
    }
   },
@@ -62,7 +53,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "didascalies"
+     "gestes",
+     "ton",
+     "décor"
     ]
    }
   },
@@ -70,9 +63,12 @@
    "texte": "On ne les dit pas, on les fait.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fait"
+    "type": "mot",
+    "mot": "fait",
+    "src": 432,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -89,13 +85,27 @@
    }
   },
   {
-   "texte": "Une longue réplique est une tirade.",
+   "texte": "Une longue réplique est une tirade. Si un personnage parle seul sur scène, c'est un monologue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "réplique",
-     "tirade"
+     "tirade",
+     "monologue"
+    ]
+   }
+  },
+  {
+   "texte": "S'il parle au public sans que les autres l'entendent, c'est un aparté : très utile pour les ruses et les comédies !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "aparté",
+    "src": 432,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -103,8 +113,13 @@
    "texte": "Au théâtre, on dit côté jardin pour la gauche vue de la salle, et côté cour pour la droite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 432,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +153,6 @@
  "carte": 432,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-07"
 }

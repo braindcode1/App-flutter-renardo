@@ -35,28 +35,26 @@
    }
   },
   {
-   "texte": "On y rencontre la vaca (ba-ka), la vache ; el caballo (ka-ba-yo), le cheval ; el cerdo (sèr-do),",
+   "texte": "On y rencontre la vaca (ba-ka), la vache. El caballo (ka-ba-yo), le cheval. El cerdo (sèr-do), le cochon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "la vaca",
      "el caballo",
-     "el cerdo",
-     "v"
+     "el cerdo"
     ]
    }
   },
   {
-   "texte": "le cochon ; la oveja (o-bé-kha), la brebis ; la gallina (ga-yi-na), la poule ; el pato (pa-to), le canard.",
+   "texte": "La oveja (o-bé-kha), la brebis. La gallina (ga-yi-na), la poule. El pato (pa-to), le canard.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "la oveja",
      "la gallina",
-     "el pato",
-     "v"
+     "el pato"
     ]
    }
   },
@@ -67,8 +65,7 @@
     "type": "mots",
     "mots": [
      "el perro",
-     "el gato",
-     "s"
+     "el gato"
     ]
    }
   },
@@ -76,12 +73,12 @@
    "texte": "Attention : en espagnol, le v se prononce presque comme un b, et le ll se dit comme « y ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "v",
-     "b",
-     "ll",
-     "s"
+    "type": "mot",
+    "mot": "ll",
+    "src": 183,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -91,8 +88,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "v",
-     "s",
      "las vacas",
      "los gatos"
     ]
@@ -102,8 +97,13 @@
    "texte": "En espagnol, le coq ne chante pas « cocorico » mais « quiquiriquí » (ki-ki-ri-ki).",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 183,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +137,6 @@
  "carte": 183,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-02"
 }

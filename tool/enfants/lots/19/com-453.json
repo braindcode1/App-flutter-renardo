@@ -10,25 +10,40 @@
  "accroche": "Les temps du récit",
  "pages": [
   {
-   "texte": "Dans un récit au passé, deux temps travaillent ensemble.",
+   "texte": "Dans un récit au passé, deux temps travaillent ensemble. L'imparfait peint le décor : ce qui dure ou se répète.",
    "dessin": {
     "type": "image",
     "src": 436
    }
   },
   {
-   "texte": "L'imparfait peint le décor : ce qui dure ou se répète.",
+   "texte": "« Le vent soufflait, la forêt dormait. » Le passé simple fait avancer l'histoire : il raconte les actions qui se suivent.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "imparfait",
-     "décor",
-     "a"
+     "soufflait",
+     "dormait",
+     "passé simple",
+     "avancer l'histoire"
     ]
    }
   },
   {
-   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut :",
+   "texte": "« Soudain, une branche craqua. Tom courut et ferma la porte. » Des mots t'aident : chaque jour et pendant que vont souvent avec l'imparfait.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "imparfait",
+     "craqua",
+     "courut",
+     "ferma",
+     "chaque jour",
+     "pendant que"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut : c'est court, mais très utile dans les romans.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +56,6 @@
  "carte": 436,
  "pays": "lt",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-28"
 }

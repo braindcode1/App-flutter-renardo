@@ -35,22 +35,14 @@
    }
   },
   {
-   "texte": "Elles se font souvent la guerre, mais partagent une culture commune :",
+   "texte": "Elles se font souvent la guerre, mais partagent une culture commune : la même langue, les mêmes dieux, les mêmes mythes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "culture commune"
-    ]
-   }
-  },
-  {
-   "texte": "la même langue, les mêmes dieux, les mêmes mythes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mythes"
+     "la même langue",
+     "les mêmes dieux",
+     "les mêmes mythes"
     ]
    }
   },
@@ -66,22 +58,13 @@
    }
   },
   {
-   "texte": "Tous les Grecs se retrouvent dans des sanctuaires communs, comme Olympie,",
+   "texte": "Tous les Grecs se retrouvent dans des sanctuaires communs, comme Olympie, où ont lieu les Jeux olympiques, une fête en l'honneur de Zeus.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "sanctuaires",
-     "Olympie"
-    ]
-   }
-  },
-  {
-   "texte": "où ont lieu les Jeux olympiques, une fête en l'honneur de Zeus.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Olympie",
      "Jeux olympiques"
     ]
    }
@@ -90,9 +73,25 @@
    "texte": "Ces sociétés sont esclavagistes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "esclavagistes"
+    "type": "mot",
+    "mot": "esclavagistes",
+    "src": 75,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "De 336 à 323 avant Jésus-Christ, Alexandre le Grand règne et conquiert un immense empire jusqu'en Asie, où la culture grecque se diffuse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Alexandre le Grand",
+    "src": 75,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -100,8 +99,13 @@
    "texte": "Les Grecs fondent aussi des colonies tout autour de la Méditerranée, comme Massalia, l'actuelle Marseille.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 75,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +139,6 @@
  "carte": 75,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-16"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Être solidaire, c'est aider ceux qui en ont besoin.",
+   "texte": "Être solidaire, c'est aider ceux qui en ont besoin. Il y a mille façons d'aider, et l'argent n'est pas la seule.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,36 +35,15 @@
    }
   },
   {
-   "texte": "Il y a mille façons d'aider, et l'argent n'est pas la seule.",
+   "texte": "On peut donner son temps : expliquer un exercice à un camarade, aider un voisin à porter ses courses avec un adulte.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "temps",
     "src": 385,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "On peut donner son temps : expliquer un exercice à un camarade,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "temps"
-    ]
-   }
-  },
-  {
-   "texte": "aider un voisin à porter ses courses avec un adulte.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 385,
-    "zoom": [
-     25,
-     65
     ]
    }
   },
@@ -74,22 +53,50 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "objets"
+     "vêtements",
+     "livres",
+     "jouets en bon état"
     ]
    }
   },
   {
-   "texte": "On peut participer à une collecte :",
+   "texte": "On peut participer à une collecte : si la classe remplit 3 cartons de 12 boîtes de conserve, elle donne 36 boîtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "collecte",
+    "src": 385,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un bénévole est une personne qui aide sans être payée, souvent dans une association.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "collecte"
+     "bénévole",
+     "association"
     ]
    }
   },
   {
-   "texte": "si la classe remplit 3 cartons de 12 boîtes de conserve, elle donne 36 boîtes.",
+   "texte": "Chacun aide comme il peut : il n'y a pas de petit geste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 385,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et demander de l'aide n'est jamais une honte : tout le monde en a besoin un jour.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,8 +111,13 @@
    "texte": "Le mot « bénévole » vient du latin « benevolus », qui veut dire « qui veut du bien ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 385,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +151,6 @@
  "carte": 385,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-20"
 }

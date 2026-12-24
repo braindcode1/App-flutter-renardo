@@ -28,7 +28,18 @@
    }
   },
   {
-   "texte": "L'expression « échec et mat » vient du persan « shah mat ».",
+   "texte": "Il a trois solutions : déplacer le roi sur une case sûre, prendre la pièce qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "déplacer le roi",
+     "prendre",
+     "placer une pièce entre"
+    ]
+   }
+  },
+  {
+   "texte": "L'expression « échec et mat » vient du persan « shah mat ». « Shah » veut dire « roi » ; on traduit souvent l'expression par « le roi est vaincu ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +52,6 @@
  "carte": 355,
  "pays": "pt",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-19"
 }

@@ -17,26 +17,29 @@
    }
   },
   {
-   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise).",
+   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise). On y voit Big Ben et Tower Bridge.",
    "dessin": {
     "type": "mots",
     "mots": [
+     "Big Ben",
+     "Tower Bridge",
      "There is"
     ]
    }
   },
   {
-   "texte": "On y voit Big Ben et Tower Bridge.",
+   "texte": "New York est la plus grande ville des États-Unis, mais pas la capitale : c'est Washington.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Big Ben",
-     "Tower Bridge"
+     "New York",
+     "États-Unis",
+     "Washington"
     ]
    }
   },
   {
-   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis.",
+   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis. Elle a été inaugurée à New York en 1886.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 481,
  "pays": "cf",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-05"
 }

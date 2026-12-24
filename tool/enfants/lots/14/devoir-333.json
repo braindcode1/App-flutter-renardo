@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "La surface de la Terre est découpée en grandes plaques",
+   "texte": "La surface de la Terre est découpée en grandes plaques qui bougent très lentement, de quelques centimètres par an.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 333
-   }
-  },
-  {
-   "texte": "qui bougent très lentement, de quelques centimètres par an.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 333,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -61,28 +49,22 @@
    "texte": "Le sol vibre : c'est un séisme, ou tremblement de terre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "séisme"
+    "type": "mot",
+    "mot": "séisme",
+    "src": 333,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le point où la roche casse, en profondeur, est le foyer ;",
+   "texte": "Le point où la roche casse, en profondeur, est le foyer ; le point de la surface juste au-dessus est l'épicentre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "foyer"
-    ]
-   }
-  },
-  {
-   "texte": "le point de la surface juste au-dessus est l'épicentre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "foyer",
      "épicentre"
     ]
    }
@@ -99,18 +81,46 @@
    }
   },
   {
-   "texte": "Les plaques de la Terre se déplacent à peu près à la vitesse à laquelle poussent nos ongles :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Sous la mer, un séisme peut créer une vague géante : un tsunami.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "séisme",
+     "tsunami"
+    ]
    }
   },
   {
-   "texte": "quelques centimètres par an.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "En France, les Antilles sont les plus exposées, mais aussi les Alpes et les Pyrénées.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 333,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pendant une secousse, abrite-toi sous une table solide, loin des fenêtres ; dehors, éloigne-toi des bâtiments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 333,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les plaques de la Terre se déplacent à peu près à la vitesse à laquelle poussent nos ongles : quelques centimètres par an.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 333,
     "zoom": [
      60,
@@ -149,5 +159,6 @@
  "carte": 333,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-29"
 }

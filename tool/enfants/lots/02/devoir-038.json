@@ -38,9 +38,12 @@
    "texte": "À la montagne, il y a des sommets, des pentes et souvent de la neige en hiver.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "montagne"
+    "type": "mot",
+    "mot": "montagne",
+    "src": 38,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -50,7 +53,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "littoral"
+     "plages",
+     "falaises",
+     "ports"
     ]
    }
   },
@@ -58,9 +63,12 @@
    "texte": "À la campagne, on voit des champs, des fermes et des villages.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "campagne"
+    "type": "mot",
+    "mot": "campagne",
+    "src": 38,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -68,9 +76,12 @@
    "texte": "En ville, il y a beaucoup d'immeubles, de rues et de transports.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ville"
+    "type": "mot",
+    "mot": "ville",
+    "src": 38,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -86,23 +97,49 @@
    }
   },
   {
+   "texte": "Les humains transforment les paysages : ils construisent des maisons, des routes, des ponts, ils cultivent la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 38,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour décrire un paysage, on dit ce qu'on voit devant, au milieu et au fond.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "paysage",
+    "src": 38,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Un désert n'est pas toujours chaud : il y a aussi des déserts froids.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 38,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Ce qui fait un désert, c'est qu'il n'y tombe presque pas de pluie.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 38,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -136,5 +173,6 @@
  "carte": 38,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-07"
 }

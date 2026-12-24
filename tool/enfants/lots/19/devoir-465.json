@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Un nombre est divisible par 3 si la division par 3 tombe juste, avec un reste de 0.",
+   "texte": "Un nombre est divisible par 3 si la division par 3 tombe juste, avec un reste de 0. Des astuces évitent de poser l'opération.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 465
-   }
-  },
-  {
-   "texte": "Des astuces évitent de poser l'opération.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 465,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -53,24 +41,47 @@
     "type": "mots",
     "mots": [
      "divisible",
-     "dernier chiffre",
-     "2"
+     "dernier chiffre"
     ]
    }
   },
   {
-   "texte": "Si c'est 0 ou 5, il est divisible par 5.",
+   "texte": "Si c'est 0 ou 5, il est divisible par 5. Si c'est 0, il est divisible par 10. Pour 3 et 9, je fais la somme des chiffres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "divisible",
-     "5"
+     "10",
+     "somme des chiffres"
     ]
    }
   },
   {
-   "texte": "Si c'est 0, il est divisible par 10.",
+   "texte": "Si elle est divisible par 3, le nombre aussi. Si elle est divisible par 9, le nombre aussi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "divisible",
+    "src": 465,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Exemple avec 4 725 : 4 + 7 + 2 + 5 = 18. Or 18 est divisible par 3 et par 9, donc 4 725 aussi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 + 7 + 2 + 5 = 18"
+    ]
+   }
+  },
+  {
+   "texte": "Il finit par 5 : il est divisible par 5, mais pas par 2 ni par 10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -81,41 +92,21 @@
    }
   },
   {
-   "texte": "Pour 3 et 9, je fais la somme des chiffres.",
+   "texte": "Avec 132 : 1 + 3 + 2 = 6. Il est divisible par 3, mais pas par 9.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "somme des chiffres",
-     "3",
-     "9"
+    "type": "calcul",
+    "etapes": [
+     "1 + 3 + 2 = 6"
     ]
    }
   },
   {
-   "texte": "Si elle est divisible par 3, le nombre aussi.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "divisible",
-     "3"
-    ]
-   }
-  },
-  {
-   "texte": "Si un nombre est divisible par 9, il l'est toujours par 3.",
+   "texte": "Si un nombre est divisible par 9, il l'est toujours par 3. Mais l'inverse est faux : 12 est divisible par 3, pas par 9.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Mais l'inverse est faux : 12 est divisible par 3, pas par 9.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 465,
     "zoom": [
      60,
@@ -140,10 +131,10 @@
     "mots": [
      "divisible",
      "dernier chiffre",
-     "2",
-     "5",
-     "10",
-     "somme des chiffres"
+     "somme des chiffres",
+     "4 725",
+     "132",
+     "pas par 9"
     ]
    }
   }
@@ -154,5 +145,6 @@
  "carte": 465,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-09"
 }

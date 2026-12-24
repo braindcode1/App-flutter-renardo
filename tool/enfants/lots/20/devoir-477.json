@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour accueillir : Welcome to my school! (bienvenue dans mon école).",
+   "texte": "Pour accueillir : Welcome to my school! (bienvenue dans mon école). L'emploi du temps se dit timetable.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,17 +35,7 @@
    }
   },
   {
-   "texte": "L'emploi du temps se dit timetable.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "timetable"
-    ]
-   }
-  },
-  {
-   "texte": "Les matières : maths, science (les sciences), history (l'histoire),",
+   "texte": "Les matières : maths, science (les sciences), history (l'histoire), geography, art, music et PE (le sport, on dit « pi-i »).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -53,20 +43,9 @@
      "maths",
      "science",
      "history",
-     "at"
-    ]
-   }
-  },
-  {
-   "texte": "geography, art, music et PE (le sport, on dit « pi-i »).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "geography",
      "art",
-     "music",
-     "PE"
+     "music"
     ]
    }
   },
@@ -77,9 +56,8 @@
     "type": "mots",
     "mots": [
      "maths",
-     "on",
-     "I have maths on Monday.",
-     "at"
+     "I have maths on Monday",
+     "Monday"
     ]
    }
   },
@@ -89,8 +67,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "art",
-     "on",
      "at",
      "English"
     ]
@@ -100,26 +76,44 @@
    "texte": "Pour dire ce que tu préfères : My favourite subject is science. (ma matière préférée, c'est les sciences).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "science",
-     "at"
+    "type": "mot",
+    "mot": "science",
+    "src": 477,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "En Angleterre, on entre au collège vers onze ans, comme en France.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les jours et les langues prennent une majuscule : Monday, English.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "majuscule",
+     "Monday",
+     "English"
+    ]
    }
   },
   {
-   "texte": "Cette première année s'appelle Year 7.",
+   "texte": "Les lieux : the classroom (la salle de classe), the library (la bibliothèque).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "the classroom",
+     "the library"
+    ]
+   }
+  },
+  {
+   "texte": "En Angleterre, on entre au collège vers onze ans, comme en France. Cette première année s'appelle Year 7.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 477,
     "zoom": [
      60,
@@ -158,5 +152,6 @@
  "carte": 477,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-21"
 }

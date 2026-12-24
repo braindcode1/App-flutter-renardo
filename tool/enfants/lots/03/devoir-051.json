@@ -35,21 +35,12 @@
    }
   },
   {
-   "texte": "En 52 avant Jésus-Christ,",
+   "texte": "En 52 avant Jésus-Christ, le chef gaulois Vercingétorix est battu par le général romain Jules César au siège d'Alésia.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "52 avant Jésus-Christ"
-    ]
-   }
-  },
-  {
-   "texte": "le chef gaulois Vercingétorix est battu par le général romain Jules César au siège d'Alésia.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "52 avant Jésus-Christ",
      "Vercingétorix",
      "Alésia"
     ]
@@ -59,17 +50,33 @@
    "texte": "La Gaule entre dans l'empire romain.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Gaule"
+    "type": "mot",
+    "mot": "Gaule",
+    "src": 51,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les Gaulois adoptent peu à peu le mode de vie romain :",
+   "texte": "Les Gaulois adoptent peu à peu le mode de vie romain : on construit des villes avec un forum, des thermes, des théâtres, des routes et des aqueducs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 51,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On parle latin, mais on garde aussi des traditions gauloises : c'est le monde gallo-romain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gallo-romain",
     "src": 51,
     "zoom": [
      75,
@@ -78,40 +85,11 @@
    }
   },
   {
-   "texte": "on construit des villes avec un forum, des thermes, des théâtres, des routes et des aqueducs.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 51,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "On parle latin, mais on garde aussi des traditions gauloises : c'est le monde gallo-romain.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "gallo-romain"
-    ]
-   }
-  },
-  {
-   "texte": "Le pont du Gard, près de Nîmes, est un aqueduc gallo-romain construit il y a environ 2 000 ans.",
+   "texte": "Le pont du Gard, près de Nîmes, est un aqueduc gallo-romain construit il y a environ 2 000 ans. Il est toujours debout !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Il est toujours debout !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 51,
     "zoom": [
      60,
@@ -149,5 +127,6 @@
  "carte": 51,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-20"
 }

@@ -38,62 +38,8 @@
    "texte": "Par exemple : « Me llamo Tomatina. » Les deux ll ensemble se prononcent comme un y.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ll",
-     "y"
-    ]
-   }
-  },
-  {
-   "texte": "Pour demander le prénom de quelqu'un, on dit ¿Cómo te llamas? (ko-mo té ya-mass) : comment t'appelles-tu ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ll",
-     "y",
-     "¿Cómo te llamas?"
-    ]
-   }
-  },
-  {
-   "texte": "En espagnol, une question commence par un ¿ à l'envers et finit par un point d'interrogation normal.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿ à l'envers"
-    ]
-   }
-  },
-  {
-   "texte": "Quand on rencontre quelqu'un, on peut ajouter mucho gusto (mou-tcho gous-to) : enchanté.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mucho gusto"
-    ]
-   }
-  },
-  {
-   "texte": "Voici un petit dialogue : « ¡Hola! ¿Cómo te llamas? » « Me llamo Lapinou. ¡Mucho gusto! » Tu vois,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ll",
-     "¿Cómo te llamas?",
-     "mucho gusto"
-    ]
-   }
-  },
-  {
-   "texte": "avec trois petites phrases, tu sais déjà te présenter !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "ll",
     "src": 178,
     "zoom": [
      70,
@@ -102,11 +48,66 @@
    }
   },
   {
+   "texte": "Pour demander le prénom de quelqu'un, on dit ¿Cómo te llamas? (ko-mo té ya-mass) : comment t'appelles-tu ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Cómo te llamas?",
+    "src": 178,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, une question commence par un ¿ à l'envers et finit par un point d'interrogation normal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿ à l'envers",
+    "src": 178,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Quand on rencontre quelqu'un, on peut ajouter mucho gusto (mou-tcho gous-to) : enchanté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "mucho gusto",
+    "src": 178,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Voici un petit dialogue : « ¡Hola! ¿Cómo te llamas? » « Me llamo Lapinou. ¡Mucho gusto! » Tu vois, avec trois petites phrases, tu sais déjà te présenter !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Cómo te llamas?",
+     "mucho gusto"
+    ]
+   }
+  },
+  {
    "texte": "Pendant longtemps, le « ll » a été considéré comme une lettre à part entière de l'alphabet espagnol.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 178,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,8 +126,6 @@
     "type": "mots",
     "mots": [
      "Me llamo…",
-     "ll",
-     "y",
      "¿Cómo te llamas?",
      "¿ à l'envers",
      "mucho gusto"
@@ -140,5 +139,6 @@
  "carte": 178,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-27"
 }

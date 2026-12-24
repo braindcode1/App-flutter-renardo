@@ -38,9 +38,12 @@
    "texte": "Il a vécu en France, notamment à Arles, en Provence, où le soleil est très lumineux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Arles"
+    "type": "mot",
+    "mot": "Arles",
+    "src": 265,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Là-bas, il a peint plusieurs tableaux de tournesols dans un vase.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tournesols dans un vase"
+    "type": "mot",
+    "mot": "tournesols dans un vase",
+    "src": 265,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -60,26 +66,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "jaune"
+     "jaune citron",
+     "jaune d'or",
+     "orangé"
     ]
    }
   },
   {
-   "texte": "Van Gogh posait la peinture en épaisseur,",
+   "texte": "Van Gogh posait la peinture en épaisseur, avec des coups de pinceau bien visibles : on croirait presque toucher les pétales.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "épaisseur"
-    ]
-   }
-  },
-  {
-   "texte": "avec des coups de pinceau bien visibles : on croirait presque toucher les pétales.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "épaisseur",
      "coups de pinceau"
     ]
    }
@@ -91,24 +90,30 @@
     "type": "image",
     "src": 265,
     "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Van Gogh a aussi peint La Nuit étoilée, avec un ciel plein de tourbillons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "La Nuit étoilée",
+    "src": 265,
+    "zoom": [
      70,
      45
     ]
    }
   },
   {
-   "texte": "Van Gogh a peint ses tournesols à Arles",
+   "texte": "Van Gogh a peint ses tournesols à Arles pour décorer la chambre de son ami peintre, Paul Gauguin, qui venait le rejoindre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "pour décorer la chambre de son ami peintre, Paul Gauguin, qui venait le rejoindre.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 265,
     "zoom": [
      60,
@@ -147,5 +152,6 @@
  "carte": 265,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-22"
 }

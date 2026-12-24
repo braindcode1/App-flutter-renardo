@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour compter beaucoup d'objets, on fait des paquets de dix.",
+   "texte": "Pour compter beaucoup d'objets, on fait des paquets de dix. Dix paquets de dix, ça fait cent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "Dix paquets de dix, ça fait cent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "paquets de dix",
-     "cent"
-    ]
-   }
-  },
-  {
    "texte": "Pour écrire un nombre, on utilise seulement dix chiffres : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "chiffres"
+    "type": "mot",
+    "mot": "chiffres",
+    "src": 127,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -59,9 +51,12 @@
    "texte": "On peut compter de un en un (37, 38, 39, 40) ou de dix en dix (10, 20, 30, 40…).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dix en dix"
+    "type": "mot",
+    "mot": "dix en dix",
+    "src": 127,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -69,9 +64,12 @@
    "texte": "Attention : 23 et 32 n'ont pas les mêmes chiffres à la même place, ce ne sont pas les mêmes nombres !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "chiffres"
+    "type": "mot",
+    "mot": "chiffres",
+    "src": 127,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -79,8 +77,13 @@
    "texte": "Les Romains écrivaient cent avec la lettre C, comme le début du mot latin centum.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 127,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -112,5 +115,6 @@
  "carte": 127,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-07"
 }

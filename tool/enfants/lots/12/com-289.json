@@ -19,11 +19,12 @@
   {
    "texte": "Tourne la petite, regarde la grande. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les engrenages en carton",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 553,
  "pays": "ss",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-16"
 }

@@ -19,23 +19,28 @@
   {
    "texte": "En 1502, l'Allemand Albrecht Dürer peint un lièvre avec tant de détails qu'on croit voir chaque poil.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Dürer"
+    "type": "mot",
+    "mot": "Dürer",
+    "src": 574,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Mais ressembler n'est pas obligatoire !",
+   "texte": "Mais ressembler n'est pas obligatoire ! En 1911, Franz Marc peint de grands chevaux bleus.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "obligatoire"
+     "obligatoire",
+     "Marc",
+     "chevaux bleus"
     ]
    }
   },
   {
-   "texte": "Le Louvre possède quatre tableaux d'Arcimboldo sur les saisons :",
+   "texte": "Le Louvre possède quatre tableaux d'Arcimboldo sur les saisons : l'automne y a un visage fait de fruits et de légumes.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +53,6 @@
  "carte": 574,
  "pays": "ec",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-08"
 }

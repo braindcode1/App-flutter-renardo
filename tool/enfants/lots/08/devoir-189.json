@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? (ké tièm-po a-cé).",
+   "texte": "Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? (ké tièm-po a-cé). En espagnol, le h ne se prononce jamais.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,11 @@
    }
   },
   {
-   "texte": "En espagnol, le h ne se prononce jamais.",
+   "texte": "On répond souvent avec hace : hace sol (a-cé sol), il fait soleil. Hace calor (a-cé ca-lor), il fait chaud.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "h"
-    ]
-   }
-  },
-  {
-   "texte": "On répond souvent avec hace : hace sol (a-cé sol), il fait soleil ; hace calor (a-cé ca-lor),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "h",
      "hace",
      "hace sol",
      "hace calor"
@@ -58,12 +47,11 @@
    }
   },
   {
-   "texte": "il fait chaud ; hace frío (a-cé fri-o), il fait froid ; hace viento (a-cé bièn-to), il y a du vent.",
+   "texte": "Hace frío (a-cé fri-o), il fait froid. Hace viento (a-cé bièn-to), il y a du vent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "h",
      "hace",
      "hace frío",
      "hace viento"
@@ -85,9 +73,12 @@
    "texte": "Quand le ciel est gris, on dit está nublado (èss-ta nou-bla-do), c'est nuageux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "está nublado"
+    "type": "mot",
+    "mot": "está nublado",
+    "src": 189,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -95,26 +86,21 @@
    "texte": "Regarde par la fenêtre et réponds : ¿qué tiempo hace hoy?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "h",
-     "hace"
+    "type": "mot",
+    "mot": "hace",
+    "src": 189,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "En Argentine, où l'on parle espagnol, il fait chaud en décembre :",
+   "texte": "En Argentine, où l'on parle espagnol, il fait chaud en décembre : c'est l'été, car ce pays se trouve dans l'hémisphère Sud.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "c'est l'été, car ce pays se trouve dans l'hémisphère Sud.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 189,
     "zoom": [
      60,
@@ -138,11 +124,11 @@
     "type": "mots",
     "mots": [
      "¿Qué tiempo hace?",
-     "h",
      "hace",
      "hace sol",
      "hace calor",
-     "hace frío"
+     "hace frío",
+     "hace viento"
     ]
    }
   }
@@ -153,5 +139,6 @@
  "carte": 189,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-08"
 }

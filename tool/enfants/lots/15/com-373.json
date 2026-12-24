@@ -19,11 +19,12 @@
   {
    "texte": "De la plus proche à la plus loin. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les planètes dans l'ordre",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 112,
  "pays": "nz",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-08"
 }

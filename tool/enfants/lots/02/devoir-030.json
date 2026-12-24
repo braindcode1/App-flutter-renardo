@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Tu as appris beaucoup de choses : ce qu'est une IA, comment lui parler,",
+   "texte": "Tu as appris beaucoup de choses : ce qu'est une IA, comment lui parler, comment vérifier, comment créer et comment te protéger.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "comment vérifier, comment créer et comment te protéger.",
+   "texte": "Il est temps de signer ton pacte de champion !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "pacte de champion",
     "src": 30,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Il est temps de signer ton pacte de champion !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "pacte de champion"
     ]
    }
   },
@@ -63,8 +54,8 @@
     "type": "image",
     "src": 30,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -72,8 +63,13 @@
    "texte": "Signer un engagement à plusieurs aide à s'en souvenir et à le respecter.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 30,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -102,5 +98,6 @@
  "carte": 30,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-30"
 }

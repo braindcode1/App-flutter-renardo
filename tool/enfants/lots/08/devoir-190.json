@@ -35,23 +35,13 @@
    }
   },
   {
-   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta).",
+   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta). Exemples : Me gusta el pan (èl pann), « j'aime le pain ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "me gusta",
-     "no me gusta"
-    ]
-   }
-  },
-  {
-   "texte": "Exemples : Me gusta el pan (èl pann), « j'aime le pain » ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "me gusta",
+     "no me gusta",
      "Me gusta el pan"
     ]
    }
@@ -69,7 +59,7 @@
    }
   },
   {
-   "texte": "D'autres mots utiles : la manzana (la mann-ssa-na), la pomme ; el queso (èl ké-sso),",
+   "texte": "D'autres mots utiles : la manzana (la mann-ssa-na), la pomme. El queso (èl ké-sso), le fromage.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -80,7 +70,7 @@
    }
   },
   {
-   "texte": "le fromage ; la leche (la lé-tché), le lait ; el agua (èl a-goua), l'eau.",
+   "texte": "La leche (la lé-tché), le lait. El agua (èl a-goua), l'eau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,11 +81,38 @@
    }
   },
   {
+   "texte": "Les repas ont aussi un nom : el desayuno (dé-sa-you-no), le petit déjeuner. La comida (la co-mi-da), le déjeuner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el desayuno",
+     "la comida"
+    ]
+   }
+  },
+  {
+   "texte": "La cena (la cé-na), le dîner. Et si tu adores : ¡Me encanta! (mé ènn-cann-ta), « j'adore ! ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la cena",
+     "¡Me encanta!"
+    ]
+   }
+  },
+  {
    "texte": "En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 heures, plus tard qu'en France.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 190,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +146,6 @@
  "carte": 190,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-09"
 }

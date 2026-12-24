@@ -19,23 +19,29 @@
   {
    "texte": "Les grains deviennent de plus en plus petits, puis on ne les voit plus : le sucre s'est dissous.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dissous"
+    "type": "mot",
+    "mot": "dissous",
+    "src": 223,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "Il n'a pas disparu ! Goûte l'eau : elle est sucrée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sucrée"
+    "type": "mot",
+    "mot": "sucrée",
+    "src": 223,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "L'eau de mer est salée parce que du sel y est dissous :",
+   "texte": "L'eau de mer est salée parce que du sel y est dissous : on ne le voit pas, mais on le sent bien sur la langue !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 223,
  "pays": "kg",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-06"
 }

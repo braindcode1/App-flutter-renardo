@@ -19,9 +19,22 @@
   {
    "texte": "« 2 € 50 c » se lit « deux euros cinquante ».",
    "dessin": {
+    "type": "mot",
+    "mot": "euros",
+    "src": 379,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer, on regarde d'abord les euros : 3 € 20 c, c'est plus cher que 2 € 90 c, car 3 euros, c'est plus que 2 euros.",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "euros"
+     "euros",
+     "comparer"
     ]
    }
   },
@@ -39,5 +52,6 @@
  "carte": 379,
  "pays": "ve",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-07"
 }

@@ -19,14 +19,31 @@
   {
    "texte": "Un foyer de peuplement est une grande région où vivent énormément de gens.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "foyer de peuplement"
+    "type": "mot",
+    "mot": "foyer de peuplement",
+    "src": 532,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Environ six humains sur dix vivent en Asie.",
+   "texte": "Les plus grands sont en Asie : l'Asie du Sud, autour de l'Inde, et l'Asie de l'Est, avec l'est de la Chine et le Japon.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "l'Asie du Sud",
+     "autour de l'Inde",
+     "l'Asie de l'Est",
+     "avec l'est de la Chine",
+     "le Japon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Environ six humains sur dix vivent en Asie. L'Inde et la Chine sont les deux pays les plus peuplés du monde.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +56,6 @@
  "carte": 532,
  "pays": "dz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-20"
 }

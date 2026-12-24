@@ -35,29 +35,32 @@
    }
   },
   {
-   "texte": "Exemple : « Trace un segment [AB] de 6 cm. Trace le cercle de centre A",
+   "texte": "Exemple : « Trace un segment [AB] de 6 cm. Trace le cercle de centre A et de rayon 3 cm. Trace la droite perpendiculaire à (AB) passant par B. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "centre"
-    ]
-   }
-  },
-  {
-   "texte": "et de rayon 3 cm. Trace la droite perpendiculaire à (AB) passant par B. » On suit les étapes dans l'ordre,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "centre",
      "rayon",
-     "perpendiculaire",
-     "dans l'ordre"
+     "perpendiculaire"
     ]
    }
   },
   {
-   "texte": "avec la règle, l'équerre et le compas.",
+   "texte": "On suit les étapes dans l'ordre, avec la règle, l'équerre et le compas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dans l'ordre",
+    "src": 176,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est comme programmer un robot : chaque mot compte !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -69,7 +72,7 @@
    }
   },
   {
-   "texte": "C'est comme programmer un robot : chaque mot compte !",
+   "texte": "On peut aussi écrire soi-même un programme pour qu'un camarade reproduise sa figure.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -81,23 +84,16 @@
    }
   },
   {
-   "texte": "On peut aussi écrire soi-même un programme pour qu'un camarade reproduise sa figure.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 176,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "Les architectes et les ingénieurs utilisent des programmes de construction pour dessiner des plans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 176,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +125,6 @@
  "carte": 176,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-25"
 }

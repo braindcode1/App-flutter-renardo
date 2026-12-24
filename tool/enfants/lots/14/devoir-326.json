@@ -58,7 +58,7 @@
    }
   },
   {
-   "texte": "La girouette indique la direction du vent et l'anémomètre mesure sa vitesse.",
+   "texte": "La girouette indique la direction du vent et l'anémomètre mesure sa vitesse. Le baromètre mesure la pression de l'air.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -66,16 +66,7 @@
      "girouette",
      "direction du vent",
      "anémomètre",
-     "vitesse"
-    ]
-   }
-  },
-  {
-   "texte": "Le baromètre mesure la pression de l'air.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "vitesse",
      "baromètre",
      "pression de l'air"
     ]
@@ -88,8 +79,8 @@
     "type": "image",
     "src": 326,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -97,9 +88,12 @@
    "texte": "Ils les notent dans un tableau pour comparer les jours et les saisons.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tableau"
+    "type": "mot",
+    "mot": "tableau",
+    "src": 326,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -107,8 +101,13 @@
    "texte": "Un millimètre de pluie correspond à un litre d'eau tombé sur un mètre carré de sol.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 326,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +141,6 @@
  "carte": 326,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-22"
 }

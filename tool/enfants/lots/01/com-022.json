@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "Pour la représenter, on utilise un globe (une boule,",
+   "texte": "Pour la représenter, on utilise un globe (une boule, comme la vraie Terre) ou un planisphère (une carte à plat).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "globe"
-    ]
-   }
-  },
-  {
-   "texte": "comme la vraie Terre) ou un planisphère (une carte à plat).",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "globe",
      "planisphère"
     ]
    }
   },
   {
-   "texte": "L'Antarctique est un continent presque entièrement recouvert de glace.",
+   "texte": "Les océans couvrent environ 70 % de la Terre.",
+   "dessin": {
+    "type": "mot",
+    "mot": "70 %",
+    "src": 37,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'Antarctique est un continent presque entièrement recouvert de glace. Personne n'y habite toute l'année, à part des scientifiques.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 37,
  "pays": "it",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-22"
 }

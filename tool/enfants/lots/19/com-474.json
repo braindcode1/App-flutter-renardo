@@ -10,32 +10,38 @@
  "accroche": "Se déplacer en France et dans le monde",
  "pages": [
   {
-   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail",
+   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail ou faire les courses : c'est la mobilité du quotidien.",
    "dessin": {
     "type": "image",
     "src": 313
    }
   },
   {
-   "texte": "ou faire les courses : c'est la mobilité du quotidien.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mobilité du quotidien"
-    ]
-   }
-  },
-  {
    "texte": "On peut marcher, prendre le vélo, la voiture ou les transports en commun (bus, tramway, métro).",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "transports en commun"
+    "type": "mot",
+    "mot": "transports en commun",
+    "src": 313,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni :",
+   "texte": "Pour aller de ville en ville, on utilise l'autoroute ou le train à grande vitesse.",
+   "dessin": {
+    "type": "mot",
+    "mot": "train à grande vitesse",
+    "src": 313,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni : il mesure environ 50 kilomètres, dont près de 38 sous la mer.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 313,
  "pays": "ga",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-18"
 }

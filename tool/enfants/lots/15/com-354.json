@@ -10,16 +10,17 @@
  "accroche": "Le circuit fermé",
  "pages": [
   {
-   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet :",
+   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet : elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
    "dessin": {
     "type": "image",
     "src": 283
    }
   },
   {
-   "texte": "elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
+   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "circuit électrique",
     "src": 283,
     "zoom": [
      70,
@@ -28,16 +29,19 @@
    }
   },
   {
-   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
+   "texte": "Avec des fils de connexion, on peut éloigner l'ampoule de la pile.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "circuit électrique"
+    "type": "mot",
+    "mot": "fils de connexion",
+    "src": 283,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » :",
+   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » : une résine qui attire les petits objets quand on la frotte.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 283,
  "pays": "ec",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-20"
 }

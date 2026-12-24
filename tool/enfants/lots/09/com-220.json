@@ -10,19 +10,10 @@
  "accroche": "Je lis bien la consigne",
  "pages": [
   {
-   "texte": "Une consigne dit ce que je dois faire.",
+   "texte": "Une consigne dit ce que je dois faire. Je la lis en entier, parfois deux fois.",
    "dessin": {
     "type": "image",
     "src": 364
-   }
-  },
-  {
-   "texte": "Je la lis en entier, parfois deux fois.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "en entier"
-    ]
    }
   },
   {
@@ -30,12 +21,29 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "verbe d'action"
+     "entoure",
+     "souligne",
+     "relie",
+     "colorie",
+     "écris",
+     "calcule"
     ]
    }
   },
   {
-   "texte": "Dans les consignes, le verbe est souvent conjugué à l'impératif : « entoure », « relie », « écris ».",
+   "texte": "Puis je repère les mots importants : « Entoure en rouge les noms » ne veut pas dire « Souligne tous les mots » !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mots importants",
+    "src": 364,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans les consignes, le verbe est souvent conjugué à l'impératif : « entoure », « relie », « écris ». Ce mode sert à donner un ordre ou un conseil.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +56,6 @@
  "carte": 364,
  "pays": "sz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-08"
 }

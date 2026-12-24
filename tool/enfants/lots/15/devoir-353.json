@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Le pion avance tout droit, d'une case à la fois.",
+   "texte": "Le pion avance tout droit, d'une case à la fois. À son tout premier coup, il peut avancer de deux cases.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 353
-   }
-  },
-  {
-   "texte": "À son tout premier coup, il peut avancer de deux cases.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux cases"
-    ]
    }
   },
   {
@@ -60,9 +50,12 @@
    "texte": "S'il arrive au bout de l'échiquier, il se transforme : c'est la promotion.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "promotion"
+    "type": "mot",
+    "mot": "promotion",
+    "src": 353,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -73,8 +66,8 @@
     "type": "image",
     "src": 353,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -101,18 +94,36 @@
    }
   },
   {
-   "texte": "Chaque joueur a un fou qui voyage sur les cases claires et un fou",
-   "etape": "4. Le savais-tu ?",
+   "texte": "La tour et le fou ne sautent jamais par-dessus une autre pièce.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "jamais",
+     "tour",
+     "fou"
+    ]
    }
   },
   {
-   "texte": "qui voyage sur les cases foncées : un fou ne change jamais de couleur.",
+   "texte": "Pour prendre une pièce adverse, tu poses ta pièce sur sa case et tu la retires de l'échiquier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "prendre",
+    "src": 353,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chaque joueur a un fou qui voyage sur les cases claires et un fou qui voyage sur les cases foncées : un fou ne change jamais de couleur.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 353,
     "zoom": [
      60,
@@ -151,5 +162,6 @@
  "carte": 353,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-19"
 }

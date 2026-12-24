@@ -19,11 +19,12 @@
   {
    "texte": "Un mot, son contraire. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le pont des contraires",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 271,
  "pays": "ua",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-23"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans la comptine Head, Shoulders, Knees and Toes,",
+   "texte": "Dans la comptine Head, Shoulders, Knees and Toes, on touche chaque partie du corps en chantant : head (la tête), shoulders (les épaules), knees (les genoux) et toes (les doigts de pied).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,34 +35,12 @@
    }
   },
   {
-   "texte": "on touche chaque partie du corps en chantant : head (la tête), shoulders (les épaules),",
+   "texte": "Il y a aussi eyes (les yeux), ears (les oreilles), mouth (la bouche) et nose (le nez).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "head",
-     "shoulders"
-    ]
-   }
-  },
-  {
-   "texte": "knees (les genoux), toes (les doigts de pied), eyes (les yeux),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "knees",
-     "toes",
-     "eyes"
-    ]
-   }
-  },
-  {
-   "texte": "ears (les oreilles), mouth (la bouche) et nose (le nez).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "eyes",
      "ears",
      "mouth",
      "nose"
@@ -70,17 +48,7 @@
    }
   },
   {
-   "texte": "Au jeu Simon says, c'est comme « Jacques a dit » : Simon says:",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Simon says"
-    ]
-   }
-  },
-  {
-   "texte": "Touch your nose! (touche ton nez), Simon says: Clap your hands! (tape dans tes mains).",
+   "texte": "Au jeu Simon says, c'est comme « Jacques a dit » : Simon says: Touch your nose! (touche ton nez), Simon says: Clap your hands! (tape dans tes mains).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -94,9 +62,12 @@
    "texte": "Si on ne dit pas « Simon says », on ne bouge pas !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Simon says"
+    "type": "mot",
+    "mot": "Simon says",
+    "src": 80,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -104,8 +75,13 @@
    "texte": "Le jeu Simon says existe aussi en France : chez nous, on l'appelle « Jacques a dit ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 80,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +115,6 @@
  "carte": 80,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-21"
 }

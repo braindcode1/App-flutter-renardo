@@ -10,16 +10,17 @@
  "accroche": "1789 : les droits de l'Homme",
  "pages": [
   {
-   "texte": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges :",
+   "texte": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges : la noblesse et le clergé perdent leurs avantages.",
    "dessin": {
     "type": "image",
     "src": 61
    }
   },
   {
-   "texte": "la noblesse et le clergé perdent leurs avantages.",
+   "texte": "Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "26 août 1789",
     "src": 61,
     "zoom": [
      70,
@@ -28,11 +29,14 @@
    }
   },
   {
-   "texte": "Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
+   "texte": "Elle dit que les hommes naissent et demeurent libres et égaux en droits, que la loi est la même pour tous et que le pouvoir appartient à la nation.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "26 août 1789"
+    "type": "mot",
+    "mot": "libres et égaux en droits",
+    "src": 61,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -50,5 +54,6 @@
  "carte": 61,
  "pays": "gt",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-16"
 }

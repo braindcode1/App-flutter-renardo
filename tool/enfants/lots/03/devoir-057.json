@@ -35,73 +35,80 @@
    }
   },
   {
-   "texte": "Le roi Henri IV (1589-1610) ramène la paix avec l'édit de Nantes,",
+   "texte": "Le roi Henri IV (1589-1610) ramène la paix avec l'édit de Nantes, en 1598 : les protestants peuvent pratiquer leur religion.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Henri IV",
-     "édit de Nantes"
-    ]
-   }
-  },
-  {
-   "texte": "en 1598 : les protestants peuvent pratiquer leur religion.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "édit de Nantes",
      "1598"
     ]
    }
   },
   {
-   "texte": "Louis XIV règne de 1643 à 1715.",
+   "texte": "Louis XIV règne de 1643 à 1715. Il a tous les pouvoirs : c'est la monarchie absolue.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Louis XIV",
-     "1643 à 1715"
-    ]
-   }
-  },
-  {
-   "texte": "Il a tous les pouvoirs : c'est la monarchie absolue.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "1643 à 1715",
      "monarchie absolue"
     ]
    }
   },
   {
-   "texte": "Il fait construire le château de Versailles pour montrer sa puissance ;",
+   "texte": "Il fait construire le château de Versailles pour montrer sa puissance.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Versailles"
+    "type": "mot",
+    "mot": "Versailles",
+    "src": 57,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "la noblesse vit à la Cour, où les femmes jouent un rôle important.",
+   "texte": "La noblesse vit à la Cour, où les femmes jouent un rôle important.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "noblesse"
+    "type": "mot",
+    "mot": "noblesse",
+    "src": 57,
+    "zoom": [
+     75,
+     30
     ]
+   }
+  },
+  {
+   "texte": "La société est divisée en trois ordres : le clergé, la noblesse et le tiers état, composé surtout de paysans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le clergé",
+     "la noblesse",
+     "le tiers état",
+     "composé surtout de paysans"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Louis XIV a choisi le Soleil comme emblème : on l'appelle le Roi-Soleil.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 57,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +142,6 @@
  "carte": 57,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-26"
 }

@@ -46,21 +46,12 @@
    }
   },
   {
-   "texte": "Zeus est le roi des dieux : il lance la foudre.",
+   "texte": "Zeus est le roi des dieux : il lance la foudre. Sa femme Héra protège le mariage.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Zeus"
-    ]
-   }
-  },
-  {
-   "texte": "Sa femme Héra protège le mariage.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Zeus",
      "Héra"
     ]
    }
@@ -77,38 +68,47 @@
    }
   },
   {
-   "texte": "Athéna, déesse de la sagesse, a pour animal la chouette.",
+   "texte": "Athéna, déesse de la sagesse, a pour animal la chouette. Hermès, le messager des dieux, porte des sandales ailées.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Athéna"
-    ]
-   }
-  },
-  {
-   "texte": "Hermès, le messager des dieux, porte des sandales ailées.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Athéna",
      "Hermès"
     ]
    }
   },
   {
-   "texte": "Les Romains ont donné d'autres noms aux dieux grecs : Zeus s'appelait Jupiter,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Ces dieux ressemblent aux humains : ils se fâchent, ils sont jaloux, ils aiment.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "ils se fâchent",
+     "ils sont jaloux",
+     "ils aiment"
+    ]
    }
   },
   {
-   "texte": "et la plus grande planète du système solaire porte ce nom.",
+   "texte": "Mais ils sont immortels : ils ne meurent jamais.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "immortels",
+    "src": 402,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les Romains ont donné d'autres noms aux dieux grecs : Zeus s'appelait Jupiter, et la plus grande planète du système solaire porte ce nom.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 402,
     "zoom": [
      60,
@@ -147,5 +147,6 @@
  "carte": 402,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-06"
 }

@@ -10,21 +10,10 @@
  "accroche": "Paysans, villes et Église",
  "pages": [
   {
-   "texte": "La plupart des gens sont paysans :",
+   "texte": "La plupart des gens sont paysans : leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
    "dessin": {
     "type": "image",
     "src": 55
-   }
-  },
-  {
-   "texte": "leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
-   "dessin": {
-    "type": "image",
-    "src": 55,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -32,10 +21,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "villes",
-     "marchés",
-     "foires",
-     "artisans"
+     "forgerons",
+     "cordonniers",
+     "tisserands"
+    ]
+   }
+  },
+  {
+   "texte": "L'Église encadre toute la vie, dans la paroisse, du baptême à l'enterrement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Église",
+     "paroisse"
     ]
    }
   },
@@ -53,5 +51,6 @@
  "carte": 55,
  "pays": "dk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-17"
 }

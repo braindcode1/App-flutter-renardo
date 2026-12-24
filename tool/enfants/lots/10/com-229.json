@@ -10,28 +10,33 @@
  "accroche": "Grammes et kilogrammes",
  "pages": [
   {
-   "texte": "La masse dit si un objet est lourd ou léger.",
+   "texte": "La masse dit si un objet est lourd ou léger. On la mesure avec une balance.",
    "dessin": {
     "type": "image",
     "src": 145
    }
   },
   {
-   "texte": "On la mesure avec une balance.",
+   "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "balance"
+    "type": "mot",
+    "mot": "grammes",
+    "src": 145,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
+   "texte": "Les plus grandes en kilogrammes (kg) : un paquet de farine pèse 1 kg.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "masse",
-     "grammes"
+    "type": "mot",
+    "mot": "kilogrammes",
+    "src": 145,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +54,6 @@
  "carte": 145,
  "pays": "ar",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-17"
 }

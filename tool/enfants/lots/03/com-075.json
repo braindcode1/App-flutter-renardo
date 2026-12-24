@@ -28,7 +28,21 @@
    }
   },
   {
-   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus",
+   "texte": "Elle utilise des astuces : une musique joyeuse, des couleurs vives, des enfants qui rient, des mots comme « nouveau » ou « offert ».",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une musique joyeuse",
+     "des couleurs vives",
+     "des enfants qui rient",
+     "des mots comme « nouveau",
+     "offert"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus de publicité pendant les programmes destinés aux enfants de moins de 12 ans.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +55,6 @@
  "carte": 382,
  "pays": "cn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-16"
 }

@@ -27,6 +27,16 @@
    }
   },
   {
+   "texte": "Puis tu avales : les aliments descendent par l'œsophage jusqu'à l'estomac, qui les malaxe comme un pétrin.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "œsophage",
+     "estomac"
+    ]
+   }
+  },
+  {
    "texte": "On peut avaler même la tête en bas : les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
    "dessin": {
     "type": "question",
@@ -40,5 +50,6 @@
  "carte": 208,
  "pays": "mv",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-02"
 }

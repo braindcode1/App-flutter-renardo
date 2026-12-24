@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans »,",
+   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans », « Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,38 +47,14 @@
    }
   },
   {
-   "texte": "« Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
+   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 8,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 8,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Et tu peux redemander autant de fois que tu veux !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 8,
-    "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -86,8 +62,13 @@
    "texte": "Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 8,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -105,7 +86,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "Explique-moi comme si j'"
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
     ]
    }
   }
@@ -116,5 +99,6 @@
  "carte": 8,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-08"
 }

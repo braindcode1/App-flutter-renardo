@@ -10,19 +10,10 @@
  "accroche": "I love swimming : mes loisirs et mon avis",
  "pages": [
   {
-   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager),",
+   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager), I really like music. (j'aime beaucoup la musique).",
    "dessin": {
     "type": "image",
     "src": 97
-   }
-  },
-  {
-   "texte": "I really like music. (j'aime beaucoup la musique),",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I really like music."
-    ]
    }
   },
   {
@@ -30,13 +21,24 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I like football.",
-     "I don't like rugby."
+     "I like football",
+     "I don't like rugby"
     ]
    }
   },
   {
-   "texte": "Le football se dit football en Angleterre,",
+   "texte": "Pour relier deux idées : and (et), or (ou), but (mais).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "and",
+     "or",
+     "but"
+    ]
+   }
+  },
+  {
+   "texte": "Le football se dit football en Angleterre, mais soccer aux États-Unis, où le mot football désigne un autre sport !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 97,
  "pays": "mg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-15"
 }

@@ -10,28 +10,29 @@
  "accroche": "Le périmètre",
  "pages": [
   {
-   "texte": "Le périmètre d'une figure, c'est la longueur de son tour.",
+   "texte": "Le périmètre d'une figure, c'est la longueur de son tour. Pour un polygone, on additionne les longueurs de tous ses côtés.",
    "dessin": {
     "type": "image",
     "src": 163
    }
   },
   {
-   "texte": "Pour un polygone, on additionne les longueurs de tous ses côtés.",
+   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m. Un carré de 4 cm de côté : 4 × 4 = 16 cm.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "polygone",
-     "longueur"
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 + 5 + 3 = 16",
+     "4 × 4 = 16"
     ]
    }
   },
   {
-   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m.",
+   "texte": "Le périmètre s'exprime dans une unité de longueur : mm, cm, m, km.",
    "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "5 + 3 + 5 + 3 = 16"
+    "type": "mots",
+    "mots": [
+     "périmètre",
+     "longueur"
     ]
    }
   },
@@ -49,5 +50,6 @@
  "carte": 163,
  "pays": "th",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-31"
 }

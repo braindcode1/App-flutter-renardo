@@ -35,46 +35,26 @@
    }
   },
   {
-   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand.",
+   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand. La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "es",
-     "El oso es alto"
-    ]
-   }
-  },
-  {
-   "texte": "La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "es",
+     "El oso es alto",
      "La tortuga es baja"
     ]
    }
   },
   {
-   "texte": "Les adjectifs en -o changent au féminin : alto → alta, bajo → baja,",
+   "texte": "Les adjectifs en -o changent au féminin : alto → alta, bajo → baja, simpático → simpática (sim-pa-ti-co), sympathique, gentil.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "es",
      "-o",
      "alto → alta",
-     "bajo → baja"
-    ]
-   }
-  },
-  {
-   "texte": "simpático → simpática (sim-pa-ti-co), sympathique, gentil.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "bajo → baja",
      "simpático → simpática"
     ]
    }
@@ -83,10 +63,12 @@
    "texte": "Pour les cheveux et les yeux, on utilise tiene (tié-né), « il a » ou « elle a ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "es",
-     "tiene"
+    "type": "mot",
+    "mot": "tiene",
+    "src": 196,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -96,9 +78,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "es",
      "tiene",
      "Tiene el pelo largo"
+    ]
+   }
+  },
+  {
+   "texte": "Tiene los ojos azules (los o-khoss a-ssou-lès) : il a les yeux bleus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tiene",
+     "Tiene los ojos azules"
     ]
    }
   },
@@ -106,8 +98,13 @@
    "texte": "En espagnol, largo veut dire long, et non large : c'est un faux ami.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 196,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,12 +122,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "es",
      "El oso es alto",
      "La tortuga es baja",
-     "-o",
      "alto → alta",
-     "bajo → baja"
+     "bajo → baja",
+     "simpático → simpática",
+     "tiene"
     ]
    }
   }
@@ -141,5 +138,6 @@
  "carte": 196,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-15"
 }

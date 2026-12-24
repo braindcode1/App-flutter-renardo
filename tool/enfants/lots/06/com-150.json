@@ -10,34 +10,35 @@
  "accroche": "La cellule vue au microscope",
  "pages": [
   {
-   "texte": "Observe une fine peau d'oignon au microscope :",
+   "texte": "Observe une fine peau d'oignon au microscope : tu vois des cases collées les unes aux autres, comme des briques.",
    "dessin": {
     "type": "image",
     "src": 505
    }
   },
   {
-   "texte": "tu vois des cases collées les unes aux autres, comme des briques.",
-   "dessin": {
-    "type": "image",
-    "src": 505,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Chaque case est une cellule.",
+   "texte": "Chaque case est une cellule. Une cellule a une membrane, son enveloppe.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "cellule"
+     "cellule",
+     "membrane"
     ]
    }
   },
   {
-   "texte": "Le mot « cellule » a été choisi par le savant anglais Robert Hooke en 1665.",
+   "texte": "Elle est remplie de cytoplasme, une sorte de gelée. La cellule d'oignon contient aussi un noyau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cellule",
+     "cytoplasme",
+     "noyau"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « cellule » a été choisi par le savant anglais Robert Hooke en 1665. Dans du liège, il a vu des cases qui lui rappelaient de petites chambres.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +51,6 @@
  "carte": 505,
  "pays": "bt",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-30"
 }

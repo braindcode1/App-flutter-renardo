@@ -10,31 +10,20 @@
  "accroche": "Le quiz du détective",
  "pages": [
   {
-   "texte": "Après avoir lu un chapitre de ton livre préféré,",
+   "texte": "Après avoir lu un chapitre de ton livre préféré, demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire : qui ? où ? quand ? pourquoi ?",
    "dessin": {
     "type": "image",
     "src": 16
    }
   },
   {
-   "texte": "demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire :",
+   "texte": "Réponds sans regarder le livre, puis vérifie dans le texte. Tu deviens un vrai détective de la lecture !",
    "dessin": {
     "type": "image",
     "src": 16,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "qui ? où ? quand ? pourquoi ?",
-   "dessin": {
-    "type": "image",
-    "src": 16,
-    "zoom": [
-     50,
-     70
     ]
    }
   },
@@ -52,5 +41,6 @@
  "carte": 16,
  "pays": "sm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-13"
 }

@@ -30,18 +30,38 @@ window.monter=async(persos,classe=true)=>{
     const c=mat(['#4a90d9','#e2574c','#3f9f6f','#f2b632'][(k+Math.round(x*2+9))%4],{roughness:.5});boite(.36,.03,.32,c,x,.3,z);boite(.36,.2,.03,c,x,.47,z+.2);for(const a of[-1,1])for(const b of[-1,1])boite(.022,.3,.022,pied,x+a*.15,.15,z+b*.13);
     boite(.2,.012,.15,mat('#fffdf6'),x-.08,.545,z-.42);boite(.016,.016,.15,mat('#e2574c'),x+.12,.547,z-.42);}
   s=vraie;s.add(salle);
-  await Promise.all(persos.map(async id=>{const g=await new GLTFLoader().loadAsync(`/${id.replace('~','leger/')}.glb`),p=new THREE.Group();p.add(g.scene);p.visible=false;s.add(p);const f={};g.scene.traverse(o=>{o.frustumCulled=false;if(o.isMesh){o.castShadow=o.receiveShadow=true;const m=o.material;if(m.map){m.map.anisotropy=8;}if(m.name==='Cheveux'){m.roughness=.5;}if(m.name==='Reflet')o.castShadow=false;if(m.name==='Oeil'||m.name==='Reflet')o.receiveShadow=false;if(o.morphTargetDictionary)for(const k in o.morphTargetDictionary)(f[k]??=[]).push([o.morphTargetInfluences,o.morphTargetDictionary[k]]);}});const m=new THREE.AnimationMixer(g.scene);tout[id]={p,m,g,f,h:id.length*7%5};}));
+  await Promise.all(persos.map(async id=>{const g=await new GLTFLoader().loadAsync(`/${id.replace('~','leger/')}.glb`),p=new THREE.Group();p.add(g.scene);p.visible=false;s.add(p);const f={};g.scene.traverse(o=>{o.frustumCulled=false;if(o.isMesh){o.castShadow=o.receiveShadow=true;const m=o.material;if(m.map){m.map.anisotropy=8;}if(m.name==='Cheveux'){m.roughness=.5;}if(m.name==='Reflet')o.castShadow=false;if(m.name==='Oeil'||m.name==='Reflet')o.receiveShadow=false;if(o.morphTargetDictionary)for(const k in o.morphTargetDictionary)(f[k]??=[]).push([o.morphTargetInfluences,o.morphTargetDictionary[k]]);}});const m=new THREE.AnimationMixer(g.scene);tout[id]={p,m,g,f,h:[...id].reduce((a,c)=>(a*31+c.charCodeAt(0))%97,7)/20};}));
   cam=new THREE.PerspectiveCamera(30,L/H,.05,40);
 };
+/** Les mains : les doigts se plient au repos, s'ouvrent quand la main monte, et bougent chacun à leur rythme.
+ *  q.main = 'ouverte' | 'pointe' | 'pouce' | 'repos' force la pose (sinon elle suit le geste). */
+const DOIGTS=['Index','Middle','Ring','Pinky'],V3=()=>new THREE.Vector3(),tourne=(b,axe,a)=>{const p=b.parent.getWorldQuaternion(new THREE.Quaternion());b.quaternion.premultiply(p.clone().invert().multiply(new THREE.Quaternion().setFromAxisAngle(axe,a)).multiply(p));b.updateMatrixWorld(true);};
+const mains=(o,q,t,T)=>{const w=2*Math.PI/T,onde=(v,f)=>Math.sin(w*Math.max(1,Math.round(v/w))*t+f);
+  if(!o.b){o.b={};o.g.scene.traverse(x=>{if(x.isBone)o.b[x.name.replace(/^mixamorig:?/,'')]=x;});}
+  const B=o.b;if(!B.LeftHandIndex1)return;o.p.updateMatrixWorld(true);const avant=new THREE.Vector3(0,0,1).applyQuaternion(o.p.quaternion);
+  for(const[c,sg]of[['Left',1],['Right',-1]]){
+    const bras=B[c+'Arm'],av=B[c+'ForeArm'],m=B[c+'Hand'],pe=bras.getWorldPosition(V3()),pc=av.getWorldPosition(V3());let pm=m.getWorldPosition(V3());
+    // le salut : le bras s'écarte de la tête, l'avant-bras balance franchement
+    if(q.salue&&pm.y>pe.y-.02){tourne(bras,avant,-sg*.12);tourne(av,avant,-sg*(.62+.24*Math.sin(t*8.2)));tourne(m,avant,-sg*.16*Math.sin(t*8.2-.7));pm=m.getWorldPosition(V3());}
+    const long=pc.distanceTo(pm)||1,leve=doux(((pm.y-pc.y)/long+.45)/1.1);
+    const I=B[c+'HandIndex1'].getWorldPosition(V3()),P=B[c+'HandPinky1'].getWorldPosition(V3()),tr=I.sub(P).normalize(),dir=B[c+'HandMiddle2'].getWorldPosition(V3()).sub(B[c+'HandMiddle1'].getWorldPosition(V3())).normalize(),paume=V3().crossVectors(dir,tr).normalize().multiplyScalar(sg);
+    const pose=q.main&&(!q.cote||q.cote===c)?q.main:null,ouvert=pose==='ouverte'||q.salue&&leve>.5?1:pose==='repos'?0:leve;
+    DOIGTS.forEach((d,i)=>{const n=.07*onde(2.1,i*.75+o.h+sg)+.04*onde(3.7,i*1.3);let a=(.30+i*.075)*(1-ouvert)+(.02+i*.02)*ouvert+n*(1-.5*ouvert);if(pose==='pointe')a=i?1.25:-.05;if(pose==='pouce')a=1.3;
+      const e=(1.5-i)*(.045+.075*ouvert)*(pose==='pointe'||pose==='pouce'?0:1);tourne(B[c+'Hand'+d+'1'],paume,-sg*e*SENS_E);tourne(B[c+'Hand'+d+'1'],tr,sg*a*SENS);const k=B[c+'Hand'+d+'2'];tourne(k,tr,sg*a*1.15*SENS);});
+    tourne(B[c+'HandThumb1'],tr,sg*(pose==='pointe'?.5:.12*(1-ouvert)+.03*onde(1.7,o.h))*SENS);
+  }
+};
+const SENS=-1,SENS_E=1;
 const doux=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);};
 /** Une image : persos = [{id,clip,t0,pos:[x,z],tourne,parle}], t = temps dans le plan. */
 window.image=(t,T,persos,c,classe)=>{salle.visible=!!classe;
   for(const k in tout)tout[k].p.visible=false;
-  for(const q of persos){const o=tout[q.id];o.p.visible=true;const x=q.pos,v=q.va,e=t/T;o.p.position.set(x[0]+(v?v[0]*e:0),0,x[1]+(v?v[1]*e:0));o.p.rotation.y=q.tourne||0;o.p.scale.setScalar(q.echelle||1);o.p.position.y=q.assis?-.2:0;
-    if(q.suite){let D=0;const S=q.suite.map(([n,d,t0])=>{const a=o.m.clipAction(o.g.animations.find(a=>a.name===n));const r=[a,D,d,t0||0];D+=d;return r;});if(o.clip!=='suite'){o.m.stopAllAction();S.forEach(([a])=>a.reset().play());o.clip='suite';}const F=.45,tt=t%D;for(const[a,deb,d,t0]of S){let u=tt-deb;if(u<-F/2-1e-6)u+=D;if(u>D-F/2)u-=D;const p=doux((u+F/2)/F)*doux((d+F/2-u)/F);a.enabled=true;a.setEffectiveWeight(p);a.paused=false;a.time=0;a.time=(((t0+u)%a.getClip().duration)+a.getClip().duration)%a.getClip().duration;}o.m.update(0);}else{o.S=0;if(o.clip!==q.clip){o.m.stopAllAction();const a=o.g.animations.find(a=>a.name===q.clip);o.a=o.m.clipAction(a);o.a.reset().play();o.clip=q.clip;}
+  for(const q of persos){const o=tout[q.id];o.p.visible=true;const x=q.pos,v=q.va,e=t/T;o.p.position.set(x[0]+(v?v[0]*e:0),0,x[1]+(v?v[1]*e:0));o.p.rotation.y=q.tourne||0;o.p.scale.setScalar(q.echelle||1);o.p.position.y=q.assis?-.2:0;if(q.vient){const[dx,dz,ta]=q.vient,k=Math.min(1,t/ta),g=1-k+(k>.8?0:0),cap=Math.atan2(-dx,-dz),z=doux((t-ta+.25)/.55);o.p.position.x=x[0]+dx*g;o.p.position.z=x[1]+dz*g;o.p.rotation.y=cap+((q.tourne||0)-cap)*z;}
+    if(q.suite){let D=0;const S=q.suite.map(([n,d,t0])=>{const a=o.m.clipAction(o.g.animations.find(a=>a.name===n));const r=[a,D,d,t0||0];D+=d;return r;});if(o.clip!=='suite'){o.m.stopAllAction();S.forEach(([a])=>a.reset().play());o.clip='suite';}const F=.45,tt=q.seul?t:t%D;for(const[a,deb,d,t0]of S){let u=tt-deb;if(!q.seul){if(u<-F/2-1e-6)u+=D;if(u>D-F/2)u-=D;}const p=(q.seul&&!deb?1:doux((u+F/2)/F))*(q.seul&&deb+d>=D-1e-6?1:doux((d+F/2-u)/F));if(p<=0&&q.seul){a.enabled=true;a.setEffectiveWeight(0);continue;}a.enabled=true;a.setEffectiveWeight(p);a.paused=false;a.time=0;a.time=(((t0+u)%a.getClip().duration)+a.getClip().duration)%a.getClip().duration;}o.m.update(0);}else{o.S=0;if(o.clip!==q.clip){o.m.stopAllAction();const a=o.g.animations.find(a=>a.name===q.clip);o.a=o.m.clipAction(a);o.a.reset().play();o.clip=q.clip;}
     o.a.setEffectiveWeight(1);o.m.setTime(((q.t0||0)+t*(q.vite||1))%o.a.getClip().duration);}
     if(q.assis){o.os??=Object.fromEntries(['LeftUpLeg','RightUpLeg','LeftLeg','RightLeg'].map(n=>{let b;o.g.scene.traverse(x=>{if(x.isBone&&x.name.endsWith(n)&&x.name.replace(/.*mixamorig:?/,'')===n)b=x;});return[n,b];}));o.p.updateMatrixWorld(true);const X=new THREE.Vector3(1,0,0).applyQuaternion(o.p.quaternion);for(const[n,a]of[['LeftUpLeg',-1.45],['RightUpLeg',-1.45],['LeftLeg',1.45],['RightLeg',1.45]]){const b=o.os[n],q0=b.parent.getWorldQuaternion(new THREE.Quaternion()),R=new THREE.Quaternion().setFromAxisAngle(X,a);b.quaternion.premultiply(q0.clone().invert().multiply(R).multiply(q0));b.updateMatrixWorld(true);}}
-    const met=(k,x)=>(o.f[k]||[]).forEach(([i,j])=>{i[j]=x;}), b=((t+o.h*.6)%2.9), cl=b<.2?Math.sin(b/.2*Math.PI):0;met('clignement',cl);
+    mains(o,q.mains?{...q,...(q.mains.find(m=>t>=m.de&&t<m.a)||{})}:q,t,T);
+    const met=(k,x)=>(o.f[k]||[]).forEach(([i,j])=>{i[j]=x;}), b=((t+o.h*.6)%(T/Math.max(1,Math.round(T/2.9)))), cl=b<.07?doux(b/.07):b<.10?1:b<.24?1-doux((b-.10)/.14):0;met('clignement',cl);
     let P=0;if(q.parle&&t>q.parle[0]&&t<q.parle[1]){const u=(t-q.parle[0]);P=doux((t-q.parle[0])/.12)*doux((q.parle[1]-t)/.15);const a=Math.max(0,Math.sin(u*17))*(.55+.45*Math.sin(u*5.3+1)),i=Math.floor(u*17/(2*Math.PI))%3;met('ouverte',P*a*(i===0?1:.25));met('ronde',P*a*(i===1?.9:0));met('large',P*(a*(i===2?.9:0)+.12));}else for(const k of['ouverte','ronde','large'])met(k,0);
     met('rire',q.rire?doux(t/.35)*(q.rire===true?.85:q.rire):0);}
   const e=doux(t/T),m=(a,b)=>a.map((x,i)=>x+(b[i]-x)*e),de=m(c.de,c.a||c.de),vers=m(c.vers,c.vers2||c.vers);cam.fov=c.fov||30;cam.updateProjectionMatrix();cam.position.set(...de);cam.lookAt(...vers);r.render(s,cam);

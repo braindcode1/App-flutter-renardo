@@ -19,11 +19,12 @@
   {
    "texte": "Il t'aide à te concentrer. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le phare de l'attention",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 175,
  "pays": "fi",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-25"
 }

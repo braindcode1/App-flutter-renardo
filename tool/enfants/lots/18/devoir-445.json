@@ -35,25 +35,14 @@
    }
   },
   {
-   "texte": "Exemple : « Il y a 35 billes, des rouges",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 445,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
+   "texte": "Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "grande barre",
-     "tout"
+     "Il y a 35 billes",
+     "des rouges",
+     "des bleues"
     ]
    }
   },
@@ -72,9 +61,12 @@
    "texte": "Je vois que je cherche une partie : je fais une soustraction, 35 - 12 = 23.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "35 - 12 = 23"
+    "type": "mot",
+    "mot": "soustraction",
+    "src": 445,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -91,7 +83,7 @@
    }
   },
   {
-   "texte": "Avec 20 rouges et 9 bleues : 20 + 9 = 29.",
+   "texte": "Avec 20 rouges et 9 bleues : 20 + 9 = 29. Les deux petites barres ensemble sont toujours aussi longues que la grande.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
@@ -104,8 +96,13 @@
    "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 445,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,12 +120,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "dessiner avec des barres",
      "grande barre",
      "tout",
      "deux petites barres",
      "parties",
-     "soustraction",
-     "addition"
+     "soustraction"
     ]
    }
   }
@@ -139,5 +136,6 @@
  "carte": 445,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-20"
 }

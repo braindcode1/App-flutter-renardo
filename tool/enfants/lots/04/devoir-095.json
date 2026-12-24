@@ -35,50 +35,25 @@
    }
   },
   {
-   "texte": "Pour comparer, on ajoute -er à l'adjectif et on dit than (que) :",
+   "texte": "Pour comparer, on ajoute -er à l'adjectif et on dit than (que) : A dog is bigger than a cat. (un chien est plus grand qu'un chat).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "-er",
-     "than"
-    ]
-   }
-  },
-  {
-   "texte": "A dog is bigger than a cat. (un chien est plus grand qu'un chat).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "than",
-     "gg",
-     "gg",
-     "big"
+     "A dog is bigger than a cat"
     ]
    }
   },
   {
-   "texte": "Pour dire « le plus », on ajoute -est : the biggest (le plus grand).",
+   "texte": "Pour dire « le plus », on ajoute -est : the biggest (le plus grand). Avec big, on double le g : bigger, biggest.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "-est",
      "the biggest",
-     "gg",
-     "gg"
-    ]
-   }
-  },
-  {
-   "texte": "Avec big, on double le g : bigger, biggest.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "gg",
-     "gg",
      "big"
     ]
    }
@@ -97,13 +72,14 @@
    }
   },
   {
-   "texte": "Attention, good (bon) est spécial : il devient better (meilleur).",
+   "texte": "Attention, good (bon) est spécial : il devient better (meilleur). Chocolate is better!",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "good",
-     "better"
+     "better",
+     "Chocolate is better!"
     ]
    }
   },
@@ -111,8 +87,13 @@
    "texte": "La baleine bleue est le plus grand animal qui ait jamais vécu sur Terre : the biggest animal !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 95,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -134,8 +115,8 @@
      "than",
      "-est",
      "the biggest",
-     "gg",
-     "big"
+     "big",
+     "small"
     ]
    }
   }
@@ -146,5 +127,6 @@
  "carte": 95,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-05"
 }

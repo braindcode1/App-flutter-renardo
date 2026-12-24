@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "Faire rouler un objet demande beaucoup moins d'effort",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "rouler"
-    ]
-   }
-  },
-  {
-   "texte": "que le faire glisser : la roue diminue les frottements avec le sol.",
+   "texte": "Faire rouler un objet demande beaucoup moins d'effort que le faire glisser : la roue diminue les frottements avec le sol.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "roue",
+     "rouler",
      "glisser",
      "frottements"
     ]
@@ -63,8 +54,8 @@
     "type": "image",
     "src": 288,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -72,14 +63,28 @@
    "texte": "On trouve des roues sur la brouette, la trottinette, le vélo ou le chariot de courses.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "roue"
+    "type": "image",
+    "src": 288,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "La roue et l'axe servent aussi à faire tourner plus facilement :",
+   "texte": "La roue et l'axe servent aussi à faire tourner plus facilement : le volant, la poignée ronde d'une porte, la manivelle d'un puits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roue",
+     "axe",
+     "volant"
+    ]
+   }
+  },
+  {
+   "texte": "Plus la roue est grande, plus il est facile de faire tourner l'axe.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -90,21 +95,16 @@
    }
   },
   {
-   "texte": "le volant, la poignée ronde d'une porte, la manivelle d'un puits.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "volant"
-    ]
-   }
-  },
-  {
    "texte": "Les plus anciennes roues retrouvées par les archéologues ont plus de 5 000 ans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 288,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +138,6 @@
  "carte": 288,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-15"
 }

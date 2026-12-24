@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux.",
+   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux. Ce sont le nord, le sud, l'est et l'ouest.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,39 +35,15 @@
    }
   },
   {
-   "texte": "Ce sont le nord, le sud, l'est et l'ouest.",
+   "texte": "Le matin, le Soleil se lève du côté de l'est. Le soir, il se couche du côté de l'ouest.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nord",
-     "sud",
-     "est",
-     "ouest"
-    ]
-   }
-  },
-  {
-   "texte": "Le matin, le Soleil se lève du côté de l'est.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "est",
-     "est"
-    ]
-   }
-  },
-  {
-   "texte": "Le soir, il se couche du côté de l'ouest.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "est",
-     "ouest",
-     "est",
-     "ouest"
+    "type": "mot",
+    "mot": "ouest",
+    "src": 301,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -75,12 +51,12 @@
    "texte": "En France, au milieu de la journée, il est du côté du sud.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sud",
-     "est",
-     "est",
-     "sud"
+    "type": "mot",
+    "mot": "sud",
+    "src": 301,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -92,8 +68,8 @@
     "mots": [
      "nord",
      "sud",
-     "est",
-     "ouest"
+     "ouest",
+     "en haut"
     ]
    }
   },
@@ -101,9 +77,23 @@
    "texte": "Ces directions sont dessinées sur une rose des vents, une étoile à quatre branches.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "rose des vents",
+    "src": 301,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La boussole a une aiguille qui se tourne vers le nord.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "rose des vents"
+     "nord",
+     "boussole"
     ]
    }
   },
@@ -111,8 +101,13 @@
    "texte": "L'aiguille d'une boussole est un petit aimant : c'est pour cela qu'elle se tourne toujours vers le nord.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 301,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -133,9 +128,9 @@
      "points cardinaux",
      "nord",
      "sud",
-     "est",
      "ouest",
-     "en haut"
+     "en haut",
+     "rose des vents"
     ]
    }
   }
@@ -146,5 +141,6 @@
  "carte": 301,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-28"
 }

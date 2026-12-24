@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Certains métiers servent à soigner.",
+   "texte": "Certains métiers servent à soigner. La médecin ou le médecin examine les malades.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,62 +35,73 @@
    }
   },
   {
-   "texte": "La médecin ou le médecin examine les malades.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "médecin"
-    ]
-   }
-  },
-  {
    "texte": "L'infirmière ou l'infirmier fait les pansements et donne les soins.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "infirmière"
+    "type": "mot",
+    "mot": "infirmière",
+    "src": 404,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La pharmacienne ou le pharmacien délivre les médicaments.",
+   "texte": "La pharmacienne ou le pharmacien délivre les médicaments. La vétérinaire ou le vétérinaire soigne les animaux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pharmacienne"
-    ]
-   }
-  },
-  {
-   "texte": "La vétérinaire ou le vétérinaire soigne les animaux.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "pharmacienne",
      "vétérinaire"
     ]
    }
   },
   {
-   "texte": "D'autres métiers servent à protéger.",
+   "texte": "D'autres métiers servent à protéger. La pompière ou le pompier éteint les incendies et porte secours.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "protéger"
+     "protéger",
+     "pompière"
     ]
    }
   },
   {
-   "texte": "La pompière ou le pompier éteint les incendies et porte secours.",
+   "texte": "La policière ou le policier veille à la sécurité de tous. La sauveteuse ou le sauveteur surveille la baignade.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pompière"
+     "policière",
+     "sauveteuse"
+    ]
+   }
+  },
+  {
+   "texte": "Ces métiers sont ouverts aux filles comme aux garçons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 404,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En cas de vraie urgence, on peut appeler le 15 (SAMU), le 17 (police), le 18 (pompiers) ou le 112 (numéro d'urgence européen).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15",
+     "17",
+     "18",
+     "112"
     ]
    }
   },
@@ -98,8 +109,13 @@
    "texte": "Le 112 est un numéro d'urgence gratuit qui fonctionne dans tous les pays de l'Union européenne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 404,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -133,5 +149,6 @@
  "carte": 404,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-08"
 }

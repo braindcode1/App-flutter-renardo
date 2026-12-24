@@ -38,10 +38,13 @@
    "texte": "Sur son chemin, il passe des épreuves : traverser une forêt sombre, répondre à une énigme, échapper à un ogre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "épreuves"
-    ]
+    "type": "liste",
+    "lignes": [
+     "traverser une forêt sombre",
+     "répondre à une énigme",
+     "échapper à un ogre"
+    ],
+    "puces": true
    }
   },
   {
@@ -56,22 +59,13 @@
    }
   },
   {
-   "texte": "Le héros rencontre des alliés qui l'aident, comme une fée ou un animal reconnaissant,",
+   "texte": "Le héros rencontre des alliés qui l'aident, comme une fée ou un animal reconnaissant, et des ennemis qui veulent l'arrêter, comme un loup ou une sorcière.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "héros",
-     "alliés"
-    ]
-   }
-  },
-  {
-   "texte": "et des ennemis qui veulent l'arrêter, comme un loup ou une sorcière.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "alliés",
      "ennemis"
     ]
    }
@@ -80,9 +74,12 @@
    "texte": "Parfois, il reçoit un objet magique.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "objet magique"
+    "type": "mot",
+    "mot": "objet magique",
+    "src": 400,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -93,24 +90,17 @@
     "type": "image",
     "src": 400,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet,",
+   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet, un seul pas ferait près de trente kilomètres !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "un seul pas ferait près de trente kilomètres !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 400,
     "zoom": [
      60,
@@ -149,5 +139,6 @@
  "carte": 400,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-04"
 }

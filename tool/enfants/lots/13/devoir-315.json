@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "La France est découpée en 18 régions : 13 en France métropolitaine, comme la Bretagne",
+   "texte": "La France est découpée en 18 régions : 13 en France métropolitaine, comme la Bretagne ou l'Occitanie, et 5 en outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 315
-   }
-  },
-  {
-   "texte": "ou l'Occitanie, et 5 en outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "5"
-    ]
    }
   },
   {
@@ -51,8 +41,8 @@
     "type": "image",
     "src": 315,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -60,9 +50,12 @@
    "texte": "L'eau douce vient de la pluie, des fleuves, des lacs et des nappes souterraines.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau douce"
+    "type": "mot",
+    "mot": "eau douce",
+    "src": 315,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -83,9 +76,12 @@
    "texte": "L'eau est pompée, puis rendue potable dans une usine de traitement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "potable"
+    "type": "mot",
+    "mot": "potable",
+    "src": 315,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -93,9 +89,23 @@
    "texte": "Après usage, les eaux sales sont nettoyées dans une station d'épuration avant de retourner dans la nature.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "station d'épuration",
+    "src": 315,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'eau douce est précieuse : il faut l'économiser.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "station d'épuration"
+     "eau douce",
+     "économiser"
     ]
    }
   },
@@ -103,8 +113,13 @@
    "texte": "La Loire est le plus long fleuve de France : elle parcourt environ 1 000 kilomètres sans jamais quitter le pays.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 315,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,11 +138,11 @@
     "type": "mots",
     "mots": [
      "18 régions",
-     "13",
-     "5",
      "eau douce",
      "Loire",
-     "Seine"
+     "Seine",
+     "Rhône",
+     "Garonne"
     ]
    }
   }
@@ -138,5 +153,6 @@
  "carte": 315,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-11"
 }

@@ -17,9 +17,10 @@
    }
   },
   {
-   "texte": "Si on la remet au congélateur, on retrouve de la glace.",
+   "texte": "Si on la remet au congélateur, on retrouve de la glace. C'est un changement d'état : on peut revenir en arrière.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "changement d'état",
     "src": 232,
     "zoom": [
      70,
@@ -28,16 +29,19 @@
    }
   },
   {
-   "texte": "C'est un changement d'état : on peut revenir en arrière.",
+   "texte": "Mais quand on fait cuire un œuf, quand une bûche brûle ou quand un clou rouille, de nouvelles substances apparaissent.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "changement d'état"
+    "type": "mot",
+    "mot": "nouvelles substances",
+    "src": 232,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "La rouille se forme quand le fer est en contact avec l'air et l'eau :",
+   "texte": "La rouille se forme quand le fer est en contact avec l'air et l'eau : c'est pour cela qu'un vélo laissé sous la pluie rouille plus vite.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 232,
  "pays": "af",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-21"
 }

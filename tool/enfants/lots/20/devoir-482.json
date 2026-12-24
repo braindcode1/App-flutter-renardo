@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un correspondant se dit a pen pal, « un ami de stylo ».",
+   "texte": "Un correspondant se dit a pen pal, « un ami de stylo ». Une lettre suit un plan. 1. Saluer : Dear Emma, (chère Emma).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,26 +35,15 @@
    }
   },
   {
-   "texte": "Une lettre suit un plan. 1. Saluer : Dear Emma, (chère Emma).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "plan",
-     "1. Saluer",
-     "Dear Emma,",
-     "I"
-    ]
-   }
-  },
-  {
    "texte": "2. Se présenter : My name is Sacha and I'm eleven. (j'ai onze ans).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "2. Se présenter",
-     "I"
+    "type": "mot",
+    "mot": "2. Se présenter",
+    "src": 482,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -65,57 +54,64 @@
     "type": "mots",
     "mots": [
      "3. Parler de soi",
-     "I love drawing.",
-     "I"
+     "I love drawing"
     ]
    }
   },
   {
-   "texte": "4. Poser des questions : Do you have any pets? (as-tu des animaux ?),",
+   "texte": "4. Poser des questions : Do you have any pets? (as-tu des animaux ?), What do you like doing? (qu'aimes-tu faire ?).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "4. Poser des questions",
      "Do you have any pets?",
-     "I"
+     "What do you like doing?"
     ]
    }
   },
   {
-   "texte": "What do you like doing? (qu'aimes-tu faire ?).",
+   "texte": "Sans question, ton ami ne sait pas quoi répondre ! 5. Conclure : Write back soon! (réponds-moi vite), Best wishes, (amitiés).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "What do you like doing?",
-     "I"
+     "5. Conclure",
+     "Write back soon!",
+     "Best wishes"
     ]
    }
   },
   {
-   "texte": "Sans question, ton ami ne sait pas quoi répondre !",
+   "texte": "N'oublie pas : le mot I prend toujours une majuscule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "majuscule",
+    "src": 482,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Écris à un correspondant choisi avec tes professeurs ou tes parents, et ne donne pas de renseignement privé sans leur accord.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "I"
+     "professeurs",
+     "parents"
     ]
    }
   },
   {
-   "texte": "Le premier timbre-poste du monde est anglais : le Penny Black, en 1840.",
+   "texte": "Le premier timbre-poste du monde est anglais : le Penny Black, en 1840. Il montrait la reine Victoria.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Il montrait la reine Victoria.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 482,
     "zoom": [
      60,
@@ -141,7 +137,7 @@
      "a pen pal",
      "plan",
      "1. Saluer",
-     "Dear Emma,",
+     "Dear Emma",
      "2. Se présenter",
      "3. Parler de soi"
     ]
@@ -154,5 +150,6 @@
  "carte": 482,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-26"
 }

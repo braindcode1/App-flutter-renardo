@@ -46,21 +46,26 @@
    }
   },
   {
-   "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois",
+   "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "droits",
-     "Assemblée"
-    ]
+    "type": "liste",
+    "lignes": [
+     "se réunir à l'Assemblée",
+     "sur la colline de la Pnyx",
+     "pour voter les lois",
+     "décider de la paix",
+     "de la guerre"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "et décider de la paix ou de la guerre ; être tiré au sort pour juger ou gouverner.",
+   "texte": "Être tiré au sort pour juger ou gouverner. Il a aussi des devoirs : défendre la cité et participer aux fêtes religieuses.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "devoirs",
     "src": 76,
     "zoom": [
      25,
@@ -69,31 +74,42 @@
    }
   },
   {
-   "texte": "Il a aussi des devoirs : défendre la cité et participer aux fêtes religieuses.",
+   "texte": "Sur l'agora, on se rencontre et on discute.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "devoirs"
+    "type": "mot",
+    "mot": "agora",
+    "src": 76,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Sur l'agora, on se rencontre et on discute.",
+   "texte": "Mais seuls les hommes libres, nés de parents athéniens, sont citoyens : les femmes, les esclaves et les étrangers sont exclus.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "agora"
-    ]
+    "type": "liste",
+    "lignes": [
+     "les femmes",
+     "les esclaves",
+     "les étrangers sont exclus"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 76,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +143,6 @@
  "carte": 76,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-17"
 }

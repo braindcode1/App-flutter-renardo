@@ -10,32 +10,37 @@
  "accroche": "Communes, départements, régions",
  "pages": [
   {
-   "texte": "Pour s'occuper d'un grand pays, on le découpe.",
+   "texte": "Pour s'occuper d'un grand pays, on le découpe. La plus petite part est la commune : une ville ou un village.",
    "dessin": {
     "type": "image",
     "src": 526
    }
   },
   {
-   "texte": "La plus petite part est la commune : une ville ou un village.",
+   "texte": "La France en compte près de 35 000. Elle est dirigée par le maire et le conseil municipal.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "commune"
+     "près de 35 000",
+     "maire",
+     "conseil municipal"
     ]
    }
   },
   {
-   "texte": "La France en compte près de 35 000.",
+   "texte": "Plusieurs communes forment un département : il y en a 101. Plusieurs départements forment une région : il y en a 18.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "près de 35 000"
+     "département",
+     "101",
+     "région",
+     "18"
     ]
    }
   },
   {
-   "texte": "Dans un département, le préfet représente l'État.",
+   "texte": "Dans un département, le préfet représente l'État. Il travaille à la préfecture, qui est souvent dans la plus grande ville du département.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +53,6 @@
  "carte": 526,
  "pays": "rs",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-26"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Can I ? You can't !.",
+   "texte": "Aujourd'hui, je vous présente : Can I ? You can't !",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -52,29 +52,20 @@
     "type": "mots",
     "mots": [
      "can",
-     "Yes, you can."
+     "Can you jump in the water?",
+     "Yes, you can"
     ]
    }
   },
   {
-   "texte": "Au basket : You can dribble! (tu peux dribbler),",
+   "texte": "Au basket : You can dribble! (tu peux dribbler), You can't push your friends. (tu ne peux pas pousser tes camarades).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "can",
+     "can't",
      "You can dribble!"
-    ]
-   }
-  },
-  {
-   "texte": "You can't push your friends. (tu ne peux pas pousser tes camarades).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "can",
-     "can't"
     ]
    }
   },
@@ -82,9 +73,12 @@
    "texte": "Pour demander poliment : Can I have the scissors, please? (je peux avoir les ciseaux, s'il te plaît ?).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "can"
+    "type": "mot",
+    "mot": "can",
+    "src": 91,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -92,8 +86,13 @@
    "texte": "Can sert aussi pour ce qu'on sait faire : I can swim, je sais nager.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 91,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -115,7 +114,7 @@
      "can",
      "ne peut pas",
      "can't",
-     "Yes, you can.",
+     "Yes, you can",
      "You can dribble!"
     ]
    }
@@ -127,5 +126,6 @@
  "carte": 91,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-01"
 }

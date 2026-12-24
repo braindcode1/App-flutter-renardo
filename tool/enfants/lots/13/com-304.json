@@ -10,33 +10,32 @@
  "accroche": "Le point et la majuscule",
  "pages": [
   {
-   "texte": "Une phrase ressemble à un petit train.",
+   "texte": "Une phrase ressemble à un petit train. Devant, il y a une grande lettre : la majuscule.",
    "dessin": {
     "type": "image",
     "src": 409
    }
   },
   {
-   "texte": "Devant, il y a une grande lettre : la majuscule.",
+   "texte": "Derrière, il y a un point : le train s'arrête. Lis ces mots : « le chat dort il est fatigué ».",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "majuscule",
-     "L",
-     ".",
-     "I"
+    "type": "mot",
+    "mot": "point",
+    "src": 409,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Derrière, il y a un point : le train s'arrête.",
+   "texte": "C'est difficile, car tout est collé !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "point",
-     "L",
-     ".",
-     "I"
+    "type": "image",
+    "src": 409,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -54,5 +53,6 @@
  "carte": 409,
  "pays": "pt",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-31"
 }

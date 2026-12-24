@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Pour percevoir, il utilise des capteurs, un peu comme nos sens :",
+   "texte": "Pour percevoir, il utilise des capteurs, un peu comme nos sens : capteur de lumière, de température, de contact ou de distance.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "capteurs"
-    ]
-   }
-  },
-  {
-   "texte": "capteur de lumière, de température, de contact ou de distance.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 294,
-    "zoom": [
-     50,
-     70
+     "capteur de lumière",
+     "de température",
+     "de contact",
+     "de distance"
     ]
    }
   },
@@ -60,10 +51,12 @@
    "texte": "Pour décider, un programme traite les informations, par exemple : « si un obstacle est proche, alors tourne ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "décide",
-     "programme"
+    "type": "mot",
+    "mot": "programme",
+    "src": 294,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -73,28 +66,45 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "actionneurs"
+     "moteurs",
+     "lampes",
+     "haut-parleurs"
     ]
    }
   },
   {
-   "texte": "Exemple : un robot aspirateur sent le mur avec son capteur,",
+   "texte": "Exemple : un robot aspirateur sent le mur avec son capteur, son programme décide de tourner, ses moteurs font tourner les roues.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "robot"
-    ]
-   }
-  },
-  {
-   "texte": "son programme décide de tourner, ses moteurs font tourner les roues.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "robot",
      "décide",
      "programme"
+    ]
+   }
+  },
+  {
+   "texte": "Une porte automatique détecte ta présence et s'ouvre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 294,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Certains lampadaires ont un capteur de lumière : ils s'allument quand la nuit tombe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 294,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -102,20 +112,21 @@
    "texte": "Le mot « robot » vient du tchèque « robota », qui veut dire « travail pénible ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 294,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Il a été popularisé par une pièce de théâtre écrite en 1920.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 294,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -149,5 +160,6 @@
  "carte": 294,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-21"
 }

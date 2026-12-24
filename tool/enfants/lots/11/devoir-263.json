@@ -38,9 +38,12 @@
    "texte": "Quand le peintre représente la mer, on parle d'une marine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "marine"
+    "type": "mot",
+    "mot": "marine",
+    "src": 263,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Ce qui est proche est au premier plan : il paraît grand et détaillé.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "premier plan"
+    "type": "mot",
+    "mot": "premier plan",
+    "src": 263,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,31 +64,25 @@
    "texte": "Ce qui est loin est à l'arrière-plan : il paraît petit et plus pâle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "arrière-plan"
-    ]
-   }
-  },
-  {
-   "texte": "La ligne d'horizon sépare le ciel de la terre ou de la mer.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ligne d'horizon"
-    ]
-   }
-  },
-  {
-   "texte": "Si elle est placée bas, le ciel prend beaucoup de place.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "arrière-plan",
     "src": 263,
     "zoom": [
-     30,
-     40
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La ligne d'horizon sépare le ciel de la terre ou de la mer. Si elle est placée bas, le ciel prend beaucoup de place.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ligne d'horizon",
+    "src": 263,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -91,6 +91,19 @@
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 263,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Puis certains sont sortis peindre en plein air, devant la nature, pour saisir la lumière du moment.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "en plein air",
     "src": 263,
     "zoom": [
      70,
@@ -102,8 +115,13 @@
    "texte": "Le mot « paysage » vient du mot « pays ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 263,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +155,6 @@
  "carte": 263,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-20"
 }

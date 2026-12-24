@@ -19,14 +19,28 @@
   {
    "texte": "Écoute d'abord la phrase, puis écris les mots-clés.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mots-clés"
+    "type": "mot",
+    "mot": "mots-clés",
+    "src": 590,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Léonard de Vinci remplissait des carnets entiers de notes",
+   "texte": "Le professeur dit : « Les volcans se forment là où du magma remonte vers la surface. » Tu notes : « volcan = magma remonte ».",
+   "dessin": {
+    "type": "image",
+    "src": 590,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Léonard de Vinci remplissait des carnets entiers de notes et de croquis, souvent écrits à l'envers, de droite à gauche.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +53,6 @@
  "carte": 590,
  "pays": "za",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-05"
 }

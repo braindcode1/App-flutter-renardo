@@ -41,28 +41,19 @@
     "type": "mots",
     "mots": [
      "the kitchen",
-     "I'm in the kitchen."
+     "I'm in the kitchen"
     ]
    }
   },
   {
-   "texte": "Pour dire ce que l'on fait en ce moment : I'm sleeping. (je dors),",
+   "texte": "Pour dire ce que l'on fait en ce moment : I'm sleeping. (je dors), I'm watching TV. (je regarde la télé), I'm cooking dinner. (je prépare le dîner).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "I'm sleeping."
-    ]
-   }
-  },
-  {
-   "texte": "I'm watching TV. (je regarde la télé), I'm cooking dinner. (je prépare le dîner).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I'm watching TV.",
-     "I'm cooking dinner."
+     "I'm sleeping",
+     "I'm watching TV",
+     "I'm cooking dinner"
     ]
    }
   },
@@ -83,26 +74,21 @@
    "texte": "Pour dire combien on a de sœurs : I've got two sisters. (j'ai deux sœurs).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sister",
-     "I've got two sisters."
+    "type": "mot",
+    "mot": "I've got two sisters",
+    "src": 88,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Mum, c'est maman en Angleterre.",
+   "texte": "Mum, c'est maman en Angleterre. Aux États-Unis, on dit plutôt mom ou mommy.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Aux États-Unis, on dit plutôt mom ou mommy.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 88,
     "zoom": [
      60,
@@ -128,9 +114,9 @@
      "the kitchen",
      "the bedroom",
      "the living room",
-     "I'm in the kitchen.",
-     "I'm sleeping.",
-     "I'm watching TV."
+     "I'm in the kitchen",
+     "I'm sleeping",
+     "I'm watching TV"
     ]
    }
   }
@@ -141,5 +127,6 @@
  "carte": 88,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-29"
 }

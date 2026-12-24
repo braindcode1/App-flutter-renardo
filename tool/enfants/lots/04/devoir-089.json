@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Can you spell it, please ?.",
+   "texte": "Aujourd'hui, je vous présente : Can you spell it, please ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -38,9 +38,12 @@
    "texte": "Pour faire répéter : Can you repeat, please? (peux-tu répéter, s'il te plaît ?).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Can you repeat, please?"
+    "type": "mot",
+    "mot": "Can you repeat, please?",
+    "src": 89,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,8 +54,8 @@
     "type": "image",
     "src": 89,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -68,38 +71,26 @@
    }
   },
   {
-   "texte": "En anglais, les lettres ne se disent pas comme en français :",
+   "texte": "En anglais, les lettres ne se disent pas comme en français : le A se dit « eï », le E se dit « i » et le I se dit « aï ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 89,
-    "zoom": [
-     75,
-     30
+    "type": "mots",
+    "mots": [
+     "le A se dit « eï",
+     "le E se dit « i",
+     "le I se dit « aï"
     ]
    }
   },
   {
-   "texte": "le A se dit « eï », le E se dit « i » et le I se dit « aï ».",
+   "texte": "Pour te présenter : Hello, my name's Nicolas. N-I-C-O-L-A-S.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 89,
     "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "Pour te présenter : Hello, my name's Nicolas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 89,
-    "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -107,8 +98,13 @@
    "texte": "En anglais, la lettre W se dit « double you » : un double U, alors qu'en français on dit « double V » !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 89,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,7 +122,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I don't understand.",
+     "I don't understand",
      "Can you repeat, please?",
      "Recycling!"
     ]
@@ -139,5 +135,6 @@
  "carte": 89,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-30"
 }

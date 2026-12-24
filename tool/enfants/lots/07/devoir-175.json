@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe,",
+   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe, à la même distance, sur une ligne perpendiculaire à l'axe.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "à la même distance, sur une ligne perpendiculaire à l'axe.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe",
-     "même distance",
-     "perpendiculaire"
-    ]
-   }
-  },
-  {
    "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe"
+    "type": "mot",
+    "mot": "axe",
+    "src": 175,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -71,9 +62,12 @@
    "texte": "La figure symétrique a la même forme et la même taille, mais elle est « retournée », comme dans un miroir.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "symétrique"
+    "type": "mot",
+    "mot": "symétrique",
+    "src": 175,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -81,8 +75,13 @@
    "texte": "Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 175,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -116,5 +115,6 @@
  "carte": 175,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-24"
 }

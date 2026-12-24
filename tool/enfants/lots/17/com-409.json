@@ -30,14 +30,17 @@
   {
    "texte": "Le lion marche fièrement et on entend ses rugissements au piano.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "lion"
+    "type": "mot",
+    "mot": "lion",
+    "src": 607,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis.",
+   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 607,
  "pays": "ba",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-13"
 }

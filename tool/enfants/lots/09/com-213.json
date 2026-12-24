@@ -27,7 +27,19 @@
    }
   },
   {
-   "texte": "Un téléphone contient de nombreux capteurs :",
+   "texte": "Il envoie une information. Ensuite, un petit ordinateur, la carte de commande, suit son programme : « si quelqu'un est à moins de 2 mètres, alors ouvrir ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "information",
+     "carte de commande",
+     "si",
+     "alors"
+    ]
+   }
+  },
+  {
+   "texte": "Un téléphone contient de nombreux capteurs : c'est grâce à l'un d'eux que l'image tourne quand on penche l'écran.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +52,6 @@
  "carte": 549,
  "pays": "lk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-01"
 }

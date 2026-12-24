@@ -50,31 +50,25 @@
    "texte": "Ces pays ont décidé de coopérer pour vivre en paix et commercer plus facilement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "paix"
+    "type": "mot",
+    "mot": "paix",
+    "src": 316,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Son drapeau est bleu avec 12 étoiles dorées en cercle.",
+   "texte": "Son drapeau est bleu avec 12 étoiles dorées en cercle. Beaucoup de ces pays utilisent la même monnaie : l'euro.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "euro",
     "src": 316,
     "zoom": [
      25,
      65
-    ]
-   }
-  },
-  {
-   "texte": "Beaucoup de ces pays utilisent la même monnaie : l'euro.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "euro"
     ]
    }
   },
@@ -85,8 +79,8 @@
     "type": "image",
     "src": 316,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -96,25 +90,29 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "euro",
      "Parlement européen",
      "Strasbourg"
     ]
    }
   },
   {
-   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "D'autres pays d'Europe, comme la Suisse ou la Norvège, n'en font pas partie.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 316,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "ce nombre est un symbole de perfection et d'unité.",
+   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays : ce nombre est un symbole de perfection et d'unité.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 316,
     "zoom": [
      60,
@@ -153,5 +151,6 @@
  "carte": 316,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-12"
 }

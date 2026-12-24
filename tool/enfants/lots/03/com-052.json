@@ -10,19 +10,10 @@
  "accroche": "Être citoyen français",
  "pages": [
   {
-   "texte": "Être citoyen français, c'est appartenir à la communauté politique de la France.",
+   "texte": "Être citoyen français, c'est appartenir à la communauté politique de la France. Il faut avoir la nationalité française.",
    "dessin": {
     "type": "image",
     "src": 554
-   }
-  },
-  {
-   "texte": "Il faut avoir la nationalité française.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "nationalité"
-    ]
    }
   },
   {
@@ -31,8 +22,21 @@
     "type": "image",
     "src": 554,
     "zoom": [
-     50,
-     70
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi le devenir plus tard, à certaines conditions. À 18 ans, le citoyen peut voter et être candidat à des élections.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "citoyen",
+     "devenir",
+     "18 ans",
+     "voter",
+     "candidat"
     ]
    }
   },
@@ -50,5 +54,6 @@
  "carte": 554,
  "pays": "fm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-21"
 }

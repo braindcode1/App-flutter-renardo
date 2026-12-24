@@ -47,21 +47,12 @@
    }
   },
   {
-   "texte": "Le rectangle a 4 côtés, deux longs et deux courts.",
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts. Le disque est rond, sans côté droit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rectangle"
-    ]
-   }
-  },
-  {
-   "texte": "Le disque est rond, sans côté droit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "rectangle",
      "disque"
     ]
    }
@@ -70,9 +61,12 @@
    "texte": "Pour tracer un côté bien droit, on utilise la règle et on appuie bien avec les doigts écartés.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règle"
+    "type": "mot",
+    "mot": "règle",
+    "src": 133,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -91,8 +85,13 @@
    "texte": "Les abeilles construisent leurs alvéoles avec des formes à six côtés : des hexagones !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 133,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +125,6 @@
  "carte": 133,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-13"
 }

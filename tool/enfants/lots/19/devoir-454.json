@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le train part à 9 h 45 et arrive à 11 h 20.",
+   "texte": "Le train part à 9 h 45 et arrive à 11 h 20. Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,64 +35,7 @@
    }
   },
   {
-   "texte": "Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "durée",
-     "bonds"
-    ]
-   }
-  },
-  {
-   "texte": "De 9 h 45 à 10 h : 15 minutes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 454,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 454,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "En tout : 1 h et 15 + 20 = 35 minutes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "15 + 20 = 35"
-    ]
-   }
-  },
-  {
-   "texte": "Le voyage dure 1 h 35. Pour trouver l'heure de fin, j'ajoute la durée.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "durée",
-     "1 h 35",
-     "heure de fin"
-    ]
-   }
-  },
-  {
-   "texte": "Un train part à 14 h 50 et roule 35 minutes : 10 minutes pour aller à 15 h, puis encore 25 minutes.",
+   "texte": "De 9 h 45 à 10 h : 15 minutes. De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,11 +47,75 @@
    }
   },
   {
+   "texte": "En tout : 1 h et 15 + 20 = 35 minutes. Le voyage dure 1 h 35. Pour trouver l'heure de fin, j'ajoute la durée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "15 + 20 = 35"
+    ]
+   }
+  },
+  {
+   "texte": "Un train part à 14 h 50 et roule 35 minutes : 10 minutes pour aller à 15 h, puis encore 25 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 454,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Il arrive à 15 h 25. Pour trouver l'heure de début, je recule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15 h 25",
+     "heure de début"
+    ]
+   }
+  },
+  {
+   "texte": "Un film finit à 16 h 10 et dure 1 h 30 : je recule d'1 heure, 15 h 10, puis de 30 minutes, 14 h 40.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "je recule d'1 heure",
+     "15 h 10",
+     "de 30 minutes",
+     "14 h 40"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention : une heure, c'est 60 minutes, pas 100 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une heure",
+     "c'est 60 minutes",
+     "pas 100"
+    ]
+   }
+  },
+  {
    "texte": "Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 454,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +149,6 @@
  "carte": 454,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-29"
 }

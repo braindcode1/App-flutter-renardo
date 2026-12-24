@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Comment se forme une ombre ?.",
+   "texte": "Aujourd'hui, je vous présente : Comment se forme une ombre ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour obtenir une ombre, il faut trois choses : une source de lumière,",
+   "texte": "Pour obtenir une ombre, il faut trois choses : une source de lumière, un objet opaque et un écran, comme un mur ou le sol.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "un objet opaque et un écran, comme un mur ou le sol.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "objet opaque",
-     "écran"
-    ]
-   }
-  },
-  {
    "texte": "L'objet arrête la lumière : derrière lui, la zone qui n'est pas éclairée est l'ombre portée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ombre portée"
+    "type": "mot",
+    "mot": "ombre portée",
+    "src": 324,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -59,9 +51,12 @@
    "texte": "La partie de l'objet qui n'est pas éclairée s'appelle l'ombre propre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ombre propre"
+    "type": "mot",
+    "mot": "ombre propre",
+    "src": 324,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -80,9 +75,23 @@
    "texte": "Si tu approches l'objet de la lampe, son ombre grandit.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "grandit",
+    "src": 324,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dehors, ton ombre est courte au milieu de la journée, quand le Soleil est haut, et longue le matin et le soir, quand il est bas.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "grandit"
+     "courte",
+     "longue"
     ]
    }
   },
@@ -90,8 +99,13 @@
    "texte": "Autrefois, on lisait l'heure grâce à l'ombre d'un bâton sur un cadran solaire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 324,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +139,6 @@
  "carte": 324,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-20"
 }

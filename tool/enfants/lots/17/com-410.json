@@ -19,20 +19,22 @@
   {
    "texte": "Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tes"
+    "type": "image",
+    "src": 14,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble.",
+   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble. Tu t'entraînes sur tes mots, à ton niveau.",
    "dessin": {
     "type": "image",
     "src": 14,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -50,5 +52,6 @@
  "carte": 14,
  "pays": "ci",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-14"
 }

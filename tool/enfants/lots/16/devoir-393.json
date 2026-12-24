@@ -35,42 +35,24 @@
    }
   },
   {
-   "texte": "Les solides, comme la farine ou le sucre, se pèsent avec une balance,",
+   "texte": "Les solides, comme la farine ou le sucre, se pèsent avec une balance, en grammes (g) ou en kilogrammes (kg) : 1 kg = 1 000 g.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "balance"
-    ]
-   }
-  },
-  {
-   "texte": "en grammes (g) ou en kilogrammes (kg) : 1 kg = 1 000 g.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "balance",
      "grammes (g)",
      "kilogrammes (kg)"
     ]
    }
   },
   {
-   "texte": "Les liquides, comme le lait, se mesurent avec un verre doseur,",
+   "texte": "Les liquides, comme le lait, se mesurent avec un verre doseur, en litres (L), centilitres (cL) ou millilitres (mL) : 1 L = 100 cL = 1 000 mL.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "verre doseur"
-    ]
-   }
-  },
-  {
-   "texte": "en litres (L), centilitres (cL) ou millilitres (mL) : 1 L = 100 cL = 1 000 mL.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "verre doseur",
      "litres (L)",
      "centilitres (cL)",
      "millilitres (mL)"
@@ -81,9 +63,12 @@
    "texte": "Ainsi, 50 cL de lait, c'est un demi-litre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "demi-litre"
+    "type": "mot",
+    "mot": "demi-litre",
+    "src": 393,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -91,9 +76,25 @@
    "texte": "Pour bien lire le verre doseur, on le pose à plat et on regarde le trait à hauteur des yeux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "verre doseur"
+    "type": "mot",
+    "mot": "verre doseur",
+    "src": 393,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour deux fois plus de personnes, on prend le double de chaque ingrédient : 250 g de farine deviennent 500 g.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "double",
+    "src": 393,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -101,8 +102,13 @@
    "texte": "Un litre d'eau pèse environ un kilogramme.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 393,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +142,6 @@
  "carte": 393,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-28"
 }

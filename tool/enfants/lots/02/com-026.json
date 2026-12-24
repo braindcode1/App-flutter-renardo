@@ -17,23 +17,29 @@
    }
   },
   {
-   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux,",
+   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux, j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
    "dessin": {
     "type": "mots",
     "mots": [
      "one",
      "two",
-     "One, two, buckle my shoe"
+     "three",
+     "four",
+     "One, two, buckle my shoe",
+     "three, four, shut the door"
     ]
    }
   },
   {
-   "texte": "j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
+   "texte": "Les couleurs : red (rouge), blue (bleu), green (vert), white (blanc), brown (marron).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "three",
-     "four"
+     "red",
+     "blue",
+     "green",
+     "white",
+     "brown"
     ]
    }
   },
@@ -51,5 +57,6 @@
  "carte": 79,
  "pays": "lc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-26"
 }

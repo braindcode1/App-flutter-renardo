@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Après les voyages de découverte, l'Espagne, le Portugal, puis la France",
+   "texte": "Après les voyages de découverte, l'Espagne, le Portugal, puis la France et l'Angleterre conquièrent des territoires en Amérique : ce sont les premiers empires coloniaux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,41 +35,25 @@
    }
   },
   {
-   "texte": "et l'Angleterre conquièrent des territoires en Amérique : ce sont les premiers empires coloniaux.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "empires coloniaux"
-    ]
-   }
-  },
-  {
    "texte": "Beaucoup d'Amérindiens meurent à cause des guerres, du travail forcé et des maladies venues d'Europe.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Amérindiens"
+    "type": "mot",
+    "mot": "Amérindiens",
+    "src": 59,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Les Européens organisent la traite : des millions d'Africains sont capturés,",
+   "texte": "Les Européens organisent la traite : des millions d'Africains sont capturés, transportés de force sur des bateaux et vendus comme esclaves.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "traite"
-    ]
-   }
-  },
-  {
-   "texte": "transportés de force sur des bateaux et vendus comme esclaves.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "traite",
      "esclaves"
     ]
    }
@@ -78,9 +62,12 @@
    "texte": "Ils travaillent sans salaire et sans liberté dans les plantations de canne à sucre, de café ou de coton.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plantations"
+    "type": "mot",
+    "mot": "plantations",
+    "src": 59,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -96,11 +83,30 @@
    }
   },
   {
+   "texte": "De nouveaux produits arrivent en Europe : la tomate, le chocolat, le haricot, la pomme de terre, le sucre de canne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la tomate",
+     "le chocolat",
+     "le haricot",
+     "la pomme de terre",
+     "le sucre de canne"
+    ]
+   }
+  },
+  {
    "texte": "Chaque 10 mai, la France rend hommage aux victimes de la traite et de l'esclavage et à leur abolition.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 59,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -134,5 +140,6 @@
  "carte": 59,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-28"
 }

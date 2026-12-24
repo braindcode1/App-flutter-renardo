@@ -10,25 +10,35 @@
  "accroche": "Égaux en droit, égaux en dignité",
  "pages": [
   {
-   "texte": "Regarde autour d'une table : chacun est différent.",
+   "texte": "Regarde autour d'une table : chacun est différent. L'un porte des lunettes, une autre utilise un fauteuil roulant.",
    "dessin": {
     "type": "image",
     "src": 553
    }
   },
   {
-   "texte": "L'un porte des lunettes, une autre utilise un fauteuil roulant.",
+   "texte": "Pourtant, tous ont la même dignité : chaque personne a de la valeur et mérite le respect, simplement parce qu'elle est un être humain.",
    "dessin": {
-    "type": "image",
-    "src": 553,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "dignité",
+     "valeur",
+     "respect"
     ]
    }
   },
   {
-   "texte": "L'alphabet braille permet de lire avec les doigts.",
+   "texte": "Tous ont aussi les mêmes droits : la loi est la même pour tous. Égal ne veut pas dire pareil !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "droits",
+     "pareil"
+    ]
+   }
+  },
+  {
+   "texte": "L'alphabet braille permet de lire avec les doigts. Louis Braille, devenu aveugle enfant, l'a mis au point alors qu'il était encore adolescent.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +51,6 @@
  "carte": 553,
  "pays": "sa",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-10"
 }

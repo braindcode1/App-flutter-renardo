@@ -10,21 +10,10 @@
  "accroche": "Pourcentages",
  "pages": [
   {
-   "texte": "Le signe % se lit « pour cent ».",
+   "texte": "Le signe % se lit « pour cent ». 25 %, c'est 25 parts sur 100, donc 25/100 = 0,25.",
    "dessin": {
     "type": "image",
     "src": 466
-   }
-  },
-  {
-   "texte": "25 %, c'est 25 parts sur 100, donc 25/100 = 0,25.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "%",
-     "25 %",
-     "25 %"
-    ]
    }
   },
   {
@@ -34,6 +23,16 @@
     "mots": [
      "un quart",
      "quart"
+    ]
+   }
+  },
+  {
+   "texte": "50 %, c'est la moitié : 50 % de 80, c'est 80 ÷ 2 = 40. 25 %, c'est le quart : 80 ÷ 4 = 20.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "80 ÷ 2 = 40",
+     "80 ÷ 4 = 20"
     ]
    }
   },
@@ -51,5 +50,6 @@
  "carte": 466,
  "pays": "bs",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-08"
 }

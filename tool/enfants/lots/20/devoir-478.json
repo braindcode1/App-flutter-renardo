@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : What are you doing ?.",
+   "texte": "Aujourd'hui, je vous présente : What are you doing ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,37 +35,17 @@
    }
   },
   {
-   "texte": "I am reading. (je suis en train de lire).",
+   "texte": "I am reading. (je suis en train de lire). She is playing. (elle joue). They are running. (ils courent).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "am",
      "is",
-     "I am reading."
-    ]
-   }
-  },
-  {
-   "texte": "She is playing. (elle joue).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "is",
-     "She is playing."
-    ]
-   }
-  },
-  {
-   "texte": "They are running. (ils courent).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "are",
-     "They are running.",
-     "running"
+     "I am reading",
+     "She is playing",
+     "They are running"
     ]
    }
   },
@@ -88,7 +68,32 @@
     "mots": [
      "is",
      "not",
-     "He is not sleeping."
+     "He is not sleeping"
+    ]
+   }
+  },
+  {
+   "texte": "Attention à l'orthographe : ride perd son e, riding ; run et swim doublent leur dernière lettre, running, swimming.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "riding",
+     "running",
+     "swimming"
+    ]
+   }
+  },
+  {
+   "texte": "Ne confonds pas ! I play tennis on Monday parle d'une habitude. I'm playing tennis parle de maintenant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I play tennis on Monday",
+     "habitude",
+     "I'm playing tennis",
+     "maintenant"
     ]
    }
   },
@@ -96,8 +101,13 @@
    "texte": "Nous disons parking et camping en français, mais en anglais, ces lieux s'appellent a car park et a campsite !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 478,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -116,11 +126,11 @@
     "type": "mots",
     "mots": [
      "en ce moment",
-     "be",
-     "am",
-     "is",
      "are",
-     "-ing"
+     "-ing",
+     "I am reading",
+     "She is playing",
+     "They are running"
     ]
    }
   }
@@ -131,5 +141,6 @@
  "carte": 478,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-22"
 }

@@ -10,33 +10,32 @@
  "accroche": "Les couleurs : rojo, azul, verde…",
  "pages": [
   {
-   "texte": "Voici des couleurs en espagnol : rojo (ro-kho) rouge, azul (a-soul) bleu, verde (bèr-dé) vert,",
+   "texte": "Voici des couleurs en espagnol : rojo (ro-kho) rouge, azul (a-soul) bleu, verde (bèr-dé) vert, amarillo (a-ma-ri-yo) jaune.",
    "dessin": {
     "type": "image",
     "src": 181
    }
   },
   {
-   "texte": "amarillo (a-ma-ri-yo) jaune, blanco (blann-ko) blanc,",
+   "texte": "Il y a aussi blanco (blann-ko) blanc, negro (né-gro) noir, rosa (ro-sa) rose, naranja (na-rann-kha) orange.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "amarillo",
      "blanco",
-     "j",
-     "blanco"
+     "negro",
+     "rosa",
+     "naranja"
     ]
    }
   },
   {
-   "texte": "negro (né-gro) noir, rosa (ro-sa) rose, naranja (na-rann-kha) orange.",
+   "texte": "Le j espagnol se dit en soufflant fort au fond de la gorge. Certaines couleurs ressemblent au français : verde, blanco, rosa.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "negro",
-     "rosa",
-     "naranja",
-     "j"
+     "verde",
+     "blanco",
+     "rosa"
     ]
    }
   },
@@ -54,5 +53,6 @@
  "carte": 181,
  "pays": "kh",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-12"
 }

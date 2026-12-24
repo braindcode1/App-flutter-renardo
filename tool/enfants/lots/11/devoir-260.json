@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Avec un crayon, on peut tracer plusieurs sortes de lignes.",
+   "texte": "Avec un crayon, on peut tracer plusieurs sortes de lignes. Une ligne droite va tout droit, comme un fil tendu.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "Une ligne droite va tout droit, comme un fil tendu.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "droite"
-    ]
-   }
-  },
-  {
    "texte": "Une ligne courbe est arrondie, comme un arc-en-ciel.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "courbe",
-     "rond"
+    "type": "mot",
+    "mot": "courbe",
+    "src": 260,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -59,9 +51,12 @@
    "texte": "Une ligne brisée fait des pointes, comme un éclair ou les dents d'une scie.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "brisée"
+    "type": "mot",
+    "mot": "brisée",
+    "src": 260,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -69,48 +64,57 @@
    "texte": "Une ligne ondulée fait des vagues, comme un serpent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ondulée"
+    "type": "mot",
+    "mot": "ondulée",
+    "src": 260,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Quand une ligne se referme, elle dessine une forme : le rond n'a pas de coin,",
+   "texte": "Quand une ligne se referme, elle dessine une forme : le rond n'a pas de coin, le carré a 4 côtés égaux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "forme",
-     "rond"
+     "rond",
+     "carré"
     ]
    }
   },
   {
-   "texte": "le carré a 4 côtés égaux, le rectangle a 4 côtés, deux longs et deux courts, le triangle a 3 côtés.",
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts, le triangle a 3 côtés.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "carré",
      "rectangle",
      "triangle"
     ]
    }
   },
   {
-   "texte": "Le peintre Vassily Kandinsky a peint des tableaux remplis de cercles,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les artistes assemblent lignes et formes pour créer des maisons, des animaux ou des tableaux sans sujet précis.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "lignes",
+    "src": 260,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "de triangles et de lignes, sans représenter d'objet réel.",
+   "texte": "Le peintre Vassily Kandinsky a peint des tableaux remplis de cercles, de triangles et de lignes, sans représenter d'objet réel.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 260,
     "zoom": [
      60,
@@ -149,5 +153,6 @@
  "carte": 260,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-17"
 }

@@ -35,39 +35,46 @@
    }
   },
   {
-   "texte": "Mais celle des prises de la maison est très forte :",
+   "texte": "Mais celle des prises de la maison est très forte : si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "prises"
-    ]
-   }
-  },
-  {
-   "texte": "si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "prises",
     "src": 286,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Voici les règles d'or : ne jamais mettre les doigts",
+   "texte": "Voici les règles d'or : ne jamais mettre les doigts ou un objet dans une prise. Ne jamais toucher un fil abîmé.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règles d'or"
+    "type": "mot",
+    "mot": "règles d'or",
+    "src": 286,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "ou un objet dans une prise ; ne jamais toucher un fil abîmé ;",
+   "texte": "Ne jamais utiliser un appareil électrique avec les mains mouillées ou près de l'eau, car l'eau conduit l'électricité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "eau",
+    "src": 286,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ne jamais faire d'expérience avec une prise. Ne mets jamais une pile dans ta bouche.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -79,22 +86,28 @@
    }
   },
   {
-   "texte": "ne jamais utiliser un appareil électrique avec les mains mouillées ou près de l'eau,",
+   "texte": "Dehors, on ne fait pas voler de cerf-volant près des lignes électriques.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau"
+    "type": "mot",
+    "mot": "lignes électriques",
+    "src": 286,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "car l'eau conduit l'électricité ; ne jamais faire d'expérience avec une prise.",
+   "texte": "Les piles usagées vont dans un bac de recyclage.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau"
+    "type": "mot",
+    "mot": "recyclage",
+    "src": 286,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -102,8 +115,13 @@
    "texte": "Un éclair est une gigantesque étincelle électrique qui jaillit entre un nuage et le sol, ou entre deux nuages.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 286,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +154,6 @@
  "carte": 286,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-13"
 }

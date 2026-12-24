@@ -19,11 +19,12 @@
   {
    "texte": "Remets 1789 en ordre. On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La frise de la Révolution",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 47,
  "pays": "bb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-17"
 }

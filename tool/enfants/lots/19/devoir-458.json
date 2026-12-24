@@ -38,32 +38,24 @@
    "texte": "Je gagne si je fais 5 ou 6. Je compte les résultats qui me font gagner : il y en a 2.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "2",
-     "6"
+    "type": "image",
+    "src": 458,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Je compte tous les résultats possibles : il y en a 6.",
+   "texte": "Je compte tous les résultats possibles : il y en a 6. J'ai donc 2 chances sur 6 de gagner.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "6"
-    ]
-   }
-  },
-  {
-   "texte": "J'ai donc 2 chances sur 6 de gagner.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "2",
-     "6",
-     "2 chances sur 6"
+    "type": "mot",
+    "mot": "2 chances sur 6",
+    "src": 458,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -78,38 +70,60 @@
    }
   },
   {
-   "texte": "J'ai 3 chances sur 8 de tirer un rouge et 5 chances sur 8 de tirer un bleu.",
+   "texte": "J'ai 3 chances sur 8 de tirer un rouge et 5 chances sur 8 de tirer un bleu. Attention : le dé n'a pas de mémoire !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "3 chances sur 8"
-    ]
-   }
-  },
-  {
-   "texte": "Attention : le dé n'a pas de mémoire !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "3 chances sur 8",
      "n'a pas de mémoire"
     ]
    }
   },
   {
-   "texte": "Pour que « a chances sur b » soit juste,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Après trois 6 de suite, la chance de faire un 6 est toujours 1 sur 6.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 458,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "chaque résultat doit avoir la même chance : un dé abîmé ou truqué ne convient pas.",
+   "texte": "Et si je lance deux pièces, il y a 4 résultats : pile-pile, pile-face, face-pile et face-face.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile-pile",
+     "pile-face",
+     "face-pile",
+     "face-face"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai 1 chance sur 4 d'avoir deux fois pile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 chance sur 4",
+    "src": 458,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour que « a chances sur b » soit juste, chaque résultat doit avoir la même chance : un dé abîmé ou truqué ne convient pas.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 458,
     "zoom": [
      60,
@@ -133,11 +147,10 @@
     "type": "mots",
     "mots": [
      "autant de chances",
-     "2",
-     "6",
      "2 chances sur 6",
      "3 chances sur 8",
-     "n'a pas de mémoire"
+     "n'a pas de mémoire",
+     "1 chance sur 4"
     ]
    }
   }
@@ -148,5 +161,6 @@
  "carte": 458,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-02"
 }

@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Pour « deux fois plus », on dit aussi « le double ».",
+   "texte": "Pour « deux fois plus », on dit aussi « le double ». Pour « trois fois plus », on dit « le triple ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +48,6 @@
  "carte": 451,
  "pays": "cf",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-17"
 }

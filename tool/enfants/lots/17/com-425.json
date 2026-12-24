@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Une IA peut te proposer une petite liste de mots en anglais sur ton thème préféré,",
+   "texte": "Une IA peut te proposer une petite liste de mots en anglais sur ton thème préféré, avec une phrase pour chacun.",
    "dessin": {
     "type": "image",
     "src": 17,
@@ -28,13 +28,13 @@
    }
   },
   {
-   "texte": "avec une phrase pour chacun.",
+   "texte": "Un adulte peut t'aider à les prononcer, ou tu peux écouter la prononciation dans un dictionnaire en ligne avec lui.",
    "dessin": {
     "type": "image",
     "src": 17,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -52,5 +52,6 @@
  "carte": 17,
  "pays": "de",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-29"
 }

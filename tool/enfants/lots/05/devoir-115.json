@@ -35,83 +35,52 @@
    }
   },
   {
-   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes",
+   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "synonymes"
-    ]
-   }
-  },
-  {
-   "texte": "ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "généraux",
+    "type": "liste",
+    "lignes": [
      "le lion",
      "le félin",
-     "le carnivore"
-    ]
+     "le carnivore",
+     "le roi de la savane"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin.",
+   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin. On prépare ses idées sur un brouillon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "connecteurs"
+     "d'abord",
+     "ensuite",
+     "alors",
+     "parce que",
+     "enfin"
     ]
    }
   },
   {
-   "texte": "On prépare ses idées sur un brouillon.",
+   "texte": "À la fin, on relit : les accords sont-ils faits ? Chaque phrase a-t-elle une majuscule et un point ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "brouillon"
-    ]
-   }
-  },
-  {
-   "texte": "À la fin, on relit : les accords sont-ils faits ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "relit"
-    ]
-   }
-  },
-  {
-   "texte": "Chaque phrase a-t-elle une majuscule et un point ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "relit",
     "src": 115,
     "zoom": [
-     70,
-     45
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Un même mot peut avoir un sens propre et un sens figuré :",
+   "texte": "Un même mot peut avoir un sens propre et un sens figuré : on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 115,
     "zoom": [
      60,
@@ -150,5 +119,6 @@
  "carte": 115,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-25"
 }

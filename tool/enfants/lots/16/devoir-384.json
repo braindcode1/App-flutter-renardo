@@ -38,10 +38,13 @@
    "texte": "On peut réparer : recoudre un bouton, recoller une page de livre, regonfler un ballon.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réparer"
-    ]
+    "type": "liste",
+    "lignes": [
+     "recoudre un bouton",
+     "recoller une page de livre",
+     "regonfler un ballon"
+    ],
+    "puces": true
    }
   },
   {
@@ -51,13 +54,13 @@
     "type": "image",
     "src": 384,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On peut échanger : c'est le troc,",
+   "texte": "On peut échanger : c'est le troc, par exemple une bande dessinée contre un jeu de cartes, lors d'une bourse aux jouets.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -68,10 +71,11 @@
    }
   },
   {
-   "texte": "par exemple une bande dessinée contre un jeu de cartes, lors d'une bourse aux jouets.",
+   "texte": "On peut donner ce qui ne nous sert plus à une association ou à un proche.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "donner",
     "src": 384,
     "zoom": [
      75,
@@ -80,38 +84,37 @@
    }
   },
   {
-   "texte": "On peut donner ce qui ne nous sert plus à une association ou à un proche.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "donner"
-    ]
-   }
-  },
-  {
    "texte": "On peut aussi acheter d'occasion : un vélo à 40 € au lieu de 120 € neuf fait économiser 80 €.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "d'occasion"
+    "type": "mot",
+    "mot": "d'occasion",
+    "src": 384,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Depuis 2021, en France, certains appareils comme les téléphones portables affichent un indice de réparabilité :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Garder les objets plus longtemps, c'est moins de déchets pour la planète et plus d'argent pour autre chose.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "déchets",
+    "src": 384,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "une note sur 10 qui dit s'ils sont faciles à réparer.",
+   "texte": "Depuis 2021, en France, certains appareils comme les téléphones portables affichent un indice de réparabilité : une note sur 10 qui dit s'ils sont faciles à réparer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 384,
     "zoom": [
      60,
@@ -150,5 +153,6 @@
  "carte": 384,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-19"
 }

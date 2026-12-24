@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Au Paléolithique, les humains sont nomades : ils se déplacent",
+   "texte": "Au Paléolithique, les humains sont nomades : ils se déplacent pour suivre les animaux et trouver de la nourriture.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 48
-   }
-  },
-  {
-   "texte": "pour suivre les animaux et trouver de la nourriture.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 48,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -62,9 +50,12 @@
    "texte": "Ils taillent des outils en pierre, maîtrisent le feu et s'habillent de peaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "feu"
+    "type": "mot",
+    "mot": "feu",
+    "src": 48,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -72,9 +63,12 @@
    "texte": "Sur les parois de certaines grottes, ils ont peint des chevaux, des aurochs et des cerfs : c'est l'art pariétal.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "art pariétal"
+    "type": "mot",
+    "mot": "art pariétal",
+    "src": 48,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -82,9 +76,12 @@
    "texte": "En France, la grotte de Lascaux, en Dordogne, est célèbre pour ses peintures.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Lascaux"
+    "type": "mot",
+    "mot": "Lascaux",
+    "src": 48,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -92,8 +89,13 @@
    "texte": "Pour protéger les peintures, la vraie grotte de Lascaux est fermée au public : on visite une copie fidèle.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 48,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +129,6 @@
  "carte": 48,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-17"
 }

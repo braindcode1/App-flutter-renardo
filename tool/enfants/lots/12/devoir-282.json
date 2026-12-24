@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une pile est une petite réserve d'électricité.",
+   "texte": "Une pile est une petite réserve d'électricité. La pile plate a deux bornes : deux lamelles de métal.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,44 +35,25 @@
    }
   },
   {
-   "texte": "La pile plate a deux bornes : deux lamelles de métal.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "pile",
-     "bornes"
-    ]
-   }
-  },
-  {
    "texte": "La lamelle courte est la borne +, la longue est la borne −.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "+",
-     "−"
+    "type": "image",
+    "src": 282,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "L'ampoule a deux contacts : le culot, la partie en métal sur le côté,",
+   "texte": "L'ampoule a deux contacts : le culot, la partie en métal sur le côté, et le plot, le petit bout de métal tout en bas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "ampoule",
-     "culot"
-    ]
-   }
-  },
-  {
-   "texte": "et le plot, le petit bout de métal tout en bas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "culot",
      "plot"
     ]
    }
@@ -81,9 +62,12 @@
    "texte": "À l'intérieur, un fil très fin, le filament, chauffe et brille.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "filament"
+    "type": "mot",
+    "mot": "filament",
+    "src": 282,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -101,23 +85,49 @@
    }
   },
   {
+   "texte": "Par exemple, pose le plot sur la lamelle courte et fais toucher le culot à la lamelle longue : l'ampoule brille !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ampoule",
+     "culot",
+     "plot"
+    ]
+   }
+  },
+  {
+   "texte": "Si un seul contact touche la pile, rien ne s'allume.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pile",
+    "src": 282,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
    "texte": "La pile a été inventée vers 1800 par le savant italien Alessandro Volta.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 282,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Le « volt », l'unité qui mesure la force d'une pile, porte son nom.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 282,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -137,10 +147,10 @@
     "mots": [
      "pile",
      "bornes",
-     "+",
-     "−",
      "ampoule",
-     "culot"
+     "culot",
+     "plot",
+     "filament"
     ]
    }
   }
@@ -151,5 +161,6 @@
  "carte": 282,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-09"
 }
