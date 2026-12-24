@@ -122,6 +122,6 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "play/icone-512.png"
-  adaptive_icon_background: "#FFE7D1"
-  adaptive_icon_foreground: "play/icone-premier-plan.png"
+  adaptive_icon_background: "play/icone-fond.png"
+  adaptive_icon_foreground: "play/icone-devant.png"
   remove_alpha_ios: true
