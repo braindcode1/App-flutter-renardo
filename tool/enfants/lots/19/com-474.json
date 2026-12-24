@@ -7,53 +7,76 @@
  "eleve": "lucia",
  "titre": "Se déplacer en France et dans le monde",
  "badge": "Lucía présente son cours",
- "accroche": "Se déplacer en France et dans le monde",
+ "accroche": "Passer sous la mer en train, ça existe ?",
  "pages": [
   {
-   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail ou faire les courses : c'est la mobilité du quotidien.",
+   "texte": "Entre la France et le Royaume-Uni, il y a la mer. Et dessous, il y a un tunnel, ouvert en 1994 !",
    "dessin": {
-    "type": "image",
-    "src": 313
+    "type": "liste",
+    "lignes": [
+     "Tunnel sous la Manche",
+     "environ 50 km",
+     "dont près de 38 sous la mer"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "On peut marcher, prendre le vélo, la voiture ou les transports en commun (bus, tramway, métro).",
+   "texte": "Tous les jours, on se déplace : à pied, à vélo, en voiture, en bus, en tramway ou en métro.",
    "dessin": {
-    "type": "mot",
-    "mot": "transports en commun",
-    "src": 313,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "à pied",
+     "à vélo",
+     "en voiture",
+     "en bus",
+     "en tramway",
+     "en métro"
     ]
    }
   },
   {
-   "texte": "Pour aller de ville en ville, on utilise l'autoroute ou le train à grande vitesse.",
+   "texte": "Pour aller plus loin, on prend le train à grande vitesse. En France, beaucoup de lignes partent de Paris.",
    "dessin": {
     "type": "mot",
-    "mot": "train à grande vitesse",
-    "src": 313,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "en étoile"
    }
   },
   {
-   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni : il mesure environ 50 kilomètres, dont près de 38 sous la mer.",
+   "texte": "La voiture et l'avion polluent beaucoup. La marche, le vélo et le train polluent moins !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Pollue moins",
+     "lignes": [
+      "la marche",
+      "le vélo",
+      "le train"
+     ]
+    },
+    "droite": {
+     "titre": "Pollue plus",
+     "lignes": [
+      "la voiture",
+      "l'avion"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et vous, comment êtes-vous venus à l'école ce matin ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "À pied, à vélo, en bus ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On te suit partout, Lucía !"
  },
  "carte": 313,
  "pays": "ga",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-18"
 }

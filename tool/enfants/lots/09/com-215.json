@@ -7,51 +7,68 @@
  "eleve": "ines",
  "titre": "L'objet devient œuvre",
  "badge": "Inès présente son cours",
- "accroche": "L'objet devient œuvre",
+ "accroche": "Une selle de vélo peut-elle devenir un taureau ?",
  "pages": [
   {
-   "texte": "Un artiste peut créer sans peinture ni marbre, avec des objets !",
+   "texte": "Une selle, un guidon, et voilà une tête de taureau ! C'est Pablo Picasso qui a eu cette idée en 1942.",
    "dessin": {
-    "type": "image",
-    "src": 576
+    "type": "compare",
+    "gauche": {
+     "titre": "Vélo",
+     "lignes": [
+      "une selle",
+      "un guidon"
+     ]
+    },
+    "droite": {
+     "titre": "Œuvre",
+     "lignes": [
+      "une tête de taureau"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "En 1913, Marcel Duchamp fixe une roue de vélo sur un tabouret.",
+   "texte": "Avant lui, en 1913, Marcel Duchamp avait fixé une roue de vélo sur un tabouret !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1913",
+      "texte": "Duchamp : roue de vélo"
+     },
+     {
+      "date": "1942",
+      "texte": "Picasso : tête de taureau"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Duchamp parle de ready-made, ça veut dire « déjà fait ». L'artiste choisit un objet et nous le montre autrement.",
    "dessin": {
     "type": "mot",
-    "mot": "Duchamp",
-    "src": 576,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "ready-made"
    }
   },
   {
-   "texte": "Plus tard, il appelle ready-made, « déjà fait », ce genre d'œuvre : l'artiste choisit un objet et nous le fait voir autrement.",
+   "texte": "On peut tous essayer : une fourchette devient une main, un bouton devient un œil. Vous voyez quoi, vous ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ready-made",
-     "choisit"
-    ]
-   }
-  },
-  {
-   "texte": "Le mot anglais ready-made se prononce à peu près « rédi-mèïd ». On l'emploie aussi en français pour parler d'art.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Une fourchette → une main",
+     "Un bouton → un œil"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Inès, ton exposé est une œuvre !"
  },
  "carte": 576,
  "pays": "ci",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-03"
 }

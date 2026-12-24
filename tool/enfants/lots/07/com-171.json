@@ -7,50 +7,64 @@
  "eleve": "emma",
  "titre": "Can I ? You can't !",
  "badge": "Emma présente son cours",
- "accroche": "Can I ? You can't !",
+ "accroche": "Can I jump? À la piscine, on a le droit ?",
  "pages": [
   {
-   "texte": "Pour dire qu'on peut faire quelque chose, on utilise can ; pour dire qu'on ne peut pas, can't.",
+   "texte": "At the swimming pool, you can't run! Traduction : à la piscine, on ne court pas.",
    "dessin": {
-    "type": "image",
-    "src": 91
+    "type": "image"
    }
   },
   {
-   "texte": "À la piscine : You can't run in the swimming pool. (tu ne peux pas courir à la piscine).",
+   "texte": "Can, c'est ce que je peux faire. Can't, c'est ce que je ne peux pas faire. Une lettre change tout !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "can",
-     "can't"
+    "type": "compare",
+    "gauche": {
+     "titre": "You can",
+     "lignes": [
+      "dribble"
+     ]
+    },
+    "droite": {
+     "titre": "You can't",
+     "lignes": [
+      "push your friends"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour demander poliment, je dis : « Can I have the scissors, please? » Et j'ai les ciseaux !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Can I have",
+     "the scissors,",
+     "please?"
     ]
    }
   },
   {
-   "texte": "Can you jump in the water? (peux-tu sauter dans l'eau ?) Yes, you can. (oui, tu peux).",
+   "texte": "Can sert aussi pour ce qu'on sait faire. I can swim : je sais nager !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "can",
-     "Can you jump in the water?",
-     "Yes, you can"
-    ]
+    "type": "mot",
+    "mot": "I can swim"
    }
   },
   {
-   "texte": "Can sert aussi pour ce qu'on sait faire : I can swim, je sais nager.",
+   "texte": "And you? Que savez-vous faire en anglais ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "What can you do?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Yes, you can! Bravo, Emma !"
  },
  "carte": 91,
  "pays": "bd",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-20"
 }

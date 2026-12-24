@@ -7,41 +7,68 @@
  "eleve": "zoe",
  "titre": "My recipe box",
  "badge": "Mon jeu préféré",
- "accroche": "Dans la recette, ou pas ?",
+ "accroche": "Une chaussure dans mes crêpes ? No, thank you!",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : My recipe box !",
+   "texte": "Dans ce jeu, je cuisine en anglais ! D'abord des crêpes, puis des biscuits écossais.",
    "dessin": {
-    "type": "question",
-    "texte": "Dans la recette, ou pas ?"
+    "type": "etapes",
+    "lignes": [
+     "Des crêpes",
+     "Des biscuits écossais"
+    ]
    }
   },
   {
-   "texte": "Dans la recette, ou pas ? On y joue dès 7 ans !",
+   "texte": "J'écoute l'étape de la recette, puis je touche le bon ingrédient. Flour ? Je prends la farine !",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "My recipe box",
-     "Dès 7 ans"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "flour",
+     "eggs",
+     "milk",
+     "sugar",
+     "butter"
+    ]
+   }
+  },
+  {
+   "texte": "Mais attention aux pièges : un ballon ou une chaussette, ça ne se mange pas !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "In my pancakes",
+     "lignes": [
+      "flour",
+      "eggs",
+      "milk"
+     ]
+    },
+    "droite": {
+     "titre": "Not in my pancakes",
+     "lignes": [
+      "a ball",
+      "a shoe",
+      "a sock"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez cuisiner in English avec moi !",
   "titre": "My recipe box",
-  "texte": "Dans la recette, ou pas ?",
+  "texte": "J'écoute la recette et je touche le bon ingrédient.",
   "kit": "cuisine-anglais",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quel chef, Zoé ! Yummy!"
  },
  "carte": 523,
  "pays": "bs",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-14"
 }

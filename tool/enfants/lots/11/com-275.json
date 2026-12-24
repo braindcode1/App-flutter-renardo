@@ -7,41 +7,53 @@
  "eleve": "zoe",
  "titre": "À quoi ça sert ?",
  "badge": "Mon jeu préféré",
- "accroche": "Un objet, un usage",
+ "accroche": "Une loupe, un balai, une gomme : à quoi ça sert ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : À quoi ça sert ? !",
+   "texte": "Et si j'essayais de manger ma soupe avec des ciseaux ? Raté ! Chaque objet a son utilité.",
    "dessin": {
     "type": "question",
-    "texte": "Un objet, un usage"
+    "texte": "Des ciseaux pour la soupe ?"
    }
   },
   {
-   "texte": "Un objet, un usage. On y joue dès 6 ans !",
+   "texte": "Dans le jeu, un objet s'allume sur l'étagère. Je touche le bouton qui dit à quoi il sert.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un objet s'allume",
+     "À quoi sert-il ?",
+     "Je touche le bouton"
+    ]
+   }
+  },
+  {
+   "texte": "Les ciseaux coupent, la gomme efface, la loupe montre en grand. Et l'aiguille, elle sert à coudre !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "À quoi ça sert ?",
-     "Dès 6 ans"
+     "Les ciseaux : couper",
+     "La gomme : effacer",
+     "La loupe : voir en grand",
+     "L'aiguille : coudre"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je trouve à quoi sert l'objet !",
   "titre": "À quoi ça sert ?",
-  "texte": "Un objet, un usage",
+  "texte": "Couper, effacer, éclairer… que choisir ?",
   "kit": "objet-fonction",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Un exposé qui sert, bravo Zoé !"
  },
  "carte": 315,
  "pays": "rw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-02"
 }

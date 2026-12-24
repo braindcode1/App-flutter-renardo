@@ -7,41 +7,54 @@
  "eleve": "zoe",
  "titre": "Le fossile en morceaux",
  "badge": "Mon jeu préféré",
- "accroche": "Reconstitue la découverte",
+ "accroche": "Qui se cache sous le sable ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le fossile en morceaux !",
+   "texte": "Aujourd'hui, je suis paléontologue ! Sous le sable, un fossile m'attend.",
    "dessin": {
     "type": "question",
-    "texte": "Reconstitue la découverte"
+    "texte": "Qu'est-ce qui est caché ?"
    }
   },
   {
-   "texte": "Reconstitue la découverte. On y joue dès 10 ans !",
+   "texte": "Je frotte le sable avec mon doigt, et peu à peu, le fossile apparaît.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le fossile en morceaux",
-     "Dès 10 ans"
-    ],
-    "puces": true
+     "Je frotte",
+     "Le fossile apparaît",
+     "Je trouve son nom"
+    ]
+   }
+  },
+  {
+   "texte": "Est-ce une ammonite, une feuille, une empreinte ou une dent ? À moi de le reconnaître !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ammonite",
+     "feuille",
+     "empreinte",
+     "coquillage",
+     "dent",
+     "os"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Chut… je fouille !",
   "titre": "Le fossile en morceaux",
-  "texte": "Reconstitue la découverte",
+  "texte": "Frotte le sable, puis nomme le fossile.",
   "kit": "petit-paleontologue",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Belle découverte, Zoé !"
  },
  "carte": 180,
  "pays": "pa",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-12"
 }

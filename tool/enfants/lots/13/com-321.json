@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "Le centre de tri",
  "badge": "Mon jeu préféré",
- "accroche": "Chaque déchet dans son bac",
+ "accroche": "Une pile, ça va dans quelle poubelle ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le centre de tri !",
+   "texte": "Dans ce jeu, les déchets défilent sur un tapis. À moi de choisir le bon bac !",
    "dessin": {
     "type": "question",
-    "texte": "Chaque déchet dans son bac"
+    "texte": "Dans quel bac ?"
    }
   },
   {
-   "texte": "Chaque déchet dans son bac. On y joue dès 9 ans !",
+   "texte": "Le pot de confiture va avec le verre. La canette, avec les emballages. Les épluchures, au compost !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le centre de tri",
-     "Dès 9 ans"
+     "pot de confiture : verre",
+     "canette : emballages",
+     "épluchures : compost"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et le piège, c'est la pile ! Elle va à la déchèterie, comme les ampoules et les vieux téléphones.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pile",
+     "ampoule",
+     "vieux téléphone"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Vite, le tapis avance !",
   "titre": "Le centre de tri",
-  "texte": "Chaque déchet dans son bac",
+  "texte": "Mets chaque déchet dans le bon bac.",
   "kit": "tri-dechets",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tri réussi, Lucía ! La Terre dit merci"
  },
  "carte": 474,
  "pays": "ke",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-17"
 }

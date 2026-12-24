@@ -7,51 +7,54 @@
  "eleve": "fatou",
  "titre": "Dire ce que je ressens",
  "badge": "Fatou présente son cours",
- "accroche": "Dire ce que je ressens",
+ "accroche": "Que faire quand ma colère déborde ?",
  "pages": [
   {
-   "texte": "Quand une émotion est très forte, elle peut déborder, comme une rivière.",
+   "texte": "Parfois, une émotion est si forte qu'elle déborde, comme une rivière.",
    "dessin": {
-    "type": "image",
-    "src": 238
+    "type": "mot",
+    "mot": "émotion"
    }
   },
   {
-   "texte": "Pour aller mieux, on peut la dire avec des mots.",
+   "texte": "Alors je la dis avec des mots : « Je suis en colère parce que tu as pris mon crayon. »",
    "dessin": {
-    "type": "mot",
-    "mot": "dire avec des mots",
-    "src": 238,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Je suis…",
+     "parce que…"
     ]
    }
   },
   {
-   "texte": "On commence par « Je » : « Je suis en colère parce que tu as pris mon crayon. » « Je suis triste parce que je n'ai pas gagné. » On dit ce qu'on ressent et pourquoi.",
+   "texte": "On ne tape pas, on ne crie pas, on n'insulte pas. On peut aussi parler à un adulte de confiance.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon truc : je respire lentement, comme si je soufflais sur une plume. Mon cœur ralentit pour de vrai !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Je",
-     "pourquoi"
+     "je souffle",
+     "mon cœur ralentit"
     ]
    }
   },
   {
-   "texte": "Respirer lentement et profondément aide vraiment à se calmer : cela ralentit les battements du cœur.",
+   "texte": "On essaie tous ensemble ? On inspire… et on souffle tout doucement.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Prêts à souffler ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci pour ces mots justes, Fatou !"
  },
  "carte": 238,
  "pays": "at",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-03"
 }

@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Cap-Vert",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Cap-Vert !",
+ "accroche": "Quelles îles chantent la morna ? Cap sur le Cap-Vert !",
  "pages": [
   {
-   "texte": "Capitale : Praia. On y parle : portugais, créole.",
+   "texte": "On prend le large ! Le Cap-Vert est un pays d'Afrique entouré par la mer, sans aucun pays voisin.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-cv.webp",
@@ -18,31 +18,60 @@
    }
   },
   {
-   "texte": "La morna est une musique douce et nostalgique.",
+   "texte": "Sa capitale, c'est Praia. On y parle portugais et créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cv.webp",
+    "legende": "Praia"
+   }
+  },
+  {
+   "texte": "Écoutez… c'est la morna, une musique douce et nostalgique. On ferme les yeux et on voyage.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Praia",
-     "Afrique"
+     "la morna",
+     "douce",
+     "nostalgique"
     ]
    }
   },
   {
-   "texte": "À table ! Cachupa, ragoût de maïs.",
+   "texte": "Au menu, il y a la cachupa, un ragoût de maïs. Et on paie en escudos !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Cachupa, ragoût de maïs"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Plat : la cachupa",
+     "Monnaie : l'escudo"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 137 fois plus petit que la France, mais le Pico do Fogo monte à 2 829 m !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le pays",
+     "lignes": [
+      "137 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "Le sommet",
+     "lignes": [
+      "2 829 m !"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Merci Kenji, on entend la mer !"
  },
  "carte": 344,
  "pays": "cv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-24"
 }

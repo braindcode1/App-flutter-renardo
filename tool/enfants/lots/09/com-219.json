@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "Le théâtre des émotions",
  "badge": "Mon jeu préféré",
- "accroche": "Joue ce que tu ressens",
+ "accroche": "Joie, peur ou colère : savez-vous lire les émotions ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le théâtre des émotions !",
+   "texte": "Dans ce jeu, il arrive plein de choses aux animaux. Mon but : deviner ce qu'ils ressentent !",
    "dessin": {
     "type": "question",
-    "texte": "Joue ce que tu ressens"
+    "texte": "Que ressent-il ?"
    }
   },
   {
-   "texte": "Joue ce que tu ressens. On y joue dès 6 ans !",
+   "texte": "J'écoute ce qui arrive à l'animal, puis je touche son émotion : joie, tristesse, colère ou peur.",
    "dessin": {
-    "type": "liste",
+    "type": "mots",
+    "mots": [
+     "joie",
+     "tristesse",
+     "colère",
+     "peur"
+    ]
+   }
+  },
+  {
+   "texte": "Ça m'aide à comprendre mes amis, et aussi à mettre un mot sur ce que je ressens, moi.",
+   "dessin": {
+    "type": "etapes",
     "lignes": [
-     "Le théâtre des émotions",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Je sens quelque chose",
+     "Je trouve le mot",
+     "Je peux en parler"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je devine l'émotion de l'animal !",
   "titre": "Le théâtre des émotions",
-  "texte": "Joue ce que tu ressens",
+  "texte": "Joie, tristesse, colère ou peur ?",
   "kit": "emotions-amis",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Que d'émotions, merci Lucía !"
  },
  "carte": 615,
  "pays": "dm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-07"
 }

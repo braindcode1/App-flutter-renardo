@@ -7,41 +7,53 @@
  "eleve": "samuel",
  "titre": "El mercado",
  "badge": "Mon jeu préféré",
- "accroche": "Fais tes courses en espagnol",
+ "accroche": "Un animal a faim… et il parle espagnol !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El mercado !",
+   "texte": "Au marché de ce jeu, chaque animal me dit en espagnol l'aliment qu'il aime.",
    "dessin": {
     "type": "question",
-    "texte": "Fais tes courses en espagnol"
+    "texte": "¿ El queso o la manzana ?"
    }
   },
   {
-   "texte": "Fais tes courses en espagnol. On y joue dès 8 ans !",
+   "texte": "Moi, je touche la bonne caisse, et l'aliment va dans son panier.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute l'animal",
+     "Je touche la caisse",
+     "Le panier se remplit"
+    ]
+   }
+  },
+  {
+   "texte": "Comme ça, je retiens plein de mots : el pan, c'est le pain ; la leche, c'est le lait.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "El mercado",
-     "Dès 8 ans"
+     "el pan : le pain",
+     "la leche : le lait",
+     "el queso : le fromage",
+     "la manzana : la pomme"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Vamos, on va au marché !",
   "titre": "El mercado",
-  "texte": "Fais tes courses en espagnol",
+  "texte": "Touche l'aliment demandé en espagnol.",
   "kit": "mercado-comida",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡Perfecto, Samuel ! Panier rempli !"
  },
  "carte": 236,
  "pays": "to",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-03"
 }

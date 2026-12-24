@@ -7,41 +7,58 @@
  "eleve": "zoe",
  "titre": "Les dominos des dizaines",
  "badge": "Mon jeu préféré",
- "accroche": "Un nombre, ses paquets",
+ "accroche": "47 pommes à compter : par où commencer ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos des dizaines !",
+   "texte": "J'ai plein de pommes à compter ! Une par une, c'est long. Alors je fais des paquets de dix.",
    "dessin": {
     "type": "question",
-    "texte": "Un nombre, ses paquets"
+    "texte": "Combien de pommes ?"
    }
   },
   {
-   "texte": "Un nombre, ses paquets. On y joue dès 6 ans !",
+   "texte": "Chaque panier contient dix pommes : c'est une dizaine. Les pommes toutes seules sont les unités.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "Les dominos des dizaines",
-     "Dès 6 ans"
-    ],
-    "puces": true
+    "type": "compare",
+    "gauche": {
+     "titre": "Un panier",
+     "lignes": [
+      "une dizaine"
+     ]
+    },
+    "droite": {
+     "titre": "Une pomme seule",
+     "lignes": [
+      "une unité"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Quatre paniers et sept pommes seules, ça fait donc 47 pommes. Malin !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 dizaines = 40",
+     "40 + 7 = 47"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On remplit les paniers !",
   "titre": "Les dominos des dizaines",
-  "texte": "Un nombre, ses paquets",
+  "texte": "Fais des paquets de dix, puis compte.",
   "kit": "paquets-de-dix",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tes paniers sont pleins, Zoé !"
  },
  "carte": 89,
  "pays": "la",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-01"
 }

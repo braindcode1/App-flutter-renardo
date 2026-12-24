@@ -7,41 +7,52 @@
  "eleve": "samuel",
  "titre": "Ma station météo",
  "badge": "Mon jeu préféré",
- "accroche": "Le temps qu'il fait, chaque jour",
+ "accroche": "Girouette ou pluviomètre : lequel choisir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Ma station météo !",
+   "texte": "Aujourd'hui, la météo, c'est moi ! Dans ce jeu, j'ai ma propre station.",
    "dessin": {
     "type": "question",
-    "texte": "Le temps qu'il fait, chaque jour"
+    "texte": "Quel temps fait-il ?"
    }
   },
   {
-   "texte": "Le temps qu'il fait, chaque jour. On y joue dès 9 ans !",
+   "texte": "Je choisis le bon instrument : le thermomètre, le pluviomètre ou la girouette.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Ma station météo",
-     "Dès 9 ans"
+     "thermomètre : température",
+     "pluviomètre : pluie",
+     "girouette : vent"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Puis je lis la mesure avec attention. J'apprends à observer le temps comme à la météo !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je choisis",
+     "Je mesure",
+     "Je lis"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Voici la météo du jour !",
   "titre": "Ma station météo",
-  "texte": "Le temps qu'il fait, chaque jour",
+  "texte": "Choisis l'instrument et lis la mesure.",
   "kit": "station-meteo",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Grand soleil sur ton exposé, Samuel !"
  },
  "carte": 61,
  "pays": "mr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-05"
 }

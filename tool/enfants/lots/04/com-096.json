@@ -7,50 +7,68 @@
  "eleve": "tom",
  "titre": "J'écoute sans bouger",
  "badge": "Tom présente son cours",
- "accroche": "J'écoute sans bouger",
+ "accroche": "Une musique sans aucune note, ça existe ?",
  "pages": [
   {
-   "texte": "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
+   "texte": "Entendre, ça arrive tout seul. Écouter, c'est faire attention. Ce n'est pas pareil !",
    "dessin": {
-    "type": "image",
-    "src": 594
+    "type": "compare",
+    "gauche": {
+     "titre": "Entendre",
+     "lignes": [
+      "ça arrive tout seul"
+     ]
+    },
+    "droite": {
+     "titre": "Écouter",
+     "lignes": [
+      "je fais attention"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Pour bien écouter une musique, je prends la posture de l'écoute : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas.",
+   "texte": "Pour bien écouter, je m'installe, mes mains sont tranquilles et je ne parle pas. Je peux fermer les yeux.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je cherche : est-ce rapide ou lent ? Est-ce qu'on chante ? Quels instruments jouent ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Rapide ou lent ?",
+     "Est-ce qu'on chante ?",
+     "Quels instruments ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "John Cage a imaginé une œuvre sans aucune note, pendant 4 minutes 33. On écoute les sons de la salle !",
+   "dessin": {
+    "type": "mot",
+    "mot": "4 min 33 s"
+   }
+  },
+  {
+   "texte": "Et chacun ressent autre chose : la même musique peut rendre joyeux ou donner envie de dormir !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "écouter",
-     "posture de l'écoute"
+     "joie",
+     "envie de dormir"
     ]
-   }
-  },
-  {
-   "texte": "Je peux fermer les yeux. Pendant la musique, je cherche : est-ce qu'elle est rapide ou lente ?",
-   "dessin": {
-    "type": "image",
-    "src": 594,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On a tous tendu l'oreille, Tom !"
  },
  "carte": 594,
  "pays": "md",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-06"
 }

@@ -7,49 +7,66 @@
  "eleve": "leo",
  "titre": "Lire et rapprocher deux documents",
  "badge": "Léo présente son cours",
- "accroche": "Lire et rapprocher deux documents",
+ "accroche": "Deux documents valent-ils mieux qu'un seul ?",
  "pages": [
   {
-   "texte": "Un document composite mêle plusieurs éléments : un titre, un texte, une image avec sa légende, un schéma, un tableau.",
+   "texte": "Un article sur les abeilles, un schéma de la ruche : séparés, c'est bien. Ensemble, c'est encore mieux !",
    "dessin": {
-    "type": "image",
-    "src": 121
+    "type": "image"
    }
   },
   {
-   "texte": "Pour bien le lire, on se demande d'abord quelle est sa nature (article, carte, photo…) et sa source (d'où il vient).",
+   "texte": "Le texte dit que les ouvrières fabriquent le miel. Le schéma montre où il est stocké : dans les alvéoles.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nature",
-     "source"
+    "type": "compare",
+    "gauche": {
+     "titre": "Le texte",
+     "lignes": [
+      "qui fabrique le miel"
+     ]
+    },
+    "droite": {
+     "titre": "Le schéma",
+     "lignes": [
+      "où il est stocké"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Avant de lire, je me pose deux questions : quelle est la nature du document, et quelle est sa source ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Sa nature : article, carte, photo",
+     "Sa source : d'où il vient"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Parfois, la réponse n'est écrite nulle part ! Je relie deux indices pour la trouver : c'est une inférence.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "indice + indice = réponse"
     ]
    }
   },
   {
-   "texte": "On peut aussi rapprocher deux documents de genres différents : par exemple, un article sur les abeilles et un schéma de la ruche.",
+   "texte": "Et la légende sous une image, vous connaissez ? Pas de chevaliers : c'est le petit texte qui l'explique !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "schéma",
-     "rapprocher deux documents"
-    ]
-   }
-  },
-  {
-   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers : c'est le petit texte qui explique l'image !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "légende"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu lis entre les lignes, Léo !"
  },
  "carte": 121,
  "pays": "fi",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-12"
 }

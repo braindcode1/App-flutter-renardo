@@ -7,53 +7,55 @@
  "eleve": "tom",
  "titre": "Partager et aider",
  "badge": "Tom présente son cours",
- "accroche": "Partager et aider",
+ "accroche": "Aider sans dépenser un euro, c'est possible ?",
  "pages": [
   {
-   "texte": "Être solidaire, c'est aider ceux qui en ont besoin. Il y a mille façons d'aider, et l'argent n'est pas la seule.",
+   "texte": "Être solidaire, c'est aider ceux qui en ont besoin. Et il n'y a pas que l'argent !",
    "dessin": {
-    "type": "image",
-    "src": 385
+    "type": "image"
    }
   },
   {
-   "texte": "On peut donner son temps : expliquer un exercice à un camarade, aider un voisin à porter ses courses avec un adulte.",
+   "texte": "Je peux donner mon temps, par exemple pour expliquer un exercice à un camarade.",
    "dessin": {
-    "type": "mot",
-    "mot": "temps",
-    "src": 385,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "mon temps",
+     "mes objets",
+     "un coup de main"
     ]
    }
   },
   {
-   "texte": "On peut donner des objets : vêtements, livres, jouets en bon état.",
+   "texte": "On peut aussi faire une collecte : 3 cartons de 12 boîtes, ça fait 36 boîtes à donner !",
    "dessin": {
-    "type": "mot",
-    "mot": "objets",
-    "src": 385,
-    "zoom": [
-     30,
-     45
+    "type": "calcul",
+    "etapes": [
+     "3 cartons de 12 boîtes",
+     "3 × 12 = 36 boîtes"
     ]
    }
   },
   {
-   "texte": "Le mot « bénévole » vient du latin « benevolus », qui veut dire « qui veut du bien ».",
+   "texte": "Un bénévole aide sans être payé. Ce mot vient du latin et veut dire « qui veut du bien ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "bénévole"
+   }
+  },
+  {
+   "texte": "Et vous, qui avez-vous envie d'aider cette semaine ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui vas-tu aider cette semaine ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé plein de cœur, Tom !"
  },
  "carte": 385,
  "pays": "gr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-23"
 }

@@ -7,50 +7,75 @@
  "eleve": "awa",
  "titre": "Les organes de la reproduction et les règles",
  "badge": "Awa présente son cours",
- "accroche": "Les organes de la reproduction et les règles",
+ "accroche": "Les règles, c'est quoi exactement ?",
  "pages": [
   {
-   "texte": "Pour parler du corps, on utilise les mots justes. Chez la femme, les deux ovaires contiennent les ovules.",
+   "texte": "Pour parler du corps, on utilise les mots justes. Il n'y a rien de honteux, c'est de la science !",
    "dessin": {
-    "type": "image",
-    "src": 503
+    "type": "image"
    }
   },
   {
-   "texte": "Des trompes les relient à l'utérus, où un bébé peut grandir.",
+   "texte": "Chez la femme, les ovaires contiennent les ovules, et un bébé peut grandir dans l'utérus.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Ovaires",
+     "Ovules",
+     "Utérus"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Chez l'homme, à partir de la puberté, les testicules fabriquent les spermatozoïdes.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "trompes",
-     "utérus"
+     "testicules",
+     "puberté",
+     "spermatozoïdes"
     ]
    }
   },
   {
-   "texte": "Le vagin relie l'utérus à la vulve, la partie visible.",
+   "texte": "Chaque mois environ, l'utérus prépare une couche douce. Sans grossesse, elle s'en va avec un peu de sang.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "utérus",
-     "vagin",
-     "vulve"
+    "type": "etapes",
+    "lignes": [
+     "La couche se prépare",
+     "Pas de grossesse",
+     "Elle s'en va"
     ]
    }
   },
   {
-   "texte": "L'ovule est l'une des plus grosses cellules du corps humain : environ un dixième de millimètre, presque visible à l'œil nu !",
+   "texte": "Ce sont les règles. Ce n'est ni sale ni une maladie, et garçons et filles peuvent en parler.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Vrai",
+     "lignes": [
+      "c'est naturel",
+      "on peut en parler"
+     ]
+    },
+    "droite": {
+     "titre": "Faux",
+     "lignes": [
+      "c'est sale",
+      "c'est une maladie"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Des mots justes, bravo, Awa !"
  },
  "carte": 503,
  "pays": "ye",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-22"
 }

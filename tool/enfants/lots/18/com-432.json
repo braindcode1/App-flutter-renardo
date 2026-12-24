@@ -7,51 +7,55 @@
  "eleve": "ibrahim",
  "titre": "La condensation : la buée",
  "badge": "Ibrahim présente son cours",
- "accroche": "La condensation : la buée",
+ "accroche": "D'où viennent les gouttes sur la bouteille froide ?",
  "pages": [
   {
-   "texte": "L'air contient de la vapeur d'eau, mais on ne la voit pas.",
+   "texte": "Je sors une bouteille du frigo, et elle se couvre de gouttes. Est-ce qu'elle fuit ? Pas du tout !",
    "dessin": {
-    "type": "image",
-    "src": 229
+    "type": "question",
+    "texte": "La bouteille fuit-elle ?"
    }
   },
   {
-   "texte": "Quand elle touche une surface froide, elle se refroidit et redevient de l'eau liquide : c'est la condensation.",
+   "texte": "Ces gouttes viennent de l'air ! Il contient de la vapeur d'eau, qu'on ne voit pas.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quand la vapeur touche une surface froide, elle redevient liquide. C'est la condensation !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Vapeur d'eau",
+     "Surface froide",
+     "Gouttes d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "C'est pareil pour la buée sur le miroir après la douche, et pour la rosée du matin sur l'herbe.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "froide",
-     "condensation"
+     "la buée",
+     "la rosée"
     ]
    }
   },
   {
-   "texte": "Les minuscules gouttes forment la buée.",
-   "dessin": {
-    "type": "mot",
-    "mot": "buée",
-    "src": 229,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ton souffle contient de la vapeur d'eau : c'est pour cela qu'en hiver, on dirait que tu fais de la fumée en respirant.",
+   "texte": "Et en hiver, on croit faire de la fumée en respirant : c'est l'eau de notre souffle !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "De la fumée ? Non, de l'eau !"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tout est clair, plus de buée, Ibrahim !"
  },
  "carte": 229,
  "pays": "sn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-07"
 }

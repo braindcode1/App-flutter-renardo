@@ -7,49 +7,57 @@
  "eleve": "sofia",
  "titre": "Le trajet des aliments : la digestion",
  "badge": "Sofia présente son cours",
- "accroche": "Le trajet des aliments : la digestion",
+ "accroche": "Peut-on avaler la tête en bas ?",
  "pages": [
   {
-   "texte": "La digestion transforme les aliments en tout petits morceaux utiles à ton corps.",
+   "texte": "Quand je mange, tout commence dans la bouche : les dents broient et la salive mouille.",
    "dessin": {
-    "type": "image",
-    "src": 208
+    "type": "image"
    }
   },
   {
-   "texte": "Tout commence dans la bouche : les dents broient et la salive mouille la nourriture.",
+   "texte": "Ensuite, ça descend par l'œsophage jusqu'à l'estomac, qui malaxe tout comme un pétrin !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bouche",
-     "salive"
+    "type": "etapes",
+    "lignes": [
+     "la bouche",
+     "l'œsophage",
+     "l'estomac",
+     "l'intestin grêle"
     ]
    }
   },
   {
-   "texte": "Puis tu avales : les aliments descendent par l'œsophage jusqu'à l'estomac, qui les malaxe comme un pétrin.",
+   "texte": "Dans l'intestin grêle, les nutriments passent dans le sang. Il les apporte aux muscles, au cerveau, aux os.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "œsophage",
-     "estomac"
+     "muscles",
+     "cerveau",
+     "os"
     ]
    }
   },
   {
-   "texte": "On peut avaler même la tête en bas : les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
+   "texte": "Ce qui ne sert pas va dans le gros intestin, puis sort : ce sont les selles.",
+   "dessin": {
+    "type": "mot",
+    "mot": "gros intestin"
+   }
+  },
+  {
+   "texte": "Et la tête en bas ? Ça marche ! Les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Avaler la tête en bas ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "J'ai tout digéré, merci Sofia !"
  },
  "carte": 208,
  "pays": "mv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-02"
 }

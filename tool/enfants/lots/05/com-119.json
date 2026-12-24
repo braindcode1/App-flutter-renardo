@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Ghana",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Ghana !",
+ "accroche": "Un tissu fabriqué bande par bande, ça existe ?",
  "pages": [
   {
-   "texte": "Capitale : Accra. On y parle : anglais, akan.",
+   "texte": "Bienvenue au Ghana, en Afrique ! Ce pays a des voisins, comme le Togo, et il touche aussi la mer.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-gh.webp",
@@ -18,31 +18,48 @@
    }
   },
   {
-   "texte": "Le tissu kente est tissé en bandes de couleurs.",
+   "texte": "On se promène à Accra, la capitale. On y parle anglais et akan.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gh.webp",
+    "legende": "Accra"
+   }
+  },
+  {
+   "texte": "Regardez ce tissu plein de couleurs : c'est le kente. On le tisse en bandes !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Accra",
-     "Afrique"
+     "le kente",
+     "des bandes de couleurs"
     ]
    }
   },
   {
-   "texte": "À table ! Jollof, riz à la tomate.",
+   "texte": "Une petite faim ? Voici le jollof, du riz à la tomate. Je paie en cedis, la monnaie du pays.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Jollof, riz à la tomate"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Plat : le jollof",
+     "Monnaie : le cedi",
+     "Langues : anglais, akan"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, quelles couleurs mettriez-vous dans votre kente ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelles couleurs pour ton kente ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage haut en couleur, Adam !"
  },
  "carte": 337,
  "pays": "gh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-29"
 }

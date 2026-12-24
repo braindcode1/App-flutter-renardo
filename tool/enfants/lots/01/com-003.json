@@ -7,52 +7,72 @@
  "eleve": "ibrahim",
  "titre": "L'eau gelée prend plus de place",
  "badge": "Ibrahim présente son cours",
- "accroche": "L'eau gelée prend plus de place",
+ "accroche": "Une bouteille peut-elle casser à cause du froid ?",
  "pages": [
   {
-   "texte": "Le hérisson verse de l'eau dans une bouteille en plastique, sans la remplir jusqu'en haut.",
+   "texte": "J'ai une expérience givrée ! On verse de l'eau dans une bouteille en plastique, pas jusqu'en haut.",
    "dessin": {
-    "type": "image",
-    "src": 511
+    "type": "image"
    }
   },
   {
-   "texte": "Il fait un trait au feutre pour marquer le niveau, puis il pèse la bouteille fermée.",
+   "texte": "On marque le niveau, puis hop, une nuit au congélateur. Le lendemain, la glace dépasse le trait !",
    "dessin": {
-    "type": "image",
-    "src": 511,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Verser l'eau",
+     "Tracer le niveau",
+     "Congeler une nuit",
+     "Regarder la glace"
     ]
    }
   },
   {
-   "texte": "Une nuit au congélateur… Le lendemain, l'eau est devenue de la glace, et la glace dépasse le trait !",
+   "texte": "L'eau gelée prend plus de place, mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
    "dessin": {
-    "type": "mot",
-    "mot": "glace",
-    "src": 511,
-    "zoom": [
-     30,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Volume",
+     "lignes": [
+      "il augmente"
+     ]
+    },
+    "droite": {
+     "titre": "Masse",
+     "lignes": [
+      "elle reste la même"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace. Un litre de plus, incroyable !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 L d'eau",
+     "environ 11 L de glace"
     ]
    }
   },
   {
-   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace. La glace prend donc un peu plus de place que l'eau.",
+   "texte": "Alors, jamais de bouteille pleine ni de bouteille en verre au congélateur : elle pourrait se casser !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Pas de bouteille pleine",
+     "Pas de bouteille en verre"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Expérience réussie, Ibrahim !"
  },
  "carte": 511,
  "pays": "uy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-03"
 }

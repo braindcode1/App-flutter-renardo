@@ -7,10 +7,18 @@
  "eleve": "kenji",
  "titre": "Palaos",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Palaos !",
+ "accroche": "Un pays qui protège les requins !",
  "pages": [
   {
-   "texte": "Capitale : Ngerulmud. On y parle : paluan, anglais.",
+   "texte": "Mettez vos palmes, on part en Océanie, aux Palaos ! La capitale s'appelle Ngerulmud.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-pw.webp",
+    "legende": "Ngerulmud"
+   }
+  },
+  {
+   "texte": "Ces îles ont eu une idée formidable : créer le premier sanctuaire de requins !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-pw.webp",
@@ -18,31 +26,42 @@
    }
   },
   {
-   "texte": "Elles ont créé le premier sanctuaire de requins.",
+   "texte": "On y parle paluan et anglais. À table, il y a du poisson et du taro.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Ngerulmud",
-     "Océanie"
+     "paluan",
+     "anglais",
+     "poisson",
+     "taro"
     ]
    }
   },
   {
-   "texte": "À table ! Poisson et taro.",
+   "texte": "Environ 22 000 personnes y vivent. Le plus haut sommet mesure 242 mètres.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Poisson et taro"
-    ]
+    "type": "liste",
+    "lignes": [
+     "22 000 habitants",
+     "459 km²",
+     "sommet : 242 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, quel animal aimeriez-vous protéger ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel animal protéger ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Belle plongée, Kenji !"
  },
  "carte": 386,
  "pays": "pw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-23"
 }

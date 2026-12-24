@@ -7,51 +7,70 @@
  "eleve": "priya",
  "titre": "Le canon : chanter à plusieurs",
  "badge": "Priya présente son cours",
- "accroche": "Le canon : chanter à plusieurs",
+ "accroche": "« Frère Jacques » cache une règle secrète !",
  "pages": [
   {
-   "texte": "Un canon est une façon de chanter à plusieurs.",
+   "texte": "Vous connaissez « Frère Jacques » ? On peut le chanter à quatre groupes… sans partir ensemble !",
    "dessin": {
-    "type": "image",
-    "src": 610
+    "type": "image"
    }
   },
   {
-   "texte": "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
+   "texte": "C'est un canon : tout le monde chante la même mélodie, mais chacun commence à son tour.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "la même mélodie",
-     "un peu après"
+    "type": "etapes",
+    "lignes": [
+     "Groupe 1",
+     "Groupe 2",
+     "Groupe 3",
+     "Groupe 4"
     ]
    }
   },
   {
-   "texte": "Les phrases se superposent et sonnent bien ensemble.",
+   "texte": "D'abord, on l'apprend à l'unisson : tous la même chose, au même moment.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À l'unisson",
+     "lignes": [
+      "tous ensemble"
+     ]
+    },
+    "droite": {
+     "titre": "En canon",
+     "lignes": [
+      "chacun à son tour"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ensuite, chacun tient sa partie. J'écoute les autres sans me laisser entraîner. Pas facile !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "J'écoute les autres",
+     "Je tiens ma partie",
+     "Je garde la pulsation"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Canon vient d'un mot grec qui veut dire « règle ». La règle, c'est d'imiter la première voix ! On essaie ?",
    "dessin": {
     "type": "mot",
-    "mot": "superposent",
-    "src": 610,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "règle"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une belle voix pour ce canon, Priya !"
  },
  "carte": 610,
  "pays": "tn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-26"
 }

@@ -7,53 +7,53 @@
  "eleve": "jade",
  "titre": "Les angles du triangle",
  "badge": "Jade présente son cours",
- "accroche": "Les angles du triangle",
+ "accroche": "Déchirez un triangle : une surprise vous attend !",
  "pages": [
   {
-   "texte": "Dessine un triangle, découpe-le, puis déchire ses trois coins.",
+   "texte": "Je découpe un triangle et je déchire ses trois coins. Je les colle côte à côte… une ligne droite !",
    "dessin": {
-    "type": "image",
-    "src": 469
+    "type": "image"
    }
   },
   {
-   "texte": "Place-les côte à côte, pointe contre pointe : ils forment un angle plat, comme une ligne droite.",
+   "texte": "Cette ligne droite, c'est un angle plat : 180 degrés. Et ça marche avec tous les triangles !",
    "dessin": {
     "type": "mot",
-    "mot": "angle plat",
-    "src": 469,
-    "zoom": [
-     70,
-     45
+    "mot": "180°"
+   }
+  },
+  {
+   "texte": "Alors, si deux angles mesurent 70 et 60 degrés, je trouve le troisième sans le mesurer : 50 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "70 + 60 = 130",
+     "180 - 130 = 50"
     ]
    }
   },
   {
-   "texte": "Un angle plat mesure 180°. Dans tous les triangles, la somme des trois angles est 180°.",
+   "texte": "Dans un triangle équilatéral, les trois angles sont égaux. Chacun mesure donc 60 degrés.",
    "dessin": {
-    "type": "mot",
-    "mot": "angle plat",
-    "src": 469,
-    "zoom": [
-     30,
-     45
+    "type": "calcul",
+    "etapes": [
+     "180 ÷ 3 = 60"
     ]
    }
   },
   {
-   "texte": "Un triangle ne peut pas avoir deux angles droits : 90 + 90 = 180, il ne resterait plus rien pour le troisième angle !",
+   "texte": "Un triangle avec deux angles droits ? Impossible : il ne resterait rien pour le troisième !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "90 + 90 = 180, et le troisième ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Sous tous les angles, bravo Jade !"
  },
  "carte": 469,
  "pays": "bo",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-12"
 }

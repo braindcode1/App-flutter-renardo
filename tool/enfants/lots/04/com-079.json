@@ -7,41 +7,52 @@
  "eleve": "samuel",
  "titre": "Le petit train à vapeur",
  "badge": "Mon jeu préféré",
- "accroche": "Une locomotive et ses wagons",
+ "accroche": "Qui fait avancer la locomotive à vapeur ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le petit train à vapeur !",
+   "texte": "Tchou tchou ! Une locomotive attend, mais il n'y a pas de rails. Elle a besoin de nous !",
    "dessin": {
     "type": "question",
-    "texte": "Une locomotive et ses wagons"
+    "texte": "Où sont passés les rails ?"
    }
   },
   {
-   "texte": "Une locomotive et ses wagons. On y joue dès 10 ans !",
+   "texte": "Je pose les rails morceau par morceau, jusqu'à la gare bleue. Puis je regarde rouler mon train !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le petit train à vapeur",
-     "Dès 10 ans"
-    ],
-    "puces": true
+     "Je pose un rail",
+     "Encore un autre",
+     "La gare bleue",
+     "Le train roule !"
+    ]
+   }
+  },
+  {
+   "texte": "À chaque gare, je réponds à une question sur le XIXe siècle, le temps du charbon et de la vapeur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le charbon",
+     "la vapeur",
+     "la gare"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En voiture, tout le monde !",
   "titre": "Le petit train à vapeur",
-  "texte": "Une locomotive et ses wagons",
+  "texte": "Pose les rails jusqu'à la gare bleue.",
   "kit": "train",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Terminus, Samuel ! Bien joué !"
  },
  "carte": 98,
  "pays": "ge",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-20"
 }

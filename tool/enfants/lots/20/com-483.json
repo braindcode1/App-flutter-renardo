@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Algérie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Algérie !",
+ "accroche": "Des peintures de 8 000 ans ? Où ça ?",
  "pages": [
   {
-   "texte": "Capitale : Alger. On y parle : arabe, tamazight.",
+   "texte": "Direction l'Algérie, en Afrique ! Ce pays est immense : 4,3 fois la France.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-dz.webp",
@@ -18,31 +18,47 @@
    }
   },
   {
-   "texte": "Des peintures de 8 000 ans ornent le Tassili.",
+   "texte": "La capitale s'appelle Alger. Dans le pays, on parle arabe et tamazight.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-dz.webp",
+    "legende": "Alger"
+   }
+  },
+  {
+   "texte": "Dans le Tassili, il y a des peintures vieilles de 8 000 ans. Quels artistes !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le Tassili",
+     "des peintures de 8 000 ans"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et pour prendre de la hauteur, il y a le mont Tahat : 3 003 m !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Alger",
-     "Afrique"
+     "Tahat",
+     "3 003 m"
     ]
    }
   },
   {
-   "texte": "À table ! Couscous.",
+   "texte": "Après la visite, on partage un bon couscous. Qui se met à table ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Couscous"
-    ]
+    "type": "question",
+    "texte": "Qui veut du couscous ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un exposé géant, merci Kenji !"
  },
  "carte": 302,
  "pays": "dz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-27"
 }

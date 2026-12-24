@@ -7,52 +7,80 @@
  "eleve": "noe",
  "titre": "Décrire quelqu'un : alto, bajo, simpático",
  "badge": "Noé présente son cours",
- "accroche": "Décrire quelqu'un : alto, bajo, simpático",
+ "accroche": "Attention : en espagnol, largo ne veut pas dire large !",
  "pages": [
   {
-   "texte": "Pour décrire quelqu'un, on utilise es (èss) : « il est » ou « elle est ».",
+   "texte": "¡Hola! Je vais vous décrire des animaux en espagnol. El oso es alto : l'ours est grand.",
    "dessin": {
-    "type": "image",
-    "src": 196
+    "type": "image"
    }
   },
   {
-   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand. La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
+   "texte": "Pour un féminin, le -o devient souvent -a : alto, alta ; bajo, baja. La tortuga es baja, la tortue est petite.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "es",
-     "El oso es alto",
-     "La tortuga es baja"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Masculin",
+     "lignes": [
+      "alto",
+      "bajo",
+      "simpático"
+     ]
+    },
+    "droite": {
+     "titre": "Féminin",
+     "lignes": [
+      "alta",
+      "baja",
+      "simpática"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Les adjectifs en -o changent au féminin : alto → alta, bajo → baja, simpático → simpática (sim-pa-ti-co), sympathique, gentil.",
+   "texte": "Pour les cheveux et les yeux, je dis tiene. Tiene los ojos azules : il ou elle a les yeux bleus.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "-o",
-     "alto → alta",
-     "bajo → baja",
-     "simpático → simpática"
-    ]
+    "type": "liste",
+    "lignes": [
+     "es → il est, elle est",
+     "tiene → il a, elle a"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "En espagnol, largo veut dire long, et non large : c'est un faux ami.",
+   "texte": "Et voici le piège : largo veut dire long, pas large ! C'est un faux ami.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Largo",
+     "lignes": [
+      "long"
+     ]
+    },
+    "droite": {
+     "titre": "Large",
+     "lignes": [
+      "autre chose !"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Maintenant, qui veut décrire son voisin ou sa voisine en espagnol ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "¿Alto, bajo o simpático?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Muy simpático, Noé !"
  },
  "carte": 196,
  "pays": "sr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-20"
 }

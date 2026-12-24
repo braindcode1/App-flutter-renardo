@@ -7,41 +7,66 @@
  "eleve": "zoe",
  "titre": "Solide, liquide ou gaz ?",
  "badge": "Mon jeu préféré",
- "accroche": "Trois boîtes, trois états",
+ "accroche": "Le vent, on le range dans quelle boîte ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Solide, liquide ou gaz ? !",
+   "texte": "Comment ranger le vent dans un bocal ? C'est un gaz ! Dans ce jeu, j'ai trois bocaux.",
    "dessin": {
-    "type": "question",
-    "texte": "Trois boîtes, trois états"
+    "type": "mots",
+    "mots": [
+     "Solide",
+     "Liquide",
+     "Gaz"
+    ]
    }
   },
   {
-   "texte": "Trois boîtes, trois états. On y joue dès 6 ans !",
+   "texte": "Un objet apparaît, et je choisis son bocal. Un glaçon ? Solide ! Du lait ? Liquide !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Solide",
+     "lignes": [
+      "un glaçon",
+      "une pierre"
+     ]
+    },
+    "droite": {
+     "titre": "Liquide",
+     "lignes": [
+      "le lait",
+      "la pluie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'apprends les trois états. Même l'air qu'on ne voit pas a son bocal : c'est un gaz !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Solide, liquide ou gaz ?",
-     "Dès 6 ans"
+     "Solide : une cuillère",
+     "Liquide : l'huile",
+     "Gaz : l'air, le vent"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez remplir les bocaux avec moi !",
   "titre": "Solide, liquide ou gaz ?",
-  "texte": "Trois boîtes, trois états",
+  "texte": "Solide, liquide ou gaz ? Je choisis.",
   "kit": "trois-etats",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tout est bien rangé, Zoé !"
  },
  "carte": 133,
  "pays": "jo",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-10"
 }

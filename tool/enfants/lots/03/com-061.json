@@ -7,52 +7,74 @@
  "eleve": "adam",
  "titre": "Les capitales",
  "badge": "Adam présente son cours",
- "accroche": "Les capitales",
+ "accroche": "La capitale, c'est toujours la plus grande ville ?",
  "pages": [
   {
-   "texte": "La capitale d'un pays est la ville où se trouvent son gouvernement et son parlement. La capitale de la France est Paris.",
+   "texte": "Dans la capitale d'un pays, on trouve son gouvernement et son parlement. En France, c'est Paris !",
    "dessin": {
-    "type": "image",
-    "src": 40
+    "type": "image"
    }
   },
   {
-   "texte": "Celle de l'Espagne est Madrid, celle de l'Italie est Rome, celle de l'Allemagne est Berlin, celle de la Belgique est Bruxelles, celle du Royaume-Uni est Londres.",
+   "texte": "Madrid pour l'Espagne, Rome pour l'Italie, Berlin pour l'Allemagne, Bruxelles pour la Belgique.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Madrid",
-     "Rome",
-     "Berlin",
-     "Bruxelles",
-     "Londres"
+    "type": "liste",
+    "lignes": [
+     "Espagne : Madrid",
+     "Italie : Rome",
+     "Allemagne : Berlin",
+     "Belgique : Bruxelles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention au piège ! La capitale de l'Australie n'est pas Sydney, mais Canberra.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le piège",
+     "lignes": [
+      "Sydney",
+      "New York",
+      "Zurich"
+     ]
+    },
+    "droite": {
+     "titre": "La capitale",
+     "lignes": [
+      "Canberra",
+      "Washington",
+      "Berne"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au Brésil, on a construit une ville exprès pour devenir la capitale : Brasilia, inaugurée en 1960 !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On la construit",
+     "Inaugurée en 1960",
+     "Capitale du Brésil"
     ]
    }
   },
   {
-   "texte": "La capitale n'est pas toujours la plus grande ville du pays : la capitale de la Suisse est Berne et non Zurich.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "capitale",
-     "Berne"
-    ]
-   }
-  },
-  {
-   "texte": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale. Elle a été inaugurée en 1960.",
+   "texte": "À vous de jouer : quelle est la capitale du Royaume-Uni ? Londres, bravo !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "La capitale du Royaume-Uni ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé capital, Adam !"
  },
  "carte": 40,
  "pays": "tn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-02"
 }

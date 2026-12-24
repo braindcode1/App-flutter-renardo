@@ -7,41 +7,51 @@
  "eleve": "zoe",
  "titre": "La granja de papel",
  "badge": "Mon jeu préféré",
- "accroche": "Les animaux de la ferme",
+ "accroche": "« La vaca », ça fait meuh en espagnol ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La granja de papel !",
+   "texte": "Bienvenue dans ma ferme de papier ! Ici, les animaux ont tous un nom espagnol.",
    "dessin": {
-    "type": "question",
-    "texte": "Les animaux de la ferme"
+    "type": "image",
+    "src": "assets/kits/perso-vache.webp",
+    "legende": "la vaca"
    }
   },
   {
-   "texte": "Les animaux de la ferme. On y joue dès 7 ans !",
+   "texte": "Un animal arrive. Je choisis son nom parmi trois boutons. Un mouton ? C'est la oveja !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/kits/perso-mouton.webp",
+    "legende": "la oveja"
+   }
+  },
+  {
+   "texte": "J'apprends aussi el cerdo, le cochon, el caballo, le cheval, et la gallina, la poule.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La granja de papel",
-     "Dès 7 ans"
+     "el cerdo : le cochon",
+     "el caballo : le cheval",
+     "la gallina : la poule",
+     "el pato : le canard"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez à la ferme avec moi !",
   "titre": "La granja de papel",
-  "texte": "Les animaux de la ferme",
+  "texte": "Je trouve le nom de l'animal en espagnol.",
   "kit": "granja-espanol",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Une ferme bien rangée, Zoé !"
  },
  "carte": 620,
  "pays": "vc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-26"
 }

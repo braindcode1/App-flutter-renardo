@@ -7,54 +7,65 @@
  "eleve": "chloe",
  "titre": "Déduire avec des indices",
  "badge": "Chloé présente son cours",
- "accroche": "Déduire avec des indices",
+ "accroche": "Qui a mangé la noisette ? Menons l'enquête !",
  "pages": [
   {
-   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil. Il y a une carotte, une pomme et une noisette, une pour chacun.",
-   "dessin": {
-    "type": "image",
-    "src": 349
-   }
-  },
-  {
-   "texte": "Indice 1 : « Le lapin mange la carotte. » Indice 2 : « L'écureuil ne mange pas la pomme. » On fait un tableau et on barre les cases impossibles.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lapin",
-     "écureuil",
-     "tableau",
-     "barre",
-     "pomme"
-    ]
-   }
-  },
-  {
-   "texte": "La carotte est au lapin. Il reste la pomme et la noisette. L'écureuil ne mange pas la pomme : il mange donc la noisette.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lapin",
-     "écureuil",
-     "noisette",
-     "pomme"
-    ]
-   }
-  },
-  {
-   "texte": "L'écureuil roux cache des noisettes pour l'hiver et en oublie certaines : elles peuvent devenir de nouveaux arbres.",
+   "texte": "Un lapin, un hérisson et un écureuil goûtent. Une carotte, une pomme, une noisette : qui mange quoi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui mange quoi ?"
+   }
+  },
+  {
+   "texte": "Indice un : le lapin mange la carotte. Indice deux : l'écureuil ne mange pas la pomme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Lapin : la carotte",
+     "Écureuil : pas la pomme"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il reste la pomme et la noisette. L'écureuil ne veut pas la pomme, donc il mange la noisette !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis les indices",
+     "Je barre l'impossible",
+     "Il reste une réponse"
+    ]
+   }
+  },
+  {
+   "texte": "Et le hérisson ? Il ne reste que la pomme : elle est pour lui. On a trouvé sans deviner !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin : carotte",
+     "écureuil : noisette",
+     "hérisson : pomme"
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil roux cache des noisettes et en oublie certaines. Elles peuvent devenir des arbres !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Noisette cachée",
+     "Noisette oubliée",
+     "Un nouvel arbre"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Affaire résolue, Chloé !"
  },
  "carte": 349,
  "pays": "no",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-02"
 }

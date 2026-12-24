@@ -7,51 +7,60 @@
  "eleve": "emma",
  "titre": "La pulsation",
  "badge": "Emma présente son cours",
- "accroche": "La pulsation",
+ "accroche": "Pourquoi ton pied tape-t-il tout seul ?",
  "pages": [
   {
-   "texte": "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul.",
+   "texte": "J'écoute une chanson, et mon pied tape tout seul ! En fait, il suit la pulsation.",
    "dessin": {
-    "type": "image",
-    "src": 596
+    "type": "image"
    }
   },
   {
-   "texte": "Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
+   "texte": "C'est un battement régulier, comme le « tic » et le « tac » d'une horloge.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pulsation",
-     "régulier"
+     "tic",
+     "tac",
+     "tic",
+     "tac"
     ]
    }
   },
   {
-   "texte": "Pour la trouver, écoute d'abord, puis balance-toi, marche ou tape sur tes genoux.",
+   "texte": "Pour la trouver, j'écoute, puis je marche ou je tape sur mes genoux. Mais sans accélérer !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je me balance",
+     "Je tape sur mes genoux"
+    ]
+   }
+  },
+  {
+   "texte": "Les musiciens s'entraînent avec un métronome. Il fait « toc, toc, toc » sans se tromper !",
    "dessin": {
     "type": "mot",
-    "mot": "balance-toi",
-    "src": 596,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "le métronome"
    }
   },
   {
-   "texte": "Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir.",
+   "texte": "Le métronome à balancier date de 1815, et Beethoven a été l'un des premiers à s'en servir.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "1815",
+     "Beethoven"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Emma, tu as le rythme !"
  },
  "carte": 596,
  "pays": "tl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-14"
 }

@@ -7,50 +7,70 @@
  "eleve": "kenji",
  "titre": "De la fleur au fruit",
  "badge": "Kenji présente son cours",
- "accroche": "De la fleur au fruit",
+ "accroche": "La cerise était une fleur : vous le saviez ?",
  "pages": [
   {
-   "texte": "Regarde une fleur de cerisier. Autour, les pétales attirent les insectes.",
+   "texte": "Avant d'être une cerise, c'était une fleur ! Je vous raconte comment elle se transforme.",
    "dessin": {
-    "type": "image",
-    "src": 507
+    "type": "image"
    }
   },
   {
-   "texte": "À l'intérieur, les étamines portent le pollen, une poudre souvent jaune.",
+   "texte": "Dans la fleur, les étamines portent le pollen. Au centre, le pistil contient des ovules.",
    "dessin": {
     "type": "mots",
     "mots": [
+     "pétales",
      "étamines",
-     "pollen"
+     "pistil"
     ]
    }
   },
   {
-   "texte": "Au centre se trouve le pistil : son ovaire contient des ovules.",
+   "texte": "L'abeille vient boire le nectar et du pollen colle à ses poils. Elle en dépose sur une autre fleur : c'est la pollinisation !",
+   "dessin": {
+    "type": "mot",
+    "mot": "pollinisation"
+   }
+  },
+  {
+   "texte": "Ensuite, les pétales tombent. L'ovule fécondé devient une graine, et l'ovaire devient le fruit.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans la fleur",
+     "lignes": [
+      "ovule fécondé",
+      "ovaire"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "graine",
+      "fruit"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Le plus drôle : pour les scientifiques, la tomate et la courgette sont des fruits, car elles contiennent des graines !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pistil",
-     "ovaire",
-     "ovules"
+     "tomate",
+     "courgette",
+     "concombre"
     ]
-   }
-  },
-  {
-   "texte": "Pour les scientifiques, la tomate, la courgette et le concombre sont des fruits : ils viennent d'une fleur et contiennent des graines !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé qui porte ses fruits, Kenji !"
  },
  "carte": 507,
  "pays": "ht",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-25"
 }

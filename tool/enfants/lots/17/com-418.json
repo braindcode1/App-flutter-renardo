@@ -7,52 +7,62 @@
  "eleve": "lucia",
  "titre": "Le chemin de l'école",
  "badge": "Lucía présente son cours",
- "accroche": "Le chemin de l'école",
+ "accroche": "Vous sauriez refaire le chemin de l'école sans GPS ?",
  "pages": [
   {
-   "texte": "Pour aller à l'école, tu fais un trajet : tu as un point de départ et un point d'arrivée.",
+   "texte": "Mon trajet a un point de départ, la maison, et un point d'arrivée : l'école !",
    "dessin": {
-    "type": "image",
-    "src": 298
+    "type": "etapes",
+    "lignes": [
+     "La maison",
+     "Le parc",
+     "Le passage piéton",
+     "L'école"
+    ]
    }
   },
   {
-   "texte": "Sur ce chemin, tu vois des repères : un grand arbre, une boulangerie, un parc, une fontaine.",
+   "texte": "Pour ne pas me perdre, j'utilise des repères : un grand arbre, une boulangerie, une fontaine.",
    "dessin": {
     "type": "mots",
     "mots": [
      "un grand arbre",
      "une boulangerie",
-     "un parc",
      "une fontaine"
     ]
    }
   },
   {
-   "texte": "Les repères t'aident à ne pas te perdre. On peut raconter le trajet dans l'ordre.",
+   "texte": "Je peux aussi dessiner mon chemin sur un plan, avec une flèche du départ à l'arrivée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "trajet",
-     "repères",
-     "ordre"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour traverser, j'attends le bonhomme vert. Puis je regarde à gauche, à droite et encore à gauche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Bonhomme vert",
+     "À gauche",
+     "À droite",
+     "Encore à gauche"
     ]
    }
   },
   {
-   "texte": "Au Royaume-Uni, on appelle le passage piéton « zebra crossing », le passage zèbre, à cause de ses bandes blanches.",
+   "texte": "Au Royaume-Uni, le passage piéton s'appelle le passage zèbre ! Vous devinez pourquoi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Pourquoi un zèbre ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Impossible de se perdre avec toi !"
  },
  "carte": 298,
  "pays": "ca",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-22"
 }

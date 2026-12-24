@@ -7,41 +7,73 @@
  "eleve": "zoe",
  "titre": "Mon petit échiquier",
  "badge": "Mon jeu préféré",
- "accroche": "Les pièces et leurs chemins",
+ "accroche": "Un cavalier qui saute en L ? Regardez bien !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mon petit échiquier !",
+   "texte": "Sur l'échiquier, chaque pièce a son chemin. Mais le cavalier, lui, fait des sauts en L !",
    "dessin": {
-    "type": "question",
-    "texte": "Les pièces et leurs chemins"
+    "type": "mots",
+    "mots": [
+     "saut en L"
+    ]
    }
   },
   {
-   "texte": "Les pièces et leurs chemins. On y joue dès 7 ans !",
+   "texte": "Je touche une case orange, et hop, il saute ! Mon but : ramasser toutes les étoiles.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une case orange",
+     "Le cavalier saute",
+     "Une étoile de plus"
+    ]
+   }
+  },
+  {
+   "texte": "Le vrai défi, c'est de faire le moins de sauts possible. Alors, je réfléchis avant de bouger.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je fonce",
+     "lignes": [
+      "trop de sauts"
+     ]
+    },
+    "droite": {
+     "titre": "Je réfléchis",
+     "lignes": [
+      "moins de sauts"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Après, je découvre toute l'équipe : le roi, la dame, la tour, le fou et les pions !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Mon petit échiquier",
-     "Dès 7 ans"
+     "le roi et la dame",
+     "la tour et le fou",
+     "le cavalier et le pion"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En selle, on saute !",
   "titre": "Mon petit échiquier",
-  "texte": "Les pièces et leurs chemins",
+  "texte": "Ramassez les étoiles en peu de sauts",
   "kit": "chemin-cavalier",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Au galop, Zoé, c'était super !"
  },
  "carte": 56,
  "pays": "tr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-18"
 }

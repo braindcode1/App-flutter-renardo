@@ -7,51 +7,69 @@
  "eleve": "malik",
  "titre": "Le circuit en symboles",
  "badge": "Malik présente son cours",
- "accroche": "Le circuit en symboles",
+ "accroche": "Un dessin que même un élève japonais peut lire ?",
  "pages": [
   {
-   "texte": "Pour dessiner un circuit, on utilise des symboles identiques partout : c'est un schéma normalisé.",
+   "texte": "Un rond avec une croix, qu'est-ce que c'est ? Une lampe ! Pour dessiner un circuit, on utilise des symboles.",
    "dessin": {
-    "type": "image",
-    "src": 550
+    "type": "image"
    }
   },
   {
-   "texte": "La pile : deux traits parallèles, un long pour la borne + et un court pour la borne −. La lampe : un rond avec une croix.",
+   "texte": "Le moteur, c'est un rond avec un M. La pile, c'est deux traits parallèles : un long pour le plus, un court pour le moins.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Lampe : un rond, une croix",
+     "Moteur : un rond, un M",
+     "Pile : un trait long, un court"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La lampe et le moteur transforment l'énergie électrique : l'une en lumière, l'autre en mouvement.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lampe",
+     "lignes": [
+      "donne de la lumière"
+     ]
+    },
+    "droite": {
+     "titre": "Moteur",
+     "lignes": [
+      "donne du mouvement"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ces symboles sont les mêmes partout. En France ou au Japon, on lit le même schéma sans parler la même langue !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pile",
-     "long",
-     "court",
-     "lampe"
+     "France",
+     "Japon",
+     "même schéma"
     ]
    }
   },
   {
-   "texte": "Le moteur : un rond avec la lettre M. L'interrupteur : un trait qui se lève ou se ferme.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "moteur",
-     "interrupteur"
-    ]
-   }
-  },
-  {
-   "texte": "Grâce aux mêmes symboles, un élève français et une élève japonaise peuvent lire le même schéma sans parler la même langue.",
+   "texte": "Et si j'échange la lampe et l'interrupteur dans la boucle ? Tout marche pareil !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "L'ordre change-t-il quelque chose ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Le courant passe, bravo Malik !"
  },
  "carte": 550,
  "pays": "gy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-29"
 }

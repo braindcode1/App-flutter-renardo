@@ -7,53 +7,56 @@
  "eleve": "hugo",
  "titre": "Le temps des trains et des usines",
  "badge": "Hugo présente son cours",
- "accroche": "Le temps des trains et des usines",
+ "accroche": "Et si un train à vapeur changeait tout un pays ?",
  "pages": [
   {
-   "texte": "Au XIXe siècle, la machine à vapeur, qui fonctionne au charbon, change tout.",
+   "texte": "Tchou tchou ! Au XIXe siècle, la machine à vapeur fonctionne au charbon, et elle change tout !",
    "dessin": {
-    "type": "image",
-    "src": 64
+    "type": "image"
    }
   },
   {
-   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes. On construit de grandes usines.",
+   "texte": "Le chemin de fer relie les villes, et on construit de grandes usines.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Stephenson",
-     "locomotive",
+     "charbon",
      "chemin de fer",
      "usines"
     ]
    }
   },
   {
-   "texte": "Les ouvriers et les ouvrières, et même des enfants, travaillent très dur et très longtemps dans les usines et les mines.",
+   "texte": "Les ouvriers, les ouvrières et même des enfants travaillent très longtemps. Ils se battent pour de meilleures conditions.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "usines",
-     "ouvriers",
-     "ouvrières",
-     "mines"
+    "type": "etapes",
+    "lignes": [
+     "Un travail très dur",
+     "La grève autorisée",
+     "Puis les syndicats"
     ]
    }
   },
   {
-   "texte": "En 1885, Pasteur a sauvé un petit garçon, Joseph Meister, mordu par un chien enragé, grâce à son vaccin.",
+   "texte": "La médecine avance aussi. En 1885, grâce à son vaccin contre la rage, Pasteur sauve un petit garçon, Joseph Meister !",
+   "dessin": {
+    "type": "mot",
+    "mot": "1885 : Pasteur"
+   }
+  },
+  {
+   "texte": "Pourtant, la France reste surtout rurale. Et vous, auriez-vous aimé voyager dans un train à vapeur ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Un voyage en train à vapeur ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "En voiture pour la réussite, Hugo !"
  },
  "carte": 64,
  "pays": "sv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-13"
 }

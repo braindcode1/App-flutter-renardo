@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "Mr Wolf's clock",
  "badge": "Mon jeu préféré",
- "accroche": "What's the time?",
+ "accroche": "What's the time, Mr Wolf ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mr Wolf's clock !",
+   "texte": "Le loup me parle en anglais ! Il dit une heure, et je dois trouver la bonne horloge.",
    "dessin": {
     "type": "question",
     "texte": "What's the time?"
    }
   },
   {
-   "texte": "What's the time? On y joue dès 8 ans !",
+   "texte": "S'il dit « It's 8 o'clock », je touche l'horloge qui montre 8 heures. Et Riko avance d'un pas !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute l'heure",
+     "Je touche l'horloge",
+     "Riko avance"
+    ]
+   }
+  },
+  {
+   "texte": "J'apprends aussi ma journée en anglais : à 7 heures, « I wake up », je me réveille !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Mr Wolf's clock",
-     "Dès 8 ans"
+     "7 o'clock : I wake up",
+     "8 o'clock : I have breakfast",
+     "9 o'clock : I go to school"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Listen to Mr Wolf !",
   "titre": "Mr Wolf's clock",
-  "texte": "What's the time?",
+  "texte": "Touchez l'horloge qui montre la bonne heure",
   "kit": "wolf-time",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Well done, Lucía !"
  },
  "carte": 84,
  "pays": "lk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-12"
 }

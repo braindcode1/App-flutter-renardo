@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Allemagne",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Allemagne !",
+ "accroche": "Où sont nés Beethoven et les frères Grimm ?",
  "pages": [
   {
-   "texte": "Capitale : Berlin. On y parle : allemand.",
+   "texte": "Vous aimez les contes et la musique ? Alors, venez en Allemagne ! Bach, Beethoven et les frères Grimm y sont nés.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-de.webp",
@@ -18,31 +18,56 @@
    }
   },
   {
-   "texte": "Bach, Beethoven et les frères Grimm y sont nés.",
+   "texte": "Sa capitale, c'est Berlin. On y parle allemand et on paie en euros, comme chez nous.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-de.webp",
+    "legende": "Berlin"
+   }
+  },
+  {
+   "texte": "Après la guerre, le pays a été coupé en deux. Il est réuni depuis 1990 !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "coupé en deux"
+     ]
+    },
+    "droite": {
+     "titre": "Depuis 1990",
+     "lignes": [
+      "réuni"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "L'Allemagne a neuf pays voisins, dont la France ! Son sommet, la Zugspitze, monte à 2 962 mètres.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Berlin",
-     "Europe"
+     "9 voisins",
+     "Zugspitze",
+     "2 962 m"
     ]
    }
   },
   {
-   "texte": "À table ! Bretzels et saucisses.",
+   "texte": "Et pour le goûter ? Un bon bretzel ! Il y a aussi des saucisses. Vous prenez quoi ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Bretzels et saucisses"
-    ]
+    "type": "question",
+    "texte": "Bretzel ou saucisse ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage bien raconté, Kenji !"
  },
  "carte": 456,
  "pays": "de",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-09"
 }

@@ -7,52 +7,64 @@
  "eleve": "leo",
  "titre": "La poésie : jouer avec les sons et les mots",
  "badge": "Léo présente son cours",
- "accroche": "La poésie : jouer avec les sons et les mots",
+ "accroche": "Peut-on faire de la musique avec des mots ?",
  "pages": [
   {
-   "texte": "Un poème est souvent écrit en vers. Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
+   "texte": "« Il pleure dans mon cœur / Comme il pleut sur la ville. » Écoutez : on dirait de la musique !",
    "dessin": {
-    "type": "image",
-    "src": 433
+    "type": "image"
    }
   },
   {
-   "texte": "Le rythme vient du nombre de syllabes. Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ».",
+   "texte": "Ces deux lignes de Verlaine sont des vers. Chacun a six syllabes, c'est ce qui donne le rythme.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "vers",
-     "rythme",
-     "syllabes"
+     "il",
+     "pleu",
+     "re",
+     "dans",
+     "mon",
+     "cœur"
     ]
    }
   },
   {
-   "texte": "Chacun a six syllabes. Le e compte devant une consonne (pleu-re-dans), mais pas devant une voyelle ni à la fin du vers (ville).",
+   "texte": "Un groupe de vers s'appelle une strophe. Avec quatre vers, c'est un quatrain !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vers",
-     "syllabes",
-     "six syllabes",
-     "re"
+    "type": "etapes",
+    "lignes": [
+     "Un vers",
+     "4 vers",
+     "Un quatrain"
     ]
    }
   },
   {
-   "texte": "Un vers de douze syllabes s'appelle un alexandrin. Un sonnet est un poème de quatorze vers.",
+   "texte": "Et les rimes ? Elles peuvent être plates, croisées ou embrassées. Oui, embrassées !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plates : AABB",
+     "Croisées : ABAB",
+     "Embrassées : ABBA"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais certains poèmes n'ont aucune rime : ce sont des vers libres. À vos plumes !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel mot rime avec « école » ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Léo, tu as l'âme d'un poète !"
  },
  "carte": 433,
  "pays": "fm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-17"
 }

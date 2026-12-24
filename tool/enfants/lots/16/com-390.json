@@ -7,52 +7,67 @@
  "eleve": "fatou",
  "titre": "Coopérer pour réussir",
  "badge": "Fatou présente son cours",
- "accroche": "Coopérer pour réussir",
+ "accroche": "Un pont fait… de fourmis ?",
  "pages": [
   {
-   "texte": "Coopérer, c'est travailler ensemble vers un but commun.",
-   "dessin": {
-    "type": "image",
-    "src": 247
-   }
-  },
-  {
-   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit, le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
-   "dessin": {
-    "type": "mot",
-    "mot": "rôle",
-    "src": 247,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Pour bien coopérer, on écoute les idées des autres, on partage le matériel et on accepte les erreurs de chacun.",
+   "texte": "Certaines fourmis s'accrochent les unes aux autres. Elles forment un pont vivant pour traverser un trou !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Coopérer",
-     "écoute",
-     "partage"
+     "un pont vivant"
     ]
    }
   },
   {
-   "texte": "Certaines fourmis s'accrochent les unes aux autres pour former des ponts vivants et traverser un trou ensemble.",
+   "texte": "Nous aussi, on peut coopérer : travailler ensemble vers un but commun.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans un groupe, chacun a son rôle : écrire, surveiller l'heure ou présenter le travail.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le secrétaire écrit",
+     "le gardien du temps surveille",
+     "le porte-parole présente"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais attention : aider, ce n'est pas faire à la place de l'autre. C'est lui expliquer !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aider",
+     "lignes": [
+      "expliquer"
+     ]
+    },
+    "droite": {
+     "titre": "Ce n'est pas ça",
+     "lignes": [
+      "faire à sa place"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et quand le groupe réussit, tout le monde réussit ! On essaie ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "tous ensemble"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ensemble, on applaudit Fatou !"
  },
  "carte": 247,
  "pays": "si",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-25"
 }

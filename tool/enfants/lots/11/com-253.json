@@ -7,53 +7,90 @@
  "eleve": "emma",
  "titre": "What are you doing ?",
  "badge": "Emma présente son cours",
- "accroche": "What are you doing ?",
+ "accroche": "What are you doing? Je vous fais une démonstration !",
  "pages": [
   {
-   "texte": "Pour dire ce qui se passe en ce moment, il faut deux morceaux : le verbe be (am, is, are) et un verbe avec -ing.",
+   "texte": "I am reading! Ça veut dire : je suis en train de lire. Avec -ing, je raconte ce qui se passe maintenant.",
    "dessin": {
-    "type": "image",
-    "src": 478
+    "type": "image"
    }
   },
   {
-   "texte": "I am reading. (je suis en train de lire). She is playing. (elle joue). They are running. (ils courent).",
+   "texte": "La recette est simple : je prends am, is ou are, puis un verbe avec -ing. She is playing!",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "am",
-     "is",
-     "are",
-     "I am reading",
-     "She is playing",
-     "They are running"
+    "type": "calcul",
+    "etapes": [
+     "be + verbe + ing",
+     "she + is + playing"
     ]
    }
   },
   {
-   "texte": "La question : What are you doing? (qu'es-tu en train de faire ?).",
+   "texte": "Pour dire non, j'ajoute not : He is not sleeping. Il ne dort pas !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "are",
-     "What are you doing?"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "He is sleeping."
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "He is not sleeping."
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Nous disons parking et camping en français, mais en anglais, ces lieux s'appellent a car park et a campsite !",
+   "texte": "Attention : I play tennis on Monday, c'est une habitude. I'm playing tennis, c'est maintenant !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Habitude",
+     "lignes": [
+      "I play tennis",
+      "on Monday"
+     ]
+    },
+    "droite": {
+     "titre": "Maintenant",
+     "lignes": [
+      "I'm playing tennis"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le plus drôle : nos mots parking et camping se disent car park et campsite en anglais !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En français",
+     "lignes": [
+      "parking",
+      "camping"
+     ]
+    },
+    "droite": {
+     "titre": "En anglais",
+     "lignes": [
+      "a car park",
+      "a campsite"
+     ]
+    },
+    "signe": "→"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Well done, Emma!"
  },
  "carte": 478,
  "pays": "ps",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-10"
 }

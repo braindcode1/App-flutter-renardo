@@ -7,51 +7,66 @@
  "eleve": "priya",
  "titre": "Majeur ou mineur : l'humeur de la musique",
  "badge": "Priya présente son cours",
- "accroche": "Majeur ou mineur : l'humeur de la musique",
+ "accroche": "Une seule note peut-elle rendre une musique triste ?",
  "pages": [
   {
-   "texte": "Joue do-mi-sol : c'est un accord majeur.",
+   "texte": "Je joue do, mi, sol : ça sonne plutôt joyeux. Je baisse une seule note… et l'humeur change !",
    "dessin": {
-    "type": "image",
-    "src": 616
+    "type": "image"
    }
   },
   {
-   "texte": "Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
+   "texte": "Le mi devient mi bémol, la touche noire juste à sa gauche. L'accord majeur devient mineur !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mi bémol",
-     "mineur"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Majeur",
+     "lignes": [
+      "do - mi - sol"
+     ]
+    },
+    "droite": {
+     "titre": "Mineur",
+     "lignes": [
+      "do - mi bémol - sol"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Une seule note a baissé, et l'humeur change !",
+   "texte": "Souvent, on trouve le majeur joyeux et le mineur triste. Mais c'est une habitude, pas une loi !",
    "dessin": {
     "type": "mot",
-    "mot": "humeur",
-    "src": 616,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "mineur"
    }
   },
   {
-   "texte": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises.",
+   "texte": "Une musique mineure et rapide peut donner envie de danser ! Le tempo compte, et nos souvenirs aussi.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le tempo",
+     "les nuances",
+     "le timbre",
+     "nos souvenirs"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Deux personnes peuvent ressentir des choses différentes. Et toutes les deux ont raison !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et vous, que ressentez-vous ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu nous as fait vibrer, Priya !"
  },
  "carte": 616,
  "pays": "ao",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-02"
 }

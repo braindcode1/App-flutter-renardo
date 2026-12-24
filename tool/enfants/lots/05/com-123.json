@@ -7,52 +7,64 @@
  "eleve": "lina",
  "titre": "Les étoiles et les constellations",
  "badge": "Lina présente son cours",
- "accroche": "Les étoiles et les constellations",
+ "accroche": "Une casserole dans le ciel ?",
  "pages": [
   {
-   "texte": "Les étoiles sont d'énormes boules de gaz très chaudes, comme le Soleil.",
+   "texte": "La nuit, sept étoiles brillantes dessinent une casserole. Elles font partie de la Grande Ourse !",
    "dessin": {
-    "type": "image",
-    "src": 319
+    "type": "image"
    }
   },
   {
-   "texte": "Elles sont tellement loin qu'elles nous paraissent toutes petites, comme des points lumineux.",
+   "texte": "Une constellation, c'est un dessin qu'on imagine en reliant des étoiles.",
    "dessin": {
     "type": "mot",
-    "mot": "loin",
-    "src": 319,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "constellation"
    }
   },
   {
-   "texte": "Le jour, elles sont toujours là, mais la lumière du Soleil est trop forte pour qu'on les voie.",
+   "texte": "Une étoile, c'est une énorme boule de gaz très chaude. Elle paraît petite, car elle est très loin !",
    "dessin": {
-    "type": "image",
-    "src": 319,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "un petit point"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "une énorme boule",
+      "de gaz très chaude"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger », n'est pas une étoile : c'est une planète éclairée par le Soleil.",
+   "texte": "Et le jour ? Elles sont toujours là ! Mais la lumière du Soleil est trop forte pour qu'on les voie.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où sont les étoiles le jour ?"
+   }
+  },
+  {
+   "texte": "Il y a un piège : « l'étoile du Berger » n'est pas une étoile. C'est la planète Vénus !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoile du Berger",
+     "planète Vénus"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Des étoiles plein les yeux, Lina !"
  },
  "carte": 319,
  "pays": "co",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-03"
 }

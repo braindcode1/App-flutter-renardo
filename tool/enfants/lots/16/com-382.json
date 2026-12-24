@@ -7,53 +7,68 @@
  "eleve": "jade",
  "titre": "Les unités de mesure",
  "badge": "Jade présente son cours",
- "accroche": "Les unités de mesure",
+ "accroche": "Une fourmi pèse combien de tonnes ?",
  "pages": [
   {
-   "texte": "Les unités ont des préfixes qui disent combien elles valent : kilo veut dire mille, centi un centième, milli un millième.",
+   "texte": "Pour une fourmi, je compte en milligrammes. Pour un camion, je compte en tonnes !",
    "dessin": {
-    "type": "image",
-    "src": 166
+    "type": "compare",
+    "gauche": {
+     "titre": "Une fourmi",
+     "lignes": [
+      "en milligrammes"
+     ]
+    },
+    "droite": {
+     "titre": "Un camion",
+     "lignes": [
+      "en tonnes"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm. Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg.",
+   "texte": "Le secret est au début du mot : kilo veut dire mille, centi un centième, milli un millième.",
    "dessin": {
-    "type": "mot",
-    "mot": "1 000 mm",
-    "src": 166,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "kilo : mille",
+     "centi : un centième",
+     "milli : un millième"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Donc un kilomètre, c'est mille mètres. Et un kilogramme, c'est mille grammes. Logique !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 km = 1 000 m",
+     "1 kg = 1 000 g"
     ]
    }
   },
   {
-   "texte": "Contenances : 1 L = 100 cL = 1 000 mL, et 1 hL = 100 L.",
+   "texte": "Pour les liquides, c'est le litre : il y a cent centilitres dans un litre.",
    "dessin": {
-    "type": "mot",
-    "mot": "1 000 mL",
-    "src": 166,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Le préfixe « kilo » vient du grec et veut dire « mille ».",
+   "texte": "À vous : je mesure un crayon en kilomètres ou en centimètres ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Un crayon : en km ou en cm ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé fait sur mesure, Jade !"
  },
  "carte": 166,
  "pays": "nr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-17"
 }

@@ -7,41 +7,61 @@
  "eleve": "samuel",
  "titre": "Le chemin du robot",
  "badge": "Mon jeu préféré",
- "accroche": "Programme tes pas",
+ "accroche": "Le robot fait tout ce que tu écris… même les erreurs ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le chemin du robot !",
+   "texte": "Riko doit rejoindre l'étoile, mais des champignons sont sur le chemin. À moi de le guider !",
    "dessin": {
     "type": "question",
-    "texte": "Programme tes pas"
+    "texte": "Quel chemin jusqu'à l'étoile ?"
    }
   },
   {
-   "texte": "Programme tes pas. On y joue dès 6 ans !",
+   "texte": "Je choisis mes flèches dans l'ordre, puis j'appuie sur le bouton vert. Riko fait exactement ce que j'ai écrit.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le chemin du robot",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Je réfléchis",
+     "Je pose les flèches",
+     "Bouton vert",
+     "Riko avance"
+    ]
+   }
+  },
+  {
+   "texte": "S'il se trompe, c'est mon programme qui a une erreur : on appelle ça un bug.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "instruction",
+     "programme",
+     "bug"
+    ]
+   }
+  },
+  {
+   "texte": "Petit défi : j'avance de 3 cases, puis je recule de 1. Combien de cases en avant ?",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 - 1 = 2 cases"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je programme Riko !",
   "titre": "Le chemin du robot",
-  "texte": "Programme tes pas",
+  "texte": "Des flèches, un bouton vert, et une étoile !",
   "kit": "robot",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Programme réussi, Samuel !"
  },
  "carte": 585,
  "pays": "ar",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-03"
 }

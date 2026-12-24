@@ -7,52 +7,67 @@
  "eleve": "tom",
  "titre": "Le blues et le jazz",
  "badge": "Tom présente son cours",
- "accroche": "Le blues et le jazz",
+ "accroche": "Jouer sans savoir la suite ? Bienvenue dans le jazz !",
  "pages": [
   {
-   "texte": "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues.",
+   "texte": "Dans le jazz, on part d'un air connu… puis on invente ! Ça s'appelle improviser.",
    "dessin": {
-    "type": "image",
-    "src": 618
+    "type": "mot",
+    "mot": "improviser"
    }
   },
   {
-   "texte": "Une phrase est souvent chantée deux fois, puis une autre lui répond.",
+   "texte": "Avant le jazz, il y a le blues, chanté par les descendants des Africains réduits en esclavage.",
    "dessin": {
-    "type": "mot",
-    "mot": "deux fois",
-    "src": 618,
-    "zoom": [
-     70,
-     45
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Fin XIXe",
+      "texte": "le blues"
+     },
+     {
+      "date": "Début XXe",
+      "texte": "le jazz"
+     }
     ]
    }
   },
   {
-   "texte": "Au début du XXe siècle, à La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le jazz est né.",
+   "texte": "Ils y chantent leurs peines et leurs espoirs. Souvent, une phrase revient deux fois, et une autre répond.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une phrase",
+     "La même phrase",
+     "Une réponse"
+    ]
+   }
+  },
+  {
+   "texte": "À La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : voici le jazz !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Trompette, saxophone, piano, contrebasse, batterie… Et le swing donne envie de bouger. On essaie ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "blues",
-     "La Nouvelle-Orléans",
-     "jazz"
+     "trompette",
+     "saxophone",
+     "piano",
+     "contrebasse",
+     "batterie"
     ]
-   }
-  },
-  {
-   "texte": "Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ça swingue, Tom !"
  },
  "carte": 618,
  "pays": "sk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-09"
 }

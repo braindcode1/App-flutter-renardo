@@ -7,53 +7,57 @@
  "eleve": "lucia",
  "titre": "Nord, sud, est, ouest",
  "badge": "Lucía présente son cours",
- "accroche": "Nord, sud, est, ouest",
+ "accroche": "Le Soleil peut-il remplacer une boussole ?",
  "pages": [
   {
-   "texte": "Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux. Ce sont le nord, le sud, l'est et l'ouest.",
-   "dessin": {
-    "type": "image",
-    "src": 301
-   }
-  },
-  {
-   "texte": "Le matin, le Soleil se lève du côté de l'est. Le soir, il se couche du côté de l'ouest.",
-   "dessin": {
-    "type": "mot",
-    "mot": "ouest",
-    "src": 301,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "En France, au milieu de la journée, il est du côté du sud.",
-   "dessin": {
-    "type": "mot",
-    "mot": "sud",
-    "src": 301,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "L'aiguille d'une boussole est un petit aimant : c'est pour cela qu'elle se tourne toujours vers le nord.",
+   "texte": "Pas de boussole ? Pas de panique ! Le matin, le Soleil se lève du côté de l'est.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où est l'est ?"
+   }
+  },
+  {
+   "texte": "Le soir, il se couche du côté de l'ouest. Et en France, au milieu de la journée, il est au sud.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Matin : est",
+     "Midi : sud",
+     "Soir : ouest"
+    ]
+   }
+  },
+  {
+   "texte": "Sur la plupart des cartes, le nord est en haut, le sud en bas, l'est à droite et l'ouest à gauche.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ces quatre directions s'appellent les points cardinaux. On les dessine sur une rose des vents.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nord",
+     "sud",
+     "est",
+     "ouest"
+    ]
+   }
+  },
+  {
+   "texte": "Et la boussole ? Son aiguille est un petit aimant : c'est pour ça qu'elle se tourne vers le nord !",
+   "dessin": {
+    "type": "mot",
+    "mot": "aimant"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu ne perds jamais le nord, Lucía !"
  },
  "carte": 301,
  "pays": "tv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-10"
 }

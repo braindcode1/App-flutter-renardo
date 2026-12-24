@@ -7,41 +7,73 @@
  "eleve": "samuel",
  "titre": "Les trois ports",
  "badge": "Mon jeu préféré",
- "accroche": "Où, quand, pourquoi ?",
+ "accroche": "Où, quand, pourquoi : quel port choisir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les trois ports !",
+   "texte": "Un bateau arrive, avec une phrase sur sa voile. Mais dans quel port doit-il aller ?",
    "dessin": {
-    "type": "question",
-    "texte": "Où, quand, pourquoi ?"
+    "type": "mots",
+    "mots": [
+     "Où ?",
+     "Quand ?",
+     "Pourquoi ?"
+    ]
    }
   },
   {
-   "texte": "Où, quand, pourquoi ? On y joue dès 10 ans !",
+   "texte": "Je lis les mots en or. « Sous la table » ? Ça dit où ! « En hiver » ? Ça dit quand !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Où ?",
+     "lignes": [
+      "sous la table",
+      "à la plage"
+     ]
+    },
+    "droite": {
+     "titre": "Quand ?",
+     "lignes": [
+      "en hiver",
+      "à midi"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et « à cause de la pluie » ? Ça explique pourquoi. Hop, au port !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les trois ports",
-     "Dès 10 ans"
+     "à cause de la pluie",
+     "grâce à toi",
+     "par gentillesse"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Maintenant, je sais à quelle question répond un complément. À vous de tenir la barre !",
+   "dessin": {
+    "type": "question",
+    "texte": "« Demain » : où, quand ou pourquoi ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Embarquez avec moi !",
   "titre": "Les trois ports",
-  "texte": "Où, quand, pourquoi ?",
+  "texte": "J'envoie chaque bateau dans le bon port.",
   "kit": "ports-complements",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Capitaine Samuel, mission réussie !"
  },
  "carte": 189,
  "pays": "my",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-01"
 }

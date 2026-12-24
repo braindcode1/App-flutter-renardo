@@ -7,53 +7,75 @@
  "eleve": "jade",
  "titre": "Riches et pauvres : les inégalités dans le monde",
  "badge": "Jade présente son cours",
- "accroche": "Riches et pauvres : les inégalités dans le monde",
+ "accroche": "Pourquoi certains ont beaucoup, et d'autres si peu ?",
  "pages": [
   {
-   "texte": "Une inégalité, c'est quand certaines personnes ont beaucoup plus que d'autres : plus d'argent, de confort, de soins ou de choix.",
+   "texte": "Une inégalité, c'est quand certaines personnes ont beaucoup plus que d'autres.",
    "dessin": {
-    "type": "image",
-    "src": 524
+    "type": "mot",
+    "mot": "inégalité"
    }
   },
   {
-   "texte": "Il y a des inégalités entre les pays. Dans certains, la plupart des gens mangent à leur faim et ont l'électricité.",
+   "texte": "Il y en a entre les pays, mais aussi dans un même pays, et même dans une même ville !",
    "dessin": {
-    "type": "mot",
-    "mot": "entre les pays",
-    "src": 524,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "Entre les pays",
+     "Dans un même pays",
+     "Dans une même ville"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Être pauvre n'est pas une faute. Cela peut venir d'une maladie, d'une sécheresse ou du manque de travail.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "maladie",
+     "sécheresse",
+     "manque de travail"
     ]
    }
   },
   {
-   "texte": "Dans d'autres, beaucoup en manquent. Il y a aussi des inégalités dans un même pays, et même dans une même ville.",
+   "texte": "Bonne nouvelle : l'extrême pauvreté a beaucoup reculé en trente ans.",
    "dessin": {
-    "type": "mot",
-    "mot": "dans un même pays",
-    "src": 524,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Il y a 30 ans",
+     "lignes": [
+      "environ 4 sur 10"
+     ]
+    },
+    "droite": {
+     "titre": "En 2024",
+     "lignes": [
+      "1 personne sur 10"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "L'extrême pauvreté a beaucoup reculé : elle touchait environ quatre personnes sur dix il y a trente ans, contre une sur dix en 2024.",
+   "texte": "Des États et des associations construisent des écoles et soignent. Et nous, on en parle avec respect.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Construire des écoles",
+     "Soigner",
+     "Créer du travail"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un sujet important, bien dit, Jade !"
  },
  "carte": 524,
  "pays": "ae",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-04"
 }

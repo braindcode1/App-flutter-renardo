@@ -7,41 +7,52 @@
  "eleve": "samuel",
  "titre": "Mon assiette équilibrée",
  "badge": "Mon jeu préféré",
- "accroche": "Remplis bien ton assiette",
+ "accroche": "Que manque-t-il dans mon assiette ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mon assiette équilibrée !",
+   "texte": "Riko a mis des pâtes, du riz et du pain dans son assiette. Il manque quelque chose, non ?",
    "dessin": {
     "type": "question",
-    "texte": "Remplis bien ton assiette"
+    "texte": "Que manque-t-il à ce repas ?"
    }
   },
   {
-   "texte": "Remplis bien ton assiette. On y joue dès 8 ans !",
+   "texte": "Mon rôle, c'est de choisir ce qu'il faut pour que l'assiette soit équilibrée.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde l'assiette",
+     "Je cherche ce qui manque",
+     "J'ajoute l'aliment"
+    ]
+   }
+  },
+  {
+   "texte": "J'apprends trois familles d'aliments. À vous de me dire où ranger la carotte !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Mon assiette équilibrée",
-     "Dès 8 ans"
+     "Fruits et légumes : la tomate",
+     "Féculents : les pâtes, le riz",
+     "Viande, poisson, œuf"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez préparer le repas avec moi !",
   "titre": "Mon assiette équilibrée",
-  "texte": "Remplis bien ton assiette",
+  "texte": "Je choisis de quoi équilibrer l'assiette.",
   "kit": "assiette-equilibree",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle belle assiette, Samuel !"
  },
  "carte": 592,
  "pays": "mn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-30"
 }

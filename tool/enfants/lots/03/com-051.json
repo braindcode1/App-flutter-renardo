@@ -7,41 +7,63 @@
  "eleve": "lucia",
  "titre": "L'urne de la famille",
  "badge": "Mon jeu préféré",
- "accroche": "Votez en secret !",
+ "accroche": "Et si ta famille votait en secret ce soir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : L'urne de la famille !",
+   "texte": "Une personne, une voix ! Dans ce jeu, on vote en famille, et en secret.",
    "dessin": {
-    "type": "question",
-    "texte": "Votez en secret !"
+    "type": "mots",
+    "mots": [
+     "une personne",
+     "une voix"
+    ]
    }
   },
   {
-   "texte": "Votez en secret ! On y joue dès 7 ans !",
+   "texte": "D'abord, on écoute les candidats. Ensuite, chacun vote, sans montrer son choix.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je choisis",
+     "Je plie mon bulletin",
+     "Je vote"
+    ]
+   }
+  },
+  {
+   "texte": "Puis on range chaque bulletin sur le bon candidat, et on compte ensemble !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui aura le plus de voix ?"
+   }
+  },
+  {
+   "texte": "Il y a deux tours, comme pour élire le président en France. Et on accepte le résultat, même si on perd !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "L'urne de la famille",
-     "Dès 7 ans"
+     "Premier tour",
+     "Deuxième tour",
+     "J'accepte le résultat"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Chut, je vote !",
   "titre": "L'urne de la famille",
-  "texte": "Votez en secret !",
+  "texte": "Vote en secret et compte les bulletins.",
   "kit": "election",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "A voté ! Bravo, Lucía !"
  },
  "carte": 245,
  "pays": "cz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-20"
 }

@@ -7,51 +7,67 @@
  "eleve": "kenji",
  "titre": "Pain et yaourt : des microbes utiles",
  "badge": "Kenji présente son cours",
- "accroche": "Pain et yaourt : des microbes utiles",
+ "accroche": "Qui fait les trous dans la mie du pain ?",
  "pages": [
   {
-   "texte": "Certains microbes sont de vrais cuisiniers !",
-   "dessin": {
-    "type": "image",
-    "src": 510
-   }
-  },
-  {
-   "texte": "Quand ils transforment les sucres d'un aliment sans avoir besoin d'air, on parle de fermentation.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "sucres",
-     "fermentation"
-    ]
-   }
-  },
-  {
-   "texte": "Dans la pâte à pain, des levures consomment des sucres et rejettent un gaz, le dioxyde de carbone.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "sucres",
-     "pâte à pain",
-     "levures",
-     "dioxyde de carbone"
-    ]
-   }
-  },
-  {
-   "texte": "En France, un produit ne peut s'appeler « yaourt » que s'il est fabriqué avec deux bactéries bien précises, encore vivantes dans le pot.",
+   "texte": "Des trous dans le pain, mais qui les a faits ? Des microbes ! Et ceux-là sont très utiles.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui a fait ces trous ?"
+   }
+  },
+  {
+   "texte": "Dans la pâte, des levures consomment des sucres et rejettent un gaz. Les bulles restent coincées, et la pâte gonfle !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Les levures",
+     "consomment des sucres",
+     "rejettent un gaz",
+     "La pâte gonfle"
+    ]
+   }
+  },
+  {
+   "texte": "Cette transformation des sucres, sans avoir besoin d'air, s'appelle la fermentation.",
+   "dessin": {
+    "type": "mot",
+    "mot": "fermentation"
+   }
+  },
+  {
+   "texte": "Le yaourt, c'est pareil : deux sortes de bactéries transforment le sucre du lait. Il devient acide et s'épaissit.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lait",
+     "lignes": [
+      "liquide",
+      "sucre du lait"
+     ]
+    },
+    "droite": {
+     "titre": "Yaourt",
+     "lignes": [
+      "épais",
+      "acide"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et au réfrigérateur, le froid ralentit les microbes. En France, les bactéries du yaourt sont encore vivantes dans le pot !",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu lèves le mystère, Kenji !"
  },
  "carte": 510,
  "pays": "ro",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-12"
 }

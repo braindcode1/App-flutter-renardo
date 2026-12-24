@@ -7,51 +7,68 @@
  "eleve": "lucia",
  "titre": "Vivre à la montagne ou au bord de la mer",
  "badge": "Lucía présente son cours",
- "accroche": "Vivre à la montagne ou au bord de la mer",
+ "accroche": "Montagne ou mer : où aimeriez-vous vivre ?",
  "pages": [
   {
-   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid. En hiver, il neige beaucoup.",
+   "texte": "À la montagne, plus on monte, plus il fait froid. À la mer, on vit sur la côte, le littoral.",
    "dessin": {
-    "type": "image",
-    "src": 304
+    "type": "compare",
+    "gauche": {
+     "titre": "Montagne",
+     "lignes": [
+      "neige",
+      "vallées",
+      "chalets"
+     ]
+    },
+    "droite": {
+     "titre": "Mer",
+     "lignes": [
+      "plages",
+      "falaises",
+      "ports"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Les villages sont souvent dans les vallées, et les routes font beaucoup de virages : ce sont des routes en lacets.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "vallées",
-     "lacets"
-    ]
-   }
-  },
-  {
-   "texte": "Les chalets ont des toits en pente pour que la neige glisse. On y élève des vaches et on y fait du ski.",
-   "dessin": {
-    "type": "mot",
-    "mot": "chalets",
-    "src": 304,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le mont Blanc, dans les Alpes, est le plus haut sommet de France : il mesure environ 4 800 mètres.",
+   "texte": "Les chalets ont des toits en pente. Pourquoi ? Pour que la neige glisse !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Pourquoi un toit en pente ?"
+   }
+  },
+  {
+   "texte": "Pour monter au village, la route tourne, tourne et tourne encore : ce sont des lacets !",
+   "dessin": {
+    "type": "mot",
+    "mot": "lacets"
+   }
+  },
+  {
+   "texte": "Au bord de la mer, les bateaux de pêche rentrent au port. En été, beaucoup de monde vient se baigner.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le plus haut sommet de France, c'est le mont Blanc : environ 4 800 mètres ! Alors, mer ou montagne ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mont Blanc",
+     "environ 4 800 m"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On a pris un bon bol d'air, Lucía !"
  },
  "carte": 304,
  "pays": "cv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-24"
 }

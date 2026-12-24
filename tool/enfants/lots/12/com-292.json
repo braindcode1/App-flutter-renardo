@@ -7,49 +7,68 @@
  "eleve": "fatou",
  "titre": "Ma vie privée et mon image",
  "badge": "Fatou présente son cours",
- "accroche": "Ma vie privée et mon image",
+ "accroche": "Puis-je publier la photo de mon amie ?",
  "pages": [
   {
-   "texte": "Ta vie privée, c'est ce qui n'appartient qu'à toi : ta famille, ta santé, tes messages, tes secrets.",
+   "texte": "Mon visage m'appartient : c'est le droit à l'image. Avant de diffuser la photo de quelqu'un, je demande son accord.",
    "dessin": {
-    "type": "image",
-    "src": 562
+    "type": "mot",
+    "mot": "droit à l'image"
    }
   },
   {
-   "texte": "La loi la protège. Une donnée personnelle permet de te reconnaître : ton nom, ton adresse, ta photo.",
+   "texte": "Pour un enfant, il faut aussi l'accord de ses parents. Et dire oui à la photo, ce n'est pas dire oui à la publication !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui à la photo",
+     "lignes": [
+      "on la prend"
+     ]
+    },
+    "droite": {
+     "titre": "Oui à publier",
+     "lignes": [
+      "on la montre"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avant d'envoyer, je me pose trois questions.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Est-ce que j'ai l'accord ?",
+     "Est-ce que cela peut blesser ?",
+     "Et si c'était moi ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une image en ligne peut être copiée et devenir très difficile à effacer. En cas de souci, on parle vite à un adulte !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Étonnant : une photo peut contenir des informations cachées, comme la date et parfois l'endroit où elle a été prise !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "protège",
-     "donnée personnelle"
+     "la date",
+     "l'endroit"
     ]
-   }
-  },
-  {
-   "texte": "Ton visage t'appartient aussi : c'est le droit à l'image. Avant de diffuser une photo de quelqu'un, on demande son accord.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "droit à l'image",
-     "accord"
-    ]
-   }
-  },
-  {
-   "texte": "Une photo prise avec un téléphone peut contenir des informations cachées, comme la date et parfois l'endroit exact où elle a été prise.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Bravo Fatou, exposé très utile !"
  },
  "carte": 562,
  "pays": "nl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-19"
 }

@@ -7,42 +7,71 @@
  "eleve": "sofia",
  "titre": "Sénégal",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Sénégal !",
+ "accroche": "Un pays où la lutte passionne autant que le foot !",
  "pages": [
   {
-   "texte": "Capitale : Dakar. On y parle : français, wolof.",
+   "texte": "Bienvenue au Sénégal, un pays d'Afrique au bord de la mer ! Sa capitale, c'est Dakar.",
    "dessin": {
     "type": "image",
-    "src": "assets/monde/pays-sn.webp",
-    "legende": "Sénégal"
+    "src": "assets/monde/capitale-sn.webp",
+    "legende": "Dakar"
    }
   },
   {
-   "texte": "La lutte y est aussi aimée que le football.",
+   "texte": "Là-bas, on parle français et wolof. On paie avec le franc CFA.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Dakar",
-     "Afrique"
+     "français",
+     "wolof",
+     "franc CFA"
     ]
    }
   },
   {
-   "texte": "À table ! Thiéboudiène, riz au poisson.",
+   "texte": "À table, je goûte le thiéboudiène : du riz au poisson.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Thiéboudiène"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Thiéboudiène",
+     "du riz",
+     "du poisson"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce qui m'étonne le plus : la lutte y est aussi aimée que le football !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La lutte",
+     "lignes": [
+      "un sport très aimé"
+     ]
+    },
+    "droite": {
+     "titre": "Le football",
+     "lignes": [
+      "un sport très aimé"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Et vous, vous iriez voir un match de foot ou un combat de lutte ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Foot ou lutte ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Beau voyage à Dakar, Sofia !"
  },
  "carte": 8,
  "pays": "sn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-28"
 }

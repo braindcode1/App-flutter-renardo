@@ -7,10 +7,29 @@
  "eleve": "adam",
  "titre": "Eswatini",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Eswatini !",
+ "accroche": "Un pays qui a changé de nom en 2018 ?",
  "pages": [
   {
-   "texte": "Capitale : Mbabane. On y parle : swati, anglais.",
+   "texte": "Avant 2018, ce pays s'appelait le Swaziland. Maintenant, dites Eswatini !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "Swaziland"
+     ]
+    },
+    "droite": {
+     "titre": "Depuis 2018",
+     "lignes": [
+      "Eswatini"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "C'est un royaume d'Afrique, avec deux voisins : le Mozambique et l'Afrique du Sud.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-sz.webp",
@@ -18,31 +37,36 @@
    }
   },
   {
-   "texte": "Il s'appelait Swaziland jusqu'en 2018.",
+   "texte": "Sa capitale, c'est Mbabane. J'y entends parler swati et anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-sz.webp",
+    "legende": "Mbabane"
+   }
+  },
+  {
+   "texte": "Pour me réchauffer, on me sert un porridge de maïs avec des haricots.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Mbabane",
-     "Afrique"
+     "porridge de maïs",
+     "haricots"
     ]
    }
   },
   {
-   "texte": "À table ! Porridge de maïs et haricots.",
+   "texte": "Tout en haut de l'Emlembe, je suis à 1 862 mètres. Et vous, vous montez avec moi ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Porridge de maïs"
-    ]
+    "type": "question",
+    "texte": "Qui monte à 1 862 mètres ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage royal, bravo Adam !"
  },
  "carte": 295,
  "pays": "sz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-01"
 }

@@ -7,41 +7,71 @@
  "eleve": "zoe",
  "titre": "Le dé des consignes",
  "badge": "Mon jeu préféré",
- "accroche": "Lis bien jusqu'au bout !",
+ "accroche": "Saurez-vous lire la consigne jusqu'au bout ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé des consignes !",
+   "texte": "Souvent, on se trompe parce qu'on démarre trop vite ! Ce jeu m'apprend à tout lire avant.",
    "dessin": {
     "type": "question",
-    "texte": "Lis bien jusqu'au bout !"
+    "texte": "Avez-vous tout lu ?"
    }
   },
   {
-   "texte": "Lis bien jusqu'au bout ! On y joue dès 8 ans !",
+   "texte": "Je lis la consigne en entier. Ensuite, je choisis l'action : entourer ou souligner.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Entourer",
+     "lignes": [
+      "je fais le tour"
+     ]
+    },
+    "droite": {
+     "titre": "Souligner",
+     "lignes": [
+      "je trace dessous"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Puis je touche le bon solide. Et s'il y en a plusieurs, je respecte l'ordre demandé !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis tout",
+     "Je choisis l'action",
+     "Je touche le solide"
+    ]
+   }
+  },
+  {
+   "texte": "En classe, c'est la même chose : une consigne bien lue, c'est déjà la moitié du travail !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le dé des consignes",
-     "Dès 8 ans"
+     "Lire en entier",
+     "Repérer le verbe",
+     "Suivre l'ordre"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On lit d'abord, on joue après !",
   "titre": "Le dé des consignes",
-  "texte": "Lis bien jusqu'au bout !",
+  "texte": "Entourez ou soulignez le bon solide",
   "kit": "consigne-piege",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Consigne réussie, bravo Zoé !"
  },
  "carte": 413,
  "pays": "pk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-08"
 }

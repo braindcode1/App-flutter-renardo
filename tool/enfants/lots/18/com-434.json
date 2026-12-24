@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Tunisie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Tunisie !",
+ "accroche": "Des villages bleus et blancs… Bienvenue en Tunisie !",
  "pages": [
   {
-   "texte": "Capitale : Tunis. On y parle : arabe.",
+   "texte": "Cap sur l'Afrique ! La Tunisie est au bord de la mer, entre l'Algérie et la Libye.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-tn.webp",
@@ -18,31 +18,52 @@
    }
   },
   {
-   "texte": "Ses villages bleus et blancs sont célèbres.",
+   "texte": "Sa capitale porte presque le même nom que le pays : Tunis ! On y parle arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-tn.webp",
+    "legende": "Tunis"
+   }
+  },
+  {
+   "texte": "Ses villages bleus et blancs sont célèbres. On dirait qu'ils ont pris les couleurs du ciel !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Tunis",
-     "Afrique"
+     "bleu",
+     "blanc"
     ]
    }
   },
   {
-   "texte": "À table ! Couscous et bricks.",
+   "texte": "Dans l'Antiquité, il y avait ici une ville célèbre : Carthage. Le pays, lui, est indépendant depuis 1956.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Couscous et bricks"
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Antiquité",
+      "texte": "Carthage"
+     },
+     {
+      "date": "1956",
+      "texte": "la Tunisie est indépendante"
+     }
     ]
+   }
+  },
+  {
+   "texte": "Et au repas ? Un couscous et des bricks. Vous commencez par quoi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Couscous ou bricks ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Une belle escale, merci Adam !"
  },
  "carte": 127,
  "pays": "tn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-09"
 }

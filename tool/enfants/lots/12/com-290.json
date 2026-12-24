@@ -7,51 +7,65 @@
  "eleve": "jade",
  "titre": "Pourquoi ici et pas ailleurs ?",
  "badge": "Jade présente son cours",
- "accroche": "Pourquoi ici et pas ailleurs ?",
+ "accroche": "Pourquoi une ville géante en plein désert ?",
  "pages": [
   {
-   "texte": "Pourquoi les humains se sont-ils installés ici plutôt qu'ailleurs ?",
+   "texte": "Las Vegas est une grande ville, et elle est en plein désert ! Alors, comment les humains choisissent-ils leur place ?",
    "dessin": {
-    "type": "image",
-    "src": 533
+    "type": "question",
+    "texte": "Pourquoi ici et pas ailleurs ?"
    }
   },
   {
-   "texte": "Il y a plusieurs raisons. D'abord, la nature.",
+   "texte": "D'abord, il y a la nature : de l'eau et une terre fertile, c'est idéal pour cultiver, comme dans le delta du Nil.",
    "dessin": {
-    "type": "mot",
-    "mot": "nature",
-    "src": 533,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Une plaine avec de l'eau et une terre fertile permet de cultiver, comme le delta du Nil, en Égypte.",
+   "texte": "Il y a aussi l'histoire, comme en Chine et en Inde, et l'économie : les ports, les usines et les emplois attirent.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "delta du Nil",
-     "delta"
+     "la nature",
+     "l'histoire",
+     "l'économie"
     ]
    }
   },
   {
-   "texte": "En Égypte, presque tous les habitants vivent près du Nil. Le reste du pays est surtout un désert.",
+   "texte": "En Égypte, presque tous les habitants vivent près du Nil. Le reste du pays est surtout un désert !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Près du Nil",
+     "lignes": [
+      "presque tous",
+      "les habitants"
+     ]
+    },
+    "droite": {
+     "titre": "Ailleurs",
+     "lignes": [
+      "surtout le désert"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mais la nature ne décide pas de tout : les humains s'adaptent et se déplacent. Et vous, où aimeriez-vous vivre ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où aimeriez-vous vivre ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Pile au bon endroit, Jade !"
  },
  "carte": 533,
  "pays": "za",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-17"
 }

@@ -7,51 +7,65 @@
  "eleve": "malik",
  "titre": "À quoi sert cet objet ?",
  "badge": "Malik présente son cours",
- "accroche": "À quoi sert cet objet ?",
+ "accroche": "Pourquoi la cuillère est-elle creuse ?",
  "pages": [
   {
-   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe. Un objet est fabriqué par les humains.",
+   "texte": "Un objet est fabriqué par les humains. Un caillou, lui, se trouve dans la nature.",
    "dessin": {
-    "type": "image",
-    "src": 277
+    "type": "compare",
+    "gauche": {
+     "titre": "Objet fabriqué",
+     "lignes": [
+      "une chaise",
+      "un crayon"
+     ]
+    },
+    "droite": {
+     "titre": "Dans la nature",
+     "lignes": [
+      "un caillou",
+      "une feuille d'arbre"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Un caillou ou une feuille d'arbre ne sont pas des objets fabriqués : on les trouve dans la nature.",
+   "texte": "Chaque objet sert à quelque chose. Pour le dire, j'utilise un verbe : couper, éclairer, boire.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les ciseaux : couper",
+     "la lampe : éclairer",
+     "le verre : boire"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La forme aide aussi : la cuillère est creuse pour garder la soupe !",
+   "dessin": {
+    "type": "mot",
+    "mot": "forme et usage"
+   }
+  },
+  {
+   "texte": "Les premières cuillères étaient en bois, en os ou faites avec des coquillages. Et la vôtre ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "objets",
-     "nature"
+     "bois",
+     "os",
+     "coquillages"
     ]
-   }
-  },
-  {
-   "texte": "Chaque objet a un usage : il sert à quelque chose.",
-   "dessin": {
-    "type": "mot",
-    "mot": "usage",
-    "src": 277,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Les premières cuillères n'étaient pas en métal : on les fabriquait en bois, en os ou avec des coquillages.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé très utile, Malik !"
  },
  "carte": 277,
  "pays": "us",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-09"
 }

@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "La fusée des tables",
  "badge": "Mon jeu préféré",
- "accroche": "Compte et décolle !",
+ "accroche": "Une fusée qui avance avec 8 × 4 ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La fusée des tables !",
+   "texte": "Ma fusée est prête, mais son réservoir est vide ! Pour le remplir, il faut… des multiplications.",
    "dessin": {
     "type": "question",
-    "texte": "Compte et décolle !"
+    "texte": "8 × 4 = ?"
    }
   },
   {
-   "texte": "Compte et décolle ! On y joue dès 7 ans !",
+   "texte": "Je lis le calcul, puis je touche le bon résultat parmi les trois.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "La fusée des tables",
-     "Dès 7 ans"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "24",
+     "32",
+     "36"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque bonne réponse ajoute du carburant. Et moi, je révise mes tables sans m'ennuyer !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 × 5 = 10",
+     "5 × 5 = 25",
+     "8 × 4 = 32",
+     "10 × 3 = 30"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "5, 4, 3, 2, 1… calculez !",
   "titre": "La fusée des tables",
-  "texte": "Compte et décolle !",
+  "texte": "Touche le bon résultat parmi les trois.",
   "kit": "fusee-tables",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Décollage réussi, Lucía !"
  },
  "carte": 208,
  "pays": "ma",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-08"
 }

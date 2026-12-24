@@ -7,41 +7,58 @@
  "eleve": "lucia",
  "titre": "Le memory des lampions",
  "badge": "Mon jeu préféré",
- "accroche": "Retrouve les lampions jumeaux",
+ "accroche": "Combien de lumières peux-tu retenir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des lampions !",
+   "texte": "Rouge, bleu, jaune… Des lampions s'allument l'un après l'autre. Il faut bien les regarder !",
    "dessin": {
-    "type": "question",
-    "texte": "Retrouve les lampions jumeaux"
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "bleu",
+     "jaune",
+     "violet"
+    ]
    }
   },
   {
-   "texte": "Retrouve les lampions jumeaux. On y joue dès 6 ans !",
+   "texte": "Ensuite, on les touche dans le même ordre. À chaque manche réussie, la suite s'allonge !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je retiens",
+     "Je touche",
+     "La suite s'allonge"
+    ]
+   }
+  },
+  {
+   "texte": "Mon astuce : je répète les couleurs dans ma tête. Ce jeu fait travailler la mémoire et l'attention.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le memory des lampions",
-     "Dès 6 ans"
+     "Je reste au calme",
+     "Je répète les couleurs",
+     "Je touche dans l'ordre"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Ma mémoire s'allume !",
   "titre": "Le memory des lampions",
-  "texte": "Retrouve les lampions jumeaux",
+  "texte": "Touche les lampions dans le même ordre.",
   "kit": "memoire",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle mémoire, Lucía !"
  },
  "carte": 154,
  "pays": "bi",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-09"
 }

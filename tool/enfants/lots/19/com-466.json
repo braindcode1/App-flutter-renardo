@@ -7,50 +7,59 @@
  "eleve": "jade",
  "titre": "Les tables de 6, 7, 8 et 9",
  "badge": "Jade présente son cours",
- "accroche": "Les tables de 6, 7, 8 et 9",
+ "accroche": "7 × 8, vous séchez ? J'ai une astuce !",
  "pages": [
   {
-   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10. Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
+   "texte": "Les tables de 6 à 9 font peur ? Si on connaît déjà les autres, il reste 10 résultats à apprendre !",
    "dessin": {
-    "type": "image",
-    "src": 448
+    "type": "image"
    }
   },
   {
-   "texte": "Les voici : 6 × 6 = 36, 6 × 7 = 42, 6 × 8 = 48, 6 × 9 = 54, 7 × 7 = 49, 7 × 8 = 56, 7 × 9 = 63, 8 × 8 = 64, 8 × 9 = 72 et 9 × 9 = 81.",
+   "texte": "Pour 7 fois 8, je compte : 5, 6, 7, 8. Oui, 56, c'est 7 fois 8 !",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "6 × 6 = 36",
-     "6 × 7 = 42",
-     "6 × 8 = 48"
+     "5, 6, 7, 8",
+     "56 = 7 × 8"
     ]
    }
   },
   {
-   "texte": "Des astuces t'aident. La table de 8, c'est le double de la table de 4 : 4 × 6 = 24, donc 8 × 6 = 48.",
+   "texte": "La table de 8, c'est le double de la table de 4. Je fais le calcul, puis je double !",
    "dessin": {
     "type": "calcul",
     "etapes": [
      "4 × 6 = 24",
+     "24 + 24 = 48",
      "8 × 6 = 48"
     ]
    }
   },
   {
-   "texte": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9. Pour 63 : 6 + 3 = 9.",
+   "texte": "Et pour 9 fois 7 ? Je fais 10 fois 7, puis j'enlève 7 : ça donne 63.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 × 7 = 70",
+     "70 - 7 = 63",
+     "9 × 7 = 63"
+    ]
+   }
+  },
+  {
+   "texte": "Le plus fou : dans 63, 6 et 3 font 9 ! De 9 × 1 à 9 × 10, ça marche à chaque fois. Vérifiez !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et avec 9 × 8 = 72 ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tables maîtrisées, bravo Jade !"
  },
  "carte": 448,
  "pays": "bb",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-10"
 }

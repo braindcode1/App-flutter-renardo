@@ -7,41 +7,71 @@
  "eleve": "samuel",
  "titre": "L'enquête de la forêt",
  "badge": "Mon jeu préféré",
- "accroche": "Lis l'indice, trouve le coupable",
+ "accroche": "Qui a mangé le goûter de la forêt ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : L'enquête de la forêt !",
+   "texte": "Alerte dans la forêt : un goûter a disparu ! Je mène l'enquête, et tout le monde est suspect.",
    "dessin": {
     "type": "question",
-    "texte": "Lis l'indice, trouve le coupable"
+    "texte": "Qui a pris le goûter ?"
    }
   },
   {
-   "texte": "Lis l'indice, trouve le coupable. On y joue dès 7 ans !",
+   "texte": "À chaque indice, j'élimine les animaux qui ne vont pas. Le dernier qui reste, c'est le coupable !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis l'indice",
+     "J'élimine",
+     "Il n'en reste qu'un"
+    ]
+   }
+  },
+  {
+   "texte": "Il hulule la nuit ? C'est le hibou. Il porte sa maison ? C'est l'escargot !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "L'enquête de la forêt",
-     "Dès 7 ans"
+     "Il hulule : le hibou",
+     "Il porte sa maison : l'escargot",
+     "Elle fait du miel : l'abeille"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et celui qui a un masque noir et blanc ? Ce n'est pas un voleur… c'est le blaireau !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le blaireau",
+     "lignes": [
+      "masque noir et blanc"
+     ]
+    },
+    "droite": {
+     "titre": "Le cerf",
+     "lignes": [
+      "des bois sur la tête"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À vos loupes, détectives !",
   "titre": "L'enquête de la forêt",
-  "texte": "Lis l'indice, trouve le coupable",
+  "texte": "Éliminez ceux qui ne vont pas avec l'indice",
   "kit": "enquete-foret",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Affaire classée, détective Samuel !"
  },
  "carte": 509,
  "pays": "va",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-08"
 }

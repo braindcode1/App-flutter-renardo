@@ -7,51 +7,69 @@
  "eleve": "lucia",
  "titre": "Qui me parle derrière l'écran ?",
  "badge": "Lucía présente son cours",
- "accroche": "Qui me parle derrière l'écran ?",
+ "accroche": "Robot ou vraie personne : qui m'écrit ?",
  "pages": [
   {
-   "texte": "Dans un jeu ou une application, des messages peuvent venir d'une IA (un « robot qui discute ») ou d'une vraie personne qu'on ne connaît pas.",
-   "dessin": {
-    "type": "image",
-    "src": 29
-   }
-  },
-  {
-   "texte": "Dans les deux cas, les règles sont les mêmes : on ne donne pas ses informations secrètes, on n'accepte pas de rendez-vous, on n'envoie pas de photo.",
-   "dessin": {
-    "type": "image",
-    "src": 29,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Et si un message te met mal à l'aise, tu arrêtes et tu le montres à un adulte.",
-   "dessin": {
-    "type": "image",
-    "src": 29,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Un programme qui discute par écrit s'appelle un « chatbot » : « chat » veut dire « bavarder » en anglais et « bot » vient de « robot ».",
+   "texte": "Un message arrive pendant mon jeu. Qui m'écrit ? Un robot, ou une personne que je ne connais pas ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui m'écrit ?"
+   }
+  },
+  {
+   "texte": "Un programme qui discute s'appelle un chatbot : « chat » pour bavarder, « bot » pour robot !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "chat = bavarder",
+     "bot = robot",
+     "chat + bot = chatbot"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les deux cas, je suis les mêmes règles : pas de secrets, pas de photo, pas de rendez-vous.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "pas de secrets",
+     "pas de photo",
+     "pas de rendez-vous"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "« Bravo pour ta partie » ? Pas de souci. « Ne dis rien à tes parents » ? Alerte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ça va",
+     "lignes": [
+      "Bravo pour ta partie !"
+     ]
+    },
+    "droite": {
+     "titre": "Alerte",
+     "lignes": [
+      "Ne dis rien aux parents"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et si un message me gêne, j'arrête tout et je le montre à un adulte. Vous ferez pareil ?",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Lucía, tu es de bon conseil !"
  },
  "carte": 29,
  "pays": "zm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-16"
 }

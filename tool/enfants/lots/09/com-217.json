@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Salvador",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Salvador !",
+ "accroche": "Un tout petit pays où l'on vient surfer du monde entier ?",
  "pages": [
   {
-   "texte": "Capitale : San Salvador. On y parle : espagnol.",
+   "texte": "Prenez votre planche ! On part au Salvador, en Amérique centrale, où les surfeurs arrivent du monde entier.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-sv.webp",
@@ -18,31 +18,49 @@
    }
   },
   {
-   "texte": "Le surf y attire le monde entier.",
+   "texte": "Sa capitale, c'est San Salvador. Là-bas, on parle espagnol et on paie en dollars américains.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "San Salvador",
-     "Amérique centrale"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-sv.webp",
+    "legende": "San Salvador"
    }
   },
   {
-   "texte": "À table ! Pupusa, galette farcie.",
+   "texte": "C'est un petit pays : il est 26 fois plus petit que la France ! Pourtant, il a un sommet à 2 730 mètres.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pupusa, galette farcie"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Salvador",
+     "lignes": [
+      "26 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "26 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Après le surf, on mange une pupusa : une galette farcie. Miam ! Qui en veut une ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le sport : le surf",
+     "Le plat : la pupusa"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Sofia, tu surfes sur la réussite !"
  },
  "carte": 64,
  "pays": "sv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-05"
 }

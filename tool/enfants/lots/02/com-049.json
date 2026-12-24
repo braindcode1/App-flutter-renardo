@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Cuba",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Cuba !",
+ "accroche": "Sur quelle île est né le son ?",
  "pages": [
   {
-   "texte": "Capitale : La Havane. On y parle : espagnol.",
+   "texte": "Une île et de la musique : bienvenue à Cuba, dans les Caraïbes !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-cu.webp",
@@ -18,31 +18,48 @@
    }
   },
   {
-   "texte": "La salsa et le son y sont nés.",
+   "texte": "La capitale s'appelle La Havane. On y parle espagnol et on paie avec des pesos.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cu.webp",
+    "legende": "La Havane"
+   }
+  },
+  {
+   "texte": "Le son, c'est aussi une musique, et elle est née ici !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "La Havane",
-     "Caraïbes"
+     "le son",
+     "une musique",
+     "née à Cuba"
     ]
    }
   },
   {
-   "texte": "À table ! Ropa vieja, bœuf effiloché.",
+   "texte": "Au repas, on me sert la ropa vieja : du bœuf effiloché, en petits fils.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ropa vieja, bœuf effiloché"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Ropa vieja",
+     "Du bœuf effiloché"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'île est cinq fois plus petite que la France, mais son Pico Turquino monte à 1 974 mètres !",
+   "dessin": {
+    "type": "question",
+    "texte": "On danse ou on grimpe ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Tu nous as fait danser, Sofia !"
  },
  "carte": 176,
  "pays": "cu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-18"
 }

@@ -7,51 +7,65 @@
  "eleve": "lucas",
  "titre": "Je retiens en me posant des questions",
  "badge": "Lucas présente son cours",
- "accroche": "Je retiens en me posant des questions",
+ "accroche": "Relire dix fois sa leçon, ça suffit ?",
  "pages": [
   {
-   "texte": "Relire une leçon plusieurs fois donne l'impression de la connaître… mais ce n'est pas suffisant.",
+   "texte": "Relire, relire, relire… On croit savoir sa leçon, mais ce n'est pas suffisant !",
    "dessin": {
-    "type": "image",
-    "src": 358
+    "type": "compare",
+    "gauche": {
+     "titre": "Relire",
+     "lignes": [
+      "je crois savoir"
+     ]
+    },
+    "droite": {
+     "titre": "Me tester",
+     "lignes": [
+      "je retiens mieux"
+     ]
+    },
+    "signe": "<"
    }
   },
   {
-   "texte": "Le meilleur moyen de retenir, c'est de se tester. Lis ta leçon, puis ferme ton cahier.",
+   "texte": "Ma méthode : je lis, je ferme mon cahier, je me pose une question, puis je vérifie.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "retenir",
-     "se tester",
-     "ferme ton cahier"
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "Je ferme mon cahier",
+     "Je me questionne",
+     "Je vérifie"
     ]
    }
   },
   {
-   "texte": "Pose-toi une question : « Combien de pattes a une araignée ? » Essaie de répondre dans ta tête ou à voix haute.",
-   "dessin": {
-    "type": "image",
-    "src": 358,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Des chercheurs ont montré que se tester sur une leçon aide davantage à la retenir que la relire plusieurs fois : on appelle cela « l'effet de test ».",
+   "texte": "Combien de pattes a une araignée ? Je cherche dans ma tête… Huit ! Je vérifie : c'est ça !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Combien de pattes a une araignée ?"
+   }
+  },
+  {
+   "texte": "À chaque fois, le chemin dans ma mémoire devient plus solide, comme un sentier dans la forêt.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Des chercheurs l'ont montré, et ils appellent cela « l'effet de test ». On essaie ce soir ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'effet de test"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle mémoire, Lucas !"
  },
  "carte": 358,
  "pays": "sd",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-13"
 }

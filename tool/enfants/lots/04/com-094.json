@@ -7,51 +7,74 @@
  "eleve": "kenji",
  "titre": "Rouler, glisser, tenir l'équilibre",
  "badge": "Kenji présente son cours",
- "accroche": "Rouler, glisser, tenir l'équilibre",
+ "accroche": "Pourquoi ne faut-il pas regarder ses pieds en roulant ?",
  "pages": [
   {
-   "texte": "Sur une trottinette, des rollers ou un vélo, ton corps cherche toujours l'équilibre.",
+   "texte": "Mon corps va là où vont mes yeux ! Alors, à vélo, je regarde loin devant, pas mes pieds.",
    "dessin": {
-    "type": "image",
-    "src": 580
+    "type": "image"
    }
   },
   {
-   "texte": "Trois secrets t'aident. Un : plie un peu les genoux. Ils deviennent des ressorts et ton corps est plus stable.",
+   "texte": "Je plie aussi un peu les genoux : ils deviennent des ressorts et mon corps est plus stable.",
    "dessin": {
-    "type": "mot",
-    "mot": "plie un peu les genoux",
-    "src": 580,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "Plier un peu les genoux",
+     "Regarder loin devant",
+     "Garder un peu d'élan"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Avant d'aller vite, j'apprends à freiner. C'est le plus important !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'apprends à freiner",
+     "Je m'entraîne",
+     "J'accélère un peu"
     ]
    }
   },
   {
-   "texte": "Deux : regarde loin devant toi, pas tes pieds. Ton corps va là où vont tes yeux ! Trois : garde un peu d'élan.",
+   "texte": "Le casque ? À vélo, il est obligatoire avant 12 ans. En rollers et en trottinette, il est très conseillé.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À vélo",
+     "lignes": [
+      "obligatoire",
+      "avant 12 ans"
+     ]
+    },
+    "droite": {
+     "titre": "En rollers",
+     "lignes": [
+      "très conseillé"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Tout au fond de l'oreille, un petit organe sent si ma tête penche. Il aide mon cerveau à tenir l'équilibre !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "regarde loin",
-     "élan"
+     "oreille",
+     "cerveau",
+     "équilibre"
     ]
-   }
-  },
-  {
-   "texte": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche. Il aide ton cerveau à garder l'équilibre.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as de l'équilibre, Kenji !"
  },
  "carte": 580,
  "pays": "ss",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-04"
 }

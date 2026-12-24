@@ -7,51 +7,80 @@
  "eleve": "priya",
  "titre": "Ma voix parlée, ma voix chantée",
  "badge": "Priya présente son cours",
- "accroche": "Ma voix parlée, ma voix chantée",
+ "accroche": "Quel instrument as-tu toujours sur toi ?",
  "pages": [
   {
-   "texte": "Ta voix est ton premier instrument ! Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes.",
-   "dessin": {
-    "type": "image",
-    "src": 592
-   }
-  },
-  {
-   "texte": "Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "voix chantée",
-     "notes"
-    ]
-   }
-  },
-  {
-   "texte": "Avant de chanter, il faut s'échauffer, comme avant de courir. Tiens-toi debout, les épaules basses.",
-   "dessin": {
-    "type": "mot",
-    "mot": "échauffer",
-    "src": 592,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales.",
+   "texte": "Mon premier instrument n'est pas dans une boîte : c'est ma voix !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où se cache mon instrument ?"
+   }
+  },
+  {
+   "texte": "Avec la voix parlée, je raconte ou je chuchote. Avec la voix chantée, je tiens les sons plus longtemps.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Voix parlée",
+     "lignes": [
+      "je raconte",
+      "je chuchote"
+     ]
+    },
+    "droite": {
+     "titre": "Voix chantée",
+     "lignes": [
+      "je suis des notes",
+      "je tiens les sons"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avant de chanter, je m'échauffe : j'inspire par le nez, je souffle, puis je fais une sirène toute douce.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Debout",
+     "J'inspire",
+     "Je souffle",
+     "Sirène : ouuuu"
+    ]
+   }
+  },
+  {
+   "texte": "Dans ma gorge, deux petits plis vibrent très vite : ce sont les cordes vocales !",
+   "dessin": {
+    "type": "mot",
+    "mot": "cordes vocales"
+   }
+  },
+  {
+   "texte": "Et surtout, chanter, ce n'est pas crier ! Si ma gorge gratte, je me repose et je bois un peu d'eau.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chanter",
+     "lignes": [
+      "tout en douceur"
+     ]
+    },
+    "droite": {
+     "titre": "Crier",
+     "lignes": [
+      "fatigue la gorge"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle belle voix, Priya !"
  },
  "carte": 592,
  "pays": "vu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-17"
 }

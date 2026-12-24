@@ -7,51 +7,67 @@
  "eleve": "lucia",
  "titre": "Où vivent les habitants de la France ?",
  "badge": "Lucía présente son cours",
- "accroche": "Où vivent les habitants de la France ?",
+ "accroche": "68 millions d'habitants… mais où sont-ils tous ?",
  "pages": [
   {
-   "texte": "La France compte environ 68 millions d'habitants. Ils ne sont pas répartis de la même façon partout.",
+   "texte": "La France compte environ 68 millions d'habitants. Mais ils ne vivent pas tous au même endroit !",
    "dessin": {
-    "type": "image",
-    "src": 307
+    "type": "image"
    }
   },
   {
-   "texte": "La plupart vivent en ville : on dit que la population est surtout urbaine.",
+   "texte": "La plupart habitent en ville. Les plus grandes sont Paris, Marseille, Lyon et Toulouse.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "en ville",
-     "urbaine"
+     "Paris",
+     "Marseille",
+     "Lyon",
+     "Toulouse"
     ]
    }
   },
   {
-   "texte": "Les plus grandes villes sont Paris, Marseille, Lyon et Toulouse.",
+   "texte": "Il y a aussi beaucoup de monde au bord de la mer et dans les grandes vallées.",
    "dessin": {
     "type": "mot",
-    "mot": "Paris",
-    "src": 307,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "littoral"
    }
   },
   {
-   "texte": "La France compte près de 35 000 communes : certaines sont de très grandes villes, d'autres de tout petits villages.",
+   "texte": "En montagne et dans certaines campagnes, il y a moins d'habitants, et les villages sont petits.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Très peuplé",
+     "lignes": [
+      "les villes",
+      "le littoral"
+     ]
+    },
+    "droite": {
+     "titre": "Peu peuplé",
+     "lignes": [
+      "les montagnes",
+      "certaines campagnes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au total, la France a près de 35 000 communes ! Et la vôtre, elle est grande ou petite ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Votre commune : grande ou petite ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu connais la France, Lucía !"
  },
  "carte": 307,
  "pays": "gm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-03"
 }

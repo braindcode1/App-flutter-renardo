@@ -7,41 +7,69 @@
  "eleve": "lucia",
  "titre": "Le memory des rois",
  "badge": "Mon jeu préféré",
- "accroche": "Un nom, une histoire",
+ "accroche": "Qui se cache dans les jardins du roi ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des rois !",
+   "texte": "Trois symboles sont cachés sous des étoiles dorées. Je pars les chercher dans les allées !",
    "dessin": {
     "type": "question",
-    "texte": "Un nom, une histoire"
+    "texte": "Où sont les trois symboles ?"
    }
   },
   {
-   "texte": "Un nom, une histoire. On y joue dès 9 ans !",
+   "texte": "À chaque carrefour, je choisis une allée. Quand je trouve un symbole, je dis à quel roi il appartient.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le memory des rois",
-     "Dès 9 ans"
-    ],
-    "puces": true
+     "Je choisis une allée",
+     "Je trouve un symbole",
+     "Je nomme le roi"
+    ]
+   }
+  },
+  {
+   "texte": "François Ier, c'est le château de Chambord. Louis XIV, c'est le château de Versailles !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "François Ier",
+     "lignes": [
+      "Chambord"
+     ]
+    },
+    "droite": {
+     "titre": "Louis XIV",
+     "lignes": [
+      "Versailles"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et à Versailles, il y a la galerie des Glaces. Quel nom ! Vous aimeriez la visiter ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Versailles",
+     "galerie des Glaces"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En route, Votre Majesté !",
   "titre": "Le memory des rois",
-  "texte": "Un nom, une histoire",
+  "texte": "Trouve les trois symboles et leur roi.",
   "kit": "jardins",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Une visite royale, Lucía !"
  },
  "carte": 608,
  "pays": "bf",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-13"
 }

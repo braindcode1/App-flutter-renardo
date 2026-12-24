@@ -7,50 +7,70 @@
  "eleve": "emma",
  "titre": "My house, my family",
  "badge": "Emma présente son cours",
- "accroche": "My house, my family",
+ "accroche": "Where are you? Je suis dans quelle pièce ?",
  "pages": [
   {
-   "texte": "Les pièces de la maison : the kitchen (la cuisine), the bedroom (la chambre), the living room (le salon).",
+   "texte": "Je vous invite dans ma maison, in English! Voici the kitchen, the bedroom et the living room.",
    "dessin": {
-    "type": "image",
-    "src": 88
+    "type": "image"
    }
   },
   {
-   "texte": "Pour dire où l'on est : I'm in the kitchen. (je suis dans la cuisine).",
+   "texte": "Je prépare le dîner : « I'm cooking dinner. » Où suis-je ? In the kitchen, dans la cuisine !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "I'm cooking.",
+     "lignes": [
+      "Je cuisine."
+     ]
+    },
+    "droite": {
+     "titre": "I'm in the kitchen",
+     "lignes": [
+      "dans la cuisine"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Dans la famille, il y a mum, dad, sister et brother.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "mum : maman",
+     "dad : papa",
+     "sister : sœur",
+     "brother : frère"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "En Angleterre, maman se dit mum. Aux États-Unis, on dit plutôt mom ou mommy !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "the kitchen",
-     "I'm in the kitchen"
+     "mum",
+     "mom",
+     "mommy"
     ]
    }
   },
   {
-   "texte": "Pour dire ce que l'on fait en ce moment : I'm sleeping. (je dors), I'm watching TV. (je regarde la télé), I'm cooking dinner. (je prépare le dîner).",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I'm sleeping",
-     "I'm watching TV",
-     "I'm cooking dinner"
-    ]
-   }
-  },
-  {
-   "texte": "Mum, c'est maman en Angleterre. Aux États-Unis, on dit plutôt mom ou mommy.",
+   "texte": "Et maintenant, devinez : « I'm sleeping. » Dans quelle pièce suis-je ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "I'm sleeping. Where am I?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Welcome home, Emma! Bravo !"
  },
  "carte": 88,
  "pays": "es",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-18"
 }

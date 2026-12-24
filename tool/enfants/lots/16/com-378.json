@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Turquie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Turquie !",
+ "accroche": "Une ville sur deux continents, c'est possible ?",
  "pages": [
   {
-   "texte": "Capitale : Ankara. On y parle : turc.",
+   "texte": "Oui, c'est possible : la ville d'Istanbul, en Turquie, s'étend sur deux continents !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-tr.webp",
@@ -18,31 +18,56 @@
    }
   },
   {
-   "texte": "Istanbul s'étend sur deux continents.",
+   "texte": "Mais attention au piège : la capitale, ce n'est pas Istanbul, c'est Ankara !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ankara",
-     "Asie"
+    "type": "image",
+    "src": "assets/monde/capitale-tr.webp",
+    "legende": "Ankara"
+   }
+  },
+  {
+   "texte": "Ce pays était le cœur de l'Empire ottoman. Il est devenu une république en 1923.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Avant",
+      "texte": "l'Empire ottoman"
+     },
+     {
+      "date": "1923",
+      "texte": "la république"
+     }
     ]
    }
   },
   {
-   "texte": "À table ! Kebabs et baklavas.",
+   "texte": "Je me régale avec un kebab, puis un baklava ! On parle turc et on paie en livres turques.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Kebabs et baklavas"
+     "kebab",
+     "baklava",
+     "turc"
+    ]
+   }
+  },
+  {
+   "texte": "Et si on grimpait sur le mont Ararat ? Il culmine à 5 137 mètres !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mont Ararat",
+     "5 137 m"
     ]
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un pied sur chaque continent, Kenji !"
  },
  "carte": 372,
  "pays": "tr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-13"
 }

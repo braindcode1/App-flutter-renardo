@@ -7,53 +7,58 @@
  "eleve": "sofia",
  "titre": "Les décomposeurs du sol",
  "badge": "Sofia présente son cours",
- "accroche": "Les décomposeurs du sol",
+ "accroche": "Où disparaissent les feuilles mortes de la forêt ?",
  "pages": [
   {
-   "texte": "En forêt, les feuilles tombent chaque automne, et pourtant elles ne s'empilent pas sans fin.",
-   "dessin": {
-    "type": "image",
-    "src": 508
-   }
-  },
-  {
-   "texte": "Elles sont mangées et transformées par les décomposeurs.",
-   "dessin": {
-    "type": "mot",
-    "mot": "décomposeurs",
-    "src": 508,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "D'abord, de petits animaux, comme les cloportes et les vers de terre, découpent les feuilles en miettes.",
-   "dessin": {
-    "type": "mot",
-    "mot": "découpent",
-    "src": 508,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le champignon que tu vois en forêt n'est qu'une partie de l'être vivant : dans le sol, il a de longs filaments très fins, le mycélium.",
+   "texte": "Chaque automne, les feuilles tombent. Pourtant, elles ne s'empilent pas sans fin ! Alors, qui fait le ménage ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où vont les feuilles mortes ?"
+   }
+  },
+  {
+   "texte": "Ce sont les décomposeurs ! D'abord, les cloportes et les vers de terre découpent les feuilles en miettes.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Puis des champignons et des bactéries continuent le travail. Peu à peu, ça devient de l'humus, une terre sombre et souple.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Feuilles mortes",
+     "Miettes",
+     "Humus",
+     "Sels minéraux"
+    ]
+   }
+  },
+  {
+   "texte": "Les racines absorbent les sels minéraux, et l'arbre fabrique de nouvelles feuilles. Rien n'est perdu !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Feuille",
+     "Humus",
+     "Sels minéraux",
+     "Racines"
+    ]
+   }
+  },
+  {
+   "texte": "Et le champignon qu'on voit n'est qu'un morceau ! Sous terre, il a de longs filaments : le mycélium.",
+   "dessin": {
+    "type": "mot",
+    "mot": "mycélium"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as creusé le sujet, Sofia !"
  },
  "carte": 508,
  "pays": "tz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-22"
 }

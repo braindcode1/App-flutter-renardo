@@ -1,8 +1,8 @@
-# Monte les vidéos des enfants : les lots écrits dans tool/enfants/a-monter.txt (un numéro par ligne ; « 01-8 » = essai de 8 vidéos), une machine par lot → fichiers « videos-lot-NN » et « planches-lot-NN ».
+# Monte les vidéos des enfants : les lots écrits dans tool/enfants/a-monter.txt (un numéro par ligne ; « 01-8 » = essai de 8 vidéos, « 01-com » = une seule série), une machine par lot → fichiers « videos-lot-NN » et « planches-lot-NN ».
 name: Vidéos des enfants
 on:
   push:
-    branches: [claude/videos-riko-300]
+    branches: [claude/videos-riko-300, claude/renardeau-payant]
     paths: [tool/enfants/a-monter.txt]
 permissions:
   contents: read

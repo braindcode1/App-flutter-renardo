@@ -7,50 +7,58 @@
  "eleve": "emma",
  "titre": "J'écris une carte postale",
  "badge": "Emma présente son cours",
- "accroche": "J'écris une carte postale",
+ "accroche": "Comment écrit-on « cher Léo » en anglais ?",
  "pages": [
   {
-   "texte": "Une carte postale en anglais commence par Dear et le prénom : Dear Leo, (cher Léo).",
+   "texte": "« Dear Leo » : c'est comme ça qu'on commence une carte postale en anglais. Ça veut dire « cher Léo ».",
    "dessin": {
-    "type": "image",
-    "src": 94
+    "type": "image"
    }
   },
   {
-   "texte": "Puis on écrit quelques phrases simples : I am in London. (je suis à Londres), It's sunny. (il fait beau), I like the parks. (j'aime les parcs).",
+   "texte": "Ensuite, je raconte où je suis et le temps qu'il fait : I am in London. It's sunny!",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "I am in London",
-     "It's sunny",
-     "I like the parks"
-    ]
+    "type": "liste",
+    "lignes": [
+     "I am in London.",
+     "It's sunny.",
+     "I like the parks."
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "On termine par See you soon! (à bientôt !) ou Love, (bisous) et son prénom.",
+   "texte": "Pour finir, j'écris See you soon! Ça veut dire « à bientôt ! » Et je signe avec mon prénom.",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "etapes",
+    "lignes": [
+     "Dear Leo,",
+     "I am in London.",
      "See you soon!",
-     "Love"
+     "Emma"
     ]
    }
   },
   {
-   "texte": "En anglais, on dit la date avec un nombre « ordinal » : the 25th of April, mot à mot « le 25e d'avril ».",
+   "texte": "Pour la date, l'anglais a une surprise : the 25th of April, c'est mot à mot « le 25e d'avril » !",
+   "dessin": {
+    "type": "mot",
+    "mot": "the 25th of April"
+   }
+  },
+  {
+   "texte": "Et vous, à qui allez-vous envoyer une carte ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Dear… À qui écris-tu ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "What a nice postcard, Emma!"
  },
  "carte": 94,
  "pays": "ae",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-18"
 }

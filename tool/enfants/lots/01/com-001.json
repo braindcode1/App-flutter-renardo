@@ -7,50 +7,71 @@
  "eleve": "kenji",
  "titre": "Manger selon ses besoins",
  "badge": "Kenji présente son cours",
- "accroche": "Manger selon ses besoins",
+ "accroche": "Pourquoi j'ai si faim après le foot ?",
  "pages": [
   {
-   "texte": "Ton corps dépense de l'énergie tout le temps, même quand tu dors : ton cœur bat, tu respires, tu restes au chaud.",
+   "texte": "Même quand je dors, mon corps dépense de l'énergie : mon cœur bat et je respire !",
    "dessin": {
-    "type": "image",
-    "src": 501
+    "type": "image"
    }
   },
   {
-   "texte": "Cette énergie vient des aliments. Les besoins changent d'une personne à l'autre.",
+   "texte": "Cette énergie vient des aliments. Les pâtes et le pain, par exemple, donnent une énergie qui dure.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "énergie",
-     "aliments"
+     "pâtes",
+     "pain",
+     "énergie qui dure"
     ]
    }
   },
   {
-   "texte": "Ils dépendent de l'âge, de la taille et de l'activité.",
+   "texte": "Un jour de sport, on dépense plus. Alors on boit davantage d'eau et on a souvent plus faim.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "âge",
-     "taille",
-     "activité"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Jour calme",
+     "lignes": [
+      "moins d'énergie"
+     ]
+    },
+    "droite": {
+     "titre": "Jour de sport",
+     "lignes": [
+      "plus d'énergie",
+      "plus d'eau",
+      "souvent plus faim"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Pour rester en bonne santé, il est conseillé aux enfants de bouger au moins une heure par jour. Marcher et jouer dehors, ça compte !",
+   "texte": "On nous conseille de bouger au moins une heure par jour. Marcher et jouer dehors, ça compte !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Marcher",
+     "Jouer dehors",
+     "Une heure par jour"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et quand j'ai assez mangé, mon corps m'envoie un signal : la satiété. Vous le sentez, vous aussi ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "satiété"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Super clair, Kenji !"
  },
  "carte": 501,
  "pays": "cy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-01"
 }

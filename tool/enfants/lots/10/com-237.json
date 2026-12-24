@@ -7,41 +7,61 @@
  "eleve": "lucia",
  "titre": "Le vote pas à pas",
  "badge": "Mon jeu préféré",
- "accroche": "On vote pour de vrai",
+ "accroche": "Comment choisir une sortie quand personne n'est d'accord ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le vote pas à pas !",
+   "texte": "Les animaux veulent faire une sortie, mais laquelle ? Pour choisir, ils votent !",
    "dessin": {
     "type": "question",
-    "texte": "On vote pour de vrai"
+    "texte": "Quelle sortie va gagner ?"
    }
   },
   {
-   "texte": "On vote pour de vrai. On y joue dès 8 ans !",
+   "texte": "Dans le jeu, je regarde le dépouillement. Puis je trouve la sortie qui gagne, ou je compte les voix.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde les votes",
+     "Je compte les voix",
+     "Je trouve qui gagne"
+    ]
+   }
+  },
+  {
+   "texte": "Un vrai vote, c'est pareil : je choisis en secret, je glisse mon bulletin dans l'urne, et on compte les voix.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le vote pas à pas",
-     "Dès 8 ans"
+     "Je choisis en secret",
+     "Je glisse mon bulletin",
+     "On compte les voix"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et si mon idée perd ? J'accepte le résultat, car tout le monde a pu donner son avis.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "J'accepte le résultat"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je compte les voix des animaux !",
   "titre": "Le vote pas à pas",
-  "texte": "On vote pour de vrai",
+  "texte": "Quelle sortie a gagné le vote ?",
   "kit": "vote-classe",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "A voté ! Bravo Lucía !"
  },
  "carte": 292,
  "pays": "sn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-25"
 }

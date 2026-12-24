@@ -7,50 +7,74 @@
  "eleve": "emma",
  "titre": "Musiques du monde",
  "badge": "Emma présente son cours",
- "accroche": "Musiques du monde",
+ "accroche": "Un instrument né d'un bidon de pétrole ? Oui !",
  "pages": [
   {
-   "texte": "Il existe des milliers d'instruments dans le monde.",
+   "texte": "Aux îles de Trinité-et-Tobago, on a transformé des bidons en instruments : c'est le steel drum !",
    "dessin": {
-    "type": "image",
-    "src": 611
-   }
-  },
-  {
-   "texte": "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Afrique de l'Ouest",
-     "kora"
+    "type": "etapes",
+    "lignes": [
+     "Un bidon en métal",
+     "On le martèle",
+     "Il fait des notes !"
     ]
    }
   },
   {
-   "texte": "Le djembé est un tambour que l'on frappe à mains nues. En Inde, le sitar est un grand luth au son vibrant.",
+   "texte": "Partout, on fabrique de la musique avec ce qu'on a autour de soi : du bois, des peaux, du métal…",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "djembé",
-     "Inde",
-     "sitar"
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes.",
+   "texte": "En Afrique de l'Ouest, la kora a 21 cordes, et le djembé se frappe à mains nues.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "La kora",
+     "lignes": [
+      "21 cordes"
+     ]
+    },
+    "droite": {
+     "titre": "Le djembé",
+     "lignes": [
+      "un tambour"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "On voyage encore ? Le sitar en Inde, le koto au Japon, la flûte de Pan dans les Andes !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Inde : le sitar",
+     "Japon : le koto",
+     "Andes : la flûte de Pan",
+     "Bretagne : la cornemuse"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de ces musiques s'apprennent à l'oreille : on écoute, on imite, puis on transmet.",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "On écoute",
+     "On imite",
+     "On transmet"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel tour du monde, Emma !"
  },
  "carte": 611,
  "pays": "hu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-04"
 }

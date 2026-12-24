@@ -7,51 +7,58 @@
  "eleve": "malik",
  "titre": "Les outils et leur usage",
  "badge": "Malik présente son cours",
- "accroche": "Les outils et leur usage",
+ "accroche": "Pourquoi la scie a-t-elle des dents ?",
  "pages": [
   {
-   "texte": "Un outil est un objet qui aide à faire un travail. Chaque outil a un usage précis. Le marteau sert à enfoncer un clou.",
+   "texte": "Un outil nous aide à faire un travail. Le marteau enfonce un clou, le tournevis tourne une vis.",
    "dessin": {
-    "type": "image",
-    "src": 280
+    "type": "liste",
+    "lignes": [
+     "marteau : enfoncer",
+     "tournevis : visser",
+     "scie : couper"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le tournevis sert à visser ou à dévisser une vis. La scie sert à couper le bois.",
+   "texte": "Sa forme n'est pas un hasard : la scie a des dents pour couper, le marteau une tête lourde pour taper.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tournevis",
-     "scie"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "La scie",
+     "lignes": [
+      "des dents"
+     ]
+    },
+    "droite": {
+     "titre": "Le marteau",
+     "lignes": [
+      "une tête lourde"
+     ]
+    },
+    "signe": "et"
    }
   },
   {
-   "texte": "Au jardin, la pelle sert à creuser et l'arrosoir sert à arroser.",
+   "texte": "Au jardin, il y a la pelle et l'arrosoir. En classe, la règle et le taille-crayon sont aussi des outils !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les premiers outils étaient des pierres taillées. Elles ont plus de deux millions d'années !",
    "dessin": {
     "type": "mot",
-    "mot": "pelle",
-    "src": 280,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Les premiers outils étaient des pierres taillées : ils ont été fabriqués il y a plus de deux millions d'années.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "pierres taillées"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Du beau travail, Malik !"
  },
  "carte": 280,
  "pays": "in",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-30"
 }

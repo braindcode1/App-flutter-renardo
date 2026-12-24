@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Belize",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Belize !",
+ "accroche": "Des pyramides en Amérique ? Mais oui, au Belize !",
  "pages": [
   {
-   "texte": "Capitale : Belmopan. On y parle : anglais, créole, espagnol.",
+   "texte": "On part pour le Belize, en Amérique centrale. On y trouve de grandes pyramides mayas !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-bz.webp",
@@ -18,31 +18,55 @@
    }
   },
   {
-   "texte": "On y trouve de grandes pyramides mayas.",
+   "texte": "Sa capitale, c'est Belmopan. On y parle anglais, créole et espagnol : trois langues pour se faire des amis !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-bz.webp",
+    "legende": "Belmopan"
+   }
+  },
+  {
+   "texte": "Il est 24 fois plus petit que la France. Ses voisins sont le Mexique et le Guatemala.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Belize",
+     "lignes": [
+      "24 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "24 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Doyle's Delight, mesure 1 124 mètres.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Belmopan",
-     "Amérique centrale"
+     "Doyle's Delight",
+     "1 124 m"
     ]
    }
   },
   {
-   "texte": "À table ! Riz et haricots au coco.",
+   "texte": "À table, on sert du riz et des haricots au coco. Qui veut goûter ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Riz et haricots au coco"
-    ]
+    "type": "question",
+    "texte": "Du riz au coco, ça vous tente ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quelle exploration, bravo Sofia !"
  },
  "carte": 36,
  "pays": "bz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-16"
 }

@@ -7,50 +7,77 @@
  "eleve": "emma",
  "titre": "I love swimming : mes loisirs et mon avis",
  "badge": "Emma présente son cours",
- "accroche": "I love swimming : mes loisirs et mon avis",
+ "accroche": "Comment dire « j'adore nager » en anglais ?",
  "pages": [
   {
-   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager), I really like music. (j'aime beaucoup la musique).",
+   "texte": "I love swimming! Ça veut dire : j'adore nager. Je vous apprends à parler de vos loisirs en anglais !",
    "dessin": {
-    "type": "image",
-    "src": 97
+    "type": "image"
    }
   },
   {
-   "texte": "I like football. (j'aime le foot), I don't like rugby. (je n'aime pas le rugby).",
+   "texte": "Si j'aime, je dis : I like football. Si je n'aime pas, je dis : I don't like rugby.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "I like football",
-     "I don't like rugby"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "I like",
+     "lignes": [
+      "football"
+     ]
+    },
+    "droite": {
+     "titre": "I don't like",
+     "lignes": [
+      "rugby"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Pour relier deux idées : and (et), or (ou), but (mais).",
+   "texte": "Pour donner mon avis : It's fantastic, c'est génial ! It's boring, c'est ennuyeux.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "and",
-     "or",
-     "but"
-    ]
+    "type": "liste",
+    "lignes": [
+     "It's fantastic! → génial !",
+     "It's funny. → drôle",
+     "It's boring. → ennuyeux"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le football se dit football en Angleterre, mais soccer aux États-Unis, où le mot football désigne un autre sport !",
+   "texte": "Le football se dit football en Angleterre, mais soccer aux États-Unis. Là-bas, football désigne un autre sport !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Angleterre",
+     "lignes": [
+      "football"
+     ]
+    },
+    "droite": {
+     "titre": "États-Unis",
+     "lignes": [
+      "soccer"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Alors, vous êtes d'accord avec moi ? Répondez : I agree, ou bien : I don't agree !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "I agree ou I don't agree ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Fantastic, Emma!"
  },
  "carte": 97,
  "pays": "mg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-15"
 }

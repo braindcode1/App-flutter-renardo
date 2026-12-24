@@ -7,51 +7,45 @@
  "eleve": "aya",
  "titre": "Capteurs et actionneurs",
  "badge": "Aya présente son cours",
- "accroche": "Capteurs et actionneurs",
+ "accroche": "Comment la porte du magasin sait-elle que j'arrive ?",
  "pages": [
   {
-   "texte": "Une porte automatique suit toujours le même chemin.",
+   "texte": "La porte s'ouvre toute seule, et pourtant ce n'est pas de la magie ! Un capteur détecte que je suis là.",
    "dessin": {
-    "type": "image",
-    "src": 549
+    "type": "image"
    }
   },
   {
-   "texte": "D'abord, un capteur mesure ou détecte quelque chose autour de lui : ici, une présence.",
+   "texte": "Ensuite, un petit ordinateur suit son programme : si quelqu'un est à moins de 2 mètres, alors ouvrir.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "capteur",
-     "mesure ou détecte"
+    "type": "mot",
+    "mot": "moins de 2 mètres"
+   }
+  },
+  {
+   "texte": "Enfin, l'actionneur agit : un moteur fait glisser la porte. Retenez bien : le capteur informe, l'actionneur agit !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le capteur informe",
+     "Le programme décide",
+     "L'actionneur agit"
     ]
    }
   },
   {
-   "texte": "Il envoie une information. Ensuite, un petit ordinateur, la carte de commande, suit son programme : « si quelqu'un est à moins de 2 mètres, alors ouvrir ».",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "information",
-     "carte de commande",
-     "si",
-     "alors"
-    ]
-   }
-  },
-  {
-   "texte": "Un téléphone contient de nombreux capteurs : c'est grâce à l'un d'eux que l'image tourne quand on penche l'écran.",
+   "texte": "Un téléphone aussi a plein de capteurs. C'est grâce à l'un d'eux que l'image tourne quand on penche l'écran !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et dans un téléphone ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as capté notre attention, Aya !"
  },
  "carte": 549,
  "pays": "lk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-01"
 }
