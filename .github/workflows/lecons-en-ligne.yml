@@ -1,0 +1,29 @@
+# Met en ligne des leçons déjà montées et contrôlées par « Leçons du monde » : version « videos-riko-2 », 20 machines.
+# Lancé quand tool/riko/lots/lecons-en-ligne.txt change (le numéro du calcul à reprendre). Mettre ensuite la liste à jour (tool/riko/liste-videos.py).
+name: Leçons en ligne
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/lecons-en-ligne.txt]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: lecons-en-ligne
+jobs:
+  ranger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          rate=0
+          gh run download "$(grep -oE '^[0-9]+' tool/riko/lots/lecons-en-ligne.txt)" -n lecons-monde-${{ matrix.part }} -D v -R "$GITHUB_REPOSITORY"
+          while read -r f; do bash tool/riko/en-ligne.sh "$f" || rate=1; done < <(find v -name 'lecon-*.mp4' | sort)
+          exit $rate
