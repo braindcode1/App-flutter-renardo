@@ -1,0 +1,47 @@
+{
+ "theme": "cours",
+ "musique": "musique-aventure.mp3",
+ "debut": "couverture.jpg",
+ "sortie": "video.mp4",
+ "scenes": [
+  {
+   "modele": "accroche",
+   "titre": "Vrai ou faux ?",
+   "images": [
+    "perso-riko-reflechit.webp"
+   ],
+   "voix": "/voix-riko/bibliotheque/<id>.mp3",
+   "texte": "Le texte exact de cette voix."
+  },
+  {
+   "modele": "quiz",
+   "titre": "À toi !",
+   "images": [
+    "lecon-131.webp"
+   ],
+   "question": "2 + 2 = 4",
+   "reponse": true,
+   "voix": "/voix-riko/bibliotheque/<id>.mp3",
+   "texte": "Le texte exact de cette voix."
+  },
+  {
+   "modele": "carte",
+   "titre": "Ta carte",
+   "images": [
+    "livre-001-post.jpg"
+   ],
+   "duree": 2.5,
+   "texte": "Une carte à gagner !"
+  },
+  {
+   "modele": "fin",
+   "titre": "L'école de Riko",
+   "images": [
+    "perso-riko-salut.webp",
+    "perso-lina-salut.webp"
+   ],
+   "phrase": "Un petit pas chaque jour",
+   "duree": 2.5
+  }
+ ]
+}
