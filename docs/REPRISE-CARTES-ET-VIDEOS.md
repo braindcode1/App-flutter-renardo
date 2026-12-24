@@ -27,3 +27,11 @@ Branche `claude/videos-riko-300`, à fusionner dans `claude/renardeau-payant` (l
 - Les textes des 623 cartes sont écrits de mémoire : pays, saisons, animaux et fruits sont à relire.
 - « Ultra Instinct » est un nom de Dragon Ball. Avant une mise en vente, un nom à nous est plus sûr : constante `nomUltra`, et les voix `cartes-cri`, `cartes-ultra`, `cartes-voici-ultra`, `cartes-supreme`, `fin-supreme`.
 - Les voix n'ont été contrôlées que par transcription, pas à l'oreille.
+
+## Livres à imprimer (24 décembre 2026)
+- Dans l'application : « Mon livre des cartes » (il se colorie avec les cartes gagnées) et « Mes livres à imprimer » (carnet de l'élève, carnet du parent avec les réponses et les vrais diplômes, cartes à découper, jeux, diplômes). Écrans : `lib/ecrans/{livre_cartes,carnets,fabrication}.dart`, PDF : `lib/app/carnets_pdf.dart`, images : `assets/carnets/`.
+- Pages dessinées dans Figma, puis exportées ; les six éléments et les 26 matières y sont.
+- Fabrication des grands PDF : `tool/carnets/` (cartes_test, diplomes_test, jeux_test, puis `livre.py`, `carnets.py`, `jeux.py`). Les PDF ne vont jamais dans Git.
+- Le numéro de version n'a pas été changé (1.14.0+16) : à monter avant la mise en production.
+- À contrôler sur un vrai téléphone et une vraie imprimante : rien n'a été essayé autrement que dans les tests.
+- Vidéos des enfants : les 500 « com » sont montées (calcul 51612328273), les 500 « devoir » sont en cours (calcul 51630777419).

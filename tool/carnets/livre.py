@@ -22,8 +22,8 @@ familles = sorted({x['num']: x for f in D.glob('familles-*.json') for x in json.
 assert len(familles) == len(ia['activites']), 'il manque des familles'
 lecons = {a['num']: a for a in ia['activites']}
 matieres = [m for m in ia['matieres'] if any(f['matiere'] == m['id'] for f in familles)]
-ELEMENTS = {'eau': ("L'Eau", '#1492C8', '#07365C', '#9BE8FF'), 'feu': ('Le Feu', '#E8481C', '#5C1206', '#FFC55A'), 'air': ("L'Air", '#8A5BE0', '#2B1660', '#E6D6FF'),
-            'vent': ('Le Vent', '#35A79C', '#0B4540', '#D8FFF4'), 'terre': ('La Terre', '#3F9A3A', '#173F16', '#F2E27A')}
+ELEMENTS = {'eau': ("L'Eau", '#1492C8', '#07365C', '#9BE8FF'), 'feu': ('Le Feu', '#E8481C', '#5C1206', '#FFC55A'), 'air': ("L'Air", '#35A79C', '#0B4540', '#D8FFF4'),
+            'ether': ("L'Éther", '#8A5BE0', '#2B1660', '#E6D6FF'), 'terre': ('La Terre', '#3F9A3A', '#173F16', '#F2E27A')}
 OR = ('', '#C98A00', '#101A3C', '#FFE28A')
 
 
@@ -73,7 +73,7 @@ def tableau(src, haut, large, gauche=None):
 
 
 ELEVES = dict(x.split(':') for x in ('maths:maths chimie:sciences emc:bravo argent:maths art:peinture techno:decoupage sport:sport securite:sport ia:sciences citoyennete:bravo monde:monde temps:ecriture '
-             'terre:sciences logique:cartes apprendre:lecture anglais:monde francais:ecriture espagnol:monde musique:musique contes:lecture histoire:lecture biologie:nature geographie:monde cuisine:nature').split())
+             'terre:sciences logique:cartes apprendre:lecture anglais:monde francais:ecriture espagnol:monde musique:musique contes:lecture histoire:lecture biologie:nature geographie:monde cuisine:nature cultures:bravo langues:monde').split())
 CISEAUX = '<svg class="cis" viewBox="0 0 24 24"><g fill="#fff" stroke="#23324A" stroke-width="2.4" stroke-linecap="round"><path d="M7.6 7.6 21 18M7.6 16.4 21 6"/><circle cx="5" cy="6" r="3"/><circle cx="5" cy="18" r="3"/></g></svg>'
 page = lambda corps, style='', cl='': f'<section class="p {cl}" style="{style}">{corps}</section>'
 figma = lambda nom: page(f'<img class="plein" src="{FIGMA}/{nom}.jpg">')
@@ -109,6 +109,9 @@ def partie(k):
     for m in ms:
         fs = [f for f in familles if f['matiere'] == m['id']]
         if ESSAI: fs = fs[:6]
+        if m['id'] == 'cultures':  # le sixième élément, l'Amour, a son jardin
+            am = ("L'Amour", '#E0446A', '#6B1230', '#FFC2D2')
+            p += [figma('element-amour'), page(f'<div class="tete" style="top:40mm;height:22mm;font-size:30pt;justify-content:center;border-radius:11mm;left:40mm;right:40mm">Le jardin de l\'Amour</div><p style="position:absolute;top:80mm;left:25mm;right:25mm;text-align:center;font:700 17pt/1.5 B;color:{am[2]}">L\'Amour ne bat personne\u00a0: il réunit les cinq autres éléments.<br>Les cartes de «\u00a0Le monde et nous\u00a0» gagnent dix points de plus.</p>{tableau(scene("profs/cultures"), 125, 150)}<div class="pied">§</div>', teinte(am, k))]
         p += [figma('matiere-' + m['id']), liste(m, fs, e, k)]
         p += feuilles([(f'{x}-{f["num"]}-r', f'{x}-{f["num"]}-v') for f in fs for x in ('animal', 'vege', 'nature')], e, k, m['titre'], [scene('profs/' + m['id'])])
         p += feuilles([(f'ultra-{f["num"]}-r', f'ultra-{k}-v') for f in fs], e, k, m['titre'] + ' · Ultra Instinct', [scene('eleves/eleves-' + ELEVES[m['id']])])
@@ -123,7 +126,7 @@ def fin():
     de = lambda m: next(f['element'] for f in familles if f['matiere'] == m['id'])
     return (feuilles([(f'pays-{c}-r', f'pays-{c}-v') for c in codes], OR, 'or', 'Les cartes pays', [scene('eleves/eleves-monde')])
             + feuilles([(f'magie-{m["id"]}-r', f'ultra-{de(m)}-v') for m in sorted(matieres, key=lambda m: list(ELEMENTS).index(de(m)))], OR, 'or', 'Les cartes magiques', [scene('eleves/eleves-cartes')])
-            + feuilles([(f'element-{k}-r', f'ultra-{k}-v') for k in ELEMENTS] + [('supreme-r', 'ultra-terre-v')], OR, 'or', 'Les cinq éléments et la carte suprême', [scene('eleves/eleves-bravo')]) + [figma('supreme'), figma('dos')])
+            + feuilles([(f'element-{k}-r', f'ultra-{k}-v') for k in ELEMENTS] + [('supreme-r', 'ultra-terre-v')], OR, 'or', 'Les éléments et la carte suprême', [scene('eleves/eleves-bravo')]) + [figma('supreme'), figma('dos')])
 
 
 CONTROLE = """document.querySelectorAll('.face').forEach(p=>{const v=p.nextElementSibling,A=[...p.querySelectorAll('.k')],B=[...v.querySelectorAll('.k')];A.forEach((a,i)=>{const b=B[i-i%3+2-i%3],x=a.getBoundingClientRect(),y=b.getBoundingClientRect(),P=p.getBoundingClientRect(),V=v.getBoundingClientRect(),n=s=>(s||'').replace(/-[rv]$/,'');
@@ -137,7 +140,7 @@ if __name__ == '__main__':
     assert all(len(ps) % 2 == 0 for _, ps in parts), 'une partie a un nombre impair de pages : les dos seraient décalés'
     vues = [c for _, ps in parts for x in ps for c in __import__('re').findall(r'data-c="((?!ultra-[a-z])[^"]+)"', x)]
     assert len(vues) == len(set(vues)), 'une carte est en double'
-    if not ESSAI: assert len(vues) == len(familles) * 7 + 86 * 2 + 24 + 6, f'cartes manquantes : {len(vues)}'
+    if not ESSAI: assert len(vues) == len(familles) * 7 + 2 * len({f['pays'] for f in familles if f['pays']}) + len(matieres) + 6, f'cartes manquantes : {len(vues)}'
     num = 0
     for nom, ps in parts:
         out = []

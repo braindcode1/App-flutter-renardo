@@ -46,9 +46,10 @@ photo = lambda j, cote=560: image(j['image'], cote, 'jpg')
 recto_verso = lambda j: 'recto verso' in j['etapes'][0]
 
 PROF = {m: p for p, m in re.findall(r"Personnage\('(\w+)', \"[^\"]*\", \"[^\"]*\", '(\w+)'", open(A('lib/data/personnages.dart')).read())}
+PROF |= {'cultures': PROF['emc'], 'langues': PROF['monde']}
 PROF.pop('biologie', None)  # l'écureuil roux se confond avec un renard : Riko le remplace
 # la scène d'élèves qui va avec chaque matière
-ELEVES = dict(francais='lecture', contes='lecture', histoire='lecture', maths='maths', argent='maths', logique='cartes', emc='cartes', biologie='nature', cuisine='nature', temps='nature', terre='sciences', chimie='sciences', techno='sciences', ia='sciences', art='peinture', musique='musique', sport='sport', securite='sport', geographie='monde', monde='monde', anglais='monde', espagnol='monde', apprendre='ecriture', citoyennete='ecriture')
+ELEVES = dict(cultures='bravo', langues='monde', francais='lecture', contes='lecture', histoire='lecture', maths='maths', argent='maths', logique='cartes', emc='cartes', biologie='nature', cuisine='nature', temps='nature', terre='sciences', chimie='sciences', techno='sciences', ia='sciences', art='peinture', musique='musique', sport='sport', securite='sport', geographie='monde', monde='monde', anglais='monde', espagnol='monde', apprendre='ecriture', citoyennete='ecriture')
 
 
 def prof(m, cote=460):

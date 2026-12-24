@@ -15,7 +15,6 @@ import 'package:renardeau/data/familles.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/carte_devoir.dart';

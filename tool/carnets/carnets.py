@@ -39,11 +39,12 @@ PROFS = {}
 for ligne in re.findall(r"Personnage\('(\w+)', \"([^\"]+)\", \"([^\"]+)\", '(\w*)'", (RACINE / 'lib/data/personnages.dart').read_text()):
     PROFS[ligne[0]] = dict(nom=ligne[1], role=ligne[2], matiere=ligne[3])
 TEINTE = {}  # la couleur de l'élément de la matière, la même que sur les cartes et les fonds
-for c1, c2, ms in (('#0B6FA0', '#E3F4FD', 'maths chimie emc argent'), ('#CB3A10', '#FFECE2', 'art techno sport securite ia'), ('#6B3CC4', '#F0E9FD', 'citoyennete monde temps terre logique apprendre'),
+for c1, c2, ms in (('#0B6FA0', '#E3F4FD', 'maths chimie emc argent'), ('#CB3A10', '#FFECE2', 'art techno sport securite ia'), ('#6B3CC4', '#F0E9FD', 'citoyennete monde temps terre logique apprendre langues'), ('#B3224C', '#FFE6ED', 'cultures'),
                    ('#167A71', '#E0F5F2', 'anglais francais espagnol musique contes'), ('#2B7A2C', '#E8F5E2', 'histoire biologie geographie cuisine')):
     for m in ms.split(): TEINTE[m] = (c1, c2)
 for m in MAT.values(): m['couleur'], m['clair'] = TEINTE.get(m['id'], (m['couleur'], m['clair']))
 PROF_DE = {p['matiere']: k for k, p in PROFS.items() if p['matiere']}
+PROF_DE |= {m: PROF_DE[v] for m, v in re.findall(r"'(\w+)': '(\w+)'", re.search(r'_voisins = \{(.*?)\}', (RACINE / 'lib/data/personnages.dart').read_text())[1])}
 MAGIE = dict(re.findall(r"'(\w+)': '((?:[^'\\]|\\.)+)',", (RACINE / 'lib/data/familles.dart').read_text().split('const objetsMagiques')[1].split('};')[0]))
 MAGIE = {k: v.replace("\\'", "'") for k, v in MAGIE.items()}
 
@@ -121,7 +122,7 @@ SC_ELEVES = {  # les scènes d'élèves de chaque matière, à tour de rôle
     'maths': ('maths', 'ecriture', 'cartes'), 'argent': ('maths', 'cartes'), 'logique': ('cartes', 'maths'), 'chimie': ('sciences', 'nature'), 'biologie': ('nature', 'sciences'),
     'terre': ('monde', 'sciences'), 'geographie': ('monde', 'nature'), 'monde': ('monde', 'lecture'), 'histoire': ('lecture', 'ecriture'), 'art': ('peinture', 'decoupage'), 'musique': ('musique', 'bravo'),
     'sport': ('sport', 'bravo'), 'francais': ('lecture', 'ecriture'), 'contes': ('lecture', 'peinture'), 'anglais': ('lecture', 'monde'), 'espagnol': ('monde', 'cartes'), 'techno': ('decoupage', 'sciences'),
-    'ia': ('sciences', 'ecriture'), 'cuisine': ('nature', 'decoupage'), 'emc': ('bravo', 'cartes'), 'citoyennete': ('ecriture', 'bravo'), 'securite': ('sport', 'lecture'), 'temps': ('ecriture', 'nature'), 'apprendre': ('ecriture', 'lecture')}
+    'ia': ('sciences', 'ecriture'), 'cuisine': ('nature', 'decoupage'), 'emc': ('bravo', 'cartes'), 'citoyennete': ('ecriture', 'bravo'), 'securite': ('sport', 'lecture'), 'temps': ('ecriture', 'nature'), 'cultures': ('bravo', 'monde'), 'langues': ('monde', 'lecture'), 'apprendre': ('ecriture', 'lecture')}
 
 def scene(m, qui='prof', nom=None, eleve=None, legende='', classe=''):
     """Une grande image : le professeur ou les élèves en action, ou, en attendant, les personnages déjà dessinés."""

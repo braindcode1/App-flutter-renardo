@@ -1,3 +1,4 @@
+import 'aventure.dart';
 import 'cartes.dart';
 import 'familles.dart';
 
@@ -16,7 +17,7 @@ abstract final class ImagesLivre {
   static String lecon(String id) => '$_d/lecon-$id.webp';
 
   /// Les premières pages du livre imprimé d'une matière : un nombre pair, pour que les cartes commencent sur un recto.
-  static List<String> avant(CarteMagique m) => [cartes, '$_d/livre-a-toi.webp', regles, decouper, '$_d/livre-professeurs.webp', '$_d/livre-eleves.webp', element(m.element), matiere(m.id)];
+  static List<String> avant(CarteMagique m) => [cartes, '$_d/livre-a-toi.webp', regles, decouper, '$_d/livre-professeurs.webp', '$_d/livre-eleves.webp', m.id == jardinAmour.matieres.first ? '$_d/element-amour.webp' : element(m.element), matiere(m.id)];
   static const apres = [supreme, dos];
 }
 
