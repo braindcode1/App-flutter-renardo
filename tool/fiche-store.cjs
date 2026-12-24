@@ -45,5 +45,19 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
     }
     await p.close();
   }
+  // la bannière (1024 × 500) : Riko, sa famille et des profs
+  const b = await nav.newPage({ viewport: { width: 1024, height: 500 } });
+  const image = (f) => lire(path.join(R, f), 'image/webp');
+  await b.setContent(`<!doctype html><meta charset="utf-8"><style>@font-face{font-family:B;src:url(${police})}@font-face{font-family:N;src:url(${nunito})}*{box-sizing:border-box;margin:0}
+body{width:1024px;height:500px;overflow:hidden;position:relative;color:#fff;font-family:N;background:radial-gradient(circle at 76% 46%,#6CCB96 0 30%,#3FA876 30.2% 46%,#2F9E6E 46.2% 60%,#23835A 60.2%)}
+h1{position:absolute;left:52px;top:44px;font:800 104px/.92 B;letter-spacing:-1px;text-shadow:0 5px 0 rgba(0,0,0,.16)}h1 b{color:#FFD23F}
+p{position:absolute;left:54px;top:258px;font-size:33px;line-height:1.2}
+.p{position:absolute;left:52px;top:362px;display:flex;gap:10px}.p img{width:84px;height:84px;border-radius:50%;border:4px solid #fff;object-fit:cover;object-position:top;background:#FFF8EC}
+.r{position:absolute;right:26px;bottom:-8px;height:472px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.3))}</style>
+<h1>L’école<br><b>de Riko</b></h1><p>J’apprends, puis je joue !<br>Du CP à la sixième</p>
+<div class="p">${['souris', 'ours', 'loup', 'tomate', 'brocoli'].map((n) => `<img src="${image(`assets/profs/${n}.webp`)}">`).join('')}</div>
+<img class="r" src="${image('assets/renardeau/renardeau-famille.webp')}">`);
+  await b.evaluate(() => document.fonts.ready); await b.waitForTimeout(150);
+  await b.screenshot({ path: path.join(R, 'play/feature-graphic.png') });
   await nav.close();
 })();

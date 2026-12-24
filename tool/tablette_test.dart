@@ -11,6 +11,9 @@ import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/devoirs.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/app/carnets_pdf.dart';
+import 'package:renardeau/ecrans/carnets.dart';
+import 'package:renardeau/ecrans/livre_cartes.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/atelier.dart';
@@ -104,6 +107,9 @@ void main() {
     'fiche-jeu': (p) => app(FicheJeu(jeu: jeux.firstWhere((j) => j.id == 'course-du-zodiaque'), contenu: contenu, progres: p, onActivites: () {})),
     'jeu': (p) => app(EcranJeu(jeu: jeux.firstWhere((j) => j.id == 'course-du-zodiaque'), contenu: contenu, progres: p)),
     'kits': (p) => app(EcranKits(contenu: contenu, progres: p)),
+    'livres': (p) => app(EcranCarnets(contenu: contenu, progres: p)),
+    'livre-cartes': (p) => app(EcranLivreCartes(contenu: contenu, progres: p)),
+    'livre': (p) => app(EcranLivre(livre: Livre.values.first, classe: classes.firstWhere((c) => c.age != null), contenu: contenu, progres: p)),
     'kit': (p) => app(EcranKit(kit: kits.first, contenu: contenu, progres: p)),
     'personnages': (p) => app(EcranPersonnages(progres: p)),
     'enfants': (p) => app(EcranEnfants(progres: p)),
