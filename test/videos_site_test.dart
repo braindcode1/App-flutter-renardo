@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
@@ -72,6 +73,14 @@ void main() {
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: id);
       expect(v.taille, greaterThan(100000), reason: id);
       expect(v.duree, inInclusiveRange(10, 90), reason: id);
+    }
+  });
+
+  test('les vidéos sont compressées avant d\'être mises en ligne (tool/COMPRESSION.md)', () {
+    for (final (nom, limite) in [('videos-cours', 5000000), ('tutos-jeux', 2000000)]) {
+      final videos = (jsonDecode(File('assets/data/$nom.json').readAsStringSync()) as Map<String, dynamic>)['videos'] as Map<String, dynamic>;
+      final lourdes = [for (final MapEntry(:key, :value) in videos.entries) if (((value as Map)['taille'] as int) > limite) key];
+      expect(lourdes, isEmpty, reason: '$nom : trop lourdes, lancer python3 tool/compresser-video.py avant la mise en ligne');
     }
   });
 }
