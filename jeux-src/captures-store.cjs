@@ -31,10 +31,10 @@ const scenes = {
     await page.evaluate(() => window.carte.parler(9, { bouche: 'D7/w4x'.repeat(30), debut: Date.now() }));
     await page.waitForTimeout(2600);
   },
-  /** Le grand monde : Renardeau marche vers l'arbre des cinq mondes. */
+  /** Le grand monde : Renardeau sur le chemin du temple de la Terre. */
   async aventure(page) {
-    await aventure(page, process.env.MONDE || 'arbre');
-    await page.evaluate((z) => window.aventure.placer(0, z, Math.PI), Number(process.env.Z || 17));
+    await aventure(page, 'terre');
+    await page.evaluate((z) => window.aventure.placer(0, z, Math.PI), 24);
     await page.waitForTimeout(3000);
   },
   /** La course de karts, lancée, au milieu de la piste. */
