@@ -175,7 +175,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
     final pages = entamees.fold(1, (n, s) => n + PageEquipe.pages(a, s));
     return [
       _bloc([
-        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; Riko est le capitaine !', style: t.bodyMedium),
+        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; son prof est le capitaine !', style: t.bodyMedium),
         if (entamees.isNotEmpty) ...[
           const SizedBox(height: 12),
           Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Riko', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
@@ -344,8 +344,8 @@ class _ChoixCollection extends StatelessWidget {
               child: Carte(
                 key: Key('collection-${c.name}'),
                 padding: const EdgeInsets.all(8),
-                couleur: p.collection == c ? const [Color(0xFFE3F3E9), Color(0xFFFFE6F1)][c.index] : Colors.white,
-                bord: p.collection == c ? const [Couleurs.sapin, Color(0xFFC2457F)][c.index] : null,
+                couleur: p.collection == c ? c.clair : Colors.white,
+                bord: p.collection == c ? c.couleur : null,
                 onTap: () => p.choisirCollection(c),
                 child: Row(children: [
                   ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset(c.image(c.vedette), width: 52, height: 52, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox(width: 52, height: 52))),

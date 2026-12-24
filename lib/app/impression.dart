@@ -76,7 +76,7 @@ const _parFeuille = 9;
 /// Une carte prête à imprimer : ses deux faces et les images à charger avant.
 typedef CarteAImprimer = ({Widget recto, Widget verso, List<String> images});
 
-CarteAImprimer carteDeLecon(CarteAlbum c, Metal m) => (recto: RectoCarte(c, m), verso: VersoFiche(c), images: [c.image, 'assets/renardeau/renardeau-tete.webp']);
+CarteAImprimer carteDeLecon(CarteAlbum c, Metal m) => (recto: RectoCarte(c, m), verso: VersoFiche(c), images: c.images);
 CarteAImprimer carteDePays(Pays p) => (recto: RectoPays(p), verso: VersoPays(p), images: [p.paysage, p.ville, p.drapeau]);
 
 CarteAImprimer carteDeKit(Kit k) => (recto: RectoKit(k), verso: VersoKit(k), images: [k.image, 'assets/renardeau/renardeau-tete.webp']);
@@ -144,7 +144,7 @@ Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles
   if (couverture) await ajouter(CouvertureAlbum(album: album), const ['assets/renardeau/renardeau-eleve-trophee.webp']);
   for (final (i, p) in pages.indexed) {
     if (!context.mounted) return Uint8List(0);
-    await ajouter(p, ['assets/renardeau/renardeau-${p.salle.matiere.pose}.webp', for (final (c, m) in p.places) if (m != null) c.image]);
+    await ajouter(p, {'assets/renardeau/renardeau-tete.webp', for (final (c, m) in p.places) ...[c.prof.image, if (m != null) c.image]}.toList());
     avance?.call((i + 1) / pages.length);
   }
   return doc.save();

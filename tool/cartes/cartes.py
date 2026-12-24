@@ -4,7 +4,7 @@
   python3 tool/cartes/cartes.py prompts [n…]      -> JSON {nom: prompt} pour Lovable (illustrations sans texte)
   python3 tool/cartes/cartes.py decouper <planche> n1 n2 …   -> assets/cartes/carte-<n>.webp (planche 5 colonnes)
   python3 tool/cartes/cartes.py decouper-noms <planche> carte-408 vege-412 …   -> planche mélangée, noms complets
-Renardeau n'est jamais généré : les cartes des matières utilisent ses images officielles."""
+Riko et ses profs ne sont jamais générés : les cartes maîtresses utilisent leurs portraits officiels (assets/profs)."""
 import json, os, sys
 ici = os.path.dirname(os.path.abspath(__file__)); racine = os.path.join(ici, '..', '..')
 A = {l.split('=')[0]: l.split('=')[1].split('/') for l in """chouette=Chouette/tawny owl

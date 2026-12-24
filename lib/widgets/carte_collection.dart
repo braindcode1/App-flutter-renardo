@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/cartes.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
-import 'communs.dart';
 
 /// Taille de dessin d'une carte : 63 × 88 mm, le format des cartes à jouer. À l'écran, elle est réduite d'un bloc.
 const tailleCarte = Size(315, 440);
@@ -33,8 +33,51 @@ LinearGradient reflet(Metal m) => LinearGradient(begin: Alignment.topLeft, end: 
 
 const texteCarte = TextStyle(fontFamily: 'Nunito', fontWeight: FontWeight.w700, color: Couleurs.encre);
 
-/// Le recto : le personnage en grand, son nom sur un ruban, son pouvoir et ses trois forces, dans un cadre de bronze,
-/// d'argent ou d'or.
+/// Un personnage de l'école en buste : la tête et le sweat, sans les jambes ni l'ombre du sol.
+class Buste extends StatelessWidget {
+  const Buste(this.perso, {super.key, required this.hauteur, this.part = .63});
+  final Personnage perso;
+  final double hauteur;
+
+  /// La part du dessin gardée, depuis le haut.
+  final double part;
+  @override
+  Widget build(BuildContext context) => ClipRect(
+        child: Align(
+          alignment: Alignment.topCenter,
+          heightFactor: part,
+          widthFactor: 1,
+          child: Image.asset(perso.image, height: hauteur / part, fit: BoxFit.contain, excludeFromSemantics: true, errorBuilder: (_, _, _) => SizedBox(height: hauteur / part)),
+        ),
+      );
+}
+
+/// La tête d'un personnage dans un rond.
+class TeteRonde extends StatelessWidget {
+  const TeteRonde(this.perso, {super.key, required this.taille, this.fond = Couleurs.creme, this.bord = Colors.white, this.reflets});
+  final Personnage perso;
+  final double taille;
+  final Color fond, bord;
+  final Gradient? reflets;
+  @override
+  Widget build(BuildContext context) => Container(
+        width: taille,
+        height: taille,
+        padding: EdgeInsets.all(taille * .055),
+        decoration: BoxDecoration(shape: BoxShape.circle, color: bord, gradient: reflets),
+        child: ClipOval(
+          child: ColoredBox(
+            color: fond,
+            child: perso.id == 'riko'
+                ? Image.asset('assets/renardeau/renardeau-tete.webp', fit: BoxFit.contain)
+                : OverflowBox(maxHeight: double.infinity, maxWidth: double.infinity, alignment: Alignment.topCenter, child: Buste(perso, hauteur: taille * 1.02, part: .44)),
+          ),
+        ),
+      );
+}
+
+/// Le recto : le bandeau de la matière avec le nom, la scène dans une fenêtre arrondie, le prof de la matière devant,
+/// le pouvoir et les trois forces, dans un cadre de bronze, d'argent ou d'or.
 class RectoCarte extends StatelessWidget {
   const RectoCarte(this.carte, this.metal, {super.key});
   final CarteAlbum carte;
@@ -43,61 +86,96 @@ class RectoCarte extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final couleur = couleurHex(carte.matiere.couleur), clair = couleurHex(carte.matiere.clair);
-    final sombre = Color.lerp(couleur, Colors.black, .35)!;
-    final fond = carte.collection == Collection.vege ? const Color(0xFFFFF2F8) : Color.lerp(clair, Colors.white, .5)!;
+    // un peu plus foncée que la matière : le texte blanc reste lisible, même sur l'orange
+    final bandeau = Color.lerp(couleur, Colors.black, .14)!;
+    final sombre = Color.lerp(couleur, Colors.black, .3)!;
+    final prof = carte.prof;
     return Semantics(
       label: 'Carte ${carte.nom}, ${metal.nom}',
       child: ALEchelle(
         child: Container(
-          padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(borderRadius: BorderRadius.circular(22), gradient: reflet(metal), border: Border.all(color: metal.sombre, width: 1.5)),
+          padding: const EdgeInsets.all(9),
+          decoration: BoxDecoration(borderRadius: BorderRadius.circular(28), gradient: reflet(metal), border: Border.all(color: metal.sombre, width: 1.5)),
           child: Container(
             clipBehavior: Clip.antiAlias,
-            foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: metal.sombre, width: 2)),
-            decoration: BoxDecoration(color: fond, borderRadius: BorderRadius.circular(14)),
+            decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(20)),
             child: Stack(children: [
-              // l'image, bord à bord
+              // la couleur de la matière, en vague derrière la scène
+              Positioned.fill(child: CustomPaint(painter: _Vague(bandeau, clair))),
               Positioned(
-                left: 0,
-                right: 0,
-                top: 0,
-                height: 262,
-                child: Stack(fit: StackFit.expand, children: [
-                  if (carte.maitresse) ...[
-                    CustomPaint(painter: _Rayons(metal.eclat, couleur)),
-                    Padding(padding: const EdgeInsets.fromLTRB(20, 26, 20, 20), child: Image.asset(carte.image, fit: BoxFit.contain)),
-                  ] else
-                    Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.4), errorBuilder: (_, _, _) => ColoredBox(color: couleur, child: const Padding(padding: EdgeInsets.all(30), child: Renardeau('applaudit')))),
-                  if (metal != Metal.bronze) CustomPaint(painter: Paillettes(metal)),
+                left: 10,
+                right: 10,
+                top: 9,
+                height: 34,
+                child: Row(children: [
+                  PastilleCarte(couleur: Colors.white, bord: Colors.white, child: Text(carte.maitresse ? 'C' : carte.numero, style: titreCarte.copyWith(fontSize: 17, color: sombre))),
+                  const SizedBox(width: 7),
+                  Expanded(child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: Text(carte.nom, style: titreCarte.copyWith(fontSize: 27, color: Colors.white))))),
+                  const SizedBox(width: 7),
+                  PastilleCarte(
+                    couleur: metal.sombre,
+                    bord: metal.eclat,
+                    child: Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i <= metal.index; i++) Icon(Icons.star_rounded, size: 18, color: metal.eclat)]),
+                  ),
                 ]),
               ),
-              Positioned.fill(child: CustomPaint(painter: _Volet(fond, metal, carte.collection))),
-              // le numéro de la leçon et les étoiles
-              Positioned(left: 9, top: 9, child: PastilleCarte(couleur: sombre, bord: metal.eclat, child: Text(carte.maitresse ? 'C' : carte.numero, style: titreCarte.copyWith(fontSize: 16, color: Colors.white)))),
+              // la scène
               Positioned(
-                right: 9,
-                top: 9,
-                child: PastilleCarte(
-                  couleur: metal.sombre,
-                  bord: metal.eclat,
-                  child: Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i <= metal.index; i++) Icon(Icons.star_rounded, size: 20, color: metal.eclat)]),
+                left: 11,
+                right: 11,
+                top: 50,
+                height: 196,
+                child: Container(
+                  clipBehavior: Clip.antiAlias,
+                  foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 4)),
+                  decoration: BoxDecoration(color: clair, borderRadius: BorderRadius.circular(20)),
+                  child: Stack(fit: StackFit.expand, children: [
+                    if (carte.maitresse)
+                      CustomPaint(painter: _Rayons(Couleurs.creme, Color.lerp(couleur, Colors.white, .35)!))
+                    else
+                      Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.85), errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                    if (metal != Metal.bronze) CustomPaint(painter: Paillettes(metal)),
+                  ]),
                 ),
               ),
-              Positioned(left: 10, right: 10, top: 218, height: 42, child: Ruban(carte.nom, couleur: couleur, bord: metal, taille: 25)),
+              if (carte.maitresse) Positioned(left: 0, right: 0, bottom: 422 - 242, child: Center(child: Buste(prof, hauteur: 184, part: .52))),
+              // le prof : son buste sort de la scène, son nom et son rôle à côté
               Positioned(
-                left: 14,
-                right: 14,
-                top: 262,
+                left: 11,
+                right: 11,
+                top: 234,
+                height: 40,
+                child: Container(
+                  padding: EdgeInsets.only(left: carte.maitresse ? 12 : 96, right: 12),
+                  decoration: BoxDecoration(color: bandeau, borderRadius: BorderRadius.circular(20), border: Border.all(color: Colors.white, width: 3)),
+                  child: Center(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: carte.maitresse
+                          ? Text(prof.role, style: titreCarte.copyWith(fontSize: 21, color: Colors.white))
+                          : Text.rich(
+                              TextSpan(children: [TextSpan(text: prof.nom, style: titreCarte.copyWith(fontSize: 19, color: Colors.white)), TextSpan(text: '  ${prof.role}', style: texteCarte.copyWith(fontSize: 13.5, fontWeight: FontWeight.w800, color: Colors.white))]),
+                              maxLines: 1,
+                            ),
+                    ),
+                  ),
+                ),
+              ),
+              if (!carte.maitresse) Positioned(left: 8, width: 96, bottom: 422 - 271, height: 116, child: FittedBox(alignment: Alignment.bottomCenter, child: Buste(prof, hauteur: 116))),
+              Positioned(
+                left: 13,
+                right: 13,
+                top: 277,
                 bottom: 6,
                 child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  FittedBox(fit: BoxFit.scaleDown, child: Text('${carte.espece} · ${carte.matiere.titre}', style: texteCarte.copyWith(fontSize: 12.5, fontWeight: FontWeight.w800, color: sombre))),
+                  FittedBox(fit: BoxFit.scaleDown, child: Text('${carte.espece} · ${carte.matiere.titre}', style: texteCarte.copyWith(fontSize: 13, fontWeight: FontWeight.w800, color: sombre))),
                   Expanded(
                     child: Row(children: [
-                      Container(width: 34, height: 34, decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(metal), border: Border.all(color: metal.sombre)), child: Icon(Icons.flash_on_rounded, size: 24, color: metal.sombre)),
+                      Container(width: 34, height: 34, decoration: const BoxDecoration(shape: BoxShape.circle, color: Couleurs.or), child: const Icon(Icons.flash_on_rounded, size: 24, color: Couleurs.encre)),
                       const SizedBox(width: 8),
                       Expanded(
                         child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-                          FittedBox(fit: BoxFit.scaleDown, child: Text(carte.pouvoir, style: titreCarte.copyWith(fontSize: 18))),
+                          FittedBox(fit: BoxFit.scaleDown, child: Text(carte.maitresse ? carte.espece : carte.pouvoir, style: titreCarte.copyWith(fontSize: 18))),
                           Text(carte.effet, maxLines: 2, overflow: TextOverflow.ellipsis, style: texteCarte.copyWith(fontSize: 12.5, height: 1.1)),
                         ]),
                       ),
@@ -108,15 +186,11 @@ class RectoCarte extends StatelessWidget {
                       if (i > 0) const SizedBox(width: 6),
                       Expanded(
                         child: Container(
-                          padding: const EdgeInsets.only(top: 2, bottom: 1),
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(12),
-                            border: Border.all(color: Color.lerp(c, Colors.black, .25)!, width: 1.5),
-                            gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color.lerp(c, Colors.white, .12)!, Color.lerp(c, Colors.black, .12)!]),
-                          ),
+                          padding: const EdgeInsets.only(top: 3, bottom: 2),
+                          decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), color: c),
                           child: Column(children: [
                             Text('$valeur', style: titreCarte.copyWith(fontSize: 23, height: 1, color: Colors.white)),
-                            Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 10.5, height: 1.15, color: Colors.white)),
+                            Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 11, height: 1.15, color: Colors.white)),
                           ]),
                         ),
                       ),
@@ -201,38 +275,25 @@ class _Ruban extends CustomPainter {
   bool shouldRepaint(_Ruban a) => a.couleur != couleur || a.metal != metal;
 }
 
-/// Le bas de la carte, arrondi sous l'image, avec un semis de feuilles (forêt) ou de fleurs (Végéfruités).
-class _Volet extends CustomPainter {
-  const _Volet(this.fond, this.metal, this.collection);
-  final Color fond;
-  final Metal metal;
-  final Collection collection;
+/// La couleur de la matière en haut de la carte, qui finit en vague sur le papier crème.
+class _Vague extends CustomPainter {
+  const _Vague(this.couleur, this.clair);
+  final Color couleur, clair;
   @override
   void paint(Canvas canvas, Size s) {
-    final p = Path()
-      ..moveTo(0, 232)
-      ..quadraticBezierTo(s.width / 2, 254, s.width, 232)
-      ..lineTo(s.width, s.height)
-      ..lineTo(0, s.height)
+    Path vague(double y) => Path()
+      ..lineTo(0, y)
+      ..quadraticBezierTo(s.width * .25, y + 26, s.width * .5, y)
+      ..quadraticBezierTo(s.width * .75, y - 26, s.width, y)
+      ..lineTo(s.width, 0)
       ..close();
     canvas
-      ..drawPath(p, Paint()..shader = LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Colors.white, fond]).createShader(Rect.fromLTWH(0, 232, s.width, s.height - 232)))
-      ..drawPath(
-          Path()
-            ..moveTo(0, 232)
-            ..quadraticBezierTo(s.width / 2, 254, s.width, 232),
-          Paint()
-            ..style = PaintingStyle.stroke
-            ..strokeWidth = 4
-            ..shader = reflet(metal).createShader(Rect.fromLTWH(0, 220, s.width, 40)))
-      ..save()
-      ..clipPath(p);
-    semis(canvas, Rect.fromLTWH(0, 262, s.width, s.height - 262), collection, collection == Collection.vege ? const Color(0x24D6588F) : const Color(0x1A2E7D5B), 46);
-    canvas.restore();
+      ..drawPath(vague(168), Paint()..color = clair)
+      ..drawPath(vague(146), Paint()..color = couleur);
   }
 
   @override
-  bool shouldRepaint(_Volet a) => a.metal != metal || a.fond != fond || a.collection != collection;
+  bool shouldRepaint(_Vague a) => a.couleur != couleur || a.clair != clair;
 }
 
 /// Un semis régulier de petites feuilles ou de petites fleurs.
@@ -331,54 +392,64 @@ class _FondVerso extends CustomPainter {
   bool shouldRepaint(_FondVerso a) => a.collection != collection;
 }
 
-/// Le verso, le même pour toute une collection : la règle du jeu tient dessus.
+/// Le cadre commun des dos : or poli, couleur de la collection, semis de feuilles ou de fleurs.
+class _CadreDos extends StatelessWidget {
+  const _CadreDos(this.collection, {required this.child});
+  final Collection collection;
+  final Widget child;
+  @override
+  Widget build(BuildContext context) => ALEchelle(
+        child: Container(
+          padding: const EdgeInsets.all(9),
+          decoration: BoxDecoration(gradient: reflet(Metal.or), borderRadius: BorderRadius.circular(28), border: Border.all(color: Metal.or.sombre, width: 1.5)),
+          child: Container(
+            clipBehavior: Clip.antiAlias,
+            decoration: BoxDecoration(borderRadius: BorderRadius.circular(20), gradient: RadialGradient(radius: .95, colors: [collection.vif, collection.couleur])),
+            child: CustomPaint(painter: _FondVerso(collection), child: child),
+          ),
+        ),
+      );
+}
+
+/// Le verso, le même pour toute une collection : Riko au milieu de ses profs, et la règle du jeu.
 class VersoCarte extends StatelessWidget {
   const VersoCarte([this.collection = Collection.foret, Key? key]) : super(key: key);
   final Collection collection;
   @override
   Widget build(BuildContext context) {
     final vege = collection == Collection.vege;
-    return ALEchelle(
-      child: Container(
-        padding: const EdgeInsets.all(10),
-        decoration: BoxDecoration(gradient: reflet(Metal.or), borderRadius: BorderRadius.circular(22), border: Border.all(color: Metal.or.sombre, width: 1.5)),
-        child: Container(
-          clipBehavior: Clip.antiAlias,
-          foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: Metal.or.sombre, width: 2)),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(14),
-            gradient: RadialGradient(radius: .95, colors: vege ? const [Color(0xFFD9669B), Color(0xFF7B2F6B)] : const [Color(0xFF3E9A72), Color(0xFF123F2E)]),
+    const rond = 244.0, tete = 50.0;
+    return _CadreDos(
+      collection,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+        child: Column(children: [
+          Text(vege ? 'Les Végéfruités de' : 'Les cartes de', style: titreCarte.copyWith(fontSize: 18, color: const Color(0xFFFFE28A))),
+          Text('Riko', style: titreCarte.copyWith(fontSize: 40, height: .95, color: Colors.white)),
+          const Spacer(),
+          SizedBox.square(
+            dimension: rond,
+            child: Stack(alignment: Alignment.center, children: [
+              for (final (i, id) in collection.equipe.indexed)
+                Transform.translate(
+                  offset: Offset.fromDirection(i * 2 * pi / collection.equipe.length - pi / 2, (rond - tete) / 2),
+                  child: TeteRonde(Equipe.de(id), taille: tete),
+                ),
+              TeteRonde(Equipe.de('riko'), taille: 134, reflets: reflet(Metal.or)),
+            ]),
           ),
-          child: CustomPaint(
-            painter: _FondVerso(collection),
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(14, 16, 14, 12),
-              child: Column(children: [
-                Text(vege ? 'Les Végéfruités de' : 'Les cartes de', style: titreCarte.copyWith(fontSize: 19, color: const Color(0xFFFFE28A))),
-                Text('Riko', style: titreCarte.copyWith(fontSize: 42, color: Colors.white, shadows: const [Shadow(color: Colors.black45, blurRadius: 5, offset: Offset(0, 2))])),
-                const Spacer(),
-                Container(
-                  width: 184,
-                  height: 184,
-                  padding: const EdgeInsets.all(9),
-                  decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or), boxShadow: const [BoxShadow(color: Colors.black38, blurRadius: 12, offset: Offset(0, 4))]),
-                  child: ClipOval(child: ColoredBox(color: vege ? const Color(0xFFFFF2F8) : Couleurs.papier, child: const Renardeau('tete', hauteur: 166))),
-                ),
-                const Spacer(),
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
-                  decoration: BoxDecoration(color: const Color(0x40000000), borderRadius: BorderRadius.circular(12)),
-                  child: Text(
-                    maxLines: 4,
-                    'Chacun retourne une carte. Choisis une force : la plus haute gagne la manche. Un pouvoir par manche !',
-                    textAlign: TextAlign.center,
-                    style: texteCarte.copyWith(fontSize: 13.5, height: 1.22, color: Colors.white),
-                  ),
-                ),
-              ]),
+          const Spacer(),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+            decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(16)),
+            child: Text(
+              maxLines: 4,
+              'Chacun retourne une carte. Choisis une force : la plus haute gagne la manche. Un pouvoir par manche !',
+              textAlign: TextAlign.center,
+              style: texteCarte.copyWith(fontSize: 13.5, height: 1.2),
             ),
           ),
-        ),
+        ]),
       ),
     );
   }
@@ -407,67 +478,51 @@ class LigneFiche extends StatelessWidget {
       );
 }
 
-/// Le dos d'une carte gagnée : la fiche de l'animal, du fruit ou du légume.
+/// Le dos d'une carte gagnée : le prof de la matière raconte l'animal, le fruit ou le légume.
 class VersoFiche extends StatelessWidget {
   const VersoFiche(this.carte, {super.key});
   final CarteAlbum carte;
   @override
   Widget build(BuildContext context) {
     if (carte.fiche.isEmpty) return VersoCarte(carte.collection);
-    final vege = carte.collection == Collection.vege;
-    final couleur = vege ? const Color(0xFFB23A78) : const Color(0xFF256B4C);
-    return ALEchelle(
-      child: Container(
-        padding: const EdgeInsets.all(10),
-        decoration: BoxDecoration(gradient: reflet(Metal.or), borderRadius: BorderRadius.circular(22), border: Border.all(color: Metal.or.sombre, width: 1.5)),
-        child: Container(
-          clipBehavior: Clip.antiAlias,
-          foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: Metal.or.sombre, width: 2)),
-          decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), gradient: RadialGradient(radius: .95, colors: vege ? const [Color(0xFFD9669B), Color(0xFF7B2F6B)] : const [Color(0xFF3E9A72), Color(0xFF123F2E)])),
-          child: CustomPaint(
-            painter: _FondVerso(carte.collection),
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(11, 10, 11, 8),
-              child: Column(children: [
-                Row(children: [
-                  Container(
-                    width: 66,
-                    height: 66,
-                    padding: const EdgeInsets.all(4),
-                    decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or)),
-                    child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau('tete', hauteur: 58))),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Riko raconte', style: titreCarte.copyWith(fontSize: 14, color: const Color(0xFFFFE28A))),
-                      FittedBox(fit: BoxFit.scaleDown, child: Text(carte.espece, style: titreCarte.copyWith(fontSize: 30, color: Colors.white))),
-                    ]),
-                  ),
+    final prof = carte.prof;
+    return _CadreDos(
+      carte.collection,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+        child: Column(children: [
+          SizedBox(
+            height: 88,
+            child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+              SizedBox(width: 92, height: 88, child: FittedBox(alignment: Alignment.bottomCenter, child: Buste(prof, hauteur: 88, part: .5))),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  FittedBox(fit: BoxFit.scaleDown, child: Text('${prof.nom} raconte', style: titreCarte.copyWith(fontSize: 16, color: const Color(0xFFFFE28A)))),
+                  FittedBox(fit: BoxFit.scaleDown, child: Text(carte.espece, style: titreCarte.copyWith(fontSize: 30, color: Colors.white))),
                 ]),
-                const SizedBox(height: 8),
-                Expanded(
-                  child: Container(
-                    width: double.infinity,
-                    padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
-                    decoration: BoxDecoration(color: vege ? const Color(0xFFFFF7FB) : const Color(0xFFFCFFF9), borderRadius: BorderRadius.circular(12)),
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: SizedBox(
-                        width: 262,
-                        child: Column(children: [
-                          for (final (i, (t, icone)) in carte.collection.rubriques.indexed) LigneFiche(t, carte.fiche[i], icone, i == 4 ? const Color(0xFFC77700) : couleur, taille: 17.5),
-                        ]),
-                      ),
-                    ),
-                  ),
+              ),
+            ]),
+          ),
+          Expanded(
+            child: Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
+              decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(16)),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: SizedBox(
+                  width: 262,
+                  child: Column(children: [
+                    for (final (i, (t, icone)) in carte.collection.rubriques.indexed) LigneFiche(t, carte.fiche[i], icone, i == 4 ? const Color(0xFFB45F06) : carte.collection.couleur, taille: 17.5),
+                  ]),
                 ),
-                const SizedBox(height: 7),
-                Text('Le jeu : chacun retourne une carte et choisit une force, la plus haute gagne. Un pouvoir par manche !', textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 10.5, height: 1.15, color: Colors.white)),
-              ]),
+              ),
             ),
           ),
-        ),
+          const SizedBox(height: 6),
+          Text('Le jeu : chacun retourne une carte et choisit une force, la plus haute gagne. Un pouvoir par manche !', textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 10.5, height: 1.15, color: Colors.white)),
+        ]),
       ),
     );
   }
@@ -570,19 +625,38 @@ class CarteAGagner extends StatelessWidget {
   const CarteAGagner(this.carte, {super.key});
   final CarteAlbum carte;
   @override
-  Widget build(BuildContext context) => ALEchelle(
-        child: Container(
-          padding: const EdgeInsets.all(18),
-          decoration: BoxDecoration(color: const Color(0xFFEDE6DA), borderRadius: BorderRadius.circular(20), border: Border.all(color: const Color(0xFFD3C9B8), width: 5)),
-          child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-            const Icon(Icons.lock_rounded, size: 84, color: Color(0xFFB9AD99)),
-            const SizedBox(height: 14),
-            Text(carte.maitresse ? 'Toute la matière' : 'Leçon ${carte.numero}', style: titreCarte.copyWith(fontSize: 32, color: const Color(0xFF6F6455))),
-            const SizedBox(height: 6),
-            Text(carte.maitresse ? carte.matiere.titre : carte.lecon, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: titreCarte.copyWith(fontSize: 25, height: 1.1, color: const Color(0xFF6F6455))),
-          ]),
-        ),
-      );
+  Widget build(BuildContext context) {
+    final couleur = couleurHex(carte.matiere.couleur), clair = couleurHex(carte.matiere.clair);
+    return ALEchelle(
+      child: Container(
+        clipBehavior: Clip.antiAlias,
+        foregroundDecoration: BoxDecoration(borderRadius: BorderRadius.circular(28), border: Border.all(color: Color.lerp(couleur, Colors.white, .45)!, width: 8)),
+        decoration: BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.circular(28)),
+        child: Column(children: [
+          // le prof de la matière attend, avec le cadenas
+          Container(
+            height: 226,
+            width: double.infinity,
+            color: clair,
+            child: Stack(alignment: Alignment.bottomCenter, children: [
+              Positioned(left: 0, right: 0, bottom: 0, child: Center(child: Buste(carte.prof, hauteur: 206))),
+              Positioned(right: 26, bottom: 14, child: Container(width: 74, height: 74, decoration: BoxDecoration(color: Color.lerp(couleur, Colors.black, .14), shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 5)), child: const Icon(Icons.lock_rounded, size: 40, color: Colors.white))),
+            ]),
+          ),
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 14),
+              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                FittedBox(fit: BoxFit.scaleDown, child: Text(carte.maitresse ? 'Toute la matière' : 'Leçon ${carte.numero}', style: titreCarte.copyWith(fontSize: 36, color: Color.lerp(couleur, Colors.black, .2)))),
+                const SizedBox(height: 6),
+                Text(carte.maitresse ? carte.matiere.titre : carte.lecon, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: titreCarte.copyWith(fontSize: 26, height: 1.1)),
+              ]),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
 }
 
 /// Taille de dessin d'un diplôme : une feuille A4 couchée.
