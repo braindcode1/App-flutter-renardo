@@ -1,0 +1,264 @@
+{
+ "num": 351,
+ "titre": "Choisir une bonne stratégie",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 351",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à choisir une bonne stratégie pour gagner. C'est parti !",
+   "image": "assets/images/logique/cours-351.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Choisir une bonne stratégie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une stratégie",
+   "texte": "[warmly] Une stratégie, c'est un plan qu'on choisit pour réussir, au lieu de jouer au hasard.",
+   "image": "assets/images/logique/cours-351.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plan",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plan",
+     "texte": "Un plan pour réussir",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "hasard",
+     "texte": "Pas au hasard",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le jeu des bâtonnets",
+   "texte": "[curious] Voici le jeu des bâtonnets. Chacun son tour, on prend 1 ou 2 bâtonnets. Celui qui prend le dernier gagne !",
+   "image": "lecon-351-batonnets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chacun",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prend",
+     "texte": "1 ou 2 bâtonnets",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dernier",
+     "texte": "Le dernier gagne",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'astuce",
+   "texte": "L'astuce : laisser 3 bâtonnets à l'autre. S'il en prend 1, tu prends les 2 derniers. S'il en prend 2, tu prends le dernier.",
+   "image": "lecon-351-trois-batonnets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "L'astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "laisser",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "bâtonnets pour l'autre",
+     "fin": "S'il"
+    },
+    {
+     "type": "badge",
+     "au": "L'astuce",
+     "texte": "Laisser 3",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · Tu gagnes",
+   "texte": "[cheerfully] Tu gagnes à chaque fois !",
+   "image": "lecon-351-victoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gagnes",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Gagné !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Avec plus",
+   "texte": "S'il y a 4 bâtonnets devant toi, prends-en 1 : il en reste 3 pour l'autre. Avec plus de bâtonnets, c'est pareil : tu laisses 6 à l'autre, puis 3.",
+   "image": "lecon-351-quatre-batonnets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prends-en",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Il en reste 3",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "laisses",
+     "texte": "Laisser 6, puis 3",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Trouver un plan",
+   "texte": "[softly] Pour trouver une stratégie, on essaie, on observe ce qui marche, et on change de plan si besoin.",
+   "image": "lecon-351-reflexion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "observe",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "essaie",
+     "y": 0.78,
+     "liste": [
+      [
+       "J'essaie",
+       "essaie"
+      ],
+      [
+       "J'observe",
+       "observe"
+      ],
+      [
+       "Je change",
+       "change"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une stratégie, c'est un plan. Au jeu des bâtonnets, tu laisses 3 bâtonnets à l'autre. Et tu essaies, tu observes, tu changes si besoin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/logique/cours-351.webp",
+       "texte": "Une stratégie",
+       "detail": "c'est un plan",
+       "au": "plan"
+      },
+      {
+       "image": "lecon-351-trois-batonnets",
+       "texte": "L'astuce",
+       "detail": "laisser 3 bâtonnets",
+       "au": "laisses"
+      },
+      {
+       "image": "lecon-351-reflexion",
+       "texte": "Essayer",
+       "detail": "observer, changer",
+       "au": "essaies"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

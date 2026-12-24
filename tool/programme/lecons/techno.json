@@ -1,0 +1,424 @@
+{
+ "chapitres": [
+  {
+   "n": 112,
+   "titre": "L'énergie des objets",
+   "couleur": "#1F5B45",
+   "clair": "#DDF3E6",
+   "pose": "reflechit",
+   "accroche": "Pile, muscles, vent, eau ou Soleil : trouver ce qui fait fonctionner un objet.",
+   "contenu": [
+    "Un objet qui consomme de l'énergie"
+   ],
+   "classe": "CE2",
+   "matiere": "techno"
+  },
+  {
+   "n": 113,
+   "titre": "J'imagine, je fabrique, je teste",
+   "couleur": "#1F5B45",
+   "clair": "#DDF3E6",
+   "pose": "eleve-trophee",
+   "accroche": "Du croquis à la maquette, choisir un matériau et corriger un programme.",
+   "contenu": [
+    "Du besoin au croquis",
+    "Choisir le bon matériau",
+    "Je fabrique ma maquette",
+    "Tester et corriger un programme"
+   ],
+   "classe": "CM2",
+   "matiere": "techno"
+  },
+  {
+   "n": 114,
+   "titre": "Objets malins et réseaux",
+   "couleur": "#1F5B45",
+   "clair": "#DDF3E6",
+   "pose": "eleve-tablette",
+   "accroche": "Cahier des charges, capteurs, schémas électriques, vie d'un objet et voyage des données.",
+   "contenu": [
+    "Le cahier des charges",
+    "Capteurs et actionneurs",
+    "Le circuit en symboles",
+    "La vie d'un objet",
+    "Comment circulent les données ?"
+   ],
+   "classe": "6e",
+   "matiere": "techno"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 112,
+   "titre": "Un objet qui consomme de l'énergie",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Ma lampe a une pile, mon vélo a mes jambes et le moulin a le vent !",
+   "apprendre": "Trouver d'où vient l'énergie qui fait fonctionner un objet et ce qu'elle permet de faire.",
+   "explication": "Pour éclairer, bouger ou chauffer, un objet a besoin d'<b>énergie</b>. D'où vient-elle ? On cherche sa <b>source d'énergie</b>. La <b>lampe de poche</b> utilise l'énergie d'une <b>pile</b>. Le <b>vélo</b> avance grâce à la force de tes <b>muscles</b>, et ton énergie à toi vient de ce que tu manges ! Le <b>moulin</b> tourne grâce au <b>vent</b> ou à l'<b>eau</b> qui coule. Certaines calculatrices utilisent la <b>lumière</b>. Une voiture utilise de l'<b>essence</b> ou une grosse <b>batterie</b>. Le vent, l'eau et le Soleil sont des énergies <b>renouvelables</b> : la nature les renouvelle sans cesse. Une pile, elle, finit par être vide. Pour <b>économiser</b> l'énergie, on éteint la lampe quand on quitte la pièce.",
+   "savais": "Depuis très longtemps, les moulins à vent et les moulins à eau servent à écraser les grains de blé pour faire de la farine.",
+   "etapes": [
+    "Choisis cinq objets de la maison, sans les démonter ni toucher les prises. Pour chacun, dis d'où vient son énergie.",
+    "Fabrique un moulinet en papier avec l'adulte et souffle dessus. Quelle est sa source d'énergie ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais une liste de six objets de tous les jours et demande à un enfant de CE2 de trouver leur source d'énergie, avec les réponses à la fin.",
+   "conseil": "Commencez par les objets sans électricité : trottinette, voilier, jouet à ressort. L'enfant comprend que l'énergie n'est pas seulement dans les prises.",
+   "items": [
+    "Une lampe de poche utilise l'énergie d'une pile.",
+    "Un vélo sans moteur avance tout seul, sans énergie.",
+    "Un moulin à vent tourne grâce au vent.",
+    "Le vent est une énergie renouvelable.",
+    "Une pile n'est jamais vide."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour fonctionner, un objet a besoin d'énergie. Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil.",
+   "type": "vraifaux",
+   "num": 543,
+   "image": "assets/images/techno/cours-543.webp"
+  },
+  {
+   "chap": 113,
+   "titre": "Du besoin au croquis",
+   "pose": "dictee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Les mésanges cherchent un abri : je dessine trois idées avant d'en choisir une !",
+   "apprendre": "Partir d'un besoin, chercher plusieurs solutions et les expliquer avec un croquis légendé.",
+   "explication": "Le <b>besoin</b> : aider des mésanges à trouver un abri pour leur nid. Avant de fabriquer, on cherche <b>plusieurs solutions</b>. Idée A : une boîte en bois au toit plat. Idée B : une boîte en bois au <b>toit penché</b>. Idée C : une boîte en carton. On dessine un <b>croquis</b> de chaque idée. C'est un dessin rapide, <b>à main levée</b>, mais on doit tout comprendre : on ajoute des <b>légendes</b> avec des flèches, les <b>matériaux</b> et quelques <b>mesures</b>. Puis on <b>compare</b>. Avec A, l'eau reste sur le toit. Avec C, la pluie abîme le carton. Avec B, l'eau glisse et le bois résiste : on choisit <b>B</b>. Un bon croquis n'a pas besoin d'être beau : il doit être <b>clair</b> pour les autres.",
+   "savais": "Un trou d'environ 3 centimètres suffit à une mésange. Un trou plus grand laisserait entrer des oiseaux plus gros.",
+   "etapes": [
+    "Choisis un besoin, par exemple ne plus perdre tes crayons. Dessine trois idées différentes en cinq minutes.",
+    "Ajoute des légendes, des matériaux et des mesures. L'adulte doit comprendre ton croquis sans te poser de question.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à trouver trois idées différentes pour un porte-crayons de bureau, niveau CM2, avec un point fort et un point faible pour chacune.",
+   "conseil": "Accueillez toutes les idées, même farfelues, avant de les juger. On trie seulement quand il y en a au moins trois.",
+   "items": [
+    "Un croquis est un dessin rapide, à main levée.",
+    "Les légendes aident à comprendre un croquis.",
+    "Il faut toujours garder la première idée sans en chercher d'autres.",
+    "Un toit penché laisse glisser l'eau de pluie.",
+    "Un croquis est utile seulement s'il est très beau."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Avant de fabriquer, je cherche plusieurs idées. Je les dessine en croquis, avec des légendes, puis je les compare.",
+   "type": "vraifaux",
+   "num": 544,
+   "image": "assets/images/techno/cours-544.webp"
+  },
+  {
+   "chap": 113,
+   "titre": "Choisir le bon matériau",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Des bottes en papier ? Mauvaise idée ! Je choisis un matériau étanche.",
+   "apprendre": "Choisir un matériau selon ce que l'objet doit supporter ou permettre.",
+   "explication": "Pour choisir un matériau, on part de la <b>contrainte</b> : ce que l'objet doit respecter. Ensuite, on cherche la <b>propriété</b> qui répond à cette contrainte. Des bottes doivent garder les pieds au sec : il faut un matériau <b>étanche</b>, qui ne laisse pas passer l'eau, comme le caoutchouc. Une tente se porte sur le dos : il faut un tissu <b>léger</b>. Un gobelet doit garder la boisson chaude : il faut un <b>isolant thermique</b>, comme le liège, qui ralentit le passage de la chaleur. Un pont doit porter des camions : il faut un matériau <b>résistant</b>, comme l'acier. On pense aussi à la <b>nature</b> : le matériau dure-t-il longtemps ? Peut-on le recycler ? Souvent, on <b>associe</b> plusieurs matériaux dans le même objet.",
+   "savais": "La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres : l'air immobile est un très bon isolant.",
+   "etapes": [
+    "Prends des petits morceaux de papier, de tissu, de plastique et de bois. Verse une goutte d'eau sur chacun : lesquels sont étanches ?",
+    "Entoure un verre d'eau tiède avec un tissu et laisse-en un autre sans rien. Avec l'adulte, compare les températures après dix minutes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq objets avec une contrainte pour chacun, et demande à un élève de CM2 de choisir le bon matériau en expliquant pourquoi, avec les réponses.",
+   "conseil": "Demandez pourquoi pas : pourquoi pas une casserole en bois, une vitre en métal ? L'absurde fait trouver les propriétés importantes.",
+   "items": [
+    "Un matériau étanche ne laisse pas passer l'eau.",
+    "Le liège est un isolant thermique.",
+    "Pour des bottes de pluie, le papier est un bon choix.",
+    "Un même objet peut associer plusieurs matériaux.",
+    "Pour choisir un matériau, la couleur est toujours le plus important."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour choisir un matériau, je cherche d'abord ce que l'objet doit supporter : la pluie, le poids, le froid ou la chaleur.",
+   "type": "vraifaux",
+   "num": 545,
+   "image": "assets/images/techno/cours-545.webp"
+  },
+  {
+   "chap": 113,
+   "titre": "Je fabrique ma maquette",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Je mesure, je découpe, j'assemble : mon pont en carton tient debout !",
+   "apprendre": "Organiser son travail et assembler une maquette solide, puis vérifier qu'elle convient.",
+   "explication": "Une <b>maquette</b> est un objet en petit qui sert à montrer ou à tester une idée. Pour fabriquer un pont en carton, on s'<b>organise</b>. 1. On prépare le <b>plan</b> avec les mesures. 2. On fait la liste du <b>matériel</b>. 3. On écrit les étapes <b>dans l'ordre</b> : mesurer, tracer, découper, assembler, laisser sécher, tester. 4. On <b>partage les tâches</b> et on change de rôle, pour que chacun mesure, découpe et écrive. Une astuce de solidité : une feuille plate se plie sous une gomme, mais une feuille pliée <b>en accordéon</b> porte bien plus lourd ! Les <b>triangles</b> aussi rendent un pont rigide, car ils ne se déforment pas. À la fin, on pose des objets sur le pont. S'il penche, on le <b>renforce</b> et on teste encore.",
+   "savais": "Regarde un pont métallique ou une grue : leurs barres forment souvent des triangles, car cette forme est très rigide.",
+   "etapes": [
+    "Pose une feuille entre deux piles de livres et place des pièces dessus. Recommence avec la même feuille pliée en accordéon.",
+    "Fabrique ton pont en carton avec l'adulte, qui surveille les ciseaux. Note combien de pièces il porte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un plan de travail pour deux élèves de CM2 qui fabriquent un pont en carton de 30 centimètres : matériel, étapes et partage des tâches.",
+   "conseil": "Résistez à l'envie de réparer à la place de l'enfant. Un pont qui s'écroule apprend plus qu'un pont parfait.",
+   "items": [
+    "Une maquette sert à montrer ou à tester une idée.",
+    "On assemble les pièces avant de les mesurer.",
+    "Une feuille pliée en accordéon porte plus lourd qu'une feuille plate.",
+    "Les triangles rendent une structure plus rigide.",
+    "Si la maquette penche au test, il faut tout jeter."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce.",
+   "type": "vraifaux",
+   "num": 546,
+   "image": "assets/images/techno/cours-546.webp"
+  },
+  {
+   "chap": 113,
+   "titre": "Tester et corriger un programme",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Boum, un mur ! Je change une seule instruction et je relance mon robot.",
+   "apprendre": "Tester un programme, trouver l'instruction à changer et vérifier l'effet du changement.",
+   "explication": "Un programme marche rarement du premier coup, et c'est normal ! Voici un robot et un mur. Entre eux, il y a <b>3 cases libres</b>. Le programme dit : « répéter 5 fois : avancer d'une case ». On <b>teste</b> : au 4e pas, le robot touche le mur. On cherche l'erreur : 5 est trop grand. On <b>change une seule chose</b>, 5 devient 3, puis on teste encore : le robot s'arrête juste avant le mur. Mais si on déplace le mur, tout est à refaire ! Meilleure idée : une <b>condition</b>. « <b>Répéter jusqu'à</b> ce qu'un obstacle soit devant : avancer d'une case. Puis tourner à droite. » Maintenant, le robot réussit <b>partout</b>. Un bon test vérifie donc <b>plusieurs situations</b> : mur proche, mur loin et mur collé au robot.",
+   "savais": "Les programmeurs professionnels passent beaucoup de temps à tester et à corriger. Se tromper fait partie du métier !",
+   "etapes": [
+    "Joue le robot : l'adulte te lit le programme avec « répéter 5 fois ». Un coussin fait le mur. Que se passe-t-il ?",
+    "Corrige le programme avec « répéter jusqu'à ». Déplace le coussin trois fois et vérifie que tout marche.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris en français un petit programme de robot avec une erreur cachée, niveau CM2, puis explique comment la trouver et la corriger.",
+   "conseil": "Une seule modification à la fois, puis un test : c'est la règle d'or. Sinon, on ne sait pas quel changement a réparé le programme.",
+   "items": [
+    "Pour corriger, je change une seule chose, puis je teste.",
+    "Avec 3 cases libres, le robot peut avancer de 5 cases sans toucher le mur.",
+    "« Répéter jusqu'à un obstacle » marche même si on déplace le mur.",
+    "Un seul test suffit toujours.",
+    "Il est utile de tester plusieurs situations."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour corriger un programme, je le teste, je change une seule instruction, puis je le teste encore.",
+   "type": "vraifaux",
+   "num": 547,
+   "image": "assets/images/techno/cours-547.webp"
+  },
+  {
+   "chap": 114,
+   "titre": "Le cahier des charges",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Éclairer, tenir au vélo, résister à la pluie : je coche ma liste avant d'inventer !",
+   "apprendre": "Écrire ce qu'un objet doit faire et les contraintes à respecter, avec des critères vérifiables.",
+   "explication": "Avant de créer un objet, on écrit son <b>cahier des charges</b> : la liste de ce qu'il <b>doit faire</b> et de ce qu'il doit <b>respecter</b>. Prenons une lampe de vélo. Les <b>fonctions</b> disent à quoi elle sert : éclairer la route, rendre le cycliste visible. Les <b>contraintes</b> sont les limites : résister à la pluie, tenir au guidon, ne pas coûter trop cher. Une phrase comme « être légère » est trop <b>vague</b>. On ajoute un <b>critère</b> que l'on peut mesurer : « peser moins de 100 g », « durer au moins 5 heures ». Ainsi, à la fin, on peut <b>vérifier</b> chaque ligne : oui ou non. Le cahier des charges ne donne <b>pas la solution</b> : il ne dit pas comment fabriquer la lampe. Plusieurs équipes peuvent donc inventer des lampes différentes !",
+   "savais": "Dans une entreprise, le cahier des charges sert d'accord écrit entre ceux qui demandent un objet et ceux qui le conçoivent.",
+   "etapes": [
+    "Choisis un objet simple, comme une trousse ou une gourde. Écris deux fonctions et trois contraintes.",
+    "Transforme chaque contrainte vague en critère mesurable, puis vérifie avec l'adulte si ton objet la respecte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à écrire le cahier des charges d'une gourde pour l'école, niveau sixième : fonctions, contraintes et un critère mesurable pour chacune.",
+   "conseil": "Pour chaque ligne, demandez : comment sauras-tu que c'est réussi ? Si l'enfant ne sait pas répondre, le critère est à préciser.",
+   "items": [
+    "Le cahier des charges dit ce que l'objet doit faire.",
+    "« Peser moins de 100 g » est un critère que l'on peut vérifier.",
+    "Le cahier des charges impose toujours une seule solution.",
+    "Résister à la pluie est une contrainte.",
+    "On écrit le cahier des charges quand l'objet est déjà vendu."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée.",
+   "type": "vraifaux",
+   "num": 548,
+   "image": "assets/images/techno/cours-548.webp"
+  },
+  {
+   "chap": 114,
+   "titre": "Capteurs et actionneurs",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "La porte s'ouvre sans que je la touche : qui l'a prévenue de mon arrivée ?",
+   "apprendre": "Distinguer un capteur d'un actionneur et décrire la suite d'actions d'un objet automatique.",
+   "explication": "Une <b>porte automatique</b> suit toujours le même chemin. D'abord, un <b>capteur</b> <b>mesure ou détecte</b> quelque chose autour de lui : ici, une présence. Il envoie une <b>information</b>. Ensuite, un petit ordinateur, la <b>carte de commande</b>, suit son programme : « <b>si</b> quelqu'un est à moins de 2 mètres, <b>alors</b> ouvrir ». Cette limite choisie à l'avance s'appelle un <b>seuil</b>. Enfin, un <b>actionneur</b> <b>agit</b> : un moteur fait glisser la porte. L'actionneur a besoin d'<b>énergie</b> pour produire un mouvement. Pour ne pas les confondre : le capteur <b>informe</b>, l'actionneur <b>agit</b>. Souvent, il y a <b>plusieurs capteurs</b> : un autre vérifie que personne n'est entre les portes avant qu'elles se referment.",
+   "savais": "Un téléphone contient de nombreux capteurs : c'est grâce à l'un d'eux que l'image tourne quand on penche l'écran.",
+   "etapes": [
+    "Observe avec l'adulte une porte automatique ou une lumière qui s'allume seule. Où est le capteur ? Qu'est-ce qui agit ?",
+    "Joue à trois : l'un est le capteur et dit ce qu'il voit, l'autre décide avec un « si… alors », le dernier agit.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris le fonctionnement d'une serre automatique pour un élève de sixième : deux capteurs, le programme avec des seuils et deux actionneurs.",
+   "conseil": "Reprenez toujours les mêmes trois questions : que mesure-t-il ? que décide-t-il ? que fait-il ? Elles marchent pour tous les objets automatiques.",
+   "items": [
+    "Un capteur détecte ou mesure quelque chose.",
+    "Le moteur de la porte est un capteur.",
+    "Dans « si quelqu'un est à moins de 2 mètres », 2 mètres est un seuil.",
+    "Un objet automatique peut avoir plusieurs capteurs.",
+    "L'actionneur décide de ce qu'il faut faire."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Le capteur informe, le programme décide et l'actionneur agit. C'est ainsi que la porte s'ouvre toute seule.",
+   "type": "vraifaux",
+   "num": 549,
+   "image": "assets/images/techno/cours-549.webp"
+  },
+  {
+   "chap": 114,
+   "titre": "Le circuit en symboles",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Plus besoin de dessiner une vraie ampoule : un rond et une croix suffisent !",
+   "apprendre": "Lire et dessiner le schéma d'un circuit à une boucle avec les symboles que tout le monde utilise.",
+   "explication": "Pour dessiner un circuit, on utilise des <b>symboles</b> identiques partout : c'est un <b>schéma normalisé</b>. La <b>pile</b> : deux traits parallèles, un <b>long</b> pour la borne + et un <b>court</b> pour la borne −. La <b>lampe</b> : un rond avec une croix. Le <b>moteur</b> : un rond avec la lettre M. L'<b>interrupteur</b> : un trait qui se lève ou se ferme. Les <b>fils</b> : des traits droits, tracés à la règle, qui forment un rectangle. Dans la boucle, la lampe et le moteur sont des <b>convertisseurs</b> : ils transforment l'énergie électrique en lumière ou en mouvement. On peut ajouter un <b>capteur</b>, par exemple de lumière. Et si on échange la place de la lampe et de l'interrupteur ? Tout marche <b>pareil</b> : dans une seule boucle, l'ordre ne change rien.",
+   "savais": "Grâce aux mêmes symboles, un élève français et une élève japonaise peuvent lire le même schéma sans parler la même langue.",
+   "etapes": [
+    "Dessine à la règle un circuit avec une pile, un interrupteur ouvert et une lampe. Écris ce que fait la lampe.",
+    "Avec l'adulte, réalise ce circuit avec une pile plate et une petite lampe, jamais avec une prise. Puis échange deux éléments.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris avec des mots trois schémas de circuits à une boucle, niveau sixième, et demande si la lampe brille, puis explique les réponses.",
+   "conseil": "Vérifiez que les traits forment une boucle complète, sans trou dans les coins. Les expériences se font uniquement avec des piles.",
+   "items": [
+    "Le symbole de la lampe est un rond avec une croix.",
+    "Dans le symbole de la pile, le trait long est la borne +.",
+    "Dans une seule boucle, changer l'ordre des éléments éteint la lampe.",
+    "Un moteur transforme l'énergie électrique en mouvement.",
+    "Pour ces expériences, on peut utiliser une prise de la maison."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Sur un schéma électrique, la lampe est un rond avec une croix. Tout le monde utilise les mêmes symboles.",
+   "type": "vraifaux",
+   "num": 550,
+   "image": "assets/images/techno/cours-550.webp"
+  },
+  {
+   "chap": 114,
+   "titre": "La vie d'un objet",
+   "pose": "famille",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Avant d'arriver dans la poche, un téléphone a déjà fait un très long voyage !",
+   "apprendre": "Connaître les étapes de la vie d'un objet et savoir comment réduire son effet sur la nature.",
+   "explication": "Un téléphone a une vie, comme tous les objets. On l'appelle son <b>cycle de vie</b>. 1. L'<b>extraction</b> : on prend dans la nature des <b>matières premières</b>, comme des minerais pour les métaux ou du pétrole pour le plastique. 2. La <b>fabrication</b> : des usines produisent les pièces et les assemblent. 3. Le <b>transport</b>, parfois sur des milliers de kilomètres. 4. L'<b>utilisation</b>, qui demande de l'électricité. 5. La <b>fin de vie</b> : l'objet est réparé, donné, recyclé ou jeté. Chaque étape utilise de l'<b>énergie</b> et a un <b>effet sur la nature</b>. Pour un téléphone, c'est surtout la fabrication qui pèse lourd. Le meilleur geste est donc de le <b>garder longtemps</b> et de le réparer. Le recyclage récupère une partie des matières, mais <b>pas tout</b>.",
+   "savais": "Un téléphone contient plusieurs dizaines de matières différentes, dont du cuivre et même un tout petit peu d'or.",
+   "etapes": [
+    "Choisis un objet simple, comme un tee-shirt en coton. Dessine les cinq étapes de sa vie en boucle, avec des flèches.",
+    "Cherche avec l'adulte un appareil qui ne sert plus. Peut-on le réparer, le donner ou le déposer dans un point de collecte ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte la vie d'un tee-shirt en coton, du champ jusqu'au recyclage, pour un élève de sixième, avec une idée pour protéger la nature à chaque étape.",
+   "conseil": "Un appareil avec une batterie ne va jamais à la poubelle et ne s'ouvre pas à la maison : rapportez-le en magasin ou en déchèterie.",
+   "items": [
+    "Le cycle de vie commence par l'extraction des matières premières.",
+    "Le transport n'a aucun effet sur la nature.",
+    "Garder un téléphone longtemps est un bon geste.",
+    "Le recyclage permet de tout récupérer.",
+    "Réparer un objet lui donne une vie plus longue."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La vie d'un objet va de la matière première jusqu'au recyclage. Le garder longtemps, c'est protéger la nature.",
+   "type": "vraifaux",
+   "num": 551,
+   "image": "assets/images/techno/cours-551.webp"
+  },
+  {
+   "chap": 114,
+   "titre": "Comment circulent les données ?",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Mon message part en petits morceaux, voyage sur le réseau et se recompose à l'arrivée !",
+   "apprendre": "Comprendre comment des ordinateurs reliés s'envoient des données.",
+   "explication": "Un <b>réseau</b>, ce sont des appareils reliés pour échanger des <b>données</b> : textes, images, sons. Ils sont reliés par des <b>câbles</b> ou par des <b>ondes</b>, comme le wifi. Quand tu envoies une photo, elle est découpée en petits <b>paquets</b> numérotés. Chaque paquet porte l'<b>adresse</b> de l'appareil qui doit le recevoir, comme une enveloppe. Des appareils appelés <b>routeurs</b> lisent l'adresse et choisissent le chemin. Les paquets peuvent prendre <b>des routes différentes</b> ! À l'arrivée, l'ordinateur les remet <b>dans l'ordre</b> grâce aux numéros. S'il en manque un, il peut être <b>renvoyé</b>. Un <b>serveur</b> est un ordinateur qui garde des données et répond aux demandes des autres. <b>Internet</b> relie des réseaux du monde entier.",
+   "savais": "Entre les continents, presque toutes les données voyagent dans des câbles posés au fond des mers, et non par satellite.",
+   "etapes": [
+    "Écris une phrase sans information privée. Coupe-la en 5 morceaux, numérote-les et écris « pour l'adulte » sur chacun.",
+    "Fais-les passer par plusieurs personnes dans le désordre. L'adulte remet la phrase dans l'ordre : que se passe-t-il s'il en manque un ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte le voyage d'une photo sur un réseau, découpée en paquets, pour un élève de sixième, en la comparant à des lettres envoyées par la poste.",
+   "conseil": "Profitez-en pour rappeler que les données envoyées peuvent être copiées. On réfléchit avant d'envoyer une photo, et on en parle à un adulte.",
+   "items": [
+    "Les données sont découpées en paquets.",
+    "Tous les paquets doivent prendre le même chemin.",
+    "Chaque paquet porte l'adresse de l'appareil qui doit le recevoir.",
+    "Un serveur garde des données et répond à des demandes.",
+    "À l'arrivée, les paquets restent toujours dans le désordre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Sur un réseau, un message est découpé en petits paquets numérotés. À l'arrivée, ils sont remis dans l'ordre.",
+   "type": "vraifaux",
+   "num": 552,
+   "image": "assets/images/techno/cours-552.webp"
+  }
+ ],
+ "reponses": {
+  "543": "D'où vient leur énergie ?\n\n1. Une trottinette sans moteur\n2. Un voilier\n3. Une télécommande\n4. Une petite lampe solaire de jardin\n5. Une voiture à friction, que l'on recule puis que l'on lâche\n6. Un moulin au bord d'une rivière\n\nCherche avant de lire la suite !\n\nLes réponses\n\n1. Des muscles de la personne qui pousse avec le pied.\n2. Du vent, qui gonfle les voiles.\n3. Des piles, cachées dans son dos.\n4. De la lumière du Soleil. Elle charge une petite batterie le jour, et la lampe éclaire le soir.\n5. De tes muscles : en reculant la voiture, tu mets de l'énergie en réserve à l'intérieur. Elle la rend en avançant.\n6. De l'eau qui coule et qui pousse la roue.\n\nAs-tu remarqué ? Aucun de ces objets n'a besoin d'une prise.\n\nÀ ton tour, trouve un objet pour chaque source : une pile, le vent, l'eau et les muscles.",
+  "544": "Trois idées pour ranger tes crayons\n\nIdée 1 : le pot\nUn simple gobelet solide, décoré.\nPoint fort : il est facile à fabriquer.\nPoint faible : tous les crayons sont mélangés.\n\nIdée 2 : les tubes\nPlusieurs rouleaux de carton de hauteurs différentes, collés sur un socle.\nPoint fort : on peut trier par couleur ou par taille.\nPoint faible : si le socle est trop léger, il se renverse.\n\nIdée 3 : le rouleau en tissu\nUne bande de tissu avec des poches, que l'on roule et que l'on attache.\nPoint fort : il se glisse dans le cartable.\nPoint faible : il demande de la couture, donc plus de temps.\n\nComment choisir ?\nPense à ton besoin. Si tes crayons restent sur le bureau, l'idée 2 est très pratique. Si tu les emportes, l'idée 3 est meilleure.\n\nMaintenant, c'est à toi : dessine un croquis de l'idée choisie, avec des flèches, le nom des matériaux et deux ou trois mesures. Et si tu as une quatrième idée, ajoute-la !",
+  "545": "Cinq objets, cinq contraintes\n\n1. Un sac à dos de randonnée doit être facile à porter.\n2. Une vitre de serre doit laisser entrer la lumière.\n3. Un imperméable doit garder au sec.\n4. Le manche d'une casserole ne doit pas brûler la main.\n5. Une étagère doit porter de gros livres sans se casser.\n\nQuel matériau choisis-tu ? Et quelle propriété est importante ?\n\nDes réponses possibles\n\n1. Un tissu léger et solide, comme le nylon. Propriété : la légèreté.\n2. Du verre ou un plastique transparent. Propriété : la transparence.\n3. Un tissu recouvert d'une couche étanche. Propriété : l'étanchéité.\n4. Du bois ou certains plastiques résistants à la chaleur. Propriété : l'isolation thermique.\n5. Du bois épais ou de l'acier. Propriété : la résistance.\n\nIl y a parfois plusieurs bonnes réponses ! L'important est d'expliquer ton choix avec une phrase : « Je choisis ce matériau parce qu'il est… »\n\nPour aller plus loin, demande-toi lequel dure le plus longtemps et lequel peut être recyclé.",
+  "546": "Le projet : un pont en carton de 30 cm pour deux élèves\n\nLe matériel\nDu carton, des feuilles épaisses, une règle, un crayon, des ciseaux, de la colle, deux piles de livres et des pièces pour le test.\n\nLes étapes\n1. Dessinez le pont vu de côté, avec les mesures. Prévoyez 34 cm de long, pour poser 2 cm de chaque côté.\n2. Tracez et découpez le tablier, la partie où l'on roule.\n3. Pliez une feuille en accordéon et collez-la sous le tablier.\n4. Ajoutez des triangles en carton sur les côtés.\n5. Laissez bien sécher.\n6. Posez le pont entre les livres et ajoutez les pièces une par une.\n\nLe partage des tâches\nAux étapes 1, 3 et 5, l'élève A fabrique et l'élève B note. Aux étapes 2, 4 et 6, on échange.\n\nLe bilan\nÉcrivez combien de pièces le pont a portées et l'endroit où il a plié. Trouvez une amélioration, puis recommencez.\n\nJe ne peux pas te dire combien il portera : c'est ton test qui donnera la réponse !",
+  "547": "Le programme à réparer\n\nUn robot doit faire le tour d'un tapis carré de 4 pas de côté et revenir à son départ. Voici son programme :\n\nrépéter 3 fois :\n    avancer de 4 pas\n    tourner à droite d'un quart de tour\n\nLe test\nPrends un jouet et suis les instructions. Il trace un côté, puis un deuxième, puis un troisième… et il s'arrête. Il n'est pas revenu au départ !\n\nLa recherche de l'erreur\nLes instructions dans la boucle sont bonnes : avancer, puis tourner. Mais un carré a 4 côtés, et la boucle se répète seulement 3 fois.\n\nLa correction\nOn change un seul nombre : répéter 4 fois.\n\nLe nouveau test\nLe jouet trace les quatre côtés et revient au point de départ, tourné comme au début. C'est réussi !\n\nPour vérifier encore, essaie avec un carré de 2 pas de côté. Quel nombre faut-il changer cette fois ? Seulement « avancer de 4 pas », qui devient « avancer de 2 pas ». La boucle ne bouge pas.",
+  "548": "Le cahier des charges d'une gourde pour l'école\n\nLe besoin\nPouvoir boire de l'eau pendant toute la journée de classe.\n\nLes fonctions\n1. Contenir de l'eau. Critère : au moins 50 cL.\n2. Permettre de boire facilement. Critère : s'ouvrir d'une seule main en moins de 5 secondes.\n\nLes contraintes\n3. Ne pas fuir. Critère : aucune goutte après une minute à l'envers.\n4. Entrer dans le cartable. Critère : moins de 8 cm de large.\n5. Être solide. Critère : ne pas se casser en tombant d'une table.\n6. Être facile à laver. Critère : une brosse doit pouvoir entrer par le goulot.\n7. Respecter la nature. Critère : être réutilisable pendant plusieurs années.\n\nLa vérification\nDessine deux colonnes, « oui » et « non », et teste ta gourde ligne par ligne.\n\nRemarque bien : je n'ai pas dit si elle doit être en métal ou en plastique. C'est à toi de chercher la meilleure solution. J'ai choisi ces nombres comme exemples : tu peux les changer selon ton besoin.",
+  "549": "La serre automatique\n\nLe besoin : garder des plantes en bonne santé, même quand personne n'est là.\n\nLes capteurs\nUn capteur de température mesure s'il fait chaud ou froid dans la serre.\nUn capteur d'humidité, planté dans le pot, mesure si la terre est sèche.\n\nLe programme\nSi la température dépasse 28 °C, alors ouvrir la fenêtre. Sinon, la fermer.\nSi l'humidité de la terre est sous 30 %, alors arroser pendant 10 secondes.\nAttendre 10 minutes, puis recommencer.\n\nLes seuils sont 28 °C et 30 %. Je les ai choisis pour l'exemple : dans une vraie serre, ils dépendent des plantes.\n\nLes actionneurs\nUn petit moteur ouvre ou ferme la fenêtre.\nUne pompe envoie l'eau vers les pots.\n\nPour vérifier que tu as compris\nIl fait 31 °C et la terre est humide à 45 %. Que se passe-t-il ?\nLa fenêtre s'ouvre, car 31 est plus grand que 28. La pompe ne bouge pas, car 45 est plus grand que 30.",
+  "550": "Trois schémas à imaginer\n\nSchéma 1\nUn rectangle tracé à la règle. En haut, une pile. À droite, un interrupteur fermé. En bas, une lampe. La lampe brille-t-elle ?\n\nSchéma 2\nLe même rectangle, mais l'interrupteur est ouvert et placé juste après la lampe. La lampe brille-t-elle ?\n\nSchéma 3\nUne pile, une lampe et un moteur dans la même boucle, sans interrupteur. Un fil est coupé entre la lampe et le moteur. Que se passe-t-il ?\n\nLes réponses\n\n1. Oui. La boucle est complète, l'électricité circule.\n2. Non. L'interrupteur ouvert coupe la boucle. Peu importe qu'il soit avant ou après la lampe !\n3. Rien ne marche : ni la lampe, ni le moteur. Une seule coupure arrête toute la boucle.\n\nPour dessiner un schéma propre, suis cet ordre : trace le rectangle au crayon, place les symboles sur les côtés, gomme le fil derrière chaque symbole, puis vérifie que la boucle est bien fermée.\n\nRappel de sécurité : on travaille avec une petite pile, jamais avec une prise.",
+  "551": "La vie d'un tee-shirt en coton\n\n1. La matière première\nTout commence dans un champ de coton. La plante a besoin de beaucoup d'eau. L'idée : choisir un coton cultivé avec moins d'eau et moins de produits.\n\n2. La fabrication\nOn file le coton, on tisse, on teint, puis on coud. L'idée : acheter moins de vêtements, mais plus solides.\n\n3. Le transport\nLe tee-shirt peut traverser plusieurs pays avant d'arriver au magasin. L'idée : regarder l'étiquette pour savoir où il a été fabriqué.\n\n4. L'utilisation\nOn le porte, on le lave, on le sèche. L'idée : laver à basse température et le faire sécher sur un fil.\n\n5. La fin de vie\nIl est devenu trop petit ? On peut le donner. S'il est usé, on en fait un chiffon, ou on le dépose dans une borne pour textiles. Une partie sera recyclée.\n\nLa morale de l'histoire\nLe tee-shirt le plus écologique est souvent celui que tu as déjà dans ton armoire. Plus tu le portes longtemps, moins il faut en fabriquer de nouveaux.",
+  "552": "Le voyage d'une photo de montagne\n\nImagine que ta photo est un grand puzzle. Pour l'envoyer par la poste, tu glisses chaque pièce dans une enveloppe. Sur chacune, tu écris deux choses : l'adresse de la personne et le numéro de la pièce.\n\nSur un réseau, c'est pareil. Ta photo est découpée en paquets. Chaque paquet porte une adresse et un numéro.\n\nLes enveloppes arrivent dans des centres de tri. Ici, ce sont les routeurs. Ils lisent l'adresse et choisissent une route. Si une route est encombrée, ils en prennent une autre. Le paquet 7 peut donc arriver avant le paquet 2 !\n\nÀ l'arrivée, l'ordinateur range les paquets grâce aux numéros. Il manque le numéro 5 ? Il demande qu'on le renvoie. Puis la photo s'affiche, complète.\n\nTout cela prend souvent moins d'une seconde. La grande différence avec la poste, c'est la vitesse… et aussi qu'une photo envoyée peut être copiée. Avant d'envoyer l'image de quelqu'un, on lui demande toujours son accord."
+ }
+}

@@ -17,7 +17,7 @@ class ControleurCarte extends ControleurScene with RenardeauQuiParle {
 
   /// Envoie les salles et leurs résultats à la carte (à chaque changement de progression).
   void maj(Contenu contenu, Progres progres) => envoyer('maj', [
-        [for (final s in contenu.salles) salleVersCarte(s, StatsSalle.de(s, progres))],
+        [for (final s in contenu.salles) salleVersCarte(s, StatsSalle.de(s, progres, contenu))],
       ]);
 
   /// Renardeau marche jusqu'à la salle [id] et la présente.

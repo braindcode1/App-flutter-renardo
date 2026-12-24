@@ -1,0 +1,279 @@
+{
+ "num": 365,
+ "titre": "Je me prépare à une évaluation",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 365",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à bien te préparer à une évaluation. C'est parti !",
+   "image": "assets/images/apprendre/cours-365.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je me prépare à une évaluation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un peu chaque jour",
+   "texte": "[warmly] Révise en plusieurs fois : un peu chaque jour vaut mieux qu'une longue séance la veille.",
+   "image": "assets/images/apprendre/cours-365.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Un peu chaque jour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "veille",
+     "texte": "Pas tout la veille",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Je me teste",
+   "texte": "[curious] Ne fais pas que relire : teste-toi ! Cache la leçon et redis-la, ou demande à l'adulte de te poser des questions.",
+   "image": "lecon-365-se-tester",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cache",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "teste",
+     "texte": "Je me teste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Cache",
+     "y": 0.78,
+     "liste": [
+      [
+       "Cacher et redire",
+       "Cache"
+      ],
+      [
+       "Des questions",
+       "questions"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · M'entraîner",
+   "texte": "Refais un exercice déjà corrigé pour t'entraîner.",
+   "image": "lecon-365-exercice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Refais",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "exercice",
+     "texte": "Refaire un exercice",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La carte mentale",
+   "texte": "Tu peux aussi faire une carte mentale : le titre au centre, les idées autour.",
+   "image": "lecon-365-carte-mentale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carte",
+     "texte": "La carte mentale",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le titre au centre",
+       "titre"
+      ],
+      [
+       "Les idées autour",
+       "idées"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Bien dormir",
+   "texte": "[softly] La veille, dors bien : le sommeil aide à retenir. Pendant que tu dors, ton cerveau range ce que tu as appris.",
+   "image": "lecon-365-dormir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dors",
+     "texte": "Bien dormir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "range",
+     "texte": "Le cerveau range",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le jour J",
+   "texte": "[softly] Le jour de l'évaluation, respire calmement, lis chaque consigne, et relis tes réponses à la fin.",
+   "image": "lecon-365-respirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respire",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "respire",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je respire",
+       "respire"
+      ],
+      [
+       "Je lis les consignes",
+       "consigne"
+      ],
+      [
+       "Je relis",
+       "relis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu révises un peu chaque jour, tu te testes, tu dors bien, et tu respires calmement le jour de l'évaluation. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-365.webp",
+       "texte": "Un peu chaque jour",
+       "detail": "pas tout la veille",
+       "au": "révises"
+      },
+      {
+       "image": "lecon-365-se-tester",
+       "texte": "Je me teste",
+       "detail": "sans relire",
+       "au": "testes"
+      },
+      {
+       "image": "lecon-365-dormir",
+       "texte": "Bien dormir",
+       "detail": "la veille",
+       "au": "dors"
+      },
+      {
+       "image": "lecon-365-respirer",
+       "texte": "Je respire",
+       "detail": "calmement",
+       "au": "respires"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

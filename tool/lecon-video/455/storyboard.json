@@ -1,0 +1,178 @@
+{
+ "num": 455,
+ "titre": "Trois fois plus de pains, trois fois plus cher",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 455",
+   "texte": "Bonjour ! 4 pains coûtent 6 euros. J'en prends trois fois plus : combien vais-je payer ? C'est parti !",
+   "image": "lecon-455-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.25,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.93,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Trois fois plus de pains, trois fois plus cher"
+    },
+    {
+     "type": "badge",
+     "au": 3.21,
+     "texte": "12 pains : combien ?",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "3 fois plus de pains",
+   "texte": "4 pains coûtent 6 €. J'en veux 12 : c'est trois fois plus de pains, donc c'est trois fois plus cher. 3 × 6 = 18 €.",
+   "image": "lecon-455-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.56,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-455-2-suite",
+    "au": 3.12
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La moitié",
+   "texte": "Je peux aussi prendre la moitié : 2 pains coûtent 3 €.",
+   "image": "lecon-455-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-455-3-suite",
+    "au": 1.94
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pas toujours proportionnel",
+   "texte": "Mais attention, tout n'est pas proportionnel ! Une musicienne joue une chanson en 3 minutes. Trois musiciennes ensemble la jouent aussi en 3 minutes, pas en 9 !",
+   "image": "lecon-455-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.59,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-455-4-suite",
+    "au": 5.72
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Une promotion comme « 2 achetés, le 3e offert » casse la proportionnalité : trois objets coûtent alors le prix de deux.",
+   "image": "lecon-455-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.52,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.53,
+     "texte": "3 objets pour le prix de 2",
+     "x": 0.253,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Si tous les pains ont le même prix, trois fois plus de pains coûtent trois fois plus cher. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-455-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.21,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.05,
+     "texte": "3 fois plus de pains",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.07
+    },
+    {
+     "type": "badge",
+     "au": 4.07,
+     "texte": "3 fois plus cher : 18 euros",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

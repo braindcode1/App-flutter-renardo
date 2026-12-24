@@ -1,0 +1,225 @@
+{
+ "num": 585,
+ "titre": "Mon carnet de performances",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 585",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on crée un carnet de performances. C'est parti !",
+   "image": "assets/images/sport/cours-585.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Mon carnet de performances"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Mon seul adversaire dans ce carnet, c'est moi… le mois dernier !",
+   "image": "assets/images/sport/cours-585.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.38,
+     "geste": "Rire"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les mêmes conditions",
+   "texte": "[curious] Pour qu'une mesure soit utile, il faut garder les mêmes conditions : la même distance, le même terrain, et la même façon de mesurer.",
+   "image": "lecon-338-saut",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "memes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "distance",
+     "texte": "La même distance",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.78
+    },
+    {
+     "type": "badge",
+     "au": "terrain",
+     "texte": "Le même terrain",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Je note tout",
+   "texte": "Note la date, l'activité et le résultat, en secondes, en mètres ou en tours. Écris aussi ta sensation : facile, moyen ou dur ?",
+   "image": "assets/images/sport/cours-585.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "note",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "resultat",
+     "texte": "Le résultat",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.54
+    },
+    {
+     "type": "badge",
+     "au": "sensation",
+     "texte": "Facile, moyen, dur ?",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La courbe",
+   "texte": "Ensuite, fabrique un graphique. La courbe monte, descend, et parfois ne bouge plus. C'est normal ! La fatigue, le sommeil ou la croissance jouent aussi.",
+   "image": "lecon-585-carnet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "graphique",
+     "texte": "Un graphique",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.66
+    },
+    {
+     "type": "badge",
+     "au": "normal",
+     "texte": "C'est normal",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-585-fatigue",
+    "au": "fatigue"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un objectif",
+   "texte": "[excited] Fixe-toi un objectif précis, comme gagner un tour en un mois. Et attention : à la course, un temps plus petit est un progrès !",
+   "image": "lecon-338-course-longue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "progres",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "objectif",
+     "texte": "Un objectif précis",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.5
+    },
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Moins de temps = progrès",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Je mesure toujours de la même façon, je note mes résultats, et je me compare à moi-même. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 6.392,
+     "geste": "Hourra"
+    },
+    {
+     "au": 8.552,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-338-saut",
+       "texte": "Je mesure pareil",
+       "detail": "",
+       "au": 1.583
+      },
+      {
+       "image": "assets/images/sport/cours-585.webp",
+       "texte": "Je note",
+       "detail": "",
+       "au": 3.523
+      },
+      {
+       "image": "lecon-585-carnet",
+       "texte": "Je me compare à moi-même",
+       "detail": "",
+       "au": 4.923
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 6.392
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "num": 371,
+ "titre": "Si je suis perdu",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 371",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend quoi faire si on ne voit plus son adulte. C'est parti !",
+   "image": "assets/images/securite/cours-371.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Si je suis perdu"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ça peut arriver",
+   "texte": "[warmly] Parfois, dans un magasin, un parc ou une fête, on ne voit plus son adulte. C'est normal d'avoir un peu peur, mais il y a toujours une solution.",
+   "image": "assets/images/securite/cours-371.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solution",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "magasin",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un magasin",
+       "magasin"
+      ],
+      [
+       "Un parc",
+       "parc"
+      ],
+      [
+       "Une fête",
+       "fête"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "solution",
+     "texte": "Toujours une solution",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Je m'arrête",
+   "texte": "[softly] D'abord, je m'arrête et je respire. Je ne cours pas partout.",
+   "image": "lecon-371-respirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respire",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "m'arrête",
+     "texte": "Je m'arrête",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "respire",
+     "texte": "Je respire",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Je demande de l'aide",
+   "texte": "[warmly] Puis je demande de l'aide à une personne de confiance : une caissière ou un caissier, une vendeuse ou un vendeur avec un badge, une policière ou un policier, ou un parent avec des enfants.",
+   "image": "lecon-371-caissier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'aide",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "confiance",
+     "texte": "Une personne de confiance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "caissière",
+     "y": 0.78,
+     "liste": [
+      [
+       "Caissier",
+       "caissière"
+      ],
+      [
+       "Vendeur avec badge",
+       "vendeuse"
+      ],
+      [
+       "Policier",
+       "policière"
+      ],
+      [
+       "Parent avec enfants",
+       "parent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Ce que je dis",
+   "texte": "[curious] Je dis mon prénom, mon nom et, si je le connais, le numéro de téléphone de mon adulte.",
+   "image": "lecon-371-dire-prenom",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prénom",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "prénom",
+     "y": 0.78,
+     "liste": [
+      [
+       "Mon prénom",
+       "prénom"
+      ],
+      [
+       "Mon nom",
+       "nom"
+      ],
+      [
+       "Le numéro de l'adulte",
+       "numéro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je ne pars jamais",
+   "texte": "[softly] Je ne pars jamais avec quelqu'un hors du magasin ou dans une voiture.",
+   "image": "lecon-371-caissier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais hors du magasin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "voiture",
+     "texte": "Jamais en voiture",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le point de rendez-vous",
+   "texte": "[warmly] Avant une sortie, on choisit ensemble un point de rendez-vous.",
+   "image": "lecon-371-rendez-vous",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rendez-vous",
+     "texte": "Point de rendez-vous",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je m'arrête, je demande de l'aide à une personne de confiance, je dis mon nom, et on choisit un point de rendez-vous. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-371-respirer",
+       "texte": "Je m'arrête",
+       "detail": "et je respire",
+       "au": "m'arrête"
+      },
+      {
+       "image": "lecon-371-caissier",
+       "texte": "Je demande de l'aide",
+       "detail": "à une personne de confiance",
+       "au": "l'aide"
+      },
+      {
+       "image": "lecon-371-dire-prenom",
+       "texte": "Je dis mon nom",
+       "detail": "et mon prénom",
+       "au": "nom"
+      },
+      {
+       "image": "lecon-371-rendez-vous",
+       "texte": "Le rendez-vous",
+       "detail": "choisi ensemble",
+       "au": "rendez-vous"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

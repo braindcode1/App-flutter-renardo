@@ -1,0 +1,284 @@
+{
+ "num": 350,
+ "titre": "Le sudoku des images",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 350",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le sudoku des images. Tu es prêt ? C'est parti !",
+   "image": "assets/images/logique/cours-350.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le sudoku des images"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La grille",
+   "texte": "[warmly] Un sudoku en images, c'est une grille de 4 cases sur 4. On utilise 4 images : un gland, une feuille, un champignon et une pomme de pin.",
+   "image": "lecon-350-grille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grille",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grille",
+     "texte": "4 cases sur 4",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "gland",
+     "y": 0.78,
+     "liste": [
+      [
+       "gland",
+       "gland"
+      ],
+      [
+       "feuille",
+       "feuille"
+      ],
+      [
+       "champignon",
+       "champignon"
+      ],
+      [
+       "pomme de pin",
+       "pomme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La règle",
+   "texte": "[curious] La règle : chaque image apparaît une seule fois dans chaque ligne, dans chaque colonne et dans chaque carré de 4 cases.",
+   "image": "lecon-350-grille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule fois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "ligne",
+     "y": 0.78,
+     "liste": [
+      [
+       "ligne",
+       "ligne"
+      ],
+      [
+       "colonne",
+       "colonne"
+      ],
+      [
+       "carré",
+       "carré"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Ce qui manque",
+   "texte": "Pour trouver une case vide, on regarde ce qui manque. Une ligne a déjà un gland, une feuille et un champignon ? La case vide est forcément une pomme de pin !",
+   "image": "lecon-350-ligne-manque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "manque",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "forcément",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "manque",
+     "texte": "Ce qui manque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "forcément",
+     "texte": "Une pomme de pin !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-350-pomme-de-pin",
+    "au": "forcément"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Par où commencer",
+   "texte": "On commence toujours par la ligne, la colonne ou le carré où il manque le moins d'images.",
+   "image": "lecon-350-grille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moins",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Le moins d'images",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Sans hasard",
+   "texte": "[softly] On ne devine jamais au hasard. On déduit, puis on vérifie.",
+   "image": "lecon-350-verifie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais au hasard",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "déduit",
+     "texte": "On déduit",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Le mot sudoku vient du japonais. Et ce jeu se résout sans faire aucun calcul !",
+   "image": "assets/images/logique/cours-350.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "japonais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calcul",
+     "texte": "Aucun calcul",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : chaque image une seule fois par ligne, colonne et carré, on cherche ce qui manque, et on déduit sans deviner. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-350-grille",
+       "texte": "Une seule fois",
+       "detail": "ligne, colonne, carré",
+       "au": "seule"
+      },
+      {
+       "image": "lecon-350-ligne-manque",
+       "texte": "Ce qui manque",
+       "detail": "donne la case vide",
+       "au": "manque"
+      },
+      {
+       "image": "lecon-350-verifie",
+       "texte": "On déduit",
+       "detail": "sans deviner",
+       "au": "déduit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

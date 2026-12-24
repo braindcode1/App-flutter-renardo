@@ -1,0 +1,227 @@
+{
+ "num": 424,
+ "titre": "Les héros et les héroïnes",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 424",
+   "texte": "Bonjour ! Une cape ? Pas besoin ! Ce sont ses choix qui font le héros. C'est parti !",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les héros et les héroïnes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le héros",
+   "texte": "Le héros ou l'héroïne, c'est le personnage principal d'un récit. On suit ses aventures du début à la fin.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "principal",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "principal",
+     "texte": "Le personnage principal",
+     "x": 0.05,
+     "y": 0.8,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ses qualités",
+   "texte": "Il a des qualités : il peut être courageux, rusé, généreux ou patient.",
+   "image": "lecon-424-loutre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "courageux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "courageux",
+     "y": 0.78,
+     "liste": [
+      [
+       "courageux",
+       "courageux"
+      ],
+      [
+       "rusé",
+       "rusé"
+      ],
+      [
+       "généreux",
+       "généreux"
+      ],
+      [
+       "patient",
+       "patient"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il fait des choix",
+   "texte": "Un héros peut avoir peur, mais il fait des choix. Il peut douter ou se tromper : c'est ce qui nous le rend proche !",
+   "image": "lecon-424-chemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "peur",
+     "y": 0.78,
+     "liste": [
+      [
+       "il a peur",
+       "peur"
+      ],
+      [
+       "il choisit",
+       "choix"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Son portrait",
+   "texte": "Pour faire son portrait, regarde ce qu'il fait, ce qu'il dit, et ce que les autres pensent de lui.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fait",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fait",
+     "y": 0.78,
+     "liste": [
+      [
+       "ce qu'il fait",
+       "fait"
+      ],
+      [
+       "ce qu'il dit",
+       "dit"
+      ],
+      [
+       "l'avis des autres",
+       "autres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La preuve",
+   "texte": "Je cherche dans le texte ce qui le prouve. Elle est courageuse, car elle retourne chercher son ami dans la tempête.",
+   "image": "lecon-424-tempete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prouve",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prouve",
+     "texte": "Une preuve dans le texte",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un héros a des qualités et des faiblesses. Il fait des choix, et je cherche la preuve dans le texte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-424-loutre",
+       "texte": "Des qualités",
+       "detail": "et des faiblesses",
+       "au": "qualités"
+      },
+      {
+       "image": "lecon-424-chemin",
+       "texte": "Des choix",
+       "detail": "difficiles",
+       "au": "choix"
+      },
+      {
+       "image": "lecon-424-tempete",
+       "texte": "Une preuve",
+       "detail": "dans le texte",
+       "au": "preuve"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

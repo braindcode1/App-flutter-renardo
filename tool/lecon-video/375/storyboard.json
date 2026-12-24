@@ -1,0 +1,264 @@
+{
+ "num": 375,
+ "titre": "Éviter les chutes et les coupures",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 375",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les bons gestes pour ne pas tomber et ne pas se couper à la maison. C'est parti !",
+   "image": "assets/images/securite/cours-375.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Éviter les chutes et les coupures"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · On peut tomber",
+   "texte": "[warmly] À la maison, on peut tomber : dans l'escalier, sur un sol mouillé, en trébuchant sur un jouet.",
+   "image": "assets/images/securite/cours-375.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'escalier",
+     "y": 0.78,
+     "liste": [
+      [
+       "L'escalier",
+       "l'escalier"
+      ],
+      [
+       "Un sol mouillé",
+       "mouillé"
+      ],
+      [
+       "Un jouet par terre",
+       "jouet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les bons réflexes",
+   "texte": "[cheerfully] Les bons réflexes : tenir la rampe, marcher sans courir, ranger ses jouets.",
+   "image": "lecon-375-tenir-rampe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rampe",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "rampe",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tenir la rampe",
+       "rampe"
+      ],
+      [
+       "Marcher sans courir",
+       "marcher"
+      ],
+      [
+       "Ranger ses jouets",
+       "ranger"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-375-ranger-jouets",
+    "au": "ranger"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Fenêtres et balcons",
+   "texte": "[softly] On ne grimpe jamais sur le rebord d'une fenêtre ou sur la rambarde d'un balcon. On ne pousse ni chaise ni meuble devant.",
+   "image": "lecon-375-fenetre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fenêtre",
+     "texte": "Jamais sur la fenêtre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "chaise",
+     "texte": "Pas de chaise devant",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les ciseaux",
+   "texte": "[warmly] Pour éviter les coupures, on utilise des ciseaux à bouts ronds, et on les porte pointes vers le bas.",
+   "image": "lecon-375-ciseaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouts",
+     "texte": "Bouts ronds",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pointes",
+     "texte": "Pointes vers le bas",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les couteaux",
+   "texte": "[softly] Les couteaux pointus, c'est avec un adulte.",
+   "image": "assets/images/securite/cours-375.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Un verre cassé",
+   "texte": "[softly] Si un verre se casse, tu ne ramasses pas les morceaux. Tu restes à l'écart et tu appelles un adulte.",
+   "image": "lecon-375-verre-casse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "appelles",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ramasses",
+     "texte": "Je ne ramasse pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "appelles",
+     "texte": "J'appelle un adulte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je tiens la rampe, je range mes jouets, je porte les ciseaux pointes vers le bas, et j'appelle un adulte si un verre se casse. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-375-tenir-rampe",
+       "texte": "La rampe",
+       "detail": "je la tiens",
+       "au": "rampe"
+      },
+      {
+       "image": "lecon-375-ranger-jouets",
+       "texte": "Les jouets",
+       "detail": "je les range",
+       "au": "range"
+      },
+      {
+       "image": "lecon-375-ciseaux",
+       "texte": "Les ciseaux",
+       "detail": "pointes vers le bas",
+       "au": "ciseaux"
+      },
+      {
+       "image": "lecon-375-verre-casse",
+       "texte": "Un verre cassé",
+       "detail": "j'appelle un adulte",
+       "au": "verre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

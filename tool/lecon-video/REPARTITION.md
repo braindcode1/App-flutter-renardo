@@ -6,12 +6,15 @@ Mis à jour le 22/12/2026.
 | Leçons | Relecture | Voix de Simon | Images Lovable | Vidéos | Branche | État |
 |---|---|---|---|---|---|---|
 | 1 à 66 | faite | **faites, ne pas refaire** | **faites, ne pas refaire** | en cours de rendu | `claude/lecons-video-1-100` | **réservé**, session en cours |
-| 67 à 100 | faite | à faire | **créées, ne pas redemander** ; à regarder et ranger | à faire | `claude/lecons-video-1-100` | **réservé**, attend des crédits ElevenLabs |
-| 101 à 200 | **faite, ne pas refaire** : elle est dans le fichier `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | à demander (lots 3 et 4), après l'arrivée du bundle | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
-| 201 à 300 | à faire | à faire | à demander (lots 5 et 6) | à faire | `claude/lecons-video-201-300` | libre, message prêt : `prompt-201-300.md` |
-| 301 à 346 | à faire | à faire | à demander (lot 7) | à faire | `claude/lecons-video-301-346` | libre |
+| 67 à 100 | faite | **faites** | **créées, ne pas redemander** | **faites et en ligne sur le site** (89 et 90 comprises) | `claude/lecons-video-67-100` | terminé |
+| 101 à 150 | **faite, ne pas refaire** (22/12, à la demande de Mika, sans attendre le bundle) | à faire par la session des voix, en attente d'ElevenLabs | **créées, regardées et rangées, ne pas redemander** (269 images ; versions corrigées : `images-corrigees/LISEZMOI.md`) | à faire : 101 à 125 session des voix, 126 à 150 session « Vidéos de cours Renardeau » | `claude/lecons-video-101-150` | **réservé** |
+| 151 à 200 | **faite, ne pas refaire** (22/12, session « Vidéos de cours Renardeau ») | **151 à 200 faites, ne pas refaire** (23/12) | **créées, regardées et rangées, ne pas redemander** (269 images ; versions corrigées : `images-corrigees/LISEZMOI.md`) | en cours de rendu | `claude/lecons-video-101-150` | **réservé**, session « Vidéos de cours Renardeau » |
+| 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
+| 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
 
 La leçon 34 est faite depuis le 21/12.
+
+Le 23/12, à la demande de Mika : **à partir de la leçon 325, voix et vidéos sont faites par un autre agent**, ne pas y toucher.
 
 ## Règles
 

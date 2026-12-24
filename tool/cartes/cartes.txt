@@ -1,0 +1,624 @@
+# num|animal|nom|pouvoir|effet|scène (en anglais, pour l'illustration). Relu et complété à la main ; voir cartes.py.
+1|chouette|Hulotte|Question lumineuse|S|studying a small round friendly robot with a lantern
+2|castor|Boulon|Coup de tournevis|C|repairing a small wooden robot with a screwdriver
+3|ecureuil|Trinoisette|Tri éclair|V|sorting acorns, leaves and pebbles into three baskets
+4|souris|Pistache|Flair malin|S|comparing a toaster and a small friendly robot with a magnifying glass
+5|chat|Moustache|Œil qui reconnaît|S|looking at its own reflection in a clear pond
+6|raton|Méprise|Oups utile|R|scratching its head in front of a mushroom shaped like an umbrella
+7|hibou|Quidonc|Question en or|S|holding a big golden key in front of a small door in a tree
+8|lapin|Clairette|Mots tout simples|D|explaining something with small wooden toys to tiny mice
+9|herisson|Trois-Pistes|Triple vérification|B|following three different paw trails with a magnifying glass
+10|taupe|Chutt|Coffre secret|B|guarding a closed wooden treasure chest underground
+11|biche|Mercia|Mot magique|P|offering a small bouquet of flowers with a bow
+12|corbeau|Jesépa|Aveu courageux|C|shrugging its wings in front of a blank wooden signpost
+13|coccinelle|Septpoints|Table tournante|V|jumping between rows of round pebbles in a grid
+14|martre|Plumette|Plume appliquée|S|writing with a large feather quill at a tree stump desk
+15|geai|Autrement|Point de vue|R|looking at a flower upside down from a branch
+16|blaireau|Limier|Enquête finale|S|wearing a detective cape and holding a magnifying glass
+17|moineau|Hellopiou|Cri d'amitié|V|waving a wing in front of a red double-decker toy bus
+18|fourmi|Toutseule|Effort vaillant|C|proudly building a tiny tower of twigs alone
+19|rossignol|Ilétaitune|Récit enchanté|P|telling a story by a campfire with glowing sparks forming stars
+20|pie|Bulle|Case surprise|R|drawing colorful pictures on large leaves pinned in a row
+21|rougegorge|Grelot|Chant de Noël|P|singing on a snowy fir branch with small golden bells
+22|salamandre|Imagine|Métamorphose|R|wearing a colorful patchwork cape and a feather hat
+23|marcassin|Dédé|Lancer chanceux|R|rolling two big wooden dice on a mossy board game
+24|hermine|Flocon|Vœu brillant|P|decorating a card with holly and golden stars in the snow
+25|faucon|Vraifaux|Regard perçant|S|comparing two nearly identical butterflies
+26|papillon|Portrait|Aile qui dit non|B|holding a small picture frame in a flower meadow
+27|escargot|Pause|Lenteur sage|B|resting under a leaf beside a small wooden hourglass
+28|ours|Grandcœur|Main tendue|C|hugging a small rabbit beside a silent robot
+29|chauve-souris|Quicéça|Écho prudent|B|hanging from a branch listening to sounds near a closed door
+30|cerf|Serment|Promesse tenue|C|standing proudly with a golden ribbon medal on its chest
+31|loir|Réglo|Règle claire|B|arranging wooden game pawns on a tree stump
+32|castor|Plan-Plan|Croquis précis|S|drawing shapes on a large bark sheet with charcoal
+33|abeille|Rebute|Nouvel essai|R|testing a small wooden marble run
+34|chouette|Marianelle|Voix de sagesse|S|standing on the steps of a small forest town hall
+35|herisson|Urnette|Bulletin secret|B|dropping a folded leaf into a wooden ballot box
+36|fourmi|Chacune|Force du nombre|C|raising a leg among many ants gathered in a circle
+37|cigogne|Globe-Trotte|Tour du monde|V|flying above a small blue and green globe
+38|chamois|Panorama|Bond des sommets|V|standing on a rock with mountains, forest and lake behind
+39|mesange|Fanion|Ronde des couleurs|D|perched on a rope with plain colorful pennants
+40|hirondelle|Capitale|Vol direct|V|flying above a city with rooftops, bridges and a river
+41|tortue|Frontière|Mémoire longue|S|looking at a large puzzle made of colored land pieces
+42|luciole|Solstice|Jour et nuit|R|glowing between a sunny meadow and a starry night
+43|loir|Calendrin|Page tournée|V|turning a wooden wheel decorated with the four seasons
+44|escargot|Demain|Trace du temps|S|walking along a path from sunrise to sunset
+45|tortue|Jadis|Souvenir ancien|S|opening an old wooden chest with a small oil lamp
+46|cerf|Époque|Marche des siècles|D|walking past a cave, a castle and a steam train in the distance
+47|taupe|Fouillette|Découverte|P|digging up an ancient clay pot with a small brush
+48|loup|Silex|Piste sauvage|V|sitting by a prehistoric campfire next to a hide tent
+49|mulot|Épi|Récolte dorée|P|carrying golden wheat ears beside a stone hut
+50|aigle|Aquila|Aile impériale|C|perched on a Roman marble column in a sunny forum
+51|sanglier|Gergovin|Charge gauloise|C|in front of a round Celtic hut with a wooden palisade
+52|cygne|Clovissa|Couronne d'eau|C|gliding on a pond wearing a simple golden crown
+53|chevreuil|Capet|Pas royal|V|wearing a blue cape in a medieval courtyard
+54|blaireau|Donjon|Rempart|B|wearing small armor in front of a stone castle
+55|lievre|Gerbe|Marché animé|P|with a cart of vegetables at a medieval village gate
+56|martin|Renaissance|Éclat d'artiste|D|perched before a Renaissance castle reflected in water
+57|cygne|Versailline|Révérence|C|in a formal French garden with fountains
+58|mouette|Caravelle|Cap au large|V|perched on the mast of an old wooden sailing ship
+59|tortue|Mémoire|N'oublie pas|S|sitting quietly beside a single lit candle by the sea at dusk
+60|hibou|Lumières|Idée claire|S|reading by candlelight with quill and parchment
+61|moineau|Liberté|Ailes ouvertes|V|flying out of an open cage towards the sun
+62|aigle|Étendard|Regard d'aigle|C|standing on a stone wall with a plain blue, white and red ribbon
+63|chouette|Écolière|Leçon pour tous|S|in an old village classroom with wooden desks
+64|castor|Vapeur|Pleine vapeur|V|driving a small old steam locomotive
+65|colombe|Coquelicot|Trêve|B|in a field of red poppies at sunrise
+66|colombe|Résistance|Lueur d'espoir|C|holding an olive branch in a peaceful dawn sky
+67|lapin|Moderne|Élan neuf|V|riding a small vintage scooter through a cheerful town
+68|coucou|Tic-Tac|Heure juste|V|popping out of a wooden clock without numbers
+69|corbeau|Romulus|Gravure|S|carving simple lines into a stone tablet
+70|souris|Diversité|Tous cousins|D|looking at cave handprints with a small torch
+71|chevre|Néolia|Premier enclos|P|near a prehistoric village with a wooden fence and a clay pot
+72|heron|Ziggour|Tablette d'argile|S|beside a river with a stepped ancient brick tower
+73|scarabee|Kheper|Soleil du Nil|C|golden and shiny near pyramids and palm trees
+74|colombe|Sagesse|Chemin de paix|S|flying over a quiet desert with olive trees
+75|chouette|Athéna|Conseil avisé|S|perched on a white Greek temple column with an olive branch
+76|chouette|Agora|Parole partagée|D|speaking to animals sitting in a stone open-air theatre
+77|sanglier|Torque|Forge celte|C|wearing a golden twisted neck ring near a forge
+78|grenouille|Hoppy|Bonjour bondissant|V|waving cheerfully from a lily pad
+79|coccinelle|Onetwo|Compte arc-en-ciel|D|sitting on a rainbow colored flower
+80|elan|Shoulder|Danse des genoux|V|touching its knees in a funny exercise pose
+81|raton|Lunchy|Goûter partagé|P|opening a lunch box with apple, sandwich and carrots
+82|lapin|Myname|Présentation|C|introducing itself with a paw on its heart
+83|canard|Rainy|Parapluie|B|with a yellow raincoat and umbrella in the rain
+84|ours|Brown|Grand regard|S|looking around in a sunny clearing
+85|blaireau|Pancake|Saut de crêpe|R|flipping a pancake in a pan in a cozy kitchen
+86|chenille|Gourmandine|Appétit géant|D|munching a big green leaf with an apple and a pear nearby
+87|loup|Wolfie|Quelle heure ?|V|holding a big pocket watch without numbers
+88|mesange|Homey|Doux nid|B|in a cozy birdhouse with its family
+89|abeille|Spelling|Lettre à lettre|S|carrying small plain colored wooden blocks
+90|wallaby|Aussie|Bond du bout du monde|V|hopping on red sand with eucalyptus trees
+91|grenouille|Canny|Oui je peux|C|balancing on one leg on a round stone
+92|merle|Morning|Réveil chantant|V|singing at sunrise on a bedroom window sill
+93|herisson|Shortbread|Biscuit écossais|P|wearing a tartan scarf and baking golden biscuits
+94|hirondelle|Postcard|Message ailé|V|carrying a small envelope in its beak above the sea
+95|girafon|Bigger|Plus grand encore|D|standing next to a tiny mouse in a savanna
+96|souris|Museum|Bon chemin|S|asking directions in a city street with a folded map
+97|loutre|Swimmy|Plongeon joyeux|V|swimming on its back in a clear lake
+98|corbeau|Pumpkin|Nuit des lanternes|R|sitting on a carved smiling pumpkin lantern
+99|perroquet|Traducteur|Double langue|D|with two plain speech bubbles of different colors
+100|grillon|Phonème|Son pur|S|playing a tiny violin in the grass
+101|fourmi|Syllabe|Pas à pas|V|stepping on a row of plain colored stones
+102|merle|Majuscule|Phrase bien faite|S|holding a quill next to an open blank notebook
+103|canard|Accordine|Tous ensemble|D|leading a line of ducklings
+104|geai|Contraire|Volte-face|R|between a sunny side and a snowy side of a tree
+105|souris|Premiermot|Première ligne|C|writing on a blank page with a giant pencil
+106|hibou|Lecturne|Page magique|S|reading an open book glowing in the dark
+107|raton|Grammaire|Trois sacs|S|putting colored pebbles into three cloth bags
+108|belette|Quifait|Action !|V|jumping over a log with energy
+109|pie|Pendant|Mot jumeau|D|admiring two nearly identical shiny pebbles
+110|cameleon|Variante|Changement de mot|R|changing color on a branch with leaves of many colors
+111|corbeau|Fabliau|Ton de maître|C|reciting on a small wooden stage with red curtains
+112|chouette|Documentine|Fait vérifié|S|with large picture books about plants
+113|perdrix|Accord|Pas de deux|D|walking with a matching partner in a wheat field
+114|lievre|Conjugo|Saut dans le temps|V|leaping over a sundial
+115|pinson|Pronom|Joker|R|swapping hats with another small bird
+116|lynx|Devinette|Entre les lignes|S|with bright eyes looking between tall grasses
+117|papillon|Synonyma|Double sens|D|with two different patterned wings
+118|escargot|Complément|Coquille mobile|R|carrying a small house-shaped shell along a path
+119|loir|Terminaison|Bout de queue|S|holding its fluffy tail near a stump with a quill
+120|castor|Brouillon|Retouche|R|sanding and improving a small wooden sculpture
+121|chouette|Bidoc|Double lecture|D|comparing two open picture books
+122|blaireau|Lexique|Piste du mot|S|following footprints into a big old book
+123|araignee|Complexe|Fil de liaison|S|smiling, weaving a dewy web
+124|hirondelle|Circonstance|Où, quand, pourquoi|V|flying over a crossroads at sunset
+125|cygne|Auxiliaire|Accord parfait|D|two swans gliding side by side
+126|perroquet|Dialogue|Réplique|R|chatting with a small owl on a branch
+127|fourmi|Centina|Colonne sans fin|V|leading a long line of ants carrying leaves
+128|ecureuil|Dizaine|Paquet de dix|D|with ten acorns tied in a bundle
+129|raton|Plusmoins|Ajoute ou retire|R|adding apples to a basket
+130|castor|Colonne|Pile solide|B|stacking logs in neat columns
+131|mulot|Problémo|Bonne idée|S|thinking next to a basket of hazelnuts and a scale
+132|scarabee|Solido|Carapace cubique|B|among wooden cubes, spheres and pyramids
+133|papillon|Géométrine|Figure parfaite|S|with wings showing triangles and circles
+134|chenille|Millimètre|Petit pas exact|S|walking along a plain wooden stick on a branch
+135|pie|Piécette|Trésor brillant|P|with shiny plain round coins in a pouch
+136|coucou|Semainier|Ronde des jours|V|on a branch with seven different colored leaves
+137|abeille|Centaine|Ruche pleine|D|in front of a golden honeycomb
+138|taupe|Retenue|Échange malin|X|moving pebbles between two holes
+139|lapin|Multiplio|Portée joyeuse|D|with several groups of baby rabbits
+140|souris|Paire|Deux par deux|D|pairing colorful socks on a line
+141|souris|Fraction|Part égale|P|cutting a round pie into equal slices
+142|pic|Équerre|Coup droit|C|building a square wooden frame on a trunk
+143|coccinelle|Compas|Cercle parfait|B|drawing a circle in the sand with a twig
+144|grenouille|Mètre|Grand saut mesuré|V|leaping along a line of evenly spaced stones
+145|elephanteau|Kilo|Poids lourd|C|sitting on a balance scale opposite feathers
+146|coucou|Minutine|Aiguille rapide|V|beside a wooden clock with hands and no numbers
+147|etourneau|Millier|Nuée|D|with a huge flock forming a swirl at dusk
+148|araignee|Produit|Toile croisée|S|smiling, making a perfect grid web
+149|ecureuil|Partage|Même part pour tous|P|sharing hazelnuts between four friends
+150|escargot|Graduel|Trait par trait|S|moving along a plain ruler-like branch with notches
+151|abeille|Diagramme|Alvéoles rangées|S|filling honeycomb columns of different heights
+152|scarabee|Arête|Facette|B|shiny, sitting on a large crystal cube
+153|bernard|Patron|Dépliage|R|next to an unfolded paper box
+154|lezard|Losange|Écaille taillée|V|with diamond-shaped scales on a warm stone
+155|papillon|Symétrix|Miroir|X|with perfectly symmetrical colorful wings, facing the viewer
+156|loutre|Litre|Verse juste|S|pouring water between two glass jars
+157|baleineau|Million|Vague immense|C|jumping in a wide ocean
+158|souris|Dixième|Petit morceau|S|with a chocolate bar divided in ten squares
+159|fourmi|Virgule|Précision fine|S|balancing a tiny water drop on a leaf
+160|castor|Quotient|Reste à zéro|B|splitting a log into equal parts
+161|geai|Probable|Coup de chance|R|pulling a colored marble from a bag
+162|martin|Parallèle|Trajectoire droite|V|standing on a wooden fence, holding a long plain ruler above two parallel wooden planks
+163|herisson|Périmètre|Tour complet|B|walking around a flower garden with a fence
+164|taupe|Pavage|Terrain couvert|C|laying square tiles in a garden
+165|pic|Angulo|Bec ouvert|C|with its beak wide open near a folding fan
+166|raton|Unité|Bonne mesure|S|with a scale, a jar and a rope
+167|etourneau|Mégalo|Ciel rempli|D|in front of a sky full of stars
+168|mulot|Quartier|Part choisie|P|taking one quarter of a round cheese
+169|belette|Décima|Calcul filant|V|running past a market stall
+170|cigogne|Proportio|Recette double|D|with one small and one large cake of the same shape
+171|lynx|Étape|Pas après pas|S|crossing a river on stepping stones
+172|castor|Rectangle|Grand plancher|B|building a rectangular wooden floor
+173|faucon|Rapporteur|Virage exact|V|making a wide turn in the sky
+174|scarabee|Prisma|Lumière éclatée|D|with a glass prism making a rainbow
+175|libellule|Reflet|Double ailes|X|above a pond with its mirror reflection
+176|araignee|Construction|Plan suivi|S|smiling, drawing a star shape with thread
+177|perroquet|Hola|Salut du soleil|V|greeting on a sunny patio with orange trees
+178|lezard|Mellamo|Nom de feu|C|introducing itself on a warm white wall
+179|coccinelle|Unodos|Dix petits pas|V|walking past ten pebbles
+180|tortue|Años|Grand âge|S|with a birthday cake and candles
+181|toucan|Colores|Palette vive|D|holding a paintbrush among tropical flowers
+182|canard|Familia|Union familiale|D|with a happy duck family by a pond
+183|coq|Granja|Réveil de la ferme|C|singing on a farm fence at sunrise
+184|hirondelle|Casita|Toit douillet|B|building a nest under a tiled roof
+185|souris|Mochila|Cartable plein|P|with an open backpack and colored pencils
+186|lievre|Veinte|Compte à rebours|V|running on a track with plain flags
+187|escargot|Semana|Sept matins|S|on a row of seven colored flowers
+188|raton|Cumple|Bougie soufflée|P|at a birthday party with a pinata
+189|grenouille|Tiempo|Météo changeante|R|under a cloud with sun and rain
+190|ours|Comida|Grand festin|P|eating oranges and bread at a picnic table
+191|coucou|Hora|Midi pile|V|on a sunny plaza clock tower without numbers
+192|lama|América|Pas des Andes|C|on a green mountain trail with colorful ribbons
+193|papillon|Fiesta|Fleurs de mémoire|D|orange and black, among marigold flowers and candles
+194|lezard|Cuerpo|Queue qui repousse|R|stretching its legs and tail
+195|loutre|Megusta|Joie de jouer|V|playing with a ball by a river
+196|girafon|Alto|Tête haute|C|smiling next to a very small hedgehog
+197|chevreuil|Vivante|Souffle de vie|C|in a spring clearing with flowers and a sapling
+198|escargot|Vraivie|Vivant ou pas ?|S|between a stone, a flower and a ladybug
+199|abeille|Pollen|Soif de soleil|P|watering a small plant in the sun
+200|mulot|Germe|Pousse rapide|V|watching a seed sprout from the soil
+201|cloporte|Roulette|En boule !|B|under leaves with an earthworm
+202|loir|Gourmet|Bon repas|P|with berries, seeds and leaves on a stump
+203|libellule|Voltige|Vol, nage et saut|V|flying above a jumping frog and a swimming fish
+204|canard|Coquille|Éclosion|P|beside a hatching egg in a nest
+205|papillon|Chrysalia|Grande transformation|D|coming out of a chrysalis
+206|martin|Milieu|Chez soi|B|in a riverbank habitat with reeds
+207|sanglier|Vertèbre|Muscle d'acier|C|lifting a log with strong muscles
+208|marcassin|Digesto|Énergie du repas|C|happily eating an apple
+209|loutre|Apnée|Grande respiration|C|blowing bubbles underwater
+210|lapin|Équilibre|Assiette vitaminée|C|with a plate of colorful vegetables
+211|loir|Dodo|Sommeil réparateur|B|sleeping in a cozy leaf bed with a toothbrush nearby
+212|vautour|Chaînon|Au sommet|C|on a high branch above a meadow
+213|chauve-souris|Mammifère|Classement surprise|S|spreading its wings next to a small bird
+214|herisson|Biodiv|Jardin protégé|B|in a wild flower garden full of insects
+215|mouche|Levurine|Force invisible|D|looking through a microscope beside bread dough
+216|ours|Hiverna|Réveil du printemps|R|yawning at the entrance of its snowy den
+217|pingouin|Troisétats|Glace, eau, vapeur|R|with an ice cube, a glass of water and a steaming kettle
+218|hermine|Dégel|Glace fondante|R|watching icicles melt in the sun
+219|hirondelle|Zéphyr|Vent invisible|V|flying a kite in the wind
+220|castor|Matério|Bon matériau|B|with wood, glass jar and metal spoon
+221|canard|Flotte|Insubmersible|B|floating next to a cork while a stone sinks
+222|grenouille|Mixture|Mélange mystère|R|stirring a glass jar with oil and water layers
+223|fourmi|Dissous|Disparition sucrée|S|dropping a sugar cube in a glass of water
+224|raton|Filtre|Eau claire|S|pouring muddy water through a filter
+225|heron|Décante|Patience|B|waiting beside a jar of settling mud
+226|escargot|Évapor|Flaque envolée|V|next to a puddle evaporating in the sun
+227|lezard|Celsius|Sang chaud|C|next to a plain thermometer in the sun
+228|manchot|Zérocent|Gel et bouillon|D|between ice and a boiling pot
+229|mesange|Buée|Souffle sur la vitre|S|drawing a heart on a misty window
+230|saumon|Cyclo|Retour à la source|R|jumping in a river under a rain cloud
+231|truite|Limpide|Source pure|C|in crystal clear water near a wooden mill
+232|salamandre|Irréversible|Flamme unique|C|near a small campfire with toasted bread
+233|blaireau|Labocuisine|Potion moussante|R|in an apron with a foaming jar in a kitchen
+234|elephanteau|Volume|Bain débordant|C|in a bathtub overflowing with water
+235|vipere|Attention|Avertissement|B|guarding a high closed cupboard
+236|raton|Recyclo|Seconde vie|P|sorting bottles and boxes into colored bins
+237|cameleon|Émotion|Couleur du cœur|R|with a body shaded in four soft colors
+238|biche|Ressenti|Parole douce|C|with a paw on its heart talking to a friend
+239|fourmi|Règlement|Rang serré|B|raising a leg in a forest classroom
+240|cygne|Courtoise|Salut poli|P|bowing gracefully
+241|loup|Égalia|Même élan|D|two wolf cubs, side by side, one with a drum and one with a ball
+242|rougegorge|Devise|Trois ailes|D|with two bird friends holding each other's wings
+243|coq|Tricolore|Chant fier|C|with a blue, white and red ribbon
+244|alouette|Quatorze|Bouquet final|D|in front of colorful fireworks at night
+245|blaireau|Mairin|Bonne décision|S|wearing a sash in front of a village hall
+246|lapereau|Droit|Bouclier d'enfance|B|protected by a gentle bear holding a leaf umbrella
+247|castor|Coop|Barrage commun|D|building a dam together with friends
+248|hibou|Débat|Écoute active|S|listening to a small mouse on a stump
+249|abeille|Majorité|Voix de la ruche|D|voting with raised arms in a hive
+250|ours|Stoppe|Protection|B|standing calmly in front of a sad little hedgehog to protect it
+251|mesange|Déléguée|Engagement|C|speaking for a group of small birds
+252|colombe|Laïca|Respect de chacun|B|in a peaceful schoolyard with various animals
+253|hibou|Balance|Juste verdict|S|holding a golden balance scale
+254|saint|Secourin|Appel qui sauve|C|with a first aid kit
+255|taupe|Netprudent|Écran éteint|B|closing a laptop and going out to play
+256|abeille|Verdure|Geste vert|P|planting flowers next to a bicycle
+257|papillon|Primaire|Rouge, jaune, bleu|D|with red, yellow and blue wings
+258|grenouille|Palette|Mélange secret|R|mixing blue and yellow paint into green
+259|salamandre|Chaufroid|Feu et glace|R|between a warm orange side and a cool blue side
+260|araignee|Ligne|Trait vivant|S|smiling, drawing curved lines with thread
+261|pic|Tempo|Tambour battant|V|drumming on a hollow trunk
+262|chat|Portraitiste|Pose parfaite|B|painting a portrait on an easel
+263|cerf|Horizon|Vue lointaine|S|in front of an easel facing misty hills
+264|souris|Naturmorte|Panier de fruits|P|beside a bowl of fruit and a jug
+265|abeille|Tournesol|Champ doré|C|in a field of swirling painted sunflowers
+266|grenouille|Nymphéa|Étang calme|B|on a water lily pond in soft brush strokes
+267|grillon|Archet|Famille de sons|D|with a violin, a trumpet and a drum
+268|chauve-souris|Aiguë|Ultrason|V|singing a very high note next to a big bear
+269|ours|Crescendo|Rugissement doux|C|playing softly on a big drum
+270|merle|Maestro|Baguette d'or|D|conducting an orchestra of birds
+271|rossignol|Wolfgang|Petit génie|S|playing a small harpsichord by candlelight
+272|bison|Lascaux|Fresque ancienne|C|in a cave with ochre animal paintings
+273|castor|Sculpteur|Coup de ciseau|C|carving a statue from a tree trunk
+274|choucas|Cathédra|Flèche de pierre|V|flying around a gothic cathedral tower
+275|lynx|Objectif|Arrêt sur image|B|holding an old film camera
+276|geai|Collage|Mur en fête|R|making a colorful paper collage on a wall
+277|raton|Utilo|Bon usage|S|examining an umbrella and a spoon
+278|castor|Composant|Cœur de bois|B|taking apart a wooden toy car
+279|tortue|Lampion|Hier et demain|R|with an oil lamp and a modern lamp
+280|pic|Outillage|Bec-marteau|C|with a hammer and a toolbox
+281|herisson|Gants|Prudence|B|wearing safety goggles and gloves
+282|luciole|Ampoule|Étincelle|D|glowing beside a lit light bulb and a battery
+283|anguille|Circuito|Boucle fermée|V|forming a loop with glowing light
+284|luciole|Clic|Marche-arrêt|R|next to a big lever switch
+285|castor|Isolant|Courant coupé|B|testing a wooden spoon and a metal spoon with a small lamp
+286|corbeau|Danger|Alerte rouge|B|warning friends away from an electric pole
+287|fourmi|Levier|Force multipliée|D|lifting a big stone with a branch lever
+288|cloporte|Roulis|Roue libre|V|rolling next to a wooden cart
+289|scarabee|Engrenage|Dent pour dent|C|on large interlocking wooden gears
+290|ecureuil|Poulie|Montée facile|P|lifting a basket of acorns with a rope and pulley
+291|lapin|Rampe|Glissade|V|pushing a cart up a wooden ramp
+292|raton|Algo|Suite d'étapes|S|cooking step by step with bowls lined up
+293|tortue|Codette|Droite, avance !|V|moving on a grid of tiles with plain arrows
+294|chauve-souris|Capteur|Détection|S|next to a small robot with glowing sensors
+295|martre|Prototype|Croquis vivant|R|building a small model glider
+296|souris|Clavier|Clic rapide|V|sitting beside a computer mouse
+297|fourmi|Plano|Vue d'en haut|S|looking down at a miniature classroom
+298|herisson|Chemin|Raccourci sûr|V|walking on a forest path to a small school
+299|crabe|Latéral|Pas de côté|R|walking sideways on a beach
+300|tortue|Planis|Monde déplié|S|with a globe and an unrolled map without words
+301|oie|Boussole|Cap au nord|V|flying in V formation with a compass
+302|fourmi|Peuplade|Foule|D|on a hill above villages lit at night
+303|souris|Rurbaine|Ville ou champs|R|between a town and a countryside meadow
+304|chamois|Altitude|Air des cimes|C|between mountain peaks and a distant sea
+305|chameau|Extrême|Survivant|C|in a sand desert beside a snowy horizon
+306|faucon|Paysagiste|Premier plan|S|over a valley with river, village and hills
+307|hirondelle|Littorale|Vers la côte|V|above a coastline with towns
+308|pinson|Logis|Nid sûr|B|on a balcony of a building beside a small house
+309|pigeon|Citadin|Tour de ville|V|above city rooftops with a park
+310|fourmi|Ouvrière|Travail d'équipe|D|with tools next to a field and a workshop
+311|marmotte|Vacance|Sieste d'altitude|B|with a backpack and hat in the mountains
+312|mulot|Moisson|Du blé au pain|P|with wheat, a flour sack and a loaf of bread
+313|pigeon|Voyageur|Grand départ|V|on a train station platform with a suitcase
+314|araignee|Réseau|Toile mondiale|D|smiling, with a glowing web around a globe
+315|truite|Affluent|Courant fort|V|in a wide river through green hills
+316|cigogne|Europa|Cercle d'étoiles|D|flying under a circle of twelve golden stars
+317|lezard|Hélios|Rayon d'or|C|sunbathing on a stone under a bright sun
+318|loup|Séléné|Chant de lune|C|under a crescent moon
+319|chouette|Constella|Étoile filante|V|looking at star patterns in the night sky
+320|grenouille|Baromètre|Bon présage|S|on a small ladder by a jar
+321|cygne|Nimbus|Nuage de neige|B|gliding among clouds and snowflakes
+322|luciole|Lumina|Lumière propre|D|lighting a dark forest
+323|libellule|Transpar|Ailes de verre|B|with transparent wings on a stained glass window
+324|chat|Ombrelle|Ombre jumelle|X|playing with its own shadow on a wall
+325|chauve-souris|Quartelune|Croissant|R|flying past the moon
+326|coq|Girouette|Sens du vent|R|on a weather vane with an anemometer
+327|hibou|Planétaire|Huit orbites|D|with eight hanging planets around a sun
+328|hamster|Rotation|Tour complet|V|spinning in a wheel beside a small Earth
+329|hirondelle|Révolution|Voyage d'un an|R|flying around a glowing sun
+330|souris|Cosmo|Décollage|V|in a space suit next to a small rocket
+331|tortue|Rover|Exploration|S|in a helmet on red Martian ground
+332|salamandre|Magma|Éruption|C|in front of a volcano with lava at a safe distance
+333|taupe|Sismo|Secousse|C|feeling the ground tremble in its tunnel
+334|escargot|Ammonite|Spirale fossile|B|next to a big ammonite fossil
+335|castor|Digue|Barrage de tempête|B|building a dyke under dark clouds
+336|cigogne|Climat|Longue saison|S|above four landscapes with different weather
+337|lievre|Échauffe|Départ souple|V|stretching on a running track
+338|ecureuil|Triathlon|Triple saut|V|jumping over a hurdle
+339|martre|Gymna|Équilibre parfait|B|walking on a balance beam
+340|grue|Ballerine|Danse nuptiale|D|dancing with open wings
+341|loup|Meute|Esprit d'équipe|D|playing ball with teammates
+342|lievre|Cardio|Cœur battant|C|running with a glowing heart on its chest
+343|taupe|Cinqsens|Flair absolu|S|smelling a flower and touching a leaf
+344|corbeau|Neurone|Éclair d'esprit|S|solving a wooden puzzle
+345|canard|Bouée|Sécurité|B|wearing a life vest near a bicycle and helmet
+346|loir|Récup|Repos gagné|B|drinking water on a hammock
+347|chenille|Motif|Suite logique|S|with a repeating pattern of colored rings
+348|chouette|Peutêtre|Doute utile|B|with three closed doors of different colors
+349|blaireau|Indice|Déduction|S|examining footprints and a feather
+350|papillon|Sudoku|Case libre|S|on a four by four grid of colored leaves
+351|loup|Stratège|Coup d'avance|S|thinking over a line of wooden sticks
+352|zebre|Échiquier|Camp de base|B|standing on black and white tiles
+353|elephanteau|Tour|Ligne droite|C|next to a big wooden chess rook
+354|poulain|Cavalier|Saut en L|V|next to a big wooden chess knight
+355|aigle|Mat|Coup final|C|behind a big wooden chess king
+356|ours|Fairplay|Poignée de main|P|shaking hands with a small rabbit over a wooden game
+357|heron|Concentra|Fixe et calme|B|standing still on one leg in calm water
+358|ecureuil|Mémorine|Cachette retrouvée|P|finding hidden acorns
+359|fourmi|Révise|Chaque jour un peu|D|adding one grain to a pile
+360|marcassin|Rebond|Chute et relance|R|getting up from the mud with a smile
+361|loutre|Détente|Flottaison|B|floating on its back with closed eyes
+362|escargot|Cartable|Tout sur le dos|P|with a small schoolbag shell
+363|abeille|Agenda|Semaine en ordre|S|arranging seven colored jars
+364|hibou|Consigne|Lecture attentive|S|with round glasses looking at a sheet with drawings
+365|cerf|Serein|Souffle tranquille|C|breathing calmly at dawn
+366|faon|Aidemoi|Appel à l'aide|P|asking a big stag for help
+367|canard|Piéton|Traversée|B|crossing at a zebra crossing with ducklings
+368|coccinelle|Feurouge|Stop !|B|beside a traffic light
+369|lievre|Casque|Roue prudente|V|riding a bicycle with a helmet
+370|loutre|Baigneuse|Nage surveillée|B|with armbands near a calm lake and a lifeguard chair
+371|oison|Repère|Point de rencontre|S|waiting next to a big tree with a ribbon
+372|ours|Manique|Main protégée|B|wearing oven mitts in a kitchen
+373|crapaud|Pastouche|Venin interdit|B|next to a locked cupboard
+374|salamandre|Pompier|Eau contre feu|C|wearing a firefighter helmet with a hose
+375|herisson|Pansement|Soin rapide|P|with a small bandage and a first aid box
+376|cigogne|Urgence|Sirène|V|flying above an ambulance and a fire truck
+377|ecureuil|Besoin|Choix sage|S|choosing between a warm scarf and a toy
+378|castor|Salaire|Travail payé|P|receiving a plain gold coin for its work
+379|pie|Compare|Œil au prix|S|comparing two baskets of apples
+380|souris|Budget|Petite bourse|S|with a small purse at a market stall
+381|ecureuil|Tirelire|Réserve d'hiver|P|putting coins into a pig-shaped piggy bank
+382|paon|Réclame|Plumes trompeuses|X|showing off its tail on a small stage
+383|taupe|Achatin|Panier verrouillé|B|with a tablet and a padlock
+384|pie|Troc|Bon échange|X|swapping a toy for a book
+385|pelican|Pélicart|Grand panier|P|sharing fish with friends
+386|raton|Kermesse|Stand gagnant|D|running a fun fair stall with colorful balls
+387|papillon|Saveurs|Quatre goûts|D|near honey, salt, lemon and cocoa
+388|sanglier|Saison|Récolte du moment|P|with pumpkins, apples and mushrooms
+389|abeille|Origine|Du miel au pot|P|with a honey jar next to a hive
+390|raton|Savonnette|Mousse protectrice|B|washing its paws with soap bubbles
+391|taupe|Goûteur|Sens en éveil|S|tasting a strawberry blindfolded
+392|souris|Cuistot|Recette suivie|S|in a chef hat with a picture recipe book
+393|loutre|Dosette|Dose exacte|S|pouring flour on a kitchen scale
+394|blaireau|Marmiton|Double chef|D|cooking with a big bear
+395|fourmi|Zérogaspi|Rien ne se perd|P|storing leftovers in jars
+396|perroquet|Voyagoût|Tour des saveurs|R|with dishes from around the world
+397|mesange|Ilétait|Trois épreuves|D|on an open book with a tiny castle popping out
+398|chat|Botté|Ruse de bottes|X|wearing leather boots and a feather hat
+399|cigale|Fabuline|Morale|S|playing guitar next to an ant
+400|cerf|Héroïk|Courage de héros|C|facing a dark forest with a small lantern
+401|luciole|Conteuse|Fil d'histoire|R|writing glowing trails in the night
+402|aigle|Olympe|Foudre dorée|C|on a mountain above clouds with a temple
+403|taureau|Minos|Labyrinthe|B|in a stone maze with a thread
+404|saint|Docteur|Soin du jour|P|with a stethoscope
+405|abeille|Artisane|Savoir-faire|C|with a potter wheel and a vegetable garden
+406|chouette|Futura|Idée de demain|S|in front of a bright imaginary future city
+407|hibou|Houlou|Duo de sons|S|singing with a second small owl, two glowing musical bubbles merging into one
+408|souris|Chuchotine|Présence muette|X|tiptoeing silently behind a curtain
+409|coccinelle|Pointfinal|Arrêt net|B|landing exactly at the end of a line of small pebbles
+410|escargot|Boucletta|Trait lié|S|leaving a continuous silver looping trail on a dark leaf
+411|rossignol|Récital|Voix de velours|D|reciting on a small wooden stage under a warm spotlight
+412|canard|Embarqué|Bon compagnon|S|swimming in a row behind three big friendly ducks
+413|lapin|Pluriol|Toute la troupe|P|surrounded by many small identical baby rabbits
+414|grillon|Chantejoue|Action du jour|V|playing the violin and jumping at the same time
+415|fourmi|Rangetout|Ordre parfait|S|sorting small wooden drawers in a tall cabinet
+416|perroquet|Hautevoix|Souffle régulier|D|reading aloud from a big open book with blank pages
+417|chat|Astuce|Bon jumeau|R|hesitating between two identical doors, one lit from inside
+418|tortue|Tempora|Hier ou demain|X|standing between an old mossy path and a bright sunrise path
+419|loir|Remplaçant|Doublure|X|swapping hats with a small mouse behind a theater curtain
+420|castor|Affixe|Bloc devant, bloc derrière|C|adding one block at each end of a small wooden train
+421|ecureuil|Plumassier|Début, problème, fin|S|writing with a feather in a notebook with blank pages near a small castle model
+422|herisson|Participe|Mission accomplie|S|looking back at its own footprints with a satisfied smile, a finished stone wall behind
+423|martre|Complétif|Pièce manquante|S|placing the last missing piece of a big wooden puzzle
+424|loup|Vaillant|Grand cœur|C|wearing a red cape on a rock, protecting a tiny bird
+425|abeille|Modedemploi|Étape par étape|S|showing how to fold a paper flower, three folding steps on a table
+426|cameleon|Semblable|Couleur assortie|X|taking exactly the color of the purple flower it sits on
+427|pigeon|Gazetou|Nouvelle fraîche|V|delivering a rolled newspaper at dawn
+428|papillon|Métaphore|Image rêvée|R|flying among clouds shaped like sheep and boats
+429|chouette|Oratrix|Parole claire|D|speaking at a small wooden lectern next to a big picture of a volcano
+430|tortue|Genèse|Monde sur le dos|B|carrying a tiny glowing world with trees and mountains on its shell
+431|ours|Ogrelin|Grosse voix|C|disguised as a funny friendly monster with fake horns, in a cave with treasure
+432|pie|Didascalie|Entrée en scène|X|playing on a theater stage with red curtains and a feather hat
+433|cygne|Rimaille|Rime riche|D|gliding on a pond among floating petals and musical sparkles
+434|taupe|Concis|L'essentiel|S|squeezing a huge pile of leaves into one small neat bundle
+435|bernard|Subordo|Phrases liées|D|joining two shells together with a small golden link
+436|corbeau|Autrefois|Il était un jour|X|telling a story in an old castle hall lit by lanterns
+437|coq|Argumento|Deux raisons|C|speaking calmly in a circle of attentive small animals
+438|mesange|Natura|Un nom, un rôle|S|choosing a costume in a wardrobe full of colorful costumes
+439|scarabee|Étymo|Racine ancienne|S|digging under an ancient column and finding golden roots
+440|coccinelle|Dizami|Paire complice|S|side by side with a twin ladybug, matching spots on their backs
+441|girafon|Plusgrand|Haut du rang|C|standing next to a tiny mouse, comparing their heights with a wooden pole
+442|souris|Quadrille|Bonne case|S|sitting on a checkered picnic blanket, placing a cheese on one square
+443|abeille|Tablix|Coup d'œil juste|S|stacking colorful cubes in columns of different heights
+444|lapin|Bondix|Bonds réguliers|V|jumping at regular distances along a row of flat stones
+445|castor|Schémax|Barre à barre|B|placing long and short colored wooden bars side by side
+446|lievre|Mentalo|Passage éclair|V|leaping over a small bridge, a trail of light behind
+447|scarabee|Fléchix|Route codée|S|guiding a tiny round robot along arrow-shaped stones
+448|araignee|Octable|Toile de produits|S|weaving a perfectly regular grid-shaped web with dew drops
+449|chamois|Deuztemps|D'abord, ensuite|C|crossing a stream with two big steps on two stones
+450|ours|Numérateur|Parts réunies|P|joining slices of a round honey cake on a plate
+451|canard|Triplex|Fois trois|P|next to one small pile and one three times bigger pile of bread crumbs
+452|chat|Inconnu|Boîte à secret|R|next to a big scale with one single flat plate, a closed gift box with a ribbon sitting on the plate
+453|chenille|Croissix|Motif suivant|P|made of colorful segments, next to growing triangles of pebbles
+454|merle|Minutix|Bonds du temps|V|perched on a big round clock face without digits
+455|souris|Boulangix|Prix qui suit|S|baker next to three identical loaves of bread
+456|fourmi|Millima|Grain par grain|S|looking at a single grain of sand with a tiny magnifying glass
+457|bernard|Camembert|Part de tarte|S|in front of a round tart cut into colored unequal slices
+458|pie|Dévoile|Chance comptée|R|tossing a big wooden cube with colored faces
+459|lezard|Chrono|Seconde précieuse|V|running on a warm track with a stopwatch without digits
+460|abeille|Hexa|Six côtés|B|standing in a perfect hexagon honeycomb window
+461|elephanteau|Milliard|Nombre géant|C|looking at a sky full of countless stars
+462|marmotte|Quatrecinq|Partage exact|D|sharing four round cookies between five small friends
+463|loutre|Décimalix|Virgule bien posée|S|measuring a rectangular pond with a wooden ruler
+464|hamster|Restus|Dernière graine|S|putting seeds into equal bowls with one seed left over
+465|zebre|Divisix|Rayures égales|S|with very regular stripes, walking between equal rows of stones
+466|belette|Poursan|Bonne affaire|P|in front of a jar filled exactly to one quarter with marbles
+467|taupe|Unitas|Retour à un|S|holding one single apple in front of a full basket
+468|grue|Degrés|Bon angle|S|opening its long legs in a wide angle next to a half-circle wooden tool
+469|chamois|Triango|Somme parfaite|B|on top of a triangular mountain made of three colored corners
+470|araignee|Médiatrix|Pile au milieu|S|hanging exactly in the middle of a perfectly symmetrical circular web
+471|escargot|Pi|Tour du rond|R|with a perfect spiral shell, rolling a wooden hoop
+472|castor|Pavédroit|Bloc plein|B|filling a transparent box with small wooden cubes
+473|raton|Sondix|Bonne question|S|with a clipboard, asking a small line of forest animals
+474|geai|Certain|Entre jamais et toujours|R|on a rope between a dark cloud and a bright sun
+475|belette|Algébrix|Balance égale|S|keeping a two-pan scale perfectly level, some acorns on one pan and a mysterious closed cloth bag on the other pan
+476|mulot|Scripto|Boucle sans fin|V|snapping colorful puzzle blocks together to move a tiny robot
+477|lapin|Schoolmate|Welcome!|D|with a school bag and a striped tie in front of an old brick school
+478|ecureuil|Doing|En pleine action|V|juggling acorns while riding a unicycle
+479|loutre|Weekend|Beau souvenir|D|looking at a photo album with pictures of a beach trip
+480|cerf|Legendary|Flèche d'or|C|archer in a green hood in a deep English forest
+481|wallaby|Threecities|Trois gratte-ciels|V|with a small suitcase in front of a harbor with a bridge and tall towers
+482|pigeon|Penpal|Lettre au loin|V|carrying a sealed envelope over green hills
+483|chevre|Dónde|Tout droit|S|at a sunny crossroads with blank wooden signposts
+484|coq|Rutina|Matin plein d'élan|V|stretching at sunrise on a white village wall
+485|perroquet|Mercado|Por favor|P|at a colorful fruit market stall
+486|cameleon|Ropa|Couleurs accordées|X|wearing a colorful knitted poncho with matching colors
+487|colombe|Querido|Bons baisers|P|carrying a postcard with a flower stamp
+488|chevreuil|Colegio|Bonne note|S|with a school bag in a sunny patio with arches
+489|chameau|Ayer|Souvenir d'hier|D|looking back at its footprints on a sunset dune
+490|aigle|Leyenda|Nid de cactus|C|perched on a cactus on a small island in a lake
+491|lama|Capitalo|Trois capitales|V|with a small suitcase in front of a big colorful city avenue
+492|toucan|Presento|Portrait complet|D|introducing itself on a small stage with colorful garlands
+493|chat|Rotulix|Souplesse|V|stretching its legs in a perfect flexible pose
+494|girafon|Toisix|Un peu plus haut|C|measuring itself against a tall wooden pole with plain marks
+495|taureau|Bicepsi|Tire et relâche|C|proudly flexing its strong front leg in a gym
+496|cloporte|Litière|Abri de feuilles|B|under fallen leaves with an earthworm and a tiny centipede
+497|chevreuil|Botanix|Deux chemins|S|comparing two different tree leaves with a magnifying glass
+498|poulain|Naissance|Premier pas|D|taking its very first steps in soft straw next to a nest with eggs
+499|grenouille|Marécage|Tous liés|P|on a lily pad in a pond with a dragonfly and small fish
+500|cerf|Ados|À son rythme|D|young, proudly looking at its first small antlers in a clear pond
+501|hamster|Appétix|Juste assez|D|in front of a balanced plate with vegetables, bread and a glass of water
+502|poulain|Cardiac|Pompe infatigable|C|running in a meadow with a glowing red heart-shaped light on its chest
+503|chouette|Anatomia|Mots justes|S|reading a big closed science book on a quiet desk with a plant
+504|herisson|Hôtelier|Refuge offert|P|building a wooden insect hotel in a wild garden
+505|grenouille|Cellulix|Monde minuscule|S|looking into a brass microscope, purple glowing cells floating around
+506|lezard|Parenté|Branche commune|D|sitting on a big branching tree with a small bird and a small frog on other branches
+507|abeille|Fécondix|De fleur en fruit|P|covered with yellow pollen on a white cherry blossom next to a red cherry
+508|taupe|Compostin|Tout redevient terre|R|in rich dark soil with leaves, mushrooms and an earthworm
+509|hirondelle|Peuplement|Départ au bon moment|V|flying south over an autumn lake at sunset
+510|souris|Ferment|Pâte qui gonfle|P|next to a bowl of rising bread dough and a jar of yogurt
+511|manchot|Glaçon|Gonfle au froid|B|next to a clear bottle full of ice with ice coming out of the top
+512|chameau|Sablier|Temps qui coule|R|next to a big wooden hourglass on a dune
+513|hamster|Tarin|Remise à zéro|S|sitting on the single flat plate of a big round kitchen scale with an empty dial
+514|tortue|Trajet|Chemin mesuré|S|walking along a straight path with evenly spaced flags
+515|raton|Conserva|Rien ne disparaît|B|stirring sugar into a glass of water on a scale
+516|baleineau|Archimède|Eau qui monte|C|in a big round bathtub overflowing with water
+517|hermine|Fusion|D'un état à l'autre|X|between a melting ice block and a steaming kettle
+518|libellule|Circulaire|Droit ou rond|V|flying in a glowing circle around a reed
+519|pingouin|Palier|Température stable|B|sitting on a flat ice step in the middle of a staircase of ice
+520|canard|Huileux|Toujours au-dessus|D|floating above a jar with a yellow layer over a blue layer
+521|fourmi|Densix|Même taille, autre poids|C|comparing a wooden cube and a metal cube of the same size
+522|cigogne|Azote|Grand souffle|V|flying in a bright blue sky with swirls of wind
+523|lievre|Vitesso|Accélération|V|running faster and faster down a green hill
+524|biche|Équitable|Panier partagé|P|sharing a full basket of fruit with a fawn who has an empty basket
+525|elephanteau|Accès|Eau pour chacun|P|drawing water from a village well for small animals
+526|pigeon|Départix|Chacun son rôle|S|above a patchwork landscape of colored fields and villages
+527|moineau|Titi|Air de Paris|V|on a rooftop with the Eiffel Tower in the distance
+528|tortue|Ultramarin|Cap sur les îles|V|on a tropical beach with a volcano and a lagoon
+529|loutre|Robinet|Goutte à goutte|S|next to a shining garden tap with clear water
+530|heron|Rivage|Eau partagée|P|standing in a clear river between a field and a village
+531|oie|Équateur|Ligne du milieu|V|flying around a big wooden globe with a glowing line around the middle
+532|etourneau|Milliards|Foule du monde|C|in a huge flock of starlings above city lights at night
+533|cigogne|Delta|Terre fertile|S|above a green river delta in the middle of a desert
+534|faucon|Métropolix|Ville en couronnes|S|perched on a high tower above a big city with a train
+535|martin|Mégapolis|Ville qui pousse|C|by a wide river between glass towers and colorful boats
+536|chameau|Adapto|Partout chez soi|B|in an oasis with palm trees and mountains behind
+537|canard|Rizière|Marches d'eau|P|on bright green rice terraces full of water
+538|marmotte|Abrité|Bon réflexe|B|safe under a very solid wooden table
+539|castor|Climatix|Solution d'avance|R|planting trees next to a house with a green roof
+540|chauve-souris|Terminator|Côté jour, côté nuit|X|next to a small planet globe lit from one side by a lantern, the side near the lantern bright, the other side in deep shadow
+541|loir|Équinoxe|Axe penché|R|under a tree with four seasons, one branch for each season
+542|buse|Relief|Paysage lu|S|on a cliff above a valley with a river and a village
+543|luciole|Wattson|Source d'énergie|V|next to a small windmill lighting a lamp
+544|pic|Croquis|Idée dessinée|S|drawing a simple birdhouse sketch on a big sheet of paper
+545|bernard|Solidus|Matière choisie|B|choosing between a glass shell, a wooden shell and a metal shell
+546|castor|Maquettiste|Montage solide|C|building a small wooden bridge model
+547|mouche|Débogue|Erreur trouvée|R|looking with a magnifying glass at a tiny stopped robot
+548|hibou|Exigence|Critère rempli|S|checking a backpack model with a clipboard of plain tick marks
+549|chauve-souris|Senseur|Détecte et agit|V|in front of a door opening by itself with a small light above
+550|araignee|Symbolo|Boucle dessinée|S|on a web shaped like a simple electric loop with a small lamp
+551|bernard|Durabilis|Vie prolongée|P|repairing an old wooden toy in a cozy workshop
+552|pigeon|Paquebit|Message en morceaux|V|among many pigeons carrying small colored cubes between houses
+553|zebre|Dignitas|Même valeur|D|on a seesaw perfectly level with a small mouse
+554|coq|Civis|Droits et devoirs|C|dropping a sealed envelope into a plain transparent ballot box
+555|ecureuil|Trésorier|Pot commun|P|adding an acorn to a big common jar in front of a school
+556|colombe|Déclara|Libre envol|C|flying out of an open cage in the morning light
+557|crapaud|Pareil|Place pour tous|C|welcomed in a circle by different small animals
+558|chouette|Neutralis|École pour tous|S|in front of a school with an open door and a big tree
+559|oie|Mandat|Voix portée|D|leading a formation of geese under a circle of golden stars
+560|fourmi|Collectif|Bien commun|P|carrying a long branch together with many ants to build a bridge
+561|alouette|Conscience|Libre pensée|D|singing freely above a wide meadow at sunrise
+562|lapereau|Intimix|Jardin secret|B|behind a small closed garden gate with a golden padlock
+563|saint|Trentedix|Jamais seul|B|comforting a sad small mouse next to a switched off tablet
+570|souris|Bédéo|Trois images|S|in front of three blank frames showing a seed, a sprout and a flower
+571|faucon|Fuyante|Point au loin|S|above a long straight tree-lined road getting narrower to the horizon
+572|paon|Galerio|Trésor des siècles|S|in a museum hall with a vase, a statue and a colorful abstract painting
+573|poulain|Zootrope|Image qui court|V|galloping next to a spinning drum with slits showing small horse shapes
+574|cameleon|Figuratif|Vrai ou rêvé|X|painting a realistic apple and an abstract colorful apple
+575|chevre|Amphora|Mosaïque dorée|B|next to a decorated ancient Greek vase and a mosaic floor
+576|taureau|Assemblo|Objet transformé|X|next to a bull sculpture made of a bicycle saddle and handlebars
+577|ecureuil|Cartel|Bonne lumière|D|adjusting a warm spotlight on a small statue in a gallery
+578|herisson|Pisteur|Plan tourné|S|holding a simple park map in front of a pond and a bridge
+579|loutre|Flotteur|Étoile de mer|D|floating on its back like a star in a swimming pool
+580|hamster|Patinou|Freinage sûr|V|on roller skates with a helmet and knee pads in a park
+581|sanglier|Attakdéf|Changement de rôle|X|playing football in front of a small goal
+582|elan|Endurix|Allure régulière|B|running calmly on a long forest path
+583|canard|Savoirnager|Nage assurée|B|swimming between two lane ropes with a lifebuoy near
+584|merle|Sifflet|Décision calme|D|referee with a whistle on a grass field with a ball
+585|lievre|Record|Progrès noté|V|next to a stopwatch without digits and a notebook with a rising curve
+586|lynx|Azimut|Cap précis|S|with a compass in front of an orange and white square orienteering flag in a forest
+587|belette|Acrobix|Enchaînement|V|doing a cartwheel on colorful gym mats
+588|faon|Sixième|Grande rentrée|C|with a big school bag in front of a large school at sunrise
+589|ecureuil|Agendix|Semaine rangée|S|organizing colorful notebooks on a tidy desk
+590|pic|Notix|Idée clé|S|tapping small marks into bark next to a notebook with blank pages
+591|abeille|Coéquipe|Rôles partagés|P|building a honeycomb together with three other bees
+592|rossignol|Vocalix|Voix qui s'éveille|D|warming up its voice in front of a mirror with sparkling notes
+593|chauve-souris|Silencio|Oreille fine|S|listening in a silent moonlit cave with one falling drop
+594|lapin|Oreillard|Écoute immobile|S|sitting very still with big ears up, eyes closed, soft sound waves around
+595|oison|Matines|Chant imité|D|singing next to a bronze bell at sunrise
+596|pic|Métronomix|Battement régulier|V|tapping a tree trunk next to a wooden metronome
+597|raton|Tintamarre|Son récupéré|R|playing music on pots, bottles and spoons
+598|tortue|Largo|Lent ou rapide|X|dancing slowly next to a very fast little mouse
+599|perroquet|Timbro|Voix reconnue|S|with a trumpet, a violin and a drum hidden behind a curtain
+600|vipere|Longson|Son qui dure|R|stretched very long next to tiny short dots of light
+601|mesange|Solfa|Gamme montante|S|hopping up seven colorful steps of a small staircase
+602|chat|Pianoteur|Touche magique|D|playing an upright piano
+603|cigale|Refrain|Encore une fois|R|singing with a guitar in front of a small choir of insects
+604|sanglier|Batteur|Coup de cymbale|C|playing a shiny red drum kit
+605|merle|Flûtiau|Souffle léger|D|playing a wooden recorder on a branch
+606|loup|Guitaro|Corde vibrante|C|playing an acoustic guitar on a rock under the stars
+607|elephanteau|Carnavalo|Musique déguisée|X|dancing with long colorful ribbons among other young animals
+608|lapin|Rythmix|Croche et noire|V|hopping rhythmically on big and small drums
+609|hirondelle|Portée|Note perchée|S|perched with friends on five parallel wires like musical notes
+610|canard|Canon|Chacun son tour|P|singing in a boat followed by two identical boats with ducks
+611|perroquet|Mondovox|Sons du monde|R|with a kora, a sitar and maracas on a colorful carpet
+612|ours|Ludwig|Joie immense|C|conducting an orchestra with passion, wild fur, old fashioned coat
+613|pinson|Parolier|Rime chantée|S|writing with a feather on a blank page next to a guitar
+614|biche|Ambiance|Lieu raconté|R|listening with headphones in a forest with a stream and birds
+615|grenouille|Triade|Trois notes unies|P|singing in harmony with two other frogs of different sizes
+616|chat|Clairobscur|Gai ou triste|X|playing the violin, half in warm sunlight and half in blue rain
+617|cygne|Grégorien|Voyage des siècles|S|singing in an old stone abbey with colored light
+618|corbeau|Bluesman|Improvisation|R|playing a golden saxophone in a cozy jazz club
+619|mesange|Mélodio|Question, réponse|D|singing in turn with another blue tit on two branches
+620|souris|Bandeson|Frisson de scène|D|playing the cello under a movie screen showing a stormy sea
+621|coq|Rouget|Chant de ralliement|C|singing proudly at a balcony at sunrise
+622|baleineau|Paramètre|Grave et puissant|D|singing underwater with big and small glowing sound waves
+623|chouette|Déchiffre|Note à note|S|reading a big open music book with simple dots, on a stand
+624|papillon|Rondo|Retour du thème|R|flying in a pattern of repeating flowers red, blue, red
+625|loup|Polyphon|Voix mêlées|P|singing with two other wolf cubs under the moon
+626|cerf|Orphée|Lyre enchantée|D|playing a golden lyre, small animals listening in a forest
+627|mulot|Mixage|Boucle sonore|R|with headphones in front of a mixing desk with colorful lights
+628|lievre|Décibel|Oreilles protégées|B|wearing big blue ear protectors near a huge speaker
+629|castor|Luthier|Métier de passion|C|making a violin in a wooden workshop

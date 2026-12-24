@@ -1,0 +1,235 @@
+{
+ "num": 559,
+ "titre": "Du délégué au Parlement européen",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 559",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre ceux qui nous représentent. C'est parti !",
+   "image": "assets/images/emc/cours-559.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Du délégué au Parlement européen"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Du délégué de classe au député européen, il y a un point commun : parler au nom des autres !",
+   "image": "assets/images/emc/cours-559.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.78,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Pourquoi élire ?",
+   "texte": "[curious] Nous sommes trop nombreux pour décider de tout tous ensemble. Alors, on élit des représentants, pour une durée limitée.",
+   "image": "assets/images/emc/cours-559.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nombreux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "elit",
+     "texte": "On élit",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "duree",
+     "texte": "Une durée limitée",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le collège, la commune",
+   "texte": "Au collège, chaque classe élit deux délégués, qui participent au conseil de classe. Dans la commune, les habitants élisent le conseil municipal.",
+   "image": "lecon-559-delegues",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "delegues",
+     "texte": "Deux délégués",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.9
+    },
+    {
+     "type": "badge",
+     "au": "municipal",
+     "texte": "Le conseil municipal",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-245-conseil",
+    "au": "habitants"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le pays, l'Europe",
+   "texte": "Pour tout le pays, cinq cent soixante-dix-sept députés discutent et votent les lois à l'Assemblée nationale, avec le Sénat. Et le Parlement européen réunit des députés élus dans vingt-sept pays !",
+   "image": "lecon-559-assemblee-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lois",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cinq",
+     "texte": "577 députés",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.86
+    },
+    {
+     "type": "badge",
+     "au": "europeen",
+     "texte": "27 pays",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-316-parlement",
+    "au": "europeen"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un bon représentant",
+   "texte": "[warmly] Un bon représentant écoute. Il explique ce qu'il fait. Et il respecte aussi ceux qui n'ont pas voté pour lui.",
+   "image": "lecon-248-ecoute",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecte",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ecoute",
+     "texte": "Il écoute",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.46
+    },
+    {
+     "type": "badge",
+     "au": "respecte",
+     "texte": "Il respecte",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Un représentant parle au nom des autres : au collège, dans la commune, dans le pays et au Parlement européen. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.038,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.198,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-559-delegues",
+       "texte": "Parler au nom des autres",
+       "detail": "",
+       "au": 1.523
+      },
+      {
+       "image": "lecon-245-mairie",
+       "texte": "Au collège",
+       "detail": "",
+       "au": 3.811
+      },
+      {
+       "image": "lecon-559-assemblee-2",
+       "texte": "Dans la commune",
+       "detail": "",
+       "au": 4.731
+      },
+      {
+       "image": "lecon-316-parlement",
+       "texte": "Dans le pays",
+       "detail": "",
+       "au": 5.571
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.038
+    }
+   ]
+  }
+ ]
+}

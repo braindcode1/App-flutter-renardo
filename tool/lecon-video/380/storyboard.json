@@ -1,0 +1,285 @@
+{
+ "num": 380,
+ "titre": "Choisir avec un petit budget",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 380",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à choisir avec un petit budget. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-380.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Choisir avec un petit budget"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le budget",
+   "texte": "[warmly] Un budget, c'est la somme d'argent qu'on a pour acheter quelque chose. On ne peut pas la dépasser.",
+   "image": "lecon-380-bourse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "budget",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "dépasser",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "budget",
+     "texte": "Le budget",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "dépasser",
+     "texte": "On ne dépasse pas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Au marché",
+   "texte": "La chouette a 10 euros pour la fête de la forêt. Au marché, elle voit un gâteau à 6 euros, des jus de fruits à 3 euros, des ballons à 2 euros et une guirlande à 5 euros.",
+   "image": "lecon-380-marche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "valeur": 10,
+     "legende": "euros",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "Au"
+    },
+    {
+     "type": "puces",
+     "au": "gâteau",
+     "y": 0.78,
+     "liste": [
+      [
+       "Gâteau : 6 euros",
+       "gâteau"
+      ],
+      [
+       "Jus : 3 euros",
+       "jus"
+      ],
+      [
+       "Ballons : 2 euros",
+       "ballons"
+      ],
+      [
+       "Guirlande : 5 euros",
+       "guirlande"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Tout prendre ?",
+   "texte": "[curious] Peut-elle tout prendre ? 6 plus 3 plus 2 plus 5, ça fait 16 euros. C'est trop !",
+   "image": "lecon-380-marche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trop",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "16",
+     "gauche": "6 + 3 + 2",
+     "droite": "5",
+     "resultat": "16 euros",
+     "y": 0.62
+    },
+    {
+     "type": "badge",
+     "au": "trop",
+     "texte": "C'est trop !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Un premier choix",
+   "texte": "Elle peut choisir le gâteau et les jus : 6 plus 3, ça fait 9 euros. Il lui reste 1 euro.",
+   "image": "lecon-380-gateau-jus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "9",
+     "gauche": "6",
+     "droite": "3",
+     "resultat": "9 euros",
+     "y": 0.62
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Il reste 1 euro",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un autre choix",
+   "texte": "Ou bien la guirlande, les jus et les ballons : 5 plus 3 plus 2, ça fait 10 euros. Il reste 0 euro.",
+   "image": "lecon-380-guirlande-ballons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "10",
+     "gauche": "5 + 3",
+     "droite": "2",
+     "resultat": "10 euros",
+     "y": 0.62
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Il reste 0 euro",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Choisir",
+   "texte": "[softly] Faire un budget, c'est choisir. On commence par ce qui est le plus important.",
+   "image": "assets/images/argent/cours-380.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "important",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "choisir",
+     "texte": "Choisir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "important",
+     "texte": "Le plus important d'abord",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le budget, c'est l'argent qu'on a. On ne le dépasse pas, et on choisit d'abord le plus important. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-380-bourse",
+       "texte": "Le budget",
+       "detail": "l'argent qu'on a",
+       "au": "budget"
+      },
+      {
+       "image": "lecon-380-marche",
+       "texte": "Pas plus",
+       "detail": "on ne dépasse pas",
+       "au": "dépasse"
+      },
+      {
+       "image": "lecon-380-gateau-jus",
+       "texte": "Choisir",
+       "detail": "le plus important d'abord",
+       "au": "choisit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

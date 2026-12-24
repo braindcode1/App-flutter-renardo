@@ -1,0 +1,281 @@
+{
+ "num": 366,
+ "titre": "Je demande de l'aide",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 366",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à demander de l'aide. C'est parti !",
+   "image": "assets/images/apprendre/cours-366.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je demande de l'aide"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "D'abord seul",
+   "texte": "[warmly] Quand tu es bloqué, essaie d'abord seul : relis la consigne, regarde ta leçon, un exemple ou un affichage de la classe.",
+   "image": "lecon-366-essayer-seul",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bloqué",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "J'essaie d'abord seul",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "consigne",
+     "y": 0.78,
+     "liste": [
+      [
+       "La consigne",
+       "consigne"
+      ],
+      [
+       "La leçon",
+       "leçon"
+      ],
+      [
+       "Un affichage",
+       "affichage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pas une honte",
+   "texte": "Si tu restes bloqué, demande de l'aide. Ce n'est pas une honte : c'est une façon d'apprendre !",
+   "image": "assets/images/apprendre/cours-366.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "façon",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "honte",
+     "texte": "Pas une honte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "façon",
+     "texte": "Une façon d'apprendre",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · À qui ?",
+   "texte": "[cheerfully] Tu peux demander à la maîtresse ou au maître, à un camarade, ou à un adulte à la maison.",
+   "image": "lecon-366-camarade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maîtresse",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "maîtresse",
+     "y": 0.78,
+     "liste": [
+      [
+       "Maîtresse ou maître",
+       "maîtresse"
+      ],
+      [
+       "Un camarade",
+       "camarade"
+      ],
+      [
+       "Un adulte",
+       "adulte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Ce qui bloque",
+   "texte": "[curious] Pour être bien aidé, dis précisément ce qui te bloque : « Je ne comprends pas ce mot », ou « Je ne sais pas par où commencer ».",
+   "image": "assets/images/apprendre/cours-366.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précisément",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précisément",
+     "texte": "Dire ce qui bloque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "commencer",
+     "texte": "Par où commencer ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Poliment",
+   "texte": "Demande poliment et au bon moment. Ensuite, remercie !",
+   "image": "lecon-366-lever-patte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Demande",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "poliment",
+     "y": 0.78,
+     "liste": [
+      [
+       "Poliment",
+       "poliment"
+      ],
+      [
+       "Au bon moment",
+       "moment"
+      ],
+      [
+       "Merci !",
+       "remercie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · J'aide aussi",
+   "texte": "[warmly] Et toi aussi, tu peux aider les autres ! Comme les oies sauvages qui volent en V : elles se relaient à la tête du groupe.",
+   "image": "lecon-366-oies",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aider",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aider",
+     "texte": "J'aide aussi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "relaient",
+     "texte": "Elles se relaient",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu essaies d'abord seul, puis tu demandes de l'aide en disant ce qui bloque, poliment. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-366-essayer-seul",
+       "texte": "D'abord seul",
+       "detail": "consigne, leçon",
+       "au": "essaies"
+      },
+      {
+       "image": "lecon-366-camarade",
+       "texte": "Je demande",
+       "detail": "ce qui bloque",
+       "au": "demandes"
+      },
+      {
+       "image": "lecon-366-lever-patte",
+       "texte": "Poliment",
+       "detail": "et au bon moment",
+       "au": "poliment"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

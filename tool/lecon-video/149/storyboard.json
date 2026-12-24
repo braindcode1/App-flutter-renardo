@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -61,7 +61,7 @@
   {
    "clip": "scene-3",
    "chapitre": "Les noisettes",
-   "texte": "[curious] Tu as 24 noisettes pour 6 amis. Tu distribues : un pour toi, un pour moi. Chacun en a 4 !",
+   "texte": "[curious] Tu as 24 noisettes pour 6 amis. Tu distribues : une pour toi, une pour moi. Chacun en a 4 !",
    "image": "lecon-149-distribution",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -147,8 +147,8 @@
      "au": "multiplication",
      "texte": "Liée à la multiplication",
      "icone": "fleche",
-     "x": 0.06,
-     "y": 0.08,
+     "x": 0.04,
+     "y": 0.62,
      "couleur": "#E8731A"
     },
     {
@@ -179,15 +179,15 @@
      "au": "25",
      "texte": "25 noisettes, 6 amis",
      "x": 0.06,
-     "y": 0.08,
+     "y": 0.02,
      "couleur": "#2B6CD4"
     },
     {
      "type": "badge",
      "au": "reste@2",
      "texte": "Il en reste 1",
-     "x": 0.06,
-     "y": 0.27,
+     "x": 0.04,
+     "y": 0.86,
      "couleur": "#E0393E"
     },
     {

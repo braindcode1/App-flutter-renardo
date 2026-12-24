@@ -1,0 +1,234 @@
+{
+ "num": 499,
+ "titre": "L'écosystème de la mare",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 499",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on visite une mare et ses habitants. C'est parti !",
+   "image": "assets/images/biologie/cours-499.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "L'écosystème de la mare"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Une mare, c'est petit… et pourtant, quelle foule ! Tout le monde a besoin des autres.",
+   "image": "assets/images/biologie/cours-499.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.84,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le milieu",
+   "texte": "[curious] Un écosystème, c'est d'abord un milieu. Dans la mare, le milieu, c'est tout ce qui n'est pas vivant : l'eau, la lumière, la température, la vase.",
+   "image": "assets/images/biologie/cours-214.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milieu",
+     "texte": "Le milieu",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.673
+    },
+    {
+     "type": "badge",
+     "au": "l'eau",
+     "texte": "L'eau, la lumière…",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les habitants",
+   "texte": "Au bord poussent les roseaux. À la surface, les gerris glissent sur l'eau, près des nénuphars. Et dans l'eau nagent les têtards et les larves de libellules.",
+   "image": "lecon-499-gerris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glissent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gerris",
+     "texte": "Le gerris glisse",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.62
+    },
+    {
+     "type": "badge",
+     "au": "tetards",
+     "texte": "Les têtards nagent",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-212-mare",
+    "au": "tetards"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les liens",
+   "texte": "Tous sont liés. La grenouille mange des insectes. La libellule se pose sur le roseau. Les plantes sous l'eau donnent de l'oxygène et des cachettes.",
+   "image": "assets/images/biologie/cours-206.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lies",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grenouille",
+     "texte": "Se nourrir",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 3.78
+    },
+    {
+     "type": "badge",
+     "au": "pose",
+     "texte": "Se poser",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.14
+    },
+    {
+     "type": "badge",
+     "au": "cachettes",
+     "texte": "Se cacher",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Tout est lié",
+   "texte": "[softly] Si l'on change une seule chose, tout peut être touché. Par exemple, si la mare sèche trop tôt, ses habitants n'ont plus d'eau pour vivre.",
+   "image": "lecon-499-mare-seche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seche",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seche",
+     "texte": "La mare sèche",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.82
+    },
+    {
+     "type": "badge",
+     "au": "d'eau",
+     "texte": "Plus d'eau pour vivre",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Un écosystème, c'est un milieu, ses habitants et les liens entre eux. Dans la mare, chacun a besoin des autres. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.442,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.602,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-214.webp",
+       "texte": "Un milieu",
+       "detail": "",
+       "au": 2.822
+      },
+      {
+       "image": "lecon-499-gerris",
+       "texte": "Ses habitants",
+       "detail": "",
+       "au": 3.582
+      },
+      {
+       "image": "assets/images/biologie/cours-206.webp",
+       "texte": "Les liens entre eux",
+       "detail": "",
+       "au": 4.482
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.442
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "num": 476,
+ "titre": "Je programme avec des blocs",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 476",
+   "texte": "Bonjour ! J'emboîte mes blocs : répéter 4 fois, avancer, tourner. Et voilà un carré ! C'est parti !",
+   "image": "assets/images/maths/cours-476.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.59,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.78,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je programme avec des blocs"
+    },
+    {
+     "type": "badge",
+     "au": 2.27,
+     "texte": "Répéter 4 fois",
+     "x": 0.345,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une séquence",
+   "texte": "Un programme est fait d'instructions : « avancer de 5 cm », « tourner à droite de 90° ». Placées les unes sous les autres, elles forment une séquence, lue de haut en bas.",
+   "image": "lecon-476-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.2,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.73,
+     "texte": "Je lis de haut en bas",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-476-2-suite",
+    "au": 8.04
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le bloc répéter",
+   "texte": "Mais j'utilise plutôt un bloc de répétition : « répéter 4 fois : avancer de 5 cm, tourner de 90° ». Le crayon fait 4 × 5 = 20 cm et 4 × 90 = 360°, un tour complet !",
+   "image": "lecon-476-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.92,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.39,
+     "texte": "4 × 5 = 20 cm",
+     "x": 0.361,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 12.71
+    },
+    {
+     "type": "badge",
+     "au": 12.71,
+     "texte": "4 × 90 = 360°, un tour complet",
+     "x": 0.209,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-476-3-suite",
+    "au": 8.0
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Entrée, calcul, sortie",
+   "texte": "Exemple : « demander un nombre ; le multiplier par 2 ; ajouter 3 ; afficher le résultat ». Avec l'entrée 5, le calcul est 5 × 2 + 3, et la sortie est 13.",
+   "image": "lecon-476-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.78,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.46,
+     "texte": "5 × 2 + 3 = 13",
+     "x": 0.368,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-476-4-suite",
+    "au": 6.38
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un programme lit ses instructions dans l'ordre. Le bloc répéter évite d'écrire plusieurs fois la même chose. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-476.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.97,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.97,
+     "texte": "Dans l'ordre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.19
+    },
+    {
+     "type": "badge",
+     "au": 4.19,
+     "texte": "Répéter 4 fois : avancer, tourner",
+     "x": 0.184,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

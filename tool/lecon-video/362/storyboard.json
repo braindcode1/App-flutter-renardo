@@ -1,0 +1,267 @@
+{
+ "num": 362,
+ "titre": "Je prépare mon cartable",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 362",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à préparer ton cartable tout seul. C'est parti !",
+   "image": "assets/images/apprendre/cours-362.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je prépare mon cartable"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La veille",
+   "texte": "[warmly] Le soir, tu prépares ton cartable la veille, au calme.",
+   "image": "assets/images/apprendre/cours-362.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calme",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "veille",
+     "texte": "La veille, au calme",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'emploi du temps",
+   "texte": "[curious] Tu regardes ton emploi du temps. Demain, il y a mathématiques, lecture et sport ? Tu prends le fichier de maths, le livre de lecture et ta tenue de sport.",
+   "image": "lecon-362-emploi-du-temps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regardes",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "emploi",
+     "texte": "L'emploi du temps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "fichier",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fichier de maths",
+       "fichier"
+      ],
+      [
+       "Livre de lecture",
+       "livre"
+      ],
+      [
+       "Tenue de sport",
+       "tenue"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La trousse",
+   "texte": "Tu vérifies ta trousse : un crayon taillé, une gomme, une règle, des stylos qui écrivent.",
+   "image": "lecon-362-trousse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "crayon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trousse",
+     "texte": "Ma trousse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "crayon",
+     "y": 0.78,
+     "liste": [
+      [
+       "Crayon taillé",
+       "crayon"
+      ],
+      [
+       "Gomme",
+       "gomme"
+      ],
+      [
+       "Règle",
+       "règle"
+      ],
+      [
+       "Stylos",
+       "stylos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le cahier de liaison",
+   "texte": "[softly] N'oublie pas le cahier de liaison, s'il y a un mot à faire signer.",
+   "image": "lecon-362-cahier-liaison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "signer",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cahier",
+     "texte": "Le cahier de liaison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un cartable léger",
+   "texte": "Enfin, tu enlèves ce qui ne sert pas : un cartable léger est meilleur pour le dos.",
+   "image": "lecon-362-cartable-leger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "léger",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enlèves",
+     "texte": "J'enlève l'inutile",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "léger",
+     "texte": "Léger pour le dos",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Ma liste",
+   "texte": "[cheerfully] Une petite liste affichée dans ta chambre t'aide à ne rien oublier !",
+   "image": "lecon-362-liste",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oublier",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liste",
+     "texte": "Une petite liste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu prépares ton cartable la veille, avec ton emploi du temps, une trousse complète et un cartable léger. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-362-emploi-du-temps",
+       "texte": "La veille",
+       "detail": "avec l'emploi du temps",
+       "au": "emploi"
+      },
+      {
+       "image": "lecon-362-trousse",
+       "texte": "La trousse",
+       "detail": "complète",
+       "au": "trousse"
+      },
+      {
+       "image": "lecon-362-cartable-leger",
+       "texte": "Un cartable léger",
+       "detail": "bon pour le dos",
+       "au": "léger"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

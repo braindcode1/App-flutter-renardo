@@ -1,0 +1,218 @@
+{
+ "num": 582,
+ "titre": "Gérer son effort",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 582",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à courir longtemps. C'est parti !",
+   "image": "assets/images/sport/cours-582.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Gérer son effort"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Partir comme une fusée, finir comme un escargot ? Non merci, je règle mon allure !",
+   "image": "assets/images/sport/cours-582.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.68,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Trop vite !",
+   "texte": "[curious] Courir vite et courir longtemps, ce n'est pas le même effort. Si tu pars trop fort, tu es vite essoufflé, et tu dois t'arrêter.",
+   "image": "lecon-582-essouffle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "essouffle",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fort",
+     "texte": "Trop fort = vite essoufflé",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'allure régulière",
+   "texte": "Le secret, c'est l'allure régulière : la même vitesse du début à la fin. Fais le test de la phrase : si tu n'arrives plus à parler, ralentis.",
+   "image": "lecon-338-course-longue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secret",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reguliere",
+     "texte": "L'allure régulière",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.86
+    },
+    {
+     "type": "badge",
+     "au": "ralentis",
+     "texte": "Je ralentis",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Je compte",
+   "texte": "Tu peux aussi compter le temps de chaque tour. S'ils durent presque pareil, bravo ! Pense à souffler à fond, et à relâcher les épaules.",
+   "image": "lecon-582-tours",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bravo",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Le temps de chaque tour",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "souffler",
+     "texte": "Je souffle à fond",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · J'écoute mon corps",
+   "texte": "[warmly] Pour progresser, on augmente petit à petit. Si tu as mal, ou si la tête te tourne, tu t'arrêtes et tu préviens un adulte.",
+   "image": "lecon-337-recuperer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "t'arretes",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Petit à petit",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "t'arretes",
+     "texte": "J'ai mal ? J'arrête",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour courir longtemps, je pars doucement et je garde la même allure. Si je peux encore parler, c'est le bon rythme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.711,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.871,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-338-course-longue",
+       "texte": "Je pars doucement",
+       "detail": "",
+       "au": 2.728
+      },
+      {
+       "image": "assets/images/sport/cours-582.webp",
+       "texte": "Je garde la même allure",
+       "detail": "",
+       "au": 4.268
+      },
+      {
+       "image": "lecon-582-tours",
+       "texte": "Je peux encore parler ?",
+       "detail": "",
+       "au": 5.704
+      },
+      {
+       "image": "lecon-582-tours",
+       "texte": "C'est le bon rythme",
+       "detail": "",
+       "au": 6.624
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.711
+    }
+   ]
+  }
+ ]
+}

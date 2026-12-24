@@ -1,0 +1,234 @@
+{
+ "num": 532,
+ "titre": "Où sont les huit milliards d'humains ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 532",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche où vivent les humains sur la Terre. C'est parti !",
+   "image": "assets/images/geographie/cours-532.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Où sont les huit milliards d'humains ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "La nuit, vues de l'espace, les villes brillent. Mais il reste de grandes zones toutes noires !",
+   "image": "assets/images/geographie/cours-532.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.36,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les foyers de peuplement",
+   "texte": "[curious] Un foyer de peuplement, c'est une grande région où vivent énormément de gens. En Asie, il y en a deux : autour de l'Inde, et avec l'est de la Chine et le Japon.",
+   "image": "assets/images/geographie/cours-532.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enormement",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "foyer",
+     "texte": "Un foyer de peuplement",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.22
+    },
+    {
+     "type": "badge",
+     "au": "l'inde",
+     "texte": "L'Asie du Sud",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.86
+    },
+    {
+     "type": "badge",
+     "au": "chine",
+     "texte": "L'Asie de l'Est",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · D'autres foyers",
+   "texte": "L'Europe est un autre grand foyer. Il y en a de plus petits, comme le nord-est des États-Unis, le golfe de Guinée en Afrique, ou le sud-est du Brésil.",
+   "image": "lecon-300-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'europe",
+     "texte": "L'Europe",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 2.62
+    },
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "Des foyers plus petits",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-532-foule",
+    "au": "afrique"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Presque vides",
+   "texte": "[softly] D'autres espaces sont presque vides : le Sahara, l'Antarctique, le grand nord du Canada et de la Russie, ou la forêt amazonienne.",
+   "image": "lecon-532-vide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vides",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vides",
+     "texte": "Presque vides",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "foret",
+     "texte": "L'Amazonie",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La densité",
+   "texte": "Pour comparer, on calcule la densité : le nombre d'habitants pour un kilomètre carré. Une forte densité, c'est beaucoup de monde sur peu de place.",
+   "image": "lecon-532-densite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calcule",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "densite",
+     "texte": "La densité",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.22
+    },
+    {
+     "type": "badge",
+     "au": "forte",
+     "texte": "Forte : beaucoup de monde",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Nous sommes plus de huit milliards sur la Terre. Les plus grands foyers de peuplement se trouvent en Asie. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 6.834,
+     "geste": "Hourra"
+    },
+    {
+     "au": 8.994,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-532-foule",
+       "texte": "Plus de 8 milliards",
+       "detail": "",
+       "au": 2.264
+      },
+      {
+       "image": "assets/images/geographie/cours-532.webp",
+       "texte": "Foyers de peuplement",
+       "detail": "",
+       "au": 4.312
+      },
+      {
+       "image": "lecon-532-densite",
+       "texte": "Les plus grands",
+       "detail": "en Asie",
+       "au": 5.893
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 6.834
+    }
+   ]
+  }
+ ]
+}

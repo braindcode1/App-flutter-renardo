@@ -2,7 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'app/theme.dart';
+import 'widgets/controle_overlay.dart';
+import 'data/cartes.dart';
 import 'data/contenu.dart';
+import 'data/kits.dart';
+import 'data/monde.dart';
+import 'data/controle_parental.dart';
 import 'data/progres.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/classes.dart';
@@ -11,8 +16,12 @@ import 'ecrans/jeux.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
 import 'ecrans/visite.dart';
+import 'widgets/sons.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
+
+/// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
+final clefNavigation = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -20,6 +29,10 @@ Future<void> main() async {
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
+  Sons.permis = () => progres.sonsCircuit;
+  await Album.charger();
+  await chargerKits();
+  await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
 }
@@ -35,6 +48,9 @@ class RenardeauApp extends StatelessWidget {
         title: 'Renardeau',
         debugShowCheckedModeBanner: false,
         theme: themeRenardeau(),
+        // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
+        navigatorKey: clefNavigation,
+        builder: (context, child) => ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!),
         home: Demarrage(contenu: contenu, progres: progres, ongletInitial: ongletInitial),
       );
 }
@@ -72,7 +88,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
-      if (widget.progres.musique) Musique.instance.jouer();
+      if (widget.progres.musique && !ControleParental(widget.progres).limiteAtteinte) Musique.instance.jouer();
     } else {
       Musique.instance.arreter();
       Voix.instance.arreter();

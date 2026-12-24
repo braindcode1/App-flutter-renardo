@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
 import '../data/progres.dart';
+import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import 'activite.dart';
 
@@ -61,6 +63,7 @@ class CarteChapitre extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final couleur = couleurHex(chapitre.couleur);
+    final album = Album(contenu, progres);
     return Container(
       decoration: BoxDecoration(
         color: Colors.white,
@@ -116,39 +119,14 @@ class CarteChapitre extends StatelessWidget {
             ),
           ),
           for (final a in contenu.duChapitre(chapitre.n))
-            Material(
-              type: MaterialType.transparency,
-              child: ListTile(
-                contentPadding: const EdgeInsets.symmetric(horizontal: 14),
-                leading: CircleAvatar(
-                  backgroundColor: couleurHex(chapitre.clair),
-                  child: Text(
-                    '${a.num}',
-                    style: TextStyle(
-                      fontFamily: 'Baloo2',
-                      fontWeight: FontWeight.w800,
-                      color: couleur,
-                    ),
-                  ),
-                ),
-                title: Text(
-                  a.titre,
-                  style: const TextStyle(
-                    fontFamily: 'Baloo2',
-                    fontWeight: FontWeight.w700,
-                    fontSize: 16.5,
-                  ),
-                ),
-                subtitle: Text(
-                  '${a.duree} · ${a.age}',
-                  style: const TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-                trailing: Etoiles(progres.etoiles(a.num)),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+              child: LigneLecon(
                 key: Key('activite-${a.num}'),
-                onTap: () => Navigator.of(context).push(
+                lecon: a,
+                album: album,
+                couleur: couleur,
+                ouvrir: () => Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => EcranActivite(
                       contenu: contenu,

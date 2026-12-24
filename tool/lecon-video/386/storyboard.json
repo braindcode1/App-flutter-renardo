@@ -1,0 +1,271 @@
+{
+ "num": 386,
+ "titre": "Organiser une kermesse",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 386",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à organiser une kermesse. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-386.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Organiser une kermesse"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le stand de gâteaux",
+   "texte": "[warmly] Pour la kermesse, la classe tient un stand de gâteaux faits maison, pour financer une sortie. D'abord, on fait un budget.",
+   "image": "lecon-386-stand",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "budget",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "stand",
+     "texte": "Un stand de gâteaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "budget",
+     "texte": "D'abord, un budget",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les dépenses",
+   "texte": "Les dépenses, c'est l'argent qui sort : ingrédients 18 euros et gobelets 6 euros, soit 24 euros.",
+   "image": "lecon-386-ingredients",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "24",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dépenses",
+     "texte": "Les dépenses",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "24",
+     "gauche": "18",
+     "droite": "6",
+     "resultat": "24 euros",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les recettes",
+   "texte": "Les recettes, c'est l'argent qui entre : 40 parts vendues à 1 euro rapportent 40 euros.",
+   "image": "lecon-386-parts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rapportent",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "recettes",
+     "texte": "Les recettes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "rapportent",
+     "texte": "40 parts : 40 euros",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le bénéfice",
+   "texte": "[curious] Le bénéfice, ce sont les recettes moins les dépenses : 40 moins 24, ça fait 16 euros.",
+   "image": "assets/images/argent/cours-386.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "16",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bénéfice",
+     "texte": "Le bénéfice",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "16",
+     "texte": "40 − 24 = 16 euros",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Rendre la monnaie",
+   "texte": "Au stand, il faut rendre la monnaie : pour 3 parts payées avec un billet de 5 euros, on rend 2 euros.",
+   "image": "lecon-386-monnaie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rend",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "billet",
+     "texte": "Un billet de 5 euros",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "rend@2",
+     "texte": "On rend 2 euros",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · En sécurité",
+   "texte": "[softly] La cuisson au four se fait toujours avec un adulte. Et on affiche les ingrédients de chaque gâteau, pour protéger les personnes allergiques.",
+   "image": "lecon-386-four",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adulte",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "four",
+     "texte": "Four : avec un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "allergiques",
+     "texte": "Ingrédients affichés",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les dépenses sortent, les recettes entrent, et le bénéfice, ce sont les recettes moins les dépenses. Et on rend bien la monnaie ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-386-ingredients",
+       "texte": "Les dépenses",
+       "detail": "24 euros",
+       "au": "dépenses"
+      },
+      {
+       "image": "lecon-386-parts",
+       "texte": "Les recettes",
+       "detail": "40 euros",
+       "au": "recettes"
+      },
+      {
+       "image": "assets/images/argent/cours-386.webp",
+       "texte": "Le bénéfice",
+       "detail": "16 euros",
+       "au": "bénéfice"
+      },
+      {
+       "image": "lecon-386-monnaie",
+       "texte": "La monnaie",
+       "detail": "on rend 2 euros",
+       "au": "monnaie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

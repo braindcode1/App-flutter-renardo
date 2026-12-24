@@ -5,12 +5,12 @@
  "couleur": "#0E7490",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
    "chapitre": "Leçon 314",
-   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment Internet relie le monde. Tu es prêt ? C'est parti !",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment Internet relie le monde. C'est parti !",
    "image": "assets/images/geographie/cours-314.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -121,7 +121,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Sous les océans",
-   "texte": "[excited] D'énormes câbles sous-marins traversent les océans pour relier les continents. Presque toutes les informations passent par eux, et non par satellite !",
+   "texte": "[excited] D'énormes câbles sous-marins traversent les océans pour relier les continents. Presque toutes les informations qui vont d'un continent à l'autre passent par eux, et non par satellite !",
    "image": "lecon-314-cable-sous-marin",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -256,7 +256,7 @@
   {
    "clip": "scene-8",
    "chapitre": "On récapitule !",
-   "texte": "[excited] On récapitule : Internet relie le monde, grâce aux câbles et aux centres de données. Mais tout le monde n'y a pas accès. Bravo ! À toi de jouer !",
+   "texte": "[excited] On récapitule : Internet relie le monde grâce aux câbles, même sous les océans. Les photos et les vidéos sont gardées dans des centres de données. Mais tout le monde n'y a pas accès. Bravo ! À toi de jouer !",
    "image": null,
    "presenter": "PresenterADroite",
    "gestes": [

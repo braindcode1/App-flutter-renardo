@@ -1,0 +1,218 @@
+{
+ "num": 508,
+ "titre": "Les décomposeurs du sol",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 508",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche où disparaissent les feuilles mortes. C'est parti !",
+   "image": "assets/images/biologie/cours-508.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Les décomposeurs du sol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Chaque automne, des tonnes de feuilles tombent. Mais où passent-elles donc ?",
+   "image": "assets/images/biologie/cours-508.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.04,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les petits animaux",
+   "texte": "[curious] En forêt, les feuilles tombent, et pourtant elles ne s'empilent pas sans fin. Les cloportes et les vers de terre les découpent en miettes. Ce sont des décomposeurs.",
+   "image": "assets/images/biologie/cours-201.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fin",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "miettes",
+     "texte": "Des miettes",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.3
+    },
+    {
+     "type": "badge",
+     "au": "decomposeurs",
+     "texte": "Les décomposeurs",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les champignons",
+   "texte": "Puis des champignons et des bactéries continuent le travail. On ne les voit pas toujours à l'œil nu, mais ils sont très nombreux !",
+   "image": "assets/images/biologie/cours-508.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "champignons",
+     "texte": "Champignons et bactéries",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'humus",
+   "texte": "Peu à peu, les feuilles deviennent une terre sombre et souple : l'humus. À la fin, il reste des sels minéraux.",
+   "image": "lecon-508-humus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'humus",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'humus",
+     "texte": "L'humus",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 5.753
+    },
+    {
+     "type": "badge",
+     "au": "sels",
+     "texte": "Les sels minéraux",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Rien n'est perdu",
+   "texte": "[excited] Les racines des plantes les boivent avec l'eau, pour fabriquer de nouvelles feuilles. La matière est recyclée : rien n'est perdu ! Et cela va plus vite quand il fait doux et humide.",
+   "image": "lecon-508-racines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "perdu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "racines",
+     "texte": "Les racines boivent",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.3
+    },
+    {
+     "type": "badge",
+     "au": "recyclee",
+     "texte": "Tout est recyclé",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les petits animaux du sol, les champignons et les bactéries recyclent les feuilles mortes. Elles nourrissent alors les plantes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.209,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.422,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-201.webp",
+       "texte": "Petits animaux",
+       "detail": "",
+       "au": 1.81
+      },
+      {
+       "image": "assets/images/biologie/cours-508.webp",
+       "texte": "Champignons",
+       "detail": "",
+       "au": 3.01
+      },
+      {
+       "image": "lecon-508-humus",
+       "texte": "Bactéries",
+       "detail": "",
+       "au": 3.81
+      },
+      {
+       "image": "lecon-508-racines",
+       "texte": "Ils recyclent les feuilles",
+       "detail": "",
+       "au": 4.27
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.209
+    }
+   ]
+  }
+ ]
+}

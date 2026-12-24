@@ -1,0 +1,221 @@
+{
+ "num": 558,
+ "titre": "La Charte de la laïcité",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 558",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la Charte de la laïcité. C'est parti !",
+   "image": "assets/images/emc/cours-558.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "La Charte de la laïcité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Quinze articles, une affiche, une école pour tous. On la lit ensemble ?",
+   "image": "assets/images/emc/cours-558.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.44,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Quinze articles",
+   "texte": "[curious] Dans ton école publique, il y a cette affiche. Ses quinze articles parlent de la République, puis de l'École.",
+   "image": "lecon-558-affiche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "affiche",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quinze",
+     "texte": "15 articles",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "l'ecole",
+     "texte": "La République, l'École",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Accueillir, protéger",
+   "texte": "L'école accueille tous les élèves de la même façon, quelles que soient les croyances de leur famille. Et elle les protège : personne ne doit te forcer à croire, ou à ne pas croire.",
+   "image": "lecon-252-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protege",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "accueille",
+     "texte": "Elle accueille",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "protege",
+     "texte": "Elle protège",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Des enseignants neutres",
+   "texte": "Les enseignants sont neutres : ils ne donnent pas leur avis sur la religion. Les leçons sont les mêmes pour tous. On peut étudier l'histoire des religions, comme un savoir, sans prier.",
+   "image": "lecon-252-lecon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savoir",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neutres",
+     "texte": "Des enseignants neutres",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 7.78
+    },
+    {
+     "type": "badge",
+     "au": "savoir",
+     "texte": "Un savoir",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Filles et garçons",
+   "texte": "[warmly] La Charte rappelle aussi l'égalité entre les filles et les garçons. Et c'est aussi aux élèves de faire vivre la laïcité !",
+   "image": "lecon-558-egalite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivre",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'egalite",
+     "texte": "Filles et garçons égaux",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.1
+    },
+    {
+     "type": "badge",
+     "au": "eleves",
+     "texte": "Aux élèves aussi",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'école publique est laïque pour accueillir tous les élèves. Chacun est libre de croire ou de ne pas croire. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.789,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.949,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-558-affiche",
+       "texte": "L'école publique est laïque",
+       "detail": "",
+       "au": 2.41
+      },
+      {
+       "image": "lecon-252-ecole",
+       "texte": "Elle accueille tous les élèves",
+       "detail": "",
+       "au": 3.05
+      },
+      {
+       "image": "assets/images/emc/cours-558.webp",
+       "texte": "Libre de croire ou non",
+       "detail": "",
+       "au": 5.377
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.789
+    }
+   ]
+  }
+ ]
+}

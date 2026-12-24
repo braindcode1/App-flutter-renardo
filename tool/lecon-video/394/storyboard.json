@@ -1,0 +1,290 @@
+{
+ "num": 394,
+ "titre": "Cuisiner avec un adulte",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 394",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à cuisiner avec un adulte, en toute sécurité. C'est parti !",
+   "image": "assets/images/cuisine/cours-394.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Cuisiner avec un adulte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le poste de travail",
+   "texte": "[warmly] D'abord, on prépare son poste de travail : on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
+   "image": "lecon-394-lavage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prépare",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lave",
+     "y": 0.78,
+     "liste": [
+      [
+       "Mains lavées",
+       "lave"
+      ],
+      [
+       "Cheveux attachés",
+       "attache"
+      ],
+      [
+       "Un tablier",
+       "tablier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Avec un adulte",
+   "texte": "[softly] Le couteau, le four et les plaques de cuisson s'utilisent toujours avec un adulte.",
+   "image": "lecon-394-adulte-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours avec un adulte",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Attention, chaud !",
+   "texte": "Pour sortir un plat chaud, l'adulte prend des maniques. Et les manches des casseroles sont tournés vers l'intérieur.",
+   "image": "lecon-394-maniques",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaud",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maniques",
+     "texte": "Des maniques",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "manches",
+     "texte": "Manches vers l'intérieur",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-394-casseroles",
+    "au": "manches"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les allergies",
+   "texte": "[curious] On demande aussi si quelqu'un a une allergie, par exemple aux arachides, aux œufs ou au lait.",
+   "image": "lecon-394-allergies",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "allergie",
+     "texte": "Une allergie ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "arachides",
+     "y": 0.78,
+     "liste": [
+      [
+       "Arachides",
+       "arachides"
+      ],
+      [
+       "Œufs",
+       "œufs"
+      ],
+      [
+       "Lait",
+       "lait"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Toi, tu peux !",
+   "texte": "[cheerfully] Toi, tu peux faire beaucoup de choses : laver les fruits, peser, verser, mélanger et décorer !",
+   "image": "lecon-394-melanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Toi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Toi, tu peux !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "laver",
+     "y": 0.78,
+     "liste": [
+      [
+       "Laver",
+       "laver"
+      ],
+      [
+       "Peser",
+       "peser"
+      ],
+      [
+       "Verser",
+       "verser"
+      ],
+      [
+       "Mélanger",
+       "mélanger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On range ensemble",
+   "texte": "À la fin, on range et on nettoie ensemble.",
+   "image": "assets/images/cuisine/cours-394.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "range",
+     "texte": "On range ensemble",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on se lave les mains, le couteau et la chaleur, c'est avec un adulte, on pense aux allergies, et toi, tu pèses, verses et mélanges. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-394-lavage",
+       "texte": "Mains propres",
+       "detail": "cheveux attachés, tablier",
+       "au": "lave"
+      },
+      {
+       "image": "lecon-394-adulte-cuisine",
+       "texte": "Avec un adulte",
+       "detail": "couteau, four, plaques",
+       "au": "adulte"
+      },
+      {
+       "image": "lecon-394-allergies",
+       "texte": "Les allergies",
+       "detail": "on demande toujours",
+       "au": "allergies"
+      },
+      {
+       "image": "lecon-394-melanger",
+       "texte": "Toi, tu peux",
+       "detail": "peser, verser, mélanger",
+       "au": "pèses"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

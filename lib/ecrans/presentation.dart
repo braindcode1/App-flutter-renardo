@@ -269,7 +269,7 @@ class _Bulle extends StatelessWidget {
     final m = etape.matiere;
     final activites = m?.activites(contenu) ?? const <Activite>[];
     final faites = activites.where((a) => progres.etoiles(a.num) > 0).length;
-    final ouvert = etape.jeux ? jeux.where((j) => progres.jeuOuvert(j.seuil, activite: j.activite)).length : 0;
+    final ouvert = etape.jeux ? jeux.where((j) => progres.ouvert(j, contenu)).length : 0;
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
       decoration: BoxDecoration(

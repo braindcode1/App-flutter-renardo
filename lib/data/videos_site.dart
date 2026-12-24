@@ -5,23 +5,35 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:path_provider/path_provider.dart';
 
-/// Une vidéo de cours rangée sur le site de Renardeau (assets/data/videos-cours.json).
+/// Une vidéo rangée sur le site de Renardeau : un cours (assets/data/videos-cours.json) ou le tutoriel d'un jeu
+/// (assets/data/tutos-jeux.json).
 class VideoSite {
-  const VideoSite({required this.num, required this.adresse, required this.taille, required this.sha256});
-  final int num, taille;
+  const VideoSite({required this.nom, required this.adresse, required this.taille, required this.sha256, this.duree});
+
+  /// Nom du fichier, sans extension : « lecon-12 », « tuto-tri ».
+  final String nom;
+  final int taille;
+
+  /// En secondes, si elle est connue.
+  final int? duree;
   final Uri adresse;
   final String sha256;
 
   /// Son emplacement dans la version sans Internet (`tool/videos-hors-ligne.py`).
-  String get embarquee => 'assets/videos-cours/lecon-$num.mp4';
+  String get embarquee => 'assets/videos-cours/$nom.mp4';
 
-  static Map<int, VideoSite> depuisJson(String texte) {
+  static Map<int, VideoSite> depuisJson(String texte) => _lire(texte, 'lecon', int.parse);
+
+  /// Les tutoriels, par identifiant de jeu.
+  static Map<String, VideoSite> tutos(String texte) => _lire(texte, 'tuto', (id) => id);
+
+  static Map<K, VideoSite> _lire<K>(String texte, String genre, K Function(String) cle) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final site = Uri.parse(j['site'] as String);
     if (site.scheme != 'https') throw const FormatException('Le site des vidéos doit être en https');
     return {
       for (final MapEntry(:key, :value) in (j['videos'] as Map<String, dynamic>).entries)
-        int.parse(key): VideoSite(num: int.parse(key), adresse: site.resolve(value['chemin'] as String), taille: value['taille'] as int, sha256: value['sha256'] as String),
+        cle(key): VideoSite(nom: '$genre-$key', adresse: site.resolve(value['chemin'] as String), taille: value['taille'] as int, sha256: value['sha256'] as String, duree: value['duree'] as int?),
     };
   }
 }
@@ -41,7 +53,7 @@ class VideothequeSite {
   static const attente = Duration(seconds: 15);
 
   Future<File> _fichier(VideoSite v) async =>
-      File('${(await _dossier()).path}/videos-cours/lecon-${v.num}-${v.sha256.substring(0, 12)}.mp4');
+      File('${(await _dossier()).path}/videos-cours/${v.nom}-${v.sha256.substring(0, 12)}.mp4');
 
   /// Le fichier prêt à lire. [avance] reçoit la part déjà reçue, de 0 à 1 ; [annule] arrête le téléchargement.
   /// Lève une erreur sans connexion, ou si le fichier reçu n'est pas exactement celui attendu.

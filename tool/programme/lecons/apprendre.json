@@ -1,0 +1,184 @@
+{
+ "chapitres": [
+  {
+   "n": 131,
+   "titre": "En route vers le collège",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "eleve-marche",
+   "accroche": "Ce qui change en sixième, ce qui ne change pas, et comment s'y préparer sans stress.",
+   "contenu": [
+    "Je prépare mon entrée en 6e"
+   ],
+   "classe": "CM2",
+   "matiere": "apprendre"
+  },
+  {
+   "n": 132,
+   "titre": "Je réussis au collège",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "cartable",
+   "accroche": "Tenir son agenda, prendre des notes et travailler en groupe.",
+   "contenu": [
+    "Plusieurs professeurs, un seul agenda",
+    "Prendre des notes",
+    "Travailler en groupe"
+   ],
+   "classe": "6e",
+   "matiere": "apprendre"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 131,
+   "titre": "Je prépare mon entrée en 6e",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "De l'école au collège, il y a un pont : viens, on le traverse ensemble !",
+   "apprendre": "Savoir ce qui change en sixième et comment s'y préparer tranquillement.",
+   "explication": "En <b>sixième</b>, tu entres au <b>collège</b>. Qu'est-ce qui change ? Tu as <b>plusieurs professeurs</b>, un par matière ou presque. Tu changes souvent de <b>salle</b>. Ton <b>emploi du temps</b> n'est pas le même chaque jour. Des adultes sont là pour t'aider : le <b>professeur principal</b> suit ta classe ; le ou la <b>CPE</b> (conseiller principal d'éducation) et les <b>surveillants</b> veillent sur la vie des élèves ; l'<b>infirmier</b> ou l'infirmière peut t'écouter. Au <b>CDI</b>, tu peux lire et faire des recherches. Quand tu n'as pas cours, tu peux aller en <b>permanence</b>. Et ce qui <b>ne change pas</b> ? Tu sais déjà lire, compter, réviser et demander de l'aide. Avoir un peu <b>peur</b> est normal : tous les sixièmes sont nouveaux en même temps !",
+   "savais": "La sixième appartient au même cycle que le CM1 et le CM2 : le cycle 3. On continue ce qu'on a commencé à l'école.",
+   "etapes": [
+    "Fais deux colonnes avec l'adulte : ce qui me donne envie, ce qui m'inquiète.",
+    "Pour chaque inquiétude, trouvez une solution ou une personne à qui poser la question.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Réponds avec des mots rassurants à cinq questions qu'un enfant de CM2 se pose avant d'entrer en sixième.",
+   "conseil": "Faites le trajet ensemble une ou deux fois avant la rentrée : connaître le chemin enlève déjà une grande inquiétude.",
+   "items": [
+    "Au collège, on a plusieurs professeurs.",
+    "Au CDI, on va seulement pour manger.",
+    "Le professeur principal suit la classe.",
+    "Avoir un peu peur veut dire qu'on n'est pas prêt.",
+    "L'emploi du temps peut changer d'un jour à l'autre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au collège, j'ai plusieurs professeurs et je change de salle. Si je suis perdu, je demande à un adulte.",
+   "type": "vraifaux",
+   "num": 588,
+   "image": "assets/images/apprendre/cours-588.webp"
+  },
+  {
+   "chap": 132,
+   "titre": "Plusieurs professeurs, un seul agenda",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Maths, histoire, anglais… Mon agenda retient tout, et moi, je respire !",
+   "apprendre": "Noter ses devoirs clairement et répartir son travail quand on a plusieurs matières.",
+   "explication": "Avec plusieurs professeurs, personne ne voit <b>tous</b> tes devoirs à la fois… sauf toi ! Ton <b>agenda</b> est donc ton meilleur allié. Règle numéro un : écris le devoir à la page du jour où il faut le <b>rendre</b>, pas du jour où il est donné. Règle numéro deux : note <b>trois choses</b> : la matière, le travail exact et la page. « Maths : exercice 4, page 32 », et pas « faire les maths ». Règle numéro trois : regarde <b>plus loin</b> que demain. Une évaluation dans une semaine ? Écris des petits <b>rappels</b> les jours d'avant. Donne une <b>couleur</b> à chaque matière, la même sur le cahier et l'agenda. Le collège a souvent un <b>cahier de textes en ligne</b> : il aide à vérifier, mais il ne remplace pas ta note. Et <b>coche</b> ce qui est fait !",
+   "savais": "Le mot agenda vient du latin et veut dire « les choses qui doivent être faites ».",
+   "etapes": [
+    "Choisis avec l'adulte une couleur par matière et colle des gommettes sur les cahiers et l'agenda.",
+    "Entraîne-toi : pour une évaluation vendredi prochain, écris trois petits rappels aux bons jours.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à répartir cinq devoirs de matières différentes sur quatre soirs, avec un tableau et des explications.",
+   "conseil": "Pendant les premières semaines, regardez l'agenda ensemble cinq minutes chaque soir, puis laissez l'enfant le faire seul peu à peu.",
+   "items": [
+    "On note le devoir au jour où il faut le rendre.",
+    "« Faire les maths » est une note assez précise.",
+    "Une couleur par matière aide à s'y retrouver.",
+    "On ne regarde jamais plus loin que le lendemain.",
+    "Cocher un devoir terminé aide à voir ce qui reste."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je note la matière, le travail et la page, au jour où il faut le rendre. Chaque soir, je regarde mon agenda.",
+   "type": "vraifaux",
+   "num": 589,
+   "image": "assets/images/apprendre/cours-589.webp"
+  },
+  {
+   "chap": 132,
+   "titre": "Prendre des notes",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Écrire moins, retenir plus : le carnet secret des bons élèves !",
+   "apprendre": "Prendre des notes utiles en gardant les idées importantes avec des mots courts.",
+   "explication": "<b>Prendre des notes</b>, ce n'est pas tout recopier : c'est <b>choisir</b>. Écoute d'abord la phrase, puis écris les <b>mots-clés</b>. Le professeur dit : « Les volcans se forment là où du magma remonte vers la surface. » Tu notes : « volcan = magma remonte ». Utilise des <b>signes</b> : une <b>flèche</b> pour une conséquence, <b>=</b> pour « c'est », <b>+</b> pour « et ». Utilise des <b>abréviations</b> que tu comprends : « ex. » pour exemple, « bcp » pour beaucoup. Va à la ligne pour chaque <b>idée</b> et laisse une <b>marge</b> pour ajouter une question. Écoute les <b>indices</b> : « retenez bien », « il y a trois raisons », un mot écrit au tableau. Un petit <b>dessin</b> vaut parfois mieux qu'une phrase. Le soir, <b>relis</b> et complète : tu te souviens encore !",
+   "savais": "Léonard de Vinci remplissait des carnets entiers de notes et de croquis, souvent écrits à l'envers, de droite à gauche.",
+   "etapes": [
+    "L'adulte te lit lentement un court texte documentaire. Note seulement des mots-clés et des flèches.",
+    "Avec tes notes, raconte le texte. Que manque-t-il ? Ajoute-le dans la marge.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Montre à un élève de sixième un court texte sur les abeilles, puis des notes bien prises sur ce texte, avec les choix expliqués.",
+   "conseil": "Regardez ensemble un court documentaire et prenez des notes tous les deux, puis comparez : chacun a sa façon de faire.",
+   "items": [
+    "Prendre des notes, c'est recopier chaque mot du professeur.",
+    "Une flèche peut montrer une conséquence.",
+    "Relire ses notes le soir aide à les compléter.",
+    "Un dessin est interdit dans des notes.",
+    "« Retenez bien » annonce une idée importante."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "J'écoute, je choisis, puis j'écris les mots importants. Une idée par ligne. Le soir, je relis mes notes.",
+   "type": "vraifaux",
+   "num": 590,
+   "image": "assets/images/apprendre/cours-590.webp"
+  },
+  {
+   "chap": 132,
+   "titre": "Travailler en groupe",
+   "pose": "famille",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Quatre mains, un seul puzzle : à plusieurs, on voit plus de pièces !",
+   "apprendre": "Partager les rôles dans un groupe et régler calmement un désaccord.",
+   "explication": "Travailler en <b>groupe</b>, ce n'est pas laisser un seul élève tout faire ! Commencez par <b>relire la consigne</b> ensemble : que faut-il rendre, et pour quand ? Puis partagez les <b>rôles</b>. Le <b>gardien du temps</b> regarde l'heure. Le <b>secrétaire</b> écrit les idées. L'<b>animateur</b> donne la parole à chacun. Le <b>porte-parole</b> présente le travail. La fois suivante, <b>changez</b> de rôle ! Partagez aussi le travail en <b>petites tâches</b>, avec un prénom à côté de chacune. Pendant la discussion, on <b>écoute</b> sans couper la parole. Pas d'accord ? Dites : « Je comprends ton idée, mais je propose… ». Vous pouvez <b>mélanger</b> deux idées ou <b>voter</b>. À la fin, relisez le tout ensemble : chacun doit pouvoir <b>expliquer</b> le travail entier, pas seulement sa partie.",
+   "savais": "Quand tu expliques une idée à un camarade, tu la comprends mieux toi-même : aider les autres te fait apprendre aussi !",
+   "etapes": [
+    "Choisis un projet en famille, comme préparer un pique-nique, et donnez un rôle à chacun.",
+    "Après le projet, dites chacun une chose qui a bien marché et une chose à améliorer.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose un plan de travail pour quatre élèves de sixième qui préparent une affiche sur les océans en une heure, avec les rôles.",
+   "conseil": "Si l'enfant se plaint du groupe, aidez-le à préparer une phrase calme à dire, plutôt que d'intervenir tout de suite à sa place.",
+   "items": [
+    "On relit la consigne ensemble avant de commencer.",
+    "Un bon groupe laisse un seul élève tout faire.",
+    "Le secrétaire écrit les idées du groupe.",
+    "En cas de désaccord, celui qui crie le plus fort a raison.",
+    "Chacun doit pouvoir expliquer tout le travail."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole. On s'écoute, et on réussit ensemble.",
+   "type": "vraifaux",
+   "num": 591,
+   "image": "assets/images/apprendre/cours-591.webp"
+  }
+ ],
+ "reponses": {
+  "588": "1. Et si je me perds dans les couloirs ?\nC'est courant les premiers jours ! Suis ta classe ou demande à un surveillant. En général, on visite le collège à la rentrée.\n\n2. Et si je n'ai aucun copain dans ma classe ?\nBeaucoup d'élèves sont dans ce cas. Une phrase simple suffit pour commencer : « Tu viens de quelle école ? » Et tu retrouveras tes anciens amis à la récréation.\n\n3. Est-ce qu'il y a trop de devoirs ?\nIl y en a, mais ils sont répartis. En les notant et en avançant un peu chaque jour, tu y arriveras.\n\n4. Et si j'oublie un livre ?\nCela arrive. Dis-le calmement au professeur au début du cours et prépare ton sac la veille.\n\n5. Et si quelqu'un m'embête ?\nParles-en tout de suite à un adulte de confiance : un parent, le professeur principal, le ou la CPE. Tu n'as pas à régler cela seul.\n\nChaque collège a ses habitudes. Note tes questions et pose-les le jour de la visite ou de la rentrée.",
+  "589": "Nous sommes lundi. Voici cinq devoirs :\n- Maths, pour mardi : deux exercices.\n- Anglais, pour jeudi : apprendre dix mots.\n- Histoire, pour vendredi : réviser pour l'évaluation.\n- Français, pour jeudi : lire un chapitre.\n- Sciences, pour vendredi : finir un schéma.\n\nUne répartition possible :\nLundi : maths (deux exercices) ; anglais (cinq mots).\nMardi : français (la moitié du chapitre) ; histoire (première partie de la leçon).\nMercredi : français (la fin) ; anglais (cinq autres mots, puis revoir les dix) ; histoire (deuxième partie).\nJeudi : sciences (finir le schéma) ; histoire (se tester sans regarder la leçon).\n\nPourquoi ce choix ?\n- Le devoir le plus urgent passe en premier.\n- La révision d'histoire est coupée en trois morceaux.\n- Chaque soir contient deux ou trois petites tâches, pas plus.\n\nÀ toi d'adapter : si tu as une activité le mercredi, déplace une tâche au mardi. Un planning n'est pas une prison, il se corrige !",
+  "590": "Le texte :\n« Les abeilles jouent un rôle très important dans la nature. En butinant, elles transportent le pollen d'une fleur à l'autre. Grâce à ce transport, appelé pollinisation, beaucoup de plantes peuvent donner des fruits et des graines. Les pommiers et les cerisiers, par exemple, ont besoin d'insectes. »\n\nLes notes :\nABEILLES : rôle important\n- butinent → transportent pollen (fleur → fleur)\n- = pollinisation\n- pollinisation → fruits + graines\n- ex. : pommier, cerisier\nDans la marge : et les autres insectes ?\n\nLes choix :\n1. Le sujet est en titre, en majuscules.\n2. Les petits mots ont disparu : « jouent un », « grâce à ce ».\n3. Le mot nouveau, pollinisation, est écrit en entier, car il faudra le savoir.\n4. Les flèches montrent ce qui provoque quoi.\n5. Il y a deux exemples très courts.\n6. La question servira à chercher plus tard ou à demander au professeur.\n\nLe test : cache le texte et explique la leçon avec les notes. Si tu y arrives, elles sont réussies !",
+  "591": "Une affiche sur les océans, en une heure, à quatre.\n\nLes rôles :\n- Élève A, animateur : il lit la consigne et donne la parole.\n- Élève B, gardien du temps : il annonce les étapes.\n- Élève C, secrétaire : il note les idées et la liste des tâches.\n- Élève D, porte-parole : il prépare la présentation.\n\nLe plan :\n1. 5 minutes : lire la consigne, choisir les rôles.\n2. 10 minutes : chercher des idées et garder trois sous-titres.\n3. 25 minutes : chacun travaille sur sa tâche. A, B et C écrivent un sous-titre chacun. D prépare le titre et les images.\n4. 10 minutes : tout placer sur l'affiche, puis coller.\n5. 10 minutes : relire ensemble et s'entraîner à présenter.\n\nVérifions : 5 + 10 + 25 + 10 + 10 = 60 minutes. C'est bien une heure !\n\nSi deux élèves veulent le même rôle, tirez au sort et échangez la prochaine fois. Si quelqu'un est bloqué, il le dit vite : le groupe est là pour cela."
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "num": 520,
+ "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 520",
+   "texte": "Bonjour ! J'ai beau secouer, l'huile remonte toujours au-dessus de l'eau ! C'est parti !",
+   "image": "assets/images/chimie/cours-520.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.41,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.55,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Huile et eau : des liquides qui ne se mélangent pas"
+    },
+    {
+     "type": "badge",
+     "au": 2.09,
+     "texte": "L'huile au-dessus de l'eau",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux couches",
+   "texte": "Si je secoue le flacon fermé, je vois des gouttes. Mais si j'attends, deux couches se forment, l'huile toujours au-dessus, même si je l'ai versée en premier !",
+   "image": "lecon-520-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.75,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.73,
+     "texte": "L'huile toujours au-dessus",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-520-2-suite",
+    "au": 3.28
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Même volume",
+   "texte": "Je compare le même volume des deux liquides. 100 mL d'eau pèsent 100 g. 100 mL d'huile pèsent environ 92 g. Pour un même volume, l'huile est moins lourde : elle se place au-dessus.",
+   "image": "lecon-520-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.78,
+     "texte": "L'huile est moins lourde",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-520-3-suite",
+    "au": 4.98
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La quantité ne compte pas",
+   "texte": "Attention, la quantité ne compte pas : un litre d'huile flotte aussi sur un petit fond d'eau.",
+   "image": "lecon-520-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.21,
+     "texte": "L'huile flotte aussi",
+     "x": 0.306,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : L'eau et l'huile ne se mélangent pas. Pour un même volume, l'huile est moins lourde, alors elle se place au-dessus. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-520.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.17,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.17,
+     "texte": "L'eau et l'huile ne se mélangent pas",
+     "x": 0.157,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.79
+    },
+    {
+     "type": "badge",
+     "au": 4.79,
+     "texte": "Même volume : l'huile est moins lourde",
+     "x": 0.125,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

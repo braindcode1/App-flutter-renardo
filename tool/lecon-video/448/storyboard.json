@@ -1,0 +1,204 @@
+{
+ "num": 448,
+ "titre": "Les tables de 6, 7, 8 et 9",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 448",
+   "texte": "Bonjour ! Je grimpe la montagne des tables : encore un palier et je suis au sommet ! C'est parti !",
+   "image": "assets/images/maths/cours-448.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.63,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.42,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les tables de 6, 7, 8 et 9"
+    },
+    {
+     "type": "badge",
+     "au": 3.25,
+     "texte": "Encore un palier !",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "10 résultats nouveaux",
+   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10. Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
+   "image": "lecon-448-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.94,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.88,
+     "texte": "Seulement 10 résultats nouveaux",
+     "x": 0.173,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le double de la table de 4",
+   "texte": "La table de 8, c'est le double de la table de 4 : 4 × 6 = 24, donc 8 × 6 = 48.",
+   "image": "lecon-448-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.3,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-448-3-suite",
+    "au": 5.35
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "5, 6, 7, 8",
+   "texte": "Pour 7 × 8, compte : 5, 6, 7, 8. Car 56 = 7 × 8 !",
+   "image": "lecon-448-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.91,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-448-4-suite",
+    "au": 4.6
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je pars de 5 × 7",
+   "texte": "Et si tu oublies 6 × 7, pars de 5 × 7 = 35 et ajoute 7 : tu trouves 42.",
+   "image": "lecon-448-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-448-5-suite",
+    "au": 3.99
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9. Pour 63 : 6 + 3 = 9.",
+   "image": "lecon-448-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.83,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-448-6-suite",
+    "au": 6.93
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour la table de neuf, je multiplie par dix, puis j'enlève une fois le nombre. Neuf fois sept : soixante-dix moins sept, soixante-trois. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-448.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.14,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.48,
+     "texte": "× 9, c'est × 10 moins une fois",
+     "x": 0.223,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.04
+    },
+    {
+     "type": "badge",
+     "au": 6.04,
+     "texte": "9 × 7 = 70 − 7 = 63",
+     "x": 0.327,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

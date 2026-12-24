@@ -1,0 +1,286 @@
+{
+ "num": 383,
+ "titre": "Les achats dans les jeux et sur Internet",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 383",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des achats dans les jeux et sur Internet. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-383.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les achats dans les jeux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les achats intégrés",
+   "texte": "[curious] Beaucoup de jeux sont dits gratuits, mais ils proposent des achats intégrés : un costume, une vie en plus, un niveau.",
+   "image": "lecon-383-jeu-tablette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gratuits",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gratuits",
+     "texte": "« Gratuit » ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "costume",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un costume",
+       "costume"
+      ],
+      [
+       "Une vie en plus",
+       "vie"
+      ],
+      [
+       "Un niveau",
+       "niveau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La monnaie virtuelle",
+   "texte": "On paie souvent avec une monnaie virtuelle : pièces, gemmes, diamants. Attention : ces pièces s'achètent avec de vrais euros !",
+   "image": "lecon-383-gemmes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "virtuelle",
+     "texte": "Monnaie virtuelle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "euros",
+     "texte": "De vrais euros !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Un exemple",
+   "texte": "Exemple : si 100 pièces coûtent 2 euros, un costume à 500 pièces coûte 10 euros.",
+   "image": "lecon-383-gemmes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "500",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "100",
+     "texte": "100 pièces : 2 euros",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "500",
+     "texte": "500 pièces : 10 euros",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les boîtes surprises",
+   "texte": "Certains jeux vendent des boîtes surprises : on paie sans savoir ce qu'on va recevoir. C'est le hasard.",
+   "image": "lecon-383-boite-surprise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hasard",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boîtes",
+     "texte": "Boîtes surprises",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "hasard",
+     "texte": "C'est le hasard",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La règle d'or",
+   "texte": "[softly] Sur Internet, la règle d'or est simple : jamais d'achat sans un adulte. Ne donne jamais de mot de passe, de numéro de carte ni d'adresse.",
+   "image": "assets/images/argent/cours-383.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais sans un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "mot",
+     "y": 0.78,
+     "liste": [
+      [
+       "Mot de passe",
+       "mot"
+      ],
+      [
+       "Numéro de carte",
+       "carte"
+      ],
+      [
+       "Adresse",
+       "d'adresse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Prends ton temps",
+   "texte": "Et si un message dit « Vite, plus que 2 minutes ! », c'est une astuce pour te presser. Prends ton temps.",
+   "image": "lecon-383-sablier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "temps",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "2",
+     "texte": "2 min",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Prends ton temps",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les pièces des jeux coûtent de vrais euros, jamais d'achat sans un adulte, et on prend son temps. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-383-gemmes",
+       "texte": "Les pièces",
+       "detail": "de vrais euros",
+       "au": "pièces"
+      },
+      {
+       "image": "assets/images/argent/cours-383.webp",
+       "texte": "La règle d'or",
+       "detail": "jamais sans un adulte",
+       "au": "adulte"
+      },
+      {
+       "image": "lecon-383-sablier",
+       "texte": "Pas de panique",
+       "detail": "prends ton temps",
+       "au": "temps"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "num": 369,
+ "titre": "À vélo : casque et règles",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 369",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à rouler à vélo en sécurité : le casque et les premières règles. C'est parti !",
+   "image": "assets/images/securite/cours-369.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "À vélo : casque et règles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le casque",
+   "texte": "[warmly] À vélo, je porte toujours un casque. En France, il est obligatoire pour les enfants de moins de 12 ans, même assis derrière un adulte.",
+   "image": "lecon-369-casque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "obligatoire",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "casque",
+     "texte": "Toujours un casque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "Moins de 12 ans",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Bien attaché",
+   "texte": "[softly] Mon casque est bien attaché. Il ne bouge pas sur ma tête.",
+   "image": "lecon-369-casque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouge",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attaché",
+     "texte": "Bien attaché",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Je vérifie mon vélo",
+   "texte": "[curious] Avant de partir, je vérifie mon vélo avec l'adulte : les deux freins marchent, la sonnette sonne, les lumières s'allument.",
+   "image": "lecon-369-verifier-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "freins",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "Avec l'adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "freins",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les freins",
+       "freins"
+      ],
+      [
+       "La sonnette",
+       "sonnette"
+      ],
+      [
+       "Les lumières",
+       "lumières"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les catadioptres",
+   "texte": "[warmly] Les catadioptres sont de petits réflecteurs. Ils renvoient la lumière des phares.",
+   "image": "lecon-369-catadioptres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réflecteurs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "catadioptres",
+     "texte": "Les catadioptres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "renvoient",
+     "texte": "Ils renvoient la lumière",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Sur le trottoir",
+   "texte": "[softly] Avant 8 ans, je peux rouler sur le trottoir, doucement, à la vitesse d'un piéton, sans gêner les gens.",
+   "image": "lecon-369-trottoir",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Avant",
+     "texte": "Avant 8 ans",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vitesse",
+     "texte": "Vitesse d'un piéton",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Avec un adulte",
+   "texte": "[warmly] Je roule toujours avec un adulte, et je m'arrête dès qu'il me le demande. Pour tourner, je regarde et je tends le bras.",
+   "image": "lecon-369-tendre-bras",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tends",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Toujours avec un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tends",
+     "texte": "Je tends le bras",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le casque bien attaché, le vélo bien vérifié, et toujours un adulte avec moi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-369-casque",
+       "texte": "Le casque",
+       "detail": "bien attaché",
+       "au": "casque"
+      },
+      {
+       "image": "lecon-369-verifier-velo",
+       "texte": "Le vélo",
+       "detail": "freins, sonnette, lumières",
+       "au": "vélo"
+      },
+      {
+       "image": "lecon-369-tendre-bras",
+       "texte": "Un adulte",
+       "detail": "toujours avec moi",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

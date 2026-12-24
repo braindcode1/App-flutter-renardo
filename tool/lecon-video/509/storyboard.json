@@ -1,0 +1,231 @@
+{
+ "num": 509,
+ "titre": "Qui vit ici, et pourquoi ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 509",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on observe un étang pendant toute une année. C'est parti !",
+   "image": "assets/images/biologie/cours-509.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Qui vit ici, et pourquoi ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Au printemps, l'étang chante. En hiver, silence ! Où sont passés ses habitants ?",
+   "image": "assets/images/biologie/cours-509.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.18,
+     "geste": "Chut"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Au printemps",
+   "texte": "[curious] Dans un milieu, les habitants dépendent de la température, de la lumière, de l'eau et de la nourriture. Au printemps, l'eau de l'étang se réchauffe : les grenouilles pondent.",
+   "image": "lecon-205-tetard",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pondent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temperature",
+     "texte": "Chaleur, lumière, eau",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.1
+    },
+    {
+     "type": "badge",
+     "au": "pondent",
+     "texte": "Les grenouilles pondent",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · En été",
+   "texte": "En été, les libellules volent et l'hirondelle chasse les insectes. En automne, la nourriture diminue. Alors, l'hirondelle part vers l'Afrique : elle migre.",
+   "image": "lecon-509-etang-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "migre",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ete",
+     "texte": "L'été : on chasse",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 8.3
+    },
+    {
+     "type": "badge",
+     "au": "migre",
+     "texte": "L'automne : elle migre",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-216-hirondelle",
+    "au": "automne"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · En hiver",
+   "texte": "[softly] En hiver, l'étang paraît vide. Mais la grenouille est au ralenti, les larves attendent dans la vase, et les graines, dans le sol. Des canards du Nord arrivent même pour l'hiver !",
+   "image": "lecon-509-etang-hiver",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vide",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ralenti",
+     "texte": "Au ralenti",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 8.18
+    },
+    {
+     "type": "badge",
+     "au": "canards",
+     "texte": "Des canards arrivent",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Chacun son endroit",
+   "texte": "On compare aussi les lieux. Le cloporte, par exemple, se trouve à l'ombre, là où c'est humide. À chacun son endroit préféré !",
+   "image": "lecon-201-petites-betes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prefere",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ombre",
+     "texte": "À l'ombre",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.18
+    },
+    {
+     "type": "badge",
+     "au": "humide",
+     "texte": "Là où c'est humide",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Avec les saisons, les habitants d'un milieu changent. Certains partent, d'autres se cachent ou changent de forme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.103,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.263,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/jeux/affiches/affiche-saisons.webp",
+       "texte": "Au fil des saisons",
+       "detail": "",
+       "au": 1.82
+      },
+      {
+       "image": "lecon-216-hirondelle",
+       "texte": "Certains partent",
+       "detail": "",
+       "au": 4.936
+      },
+      {
+       "image": "lecon-509-etang-hiver",
+       "texte": "D'autres se cachent",
+       "detail": "",
+       "au": 6.016
+      },
+      {
+       "image": "lecon-509-etang-ete",
+       "texte": "Ou changent de forme",
+       "detail": "",
+       "au": 7.076
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.103
+    }
+   ]
+  }
+ ]
+}

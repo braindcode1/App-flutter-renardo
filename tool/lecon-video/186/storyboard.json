@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -103,7 +103,7 @@
   {
    "clip": "scene-4",
    "chapitre": "2 · Dieci",
-   "texte": "[curious] Ensuite, on commence par dieci, qui veut dire « dix et ». Dieciséis, 16, c'est « dix et six », comme en français !",
+   "texte": "[curious] Ensuite, on commence par dieci, qui veut dire « dix et ». Dieciséis, 16, c'est « dix et six ». En français, on fait presque pareil avec dix-sept, dix-huit et dix-neuf !",
    "image": "lecon-186-dix-et",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -117,7 +117,7 @@
      "type": "badge",
      "au": "dieci",
      "texte": "dieci = dix et",
-     "x": 0.06,
+     "x": 0.5,
      "y": 0.08,
      "couleur": "#7A4FC9"
     },

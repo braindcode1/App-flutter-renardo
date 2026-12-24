@@ -4,11 +4,18 @@ import '../app/rappels.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
+import '../data/controle_parental.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
+import 'album.dart';
+import 'bilan.dart';
+import 'controle_parental.dart';
+import 'enfants.dart';
 import 'onboarding.dart';
 import '../widgets/porte_parentale.dart';
+import '../widgets/saisie_code.dart';
 import '../widgets/voix.dart';
 
 /// Espace parents : mode d'emploi, règles d'or, lexique, confidentialité.
@@ -46,7 +53,16 @@ class Parents extends StatelessWidget {
     if (v != null) await progres.changerSurnom(v);
   }
 
+  /// L'état du contrôle parental, en une phrase. Une demande de nouveau code se voit ici.
+  String _controle() {
+    final c = ControleParental(progres);
+    if (c.reinitialisation != null) return 'Un nouveau code parent a été demandé. Pas vous ? Tapez l\'ancien code pour annuler.';
+    if (!c.codeDefini) return 'Choisissez un code, puis une limite par jour';
+    return c.limiteMinutes == 0 ? 'Code activé, sans limite' : 'Code activé, ${c.limiteMinutes} min par jour';
+  }
+
   Future<void> _effacer(BuildContext context) async {
+    if (ControleParental(progres).codeDefini && (!await demanderCode(context, progres, raison: 'Pour effacer la progression') || !context.mounted)) return;
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
@@ -69,7 +85,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.6.0';
+  static const version = '1.8.0';
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
@@ -149,6 +165,52 @@ class Parents extends StatelessWidget {
               ),
             ],
           ),
+        ),
+        _Titre('Ma famille', Icons.family_restroom_rounded),
+        Carte(
+          padding: EdgeInsets.zero,
+          child: Column(children: [
+          ListTile(
+            key: const Key('bilan'),
+            leading: const _Pastille(Icons.insights_rounded, Couleurs.violet),
+            title: const Text('Bilan de la semaine', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('Ce qui est fait, ce qui est retenu, et une idée à faire ensemble'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranBilan(contenu: contenu, progres: progres))),
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
+            key: const Key('album-parents'),
+            leading: const _Pastille(Icons.print_rounded, Couleurs.orange),
+            title: const Text('Cartes et diplômes', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('À télécharger ou à imprimer, recto verso'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranAlbum(contenu: contenu, progres: progres))),
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
+            key: const Key('enfants'),
+            leading: const _Pastille(Icons.groups_rounded, Couleurs.bleu),
+            title: const Text('Mes enfants', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(progres.profils.length == 1 ? 'Ajoutez un frère ou une sœur' : progres.profils.map((p) => p.nom).join(', ')),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () async {
+              if (!await accordAdulte(context, progres, raison: 'Les enfants sont gérés par un adulte.') || !context.mounted) return;
+              await Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranEnfants(progres: progres)));
+            },
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
+            key: const Key('controle-parental'),
+            leading: const _Pastille(Icons.timer_rounded, Couleurs.sapin),
+            title: const Text('Temps et code parent', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(_controle()),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (context) => ControleParentalEcran(progres: progres)),
+            ),
+          ),
+          ]),
         ),
         _Titre('Réglages', Icons.tune_rounded),
         Carte(
@@ -343,7 +405,7 @@ class Parents extends StatelessWidget {
               'Effacer la progression',
               style: TextStyle(fontWeight: FontWeight.w800, color: Couleurs.rouge),
             ),
-            subtitle: const Text('Étoiles, défis et surnom de cet appareil'),
+            subtitle: const Text('Étoiles, défis, révisions et surnom de l\'enfant qui joue'),
             onTap: () => _effacer(context),
           ),
         ),
@@ -359,7 +421,7 @@ class Parents extends StatelessWidget {
   static final politique = [
     (
       'Ce que l\'application garde',
-      'Les étoiles, les défis du jour, les réglages et le surnom choisi restent sur ce téléphone. Rien n\'est envoyé : il n\'y a ni compte, ni serveur, ni nuage.',
+      'Les étoiles, les défis du jour, les questions à revoir, le temps passé, les réglages et les surnoms choisis restent sur ce téléphone. Rien n\'est envoyé : il n\'y a ni compte, ni serveur, ni nuage.',
     ),
     (
       'Ce que l\'application n\'utilise pas',

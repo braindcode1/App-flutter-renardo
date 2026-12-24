@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.6.0+8
+version: 1.8.0+10
 
 environment:
   sdk: ^3.10.0
@@ -13,7 +13,10 @@ dependencies:
     sdk: flutter
   flutter_local_notifications: ^23.2.0
   flutter_timezone: ^5.1.1
+  image: ^4.14.0
   path_provider: ^2.1.5
+  pdf: ^3.14.0
+  printing: ^6.0.0
   shared_preferences: ^2.5.3
   timezone: ^0.11.2
   video_player: ^2.14.1
@@ -40,11 +43,31 @@ flutter:
     - assets/3d/objets-anim/
     - assets/3d/carte/
     - assets/3d/circuit/
+    - assets/3d/aventure/
     - assets/jeux/
     - assets/jeux/images/
     - assets/jeux/affiches/
+    - assets/jeux/aventure/
+    - assets/jeux/aventure/mat/
+    - assets/jeux/icones/
+    - assets/jeux/ecrans/
     - assets/voix/
+    - assets/voix/contes/
     - assets/musique/
+    - assets/musique/aventure/
+    - assets/sons/
+    - assets/cartes/
+    - assets/monde/
+    - assets/kits/
+    - assets/drapeaux/
+    - assets/musique/instruments/
+    - assets/musique/qui-joue/
+    - assets/musique/boucles/
+    - assets/musique/karaoke/
+    - assets/musique/effets/
+    - assets/musique/histoires/
+    - assets/musique/ambiances/ambiance-scene.mp3
+    - assets/musique/ambiances/ambiance-monde.mp3
     - assets/images/histoire/
     - assets/images/anglais/
     - assets/images/francais/
@@ -56,6 +79,7 @@ flutter:
     - assets/images/emc/
     - assets/images/art/
     - assets/images/techno/
+    - assets/images/musique/
     - assets/images/contes/
     - assets/images/cuisine/
     - assets/images/argent/
@@ -66,6 +90,9 @@ flutter:
     - assets/images/sport/
     - assets/images/geographie/
   fonts:
+    - family: Musique
+      fonts:
+        - asset: assets/fonts/Musique.ttf
     - family: Baloo2
       fonts:
         - asset: assets/fonts/Baloo2-600.ttf

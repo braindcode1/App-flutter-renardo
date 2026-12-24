@@ -1,0 +1,218 @@
+{
+ "num": 417,
+ "titre": "a ou à ? et ou est ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 417",
+   "texte": "Bonjour ! Deux mots jumeaux à l'oreille, mais pas dans le cahier : ouvre l'œil ! C'est parti !",
+   "image": "assets/images/francais/cours-417.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "a ou à ? et ou est ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · a, le verbe avoir",
+   "texte": "Si je peux dire avait, j'écris a sans accent. Léo a un vélo. Léo avait un vélo : ça marche !",
+   "image": "lecon-417-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avait",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avait",
+     "texte": "a = avait",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "vélo",
+     "texte": "Léo a un vélo.",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · à, avec un accent",
+   "texte": "Le mot à, avec un accent, ne change jamais : il va à l'école. Ici, on ne peut pas dire avait.",
+   "image": "lecon-417-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'école",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'école",
+     "texte": "Il va à l'école.",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · est, le verbe être",
+   "texte": "Si je peux dire était, j'écris est, le verbe être. Le chat est noir. Le chat était noir : ça marche !",
+   "image": "lecon-417-chatnoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "était",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "était",
+     "texte": "est = était",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "noir",
+     "texte": "Le chat est noir.",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · et, pour ajouter",
+   "texte": "Et le petit mot et, e, t ? Il sert à ajouter : une pomme et une poire. Je peux dire : et puis.",
+   "image": "lecon-417-fruits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puis",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "puis",
+     "texte": "et = et puis",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "poire",
+     "texte": "une pomme et une poire",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "J'essaie",
+   "texte": "Sinon, je réfléchis encore !",
+   "image": "assets/images/francais/cours-417.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réfléchis",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réfléchis",
+     "texte": "Je réfléchis",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : j'essaie avait, j'essaie était, j'essaie et puis. Et celui qui marche me donne la bonne écriture. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-417-velo",
+       "texte": "a",
+       "detail": "avait",
+       "au": "avait"
+      },
+      {
+       "image": "lecon-417-chatnoir",
+       "texte": "est",
+       "detail": "était",
+       "au": "était"
+      },
+      {
+       "image": "lecon-417-fruits",
+       "texte": "et",
+       "detail": "et puis",
+       "au": "puis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

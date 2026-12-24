@@ -1,0 +1,208 @@
+{
+ "num": 491,
+ "titre": "Madrid, México, Buenos Aires",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 491",
+   "texte": "Bonjour ! Tres ciudades, tres plazas : prépare ton passeport imaginaire ! C'est parti !",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Madrid, México, Buenos Aires"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Madrid",
+   "texte": "Madrid está en España. C'est la capitale de l'Espagne. On s'y promène sur la Plaza Mayor et dans le grand parc du Retiro.",
+   "image": "lecon-491-madrid",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mayor",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Mayor",
+     "y": 0.78,
+     "liste": [
+      [
+       "Plaza Mayor",
+       "Mayor"
+      ],
+      [
+       "le parc du Retiro",
+       "Retiro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mexico",
+   "texte": "Ciudad de México está en México. C'est la capitale du Mexique. Sa place immense s'appelle le Zócalo.",
+   "image": "lecon-491-mexico",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Zócalo",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Zócalo",
+     "texte": "La place : el Zócalo",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Buenos Aires",
+   "texte": "Buenos Aires está en Argentina. C'est la capitale de l'Argentine. On y voit la Casa Rosada, la maison rose.",
+   "image": "lecon-491-buenosaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Rosada",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Rosada",
+     "texte": "La Casa Rosada, la maison rose",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une langue",
+   "texte": "On y parle espagnol !",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "espagnol",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "espagnol",
+     "texte": "On y parle espagnol",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Décrire une ville",
+   "texte": "[curious] Es una ciudad grande : c'est une grande ville. Está en Argentina : elle est en Argentine. Es dit comment c'est, está dit où c'est.",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "grande",
+     "y": 0.78,
+     "liste": [
+      [
+       "es : comment c'est",
+       "grande"
+      ],
+      [
+       "está : où c'est",
+       "está"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Madrid, Ciudad de México, Buenos Aires : trois capitales, une langue ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-491-madrid",
+       "texte": "Madrid",
+       "detail": "España",
+       "au": "Madrid"
+      },
+      {
+       "image": "lecon-491-mexico",
+       "texte": "México",
+       "detail": "el Zócalo",
+       "au": "México"
+      },
+      {
+       "image": "lecon-491-buenosaires",
+       "texte": "Buenos Aires",
+       "detail": "Argentina",
+       "au": "Buenos"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

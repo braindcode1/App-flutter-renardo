@@ -1,0 +1,200 @@
+{
+ "num": 463,
+ "titre": "Multiplier deux décimaux",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 463",
+   "texte": "Bonjour ! Un rectangle de 1,2 sur 0,3 : je compte les petites cases et je trouve 0,36 ! C'est parti !",
+   "image": "lecon-463-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.37,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.98,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Multiplier deux décimaux"
+    },
+    {
+     "type": "badge",
+     "au": 5.65,
+     "texte": "36 petites cases",
+     "x": 0.327,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "En centimètres",
+   "texte": "Un rectangle mesure 1,2 dm sur 0,3 dm. En centimètres, c'est 12 cm sur 3 cm : 12 × 3 = 36 petits carrés de 1 cm².",
+   "image": "lecon-463-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.29,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 10.32,
+     "texte": "36 petits carrés de 1 cm²",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-463-2-suite",
+    "au": 6.12
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des centièmes",
+   "texte": "Or 100 cm² font 1 dm², donc l'aire est de 36 centièmes : 1,2 × 0,3 = 0,36.",
+   "image": "lecon-463-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 5.95,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-463-3-suite",
+    "au": 4.5
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2,4 × 1,5",
+   "texte": "Pour calculer 2,4 × 1,5, j'oublie d'abord les virgules : 24 × 15 = 360. Ce sont des centièmes : 360 centièmes = 3,6.",
+   "image": "lecon-463-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.12,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.91,
+     "texte": "360 centièmes = 3,6",
+     "x": 0.297,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-463-4-suite",
+    "au": 4.67
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Surprise !",
+   "texte": "Surprise : multiplier par un nombre plus petit que 1 donne un résultat plus petit.",
+   "image": "lecon-463-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.06,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.82,
+     "texte": "Le résultat est plus petit",
+     "x": 0.253,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Des dixièmes multipliés par des dixièmes donnent des centièmes. Je vérifie toujours avec un ordre de grandeur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-463-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.26,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.78,
+     "texte": "Dixièmes × dixièmes = centièmes",
+     "x": 0.179,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.9
+    },
+    {
+     "type": "badge",
+     "au": 4.9,
+     "texte": "1 × 0,3 = 0,3 : 0,36 est possible",
+     "x": 0.211,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

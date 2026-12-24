@@ -1,0 +1,327 @@
+{
+ "num": 388,
+ "titre": "Les fruits et légumes de saison",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 388",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les fruits et légumes de saison. Tu es prêt ? C'est parti !",
+   "image": "assets/images/cuisine/cours-388.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Fruits et légumes de saison"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chacun sa saison",
+   "texte": "[warmly] Les fruits et les légumes poussent chacun à leur saison, quand il fait assez chaud ou assez frais pour eux.",
+   "image": "assets/images/cuisine/cours-388.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "saison",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "saison",
+     "texte": "Chacun sa saison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "chaud",
+     "texte": "Assez chaud, assez frais",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le printemps",
+   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
+   "image": "lecon-388-printemps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "printemps",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "printemps",
+     "texte": "Le printemps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "radis",
+     "y": 0.78,
+     "liste": [
+      [
+       "Radis",
+       "radis"
+      ],
+      [
+       "Asperges",
+       "asperges"
+      ],
+      [
+       "Fraises",
+       "fraises"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'été",
+   "texte": "[cheerfully] En été, c'est le temps des tomates, des courgettes, des melons et des abricots.",
+   "image": "lecon-388-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "été",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "été",
+     "texte": "L'été",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "tomates",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tomates",
+       "tomates"
+      ],
+      [
+       "Courgettes",
+       "courgettes"
+      ],
+      [
+       "Melons",
+       "melons"
+      ],
+      [
+       "Abricots",
+       "abricots"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'automne",
+   "texte": "En automne, on récolte les pommes, les poires, le raisin et le potiron.",
+   "image": "lecon-388-automne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "récolte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "automne",
+     "texte": "L'automne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "pommes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pommes",
+       "pommes"
+      ],
+      [
+       "Poires",
+       "poires"
+      ],
+      [
+       "Raisin",
+       "raisin"
+      ],
+      [
+       "Potiron",
+       "potiron"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · L'hiver",
+   "texte": "En hiver, on mange des poireaux, des choux, des endives et des clémentines.",
+   "image": "lecon-388-hiver",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hiver",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hiver",
+     "texte": "L'hiver",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "poireaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "Poireaux",
+       "poireaux"
+      ],
+      [
+       "Choux",
+       "choux"
+      ],
+      [
+       "Endives",
+       "endives"
+      ],
+      [
+       "Clémentines",
+       "clémentines"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Pourquoi la saison ?",
+   "texte": "[curious] Un fruit de saison a mûri au soleil, sur sa plante : il est souvent plus savoureux. Il vient aussi souvent de moins loin, donc il fait moins de trajet en camion ou en bateau.",
+   "image": "assets/images/cuisine/cours-388.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savoureux",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savoureux",
+     "texte": "Plus savoureux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Moins de trajet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : au printemps, des radis ; en été, des tomates ; en automne, des pommes ; en hiver, des poireaux. Un fruit de saison est souvent plus savoureux ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-388-printemps",
+       "texte": "Printemps",
+       "detail": "radis, fraises",
+       "au": "printemps"
+      },
+      {
+       "image": "lecon-388-ete",
+       "texte": "Été",
+       "detail": "tomates, melons",
+       "au": "été"
+      },
+      {
+       "image": "lecon-388-automne",
+       "texte": "Automne",
+       "detail": "pommes, potiron",
+       "au": "automne"
+      },
+      {
+       "image": "lecon-388-hiver",
+       "texte": "Hiver",
+       "detail": "poireaux, clémentines",
+       "au": "hiver"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

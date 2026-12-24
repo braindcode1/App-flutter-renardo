@@ -1,0 +1,242 @@
+{
+ "num": 372,
+ "titre": "Les dangers de la cuisine",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 372",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les dangers de la cuisine et les bons gestes pour cuisiner avec un adulte. C'est parti !",
+   "image": "assets/images/securite/cours-372.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les dangers de la cuisine"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Ce qui est chaud",
+   "texte": "[warmly] La cuisine est un endroit génial, mais certaines choses sont très chaudes : les plaques, la porte du four, la bouilloire, l'eau qui bout.",
+   "image": "lecon-372-choses-chaudes",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaudes",
+     "texte": "Très chaud !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "plaques",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les plaques",
+       "plaques"
+      ],
+      [
+       "Le four",
+       "four"
+      ],
+      [
+       "La bouilloire",
+       "bouilloire"
+      ],
+      [
+       "L'eau qui bout",
+       "l'eau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Même éteinte",
+   "texte": "[softly] Une plaque peut rester chaude même éteinte.",
+   "image": "assets/images/securite/cours-372.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éteinte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éteinte",
+     "texte": "Chaude même éteinte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les casseroles",
+   "texte": "[curious] Le bon réflexe : tourner la queue des casseroles vers l'intérieur, pour que personne ne l'accroche.",
+   "image": "lecon-372-queue-casserole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réflexe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'intérieur",
+     "texte": "Queue vers l'intérieur",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Avec un adulte",
+   "texte": "[warmly] Le couteau, le four et le feu, c'est toujours avec un adulte. Pour sortir un plat du four, l'adulte met des maniques.",
+   "image": "lecon-372-maniques",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours avec un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "maniques",
+     "texte": "Des maniques",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Si je me brûle",
+   "texte": "[softly] Si tu te brûles un peu, préviens tout de suite un adulte. Passe la peau sous l'eau fraîche du robinet pendant plusieurs minutes.",
+   "image": "lecon-372-eau-fraiche",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préviens",
+     "texte": "Je préviens un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fraîche",
+     "texte": "Sous l'eau fraîche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Jamais ça !",
+   "texte": "[softly] On ne met jamais de beurre ni de glaçon sur une brûlure.",
+   "image": "lecon-372-eau-fraiche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beurre",
+     "texte": "Ni beurre, ni glaçon",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les plaques et le four sont très chauds, la queue des casseroles va vers l'intérieur, et une brûlure va sous l'eau fraîche. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-372-choses-chaudes",
+       "texte": "Très chaud",
+       "detail": "plaques, four, bouilloire",
+       "au": "plaques"
+      },
+      {
+       "image": "lecon-372-queue-casserole",
+       "texte": "Les casseroles",
+       "detail": "queue vers l'intérieur",
+       "au": "queue"
+      },
+      {
+       "image": "lecon-372-eau-fraiche",
+       "texte": "Une brûlure",
+       "detail": "sous l'eau fraîche",
+       "au": "brûlure"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
