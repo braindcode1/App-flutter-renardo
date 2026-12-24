@@ -1,0 +1,114 @@
+{
+ "num": 683,
+ "titre": "Je me présente en portugais",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-683.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 683",
+   "texte": "Chamo-me… Tenho onze anos… Et toi, tu viens d'où ?",
+   "image": "assets/images/langues/cours-683.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me présente en portugais"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Chamo-me",
+     "texte": "Chamo-me… : je m'appelle",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.55
+    },
+    {
+     "type": "badge",
+     "au": 2.75,
+     "mot": "Tenho",
+     "texte": "Tenho onze anos : j'ai onze ans",
+     "x": 0.166,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Chamo-me : je m'appelle.",
+   "image": "assets/images/langues/cours-683.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.3,
+     "mot": "Chamo-me",
+     "texte": "Chamo-me…",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Deux verbes être",
+   "texte": "Le portugais a deux verbes être : un pour ce qui dure, et un pour ce qui passe.",
+   "image": "assets/images/langues/cours-681.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.64,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.345,
+     "mot": "dure",
+     "texte": "Ser : ce qui dure",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.245
+    },
+    {
+     "type": "badge",
+     "au": 3.445,
+     "mot": "passe",
+     "texte": "Estar : ce qui passe",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.14
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "num": 659,
+ "titre": "Voyager en respectant les autres",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-659.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 659",
+   "texte": "Passeport, chapeau… et surtout, une grande provision de curiosité !",
+   "image": "assets/images/cultures/cours-659.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Voyager en respectant les autres"
+    },
+    {
+     "type": "badge",
+     "au": 3.28,
+     "mot": "curiosité",
+     "texte": "Une provision de curiosité",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le bon voyageur",
+   "texte": "Un bon voyageur dit bonjour, demande avant de photographier et ne laisse aucun déchet.",
+   "image": "assets/images/cultures/cours-659.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.77,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Bonjour !",
+       1.31
+      ],
+      [
+       "Je demande",
+       2.19
+      ],
+      [
+       "Zéro déchet",
+       4.51
+      ]
+     ],
+     "au": 1.31
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Voyager autrement",
+   "texte": "Et l'on peut voyager loin… avec un livre !",
+   "image": "assets/images/cultures/cours-664.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.385,
+     "mot": "livre",
+     "texte": "Loin… avec un livre !",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.09
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "num": 637,
+ "titre": "Au parc, au bus, à la piscine",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-637.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 637",
+   "texte": "Ce banc est à toi… et à tout le monde. Alors, on fait comment ?",
+   "image": "assets/images/cultures/cours-637.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Au parc, au bus, à la piscine"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "toi",
+     "texte": "À toi et à tout le monde",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des lieux pour tous",
+   "texte": "Le parc, le bus, la piscine sont à nous tous.",
+   "image": "assets/images/cultures/cours-637.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le parc",
+       0.38
+      ],
+      [
+       "Le bus",
+       1.02
+      ],
+      [
+       "La piscine",
+       1.66
+      ]
+     ],
+     "au": 0.38
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je fais attention",
+   "texte": "J'en prends soin, j'attends mon tour et je pense aux autres.",
+   "image": "assets/images/cultures/cours-632.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.23,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "J'en prends soin",
+       0.63
+      ],
+      [
+       "J'attends mon tour",
+       1.79
+      ],
+      [
+       "Je pense aux autres",
+       2.83
+      ]
+     ],
+     "au": 0.63
+    },
+    {
+     "type": "confettis",
+     "au": 2.73
+    }
+   ]
+  }
+ ]
+}

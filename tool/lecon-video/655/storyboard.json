@@ -1,0 +1,108 @@
+{
+ "num": 655,
+ "titre": "Des droits pour tous les humains",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-655.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 655",
+   "texte": "Après la guerre, des pays ont écrit une promesse pour le monde entier.",
+   "image": "assets/images/cultures/cours-655.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Des droits pour tous les humains"
+    },
+    {
+     "type": "badge",
+     "au": 2.03,
+     "mot": "promesse",
+     "texte": "Une promesse pour le monde",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La promesse de 1948",
+   "texte": "En 1948, des pays ont écrit une promesse : tous les êtres humains naissent libres et égaux.",
+   "image": "assets/images/cultures/cours-633.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.41,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.395,
+     "mot": "1948",
+     "texte": "1948",
+     "x": 0.431,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 4.705
+    },
+    {
+     "type": "badge",
+     "au": 4.905,
+     "mot": "libres",
+     "texte": "Libres et égaux",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Encore aujourd'hui",
+   "texte": "Ce texte nous sert encore de repère.",
+   "image": "assets/images/cultures/cours-655.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.07,
+     "mot": "repère",
+     "texte": "Un repère pour nous",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.77
+    }
+   ]
+  }
+ ]
+}

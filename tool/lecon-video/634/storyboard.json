@@ -1,0 +1,114 @@
+{
+ "num": 634,
+ "titre": "Pareils et différents",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-634.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 634",
+   "texte": "Ici on mange avec une fourchette, là avec des baguettes. Et on rit pareil !",
+   "image": "assets/images/cultures/cours-634.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Pareils et différents"
+    },
+    {
+     "type": "badge",
+     "au": 2.64,
+     "mot": "baguettes",
+     "texte": "Fourchette ou baguettes ?",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Différents",
+   "texte": "On ne mange pas, on ne s'habille pas partout pareil.",
+   "image": "assets/images/cultures/cours-645.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.395,
+     "mot": "mange",
+     "texte": "Manger",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.095
+    },
+    {
+     "type": "badge",
+     "au": 1.295,
+     "mot": "s'habille",
+     "texte": "S'habiller",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Et pareils !",
+   "texte": "Mais tous les enfants jouent, rient et ont besoin d'être aimés.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.14,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Jouer",
+       1.165
+      ],
+      [
+       "Rire",
+       1.765
+      ],
+      [
+       "Être aimé",
+       2.805
+      ]
+     ],
+     "au": 1.165
+    },
+    {
+     "type": "confettis",
+     "au": 2.64
+    }
+   ]
+  }
+ ]
+}

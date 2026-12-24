@@ -1,0 +1,114 @@
+{
+ "num": 687,
+ "titre": "Lire l'italien sans se tromper",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-687.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 687",
+   "texte": "Gnocchi, ciao, chiave : trois pièges, trois clés !",
+   "image": "assets/images/langues/cours-687.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Lire l'italien sans se tromper"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Gnocchi",
+       1.85
+      ],
+      [
+       "Ciao",
+       1.9700000000000002
+      ],
+      [
+       "Chiave",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C devant i",
+   "texte": "En italien, c devant i se dit tch : ciao.",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.475,
+     "mot": "ciao",
+     "texte": "Ciao : on dit « tch »",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Avec un h, et gn",
+   "texte": "Avec un h, il se dit k : chiave. Et gn se dit comme dans montagne.",
+   "image": "assets/images/langues/cours-687.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 4.67,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.337,
+     "mot": "chiave",
+     "texte": "Chiave, la clé : on dit « k »",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.27
+    },
+    {
+     "type": "badge",
+     "au": 4.47,
+     "mot": "montagne",
+     "texte": "Gnocchi : comme montagne",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 5.17
+    }
+   ]
+  }
+ ]
+}

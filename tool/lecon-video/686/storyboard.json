@@ -1,0 +1,118 @@
+{
+ "num": 686,
+ "titre": "Ma famille en italien",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-686.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 686",
+   "texte": "Mamma mia ! Toute la famille est à table !",
+   "image": "assets/images/langues/cours-686.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en italien"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Mamma",
+     "texte": "Mamma mia !",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La famille",
+   "texte": "Mamma, papà, nonno, nonna : la famille en italien.",
+   "image": "assets/images/langues/cours-686.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Mamma",
+       0.208
+      ],
+      [
+       "Papà",
+       0.755
+      ],
+      [
+       "Nonno",
+       1.435
+      ],
+      [
+       "Nonna",
+       1.915
+      ]
+     ],
+     "au": 0.208
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "O ou A ?",
+   "texte": "Souvent, le masculin finit par o et le féminin finit par a.",
+   "image": "assets/images/langues/cours-688.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.86,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.89,
+     "mot": "masculin",
+     "texte": "Nonno : masculin en -o",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.37
+    },
+    {
+     "type": "badge",
+     "au": 2.57,
+     "mot": "féminin",
+     "texte": "Nonna : féminin en -a",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.36
+    }
+   ]
+  }
+ ]
+}

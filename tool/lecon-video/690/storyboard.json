@@ -1,0 +1,104 @@
+{
+ "num": 690,
+ "titre": "Hallo ! Bonjour en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-690.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 690",
+   "texte": "Hallo ! Ça ressemble à « allô », mais sans téléphone !",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Hallo ! Bonjour en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Hallo",
+     "texte": "Hallo !",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour",
+   "texte": "En allemand, bonjour se dit hallo, en soufflant le h.",
+   "image": "assets/images/langues/cours-694.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.29,
+     "mot": "soufflant",
+     "texte": "Hallo : on souffle le h",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci et salut",
+   "texte": "Merci se dit dannkeu, et salut, en partant, se dit tchuss !",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.52,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.215,
+     "mot": "danke",
+     "texte": "Danke : merci",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.125
+    },
+    {
+     "type": "badge",
+     "au": 3.325,
+     "mot": "tschüss",
+     "texte": "Tschüss : salut !",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.03
+    }
+   ]
+  }
+ ]
+}

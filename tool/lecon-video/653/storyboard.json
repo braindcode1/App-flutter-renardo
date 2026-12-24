@@ -1,0 +1,129 @@
+{
+ "num": 653,
+ "titre": "Les mots voyageurs",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-653.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 653",
+   "texte": "Tu parles arabe, italien et allemand sans le savoir. Si, si !",
+   "image": "assets/images/cultures/cours-653.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les mots voyageurs"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Arabe",
+       1.85
+      ],
+      [
+       "Italien",
+       1.9700000000000002
+      ],
+      [
+       "Allemand",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "D'où viennent ces mots ?",
+   "texte": "Sucre vient de l'arabe, piano de l'italien, thé du chinois.",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.235,
+     "mot": "Sucre",
+     "texte": "Sucre : de l'arabe",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.25
+    },
+    {
+     "type": "badge",
+     "au": 1.45,
+     "mot": "piano",
+     "texte": "Piano : de l'italien",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.35
+    },
+    {
+     "type": "badge",
+     "au": 2.55,
+     "mot": "thé",
+     "texte": "Thé : du chinois",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-666.webp",
+    "au": 2.955,
+    "mot": "thé"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots voyageurs",
+   "texte": "Notre langue est pleine de mots voyageurs !",
+   "image": "assets/images/cultures/cours-653.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.025,
+     "mot": "pleine",
+     "texte": "Notre langue en est pleine",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.8
+    }
+   ]
+  }
+ ]
+}

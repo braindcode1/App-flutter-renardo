@@ -1,0 +1,113 @@
+{
+ "num": 641,
+ "titre": "Les écritures du monde",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-641.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 641",
+   "texte": "Ici on écrit de droite à gauche, là un seul dessin fait tout un mot !",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les écritures du monde"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "droite",
+     "texte": "De droite à gauche",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Plusieurs façons d'écrire",
+   "texte": "On peut écrire de gauche à droite, de droite à gauche, avec des lettres, des caractères ou des points.",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.96,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Lettres",
+       3.5
+      ],
+      [
+       "Caractères",
+       4.02
+      ],
+      [
+       "Points",
+       4.98
+      ]
+     ],
+     "au": 3.5
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-675.webp",
+    "au": 3.5,
+    "mot": "lettres"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garder les paroles",
+   "texte": "Chaque écriture garde des paroles.",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.27,
+     "mot": "Chaque",
+     "texte": "Chaque écriture compte",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.65
+    }
+   ]
+  }
+ ]
+}

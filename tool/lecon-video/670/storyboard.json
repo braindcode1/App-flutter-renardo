@@ -1,0 +1,124 @@
+{
+ "num": 670,
+ "titre": "La Chine : fêtes, thé et inventions",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-670.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 670",
+   "texte": "Le papier de ton cahier ? Une idée chinoise vieille de 2 000 ans !",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La Chine : fêtes, thé et inventions"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "papier",
+     "texte": "Le papier, une idée chinoise",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des inventions",
+   "texte": "La Chine a inventé le papier et la boussole.",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.575,
+     "mot": "papier",
+     "texte": "Le papier",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.475
+    },
+    {
+     "type": "badge",
+     "au": 1.675,
+     "mot": "boussole",
+     "texte": "La boussole",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-652.webp",
+    "au": 2.2,
+    "mot": "boussole"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La fête du Printemps",
+   "texte": "À la fête du Printemps, on se réunit, on mange des raviolis et l'on accroche du rouge.",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.66,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "En famille",
+       1.705
+      ],
+      [
+       "Des raviolis",
+       2.865
+      ],
+      [
+       "Du rouge",
+       4.265
+      ]
+     ],
+     "au": 1.705
+    },
+    {
+     "type": "confettis",
+     "au": 4.16
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-668.webp",
+    "au": 2.865,
+    "mot": "raviolis"
+   }
+  }
+ ]
+}

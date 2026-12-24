@@ -1,0 +1,86 @@
+{
+ "num": 707,
+ "titre": "Noël, une fête de lumière",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-707.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 707",
+   "texte": "Ça sent le sapin et le pain d'épices : devine quelle fête arrive !",
+   "image": "assets/images/cultures/cours-707.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Noël, une fête de lumière"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le sapin",
+       1.85
+      ],
+      [
+       "Le pain d'épices",
+       1.9700000000000002
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Noël",
+   "texte": "Noël, c'est une fête chrétienne, et aussi un moment de lumière et de partage pour beaucoup de familles.",
+   "image": "assets/images/cultures/cours-707.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.29,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.37,
+     "mot": "chrétienne",
+     "texte": "Une fête chrétienne",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.81
+    },
+    {
+     "type": "badge",
+     "au": 3.01,
+     "mot": "lumière",
+     "texte": "Lumière et partage",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.79
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "num": 723,
+ "titre": "Mille façons de fêter le Nouvel An",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-723.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 723",
+   "texte": "Bonne année ! Oui, encore. Et ce n'est pas la dernière !",
+   "image": "assets/images/cultures/cours-723.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mille façons de fêter le Nouvel An"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "encore",
+     "texte": "Encore une bonne année !",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mille dates",
+   "texte": "Yennayer, Norouz, Songkran, Enkutatash : la nouvelle année a mille dates, mais partout on espère et on recommence.",
+   "image": "assets/images/cultures/cours-723.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 6.58,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Yennayer",
+       0.22
+      ],
+      [
+       "Norouz",
+       1.14
+      ],
+      [
+       "Songkran",
+       1.74
+      ],
+      [
+       "Enkutatash",
+       2.46
+      ]
+     ],
+     "au": 0.22,
+     "fin": 6.14
+    },
+    {
+     "type": "badge",
+     "au": 6.34,
+     "mot": "espère",
+     "texte": "On espère, on recommence",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 7.08
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-708.webp",
+    "au": 4.82,
+    "mot": "dates"
+   }
+  }
+ ]
+}

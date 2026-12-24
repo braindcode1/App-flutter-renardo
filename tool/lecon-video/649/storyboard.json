@@ -1,0 +1,128 @@
+{
+ "num": 649,
+ "titre": "La politesse change selon les pays",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-649.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 649",
+   "texte": "Au Japon on s'incline, ici on se serre la main. Qui a raison ? Les deux !",
+   "image": "assets/images/cultures/cours-649.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La politesse change selon les pays"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "s'incline",
+     "texte": "Japon : on s'incline",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.55
+    },
+    {
+     "type": "badge",
+     "au": 2.75,
+     "mot": "serre",
+     "texte": "Ici : on se serre la main",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le même respect",
+   "texte": "S'incliner, joindre les mains, se serrer la main : les gestes changent, le respect reste.",
+   "image": "assets/images/langues/cours-696.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "S'incliner",
+       0.253
+      ],
+      [
+       "Mains jointes",
+       1.12
+      ],
+      [
+       "Serrer la main",
+       2.2
+      ]
+     ],
+     "au": 0.253,
+     "fin": 4.01
+    },
+    {
+     "type": "badge",
+     "au": 4.21,
+     "mot": "respect",
+     "texte": "Le respect reste",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En voyage",
+   "texte": "Ailleurs, j'observe et je demande.",
+   "image": "assets/images/cultures/cours-659.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.97,
+     "mot": "j'observe",
+     "texte": "J'observe et je demande",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.03
+    }
+   ]
+  }
+ ]
+}

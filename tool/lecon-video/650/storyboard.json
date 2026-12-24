@@ -1,0 +1,104 @@
+{
+ "num": 650,
+ "titre": "Les idées toutes faites",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-650.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 650",
+   "texte": "« Ils sont tous comme ça ! » Tous ? Vraiment ? Menons l'enquête.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les idées toutes faites"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Tous",
+     "texte": "Tous ? Vraiment ?",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Attention au mot « tous »",
+   "texte": "Attention au mot « tous » ! Une idée toute faite enferme les gens.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.805,
+     "mot": "enferme",
+     "texte": "Une idée toute faite enferme",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je mène l'enquête",
+   "texte": "Moi, je rencontre, je vérifie et je peux changer d'avis.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.3,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Je rencontre",
+       0.76
+      ],
+      [
+       "Je vérifie",
+       1.64
+      ],
+      [
+       "Je change d'avis",
+       2.76
+      ]
+     ],
+     "au": 0.76
+    },
+    {
+     "type": "confettis",
+     "au": 2.8
+    }
+   ]
+  }
+ ]
+}

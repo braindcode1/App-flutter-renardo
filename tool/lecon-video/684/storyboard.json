@@ -1,0 +1,114 @@
+{
+ "num": 684,
+ "titre": "Ciao ! Bonjour en italien",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-684.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 684",
+   "texte": "Ciao, ciao ! Un mot pour arriver, le même pour repartir !",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ciao ! Bonjour en italien"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Ciao",
+     "texte": "Ciao ! Bonjour et salut",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour et merci",
+   "texte": "En italien, ciao se dit pour arriver et pour repartir. Merci se dit gratsié.",
+   "image": "assets/images/langues/cours-688.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.23,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.758,
+     "mot": "ciao",
+     "texte": "Ciao : bonjour et salut",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.375
+    },
+    {
+     "type": "badge",
+     "au": 4.575,
+     "mot": "grazie",
+     "texte": "Grazie : merci",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots connus",
+   "texte": "Et tu connais déjà pizza et piano !",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Pizza",
+       1.07
+      ],
+      [
+       "Piano",
+       1.71
+      ]
+     ],
+     "au": 1.07
+    },
+    {
+     "type": "confettis",
+     "au": 1.77
+    }
+   ]
+  }
+ ]
+}

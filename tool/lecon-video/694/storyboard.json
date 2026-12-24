@@ -1,0 +1,108 @@
+{
+ "num": 694,
+ "titre": "Les pays où l'on parle allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-694.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 694",
+   "texte": "Des Alpes à la mer du Nord, une langue passe les frontières !",
+   "image": "assets/images/langues/cours-694.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les pays où l'on parle allemand"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Alpes",
+     "texte": "Des Alpes à la mer du Nord",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Six pays",
+   "texte": "On parle allemand en Allemagne, en Autriche, en Suisse et dans trois autres pays.",
+   "image": "assets/images/langues/cours-694.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 2.48,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Allemagne",
+       1.265
+      ],
+      [
+       "Autriche",
+       1.985
+      ],
+      [
+       "Suisse",
+       2.785
+      ],
+      [
+       "+ 3 autres",
+       3.505
+      ]
+     ],
+     "au": 1.265
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Berlin",
+   "texte": "Le mur de Berlin est tombé en 1989.",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 1.91,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.705,
+     "mot": "1989",
+     "texte": "1989 : le mur tombe",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  }
+ ]
+}

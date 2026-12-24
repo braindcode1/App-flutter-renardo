@@ -1,0 +1,118 @@
+{
+ "num": 725,
+ "titre": "Les fêtes des récoltes",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-725.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 725",
+   "texte": "Du riz, du maïs, du raisin : la terre a bien travaillé, et nous aussi !",
+   "image": "assets/images/cultures/cours-725.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les fêtes des récoltes"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Riz",
+       1.85
+      ],
+      [
+       "Maïs",
+       1.9700000000000002
+      ],
+      [
+       "Raisin",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La récolte",
+   "texte": "Riz, maïs, raisin ou ignames : partout, on fête la récolte.",
+   "image": "assets/images/cultures/cours-725.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Riz",
+       0.275
+      ],
+      [
+       "Maïs",
+       0.755
+      ],
+      [
+       "Raisin",
+       1.275
+      ],
+      [
+       "Ignames",
+       1.755
+      ]
+     ],
+     "au": 0.275
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci, la terre !",
+   "texte": "Dire merci à la terre, c'est aussi ne pas gaspiller.",
+   "image": "assets/images/cultures/cours-645.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 1.88,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.68,
+     "mot": "gaspiller",
+     "texte": "Ne pas gaspiller",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.38
+    }
+   ]
+  }
+ ]
+}

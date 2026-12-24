@@ -1,0 +1,134 @@
+{
+ "num": 691,
+ "titre": "Compter jusqu'à dix en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-691.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 691",
+   "texte": "Eins, zwei, drei… le train va partir, compte les wagons !",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Compter jusqu'à dix en allemand"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Eins",
+       1.85
+      ],
+      [
+       "Zwei",
+       1.9700000000000002
+      ],
+      [
+       "Drei",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Aïnss, tsvaï, draï : un, deux, trois en allemand !",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.307,
+     "mot": "Eins",
+     "texte": "Eins : un",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.007
+    },
+    {
+     "type": "badge",
+     "au": 1.207,
+     "mot": "zwei",
+     "texte": "Zwei : deux",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.907
+    },
+    {
+     "type": "badge",
+     "au": 2.107,
+     "mot": "drei",
+     "texte": "Drei : trois",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Deux sons à retenir",
+   "texte": "La lettre z se dit tss, et vier, quatre, se dit fir.",
+   "image": "assets/images/langues/cours-694.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.88,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.725,
+     "mot": "z",
+     "texte": "Z se dit « ts »",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.365
+    },
+    {
+     "type": "badge",
+     "au": 2.565,
+     "mot": "vier",
+     "texte": "Vier : on dit « fir »",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.38
+    }
+   ]
+  }
+ ]
+}

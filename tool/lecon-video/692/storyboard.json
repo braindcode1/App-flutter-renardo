@@ -1,0 +1,124 @@
+{
+ "num": 692,
+ "titre": "Ma famille en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-692.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 692",
+   "texte": "Oma, Opa ! Deux petits mots tout ronds, à trouver dans l'arbre !",
+   "image": "assets/images/langues/cours-692.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Opa",
+     "texte": "Oma et Opa",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mère et père",
+   "texte": "Mouteur, la mère. Fateur, le père.",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.075,
+     "mot": "mère",
+     "texte": "Mutter : la mère",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.975
+    },
+    {
+     "type": "badge",
+     "au": 2.175,
+     "mot": "père",
+     "texte": "Vater : le père",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mamie et papi",
+   "texte": "Et pour mamie et papi : Oma et Opa. En allemand, tous les noms ont une majuscule.",
+   "image": "assets/images/langues/cours-692.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 4.41,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.687,
+     "mot": "Oma",
+     "texte": "Oma : mamie",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.387
+    },
+    {
+     "type": "badge",
+     "au": 2.587,
+     "mot": "Opa",
+     "texte": "Opa : papi",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.01
+    },
+    {
+     "type": "badge",
+     "au": 4.21,
+     "mot": "majuscule",
+     "texte": "Une majuscule à chaque nom",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": 4.91
+    }
+   ]
+  }
+ ]
+}

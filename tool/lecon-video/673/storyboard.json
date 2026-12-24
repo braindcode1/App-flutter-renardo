@@ -1,0 +1,134 @@
+{
+ "num": 673,
+ "titre": "Compter jusqu'à dix en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-673.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 673",
+   "texte": "Wâhid, ithnân, thalâtha… et nos chiffres dans tout ça ? Une surprise !",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Compter jusqu'à dix en arabe"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Wâhid",
+       1.85
+      ],
+      [
+       "Ithnân",
+       1.9700000000000002
+      ],
+      [
+       "Thalâtha",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Ouahid, ithnane, thalatha : un, deux, trois en arabe.",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.255,
+     "mot": "Wâhid",
+     "texte": "Wâhid : un",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 0.955
+    },
+    {
+     "type": "badge",
+     "au": 1.155,
+     "mot": "ithnân",
+     "texte": "Ithnân : deux",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.855
+    },
+    {
+     "type": "badge",
+     "au": 2.055,
+     "mot": "thalâtha",
+     "texte": "Thalâtha : trois",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des chiffres voyageurs",
+   "texte": "Nos chiffres sont nés en Inde, et les savants arabes les ont fait voyager.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.77,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.205,
+     "mot": "Inde",
+     "texte": "Nés en Inde",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.905
+    },
+    {
+     "type": "badge",
+     "au": 2.105,
+     "mot": "savants",
+     "texte": "Portés par les savants arabes",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.27
+    }
+   ]
+  }
+ ]
+}

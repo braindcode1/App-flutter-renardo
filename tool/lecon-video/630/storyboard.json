@@ -1,0 +1,108 @@
+{
+ "num": 630,
+ "titre": "Ma famille, ta famille",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-630.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 630",
+   "texte": "Grande, petite, réunie ou en deux maisons : viens voir les familles !",
+   "image": "assets/images/cultures/cours-630.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille, ta famille"
+    },
+    {
+     "type": "badge",
+     "au": 2.24,
+     "mot": "maisons",
+     "texte": "Une maison par famille",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Toutes différentes",
+   "texte": "Toutes les familles sont différentes. Ce qui compte, c'est de prendre soin les uns des autres.",
+   "image": "assets/images/cultures/cours-660.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.58,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.135,
+     "mot": "différentes",
+     "texte": "Aucune ne ressemble à l'autre",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 3.185
+    },
+    {
+     "type": "badge",
+     "au": 3.385,
+     "mot": "soin",
+     "texte": "Prendre soin des autres",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le respect",
+   "texte": "On ne se moque jamais d'une famille.",
+   "image": "assets/images/cultures/cours-630.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.53,
+     "mot": "moque",
+     "texte": "On ne se moque jamais",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.36
+    }
+   ]
+  }
+ ]
+}

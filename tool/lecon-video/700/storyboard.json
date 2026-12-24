@@ -1,0 +1,104 @@
+{
+ "num": 700,
+ "titre": "L'Inde : un pays, beaucoup de langues",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-700.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 700",
+   "texte": "« Tu parles indien ? » Ouvre l'oreille : quelle langue, au juste ?",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'Inde : un pays, beaucoup de langues"
+    },
+    {
+     "type": "badge",
+     "au": 2.235,
+     "mot": "langue",
+     "texte": "Quelle langue, au juste ?",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une idée fausse",
+   "texte": "Parler indien ? Cette langue n'existe pas !",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.4,
+     "mot": "n'existe",
+     "texte": "« L'indien » n'existe pas",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Beaucoup de langues",
+   "texte": "En Inde, on parle hindi, bengali, tamoul, et beaucoup d'autres langues.",
+   "image": "assets/images/langues/cours-696.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.39,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Hindi",
+       1.205
+      ],
+      [
+       "Bengali",
+       1.845
+      ],
+      [
+       "Tamoul",
+       2.605
+      ]
+     ],
+     "au": 1.205
+    },
+    {
+     "type": "confettis",
+     "au": 3.89
+    }
+   ]
+  }
+ ]
+}

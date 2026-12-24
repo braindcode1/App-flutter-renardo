@@ -1,0 +1,112 @@
+{
+ "num": 636,
+ "titre": "Mon arbre généalogique",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-636.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 636",
+   "texte": "La maman de ta maman, c'est ta grand-mère. Et sa maman à elle ?",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mon arbre généalogique"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "grand-mère",
+     "texte": "Ta grand-mère",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Toute ma famille",
+   "texte": "L'arbre généalogique montre ma famille : mes parents, mes grands-parents, mes oncles, mes tantes, mes cousins.",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.49,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Parents",
+       2.855
+      ],
+      [
+       "Grands-parents",
+       3.575
+      ],
+      [
+       "Oncles et tantes",
+       4.535
+      ],
+      [
+       "Cousins",
+       5.815
+      ]
+     ],
+     "au": 2.855
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les générations",
+   "texte": "Chaque étage est une génération.",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.505,
+     "mot": "étage",
+     "texte": "Un étage = une génération",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.44
+    }
+   ]
+  }
+ ]
+}

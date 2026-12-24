@@ -1,0 +1,100 @@
+{
+ "num": 702,
+ "titre": "La fête des mères",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-702.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 702",
+   "texte": "Un collier de pâtes ? C'est un vrai trésor quand il vient du cœur !",
+   "image": "assets/images/cultures/cours-702.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La fête des mères"
+    },
+    {
+     "type": "badge",
+     "au": 2.0,
+     "mot": "trésor",
+     "texte": "Un trésor du cœur",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Dire merci",
+   "texte": "La fête des mères sert à dire merci à une personne qui prend soin de nous.",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.405,
+     "mot": "soin",
+     "texte": "Celle ou celui qui prend soin de nous",
+     "x": 0.107,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un petit geste",
+   "texte": "Un dessin et un mot gentil suffisent.",
+   "image": "assets/images/cultures/cours-702.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Un dessin",
+       0.475
+      ],
+      [
+       "Un mot gentil",
+       1.035
+      ]
+     ],
+     "au": 0.475
+    },
+    {
+     "type": "confettis",
+     "au": 1.71
+    }
+   ]
+  }
+ ]
+}

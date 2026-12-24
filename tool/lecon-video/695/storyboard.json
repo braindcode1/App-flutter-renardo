@@ -1,0 +1,94 @@
+{
+ "num": 695,
+ "titre": "Je me présente en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-695.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 695",
+   "texte": "Ich heiße… Und du ? À toi de te présenter !",
+   "image": "assets/images/langues/cours-695.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me présente en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "heiße",
+     "texte": "Ich heiße… : je m'appelle",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Ich haïsseu : je m'appelle.",
+   "image": "assets/images/langues/cours-695.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.53,
+     "mot": "heiße",
+     "texte": "Ich heiße…",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "« Je suis onze ans »",
+   "texte": "En allemand, on ne dit pas « j'ai onze ans », mais « je suis onze ans » : ich bine elf yareu alt.",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.21,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.695,
+     "mot": "bin",
+     "texte": "Ich bin elf Jahre alt",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 5.71
+    }
+   ]
+  }
+ ]
+}

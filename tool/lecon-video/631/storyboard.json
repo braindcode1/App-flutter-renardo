@@ -1,0 +1,119 @@
+{
+ "num": 631,
+ "titre": "Des règles à la maison et dans la rue",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-631.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 631",
+   "texte": "Le bonhomme est rouge : on s'arrête ! Mais qui a inventé cette règle ?",
+   "image": "assets/images/cultures/cours-631.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Des règles à la maison et dans la rue"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "rouge",
+     "texte": "Rouge : je m'arrête",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À quoi ça sert ?",
+   "texte": "Les règles nous protègent et rendent la vie plus juste.",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.46,
+     "mot": "protègent",
+     "texte": "Elles nous protègent",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.36
+    },
+    {
+     "type": "badge",
+     "au": 1.56,
+     "mot": "juste",
+     "texte": "Plus juste pour tous",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque lieu a ses règles",
+   "texte": "À la maison, dans la rue, chez un ami : chaque lieu a les siennes.",
+   "image": "assets/images/cultures/cours-642.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.88,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "La maison",
+       0.435
+      ],
+      [
+       "La rue",
+       1.235
+      ],
+      [
+       "Chez un ami",
+       1.875
+      ]
+     ],
+     "au": 0.435
+    },
+    {
+     "type": "confettis",
+     "au": 3.38
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-637.webp",
+    "au": 1.875,
+    "mot": "ami"
+   }
+  }
+ ]
+}

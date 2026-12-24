@@ -1,0 +1,95 @@
+{
+ "num": 709,
+ "titre": "L'Épiphanie et la galette",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-709.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 709",
+   "texte": "Attention à tes dents : il y a peut-être une fève !",
+   "image": "assets/images/cultures/cours-709.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'Épiphanie et la galette"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les Rois mages",
+   "texte": "L'Épiphanie rappelle les Rois mages.",
+   "image": "assets/images/cultures/cours-709.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.327,
+     "mot": "L'Épiphanie",
+     "texte": "L'Épiphanie",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La galette",
+   "texte": "On partage une galette, et celui qui trouve la fève porte la couronne.",
+   "image": "assets/images/cultures/cours-709.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.62,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.325,
+     "mot": "fève",
+     "texte": "La fève",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.225
+    },
+    {
+     "type": "badge",
+     "au": 2.425,
+     "mot": "couronne",
+     "texte": "La couronne",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.12
+    }
+   ]
+  }
+ ]
+}

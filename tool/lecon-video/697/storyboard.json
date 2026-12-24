@@ -1,0 +1,124 @@
+{
+ "num": 697,
+ "titre": "Compter jusqu'à dix en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-697.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 697",
+   "texte": "Ek, do, tine… compte les cerfs-volants avec moi !",
+   "image": "assets/images/langues/cours-697.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Compter jusqu'à dix en hindi"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Ek",
+       1.85
+      ],
+      [
+       "Do",
+       1.9700000000000002
+      ],
+      [
+       "Tin",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Èk, do, tine : un, deux, trois en hindi !",
+   "image": "assets/images/langues/cours-697.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.288,
+     "mot": "Ek",
+     "texte": "१  ek : un",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 0.988
+    },
+    {
+     "type": "badge",
+     "au": 1.188,
+     "mot": "do",
+     "texte": "२  do : deux",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.888
+    },
+    {
+     "type": "badge",
+     "au": 2.088,
+     "mot": "tin",
+     "texte": "३  tin : trois",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Nos chiffres",
+   "texte": "Nos chiffres viennent de l'Inde. Ils ont beaucoup voyagé avant d'arriver chez nous.",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.94,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.14,
+     "mot": "l'Inde",
+     "texte": "Ils viennent de l'Inde",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 3.44
+    }
+   ]
+  }
+ ]
+}

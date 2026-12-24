@@ -1,0 +1,104 @@
+{
+ "num": 696,
+ "titre": "Namasté ! Bonjour en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-696.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 696",
+   "texte": "Namasté ! Les mains se joignent, et le sourire arrive !",
+   "image": "assets/images/langues/cours-696.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Namasté ! Bonjour en hindi"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Namasté",
+     "texte": "Namasté !",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour",
+   "texte": "En hindi, bonjour se dit namasté, les mains jointes.",
+   "image": "assets/images/langues/cours-696.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.045,
+     "mot": "namasté",
+     "texte": "नमस्ते  Namasté",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci",
+   "texte": "Et merci se dit dane-ya-vade. L'Inde a beaucoup de langues !",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.42,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.65,
+     "mot": "dhanyavad",
+     "texte": "Dhanyavad (धन्यवाद) : merci",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.02
+    },
+    {
+     "type": "badge",
+     "au": 3.22,
+     "mot": "langues",
+     "texte": "Beaucoup de langues",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.92
+    }
+   ]
+  }
+ ]
+}

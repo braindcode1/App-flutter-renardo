@@ -1,0 +1,114 @@
+{
+ "num": 668,
+ "titre": "Ma famille en chinois",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-668.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 668",
+   "texte": "Grand frère ou petit frère ? En chinois, il y a un mot pour chacun !",
+   "image": "assets/images/langues/cours-668.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en chinois"
+    },
+    {
+     "type": "badge",
+     "au": 2.96,
+     "mot": "mot",
+     "texte": "Un mot pour chacun",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Papa, maman",
+   "texte": "Baba, papa. Mama, maman.",
+   "image": "assets/images/langues/cours-668.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.95,
+     "mot": "papa",
+     "texte": "Bàba (爸爸) : papa",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.85
+    },
+    {
+     "type": "badge",
+     "au": 2.05,
+     "mot": "maman",
+     "texte": "Māma (妈妈) : maman",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Grand et petit frère",
+   "texte": "En chinois, il y a un mot pour le grand frère et un autre pour le petit frère.",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.03,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.73,
+     "mot": "grand",
+     "texte": "Gēge (哥哥) : grand frère",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.63
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "petit",
+     "texte": "Dìdi (弟弟) : petit frère",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.53
+    }
+   ]
+  }
+ ]
+}

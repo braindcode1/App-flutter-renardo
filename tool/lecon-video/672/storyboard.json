@@ -1,0 +1,108 @@
+{
+ "num": 672,
+ "titre": "Marhaban ! Bonjour en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-672.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 672",
+   "texte": "Marhaban ! Sens-tu l'odeur de la menthe et du pain chaud ?",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Marhaban ! Bonjour en arabe"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Marhaban",
+     "texte": "Marhaban ! مرحبا",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour et merci",
+   "texte": "En arabe, bonjour se dit marhaban, et merci se dit choukran.",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.7,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.945,
+     "mot": "marhaban",
+     "texte": "Marhaban (مرحبا) : bonjour",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.405
+    },
+    {
+     "type": "badge",
+     "au": 3.605,
+     "mot": "choukran",
+     "texte": "Choukran (شكرا) : merci",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le son h",
+   "texte": "Le h se souffle, comme pour faire de la buée sur une vitre.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.26,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.06,
+     "mot": "buée",
+     "texte": "Comme de la buée sur une vitre",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 2.76
+    }
+   ]
+  }
+ ]
+}

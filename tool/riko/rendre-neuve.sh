@@ -10,6 +10,8 @@ cp assets/3d/bouche.json "$h/assets/3d/"; cp assets/fonts/{Baloo2-700,Baloo2-800
 cp tool/lecon-video/hf/gsap.min.js "$h/assets/vendor/"; cp "${SCENE:-/tmp/renardeau-lecon.js}" "$h/assets/vendor/renardeau-lecon.js"
 ffmpeg -nostdin -v error -y -i "$h/assets/bande-son.opus" -c:a pcm_s16le -ar 48000 "$h/assets/audio/bande-son.wav"
 (cd "$h" && timeout 5400 npx --yes hyperframes@0.7.44 render -f 24 -q standard -w 4 -o "renders/l.mp4" < /dev/null > "$O/$n.log" 2>&1) || { tail -c 1500 "$O/$n.log"; exit 1; }
+# CONTROLE=1 : répare les images où le prof manque, avant de compresser (il faut numpy)
+[ -z "${CONTROLE:-}" ] || python3 tool/lecon-video/controle.py --prof --reparer "$h/renders/l.mp4"
 f=$O/lecon-$n-$prof
 ffmpeg -nostdin -v error -y -i "$h/renders/l.mp4" -c:v libx264 -profile:v high -pix_fmt yuv420p -preset slow -tune animation -crf 27 -g 48 -c:a aac -ac 1 -b:a 80k -movflags +faststart "$f.mp4"
 d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f.mp4")

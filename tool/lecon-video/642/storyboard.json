@@ -1,0 +1,104 @@
+{
+ "num": 642,
+ "titre": "À la maison, chacun participe",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-642.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 642",
+   "texte": "Qui met la table ? Qui étend le linge ? La maison, c'est une équipe !",
+   "image": "assets/images/cultures/cours-642.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "À la maison, chacun participe"
+    },
+    {
+     "type": "badge",
+     "au": 2.54,
+     "mot": "équipe",
+     "texte": "Une équipe !",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tous dans l'équipe",
+   "texte": "La maison est une équipe.",
+   "image": "assets/images/cultures/cours-630.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.52,
+     "mot": "équipe",
+     "texte": "La maison est une équipe",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun participe",
+   "texte": "Filles, garçons, petits et grands : chacun participe selon son âge, et c'est plus juste pour tout le monde.",
+   "image": "assets/images/cultures/cours-642.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.74,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.44,
+     "mot": "âge",
+     "texte": "Selon son âge",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 4.34
+    },
+    {
+     "type": "badge",
+     "au": 4.54,
+     "mot": "juste",
+     "texte": "C'est plus juste",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 5.24
+    }
+   ]
+  }
+ ]
+}

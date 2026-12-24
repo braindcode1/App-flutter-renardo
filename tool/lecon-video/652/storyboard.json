@@ -1,0 +1,108 @@
+{
+ "num": 652,
+ "titre": "Pourquoi change-t-on de pays ?",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-652.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 652",
+   "texte": "Une valise, un départ, une nouvelle vie : écoutons ceux qui ont voyagé.",
+   "image": "assets/images/cultures/cours-652.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Pourquoi change-t-on de pays ?"
+    },
+    {
+     "type": "badge",
+     "au": 2.08,
+     "mot": "nouvelle",
+     "texte": "Une nouvelle vie",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pourquoi partir ?",
+   "texte": "On change de pays pour travailler, étudier, rejoindre sa famille ou fuir un danger.",
+   "image": "assets/images/cultures/cours-653.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 2.83,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Travailler",
+       1.285
+      ],
+      [
+       "Étudier",
+       2.085
+      ],
+      [
+       "Sa famille",
+       3.485
+      ],
+      [
+       "Fuir un danger",
+       4.165
+      ]
+     ],
+     "au": 1.285
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Recommencer",
+   "texte": "Partir et recommencer demande du courage.",
+   "image": "assets/images/cultures/cours-652.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 1.81,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.61,
+     "mot": "courage",
+     "texte": "Il faut du courage",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  }
+ ]
+}

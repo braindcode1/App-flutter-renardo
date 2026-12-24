@@ -1,0 +1,104 @@
+{
+ "num": 638,
+ "titre": "Aider et partager : la solidarité",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-638.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 638",
+   "texte": "Seul, je porte un livre. À dix, on déplace toute la bibliothèque !",
+   "image": "assets/images/cultures/cours-638.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Aider et partager : la solidarité"
+    },
+    {
+     "type": "badge",
+     "au": 2.04,
+     "mot": "dix",
+     "texte": "Ensemble, c'est plus facile",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La solidarité",
+   "texte": "La solidarité, c'est aider sans rien demander en échange.",
+   "image": "assets/images/cultures/cours-656.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.63,
+     "mot": "aider",
+     "texte": "Aider sans rien demander",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun peut donner",
+   "texte": "Un sourire, un peu de temps, un manteau trop petit : chacun peut donner quelque chose.",
+   "image": "assets/images/cultures/cours-638.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Un sourire",
+       0.38
+      ],
+      [
+       "Du temps",
+       1.58
+      ],
+      [
+       "Un manteau",
+       2.1
+      ]
+     ],
+     "au": 0.38
+    },
+    {
+     "type": "confettis",
+     "au": 4.3
+    }
+   ]
+  }
+ ]
+}

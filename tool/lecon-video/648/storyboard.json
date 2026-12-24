@@ -1,0 +1,100 @@
+{
+ "num": 648,
+ "titre": "La famille et la loi",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-648.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 648",
+   "texte": "Qui décide pour un enfant ? La loi répond, et elle pense d'abord à lui !",
+   "image": "assets/images/cultures/cours-648.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La famille et la loi"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "loi",
+     "texte": "La loi pense à l'enfant",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La loi protège",
+   "texte": "La loi protège la famille, et d'abord les enfants.",
+   "image": "assets/images/cultures/cours-638.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.79,
+     "mot": "enfants",
+     "texte": "D'abord les enfants",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Bien grandir",
+   "texte": "Les parents doivent les soigner et les éduquer. En danger, on peut appeler le 119.",
+   "image": "assets/images/cultures/cours-648.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.89,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.015,
+     "mot": "soigner",
+     "texte": "Soigner et éduquer",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 3.485
+    },
+    {
+     "type": "badge",
+     "au": 3.685,
+     "mot": "119",
+     "texte": "119 : Allô Enfance en danger",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

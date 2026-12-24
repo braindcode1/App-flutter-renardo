@@ -1,0 +1,112 @@
+{
+ "num": 708,
+ "titre": "Le jour de l'An",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-708.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 708",
+   "texte": "Cinq, quatre, trois, deux, un… Bonne année !",
+   "image": "assets/images/cultures/cours-708.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le jour de l'An"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "5",
+       1.85
+      ],
+      [
+       "4",
+       1.9700000000000002
+      ],
+      [
+       "3",
+       2.09
+      ],
+      [
+       "2",
+       2.6
+      ],
+      [
+       "1",
+       3.36
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jour de l'An",
+   "texte": "Au jour de l'An, une nouvelle année commence.",
+   "image": "assets/images/cultures/cours-708.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.22,
+     "mot": "nouvelle",
+     "texte": "Une nouvelle année",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "De belles choses",
+   "texte": "On se souhaite de belles choses, et chaque pays la fête à son heure.",
+   "image": "assets/images/cultures/cours-723.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.3,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.095,
+     "mot": "heure",
+     "texte": "Chaque pays à son heure",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.8
+    }
+   ]
+  }
+ ]
+}

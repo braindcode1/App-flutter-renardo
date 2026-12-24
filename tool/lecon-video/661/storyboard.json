@@ -1,0 +1,128 @@
+{
+ "num": 661,
+ "titre": "Coutume, règle ou loi ?",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-661.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 661",
+   "texte": "Dire bonjour, porter un casque, voter : qui a décidé tout cela ?",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Coutume, règle ou loi ?"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Bonjour",
+       1.85
+      ],
+      [
+       "Casque",
+       1.9700000000000002
+      ],
+      [
+       "Voter",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois mots à distinguer",
+   "texte": "La coutume est une habitude, le règlement organise un lieu, la loi vaut pour tous.",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.92,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.06,
+     "mot": "habitude",
+     "texte": "Coutume : une habitude",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.78
+    },
+    {
+     "type": "badge",
+     "au": 1.98,
+     "mot": "règlement",
+     "texte": "Règlement : pour un lieu",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.805
+    },
+    {
+     "type": "badge",
+     "au": 4.005,
+     "mot": "loi",
+     "texte": "Loi : pour tous",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En démocratie",
+   "texte": "En démocratie, une loi peut être discutée et changée.",
+   "image": "assets/images/cultures/cours-655.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.44,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.235,
+     "mot": "changée",
+     "texte": "Une loi peut changer",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.94
+    }
+   ]
+  }
+ ]
+}

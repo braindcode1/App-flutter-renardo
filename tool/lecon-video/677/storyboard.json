@@ -1,0 +1,114 @@
+{
+ "num": 677,
+ "titre": "Je me présente en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-677.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 677",
+   "texte": "Ismî… : trois lettres et demie, et la conversation commence !",
+   "image": "assets/images/langues/cours-677.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me présente en arabe"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Ismî",
+     "texte": "Ismî… : je m'appelle",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Ismi : je m'appelle.",
+   "image": "assets/images/langues/cours-677.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.237,
+     "mot": "Ismî",
+     "texte": "Ismî (اسمي)",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garçon ou fille",
+   "texte": "En arabe, au présent, on ne dit pas le verbe être, et l'on ne parle pas pareil à un garçon et à une fille.",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.4,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.005,
+     "mot": "être",
+     "texte": "Pas de verbe être au présent",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.905
+    },
+    {
+     "type": "badge",
+     "au": 3.105,
+     "mot": "garçon",
+     "texte": "Ana tilmîdh : garçon",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.005
+    },
+    {
+     "type": "badge",
+     "au": 4.205,
+     "mot": "fille",
+     "texte": "Ana tilmîdha : fille",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": 4.91
+    }
+   ]
+  }
+ ]
+}

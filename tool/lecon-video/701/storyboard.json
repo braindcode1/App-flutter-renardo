@@ -1,0 +1,114 @@
+{
+ "num": 701,
+ "titre": "Je me présente en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-701.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 701",
+   "texte": "Méra nam… Le verbe attend la fin de la phrase. Patience !",
+   "image": "assets/images/langues/cours-701.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me présente en hindi"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "nam",
+     "texte": "Méra nam… : mon nom",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon nom",
+   "texte": "Méra namm : mon nom.",
+   "image": "assets/images/langues/cours-701.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.71,
+     "mot": "nam",
+     "texte": "Méra nam (मेरा नाम)",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garçon ou fille",
+   "texte": "En hindi, le verbe attend la fin de la phrase. J'habite se dit rèta pour un garçon, rèti pour une fille.",
+   "image": "assets/images/langues/cours-699.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.13,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.135,
+     "mot": "verbe",
+     "texte": "Le verbe à la fin",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.055
+    },
+    {
+     "type": "badge",
+     "au": 4.255,
+     "mot": "rahta",
+     "texte": "Rahta : un garçon",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.615
+    },
+    {
+     "type": "badge",
+     "au": 5.815,
+     "mot": "rahti",
+     "texte": "Rahti : une fille",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": 6.64
+    }
+   ]
+  }
+ ]
+}

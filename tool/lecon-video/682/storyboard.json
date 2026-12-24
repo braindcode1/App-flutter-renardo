@@ -1,0 +1,119 @@
+{
+ "num": 682,
+ "titre": "Du Portugal au Brésil, la lusophonie",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-682.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 682",
+   "texte": "Un petit pays d'Europe, et une langue sur quatre continents !",
+   "image": "assets/images/langues/cours-682.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Du Portugal au Brésil, la lusophonie"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "quatre",
+     "texte": "Quatre continents",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Neuf pays",
+   "texte": "On parle portugais dans neuf pays, sur quatre continents.",
+   "image": "assets/images/langues/cours-682.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.88,
+     "mot": "neuf",
+     "texte": "9 pays",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.78
+    },
+    {
+     "type": "badge",
+     "au": 1.98,
+     "mot": "quatre",
+     "texte": "4 continents",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Musiques et cultures",
+   "texte": "Du fado à la samba, chaque pays a sa musique et sa culture.",
+   "image": "assets/images/langues/cours-678.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.84,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.4,
+     "mot": "fado",
+     "texte": "Portugal : le fado",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.1
+    },
+    {
+     "type": "badge",
+     "au": 1.3,
+     "mot": "samba",
+     "texte": "Brésil : la samba",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.34
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-639.webp",
+    "au": 0.96,
+    "mot": "samba"
+   }
+  }
+ ]
+}
