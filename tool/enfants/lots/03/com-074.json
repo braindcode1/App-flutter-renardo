@@ -1,0 +1,86 @@
+{
+ "id": "com-074",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 370,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Au bord de l'eau",
+ "badge": "Inès présente son cours",
+ "accroche": "Que veut dire le drapeau rouge à la plage ?",
+ "pages": [
+  {
+   "texte": "Mer, piscine, lac ou rivière : au bord de l'eau, un adulte me surveille toujours !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mer",
+     "piscine",
+     "lac",
+     "rivière"
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde les drapeaux. Vert : la baignade est surveillée. Rouge : la baignade est interdite !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Drapeau vert",
+     "lignes": [
+      "baignade surveillée"
+     ]
+    },
+    "droite": {
+     "titre": "Drapeau rouge",
+     "lignes": [
+      "baignade interdite"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'entre dans l'eau doucement, petit à petit, surtout si j'ai eu chaud au soleil.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mes brassards flottent car ils sont remplis d'air. Mais ils ne remplacent jamais un adulte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Brassards",
+     "lignes": [
+      "ils aident à flotter"
+     ]
+    },
+    "droite": {
+     "titre": "Adulte",
+     "lignes": [
+      "il me surveille"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Coup de fatigue ou coup de froid ? Hop, je sors de l'eau. Tout simplement !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Fatigue ou froid ?",
+     "Je sors de l'eau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Des conseils en or, Inès !"
+ },
+ "carte": 370,
+ "pays": "pk",
+ "relu": true,
+ "date": "2027-03-15"
+}

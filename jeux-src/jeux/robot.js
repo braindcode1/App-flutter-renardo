@@ -167,8 +167,8 @@ export default {
         return gagner(false);
       }
       api.jouer('Idle_11');
-      hud.question('Renardeau a fait exactement ce que tu as dit. Change une flèche !');
-      api.dire('Renardeau a fait exactement ce que tu as dit. Change une flèche !');
+      hud.question('Riko a fait exactement ce que tu as dit. Change une flèche !');
+      api.dire('Change une flèche !');
       explication = 3.5;
       occupe = false;
     };

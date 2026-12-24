@@ -1,0 +1,90 @@
+{
+ "id": "com-067",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 103,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Un, une, des : masculin, féminin, pluriel",
+ "badge": "Léo présente son cours",
+ "accroche": "Quelle lettre s'écrit mais ne s'entend pas ?",
+ "pages": [
+  {
+   "texte": "Deux lapins, des pommes, mes amis… Il y a un S à la fin, mais on ne l'entend pas !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux lapins",
+     "des pommes",
+     "mes amis"
+    ]
+   }
+  },
+  {
+   "texte": "Un seul, c'est le singulier. Plusieurs, c'est le pluriel : on ajoute souvent un S.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Singulier",
+     "lignes": [
+      "un lapin"
+     ]
+    },
+    "droite": {
+     "titre": "Pluriel",
+     "lignes": [
+      "deux lapins"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un ballon, c'est masculin. Une balle, c'est féminin. Au féminin, on ajoute souvent un E.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Masculin",
+     "lignes": [
+      "petit",
+      "grand",
+      "rond"
+     ]
+    },
+    "droite": {
+     "titre": "Féminin",
+     "lignes": [
+      "petite",
+      "grande",
+      "ronde"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Les mots qui vont ensemble changent ensemble : un ballon rond, des ballons ronds !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "un ballon rond",
+     "des ballons ronds"
+    ]
+   }
+  },
+  {
+   "texte": "Même les actions changent : le chat miaule, les chats miaulent. Vous entendez une différence ?",
+   "dessin": {
+    "type": "question",
+    "texte": "miaule ou miaulent ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu accordes tout, Léo !"
+ },
+ "carte": 103,
+ "pays": "tj",
+ "relu": true,
+ "date": "2027-03-08"
+}

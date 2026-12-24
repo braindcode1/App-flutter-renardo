@@ -1,0 +1,82 @@
+{
+ "id": "com-200",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 115,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Écrire sans répéter",
+ "badge": "Léo présente son cours",
+ "accroche": "Le lion, le lion, le lion… Tu te répètes ?",
+ "pages": [
+  {
+   "texte": "Le lion dort. Le lion se lève. Le lion mange. Vous ne trouvez pas que je me répète ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le lion",
+     "le lion",
+     "le lion"
+    ]
+   }
+  },
+  {
+   "texte": "Je change de mot : le félin, le carnivore, le roi de la savane. C'est bien plus joli !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au lieu de",
+     "lignes": [
+      "le lion"
+     ]
+    },
+    "droite": {
+     "titre": "J'écris",
+     "lignes": [
+      "le félin",
+      "le roi de la savane"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour relier mes phrases, j'utilise des petits mots : d'abord, ensuite, alors, enfin.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "d'abord",
+     "ensuite",
+     "alors",
+     "enfin"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je relis tout : les accords, les majuscules et les points.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Les accords sont-ils faits ?",
+     "Une majuscule au début ?",
+     "Un point à la fin ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, comment appelleriez-vous le chat sans dire « chat » ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Un autre mot pour « chat » ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Zéro répétition, bravo Léo !"
+ },
+ "carte": 115,
+ "pays": "se",
+ "relu": true,
+ "date": "2027-07-19"
+}

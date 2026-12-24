@@ -64,7 +64,7 @@ class EcranLimite extends StatelessWidget {
                   Text('C\'est fini pour aujourd\'hui !', textAlign: TextAlign.center, style: t.headlineMedium),
                   const SizedBox(height: 10),
                   Text(
-                    'Bravo${prenom.isEmpty ? '' : ' $prenom'}, tu as bien travaillé. Va jouer, lire ou bouger : Renardeau t\'attend demain.',
+                    'Bravo${prenom.isEmpty ? '' : ' $prenom'}, tu as bien travaillé. Va jouer, lire ou bouger : Riko t\'attend demain.',
                     textAlign: TextAlign.center,
                     style: t.bodyLarge,
                   ),

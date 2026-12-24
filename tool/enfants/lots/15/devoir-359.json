@@ -1,0 +1,156 @@
+{
+ "id": "devoir-359",
+ "serie": "devoir",
+ "lecon": 359,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je révise un peu, plusieurs jours",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je révise un peu, plusieurs jours",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je révise un peu, plusieurs jours.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 359,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Ton cerveau oublie un peu chaque jour : c'est normal !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 359
+   }
+  },
+  {
+   "texte": "Pour garder un souvenir, il faut le revoir plusieurs fois, en laissant passer du temps entre les révisions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "revoir",
+    "src": 359,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Imagine un écureuil qui arrose son jeune arbre : un peu d'eau chaque jour vaut mieux qu'un grand seau une seule fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 359,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour une poésie, tu peux la réciter un peu le lundi, le mardi, puis le jeudi. On appelle cela espacer les révisions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "espacer",
+    "src": 359,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "À chaque fois, tu te souviens plus vite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 359,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Avec un calendrier, tu peux prévoir quand réviser : le premier jour, le lendemain, puis quelques jours plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "calendrier",
+    "src": 359,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Réviser 10 minutes par jour pendant 3 jours marche mieux que 30 minutes d'un coup la veille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 359,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au XIXe siècle, le chercheur allemand Hermann Ebbinghaus a étudié sa propre mémoire : il a montré qu'on oublie vite, mais que des révisions espacées aident à retenir.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 359,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "oublie",
+     "revoir",
+     "espacer",
+     "calendrier"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 359,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-25"
+}

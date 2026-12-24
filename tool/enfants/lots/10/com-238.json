@@ -1,0 +1,65 @@
+{
+ "id": "com-238",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 50,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Norvège",
+ "badge": "Je découvre le monde",
+ "accroche": "Quel pays fait du ski depuis des milliers d'années ?",
+ "pages": [
+  {
+   "texte": "Mettez vos bonnets, on part en Norvège ! Le ski y est né il y a des milliers d'années.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-no.webp",
+    "legende": "Norvège"
+   }
+  },
+  {
+   "texte": "Sa capitale, c'est Oslo. On y parle norvégien, et aussi same.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-no.webp",
+    "legende": "Oslo"
+   }
+  },
+  {
+   "texte": "Les voisins sont la Suède, la Finlande et la Russie. Et la Norvège a aussi la mer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Suède",
+     "Finlande",
+     "Russie"
+    ]
+   }
+  },
+  {
+   "texte": "Le plus haut sommet s'appelle Galdhøpiggen et il mesure 2 469 mètres. Essayez de le prononcer !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui sait dire Galdhøpiggen ?"
+   }
+  },
+  {
+   "texte": "Pour finir, on goûte le saumon et le brunost. Alors, qui prépare sa valise ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Du saumon",
+     "Du brunost"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui glisse tout seul, Sofia !"
+ },
+ "carte": 50,
+ "pays": "no",
+ "relu": true,
+ "date": "2027-08-26"
+}

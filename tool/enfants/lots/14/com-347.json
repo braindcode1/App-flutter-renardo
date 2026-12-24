@@ -1,0 +1,76 @@
+{
+ "id": "com-347",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 160,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La division posée",
+ "badge": "Jade présente son cours",
+ "accroche": "157 glands pour 4 écureuils : comment partager ?",
+ "pages": [
+  {
+   "texte": "Quatre écureuils se partagent 157 glands. Il faut une division : 157 divisé par 4 !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je commence par les 15 dizaines : 4 y va 3 fois, ça fait 12. Il reste 3 dizaines.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "15 dizaines ÷ 4",
+     "3 × 4 = 12",
+     "15 - 12 = 3"
+    ]
+   }
+  },
+  {
+   "texte": "J'abaisse le 7, et j'ai 37. Dedans, 4 va 9 fois : 36. Il reste 1.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "9 × 4 = 36",
+     "37 - 36 = 1"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque écureuil a donc 39 glands, et il en reste un ! Je vérifie avec une multiplication.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 39 = 156",
+     "156 + 1 = 157"
+    ]
+   }
+  },
+  {
+   "texte": "À retenir : le reste est toujours plus petit que le diviseur.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le reste",
+     "lignes": [
+      "1"
+     ]
+    },
+    "droite": {
+     "titre": "Le diviseur",
+     "lignes": [
+      "4"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Partage réussi, Jade !"
+ },
+ "carte": 160,
+ "pays": "py",
+ "relu": true,
+ "date": "2027-12-13"
+}

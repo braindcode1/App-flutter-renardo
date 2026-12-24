@@ -1,0 +1,88 @@
+{
+ "id": "com-013",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 222,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le bocal à lucioles",
+ "badge": "Mon jeu préféré",
+ "accroche": "Luciole ou papillon : qui va dans le bocal ?",
+ "pages": [
+  {
+   "texte": "Riko a un bocal, et il faut le remplir de lucioles ! Mais attention, des papillons volent aussi.",
+   "dessin": {
+    "type": "question",
+    "texte": "Luciole ou papillon ?"
+   }
+  },
+  {
+   "texte": "On touche seulement les lucioles. Les papillons, on les laisse voler : il faut regarder avant de toucher !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je touche",
+     "lignes": [
+      "les lucioles"
+     ]
+    },
+    "droite": {
+     "titre": "Je laisse voler",
+     "lignes": [
+      "les papillons"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La luciole fait de la lumière, comme le Soleil, une bougie ou un phare. Une pierre ou une chaise, non !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Fait de la lumière",
+     "lignes": [
+      "le Soleil",
+      "une bougie",
+      "un phare"
+     ]
+    },
+    "droite": {
+     "titre": "Pas de lumière",
+     "lignes": [
+      "une pierre",
+      "une chaise"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et vous, qu'est-ce qui fait de la lumière chez vous ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lampe",
+     "torche",
+     "lampadaire",
+     "feu de camp"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Vite, une luciole !",
+  "titre": "Le bocal à lucioles",
+  "texte": "Attrape ce qui brille, laisse les papillons.",
+  "kit": "lucioles",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as l'œil, Samuel !"
+ },
+ "carte": 222,
+ "pays": "be",
+ "relu": true,
+ "date": "2027-01-13"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "devoir-159",
+ "serie": "devoir",
+ "lecon": 159,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les nombres à virgule",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les nombres à virgule",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les nombres à virgule.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 159,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un nombre décimal s'écrit avec une virgule, placée juste après le chiffre des unités. 3,25 = 3 + 2/10 + 5/100 = 3 + 25/100.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 159
+   }
+  },
+  {
+   "texte": "À droite de la virgule : les dixièmes, puis les centièmes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "virgule",
+     "dixièmes",
+     "centièmes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer, on compare d'abord la partie entière, puis les dixièmes, puis les centièmes : 3,4 > 3,25, car 4 dixièmes, c'est plus que 2 dixièmes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3,25",
+     "dixièmes",
+     "centièmes",
+     "3,4 > 3,25"
+    ]
+   }
+  },
+  {
+   "texte": "Ajouter un zéro à la fin ne change rien : 3,4 = 3,40.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 159,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ton prix au supermarché, 2,75 €, c'est 2 euros et 75 centimes : déjà un nombre décimal !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 159,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "décimal",
+     "virgule",
+     "unités",
+     "3,25",
+     "dixièmes",
+     "centièmes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 159,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-08"
+}

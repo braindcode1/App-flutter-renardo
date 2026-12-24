@@ -71,7 +71,10 @@ class Activite {
         conseil = j['conseil'] as String,
         items = List<String>.from((j['items'] as List?) ?? const []),
         reponses = List<bool>.from((j['reponses'] as List?) ?? const []),
-        anglais = [for (final p in (j['anglais'] as List?) ?? const []) PaireAnglaise(p[0] as String, p[1] as String)];
+        lignes = List<String>.from((j['lignes'] as List?) ?? const []),
+        colonnes = List<String>.from((j['colonnes'] as List?) ?? const []),
+        legende = j['legende'] as String? ?? '',
+        anglais = [for (final p in (j['anglais'] as List?) ?? const []) PaireAnglaise(p[0] as String, p[1] as String, (p as List).length > 2 ? p[2] as String : null)];
   final int num, chap;
   /// Ce que Renardeau dit à voix haute : l'idée, en mots courts et simples.
   String get parole => voix.isEmpty ? bulle : '$bulle $voix';
@@ -90,7 +93,11 @@ class Activite {
   final List<String> etapes, items;
   final List<bool> reponses;
 
-  /// Activités d'anglais : les mots et phrases à écouter, avec leur traduction.
+  /// Les exercices à écrire ou à dessiner sur le carnet en papier.
+  final List<String> lignes, colonnes;
+  final String legende;
+
+  /// Leçons de langue (anglais et « Les langues du monde ») : les mots et phrases à écouter, avec leur traduction.
   final List<PaireAnglaise> anglais;
 
   /// Les activités « vrai ou faux » se corrigent dans l'application.
@@ -107,9 +114,12 @@ String cleAnglais(String texte) {
   return 'en-${mots.take(7).join('-')}';
 }
 
-/// Un mot ou une petite phrase en anglais, sa traduction, et son enregistrement (`assets/voix/<clip>.mp3`).
+/// Un mot ou une petite phrase en anglais (ou dans une autre langue : l'enregistrement est alors nommé dans les données), sa traduction, et son enregistrement (`assets/voix/<clip>.mp3`).
 class PaireAnglaise {
-  PaireAnglaise(this.en, this.fr) : clip = cleAnglais(en);
+  PaireAnglaise(this.en, this.fr, [String? clip]) : clip = clip ?? cleAnglais(en);
+
+  /// L'anglais est entièrement enregistré ; une autre langue peut attendre sa voix.
+  bool get anglaise => clip.startsWith('en-');
   final String en, fr, clip;
 }
 

@@ -1,0 +1,146 @@
+{
+ "id": "devoir-114",
+ "serie": "devoir",
+ "lecon": 114,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Hier, aujourd'hui, demain : les temps du verbe",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Hier, aujourd'hui, demain : les temps du verbe",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Hier, aujourd'hui, demain : les temps du verbe.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 114,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Le verbe change selon le moment de l'action. Présent : je joue au ballon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 114
+   }
+  },
+  {
+   "texte": "Imparfait, pour le passé : je jouais au ballon. Futur : je jouerai au ballon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Imparfait",
+     "Futur"
+    ]
+   }
+  },
+  {
+   "texte": "Passé composé : j'ai joué au ballon ; il est formé de deux mots, avoir ou être, puis le verbe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Passé composé",
+     "ai joué",
+     "avoir",
+     "être"
+    ]
+   }
+  },
+  {
+   "texte": "Certains verbes très utiles changent beaucoup : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "faire",
+     "aller",
+     "dire",
+     "venir",
+     "pouvoir",
+     "voir"
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple : la petite fille veut boire un chocolat. Les petits garçons veulent boire un chocolat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "veut",
+     "veulent"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai voulu boire un chocolat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ai voulu",
+    "src": 114,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Au futur, les verbes en -er gardent tout leur infinitif : jouer, je jouerai ; chanter, je chanterai.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 114,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "moment",
+     "Présent",
+     "Imparfait",
+     "ais",
+     "Futur",
+     "erai"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 114,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-24"
+}

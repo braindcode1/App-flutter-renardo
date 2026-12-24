@@ -1,0 +1,158 @@
+{
+ "id": "devoir-318",
+ "serie": "devoir",
+ "lecon": 318,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "La Lune change de forme",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "La Lune change de forme",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Lune change de forme.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 318,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "La Lune ne brille pas toute seule : elle est éclairée par le Soleil, comme une balle sous une lampe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 318
+   }
+  },
+  {
+   "texte": "Elle tourne autour de la Terre et fait un tour en un peu moins d'un mois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tourne autour de la Terre",
+    "src": 318,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Selon l'endroit où elle se trouve, on voit une partie plus ou moins grande de son côté éclairé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 318,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce sont les phases de la Lune. À la nouvelle lune, on ne la voit presque pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lune",
+     "phases de la Lune",
+     "nouvelle lune"
+    ]
+   }
+  },
+  {
+   "texte": "Puis apparaît un fin croissant, ensuite un quartier (une moitié de disque), puis la pleine lune, toute ronde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lune",
+     "croissant",
+     "quartier",
+     "pleine lune"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, la partie éclairée diminue à nouveau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 318,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et devine : on peut parfois voir la Lune en plein jour, le matin ou l'après-midi !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Lune",
+    "src": 318,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La Lune montre toujours la même face à la Terre : on ne voit jamais son autre côté depuis chez nous.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 318,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lune",
+     "éclairée par le Soleil",
+     "phases de la Lune",
+     "nouvelle lune",
+     "croissant",
+     "quartier"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 318,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-14"
+}

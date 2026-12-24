@@ -1,0 +1,76 @@
+{
+ "id": "com-281",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 124,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+ "badge": "Léo présente son cours",
+ "accroche": "Quand ? Où ? Pourquoi ? Menons l'enquête !",
+ "pages": [
+  {
+   "texte": "Je suis détective ! Pour tout savoir sur une action, je pose trois questions : quand, où et pourquoi ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quand ?",
+     "où ?",
+     "pourquoi ?"
+    ]
+   }
+  },
+  {
+   "texte": "« Hier, les enfants sont restés dans la classe à cause de la pluie. » Cherchons les indices !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quand ? Hier. Où ? Dans la classe. Pourquoi ? À cause de la pluie. Voilà trois compléments circonstanciels !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Temps : hier",
+     "Lieu : dans la classe",
+     "Cause : à cause de la pluie"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On peut souvent les déplacer ou les supprimer. Parfois, un seul petit mot suffit, comme « ici » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un seul mot",
+     "lignes": [
+      "hier",
+      "ici"
+     ]
+    },
+    "droite": {
+     "titre": "Un groupe",
+     "lignes": [
+      "au fond du jardin"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "À vous d'enquêter : dites-moi une phrase qui commence par « en hiver » !",
+   "dessin": {
+    "type": "question",
+    "texte": "En hiver, …"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Détective des phrases, bravo Léo !"
+ },
+ "carte": 124,
+ "pays": "vn",
+ "relu": true,
+ "date": "2027-10-08"
+}

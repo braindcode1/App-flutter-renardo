@@ -1,0 +1,73 @@
+{
+ "id": "com-390",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 247,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Coopérer pour réussir",
+ "badge": "Fatou présente son cours",
+ "accroche": "Un pont fait… de fourmis ?",
+ "pages": [
+  {
+   "texte": "Certaines fourmis s'accrochent les unes aux autres. Elles forment un pont vivant pour traverser un trou !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un pont vivant"
+    ]
+   }
+  },
+  {
+   "texte": "Nous aussi, on peut coopérer : travailler ensemble vers un but commun.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans un groupe, chacun a son rôle : écrire, surveiller l'heure ou présenter le travail.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le secrétaire écrit",
+     "le gardien du temps surveille",
+     "le porte-parole présente"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais attention : aider, ce n'est pas faire à la place de l'autre. C'est lui expliquer !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aider",
+     "lignes": [
+      "expliquer"
+     ]
+    },
+    "droite": {
+     "titre": "Ce n'est pas ça",
+     "lignes": [
+      "faire à sa place"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et quand le groupe réussit, tout le monde réussit ! On essaie ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "tous ensemble"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ensemble, on applaudit Fatou !"
+ },
+ "carte": 247,
+ "pays": "si",
+ "relu": true,
+ "date": "2028-01-25"
+}

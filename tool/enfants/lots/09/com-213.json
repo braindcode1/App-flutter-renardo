@@ -1,0 +1,51 @@
+{
+ "id": "com-213",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 549,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Capteurs et actionneurs",
+ "badge": "Aya présente son cours",
+ "accroche": "Comment la porte du magasin sait-elle que j'arrive ?",
+ "pages": [
+  {
+   "texte": "La porte s'ouvre toute seule, et pourtant ce n'est pas de la magie ! Un capteur détecte que je suis là.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ensuite, un petit ordinateur suit son programme : si quelqu'un est à moins de 2 mètres, alors ouvrir.",
+   "dessin": {
+    "type": "mot",
+    "mot": "moins de 2 mètres"
+   }
+  },
+  {
+   "texte": "Enfin, l'actionneur agit : un moteur fait glisser la porte. Retenez bien : le capteur informe, l'actionneur agit !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le capteur informe",
+     "Le programme décide",
+     "L'actionneur agit"
+    ]
+   }
+  },
+  {
+   "texte": "Un téléphone aussi a plein de capteurs. C'est grâce à l'un d'eux que l'image tourne quand on penche l'écran !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et dans un téléphone ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as capté notre attention, Aya !"
+ },
+ "carte": 549,
+ "pays": "lk",
+ "relu": true,
+ "date": "2027-08-01"
+}

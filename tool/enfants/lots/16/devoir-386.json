@@ -1,0 +1,154 @@
+{
+ "id": "devoir-386",
+ "serie": "devoir",
+ "lecon": 386,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Organiser une kermesse",
+ "badge": "Mon devoir : L'argent",
+ "accroche": "Organiser une kermesse",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Organiser une kermesse.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 386,
+    "legende": "L'argent"
+   }
+  },
+  {
+   "texte": "Pour une kermesse, la classe tient un stand de gâteaux faits maison pour financer une sortie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 386
+   }
+  },
+  {
+   "texte": "D'abord, on fait un budget. Les dépenses, c'est l'argent qui sort : ingrédients 18 € et gobelets 6 €, soit 24 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "budget",
+     "dépenses",
+     "ingrédients"
+    ]
+   }
+  },
+  {
+   "texte": "Les recettes, c'est l'argent qui entre : 40 parts vendues à 1 € rapportent 40 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "recettes",
+    "src": 386,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le bénéfice, ce sont les recettes moins les dépenses : 40 − 24 = 16 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "40 − 24 = 16"
+    ]
+   }
+  },
+  {
+   "texte": "Au stand, il faut rendre la monnaie : pour 3 parts payées avec un billet de 5 €, on rend 2 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "rendre la monnaie",
+    "src": 386,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La cuisson au four se fait toujours avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 386,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et on affiche les ingrédients de chaque gâteau pour protéger les personnes allergiques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ingrédients",
+     "allergiques"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « kermesse » vient du néerlandais : il désignait la fête de l'église d'un village, de « kerk » (église) et « mis » (messe).",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 386,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "kermesse",
+     "budget",
+     "dépenses",
+     "recettes",
+     "bénéfice",
+     "rendre la monnaie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 386,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-21"
+}

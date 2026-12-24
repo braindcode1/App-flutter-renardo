@@ -1,0 +1,71 @@
+{
+ "id": "com-279",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 383,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "De quoi c'est fait ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une clé, une bûche, un doudou : c'est en quoi ?",
+ "pages": [
+  {
+   "texte": "Une table en tissu, une vitre en bois… Ça ne marcherait pas très bien ! Chaque objet a sa matière.",
+   "dessin": {
+    "type": "question",
+    "texte": "Une vitre en bois ?"
+   }
+  },
+  {
+   "texte": "Dans le jeu, un objet arrive sur la colline. Je touche le matériau dont il est fait !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un objet arrive",
+     "Je l'observe",
+     "Je touche le matériau"
+    ]
+   }
+  },
+  {
+   "texte": "La clé est en métal, la bûche en bois, le bocal en verre et le doudou en tissu.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Métal : une clé",
+     "Bois : une bûche",
+     "Verre : un bocal",
+     "Tissu : un doudou"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, combien de matières voyez-vous dans la classe ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois",
+     "métal",
+     "verre",
+     "tissu"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je trouve la bonne matière !",
+  "titre": "De quoi c'est fait ?",
+  "texte": "Bois, métal, verre ou tissu ?",
+  "kit": "matieres-objets",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé solide, Lucía !"
+ },
+ "carte": 383,
+ "pays": "ga",
+ "relu": true,
+ "date": "2027-10-06"
+}

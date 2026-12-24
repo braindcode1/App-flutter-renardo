@@ -1,0 +1,77 @@
+{
+ "id": "com-360",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 604,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je découvre la batterie",
+ "badge": "Priya présente son cours",
+ "accroche": "Un seul musicien, mais plein de tambours !",
+ "pages": [
+  {
+   "texte": "La batterie, c'est plusieurs instruments à percussion, joués par une seule personne.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La grosse caisse fait « poum », avec le pied. La caisse claire fait « tchac », un son sec !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Grosse caisse",
+     "lignes": [
+      "poum",
+      "son grave"
+     ]
+    },
+    "droite": {
+     "titre": "Caisse claire",
+     "lignes": [
+      "tchac",
+      "son sec"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Il y a aussi les toms et les cymbales. Deux cymbales qui se ferment, c'est le charleston !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toms",
+     "cymbales",
+     "charleston"
+    ]
+   }
+  },
+  {
+   "texte": "La batterie est née vers 1900 aux États-Unis, grâce à une idée géniale : une pédale pour le pied.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la pédale"
+   }
+  },
+  {
+   "texte": "Le rythme de base, on le fait ensemble ? Poum, tchac, poum, tchac !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "poum",
+     "tchac",
+     "poum",
+     "tchac"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Poum, tchac, bravo Priya !"
+ },
+ "carte": 604,
+ "pays": "tl",
+ "relu": true,
+ "date": "2027-12-26"
+}

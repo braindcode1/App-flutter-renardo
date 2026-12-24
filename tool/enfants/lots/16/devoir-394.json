@@ -1,0 +1,149 @@
+{
+ "id": "devoir-394",
+ "serie": "devoir",
+ "lecon": 394,
+ "matiere": "cuisine",
+ "eleve": "leo",
+ "titre": "Cuisiner avec un adulte",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Cuisiner avec un adulte",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Cuisiner avec un adulte.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 394,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "En cuisine, on prépare d'abord son poste de travail : on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 394
+   }
+  },
+  {
+   "texte": "Le couteau, le four et les plaques de cuisson s'utilisent toujours avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couteau",
+     "four",
+     "plaques de cuisson",
+     "avec un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "Pour sortir un plat chaud, l'adulte prend des maniques. Les manches des casseroles sont tournés vers l'intérieur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maniques",
+    "src": 394,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On demande aussi si quelqu'un a une allergie, par exemple aux arachides, aux œufs ou au lait.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "allergie",
+    "src": 394,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Toi, tu peux faire beaucoup de choses : laver les fruits, peser, verser, mélanger, décorer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laver les fruits",
+     "peser",
+     "verser",
+     "mélanger",
+     "décorer"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, on range et on nettoie ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "range",
+    "src": 394,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En Europe, quatorze allergènes principaux, comme le lait, les œufs ou les arachides, doivent être signalés aux clients, par exemple dans les restaurants.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 394,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poste de travail",
+     "lave les mains",
+     "tablier",
+     "couteau",
+     "four",
+     "plaques de cuisson"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 394,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-29"
+}

@@ -1,0 +1,67 @@
+{
+ "id": "com-406",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 561,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Brunei",
+ "badge": "Je découvre le monde",
+ "accroche": "Un village entier posé sur l'eau ? Direction Brunei !",
+ "pages": [
+  {
+   "texte": "On part en Asie, au bord de la mer, dans un tout petit pays : Brunei. Son seul voisin, c'est la Malaisie.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bn.webp",
+    "legende": "Brunei"
+   }
+  },
+  {
+   "texte": "Sa capitale s'appelle Bandar Seri Begawan. Tout près, il y a un grand village sur pilotis !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-bn.webp",
+    "legende": "Bandar Seri Begawan"
+   }
+  },
+  {
+   "texte": "Là-bas, on parle malais, et on mange de l'ambuyat, une pâte de sagou.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Langue : le malais",
+     "Plat : l'ambuyat",
+     "Monnaie : le dollar de Brunei"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Brunei est 96 fois plus petit que la France. Pourtant, son sommet, le Bukit Pagon, atteint 1 850 m !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Brunei",
+     "lignes": [
+      "96 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "bien plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel beau voyage, Sofia !"
+ },
+ "carte": 561,
+ "pays": "bn",
+ "relu": true,
+ "date": "2028-02-10"
+}

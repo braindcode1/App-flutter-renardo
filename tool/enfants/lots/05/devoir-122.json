@@ -1,0 +1,156 @@
+{
+ "id": "devoir-122",
+ "serie": "devoir",
+ "lecon": 122,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Un mot inconnu ? J'enquête !",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Un mot inconnu ? J'enquête !",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Un mot inconnu ? J'enquête !",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 122,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Quand tu rencontres un mot inconnu, mène l'enquête en trois temps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 122
+   }
+  },
+  {
+   "texte": "D'abord, le contexte : relis la phrase, et celles d'avant et d'après.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "contexte",
+    "src": 122,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, la construction du mot : cherche son radical, son préfixe, son suffixe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "construction du mot",
+     "radical",
+     "préfixe",
+     "suffixe"
+    ]
+   }
+  },
+  {
+   "texte": "Dans immobile, le préfixe im veut dire « pas » : c'est ce qui ne bouge pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "préfixe",
+     "im"
+    ]
+   }
+  },
+  {
+   "texte": "Dans malhabile, mal indique le contraire d'habile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "mal",
+    "src": 122,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, le dictionnaire : on cherche le mot dans l'ordre alphabétique, puis on choisit le sens qui correspond à la phrase, car un mot peut avoir plusieurs sens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dictionnaire",
+     "plusieurs sens"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque domaine a ses mots précis : en sciences, en histoire, en sport…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 122,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En haut des pages d'un dictionnaire, les mots-repères indiquent le premier et le dernier mot de la page : ils font gagner beaucoup de temps.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 122,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mot inconnu",
+     "contexte",
+     "construction du mot",
+     "radical",
+     "préfixe",
+     "suffixe"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 122,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-02"
+}

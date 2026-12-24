@@ -1,0 +1,95 @@
+{
+ "id": "com-197",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 61,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "1789 : les droits de l'Homme",
+ "badge": "Hugo présente son cours",
+ "accroche": "Que s'est-il passé dans la nuit du 4 août 1789 ?",
+ "pages": [
+  {
+   "texte": "Dans la nuit du 4 août 1789, les nobles et le clergé perdent leurs privilèges. Quelle nuit !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "des privilèges"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "privilèges abolis"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Le 26 août, les députés adoptent la Déclaration des droits de l'Homme et du Citoyen.",
+   "dessin": {
+    "type": "mot",
+    "mot": "26 août 1789"
+   }
+  },
+  {
+   "texte": "Elle dit que les hommes naissent libres et égaux en droits, et que la loi est la même pour tous.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "libres",
+     "égaux en droits"
+    ]
+   }
+  },
+  {
+   "texte": "En octobre, des femmes de Paris marchent jusqu'à Versailles. Elles réclament du pain et ramènent le roi !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "4 août",
+      "texte": "Fin des privilèges"
+     },
+     {
+      "date": "26 août",
+      "texte": "La Déclaration"
+     },
+     {
+      "date": "5-6 octobre",
+      "texte": "Marche vers Versailles"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et cette Déclaration est toujours inscrite dans notre Constitution d'aujourd'hui !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "1789",
+     "lignes": [
+      "la Déclaration"
+     ]
+    },
+    "droite": {
+     "titre": "Aujourd'hui",
+     "lignes": [
+      "la Constitution"
+     ]
+    },
+    "signe": "→"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une vraie révolution, Hugo !"
+ },
+ "carte": 61,
+ "pays": "gt",
+ "relu": true,
+ "date": "2027-07-16"
+}

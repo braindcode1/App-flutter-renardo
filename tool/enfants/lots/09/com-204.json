@@ -1,0 +1,66 @@
+{
+ "id": "com-204",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 193,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Les fêtes : los Reyes, el Día de Muertos",
+ "badge": "Noé présente son cours",
+ "accroche": "Des cadeaux le 6 janvier ? Direction l'Espagne !",
+ "pages": [
+  {
+   "texte": "En Espagne, les enfants attendent los Reyes Magos, les Rois mages. Ils apportent les cadeaux le 6 janvier !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Melchor",
+     "Gaspar",
+     "Baltasar"
+    ]
+   }
+  },
+  {
+   "texte": "La veille, un grand défilé traverse les villes : la cabalgata. Et on mange une couronne briochée, le roscón de Reyes !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La cabalgata : le défilé",
+     "Le roscón : la brioche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au Mexique, le 1er et le 2 novembre, c'est el Día de Muertos. Les familles se souviennent de leurs proches, dans la joie.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On décore un autel, la ofrenda, avec des bougies, des photos et des fleurs orange.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bougies",
+     "photos",
+     "fleurs orange"
+    ]
+   }
+  },
+  {
+   "texte": "Cette fête est même inscrite au patrimoine de l'UNESCO ! Et vous, quelle est votre fête préférée ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle est votre fête préférée ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy bien, Noé !"
+ },
+ "carte": 193,
+ "pays": "bi",
+ "relu": true,
+ "date": "2027-07-23"
+}

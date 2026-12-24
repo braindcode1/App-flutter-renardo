@@ -1,0 +1,169 @@
+{
+ "id": "devoir-370",
+ "serie": "devoir",
+ "lecon": 370,
+ "matiere": "securite",
+ "eleve": "hugo",
+ "titre": "Au bord de l'eau",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Au bord de l'eau",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Au bord de l'eau.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 370,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière, un adulte me surveille toujours, sans me quitter des yeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 370
+   }
+  },
+  {
+   "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "jamais seul",
+    "src": 370,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Je me baigne dans les endroits surveillés, où travaillent des maîtres-nageuses et des maîtres-nageurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "surveillés",
+    "src": 370,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde les drapeaux : le drapeau vert veut dire que la baignade est surveillée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "drapeaux",
+     "vert"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau rouge veut dire que la baignade est interdite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "interdite"
+    ]
+   }
+  },
+  {
+   "texte": "J'entre dans l'eau doucement, petit à petit, surtout si j'ai eu chaud au soleil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "doucement",
+    "src": 370,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les brassards m'aident à flotter, mais ils ne remplacent pas l'adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "brassards",
+    "src": 370,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si je suis fatigué ou si j'ai froid, je sors de l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 370,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les brassards flottent parce qu'ils sont remplis d'air, qui est beaucoup plus léger que l'eau.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 370,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "adulte me surveille",
+     "jamais seul",
+     "surveillés",
+     "drapeaux",
+     "vert",
+     "rouge"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 370,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-05"
+}

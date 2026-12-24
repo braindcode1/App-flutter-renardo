@@ -1,0 +1,58 @@
+{
+ "id": "com-405",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 33,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La pyramide du pharaon",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui osera bâtir la pyramide du pharaon ?",
+ "pages": [
+  {
+   "texte": "Je construis une pyramide sans soulever une seule pierre ! Mes outils, ce sont mes réponses.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui bâtit la pyramide ?"
+   }
+  },
+  {
+   "texte": "J'écoute une question sur l'Égypte et je touche la bonne réponse. Chaque réussite pose un bloc !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je réponds",
+     "Un bloc se pose"
+    ]
+   }
+  },
+  {
+   "texte": "On y croise le Nil, le pharaon, les hiéroglyphes et même le sphinx. L'Égypte devient facile à retenir !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le Nil",
+     "le pharaon",
+     "les hiéroglyphes",
+     "le sphinx"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Prêts pour l'Égypte ?",
+  "titre": "La pyramide du pharaon",
+  "texte": "Une bonne réponse, un bloc de pyramide",
+  "kit": "pyramide-pharaon",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Le pharaon serait fier de toi !"
+ },
+ "carte": 33,
+ "pays": "cm",
+ "relu": true,
+ "date": "2028-02-09"
+}

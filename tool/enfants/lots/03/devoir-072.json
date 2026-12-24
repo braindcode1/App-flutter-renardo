@@ -1,0 +1,135 @@
+{
+ "id": "devoir-072",
+ "serie": "devoir",
+ "lecon": 72,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "La Mésopotamie, pays des premières cités",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La Mésopotamie, pays des premières cités",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Mésopotamie, pays des premières cités.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 72,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "La Mésopotamie est une région du Proche-Orient située entre deux fleuves, le Tigre et l'Euphrate, dans le Croissant fertile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 72
+   }
+  },
+  {
+   "texte": "Vers 3000 avant Jésus-Christ, les premières cités-États y apparaissent, comme Ur ou Uruk : une ville et les terres qui l'entourent, gouvernées par un roi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3000 avant Jésus-Christ",
+     "cités-États",
+     "Ur",
+     "Uruk"
+    ]
+   }
+  },
+  {
+   "texte": "Au centre de la cité se dresse le temple, la maison du dieu protecteur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "temple",
+    "src": 72,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À la même époque naît l'écriture cunéiforme : des signes en forme de clous, tracés dans l'argile fraîche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écriture cunéiforme",
+    "src": 72,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le scribe sait écrire : il compte les récoltes, note les lois et les impôts.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "scribe",
+    "src": 72,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "L'épopée de Gilgamesh, un roi d'Uruk, est l'un des plus anciens récits écrits de l'humanité.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 72,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mésopotamie",
+     "Proche-Orient",
+     "Tigre",
+     "Euphrate",
+     "Croissant fertile",
+     "3000 avant Jésus-Christ"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 72,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-13"
+}

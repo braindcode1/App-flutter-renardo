@@ -1,0 +1,143 @@
+{
+ "id": "devoir-433",
+ "serie": "devoir",
+ "lecon": 433,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "La poésie : jouer avec les sons et les mots",
+ "badge": "Mon devoir : Le français",
+ "accroche": "La poésie : jouer avec les sons et les mots",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La poésie : jouer avec les sons et les mots.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 433,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un poème est souvent écrit en vers. Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 433
+   }
+  },
+  {
+   "texte": "Le rythme vient du nombre de syllabes. Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "rythme",
+     "syllabes"
+    ]
+   }
+  },
+  {
+   "texte": "Chacun a six syllabes. Le e compte devant une consonne (pleu-re-dans), mais pas devant une voyelle ni à la fin du vers (ville).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "syllabes",
+     "six syllabes",
+     "re"
+    ]
+   }
+  },
+  {
+   "texte": "Les rimes peuvent être plates (AABB), croisées (ABAB) ou embrassées (ABBA).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rimes",
+     "plates",
+     "croisées",
+     "embrassées"
+    ]
+   }
+  },
+  {
+   "texte": "Le poète joue aussi avec les sons : répéter une consonne est une allitération, répéter une voyelle est une assonance.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "allitération",
+     "assonance"
+    ]
+   }
+  },
+  {
+   "texte": "Certains poèmes n'ont ni rime ni vers réguliers : on parle de vers libres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "vers libres"
+    ]
+   }
+  },
+  {
+   "texte": "Un vers de douze syllabes s'appelle un alexandrin. Un sonnet est un poème de quatorze vers.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 433,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "strophe",
+     "quatrain",
+     "rythme",
+     "syllabes",
+     "six syllabes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 433,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-08"
+}

@@ -1,0 +1,301 @@
+{
+ "num": 690,
+ "titre": "Hallo ! Bonjour en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-690.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 690",
+   "texte": "Bonjour ! Hallo ! Ça ressemble à « allô », mais sans téléphone ! C'est parti !",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Hallo ! Bonjour en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "Hallo",
+     "texte": "Hallo !",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour",
+   "texte": "En allemand, bonjour se dit hallo, en soufflant le h.",
+   "image": "assets/images/langues/cours-694.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.18,
+     "mot": "soufflant",
+     "texte": "Hallo : on souffle le h",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci et salut",
+   "texte": "Merci se dit danke, et salut, en partant, se dit tschüss !",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.055,
+     "mot": "danke",
+     "texte": "Danke : merci",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.965
+    },
+    {
+     "type": "badge",
+     "au": 3.165,
+     "mot": "tschüss",
+     "texte": "Tschüss : salut !",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🙏",
+     "texte": "Bitte !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Bitte sert deux fois : il veut dire « s'il te plaît », et aussi « de rien » quand on te dit merci !"
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.8,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.53,
+     "fin": 4.25,
+     "emoji": "👋",
+     "texte": "hallo",
+     "dit": "",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 4.55,
+     "repete": 5.7,
+     "fin": 7.835,
+     "emoji": "🌅",
+     "texte": "guten Morgen",
+     "dit": "",
+     "sens": "bonjour, le matin"
+    },
+    {
+     "type": "mot",
+     "au": 8.135,
+     "repete": 9.245,
+     "fin": 11.294,
+     "emoji": "☀️",
+     "texte": "guten Tag",
+     "dit": "",
+     "sens": "bonjour, la journée"
+    },
+    {
+     "type": "mot",
+     "au": 11.594,
+     "repete": 12.474,
+     "fin": 14.204,
+     "emoji": "🙏",
+     "texte": "danke",
+     "dit": "",
+     "sens": "merci"
+    },
+    {
+     "type": "mot",
+     "au": 14.504,
+     "repete": 15.404,
+     "emoji": "🚪",
+     "texte": "tschüss",
+     "dit": "",
+     "sens": "salut !"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! hallo. hallo. guten Morgen. guten Morgen. guten Tag. guten Tag. danke. danke. tschüss. tschüss."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Danke veut dire au revoir.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.78,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-694.webp",
+       "texte": "Bonjour",
+       "detail": "Hallo : on souffle le h",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-690.webp",
+       "texte": "Merci et salut",
+       "detail": "Danke : merci",
+       "au": 4.99
+      },
+      {
+       "emoji": "🙏",
+       "texte": "Le savais-tu ?",
+       "detail": "Bitte !",
+       "au": 6.941
+      },
+      {
+       "emoji": "👋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.29
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En allemand, bonjour se dit hallo, en soufflant le h. Merci se dit danke, et salut, en partant, se dit tschüss !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-690.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

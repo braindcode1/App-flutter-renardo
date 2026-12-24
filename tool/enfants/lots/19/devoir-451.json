@@ -1,0 +1,160 @@
+{
+ "id": "devoir-451",
+ "serie": "devoir",
+ "lecon": 451,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Trois fois plus, trois fois moins",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Trois fois plus, trois fois moins",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Trois fois plus, trois fois moins.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 451,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une petite tour a 6 cubes. Une grande tour en a trois fois plus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 451
+   }
+  },
+  {
+   "texte": "C'est comme si on empilait 3 petites tours : 3 × 6 = 18 cubes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 6 = 18"
+    ]
+   }
+  },
+  {
+   "texte": "À l'envers, la petite tour a trois fois moins de cubes que la grande : 18 ÷ 3 = 6 cubes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "18 ÷ 3 = 6"
+    ]
+   }
+  },
+  {
+   "texte": "Attention à ne pas confondre avec « 3 de plus » ! Une tour qui a 3 cubes de plus que la petite en a seulement 6 + 3 = 9.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 + 3 = 9"
+    ]
+   }
+  },
+  {
+   "texte": "Le petit mot « fois » change tout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fois",
+    "src": 451,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Méfie-toi aussi des phrases à l'envers : « Lila a 24 images. Elle en a trois fois plus que Tom. » C'est Lila qui en a le plus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trois fois plus",
+     "fois"
+    ]
+   }
+  },
+  {
+   "texte": "Tom en a donc trois fois moins : 24 ÷ 3 = 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 3 = 8"
+    ]
+   }
+  },
+  {
+   "texte": "Pour ne pas te tromper, dessine une petite barre et une barre faite de 3 petites barres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3 petites barres",
+    "src": 451,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour « deux fois plus », on dit aussi « le double ». Pour « trois fois plus », on dit « le triple ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 451,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trois fois plus",
+     "18 cubes",
+     "trois fois moins",
+     "6 cubes",
+     "3 de plus",
+     "fois"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 451,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-26"
+}

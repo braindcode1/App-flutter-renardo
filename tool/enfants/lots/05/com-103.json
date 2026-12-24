@@ -1,0 +1,71 @@
+{
+ "id": "com-103",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 106,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Comprendre une histoire",
+ "badge": "Léo présente son cours",
+ "accroche": "Un parapluie peut raconter la météo ?",
+ "pages": [
+  {
+   "texte": "Écoutez : « J'ai pris mon parapluie. » Personne ne dit qu'il pleut, et pourtant on l'a compris !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je lis",
+     "lignes": [
+      "J'ai pris",
+      "mon parapluie."
+     ]
+    },
+    "droite": {
+     "titre": "Je devine",
+     "lignes": [
+      "Il pleut !"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un texte ne dit pas tout. Pour bien le comprendre, on cherche des indices.",
+   "dessin": {
+    "type": "mot",
+    "mot": "les indices"
+   }
+  },
+  {
+   "texte": "« Le lion se réveille. Il a très faim. » Ici, « il », c'est le lion. Le roi de la savane aussi !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le lion",
+     "il",
+     "le roi de la savane"
+    ]
+   }
+  },
+  {
+   "texte": "Et si je trouve un bon titre, c'est que j'ai compris l'essentiel de l'histoire.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quel titre donneriez-vous à l'histoire de mon lion affamé ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel titre pour ce lion affamé ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel bon détective, Léo !"
+ },
+ "carte": 106,
+ "pays": "jm",
+ "relu": true,
+ "date": "2027-04-13"
+}

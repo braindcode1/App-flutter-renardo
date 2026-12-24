@@ -1,0 +1,147 @@
+{
+ "id": "devoir-107",
+ "serie": "devoir",
+ "lecon": 107,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Noms, verbes, adjectifs",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Noms, verbes, adjectifs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Noms, verbes, adjectifs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 107,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Les mots se rangent en classes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 107
+   }
+  },
+  {
+   "texte": "Les noms désignent des animaux, des personnes, des objets, des sentiments : un chat, une trousse, la peur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "noms",
+     "chat",
+     "trousse",
+     "peur"
+    ]
+   }
+  },
+  {
+   "texte": "Devant un nom, il y a souvent un déterminant : le, la, un, des, cette.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le",
+     "la",
+     "un",
+     "des",
+     "cette"
+    ]
+   }
+  },
+  {
+   "texte": "Les noms qui commencent par une majuscule, comme Marseille, sont des noms propres : ils désignent une personne ou un lieu précis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "noms",
+     "Marseille",
+     "noms propres"
+    ]
+   }
+  },
+  {
+   "texte": "L'adjectif dit comment est le nom : un renard rusé, un ogre sévère.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "adjectif",
+     "rusé",
+     "sévère"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe dit souvent une action : le chat dort, Léo chante. Il change avec la personne : je chante, nous chantons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chat",
+     "verbe",
+     "dort",
+     "chante"
+    ]
+   }
+  },
+  {
+   "texte": "Le même mot peut changer de classe : dans « le dîner », dîner est un nom ; dans « je vais dîner », c'est un verbe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 107,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classes",
+     "noms",
+     "chat",
+     "trousse",
+     "peur",
+     "déterminant"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 107,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-17"
+}

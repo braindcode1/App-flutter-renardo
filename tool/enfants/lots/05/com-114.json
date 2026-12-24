@@ -1,0 +1,72 @@
+{
+ "id": "com-114",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 70,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des accords",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un cheval, des… chevals ? Oh non !",
+ "pages": [
+  {
+   "texte": "Un cheval, des chevaux. Un nez, des nez ! Au pluriel, les mots nous jouent des tours.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un seul",
+     "lignes": [
+      "un cheval",
+      "un nez"
+     ]
+    },
+    "droite": {
+     "titre": "Plusieurs",
+     "lignes": [
+      "des chevaux",
+      "des nez"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Je regarde s'il y a un objet ou plusieurs. Puis je choisis les mots, perle après perle.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je compte",
+     "Je choisis les mots",
+     "J'écris le groupe"
+    ]
+   }
+  },
+  {
+   "texte": "En jouant, j'apprends les pluriels : des oiseaux, des jeux, des animaux !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des oiseaux",
+     "des jeux",
+     "des gâteaux",
+     "des animaux"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez enfiler les perles avec moi !",
+  "titre": "Le memory des accords",
+  "texte": "Un ou plusieurs ? Je choisis les bons mots.",
+  "kit": "collier-accords",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Des accords parfaits, Lucía !"
+ },
+ "carte": 70,
+ "pays": "km",
+ "relu": true,
+ "date": "2027-04-24"
+}

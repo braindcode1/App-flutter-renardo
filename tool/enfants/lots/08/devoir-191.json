@@ -1,0 +1,144 @@
+{
+ "id": "devoir-191",
+ "serie": "devoir",
+ "lecon": 191,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "¿Qué hora es? Dire l'heure",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "¿Qué hora es? Dire l'heure",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : ¿Qué hora es? Dire l'heure.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 191,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour demander l'heure, on dit : ¿Qué hora es? (ké o-ra èss).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 191
+   }
+  },
+  {
+   "texte": "Pour une heure, on répond es la una (èss la ou-na), « il est une heure ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "es la una",
+    "src": 191,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour toutes les autres heures, on dit son las : son las dos (sonn lass doss), « il est deux heures » ; son las cinco (sonn lass sinn-co), « il est cinq heures ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "son las",
+     "son las dos",
+     "son las cinco"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les minutes, on ajoute : y cuarto (i couar-to), « et quart » ; y media (i mé-dia), « et demie » ; menos cuarto (mé-noss couar-to), « moins le quart ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "y cuarto",
+     "y media",
+     "menos cuarto"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : son las tres y media, « il est trois heures et demie ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "son las",
+     "y media",
+     "son las tres y media"
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'heure est pile, on dit en punto (ènn poun-to) : son las ocho en punto, « il est huit heures pile ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "son las",
+     "en punto",
+     "son las ocho en punto"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, le soir du 31 décembre, on mange douze grains de raisin, un à chaque coup de minuit, pour porter chance.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 191,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Qué hora es?",
+     "es la una",
+     "son las",
+     "son las dos",
+     "son las cinco",
+     "y cuarto"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 191,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-10"
+}

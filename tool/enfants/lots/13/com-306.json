@@ -1,0 +1,75 @@
+{
+ "id": "com-306",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 490,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Leyendas de América",
+ "badge": "Noé présente son cours",
+ "accroche": "Qui a dessiné un lapin sur la lune ?",
+ "pages": [
+  {
+   "texte": "Au Mexique, on raconte une vieille légende : el conejo en la luna, le lapin de la lune.",
+   "dessin": {
+    "type": "mot",
+    "mot": "el conejo en la luna"
+   }
+  },
+  {
+   "texte": "Un dieu voyage sur la Terre, déguisé en homme. Il a faim : « Tiene hambre ». Un petit lapin veut l'aider !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le dieu marche",
+     "Il a faim",
+     "Un lapin l'aide"
+    ]
+   }
+  },
+  {
+   "texte": "Touché par sa générosité, le dieu le soulève très haut. Son image reste dessinée sur la lune !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "generoso",
+     "pequeño",
+     "la luna"
+    ]
+   }
+  },
+  {
+   "texte": "En vrai, les taches de la lune sont de grandes plaines de lave refroidie. On les appelle des mers, mais sans eau !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La légende",
+     "lignes": [
+      "un lapin dessiné"
+     ]
+    },
+    "droite": {
+     "titre": "La science",
+     "lignes": [
+      "de la lave refroidie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Alors, à la prochaine pleine lune, vous chercherez le lapin avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est le lapin ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy bien, Noé ! Quelle histoire !"
+ },
+ "carte": 490,
+ "pays": "fj",
+ "relu": true,
+ "date": "2027-11-02"
+}

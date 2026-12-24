@@ -1,0 +1,71 @@
+{
+ "id": "com-033",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 349,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Déduire avec des indices",
+ "badge": "Chloé présente son cours",
+ "accroche": "Qui a mangé la noisette ? Menons l'enquête !",
+ "pages": [
+  {
+   "texte": "Un lapin, un hérisson et un écureuil goûtent. Une carotte, une pomme, une noisette : qui mange quoi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui mange quoi ?"
+   }
+  },
+  {
+   "texte": "Indice un : le lapin mange la carotte. Indice deux : l'écureuil ne mange pas la pomme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Lapin : la carotte",
+     "Écureuil : pas la pomme"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il reste la pomme et la noisette. L'écureuil ne veut pas la pomme, donc il mange la noisette !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis les indices",
+     "Je barre l'impossible",
+     "Il reste une réponse"
+    ]
+   }
+  },
+  {
+   "texte": "Et le hérisson ? Il ne reste que la pomme : elle est pour lui. On a trouvé sans deviner !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin : carotte",
+     "écureuil : noisette",
+     "hérisson : pomme"
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil roux cache des noisettes et en oublie certaines. Elles peuvent devenir des arbres !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Noisette cachée",
+     "Noisette oubliée",
+     "Un nouvel arbre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Affaire résolue, Chloé !"
+ },
+ "carte": 349,
+ "pays": "no",
+ "relu": true,
+ "date": "2027-02-02"
+}

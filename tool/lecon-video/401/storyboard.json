@@ -1,0 +1,262 @@
+{
+ "num": 401,
+ "titre": "J'invente mon conte",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 401",
+   "texte": "[excited] Bonjour ! Aujourd'hui, c'est toi qui inventes un conte. C'est parti !",
+   "image": "assets/images/contes/cours-401.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'invente mon conte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Qui ?",
+   "texte": "[curious] Pour commencer, réponds à cinq questions. Qui est ton héros ? Un petit écureuil courageux, par exemple.",
+   "image": "lecon-401-heros",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinq",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "cinq",
+     "valeur": 5,
+     "legende": "questions",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "Qui"
+    },
+    {
+     "type": "badge",
+     "au": "héros",
+     "texte": "Qui est le héros ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Où ? Quel problème ?",
+   "texte": "Où vit-il ? Dans un vieux chêne. Et quel problème arrive ? L'hiver approche, et ses noisettes ont disparu !",
+   "image": "lecon-401-chene",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "disparu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Où",
+     "texte": "Où vit-il ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E",
+     "fin": "L'hiver"
+    },
+    {
+     "type": "badge",
+     "au": "noisettes",
+     "texte": "Quel problème ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-401-noisettes-disparues",
+    "au": "L'hiver"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Qui l'aide ?",
+   "texte": "[warmly] Qui l'aide ? Une taupe qui connaît tous les souterrains.",
+   "image": "lecon-401-taupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "taupe",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'aide",
+     "texte": "Qui l'aide ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Comment ça finit ?",
+   "texte": "[cheerfully] Comment ça finit ? Ils retrouvent les noisettes et partagent un grand festin !",
+   "image": "lecon-401-festin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "festin",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "finit",
+     "texte": "Comment ça finit ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les petits mots",
+   "texte": "Commence par : Il était une fois. Puis relie les moments avec des petits mots : un jour, alors, soudain et enfin.",
+   "image": "lecon-401-chemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relie",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fois",
+     "texte": "Il était une fois…",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "jour",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un jour",
+       "jour"
+      ],
+      [
+       "Alors",
+       "alors"
+      ],
+      [
+       "Soudain",
+       "soudain"
+      ],
+      [
+       "Enfin",
+       "enfin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Dessine et raconte",
+   "texte": "Tu peux dessiner chaque moment avant de le raconter. Et ton conte n'a pas besoin d'être long !",
+   "image": "lecon-401-dessiner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessiner",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dessiner",
+     "texte": "Dessine, puis raconte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un conte a un début, un problème et une fin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-401-heros",
+       "texte": "Le début",
+       "detail": "qui ? où ?",
+       "au": "début"
+      },
+      {
+       "image": "lecon-401-noisettes-disparues",
+       "texte": "Le problème",
+       "detail": "que se passe-t-il ?",
+       "au": "problème"
+      },
+      {
+       "image": "lecon-401-festin",
+       "texte": "La fin",
+       "detail": "tout s’arrange",
+       "au": "fin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

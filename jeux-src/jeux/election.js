@@ -346,7 +346,7 @@ export default {
     async function campagne() {
       etape = 'campagne';
       hud.consigne('1. La campagne');
-      await api.attendre(dire("Bonsoir ! Ici Renardeau, en direct de la forêt : aujourd'hui, on élit le président !", 'Wave_One_Hand'));
+      await api.attendre(dire("Bonsoir ! Ici Riko, en direct de la forêt : aujourd'hui, on élit le président !", 'Wave_One_Hand'));
       await suite("Voter, c'est choisir ensemble qui décide. Et chaque voix compte !");
       for (const c of candidats) {
         c.cadre.visible = true;

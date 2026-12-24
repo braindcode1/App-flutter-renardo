@@ -1,0 +1,44 @@
+# Rend les leçons neuves avec leur prof : le projet HyperFrames (images, page, son) vient de la branche claude/amazing-bohr-8oa55n,
+# dossier projets-riko/<num> ; sinon projet-lecon.sh le fait à partir du scénario et de la voix de claude/lecons-maths-sciences. Lancé quand tool/riko/lots/neuves.txt change (« <num> <prof> » par ligne). Vidéos : « videos-riko ».
+name: Leçons neuves des profs
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/neuves.txt]
+permissions:
+  contents: write
+concurrency:
+  group: lecons-neuves
+jobs:
+  rendre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: npm ci
+        working-directory: jeux-src
+      - name: Rendre les leçons de cette part
+        run: |
+          rate=0; mkdir -p planches
+          git fetch -q --depth 1 origin claude/lecons-maths-sciences:refs/scenarios
+          git fetch -q --depth 1 origin claude/amazing-bohr-8oa55n
+          (cd jeux-src && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/renardeau-lecon.js)
+          while read -r num prof; do
+            P=; if ! git cat-file -e "FETCH_HEAD:projets-riko/$num" 2>/dev/null; then
+              P=$PWD/build/projets; bash tool/riko/projet-lecon.sh "$num" "$P" refs/scenarios < /dev/null || { echo "::warning::leçon $num : projet incomplet"; rate=1; continue; }
+            fi
+            PROJET=$P bash tool/riko/rendre-neuve.sh "$num" "$prof" || { echo "::warning::leçon $num à revoir"; rate=1; continue; }
+            bash tool/riko/en-ligne.sh "build/neuves/lecon-$num-$prof.mp4" || rate=1
+          done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/neuves.txt)
+          mv build/neuves/*.jpg planches/ 2>/dev/null || true; exit $rate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'planches-neuves-${{ matrix.part }}', path: planches, retention-days: 14 }

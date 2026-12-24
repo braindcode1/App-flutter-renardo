@@ -1,0 +1,71 @@
+{
+ "id": "com-439",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 20,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Ma bande dessinée",
+ "badge": "Lucía présente son cours",
+ "accroche": "À quoi sert une bulle en forme de nuage ?",
+ "pages": [
+  {
+   "texte": "Dans une BD, une bulle en nuage montre ce que le personnage pense, pas ce qu'il dit !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bulle simple",
+     "lignes": [
+      "il parle"
+     ]
+    },
+    "droite": {
+     "titre": "Bulle nuage",
+     "lignes": [
+      "il pense"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Moi aussi, je crée ma BD ! Chaque case montre un moment de l'histoire.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le début",
+     "L'action",
+     "Le problème",
+     "La fin"
+    ]
+   }
+  },
+  {
+   "texte": "Si je manque d'idées, une IA peut me proposer des dialogues pour remplir mes bulles.",
+   "dessin": {
+    "type": "mot",
+    "mot": "dialogues"
+   }
+  },
+  {
+   "texte": "Mais les dessins, c'est moi qui les fais ! C'est ce qui rend ma BD unique.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et vous, qui serait le héros de votre première case ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui sera votre héros ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel talent, Lucía ! Vivement la suite !"
+ },
+ "carte": 20,
+ "pays": "ee",
+ "relu": true,
+ "date": "2028-03-14"
+}

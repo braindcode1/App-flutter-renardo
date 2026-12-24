@@ -1,0 +1,73 @@
+{
+ "id": "com-414",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 172,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'aire du rectangle",
+ "badge": "Jade présente son cours",
+ "accroche": "Combien de carreaux dans ce rectangle ? Sans compter !",
+ "pages": [
+  {
+   "texte": "J'ai un rectangle de 5 cm sur 3 cm. Pour trouver son aire, je pourrais compter tous les carreaux…",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais il y a plus rapide ! 3 rangées de 5 carreaux, ça fait 5 fois 3 : 15 centimètres carrés.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "aire = longueur × largeur",
+     "5 × 3 = 15",
+     "aire = 15 cm²"
+    ]
+   }
+  },
+  {
+   "texte": "Et pour un carré ? C'est encore plus simple : côté fois côté !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Rectangle",
+     "lignes": [
+      "longueur × largeur"
+     ]
+    },
+    "droite": {
+     "titre": "Carré",
+     "lignes": [
+      "côté × côté"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Gros piège : dans 1 mètre carré, il n'y a pas 10, mais 100 décimètres carrés !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 × 10 = 100",
+     "1 m² = 100 dm²"
+    ]
+   }
+  },
+  {
+   "texte": "Un terrain de foot mesure environ 7 000 mètres carrés. Je vous laisse compter les carreaux ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Et l'aire de notre classe ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Calcul carré, Jade !"
+ },
+ "carte": 172,
+ "pays": "dm",
+ "relu": true,
+ "date": "2028-02-18"
+}

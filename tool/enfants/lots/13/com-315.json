@@ -1,0 +1,65 @@
+{
+ "id": "com-315",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 414,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Indonésie",
+ "badge": "Je découvre le monde",
+ "accroche": "Un théâtre où les acteurs sont des ombres !",
+ "pages": [
+  {
+   "texte": "Cap sur l'Asie, en Indonésie ! Sa capitale s'appelle Jakarta.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-id.webp",
+    "legende": "Jakarta"
+   }
+  },
+  {
+   "texte": "C'est un pays immense : trois fois et demie la France, avec 275 millions d'habitants !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "275 millions d'habitants",
+     "3,5 fois la France"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On y parle indonésien. Et on mange du nasi goreng, un délicieux riz sauté.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "indonésien",
+     "nasi goreng",
+     "riz sauté"
+    ]
+   }
+  },
+  {
+   "texte": "On y joue du gamelan et du théâtre d'ombres. Et le plus haut sommet atteint 4 884 mètres !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-id.webp",
+    "legende": "Indonésie"
+   }
+  },
+  {
+   "texte": "Et si on montait notre propre théâtre d'ombres dans la classe ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Un théâtre d'ombres en classe ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Magnifique voyage, Kenji !"
+ },
+ "carte": 414,
+ "pays": "id",
+ "relu": true,
+ "date": "2027-11-11"
+}

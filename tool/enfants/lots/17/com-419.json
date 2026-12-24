@@ -1,0 +1,69 @@
+{
+ "id": "com-419",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 271,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le pont des contraires",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quel est le contraire de « plein » ?",
+ "pages": [
+  {
+   "texte": "Pour traverser la rivière, il me faut un pont. Et ce pont est fait de… contraires !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le contraire de « plein » ?"
+   }
+  },
+  {
+   "texte": "Un mot est écrit sur le panneau. Je touche la planche qui porte son contraire, et le pont avance.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis le mot",
+     "Je cherche l'inverse",
+     "Je pose la planche"
+    ]
+   }
+  },
+  {
+   "texte": "Lourd, c'est léger. Rapide, c'est lent. Et le contraire de jour, c'est nuit !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un mot",
+     "lignes": [
+      "lourd",
+      "rapide",
+      "jour"
+     ]
+    },
+    "droite": {
+     "titre": "Son contraire",
+     "lignes": [
+      "léger",
+      "lent",
+      "nuit"
+     ]
+    },
+    "signe": "↔"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "On traverse la rivière ?",
+  "titre": "Le pont des contraires",
+  "texte": "Touchez la planche qui dit le contraire",
+  "kit": "pont-contraires",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bravo Zoé, le pont est solide !"
+ },
+ "carte": 271,
+ "pays": "ua",
+ "relu": true,
+ "date": "2028-02-23"
+}

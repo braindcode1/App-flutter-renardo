@@ -1,0 +1,157 @@
+{
+ "id": "devoir-435",
+ "serie": "devoir",
+ "lecon": 435,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Phrase simple, phrase complexe : les propositions",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Phrase simple, phrase complexe : les propositions",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Phrase simple, phrase complexe : les propositions.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 435,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Une proposition est un groupe de mots organisé autour d'un verbe conjugué.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 435
+   }
+  },
+  {
+   "texte": "Une seule proposition : la phrase est simple. Plusieurs : elle est complexe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "proposition",
+     "simple",
+     "complexe"
+    ]
+   }
+  },
+  {
+   "texte": "Les propositions sont comme des wagons, reliés de trois façons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 435,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Juxtaposées : une virgule ou un point-virgule les sépare.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Juxtaposées",
+    "src": 435,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "« Le vent souffle, les volets claquent. » Coordonnées : une conjonction de coordination les relie (mais, ou, et, donc, or, ni, car).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Coordonnées",
+     "mais"
+    ]
+   }
+  },
+  {
+   "texte": "« Il pleut, mais nous sortons. » Subordonnée : elle dépend d'une autre, la principale, et commence par un mot comme quand, si, que ou parce que.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mais",
+     "Subordonnée",
+     "principale",
+     "quand",
+     "si"
+    ]
+   }
+  },
+  {
+   "texte": "« Nous rentrons parce qu'il pleut. » Seule, « parce qu'il pleut » n'est pas complète : elle a besoin de l'autre wagon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 435,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour retenir les conjonctions de coordination, on récite une petite phrase : Mais où est donc Ornicar ?",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 435,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "proposition",
+     "verbe conjugué",
+     "simple",
+     "complexe",
+     "Juxtaposées",
+     "Coordonnées"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 435,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-10"
+}

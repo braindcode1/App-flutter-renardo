@@ -1,0 +1,118 @@
+{
+ "id": "devoir-151",
+ "serie": "devoir",
+ "lecon": 151,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Les tableaux et les diagrammes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les tableaux et les diagrammes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les tableaux et les diagrammes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 151,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour présenter des données, on peut faire un tableau : des lignes et des colonnes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 151
+   }
+  },
+  {
+   "texte": "Dans un tableau à double entrée, on lit une case au croisement d'une ligne et d'une colonne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tableau",
+     "tableau à double entrée"
+    ]
+   }
+  },
+  {
+   "texte": "Un diagramme en barres montre les nombres par des barres : plus la barre est haute, plus le nombre est grand.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "diagramme en barres",
+    "src": 151,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On repère tout de suite le plus grand et le plus petit ! Il faut toujours lire le titre et les graduations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titre",
+     "graduations"
+    ]
+   }
+  },
+  {
+   "texte": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 151,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "données",
+     "tableau",
+     "tableau à double entrée",
+     "diagramme en barres",
+     "titre",
+     "graduations"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 151,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-31"
+}

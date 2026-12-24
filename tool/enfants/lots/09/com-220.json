@@ -1,0 +1,82 @@
+{
+ "id": "com-220",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 364,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je lis bien la consigne",
+ "badge": "Lucas présente son cours",
+ "accroche": "Le secret pour ne plus rater un exercice ?",
+ "pages": [
+  {
+   "texte": "Parfois, on se trompe juste parce qu'on a lu trop vite ! Mon secret, c'est de bien lire la consigne.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "D'abord, je la lis en entier. Puis je cherche le verbe d'action : entoure, souligne, relie, calcule…",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "entoure",
+     "souligne",
+     "relie",
+     "calcule"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : « entoure en rouge les noms », ce n'est pas « souligne tous les mots » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Demandé",
+     "lignes": [
+      "entourer",
+      "en rouge",
+      "les noms"
+     ]
+    },
+    "droite": {
+     "titre": "Pas demandé",
+     "lignes": [
+      "souligner",
+      "tous les mots"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Parfois, il y a deux actions dans la même consigne : « Lis le texte, puis réponds aux questions. »",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Lis le texte",
+     "Réponds aux questions"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je relis la consigne et je contrôle mon travail. Vous essayez avec moi au prochain exercice ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Je lis en entier",
+     "Je trouve le verbe",
+     "Je relis à la fin"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Consigne parfaitement suivie, Lucas !"
+ },
+ "carte": 364,
+ "pays": "sz",
+ "relu": true,
+ "date": "2027-08-08"
+}

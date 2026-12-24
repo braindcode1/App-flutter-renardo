@@ -1,0 +1,56 @@
+{
+ "id": "com-177",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 518,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le puzzle du squelette",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où se range cet os ?",
+ "pages": [
+  {
+   "texte": "Oh là là, le squelette est en morceaux ! Riko a besoin de nous pour le remonter.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où va cet os ?"
+   }
+  },
+  {
+   "texte": "Riko me présente un os. Je cherche sa place sur le squelette, et je la touche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Riko montre un os",
+     "Je cherche sa place",
+     "Je la touche"
+    ]
+   }
+  },
+  {
+   "texte": "Os après os, le squelette se complète. Et moi, j'apprends comment mon corps est construit !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "os après os",
+     "mon squelette"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez faire le puzzle avec moi !",
+  "titre": "Le puzzle du squelette",
+  "texte": "Je remets chaque os à sa place.",
+  "kit": "squelette-puzzle",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tous les os sont là, Lucía !"
+ },
+ "carte": 518,
+ "pays": "ch",
+ "relu": true,
+ "date": "2027-06-26"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "com-449",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 304,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Vivre à la montagne ou au bord de la mer",
+ "badge": "Lucía présente son cours",
+ "accroche": "Montagne ou mer : où aimeriez-vous vivre ?",
+ "pages": [
+  {
+   "texte": "À la montagne, plus on monte, plus il fait froid. À la mer, on vit sur la côte, le littoral.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Montagne",
+     "lignes": [
+      "neige",
+      "vallées",
+      "chalets"
+     ]
+    },
+    "droite": {
+     "titre": "Mer",
+     "lignes": [
+      "plages",
+      "falaises",
+      "ports"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les chalets ont des toits en pente. Pourquoi ? Pour que la neige glisse !",
+   "dessin": {
+    "type": "question",
+    "texte": "Pourquoi un toit en pente ?"
+   }
+  },
+  {
+   "texte": "Pour monter au village, la route tourne, tourne et tourne encore : ce sont des lacets !",
+   "dessin": {
+    "type": "mot",
+    "mot": "lacets"
+   }
+  },
+  {
+   "texte": "Au bord de la mer, les bateaux de pêche rentrent au port. En été, beaucoup de monde vient se baigner.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le plus haut sommet de France, c'est le mont Blanc : environ 4 800 mètres ! Alors, mer ou montagne ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mont Blanc",
+     "environ 4 800 m"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On a pris un bon bol d'air, Lucía !"
+ },
+ "carte": 304,
+ "pays": "cv",
+ "relu": true,
+ "date": "2028-03-24"
+}

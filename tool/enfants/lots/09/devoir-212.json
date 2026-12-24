@@ -1,0 +1,160 @@
+{
+ "id": "devoir-212",
+ "serie": "devoir",
+ "lecon": 212,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Les chaînes alimentaires",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Les chaînes alimentaires",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les chaînes alimentaires.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 212,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Une chaîne alimentaire montre qui mange qui. La flèche veut dire « est mangé par » : gland → écureuil → martre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 212
+   }
+  },
+  {
+   "texte": "Au début de la chaîne, il y a toujours un végétal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "végétal",
+    "src": 212,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est un producteur : il fabrique sa propre matière grâce à la lumière, à l'eau, aux sels minéraux et au gaz carbonique de l'air.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "producteur",
+    "src": 212,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les animaux sont des consommateurs : ils mangent d'autres êtres vivants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "consommateurs",
+    "src": 212,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : herbe → criquet → grenouille → héron. Plusieurs chaînes qui se croisent forment un réseau alimentaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réseau alimentaire",
+    "src": 212,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si un maillon disparaît, toute la chaîne est perturbée : sans criquets, les grenouilles ont moins à manger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 212,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les décomposeurs, comme les champignons, les bactéries et certains petits animaux du sol, transforment les feuilles mortes et les cadavres en sels minéraux utiles aux plantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "décomposeurs",
+    "src": 212,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le héron cendré peut rester immobile de longues minutes dans l'eau avant d'attraper une grenouille ou un poisson.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 212,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chaîne alimentaire",
+     "est mangé par",
+     "végétal",
+     "producteur",
+     "consommateurs",
+     "réseau alimentaire"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 212,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-31"
+}

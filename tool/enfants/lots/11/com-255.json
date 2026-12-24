@@ -1,0 +1,72 @@
+{
+ "id": "com-255",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 121,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Lire et rapprocher deux documents",
+ "badge": "Léo présente son cours",
+ "accroche": "Deux documents valent-ils mieux qu'un seul ?",
+ "pages": [
+  {
+   "texte": "Un article sur les abeilles, un schéma de la ruche : séparés, c'est bien. Ensemble, c'est encore mieux !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le texte dit que les ouvrières fabriquent le miel. Le schéma montre où il est stocké : dans les alvéoles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le texte",
+     "lignes": [
+      "qui fabrique le miel"
+     ]
+    },
+    "droite": {
+     "titre": "Le schéma",
+     "lignes": [
+      "où il est stocké"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Avant de lire, je me pose deux questions : quelle est la nature du document, et quelle est sa source ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Sa nature : article, carte, photo",
+     "Sa source : d'où il vient"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Parfois, la réponse n'est écrite nulle part ! Je relie deux indices pour la trouver : c'est une inférence.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "indice + indice = réponse"
+    ]
+   }
+  },
+  {
+   "texte": "Et la légende sous une image, vous connaissez ? Pas de chevaliers : c'est le petit texte qui l'explique !",
+   "dessin": {
+    "type": "mot",
+    "mot": "légende"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu lis entre les lignes, Léo !"
+ },
+ "carte": 121,
+ "pays": "fi",
+ "relu": true,
+ "date": "2027-09-12"
+}

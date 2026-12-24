@@ -1,0 +1,118 @@
+{
+ "id": "devoir-013",
+ "serie": "devoir",
+ "lecon": 13,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Mes tables en s'amusant",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Mes tables en s'amusant",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mes tables en s'amusant.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 13,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "L'IA peut poser des questions de calcul sans s'arrêter, une par une, et te dire si ta réponse est juste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 13
+   }
+  },
+  {
+   "texte": "Le secret : c'est toi qui calcules dans ta tête ou sur ton cahier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "toi",
+    "src": 13,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Demande-lui de poser une seule question à la fois et d'attendre ta réponse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 13,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Comme ça, l'IA devient ton entraîneur, pas ta calculatrice !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 13,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Répéter un peu chaque jour aide mieux à retenir que réviser beaucoup une seule fois.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 13,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toi",
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 13,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-13"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "com-273",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 442,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Venezuela",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays où les enfants jouent dans un grand orchestre ?",
+ "pages": [
+  {
+   "texte": "Écoutez cette musique ! On est au Venezuela, où El Sistema fait jouer les enfants en orchestre.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ve.webp",
+    "legende": "Venezuela"
+   }
+  },
+  {
+   "texte": "La capitale, c'est Caracas. On parle espagnol, et la monnaie s'appelle le bolivar.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ve.webp",
+    "legende": "Caracas"
+   }
+  },
+  {
+   "texte": "Ce pays d'Amérique du Sud est plus grand que la France. Ses voisins sont le Brésil, la Colombie et le Guyana.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Brésil",
+     "Colombie",
+     "Guyana"
+    ]
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Pico Bolívar, atteint 4 978 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Sommet : Pico Bolívar",
+     "Altitude : 4 978 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour le goûter, je vous propose une arepa. Et de quel instrument joueriez-vous là-bas ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel instrument choisir ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo Kenji, ça sonne juste !"
+ },
+ "carte": 442,
+ "pays": "ve",
+ "relu": true,
+ "date": "2027-09-30"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "com-121",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 189,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les trois ports",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où, quand, pourquoi : quel port choisir ?",
+ "pages": [
+  {
+   "texte": "Un bateau arrive, avec une phrase sur sa voile. Mais dans quel port doit-il aller ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Où ?",
+     "Quand ?",
+     "Pourquoi ?"
+    ]
+   }
+  },
+  {
+   "texte": "Je lis les mots en or. « Sous la table » ? Ça dit où ! « En hiver » ? Ça dit quand !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Où ?",
+     "lignes": [
+      "sous la table",
+      "à la plage"
+     ]
+    },
+    "droite": {
+     "titre": "Quand ?",
+     "lignes": [
+      "en hiver",
+      "à midi"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et « à cause de la pluie » ? Ça explique pourquoi. Hop, au port !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "à cause de la pluie",
+     "grâce à toi",
+     "par gentillesse"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Maintenant, je sais à quelle question répond un complément. À vous de tenir la barre !",
+   "dessin": {
+    "type": "question",
+    "texte": "« Demain » : où, quand ou pourquoi ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Embarquez avec moi !",
+  "titre": "Les trois ports",
+  "texte": "J'envoie chaque bateau dans le bon port.",
+  "kit": "ports-complements",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Capitaine Samuel, mission réussie !"
+ },
+ "carte": 189,
+ "pays": "my",
+ "relu": true,
+ "date": "2027-05-01"
+}

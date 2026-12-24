@@ -1,0 +1,80 @@
+{
+ "id": "com-052",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 554,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Être citoyen français",
+ "badge": "Mei présente son cours",
+ "accroche": "Que peut-on faire le jour de ses 18 ans ?",
+ "pages": [
+  {
+   "texte": "À 18 ans, un citoyen français peut voter, et même être candidat à une élection !",
+   "dessin": {
+    "type": "mot",
+    "mot": "18 ans"
+   }
+  },
+  {
+   "texte": "Pour être citoyen français, il faut avoir la nationalité française. On l'a parfois dès la naissance.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On peut aussi devenir français plus tard, à certaines conditions.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dès la naissance",
+     "lignes": [
+      "un parent français"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "à certaines conditions"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "Un citoyen a des droits, comme voter, et des devoirs, comme respecter la loi et payer l'impôt.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Droits",
+     "lignes": [
+      "voter",
+      "être candidat"
+     ]
+    },
+    "droite": {
+     "titre": "Devoirs",
+     "lignes": [
+      "respecter la loi",
+      "payer l'impôt"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et la loi protège aussi les personnes d'une autre nationalité qui vivent en France.",
+   "dessin": {
+    "type": "question",
+    "texte": "La loi protège qui ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une présentation citoyenne, Mei !"
+ },
+ "carte": 554,
+ "pays": "fm",
+ "relu": true,
+ "date": "2027-02-21"
+}

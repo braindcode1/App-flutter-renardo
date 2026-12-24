@@ -1,0 +1,72 @@
+{
+ "id": "com-192",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 361,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je fais une vraie pause",
+ "badge": "Lucas présente son cours",
+ "accroche": "Regarder un écran, c'est une vraie pause ?",
+ "pages": [
+  {
+   "texte": "Je bâille, je gigote, je relis la même ligne… Mon cerveau me dit : « Pause ! »",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "je bâille",
+     "je gigote",
+     "je relis la même ligne"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un écran, ce n'est pas une vraie pause. Mes yeux et mon attention continuent de travailler !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un écran",
+     "lignes": [
+      "les yeux travaillent"
+     ]
+    },
+    "droite": {
+     "titre": "Une vraie pause",
+     "lignes": [
+      "tout se repose"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Alors, je bouge, je bois de l'eau ou je respire lentement pendant quelques minutes.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La plus grande des pauses, c'est la nuit ! Pendant que je dors, mon cerveau range ce que j'ai appris.",
+   "dessin": {
+    "type": "mot",
+    "mot": "9 à 12 heures de sommeil"
+   }
+  },
+  {
+   "texte": "Le dauphin, lui, dort avec une moitié de son cerveau. L'autre moitié reste éveillée !",
+   "dessin": {
+    "type": "parts",
+    "total": 2,
+    "prises": 1
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On respire… Bravo, Lucas !"
+ },
+ "carte": 361,
+ "pays": "kw",
+ "relu": true,
+ "date": "2027-07-11"
+}

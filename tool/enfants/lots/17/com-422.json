@@ -1,0 +1,77 @@
+{
+ "id": "com-422",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 322,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les aimants du verbe",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un aimant peut-il attraper un verbe ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, j'ai un aimant très spécial : il attrape les mots !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où se cache le verbe ?"
+   }
+  },
+  {
+   "texte": "Je lis la phrase et j'attrape d'abord le verbe. Ensuite, je cherche son sujet.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "J'attrape le verbe",
+     "Je trouve le sujet"
+    ]
+   }
+  },
+  {
+   "texte": "Mon astuce : je me demande « Qui est-ce qui… ? ». Qui est-ce qui chante ? Les oiseaux !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le sujet",
+     "lignes": [
+      "les oiseaux"
+     ]
+    },
+    "droite": {
+     "titre": "Le verbe",
+     "lignes": [
+      "chantent"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et quand le sujet change, le verbe change aussi : tu chantes, nous chantons, vous chantez.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "tu chantes",
+     "nous chantons",
+     "vous chantez"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Sortez vos aimants !",
+  "titre": "Les aimants du verbe",
+  "texte": "Attrapez le verbe, puis son sujet",
+  "kit": "aimants-sujet",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Attrapé ! Bravo, Zoé !"
+ },
+ "carte": 322,
+ "pays": "mg",
+ "relu": true,
+ "date": "2028-02-26"
+}

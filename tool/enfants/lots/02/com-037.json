@@ -1,0 +1,57 @@
+{
+ "id": "com-037",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 7,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le puzzle des briques",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment faire disparaître une ligne de briques ?",
+ "pages": [
+  {
+   "texte": "Des pièces de cubes tombent dans un puits. Si je les pose n'importe où, c'est vite la pagaille !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où poser cette pièce ?"
+   }
+  },
+  {
+   "texte": "Je déplace la pièce, je la tourne et je la pose. Il ne faut laisser aucun trou dans la ligne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Déplacer",
+     "Tourner",
+     "Poser"
+    ]
+   }
+  },
+  {
+   "texte": "Une ligne pleine disparaît, et je gagne un point ! Ce jeu m'apprend à imaginer les formes qui tournent.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ligne pleine",
+     "elle disparaît",
+     "un point !"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Ça tombe, à moi de jouer !",
+  "titre": "Le puzzle des briques",
+  "texte": "Remplis une ligne et elle disparaît.",
+  "kit": "blocs",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tout s'emboîte, Samuel !"
+ },
+ "carte": 7,
+ "pays": "sr",
+ "relu": true,
+ "date": "2027-02-06"
+}

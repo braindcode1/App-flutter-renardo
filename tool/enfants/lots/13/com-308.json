@@ -1,0 +1,59 @@
+{
+ "id": "com-308",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 211,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Vatican",
+ "badge": "Je découvre le monde",
+ "accroche": "Quel est le plus petit pays du monde ?",
+ "pages": [
+  {
+   "texte": "Mon pays est minuscule : c'est le Vatican, le plus petit État du monde ! Il a été créé en 1929.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-va.webp",
+    "legende": "Vatican"
+   }
+  },
+  {
+   "texte": "Il a un seul voisin, l'Italie. On y parle italien et latin, et on paie en euros.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "italien",
+     "latin",
+     "euro"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a environ 900 habitants. Son point le plus haut est une colline de 75 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "900 habitants",
+     "0,44 km²",
+     "une colline de 75 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Son trésor, c'est la chapelle Sixtine. Michel-Ange a peint son plafond ! Vous imaginez, peindre si haut ?",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-va.webp",
+    "legende": "Cité du Vatican"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Petit pays, grand exposé ! Bravo, Adam !"
+ },
+ "carte": 211,
+ "pays": "va",
+ "relu": true,
+ "date": "2027-11-04"
+}

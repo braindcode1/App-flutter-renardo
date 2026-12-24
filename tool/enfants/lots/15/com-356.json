@@ -1,0 +1,64 @@
+{
+ "id": "com-356",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 446,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le potager en carrés",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un potager de 12 carreaux, ça ressemble à quoi ?",
+ "pages": [
+  {
+   "texte": "Ici, je dessine mon potager ! On me donne un nombre de carreaux, et je l'agrandis en les touchant.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où ajouter un carreau ?"
+   }
+  },
+  {
+   "texte": "Les carreaux dedans, c'est l'aire. Le tour, avec la clôture, c'est le périmètre.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aire",
+     "lignes": [
+      "la surface"
+     ]
+    },
+    "droite": {
+     "titre": "Périmètre",
+     "lignes": [
+      "le tour"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Douze carreaux, ça peut faire 4 sur 3, ou 6 sur 2. Deux formes différentes, la même aire !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 3 = 12",
+     "6 × 2 = 12"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Au potager, je compte !",
+  "titre": "Le potager en carrés",
+  "texte": "Agrandis le potager, compte la clôture.",
+  "kit": "potager-aires",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu cultives bien tes maths, Zoé !"
+ },
+ "carte": 446,
+ "pays": "na",
+ "relu": true,
+ "date": "2027-12-22"
+}

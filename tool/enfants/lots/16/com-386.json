@@ -1,0 +1,87 @@
+{
+ "id": "com-386",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 220,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Les matériaux : bois, métal, verre, plastique",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "On fabrique du verre avec du sable ?",
+ "pages": [
+  {
+   "texte": "Une fenêtre en verre pour voir dehors, une casserole en métal pour cuire : à chaque objet son matériau !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le bois vient des arbres, et il flotte souvent. Le métal est dur, et souvent brillant.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le bois",
+     "lignes": [
+      "vient des arbres",
+      "flotte souvent"
+     ]
+    },
+    "droite": {
+     "titre": "Le métal",
+     "lignes": [
+      "dur",
+      "souvent brillant"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le verre est transparent mais fragile. Le plastique est léger et peut avoir toutes les couleurs.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le verre",
+     "lignes": [
+      "transparent",
+      "fragile"
+     ]
+    },
+    "droite": {
+     "titre": "Le plastique",
+     "lignes": [
+      "léger",
+      "coloré"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et oui, le verre est fait avec du sable ! On le chauffe très fort, jusqu'à ce qu'il fonde.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "du sable",
+     "on le chauffe",
+     "il fond",
+     "du verre"
+    ]
+   }
+  },
+  {
+   "texte": "Dernier piège : l'aimant attire le fer, mais pas tous les métaux. Vous le saviez ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "aimant et fer"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé clair comme du verre, Ibrahim !"
+ },
+ "carte": 220,
+ "pays": "jo",
+ "relu": true,
+ "date": "2028-01-21"
+}

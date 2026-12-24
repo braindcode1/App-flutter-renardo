@@ -1,0 +1,70 @@
+{
+ "id": "com-083",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 166,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La machine à voyager",
+ "badge": "Mon jeu préféré",
+ "accroche": "En quelle année a-t-on marché sur la Lune ?",
+ "pages": [
+  {
+   "texte": "Riko a une machine à voyager dans le temps ! Mais elle démarre seulement si on trouve la bonne période.",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à voyager dans le temps ?"
+   }
+  },
+  {
+   "texte": "Un évènement s'affiche, et je choisis sa période parmi cinq gros boutons. C'est juste ? On décolle !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis l'évènement",
+     "Je choisis la période",
+     "La machine part !"
+    ]
+   }
+  },
+  {
+   "texte": "1944 : les femmes ont le droit de vote. 1969 : on marche sur la Lune. 2002 : l'euro arrive dans nos poches !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1944",
+      "texte": "Droit de vote des femmes"
+     },
+     {
+      "date": "1969",
+      "texte": "On marche sur la Lune"
+     },
+     {
+      "date": "1989",
+      "texte": "Chute du mur de Berlin"
+     },
+     {
+      "date": "2002",
+      "texte": "L'euro dans nos poches"
+     }
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Ceinture, on part dans le temps !",
+  "titre": "La machine à voyager",
+  "texte": "Place chaque évènement dans sa période.",
+  "kit": "machine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Retour vers le présent réussi, Zoé !"
+ },
+ "carte": 166,
+ "pays": "cf",
+ "relu": true,
+ "date": "2027-03-24"
+}

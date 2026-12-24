@@ -1,0 +1,74 @@
+{
+ "id": "com-104",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 523,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "My recipe box",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une chaussure dans mes crêpes ? No, thank you!",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, je cuisine en anglais ! D'abord des crêpes, puis des biscuits écossais.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Des crêpes",
+     "Des biscuits écossais"
+    ]
+   }
+  },
+  {
+   "texte": "J'écoute l'étape de la recette, puis je touche le bon ingrédient. Flour ? Je prends la farine !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flour",
+     "eggs",
+     "milk",
+     "sugar",
+     "butter"
+    ]
+   }
+  },
+  {
+   "texte": "Mais attention aux pièges : un ballon ou une chaussette, ça ne se mange pas !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "In my pancakes",
+     "lignes": [
+      "flour",
+      "eggs",
+      "milk"
+     ]
+    },
+    "droite": {
+     "titre": "Not in my pancakes",
+     "lignes": [
+      "a ball",
+      "a shoe",
+      "a sock"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez cuisiner in English avec moi !",
+  "titre": "My recipe box",
+  "texte": "J'écoute la recette et je touche le bon ingrédient.",
+  "kit": "cuisine-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel chef, Zoé ! Yummy!"
+ },
+ "carte": 523,
+ "pays": "bs",
+ "relu": true,
+ "date": "2027-04-14"
+}

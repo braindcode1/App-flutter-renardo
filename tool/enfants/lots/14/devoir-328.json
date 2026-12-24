@@ -1,0 +1,155 @@
+{
+ "id": "devoir-328",
+ "serie": "devoir",
+ "lecon": 328,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "La Terre tourne sur elle-même",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "La Terre tourne sur elle-même",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Terre tourne sur elle-même.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 328,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "La Terre tourne sur elle-même comme une toupie, autour d'un axe imaginaire qui passe par le pôle Nord et le pôle Sud.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 328
+   }
+  },
+  {
+   "texte": "Elle fait un tour complet en 24 heures environ : c'est une journée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "24 heures",
+     "journée"
+    ]
+   }
+  },
+  {
+   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois. Du côté éclairé, c'est le jour ; de l'autre côté, c'est la nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jour",
+     "nuit"
+    ]
+   }
+  },
+  {
+   "texte": "En tournant, nous passons de l'un à l'autre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 328,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, le Soleil semble se lever du côté de l'est ; le soir, il semble se coucher du côté de l'ouest.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ouest",
+    "src": 328,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En réalité, ce n'est pas le Soleil qui tourne autour de nous : c'est la Terre qui tourne !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 328,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Quand il est midi en France, il fait nuit de l'autre côté de la Terre, en Nouvelle-Calédonie par exemple.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nuit",
+    "src": 328,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : on appelle cela le soleil de minuit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 328,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "axe",
+     "pôle Nord",
+     "pôle Sud",
+     "24 heures",
+     "journée",
+     "jour"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 328,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-24"
+}

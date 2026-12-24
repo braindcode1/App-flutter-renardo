@@ -1,0 +1,74 @@
+{
+ "id": "com-187",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 575,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "L'art de l'Antiquité",
+ "badge": "Hugo présente son cours",
+ "accroche": "Les statues antiques étaient-elles blanches ?",
+ "pages": [
+  {
+   "texte": "On les imagine toutes blanches… Pourtant, beaucoup de statues antiques étaient peintes de couleurs vives !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "On imagine",
+     "lignes": [
+      "du blanc"
+     ]
+    },
+    "droite": {
+     "titre": "Autrefois",
+     "lignes": [
+      "des couleurs vives"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les couleurs se sont effacées avec le temps. Dommage, non ?",
+   "dessin": {
+    "type": "question",
+    "texte": "De quelle couleur était la statue ?"
+   }
+  },
+  {
+   "texte": "Les vases grecs, eux, racontent souvent des mythes. Dans l'amphore, on gardait du vin ou de l'huile.",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'amphore"
+   }
+  },
+  {
+   "texte": "Et les Romains décoraient leurs sols avec des milliers de petits morceaux : les tesselles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la mosaïque",
+     "les tesselles"
+    ]
+   }
+  },
+  {
+   "texte": "Devant une œuvre, je dis ce que je vois, puis la matière, puis à quoi elle servait.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ce que je vois",
+     "La matière",
+     "À quoi ça servait"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel œil d'artiste, Hugo !"
+ },
+ "carte": 575,
+ "pays": "nr",
+ "relu": true,
+ "date": "2027-07-06"
+}

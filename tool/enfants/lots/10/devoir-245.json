@@ -1,0 +1,160 @@
+{
+ "id": "devoir-245",
+ "serie": "devoir",
+ "lecon": 245,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "La commune et le maire",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "La commune et le maire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La commune et le maire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 245,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "La France est partagée en près de 35 000 communes : des villages et des villes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 245
+   }
+  },
+  {
+   "texte": "Chaque commune a sa mairie, aussi appelée hôtel de ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "mairie",
+    "src": 245,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les électeurs de la commune élisent le conseil municipal pour 6 ans. Ensuite, le conseil municipal élit le maire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "conseil municipal",
+     "6 ans",
+     "maire"
+    ]
+   }
+  },
+  {
+   "texte": "Le maire et son conseil s'occupent de la vie de tous les jours : les écoles maternelles et élémentaires, la cantine, les parcs, les routes de la commune, la bibliothèque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maire",
+    "src": 245,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le maire célèbre aussi les mariages et enregistre les naissances.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maire",
+    "src": 245,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Lors des cérémonies, il porte une écharpe tricolore, bleu, blanc, rouge.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écharpe tricolore",
+    "src": 245,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Dans certaines communes, les élèves élisent même un conseil municipal des enfants !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "conseil municipal",
+    "src": 245,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Certaines communes françaises comptent moins de dix habitants, alors que Paris en compte plus de deux millions.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 245,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "35 000 communes",
+     "mairie",
+     "conseil municipal",
+     "6 ans",
+     "maire",
+     "écharpe tricolore"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 245,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-02"
+}

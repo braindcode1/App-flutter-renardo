@@ -1,0 +1,77 @@
+{
+ "id": "com-240",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 343,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je réagis",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quelqu'un se fait embêter : on fait quoi ?",
+ "pages": [
+  {
+   "texte": "Quand quelqu'un subit des moqueries chaque jour, on peut agir. Ce jeu m'apprend à bien réagir.",
+   "dessin": {
+    "type": "question",
+    "texte": "Je vois ça : je fais quoi ?"
+   }
+  },
+  {
+   "texte": "Je lis la situation, puis je touche la bonne réaction : ne pas se moquer, aider, en parler à un adulte.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Ne pas se moquer",
+     "Aider",
+     "En parler à un adulte"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À retenir : ce n'est jamais la faute de la victime. Et en parler à un adulte, ce n'est pas rapporter !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En parler",
+     "lignes": [
+      "c'est aider"
+     ]
+    },
+    "droite": {
+     "titre": "Rapporter",
+     "lignes": [
+      "ce n'est pas ça !"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On peut aussi appeler le 3018 : c'est gratuit et confidentiel. Gardez bien ce numéro !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3018",
+     "gratuit",
+     "confidentiel"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je choisis la bonne réaction !",
+  "titre": "Je réagis",
+  "texte": "Aider, en parler, ne jamais se moquer",
+  "kit": "non-harcelement",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Des mots courageux, merci Lucía !"
+ },
+ "carte": 343,
+ "pays": "tv",
+ "relu": true,
+ "date": "2027-08-28"
+}

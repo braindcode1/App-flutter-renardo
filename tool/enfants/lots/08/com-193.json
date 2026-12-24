@@ -1,0 +1,66 @@
+{
+ "id": "com-193",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 597,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Des objets qui chantent",
+ "badge": "Tom présente son cours",
+ "accroche": "Une cuisine peut-elle faire de la musique ?",
+ "pages": [
+  {
+   "texte": "Pas besoin d'instrument pour faire de la musique ! Une boîte et une cuillère en bois, et c'est parti.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une boîte",
+     "une cuillère en bois"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux frapper une boîte, frotter deux cartons ou secouer un pot rempli de riz.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frapper",
+     "frotter",
+     "secouer"
+    ]
+   }
+  },
+  {
+   "texte": "Écoutez bien : le métal tinte, le bois fait « toc », et le plastique fait un son plus sourd.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le métal tinte",
+     "le bois fait « toc »",
+     "le plastique : un son sourd"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je tape doucement sur un verre solide. Plus il y a d'eau dedans, plus le son est grave !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1761, Benjamin Franklin a inventé un instrument avec des bols en verre : l'harmonica de verre !",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'harmonica de verre"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel concert, Tom !"
+ },
+ "carte": 597,
+ "pays": "am",
+ "relu": true,
+ "date": "2027-07-12"
+}

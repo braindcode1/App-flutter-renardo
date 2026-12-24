@@ -1,0 +1,134 @@
+{
+ "id": "devoir-048",
+ "serie": "devoir",
+ "lecon": 48,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "Les chasseurs-cueilleurs",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Les chasseurs-cueilleurs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les chasseurs-cueilleurs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 48,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Au Paléolithique, les humains sont nomades : ils se déplacent pour suivre les animaux et trouver de la nourriture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 48
+   }
+  },
+  {
+   "texte": "Ils chassent, pêchent et cueillent des fruits et des plantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chassent",
+     "pêchent",
+     "cueillent"
+    ]
+   }
+  },
+  {
+   "texte": "Ils taillent des outils en pierre, maîtrisent le feu et s'habillent de peaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "feu",
+    "src": 48,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sur les parois de certaines grottes, ils ont peint des chevaux, des aurochs et des cerfs : c'est l'art pariétal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "art pariétal",
+    "src": 48,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En France, la grotte de Lascaux, en Dordogne, est célèbre pour ses peintures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Lascaux",
+    "src": 48,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour protéger les peintures, la vraie grotte de Lascaux est fermée au public : on visite une copie fidèle.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 48,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Paléolithique",
+     "nomades",
+     "chassent",
+     "pêchent",
+     "cueillent",
+     "feu"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 48,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-17"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "devoir-002",
+ "serie": "devoir",
+ "lecon": 2,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Robot ou IA ?",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Robot ou IA ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Robot ou IA ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 2,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Un robot est une machine qui bouge : un bras qui fabrique des voitures, un aspirateur qui roule tout seul.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 2
+   }
+  },
+  {
+   "texte": "Une IA est un programme : elle peut vivre dans un téléphone, un ordinateur ou une enceinte, sans bras ni jambes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "IA",
+    "src": 2,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Certains robots utilisent une IA pour voir les obstacles ou comprendre une phrase, mais beaucoup de robots n'en ont pas du tout !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "IA",
+    "src": 2,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920. Il vient d'un mot qui veut dire « travail ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 2,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "robot",
+     "IA"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 2,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-02"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "com-232",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 196,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Décrire quelqu'un : alto, bajo, simpático",
+ "badge": "Noé présente son cours",
+ "accroche": "Attention : en espagnol, largo ne veut pas dire large !",
+ "pages": [
+  {
+   "texte": "¡Hola! Je vais vous décrire des animaux en espagnol. El oso es alto : l'ours est grand.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour un féminin, le -o devient souvent -a : alto, alta ; bajo, baja. La tortuga es baja, la tortue est petite.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Masculin",
+     "lignes": [
+      "alto",
+      "bajo",
+      "simpático"
+     ]
+    },
+    "droite": {
+     "titre": "Féminin",
+     "lignes": [
+      "alta",
+      "baja",
+      "simpática"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour les cheveux et les yeux, je dis tiene. Tiene los ojos azules : il ou elle a les yeux bleus.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "es → il est, elle est",
+     "tiene → il a, elle a"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et voici le piège : largo veut dire long, pas large ! C'est un faux ami.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Largo",
+     "lignes": [
+      "long"
+     ]
+    },
+    "droite": {
+     "titre": "Large",
+     "lignes": [
+      "autre chose !"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Maintenant, qui veut décrire son voisin ou sa voisine en espagnol ?",
+   "dessin": {
+    "type": "question",
+    "texte": "¿Alto, bajo o simpático?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy simpático, Noé !"
+ },
+ "carte": 196,
+ "pays": "sr",
+ "relu": true,
+ "date": "2027-08-20"
+}

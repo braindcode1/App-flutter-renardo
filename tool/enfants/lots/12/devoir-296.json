@@ -1,0 +1,169 @@
+{
+ "id": "devoir-296",
+ "serie": "devoir",
+ "lecon": 296,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "L'ordinateur et ses parties",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "L'ordinateur et ses parties",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'ordinateur et ses parties.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 296,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Un ordinateur est une machine qui traite des informations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 296
+   }
+  },
+  {
+   "texte": "Il a des parties qu'on peut toucher, le matériel, et des programmes, les logiciels.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "matériel",
+     "logiciels"
+    ]
+   }
+  },
+  {
+   "texte": "Les périphériques d'entrée font entrer les informations : clavier, souris, micro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "périphériques d'entrée",
+    "src": 296,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le processeur, dans l'unité centrale, fait les calculs très vite : c'est un peu le cerveau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "processeur",
+    "src": 296,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La mémoire garde les informations : certaines s'effacent quand on éteint, d'autres sont stockées sur un disque pour plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mémoire",
+     "stockées"
+    ]
+   }
+  },
+  {
+   "texte": "Les périphériques de sortie font sortir le résultat : écran, imprimante, haut-parleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "écran",
+     "imprimante",
+     "haut-parleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : tu tapes un mot au clavier (entrée), l'ordinateur le traite, puis il s'affiche à l'écran (sortie).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ordinateur",
+    "src": 296,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une tablette est aussi un ordinateur, en plus petit !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ordinateur",
+    "src": 296,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'un des premiers ordinateurs, construit en 1946, pesait environ 30 tonnes et remplissait une grande salle.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 296,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ordinateur",
+     "matériel",
+     "logiciels",
+     "périphériques d'entrée",
+     "processeur",
+     "mémoire"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 296,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-23"
+}

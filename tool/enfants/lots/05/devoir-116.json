@@ -1,0 +1,141 @@
+{
+ "id": "devoir-116",
+ "serie": "devoir",
+ "lecon": 116,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Ce que le texte dit, ce qu'il laisse deviner",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Ce que le texte dit, ce qu'il laisse deviner",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ce que le texte dit, ce qu'il laisse deviner.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 116,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Dans un texte, certaines informations sont explicites : elles sont écrites noir sur blanc.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 116
+   }
+  },
+  {
+   "texte": "D'autres sont implicites : il faut les déduire grâce à des indices.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "implicites",
+     "déduire"
+    ]
+   }
+  },
+  {
+   "texte": "Lis : « Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "parapluie",
+     "bottes"
+    ]
+   }
+  },
+  {
+   "texte": "« Elle file se réchauffer près du radiateur. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "radiateur",
+    "src": 116,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le texte ne dit pas qu'il pleut ni qu'il fait froid, mais le parapluie qui dégouline, les bottes et le radiateur le font comprendre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "parapluie",
+     "bottes",
+     "radiateur"
+    ]
+   }
+  },
+  {
+   "texte": "Pour lire ce texte à voix haute, on le prépare : on repère la ponctuation et les groupes de mots, et on règle sa voix, ni trop vite ni trop bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prépare",
+     "groupes de mots"
+    ]
+   }
+  },
+  {
+   "texte": "Les auteurs de romans policiers cachent des indices partout : un lecteur attentif peut trouver le coupable avant la fin !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 116,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "explicites",
+     "implicites",
+     "déduire",
+     "parapluie",
+     "bottes",
+     "radiateur"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 116,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-26"
+}

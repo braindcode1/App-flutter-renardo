@@ -1,0 +1,69 @@
+{
+ "id": "com-002",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 35,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La machine à trier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Et si on faisait l'école à une I.A. ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, les rôles sont inversés : c'est nous qui apprenons quelque chose à une I.A. !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui apprend à qui ?"
+   }
+  },
+  {
+   "texte": "On lui montre douze exemples. À chaque fois, on choisit : animal ou objet ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Animal",
+     "lignes": [
+      "hibou",
+      "tortue",
+      "abeille"
+     ]
+    },
+    "droite": {
+     "titre": "Objet",
+     "lignes": [
+      "vélo",
+      "tasse",
+      "montre"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Moi, j'ai compris un secret : une I.A. ne devine pas toute seule, elle apprend avec des exemples.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je montre",
+     "Je trie",
+     "L'I.A. apprend"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "On trie ensemble ?",
+  "titre": "La machine à trier",
+  "texte": "Animal ou objet ? Douze exemples à montrer !",
+  "kit": "tri",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bien trié, Zoé !"
+ },
+ "carte": 35,
+ "pays": "gt",
+ "relu": true,
+ "date": "2027-01-02"
+}

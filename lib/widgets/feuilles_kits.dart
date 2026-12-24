@@ -166,7 +166,7 @@ class ModeEmploi extends StatelessWidget {
               const SizedBox(width: 26),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('LES JEUX EN PAPIER DE RENARDEAU', style: texteCarte.copyWith(fontSize: 15, fontWeight: FontWeight.w800, color: kit.couleur)),
+                  Text('LES JEUX EN PAPIER DE RIKO', style: texteCarte.copyWith(fontSize: 15, fontWeight: FontWeight.w800, color: kit.couleur)),
                   Text(kit.titre, style: titreCarte.copyWith(fontSize: 44, height: 1.05)),
                   const SizedBox(height: 4),
                   Text(kit.accroche, style: texteCarte.copyWith(fontSize: 20)),
@@ -324,8 +324,8 @@ FeuilleKit _avion(Kit k) {
       p.texte('2', const Offset(168, 58), 6, titre: true, couleur: _pli);
       p.texte('3', const Offset(158, 118), 6, titre: true, couleur: _pli);
       p.texte('4', const Offset(123, 100), 6, titre: true, couleur: _pli);
-      p.texte('AIR RENARDEAU', const Offset(150, 288), 7, titre: true, largeur: 70);
-      p.texte('AIR RENARDEAU', const Offset(60, 288), 7, titre: true, largeur: 70);
+      p.texte('AIR RIKO', const Offset(150, 288), 7, titre: true, largeur: 70);
+      p.texte('AIR RIKO', const Offset(60, 288), 7, titre: true, largeur: 70);
       p.texte('Plis 1, 2, 3 et 4, dans l\'ordre. Pose la feuille à l\'envers pour commencer.', const Offset(26, 40), 3.4, largeur: 38);
     },
   );

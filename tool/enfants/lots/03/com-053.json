@@ -1,0 +1,76 @@
+{
+ "id": "com-053",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 571,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "La perspective",
+ "badge": "Rayan présente son cours",
+ "accroche": "Comment faire entrer une longue route dans une feuille ?",
+ "pages": [
+  {
+   "texte": "Ma feuille est toute plate. Et pourtant, je peux vous faire croire qu'elle est profonde !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon premier secret : ce qui est loin se dessine plus petit, et souvent plus haut sur la feuille.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tout près",
+     "lignes": [
+      "grand",
+      "couleurs vives"
+     ]
+    },
+    "droite": {
+     "titre": "Très loin",
+     "lignes": [
+      "petit",
+      "couleurs pâles"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour une route, je trace l'horizon, puis un point dessus. Les deux bords se rejoignent à ce point !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La ligne d'horizon",
+     "Le point de fuite",
+     "Les bords de la route"
+    ]
+   }
+  },
+  {
+   "texte": "Ce point magique a un nom : le point de fuite. En vrai, les bords ne se touchent jamais !",
+   "dessin": {
+    "type": "mot",
+    "mot": "point de fuite"
+   }
+  },
+  {
+   "texte": "Au quinzième siècle, à Florence, l'architecte Brunelleschi faisait déjà des expériences là-dessus.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Florence",
+     "quinzième siècle",
+     "Brunelleschi"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu vois loin, Rayan !"
+ },
+ "carte": 571,
+ "pays": "tr",
+ "relu": true,
+ "date": "2027-02-22"
+}

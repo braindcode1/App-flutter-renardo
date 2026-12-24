@@ -1,0 +1,72 @@
+{
+ "id": "com-488",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 616,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Majeur ou mineur : l'humeur de la musique",
+ "badge": "Priya présente son cours",
+ "accroche": "Une seule note peut-elle rendre une musique triste ?",
+ "pages": [
+  {
+   "texte": "Je joue do, mi, sol : ça sonne plutôt joyeux. Je baisse une seule note… et l'humeur change !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le mi devient mi bémol, la touche noire juste à sa gauche. L'accord majeur devient mineur !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Majeur",
+     "lignes": [
+      "do - mi - sol"
+     ]
+    },
+    "droite": {
+     "titre": "Mineur",
+     "lignes": [
+      "do - mi bémol - sol"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Souvent, on trouve le majeur joyeux et le mineur triste. Mais c'est une habitude, pas une loi !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mineur"
+   }
+  },
+  {
+   "texte": "Une musique mineure et rapide peut donner envie de danser ! Le tempo compte, et nos souvenirs aussi.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le tempo",
+     "les nuances",
+     "le timbre",
+     "nos souvenirs"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Deux personnes peuvent ressentir des choses différentes. Et toutes les deux ont raison !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et vous, que ressentez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu nous as fait vibrer, Priya !"
+ },
+ "carte": 616,
+ "pays": "ao",
+ "relu": true,
+ "date": "2028-05-02"
+}

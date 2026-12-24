@@ -1,0 +1,78 @@
+{
+ "id": "com-445",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 499,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "L'écosystème de la mare",
+ "badge": "Sofia présente son cours",
+ "accroche": "Que se passe-t-il si la mare sèche trop tôt ?",
+ "pages": [
+  {
+   "texte": "Une mare, ce n'est pas juste de l'eau ! C'est tout un petit monde où chacun est lié aux autres.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il y a le milieu, comme l'eau et la lumière, et les êtres vivants. Ensemble, c'est un écosystème.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le milieu",
+     "lignes": [
+      "l'eau",
+      "la lumière",
+      "la vase"
+     ]
+    },
+    "droite": {
+     "titre": "Les vivants",
+     "lignes": [
+      "la grenouille",
+      "la libellule",
+      "le roseau"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "La grenouille mange des insectes. La libellule se pose sur le roseau. Tout le monde compte !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Grenouille : mange des insectes",
+     "Roseau : porte la libellule",
+     "Plantes : donnent de l'oxygène"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La libellule commence sa vie sous l'eau, en larve. Pour certaines, ça dure plusieurs années !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Larve sous l'eau",
+     "Libellule dans l'air"
+    ]
+   }
+  },
+  {
+   "texte": "Alors, si la mare sèche trop tôt, tout l'écosystème est touché. Prenons-en soin !",
+   "dessin": {
+    "type": "mot",
+    "mot": "écosystème"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On a plongé avec toi, Sofia !"
+ },
+ "carte": 499,
+ "pays": "kp",
+ "relu": true,
+ "date": "2028-03-20"
+}

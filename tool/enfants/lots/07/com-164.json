@@ -1,0 +1,71 @@
+{
+ "id": "com-164",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 358,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Je retiens en me posant des questions",
+ "badge": "Lucas présente son cours",
+ "accroche": "Relire dix fois sa leçon, ça suffit ?",
+ "pages": [
+  {
+   "texte": "Relire, relire, relire… On croit savoir sa leçon, mais ce n'est pas suffisant !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Relire",
+     "lignes": [
+      "je crois savoir"
+     ]
+    },
+    "droite": {
+     "titre": "Me tester",
+     "lignes": [
+      "je retiens mieux"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Ma méthode : je lis, je ferme mon cahier, je me pose une question, puis je vérifie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "Je ferme mon cahier",
+     "Je me questionne",
+     "Je vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Combien de pattes a une araignée ? Je cherche dans ma tête… Huit ! Je vérifie : c'est ça !",
+   "dessin": {
+    "type": "question",
+    "texte": "Combien de pattes a une araignée ?"
+   }
+  },
+  {
+   "texte": "À chaque fois, le chemin dans ma mémoire devient plus solide, comme un sentier dans la forêt.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Des chercheurs l'ont montré, et ils appellent cela « l'effet de test ». On essaie ce soir ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'effet de test"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle mémoire, Lucas !"
+ },
+ "carte": 358,
+ "pays": "sd",
+ "relu": true,
+ "date": "2027-06-13"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "com-206",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 507,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "De la fleur au fruit",
+ "badge": "Kenji présente son cours",
+ "accroche": "La cerise était une fleur : vous le saviez ?",
+ "pages": [
+  {
+   "texte": "Avant d'être une cerise, c'était une fleur ! Je vous raconte comment elle se transforme.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans la fleur, les étamines portent le pollen. Au centre, le pistil contient des ovules.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pétales",
+     "étamines",
+     "pistil"
+    ]
+   }
+  },
+  {
+   "texte": "L'abeille vient boire le nectar et du pollen colle à ses poils. Elle en dépose sur une autre fleur : c'est la pollinisation !",
+   "dessin": {
+    "type": "mot",
+    "mot": "pollinisation"
+   }
+  },
+  {
+   "texte": "Ensuite, les pétales tombent. L'ovule fécondé devient une graine, et l'ovaire devient le fruit.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans la fleur",
+     "lignes": [
+      "ovule fécondé",
+      "ovaire"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "graine",
+      "fruit"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Le plus drôle : pour les scientifiques, la tomate et la courgette sont des fruits, car elles contiennent des graines !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tomate",
+     "courgette",
+     "concombre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui porte ses fruits, Kenji !"
+ },
+ "carte": 507,
+ "pays": "ht",
+ "relu": true,
+ "date": "2027-07-25"
+}

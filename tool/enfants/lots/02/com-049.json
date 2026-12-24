@@ -1,0 +1,65 @@
+{
+ "id": "com-049",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 176,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Cuba",
+ "badge": "Je découvre le monde",
+ "accroche": "Sur quelle île est né le son ?",
+ "pages": [
+  {
+   "texte": "Une île et de la musique : bienvenue à Cuba, dans les Caraïbes !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cu.webp",
+    "legende": "Cuba"
+   }
+  },
+  {
+   "texte": "La capitale s'appelle La Havane. On y parle espagnol et on paie avec des pesos.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cu.webp",
+    "legende": "La Havane"
+   }
+  },
+  {
+   "texte": "Le son, c'est aussi une musique, et elle est née ici !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le son",
+     "une musique",
+     "née à Cuba"
+    ]
+   }
+  },
+  {
+   "texte": "Au repas, on me sert la ropa vieja : du bœuf effiloché, en petits fils.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Ropa vieja",
+     "Du bœuf effiloché"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'île est cinq fois plus petite que la France, mais son Pico Turquino monte à 1 974 mètres !",
+   "dessin": {
+    "type": "question",
+    "texte": "On danse ou on grimpe ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu nous as fait danser, Sofia !"
+ },
+ "carte": 176,
+ "pays": "cu",
+ "relu": true,
+ "date": "2027-02-18"
+}

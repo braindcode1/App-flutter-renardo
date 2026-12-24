@@ -1,0 +1,75 @@
+{
+ "id": "com-087",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 542,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "Lire un paysage",
+ "badge": "Samuel présente son cours",
+ "accroche": "Et si les pierres te racontaient une histoire ?",
+ "pages": [
+  {
+   "texte": "Un géologue regarde un paysage comme un enquêteur. Moi aussi, je cherche des indices !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Indice un : le relief, la forme du terrain. Une vallée est souvent creusée par une rivière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "relief",
+     "vallée",
+     "rivière"
+    ]
+   }
+  },
+  {
+   "texte": "Indice deux : les roches. Le calcaire est souvent clair, le granite est dur et plein de petits grains.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Calcaire",
+     "lignes": [
+      "souvent clair"
+     ]
+    },
+    "droite": {
+     "titre": "Granite",
+     "lignes": [
+      "dur",
+      "petits grains"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Indice trois : l'eau et le vent usent les roches. C'est l'érosion !",
+   "dessin": {
+    "type": "mot",
+    "mot": "érosion"
+   }
+  },
+  {
+   "texte": "Et les galets, pourquoi sont-ils ronds ? L'eau les a roulés et frottés pendant très longtemps.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'eau les roule",
+     "Ils se frottent",
+     "Ils sont ronds"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Belle enquête, Samuel !"
+ },
+ "carte": 542,
+ "pays": "iq",
+ "relu": true,
+ "date": "2027-03-28"
+}

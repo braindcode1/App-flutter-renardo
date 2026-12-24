@@ -277,9 +277,9 @@ export default {
     api.boutons([]);
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Traverse avec Renardeau');
+    hud.consigne('Traverse avec Riko');
     hud.question(IDEE);
-    api.dire(`Traverse avec Renardeau ! ${IDEE} Papi Mouton est l'adulte qui t'accompagne.`);
+    api.dire(`Traverse avec Riko ! ${IDEE} Papi Mouton est l'adulte qui t'accompagne.`);
     exposer();
 
     // Renardeau arrive au bord du trottoir, puis se tourne vers l'enfant

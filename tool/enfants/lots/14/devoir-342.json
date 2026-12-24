@@ -1,0 +1,167 @@
+{
+ "id": "devoir-342",
+ "serie": "devoir",
+ "lecon": 342,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Mon cœur bat plus vite",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Mon cœur bat plus vite",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mon cœur bat plus vite.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 342,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Le cœur est un muscle à peu près gros comme ton poing. Il est placé dans ta poitrine, un peu à gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 342
+   }
+  },
+  {
+   "texte": "Il fonctionne comme une pompe : il envoie le sang dans tout le corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pompe",
+     "sang"
+    ]
+   }
+  },
+  {
+   "texte": "Le sang transporte l'oxygène de l'air que tu respires.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sang",
+     "oxygène"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu cours, tes muscles travaillent beaucoup et ont besoin de plus d'oxygène.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "oxygène",
+    "src": 342,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Alors ton cœur bat plus vite et tu respires plus fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cœur",
+     "plus vite"
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux sentir chaque battement grâce au pouls, au poignet ou dans le cou.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pouls",
+    "src": 342,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Au repos, le cœur d'un enfant bat environ 80 fois par minute.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cœur",
+    "src": 342,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Après une course, il peut dépasser 150 battements par minute ! Quand tu te reposes, il ralentit peu à peu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 342,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le cœur d'un adulte bat environ 100 000 fois par jour, sans jamais s'arrêter pour se reposer.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 342,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cœur",
+     "muscle",
+     "pompe",
+     "sang",
+     "oxygène",
+     "plus vite"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 342,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-08"
+}

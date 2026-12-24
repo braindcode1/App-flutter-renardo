@@ -1,0 +1,71 @@
+{
+ "id": "com-379",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 8,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Explique-moi comme si j'avais 8 ans",
+ "badge": "Lucía présente son cours",
+ "accroche": "C'est trop compliqué ? J'ai une phrase magique !",
+ "pages": [
+  {
+   "texte": "Parfois, une explication est pleine de mots compliqués. Et là, on n'y comprend rien !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Avec une IA, je demande : « Explique-moi comme si j'avais 8 ans. » Et tout devient plus simple !",
+   "dessin": {
+    "type": "question",
+    "texte": "Explique-moi comme si j'avais 8 ans"
+   }
+  },
+  {
+   "texte": "Je peux aussi demander un exemple de tous les jours, et recommencer autant de fois que je veux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un exemple",
+     "un dessin avec des mots",
+     "encore une fois"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tricher",
+     "lignes": [
+      "copier sans comprendre"
+     ]
+    },
+    "droite": {
+     "titre": "Apprendre",
+     "lignes": [
+      "chercher à comprendre"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et pour vérifier que j'ai compris ? J'explique l'idée à quelqu'un d'autre. C'est ce que je fais, là !",
+   "dessin": {
+    "type": "mot",
+    "mot": "j'explique à mon tour"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Limpide, Lucía ! Tout est compris !"
+ },
+ "carte": 8,
+ "pays": "et",
+ "relu": true,
+ "date": "2028-01-14"
+}

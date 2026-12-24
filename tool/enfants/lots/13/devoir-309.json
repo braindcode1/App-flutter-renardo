@@ -1,0 +1,151 @@
+{
+ "id": "devoir-309",
+ "serie": "devoir",
+ "lecon": 309,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Les quartiers d'une ville",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Les quartiers d'une ville",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les quartiers d'une ville.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 309,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Une ville est faite de plusieurs quartiers, qui n'ont pas tous la même fonction.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 309
+   }
+  },
+  {
+   "texte": "Le centre-ville est souvent la partie la plus ancienne : on y trouve la mairie, des monuments, des rues étroites et beaucoup de commerces.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre-ville",
+     "mairie",
+     "commerces"
+    ]
+   }
+  },
+  {
+   "texte": "Les quartiers résidentiels servent surtout à habiter : on y voit des maisons, des immeubles, des écoles et des parcs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quartiers",
+     "quartiers résidentiels"
+    ]
+   }
+  },
+  {
+   "texte": "À la sortie de la ville, en périphérie, on trouve des zones commerciales avec de grands magasins et des parkings, et des zones d'activités avec des entrepôts et des usines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périphérie",
+     "zones commerciales",
+     "zones d'activités"
+    ]
+   }
+  },
+  {
+   "texte": "Les communes autour d'une grande ville forment sa banlieue.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "banlieue",
+    "src": 309,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour aller d'un quartier à l'autre, on prend le bus, le tramway, le vélo ou la voiture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 309,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, beaucoup de villes françaises étaient entourées de remparts.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 309,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Quand on les a démolis, on a souvent tracé de larges boulevards à leur place.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quartiers",
+     "centre-ville",
+     "mairie",
+     "commerces",
+     "quartiers résidentiels",
+     "périphérie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 309,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-05"
+}

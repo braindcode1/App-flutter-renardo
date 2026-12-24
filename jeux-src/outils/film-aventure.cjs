@@ -9,7 +9,9 @@ const T = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-
 // seuls les fichiers de assets/, listés au départ, sont servis (et seulement à cette machine)
 const FICHIERS = new Map(fs.readdirSync(A, { recursive: true }).map((f) => [f.split(path.sep).join('/'), path.join(A, f)]));
 const demande = (p) => (p === '/' ? 'jeux/aventure.html' : p.startsWith('/polices/') ? 'fonts/Baloo2-800.ttf' : p.startsWith('/3d/') || p.startsWith('/renardeau/') || p.startsWith('/voix/') ? p.slice(1) : p.startsWith('/musique/') ? `musique/aventure${p.slice(8)}` : `jeux${p}`);
-const srv = http.createServer((q, r) => { const f = FICHIERS.get(demande(decodeURI(q.url.split('?')[0]))); if (!f) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
+// Riko (PERSO=<id> pour un autre) : son fichier, puis les gestes communs, comme lib/jeux/serveur.dart
+const RIKO = Buffer.concat([FICHIERS.get(`3d/profs/${process.env.PERSO || 'riko'}.bin`), FICHIERS.get('3d/profs/gestes.bin')].map((x) => fs.readFileSync(x)));
+const srv = http.createServer((q, r) => { if (q.url.startsWith('/3d/renardeau.glb')) { r.writeHead(200, { 'content-type': T['.glb'] }); r.end(RIKO); return; } const f = FICHIERS.get(demande(decodeURI(q.url.split('?')[0]))); if (!f) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
 const ILE = { r: [32, 28, 20, 27, 33, 30, 26, 30], theme: 'terre', poses: { 0: 'art:chateau', 1: 'art:tunnel-tronc', 2: 'art:phare', 3: 'art:grande-roue', 4: 'art:arc-ballons', 5: 'art:maison-citrouille', 6: 'jeu:pont-anglais', 7: 'art:tribune', 8: 'art:carrousel', 9: 'art:fontaine', 10: 'art:dragon-bois', 11: 'art:fusee-jeu' } };
 const SAC = { pieces: 460, depense: 0, karts: ['foret', 'feu', 'nuage'], kart: 'renardeau', artefacts: ['arc-ballons', 'fontaine', 'tunnel-tronc', 'carrousel', 'dragon-bois', 'grande-roue', 'tribune', 'phare', 'maison-citrouille', 'fusee-jeu'], coupes: [], vu: true, tuto: true, famille: [], moteurs: {}, baskets: 0, ressorts: 0, contes: ['arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'ile', 'harmonie', 'famille'], piste: ILE };
 
@@ -68,7 +70,7 @@ void (async () => {
     },
     async tremplin() { await debut('vent'); a(() => { window.aventure.prendreKart('vent'); }); await laisser(1); const q = await a(() => { const P = window.aventure.piste(); return P.sur(P.L * 0.38 - 15); }); await placer(q.x, q.z, q.cap); await laisser(0.3); await piloter(2.6); },
     async garage() { await debut('arbre'); a(() => { window.aventure.garage(); }); await laisser(0.7); await filmer(2); },
-    async fin() { await debut('harmonie', { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); await placer(0, 13); await laisser(0.3); await a(() => window.aventure.jeu().donner('etoile')); await filmer(4.5); },
+    async fin() { await debut('arbre', { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); await placer(0, 13); await laisser(0.3); await a(() => window.aventure.jeu().donner('etoile')); await filmer(4.5); },
   };
   // un petit pilote automatique, pour rester au milieu de la piste
   async function piloter(s, chaque) { await filmer(s, async (t) => { if (chaque) await chaque(t); const d = await a(() => { const e = window.aventure.etat(), P = window.aventure.piste(), l = P.lire(e.x, e.z), v = P.sur(l.s + 6, 0); return [v.x - e.x, v.z - e.z, window.aventure.cap()]; }); const c = Math.atan2(d[0], d[1]); let k = c - d[2]; k = Math.atan2(Math.sin(k), Math.cos(k)); await bas('ArrowUp'); if (k > 0.09) { await bas('ArrowLeft'); await haut('ArrowRight'); } else if (k < -0.09) { await bas('ArrowRight'); await haut('ArrowLeft'); } else { await haut('ArrowLeft'); await haut('ArrowRight'); } }); }

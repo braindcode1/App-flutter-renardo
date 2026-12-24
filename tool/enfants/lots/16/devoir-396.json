@@ -1,0 +1,168 @@
+{
+ "id": "devoir-396",
+ "serie": "devoir",
+ "lecon": 396,
+ "matiere": "cuisine",
+ "eleve": "priya",
+ "titre": "Les plats du monde",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Les plats du monde",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les plats du monde.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 396,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Partout dans le monde, on cuisine avec les produits qui poussent près de chez soi et selon ses traditions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 396
+   }
+  },
+  {
+   "texte": "En Asie, on mange beaucoup de riz : les sushis viennent du Japon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "riz",
+     "Japon"
+    ]
+   }
+  },
+  {
+   "texte": "En Amérique centrale, le maïs est très important : au Mexique, on prépare des tortillas pour les tacos.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "maïs",
+     "Mexique"
+    ]
+   }
+  },
+  {
+   "texte": "Au Maghreb, le couscous est fait de semoule de blé. En Italie, la pizza est née à Naples.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Maghreb",
+     "couscous",
+     "Italie"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, la paella vient de la région de Valence.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 396,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les épices donnent du goût : le cumin et le curcuma sont très utilisés en Inde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "épices",
+    "src": 396,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Goûter un plat d'ailleurs, c'est découvrir une autre culture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "culture",
+    "src": 396,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant de goûter, on pense toujours aux allergies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "allergies",
+    "src": 396,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le repas gastronomique des Français est inscrit depuis 2010 au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 396,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "produits",
+     "traditions",
+     "riz",
+     "Japon",
+     "maïs",
+     "Mexique"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 396,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-31"
+}

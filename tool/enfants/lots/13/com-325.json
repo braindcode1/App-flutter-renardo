@@ -1,0 +1,77 @@
+{
+ "id": "com-325",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 76,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Athènes et la démocratie",
+ "badge": "Hugo présente son cours",
+ "accroche": "Qui avait le droit de voter à Athènes ?",
+ "pages": [
+  {
+   "texte": "Direction Athènes, au Ve siècle avant Jésus-Christ. La cité est une démocratie !",
+   "dessin": {
+    "type": "mot",
+    "mot": "démocratie"
+   }
+  },
+  {
+   "texte": "Les citoyens se réunissent à l'Assemblée. Ils votent les lois, et décident de la paix ou de la guerre.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ils ont des droits, mais aussi des devoirs, comme défendre la cité.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Droits",
+     "lignes": [
+      "voter les lois",
+      "juger, gouverner"
+     ]
+    },
+    "droite": {
+     "titre": "Devoirs",
+     "lignes": [
+      "défendre la cité",
+      "aller aux fêtes"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Mais tout le monde n'est pas citoyen : les femmes, les esclaves et les étrangers sont exclus.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les femmes : non",
+     "les esclaves : non",
+     "les étrangers : non"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, on voit le Parthénon sur l'Acropole. C'est le temple de la déesse Athéna.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Parthénon",
+     "Acropole",
+     "Athéna"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Je vote pour ton exposé, Hugo !"
+ },
+ "carte": 76,
+ "pays": "li",
+ "relu": true,
+ "date": "2027-11-21"
+}

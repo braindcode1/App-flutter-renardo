@@ -1,0 +1,58 @@
+{
+ "id": "com-345",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 259,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Léger ou lourd ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment peser sans se tromper ?",
+ "pages": [
+  {
+   "texte": "Au marché de ce jeu, un produit est posé sur un plateau de la balance. Combien pèse-t-il ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Combien pèse ce produit ?"
+   }
+  },
+  {
+   "texte": "De l'autre côté, je pose des masses, jusqu'à l'équilibre : 100 g, 200 g, 500 g ou 1 kg.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "100 g",
+     "200 g",
+     "500 g",
+     "1 kg"
+    ]
+   }
+  },
+  {
+   "texte": "Je m'entraîne à ajouter des grammes. Et je sais que 1 000 g, c'est 1 kg !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "500 + 200 + 100 = 800 g",
+     "800 + 200 = 1 000 g",
+     "1 000 g = 1 kg"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À la balance, tout le monde !",
+  "titre": "Léger ou lourd ?",
+  "texte": "Pose les masses pour l'équilibre.",
+  "kit": "balance-kilos",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Exposé parfaitement équilibré, Lucía !"
+ },
+ "carte": 259,
+ "pays": "bt",
+ "relu": true,
+ "date": "2027-12-11"
+}

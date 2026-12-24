@@ -1,0 +1,79 @@
+{
+ "id": "com-093",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 336,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory anglais",
+ "badge": "Mon jeu préféré",
+ "accroche": "Frog, duck, bear : qui est la grenouille ?",
+ "pages": [
+  {
+   "texte": "Frog, frog… Vite, où est la grenouille ? J'ai un pont à construire !",
+   "dessin": {
+    "type": "question",
+    "texte": "Which one is the frog?"
+   }
+  },
+  {
+   "texte": "J'écoute le mot anglais et je touche la pierre avec la bonne image. Le pont avance !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute le mot",
+     "Je touche l'image",
+     "Le pont avance"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, c'est l'image qui s'allume. J'écoute alors trois mots, et je choisis le bon.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un mot",
+     "lignes": [
+      "je trouve l'image"
+     ]
+    },
+    "droite": {
+     "titre": "Une image",
+     "lignes": [
+      "je trouve le mot"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Cat, dog, horse, duck… Je connais déjà plein d'animaux. Et vous, comment dites-vous ours ? Bear !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "cat : chat",
+     "dog : chien",
+     "horse : cheval",
+     "duck : canard",
+     "bear : ours"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "One, two, three, on traverse !",
+  "titre": "Le memory anglais",
+  "texte": "Un mot anglais, une image, et le pont avance.",
+  "kit": "pont-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Well done, Lucía !"
+ },
+ "carte": 336,
+ "pays": "np",
+ "relu": true,
+ "date": "2027-04-03"
+}

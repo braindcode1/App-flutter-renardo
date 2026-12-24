@@ -1,0 +1,126 @@
+{
+ "id": "devoir-032",
+ "serie": "devoir",
+ "lecon": 32,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Je décris mon jeu à l'IA",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Je décris mon jeu à l'IA",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je décris mon jeu à l'IA.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 32,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Avec un adulte, on peut demander à une IA d'écrire le programme d'un petit jeu. Mais elle a besoin d'une description claire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 32
+   }
+  },
+  {
+   "texte": "Dis-lui : qui est le héros, quel est le but, comment on joue (toucher, glisser le doigt, appuyer sur un bouton), ce qui rapporte des points et ce qu'il faut éviter.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quel est le but",
+     "comment on joue",
+     "ce qui rapporte des points",
+     "ce qu'il faut éviter"
+    ]
+   }
+  },
+  {
+   "texte": "Demande une petite chose à la fois : d'abord le héros qui bouge, ensuite les fruits qui sautent, ensuite le score.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 32,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Et n'écris jamais ton nom, ton adresse ou ton école dans la demande.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 32,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les personnes qui fabriquent des jeux écrivent d'abord leur idée sur une seule page.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 32,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Si l'idée ne tient pas sur une page, elle est trop compliquée !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "programme",
+     "quel est le but",
+     "comment on joue",
+     "ce qu'il faut éviter"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 32,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-01"
+}

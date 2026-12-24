@@ -1,0 +1,74 @@
+{
+ "id": "com-382",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 166,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les unités de mesure",
+ "badge": "Jade présente son cours",
+ "accroche": "Une fourmi pèse combien de tonnes ?",
+ "pages": [
+  {
+   "texte": "Pour une fourmi, je compte en milligrammes. Pour un camion, je compte en tonnes !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une fourmi",
+     "lignes": [
+      "en milligrammes"
+     ]
+    },
+    "droite": {
+     "titre": "Un camion",
+     "lignes": [
+      "en tonnes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le secret est au début du mot : kilo veut dire mille, centi un centième, milli un millième.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "kilo : mille",
+     "centi : un centième",
+     "milli : un millième"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Donc un kilomètre, c'est mille mètres. Et un kilogramme, c'est mille grammes. Logique !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 km = 1 000 m",
+     "1 kg = 1 000 g"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les liquides, c'est le litre : il y a cent centilitres dans un litre.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À vous : je mesure un crayon en kilomètres ou en centimètres ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Un crayon : en km ou en cm ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé fait sur mesure, Jade !"
+ },
+ "carte": 166,
+ "pays": "nr",
+ "relu": true,
+ "date": "2028-01-17"
+}

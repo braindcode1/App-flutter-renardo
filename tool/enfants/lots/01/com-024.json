@@ -1,0 +1,69 @@
+{
+ "id": "com-024",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 43,
+ "matiere": "temps",
+ "eleve": "mei",
+ "titre": "Le calendrier",
+ "badge": "Mei présente son cours",
+ "accroche": "Combien de jours dans une semaine ? Et de mois par an ?",
+ "pages": [
+  {
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une année a 12 mois, une semaine a 7 jours et une journée dure 24 heures.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Une année : 12 mois",
+     "Une semaine : 7 jours",
+     "Une journée : 24 heures"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les sept jours, on les dit ensemble ? Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "lundi, mardi",
+     "mercredi, jeudi",
+     "vendredi, samedi",
+     "dimanche"
+    ]
+   }
+  },
+  {
+   "texte": "Pour mesurer le temps, il y a la montre et le réveil, mais aussi le sablier : c'est le sable qui coule !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "montre",
+     "réveil",
+     "pendule",
+     "sablier"
+    ]
+   }
+  },
+  {
+   "texte": "Et vous, quel est votre jour préféré de la semaine ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est votre jour préféré ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Pile à l'heure, Mei !"
+ },
+ "carte": 43,
+ "pays": "dm",
+ "relu": true,
+ "date": "2027-01-24"
+}

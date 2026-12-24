@@ -1,0 +1,61 @@
+{
+ "id": "com-318",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 265,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Van Gogh et les tournesols",
+ "badge": "Rayan présente son cours",
+ "accroche": "Des fleurs peintes pour la chambre d'un ami !",
+ "pages": [
+  {
+   "texte": "Vincent van Gogh est un peintre né aux Pays-Bas en 1853. Il a vécu à Arles, en Provence.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1853",
+      "texte": "naissance aux Pays-Bas"
+     },
+     {
+      "date": "Plus tard",
+      "texte": "il peint à Arles"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Là-bas, il a peint des tournesols dans un vase. Le jaune est partout : citron, or, orangé !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jaune citron",
+     "jaune d'or",
+     "orangé"
+    ]
+   }
+  },
+  {
+   "texte": "Il posait la peinture en épaisseur. On croirait presque toucher les pétales !",
+   "dessin": {
+    "type": "mot",
+    "mot": "peinture épaisse"
+   }
+  },
+  {
+   "texte": "Et vous savez quoi ? Ces tableaux devaient décorer la chambre de son ami Paul Gauguin.",
+   "dessin": {
+    "type": "question",
+    "texte": "Et vous, quel tableau pour un ami ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé lumineux, Rayan !"
+ },
+ "carte": 265,
+ "pays": "co",
+ "relu": true,
+ "date": "2027-11-14"
+}

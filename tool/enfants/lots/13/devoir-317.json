@@ -1,0 +1,164 @@
+{
+ "id": "devoir-317",
+ "serie": "devoir",
+ "lecon": 317,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Le Soleil, notre étoile",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Le Soleil, notre étoile",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le Soleil, notre étoile.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 317,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Le Soleil est une étoile, la plus proche de la Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 317
+   }
+  },
+  {
+   "texte": "C'est une énorme boule de gaz très chaude qui nous donne de la lumière et de la chaleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lumière",
+     "chaleur"
+    ]
+   }
+  },
+  {
+   "texte": "Sans lui, les plantes ne pousseraient pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 317,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Attention : on ne le regarde jamais en face, même avec des lunettes de soleil, car il abîme les yeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soleil",
+     "jamais en face"
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, le Soleil semble se lever du côté de l'est. Au milieu de la journée, il est haut dans le ciel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Soleil",
+    "src": 317,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le soir, il se couche du côté de l'ouest. En vrai, il ne tourne pas autour de nous : c'est la Terre qui tourne sur elle-même.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ouest",
+     "tourne sur elle-même"
+    ]
+   }
+  },
+  {
+   "texte": "C'est pour cela qu'il y a le jour et la nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jour",
+     "nuit"
+    ]
+   }
+  },
+  {
+   "texte": "Ton ombre change aussi : elle est longue le matin et plus courte au milieu de la journée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 317,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 317,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soleil",
+     "étoile",
+     "lumière",
+     "chaleur",
+     "jamais en face",
+     "ouest"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 317,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-13"
+}

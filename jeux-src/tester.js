@@ -28,6 +28,12 @@ esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, fo
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
+  if (p === '/3d/renardeau.glb') { // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
+    r.writeHead(200, { 'content-type': 'model/gltf-binary' });
+    if (fs.existsSync(path.join(racine, '3d', 'eleves', `${process.env.PERSO}.bin`))) return r.end(Buffer.concat([process.env.PERSO, 'pull-0', 'commun'].map((n) => fs.readFileSync(path.join(racine, '3d', 'eleves', `${n}.bin`))))); // un élève, cheveux blancs : l'application les colore
+    return r.end(Buffer.concat([process.env.PERSO || 'riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d', 'profs', `${n}.bin`)))));
+  }
+  if (/^\/3d\/tenue\/pull-\d\.webp$/.test(p)) { r.writeHead(200, { 'content-type': 'image/webp' }); return r.end(fs.readFileSync(path.join(racine, '3d', 'eleves', p.slice(10, 16) + '.bin'))); }
   if (p === '/3d/carte/liste.json') { // comme le serveur de l'application : les modèles de la carte présents
     r.writeHead(200, { 'content-type': 'application/json' });
     // CARTE_VIDE=1 : aucun modèle, pour vérifier les replis dessinés en code

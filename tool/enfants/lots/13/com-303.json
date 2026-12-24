@@ -1,0 +1,57 @@
+{
+ "id": "com-303",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 168,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Dedans, dehors, l'ordinateur",
+ "badge": "Mon jeu préféré",
+ "accroche": "Et si je voyais comme un ordinateur ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, une image est toute mélangée. Mon but : la refaire exactement comme le modèle !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où va ce morceau ?"
+   }
+  },
+  {
+   "texte": "Je touche deux carrés, et hop, ils échangent leur place. Je continue jusqu'à la bonne image.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde le modèle",
+     "Je touche deux carrés",
+     "Ils changent de place"
+    ]
+   }
+  },
+  {
+   "texte": "La dernière image est faite de gros points de couleur. C'est comme ça que l'ordinateur la voit !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gros points",
+     "couleurs",
+     "ordinateur"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je remets l'image en ordre !",
+  "titre": "Dedans, dehors, l'ordinateur",
+  "texte": "Touche deux carrés pour les échanger.",
+  "kit": "puzzle-images",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel œil d'ordinateur, Lucía !"
+ },
+ "carte": 168,
+ "pays": "bo",
+ "relu": true,
+ "date": "2027-10-30"
+}

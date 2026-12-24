@@ -1,0 +1,133 @@
+{
+ "id": "devoir-060",
+ "serie": "devoir",
+ "lecon": 60,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "1789 : les Lumières et les cahiers de doléances",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "1789 : les Lumières et les cahiers de doléances",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : 1789 : les Lumières et les cahiers de doléances.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 60,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "En 1789, le royaume a des problèmes d'argent, le pain est cher et le tiers état paye presque tous les impôts.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 60
+   }
+  },
+  {
+   "texte": "Des penseurs, les philosophes des Lumières, comme Voltaire ou Montesquieu, défendent la liberté, l'égalité et l'usage de la raison.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lumières",
+     "Voltaire",
+     "Montesquieu",
+     "liberté",
+     "égalité"
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps 1789, le roi Louis XVI réunit les États généraux : des représentants des trois ordres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "printemps 1789",
+     "Louis XVI",
+     "États généraux"
+    ]
+   }
+  },
+  {
+   "texte": "Partout, les Français rédigent des cahiers de doléances pour dire ce qui ne va pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cahiers de doléances",
+    "src": 60,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le 14 juillet 1789, le peuple de Paris prend la Bastille, une prison qui symbolise le pouvoir du roi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "14 juillet 1789",
+     "Bastille"
+    ]
+   }
+  },
+  {
+   "texte": "Le 14 juillet est devenu la fête nationale française en 1880.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 60,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lumières",
+     "Voltaire",
+     "Montesquieu",
+     "liberté",
+     "égalité",
+     "printemps 1789"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 60,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-01"
+}

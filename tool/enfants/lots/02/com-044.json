@@ -1,0 +1,77 @@
+{
+ "id": "com-044",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 126,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le grand prix des karts",
+ "badge": "Mon jeu préféré",
+ "accroche": "Pourquoi freiner avant un virage pour gagner ?",
+ "pages": [
+  {
+   "texte": "Trois, deux, un, partez ! Le but : arriver en premier au drapeau à damier.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui verra le drapeau en premier ?"
+   }
+  },
+  {
+   "texte": "J'appuie sur les grosses flèches pour tourner et je reste sur la route. Pas question de toucher un champignon !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde loin",
+     "Je tourne",
+     "Je reste sur la route"
+    ]
+   }
+  },
+  {
+   "texte": "Les étoiles me font aller plus vite. Chouette, mais il faut quand même bien tourner !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À attraper",
+     "lignes": [
+      "les étoiles"
+     ]
+    },
+    "droite": {
+     "titre": "À éviter",
+     "lignes": [
+      "les champignons"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et j'apprends aussi : le casque protège la tête, et dans un virage serré, on ralentit !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Casque : pour la tête",
+     "Ceinture : pour me protéger",
+     "Virage serré : je ralentis"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En piste avec Riko !",
+  "titre": "Le grand prix des karts",
+  "texte": "Reste sur la route et file au drapeau !",
+  "kit": "kart",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Drapeau à damier pour toi, Zoé !"
+ },
+ "carte": 126,
+ "pays": "id",
+ "relu": true,
+ "date": "2027-02-13"
+}

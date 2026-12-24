@@ -1,0 +1,61 @@
+{
+ "id": "com-432",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 229,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "La condensation : la buée",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "D'où viennent les gouttes sur la bouteille froide ?",
+ "pages": [
+  {
+   "texte": "Je sors une bouteille du frigo, et elle se couvre de gouttes. Est-ce qu'elle fuit ? Pas du tout !",
+   "dessin": {
+    "type": "question",
+    "texte": "La bouteille fuit-elle ?"
+   }
+  },
+  {
+   "texte": "Ces gouttes viennent de l'air ! Il contient de la vapeur d'eau, qu'on ne voit pas.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quand la vapeur touche une surface froide, elle redevient liquide. C'est la condensation !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Vapeur d'eau",
+     "Surface froide",
+     "Gouttes d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "C'est pareil pour la buée sur le miroir après la douche, et pour la rosée du matin sur l'herbe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la buée",
+     "la rosée"
+    ]
+   }
+  },
+  {
+   "texte": "Et en hiver, on croit faire de la fumée en respirant : c'est l'eau de notre souffle !",
+   "dessin": {
+    "type": "question",
+    "texte": "De la fumée ? Non, de l'eau !"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tout est clair, plus de buée, Ibrahim !"
+ },
+ "carte": 229,
+ "pays": "sn",
+ "relu": true,
+ "date": "2028-03-07"
+}

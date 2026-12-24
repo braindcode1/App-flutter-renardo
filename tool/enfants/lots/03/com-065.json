@@ -1,0 +1,77 @@
+{
+ "id": "com-065",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 483,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte de la Préhistoire",
+ "badge": "Mon jeu préféré",
+ "accroche": "Que cache la grotte dans le noir ?",
+ "pages": [
+  {
+   "texte": "Il fait tout noir dans cette grotte… Mais Riko a une lumière, et les murs cachent des peintures !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qu'est-ce qui se cache là ?"
+   }
+  },
+  {
+   "texte": "Je glisse mon doigt pour déplacer la lumière. Une peinture s'éclaire ? Je la touche pour la découvrir !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je déplace la lumière",
+     "Une peinture apparaît",
+     "Je la touche"
+    ]
+   }
+  },
+  {
+   "texte": "À la Préhistoire, on peignait des animaux sur les parois. À Lascaux, en Dordogne, par exemple !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lascaux",
+     "Dordogne",
+     "peintures"
+    ]
+   }
+  },
+  {
+   "texte": "Vrai ou faux : leurs outils étaient en métal ? Faux ! Ils étaient en pierre et en os.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Vrai",
+     "lignes": [
+      "en pierre",
+      "en os"
+     ]
+    },
+    "droite": {
+     "titre": "Faux",
+     "lignes": [
+      "en métal"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Chut, j'entre dans la grotte…",
+  "titre": "La cocotte de la Préhistoire",
+  "texte": "Éclaire les murs et trouve les peintures.",
+  "kit": "grotte",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as éclairé la grotte, Zoé !"
+ },
+ "carte": 483,
+ "pays": "sb",
+ "relu": true,
+ "date": "2027-03-06"
+}

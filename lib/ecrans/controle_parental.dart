@@ -60,7 +60,7 @@ class _ControleParentalEcranState extends State<ControleParentalEcran> {
         padding: const EdgeInsets.fromLTRB(18, 8, 18, 28),
         children: [
           Text(
-            'Le temps compte seulement quand Renardeau est ouvert. Il repart à zéro chaque jour, et l\'enfant est prévenu deux minutes avant la fin.',
+            'Le temps compte seulement quand Riko est ouvert. Il repart à zéro chaque jour, et l\'enfant est prévenu deux minutes avant la fin.',
             style: t.bodyMedium,
           ),
           const SizedBox(height: 14),
@@ -84,7 +84,7 @@ class _ControleParentalEcranState extends State<ControleParentalEcran> {
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  'Renardeau s\'arrête à la limite, mais l\'enfant peut encore quitter l\'application avec le bouton Accueil. '
+                  'Riko s\'arrête à la limite, mais l\'enfant peut encore quitter l\'application avec le bouton Accueil. '
                   'Pour l\'en empêcher, utilisez « Épingler l\'application » dans les réglages de sécurité d\'Android.',
                   style: t.bodyMedium,
                 ),

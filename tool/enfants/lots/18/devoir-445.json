@@ -1,0 +1,137 @@
+{
+ "id": "devoir-445",
+ "serie": "devoir",
+ "lecon": 445,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Le schéma en barres",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le schéma en barres",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le schéma en barres.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 445,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Quand un problème est difficile, on peut le dessiner avec des barres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 445
+   }
+  },
+  {
+   "texte": "Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grande barre",
+     "tout"
+    ]
+   }
+  },
+  {
+   "texte": "En dessous, je trace deux petites barres pour les parties : 12 et un point d'interrogation.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux petites barres",
+     "parties"
+    ]
+   }
+  },
+  {
+   "texte": "Je vois que je cherche une partie : je fais une soustraction, 35 - 12 = 23.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "35 − 12 = 23"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a 23 billes bleues. Si je connais les deux parties et que je cherche le tout, je fais une addition.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tout",
+     "parties",
+     "addition"
+    ]
+   }
+  },
+  {
+   "texte": "Avec 20 rouges et 9 bleues : 20 + 9 = 29. Les deux petites barres ensemble sont toujours aussi longues que la grande.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "20 + 9 = 29"
+    ]
+   }
+  },
+  {
+   "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 445,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dessiner avec des barres",
+     "grande barre",
+     "tout",
+     "deux petites barres",
+     "parties",
+     "soustraction"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 445,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-20"
+}

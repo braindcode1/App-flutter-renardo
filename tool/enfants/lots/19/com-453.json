@@ -1,0 +1,79 @@
+{
+ "id": "com-453",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 436,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les temps du récit",
+ "badge": "Léo présente son cours",
+ "accroche": "« Soudain… » Un seul mot, et tout bascule !",
+ "pages": [
+  {
+   "texte": "Le vent soufflait, la forêt dormait… Soudain, une branche craqua ! Vous avez eu peur ?",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Au début, l'imparfait peint le décor. Il montre ce qui dure ou ce qui se répète.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le vent soufflait",
+     "La forêt dormait"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Puis le passé simple fait avancer l'histoire : Tom courut et ferma la porte !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une branche craqua",
+     "Tom courut",
+     "Il ferma la porte"
+    ]
+   }
+  },
+  {
+   "texte": "Des petits mots m'aident : « chaque jour » annonce souvent l'imparfait, « soudain » le passé simple.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Imparfait",
+     "lignes": [
+      "chaque jour",
+      "pendant que"
+     ]
+    },
+    "droite": {
+     "titre": "Passé simple",
+     "lignes": [
+      "soudain",
+      "tout à coup"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et le verbe être ? Il fut. Le verbe avoir ? Il eut. C'est court, mais ça sert dans tous les romans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "il fut",
+     "il eut"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On veut la suite, Léo !"
+ },
+ "carte": 436,
+ "pays": "lt",
+ "relu": true,
+ "date": "2028-03-28"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "com-085",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 526,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Communes, départements, régions",
+ "badge": "Lucía présente son cours",
+ "accroche": "Qui s'occupe de ton école ? Et du collège ?",
+ "pages": [
+  {
+   "texte": "La France est un grand pays. Alors, pour s'en occuper, on la découpe !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La plus petite part, c'est la commune : une ville ou un village. Il y en a près de 35 000 !",
+   "dessin": {
+    "type": "mot",
+    "mot": "commune"
+   }
+  },
+  {
+   "texte": "Les communes forment des départements, et les départements forment des régions.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Près de 35 000 communes",
+     "101 départements",
+     "18 régions"
+    ]
+   }
+  },
+  {
+   "texte": "À chacun ses écoles : la commune a l'école élémentaire, le département le collège, la région le lycée.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Commune : l'école",
+     "Département : le collège",
+     "Région : le lycée"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et l'État décide pour tout le pays. Vous connaissez le nom de votre département ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est votre département ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "La France n'a plus de secret, Lucía !"
+ },
+ "carte": 526,
+ "pays": "rs",
+ "relu": true,
+ "date": "2027-03-26"
+}

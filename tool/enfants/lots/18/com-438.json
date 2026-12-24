@@ -1,0 +1,80 @@
+{
+ "id": "com-438",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 609,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "La portée et la clé de sol",
+ "badge": "Tom présente son cours",
+ "accroche": "Pourquoi la clé de sol est-elle si bizarre ?",
+ "pages": [
+  {
+   "texte": "Cette drôle de boucle, au début de la musique, c'est la clé de sol. Autrefois, c'était la lettre G !",
+   "dessin": {
+    "type": "mot",
+    "mot": "clé de sol"
+   }
+  },
+  {
+   "texte": "Au Moyen Âge, le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Moyen Âge",
+      "texte": "le sol s'écrit G"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "la clé de sol"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Les notes vivent sur la portée : cinq lignes, que l'on compte de bas en haut.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La clé s'enroule autour de la deuxième ligne : la note posée là est un sol !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "2e ligne : sol",
+     "juste au-dessus : la",
+     "3e ligne : si"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et plus une note est placée haut, plus elle est aiguë. On monte, on monte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En bas",
+     "lignes": [
+      "plus grave"
+     ]
+    },
+    "droite": {
+     "titre": "En haut",
+     "lignes": [
+      "plus aigu"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as trouvé la clé, Tom !"
+ },
+ "carte": 609,
+ "pays": "br",
+ "relu": true,
+ "date": "2028-03-13"
+}

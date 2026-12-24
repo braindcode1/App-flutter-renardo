@@ -1,0 +1,61 @@
+{
+ "id": "com-113",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 385,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Partager et aider",
+ "badge": "Tom présente son cours",
+ "accroche": "Aider sans dépenser un euro, c'est possible ?",
+ "pages": [
+  {
+   "texte": "Être solidaire, c'est aider ceux qui en ont besoin. Et il n'y a pas que l'argent !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je peux donner mon temps, par exemple pour expliquer un exercice à un camarade.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mon temps",
+     "mes objets",
+     "un coup de main"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi faire une collecte : 3 cartons de 12 boîtes, ça fait 36 boîtes à donner !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 cartons de 12 boîtes",
+     "3 × 12 = 36 boîtes"
+    ]
+   }
+  },
+  {
+   "texte": "Un bénévole aide sans être payé. Ce mot vient du latin et veut dire « qui veut du bien ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "bénévole"
+   }
+  },
+  {
+   "texte": "Et vous, qui avez-vous envie d'aider cette semaine ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui vas-tu aider cette semaine ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé plein de cœur, Tom !"
+ },
+ "carte": 385,
+ "pays": "gr",
+ "relu": true,
+ "date": "2027-04-23"
+}

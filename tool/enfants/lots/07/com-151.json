@@ -1,0 +1,73 @@
+{
+ "id": "com-151",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 515,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "La masse se conserve",
+ "badge": "Adam présente son cours",
+ "accroche": "Le sel a disparu ? Pas si vite !",
+ "pages": [
+  {
+   "texte": "Je verse du sel dans l'eau et je remue. Pouf, je ne le vois plus ! A-t-il disparu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est passé le sel ?"
+   }
+  },
+  {
+   "texte": "Je pèse tout avant : 460 grammes. Je pèse tout après : encore 460 grammes !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "460 g"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "460 g"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Le sel s'est dissous, mais il est toujours là. On dit que la masse se conserve.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la masse se conserve"
+   }
+  },
+  {
+   "texte": "Si je mélange 200 grammes d'eau et 10 grammes de sel, j'obtiens 210 grammes d'eau salée.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "200 g + 10 g",
+     "= 210 g d'eau salée"
+    ]
+   }
+  },
+  {
+   "texte": "Au XVIIIe siècle, Antoine Lavoisier pesait déjà tout avec précision, avant et après ses expériences.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Antoine Lavoisier",
+     "XVIIIe siècle"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui a du poids, Adam !"
+ },
+ "carte": 515,
+ "pays": "eg",
+ "relu": true,
+ "date": "2027-05-31"
+}

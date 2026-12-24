@@ -1,0 +1,145 @@
+{
+ "id": "devoir-348",
+ "serie": "devoir",
+ "lecon": 348,
+ "matiere": "logique",
+ "eleve": "sofia",
+ "titre": "Vrai, faux ou on ne sait pas ?",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Vrai, faux ou on ne sait pas ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Vrai, faux ou on ne sait pas ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 348,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Pour répondre, on utilise seulement les informations qu'on a.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 348
+   }
+  },
+  {
+   "texte": "Écoute : « Tous les écureuils de la ronde portent un bonnet rouge. Noisette est un écureuil de la ronde. » Noisette porte un bonnet rouge ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tous",
+    "src": 348,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Vrai, c'est sûr. Le bonnet de Noisette est vert ? Faux, car il est rouge. Noisette porte des bottes ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Vrai",
+     "Faux"
+    ]
+   }
+  },
+  {
+   "texte": "On ne sait pas : le texte ne parle pas de bottes. On ne devine pas et on n'invente pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "On ne sait pas",
+    "src": 348,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les petits mots tous, aucun et certains sont très importants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tous",
+     "aucun",
+     "certains"
+    ]
+   }
+  },
+  {
+   "texte": "« Certains oiseaux ne volent pas » est une phrase vraie : l'autruche et le manchot ne volent pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "certains",
+    "src": 348,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'autruche est le plus grand oiseau du monde. Elle ne vole pas, mais elle court très vite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 348,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "informations",
+     "Vrai",
+     "Faux",
+     "On ne sait pas",
+     "tous",
+     "aucun"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 348,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-14"
+}

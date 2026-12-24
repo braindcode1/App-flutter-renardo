@@ -1,0 +1,66 @@
+{
+ "id": "com-412",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 152,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Walk to the museum",
+ "badge": "Mon jeu préféré",
+ "accroche": "Sauriez-vous guider Riko en anglais ?",
+ "pages": [
+  {
+   "texte": "Riko veut aller au musée, et toutes les consignes sont en anglais ! C'est moi qui le guide.",
+   "dessin": {
+    "type": "question",
+    "texte": "Where is the museum?"
+   }
+  },
+  {
+   "texte": "J'écoute la consigne et je touche la bonne flèche : à gauche, à droite ou tout droit.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Turn left : à gauche",
+     "Turn right : à droite",
+     "Go straight ahead : tout droit"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention, « left » et « right », ça se mélange vite ! Mais à force de tourner, on ne les oublie plus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Left",
+     "lignes": [
+      "la gauche"
+     ]
+    },
+    "droite": {
+     "titre": "Right",
+     "lignes": [
+      "la droite"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "On guide Riko au musée ?",
+  "titre": "Walk to the museum",
+  "texte": "Touchez la bonne flèche : left ou right ?",
+  "kit": "city-walk",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Perfect, Samuel ! Go straight ahead !"
+ },
+ "carte": 152,
+ "pays": "it",
+ "relu": true,
+ "date": "2028-02-16"
+}

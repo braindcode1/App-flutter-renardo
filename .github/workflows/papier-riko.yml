@@ -1,0 +1,44 @@
+# Refait la vidéo de chaque jeu en papier, présentée par Riko (tool/videos-kits.py). 10 machines.
+# Lancé quand tool/riko/lots/papier.txt change (un jeu par ligne). Vidéos : version « videos-riko » ; vignettes et planches : « papier-<part> ».
+name: Jeux en papier
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/papier.txt]
+permissions:
+  contents: write
+concurrency:
+  group: papier-riko
+jobs:
+  refaire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '3.50.3', channel: stable, cache: true }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+        timeout-minutes: 10
+      - run: flutter pub get
+      - name: Filmer, monter, compresser et mettre en ligne
+        run: |
+          rate=0; mkdir -p papier
+          while read -r id; do
+            v="build/videos-kits/jeu-papier-$id"
+            if timeout 600 python3 tool/videos-kits.py "$id" < /dev/null && [ -f "$v.mp4" ]; then
+              bash tool/riko/en-ligne.sh "$v.mp4" || rate=1
+              cp "$v.webp" papier/
+              ffprobe -v error -show_entries format=duration -of csv=p=0 "$v.mp4" > "papier/$id.txt"
+              ffmpeg -nostdin -v error -y -i "$v.mp4" -vf "fps=1/8,scale=120:-1,tile=8x1" -frames:v 1 "papier/$id.jpg"
+              rm -f "$v.mp4"
+            else echo "::warning::jeu en papier $id à revoir"; rate=1; fi
+          done < <(awk -v p=${{ matrix.part }} 'NF && NR%10==p' tool/riko/lots/papier.txt)
+          exit $rate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'papier-${{ matrix.part }}', path: papier, retention-days: 14 }

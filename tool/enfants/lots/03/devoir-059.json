@@ -1,0 +1,145 @@
+{
+ "id": "devoir-059",
+ "serie": "devoir",
+ "lecon": 59,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Conquêtes, colonies et esclavage",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Conquêtes, colonies et esclavage",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Conquêtes, colonies et esclavage.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 59,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Après les voyages de découverte, l'Espagne, le Portugal, puis la France et l'Angleterre conquièrent des territoires en Amérique : ce sont les premiers empires coloniaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 59
+   }
+  },
+  {
+   "texte": "Beaucoup d'Amérindiens meurent à cause des guerres, du travail forcé et des maladies venues d'Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Amérindiens",
+    "src": 59,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les Européens organisent la traite : des millions d'Africains sont capturés, transportés de force sur des bateaux et vendus comme esclaves.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "traite",
+     "esclaves"
+    ]
+   }
+  },
+  {
+   "texte": "Ils travaillent sans salaire et sans liberté dans les plantations de canne à sucre, de café ou de coton.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plantations",
+    "src": 59,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En 1685, un texte de Louis XIV, le « Code noir », fixe les règles de l'esclavage dans les colonies françaises.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1685",
+     "Code noir"
+    ]
+   }
+  },
+  {
+   "texte": "De nouveaux produits arrivent en Europe : la tomate, le chocolat, le haricot, la pomme de terre, le sucre de canne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la tomate",
+     "le chocolat",
+     "le haricot",
+     "la pomme de terre",
+     "le sucre de canne"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque 10 mai, la France rend hommage aux victimes de la traite et de l'esclavage et à leur abolition.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 59,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "empires coloniaux",
+     "Amérindiens",
+     "traite",
+     "esclaves",
+     "plantations",
+     "1685"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 59,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-28"
+}

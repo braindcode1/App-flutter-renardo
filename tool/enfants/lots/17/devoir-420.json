@@ -1,0 +1,160 @@
+{
+ "id": "devoir-420",
+ "serie": "devoir",
+ "lecon": 420,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Préfixes et suffixes",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Préfixes et suffixes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Préfixes et suffixes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 420,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Beaucoup de mots sont faits de morceaux, comme des briques. Le morceau principal s'appelle le radical.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 420
+   }
+  },
+  {
+   "texte": "Devant, on peut ajouter un préfixe. re- veut souvent dire « encore » : relire. dé- dit souvent le contraire : démonter.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "préfixe",
+     "re-",
+     "re",
+     "dé-",
+     "dé"
+    ]
+   }
+  },
+  {
+   "texte": "in- veut dire « pas » : invisible. pré- veut dire « avant » : préhistoire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "in-",
+     "in",
+     "pré-",
+     "pré"
+    ]
+   }
+  },
+  {
+   "texte": "Derrière, on peut ajouter un suffixe. -eur ou -euse désigne souvent une personne : danseur, danseuse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "suffixe",
+     "-eur",
+     "-euse",
+     "eur",
+     "euse"
+    ]
+   }
+  },
+  {
+   "texte": "-ette veut souvent dire « petit » : maison, maisonnette. -able veut dire « qu'on peut » : lavable.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-ette",
+     "ette",
+     "-able",
+     "able"
+    ]
+   }
+  },
+  {
+   "texte": "Avec trois briques : in + cass + able, qu'on ne peut pas casser !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "in",
+     "able"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, dans reine, « re » n'est pas un préfixe : « ine » ne veut rien dire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "préfixe",
+     "re",
+     "reine"
+    ]
+   }
+  },
+  {
+   "texte": "Devant m, b et p, le préfixe in devient im : on dit impossible, qui veut dire « pas possible ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 420,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "radical",
+     "préfixe",
+     "re-",
+     "re",
+     "dé-",
+     "dé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 420,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-24"
+}

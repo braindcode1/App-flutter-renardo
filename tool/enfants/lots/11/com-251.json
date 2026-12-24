@@ -1,0 +1,69 @@
+{
+ "id": "com-251",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 530,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Couleurs chaudes, couleurs froides",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une couleur peut-elle donner chaud ?",
+ "pages": [
+  {
+   "texte": "Le rouge me fait penser au feu, le bleu à la glace. Dans ce jeu, on trie les couleurs chaudes et froides !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le soleil ou la glace ?"
+   }
+  },
+  {
+   "texte": "Une tache de couleur apparaît. Je la range avec les couleurs chaudes ou avec les couleurs froides.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une tache apparaît",
+     "Chaude ou froide ?",
+     "Je la range"
+    ]
+   }
+  },
+  {
+   "texte": "Du côté chaud : rouge, orange, jaune. Du côté froid : bleu, vert, violet.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chaudes",
+     "lignes": [
+      "rouge",
+      "orange",
+      "jaune"
+     ]
+    },
+    "droite": {
+     "titre": "Froides",
+     "lignes": [
+      "bleu",
+      "vert",
+      "violet"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je trie les taches de couleur !",
+  "titre": "Couleurs chaudes, couleurs froides",
+  "texte": "Couleur chaude ou couleur froide ?",
+  "kit": "chaud-froid",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé haut en couleur, Zoé !"
+ },
+ "carte": 530,
+ "pays": "af",
+ "relu": true,
+ "date": "2027-09-08"
+}

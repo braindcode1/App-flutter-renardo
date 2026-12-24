@@ -1,0 +1,66 @@
+{
+ "id": "com-203",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 281,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Canada",
+ "badge": "Je découvre le monde",
+ "accroche": "Quel pays a mis une feuille d'arbre sur son drapeau ?",
+ "pages": [
+  {
+   "texte": "Bienvenue au Canada, en Amérique du Nord ! Sur son drapeau, il y a une feuille d'érable.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ca.webp",
+    "legende": "Canada"
+   }
+  },
+  {
+   "texte": "Sa capitale s'appelle Ottawa. Là-bas, on parle anglais et aussi français : pratique pour nous !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ca.webp",
+    "legende": "Ottawa"
+   }
+  },
+  {
+   "texte": "Ce pays est immense : il est 18 fois plus grand que la France ! Son sommet, le mont Logan, monte à 5 959 mètres.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "1 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Canada",
+     "lignes": [
+      "18 fois plus grand"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Au menu, une bonne poutine, puis du sirop d'érable. Alors, qui part avec moi ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Poutine",
+     "Sirop d'érable"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel beau voyage au Canada, Adam !"
+ },
+ "carte": 281,
+ "pays": "ca",
+ "relu": true,
+ "date": "2027-07-22"
+}

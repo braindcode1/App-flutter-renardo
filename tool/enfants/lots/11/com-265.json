@@ -1,0 +1,77 @@
+{
+ "id": "com-265",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 145,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Aigu ou grave ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une souris et un ours : qui a la voix grave ?",
+ "pages": [
+  {
+   "texte": "Une petite souris, un gros ours… Leurs sons ne se ressemblent pas du tout ! Lequel est aigu, lequel est grave ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui a la voix grave ?"
+   }
+  },
+  {
+   "texte": "Dans ce jeu, j'écoute trois notes. Puis je dis si le son est aigu ou grave, fort ou doux.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute trois notes",
+     "Je réfléchis",
+     "Je réponds"
+    ]
+   }
+  },
+  {
+   "texte": "Le sifflet et l'oiseau sont aigus. Le tonnerre et le tuba sont graves.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aigu",
+     "lignes": [
+      "un sifflet",
+      "un oiseau"
+     ]
+    },
+    "droite": {
+     "titre": "Grave",
+     "lignes": [
+      "le tonnerre",
+      "un tuba"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Attention : aigu ne veut pas dire fort ! Un son peut être aigu et tout doux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu ou grave",
+     "fort ou doux"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "J'écoute les trois notes !",
+  "titre": "Aigu ou grave ?",
+  "texte": "Aigu ou grave ? Fort ou doux ?",
+  "kit": "aigu-grave",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "On t'écoute avec plaisir, Samuel !"
+ },
+ "carte": 145,
+ "pays": "hu",
+ "relu": true,
+ "date": "2027-09-22"
+}

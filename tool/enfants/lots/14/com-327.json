@@ -1,0 +1,80 @@
+{
+ "id": "com-327",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 157,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les grands nombres",
+ "badge": "Jade présente son cours",
+ "accroche": "Vous savez lire 642 130 du premier coup ?",
+ "pages": [
+  {
+   "texte": "Pour lire un grand nombre, je fais des paquets de trois chiffres : les mille, puis les unités.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Les mille",
+     "lignes": [
+      "642"
+     ]
+    },
+    "droite": {
+     "titre": "Les unités",
+     "lignes": [
+      "130"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "642 130 se lit donc : six cent quarante-deux mille cent trente. Facile !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "six cent quarante-deux",
+     "mille",
+     "cent trente"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer, je compte d'abord les chiffres. 98 765 en a moins que 120 004 : il est plus petit.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "98 765 → 5 chiffres",
+     "120 004 → 6 chiffres",
+     "98 765 < 120 004"
+    ]
+   }
+  },
+  {
+   "texte": "Une baleine bleue pèse environ 150 000 kg, et un éléphant environ 6 000 kg. Quels nombres !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Éléphant",
+     "lignes": [
+      "environ 6 000 kg"
+     ]
+    },
+    "droite": {
+     "titre": "Baleine bleue",
+     "lignes": [
+      "environ 150 000 kg"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo mille fois, Jade !"
+ },
+ "carte": 157,
+ "pays": "do",
+ "relu": true,
+ "date": "2027-11-23"
+}

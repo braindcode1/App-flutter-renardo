@@ -12,7 +12,7 @@ val cleFichier = rootProject.file("key.properties")
 if (cleFichier.exists()) cleFichier.inputStream().use { cleProps.load(it) }
 
 android {
-    namespace = "com.braindcode.renardeau"
+    namespace = "com.braindcode.renardeau.payant"
     compileSdk = 37 // flutter_local_notifications et androidx.core 1.19 l’exigent ; targetSdk inchangé
     ndkVersion = flutter.ndkVersion
 
@@ -23,7 +23,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.braindcode.renardeau"
+        applicationId = "com.braindcode.renardeau.payant"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -41,12 +41,12 @@ android {
     productFlavors {
         create("internet") {
             dimension = "connexion"
-            manifestPlaceholders["nom"] = "Renardeau"
+            manifestPlaceholders["nom"] = "L'école de Riko"
         }
         create("horsligne") {
             dimension = "connexion"
             applicationIdSuffix = ".horsligne" // les deux versions s'installent côte à côte pour les comparer
-            manifestPlaceholders["nom"] = "Renardeau sans Internet"
+            manifestPlaceholders["nom"] = "L'école de Riko sans Internet"
         }
     }
 

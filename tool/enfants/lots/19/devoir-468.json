@@ -1,0 +1,170 @@
+{
+ "id": "devoir-468",
+ "serie": "devoir",
+ "lecon": 468,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Mesurer et tracer un angle",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Mesurer et tracer un angle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mesurer et tracer un angle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 468,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le rapporteur est un demi-disque gradué de 0 à 180 degrés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 468
+   }
+  },
+  {
+   "texte": "Pour mesurer un angle : 1. je pose le centre du rapporteur sur le sommet de l'angle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rapporteur",
+     "mesurer",
+     "centre",
+     "sommet"
+    ]
+   }
+  },
+  {
+   "texte": "2. j'aligne un zéro sur un côté de l'angle. 3. je lis le nombre sur l'autre côté, en partant de ce zéro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "zéro",
+    "src": 468,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de rapporteurs ont deux graduations : laquelle choisir ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "deux graduations",
+    "src": 468,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde l'angle. S'il est aigu, il mesure moins de 90°. S'il est obtus, il mesure entre 90° et 180°.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu",
+     "obtus"
+    ]
+   }
+  },
+  {
+   "texte": "Je ne peux donc pas confondre 50° et 130° !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 468,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour tracer un angle de 50° : je trace une demi-droite, je pose le centre sur son origine et le zéro dessus, je marque un petit point en face de 50, puis je relie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre",
+     "zéro",
+     "tracer"
+    ]
+   }
+  },
+  {
+   "texte": "Si les côtés sont trop courts, je les prolonge à la règle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "prolonge",
+    "src": 468,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sur un rapporteur à deux graduations, les deux nombres placés au même endroit font toujours 180 ensemble, comme 50 et 130.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 468,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rapporteur",
+     "degrés",
+     "mesurer",
+     "centre",
+     "sommet",
+     "zéro"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 468,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-12"
+}

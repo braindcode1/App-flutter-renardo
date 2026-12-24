@@ -1,8 +1,9 @@
+# Version payante (com.braindcode.renardeau.payant). Ne pas fusionner dans main.
 name: Build Android
 
 on:
   push:
-    branches: [main, claude/version-1-7]
+    branches: [claude/renardeau-payant]
   pull_request:
   workflow_dispatch:
 
@@ -71,17 +72,13 @@ jobs:
           mkdir -p dist
           flutter build apk --release --flavor internet --build-number=${{ github.run_number }}
           cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
-          python3 tool/videos-hors-ligne.py
-          # téléphones 64 bits seulement : 37 Mo de moins, l'APK reste assez léger pour être envoyé
-          flutter build apk --release --flavor horsligne --target-platform android-arm64 --build-number=${{ github.run_number }}
-          cp build/app/outputs/flutter-apk/app-horsligne-release.apk dist/renardeau-sans-internet.apk
           cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
         run: |
           flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }}
-          cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau.aab
+          cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
 
       - name: Nettoyage de la clé
         if: always()
@@ -92,9 +89,9 @@ jobs:
           name: renardeau
           path: dist/
 
-      # ReleaseSync (MCP Google Play) lit le .aab et les visuels dans la pré-version app-latest.
-      - name: Pré-version app-latest
-        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/claude/version-1-7')
+      # ReleaseSync (MCP Google Play) lit le .aab et les visuels dans la pré-version payant-latest.
+      - name: Pré-version payant-latest
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/claude/renardeau-payant'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -102,7 +99,8 @@ jobs:
           cp play/icone-512.png /tmp/play/play-icon.png
           cp play/feature-graphic.png /tmp/play/play-feature-graphic.png
           n=1; for f in play/captures/*.png; do cp "$f" "/tmp/play/play-phone-$(printf '%02d' $n).png"; n=$((n+1)); done
-          gh release delete app-latest --yes --cleanup-tag || true
-          gh release create app-latest dist/* /tmp/play/* --prerelease --target "$GITHUB_SHA" \
-            --title "Renardeau (dernière version de test)" \
-            --notes "Construit depuis ${GITHUB_SHA::7}. APK de test : installation manuelle. renardeau.apk : vidéos depuis le site ; renardeau-sans-internet.apk : vidéos incluses. Empreintes SHA-256 dans les fichiers .sha256."
+          n=1; for f in play/tablette/*.png; do cp "$f" "/tmp/play/play-tablette-$(printf '%02d' $n).png"; n=$((n+1)); done
+          gh release delete payant-latest --yes --cleanup-tag || true
+          gh release create payant-latest dist/* /tmp/play/* --prerelease --target "$GITHUB_SHA" \
+            --title "Renardeau, version payante" \
+            --notes "Construit depuis ${GITHUB_SHA::7}. APK de test : installation manuelle. Empreinte SHA-256 dans renardeau.apk.sha256."

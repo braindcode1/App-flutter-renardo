@@ -1,0 +1,157 @@
+{
+ "id": "devoir-477",
+ "serie": "devoir",
+ "lecon": 477,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Welcome to my school",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Welcome to my school",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Welcome to my school.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 477,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour accueillir : Welcome to my school! (bienvenue dans mon école). L'emploi du temps se dit timetable.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 477
+   }
+  },
+  {
+   "texte": "Les matières : maths, science (les sciences), history (l'histoire), geography, art, music et PE (le sport, on dit « pi-i »).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "maths",
+     "science",
+     "history",
+     "geography",
+     "art",
+     "music"
+    ]
+   }
+  },
+  {
+   "texte": "Pour donner le jour, on utilise on : I have maths on Monday. (j'ai maths le lundi).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "maths",
+     "I have maths on Monday",
+     "Monday"
+    ]
+   }
+  },
+  {
+   "texte": "Pour l'heure, on utilise at : English starts at nine o'clock. (l'anglais commence à 9 heures).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "at",
+     "English"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu préfères : My favourite subject is science. (ma matière préférée, c'est les sciences).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "science",
+    "src": 477,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les jours et les langues prennent une majuscule : Monday, English.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "majuscule",
+     "Monday",
+     "English"
+    ]
+   }
+  },
+  {
+   "texte": "Les lieux : the classroom (la salle de classe), the library (la bibliothèque).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "the classroom",
+     "the library"
+    ]
+   }
+  },
+  {
+   "texte": "En Angleterre, on entre au collège vers onze ans, comme en France. Cette première année s'appelle Year 7.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 477,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Welcome to my school!",
+     "timetable",
+     "maths",
+     "science",
+     "history",
+     "geography"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 477,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-21"
+}

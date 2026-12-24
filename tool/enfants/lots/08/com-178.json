@@ -1,0 +1,78 @@
+{
+ "id": "com-178",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 506,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Classer et lire un arbre de parenté",
+ "badge": "Awa présente son cours",
+ "accroche": "Le crocodile, cousin du moineau ?",
+ "pages": [
+  {
+   "texte": "Le crocodile est plus proche parent du moineau que du lézard ! Incroyable, non ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le crocodile",
+     "lignes": [
+      "très proche",
+      "du moineau"
+     ]
+    },
+    "droite": {
+     "titre": "Le lézard",
+     "lignes": [
+      "parent",
+      "plus éloigné"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour le savoir, on cherche ce que les êtres vivants partagent : un squelette, des plumes, des poils.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "squelette interne",
+     "quatre membres",
+     "plumes",
+     "poils"
+    ]
+   }
+  },
+  {
+   "texte": "La souris et le chat ont des poils, pas le merle. Ils sont donc plus proches parents entre eux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la souris : des poils",
+     "le chat : des poils",
+     "le merle : pas de poils"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On dessine tout ça dans un arbre. Chaque embranchement, c'est un ancêtre commun.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais attention, la souris ne descend pas du chat ! Ils ont eu un ancêtre commun, il y a longtemps.",
+   "dessin": {
+    "type": "mot",
+    "mot": "ancêtre commun"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un arbre bien expliqué, Awa !"
+ },
+ "carte": 506,
+ "pays": "nz",
+ "relu": true,
+ "date": "2027-06-27"
+}

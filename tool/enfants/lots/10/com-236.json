@@ -1,0 +1,80 @@
+{
+ "id": "com-236",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 531,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Je me repère sur le planisphère",
+ "badge": "Nathan présente son cours",
+ "accroche": "Comment trouver n'importe quel point du globe ?",
+ "pages": [
+  {
+   "texte": "Sur le planisphère, il y a des lignes, mais personne ne les a vues en vrai : elles sont imaginaires !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "L'équateur partage la Terre en deux hémisphères : l'Europe est au nord, l'Australie est au sud.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Hémisphère nord",
+     "lignes": [
+      "l'Europe"
+     ]
+    },
+    "droite": {
+     "titre": "Hémisphère sud",
+     "lignes": [
+      "l'Australie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les parallèles donnent la latitude, au nord ou au sud. Les méridiens donnent la longitude, à l'est ou à l'ouest.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Latitude",
+     "lignes": [
+      "nord ou sud",
+      "les parallèles"
+     ]
+    },
+    "droite": {
+     "titre": "Longitude",
+     "lignes": [
+      "est ou ouest",
+      "les méridiens"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le méridien zéro passe par Greenwich, à Londres. Et il traverse aussi la Normandie !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Greenwich"
+   }
+  },
+  {
+   "texte": "Le tour de la Terre à l'équateur fait environ 40 000 kilomètres. Vous le feriez à pied, vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "40 000 km à pied ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu ne perds jamais le nord, Nathan !"
+ },
+ "carte": 531,
+ "pays": "mc",
+ "relu": true,
+ "date": "2027-08-24"
+}

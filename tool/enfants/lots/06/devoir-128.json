@@ -1,0 +1,122 @@
+{
+ "id": "devoir-128",
+ "serie": "devoir",
+ "lecon": 128,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Dizaines et unités",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Dizaines et unités",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Dizaines et unités.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 128,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Dans le nombre 47, le chiffre 4 compte les dizaines (4 paquets de dix) et le chiffre 7 compte les unités (7 objets tout seuls).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 128
+   }
+  },
+  {
+   "texte": "Donc 47, c'est 40 + 7. Quand on a dix unités, on les échange contre une dizaine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "47",
+     "unités",
+     "40 + 7",
+     "une dizaine"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer deux nombres, on regarde d'abord les dizaines : 52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dizaines",
+    "src": 128,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On écrit 52 > 48.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "52 > 48",
+    "src": 128,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les dix chiffres viennent de l'Inde : ils ont voyagé jusqu'en Europe il y a plus de mille ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 128,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "47",
+     "dizaines",
+     "unités",
+     "40 + 7",
+     "une dizaine",
+     "52 > 48"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 128,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-08"
+}

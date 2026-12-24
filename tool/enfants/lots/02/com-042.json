@@ -1,0 +1,68 @@
+{
+ "id": "com-042",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 602,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Suède",
+ "badge": "Je découvre le monde",
+ "accroche": "Quel pays est célèbre pour ses prix Nobel ?",
+ "pages": [
+  {
+   "texte": "Mettez votre écharpe, on part en Suède, en Europe ! Sa capitale est Stockholm.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-se.webp",
+    "legende": "Suède"
+   }
+  },
+  {
+   "texte": "On y parle suédois et on paie avec des couronnes suédoises. Une couronne pour payer, quelle idée !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-se.webp",
+    "legende": "Stockholm"
+   }
+  },
+  {
+   "texte": "C'est en Suède que l'on remet des prix Nobel. Et si un jour, c'était l'un de nous ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Suède",
+     "prix Nobel"
+    ]
+   }
+  },
+  {
+   "texte": "À midi, je prends des boulettes de viande. J'en reprendrais bien une assiette !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Boulettes de viande",
+     "Miam !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La Suède est presque aussi grande que la France. Ses voisins sont la Norvège et la Finlande.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Norvège",
+     "Suède",
+     "Finlande"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé digne d'un prix, Kenji !"
+ },
+ "carte": 602,
+ "pays": "se",
+ "relu": true,
+ "date": "2027-02-11"
+}

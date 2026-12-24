@@ -1,0 +1,75 @@
+{
+ "id": "com-403",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 539,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Le climat change : s'adapter",
+ "badge": "Jade présente son cours",
+ "accroche": "Comment un arbre peut-il rafraîchir une ville ?",
+ "pages": [
+  {
+   "texte": "Depuis plus d'un siècle, la Terre se réchauffe. Des glaciers fondent et la mer monte.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La cause principale, ce sont les gaz rejetés quand on brûle du charbon, du pétrole et du gaz.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "charbon",
+     "pétrole",
+     "gaz"
+    ]
+   }
+  },
+  {
+   "texte": "Il faut donc agir de deux façons : rejeter moins de gaz, et s'adapter à ce qui change déjà.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Réduire",
+     "lignes": [
+      "moins de gaz"
+     ]
+    },
+    "droite": {
+     "titre": "S'adapter",
+     "lignes": [
+      "des arbres",
+      "des digues"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "En ville, on plante des arbres. Ils font de l'ombre, et leurs feuilles rejettent de la vapeur d'eau !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "de l'ombre",
+     "de la vapeur d'eau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au bord de la mer, on renforce les digues. Et chez nous, où pourrait-on planter un arbre ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Où planter un arbre ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu nous donnes envie d'agir, Jade !"
+ },
+ "carte": 539,
+ "pays": "be",
+ "relu": true,
+ "date": "2028-02-07"
+}

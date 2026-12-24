@@ -1,0 +1,139 @@
+{
+ "id": "devoir-471",
+ "serie": "devoir",
+ "lecon": 471,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Le périmètre du cercle",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le périmètre du cercle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le périmètre du cercle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 471,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Fais rouler une roue sur le sol, juste un tour : la trace mesure le périmètre de la roue.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 471
+   }
+  },
+  {
+   "texte": "Divise cette longueur par le diamètre. Petite assiette ou grande roue, tu trouves toujours un peu plus de 3 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "diamètre",
+    "src": 471,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce nombre s'appelle pi et s'écrit π. Il vaut environ 3,14, mais ses chiffres après la virgule ne s'arrêtent jamais.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pi",
+     "3,14"
+    ]
+   }
+  },
+  {
+   "texte": "La formule : périmètre = π × diamètre. Pour un cercle de 10 cm de diamètre : 3,14 × 10 = 31,4, donc environ 31,4 cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3,14 × 10 = 31,4"
+    ]
+   }
+  },
+  {
+   "texte": "Si je connais le rayon, je le double d'abord. Rayon 3 cm : le diamètre est 6 cm, et 3,14 × 6 = 18,84, donc environ 18,84 cm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3,14 × 6 = 18,84"
+    ]
+   }
+  },
+  {
+   "texte": "Si le diamètre double, le périmètre double aussi : ils sont proportionnels.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "périmètre",
+     "diamètre",
+     "double"
+    ]
+   }
+  },
+  {
+   "texte": "Le symbole π est une lettre grecque. C'est la première lettre du mot grec qui veut dire « périmètre ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 471,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un tour",
+     "périmètre",
+     "diamètre",
+     "pi",
+     "3,14",
+     "périmètre = π × diamètre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 471,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-15"
+}

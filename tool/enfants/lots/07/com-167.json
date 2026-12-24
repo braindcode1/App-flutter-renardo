@@ -1,0 +1,70 @@
+{
+ "id": "com-167",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 348,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le menu des animaux",
+ "badge": "Mon jeu préféré",
+ "accroche": "L'ours brun : plantes, viande… ou les deux ?",
+ "pages": [
+  {
+   "texte": "Les animaux ont faim ! Mais attention, ils ne mangent pas tous la même chose.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la vache",
+     "le lion",
+     "l'ours brun"
+    ]
+   }
+  },
+  {
+   "texte": "Un animal arrive, et je choisis ce qu'il mange. Une vache ? De l'herbe !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'animal",
+     "lignes": [
+      "la vache"
+     ]
+    },
+    "droite": {
+     "titre": "Son repas",
+     "lignes": [
+      "de l'herbe"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "J'apprends trois mots : herbivore, carnivore et omnivore. L'omnivore mange les deux, comme nous !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Herbivore : la vache",
+     "Carnivore : le lion",
+     "Omnivore : l'ours brun"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez nourrir les animaux avec moi !",
+  "titre": "Le menu des animaux",
+  "texte": "Je donne à chaque animal son bon repas.",
+  "kit": "menu-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Le repas est servi, bravo Zoé !"
+ },
+ "carte": 348,
+ "pays": "zw",
+ "relu": true,
+ "date": "2027-06-16"
+}

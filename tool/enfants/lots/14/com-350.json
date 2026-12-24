@@ -1,0 +1,75 @@
+{
+ "id": "com-350",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 183,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Estonie",
+ "badge": "Je découvre le monde",
+ "accroche": "Ici, on vote sans sortir de chez soi !",
+ "pages": [
+  {
+   "texte": "Je vous emmène en Estonie, en Europe. Sa capitale s'appelle Tallinn.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ee.webp",
+    "legende": "Tallinn"
+   }
+  },
+  {
+   "texte": "1,4 million d'habitants y vivent. Le pays est douze fois plus petit que la France !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1,4 million d'habitants",
+     "12 fois plus petit"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On y parle estonien et on paie en euros. À table : du pain noir et des harengs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "estonien",
+     "euro",
+     "pain noir",
+     "harengs"
+    ]
+   }
+  },
+  {
+   "texte": "Le plus étonnant : on peut y voter par Internet ! Le pays est devenu indépendant en 1918, puis à nouveau en 1991.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1918",
+      "texte": "indépendance"
+     },
+     {
+      "date": "1991",
+      "texte": "indépendance retrouvée"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Son plus haut sommet mesure 317 mètres. Qui grimpe avec moi ?",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ee.webp",
+    "legende": "Estonie"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "A voté : bravo, Adam !"
+ },
+ "carte": 183,
+ "pays": "ee",
+ "relu": true,
+ "date": "2027-12-16"
+}

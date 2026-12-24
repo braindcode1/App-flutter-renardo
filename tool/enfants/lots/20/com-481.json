@@ -1,0 +1,63 @@
+{
+ "id": "com-481",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 614,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Mon paysage sonore",
+ "badge": "Emma présente son cours",
+ "accroche": "Fermez les yeux : où sommes-nous ?",
+ "pages": [
+  {
+   "texte": "Des vagues, du vent, des mouettes… Vous y êtes ? On est au bord de la mer, sans bouger d'ici !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les vagues",
+     "le vent",
+     "les mouettes"
+    ]
+   }
+  },
+  {
+   "texte": "Tous les sons d'un lieu forment son paysage sonore. Dans une gare : des pas, des annonces, des trains.",
+   "dessin": {
+    "type": "mot",
+    "mot": "paysage sonore"
+   }
+  },
+  {
+   "texte": "Pour composer le mien, j'utilise ma voix, mes mains et des objets. Je mélange trois sortes de sons.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un fond : le vent",
+     "des retours : les vagues",
+     "une surprise : un oiseau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ensuite, je dessine ma partition avec mes signes à moi : une vague, un point, un zigzag !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et si, sur le chemin du retour, on notait tous les sons qu'on entend ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quels sons entendez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On s'y croyait, bravo Emma !"
+ },
+ "carte": 614,
+ "pays": "er",
+ "relu": true,
+ "date": "2028-04-25"
+}

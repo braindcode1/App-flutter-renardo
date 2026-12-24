@@ -1,0 +1,76 @@
+{
+ "id": "com-032",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 178,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Me llamo… : dire son prénom",
+ "badge": "Noé présente son cours",
+ "accroche": "Un point d'interrogation à l'envers, c'est une blague ?",
+ "pages": [
+  {
+   "texte": "¡Hola! Me llamo Noé. En espagnol, ça veut dire : je m'appelle Noé.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Me llamo…"
+   }
+  },
+  {
+   "texte": "Les deux L ensemble se prononcent comme un Y : on dit « mé ya-mo ».",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'écris",
+     "lignes": [
+      "llamo"
+     ]
+    },
+    "droite": {
+     "titre": "Je dis",
+     "lignes": [
+      "ya-mo"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour demander un prénom : ¿Cómo te llamas? La question commence par un point à l'envers !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿",
+     "Cómo te llamas",
+     "?"
+    ]
+   }
+  },
+  {
+   "texte": "Et pour dire enchanté : mucho gusto ! Trois petites phrases, et je sais me présenter.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "¿Cómo te llamas?",
+     "Me llamo…",
+     "¡Mucho gusto!"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À vous maintenant ! ¿Cómo te llamas?",
+   "dessin": {
+    "type": "question",
+    "texte": "¿Cómo te llamas?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Mucho gusto, Noé!"
+ },
+ "carte": 178,
+ "pays": "mg",
+ "relu": true,
+ "date": "2027-02-01"
+}

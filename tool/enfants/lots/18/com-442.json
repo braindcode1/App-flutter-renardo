@@ -1,0 +1,70 @@
+{
+ "id": "com-442",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 433,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "La poésie : jouer avec les sons et les mots",
+ "badge": "Léo présente son cours",
+ "accroche": "Peut-on faire de la musique avec des mots ?",
+ "pages": [
+  {
+   "texte": "« Il pleure dans mon cœur / Comme il pleut sur la ville. » Écoutez : on dirait de la musique !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ces deux lignes de Verlaine sont des vers. Chacun a six syllabes, c'est ce qui donne le rythme.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "il",
+     "pleu",
+     "re",
+     "dans",
+     "mon",
+     "cœur"
+    ]
+   }
+  },
+  {
+   "texte": "Un groupe de vers s'appelle une strophe. Avec quatre vers, c'est un quatrain !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un vers",
+     "4 vers",
+     "Un quatrain"
+    ]
+   }
+  },
+  {
+   "texte": "Et les rimes ? Elles peuvent être plates, croisées ou embrassées. Oui, embrassées !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plates : AABB",
+     "Croisées : ABAB",
+     "Embrassées : ABBA"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais certains poèmes n'ont aucune rime : ce sont des vers libres. À vos plumes !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel mot rime avec « école » ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Léo, tu as l'âme d'un poète !"
+ },
+ "carte": 433,
+ "pays": "fm",
+ "relu": true,
+ "date": "2028-03-17"
+}

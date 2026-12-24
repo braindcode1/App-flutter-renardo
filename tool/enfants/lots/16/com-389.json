@@ -1,0 +1,73 @@
+{
+ "id": "com-389",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 289,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Les engrenages",
+ "badge": "Malik présente son cours",
+ "accroche": "Une roue qui tourne à l'envers de l'autre ?",
+ "pages": [
+  {
+   "texte": "Un engrenage, ce sont au moins deux roues dentées. Leurs dents s'emboîtent !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quand une roue tourne, elle entraîne l'autre… dans le sens inverse !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Roue 1",
+     "lignes": [
+      "elle tourne à droite"
+     ]
+    },
+    "droite": {
+     "titre": "Roue 2",
+     "lignes": [
+      "elle tourne à gauche"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Une petite roue de 10 dents fait deux tours pendant qu'une grande de 20 dents n'en fait qu'un.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 + 10 = 20 dents",
+     "2 petits tours = 1 grand"
+    ]
+   }
+  },
+  {
+   "texte": "On en trouve dans l'horloge, la boîte à musique ou le batteur à œufs à manivelle.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "horloge",
+     "boîte à musique",
+     "batteur à œufs"
+    ]
+   }
+  },
+  {
+   "texte": "Et un mécanisme grec, retrouvé dans une épave, a plus de 2 000 ans. Déjà plein de roues dentées !",
+   "dessin": {
+    "type": "mot",
+    "mot": "plus de 2 000 ans"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tout s'emboîte, bravo Malik !"
+ },
+ "carte": 289,
+ "pays": "sm",
+ "relu": true,
+ "date": "2028-01-24"
+}

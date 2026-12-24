@@ -1,0 +1,60 @@
+{
+ "id": "com-174",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 467,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Chacun chez soi",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui habite où ? Le fennec a perdu sa maison !",
+ "pages": [
+  {
+   "texte": "Un fennec au milieu de la colline ? Il s'est perdu ! Aidons-le à retrouver sa maison.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où habite le fennec ?"
+   }
+  },
+  {
+   "texte": "Je touche le milieu où vit l'animal : la mer, la forêt, le désert ou la banquise.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la mer",
+     "la forêt",
+     "le désert",
+     "la banquise"
+    ]
+   }
+  },
+  {
+   "texte": "Le fennec retourne au désert, et le morse, sur la banquise. J'apprends où vit chaque animal !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La mer : le dauphin",
+     "La forêt : l'écureuil",
+     "Le désert : le fennec",
+     "La banquise : le morse"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez ramener les animaux chez eux !",
+  "titre": "Chacun chez soi",
+  "texte": "Je touche le milieu où vit l'animal.",
+  "kit": "milieux-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Chacun est chez soi, bravo Lucía !"
+ },
+ "carte": 467,
+ "pays": "td",
+ "relu": true,
+ "date": "2027-06-23"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "com-248",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 599,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Le timbre : qui joue ?",
+ "badge": "Emma présente son cours",
+ "accroche": "Comment reconnaître une voix les yeux fermés ?",
+ "pages": [
+  {
+   "texte": "Quelqu'un que j'aime m'appelle : je sais qui c'est sans le voir ! Je reconnais sa voix grâce à son timbre.",
+   "dessin": {
+    "type": "mot",
+    "mot": "timbre"
+   }
+  },
+  {
+   "texte": "Une flûte et un piano peuvent jouer la même note, et pourtant on les distingue. Le timbre, c'est la couleur du son !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Flûte",
+     "lignes": [
+      "même note"
+     ]
+    },
+    "droite": {
+     "titre": "Piano",
+     "lignes": [
+      "même note"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Il dépend de la matière, de la forme, et de la façon de jouer : souffler, frotter, pincer ou frapper.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "souffler",
+     "frotter",
+     "pincer",
+     "frapper"
+    ]
+   }
+  },
+  {
+   "texte": "Dans « Pierre et le Loup », de Prokofiev, la flûte joue l'oiseau et la clarinette joue le chat !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La flûte → l'oiseau",
+     "La clarinette → le chat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Fermez les yeux, quelqu'un va parler. Saurez-vous dire qui c'est ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui a parlé ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel joli timbre, Emma !"
+ },
+ "carte": 599,
+ "pays": "tr",
+ "relu": true,
+ "date": "2027-09-05"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "com-140",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 323,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Bosnie-Herzégovine",
+ "badge": "Je découvre le monde",
+ "accroche": "Trois langues dans un seul pays ?",
+ "pages": [
+  {
+   "texte": "Bienvenue en Bosnie-Herzégovine ! Ce pays d'Europe a trois langues.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ba.webp",
+    "legende": "Bosnie-Herzégovine"
+   }
+  },
+  {
+   "texte": "Les voici : le bosniaque, le croate et le serbe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bosniaque",
+     "croate",
+     "serbe"
+    ]
+   }
+  },
+  {
+   "texte": "À Sarajevo, la capitale, je me promène entre des mosquées, des églises et une synagogue.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ba.webp",
+    "legende": "Sarajevo"
+   }
+  },
+  {
+   "texte": "Quelle bonne odeur ! Ce sont des ćevapi, de petites saucisses grillées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ćevapi",
+     "petites saucisses"
+    ]
+   }
+  },
+  {
+   "texte": "On finit par le mont Maglić, à 2 386 mètres. Et ce pays touche aussi la mer !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Continent : Europe",
+     "Maglić : 2 386 m",
+     "Il y a la mer !"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une belle découverte, Adam !"
+ },
+ "carte": 323,
+ "pays": "ba",
+ "relu": true,
+ "date": "2027-05-20"
+}

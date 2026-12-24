@@ -11,7 +11,7 @@ import '../widgets/equipe.dart';
 import 'activite.dart';
 import 'album.dart';
 
-/// L'équipe d'une matière sur son terrain : Renardeau capitaine, un personnage par leçon. Équipe complète : le diplôme.
+/// L'équipe d'une matière sur son terrain : le prof capitaine, un personnage par leçon. Équipe complète : le diplôme.
 class EcranEquipe extends StatelessWidget {
   const EcranEquipe({super.key, required this.salle, required this.contenu, required this.progres});
   final Salle salle;

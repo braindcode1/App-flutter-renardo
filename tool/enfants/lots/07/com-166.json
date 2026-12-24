@@ -1,0 +1,70 @@
+{
+ "id": "com-166",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 13,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mes tables en s'amusant",
+ "badge": "Zoé présente son cours",
+ "accroche": "L'IA : ta calculatrice ou ton entraîneur ?",
+ "pages": [
+  {
+   "texte": "L'IA peut me poser des questions de calcul. Mais c'est moi qui calcule, dans ma tête !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'IA",
+     "lignes": [
+      "pose la question"
+     ]
+    },
+    "droite": {
+     "titre": "Moi",
+     "lignes": [
+      "je calcule"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Je lui demande une seule question à la fois. Et elle doit attendre ma réponse !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Elle demande",
+     "Je calcule",
+     "Elle vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Comme ça, l'IA devient mon entraîneur, pas ma calculatrice.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon secret pour les tables : un peu chaque jour, c'est mieux que beaucoup en une seule fois !",
+   "dessin": {
+    "type": "mot",
+    "mot": "un peu chaque jour"
+   }
+  },
+  {
+   "texte": "On essaie ? Attention, je pose la question, et c'est vous qui calculez !",
+   "dessin": {
+    "type": "question",
+    "texte": "7 × 5 = ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel entraînement, Zoé !"
+ },
+ "carte": 13,
+ "pays": "lr",
+ "relu": true,
+ "date": "2027-06-15"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-387",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 350,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La roue du détective",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une IA me répond : dois-je la croire ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, une IA me dit quelque chose. Est-ce que c'est vrai ? À moi de mener l'enquête !",
+   "dessin": {
+    "type": "question",
+    "texte": "Vrai ou faux ?"
+   }
+  },
+  {
+   "texte": "J'interroge trois sources : le livre, la maîtresse et le site.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le livre",
+     "la maîtresse",
+     "le site"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, je décide : confirmé, faux ou à vérifier. Si personne n'est d'accord, je cherche encore !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "confirmé",
+     "faux",
+     "à vérifier"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Loupe en main, j'enquête !",
+  "titre": "La roue du détective",
+  "texte": "Interroge trois sources, puis décide.",
+  "kit": "trois-sources",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Beau travail de détective, Lucía !"
+ },
+ "carte": 350,
+ "pays": "kw",
+ "relu": true,
+ "date": "2028-01-22"
+}

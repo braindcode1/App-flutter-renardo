@@ -1,0 +1,117 @@
+{
+ "id": "devoir-169",
+ "serie": "devoir",
+ "lecon": 169,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Calculer avec les décimaux",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Calculer avec les décimaux",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Calculer avec les décimaux.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 169,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour poser une addition ou une soustraction de décimaux, on aligne les virgules : 2,50 + 1,75 = 4,25.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2,50 + 1,75 = 4,25"
+    ]
+   }
+  },
+  {
+   "texte": "On peut ajouter des zéros à droite pour avoir autant de chiffres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 169,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour multiplier par 10, chaque chiffre prend une valeur dix fois plus grande : 3,45 × 10 = 34,5 ; × 100 = 345.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3,45 × 10 = 34,5"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi multiplier un décimal par un entier : 2,4 × 3 = 7,2.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2,4 × 3 = 7,2"
+    ]
+   }
+  },
+  {
+   "texte": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre : 8,95 m pour le record du monde.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 169,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poser",
+     "aligne les virgules",
+     "4,25",
+     "multiplier par 10",
+     "34,5",
+     "345"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 169,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-18"
+}

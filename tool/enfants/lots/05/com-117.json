@@ -1,0 +1,75 @@
+{
+ "id": "com-117",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 504,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Agir pour la biodiversité",
+ "badge": "Kenji présente son cours",
+ "accroche": "Un tas de feuilles mortes, c'est une maison ?",
+ "pages": [
+  {
+   "texte": "Un tas de feuilles mortes, c'est un super abri ! Pour aider la nature, on peut faire simple.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des feuilles mortes",
+     "un abri"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, j'observe un coin de cour ou de jardin. Je note les plantes et les animaux que je vois.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'observe",
+     "Je choisis une action",
+     "Je demande l'accord",
+     "Je compare"
+    ]
+   }
+  },
+  {
+   "texte": "Peu de fleurs ? On sème des fleurs de la région. Peu d'abris ? On laisse du bois et des feuilles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Peu de fleurs",
+     "lignes": [
+      "on en sème"
+     ]
+    },
+    "droite": {
+     "titre": "Peu d'abris",
+     "lignes": [
+      "un tas de bois",
+      "et de feuilles"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup d'abeilles sauvages vivent sans ruche : elles nichent toutes seules, dans le sol !",
+   "dessin": {
+    "type": "mot",
+    "mot": "abeilles solitaires"
+   }
+  },
+  {
+   "texte": "Et dans notre cour, on commence par observer quel coin ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel coin de la cour observer ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "La nature te dit merci, Kenji !"
+ },
+ "carte": 504,
+ "pays": "gn",
+ "relu": true,
+ "date": "2027-04-27"
+}

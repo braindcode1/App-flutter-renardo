@@ -1,0 +1,69 @@
+{
+ "id": "com-198",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 252,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Flotte ou coule ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une pomme dans l'eau : elle flotte ou elle coule ?",
+ "pages": [
+  {
+   "texte": "Je lâche une pomme dans l'eau. À votre avis, elle flotte ou elle coule ?",
+   "dessin": {
+    "type": "question",
+    "texte": "La pomme : flotte ou coule ?"
+   }
+  },
+  {
+   "texte": "Elle flotte ! Dans ce jeu, je devine d'abord, puis je regarde ce qui se passe dans le bassin.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'objet arrive",
+     "Je devine",
+     "Plouf ! Je regarde"
+    ]
+   }
+  },
+  {
+   "texte": "Un bâton de bois flotte, mais une petite bille coule. J'apprends à essayer pour vérifier !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ça flotte",
+     "lignes": [
+      "une pomme",
+      "un bâton de bois",
+      "une plume"
+     ]
+    },
+    "droite": {
+     "titre": "Ça coule",
+     "lignes": [
+      "une bille",
+      "une clé",
+      "un caillou"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez faire plouf avec moi !",
+  "titre": "Flotte ou coule ?",
+  "texte": "Je devine : ça flotte ou ça coule ?",
+  "kit": "flotte-coule",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Plouf ! Bien deviné, Lucía !"
+ },
+ "carte": 252,
+ "pays": "uy",
+ "relu": true,
+ "date": "2027-07-17"
+}

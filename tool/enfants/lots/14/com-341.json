@@ -1,0 +1,68 @@
+{
+ "id": "com-341",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 603,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Couplet et refrain",
+ "badge": "Tom présente son cours",
+ "accroche": "Pourquoi le refrain reste dans la tête ?",
+ "pages": [
+  {
+   "texte": "Le refrain, c'est la partie qui revient toujours : mêmes paroles, même musique.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Entre deux refrains, il y a les couplets. Leurs paroles changent, et l'histoire avance !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Refrain",
+     "lignes": [
+      "il revient",
+      "mêmes paroles"
+     ]
+    },
+    "droite": {
+     "titre": "Couplet",
+     "lignes": [
+      "il raconte",
+      "paroles nouvelles"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans « Sur le pont d'Avignon », le couplet dit : « Les beaux messieurs font comme ça ». Vous connaissez ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "refrain",
+     "couplet",
+     "refrain",
+     "couplet"
+    ]
+   }
+  },
+  {
+   "texte": "Au fait, au vrai pont d'Avignon, il ne reste que quatre arches. Il ne traverse plus tout le Rhône !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quatre arches"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une chanson bien construite, Tom !"
+ },
+ "carte": 603,
+ "pays": "vc",
+ "relu": true,
+ "date": "2027-12-07"
+}

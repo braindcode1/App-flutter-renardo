@@ -1,0 +1,64 @@
+{
+ "id": "com-102",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 85,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Pancake Day : des crêpes en anglais",
+ "badge": "Emma présente son cours",
+ "accroche": "Une course… avec une crêpe dans une poêle ?",
+ "pages": [
+  {
+   "texte": "Au Royaume-Uni, Mardi gras s'appelle Pancake Day. Devinez ce qu'on mange : des crêpes !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour la pâte, il me faut flour, eggs et milk : de la farine, des œufs et du lait.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "flour : la farine",
+     "eggs : les œufs",
+     "milk : le lait"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et maintenant, les ordres du chef : take, prends ! Crack, casse ! Add, ajoute ! Mix, mélange !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Take a bowl.",
+     "Crack two eggs.",
+     "Add the milk.",
+     "Mix them all."
+    ]
+   }
+  },
+  {
+   "texte": "Ce jour-là, à Londres, on court en faisant sauter une crêpe dans sa poêle. C'est la pancake race !",
+   "dessin": {
+    "type": "mot",
+    "mot": "pancake race"
+   }
+  },
+  {
+   "texte": "Alors, qui veut faire la course avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Ta crêpe va-t-elle tomber ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Miam ! Well done, Emma !"
+ },
+ "carte": 85,
+ "pays": "ie",
+ "relu": true,
+ "date": "2027-04-12"
+}

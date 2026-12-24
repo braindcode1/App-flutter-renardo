@@ -14,7 +14,7 @@ class ControleurScene {
   /// Nom de l'objet JavaScript qui reçoit les commandes (`window.renardeau`, `window.circuit`).
   final String objet;
   WebViewController? _web;
-  bool _pret = false;
+  bool _pret = false, _dort = false;
   final _attente = <String>[];
 
   /// Toutes les commandes demandées (pour les tests, où la scène n'est pas lancée).
@@ -34,9 +34,20 @@ class ControleurScene {
     }
   }
 
+  /// Une scène qui n'est plus à l'écran (autre onglet, page posée dessus) s'arrête de dessiner : toute la puissance du
+  /// téléphone va à celle que l'enfant regarde. `window.dormir` est dans jeux-src/commun.js.
+  void _veille(bool dort) {
+    if (dort == _dort) return;
+    _dort = dort;
+    if (_pret) _direVeille();
+  }
+
+  void _direVeille() => _web?.runJavaScript('window.dormir && window.dormir($_dort)').catchError((Object _) {});
+
   void _brancher(WebViewController web) {
     _web = web;
     _pret = true;
+    if (_dort) _direVeille();
     for (final js in _attente) {
       web.runJavaScript(js).catchError((Object _) {});
     }
@@ -83,6 +94,13 @@ class _SceneWebState extends State<SceneWeb> {
   void initState() {
     super.initState();
     if (SceneWeb.actif) unawaited(_lancer());
+  }
+
+  /// Flutter coupe les animations (TickerMode) d'une page entièrement couverte par une autre et des onglets cachés.
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    widget.controleur._veille(!TickerMode.valuesOf(context).enabled);
   }
 
   Future<void> _lancer() async {

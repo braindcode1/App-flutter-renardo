@@ -1,0 +1,150 @@
+{
+ "id": "devoir-219",
+ "serie": "devoir",
+ "lecon": 219,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "L'air existe, même invisible",
+ "badge": "Mon devoir : La matière",
+ "accroche": "L'air existe, même invisible",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'air existe, même invisible.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 219,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "On ne voit pas l'air, mais il est partout autour de nous.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 219
+   }
+  },
+  {
+   "texte": "On peut le sentir : souffle sur ta main, ou regarde le vent faire bouger les feuilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sentir",
+     "vent"
+    ]
+   }
+  },
+  {
+   "texte": "Le vent, c'est de l'air qui se déplace. L'air prend de la place : il gonfle un ballon, une bulle de savon, un pneu de vélo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "vent",
+     "prend de la place"
+    ]
+   }
+  },
+  {
+   "texte": "Enfonce un verre retourné dans l'eau : l'eau ne monte pas jusqu'au fond, car l'air est emprisonné dans le verre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "emprisonné"
+    ]
+   }
+  },
+  {
+   "texte": "Penche le verre : des bulles d'air s'échappent et remontent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "bulles d'air"
+    ]
+   }
+  },
+  {
+   "texte": "Un verre « vide » n'est donc pas vraiment vide : il est plein d'air !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "plein d'air"
+    ]
+   }
+  },
+  {
+   "texte": "L'air est un gaz, et c'est bien de la matière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "gaz"
+    ]
+   }
+  },
+  {
+   "texte": "L'air que tu respires contient surtout un gaz appelé azote, et environ un cinquième d'oxygène.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 219,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "partout",
+     "sentir",
+     "vent",
+     "prend de la place",
+     "emprisonné"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 219,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-07"
+}

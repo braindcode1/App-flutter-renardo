@@ -1,0 +1,75 @@
+{
+ "id": "com-487",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 460,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Trapèze, pentagone, hexagone",
+ "badge": "Jade présente son cours",
+ "accroche": "Pourquoi la France s'appelle-t-elle l'Hexagone ?",
+ "pages": [
+  {
+   "texte": "On surnomme la France l'Hexagone. Pourquoi ? Parce qu'elle a à peu près six côtés !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "hexa = six",
+     "6 côtés = hexagone"
+    ]
+   }
+  },
+  {
+   "texte": "Les polygones sont des figures fermées aux côtés bien droits. Pour les nommer, je compte les côtés.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "4 côtés : quadrilatère",
+     "5 côtés : pentagone",
+     "6 côtés : hexagone"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et le trapèze ? Il a quatre côtés, dont deux parallèles. Un abat-jour a souvent cette forme !",
+   "dessin": {
+    "type": "mot",
+    "mot": "trapèze"
+   }
+  },
+  {
+   "texte": "Même avec six côtés inégaux, c'est un hexagone ! S'ils sont tous égaux, et les angles aussi, il est régulier.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Régulier",
+     "lignes": [
+      "6 côtés égaux",
+      "6 angles égaux"
+     ]
+    },
+    "droite": {
+     "titre": "Pas régulier",
+     "lignes": [
+      "6 côtés inégaux"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Un polygone a toujours autant de sommets que de côtés. Vérifiez, ça marche à chaque fois !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien compté, Jade !"
+ },
+ "carte": 460,
+ "pays": "nl",
+ "relu": true,
+ "date": "2028-05-01"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "com-452",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 23,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon jeu de société",
+ "badge": "Lucía présente son cours",
+ "accroche": "Et si vous inventiez votre propre jeu de société ?",
+ "pages": [
+  {
+   "texte": "J'ai inventé un jeu de société ! Pour ça, il faut un but, un plateau ou des cartes, et des règles.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un but",
+     "un plateau ou des cartes",
+     "des règles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le but, ça peut être d'arriver le premier ou de gagner des points. À moi de choisir !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Arriver premier",
+     "lignes": [
+      "une course"
+     ]
+    },
+    "droite": {
+     "titre": "Gagner des points",
+     "lignes": [
+      "on compte bien"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "Une IA peut m'aider à trouver des cases spéciales, ou à vérifier que mes règles sont claires.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et après, au travail : du papier, des crayons, des dés… et le jeu existe pour de vrai !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "du papier",
+     "des crayons",
+     "des dés"
+    ]
+   }
+  },
+  {
+   "texte": "Les créateurs de jeux testent leurs règles des dizaines de fois. Qui veut essayer le mien ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut tester mon jeu ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On veut tous y jouer, Lucía !"
+ },
+ "carte": 23,
+ "pays": "gq",
+ "relu": true,
+ "date": "2028-03-27"
+}

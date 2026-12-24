@@ -1,0 +1,158 @@
+{
+ "id": "devoir-315",
+ "serie": "devoir",
+ "lecon": 315,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Les régions et l'eau douce en France",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Les régions et l'eau douce en France",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les régions et l'eau douce en France.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 315,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "La France est découpée en 18 régions : 13 en France métropolitaine, comme la Bretagne ou l'Occitanie, et 5 en outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 315
+   }
+  },
+  {
+   "texte": "Chaque région s'occupe par exemple des lycées et des trains régionaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 315,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'eau douce vient de la pluie, des fleuves, des lacs et des nappes souterraines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "eau douce",
+    "src": 315,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les grands fleuves français sont la Loire, la Seine, le Rhône et la Garonne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Loire",
+     "Seine",
+     "Rhône",
+     "Garonne"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau est pompée, puis rendue potable dans une usine de traitement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "potable",
+    "src": 315,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Après usage, les eaux sales sont nettoyées dans une station d'épuration avant de retourner dans la nature.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "station d'épuration",
+    "src": 315,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'eau douce est précieuse : il faut l'économiser.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau douce",
+     "économiser"
+    ]
+   }
+  },
+  {
+   "texte": "La Loire est le plus long fleuve de France : elle parcourt environ 1 000 kilomètres sans jamais quitter le pays.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 315,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "18 régions",
+     "13",
+     "eau douce",
+     "Loire",
+     "Seine",
+     "Rhône"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 315,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-11"
+}

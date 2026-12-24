@@ -1,0 +1,74 @@
+{
+ "id": "com-376",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 605,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Je découvre la flûte à bec",
+ "badge": "Emma présente son cours",
+ "accroche": "Une flûte taillée dans un os de vautour ?",
+ "pages": [
+  {
+   "texte": "La flûte à bec est un instrument à vent. Elle a sept trous devant et un derrière.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ma main gauche est en haut, ma main droite en bas. Plus je bouche de trous, plus la note est grave.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Peu de trous",
+     "lignes": [
+      "note aiguë"
+     ]
+    },
+    "droite": {
+     "titre": "Beaucoup de trous",
+     "lignes": [
+      "note grave"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec le pouce et un doigt, je joue un si. Deux doigts : un la. Trois doigts : un sol.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1 doigt : si",
+     "2 doigts : la",
+     "3 doigts : sol"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le secret, c'est de souffler tout doucement, comme pour faire de la buée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "de la buée"
+   }
+  },
+  {
+   "texte": "Une très vieille flûte, taillée dans un os de vautour, a plus de 35 000 ans !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "os de vautour",
+     "35 000 ans"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé sans fausse note, Emma !"
+ },
+ "carte": 605,
+ "pays": "mn",
+ "relu": true,
+ "date": "2028-01-11"
+}

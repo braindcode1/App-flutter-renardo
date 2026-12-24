@@ -372,7 +372,7 @@ export default {
     api.touchable(renard.groupe, () => { if (ouvert) { dire(consigneDite); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     // présentation : une pièce ou un billet de chaque sorte sur le tapis
-    hud.consigne('Le marché de Renardeau');
+    hud.consigne('Le marché de Riko');
     hud.score(0);
     hud.temps(0);
     ecrire(IDEE);

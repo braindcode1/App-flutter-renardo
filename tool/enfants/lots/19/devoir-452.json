@@ -1,0 +1,148 @@
+{
+ "id": "devoir-452",
+ "serie": "devoir",
+ "lecon": 452,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le nombre mystère",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le nombre mystère",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le nombre mystère.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une balance est en équilibre. À gauche, il y a une boîte fermée et 17 billes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452
+   }
+  },
+  {
+   "texte": "À droite, il y a 45 billes. On écrit : ? + 17 = 45.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Que contient la boîte ? Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "45 − 17 = 28"
+    ]
+   }
+  },
+  {
+   "texte": "La boîte contient 28 billes. Pour trouver un nombre mystère, on utilise l'opération inverse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "28 billes",
+     "opération inverse"
+    ]
+   }
+  },
+  {
+   "texte": "L'inverse d'ajouter, c'est enlever. L'inverse de multiplier, c'est diviser.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 452,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dans ? × 6 = 42, le nombre mystère est 42 ÷ 6 = 7. Dans ? - 8 = 15, on a enlevé 8 : je les rends, 15 + 8 = 23.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "42 ÷ 6 = 7",
+     "15 + 8 = 23"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je vérifie toujours en remettant le nombre à sa place : 28 + 17 = 45, c'est juste !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "28 + 17 = 45"
+    ]
+   }
+  },
+  {
+   "texte": "Le signe = est comme une balance : ce qui est à gauche doit valoir autant que ce qui est à droite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 452,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équilibre",
+     "28 billes",
+     "opération inverse",
+     "23",
+     "vérifie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 452,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-27"
+}

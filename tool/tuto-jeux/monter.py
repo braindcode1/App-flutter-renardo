@@ -18,6 +18,20 @@ CAT = (R / 'lib/jeux/catalogue.dart').read_text()
 COUL = dict(re.findall(r'static const (\w+) = Color\(0xFF(\w{6})\)', (R / 'lib/app/theme.dart').read_text()))
 INDEX = {re.sub(r'\W+', ' ', v).strip().lower(): k for k, v in json.loads((R / 'assets/voix/index.json').read_text()).items()}
 INTRO, FIN = 2.4, 3.4
+# le professeur de la matière du cours qui ouvre le jeu ; un jeu sans cours est présenté par Riko
+_PERSOS = re.findall(r"^  Personnage\('(\w+)', \"[^\"]*\", \"[^\"]*\", '(\w*)'", (R / 'lib/data/personnages.dart').read_text(), re.M)
+_IA = json.loads((R / 'assets/data/ia-enfants.json').read_text())
+_CHAP = {c['n']: c.get('matiere') for c in _IA['chapitres']}
+_COURS = {a['num']: _CHAP.get(a['chap']) for a in _IA['activites']}
+
+
+def presentateur(j):
+    return next((i for i, m in _PERSOS if m and m == _COURS.get(j['activite'])), 'riko')
+
+
+def portrait(j):
+    return R / f'assets/profs/{presentateur(j)}.webp'
+
 
 
 def jeux():
@@ -104,7 +118,7 @@ def page(j, i, vue, phrases, actif):
     lignes = ''.join(f'<li class="{"oui" if k == actif else "" if k < actif else "apres"}"><b>{k + 1}</b><span>{e(p)}</span></li>' for k, p in enumerate(phrases))
     corps = {
         'debut': f'<div class=milieu>{vignette}<h2>Comment jouer ?</h2><h1>{e(j["titre"])}</h1><p>{e(j["accroche"])}</p></div>',
-        'jeu': f'<div class=gauche><div class=tete>{vignette}<h1>{e(j["titre"])}</h1></div><ol class="n{len(phrases)}{" long" if len(j["regle"]) > 150 else ""}">{lignes}</ol></div>{"" if len(phrases) > 2 or len(j["regle"]) > 130 else f"<img class=ami src={a('renardeau/renardeau-' + j['pose'] + '.webp')}>"}<div class=tel></div>',
+        'jeu': f'<div class=gauche><div class=tete>{vignette}<h1>{e(j["titre"])}</h1></div><ol class="n{len(phrases)}{" long" if len(j["regle"]) > 150 else ""}">{lignes}</ol></div>{"" if len(phrases) > 2 or len(j["regle"]) > 130 else f"<img class=ami src={portrait(j).as_uri()}>"}<div class=tel></div>',
         'fin': f'<div class=milieu>{vignette}<h1>À toi de jouer !</h1><p class=cle><span>🔓</span>{e(ouvrir(j))}</p></div>',
     }[vue]
     return f'''<meta charset=utf-8><style>
@@ -131,6 +145,7 @@ def monter(nav, i, j):
     d = R / 'build/tuto-jeux' / i
     film = json.loads((d / 'film.json').read_text())
     voix = R / f'assets/voix/jeu-{i}.mp3'
+    j = {**j, 'regle': json.loads((R / 'assets/voix/index.json').read_text()).get(f'jeu-{i}', j['regle']).replace('I.A.', 'IA')}  # à l'écran : ce que dit la voix
     # une phrase par étape ; au-delà de trois, les dernières vont ensemble
     ph = re.split(r'(?<=[.!?])\s+(?=[A-ZÀÉÊÎ«0-9])', j['regle'])
     if len(ph) > 3:
@@ -169,7 +184,7 @@ def monter(nav, i, j):
         entrees += ['-loop', '1', '-framerate', '20', '-t', f'{max(.1, fin - t0[k]):.3f}', '-i', d / f'jeu{k}.png']
     entrees += ['-loop', '1', '-framerate', '20', '-t', f'{FIN}', '-i', d / 'fin.png', '-framerate', '20', '-i', d / 'f-%05d.jpg', '-loop', '1', '-framerate', '20', '-i', d / 'masque.png']
     k = len(ph) + 2
-    pose, fete, coucou = (R / f'assets/renardeau/renardeau-{x}.webp' for x in (j['pose'], 'applaudit', 'eleve-tablette'))
+    fete = coucou = portrait(j)
     entrees += ['-loop', '1', '-framerate', '20', '-i', coucou, '-loop', '1', '-framerate', '20', '-i', fete]
     f = ''.join(f'[{x}:v]format=rgb24,setsar=1[p{x}];' for x in range(1, len(ph) + 1))
     f += ''.join(f'[p{x}]' for x in range(1, len(ph) + 1)) + f'concat=n={len(ph)}:v=1[pas];'
@@ -211,6 +226,6 @@ def monter(nav, i, j):
 if __name__ == '__main__':
     tous = dict(jeux())
     with sync_playwright() as p:
-        nav = p.chromium.launch(executable_path='/opt/pw-browsers/chromium')
+        nav = p.chromium.launch(executable_path='/opt/pw-browsers/chromium' if Path('/opt/pw-browsers/chromium').exists() else None)
         for i in sys.argv[1:]:
             monter(nav, i, tous[i])

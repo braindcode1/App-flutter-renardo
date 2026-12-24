@@ -1,0 +1,77 @@
+{
+ "id": "com-201",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 142,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "L'angle droit et l'équerre",
+ "badge": "Jade présente son cours",
+ "accroche": "Où se cachent les angles droits de la classe ?",
+ "pages": [
+  {
+   "texte": "Un angle droit, on en voit partout : le coin d'une feuille, d'un livre ou d'une porte !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "feuille",
+     "livre",
+     "porte"
+    ]
+   }
+  },
+  {
+   "texte": "Pour vérifier, je pose le coin droit de mon équerre sur l'angle. Il doit se coller parfaitement.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Plus petit que l'angle droit, c'est un angle aigu. Plus grand, c'est un angle obtus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aigu",
+     "lignes": [
+      "plus petit",
+      "que l'angle droit"
+     ]
+    },
+    "droite": {
+     "titre": "Obtus",
+     "lignes": [
+      "plus grand",
+      "que l'angle droit"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne utilisaient une corde à 13 nœuds pour vérifier leurs angles droits !",
+   "dessin": {
+    "type": "mot",
+    "mot": "13 nœuds"
+   }
+  },
+  {
+   "texte": "Pas d'équerre ? Pliez deux fois une feuille, et vous en avez une ! Qui veut essayer ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une feuille",
+     "Je plie une fois",
+     "Je plie encore",
+     "Une équerre !"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo Jade, c'est carré !"
+ },
+ "carte": 142,
+ "pays": "cu",
+ "relu": true,
+ "date": "2027-07-20"
+}

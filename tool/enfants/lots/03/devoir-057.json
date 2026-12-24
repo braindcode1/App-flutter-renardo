@@ -1,0 +1,146 @@
+{
+ "id": "devoir-057",
+ "serie": "devoir",
+ "lecon": 57,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "Henri IV et Louis XIV",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Henri IV et Louis XIV",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Henri IV et Louis XIV.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 57,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Au XVIe siècle, catholiques et protestants s'affrontent : ce sont les guerres de religion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 57
+   }
+  },
+  {
+   "texte": "Le roi Henri IV (1589-1610) ramène la paix avec l'édit de Nantes, en 1598 : les protestants peuvent pratiquer leur religion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Henri IV",
+     "édit de Nantes",
+     "1598"
+    ]
+   }
+  },
+  {
+   "texte": "Louis XIV règne de 1643 à 1715. Il a tous les pouvoirs : c'est la monarchie absolue.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Louis XIV",
+     "1643 à 1715",
+     "monarchie absolue"
+    ]
+   }
+  },
+  {
+   "texte": "Il fait construire le château de Versailles pour montrer sa puissance.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Versailles",
+    "src": 57,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La noblesse vit à la Cour, où les femmes jouent un rôle important.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "noblesse",
+    "src": 57,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La société est divisée en trois ordres : le clergé, la noblesse et le tiers état, composé surtout de paysans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trois ordres",
+     "clergé",
+     "noblesse",
+     "tiers état"
+    ]
+   }
+  },
+  {
+   "texte": "Louis XIV a choisi le Soleil comme emblème : on l'appelle le Roi-Soleil.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 57,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "guerres de religion",
+     "Henri IV",
+     "édit de Nantes",
+     "1598",
+     "Louis XIV",
+     "1643 à 1715"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 57,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-26"
+}

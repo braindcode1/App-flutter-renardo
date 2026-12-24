@@ -1,0 +1,83 @@
+{
+ "id": "com-250",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 67,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "La France depuis 1945",
+ "badge": "Hugo présente son cours",
+ "accroche": "Depuis quand les femmes votent-elles en France ?",
+ "pages": [
+  {
+   "texte": "En France, les femmes obtiennent le droit de vote en 1944. Avant, elles n'avaient pas ce droit !",
+   "dessin": {
+    "type": "mot",
+    "mot": "1944"
+   }
+  },
+  {
+   "texte": "Après la guerre, le pays se reconstruit. On crée la Sécurité sociale, qui aide à se soigner.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1957, avec le traité de Rome, la France construit l'Europe avec ses voisins. En 1958, la Ve République commence.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1944",
+      "texte": "Droit de vote des femmes"
+     },
+     {
+      "date": "1957",
+      "texte": "Traité de Rome"
+     },
+     {
+      "date": "1958",
+      "texte": "Ve République"
+     },
+     {
+      "date": "1965",
+      "texte": "Travail et compte en banque"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Il faut attendre 1965 pour que les femmes ouvrent un compte en banque sans l'accord de leur mari !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant 1965",
+     "lignes": [
+      "accord du mari"
+     ]
+    },
+    "droite": {
+     "titre": "Après 1965",
+     "lignes": [
+      "libre de décider"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Une devinette pour finir : combien d'étoiles sur le drapeau européen ? Douze, et ce nombre ne change pas !",
+   "dessin": {
+    "type": "question",
+    "texte": "Combien d'étoiles sur le drapeau ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu entres dans l'histoire, Hugo !"
+ },
+ "carte": 67,
+ "pays": "kp",
+ "relu": true,
+ "date": "2027-09-07"
+}

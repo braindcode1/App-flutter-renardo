@@ -1,0 +1,164 @@
+{
+ "id": "devoir-252",
+ "serie": "devoir",
+ "lecon": 252,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "La laïcité à l'école",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "La laïcité à l'école",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La laïcité à l'école.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 252,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "La France est une République laïque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 252
+   }
+  },
+  {
+   "texte": "La laïcité garantit la liberté de conscience : chacun est libre de croire en une religion ou de ne pas croire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laïcité",
+     "liberté de conscience"
+    ]
+   }
+  },
+  {
+   "texte": "L'État est neutre : il ne favorise aucune religion. Depuis la loi de 1905, les Églises et l'État sont séparés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "neutre",
+     "loi de 1905"
+    ]
+   }
+  },
+  {
+   "texte": "À l'école publique, les enseignants ne montrent pas leurs convictions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 252,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2004, les élèves ne portent pas de signes qui montrent clairement leur religion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "2004",
+    "src": 252,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Aucun élève ne peut refuser une leçon du programme à cause de ses croyances.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 252,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "La laïcité n'est pas contre les religions : elle protège tout le monde et permet de vivre ensemble dans le respect des différences.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laïcité",
+     "respect"
+    ]
+   }
+  },
+  {
+   "texte": "La Charte de la laïcité est affichée dans les écoles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laïcité",
+     "Charte de la laïcité"
+    ]
+   }
+  },
+  {
+   "texte": "La Charte de la laïcité à l'École compte quinze articles. Elle est affichée dans les écoles publiques depuis 2013.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 252,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République laïque",
+     "laïcité",
+     "liberté de conscience",
+     "neutre",
+     "loi de 1905",
+     "respect"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 252,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-09"
+}

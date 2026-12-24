@@ -1,0 +1,67 @@
+{
+ "id": "com-458",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 235,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Les pictogrammes de danger à la maison",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Que veut dire ce losange bordé de rouge ?",
+ "pages": [
+  {
+   "texte": "Un losange blanc bordé de rouge, sur une bouteille : stop ! C'est un pictogramme de danger.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La flamme dit que le produit prend feu facilement. La tête de mort, qu'il est toxique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Flamme : ça prend feu",
+     "Tête de mort : c'est toxique",
+     "Main rongée : ça brûle la peau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'arbre et le poisson morts ? Le produit est dangereux pour la nature.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "arbre mort",
+     "poisson mort",
+     "danger !"
+    ]
+   }
+  },
+  {
+   "texte": "Mes réflexes : je ne touche pas, je ne respire pas le produit, et je préviens un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je ne touche pas",
+     "Je ne respire pas",
+     "Je préviens"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe neuf pictogrammes, tous en losange. Chez vous, demandez à un adulte de vous en montrer un !",
+   "dessin": {
+    "type": "question",
+    "texte": "Lequel connaissez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu nous protèges tous, Ibrahim !"
+ },
+ "carte": 235,
+ "pays": "dz",
+ "relu": true,
+ "date": "2028-04-02"
+}

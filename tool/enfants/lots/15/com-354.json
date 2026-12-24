@@ -1,0 +1,70 @@
+{
+ "id": "com-354",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 283,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Le circuit fermé",
+ "badge": "Malik présente son cours",
+ "accroche": "Pourquoi mon ampoule refuse de briller ?",
+ "pages": [
+  {
+   "texte": "Pour briller, une ampoule a besoin que l'électricité fasse un tour complet.",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "la pile",
+     "un fil",
+     "l'ampoule",
+     "un autre fil"
+    ]
+   }
+  },
+  {
+   "texte": "Si la boucle est complète, le circuit est fermé : l'ampoule s'allume. S'il y a une coupure, elle s'éteint.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Circuit fermé",
+     "lignes": [
+      "l'ampoule brille"
+     ]
+    },
+    "droite": {
+     "titre": "Circuit ouvert",
+     "lignes": [
+      "l'ampoule est éteinte"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "En cas de panne, je mène l'enquête : un fil mal branché ? Une ampoule grillée ? Une pile usée ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un fil mal branché ?",
+     "une ampoule grillée ?",
+     "une pile usée ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le mot « électricité » vient du grec et veut dire « ambre » : une résine qui attire les petits objets !",
+   "dessin": {
+    "type": "mot",
+    "mot": "électricité"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé électrisant, Malik !"
+ },
+ "carte": 283,
+ "pays": "ec",
+ "relu": true,
+ "date": "2027-12-20"
+}

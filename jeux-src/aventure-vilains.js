@@ -6,7 +6,7 @@ export const VILAINS = {
   chataigne: { nom: 'La Piquante', haut: 1.1, r: 0.65, v: 1.3, pieces: 5, pique: true },
   roi: { nom: 'Le Grand Brumeux', haut: 3.4, r: 1.7, v: 1.7, pieces: 40, vies: 3 },
 };
-/** Le chef des vilains de chaque monde, puis le Grand Brumeux au jardin de l'Harmonie. `charge` : secondes entre deux élans. */
+/** Le chef des vilains de chaque monde, puis le Grand Brumeux au jardin de l'Amour. `charge` : secondes entre deux élans. */
 export const CHEFS = {
   terre: { nom: 'Le Roi Caillasse', modele: 'vilain-caillou', haut: 3.3, r: 1.6, v: 1.5, vies: 3, pieces: 40, charge: 6 },
   feu: { nom: 'Grogne-Braise', modele: 'grand-brumeux', teinte: '#ff6a2a', haut: 3.4, r: 1.7, v: 1.7, vies: 3, pieces: 45, charge: 5 },

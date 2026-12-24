@@ -1,0 +1,147 @@
+{
+ "id": "devoir-240",
+ "serie": "devoir",
+ "lecon": 240,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Respecter les autres : la politesse",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Respecter les autres : la politesse",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Respecter les autres : la politesse.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 240,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Être poli, c'est montrer aux autres qu'on les respecte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 240
+   }
+  },
+  {
+   "texte": "Il y a des mots magiques : bonjour et au revoir quand on arrive et quand on part.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mots magiques",
+     "bonjour",
+     "au revoir"
+    ]
+   }
+  },
+  {
+   "texte": "On dit s'il te plaît ou s'il vous plaît quand on demande, merci quand on reçoit, pardon quand on a fait mal sans le vouloir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s'il te plaît",
+     "s'il vous plaît",
+     "merci",
+     "pardon",
+     "vous"
+    ]
+   }
+  },
+  {
+   "texte": "On dit « tu » à un copain et « vous » à un adulte qu'on connaît peu, comme le boulanger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vous",
+    "src": 240,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La politesse, ce sont aussi des gestes : tenir la porte, attendre son tour, ne pas couper la parole.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "tenir la porte",
+     "attendre son tour",
+     "ne pas couper la parole"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Respecter les autres, c'est aussi ne pas se moquer, ne pas dire de gros mots et accepter que chacun soit différent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 240,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « merci » vient d'un mot latin qui voulait dire « récompense » ou « salaire ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 240,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poli",
+     "respecte",
+     "mots magiques",
+     "bonjour",
+     "au revoir",
+     "s'il te plaît"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 240,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-28"
+}

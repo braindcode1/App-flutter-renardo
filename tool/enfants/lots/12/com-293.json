@@ -1,0 +1,59 @@
+{
+ "id": "com-293",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 627,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le memory des machines",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment monter un seau sans se fatiguer ?",
+ "pages": [
+  {
+   "texte": "Le seau est au fond du puits et il est lourd ! Heureusement, il y a la poulie pour m'aider.",
+   "dessin": {
+    "type": "question",
+    "texte": "Comment remonter le seau ?"
+   }
+  },
+  {
+   "texte": "Dans le jeu, je regarde le puits et je réponds : dans quel sens tirer ? Quelle poulie rend le travail plus facile ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde le puits",
+     "Dans quel sens tirer ?",
+     "Quelle poulie choisir ?"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres machines nous aident aussi : la roue pour rouler, la rampe pour monter, le levier pour soulever.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La poulie : monter un seau",
+     "La roue : rouler facilement",
+     "La rampe : monter sans marches",
+     "Le levier : soulever"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je remonte le seau du puits !",
+  "titre": "Le memory des machines",
+  "texte": "Dans quel sens tirer ? Avec quelle poulie ?",
+  "kit": "poulie-puits",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Zoé, un exposé qui tire vers le haut !"
+ },
+ "carte": 627,
+ "pays": "ao",
+ "relu": true,
+ "date": "2027-10-20"
+}

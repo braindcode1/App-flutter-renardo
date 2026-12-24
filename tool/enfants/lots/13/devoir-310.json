@@ -1,0 +1,176 @@
+{
+ "id": "devoir-310",
+ "serie": "devoir",
+ "lecon": 310,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Travailler aux champs, à l'usine, au bureau",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Travailler aux champs, à l'usine, au bureau",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Nathan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Travailler aux champs, à l'usine, au bureau.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 310,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "En France, les gens font des métiers très variés. On les classe en trois grands groupes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 310
+   }
+  },
+  {
+   "texte": "Certains travaillent aux champs : ce sont les agriculteurs et les éleveurs, qui produisent notre nourriture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aux champs",
+     "agriculteurs"
+    ]
+   }
+  },
+  {
+   "texte": "Ils sont aujourd'hui peu nombreux, car les machines les aident beaucoup.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 310,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "D'autres travaillent à l'usine : c'est l'industrie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usine",
+     "industrie"
+    ]
+   }
+  },
+  {
+   "texte": "On y fabrique des objets, comme des voitures, des avions ou des médicaments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 310,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, la plupart des personnes travaillent dans les services : elles rendent service aux autres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "services",
+    "src": 310,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ce sont les enseignants, les médecins, les vendeurs, les chauffeurs de bus ou les employés de bureau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bureau",
+    "src": 310,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, environ trois travailleurs sur quatre travaillent dans les services, surtout en ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "services",
+    "src": 310,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 310,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, c'est moins de trois sur cent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aux champs",
+     "agriculteurs",
+     "usine",
+     "industrie",
+     "services",
+     "bureau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 310,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-06"
+}

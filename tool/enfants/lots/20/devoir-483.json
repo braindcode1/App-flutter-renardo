@@ -1,0 +1,133 @@
+{
+ "id": "devoir-483",
+ "serie": "devoir",
+ "lecon": 483,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "¿Dónde está? Demander son chemin",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "¿Dónde está? Demander son chemin",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : ¿Dónde está? Demander son chemin.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 483,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour aborder quelqu'un, on dit Perdona à un enfant et Perdone à un adulte qu'on ne connaît pas : « excuse-moi », « excusez-moi ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 483
+   }
+  },
+  {
+   "texte": "Ensuite : ¿Dónde está la plaza? (donn-dé ès-ta la pla-sa), « où est la place ? ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Dónde está la plaza?",
+    "src": 483,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On te répond : Sigue todo recto (si-gué to-do rèk-to), « continue tout droit » ; Gira a la derecha (khi-ra a la dé-ré-tcha), « tourne à droite » ; Gira a la izquierda (is-kièr-da), « tourne à gauche ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sigue todo recto",
+     "Gira a la derecha",
+     "Gira a la izquierda"
+    ]
+   }
+  },
+  {
+   "texte": "Pour situer un lieu : está cerca (sèr-ka), c'est près. Está lejos (lé-khos), c'est loin. Al lado del parque, à côté du parc.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "está cerca",
+     "está lejos",
+     "al lado del parque"
+    ]
+   }
+  },
+  {
+   "texte": "Des lieux utiles : la calle (ka-yé), la rue ; la estación, la gare ; el museo, le musée. Et on finit par ¡Gracias!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la calle",
+     "la estación",
+     "el museo",
+     "¡Gracias!"
+    ]
+   }
+  },
+  {
+   "texte": "En français, droite et tout droit se ressemblent. En espagnol, pas de confusion possible : derecha et todo recto !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 483,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Perdona",
+     "Perdone",
+     "¿Dónde está la plaza?",
+     "Sigue todo recto",
+     "Gira a la derecha",
+     "Gira a la izquierda"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 483,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-27"
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Renardeau et les cinq éléments</title>
+<title>Riko et les six éléments</title>
 <style>
 @font-face { font-family: Baloo2; font-weight: 800; src: url(/polices/Baloo2-ExtraBold.ttf); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
@@ -22,8 +22,8 @@ button { font: inherit; border: 0; cursor: pointer; }
 #plan { position: fixed; right: 12px; top: 14px; width: 92px; height: 92px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 4px 0 #0003; background: #8ac; }
 #bandeau { position: fixed; left: 16px; right: 16px; top: 272px; margin: auto; max-width: 420px; text-align: center; color: #fff; text-shadow: 0 2px 8px #000a, 0 2px 0 #0006; opacity: 0; transform: translateY(-14px) scale(.94); transition: .35s; pointer-events: none; }
 #bandeau.la { opacity: 1; transform: none; } #titre { font-size: 32px; } #sous { font-size: 19px; margin-top: 3px; }
-#manche { position: fixed; left: 26px; bottom: 40px; width: 124px; height: 124px; border-radius: 50%; background: #ffffff38; border: 3px solid #fffa; display: grid; place-items: center; pointer-events: none; transition: opacity .2s; }
-#boule { width: 54px; height: 54px; border-radius: 50%; background: #fffffff0; box-shadow: 0 3px 0 #0003; }
+#manche { position: fixed; left: 18px; bottom: 32px; width: 140px; height: 140px; border-radius: 50%; background: radial-gradient(#ffffff1f 55%, #ffffff4d); border: 3px solid #fffb; display: grid; place-items: center; pointer-events: none; transition: opacity .2s; will-change: transform; opacity: .8; } #manche.tenu { opacity: 1; } #manche.fond { border-color: #ffd23d; }
+#boule { width: 62px; height: 62px; will-change: transform; border-radius: 50%; background: #fffffff0; box-shadow: 0 3px 0 #0003; }
 #agir { position: fixed; right: 28px; bottom: 158px; width: 88px; height: 88px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 0 #0004; display: grid; place-items: center; transform: scale(0); transition: transform .22s cubic-bezier(.3, 1.5, .6, 1); }
 #agir.la { transform: scale(1); } #agir:active { transform: scale(.93); } #agir svg { width: 56px; height: 56px; }
 #aide { position: fixed; right: 16px; bottom: 258px; max-width: 62vw; background: #fffdf6; border-radius: 18px; padding: 9px 15px; text-align: right; opacity: 0; transform: translateY(8px); transition: .2s; pointer-events: none; box-shadow: 0 4px 0 #0003; }

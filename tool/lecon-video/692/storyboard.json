@@ -1,0 +1,321 @@
+{
+ "num": 692,
+ "titre": "Ma famille en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-692.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 692",
+   "texte": "Bonjour ! Oma, Opa ! Deux petits mots tout ronds, à trouver dans l'arbre ! C'est parti !",
+   "image": "assets/images/langues/cours-692.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Ma famille en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "Opa",
+     "texte": "Oma et Opa",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mère et père",
+   "texte": "Mutter, la mère. Vater, le père.",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.875,
+     "mot": "mère",
+     "texte": "Mutter : la mère",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.775
+    },
+    {
+     "type": "badge",
+     "au": 1.975,
+     "mot": "père",
+     "texte": "Vater : le père",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mamie et papi",
+   "texte": "Et pour mamie et papi : Oma et Opa. En allemand, tous les noms ont une majuscule.",
+   "image": "assets/images/langues/cours-692.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.477,
+     "mot": "Oma",
+     "texte": "Oma : mamie",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.177
+    },
+    {
+     "type": "badge",
+     "au": 2.377,
+     "mot": "Opa",
+     "texte": "Opa : papi",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.8
+    },
+    {
+     "type": "badge",
+     "au": 4.0,
+     "mot": "majuscule",
+     "texte": "Une majuscule à chaque nom",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🤝",
+     "texte": "Des langues cousines"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Mutter ressemble à l'anglais mother, et Vater à father : l'allemand et l'anglais sont des langues cousines."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.67,
+     "fin": 4.53,
+     "emoji": "👩",
+     "texte": "die Mutter",
+     "dit": "",
+     "sens": "la mère"
+    },
+    {
+     "type": "mot",
+     "au": 4.83,
+     "repete": 5.96,
+     "fin": 8.052,
+     "emoji": "👨",
+     "texte": "der Vater",
+     "dit": "",
+     "sens": "le père"
+    },
+    {
+     "type": "mot",
+     "au": 8.352,
+     "repete": 9.222,
+     "fin": 10.942,
+     "emoji": "👵",
+     "texte": "Oma",
+     "dit": "",
+     "sens": "mamie"
+    },
+    {
+     "type": "mot",
+     "au": 11.242,
+     "repete": 12.132,
+     "fin": 13.872,
+     "emoji": "👴",
+     "texte": "Opa",
+     "dit": "",
+     "sens": "papi"
+    },
+    {
+     "type": "mot",
+     "au": 14.172,
+     "repete": 15.342,
+     "emoji": "🧒",
+     "texte": "das Kind",
+     "dit": "",
+     "sens": "l'enfant"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! die Mutter. die Mutter. der Vater. der Vater. Oma. Oma. Opa. Opa. das Kind. das Kind."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Bruder veut dire sœur.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.12,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-690.webp",
+       "texte": "Mère et père",
+       "detail": "Mutter : la mère",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-692.webp",
+       "texte": "Mamie et papi",
+       "detail": "Oma : mamie",
+       "au": 4.72
+      },
+      {
+       "emoji": "🤝",
+       "texte": "Le savais-tu ?",
+       "detail": "Des langues cousines",
+       "au": 7.344
+      },
+      {
+       "emoji": "👩",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.772
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Mutter, la mère. Vater, le père. Et pour mamie et papi : Oma et Opa. En allemand, tous les noms ont une majuscule."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-692.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

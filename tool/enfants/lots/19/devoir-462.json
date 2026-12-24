@@ -1,0 +1,167 @@
+{
+ "id": "devoir-462",
+ "serie": "devoir",
+ "lecon": 462,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "La fraction est un quotient",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La fraction est un quotient",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La fraction est un quotient.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 462,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Comment partager 4 gâteaux entre 5 personnes ? Je coupe chaque gâteau en 5 parts égales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 462
+   }
+  },
+  {
+   "texte": "Chacun reçoit une part de chaque gâteau : 4 parts d'un cinquième, donc 4/5 de gâteau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "4/5",
+    "src": 462,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ainsi, 4 ÷ 5 = 4/5. La fraction est le quotient : le résultat exact de la division du haut par le bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4/5",
+     "4 ÷ 5 = 4/5",
+     "quotient",
+     "exact"
+    ]
+   }
+  },
+  {
+   "texte": "C'est le nombre qui, multiplié par 5, donne 4 : 5 × 4/5 = 4.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "4/5",
+    "src": 462,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ce quotient peut être un nombre entier : 10/5 = 2. Il peut être un nombre décimal : 4/5 = 0,8 et 3/4 = 0,75.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4/5",
+     "quotient",
+     "entier",
+     "décimal"
+    ]
+   }
+  },
+  {
+   "texte": "Mais parfois, la division ne s'arrête jamais : 1 ÷ 3 donne 0,333… avec des 3 sans fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ne s'arrête jamais",
+    "src": 462,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Dans ce cas, seule la fraction 1/3 donne la valeur exacte. Attention à l'ordre : 4/5 n'est pas 5/4 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4/5",
+     "1/3"
+    ]
+   }
+  },
+  {
+   "texte": "La barre d'une fraction joue le même rôle que le signe de la division.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 462,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Sur le signe ÷, les deux points tiennent la place des deux nombres.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4 gâteaux",
+     "5 personnes",
+     "4/5",
+     "4 ÷ 5 = 4/5",
+     "quotient",
+     "exact"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 462,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-06"
+}

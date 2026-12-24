@@ -1,0 +1,159 @@
+{
+ "id": "devoir-286",
+ "serie": "devoir",
+ "lecon": 286,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Les dangers de l'électricité",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "Les dangers de l'électricité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les dangers de l'électricité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 286,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "L'électricité d'une petite pile plate n'est pas dangereuse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 286
+   }
+  },
+  {
+   "texte": "Mais celle des prises de la maison est très forte : si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "prises",
+    "src": 286,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Voici les règles d'or : ne jamais mettre les doigts ou un objet dans une prise. Ne jamais toucher un fil abîmé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "règles d'or",
+    "src": 286,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ne jamais utiliser un appareil électrique avec les mains mouillées ou près de l'eau, car l'eau conduit l'électricité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "eau",
+    "src": 286,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ne jamais faire d'expérience avec une prise. Ne mets jamais une pile dans ta bouche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 286,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dehors, on ne fait pas voler de cerf-volant près des lignes électriques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "lignes électriques",
+    "src": 286,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les piles usagées vont dans un bac de recyclage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "recyclage",
+    "src": 286,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un éclair est une gigantesque étincelle électrique qui jaillit entre un nuage et le sol, ou entre deux nuages.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 286,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prises",
+     "règles d'or",
+     "eau",
+     "lignes électriques",
+     "recyclage"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 286,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-13"
+}

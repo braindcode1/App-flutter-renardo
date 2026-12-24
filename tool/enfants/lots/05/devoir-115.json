@@ -1,0 +1,121 @@
+{
+ "id": "devoir-115",
+ "serie": "devoir",
+ "lecon": 115,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Écrire sans répéter",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Écrire sans répéter",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Écrire sans répéter.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 115,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Quand on écrit, on pense à son lecteur : le message doit être clair et bien orthographié.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 115
+   }
+  },
+  {
+   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le lion",
+     "le félin",
+     "le carnivore",
+     "le roi de la savane"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin. On prépare ses idées sur un brouillon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "connecteurs",
+     "brouillon"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, on relit : les accords sont-ils faits ? Chaque phrase a-t-elle une majuscule et un point ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "relit",
+    "src": 115,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un même mot peut avoir un sens propre et un sens figuré : on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 115,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lecteur",
+     "synonymes",
+     "généraux",
+     "le lion",
+     "le félin",
+     "le carnivore"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 115,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-25"
+}

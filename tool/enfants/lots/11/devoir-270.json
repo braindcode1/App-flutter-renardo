@@ -1,0 +1,147 @@
+{
+ "id": "devoir-270",
+ "serie": "devoir",
+ "lecon": 270,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "L'orchestre et le chef",
+ "badge": "Mon devoir : La musique",
+ "accroche": "L'orchestre et le chef",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'orchestre et le chef.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 270,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "Un orchestre symphonique réunit souvent plus de soixante musiciens, parfois une centaine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 270
+   }
+  },
+  {
+   "texte": "Ils sont placés en demi-cercle selon leur famille : les cordes devant, les bois au milieu, les cuivres et les percussions au fond, car ils sonnent plus fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "demi-cercle",
+     "cordes",
+     "bois",
+     "cuivres",
+     "percussions"
+    ]
+   }
+  },
+  {
+   "texte": "Face à eux se tient le chef d'orchestre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "chef d'orchestre",
+    "src": 270,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il ne joue d'aucun instrument : avec sa baguette et ses mains, il indique la vitesse de la musique, le moment où chacun commence et les nuances.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "baguette",
+     "vitesse"
+    ]
+   }
+  },
+  {
+   "texte": "Les musiciens lisent la musique sur une partition.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "partition",
+    "src": 270,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le chef, lui, a une grande partition avec les parties de tous les instruments.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "partition",
+    "src": 270,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Avant un concert, c'est souvent le hautbois qui joue la note la : tous les musiciens règlent alors leur instrument sur elle pour jouer juste ensemble.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 270,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "orchestre symphonique",
+     "demi-cercle",
+     "cordes",
+     "bois",
+     "cuivres",
+     "percussions"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 270,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-27"
+}

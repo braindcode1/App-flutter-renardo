@@ -1,0 +1,144 @@
+{
+ "id": "devoir-054",
+ "serie": "devoir",
+ "lecon": 54,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "Le château et la seigneurie",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Le château et la seigneurie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le château et la seigneurie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 54,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Le Moyen Âge va de 476 à 1492.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 54
+   }
+  },
+  {
+   "texte": "Aux XIe, XIIe et XIIIe siècles, les campagnes sont organisées en seigneuries : un seigneur domine un territoire et les gens qui y vivent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "seigneuries",
+     "seigneur"
+    ]
+   }
+  },
+  {
+   "texte": "Son château fort est à la fois un lieu de protection, un lieu de vie et le symbole de sa puissance.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "château fort",
+     "protection",
+     "vie",
+     "symbole"
+    ]
+   }
+  },
+  {
+   "texte": "Les paysans cultivent la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 54,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ils doivent au seigneur des redevances (une part des récoltes ou de l'argent) et des corvées : des journées de travail gratuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "seigneur",
+     "redevances",
+     "corvées"
+    ]
+   }
+  },
+  {
+   "texte": "En échange, le seigneur doit les protéger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "seigneur",
+    "src": 54,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le donjon est la plus haute tour du château : c'était le dernier refuge en cas d'attaque.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 54,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Moyen Âge",
+     "seigneuries",
+     "seigneur",
+     "château fort",
+     "protection",
+     "vie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 54,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-23"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "com-017",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 592,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Ma voix parlée, ma voix chantée",
+ "badge": "Priya présente son cours",
+ "accroche": "Quel instrument as-tu toujours sur toi ?",
+ "pages": [
+  {
+   "texte": "Mon premier instrument n'est pas dans une boîte : c'est ma voix !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où se cache mon instrument ?"
+   }
+  },
+  {
+   "texte": "Avec la voix parlée, je raconte ou je chuchote. Avec la voix chantée, je tiens les sons plus longtemps.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Voix parlée",
+     "lignes": [
+      "je raconte",
+      "je chuchote"
+     ]
+    },
+    "droite": {
+     "titre": "Voix chantée",
+     "lignes": [
+      "je suis des notes",
+      "je tiens les sons"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avant de chanter, je m'échauffe : j'inspire par le nez, je souffle, puis je fais une sirène toute douce.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Debout",
+     "J'inspire",
+     "Je souffle",
+     "Sirène : ouuuu"
+    ]
+   }
+  },
+  {
+   "texte": "Dans ma gorge, deux petits plis vibrent très vite : ce sont les cordes vocales !",
+   "dessin": {
+    "type": "mot",
+    "mot": "cordes vocales"
+   }
+  },
+  {
+   "texte": "Et surtout, chanter, ce n'est pas crier ! Si ma gorge gratte, je me repose et je bois un peu d'eau.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chanter",
+     "lignes": [
+      "tout en douceur"
+     ]
+    },
+    "droite": {
+     "titre": "Crier",
+     "lignes": [
+      "fatigue la gorge"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle belle voix, Priya !"
+ },
+ "carte": 592,
+ "pays": "vu",
+ "relu": true,
+ "date": "2027-01-17"
+}

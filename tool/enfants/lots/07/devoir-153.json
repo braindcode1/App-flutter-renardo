@@ -1,0 +1,115 @@
+{
+ "id": "devoir-153",
+ "serie": "devoir",
+ "lecon": 153,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Le patron du cube",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le patron du cube",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le patron du cube.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 153,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Si on découpe une boîte en forme de cube le long de certaines arêtes et qu'on l'aplatit, on obtient un patron.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 153
+   }
+  },
+  {
+   "texte": "Le patron du cube est fait de 6 carrés identiques reliés par leurs côtés. Il existe 11 patrons différents du cube !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "patron",
+     "6 carrés",
+     "11 patrons"
+    ]
+   }
+  },
+  {
+   "texte": "Mais attention : 6 carrés mis n'importe comment ne font pas toujours un patron.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "patron",
+     "6 carrés"
+    ]
+   }
+  },
+  {
+   "texte": "Si deux carrés se superposent quand on plie, ça ne marche pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 153,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Il existe exactement 11 patrons différents du cube : les mathématiciens les ont tous comptés.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 153,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "patron",
+     "6 carrés",
+     "11 patrons"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 153,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-02"
+}

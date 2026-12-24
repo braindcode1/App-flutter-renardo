@@ -1,0 +1,68 @@
+{
+ "id": "com-170",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 399,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "De l'œuf à la poule",
+ "badge": "Mon jeu préféré",
+ "accroche": "Que se passe-t-il dans l'œuf pendant 21 jours ?",
+ "pages": [
+  {
+   "texte": "Toc, toc, toc ! Après vingt et un jours d'attente, la coquille se casse. C'est un poussin !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "21 jours",
+     "Toc, toc !"
+    ]
+   }
+  },
+  {
+   "texte": "La poule pond un œuf, puis elle le couve. Le poussin grandit dedans, et enfin il sort !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La poule pond",
+     "Elle couve son œuf",
+     "Le poussin grandit",
+     "Il sort !"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le jeu, je remets tout dans l'ordre. Puis je cherche quels animaux naissent d'un œuf.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quels animaux naissent d'un œuf ?"
+   }
+  },
+  {
+   "texte": "Le poussin deviendra une poule ou un coq. Et la poule pondra un œuf : ça recommence !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "l'œuf",
+     "le poussin",
+     "la poule"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez voir naître un poussin !",
+  "titre": "De l'œuf à la poule",
+  "texte": "Je remets la vie de la poule dans l'ordre.",
+  "kit": "cycle-poule",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé pondu à merveille, Zoé !"
+ },
+ "carte": 399,
+ "pays": "th",
+ "relu": true,
+ "date": "2027-06-19"
+}

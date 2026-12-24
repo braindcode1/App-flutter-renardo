@@ -1,0 +1,70 @@
+{
+ "id": "com-144",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 187,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Los días de la semana",
+ "badge": "Noé présente son cours",
+ "accroche": "Une question avec un point à l'envers ?",
+ "pages": [
+  {
+   "texte": "¿Qué día es hoy? Je viens de vous demander : quel jour sommes-nous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "¿Qué día es hoy?"
+   }
+  },
+  {
+   "texte": "En espagnol, la question commence par un point d'interrogation à l'envers. Drôle d'idée, non ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿ … ?"
+   }
+  },
+  {
+   "texte": "Voici les premiers jours : lunes, martes, miércoles, jueves.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "lunes : lundi",
+     "martes : mardi",
+     "miércoles : mercredi",
+     "jueves : jeudi"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et voici la fin de la semaine : viernes, sábado, domingo !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "viernes : vendredi",
+     "sábado : samedi",
+     "domingo : dimanche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Lunes vient de la Lune, martes de Mars et viernes de Vénus. La semaine est dans le ciel !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la Lune",
+     "Mars",
+     "Vénus"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy bien, Noé! Belle semaine !"
+ },
+ "carte": 187,
+ "pays": "me",
+ "relu": true,
+ "date": "2027-05-24"
+}

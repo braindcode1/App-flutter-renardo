@@ -1,0 +1,76 @@
+{
+ "id": "com-489",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 215,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Du moins cher au plus cher",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le plus petit prix est-il toujours le meilleur ?",
+ "pages": [
+  {
+   "texte": "Deux stands vendent la même chose, mais pas au même prix. À moi de trouver le moins cher !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel stand choisir ?"
+   }
+  },
+  {
+   "texte": "Je compare d'abord les euros. Et si c'est pareil, je regarde les centimes : 1 € 75, c'est moins que 1 € 80.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "1 € 75",
+     "lignes": [
+      "moins cher"
+     ]
+    },
+    "droite": {
+     "titre": "1 € 80",
+     "lignes": [
+      "plus cher"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Mais il y a un piège : la quantité ! Un prix plus petit, c'est peut-être aussi un paquet plus petit.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis le prix",
+     "Je lis la quantité",
+     "Je compare"
+    ]
+   }
+  },
+  {
+   "texte": "Au magasin, je vais ouvrir l'œil. Le plus petit prix n'est pas toujours la meilleure affaire !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le prix",
+     "la quantité"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À vos porte-monnaie !",
+  "titre": "Du moins cher au plus cher",
+  "texte": "Touchez le stand le moins cher",
+  "kit": "juste-prix",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bonne affaire, Lucía !"
+ },
+ "carte": 215,
+ "pays": "bw",
+ "relu": true,
+ "date": "2028-05-03"
+}

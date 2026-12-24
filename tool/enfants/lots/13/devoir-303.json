@@ -1,0 +1,144 @@
+{
+ "id": "devoir-303",
+ "serie": "devoir",
+ "lecon": 303,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Ville, village ou campagne ?",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Ville, village ou campagne ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ville, village ou campagne ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 303,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "On peut habiter en ville, dans un village ou à la campagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 303
+   }
+  },
+  {
+   "texte": "En ville, il y a beaucoup d'habitants, des immeubles, des magasins, des rues animées et des transports comme le bus, le tramway ou le métro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ville",
+     "immeubles"
+    ]
+   }
+  },
+  {
+   "texte": "Un village est plus petit : quelques rues, des maisons et souvent une mairie, une école et une place.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "village",
+     "mairie"
+    ]
+   }
+  },
+  {
+   "texte": "Autour du village, c'est la campagne : des champs, des prés, des fermes et des forêts.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des champs",
+     "des prés",
+     "des fermes",
+     "des forêts"
+    ]
+   }
+  },
+  {
+   "texte": "Les agriculteurs y cultivent du blé ou élèvent des vaches. En ville, beaucoup de choses sont proches, mais il y a du bruit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ville",
+    "src": 303,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "À la campagne, c'est calme, mais il faut parfois prendre la voiture ou le car pour aller à l'école ou faire les courses.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "campagne",
+    "src": 303,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En France, il y a environ 35 000 communes, et la plupart sont des villages de moins de mille habitants.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 303,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ville",
+     "village",
+     "campagne",
+     "immeubles",
+     "mairie",
+     "champs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 303,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-30"
+}

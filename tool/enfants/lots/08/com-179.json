@@ -1,0 +1,75 @@
+{
+ "id": "com-179",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 516,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "Le volume par déplacement d'eau",
+ "badge": "Chloé présente son cours",
+ "accroche": "Comment mesurer un caillou avec de l'eau ?",
+ "pages": [
+  {
+   "texte": "Mon caillou a une drôle de forme. Impossible à mesurer avec une règle ! Alors, je prends de l'eau.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est le volume du caillou ?"
+   }
+  },
+  {
+   "texte": "Je note le niveau de l'eau, je plonge le caillou, et l'eau monte ! Il a pris sa place.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis : 100 mL",
+     "Je plonge le caillou",
+     "Je lis : 125 mL"
+    ]
+   }
+  },
+  {
+   "texte": "Je calcule la différence : 125 moins 100, ça fait 25. Mon caillou a un volume de 25 mL !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "125 − 100 = 25",
+     "Volume : 25 mL",
+     "25 mL = 25 cm³"
+    ]
+   }
+  },
+  {
+   "texte": "Avec un morceau de sucre, ça ne marche pas : il se dissout dans l'eau !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le caillou",
+     "lignes": [
+      "il reste entier"
+     ]
+    },
+    "droite": {
+     "titre": "Le sucre",
+     "lignes": [
+      "il se dissout"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On raconte qu'Archimède a eu une grande idée sur les volumes… en entrant dans son bain !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Archimède"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Eurêka, Chloé !"
+ },
+ "carte": 516,
+ "pays": "ru",
+ "relu": true,
+ "date": "2027-06-28"
+}

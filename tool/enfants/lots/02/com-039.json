@@ -1,0 +1,91 @@
+{
+ "id": "com-039",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 388,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Les fruits et légumes de saison",
+ "badge": "Aya présente son cours",
+ "accroche": "Des fraises en plein hiver, c'est normal ?",
+ "pages": [
+  {
+   "texte": "Les fruits et les légumes poussent chacun à leur saison, quand il fait assez chaud ou assez frais pour eux.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Au printemps, voilà les radis et les premières fraises. En été, les tomates et les melons !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Printemps",
+     "lignes": [
+      "radis",
+      "asperges",
+      "fraises"
+     ]
+    },
+    "droite": {
+     "titre": "Été",
+     "lignes": [
+      "tomates",
+      "courgettes",
+      "melons"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "En automne, on récolte les pommes et le potiron. En hiver, on mange des poireaux et des clémentines.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Automne",
+     "lignes": [
+      "pommes",
+      "raisin",
+      "potiron"
+     ]
+    },
+    "droite": {
+     "titre": "Hiver",
+     "lignes": [
+      "poireaux",
+      "choux",
+      "clémentines"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un fruit de saison a mûri au soleil : il est souvent plus savoureux. Et il voyage souvent moins !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mûri au soleil",
+     "Souvent plus savoureux",
+     "Souvent moins de trajet"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une surprise pour finir : pour les savants, la tomate est un fruit, car elle contient des graines !",
+   "dessin": {
+    "type": "question",
+    "texte": "La tomate : fruit ou légume ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une présentation bien mûre, Aya !"
+ },
+ "carte": 388,
+ "pays": "tz",
+ "relu": true,
+ "date": "2027-02-08"
+}

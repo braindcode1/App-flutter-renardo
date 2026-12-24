@@ -1,0 +1,150 @@
+{
+ "id": "devoir-041",
+ "serie": "devoir",
+ "lecon": 41,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Comment les pays se sont formés ?",
+ "badge": "Mon devoir : Le monde",
+ "accroche": "Comment les pays se sont formés ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comment les pays se sont formés ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 41,
+    "legende": "Le monde"
+   }
+  },
+  {
+   "texte": "Une frontière est la limite entre deux pays.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 41
+   }
+  },
+  {
+   "texte": "Certaines suivent la nature : les montagnes des Pyrénées séparent la France et l'Espagne, et le fleuve Rhin sépare une partie de la France et de l'Allemagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pyrénées",
+     "Rhin"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres ont été décidées par des humains, souvent après des guerres, puis écrites dans des accords appelés traités.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "traités",
+    "src": 41,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les pays se sont formés peu à peu, pendant des siècles : la France n'a pas toujours eu la forme qu'elle a aujourd'hui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 41,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Et cela continue : des pays se réunissent, comme l'Allemagne en 1990, et d'autres naissent, comme le Soudan du Sud en 2011.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1990",
+    "src": 41,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, 193 pays sont membres de l'Organisation des Nations unies (ONU), où ils discutent pour régler leurs désaccords sans se battre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 41,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Sur les cartes, les frontières sont des traits.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 41,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Mais dans la vraie vie, on ne voit souvent rien du tout : parfois un simple panneau au bord de la route !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "frontière",
+     "Pyrénées",
+     "Rhin",
+     "traités"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 41,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-10"
+}

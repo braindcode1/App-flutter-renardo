@@ -1,0 +1,70 @@
+{
+ "id": "com-497",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 85,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Hongrie",
+ "badge": "Je découvre le monde",
+ "accroche": "Où est né le Rubik's Cube ? Indice : on y mange du goulash",
+ "pages": [
+  {
+   "texte": "Il a des petits carrés de toutes les couleurs, et il est né en Hongrie : le Rubik's Cube !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui sait finir un Rubik's Cube ?"
+   }
+  },
+  {
+   "texte": "La Hongrie est en Europe. Elle n'a pas de mer, mais elle a sept pays voisins !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-hu.webp",
+    "legende": "Hongrie"
+   }
+  },
+  {
+   "texte": "Sa capitale, c'est Budapest. On y parle hongrois, et on paie en forints.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-hu.webp",
+    "legende": "Budapest"
+   }
+  },
+  {
+   "texte": "Le plat à goûter ? Le goulash, une soupe au paprika. Ça réchauffe !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : le goulash",
+     "Épice : le paprika"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "C'était un royaume dès l'an 1000 ! Et c'est une république depuis 1989.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "An 1000",
+      "texte": "un royaume"
+     },
+     {
+      "date": "1989",
+      "texte": "une république"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as trouvé la bonne combinaison, Adam !"
+ },
+ "carte": 85,
+ "pays": "hu",
+ "relu": true,
+ "date": "2028-05-11"
+}

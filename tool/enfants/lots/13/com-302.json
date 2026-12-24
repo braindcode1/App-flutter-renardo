@@ -1,0 +1,75 @@
+{
+ "id": "com-302",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 73,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "L'Égypte des pharaons",
+ "badge": "Hugo présente son cours",
+ "accroche": "Un roi qui parle aux dieux, ça existait ?",
+ "pages": [
+  {
+   "texte": "Il y a très longtemps, l'Égypte vivait grâce à un fleuve : le Nil. Sa crue laissait une terre fertile pour cultiver.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le roi s'appelait le pharaon. On le voyait comme le lien entre les dieux et les humains.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dieux",
+     "pharaon",
+     "humains"
+    ]
+   }
+  },
+  {
+   "texte": "Il commandait l'armée et faisait construire des temples. Des scribes l'aidaient à gouverner.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "commander l'armée",
+     "construire des temples",
+     "gouverner avec les scribes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ramsès II a fait creuser le temple d'Abou Simbel. Son tombeau aussi est creusé dans la roche !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Abou Simbel",
+     "lignes": [
+      "son temple"
+     ]
+    },
+    "droite": {
+     "titre": "Vallée des Rois",
+     "lignes": [
+      "son tombeau"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et pour écrire, les Égyptiens dessinaient des hiéroglyphes. Vous sauriez écrire votre prénom comme ça ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "hiéroglyphes"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu gouvernes bien ton sujet, Hugo !"
+ },
+ "carte": 73,
+ "pays": "ly",
+ "relu": true,
+ "date": "2027-10-29"
+}

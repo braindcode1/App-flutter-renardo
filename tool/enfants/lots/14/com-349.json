@@ -1,0 +1,58 @@
+{
+ "id": "com-349",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 327,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les barres de la forêt",
+ "badge": "Mon jeu préféré",
+ "accroche": "Combien d'écureuils dans la forêt ?",
+ "pages": [
+  {
+   "texte": "Voici les votes de la forêt : 5 cerfs, 8 lapins, 15 écureuils… Mais un tableau, ce n'est pas très parlant.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "cerfs : 5",
+     "lapins : 8",
+     "écureuils : 15"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Alors je construis un diagramme ! Je touche la bonne hauteur pour chaque barre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis le tableau",
+     "Je règle la barre",
+     "Je lis le diagramme"
+    ]
+   }
+  },
+  {
+   "texte": "D'un seul coup d'œil, je vois la plus grande barre. Et je réponds à la question !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle est la plus grande barre ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je fais grandir les barres !",
+  "titre": "Les barres de la forêt",
+  "texte": "Donne la bonne hauteur à chaque barre.",
+  "kit": "diagramme-foret",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tes barres sont au top, Samuel !"
+ },
+ "carte": 327,
+ "pays": "tt",
+ "relu": true,
+ "date": "2027-12-15"
+}

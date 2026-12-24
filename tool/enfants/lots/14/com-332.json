@@ -1,0 +1,70 @@
+{
+ "id": "com-332",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 522,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "De quoi est fait l'air ?",
+ "badge": "Chloé présente son cours",
+ "accroche": "Dans l'air, l'oxygène n'est pas le premier !",
+ "pages": [
+  {
+   "texte": "L'air, ce n'est pas un seul gaz. C'est un mélange de gaz invisibles !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Imaginez 100 billes : 78 pour le diazote, 21 pour le dioxygène et une pour tous les autres gaz.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "78 + 21 + 1 = 100"
+    ]
+   }
+  },
+  {
+   "texte": "Le dioxyde de carbone est très rare : environ 4 parts sur 10 000 !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4 sur 10 000"
+    ]
+   }
+  },
+  {
+   "texte": "Avec la vapeur d'eau et le méthane, il retient une partie de la chaleur : c'est l'effet de serre.",
+   "dessin": {
+    "type": "mot",
+    "mot": "effet de serre"
+   }
+  },
+  {
+   "texte": "Sans lui, la Terre serait glacée. Mais s'il y a trop de ces gaz, le climat se réchauffe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aucun effet",
+     "lignes": [
+      "une Terre glacée"
+     ]
+    },
+    "droite": {
+     "titre": "Trop de gaz",
+     "lignes": [
+      "le climat se réchauffe"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une bouffée d'air frais, merci Chloé !"
+ },
+ "carte": 522,
+ "pays": "dk",
+ "relu": true,
+ "date": "2027-11-28"
+}

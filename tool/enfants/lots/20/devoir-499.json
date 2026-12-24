@@ -1,0 +1,166 @@
+{
+ "id": "devoir-499",
+ "serie": "devoir",
+ "lecon": 499,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "L'écosystème de la mare",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "L'écosystème de la mare",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'écosystème de la mare.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 499,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Un écosystème, c'est un milieu, les êtres vivants qui l'habitent et toutes leurs relations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 499
+   }
+  },
+  {
+   "texte": "Prenons la mare. Le milieu, c'est ce qui n'est pas vivant : l'eau, la lumière, la température, la vase. Les habitants se répartissent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l'eau",
+     "la lumière",
+     "la température",
+     "la vase"
+    ]
+   }
+  },
+  {
+   "texte": "Au bord, il y a les roseaux. À la surface, les nénuphars et les gerris, des insectes qui glissent sur l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roseaux",
+     "gerris"
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'eau, les têtards et les larves de libellules.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "libellules",
+    "src": 499,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Tous sont liés. La grenouille mange des insectes : c'est une relation de nourriture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nourriture",
+    "src": 499,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La libellule se pose sur le roseau : il lui sert de support. Les plantes sous l'eau donnent de l'oxygène et des cachettes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "support",
+     "oxygène",
+     "cachettes"
+    ]
+   }
+  },
+  {
+   "texte": "Si l'on change une chose, par exemple si la mare sèche trop tôt, tout l'écosystème est touché.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écosystème",
+    "src": 499,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 499,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Selon l'espèce, cela dure de quelques mois à plusieurs années !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "écosystème",
+     "milieu",
+     "relations",
+     "habitants",
+     "roseaux",
+     "gerris"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 499,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-05-13"
+}

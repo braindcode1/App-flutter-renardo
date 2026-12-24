@@ -1,0 +1,175 @@
+{
+ "id": "devoir-354",
+ "serie": "devoir",
+ "lecon": 354,
+ "matiere": "logique",
+ "eleve": "sofia",
+ "titre": "La dame, le roi et le cavalier",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "La dame, le roi et le cavalier",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La dame, le roi et le cavalier.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "La dame est la pièce la plus puissante.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354
+   }
+  },
+  {
+   "texte": "Elle se déplace comme une tour et comme un fou : en ligne droite ou en diagonale, aussi loin qu'elle veut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le roi est la pièce la plus précieuse. Il avance d'une seule case, dans toutes les directions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roi",
+     "une seule case"
+    ]
+   }
+  },
+  {
+   "texte": "Il n'a pas le droit d'aller sur une case attaquée par l'adversaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le cavalier se déplace en L : deux cases tout droit, puis une case sur le côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cavalier",
+    "src": 354,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "C'est la seule pièce qui peut sauter par-dessus les autres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sauter",
+    "src": 354,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Depuis une case claire, il arrive toujours sur une case foncée, et inversement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans un coin, il n'a que 2 cases possibles ; au centre de l'échiquier, il peut en avoir 8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 354,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il existe un coup spécial appelé le roque : le roi et une tour bougent en même temps.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 354,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "C'est le seul coup où le roi se déplace de deux cases.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dame",
+     "roi",
+     "une seule case",
+     "cavalier",
+     "sauter"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 354,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-20"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "com-267",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 551,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "La vie d'un objet",
+ "badge": "Léo présente son cours",
+ "accroche": "D'où vient mon téléphone, et où finira-t-il ?",
+ "pages": [
+  {
+   "texte": "Un téléphone a une vie, comme tous les objets ! Elle commence dans la nature, avec des matières premières.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On extrait, on fabrique, on transporte, on utilise. Puis vient la fin de vie : réparer, donner, recycler ou jeter.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Extraire",
+     "Fabriquer",
+     "Transporter",
+     "Utiliser"
+    ]
+   }
+  },
+  {
+   "texte": "Il contient plusieurs dizaines de matières, dont du cuivre et même un tout petit peu d'or !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "du cuivre",
+     "un peu d'or",
+     "du plastique"
+    ]
+   }
+  },
+  {
+   "texte": "Pour un téléphone, c'est surtout la fabrication qui pèse lourd sur la nature.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la fabrication"
+   }
+  },
+  {
+   "texte": "Le meilleur geste ? Le garder longtemps et le réparer. Le recyclage aide, mais il ne récupère pas tout !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le garder longtemps",
+     "Le réparer",
+     "Le donner",
+     "Le recycler"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Léo, un exposé à garder longtemps !"
+ },
+ "carte": 551,
+ "pays": "bf",
+ "relu": true,
+ "date": "2027-09-24"
+}

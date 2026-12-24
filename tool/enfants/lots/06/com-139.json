@@ -1,0 +1,77 @@
+{
+ "id": "com-139",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 495,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Los números en dominó",
+ "badge": "Mon jeu préféré",
+ "accroche": "Combien d'étoiles pour « siete » ?",
+ "pages": [
+  {
+   "texte": "Uno, dos, tres… Vous savez compter en espagnol ? Moi, je m'entraîne avec des étoiles !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "uno",
+     "dos",
+     "tres"
+    ]
+   }
+  },
+  {
+   "texte": "Je lis le nombre en espagnol, puis je touche le tas qui a autant d'étoiles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je lis",
+     "lignes": [
+      "cuatro"
+     ]
+    },
+    "droite": {
+     "titre": "Je cherche",
+     "lignes": [
+      "4 étoiles"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et ça va jusqu'à doce, c'est-à-dire douze !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "diez : 10",
+     "once : 11",
+     "doce : 12"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À vous de jouer : si je dis siete, il faut combien d'étoiles ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Siete : combien d'étoiles ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez compter en espagnol avec moi !",
+  "titre": "Los números en dominó",
+  "texte": "Je lis le nombre et je trouve ses étoiles.",
+  "kit": "numeros-estrellas",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "¡Diez sobre diez, Samuel!"
+ },
+ "carte": 495,
+ "pays": "in",
+ "relu": true,
+ "date": "2027-05-19"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "com-298",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 601,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Do, ré, mi, fa, sol, la, si",
+ "badge": "Priya présente son cours",
+ "accroche": "Pourquoi disait-on « ut » avant de dire « do » ?",
+ "pages": [
+  {
+   "texte": "Do, ré, mi, fa, sol, la, si ! Imaginez un escalier : à chaque marche, le son devient un peu plus aigu.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En haut, on retrouve un nouveau do, plus aigu que le premier. Cette suite de notes s'appelle une gamme.",
+   "dessin": {
+    "type": "mot",
+    "mot": "gamme"
+   }
+  },
+  {
+   "texte": "Si je descends l'escalier, le son devient de plus en plus grave.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je monte",
+     "lignes": [
+      "plus aigu"
+     ]
+    },
+    "droite": {
+     "titre": "Je descends",
+     "lignes": [
+      "plus grave"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes d'un chant en latin. Au début, do se disait « ut » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Autrefois",
+     "lignes": [
+      "ut"
+     ]
+    },
+    "droite": {
+     "titre": "Aujourd'hui",
+     "lignes": [
+      "do"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Une devinette : do, do, do, ré, mi, ré… Vous reconnaissez ? C'est « Au clair de la lune » !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "do",
+     "do",
+     "do",
+     "ré",
+     "mi",
+     "ré"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu es dans la note, Priya !"
+ },
+ "carte": 601,
+ "pays": "jm",
+ "relu": true,
+ "date": "2027-10-25"
+}

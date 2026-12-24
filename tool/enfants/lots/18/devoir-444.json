@@ -1,0 +1,147 @@
+{
+ "id": "devoir-444",
+ "serie": "devoir",
+ "lecon": 444,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les tables de 2, 3, 4, 5 et 10",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les tables de 2, 3, 4, 5 et 10",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les tables de 2, 3, 4, 5 et 10.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 444,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une table de multiplication dit combien font plusieurs paquets pareils. 3 paquets de 5 cubes, c'est 3 × 5 = 15.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 5 = 15"
+    ]
+   }
+  },
+  {
+   "texte": "Voici des astuces. La table de 2, ce sont les doubles : 2 × 7 = 14.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 × 7 = 14"
+    ]
+   }
+  },
+  {
+   "texte": "La table de 4, c'est le double du double : 2 × 7 = 14, donc 4 × 7 = 28.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 × 7 = 14",
+     "4 × 7 = 28"
+    ]
+   }
+  },
+  {
+   "texte": "La table de 10 se termine toujours par 0 : 10 × 6 = 60.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 × 6 = 60"
+    ]
+   }
+  },
+  {
+   "texte": "La table de 5 se termine par 0 ou par 5 : 5 × 6 = 30, la moitié de 60.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 6 = 30"
+    ]
+   }
+  },
+  {
+   "texte": "La table de 3 avance de 3 en 3 : 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 444,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et si tu connais 3 × 4 = 12, tu connais aussi 4 × 3 = 12 : cela fait deux fois moins de calculs à retenir !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 4 = 12",
+     "4 × 3 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "Sur une horloge, les minutes se lisent avec la table de 5 : quand la grande aiguille est sur le 3, il est « et quart », car 3 × 5 = 15.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 444,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "table de multiplication",
+     "astuces",
+     "10",
+     "deux fois moins"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 444,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-19"
+}

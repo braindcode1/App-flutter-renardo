@@ -1,0 +1,124 @@
+{
+ "id": "devoir-448",
+ "serie": "devoir",
+ "lecon": 448,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Les tables de 6, 7, 8 et 9",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les tables de 6, 7, 8 et 9",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les tables de 6, 7, 8 et 9.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 448,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Tu connais déjà les tables de 2, 3, 4, 5 et 10. Alors, dans les tables de 6 à 9, il reste seulement 10 résultats nouveaux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 448
+   }
+  },
+  {
+   "texte": "Les voici : 6 × 6 = 36, 6 × 7 = 42, 6 × 8 = 48, 6 × 9 = 54, 7 × 7 = 49, 7 × 8 = 56, 7 × 9 = 63, 8 × 8 = 64, 8 × 9 = 72 et 9 × 9 = 81.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 × 6 = 36",
+     "6 × 7 = 42",
+     "6 × 8 = 48"
+    ]
+   }
+  },
+  {
+   "texte": "Des astuces t'aident. La table de 8, c'est le double de la table de 4 : 4 × 6 = 24, donc 8 × 6 = 48.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 6 = 24",
+     "8 × 6 = 48"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la table de 9, multiplie par 10 et enlève une fois le nombre : 9 × 7, c'est 70 - 7 = 63.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "70 − 7 = 63"
+    ]
+   }
+  },
+  {
+   "texte": "Pour 7 × 8, compte : 5, 6, 7, 8. Car 56 = 7 × 8 ! Et si tu oublies 6 × 7, pars de 5 × 7 = 35 et ajoute 7 : tu trouves 42.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 7 = 35"
+    ]
+   }
+  },
+  {
+   "texte": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9. Pour 63 : 6 + 3 = 9.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 448,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "10 résultats",
+     "astuces",
+     "7 × 8",
+     "56 = 7 × 8"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 448,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-23"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "com-022",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 37,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "La Terre, ses continents et ses océans",
+ "badge": "Adam présente son cours",
+ "accroche": "Notre planète a-t-elle plus d'eau ou plus de terres ?",
+ "pages": [
+  {
+   "texte": "Notre planète est une boule, et les océans en couvrent environ 70 % !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il y a cinq océans. Le plus grand de tous, c'est le Pacifique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le Pacifique",
+     "L'Atlantique",
+     "L'Indien",
+     "L'Arctique",
+     "L'Austral"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les grandes terres s'appellent les continents. Nous, en France, on habite en Europe !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Europe",
+     "Afrique",
+     "Asie",
+     "Amérique",
+     "Océanie",
+     "Antarctique"
+    ]
+   }
+  },
+  {
+   "texte": "Pour voir tout ça, je prends un globe, qui est rond, ou un planisphère, qui est plat.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Globe",
+     "lignes": [
+      "une boule"
+     ]
+    },
+    "droite": {
+     "titre": "Planisphère",
+     "lignes": [
+      "une carte à plat"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Un continent est presque tout couvert de glace, et seuls des scientifiques y vivent. Lequel ?",
+   "dessin": {
+    "type": "question",
+    "texte": "L'Antarctique, bien sûr !"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tour du monde réussi, Adam !"
+ },
+ "carte": 37,
+ "pays": "it",
+ "relu": true,
+ "date": "2027-01-22"
+}

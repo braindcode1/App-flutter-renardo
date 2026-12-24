@@ -1,0 +1,119 @@
+{
+ "id": "devoir-174",
+ "serie": "devoir",
+ "lecon": 174,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Prisme, pyramide et patrons",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Prisme, pyramide et patrons",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Prisme, pyramide et patrons.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 174,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le prisme droit a deux bases identiques (des triangles, par exemple) l'une en face de l'autre, reliées par des faces rectangulaires : une tente canadienne est un prisme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 174
+   }
+  },
+  {
+   "texte": "Le cube et le pavé sont des prismes particuliers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 174,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La pyramide a une base (triangle, carré…) et des faces triangulaires qui se rejoignent en un sommet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pyramide",
+     "triangulaires"
+    ]
+   }
+  },
+  {
+   "texte": "Pour construire un solide en carton, on dessine son patron : toutes ses faces dépliées, reliées par leurs arêtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "patron",
+    "src": 174,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La pyramide du Louvre, à Paris, est une pyramide à base carrée en verre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 174,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prisme droit",
+     "deux bases identiques",
+     "rectangulaires",
+     "pyramide",
+     "triangulaires",
+     "patron"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 174,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-23"
+}

@@ -67,7 +67,7 @@ ${[70, 50, 30, 10, -10].map((l) => `<path d="M8 ${l}H258" stroke="#23324A" strok
         await sauter(ici, a);
         note(a);
         ici = a;
-        m.verdict(true, `Oui ! Renardeau est sur ${nomNote(NOTES[a])}.`);
+        m.verdict(true, `Oui ! Riko est sur ${nomNote(NOTES[a])}.`);
         await api.attendre(1.5);
       }
       for (const [j, a] of api.melanger([0, 1, 2, 3, 4]).entries()) {

@@ -1,0 +1,72 @@
+{
+ "id": "com-159",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 574,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Ressembler ou inventer ?",
+ "badge": "Rayan présente son cours",
+ "accroche": "Un cheval bleu : le peintre s'est trompé ?",
+ "pages": [
+  {
+   "texte": "En 1911, Franz Marc peint de grands chevaux bleus. Il sait bien que les vrais ne sont pas bleus !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1911",
+     "Franz Marc",
+     "des chevaux bleus"
+    ]
+   }
+  },
+  {
+   "texte": "Il choisit cette couleur pour exprimer une idée ou une émotion.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dürer, lui, peint un lièvre avec tant de détails qu'on croit voir chaque poil !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dürer, 1502",
+     "lignes": [
+      "un lièvre",
+      "presque vrai"
+     ]
+    },
+    "droite": {
+     "titre": "Marc, 1911",
+     "lignes": [
+      "des chevaux",
+      "bleus"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et Arcimboldo ? Il compose des visages avec des fruits et des légumes. On en voit au Louvre !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Arcimboldo"
+   }
+  },
+  {
+   "texte": "Et vous, de quelle couleur serait votre cheval ?",
+   "dessin": {
+    "type": "question",
+    "texte": "De quelle couleur, ton cheval ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé haut en couleur, Rayan !"
+ },
+ "carte": 574,
+ "pays": "ec",
+ "relu": true,
+ "date": "2027-06-08"
+}

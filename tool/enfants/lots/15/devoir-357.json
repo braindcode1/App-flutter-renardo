@@ -1,0 +1,165 @@
+{
+ "id": "devoir-357",
+ "serie": "devoir",
+ "lecon": 357,
+ "matiere": "apprendre",
+ "eleve": "ibrahim",
+ "titre": "Je me concentre",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je me concentre",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je me concentre.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 357,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Se concentrer, c'est donner toute son attention à une seule chose.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 357
+   }
+  },
+  {
+   "texte": "Ton cerveau est comme une lampe de poche : il éclaire bien une chose à la fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 357,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si tu lis pendant que la télévision parle, la lumière saute de l'un à l'autre, et tu retiens moins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 357,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien te concentrer, range ta table et garde seulement ce qu'il faut : un crayon, ton cahier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "concentrer",
+     "range ta table"
+    ]
+   }
+  },
+  {
+   "texte": "Éteins les écrans autour de toi. Dis dans ta tête ce que tu vas faire : « Je lis la page 12. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Éteins les écrans",
+    "src": 357,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si ta pensée s'envole vers un oiseau ou un jeu, ce n'est pas grave.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 357,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Remarque-le et ramène doucement ta lampe sur ton travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 357,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'attention, c'est comme un muscle : plus tu t'entraînes, plus elle tient longtemps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attention",
+     "muscle"
+    ]
+   }
+  },
+  {
+   "texte": "Le cerveau humain contient environ 86 milliards de neurones, des cellules qui se transmettent des messages.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 357,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "concentrer",
+     "attention",
+     "range ta table",
+     "Éteins les écrans",
+     "muscle"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 357,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-23"
+}

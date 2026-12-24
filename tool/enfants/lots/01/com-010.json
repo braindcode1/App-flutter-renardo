@@ -1,0 +1,74 @@
+{
+ "id": "com-010",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 553,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Égaux en droit, égaux en dignité",
+ "badge": "Fatou présente son cours",
+ "accroche": "Être égaux, c'est être tous pareils ?",
+ "pages": [
+  {
+   "texte": "Autour d'une table, l'un porte des lunettes, une autre est en fauteuil roulant. On est tous différents !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pourtant, on a tous la même dignité : chaque personne a de la valeur et mérite le respect.",
+   "dessin": {
+    "type": "mot",
+    "mot": "dignité"
+   }
+  },
+  {
+   "texte": "Égal ne veut pas dire pareil ! Une rampe pour un fauteuil, ce n'est pas un cadeau : c'est juste.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Égaux",
+     "lignes": [
+      "même valeur",
+      "mêmes droits"
+     ]
+    },
+    "droite": {
+     "titre": "Pareils",
+     "lignes": [
+      "on est tous différents"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Louis Braille, devenu aveugle enfant, a mis au point un alphabet qui se lit avec les doigts. Il était adolescent !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "braille",
+     "lire avec les doigts"
+    ]
+   }
+  },
+  {
+   "texte": "Et si je vois une injustice, je ne la garde pas pour moi : j'en parle.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je vois",
+     "Je n'accepte pas",
+     "J'en parle"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo, Fatou, c'est juste !"
+ },
+ "carte": 553,
+ "pays": "sa",
+ "relu": true,
+ "date": "2027-01-10"
+}

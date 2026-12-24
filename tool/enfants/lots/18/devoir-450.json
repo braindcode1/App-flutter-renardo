@@ -1,0 +1,167 @@
+{
+ "id": "devoir-450",
+ "serie": "devoir",
+ "lecon": 450,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Calculer avec des fractions",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Calculer avec des fractions",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Calculer avec des fractions.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 450,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une tablette de chocolat a 8 carrés égaux. Chaque carré, c'est un huitième de la tablette : 1/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 450
+   }
+  },
+  {
+   "texte": "Si je mange 3 carrés, puis 2 carrés, j'ai mangé 3/8 + 2/8 = 5/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5/8",
+     "3/8"
+    ]
+   }
+  },
+  {
+   "texte": "J'ajoute les numérateurs, les nombres du haut : 3 + 2 = 5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 + 2 = 5"
+    ]
+   }
+  },
+  {
+   "texte": "Le dénominateur, le nombre du bas, ne change pas : ce sont toujours des huitièmes !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dénominateur",
+    "src": 450,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "C'est comme 3 pommes + 2 pommes = 5 pommes. Pour enlever, c'est pareil : 7/8 - 4/8 = 3/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3/8",
+    "src": 450,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer deux fractions de même dénominateur, je regarde le haut : 5/8 > 3/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5/8",
+     "dénominateur",
+     "3/8",
+     "comparer"
+    ]
+   }
+  },
+  {
+   "texte": "Et la tablette entière ? Ce sont les 8 carrés : 8/8 = 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "8/8 = 1",
+    "src": 450,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "S'il reste 3/8 de la tablette, on en a mangé 5/8, car 5/8 + 3/8 = 8/8.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5/8",
+     "3/8"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « numérateur » vient de « nombre » : il compte les parts. Le dénominateur, lui, donne leur nom.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 450,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un huitième",
+     "5/8",
+     "numérateurs",
+     "dénominateur",
+     "3/8",
+     "comparer"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 450,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-25"
+}

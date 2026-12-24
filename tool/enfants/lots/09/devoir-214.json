@@ -1,0 +1,165 @@
+{
+ "id": "devoir-214",
+ "serie": "devoir",
+ "lecon": 214,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "La biodiversité et sa protection",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "La biodiversité et sa protection",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La biodiversité et sa protection.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 214,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "La biodiversité, c'est la variété de tous les êtres vivants : plantes, animaux, champignons, micro-organismes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 214
+   }
+  },
+  {
+   "texte": "Dans une mare, on trouve des grenouilles, des libellules, des nénuphars…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 214,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chaque espèce a sa place : l'abeille pollinise les fleurs, le hérisson mange des limaces, le ver de terre aère le sol.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "espèce",
+     "pollinise"
+    ]
+   }
+  },
+  {
+   "texte": "Mais la biodiversité est menacée par la destruction des milieux de vie, la pollution, le changement climatique et l'arrivée d'espèces venues d'ailleurs, appelées espèces envahissantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "biodiversité",
+     "menacée",
+     "pollution",
+     "espèces envahissantes"
+    ]
+   }
+  },
+  {
+   "texte": "On peut agir : laisser un coin d'herbes hautes, installer un nichoir ou un hôtel à insectes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nichoir",
+    "src": 214,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Il ne faut pas cueillir les plantes protégées, ni jeter de déchets dans la nature.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 214,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les parcs nationaux et les réserves naturelles protègent aussi des milieux fragiles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "parcs nationaux",
+    "src": 214,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La France compte onze parcs nationaux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 214,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Le plus récent, le parc national de forêts, a été créé en 2019 entre la Champagne et la Bourgogne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "biodiversité",
+     "espèce",
+     "pollinise",
+     "menacée",
+     "pollution",
+     "espèces envahissantes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 214,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-02"
+}

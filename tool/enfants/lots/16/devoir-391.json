@@ -1,0 +1,131 @@
+{
+ "id": "devoir-391",
+ "serie": "devoir",
+ "lecon": 391,
+ "matiere": "cuisine",
+ "eleve": "leo",
+ "titre": "Goûter avec les cinq sens",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Goûter avec les cinq sens",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Goûter avec les cinq sens.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 391,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Quand on mange, on utilise ses cinq sens. Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 391
+   }
+  },
+  {
+   "texte": "Le toucher : sa peau est lisse et ferme. L'odorat : je sens son parfum avec mon nez.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toucher",
+     "odorat"
+    ]
+   }
+  },
+  {
+   "texte": "L'ouïe : j'entends le « crac » quand je la croque. Le goût : sur ma langue, elle est sucrée et un peu acide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ouïe",
+     "goût"
+    ]
+   }
+  },
+  {
+   "texte": "Le nez aide beaucoup la langue : une grande partie de ce qu'on appelle le goût vient en réalité de l'odeur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "goût",
+    "src": 391,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien décrire un aliment, on peut dire sa couleur, sa forme, son odeur, son bruit et sa saveur : c'est comme être un vrai goûteur !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "goûteur",
+    "src": 391,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût, car l'odorat aide beaucoup à les reconnaître.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 391,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cinq sens",
+     "vue",
+     "toucher",
+     "odorat",
+     "ouïe",
+     "goût"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 391,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-26"
+}

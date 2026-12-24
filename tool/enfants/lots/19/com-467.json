@@ -1,0 +1,68 @@
+{
+ "id": "com-467",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 310,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Travailler aux champs, à l'usine, au bureau",
+ "badge": "Lucía présente son cours",
+ "accroche": "Champs, usine ou bureau : où travaille-t-on le plus ?",
+ "pages": [
+  {
+   "texte": "Nourrir, fabriquer, aider : en France, on classe les métiers en trois grands groupes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nourrir",
+     "fabriquer",
+     "aider"
+    ]
+   }
+  },
+  {
+   "texte": "Les agriculteurs et les éleveurs produisent notre nourriture. Leurs machines les aident beaucoup.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À l'usine, on fabrique des voitures, des avions ou des médicaments. C'est l'industrie !",
+   "dessin": {
+    "type": "mot",
+    "mot": "industrie"
+   }
+  },
+  {
+   "texte": "Mais environ 3 travailleurs sur 4 rendent service aux autres : enseignants, médecins, vendeurs…",
+   "dessin": {
+    "type": "parts",
+    "total": 4,
+    "prises": 3
+   }
+  },
+  {
+   "texte": "Il y a cent ans, environ 4 travailleurs sur 10 étaient agriculteurs. Et vous, quel métier plus tard ?",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Autrefois",
+      "texte": "4 agriculteurs sur 10"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "moins de 3 sur 100"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Beau travail, Lucía !"
+ },
+ "carte": 310,
+ "pays": "mt",
+ "relu": true,
+ "date": "2028-04-11"
+}

@@ -1,0 +1,71 @@
+{
+ "id": "com-148",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 406,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les métiers d'hier et de demain",
+ "badge": "Nathan présente son cours",
+ "accroche": "Qui allumait les lampes des rues, autrefois ?",
+ "pages": [
+  {
+   "texte": "Autrefois, chaque soir, quelqu'un allumait les lampes à gaz des rues. Et le matin, il les éteignait !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On apportait aussi l'eau dans les maisons. Aujourd'hui, elle arrive toute seule au robinet !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Hier",
+     "lignes": [
+      "le porteur d'eau"
+     ]
+    },
+    "droite": {
+     "titre": "Aujourd'hui",
+     "lignes": [
+      "l'eau au robinet"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Certains métiers existent toujours : la forgeronne ou le forgeron travaille encore le métal chauffé.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la forge"
+   }
+  },
+  {
+   "texte": "Et il y a des métiers nouveaux : créer des applications ou entretenir des éoliennes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "développeuse, développeur",
+     "technicienne d'éoliennes",
+     "technicien d'éoliennes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Demain, il y aura des métiers qui n'existent pas encore. Lequel allez-vous inventer ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel métier vas-tu inventer ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel beau métier d'orateur, Nathan !"
+ },
+ "carte": 406,
+ "pays": "ni",
+ "relu": true,
+ "date": "2027-05-28"
+}

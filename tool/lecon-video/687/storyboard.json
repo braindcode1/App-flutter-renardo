@@ -1,0 +1,311 @@
+{
+ "num": 687,
+ "titre": "Lire l'italien sans se tromper",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-687.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 687",
+   "texte": "Bonjour ! Gnocchi, ciao, chiave : trois pièges, trois clés ! C'est parti !",
+   "image": "assets/images/langues/cours-687.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Lire l'italien sans se tromper"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Gnocchi",
+       2.83
+      ],
+      [
+       "Ciao",
+       2.95
+      ],
+      [
+       "Chiave",
+       3.07
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C devant i",
+   "texte": "En italien, c devant i se dit tch : ciao.",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.215,
+     "mot": "ciao",
+     "texte": "Ciao : on dit « tch »",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Avec un h, et gn",
+   "texte": "Avec un h, il se dit k : chiave. Et gn se dit comme dans montagne.",
+   "image": "assets/images/langues/cours-687.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.107,
+     "mot": "chiave",
+     "texte": "Chiave, la clé : on dit « k »",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.04
+    },
+    {
+     "type": "badge",
+     "au": 4.24,
+     "mot": "montagne",
+     "texte": "Gnocchi : comme montagne",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📜",
+     "texte": "Dante, vers 1300"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'italien d'aujourd'hui doit beaucoup au poète Dante, qui écrivait à Florence vers 1300."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.81,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.72,
+     "fin": 4.662,
+     "emoji": "🍦",
+     "texte": "gelato",
+     "dit": "",
+     "sens": "une glace"
+    },
+    {
+     "type": "mot",
+     "au": 4.962,
+     "repete": 5.862,
+     "fin": 7.612,
+     "emoji": "🔑",
+     "texte": "chiave",
+     "dit": "",
+     "sens": "une clé"
+    },
+    {
+     "type": "mot",
+     "au": 7.912,
+     "repete": 8.922,
+     "fin": 10.782,
+     "emoji": "🥔",
+     "texte": "gnocchi",
+     "dit": "",
+     "sens": "des gnocchis"
+    },
+    {
+     "type": "mot",
+     "au": 11.082,
+     "repete": 11.942,
+     "fin": 13.652,
+     "emoji": "🍽️",
+     "texte": "cena",
+     "dit": "",
+     "sens": "le dîner"
+    },
+    {
+     "type": "mot",
+     "au": 13.952,
+     "repete": 15.082,
+     "emoji": "🍞",
+     "texte": "bruschetta",
+     "dit": "",
+     "sens": "une bruschetta"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! gelato. gelato. chiave. chiave. gnocchi. gnocchi. cena. cena. bruschetta. bruschetta."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Gelato se dit « djé-la-to ».",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.37,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-684.webp",
+       "texte": "C devant i",
+       "detail": "Ciao : on dit « tch »",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-687.webp",
+       "texte": "Avec un h, et gn",
+       "detail": "Chiave, la clé : on dit…",
+       "au": 4.95
+      },
+      {
+       "emoji": "📜",
+       "texte": "Le savais-tu ?",
+       "detail": "Dante, vers 1300",
+       "au": 7.646
+      },
+      {
+       "emoji": "🍦",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 9.133
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En italien, c devant i se dit tch : ciao. Avec un h, il se dit k : chiave. Et gn se dit comme dans montagne."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-687.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

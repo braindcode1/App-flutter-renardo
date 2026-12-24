@@ -1,0 +1,90 @@
+{
+ "id": "com-223",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 54,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les règles de la classe",
+ "badge": "Mon jeu préféré",
+ "accroche": "Porte verte ou porte rouge : oserez-vous passer ?",
+ "pages": [
+  {
+   "texte": "Couper la parole, c'est oui ou c'est non ? Dans ce jeu, je dois choisir la bonne porte !",
+   "dessin": {
+    "type": "question",
+    "texte": "Couper la parole : oui ou non ?"
+   }
+  },
+  {
+   "texte": "J'écoute la situation. Si c'est respectueux, je passe par la porte verte. Sinon, je prends la rouge !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Porte verte",
+     "lignes": [
+      "c'est respectueux"
+     ]
+    },
+    "droite": {
+     "titre": "Porte rouge",
+     "lignes": [
+      "ce n'est pas",
+      "respectueux"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Lever le doigt, aider, dire merci : porte verte ! Crier, bousculer, se moquer : porte rouge !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "lever le doigt",
+      "aider",
+      "dire merci"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "crier",
+      "bousculer",
+      "se moquer"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec ces règles, on se sent bien en classe et on apprend mieux à vivre ensemble.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "J'attends mon tour",
+     "J'écoute les autres",
+     "Je range mes affaires"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je choisis la bonne porte !",
+  "titre": "Les règles de la classe",
+  "texte": "Verte si c'est respectueux, rouge sinon",
+  "kit": "regles-classe",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Toujours respectueux, ton jeu !"
+ },
+ "carte": 54,
+ "pays": "ca",
+ "relu": true,
+ "date": "2027-08-11"
+}

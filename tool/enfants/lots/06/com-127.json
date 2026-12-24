@@ -1,0 +1,81 @@
+{
+ "id": "com-127",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 556,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Mes droits et mes libertés",
+ "badge": "Fatou présente son cours",
+ "accroche": "Être libre, c'est faire tout ce qu'on veut ?",
+ "pages": [
+  {
+   "texte": "Être libre, c'est tout faire ? Non ! Ma liberté s'arrête quand elle fait du mal aux autres.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je peux",
+     "lignes": [
+      "donner mon avis"
+     ]
+    },
+    "droite": {
+     "titre": "Je ne peux pas",
+     "lignes": [
+      "faire du mal"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Nos droits sont écrits dans de grands textes. En 1789, il y a eu la Déclaration des droits de l'homme.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1948, l'ONU en adopte une autre, à Paris. Elle parle à tous les êtres humains, partout !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1789",
+      "texte": "Déclaration, en France"
+     },
+     {
+      "date": "1948",
+      "texte": "Déclaration universelle"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Penser, s'exprimer, se déplacer : ce sont des libertés. Aller à l'école, c'est un droit aussi !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "penser",
+     "s'exprimer",
+     "se déplacer",
+     "le droit à l'éducation"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "En 1791, Olympe de Gouges a réclamé les mêmes droits pour les femmes. Quel courage !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Olympe de Gouges"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé libre et juste, Fatou !"
+ },
+ "carte": 556,
+ "pays": "mu",
+ "relu": true,
+ "date": "2027-05-07"
+}

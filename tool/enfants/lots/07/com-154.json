@@ -1,0 +1,72 @@
+{
+ "id": "com-154",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 106,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Grenade",
+ "badge": "Je découvre le monde",
+ "accroche": "Pourquoi l'appelle-t-on « l'île aux épices » ?",
+ "pages": [
+  {
+   "texte": "Bienvenue à la Grenade, dans les Caraïbes ! On l'appelle « l'île aux épices ».",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gd.webp",
+    "legende": "Grenade"
+   }
+  },
+  {
+   "texte": "C'est un tout petit pays : la France est 1 604 fois plus grande !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Grenade",
+     "lignes": [
+      "toute petite"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "1 604 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Je me balade à Saint-Georges, la capitale. On y parle anglais et créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gd.webp",
+    "legende": "Saint-Georges"
+   }
+  },
+  {
+   "texte": "Miam, je sens l'oil down ! C'est un ragoût au coco.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "oil down",
+     "ragoût au coco"
+    ]
+   }
+  },
+  {
+   "texte": "Une dernière balade au mont Sainte-Catherine, à 840 mètres. Et vous, quelle épice aimez-vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle épice aimes-tu ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un voyage plein de goût, Sofia !"
+ },
+ "carte": 106,
+ "pays": "gd",
+ "relu": true,
+ "date": "2027-06-03"
+}

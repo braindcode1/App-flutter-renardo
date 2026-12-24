@@ -1,0 +1,132 @@
+{
+ "id": "devoir-051",
+ "serie": "devoir",
+ "lecon": 51,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "La Gaule romaine",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La Gaule romaine",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Gaule romaine.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 51,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "La Gaule correspond à peu près à la France d'aujourd'hui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 51
+   }
+  },
+  {
+   "texte": "En 52 avant Jésus-Christ, le chef gaulois Vercingétorix est battu par le général romain Jules César au siège d'Alésia.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "52 avant Jésus-Christ",
+     "Vercingétorix",
+     "Alésia"
+    ]
+   }
+  },
+  {
+   "texte": "La Gaule entre dans l'empire romain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Gaule",
+    "src": 51,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les Gaulois adoptent peu à peu le mode de vie romain : on construit des villes avec un forum, des thermes, des théâtres, des routes et des aqueducs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 51,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On parle latin, mais on garde aussi des traditions gauloises : c'est le monde gallo-romain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gallo-romain",
+    "src": 51,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le pont du Gard, près de Nîmes, est un aqueduc gallo-romain construit il y a environ 2 000 ans. Il est toujours debout !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 51,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Gaule",
+     "52 avant Jésus-Christ",
+     "Vercingétorix",
+     "Alésia",
+     "gallo-romain"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 51,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-20"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "com-500",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 619,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je compose une mélodie",
+ "badge": "Priya présente son cours",
+ "accroche": "Une mélodie peut-elle poser une question ?",
+ "pages": [
+  {
+   "texte": "Écoutez : do, ré, mi, do, mi, fa, sol… On attend la suite, non ? C'est une question musicale !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et voici la réponse : sol, fa, mi, ré, do, ré, do. Ça y est, on se sent arrivé !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La question",
+     "lignes": [
+      "finit sur sol ou ré"
+     ]
+    },
+    "droite": {
+     "titre": "La réponse",
+     "lignes": [
+      "finit sur do"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour composer, je choisis seulement cinq notes : do, ré, mi, fa et sol.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "do",
+     "ré",
+     "mi",
+     "fa",
+     "sol"
+    ]
+   }
+  },
+  {
+   "texte": "Mes secrets : je répète une idée, j'avance par notes voisines, et je fais un seul grand saut.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Répéter une idée",
+     "Des notes voisines",
+     "Un seul grand saut"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beethoven a bâti tout un mouvement avec quatre notes : trois courtes, une longue. À vous !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "courte",
+     "courte",
+     "courte",
+     "longue"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Magnifique ! Merci Priya !"
+ },
+ "carte": 619,
+ "pays": "sg",
+ "relu": true,
+ "date": "2028-05-14"
+}

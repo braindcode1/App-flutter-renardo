@@ -1,0 +1,62 @@
+{
+ "id": "com-277",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 70,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Une humanité plurielle",
+ "badge": "Hugo présente son cours",
+ "accroche": "Et si nous n'étions pas les seuls humains ?",
+ "pages": [
+  {
+   "texte": "Il a existé plusieurs espèces humaines ! En Europe vivait l'homme de Néandertal.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les premiers humains apparaissent en Afrique. Peu à peu, ils se répandent sur d'autres continents.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'Afrique",
+     "Des migrations",
+     "D'autres continents"
+    ]
+   }
+  },
+  {
+   "texte": "Vers 400 000 avant Jésus-Christ, ils domestiquent le feu : ils peuvent se chauffer, cuire et s'éclairer.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "se chauffer",
+     "cuire",
+     "s'éclairer"
+    ]
+   }
+  },
+  {
+   "texte": "Notre espèce s'appelle Homo sapiens. Ses plus anciennes traces ont été trouvées dans l'actuel Maroc.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Homo sapiens"
+   }
+  },
+  {
+   "texte": "Néandertal et Homo sapiens se sont même rencontrés ! À votre avis, que se sont-ils dit ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que se sont-ils dit ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle belle aventure humaine, Hugo !"
+ },
+ "carte": 70,
+ "pays": "zm",
+ "relu": true,
+ "date": "2027-10-04"
+}

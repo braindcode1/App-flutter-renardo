@@ -1,0 +1,58 @@
+{
+ "id": "com-258",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 26,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon petit musée",
+ "badge": "Mon jeu préféré",
+ "accroche": "Portrait, paysage ou nature morte ?",
+ "pages": [
+  {
+   "texte": "Bienvenue au musée ! Mon guide, c'est Riko, et chaque tableau est une petite énigme.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel genre de tableau est-ce ?"
+   }
+  },
+  {
+   "texte": "Riko me montre un tableau, et je dis si c'est un portrait, un paysage ou une nature morte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "portrait",
+     "paysage",
+     "nature morte"
+    ]
+   }
+  },
+  {
+   "texte": "Je cherche l'indice : une personne, c'est un portrait. Une montagne, c'est un paysage. Une pomme, c'est une nature morte !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Une personne → portrait",
+     "Une montagne → paysage",
+     "Une pomme → nature morte"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je visite le musée avec Riko !",
+  "titre": "Mon petit musée",
+  "texte": "Portrait, paysage ou nature morte ?",
+  "kit": "musee-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle visite, merci Lucía !"
+ },
+ "carte": 26,
+ "pays": "lt",
+ "relu": true,
+ "date": "2027-09-15"
+}

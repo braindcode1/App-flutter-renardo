@@ -1,0 +1,76 @@
+{
+ "id": "com-244",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 411,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les écrans malins",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un message bizarre sur la tablette : que faire ?",
+ "pages": [
+  {
+   "texte": "Un message bizarre arrive sur la tablette. Je réponds ou j'en parle ? Ce jeu m'entraîne à bien choisir !",
+   "dessin": {
+    "type": "question",
+    "texte": "Bonne idée, ou pas ?"
+   }
+  },
+  {
+   "texte": "Une situation s'affiche, je réfléchis, puis je choisis le bon réflexe avec les écrans.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une situation s'affiche",
+     "Je réfléchis",
+     "Je choisis le réflexe"
+    ]
+   }
+  },
+  {
+   "texte": "Faire des pauses, vérifier une information : bonne idée ! Donner mon mot de passe ou mon adresse : jamais !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bonne idée",
+     "lignes": [
+      "faire des pauses",
+      "vérifier une info"
+     ]
+    },
+    "droite": {
+     "titre": "Mauvaise idée",
+     "lignes": [
+      "donner mon adresse",
+      "ou mon mot de passe"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et si quelque chose me gêne, je ne cache pas le problème : j'en parle à un adulte.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "J'en parle à un adulte"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je choisis le bon réflexe !",
+  "titre": "Les écrans malins",
+  "texte": "Avec les écrans : bonne ou mauvaise idée ?",
+  "kit": "ecrans-malins",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as les bons réflexes, Samuel !"
+ },
+ "carte": 411,
+ "pays": "ee",
+ "relu": true,
+ "date": "2027-09-01"
+}

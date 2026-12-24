@@ -1,0 +1,140 @@
+{
+ "id": "devoir-182",
+ "serie": "devoir",
+ "lecon": 182,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "La familia : papá, mamá, hermano…",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "La familia : papá, mamá, hermano…",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La familia : papá, mamá, hermano…",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 182,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "En espagnol, la famille se dit la familia (la fa-mi-lia).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 182
+   }
+  },
+  {
+   "texte": "Le papa, c'est papá (pa-pa), et la maman, c'est mamá (ma-ma) : l'accent montre qu'on appuie sur la fin du mot.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "papá",
+     "mamá"
+    ]
+   }
+  },
+  {
+   "texte": "Le frère, c'est el hermano (èr-ma-no), et la sœur, c'est la hermana (èr-ma-na) : le h ne se prononce pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el hermano",
+     "la hermana"
+    ]
+   }
+  },
+  {
+   "texte": "Le grand-père, c'est el abuelo (a-bou-é-lo), et la grand-mère, c'est la abuela (a-bou-é-la).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el abuelo",
+     "la abuela"
+    ]
+   }
+  },
+  {
+   "texte": "Pour présenter quelqu'un, on dit : « Este es mi hermano » (ceci est mon frère) ou « Esta es mi abuela » (ceci est ma grand-mère).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Este es mi hermano",
+     "Esta es mi abuela",
+     "Mi"
+    ]
+   }
+  },
+  {
+   "texte": "Mi (mi) veut dire « mon » ou « ma ». Souvent, les mots en -o sont masculins et les mots en -a sont féminins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mi",
+     "-o",
+     "-a"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, chaque personne a en général deux noms de famille : celui de son père et celui de sa mère.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 182,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la familia",
+     "papá",
+     "mamá",
+     "el hermano",
+     "la hermana",
+     "el abuelo"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 182,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-01"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "devoir-256",
+ "serie": "devoir",
+ "lecon": 256,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Protéger la planète au quotidien",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Protéger la planète au quotidien",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Protéger la planète au quotidien.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 256,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Chaque jour, nos petits gestes comptent pour protéger la planète.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 256
+   }
+  },
+  {
+   "texte": "D'abord, on peut réduire ses déchets : une gourde plutôt que des bouteilles en plastique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réduire",
+    "src": 256,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on réutilise : un pot de confiture vide devient une boîte à crayons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réutilise",
+    "src": 256,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, on trie pour recycler : le verre, le papier et les emballages vont dans les bonnes poubelles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trie",
+     "recycler"
+    ]
+   }
+  },
+  {
+   "texte": "On économise l'eau en fermant le robinet pendant le brossage des dents et en préférant une douche à un bain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "économise l'eau",
+    "src": 256,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On économise l'énergie en éteignant la lumière quand on quitte une pièce.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "énergie",
+    "src": 256,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Marcher ou faire du vélo pollue moins que prendre la voiture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 256,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Respecter les plantes et les animaux protège la biodiversité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "biodiversité",
+    "src": 256,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une bouteille en plastique jetée dans la nature peut mettre des centaines d'années à se dégrader.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 256,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "planète",
+     "réduire",
+     "réutilise",
+     "trie",
+     "recycler",
+     "économise l'eau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 256,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-13"
+}

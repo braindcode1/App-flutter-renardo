@@ -1,0 +1,154 @@
+{
+ "id": "devoir-378",
+ "serie": "devoir",
+ "lecon": 378,
+ "matiere": "argent",
+ "eleve": "rayan",
+ "titre": "D'où vient l'argent ?",
+ "badge": "Mon devoir : L'argent",
+ "accroche": "D'où vient l'argent ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : D'où vient l'argent ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 378,
+    "legende": "L'argent"
+   }
+  },
+  {
+   "texte": "Autrefois, on faisait du troc : j'échange mes pommes contre tes œufs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 378
+   }
+  },
+  {
+   "texte": "Mais ce n'est pas pratique si tu n'as pas besoin de pommes ! Alors on a inventé la monnaie. En France, elle s'appelle l'euro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "monnaie",
+     "euro"
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, beaucoup d'adultes gagnent de l'argent grâce à leur travail : la boulangère ou le boulanger fait du pain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "travail",
+    "src": 378,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'infirmière ou l'infirmier soigne, l'agricultrice ou l'agriculteur cultive les champs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 378,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En échange de leur travail, ils reçoivent un salaire. Cet argent sert ensuite à payer les besoins et les envies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "travail",
+     "salaire"
+    ]
+   }
+  },
+  {
+   "texte": "On peut payer avec des pièces, des billets ou une carte bancaire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pièces",
+     "billets",
+     "carte bancaire"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : la carte n'est pas magique, elle utilise l'argent déjà rangé sur le compte en banque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 378,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les pièces et les billets en euros sont utilisés en France depuis le premier janvier 2002 ; avant, on payait en francs.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 378,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "troc",
+     "monnaie",
+     "euro",
+     "travail",
+     "salaire",
+     "pièces"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 378,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-13"
+}

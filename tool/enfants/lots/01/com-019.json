@@ -1,0 +1,77 @@
+{
+ "id": "com-019",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 34,
+ "matiere": "citoyennete",
+ "eleve": "awa",
+ "titre": "Qui décide dans mon pays ?",
+ "badge": "Awa présente son cours",
+ "accroche": "Qui choisit le président ?",
+ "pages": [
+  {
+   "texte": "La France est une République : les citoyens votent pour choisir les personnes qui décident.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans ma commune, les habitants élisent le conseil municipal. Ensuite, c'est lui qui élit le maire !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Les habitants votent",
+     "Conseil municipal élu",
+     "Il élit le maire"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tout le pays, on élit le président de la République pour 5 ans. Il travaille au palais de l'Élysée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "5 ans"
+   }
+  },
+  {
+   "texte": "Les 577 députés et les 348 sénateurs discutent et votent les lois. Ensemble, ils forment le Parlement.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Députés",
+     "lignes": [
+      "577",
+      "Assemblée nationale"
+     ]
+    },
+    "droite": {
+     "titre": "Sénateurs",
+     "lignes": [
+      "348",
+      "Sénat"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "À la mairie, on se marie, on déclare les naissances et on s'inscrit pour voter. Vous connaissez la vôtre ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Se marier",
+     "Déclarer une naissance",
+     "S'inscrire pour voter"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Vive la République, Awa !"
+ },
+ "carte": 34,
+ "pays": "ba",
+ "relu": true,
+ "date": "2027-01-19"
+}

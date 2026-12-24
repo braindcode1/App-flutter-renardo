@@ -1,0 +1,77 @@
+{
+ "id": "com-260",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 509,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Qui vit ici, et pourquoi ?",
+ "badge": "Awa présente son cours",
+ "accroche": "Où se cachent les grenouilles en hiver ?",
+ "pages": [
+  {
+   "texte": "En hiver, l'étang paraît vide. Mais les grenouilles sont là, au ralenti, et des larves attendent dans la vase !",
+   "dessin": {
+    "type": "question",
+    "texte": "L'étang est-il vraiment vide ?"
+   }
+  },
+  {
+   "texte": "Tout dépend des conditions de vie : la température, la lumière, l'humidité et la nourriture.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "température",
+     "lumière",
+     "humidité",
+     "nourriture"
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps, les grenouilles pondent. En été, les libellules volent. En automne, l'hirondelle migre vers l'Afrique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Printemps : ponte des grenouilles",
+     "Été : vol des libellules",
+     "Automne : départ des hirondelles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'ensemble des espèces qui vivent dans un milieu s'appelle le peuplement.",
+   "dessin": {
+    "type": "mot",
+    "mot": "peuplement"
+   }
+  },
+  {
+   "texte": "Quand l'étang gèle, la glace flotte et l'eau reste liquide dessous. C'est ainsi que les poissons passent l'hiver !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En surface",
+     "lignes": [
+      "la glace flotte"
+     ]
+    },
+    "droite": {
+     "titre": "Dessous",
+     "lignes": [
+      "l'eau est liquide"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé plein de vie, Awa !"
+ },
+ "carte": 509,
+ "pays": "sb",
+ "relu": true,
+ "date": "2027-09-17"
+}

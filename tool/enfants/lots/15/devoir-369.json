@@ -1,0 +1,168 @@
+{
+ "id": "devoir-369",
+ "serie": "devoir",
+ "lecon": 369,
+ "matiere": "securite",
+ "eleve": "fatou",
+ "titre": "À vélo : casque et règles",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "À vélo : casque et règles",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : À vélo : casque et règles.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 369,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "À vélo, je porte toujours un casque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 369
+   }
+  },
+  {
+   "texte": "En France, il est obligatoire pour les enfants de moins de 12 ans, même assis derrière un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "obligatoire",
+     "moins de 12 ans"
+    ]
+   }
+  },
+  {
+   "texte": "Le casque est bien attaché et ne bouge pas sur ma tête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "casque",
+     "attaché"
+    ]
+   }
+  },
+  {
+   "texte": "Avant de partir, je vérifie mon vélo avec l'adulte : les deux freins marchent, la sonnette sonne, les lumières s'allument.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les deux freins marchent",
+     "la sonnette sonne",
+     "les lumières s'allument"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les catadioptres sont de petits réflecteurs qui renvoient la lumière des phares.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "catadioptres",
+    "src": 369,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Avant 8 ans, je peux rouler sur le trottoir, doucement, à la vitesse d'un piéton, sans gêner les gens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "trottoir",
+    "src": 369,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Je roule toujours avec un adulte et je m'arrête dès qu'il me le demande.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 369,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour tourner, je regarde et je tends le bras.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 369,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2017, en France, le casque est obligatoire à vélo pour les enfants de moins de 12 ans, qu'ils pédalent ou qu'ils soient passagers.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 369,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "casque",
+     "obligatoire",
+     "moins de 12 ans",
+     "attaché",
+     "freins",
+     "sonnette"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 369,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-04"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "com-411",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 427,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Lire un article de presse",
+ "badge": "Léo présente son cours",
+ "accroche": "Cinq petites questions pour tout comprendre du journal",
+ "pages": [
+  {
+   "texte": "Un article de presse raconte un fait réel et récent. Il est écrit par un ou une journaliste.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En haut, le titre annonce le sujet. Juste dessous, le chapô résume l'essentiel.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le titre",
+     "Le chapô",
+     "L'article"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tout comprendre, je pose cinq questions : qui, quoi, où, quand et pourquoi ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "qui ?",
+     "quoi ?",
+     "où ?",
+     "quand ?",
+     "pourquoi ?"
+    ]
+   }
+  },
+  {
+   "texte": "Je sépare aussi le fait de l'opinion. « La plus belle cour », c'est un avis !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un fait",
+     "lignes": [
+      "trente habitants"
+     ]
+    },
+    "droite": {
+     "titre": "Une opinion",
+     "lignes": [
+      "la plus belle cour !"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La Gazette, l'un des premiers journaux français, date de 1631. Et vous, quel serait votre gros titre ?",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1631",
+      "texte": "La Gazette de Renaudot"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "nos journaux"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu ferais un super reporter, Léo !"
+ },
+ "carte": 427,
+ "pays": "gd",
+ "relu": true,
+ "date": "2028-02-15"
+}

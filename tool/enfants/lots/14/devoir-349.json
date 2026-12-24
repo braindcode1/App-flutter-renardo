@@ -1,0 +1,147 @@
+{
+ "id": "devoir-349",
+ "serie": "devoir",
+ "lecon": 349,
+ "matiere": "logique",
+ "eleve": "adam",
+ "titre": "Déduire avec des indices",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Déduire avec des indices",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Déduire avec des indices.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 349,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil. Il y a une carotte, une pomme et une noisette, une pour chacun.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 349
+   }
+  },
+  {
+   "texte": "Indice 1 : « Le lapin mange la carotte. » Indice 2 : « L'écureuil ne mange pas la pomme. » On fait un tableau et on barre les cases impossibles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin",
+     "écureuil",
+     "tableau",
+     "barre",
+     "pomme"
+    ]
+   }
+  },
+  {
+   "texte": "La carotte est au lapin. Il reste la pomme et la noisette. L'écureuil ne mange pas la pomme : il mange donc la noisette.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin",
+     "écureuil",
+     "noisette",
+     "pomme"
+    ]
+   }
+  },
+  {
+   "texte": "Il ne reste que la pomme : le hérisson mange la pomme. On a déduit la réponse sans deviner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hérisson",
+     "pomme",
+     "déduit"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il ne reste qu'une seule possibilité, c'est forcément la bonne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 349,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour finir, on vérifie que chaque indice est respecté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vérifie",
+    "src": 349,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil roux cache des noisettes pour l'hiver et en oublie certaines : elles peuvent devenir de nouveaux arbres.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 349,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lapin",
+     "hérisson",
+     "écureuil",
+     "tableau",
+     "barre",
+     "noisette"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 349,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-15"
+}

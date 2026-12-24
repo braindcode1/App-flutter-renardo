@@ -1,0 +1,76 @@
+{
+ "id": "com-446",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 232,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Transformation : on ne peut pas revenir en arrière",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Peut-on décuire un œuf ?",
+ "pages": [
+  {
+   "texte": "Un glaçon qui fond peut redevenir de la glace. Mais un œuf cuit ne redeviendra jamais cru !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un glaçon",
+     "lignes": [
+      "on peut revenir"
+     ]
+    },
+    "droite": {
+     "titre": "Un œuf cuit",
+     "lignes": [
+      "on ne peut pas"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pourquoi ? Quand le glaçon fond, c'est toujours de l'eau. Elle change seulement d'état.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Glace",
+     "Eau liquide",
+     "Glace"
+    ]
+   }
+  },
+  {
+   "texte": "Mais quand on cuit un œuf ou qu'une bûche brûle, de nouvelles substances apparaissent !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il y a des indices : une nouvelle couleur, une odeur, des bulles, de la chaleur ou de la lumière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleur",
+     "odeur",
+     "bulles",
+     "chaleur",
+     "lumière"
+    ]
+   }
+  },
+  {
+   "texte": "Même la rouille en fait partie ! Alors, mettez vos vélos à l'abri de la pluie.",
+   "dessin": {
+    "type": "mot",
+    "mot": "rouille"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une démonstration bien cuite, Ibrahim !"
+ },
+ "carte": 232,
+ "pays": "af",
+ "relu": true,
+ "date": "2028-03-21"
+}

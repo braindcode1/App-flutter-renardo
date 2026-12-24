@@ -1,0 +1,63 @@
+{
+ "id": "com-147",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 526,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Côte d'Ivoire",
+ "badge": "Je découvre le monde",
+ "accroche": "D'où vient beaucoup de notre chocolat ?",
+ "pages": [
+  {
+   "texte": "Le chocolat, c'est fait avec du cacao. Et le premier producteur du monde, c'est la Côte d'Ivoire !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le cacao",
+     "n° 1 du monde"
+    ]
+   }
+  },
+  {
+   "texte": "Nous voilà donc en Afrique, au bord de la mer. Le pays a cinq voisins, dont le Ghana et le Mali.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ci.webp",
+    "legende": "Côte d'Ivoire"
+   }
+  },
+  {
+   "texte": "La capitale s'appelle Yamoussoukro. Dans le pays, on parle français, baoulé et dioula.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ci.webp",
+    "legende": "Yamoussoukro"
+   }
+  },
+  {
+   "texte": "À midi, je goûte l'attiéké : c'est une semoule de manioc.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attiéké",
+     "semoule de manioc"
+    ]
+   }
+  },
+  {
+   "texte": "Et vous, que préférez-vous : goûter l'attiéké ou grimper au mont Nimba, à 1 752 mètres ?",
+   "dessin": {
+    "type": "question",
+    "texte": "L'attiéké ou le mont Nimba ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un voyage gourmand, Kenji !"
+ },
+ "carte": 526,
+ "pays": "ci",
+ "relu": true,
+ "date": "2027-05-27"
+}

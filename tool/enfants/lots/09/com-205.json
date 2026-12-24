@@ -1,0 +1,77 @@
+{
+ "id": "com-205",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 371,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Ça se dissout ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où est passé le sucre ? Il a disparu dans l'eau !",
+ "pages": [
+  {
+   "texte": "Je mets du sucre dans l'eau, je remue, et je ne le vois plus ! Dans ce jeu, on cherche ce qui se dissout.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est passé le sucre ?"
+   }
+  },
+  {
+   "texte": "Riko met quelque chose dans l'eau. À moi de deviner : ça se dissout, ou ça reste visible ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ça se dissout",
+     "lignes": [
+      "on ne le voit plus"
+     ]
+    },
+    "droite": {
+     "titre": "Ça reste",
+     "lignes": [
+      "on le voit encore"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le sel, le miel et le sirop se dissolvent. Le sable, le riz et l'huile, eux, ne se dissolvent pas.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "sel",
+      "miel",
+      "sirop"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "sable",
+      "riz",
+      "huile"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je devine ce qui se dissout !",
+  "titre": "Ça se dissout ?",
+  "texte": "Sucre, sable, sel… ça disparaît ou ça reste ?",
+  "kit": "melange-sucre",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as tout remué, Samuel !"
+ },
+ "carte": 371,
+ "pays": "sa",
+ "relu": true,
+ "date": "2027-07-24"
+}

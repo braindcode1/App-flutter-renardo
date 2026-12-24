@@ -1,0 +1,145 @@
+{
+ "id": "devoir-414",
+ "serie": "devoir",
+ "lecon": 414,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Le présent des verbes en -er",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Le présent des verbes en -er",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le présent des verbes en -er.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 414,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Beaucoup de verbes finissent par -er : chanter, jouer, sauter.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 414
+   }
+  },
+  {
+   "texte": "Pour les conjuguer au présent, on enlève -er : il reste le radical, saut-. Puis on ajoute la bonne terminaison.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-er",
+     "présent",
+     "radical",
+     "terminaison"
+    ]
+   }
+  },
+  {
+   "texte": "Je saute, tu sautes, il ou elle saute, nous sautons, vous sautez, ils ou elles sautent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tu",
+    "src": 414,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Écoute bien : saute, sautes et sautent se prononcent pareil ! Il faut donc chercher qui fait l'action.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pareil",
+    "src": 414,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Avec tu, il y a un s. Avec ils ou elles, on écrit -ent. Chanter et jouer suivent le même modèle : tu chantes, ils jouent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ent",
+     "tu",
+     "-ent"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : le verbe aller finit par -er, mais il est spécial : je vais.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-er",
+     "aller"
+    ]
+   }
+  },
+  {
+   "texte": "Avec nous, le verbe manger garde son e : nous mangeons. Sans ce e, on lirait « mangons » !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 414,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-er",
+     "présent",
+     "radical",
+     "terminaison",
+     "es",
+     "ons"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 414,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-18"
+}

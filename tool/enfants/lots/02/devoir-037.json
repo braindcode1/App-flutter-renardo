@@ -1,0 +1,155 @@
+{
+ "id": "devoir-037",
+ "serie": "devoir",
+ "lecon": 37,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "La Terre, ses continents et ses océans",
+ "badge": "Mon devoir : Le monde",
+ "accroche": "La Terre, ses continents et ses océans",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Terre, ses continents et ses océans.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 37,
+    "legende": "Le monde"
+   }
+  },
+  {
+   "texte": "La Terre est une planète en forme de boule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 37
+   }
+  },
+  {
+   "texte": "Pour la représenter, on utilise un globe (une boule, comme la vraie Terre) ou un planisphère (une carte à plat).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "globe",
+     "planisphère"
+    ]
+   }
+  },
+  {
+   "texte": "Les océans couvrent environ 70 % de la Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "70 %",
+    "src": 37,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a cinq océans : le Pacifique (le plus grand), l'Atlantique, l'Indien, l'Arctique et l'Austral.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pacifique",
+     "Atlantique",
+     "Indien",
+     "Arctique",
+     "Austral"
+    ]
+   }
+  },
+  {
+   "texte": "Les grandes terres s'appellent les continents : l'Europe, l'Afrique, l'Asie, l'Amérique, l'Océanie et l'Antarctique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l'Europe",
+     "l'Afrique",
+     "l'Asie",
+     "l'Amérique",
+     "l'Océanie",
+     "l'Antarctique"
+    ]
+   }
+  },
+  {
+   "texte": "On sépare souvent l'Amérique en deux : l'Amérique du Nord et l'Amérique du Sud. La France se trouve en Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Europe",
+     "Amérique"
+    ]
+   }
+  },
+  {
+   "texte": "L'Antarctique est un continent presque entièrement recouvert de glace.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 37,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Personne n'y habite toute l'année, à part des scientifiques.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "planète",
+     "globe",
+     "planisphère",
+     "70 %",
+     "Pacifique",
+     "Atlantique"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 37,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-06"
+}

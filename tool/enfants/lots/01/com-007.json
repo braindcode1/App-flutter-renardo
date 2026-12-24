@@ -1,0 +1,65 @@
+{
+ "id": "com-007",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 204,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Slovénie",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays où l'on peint les maisons des abeilles ?",
+ "pages": [
+  {
+   "texte": "Je vous emmène en Slovénie, en Europe. Sa capitale a un nom amusant à dire : Ljubljana !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-si.webp",
+    "legende": "Slovénie"
+   }
+  },
+  {
+   "texte": "Là-bas, on parle slovène et on paie en euros, comme chez nous.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-si.webp",
+    "legende": "Ljubljana"
+   }
+  },
+  {
+   "texte": "Ce que j'adore, c'est qu'on y peint des façades de ruches. Les abeilles ont de la chance !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ruches",
+     "façades peintes",
+     "abeilles"
+    ]
+   }
+  },
+  {
+   "texte": "Au goûter, je choisis la potica, un gâteau roulé aux noix. Après, je grimpe au Triglav, à 2 864 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Potica : gâteau aux noix",
+     "Triglav : 2 864 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 27 fois plus petit que la France, mais il a la mer et la montagne. On y va ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Plutôt mer ou montagne ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Beau voyage, Sofia !"
+ },
+ "carte": 204,
+ "pays": "si",
+ "relu": true,
+ "date": "2027-01-07"
+}

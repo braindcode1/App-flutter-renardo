@@ -1,0 +1,156 @@
+{
+ "id": "devoir-255",
+ "serie": "devoir",
+ "lecon": 255,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Bien utiliser les écrans et Internet",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Bien utiliser les écrans et Internet",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Bien utiliser les écrans et Internet.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 255,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Internet permet d'apprendre, de jouer et d'échanger. Mais il faut l'utiliser avec prudence.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 255
+   }
+  },
+  {
+   "texte": "Je garde mes informations personnelles pour moi : mon nom complet, mon adresse, mon école et mes mots de passe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "informations personnelles",
+     "mots de passe"
+    ]
+   }
+  },
+  {
+   "texte": "Je ne publie pas la photo de quelqu'un sans son accord.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "accord",
+    "src": 255,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Tout ce qu'on trouve sur Internet n'est pas vrai : je vérifie l'information avec plusieurs sources et avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vérifie",
+    "src": 255,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Si un message me fait peur ou me met mal à l'aise, j'en parle tout de suite à un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 255,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le 3018 est un numéro gratuit pour aider les victimes de cyberharcèlement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "3018",
+     "cyberharcèlement"
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, je limite mon temps d'écran : j'éteins les écrans avant de dormir et je garde du temps pour bouger, lire et parler.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "temps d'écran",
+    "src": 255,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le 3018 est le numéro national pour les jeunes victimes de harcèlement et de violences numériques : il est gratuit, anonyme et confidentiel.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 255,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "prudence",
+     "mots de passe",
+     "accord",
+     "vérifie",
+     "3018",
+     "cyberharcèlement"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 255,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-12"
+}

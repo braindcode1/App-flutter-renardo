@@ -1,0 +1,78 @@
+{
+ "id": "com-457",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 294,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le jardin des révisions",
+ "badge": "Mon jeu préféré",
+ "accroche": "Et si vos leçons poussaient comme des fleurs ?",
+ "pages": [
+  {
+   "texte": "Dans mon jardin, chaque plante est une question. Pour la faire fleurir, il faut bien l'arroser !",
+   "dessin": {
+    "type": "question",
+    "texte": "Comment faire fleurir ma mémoire ?"
+   }
+  },
+  {
+   "texte": "Je place les arrosages sur les jours de la semaine, puis je touche Arroser.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je choisis les jours",
+     "Je touche Arroser",
+     "La plante fleurit"
+    ]
+   }
+  },
+  {
+   "texte": "Tout arroser le même jour ? Non ! Un peu, sur des jours différents, ça marche mieux.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tout d'un coup",
+     "lignes": [
+      "ça ne fleurit pas"
+     ]
+    },
+    "droite": {
+     "titre": "Un peu, souvent",
+     "lignes": [
+      "ça fleurit !"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour mes leçons, c'est pareil : je me teste le soir, le lendemain, puis encore quelques jours après.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le soir",
+     "Le lendemain",
+     "Trois jours après",
+     "Une semaine après"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À vos arrosoirs !",
+  "titre": "Le jardin des révisions",
+  "texte": "Arrosez un peu, sur plusieurs jours",
+  "kit": "jardin-revisions",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ta mémoire est en fleurs, Samuel !"
+ },
+ "carte": 294,
+ "pays": "tj",
+ "relu": true,
+ "date": "2028-04-01"
+}

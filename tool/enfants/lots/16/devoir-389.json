@@ -1,0 +1,131 @@
+{
+ "id": "devoir-389",
+ "serie": "devoir",
+ "lecon": 389,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "D'où viennent les aliments ?",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "D'où viennent les aliments ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : D'où viennent les aliments ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 389,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Certains aliments viennent des plantes : les fruits, les légumes, et les céréales comme le blé ou le riz.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 389
+   }
+  },
+  {
+   "texte": "D'autres viennent des animaux : le lait de la vache ou de la chèvre, les œufs de la poule, le miel des abeilles, la viande et le poisson.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "animaux",
+    "src": 389,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quelques-uns ne viennent ni des plantes ni des animaux, comme le sel et l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plantes",
+     "animaux",
+     "sel"
+    ]
+   }
+  },
+  {
+   "texte": "Souvent, l'aliment est transformé avant d'arriver dans ton assiette : le blé est moulu en farine, puis la farine devient du pain ou des pâtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transformé",
+     "farine"
+    ]
+   }
+  },
+  {
+   "texte": "Le lait devient du beurre, du yaourt ou du fromage. Les fèves de cacao, qui poussent sur un arbre, deviennent du chocolat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 389,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En France métropolitaine, la plus grande partie du sucre est fabriquée à partir d'une grosse racine : la betterave sucrière.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 389,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plantes",
+     "céréales",
+     "animaux",
+     "sel",
+     "transformé",
+     "farine"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 389,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-24"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "devoir-324",
+ "serie": "devoir",
+ "lecon": 324,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "Comment se forme une ombre ?",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Comment se forme une ombre ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comment se forme une ombre ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 324,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Pour obtenir une ombre, il faut trois choses : une source de lumière, un objet opaque et un écran, comme un mur ou le sol.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 324
+   }
+  },
+  {
+   "texte": "L'objet arrête la lumière : derrière lui, la zone qui n'est pas éclairée est l'ombre portée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ombre portée",
+    "src": 324,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La partie de l'objet qui n'est pas éclairée s'appelle l'ombre propre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ombre propre",
+    "src": 324,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'ombre se trouve toujours du côté opposé à la source de lumière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "source de lumière",
+     "du côté opposé"
+    ]
+   }
+  },
+  {
+   "texte": "Si tu approches l'objet de la lampe, son ombre grandit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "grandit",
+    "src": 324,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dehors, ton ombre est courte au milieu de la journée, quand le Soleil est haut, et longue le matin et le soir, quand il est bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "courte",
+     "longue"
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, on lisait l'heure grâce à l'ombre d'un bâton sur un cadran solaire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 324,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "source de lumière",
+     "objet opaque",
+     "écran",
+     "ombre portée",
+     "ombre propre",
+     "du côté opposé"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 324,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-20"
+}

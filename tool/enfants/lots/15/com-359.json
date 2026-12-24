@@ -1,0 +1,67 @@
+{
+ "id": "com-359",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 497,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Ville ou campagne ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un tracteur, ça se range en ville ?",
+ "pages": [
+  {
+   "texte": "Immeuble, ferme, champ… Dans ce jeu, tout est mélangé, et je dois tout ranger !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et la ferme, elle va où ?"
+   }
+  },
+  {
+   "texte": "Un élément arrive sur le socle. Je touche Ville, Village ou Campagne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ville",
+     "Village",
+     "Campagne"
+    ]
+   }
+  },
+  {
+   "texte": "Le métro et le gratte-ciel, c'est en ville. L'étable et la prairie, à la campagne. J'apprends à lire un paysage !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En ville",
+     "lignes": [
+      "un métro",
+      "un gratte-ciel"
+     ]
+    },
+    "droite": {
+     "titre": "À la campagne",
+     "lignes": [
+      "une étable",
+      "une prairie"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Chaque chose à sa place !",
+  "titre": "Ville ou campagne ?",
+  "texte": "Range chaque élément dans son paysage.",
+  "kit": "ville-campagne",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tout est à sa place, bravo Zoé !"
+ },
+ "carte": 497,
+ "pays": "sd",
+ "relu": true,
+ "date": "2027-12-25"
+}

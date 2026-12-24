@@ -1,0 +1,75 @@
+{
+ "id": "com-257",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 484,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Mi día : ma journée",
+ "badge": "Noé présente son cours",
+ "accroche": "À quelle heure déjeune-t-on en Espagne ?",
+ "pages": [
+  {
+   "texte": "¡Me levanto a las siete! Je me lève à sept heures. Je vous raconte ma journée en espagnol.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le matin, me ducho, je me douche. Desayuno, je prends mon petit déjeuner. Puis voy al colegio, je vais à l'école.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Me ducho",
+     "Desayuno",
+     "Voy al colegio"
+    ]
+   }
+  },
+  {
+   "texte": "L'après-midi, hago los deberes : je fais mes devoirs. Le soir, ceno, je dîne, et me acuesto, je me couche.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Por la tarde",
+     "lignes": [
+      "hago los deberes"
+     ]
+    },
+    "droite": {
+     "titre": "Por la noche",
+     "lignes": [
+      "ceno",
+      "me acuesto"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "L'astuce : je ne dis pas yo à chaque fois. La fin -o du verbe montre déjà que c'est moi !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me levanto",
+     "desayuno",
+     "ceno"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on déjeune souvent vers deux ou trois heures de l'après-midi ! Vous tiendriez, vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Déjeuner à 3 heures ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Qué buen día, Noé !"
+ },
+ "carte": 484,
+ "pays": "gq",
+ "relu": true,
+ "date": "2027-09-14"
+}

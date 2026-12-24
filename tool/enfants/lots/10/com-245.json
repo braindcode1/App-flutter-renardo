@@ -1,0 +1,72 @@
+{
+ "id": "com-245",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 253,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Argentine",
+ "badge": "Je découvre le monde",
+ "accroche": "Quel pays a inventé le tango ?",
+ "pages": [
+  {
+   "texte": "Un pas en avant, un pas de côté… C'est le tango ! Il a été inventé en Argentine, en Amérique du Sud.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ar.webp",
+    "legende": "Argentine"
+   }
+  },
+  {
+   "texte": "La capitale, c'est Buenos Aires. Là-bas, on parle espagnol et on paie en pesos.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ar.webp",
+    "legende": "Buenos Aires"
+   }
+  },
+  {
+   "texte": "L'Argentine est 5 fois plus grande que la France ! Elle a cinq voisins, dont le Brésil et le Chili.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "1 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Argentine",
+     "lignes": [
+      "5 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Son sommet, l'Aconcagua, monte à 6 961 mètres. Prévoyez de bonnes chaussures !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Aconcagua",
+     "6 961 m"
+    ]
+   }
+  },
+  {
+   "texte": "Après la montagne, on partage un asado : de la viande grillée. Qui vient danser et manger avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut danser le tango ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu mènes la danse, Adam !"
+ },
+ "carte": 253,
+ "pays": "ar",
+ "relu": true,
+ "date": "2027-09-02"
+}

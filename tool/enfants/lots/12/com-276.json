@@ -1,0 +1,63 @@
+{
+ "id": "com-276",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 25,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Vrai ou truqué ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "Cette image est-elle vraie ou truquée ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas !",
+   "dessin": {
+    "type": "question",
+    "texte": "Vraie ou truquée ?"
+   }
+  },
+  {
+   "texte": "Je cherche des indices : des mains bizarres, des lettres mélangées, des ombres étranges.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Des mains bizarres",
+     "Des lettres mélangées",
+     "Des ombres étranges"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais parfois, on ne voit rien ! Alors je me demande qui a publié l'image, et si une source sérieuse en parle.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ces fausses images très réalistes s'appellent parfois des hypertrucages. Drôle de mot, non ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "hypertrucages"
+   }
+  },
+  {
+   "texte": "Mon conseil : avant de croire ou de partager, on vérifie !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je vérifie",
+     "Je décide"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Rien ne t'échappe, Zoé !"
+ },
+ "carte": 25,
+ "pays": "ye",
+ "relu": true,
+ "date": "2027-10-03"
+}

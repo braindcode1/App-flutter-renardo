@@ -1,0 +1,308 @@
+{
+ "num": 641,
+ "titre": "Les écritures du monde",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-641.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 641",
+   "texte": "Bonjour ! Ici on écrit de droite à gauche, là un seul dessin fait tout un mot ! C'est parti !",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Les écritures du monde"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "droite",
+     "texte": "De droite à gauche",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Plusieurs façons d'écrire",
+   "texte": "On peut écrire de gauche à droite, de droite à gauche, avec des lettres, des caractères ou des points.",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.96,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Lettres",
+       3.31
+      ],
+      [
+       "Caractères",
+       3.83
+      ],
+      [
+       "Points",
+       4.79
+      ]
+     ],
+     "au": 3.31
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-675.webp",
+    "au": 3.31,
+    "mot": "lettres"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garder les paroles",
+   "texte": "Chaque écriture garde des paroles.",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.11,
+     "mot": "Chaque",
+     "texte": "Chaque écriture compte",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👆",
+     "texte": "Louis Braille"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Louis Braille était un jeune Français aveugle. Il a inventé son écriture alors qu'il était encore adolescent."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.45,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "ا ب ت",
+     "texte": "L'écriture arabe",
+     "fin": 3.74
+    },
+    {
+     "type": "fait",
+     "au": 3.89,
+     "emoji": "⬅️",
+     "texte": "De droite à gauche",
+     "fin": 5.68
+    },
+    {
+     "type": "fait",
+     "au": 5.83,
+     "emoji": "⠃⠗",
+     "texte": "Le braille",
+     "fin": 8.95
+    },
+    {
+     "type": "fait",
+     "au": 9.1,
+     "emoji": "👆",
+     "texte": "Lire avec les doigts"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "C’est l’écriture arabe : les lettres s’attachent, avec des points. Elle se lit de droite à gauche. C’est le braille : ce sont des points, pas des traits. Les points sont en relief : on les lit avec les doigts."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le grec et le russe ont leur propre alphabet.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le braille se lit avec les oreilles.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.36,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-669.webp",
+       "texte": "Plusieurs façons d'écri…",
+       "detail": "Lettres",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-641.webp",
+       "texte": "Garder les paroles",
+       "detail": "Chaque écriture compte",
+       "au": 6.7
+      },
+      {
+       "emoji": "👆",
+       "texte": "Le savais-tu ?",
+       "detail": "Louis Braille",
+       "au": 6.437
+      },
+      {
+       "emoji": "ا ب ت",
+       "texte": "Et aussi",
+       "detail": "L'écriture arabe",
+       "au": 7.688
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On peut écrire de gauche à droite, de droite à gauche, avec des lettres, des caractères ou des points. Chaque écriture garde des paroles."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-641.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

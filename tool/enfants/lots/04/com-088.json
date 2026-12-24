@@ -1,0 +1,68 @@
+{
+ "id": "com-088",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 545,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "Choisir le bon matériau",
+ "badge": "Léo présente son cours",
+ "accroche": "Pourquoi pas des bottes en papier ?",
+ "pages": [
+  {
+   "texte": "Des bottes en papier sous la pluie ? Mauvaise idée ! Chaque objet a besoin du bon matériau.",
+   "dessin": {
+    "type": "question",
+    "texte": "Des bottes en papier ?"
+   }
+  },
+  {
+   "texte": "Pour des pieds au sec, il faut un matériau étanche, qui ne laisse pas passer l'eau : le caoutchouc.",
+   "dessin": {
+    "type": "mot",
+    "mot": "étanche"
+   }
+  },
+  {
+   "texte": "Pour garder une boisson chaude, il faut un isolant, comme le liège. Et pour un pont, de l'acier résistant !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Bottes : caoutchouc étanche",
+     "Gobelet : liège isolant",
+     "Pont : acier résistant"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La laine a un secret : elle garde la chaleur surtout grâce à l'air emprisonné entre ses fibres !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laine",
+     "air emprisonné",
+     "chaleur"
+    ]
+   }
+  },
+  {
+   "texte": "Ma méthode : je pense à ce que l'objet doit supporter, puis je cherche le matériau qui convient.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Quel besoin ?",
+     "Quelle propriété ?",
+     "Quel matériau ?"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Du solide, Léo !"
+ },
+ "carte": 545,
+ "pays": "ml",
+ "relu": true,
+ "date": "2027-03-29"
+}

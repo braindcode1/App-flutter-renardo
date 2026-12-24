@@ -1,0 +1,62 @@
+{
+ "id": "com-125",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 257,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Cube et pyramide",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui suis-je ? J'ai 6 faces, comme un dé !",
+ "pages": [
+  {
+   "texte": "J'ai 6 faces, 12 arêtes et 8 sommets. Je ressemble à un dé. Qui suis-je ? Un cube !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "6 faces",
+     "12 arêtes",
+     "8 sommets"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "J'écoute Riko, puis je touche le bon solide. S'il faut, je touche Riko pour réécouter.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je regarde les formes",
+     "Je touche le solide"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver, je regarde les faces plates, les pointes… et aussi ce qui roule !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les faces plates",
+     "les pointes",
+     "ce qui roule"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez chercher le bon solide !",
+  "titre": "Cube et pyramide",
+  "texte": "J'écoute Riko et je touche le bon solide.",
+  "kit": "solides",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bien vu, Zoé ! Un sans-faute !"
+ },
+ "carte": 257,
+ "pays": "hr",
+ "relu": true,
+ "date": "2027-05-05"
+}

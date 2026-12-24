@@ -1,0 +1,76 @@
+{
+ "id": "com-130",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 581,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Attaquer et défendre",
+ "badge": "Noé présente son cours",
+ "accroche": "Sans ballon, je sers à quoi ?",
+ "pages": [
+  {
+   "texte": "Au jeu de ballon, je me pose toujours une question : qui a le ballon ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui a le ballon ?"
+   }
+  },
+  {
+   "texte": "C'est mon équipe ? J'attaque ! C'est l'autre équipe ? Je défends, sans pousser ni tenir.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'attaque",
+     "lignes": [
+      "avancer",
+      "marquer"
+     ]
+    },
+    "droite": {
+     "titre": "Je défends",
+     "lignes": [
+      "protéger la cible",
+      "reprendre le ballon"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Même sans ballon, j'aide mon équipe : je vais dans un espace libre pour recevoir une passe.",
+   "dessin": {
+    "type": "mot",
+    "mot": "se démarquer"
+   }
+  },
+  {
+   "texte": "Le ballon est perdu ? On ne râle pas : tout le monde défend aussitôt !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ballon perdu !",
+     "Je ne râle pas",
+     "Je défends"
+    ]
+   }
+  },
+  {
+   "texte": "Une bonne équipe se parle : « Je suis libre ! », « Je reviens ! » Et vous, vous dites quoi ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Je suis libre !",
+     "Je reviens !"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel esprit d'équipe, Noé !"
+ },
+ "carte": 581,
+ "pays": "li",
+ "relu": true,
+ "date": "2027-05-10"
+}

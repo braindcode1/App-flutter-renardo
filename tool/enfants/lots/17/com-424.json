@@ -1,0 +1,73 @@
+{
+ "id": "com-424",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 608,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Mon premier rythme écrit",
+ "badge": "Emma présente son cours",
+ "accroche": "Ta, ta, ti-ti, ta : quelle est cette langue ?",
+ "pages": [
+  {
+   "texte": "Ta, ta, ti-ti, ta ! Non, ce n'est pas un code secret : c'est un rythme, et il s'écrit !",
+   "dessin": {
+    "type": "question",
+    "texte": "Ta, ta, ti-ti, ta ?"
+   }
+  },
+  {
+   "texte": "La noire dure un temps, on dit « ta ». Deux croches durent un temps à elles deux : « ti-ti » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une noire",
+     "lignes": [
+      "ta",
+      "un temps"
+     ]
+    },
+    "droite": {
+     "titre": "Deux croches",
+     "lignes": [
+      "ti-ti",
+      "un temps à deux"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Et il y a un signe pour le silence : le soupir. On ne joue pas, mais on compte dans sa tête.",
+   "dessin": {
+    "type": "mot",
+    "mot": "soupir"
+   }
+  },
+  {
+   "texte": "On lit de gauche à droite, comme un texte. Tous ensemble : ta, ta, ti-ti, ta !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "ta",
+     "ta",
+     "ti-ti",
+     "ta"
+    ]
+   }
+  },
+  {
+   "texte": "Et quand la croche est seule, elle porte un petit crochet. C'est de là que vient son nom !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ta, ta, ti-ti, bravo Emma !"
+ },
+ "carte": 608,
+ "pays": "ar",
+ "relu": true,
+ "date": "2028-02-28"
+}

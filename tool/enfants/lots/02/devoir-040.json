@@ -1,0 +1,119 @@
+{
+ "id": "devoir-040",
+ "serie": "devoir",
+ "lecon": 40,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Les capitales",
+ "badge": "Mon devoir : Le monde",
+ "accroche": "Les capitales",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les capitales.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 40,
+    "legende": "Le monde"
+   }
+  },
+  {
+   "texte": "La capitale d'un pays est la ville où se trouvent son gouvernement et son parlement. La capitale de la France est Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 40
+   }
+  },
+  {
+   "texte": "Celle de l'Espagne est Madrid, celle de l'Italie est Rome, celle de l'Allemagne est Berlin, celle de la Belgique est Bruxelles, celle du Royaume-Uni est Londres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Madrid",
+     "Rome",
+     "Berlin",
+     "Bruxelles",
+     "Londres"
+    ]
+   }
+  },
+  {
+   "texte": "La capitale n'est pas toujours la plus grande ville du pays : la capitale de la Suisse est Berne et non Zurich.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "capitale",
+     "Berne"
+    ]
+   }
+  },
+  {
+   "texte": "Celle de l'Australie est Canberra et non Sydney. Celle des États-Unis est Washington et non New York.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Canberra",
+     "Washington"
+    ]
+   }
+  },
+  {
+   "texte": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale. Elle a été inaugurée en 1960.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 40,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "capitale",
+     "Paris",
+     "Madrid",
+     "Rome",
+     "Berlin",
+     "Bruxelles"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 40,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-09"
+}

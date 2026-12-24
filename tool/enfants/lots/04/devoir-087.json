@@ -1,0 +1,144 @@
+{
+ "id": "devoir-087",
+ "serie": "devoir",
+ "lecon": 87,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "What's the time, Mr Wolf ?",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "What's the time, Mr Wolf ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : What's the time, Mr Wolf ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 87,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour demander l'heure : What's the time? ou What time is it? (quelle heure est-il ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 87
+   }
+  },
+  {
+   "texte": "On répond : It's eight o'clock. (il est huit heures).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "It's eight o'clock",
+    "src": 87,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le matin, on écrit a.m. et l'après-midi p.m. : 7 a.m., c'est 7 heures du matin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a.m",
+     "p.m",
+     "7 a.m"
+    ]
+   }
+  },
+  {
+   "texte": "Pour raconter sa journée : I wake up at 7 a.m. (je me réveille à 7 heures), I have breakfast. (je prends mon petit-déjeuner).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a.m",
+     "7 a.m",
+     "I wake up at 7 a.m",
+     "I have breakfast"
+    ]
+   }
+  },
+  {
+   "texte": "I go to school. (je vais à l'école), I eat lunch at noon. (je déjeune à midi).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I go to school",
+     "I eat lunch at noon"
+    ]
+   }
+  },
+  {
+   "texte": "Au jeu What's the time, Mr Wolf?, le loup répond une heure, et à Dinner time! (l'heure du dîner), il court attraper les enfants : Let's run!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "What's the time, Mr Wolf?",
+     "Dinner time!",
+     "Let's run!"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les pays anglophones, on compte souvent les heures de 1 à 12 seulement, avec a.m. pour le matin et p.m. pour l'après-midi.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 87,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "What's the time?",
+     "What time is it?",
+     "It's eight o'clock",
+     "a.m",
+     "p.m",
+     "7 a.m"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 87,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-28"
+}

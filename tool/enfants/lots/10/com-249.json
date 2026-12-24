@@ -1,0 +1,70 @@
+{
+ "id": "com-249",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 22,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "J'imagine un personnage",
+ "badge": "Zoé présente son cours",
+ "accroche": "De quoi mon héros a-t-il peur ?",
+ "pages": [
+  {
+   "texte": "Pour créer un bon personnage, je lui donne un nom, une apparence, un caractère et un rêve.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un nom",
+     "une apparence",
+     "un caractère",
+     "un rêve"
+    ]
+   }
+  },
+  {
+   "texte": "L'IA peut me poser des questions pour m'aider : que mange-t-il ? De quoi a-t-il peur ?",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais c'est moi qui décide de tout, et c'est moi qui le dessine !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'IA",
+     "lignes": [
+      "pose des questions"
+     ]
+    },
+    "droite": {
+     "titre": "Moi",
+     "lignes": [
+      "je décide",
+      "je dessine"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Riko aussi a été imaginé : des lunettes, un sweat vert et de grandes oreilles, pour donner envie d'apprendre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Des lunettes",
+     "Un sweat vert",
+     "De grandes oreilles"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Zoé, j'adore ton personnage !"
+ },
+ "carte": 22,
+ "pays": "uz",
+ "relu": true,
+ "date": "2027-09-06"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "devoir-249",
+ "serie": "devoir",
+ "lecon": 249,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Le vote et la majorité",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Le vote et la majorité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le vote et la majorité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 249,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Quand un groupe doit choisir, il peut voter. Chacun donne son choix, et chaque voix compte autant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 249
+   }
+  },
+  {
+   "texte": "Le vote peut se faire à main levée ou à bulletin secret : on écrit son choix sur un papier que personne ne voit, puis on le glisse dans une urne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "main levée",
+     "bulletin secret",
+     "urne"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on compte les bulletins : c'est le dépouillement. La majorité, c'est le plus grand nombre de voix.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dépouillement",
+     "majorité"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : sur 25 élèves, 14 veulent un jeu de ballon et 11 un jeu de cache-cache : le ballon gagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 249,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui ont perdu acceptent le résultat : c'est la démocratie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "démocratie",
+    "src": 249,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Mais la majorité doit respecter tout le monde. En France, on vote aux élections à partir de 18 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "majorité",
+    "src": 249,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En France, voter est un droit, mais ce n'est pas une obligation : chaque électeur choisit d'aller voter ou non.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 249,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voter",
+     "main levée",
+     "bulletin secret",
+     "urne",
+     "dépouillement",
+     "majorité"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 249,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-06"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "com-404",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 292,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Un algorithme, c'est une recette",
+ "badge": "Malik présente son cours",
+ "accroche": "Et si un gâteau vous apprenait à programmer ?",
+ "pages": [
+  {
+   "texte": "Casser les œufs, ajouter la farine, mélanger, faire cuire : bravo, vous suivez un algorithme !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Casser les œufs",
+     "Ajouter la farine",
+     "Mélanger",
+     "Faire cuire"
+    ]
+   }
+  },
+  {
+   "texte": "Un algorithme, c'est une suite d'instructions précises, dans le bon ordre. Si on change l'ordre, c'est raté !",
+   "dessin": {
+    "type": "mot",
+    "mot": "algorithme"
+   }
+  },
+  {
+   "texte": "On peut y mettre une boucle, pour répéter, ou une condition : s'il pleut, je prends mon parapluie.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Boucle",
+     "lignes": [
+      "répète 3 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Condition",
+     "lignes": [
+      "s'il pleut, alors…"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "L'ordinateur obéit exactement, sans jamais deviner. Il faut donc tout lui dire clairement !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le mot vient d'un savant du IXe siècle : al-Khwârizmî. Son nom est devenu un mot de tous les jours !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "al-Khwârizmî",
+     "algorithme"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ta recette est parfaite, Malik !"
+ },
+ "carte": 292,
+ "pays": "mw",
+ "relu": true,
+ "date": "2028-02-08"
+}

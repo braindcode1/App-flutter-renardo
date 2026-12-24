@@ -1,0 +1,76 @@
+{
+ "id": "com-141",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 109,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Mots de sens proche et expressions",
+ "badge": "Léo présente son cours",
+ "accroche": "Prendre ses jambes à son cou, ça fait mal ?",
+ "pages": [
+  {
+   "texte": "Hier, j'ai pris mes jambes à mon cou ! Rassurez-vous : j'ai juste couru très vite pour m'enfuir.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'imagine",
+     "lignes": [
+      "mes jambes",
+      "autour du cou"
+     ]
+    },
+    "droite": {
+     "titre": "Ça veut dire",
+     "lignes": [
+      "s'enfuir en courant"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "C'est le sens figuré : les mots ne veulent pas dire ce qu'ils disent !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le sens figuré"
+   }
+  },
+  {
+   "texte": "Une peur bleue, c'est une très grande peur. La nuit tombe ? Il commence à faire nuit !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "peur bleue : très grande peur",
+     "la nuit tombe : il fait nuit"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et pour ne pas répéter « voiture », je dis « automobile » ou « véhicule » : ce sont des synonymes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la voiture",
+     "l'automobile",
+     "le véhicule"
+    ]
+   }
+  },
+  {
+   "texte": "Et vous, avez-vous déjà eu une peur bleue ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Une peur bleue : c'était quand ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui parle bien, Léo !"
+ },
+ "carte": 109,
+ "pays": "ws",
+ "relu": true,
+ "date": "2027-05-21"
+}

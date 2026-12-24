@@ -23,10 +23,11 @@ import 'jeux.dart';
 import 'livre.dart';
 import 'presentation.dart';
 import 'quiz.dart';
+import 'personnages.dart';
 
 /// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
-const phraseAccueil = 'Bonjour ! Je suis Renardeau. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.';
+const phraseAccueil = "Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.";
 
 class Accueil extends StatelessWidget {
   const Accueil({super.key, required this.contenu, required this.progres, required this.allerA});
@@ -100,7 +101,7 @@ class Accueil extends StatelessWidget {
                     Expanded(
                       child: Semantics(
                         button: true,
-                        label: 'Renardeau te présente l\'appli',
+                        label: 'Riko te présente l\'appli',
                         child: GestureDetector(
                           key: const Key('renardeau-centre'),
                           onTap: presenter,
@@ -122,6 +123,8 @@ class Accueil extends StatelessWidget {
                   const SizedBox(height: 6),
                   _BulleParole(contenu: contenu, matieres: presentes),
                   const SizedBox(height: 12),
+                  BoutonPersonnage(key: const Key('choisir-perso'), progres: progres),
+                  const SizedBox(height: 10),
                   _BoutonPresentation(onTap: presenter),
                   const SizedBox(height: 12),
                   Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
@@ -245,7 +248,7 @@ class _CarteRevisions extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Les révisions de Renardeau', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: Couleurs.violet)),
+              Text('Les révisions de Riko', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: Couleurs.violet)),
               Text(nombre == 1 ? '1 question à revoir' : '$nombre questions à revoir', style: const TextStyle(fontWeight: FontWeight.w700)),
             ]),
           ),
@@ -294,7 +297,7 @@ class _BulleMatiere extends StatelessWidget {
                       child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
                     ),
                     SizedBox(height: 3),
-                    Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white)),
+                    FittedBox(fit: BoxFit.scaleDown, child: Text(matiere.court, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white))),
                   ]),
                 ),
               ),
@@ -368,7 +371,7 @@ class _BoutonPresentation extends StatelessWidget {
             child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
               Icon(Icons.view_in_ar_rounded, color: Couleurs.encre, size: 28),
               SizedBox(width: 8),
-              Flexible(child: Text('Renardeau te fait la visite en 3D', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: Couleurs.encre))),
+              Flexible(child: Text('Riko te fait la visite en 3D', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: Couleurs.encre))),
             ]),
           ),
         ),

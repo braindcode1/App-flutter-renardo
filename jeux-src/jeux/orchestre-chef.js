@@ -290,7 +290,7 @@ export default {
     });
 
     // ---------- présentation : l'idée de la leçon, puis chaque musicien joue une fois
-    hud.consigne("Écoute Renardeau, le chef d'orchestre.");
+    hud.consigne("Écoute Riko, le chef d'orchestre.");
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);

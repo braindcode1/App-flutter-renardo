@@ -1,0 +1,144 @@
+{
+ "id": "devoir-093",
+ "serie": "devoir",
+ "lecon": 93,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Une recette écossaise : le shortbread",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Une recette écossaise : le shortbread",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Une recette écossaise : le shortbread.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 93,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Le shortbread est un biscuit traditionnel d'Écosse, avec beaucoup de beurre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 93
+   }
+  },
+  {
+   "texte": "Les ingrédients : flour (farine), butter (beurre), sugar (sucre).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flour",
+     "butter",
+     "sugar"
+    ]
+   }
+  },
+  {
+   "texte": "Les ustensiles : a bowl (un saladier), a spoon (une cuillère), an oven (un four).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "a bowl",
+     "a spoon",
+     "an oven"
+    ]
+   }
+  },
+  {
+   "texte": "Une recette donne des ordres : Take a bowl. (prends un saladier), Mix the butter and the sugar. (mélange le beurre et le sucre).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "butter",
+     "sugar",
+     "a bowl",
+     "Take a bowl"
+    ]
+   }
+  },
+  {
+   "texte": "Add the flour. (ajoute la farine), Bake for 20 minutes. (fais cuire 20 minutes).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flour",
+     "Add the flour",
+     "Bake for 20 minutes"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe est au début de la phrase, et on ne dit pas « tu ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 93,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En Écosse, on mange souvent du shortbread pour Noël et pour le Nouvel An.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 93,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "shortbread",
+     "Écosse",
+     "flour",
+     "butter",
+     "sugar",
+     "a bowl"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 93,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-03"
+}

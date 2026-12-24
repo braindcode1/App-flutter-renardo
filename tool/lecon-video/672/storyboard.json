@@ -1,0 +1,295 @@
+{
+ "num": 672,
+ "titre": "Marhaban ! Bonjour en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-672.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 672",
+   "texte": "Bonjour ! Marhaban ! Sens-tu l'odeur de la menthe et du pain chaud ? C'est parti !",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Marhaban ! Bonjour en arabe"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "Marhaban",
+     "texte": "Marhaban ! مرحبا",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour et merci",
+   "texte": "En arabe, bonjour se dit marhaban, et merci se dit choukran.",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.7,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.695,
+     "mot": "marhaban",
+     "texte": "Marhaban (مرحبا) : bonjour",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.155
+    },
+    {
+     "type": "badge",
+     "au": 3.355,
+     "mot": "choukran",
+     "texte": "Choukran (شكرا) : merci",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le son h",
+   "texte": "Le h se souffle, comme pour faire de la buée sur une vitre.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.92,
+     "mot": "buée",
+     "texte": "Comme de la buée sur une vitre",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌐",
+     "texte": "Langue officielle de l'ONU"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'arabe est l'une des six langues officielles de l'ONU."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.25,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.71,
+     "fin": 4.63,
+     "emoji": "👋",
+     "texte": "مَرْحَبًا",
+     "dit": "marhaban",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 4.93,
+     "repete": 6.44,
+     "fin": 9.349,
+     "emoji": "🤝",
+     "texte": "السَّلَامُ عَلَيْكُمْ",
+     "dit": "as-salâmu 'alaykum",
+     "sens": "la paix sur vous"
+    },
+    {
+     "type": "mot",
+     "au": 9.649,
+     "repete": 10.629,
+     "fin": 12.459,
+     "emoji": "🙏",
+     "texte": "شُكْرًا",
+     "dit": "choukran",
+     "sens": "merci"
+    },
+    {
+     "type": "mot",
+     "au": 12.759,
+     "repete": 13.909,
+     "emoji": "🚪",
+     "texte": "مَعَ السَّلَامَة",
+     "dit": "ma'a s-salâma",
+     "sens": "au revoir"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! marhaban. marhaban. as-salâmu 'alaykum. as-salâmu 'alaykum. choukran. choukran. ma'a s-salâma. ma'a s-salâma."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.77,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Choukran veut dire au revoir.",
+     "vrai": false,
+     "reponse": 6.766
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.75,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-672.webp",
+       "texte": "Bonjour et merci",
+       "detail": "Marhaban (مرحبا) : bonj…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-676.webp",
+       "texte": "Le son h",
+       "detail": "Comme de la buée sur un…",
+       "au": 6.18
+      },
+      {
+       "emoji": "🌐",
+       "texte": "Le savais-tu ?",
+       "detail": "Langue officielle de l'…",
+       "au": 6.905
+      },
+      {
+       "emoji": "👋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.247
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En arabe, bonjour se dit marhaban, et merci se dit choukran. Le h se souffle, comme pour faire de la buée sur une vitre."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-672.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "com-294",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 428,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Monaco",
+ "badge": "Je découvre le monde",
+ "accroche": "Des voitures de course dans les rues d'une ville ?",
+ "pages": [
+  {
+   "texte": "Vroum ! À Monaco, des voitures de course roulent dans les rues. C'est un tout petit pays, au bord de la mer.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-mc.webp",
+    "legende": "Monaco"
+   }
+  },
+  {
+   "texte": "Le pays s'appelle Monaco, et sa capitale aussi ! On y parle français et monégasque, et on paie en euros.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-mc.webp",
+    "legende": "Monaco"
+   }
+  },
+  {
+   "texte": "Il n'a qu'un seul voisin : la France ! Et il est minuscule : à peine plus de 2 kilomètres carrés.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Voisins",
+     "lignes": [
+      "1 seul : la France"
+     ]
+    },
+    "droite": {
+     "titre": "Taille",
+     "lignes": [
+      "environ 2 km²"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Son point le plus haut est à 162 mètres. On y monte sans se presser !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "162 m"
+    ]
+   }
+  },
+  {
+   "texte": "Et après l'effort, un barbajuan ! C'est un petit beignet. Qui en veut ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut un petit beignet ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu passes la ligne d'arrivée, Kenji !"
+ },
+ "carte": 428,
+ "pays": "mc",
+ "relu": true,
+ "date": "2027-10-21"
+}

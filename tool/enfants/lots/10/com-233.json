@@ -1,0 +1,65 @@
+{
+ "id": "com-233",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 224,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le dé de l'équipe",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un pont cassé, des amis : qui peut aider ?",
+ "pages": [
+  {
+   "texte": "Un ami est bloqué devant un pont ! Tout seul, c'est impossible. Dans ce jeu, il faut coopérer.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui peut aider notre ami ?"
+   }
+  },
+  {
+   "texte": "Je regarde de quoi on a besoin, puis je choisis l'ami dont la force convient pour poser la planche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un ami a besoin d'aide",
+     "Je choisis qui l'aide",
+     "On pose la planche"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai compris que chacun a sa force, et qu'ensemble, on y arrive ! Et vous, quelle est la vôtre ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tout seul",
+     "lignes": [
+      "c'est difficile"
+     ]
+    },
+    "droite": {
+     "titre": "Ensemble",
+     "lignes": [
+      "on y arrive !"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je construis le pont en équipe !",
+  "titre": "Le dé de l'équipe",
+  "texte": "Quel ami a la bonne force pour aider ?",
+  "kit": "cooperer-pont",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle belle équipe, Zoé !"
+ },
+ "carte": 224,
+ "pays": "ve",
+ "relu": true,
+ "date": "2027-08-21"
+}

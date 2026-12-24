@@ -1,0 +1,72 @@
+{
+ "id": "com-122",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 527,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Paris et les grandes villes de France",
+ "badge": "Jade présente son cours",
+ "accroche": "Quelle ville a environ 2 600 ans ?",
+ "pages": [
+  {
+   "texte": "Plus de deux millions d'habitants ! Paris, la capitale, est la ville la plus peuplée de France.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ensuite viennent Marseille, un grand port, et Lyon, là où le Rhône rencontre la Saône.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1. Paris",
+     "2. Marseille",
+     "3. Lyon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de grandes villes sont près d'un fleuve ou de la mer. C'était pratique pour le commerce !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Près d'un fleuve",
+     "lignes": [
+      "Paris : la Seine",
+      "Toulouse : la Garonne"
+     ]
+    },
+    "droite": {
+     "titre": "Près de la mer",
+     "lignes": [
+      "Marseille",
+      "Nice"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Des marins grecs ont fondé Marseille il y a environ 2 600 ans. Elle s'appelait Massalia !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Massalia"
+   }
+  },
+  {
+   "texte": "Et vous, quelle grande ville de France aimeriez-vous visiter ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle ville veux-tu visiter ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un beau tour de France, Jade !"
+ },
+ "carte": 527,
+ "pays": "pl",
+ "relu": true,
+ "date": "2027-05-02"
+}

@@ -1,0 +1,131 @@
+{
+ "id": "devoir-377",
+ "serie": "devoir",
+ "lecon": 377,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Besoin ou envie ?",
+ "badge": "Mon devoir : L'argent",
+ "accroche": "Besoin ou envie ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Besoin ou envie ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 377,
+    "legende": "L'argent"
+   }
+  },
+  {
+   "texte": "Un besoin, c'est ce qui est nécessaire pour vivre et grandir en bonne santé : manger, boire, avoir un logement, porter des vêtements chauds, se soigner, aller à l'école.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 377
+   }
+  },
+  {
+   "texte": "Une envie, c'est ce qui fait plaisir, mais on peut vivre sans : un nouveau jouet, des bonbons, un jeu vidéo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un nouveau jouet",
+     "des bonbons",
+     "un jeu vidéo"
+    ]
+   }
+  },
+  {
+   "texte": "Les envies ne sont pas interdites ! Mais on s'occupe d'abord des besoins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 377,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il faut bien réfléchir : un manteau chaud est un besoin en hiver, mais un troisième manteau parce qu'il est joli est plutôt une envie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "besoin",
+     "envie"
+    ]
+   }
+  },
+  {
+   "texte": "Avant d'acheter, on peut se poser une question magique : « Est-ce que j'en ai vraiment besoin ? »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "besoin",
+    "src": 377,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Un être humain peut vivre plusieurs semaines sans manger, mais seulement quelques jours sans boire : l'eau est un besoin vital.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 377,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "besoin",
+     "manger",
+     "boire",
+     "logement",
+     "vêtements",
+     "envie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 377,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-12"
+}

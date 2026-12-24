@@ -1,0 +1,72 @@
+{
+ "id": "com-116",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 403,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Ulysse et le Minotaure",
+ "badge": "Nathan présente son cours",
+ "accroche": "Mon héros s'appelle… Personne !",
+ "pages": [
+  {
+   "texte": "Prisonnier du cyclope, Ulysse lui dit : « Je m'appelle Personne. » Quelle drôle d'idée !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ulysse",
+     "le cyclope",
+     "« Personne »"
+    ]
+   }
+  },
+  {
+   "texte": "Le géant crie : « Personne m'attaque ! » Alors, personne ne vient l'aider. Malin, non ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui attaque le géant ? Personne !"
+   }
+  },
+  {
+   "texte": "Attention, le Minotaure, c'est une autre histoire ! C'est Thésée qui l'affronte, dans un labyrinthe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ulysse",
+     "lignes": [
+      "roi d'Ithaque",
+      "face au cyclope"
+     ]
+    },
+    "droite": {
+     "titre": "Thésée",
+     "lignes": [
+      "prince d'Athènes",
+      "face au Minotaure"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour retrouver la sortie, Thésée suit une pelote de fil : c'est un cadeau de la princesse Ariane.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ulysse, lui, met dix ans à rentrer. Depuis, un long voyage plein d'aventures s'appelle une odyssée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "une odyssée"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une vraie odyssée, bravo Nathan !"
+ },
+ "carte": 403,
+ "pays": "sc",
+ "relu": true,
+ "date": "2027-04-26"
+}

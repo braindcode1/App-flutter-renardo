@@ -1,0 +1,119 @@
+{
+ "id": "devoir-135",
+ "serie": "devoir",
+ "lecon": 135,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "La monnaie",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La monnaie",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La monnaie.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 135,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "En France, on paye en euros (€). Il y a des pièces de 1 € et 2 €, et des billets de 5 €, 10 €, 20 €, 50 € et plus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 135
+   }
+  },
+  {
+   "texte": "Un billet de 10 € vaut autant que 10 pièces de 1 €, ou 5 pièces de 2 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pièces",
+     "10 pièces de 1 €"
+    ]
+   }
+  },
+  {
+   "texte": "Pour payer 13 €, on peut donner un billet de 10 € et 3 pièces de 1 €, ou un billet de 10 €, une pièce de 2 € et une pièce de 1 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pièces",
+    "src": 135,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il y a aussi des centimes, plus petits que l'euro.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "centimes",
+    "src": 135,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les pièces en euros ont une face commune et une face différente selon le pays qui les fabrique.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 135,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "euros",
+     "pièces",
+     "billets",
+     "10 pièces de 1 €",
+     "centimes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 135,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-15"
+}

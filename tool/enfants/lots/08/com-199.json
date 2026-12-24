@@ -1,0 +1,64 @@
+{
+ "id": "com-199",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 94,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "J'écris une carte postale",
+ "badge": "Emma présente son cours",
+ "accroche": "Comment écrit-on « cher Léo » en anglais ?",
+ "pages": [
+  {
+   "texte": "« Dear Leo » : c'est comme ça qu'on commence une carte postale en anglais. Ça veut dire « cher Léo ».",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ensuite, je raconte où je suis et le temps qu'il fait : I am in London. It's sunny!",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "I am in London.",
+     "It's sunny.",
+     "I like the parks."
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour finir, j'écris See you soon! Ça veut dire « à bientôt ! » Et je signe avec mon prénom.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Dear Leo,",
+     "I am in London.",
+     "See you soon!",
+     "Emma"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la date, l'anglais a une surprise : the 25th of April, c'est mot à mot « le 25e d'avril » !",
+   "dessin": {
+    "type": "mot",
+    "mot": "the 25th of April"
+   }
+  },
+  {
+   "texte": "Et vous, à qui allez-vous envoyer une carte ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Dear… À qui écris-tu ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "What a nice postcard, Emma!"
+ },
+ "carte": 94,
+ "pays": "ae",
+ "relu": true,
+ "date": "2027-07-18"
+}

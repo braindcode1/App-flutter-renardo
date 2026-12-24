@@ -1,0 +1,154 @@
+{
+ "id": "devoir-205",
+ "serie": "devoir",
+ "lecon": 205,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "La métamorphose du papillon et de la grenouille",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "La métamorphose du papillon et de la grenouille",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La métamorphose du papillon et de la grenouille.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 205,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Certains animaux changent complètement de forme en grandissant : c'est la métamorphose.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 205
+   }
+  },
+  {
+   "texte": "Le papillon pond des œufs sur une feuille. De chaque œuf sort une chenille qui mange beaucoup et grandit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "œufs",
+     "chenille",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "Puis elle s'immobilise et devient une chrysalide. À l'intérieur, son corps se transforme, et un papillon adulte en sort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chrysalide",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "La grenouille pond ses œufs dans l'eau d'une mare.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "œufs",
+     "grenouille"
+    ]
+   }
+  },
+  {
+   "texte": "De chaque œuf sort un têtard : il a une queue et respire dans l'eau avec des branchies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "têtard",
+     "branchies"
+    ]
+   }
+  },
+  {
+   "texte": "Ses pattes arrière poussent, puis ses pattes avant ; sa queue disparaît et il respire avec des poumons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "poumons",
+    "src": 205,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Il est devenu une grenouille, qui vit dans l'eau et sur la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "grenouille",
+    "src": 205,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La chenille mange des feuilles, alors que la plupart des papillons adultes boivent le nectar des fleurs avec leur trompe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 205,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "métamorphose",
+     "œufs",
+     "chenille",
+     "chrysalide",
+     "papillon",
+     "têtard"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 205,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-24"
+}

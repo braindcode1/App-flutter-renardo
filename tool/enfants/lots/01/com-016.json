@@ -1,0 +1,69 @@
+{
+ "id": "com-016",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 273,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les devinettes à emporter",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui a des dents mais ne mord jamais ?",
+ "pages": [
+  {
+   "texte": "J'ai des dents, mais je ne mords pas. Qui suis-je ? Un peigne, bien sûr !",
+   "dessin": {
+    "type": "question",
+    "texte": "Des dents, mais je ne mords pas ?"
+   }
+  },
+  {
+   "texte": "Dans ce jeu, Riko décrit un objet en une phrase. On écoute, puis on touche le bon objet parmi trois.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je réfléchis",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Une autre ? Plus je sèche, plus je suis mouillée. C'est la serviette !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "je sèche",
+     "je suis mouillée",
+     "la serviette"
+    ]
+   }
+  },
+  {
+   "texte": "J'apprends à écouter chaque mot : un seul indice peut tout changer.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Bien écouter",
+     "Chercher l'indice",
+     "Choisir un objet"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Devinez avec moi !",
+  "titre": "Les devinettes à emporter",
+  "texte": "Écoute Riko et trouve l'objet caché.",
+  "kit": "devinette",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu nous as bien fait chercher, Samuel !"
+ },
+ "carte": 273,
+ "pays": "gh",
+ "relu": true,
+ "date": "2027-01-16"
+}

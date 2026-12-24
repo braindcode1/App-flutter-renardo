@@ -1,0 +1,82 @@
+{
+ "id": "com-278",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 481,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "London, New York, Sydney",
+ "badge": "Emma présente son cours",
+ "accroche": "New York n'est pas la capitale des États-Unis ?",
+ "pages": [
+  {
+   "texte": "Hello! On part pour trois grandes villes. Première étape : London, la capitale du Royaume-Uni, avec Big Ben.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "London",
+     "New York",
+     "Sydney"
+    ]
+   }
+  },
+  {
+   "texte": "À New York, il y a plein de gratte-ciel : There are many skyscrapers! Mais la capitale du pays, c'est Washington.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Grande ville",
+     "lignes": [
+      "New York"
+     ]
+    },
+    "droite": {
+     "titre": "Capitale",
+     "lignes": [
+      "Washington"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À Sydney, il y a un opéra célèbre, avec un toit comme des voiles. Et la capitale de l'Australie, c'est Canberra !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "L'astuce : There is, pour une seule chose. There are, pour plusieurs !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "There is",
+     "lignes": [
+      "une seule chose"
+     ]
+    },
+    "droite": {
+     "titre": "There are",
+     "lignes": [
+      "plusieurs choses"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La statue de la Liberté est un cadeau de la France, inauguré à New York en 1886. Quelle ville choisissez-vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "London, New York or Sydney?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "What a trip! Bravo Emma !"
+ },
+ "carte": 481,
+ "pays": "cf",
+ "relu": true,
+ "date": "2027-10-05"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "devoir-207",
+ "serie": "devoir",
+ "lecon": 207,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Le squelette et les muscles",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Le squelette et les muscles",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le squelette et les muscles.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 207,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Ton corps tient debout grâce à ton squelette : un adulte a environ 206 os.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 207
+   }
+  },
+  {
+   "texte": "Certains os protègent des organes : le crâne protège le cerveau, les côtes protègent le cœur et les poumons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "crâne",
+     "côtes"
+    ]
+   }
+  },
+  {
+   "texte": "La colonne vertébrale, faite de petites vertèbres, te permet de te pencher.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "colonne vertébrale",
+    "src": 207,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Deux os se rejoignent à une articulation : le coude, le genou, l'épaule. Mais les os ne bougent pas tout seuls !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le coude",
+     "le genou",
+     "l'épaule"
+    ]
+   }
+  },
+  {
+   "texte": "Ce sont les muscles, attachés aux os par des tendons, qui les tirent en se contractant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "muscles",
+     "tendons",
+     "contractant"
+    ]
+   }
+  },
+  {
+   "texte": "Pour plier le bras, le biceps se contracte et le triceps se relâche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "biceps",
+    "src": 207,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour déplier le bras, c'est l'inverse : le triceps se contracte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 207,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le plus petit os du corps s'appelle l'étrier : il se trouve dans l'oreille et mesure seulement quelques millimètres.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 207,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "squelette",
+     "206 os",
+     "crâne",
+     "côtes",
+     "colonne vertébrale",
+     "articulation"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 207,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-26"
+}

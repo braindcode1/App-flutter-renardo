@@ -1,0 +1,72 @@
+{
+ "id": "com-280",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 22,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Tanzanie",
+ "badge": "Je découvre le monde",
+ "accroche": "« Hakuna matata », ça vient de quelle langue ?",
+ "pages": [
+  {
+   "texte": "Hakuna matata ! C'est du swahili, une langue qu'on parle en Tanzanie, en Afrique.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tz.webp",
+    "legende": "Tanzanie"
+   }
+  },
+  {
+   "texte": "La capitale, c'est Dodoma. On y parle aussi anglais, et on paie en shillings tanzaniens.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-tz.webp",
+    "legende": "Dodoma"
+   }
+  },
+  {
+   "texte": "Le pays est né en 1964, quand le Tanganyika et Zanzibar se sont unis.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "Tanganyika + Zanzibar",
+     "= Tanzanie, en 1964"
+    ]
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Kibo, grimpe à 5 895 mètres ! Et le pays est plus grand que la France.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "1 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Tanzanie",
+     "lignes": [
+      "1,7 fois"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Après la montée, on partage un ugali avec du poisson. Vous chantez avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "On chante « Hakuna matata » ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Hakuna matata, bravo Sofia !"
+ },
+ "carte": 22,
+ "pays": "tz",
+ "relu": true,
+ "date": "2027-10-07"
+}

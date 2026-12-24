@@ -1,0 +1,130 @@
+{
+ "id": "devoir-133",
+ "serie": "devoir",
+ "lecon": 133,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Les figures planes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les figures planes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les figures planes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 133,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Les figures planes sont toutes plates, on les dessine sur une feuille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 133
+   }
+  },
+  {
+   "texte": "Le triangle a 3 côtés. Le carré a 4 côtés de la même longueur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "triangle",
+     "3 côtés",
+     "carré"
+    ]
+   }
+  },
+  {
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts. Le disque est rond, sans côté droit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rectangle",
+     "disque"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tracer un côté bien droit, on utilise la règle et on appuie bien avec les doigts écartés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "règle",
+    "src": 133,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Avec la règle, on vérifie aussi que des points sont alignés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règle",
+     "alignés"
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles construisent leurs alvéoles avec des formes à six côtés : des hexagones !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 133,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "figures planes",
+     "triangle",
+     "3 côtés",
+     "carré",
+     "rectangle",
+     "disque"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 133,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-13"
+}

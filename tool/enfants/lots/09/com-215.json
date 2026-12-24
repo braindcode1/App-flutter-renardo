@@ -1,0 +1,74 @@
+{
+ "id": "com-215",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 576,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "L'objet devient œuvre",
+ "badge": "Inès présente son cours",
+ "accroche": "Une selle de vélo peut-elle devenir un taureau ?",
+ "pages": [
+  {
+   "texte": "Une selle, un guidon, et voilà une tête de taureau ! C'est Pablo Picasso qui a eu cette idée en 1942.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Vélo",
+     "lignes": [
+      "une selle",
+      "un guidon"
+     ]
+    },
+    "droite": {
+     "titre": "Œuvre",
+     "lignes": [
+      "une tête de taureau"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Avant lui, en 1913, Marcel Duchamp avait fixé une roue de vélo sur un tabouret !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1913",
+      "texte": "Duchamp : roue de vélo"
+     },
+     {
+      "date": "1942",
+      "texte": "Picasso : tête de taureau"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Duchamp parle de ready-made, ça veut dire « déjà fait ». L'artiste choisit un objet et nous le montre autrement.",
+   "dessin": {
+    "type": "mot",
+    "mot": "ready-made"
+   }
+  },
+  {
+   "texte": "On peut tous essayer : une fourchette devient une main, un bouton devient un œil. Vous voyez quoi, vous ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Une fourchette → une main",
+     "Un bouton → un œil"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Inès, ton exposé est une œuvre !"
+ },
+ "carte": 576,
+ "pays": "ci",
+ "relu": true,
+ "date": "2027-08-03"
+}

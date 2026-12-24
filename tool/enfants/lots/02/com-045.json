@@ -1,0 +1,77 @@
+{
+ "id": "com-045",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 512,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Le sablier",
+ "badge": "Adam présente son cours",
+ "accroche": "Un objet qui mesure le temps sans donner l'heure ?",
+ "pages": [
+  {
+   "texte": "Il mesure le temps, mais il ne donne pas l'heure. C'est le sablier !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour en fabriquer un : deux petites bouteilles, du sable fin et un carton percé d'un petit trou.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Deux bouteilles bien sèches",
+     "Du sable fin",
+     "Un carton percé",
+     "Du ruban adhésif"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On retourne, et le sable coule. Combien de temps ? On le mesure avec un chronomètre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je retourne",
+     "Le sable coule",
+     "Je mesure"
+    ]
+   }
+  },
+  {
+   "texte": "Trop rapide ? On ajoute du sable ou on fait un trou plus petit. Trop long ? On enlève du sable.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop rapide",
+     "lignes": [
+      "plus de sable",
+      "un trou plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "Trop long",
+     "lignes": [
+      "moins de sable"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Autrefois, les marins emportaient des sabliers sur leurs bateaux. Et vous, que mesureriez-vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que mesurer avec un sablier ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Le temps a filé, Adam !"
+ },
+ "carte": 512,
+ "pays": "tv",
+ "relu": true,
+ "date": "2027-02-14"
+}

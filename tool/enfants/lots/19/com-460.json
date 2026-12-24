@@ -1,0 +1,80 @@
+{
+ "id": "com-460",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 611,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Musiques du monde",
+ "badge": "Emma présente son cours",
+ "accroche": "Un instrument né d'un bidon de pétrole ? Oui !",
+ "pages": [
+  {
+   "texte": "Aux îles de Trinité-et-Tobago, on a transformé des bidons en instruments : c'est le steel drum !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un bidon en métal",
+     "On le martèle",
+     "Il fait des notes !"
+    ]
+   }
+  },
+  {
+   "texte": "Partout, on fabrique de la musique avec ce qu'on a autour de soi : du bois, des peaux, du métal…",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En Afrique de l'Ouest, la kora a 21 cordes, et le djembé se frappe à mains nues.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La kora",
+     "lignes": [
+      "21 cordes"
+     ]
+    },
+    "droite": {
+     "titre": "Le djembé",
+     "lignes": [
+      "un tambour"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "On voyage encore ? Le sitar en Inde, le koto au Japon, la flûte de Pan dans les Andes !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Inde : le sitar",
+     "Japon : le koto",
+     "Andes : la flûte de Pan",
+     "Bretagne : la cornemuse"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de ces musiques s'apprennent à l'oreille : on écoute, on imite, puis on transmet.",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "On écoute",
+     "On imite",
+     "On transmet"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel tour du monde, Emma !"
+ },
+ "carte": 611,
+ "pays": "hu",
+ "relu": true,
+ "date": "2028-04-04"
+}

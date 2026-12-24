@@ -1,0 +1,79 @@
+{
+ "id": "com-450",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 175,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le phare de l'attention",
+ "badge": "Mon jeu préféré",
+ "accroche": "Sauriez-vous rester concentrés quand tout bouge ?",
+ "pages": [
+  {
+   "texte": "Chut… ce jeu demande toute mon attention ! Des choses passent, et je ne dois pas tout toucher.",
+   "dessin": {
+    "type": "question",
+    "texte": "Allez-vous rester concentrés ?"
+   }
+  },
+  {
+   "texte": "Je touche seulement ce que Riko demande, et je laisse passer tout le reste.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ce qu'il demande",
+     "lignes": [
+      "je touche !"
+     ]
+    },
+    "droite": {
+     "titre": "Tout le reste",
+     "lignes": [
+      "je laisse passer"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et là, surprise : à mi-partie, la consigne change ! Il faut bien écouter jusqu'au bout.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je touche",
+     "Ça change !",
+     "Je m'adapte"
+    ]
+   }
+  },
+  {
+   "texte": "Ça m'aide aussi pour les devoirs : je range ma table, je coupe les bruits et je respire.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Je range ma table",
+     "Je coupe les bruits",
+     "Je fais une seule chose",
+     "Je respire"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Prêts ? On se concentre !",
+  "titre": "Le phare de l'attention",
+  "texte": "Touchez seulement ce que Riko demande",
+  "kit": "phare-attention",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Une attention en or, Lucía !"
+ },
+ "carte": 175,
+ "pays": "fi",
+ "relu": true,
+ "date": "2028-03-25"
+}

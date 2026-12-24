@@ -1,0 +1,71 @@
+{
+ "id": "com-005",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 540,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "Pourquoi le jour et la nuit ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "Où va le Soleil quand il fait nuit ?",
+ "pages": [
+  {
+   "texte": "Une lampe, une balle, et voilà : j'ai le Soleil et la Terre dans ma chambre !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La lampe",
+     "lignes": [
+      "joue le Soleil"
+     ]
+    },
+    "droite": {
+     "titre": "La balle",
+     "lignes": [
+      "joue la Terre"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Je colle une gommette sur la balle : c'est ma ville. La lampe éclaire seulement une moitié de la balle.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je fais tourner la balle. La gommette entre dans la lumière, puis elle passe dans l'ombre : c'est la nuit !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Lever",
+     "Midi",
+     "Coucher",
+     "Nuit"
+    ]
+   }
+  },
+  {
+   "texte": "Le Soleil ne s'éteint donc jamais : c'est la Terre qui tourne sur elle-même.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la Terre tourne"
+   }
+  },
+  {
+   "texte": "Sur l'équateur, le sol file à plus de 1 600 kilomètres à l'heure ! Et vous, vous sentez quelque chose ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Pourquoi on ne sent rien ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Lumineux, Zoé !"
+ },
+ "carte": 540,
+ "pays": "se",
+ "relu": true,
+ "date": "2027-01-05"
+}

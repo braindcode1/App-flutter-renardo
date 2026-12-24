@@ -1,0 +1,82 @@
+{
+ "id": "com-401",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 594,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les dominos romains",
+ "badge": "Mon jeu préféré",
+ "accroche": "Écrire 19 avec des lettres ? Facile !",
+ "pages": [
+  {
+   "texte": "Riko me donne un siècle, et je dois l'écrire comme les Romains, avec des blocs : I, V et X !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I",
+     "V",
+     "X"
+    ]
+   }
+  },
+  {
+   "texte": "Le I vaut 1, le V vaut 5 et le X vaut 10. Je pose mes blocs dans l'ordre, puis je touche Valider.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "I = 1",
+     "V = 5",
+     "X = 10"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention au piège : VI, c'est 6, mais IV, c'est 4 ! L'ordre des blocs change tout.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "VI",
+     "lignes": [
+      "5 + 1 = 6"
+     ]
+    },
+    "droite": {
+     "titre": "IV",
+     "lignes": [
+      "5 - 1 = 4"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mon préféré, c'est 19 : un X pour 10, puis IX pour 9. Ça donne XIX !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "X = 10",
+     "IX = 9",
+     "10 + 9 = 19",
+     "XIX = 19"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À vous de poser les blocs !",
+  "titre": "Les dominos romains",
+  "texte": "Écrivez le siècle en chiffres romains",
+  "kit": "colonnes-romaines",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bravo Zoé, un vrai cerveau romain !"
+ },
+ "carte": 594,
+ "pays": "ht",
+ "relu": true,
+ "date": "2028-02-05"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-324",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 525,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "J'appelle les secours",
+ "badge": "Mon jeu préféré",
+ "accroche": "Mamie ne se sent pas bien. Je fais quoi ?",
+ "pages": [
+  {
+   "texte": "Imaginez : au parc, Mamie ne se sent pas bien. Dans ce jeu, j'apprends à appeler les secours.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est le bon réflexe ?"
+   }
+  },
+  {
+   "texte": "À chaque étape, je choisis le bon geste. Je me mets à l'abri, puis j'appelle le 112.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je me mets à l'abri",
+     "J'appelle le 112",
+     "J'écoute les conseils"
+    ]
+   }
+  },
+  {
+   "texte": "Au téléphone, je dis qui je suis, où je suis et ce qui se passe. Et je ne raccroche pas le premier !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "qui je suis",
+     "où je suis",
+     "ce qui se passe"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je m'entraîne à aider !",
+  "titre": "J'appelle les secours",
+  "texte": "Choisis le bon réflexe à chaque étape.",
+  "kit": "appel-112",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel sang-froid, Lucía !"
+ },
+ "carte": 525,
+ "pays": "hn",
+ "relu": true,
+ "date": "2027-11-20"
+}

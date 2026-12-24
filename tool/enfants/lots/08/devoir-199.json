@@ -1,0 +1,131 @@
+{
+ "id": "devoir-199",
+ "serie": "devoir",
+ "lecon": 199,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Les besoins d'une plante",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Les besoins d'une plante",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les besoins d'une plante.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 199,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Une plante est vivante : elle a des besoins. Elle a besoin d'eau : ses racines la puisent dans la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 199
+   }
+  },
+  {
+   "texte": "Sans eau, elle se fane. Elle a besoin de lumière : grâce à elle, ses feuilles fabriquent sa nourriture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "lumière",
+     "feuilles"
+    ]
+   }
+  },
+  {
+   "texte": "Enfermée dans un placard, elle jaunit et pousse mal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 199,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Elle a aussi besoin d'air et d'une température adaptée : le gel abîme beaucoup de plantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "température"
+    ]
+   }
+  },
+  {
+   "texte": "Pour le vérifier, on fait une expérience : on prend deux plantes pareilles, on arrose l'une et pas l'autre, puis on compare au bout d'une semaine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "expérience",
+    "src": 199,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Une plante posée près d'une fenêtre se penche peu à peu vers la lumière.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 199,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "besoins",
+     "eau",
+     "racines",
+     "lumière",
+     "feuilles",
+     "air"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 199,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-18"
+}

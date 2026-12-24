@@ -1,0 +1,145 @@
+{
+ "id": "devoir-254",
+ "serie": "devoir",
+ "lecon": 254,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Les gestes qui sauvent et le 112",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Les gestes qui sauvent et le 112",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les gestes qui sauvent et le 112.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 254,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Face à un accident, retiens trois mots : protéger, alerter, secourir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 254
+   }
+  },
+  {
+   "texte": "D'abord, je protège la victime d'un nouveau danger, sans me mettre moi-même en danger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 254,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, j'alerte un adulte ou j'appelle les secours. Le 112 est le numéro d'urgence européen : il est gratuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "alerte",
+     "112",
+     "gratuit",
+     "secours"
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux aussi appeler le 15 (Samu), le 17 (police ou gendarmerie) ou le 18 (pompiers).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15",
+     "17",
+     "18"
+    ]
+   }
+  },
+  {
+   "texte": "Au téléphone, je dis qui je suis, où je suis et ce qui s'est passé. Je ne raccroche que lorsqu'on me le dit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 254,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, je secours : je ne déplace pas la victime, je lui parle, je la couvre pour qu'elle n'ait pas froid et j'attends les secours avec elle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "secours",
+    "src": 254,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 fonctionne dans tous les pays de l'Union européenne, et l'appel est gratuit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 254,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "protéger",
+     "alerter",
+     "secourir",
+     "alerte",
+     "112",
+     "gratuit"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 254,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-11"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "com-314",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 355,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La métamorphose",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment une chenille apprend-elle à voler ?",
+ "pages": [
+  {
+   "texte": "Mon jeu raconte une transformation incroyable : la chenille qui devient papillon !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "une chenille"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "un papillon"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Je touche les étapes dans le bon ordre. Mais attention, un intrus se cache parmi elles !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui est l'intrus ?"
+   }
+  },
+  {
+   "texte": "J'ai retenu que tout recommence : le papillon pond des œufs, et une chenille sort.",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "œuf",
+     "chenille",
+     "chrysalide",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "Après le papillon, c'est le tour de la grenouille. Vous connaissez ses étapes ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "papillon",
+     "grenouille"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je remets sa vie dans l'ordre !",
+  "titre": "La métamorphose",
+  "texte": "Touche les étapes, et gare à l'intrus !",
+  "kit": "metamorphose",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Exposé qui s'envole, Zoé !"
+ },
+ "carte": 355,
+ "pays": "ki",
+ "relu": true,
+ "date": "2027-11-10"
+}

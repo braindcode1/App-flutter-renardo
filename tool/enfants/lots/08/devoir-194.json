@@ -1,0 +1,131 @@
+{
+ "id": "devoir-194",
+ "serie": "devoir",
+ "lecon": 194,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "El cuerpo : les parties du corps",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "El cuerpo : les parties du corps",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : El cuerpo : les parties du corps.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 194,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Le corps se dit el cuerpo (el kouèr-po). En haut, il y a la cabeza (la ca-bé-ssa), la tête.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 194
+   }
+  },
+  {
+   "texte": "Sur le visage : los ojos (los o-khoss), les yeux, la nariz (la na-riss), le nez, la boca (la bo-ca), la bouche, et las orejas (las o-ré-khass), les oreilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "los ojos",
+     "la nariz",
+     "la boca",
+     "las orejas"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite : el brazo (el bra-sso), le bras, la mano (la ma-no), la main, la pierna (la pièr-na), la jambe, et el pie (el pié), le pied.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el brazo",
+     "la mano",
+     "la pierna",
+     "el pie"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire où tu as mal : Me duele la cabeza (mé doué-lé la ca-bé-ssa), « j'ai mal à la tête ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la cabeza",
+     "Me duele la cabeza"
+    ]
+   }
+  },
+  {
+   "texte": "Joue à Simón dice (si-monn di-ssé), le « Jacques a dit » espagnol : « Simón dice : tócate la nariz » (to-ca-té la na-riss), « touche ton nez ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la nariz",
+     "Simón dice"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, la mano, la main, est un mot féminin, même s'il se termine par -o.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 194,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "el cuerpo",
+     "la cabeza",
+     "los ojos",
+     "la nariz",
+     "la boca",
+     "las orejas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 194,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-13"
+}

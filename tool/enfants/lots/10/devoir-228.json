@@ -1,0 +1,154 @@
+{
+ "id": "devoir-228",
+ "serie": "devoir",
+ "lecon": 228,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "0 °C et 100 °C : glace et ébullition",
+ "badge": "Mon devoir : La matière",
+ "accroche": "0 °C et 100 °C : glace et ébullition",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : 0 °C et 100 °C : glace et ébullition.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 228,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "L'eau existe sous trois états : solide (la glace), liquide (l'eau du robinet) et gazeux (la vapeur d'eau, invisible).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 228
+   }
+  },
+  {
+   "texte": "Quand on refroidit de l'eau, elle devient de la glace à 0 °C : c'est la solidification.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "0 °C",
+     "solidification"
+    ]
+   }
+  },
+  {
+   "texte": "Quand la glace se réchauffe, elle fond à 0 °C : c'est la fusion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "0 °C",
+     "fusion"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on chauffe de l'eau dans la cuisine, elle se met à bouillir à 100 °C : c'est l'ébullition.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "100 °C",
+     "ébullition"
+    ]
+   }
+  },
+  {
+   "texte": "De grosses bulles de vapeur se forment.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 228,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pendant un changement d'état, la température ne bouge pas : un verre d'eau avec des glaçons reste à environ 0 °C tant qu'il reste de la glace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "0 °C",
+    "src": 228,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Autre surprise : la glace prend plus de place que l'eau liquide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "liquide",
+    "src": 228,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En haut du mont Blanc, l'air est moins pesant : l'eau y bout vers 85 °C au lieu de 100 °C.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 228,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "états",
+     "solide",
+     "liquide",
+     "gazeux",
+     "0 °C",
+     "solidification"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 228,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-16"
+}

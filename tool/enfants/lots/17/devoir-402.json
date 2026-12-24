@@ -1,0 +1,152 @@
+{
+ "id": "devoir-402",
+ "serie": "devoir",
+ "lecon": 402,
+ "matiere": "contes",
+ "eleve": "malik",
+ "titre": "Les dieux grecs",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les dieux grecs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les dieux grecs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 402,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Un mythe est un très vieux récit inventé pour expliquer le monde : la foudre, la mer, les saisons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 402
+   }
+  },
+  {
+   "texte": "Les Grecs de l'Antiquité racontaient que des dieux vivaient sur le mont Olympe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Grecs de l'Antiquité",
+     "mont Olympe"
+    ]
+   }
+  },
+  {
+   "texte": "Zeus est le roi des dieux : il lance la foudre. Sa femme Héra protège le mariage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Zeus",
+     "Héra"
+    ]
+   }
+  },
+  {
+   "texte": "Son frère Poséidon règne sur la mer avec son trident, et son autre frère Hadès règne sur le monde souterrain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Poséidon",
+     "Hadès"
+    ]
+   }
+  },
+  {
+   "texte": "Athéna, déesse de la sagesse, a pour animal la chouette. Hermès, le messager des dieux, porte des sandales ailées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Athéna",
+     "Hermès"
+    ]
+   }
+  },
+  {
+   "texte": "Ces dieux ressemblent aux humains : ils se fâchent, ils sont jaloux, ils aiment.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 402,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Mais ils sont immortels : ils ne meurent jamais.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "immortels",
+    "src": 402,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les Romains ont donné d'autres noms aux dieux grecs : Zeus s'appelait Jupiter, et la plus grande planète du système solaire porte ce nom.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 402,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mythe",
+     "Grecs de l'Antiquité",
+     "mont Olympe",
+     "Zeus",
+     "Héra",
+     "Poséidon"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 402,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-06"
+}

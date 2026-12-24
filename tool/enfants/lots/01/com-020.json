@@ -1,0 +1,70 @@
+{
+ "id": "com-020",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 341,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le dé qui bouge",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un champignon sur la route : tu fais quoi ?",
+ "pages": [
+  {
+   "texte": "Riko court sur le chemin, et des champignons lui barrent la route !",
+   "dessin": {
+    "type": "question",
+    "texte": "Comment passer par-dessus ?"
+   }
+  },
+  {
+   "texte": "J'appuie sur le gros bouton : hop, il saute par-dessus ! Et en l'air, il attrape des étoiles.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "J'appuie",
+     "Riko saute",
+     "Étoile attrapée !"
+    ]
+   }
+  },
+  {
+   "texte": "Après, on peut bouger pour de vrai : on fait la grenouille, on saute sur un pied, puis on fait la statue !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Faire la grenouille",
+     "Sauter sur un pied",
+     "Faire la statue"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce jeu m'apprend à appuyer juste au bon moment. Ni trop tôt, ni trop tard !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trop tôt",
+     "au bon moment",
+     "trop tard"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Prêts à sauter ?",
+  "titre": "Le dé qui bouge",
+  "texte": "Saute les champignons, attrape les étoiles !",
+  "kit": "saut",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as une énergie folle, Zoé !"
+ },
+ "carte": 341,
+ "pays": "ci",
+ "relu": true,
+ "date": "2027-01-20"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "com-110",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 373,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Les produits à ne pas toucher",
+ "badge": "Inès présente son cours",
+ "accroche": "Ça ressemble à du jus, mais… stop, danger !",
+ "pages": [
+  {
+   "texte": "À la maison, certains produits sont dangereux : la lessive, l'eau de Javel et même les médicaments.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "l'eau de Javel",
+     "la lessive",
+     "le déboucheur d'évier",
+     "les médicaments"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ils peuvent ressembler à du jus ou à des bonbons, mais ils peuvent rendre très malade.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "du jus",
+      "des bonbons"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "un produit dangereux"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour nous prévenir, il y a un dessin noir dans un losange au bord rouge.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Danger !"
+   }
+  },
+  {
+   "texte": "Ma règle : je ne touche pas, je ne sens pas, je ne goûte pas. Et je demande à un adulte !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ne pas toucher",
+     "ne pas sentir",
+     "ne pas goûter"
+    ]
+   }
+  },
+  {
+   "texte": "En France, des médecins répondent au téléphone jour et nuit : ce sont les centres antipoison.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre antipoison",
+     "jour et nuit"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Inès, on fera attention !"
+ },
+ "carte": 373,
+ "pays": "sg",
+ "relu": true,
+ "date": "2027-04-20"
+}

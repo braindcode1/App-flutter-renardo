@@ -1,0 +1,68 @@
+{
+ "id": "com-310",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 287,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le petit jardinier",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ma plante a un problème. Vous m'aidez ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, je m'occupe d'une plante. Mon but : l'aider à bien grandir !",
+   "dessin": {
+    "type": "question",
+    "texte": "De quoi a-t-elle besoin ?"
+   }
+  },
+  {
+   "texte": "Je la regarde bien et je lis l'indice. Puis je touche ce qui lui manque.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "lumière",
+     "chaleur",
+     "engrais"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai appris ce qu'elle aime, et ce qu'elle déteste : le noir complet, le gel et même trop d'eau !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Elle aime",
+     "lignes": [
+      "la lumière",
+      "la bonne terre"
+     ]
+    },
+    "droite": {
+     "titre": "Elle n'aime pas",
+     "lignes": [
+      "le gel",
+      "trop d'eau"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je sauve ma plante !",
+  "titre": "Le petit jardinier",
+  "texte": "Trouve ce qui manque à la plante.",
+  "kit": "jardinier-plante",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ton exposé est en fleurs, Samuel !"
+ },
+ "carte": 287,
+ "pays": "lu",
+ "relu": true,
+ "date": "2027-11-06"
+}

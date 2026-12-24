@@ -1,0 +1,159 @@
+{
+ "id": "devoir-453",
+ "serie": "devoir",
+ "lecon": 453,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les motifs qui grandissent",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les motifs qui grandissent",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les motifs qui grandissent.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 453,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Voici une étoile à 5 branches faite avec des bâtonnets. À l'étape 1, chaque branche a 1 bâtonnet : il y en a 5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 453
+   }
+  },
+  {
+   "texte": "À l'étape 2, chaque branche en a 2 : 5 × 2 = 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 2 = 10"
+    ]
+   }
+  },
+  {
+   "texte": "À l'étape 3 : 5 × 3 = 15. La règle : le nombre de bâtonnets, c'est 5 fois le numéro de l'étape.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 3 = 15"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux donc prévoir l'étape 20 sans dessiner : 5 × 20 = 100 ! Autre motif : des carrés collés en ligne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 × 20 = 100"
+    ]
+   }
+  },
+  {
+   "texte": "Un carré demande 4 bâtonnets, deux carrés 7, trois carrés 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 453,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On ajoute 3 à chaque fois, car un côté est déjà posé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 453,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour 10 carrés, je compte 1 bâtonnet de départ, puis 3 par carré : 1 + 10 × 3 = 31.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 + 10 × 3 = 31"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver une règle, je cherche ce qui change et ce qui ne change pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règle",
+     "change",
+     "ne change pas"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de frises et de carrelages suivent une règle : quand on connaît le motif, on peut continuer aussi loin qu'on veut.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 453,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "5 branches",
+     "règle",
+     "sans dessiner",
+     "31",
+     "change",
+     "ne change pas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 453,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-28"
+}

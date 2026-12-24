@@ -1,0 +1,152 @@
+{
+ "id": "devoir-284",
+ "serie": "devoir",
+ "lecon": 284,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "L'interrupteur",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "L'interrupteur",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'interrupteur.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 284,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Un interrupteur sert à ouvrir ou à fermer un circuit sans débrancher les fils.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 284
+   }
+  },
+  {
+   "texte": "On le place dans la boucle, entre la pile et l'ampoule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 284,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'interrupteur est fermé, le chemin est complet : l'ampoule s'allume.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "interrupteur",
+     "fermé",
+     "allume"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il est ouvert, le chemin est coupé : l'ampoule s'éteint. Attention, c'est le contraire d'une porte !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ouvert",
+     "éteint"
+    ]
+   }
+  },
+  {
+   "texte": "Une porte ouverte laisse passer, mais un interrupteur ouvert bloque l'électricité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "interrupteur",
+     "ouvert"
+    ]
+   }
+  },
+  {
+   "texte": "On trouve des interrupteurs partout : sur la lampe de chevet, la lampe de poche ou les jouets électriques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 284,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On peut même en fabriquer un avec un carton, deux attaches parisiennes et un trombone.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 284,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une lampe de poche est un vrai circuit électrique : elle contient des piles, une ampoule et un interrupteur, reliés par des pièces en métal.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 284,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "interrupteur",
+     "fermé",
+     "allume",
+     "ouvert",
+     "éteint"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 284,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-11"
+}

@@ -1,0 +1,133 @@
+{
+ "id": "devoir-398",
+ "serie": "devoir",
+ "lecon": 398,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les contes de Perrault",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les contes de Perrault",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Nathan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les contes de Perrault.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 398,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Charles Perrault est un écrivain français qui a vécu il y a plus de trois cents ans. En 1697, il publie un livre de contes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 398
+   }
+  },
+  {
+   "texte": "Ces histoires existaient déjà : on se les racontait à voix haute. Perrault les a écrites avec ses mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 398,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans son livre, on trouve Le Petit Chaperon rouge, Cendrillon et sa pantoufle de verre, Le Petit Poucet, le plus petit de sept frères.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le Petit Chaperon rouge",
+     "Cendrillon",
+     "Le Petit Poucet"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a aussi Le Chat botté, un chat très malin qui aide son maître grâce à ses ruses.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le Chat botté",
+    "src": 398,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "À la fin de chaque conte, Perrault ajoute une moralité : une petite leçon, écrite en vers, pour faire réfléchir le lecteur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "moralité",
+    "src": 398,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le livre de Perrault s'appelait « Histoires ou contes du temps passé », mais on l'appelle aussi « Contes de ma mère l'Oye ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 398,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Charles Perrault",
+     "trois cents ans",
+     "contes",
+     "Le Petit Chaperon rouge",
+     "Cendrillon",
+     "Le Petit Poucet"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 398,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-02"
+}

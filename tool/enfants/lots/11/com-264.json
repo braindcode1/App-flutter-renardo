@@ -1,0 +1,76 @@
+{
+ "id": "com-264",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 334,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les fossiles racontent le passé",
+ "badge": "Lina présente son cours",
+ "accroche": "Des animaux marins près du sommet de l'Everest ?",
+ "pages": [
+  {
+   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest ! Ces roches viennent du fond d'une ancienne mer.",
+   "dessin": {
+    "type": "question",
+    "texte": "La mer, tout là-haut ?"
+   }
+  },
+  {
+   "texte": "Un fossile, c'est un reste ou une trace d'un être vivant très ancien, gardé dans la roche.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Une coquille",
+     "Un os ou une dent",
+     "L'empreinte d'un pas"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'animal est vite recouvert de boue ou de sable. Les parties dures restent, et tout devient roche en des millions d'années.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'animal meurt",
+     "La boue le recouvre",
+     "La boue devient roche",
+     "Voilà un fossile !"
+    ]
+   }
+  },
+  {
+   "texte": "En général, plus la couche de roche est profonde, plus elle est ancienne.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En haut",
+     "lignes": [
+      "plus récent"
+     ]
+    },
+    "droite": {
+     "titre": "En bas",
+     "lignes": [
+      "plus ancien"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les grands dinosaures ont disparu il y a environ 66 millions d'années. C'est le paléontologue qui raconte leur histoire !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une belle trouvaille, Lina !"
+ },
+ "carte": 334,
+ "pays": "gm",
+ "relu": true,
+ "date": "2027-09-21"
+}

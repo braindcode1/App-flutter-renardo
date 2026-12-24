@@ -1,0 +1,72 @@
+{
+ "id": "com-099",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 7,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La bonne question",
+ "badge": "Zoé présente son cours",
+ "accroche": "Pourquoi l'I.A. répond-elle parfois à côté ?",
+ "pages": [
+  {
+   "texte": "Quand j'écris à une I.A., je lui donne une consigne. Plus elle est précise, meilleure est la réponse !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "« Parle-moi des animaux », c'est trop vague. Quels animaux ? Et combien ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop vague",
+     "lignes": [
+      "Parle-moi des animaux"
+     ]
+    },
+    "droite": {
+     "titre": "Précis",
+     "lignes": [
+      "3 animaux de la neige",
+      "et où ils vivent"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mon secret tient en trois questions : quoi, combien et pour qui.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Quoi ?",
+     "Combien ?",
+     "Pour qui ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les grands appellent cette consigne un prompt. En anglais, ça veut dire « inciter, pousser à ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "prompt"
+   }
+  },
+  {
+   "texte": "Alors, quelle question précise allez-vous poser la prochaine fois ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quoi, combien, pour qui ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Excellente question, Zoé !"
+ },
+ "carte": 7,
+ "pays": "bw",
+ "relu": true,
+ "date": "2027-04-09"
+}

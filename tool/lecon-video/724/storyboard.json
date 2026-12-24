@@ -1,0 +1,314 @@
+{
+ "num": 724,
+ "titre": "Halloween, Toussaint, Jour des morts",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-724.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 724",
+   "texte": "Bonjour ! Une citrouille qui sourit, un bouquet, une photo : trois fêtes, un même moment. C'est parti !",
+   "image": "assets/images/cultures/cours-724.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Halloween, Toussaint, Jour des morts"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Citrouille",
+       2.85
+      ],
+      [
+       "Bouquet",
+       2.97
+      ],
+      [
+       "Photo",
+       3.48
+      ]
+     ],
+     "au": 2.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois fêtes",
+   "texte": "Halloween joue avec la peur, la Toussaint fleurit les tombes, le Mexique fête ses morts.",
+   "image": "assets/images/cultures/cours-724.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 2.82,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.125,
+     "mot": "Halloween",
+     "texte": "Halloween : jouer avec la peur",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.685
+    },
+    {
+     "type": "badge",
+     "au": 1.885,
+     "mot": "Toussaint",
+     "texte": "Toussaint : fleurir les tombes",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.365
+    },
+    {
+     "type": "badge",
+     "au": 3.565,
+     "mot": "Mexique",
+     "texte": "Mexique : fêter ses morts",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Se souvenir",
+   "texte": "Chacun se souvient à sa façon.",
+   "image": "assets/images/cultures/cours-724.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.34,
+     "mot": "façon",
+     "texte": "Chacun à sa façon",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🎃",
+     "texte": "Des navets creusés !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Les premières lanternes d'Halloween n'étaient pas des citrouilles, mais des navets creusés !"
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 9.79,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "jour:31 octobre",
+     "texte": "31 octobre",
+     "fin": 3.35
+    },
+    {
+     "type": "fait",
+     "au": 3.5,
+     "emoji": "💀",
+     "texte": "El Día de Muertos",
+     "image": "assets/images/espagnol/cours-193.webp",
+     "fin": 9.13
+    },
+    {
+     "type": "fait",
+     "au": 9.28,
+     "emoji": "🕯️",
+     "texte": "La ofrenda",
+     "image": "assets/images/espagnol/cours-193.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Halloween, c’est le 31 octobre, le dernier jour du mois. Au Mexique, el Día de Muertos, le jour des Morts, se fête le 1er et le 2 novembre. Elles décorent un autel, la ofrenda, avec des bougies, des photos et des fleurs orange, les cempasúchil."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le Jour des morts est une fête japonaise.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "En France, on fleurit les tombes autour du 1er novembre.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.96,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-724.webp",
+       "texte": "Trois fêtes",
+       "detail": "Halloween : jouer avec…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-724.webp",
+       "texte": "Se souvenir",
+       "detail": "Chacun à sa façon",
+       "au": 6.44
+      },
+      {
+       "emoji": "🎃",
+       "texte": "Le savais-tu ?",
+       "detail": "Des navets creusés !",
+       "au": 5.954
+      },
+      {
+       "emoji": "jour:31 octobre",
+       "texte": "Et aussi",
+       "detail": "31 octobre",
+       "au": 7.112
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Halloween joue avec la peur, la Toussaint fleurit les tombes, le Mexique fête ses morts. Chacun se souvient à sa façon."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-724.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

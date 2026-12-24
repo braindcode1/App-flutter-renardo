@@ -1,0 +1,64 @@
+{
+ "id": "com-040",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 397,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Comment un conte est-il construit ?",
+ "badge": "Nathan présente son cours",
+ "accroche": "Quel est le secret d'un bon conte ?",
+ "pages": [
+  {
+   "texte": "Il était une fois une petite poule qui vivait près d'un moulin. Le début présente le héros et le lieu.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Un jour, le moulin s'arrête : voilà le problème ! Alors, la poule part chercher de l'aide.",
+   "dessin": {
+    "type": "mot",
+    "mot": "un problème"
+   }
+  },
+  {
+   "texte": "Le castor enlève les branches qui bouchaient la rivière. Et depuis, le moulin tourne chaque matin !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Début",
+     "Problème",
+     "Aventures",
+     "Fin"
+    ]
+   }
+  },
+  {
+   "texte": "Pour suivre l'histoire, il y a des petits mots magiques : un jour, alors, soudain, enfin.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un jour",
+     "alors",
+     "soudain",
+     "enfin"
+    ]
+   }
+  },
+  {
+   "texte": "Avant les livres, les grands-parents racontaient les contes à voix haute. Qui m'en raconte un ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui connaît un conte ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Il était une fois… un bel exposé, Nathan !"
+ },
+ "carte": 397,
+ "pays": "jp",
+ "relu": true,
+ "date": "2027-02-09"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "com-120",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 514,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Distance et durée d'un déplacement",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Pourquoi chronométrer trois fois la même voiture ?",
+ "pages": [
+  {
+   "texte": "Une petite voiture descend une planche. Pour décrire son trajet, il me faut deux mesures.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La distance, c'est la longueur du chemin. La durée, c'est le temps entre le départ et l'arrêt.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La distance",
+     "lignes": [
+      "mètre ruban",
+      "2 m = 200 cm"
+     ]
+    },
+    "droite": {
+     "titre": "La durée",
+     "lignes": [
+      "chronomètre",
+      "4 s"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je fais trois essais : 4, 5 et 4 secondes. C'est normal, on appuie parfois trop tôt ou trop tard !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Essai 1 : 4 s",
+     "Essai 2 : 5 s",
+     "Essai 3 : 4 s"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "En recommençant, j'obtiens un résultat plus fiable. Une seule mesure peut nous tromper !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs essais",
+     "résultat plus fiable"
+    ]
+   }
+  },
+  {
+   "texte": "Aux grandes courses d'athlétisme, une caméra spéciale filme l'arrivée pour être très précis.",
+   "dessin": {
+    "type": "mot",
+    "mot": "ligne d'arrivée"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Des mesures au top, Ibrahim !"
+ },
+ "carte": 514,
+ "pays": "bg",
+ "relu": true,
+ "date": "2027-04-30"
+}

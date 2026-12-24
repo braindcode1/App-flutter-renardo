@@ -1,0 +1,64 @@
+{
+ "id": "com-421",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 295,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Concevoir un objet : du croquis au prototype",
+ "badge": "Malik présente son cours",
+ "accroche": "Un chien a aidé à inventer quoi ?",
+ "pages": [
+  {
+   "texte": "Pour fabriquer un objet, on ne commence pas par la colle ! On commence par un besoin.",
+   "dessin": {
+    "type": "question",
+    "texte": "De quoi a-t-on besoin ?"
+   }
+  },
+  {
+   "texte": "Exemple : nourrir les oiseaux en hiver. J'écris ce que l'objet doit faire : c'est le cahier des charges.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "résister à la pluie",
+     "être solide",
+     "ne pas coûter cher"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je dessine un croquis, je fabrique un prototype, je le teste… puis je l'améliore !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Croquis",
+     "Prototype",
+     "Test",
+     "Amélioration"
+    ]
+   }
+  },
+  {
+   "texte": "Si ça rate, ce n'est pas grave : même les ingénieurs recommencent plusieurs fois !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La bande auto-agrippante est née grâce à des fruits accrochés aux poils d'un chien ! Et vous, une idée ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Et vous, qu'inventeriez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel talent pour inventer, Malik !"
+ },
+ "carte": 295,
+ "pays": "il",
+ "relu": true,
+ "date": "2028-02-25"
+}

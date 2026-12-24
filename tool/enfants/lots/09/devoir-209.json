@@ -1,0 +1,153 @@
+{
+ "id": "devoir-209",
+ "serie": "devoir",
+ "lecon": 209,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Respirer : les poumons",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Respirer : les poumons",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Respirer : les poumons.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 209,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Quand tu inspires, l'air entre par ton nez ou ta bouche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 209
+   }
+  },
+  {
+   "texte": "Il descend par la trachée, puis par les bronches, jusqu'à tes deux poumons, protégés par les côtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trachée",
+     "bronches",
+     "poumons"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les poumons, l'oxygène de l'air passe dans le sang.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poumons",
+     "oxygène",
+     "sang"
+    ]
+   }
+  },
+  {
+   "texte": "Le cœur envoie ce sang dans tout le corps, car les muscles et le cerveau ont besoin d'oxygène.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "oxygène",
+     "sang"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu expires, tu rejettes un gaz dont le corps ne veut plus : le dioxyde de carbone.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expires",
+     "dioxyde de carbone"
+    ]
+   }
+  },
+  {
+   "texte": "Sous les poumons, un grand muscle, le diaphragme, aide l'air à entrer et à sortir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "poumons",
+     "diaphragme"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu cours, tu respires plus vite : tes muscles réclament plus d'oxygène.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "oxygène",
+    "src": 209,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le poumon gauche est un peu plus petit que le poumon droit : il laisse de la place au cœur.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 209,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "inspires",
+     "trachée",
+     "bronches",
+     "poumons",
+     "oxygène",
+     "sang"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 209,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-28"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "com-008",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 543,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Un objet qui consomme de l'énergie",
+ "badge": "Aya présente son cours",
+ "accroche": "Et si le carburant de mon vélo, c'était mon goûter ?",
+ "pages": [
+  {
+   "texte": "Pour éclairer, bouger ou chauffer, un objet a besoin d'énergie. Mais d'où vient-elle ?",
+   "dessin": {
+    "type": "question",
+    "texte": "D'où vient l'énergie ?"
+   }
+  },
+  {
+   "texte": "La lampe de poche utilise une pile. Mon vélo, lui, avance grâce à mes muscles, donc à ce que je mange !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lampe de poche",
+     "lignes": [
+      "une pile"
+     ]
+    },
+    "droite": {
+     "titre": "Vélo",
+     "lignes": [
+      "mes muscles",
+      "mon goûter"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le vent, l'eau et le Soleil sont des énergies renouvelables : la nature les renouvelle sans cesse.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vent",
+     "eau",
+     "Soleil"
+    ]
+   }
+  },
+  {
+   "texte": "Depuis très longtemps, des moulins utilisent le vent ou l'eau pour écraser le blé et faire de la farine.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le vent souffle",
+     "Le moulin tourne",
+     "Le blé est écrasé",
+     "Voilà la farine"
+    ]
+   }
+  },
+  {
+   "texte": "Mon petit geste : j'éteins la lampe quand je quitte la pièce. Et vous, vous y pensez ?",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle énergie, Aya !"
+ },
+ "carte": 543,
+ "pays": "ls",
+ "relu": true,
+ "date": "2027-01-08"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "devoir-268",
+ "serie": "devoir",
+ "lecon": 268,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Son aigu, son grave",
+ "badge": "Mon devoir : La musique",
+ "accroche": "Son aigu, son grave",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Son aigu, son grave.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 268,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "Un son peut être aigu ou grave : c'est sa hauteur. Le chant de la mésange est aigu, comme un petit sifflet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 268
+   }
+  },
+  {
+   "texte": "Le grondement de l'orage est grave, il fait vibrer le ventre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "grave",
+    "src": 268,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En général, plus un instrument est petit, plus son son est aigu : le violon est plus aigu que la contrebasse, la petite flûte est plus aiguë que le tuba.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu",
+     "petit"
+    ]
+   }
+  },
+  {
+   "texte": "Sur une guitare, une corde fine et courte donne un son aigu ; une corde épaisse et longue donne un son grave.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu",
+     "grave",
+     "fine et courte",
+     "épaisse et longue"
+    ]
+   }
+  },
+  {
+   "texte": "Sur un piano, les sons graves sont à gauche et les sons aigus à droite. Attention : aigu ne veut pas dire fort !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu",
+     "gauche",
+     "droite"
+    ]
+   }
+  },
+  {
+   "texte": "Un son grave peut être très doux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "grave",
+    "src": 268,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les chauves-souris poussent des cris si aigus que nos oreilles ne peuvent pas les entendre : ce sont des ultrasons.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 268,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aigu",
+     "grave",
+     "hauteur",
+     "petit",
+     "fine et courte",
+     "épaisse et longue"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 268,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-25"
+}

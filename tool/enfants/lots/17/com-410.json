@@ -1,0 +1,52 @@
+{
+ "id": "com-410",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 14,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Ma dictée sur mesure",
+ "badge": "Lucía présente son cours",
+ "accroche": "Et si votre dictée était faite rien que pour vous ?",
+ "pages": [
+  {
+   "texte": "J'ai des mots à apprendre, et ma dictée est faite exprès pour moi ! Voici mon secret.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Avec un adulte, je demande à l'IA d'écrire de petites phrases avec mes mots à moi.",
+   "dessin": {
+    "type": "mot",
+    "mot": "mes mots"
+   }
+  },
+  {
+   "texte": "Ensuite, l'adulte me dicte les phrases, j'écris, et on corrige ensemble.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'IA propose",
+     "L'adulte dicte",
+     "J'écris",
+     "On corrige"
+    ]
+   }
+  },
+  {
+   "texte": "Et j'écris à la main ! Ça aide à mieux retenir l'orthographe d'un mot.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel mot vous résiste ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Dix sur dix pour cette idée, Lucía !"
+ },
+ "carte": 14,
+ "pays": "ci",
+ "relu": true,
+ "date": "2028-02-14"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "com-129",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 573,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "L'image animée",
+ "badge": "Inès présente son cours",
+ "accroche": "Dans un dessin animé, rien ne bouge ?",
+ "pages": [
+  {
+   "texte": "Dans un dessin animé, rien ne bouge vraiment ! C'est notre cerveau qui voit un mouvement.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "ça bouge !"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "des images fixes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On montre très vite des images presque pareilles. Regardez mon ballon qui rebondit !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ballon en haut",
+     "Plus bas",
+     "Au sol",
+     "Il remonte"
+    ]
+   }
+  },
+  {
+   "texte": "Petit changement entre les dessins : le geste paraît doux. Grand changement : il paraît rapide !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Petit écart",
+     "lignes": [
+      "geste lent et doux"
+     ]
+    },
+    "droite": {
+     "titre": "Grand écart",
+     "lignes": [
+      "geste rapide"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On peut essayer avec un folioscope : c'est un petit carnet qu'on fait défiler avec le pouce.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1908, Émile Cohl a créé Fantasmagorie avec des centaines de dessins. Quelle patience !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1908",
+     "Émile Cohl",
+     "Fantasmagorie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une présentation animée, Inès !"
+ },
+ "carte": 573,
+ "pays": "hn",
+ "relu": true,
+ "date": "2027-05-09"
+}

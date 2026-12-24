@@ -1,0 +1,76 @@
+{
+ "id": "com-214",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 559,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Du délégué au Parlement européen",
+ "badge": "Fatou présente son cours",
+ "accroche": "Du collège à l'Europe : qui parle en notre nom ?",
+ "pages": [
+  {
+   "texte": "On est trop nombreux pour tout décider ensemble. Alors, on élit des représentants !",
+   "dessin": {
+    "type": "mot",
+    "mot": "représentants"
+   }
+  },
+  {
+   "texte": "Au collège, chaque classe élit deux délégués. Dans la commune, les habitants élisent le conseil municipal.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La classe",
+     "lignes": [
+      "2 délégués"
+     ]
+    },
+    "droite": {
+     "titre": "La commune",
+     "lignes": [
+      "le conseil municipal"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour tout le pays, 577 députés de l'Assemblée nationale discutent et votent les lois avec le Sénat.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "577 députés",
+     "le Sénat",
+     "les lois"
+    ]
+   }
+  },
+  {
+   "texte": "Tout en haut, il y a le Parlement européen : 720 députés élus dans 27 pays, dont 81 en France !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "27 pays",
+     "720 députés",
+     "dont 81 élus en France"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un bon représentant écoute tout le monde, même ceux qui n'ont pas voté pour lui. Et vous, vous seriez délégués ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut représenter la classe ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Fatou, je vote pour ton exposé !"
+ },
+ "carte": 559,
+ "pays": "ba",
+ "relu": true,
+ "date": "2027-08-02"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "devoir-066",
+ "serie": "devoir",
+ "lecon": 66,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "La Seconde Guerre mondiale",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La Seconde Guerre mondiale",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Seconde Guerre mondiale.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 66,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "La Seconde Guerre mondiale dure de 1939 à 1945. En juin 1940, la France est battue par l'Allemagne nazie et occupée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 66
+   }
+  },
+  {
+   "texte": "Le maréchal Pétain dirige le régime de Vichy, qui collabore avec les nazis.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pétain",
+     "régime de Vichy",
+     "collabore"
+    ]
+   }
+  },
+  {
+   "texte": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat : c'est le début de la Résistance, avec des héros comme Jean Moulin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "juin 1940",
+     "18 juin 1940",
+     "de Gaulle",
+     "Résistance",
+     "Jean Moulin"
+    ]
+   }
+  },
+  {
+   "texte": "Les nazis veulent exterminer les Juifs d'Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Juifs",
+    "src": 66,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le régime de Vichy y participe, par exemple lors de la rafle du Vel d'Hiv, en 1942.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "régime de Vichy",
+     "rafle du Vel d'Hiv",
+     "1942"
+    ]
+   }
+  },
+  {
+   "texte": "Des Français, les « Justes parmi les Nations », cachent et sauvent des Juifs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Juifs",
+    "src": 66,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le 6 juin 1944, les Alliés débarquent en Normandie. Le 8 mai 1945, l'Allemagne nazie capitule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "6 juin 1944",
+     "Normandie",
+     "8 mai 1945"
+    ]
+   }
+  },
+  {
+   "texte": "La guerre a fait entre 60 et 70 millions de morts dans le monde, dont 6 millions de Juifs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Juifs",
+     "6 millions de Juifs"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de lieux en France portent le nom de Justes, de résistants ou de victimes, pour qu'on ne les oublie pas.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 66,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Seconde Guerre mondiale",
+     "1939 à 1945",
+     "juin 1940",
+     "occupée",
+     "Pétain",
+     "régime de Vichy"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 66,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-07"
+}

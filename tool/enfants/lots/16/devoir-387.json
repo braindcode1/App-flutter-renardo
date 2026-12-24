@@ -1,0 +1,156 @@
+{
+ "id": "devoir-387",
+ "serie": "devoir",
+ "lecon": 387,
+ "matiere": "cuisine",
+ "eleve": "priya",
+ "titre": "Sucré, salé, acide, amer",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Sucré, salé, acide, amer",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Sucré, salé, acide, amer.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 387,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Sur ta langue, tu as des papilles : de petits capteurs qui reconnaissent les saveurs. Quatre saveurs sont faciles à repérer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 387
+   }
+  },
+  {
+   "texte": "Le sucré : le miel, une fraise bien mûre. Le salé : une pincée de sel, le fromage, les olives.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sucré",
+     "salé"
+    ]
+   }
+  },
+  {
+   "texte": "L'acide : le citron ou le yaourt nature, qui font un peu grimacer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "acide",
+    "src": 387,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'amer : le chocolat très noir, l'endive, le pamplemousse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le chocolat très noir",
+     "l'endive",
+     "le pamplemousse"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Certains aliments mélangent plusieurs saveurs : une orange est à la fois sucrée et un peu acide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "saveurs",
+     "acide"
+    ]
+   }
+  },
+  {
+   "texte": "Les scientifiques parlent aussi d'une cinquième saveur, l'umami, présente par exemple dans la tomate bien mûre ou le bouillon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "umami",
+    "src": 387,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On n'aime pas tous les mêmes goûts, et c'est normal : on apprend à aimer un aliment en le goûtant plusieurs fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 387,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On sent les saveurs sur toute la langue : l'idée d'une « carte de la langue », avec une zone pour chaque saveur, est une erreur.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 387,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "papilles",
+     "saveurs",
+     "sucré",
+     "salé",
+     "acide",
+     "amer"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 387,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-22"
+}

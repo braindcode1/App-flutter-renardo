@@ -1,0 +1,130 @@
+{
+ "id": "devoir-138",
+ "serie": "devoir",
+ "lecon": 138,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "La soustraction posée",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La soustraction posée",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La soustraction posée.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 138,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour calculer 72 - 38, on pose les nombres en colonnes, le plus grand en haut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 138
+   }
+  },
+  {
+   "texte": "On commence par les unités : 2 - 8, impossible !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "unités",
+    "src": 138,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On casse une dizaine : 7 dizaines deviennent 6 dizaines, et 2 unités deviennent 12 unités.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "unités",
+     "casse une dizaine"
+    ]
+   }
+  },
+  {
+   "texte": "12 - 8 = 4, puis 6 - 3 = 3. Résultat : 34. Pour vérifier, on fait l'addition : 34 + 38 = 72.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "12 − 8 = 4",
+     "6 − 3 = 3",
+     "34 + 38 = 72"
+    ]
+   }
+  },
+  {
+   "texte": "Ton école choisit une seule façon de poser la soustraction, de la CE1 au CM2.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 138,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La soustraction et l'addition sont des opérations « inverses » : l'une défait ce que fait l'autre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 138,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "72 - 38",
+     "unités",
+     "casse une dizaine",
+     "34",
+     "vérifier"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 138,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-18"
+}

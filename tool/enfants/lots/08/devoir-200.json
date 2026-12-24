@@ -1,0 +1,158 @@
+{
+ "id": "devoir-200",
+ "serie": "devoir",
+ "lecon": 200,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "De la graine à la plante",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "De la graine à la plante",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : De la graine à la plante.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 200,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Une plante naît d'une graine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 200
+   }
+  },
+  {
+   "texte": "Avec de l'eau et de la chaleur, la graine germe : une petite racine sort et descend dans la terre, puis une tige monte avec ses premières feuilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "graine",
+     "germe",
+     "racine",
+     "tige",
+     "feuilles"
+    ]
+   }
+  },
+  {
+   "texte": "La plante grandit. Un jour, elle fait des fleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grandit",
+     "fleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Grâce aux abeilles et aux autres insectes qui transportent le pollen, beaucoup de fleurs deviennent des fruits, et dans les fruits, il y a de nouvelles graines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fleurs",
+     "fruits"
+    ]
+   }
+  },
+  {
+   "texte": "C'est ainsi que la plante se reproduit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "se reproduit",
+    "src": 200,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le haricot donne un plant de haricot, qui fait des fleurs, puis des gousses remplies de haricots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fleurs",
+    "src": 200,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, la plante vieillit et meurt : c'est son cycle de vie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cycle de vie",
+    "src": 200,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une graine peut attendre longtemps avant de germer : certaines restent vivantes pendant des années dans la terre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 200,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "graine",
+     "germe",
+     "racine",
+     "tige",
+     "feuilles",
+     "grandit"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 200,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-19"
+}

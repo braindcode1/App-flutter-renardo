@@ -1,0 +1,119 @@
+{
+ "id": "devoir-132",
+ "serie": "devoir",
+ "lecon": 132,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les solides",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les solides",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les solides.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 132,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Les solides sont des objets en volume qu'on peut prendre dans la main.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 132
+   }
+  },
+  {
+   "texte": "Le cube a 6 faces, toutes des carrés pareils, comme un dé. Le pavé ressemble à une boîte à chaussures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cube",
+     "pavé"
+    ]
+   }
+  },
+  {
+   "texte": "La boule roule dans tous les sens. Le cylindre ressemble à une boîte de conserve, le cône à un cornet de glace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "boule",
+     "cylindre",
+     "cône"
+    ]
+   }
+  },
+  {
+   "texte": "Une face, c'est une partie plate du solide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "face",
+    "src": 132,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un dé est un cube : la somme de deux faces opposées fait toujours sept !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 132,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "solides",
+     "cube",
+     "pavé",
+     "boule",
+     "cylindre",
+     "cône"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 132,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-12"
+}

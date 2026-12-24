@@ -1,0 +1,70 @@
+{
+ "id": "com-171",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 91,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Can I ? You can't !",
+ "badge": "Emma présente son cours",
+ "accroche": "Can I jump? À la piscine, on a le droit ?",
+ "pages": [
+  {
+   "texte": "At the swimming pool, you can't run! Traduction : à la piscine, on ne court pas.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Can, c'est ce que je peux faire. Can't, c'est ce que je ne peux pas faire. Une lettre change tout !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "You can",
+     "lignes": [
+      "dribble"
+     ]
+    },
+    "droite": {
+     "titre": "You can't",
+     "lignes": [
+      "push your friends"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour demander poliment, je dis : « Can I have the scissors, please? » Et j'ai les ciseaux !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Can I have",
+     "the scissors,",
+     "please?"
+    ]
+   }
+  },
+  {
+   "texte": "Can sert aussi pour ce qu'on sait faire. I can swim : je sais nager !",
+   "dessin": {
+    "type": "mot",
+    "mot": "I can swim"
+   }
+  },
+  {
+   "texte": "And you? Que savez-vous faire en anglais ?",
+   "dessin": {
+    "type": "question",
+    "texte": "What can you do?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Yes, you can! Bravo, Emma !"
+ },
+ "carte": 91,
+ "pays": "bd",
+ "relu": true,
+ "date": "2027-06-20"
+}

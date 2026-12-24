@@ -1,0 +1,84 @@
+{
+ "id": "com-270",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 259,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Couleurs chaudes et froides",
+ "badge": "Rayan présente son cours",
+ "accroche": "Le bleu est-il vraiment une couleur froide ?",
+ "pages": [
+  {
+   "texte": "Le rouge, l'orange et le jaune me font penser au feu et au soleil : ce sont les couleurs chaudes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "orange",
+     "jaune"
+    ]
+   }
+  },
+  {
+   "texte": "Le bleu, le vert et le violet rappellent l'eau, la glace ou la forêt : ce sont les couleurs froides.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chaudes",
+     "lignes": [
+      "le feu",
+      "le soleil"
+     ]
+    },
+    "droite": {
+     "titre": "Froides",
+     "lignes": [
+      "l'eau",
+      "la glace"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les artistes s'en servent pour donner une impression : joyeux et chaleureux, ou bien calme et froid.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais dans le ciel, surprise : les étoiles bleues sont plus chaudes que les étoiles rouges !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Étoile bleue",
+     "lignes": [
+      "plus chaude"
+     ]
+    },
+    "droite": {
+     "titre": "Étoile rouge",
+     "lignes": [
+      "moins chaude"
+     ]
+    },
+    "signe": ">"
+   }
+  },
+  {
+   "texte": "Et votre chambre, si vous pouviez la repeindre : plutôt chaude ou plutôt froide ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Couleur chaude ou froide ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé chaleureux, Rayan !"
+ },
+ "carte": 259,
+ "pays": "cn",
+ "relu": true,
+ "date": "2027-09-27"
+}

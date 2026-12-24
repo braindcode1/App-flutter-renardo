@@ -1,0 +1,64 @@
+{
+ "id": "com-056",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 379,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Turkménistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Un cheval au poil doré, ça existe ?",
+ "pages": [
+  {
+   "texte": "Oui, ils existent ! Les chevaux akhal-teke ont un poil doré, et ils viennent du Turkménistan.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tm.webp",
+    "legende": "Turkménistan"
+   }
+  },
+  {
+   "texte": "Ce pays d'Asie a pour capitale Achgabat. On y parle turkmène.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-tm.webp",
+    "legende": "Achgabat"
+   }
+  },
+  {
+   "texte": "Il est presque aussi grand que la France, mais il a seulement 6,1 millions d'habitants.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "488 100 km²",
+     "6,1 millions d'habitants"
+    ]
+   }
+  },
+  {
+   "texte": "Au repas, je goûte le plov. Et je paie avec des manats turkmènes !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le plat : le plov",
+     "La monnaie : le manat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ses voisins : le Kazakhstan, l'Ouzbékistan, l'Iran et l'Afghanistan. Qui sait les montrer sur une carte ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui les trouve sur la carte ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé en or, Adam !"
+ },
+ "carte": 379,
+ "pays": "tm",
+ "relu": true,
+ "date": "2027-02-25"
+}

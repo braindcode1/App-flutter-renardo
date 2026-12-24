@@ -1,0 +1,143 @@
+{
+ "id": "devoir-300",
+ "serie": "devoir",
+ "lecon": 300,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Du globe au planisphère",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Du globe au planisphère",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Du globe au planisphère.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 300,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "La Terre a la forme d'une boule. Le globe est une petite maquette de la Terre : on peut le faire tourner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 300
+   }
+  },
+  {
+   "texte": "On y voit en bleu les océans et les mers. On y voit aussi les continents : ce sont de très grandes terres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "océans",
+     "continents"
+    ]
+   }
+  },
+  {
+   "texte": "Le planisphère, c'est une carte de toute la Terre mise à plat sur une feuille, comme si on avait déplié la boule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "boule",
+     "planisphère"
+    ]
+   }
+  },
+  {
+   "texte": "Sur le globe, tu ne vois qu'une moitié de la Terre à la fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "globe",
+    "src": 300,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Sur le planisphère, tu vois toute la Terre d'un seul coup d'œil !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "planisphère",
+    "src": 300,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Sur la Terre, il y a plus d'eau que de terre. La France se trouve sur le continent européen : l'Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plus d'eau que de terre",
+     "France",
+     "Europe"
+    ]
+   }
+  },
+  {
+   "texte": "L'océan Pacifique est le plus grand océan : il est plus grand que tous les continents réunis.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 300,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "boule",
+     "globe",
+     "océans",
+     "continents",
+     "planisphère",
+     "plus d'eau que de terre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 300,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-27"
+}

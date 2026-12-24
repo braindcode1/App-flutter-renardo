@@ -1,0 +1,152 @@
+{
+ "id": "devoir-208",
+ "serie": "devoir",
+ "lecon": 208,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Le trajet des aliments : la digestion",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Le trajet des aliments : la digestion",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le trajet des aliments : la digestion.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 208,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "La digestion transforme les aliments en tout petits morceaux utiles à ton corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 208
+   }
+  },
+  {
+   "texte": "Tout commence dans la bouche : les dents broient et la salive mouille la nourriture.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bouche",
+     "salive"
+    ]
+   }
+  },
+  {
+   "texte": "Puis tu avales : les aliments descendent par l'œsophage jusqu'à l'estomac, qui les malaxe comme un pétrin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "œsophage",
+     "estomac"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, dans l'intestin grêle, un long tuyau tout replié, les nutriments passent dans le sang.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "intestin grêle",
+     "nutriments",
+     "sang"
+    ]
+   }
+  },
+  {
+   "texte": "Le sang les apporte à tout le corps : muscles, cerveau, os.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "muscles",
+     "cerveau",
+     "os"
+    ]
+   }
+  },
+  {
+   "texte": "Ce qui ne sert pas va dans le gros intestin, puis sort par l'anus : ce sont les selles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gros intestin",
+     "anus"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : les aliments ne vont jamais dans les poumons !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 208,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut avaler même la tête en bas : les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 208,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "digestion",
+     "bouche",
+     "salive",
+     "œsophage",
+     "estomac",
+     "intestin grêle"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 208,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-27"
+}

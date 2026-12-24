@@ -1,0 +1,171 @@
+{
+ "id": "devoir-374",
+ "serie": "devoir",
+ "lecon": 374,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Que faire en cas de feu ?",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Que faire en cas de feu ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Que faire en cas de feu ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 374,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "Les allumettes et les briquets ne sont pas des jouets : seul un adulte s'en sert.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 374
+   }
+  },
+  {
+   "texte": "Dans la maison, un détecteur de fumée sonne très fort s'il sent de la fumée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "détecteur de fumée",
+    "src": 374,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si l'alarme sonne : tu préviens les adultes et tu sors tout de suite, sans prendre tes jouets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sors tout de suite",
+    "src": 374,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si tu peux, tu fermes la porte derrière toi pour ralentir le feu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 374,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "S'il y a de la fumée, tu te baisses : l'air est plus respirable près du sol.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "baisses",
+    "src": 374,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On ne se cache jamais sous un lit ni dans un placard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 374,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Une fois dehors, on appelle le 18, les pompiers, et on ne retourne jamais à l'intérieur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "18",
+    "src": 374,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les pompiers arrivent vite pour aider.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 374,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2015, en France, chaque logement doit être équipé d'au moins un détecteur de fumée.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 374,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "allumettes",
+     "briquets",
+     "détecteur de fumée",
+     "sors tout de suite",
+     "baisses",
+     "18"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 374,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-09"
+}

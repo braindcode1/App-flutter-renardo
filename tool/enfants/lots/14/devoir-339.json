@@ -1,0 +1,143 @@
+{
+ "id": "devoir-339",
+ "serie": "devoir",
+ "lecon": 339,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "L'équilibre et la gymnastique",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "L'équilibre et la gymnastique",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'équilibre et la gymnastique.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 339,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Garder l'équilibre, c'est rester stable sans tomber.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 339
+   }
+  },
+  {
+   "texte": "Plus on a d'appuis au sol, plus c'est facile : debout sur deux pieds, c'est simple ; sur un seul pied, c'est plus difficile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "appuis",
+    "src": 339,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien tenir, on gaine son corps : on serre le ventre et les fesses, on regarde un point fixe devant soi et on écarte les bras.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gaine",
+     "point fixe"
+    ]
+   }
+  },
+  {
+   "texte": "On peut marcher sur une ligne ou sur un banc, comme sur une poutre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 339,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En gymnastique, on apprend aussi la roulade avant : on pose les mains sur le tapis, on rentre bien le menton contre la poitrine et on roule sur le dos arrondi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "roulade avant",
+     "tapis"
+    ]
+   }
+  },
+  {
+   "texte": "On fait toujours les roulades sur un tapis, avec un adulte à côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tapis",
+    "src": 339,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Au fond de ton oreille, un petit organe appelé le vestibule aide ton cerveau à garder l'équilibre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 339,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équilibre",
+     "appuis",
+     "gaine",
+     "point fixe",
+     "roulade avant",
+     "tapis"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 339,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-05"
+}

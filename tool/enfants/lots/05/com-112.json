@@ -1,0 +1,65 @@
+{
+ "id": "com-112",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 134,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Cameroun",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays où l'on parle plus de 250 langues !",
+ "pages": [
+  {
+   "texte": "Bonjour, bonjour… et encore bonjour ! Au Cameroun, on parle plus de 250 langues.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cm.webp",
+    "legende": "Cameroun"
+   }
+  },
+  {
+   "texte": "Nous voici à Yaoundé, la capitale. On y entend du français et de l'anglais.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cm.webp",
+    "legende": "Yaoundé"
+   }
+  },
+  {
+   "texte": "À table ! Je goûte le ndolé, un plat de feuilles aux arachides.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ndolé",
+     "feuilles et arachides"
+    ]
+   }
+  },
+  {
+   "texte": "Direction le mont Cameroun : il monte à 4 068 mètres ! Et ce pays d'Afrique touche aussi la mer.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Continent : Afrique",
+     "Mont Cameroun : 4 068 m",
+     "Il y a la mer !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, dans combien de langues savez-vous dire bonjour ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Bonjour dans combien de langues ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel voyage au Cameroun, Sofia !"
+ },
+ "carte": 134,
+ "pays": "cm",
+ "relu": true,
+ "date": "2027-04-22"
+}

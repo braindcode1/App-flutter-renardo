@@ -1,0 +1,82 @@
+{
+ "id": "com-211",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 328,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "La Terre tourne sur elle-même",
+ "badge": "Lina présente son cours",
+ "accroche": "Et si le Soleil ne se levait pas vraiment ?",
+ "pages": [
+  {
+   "texte": "On dit que le Soleil se lève. En réalité, c'est nous qui tournons ! La Terre tourne sur elle-même, comme une toupie.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Un tour complet dure environ 24 heures : c'est une journée !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 tour = 24 h environ",
+     "1 tour = 1 journée"
+    ]
+   }
+  },
+  {
+   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois. D'un côté, c'est le jour ; de l'autre, c'est la nuit.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Côté éclairé",
+     "lignes": [
+      "le jour"
+     ]
+    },
+    "droite": {
+     "titre": "Autre côté",
+     "lignes": [
+      "la nuit"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Quand il est midi en France, il fait nuit en Nouvelle-Calédonie !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "midi",
+      "il fait jour"
+     ]
+    },
+    "droite": {
+     "titre": "Nouvelle-Calédonie",
+     "lignes": [
+      "il fait nuit"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : c'est le soleil de minuit !",
+   "dessin": {
+    "type": "mot",
+    "mot": "soleil de minuit"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ça tourne rond, bravo Lina !"
+ },
+ "carte": 328,
+ "pays": "gh",
+ "relu": true,
+ "date": "2027-07-30"
+}

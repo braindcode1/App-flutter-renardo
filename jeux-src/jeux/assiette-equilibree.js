@@ -323,7 +323,7 @@ export default {
       if (ouvert && courante) { api.dire(courante.q); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
     });
 
-    hud.consigne('Écoute Renardeau, puis choisis en bas.');
+    hud.consigne('Écoute Riko, puis choisis en bas.');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);

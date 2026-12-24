@@ -1,0 +1,80 @@
+{
+ "id": "com-362",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 418,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le futur et l'imparfait",
+ "badge": "Léo présente son cours",
+ "accroche": "Une petite lettre pour voyager dans le temps ?",
+ "pages": [
+  {
+   "texte": "Avec les verbes, je voyage dans le temps ! Avant, je jouais ; plus tard, je jouerai.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour raconter avant, j'utilise l'imparfait : je jouais, nous jouions, ils jouaient.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "je jouais",
+     "nous jouions",
+     "ils jouaient"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour parler de demain, j'utilise le futur. Je garde « jouer » et j'ajoute la fin.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "jouer + ai = je jouerai",
+     "jouer + as = tu joueras"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, « être » et « avoir » sont à part : j'étais et je serai, j'avais et j'aurai.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "j'étais",
+      "j'avais"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "je serai",
+      "j'aurai"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mon astuce : « j'ai, tu as, il a », on entend le verbe avoir à la fin du futur !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jouer-ai",
+     "jouer-as",
+     "jouer-a"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as un bel avenir, Léo !"
+ },
+ "carte": 418,
+ "pays": "zw",
+ "relu": true,
+ "date": "2027-12-28"
+}

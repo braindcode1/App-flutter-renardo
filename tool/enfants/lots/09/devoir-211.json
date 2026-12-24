@@ -1,0 +1,145 @@
+{
+ "id": "devoir-211",
+ "serie": "devoir",
+ "lecon": 211,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Le sommeil, les dents et l'hygiène",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Le sommeil, les dents et l'hygiène",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le sommeil, les dents et l'hygiène.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 211,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Pour être en bonne santé, il faut aussi prendre soin de son corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 211
+   }
+  },
+  {
+   "texte": "Le sommeil est indispensable : un enfant de ton âge a besoin de 9 à 12 heures de sommeil par nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sommeil",
+     "9 à 12 heures"
+    ]
+   }
+  },
+  {
+   "texte": "Pendant que tu dors, ton corps grandit et ton cerveau range ce que tu as appris. Évite les écrans avant de dormir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écrans",
+    "src": 211,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour tes dents, brosse-les deux fois par jour, pendant deux minutes, avec un dentifrice au fluor : sinon, le sucre et les microbes provoquent des caries.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dents",
+     "deux fois par jour",
+     "deux minutes",
+     "caries",
+     "microbes"
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, lave-toi les mains avec de l'eau et du savon avant de manger, après être allé aux toilettes et après t'être mouché : cela chasse les microbes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mains",
+     "savon",
+     "microbes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu éternues, fais-le dans ton coude.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 211,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Un enfant a vingt dents de lait ; un adulte peut avoir jusqu'à trente-deux dents définitives.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 211,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sommeil",
+     "9 à 12 heures",
+     "écrans",
+     "dents",
+     "deux fois par jour",
+     "deux minutes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 211,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-30"
+}

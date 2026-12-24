@@ -1,0 +1,69 @@
+{
+ "id": "com-261",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 77,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Les familles d'instruments",
+ "badge": "Mon jeu préféré",
+ "accroche": "Violon, trompette, tambour : qui est de la même famille ?",
+ "pages": [
+  {
+   "texte": "Les instruments aussi ont une famille ! Il y en a trois : les cordes, les vents et les percussions.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cordes",
+     "vents",
+     "percussions"
+    ]
+   }
+  },
+  {
+   "texte": "Dans ce jeu, un instrument tourne sur son socle. À moi de le ranger dans sa famille !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un instrument tourne",
+     "Je cherche sa famille",
+     "Je le range"
+    ]
+   }
+  },
+  {
+   "texte": "Le violon et la guitare : des cordes. La flûte et la trompette : des vents. Le tambour : une percussion !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Cordes : violon, guitare",
+     "Vents : flûte, trompette",
+     "Percussions : tambour, djembé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et le saxophone, à votre avis ? Il va avec les vents !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et le saxophone ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je range chaque instrument !",
+  "titre": "Les familles d'instruments",
+  "texte": "Cordes, vents ou percussions ?",
+  "kit": "familles-instruments",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé bien accordé, Lucía !"
+ },
+ "carte": 77,
+ "pays": "cr",
+ "relu": true,
+ "date": "2027-09-18"
+}

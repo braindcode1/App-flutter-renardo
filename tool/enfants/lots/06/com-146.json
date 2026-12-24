@@ -1,0 +1,57 @@
+{
+ "id": "com-146",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 620,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La granja de papel",
+ "badge": "Mon jeu préféré",
+ "accroche": "« La vaca », ça fait meuh en espagnol ?",
+ "pages": [
+  {
+   "texte": "Bienvenue dans ma ferme de papier ! Ici, les animaux ont tous un nom espagnol.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/kits/perso-vache.webp",
+    "legende": "la vaca"
+   }
+  },
+  {
+   "texte": "Un animal arrive. Je choisis son nom parmi trois boutons. Un mouton ? C'est la oveja !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/kits/perso-mouton.webp",
+    "legende": "la oveja"
+   }
+  },
+  {
+   "texte": "J'apprends aussi el cerdo, le cochon, el caballo, le cheval, et la gallina, la poule.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "el cerdo : le cochon",
+     "el caballo : le cheval",
+     "la gallina : la poule",
+     "el pato : le canard"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez à la ferme avec moi !",
+  "titre": "La granja de papel",
+  "texte": "Je trouve le nom de l'animal en espagnol.",
+  "kit": "granja-espanol",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Une ferme bien rangée, Zoé !"
+ },
+ "carte": 620,
+ "pays": "vc",
+ "relu": true,
+ "date": "2027-05-26"
+}

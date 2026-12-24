@@ -1,0 +1,58 @@
+{
+ "id": "com-153",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 110,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "El tren de la semana",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un wagon a disparu ! Lequel ?",
+ "pages": [
+  {
+   "texte": "Tchou tchou ! Mon train a sept wagons, un pour chaque jour de la semaine… en espagnol !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "lunes, martes, miércoles",
+     "jueves, viernes",
+     "sábado, domingo"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais il manque un wagon ! Je cherche le jour qui va à la place vide, et je le touche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "lunes",
+     "???",
+     "miércoles"
+    ]
+   }
+  },
+  {
+   "texte": "Ici, c'est martes ! En jouant, j'apprends les jours, et surtout leur ordre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Et après jueves, quel jour ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En voiture ! Venez jouer avec moi !",
+  "titre": "El tren de la semana",
+  "texte": "Je trouve le jour qui manque au train.",
+  "kit": "semana-train",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Le train est complet, Lucía !"
+ },
+ "carte": 110,
+ "pays": "sl",
+ "relu": true,
+ "date": "2027-06-02"
+}

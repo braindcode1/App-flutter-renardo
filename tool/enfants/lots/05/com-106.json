@@ -1,0 +1,75 @@
+{
+ "id": "com-106",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 133,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les figures planes",
+ "badge": "Jade présente son cours",
+ "accroche": "Quelle forme les abeilles adorent-elles ?",
+ "pages": [
+  {
+   "texte": "Je suis toute plate et on me dessine sur une feuille. Qui suis-je ? Une figure plane !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour les reconnaître, je compte les côtés : le triangle en a 3, le carré et le rectangle en ont 4.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "triangle : 3 côtés",
+     "carré : 4 côtés",
+     "rectangle : 4 côtés"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le carré a 4 côtés de la même longueur. Le rectangle en a deux longs et deux courts.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le carré",
+     "lignes": [
+      "4 côtés pareils"
+     ]
+    },
+    "droite": {
+     "titre": "Le rectangle",
+     "lignes": [
+      "2 côtés longs",
+      "2 côtés courts"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et le disque ? Il est tout rond, sans aucun côté droit !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le disque"
+   }
+  },
+  {
+   "texte": "Les abeilles, elles, construisent des hexagones : des formes à six côtés. Quelles architectes !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hexagone",
+     "6 côtés"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une présentation bien tracée, Jade !"
+ },
+ "carte": 133,
+ "pays": "ag",
+ "relu": true,
+ "date": "2027-04-16"
+}

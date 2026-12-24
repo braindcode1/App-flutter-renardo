@@ -1,0 +1,78 @@
+{
+ "id": "com-246",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 585,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Mon carnet de performances",
+ "badge": "Awa présente son cours",
+ "accroche": "Comment savoir si je progresse vraiment en sport ?",
+ "pages": [
+  {
+   "texte": "Mon secret, c'est un carnet de performances. Il sert à voir mes progrès, pas à me comparer aux autres !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À chaque essai, je note la date, l'activité, le résultat avec son unité, et ma sensation.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La date",
+     "L'activité",
+     "Le résultat et son unité",
+     "Ma sensation : facile, dur…"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour comparer, je garde les mêmes conditions : même distance, même terrain, même façon de mesurer.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "même distance",
+     "même terrain",
+     "même mesure"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, à la course, un temps plus petit est un progrès ! Au saut en longueur, c'est le contraire.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Course",
+     "lignes": [
+      "moins de temps",
+      "= progrès"
+     ]
+    },
+    "droite": {
+     "titre": "Saut en longueur",
+     "lignes": [
+      "plus de distance",
+      "= progrès"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je me fixe un objectif précis : gagner un tour en un mois. Et vous, quel est votre objectif ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est votre objectif ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Record battu, bravo Awa !"
+ },
+ "carte": 585,
+ "pays": "cz",
+ "relu": true,
+ "date": "2027-09-03"
+}

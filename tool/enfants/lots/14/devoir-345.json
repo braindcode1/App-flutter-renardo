@@ -1,0 +1,157 @@
+{
+ "id": "devoir-345",
+ "serie": "devoir",
+ "lecon": 345,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Nager, rouler, marcher en sécurité",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Nager, rouler, marcher en sécurité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Nager, rouler, marcher en sécurité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 345,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Bouger, c'est bien ; bouger en sécurité, c'est encore mieux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 345
+   }
+  },
+  {
+   "texte": "À la piscine comme à la mer, baigne-toi seulement là où un surveillant de baignade peut te voir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "surveillant de baignade",
+    "src": 345,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À la plage, regarde le drapeau : vert, la baignade est surveillée ; rouge, elle est interdite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "drapeau",
+    "src": 345,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À vélo, le casque attaché est obligatoire avant 12 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vélo",
+     "casque"
+    ]
+   }
+  },
+  {
+   "texte": "Tes freins doivent bien marcher et, la nuit, il faut des lumières et des vêtements qui brillent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 345,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "À pied, traverse sur le passage piéton : regarde à gauche, à droite, puis encore à gauche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "passage piéton",
+    "src": 345,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ne cours jamais entre deux voitures garées : les conducteurs ne peuvent pas te voir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 345,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, depuis 2017, le casque à vélo est obligatoire pour les enfants de moins de 12 ans, qu'ils pédalent ou qu'ils soient passagers.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 345,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sécurité",
+     "surveillant de baignade",
+     "drapeau",
+     "vélo",
+     "casque",
+     "passage piéton"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 345,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-11"
+}

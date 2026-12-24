@@ -1,0 +1,132 @@
+{
+ "id": "devoir-165",
+ "serie": "devoir",
+ "lecon": 165,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Les angles",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les angles",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les angles.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 165,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un angle est formé par deux demi-droites qui partent d'un même point : le sommet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 165
+   }
+  },
+  {
+   "texte": "Plus l'ouverture est grande, plus l'angle est grand ; la longueur des côtés ne compte pas !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "angle",
+    "src": 165,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'angle droit est comme un coin de feuille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle",
+     "droit"
+    ]
+   }
+  },
+  {
+   "texte": "Un angle plus petit est aigu, un angle plus grand (mais moins qu'un demi-tour) est obtus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle",
+     "aigu",
+     "obtus"
+    ]
+   }
+  },
+  {
+   "texte": "Pour comparer deux angles, on utilise un gabarit en papier calque : on superpose et on regarde lequel est le plus ouvert.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gabarit",
+    "src": 165,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles construisent des alvéoles dont tous les angles sont égaux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 165,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "angle",
+     "demi-droites",
+     "sommet",
+     "droit",
+     "aigu",
+     "obtus"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 165,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-14"
+}

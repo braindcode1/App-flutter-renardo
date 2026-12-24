@@ -1,0 +1,69 @@
+{
+ "id": "com-456",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 445,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le schéma en barres",
+ "badge": "Jade présente son cours",
+ "accroche": "Un problème trop difficile ? Dessinez des barres !",
+ "pages": [
+  {
+   "texte": "35 billes, dont 12 rouges. Combien de bleues ? Au lieu de paniquer, je dessine !",
+   "dessin": {
+    "type": "question",
+    "texte": "35 billes, 12 rouges : et les bleues ?"
+   }
+  },
+  {
+   "texte": "Une grande barre pour le tout : 35. Dessous, deux petites barres pour les parties.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je cherche une partie, donc je fais une soustraction : 35 moins 12, il y a 23 billes bleues !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "35 - 12 = 23",
+     "23 billes bleues"
+    ]
+   }
+  },
+  {
+   "texte": "Et si je cherche le tout ? Là, je fais une addition !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une partie",
+     "lignes": [
+      "35 - 12 = 23"
+     ]
+    },
+    "droite": {
+     "titre": "Le tout",
+     "lignes": [
+      "20 + 9 = 29"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pas besoin de dessiner chaque bille ni de mesurer. Le schéma montre juste l'important !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le tout"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Problème résolu, bravo Jade !"
+ },
+ "carte": 445,
+ "pays": "cr",
+ "relu": true,
+ "date": "2028-03-31"
+}

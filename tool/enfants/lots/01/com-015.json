@@ -1,0 +1,81 @@
+{
+ "id": "com-015",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 588,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Je prépare mon entrée en 6e",
+ "badge": "Mei présente son cours",
+ "accroche": "Le collège, ça fait vraiment peur ?",
+ "pages": [
+  {
+   "texte": "Plusieurs professeurs, des salles différentes, un emploi du temps qui change : c'est ça, le collège !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À l'école",
+     "lignes": [
+      "je sais déjà lire",
+      "et compter"
+     ]
+    },
+    "droite": {
+     "titre": "Au collège",
+     "lignes": [
+      "plusieurs professeurs",
+      "plusieurs salles"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un souci ? Je demande ! Le professeur principal suit la classe, les surveillants veillent sur nous.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le professeur principal",
+     "Le ou la CPE",
+     "Les surveillants",
+     "L'infirmier ou l'infirmière"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au CDI, on peut lire et faire des recherches. Et quand on n'a pas cours, on va en permanence.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "CDI",
+     "permanence"
+    ]
+   }
+  },
+  {
+   "texte": "Le savez-vous ? Le CM1, le CM2 et la sixième forment le même cycle. On continue ce qu'on a commencé !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "CM1",
+     "CM2",
+     "Sixième"
+    ]
+   }
+  },
+  {
+   "texte": "Avoir un peu peur, c'est normal : tous les sixièmes sont nouveaux en même temps !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Le collège n'a qu'à bien se tenir, Mei !"
+ },
+ "carte": 588,
+ "pays": "cm",
+ "relu": true,
+ "date": "2027-01-15"
+}

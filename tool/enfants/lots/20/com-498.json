@@ -1,0 +1,59 @@
+{
+ "id": "com-498",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 469,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les angles du triangle",
+ "badge": "Jade présente son cours",
+ "accroche": "Déchirez un triangle : une surprise vous attend !",
+ "pages": [
+  {
+   "texte": "Je découpe un triangle et je déchire ses trois coins. Je les colle côte à côte… une ligne droite !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Cette ligne droite, c'est un angle plat : 180 degrés. Et ça marche avec tous les triangles !",
+   "dessin": {
+    "type": "mot",
+    "mot": "180°"
+   }
+  },
+  {
+   "texte": "Alors, si deux angles mesurent 70 et 60 degrés, je trouve le troisième sans le mesurer : 50 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "70 + 60 = 130",
+     "180 - 130 = 50"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un triangle équilatéral, les trois angles sont égaux. Chacun mesure donc 60 degrés.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "180 ÷ 3 = 60"
+    ]
+   }
+  },
+  {
+   "texte": "Un triangle avec deux angles droits ? Impossible : il ne resterait rien pour le troisième !",
+   "dessin": {
+    "type": "question",
+    "texte": "90 + 90 = 180, et le troisième ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Sous tous les angles, bravo Jade !"
+ },
+ "carte": 469,
+ "pays": "bo",
+ "relu": true,
+ "date": "2028-05-12"
+}

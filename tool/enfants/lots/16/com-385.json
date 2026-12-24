@@ -1,0 +1,65 @@
+{
+ "id": "com-385",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 581,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Ouzbékistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Une ville aux mosaïques bleues, ça vous tente ?",
+ "pages": [
+  {
+   "texte": "On suit la route de la soie jusqu'en Ouzbékistan, en Asie. La capitale s'appelle Tachkent.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-uz.webp",
+    "legende": "Tachkent"
+   }
+  },
+  {
+   "texte": "Dans la ville de Samarcande, les mosaïques bleues brillent de partout !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Samarcande",
+     "mosaïques bleues"
+    ]
+   }
+  },
+  {
+   "texte": "On y parle ouzbek et on paie en sums. Le plat à goûter s'appelle le plov.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "langue : l'ouzbek",
+     "monnaie : le sum",
+     "plat : le plov"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "35 millions de personnes y vivent. Le pays est indépendant depuis 1991, et il n'a pas la mer.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-uz.webp",
+    "legende": "Ouzbékistan"
+   }
+  },
+  {
+   "texte": "Et vous, qu'emporteriez-vous pour un si long voyage ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que mettre dans la valise ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé précieux comme la soie, Sofia !"
+ },
+ "carte": 581,
+ "pays": "uz",
+ "relu": true,
+ "date": "2028-01-20"
+}

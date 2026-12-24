@@ -1,0 +1,120 @@
+{
+ "id": "devoir-166",
+ "serie": "devoir",
+ "lecon": 166,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Les unités de mesure",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les unités de mesure",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les unités de mesure.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 166,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Les unités ont des préfixes qui disent combien elles valent : kilo veut dire mille, centi un centième, milli un millième.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 166
+   }
+  },
+  {
+   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm. Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 000 mm",
+    "src": 166,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Contenances : 1 L = 100 cL = 1 000 mL, et 1 hL = 100 L.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 000 mL",
+    "src": 166,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On choisit l'unité adaptée : la masse d'une fourmi en milligrammes, celle d'un camion en tonnes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 166,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le préfixe « kilo » vient du grec et veut dire « mille ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 166,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "kilo",
+     "centi",
+     "milli",
+     "1 000 mm",
+     "1 000 mL"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 166,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-15"
+}

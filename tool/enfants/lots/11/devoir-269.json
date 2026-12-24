@@ -1,0 +1,157 @@
+{
+ "id": "devoir-269",
+ "serie": "devoir",
+ "lecon": 269,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Fort ou doux : les nuances",
+ "badge": "Mon devoir : La musique",
+ "accroche": "Fort ou doux : les nuances",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Fort ou doux : les nuances.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 269,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "Un son peut être fort ou doux : c'est son intensité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 269
+   }
+  },
+  {
+   "texte": "Les musiciens parlent de nuances et utilisent des mots italiens : piano veut dire doux, forte veut dire fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fort",
+     "doux",
+     "nuances",
+     "italiens",
+     "piano",
+     "forte"
+    ]
+   }
+  },
+  {
+   "texte": "Pianissimo, c'est très doux ; fortissimo, très fort.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fort",
+     "doux",
+     "Pianissimo",
+     "fortissimo"
+    ]
+   }
+  },
+  {
+   "texte": "Quand le son devient de plus en plus fort, c'est un crescendo, comme un orage qui approche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fort",
+     "crescendo"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il devient de plus en plus doux, c'est un decrescendo, comme un oiseau qui s'éloigne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "doux",
+     "decrescendo"
+    ]
+   }
+  },
+  {
+   "texte": "Attention à ne pas confondre : fort ou doux, ce n'est pas aigu ou grave.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fort",
+     "doux"
+    ]
+   }
+  },
+  {
+   "texte": "Une souris peut couiner doucement ou très fort : son cri reste aigu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fort",
+    "src": 269,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le piano s'appelait d'abord « pianoforte » : on l'a nommé ainsi parce qu'il peut jouer doux ou fort, selon la force avec laquelle on appuie sur les touches.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 269,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fort",
+     "doux",
+     "intensité",
+     "nuances",
+     "italiens",
+     "piano"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 269,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-26"
+}

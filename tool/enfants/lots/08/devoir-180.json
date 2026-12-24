@@ -1,0 +1,146 @@
+{
+ "id": "devoir-180",
+ "serie": "devoir",
+ "lecon": 180,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Tengo … años : dire son âge",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Tengo … años : dire son âge",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Tengo … años : dire son âge.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 180,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour dire son âge en espagnol, on dit Tengo … años (tén-go … a-gnoss).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 180
+   }
+  },
+  {
+   "texte": "Mot à mot, cela veut dire « j'ai … ans », comme en français ! Exemples : Tengo seis años : j'ai 6 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Tengo seis años",
+    "src": 180,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Tengo siete años : j'ai 7 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Tengo siete años",
+    "src": 180,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander l'âge de quelqu'un, on dit ¿Cuántos años tienes? (kouann-toss a-gnoss tié-nèss) : quel âge as-tu ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Cuántos años tienes?",
+    "src": 180,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Attention à la lettre ñ : elle porte une petite vague et se prononce « gn », comme dans montagne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gn",
+    "src": 180,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Maintenant, tu peux tout dire d'un coup : « ¡Hola! Me llamo Lapinou. Tengo ocho años. » Bonjour, je m'appelle Lapinou, j'ai 8 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 180,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, on dit « je suis » sept ans, alors qu'en espagnol, comme en français, on dit « j'ai » sept ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 180,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tengo … años",
+     "Tengo seis años",
+     "Tengo siete años",
+     "¿Cuántos años tienes?",
+     "gn"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 180,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-29"
+}

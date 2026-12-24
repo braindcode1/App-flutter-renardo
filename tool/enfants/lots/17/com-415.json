@@ -1,0 +1,82 @@
+{
+ "id": "com-415",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 203,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le chantier de la phrase",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui a mélangé les briques de ma phrase ?",
+ "pages": [
+  {
+   "texte": "Au chantier de la phrase, les briques sont des mots. Et elles sont toutes mélangées !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chat",
+     "dort",
+     "Le",
+     "petit"
+    ]
+   }
+  },
+  {
+   "texte": "Je touche les briques dans le bon ordre pour construire une phrase qui veut dire quelque chose.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis les mots",
+     "Je cherche l'ordre",
+     "Je construis"
+    ]
+   }
+  },
+  {
+   "texte": "Deux indices m'aident : la majuscule va au début, et le point va à la fin.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au début",
+     "lignes": [
+      "la majuscule"
+     ]
+    },
+    "droite": {
+     "titre": "À la fin",
+     "lignes": [
+      "le point"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et voilà le travail : « Le petit chat dort sur le tapis. » Chut, ne le réveillez pas !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le petit chat",
+     "dort",
+     "sur le tapis."
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Mettez votre casque de chantier !",
+  "titre": "Le chantier de la phrase",
+  "texte": "Rangez les mots pour bâtir la phrase",
+  "kit": "chantier-phrase",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ta phrase tient debout, Samuel !"
+ },
+ "carte": 203,
+ "pays": "sz",
+ "relu": true,
+ "date": "2028-02-19"
+}

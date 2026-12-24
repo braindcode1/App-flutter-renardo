@@ -1,0 +1,66 @@
+{
+ "id": "com-118",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 138,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La grue des phrases",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une grue qui soulève des mots ?",
+ "pages": [
+  {
+   "texte": "Riko a une grue très spéciale : elle ne soulève pas des briques, elle soulève des mots !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chaque matin",
+     "Léa",
+     "dessine"
+    ]
+   }
+  },
+  {
+   "texte": "Je cherche le morceau qu'on peut déplacer ou enlever sans abîmer la phrase. Je le touche, et hop !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avec",
+     "lignes": [
+      "Chaque matin,",
+      "Léa dessine."
+     ]
+    },
+    "droite": {
+     "titre": "Sans",
+     "lignes": [
+      "Léa dessine."
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "La phrase tient encore debout ? Alors, j'ai trouvé un complément qui se déplace !",
+   "dessin": {
+    "type": "question",
+    "texte": "Léa dessine dans la cour. Que lève la grue ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez conduire la grue avec moi !",
+  "titre": "La grue des phrases",
+  "texte": "Je lève le morceau qu'on peut déplacer.",
+  "kit": "grue-phrases",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel as de la grue, Samuel !"
+ },
+ "carte": 138,
+ "pays": "us",
+ "relu": true,
+ "date": "2027-04-28"
+}

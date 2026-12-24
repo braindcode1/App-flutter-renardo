@@ -1,0 +1,73 @@
+{
+ "id": "com-128",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 308,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Vivant ou pas ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un nuage bouge. Est-il vivant ?",
+ "pages": [
+  {
+   "texte": "Un nuage bouge, une voiture aussi. Pourtant, ils ne sont pas vivants !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un nuage",
+     "une voiture",
+     "un robot"
+    ]
+   }
+  },
+  {
+   "texte": "Mon secret : un être vivant naît, grandit et meurt. La fleur aussi, elle est vivante !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Il naît",
+     "Il grandit",
+     "Il meurt"
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde ce qui arrive sur le tapis. Je touche « Vivant » ou « Non vivant », et je range !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Vivant",
+     "lignes": [
+      "un arbre",
+      "une fourmi",
+      "un champignon"
+     ]
+    },
+    "droite": {
+     "titre": "Non vivant",
+     "lignes": [
+      "un caillou",
+      "une chaise",
+      "le vent"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez trier avec moi !",
+  "titre": "Vivant ou pas ?",
+  "texte": "Vivant ou non vivant ? Je choisis le panier.",
+  "kit": "vivant-ou-pas",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tout est bien trié, bravo Zoé !"
+ },
+ "carte": 308,
+ "pays": "ph",
+ "relu": true,
+ "date": "2027-05-08"
+}

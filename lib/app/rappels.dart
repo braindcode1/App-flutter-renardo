@@ -18,19 +18,19 @@ typedef TexteRappel = ({String titre, String texte});
 /// phrases ci-dessous (le défi de demain n'est tiré que demain). Jamais de reproche : une invitation.
 abstract final class TextesRappel {
   static TexteRappel duJour(Defi d, int serie) => (
-    titre: 'Renardeau t\'attend pour le défi du jour 🦊',
+    titre: 'Riko t\'attend pour le défi du jour 🐰',
     texte:
         'Aujourd\'hui : la leçon « ${d.lecon.titre} », puis le jeu « ${d.jeu.titre} ». '
         '${serie > 0 ? 'Déjà $serie jour${serie > 1 ? 's' : ''} de suite, bravo !' : '1 jour, 1 leçon, 1 jeu : on y va ?'}',
   );
 
   static const suivants = <TexteRappel>[
-    (titre: 'C\'est l\'heure du défi avec Renardeau ! 🦊', texte: 'Une petite leçon, puis un jeu : 1 jour, 1 leçon, 1 jeu. Tu viens ?'),
-    (titre: 'Renardeau a préparé ton défi ⭐', texte: 'Une leçon surprise et un jeu t\'attendent. À faire avec un adulte à côté de toi.'),
-    (titre: 'Psst… c\'est Renardeau ! 🦊', texte: 'Ta série de défis continue ? Une leçon, un jeu, et une étoile de plus.'),
-    (titre: 'Le défi du jour est prêt ! 🎲', texte: 'Apprends quelque chose de nouveau, puis amuse-toi : Renardeau t\'attend dans Ma classe.'),
-    (titre: 'Renardeau a une idée pour toi 💡', texte: 'Dix minutes pour une leçon, cinq pour un jeu. C\'est parti ?'),
-    (titre: 'Ding ! Défi du jour 🔔', texte: 'Renardeau a sorti ton cahier et ton jeu préféré. On fait le défi ensemble ?'),
+    (titre: 'C\'est l\'heure du défi avec Riko ! 🐰', texte: 'Une petite leçon, puis un jeu : 1 jour, 1 leçon, 1 jeu. Tu viens ?'),
+    (titre: 'Riko a préparé ton défi ⭐', texte: 'Une leçon surprise et un jeu t\'attendent. À faire avec un adulte à côté de toi.'),
+    (titre: 'Psst… c\'est Riko ! 🐰', texte: 'Ta série de défis continue ? Une leçon, un jeu, et une étoile de plus.'),
+    (titre: 'Le défi du jour est prêt ! 🎲', texte: 'Apprends quelque chose de nouveau, puis amuse-toi : Riko t\'attend dans Ma classe.'),
+    (titre: 'Riko a une idée pour toi 💡', texte: 'Dix minutes pour une leçon, cinq pour un jeu. C\'est parti ?'),
+    (titre: 'Ding ! Défi du jour 🔔', texte: 'Riko a sorti ton cahier et ton jeu préféré. On fait le défi ensemble ?'),
   ];
 }
 
@@ -49,7 +49,7 @@ abstract final class Rappels {
     android: AndroidNotificationDetails(
       'defi_du_jour',
       'Défi du jour',
-      channelDescription: 'Le rappel de Renardeau à 17 h : 1 jour, 1 leçon, 1 jeu.',
+      channelDescription: 'Le rappel de Riko à 17 h : 1 jour, 1 leçon, 1 jeu.',
       importance: Importance.defaultImportance,
       priority: Priority.defaultPriority,
       icon: 'ic_stat_defi',

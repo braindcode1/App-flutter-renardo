@@ -1,0 +1,145 @@
+{
+ "id": "devoir-375",
+ "serie": "devoir",
+ "lecon": 375,
+ "matiere": "securite",
+ "eleve": "fatou",
+ "titre": "Éviter les chutes et les coupures",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Éviter les chutes et les coupures",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Éviter les chutes et les coupures.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 375,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "À la maison, on peut tomber : dans l'escalier, sur un sol mouillé, en trébuchant sur un jouet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 375
+   }
+  },
+  {
+   "texte": "Les bons réflexes : tenir la rampe, marcher sans courir, ranger ses jouets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "tenir la rampe",
+     "marcher sans courir",
+     "ranger ses jouets"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On ne grimpe jamais sur le rebord d'une fenêtre ou sur la rambarde d'un balcon, et on ne pousse ni chaise ni meuble devant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fenêtre",
+    "src": 375,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour éviter les coupures, on utilise des ciseaux à bouts ronds et on les porte pointes vers le bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "coupures",
+     "pointes vers le bas"
+    ]
+   }
+  },
+  {
+   "texte": "Les couteaux pointus, c'est avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 375,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si un verre se casse, tu ne ramasses pas les morceaux : tu restes à l'écart et tu appelles un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "appelles un adulte",
+    "src": 375,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Chez les enfants, les chutes sont les accidents les plus fréquents à la maison : ranger et tenir la rampe suffit souvent à les éviter.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 375,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tomber",
+     "tenir la rampe",
+     "ranger ses jouets",
+     "fenêtre",
+     "coupures",
+     "pointes vers le bas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 375,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-10"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "devoir-344",
+ "serie": "devoir",
+ "lecon": 344,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Le cerveau, chef d'orchestre",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Le cerveau, chef d'orchestre",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le cerveau, chef d'orchestre.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 344,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Ton cerveau est bien protégé dans ton crâne. C'est le chef d'orchestre du corps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 344
+   }
+  },
+  {
+   "texte": "Les sens lui envoient des informations par les nerfs : « le ballon arrive ! ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sens",
+     "nerfs"
+    ]
+   }
+  },
+  {
+   "texte": "Le cerveau décide, puis il envoie un ordre aux muscles, toujours par les nerfs, en passant par la moelle épinière, cachée dans la colonne vertébrale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cerveau",
+     "nerfs",
+     "muscles",
+     "moelle épinière"
+    ]
+   }
+  },
+  {
+   "texte": "Les muscles se contractent et tirent sur les os : tu tends les bras et tu attrapes le ballon !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "muscles",
+    "src": 344,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Tout cela se passe en une fraction de seconde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 344,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Certains gestes sont des réflexes : si tu touches un objet brûlant, ta main se retire toute seule, avant même que tu aies le temps d'y penser.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réflexes",
+    "src": 344,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le cerveau d'un adulte pèse environ 1,4 kilogramme et il continue de travailler pendant que tu dors.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 344,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cerveau",
+     "crâne",
+     "sens",
+     "nerfs",
+     "muscles",
+     "moelle épinière"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 344,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-10"
+}

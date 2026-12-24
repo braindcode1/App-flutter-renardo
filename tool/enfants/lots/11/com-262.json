@@ -1,0 +1,72 @@
+{
+ "id": "com-262",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 519,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "Le palier de température",
+ "badge": "Chloé présente son cours",
+ "accroche": "Ma glace chauffe, mais le thermomètre ne bouge plus !",
+ "pages": [
+  {
+   "texte": "Je laisse de la glace se réchauffer. La température monte, puis elle reste bloquée à 0 degré. Mystère !",
+   "dessin": {
+    "type": "question",
+    "texte": "Le thermomètre est-il cassé ?"
+   }
+  },
+  {
+   "texte": "Pas du tout ! Pendant ce temps, la glace fond. Le moment où la courbe est plate s'appelle un palier.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans l'exemple, le palier va de 4 à 10 minutes : il dure donc 6 minutes.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 − 4 = 6 minutes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand toute la glace a fondu, la courbe remonte. Le palier est l'indice d'un changement d'état !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ça monte",
+     "Palier à 0 °C",
+     "Ça remonte"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau très salée gèle à une température plus basse. Voilà pourquoi la mer gèle moins facilement qu'un lac !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lac",
+     "lignes": [
+      "gèle plus facilement"
+     ]
+    },
+    "droite": {
+     "titre": "Mer",
+     "lignes": [
+      "gèle moins facilement"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Chloé, tu atteins un beau palier !"
+ },
+ "carte": 519,
+ "pays": "tj",
+ "relu": true,
+ "date": "2027-09-19"
+}

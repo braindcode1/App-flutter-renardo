@@ -1,0 +1,59 @@
+{
+ "id": "com-394",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 469,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La ronde des mois",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quel mois vient juste après février ?",
+ "pages": [
+  {
+   "texte": "Oh non, des mois ont disparu du calendrier ! Il faut les remettre à leur place.",
+   "dessin": {
+    "type": "question",
+    "texte": "Janvier, février… et après ?"
+   }
+  },
+  {
+   "texte": "Je les range dans l'ordre. Ensuite, je trouve le mois juste avant ou juste après.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "janvier",
+     "février",
+     "mars",
+     "avril"
+    ]
+   }
+  },
+  {
+   "texte": "Pour m'aider, je pense aux fêtes : la galette en janvier, la musique en juin, la rentrée en septembre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "janvier : la galette",
+     "juin : la fête de la musique",
+     "septembre : la rentrée"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "La ronde commence !",
+  "titre": "La ronde des mois",
+  "texte": "Remets les mois dans l'ordre.",
+  "kit": "ronde-des-mois",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Exposé pour toute l'année, Samuel !"
+ },
+ "carte": 469,
+ "pays": "ae",
+ "relu": true,
+ "date": "2028-01-29"
+}

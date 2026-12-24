@@ -1,0 +1,75 @@
+{
+ "id": "com-054",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 579,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Dans l'eau, je flotte",
+ "badge": "Awa présente son cours",
+ "accroche": "Pourquoi mon corps remonte-t-il tout seul dans l'eau ?",
+ "pages": [
+  {
+   "texte": "À la piscine, toujours avec un adulte tout près, j'entre dans l'eau doucement. Brr, ça chatouille !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je souffle des bulles, puis je mets la tête sous l'eau. Surprise : mon corps remonte !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'entre doucement",
+     "Je souffle des bulles",
+     "Tête sous l'eau",
+     "Mon corps remonte !"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau me pousse vers le haut, et l'air dans mes poumons m'aide aussi à flotter.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l'eau pousse",
+     "l'air aide",
+     "je flotte"
+    ]
+   }
+  },
+  {
+   "texte": "Pour faire l'étoile, je m'allonge sur le dos et je reste calme. Quand le corps est raide, c'est plus dur !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Calme",
+     "lignes": [
+      "l'eau me porte"
+     ]
+    },
+    "droite": {
+     "titre": "Raide",
+     "lignes": [
+      "c'est plus difficile"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On flotte un peu mieux dans la mer. Vous savez pourquoi ? Parce qu'elle est salée !",
+   "dessin": {
+    "type": "question",
+    "texte": "Pourquoi flotte-t-on mieux en mer ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu flottes comme une étoile, Awa !"
+ },
+ "carte": 579,
+ "pays": "uz",
+ "relu": true,
+ "date": "2027-02-23"
+}

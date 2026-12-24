@@ -1,0 +1,157 @@
+{
+ "id": "devoir-259",
+ "serie": "devoir",
+ "lecon": 259,
+ "matiere": "art",
+ "eleve": "ines",
+ "titre": "Couleurs chaudes et froides",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Couleurs chaudes et froides",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Couleurs chaudes et froides.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 259,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Certaines couleurs nous font penser à la chaleur : ce sont les couleurs chaudes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 259
+   }
+  },
+  {
+   "texte": "Le rouge, l'orange et le jaune rappellent le feu, le soleil et les feuilles d'automne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "orange",
+     "jaune"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres couleurs nous font penser au froid ou à la fraîcheur : ce sont les couleurs froides.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "couleurs froides",
+    "src": 259,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le bleu, le vert et le violet rappellent l'eau, la glace, la forêt ou la nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bleu",
+     "vert",
+     "violet"
+    ]
+   }
+  },
+  {
+   "texte": "Les artistes choisissent leurs couleurs pour donner une impression : un dessin plein de rouge et d'orange semble joyeux et chaleureux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "orange",
+     "impression"
+    ]
+   }
+  },
+  {
+   "texte": "Un dessin tout en bleu semble calme ou froid.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bleu",
+    "src": 259,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les couleurs ne changent pas la température : elles changent ce que l'on ressent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 259,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes que les étoiles rouges : en vrai, le bleu peut être très chaud !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 259,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleurs chaudes",
+     "rouge",
+     "orange",
+     "jaune",
+     "couleurs froides",
+     "bleu"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 259,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-16"
+}

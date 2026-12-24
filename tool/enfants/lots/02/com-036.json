@@ -1,0 +1,80 @@
+{
+ "id": "com-036",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 367,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Traverser la rue avec un adulte",
+ "badge": "Inès présente son cours",
+ "accroche": "Pourquoi regarder à gauche deux fois ?",
+ "pages": [
+  {
+   "texte": "Dans la rue, je donne la main à un adulte et je marche du côté des maisons, loin des voitures.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Au passage pour piétons, je m'arrête. Je regarde à gauche, à droite, puis encore à gauche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je m'arrête",
+     "À gauche",
+     "À droite",
+     "Encore à gauche"
+    ]
+   }
+  },
+  {
+   "texte": "Quand les voitures sont arrêtées, je traverse en marchant, jamais en courant !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "passage pour piétons",
+      "en marchant"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "entre deux voitures",
+      "en courant"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Même en freinant fort, une voiture a besoin de plusieurs mètres pour s'arrêter. Alors, on attend !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Elle freine",
+     "Elle roule encore",
+     "Elle s'arrête"
+    ]
+   }
+  },
+  {
+   "texte": "Et le soir, comment être vu de loin ? Avec des vêtements clairs et des bandes réfléchissantes !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vêtements clairs",
+     "bandes réfléchissantes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "La prudence, tu connais, Inès !"
+ },
+ "carte": 367,
+ "pays": "bz",
+ "relu": true,
+ "date": "2027-02-05"
+}

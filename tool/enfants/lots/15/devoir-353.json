@@ -1,0 +1,167 @@
+{
+ "id": "devoir-353",
+ "serie": "devoir",
+ "lecon": 353,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Le pion, la tour et le fou",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Le pion, la tour et le fou",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le pion, la tour et le fou.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 353,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Le pion avance tout droit, d'une case à la fois. À son tout premier coup, il peut avancer de deux cases.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 353
+   }
+  },
+  {
+   "texte": "Il ne recule jamais. Attention : il prend en diagonale, d'une case vers l'avant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jamais",
+     "prend en diagonale",
+     "diagonale"
+    ]
+   }
+  },
+  {
+   "texte": "S'il arrive au bout de l'échiquier, il se transforme : c'est la promotion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "promotion",
+    "src": 353,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il devient la pièce de ton choix, sauf un roi, et souvent une dame.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 353,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La tour glisse en ligne droite, sur les rangées et les colonnes, d'autant de cases qu'elle veut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tour",
+     "ligne droite"
+    ]
+   }
+  },
+  {
+   "texte": "Le fou glisse en diagonale, lui aussi aussi loin qu'il veut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fou",
+     "diagonale"
+    ]
+   }
+  },
+  {
+   "texte": "La tour et le fou ne sautent jamais par-dessus une autre pièce.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jamais",
+     "tour",
+     "fou"
+    ]
+   }
+  },
+  {
+   "texte": "Pour prendre une pièce adverse, tu poses ta pièce sur sa case et tu la retires de l'échiquier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "prendre",
+    "src": 353,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chaque joueur a un fou qui voyage sur les cases claires et un fou qui voyage sur les cases foncées : un fou ne change jamais de couleur.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 353,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pion",
+     "tout droit",
+     "deux cases",
+     "jamais",
+     "prend en diagonale",
+     "promotion"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 353,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-19"
+}

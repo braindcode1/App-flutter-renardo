@@ -1,0 +1,104 @@
+{
+ "id": "devoir-008",
+ "serie": "devoir",
+ "lecon": 8,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Explique-moi comme si j'avais 8 ans",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Explique-moi comme si j'avais 8 ans",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Explique-moi comme si j'avais 8 ans.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 8,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Parfois, une explication est pleine de mots compliqués.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 8
+   }
+  },
+  {
+   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans », « Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 8,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 8,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 8,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 8,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-08"
+}

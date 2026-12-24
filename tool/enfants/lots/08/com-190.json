@@ -1,0 +1,76 @@
+{
+ "id": "com-190",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 583,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Savoir nager en sécurité",
+ "badge": "Kenji présente son cours",
+ "accroche": "Bien nager, c'est nager vite ?",
+ "pages": [
+  {
+   "texte": "Pour savoir nager en sécurité, pas besoin d'aller vite : il faut aussi savoir flotter et se reposer.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Pas une course",
+     "lignes": [
+      "aucun temps limité"
+     ]
+    },
+    "droite": {
+     "titre": "Mais savoir",
+     "lignes": [
+      "nager",
+      "flotter"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "L'attestation se passe en CM1, en CM2 ou en sixième. C'est un parcours, sans lunettes !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "J'entre dans l'eau en chute arrière, je passe sous un obstacle, je nage sur le ventre, puis sur le dos.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La chute arrière",
+     "Sous l'obstacle",
+     "Sur le ventre",
+     "Sur le dos"
+    ]
+   }
+  },
+  {
+   "texte": "Je fais aussi du surplace pendant 15 secondes. Je flotte, je respire, tout va bien !",
+   "dessin": {
+    "type": "mot",
+    "mot": "15 secondes"
+   }
+  },
+  {
+   "texte": "Et même avec l'attestation, on se baigne dans une zone surveillée, et jamais seul.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une zone surveillée",
+     "jamais seul"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Comme un poisson dans l'eau, Kenji !"
+ },
+ "carte": 583,
+ "pays": "by",
+ "relu": true,
+ "date": "2027-07-09"
+}

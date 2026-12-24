@@ -1,0 +1,71 @@
+{
+ "id": "com-313",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 277,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "À quoi sert cet objet ?",
+ "badge": "Malik présente son cours",
+ "accroche": "Pourquoi la cuillère est-elle creuse ?",
+ "pages": [
+  {
+   "texte": "Un objet est fabriqué par les humains. Un caillou, lui, se trouve dans la nature.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Objet fabriqué",
+     "lignes": [
+      "une chaise",
+      "un crayon"
+     ]
+    },
+    "droite": {
+     "titre": "Dans la nature",
+     "lignes": [
+      "un caillou",
+      "une feuille d'arbre"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Chaque objet sert à quelque chose. Pour le dire, j'utilise un verbe : couper, éclairer, boire.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les ciseaux : couper",
+     "la lampe : éclairer",
+     "le verre : boire"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La forme aide aussi : la cuillère est creuse pour garder la soupe !",
+   "dessin": {
+    "type": "mot",
+    "mot": "forme et usage"
+   }
+  },
+  {
+   "texte": "Les premières cuillères étaient en bois, en os ou faites avec des coquillages. Et la vôtre ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois",
+     "os",
+     "coquillages"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé très utile, Malik !"
+ },
+ "carte": 277,
+ "pays": "us",
+ "relu": true,
+ "date": "2027-11-09"
+}

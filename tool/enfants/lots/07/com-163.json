@@ -1,0 +1,71 @@
+{
+ "id": "com-163",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 280,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La plante pas à pas",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment une graine devient-elle une fleur ?",
+ "pages": [
+  {
+   "texte": "Une toute petite graine… et bientôt une fleur ! Mais que se passe-t-il entre les deux ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que devient la graine ?"
+   }
+  },
+  {
+   "texte": "D'abord, la racine sort. Ensuite, la tige monte et les feuilles poussent. Enfin, la fleur s'ouvre !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La racine sort",
+     "La tige monte",
+     "Les feuilles poussent",
+     "La fleur s'ouvre"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le jeu, je touche les pots dans l'ordre, de la graine jusqu'à la fleur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "graine",
+     "pousse",
+     "plante",
+     "fleur"
+    ]
+   }
+  },
+  {
+   "texte": "La fleur donne un fruit, avec de nouvelles graines dedans. Et tout recommence !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "la graine",
+     "la plante",
+     "la fleur",
+     "le fruit"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez faire pousser une fleur !",
+  "titre": "La plante pas à pas",
+  "texte": "Je touche les pots dans le bon ordre.",
+  "kit": "graine-plante",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as la main verte, Samuel !"
+ },
+ "carte": 280,
+ "pays": "lv",
+ "relu": true,
+ "date": "2027-06-12"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "com-060",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 4,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "IA ou pas IA ?",
+ "badge": "Zoé présente son cours",
+ "accroche": "Ta calculatrice est-elle intelligente ?",
+ "pages": [
+  {
+   "texte": "L'I.A. se cache dans des objets de tous les jours. Venez, on la cherche !",
+   "dessin": {
+    "type": "question",
+    "texte": "I.A. ou pas I.A. ?"
+   }
+  },
+  {
+   "texte": "Le téléphone qui reconnaît un visage ? I.A. ! L'application qui propose la prochaine chanson ? I.A. !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Reconnaître un visage",
+     "Proposer une chanson",
+     "Souligner les fautes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et la calculatrice ? Non ! Elle suit des règles fixes et n'apprend rien avec des exemples.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "I.A.",
+     "lignes": [
+      "apprend",
+      "avec des exemples"
+     ]
+    },
+    "droite": {
+     "titre": "Calculatrice",
+     "lignes": [
+      "suit des règles fixes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Une calculatrice ne se trompe pas en calcul, mais elle ne me racontera jamais une histoire !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "calculer : oui",
+     "raconter : non"
+    ]
+   }
+  },
+  {
+   "texte": "Et chez vous, quel objet utilise de l'I.A. ? Menez l'enquête !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien trié, Zoé, sans calculatrice !"
+ },
+ "carte": 4,
+ "pays": "fi",
+ "relu": true,
+ "date": "2027-03-01"
+}

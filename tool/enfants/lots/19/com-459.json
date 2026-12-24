@@ -1,0 +1,73 @@
+{
+ "id": "com-459",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 307,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Où vivent les habitants de la France ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "68 millions d'habitants… mais où sont-ils tous ?",
+ "pages": [
+  {
+   "texte": "La France compte environ 68 millions d'habitants. Mais ils ne vivent pas tous au même endroit !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La plupart habitent en ville. Les plus grandes sont Paris, Marseille, Lyon et Toulouse.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Paris",
+     "Marseille",
+     "Lyon",
+     "Toulouse"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a aussi beaucoup de monde au bord de la mer et dans les grandes vallées.",
+   "dessin": {
+    "type": "mot",
+    "mot": "littoral"
+   }
+  },
+  {
+   "texte": "En montagne et dans certaines campagnes, il y a moins d'habitants, et les villages sont petits.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Très peuplé",
+     "lignes": [
+      "les villes",
+      "le littoral"
+     ]
+    },
+    "droite": {
+     "titre": "Peu peuplé",
+     "lignes": [
+      "les montagnes",
+      "certaines campagnes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au total, la France a près de 35 000 communes ! Et la vôtre, elle est grande ou petite ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Votre commune : grande ou petite ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu connais la France, Lucía !"
+ },
+ "carte": 307,
+ "pays": "gm",
+ "relu": true,
+ "date": "2028-04-03"
+}

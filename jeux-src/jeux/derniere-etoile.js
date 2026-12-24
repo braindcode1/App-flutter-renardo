@@ -169,7 +169,7 @@ export default {
 
     /** Après deux manches d'essai, Renardeau montre la stratégie des multiples de 4. */
     const expliquer = async () => {
-      hud.consigne("L'astuce de Renardeau");
+      hud.consigne("L'astuce de Riko");
       poserEtoiles(4);
       const lignes = [
         ["J'ai observé et j'ai trouvé une stratégie : laisse 4 étoiles à la souris !", 4.5],

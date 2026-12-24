@@ -1,0 +1,69 @@
+{
+ "id": "com-048",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 194,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory de la République",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui travaille au palais de l'Élysée ?",
+ "pages": [
+  {
+   "texte": "Le maire, les députés, les juges… Chacun travaille quelque part. Mais où ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui travaille où ?"
+   }
+  },
+  {
+   "texte": "Riko pose une question, et je touche le bon panneau. Pour la réentendre, je touche Riko !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute Riko",
+     "Je réfléchis",
+     "Je touche un panneau"
+    ]
+   }
+  },
+  {
+   "texte": "Le maire est à la mairie, les députés à l'Assemblée nationale et le président au palais de l'Élysée.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Maire : la mairie",
+     "Députés : l'Assemblée nationale",
+     "Président : l'Élysée",
+     "Juges : le tribunal"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et les pompiers, vous savez où ils travaillent ? À la caserne !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les pompiers",
+     "la caserne"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Chacun à sa place !",
+  "titre": "Le memory de la République",
+  "texte": "Touche le bon panneau pour chaque métier.",
+  "kit": "republique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu connais la République, Lucía !"
+ },
+ "carte": 194,
+ "pays": "br",
+ "relu": true,
+ "date": "2027-02-17"
+}

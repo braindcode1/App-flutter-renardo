@@ -1,0 +1,76 @@
+{
+ "id": "com-340",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 340,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Danser et suivre un rythme",
+ "badge": "Kenji présente son cours",
+ "accroche": "Les abeilles dansent-elles pour s'amuser ?",
+ "pages": [
+  {
+   "texte": "Danser, c'est parler avec son corps : léger comme une plume, ou lourd comme un ours !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Léger",
+     "lignes": [
+      "comme une plume"
+     ]
+    },
+    "droite": {
+     "titre": "Lourd",
+     "lignes": [
+      "comme un ours"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'écoute la pulsation, le battement régulier de la musique. Je tape dans mes mains sur chaque temps.",
+   "dessin": {
+    "type": "mot",
+    "mot": "pulsation"
+   }
+  },
+  {
+   "texte": "Ensuite, je fais un enchaînement : deux pas à droite, deux pas à gauche, un tour, et je salue.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "2 pas à droite",
+     "2 pas à gauche",
+     "un tour",
+     "je salue"
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles aussi dansent ! Elles dessinent un huit pour dire aux autres où trouver des fleurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "abeilles",
+     "un huit",
+     "des fleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Qui veut inventer une danse avec moi à la récré ?",
+   "dessin": {
+    "type": "question",
+    "texte": "On danse ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé a du rythme, Kenji !"
+ },
+ "carte": 340,
+ "pays": "kz",
+ "relu": true,
+ "date": "2027-12-06"
+}

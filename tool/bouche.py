@@ -159,7 +159,7 @@ def haut_du_visage(A, T, os_):
 
 
 def main():
-    A, T, image = lire(RACINE / 'assets/3d/renardeau.glb')
+    A, T, image = lire(RACINE / 'tool/riko/renardeau-origine.glb')
     nb_sommets, nb_indices = len(A['POSITION']), T.size
     q = A['POSITION']
     P = tout = np.stack([q[:, 0], -q[:, 2], q[:, 1]], 1) * E + DECAL

@@ -1,0 +1,78 @@
+{
+ "id": "com-409",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 607,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Le carnaval des sons d'animaux",
+ "badge": "Priya présente son cours",
+ "accroche": "Un éléphant qui danse la valse, ça s'entend ?",
+ "pages": [
+  {
+   "texte": "En 1886, Camille Saint-Saëns fait entrer tout un zoo dans la musique : c'est Le Carnaval des animaux !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il n'y a pas de paroles. Le lion rugit au piano, l'éléphant danse avec la contrebasse, très grave.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Lion : piano",
+     "Éléphant : contrebasse",
+     "Cygne : violoncelle"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le plus drôle, ce sont les tortues : elles dansent le cancan, un air très rapide, mais joué très lentement !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le cancan",
+     "lignes": [
+      "très rapide"
+     ]
+    },
+    "droite": {
+     "titre": "Les tortues",
+     "lignes": [
+      "très lentes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour deviner l'animal, j'écoute : est-ce grave ou aigu ? Lent ou rapide ? Lourd ou léger ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grave",
+     "aigu",
+     "lent",
+     "rapide",
+     "lourd",
+     "léger"
+    ]
+   }
+  },
+  {
+   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Et vous, quelle musique pour une fourmi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle musique pour une fourmi ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle oreille, Priya !"
+ },
+ "carte": 607,
+ "pays": "ba",
+ "relu": true,
+ "date": "2028-02-13"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "com-275",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 315,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "À quoi ça sert ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une loupe, un balai, une gomme : à quoi ça sert ?",
+ "pages": [
+  {
+   "texte": "Et si j'essayais de manger ma soupe avec des ciseaux ? Raté ! Chaque objet a son utilité.",
+   "dessin": {
+    "type": "question",
+    "texte": "Des ciseaux pour la soupe ?"
+   }
+  },
+  {
+   "texte": "Dans le jeu, un objet s'allume sur l'étagère. Je touche le bouton qui dit à quoi il sert.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un objet s'allume",
+     "À quoi sert-il ?",
+     "Je touche le bouton"
+    ]
+   }
+  },
+  {
+   "texte": "Les ciseaux coupent, la gomme efface, la loupe montre en grand. Et l'aiguille, elle sert à coudre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Les ciseaux : couper",
+     "La gomme : effacer",
+     "La loupe : voir en grand",
+     "L'aiguille : coudre"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je trouve à quoi sert l'objet !",
+  "titre": "À quoi ça sert ?",
+  "texte": "Couper, effacer, éclairer… que choisir ?",
+  "kit": "objet-fonction",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé qui sert, bravo Zoé !"
+ },
+ "carte": 315,
+ "pays": "rw",
+ "relu": true,
+ "date": "2027-10-02"
+}

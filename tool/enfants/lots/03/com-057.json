@@ -1,0 +1,76 @@
+{
+ "id": "com-057",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 589,
+ "matiere": "apprendre",
+ "eleve": "lucas",
+ "titre": "Plusieurs professeurs, un seul agenda",
+ "badge": "Lucas présente son cours",
+ "accroche": "Où noter un devoir pour ne jamais l'oublier ?",
+ "pages": [
+  {
+   "texte": "Avec plusieurs professeurs, une seule personne voit tous mes devoirs : moi ! Il me faut un bon agenda.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Règle numéro un : j'écris le devoir au jour où il faut le rendre, pas au jour où il est donné.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "le jour où je rends"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "le jour où il est donné"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Règle numéro deux : je note la matière, le travail et la page. « Faire les maths », c'est trop vague !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Maths",
+     "Exercice 4",
+     "Page 32"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Règle numéro trois : je regarde plus loin que demain, et j'écris des petits rappels.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je note",
+     "Je me rappelle",
+     "Je fais",
+     "Je coche !"
+    ]
+   }
+  },
+  {
+   "texte": "Agenda vient du latin et veut dire « les choses qui doivent être faites ». Tout est dans le mot !",
+   "dessin": {
+    "type": "mot",
+    "mot": "agenda"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "C'est noté, Lucas !"
+ },
+ "carte": 589,
+ "pays": "bn",
+ "relu": true,
+ "date": "2027-02-26"
+}

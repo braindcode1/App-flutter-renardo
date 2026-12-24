@@ -1,0 +1,139 @@
+{
+ "id": "devoir-446",
+ "serie": "devoir",
+ "lecon": 446,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Calculer de tête : ajouter 9, ajouter 11",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Calculer de tête : ajouter 9, ajouter 11",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Calculer de tête : ajouter 9, ajouter 11.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 446,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Ajouter 10, c'est facile : le chiffre des dizaines augmente de 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 446
+   }
+  },
+  {
+   "texte": "34 + 10 = 44. On s'en sert pour aller plus vite ! Pour ajouter 9, j'ajoute 10, puis j'enlève 1 : 34 + 9, c'est 44 - 1 = 43.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "34 + 10 = 44",
+     "44 − 1 = 43"
+    ]
+   }
+  },
+  {
+   "texte": "Pour ajouter 11, j'ajoute 10, puis j'ajoute encore 1 : 34 + 11, c'est 44 + 1 = 45.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "44 + 1 = 45"
+    ]
+   }
+  },
+  {
+   "texte": "Imagine une grenouille sur une ligne de nombres : elle fait un grand saut de 10, puis un petit pas pour se corriger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 446,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour enlever 9, c'est pareil, mais à l'envers. J'enlève 10, puis je rends 1 : 52 - 9, c'est 42 + 1 = 43.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "42 + 1 = 43"
+    ]
+   }
+  },
+  {
+   "texte": "Avec cette astuce, on calcule de tête, sans poser l'opération.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sans poser",
+    "src": 446,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "La même astuce marche avec 19 et 21 : pour ajouter 19, on ajoute 20 et on enlève 1. Ainsi, 34 + 19 = 53.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 446,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ajouter 9",
+     "enlève 1",
+     "ajouter 11",
+     "ajoute encore 1",
+     "enlever 9",
+     "rends 1"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 446,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-21"
+}

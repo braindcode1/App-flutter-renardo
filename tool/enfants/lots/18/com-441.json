@@ -1,0 +1,65 @@
+{
+ "id": "com-441",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 330,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Guinée équatoriale",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays d'Afrique où l'on parle espagnol ?",
+ "pages": [
+  {
+   "texte": "Hola ! On est en Afrique, et pourtant on parle espagnol. Bienvenue en Guinée équatoriale !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gq.webp",
+    "legende": "Guinée équatoriale"
+   }
+  },
+  {
+   "texte": "C'est le seul pays d'Afrique où l'espagnol est langue officielle. On y parle aussi français et portugais.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "espagnol",
+     "français",
+     "portugais"
+    ]
+   }
+  },
+  {
+   "texte": "La capitale est toute nouvelle : depuis 2026, c'est Ciudad de la Paz !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gq.webp",
+    "legende": "Ciudad de la Paz"
+   }
+  },
+  {
+   "texte": "Le pays est 20 fois plus petit que la France, mais son Pico Basilé dépasse 3 000 m !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pico Basilé : 3 011 m",
+     "20 fois plus petit que la France"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour finir, un poulet à la sauce d'arachide. Qui veut goûter ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut goûter ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Muy bien, Kenji !"
+ },
+ "carte": 330,
+ "pays": "gq",
+ "relu": true,
+ "date": "2028-03-16"
+}

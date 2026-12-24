@@ -1,0 +1,77 @@
+{
+ "id": "com-471",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 532,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le permis vélo",
+ "badge": "Mon jeu préféré",
+ "accroche": "Aurez-vous votre permis… vélo ?",
+ "pages": [
+  {
+   "texte": "À vélo aussi, il y a des règles ! Je commence par choisir le bon équipement.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un casque",
+     "une sonnette",
+     "des lumières",
+     "des freins"
+    ]
+   }
+  },
+  {
+   "texte": "Le casque est obligatoire avant 12 ans. Et il doit être bien attaché !",
+   "dessin": {
+    "type": "question",
+    "texte": "Votre casque est-il attaché ?"
+   }
+  },
+  {
+   "texte": "Ensuite, je roule sur la piste. Au stop, je m'arrête. Pour tourner à gauche, je tends le bras gauche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Stop : je m'arrête",
+     "Je tends le bras",
+     "Je tourne"
+    ]
+   }
+  },
+  {
+   "texte": "Un casque audio à vélo ? C'est interdit ! Il faut entendre ce qui se passe autour de soi.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Casque de vélo",
+     "lignes": [
+      "oui, bien attaché"
+     ]
+    },
+    "droite": {
+     "titre": "Casque audio",
+     "lignes": [
+      "interdit !"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En selle, et prudence !",
+  "titre": "Le permis vélo",
+  "texte": "Choisissez l'équipement et le bon geste",
+  "kit": "permis-velo",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Permis accordé, bravo Lucía !"
+ },
+ "carte": 532,
+ "pays": "ye",
+ "relu": true,
+ "date": "2028-04-15"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "com-069",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 551,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Chez les Romains ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Les Romains avaient-ils des autoroutes ?",
+ "pages": [
+  {
+   "texte": "Une route romaine est en chantier, et c'est moi qui pose les dalles !",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à bâtir une voie romaine ?"
+   }
+  },
+  {
+   "texte": "Je pose une dalle, puis je réponds à Riko. Chaque bonne réponse fait avancer la route jusqu'à la borne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je pose une dalle",
+     "Je réponds",
+     "La route avance",
+     "La borne !"
+    ]
+   }
+  },
+  {
+   "texte": "Les Romains ont construit des aqueducs, des arènes et des thermes. Mais ni les autoroutes ni les gares !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Romain",
+     "lignes": [
+      "des aqueducs",
+      "des arènes",
+      "des thermes"
+     ]
+    },
+    "droite": {
+     "titre": "Pas romain",
+     "lignes": [
+      "des gares",
+      "des autoroutes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et les châteaux forts, romains ou pas ? Pas romains ! Vous aviez trouvé ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "châteaux forts",
+     "pas romains !"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Au travail, les bâtisseurs !",
+  "titre": "Chez les Romains ?",
+  "texte": "Une bonne réponse, une dalle de plus !",
+  "kit": "voie",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ave, Lucía ! Belle route !"
+ },
+ "carte": 551,
+ "pays": "gm",
+ "relu": true,
+ "date": "2027-03-10"
+}

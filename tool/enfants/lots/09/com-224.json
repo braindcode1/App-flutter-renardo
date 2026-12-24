@@ -1,0 +1,77 @@
+{
+ "id": "com-224",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 267,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Israël",
+ "badge": "Je découvre le monde",
+ "accroche": "Hébreu, arabe, falafels : où sommes-nous ?",
+ "pages": [
+  {
+   "texte": "On s'envole vers Israël, un petit pays d'Asie au bord de la mer.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-il.webp",
+    "legende": "Israël"
+   }
+  },
+  {
+   "texte": "Là-bas, on parle surtout hébreu et arabe. Pour payer, on utilise le shekel.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hébreu",
+     "arabe",
+     "shekel"
+    ]
+   }
+  },
+  {
+   "texte": "Jérusalem est une ville sainte pour trois religions. Son statut de capitale est disputé avec les Palestiniens.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-il.webp",
+    "legende": "Jérusalem"
+   }
+  },
+  {
+   "texte": "Le pays est 27 fois plus petit que la France. Son sommet, le mont Méron, monte à 1 208 mètres.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Israël",
+     "lignes": [
+      "27 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "27 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Et pour le repas, je vous propose des falafels avec du houmous. Qui a faim ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Des falafels",
+     "Du houmous"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci pour ce beau voyage, Adam !"
+ },
+ "carte": 267,
+ "pays": "il",
+ "relu": true,
+ "date": "2027-08-12"
+}

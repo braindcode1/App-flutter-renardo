@@ -1,0 +1,142 @@
+{
+ "id": "devoir-074",
+ "serie": "devoir",
+ "lecon": 74,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "La naissance du judaïsme",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La naissance du judaïsme",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La naissance du judaïsme.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 74,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Au Proche-Orient, presque tous les peuples sont polythéistes : ils croient en plusieurs dieux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 74
+   }
+  },
+  {
+   "texte": "Au Ier millénaire avant Jésus-Christ existent deux petits royaumes, Israël et Juda.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Israël",
+     "Juda"
+    ]
+   }
+  },
+  {
+   "texte": "Les Hébreux, puis les Judéens, font peu à peu le choix d'un dieu unique, Yahvé : c'est le monothéisme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dieu unique",
+     "Yahvé",
+     "monothéisme"
+    ]
+   }
+  },
+  {
+   "texte": "À partir du IXe siècle avant Jésus-Christ commence la rédaction de la Bible hébraïque. Ses premiers livres forment la Torah.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Bible hébraïque",
+     "Torah"
+    ]
+   }
+  },
+  {
+   "texte": "Après la conquête de leur royaume par les Babyloniens, une partie des Judéens part en exil à Babylone.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "exil",
+    "src": 74,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le judaïsme est encore pratiqué aujourd'hui dans le monde entier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 74,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Selon la Bible, Moïse reçoit de Dieu les Tables de la Loi, où sont écrits les Dix Commandements.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 74,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "polythéistes",
+     "Israël",
+     "Juda",
+     "dieu unique",
+     "Yahvé",
+     "monothéisme"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 74,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-15"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "devoir-226",
+ "serie": "devoir",
+ "lecon": 226,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "Évaporation : où va l'eau ?",
+ "badge": "Mon devoir : La matière",
+ "accroche": "Évaporation : où va l'eau ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Évaporation : où va l'eau ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 226,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "Ce matin, il y avait une flaque devant le terrier du lapin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 226
+   }
+  },
+  {
+   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue : elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vapeur d'eau",
+     "gaz invisible"
+    ]
+   }
+  },
+  {
+   "texte": "C'est l'évaporation. Le linge mouillé sèche de la même façon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "évaporation",
+    "src": 226,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'eau s'évapore plus vite au soleil, avec du vent, et quand elle est étalée sur une grande surface.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "soleil",
+     "vent"
+    ]
+   }
+  },
+  {
+   "texte": "L'évaporation sert aussi à séparer : si on laisse de l'eau salée dans une assiette, l'eau s'évapore et le sel reste.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "évaporation",
+     "sel"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les marais salants, on récolte ainsi le sel de la mer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sel",
+     "marais salants"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil et le vent font s'évaporer l'eau de mer, et on récolte le sel qui reste.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 226,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vapeur d'eau",
+     "gaz invisible",
+     "évaporation",
+     "soleil",
+     "vent",
+     "sel"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 226,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-14"
+}

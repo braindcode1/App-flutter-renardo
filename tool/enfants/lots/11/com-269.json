@@ -1,0 +1,80 @@
+{
+ "id": "com-269",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 561,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Liberté de conscience et neutralité de l'État",
+ "badge": "Lucas présente son cours",
+ "accroche": "La laïcité, ça veut dire quoi, en deux idées ?",
+ "pages": [
+  {
+   "texte": "La laïcité tient en deux idées. La première : chacun choisit de croire, de ne pas croire ou de changer d'avis.",
+   "dessin": {
+    "type": "mot",
+    "mot": "liberté de conscience"
+   }
+  },
+  {
+   "texte": "La deuxième : l'État est neutre. Il ne favorise et ne rejette aucune religion.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Moi",
+     "lignes": [
+      "je suis libre",
+      "de croire ou non"
+     ]
+    },
+    "droite": {
+     "titre": "L'État",
+     "lignes": [
+      "il est neutre"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "À la mairie ou à l'hôpital public, l'agent sert tout le monde de la même façon. C'est lui qui est neutre, pas le visiteur !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À l'école publique, les élèves ne portent pas de signe qui montre clairement une religion. Chacun apprend libre de toute pression.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Accueillir tout le monde",
+     "Apprendre sans pression"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Étonnant : en Alsace et en Moselle, certaines règles sont différentes, car ces territoires étaient allemands en 1905 !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1905",
+      "texte": "Vote de la loi"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "Des règles encore différentes"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "C'est très clair, merci Lucas !"
+ },
+ "carte": 561,
+ "pays": "pk",
+ "relu": true,
+ "date": "2027-09-26"
+}

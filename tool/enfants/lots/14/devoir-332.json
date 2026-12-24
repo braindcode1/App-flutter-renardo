@@ -1,0 +1,161 @@
+{
+ "id": "devoir-332",
+ "serie": "devoir",
+ "lecon": 332,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les volcans",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les volcans",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les volcans.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 332,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Sous nos pieds, à plusieurs dizaines de kilomètres de profondeur, il fait si chaud que des roches fondent : c'est le magma.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 332
+   }
+  },
+  {
+   "texte": "Il remonte par la cheminée du volcan et sort par le cratère : c'est une éruption. En surface, le magma s'appelle la lave.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "magma",
+     "cheminée",
+     "cratère",
+     "éruption",
+     "lave"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe deux grands types d'éruptions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 332,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans une éruption effusive, la lave est fluide et coule comme une rivière de feu : c'est le cas du Piton de la Fournaise, à La Réunion.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "éruption",
+     "lave",
+     "effusive"
+    ]
+   }
+  },
+  {
+   "texte": "Dans une éruption explosive, la lave est épaisse et bouche la cheminée ; les gaz la font exploser en cendres et en blocs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cheminée",
+     "éruption",
+     "lave",
+     "explosive",
+     "cendres"
+    ]
+   }
+  },
+  {
+   "texte": "En 1902, la montagne Pelée, en Martinique, a ainsi détruit la ville de Saint-Pierre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1902",
+    "src": 332,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les volcanologues surveillent les volcans pour prévenir la population.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "volcanologues",
+    "src": 332,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « volcan » vient de Vulcain, le dieu romain du feu et des forges.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 332,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "magma",
+     "cheminée",
+     "cratère",
+     "éruption",
+     "lave",
+     "effusive"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 332,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-28"
+}

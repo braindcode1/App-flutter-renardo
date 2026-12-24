@@ -1,0 +1,78 @@
+{
+ "id": "com-091",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 148,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Kirghizistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Une montagne de plus de 7 000 mètres, c'est où ?",
+ "pages": [
+  {
+   "texte": "Levez la tête ! Au Kirghizistan, en Asie, le Jengish Chokusu monte à 7 439 mètres.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-kg.webp",
+    "legende": "Kirghizistan"
+   }
+  },
+  {
+   "texte": "La capitale est Bichkek. On y parle kirghiz et russe, et on paie avec des soms.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-kg.webp",
+    "legende": "Bichkek"
+   }
+  },
+  {
+   "texte": "Là-bas, il y a Manas, l'un des plus longs poèmes du monde. Pas facile à apprendre par cœur !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Manas",
+     "un poème",
+     "très, très long"
+    ]
+   }
+  },
+  {
+   "texte": "Pour reprendre des forces, je mange du beshbarmak : des nouilles à la viande.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Beshbarmak",
+     "Des nouilles",
+     "De la viande"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays n'a pas la mer, mais quatre voisins, dont la Chine. Vous préférez les montagnes ou la mer ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Montagne",
+     "lignes": [
+      "7 439 mètres"
+     ]
+    },
+    "droite": {
+     "titre": "Mer",
+     "lignes": [
+      "il n'y en a pas"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as atteint le sommet, Sofia !"
+ },
+ "carte": 148,
+ "pays": "kg",
+ "relu": true,
+ "date": "2027-04-01"
+}

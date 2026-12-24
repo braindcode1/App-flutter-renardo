@@ -1,0 +1,81 @@
+{
+ "id": "com-426",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 390,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La gare des temps",
+ "badge": "Mon jeu préféré",
+ "accroche": "Attention au départ : ce train part-il hier ou demain ?",
+ "pages": [
+  {
+   "texte": "À la gare des temps, les trains transportent des phrases. Et moi, je dois trouver le bon quai !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Hier",
+     "Aujourd'hui",
+     "Demain"
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde le verbe, puis j'envoie le train vers Hier, Aujourd'hui ou Demain.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le train arrive",
+     "Je lis le verbe",
+     "Je choisis le quai"
+    ]
+   }
+  },
+  {
+   "texte": "« Je jouais », c'est hier. « Je joue », c'est aujourd'hui. « Je jouerai », c'est demain !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Hier : je jouais",
+     "Aujourd'hui : je joue",
+     "Demain : je jouerai"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le verbe est un vrai panneau d'horaires : sa terminaison me dit quand ça se passe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "il chantait",
+     "lignes": [
+      "hier"
+     ]
+    },
+    "droite": {
+     "titre": "il chantera",
+     "lignes": [
+      "demain"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En voiture, le train va partir !",
+  "titre": "La gare des temps",
+  "texte": "Envoyez chaque phrase vers le bon quai",
+  "kit": "gare-des-temps",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Pile à l'heure, Lucía !"
+ },
+ "carte": 390,
+ "pays": "bz",
+ "relu": true,
+ "date": "2028-03-01"
+}

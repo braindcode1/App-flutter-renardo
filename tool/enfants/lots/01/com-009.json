@@ -1,0 +1,64 @@
+{
+ "id": "com-009",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 154,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des lampions",
+ "badge": "Mon jeu préféré",
+ "accroche": "Combien de lumières peux-tu retenir ?",
+ "pages": [
+  {
+   "texte": "Rouge, bleu, jaune… Des lampions s'allument l'un après l'autre. Il faut bien les regarder !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "bleu",
+     "jaune",
+     "violet"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on les touche dans le même ordre. À chaque manche réussie, la suite s'allonge !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je retiens",
+     "Je touche",
+     "La suite s'allonge"
+    ]
+   }
+  },
+  {
+   "texte": "Mon astuce : je répète les couleurs dans ma tête. Ce jeu fait travailler la mémoire et l'attention.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Je reste au calme",
+     "Je répète les couleurs",
+     "Je touche dans l'ordre"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Ma mémoire s'allume !",
+  "titre": "Le memory des lampions",
+  "texte": "Touche les lampions dans le même ordre.",
+  "kit": "memoire",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle mémoire, Lucía !"
+ },
+ "carte": 154,
+ "pays": "bi",
+ "relu": true,
+ "date": "2027-01-09"
+}

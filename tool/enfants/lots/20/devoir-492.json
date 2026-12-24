@@ -1,0 +1,155 @@
+{
+ "id": "devoir-492",
+ "serie": "devoir",
+ "lecon": 492,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Me presento : mon portrait complet",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Me presento : mon portrait complet",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Me presento : mon portrait complet.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 492,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour faire ton portrait complet, réunis tout ce que tu sais !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 492
+   }
+  },
+  {
+   "texte": "1. Ton prénom et ton âge : Me llamo Alba y tengo once años. 2. Ton pays : Vivo en Francia, « j'habite en France ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Vivo en Francia",
+     "tengo"
+    ]
+   }
+  },
+  {
+   "texte": "3. Ton apparence : Tengo el pelo corto, « j'ai les cheveux courts ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tengo el pelo corto",
+     "tengo"
+    ]
+   }
+  },
+  {
+   "texte": "4. Ton caractère : Soy curioso ou curiosa, « je suis curieux, curieuse ». 5. Ta famille : Tengo un hermano.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soy curioso",
+     "curiosa",
+     "Tengo un hermano",
+     "tengo",
+     "soy"
+    ]
+   }
+  },
+  {
+   "texte": "6. Tes goûts : Me gusta leer, pero no me gusta correr, « j'aime lire, mais je n'aime pas courir ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pero",
+    "src": 492,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Relie tes phrases avec y (et), también (aussi), pero (mais).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "también",
+     "pero"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : pour l'âge, on dit tengo, jamais soy. Respire à chaque point, souris, et va doucement : une minute, c'est assez !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tengo",
+     "soy",
+     "doucement"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup d'Espagnols portent deux noms de famille : le plus souvent, le premier de leur père et le premier de leur mère.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 492,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "portrait complet",
+     "Vivo en Francia",
+     "Tengo el pelo corto",
+     "Soy curioso",
+     "curiosa",
+     "Tengo un hermano"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 492,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-05-06"
+}

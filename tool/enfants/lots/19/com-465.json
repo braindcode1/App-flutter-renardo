@@ -1,0 +1,76 @@
+{
+ "id": "com-465",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 439,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "D'où viennent nos mots ?",
+ "badge": "Léo présente son cours",
+ "accroche": "Savez-vous que vous parlez déjà un peu latin ?",
+ "pages": [
+  {
+   "texte": "Les mots ont une histoire, comme nous ! Elle a un nom compliqué : l'étymologie.",
+   "dessin": {
+    "type": "mot",
+    "mot": "étymologie"
+   }
+  },
+  {
+   "texte": "Le français vient surtout du latin, la langue des Romains. Aqua, l'eau, a donné aquarium !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aqua",
+     "aquatique",
+     "aquarium",
+     "eau"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres mots viennent du grec. Télé, c'est loin. Phone, c'est la voix. Ensemble : téléphone !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "télé = loin",
+     "phone = voix",
+     "télé + phone = téléphone"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a aussi des voyageurs : sucre vient de l'arabe, et pyjama vient de l'Inde.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "sucre",
+     "lignes": [
+      "vient de l'arabe"
+     ]
+    },
+    "droite": {
+     "titre": "pyjama",
+     "lignes": [
+      "vient de l'Inde"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Et école ? En grec, le mot voulait d'abord dire « loisir » ! Vous êtes d'accord, vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "L'école, un loisir ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un mot pour toi, Léo : génial !"
+ },
+ "carte": 439,
+ "pays": "cn",
+ "relu": true,
+ "date": "2028-04-09"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "com-326",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 412,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Devant m, b, p",
+ "badge": "Léo présente son cours",
+ "accroche": "Bonbon triche avec l'orthographe !",
+ "pages": [
+  {
+   "texte": "Vent, manteau, montagne : le plus souvent, on écrit ces sons avec un n.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vent",
+     "manteau",
+     "montagne"
+    ]
+   }
+  },
+  {
+   "texte": "Mais devant m, b et p, le n devient un m ! Regardez : tambour, lampe, timbre.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "tambour",
+     "lampe",
+     "timbre",
+     "emmener"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mon astuce : je prononce b, p, m. Mes lèvres se touchent à chaque fois. Essayez !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "b",
+     "p",
+     "m"
+    ]
+   }
+  },
+  {
+   "texte": "Et le gourmand de la bande, c'est bonbon : il garde son n devant le b !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La règle",
+     "lignes": [
+      "tambour, avec un m"
+     ]
+    },
+    "droite": {
+     "titre": "L'exception",
+     "lignes": [
+      "bonbon, avec un n"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé délicieux comme un bonbon, Léo !"
+ },
+ "carte": 412,
+ "pays": "cg",
+ "relu": true,
+ "date": "2027-11-22"
+}

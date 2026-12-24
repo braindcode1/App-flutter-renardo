@@ -1,0 +1,73 @@
+{
+ "id": "com-012",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 578,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Je m'oriente avec un plan",
+ "badge": "Noé présente son cours",
+ "accroche": "Un chat peut-il t'aider à trouver ton chemin ?",
+ "pages": [
+  {
+   "texte": "Un plan, c'est un lieu vu d'en haut, comme si j'étais un oiseau. D'abord, je cherche où je suis.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ensuite, je tourne mon plan : ce qui est devant moi doit être en haut. On dit que j'oriente le plan.",
+   "dessin": {
+    "type": "mot",
+    "mot": "orienter le plan"
+   }
+  },
+  {
+   "texte": "Je choisis des repères qui ne bougent pas. Un chat, ça se sauve : mauvais repère !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bon repère",
+     "lignes": [
+      "un arbre",
+      "un mur",
+      "un toboggan"
+     ]
+    },
+    "droite": {
+     "titre": "Mauvais repère",
+     "lignes": [
+      "un chat",
+      "un vélo"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je garde mon pouce sur le plan et je le déplace en avançant. Si je me perds, je reviens au dernier repère.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Pouce sur le plan",
+     "J'avance",
+     "Je le déplace"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe même un sport pour ça : la course d'orientation ! Qui veut chercher les balises avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à trouver les balises ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as le sens de l'orientation, Noé !"
+ },
+ "carte": 578,
+ "pays": "kg",
+ "relu": true,
+ "date": "2027-01-12"
+}

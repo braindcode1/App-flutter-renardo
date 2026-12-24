@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
@@ -17,12 +18,18 @@ class PageRenardeau {
 }
 
 const pagesPresentation = [
-  PageRenardeau(titre: 'Coucou, moi c\'est Renardeau !', texte: 'Je suis un petit renard très curieux. Avec moi, tu vas découvrir l\'I.A. en t\'amusant.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange),
+  PageRenardeau(titre: 'Coucou, moi c\'est Riko !', texte: 'Je suis très curieux. Avec moi, tu vas découvrir l\'I.A. en t\'amusant.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange),
   PageRenardeau(titre: 'C\'est quoi, une I.A. ?', texte: 'C\'est une machine qui a beaucoup appris. Elle peut répondre, dessiner et inventer des histoires. Mais elle peut aussi se tromper !', animation: Animations3D.parle, pose: 'reflechit', couleur: Couleurs.bleu),
   PageRenardeau(titre: 'Toujours avec un adulte', texte: 'L\'I.A., on l\'utilise à deux. Demande à un adulte de rester à côté de toi pour chaque activité.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert),
   PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),
   PageRenardeau(titre: 'Gagne des cartes !', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.saute, pose: 'eleve-marche', couleur: Couleurs.rouge, icone: Icons.style_rounded),
 ];
+
+/// Les deux carnets en papier, pour travailler sans écran.
+const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.presenterEcran, pose: 'eleve-livre', couleur: Couleurs.sapin, icone: Icons.menu_book_rounded);
+
+/// Tout ce que Riko raconte à la première ouverture.
+const pagesAccueil = [...pagesPresentation, pageCarnets];
 
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
@@ -39,7 +46,7 @@ const pagesCreerJeu = [
 /// La règle des cartes, racontée par Renardeau (bouton « Comment on joue ? » de l'album).
 const pagesCartes = [
   PageRenardeau(titre: 'Gagne tes cartes', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.style_rounded),
-  PageRenardeau(titre: 'Complète ton équipe', texte: 'Chaque matière est une équipe, et je suis le capitaine. Équipe complète, diplôme gagné !', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.groups_rounded),
+  PageRenardeau(titre: 'Complète ton équipe', texte: 'Chaque matière est une équipe. Équipe complète, diplôme gagné !', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.groups_rounded),
   PageRenardeau(titre: 'Joue à deux', texte: 'Chacun retourne une carte. Choisis une force : le plus grand nombre gagne les deux cartes. Et tu peux utiliser un pouvoir à chaque manche !', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.violet, icone: Icons.bolt_rounded),
   PageRenardeau(titre: 'Pars à la conquête du monde', texte: 'Tes leçons en or ouvrent les pays du monde. Touche un pays, trouve sa capitale, et il est à toi !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.bleu, icone: Icons.public_rounded),
 ];
@@ -109,7 +116,7 @@ class _ParcoursState extends State<Parcours> {
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
-          child: Column(children: [
+          child: Colonne(largeur: 720, child: Column(children: [
             Row(children: [
               Expanded(
                 child: Row(children: [
@@ -191,7 +198,7 @@ class _ParcoursState extends State<Parcours> {
                       textCapitalization: TextCapitalization.words,
                       style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 26),
                       decoration: InputDecoration(
-                        hintText: 'Super Renard',
+                        hintText: 'Super Lapin',
                         filled: true,
                         fillColor: Colors.white,
                         border: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
@@ -213,7 +220,7 @@ class _ParcoursState extends State<Parcours> {
                 onTap: _suivant,
               ),
             ),
-          ]),
+          ])),
         ),
       ),
     );

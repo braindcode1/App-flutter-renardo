@@ -1,0 +1,77 @@
+{
+ "id": "com-001",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 501,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Manger selon ses besoins",
+ "badge": "Kenji présente son cours",
+ "accroche": "Pourquoi j'ai si faim après le foot ?",
+ "pages": [
+  {
+   "texte": "Même quand je dors, mon corps dépense de l'énergie : mon cœur bat et je respire !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Cette énergie vient des aliments. Les pâtes et le pain, par exemple, donnent une énergie qui dure.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pâtes",
+     "pain",
+     "énergie qui dure"
+    ]
+   }
+  },
+  {
+   "texte": "Un jour de sport, on dépense plus. Alors on boit davantage d'eau et on a souvent plus faim.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Jour calme",
+     "lignes": [
+      "moins d'énergie"
+     ]
+    },
+    "droite": {
+     "titre": "Jour de sport",
+     "lignes": [
+      "plus d'énergie",
+      "plus d'eau",
+      "souvent plus faim"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On nous conseille de bouger au moins une heure par jour. Marcher et jouer dehors, ça compte !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Marcher",
+     "Jouer dehors",
+     "Une heure par jour"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et quand j'ai assez mangé, mon corps m'envoie un signal : la satiété. Vous le sentez, vous aussi ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "satiété"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Super clair, Kenji !"
+ },
+ "carte": 501,
+ "pays": "cy",
+ "relu": true,
+ "date": "2027-01-01"
+}

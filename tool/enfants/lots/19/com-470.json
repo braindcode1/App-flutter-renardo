@@ -1,0 +1,72 @@
+{
+ "id": "com-470",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 612,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Beethoven et l'Ode à la joie",
+ "badge": "Tom présente son cours",
+ "accroche": "Composer de la musique sans l'entendre, c'est possible ?",
+ "pages": [
+  {
+   "texte": "Ludwig van Beethoven est pianiste et compositeur. Mais vers 30 ans, il devient sourd…",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il n'arrête pas pour autant ! Il entend la musique dans sa tête, et il continue de composer.",
+   "dessin": {
+    "type": "question",
+    "texte": "Entendre dans sa tête ?"
+   }
+  },
+  {
+   "texte": "En 1824, on joue sa Neuvième symphonie à Vienne. À la fin, un chœur chante l'Ode à la joie !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1770",
+      "texte": "Beethoven naît à Bonn"
+     },
+     {
+      "date": "1824",
+      "texte": "la Neuvième symphonie"
+     },
+     {
+      "date": "1827",
+      "texte": "il meurt à Vienne"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Le début est tout simple : mi, mi, fa, sol, sol, fa, mi, ré. Vous pouvez déjà le fredonner !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "mi mi",
+     "fa sol",
+     "sol fa",
+     "mi ré"
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, c'est l'hymne européen. Il se joue sans paroles : la musique parle à tous !",
+   "dessin": {
+    "type": "mot",
+    "mot": "la joie"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle émotion, Tom !"
+ },
+ "carte": 612,
+ "pays": "rw",
+ "relu": true,
+ "date": "2028-04-14"
+}

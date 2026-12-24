@@ -1,0 +1,145 @@
+{
+ "id": "devoir-276",
+ "serie": "devoir",
+ "lecon": 276,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "L'art d'aujourd'hui : collage et street art",
+ "badge": "Mon devoir : L'art",
+ "accroche": "L'art d'aujourd'hui : collage et street art",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'art d'aujourd'hui : collage et street art.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 276,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Un collage assemble des morceaux de papier, de tissu, de journal ou d'images collés sur un support.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 276
+   }
+  },
+  {
+   "texte": "Vers 1912, Picasso et Braque ont été parmi les premiers à coller des papiers dans leurs tableaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Picasso",
+     "Braque"
+    ]
+   }
+  },
+  {
+   "texte": "Plus tard, Henri Matisse a découpé des formes dans des papiers peints à la gouache.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Henri Matisse",
+    "src": 276,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le street art, ou art urbain, est un art créé dans la rue : grandes fresques sur les murs, graffitis, mosaïques, affiches collées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "street art",
+     "rue",
+     "fresques"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup d'artistes utilisent le pochoir : un carton découpé qui permet de peindre plusieurs fois la même forme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pochoir",
+    "src": 276,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Attention : on ne peint que sur des murs autorisés. Aujourd'hui, des villes invitent des artistes à décorer leurs murs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "autorisés",
+    "src": 276,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "À la fin de sa vie, Henri Matisse, malade, créait surtout avec des ciseaux : il découpait des formes dans des papiers peints à la gouache.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 276,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "collage",
+     "Picasso",
+     "Braque",
+     "Henri Matisse",
+     "street art",
+     "rue"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 276,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-03"
+}

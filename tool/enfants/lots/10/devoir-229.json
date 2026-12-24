@@ -1,0 +1,153 @@
+{
+ "id": "devoir-229",
+ "serie": "devoir",
+ "lecon": 229,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "La condensation : la buée",
+ "badge": "Mon devoir : La matière",
+ "accroche": "La condensation : la buée",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La condensation : la buée.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 229,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "L'air contient de la vapeur d'eau, mais on ne la voit pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 229
+   }
+  },
+  {
+   "texte": "Quand elle touche une surface froide, elle se refroidit et redevient de l'eau liquide : c'est la condensation.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "froide",
+     "condensation"
+    ]
+   }
+  },
+  {
+   "texte": "Les minuscules gouttes forment la buée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "buée",
+    "src": 229,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Exemples : le miroir de la salle de bain après la douche, la vitre sur laquelle tu souffles en hiver, une bouteille sortie du réfrigérateur qui se couvre de gouttes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 229,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "L'eau ne traverse pas la bouteille : elle vient de l'air ! Le matin, l'herbe froide se couvre de rosée, pour la même raison.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "froide",
+     "rosée"
+    ]
+   }
+  },
+  {
+   "texte": "Le petit nuage blanc au-dessus d'une casserole n'est pas de la vapeur : ce sont des gouttelettes déjà condensées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 229,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Quand la buée disparaît, l'eau s'évapore à nouveau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "buée",
+     "évapore"
+    ]
+   }
+  },
+  {
+   "texte": "Ton souffle contient de la vapeur d'eau : c'est pour cela qu'en hiver, on dirait que tu fais de la fumée en respirant.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 229,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vapeur d'eau",
+     "froide",
+     "condensation",
+     "buée",
+     "rosée",
+     "évapore"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 229,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-17"
+}

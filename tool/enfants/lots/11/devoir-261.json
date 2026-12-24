@@ -1,0 +1,145 @@
+{
+ "id": "devoir-261",
+ "serie": "devoir",
+ "lecon": 261,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Le rythme : frapper dans ses mains",
+ "badge": "Mon devoir : La musique",
+ "accroche": "Le rythme : frapper dans ses mains",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le rythme : frapper dans ses mains.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 261,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "Dans une musique, il y a un battement régulier, comme le tic-tac d'une horloge : c'est la pulsation.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 261
+   }
+  },
+  {
+   "texte": "Tu peux la suivre en tapant du pied ou en marchant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 261,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le rythme, lui, est la façon d'enchaîner des sons longs et courts, et des silences.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rythme",
+     "longs",
+     "courts",
+     "silences"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : dis « la-pin » en frappant deux fois dans tes mains, puis « é-cu-reuil » en frappant trois fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 261,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un silence, c'est un moment où l'on ne joue pas, mais il compte quand même !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "silence",
+    "src": 261,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien jouer ensemble, on écoute d'abord, puis on reproduit : l'adulte frappe un petit rythme et tu le répètes à l'identique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rythme",
+     "écoute",
+     "reproduit"
+    ]
+   }
+  },
+  {
+   "texte": "Ton cœur bat avec une pulsation régulière : pose ta main sur ta poitrine, tu peux la sentir comme un petit tambour.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 261,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pulsation",
+     "rythme",
+     "longs",
+     "courts",
+     "silences",
+     "silence"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 261,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-18"
+}

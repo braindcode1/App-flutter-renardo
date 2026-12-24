@@ -1,0 +1,66 @@
+{
+ "id": "com-352",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 378,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le miroir à plier",
+ "badge": "Mon jeu préféré",
+ "accroche": "J'ai perdu la moitié de mon papillon !",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, une seule moitié du dessin est coloriée. À moi de faire apparaître l'autre !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est l'autre moitié ?"
+   }
+  },
+  {
+   "texte": "Je touche les cases de l'autre côté de l'axe, à la même distance. Comme dans un miroir !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "D'un côté",
+     "lignes": [
+      "2 cases de l'axe"
+     ]
+    },
+    "droite": {
+     "titre": "De l'autre",
+     "lignes": [
+      "2 cases de l'axe"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Papillon, cœur, sapin, étoile : pliés en deux, leurs côtés se ressemblent. C'est la symétrie !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "papillon",
+     "cœur",
+     "sapin",
+     "étoile"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Miroir, mon beau miroir !",
+  "titre": "Le miroir à plier",
+  "texte": "Colorie l'autre moitié du dessin.",
+  "kit": "miroir-magique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Un exposé en parfaite symétrie, Samuel !"
+ },
+ "carte": 378,
+ "pays": "ne",
+ "relu": true,
+ "date": "2027-12-18"
+}

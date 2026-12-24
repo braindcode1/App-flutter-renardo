@@ -1,0 +1,66 @@
+{
+ "id": "com-391",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 418,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le coffre aux secrets",
+ "badge": "Mon jeu préféré",
+ "accroche": "Mon adresse, je la dis à qui ?",
+ "pages": [
+  {
+   "texte": "J'ai un coffre-fort dans ce jeu. À l'intérieur, je protège mes secrets !",
+   "dessin": {
+    "type": "question",
+    "texte": "Secret ou pas secret ?"
+   }
+  },
+  {
+   "texte": "Une carte arrive. Si c'est un secret, hop, au coffre ! Sinon, je la laisse dehors.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au coffre",
+     "lignes": [
+      "les secrets"
+     ]
+    },
+    "droite": {
+     "titre": "Dehors",
+     "lignes": [
+      "le reste"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mon mot de passe, mon adresse, mon numéro de téléphone : ça, je ne le donne pas à n'importe qui !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "mon mot de passe",
+     "mon adresse",
+     "mon numéro de téléphone"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Chut, je ferme le coffre !",
+  "titre": "Le coffre aux secrets",
+  "texte": "Mets les secrets au coffre.",
+  "kit": "coffre-secrets",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tes secrets sont bien gardés, Samuel !"
+ },
+ "carte": 418,
+ "pays": "cy",
+ "relu": true,
+ "date": "2028-01-26"
+}

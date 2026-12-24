@@ -418,8 +418,8 @@ void main() {
       });
     }
   }, timeout: const Timeout(Duration(minutes: 4)));
-  // les films de la fête, image par image (build/site/fete-…/), pour les regarder
-  for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {
+  // les films de la fête, image par image (build/site/fete-…/) : 345 images, montées en vidéo par tool/riko/demo-fete.sh
+  for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 96), ('argent', 2, 155, 99), ('or', 3, 48, 150)]) {
     testWidgets('film $metal', (t) async {
       final p = await famille();
       await p.noter(num, etoiles);
@@ -562,22 +562,22 @@ void main() {
     const tete = 'assets/renardeau/renardeau-tete.webp';
     for (final (a, cle, n) in [for (final n in [24, 48, 78, 36, 155, 332]) (f, '$n', n), for (final n in [1, 30, 95, 340]) (v, 'vege-$n', n)]) {
       final c = a.deLecon(contenu.activites.firstWhere((x) => x.num == n))!;
-      await image('c-$cle', RectoCarte(c, n == 332 ? Metal.argent : Metal.or), tailleCarte, [c.image]);
-      await image('v-$cle', VersoFiche(c), tailleCarte, [tete]);
+      await image('c-$cle', RectoCarte(c, n == 332 ? Metal.argent : Metal.or), tailleCarte, c.images);
+      await image('v-$cle', VersoFiche(c), tailleCarte, c.images);
       if (n == 155) {
-        await image('c-155-bronze', RectoCarte(c, Metal.bronze), tailleCarte, [c.image]);
-        await image('c-155-argent', RectoCarte(c, Metal.argent), tailleCarte, [c.image]);
+        await image('c-155-bronze', RectoCarte(c, Metal.bronze), tailleCarte, c.images);
+        await image('c-155-argent', RectoCarte(c, Metal.argent), tailleCarte, c.images);
       }
     }
     final capitaine = f.deMatiere(contenu.salles[1]);
-    await image('c-or-capitaine', RectoCarte(capitaine, Metal.or), tailleCarte, [capitaine.image]);
+    await image('c-or-capitaine', RectoCarte(capitaine, Metal.or), tailleCarte, capitaine.images);
     for (final code in ['fr', 'jp', 'eg', 'br', 'ke', 'ma', 'ca', 'in']) {
       final x = Monde.de(code);
       await image('c-$code', RectoPays(x), tailleCarte, [x.paysage, x.drapeau]);
       await image('v-$code', VersoPays(x), tailleCarte, [x.ville, x.drapeau]);
     }
-    await image('dos-foret', const VersoCarte(), tailleCarte, [tete]);
-    await image('dos-vege', const VersoCarte(Collection.vege), tailleCarte, [tete]);
+    await image('dos-foret', const VersoCarte(), tailleCarte, Collection.foret.imagesDos);
+    await image('dos-vege', const VersoCarte(Collection.vege), tailleCarte, Collection.vege.imagesDos);
     await image('dos-monde', const VersoMonde(), tailleCarte, [tete]);
     final d = f.feuille(f.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')));
     await image('diplome', d, tailleDiplome, ['assets/renardeau/renardeau-eleve-trophee.webp', ...d.joueurs]);

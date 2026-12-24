@@ -1,0 +1,79 @@
+{
+ "id": "com-402",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 223,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Le sucre disparaît-il dans l'eau ?",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Où passe le sucre quand on remue ?",
+ "pages": [
+  {
+   "texte": "Je verse du sucre dans l'eau, je remue… et hop, plus rien ! Il a disparu ? Pas du tout !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les grains deviennent si petits qu'on ne les voit plus. Le sucre s'est dissous, mais l'eau est sucrée !",
+   "dessin": {
+    "type": "mot",
+    "mot": "dissous"
+   }
+  },
+  {
+   "texte": "La preuve : avant et après le mélange, la masse est la même. Le sucre est donc toujours là.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "eau + sucre"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "eau sucrée"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Le sel se dissout aussi : c'est pour ça que la mer est salée. Le sable, lui, reste au fond.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Soluble",
+     "lignes": [
+      "le sucre",
+      "le sel"
+     ]
+    },
+    "droite": {
+     "titre": "Insoluble",
+     "lignes": [
+      "le sable"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Attention, un glaçon ne se dissout pas : il fond ! Alors, qui veut une eau bien sucrée ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Fondre ou se dissoudre ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une explication limpide, Ibrahim !"
+ },
+ "carte": 223,
+ "pays": "kg",
+ "relu": true,
+ "date": "2028-02-06"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "com-186",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 558,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "La Charte de la laïcité",
+ "badge": "Lucas présente son cours",
+ "accroche": "Une affiche de l'école qui nous protège ?",
+ "pages": [
+  {
+   "texte": "Dans une école publique, il y a une affiche avec quinze articles : c'est la Charte de la laïcité.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "L'école est laïque pour accueillir tous les élèves de la même façon, quelles que soient leurs croyances.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tous accueillis",
+     "tous égaux"
+    ]
+   }
+  },
+  {
+   "texte": "Croire ou ne pas croire, chacun est libre. Personne ne doit faire pression sur nous !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Croire",
+     "lignes": [
+      "c'est ma liberté"
+     ]
+    },
+    "droite": {
+     "titre": "Ne pas croire",
+     "lignes": [
+      "c'est ma liberté"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "On peut étudier l'histoire des religions, comme un savoir. Et les leçons sont les mêmes pour tous.",
+   "dessin": {
+    "type": "mot",
+    "mot": "un savoir pour tous"
+   }
+  },
+  {
+   "texte": "Le 9 décembre, c'est la journée de la laïcité. Elle rappelle une loi du 9 décembre 1905.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1905",
+      "texte": "Loi du 9 décembre"
+     },
+     {
+      "date": "Chaque année",
+      "texte": "Journée de la laïcité"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Lucas, c'est très clair !"
+ },
+ "carte": 558,
+ "pays": "lb",
+ "relu": true,
+ "date": "2027-07-05"
+}

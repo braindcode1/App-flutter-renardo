@@ -1,0 +1,84 @@
+{
+ "id": "com-185",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 548,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "Le cahier des charges",
+ "badge": "Léo présente son cours",
+ "accroche": "Une lampe « légère », ça veut dire quoi ?",
+ "pages": [
+  {
+   "texte": "Avant de créer une lampe de vélo, on écrit une liste : c'est le cahier des charges.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il dit à quoi sert la lampe, et ce qu'elle doit respecter.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Elle sert à",
+     "lignes": [
+      "éclairer la route",
+      "être visible"
+     ]
+    },
+    "droite": {
+     "titre": "Elle doit",
+     "lignes": [
+      "résister à la pluie",
+      "tenir au guidon"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "« Être légère », c'est trop vague ! J'écris plutôt : « peser moins de 100 grammes ». Ça, on peut le mesurer.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop vague",
+     "lignes": [
+      "être légère"
+     ]
+    },
+    "droite": {
+     "titre": "Mesurable",
+     "lignes": [
+      "moins de 100 g"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "À la fin, on vérifie chaque ligne : oui ou non ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "moins de 100 g : oui ou non ?",
+     "5 heures ou plus : oui ou non ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais il ne dit pas comment faire. Alors, chaque équipe peut inventer une lampe différente !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et toi, quelle lampe inventes-tu ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Mission bien définie, Léo !"
+ },
+ "carte": 548,
+ "pays": "sy",
+ "relu": true,
+ "date": "2027-07-04"
+}

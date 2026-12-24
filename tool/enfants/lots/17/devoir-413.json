@@ -1,0 +1,142 @@
+{
+ "id": "devoir-413",
+ "serie": "devoir",
+ "lecon": 413,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le pluriel des noms et des adjectifs",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Le pluriel des noms et des adjectifs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le pluriel des noms et des adjectifs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 413,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Quand il y a plusieurs choses, le nom se met au pluriel. Le plus souvent, on ajoute un s : un ballon, trois ballons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 413
+   }
+  },
+  {
+   "texte": "L'adjectif qui l'accompagne prend lui aussi la marque du pluriel : un ballon rouge, trois ballons rouges.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pluriel",
+     "rouge"
+    ]
+   }
+  },
+  {
+   "texte": "On n'entend pas ce s, alors il faut y penser !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 413,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Regarde le petit mot devant : les, des, mes, deux, plusieurs annoncent le pluriel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs",
+     "pluriel",
+     "deux"
+    ]
+   }
+  },
+  {
+   "texte": "Si un mot finit déjà par s, x ou z, il ne change pas : une souris, des souris ; une voix, des voix ; un nez, des nez.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 413,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les noms en -eau prennent un x : un bateau, des bateaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "-eau",
+    "src": 413,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le mot ciseaux est presque toujours au pluriel quand il parle de l'outil : on dit une paire de ciseaux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 413,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plusieurs",
+     "pluriel",
+     "rouge",
+     "deux",
+     "-eau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 413,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-17"
+}

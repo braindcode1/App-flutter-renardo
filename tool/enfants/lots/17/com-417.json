@@ -1,0 +1,71 @@
+{
+ "id": "com-417",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 226,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Évaporation : où va l'eau ?",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Qui a volé l'eau de la flaque ?",
+ "pages": [
+  {
+   "texte": "Ce matin, il y avait une flaque. Ce soir, plus rien ! Mais l'eau n'est pas perdue.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air. C'est l'évaporation !",
+   "dessin": {
+    "type": "mot",
+    "mot": "évaporation"
+   }
+  },
+  {
+   "texte": "Pour aller plus vite, il faut du soleil, du vent, et de l'eau bien étalée. Comme pour le linge !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "du soleil",
+     "du vent",
+     "une eau bien étalée"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si l'eau est salée ? Elle s'évapore, mais le sel reste. C'est comme ça qu'on le récolte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'eau",
+     "lignes": [
+      "part dans l'air"
+     ]
+    },
+    "droite": {
+     "titre": "Le sel",
+     "lignes": [
+      "reste dans l'assiette"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La prochaine fois qu'une flaque disparaît, vous saurez où la chercher : dans l'air !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est passée la flaque ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Enquête résolue, Ibrahim !"
+ },
+ "carte": 226,
+ "pays": "mk",
+ "relu": true,
+ "date": "2028-02-21"
+}

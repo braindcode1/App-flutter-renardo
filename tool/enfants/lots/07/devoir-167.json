@@ -1,0 +1,132 @@
+{
+ "id": "devoir-167",
+ "serie": "devoir",
+ "lecon": 167,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les millions",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les millions",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les millions.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 167,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Au CM2, une nouvelle classe arrive : celle des millions. 1 million = 1 000 000 = mille milliers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 167
+   }
+  },
+  {
+   "texte": "68 400 000 se lit « soixante-huit millions quatre cent mille ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millions",
+     "68 400 000",
+     "mille"
+    ]
+   }
+  },
+  {
+   "texte": "On lit classe par classe : millions, mille, unités.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millions",
+     "mille",
+     "unités"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien comparer, on aligne les nombres et on compare classe par classe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "classe",
+    "src": 167,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi arrondir : 68 400 000, c'est environ 68 millions. Le milliard viendra en 6e !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millions",
+     "68 400 000",
+     "arrondir"
+    ]
+   }
+  },
+  {
+   "texte": "La France compte environ 68 millions d'habitants.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 167,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classe",
+     "millions",
+     "1 million = 1 000 000",
+     "68 400 000",
+     "mille",
+     "arrondir"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 167,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-16"
+}

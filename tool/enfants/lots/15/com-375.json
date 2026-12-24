@@ -1,0 +1,74 @@
+{
+ "id": "com-375",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 346,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Récupérer : boire, respirer, dormir",
+ "badge": "Kenji présente son cours",
+ "accroche": "Le corps grandit-il pendant la nuit ?",
+ "pages": [
+  {
+   "texte": "Après le sport, mon corps a besoin de récupérer. Je commence par boire, à petites gorgées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "boire",
+     "respirer",
+     "dormir"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, je respire calmement : j'inspire par le nez, je souffle longtemps par la bouche.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'inspire par le nez",
+     "Je souffle longtemps",
+     "Mon cœur ralentit"
+    ]
+   }
+  },
+  {
+   "texte": "Et le meilleur des repos, c'est le sommeil : environ dix heures par nuit à notre âge.",
+   "dessin": {
+    "type": "mot",
+    "mot": "10 heures par nuit"
+   }
+  },
+  {
+   "texte": "La nuit, mes muscles récupèrent et mon cerveau range ce que j'ai appris.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Mes muscles",
+     "lignes": [
+      "ils récupèrent"
+     ]
+    },
+    "droite": {
+     "titre": "Mon cerveau",
+     "lignes": [
+      "il range"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Dans le sommeil profond, le corps fabrique une hormone qui nous aide à grandir. Alors, bonne nuit !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien récupéré, bien raconté, Kenji !"
+ },
+ "carte": 346,
+ "pays": "is",
+ "relu": true,
+ "date": "2028-01-10"
+}

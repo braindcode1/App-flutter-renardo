@@ -1,0 +1,64 @@
+{
+ "id": "com-098",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 351,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Belgique",
+ "badge": "Je découvre le monde",
+ "accroche": "Qui sont les héros de BD de Belgique ?",
+ "pages": [
+  {
+   "texte": "Je n'ai pas fait beaucoup de route : la Belgique est notre voisine !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-be.webp",
+    "legende": "Belgique"
+   }
+  },
+  {
+   "texte": "Sa capitale est Bruxelles. Dans ce pays, on parle néerlandais, français et allemand.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-be.webp",
+    "legende": "Bruxelles"
+   }
+  },
+  {
+   "texte": "C'est le pays de Tintin et des Schtroumpfs. J'ai envie de tout lire !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Tintin",
+     "les Schtroumpfs"
+    ]
+   }
+  },
+  {
+   "texte": "Au repas : des moules-frites. Et au goûter : des gaufres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Moules-frites",
+     "Gaufres"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Elle est 18 fois plus petite que la France, et son sommet fait 694 mètres. Alors, frites ou gaufres ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Frites ou gaufres ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un voyage croustillant, Adam !"
+ },
+ "carte": 351,
+ "pays": "be",
+ "relu": true,
+ "date": "2027-04-08"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "com-490",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 505,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Gambie",
+ "badge": "Je découvre le monde",
+ "accroche": "Une histoire racontée en musique ? En Gambie !",
+ "pages": [
+  {
+   "texte": "Fermez les yeux… Un griot raconte l'histoire en jouant de la kora. On est en Gambie !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un griot",
+     "une kora",
+     "une histoire"
+    ]
+   }
+  },
+  {
+   "texte": "C'est un pays d'Afrique au bord de la mer. Son seul voisin, c'est le Sénégal.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gm.webp",
+    "legende": "Gambie"
+   }
+  },
+  {
+   "texte": "La capitale, c'est Banjul. Dans le pays, on parle anglais, mandingue et wolof.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gm.webp",
+    "legende": "Banjul"
+   }
+  },
+  {
+   "texte": "Pas besoin d'être alpiniste : son plus haut sommet, Red Rock, mesure 53 mètres !",
+   "dessin": {
+    "type": "question",
+    "texte": "On grimpe ? 53 mètres !"
+   }
+  },
+  {
+   "texte": "Et pour le repas, voici le domoda, un ragoût à l'arachide. Ça se paie en dalasis !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : le domoda",
+     "Monnaie : le dalasi"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu racontes à merveille, Sofia !"
+ },
+ "carte": 505,
+ "pays": "gm",
+ "relu": true,
+ "date": "2028-05-04"
+}

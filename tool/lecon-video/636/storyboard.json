@@ -1,0 +1,303 @@
+{
+ "num": 636,
+ "titre": "Mon arbre généalogique",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-636.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 636",
+   "texte": "Bonjour ! La maman de ta maman, c'est ta grand-mère. Et sa maman à elle ? C'est parti !",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Mon arbre généalogique"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "grand-mère",
+     "texte": "Ta grand-mère",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Toute ma famille",
+   "texte": "L'arbre généalogique montre ma famille : mes parents, mes grands-parents, mes oncles, mes tantes, mes cousins.",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.49,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Parents",
+       2.635
+      ],
+      [
+       "Grands-parents",
+       3.355
+      ],
+      [
+       "Oncles et tantes",
+       4.315
+      ],
+      [
+       "Cousins",
+       5.595
+      ]
+     ],
+     "au": 2.635
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les générations",
+   "texte": "Chaque étage est une génération.",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.335,
+     "mot": "étage",
+     "texte": "Un étage = une génération",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌳",
+     "texte": "2, 4, 8…"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Avec deux parents, quatre grands-parents et huit arrière-grands-parents, le nombre double à chaque étage !"
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.32,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌳",
+     "texte": "Les générations",
+     "image": "assets/images/histoire/cours-44.webp",
+     "fin": 6.1
+    },
+    {
+     "type": "fait",
+     "au": 6.25,
+     "emoji": "👧",
+     "texte": "Ils ont été enfants",
+     "image": "assets/images/histoire/cours-44.webp",
+     "fin": 8.59
+    },
+    {
+     "type": "fait",
+     "au": 8.74,
+     "emoji": "🪀",
+     "texte": "À quoi jouaient-ils ?",
+     "image": "assets/images/histoire/cours-44.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un arbre généalogique montre les générations d'une famille : les grands-parents, les parents et les enfants. Tes grands-parents étaient des enfants, eux aussi ! Demande-leur à quoi ils jouaient."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Mon cousin est le frère de mon papa.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Les parents de mes parents sont mes grands-parents.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.81,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-704.webp",
+       "texte": "Toute ma famille",
+       "detail": "Parents",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-636.webp",
+       "texte": "Les générations",
+       "detail": "Un étage = une générati…",
+       "au": 7.63
+      },
+      {
+       "emoji": "🌳",
+       "texte": "Le savais-tu ?",
+       "detail": "2, 4, 8…",
+       "au": 6.977
+      },
+      {
+       "emoji": "🌳",
+       "texte": "Et aussi",
+       "detail": "Les générations",
+       "au": 8.333
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'arbre généalogique montre ma famille : mes parents, mes grands-parents, mes oncles, mes tantes, mes cousins. Chaque étage est une génération."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-636.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "devoir-149",
+ "serie": "devoir",
+ "lecon": 149,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Partager : la division",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Partager : la division",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Partager : la division.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 149,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Diviser, c'est partager en parts égales ou chercher combien de fois un nombre entre dans un autre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 149
+   }
+  },
+  {
+   "texte": "24 noisettes pour 6 amis : 24 ÷ 6 = 4, car 6 × 4 = 24. La division est liée à la multiplication : tes tables t'aident !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 6 = 4",
+     "6 × 4 = 24"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il reste quelque chose : 25 noisettes pour 6 amis, chacun en a 4 et il en reste 1. On écrit 25 = (6 × 4) + 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "reste",
+     "reste 1"
+    ]
+   }
+  },
+  {
+   "texte": "Le signe ÷ s'appelle l'obélus : il ressemble à une fraction avec des points à la place des nombres.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 149,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Diviser",
+     "partager en parts égales",
+     "6 × 4 = 24",
+     "reste",
+     "reste 1"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 149,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-29"
+}

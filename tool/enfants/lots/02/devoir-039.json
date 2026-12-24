@@ -1,0 +1,152 @@
+{
+ "id": "devoir-039",
+ "serie": "devoir",
+ "lecon": 39,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Les pays et leurs drapeaux",
+ "badge": "Mon devoir : Le monde",
+ "accroche": "Les pays et leurs drapeaux",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les pays et leurs drapeaux.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 39,
+    "legende": "Le monde"
+   }
+  },
+  {
+   "texte": "Un pays, c'est un territoire avec des frontières, des habitants, des lois et un gouvernement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 39
+   }
+  },
+  {
+   "texte": "Il y a près de 200 pays dans le monde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pays",
+     "200 pays"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque pays a un drapeau, qui sert à le reconnaître : sur les bâtiments officiels, pendant les compétitions de sport…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pays",
+     "drapeau"
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau de la France a trois bandes verticales : bleu, blanc, rouge, le bleu du côté du mât.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "drapeau",
+     "bleu, blanc, rouge"
+    ]
+   }
+  },
+  {
+   "texte": "Celui de l'Italie est vert, blanc, rouge. Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 39,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Celui du Japon est blanc avec un disque rouge, qui représente le soleil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 39,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Attention aux drapeaux qui se ressemblent : les Pays-Bas ont les mêmes couleurs que la France, mais en bandes horizontales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pays",
+    "src": 39,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Presque tous les drapeaux sont des rectangles. Celui de la Suisse est carré !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 39,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pays",
+     "frontières",
+     "200 pays",
+     "drapeau",
+     "bleu, blanc, rouge"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 39,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-08"
+}

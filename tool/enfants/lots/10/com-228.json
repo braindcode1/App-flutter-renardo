@@ -1,0 +1,77 @@
+{
+ "id": "com-228",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 118,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le complément qu'on peut déplacer",
+ "badge": "Léo présente son cours",
+ "accroche": "Quels mots peuvent voyager dans la phrase ?",
+ "pages": [
+  {
+   "texte": "« Chaque matin, le boulanger prépare le pain. » Dans cette phrase, un groupe de mots peut voyager. Lequel ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel groupe peut se déplacer ?"
+   }
+  },
+  {
+   "texte": "C'est « chaque matin » ! Je peux le mettre à la fin : « Le boulanger prépare le pain chaque matin. »",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Chaque matin,",
+     "le boulanger",
+     "prépare le pain."
+    ]
+   }
+  },
+  {
+   "texte": "Je peux même le supprimer, et la phrase garde son sens. C'est un complément circonstanciel.",
+   "dessin": {
+    "type": "mot",
+    "mot": "circonstanciel"
+   }
+  },
+  {
+   "texte": "Le pain, lui, reste près du verbe : c'est un complément d'objet. Impossible de le mettre n'importe où !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chaque matin",
+     "lignes": [
+      "se déplace",
+      "se supprime"
+     ]
+    },
+    "droite": {
+     "titre": "Le pain",
+     "lignes": [
+      "reste près du verbe"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Déplacer, supprimer, remplacer, ajouter : voilà mes quatre outils pour analyser une phrase !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "déplacer",
+     "supprimer",
+     "remplacer",
+     "ajouter"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu maîtrises tes phrases, Léo !"
+ },
+ "carte": 118,
+ "pays": "no",
+ "relu": true,
+ "date": "2027-08-16"
+}

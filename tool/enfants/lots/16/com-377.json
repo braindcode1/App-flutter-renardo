@@ -1,0 +1,60 @@
+{
+ "id": "com-377",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 180,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le fossile en morceaux",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui se cache sous le sable ?",
+ "pages": [
+  {
+   "texte": "Aujourd'hui, je suis paléontologue ! Sous le sable, un fossile m'attend.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qu'est-ce qui est caché ?"
+   }
+  },
+  {
+   "texte": "Je frotte le sable avec mon doigt, et peu à peu, le fossile apparaît.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je frotte",
+     "Le fossile apparaît",
+     "Je trouve son nom"
+    ]
+   }
+  },
+  {
+   "texte": "Est-ce une ammonite, une feuille, une empreinte ou une dent ? À moi de le reconnaître !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ammonite",
+     "feuille",
+     "empreinte",
+     "coquillage",
+     "dent",
+     "os"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Chut… je fouille !",
+  "titre": "Le fossile en morceaux",
+  "texte": "Frotte le sable, puis nomme le fossile.",
+  "kit": "petit-paleontologue",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Belle découverte, Zoé !"
+ },
+ "carte": 180,
+ "pays": "pa",
+ "relu": true,
+ "date": "2028-01-12"
+}

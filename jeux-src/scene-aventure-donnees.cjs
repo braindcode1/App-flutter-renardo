@@ -3,8 +3,9 @@ const V = { terre: [['biologie', 'Le vivant', 'ile-vivant', 'blaireau'], ['geogr
   feu: [['techno', 'La technologie', 'ile-techno', 'castor'], ['ia', "L'I.A.", 'salle-ia', 'lion'], ['art', "L'art", 'ile-arts', 'souris'], ['sport', 'Le sport', 'ile-stade', 'loup'], ['securite', 'La sécurité', 'salle-securite', 'ours']],
   eau: [['chimie', 'La matière', 'ile-laboratoire', 'canard'], ['maths', 'Les maths', 'salle-maths', 'tortue'], ['argent', "L'argent", 'salle-argent', 'cochon'], ['emc', 'Vivre ensemble', 'ile-republique', 'mouton']],
   vent: [['francais', 'Le français', 'salle-francais', 'chouette'], ['anglais', "L'anglais", 'salle-anglais', 'souris'], ['espagnol', "L'espagnol", 'ile-espagnol', 'vache'], ['contes', 'Les contes', 'salle-contes', 'loup']],
-  air: [['terre', "La Terre et l'espace", 'ile-espace', 'faon'], ['temps', 'Le temps', 'salle-temps', 'ours'], ['logique', 'La logique', 'salle-logique', 'chouette'], ['apprendre', 'Apprendre', 'salle-apprendre', 'ecureuil'], ['monde', 'Le monde', 'salle-monde', 'canard'], ['citoyennete', 'Citoyenneté', 'salle-citoyennete', 'poussin']] };
-const C = ['#2E8B57', '#2864B7', '#7754BC', '#C0392B', '#0e8f96', '#b97a00'];
+  air: [['terre', "La Terre et l'espace", 'ile-espace', 'faon'], ['temps', 'Le temps', 'salle-temps', 'ours'], ['logique', 'La logique', 'salle-logique', 'chouette'], ['apprendre', 'Apprendre', 'salle-apprendre', 'ecureuil'], ['monde', 'Le monde', 'salle-monde', 'canard'], ['citoyennete', 'Citoyenneté', 'salle-citoyennete', 'poussin'], ['langues', 'Les langues', 'ile-bibliotheque', 'tortue']],
+  harmonie: [['cultures', 'Le monde et nous', 'ile-ville', 'poule']] };
+const C = ['#2E8B57', '#2864B7', '#7754BC', '#C0392B', '#0e8f96', '#b97a00', '#6741B8'];
 // tous les jeux du catalogue, répartis dans les villages ; un sur trois est encore fermé
 const JEUX = [...require('fs').readFileSync(require('path').join(__dirname, '../lib/jeux/catalogue.dart'), 'utf8').matchAll(/^  Jeu\(id: '([^']+)', titre: (?:'((?:[^'\\]|\\.)*)'|"([^"]*)")/gm)].map((m, i) => { const S = Object.values(V).flat(); return { id: m[1], titre: (m[2] ?? m[3]).replace(/\\'/g, "'"), salle: i < 13 ? 'arbre' : S[i % S.length][0], etoiles: i % 4, ...(i % 3 === 2 ? (i < 13 ? { manque: 3 } : { num: i }) : {}) }; });
 exports.JEUX = JEUX;

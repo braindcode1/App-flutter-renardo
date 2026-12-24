@@ -1,0 +1,171 @@
+{
+ "id": "devoir-325",
+ "serie": "devoir",
+ "lecon": 325,
+ "matiere": "terre",
+ "eleve": "zoe",
+ "titre": "Les phases de la Lune",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les phases de la Lune",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les phases de la Lune.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 325,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "La Lune ne produit pas de lumière : elle est éclairée par le Soleil.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 325
+   }
+  },
+  {
+   "texte": "Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 325,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La Lune tourne autour de la Terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tourne autour de la Terre",
+    "src": 325,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Selon sa position, on voit une partie plus ou moins grande de sa face éclairée : ce sont les phases de la Lune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "phases",
+    "src": 325,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "À la nouvelle lune, on ne la voit presque pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nouvelle lune",
+    "src": 325,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite viennent le premier quartier, puis la pleine lune, toute ronde, puis le dernier quartier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "premier quartier",
+     "pleine lune",
+     "dernier quartier"
+    ]
+   }
+  },
+  {
+   "texte": "Il se passe environ 29 jours et demi entre deux pleines lunes. Astuce : la Lune est « menteuse » !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "29 jours et demi",
+    "src": 325,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Quand elle forme un D, elle croît ; quand elle forme un C, elle décroît.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 325,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La Lune montre toujours la même face à la Terre : depuis chez nous, on ne voit jamais sa face cachée.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 325,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "éclairée par le Soleil",
+     "phases",
+     "nouvelle lune",
+     "premier quartier",
+     "pleine lune",
+     "dernier quartier"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 325,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-21"
+}

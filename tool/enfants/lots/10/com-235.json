@@ -1,0 +1,72 @@
+{
+ "id": "com-235",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 518,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Mouvement droit ou circulaire ?",
+ "badge": "Adam présente son cours",
+ "accroche": "Assis dans un train : je bouge ou je ne bouge pas ?",
+ "pages": [
+  {
+   "texte": "Je suis assis dans le train. Pour ma voisine de siège, je suis immobile. Mais pour quelqu'un sur le quai, j'avance !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans le train",
+     "lignes": [
+      "je suis immobile"
+     ]
+    },
+    "droite": {
+     "titre": "Sur le quai",
+     "lignes": [
+      "on me voit avancer"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Qui a raison ? Les deux ! Un mouvement se décrit toujours par rapport à quelqu'un ou à quelque chose.",
+   "dessin": {
+    "type": "mot",
+    "mot": "par rapport à"
+   }
+  },
+  {
+   "texte": "Il y a aussi la forme du chemin. En ligne droite, le mouvement est rectiligne. En cercle, il est circulaire.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Rectiligne",
+     "lignes": [
+      "le train tout droit"
+     ]
+    },
+    "droite": {
+     "titre": "Circulaire",
+     "lignes": [
+      "la grande roue"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Vous vous croyez immobiles sur vos chaises ? Par rapport au Soleil, vous voyagez avec la Terre !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et là, sur ma chaise, je bouge ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ça avance bien, bravo Adam !"
+ },
+ "carte": 518,
+ "pays": "jp",
+ "relu": true,
+ "date": "2027-08-23"
+}

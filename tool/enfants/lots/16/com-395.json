@@ -1,0 +1,62 @@
+{
+ "id": "com-395",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 11,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Poli avec l'IA ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Faut-il dire merci à une IA ?",
+ "pages": [
+  {
+   "texte": "Si je ne dis pas merci à une IA, elle n'est pas triste. Elle n'a pas de sentiments !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une IA",
+     "lignes": [
+      "pas de sentiments"
+     ]
+    },
+    "droite": {
+     "titre": "Une personne",
+     "lignes": [
+      "des sentiments"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Alors, pourquoi être poli ? Parce que mes habitudes me suivent partout, même avec les gens !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et une demande calme et bien écrite donne souvent une réponse plus claire.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Demande claire",
+     "Réponse claire"
+    ]
+   }
+  },
+  {
+   "texte": "Une IA qui répond gentiment n'est pas une vraie amie. Mes vrais amis, c'est vous !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mes vrais amis"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci beaucoup, Lucía !"
+ },
+ "carte": 11,
+ "pays": "se",
+ "relu": true,
+ "date": "2028-01-30"
+}

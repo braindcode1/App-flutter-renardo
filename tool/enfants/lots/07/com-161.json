@@ -1,0 +1,72 @@
+{
+ "id": "com-161",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 309,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Italie",
+ "badge": "Je découvre le monde",
+ "accroche": "On goûte la pizza dans son pays ?",
+ "pages": [
+  {
+   "texte": "Ciao ! Nous voici en Italie, un pays d'Europe voisin de la France.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-it.webp",
+    "legende": "Italie"
+   }
+  },
+  {
+   "texte": "À Rome, la capitale, on marche au cœur de l'ancien Empire romain. Et on y parle italien !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-it.webp",
+    "legende": "Rome"
+   }
+  },
+  {
+   "texte": "À midi, c'est difficile de choisir : pizza ou pâtes ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Pizza ou pâtes ?"
+   }
+  },
+  {
+   "texte": "L'Italie est aussi le pays de Léonard de Vinci. Quel génie !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Léonard de Vinci"
+    ]
+   }
+  },
+  {
+   "texte": "On termine au mont Blanc, à 4 808 mètres. Et l'Italie touche aussi la mer ! Vous préférez quoi, vous ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La montagne",
+     "lignes": [
+      "le mont Blanc",
+      "4 808 m"
+     ]
+    },
+    "droite": {
+     "titre": "La mer",
+     "lignes": [
+      "la plage"
+     ]
+    },
+    "signe": "?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bellissimo, Adam !"
+ },
+ "carte": 309,
+ "pays": "it",
+ "relu": true,
+ "date": "2027-06-10"
+}

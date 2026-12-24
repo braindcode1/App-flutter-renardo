@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/atelier.dart';
 import '../data/progres.dart';
@@ -110,7 +111,7 @@ class _AtelierState extends State<Atelier> {
               listenable: m,
               builder: (context, _) {
                 final jeux = m.jeux;
-                return ListView(
+                return Colonne(child: ListView(
                   padding: const EdgeInsets.fromLTRB(18, 6, 18, 28),
                   children: [
                     const _Renardeau(_intro, pose: 'eleve-tablette'),
@@ -143,7 +144,7 @@ class _AtelierState extends State<Atelier> {
                       style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
                     ),
                   ],
-                );
+                ));
               },
             ),
     );

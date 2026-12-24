@@ -1,0 +1,66 @@
+{
+ "id": "com-063",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 588,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Lesotho",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays avec un seul voisin, ça existe ?",
+ "pages": [
+  {
+   "texte": "Le Lesotho a un seul voisin : l'Afrique du Sud ! Suivez-moi en Afrique.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ls.webp",
+    "legende": "Lesotho"
+   }
+  },
+  {
+   "texte": "Sa capitale est Maseru. On y parle sotho et anglais, et on paie en loti.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ls.webp",
+    "legende": "Maseru"
+   }
+  },
+  {
+   "texte": "Là-bas, on s'enveloppe dans de belles couvertures de laine. J'en veux une pour l'hiver !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couvertures",
+     "laine",
+     "bien au chaud"
+    ]
+   }
+  },
+  {
+   "texte": "Dans mon assiette : papa et moroho, c'est-à-dire du maïs et des légumes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Papa et moroho",
+     "Du maïs",
+     "Des légumes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et ça grimpe ! Le Thabana Ntlenyana monte à 3 482 mètres. Qui sait le dire sans se tromper ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Tha-ba-na Ntle-nya-na ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien au chaud, ton exposé, Kenji !"
+ },
+ "carte": 588,
+ "pays": "ls",
+ "relu": true,
+ "date": "2027-03-04"
+}

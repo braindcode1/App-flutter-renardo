@@ -1,0 +1,71 @@
+{
+ "id": "com-115",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 394,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Cuisiner avec un adulte",
+ "badge": "Aya présente son cours",
+ "accroche": "Que fait un vrai chef avant de cuisiner ?",
+ "pages": [
+  {
+   "texte": "Avant de cuisiner, je me lave les mains, j'attache mes cheveux longs et je mets un tablier.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mains lavées",
+     "Cheveux attachés",
+     "Tablier mis"
+    ]
+   }
+  },
+  {
+   "texte": "Le couteau, le four et les plaques, c'est toujours avec un adulte.",
+   "dessin": {
+    "type": "mot",
+    "mot": "avec un adulte"
+   }
+  },
+  {
+   "texte": "Et moi, je fais quoi ? Plein de choses : je lave les fruits, je pèse, je verse et je décore !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "laver les fruits",
+     "peser et verser",
+     "mélanger",
+     "décorer"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je demande aussi : « Quelqu'un a une allergie ? » Au lait, aux œufs ou aux arachides, par exemple.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le lait",
+     "les œufs",
+     "les arachides"
+    ]
+   }
+  },
+  {
+   "texte": "En Europe, les restaurants doivent signaler quatorze allergènes principaux. Ça en fait beaucoup !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "14 allergènes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Aya, tu mérites ta toque de chef !"
+ },
+ "carte": 394,
+ "pays": "lu",
+ "relu": true,
+ "date": "2027-04-25"
+}

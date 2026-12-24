@@ -1,0 +1,77 @@
+{
+ "id": "com-162",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 582,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Gérer son effort",
+ "badge": "Awa présente son cours",
+ "accroche": "Partir à fond, c'est une bonne idée ?",
+ "pages": [
+  {
+   "texte": "Si je pars trop fort, je m'essouffle vite et je dois m'arrêter. Le secret, c'est d'être régulier !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Partir à fond",
+     "lignes": [
+      "vite essoufflé"
+     ]
+    },
+    "droite": {
+     "titre": "Allure régulière",
+     "lignes": [
+      "je tiens longtemps"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Une allure régulière, c'est la même vitesse du début à la fin.",
+   "dessin": {
+    "type": "mot",
+    "mot": "allure régulière"
+   }
+  },
+  {
+   "texte": "Mon astuce, c'est le test de la phrase. J'arrive à parler en courant ? Mon allure est bonne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je cours",
+     "Je dis une phrase",
+     "J'y arrive : bravo !"
+    ]
+   }
+  },
+  {
+   "texte": "Un marathon, c'est 42 kilomètres et 195 mètres. On s'entraîne pendant des mois pour y arriver !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "42 km et 195 m"
+    ]
+   }
+  },
+  {
+   "texte": "Et si j'ai mal ou si la tête me tourne, je m'arrête et je préviens un adulte.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Je m'arrête",
+     "Je préviens un adulte"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle endurance, Awa !"
+ },
+ "carte": 582,
+ "pays": "ad",
+ "relu": true,
+ "date": "2027-06-11"
+}

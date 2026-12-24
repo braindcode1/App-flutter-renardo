@@ -1,0 +1,78 @@
+{
+ "id": "com-339",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 274,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Les monuments : châteaux et cathédrales",
+ "badge": "Rayan présente son cours",
+ "accroche": "Un escalier où l'on ne se croise jamais !",
+ "pages": [
+  {
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il y a un donjon, de hauts remparts, des douves et un pont-levis. Pas facile d'entrer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "donjon",
+     "remparts",
+     "douves",
+     "pont-levis"
+    ]
+   }
+  },
+  {
+   "texte": "On bâtit aussi des églises. Les romanes ont des arcs arrondis, et les gothiques des arcs pointus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Église romane",
+     "lignes": [
+      "murs épais",
+      "arcs arrondis"
+     ]
+    },
+    "droite": {
+     "titre": "Église gothique",
+     "lignes": [
+      "très haute",
+      "arcs brisés"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À la Renaissance, les châteaux deviennent plus confortables. Le plus fou, pour moi, c'est Chambord !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "grandes fenêtres",
+     "jardins",
+     "plus de confort"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans son escalier, deux personnes montent et descendent en même temps, sans jamais se croiser !",
+   "dessin": {
+    "type": "mot",
+    "mot": "double révolution"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé monumental, Rayan !"
+ },
+ "carte": 274,
+ "pays": "me",
+ "relu": true,
+ "date": "2027-12-05"
+}

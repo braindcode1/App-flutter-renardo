@@ -1,0 +1,58 @@
+{
+ "id": "com-365",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 163,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le périmètre",
+ "badge": "Jade présente son cours",
+ "accroche": "Combien de clôture pour mon potager ?",
+ "pages": [
+  {
+   "texte": "Je veux entourer mon potager d'une clôture. La longueur du tour, c'est le périmètre !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il mesure 5 mètres sur 3. J'additionne tous les côtés, sans en oublier un seul.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 + 5 + 3 = 16 m"
+    ]
+   }
+  },
+  {
+   "texte": "Pour un carré, c'est encore plus rapide : quatre côtés de 4 cm, ça fait 16 cm.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 4 = 16 cm"
+    ]
+   }
+  },
+  {
+   "texte": "Et le champion des longueurs ? La Grande Muraille de Chine fait plus de 20 000 km !",
+   "dessin": {
+    "type": "mot",
+    "mot": "20 000 km"
+   }
+  },
+  {
+   "texte": "Une question pour vous : deux formes différentes peuvent-elles avoir le même périmètre ? Eh oui !",
+   "dessin": {
+    "type": "question",
+    "texte": "Même tour, autre forme ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as fait le tour du sujet, Jade !"
+ },
+ "carte": 163,
+ "pays": "th",
+ "relu": true,
+ "date": "2027-12-31"
+}

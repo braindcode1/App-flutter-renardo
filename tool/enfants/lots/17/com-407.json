@@ -1,0 +1,77 @@
+{
+ "id": "com-407",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 250,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Dire non au harcèlement",
+ "badge": "Fatou présente son cours",
+ "accroche": "Une dispute ou du harcèlement : quelle différence ?",
+ "pages": [
+  {
+   "texte": "Une dispute, ça arrive. Le harcèlement, c'est faire du mal à quelqu'un encore et encore.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une dispute",
+     "lignes": [
+      "ça arrive, ça passe"
+     ]
+    },
+    "droite": {
+     "titre": "Harcèlement",
+     "lignes": [
+      "ça se répète",
+      "on se sent seul"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ce sont des moqueries, des coups, une mise à l'écart ou des messages méchants. Et la loi l'interdit !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "moqueries",
+     "coups",
+     "mise à l'écart",
+     "messages méchants"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Si ça nous arrive, on en parle à un adulte de confiance. Ce n'est pas rapporter, c'est se protéger.",
+   "dessin": {
+    "type": "mot",
+    "mot": "parler"
+   }
+  },
+  {
+   "texte": "Et si on est témoin ? On ne rit pas, on reste près de la victime et on prévient un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je ne ris pas",
+     "Je reste près d'elle",
+     "Je préviens un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque année, en novembre, une journée entière est consacrée à ce combat. Ensemble, on peut dire stop !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Fatou, tes mots sont précieux."
+ },
+ "carte": 250,
+ "pays": "vu",
+ "relu": true,
+ "date": "2028-02-11"
+}

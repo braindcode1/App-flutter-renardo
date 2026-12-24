@@ -1,0 +1,64 @@
+{
+ "id": "com-344",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 2,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Robot ou IA ?",
+ "badge": "Lucía présente son cours",
+ "accroche": "Votre aspirateur est-il un robot ou une IA ?",
+ "pages": [
+  {
+   "texte": "On mélange souvent les deux ! Un robot, c'est une machine qui bouge, comme un aspirateur qui roule tout seul.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une IA, c'est un programme. Elle peut vivre dans un téléphone, sans bras ni jambes !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Robot",
+     "lignes": [
+      "une machine",
+      "il bouge"
+     ]
+    },
+    "droite": {
+     "titre": "IA",
+     "lignes": [
+      "un programme",
+      "ni bras ni jambes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Certains robots utilisent une IA pour voir les obstacles. Mais beaucoup n'en ont pas du tout !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "voir les obstacles",
+     "comprendre une phrase"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920. Il vient d'un mot qui veut dire « travail » !",
+   "dessin": {
+    "type": "mot",
+    "mot": "robot = travail"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Zéro bug dans ton exposé, Lucía !"
+ },
+ "carte": 2,
+ "pays": "al",
+ "relu": true,
+ "date": "2027-12-10"
+}

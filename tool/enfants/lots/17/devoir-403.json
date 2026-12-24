@@ -1,0 +1,157 @@
+{
+ "id": "devoir-403",
+ "serie": "devoir",
+ "lecon": 403,
+ "matiere": "contes",
+ "eleve": "jade",
+ "titre": "Ulysse et le Minotaure",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Ulysse et le Minotaure",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ulysse et le Minotaure.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 403,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Attention, ce sont deux héros différents ! Ulysse est le roi rusé de l'île d'Ithaque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 403
+   }
+  },
+  {
+   "texte": "Après la guerre de Troie, il met dix ans à rentrer chez lui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dix ans",
+    "src": 403,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un poème très ancien, l'Odyssée, attribué à Homère, raconte son voyage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Odyssée",
+    "src": 403,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Prisonnier du cyclope, un géant à un seul œil, Ulysse lui dit qu'il s'appelle « Personne ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Ulysse",
+    "src": 403,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Quand le géant appelle à l'aide, il crie « Personne m'attaque ! » et personne ne vient.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 403,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Thésée, prince d'Athènes, entre dans le labyrinthe de Crète pour affronter le Minotaure, un monstre moitié homme, moitié taureau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Thésée",
+     "labyrinthe",
+     "Minotaure"
+    ]
+   }
+  },
+  {
+   "texte": "La princesse Ariane lui donne une pelote de fil : il la déroule en avançant, puis la suit pour retrouver la sortie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Ariane",
+     "fil"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « odyssée » désigne aujourd'hui un long voyage plein d'aventures : il vient du poème qui raconte le retour d'Ulysse.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 403,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux héros différents",
+     "Ulysse",
+     "Ithaque",
+     "dix ans",
+     "Odyssée",
+     "Thésée"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 403,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-07"
+}

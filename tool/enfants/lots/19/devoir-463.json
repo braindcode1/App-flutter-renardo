@@ -1,0 +1,160 @@
+{
+ "id": "devoir-463",
+ "serie": "devoir",
+ "lecon": 463,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Multiplier deux décimaux",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Multiplier deux décimaux",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Multiplier deux décimaux.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 463,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Un rectangle mesure 1,2 dm sur 0,3 dm.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 463
+   }
+  },
+  {
+   "texte": "Quelle est son aire ? En centimètres, c'est 12 cm sur 3 cm : 12 × 3 = 36 petits carrés de 1 cm².",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "12 × 3 = 36"
+    ]
+   }
+  },
+  {
+   "texte": "Or 100 cm² font 1 dm², donc l'aire est de 36 centièmes : 1,2 × 0,3 = 0,36.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1,2 × 0,3 = 0,36"
+    ]
+   }
+  },
+  {
+   "texte": "Pourquoi des centièmes ? Parce que des dixièmes × des dixièmes donnent des centièmes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dixièmes × des dixièmes",
+     "centièmes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour calculer 2,4 × 1,5, j'oublie d'abord les virgules : 24 × 15 = 360. Ce sont des centièmes : 360 centièmes = 3,6.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "24 × 15 = 360"
+    ]
+   }
+  },
+  {
+   "texte": "Je contrôle avec un ordre de grandeur : 2,4 × 1,5, c'est proche de 2 × 1,5 = 3.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 × 1,5 = 3"
+    ]
+   }
+  },
+  {
+   "texte": "Le résultat 3,6 est possible, mais 36 ne l'est pas !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3,6",
+    "src": 463,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Surprise : multiplier par un nombre plus petit que 1 donne un résultat plus petit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plus petit",
+    "src": 463,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. Par exemple, 45 × 0,1 = 4,5.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 463,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1,2 dm",
+     "0,3 dm",
+     "1,2 × 0,3 = 0,36",
+     "dixièmes × des dixièmes",
+     "centièmes",
+     "3,6"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 463,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-07"
+}

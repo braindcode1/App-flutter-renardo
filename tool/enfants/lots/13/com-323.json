@@ -1,0 +1,63 @@
+{
+ "id": "com-323",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 31,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Les règles de mon jeu",
+ "badge": "Zoé présente son cours",
+ "accroche": "Un gâteau et un jeu vidéo : quel point commun ?",
+ "pages": [
+  {
+   "texte": "Dans un jeu vidéo, rien n'arrive par magie : quelqu'un a écrit des règles.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Par exemple : si je touche l'étoile, je gagne un point. À zéro vie, la partie s'arrête.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Si…",
+     "lignes": [
+      "je touche l'étoile"
+     ]
+    },
+    "droite": {
+     "titre": "Alors…",
+     "lignes": [
+      "je gagne un point"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour créer un jeu, je choisis un but, des gestes pour jouer, et ce qui fait gagner ou perdre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "un but",
+     "des gestes",
+     "gagner ou perdre"
+    ]
+   }
+  },
+  {
+   "texte": "Une suite de règles dans l'ordre, c'est un algorithme. Une recette de gâteau en est un aussi !",
+   "dessin": {
+    "type": "mot",
+    "mot": "algorithme"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien joué, Zoé ! Niveau suivant !"
+ },
+ "carte": 31,
+ "pays": "ph",
+ "relu": true,
+ "date": "2027-11-19"
+}

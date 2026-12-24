@@ -28,7 +28,7 @@ const FABLES = [
   {
     titre: 'Le Corbeau et le Renard', lecon: true,
     resume: "Un corbeau tient un fromage dans son bec. Un renard lui fait des compliments pour qu'il chante : le corbeau ouvre le bec et le fromage tombe.",
-    clin: "Ce renard-là n'est pas moi, promis !",
+    clin: "Ce renard-là n'est pas de mon école, promis !",
     bonne: 'Méfie-toi de ceux qui te flattent.',
     faux: ['Il faut chanter très fort.', 'Il faut manger son fromage vite.'],
     explication: 'Le renard dit de jolies choses seulement pour avoir le fromage : attention aux flatteurs !',

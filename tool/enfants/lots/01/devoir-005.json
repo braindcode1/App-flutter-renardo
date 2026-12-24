@@ -1,0 +1,105 @@
+{
+ "id": "devoir-005",
+ "serie": "devoir",
+ "lecon": 5,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Comment l'IA reconnaît un chat",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Comment l'IA reconnaît un chat",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comment l'IA reconnaît un chat.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 5,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une IA ne « voit » pas un chat comme toi. Pour elle, une image est faite de petits points de couleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 5
+   }
+  },
+  {
+   "texte": "En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent : la forme des oreilles, les moustaches, les yeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la forme des oreilles",
+     "les moustaches",
+     "les yeux"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Si on lui montre un renard, elle peut se tromper, parce que les renards aussi ont des oreilles pointues !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 5,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les petits points qui forment une image sur un écran s'appellent des pixels.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 5,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la forme des oreilles",
+     "les moustaches",
+     "les yeux"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 5,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-05"
+}

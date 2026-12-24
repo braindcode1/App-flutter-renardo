@@ -1,0 +1,58 @@
+{
+ "id": "com-384",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 299,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Devine avec un seul indice",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une trompe… et je sais déjà qui c'est !",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, un objet est caché derrière des cases. Elles s'ouvrent une à une. Suspense !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qu'est-ce qui se cache là ?"
+   }
+  },
+  {
+   "texte": "Je dois deviner le plus tôt possible. Dès que je crois savoir, je touche le bon bouton !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une case s'ouvre",
+     "Je réfléchis",
+     "Je touche ma réponse"
+    ]
+   }
+  },
+  {
+   "texte": "Un petit indice peut suffire : une trompe, un éléphant ; deux bosses, un chameau !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une trompe : un éléphant",
+     "deux bosses : un chameau",
+     "des piquants : un hérisson"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je devine avant la fin !",
+  "titre": "Devine avec un seul indice",
+  "texte": "Devine l'objet avec le moins de cases.",
+  "kit": "oeil-machine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel flair, Lucía !"
+ },
+ "carte": 299,
+ "pays": "qa",
+ "relu": true,
+ "date": "2028-01-19"
+}

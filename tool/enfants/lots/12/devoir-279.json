@@ -1,0 +1,157 @@
+{
+ "id": "devoir-279",
+ "serie": "devoir",
+ "lecon": 279,
+ "matiere": "techno",
+ "eleve": "leo",
+ "titre": "Objets d'hier et d'aujourd'hui",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "Objets d'hier et d'aujourd'hui",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Objets d'hier et d'aujourd'hui.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 279,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Les objets changent avec le temps. On dit qu'ils évoluent. Autrefois, on s'éclairait avec des bougies ou des lampes à huile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 279
+   }
+  },
+  {
+   "texte": "Aujourd'hui, on allume une ampoule électrique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "aujourd'hui",
+    "src": 279,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant, on lavait le linge à la main, au lavoir ; maintenant, une machine à laver fait le travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 279,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On écrivait avec une plume trempée dans l'encre ; aujourd'hui, on utilise un stylo.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aujourd'hui",
+     "plume"
+    ]
+   }
+  },
+  {
+   "texte": "Le téléphone était fixé au mur ; il tient maintenant dans la poche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 279,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Souvent, l'objet garde le même usage, mais il devient plus pratique, plus rapide ou plus petit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "usage",
+    "src": 279,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On peut ranger les objets sur une frise du temps, du plus ancien au plus récent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "frise du temps",
+    "src": 279,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le premier vélo, inventé il y a plus de deux cents ans, n'avait pas de pédales : on avançait en poussant le sol avec les pieds.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 279,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "changent",
+     "évoluent",
+     "Autrefois",
+     "aujourd'hui",
+     "plume",
+     "usage"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 279,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-06"
+}

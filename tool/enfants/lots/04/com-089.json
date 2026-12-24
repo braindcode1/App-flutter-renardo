@@ -1,0 +1,63 @@
+{
+ "id": "com-089",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 555,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Les impôts, à quoi ça sert ?",
+ "badge": "Lucas présente son cours",
+ "accroche": "Savais-tu que tu paies déjà un impôt ?",
+ "pages": [
+  {
+   "texte": "Une école, un hôpital, des pompiers : tout cela coûte cher. Alors, on met de l'argent en commun !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "école",
+     "hôpital",
+     "route",
+     "pompiers"
+    ]
+   }
+  },
+  {
+   "texte": "Cet argent commun, ce sont les impôts et les cotisations. Chacun participe selon ses moyens.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Même moi, j'en paie un peu ! Quand j'achète un livre, la TVA est comprise dans le prix.",
+   "dessin": {
+    "type": "mot",
+    "mot": "TVA"
+   }
+  },
+  {
+   "texte": "Avec cet argent, on paie les services publics et la solidarité : les soins, les retraites, les aides.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On met en commun",
+     "Le Parlement vote",
+     "On paie les services"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque année, le Parlement vote le budget. Et vous, à quoi donneriez-vous le plus d'argent ?",
+   "dessin": {
+    "type": "question",
+    "texte": "À quoi donner le plus d'argent ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui vaut de l'or, Lucas !"
+ },
+ "carte": 555,
+ "pays": "dj",
+ "relu": true,
+ "date": "2027-03-30"
+}

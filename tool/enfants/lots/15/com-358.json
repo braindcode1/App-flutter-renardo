@@ -1,0 +1,82 @@
+{
+ "id": "com-358",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 343,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Les cinq sens",
+ "badge": "Kenji présente son cours",
+ "accroche": "Pourquoi tout est fade quand j'ai le nez bouché ?",
+ "pages": [
+  {
+   "texte": "J'ai cinq sens pour découvrir le monde : la vue, l'ouïe, l'odorat, le goût et le toucher.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la vue",
+     "l'ouïe",
+     "l'odorat",
+     "le goût",
+     "le toucher"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au stade, je vois le ballon, j'entends le sifflet et je sens l'herbe coupée !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les yeux",
+     "les oreilles",
+     "le nez"
+    ]
+   }
+  },
+  {
+   "texte": "Mes sens envoient des informations à mon cerveau. C'est lui qui les comprend !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mon nez sent",
+     "Mon cerveau reçoit",
+     "Je comprends"
+    ]
+   }
+  },
+  {
+   "texte": "Le goût et l'odorat travaillent ensemble. Voilà pourquoi, le nez bouché, les aliments ont moins de goût !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Goût",
+     "lignes": [
+      "la langue"
+     ]
+    },
+    "droite": {
+     "titre": "Odorat",
+     "lignes": [
+      "le nez"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et le plus grand organe du corps ? C'est la peau !",
+   "dessin": {
+    "type": "mot",
+    "mot": "la peau"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé plein de bon sens, Kenji !"
+ },
+ "carte": 343,
+ "pays": "lv",
+ "relu": true,
+ "date": "2027-12-24"
+}

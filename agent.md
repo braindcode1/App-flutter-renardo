@@ -1,5 +1,8 @@
 # Leçons animées, quiz et réponses de l'I.A. — plan pour plusieurs sessions d'agent
 
+> **Toute vidéo est compressée avant d'être mise en ligne** : `python3 tool/compresser-video.py <vidéo>`. Règle complète : `tool/COMPRESSION.md`.
+> Vers la version `videos-riko` : `bash tool/riko/en-ligne.sh <vidéo>`, qui le fait.
+
 > **Vidéos de cours : lis d'abord `tool/lecon-video/REPARTITION.md`** (qui fait quoi, ce qui est déjà payé). Les outils
 > vidéo sont sur `main` : une branche de vidéos part de `main`. Les écrans de la section 1 ne sont pas encore sur `main`.
 

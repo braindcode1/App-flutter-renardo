@@ -1,0 +1,68 @@
+{
+ "id": "com-097",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 404,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La roue des phrases",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une montgolfière qui monte grâce à l'anglais ?",
+ "pages": [
+  {
+   "texte": "Good morning! Ma montgolfière veut s'envoler, mais il lui faut des phrases en anglais.",
+   "dessin": {
+    "type": "question",
+    "texte": "Good morning, ça veut dire… ?"
+   }
+  },
+  {
+   "texte": "J'écoute la phrase, puis je touche le ballon qui dit la même chose en français. Et hop, ça monte !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je touche le ballon",
+     "Ma montgolfière monte"
+    ]
+   }
+  },
+  {
+   "texte": "It's sunny : il y a du soleil. It's rainy : il pleut. It's snowy : il neige !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "It's sunny : du soleil",
+     "It's rainy : il pleut",
+     "It's snowy : il neige"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et pour finir, un mot très utile : Thank you ! Vous savez ce que ça veut dire ? Merci !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Thank you!",
+     "Merci !"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "On s'envole en anglais !",
+  "titre": "La roue des phrases",
+  "texte": "La bonne traduction fait monter le ballon !",
+  "kit": "montgolfiere-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle ascension, Samuel !"
+ },
+ "carte": 404,
+ "pays": "nl",
+ "relu": true,
+ "date": "2027-04-07"
+}

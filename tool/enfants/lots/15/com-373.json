@@ -1,0 +1,69 @@
+{
+ "id": "com-373",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 112,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les planètes dans l'ordre",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quelle planète est la plus loin du Soleil ?",
+ "pages": [
+  {
+   "texte": "Trois, deux, un, décollage ! Je dois ranger les huit planètes autour du Soleil.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui est la plus près du Soleil ?"
+   }
+  },
+  {
+   "texte": "Je touche leurs noms dans l'ordre, de la plus proche à la plus éloignée.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mercure",
+     "Vénus",
+     "la Terre",
+     "Mars"
+    ]
+   }
+  },
+  {
+   "texte": "Après Mars, il reste Jupiter, Saturne, Uranus et Neptune. La plus loin, c'est donc Neptune !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Jupiter",
+     "Saturne",
+     "Uranus",
+     "Neptune"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention : dans le jeu, les tailles et les distances ne sont pas les vraies.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pas à l'échelle"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En route vers Neptune !",
+  "titre": "Les planètes dans l'ordre",
+  "texte": "De la plus proche à la plus éloignée.",
+  "kit": "voyage-planetes",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Exposé qui vise les étoiles, Samuel !"
+ },
+ "carte": 112,
+ "pays": "nz",
+ "relu": true,
+ "date": "2028-01-08"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "com-320",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 602,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Je découvre le piano",
+ "badge": "Emma présente son cours",
+ "accroche": "Comment trouver le do parmi 88 touches ?",
+ "pages": [
+  {
+   "texte": "Sur un piano, les sons graves sont à gauche et les sons aigus à droite.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À gauche",
+     "lignes": [
+      "sons graves"
+     ]
+    },
+    "droite": {
+     "titre": "À droite",
+     "lignes": [
+      "sons aigus"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les touches noires vont par deux ou par trois. Juste à gauche de deux noires, c'est le do !",
+   "dessin": {
+    "type": "mot",
+    "mot": "do"
+   }
+  },
+  {
+   "texte": "Ensuite, sur les touches blanches, je joue ré, mi, fa, sol, la, si.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "do, ré, mi, fa",
+     "sol, la, si"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Quand j'appuie, un petit marteau frappe des cordes cachées dans le piano. Étonnant, non ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'appuie",
+     "Le marteau frappe",
+     "La corde sonne"
+    ]
+   }
+  },
+  {
+   "texte": "Un grand piano a 88 touches. Avec les doigts bien arrondis, on y va ?",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "52 blanches + 36 noires",
+     "52 + 36 = 88"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as trouvé la bonne note, Emma !"
+ },
+ "carte": 602,
+ "pays": "hr",
+ "relu": true,
+ "date": "2027-11-16"
+}

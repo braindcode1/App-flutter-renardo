@@ -1,0 +1,74 @@
+{
+ "id": "com-136",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 10,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mes secrets restent secrets",
+ "badge": "Zoé présente son cours",
+ "accroche": "À qui peux-tu dire ton mot de passe ?",
+ "pages": [
+  {
+   "texte": "Ce que j'écris à une IA peut être enregistré, et lu par d'autres. Alors, je fais attention !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon adresse, mon école, mon numéro, mes photos : tout ça reste secret.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "mon nom de famille",
+     "mon adresse",
+     "mon école",
+     "mes mots de passe",
+     "mes photos"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je peux quand même parler de moi : « un enfant de 8 ans qui aime le foot », ça suffit !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je garde",
+     "lignes": [
+      "mon nom de famille"
+     ]
+    },
+    "droite": {
+     "titre": "Je peux dire",
+     "lignes": [
+      "un surnom",
+      "J'aime le foot"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et mon mot de passe ? Seulement à mes parents. Jamais aux copains, ni à une machine !",
+   "dessin": {
+    "type": "mot",
+    "mot": "top secret"
+   }
+  },
+  {
+   "texte": "Et vous, quel surnom allez-vous choisir ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel sera ton surnom ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tes secrets sont bien gardés, Zoé !"
+ },
+ "carte": 10,
+ "pays": "mm",
+ "relu": true,
+ "date": "2027-05-16"
+}

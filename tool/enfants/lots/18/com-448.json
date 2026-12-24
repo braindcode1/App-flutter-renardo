@@ -1,0 +1,64 @@
+{
+ "id": "com-448",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 533,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Lituanie",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays où sculpter une croix est un art : la Lituanie !",
+ "pages": [
+  {
+   "texte": "Direction l'Europe et le bord de la mer. Voici la Lituanie, avec la Lettonie et la Pologne pour voisines !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-lt.webp",
+    "legende": "Lituanie"
+   }
+  },
+  {
+   "texte": "On se retrouve à Vilnius, la capitale. On y parle lituanien, et on paie en euros.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-lt.webp",
+    "legende": "Vilnius"
+   }
+  },
+  {
+   "texte": "Là-bas, on fait de l'art avec du bois : les croix sont de vraies œuvres !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les croix en bois",
+     "un art"
+    ]
+   }
+  },
+  {
+   "texte": "À table, on sert des cepelinai : des boulettes de pommes de terre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : les cepelinai",
+     "Boulettes de pommes de terre"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et pour grimper au sommet, pas besoin de cordes : l'Aukštojas ne mesure que 294 m !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui grimpe avec moi ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel voyage, merci Sofia !"
+ },
+ "carte": 533,
+ "pays": "lt",
+ "relu": true,
+ "date": "2028-03-23"
+}

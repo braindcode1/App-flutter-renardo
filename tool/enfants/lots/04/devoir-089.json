@@ -1,0 +1,140 @@
+{
+ "id": "devoir-089",
+ "serie": "devoir",
+ "lecon": 89,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "Can you spell it, please ?",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Can you spell it, please ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Can you spell it, please ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 89,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Quand on ne comprend pas, on peut dire : I don't understand. (je ne comprends pas).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 89
+   }
+  },
+  {
+   "texte": "Pour faire répéter : Can you repeat, please? (peux-tu répéter, s'il te plaît ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Can you repeat, please?",
+    "src": 89,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander un mot : What's the English for « recyclage » ? (comment dit-on « recyclage » en anglais ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 89,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Réponse : Recycling! Pour faire épeler : Can you spell it, please? (peux-tu l'épeler ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Recycling!",
+     "Can you spell it, please?"
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, les lettres ne se disent pas comme en français : le A se dit « eï », le E se dit « i » et le I se dit « aï ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 89,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour te présenter : Hello, my name's Nicolas. N-I-C-O-L-A-S.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 89,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, la lettre W se dit « double you » : un double U, alors qu'en français on dit « double V » !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 89,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I don't understand",
+     "Can you repeat, please?",
+     "Recycling!"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 89,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-30"
+}

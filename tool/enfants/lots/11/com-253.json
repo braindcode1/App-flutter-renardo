@@ -1,0 +1,96 @@
+{
+ "id": "com-253",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 478,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "What are you doing ?",
+ "badge": "Emma présente son cours",
+ "accroche": "What are you doing? Je vous fais une démonstration !",
+ "pages": [
+  {
+   "texte": "I am reading! Ça veut dire : je suis en train de lire. Avec -ing, je raconte ce qui se passe maintenant.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La recette est simple : je prends am, is ou are, puis un verbe avec -ing. She is playing!",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "be + verbe + ing",
+     "she + is + playing"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire non, j'ajoute not : He is not sleeping. Il ne dort pas !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "He is sleeping."
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "He is not sleeping."
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Attention : I play tennis on Monday, c'est une habitude. I'm playing tennis, c'est maintenant !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Habitude",
+     "lignes": [
+      "I play tennis",
+      "on Monday"
+     ]
+    },
+    "droite": {
+     "titre": "Maintenant",
+     "lignes": [
+      "I'm playing tennis"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le plus drôle : nos mots parking et camping se disent car park et campsite en anglais !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En français",
+     "lignes": [
+      "parking",
+      "camping"
+     ]
+    },
+    "droite": {
+     "titre": "En anglais",
+     "lignes": [
+      "a car park",
+      "a campsite"
+     ]
+    },
+    "signe": "→"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Well done, Emma!"
+ },
+ "carte": 478,
+ "pays": "ps",
+ "relu": true,
+ "date": "2027-09-10"
+}

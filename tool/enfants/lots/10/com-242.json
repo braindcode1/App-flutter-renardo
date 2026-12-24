@@ -1,0 +1,75 @@
+{
+ "id": "com-242",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 560,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "L'intérêt général",
+ "badge": "Mei présente son cours",
+ "accroche": "Terrain de sport, parking ou marché : qui décide ?",
+ "pages": [
+  {
+   "texte": "Dans une commune, il y a un terrain vide. L'un veut du sport, l'autre un parking, un autre un marché !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "terrain de sport",
+     "parking",
+     "marché"
+    ]
+   }
+  },
+  {
+   "texte": "Chacun pense d'abord à son intérêt personnel, et c'est normal. Mais l'intérêt général, c'est ce qui est bon pour tous.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Personnel",
+     "lignes": [
+      "bon pour moi"
+     ]
+    },
+    "droite": {
+     "titre": "Général",
+     "lignes": [
+      "bon pour l'ensemble"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour le trouver, on écoute, on s'informe, on débat, puis des élus décident.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On écoute",
+     "On s'informe",
+     "On débat",
+     "Des élus décident"
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il faut faire un petit effort. Rouler moins vite devant l'école prend une minute, mais ça protège des enfants !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et vous, que feriez-vous de ce terrain ? Moi, je vois bien un parc avec des jeux, des bancs et des arbres !",
+   "dessin": {
+    "type": "question",
+    "texte": "Que faire du terrain vide ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé utile à tous, Mei !"
+ },
+ "carte": 560,
+ "pays": "ng",
+ "relu": true,
+ "date": "2027-08-30"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "com-348",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 205,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La métamorphose du papillon et de la grenouille",
+ "badge": "Sofia présente son cours",
+ "accroche": "Ce bébé n'a pas de pattes… puis il saute !",
+ "pages": [
+  {
+   "texte": "Certains animaux changent complètement de forme en grandissant. C'est la métamorphose !",
+   "dessin": {
+    "type": "mot",
+    "mot": "métamorphose"
+   }
+  },
+  {
+   "texte": "La chenille sort d'un œuf et mange beaucoup. Elle devient chrysalide, puis papillon !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "œuf",
+     "chenille",
+     "chrysalide",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "Le têtard, lui, a une queue et des branchies. Ses pattes arrière poussent en premier.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "un têtard",
+     "pattes arrière",
+     "pattes avant",
+     "une grenouille"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, sa queue disparaît et il respire avec des poumons. C'est une grenouille !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Têtard",
+     "lignes": [
+      "une queue",
+      "des branchies"
+     ]
+    },
+    "droite": {
+     "titre": "Grenouille",
+     "lignes": [
+      "des pattes",
+      "des poumons"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et côté repas ? La chenille mange des feuilles, mais la plupart des papillons boivent du nectar.",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu nous as transformés, Sofia !"
+ },
+ "carte": 205,
+ "pays": "sl",
+ "relu": true,
+ "date": "2027-12-14"
+}

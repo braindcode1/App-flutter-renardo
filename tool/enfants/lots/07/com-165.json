@@ -1,0 +1,66 @@
+{
+ "id": "com-165",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 596,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "La pulsation",
+ "badge": "Emma présente son cours",
+ "accroche": "Pourquoi ton pied tape-t-il tout seul ?",
+ "pages": [
+  {
+   "texte": "J'écoute une chanson, et mon pied tape tout seul ! En fait, il suit la pulsation.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "C'est un battement régulier, comme le « tic » et le « tac » d'une horloge.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tic",
+     "tac",
+     "tic",
+     "tac"
+    ]
+   }
+  },
+  {
+   "texte": "Pour la trouver, j'écoute, puis je marche ou je tape sur mes genoux. Mais sans accélérer !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je me balance",
+     "Je tape sur mes genoux"
+    ]
+   }
+  },
+  {
+   "texte": "Les musiciens s'entraînent avec un métronome. Il fait « toc, toc, toc » sans se tromper !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le métronome"
+   }
+  },
+  {
+   "texte": "Le métronome à balancier date de 1815, et Beethoven a été l'un des premiers à s'en servir.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1815",
+     "Beethoven"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Emma, tu as le rythme !"
+ },
+ "carte": 596,
+ "pays": "tl",
+ "relu": true,
+ "date": "2027-06-14"
+}

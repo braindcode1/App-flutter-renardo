@@ -1,0 +1,74 @@
+{
+ "id": "com-423",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 253,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "La loi et la justice",
+ "badge": "Fatou présente son cours",
+ "accroche": "Qui décide quand quelqu'un ne respecte pas la loi ?",
+ "pages": [
+  {
+   "texte": "Une loi, c'est une règle obligatoire pour tout le monde. Oui, même pour les adultes !",
+   "dessin": {
+    "type": "mot",
+    "mot": "la loi"
+   }
+  },
+  {
+   "texte": "En France, les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Assemblée",
+     "lignes": [
+      "elle vote les lois"
+     ]
+    },
+    "droite": {
+     "titre": "Sénat",
+     "lignes": [
+      "il vote les lois"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et si on ne la respecte pas ? Au tribunal, le juge écoute chacun, puis il décide sans prendre parti.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le juge écoute",
+     "Il réfléchit",
+     "Il décide"
+    ]
+   }
+  },
+  {
+   "texte": "On est présumé innocent tant que rien n'est prouvé, et chacun a droit à un avocat pour le défendre.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "présumé innocent",
+     "droit à un avocat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les jugements sont rendus « au nom du peuple français ». Le peuple français, c'est nous tous !",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une plaidoirie parfaite, Fatou !"
+ },
+ "carte": 253,
+ "pays": "no",
+ "relu": true,
+ "date": "2028-02-27"
+}

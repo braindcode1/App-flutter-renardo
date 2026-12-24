@@ -1,0 +1,74 @@
+{
+ "id": "com-066",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 82,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "My name's… Je me présente",
+ "badge": "Emma présente son cours",
+ "accroche": "Dire « je suis sept ans » ? Oui, en anglais !",
+ "pages": [
+  {
+   "texte": "Hello! My name's Emma. Facile : c'est comme dire « je m'appelle Emma ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "My name's…"
+   }
+  },
+  {
+   "texte": "Pour demander un prénom, je dis : What's your name? Et pour la ville : Where do you live?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "What's your name?",
+     "Where do you live?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour l'âge, surprise ! I'm seven years old, c'est mot à mot « je suis sept ans ».",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En français",
+     "lignes": [
+      "j'ai sept ans"
+     ]
+    },
+    "droite": {
+     "titre": "En anglais",
+     "lignes": [
+      "I'm seven years old"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je peux aussi présenter quelqu'un : This is my friend. Voici mon ami !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "This is",
+     "my friend"
+    ]
+   }
+  },
+  {
+   "texte": "Et mon animal préféré ? My favourite animal is the tiger. À votre tour !",
+   "dessin": {
+    "type": "question",
+    "texte": "What's your name?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Nice to hear you, Emma!"
+ },
+ "carte": 82,
+ "pays": "cr",
+ "relu": true,
+ "date": "2027-03-07"
+}

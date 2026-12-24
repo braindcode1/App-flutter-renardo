@@ -1,0 +1,76 @@
+{
+ "id": "com-296",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 49,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La mission du robot",
+ "badge": "Mon jeu préféré",
+ "accroche": "Saurez-vous guider le robot jusqu'à l'étoile ?",
+ "pages": [
+  {
+   "texte": "Mon robot veut atteindre l'étoile, mais il ne fait que ce que je lui dis ! À moi de bien le guider.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel chemin jusqu'à l'étoile ?"
+   }
+  },
+  {
+   "texte": "Je choisis les flèches, une instruction à la fois, puis je lance mon programme.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je choisis les flèches",
+     "Je lance",
+     "Le robot avance"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : tourner à droite, ce n'est pas avancer ! Le robot tourne sur place.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Avancer",
+     "lignes": [
+      "il change de case"
+     ]
+    },
+    "droite": {
+     "titre": "Tourner",
+     "lignes": [
+      "il reste sur place"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et si ça rate ? Une erreur de programme s'appelle un bug. Je corrige, et ça s'appelle le débogage !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "programme",
+     "bug",
+     "débogage"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je guide le robot vers l'étoile !",
+  "titre": "La mission du robot",
+  "texte": "Je choisis les flèches, puis je lance !",
+  "kit": "robot-chemin",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Zéro bug, bravo Zoé !"
+ },
+ "carte": 49,
+ "pays": "fr",
+ "relu": true,
+ "date": "2027-10-23"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "com-271",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 586,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Lire une carte d'orientation",
+ "badge": "Kenji présente son cours",
+ "accroche": "Le chemin le plus court est-il le plus rapide ?",
+ "pages": [
+  {
+   "texte": "En course d'orientation, je dois trouver des balises avec une carte. Mes trois outils : la légende, l'échelle et la boussole.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la légende",
+     "l'échelle",
+     "la boussole"
+    ]
+   }
+  },
+  {
+   "texte": "La légende explique les couleurs. Le bleu, c'est l'eau ; le vert, la végétation qui freine ; le brun, le relief.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Bleu : l'eau",
+     "Vert : la végétation qui freine",
+     "Brun : le relief",
+     "Blanc : la forêt facile"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'échelle donne les distances. À 1/10 000, un centimètre sur la carte représente 100 mètres sur le terrain !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "échelle 1/10 000",
+     "1 cm → 10 000 cm",
+     "10 000 cm = 100 m"
+    ]
+   }
+  },
+  {
+   "texte": "Avec la boussole, je tourne la carte jusqu'à ce que son nord soit du même côté que l'aiguille.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Alors, tout droit dans le bois touffu ? Non ! Un chemin plus long peut être plus rapide.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bois touffu",
+     "lignes": [
+      "plus court",
+      "mais lent"
+     ]
+    },
+    "droite": {
+     "titre": "Chemin",
+     "lignes": [
+      "plus long",
+      "mais rapide"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as trouvé ta balise, Kenji !"
+ },
+ "carte": 586,
+ "pays": "bb",
+ "relu": true,
+ "date": "2027-09-28"
+}

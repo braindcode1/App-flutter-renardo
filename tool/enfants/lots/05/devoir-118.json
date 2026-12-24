@@ -1,0 +1,149 @@
+{
+ "id": "devoir-118",
+ "serie": "devoir",
+ "lecon": 118,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Le complément qu'on peut déplacer",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Le complément qu'on peut déplacer",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le complément qu'on peut déplacer.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 118,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ; le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 118
+   }
+  },
+  {
+   "texte": "Et « chaque matin » ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Chaque matin",
+    "src": 118,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut le déplacer (« Le boulanger prépare le pain chaque matin. ») ou le supprimer (« Le boulanger prépare le pain. ») : la phrase garde son sens.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chaque matin",
+     "le boulanger",
+     "prépare",
+     "le pain",
+     "déplacer",
+     "supprimer"
+    ]
+   }
+  },
+  {
+   "texte": "C'est un complément circonstanciel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "complément circonstanciel",
+    "src": 118,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le complément d'objet, lui, reste près du verbe : « Le pain, le boulanger prépare » ne se dit pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le boulanger",
+     "prépare",
+     "le pain",
+     "complément d'objet"
+    ]
+   }
+  },
+  {
+   "texte": "Déplacer, supprimer, remplacer, ajouter : ces manipulations aident à analyser une phrase.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "déplacer",
+     "supprimer",
+     "manipulations"
+    ]
+   }
+  },
+  {
+   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer : « le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 118,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chaque matin",
+     "le boulanger",
+     "prépare",
+     "le pain",
+     "sujet",
+     "complément d'objet"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 118,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-28"
+}

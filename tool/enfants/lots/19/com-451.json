@@ -1,0 +1,76 @@
+{
+ "id": "com-451",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 610,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Le canon : chanter à plusieurs",
+ "badge": "Priya présente son cours",
+ "accroche": "« Frère Jacques » cache une règle secrète !",
+ "pages": [
+  {
+   "texte": "Vous connaissez « Frère Jacques » ? On peut le chanter à quatre groupes… sans partir ensemble !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "C'est un canon : tout le monde chante la même mélodie, mais chacun commence à son tour.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Groupe 1",
+     "Groupe 2",
+     "Groupe 3",
+     "Groupe 4"
+    ]
+   }
+  },
+  {
+   "texte": "D'abord, on l'apprend à l'unisson : tous la même chose, au même moment.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À l'unisson",
+     "lignes": [
+      "tous ensemble"
+     ]
+    },
+    "droite": {
+     "titre": "En canon",
+     "lignes": [
+      "chacun à son tour"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ensuite, chacun tient sa partie. J'écoute les autres sans me laisser entraîner. Pas facile !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "J'écoute les autres",
+     "Je tiens ma partie",
+     "Je garde la pulsation"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Canon vient d'un mot grec qui veut dire « règle ». La règle, c'est d'imiter la première voix ! On essaie ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "règle"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une belle voix pour ce canon, Priya !"
+ },
+ "carte": 610,
+ "pays": "tn",
+ "relu": true,
+ "date": "2028-03-26"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "com-143",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 136,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les jours et les mois",
+ "badge": "Jade présente son cours",
+ "accroche": "Quel jour de la semaine vient de la Lune ?",
+ "pages": [
+  {
+   "texte": "Dans « lundi », il y a la Lune ! Et « mardi » vient de la planète Mars.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "lundi",
+     "lignes": [
+      "vient de la Lune"
+     ]
+    },
+    "droite": {
+     "titre": "mardi",
+     "lignes": [
+      "vient de Mars"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Une semaine a 7 jours, et une année a 12 mois. Tout ça tient dans un calendrier !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Avec trois petits mots, je voyage dans le temps : hier, aujourd'hui, demain !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "hier",
+     "aujourd'hui",
+     "demain"
+    ]
+   }
+  },
+  {
+   "texte": "La grande aiguille est sur le 12 ? Alors, la petite aiguille montre l'heure pile.",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'heure pile"
+   }
+  },
+  {
+   "texte": "Et vous, quel est votre jour préféré ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Ton jour préféré, c'est lequel ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Jade, tu es à l'heure ! Bravo !"
+ },
+ "carte": 136,
+ "pays": "st",
+ "relu": true,
+ "date": "2027-05-23"
+}

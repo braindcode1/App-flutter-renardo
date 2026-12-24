@@ -1,0 +1,72 @@
+{
+ "id": "com-287",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 225,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Japon",
+ "badge": "Je découvre le monde",
+ "accroche": "Qui a inventé les mangas et l'origami ?",
+ "pages": [
+  {
+   "texte": "Vous aimez les mangas et l'origami ? Alors, direction le Japon, en Asie : c'est lui qui les a inventés !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-jp.webp",
+    "legende": "Japon"
+   }
+  },
+  {
+   "texte": "La capitale, c'est Tokyo. On y parle japonais et on paie avec des yens.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-jp.webp",
+    "legende": "Tokyo"
+   }
+  },
+  {
+   "texte": "Le Japon est plus petit que la France, mais il a environ 124 millions d'habitants ! Et la mer l'entoure de partout.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Taille",
+     "lignes": [
+      "1,5 fois plus petit",
+      "que la France"
+     ]
+    },
+    "droite": {
+     "titre": "Habitants",
+     "lignes": [
+      "124 millions"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet est le célèbre mont Fuji.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mont Fuji"
+    ]
+   }
+  },
+  {
+   "texte": "À midi, je vous propose des sushis ou des ramen. Vous choisissez quoi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Sushis ou ramen ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé bien plié, Adam !"
+ },
+ "carte": 225,
+ "pays": "jp",
+ "relu": true,
+ "date": "2027-10-14"
+}

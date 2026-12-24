@@ -1,0 +1,57 @@
+{
+ "id": "com-328",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 599,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le tangram de Riko",
+ "badge": "Mon jeu préféré",
+ "accroche": "Riko parle, et je peins ! Pari tenu ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, Riko décrit un tableau. Et moi, je dois le peindre !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle forme vient ensuite ?"
+   }
+  },
+  {
+   "texte": "J'écoute bien, puis je touche la bonne ligne ou la bonne forme. Elle se peint sur la toile.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute Riko",
+     "Je touche la forme",
+     "Elle se peint"
+    ]
+   }
+  },
+  {
+   "texte": "J'apprends à écouter et à reconnaître les lignes et les formes. Mon tableau grandit peu à peu !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lignes",
+     "formes",
+     "écouter"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À vos pinceaux, on commence !",
+  "titre": "Le tangram de Riko",
+  "texte": "Touche la ligne ou la forme décrite.",
+  "kit": "atelier-formes",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Une vraie œuvre d'art, Samuel !"
+ },
+ "carte": 599,
+ "pays": "gb",
+ "relu": true,
+ "date": "2027-11-24"
+}

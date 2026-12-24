@@ -1,0 +1,145 @@
+{
+ "id": "devoir-267",
+ "serie": "devoir",
+ "lecon": 267,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Les familles d'instruments",
+ "badge": "Mon devoir : La musique",
+ "accroche": "Les familles d'instruments",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Emma.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les familles d'instruments.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 267,
+    "legende": "La musique"
+   }
+  },
+  {
+   "texte": "La musique se joue avec des instruments rangés en familles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 267
+   }
+  },
+  {
+   "texte": "Les cordes vibrent quand on les frotte, les pince ou les frappe : violon, violoncelle, contrebasse, harpe, guitare.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cordes",
+    "src": 267,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les vents sonnent quand on souffle dedans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vents",
+    "src": 267,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On distingue les bois (flûte, clarinette, hautbois, basson) et les cuivres (trompette, trombone, cor, tuba), où ce sont les lèvres qui vibrent contre l'embouchure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois",
+     "cuivres"
+    ]
+   }
+  },
+  {
+   "texte": "Les percussions se frappent, se secouent ou se grattent : tambour, timbales, xylophone, triangle, maracas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tambour",
+     "timbales",
+     "xylophone",
+     "triangle",
+     "maracas"
+    ]
+   }
+  },
+  {
+   "texte": "Le piano a des cordes frappées par de petits marteaux : on le range souvent à part, parmi les claviers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cordes",
+     "piano"
+    ]
+   }
+  },
+  {
+   "texte": "La flûte traversière est aujourd'hui presque toujours en métal, mais elle fait partie des bois : autrefois, elle était fabriquée en bois.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 267,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "instruments",
+     "cordes",
+     "vents",
+     "bois",
+     "cuivres",
+     "percussions"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 267,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-24"
+}

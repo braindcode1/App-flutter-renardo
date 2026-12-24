@@ -337,7 +337,7 @@ export default {
     };
     pots.forEach((p, i) => api.touchable(p.g, () => toucherPot(i)));
 
-    hud.consigne('Écoute Renardeau, puis touche deux pots.');
+    hud.consigne('Écoute Riko, puis touche deux pots.');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);

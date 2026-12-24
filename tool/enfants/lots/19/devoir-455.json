@@ -1,0 +1,163 @@
+{
+ "id": "devoir-455",
+ "serie": "devoir",
+ "lecon": 455,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Trois fois plus de pains, trois fois plus cher",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Trois fois plus de pains, trois fois plus cher",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Trois fois plus de pains, trois fois plus cher.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 455,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "À la boulangerie, tous les pains ont le même prix.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 455
+   }
+  },
+  {
+   "texte": "4 pains coûtent 6 €. J'en veux 12 : c'est trois fois plus de pains, donc c'est trois fois plus cher.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trois fois plus",
+     "trois fois plus cher"
+    ]
+   }
+  },
+  {
+   "texte": "3 × 6 = 18 €. On dit que le prix est proportionnel au nombre de pains.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 6 = 18"
+    ]
+   }
+  },
+  {
+   "texte": "Je peux aussi prendre la moitié : 2 pains coûtent 3 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "moitié",
+    "src": 455,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Et je peux ajouter : pour 6 pains, je prends 4 pains et 2 pains, donc 6 + 3 = 9 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 + 3 = 9"
+    ]
+   }
+  },
+  {
+   "texte": "Mais attention, tout n'est pas proportionnel ! Une musicienne joue une chanson en 3 minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "proportionnel",
+    "src": 455,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Trois musiciennes ensemble la jouent aussi en 3 minutes, pas en 9 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 455,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant de calculer, je me demande : « Si j'en prends deux fois plus, est-ce que l'autre nombre double aussi ? »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux fois plus",
+     "double"
+    ]
+   }
+  },
+  {
+   "texte": "Une promotion comme « 2 achetés, le 3e offert » casse la proportionnalité : trois objets coûtent alors le prix de deux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 455,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trois fois plus",
+     "trois fois plus cher",
+     "18 €",
+     "proportionnel",
+     "moitié",
+     "ajouter"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 455,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-30"
+}

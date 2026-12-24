@@ -22,6 +22,11 @@ const STYLE = `
 .mb:disabled { opacity: .6; filter: grayscale(1); }
 .mb.net:disabled { opacity: 1; filter: none; }
 @media (orientation: landscape) { #mus { left: 46%; height: max(58vh, var(--haut, 45vh)); } }
+@media (min-width: 600px) and (min-height: 600px) {
+  #mus { left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); }
+  #mus .carte { font-size: 28px; } #mus .carte small { font-size: 24px; } #mus .carte .ecrit { font-size: 36px; } .mb { font-size: 27px !important; } .mb small { font-size: 20px; } .mb.grand { font-size: 36px !important; }
+}
+@media (min-width: 600px) and (min-height: 600px) and (orientation: landscape) { #mus { left: 48%; right: 14px; } }
 `;
 /** Couleur de chaque note, la même dans tous les jeux de musique. */
 export const COULEUR_NOTE = { do: '#C0392B', 'ré': '#D2600F', mi: '#A97400', fa: '#2E8B57', sol: '#0E7490', la: '#2864B7', si: '#7754BC' };

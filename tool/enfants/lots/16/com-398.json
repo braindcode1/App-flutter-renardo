@@ -1,0 +1,76 @@
+{
+ "id": "com-398",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 537,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte romaine",
+ "badge": "Mon jeu préféré",
+ "accroche": "Les Romains avaient-ils des voitures ?",
+ "pages": [
+  {
+   "texte": "Je répare des mosaïques romaines ! Ce sont des images faites de petits carreaux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mosaïque",
+     "petits carreaux",
+     "tesselles"
+    ]
+   }
+  },
+  {
+   "texte": "Je choisis la couleur du carreau qui manque. Le motif doit être pareil des deux côtés.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle couleur manque ici ?"
+   }
+  },
+  {
+   "texte": "Entre deux motifs, il y a une question. Les Romains en voiture à moteur ? Mais non, en char ou à pied !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Vrai",
+     "lignes": [
+      "en char",
+      "à pied"
+     ]
+    },
+    "droite": {
+     "titre": "Faux",
+     "lignes": [
+      "en voiture à moteur"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'ai aussi appris qu'ils parlaient latin, et que notre français en vient. Ave !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "le latin",
+     "le français"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Ave ! La mosaïque m'attend !",
+  "titre": "La cocotte romaine",
+  "texte": "Trouve la couleur du carreau manquant.",
+  "kit": "mosaique-romaine",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ave, Zoé ! Exposé digne de Rome !"
+ },
+ "carte": 537,
+ "pays": "ls",
+ "relu": true,
+ "date": "2028-02-02"
+}

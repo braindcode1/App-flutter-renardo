@@ -1,0 +1,79 @@
+{
+ "id": "com-468",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 481,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je traverse bien",
+ "badge": "Mon jeu préféré",
+ "accroche": "Quel est le premier geste pour bien traverser ?",
+ "pages": [
+  {
+   "texte": "Avant de traverser, le premier geste, c'est… de s'arrêter ! Toujours au bord du trottoir.",
+   "dessin": {
+    "type": "question",
+    "texte": "Que fait-on en premier ?"
+   }
+  },
+  {
+   "texte": "Au passage piéton, je choisis les bons gestes, un par un, dans l'ordre. Papi Mouton m'accompagne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je m'arrête",
+     "Je regarde",
+     "J'écoute",
+     "Je traverse"
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde à gauche, à droite, puis encore à gauche. Et j'écoute aussi !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "À gauche",
+     "À droite",
+     "Encore à gauche",
+     "J'écoute"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Enfin, je traverse en marchant. Courir, c'est non, même si je suis en retard !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "je marche"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "je cours"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "On traverse avec Papi Mouton ?",
+  "titre": "Je traverse bien",
+  "texte": "Choisissez les bons gestes, dans l'ordre",
+  "kit": "traverse-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Prudence et réussite, bravo Lucía !"
+ },
+ "carte": 481,
+ "pays": "pg",
+ "relu": true,
+ "date": "2028-04-12"
+}

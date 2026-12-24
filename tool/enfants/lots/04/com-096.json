@@ -1,0 +1,74 @@
+{
+ "id": "com-096",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 594,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "J'écoute sans bouger",
+ "badge": "Tom présente son cours",
+ "accroche": "Une musique sans aucune note, ça existe ?",
+ "pages": [
+  {
+   "texte": "Entendre, ça arrive tout seul. Écouter, c'est faire attention. Ce n'est pas pareil !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Entendre",
+     "lignes": [
+      "ça arrive tout seul"
+     ]
+    },
+    "droite": {
+     "titre": "Écouter",
+     "lignes": [
+      "je fais attention"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour bien écouter, je m'installe, mes mains sont tranquilles et je ne parle pas. Je peux fermer les yeux.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je cherche : est-ce rapide ou lent ? Est-ce qu'on chante ? Quels instruments jouent ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Rapide ou lent ?",
+     "Est-ce qu'on chante ?",
+     "Quels instruments ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "John Cage a imaginé une œuvre sans aucune note, pendant 4 minutes 33. On écoute les sons de la salle !",
+   "dessin": {
+    "type": "mot",
+    "mot": "4 min 33 s"
+   }
+  },
+  {
+   "texte": "Et chacun ressent autre chose : la même musique peut rendre joyeux ou donner envie de dormir !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "joie",
+     "envie de dormir"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "On a tous tendu l'oreille, Tom !"
+ },
+ "carte": 594,
+ "pays": "md",
+ "relu": true,
+ "date": "2027-04-06"
+}

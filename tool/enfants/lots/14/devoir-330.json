@@ -1,0 +1,177 @@
+{
+ "id": "devoir-330",
+ "serie": "devoir",
+ "lecon": 330,
+ "matiere": "terre",
+ "eleve": "samuel",
+ "titre": "Les astronautes et les fusées",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Les astronautes et les fusées",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les astronautes et les fusées.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 330,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Pour quitter la Terre, il faut une fusée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 330
+   }
+  },
+  {
+   "texte": "Ses moteurs brûlent du carburant et rejettent des gaz très chauds vers le bas : cela pousse la fusée vers le haut, comme un ballon de baudruche qu'on lâche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fusée",
+    "src": 330,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour tourner autour de la Terre sans retomber, elle doit atteindre environ 28 000 km/h !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "28 000 km/h",
+    "src": 330,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les astronautes (on dit aussi spationautes) vivent dans la Station spatiale internationale, à environ 400 km au-dessus de nous.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "astronautes",
+     "spationautes"
+    ]
+   }
+  },
+  {
+   "texte": "Elle fait le tour de la Terre en une heure et demie environ.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 330,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "À bord, tout flotte : les astronautes boivent avec une paille dans des poches fermées et dorment dans des sacs de couchage attachés au mur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "astronautes",
+     "flotte"
+    ]
+   }
+  },
+  {
+   "texte": "En 1961, Youri Gagarine est le premier humain à voyager dans l'espace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1961",
+    "src": 330,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En 1969, Neil Armstrong est le premier à marcher sur la Lune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Lune",
+    "src": 330,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'espace, les astronautes grandissent de quelques centimètres, car leur dos n'est plus tassé par leur poids.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 330,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Ils retrouvent leur taille en revenant sur Terre.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fusée",
+     "28 000 km/h",
+     "astronautes",
+     "spationautes",
+     "flotte",
+     "Lune"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 330,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-26"
+}

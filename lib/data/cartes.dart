@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import 'contenu.dart';
+import 'personnages.dart';
 import 'progres.dart';
 import 'revisions.dart';
 
@@ -36,12 +37,20 @@ const effets = {
 /// Les deux collections de cartes. Chaque enfant choisit la sienne et peut en changer quand il veut : mêmes leçons,
 /// mêmes pouvoirs, mêmes forces.
 enum Collection {
-  foret('Les animaux', 'de la forêt', 'carte', 48),
-  vege('Les Végéfruités', 'du jardin', 'vege', 1);
+  foret('Les animaux', 'de la forêt', 'carte', 48, Color(0xFF1F5B45), Color(0xFF3E9A72), Color(0xFFE3F3E9), ['souris', 'ours', 'loup', 'faon', 'ecureuil', 'castor', 'herisson', 'chat', 'blaireau', 'marmotte', 'mouton', 'raton']),
+  vege('Les Végéfruités', 'du jardin', 'vege', 1, Color(0xFFB5500F), Color(0xFFF08A35), Color(0xFFFFE7D1), ['fraise', 'citron', 'myrtille', 'tomate', 'citrouille', 'pomme', 'aubergine', 'orange', 'poire', 'brocoli', 'petitpois', 'champignon']);
 
-  const Collection(this.nom, this.lieu, this.fichier, this.vedette);
+  const Collection(this.nom, this.lieu, this.fichier, this.vedette, this.couleur, this.vif, this.clair, this.equipe);
   final String nom, lieu, fichier;
   final int vedette;
+
+  /// Les couleurs du dos des cartes : sapin pour les animaux, orange pour les Végéfruités.
+  final Color couleur, vif, clair;
+
+  /// Les profs dessinés en ronde au dos des cartes (identifiants de `personnages`).
+  final List<String> equipe;
+  /// Les images du dos, à charger avant d'imprimer.
+  List<String> get imagesDos => ['assets/renardeau/renardeau-tete.webp', for (final id in equipe) Equipe.de(id).image];
   /// Les titres du dos des cartes (tool/cartes/fiches.txt).
   List<(String, IconData)> get rubriques => this == foret
       ? const [('Il vit', Icons.forest_rounded), ('Il mange', Icons.restaurant_rounded), ('Sa taille', Icons.straighten_rounded), ('Sa vie', Icons.hourglass_bottom_rounded), ('Le savais-tu ?', Icons.lightbulb_rounded)]
@@ -57,10 +66,13 @@ extension ChoixCollection on Progres {
   }
 }
 
-/// Une carte de l'album : l'animal d'une leçon, ou Renardeau pour une matière entière.
+/// Une carte de l'album : l'animal ou le Végéfruité d'une leçon, ou le prof pour une matière entière.
 class CarteAlbum {
-  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false, this.collection = Collection.foret, this.fiche = const []});
+  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false, this.collection = Collection.foret, this.fiche = const [], this.code = ''});
   final Collection collection;
+
+  /// La lettre de son pouvoir ([effets]).
+  final String code;
 
   /// Le dos de la carte : cinq informations dans l'ordre de [Collection.rubriques].
   final List<String> fiche;
@@ -70,8 +82,14 @@ class CarteAlbum {
   /// Savoir, Courage, Vitesse : 150 points en tout, répartis autrement sur chaque carte.
   final (int, int, int) forces;
 
-  /// Carte de Renardeau, gagnée avec toute une matière.
+  /// Carte maîtresse : le prof lui-même, gagné avec toute une matière.
   final bool maitresse;
+
+  /// Le prof de la matière, dessiné sur la carte (Riko quand une matière n'a pas de prof à elle).
+  Personnage get prof => Equipe.de(Equipe.presentateur(matiere.id, toujours: true));
+
+  /// Les images des deux faces, à charger avant d'imprimer.
+  List<String> get images => {image, prof.image, if (fiche.isEmpty) ...collection.imagesDos}.toList();
 
   /// Une carte plus précieuse est plus forte : +10 par force en argent, +20 en or.
   List<(String, int, Color)> forcesEn(Metal m) => [
@@ -129,6 +147,7 @@ class Album {
       espece: (v['animal'] ?? d['animal']) as String,
       pouvoir: (v['pouvoir'] ?? d['pouvoir']) as String,
       effet: effets[d['effet']]!,
+      code: d['effet'] as String,
       lecon: a.titre,
       matiere: contenu.salleDuChapitre(a.chap).matiere,
       image: collection.image(a.num),
@@ -141,13 +160,13 @@ class Album {
   CarteAlbum deMatiere(Salle s) => CarteAlbum(
         cle: 'matiere-${s.id}',
         numero: '★',
-        nom: 'Renardeau',
+        nom: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).nom,
         espece: 'Carte maîtresse',
-        pouvoir: 'Maître renard',
+        pouvoir: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).role,
         effet: 'Une fois par partie, gagne la manche sans comparer.',
         lecon: '${s.activites.length} leçons',
         matiere: s.matiere,
-        image: 'assets/renardeau/renardeau-${s.matiere.pose}.webp',
+        image: Equipe.de(Equipe.presentateur(s.matiere.id, toujours: true)).image,
         forces: const (80, 80, 80),
         maitresse: true,
         collection: collection,
@@ -157,7 +176,7 @@ class Album {
 
   int _etoiles(Salle s) => s.activites.fold(0, (n, a) => n + progres.etoiles(a.num));
 
-  /// La carte de Renardeau : bronze au tiers des étoiles de la matière, argent aux deux tiers, or avec toutes.
+  /// La carte du prof : bronze au tiers des étoiles de la matière, argent aux deux tiers, or avec toutes.
   Metal? metalMatiere(Salle s) {
     final e = _etoiles(s), max = s.activites.length * 3;
     return e == max ? Metal.or : (e * 3 >= max * 2 ? Metal.argent : (e * 3 >= max ? Metal.bronze : null));
@@ -165,7 +184,7 @@ class Album {
 
   DiplomeMatiere diplome(Salle s) => DiplomeMatiere(s.matiere, s.activites.length, s.activites.where((a) => progres.faite(a.num)).length, _etoiles(s));
 
-  /// Les cartes d'une matière avec leur métal (null : pas encore gagnée) ; Renardeau d'abord.
+  /// Les cartes d'une matière avec leur métal (null : pas encore gagnée) ; le prof d'abord.
   List<(CarteAlbum, Metal?)> cartes(Salle s) => [
         (deMatiere(s), metalMatiere(s)),
         for (final a in s.activites)

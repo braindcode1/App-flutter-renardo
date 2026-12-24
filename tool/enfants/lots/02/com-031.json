@@ -1,0 +1,75 @@
+{
+ "id": "com-031",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 127,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Je compte jusqu'à 100",
+ "badge": "Jade présente son cours",
+ "accroche": "Comment compter 100 billes sans se tromper ?",
+ "pages": [
+  {
+   "texte": "Pour compter beaucoup d'objets, j'ai un truc : je fais des paquets de dix !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dix paquets de dix, ça fait cent. C'est bien plus rapide que de compter un par un !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 paquets de 10",
+     "10 × 10 = 100"
+    ]
+   }
+  },
+  {
+   "texte": "Pour écrire tous les nombres, dix chiffres suffisent : de 0 à 9 !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "0, 1, 2, 3, 4",
+     "5, 6, 7, 8, 9"
+    ],
+    "puces": false
+   }
+  },
+  {
+   "texte": "Attention au piège : 23 et 32 ont les mêmes chiffres, mais pas à la même place !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "23",
+     "lignes": [
+      "2 dizaines",
+      "3 unités"
+     ]
+    },
+    "droite": {
+     "titre": "32",
+     "lignes": [
+      "3 dizaines",
+      "2 unités"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les Romains, eux, écrivaient cent avec une seule lettre. Vous devinez laquelle ? Le C !",
+   "dessin": {
+    "type": "question",
+    "texte": "Cent en une seule lettre ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Cent fois bravo, Jade !"
+ },
+ "carte": 127,
+ "pays": "il",
+ "relu": true,
+ "date": "2027-01-31"
+}

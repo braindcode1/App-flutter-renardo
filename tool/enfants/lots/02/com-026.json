@@ -1,0 +1,83 @@
+{
+ "id": "com-026",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 79,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "One, two, three ! Les nombres et les couleurs",
+ "badge": "Emma présente son cours",
+ "accroche": "Une rouge pomme ? En anglais, c'est normal !",
+ "pages": [
+  {
+   "texte": "One, two, three, four, five ! Comptez avec moi sur vos doigts.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "one : 1",
+     "two : 2",
+     "three : 3",
+     "four : 4",
+     "five : 5"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une vieille comptine dit : One, two, buckle my shoe. Un, deux, j'attache ma chaussure !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "One, two",
+     "buckle my shoe"
+    ]
+   }
+  },
+  {
+   "texte": "Red, c'est rouge, blue, c'est bleu, et green, c'est vert. Dans green, le son « i » dure très longtemps !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "red",
+     "blue",
+     "green",
+     "white",
+     "brown"
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, la couleur passe devant : a red apple. Mot à mot, une rouge pomme !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En français",
+     "lignes": [
+      "une pomme rouge"
+     ]
+    },
+    "droite": {
+     "titre": "En anglais",
+     "lignes": [
+      "a red apple"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ma couleur préférée ? My favourite colour is green. Et la vôtre ?",
+   "dessin": {
+    "type": "question",
+    "texte": "What's your favourite colour?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Well done, Emma !"
+ },
+ "carte": 79,
+ "pays": "lc",
+ "relu": true,
+ "date": "2027-01-26"
+}

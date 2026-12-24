@@ -1,0 +1,71 @@
+{
+ "id": "com-084",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 574,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Haïti",
+ "badge": "Je découvre le monde",
+ "accroche": "Dans quel pays paie-t-on avec des gourdes ?",
+ "pages": [
+  {
+   "texte": "Une gourde, ça sert à boire ? En Haïti, dans les Caraïbes, c'est la monnaie !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ht.webp",
+    "legende": "Haïti"
+   }
+  },
+  {
+   "texte": "La capitale s'appelle Port-au-Prince. On y parle créole et français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ht.webp",
+    "legende": "Port-au-Prince"
+   }
+  },
+  {
+   "texte": "Haïti est la première république noire, indépendante depuis 1804.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1804",
+      "texte": "Haïti est indépendante"
+     },
+     {
+      "date": "aujourd'hui",
+      "texte": "11 millions d'habitants"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Ses peintures sont très colorées. Et au repas, on sert du griot avec du riz djon-djon !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Des peintures colorées",
+     "Le griot",
+     "Le riz djon-djon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et ça grimpe : le Pic la Selle monte à 2 674 mètres. Alors, on part peindre là-haut ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que peindriez-vous là-haut ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé plein de couleurs, Kenji !"
+ },
+ "carte": 574,
+ "pays": "ht",
+ "relu": true,
+ "date": "2027-03-25"
+}

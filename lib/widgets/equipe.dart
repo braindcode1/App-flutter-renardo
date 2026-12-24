@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/personnages.dart';
 import 'carte_collection.dart';
 import 'communs.dart';
 
@@ -45,7 +46,7 @@ class Joueur extends StatelessWidget {
   }
 }
 
-/// Renardeau, capitaine de l'équipe, avec son brassard. Son métal suit les étoiles de la matière.
+/// Le prof de la matière, capitaine de l'équipe, avec son brassard. Son métal suit les étoiles de la matière.
 class Capitaine extends StatelessWidget {
   const Capitaine(this.matiere, this.metal, {super.key, this.taille = 112});
   final MatiereEcole matiere;
@@ -55,14 +56,12 @@ class Capitaine extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final m = metal;
+    final prof = Equipe.de(Equipe.presentateur(matiere.id, toujours: true));
     return Column(mainAxisSize: MainAxisSize.min, children: [
       Stack(clipBehavior: Clip.none, children: [
-        Container(
-          width: taille,
-          height: taille,
-          padding: EdgeInsets.all(taille * .07),
-          decoration: BoxDecoration(shape: BoxShape.circle, gradient: m == null ? null : _reflet(m), color: m == null ? _gris : null, boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 10, offset: Offset(0, 4))]),
-          child: ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau(matiere.pose, hauteur: taille))),
+        DecoratedBox(
+          decoration: const BoxDecoration(shape: BoxShape.circle, boxShadow: [BoxShadow(color: Colors.black26, blurRadius: 10, offset: Offset(0, 4))]),
+          child: TeteRonde(prof, taille: taille, bord: _gris, reflets: m == null ? null : _reflet(m)),
         ),
         Positioned(
           right: -2,
@@ -80,7 +79,7 @@ class Capitaine extends StatelessWidget {
       Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
         decoration: BoxDecoration(color: m?.couleur ?? const Color(0xFF6F8579), borderRadius: BorderRadius.circular(12)),
-        child: Text(m == null ? 'Capitaine Renardeau' : 'Capitaine en ${m.nom.toLowerCase()}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Colors.white)),
+        child: Text(m == null ? 'Capitaine ${prof.nom}' : 'Capitaine en ${m.nom.toLowerCase()}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Colors.white)),
       ),
     ]);
   }
@@ -152,7 +151,7 @@ class CouvertureAlbum extends StatelessWidget {
                   padding: const EdgeInsets.fromLTRB(40, 56, 40, 50),
                   child: Column(children: [
                     Text('Les équipes de', style: _gros.copyWith(fontSize: 46, color: const Color(0xFFFFE9A8))),
-                    Text('Renardeau', style: _gros.copyWith(fontSize: 116)),
+                    Text('Riko', style: _gros.copyWith(fontSize: 116)),
                     const Spacer(),
                     const Renardeau('eleve-trophee', hauteur: 430),
                     const Spacer(),
@@ -207,7 +206,7 @@ class PageEquipe extends StatelessWidget {
             SizedBox(
               height: 112,
               child: Row(children: [
-                Container(width: 100, height: 100, padding: const EdgeInsets.all(6), decoration: BoxDecoration(shape: BoxShape.circle, gradient: album.metalMatiere(salle) == null ? null : _reflet(album.metalMatiere(salle)!), color: _gris), child: ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau(salle.matiere.pose, hauteur: 88)))),
+                TeteRonde(Equipe.de(Equipe.presentateur(salle.matiere.id, toujours: true)), taille: 100, bord: _gris, reflets: album.metalMatiere(salle) == null ? null : _reflet(album.metalMatiere(salle)!)),
                 const SizedBox(width: 18),
                 Expanded(
                   child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [

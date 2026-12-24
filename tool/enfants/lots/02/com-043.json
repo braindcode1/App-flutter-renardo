@@ -1,0 +1,75 @@
+{
+ "id": "com-043",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 502,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le cœur et le sang au travail",
+ "badge": "Sofia présente son cours",
+ "accroche": "Ton sang est-il parfois bleu ?",
+ "pages": [
+  {
+   "texte": "Mon cœur est un muscle creux. Jour et nuit, sans faire de pause, il pompe le sang.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les artères partent du cœur, et les veines y reviennent.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Artères",
+     "lignes": [
+      "partent du cœur"
+     ]
+    },
+    "droite": {
+     "titre": "Veines",
+     "lignes": [
+      "reviennent au cœur"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans les poumons, le sang prend de l'oxygène. Puis il le livre aux muscles, avec des nutriments !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Cœur",
+     "Poumons",
+     "Cœur",
+     "Muscles"
+    ]
+   }
+  },
+  {
+   "texte": "Quand je cours, mes muscles réclament plus d'oxygène. Alors, mon cœur bat plus vite !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je cours",
+     "Mes muscles réclament",
+     "Mon cœur accélère"
+    ]
+   }
+  },
+  {
+   "texte": "Le sang n'est jamais bleu : il est rouge, ou rouge foncé. Le bleu, c'est seulement sur les dessins !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et le sang bleu, alors ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé a du cœur, Sofia !"
+ },
+ "carte": 502,
+ "pays": "va",
+ "relu": true,
+ "date": "2027-02-12"
+}

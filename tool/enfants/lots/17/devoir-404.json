@@ -1,0 +1,154 @@
+{
+ "id": "devoir-404",
+ "serie": "devoir",
+ "lecon": 404,
+ "matiere": "contes",
+ "eleve": "nathan",
+ "titre": "Les métiers qui soignent et protègent",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les métiers qui soignent et protègent",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Nathan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les métiers qui soignent et protègent.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 404,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Certains métiers servent à soigner. La médecin ou le médecin examine les malades.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 404
+   }
+  },
+  {
+   "texte": "L'infirmière ou l'infirmier fait les pansements et donne les soins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "infirmière",
+    "src": 404,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La pharmacienne ou le pharmacien délivre les médicaments. La vétérinaire ou le vétérinaire soigne les animaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pharmacienne",
+     "vétérinaire"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres métiers servent à protéger. La pompière ou le pompier éteint les incendies et porte secours.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "protéger",
+     "pompière"
+    ]
+   }
+  },
+  {
+   "texte": "La policière ou le policier veille à la sécurité de tous. La sauveteuse ou le sauveteur surveille la baignade.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "policière",
+     "sauveteuse"
+    ]
+   }
+  },
+  {
+   "texte": "Ces métiers sont ouverts aux filles comme aux garçons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 404,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En cas de vraie urgence, on peut appeler le 15 (SAMU), le 17 (police), le 18 (pompiers) ou le 112 (numéro d'urgence européen).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "15",
+     "17",
+     "18",
+     "112"
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 est un numéro d'urgence gratuit qui fonctionne dans tous les pays de l'Union européenne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 404,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "soigner",
+     "médecin",
+     "infirmière",
+     "pharmacienne",
+     "vétérinaire",
+     "protéger"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 404,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-08"
+}

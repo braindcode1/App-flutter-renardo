@@ -132,7 +132,8 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
   @override
   Widget build(BuildContext context) => IndexedStack(index: _surCircuit ? 1 : 0, sizing: StackFit.expand, children: [
         StoreJeux(contenu: widget.contenu, progres: widget.progres, versActivites: widget.versActivites, versCircuit: () => setState(() => _surCircuit = _circuitVu = true)),
-        if (_circuitVu) _circuit(context) else const SizedBox.shrink(),
+        // le circuit caché derrière le store s'arrête de dessiner
+        if (_circuitVu) TickerMode(enabled: _surCircuit, child: _circuit(context)) else const SizedBox.shrink(),
       ]);
 
   Widget _circuit(BuildContext context) => Stack(children: [
@@ -242,7 +243,7 @@ class _Chargement extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Flotte(child: Renardeau('eleve-trophee', hauteur: 200)),
             SizedBox(height: 12),
-            Text('Renardeau prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
+            Text('Riko prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
           ]),
         ),
       );
@@ -408,7 +409,7 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _lancer() async {
     try {
-      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites});
+      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots});
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))
@@ -451,9 +452,9 @@ class _EcranJeuState extends State<EcranJeu> {
           }
         }
       case 'clip':
-        // jeux d'anglais : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
+        // jeux de langues : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
         final nom = '${m['nom'] ?? ''}';
-        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom)) Voix.instance.direClip(nom);
+        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom) || Voix.motEtranger.hasMatch(nom)) Voix.instance.direClip(nom);
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':

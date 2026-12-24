@@ -12,10 +12,10 @@ export const STYLES = {
   feu: { haut: '#7a3f7e', bas: '#e58a3c', brume: '#e58a3c', herbe: ['#c9653a', '#a3452c'], chemin: '#efb27c', roche: '#7c3527', mer: '#ff6a1f', soleil: '#ffd0a0', element: '#d9481c' },
   eau: { haut: '#3fa6ea', bas: '#cfd8d2', brume: '#cfd8d2', herbe: ['#7fd08a', '#4fb08a'], chemin: '#f3e0b0', roche: '#6f93a8', mer: '#1fb3cf', soleil: '#fffbe6', element: '#1b77c9' },
   vent: { haut: '#58aef0', bas: '#dfae74', brume: '#dfae74', herbe: ['#e0c455', '#c3a13c'], chemin: '#f2dcab', roche: '#a5835a', mer: '#eaf4ff', soleil: '#fff0c4', element: '#12908a' },
-  air: { haut: '#3b3a86', bas: '#dd8f96', brume: '#dd8f96', herbe: ['#8fd3a0', '#66b58f'], chemin: '#f7e6c4', roche: '#8b7fb0', mer: '#f6d9ec', soleil: '#ffe0d0', element: '#a8730a' },
-  harmonie: { haut: '#6b8df0', bas: '#f0bd84', brume: '#f0bd84', herbe: ['#8fd35f', '#5fb95a'], chemin: '#f6dfae', roche: '#a08a78', mer: '#ffeef2', soleil: '#fff0d0', element: '#e8a51a' },
+  air: { haut: '#3b3a86', bas: '#dd8f96', brume: '#dd8f96', herbe: ['#8fd3a0', '#66b58f'], chemin: '#f7e6c4', roche: '#8b7fb0', mer: '#f6d9ec', soleil: '#ffe0d0', element: '#7b52d6' },
+  harmonie: { haut: '#6b8df0', bas: '#f0bd84', brume: '#f0bd84', herbe: ['#8fd35f', '#5fb95a'], chemin: '#f6dfae', roche: '#a08a78', mer: '#ffeef2', soleil: '#fff0d0', element: '#e0446a' },
 };
-export const COULEURS = { ile: '#2e8b57', terre: '#3f8f3a', feu: '#d9481c', eau: '#1b77c9', vent: '#12908a', air: '#c98a12', harmonie: '#b765d6' };
+export const COULEURS = { ile: '#2e8b57', terre: '#3f8f3a', feu: '#d9481c', eau: '#1b77c9', vent: '#12908a', air: '#7b52d6', harmonie: '#e0446a' };
 
 const mats = new Map();
 /** Une matière mate partagée par couleur. */
@@ -90,14 +90,16 @@ function ilesFlottantes(plan) {
     const route = new THREE.Mesh(anneau, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.35, emissive: '#ffffff', emissiveIntensity: 0.06, side: THREE.DoubleSide })); route.position.y = plan.base - 0.02; route.receiveShadow = true; out.add(route);
     for (const c of [-2.6, 2.6]) { const bord = maille(new THREE.TorusGeometry(R + c, 0.16, 8, N).rotateX(Math.PI / 2), '#fff6d8', { lueur: 0.25 }); bord.position.y = plan.base + 0.06; out.add(bord); }
   }
+  const lattes = teintes.map(() => []);
   for (const [a, b] of plan.chemins) {
     const l = Math.hypot(b[0] - a[0], b[1] - a[1]), angle = Math.atan2(b[0] - a[0], b[1] - a[1]);
     for (let s = 0.5, i = 0; s < l; s += 1, i++) {
       const x = a[0] + (b[0] - a[0]) * s / l, z = a[1] + (b[1] - a[1]) * s / l;
       if (plan.plats.some((p) => Math.hypot(x - p.x, z - p.z) < p.r + 0.8)) continue;
-      const m = new THREE.Mesh(planche, teintes[i % 6]); m.position.set(x, plan.base - 0.15, z); m.rotation.y = angle; m.receiveShadow = true; out.add(m);
+      lattes[i % 6].push(new THREE.Matrix4().makeRotationY(angle).setPosition(x, plan.base - 0.15, z));
     }
   }
+  lattes.forEach((l, k) => { if (!l.length) return; const m = new THREE.InstancedMesh(planche, teintes[k], l.length); l.forEach((x, i) => m.setMatrixAt(i, x)); m.receiveShadow = true; m.computeBoundingSphere(); out.add(m); }); // un seul dessin par couleur
   return out;
 }
 
@@ -207,7 +209,7 @@ export function symbole(e, taille = 1) {
   const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
   x.fillStyle = COULEURS[e]; x.beginPath(); x.arc(64, 64, 62, 0, 7); x.fill(); x.lineWidth = 6; x.strokeStyle = '#fff'; x.stroke();
   x.translate(16, 16); x.scale(2, 2); x.fillStyle = '#fff'; x.strokeStyle = '#fff'; x.lineWidth = 4.5; x.lineCap = 'round';
-  for (const d of { terre: ['M4 38 17 15l8 12 6-9 13 20z'], feu: ['M25 4c3 9 13 13 13 25a14 14 0 0 1-28 0c0-7 4-10 6-15 2 3 3 5 5 6 2-5 3-9 4-16z'], eau: ['M24 4c7 11 14 18 14 26a14 14 0 0 1-28 0C10 22 17 15 24 4z'], air: ['M13 37a9 9 0 0 1 0-18 12 12 0 0 1 23-1 9.5 9.5 0 0 1-1 19z'], vent: [], harmonie: ['m24 4 6 13 14 1.600-10.400 9.600L36.500 42 24 35 11.500 42l2.900-13.800L4 18.600 18 17z'] }[e]) x.fill(new Path2D(d));
+  for (const d of { terre: ['M4 38 17 15l8 12 6-9 13 20z'], feu: ['M25 4c3 9 13 13 13 25a14 14 0 0 1-28 0c0-7 4-10 6-15 2 3 3 5 5 6 2-5 3-9 4-16z'], eau: ['M24 4c7 11 14 18 14 26a14 14 0 0 1-28 0C10 22 17 15 24 4z'], air: ['M24 5 28.500 18.500 42 23 28.500 27.500 24 41 19.500 27.500 6 23 19.500 18.500z', 'M39 5l1.600 4.400L45 11l-4.400 1.600L39 17l-1.600-4.400L33 11l4.400-1.600z', 'M9 33l1.300 3.700L14 38l-3.700 1.300L9 43l-1.300-3.700L4 38l3.700-1.300z'], vent: [], harmonie: ['M24 42C8 30 4 22 4 16a10 10 0 0 1 20-2 10 10 0 0 1 20 2c0 6-4 14-20 26z'] }[e]) x.fill(new Path2D(d));
   if (e === 'vent') for (const d of ['M4 18h24a6 6 0 1 0-6-6', 'M4 27h34a6 6 0 1 1-6 6', 'M4 36h16a5 5 0 1 1-5 5']) x.stroke(new Path2D(d));
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
   return new THREE.Mesh(new THREE.CircleGeometry(taille, 28), new THREE.MeshBasicMaterial({ map: t, transparent: true }));
@@ -321,7 +323,7 @@ export function repeindre(objet, teinte) {
   objet.traverse((m) => { if (!m.isMesh) return; m.material = m.material.clone(); m.material.onBeforeCompile = (s) => { s.uniforms.uT = { value: new THREE.Color(teinte) }; s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uT;').replace('#include <map_fragment>', '#include <map_fragment>\n{ vec3 q = diffuseColor.rgb; float a = max(q.r, max(q.g, q.b)), b = min(q.r, min(q.g, q.b)), k = smoothstep(.12, .3, (a - b) / max(a, .001)) * smoothstep(.01, .04, a); diffuseColor.rgb = mix(q, uT * clamp(.35 + a * 1.5, 0., 1.35), k); }'); }; m.material.customProgramCacheKey = () => 'repeint'; });
   return objet;
 }
-/** Ce qui rend chaque chef reconnaissable : pierres, flammes, vagues, hélice, étoiles, et les cinq éléments pour le Grand Brumeux. */
+/** Ce qui rend chaque chef reconnaissable : pierres, flammes, vagues, hélice, étoiles, et tous les éléments pour le Grand Brumeux. */
 export function parure(monde, h) {
   const p = new THREE.Group(), autour = (n, f) => { for (let i = 0; i < n; i++) p.add(f(i / n * Math.PI * 2, i)); }, y = h * 0.98, R = h * 0.36;
   if (monde === 'terre') autour(6, (a) => forme('caillou', matiere('sol-roche', '#c9b08a', 0.6), [Math.cos(a) * R * 0.75, y, Math.sin(a) * R * 0.75], [0.26, 0.55, 0.26]));

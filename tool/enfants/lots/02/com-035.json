@@ -1,0 +1,76 @@
+{
+ "id": "com-035",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 393,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Émirats arabes unis",
+ "badge": "Je découvre le monde",
+ "accroche": "Où dresse-t-on des faucons depuis très longtemps ?",
+ "pages": [
+  {
+   "texte": "Je vous emmène en Asie, aux Émirats arabes unis. La capitale s'appelle Abou Dabi.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ae.webp",
+    "legende": "Émirats arabes unis"
+   }
+  },
+  {
+   "texte": "Là-bas, on parle arabe et on paie avec des dirhams.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ae.webp",
+    "legende": "Abou Dabi"
+   }
+  },
+  {
+   "texte": "La fauconnerie y est un art très ancien. Imaginez un faucon qui se pose sur votre bras !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fauconnerie",
+     "un art très ancien"
+    ]
+   }
+  },
+  {
+   "texte": "Au menu, je choisis le machboos : du riz bien épicé.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Machboos",
+     "Du riz épicé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 6,6 fois plus petit que la France, et ses voisins sont Oman et l'Arabie saoudite.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Émirats",
+     "lignes": [
+      "6,6 fois plus petits"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "bien plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un voyage de haut vol, Adam !"
+ },
+ "carte": 393,
+ "pays": "ae",
+ "relu": true,
+ "date": "2027-02-04"
+}

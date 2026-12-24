@@ -1,0 +1,69 @@
+{
+ "id": "com-434",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 127,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Tunisie",
+ "badge": "Je découvre le monde",
+ "accroche": "Des villages bleus et blancs… Bienvenue en Tunisie !",
+ "pages": [
+  {
+   "texte": "Cap sur l'Afrique ! La Tunisie est au bord de la mer, entre l'Algérie et la Libye.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tn.webp",
+    "legende": "Tunisie"
+   }
+  },
+  {
+   "texte": "Sa capitale porte presque le même nom que le pays : Tunis ! On y parle arabe.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-tn.webp",
+    "legende": "Tunis"
+   }
+  },
+  {
+   "texte": "Ses villages bleus et blancs sont célèbres. On dirait qu'ils ont pris les couleurs du ciel !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bleu",
+     "blanc"
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'Antiquité, il y avait ici une ville célèbre : Carthage. Le pays, lui, est indépendant depuis 1956.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Antiquité",
+      "texte": "Carthage"
+     },
+     {
+      "date": "1956",
+      "texte": "la Tunisie est indépendante"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et au repas ? Un couscous et des bricks. Vous commencez par quoi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Couscous ou bricks ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une belle escale, merci Adam !"
+ },
+ "carte": 127,
+ "pays": "tn",
+ "relu": true,
+ "date": "2028-03-09"
+}

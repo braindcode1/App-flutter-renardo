@@ -1,0 +1,71 @@
+{
+ "id": "com-493",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 617,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Du chant grégorien au jazz",
+ "badge": "Emma présente son cours",
+ "accroche": "Des siècles de musique en une minute ?",
+ "pages": [
+  {
+   "texte": "On monte dans la machine à remonter le temps ! Premier arrêt : un monastère, au Moyen Âge.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On y chante le chant grégorien : une seule mélodie, sans aucun instrument. Chut, écoutez…",
+   "dessin": {
+    "type": "mot",
+    "mot": "une seule mélodie"
+   }
+  },
+  {
+   "texte": "On avance ! Voici Vivaldi et Bach avec le clavecin et le violon, puis Mozart, puis Chopin.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Baroque",
+      "texte": "Vivaldi et Bach"
+     },
+     {
+      "date": "Fin XVIIIe",
+      "texte": "Mozart"
+     },
+     {
+      "date": "XIXe siècle",
+      "texte": "Chopin"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Au début du XXe siècle, le jazz naît à La Nouvelle-Orléans. Ensuite viennent le rock et l'électro !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le jazz",
+     "Le rock",
+     "L'électro"
+    ]
+   }
+  },
+  {
+   "texte": "Et les musiques anciennes ? On les joue toujours ! Vous, à quelle époque iriez-vous danser ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle époque choisissez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un vrai voyage dans le temps, Emma !"
+ },
+ "carte": 617,
+ "pays": "jm",
+ "relu": true,
+ "date": "2028-05-07"
+}

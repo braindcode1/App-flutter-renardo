@@ -1,0 +1,143 @@
+{
+ "id": "devoir-177",
+ "serie": "devoir",
+ "lecon": 177,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Hola, adiós : saluer en espagnol",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Hola, adiós : saluer en espagnol",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Hola, adiós : saluer en espagnol.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 177,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour saluer en espagnol, on dit ¡Hola! (o-la) : bonjour ou salut. Attention, le h ne se prononce pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 177
+   }
+  },
+  {
+   "texte": "Le matin, on peut dire buenos días (boué-noss di-ass), l'après-midi buenas tardes (boué-nass tar-dèss) et le soir buenas noches (boué-nass no-tchèss).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "buenos días",
+     "buenas tardes",
+     "buenas noches"
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander si ça va, on dit ¿Qué tal? (ké tal). On répond bien (biène) : ça va bien.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Qué tal?",
+     "bien"
+    ]
+   }
+  },
+  {
+   "texte": "Pour partir, on dit ¡Adiós! (a-dioss) : au revoir, ou ¡Hasta luego! (as-ta loué-go) : à plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¡Adiós!",
+     "¡Hasta luego!"
+    ]
+   }
+  },
+  {
+   "texte": "Pour être poli, on dit gracias (gra-siass) : merci.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "gracias",
+    "src": 177,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Petite remarque : en espagnol, une phrase qui s'exclame commence par un ¡ à l'envers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¡ à l'envers",
+    "src": 177,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'espagnol est la langue officielle d'une vingtaine de pays, en Europe et surtout en Amérique.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 177,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¡Hola!",
+     "h ne se prononce pas",
+     "buenos días",
+     "buenas tardes",
+     "buenas noches",
+     "¿Qué tal?"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 177,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-26"
+}

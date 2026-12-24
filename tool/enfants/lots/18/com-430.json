@@ -1,0 +1,76 @@
+{
+ "id": "com-430",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 175,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La symétrie",
+ "badge": "Jade présente son cours",
+ "accroche": "Peut-on dessiner comme un miroir ?",
+ "pages": [
+  {
+   "texte": "Un miroir retourne mon image, mais garde sa forme et sa taille. La symétrie, c'est pareil !",
+   "dessin": {
+    "type": "mot",
+    "mot": "symétrie"
+   }
+  },
+  {
+   "texte": "Au milieu, il y a une ligne : l'axe. Chaque point a son double de l'autre côté, à la même distance.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À gauche",
+     "lignes": [
+      "3 carreaux de l'axe"
+     ]
+    },
+    "droite": {
+     "titre": "À droite",
+     "lignes": [
+      "3 carreaux de l'axe"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Sur un quadrillage, c'est facile : je compte les carreaux jusqu'à l'axe, et je recompte après.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je compte",
+     "Je passe l'axe",
+     "Je recompte"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, l'axe n'est pas toujours vertical : il peut être horizontal, ou même en diagonale !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "vertical",
+     "horizontal",
+     "oblique"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de châteaux de la Loire ont une façade symétrique. Et votre maison ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Votre maison est-elle symétrique ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé bien équilibré, Jade !"
+ },
+ "carte": 175,
+ "pays": "jp",
+ "relu": true,
+ "date": "2028-03-05"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "com-092",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 572,
+ "matiere": "art",
+ "eleve": "hugo",
+ "titre": "Le musée imaginaire",
+ "badge": "Hugo présente son cours",
+ "accroche": "Et si tu avais un musée rien que pour toi ?",
+ "pages": [
+  {
+   "texte": "Mon musée n'a pas de murs ! C'est un musée imaginaire : j'y réunis des images d'œuvres du monde entier.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je peux le ranger dans le temps : d'abord les chevaux de Lascaux, puis la Vénus de Milo.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Chevaux de Lascaux",
+     "Vénus de Milo",
+     "Vitraux",
+     "La Joconde"
+    ]
+   }
+  },
+  {
+   "texte": "Plus tard, voici La Joconde de Léonard de Vinci, Monet et les papiers découpés de Matisse.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Léonard de Vinci : La Joconde",
+     "Monet : Impression, soleil levant",
+     "Matisse : papiers découpés"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour chaque œuvre, j'écris un cartel : le titre, l'artiste, la date, la technique et le lieu.",
+   "dessin": {
+    "type": "mot",
+    "mot": "cartel"
+   }
+  },
+  {
+   "texte": "On peut aussi ranger par thème : les animaux, la mer, les visages. Et vous, que mettriez-vous ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle œuvre dans votre musée ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle collection, Hugo !"
+ },
+ "carte": 572,
+ "pays": "mh",
+ "relu": true,
+ "date": "2027-04-02"
+}

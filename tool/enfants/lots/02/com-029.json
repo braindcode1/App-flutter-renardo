@@ -1,0 +1,79 @@
+{
+ "id": "com-029",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 100,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les sons et les lettres",
+ "badge": "Léo présente son cours",
+ "accroche": "26 lettres pour 36 sons : comment on fait ?",
+ "pages": [
+  {
+   "texte": "Le français a 26 lettres, mais environ 36 sons. Il n'y a pas assez de lettres pour tout le monde !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lettres",
+     "lignes": [
+      "26"
+     ]
+    },
+    "droite": {
+     "titre": "Sons",
+     "lignes": [
+      "environ 36"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Alors, parfois, deux lettres s'unissent pour un seul son : ou dans loup, ch dans chat, on dans bonbon.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "ou : loup",
+     "ch : chat",
+     "on : bonbon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Avec les sons, on fabrique des syllabes : m et o font mo.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "m + o = mo",
+     "mo + to = moto"
+    ]
+   }
+  },
+  {
+   "texte": "Et avec les syllabes, on fait des mots. Tapez dans vos mains avec moi : pa, pi, llon !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pa",
+     "pi",
+     "llon"
+    ]
+   }
+  },
+  {
+   "texte": "À vous ! Combien de fois tapez-vous dans vos mains pour le mot lapin ?",
+   "dessin": {
+    "type": "question",
+    "texte": "la-pin : combien de syllabes ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bien entendu, Léo !"
+ },
+ "carte": 100,
+ "pays": "ua",
+ "relu": true,
+ "date": "2027-01-29"
+}

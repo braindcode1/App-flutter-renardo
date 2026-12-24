@@ -1,0 +1,135 @@
+{
+ "id": "devoir-109",
+ "serie": "devoir",
+ "lecon": 109,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Mots de sens proche et expressions",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Mots de sens proche et expressions",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mots de sens proche et expressions.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 109,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche, un synonyme : la voiture, l'automobile, le véhicule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 109
+   }
+  },
+  {
+   "texte": "Certains mots sont généraux, d'autres plus précis : un aliment, puis un laitage, puis un fromage, puis le gruyère.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "généraux",
+     "précis",
+     "aliment",
+     "laitage",
+     "fromage",
+     "gruyère"
+    ]
+   }
+  },
+  {
+   "texte": "Certaines expressions ne veulent pas dire ce que disent les mots : avoir une peur bleue, c'est avoir très peur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expressions",
+     "avoir une peur bleue"
+    ]
+   }
+  },
+  {
+   "texte": "Prendre ses jambes à son cou, c'est s'enfuir en courant. La nuit tombe veut dire qu'il commence à faire nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "la nuit tombe",
+    "src": 109,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On parle de sens figuré.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sens figuré",
+    "src": 109,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol : dans ces mots, para et anti veulent dire « contre ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 109,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sens proche",
+     "synonyme",
+     "voiture",
+     "automobile",
+     "véhicule",
+     "généraux"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 109,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-19"
+}

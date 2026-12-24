@@ -1,0 +1,80 @@
+{
+ "id": "com-061",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 40,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Les capitales",
+ "badge": "Adam présente son cours",
+ "accroche": "La capitale, c'est toujours la plus grande ville ?",
+ "pages": [
+  {
+   "texte": "Dans la capitale d'un pays, on trouve son gouvernement et son parlement. En France, c'est Paris !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Madrid pour l'Espagne, Rome pour l'Italie, Berlin pour l'Allemagne, Bruxelles pour la Belgique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Espagne : Madrid",
+     "Italie : Rome",
+     "Allemagne : Berlin",
+     "Belgique : Bruxelles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Attention au piège ! La capitale de l'Australie n'est pas Sydney, mais Canberra.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le piège",
+     "lignes": [
+      "Sydney",
+      "New York",
+      "Zurich"
+     ]
+    },
+    "droite": {
+     "titre": "La capitale",
+     "lignes": [
+      "Canberra",
+      "Washington",
+      "Berne"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au Brésil, on a construit une ville exprès pour devenir la capitale : Brasilia, inaugurée en 1960 !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On la construit",
+     "Inaugurée en 1960",
+     "Capitale du Brésil"
+    ]
+   }
+  },
+  {
+   "texte": "À vous de jouer : quelle est la capitale du Royaume-Uni ? Londres, bravo !",
+   "dessin": {
+    "type": "question",
+    "texte": "La capitale du Royaume-Uni ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé capital, Adam !"
+ },
+ "carte": 40,
+ "pays": "tn",
+ "relu": true,
+ "date": "2027-03-02"
+}

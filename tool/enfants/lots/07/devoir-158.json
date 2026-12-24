@@ -1,0 +1,121 @@
+{
+ "id": "devoir-158",
+ "serie": "devoir",
+ "lecon": 158,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les fractions décimales",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les fractions décimales",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fractions décimales.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 158,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une fraction décimale a pour dénominateur 10, 100 ou 1 000. Un dixième (1/10) : l'unité partagée en 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 158
+   }
+  },
+  {
+   "texte": "Un centième (1/100) : l'unité partagée en 100.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "centième",
+    "src": 158,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "10/10 = 1 et 10/100 = 1/10. Une fraction peut dépasser 1 : 7/4 = 4/4 + 3/4 = 1 + 3/4.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "10/10 = 1",
+     "10/100 = 1/10",
+     "1 + 3/4"
+    ]
+   }
+  },
+  {
+   "texte": "On additionne des fractions de même dénominateur en ajoutant les numérateurs : 2/5 + 1/5 = 3/5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "3/5",
+    "src": 158,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Au CM1, les fractions ont un dénominateur jusqu'à 20, sauf les centièmes.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 158,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fraction décimale",
+     "dixième",
+     "centième",
+     "10/10 = 1",
+     "10/100 = 1/10",
+     "1 + 3/4"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 158,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-07"
+}

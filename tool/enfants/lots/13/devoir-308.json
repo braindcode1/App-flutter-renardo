@@ -1,0 +1,156 @@
+{
+ "id": "devoir-308",
+ "serie": "devoir",
+ "lecon": 308,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Se loger : maison ou immeuble ?",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Se loger : maison ou immeuble ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Se loger : maison ou immeuble ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 308,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Pour vivre, chacun a besoin d'un logement. En France, il y a deux grands types de logements.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 308
+   }
+  },
+  {
+   "texte": "La maison individuelle accueille une seule famille ; elle a souvent un jardin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maison individuelle",
+    "src": 308,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On en trouve beaucoup à la campagne et autour des villes, dans les lotissements.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "lotissements",
+    "src": 308,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'immeuble est un grand bâtiment avec plusieurs étages.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "immeuble",
+     "étages"
+    ]
+   }
+  },
+  {
+   "texte": "Il contient des appartements où vivent plusieurs familles, qui partagent l'entrée, l'escalier et parfois un ascenseur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "appartements",
+    "src": 308,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On trouve surtout des immeubles en ville, car la place manque : on construit en hauteur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 308,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le logement s'adapte aussi au climat : à la montagne, les chalets ont des toits solides pour supporter le poids de la neige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "logement",
+     "chalets"
+    ]
+   }
+  },
+  {
+   "texte": "En France, un peu plus de la moitié des familles vivent dans une maison, les autres vivent surtout en appartement.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 308,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "logement",
+     "maison individuelle",
+     "lotissements",
+     "immeuble",
+     "étages",
+     "appartements"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 308,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-04"
+}

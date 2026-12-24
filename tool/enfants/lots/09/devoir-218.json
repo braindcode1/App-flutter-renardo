@@ -1,0 +1,143 @@
+{
+ "id": "devoir-218",
+ "serie": "devoir",
+ "lecon": 218,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "L'eau qui gèle et la glace qui fond",
+ "badge": "Mon devoir : La matière",
+ "accroche": "L'eau qui gèle et la glace qui fond",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'eau qui gèle et la glace qui fond.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 218,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "Quand il fait très froid, l'eau liquide devient de la glace : on dit qu'elle gèle. Cela arrive à 0 degré (on écrit 0 °C).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 218
+   }
+  },
+  {
+   "texte": "La glace, c'est de l'eau solide. Quand il fait plus chaud, la glace fond : elle redevient de l'eau liquide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "glace",
+     "eau solide",
+     "fond"
+    ]
+   }
+  },
+  {
+   "texte": "Un bonhomme de neige fond au printemps, un glaçon fond dans un verre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fond",
+    "src": 218,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans tous les cas, c'est toujours de l'eau : elle change d'état.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "toujours de l'eau",
+     "change d'état"
+    ]
+   }
+  },
+  {
+   "texte": "Au soleil, une flaque finit par disparaître : l'eau s'évapore, elle devient de la vapeur d'eau, un gaz invisible.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s'évapore",
+     "vapeur d'eau"
+    ]
+   }
+  },
+  {
+   "texte": "Un glaçon fond plus vite au soleil qu'à l'ombre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fond",
+    "src": 218,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'eau gèle, elle prend plus de place : c'est pour cela qu'une bouteille en verre pleine d'eau peut éclater au congélateur.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 218,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "glace",
+     "gèle",
+     "0 degré",
+     "eau solide",
+     "fond",
+     "toujours de l'eau"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 218,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-06"
+}

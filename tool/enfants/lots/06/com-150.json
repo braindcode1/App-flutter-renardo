@@ -1,0 +1,75 @@
+{
+ "id": "com-150",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 505,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La cellule vue au microscope",
+ "badge": "Sofia présente son cours",
+ "accroche": "Toi, l'oignon et la fourmi : quel point commun ?",
+ "pages": [
+  {
+   "texte": "L'oignon, la fourmi et moi, nous avons un point commun : nous sommes faits de cellules !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "l'oignon",
+     "la fourmi",
+     "moi"
+    ]
+   }
+  },
+  {
+   "texte": "Au microscope, la peau d'oignon montre des cases collées comme des briques : ce sont les cellules.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Chaque cellule d'oignon a une enveloppe, la membrane, une sorte de gelée et un noyau.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la membrane : l'enveloppe",
+     "le cytoplasme : la gelée",
+     "le noyau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une bactérie n'a qu'une seule cellule. D'autres êtres vivants en ont des milliards !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une bactérie",
+     "lignes": [
+      "1 seule cellule"
+     ]
+    },
+    "droite": {
+     "titre": "D'autres",
+     "lignes": [
+      "des milliards"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "En 1665, le savant Robert Hooke a choisi ce mot : les cases du liège lui rappelaient de petites chambres.",
+   "dessin": {
+    "type": "mot",
+    "mot": "cellule"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé à la loupe, Sofia !"
+ },
+ "carte": 505,
+ "pays": "bt",
+ "relu": true,
+ "date": "2027-05-30"
+}

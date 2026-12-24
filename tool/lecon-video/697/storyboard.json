@@ -1,0 +1,321 @@
+{
+ "num": 697,
+ "titre": "Compter jusqu'à dix en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-697.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 697",
+   "texte": "Bonjour ! Ek, do, tin… compte les cerfs-volants avec moi ! C'est parti !",
+   "image": "assets/images/langues/cours-697.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Compter jusqu'à dix en hindi"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Ek",
+       2.83
+      ],
+      [
+       "Do",
+       2.95
+      ],
+      [
+       "Tin",
+       3.07
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Ek, do, tin : un, deux, trois en hindi !",
+   "image": "assets/images/langues/cours-697.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.078,
+     "mot": "Ek",
+     "texte": "१  ek : un",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 0.778
+    },
+    {
+     "type": "badge",
+     "au": 0.978,
+     "mot": "do",
+     "texte": "२  do : deux",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.678
+    },
+    {
+     "type": "badge",
+     "au": 1.878,
+     "mot": "tin",
+     "texte": "३  tin : trois",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Nos chiffres",
+   "texte": "Nos chiffres viennent de l'Inde. Ils ont beaucoup voyagé avant d'arriver chez nous.",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.96,
+     "mot": "l'Inde",
+     "texte": "Ils viennent de l'Inde",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "0️⃣",
+     "texte": "shoûnya : zéro"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Zéro se dit shoûnya en hindi. Il y a très longtemps, des savants de l'Inde ont écrit des règles pour calculer avec zéro."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.14,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.52,
+     "fin": 4.23,
+     "emoji": "1️⃣",
+     "texte": "एक",
+     "dit": "ek",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.53,
+     "repete": 5.42,
+     "fin": 7.16,
+     "emoji": "2️⃣",
+     "texte": "दो",
+     "dit": "do",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 7.46,
+     "repete": 8.26,
+     "fin": 9.91,
+     "emoji": "3️⃣",
+     "texte": "तीन",
+     "dit": "tin",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 10.21,
+     "repete": 11.07,
+     "fin": 12.78,
+     "emoji": "4️⃣",
+     "texte": "चार",
+     "dit": "char",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 13.08,
+     "repete": 14.03,
+     "emoji": "5️⃣",
+     "texte": "पाँच",
+     "dit": "panch",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! ek. ek. do. do. tin. tin. char. char. panch. panch."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Nos chiffres sont nés en Inde.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.55,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-697.webp",
+       "texte": "Un, deux, trois",
+       "detail": "१  ek : un",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-673.webp",
+       "texte": "Nos chiffres",
+       "detail": "Ils viennent de l'Inde",
+       "au": 5.25
+      },
+      {
+       "emoji": "0️⃣",
+       "texte": "Le savais-tu ?",
+       "detail": "shoûnya : zéro",
+       "au": 6.66
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.955
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Ek, do, tin : un, deux, trois en hindi ! Nos chiffres viennent de l'Inde. Ils ont beaucoup voyagé avant d'arriver chez nous."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-697.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

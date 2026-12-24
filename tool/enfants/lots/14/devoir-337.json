@@ -1,0 +1,160 @@
+{
+ "id": "devoir-337",
+ "serie": "devoir",
+ "lecon": 337,
+ "matiere": "sport",
+ "eleve": "awa",
+ "titre": "Je m'échauffe",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Je m'échauffe",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je m'échauffe.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 337,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "Avant de faire du sport, on s'échauffe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 337
+   }
+  },
+  {
+   "texte": "L'échauffement prépare le corps : le cœur bat plus vite, les muscles deviennent plus chauds et plus souples.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 337,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sans échauffement, on risque de se faire mal. On commence doucement : on marche, puis on trottine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "doucement",
+    "src": 337,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on fait bouger les articulations : on tourne les chevilles, les genoux, les poignets et les épaules, et on penche la tête lentement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "articulations",
+    "src": 337,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On finit par de petits sauts sur place. Un bon échauffement dure environ dix minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dix minutes",
+    "src": 337,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pendant l'effort, on boit de l'eau par petites gorgées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "boit de l'eau",
+    "src": 337,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Après le sport, on récupère au calme : on marche et on respire lentement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "récupère au calme",
+    "src": 337,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le cœur est un muscle : quand tu cours, il bat plus vite pour envoyer plus de sang à tes muscles.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 337,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "s'échauffe",
+     "doucement",
+     "articulations",
+     "dix minutes",
+     "boit de l'eau",
+     "récupère au calme"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 337,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-03"
+}

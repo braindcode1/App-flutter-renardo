@@ -1,0 +1,69 @@
+{
+ "id": "com-282",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 434,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Conducteur ou isolant ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une cuillère peut-elle allumer une ampoule ?",
+ "pages": [
+  {
+   "texte": "Je mets une cuillère en métal dans un circuit, et l'ampoule s'allume ! Et avec une gomme ?",
+   "dessin": {
+    "type": "question",
+    "texte": "L'ampoule va-t-elle s'allumer ?"
+   }
+  },
+  {
+   "texte": "Dans ce jeu, on place un objet dans le circuit. Je devine d'abord, et je regarde ensuite !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un objet arrive",
+     "Je devine",
+     "Je regarde l'ampoule"
+    ]
+   }
+  },
+  {
+   "texte": "Une clé, une pièce, un clou en fer laissent passer le courant. Le bois sec, le verre et la gomme le bloquent.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Conducteur",
+     "lignes": [
+      "une clé",
+      "une pièce",
+      "un clou en fer"
+     ]
+    },
+    "droite": {
+     "titre": "Isolant",
+     "lignes": [
+      "du bois sec",
+      "du verre",
+      "une gomme"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je devine si l'ampoule s'allume !",
+  "titre": "Conducteur ou isolant ?",
+  "texte": "Le courant passe-t-il dans cet objet ?",
+  "kit": "conducteur-isolant",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Exposé lumineux, Lucía !"
+ },
+ "carte": 434,
+ "pays": "iq",
+ "relu": true,
+ "date": "2027-10-09"
+}

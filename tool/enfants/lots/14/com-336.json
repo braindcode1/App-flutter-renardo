@@ -1,0 +1,65 @@
+{
+ "id": "com-336",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 400,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Nigeria",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays qui tourne des milliers de films !",
+ "pages": [
+  {
+   "texte": "Silence, on tourne ! Je vous emmène au Nigeria, en Afrique. Sa capitale est Abuja.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ng.webp",
+    "legende": "Abuja"
+   }
+  },
+  {
+   "texte": "Son cinéma s'appelle Nollywood. On y tourne des milliers de films !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Nollywood"
+    ]
+   }
+  },
+  {
+   "texte": "211 millions de personnes y vivent. On parle anglais, haoussa, yoruba et igbo.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "anglais",
+     "haoussa",
+     "yoruba",
+     "igbo"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À l'entracte, on goûte le jollof et le suya. Et le plus haut sommet atteint 2 419 mètres !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-ng.webp",
+    "legende": "Nigeria"
+   }
+  },
+  {
+   "texte": "Si vous tourniez un film là-bas, ce serait quoi : une aventure ou une comédie ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel film tourner ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Clap de fin parfait, Kenji !"
+ },
+ "carte": 400,
+ "pays": "ng",
+ "relu": true,
+ "date": "2027-12-02"
+}

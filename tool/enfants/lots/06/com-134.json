@@ -1,0 +1,74 @@
+{
+ "id": "com-134",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 595,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Je chante Frère Jacques",
+ "badge": "Priya présente son cours",
+ "accroche": "Il devait sonner les cloches… et il dort !",
+ "pages": [
+  {
+   "texte": "Dans la chanson, frère Jacques est un moine. Il doit sonner les cloches… mais il dort encore !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour apprendre une chanson, je fais l'écho : j'écoute une phrase, puis je la répète.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je répète"
+    ]
+   }
+  },
+  {
+   "texte": "Celle-ci est facile à retenir, car chaque phrase est chantée deux fois !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Frère Jacques, frère Jacques",
+     "Dormez-vous ? Dormez-vous ?",
+     "Ding, daing, dong ! (2 fois)"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et les matines, c'est quoi ? Une prière que les moines disent la nuit ou au petit matin.",
+   "dessin": {
+    "type": "mot",
+    "mot": "les matines"
+   }
+  },
+  {
+   "texte": "En anglais, ça commence par « Are you sleeping? ». On la chante ensemble ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En français",
+     "lignes": [
+      "Dormez-vous ?"
+     ]
+    },
+    "droite": {
+     "titre": "In English",
+     "lignes": [
+      "Are you sleeping?"
+     ]
+    },
+    "signe": "="
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ding, daing, dong ! Bravo, Priya !"
+ },
+ "carte": 595,
+ "pays": "ug",
+ "relu": true,
+ "date": "2027-05-14"
+}

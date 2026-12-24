@@ -1,0 +1,58 @@
+{
+ "id": "com-286",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 502,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le memory des leviers",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le petit peut-il faire monter le gros ?",
+ "pages": [
+  {
+   "texte": "Un petit animal d'un côté, un gros de l'autre. Le petit peut-il faire monter le gros ? Avec un levier, on essaie !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui va monter ?"
+   }
+  },
+  {
+   "texte": "Avec les flèches, je déplace le point d'appui. Puis j'appuie sur « Saute ! » et je regarde ce qui se passe.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je déplace l'appui",
+     "J'appuie sur Saute !",
+     "Je regarde"
+    ]
+   }
+  },
+  {
+   "texte": "Le point d'appui, c'est là où tout tourne. Il y a des leviers partout : les ciseaux, la brouette, le casse-noix !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les ciseaux",
+     "la brouette",
+     "le casse-noix",
+     "la balançoire"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je déplace le point d'appui !",
+  "titre": "Le memory des leviers",
+  "texte": "Saute ! Le petit fait-il monter le gros ?",
+  "kit": "levier-balance",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel coup de levier, Samuel !"
+ },
+ "carte": 502,
+ "pays": "er",
+ "relu": true,
+ "date": "2027-10-13"
+}

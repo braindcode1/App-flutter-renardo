@@ -1,0 +1,83 @@
+{
+ "id": "com-227",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 97,
+ "matiere": "anglais",
+ "eleve": "emma",
+ "titre": "I love swimming : mes loisirs et mon avis",
+ "badge": "Emma présente son cours",
+ "accroche": "Comment dire « j'adore nager » en anglais ?",
+ "pages": [
+  {
+   "texte": "I love swimming! Ça veut dire : j'adore nager. Je vous apprends à parler de vos loisirs en anglais !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Si j'aime, je dis : I like football. Si je n'aime pas, je dis : I don't like rugby.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "I like",
+     "lignes": [
+      "football"
+     ]
+    },
+    "droite": {
+     "titre": "I don't like",
+     "lignes": [
+      "rugby"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour donner mon avis : It's fantastic, c'est génial ! It's boring, c'est ennuyeux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "It's fantastic! → génial !",
+     "It's funny. → drôle",
+     "It's boring. → ennuyeux"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le football se dit football en Angleterre, mais soccer aux États-Unis. Là-bas, football désigne un autre sport !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Angleterre",
+     "lignes": [
+      "football"
+     ]
+    },
+    "droite": {
+     "titre": "États-Unis",
+     "lignes": [
+      "soccer"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Alors, vous êtes d'accord avec moi ? Répondez : I agree, ou bien : I don't agree !",
+   "dessin": {
+    "type": "question",
+    "texte": "I agree ou I don't agree ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Fantastic, Emma!"
+ },
+ "carte": 97,
+ "pays": "mg",
+ "relu": true,
+ "date": "2027-08-15"
+}

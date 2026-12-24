@@ -1,0 +1,63 @@
+{
+ "id": "com-381",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 421,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "J'écris une petite histoire",
+ "badge": "Léo présente son cours",
+ "accroche": "Il manque un morceau à ma carte au trésor !",
+ "pages": [
+  {
+   "texte": "Un matin, Lili trouve une vieille carte dans le jardin. Voilà mon début : qui, où et quand !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais une partie de la carte est déchirée ! C'est le problème. Sans lui, pas d'aventure.",
+   "dessin": {
+    "type": "mot",
+    "mot": "un problème !"
+   }
+  },
+  {
+   "texte": "À la fin, Lili reconnaît le vieux puits et creuse au bon endroit. C'est la solution !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "début",
+     "problème",
+     "fin"
+    ]
+   }
+  },
+  {
+   "texte": "Avant d'écrire, je fais un plan avec trois cases. Une ou deux phrases par case, et c'est parti !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Début : qui, où, quand ?",
+     "Problème : que se passe-t-il ?",
+     "Fin : quelle solution ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et pour le titre ? Il donne envie, mais il ne raconte pas la fin. Vous auriez choisi lequel ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel titre pour mon histoire ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Vivement la suite, Léo !"
+ },
+ "carte": 421,
+ "pays": "lb",
+ "relu": true,
+ "date": "2028-01-16"
+}

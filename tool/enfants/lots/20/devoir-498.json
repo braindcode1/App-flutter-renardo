@@ -1,0 +1,168 @@
+{
+ "id": "devoir-498",
+ "serie": "devoir",
+ "lecon": 498,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Œuf ou ventre : de la fécondation à la naissance",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Œuf ou ventre : de la fécondation à la naissance",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Œuf ou ventre : de la fécondation à la naissance.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 498,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Chez beaucoup d'animaux, il faut un mâle et une femelle pour avoir des petits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 498
+   }
+  },
+  {
+   "texte": "La femelle fabrique des ovules, le mâle des spermatozoïdes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mâle",
+     "femelle",
+     "ovules",
+     "spermatozoïdes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand un spermatozoïde rencontre un ovule et s'unit à lui, c'est la fécondation.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fécondation",
+    "src": 498,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Il se forme une cellule-œuf, qui devient un embryon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cellule-œuf",
+     "embryon"
+    ]
+   }
+  },
+  {
+   "texte": "Chez la poule et la jument, la fécondation a lieu dans le corps de la femelle. Chez la truite, elle a lieu dans l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "femelle",
+     "fécondation"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, tout change ! La poule est ovipare : l'embryon grandit dans l'œuf pondu et se nourrit de ses réserves, surtout du jaune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "embryon",
+     "ovipare",
+     "réserves"
+    ]
+   }
+  },
+  {
+   "texte": "La jument est vivipare : le petit grandit dans son utérus, et reçoit nourriture et oxygène de sa mère par le cordon ombilical.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vivipare",
+     "utérus",
+     "cordon ombilical"
+    ]
+   }
+  },
+  {
+   "texte": "Le poulain naît après environ onze mois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "onze mois",
+    "src": 498,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les œufs de poule que l'on mange n'ont en général pas été fécondés : ils ne peuvent donc pas donner de poussin.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 498,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mâle",
+     "femelle",
+     "ovules",
+     "spermatozoïdes",
+     "fécondation",
+     "cellule-œuf"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 498,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-05-12"
+}

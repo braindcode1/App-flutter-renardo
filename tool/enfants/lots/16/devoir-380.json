@@ -1,0 +1,146 @@
+{
+ "id": "devoir-380",
+ "serie": "devoir",
+ "lecon": 380,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Choisir avec un petit budget",
+ "badge": "Mon devoir : L'argent",
+ "accroche": "Choisir avec un petit budget",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Choisir avec un petit budget.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 380,
+    "legende": "L'argent"
+   }
+  },
+  {
+   "texte": "Un budget, c'est la somme d'argent qu'on a pour acheter quelque chose.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 380
+   }
+  },
+  {
+   "texte": "On ne peut pas la dépasser. La chouette a 10 € pour la fête de la forêt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dépasser",
+     "10 €"
+    ]
+   }
+  },
+  {
+   "texte": "Au marché, elle voit : un gâteau à 6 €, des jus de fruits à 3 €, des ballons à 2 € et une guirlande à 5 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 380,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Elle ne peut pas tout prendre : 6 + 3 + 2 + 5 = 16 €, c'est trop !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 + 3 + 2 + 5 = 16"
+    ]
+   }
+  },
+  {
+   "texte": "Elle peut choisir le gâteau et les jus : 6 + 3 = 9 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 + 3 = 9"
+    ]
+   }
+  },
+  {
+   "texte": "Il lui reste 1 €. Ou bien la guirlande, les jus et les ballons : 5 + 3 + 2 = 10 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 3 + 2 = 10"
+    ]
+   }
+  },
+  {
+   "texte": "Il reste 0 €. Faire un budget, c'est choisir : on commence par ce qui est le plus important.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "budget",
+     "choisir"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « budget » vient d'un ancien mot français, « bougette », qui désignait une petite bourse, un petit sac pour ranger son argent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 380,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "budget",
+     "dépasser",
+     "10 €",
+     "1 €",
+     "choisir"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 380,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-15"
+}

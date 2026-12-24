@@ -1,0 +1,85 @@
+{
+ "id": "com-006",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 103,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Cherche l'intrus",
+ "badge": "Mon jeu préféré",
+ "accroche": "Une chaussure chez les fruits : qui l'a mise là ?",
+ "pages": [
+  {
+   "texte": "Une machine range quatre objets ensemble, mais elle s'est trompée une fois. À nous de l'aider !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pomme",
+     "poire",
+     "banane",
+     "chaussure"
+    ]
+   }
+  },
+  {
+   "texte": "On cherche ce que trois objets ont en commun, puis on touche l'intrus : celui qui ne va pas avec eux.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Observer",
+     "Trouver le lien",
+     "Toucher l'intrus"
+    ]
+   }
+  },
+  {
+   "texte": "Mon piège préféré : rouge, bleu, lundi, vert. Vous avez trouvé ? Lundi, c'est un jour !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Des couleurs",
+     "lignes": [
+      "rouge",
+      "bleu",
+      "vert"
+     ]
+    },
+    "droite": {
+     "titre": "L'intrus",
+     "lignes": [
+      "lundi"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec ce jeu, j'apprends à ranger les mots par familles et à expliquer mon choix.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Les fruits",
+     "Les animaux",
+     "Les saisons",
+     "Les formes"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "L'intrus ne m'échappera pas !",
+  "titre": "Cherche l'intrus",
+  "texte": "Trois vont ensemble, pas le quatrième.",
+  "kit": "intrus",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Rien ne t'échappe, Lucía !"
+ },
+ "carte": 103,
+ "pays": "cu",
+ "relu": true,
+ "date": "2027-01-06"
+}

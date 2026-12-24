@@ -1,0 +1,81 @@
+{
+ "id": "com-388",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 538,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+ "badge": "Lucía présente son cours",
+ "accroche": "La terre tremble : quel est le bon réflexe ?",
+ "pages": [
+  {
+   "texte": "On ne peut pas empêcher un séisme ou un cyclone. Mais on peut se préparer !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "bâtiments solides",
+     "prévenir les gens",
+     "s'entraîner à l'école"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pendant un séisme, je m'abrite sous un meuble solide, loin des fenêtres. Je ne cours pas dehors.",
+   "dessin": {
+    "type": "mot",
+    "mot": "sous un meuble solide"
+   }
+  },
+  {
+   "texte": "Pendant une inondation, je monte en hauteur. Je ne vais jamais dans l'eau, ni dans une cave.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "monter en hauteur"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "aller dans l'eau",
+      "descendre à la cave"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pendant un cyclone, je reste dans un bâtiment solide jusqu'à la fin de l'alerte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'alerte commence",
+     "Je reste à l'abri",
+     "L'alerte est finie"
+    ]
+   }
+  },
+  {
+   "texte": "Au Japon, les élèves font souvent des exercices. Et dans tous les cas, j'écoute les adultes !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "exercices",
+     "consignes",
+     "adultes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé qui peut sauver, merci Lucía !"
+ },
+ "carte": 538,
+ "pays": "am",
+ "relu": true,
+ "date": "2028-01-23"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "com-268",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 196,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le dé du chef d'orchestre",
+ "badge": "Mon jeu préféré",
+ "accroche": "Et si vous dirigiez l'orchestre de Riko ?",
+ "pages": [
+  {
+   "texte": "Silence, le concert commence ! Dans ce jeu, c'est moi qui dirige les musiciens.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui joue en premier ?"
+   }
+  },
+  {
+   "texte": "J'écoute la partition de Riko, puis je touche les musiciens dans le bon ordre pour jouer le morceau.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je retiens l'ordre",
+     "Je touche",
+     "Le morceau joue !"
+    ]
+   }
+  },
+  {
+   "texte": "Je fais travailler mes oreilles et ma mémoire ! Un chef peut aussi demander : tout doucement, très fort, ou silence.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tout doucement",
+     "très fort",
+     "silence"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "C'est moi qui dirige !",
+  "titre": "Le dé du chef d'orchestre",
+  "texte": "Je touche les musiciens dans l'ordre",
+  "kit": "orchestre-chef",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bravo maestro !"
+ },
+ "carte": 196,
+ "pays": "mx",
+ "relu": true,
+ "date": "2027-09-25"
+}

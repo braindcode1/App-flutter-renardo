@@ -1,0 +1,171 @@
+{
+ "id": "devoir-347",
+ "serie": "devoir",
+ "lecon": 347,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Trouver la règle d'une suite",
+ "badge": "Mon devoir : Logique et échecs",
+ "accroche": "Trouver la règle d'une suite",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Trouver la règle d'une suite.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 347,
+    "legende": "Logique et échecs"
+   }
+  },
+  {
+   "texte": "Une suite, c'est une file d'objets ou de nombres qui suit une règle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 347
+   }
+  },
+  {
+   "texte": "Pour la trouver, on observe ce qui se répète ou ce qui change.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "observe",
+    "src": 347,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avec gland, feuille, gland, feuille, le motif « gland-feuille » se répète : après une feuille vient un gland.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "motif",
+    "src": 347,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avec 2, 4, 6, 8, on ajoute 2 à chaque fois : le suivant est 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ajoute 2",
+    "src": 347,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Avec 20, 15, 10, on enlève 5 : le suivant est 5.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "enlève 5",
+    "src": 347,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, on vérifie la règle sur tous les éléments, pas seulement sur les deux premiers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "règle",
+     "vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Avec 3, 6, 9 : de 3 à 6, on ajoute 3 ; de 6 à 9, on ajoute 3 aussi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 347,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La règle est « ajouter 3 » et le suivant est 12.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "règle",
+    "src": 347,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les abeilles construisent des alvéoles à six côtés, toutes semblables : c'est un motif qui se répète dans la nature.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 347,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "suite",
+     "règle",
+     "observe",
+     "motif",
+     "ajoute 2",
+     "enlève 5"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 347,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-13"
+}

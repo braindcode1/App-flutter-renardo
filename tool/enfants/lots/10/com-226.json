@@ -1,0 +1,62 @@
+{
+ "id": "com-226",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 105,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Liberté, Égalité, Fraternité",
+ "badge": "Mon jeu préféré",
+ "accroche": "Trois mots sur la mairie : que veulent-ils dire ?",
+ "pages": [
+  {
+   "texte": "Liberté, Égalité, Fraternité : c'est la devise de la République. On la lit sur les mairies, mais que veut-elle dire ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Liberté",
+     "Égalité",
+     "Fraternité"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le jeu, je reconstruis la devise sur le fronton. Ensuite, je trouve le mot qui va avec chaque situation.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je remets la devise",
+     "Je lis la situation",
+     "Je choisis le mot"
+    ]
+   }
+  },
+  {
+   "texte": "Choisir ses lectures, c'est la liberté. La même loi pour tous, c'est l'égalité. Consoler un ami, c'est la fraternité !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Liberté : choisir ses lectures",
+     "Égalité : la même loi pour tous",
+     "Fraternité : consoler un ami"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je reconstruis la devise !",
+  "titre": "Liberté, Égalité, Fraternité",
+  "texte": "Quel mot va avec chaque situation ?",
+  "kit": "devise-republique",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Liberté, égalité, bravo Samuel !"
+ },
+ "carte": 105,
+ "pays": "il",
+ "relu": true,
+ "date": "2027-08-14"
+}

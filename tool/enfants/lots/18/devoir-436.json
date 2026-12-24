@@ -1,0 +1,150 @@
+{
+ "id": "devoir-436",
+ "serie": "devoir",
+ "lecon": 436,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Les temps du récit",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les temps du récit",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les temps du récit.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 436,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Dans un récit au passé, deux temps travaillent ensemble. L'imparfait peint le décor : ce qui dure ou se répète.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 436
+   }
+  },
+  {
+   "texte": "« Le vent soufflait, la forêt dormait. » Le passé simple fait avancer l'histoire : il raconte les actions qui se suivent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "soufflait",
+     "dormait",
+     "passé simple",
+     "avancer l'histoire"
+    ]
+   }
+  },
+  {
+   "texte": "« Soudain, une branche craqua. Tom courut et ferma la porte. » Des mots t'aident : chaque jour et pendant que vont souvent avec l'imparfait ; soudain et tout à coup, avec le passé simple.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "imparfait",
+     "passé simple",
+     "craqua",
+     "courut",
+     "ferma",
+     "chaque jour"
+    ]
+   }
+  },
+  {
+   "texte": "Pour les verbes en -er, retiens surtout il ferma, ils fermèrent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ferma",
+    "src": 436,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "À apprendre : il fit, il dit, il prit, il vit, il vint, il put, il voulut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fit",
+     "dit",
+     "prit",
+     "vit",
+     "vint",
+     "put"
+    ]
+   }
+  },
+  {
+   "texte": "Le passé simple s'écrit surtout ; à l'oral, on préfère le passé composé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "passé simple",
+     "passé composé"
+    ]
+   }
+  },
+  {
+   "texte": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut : c'est court, mais très utile dans les romans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 436,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "imparfait",
+     "décor",
+     "soufflait",
+     "dormait",
+     "passé simple",
+     "avancer l'histoire"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 436,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-11"
+}

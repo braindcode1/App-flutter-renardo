@@ -1,0 +1,171 @@
+{
+ "id": "devoir-215",
+ "serie": "devoir",
+ "lecon": 215,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Les micro-organismes : microbes et levures",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Les micro-organismes : microbes et levures",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les micro-organismes : microbes et levures.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 215,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Les micro-organismes sont des êtres vivants si petits qu'on ne les voit qu'au microscope.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 215
+   }
+  },
+  {
+   "texte": "Ce sont par exemple des bactéries et des champignons microscopiques, comme les levures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bactéries",
+     "champignons microscopiques",
+     "levures"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup sont utiles : des bactéries transforment le lait en yaourt, les levures font gonfler la pâte à pain en produisant des bulles de gaz.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bactéries",
+     "levures",
+     "utiles",
+     "yaourt"
+    ]
+   }
+  },
+  {
+   "texte": "Et des micro-organismes du sol décomposent les feuilles mortes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "micro-organismes",
+    "src": 215,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Dans notre intestin, des milliards de bactéries aident à digérer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bactéries",
+    "src": 215,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "D'autres sont pathogènes : ils peuvent rendre malade.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pathogènes",
+    "src": 215,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pour s'en protéger, on se lave les mains avec du savon, on garde les aliments au froid et on se fait vacciner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lave les mains",
+     "vacciner"
+    ]
+   }
+  },
+  {
+   "texte": "Le froid ralentit les micro-organismes ; la cuisson en détruit beaucoup.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "micro-organismes",
+    "src": 215,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au XIXe siècle, le savant Louis Pasteur a montré que des micro-organismes sont responsables de la fermentation et de certaines maladies.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 215,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "micro-organismes",
+     "microscope",
+     "bactéries",
+     "levures",
+     "utiles",
+     "yaourt"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 215,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-03"
+}

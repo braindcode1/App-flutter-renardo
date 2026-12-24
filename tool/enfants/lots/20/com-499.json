@@ -1,0 +1,76 @@
+{
+ "id": "com-499",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 385,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le stand de la kermesse",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui veut un gâteau à 1 € ? Mon stand est ouvert !",
+ "pages": [
+  {
+   "texte": "Approchez, approchez ! Je tiens le stand de gâteaux de la classe à la kermesse.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut un gâteau ?"
+   }
+  },
+  {
+   "texte": "D'abord, je calcule les dépenses et je fixe un prix juste. Ensuite, je vends et je rends la monnaie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Les dépenses",
+     "Le prix juste",
+     "Je vends",
+     "Je rends la monnaie"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : une crêpe coûte 2 €. On me donne un billet de 5 € ? Je rends 3 € !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 - 2 = 3",
+     "je rends 3 €"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je compte ce qui reste. Cet argent, c'est pour la sortie de la classe !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Reçu",
+     "lignes": [
+      "l'argent des ventes"
+     ]
+    },
+    "droite": {
+     "titre": "Dépensé",
+     "lignes": [
+      "les ingrédients"
+     ]
+    },
+    "signe": "-"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Le stand ouvre !",
+  "titre": "Le stand de la kermesse",
+  "texte": "Vendez, rendez la monnaie, comptez",
+  "kit": "kermesse-ecole",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Les comptes sont bons, Samuel !"
+ },
+ "carte": 385,
+ "pays": "pt",
+ "relu": true,
+ "date": "2028-05-13"
+}

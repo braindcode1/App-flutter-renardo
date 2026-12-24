@@ -1,0 +1,71 @@
+{
+ "id": "com-100",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 455,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le train de ma journée",
+ "badge": "Mon jeu préféré",
+ "accroche": "Ma journée tient dans un train, tu montes ?",
+ "pages": [
+  {
+   "texte": "Des wagons sont tout mélangés, et sur chacun, il y a un bout de phrase en anglais.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I",
+     "go",
+     "to",
+     "school"
+    ]
+   }
+  },
+  {
+   "texte": "Je lis la phrase en français, puis je touche les wagons dans le bon ordre. C'est juste ? Le train part !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis en français",
+     "Je range les wagons",
+     "Le train part !"
+    ]
+   }
+  },
+  {
+   "texte": "Ainsi, je raconte toute ma journée : I wake up, I go to school, I play, I go to bed !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "I wake up : je me réveille",
+     "I go to school : je vais à l'école",
+     "I play : je joue",
+     "I go to bed : je vais au lit"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, que faites-vous le soir ? Moi, I read : je lis !",
+   "dessin": {
+    "type": "question",
+    "texte": "In the evening, I…"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Attention au départ !",
+  "titre": "Le train de ma journée",
+  "texte": "Range les wagons pour écrire en anglais.",
+  "kit": "wagons-anglais",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "All aboard, Samuel !"
+ },
+ "carte": 455,
+ "pays": "so",
+ "relu": true,
+ "date": "2027-04-10"
+}

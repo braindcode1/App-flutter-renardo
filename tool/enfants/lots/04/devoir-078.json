@@ -1,0 +1,120 @@
+{
+ "id": "devoir-078",
+ "serie": "devoir",
+ "lecon": 78,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Hello ! Comment vas-tu ?",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Hello ! Comment vas-tu ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Hello ! Comment vas-tu ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 78,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour dire bonjour en anglais, on dit Hello! Pour dire au revoir : Goodbye! ou See you soon! (à bientôt).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 78
+   }
+  },
+  {
+   "texte": "Pour dire merci : Thank you! Pour demander comment ça va : How are you today? (comment vas-tu aujourd'hui ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "merci",
+     "Thank you!",
+     "How are you today?"
+    ]
+   }
+  },
+  {
+   "texte": "On peut répondre I'm fine! (je vais bien), I'm happy. (je suis content), I'm sad. (je suis triste) ou I'm tired. (je suis fatigué).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I'm fine!",
+     "I'm happy",
+     "I'm sad",
+     "I'm tired"
+    ]
+   }
+  },
+  {
+   "texte": "Montre aussi ton humeur avec ton visage : un sourire, ça se comprend dans toutes les langues !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 78,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, il n'y a qu'un seul mot pour « tu » et pour « vous » : you. On le dit à un copain comme à la maîtresse !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 78,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bonjour",
+     "Hello!",
+     "au revoir",
+     "Goodbye!",
+     "See you soon!",
+     "merci"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 78,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-19"
+}

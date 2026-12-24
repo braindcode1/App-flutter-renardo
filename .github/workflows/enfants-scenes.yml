@@ -1,0 +1,35 @@
+# Calcule les scènes 3D de la classe (tool/enfants/scenes.txt, une par ligne) sur 20 machines → fichiers « scenes-<part> ».
+name: Scènes des enfants
+on:
+  push:
+    branches: [claude/videos-riko-300]
+    paths: [tool/enfants/scenes.txt]
+permissions:
+  contents: read
+concurrency:
+  group: enfants-scenes-${{ github.sha }}
+jobs:
+  scenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: "tool/enfants\ntool/riko\njeux-src\nassets/fonts\nassets/3d/profs" }
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: npm ci && npm i --no-save playwright && npx playwright install --with-deps chromium
+        working-directory: jeux-src
+      - run: bash tool/enfants/installer.sh
+      - name: Calculer les scènes de cette part
+        run: |
+          export NODE_PATH="$PWD/jeux-src/node_modules"; rate=0
+          while read -r s; do timeout 5400 node tool/enfants/classe.cjs "$s" < /dev/null || { echo "::warning::$s à refaire"; rate=1; }; done < <(awk -v p=${{ matrix.part }} 'NF && NR%20==p' tool/enfants/scenes.txt)
+          exit $rate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'scenes-${{ matrix.part }}', path: tool/enfants/sort, retention-days: 90, compression-level: 0 }

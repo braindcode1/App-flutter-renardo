@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:crypto/crypto.dart';
@@ -67,11 +68,19 @@ void main() {
     for (final MapEntry(key: id, value: v) in tutos.entries) {
       expect(ids, contains(id));
       expect(v.nom, 'tuto-$id');
-      expect(v.adresse.host, 'renardeau-learn-and-play.lovable.app');
+      expect(v.adresse.toString(), anyOf(startsWith('https://renardeau-learn-and-play.lovable.app/'), matches(r'^https://github\.com/braindcode1/App-flutter-renardo/releases/download/videos-riko(-2)?/')));
       expect(v.adresse.path, endsWith('/tuto-$id.mp4'));
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: id);
       expect(v.taille, greaterThan(100000), reason: id);
       expect(v.duree, inInclusiveRange(10, 90), reason: id);
+    }
+  });
+
+  test('les vidéos sont compressées avant d\'être mises en ligne (tool/COMPRESSION.md)', () {
+    for (final (nom, limite) in [('videos-cours', 5000000), ('tutos-jeux', 2000000)]) {
+      final videos = (jsonDecode(File('assets/data/$nom.json').readAsStringSync()) as Map<String, dynamic>)['videos'] as Map<String, dynamic>;
+      final lourdes = [for (final MapEntry(:key, :value) in videos.entries) if (((value as Map)['taille'] as int) > limite) key];
+      expect(lourdes, isEmpty, reason: '$nom : trop lourdes, lancer python3 tool/compresser-video.py avant la mise en ligne');
     }
   });
 }

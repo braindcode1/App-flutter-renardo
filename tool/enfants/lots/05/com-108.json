@@ -1,0 +1,75 @@
+{
+ "id": "com-108",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 184,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Mi casa : les pièces de la maison",
+ "badge": "Noé présente son cours",
+ "accroche": "Une lettre avec une vague sur la tête ?",
+ "pages": [
+  {
+   "texte": "Bienvenue chez moi ! En espagnol, ma maison se dit mi casa.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je vous fais visiter : la cocina, c'est la cuisine, et el dormitorio, c'est la chambre.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la cocina : la cuisine",
+     "el salón : le salon",
+     "el dormitorio : la chambre",
+     "el jardín : le jardin"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La salle de bains, c'est el baño. Le ñ se prononce « gn », comme dans « montagne ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "el baño"
+   }
+  },
+  {
+   "texte": "Où est papa ? Je demande : ¿Dónde está papá? Et on me répond : Está en la cocina.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "¿Dónde está?",
+     "lignes": [
+      "Où est-il ?"
+     ]
+    },
+    "droite": {
+     "titre": "En la cocina",
+     "lignes": [
+      "Dans la cuisine"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Cette drôle de lettre s'appelle « eñe ». Elle fait partie de l'alphabet espagnol !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ñ",
+     "eñe"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy bien, Noé! Quelle visite !"
+ },
+ "carte": 184,
+ "pays": "bo",
+ "relu": true,
+ "date": "2027-04-18"
+}

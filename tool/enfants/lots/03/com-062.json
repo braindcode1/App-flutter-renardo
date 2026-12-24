@@ -1,0 +1,68 @@
+{
+ "id": "com-062",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 432,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La frise des périodes",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui vient avant : le Moyen Âge ou l'Antiquité ?",
+ "pages": [
+  {
+   "texte": "Oh là là, les périodes de l'histoire sont toutes mélangées ! Il faut les remettre en ordre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui était là en premier ?"
+   }
+  },
+  {
+   "texte": "Je touche une carte, puis sa place sur la frise. Le plus ancien va à gauche, le plus récent à droite.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "À gauche",
+     "lignes": [
+      "le plus ancien"
+     ]
+    },
+    "droite": {
+     "titre": "À droite",
+     "lignes": [
+      "le plus récent"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Préhistoire, Antiquité, Moyen Âge, Temps modernes, Époque contemporaine : et voilà le bon ordre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La Préhistoire",
+     "L'Antiquité",
+     "Le Moyen Âge",
+     "Les Temps modernes",
+     "L'Époque contemporaine"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je remonte le temps !",
+  "titre": "La frise des périodes",
+  "texte": "Du plus ancien au plus récent.",
+  "kit": "frise",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tout est dans l'ordre, Zoé !"
+ },
+ "carte": 432,
+ "pays": "gq",
+ "relu": true,
+ "date": "2027-03-03"
+}

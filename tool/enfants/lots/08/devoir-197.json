@@ -1,0 +1,156 @@
+{
+ "id": "devoir-197",
+ "serie": "devoir",
+ "lecon": 197,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Qu'est-ce qu'un être vivant ?",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Qu'est-ce qu'un être vivant ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Qu'est-ce qu'un être vivant ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 197,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Un être vivant a un cycle de vie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 197
+   }
+  },
+  {
+   "texte": "Il naît, il se nourrit, il grandit, il se reproduit (il a des petits ou fait des graines) et, un jour, il meurt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "naît",
+     "se nourrit",
+     "grandit",
+     "se reproduit",
+     "meurt"
+    ]
+   }
+  },
+  {
+   "texte": "Le lapin est vivant : il naît, mange de l'herbe et grandit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "naît",
+     "grandit"
+    ]
+   }
+  },
+  {
+   "texte": "Le chêne aussi est vivant : il pousse à partir d'un gland et fabrique à son tour des glands.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 197,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un caillou, lui, n'est pas vivant : il ne mange pas, il ne grandit pas, il n'a pas de petits.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grandit",
+     "pas vivant"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : bouger ne suffit pas ! Le vent et une voiture bougent, mais ils ne sont pas vivants.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bouger ne suffit pas",
+    "src": 197,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et l'arbre ne se déplace pas, pourtant il est vivant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 197,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Certains arbres vivent très longtemps : en Amérique du Nord, des pins ont plus de 4 000 ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 197,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "être vivant",
+     "naît",
+     "se nourrit",
+     "grandit",
+     "se reproduit",
+     "meurt"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 197,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-16"
+}

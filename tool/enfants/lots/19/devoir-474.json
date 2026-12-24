@@ -1,0 +1,155 @@
+{
+ "id": "devoir-474",
+ "serie": "devoir",
+ "lecon": 474,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "La probabilité, un nombre entre 0 et 1",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La probabilité, un nombre entre 0 et 1",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La probabilité, un nombre entre 0 et 1.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 474,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une roue a 8 secteurs égaux, dont 2 jaunes. J'ai 2 chances sur 8 de tomber sur du jaune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 474
+   }
+  },
+  {
+   "texte": "En sixième, on écrit cette chance avec un seul nombre : la probabilité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un seul nombre",
+     "probabilité"
+    ]
+   }
+  },
+  {
+   "texte": "C'est 2/8, ou 1/4. En nombre décimal, c'est 0,25. En pourcentage, c'est 25 %. Une probabilité est toujours entre 0 et 1.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "probabilité",
+     "1/4",
+     "0,25",
+     "25 %",
+     "entre 0 et 1"
+    ]
+   }
+  },
+  {
+   "texte": "Si elle vaut 0, l'évènement est impossible. Si elle vaut 1, il est certain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 474,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Plus elle est proche de 1, plus l'évènement a de chances d'arriver.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 474,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Ne pas tomber sur du jaune : 6 secteurs sur 8, donc 6/8 = 0,75.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "0,75",
+    "src": 474,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et 0,25 + 0,75 = 1. Si je tourne la roue 100 fois, j'aurai à peu près 25 fois du jaune, rarement 25 tout juste : c'est le hasard !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "0,25 + 0,75 = 1"
+    ]
+   }
+  },
+  {
+   "texte": "Quand la météo annonce 20 % de risque de pluie, elle donne une probabilité : la pluie est peu probable, mais pas impossible.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 474,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "8 secteurs égaux",
+     "un seul nombre",
+     "probabilité",
+     "1/4",
+     "0,25",
+     "25 %"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 474,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-18"
+}

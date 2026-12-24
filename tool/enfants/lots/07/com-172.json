@@ -1,0 +1,77 @@
+{
+ "id": "com-172",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 112,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Comprendre un texte documentaire",
+ "badge": "Léo présente son cours",
+ "accroche": "« Frugivore » : comment deviner ce mot ?",
+ "pages": [
+  {
+   "texte": "La chauve-souris géante d'Inde est frugivore. Au secours, je ne connais pas ce mot !",
+   "dessin": {
+    "type": "question",
+    "texte": "Frugivore, ça veut dire quoi ?"
+   }
+  },
+  {
+   "texte": "Je lis la suite : elle se nourrit surtout de mangues, de figues et de bananes. Un indice !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mangues",
+     "figues",
+     "goyaves",
+     "bananes"
+    ]
+   }
+  },
+  {
+   "texte": "Et dans « frugivore », j'entends presque « fruit ». Il mange donc des fruits, cet animal !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "frugivore",
+     "lignes": [
+      "ressemble à fruit"
+     ]
+    },
+    "droite": {
+     "titre": "Le sens",
+     "lignes": [
+      "qui mange des fruits"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "La fin « vore » veut dire « qui mange ». Un carnivore mange de la viande, un herbivore, des plantes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "carnivore : de la viande",
+     "herbivore : des plantes",
+     "frugivore : des fruits"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans un documentaire, les titres aident aussi. Et pour vérifier, on ouvre le dictionnaire !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le dictionnaire"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Mot mystère résolu, Léo !"
+ },
+ "carte": 112,
+ "pays": "mv",
+ "relu": true,
+ "date": "2027-06-21"
+}

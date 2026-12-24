@@ -1,0 +1,77 @@
+{
+ "id": "com-208",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 530,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Partager et protéger l'eau douce",
+ "badge": "Jade présente son cours",
+ "accroche": "L'eau douce est rare : qui a le droit de s'en servir ?",
+ "pages": [
+  {
+   "texte": "Presque toute l'eau de la Terre est salée ! L'eau douce est rare, et une grande partie est prise dans les glaces.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Eau salée",
+     "lignes": [
+      "presque toute l'eau"
+     ]
+    },
+    "droite": {
+     "titre": "Eau douce",
+     "lignes": [
+      "rare"
+     ]
+    },
+    "signe": ">"
+   }
+  },
+  {
+   "texte": "Tout le monde en a besoin : les habitants, les agriculteurs, les usines, et aussi la nature.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "habitants",
+     "agriculteurs",
+     "usines",
+     "nature"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le monde, l'agriculture prélève environ sept litres d'eau douce sur dix. C'est énorme !",
+   "dessin": {
+    "type": "parts",
+    "total": 10,
+    "prises": 7
+   }
+  },
+  {
+   "texte": "Quand l'eau manque en été, on se réunit et on fixe des règles. On peut par exemple limiter l'arrosage.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On peut aussi réparer les fuites et éviter de polluer. Et vous, comment économisez-vous l'eau ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Réparer les fuites",
+     "Arroser au goutte-à-goutte",
+     "Éviter de polluer"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Chaque goutte compte, bravo Jade !"
+ },
+ "carte": 530,
+ "pays": "be",
+ "relu": true,
+ "date": "2027-07-27"
+}

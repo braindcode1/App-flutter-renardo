@@ -6,6 +6,7 @@ import '../app/theme.dart';
 import '../data/aventure.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
@@ -14,6 +15,7 @@ import 'activite.dart';
 import 'album.dart';
 import 'jeux.dart';
 import 'kits.dart';
+import 'personnages.dart';
 
 /// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
 class ControleurAventure extends ControleurScene {
@@ -23,7 +25,7 @@ class ControleurAventure extends ControleurScene {
   void pause(bool oui) => envoyer('pause', [oui]);
 }
 
-/// « Renardeau et les cinq éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
+/// « Riko et les six éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
 /// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
 /// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
 class EcranAventure extends StatefulWidget {
@@ -108,19 +110,30 @@ class EcranAventureState extends State<EcranAventure> {
     }
   }
 
+  /// Le personnage et la tenue avec lesquels la forêt est chargée.
+  String _vu = '';
+
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: const Color(0xFF173A5E),
         body: SafeArea(
           bottom: false,
           child: Stack(fit: StackFit.expand, children: [
-            SceneWeb(
+            ListenableBuilder(
+              // un autre personnage ou une autre tenue, choisis dans la maison : la forêt se recharge avec lui, une seule fois, au retour
+              listenable: Listenable.merge([Equipe.guide, Equipe.tenues]),
+              builder: (context, _) {
+              if (ModalRoute.of(context)?.isCurrent ?? true) _vu = Equipe.apparence(Equipe.guide.value);
+              return SceneWeb(
+              key: ValueKey('aventure-$_vu'),
               controleur: scene,
               adresse: (s) => s.adresseAventure(),
               onMessage: recevoir,
               delai: const Duration(seconds: 40),
               chargement: Image.asset('assets/jeux/aventure/arbre.webp', fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
               repli: ListenableBuilder(listenable: p, builder: (_, _) => _ListeMondes(contenu: widget.contenu, progres: p, onLecon: _lecon)),
+              );
+              },
             ),
             Positioned(
               left: 12,
@@ -220,6 +233,7 @@ class EcranMaison extends StatelessWidget {
                 ),
               ),
             const Align(alignment: Alignment(-.75, .97), child: Renardeau('eleve-marche', hauteur: 210)),
+            Align(alignment: const Alignment(-.5, .4), child: BoutonPersonnage(key: const Key('choisir-perso-aventure'), progres: progres)),
             Align(
               alignment: const Alignment(.8, .95),
               child: FilledButton.icon(key: const Key('sortir-maison'), style: FilledButton.styleFrom(backgroundColor: Couleurs.vert, padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15)), onPressed: () => Navigator.of(context).pop(), icon: const Icon(Icons.park_rounded), label: const Text('Dans la forêt')),
@@ -241,7 +255,7 @@ class BoutonAventure extends StatelessWidget {
     final n = progres.aventure.cristaux.length;
     return Semantics(
       button: true,
-      label: 'L\'aventure des cinq éléments',
+      label: 'L\'aventure des six éléments',
       child: GestureDetector(
         key: const Key('aventure'),
         onTap: onTap,
@@ -259,8 +273,8 @@ class BoutonAventure extends StatelessWidget {
                 child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-                      const Text('Les cinq éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
-                      Text(n == 0 ? 'Pars à l\'aventure avec Renardeau !' : '$n lumière${n > 1 ? 's' : ''} sur 5 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
+                      const Text('Les six éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
+                      Text(n == 0 ? 'Pars à l\'aventure avec Riko !' : '$n lumière${n > 1 ? 's' : ''} sur 6 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
                     ]),
                   ),
                   const CircleAvatar(radius: 28, backgroundColor: Couleurs.orange, child: Icon(Icons.play_arrow_rounded, size: 40, color: Colors.white)),

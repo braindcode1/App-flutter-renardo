@@ -1,0 +1,80 @@
+{
+ "id": "com-157",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 547,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Tester et corriger un programme",
+ "badge": "Malik présente son cours",
+ "accroche": "Boum ! Mon robot fonce dans le mur. Pourquoi ?",
+ "pages": [
+  {
+   "texte": "Mon robot a 3 cases libres devant lui. Je lui dis d'avancer 5 fois… Boum, le mur !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Cases libres",
+     "lignes": [
+      "3"
+     ]
+    },
+    "droite": {
+     "titre": "Pas demandés",
+     "lignes": [
+      "5"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Je cherche l'erreur, je change une seule chose, et je teste encore. Cette fois, 3 pas : gagné !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Je teste",
+     "Je cherche",
+     "Je corrige"
+    ]
+   }
+  },
+  {
+   "texte": "Mais si le mur bouge ? Je lui dis plutôt d'avancer jusqu'à ce qu'un obstacle soit devant.",
+   "dessin": {
+    "type": "mot",
+    "mot": "jusqu'à l'obstacle"
+   }
+  },
+  {
+   "texte": "Un bon test vérifie plusieurs situations : un mur proche, un mur loin et un mur collé au robot.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "mur proche",
+     "mur loin",
+     "mur collé au robot"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Même les professionnels testent et corrigent longtemps. Se tromper fait partie du métier !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "se tromper",
+     "corriger",
+     "réussir"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Zéro bug aujourd'hui, Malik !"
+ },
+ "carte": 547,
+ "pays": "ne",
+ "relu": true,
+ "date": "2027-06-06"
+}

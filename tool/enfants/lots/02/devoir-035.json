@@ -1,0 +1,159 @@
+{
+ "id": "devoir-035",
+ "serie": "devoir",
+ "lecon": 35,
+ "matiere": "citoyennete",
+ "eleve": "awa",
+ "titre": "Voter, comment ça marche ?",
+ "badge": "Mon devoir : Citoyenneté",
+ "accroche": "Voter, comment ça marche ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Voter, comment ça marche ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 35,
+    "legende": "Citoyenneté"
+   }
+  },
+  {
+   "texte": "En France, on peut voter à partir de 18 ans, si on est français et inscrit sur la liste des électeurs de sa commune.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 35
+   }
+  },
+  {
+   "texte": "Le jour du vote, on va au bureau de vote.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bureau de vote",
+    "src": 35,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On prend les bulletins, on entre dans l'isoloir et on glisse en secret le bulletin choisi dans une enveloppe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "isoloir",
+    "src": 35,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Puis on met l'enveloppe dans l'urne, qui est transparente, et on signe : « A voté ! ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "urne",
+    "src": 35,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le soir, on ouvre l'urne et on compte les bulletins devant tout le monde : c'est le dépouillement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "urne",
+     "dépouillement"
+    ]
+   }
+  },
+  {
+   "texte": "Pour l'élection du président, il faut plus de la moitié des voix pour gagner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plus de la moitié des voix",
+    "src": 35,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Si personne ne les a au premier tour, il y a un second tour, deux semaines plus tard, entre les deux premiers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "second tour",
+    "src": 35,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, les femmes ont obtenu le droit de vote en 1944 et ont voté pour la première fois en 1945.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 35,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "18 ans",
+     "bureau de vote",
+     "isoloir",
+     "urne",
+     "dépouillement",
+     "second tour"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 35,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-04"
+}

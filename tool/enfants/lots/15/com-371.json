@@ -1,0 +1,78 @@
+{
+ "id": "com-371",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 169,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Micronésie",
+ "badge": "Je découvre le monde",
+ "accroche": "Une pièce de monnaie plus grosse que moi ?",
+ "pages": [
+  {
+   "texte": "Je vous emmène en Micronésie, en Océanie. La capitale s'appelle Palikir.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-fm.webp",
+    "legende": "Palikir"
+   }
+  },
+  {
+   "texte": "Sur l'île de Yap, d'énormes pierres rondes servaient de monnaie. Pas facile à mettre dans sa poche !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Yap",
+     "pierres rondes",
+     "monnaie"
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, on paie en dollars américains. On parle anglais et les langues des îles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Autrefois, à Yap",
+     "lignes": [
+      "des pierres rondes"
+     ]
+    },
+    "droite": {
+     "titre": "Aujourd'hui",
+     "lignes": [
+      "le dollar américain"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "À table, il y a du poisson, du taro et du fruit à pain. Vous goûtez ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "poisson",
+     "taro",
+     "fruit à pain"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Environ 76 000 personnes vivent dans ces îles, et leur plus haut sommet atteint 791 mètres.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-fm.webp",
+    "legende": "Micronésie"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé qui vaut de l'or, Adam !"
+ },
+ "carte": 169,
+ "pays": "fm",
+ "relu": true,
+ "date": "2028-01-06"
+}

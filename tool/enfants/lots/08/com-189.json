@@ -1,0 +1,64 @@
+{
+ "id": "com-189",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 498,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Sainte-Lucie",
+ "badge": "Je découvre le monde",
+ "accroche": "Une petite île et deux prix Nobel ?",
+ "pages": [
+  {
+   "texte": "Deux prix Nobel sont nés à Sainte-Lucie ! Pourtant, ce pays est vraiment petit.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sainte-Lucie",
+     "2 prix Nobel"
+    ]
+   }
+  },
+  {
+   "texte": "Il faut aller dans les Caraïbes pour le trouver. La France est 896 fois plus grande !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-lc.webp",
+    "legende": "Sainte-Lucie"
+   }
+  },
+  {
+   "texte": "Je visite Castries, la capitale. On me salue en anglais et en créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-lc.webp",
+    "legende": "Castries"
+   }
+  },
+  {
+   "texte": "Dans mon assiette, il y a des figues vertes et du poisson salé. Quelle surprise !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "des figues vertes",
+     "du poisson salé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je termine au mont Gimie, à 952 mètres. Et vous, qu'allez-vous visiter en premier ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que visites-tu en premier ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui mérite un prix, Kenji !"
+ },
+ "carte": 498,
+ "pays": "lc",
+ "relu": true,
+ "date": "2027-07-08"
+}

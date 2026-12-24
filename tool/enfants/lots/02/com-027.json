@@ -1,0 +1,58 @@
+{
+ "id": "com-027",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 460,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "La boîte à cachette",
+ "badge": "Mon jeu préféré",
+ "accroche": "Sous quel gobelet se cache l'étoile ?",
+ "pages": [
+  {
+   "texte": "Une étoile se cache sous un gobelet. Facile ? Attendez, les gobelets changent de place !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est l'étoile ?"
+   }
+  },
+  {
+   "texte": "On suit le bon gobelet des yeux, sans le lâcher. Quand tout s'arrête, on le touche !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'étoile se cache",
+     "Les gobelets bougent",
+     "Je suis des yeux",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Ce jeu m'apprend à garder toute mon attention, même quand ça va vite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attention",
+     "patience",
+     "mémoire"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je ne la quitte pas des yeux !",
+  "titre": "La boîte à cachette",
+  "texte": "Suis le bon gobelet jusqu'au bout.",
+  "kit": "gobelet",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Des yeux de lynx, Lucía !"
+ },
+ "carte": 460,
+ "pays": "mk",
+ "relu": true,
+ "date": "2027-01-27"
+}

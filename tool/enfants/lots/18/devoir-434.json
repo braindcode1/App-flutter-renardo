@@ -1,0 +1,141 @@
+{
+ "id": "devoir-434",
+ "serie": "devoir",
+ "lecon": 434,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Résumer un texte",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Résumer un texte",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Résumer un texte.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 434,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Résumer, c'est dire l'essentiel d'un texte en beaucoup moins de mots. Commence par lire le texte deux fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 434
+   }
+  },
+  {
+   "texte": "Demande-toi : qui ? que veut-il ? quel est le problème ? comment cela finit-il ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "problème",
+     "finit"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, trie. Garde les événements qui font avancer l'histoire. Enlève les détails, les descriptions, les exemples et les dialogues.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trie",
+     "détails"
+    ]
+   }
+  },
+  {
+   "texte": "Puis écris avec tes mots, sans recopier de phrases. Garde l'ordre du texte et relie tes phrases : d'abord, mais, alors, finalement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avec tes mots",
+     "ordre"
+    ]
+   }
+  },
+  {
+   "texte": "On utilise souvent le présent et la troisième personne. Ne donne pas ton avis : « J'ai adoré » n'a pas sa place dans un résumé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "présent",
+     "troisième personne",
+     "avis"
+    ]
+   }
+  },
+  {
+   "texte": "Pour vérifier, demande-toi si quelqu'un qui n'a pas lu le texte comprendrait.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pas lu",
+    "src": 434,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Au dos d'un livre, le texte n'est pas un vrai résumé : il ne raconte pas la fin, pour donner envie de lire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 434,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Résumer",
+     "essentiel",
+     "deux fois",
+     "problème",
+     "finit",
+     "trie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 434,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-09"
+}

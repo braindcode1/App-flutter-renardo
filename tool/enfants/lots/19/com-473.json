@@ -1,0 +1,75 @@
+{
+ "id": "com-473",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 451,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Trois fois plus, trois fois moins",
+ "badge": "Jade présente son cours",
+ "accroche": "Trois fois plus ou trois de plus : c'est pareil ?",
+ "pages": [
+  {
+   "texte": "Ma petite tour a 6 cubes. La grande en a trois fois plus. Combien ? On empile 3 petites tours !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Trois fois 6, ça fait 18 cubes. Mais « 3 de plus », ça fait seulement 9 !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "3 fois plus",
+     "lignes": [
+      "3 × 6 = 18"
+     ]
+    },
+    "droite": {
+     "titre": "3 de plus",
+     "lignes": [
+      "6 + 3 = 9"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À l'envers, la petite tour a trois fois moins de cubes que la grande : on divise par 3.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "18 ÷ 3 = 6"
+    ]
+   }
+  },
+  {
+   "texte": "Un piège ! Lila a 24 images, trois fois plus que Tom. Alors Tom en a trois fois moins : 8.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 3 = 8",
+     "Lila : 24",
+     "Tom : 8"
+    ]
+   }
+  },
+  {
+   "texte": "Deux fois plus, c'est le double. Et trois fois plus ? C'est le triple !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le double",
+     "le triple"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé trois fois bravo, Jade !"
+ },
+ "carte": 451,
+ "pays": "cf",
+ "relu": true,
+ "date": "2028-04-17"
+}

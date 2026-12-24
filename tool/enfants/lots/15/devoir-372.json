@@ -1,0 +1,158 @@
+{
+ "id": "devoir-372",
+ "serie": "devoir",
+ "lecon": 372,
+ "matiere": "securite",
+ "eleve": "fatou",
+ "titre": "Les dangers de la cuisine",
+ "badge": "Mon devoir : La sécurité",
+ "accroche": "Les dangers de la cuisine",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les dangers de la cuisine.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 372,
+    "legende": "La sécurité"
+   }
+  },
+  {
+   "texte": "La cuisine est un endroit génial, mais certaines choses sont très chaudes : les plaques, la porte du four, la bouilloire, l'eau qui bout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 372
+   }
+  },
+  {
+   "texte": "Une plaque peut rester chaude même éteinte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "même éteinte",
+    "src": 372,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le bon réflexe : tourner la queue des casseroles vers l'intérieur, pour que personne ne l'accroche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 372,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le couteau, le four et le feu, c'est toujours avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "toujours avec un adulte",
+    "src": 372,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour sortir un plat du four, l'adulte met des maniques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maniques",
+    "src": 372,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Si tu te brûles un peu, préviens tout de suite un adulte et passe la peau sous l'eau fraîche du robinet pendant plusieurs minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "eau fraîche",
+    "src": 372,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On ne met jamais de beurre ni de glaçon sur une brûlure.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 372,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au niveau de la mer, l'eau bout à 100 degrés : c'est bien plus chaud qu'un bain, qui est autour de 37 degrés.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 372,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "très chaudes",
+     "même éteinte",
+     "toujours avec un adulte",
+     "maniques",
+     "eau fraîche"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 372,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-07"
+}

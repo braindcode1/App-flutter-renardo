@@ -1,0 +1,81 @@
+{
+ "id": "com-004",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 524,
+ "matiere": "geographie",
+ "eleve": "jade",
+ "titre": "Riches et pauvres : les inégalités dans le monde",
+ "badge": "Jade présente son cours",
+ "accroche": "Pourquoi certains ont beaucoup, et d'autres si peu ?",
+ "pages": [
+  {
+   "texte": "Une inégalité, c'est quand certaines personnes ont beaucoup plus que d'autres.",
+   "dessin": {
+    "type": "mot",
+    "mot": "inégalité"
+   }
+  },
+  {
+   "texte": "Il y en a entre les pays, mais aussi dans un même pays, et même dans une même ville !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Entre les pays",
+     "Dans un même pays",
+     "Dans une même ville"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Être pauvre n'est pas une faute. Cela peut venir d'une maladie, d'une sécheresse ou du manque de travail.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "maladie",
+     "sécheresse",
+     "manque de travail"
+    ]
+   }
+  },
+  {
+   "texte": "Bonne nouvelle : l'extrême pauvreté a beaucoup reculé en trente ans.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Il y a 30 ans",
+     "lignes": [
+      "environ 4 sur 10"
+     ]
+    },
+    "droite": {
+     "titre": "En 2024",
+     "lignes": [
+      "1 personne sur 10"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Des États et des associations construisent des écoles et soignent. Et nous, on en parle avec respect.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Construire des écoles",
+     "Soigner",
+     "Créer du travail"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un sujet important, bien dit, Jade !"
+ },
+ "carte": 524,
+ "pays": "ae",
+ "relu": true,
+ "date": "2027-01-04"
+}

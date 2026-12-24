@@ -1,0 +1,64 @@
+{
+ "id": "com-168",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 512,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Azerbaïdjan",
+ "badge": "Je découvre le monde",
+ "accroche": "Une colline où le feu brûle ?",
+ "pages": [
+  {
+   "texte": "Au pays du feu, du gaz brûle sur une colline ! Ce pays, c'est l'Azerbaïdjan.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le pays du feu"
+    ]
+   }
+  },
+  {
+   "texte": "Il se trouve en Asie. Parmi ses voisins, il y a la Géorgie, l'Iran et la Turquie.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-az.webp",
+    "legende": "Azerbaïdjan"
+   }
+  },
+  {
+   "texte": "Je découvre Bakou, sa capitale. Ici, on parle azéri.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-az.webp",
+    "legende": "Bakou"
+   }
+  },
+  {
+   "texte": "Au dîner, on m'apporte du plov : c'est un riz au safran. Je le paie en manats !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : le plov",
+     "Langue : l'azéri",
+     "Monnaie : le manat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il me reste à grimper au Bazardüzü, à 3 586 mètres. Prêts pour l'aventure ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à grimper à 3 586 mètres ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un voyage tout feu tout flamme !"
+ },
+ "carte": 512,
+ "pays": "az",
+ "relu": true,
+ "date": "2027-06-17"
+}

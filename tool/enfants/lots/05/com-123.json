@@ -1,0 +1,70 @@
+{
+ "id": "com-123",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 319,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les étoiles et les constellations",
+ "badge": "Lina présente son cours",
+ "accroche": "Une casserole dans le ciel ?",
+ "pages": [
+  {
+   "texte": "La nuit, sept étoiles brillantes dessinent une casserole. Elles font partie de la Grande Ourse !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une constellation, c'est un dessin qu'on imagine en reliant des étoiles.",
+   "dessin": {
+    "type": "mot",
+    "mot": "constellation"
+   }
+  },
+  {
+   "texte": "Une étoile, c'est une énorme boule de gaz très chaude. Elle paraît petite, car elle est très loin !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "un petit point"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "une énorme boule",
+      "de gaz très chaude"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et le jour ? Elles sont toujours là ! Mais la lumière du Soleil est trop forte pour qu'on les voie.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où sont les étoiles le jour ?"
+   }
+  },
+  {
+   "texte": "Il y a un piège : « l'étoile du Berger » n'est pas une étoile. C'est la planète Vénus !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "étoile du Berger",
+     "planète Vénus"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Des étoiles plein les yeux, Lina !"
+ },
+ "carte": 319,
+ "pays": "co",
+ "relu": true,
+ "date": "2027-05-03"
+}

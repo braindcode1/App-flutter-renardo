@@ -1,0 +1,68 @@
+{
+ "id": "com-289",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 553,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les engrenages en carton",
+ "badge": "Mon jeu préféré",
+ "accroche": "Pourquoi ces deux roues tournent-elles à l'envers ?",
+ "pages": [
+  {
+   "texte": "Quand deux roues dentées se touchent, elles tournent en sens contraire. Et c'est tout le secret de ce jeu !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Roue 1",
+     "lignes": [
+      "tourne à droite"
+     ]
+    },
+    "droite": {
+     "titre": "Roue 2",
+     "lignes": [
+      "tourne à gauche"
+     ]
+    },
+    "signe": "↔"
+   }
+  },
+  {
+   "texte": "Je place des roues entre la manivelle et la roue bleue. Elle doit tourner dans le sens de la flèche verte !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La manivelle",
+     "Je place les roues",
+     "La roue bleue tourne"
+    ]
+   }
+  },
+  {
+   "texte": "Et avec des tailles différentes ? Quand la petite roue de 10 dents fait 2 tours, la grande de 20 dents en fait 1 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 dents × 2 tours = 20",
+     "20 dents × 1 tour = 20"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je place les roues dentées !",
+  "titre": "Les engrenages en carton",
+  "texte": "La roue bleue doit suivre la flèche verte",
+  "kit": "engrenages",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ça tourne à merveille, Samuel !"
+ },
+ "carte": 553,
+ "pays": "ss",
+ "relu": true,
+ "date": "2027-10-16"
+}

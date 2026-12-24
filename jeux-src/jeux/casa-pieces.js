@@ -272,7 +272,7 @@ export default {
     hud.question(LISTE);
     hud.temps(0);
     hud.score(0);
-    api.dire(`Mi casa ! Renardeau emménage. ${IDEE} La cuisine, c'est la cocina. La chambre, el dormitorio. Le salon, el salón. La salle à manger, el comedor.`);
+    api.dire(`Mi casa ! Riko emménage. ${IDEE} La cuisine, c'est la cocina. La chambre, el dormitorio. Le salon, el salón. La salle à manger, el comedor.`);
     exposer();
     api.apres(9, nouvelle);
 

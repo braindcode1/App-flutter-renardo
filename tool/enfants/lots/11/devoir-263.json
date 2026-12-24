@@ -1,0 +1,160 @@
+{
+ "id": "devoir-263",
+ "serie": "devoir",
+ "lecon": 263,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Le paysage",
+ "badge": "Mon devoir : L'art",
+ "accroche": "Le paysage",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le paysage.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 263,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "Un paysage est une œuvre qui représente un lieu : une forêt, une montagne, une plage ou une ville.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 263
+   }
+  },
+  {
+   "texte": "Quand le peintre représente la mer, on parle d'une marine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "marine",
+    "src": 263,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce qui est proche est au premier plan : il paraît grand et détaillé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "premier plan",
+    "src": 263,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ce qui est loin est à l'arrière-plan : il paraît petit et plus pâle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "arrière-plan",
+    "src": 263,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La ligne d'horizon sépare le ciel de la terre ou de la mer. Si elle est placée bas, le ciel prend beaucoup de place.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ligne d'horizon",
+    "src": 263,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, les peintres travaillaient surtout dans leur atelier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 263,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Puis certains sont sortis peindre en plein air, devant la nature, pour saisir la lumière du moment.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "en plein air",
+    "src": 263,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « paysage » vient du mot « pays ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 263,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "paysage",
+     "marine",
+     "premier plan",
+     "arrière-plan",
+     "ligne d'horizon",
+     "en plein air"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 263,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-20"
+}

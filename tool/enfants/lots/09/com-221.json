@@ -1,0 +1,75 @@
+{
+ "id": "com-221",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 598,
+ "matiere": "musique",
+ "eleve": "priya",
+ "titre": "Vite ou lentement : le tempo",
+ "badge": "Priya présente son cours",
+ "accroche": "Pourquoi une berceuse nous endort-elle ?",
+ "pages": [
+  {
+   "texte": "Une berceuse a un tempo lent, alors on s'endort. Une musique de course a un tempo rapide, alors on bouge !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Berceuse",
+     "lignes": [
+      "tempo lent"
+     ]
+    },
+    "droite": {
+     "titre": "Course",
+     "lignes": [
+      "tempo rapide"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le tempo, c'est la vitesse de la musique. Les musiciens le disent en italien : adagio, lentement ; allegro, vif et rapide.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Adagio",
+     "lignes": [
+      "lentement"
+     ]
+    },
+    "droite": {
+     "titre": "Allegro",
+     "lignes": [
+      "vif et rapide"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Attention au piège : rapide ne veut pas dire fort ! Une souris qui trottine est rapide, mais toute douce.",
+   "dessin": {
+    "type": "mot",
+    "mot": "rapide ≠ fort"
+   }
+  },
+  {
+   "texte": "Le tempo se mesure en battements par minute. À 60, il y a un battement par seconde. On essaie en tapant des mains ?",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "60 battements en 1 minute",
+     "1 battement par seconde"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Pile dans le tempo, Priya !"
+ },
+ "carte": 598,
+ "pays": "lc",
+ "relu": true,
+ "date": "2027-08-09"
+}

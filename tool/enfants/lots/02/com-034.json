@@ -1,0 +1,67 @@
+{
+ "id": "com-034",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 585,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Le chemin du robot",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le robot fait tout ce que tu écris… même les erreurs ?",
+ "pages": [
+  {
+   "texte": "Riko doit rejoindre l'étoile, mais des champignons sont sur le chemin. À moi de le guider !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel chemin jusqu'à l'étoile ?"
+   }
+  },
+  {
+   "texte": "Je choisis mes flèches dans l'ordre, puis j'appuie sur le bouton vert. Riko fait exactement ce que j'ai écrit.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je réfléchis",
+     "Je pose les flèches",
+     "Bouton vert",
+     "Riko avance"
+    ]
+   }
+  },
+  {
+   "texte": "S'il se trompe, c'est mon programme qui a une erreur : on appelle ça un bug.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "instruction",
+     "programme",
+     "bug"
+    ]
+   }
+  },
+  {
+   "texte": "Petit défi : j'avance de 3 cases, puis je recule de 1. Combien de cases en avant ?",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 - 1 = 2 cases"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je programme Riko !",
+  "titre": "Le chemin du robot",
+  "texte": "Des flèches, un bouton vert, et une étoile !",
+  "kit": "robot",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Programme réussi, Samuel !"
+ },
+ "carte": 585,
+ "pays": "ar",
+ "relu": true,
+ "date": "2027-02-03"
+}

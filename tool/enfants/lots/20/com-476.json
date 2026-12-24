@@ -1,0 +1,64 @@
+{
+ "id": "com-476",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 99,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Tadjikistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Un sommet à plus de 7 000 m : le Tadjikistan !",
+ "pages": [
+  {
+   "texte": "Accrochez vos chaussures de marche ! Le Tadjikistan est en Asie, et l'un de ses voisins est la Chine.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-tj.webp",
+    "legende": "Tadjikistan"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le pic Ismail Samani, atteint 7 495 m. Prévoyez un bon manteau !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pic Ismail Samani",
+     "7 495 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans la capitale, Douchanbé, on parle tadjik et on paie en somonis.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-tj.webp",
+    "legende": "Douchanbé"
+   }
+  },
+  {
+   "texte": "Ses broderies, les suzani, sont célèbres. Et on y mange le qurutob, du pain au yaourt !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les suzani",
+     "le qurutob"
+    ]
+   }
+  },
+  {
+   "texte": "Ce pays n'a pas de mer, mais il a des montagnes. Vous préférez la plage ou les sommets ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Plage ou sommets ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Adam, tu nous emmènes très haut !"
+ },
+ "carte": 99,
+ "pays": "tj",
+ "relu": true,
+ "date": "2028-04-20"
+}

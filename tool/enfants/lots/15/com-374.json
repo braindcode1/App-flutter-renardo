@@ -1,0 +1,64 @@
+{
+ "id": "com-374",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 244,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "La Marseillaise et le 14 Juillet",
+ "badge": "Fatou présente son cours",
+ "accroche": "La Marseillaise n'est pas née à Marseille !",
+ "pages": [
+  {
+   "texte": "La Marseillaise est l'hymne de la France. Pourtant, elle a été écrite à Strasbourg, en 1792 !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Strasbourg, 1792"
+   }
+  },
+  {
+   "texte": "Son auteur est Rouget de Lisle. Des soldats venus de Marseille l'ont chantée à Paris, d'où son nom.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "écrite à Strasbourg",
+     "chantée par des soldats",
+     "entendue à Paris"
+    ]
+   }
+  },
+  {
+   "texte": "Et le 14 juillet ? Il rappelle la prise de la Bastille, en 1789. C'est la fête nationale depuis 1880.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1789",
+      "texte": "prise de la Bastille"
+     },
+     {
+      "date": "1792",
+      "texte": "La Marseillaise"
+     },
+     {
+      "date": "1880",
+      "texte": "fête nationale"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Ce jour-là, il y a un défilé, des bals et des feux d'artifice. Vous préférez quoi, vous ?",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Vive cet exposé, Fatou !"
+ },
+ "carte": 244,
+ "pays": "ru",
+ "relu": true,
+ "date": "2028-01-09"
+}

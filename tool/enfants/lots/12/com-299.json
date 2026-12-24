@@ -1,0 +1,66 @@
+{
+ "id": "com-299",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 28,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "L'IA ne remplace pas les gens",
+ "badge": "Zoé présente son cours",
+ "accroche": "Une IA peut-elle me consoler ?",
+ "pages": [
+  {
+   "texte": "Une IA peut répondre à des questions et proposer des idées. Mais est-ce qu'elle peut me consoler ? Non !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une IA peut-elle me consoler ?"
+   }
+  },
+  {
+   "texte": "Elle ne me connaît pas vraiment et elle ne s'inquiète pas pour moi. Les gens qui m'aiment, si !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une IA",
+     "lignes": [
+      "répond",
+      "propose des idées"
+     ]
+    },
+    "droite": {
+     "titre": "Mes proches",
+     "lignes": [
+      "me connaissent",
+      "me consolent"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Quand je suis triste ou que quelque chose me gêne, je parle à une vraie personne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mes parents",
+     "mes amis",
+     "ma famille",
+     "la maîtresse, le maître"
+    ]
+   }
+  },
+  {
+   "texte": "Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux. À qui allez-vous raconter la vôtre ce soir ?",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé plein de cœur, Zoé !"
+ },
+ "carte": 28,
+ "pays": "bs",
+ "relu": true,
+ "date": "2027-10-26"
+}

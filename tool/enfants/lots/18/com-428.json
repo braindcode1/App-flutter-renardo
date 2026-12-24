@@ -1,0 +1,73 @@
+{
+ "id": "com-428",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 430,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Les récits des origines",
+ "badge": "Léo présente son cours",
+ "accroche": "Des humains faits de maïs ? Quelle histoire !",
+ "pages": [
+  {
+   "texte": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples ont leurs récits.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Chez les Grecs, il y a d'abord Chaos, un grand vide. Puis apparaît Gaïa, la Terre !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Chaos, un grand vide",
+     "Gaïa, la Terre"
+    ]
+   }
+  },
+  {
+   "texte": "Dans la Bible, Dieu crée le monde en six jours. Chez les Mayas, les humains sont faits de maïs !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La Genèse",
+     "lignes": [
+      "le monde en six jours"
+     ]
+    },
+    "droite": {
+     "titre": "Le Popol Vuh",
+     "lignes": [
+      "des humains de maïs"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Leur point commun ? Au début, tout est vide ou mélangé, puis le monde s'organise.",
+   "dessin": {
+    "type": "mot",
+    "mot": "origines"
+   }
+  },
+  {
+   "texte": "Ce ne sont pas des explications scientifiques. Certains sont sacrés : on les lit tous avec respect.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "écouter",
+     "comparer",
+     "respecter"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Léo, on t'écouterait des heures !"
+ },
+ "carte": 430,
+ "pays": "ve",
+ "relu": true,
+ "date": "2028-03-03"
+}

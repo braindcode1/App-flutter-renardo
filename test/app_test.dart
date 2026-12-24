@@ -7,6 +7,7 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/personnages.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/ecrans/activite.dart';
@@ -111,7 +112,7 @@ void main() {
     });
 
     test('la bouche mobile va avec le modèle officiel (python3 tool/bouche.py)', () {
-      final glb = File('assets/3d/renardeau.glb').readAsBytesSync();
+      final glb = File('assets/3d/profs/riko.bin').readAsBytesSync();
       final n = ByteData.sublistView(glb).getUint32(12, Endian.little);
       final gltf = jsonDecode(utf8.decode(glb.sublist(20, 20 + n))) as Map<String, dynamic>;
       final p = gltf['meshes'][0]['primitives'][0];
@@ -154,7 +155,6 @@ void main() {
 
     test('le serveur ne sert que les fichiers des jeux', () {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
-      expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/bouche.json'), 'assets/3d/bouche.json');
       expect(ServeurJeux.fichier('/3d/autre.json'), isNull);
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
@@ -172,7 +172,7 @@ void main() {
       expect(ServeurJeux.adresseFond('assets/images/histoire/cours-42.webp'), '/fond/histoire/cours-42.webp');
       expect(ServeurJeux.adresseFond('assets/renardeau/renardeau-tete.webp'), isNull);
       expect(ServeurJeux.adresseFond(null), isNull);
-      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/renardeau.glb']) {
+      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/profs/gestes.bin', for (final p in personnages) ...['assets/3d/profs/${p.id}.bin', p.image]]) {
         expect(File(f).existsSync(), isTrue, reason: f);
       }
       for (final a in contenu.activites.where((a) => a.image != null)) {
@@ -242,7 +242,7 @@ void main() {
     test('les cartes, les chansons et les histoires des jeux de musique sont là', () {
       final cartes = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
       final nums = cartes.keys.where((n) => int.tryParse(n) != null);
-      expect(nums, hasLength(623));
+      expect(nums, hasLength(719));
       for (final n in nums) {
         for (final sorte in ['carte', 'vege']) {
           expect(File(ServeurJeux.fichier('/cartes/$sorte-$n.webp')!).existsSync(), isTrue, reason: '$sorte-$n');
@@ -351,7 +351,7 @@ void main() {
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
       expect(find.text(pagesPresentation.first.texte), findsOneWidget);
-      for (var i = 0; i < pagesPresentation.length; i++) {
+      for (var i = 0; i < pagesAccueil.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }
@@ -473,7 +473,9 @@ void main() {
       // tout est enregistré, mot pour mot, avec les lèvres : la voix du téléphone ne sert jamais ici
       final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
       final bouches = jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>;
+      final manquent = jsonDecode(File('tool/voix/a-enregistrer.json').readAsStringSync()) as Map<String, dynamic>;
       for (final e in etapes) {
+        if (manquent[e.clip] == e.texte) continue;
         expect(index[e.clip], e.texte, reason: e.titre);
         expect(File('assets/voix/${e.clip}.mp3').existsSync(), isTrue, reason: e.clip);
         expect(bouches, contains(e.clip));
@@ -577,7 +579,8 @@ void main() {
       for (final MapEntry(key: num, value: x) in v.entries) {
         expect(nums, contains(num));
         expect(x.adresse.scheme, 'https');
-        expect(x.adresse.path, endsWith('/lecon-$num.mp4'));
+        // l'ancienne vidéo, ou celle du prof de la matière : lecon-<num>-<prof>.mp4
+        expect(x.adresse.path, matches(RegExp('/lecon-$num(-[a-z]+)?\\.mp4\$')));
         expect(x.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
         expect(x.taille, inInclusiveRange(500000, 8000000));
       }

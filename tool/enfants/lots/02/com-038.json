@@ -1,0 +1,92 @@
+{
+ "id": "com-038",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 379,
+ "matiere": "argent",
+ "eleve": "tom",
+ "titre": "Comparer des prix",
+ "badge": "Tom présente son cours",
+ "accroche": "4 pommes : 2 € ou 3 € ? Trouve la bonne affaire !",
+ "pages": [
+  {
+   "texte": "Dans un euro, il y a 100 centimes. Pour comparer deux prix, je regarde d'abord les euros.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 € = 100 centimes"
+    ]
+   }
+  },
+  {
+   "texte": "3 € 20, c'est plus cher que 2 € 90, car 3 euros, c'est plus que 2 euros.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "3 € 20 c",
+     "lignes": [
+      "3 euros"
+     ]
+    },
+    "droite": {
+     "titre": "2 € 90 c",
+     "lignes": [
+      "2 euros"
+     ]
+    },
+    "signe": ">"
+   }
+  },
+  {
+   "texte": "Attention à la quantité ! Le hérisson vend 2 pommes pour 1 €. Le blaireau en vend 4 pour 3 €.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Hérisson",
+     "lignes": [
+      "2 pommes",
+      "1 €"
+     ]
+    },
+    "droite": {
+     "titre": "Blaireau",
+     "lignes": [
+      "4 pommes",
+      "3 €"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec deux sachets du hérisson, j'ai 4 pommes pour 2 €. C'est lui le moins cher !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 + 2 = 4 pommes",
+     "1 € + 1 € = 2 €",
+     "2 € < 3 €"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe huit pièces en euros, de 1 centime à 2 euros. Vous les connaissez toutes ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1, 2, 5 centimes",
+     "10, 20, 50 centimes",
+     "1 €",
+     "2 €"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as le sens des affaires, Tom !"
+ },
+ "carte": 379,
+ "pays": "ve",
+ "relu": true,
+ "date": "2027-02-07"
+}

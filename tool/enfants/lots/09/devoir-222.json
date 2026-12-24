@@ -1,0 +1,140 @@
+{
+ "id": "devoir-222",
+ "serie": "devoir",
+ "lecon": 222,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "Mélanger : homogène ou hétérogène ?",
+ "badge": "Mon devoir : La matière",
+ "accroche": "Mélanger : homogène ou hétérogène ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mélanger : homogène ou hétérogène ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 222,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "Un mélange, c'est plusieurs choses mises ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 222
+   }
+  },
+  {
+   "texte": "Quand on ne voit qu'une seule chose à l'œil nu, le mélange est homogène : l'eau avec du sirop, par exemple, a partout la même couleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mélange",
+     "homogène"
+    ]
+   }
+  },
+  {
+   "texte": "Quand on voit au moins deux parties différentes, le mélange est hétérogène : l'eau et le sable, l'eau et l'huile, ou du riz avec des lentilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mélange",
+     "hétérogène"
+    ]
+   }
+  },
+  {
+   "texte": "Le hérisson met des cailloux dans l'eau : il voit les cailloux au fond, c'est hétérogène.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "hétérogène",
+    "src": 222,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le blaireau verse du sirop de menthe dans l'eau et remue : tout devient vert, c'est homogène.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "homogène",
+    "src": 222,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour décider, observe bien : combien de parties différentes vois-tu ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 222,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'air que tu respires est un mélange : il contient surtout de l'azote et de l'oxygène, deux gaz invisibles.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 222,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mélange",
+     "homogène",
+     "hétérogène"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 222,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-10"
+}

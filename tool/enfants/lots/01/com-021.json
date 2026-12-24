@@ -1,0 +1,70 @@
+{
+ "id": "com-021",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 616,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Guatemala",
+ "badge": "Je découvre le monde",
+ "accroche": "Dans quel pays paie-t-on avec des quetzals ?",
+ "pages": [
+  {
+   "texte": "Direction l'Amérique centrale ! Le Guatemala et sa capitale portent le même nom.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gt.webp",
+    "legende": "Guatemala"
+   }
+  },
+  {
+   "texte": "On y parle espagnol, mais aussi des langues mayas. Et on paie avec des quetzals !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gt.webp",
+    "legende": "Guatemala, la capitale"
+   }
+  },
+  {
+   "texte": "Fermez les yeux et imaginez : les tissages mayas ont mille couleurs !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tissages",
+     "mayas",
+     "mille couleurs"
+    ]
+   }
+  },
+  {
+   "texte": "À table, je goûte le pepián, un ragoût épicé. Ça réchauffe !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pepián",
+     "Un ragoût",
+     "Bien épicé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il en faut des forces pour grimper au Tajumulco : 4 212 mètres ! Qui vient avec moi ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je mange",
+     "Je grimpe",
+     "4 212 mètres !"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel voyage coloré, Kenji !"
+ },
+ "carte": 616,
+ "pays": "gt",
+ "relu": true,
+ "date": "2027-01-21"
+}

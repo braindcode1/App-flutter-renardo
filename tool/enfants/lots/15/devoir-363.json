@@ -1,0 +1,133 @@
+{
+ "id": "devoir-363",
+ "serie": "devoir",
+ "lecon": 363,
+ "matiere": "apprendre",
+ "eleve": "ibrahim",
+ "titre": "J'organise ma semaine",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "J'organise ma semaine",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Ibrahim.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'organise ma semaine.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 363,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Un planning est un tableau avec les jours de la semaine. J'y note mes devoirs, mes activités et les dates importantes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 363
+   }
+  },
+  {
+   "texte": "Si je dois apprendre une poésie pour vendredi, je ne fais pas tout jeudi soir : je découpe le travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "découpe",
+    "src": 363,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Lundi, je lis la poésie ; mardi, j'apprends la première strophe ; mercredi, la deuxième ; jeudi, je récite tout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 363,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On appelle ça anticiper : prévoir à l'avance. Je garde aussi du temps pour jouer et me reposer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "anticiper",
+    "src": 363,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Chaque jour, je coche ce qui est fait : c'est motivant de voir la liste avancer !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "coche",
+    "src": 363,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « semaine » vient du latin septimana, qui veut dire « suite de sept » : une semaine compte sept jours.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 363,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "planning",
+     "devoirs",
+     "découpe",
+     "anticiper",
+     "coche"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 363,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-29"
+}

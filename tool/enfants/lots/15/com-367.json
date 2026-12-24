@@ -1,0 +1,63 @@
+{
+ "id": "com-367",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 208,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le trajet des aliments : la digestion",
+ "badge": "Sofia présente son cours",
+ "accroche": "Peut-on avaler la tête en bas ?",
+ "pages": [
+  {
+   "texte": "Quand je mange, tout commence dans la bouche : les dents broient et la salive mouille.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ensuite, ça descend par l'œsophage jusqu'à l'estomac, qui malaxe tout comme un pétrin !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "la bouche",
+     "l'œsophage",
+     "l'estomac",
+     "l'intestin grêle"
+    ]
+   }
+  },
+  {
+   "texte": "Dans l'intestin grêle, les nutriments passent dans le sang. Il les apporte aux muscles, au cerveau, aux os.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "muscles",
+     "cerveau",
+     "os"
+    ]
+   }
+  },
+  {
+   "texte": "Ce qui ne sert pas va dans le gros intestin, puis sort : ce sont les selles.",
+   "dessin": {
+    "type": "mot",
+    "mot": "gros intestin"
+   }
+  },
+  {
+   "texte": "Et la tête en bas ? Ça marche ! Les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
+   "dessin": {
+    "type": "question",
+    "texte": "Avaler la tête en bas ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "J'ai tout digéré, merci Sofia !"
+ },
+ "carte": 208,
+ "pays": "mv",
+ "relu": true,
+ "date": "2028-01-02"
+}

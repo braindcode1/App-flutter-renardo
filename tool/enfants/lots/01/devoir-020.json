@@ -1,0 +1,106 @@
+{
+ "id": "devoir-020",
+ "serie": "devoir",
+ "lecon": 20,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Ma bande dessinée",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Ma bande dessinée",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Ma bande dessinée.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 20,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une BD raconte une histoire en cases. Chaque case montre un moment : le début, l'action, le problème, la fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 20
+   }
+  },
+  {
+   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 20,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, tu dessines toi-même tes personnages : ce sont tes dessins qui rendent ta BD unique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 20,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans une BD, les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 20,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cases",
+     "le début",
+     "l'action",
+     "le problème",
+     "la fin"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 20,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-20"
+}

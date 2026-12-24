@@ -1,0 +1,157 @@
+{
+ "id": "devoir-481",
+ "serie": "devoir",
+ "lecon": 481,
+ "matiere": "anglais",
+ "eleve": "rayan",
+ "titre": "London, New York, Sydney",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "London, New York, Sydney",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : London, New York, Sydney.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 481,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "London (Londres) est la capitale du Royaume-Uni, en Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 481
+   }
+  },
+  {
+   "texte": "There is a big river, the Thames. (il y a un grand fleuve, la Tamise). On y voit Big Ben et Tower Bridge.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Big Ben",
+     "Tower Bridge",
+     "There is"
+    ]
+   }
+  },
+  {
+   "texte": "New York est la plus grande ville des États-Unis, mais pas la capitale : c'est Washington.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "New York",
+     "États-Unis",
+     "Washington"
+    ]
+   }
+  },
+  {
+   "texte": "There are many skyscrapers. (il y a beaucoup de gratte-ciel). La Statue of Liberty se dresse sur une île.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "There are many skyscrapers",
+     "Statue of Liberty",
+     "There are"
+    ]
+   }
+  },
+  {
+   "texte": "Sydney est la plus grande ville d'Australie, mais la capitale est Canberra.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sydney",
+     "Australie",
+     "Canberra"
+    ]
+   }
+  },
+  {
+   "texte": "There is a famous opera house. (il y a un opéra célèbre), avec un toit qui ressemble à des voiles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "There is",
+    "src": 481,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Retiens : There is pour une seule chose, There are pour plusieurs. Pour situer : Sydney is in Australia.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sydney",
+     "There is",
+     "There are",
+     "Sydney is in Australia"
+    ]
+   }
+  },
+  {
+   "texte": "La statue de la Liberté a été offerte par la France aux États-Unis. Elle a été inaugurée à New York en 1886.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 481,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "London",
+     "Big Ben",
+     "Tower Bridge",
+     "New York",
+     "États-Unis",
+     "Washington"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 481,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-25"
+}

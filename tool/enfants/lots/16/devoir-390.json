@@ -1,0 +1,142 @@
+{
+ "id": "devoir-390",
+ "serie": "devoir",
+ "lecon": 390,
+ "matiere": "cuisine",
+ "eleve": "priya",
+ "titre": "Je me lave les mains",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Je me lave les mains",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je me lave les mains.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 390,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Sur nos mains vivent des microbes, trop petits pour être vus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 390
+   }
+  },
+  {
+   "texte": "La plupart sont sans danger, mais certains peuvent nous rendre malades.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 390,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On se lave les mains avant de manger et de cuisiner, et après être allé aux toilettes, avoir joué dehors, s'être mouché ou avoir caressé un animal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avant",
+     "après"
+    ]
+   }
+  },
+  {
+   "texte": "Voici comment faire : mouille tes mains, prends du savon, puis frotte pendant environ 30 secondes : les paumes, le dessus des mains, entre les doigts, les ongles et les poignets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "savon",
+     "30 secondes",
+     "entre les doigts"
+    ]
+   }
+  },
+  {
+   "texte": "Rince bien sous l'eau, puis sèche tes mains avec une serviette propre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sèche",
+    "src": 390,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "L'eau seule ne suffit pas : c'est le savon qui aide à décoller la saleté et les microbes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "microbes",
+     "savon"
+    ]
+   }
+  },
+  {
+   "texte": "Les microbes sont si petits qu'il faut un microscope pour les voir.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 390,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "microbes",
+     "avant",
+     "après",
+     "savon",
+     "30 secondes",
+     "entre les doigts"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 390,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-25"
+}

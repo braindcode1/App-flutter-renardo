@@ -1,0 +1,68 @@
+{
+ "id": "com-109",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 355,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "Échec et mat",
+ "badge": "Chloé présente son cours",
+ "accroche": "Le roi est en danger ! Comment le sauver ?",
+ "pages": [
+  {
+   "texte": "Aux échecs, quand une pièce menace le roi, il est en échec. Il faut le sauver tout de suite !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "J'ai trois solutions : bouger le roi, prendre l'attaquant ou, parfois, mettre une pièce entre les deux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Déplacer le roi",
+     "Prendre la pièce qui attaque",
+     "Placer une pièce entre les deux"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Rien ne marche ? Alors, c'est échec et mat : la partie est finie !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Échec",
+     "lignes": [
+      "Je peux encore",
+      "sauver mon roi"
+     ]
+    },
+    "droite": {
+     "titre": "Échec et mat",
+     "lignes": [
+      "La partie est finie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le savez-vous ? Ces mots viennent du persan « shah mat », et « shah » veut dire « roi ».",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "shah",
+     "roi"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Échec et mat, Chloé ! Bravo !"
+ },
+ "carte": 355,
+ "pays": "pt",
+ "relu": true,
+ "date": "2027-04-19"
+}

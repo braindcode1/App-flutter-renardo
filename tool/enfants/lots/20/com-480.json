@@ -1,0 +1,71 @@
+{
+ "id": "com-480",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 316,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "L'Union européenne",
+ "badge": "Lucía présente son cours",
+ "accroche": "Pourquoi y a-t-il 12 étoiles sur ce drapeau ?",
+ "pages": [
+  {
+   "texte": "Un drapeau bleu, 12 étoiles dorées en cercle : c'est celui de l'Union européenne !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais il n'y a pas une étoile par pays ! L'Union compte 27 pays. Le 12 est un symbole d'unité.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Les étoiles",
+     "lignes": [
+      "12"
+     ]
+    },
+    "droite": {
+     "titre": "Les pays",
+     "lignes": [
+      "27"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ces pays coopèrent pour vivre en paix et pour commercer plus facilement.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la paix"
+   }
+  },
+  {
+   "texte": "Beaucoup utilisent l'euro. Et souvent, on passe d'un pays à l'autre sans contrôle à la frontière !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une monnaie : l'euro",
+     "souvent sans contrôle",
+     "un Parlement élu"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La Suisse et la Norvège, elles, n'en font pas partie. Qui peut me citer un pays de l'Union ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui peut citer un pays de l'Union ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Douze étoiles pour toi, Lucía !"
+ },
+ "carte": 316,
+ "pays": "ro",
+ "relu": true,
+ "date": "2028-04-24"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "com-076",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 47,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La frise de la Révolution",
+ "badge": "Mon jeu préféré",
+ "accroche": "Que s'est-il passé le 14 juillet 1789 ?",
+ "pages": [
+  {
+   "texte": "Nous sommes en 1789. Des feuilles d'un cahier racontent les plaintes des gens. Mais sont-elles vraies ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Vraie plainte de 1789 ?"
+   }
+  },
+  {
+   "texte": "Je lis chaque feuille et je décide : vraie plainte ou pas. Après, je remets les évènements en ordre !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "Vrai ou faux ?",
+     "Je remets en ordre"
+    ]
+   }
+  },
+  {
+   "texte": "En mai, les États généraux. Le 14 juillet, la prise de la Bastille. Le 4 août, la fin des privilèges !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "mai 1789",
+      "texte": "Les États généraux"
+     },
+     {
+      "date": "14 juillet",
+      "texte": "La prise de la Bastille"
+     },
+     {
+      "date": "4 août",
+      "texte": "La fin des privilèges"
+     },
+     {
+      "date": "26 août",
+      "texte": "Les droits de l'homme"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et la République ? Elle arrive plus tard, en septembre 1792. Vous le saviez ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "septembre 1792"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Retour en 1789 !",
+  "titre": "La frise de la Révolution",
+  "texte": "Lis le cahier et remets 1789 en ordre.",
+  "kit": "doleances",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Révolutionnaire, Samuel !"
+ },
+ "carte": 47,
+ "pays": "bb",
+ "relu": true,
+ "date": "2027-03-17"
+}

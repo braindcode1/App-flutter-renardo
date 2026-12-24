@@ -1,0 +1,80 @@
+{
+ "id": "com-312",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 534,
+ "matiere": "geographie",
+ "eleve": "nathan",
+ "titre": "Habiter une métropole",
+ "badge": "Nathan présente son cours",
+ "accroche": "Pourquoi tant de gens vivent dans les villes ?",
+ "pages": [
+  {
+   "texte": "Une métropole est une très grande ville qui attire : il y a des musées, des universités, de grands hôpitaux.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Au centre, on trouve des monuments et des bureaux. Autour, il y a la banlieue, puis des villages.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "le centre",
+     "la banlieue",
+     "les villages"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque jour, des milliers de gens font l'aller-retour entre la maison et le travail.",
+   "dessin": {
+    "type": "mot",
+    "mot": "migrations pendulaires"
+   }
+  },
+  {
+   "texte": "Il y a beaucoup de choix, mais le logement est cher et les trajets sont souvent longs.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Les plus",
+     "lignes": [
+      "beaucoup de choix"
+     ]
+    },
+    "droite": {
+     "titre": "Les moins",
+     "lignes": [
+      "logement cher",
+      "longs trajets"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "En 1950, un humain sur cinq vivait en ville. Aujourd'hui, c'est près de la moitié !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1950",
+      "texte": "un humain sur cinq"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "près de la moitié"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé géant, Nathan !"
+ },
+ "carte": 534,
+ "pays": "gn",
+ "relu": true,
+ "date": "2027-11-08"
+}

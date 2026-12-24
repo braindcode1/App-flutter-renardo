@@ -1,0 +1,133 @@
+{
+ "id": "devoir-242",
+ "serie": "devoir",
+ "lecon": 242,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Liberté, Égalité, Fraternité",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Liberté, Égalité, Fraternité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Liberté, Égalité, Fraternité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 242,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "La France est une République. Sa devise tient en trois mots : Liberté, Égalité, Fraternité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 242
+   }
+  },
+  {
+   "texte": "On la lit sur la façade des écoles et des mairies.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 242,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La liberté, c'est pouvoir penser, parler, choisir ses amis, en respectant les autres et la loi : ma liberté s'arrête où commence celle des autres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "liberté",
+    "src": 242,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'égalité, c'est avoir les mêmes droits et les mêmes devoirs, que l'on soit fille ou garçon, riche ou pauvre, d'ici ou d'ailleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "égalité",
+    "src": 242,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La fraternité, c'est s'entraider comme des frères et sœurs : aider un camarade tombé dans la cour, partager son goûter, bien accueillir un nouvel élève dans la classe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fraternité",
+    "src": 242,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La loi demande que la devise de la République soit écrite sur la façade des écoles publiques, avec le drapeau français et le drapeau européen.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 242,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "devise",
+     "liberté",
+     "égalité",
+     "fraternité"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 242,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-30"
+}

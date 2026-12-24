@@ -1,0 +1,47 @@
+# Refait les tutoriels des jeux et leurs écrans : Riko joue, le professeur de la matière présente (tool/tuto-jeux). 20 machines.
+# Lancé quand tool/riko/lots/tutos.txt change (un jeu par ligne). Vidéos : version « videos-riko » ; écrans : fichiers « ecrans-<part> ».
+name: Tutoriels des jeux
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/tutos.txt]
+permissions:
+  contents: write
+concurrency:
+  group: tutos-riko
+jobs:
+  refaire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: npm ci && npm i --no-save playwright && npx playwright install --with-deps chromium
+        working-directory: jeux-src
+      - run: pip install -q playwright numpy pillow && python3 -m playwright install chromium
+      - name: Filmer et monter les jeux de cette part
+        run: |
+          export NODE_PATH="$PWD/jeux-src/node_modules"; rate=0
+          rm -f assets/jeux/ecrans/*.webp; mkdir -p planches
+          while read -r id; do
+            if { timeout 1200 node tool/tuto-jeux/filmer.cjs "$id" 20 && python3 tool/tuto-jeux/monter.py "$id" && python3 tool/tuto-jeux/niveau.py "$id"; } < /dev/null; then
+              python3 tool/tuto-jeux/ecrans.py "$id" < /dev/null || rate=1
+              cp "build/tuto-jeux/$id/planche.jpg" "planches/$id.jpg"
+              bash tool/riko/en-ligne.sh "build/tuto-jeux/tuto-$id.mp4" || rate=1
+              rm -rf "build/tuto-jeux/$id"
+            else echo "::warning::jeu $id à revoir"; rate=1; fi
+          done < <(awk -v p=${{ matrix.part }} 'NF && NR%20==p' tool/riko/lots/tutos.txt)
+          exit $rate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'ecrans-${{ matrix.part }}', path: assets/jeux/ecrans, retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'planches-tutos-${{ matrix.part }}', path: planches, retention-days: 14 }

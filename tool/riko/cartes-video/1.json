@@ -1,0 +1,41 @@
+{"titre": "Mes cartes", "couleur": "#267A5C", "images": 1243, "fond": "fond-1.jpg", "scenes": [
+ {"chapitre": "Mes cartes", "debut": 0.62, "duree": 4.42, "presenter": "PresenterADroite", "gestes": [{"au": "C'est", "geste": "LeverLesBras"}], 
+  "elements": [
+   {"type": "carte", "image": "c-48", "au": "mes", "cx": 0.175, "cy": 0.5, "l": 208, "r": -6}, 
+   {"type": "carte", "image": "c-vege-1", "au": "collectionner", "cx": 0.5, "cy": 0.5, "l": 208, "r": 0}, 
+   {"type": "carte", "image": "c-fr", "au": "C'est", "cx": 0.825, "cy": 0.5, "l": 208, "r": 6}], 
+  "mots": [["Bonjour !", 0.0, 0.56], ["Aujourd'hui,", 1.1, 1.72], ["je", 1.86, 1.94], ["te", 1.94, 2.04], ["présente", 2.04, 2.42], ["mes", 2.42, 2.6], ["cartes", 2.6, 2.92], ["à", 2.92, 3.0], ["collectionner.", 3.0, 3.54], ["C'est", 3.86, 4.06], ["parti !", 4.06, 4.32]], "entree": "coucou"}, 
+ {"chapitre": "1 · Une leçon, une carte", "debut": 6.2, "duree": 5.9, "presenter": "PresenterADroite", "gestes": [{"au": "Termine", "geste": "PouceLeve"}, {"au": "Hop", "geste": "Surpris"}], 
+  "elements": [
+   {"type": "carte", "image": "dos-foret", "au": "cache", "cx": 0.5, "cy": 0.5, "l": 300, "r": 0, "verso": "c-332", "tourne": "Elle"}], 
+  "mots": [["Chaque", 0.0, 0.28], ["leçon", 0.28, 0.56], ["cache", 0.56, 0.86], ["une", 0.86, 1.06], ["carte.", 1.06, 1.38], ["Termine", 1.88, 2.2], ["la", 2.2, 2.34], ["leçon,", 2.34, 2.68], ["et", 2.68, 2.98], ["la", 2.98, 3.1], ["carte", 3.1, 3.32], ["arrive", 3.32, 3.6], ["face", 3.6, 3.88], ["cachée.", 3.88, 4.26], ["Hop !", 4.58, 4.72], ["Elle", 5.1, 5.18], ["se", 5.18, 5.34], ["retourne !", 5.34, 5.8]]}, 
+ {"chapitre": "2 · Bronze, argent ou or", "debut": 12.92, "duree": 6.2, "presenter": "PresenterADroite", "gestes": [{"au": "une", "geste": "Compter"}, {"au": "or", "geste": "Hourra"}], 
+  "elements": [
+   {"type": "carte", "image": "c-155-bronze", "au": "étoile", "cx": 0.175, "cy": 0.5, "l": 208, "r": 0}, 
+   {"type": "carte", "image": "c-155-argent", "au": "deux", "cx": 0.5, "cy": 0.5, "l": 208, "r": 0}, 
+   {"type": "carte", "image": "c-155", "au": "trois", "cx": 0.825, "cy": 0.5, "l": 208, "r": 0}], 
+  "mots": [["Regarde", 0.0, 0.44], ["sa", 0.44, 0.6], ["couleur :", 0.6, 0.84], ["une", 1.52, 1.58], ["étoile,", 1.58, 2.0], ["c'est", 2.14, 2.36], ["bronze.", 2.36, 2.58], ["Deux", 3.22, 3.34], ["étoiles,", 3.34, 3.82], ["argent.", 4.08, 4.32], ["Trois", 4.82, 5.06], ["étoiles,", 5.06, 5.54], ["or !", 5.86, 6.1]]}, 
+ {"chapitre": "3 · Choisis ta collection", "debut": 20.2, "duree": 6.02, "presenter": "PresenterADroite", "gestes": [{"au": "choisis", "geste": "Reflechir"}, {"au": "peux", "geste": "DeuxPouces"}], 
+  "elements": [
+   {"type": "carte", "image": "c-78", "au": "animaux", "cx": 0.145, "cy": 0.5, "l": 190, "r": -5}, 
+   {"type": "carte", "image": "c-36", "au": "forêt", "cx": 0.385, "cy": 0.5, "l": 190, "r": -2}, 
+   {"type": "carte", "image": "c-vege-30", "au": "végéfruités", "cx": 0.62, "cy": 0.5, "l": 190, "r": 2}, 
+   {"type": "carte", "image": "c-vege-340", "au": "jardin", "cx": 0.855, "cy": 0.5, "l": 190, "r": 5}], 
+  "mots": [["Tu", 0.0, 0.28], ["choisis", 0.28, 0.62], ["ta", 0.62, 0.74], ["collection :", 0.74, 1.14], ["les", 1.62, 1.74], ["animaux", 1.74, 2.1], ["de", 2.1, 2.18], ["la", 2.18, 2.28], ["forêt,", 2.28, 2.62], ["ou", 2.62, 3.04], ["les", 3.04, 3.24], ["Végéfruités", 3.24, 3.86], ["du", 3.86, 4.02], ["jardin.", 4.02, 4.36], ["Tu", 4.68, 4.8], ["peux", 4.8, 4.94], ["changer", 4.94, 5.2], ["quand", 5.2, 5.54], ["tu", 5.54, 5.76], ["veux.", 5.76, 5.92]]}, 
+ {"chapitre": "4 · Retourne la carte", "debut": 27.02, "duree": 6.6, "presenter": "PresenterADroite", "gestes": [{"au": "Touche", "geste": "MontrerEnHaut"}, {"au": "mange", "geste": "Idee"}], 
+  "elements": [
+   {"type": "carte", "image": "c-48", "au": "Touche", "cx": 0.28, "cy": 0.5, "l": 276, "r": 0, "verso": "v-48", "tourne": "Derrière"}, 
+   {"type": "carte", "image": "c-vege-1", "au": "pour", "cx": 0.72, "cy": 0.5, "l": 276, "r": 0, "verso": "v-vege-1", "tourne": "saison"}], 
+  "mots": [["Touche", 0.0, 0.52], ["la", 0.52, 0.66], ["carte", 0.66, 0.9], ["pour", 0.9, 1.14], ["la", 1.14, 1.26], ["retourner.", 1.26, 1.72], ["Derrière,", 2.18, 2.62], ["je", 2.94, 3.0], ["te", 3.0, 3.12], ["raconte", 3.12, 3.48], ["où", 3.48, 3.72], ["vit", 3.72, 3.84], ["l'animal,", 3.84, 4.36], ["ce", 4.62, 4.7], ["qu'il", 4.7, 4.9], ["mange,", 4.9, 5.26], ["ou", 5.26, 5.66], ["la", 5.66, 5.86], ["saison", 5.86, 6.14], ["du", 6.14, 6.28], ["fruit.", 6.28, 6.5]]}, 
+ {"chapitre": "5 · Complète ton équipe", "debut": 34.6, "duree": 4.3, "presenter": "PresenterADroite", "gestes": [{"au": "complète", "geste": "Applaudir"}, {"au": "diplôme", "geste": "Hourra"}], 
+  "elements": [
+   {"type": "telephone", "image": "equipe-terre", "cx": 0.18, "cy": 0.5, "l": 196}, 
+   {"type": "carte", "image": "diplome", "au": "diplôme", "cx": 0.655, "cy": 0.47, "l": 400, "r": 4, "forme": "large"}], 
+  "mots": [["Chaque", 0.0, 0.5], ["matière", 0.5, 0.74], ["est", 0.74, 0.96], ["une", 0.96, 1.12], ["équipe.", 1.12, 1.48], ["Quand", 1.94, 2.06], ["l'équipe", 2.06, 2.4], ["est", 2.4, 2.48], ["complète,", 2.48, 2.92], ["tu", 3.22, 3.28], ["gagnes", 3.28, 3.66], ["ton", 3.66, 3.74], ["diplôme.", 3.74, 4.2]]}, 
+ {"chapitre": "On récapitule !", "debut": 39.66, "duree": 9.56, "presenter": "PresenterADroite", "gestes": [{"au": "une", "geste": "Compter"}, {"au": "or", "geste": "PouceLeve"}, {"au": "Bravo", "geste": "LeverLesBras"}], 
+  "elements": [
+   {"type": "carte", "image": "c-24", "au": "une", "cx": 0.165, "cy": 0.5, "l": 200, "r": -5}, 
+   {"type": "carte", "image": "c-or-capitaine", "au": "étoiles", "cx": 0.455, "cy": 0.5, "l": 200, "r": 0}, 
+   {"type": "carte", "image": "diplome", "au": "équipe", "cx": 0.785, "cy": 0.5, "l": 270, "r": 5, "forme": "large"}, 
+   {"type": "confettis", "au": "toi"}], 
+  "mots": [["On", 0.0, 0.48], ["récapitule :", 0.48, 1.12], ["une", 1.54, 1.74], ["leçon,", 1.74, 2.1], ["une", 2.48, 2.62], ["carte.", 2.62, 2.94], ["Trois", 3.54, 3.74], ["étoiles,", 3.74, 4.18], ["une", 4.52, 4.62], ["carte", 4.62, 4.9], ["en", 4.9, 5.1], ["or.", 5.1, 5.36], ["Une", 5.84, 6.0], ["équipe", 6.0, 6.26], ["complète,", 6.26, 6.8], ["un", 7.08, 7.22], ["diplôme.", 7.22, 7.72], ["Bravo !", 8.08, 8.4], ["À", 8.88, 9.08], ["toi", 9.08, 9.2], ["de", 9.2, 9.32], ["jouer !", 9.32, 9.46]]}]}

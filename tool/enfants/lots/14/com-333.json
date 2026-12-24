@@ -1,0 +1,85 @@
+{
+ "id": "com-333",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 535,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Métropoles riches, métropoles en croissance",
+ "badge": "Lucía présente son cours",
+ "accroche": "Quelle est la ville la plus peuplée du monde ?",
+ "pages": [
+  {
+   "texte": "Je compare deux géantes d'Asie : Tokyo et Dacca. Chacune a plus de trente millions d'habitants !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tokyo",
+     "lignes": [
+      "au Japon"
+     ]
+    },
+    "droite": {
+     "titre": "Dacca",
+     "lignes": [
+      "au Bangladesh"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Tokyo est riche et très équipée : beaucoup de trains et de l'eau potable partout.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "beaucoup de trains",
+     "eau potable partout",
+     "tours solides"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dacca grandit très vite. Beaucoup de gens y viennent pour travailler, et la ville manque de logements.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais elle change : sa première ligne de métro a ouvert en 2022 !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Avant 2022",
+      "texte": "pas de métro"
+     },
+     {
+      "date": "2022",
+      "texte": "première ligne de métro"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et la ville la plus peuplée en 2025, selon l'ONU ? C'est Jakarta, en Indonésie !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1re : Jakarta",
+     "2e : Dacca",
+     "3e : Tokyo"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un tour du monde géant, Lucía !"
+ },
+ "carte": 535,
+ "pays": "es",
+ "relu": true,
+ "date": "2027-11-29"
+}

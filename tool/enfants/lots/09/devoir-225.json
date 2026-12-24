@@ -1,0 +1,155 @@
+{
+ "id": "devoir-225",
+ "serie": "devoir",
+ "lecon": 225,
+ "matiere": "chimie",
+ "eleve": "adam",
+ "titre": "La décantation",
+ "badge": "Mon devoir : La matière",
+ "accroche": "La décantation",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Adam.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La décantation.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 225,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "La grenouille remplit un bocal avec de l'eau de la mare et de la terre, puis elle le laisse reposer sans le toucher.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 225
+   }
+  },
+  {
+   "texte": "Petit à petit, les grains de terre, plus lourds, tombent au fond : ils forment un dépôt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dépôt",
+    "src": 225,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au-dessus, l'eau devient plus claire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 225,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est la décantation. Ensuite, on peut verser doucement l'eau claire dans un autre récipient, sans faire bouger le dépôt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dépôt",
+     "décantation"
+    ]
+   }
+  },
+  {
+   "texte": "La décantation prend du temps : quelques minutes ou plusieurs heures.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "décantation",
+    "src": 225,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Avec l'eau et l'huile, c'est pareil : on attend, et l'huile, plus légère, remonte au-dessus de l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 225,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On voit deux couches bien séparées. Décanter, c'est séparer grâce à la patience !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "couches",
+    "src": 225,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans les stations d'épuration, de grands bassins appelés décanteurs laissent les saletés de l'eau se déposer au fond.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 225,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "reposer",
+     "dépôt",
+     "décantation",
+     "couches"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 225,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-13"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "com-300",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 117,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le robot et ses sens",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un robot peut-il sentir un obstacle devant lui ?",
+ "pages": [
+  {
+   "texte": "Un robot n'a ni yeux ni oreilles, mais il a des capteurs ! Ce sont un peu ses sens.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Nous",
+     "lignes": [
+      "des yeux",
+      "des oreilles"
+     ]
+    },
+    "droite": {
+     "titre": "Le robot",
+     "lignes": [
+      "une caméra",
+      "un microphone"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans le jeu, le robot rencontre une situation. Je choisis le capteur qui l'aide : lumière, contact ou distance.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lumière",
+     "contact",
+     "distance"
+    ]
+   }
+  },
+  {
+   "texte": "Il fait sombre ? Capteur de lumière ! Un obstacle devant ? Capteur de distance !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Clair ou sombre → lumière",
+     "Obstacle devant → distance",
+     "On le touche → contact"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ensuite, le programme décide et le moteur fait bouger le robot. Malin, non ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le capteur mesure",
+     "Le programme décide",
+     "Le moteur bouge"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je choisis le bon capteur !",
+  "titre": "Le robot et ses sens",
+  "texte": "Lumière, contact ou distance ?",
+  "kit": "capteurs-robot",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu as du flair, Lucía !"
+ },
+ "carte": 117,
+ "pays": "sk",
+ "relu": true,
+ "date": "2027-10-27"
+}

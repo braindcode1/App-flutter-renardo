@@ -1,0 +1,67 @@
+{
+ "id": "com-028",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 190,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Uruguay",
+ "badge": "Je découvre le monde",
+ "accroche": "Qui a gagné la toute première Coupe du monde ?",
+ "pages": [
+  {
+   "texte": "La première Coupe du monde de football a été gagnée par l'Uruguay ! Je vous y emmène.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-uy.webp",
+    "legende": "Uruguay"
+   }
+  },
+  {
+   "texte": "Sa capitale est Montevideo. Là-bas, on parle espagnol et on paie en pesos uruguayens.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-uy.webp",
+    "legende": "Montevideo"
+   }
+  },
+  {
+   "texte": "L'Uruguay est en Amérique du Sud, entre l'Argentine et le Brésil. Et il a la mer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Argentine",
+     "Uruguay",
+     "Brésil",
+     "la mer"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai faim ! Je commande un chivito : c'est un sandwich géant.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Chivito",
+     "Un sandwich",
+     "Géant !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Cerro Catedral, fait 514 mètres. Même moi, je peux y arriver !",
+   "dessin": {
+    "type": "question",
+    "texte": "On grimpe à 514 mètres ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "But marqué, Sofia !"
+ },
+ "carte": 190,
+ "pays": "uy",
+ "relu": true,
+ "date": "2027-01-28"
+}

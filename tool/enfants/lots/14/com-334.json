@@ -1,0 +1,64 @@
+{
+ "id": "com-334",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 280,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Les outils et leur usage",
+ "badge": "Malik présente son cours",
+ "accroche": "Pourquoi la scie a-t-elle des dents ?",
+ "pages": [
+  {
+   "texte": "Un outil nous aide à faire un travail. Le marteau enfonce un clou, le tournevis tourne une vis.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "marteau : enfoncer",
+     "tournevis : visser",
+     "scie : couper"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Sa forme n'est pas un hasard : la scie a des dents pour couper, le marteau une tête lourde pour taper.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La scie",
+     "lignes": [
+      "des dents"
+     ]
+    },
+    "droite": {
+     "titre": "Le marteau",
+     "lignes": [
+      "une tête lourde"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Au jardin, il y a la pelle et l'arrosoir. En classe, la règle et le taille-crayon sont aussi des outils !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les premiers outils étaient des pierres taillées. Elles ont plus de deux millions d'années !",
+   "dessin": {
+    "type": "mot",
+    "mot": "pierres taillées"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Du beau travail, Malik !"
+ },
+ "carte": 280,
+ "pays": "in",
+ "relu": true,
+ "date": "2027-11-30"
+}

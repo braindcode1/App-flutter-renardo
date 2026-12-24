@@ -1,0 +1,85 @@
+{
+ "id": "com-207",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 517,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Fusion, solidification, vaporisation",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Le glaçon fond : comment s'appelle ce changement ?",
+ "pages": [
+  {
+   "texte": "Un glaçon qui fond passe du solide au liquide. Ce changement d'état s'appelle la fusion !",
+   "dessin": {
+    "type": "mot",
+    "mot": "fusion"
+   }
+  },
+  {
+   "texte": "Et quand l'eau gèle, c'est l'inverse : le liquide devient solide. C'est la solidification.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Fusion",
+     "lignes": [
+      "solide → liquide"
+     ]
+    },
+    "droite": {
+     "titre": "Solidification",
+     "lignes": [
+      "liquide → solide"
+     ]
+    },
+    "signe": "↔"
+   }
+  },
+  {
+   "texte": "Du liquide au gaz, c'est la vaporisation : lente quand une flaque sèche, avec de grosses bulles quand l'eau est très chaude.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Évaporation",
+     "lignes": [
+      "lente",
+      "à la surface"
+     ]
+    },
+    "droite": {
+     "titre": "Ébullition",
+     "lignes": [
+      "grosses bulles",
+      "eau très chaude"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le chocolat, le beurre et la cire changent aussi d'état : ils fondent au chaud et durcissent au frais.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chocolat",
+     "beurre",
+     "cire"
+    ]
+   }
+  },
+  {
+   "texte": "Et la buée sur la vitre, alors ? C'est du gaz qui redevient liquide : la liquéfaction !",
+   "dessin": {
+    "type": "question",
+    "texte": "D'où vient la buée ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu fais fondre la difficulté, Ibrahim !"
+ },
+ "carte": 517,
+ "pays": "kg",
+ "relu": true,
+ "date": "2027-07-26"
+}

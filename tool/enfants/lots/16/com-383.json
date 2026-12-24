@@ -1,0 +1,77 @@
+{
+ "id": "com-383",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 211,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Le sommeil, les dents et l'hygiène",
+ "badge": "Sofia présente son cours",
+ "accroche": "Que fait mon cerveau quand je dors ?",
+ "pages": [
+  {
+   "texte": "Quand je dors, mon corps grandit et mon cerveau range ce que j'ai appris !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À notre âge, il faut 9 à 12 heures de sommeil par nuit. Et pas d'écran avant de dormir !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "9 à 12 heures",
+     "pas d'écran"
+    ]
+   }
+  },
+  {
+   "texte": "Mes dents, je les brosse deux fois par jour, pendant deux minutes. Les caries n'aiment pas ça !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 fois par jour",
+     "2 min + 2 min = 4 min"
+    ]
+   }
+  },
+  {
+   "texte": "Je me lave les mains avec du savon avant de manger, et après un passage aux toilettes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "avant de manger",
+     "après les toilettes",
+     "quand je me mouche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un enfant a vingt dents de lait. Un adulte peut avoir jusqu'à trente-deux dents !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Enfant",
+     "lignes": [
+      "20 dents de lait"
+     ]
+    },
+    "droite": {
+     "titre": "Adulte",
+     "lignes": [
+      "jusqu'à 32 dents"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Exposé brillant comme tes dents, Sofia !"
+ },
+ "carte": 211,
+ "pays": "au",
+ "relu": true,
+ "date": "2028-01-18"
+}

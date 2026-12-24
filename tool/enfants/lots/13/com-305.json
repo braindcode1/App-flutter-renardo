@@ -1,0 +1,67 @@
+{
+ "id": "com-305",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 154,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Le losange et le triangle rectangle",
+ "badge": "Jade présente son cours",
+ "accroche": "Le carré cache un autre nom. Lequel ?",
+ "pages": [
+  {
+   "texte": "Le losange a quatre côtés de même longueur. Il a l'air de pencher, comme un cerf-volant.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Surprise : le carré est à la fois un rectangle et un losange !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Rectangle",
+     "lignes": [
+      "4 angles droits"
+     ]
+    },
+    "droite": {
+     "titre": "Losange",
+     "lignes": [
+      "4 côtés égaux"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Le triangle rectangle, lui, a un angle droit. Je le vérifie avec mon équerre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "triangle rectangle",
+     "angle droit",
+     "équerre"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « losange » viendrait de la « lauze », une pierre plate qui couvre les toits. Joli, non ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "la lauze",
+     "une pierre plate",
+     "le mot losange"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Raisonnement bien carré, Jade !"
+ },
+ "carte": 154,
+ "pays": "sg",
+ "relu": true,
+ "date": "2027-11-01"
+}

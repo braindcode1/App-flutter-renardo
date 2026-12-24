@@ -1,0 +1,151 @@
+{
+ "id": "devoir-443",
+ "serie": "devoir",
+ "lecon": 443,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Je lis un tableau et un diagramme",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Je lis un tableau et un diagramme",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je lis un tableau et un diagramme.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 443,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le blaireau a compté les fruits de son panier. Il a écrit les nombres dans un tableau : pommes 4, poires 6, bananes 3.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 443
+   }
+  },
+  {
+   "texte": "Un tableau range les informations dans des cases.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "tableau",
+    "src": 443,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, il a empilé les fruits sur une feuille, une pile pour chaque sorte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 443,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est un diagramme : on voit les nombres avec les yeux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "diagramme",
+    "src": 443,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La pile de poires est la plus haute : les poires sont les plus nombreuses. La pile de bananes est la plus petite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plus haute",
+     "plus petite"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi répondre à des questions. Combien de poires de plus que de pommes ? 6 - 4 = 2. Combien de fruits en tout ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 − 4 = 2"
+    ]
+   }
+  },
+  {
+   "texte": "4 + 6 + 3 = 13. Pour bien comparer, toutes les piles partent de la même ligne, en bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 + 6 + 3 = 13"
+    ]
+   }
+  },
+  {
+   "texte": "À la météo, on montre souvent les températures dans un tableau : une case pour chaque jour.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 443,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tableau",
+     "diagramme",
+     "plus haute",
+     "plus petite",
+     "même ligne"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 443,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-18"
+}

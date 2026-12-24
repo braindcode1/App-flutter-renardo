@@ -12,7 +12,7 @@ export const OBJETS = {
   bulle: { nom: 'La bulle', mot: 'Elle te protège une fois.' },
   turbo: { nom: 'Le turbo', mot: 'Fonce !' },
   etoile: { nom: "L'étoile arc-en-ciel", mot: 'Rien ne peut t\'arrêter !' },
-  renardeau: { nom: 'Le petit Renardeau', mot: 'Ton porte-bonheur : invincible, et les pièces viennent à toi !' },
+  renardeau: { nom: 'Le petit Riko', mot: 'Ton porte-bonheur : invincible, et les pièces viennent à toi !' },
 };
 /** Un objet tiré au sort : plus on est loin derrière, plus il est puissant. */
 export function tirage(place, hasard = Math.random) {
@@ -70,5 +70,5 @@ export function creerCourse(L, vitesse, { tours = 2, niveau = 'vif', hasard = Ma
 /** La coupe : cinq courses, des points à chaque arrivée. `places` : la place du joueur à chaque course. */
 export function classementCoupe(resultats) {
   const total = {}; for (const r of resultats) r.forEach((nom, i) => { total[nom] = (total[nom] || 0) + POINTS[i]; });
-  return Object.entries(total).sort((a, b) => b[1] - a[1] || (a[0] === 'Renardeau' ? -1 : b[0] === 'Renardeau' ? 1 : 0)).map(([nom, points]) => ({ nom, points }));
+  return Object.entries(total).sort((a, b) => b[1] - a[1] || (a[0] === 'Riko' ? -1 : b[0] === 'Riko' ? 1 : 0)).map(([nom, points]) => ({ nom, points }));
 }

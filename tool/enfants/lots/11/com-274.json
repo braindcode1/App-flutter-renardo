@@ -1,0 +1,83 @@
+{
+ "id": "com-274",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 600,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Long ou court : la durée",
+ "badge": "Tom présente son cours",
+ "accroche": "Pourquoi la cloche chante-t-elle si longtemps ?",
+ "pages": [
+  {
+   "texte": "Clac ! Un claquement de mains s'arrête tout de suite. Dooong… Une grosse cloche, elle, dure longtemps !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Son court",
+     "lignes": [
+      "claquement de mains",
+      "goutte d'eau"
+     ]
+    },
+    "droite": {
+     "titre": "Son long",
+     "lignes": [
+      "grosse cloche",
+      "sirène"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le temps pendant lequel on entend un son s'appelle sa durée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "durée"
+   }
+  },
+  {
+   "texte": "Je peux même la dessiner : un petit point pour un son court, un long trait pour un son long.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Court",
+     "lignes": [
+      "•"
+     ]
+    },
+    "droite": {
+     "titre": "Long",
+     "lignes": [
+      "—————"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "En mélangeant des sons longs et courts, j'obtiens un rythme !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "long + court = rythme"
+    ]
+   }
+  },
+  {
+   "texte": "L'alphabet morse fait pareil : des signaux courts et longs pour envoyer des messages à distance. On essaie ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut envoyer un message ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé juste assez long, Tom !"
+ },
+ "carte": 600,
+ "pays": "ge",
+ "relu": true,
+ "date": "2027-10-01"
+}

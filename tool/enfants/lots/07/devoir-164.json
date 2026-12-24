@@ -1,0 +1,129 @@
+{
+ "id": "devoir-164",
+ "serie": "devoir",
+ "lecon": 164,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les aires",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Les aires",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les aires.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 164,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "L'aire mesure la surface d'une figure : la place qu'elle occupe à plat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 164
+   }
+  },
+  {
+   "texte": "Pour la mesurer, on compte combien de carreaux identiques il faut pour la recouvrir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "carreaux",
+    "src": 164,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un carré de 1 cm de côté a une aire de 1 centimètre carré (1 cm²).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aire",
+     "1 centimètre carré"
+    ]
+   }
+  },
+  {
+   "texte": "Deux figures peuvent avoir la même aire mais des formes différentes, et un même périmètre mais des aires différentes !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aire",
+     "périmètre"
+    ]
+   }
+  },
+  {
+   "texte": "Il ne faut pas confondre aire (la surface) et périmètre (le tour).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aire",
+     "surface",
+     "périmètre"
+    ]
+   }
+  },
+  {
+   "texte": "Les sols des maisons romaines étaient couverts de mosaïques : des milliers de petits carreaux !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 164,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aire",
+     "surface",
+     "carreaux",
+     "1 centimètre carré",
+     "périmètre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 164,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-13"
+}

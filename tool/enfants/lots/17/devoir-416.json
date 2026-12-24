@@ -1,0 +1,158 @@
+{
+ "id": "devoir-416",
+ "serie": "devoir",
+ "lecon": 416,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Lire à voix haute, sans hésiter",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Lire à voix haute, sans hésiter",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Lire à voix haute, sans hésiter.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 416,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Quand on lit mot… après… mot…, on comprend mal. Un bon lecteur lit par groupes de mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 416
+   }
+  },
+  {
+   "texte": "Regarde : « Le petit chat / dort / sur le canapé. » Chaque barre montre un tout petit arrêt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 416,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On ne coupe pas « le petit » de « chat », car ces mots vont ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ensemble",
+    "src": 416,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour t'entraîner, trace des barres au crayon, puis lis d'un seul souffle ce qui est entre deux barres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 416,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pense aussi aux liaisons : dans « les amis », on entend un « z » entre les deux mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "liaisons",
+    "src": 416,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Relis la même phrase plusieurs fois : la troisième fois, elle coule toute seule !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plusieurs fois",
+    "src": 416,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Lire sans hésiter, ce n'est pas lire le plus vite possible : c'est lire juste, et bien se faire comprendre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "juste",
+    "src": 416,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans certaines bibliothèques, des enfants s'entraînent à lire à voix haute devant un chien calme et bien éduqué.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 416,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "groupes de mots",
+     "ensemble",
+     "liaisons",
+     "plusieurs fois",
+     "juste"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 416,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-20"
+}

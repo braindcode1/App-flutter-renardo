@@ -1,0 +1,68 @@
+{
+ "id": "com-126",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 540,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Vanuatu",
+ "badge": "Je découvre le monde",
+ "accroche": "D'où vient l'idée du saut à l'élastique ?",
+ "pages": [
+  {
+   "texte": "Accrochez-vous ! Au Vanuatu, il y a le saut du Gol. C'est lui qui a inspiré le saut à l'élastique !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le saut du Gol",
+     "saut à l'élastique"
+    ]
+   }
+  },
+  {
+   "texte": "Pour y aller, cap sur l'Océanie ! C'est un petit pays, 45 fois plus petit que la France.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-vu.webp",
+    "legende": "Vanuatu"
+   }
+  },
+  {
+   "texte": "On arrive à Port-Vila, la capitale. On y parle bichelamar, anglais et français.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-vu.webp",
+    "legende": "Port-Vila"
+   }
+  },
+  {
+   "texte": "À table, je découvre le laplap : c'est un gâteau de tubercules.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "laplap",
+     "gâteau de tubercules"
+    ]
+   }
+  },
+  {
+   "texte": "Et pour voir la mer de très haut, il y a le mont Tabwemasana : 1 879 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Continent : Océanie",
+     "Capitale : Port-Vila",
+     "Mont Tabwemasana : 1 879 m"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel grand saut, Kenji !"
+ },
+ "carte": 540,
+ "pays": "vu",
+ "relu": true,
+ "date": "2027-05-06"
+}

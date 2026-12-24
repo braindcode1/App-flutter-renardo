@@ -1,0 +1,67 @@
+{
+ "id": "com-316",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 563,
+ "matiere": "emc",
+ "eleve": "mei",
+ "titre": "Cyberharcèlement : réagir et appeler le 3018",
+ "badge": "Mei présente son cours",
+ "accroche": "Un message méchant en ligne : que faire ?",
+ "pages": [
+  {
+   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne : insultes, moqueries, rumeurs.",
+   "dessin": {
+    "type": "mot",
+    "mot": "cyberharcèlement"
+   }
+  },
+  {
+   "texte": "La loi le punit. Et surtout, la victime n'est jamais coupable !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jamais coupable"
+    ]
+   }
+  },
+  {
+   "texte": "Si ça arrive, on ne répond pas, on garde les preuves, on bloque, et on en parle vite à un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ne pas répondre",
+     "Garder les preuves",
+     "Bloquer et signaler",
+     "En parler à un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi appeler le 3018, tous les jours de 9 h à 23 h. C'est gratuit et anonyme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "3018",
+     "gratuit",
+     "anonyme",
+     "de 9 h à 23 h"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si je suis témoin ? Je ne partage pas, je soutiens la victime et je préviens un adulte.",
+   "dessin": {
+    "type": "image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Mei, ton message est précieux !"
+ },
+ "carte": 563,
+ "pays": "my",
+ "relu": true,
+ "date": "2027-11-12"
+}

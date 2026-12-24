@@ -1,0 +1,119 @@
+{
+ "id": "devoir-045",
+ "serie": "devoir",
+ "lecon": 45,
+ "matiere": "histoire",
+ "eleve": "lucas",
+ "titre": "Le passé proche et le passé lointain",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Le passé proche et le passé lointain",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le passé proche et le passé lointain.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 45,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Le passé peut être proche (la semaine dernière, l'année dernière) ou lointain (il y a très longtemps).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 45
+   }
+  },
+  {
+   "texte": "Pour compter le temps long, on utilise des mots : une décennie, c'est 10 ans. Un siècle, c'est 100 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "décennie",
+     "10 ans",
+     "siècle",
+     "100 ans"
+    ]
+   }
+  },
+  {
+   "texte": "Un millénaire, c'est 1 000 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "millénaire",
+     "1 000 ans"
+    ]
+   }
+  },
+  {
+   "texte": "Autrefois, il n'y avait ni téléphone portable, ni ordinateur, et l'on s'éclairait avec des bougies et des lampes à huile.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 45,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les premiers téléphones avaient un cadran rond qu'on faisait tourner avec le doigt pour composer le numéro !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 45,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "proche",
+     "lointain",
+     "décennie",
+     "10 ans",
+     "siècle",
+     "100 ans"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 45,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-14"
+}

@@ -1,0 +1,131 @@
+{
+ "id": "devoir-106",
+ "serie": "devoir",
+ "lecon": 106,
+ "matiere": "francais",
+ "eleve": "priya",
+ "titre": "Comprendre une histoire",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Comprendre une histoire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comprendre une histoire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 106,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim. Le roi de la savane part chercher à manger. »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 106
+   }
+  },
+  {
+   "texte": "Les mots il et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le roi de la savane",
+     "lion"
+    ]
+   }
+  },
+  {
+   "texte": "Un texte ne dit pas tout : il faut parfois deviner grâce aux indices.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "deviner",
+    "src": 106,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Si quelqu'un écrit « J'ai pris mon parapluie », on comprend qu'il pleut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pleut",
+    "src": 106,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour lire à voix haute, on fait une pause aux points et aux virgules, et on lit d'un seul souffle les mots qui vont ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "points",
+     "virgules"
+    ]
+   }
+  },
+  {
+   "texte": "Donner un titre à un texte, c'est montrer qu'on a compris l'essentiel de l'histoire.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 106,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Le lion",
+     "Le roi de la savane",
+     "lion",
+     "deviner",
+     "pleut",
+     "points"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 106,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-16"
+}

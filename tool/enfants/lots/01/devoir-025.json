@@ -1,0 +1,117 @@
+{
+ "id": "devoir-025",
+ "serie": "devoir",
+ "lecon": 25,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Vrai ou truqué ?",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Vrai ou truqué ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Samuel.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Vrai ou truqué ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 25,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 25
+   }
+  },
+  {
+   "texte": "Quelques indices peuvent aider : des mains bizarres, des lettres mélangées, des ombres étranges.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "des mains bizarres",
+     "des lettres mélangées",
+     "des ombres étranges"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais parfois, on ne voit rien !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 25,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Alors la bonne question est : qui a publié cette image, et est-ce qu'une source sérieuse en parle ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 25,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les fausses images et vidéos très réalistes fabriquées par une IA s'appellent parfois des « hypertrucages ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 25,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des mains bizarres",
+     "des lettres mélangées",
+     "des ombres étranges"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 25,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-25"
+}

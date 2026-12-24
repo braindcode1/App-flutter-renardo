@@ -1,0 +1,144 @@
+{
+ "id": "devoir-392",
+ "serie": "devoir",
+ "lecon": 392,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Lire une recette",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Lire une recette",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Lire une recette.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 392,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Une recette est un texte qui explique comment préparer un plat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 392
+   }
+  },
+  {
+   "texte": "On y trouve le titre, le nombre de parts (ou de personnes), la liste des ingrédients avec leurs quantités, les ustensiles et les étapes, numérotées dans l'ordre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titre",
+     "parts",
+     "ingrédients",
+     "ustensiles",
+     "étapes"
+    ]
+   }
+  },
+  {
+   "texte": "Les verbes sont souvent à l'infinitif (« mélanger ») ou à l'impératif (« verse le lait »).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "infinitif",
+     "impératif"
+    ]
+   }
+  },
+  {
+   "texte": "On lit toujours la recette en entier avant de commencer, pour vérifier qu'on a tout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "recette",
+     "en entier"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : une salade de fruits pour 4 personnes demande 2 pommes, 2 bananes, 1 orange et le jus d'un citron.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 392,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On regarde aussi le temps de préparation et, s'il y en a un, le temps de cuisson.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "temps de préparation",
+    "src": 392,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les plus anciennes recettes connues ont été écrites il y a environ 3 700 ans, sur des tablettes d'argile, en Mésopotamie.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 392,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "recette",
+     "titre",
+     "parts",
+     "ingrédients",
+     "ustensiles",
+     "étapes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 392,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-27"
+}

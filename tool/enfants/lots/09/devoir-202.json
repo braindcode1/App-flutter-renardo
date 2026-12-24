@@ -1,0 +1,159 @@
+{
+ "id": "devoir-202",
+ "serie": "devoir",
+ "lecon": 202,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Que mangent les animaux ?",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Que mangent les animaux ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Que mangent les animaux ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 202,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Tous les animaux doivent manger pour vivre et grandir.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 202
+   }
+  },
+  {
+   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits, graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le lapin",
+     "le chevreuil",
+     "l'escargot"
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui mangent d'autres animaux sont carnivores : le loup, la chouette, le brochet.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le loup",
+     "la chouette",
+     "le brochet"
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui mangent à la fois des végétaux et des animaux sont omnivores : le sanglier, le blaireau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "omnivores",
+    "src": 202,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On peut être plus précis : la chauve-souris de nos régions est insectivore, elle chasse les insectes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "insectivore",
+    "src": 202,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La tourterelle est granivore, elle mange surtout des graines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "granivore",
+    "src": 202,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "La bouche donne des indices : le loup a des crocs pointus pour attraper et déchirer la viande, la vache a de grosses dents plates pour broyer l'herbe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "crocs",
+    "src": 202,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'estomac de la vache a quatre compartiments : la panse, le bonnet, le feuillet et la caillette.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 202,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "herbivores",
+     "carnivores",
+     "omnivores",
+     "insectivore",
+     "granivore",
+     "crocs"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 202,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-21"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "devoir-384",
+ "serie": "devoir",
+ "lecon": 384,
+ "matiere": "argent",
+ "eleve": "rayan",
+ "titre": "Réparer, échanger, donner",
+ "badge": "Mon devoir : L'argent",
+ "accroche": "Réparer, échanger, donner",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Réparer, échanger, donner.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 384,
+    "legende": "L'argent"
+   }
+  },
+  {
+   "texte": "Avant d'acheter du neuf, un consommateur malin se pose une question : et si on faisait autrement ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 384
+   }
+  },
+  {
+   "texte": "On peut réparer : recoudre un bouton, recoller une page de livre, regonfler un ballon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "recoudre un bouton",
+     "recoller une page de livre",
+     "regonfler un ballon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les réparations avec des outils se font toujours avec un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 384,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut échanger : c'est le troc, par exemple une bande dessinée contre un jeu de cartes, lors d'une bourse aux jouets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "échanger",
+     "troc"
+    ]
+   }
+  },
+  {
+   "texte": "On peut donner ce qui ne nous sert plus à une association ou à un proche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "donner",
+    "src": 384,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi acheter d'occasion : un vélo à 40 € au lieu de 120 € neuf fait économiser 80 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "d'occasion",
+    "src": 384,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Garder les objets plus longtemps, c'est moins de déchets pour la planète et plus d'argent pour autre chose.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "déchets",
+    "src": 384,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 2021, en France, certains appareils comme les téléphones portables affichent un indice de réparabilité : une note sur 10 qui dit s'ils sont faciles à réparer.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 384,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "consommateur malin",
+     "réparer",
+     "échanger",
+     "troc",
+     "donner",
+     "d'occasion"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 384,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-19"
+}

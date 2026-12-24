@@ -7,19 +7,24 @@ import '../app/impression.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/devoirs.dart';
+import '../data/familles.dart';
 import '../data/kits.dart';
 import '../data/monde.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_devoir.dart';
 import '../widgets/carte_kit.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/fete.dart';
+import '../widgets/perfect.dart';
 import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
+import 'jeu_cartes.dart';
 import 'kits.dart';
 import 'monde.dart';
 import 'onboarding.dart';
@@ -81,6 +86,7 @@ class Sorties extends StatelessWidget {
 enum Vue {
   equipes('Équipes', Icons.groups_rounded),
   cartes('Cartes', Icons.style_rounded),
+  devoirs('Devoirs', Icons.park_rounded),
   diplomes('Diplômes', Icons.workspace_premium_rounded),
   monde('Monde', Icons.public_rounded),
   jeux('Jeux', Icons.content_cut_rounded);
@@ -126,6 +132,8 @@ class _EcranAlbumState extends State<EcranAlbum> {
             _Score(a),
             const SizedBox(height: 14),
             _ChoixCollection(p),
+            const SizedBox(height: 14),
+            GrosBouton(key: const Key('jeu-cartes'), texte: 'Le jeu des cartes', sousTexte: 'Familles, duels et cartes $nomUltra', icone: Icons.auto_awesome_rounded, couleur: ElementCarte.ether.couleur, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeuCartes(contenu: widget.contenu, progres: p)))),
             const SizedBox(height: 10),
             TextButton.icon(
               key: const Key('regle-cartes'),
@@ -154,7 +162,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             ]),
           ]),
         ),
-        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a), Vue.monde => [_bloc([VueMonde(contenu: widget.contenu, progres: p)])], Vue.jeux => _vueJeux(context) },
+        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a), Vue.monde => [_bloc([VueMonde(contenu: widget.contenu, progres: p)])], Vue.jeux => _vueJeux(context), Vue.devoirs => _vueDevoirs(context) },
       ]);
 
   SliverPadding _bloc(List<Widget> enfants) => SliverPadding(padding: const EdgeInsets.fromLTRB(18, 0, 18, 14), sliver: SliverList.list(children: enfants));
@@ -175,10 +183,10 @@ class _EcranAlbumState extends State<EcranAlbum> {
     final pages = entamees.fold(1, (n, s) => n + PageEquipe.pages(a, s));
     return [
       _bloc([
-        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; Renardeau est le capitaine !', style: t.bodyMedium),
+        Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; son prof est le capitaine !', style: t.bodyMedium),
         if (entamees.isNotEmpty) ...[
           const SizedBox(height: 12),
-          Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Renardeau', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
+          Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Riko', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
           const SizedBox(height: 6),
           Text('Mon album en papier : la couverture et mes équipes, $pages pages.', textAlign: TextAlign.center, style: t.bodySmall),
         ],
@@ -188,6 +196,44 @@ class _EcranAlbumState extends State<EcranAlbum> {
             album: a,
             onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranEquipe(salle: salles[i], contenu: widget.contenu, progres: p))),
           )),
+    ];
+  }
+
+  FamilleDevoir? famille;
+
+  /// Les cartes des devoirs : la nature (arbres et fleurs), le matériel, et les objets du jeu des éléments.
+  List<Widget> _vueDevoirs(BuildContext context) {
+    final gagnees = p.cartesDevoirs, faits = {for (final c in gagnees) c.id};
+    final liste = famille == null ? gagnees.reversed.toList() : CarteDevoir.de(famille!);
+    int n(FamilleDevoir f) => gagnees.where((c) => c.famille == f).length;
+    return [
+      _bloc([
+        Text(gagnees.isEmpty ? 'Fais ton premier devoir, en bas d\'une leçon : il te fait gagner une carte et des crédits !' : 'Un devoir, une carte ! Tu en as gagné ${gagnees.length} sur ${CarteDevoir.toutes.length}.', style: Theme.of(context).textTheme.bodyMedium),
+        const SizedBox(height: 10),
+        Center(child: Credits('${p.creditsAventure} crédits pour l\'aventure', taille: 18)),
+        const SizedBox(height: 10),
+        Wrap(spacing: 8, runSpacing: 4, children: [
+          for (final f in [null, ...FamilleDevoir.values])
+            ChoiceChip(
+              key: Key('famille-${f?.name ?? 'gagnees'}'),
+              showCheckmark: false,
+              avatar: f == null ? null : Icon(iconeDevoir(f), size: 19, color: famille == f ? Colors.white : couleurDevoir(f)),
+              label: Text(f == null ? 'Gagnées' : '${f.nom} ${n(f)}/${CarteDevoir.de(f).length}'),
+              labelStyle: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: famille == f ? Colors.white : Couleurs.encre),
+              selected: famille == f,
+              selectedColor: f == null ? Couleurs.orange : couleurDevoir(f),
+              onSelected: (_) => setState(() => famille = f),
+            ),
+        ]),
+      ]),
+      _grille(190, tailleCarte.aspectRatio, liste.length, (context, i) {
+        final c = liste[i], g = faits.contains(c.id), f = FamilleCartes(widget.contenu.activites.firstWhere((a) => a.num == c.num), Album(widget.contenu, p));
+        return GestureDetector(
+          key: Key('carte-devoir-${c.num}'),
+          onTap: !g ? null : () => voirCarteDevoir(context, f),
+          child: RectoDevoir(f, gagnee: g),
+        );
+      }),
     ];
   }
 
@@ -230,16 +276,16 @@ class _EcranAlbumState extends State<EcranAlbum> {
       _bloc([
         Carte(
           child: Column(children: [
-            GestureDetector(key: const Key('grand-diplome'), onTap: () => _voirDiplome(a.grandDiplome, 'Diplome-Renardeau'), child: FeuilleAffichee(a.grandDiplome)),
+            GestureDetector(key: const Key('grand-diplome'), onTap: () => _voirDiplome(a.grandDiplome, 'Diplome-Riko'), child: FeuilleAffichee(a.grandDiplome)),
             const SizedBox(height: 12),
-            Sorties(cle: 'grand-diplome', onTap: (i) => _diplomes([a.grandDiplome], 'Diplome-Renardeau', i)),
+            Sorties(cle: 'grand-diplome', onTap: (i) => _diplomes([a.grandDiplome], 'Diplome-Riko', i)),
           ]),
         ),
         const SizedBox(height: 14),
         Text('Complète une équipe pour gagner son diplôme, avec ta note et tes étoiles.', style: Theme.of(context).textTheme.bodyMedium),
         if (gagnes.length > 1) ...[
           const SizedBox(height: 10),
-          Sorties(cle: 'diplomes', onTap: (i) => _diplomes([for (final d in gagnes) a.feuille(d)], 'Diplomes-Renardeau', i)),
+          Sorties(cle: 'diplomes', onTap: (i) => _diplomes([for (final d in gagnes) a.feuille(d)], 'Diplomes-Riko', i)),
         ],
       ]),
       _grille(150, 1, ordre.length, (context, i) => _VignetteDiplome(ordre[i], onTap: ordre[i].gagne ? () => _voirDiplome(a.feuille(ordre[i]), 'Diplome-${ordre[i].matiere.id}') : null)),
@@ -278,7 +324,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
         ),
         if (gagnees.isNotEmpty) ...[
           const SizedBox(height: 10),
-          Sorties(cle: 'cartes', onTap: (i) => _cartes(gagnees, 'Cartes-Renardeau${salle == null ? '' : '-${salle.id}'}', i)),
+          Sorties(cle: 'cartes', onTap: (i) => _cartes(gagnees, 'Cartes-Riko${salle == null ? '' : '-${salle.id}'}', i)),
           const SizedBox(height: 6),
           Text(
             '${gagnees.length} carte${gagnees.length > 1 ? 's' : ''}, ${(gagnees.length / 9).ceil()} feuille${gagnees.length > 9 ? 's' : ''} A4. Pour le dos des cartes, choisissez « recto verso, bord long ».',
@@ -324,7 +370,25 @@ Future<void> voirCarte(BuildContext context, Progres progres, CarteAlbum c, Meta
           Flexible(child: CarteARetourner(recto: RectoCarte(c, m), verso: VersoFiche(c), mystere: VersoCarte(c.collection), eclat: m.eclat)),
           const SizedBox(height: 8),
           const Text('Touche ou fais glisser la carte pour la retourner', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
-          const SizedBox(height: 12),
+          const SizedBox(height: 10),
+          if (!c.maitresse) ...[
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              BoutonInfo(key: const Key('info-carte'), couleur: ElementCarte.deMatiere(c.matiere.id).couleur, clips: ['cartes-${ElementCarte.deMatiere(c.matiere.id).name}', if (effetsDuel.containsKey(c.code)) 'cartes-effet-${c.code}', 'cartes-evolution']),
+              if (m != Metal.bronze) ...[
+                const SizedBox(width: 10),
+                Flexible(
+                  child: FilledButton.icon(
+                    key: const Key('metamorphose'),
+                    style: FilledButton.styleFrom(backgroundColor: Couleurs.violet, side: const BorderSide(color: Colors.white, width: 2.5), padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11)),
+                    onPressed: () => Metamorphose.montrer(context, c, m, ElementCarte.deMatiere(c.matiere.id)),
+                    icon: const Icon(Icons.bolt_rounded, size: 26),
+                    label: const FittedBox(child: Text('Métamorphose', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19))),
+                  ),
+                ),
+              ],
+            ]),
+            const SizedBox(height: 10),
+          ],
           Sorties(cle: 'carte', onTap: (i) => sortirPdf(context, progres, nom: 'Carte-${c.nom}', imprimer: i, fabriquer: (av) => pdfCartes(context, [carteDeLecon(c, m)], avance: av))),
         ]),
       ),
@@ -344,8 +408,8 @@ class _ChoixCollection extends StatelessWidget {
               child: Carte(
                 key: Key('collection-${c.name}'),
                 padding: const EdgeInsets.all(8),
-                couleur: p.collection == c ? const [Color(0xFFE3F3E9), Color(0xFFFFE6F1)][c.index] : Colors.white,
-                bord: p.collection == c ? const [Couleurs.sapin, Color(0xFFC2457F)][c.index] : null,
+                couleur: p.collection == c ? c.clair : Colors.white,
+                bord: p.collection == c ? c.couleur : null,
                 onTap: () => p.choisirCollection(c),
                 child: Row(children: [
                   ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset(c.image(c.vedette), width: 52, height: 52, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox(width: 52, height: 52))),
@@ -381,7 +445,7 @@ class _Score extends StatelessWidget {
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Text('Score total Renardeau', style: TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w800)),
+                const Text('Score total Riko', style: TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w800)),
                 Text('${a.score}', key: const Key('score'), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 52, height: 1, color: Couleurs.or)),
                 for (final (nom, n) in a.detailScore)
                   if (n > 0) Text('$nom : $n', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13)),

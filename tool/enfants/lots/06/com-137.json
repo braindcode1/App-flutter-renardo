@@ -1,0 +1,77 @@
+{
+ "id": "com-137",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 55,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Paysans, villes et Église",
+ "badge": "Hugo présente son cours",
+ "accroche": "Vivre au temps des cathédrales, ça vous tente ?",
+ "pages": [
+  {
+   "texte": "Remontons le temps ! À cette époque, la plupart des gens sont paysans.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les paysans",
+     "les champs"
+    ]
+   }
+  },
+  {
+   "texte": "Leur vie suit les travaux des champs : ils labourent, ils sèment, puis ils récoltent.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Les labours",
+     "Les semailles",
+     "Les moissons",
+     "Les vendanges"
+    ]
+   }
+  },
+  {
+   "texte": "En ville, il y a des marchés, des foires et des artisans : le forgeron, le cordonnier, le tisserand.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les églises romanes ont des murs épais. Les cathédrales gothiques sont hautes et lumineuses !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Église romane",
+     "lignes": [
+      "murs épais",
+      "petites fenêtres"
+     ]
+    },
+    "droite": {
+     "titre": "Gothique",
+     "lignes": [
+      "très haute",
+      "lumineuse"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les paysans donnaient à l'Église environ un dixième de leurs récoltes : c'était la dîme.",
+   "dessin": {
+    "type": "parts",
+    "total": 10,
+    "prises": 1
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un beau voyage dans le temps, Hugo !"
+ },
+ "carte": 55,
+ "pays": "dk",
+ "relu": true,
+ "date": "2027-05-17"
+}

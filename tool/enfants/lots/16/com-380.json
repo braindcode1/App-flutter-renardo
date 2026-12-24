@@ -1,0 +1,57 @@
+{
+ "id": "com-380",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 231,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le dé de la gym",
+ "badge": "Mon jeu préféré",
+ "accroche": "Riko danse. Saurez-vous tout retenir ?",
+ "pages": [
+  {
+   "texte": "Debout, on bouge ! Dans ce jeu, Riko me montre un enchaînement de gym.",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel était le premier mouvement ?"
+   }
+  },
+  {
+   "texte": "Je regarde bien, puis je touche les mouvements dans le même ordre que lui.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde Riko",
+     "Je retiens l'ordre",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Je fais travailler ma mémoire. Et rien ne m'empêche de bouger en même temps !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mémoire",
+     "attention",
+     "mouvement"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À vos baskets, on commence !",
+  "titre": "Le dé de la gym",
+  "texte": "Retrouve les mouvements dans l'ordre.",
+  "kit": "gym-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle mémoire, quelle forme, Zoé !"
+ },
+ "carte": 231,
+ "pays": "sy",
+ "relu": true,
+ "date": "2028-01-15"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "devoir-195",
+ "serie": "devoir",
+ "lecon": 195,
+ "matiere": "espagnol",
+ "eleve": "zoe",
+ "titre": "Me gusta… : mes loisirs",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Me gusta… : mes loisirs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Me gusta… : mes loisirs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 195,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu aimes, on dit Me gusta (mé gous-ta) : « j'aime ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 195
+   }
+  },
+  {
+   "texte": "Pour dire ce que tu n'aimes pas : No me gusta (no mé gous-ta).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me gusta",
+     "No me gusta",
+     "No"
+    ]
+   }
+  },
+  {
+   "texte": "Exemples : Me gusta nadar (na-dar), j'aime nager. Me gusta dibujar (di-bou-khar), j'aime dessiner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me gusta",
+     "Me gusta nadar",
+     "Me gusta dibujar"
+    ]
+   }
+  },
+  {
+   "texte": "No me gusta bailar (baï-lar), je n'aime pas danser. On dit aussi Me gusta el fútbol (el fout-bol), j'aime le football.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me gusta",
+     "No me gusta",
+     "No me gusta bailar",
+     "Me gusta el fútbol",
+     "No"
+    ]
+   }
+  },
+  {
+   "texte": "Avec plusieurs choses, on ajoute un « n » : Me gustan los animales (mé gous-tann los a-ni-ma-lès), j'aime les animaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Me gustan los animales",
+    "src": 195,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour poser la question : ¿Te gusta cantar? (té gous-ta can-tar), « aimes-tu chanter ? ». On répond Sí (si) ou No (no).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Te gusta cantar?",
+     "Sí",
+     "No"
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, une question commence par un point d'interrogation à l'envers : ¿Te gusta cantar?",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 195,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Me gusta",
+     "No me gusta",
+     "Me gusta nadar",
+     "Me gusta dibujar",
+     "No me gusta bailar",
+     "Me gusta el fútbol"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 195,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-14"
+}

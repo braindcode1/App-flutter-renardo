@@ -1,0 +1,102 @@
+{
+ "id": "devoir-018",
+ "serie": "devoir",
+ "lecon": 18,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je fais, je ne copie pas",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Je fais, je ne copie pas",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je fais, je ne copie pas.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 18,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Recopier une réponse de l'IA, c'est comme demander à quelqu'un de faire ton sport à ta place : tu ne deviens pas plus fort !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 18
+   }
+  },
+  {
+   "texte": "L'IA peut t'aider à comprendre une consigne ou te donner un indice. Mais la réponse, c'est toi qui la trouves.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "comprendre",
+     "indice"
+    ]
+   }
+  },
+  {
+   "texte": "Et ta maîtresse ou ton maître veut voir ton travail, même avec des erreurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 18,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Chez Riko, on donne d'abord un petit indice, puis un plus grand, avant de montrer la réponse : c'est comme ça qu'on apprend.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 18,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "comprendre",
+     "indice"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 18,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-18"
+}

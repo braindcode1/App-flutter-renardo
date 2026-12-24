@@ -1,0 +1,75 @@
+{
+ "id": "com-124",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 546,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Je fabrique ma maquette",
+ "badge": "Aya présente son cours",
+ "accroche": "Une feuille de papier peut-elle porter lourd ?",
+ "pages": [
+  {
+   "texte": "Une feuille plate se plie sous une gomme. Mais en accordéon, elle porte bien plus lourd !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Feuille plate",
+     "lignes": [
+      "elle se plie"
+     ]
+    },
+    "droite": {
+     "titre": "En accordéon",
+     "lignes": [
+      "elle porte lourd"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'ai utilisé cette astuce pour ma maquette de pont. Une maquette, c'est un objet en petit.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je mesure, je trace, je découpe, j'assemble. Je laisse sécher, puis je teste !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mesurer et tracer",
+     "Découper",
+     "Assembler",
+     "Tester"
+    ]
+   }
+  },
+  {
+   "texte": "Le secret des ponts et des grues, c'est le triangle : il ne se déforme pas !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le triangle"
+   }
+  },
+  {
+   "texte": "Et si mon pont penche ? Je le renforce, et je teste encore !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tester",
+     "renforcer",
+     "tester encore"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ta maquette tient bon, Aya !"
+ },
+ "carte": 546,
+ "pays": "tg",
+ "relu": true,
+ "date": "2027-05-04"
+}

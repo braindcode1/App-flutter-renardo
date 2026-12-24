@@ -1,0 +1,301 @@
+{
+ "num": 701,
+ "titre": "Je me présente en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-701.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 701",
+   "texte": "Bonjour ! Méra nam… Le verbe attend la fin de la phrase. Patience ! C'est parti !",
+   "image": "assets/images/langues/cours-701.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Je me présente en hindi"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "nam",
+     "texte": "Méra nam… : mon nom",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon nom",
+   "texte": "Méra nam : mon nom.",
+   "image": "assets/images/langues/cours-701.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.47,
+     "mot": "nam",
+     "texte": "Méra nam (मेरा नाम)",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garçon ou fille",
+   "texte": "En hindi, le verbe attend la fin de la phrase. J'habite se dit rahta pour un garçon, rahti pour une fille.",
+   "image": "assets/images/langues/cours-699.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.945,
+     "mot": "verbe",
+     "texte": "Le verbe à la fin",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.865
+    },
+    {
+     "type": "badge",
+     "au": 4.065,
+     "mot": "rahta",
+     "texte": "Rahta : un garçon",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.425
+    },
+    {
+     "type": "badge",
+     "au": 5.625,
+     "mot": "rahti",
+     "texte": "Rahti : une fille",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "↔️",
+     "texte": "kal : hier ou demain"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot kal veut dire à la fois hier et demain : c'est le verbe qui permet de savoir !"
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 11.7,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 3.31,
+     "fin": 6.52,
+     "emoji": "🙋",
+     "texte": "मेरा नाम तारा है।",
+     "dit": "Méra nam Tara hè.",
+     "sens": "Je m'appelle Tara."
+    },
+    {
+     "type": "mot",
+     "au": 6.82,
+     "repete": 8.52,
+     "fin": 11.838,
+     "emoji": "🎂",
+     "texte": "मैं ग्यारह साल का हूँ।",
+     "dit": "Main gyarah sal ka houn.",
+     "sens": "J'ai onze ans."
+    },
+    {
+     "type": "mot",
+     "au": 12.138,
+     "repete": 13.858,
+     "fin": 17.218,
+     "emoji": "🏠",
+     "texte": "मैं फ़्रांस में रहता हूँ।",
+     "dit": "Main France mén rahta houn.",
+     "sens": "J'habite en France."
+    },
+    {
+     "type": "mot",
+     "au": 17.518,
+     "repete": 19.348,
+     "emoji": "🎵",
+     "texte": "मुझे संगीत पसंद है।",
+     "dit": "Moudjhé sanguit passand hè.",
+     "sens": "J'aime la musique."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Méra nam Tara hè. Méra nam Tara hè. Main gyarah sal ka houn. Main gyarah sal ka houn. Main France mén rahta houn. Main France mén rahta houn. Moudjhé sanguit passand hè. Moudjhé sanguit passand hè."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Kal peut vouloir dire hier ou demain.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.28,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-701.webp",
+       "texte": "Mon nom",
+       "detail": "Méra nam (मेरा नाम)",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-699.webp",
+       "texte": "Garçon ou fille",
+       "detail": "Le verbe à la fin",
+       "au": 3.31
+      },
+      {
+       "emoji": "↔️",
+       "texte": "Le savais-tu ?",
+       "detail": "kal : hier ou demain",
+       "au": 7.538
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 9.004
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Méra nam : mon nom. En hindi, le verbe attend la fin de la phrase. J'habite se dit rahta pour un garçon, rahti pour une fille."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-701.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

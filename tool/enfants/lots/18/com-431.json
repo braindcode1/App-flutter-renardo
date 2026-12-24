@@ -1,0 +1,71 @@
+{
+ "id": "com-431",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 496,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "La vie cachée du sol",
+ "badge": "Sofia présente son cours",
+ "accroche": "Un cousin du crabe vit sous nos pieds ?",
+ "pages": [
+  {
+   "texte": "Sous nos pieds, c'est très animé ! Soulevez des feuilles mortes : plein d'animaux s'y cachent.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour les reconnaître, je compte leurs pattes : zéro pour le ver de terre, six pour le carabe.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Ver de terre : 0 patte",
+     "Carabe : 6 pattes",
+     "Cloporte : 14 pattes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le cloporte en a quatorze. Ce n'est pas un insecte : c'est un crustacé, comme le crabe !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le carabe",
+     "lignes": [
+      "un insecte"
+     ]
+    },
+    "droite": {
+     "titre": "Le cloporte",
+     "lignes": [
+      "un crustacé"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le ver de terre creuse des galeries. Grâce à lui, l'air et l'eau passent dans le sol.",
+   "dessin": {
+    "type": "mot",
+    "mot": "galeries"
+   }
+  },
+  {
+   "texte": "Et le mille-pattes de mon jardin ? Il n'a pas mille pattes ! Après l'observation, on remet chacun chez lui.",
+   "dessin": {
+    "type": "question",
+    "texte": "Mille pattes, vraiment ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Sofia, tu as l'œil d'une loupe !"
+ },
+ "carte": 496,
+ "pays": "mc",
+ "relu": true,
+ "date": "2028-03-06"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "com-466",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 448,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Les tables de 6, 7, 8 et 9",
+ "badge": "Jade présente son cours",
+ "accroche": "7 × 8, vous séchez ? J'ai une astuce !",
+ "pages": [
+  {
+   "texte": "Les tables de 6 à 9 font peur ? Si on connaît déjà les autres, il reste 10 résultats à apprendre !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour 7 fois 8, je compte : 5, 6, 7, 8. Oui, 56, c'est 7 fois 8 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5, 6, 7, 8",
+     "56 = 7 × 8"
+    ]
+   }
+  },
+  {
+   "texte": "La table de 8, c'est le double de la table de 4. Je fais le calcul, puis je double !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 6 = 24",
+     "24 + 24 = 48",
+     "8 × 6 = 48"
+    ]
+   }
+  },
+  {
+   "texte": "Et pour 9 fois 7 ? Je fais 10 fois 7, puis j'enlève 7 : ça donne 63.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 × 7 = 70",
+     "70 - 7 = 63",
+     "9 × 7 = 63"
+    ]
+   }
+  },
+  {
+   "texte": "Le plus fou : dans 63, 6 et 3 font 9 ! De 9 × 1 à 9 × 10, ça marche à chaque fois. Vérifiez !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et avec 9 × 8 = 72 ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tables maîtrisées, bravo Jade !"
+ },
+ "carte": 448,
+ "pays": "bb",
+ "relu": true,
+ "date": "2028-04-10"
+}

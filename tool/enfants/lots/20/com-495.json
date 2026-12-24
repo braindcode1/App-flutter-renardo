@@ -1,0 +1,73 @@
+{
+ "id": "com-495",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 618,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Le blues et le jazz",
+ "badge": "Tom présente son cours",
+ "accroche": "Jouer sans savoir la suite ? Bienvenue dans le jazz !",
+ "pages": [
+  {
+   "texte": "Dans le jazz, on part d'un air connu… puis on invente ! Ça s'appelle improviser.",
+   "dessin": {
+    "type": "mot",
+    "mot": "improviser"
+   }
+  },
+  {
+   "texte": "Avant le jazz, il y a le blues, chanté par les descendants des Africains réduits en esclavage.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Fin XIXe",
+      "texte": "le blues"
+     },
+     {
+      "date": "Début XXe",
+      "texte": "le jazz"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Ils y chantent leurs peines et leurs espoirs. Souvent, une phrase revient deux fois, et une autre répond.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une phrase",
+     "La même phrase",
+     "Une réponse"
+    ]
+   }
+  },
+  {
+   "texte": "À La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : voici le jazz !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Trompette, saxophone, piano, contrebasse, batterie… Et le swing donne envie de bouger. On essaie ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "trompette",
+     "saxophone",
+     "piano",
+     "contrebasse",
+     "batterie"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ça swingue, Tom !"
+ },
+ "carte": 618,
+ "pays": "sk",
+ "relu": true,
+ "date": "2028-05-09"
+}

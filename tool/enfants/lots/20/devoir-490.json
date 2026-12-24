@@ -1,0 +1,178 @@
+{
+ "id": "devoir-490",
+ "serie": "devoir",
+ "lecon": 490,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Leyendas de América",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Leyendas de América",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Leyendas de América.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 490,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Une leyenda (lé-yèn-da) est un récit ancien, transmis de bouche à oreille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 490
+   }
+  },
+  {
+   "texte": "Au Mexique, on raconte celle du lapin de la lune, el conejo en la luna (ko-né-kho).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mexique",
+     "lapin de la lune",
+     "el conejo en la luna"
+    ]
+   }
+  },
+  {
+   "texte": "Un jour, le dieu Quetzalcóatl, le serpent à plumes, voyage sur la Terre sous l'apparence d'un homme.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Quetzalcóatl",
+     "serpent à plumes"
+    ]
+   }
+  },
+  {
+   "texte": "Il marche longtemps ; il a faim : Tiene hambre (amm-bré).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Tiene hambre",
+    "src": 490,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Un petit lapin veut l'aider : il lui propose son herbe, puis s'offre lui-même.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 490,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Touché par sa générosité, le dieu ne lui fait aucun mal.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "générosité",
+    "src": 490,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Il le soulève très haut, et l'image du lapin reste dessinée sur la lune : El conejo está en la luna.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "El conejo está en la luna",
+    "src": 490,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Cette légende explique les taches sombres de la lune et transmet une leçon : el conejo es pequeño, pero generoso, il est petit, mais généreux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "explique",
+    "src": 490,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les taches sombres de la lune sont de grandes plaines de lave refroidie.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 490,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "On les appelle des mers, mais elles n'ont pas d'eau !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "leyenda",
+     "Mexique",
+     "lapin de la lune",
+     "el conejo en la luna",
+     "Quetzalcóatl",
+     "serpent à plumes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 490,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-05-04"
+}

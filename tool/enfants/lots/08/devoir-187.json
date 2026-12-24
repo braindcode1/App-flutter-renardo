@@ -1,0 +1,170 @@
+{
+ "id": "devoir-187",
+ "serie": "devoir",
+ "lecon": 187,
+ "matiere": "espagnol",
+ "eleve": "lina",
+ "titre": "Los días de la semana",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "Los días de la semana",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Los días de la semana.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 187,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "En espagnol, la semaine compte sept jours. Écoute et répète : lunes (lou-nèss), lundi. Martes (mar-tèss), mardi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 187
+   }
+  },
+  {
+   "texte": "Miércoles (mi-èr-co-lèss), mercredi. Jueves (khoué-bèss), jeudi. Viernes (bi-èr-nèss), vendredi. Sábado (sa-ba-do), samedi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "miércoles",
+     "jueves",
+     "viernes",
+     "sábado"
+    ]
+   }
+  },
+  {
+   "texte": "Domingo (do-min-go), dimanche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "domingo",
+    "src": 187,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le j espagnol se prononce en raclant le fond de la gorge, comme un « kh », et le v se dit presque comme un b.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 187,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Comme en français, les jours s'écrivent avec une minuscule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "minuscule",
+    "src": 187,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire quel jour on est : Hoy es lunes (oï èss lou-nèss), « aujourd'hui, c'est lundi ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lunes",
+     "Hoy es lunes"
+    ]
+   }
+  },
+  {
+   "texte": "Pour le demander : ¿Qué día es hoy? (ké di-a èss oï), « quel jour sommes-nous ? ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Qué día es hoy?",
+    "src": 187,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En espagnol, une question commence par un point d'interrogation à l'envers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 187,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Plusieurs jours espagnols viennent des noms des astres : lunes vient de la Lune, martes de la planète Mars et viernes de la planète Vénus.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 187,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "sept jours",
+     "lunes",
+     "martes",
+     "miércoles",
+     "jueves",
+     "viernes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 187,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-06"
+}

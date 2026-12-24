@@ -1,0 +1,77 @@
+{
+ "id": "com-425",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 17,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mes premiers mots d'anglais",
+ "badge": "Lucía présente son cours",
+ "accroche": "Comment dit-on « Père Noël » en anglais ?",
+ "pages": [
+  {
+   "texte": "Père Noël, en anglais, ça se dit Santa Claus ! Et Noël, c'est Christmas.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Français",
+     "lignes": [
+      "Noël",
+      "le Père Noël"
+     ]
+    },
+    "droite": {
+     "titre": "English",
+     "lignes": [
+      "Christmas",
+      "Santa Claus"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Pour apprendre, je choisis un thème que j'adore : les animaux, la nourriture ou Noël.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les animaux",
+     "la nourriture",
+     "Noël"
+    ]
+   }
+  },
+  {
+   "texte": "Une IA peut me proposer une petite liste de mots, avec une phrase pour chacun.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Un adulte m'aide à bien les prononcer. Et ensuite, je les réutilise en jouant !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je choisis un thème",
+     "Je lis les mots",
+     "Je les prononce",
+     "Je joue avec"
+    ]
+   }
+  },
+  {
+   "texte": "Alors, on essaie tous ensemble ? Un, deux, trois… Christmas !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel thème choisissez-vous ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Wonderful, Lucía !"
+ },
+ "carte": 17,
+ "pays": "de",
+ "relu": true,
+ "date": "2028-02-29"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "devoir-485",
+ "serie": "devoir",
+ "lecon": 485,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "En el mercado : acheter",
+ "badge": "Mon devoir : L'espagnol",
+ "accroche": "En el mercado : acheter",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Noé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : En el mercado : acheter.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 485,
+    "legende": "L'espagnol"
+   }
+  },
+  {
+   "texte": "Au marché, en el mercado, le vendeur dit : ¡Hola! ¿Qué quieres? (ké kié-rès), « que veux-tu ? ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 485
+   }
+  },
+  {
+   "texte": "Tu réponds poliment : Quisiera un kilo de tomates, por favor (ki-sié-ra), « je voudrais un kilo de tomates, s'il vous plaît ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 485,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour connaître le prix : ¿Cuánto cuesta? (kouann-to kouès-ta), « combien ça coûte ? », pour une chose ; ¿Cuánto cuestan? pour plusieurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Cuánto cuesta?",
+     "¿Cuánto cuestan?",
+     "plusieurs"
+    ]
+   }
+  },
+  {
+   "texte": "Réponse : Son dos euros (sonn dos é-ou-ros), « ça fait deux euros ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Son dos euros",
+    "src": 485,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Des mots utiles : las naranjas, les oranges ; los plátanos, les bananes ; las fresas, les fraises ; el pan, le pain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "las naranjas",
+     "los plátanos",
+     "las fresas",
+     "el pan"
+    ]
+   }
+  },
+  {
+   "texte": "Le vendeur demande : ¿Algo más?, « autre chose ? ». Nada más, gracias : rien d'autre, merci.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Algo más?",
+     "Nada más, gracias"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot tomate vient du nahuatl, la langue des Aztèques, qui disaient tomatl. L'espagnol nous l'a transmis !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 485,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "en el mercado",
+     "¡Hola! ¿Qué quieres?",
+     "¿Cuánto cuesta?",
+     "¿Cuánto cuestan?",
+     "plusieurs",
+     "Son dos euros"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 485,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-29"
+}

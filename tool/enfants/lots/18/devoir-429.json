@@ -1,0 +1,167 @@
+{
+ "id": "devoir-429",
+ "serie": "devoir",
+ "lecon": 429,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Je présente un exposé",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Je présente un exposé",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je présente un exposé.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 429,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un exposé, c'est expliquer un sujet à un public.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 429
+   }
+  },
+  {
+   "texte": "D'abord, choisis une question précise : « Comment vivent les pingouins ? » est mieux que « Les animaux ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "question précise",
+    "src": 429,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Cherche dans deux ou trois sources, avec un adulte, et note-les. Trie tes idées en trois parties.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux ou trois sources",
+     "trois parties"
+    ]
+   }
+  },
+  {
+   "texte": "Prévois une introduction qui annonce le sujet et une conclusion qui dit l'essentiel.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "introduction",
+     "conclusion"
+    ]
+   }
+  },
+  {
+   "texte": "Sur ton affiche, mets un titre, des images légendées et peu de texte, écrit gros.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "affiche",
+    "src": 429,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour parler, n'écris pas tout : prépare une fiche de mots-clés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fiche de mots-clés",
+    "src": 429,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Pendant l'exposé, tiens-toi droit, regarde le public, articule et ne va pas trop vite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "exposé",
+     "regarde le public"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, demande : « Avez-vous des questions ? » Si tu ne sais pas répondre, dis-le simplement : tu chercheras !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 429,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ne confonds plus : les pingouins vivent dans le nord et savent voler, les manchots vivent surtout dans le sud et ne volent pas.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 429,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "exposé",
+     "question précise",
+     "deux ou trois sources",
+     "trois parties",
+     "introduction",
+     "conclusion"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 429,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-03-04"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "com-212",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 490,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le tour de la goutte",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où part la goutte d'eau quand elle quitte la mer ?",
+ "pages": [
+  {
+   "texte": "Je suis une goutte d'eau et je pars en voyage ! Dans ce jeu, on la suit partout, sans la perdre.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où va la goutte d'eau ?"
+   }
+  },
+  {
+   "texte": "La règle est simple : je touche l'étape suivante de son voyage, de la mer au nuage et à la rivière.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde la goutte",
+     "Je cherche la suite",
+     "Je touche l'étape"
+    ]
+   }
+  },
+  {
+   "texte": "Le Soleil évapore l'eau, un nuage se forme, puis il pleut. La rivière ramène l'eau à la mer, et ça recommence !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "La mer",
+     "L'eau s'évapore",
+     "Le nuage",
+     "La pluie",
+     "La rivière"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je suis la goutte d'eau !",
+  "titre": "Le tour de la goutte",
+  "texte": "De la mer au nuage, puis à la rivière",
+  "kit": "cycle-eau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel tour de goutte, Zoé !"
+ },
+ "carte": 490,
+ "pays": "vu",
+ "relu": true,
+ "date": "2027-07-31"
+}

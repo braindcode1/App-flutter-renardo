@@ -1,0 +1,156 @@
+{
+ "id": "devoir-358",
+ "serie": "devoir",
+ "lecon": 358,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Je retiens en me posant des questions",
+ "badge": "Mon devoir : Apprendre à apprendre",
+ "accroche": "Je retiens en me posant des questions",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Mei.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je retiens en me posant des questions.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 358,
+    "legende": "Apprendre à apprendre"
+   }
+  },
+  {
+   "texte": "Relire une leçon plusieurs fois donne l'impression de la connaître… mais ce n'est pas suffisant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 358
+   }
+  },
+  {
+   "texte": "Le meilleur moyen de retenir, c'est de se tester. Lis ta leçon, puis ferme ton cahier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "retenir",
+     "se tester",
+     "ferme ton cahier"
+    ]
+   }
+  },
+  {
+   "texte": "Pose-toi une question : « Combien de pattes a une araignée ? » Essaie de répondre dans ta tête ou à voix haute.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 358,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Puis rouvre ton cahier pour vérifier : une araignée a 8 pattes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vérifier",
+    "src": 358,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Chaque fois que tu vas chercher une information dans ta mémoire, le chemin vers elle devient plus solide, comme un sentier qu'on emprunte souvent dans la forêt.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 358,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux fabriquer des cartes-questions : la question d'un côté, la réponse de l'autre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cartes-questions",
+    "src": 358,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Un adulte peut aussi te poser les questions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 358,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Des chercheurs ont montré que se tester sur une leçon aide davantage à la retenir que la relire plusieurs fois : on appelle cela « l'effet de test ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 358,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "retenir",
+     "se tester",
+     "ferme ton cahier",
+     "vérifier",
+     "cartes-questions"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 358,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-24"
+}

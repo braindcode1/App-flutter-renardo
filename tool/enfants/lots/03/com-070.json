@@ -1,0 +1,77 @@
+{
+ "id": "com-070",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 162,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Burundi",
+ "badge": "Je découvre le monde",
+ "accroche": "Dans quel pays les tambours sont-ils royaux ?",
+ "pages": [
+  {
+   "texte": "Boum, boum ! Vous entendez ? Ce sont les tambours royaux du Burundi, en Afrique.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bi.webp",
+    "legende": "Burundi"
+   }
+  },
+  {
+   "texte": "La capitale est Gitega. On y parle kirundi et français, alors on peut se comprendre !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-bi.webp",
+    "legende": "Gitega"
+   }
+  },
+  {
+   "texte": "Autrefois, c'était un royaume. Ses tambours royaux sont célèbres !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ancien royaume",
+     "tambours royaux"
+    ]
+   }
+  },
+  {
+   "texte": "Au repas : des haricots rouges aux bananes. Un mélange surprenant, non ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Haricots rouges",
+     "Bananes"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 20 fois plus petit que la France, mais 14 millions de personnes y vivent !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Taille",
+     "lignes": [
+      "20 fois plus petit",
+      "que la France"
+     ]
+    },
+    "droite": {
+     "titre": "Habitants",
+     "lignes": [
+      "14 millions"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quel rythme, Sofia !"
+ },
+ "carte": 162,
+ "pays": "bi",
+ "relu": true,
+ "date": "2027-03-11"
+}

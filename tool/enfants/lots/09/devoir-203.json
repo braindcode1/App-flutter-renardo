@@ -1,0 +1,166 @@
+{
+ "id": "devoir-203",
+ "serie": "devoir",
+ "lecon": 203,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Comment se déplacent-ils ?",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Comment se déplacent-ils ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Sofia.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Comment se déplacent-ils ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 203,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Les animaux se déplacent pour chercher leur nourriture, fuir un danger ou trouver un abri.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 203
+   }
+  },
+  {
+   "texte": "Ils ne bougent pas tous de la même façon. Le cheval marche et court sur ses quatre pattes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marche",
+     "court"
+    ]
+   }
+  },
+  {
+   "texte": "Le lièvre et la grenouille sautent grâce à leurs longues pattes arrière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sautent",
+    "src": 203,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le serpent et l'escargot rampent : ils n'ont pas de pattes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "rampent",
+    "src": 203,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les oiseaux, les chauves-souris et beaucoup d'insectes volent avec leurs ailes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "volent",
+     "ailes"
+    ]
+   }
+  },
+  {
+   "texte": "Le poisson nage grâce à ses nageoires et à sa queue. L'écureuil grimpe aux arbres avec ses griffes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nage",
+     "nageoires",
+     "grimpe"
+    ]
+   }
+  },
+  {
+   "texte": "Certains animaux savent faire plusieurs choses : le canard marche, nage et vole !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marche",
+     "nage"
+    ]
+   }
+  },
+  {
+   "texte": "Pour deviner comment un animal se déplace, regarde son corps : pattes, ailes ou nageoires.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pattes",
+     "ailes",
+     "nageoires"
+    ]
+   }
+  },
+  {
+   "texte": "En piqué, le faucon pèlerin peut dépasser 300 kilomètres à l'heure : c'est l'animal le plus rapide du monde.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 203,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marche",
+     "court",
+     "sautent",
+     "rampent",
+     "volent",
+     "ailes"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 203,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-07-22"
+}

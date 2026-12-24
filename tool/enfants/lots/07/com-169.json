@@ -1,0 +1,84 @@
+{
+ "id": "com-169",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 58,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les grands voyages",
+ "badge": "Hugo présente son cours",
+ "accroche": "Colomb cherchait l'Asie. Où est-il arrivé ?",
+ "pages": [
+  {
+   "texte": "En 1492, Christophe Colomb débarque en Amérique. Mais lui, il pensait arriver en Asie !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Il pensait voir",
+     "lignes": [
+      "l'Asie"
+     ]
+    },
+    "droite": {
+     "titre": "Il arrive en",
+     "lignes": [
+      "Amérique"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À cette époque, les Européens cherchent une route vers l'Asie pour acheter des épices.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "De nouvelles inventions les aident : la caravelle, la boussole, l'astrolabe et de meilleures cartes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la caravelle : un bateau rapide",
+     "la boussole : elle montre le nord",
+     "l'astrolabe : avec les étoiles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "De 1519 à 1522, l'expédition de Magellan fait le tour du monde. C'est la toute première fois !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1492",
+      "texte": "Colomb en Amérique"
+     },
+     {
+      "date": "1519",
+      "texte": "Départ de Magellan"
+     },
+     {
+      "date": "1522",
+      "texte": "Fin du tour du monde"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et vous, seriez-vous montés à bord d'une caravelle ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Monterais-tu à bord ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bon vent, capitaine Hugo !"
+ },
+ "carte": 58,
+ "pays": "mz",
+ "relu": true,
+ "date": "2027-06-18"
+}

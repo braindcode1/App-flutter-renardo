@@ -1,0 +1,70 @@
+{
+ "id": "com-188",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 82,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Plumes, poils ou écailles ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "La chauve-souris a-t-elle des plumes ?",
+ "pages": [
+  {
+   "texte": "La chauve-souris vole, alors elle a des plumes ? Eh non, elle a des poils !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit",
+     "lignes": [
+      "des plumes"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "des poils"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Un animal arrive. Je touche ce qui couvre son corps : des plumes, des poils ou des écailles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des plumes",
+     "des poils",
+     "des écailles"
+    ]
+   }
+  },
+  {
+   "texte": "En jouant, j'observe mieux les animaux. Le crocodile, par exemple, a des écailles !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plumes : le hibou, le cygne",
+     "Poils : le chat, l'ours",
+     "Écailles : la carpe, le lézard"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez observer les animaux avec moi !",
+  "titre": "Plumes, poils ou écailles ?",
+  "texte": "Plumes, poils ou écailles ? Je choisis.",
+  "kit": "classer-animaux",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Au poil, cet exposé, Zoé !"
+ },
+ "carte": 82,
+ "pays": "au",
+ "relu": true,
+ "date": "2027-07-07"
+}

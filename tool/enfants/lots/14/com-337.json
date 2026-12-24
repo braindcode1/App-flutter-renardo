@@ -1,0 +1,60 @@
+{
+ "id": "com-337",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 238,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Dire ce que je ressens",
+ "badge": "Fatou présente son cours",
+ "accroche": "Que faire quand ma colère déborde ?",
+ "pages": [
+  {
+   "texte": "Parfois, une émotion est si forte qu'elle déborde, comme une rivière.",
+   "dessin": {
+    "type": "mot",
+    "mot": "émotion"
+   }
+  },
+  {
+   "texte": "Alors je la dis avec des mots : « Je suis en colère parce que tu as pris mon crayon. »",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je suis…",
+     "parce que…"
+    ]
+   }
+  },
+  {
+   "texte": "On ne tape pas, on ne crie pas, on n'insulte pas. On peut aussi parler à un adulte de confiance.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon truc : je respire lentement, comme si je soufflais sur une plume. Mon cœur ralentit pour de vrai !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "je souffle",
+     "mon cœur ralentit"
+    ]
+   }
+  },
+  {
+   "texte": "On essaie tous ensemble ? On inspire… et on souffle tout doucement.",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à souffler ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci pour ces mots justes, Fatou !"
+ },
+ "carte": 238,
+ "pays": "at",
+ "relu": true,
+ "date": "2027-12-03"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "com-055",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 313,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "Les cartes postales",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un phare, un chalet : d'où vient ma carte postale ?",
+ "pages": [
+  {
+   "texte": "Quatre cartes postales arrivent : la mer, la montagne, la ville et la campagne !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mer",
+     "montagne",
+     "ville",
+     "campagne"
+    ]
+   }
+  },
+  {
+   "texte": "Riko donne un indice. Je l'écoute, puis je touche la bonne carte postale. Son nom s'affiche ensuite !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute l'indice",
+     "Je touche la carte",
+     "Son nom s'affiche"
+    ]
+   }
+  },
+  {
+   "texte": "Des dunes et un port ? C'est le littoral ! Un glacier et un chalet ? La montagne, bien sûr.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Littoral",
+     "lignes": [
+      "un phare",
+      "des dunes",
+      "un port"
+     ]
+    },
+    "droite": {
+     "titre": "Montagne",
+     "lignes": [
+      "un sommet",
+      "un glacier",
+      "un chalet"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À vous : je vois un tracteur, une étable et un verger. Où suis-je ? À la campagne !",
+   "dessin": {
+    "type": "question",
+    "texte": "Tracteur, étable, verger : où ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Vous avez du courrier !",
+  "titre": "Les cartes postales",
+  "texte": "Mer, montagne, ville ou campagne ?",
+  "kit": "paysages",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "On a envie de t'écrire, Samuel !"
+ },
+ "carte": 313,
+ "pays": "kp",
+ "relu": true,
+ "date": "2027-02-24"
+}

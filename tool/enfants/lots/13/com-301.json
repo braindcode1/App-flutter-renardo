@@ -1,0 +1,77 @@
+{
+ "id": "com-301",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 8,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Sénégal",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays où la lutte passionne autant que le foot !",
+ "pages": [
+  {
+   "texte": "Bienvenue au Sénégal, un pays d'Afrique au bord de la mer ! Sa capitale, c'est Dakar.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-sn.webp",
+    "legende": "Dakar"
+   }
+  },
+  {
+   "texte": "Là-bas, on parle français et wolof. On paie avec le franc CFA.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "français",
+     "wolof",
+     "franc CFA"
+    ]
+   }
+  },
+  {
+   "texte": "À table, je goûte le thiéboudiène : du riz au poisson.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Thiéboudiène",
+     "du riz",
+     "du poisson"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce qui m'étonne le plus : la lutte y est aussi aimée que le football !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La lutte",
+     "lignes": [
+      "un sport très aimé"
+     ]
+    },
+    "droite": {
+     "titre": "Le football",
+     "lignes": [
+      "un sport très aimé"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Et vous, vous iriez voir un match de foot ou un combat de lutte ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Foot ou lutte ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Beau voyage à Dakar, Sofia !"
+ },
+ "carte": 8,
+ "pays": "sn",
+ "relu": true,
+ "date": "2027-10-28"
+}

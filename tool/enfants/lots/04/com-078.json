@@ -1,0 +1,79 @@
+{
+ "id": "com-078",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 391,
+ "matiere": "cuisine",
+ "eleve": "aya",
+ "titre": "Goûter avec les cinq sens",
+ "badge": "Aya présente son cours",
+ "accroche": "Peut-on goûter une pomme avec ses oreilles ?",
+ "pages": [
+  {
+   "texte": "Pour manger une pomme, j'utilise mes cinq sens. Oui, même mes oreilles !",
+   "dessin": {
+    "type": "question",
+    "texte": "Goûter avec les oreilles ?"
+   }
+  },
+  {
+   "texte": "Je la vois rouge et brillante. Je la touche : elle est lisse. Je la croque et j'entends : crac !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La vue : rouge",
+     "Le toucher : lisse",
+     "L'ouïe : crac !",
+     "L'odorat : son parfum",
+     "Le goût : sucré"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Sur ma langue, elle est sucrée et un peu acide. Mais ma langue ne travaille pas toute seule !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une grande partie du goût vient de l'odeur. C'est pour ça que, le nez bouché, tout semble avoir moins de goût.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Nez libre",
+     "lignes": [
+      "plus de goût"
+     ]
+    },
+    "droite": {
+     "titre": "Nez bouché",
+     "lignes": [
+      "moins de goût"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au prochain repas, jouez au goûteur : couleur, forme, odeur, bruit et saveur !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleur",
+     "forme",
+     "odeur",
+     "bruit",
+     "saveur"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un régal pour les cinq sens, Aya !"
+ },
+ "carte": 391,
+ "pays": "pg",
+ "relu": true,
+ "date": "2027-03-19"
+}

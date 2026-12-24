@@ -1,7 +1,7 @@
 // « Cinq petits riens » : les contes de l'aventure, joués en 3D dans le monde lui-même, en plein écran. Renardeau raconte en voix
 // off, on ne le voit pas. Le héros de chaque conte est minuscule : une graine, une étincelle, une goutte, un mot, une question.
 // `v` : un enregistrement de sa voix (assets/voix/). Sans `v`, la phrase est nouvelle : son fichier attendu est contes/<conte>-<n>
-// et, tant qu'il n'existe pas, elle se lit en sous-titre, au rythme de la lecture (liste : node outils/contes-voix.mjs).
+// (ou contes/<nom>, pour une phrase ajoutée après coup) et, tant qu'il n'existe pas, elle se lit en sous-titre, au rythme de la lecture (liste : node outils/contes-voix.mjs).
 export const CONTES = {
   arbre: { titre: 'Cinq petits riens', sous: 'Prologue', plans: [
     { p: 'large', t: 'Il était une fois une forêt où l\'on n\'oubliait jamais rien.' },
@@ -44,7 +44,7 @@ export const CONTES = {
     { p: 'village', i: 3, v: 'presente-emc', t: 'En éducation civique, on apprend à vivre ensemble : comprendre ses émotions, respecter les règles, connaître la République, voter et coopérer.' },
     { p: 'temple', t: 'À quoi ça sert, d\'apprendre l\'Eau ? À savoir que tout se partage, et que chaque goutte compte.' },
   ] },
-  vent: { titre: 'Le destin d\'un mot', sous: 'Le conte du Vent', heros: 'mot', plans: [
+  vent: { titre: 'Le destin d\'un mot', sous: 'Le conte de l\'Air', heros: 'mot', plans: [
     { p: 'chute', t: 'Quelque part, quelqu\'un dit « bonjour ». Le vent l\'attrape, et l\'emporte à l\'autre bout du monde.' },
     { p: 'suivre', v: 'salle-anglais', mot: 'hello', t: 'Hello, my friend ! Dans la classe d\'anglais, tu apprends tes premiers mots, tu te présentes, et tu joues en anglais.' },
     { p: 'village', i: 2, v: 'presente-espagnol', mot: '¡hola!', t: '¡Hola! En espagnol, tu apprends à te présenter, à compter, à parler de ta famille et à découvrir les pays où l\'on parle espagnol.' },
@@ -52,18 +52,19 @@ export const CONTES = {
     { p: 'village', i: 0, v: 'presente-francais', t: 'En français, on apprend à lire et à écrire, puis à accorder les mots, à comprendre les textes et à inventer ses histoires.' },
     { p: 'village', i: 3, v: 'contes/lecon-399-3', t: 'Une fable contient une morale : une leçon pour la vie.' },
     { p: 'survol', v: 'contes/lecon-28-6', t: 'Le savais-tu ? Raconter sa journée à quelqu\'un qu\'on aime aide à se sentir mieux.' },
-    { p: 'temple', t: 'À quoi ça sert, d\'apprendre le Vent ? À dire ce qu\'on a dans le cœur, et à comprendre celui des autres.' },
+    { p: 'temple', t: 'À quoi ça sert, d\'apprendre l\'Air ? À dire ce qu\'on a dans le cœur, et à comprendre celui des autres.' },
   ] },
-  air: { titre: 'Le destin d\'une question', sous: 'Le conte de l\'Air', heros: 'question', plans: [
+  air: { titre: 'Le destin d\'une question', sous: 'Le conte de l\'Éther', heros: 'question', plans: [
     { p: 'envol', t: 'Une question est montée dans le ciel, légère comme une bulle : « Pourquoi ? »' },
     { p: 'macro', t: 'Elle aime : les enfants qui lèvent la main, même sans être sûrs. Elle n\'aime pas : les réponses trop rapides.' },
     { p: 'ciel', v: 'salle-terre', t: 'Lève les yeux ! Ici, on découvre le ciel, les ombres, les planètes… et même les volcans qui grondent !' },
     { p: 'large', v: 'contes/lecon-319-4', t: 'Depuis très longtemps, les gens relient des étoiles en imaginant des dessins : ce sont les constellations.' },
+    { p: 'large2', nom: 'air-ether', t: 'Autrefois, les savants appelaient « éther » ce qui remplit le ciel, tout là-haut. Aujourd\'hui, on dit : l\'espace.' },
     { p: 'village', i: 1, v: 'salle-temps', t: 'Tic, tac, tic, tac ! Dans la classe du temps, on découvre le jour, la nuit, les saisons et le calendrier.' },
     { p: 'village', i: 2, v: 'salle-logique', t: 'Voici la classe de logique : on y cherche des règles et on découvre les échecs.' },
     { p: 'suivre', v: 'contes/lecon-360-7', t: 'Au lieu de dire « Je n\'y arrive pas », dis « Je n\'y arrive pas encore ». Ce petit mot change tout !' },
     { p: 'survol', v: 'contes/lecon-36-2', t: 'Voter, c\'est choisir ensemble les personnes qui vont décider : construire une école, réparer une route, écrire une loi.' },
-    { p: 'temple', t: 'À quoi ça sert, d\'apprendre l\'Air ? À voir plus loin. Et à choisir, ensemble, où l\'on va.' },
+    { p: 'temple', v: 'contes/air-9', t: 'À quoi ça sert ? À voir plus loin. Et à choisir, ensemble, où l\'on va.' },
   ] },
   ile: { titre: 'L\'île qui n\'existait pas', sous: 'Le conte des artefacts', plans: [
     { p: 'large', t: 'Hier encore, cette île n\'existait pas. Elle attendait que quelqu\'un l\'imagine.' },
@@ -71,13 +72,13 @@ export const CONTES = {
     { p: 'survol', t: 'Chaque étoile gagnée devient un phare, un manège, un château.' },
     { p: 'large2', t: 'Ici, c\'est toi qui dessines le monde.' },
   ] },
-  famille: { titre: 'Les lunettes rondes', sous: 'L\'histoire de la famille Renardeau', plans: [
-    { p: 'large', t: 'Chez les Renardeau, tout le monde porte des lunettes rondes. Personne ne sait plus qui a commencé.' },
+  famille: { titre: 'Les lunettes rondes', sous: 'L\'histoire de la famille Riko', plans: [
+    { p: 'large', t: 'Chez les Riko, tout le monde porte des lunettes rondes. Personne ne sait plus qui a commencé.' },
     { p: 'proche', qui: ['meme'], t: 'Mémé Violette aime : le bruit des pages qu\'on tourne. Elle n\'aime pas : les escaliers.' },
     { p: 'proche', qui: ['papi', 'mamie'], t: 'Son fils, Papi Marron, a rencontré Mamie Mirabelle dans une file d\'attente. La file n\'avançait pas. Eux, si.' },
     { p: 'proche', qui: ['papa', 'maman'], t: 'Leur fils, Papa Rouvre, a épousé Maman Églantine. Ils lisent le même livre, chacun par un bout.' },
     { p: 'proche', qui: ['tonton', 'tata'], t: 'Leur autre fils, Tonton Basile, a épousé Tata Capucine, un jour de grand vent.' },
-    { p: 'proche', qui: ['tilleul', 'myrtille'], t: 'Tilleul, Prunelle et Myrtille sont leurs enfants. Ce sont donc les cousins de Renardeau.' },
+    { p: 'proche', qui: ['tilleul', 'myrtille'], t: 'Tilleul, Prunelle et Myrtille sont leurs enfants. Ce sont donc les cousins de Riko.' },
     { p: 'proche', qui: ['soeur', 'bebe'], t: 'Luciole, sa petite sœur, pose 97 questions par jour. Noisette, le bébé, ne répond à aucune.' },
     { p: 'large2', t: 'Une famille, à quoi ça sert ? À savoir d\'où l\'on vient, pour oser aller plus loin. Et il y a mille façons d\'en être une.' },
   ] },
@@ -85,10 +86,12 @@ export const CONTES = {
     { p: 'heros', h: 'tous', t: 'La graine, l\'étincelle, la goutte, le mot et la question se sont retrouvés un mardi, à 8 heures 28.' },
     { p: 'monte', t: 'Il n\'avait fallu qu\'une minute. Et tout ton courage.' },
     { p: 'large', t: 'Apprendre, à quoi ça sert ? À faire pousser. À inventer. À partager. À se comprendre. À choisir.' },
+    { p: 'large2', nom: 'harmonie-amour', t: 'Terre, Feu, Eau, Air, Éther. Il manquait le sixième élément. Il ne bat personne, il réunit : c\'est l\'Amour.' },
+    { p: 'monte', nom: 'harmonie-connaissance', t: 'Et l\'arbre qui les relie tous, c\'est l\'esprit : tout ce que tu sais, et tout ce que tu comprends. La connaissance.' },
     { p: 'macro2', v: 'visite-revisions', t: 'Chaque jour, je te repose quelques questions déjà vues. C\'est comme ça qu\'on n\'oublie pas !' },
-    { p: 'large2', t: 'La forêt n\'a plus rien oublié. Et toi, tu as encore tout à apprendre. Quelle chance !' },
+    { p: 'large2', v: 'contes/harmonie-5', t: 'La forêt n\'a plus rien oublié. Et toi, tu as encore tout à apprendre. Quelle chance !' },
   ] },
 };
-export const fichierVoix = (conte, i) => CONTES[conte].plans[i].v || `contes/${conte}-${i + 1}`;
+export const fichierVoix = (conte, i) => CONTES[conte].plans[i].v || `contes/${CONTES[conte].plans[i].nom || `${conte}-${i + 1}`}`;
 /** Le temps de lire une phrase sans voix (secondes). */
 export const lecture = (t) => 1.6 + t.length * 0.062;

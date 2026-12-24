@@ -46,6 +46,30 @@ export function creerRendu(canvas, { alpha = false, exposition = 1.05 } = {}) {
   return renderer;
 }
 
+/**
+ * Garde les images fluides sur un petit téléphone : quand elles traînent, l'image devient un peu moins fine, puis les ombres
+ * portées s'arrêtent (sans recompiler les matériaux). À appeler avant chaque rendu avec l'heure de l'image, en millisecondes.
+ */
+export function qualiteAuto(renderer, lumiere = null) {
+  const crans = [1.75, 1.5, 1.3, 1.1, 0.9];
+  let cran = 0, avant = null, debut = 0, n = 0, precedente = 0, vain = 0, fige = false;
+  const regler = () => { const r = Math.min(devicePixelRatio, crans[cran]); if (r !== renderer.getPixelRatio()) renderer.setPixelRatio(r); };
+  regler();
+  return (t) => {
+    if (fige) return;
+    if (avant === null || t - avant > 250) { avant = debut = t; n = 0; return; } // début, retour de veille ou chargement
+    avant = t;
+    if (++n < 30 || t - debut < 900) return;
+    const m = (t - debut) / n; debut = t; n = 0;
+    if (m < 20.5) { precedente = 0; return; }
+    vain = precedente && m > precedente * 0.94 ? vain + 1 : 0; precedente = m;
+    if (vain >= 3) { cran = Math.max(0, cran - 3); fige = true; } // ce n'est pas l'image qui coûte : inutile de la rendre floue
+    else if (cran < crans.length - 1) cran++;
+    else { fige = true; if (lumiere) { lumiere.shadow.autoUpdate = false; lumiere.shadow.intensity = 0; } }
+    regler();
+  };
+}
+
 /** Tache d'ombre ronde et floue posée au sol (sous un personnage), `largeur` × `profondeur` mètres. */
 export function ombreDouce(largeur = 1.5, profondeur = 1.1) {
   const c = document.createElement('canvas');
@@ -266,15 +290,33 @@ export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
   };
 }
 
-/** Lance la boucle d'images : `image(dt)` (dt en secondes, au plus 0,05) ; tout s'arrête quand la page est cachée. */
-export function boucleImages(renderer, image) {
-  const horloge = new THREE.Clock();
-  const tic = () => image(Math.min(horloge.getDelta(), 0.05));
-  renderer.setAnimationLoop(tic);
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) renderer.setAnimationLoop(null);
-    else { horloge.getDelta(); renderer.setAnimationLoop(tic); }
-  });
+/**
+ * Le temps entre deux images, lissé : un téléphone affiche rarement ses images à intervalle régulier, et un pas de temps
+ * irrégulier fait trembler tout ce qui bouge. Le temps total reste juste : ce qui est retenu est rendu aux images suivantes.
+ */
+export function tempsLisse(plafond = 0.05) {
+  let avant = null, moyenne = 1 / 60, reste = 0;
+  return (t) => {
+    const brut = avant === null ? 1 / 60 : t - avant > 400 ? plafond : Math.max(0, (t - avant) / 1000); // très lent ou retour de veille : un pas entier
+    if (avant === null || t - avant > 400) { moyenne = brut; reste = 0; }
+    avant = t; moyenne += (brut - moyenne) * 0.15; reste += brut;
+    const dt = Math.min(plafond, Math.max(0.001, moyenne + (reste - moyenne) * 0.2));
+    reste = Math.min(0.1, reste - dt); return dt;
+  };
+}
+
+/** Met la scène en veille ou la réveille ; l'application l'appelle (window.dormir) quand la page 3D n'est plus à l'écran. */
+export function veiller(lancer, arreter) {
+  let dort = !!window.__dort, tourne = false;
+  const maj = () => { const oui = !dort && !document.hidden; if (oui === tourne) return; tourne = oui; if (oui) lancer(); else arreter(); };
+  window.dormir = (oui) => { dort = window.__dort = !!oui; maj(); };
+  document.addEventListener('visibilitychange', maj); maj();
+}
+
+/** Lance la boucle d'images : `image(dt)` (dt lissé, en secondes, au plus `plafond`) ; tout s'arrête quand la page est cachée. */
+export function boucleImages(renderer, image, plafond = 0.05, qualite = null) {
+  let pas = tempsLisse(plafond);
+  veiller(() => { pas = tempsLisse(plafond); renderer.setAnimationLoop((t) => { qualite?.(t); image(pas(t)); }); }, () => renderer.setAnimationLoop(null));
 }
 
 /**

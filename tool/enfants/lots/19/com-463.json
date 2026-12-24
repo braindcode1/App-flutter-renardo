@@ -1,0 +1,70 @@
+{
+ "id": "com-463",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 26,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Mon image, mon choix",
+ "badge": "Lucía présente son cours",
+ "accroche": "À qui appartient la photo de votre visage ?",
+ "pages": [
+  {
+   "texte": "Une photo de mon visage, c'est une information personnelle. Elle est à moi !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une fois envoyée sur internet ou à une IA, on ne sait pas toujours où elle va.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où va ma photo ?"
+   }
+  },
+  {
+   "texte": "Alors, avant d'envoyer une photo de moi ou d'un copain, je demande l'accord d'un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je m'arrête",
+     "Je demande",
+     "On décide ensemble"
+    ]
+   }
+  },
+  {
+   "texte": "Et on ne transforme jamais une photo pour se moquer : ça peut faire très mal.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "dessiner mon avatar"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "me moquer d'une photo"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "En France, chacun a un droit sur son image. Avant de publier, on demande toujours la permission !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mon image"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Lucía, c'est très important."
+ },
+ "carte": 26,
+ "pays": "mx",
+ "relu": true,
+ "date": "2028-04-07"
+}

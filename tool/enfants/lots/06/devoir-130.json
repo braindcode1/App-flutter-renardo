@@ -1,0 +1,126 @@
+{
+ "id": "devoir-130",
+ "serie": "devoir",
+ "lecon": 130,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "L'addition en colonnes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "L'addition en colonnes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'addition en colonnes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 130,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 130
+   }
+  },
+  {
+   "texte": "On commence par la droite : 5 + 7 = 12.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 7 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "On écrit 2 et on garde 1 dizaine en retenue, qu'on pose en haut de la colonne des dizaines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 dizaine en retenue",
+    "src": 130,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Puis 1 + 4 + 3 = 8. Résultat : 82.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 + 4 + 3 = 8"
+    ]
+   }
+  },
+  {
+   "texte": "Avant de poser, on peut toujours estimer : 45 + 37, c'est environ 40 + 40, donc à peu près 80.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "45 + 37",
+     "estimer"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « retenue » vient de « retenir » : on garde le chiffre en mémoire pour la colonne suivante.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 130,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "45 + 37",
+     "unités sous les unités",
+     "1 dizaine en retenue",
+     "82",
+     "estimer"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 130,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-10"
+}

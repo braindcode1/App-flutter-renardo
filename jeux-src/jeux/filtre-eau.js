@@ -454,7 +454,7 @@ export default {
     api.boutons([]);
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Écoute Renardeau…');
+    hud.consigne('Écoute Riko…');
     hud.question(IDEE);
     api.dire(`L'eau propre ! ${IDEE}`);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Talk_with_Hands_Open' });

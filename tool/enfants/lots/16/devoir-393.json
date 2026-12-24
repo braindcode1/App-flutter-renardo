@@ -1,0 +1,147 @@
+{
+ "id": "devoir-393",
+ "serie": "devoir",
+ "lecon": 393,
+ "matiere": "cuisine",
+ "eleve": "priya",
+ "titre": "Mesurer les ingrédients",
+ "badge": "Mon devoir : La cuisine et le goût",
+ "accroche": "Mesurer les ingrédients",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Priya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mesurer les ingrédients.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 393,
+    "legende": "La cuisine et le goût"
+   }
+  },
+  {
+   "texte": "Pour réussir une recette, il faut mesurer les ingrédients.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 393
+   }
+  },
+  {
+   "texte": "Les solides, comme la farine ou le sucre, se pèsent avec une balance, en grammes (g) ou en kilogrammes (kg) : 1 kg = 1 000 g.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "balance",
+     "grammes (g)",
+     "kilogrammes (kg)"
+    ]
+   }
+  },
+  {
+   "texte": "Les liquides, comme le lait, se mesurent avec un verre doseur, en litres (L), centilitres (cL) ou millilitres (mL) : 1 L = 100 cL = 1 000 mL.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "verre doseur",
+     "litres (L)",
+     "centilitres (cL)",
+     "millilitres (mL)"
+    ]
+   }
+  },
+  {
+   "texte": "Ainsi, 50 cL de lait, c'est un demi-litre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "demi-litre",
+    "src": 393,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien lire le verre doseur, on le pose à plat et on regarde le trait à hauteur des yeux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "verre doseur",
+    "src": 393,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour deux fois plus de personnes, on prend le double de chaque ingrédient : 250 g de farine deviennent 500 g.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "double",
+    "src": 393,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Un litre d'eau pèse environ un kilogramme.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 393,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mesurer",
+     "balance",
+     "grammes (g)",
+     "kilogrammes (kg)",
+     "verre doseur",
+     "litres (L)"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 393,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-01-28"
+}

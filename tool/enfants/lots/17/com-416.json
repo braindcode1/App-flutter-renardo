@@ -1,0 +1,68 @@
+{
+ "id": "com-416",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 493,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Mes articulations",
+ "badge": "Sofia présente son cours",
+ "accroche": "Et si votre bras ne pouvait plus se plier ?",
+ "pages": [
+  {
+   "texte": "Essayez de manger sans plier le coude… Impossible ! Heureusement, on a des articulations.",
+   "dessin": {
+    "type": "question",
+    "texte": "Manger sans plier le coude ?"
+   }
+  },
+  {
+   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent. L'os, lui, est dur et ne plie pas.",
+   "dessin": {
+    "type": "mot",
+    "mot": "articulation"
+   }
+  },
+  {
+   "texte": "Le coude et le genou servent à plier. L'épaule et la hanche peuvent tourner dans plusieurs sens.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ça plie",
+     "lignes": [
+      "le coude",
+      "le genou"
+     ]
+    },
+    "droite": {
+     "titre": "Ça tourne",
+     "lignes": [
+      "l'épaule",
+      "la hanche"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "On est un peu comme un pantin en bois : il bouge là où ses morceaux sont attachés.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et mon pouce peut toucher le bout de tous mes autres doigts. Essayez, c'est très pratique !",
+   "dessin": {
+    "type": "question",
+    "texte": "Votre pouce touche-t-il tout ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Sofia, ton exposé a du ressort !"
+ },
+ "carte": 493,
+ "pays": "lc",
+ "relu": true,
+ "date": "2028-02-20"
+}

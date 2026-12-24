@@ -1,0 +1,78 @@
+{
+ "id": "com-003",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 511,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "L'eau gelée prend plus de place",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Une bouteille peut-elle casser à cause du froid ?",
+ "pages": [
+  {
+   "texte": "J'ai une expérience givrée ! On verse de l'eau dans une bouteille en plastique, pas jusqu'en haut.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On marque le niveau, puis hop, une nuit au congélateur. Le lendemain, la glace dépasse le trait !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Verser l'eau",
+     "Tracer le niveau",
+     "Congeler une nuit",
+     "Regarder la glace"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau gelée prend plus de place, mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Volume",
+     "lignes": [
+      "il augmente"
+     ]
+    },
+    "droite": {
+     "titre": "Masse",
+     "lignes": [
+      "elle reste la même"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace. Un litre de plus, incroyable !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 L d'eau",
+     "environ 11 L de glace"
+    ]
+   }
+  },
+  {
+   "texte": "Alors, jamais de bouteille pleine ni de bouteille en verre au congélateur : elle pourrait se casser !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pas de bouteille pleine",
+     "Pas de bouteille en verre"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Expérience réussie, Ibrahim !"
+ },
+ "carte": 511,
+ "pays": "uy",
+ "relu": true,
+ "date": "2027-01-03"
+}

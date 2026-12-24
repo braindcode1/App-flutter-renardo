@@ -1,0 +1,116 @@
+{
+ "id": "devoir-170",
+ "serie": "devoir",
+ "lecon": 170,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "La proportionnalité",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La proportionnalité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La proportionnalité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 170,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Deux quantités sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 170
+   }
+  },
+  {
+   "texte": "Si 3 cahiers coûtent 6 €, alors 6 cahiers coûtent 12 € (deux fois plus) et 1 cahier coûte 2 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 170,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut utiliser un tableau, passer par l'unité, ou ajouter des colonnes : 3 cahiers + 6 cahiers = 9 cahiers, donc 6 € + 12 € = 18 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tableau",
+     "unité"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : ton âge et ta taille ne sont pas proportionnels !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 170,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les cartes routières utilisent la proportionnalité : c'est l'échelle.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 170,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "proportionnelles",
+     "même nombre",
+     "tableau",
+     "unité"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 170,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-19"
+}

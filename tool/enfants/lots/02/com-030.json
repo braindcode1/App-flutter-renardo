@@ -1,0 +1,80 @@
+{
+ "id": "com-030",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 511,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le panier du goûter",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un caillou au goûter, ça te tente ?",
+ "pages": [
+  {
+   "texte": "Des choses tombent du ciel, et Riko a faim ! Il faut remplir sa boîte avec ce qui se mange.",
+   "dessin": {
+    "type": "question",
+    "texte": "Ça se mange, ou pas ?"
+   }
+  },
+  {
+   "texte": "Avec les grosses flèches, je déplace Riko pour attraper la pomme, le pain ou la crêpe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pomme",
+     "pain",
+     "crêpe",
+     "fromage",
+     "noix"
+    ]
+   }
+  },
+  {
+   "texte": "Mais le savon, la chaussette et la pile, je les laisse tomber. Sinon, je perds un cœur !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'attrape",
+     "lignes": [
+      "une fraise",
+      "un yaourt"
+     ]
+    },
+    "droite": {
+     "titre": "Je laisse tomber",
+     "lignes": [
+      "un savon",
+      "une pile"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ce jeu m'apprend à choisir très vite. Et vous, vous avez de bons réflexes ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je décide",
+     "Je bouge"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "À table avec Riko !",
+  "titre": "Le panier du goûter",
+  "texte": "Attrape seulement ce qui se mange.",
+  "kit": "panier",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Bon appétit, Lucía !"
+ },
+ "carte": 511,
+ "pays": "sv",
+ "relu": true,
+ "date": "2027-01-30"
+}

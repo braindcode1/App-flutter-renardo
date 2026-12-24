@@ -1,0 +1,66 @@
+{
+ "id": "com-399",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 358,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Afghanistan",
+ "badge": "Je découvre le monde",
+ "accroche": "Une fête avec des cerfs-volants dans le ciel !",
+ "pages": [
+  {
+   "texte": "Levez les yeux ! En Afghanistan, faire voler des cerfs-volants au Nouvel An est une tradition.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-af.webp",
+    "legende": "Afghanistan"
+   }
+  },
+  {
+   "texte": "On atterrit à Kaboul, la capitale. On y parle le pachto et le dari.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-af.webp",
+    "legende": "Kaboul"
+   }
+  },
+  {
+   "texte": "À table, je découvre le kabuli palaw : du riz aux carottes. Miam !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "kabuli palaw",
+     "riz",
+     "carottes"
+    ]
+   }
+  },
+  {
+   "texte": "C'est un pays de hautes montagnes, sans mer. Le Nowshak atteint 7 492 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Nowshak : 7 492 m",
+     "pas de mer",
+     "41 millions d'habitants"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et votre cerf-volant à vous, il serait de quelle couleur ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle couleur de cerf-volant ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Ton exposé s'envole, Kenji !"
+ },
+ "carte": 358,
+ "pays": "af",
+ "relu": true,
+ "date": "2028-02-03"
+}

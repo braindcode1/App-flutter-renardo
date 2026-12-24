@@ -1,0 +1,118 @@
+{
+ "id": "devoir-006",
+ "serie": "devoir",
+ "lecon": 6,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "L'IA se trompe aussi",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "L'IA se trompe aussi",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : L'IA se trompe aussi.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 6,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une IA qui écrit des textes devine les mots qui vont bien ensemble. La plupart du temps, ça marche très bien.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 6
+   }
+  },
+  {
+   "texte": "Mais parfois, elle invente : une date, un nom, un livre qui n'existe pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une date",
+     "un nom",
+     "un livre qui n'existe pas"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et elle le dit avec le même ton sûr que quand elle a raison !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 6,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "C'est pour ça qu'on vérifie toujours ce qu'elle dit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 6,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Quand une IA invente une information, on dit parfois qu'elle « hallucine ». Elle ne ment pas exprès : elle se trompe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 6,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "invente",
+     "une date",
+     "un nom",
+     "un livre qui n'existe pas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 6,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-06"
+}

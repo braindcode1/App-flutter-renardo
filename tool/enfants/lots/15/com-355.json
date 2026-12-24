@@ -1,0 +1,80 @@
+{
+ "id": "com-355",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 241,
+ "matiere": "emc",
+ "eleve": "fatou",
+ "titre": "Fille ou garçon, tous égaux",
+ "badge": "Fatou présente son cours",
+ "accroche": "Les garçons ne pleurent pas ? C'est faux !",
+ "pages": [
+  {
+   "texte": "Les filles et les garçons ont les mêmes droits. C'est écrit dans la loi : c'est l'égalité !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Les filles",
+     "lignes": [
+      "mêmes droits"
+     ]
+    },
+    "droite": {
+     "titre": "Les garçons",
+     "lignes": [
+      "mêmes droits"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Le foot, la danse… Il n'y a pas de jeux de filles ou de garçons. Chacun choisit ce qu'il aime !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Plus tard, une fille peut être pilote ou maçonne, et un garçon peut être infirmier ou fleuriste.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pilote",
+     "maçonne",
+     "infirmier",
+     "fleuriste"
+    ]
+   }
+  },
+  {
+   "texte": "Dire « les garçons ne pleurent pas », c'est un préjugé : une idée fausse. Tout le monde peut être triste !",
+   "dessin": {
+    "type": "mot",
+    "mot": "préjugé"
+   }
+  },
+  {
+   "texte": "En France, les femmes ont voté pour la première fois en 1945. Et si on jouait tous ensemble ?",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1945",
+      "texte": "les femmes votent"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "mêmes droits pour tous"
+     }
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo Fatou, tout le monde est d'accord !"
+ },
+ "carte": 241,
+ "pays": "kn",
+ "relu": true,
+ "date": "2027-12-21"
+}

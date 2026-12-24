@@ -1,0 +1,154 @@
+{
+ "id": "devoir-459",
+ "serie": "devoir",
+ "lecon": 459,
+ "matiere": "maths",
+ "eleve": "aya",
+ "titre": "Heures, minutes, secondes",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Heures, minutes, secondes",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Aya.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Heures, minutes, secondes.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 459,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une minute, c'est 60 secondes. Une heure, c'est 60 minutes, donc 60 × 60 = 3 600 secondes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "60 × 60 = 3 600"
+    ]
+   }
+  },
+  {
+   "texte": "Pour changer 135 secondes en minutes, je cherche combien de fois il y a 60 : 135 = 2 × 60 + 15.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 459,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Cela fait 2 min 15 s. À l'inverse, 3 min 40 s, c'est 3 × 60 + 40 = 220 secondes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 60 + 40 = 220"
+    ]
+   }
+  },
+  {
+   "texte": "Pour additionner des durées, je compte les minutes et les secondes à part.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "additionner",
+    "src": 459,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "2 min 45 s + 1 min 30 s : 2 + 1 = 3 minutes et 45 + 30 = 75 secondes. Mais 75 secondes, c'est 1 min 15 s !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 + 1 = 3",
+     "45 + 30 = 75"
+    ]
+   }
+  },
+  {
+   "texte": "Le total est donc 4 min 15 s. Attention aux virgules : une demi-heure, c'est 0,5 heure, mais c'est 30 minutes, pas 50 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4 min 15 s",
+     "30 minutes"
+    ]
+   }
+  },
+  {
+   "texte": "Le temps se compte par paquets de 60, pas par paquets de 100.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 459,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Compter par soixante nous vient de Mésopotamie, où l'on calculait ainsi il y a environ 4 000 ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 459,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "60 secondes",
+     "3 600 secondes",
+     "2 min 15 s",
+     "220 secondes",
+     "additionner",
+     "1 min 15 s"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 459,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-03"
+}

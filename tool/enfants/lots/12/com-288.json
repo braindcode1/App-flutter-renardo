@@ -1,0 +1,82 @@
+{
+ "id": "com-288",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 520,
+ "matiere": "chimie",
+ "eleve": "ibrahim",
+ "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+ "badge": "Ibrahim présente son cours",
+ "accroche": "Pourquoi l'huile flotte-t-elle toujours sur l'eau ?",
+ "pages": [
+  {
+   "texte": "Je verse l'huile en premier, puis l'eau. Et pourtant, l'huile finit toujours au-dessus ! Pourquoi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Pourquoi l'huile remonte-t-elle ?"
+   }
+  },
+  {
+   "texte": "L'eau et le sirop se mélangent : ils sont miscibles. L'eau et l'huile, non : elles sont non miscibles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Miscibles",
+     "lignes": [
+      "eau + sirop"
+     ]
+    },
+    "droite": {
+     "titre": "Non miscibles",
+     "lignes": [
+      "eau + huile"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je compare le même volume : 100 millilitres d'eau pèsent 100 grammes, et 100 millilitres d'huile environ 92 grammes.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "100 mL d'eau",
+     "lignes": [
+      "100 g"
+     ]
+    },
+    "droite": {
+     "titre": "100 mL d'huile",
+     "lignes": [
+      "environ 92 g"
+     ]
+    },
+    "signe": ">"
+   }
+  },
+  {
+   "texte": "Voilà la règle : à volume égal, le liquide qui a la plus petite masse va en haut !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "C'est pour ça que la vinaigrette se sépare toute seule. Pensez à la remuer avant de la servir !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je remue",
+     "Je sers",
+     "L'huile remonte"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Une expérience réussie, Ibrahim !"
+ },
+ "carte": 520,
+ "pays": "np",
+ "relu": true,
+ "date": "2027-10-15"
+}

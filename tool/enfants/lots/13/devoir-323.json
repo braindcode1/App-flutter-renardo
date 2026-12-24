@@ -1,0 +1,131 @@
+{
+ "id": "devoir-323",
+ "serie": "devoir",
+ "lecon": 323,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Transparent, translucide ou opaque ?",
+ "badge": "Mon devoir : La Terre et l'espace",
+ "accroche": "Transparent, translucide ou opaque ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lina.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Transparent, translucide ou opaque ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 323,
+    "legende": "La Terre et l'espace"
+   }
+  },
+  {
+   "texte": "Un objet transparent laisse passer la lumière et on voit nettement à travers : une vitre, de l'eau claire, un verre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 323
+   }
+  },
+  {
+   "texte": "Un objet translucide laisse passer la lumière, mais on ne voit pas nettement à travers : un papier calque, du verre dépoli, un papier sulfurisé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un papier calque",
+     "du verre dépoli",
+     "un papier sulfurisé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les formes paraissent floues. Un objet opaque ne laisse pas passer la lumière : le bois, le carton, une pierre, ta main.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "opaque",
+     "pas passer"
+    ]
+   }
+  },
+  {
+   "texte": "Un objet opaque fait une ombre bien sombre ; un objet translucide fait une ombre plus pâle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "translucide",
+     "opaque",
+     "ombre"
+    ]
+   }
+  },
+  {
+   "texte": "Pour tester un objet, place-le devant une lampe et regarde ce qui passe de l'autre côté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 323,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Le verre est fabriqué surtout à partir de sable chauffé à très haute température.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 323,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "transparent",
+     "nettement",
+     "translucide",
+     "opaque",
+     "pas passer",
+     "ombre"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 323,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-11-19"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "com-071",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 181,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Les couleurs : rojo, azul, verde…",
+ "badge": "Noé présente son cours",
+ "accroche": "Sais-tu dire « jaune » en espagnol ?",
+ "pages": [
+  {
+   "texte": "Rojo, amarillo ! Ce sont les deux couleurs principales du drapeau de l'Espagne.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rojo",
+     "amarillo"
+    ]
+   }
+  },
+  {
+   "texte": "Rojo veut dire rouge. Pour dire ce J, on souffle fort au fond de la gorge. Essayez !",
+   "dessin": {
+    "type": "mot",
+    "mot": "rojo"
+   }
+  },
+  {
+   "texte": "Certaines couleurs ressemblent au français : verde, blanco, rosa. Trop facile !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "verde : vert",
+     "blanco : blanc",
+     "rosa : rose"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "D'autres sont des pièges : azul veut dire bleu, et amarillo veut dire jaune !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Azul",
+     "lignes": [
+      "bleu"
+     ]
+    },
+    "droite": {
+     "titre": "Amarillo",
+     "lignes": [
+      "jaune"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je montre une feuille d'arbre et je dis : verde ! Et le ciel, comment le dites-vous ? Azul !",
+   "dessin": {
+    "type": "question",
+    "texte": "De quelle couleur est le ciel ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Muy bien, Noé!"
+ },
+ "carte": 181,
+ "pays": "kh",
+ "relu": true,
+ "date": "2027-03-12"
+}

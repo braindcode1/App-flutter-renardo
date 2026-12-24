@@ -1,0 +1,63 @@
+{
+ "id": "com-194",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 16,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le quiz du détective",
+ "badge": "Zoé présente son cours",
+ "accroche": "Et si tu enquêtais sur ton livre préféré ?",
+ "pages": [
+  {
+   "texte": "Je viens de finir un chapitre. Maintenant, je deviens détective !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Avec un adulte, je demande à l'IA de préparer quelques questions sur l'histoire.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Qui ?",
+     "Où ?",
+     "Quand ?",
+     "Pourquoi ?"
+    ]
+   }
+  },
+  {
+   "texte": "Je réponds sans regarder le livre. Ensuite, je vérifie dans le texte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "Je réponds",
+     "Je vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Se poser des questions après une lecture, ça aide à mieux retenir l'histoire !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mieux retenir"
+   }
+  },
+  {
+   "texte": "Et vous, sur quel livre allez-vous enquêter ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Sur quel livre vas-tu enquêter ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Enquête réussie, détective Zoé !"
+ },
+ "carte": 16,
+ "pays": "sm",
+ "relu": true,
+ "date": "2027-07-13"
+}

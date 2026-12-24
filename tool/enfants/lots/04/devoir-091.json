@@ -1,0 +1,131 @@
+{
+ "id": "devoir-091",
+ "serie": "devoir",
+ "lecon": 91,
+ "matiere": "anglais",
+ "eleve": "rayan",
+ "titre": "Can I ? You can't !",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Can I ? You can't !",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Can I ? You can't !",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 91,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour dire qu'on peut faire quelque chose, on utilise can ; pour dire qu'on ne peut pas, can't.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 91
+   }
+  },
+  {
+   "texte": "À la piscine : You can't run in the swimming pool. (tu ne peux pas courir à la piscine).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "can",
+     "can't"
+    ]
+   }
+  },
+  {
+   "texte": "Can you jump in the water? (peux-tu sauter dans l'eau ?) Yes, you can. (oui, tu peux).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "can",
+     "Can you jump in the water?",
+     "Yes, you can"
+    ]
+   }
+  },
+  {
+   "texte": "Au basket : You can dribble! (tu peux dribbler), You can't push your friends. (tu ne peux pas pousser tes camarades).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "can",
+     "can't",
+     "You can dribble!"
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander poliment : Can I have the scissors, please? (je peux avoir les ciseaux, s'il te plaît ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "can",
+    "src": 91,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Can sert aussi pour ce qu'on sait faire : I can swim, je sais nager.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 91,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "peut",
+     "can",
+     "ne peut pas",
+     "can't",
+     "Yes, you can",
+     "You can dribble!"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 91,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-01"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "com-462",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 316,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Îles Salomon",
+ "badge": "Je découvre le monde",
+ "accroche": "Des îles où la flûte de Pan jouait en orchestre !",
+ "pages": [
+  {
+   "texte": "On met les voiles vers l'Océanie ! Voici les îles Salomon, entourées par la mer.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-sb.webp",
+    "legende": "Îles Salomon"
+   }
+  },
+  {
+   "texte": "La capitale s'appelle Honiara. On y parle anglais, mais aussi une autre langue : le pijin.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-sb.webp",
+    "legende": "Honiara"
+   }
+  },
+  {
+   "texte": "Ici, on jouait de la flûte de Pan en orchestre. Imaginez le concert au bord de l'eau !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la flûte de Pan",
+     "en orchestre"
+    ]
+   }
+  },
+  {
+   "texte": "Et tout là-haut, le mont Popomanaseu dépasse 2 300 m. Quel nom amusant à dire !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mont Popomanaseu",
+     "2 335 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les îles sont indépendantes depuis 1978. Qui saura répéter le nom de la montagne ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Po-po-ma-na-se-u ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Kenji, tu nous as fait rêver !"
+ },
+ "carte": 316,
+ "pays": "sb",
+ "relu": true,
+ "date": "2028-04-06"
+}

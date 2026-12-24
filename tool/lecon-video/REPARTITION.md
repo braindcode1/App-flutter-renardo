@@ -11,6 +11,7 @@ Mis à jour le 22/12/2026.
 | 151 à 200 | **faite, ne pas refaire** (22/12, session « Vidéos de cours Renardeau ») | **151 à 200 faites, ne pas refaire** (23/12) | **créées, regardées et rangées, ne pas redemander** (269 images ; versions corrigées : `images-corrigees/LISEZMOI.md`) | en cours de rendu | `claude/lecons-video-101-150` | **réservé**, session « Vidéos de cours Renardeau » |
 | 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
 | 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
+| 630 à 725 | – | **faites, ne pas refaire** (24/12) | celles de l'application | montage en cours, avec les profs Laina et Barnabé (`lots-profs/monde.txt`) | `claude/cours-programme-6e` | **réservé** |
 
 La leçon 34 est faite depuis le 21/12.
 
@@ -18,6 +19,7 @@ Le 23/12, à la demande de Mika : **à partir de la leçon 325, voix et vidéos 
 
 ## Règles
 
+- **Compresser chaque vidéo avant de la mettre en ligne** : `python3 tool/compresser-video.py <vidéo>` (`tool/COMPRESSION.md`).
 1. Avant de commencer, récupère `main` et lis ce tableau, puis regarde si la branche de ta tranche existe déjà :
    `git ls-remote origin 'refs/heads/claude/lecons-video-*'`. Si elle existe, quelqu'un y travaille : reprends-la seulement
    si le propriétaire te le demande.

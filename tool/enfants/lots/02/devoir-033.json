@@ -1,0 +1,127 @@
+{
+ "id": "devoir-033",
+ "serie": "devoir",
+ "lecon": 33,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Je teste et je corrige",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Je teste et je corrige",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Je teste et je corrige.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 33,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Une IA peut se tromper, même quand elle écrit un jeu : un kart qui traverse le mur, un score qui ne monte pas, un bouton trop petit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 33
+   }
+  },
+  {
+   "texte": "Ces erreurs s'appellent des bugs. Alors on teste : on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bugs",
+     "teste"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite on le dit à l'IA avec précision : « quand le kart touche l'herbe, il doit ralentir ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 33,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On change une seule chose à la fois, puis on rejoue pour vérifier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "une seule chose à la fois",
+    "src": 33,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "C'est toi, avec l'adulte, qui décides si le jeu est réussi, pas la machine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 33,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les jeux de cette application ont été fabriqués ainsi : décrits à une IA, puis joués, vérifiés et corrigés de nombreuses fois par des adultes.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 33,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bugs",
+     "teste"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 33,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-02-02"
+}

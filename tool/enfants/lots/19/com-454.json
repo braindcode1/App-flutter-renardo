@@ -1,0 +1,78 @@
+{
+ "id": "com-454",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 243,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "La boîte à mémoire",
+ "badge": "Mon jeu préféré",
+ "accroche": "Votre mémoire est-elle plus forte qu'une maison fermée ?",
+ "pages": [
+  {
+   "texte": "Riko range des objets dans sa maison, puis la maison se ferme. Et moi, je dois m'en souvenir !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où est rangé chaque objet ?"
+   }
+  },
+  {
+   "texte": "Je regarde bien, je dis de mémoire où est chaque objet, puis je vérifie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "La maison se ferme",
+     "Je me souviens",
+     "Je vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Si je me trompe, ce n'est pas grave : je recommence, et ma mémoire s'entraîne !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je me trompe",
+     "lignes": [
+      "je recommence"
+     ]
+    },
+    "droite": {
+     "titre": "Je réussis",
+     "lignes": [
+      "je continue"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "Et pour ne pas oublier, je recommence plus tard : dans deux jours, dans une semaine, dans un mois.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Dans 2 jours",
+     "Dans une semaine",
+     "Dans un mois"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Ouvrez grand les yeux !",
+  "titre": "La boîte à mémoire",
+  "texte": "Retenez la place de chaque objet",
+  "kit": "palais-memoire",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quelle mémoire, Samuel !"
+ },
+ "carte": 243,
+ "pays": "bj",
+ "relu": true,
+ "date": "2028-03-29"
+}

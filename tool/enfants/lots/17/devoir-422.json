@@ -1,0 +1,159 @@
+{
+ "id": "devoir-422",
+ "serie": "devoir",
+ "lecon": 422,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Le passé composé",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Le passé composé",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le passé composé.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 422,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Le passé composé a deux morceaux : un auxiliaire au présent et un participe passé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 422
+   }
+  },
+  {
+   "texte": "La plupart des verbes prennent avoir : j'ai chanté, nous avons fini.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avoir",
+     "ai",
+     "avons"
+    ]
+   }
+  },
+  {
+   "texte": "Quelques verbes prennent être : aller, venir, arriver, partir, entrer, naître, tomber, rester.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "être",
+    "src": 422,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On dit : je suis tombé, il est né. Les verbes avec se prennent aussi être : elle s'est lavée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "être",
+     "suis",
+     "dit"
+    ]
+   }
+  },
+  {
+   "texte": "Le participe finit en -é pour les verbes en -er (jouer, joué) et en -i pour les verbes comme finir (fini).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "-é",
+     "-i"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres sont à apprendre : faire, fait ; dire, dit ; prendre, pris ; voir, vu ; vouloir, voulu ; pouvoir, pu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fait",
+     "dit",
+     "pris",
+     "vu",
+     "voulu",
+     "pu"
+    ]
+   }
+  },
+  {
+   "texte": "Avec être, le participe s'accorde avec le sujet : elle est tombée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "être",
+    "src": 422,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver la lettre muette d'un participe, mets-le au féminin : prise fait entendre le s de pris, dite le t de dit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 422,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "passé composé",
+     "auxiliaire",
+     "participe passé",
+     "avoir",
+     "ai",
+     "avons"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 422,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-26"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "devoir-232",
+ "serie": "devoir",
+ "lecon": 232,
+ "matiere": "chimie",
+ "eleve": "chloe",
+ "titre": "Transformation : on ne peut pas revenir en arrière",
+ "badge": "Mon devoir : La matière",
+ "accroche": "Transformation : on ne peut pas revenir en arrière",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Chloé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Transformation : on ne peut pas revenir en arrière.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 232,
+    "legende": "La matière"
+   }
+  },
+  {
+   "texte": "Quand un glaçon fond, l'eau change d'état mais reste de l'eau.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 232
+   }
+  },
+  {
+   "texte": "Si on la remet au congélateur, on retrouve de la glace. C'est un changement d'état : on peut revenir en arrière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "changement d'état",
+    "src": 232,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Mais quand on fait cuire un œuf, quand une bûche brûle ou quand un clou rouille, de nouvelles substances apparaissent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nouvelles substances",
+    "src": 232,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On voit un blanc devenu solide, de la cendre et des fumées, de la rouille. C'est une transformation chimique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "transformation chimique",
+    "src": 232,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On ne peut pas retrouver l'œuf cru ni la bûche entière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 232,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Des indices montrent une transformation : un changement de couleur, une nouvelle odeur, des bulles de gaz, de la chaleur ou de la lumière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "changement de couleur",
+     "nouvelle odeur",
+     "bulles de gaz"
+    ]
+   }
+  },
+  {
+   "texte": "La rouille se forme quand le fer est en contact avec l'air et l'eau : c'est pour cela qu'un vélo laissé sous la pluie rouille plus vite.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 232,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "fond",
+     "changement d'état",
+     "nouvelles substances",
+     "transformation chimique",
+     "changement de couleur",
+     "nouvelle odeur"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 232,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-20"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "devoir-148",
+ "serie": "devoir",
+ "lecon": 148,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "La multiplication posée",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "La multiplication posée",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La multiplication posée.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 148,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Au CE2, on connaît les tables de multiplication. Dans 6 × 7 = 42, 6 et 7 sont les facteurs et 42 est le produit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "6 × 7 = 42"
+    ]
+   }
+  },
+  {
+   "texte": "Pour poser 124 × 3 : 3 × 4 = 12, j'écris 2 et je retiens 1 ; 3 × 2 = 6, plus 1 = 7 ; 3 × 1 = 3.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "3 × 4 = 12",
+     "3 × 2 = 6",
+     "3 × 1 = 3"
+    ]
+   }
+  },
+  {
+   "texte": "Résultat : 372. Avant, j'estime : 124 × 3, c'est environ 100 × 3 = 300.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "100 × 3 = 300"
+    ]
+   }
+  },
+  {
+   "texte": "Si je trouve 3 720, je sais que je me suis trompé !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 148,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les tables de multiplication sont apprises par cœur depuis plus de 2 000 ans, déjà en Chine ancienne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 148,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "tables de multiplication",
+     "facteurs",
+     "produit",
+     "124 × 3",
+     "372",
+     "estime"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 148,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-05-28"
+}

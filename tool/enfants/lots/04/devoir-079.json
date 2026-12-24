@@ -1,0 +1,138 @@
+{
+ "id": "devoir-079",
+ "serie": "devoir",
+ "lecon": 79,
+ "matiere": "anglais",
+ "eleve": "rayan",
+ "titre": "One, two, three ! Les nombres et les couleurs",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "One, two, three ! Les nombres et les couleurs",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : One, two, three ! Les nombres et les couleurs.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 79,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour compter en anglais : one (1), two (2), three (3), four (4), five (5).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 79
+   }
+  },
+  {
+   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux, j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "One, two, buckle my shoe",
+     "three, four, shut the door"
+    ]
+   }
+  },
+  {
+   "texte": "Les couleurs : red (rouge), blue (bleu), green (vert), white (blanc), brown (marron).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "red",
+     "blue",
+     "green",
+     "white",
+     "brown"
+    ]
+   }
+  },
+  {
+   "texte": "Pour dire ta couleur préférée : My favourite colour is green.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "green",
+    "src": 79,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Dans green, on fait durer le son « i » très longtemps !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "green",
+    "src": 79,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, la couleur se place avant le mot : on dit a red apple, mot à mot « une rouge pomme » !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 79,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five",
+     "One, two, buckle my shoe"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 79,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-20"
+}

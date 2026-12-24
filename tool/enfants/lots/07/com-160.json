@@ -1,0 +1,70 @@
+{
+ "id": "com-160",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 229,
+ "matiere": "ia",
+ "eleve": "samuel",
+ "titre": "El memory del cuerpo",
+ "badge": "Mon jeu préféré",
+ "accroche": "« La nariz », c'est où sur mon visage ?",
+ "pages": [
+  {
+   "texte": "Touchez votre nariz ! Vous avez trouvé ? C'est le nez, en espagnol.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la nariz",
+     "le nez"
+    ]
+   }
+  },
+  {
+   "texte": "Riko montre une partie de son corps, et je touche son nom en espagnol. La main ? La mano !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Riko montre",
+     "lignes": [
+      "la main"
+     ]
+    },
+    "droite": {
+     "titre": "Je touche",
+     "lignes": [
+      "la mano"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "J'apprends les mots de la tête aux pieds : la cabeza, el brazo, la pierna, el pie !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la cabeza : la tête",
+     "el brazo : le bras",
+     "la pierna : la jambe",
+     "el pie : le pied"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez jouer avec Riko et moi !",
+  "titre": "El memory del cuerpo",
+  "texte": "Je trouve le nom espagnol du corps.",
+  "kit": "cuerpo-renardeau",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "¡De la cabeza a los pies! Bravo !"
+ },
+ "carte": 229,
+ "pays": "kn",
+ "relu": true,
+ "date": "2027-06-09"
+}

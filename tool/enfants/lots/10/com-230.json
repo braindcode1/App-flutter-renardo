@@ -1,0 +1,69 @@
+{
+ "id": "com-230",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 173,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "La cocotte tricolore",
+ "badge": "Mon jeu préféré",
+ "accroche": "Bleu, blanc, rouge : connaissez-vous la République ?",
+ "pages": [
+  {
+   "texte": "Savez-vous peindre notre drapeau dans le bon ordre ? Dans ce jeu, c'est le premier défi !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bleu",
+     "blanc",
+     "rouge"
+    ]
+   }
+  },
+  {
+   "texte": "Je peins le drapeau bande par bande. Ensuite, je réponds à des questions sur les symboles de la République.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je peins le drapeau",
+     "J'écoute la question",
+     "Je réponds"
+    ]
+   }
+  },
+  {
+   "texte": "On y rencontre Marianne et son bonnet phrygien, le coq, et notre hymne, La Marseillaise.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Marianne et son bonnet phrygien",
+     "Le coq",
+     "La Marseillaise"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et la fête nationale, c'est quel jour ? Le 14 juillet, avec des feux d'artifice !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel jour est la fête nationale ?"
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je peins le drapeau français !",
+  "titre": "La cocotte tricolore",
+  "texte": "Bande par bande, puis place aux questions",
+  "kit": "drapeau-tricolore",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Vive ton exposé, Zoé !"
+ },
+ "carte": 173,
+ "pays": "de",
+ "relu": true,
+ "date": "2027-08-18"
+}

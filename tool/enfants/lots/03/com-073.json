@@ -1,0 +1,66 @@
+{
+ "id": "com-073",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 352,
+ "matiere": "logique",
+ "eleve": "chloe",
+ "titre": "L'échiquier et ses cases",
+ "badge": "Chloé présente son cours",
+ "accroche": "64 cases, 32 pièces : qui commence ?",
+ "pages": [
+  {
+   "texte": "L'échiquier a 8 rangées de 8 cases. Ça fait 64 cases, tour à tour claires et foncées !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "8 × 8 = 64 cases"
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien le poser, un truc : la case du coin en bas à droite est toujours claire.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Chaque joueur reçoit 16 pièces : un roi, une dame, 2 tours, 2 fous, 2 cavaliers et 8 pions.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1 roi et 1 dame",
+     "2 tours",
+     "2 fous",
+     "2 cavaliers",
+     "8 pions"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Chaque case a un nom : une lettre et un chiffre. Voici e4 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "colonne e + rangée 4",
+     "= case e4"
+    ]
+   }
+  },
+  {
+   "texte": "Et qui commence la partie ? Toujours les Blancs ! Qui veut jouer avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui joue en premier ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Échec et mat, Chloé !"
+ },
+ "carte": 352,
+ "pays": "mx",
+ "relu": true,
+ "date": "2027-03-14"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "com-329",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 197,
+ "matiere": "monde",
+ "eleve": "adam",
+ "titre": "Guyana",
+ "badge": "Je découvre le monde",
+ "accroche": "Un pays d'Amérique du Sud qui parle anglais !",
+ "pages": [
+  {
+   "texte": "On s'envole pour l'Amérique du Sud, au Guyana ! La capitale, c'est Georgetown.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gy.webp",
+    "legende": "Georgetown"
+   }
+  },
+  {
+   "texte": "On y parle anglais et créole. C'est une ancienne colonie britannique, indépendante depuis 1966.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "anglais",
+     "créole",
+     "indépendant en 1966"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au menu : du pepperpot, un ragoût épicé. Attention, ça pique !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pepperpot",
+     "ragoût",
+     "épicé"
+    ]
+   }
+  },
+  {
+   "texte": "Et le sport, là-bas ? On joue au cricket ! Ses voisins sont le Brésil, le Suriname et le Venezuela.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-gy.webp",
+    "legende": "Guyana"
+   }
+  },
+  {
+   "texte": "Et vous, vous avez déjà essayé le cricket ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut jouer au cricket ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Superbe escale, Adam !"
+ },
+ "carte": 197,
+ "pays": "gy",
+ "relu": true,
+ "date": "2027-11-25"
+}

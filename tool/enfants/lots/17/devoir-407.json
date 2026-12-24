@@ -1,0 +1,145 @@
+{
+ "id": "devoir-407",
+ "serie": "devoir",
+ "lecon": 407,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Deux lettres, un seul son : ou, on, an, in",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Deux lettres, un seul son : ou, on, an, in",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Deux lettres, un seul son : ou, on, an, in.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 407,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Parfois, deux lettres se mettent ensemble pour faire un seul son.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 407
+   }
+  },
+  {
+   "texte": "Les lettres o et u font ou, comme dans hibou. Les lettres o et n font on, comme dans savon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "hibou",
+     "savon"
+    ]
+   }
+  },
+  {
+   "texte": "Les lettres a et n font an, comme dans ruban. Les lettres i et n font in, comme dans lapin et sapin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "an",
+     "ruban",
+     "in",
+     "lapin",
+     "sapin"
+    ]
+   }
+  },
+  {
+   "texte": "Dans mouton, il y a deux de ces sons : mou et ton.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mouton",
+     "mou"
+    ]
+   }
+  },
+  {
+   "texte": "Pour lire, garde les deux lettres ensemble : ne dis pas « o » puis « u », dis tout de suite « ou ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "deux lettres",
+    "src": 407,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Quand tu écris, dis le mot lentement, écoute le son, puis écris ses deux lettres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "deux lettres",
+    "src": 407,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le son « an » peut aussi s'écrire avec les lettres e et n, comme dans le mot vent.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 407,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un seul son",
+     "hibou",
+     "savon",
+     "an",
+     "ruban",
+     "in"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 407,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-11"
+}

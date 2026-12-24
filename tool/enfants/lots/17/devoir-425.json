@@ -1,0 +1,155 @@
+{
+ "id": "devoir-425",
+ "serie": "devoir",
+ "lecon": 425,
+ "matiere": "francais",
+ "eleve": "leo",
+ "titre": "Expliquer par écrit",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Expliquer par écrit",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Léo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Expliquer par écrit.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 425,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "Un texte explicatif aide le lecteur à comprendre ou à faire. Prenons une cabane dans le salon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 425
+   }
+  },
+  {
+   "texte": "Commence par un titre clair : « Construire une cabane avec un drap ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "titre",
+    "src": 425,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Donne ensuite la liste du matériel : deux chaises, un drap, des coussins.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "matériel",
+    "src": 425,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Puis écris les étapes dans l'ordre et numérote-les.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "étapes dans l'ordre",
+    "src": 425,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Une étape, une action ! Choisis une forme et garde-la partout : l'infinitif (« Placer deux chaises ») ou l'impératif (« Place deux chaises »).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "infinitif",
+     "impératif"
+    ]
+   }
+  },
+  {
+   "texte": "Utilise des verbes précis : placer, étendre, fixer, au lieu de « faire » ou « mettre ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "faire",
+     "verbes précis"
+    ]
+   }
+  },
+  {
+   "texte": "Dis aussi pourquoi : « Écarter les chaises pour avoir assez de place. » Un dessin avec des légendes peut remplacer beaucoup de mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pourquoi",
+     "dessin avec des légendes"
+    ]
+   }
+  },
+  {
+   "texte": "Les plans des architectes sont des dessins qui expliquent : ils montrent aux ouvriers où placer chaque mur et chaque porte.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 425,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "texte explicatif",
+     "faire",
+     "titre",
+     "matériel",
+     "étapes dans l'ordre",
+     "infinitif"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 425,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-29"
+}

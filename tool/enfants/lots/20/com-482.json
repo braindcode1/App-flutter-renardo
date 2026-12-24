@@ -1,0 +1,67 @@
+{
+ "id": "com-482",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 96,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le memory des secours",
+ "badge": "Mon jeu préféré",
+ "accroche": "15, 17, 18, 112 : lequel faut-il appeler ?",
+ "pages": [
+  {
+   "texte": "Il y a des numéros qui peuvent sauver des vies. Avec ce jeu, je les apprends par cœur !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel numéro appeler ?"
+   }
+  },
+  {
+   "texte": "J'écoute la situation, puis je touche le bon numéro : le 15, le 17, le 18…",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "15 : le SAMU",
+     "17 : la police",
+     "18 : les pompiers"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si j'hésite ? Le 112 marche pour toute urgence grave, partout en Europe !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "112"
+    ]
+   }
+  },
+  {
+   "texte": "Au téléphone, je dis d'abord où je suis, et je raccroche en dernier. Et je n'appelle jamais pour jouer !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je dis où je suis",
+     "J'explique",
+     "Je raccroche en dernier"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Vite, quel numéro ?",
+  "titre": "Le memory des secours",
+  "texte": "Touchez le bon numéro d'urgence",
+  "kit": "numeros-urgence",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu pourrais sauver quelqu'un, Zoé !"
+ },
+ "carte": 96,
+ "pays": "mh",
+ "relu": true,
+ "date": "2028-04-26"
+}

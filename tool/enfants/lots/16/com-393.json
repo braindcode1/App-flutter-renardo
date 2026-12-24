@@ -1,0 +1,77 @@
+{
+ "id": "com-393",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 606,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Je découvre la guitare",
+ "badge": "Tom présente son cours",
+ "accroche": "Pourquoi la guitare est-elle creuse ?",
+ "pages": [
+  {
+   "texte": "La guitare a le plus souvent six cordes. Sa caisse est creuse : elle fait résonner le son !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les cordes épaisses donnent des sons graves, et les fines, des sons aigus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Corde épaisse",
+     "lignes": [
+      "son grave"
+     ]
+    },
+    "droite": {
+     "titre": "Corde fine",
+     "lignes": [
+      "son aigu"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Si j'appuie dans une case, la corde qui vibre est plus courte. Alors la note est plus aiguë !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'appuie",
+     "La corde raccourcit",
+     "La note monte"
+    ]
+   }
+  },
+  {
+   "texte": "De la plus grave à la plus aiguë, voici les cordes : mi, la, ré, sol, si, mi.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mi",
+     "la",
+     "ré",
+     "sol",
+     "si",
+     "mi"
+    ]
+   }
+  },
+  {
+   "texte": "Et si je joue plusieurs notes ensemble, ça fait un accord. On essaie ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "un accord"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Accord parfait, Tom !"
+ },
+ "carte": 606,
+ "pays": "uy",
+ "relu": true,
+ "date": "2028-01-28"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "com-366",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 622,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le théâtre d'ombres",
+ "badge": "Mon jeu préféré",
+ "accroche": "Comment faire grandir une ombre ?",
+ "pages": [
+  {
+   "texte": "Éteignez tout, le spectacle commence ! Une lampe, un mur, et voilà une ombre de loup.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "une lampe",
+     "un mur",
+     "une ombre"
+    ]
+   }
+  },
+  {
+   "texte": "Mon but : l'ombre doit remplir juste le cadre orange. Pour ça, j'approche ou j'éloigne la lampe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'approche",
+     "lignes": [
+      "la lampe est près"
+     ]
+    },
+    "droite": {
+     "titre": "J'éloigne",
+     "lignes": [
+      "la lampe est loin"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "Quand c'est bon, je valide ! Et j'observe comment la lampe change la taille de l'ombre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je bouge la lampe",
+     "J'observe l'ombre",
+     "Je valide"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Que le spectacle commence !",
+  "titre": "Le théâtre d'ombres",
+  "texte": "Règle la lampe : l'ombre suit le cadre.",
+  "kit": "theatre-ombres",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tu sors de l'ombre, bravo Lucía !"
+ },
+ "carte": 622,
+ "pays": "bd",
+ "relu": true,
+ "date": "2028-01-01"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "com-284",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 487,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "Una carta a un amigo",
+ "badge": "Noé présente son cours",
+ "accroche": "Et si on écrivait une lettre en espagnol ?",
+ "pages": [
+  {
+   "texte": "Je suis à la plage et j'écris à mon amie Ana, en espagnol ! Je commence par « Querida Ana: », avec deux points.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Pour un garçon",
+     "lignes": [
+      "Querido"
+     ]
+    },
+    "droite": {
+     "titre": "Pour une fille",
+     "lignes": [
+      "Querida"
+     ]
+    },
+    "signe": "/"
+   }
+  },
+  {
+   "texte": "Ensuite, je demande des nouvelles : ¿Qué tal? Et je dis où je suis : Estoy en la playa.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je raconte : hace sol, il y a du soleil. Nado en el mar, je nage. Como helados, je mange des glaces !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Hace sol → il y a du soleil",
+     "Nado → je nage",
+     "Como helados → des glaces !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour finir, j'écris « Un abrazo », je t'embrasse, ou « Hasta pronto », à bientôt. Et je signe !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Un abrazo",
+     "Hasta pronto"
+    ]
+   }
+  },
+  {
+   "texte": "Attention : una carta, c'est une lettre. Une carte postale se dit una postal ! Vous écrivez à qui, vous ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Una carta",
+     "lignes": [
+      "une lettre"
+     ]
+    },
+    "droite": {
+     "titre": "Una postal",
+     "lignes": [
+      "une carte postale"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Es genial, Noé !"
+ },
+ "carte": 487,
+ "pays": "dj",
+ "relu": true,
+ "date": "2027-10-11"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "com-291",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 552,
+ "matiere": "techno",
+ "eleve": "aya",
+ "titre": "Comment circulent les données ?",
+ "badge": "Aya présente son cours",
+ "accroche": "Que devient ma photo quand je l'envoie ?",
+ "pages": [
+  {
+   "texte": "J'envoie une photo, et hop, elle est découpée en petits paquets numérotés ! Suivons leur voyage.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Chaque paquet porte l'adresse de l'appareil qui doit le recevoir, comme une enveloppe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un numéro",
+     "une adresse"
+    ]
+   }
+  },
+  {
+   "texte": "Des routeurs lisent l'adresse et choisissent le chemin. À l'arrivée, l'ordinateur remet tout dans l'ordre !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Photo découpée",
+     "Routeurs",
+     "Paquets remis en ordre",
+     "Photo reçue !"
+    ]
+   }
+  },
+  {
+   "texte": "Entre les continents, presque toutes les données passent par des câbles au fond des mers, et non par satellite !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Câbles sous la mer",
+     "lignes": [
+      "presque tout"
+     ]
+    },
+    "droite": {
+     "titre": "Satellites",
+     "lignes": [
+      "très peu"
+     ]
+    },
+    "signe": ">"
+   }
+  },
+  {
+   "texte": "Et s'il manque un paquet ? Pas de panique : il peut être renvoyé !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et si un paquet se perd ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Message bien reçu, Aya !"
+ },
+ "carte": 552,
+ "pays": "md",
+ "relu": true,
+ "date": "2027-10-18"
+}

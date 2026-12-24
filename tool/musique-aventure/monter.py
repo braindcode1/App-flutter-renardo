@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Monte la bande-annonce de l'aventure à partir des images de jeux-src/outils/film-aventure.cjs : interface, titres, musiques,
-bruitages (recalculés d'après les notes du jeu) et voix de Renardeau déjà enregistrées.
+bruitages (recalculés d'après les notes du jeu) et voix de Riko déjà enregistrées.
 Usage : python3 monter.py : build/film-aventure/ → build/film-aventure.mp4"""
 import json, os, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+from scipy.ndimage import uniform_filter1d
 from scipy.signal import butter, sosfilt
 ICI = os.path.dirname(os.path.abspath(__file__)); A = os.path.join(ICI, '..', '..', 'assets'); BUILD = os.path.join(ICI, '..', '..', 'build'); F, SORTIE = os.path.join(BUILD, 'film-aventure'), os.path.join(BUILD, 'film-aventure.mp4'); IPS, SR, W, H = 30, 44100, 720, 1280
 # scène, première image, dernière, titre
-PLAN = [('arbre', 1, 120, 'Renardeau et les cinq éléments'), ('lecon', 1, 80, 'Chaque pierre est une leçon'), ('conte', 1, 264, ''), ('vilains', 22, 170, 'Saute sur les vilains !'), ('roi', 20, 125, 'Trouve la fleur de lumière'), ('ami', 8, 95, 'Le petit Renardeau te protège'), ('roule', 1, 95, 'Prends le volant…'), ('air', 1, 100, '… dans les cinq mondes'), ('course', 1, 285, 'Cours contre tes amis'), ('garage', 1, 55, 'Gagne des karts'), ('atelier', 1, 162, 'Dessine ta piste'), ('tunnel', 14, 125, 'Construis ton île'), ('ile', 118, 255, ''), ('fin', 1, 135, "Apprendre, c'est l'aventure")]
+PLAN = [('arbre', 1, 120, 'Riko et les six éléments'), ('lecon', 1, 80, 'Chaque pierre est une leçon'), ('conte', 1, 264, ''), ('vilains', 22, 170, 'Saute sur les vilains !'), ('roi', 20, 125, 'Trouve la fleur de lumière'), ('ami', 8, 95, 'Le petit Riko te protège'), ('roule', 1, 95, 'Prends le volant…'), ('air', 1, 100, '… dans les cinq mondes'), ('course', 1, 285, 'Cours contre tes amis'), ('garage', 1, 55, 'Gagne des karts'), ('atelier', 1, 162, 'Dessine ta piste'), ('tunnel', 14, 125, 'Construis ton île'), ('ile', 118, 255, ''), ('fin', 1, 135, "Apprendre, c'est l'aventure")]
 MUSIQUES = [('foret', 'arbre'), ('conte', 'conte'), ('monde', 'vilains'), ('invincible', 'ami'), ('course', 'roule'), ('foret', 'garage'), ('course', 'tunnel'), ('foret', 'fin')]
 VOIX = [('intro', 'arbre', 0.4), ('contes/lecon-317-3', 'conte', 5.85), ('presente-jeux', 'course', 1.2), ('presente-fin', 'fin', 0.0)]
 police = lambda t: ImageFont.truetype(os.path.join(A, 'fonts', 'Baloo2-800.ttf'), t)
@@ -30,7 +31,7 @@ for s, a, b, txt in PLAN:
         if os.path.exists(p) and s != 'fin': h = Image.open(p).convert('RGBA').resize((W, H)); im.paste(h, (0, 0), h)
         i = k - a; e = min(1, i / 7); o = min(1, max(0, (75 - i) / 10)) if s not in ('fin',) else 1
         if e * o > 0 and s not in ('atelier', 'garage') or s in ('atelier', 'garage') and i < 40:
-            q = T.resize((int(W * (0.7 + 0.3 * e)), int(210 * (0.7 + 0.3 * e)))); q.putalpha(q.getchannel('A').point(lambda x, z=e * o: int(x * z))); im.paste(q, ((W - q.width) // 2, (820 if s != 'fin' else 880) + (210 - q.height) // 2), q)
+            q = T.resize((int(W * (0.7 + 0.3 * e)), int(210 * (0.7 + 0.3 * e)))); q.putalpha(q.getchannel('A').point(lambda x, z=e * o: int(x * z))); im.paste(q, ((W - q.width) // 2, (880 if s == 'fin' else 650 if s in ('roule', 'air', 'course', 'tunnel') else 820) + (210 - q.height) // 2), q)
         if avant is not None and i < 6: im = Image.blend(avant, im, (i + 1) / 7)
         v.stdin.write(im.tobytes()); n += 1
     avant = im
@@ -45,7 +46,7 @@ for (m, t), (_, u) in zip(M, M[1:]):
     x = lire(os.path.join(A, 'musique', 'aventure', m + '.ogg')); d = int((u - t) * SR) + SR // 4; x = np.tile(x, (d // len(x) + 1, 1))[:d].copy(); f = min(SR // 4, d // 3); x[:f] *= np.linspace(0, 1, f)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]; i = int(t * SR); mus[i:i + d] += x[:N - i] * 0.75
 # la voix : la musique baisse pendant qu'il parle
 for nom, s, t in VOIX:
-    if s in debuts: x = lire(os.path.join(A, 'voix', nom + '.mp3')); i = int((debuts[s] + t) * SR); g = np.ones(N); g[i:i + len(x)] = 0.4; k = SR // 6; g = np.convolve(g, np.ones(k) / k, 'same'); mus *= g[:, None]; poser(x, debuts[s] + t, 1.25)
+    if s in debuts: x = lire(os.path.join(A, 'voix', nom + '.mp3')); i = int((debuts[s] + t) * SR); g = np.ones(N); g[i:i + len(x)] = 0.4; k = SR // 6; g = uniform_filter1d(g, k); mus *= g[:, None]; poser(x, debuts[s] + t, 1.25)
 son += mus
 # les bruitages : les mêmes notes que dans le jeu (jeux-src/circuit-sons.js)
 rng = np.random.default_rng(3)

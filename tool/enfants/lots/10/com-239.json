@@ -1,0 +1,76 @@
+{
+ "id": "com-239",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 331,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "Les satellites et les robots de l'espace",
+ "badge": "Lina présente son cours",
+ "accroche": "Un robot tout seul sur Mars, comment fait-il ?",
+ "pages": [
+  {
+   "texte": "Sur Mars, des robots à roues roulent, prennent des photos et analysent les roches. On les appelle des rovers !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Nos ordres mettent plusieurs minutes à arriver. Le robot doit donc savoir éviter seul certains obstacles.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La Terre envoie l'ordre",
+     "Plusieurs minutes…",
+     "Le robot le reçoit"
+    ]
+   }
+  },
+  {
+   "texte": "Plus près de nous, il y a les satellites. La Lune est naturelle, mais les humains en ont lancé des milliers d'autres !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Naturel",
+     "lignes": [
+      "la Lune"
+     ]
+    },
+    "droite": {
+     "titre": "Artificiels",
+     "lignes": [
+      "lancés par",
+      "les humains"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et à se repérer sur une carte.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Prévoir la météo",
+     "Transmettre des appels",
+     "Se repérer sur une carte"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et le champion de la distance, c'est Voyager 1 : partie en 1977, cette sonde voyage encore, loin du Soleil !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Voyager 1"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé de haut vol, Lina !"
+ },
+ "carte": 331,
+ "pays": "id",
+ "relu": true,
+ "date": "2027-08-27"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "devoir-338",
+ "serie": "devoir",
+ "lecon": 338,
+ "matiere": "sport",
+ "eleve": "kenji",
+ "titre": "Courir, sauter, lancer",
+ "badge": "Mon devoir : Le sport et le corps",
+ "accroche": "Courir, sauter, lancer",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Courir, sauter, lancer.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 338,
+    "legende": "Le sport et le corps"
+   }
+  },
+  {
+   "texte": "En athlétisme, on apprend trois grandes actions.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 338
+   }
+  },
+  {
+   "texte": "Courir vite : on part au signal, on regarde droit devant, on lève les genoux et on balance les bras.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Courir vite",
+    "src": 338,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Courir longtemps, c'est différent : on va moins vite, à son rythme, pour ne pas s'essouffler.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "longtemps",
+    "src": 338,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sauter loin : on prend de l'élan, on pousse sur un seul pied, puis on retombe sur les deux pieds en pliant les genoux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Sauter loin",
+     "élan"
+    ]
+   }
+  },
+  {
+   "texte": "Lancer loin : on met le bras en arrière, le pied opposé devant (main droite, pied gauche devant), et on lance vers l'avant et vers le haut.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Lancer loin",
+    "src": 338,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi lancer précis : on vise une cible, comme un cerceau posé au sol.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "précis",
+    "src": 338,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Le guépard est l'animal terrestre le plus rapide : il peut dépasser cent kilomètres à l'heure, mais seulement sur une courte distance.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 338,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Courir vite",
+     "longtemps",
+     "Sauter loin",
+     "élan",
+     "Lancer loin",
+     "précis"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 338,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-12-04"
+}

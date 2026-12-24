@@ -1,0 +1,75 @@
+{
+ "id": "com-072",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 608,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le memory des rois",
+ "badge": "Mon jeu préféré",
+ "accroche": "Qui se cache dans les jardins du roi ?",
+ "pages": [
+  {
+   "texte": "Trois symboles sont cachés sous des étoiles dorées. Je pars les chercher dans les allées !",
+   "dessin": {
+    "type": "question",
+    "texte": "Où sont les trois symboles ?"
+   }
+  },
+  {
+   "texte": "À chaque carrefour, je choisis une allée. Quand je trouve un symbole, je dis à quel roi il appartient.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je choisis une allée",
+     "Je trouve un symbole",
+     "Je nomme le roi"
+    ]
+   }
+  },
+  {
+   "texte": "François Ier, c'est le château de Chambord. Louis XIV, c'est le château de Versailles !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "François Ier",
+     "lignes": [
+      "Chambord"
+     ]
+    },
+    "droite": {
+     "titre": "Louis XIV",
+     "lignes": [
+      "Versailles"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et à Versailles, il y a la galerie des Glaces. Quel nom ! Vous aimeriez la visiter ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Versailles",
+     "galerie des Glaces"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En route, Votre Majesté !",
+  "titre": "Le memory des rois",
+  "texte": "Trouve les trois symboles et leur roi.",
+  "kit": "jardins",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Une visite royale, Lucía !"
+ },
+ "carte": 608,
+ "pays": "bf",
+ "relu": true,
+ "date": "2027-03-13"
+}

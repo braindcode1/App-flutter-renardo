@@ -1,0 +1,76 @@
+{
+ "id": "com-486",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 615,
+ "matiere": "musique",
+ "eleve": "tom",
+ "titre": "Les accords : plusieurs notes ensemble",
+ "badge": "Tom présente son cours",
+ "accroche": "Trois accords suffisent pour des centaines de chansons ?",
+ "pages": [
+  {
+   "texte": "Une note, puis une autre, puis une autre : c'est une mélodie. Et si je les joue toutes ensemble ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Et toutes ensemble ?"
+   }
+  },
+  {
+   "texte": "Ça fait un accord ! Il faut au moins trois notes différentes, jouées en même temps.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une mélodie",
+     "lignes": [
+      "l'une après l'autre"
+     ]
+    },
+    "droite": {
+     "titre": "Un accord",
+     "lignes": [
+      "en même temps"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La recette au piano : je pars de do, je saute une note, mi, je saute encore, sol. Voilà do majeur !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "do",
+     "mi",
+     "sol"
+    ]
+   }
+  },
+  {
+   "texte": "Avec trois accords, do, fa et sol, on peut accompagner des centaines de chansons !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "do : do-mi-sol",
+     "fa : fa-la-do",
+     "sol : sol-si-ré"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si je joue les notes une par une ? C'est un arpège, un mot qui vient de la harpe !",
+   "dessin": {
+    "type": "mot",
+    "mot": "arpège"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Accord parfait, Tom !"
+ },
+ "carte": 615,
+ "pays": "md",
+ "relu": true,
+ "date": "2028-04-30"
+}

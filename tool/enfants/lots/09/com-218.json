@@ -1,0 +1,63 @@
+{
+ "id": "com-218",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 584,
+ "matiere": "sport",
+ "eleve": "noe",
+ "titre": "Arbitrer",
+ "badge": "Noé présente son cours",
+ "accroche": "Et si on jouait un match sans arbitre ?",
+ "pages": [
+  {
+   "texte": "Sans arbitre, un match peut vite devenir une dispute ! Alors, à quoi sert vraiment ce métier ?",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Un bon arbitre est impartial, attentif et clair. Il siffle pareil pour tous, même si son meilleur ami joue !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Impartial",
+     "Attentif",
+     "Clair"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il veille aussi à la sécurité : il arrête le jeu si quelqu'un est blessé.",
+   "dessin": {
+    "type": "mot",
+    "mot": "sécurité"
+   }
+  },
+  {
+   "texte": "Au football, les cartons jaune et rouge existent depuis 1970. Les couleurs se comprennent dans toutes les langues !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "carton jaune",
+     "carton rouge",
+     "1970"
+    ]
+   }
+  },
+  {
+   "texte": "Un arbitre peut se tromper, comme un joueur peut rater un but. Et on accepte sa décision !",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut arbitrer le prochain match ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Carton plein pour toi, Noé !"
+ },
+ "carte": 584,
+ "pays": "az",
+ "relu": true,
+ "date": "2027-08-06"
+}

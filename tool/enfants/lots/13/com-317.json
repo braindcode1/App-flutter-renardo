@@ -1,0 +1,59 @@
+{
+ "id": "com-317",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 406,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le voyage de la pomme",
+ "badge": "Mon jeu préféré",
+ "accroche": "Où va la pomme une fois avalée ?",
+ "pages": [
+  {
+   "texte": "J'ai croqué une pomme, et la voilà partie en voyage dans mon corps ! C'est l'idée de ce jeu.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où va la pomme ?"
+   }
+  },
+  {
+   "texte": "Je choisis où elle va, puis ce qui se passe dans chaque organe.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "la bouche",
+     "l'œsophage",
+     "l'estomac",
+     "l'intestin grêle"
+    ]
+   }
+  },
+  {
+   "texte": "Après l'intestin grêle, elle passe dans le gros intestin. Et la sortie ? Aux toilettes, bien sûr !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "l'intestin grêle",
+     "le gros intestin",
+     "la sortie, aux toilettes"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "En route, petite pomme !",
+  "titre": "Le voyage de la pomme",
+  "texte": "Guide la pomme d'un organe à l'autre.",
+  "kit": "voyage-pomme",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Quel voyage croquant, Zoé !"
+ },
+ "carte": 406,
+ "pays": "pl",
+ "relu": true,
+ "date": "2027-11-13"
+}

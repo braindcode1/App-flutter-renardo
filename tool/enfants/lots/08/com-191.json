@@ -1,0 +1,72 @@
+{
+ "id": "com-191",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 133,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Solide, liquide ou gaz ?",
+ "badge": "Mon jeu préféré",
+ "accroche": "Le vent, on le range dans quelle boîte ?",
+ "pages": [
+  {
+   "texte": "Comment ranger le vent dans un bocal ? C'est un gaz ! Dans ce jeu, j'ai trois bocaux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Solide",
+     "Liquide",
+     "Gaz"
+    ]
+   }
+  },
+  {
+   "texte": "Un objet apparaît, et je choisis son bocal. Un glaçon ? Solide ! Du lait ? Liquide !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Solide",
+     "lignes": [
+      "un glaçon",
+      "une pierre"
+     ]
+    },
+    "droite": {
+     "titre": "Liquide",
+     "lignes": [
+      "le lait",
+      "la pluie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'apprends les trois états. Même l'air qu'on ne voit pas a son bocal : c'est un gaz !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Solide : une cuillère",
+     "Liquide : l'huile",
+     "Gaz : l'air, le vent"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez remplir les bocaux avec moi !",
+  "titre": "Solide, liquide ou gaz ?",
+  "texte": "Solide, liquide ou gaz ? Je choisis.",
+  "kit": "trois-etats",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Tout est bien rangé, Zoé !"
+ },
+ "carte": 133,
+ "pays": "jo",
+ "relu": true,
+ "date": "2027-07-10"
+}

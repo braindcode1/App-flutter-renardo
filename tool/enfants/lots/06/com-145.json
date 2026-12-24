@@ -1,0 +1,76 @@
+{
+ "id": "com-145",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 376,
+ "matiere": "securite",
+ "eleve": "ines",
+ "titre": "Les numéros d'urgence",
+ "badge": "Inès présente son cours",
+ "accroche": "15, 17, 18, 112 : qui appelle-t-on ?",
+ "pages": [
+  {
+   "texte": "En cas d'urgence, quelques chiffres suffisent pour appeler à l'aide. Et l'appel est gratuit !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le 15, c'est le SAMU. Le 17, c'est la police. Et le 18, ce sont les pompiers.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "15 : le SAMU",
+     "17 : la police",
+     "18 : les pompiers",
+     "114 : SMS (personnes sourdes)"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au téléphone, je reste calme : je dis qui je suis, où je suis et ce qui se passe.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Qui je suis",
+     "Où je suis",
+     "Ce qui se passe"
+    ]
+   }
+  },
+  {
+   "texte": "Le 112 fonctionne dans tous les pays de l'Union européenne. Pratique en voyage !",
+   "dessin": {
+    "type": "mot",
+    "mot": "112"
+   }
+  },
+  {
+   "texte": "On n'appelle jamais pour s'amuser : quelqu'un a peut-être vraiment besoin d'aide.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "une vraie urgence"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "une blague"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais garder ton calme, Inès !"
+ },
+ "carte": 376,
+ "pays": "kz",
+ "relu": true,
+ "date": "2027-05-25"
+}

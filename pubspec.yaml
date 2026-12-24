@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.7.0+9
+version: 1.15.0+17
 
 environment:
   sdk: ^3.10.0
@@ -38,6 +38,10 @@ flutter:
     - assets/renardeau/
     - assets/data/
     - assets/3d/
+    - assets/3d/profs/
+    - assets/3d/eleves/
+    - assets/profs/
+    - assets/eleves/
     - assets/3d/objets/
     - assets/3d/animaux/
     - assets/3d/objets-anim/
@@ -57,6 +61,9 @@ flutter:
     - assets/musique/aventure/
     - assets/sons/
     - assets/cartes/
+    - assets/cartes/devoirs/
+    - assets/cartes/ultra/
+    - assets/carnets/
     - assets/monde/
     - assets/kits/
     - assets/drapeaux/
@@ -79,6 +86,8 @@ flutter:
     - assets/images/emc/
     - assets/images/art/
     - assets/images/techno/
+    - assets/images/langues/
+    - assets/images/cultures/
     - assets/images/musique/
     - assets/images/contes/
     - assets/images/cuisine/
@@ -116,6 +125,6 @@ flutter_launcher_icons:
   android: true
   ios: true
   image_path: "play/icone-512.png"
-  adaptive_icon_background: "#FFE7D1"
-  adaptive_icon_foreground: "play/icone-premier-plan.png"
+  adaptive_icon_background: "play/icone-fond.png"
+  adaptive_icon_foreground: "play/icone-devant.png"
   remove_alpha_ios: true

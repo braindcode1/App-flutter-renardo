@@ -1,0 +1,76 @@
+{
+ "id": "com-059",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 593,
+ "matiere": "musique",
+ "eleve": "emma",
+ "titre": "Le bruit, le son, le silence",
+ "badge": "Emma présente son cours",
+ "accroche": "Peut-on entendre une cloche dans l'espace ?",
+ "pages": [
+  {
+   "texte": "Quand je tape sur une cloche, elle tremble un peu. C'est ça, un son : quelque chose qui vibre !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je tape",
+     "La cloche vibre",
+     "J'entends « ding »"
+    ]
+   }
+  },
+  {
+   "texte": "Une porte qui claque, du papier froissé : on dit souvent que c'est un bruit, un son sans note précise.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un son",
+     "lignes": [
+      "une cloche : ding !"
+     ]
+    },
+    "droite": {
+     "titre": "Un bruit",
+     "lignes": [
+      "une porte qui claque"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour décrire un son, je cherche les bons mots : fort ou doux, long ou court, près ou loin ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Fort ou doux ?",
+     "Long ou court ?",
+     "Près ou loin ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le silence compte aussi : il laisse la musique respirer. Écoutez… Chut !",
+   "dessin": {
+    "type": "mot",
+    "mot": "silence"
+   }
+  },
+  {
+   "texte": "Et dans l'espace, on n'entend rien : il n'y a pas d'air pour porter les sons !",
+   "dessin": {
+    "type": "question",
+    "texte": "Une cloche dans l'espace ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé qui sonne bien, Emma !"
+ },
+ "carte": 593,
+ "pays": "cv",
+ "relu": true,
+ "date": "2027-02-28"
+}

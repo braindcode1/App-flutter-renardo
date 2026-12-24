@@ -1,0 +1,75 @@
+{
+ "id": "com-101",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 52,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "Les premiers rois de France",
+ "badge": "Hugo présente son cours",
+ "accroche": "Un roi de France… choisi par un vote ?",
+ "pages": [
+  {
+   "texte": "En 987, les grands seigneurs élisent leur roi : il s'appelle Hugues Capet.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "987",
+     "Hugues Capet"
+    ]
+   }
+  },
+  {
+   "texte": "Son royaume est tout petit, juste autour de Paris. Il grandira peu à peu avec les rois suivants.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au début",
+     "lignes": [
+      "tout petit",
+      "autour de Paris"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "le royaume",
+      "s'agrandit"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Ses descendants sont les Capétiens. Le pouvoir passe de père en fils : c'est une dynastie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le roi",
+     "Son fils",
+     "Son petit-fils"
+    ]
+   }
+  },
+  {
+   "texte": "Le roi est sacré à Reims : on lui donne la couronne, le sceptre et l'épée.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour le sacre, on gardait à Reims une petite fiole d'huile sainte. Son nom : la Sainte Ampoule !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Sainte Ampoule"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Bravo Hugo, un exposé royal !"
+ },
+ "carte": 52,
+ "pays": "fr",
+ "relu": true,
+ "date": "2027-04-11"
+}

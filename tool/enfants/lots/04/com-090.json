@@ -1,0 +1,57 @@
+{
+ "id": "com-090",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 285,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le temple grec",
+ "badge": "Mon jeu préféré",
+ "accroche": "Peux-tu bâtir Athènes avec un seul doigt ?",
+ "pages": [
+  {
+   "texte": "Bienvenue à Athènes ! La cité est vide, et c'est moi qui place les bâtiments.",
+   "dessin": {
+    "type": "question",
+    "texte": "Où placer le temple ?"
+   }
+  },
+  {
+   "texte": "Je touche un bâtiment, puis sa place dans la cité. Et j'écoute à quoi il sert !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un bâtiment",
+     "Sa place",
+     "J'écoute"
+    ]
+   }
+  },
+  {
+   "texte": "Le Parthénon, l'agora… Ce jeu me fait découvrir la vie des citoyens d'Athènes.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Parthénon",
+     "agora",
+     "citoyen"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je construis Athènes !",
+  "titre": "Le temple grec",
+  "texte": "Place chaque bâtiment dans la cité.",
+  "kit": "oppidum",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Athènes est fière de toi, Lucía !"
+ },
+ "carte": 285,
+ "pays": "ro",
+ "relu": true,
+ "date": "2027-03-31"
+}

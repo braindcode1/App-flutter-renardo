@@ -1,0 +1,146 @@
+{
+ "id": "devoir-062",
+ "serie": "devoir",
+ "lecon": 62,
+ "matiere": "histoire",
+ "eleve": "hugo",
+ "titre": "La République et l'Empire",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "La République et l'Empire",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Hugo.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La République et l'Empire.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 62,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "En 1792, la France est en guerre. En avril, on compose La Marseillaise.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 62
+   }
+  },
+  {
+   "texte": "En septembre 1792, le roi est renversé et la République naît.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1792",
+     "septembre 1792",
+     "République"
+    ]
+   }
+  },
+  {
+   "texte": "Des femmes participent aussi à la vie politique, comme Pauline Léon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Pauline Léon",
+    "src": 62,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En 1794, la République abolit l'esclavage pour la première fois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "1794",
+     "abolit l'esclavage"
+    ]
+   }
+  },
+  {
+   "texte": "Le général Napoléon Bonaparte prend le pouvoir et se fait sacrer empereur le 2 décembre 1804.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Napoléon Bonaparte",
+     "empereur",
+     "2 décembre 1804"
+    ]
+   }
+  },
+  {
+   "texte": "Il crée le Code civil, les lycées et les préfets, mais il rétablit l'esclavage en 1802 et supprime la liberté de la presse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Code civil",
+     "lycées",
+     "préfets",
+     "rétablit l'esclavage",
+     "1802"
+    ]
+   }
+  },
+  {
+   "texte": "Le Code civil de Napoléon, écrit en 1804, est encore en partie utilisé aujourd'hui.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 62,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1792",
+     "La Marseillaise",
+     "septembre 1792",
+     "République",
+     "Pauline Léon",
+     "1794"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 62,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-03"
+}

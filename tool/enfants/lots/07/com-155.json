@@ -1,0 +1,80 @@
+{
+ "id": "com-155",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 322,
+ "matiere": "terre",
+ "eleve": "lina",
+ "titre": "D'où vient la lumière ?",
+ "badge": "Lina présente son cours",
+ "accroche": "La Lune fabrique-t-elle sa lumière ?",
+ "pages": [
+  {
+   "texte": "La Lune brille dans la nuit, mais elle ne fabrique pas de lumière ! Elle renvoie celle du Soleil.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le Soleil",
+     "lignes": [
+      "produit la lumière"
+     ]
+    },
+    "droite": {
+     "titre": "La Lune",
+     "lignes": [
+      "la renvoie"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Le Soleil, une bougie allumée ou une luciole produisent leur lumière. Ce sont des sources !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "le Soleil",
+     "une bougie allumée",
+     "une lampe allumée",
+     "une luciole"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour voir un objet, il faut que sa lumière arrive jusqu'à nos yeux. Dans le noir complet, on ne voit rien.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La lumière éclaire",
+     "L'objet la renvoie",
+     "Mes yeux la reçoivent"
+    ]
+   }
+  },
+  {
+   "texte": "La lumière du Soleil met environ 8 minutes pour venir jusqu'à nous !",
+   "dessin": {
+    "type": "mot",
+    "mot": "8 minutes"
+   }
+  },
+  {
+   "texte": "Un conseil : ne regardez jamais le Soleil directement. Sa lumière abîme les yeux.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Soleil : danger",
+     "pour les yeux"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Un exposé lumineux, Lina !"
+ },
+ "carte": 322,
+ "pays": "gw",
+ "relu": true,
+ "date": "2027-06-04"
+}

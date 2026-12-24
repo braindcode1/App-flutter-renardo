@@ -1,0 +1,73 @@
+{
+ "id": "com-364",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 595,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Tchéquie",
+ "badge": "Je découvre le monde",
+ "accroche": "Le pays des marionnettes, c'est où ?",
+ "pages": [
+  {
+   "texte": "On part en Tchéquie, en Europe ! Sa capitale est la ville de Prague.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cz.webp",
+    "legende": "Prague"
+   }
+  },
+  {
+   "texte": "Ce pays est célèbre pour ses marionnettes. J'en voudrais une !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "marionnettes"
+    ]
+   }
+  },
+  {
+   "texte": "On y parle tchèque et on paie en couronnes. Au menu : du goulasch et des knedlíky.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "langue : le tchèque",
+     "monnaie : la couronne",
+     "plat : le goulasch"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "C'est un pays jeune : il est né en 1993, quand la Tchécoslovaquie s'est séparée.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Avant 1993",
+      "texte": "la Tchécoslovaquie"
+     },
+     {
+      "date": "1993",
+      "texte": "naissance de la Tchéquie"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Il n'a pas la mer, mais il a des montagnes : la Sniejka atteint 1 603 mètres !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cz.webp",
+    "legende": "Tchéquie"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu tires bien les ficelles, Sofia !"
+ },
+ "carte": 595,
+ "pays": "cz",
+ "relu": true,
+ "date": "2027-12-30"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "com-135",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 427,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "El memory de los amigos",
+ "badge": "Mon jeu préféré",
+ "accroche": "Et si les animaux parlaient espagnol ?",
+ "pages": [
+  {
+   "texte": "¡Hola! Dans ce jeu, des animaux me saluent… en espagnol !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¡Hola!",
+     "¡Buenos días!"
+    ]
+   }
+  },
+  {
+   "texte": "J'écoute l'animal, puis je touche le panneau qui dit la même chose en français.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "El perro dit",
+     "lignes": [
+      "¡Adiós!"
+     ]
+    },
+    "droite": {
+     "titre": "Je touche",
+     "lignes": [
+      "au revoir"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "J'apprends à dire bonjour, merci et bonne nuit. Avec ça, on se fait vite des amigos !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "hola : bonjour, salut",
+     "gracias : merci",
+     "buenas noches : bonne nuit"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Venez saluer les animaux avec moi !",
+  "titre": "El memory de los amigos",
+  "texte": "Je trouve ce que l'animal me dit.",
+  "kit": "hola-amigos",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "¡Gracias, Lucía! Bravo !"
+ },
+ "carte": 427,
+ "pays": "ir",
+ "relu": true,
+ "date": "2027-05-15"
+}

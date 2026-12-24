@@ -1,0 +1,291 @@
+{
+ "num": 630,
+ "titre": "Ma famille, ta famille",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-630.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 630",
+   "texte": "Bonjour ! Grande, petite, réunie ou en deux maisons : viens voir les familles ! C'est parti !",
+   "image": "assets/images/cultures/cours-630.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Ma famille, ta famille"
+    },
+    {
+     "type": "badge",
+     "au": 3.24,
+     "mot": "maisons",
+     "texte": "Une maison par famille",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Toutes différentes",
+   "texte": "Toutes les familles sont différentes. Ce qui compte, c'est de prendre soin les uns des autres.",
+   "image": "assets/images/cultures/cours-660.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.58,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.925,
+     "mot": "différentes",
+     "texte": "Aucune ne ressemble à l'autre",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.975
+    },
+    {
+     "type": "badge",
+     "au": 3.175,
+     "mot": "soin",
+     "texte": "Prendre soin des autres",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le respect",
+   "texte": "On ne se moque jamais d'une famille.",
+   "image": "assets/images/cultures/cours-630.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.35,
+     "mot": "moque",
+     "texte": "On ne se moque jamais",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🏡",
+     "texte": "Trois générations sous le même toit"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Dans beaucoup de pays, les grands-parents, les parents et les enfants vivent tous dans la même maison."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.3,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌳",
+     "texte": "L'arbre de la famille",
+     "image": "assets/images/histoire/cours-44.webp",
+     "fin": 6.1
+    },
+    {
+     "type": "fait",
+     "au": 6.25,
+     "emoji": "👧",
+     "texte": "Ils ont été enfants",
+     "image": "assets/images/histoire/cours-44.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un arbre généalogique montre les générations d'une famille : les grands-parents, les parents et les enfants. Tes grands-parents étaient des enfants, eux aussi !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.38,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Une famille a toujours deux enfants.",
+     "vrai": false,
+     "reponse": 7.38
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.42,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Toutes les familles ne se ressemblent pas.",
+     "vrai": true,
+     "reponse": 5.42
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.76,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-660.webp",
+       "texte": "Toutes différentes",
+       "detail": "Aucune ne ressemble à l…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-630.webp",
+       "texte": "Le respect",
+       "detail": "On ne se moque jamais",
+       "au": 5.96
+      },
+      {
+       "emoji": "🏡",
+       "texte": "Le savais-tu ?",
+       "detail": "Trois générations sous…",
+       "au": 5.71
+      },
+      {
+       "emoji": "🌳",
+       "texte": "Et aussi",
+       "detail": "L'arbre de la famille",
+       "au": 6.82
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Toutes les familles sont différentes. Ce qui compte, c'est de prendre soin les uns des autres. On ne se moque jamais d'une famille."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-630.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

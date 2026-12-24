@@ -1,0 +1,148 @@
+{
+ "id": "devoir-281",
+ "serie": "devoir",
+ "lecon": 281,
+ "matiere": "techno",
+ "eleve": "malik",
+ "titre": "Utiliser les objets sans danger",
+ "badge": "Mon devoir : La technologie",
+ "accroche": "Utiliser les objets sans danger",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Utiliser les objets sans danger.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 281,
+    "legende": "La technologie"
+   }
+  },
+  {
+   "texte": "Certains objets peuvent être dangereux. Il faut connaître les risques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 281
+   }
+  },
+  {
+   "texte": "Les objets coupants ou pointus, comme les couteaux ou les ciseaux, peuvent blesser : on porte les ciseaux fermés, pointes vers le bas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "coupants",
+    "src": 281,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les objets chauds peuvent brûler : une casserole sur le feu, un four, un fer à repasser.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une casserole sur le feu",
+     "un four",
+     "un fer à repasser"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'électricité est dangereuse : on ne met jamais rien dans une prise et on ne touche pas un appareil électrique avec les mains mouillées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "électricité",
+    "src": 281,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les produits ménagers ne se goûtent jamais, même s'ils sentent bon : un petit dessin sur l'étiquette prévient du danger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "produits ménagers",
+    "src": 281,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En cas de doute, la règle d'or : je demande à un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "je demande à un adulte",
+    "src": 281,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En France, on appelle les pompiers au dix-huit, et le cent-douze est un numéro d'urgence qui marche dans toute l'Europe.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 281,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "dangereux",
+     "risques",
+     "coupants",
+     "chauds",
+     "électricité",
+     "produits ménagers"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 281,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-08"
+}

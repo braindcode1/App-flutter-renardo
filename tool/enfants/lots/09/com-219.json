@@ -1,0 +1,58 @@
+{
+ "id": "com-219",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 615,
+ "matiere": "ia",
+ "eleve": "lucia",
+ "titre": "Le théâtre des émotions",
+ "badge": "Mon jeu préféré",
+ "accroche": "Joie, peur ou colère : savez-vous lire les émotions ?",
+ "pages": [
+  {
+   "texte": "Dans ce jeu, il arrive plein de choses aux animaux. Mon but : deviner ce qu'ils ressentent !",
+   "dessin": {
+    "type": "question",
+    "texte": "Que ressent-il ?"
+   }
+  },
+  {
+   "texte": "J'écoute ce qui arrive à l'animal, puis je touche son émotion : joie, tristesse, colère ou peur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "joie",
+     "tristesse",
+     "colère",
+     "peur"
+    ]
+   }
+  },
+  {
+   "texte": "Ça m'aide à comprendre mes amis, et aussi à mettre un mot sur ce que je ressens, moi.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je sens quelque chose",
+     "Je trouve le mot",
+     "Je peux en parler"
+    ]
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Je devine l'émotion de l'animal !",
+  "titre": "Le théâtre des émotions",
+  "texte": "Joie, tristesse, colère ou peur ?",
+  "kit": "emotions-amis",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Que d'émotions, merci Lucía !"
+ },
+ "carte": 615,
+ "pays": "dm",
+ "relu": true,
+ "date": "2027-08-07"
+}

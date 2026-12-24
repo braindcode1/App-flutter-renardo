@@ -1,0 +1,84 @@
+{
+ "id": "com-176",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 190,
+ "matiere": "espagnol",
+ "eleve": "noe",
+ "titre": "La comida : ce que j'aime manger",
+ "badge": "Noé présente son cours",
+ "accroche": "À quelle heure dîne-t-on en Espagne ?",
+ "pages": [
+  {
+   "texte": "En Espagne, on dîne vers 21 heures ! Et on déjeune souvent vers 14 heures.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le déjeuner",
+     "lignes": [
+      "vers 14 heures"
+     ]
+    },
+    "droite": {
+     "titre": "Le dîner",
+     "lignes": [
+      "vers 21 heures"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "J'aime le pain ? Je dis : « Me gusta el pan. » Et pour le poisson : « No me gusta ! »",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Me gusta",
+     "lignes": [
+      "J'aime"
+     ]
+    },
+    "droite": {
+     "titre": "No me gusta",
+     "lignes": [
+      "Je n'aime pas"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Sur ma table, il y a la manzana, la pomme, el queso, le fromage, et la leche, le lait.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la manzana : la pomme",
+     "el queso : le fromage",
+     "la leche : le lait",
+     "el agua : l'eau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et quand j'adore vraiment, je dis : ¡Me encanta!",
+   "dessin": {
+    "type": "mot",
+    "mot": "¡Me encanta!"
+   }
+  },
+  {
+   "texte": "Et vous ? Dites-moi un plat que vous aimez, en commençant par « Me gusta » !",
+   "dessin": {
+    "type": "question",
+    "texte": "Me gusta… Et toi ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "¡Me encanta! Bravo, Noé !"
+ },
+ "carte": 190,
+ "pays": "pe",
+ "relu": true,
+ "date": "2027-06-25"
+}

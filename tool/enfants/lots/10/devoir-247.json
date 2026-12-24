@@ -1,0 +1,143 @@
+{
+ "id": "devoir-247",
+ "serie": "devoir",
+ "lecon": 247,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "Coopérer pour réussir",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "Coopérer pour réussir",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Coopérer pour réussir.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 247,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "Coopérer, c'est travailler ensemble vers un but commun.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 247
+   }
+  },
+  {
+   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit, le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "rôle",
+    "src": 247,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien coopérer, on écoute les idées des autres, on partage le matériel et on accepte les erreurs de chacun.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Coopérer",
+     "écoute",
+     "partage"
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple, pour construire une cabane, le castor coupe les branches, l'écureuil les porte et le hérisson les range : seul, personne n'irait aussi vite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 247,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Coopérer, ce n'est pas faire le travail à la place d'un camarade : c'est l'aider à réussir en lui expliquant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Coopérer",
+     "aider"
+    ]
+   }
+  },
+  {
+   "texte": "Quand le groupe réussit, tout le monde réussit !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 247,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Certaines fourmis s'accrochent les unes aux autres pour former des ponts vivants et traverser un trou ensemble.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 247,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Coopérer",
+     "but commun",
+     "rôle",
+     "écoute",
+     "partage",
+     "aider"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 247,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-04"
+}

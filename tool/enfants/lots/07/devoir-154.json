@@ -1,0 +1,106 @@
+{
+ "id": "devoir-154",
+ "serie": "devoir",
+ "lecon": 154,
+ "matiere": "maths",
+ "eleve": "malik",
+ "titre": "Le losange et le triangle rectangle",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Le losange et le triangle rectangle",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le losange et le triangle rectangle.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 154,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 154
+   }
+  },
+  {
+   "texte": "Le carré est à la fois un rectangle et un losange ! Le triangle rectangle a un angle droit, qu'on vérifie avec l'équerre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "losange",
+     "carré",
+     "triangle rectangle"
+    ]
+   }
+  },
+  {
+   "texte": "Pour montrer que des segments ont la même longueur, on fait le même petit trait sur chacun : c'est le codage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petit trait",
+     "codage"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « losange » viendrait d'une pierre plate, la « lauze », que l'on taille pour couvrir les toits.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 154,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "losange",
+     "4 côtés de même longueur",
+     "carré",
+     "triangle rectangle",
+     "petit trait",
+     "codage"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 154,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-06-03"
+}

@@ -1,0 +1,296 @@
+{
+ "num": 714,
+ "titre": "Le mois de ramadan",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-714.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 714",
+   "texte": "Bonjour ! Quand le soleil se couche, une datte, un verre d'eau… et toute la famille à table ! C'est parti !",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Le mois de ramadan"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Une datte",
+       2.85
+      ],
+      [
+       "De l'eau",
+       3.32
+      ],
+      [
+       "En famille",
+       4.76
+      ]
+     ],
+     "au": 2.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jour et le soir",
+   "texte": "Pendant le ramadan, beaucoup de musulmans jeûnent le jour et partagent un repas le soir.",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.55,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.0,
+     "mot": "jour",
+     "texte": "Le jour : on jeûne",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.9
+    },
+    {
+     "type": "badge",
+     "au": 3.1,
+     "mot": "soir",
+     "texte": "Le soir : on partage",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un mois spécial",
+   "texte": "C'est un mois de prière et de partage.",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.625,
+     "mot": "prière",
+     "texte": "Prière et partage",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "❄️",
+     "texte": "En hiver comme en été"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Comme il avance chaque année, le ramadan peut tomber en hiver comme en été."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.57,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌙",
+     "texte": "11 jours plus tôt",
+     "fin": 4.56
+    },
+    {
+     "type": "fait",
+     "au": 4.71,
+     "emoji": "💭",
+     "texte": "Chacun est libre",
+     "image": "assets/images/emc/cours-561.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le Ramadan suit la Lune : chaque année, il commence environ onze jours plus tôt. Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.97,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les petits enfants doivent jeûner.",
+     "vrai": false,
+     "reponse": 7.965
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le ramadan est un mois important pour les musulmans.",
+     "vrai": true,
+     "reponse": 6.005
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.89,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-714.webp",
+       "texte": "Le jour et le soir",
+       "detail": "Le jour : on jeûne",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-714.webp",
+       "texte": "Un mois spécial",
+       "detail": "Prière et partage",
+       "au": 5.88
+      },
+      {
+       "emoji": "❄️",
+       "texte": "Le savais-tu ?",
+       "detail": "En hiver comme en été",
+       "au": 5.868
+      },
+      {
+       "emoji": "🌙",
+       "texte": "Et aussi",
+       "detail": "11 jours plus tôt",
+       "au": 7.009
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Pendant le ramadan, beaucoup de musulmans jeûnent le jour et partagent un repas le soir. C'est un mois de prière et de partage."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-714.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "num": 637,
+ "titre": "Au parc, au bus, à la piscine",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-637.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 637",
+   "texte": "Bonjour ! Ce banc est à toi… et à tout le monde. Alors, on fait comment ? C'est parti !",
+   "image": "assets/images/cultures/cours-637.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Au parc, au bus, à la piscine"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "toi",
+     "texte": "À toi et à tout le monde",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des lieux pour tous",
+   "texte": "Le parc, le bus, la piscine sont à nous tous.",
+   "image": "assets/images/cultures/cours-637.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le parc",
+       0.23
+      ],
+      [
+       "Le bus",
+       0.87
+      ],
+      [
+       "La piscine",
+       1.51
+      ]
+     ],
+     "au": 0.23
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je fais attention",
+   "texte": "J'en prends soin, j'attends mon tour et je pense aux autres.",
+   "image": "assets/images/cultures/cours-637.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "J'en prends soin",
+       0.52
+      ],
+      [
+       "J'attends mon tour",
+       1.68
+      ],
+      [
+       "Je pense aux autres",
+       2.72
+      ]
+     ],
+     "au": 0.52
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🚸",
+     "texte": "Des dessins pour tous"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Les dessins des panneaux s'appellent des pictogrammes. On les comprend dans presque tous les pays."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.16,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏊",
+     "texte": "Un adulte tout près",
+     "image": "assets/images/sport/cours-579.webp",
+     "fin": 3.35
+    },
+    {
+     "type": "fait",
+     "au": 3.5,
+     "emoji": "🚆",
+     "texte": "Au calme dans le train",
+     "fin": 6.89
+    },
+    {
+     "type": "fait",
+     "au": 7.04,
+     "emoji": "🗑️",
+     "texte": "Zéro déchet par terre"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "À la piscine, il y a toujours un adulte dans l'eau ou tout près. Le train est un lieu partagé : chacun y est tranquille. On ne laisse aucun déchet, ici comme ailleurs."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.14,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Dans le bus, on laisse d'abord les gens descendre.",
+     "vrai": true,
+     "reponse": 7.14
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.18,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Au parc, on peut laisser ses déchets : quelqu'un les ramassera.",
+     "vrai": false,
+     "reponse": 5.18
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.67,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-637.webp",
+       "texte": "Des lieux pour tous",
+       "detail": "Le parc",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-637.webp",
+       "texte": "Je fais attention",
+       "detail": "J'en prends soin",
+       "au": 4.47
+      },
+      {
+       "emoji": "🚸",
+       "texte": "Le savais-tu ?",
+       "detail": "Des dessins pour tous",
+       "au": 5.609
+      },
+      {
+       "emoji": "🏊",
+       "texte": "Et aussi",
+       "detail": "Un adulte tout près",
+       "au": 6.699
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Le parc, le bus, la piscine sont à nous tous. J'en prends soin, j'attends mon tour et je pense aux autres."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-637.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

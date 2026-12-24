@@ -1,0 +1,119 @@
+{
+ "id": "devoir-094",
+ "serie": "devoir",
+ "lecon": 94,
+ "matiere": "anglais",
+ "eleve": "rayan",
+ "titre": "J'écris une carte postale",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "J'écris une carte postale",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : J'écris une carte postale.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 94,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Une carte postale en anglais commence par Dear et le prénom : Dear Leo, (cher Léo).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 94
+   }
+  },
+  {
+   "texte": "Puis on écrit quelques phrases simples : I am in London. (je suis à Londres), It's sunny. (il fait beau), I like the parks. (j'aime les parcs).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "I am in London",
+     "It's sunny",
+     "I like the parks"
+    ]
+   }
+  },
+  {
+   "texte": "On termine par See you soon! (à bientôt !) ou Love, (bisous) et son prénom.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "See you soon!",
+     "Love"
+    ]
+   }
+  },
+  {
+   "texte": "On peut écrire la date en haut : Monday, December 11th (lundi 11 décembre).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Monday, December 11th",
+    "src": 94,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "En anglais, on dit la date avec un nombre « ordinal » : the 25th of April, mot à mot « le 25e d'avril ».",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 94,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Dear",
+     "Dear Leo",
+     "I am in London",
+     "It's sunny",
+     "I like the parks",
+     "See you soon!"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 94,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-04-04"
+}

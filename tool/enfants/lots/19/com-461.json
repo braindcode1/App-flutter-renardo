@@ -1,0 +1,81 @@
+{
+ "id": "com-461",
+ "serie": "com",
+ "genre": "jeu",
+ "lecon": 362,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Le cartable de demain",
+ "badge": "Mon jeu préféré",
+ "accroche": "Un chat dans le cartable ? Mauvaise idée !",
+ "pages": [
+  {
+   "texte": "Ma trousse, mes cahiers, mon chat… Oups, non, pas mon chat ! Tout ne va pas dans un cartable.",
+   "dessin": {
+    "type": "question",
+    "texte": "Le chat vient-il à l'école ?"
+   }
+  },
+  {
+   "texte": "Je lis l'emploi du temps de demain, et je touche seulement les affaires dont j'ai besoin.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis l'emploi du temps",
+     "Je choisis",
+     "C'est prêt !"
+    ]
+   }
+  },
+  {
+   "texte": "Mes livres du jour et ma gourde ? Oui ! Ma console et la télécommande ? Elles restent à la maison.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans le cartable",
+     "lignes": [
+      "ma trousse",
+      "mes livres du jour",
+      "une gourde"
+     ]
+    },
+    "droite": {
+     "titre": "À la maison",
+     "lignes": [
+      "ma console",
+      "un marteau",
+      "mon oreiller"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans la vraie vie, je le prépare la veille, au calme. Le matin, plus besoin de courir !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Je prépare la veille",
+     "Je vérifie ma trousse",
+     "J'enlève l'inutile"
+    ],
+    "puces": true
+   }
+  }
+ ],
+ "jeu": {
+  "intro": "Dedans ou dehors ?",
+  "titre": "Le cartable de demain",
+  "texte": "Choisissez les affaires pour demain",
+  "kit": "cartable-demain",
+  "debut": 9,
+  "duree": 8
+ },
+ "bravo": {
+  "texte": "Ton cartable est parfait, Zoé !"
+ },
+ "carte": 362,
+ "pays": "kh",
+ "relu": true,
+ "date": "2028-04-05"
+}

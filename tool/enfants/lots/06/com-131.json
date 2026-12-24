@@ -1,0 +1,76 @@
+{
+ "id": "com-131",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 591,
+ "matiere": "apprendre",
+ "eleve": "mei",
+ "titre": "Travailler en groupe",
+ "badge": "Mei présente son cours",
+ "accroche": "Travail de groupe : qui fait quoi ?",
+ "pages": [
+  {
+   "texte": "Travailler en groupe, ce n'est pas laisser un seul élève tout faire !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "D'abord, on relit la consigne ensemble. Que faut-il rendre, et pour quand ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que faut-il rendre ? Pour quand ?"
+   }
+  },
+  {
+   "texte": "Ensuite, chacun a un rôle. Et la fois suivante, on échange !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le gardien du temps",
+     "Le secrétaire",
+     "L'animateur",
+     "Le porte-parole"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pas d'accord ? Je dis : « Je comprends ton idée, mais je propose… » On peut aussi voter !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "écouter",
+     "proposer",
+     "voter"
+    ]
+   }
+  },
+  {
+   "texte": "Quand j'explique une idée à un camarade, je la comprends mieux moi-même. On y gagne tous les deux !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'explique",
+     "lignes": [
+      "j'aide un camarade"
+     ]
+    },
+    "droite": {
+     "titre": "J'apprends",
+     "lignes": [
+      "je comprends mieux"
+     ]
+    },
+    "signe": "→"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle belle équipe, Mei !"
+ },
+ "carte": 591,
+ "pays": "cg",
+ "relu": true,
+ "date": "2027-05-11"
+}

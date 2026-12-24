@@ -1,0 +1,173 @@
+{
+ "id": "devoir-216",
+ "serie": "devoir",
+ "lecon": 216,
+ "matiere": "biologie",
+ "eleve": "awa",
+ "titre": "Les saisons et la vie des êtres vivants",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Les saisons et la vie des êtres vivants",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Awa.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les saisons et la vie des êtres vivants.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 216,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Au fil des saisons, la température, la durée du jour et la nourriture changent. Les êtres vivants s'adaptent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 216
+   }
+  },
+  {
+   "texte": "En hiver, le hérisson, la marmotte et le loir hibernent : ils dorment longtemps, leur corps se refroidit et leur cœur ralentit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "hibernent",
+    "src": 216,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil, lui, n'hiberne pas : il se repose beaucoup et mange les réserves cachées à l'automne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "réserves",
+    "src": 216,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "L'hirondelle migre vers l'Afrique, où elle trouve des insectes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "migre",
+    "src": 216,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Certains animaux changent de pelage, comme le lièvre variable qui devient blanc.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pelage",
+    "src": 216,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les arbres à feuilles caduques, comme l'érable, perdent leurs feuilles en automne ; le sapin garde ses aiguilles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "à feuilles caduques",
+    "src": 216,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de plantes passent l'hiver sous forme de graines, de bulbes ou de bourgeons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "graines",
+    "src": 216,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps, tout repart : bourgeons, fleurs et naissances.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bourgeons",
+     "fleurs",
+     "naissances"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque automne, l'hirondelle rustique parcourt des milliers de kilomètres pour passer l'hiver en Afrique, puis elle revient au printemps.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 216,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "saisons",
+     "hibernent",
+     "réserves",
+     "migre",
+     "pelage",
+     "à feuilles caduques"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 216,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-08-04"
+}

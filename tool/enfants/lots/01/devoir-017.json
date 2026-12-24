@@ -1,0 +1,116 @@
+{
+ "id": "devoir-017",
+ "serie": "devoir",
+ "lecon": 17,
+ "matiere": "ia",
+ "eleve": "zoe",
+ "titre": "Mes premiers mots d'anglais",
+ "badge": "Mon devoir : L'I.A.",
+ "accroche": "Mes premiers mots d'anglais",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Zoé.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mes premiers mots d'anglais.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "legende": "L'I.A."
+   }
+  },
+  {
+   "texte": "Les animaux, la nourriture, Noël…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 17
+   }
+  },
+  {
+   "texte": "Une IA peut te proposer une petite liste de mots en anglais sur ton thème préféré, avec une phrase pour chacun.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un adulte peut t'aider à les prononcer, ou tu peux écouter la prononciation dans un dictionnaire en ligne avec lui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mieux : réutiliser ces mots en jouant !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 17,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Christmas veut dire Noël en anglais, et Santa Claus c'est le Père Noël !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 17,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 17,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-01-17"
+}

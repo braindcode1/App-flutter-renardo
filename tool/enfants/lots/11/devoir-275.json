@@ -1,0 +1,168 @@
+{
+ "id": "devoir-275",
+ "serie": "devoir",
+ "lecon": 275,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "La photographie et le cinéma",
+ "badge": "Mon devoir : L'art",
+ "accroche": "La photographie et le cinéma",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Rayan.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La photographie et le cinéma.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 275,
+    "legende": "L'art"
+   }
+  },
+  {
+   "texte": "La photographie est inventée au XIXᵉ siècle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 275
+   }
+  },
+  {
+   "texte": "Vers 1827, Nicéphore Niépce réalise l'une des premières photos : il faut plusieurs heures de pose !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Niépce",
+    "src": 275,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aujourd'hui, une photo se prend en une fraction de seconde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 275,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le photographe choisit son cadrage : un gros plan montre un détail, un plan large montre tout un paysage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "cadrage",
+     "gros plan",
+     "plan large"
+    ]
+   }
+  },
+  {
+   "texte": "Il choisit aussi l'angle : en plongée (vu d'en haut) ou en contre-plongée (vu d'en bas).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plongée",
+     "contre-plongée"
+    ]
+   }
+  },
+  {
+   "texte": "Le cinéma est une suite d'images qui défilent très vite et donnent l'illusion du mouvement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cinéma",
+    "src": 275,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En 1895, les frères Lumière présentent leurs films au public, à Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1895",
+     "frères Lumière"
+    ]
+   }
+  },
+  {
+   "texte": "Les premiers films sont muets et en noir et blanc. Georges Méliès invente ensuite des trucages magiques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "muets",
+    "src": 275,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au cinéma, un film fait généralement défiler vingt-quatre images par seconde : notre œil croit voir un mouvement continu.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 275,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "photographie",
+     "Niépce",
+     "cadrage",
+     "gros plan",
+     "plan large",
+     "plongée"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 275,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-02"
+}

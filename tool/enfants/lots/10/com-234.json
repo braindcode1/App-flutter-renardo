@@ -1,0 +1,64 @@
+{
+ "id": "com-234",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 508,
+ "matiere": "biologie",
+ "eleve": "sofia",
+ "titre": "Les décomposeurs du sol",
+ "badge": "Sofia présente son cours",
+ "accroche": "Où disparaissent les feuilles mortes de la forêt ?",
+ "pages": [
+  {
+   "texte": "Chaque automne, les feuilles tombent. Pourtant, elles ne s'empilent pas sans fin ! Alors, qui fait le ménage ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Où vont les feuilles mortes ?"
+   }
+  },
+  {
+   "texte": "Ce sont les décomposeurs ! D'abord, les cloportes et les vers de terre découpent les feuilles en miettes.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Puis des champignons et des bactéries continuent le travail. Peu à peu, ça devient de l'humus, une terre sombre et souple.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Feuilles mortes",
+     "Miettes",
+     "Humus",
+     "Sels minéraux"
+    ]
+   }
+  },
+  {
+   "texte": "Les racines absorbent les sels minéraux, et l'arbre fabrique de nouvelles feuilles. Rien n'est perdu !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Feuille",
+     "Humus",
+     "Sels minéraux",
+     "Racines"
+    ]
+   }
+  },
+  {
+   "texte": "Et le champignon qu'on voit n'est qu'un morceau ! Sous terre, il a de longs filaments : le mycélium.",
+   "dessin": {
+    "type": "mot",
+    "mot": "mycélium"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu as creusé le sujet, Sofia !"
+ },
+ "carte": 508,
+ "pays": "tz",
+ "relu": true,
+ "date": "2027-08-22"
+}

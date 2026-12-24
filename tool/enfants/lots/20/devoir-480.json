@@ -1,0 +1,159 @@
+{
+ "id": "devoir-480",
+ "serie": "devoir",
+ "lecon": 480,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "Heroes and legends",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "Heroes and legends",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Heroes and legends.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 480,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "En Angleterre, on raconte la légende de Robin Hood, Robin des Bois.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 480
+   }
+  },
+  {
+   "texte": "He lives in Sherwood Forest. (il vit dans la forêt de Sherwood).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "he",
+    "src": 480,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "He has a bow and arrows. (il a un arc et des flèches). He helps poor people. (il aide les pauvres).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "He has a bow and arrows",
+     "He helps poor people",
+     "he"
+    ]
+   }
+  },
+  {
+   "texte": "Une autre légende parle de King Arthur, le roi Arthur, de son épée Excalibur et des knights (chevaliers) de la Round Table, la Table ronde.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "King Arthur",
+     "Excalibur",
+     "knights",
+     "Round Table"
+    ]
+   }
+  },
+  {
+   "texte": "Pour décrire un héros : He is brave. (il est courageux), She is clever. (elle est intelligente), He can ride a horse. (il sait monter à cheval).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "He is brave",
+     "She is clever",
+     "He can ride a horse",
+     "he",
+     "she"
+    ]
+   }
+  },
+  {
+   "texte": "Avec he et she, le verbe prend un s : he lives, she helps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "he",
+     "she"
+    ]
+   }
+  },
+  {
+   "texte": "Une legend mêle le vrai et l'imaginaire : on n'est pas sûr que ces héros aient existé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "legend",
+    "src": 480,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans le mot knight, chevalier, on n'entend pas le k : il se prononce exactement comme night, la nuit.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 480,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Robin Hood",
+     "He has a bow and arrows",
+     "He helps poor people",
+     "King Arthur",
+     "Excalibur",
+     "knights"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 480,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-24"
+}

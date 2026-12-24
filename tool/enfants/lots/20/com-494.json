@@ -1,0 +1,78 @@
+{
+ "id": "com-494",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 466,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Pourcentages",
+ "badge": "Jade présente son cours",
+ "accroche": "Moins 25 % sur un manteau : je paie combien ?",
+ "pages": [
+  {
+   "texte": "« Moins 25 % » ! Mais au fait, c'est quoi, ce signe ? On lit « pour cent » : 25 parts sur 100.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et 25 %, c'est tout simplement un quart. 50 %, c'est la moitié. 10 %, c'est le dixième.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "50 % : la moitié",
+     "25 % : le quart",
+     "10 % : le dixième"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mon manteau coûte 60 €. Le quart de 60, c'est 15. Je paie donc 45 € !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "60 ÷ 4 = 15",
+     "60 - 15 = 45"
+    ]
+   }
+  },
+  {
+   "texte": "Avec 10 %, je trouve les autres. 10 % de 80, c'est 8. Alors 30 %, c'est 3 fois 8 : 24 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 % de 80 = 8",
+     "3 × 8 = 24",
+     "30 % de 80 = 24"
+    ]
+   }
+  },
+  {
+   "texte": "Dernier piège : 50 % de 10, c'est bien moins que 10 % de 1 000. Tout dépend de quoi on parle !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "50 % de 10",
+     "lignes": [
+      "5"
+     ]
+    },
+    "droite": {
+     "titre": "10 % de 1 000",
+     "lignes": [
+      "100"
+     ]
+    },
+    "signe": "<"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "100 % réussi, Jade !"
+ },
+ "carte": 466,
+ "pays": "bs",
+ "relu": true,
+ "date": "2028-05-08"
+}

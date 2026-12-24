@@ -1,0 +1,142 @@
+{
+ "id": "devoir-493",
+ "serie": "devoir",
+ "lecon": 493,
+ "matiere": "biologie",
+ "eleve": "kenji",
+ "titre": "Mes articulations",
+ "badge": "Mon devoir : Le vivant",
+ "accroche": "Mes articulations",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Kenji.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Mes articulations.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 493,
+    "legende": "Le vivant"
+   }
+  },
+  {
+   "texte": "Ton corps n'est pas tout raide comme un bâton. Il bouge grâce à ses articulations.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 493
+   }
+  },
+  {
+   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent. Certaines articulations servent surtout à plier.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "articulations",
+     "deux os se rejoignent",
+     "plier"
+    ]
+   }
+  },
+  {
+   "texte": "Ton coude plie ton bras. Ton genou plie ta jambe. Tes doigts plient aussi pour attraper un crayon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "coude",
+     "genou",
+     "doigts"
+    ]
+   }
+  },
+  {
+   "texte": "D'autres articulations peuvent tourner dans plusieurs sens. Avec ton épaule, tu fais de grands ronds avec le bras.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "articulations",
+     "tourner",
+     "épaule"
+    ]
+   }
+  },
+  {
+   "texte": "Avec ta hanche, tu fais des ronds avec la jambe. Entre deux articulations, l'os est dur et ne plie pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "articulations",
+     "hanche"
+    ]
+   }
+  },
+  {
+   "texte": "C'est comme un pantin en bois : il bouge seulement là où ses morceaux sont attachés.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 493,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ton pouce peut toucher le bout de tous les autres doigts. C'est très pratique pour tenir un crayon ou fermer un bouton !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 493,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "articulations",
+     "deux os se rejoignent",
+     "plier",
+     "coude",
+     "genou",
+     "doigts"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 493,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-05-07"
+}

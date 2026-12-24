@@ -1,0 +1,146 @@
+{
+ "id": "devoir-399",
+ "serie": "devoir",
+ "lecon": 399,
+ "matiere": "contes",
+ "eleve": "malik",
+ "titre": "Les fables de La Fontaine",
+ "badge": "Mon devoir : Contes, mythes et métiers",
+ "accroche": "Les fables de La Fontaine",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Malik.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les fables de La Fontaine.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 399,
+    "legende": "Contes, mythes et métiers"
+   }
+  },
+  {
+   "texte": "Jean de La Fontaine a écrit des fables il y a plus de trois cents ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 399
+   }
+  },
+  {
+   "texte": "Une fable est une courte histoire, écrite en vers, où les animaux parlent et agissent comme des personnes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "animaux parlent"
+    ]
+   }
+  },
+  {
+   "texte": "Elle contient une morale : une leçon pour la vie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "morale",
+    "src": 399,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans Le Corbeau et le Renard, le renard fait des compliments au corbeau pour lui prendre son fromage : attention aux flatteurs !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le Corbeau et le Renard",
+    "src": 399,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Dans Le Lièvre et la Tortue, la tortue, lente mais régulière, gagne la course contre le lièvre trop sûr de lui.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le Lièvre et la Tortue",
+    "src": 399,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La morale : « Rien ne sert de courir ; il faut partir à point. » La Fontaine a souvent repris des histoires très anciennes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "morale",
+    "src": 399,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "La Fontaine s'est inspiré d'Ésope, un conteur de la Grèce antique qui a vécu il y a plus de deux mille cinq cents ans.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 399,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Jean de La Fontaine",
+     "fables",
+     "vers",
+     "animaux parlent",
+     "morale",
+     "Le Corbeau et le Renard"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 399,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-03"
+}

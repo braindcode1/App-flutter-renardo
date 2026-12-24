@@ -1,0 +1,154 @@
+{
+ "id": "devoir-064",
+ "serie": "devoir",
+ "lecon": 64,
+ "matiere": "histoire",
+ "eleve": "fatou",
+ "titre": "Le temps des trains et des usines",
+ "badge": "Mon devoir : L'histoire",
+ "accroche": "Le temps des trains et des usines",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Fatou.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Le temps des trains et des usines.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 64,
+    "legende": "L'histoire"
+   }
+  },
+  {
+   "texte": "Au XIXe siècle, la machine à vapeur, qui fonctionne au charbon, change tout.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 64
+   }
+  },
+  {
+   "texte": "Au début du siècle, Stephenson invente la locomotive : le chemin de fer relie les villes. On construit de grandes usines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Stephenson",
+     "locomotive",
+     "chemin de fer",
+     "usines"
+    ]
+   }
+  },
+  {
+   "texte": "Les ouvriers et les ouvrières, et même des enfants, travaillent très dur et très longtemps dans les usines et les mines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usines",
+     "ouvriers",
+     "ouvrières",
+     "mines"
+    ]
+   }
+  },
+  {
+   "texte": "Ils se battent pour de meilleures conditions : la grève est autorisée, puis les syndicats.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grève",
+     "syndicats"
+    ]
+   }
+  },
+  {
+   "texte": "Les bourgeois, plus riches, possèdent souvent les usines.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usines",
+     "bourgeois"
+    ]
+   }
+  },
+  {
+   "texte": "La médecine progresse : à la fin du siècle, Pasteur invente le vaccin contre la rage.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Pasteur",
+     "vaccin contre la rage"
+    ]
+   }
+  },
+  {
+   "texte": "La France reste pourtant surtout rurale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 64,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En 1885, Pasteur a sauvé un petit garçon, Joseph Meister, mordu par un chien enragé, grâce à son vaccin.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 64,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "XIXe siècle",
+     "machine à vapeur",
+     "Stephenson",
+     "locomotive",
+     "chemin de fer",
+     "usines"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 64,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-05"
+}

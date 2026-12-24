@@ -1,0 +1,131 @@
+{
+ "id": "devoir-408",
+ "serie": "devoir",
+ "lecon": 408,
+ "matiere": "francais",
+ "eleve": "tom",
+ "titre": "Les lettres qu'on n'entend pas",
+ "badge": "Mon devoir : Le français",
+ "accroche": "Les lettres qu'on n'entend pas",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Tom.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Les lettres qu'on n'entend pas.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 408,
+    "legende": "Le français"
+   }
+  },
+  {
+   "texte": "À la fin de certains mots, il y a une lettre que l'on écrit mais que l'on n'entend pas.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 408
+   }
+  },
+  {
+   "texte": "C'est une lettre muette. Dans petit, on n'entend pas le t. Dans grand, on n'entend pas le d. Dans gros, on n'entend pas le s.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "lettre muette",
+     "petit",
+     "grand",
+     "gros"
+    ]
+   }
+  },
+  {
+   "texte": "Comment la deviner ? Voici une astuce : cherche un mot de la même famille. Petit, petite : j'entends le t !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petit",
+     "même famille"
+    ]
+   }
+  },
+  {
+   "texte": "Grand, grande : j'entends le d ! Dent, dentiste : j'entends le t ! L'astuce ne marche pas toujours.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grand",
+     "toujours"
+    ]
+   }
+  },
+  {
+   "texte": "Pour des mots comme souris ou toujours, il faut apprendre le mot par cœur et bien le regarder.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "souris",
+     "toujours",
+     "apprendre"
+    ]
+   }
+  },
+  {
+   "texte": "La lettre h est muette elle aussi : on l'écrit au début de hibou, mais on ne l'entend pas.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 408,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "n'entend pas",
+     "lettre muette",
+     "petit",
+     "grand",
+     "gros",
+     "même famille"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 408,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-02-12"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "devoir-467",
+ "serie": "devoir",
+ "lecon": 467,
+ "matiere": "maths",
+ "eleve": "jade",
+ "titre": "Proportionnalité : le retour à l'unité",
+ "badge": "Mon devoir : Les maths",
+ "accroche": "Proportionnalité : le retour à l'unité",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Jade.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Proportionnalité : le retour à l'unité.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 467,
+    "legende": "Les maths"
+   }
+  },
+  {
+   "texte": "Une recette pour 4 personnes demande 200 g de farine. Nous serons 10. Comment passer de 4 à 10 ?",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 467
+   }
+  },
+  {
+   "texte": "Je cherche d'abord pour 1 personne : c'est le retour à l'unité. 200 ÷ 4 = 50 g par personne.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "200 ÷ 4 = 50"
+    ]
+   }
+  },
+  {
+   "texte": "Puis je multiplie : 10 × 50 = 500 g.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 × 50 = 500"
+    ]
+   }
+  },
+  {
+   "texte": "Je range tout dans un tableau : une ligne pour les personnes (4, 1, 10), une ligne pour la farine en grammes (200, 50, 500).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "10",
+     "tableau"
+    ]
+   }
+  },
+  {
+   "texte": "Même chose pour le lait : 30 cL pour 4, donc 30 ÷ 4 = 7,5 cL pour une personne et 75 cL pour 10.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "30 ÷ 4 = 7,5"
+    ]
+   }
+  },
+  {
+   "texte": "Le « prix au kilo » est aussi un retour à l'unité. Si 3 kg de pommes coûtent 6 €, un kilo coûte 2 €, donc 7 kg coûtent 14 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "retour à l'unité",
+     "prix au kilo"
+    ]
+   }
+  },
+  {
+   "texte": "Avant tout, je vérifie que la situation est bien proportionnelle.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "proportionnelle",
+    "src": 467,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au magasin, l'étiquette indique souvent le prix au kilo ou au litre : il permet de comparer deux paquets de tailles différentes.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 467,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4 personnes",
+     "10",
+     "1 personne",
+     "retour à l'unité",
+     "50 g",
+     "500 g"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 467,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2028-04-11"
+}

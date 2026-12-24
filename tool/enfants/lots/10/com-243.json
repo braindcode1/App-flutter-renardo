@@ -1,0 +1,76 @@
+{
+ "id": "com-243",
+ "serie": "com",
+ "genre": "cours",
+ "lecon": 577,
+ "matiere": "art",
+ "eleve": "rayan",
+ "titre": "Exposer une œuvre",
+ "badge": "Rayan présente son cours",
+ "accroche": "Pourquoi les tableaux sont-ils accrochés à cette hauteur ?",
+ "pages": [
+  {
+   "texte": "Au musée, rien n'est posé au hasard ! Exposer une œuvre, c'est faire plein de choix.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On place souvent le milieu du tableau au niveau des yeux. Pour une classe de petits, on l'accroche donc plus bas !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Pour les grands",
+     "lignes": [
+      "plus haut"
+     ]
+    },
+    "droite": {
+     "titre": "Pour les petits",
+     "lignes": [
+      "plus bas"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Il faut un mur clair, de l'espace autour, et une lumière sans reflet. Le soleil direct abîme les couleurs !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Un mur clair",
+     "Du vide autour",
+     "Une lumière sans reflet"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À côté, on ajoute un cartel : le titre, l'artiste, la date et la technique.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "titre",
+     "artiste",
+     "date",
+     "technique"
+    ]
+   }
+  },
+  {
+   "texte": "Les dessins et les aquarelles sont si fragiles qu'on leur garde une lumière douce. On expose les nôtres ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Où exposer nos dessins ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Rayan, commissaire d'exposition !"
+ },
+ "carte": 577,
+ "pays": "br",
+ "relu": true,
+ "date": "2027-08-31"
+}

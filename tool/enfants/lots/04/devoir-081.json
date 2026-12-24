@@ -1,0 +1,122 @@
+{
+ "id": "devoir-081",
+ "serie": "devoir",
+ "lecon": 81,
+ "matiere": "anglais",
+ "eleve": "ines",
+ "titre": "In my lunch box : ce que j'aime",
+ "badge": "Mon devoir : L'anglais",
+ "accroche": "In my lunch box : ce que j'aime",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Inès.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : In my lunch box : ce que j'aime.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 81,
+    "legende": "L'anglais"
+   }
+  },
+  {
+   "texte": "Pour dire j'aime, on dit I like. Pour dire je n'aime pas : I don't like.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 81
+   }
+  },
+  {
+   "texte": "Par exemple : I like apples. (j'aime les pommes), I don't like bananas. (je n'aime pas les bananes), I like blue. (j'aime le bleu).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "j'aime",
+     "I like",
+     "je n'aime pas",
+     "I don't like",
+     "I like apples",
+     "I don't like bananas"
+    ]
+   }
+  },
+  {
+   "texte": "Au Royaume-Uni, beaucoup d'enfants apportent à l'école une lunch box, une boîte-déjeuner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "lunch box",
+    "src": 81,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On peut dire ce qu'il y a dedans : In my lunch box, I have an apple. (dans ma boîte-déjeuner, j'ai une pomme) ou a chicken sandwich (un sandwich au poulet).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lunch box",
+     "a chicken sandwich"
+    ]
+   }
+  },
+  {
+   "texte": "Sandwich est un mot anglais ! On raconte qu'il vient d'un lord anglais, le comte de Sandwich.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 81,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "j'aime",
+     "I like",
+     "je n'aime pas",
+     "I don't like",
+     "I like apples",
+     "I don't like bananas"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 81,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-03-22"
+}

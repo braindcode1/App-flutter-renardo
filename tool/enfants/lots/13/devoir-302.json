@@ -1,0 +1,157 @@
+{
+ "id": "devoir-302",
+ "serie": "devoir",
+ "lecon": 302,
+ "matiere": "geographie",
+ "eleve": "lucia",
+ "titre": "Où habite-t-on sur la Terre ?",
+ "badge": "Mon devoir : La géographie",
+ "accroche": "Où habite-t-on sur la Terre ?",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucía.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : Où habite-t-on sur la Terre ?",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 302,
+    "legende": "La géographie"
+   }
+  },
+  {
+   "texte": "Sur la Terre, il y a plus de 8 milliards d'êtres humains. Mais ils ne vivent pas partout de la même façon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 302
+   }
+  },
+  {
+   "texte": "Certains lieux sont très peuplés : il y a beaucoup d'habitants, comme dans les grandes villes ou dans les plaines près des fleuves.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "très peuplés",
+    "src": 302,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "D'autres lieux sont presque vides : les grands déserts, les très hautes montagnes et les régions glacées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les grands déserts",
+     "les très hautes montagnes",
+     "les régions glacées"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il y fait trop chaud, trop froid ou trop sec pour que beaucoup de gens s'y installent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 302,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les êtres humains aiment vivre là où il y a de l'eau, un climat doux et des terres pour cultiver.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "climat doux"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup habitent aussi au bord de la mer.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "bord de la mer",
+    "src": 302,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple, il y a beaucoup d'habitants le long des côtes, mais très peu au milieu du Sahara.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 302,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En Antarctique, le continent glacé du pôle Sud, personne n'habite toute sa vie : seuls des scientifiques y séjournent quelques mois dans des bases.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 302,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "8 milliards",
+     "très peuplés",
+     "presque vides",
+     "eau",
+     "climat doux",
+     "bord de la mer"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 302,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-10-29"
+}

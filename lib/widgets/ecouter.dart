@@ -21,7 +21,7 @@ class BoutonEcouter extends StatelessWidget {
           final lit = Voix.instance.enCours == texte;
           return Semantics(
             button: true,
-            label: lit ? 'Arrêter la lecture' : 'Écouter Renardeau',
+            label: lit ? 'Arrêter la lecture' : 'Écouter Riko',
             child: Material(
               color: lit ? Couleurs.encre : couleur,
               shape: const CircleBorder(),

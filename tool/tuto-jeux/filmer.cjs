@@ -34,6 +34,9 @@ for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/'], [
     servis.set(adresse + path.relative(path.join(racine, dossier), complet), complet);
   }
 }
+// Riko joue : son fichier, puis les gestes communs à tous les personnages (comme lib/jeux/serveur.dart)
+fs.writeFileSync(path.join(tmp, 'riko.glb'), Buffer.concat(['riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d/profs', `${n}.bin`)))));
+servis.set('/3d/renardeau.glb', path.join(tmp, 'riko.glb'));
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   const f = p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : servis.get(p);
@@ -159,7 +162,7 @@ srv.listen(0, '127.0.0.1', async () => {
   } });
   const perso = path.join(__dirname, 'parties', `${id}.js`);
   const controle = path.join(R, 'jeux-src/jeux', `${id}.test.js`);
-  const aidee = fs.readFileSync(controle, 'utf8').includes('test-musique');
+  const aidee = fs.existsSync(controle) && fs.readFileSync(controle, 'utf8').includes('test-musique');
   const jouer = require(fs.existsSync(perso) ? perso : aidee ? path.join(__dirname, 'parties', '_aide.js') : controle);
   let scenario = null;
   Promise.resolve().then(() => jouer(fausse)).catch((e) => { if (!fini) scenario = String(e).slice(0, 300); });

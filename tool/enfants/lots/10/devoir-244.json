@@ -1,0 +1,153 @@
+{
+ "id": "devoir-244",
+ "serie": "devoir",
+ "lecon": 244,
+ "matiere": "emc",
+ "eleve": "lucas",
+ "titre": "La Marseillaise et le 14 Juillet",
+ "badge": "Mon devoir : Vivre ensemble",
+ "accroche": "La Marseillaise et le 14 Juillet",
+ "consigne": "Lis avec moi, mot après mot !",
+ "pages": [
+  {
+   "texte": "Bonjour à tous ! Je m'appelle Lucas.",
+   "etape": "1. Je dis bonjour",
+   "dessin": {
+    "type": "question",
+    "texte": "Je regarde la classe et je souris"
+   }
+  },
+  {
+   "texte": "Aujourd'hui, je vous présente : La Marseillaise et le 14 Juillet.",
+   "etape": "2. J'annonce mon sujet",
+   "dessin": {
+    "type": "image",
+    "src": 244,
+    "legende": "Vivre ensemble"
+   }
+  },
+  {
+   "texte": "La Marseillaise est l'hymne national de la France : le chant officiel du pays.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 244
+   }
+  },
+  {
+   "texte": "Elle a été écrite en 1792 à Strasbourg par Rouget de Lisle, pour les soldats.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1792",
+     "Rouget de Lisle"
+    ]
+   }
+  },
+  {
+   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris : c'est pour cela qu'on l'appelle la Marseillaise.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Marseillaise",
+    "src": 244,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On l'écoute debout, avec respect, lors des cérémonies ou avant les matchs de l'équipe de France.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 244,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le 14 juillet est la fête nationale.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "14 juillet",
+     "fête nationale"
+    ]
+   }
+  },
+  {
+   "texte": "Il rappelle la prise de la Bastille, le 14 juillet 1789, au début de la Révolution française, et la fête de la Fédération, un an plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "14 juillet",
+     "prise de la Bastille"
+    ]
+   }
+  },
+  {
+   "texte": "Ce jour-là, il y a un défilé militaire à Paris, des bals et des feux d'artifice.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 244,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le 14 juillet est la fête nationale de la France depuis 1880.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 244,
+    "zoom": [
+     60,
+     40
+    ]
+   }
+  },
+  {
+   "texte": "Merci de m'avoir écouté ! Avez-vous des questions ?",
+   "etape": "5. Je conclus",
+   "dessin": {
+    "type": "question",
+    "texte": "Je laisse la classe poser ses questions"
+   }
+  },
+  {
+   "texte": "À toi ! Présente le devoir avec ces mots.",
+   "pause": 9,
+   "etape": "À toi de jouer !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Marseillaise",
+     "hymne national",
+     "1792",
+     "Rouget de Lisle",
+     "14 juillet",
+     "fête nationale"
+    ]
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Tu sais présenter ton devoir !"
+ },
+ "carte": 244,
+ "fin": "Présente ton devoir comme un pro !",
+ "relu": false,
+ "controle": "auto",
+ "date": "2027-09-01"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "com-259",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 36,
+ "matiere": "monde",
+ "eleve": "sofia",
+ "titre": "Belize",
+ "badge": "Je découvre le monde",
+ "accroche": "Des pyramides en Amérique ? Mais oui, au Belize !",
+ "pages": [
+  {
+   "texte": "On part pour le Belize, en Amérique centrale. On y trouve de grandes pyramides mayas !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-bz.webp",
+    "legende": "Belize"
+   }
+  },
+  {
+   "texte": "Sa capitale, c'est Belmopan. On y parle anglais, créole et espagnol : trois langues pour se faire des amis !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-bz.webp",
+    "legende": "Belmopan"
+   }
+  },
+  {
+   "texte": "Il est 24 fois plus petit que la France. Ses voisins sont le Mexique et le Guatemala.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Belize",
+     "lignes": [
+      "24 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "24 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Doyle's Delight, mesure 1 124 mètres.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Doyle's Delight",
+     "1 124 m"
+    ]
+   }
+  },
+  {
+   "texte": "À table, on sert du riz et des haricots au coco. Qui veut goûter ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Du riz au coco, ça vous tente ?"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Quelle exploration, bravo Sofia !"
+ },
+ "carte": 36,
+ "pays": "bz",
+ "relu": true,
+ "date": "2027-09-16"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "com-420",
+ "serie": "com",
+ "genre": "monde",
+ "lecon": 344,
+ "matiere": "monde",
+ "eleve": "kenji",
+ "titre": "Cap-Vert",
+ "badge": "Je découvre le monde",
+ "accroche": "Quelles îles chantent la morna ? Cap sur le Cap-Vert !",
+ "pages": [
+  {
+   "texte": "On prend le large ! Le Cap-Vert est un pays d'Afrique entouré par la mer, sans aucun pays voisin.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/pays-cv.webp",
+    "legende": "Cap-Vert"
+   }
+  },
+  {
+   "texte": "Sa capitale, c'est Praia. On y parle portugais et créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cv.webp",
+    "legende": "Praia"
+   }
+  },
+  {
+   "texte": "Écoutez… c'est la morna, une musique douce et nostalgique. On ferme les yeux et on voyage.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la morna",
+     "douce",
+     "nostalgique"
+    ]
+   }
+  },
+  {
+   "texte": "Au menu, il y a la cachupa, un ragoût de maïs. Et on paie en escudos !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : la cachupa",
+     "Monnaie : l'escudo"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 137 fois plus petit que la France, mais le Pico do Fogo monte à 2 829 m !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le pays",
+     "lignes": [
+      "137 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "Le sommet",
+     "lignes": [
+      "2 829 m !"
+     ]
+    },
+    "signe": "≠"
+   }
+  }
+ ],
+ "bravo": {
+  "texte": "Merci Kenji, on entend la mer !"
+ },
+ "carte": 344,
+ "pays": "cv",
+ "relu": true,
+ "date": "2028-02-24"
+}
