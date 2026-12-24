@@ -1,0 +1,40 @@
+# Rend les leçons neuves avec leur prof : le projet HyperFrames (images, page, son) vient de la branche claude/amazing-bohr-8oa55n,
+# dossier projets-riko/<num>. Lancé quand tool/riko/lots/neuves.txt change (« <num> <prof> » par ligne). Vidéos : « videos-riko ».
+name: Leçons neuves des profs
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/neuves.txt]
+permissions:
+  contents: write
+concurrency:
+  group: lecons-neuves
+jobs:
+  rendre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: npm ci
+        working-directory: jeux-src
+      - name: Rendre les leçons de cette part
+        run: |
+          rate=0; mkdir -p planches
+          git fetch -q --depth 1 origin claude/amazing-bohr-8oa55n
+          (cd jeux-src && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/renardeau-lecon.js)
+          while read -r num prof; do
+            bash tool/riko/rendre-neuve.sh "$num" "$prof" || { echo "::warning::leçon $num à revoir"; rate=1; continue; }
+            gh release upload videos-riko "build/neuves/lecon-$num-$prof.mp4" --clobber -R "$GITHUB_REPOSITORY" || rate=1
+          done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/neuves.txt)
+          mv build/neuves/*.jpg planches/ 2>/dev/null; exit $rate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'planches-neuves-${{ matrix.part }}', path: planches, retention-days: 14 }

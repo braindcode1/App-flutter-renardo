@@ -51,7 +51,7 @@ void main() {
     SharedPreferences.setMockInitialValues(avance
         ? {
             'accueil_vu_v1': true,
-            'surnom_v1': 'Super Renard',
+            'surnom_v1': 'Super Lapin',
             'etoiles_v1': ['1:3', '2:3', '3:2', '4:3', '5:3', '6:2'],
             'jeux_v1': ['course:2:18', 'tri:3:12'],
           }

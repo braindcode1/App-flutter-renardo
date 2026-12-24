@@ -70,7 +70,7 @@ void main() {
     SharedPreferences.setMockInitialValues({
       'accueil_vu_v1': true,
       'ecole_v1': true,
-      'surnom_v1': 'Super Renard',
+      'surnom_v1': 'Super Lapin',
       'etoiles_v1': etoiles,
       'jeux_v1': ['course:3:18', 'tri:3:12', 'kart:2:9', 'globe:3:10'],
     });
