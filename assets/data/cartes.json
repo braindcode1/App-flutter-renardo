@@ -8454,6 +8454,304 @@
    "nom": "Meranamie"
   }
  },
+ "702": {
+  "animal": "Kangourou",
+  "nom": "Pochette",
+  "pouvoir": "Câlin de poche",
+  "effet": "S",
+  "fiche": "kangourou",
+  "vege": {
+   "fiche": "*rose",
+   "animal": "Rose",
+   "nom": "Pastarose"
+  }
+ },
+ "703": {
+  "animal": "Manchot",
+  "nom": "Papillonou",
+  "pouvoir": "Œuf au chaud",
+  "effet": "B",
+  "fiche": "manchot",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Patabricole"
+  }
+ },
+ "704": {
+  "animal": "Éléphant",
+  "nom": "Mémorix",
+  "pouvoir": "Mille souvenirs",
+  "effet": "D",
+  "fiche": "elephant",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Mamie Noisy"
+  }
+ },
+ "705": {
+  "animal": "Hamster",
+  "nom": "Soufflet",
+  "pouvoir": "Souffle de bougies",
+  "effet": "V",
+  "fiche": "hamster",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Fraisanniv"
+  }
+ },
+ "706": {
+  "animal": "Rouge-gorge",
+  "nom": "Prénomin",
+  "pouvoir": "Bonne fête, toi !",
+  "effet": "C",
+  "fiche": "rougegorge",
+  "pays": "cy",
+  "vege": {
+   "fiche": "*marguerite",
+   "animal": "Marguerite",
+   "nom": "Margotine"
+  }
+ },
+ "707": {
+  "animal": "Renne",
+  "nom": "Boréal",
+  "pouvoir": "Lumière d'hiver",
+  "effet": "D",
+  "fiche": "renne",
+  "vege": {
+   "fiche": "*clementine",
+   "animal": "Clémentine",
+   "nom": "Clémentoile"
+  }
+ },
+ "708": {
+  "animal": "Harfang des neiges",
+  "nom": "Minuit",
+  "pouvoir": "Confettis de minuit",
+  "effet": "P",
+  "fiche": "harfang",
+  "vege": {
+   "fiche": "*grain",
+   "animal": "Grain de raisin blanc",
+   "nom": "Pétilline"
+  }
+ },
+ "709": {
+  "animal": "Dromadaire",
+  "nom": "Balthazou",
+  "pouvoir": "Suis l'étoile",
+  "effet": "V",
+  "fiche": "dromadaire",
+  "vege": {
+   "fiche": "*amande",
+   "animal": "Amande",
+   "nom": "Frangipanette"
+  }
+ },
+ "710": {
+  "animal": "Arlequin plongeur",
+  "nom": "Crêpito",
+  "pouvoir": "Crêpe volante",
+  "effet": "V",
+  "fiche": "arlequin",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Carnacitrine"
+  }
+ },
+ "711": {
+  "animal": "Lapin",
+  "nom": "Cachoeuf",
+  "pouvoir": "Cachette de printemps",
+  "effet": "R",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*cacao",
+   "animal": "Cabosse de cacao",
+   "nom": "Chocopâquette"
+  }
+ },
+ "712": {
+  "animal": "Hirondelle",
+  "nom": "Clochemai",
+  "pouvoir": "Brin de bonheur",
+  "effet": "S",
+  "fiche": "hirondelle",
+  "pays": "sv",
+  "vege": {
+   "fiche": "*muguet",
+   "animal": "Muguet",
+   "nom": "Mugueline"
+  }
+ },
+ "713": {
+  "animal": "Coq",
+  "nom": "Fanfaron",
+  "pouvoir": "Fanfare du matin",
+  "effet": "C",
+  "fiche": "coq",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Lampionette"
+  }
+ },
+ "714": {
+  "animal": "Gazelle",
+  "nom": "Hilalie",
+  "pouvoir": "Croissant de lune",
+  "effet": "D",
+  "fiche": "gazelle",
+  "pays": "sn",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Iftarine"
+  }
+ },
+ "715": {
+  "animal": "Tourterelle",
+  "nom": "Partagelle",
+  "pouvoir": "Cadeau aux voisins",
+  "effet": "S",
+  "fiche": "tourterelle",
+  "pays": "mr",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Aïdafigue"
+  }
+ },
+ "716": {
+  "animal": "Hérisson",
+  "nom": "Toupinou",
+  "pouvoir": "Toupie de lumière",
+  "effet": "P",
+  "fiche": "herisson",
+  "pays": "il",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Mielpomme"
+  }
+ },
+ "717": {
+  "animal": "Paon",
+  "nom": "Divalux",
+  "pouvoir": "Cent lampes",
+  "effet": "D",
+  "fiche": "paon",
+  "vege": {
+   "fiche": "*souci",
+   "animal": "Œillet d'Inde",
+   "nom": "Rangoline"
+  }
+ },
+ "718": {
+  "animal": "Cygne",
+  "nom": "Cygnelune",
+  "pouvoir": "Paix sur l'eau",
+  "effet": "S",
+  "fiche": "cygne",
+  "pays": "lk",
+  "vege": {
+   "fiche": "*lotus",
+   "animal": "Lotus",
+   "nom": "Vesakine"
+  }
+ },
+ "719": {
+  "animal": "Loup",
+  "nom": "Lunaël",
+  "pouvoir": "Horloge de Lune",
+  "effet": "B",
+  "fiche": "loup",
+  "pays": "sa",
+  "vege": {
+   "fiche": "*belledelune",
+   "animal": "Fleur de lune",
+   "nom": "Sélénine"
+  }
+ },
+ "720": {
+  "animal": "Panda",
+  "nom": "Dragopan",
+  "pouvoir": "Danse du dragon",
+  "effet": "R",
+  "fiche": "panda",
+  "pays": "mn",
+  "vege": {
+   "fiche": "*mandarine",
+   "animal": "Mandarine",
+   "nom": "Mandarouge"
+  }
+ },
+ "721": {
+  "animal": "Rat",
+  "nom": "Ratruse",
+  "pouvoir": "Premier arrivé",
+  "effet": "V",
+  "fiche": "rat",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Pêchodiaque"
+  }
+ },
+ "722": {
+  "animal": "Chouette effraie",
+  "nom": "Astrelle",
+  "pouvoir": "Œil qui vérifie",
+  "effet": "D",
+  "fiche": "effraie",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Constelline"
+  }
+ },
+ "723": {
+  "animal": "Flamant rose",
+  "nom": "Splashou",
+  "pouvoir": "Pluie de Songkran",
+  "effet": "C",
+  "fiche": "flamant",
+  "pays": "af",
+  "vege": {
+   "fiche": "*grenade",
+   "animal": "Grenade",
+   "nom": "Norouzette"
+  }
+ },
+ "724": {
+  "animal": "Chauve-souris",
+  "nom": "Citrouillou",
+  "pouvoir": "Même pas peur",
+  "effet": "P",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Lanternelle"
+  }
+ },
+ "725": {
+  "animal": "Rat des moissons",
+  "nom": "Épinou",
+  "pouvoir": "Panier d'abondance",
+  "effet": "B",
+  "fiche": "moissons",
+  "pays": "gh",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Moissonnette"
+  }
+ },
  "fiches": {
   "chouette": [
    "Forêts et vieux arbres creux",
@@ -10190,6 +10488,104 @@
    "Une pincée suffit",
    "Riz au lait à la cardamome",
    "C'est une cousine du gingembre."
+  ],
+  "kangourou": [
+   "Plaines et forêts d'Australie",
+   "Herbes et feuilles",
+   "Jusqu'à 2 m debout",
+   "10 à 20 ans",
+   "À la naissance, son petit est gros comme un haricot."
+  ],
+  "elephant": [
+   "Savanes et forêts d'Afrique et d'Asie",
+   "Herbes, feuilles, écorces",
+   "Jusqu'à 3,30 m au garrot",
+   "60 à 70 ans",
+   "Il sent les vibrations du sol avec ses pieds."
+  ],
+  "harfang": [
+   "Toundra de l'Arctique",
+   "Surtout des lemmings",
+   "52 à 71 cm",
+   "Environ 10 ans",
+   "Contrairement à beaucoup de hiboux, il chasse aussi le jour."
+  ],
+  "arlequin": [
+   "Torrents et côtes des pays froids",
+   "Insectes d'eau, petits crabes",
+   "Environ 43 cm",
+   "10 ans et plus",
+   "Il plonge dans les torrents les plus agités."
+  ],
+  "tourterelle": [
+   "Champs et haies d'Europe",
+   "Des graines",
+   "Environ 27 cm",
+   "2 à 10 ans",
+   "Elle traverse le désert du Sahara pour passer l'hiver en Afrique."
+  ],
+  "rat": [
+   "Villes, champs et bords de l'eau",
+   "Un peu de tout",
+   "20 à 25 cm, sans la queue",
+   "1 à 3 ans",
+   "Quand on le chatouille, il pousse de petits cris de joie trop aigus pour nous."
+  ],
+  "effraie": [
+   "Granges, clochers et prés",
+   "Campagnols et souris",
+   "Environ 35 cm",
+   "4 à 10 ans",
+   "Son visage en cœur guide les sons vers ses oreilles."
+  ],
+  "moissons": [
+   "Champs de céréales et hautes herbes",
+   "Graines, fruits, insectes",
+   "5 à 7 cm, sans la queue",
+   "Environ 18 mois",
+   "Il tresse un nid rond, accroché aux tiges."
+  ],
+  "*marguerite": [
+   "Fleurs de mai à août",
+   "Europe et Asie",
+   "Pas à table",
+   "On l'effeuille : un peu, beaucoup…",
+   "Ce que tu vois est un bouquet de centaines de toutes petites fleurs."
+  ],
+  "*amande": [
+   "De juillet à octobre",
+   "Asie de l'Ouest",
+   "580 kcal",
+   "Galette à la frangipane",
+   "Son arbre fleurit en février, avant ses feuilles."
+  ],
+  "*muguet": [
+   "Fleurs d'avril à mai",
+   "Europe et Asie",
+   "DANGER : toxique",
+   "Jamais dans une assiette !",
+   "Même l'eau de son vase est dangereuse."
+  ],
+  "*souci": [
+   "Fleurs de juin aux gelées",
+   "Mexique et Guatemala",
+   "Une fleur, pas un repas",
+   "Colliers de fleurs pour Divali",
+   "On l'appelle « d'Inde », mais il vient d'Amérique !"
+  ],
+  "*lotus": [
+   "Fleurs de juin à septembre",
+   "Asie",
+   "75 kcal (racine)",
+   "Racine de lotus sautée",
+   "L'eau roule sur ses feuilles sans les mouiller."
+  ],
+  "*belledelune": [
+   "Fleurs de juillet à octobre",
+   "Amérique tropicale",
+   "DANGER : toxique",
+   "On l'admire la nuit",
+   "Elle s'ouvre le soir, en quelques minutes."
   ]
  }
 }

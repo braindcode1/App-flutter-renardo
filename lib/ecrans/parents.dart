@@ -87,7 +87,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.12.0';
+  static const version = '1.13.0';
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);

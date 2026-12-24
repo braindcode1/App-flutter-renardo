@@ -239,6 +239,8 @@ const jeux = [
   Jeu(id: 'ecritures-du-monde', titre: "Les écritures du monde", accroche: "Fais voler les mots !", regle: "Reconnais l'écriture portée par chaque montgolfière, puis trie les étiquettes.", pose: 'dictee', couleur: Couleurs.bleu, icone: Icons.translate_rounded, seuil: 1, activite: 641),
   Jeu(id: 'pont-de-la-paix', titre: "Le pont de la paix", accroche: "Des mots qui rapprochent", regle: "Lis la dispute, puis choisis la phrase qui apaise. Chaque bonne phrase pose une planche du pont.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.handshake_rounded, seuil: 1, activite: 643),
   Jeu(id: 'valise-du-voyageur', titre: "La valise du voyageur", accroche: "Prépare ton voyage !", regle: "Choisis deux pays. Pour chacun, prends quatre objets utiles, puis trouve les gestes de respect.", pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.luggage_rounded, seuil: 1, activite: 659),
+  Jeu(id: 'calendrier-des-fetes', titre: "Le calendrier des fêtes", accroche: "Toute l'année en fête !", regle: "Lis la fête, puis touche son mois ou sa saison. La roue de l'année tourne et la fête prend sa place.", pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.celebration_rounded, seuil: 1, activite: 719),
+  Jeu(id: 'course-du-zodiaque', titre: "La course du zodiaque", accroche: "Douze animaux, une rivière !", regle: "Lis l'indice de la légende, puis touche l'animal qui arrive. Aide les douze à traverser la rivière.", pose: 'reflechit', couleur: Couleurs.rouge, icone: Icons.pets_rounded, seuil: 1, activite: 721),
 ];
 
 /// Le jeu de chaque leçon (numéro → jeu) : le sien s'il y en a un ; sinon un jeu de son chapitre, à tour de rôle ;
@@ -325,7 +327,7 @@ const ambiances = {
     'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village', 'colonne-liquides',
   },
   'ambiances/ambiance-scene': {'theatre-repliques', 'assemblee-delegues', 'pont-de-la-paix'},
-  'ambiances/ambiance-monde': {'metropole-batisseur', 'terre-saisons', 'marche-pourcentages', 'valise-du-voyageur'},
+  'ambiances/ambiance-monde': {'metropole-batisseur', 'terre-saisons', 'marche-pourcentages', 'valise-du-voyageur', 'calendrier-des-fetes', 'course-du-zodiaque'},
 };
 
 /// Les jeux où il faut écouter des sons : pas de musique.
