@@ -36,13 +36,16 @@ def ecrire(nom, d):
 
 if __name__ == '__main__':
     lecons, tutos = (json.loads((R / 'assets/data' / n).read_text()) for n in ('videos-cours.json', 'tutos-jeux.json'))
-    voulu = dict(l.split() for l in (R / 'tool/riko/lots/cours.txt').read_text().splitlines() if l.strip())
+    voulu = dict(l.split() for l in (R / 'tool/riko/lots/profs.txt').read_text().splitlines() if l.strip())
     nl = 0
     films = []
     for a in fichiers():
         if m := re.fullmatch(r'lecon-(\d+)-(\w+)\.mp4', a['name']):
             if voulu.get(m[1], m[2]) != m[2]:
                 continue  # un essai avec un autre personnage
+            if a['size'] > 5e6:
+                print(f"{a['name']} : {a['size'] / 1e6:.1f} Mo, à compresser (tool/COMPRESSION.md)")
+                continue
             avant = lecons['videos'].get(m[1], {})
             lecons['videos'][m[1]] = {**fiche(a), **({'duree': avant['duree']} if 'duree' in avant else {}), 'prof': m[2]}
             nl += 1

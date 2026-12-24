@@ -39,7 +39,7 @@ jobs:
           while read -r num prof; do
             if timeout 1500 node tool/riko/refaire.mjs "$num" "$prof"; then
               cp "build/riko/lecon-$num.mp4" "build/riko/lecon-$num-$prof.mp4"
-              gh release upload videos-riko "build/riko/lecon-$num-$prof.mp4" --clobber -R "$GITHUB_REPOSITORY" || rate=1
+              bash tool/riko/en-ligne.sh "build/riko/lecon-$num-$prof.mp4" || rate=1
             else echo "::warning::leçon $num à revoir"; rate=1; fi
           done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/cours.txt)
           mkdir -p planches; mv build/riko/*.jpg planches/ 2>/dev/null; exit $rate

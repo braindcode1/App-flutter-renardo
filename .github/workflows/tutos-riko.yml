@@ -34,7 +34,7 @@ jobs:
             if { timeout 1200 node tool/tuto-jeux/filmer.cjs "$id" 20 && python3 tool/tuto-jeux/monter.py "$id" && python3 tool/tuto-jeux/niveau.py "$id"; } < /dev/null; then
               python3 tool/tuto-jeux/ecrans.py "$id" < /dev/null || rate=1
               cp "build/tuto-jeux/$id/planche.jpg" "planches/$id.jpg"
-              gh release upload videos-riko "build/tuto-jeux/tuto-$id.mp4" --clobber -R "$GITHUB_REPOSITORY" || rate=1
+              bash tool/riko/en-ligne.sh "build/tuto-jeux/tuto-$id.mp4" || rate=1
               rm -rf "build/tuto-jeux/$id"
             else echo "::warning::jeu $id à revoir"; rate=1; fi
           done < <(awk -v p=${{ matrix.part }} 'NF && NR%20==p' tool/riko/lots/tutos.txt)

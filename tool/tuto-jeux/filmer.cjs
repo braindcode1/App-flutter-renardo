@@ -162,7 +162,7 @@ srv.listen(0, '127.0.0.1', async () => {
   } });
   const perso = path.join(__dirname, 'parties', `${id}.js`);
   const controle = path.join(R, 'jeux-src/jeux', `${id}.test.js`);
-  const aidee = fs.readFileSync(controle, 'utf8').includes('test-musique');
+  const aidee = fs.existsSync(controle) && fs.readFileSync(controle, 'utf8').includes('test-musique');
   const jouer = require(fs.existsSync(perso) ? perso : aidee ? path.join(__dirname, 'parties', '_aide.js') : controle);
   let scenario = null;
   Promise.resolve().then(() => jouer(fausse)).catch((e) => { if (!fini) scenario = String(e).slice(0, 300); });

@@ -1,0 +1,29 @@
+# Compresse des vidéos déjà en ligne dans « videos-riko » (tool/COMPRESSION.md) : 10 machines.
+# Lancé quand tool/riko/lots/compresser.txt change (un nom de fichier par ligne). Mettre ensuite la liste à jour (tool/riko/liste-videos.py).
+name: Compresser les vidéos
+on:
+  push:
+    branches: [claude/renardeau-payant]
+    paths: [tool/riko/lots/compresser.txt]
+permissions:
+  contents: write
+concurrency:
+  group: compresser-riko
+jobs:
+  compresser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          rate=0; mkdir -p v
+          while read -r f; do
+            gh release download videos-riko -p "$f" -D v --clobber -R "$GITHUB_REPOSITORY" < /dev/null && bash tool/riko/en-ligne.sh "v/$f" || rate=1
+          done < <(awk -v p=${{ matrix.part }} 'NF && NR%10==p' tool/riko/lots/compresser.txt)
+          exit $rate

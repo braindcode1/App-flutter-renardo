@@ -24,6 +24,28 @@ function geometrie(p) {
 }
 
 /**
+ * Les paupières sont peintes de la couleur de Renardeau : pour un autre personnage, on leur donne celle de sa peau autour des
+ * yeux, lue dans son image (à défaut, elles restent comme elles sont). Leurs ombres peintes sont gardées.
+ */
+function teindrePaupieres(paupieres, front, image) {
+  const T = 512, toile = Object.assign(document.createElement('canvas'), { width: T, height: T });
+  const g = toile.getContext('2d', { willReadFrequently: true });
+  g.drawImage(image, 0, 0, T, T);
+  const px = g.getImageData(0, 0, T, T).data, uv = front.attributes.uv, couleur = paupieres.attributes.color;
+  const mediane = (l) => l.sort((a, b) => a - b)[l.length >> 1];
+  const peau = [[], [], []], c = new THREE.Color();
+  for (let i = 0; i < uv.count; i++) {
+    const x = Math.floor((uv.getX(i) - Math.floor(uv.getX(i))) * T), y = Math.floor((uv.getY(i) - Math.floor(uv.getY(i))) * T), k = (y * T + x) * 4;
+    c.setRGB(px[k] / 255, px[k + 1] / 255, px[k + 2] / 255, THREE.SRGBColorSpace);
+    peau[0].push(c.r); peau[1].push(c.g); peau[2].push(c.b);
+  }
+  const lum = (r, v, b) => 0.2126 * r + 0.7152 * v + 0.0722 * b;
+  const clartes = Array.from({ length: couleur.count }, (_, i) => lum(couleur.getX(i), couleur.getY(i), couleur.getZ(i)));
+  const [r, v, b] = peau.map(mediane), milieu = mediane([...clartes]) || 1;
+  clartes.forEach((l, i) => { const o = Math.min(1.25, l / milieu); couleur.setXYZ(i, Math.min(1, r * o), Math.min(1, v * o), Math.min(1, b * o)); });
+}
+
+/**
  * Pose le visage mobile sur le modèle chargé. Renvoie `regler({ ouvert, hausse, … })` (formes de tool/bouche.py, de
  * 0 à 1, 0 si absentes), ou null si la pièce manque ou ne va pas avec ce modèle : Renardeau garde alors sa bouche fermée d'origine.
  */
@@ -72,7 +94,8 @@ export async function poserBouche(racine, adresse = '/3d/bouche.json') {
     m.bind(corps.skeleton, corps.bindMatrix);
     return m;
   });
-  const [, interieur, langue, , paupieres] = mailles;
+  const [, interieur, langue, front, paupieres] = mailles;
+  try { teindrePaupieres(paupieres.geometry, front.geometry, corps.material.map.image); } catch { /* sans image lisible : couleur d'origine */ }
   return (poids) => {
     const p = (f) => poids[f] || 0;
     for (const m of mailles) m.userData.formes.forEach((f, i) => { m.morphTargetInfluences[i] = p(f); });
