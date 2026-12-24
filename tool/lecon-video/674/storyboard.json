@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 674",
-   "texte": "Oumm, ab, akh, oukht : quatre petits mots pour toute une maison.",
+   "texte": "Bonjour ! Oumm, ab, akh, oukht : quatre petits mots pour toute une maison. C'est parti !",
    "image": "assets/images/langues/cours-674.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Ma famille en arabe"
     },
     {
@@ -28,22 +28,22 @@
      "liste": [
       [
        "Oumm",
-       1.85
+       2.84
       ],
       [
        "Ab",
-       1.9700000000000002
+       2.96
       ],
       [
        "Akh",
-       2.09
+       3.08
       ],
       [
        "Oukht",
-       2.21
+       3.2
       ]
      ],
-     "au": 1.85
+     "au": 2.84
     }
    ],
    "entree": "coucou"
@@ -63,17 +63,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.46,
+     "au": 0.22,
      "mot": "maman",
      "texte": "Oumm (أم) : maman",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 1.36
+     "fin": 1.12
     },
     {
      "type": "badge",
-     "au": 1.56,
+     "au": 1.32,
      "mot": "papa",
      "texte": "Ab (أب) : papa",
      "x": 0.333,
@@ -85,44 +85,227 @@
   {
    "clip": "scene-3",
    "chapitre": "Ma maman",
-   "texte": "Pour dire ma maman, on ajoute un i : oummi. En arabe, mon et ma se mettent à la fin.",
+   "texte": "Pour dire ma maman, on ajoute un i : oummî. En arabe, mon et ma se mettent à la fin.",
    "image": "assets/images/langues/cours-672.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.297,
+     "mot": "oummî",
+     "texte": "Oummî (أمي) : ma maman",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.06
     },
     {
-     "au": 4.64,
+     "type": "badge",
+     "au": 4.26,
+     "mot": "fin",
+     "texte": "« Mon » et « ma » à la fin",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👦",
+     "texte": "ibn : fils de"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Beaucoup de noms de lieux ou de familles contiennent « ibn », qui veut dire « fils de »."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.0,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.42,
+     "fin": 4.03,
+     "emoji": "👩",
+     "texte": "أُمّ",
+     "dit": "oumm",
+     "sens": "maman"
+    },
+    {
+     "type": "mot",
+     "au": 4.33,
+     "repete": 5.09,
+     "fin": 6.7,
+     "emoji": "👨",
+     "texte": "أَب",
+     "dit": "ab",
+     "sens": "papa"
+    },
+    {
+     "type": "mot",
+     "au": 7.0,
+     "repete": 7.84,
+     "fin": 9.53,
+     "emoji": "👦",
+     "texte": "أَخ",
+     "dit": "akh",
+     "sens": "un frère"
+    },
+    {
+     "type": "mot",
+     "au": 9.83,
+     "repete": 10.74,
+     "fin": 12.5,
+     "emoji": "👧",
+     "texte": "أُخْت",
+     "dit": "oukht",
+     "sens": "une sœur"
+    },
+    {
+     "type": "mot",
+     "au": 12.8,
+     "repete": 13.75,
+     "emoji": "👵",
+     "texte": "جَدَّة",
+     "dit": "jadda",
+     "sens": "une grand-mère"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! oumm. oumm. ab. ab. akh. akh. oukht. oukht. jadda. jadda."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Akh veut dire grand-mère.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.91,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-674.webp",
+       "texte": "Maman et papa",
+       "detail": "Oumm (أم) : maman",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-672.webp",
+       "texte": "Ma maman",
+       "detail": "Oummî (أمي) : ma maman",
+       "au": 4.1
+      },
+      {
+       "emoji": "👦",
+       "texte": "Le savais-tu ?",
+       "detail": "ibn : fils de",
+       "au": 7.092
+      },
+      {
+       "emoji": "👩",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.471
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Oumm, maman. Ab, papa. Pour dire ma maman, on ajoute un i : oummî. En arabe, mon et ma se mettent à la fin."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-674.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.477,
-     "mot": "oummî",
-     "texte": "Oummî (أمي) : ma maman",
-     "x": 0.254,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 4.24
-    },
-    {
-     "type": "badge",
-     "au": 4.44,
-     "mot": "fin",
-     "texte": "« Mon » et « ma » à la fin",
-     "x": 0.215,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 5.14
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 704",
-   "texte": "Et toi, papi, tu jouais à quoi quand tu étais petit ?",
+   "texte": "Bonjour ! Et toi, papi, tu jouais à quoi quand tu étais petit ? C'est parti !",
    "image": "assets/images/cultures/cours-704.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "La fête des grands-parents"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "jouais",
      "texte": "À quoi jouais-tu, papi ?",
      "x": 0.235,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.9,
+     "au": 0.69,
      "mot": "mille",
      "texte": "Mille souvenirs",
      "x": 0.323,
@@ -68,27 +68,211 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.805,
+     "mot": "l'histoire",
+     "texte": "L'histoire de ta famille",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌳",
+     "texte": "4 et 8 !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Une personne a jusqu'à quatre grands-parents, mais huit arrière-grands-parents !"
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 2.12,
+     "au": 6.32,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌳",
+     "texte": "Les générations",
+     "image": "assets/images/histoire/cours-44.webp",
+     "fin": 6.1
+    },
+    {
+     "type": "fait",
+     "au": 6.25,
+     "emoji": "👧",
+     "texte": "Ils ont été enfants",
+     "image": "assets/images/histoire/cours-44.webp",
+     "fin": 8.59
+    },
+    {
+     "type": "fait",
+     "au": 8.74,
+     "emoji": "🪀",
+     "texte": "À quoi jouaient-ils ?",
+     "image": "assets/images/histoire/cours-44.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un arbre généalogique montre les générations d'une famille : les grands-parents, les parents et les enfants. Tes grands-parents étaient des enfants, eux aussi ! Demande-leur à quoi ils jouaient."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.56,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les grands-parents n'ont jamais été des enfants.",
+     "vrai": false,
+     "reponse": 8.56
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Un appel peut faire plaisir.",
+     "vrai": true,
+     "reponse": 6.6
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.1,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-704.webp",
+       "texte": "Mille souvenirs",
+       "detail": "Mille souvenirs",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-636.webp",
+       "texte": "Pose des questions",
+       "detail": "L'histoire de ta famille",
+       "au": 3.53
+      },
+      {
+       "emoji": "🌳",
+       "texte": "Le savais-tu ?",
+       "detail": "4 et 8 !",
+       "au": 4.918
+      },
+      {
+       "emoji": "🌳",
+       "texte": "Et aussi",
+       "detail": "Les générations",
+       "au": 5.874
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Les grands-parents ont mille souvenirs. Pose-leur des questions : tu découvriras l'histoire de ta famille."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-704.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.925,
-     "mot": "l'histoire",
-     "texte": "L'histoire de ta famille",
-     "x": 0.235,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.62
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 691",
-   "texte": "Eins, zwei, drei… le train va partir, compte les wagons !",
+   "texte": "Bonjour ! Eins, zwei, drei… le train va partir, compte les wagons ! C'est parti !",
    "image": "assets/images/langues/cours-691.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Compter jusqu'à dix en allemand"
     },
     {
@@ -28,18 +28,18 @@
      "liste": [
       [
        "Eins",
-       1.85
+       2.83
       ],
       [
        "Zwei",
-       1.9700000000000002
+       2.95
       ],
       [
        "Drei",
-       2.09
+       3.07
       ]
      ],
-     "au": 1.85
+     "au": 2.83
     }
    ],
    "entree": "coucou"
@@ -47,7 +47,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Un, deux, trois",
-   "texte": "Aïnss, tsvaï, draï : un, deux, trois en allemand !",
+   "texte": "Eins, zwei, drei : un, deux, trois en allemand !",
    "image": "assets/images/langues/cours-691.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -59,27 +59,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.307,
+     "au": 0.127,
      "mot": "Eins",
      "texte": "Eins : un",
      "x": 0.382,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 1.007
+     "fin": 0.827
     },
     {
      "type": "badge",
-     "au": 1.207,
+     "au": 1.027,
      "mot": "zwei",
      "texte": "Zwei : deux",
      "x": 0.363,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 1.907
+     "fin": 1.727
     },
     {
      "type": "badge",
-     "au": 2.107,
+     "au": 1.927,
      "mot": "drei",
      "texte": "Drei : trois",
      "x": 0.353,
@@ -98,37 +98,220 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.555,
+     "mot": "z",
+     "texte": "Z se dit « ts »",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.195
     },
     {
-     "au": 3.88,
+     "type": "badge",
+     "au": 2.395,
+     "mot": "vier",
+     "texte": "Vier : on dit « fir »",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📞",
+     "texte": "zwei ou zwo ?"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au téléphone, les Allemands disent parfois zwo au lieu de zwei, pour ne pas le confondre avec drei."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.54,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.62,
+     "fin": 4.43,
+     "emoji": "1️⃣",
+     "texte": "eins",
+     "dit": "",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.73,
+     "repete": 5.68,
+     "fin": 7.48,
+     "emoji": "2️⃣",
+     "texte": "zwei",
+     "dit": "",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 7.78,
+     "repete": 8.68,
+     "fin": 10.43,
+     "emoji": "3️⃣",
+     "texte": "drei",
+     "dit": "",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 10.73,
+     "repete": 11.66,
+     "fin": 13.44,
+     "emoji": "4️⃣",
+     "texte": "vier",
+     "dit": "",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 13.74,
+     "repete": 14.76,
+     "emoji": "5️⃣",
+     "texte": "fünf",
+     "dit": "",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! eins. eins. zwei. zwei. drei. drei. vier. vier. fünf. fünf."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "En allemand, le z se dit ts.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.19,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-691.webp",
+       "texte": "Un, deux, trois",
+       "detail": "Eins : un",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-694.webp",
+       "texte": "Deux sons à retenir",
+       "detail": "Z se dit « ts »",
+       "au": 5.42
+      },
+      {
+       "emoji": "📞",
+       "texte": "Le savais-tu ?",
+       "detail": "zwei ou zwo ?",
+       "au": 7.43
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.875
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Eins, zwei, drei : un, deux, trois en allemand ! La lettre z se dit tss, et vier, quatre, se dit fir."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-691.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.725,
-     "mot": "z",
-     "texte": "Z se dit « ts »",
-     "x": 0.323,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 2.365
-    },
-    {
-     "type": "badge",
-     "au": 2.565,
-     "mot": "vier",
-     "texte": "Vier : on dit « fir »",
-     "x": 0.264,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.38
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

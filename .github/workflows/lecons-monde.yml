@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
       # écritures chinoise, arabe et hindi des étiquettes
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy fonts-noto-cjk fonts-noto-core >/dev/null
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy fonts-noto-cjk fonts-noto-core fonts-noto-color-emoji >/dev/null
       - run: npm ci && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/renardeau-lecon.js
         working-directory: jeux-src
       - name: Monter les leçons de cette part

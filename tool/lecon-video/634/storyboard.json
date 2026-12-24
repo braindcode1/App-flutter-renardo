@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 634",
-   "texte": "Ici on mange avec une fourchette, là avec des baguettes. Et on rit pareil !",
+   "texte": "Bonjour ! Ici on mange avec une fourchette, là avec des baguettes. Et on rit pareil ! C'est parti !",
    "image": "assets/images/cultures/cours-634.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Pareils et différents"
     },
     {
      "type": "badge",
-     "au": 2.64,
+     "au": 3.64,
      "mot": "baguettes",
      "texte": "Fourchette ou baguettes ?",
      "x": 0.225,
@@ -49,17 +49,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.395,
+     "au": 0.305,
      "mot": "mange",
      "texte": "Manger",
      "x": 0.412,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 1.095
+     "fin": 1.005
     },
     {
      "type": "badge",
-     "au": 1.295,
+     "au": 1.205,
      "mot": "s'habille",
      "texte": "S'habiller",
      "x": 0.372,
@@ -69,7 +69,7 @@
    ],
    "image2": {
     "nom": "assets/images/cultures/cours-649.webp",
-    "au": 1.28,
+    "au": 1.19,
     "mot": "s'habille"
    }
   },
@@ -83,10 +83,6 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 2.14,
-     "geste": "Applaudir"
     }
    ],
    "elements": [
@@ -96,24 +92,212 @@
      "liste": [
       [
        "Jouer",
-       1.165
+       1.035
       ],
       [
        "Rire",
-       1.765
+       1.635
       ],
       [
        "Être aimé",
-       2.805
+       2.675
       ]
      ],
-     "au": 1.165
+     "au": 1.035
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🪨",
+     "texte": "La marelle"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le jeu de la marelle existe dans beaucoup de pays, avec des noms et des dessins différents."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.65,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "👫",
+     "texte": "Pas les mêmes goûts",
+     "image": "assets/images/emc/cours-553.webp",
+     "fin": 2.37
+    },
+    {
+     "type": "fait",
+     "au": 2.52,
+     "emoji": "💛",
+     "texte": "Chacun compte",
+     "image": "assets/images/emc/cours-553.webp",
+     "fin": 4.47
+    },
+    {
+     "type": "fait",
+     "au": 4.62,
+     "emoji": "⚖️",
+     "texte": "Les mêmes droits",
+     "image": "assets/images/emc/cours-553.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "On n'a ni la même taille, ni les mêmes goûts. Mais personne ne vaut moins qu'un autre ! On peut être très différents et avoir les mêmes droits."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.4,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tout le monde mange avec une fourchette.",
+     "vrai": false,
+     "reponse": 8.4
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.44,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On peut être différents et jouer ensemble.",
+     "vrai": true,
+     "reponse": 6.44
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.52,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-645.webp",
+       "texte": "Différents",
+       "detail": "Manger",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-650.webp",
+       "texte": "Et pareils !",
+       "detail": "Jouer",
+       "au": 4.23
+      },
+      {
+       "emoji": "🪨",
+       "texte": "Le savais-tu ?",
+       "detail": "La marelle",
+       "au": 5.422
+      },
+      {
+       "emoji": "👫",
+       "texte": "Et aussi",
+       "detail": "Pas les mêmes goûts",
+       "au": 6.476
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On ne mange pas, on ne s'habille pas partout pareil. Mais tous les enfants jouent, rient et ont besoin d'être aimés."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-634.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.64
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

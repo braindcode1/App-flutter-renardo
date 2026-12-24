@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 678",
-   "texte": "Olá ! On entend la mer, et une guitare quelque part…",
+   "texte": "Bonjour ! Olá ! On entend la mer, et une guitare quelque part… C'est parti !",
    "image": "assets/images/langues/cours-678.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Olá ! Bonjour en portugais"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "Olá",
      "texte": "Olá !",
      "x": 0.422,
@@ -37,7 +37,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Bonjour",
-   "texte": "En portugais, bonjour se dit ola.",
+   "texte": "En portugais, bonjour se dit olá.",
    "image": "assets/images/langues/cours-682.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.495,
+     "au": 1.225,
      "mot": "olá",
      "texte": "Olá : bonjour",
      "x": 0.343,
@@ -68,37 +68,220 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.845,
+     "mot": "obrigado",
+     "texte": "Obrigado : un garçon",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.005
     },
     {
-     "au": 3.6,
+     "type": "badge",
+     "au": 3.205,
+     "mot": "obrigada",
+     "texte": "Obrigada : une fille",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🇧🇷",
+     "texte": "Oi !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Brésil, olá se dit aussi oi."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.27,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.43,
+     "fin": 4.05,
+     "emoji": "👋",
+     "texte": "olá",
+     "dit": "",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 4.35,
+     "repete": 5.32,
+     "fin": 7.14,
+     "emoji": "🌅",
+     "texte": "bom dia",
+     "dit": "",
+     "sens": "bonjour, le matin"
+    },
+    {
+     "type": "mot",
+     "au": 7.44,
+     "repete": 8.42,
+     "fin": 10.25,
+     "emoji": "👦",
+     "texte": "obrigado",
+     "dit": "",
+     "sens": "merci, dit un garçon"
+    },
+    {
+     "type": "mot",
+     "au": 10.55,
+     "repete": 11.56,
+     "fin": 13.42,
+     "emoji": "👧",
+     "texte": "obrigada",
+     "dit": "",
+     "sens": "merci, dit une fille"
+    },
+    {
+     "type": "mot",
+     "au": 13.72,
+     "repete": 14.48,
+     "emoji": "🚪",
+     "texte": "tchau",
+     "dit": "",
+     "sens": "salut !"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! olá. olá. bom dia. bom dia. obrigado. obrigado. obrigada. obrigada. tchau. tchau."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.04,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tout le monde dit obrigado, même les filles.",
+     "vrai": false,
+     "reponse": 8.04
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.22,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-682.webp",
+       "texte": "Bonjour",
+       "detail": "Olá : bonjour",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-678.webp",
+       "texte": "Merci",
+       "detail": "Obrigado : un garçon",
+       "au": 4.01
+      },
+      {
+       "emoji": "🇧🇷",
+       "texte": "Le savais-tu ?",
+       "detail": "Oi !",
+       "au": 6.264
+      },
+      {
+       "emoji": "👋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.482
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En portugais, bonjour se dit olá. Pour dire merci, un garçon dit obrigado et une fille dit obrigada."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-678.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.035,
-     "mot": "obrigado",
-     "texte": "Obrigado : un garçon",
-     "x": 0.274,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.195
-    },
-    {
-     "type": "badge",
-     "au": 3.395,
-     "mot": "obrigada",
-     "texte": "Obrigada : une fille",
-     "x": 0.274,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.1
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

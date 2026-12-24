@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 642",
-   "texte": "Qui met la table ? Qui étend le linge ? La maison, c'est une équipe !",
+   "texte": "Bonjour ! Qui met la table ? Qui étend le linge ? La maison, c'est une équipe ! C'est parti !",
    "image": "assets/images/cultures/cours-642.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "À la maison, chacun participe"
     },
     {
      "type": "badge",
-     "au": 2.54,
+     "au": 3.54,
      "mot": "équipe",
      "texte": "Une équipe !",
      "x": 0.353,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.52,
+     "au": 0.39,
      "mot": "équipe",
      "texte": "La maison est une équipe",
      "x": 0.235,
@@ -68,37 +68,213 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.3,
+     "mot": "âge",
+     "texte": "Selon son âge",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 4.2
     },
     {
-     "au": 4.74,
+     "type": "badge",
+     "au": 4.4,
+     "mot": "juste",
+     "texte": "C'est plus juste",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🧹",
+     "texte": "Partager les tâches"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En France, les femmes passent encore en moyenne plus de temps que les hommes aux tâches de la maison."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.62,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "⚖️",
+     "texte": "Les mêmes droits",
+     "image": "assets/images/emc/cours-241.webp",
+     "fin": 2.38
+    },
+    {
+     "type": "fait",
+     "au": 2.53,
+     "emoji": "🔥",
+     "texte": "Le four : un adulte",
+     "image": "assets/images/anglais/cours-93.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Les filles et les garçons ont les mêmes droits. Attention : le four reste l'affaire de l'adulte."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.95,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La cuisine est réservée aux mamans.",
+     "vrai": false,
+     "reponse": 7.945
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.98,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Les garçons peuvent plier le linge.",
+     "vrai": true,
+     "reponse": 5.985
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.46,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-630.webp",
+       "texte": "Tous dans l'équipe",
+       "detail": "La maison est une équipe",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-642.webp",
+       "texte": "Chacun participe",
+       "detail": "Selon son âge",
+       "au": 3.21
+      },
+      {
+       "emoji": "🧹",
+       "texte": "Le savais-tu ?",
+       "detail": "Partager les tâches",
+       "au": 6.552
+      },
+      {
+       "emoji": "⚖️",
+       "texte": "Et aussi",
+       "detail": "Les mêmes droits",
+       "au": 7.826
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La maison est une équipe. Filles, garçons, petits et grands : chacun participe selon son âge, et c'est plus juste pour tout le monde."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-642.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.44,
-     "mot": "âge",
-     "texte": "Selon son âge",
-     "x": 0.343,
-     "y": 0.872,
-     "couleur": "#C2255C",
-     "fin": 4.34
-    },
-    {
-     "type": "badge",
-     "au": 4.54,
-     "mot": "juste",
-     "texte": "C'est plus juste",
-     "x": 0.313,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 5.24
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

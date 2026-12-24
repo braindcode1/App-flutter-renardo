@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 696",
-   "texte": "Namasté ! Les mains se joignent, et le sourire arrive !",
+   "texte": "Bonjour ! Namasté ! Les mains se joignent, et le sourire arrive ! C'est parti !",
    "image": "assets/images/langues/cours-696.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Namasté ! Bonjour en hindi"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "Namasté",
      "texte": "Namasté !",
      "x": 0.382,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.045,
+     "au": 1.855,
      "mot": "namasté",
      "texte": "नमस्ते  Namasté",
      "x": 0.323,
@@ -61,44 +61,227 @@
   {
    "clip": "scene-3",
    "chapitre": "Merci",
-   "texte": "Et merci se dit dane-ya-vade. L'Inde a beaucoup de langues !",
+   "texte": "Et merci se dit dhanyavad. L'Inde a beaucoup de langues !",
    "image": "assets/images/langues/cours-700.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.45,
+     "mot": "dhanyavad",
+     "texte": "Dhanyavad (धन्यवाद) : merci",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.82
     },
     {
-     "au": 3.42,
+     "type": "badge",
+     "au": 3.02,
+     "mot": "langues",
+     "texte": "Beaucoup de langues",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👖",
+     "texte": "Pyjama, jungle"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Les mots pyjama et jungle viennent de l'Inde : tu connais déjà un peu de hindi !"
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.65,
+     "fin": 4.49,
+     "emoji": "🙏",
+     "texte": "नमस्ते",
+     "dit": "namasté",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 4.79,
+     "repete": 5.89,
+     "fin": 7.918,
+     "emoji": "💐",
+     "texte": "धन्यवाद",
+     "dit": "dhanyavad",
+     "sens": "merci"
+    },
+    {
+     "type": "mot",
+     "au": 8.218,
+     "repete": 9.198,
+     "fin": 11.028,
+     "emoji": "😊",
+     "texte": "शुक्रिया",
+     "dit": "shoukriya",
+     "sens": "merci aussi"
+    },
+    {
+     "type": "mot",
+     "au": 11.328,
+     "repete": 12.128,
+     "fin": 13.778,
+     "emoji": "👍",
+     "texte": "हाँ",
+     "dit": "han",
+     "sens": "oui"
+    },
+    {
+     "type": "mot",
+     "au": 14.078,
+     "repete": 14.868,
+     "emoji": "👎",
+     "texte": "नहीं",
+     "dit": "nahin",
+     "sens": "non"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! namasté. namasté. dhanyavad. dhanyavad. shoukriya. shoukriya. han. han. nahin. nahin."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "« L'indien » est la seule langue de l'Inde.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.77,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-696.webp",
+       "texte": "Bonjour",
+       "detail": "नमस्ते  Namasté",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-700.webp",
+       "texte": "Merci",
+       "detail": "Dhanyavad (धन्यवाद) : m…",
+       "au": 5.11
+      },
+      {
+       "emoji": "👖",
+       "texte": "Le savais-tu ?",
+       "detail": "Pyjama, jungle",
+       "au": 6.919
+      },
+      {
+       "emoji": "🙏",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.265
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En hindi, bonjour se dit namasté, les mains jointes. Et merci se dit dhanyavad. L'Inde a beaucoup de langues !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-696.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.65,
-     "mot": "dhanyavad",
-     "texte": "Dhanyavad (धन्यवाद) : merci",
-     "x": 0.205,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.02
-    },
-    {
-     "type": "badge",
-     "au": 3.22,
-     "mot": "langues",
-     "texte": "Beaucoup de langues",
-     "x": 0.284,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.92
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

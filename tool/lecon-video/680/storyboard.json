@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 680",
-   "texte": "Avô ou avó ? Un petit accent, et grand-père devient grand-mère !",
+   "texte": "Bonjour ! Avô ou avó ? Un petit accent, et grand-père devient grand-mère ! C'est parti !",
    "image": "assets/images/langues/cours-680.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,22 +19,22 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Ma famille en portugais"
     },
     {
      "type": "badge",
-     "au": 2.3,
+     "au": 3.3,
      "mot": "grand-père",
      "texte": "Avô, le grand-père",
      "x": 0.294,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 3.2
+     "fin": 4.2
     },
     {
      "type": "badge",
-     "au": 3.4,
+     "au": 4.4,
      "mot": "grand-mère",
      "texte": "Avó, la grand-mère",
      "x": 0.294,
@@ -47,7 +47,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Maman et papa",
-   "texte": "Maïn, maman. Paï, papa.",
+   "texte": "Mãe, maman. Pai, papa.",
    "image": "assets/images/langues/cours-680.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -59,17 +59,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.535,
+     "au": 0.365,
      "mot": "maman",
      "texte": "Mãe : maman",
      "x": 0.363,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 1.435
+     "fin": 1.265
     },
     {
      "type": "badge",
-     "au": 1.635,
+     "au": 1.465,
      "mot": "papa",
      "texte": "Pai : papa",
      "x": 0.372,
@@ -88,37 +88,220 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.335,
+     "mot": "grand-père",
+     "texte": "Avô : grand-père",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.235
     },
     {
-     "au": 2.77,
+     "type": "badge",
+     "au": 2.435,
+     "mot": "grand-mère",
+     "texte": "Avó : grand-mère",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🪪",
+     "texte": "Deux noms de famille"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Dans les pays lusophones, on porte souvent le nom de famille de sa mère et celui de son père."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.89,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.47,
+     "fin": 4.13,
+     "emoji": "👩",
+     "texte": "mãe",
+     "dit": "",
+     "sens": "maman"
+    },
+    {
+     "type": "mot",
+     "au": 4.43,
+     "repete": 5.16,
+     "fin": 6.74,
+     "emoji": "👨",
+     "texte": "pai",
+     "dit": "",
+     "sens": "papa"
+    },
+    {
+     "type": "mot",
+     "au": 7.04,
+     "repete": 7.94,
+     "fin": 9.69,
+     "emoji": "👦",
+     "texte": "irmão",
+     "dit": "",
+     "sens": "un frère"
+    },
+    {
+     "type": "mot",
+     "au": 9.99,
+     "repete": 10.85,
+     "fin": 12.56,
+     "emoji": "👴",
+     "texte": "avô",
+     "dit": "",
+     "sens": "un grand-père"
+    },
+    {
+     "type": "mot",
+     "au": 12.86,
+     "repete": 13.67,
+     "emoji": "👵",
+     "texte": "avó",
+     "dit": "",
+     "sens": "une grand-mère"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! mãe. mãe. pai. pai. irmão. irmão. avô. avô. avó. avó."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.8,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Avó veut dire grand-père.",
+     "vrai": false,
+     "reponse": 6.8
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.92,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-680.webp",
+       "texte": "Maman et papa",
+       "detail": "Mãe : maman",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-682.webp",
+       "texte": "Le petit accent",
+       "detail": "Avô : grand-père",
+       "au": 4.28
+      },
+      {
+       "emoji": "🪪",
+       "texte": "Le savais-tu ?",
+       "detail": "Deux noms de famille",
+       "au": 5.904
+      },
+      {
+       "emoji": "👩",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.052
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Mãe, maman. Pai, papa. Attention : un petit accent change le grand-père en grand-mère !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-680.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.475,
-     "mot": "grand-père",
-     "texte": "Avô : grand-père",
-     "x": 0.313,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 2.375
-    },
-    {
-     "type": "badge",
-     "au": 2.575,
-     "mot": "grand-mère",
-     "texte": "Avó : grand-mère",
-     "x": 0.313,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.27
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

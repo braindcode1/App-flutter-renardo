@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 688",
-   "texte": "Une botte, des volcans, des chefs-d'œuvre… et une sorcière gentille !",
+   "texte": "Bonjour ! Une botte, des volcans, des chefs-d'œuvre… et une sorcière gentille ! C'est parti !",
    "image": "assets/images/langues/cours-688.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "L'Italie : art, fêtes et saveurs"
     },
     {
@@ -28,18 +28,18 @@
      "liste": [
       [
        "Une botte",
-       1.85
+       2.85
       ],
       [
        "Des volcans",
-       1.9700000000000002
+       2.97
       ],
       [
        "Une sorcière",
-       3.333
+       4.333
       ]
      ],
-     "au": 1.85
+     "au": 2.85
     }
    ],
    "entree": "coucou"
@@ -59,27 +59,27 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.325,
+     "au": 0.165,
      "mot": "Rome",
      "texte": "Rome et son Colisée",
      "x": 0.284,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 1.405
+     "fin": 1.245
     },
     {
      "type": "badge",
-     "au": 1.605,
+     "au": 1.445,
      "mot": "Venise",
      "texte": "Venise et ses masques",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 2.805
+     "fin": 2.645
     },
     {
      "type": "badge",
-     "au": 3.005,
+     "au": 2.845,
      "mot": "Florence",
      "texte": "Florence et ses artistes",
      "x": 0.235,
@@ -89,7 +89,7 @@
    ],
    "image2": {
     "nom": "assets/images/langues/cours-688.webp",
-    "au": 1.605,
+    "au": 1.445,
     "mot": "Venise"
    }
   },
@@ -103,27 +103,210 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.755,
+     "mot": "friandises",
+     "texte": "En janvier, des friandises",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🗺️",
+     "texte": "Deux pays dans l'Italie"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Deux tout petits pays se trouvent à l'intérieur de l'Italie : le Vatican et Saint-Marin."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
     },
     {
-     "au": 2.07,
+     "au": 9.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.56,
+     "fin": 4.31,
+     "emoji": "🏛️",
+     "texte": "Roma",
+     "dit": "",
+     "sens": "Rome"
+    },
+    {
+     "type": "mot",
+     "au": 4.61,
+     "repete": 5.7,
+     "fin": 7.706,
+     "emoji": "🛶",
+     "texte": "Venezia",
+     "dit": "",
+     "sens": "Venise"
+    },
+    {
+     "type": "mot",
+     "au": 8.006,
+     "repete": 9.046,
+     "fin": 10.945,
+     "emoji": "🎨",
+     "texte": "Firenze",
+     "dit": "",
+     "sens": "Florence"
+    },
+    {
+     "type": "mot",
+     "au": 11.245,
+     "repete": 12.545,
+     "fin": 15.002,
+     "emoji": "🎭",
+     "texte": "il carnevale",
+     "dit": "",
+     "sens": "le carnaval"
+    },
+    {
+     "type": "mot",
+     "au": 15.302,
+     "repete": 16.502,
+     "emoji": "🌋",
+     "texte": "il vulcano",
+     "dit": "",
+     "sens": "le volcan"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Roma. Roma. Venezia. Venezia. Firenze. Firenze. il carnevale. il carnevale. il vulcano. il vulcano."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La Befana est un volcan.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.39,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-684.webp",
+       "texte": "Trois grandes villes",
+       "detail": "Rome et son Colisée",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-688.webp",
+       "texte": "La Befana",
+       "detail": "En janvier, des friandi…",
+       "au": 5.74
+      },
+      {
+       "emoji": "🗺️",
+       "texte": "Le savais-tu ?",
+       "detail": "Deux pays dans l'Italie",
+       "au": 6.466
+      },
+      {
+       "emoji": "🏛️",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.723
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Rome et son Colisée, Venise et ses masques, Florence et ses artistes. Et en janvier, la Befana apporte des friandises !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-688.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.865,
-     "mot": "friandises",
-     "texte": "En janvier, des friandises",
-     "x": 0.215,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#6741B8"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.57
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

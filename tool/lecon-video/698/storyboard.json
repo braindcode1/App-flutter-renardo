@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 698",
-   "texte": "Dada, dadi, nana, nani : quatre grands-parents, quatre mots !",
+   "texte": "Bonjour ! Dada, dadi, nana, nani : quatre grands-parents, quatre mots ! C'est parti !",
    "image": "assets/images/langues/cours-698.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Ma famille en hindi"
     },
     {
@@ -28,22 +28,22 @@
      "liste": [
       [
        "Dada",
-       1.85
+       2.85
       ],
       [
        "Dadi",
-       1.9700000000000002
+       2.97
       ],
       [
        "Nana",
-       2.09
+       3.09
       ],
       [
        "Nani",
-       2.21
+       3.21
       ]
      ],
-     "au": 1.85
+     "au": 2.85
     }
    ],
    "entree": "coucou"
@@ -63,7 +63,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.345,
+     "au": 0.095,
      "mot": "Dada",
      "texte": "Dada et Dadi",
      "x": 0.353,
@@ -82,37 +82,220 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.055,
+     "mot": "Nana",
+     "texte": "Nana et Nani",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.485
     },
     {
-     "au": 4.12,
+     "type": "badge",
+     "au": 3.685,
+     "mot": "mot",
+     "texte": "Un mot pour chacun",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👧",
+     "texte": "didi, bhaïya"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Une grande sœur s'appelle souvent didi, et un grand frère, bhaïya : on évite de dire seulement leur prénom, par respect."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.31,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.62,
+     "fin": 4.43,
+     "emoji": "👴",
+     "texte": "दादा",
+     "dit": "dada",
+     "sens": "le père de papa"
+    },
+    {
+     "type": "mot",
+     "au": 4.73,
+     "repete": 5.6,
+     "fin": 7.32,
+     "emoji": "👵",
+     "texte": "दादी",
+     "dit": "dadi",
+     "sens": "la mère de papa"
+    },
+    {
+     "type": "mot",
+     "au": 7.62,
+     "repete": 8.52,
+     "fin": 10.27,
+     "emoji": "👴",
+     "texte": "नाना",
+     "dit": "nana",
+     "sens": "le père de maman"
+    },
+    {
+     "type": "mot",
+     "au": 10.57,
+     "repete": 11.45,
+     "fin": 13.18,
+     "emoji": "👵",
+     "texte": "नानी",
+     "dit": "nani",
+     "sens": "la mère de maman"
+    },
+    {
+     "type": "mot",
+     "au": 13.48,
+     "repete": 14.4,
+     "emoji": "👦",
+     "texte": "भाई",
+     "dit": "bhaï",
+     "sens": "un frère"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! dada. dada. dadi. dadi. nana. nana. nani. nani. bhaï. bhaï."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Bhaï veut dire sœur.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.42,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-698.webp",
+       "texte": "Les parents de papa",
+       "detail": "Dada et Dadi",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-700.webp",
+       "texte": "Les parents de maman",
+       "detail": "Nana et Nani",
+       "au": 3.87
+      },
+      {
+       "emoji": "👧",
+       "texte": "Le savais-tu ?",
+       "detail": "didi, bhaïya",
+       "au": 6.509
+      },
+      {
+       "emoji": "👴",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.774
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Dada et dadi : les parents de papa. Nana et nani : les parents de maman. En hindi, chaque grand-parent a son mot !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-698.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.295,
-     "mot": "Nana",
-     "texte": "Nana et Nani",
-     "x": 0.353,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.725
-    },
-    {
-     "type": "badge",
-     "au": 3.925,
-     "mot": "mot",
-     "texte": "Un mot pour chacun",
-     "x": 0.294,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.62
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 662",
-   "texte": "Inuit, Maoris, Kanak : ils étaient là les premiers. Écoutons leurs voix.",
+   "texte": "Bonjour ! Inuit, Maoris, Kanak : ils étaient là les premiers. Écoutons leurs voix. C'est parti !",
    "image": "assets/images/cultures/cours-662.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Les peuples autochtones"
     },
     {
@@ -28,18 +28,18 @@
      "liste": [
       [
        "Inuit",
-       1.85
+       2.85
       ],
       [
        "Maoris",
-       1.9700000000000002
+       2.97
       ],
       [
        "Kanak",
-       2.09
+       3.09
       ]
      ],
-     "au": 1.85
+     "au": 2.85
     }
    ],
    "entree": "coucou"
@@ -67,22 +67,22 @@
      "liste": [
       [
        "Inuit",
-       0.315
+       0.045
       ],
       [
        "Maoris",
-       1.035
+       0.765
       ],
       [
        "Samis",
-       1.875
+       1.605
       ],
       [
        "Kanak",
-       2.435
+       2.165
       ]
      ],
-     "au": 0.315
+     "au": 0.045
     }
    ]
   },
@@ -96,26 +96,22 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
-    },
-    {
-     "au": 2.79,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.495,
+     "au": 1.345,
      "mot": "langue",
      "texte": "Droit à leur langue",
      "x": 0.284,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 2.395
+     "fin": 2.245
     },
     {
      "type": "badge",
-     "au": 2.595,
+     "au": 2.445,
      "mot": "culture",
      "texte": "Et à leur culture",
      "x": 0.304,
@@ -123,6 +119,186 @@
      "couleur": "#E8731A"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🛶",
+     "texte": "Le kayak"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot « kayak » vient de la langue des Inuit."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.41,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌐",
+     "texte": "L'ONU : 193 pays",
+     "image": "assets/images/ia/cours-41.webp",
+     "fin": 3.27
+    },
+    {
+     "type": "fait",
+     "au": 3.42,
+     "emoji": "🤝",
+     "texte": "La même valeur",
+     "image": "assets/images/emc/cours-553.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Aujourd'hui, 193 pays sont membres de l'ONU. Nous sommes tous différents, avec la même valeur et les mêmes droits."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.58,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les peuples autochtones ont tous disparu.",
+     "vrai": false,
+     "reponse": 6.575
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.62,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Certains ont été forcés d'oublier leur langue.",
+     "vrai": true,
+     "reponse": 4.615
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.14,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-662.webp",
+       "texte": "Les premiers habitants",
+       "detail": "Inuit",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-664.webp",
+       "texte": "Bien d'aujourd'hui",
+       "detail": "Droit à leur langue",
+       "au": 6.31
+      },
+      {
+       "emoji": "🛶",
+       "texte": "Le savais-tu ?",
+       "detail": "Le kayak",
+       "au": 7.373
+      },
+      {
+       "emoji": "🌐",
+       "texte": "Et aussi",
+       "detail": "L'ONU : 193 pays",
+       "au": 8.806
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Inuit, Maoris, Samis, Kanak : ces peuples vivaient là les premiers. Ils sont bien d'aujourd'hui, et ils ont droit à leur langue et à leur culture."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-662.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

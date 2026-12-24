@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 659",
-   "texte": "Passeport, chapeau… et surtout, une grande provision de curiosité !",
+   "texte": "Bonjour ! Passeport, chapeau… et surtout, une grande provision de curiosité ! C'est parti !",
    "image": "assets/images/cultures/cours-659.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Voyager en respectant les autres"
     },
     {
      "type": "badge",
-     "au": 3.28,
+     "au": 4.26,
      "mot": "curiosité",
      "texte": "Une provision de curiosité",
      "x": 0.215,
@@ -57,18 +57,18 @@
      "liste": [
       [
        "Bonjour !",
-       1.31
+       1.14
       ],
       [
        "Je demande",
-       2.19
+       2.02
       ],
       [
        "Zéro déchet",
-       4.51
+       4.34
       ]
      ],
-     "au": 1.31
+     "au": 1.14
     }
    ]
   },
@@ -82,27 +82,209 @@
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.185,
+     "mot": "livre",
+     "texte": "Loin… avec un livre !",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🐪",
+     "texte": "Ibn Battûta, 30 ans de voyage"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au quatorzième siècle, le voyageur marocain Ibn Battûta a parcouru l'Afrique, l'Asie et une partie de l'Europe pendant près de trente ans."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 1.8,
+     "au": 6.26,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "📷",
+     "texte": "Je demande d'abord",
+     "image": "assets/images/ia/cours-26.webp",
+     "fin": 3.26
+    },
+    {
+     "type": "fait",
+     "au": 3.41,
+     "emoji": "🪸",
+     "texte": "Le corail reste en mer",
+     "fin": 7.06
+    },
+    {
+     "type": "fait",
+     "au": 7.21,
+     "emoji": "🗑️",
+     "texte": "Aucun déchet"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "On doit demander la permission avant de publier la photo de quelqu'un. Le corail est vivant et protégé : il reste dans la mer. On ne laisse aucun déchet, ici comme ailleurs."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Se renseigner sur les habitudes est une marque de respect.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On rapporte du corail en souvenir.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.37,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-659.webp",
+       "texte": "Le bon voyageur",
+       "detail": "Bonjour !",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-664.webp",
+       "texte": "Voyager autrement",
+       "detail": "Loin… avec un livre !",
+       "au": 6.33
+      },
+      {
+       "emoji": "🐪",
+       "texte": "Le savais-tu ?",
+       "detail": "Ibn Battûta, 30 ans de…",
+       "au": 6.444
+      },
+      {
+       "emoji": "📷",
+       "texte": "Et aussi",
+       "detail": "Je demande d'abord",
+       "au": 7.697
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Un bon voyageur dit bonjour, demande avant de photographier et ne laisse aucun déchet. Et l'on peut voyager loin… avec un livre !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-659.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.385,
-     "mot": "livre",
-     "texte": "Loin… avec un livre !",
-     "x": 0.264,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.09
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

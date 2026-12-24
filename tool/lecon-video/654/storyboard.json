@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 654",
-   "texte": "En bateau, à pied, sous un arbre : comment vas-tu à l'école, toi ?",
+   "texte": "Bonjour ! En bateau, à pied, sous un arbre : comment vas-tu à l'école, toi ? C'est parti !",
    "image": "assets/images/cultures/cours-654.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Aller à l'école ailleurs"
     },
     {
@@ -28,18 +28,18 @@
      "liste": [
       [
        "En bateau",
-       1.85
+       2.83
       ],
       [
        "À pied",
-       1.9700000000000002
+       2.95
       ],
       [
        "Sous un arbre",
-       2.09
+       3.07
       ]
      ],
-     "au": 1.85
+     "au": 2.83
     }
    ],
    "entree": "coucou"
@@ -63,17 +63,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.07,
+     "au": 0.84,
      "mot": "nettoie",
      "texte": "Japon : on nettoie sa classe",
      "x": 0.195,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 3.415
+     "fin": 3.185
     },
     {
      "type": "badge",
-     "au": 3.615,
+     "au": 3.385,
      "mot": "distance",
      "texte": "Australie : à distance",
      "x": 0.254,
@@ -92,27 +92,211 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.635,
+     "mot": "droit",
+     "texte": "L'école est un droit",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🏅",
+     "texte": "Malala Yousafzai"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La Pakistanaise Malala Yousafzai a reçu le prix Nobel de la paix à 17 ans pour avoir défendu l'école des filles."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 3.04,
+     "au": 5.98,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏫",
+     "texte": "Pas d'école",
+     "image": "assets/images/geographie/cours-525.webp",
+     "fin": 2.07
+    },
+    {
+     "type": "fait",
+     "au": 2.22,
+     "emoji": "🛤️",
+     "texte": "Trop loin, la guerre…",
+     "image": "assets/images/geographie/cours-525.webp",
+     "fin": 6.32
+    },
+    {
+     "type": "fait",
+     "au": 6.47,
+     "emoji": "📜",
+     "texte": "C'est un droit",
+     "image": "assets/images/geographie/cours-525.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Certains enfants ne vont pas à l'école. Elle est trop loin, il y a une guerre, ou ils doivent aider leur famille. L'éducation, l'eau et la santé sont des droits !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tous les enfants du monde vont à l'école.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Au Japon, l'année scolaire commence en avril.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.17,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-635.webp",
+       "texte": "D'un pays à l'autre",
+       "detail": "Japon : on nettoie sa c…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-654.webp",
+       "texte": "Un droit pour tous",
+       "detail": "L'école est un droit",
+       "au": 6.15
+      },
+      {
+       "emoji": "🏅",
+       "texte": "Le savais-tu ?",
+       "detail": "Malala Yousafzai",
+       "au": 7.402
+      },
+      {
+       "emoji": "🏫",
+       "texte": "Et aussi",
+       "detail": "Pas d'école",
+       "au": 8.841
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Au Japon, on nettoie sa classe. En Australie, on apprend parfois à distance. Partout, aller à l'école est un droit, mais tous n'en profitent pas encore."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-654.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.835,
-     "mot": "droit",
-     "texte": "L'école est un droit",
-     "x": 0.274,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.54
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

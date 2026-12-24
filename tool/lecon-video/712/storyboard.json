@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 712",
-   "texte": "Treize clochettes sur un brin ? On dit que ça porte bonheur !",
+   "texte": "Bonjour ! Treize clochettes sur un brin ? On dit que ça porte bonheur ! C'est parti !",
    "image": "assets/images/cultures/cours-712.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Le 1er mai et le muguet"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "Treize",
      "texte": "Treize clochettes",
      "x": 0.304,
@@ -49,17 +49,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.62,
+     "au": 1.42,
      "mot": "travail",
      "texte": "La fête du travail",
      "x": 0.294,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 2.815
+     "fin": 2.615
     },
     {
      "type": "badge",
-     "au": 3.015,
+     "au": 2.815,
      "mot": "justes",
      "texte": "Des journées plus justes",
      "x": 0.235,
@@ -78,37 +78,211 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.02,
+     "mot": "offre",
+     "texte": "On l'offre",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 0.72
     },
     {
-     "au": 1.8,
+     "type": "badge",
+     "au": 0.92,
+     "mot": "goûter",
+     "texte": "On n'y goûte jamais !",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🎀",
+     "texte": "Danser autour du mât"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En Suède ou en Allemagne, on danse parfois autour d'un grand mât décoré de rubans, au printemps."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.37,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌿",
+     "texte": "Porte-bonheur",
+     "fin": 3.08
+    },
+    {
+     "type": "fait",
+     "au": 3.23,
+     "emoji": "jour:1er mai",
+     "texte": "1er mai"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "On offre du muguet le 1er mai, pour porter bonheur. Le jour du muguet est toujours le 1er mai : sa date est fixe."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.85,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut goûter le muguet.",
+     "vrai": false,
+     "reponse": 8.85
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.89,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Autrefois, des enfants travaillaient.",
+     "vrai": true,
+     "reponse": 6.89
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.72,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-661.webp",
+       "texte": "Le 1er mai",
+       "detail": "La fête du travail",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-712.webp",
+       "texte": "Le muguet",
+       "detail": "On l'offre",
+       "au": 5.59
+      },
+      {
+       "emoji": "🎀",
+       "texte": "Le savais-tu ?",
+       "detail": "Danser autour du mât",
+       "au": 5.666
+      },
+      {
+       "emoji": "🌿",
+       "texte": "Et aussi",
+       "detail": "Porte-bonheur",
+       "au": 6.768
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Le 1er mai, on fête le travail et ceux qui ont demandé des journées plus justes. On offre du muguet, sans y goûter."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-712.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.2,
-     "mot": "offre",
-     "texte": "On l'offre",
-     "x": 0.372,
-     "y": 0.872,
-     "couleur": "#C2255C",
-     "fin": 0.9
-    },
-    {
-     "type": "badge",
-     "au": 1.1,
-     "mot": "goûter",
-     "texte": "On n'y goûte jamais !",
-     "x": 0.264,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 1.67
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

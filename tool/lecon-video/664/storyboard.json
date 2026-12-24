@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 664",
-   "texte": "Quand une langue s'éteint, c'est toute une bibliothèque qui se ferme.",
+   "texte": "Bonjour ! Quand une langue s'éteint, c'est toute une bibliothèque qui se ferme. C'est parti !",
    "image": "assets/images/cultures/cours-664.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Des langues en danger"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "s'éteint",
      "texte": "Une langue s'éteint",
      "x": 0.284,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.245,
+     "au": 1.055,
      "mot": "mille",
      "texte": "Environ 7 000 langues",
      "x": 0.264,
@@ -68,26 +68,22 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 3.16,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.865,
+     "au": 1.665,
      "mot": "histoires",
      "texte": "Sauver des histoires",
      "x": 0.274,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 2.765
+     "fin": 2.565
     },
     {
      "type": "badge",
-     "au": 2.965,
+     "au": 2.765,
      "mot": "voir",
      "texte": "Une façon de voir le monde",
      "x": 0.215,
@@ -95,6 +91,179 @@
      "couleur": "#E8731A"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "jour:21 février",
+     "texte": "21 février"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La Journée internationale de la langue maternelle a lieu le 21 février."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Une langue qui disparaît ne fait rien perdre.",
+     "vrai": false,
+     "reponse": 8.013
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.05,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "L'hébreu est redevenu une langue de tous les jours.",
+     "vrai": true,
+     "reponse": 6.053
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.05,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Il y a environ 7 000 langues dans le monde.",
+     "vrai": true,
+     "reponse": 6.053
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.44,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-633.webp",
+       "texte": "Des langues en danger",
+       "detail": "Environ 7 000 langues",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-664.webp",
+       "texte": "Transmettre",
+       "detail": "Sauver des histoires",
+       "au": 4.81
+      },
+      {
+       "emoji": "jour:21 février",
+       "texte": "Le savais-tu ?",
+       "detail": "21 février",
+       "au": 6.523
+      },
+      {
+       "emoji": "✅",
+       "texte": "Le défi",
+       "detail": "vrai ou faux",
+       "au": 7.792
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Il y a environ sept mille langues, et beaucoup sont en danger. Quand on transmet une langue, on sauve des histoires et une façon de voir le monde."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-664.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 655",
-   "texte": "Après la guerre, des pays ont écrit une promesse pour le monde entier.",
+   "texte": "Bonjour ! Après la guerre, des pays ont écrit une promesse pour le monde entier. C'est parti !",
    "image": "assets/images/cultures/cours-655.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Des droits pour tous les humains"
     },
     {
      "type": "badge",
-     "au": 2.03,
+     "au": 3.02,
      "mot": "promesse",
      "texte": "Une promesse pour le monde",
      "x": 0.215,
@@ -53,17 +53,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.395,
+     "au": 0.195,
      "mot": "1948",
      "texte": "1948",
      "x": 0.431,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 4.705
+     "fin": 4.505
     },
     {
      "type": "badge",
-     "au": 4.905,
+     "au": 4.705,
      "mot": "libres",
      "texte": "Libres et égaux",
      "x": 0.323,
@@ -82,27 +82,211 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.87,
+     "mot": "repère",
+     "texte": "Un repère pour nous",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "✍️",
+     "texte": "Eleanor et René"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Eleanor Roosevelt et le Français René Cassin ont participé à l'écriture de ce texte."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 1.8,
+     "au": 8.13,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "📜",
+     "texte": "10 décembre 1948",
+     "image": "assets/images/emc/cours-556.webp",
+     "fin": 6.34
+    },
+    {
+     "type": "fait",
+     "au": 6.49,
+     "emoji": "🌍",
+     "texte": "Pour tous, partout",
+     "image": "assets/images/emc/cours-556.webp",
+     "fin": 9.28
+    },
+    {
+     "type": "fait",
+     "au": 9.43,
+     "emoji": "🏥",
+     "texte": "École, santé, sécurité",
+     "image": "assets/images/emc/cours-556.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le dix décembre 1948, l'ONU adopte à Paris la Déclaration universelle des droits de l'homme. Elle parle à tous les êtres humains, partout. Il y a aussi le droit à l'éducation, à la santé et à la sécurité."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Universel veut dire « pour tous, partout ».",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Aujourd'hui, ces droits sont respectés dans tous les pays.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.86,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-633.webp",
+       "texte": "La promesse de 1948",
+       "detail": "1948",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-655.webp",
+       "texte": "Encore aujourd'hui",
+       "detail": "Un repère pour nous",
+       "au": 7.46
+      },
+      {
+       "emoji": "✍️",
+       "texte": "Le savais-tu ?",
+       "detail": "Eleanor et René",
+       "au": 7.034
+      },
+      {
+       "emoji": "📜",
+       "texte": "Et aussi",
+       "detail": "10 décembre 1948",
+       "au": 8.402
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En 1948, des pays ont écrit une promesse : tous les êtres humains naissent libres et égaux. Ce texte nous sert encore de repère."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-655.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.07,
-     "mot": "repère",
-     "texte": "Un repère pour nous",
-     "x": 0.284,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 1.77
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 694",
-   "texte": "Des Alpes à la mer du Nord, une langue passe les frontières !",
+   "texte": "Bonjour ! Des Alpes à la mer du Nord, une langue passe les frontières ! C'est parti !",
    "image": "assets/images/langues/cours-694.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Les pays où l'on parle allemand"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "Alpes",
      "texte": "Des Alpes à la mer du Nord",
      "x": 0.215,
@@ -57,22 +57,22 @@
      "liste": [
       [
        "Allemagne",
-       1.265
+       1.085
       ],
       [
        "Autriche",
-       1.985
+       1.805
       ],
       [
        "Suisse",
-       2.785
+       2.605
       ],
       [
        "+ 3 autres",
-       3.505
+       3.325
       ]
      ],
-     "au": 1.265
+     "au": 1.085
     }
    ]
   },
@@ -86,16 +86,12 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 1.91,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.705,
+     "au": 1.515,
      "mot": "1989",
      "texte": "1989 : le mur tombe",
      "x": 0.284,
@@ -103,6 +99,193 @@
      "couleur": "#6741B8"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🇪🇺",
+     "texte": "La plus parlée de l'Union"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'allemand est la langue maternelle la plus répandue dans l'Union européenne."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.4,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.79,
+     "fin": 4.882,
+     "emoji": "🇩🇪",
+     "texte": "Deutschland",
+     "dit": "",
+     "sens": "l'Allemagne"
+    },
+    {
+     "type": "mot",
+     "au": 5.182,
+     "repete": 6.362,
+     "fin": 8.562,
+     "emoji": "🇦🇹",
+     "texte": "Österreich",
+     "dit": "",
+     "sens": "l'Autriche"
+    },
+    {
+     "type": "mot",
+     "au": 8.862,
+     "repete": 10.052,
+     "fin": 12.273,
+     "emoji": "🇨🇭",
+     "texte": "die Schweiz",
+     "dit": "",
+     "sens": "la Suisse"
+    },
+    {
+     "type": "mot",
+     "au": 12.573,
+     "repete": 13.563,
+     "fin": 15.403,
+     "emoji": "🐻",
+     "texte": "Berlin",
+     "dit": "",
+     "sens": "Berlin"
+    },
+    {
+     "type": "mot",
+     "au": 15.703,
+     "repete": 16.603,
+     "emoji": "🎻",
+     "texte": "Wien",
+     "dit": "",
+     "sens": "Vienne"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Deutschland. Deutschland. Österreich. Österreich. die Schweiz. die Schweiz. Berlin. Berlin. Wien. Wien."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le mur de Berlin est tombé en 1789.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.29,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-694.webp",
+       "texte": "Six pays",
+       "detail": "Allemagne",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-690.webp",
+       "texte": "Berlin",
+       "detail": "1989 : le mur tombe",
+       "au": 5.81
+      },
+      {
+       "emoji": "🇪🇺",
+       "texte": "Le savais-tu ?",
+       "detail": "La plus parlée de l'Uni…",
+       "au": 6.343
+      },
+      {
+       "emoji": "🇩🇪",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.577
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On parle allemand en Allemagne, en Autriche, en Suisse et dans trois autres pays. Le mur de Berlin est tombé en 1989."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-694.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

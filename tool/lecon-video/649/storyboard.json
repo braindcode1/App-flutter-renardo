@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 649",
-   "texte": "Au Japon on s'incline, ici on se serre la main. Qui a raison ? Les deux !",
+   "texte": "Bonjour ! Au Japon on s'incline, ici on se serre la main. Qui a raison ? Les deux ! C'est parti !",
    "image": "assets/images/cultures/cours-649.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,22 +19,22 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "La politesse change selon les pays"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "s'incline",
      "texte": "Japon : on s'incline",
      "x": 0.274,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 2.55
+     "fin": 3.54
     },
     {
      "type": "badge",
-     "au": 2.75,
+     "au": 3.74,
      "mot": "serre",
      "texte": "Ici : on se serre la main",
      "x": 0.225,
@@ -67,23 +67,23 @@
      "liste": [
       [
        "S'incliner",
-       0.253
+       0.093
       ],
       [
        "Mains jointes",
-       1.12
+       0.96
       ],
       [
        "Serrer la main",
-       2.2
+       2.04
       ]
      ],
-     "au": 0.253,
-     "fin": 4.01
+     "au": 0.093,
+     "fin": 3.85
     },
     {
      "type": "badge",
-     "au": 4.21,
+     "au": 4.05,
      "mot": "respect",
      "texte": "Le respect reste",
      "x": 0.313,
@@ -102,27 +102,208 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.78,
+     "mot": "j'observe",
+     "texte": "J'observe et je demande",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🍜",
+     "texte": "Slurp !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Japon, aspirer ses nouilles avec un petit bruit n'est pas impoli."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 1.8,
+     "au": 5.94,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "👟",
+     "texte": "On enlève ses chaussures",
+     "fin": 3.07
+    },
+    {
+     "type": "fait",
+     "au": 3.22,
+     "emoji": "🏠",
+     "texte": "Les règles de la maison",
+     "fin": 6.18
+    },
+    {
+     "type": "fait",
+     "au": 6.33,
+     "emoji": "🙋",
+     "texte": "Demander, c'est apprendre"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Au Japon, on ne marche pas dans la maison avec ses chaussures. Quand on est invité, on suit les règles de la maison. Demander, ce n’est pas une honte : c’est ainsi qu’on apprend."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le hongi est un salut maori.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Quelqu'un qui salue autrement est forcément impoli.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-649.webp",
+       "texte": "Le même respect",
+       "detail": "S'incliner",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-659.webp",
+       "texte": "En voyage",
+       "detail": "J'observe et je demande",
+       "au": 6.83
+      },
+      {
+       "emoji": "🍜",
+       "texte": "Le savais-tu ?",
+       "detail": "Slurp !",
+       "au": 6.718
+      },
+      {
+       "emoji": "👟",
+       "texte": "Et aussi",
+       "detail": "On enlève ses chaussures",
+       "au": 8.024
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! S'incliner, joindre les mains, se serrer la main : les gestes changent, le respect reste. Ailleurs, j'observe et je demande."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-649.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.97,
-     "mot": "j'observe",
-     "texte": "J'observe et je demande",
-     "x": 0.245,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.03
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 645",
-   "texte": "Riz, pain, mil ou maïs ? Dis-moi ce que tu manges, je devine où tu vis !",
+   "texte": "Bonjour ! Riz, pain, mil ou maïs ? Dis-moi ce que tu manges, je devine où tu vis ! C'est parti !",
    "image": "assets/images/cultures/cours-645.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Les repas du monde"
     },
     {
@@ -28,22 +28,22 @@
      "liste": [
       [
        "Riz",
-       1.85
+       2.83
       ],
       [
        "Pain",
-       1.9700000000000002
+       2.95
       ],
       [
        "Mil",
-       2.09
+       3.07
       ],
       [
        "Maïs",
-       2.21
+       3.19
       ]
      ],
-     "au": 1.85
+     "au": 2.83
     }
    ],
    "entree": "coucou"
@@ -67,18 +67,18 @@
      "liste": [
       [
        "Le riz",
-       2.46
+       2.21
       ],
       [
        "Le maïs",
-       3.02
+       2.77
       ],
       [
        "Le blé",
-       3.74
+       3.49
       ]
      ],
-     "au": 2.46
+     "au": 2.21
     }
    ]
   },
@@ -92,27 +92,202 @@
     {
      "au": 0.6,
      "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.84,
+     "mot": "encore",
+     "texte": "Je ne connais pas encore !",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🥘",
+     "texte": "Le couscous, à quatre pays"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le couscous est inscrit à l'UNESCO depuis 2020, grâce à l'Algérie, la Mauritanie, le Maroc et la Tunisie, ensemble."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 2.28,
+     "au": 5.81,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🍪",
+     "texte": "Le shortbread",
+     "image": "assets/images/anglais/cours-93.webp",
+     "fin": 4.2
+    },
+    {
+     "type": "fait",
+     "au": 4.35,
+     "emoji": "🌽",
+     "texte": "Le maïs des Mayas"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le shortbread est un biscuit traditionnel d'Écosse, avec beaucoup de beurre. Chez les Mayas, le Popol Vuh raconte que les dieux ont façonné les humains avec du maïs."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les tortillas mexicaines sont faites avec du maïs.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Si un ami ne mange pas de viande, je me moque de lui.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.18,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-725.webp",
+       "texte": "Ce qui pousse près de s…",
+       "detail": "Le riz",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-634.webp",
+       "texte": "Un plat inconnu",
+       "detail": "Je ne connais pas encor…",
+       "au": 5.39
+      },
+      {
+       "emoji": "🥘",
+       "texte": "Le savais-tu ?",
+       "detail": "Le couscous, à quatre p…",
+       "au": 6.221
+      },
+      {
+       "emoji": "🍪",
+       "texte": "Et aussi",
+       "detail": "Le shortbread",
+       "au": 7.43
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On cuisine ce qui pousse près de chez soi : le riz, le maïs, le blé. Devant un plat inconnu, je dis : je ne connais pas encore !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-645.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.08,
-     "mot": "encore",
-     "texte": "Je ne connais pas encore !",
-     "x": 0.215,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.78
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 718",
-   "texte": "Chut… Une lanterne en forme de lotus glisse sur l'eau.",
+   "texte": "Bonjour ! Chut… Une lanterne en forme de lotus glisse sur l'eau. C'est parti !",
    "image": "assets/images/cultures/cours-718.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Vesak, la fête du Bouddha"
     },
     {
      "type": "badge",
-     "au": 2.2,
+     "au": 3.19,
      "mot": "lotus",
      "texte": "Une fleur de lotus",
      "x": 0.294,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.8,
+     "au": 1.55,
      "mot": "souviennent",
      "texte": "On se souvient du Bouddha",
      "x": 0.225,
@@ -68,26 +68,22 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 2.1,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.77,
+     "au": 0.55,
      "mot": "lanternes",
      "texte": "Des lanternes",
      "x": 0.343,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 1.7
+     "fin": 1.48
     },
     {
      "type": "badge",
-     "au": 1.9,
+     "au": 1.68,
      "mot": "vivant",
      "texte": "Soin de chaque être vivant",
      "x": 0.215,
@@ -95,6 +91,186 @@
      "couleur": "#E8731A"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌐",
+     "texte": "Reconnu depuis 1999"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'Organisation des Nations unies reconnaît le jour de Vesak depuis 1999."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.8,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌕",
+     "texte": "La pleine lune",
+     "image": "assets/images/terre/cours-325.webp",
+     "fin": 5.27
+    },
+    {
+     "type": "fait",
+     "au": 5.42,
+     "emoji": "📖",
+     "texte": "Étudier sans prier",
+     "image": "assets/images/emc/cours-558.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Puis viennent le premier quartier, la pleine lune, toute ronde, et le dernier quartier. On peut étudier l'histoire des religions, comme un savoir, sans prier."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.89,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Vesak se fête toujours un jour sans Lune.",
+     "vrai": false,
+     "reponse": 7.89
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.93,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le lotus pousse dans la boue.",
+     "vrai": true,
+     "reponse": 5.93
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.47,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-657.webp",
+       "texte": "Vesak",
+       "detail": "On se souvient du Boudd…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-718.webp",
+       "texte": "Lanternes et douceur",
+       "detail": "Des lanternes",
+       "au": 4.29
+      },
+      {
+       "emoji": "🌐",
+       "texte": "Le savais-tu ?",
+       "detail": "Reconnu depuis 1999",
+       "au": 5.364
+      },
+      {
+       "emoji": "🌕",
+       "texte": "Et aussi",
+       "detail": "La pleine lune",
+       "au": 6.407
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! À Vesak, les bouddhistes se souviennent du Bouddha. On allume des lanternes et on prend soin de chaque être vivant."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-718.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

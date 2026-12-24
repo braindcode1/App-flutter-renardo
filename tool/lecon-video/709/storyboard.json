@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 709",
-   "texte": "Attention à tes dents : il y a peut-être une fève !",
+   "texte": "Bonjour ! Attention à tes dents : il y a peut-être une fève ! C'est parti !",
    "image": "assets/images/cultures/cours-709.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "L'Épiphanie et la galette"
     }
    ],
@@ -40,7 +40,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.327,
+     "au": 0.087,
      "mot": "L'Épiphanie",
      "texte": "L'Épiphanie",
      "x": 0.363,
@@ -59,37 +59,212 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.205,
+     "mot": "fève",
+     "texte": "La fève",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.105
     },
     {
-     "au": 2.62,
+     "type": "badge",
+     "au": 2.305,
+     "mot": "couronne",
+     "texte": "La couronne",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👑",
+     "texte": "Rosca de reyes"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Mexique, on partage une brioche en forme d'anneau, la rosca de reyes."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.02,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "jour:6 janvier",
+     "texte": "6 janvier",
+     "fin": 4.67
+    },
+    {
+     "type": "fait",
+     "au": 4.82,
+     "emoji": "🥯",
+     "texte": "El roscón de Reyes",
+     "image": "assets/images/espagnol/cours-193.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "L’Épiphanie, c’est le 6 janvier, ou le premier dimanche de janvier selon les familles. On mange une couronne briochée, le roscón de Reyes."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 9.09,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La personne qui trouve la fève porte la couronne.",
+     "vrai": true,
+     "reponse": 9.09
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "La galette est la même dans toutes les régions.",
+     "vrai": false,
+     "reponse": 7.13
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.24,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-709.webp",
+       "texte": "Les Rois mages",
+       "detail": "L'Épiphanie",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-709.webp",
+       "texte": "La galette",
+       "detail": "La fève",
+       "au": 3.34
+      },
+      {
+       "emoji": "👑",
+       "texte": "Le savais-tu ?",
+       "detail": "Rosca de reyes",
+       "au": 5.09
+      },
+      {
+       "emoji": "jour:6 janvier",
+       "texte": "Et aussi",
+       "detail": "6 janvier",
+       "au": 6.08
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'Épiphanie rappelle les Rois mages. On partage une galette, et celui qui trouve la fève porte la couronne."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-709.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.325,
-     "mot": "fève",
-     "texte": "La fève",
-     "x": 0.402,
-     "y": 0.872,
-     "couleur": "#C2255C",
-     "fin": 2.225
-    },
-    {
-     "type": "badge",
-     "au": 2.425,
-     "mot": "couronne",
-     "texte": "La couronne",
-     "x": 0.363,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.12
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

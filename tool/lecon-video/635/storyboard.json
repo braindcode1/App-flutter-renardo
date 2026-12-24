@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 635",
-   "texte": "Il ne parle pas encore français. Comment lui dire : viens jouer ?",
+   "texte": "Bonjour ! Il ne parle pas encore français. Comment lui dire : viens jouer ? C'est parti !",
    "image": "assets/images/cultures/cours-635.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Un nouvel élève arrive"
     },
     {
      "type": "badge",
-     "au": 1.97,
+     "au": 2.96,
      "mot": "jouer",
      "texte": "Viens jouer !",
      "x": 0.343,
@@ -53,18 +53,18 @@
      "liste": [
       [
        "Je souris",
-       1.85
+       1.66
       ],
       [
        "Mon prénom",
-       2.89
+       2.7
       ],
       [
        "On joue",
-       4.01
+       3.82
       ]
      ],
-     "au": 1.85
+     "au": 1.66
     }
    ]
   },
@@ -78,27 +78,210 @@
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.275,
+     "mot": "besoin",
+     "texte": "Pas besoin de parler pareil",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "💬",
+     "texte": "Bilingue : deux langues"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Un enfant qui parle deux langues est « bilingue ». Beaucoup d'enfants dans le monde le sont."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 1.8,
+     "au": 4.73,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "😊",
+     "texte": "Un sourire",
+     "image": "assets/images/anglais/cours-78.webp",
+     "fin": 2.69
+    },
+    {
+     "type": "fait",
+     "au": 2.84,
+     "emoji": "🤝",
+     "texte": "Besoin des autres",
+     "fin": 4.6
+    },
+    {
+     "type": "fait",
+     "au": 4.75,
+     "emoji": "⚖️",
+     "texte": "Les mêmes droits",
+     "image": "assets/images/emc/cours-553.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un sourire, ça se comprend dans toutes les langues ! Tout le monde a besoin des autres. On peut être très différents et avoir les mêmes droits."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.81,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un nouvel ami peut m'apprendre des mots de sa langue.",
+     "vrai": true,
+     "reponse": 8.81
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.85,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Laisser quelqu'un tout seul ne lui fait rien.",
+     "vrai": false,
+     "reponse": 6.85
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.56,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-650.webp",
+       "texte": "Je l'accueille",
+       "detail": "Je souris",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-643.webp",
+       "texte": "Jouer sans les mots",
+       "detail": "Pas besoin de parler pa…",
+       "au": 5.74
+      },
+      {
+       "emoji": "💬",
+       "texte": "Le savais-tu ?",
+       "detail": "Bilingue : deux langues",
+       "au": 5.472
+      },
+      {
+       "emoji": "😊",
+       "texte": "Et aussi",
+       "detail": "Un sourire",
+       "au": 6.536
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Un nouvel élève arrive ? Je souris, je dis mon prénom et je l'invite à jouer. Pas besoin de parler la même langue !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-635.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.405,
-     "mot": "besoin",
-     "texte": "Pas besoin de parler pareil",
-     "x": 0.205,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 1.26
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }
