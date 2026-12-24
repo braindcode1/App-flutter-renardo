@@ -4,6 +4,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 
+import 'accessoires.dart';
 import 'personnages.dart';
 
 /// Un élève de la classe : le corps et les gestes communs, sa tête, et la tenue choisie par l'enfant.
@@ -22,7 +23,7 @@ class Eleve extends Personnage {
   Tenue get tenue => Tenue(pull, null, lunettes);
 }
 
-/// Les 25 élèves de la classe (tool/enfants/enfants.py).
+/// Les 28 élèves de la classe (tool/enfants/enfants.py).
 const eleves = <Eleve>[
   Eleve('lina', 'Lina', 'Une élève', Color(0xFFE9B01E), cheveux: Color(0xFF4A2A1A), pull: 3, lunettes: false),
   Eleve('noe', 'Noé', 'Un élève', Color(0xFF2E8B57), cheveux: Color(0xFFA9471A), pull: 4, lunettes: false),
@@ -49,6 +50,9 @@ const eleves = <Eleve>[
   Eleve('lucia', 'Lucía', 'Une élève', Color(0xFFE9B01E), cheveux: Color(0xFF3B2015), pull: 3, lunettes: false),
   Eleve('samuel', 'Samuel', 'Un élève', Color(0xFF2E8B57), cheveux: Color(0xFF120E0C), pull: 4, lunettes: true),
   Eleve('zoe', 'Zoé', 'Une élève', Color(0xFF8E4FB0), cheveux: Color(0xFFE3B45C), pull: 0, lunettes: false),
+  Eleve('wei', 'Weï', 'Un élève', Color(0xFFC0392B), cheveux: Color(0xFF15141A), pull: 5, lunettes: false),
+  Eleve('yuki', 'Yuki', 'Une élève', Color(0xFF8E4FB0), cheveux: Color(0xFF1A161B), pull: 0, lunettes: false),
+  Eleve('arjun', 'Arjun', 'Un élève', Color(0xFFF08A3C), cheveux: Color(0xFF15100F), pull: 7, lunettes: false),
 ];
 
 /// Les pulls (assets/3d/eleves/pull-`rang`.bin, tool/enfants/application.py). [cours] : les leçons à réussir pour le gagner.
@@ -72,47 +76,65 @@ const teintes = <({String nom, Color couleur})>[
   (nom: 'blonds', couleur: Color(0xFFD9A441)),
 ];
 
-/// Ce que porte un élève. [cheveux] : rang dans [teintes] ; null : sa couleur à lui.
+/// Ce que porte un élève. [cheveux] : rang dans [teintes] ; null : sa couleur à lui. [lunettes] : ses lunettes de tous les jours.
+/// [accessoires] : ce qu'il porte à chaque endroit de [placards].
 class Tenue {
-  const Tenue(this.pull, this.cheveux, this.lunettes);
+  const Tenue(this.pull, this.cheveux, this.lunettes, [this.accessoires = const {}]);
 
   /// Relit [code] ; ce qui n'existe pas (ou plus) laisse la tenue de départ de l'élève.
   factory Tenue.lire(String? code, Eleve e) {
     final c = (code ?? '').split('|');
-    if (c.length != 3) return e.tenue;
+    if (c.length != 3 && c.length != 4) return e.tenue; // trois morceaux : une tenue d'avant les accessoires
     final p = int.tryParse(c[0]) ?? -1, h = int.tryParse(c[1]) ?? -1;
-    return Tenue(p >= 0 && p < pulls.length ? p : e.pull, h >= 0 && h < teintes.length ? h : null, c[2] == '1');
+    return Tenue(p >= 0 && p < pulls.length ? p : e.pull, h >= 0 && h < teintes.length ? h : null, c[2] == '1', c.length == 4 ? lireAccessoires(c[3]) : const {});
   }
 
   final int pull;
   final int? cheveux;
   final bool lunettes;
+  final Map<String, Porte> accessoires;
+
+  /// La même tenue avec [porte] à l'[endroit] ; null : plus rien. Des lunettes de fête remplacent celles de tous les jours.
+  Tenue avec(String endroit, Porte? porte) => Tenue(pull, cheveux, lunettes && !(endroit == 'yeux' && porte != null), {...accessoires}..remove(endroit)..addAll({endroit: ?porte}));
+
+  /// Un chapeau couvre le dessus des cheveux.
+  bool get chapeau => chapeaux.contains(accessoires['tete']?.id);
 
   Color teinte(Eleve e) => cheveux == null ? e.cheveux : teintes[cheveux!].couleur;
 
-  String get code => '$pull|${cheveux ?? ''}|${lunettes ? 1 : 0}';
+  String get code => '$pull|${cheveux ?? ''}|${lunettes ? 1 : 0}${accessoires.isEmpty ? '' : '|${codeAccessoires(accessoires)}'}';
 }
 
-/// Le début du fichier 3D de [e] ([octets] : assets/3d/eleves/`id`.bin), dans la [tenue] choisie : les cheveux et les poignets
-/// prennent leur couleur, les lunettes sont retirées si l'élève n'en porte pas (sauf [garderLunettes] : la scène les cache). La suite du fichier : le pull, puis commun.bin.
-Uint8List habiller(Uint8List octets, Eleve e, Tenue tenue, {bool garderLunettes = false}) {
+/// La couleur d'un écran en lumière, comme l'attend le format 3D.
+List<double> _lineaire(Color c) => [for (final v in [c.r, c.g, c.b]) v <= .04045 ? v / 12.92 : pow((v + .055) / 1.055, 2.4).toDouble()];
+
+/// Le fichier 3D de [e] ([octets] : assets/3d/eleves/`id`.bin), dans la [tenue] choisie : `debut`, puis le pull, puis commun.bin, puis
+/// `fin`. Les cheveux et les poignets prennent leur couleur ; [accessoires] (accessoires.bin) donne ce qui est porté. Avec [tout], rien
+/// n'est retiré : la scène montre et cache elle-même, sans recharger l'élève.
+({Uint8List debut, Uint8List fin}) habiller(Uint8List octets, Eleve e, Tenue tenue, {Uint8List? accessoires, bool tout = false}) {
   final b = ByteData.sublistView(octets), n = b.getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(octets, 20, 20 + n))) as Map<String, dynamic>;
   final matieres = (g['materials'] as List).cast<Map<String, dynamic>>();
   void teindre(String nom, Color c) {
-    double lineaire(double v) => v <= .04045 ? v / 12.92 : pow((v + .055) / 1.055, 2.4).toDouble();
     for (final m in matieres.where((m) => m['name'] == nom)) {
-      (m['pbrMetallicRoughness'] as Map)['baseColorFactor'] = [lineaire(c.r), lineaire(c.g), lineaire(c.b), 1];
+      (m['pbrMetallicRoughness'] as Map)['baseColorFactor'] = [..._lineaire(c), 1];
     }
   }
 
   teindre('Cheveux', tenue.teinte(e));
   teindre('Tissu', pulls[tenue.pull].couleur);
-  if (!tenue.lunettes && !garderLunettes) {
+  if (!tout) {
     for (final m in g['meshes'] as List) {
-      ((m as Map)['primitives'] as List).removeWhere((p) => matieres[(p as Map)['material'] as int]['name'] == 'Lunettes');
+      ((m as Map)['primitives'] as List).removeWhere((p) => switch (matieres[(p as Map)['material'] as int]['name']) { 'Lunettes' => !tenue.lunettes, 'Accessoires' => tenue.chapeau, _ => false });
+      if (!tenue.chapeau) continue;
+      for (final p in (m['primitives'] as List).cast<Map<String, dynamic>>()) {
+        // les cheveux qui dépassent du chapeau sont rangés les premiers
+        if ((p['extras'] as Map?)?['sousChapeau'] case final int reste) ((g['accessors'] as List)[p['indices'] as int] as Map)['count'] = reste;
+      }
     }
   }
+  final long = ((g['buffers'] as List).first as Map)['byteLength'] as int;
+  final fin = accessoires == null || (tenue.accessoires.isEmpty && !tout) ? Uint8List(0) : poserAccessoires(g, accessoires, tenue.accessoires, _lineaire, tous: tout);
   var json = utf8.encode(jsonEncode(g));
   json = Uint8List.fromList([...json, for (var i = json.length; i % 4 != 0; i++) 32]);
   final suite = Uint8List.sublistView(octets, 20 + n);
@@ -120,8 +142,10 @@ Uint8List habiller(Uint8List octets, Eleve e, Tenue tenue, {bool garderLunettes 
     ..setAll(0, Uint8List.sublistView(octets, 0, 20))
     ..setAll(20, json)
     ..setAll(20 + json.length, suite);
+  final total = long + fin.length; // le tampon, en-tête de morceau compris juste après le JSON
   ByteData.sublistView(r)
-    ..setUint32(8, b.getUint32(8, Endian.little) - n + json.length, Endian.little)
-    ..setUint32(12, json.length, Endian.little);
-  return r;
+    ..setUint32(8, 28 + json.length + total, Endian.little)
+    ..setUint32(12, json.length, Endian.little)
+    ..setUint32(20 + json.length, total, Endian.little);
+  return (debut: r, fin: fin);
 }

@@ -165,20 +165,26 @@ class BoutonFinal extends StatelessWidget {
 
 /// Des onglets en gros boutons (`cle`, texte), à placer sous un DefaultTabController.
 class Onglets extends StatelessWidget {
-  const Onglets(this.noms, {super.key});
+  const Onglets(this.noms, {super.key, this.defile = false});
   final List<(String, String)> noms;
+
+  /// Beaucoup d'onglets : chacun garde sa largeur et la barre défile.
+  final bool defile;
 
   @override
   Widget build(BuildContext context) => Container(
         margin: const EdgeInsets.fromLTRB(16, 14, 16, 8),
         padding: const EdgeInsets.all(4),
         decoration: BoxDecoration(color: Couleurs.orangeClair, borderRadius: BorderRadius.circular(28)),
+        clipBehavior: Clip.antiAlias,
         child: TabBar(
+          isScrollable: defile,
+          tabAlignment: defile ? TabAlignment.start : null,
           dividerHeight: 0,
           indicatorSize: TabBarIndicatorSize.tab,
           indicator: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(24), boxShadow: const [BoxShadow(color: Color(0x1F000000), blurRadius: 6, offset: Offset(0, 2))]),
           splashBorderRadius: BorderRadius.circular(24),
-          labelPadding: const EdgeInsets.symmetric(horizontal: 6),
+          labelPadding: EdgeInsets.symmetric(horizontal: defile ? 15 : 6),
           labelColor: Couleurs.encre,
           unselectedLabelColor: Couleurs.encre,
           labelStyle: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17),

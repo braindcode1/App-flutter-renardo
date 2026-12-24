@@ -43,7 +43,7 @@ void main() {
     await t.tap(find.byKey(const Key('pull-5'))); // à gagner : 5 leçons
     await t.pump(const Duration(milliseconds: 500));
     expect(find.textContaining('Réussis 5 leçons'), findsOneWidget);
-    await t.tap(find.byKey(const Key('onglet-lunettes')));
+    await t.tap(find.byKey(const Key('onglet-yeux')));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('avec-lunettes')));
     await t.pumpAndSettle();

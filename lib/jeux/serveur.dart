@@ -69,9 +69,9 @@ class ServeurJeux {
       });
 
   /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
-  /// Pour un élève, dit à la scène s'il porte ses lunettes.
+  /// Pour un élève, dit à la scène ce qu'il porte : elle reçoit tous les accessoires, et montre les bons.
   static String lunettes(String? perso) => switch (Equipe.de(perso ?? Equipe.guide.value)) {
-        final Eleve e => '&lunettes=${Equipe.tenue(e).lunettes ? 1 : 0}',
+        final Eleve e => '&lunettes=${Equipe.tenue(e).lunettes ? 1 : 0}&porte=${[for (final a in Equipe.tenue(e).accessoires.entries) '${a.key}_${a.value.id}'].join(',')}',
         _ => '',
       };
 
@@ -124,9 +124,11 @@ class ServeurJeux {
         final p = Equipe.de(q.uri.queryParameters['perso'] ?? Equipe.guide.value);
         if (p is Eleve) {
           final tenue = Equipe.tenue(p);
-          r.add(habiller(await lire('eleves/${p.id}'), p, tenue, garderLunettes: q.uri.queryParameters.containsKey('lunettes')));
+          final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), tout: q.uri.queryParameters.containsKey('tout'));
+          r.add(h.debut);
           r.add(await lire('eleves/pull-${tenue.pull}'));
           r.add(await lire('eleves/commun'));
+          r.add(h.fin);
         } else {
           r.add(await lire('profs/${p.id}'));
           r.add(await lire('profs/gestes'));

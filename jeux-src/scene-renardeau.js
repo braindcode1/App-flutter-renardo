@@ -3,11 +3,12 @@
 // d'origine et les gestes ajoutés (gestes.js) en fondu sans jamais recharger le modèle.
 //
 // Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
-// .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }), .habiller({ cheveux, pull, tenue, lunettes }).
+// .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }), .habiller({ cheveux, pull, tenue, lunettes, porte }).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, BRAVOS, REPOS } from './commun.js';
 
@@ -90,6 +91,13 @@ function respirer(t) {
   // légère respiration de la caméra : petit balancement lent, jamais gênant
   camera.position.set(base.x + Math.sin(t * 0.35) * 0.06, base.y + Math.sin(t * 0.7) * 0.015, base.z + Math.sin(t * 0.25) * 0.04);
   camera.lookAt(cible);
+}
+
+/** Pour les élèves : une lumière de studio qui se reflète dans les yeux, la peau et les tissus. */
+function lumiereDouce() {
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.35;
+  scene.traverse((o) => { if (o.isHemisphereLight) o.intensity = 1.05; });
 }
 
 function preparerScene() {
@@ -195,12 +203,25 @@ function image(dt) {
 
 let corps = null, essai = 0;
 const matiere = (nom, faire) => corps.traverse((m) => { if (m.isMesh && m.material.name === nom) faire(m); });
-const montrerLunettes = (oui) => matiere('Lunettes', (m) => { m.visible = oui; });
+const CHAPEAUX = new Set(['tete_casquette', 'tete_bonnet', 'tete_paille']);
 
-/** Change la tenue d'un élève sans recharger la scène : couleurs des cheveux et du pull (#rrggbb), image de la tenue, lunettes. */
-function habiller({ cheveux, pull, tenue, lunettes }) {
+/** Montre ce que l'élève porte (`<endroit>_<forme>`) parmi tous les accessoires reçus ; un chapeau couvre le dessus des cheveux. */
+function montrer(lunettes, porte) {
+  const chapeau = porte.some((p) => CHAPEAUX.has(p));
+  corps.traverse((o) => { if (o.name.startsWith('acc_')) o.visible = porte.includes(o.name.slice(4)); });
+  matiere('Lunettes', (m) => { m.visible = lunettes; });
+  matiere('Accessoires', (m) => { m.visible = !chapeau; });
+  matiere('Cheveux', ({ geometry: g }) => g.setDrawRange(0, chapeau && g.userData.sousChapeau ? g.userData.sousChapeau : Infinity));
+}
+
+/** Change la tenue d'un élève sans recharger la scène : couleurs des cheveux et du pull (#rrggbb), image de la tenue, lunettes,
+ * accessoires (`porte` : { <endroit>_<forme>: couleur }). */
+function habiller({ cheveux, pull, tenue, lunettes, porte = {} }) {
   matiere('Cheveux', (m) => m.material.color.set(cheveux));
-  montrerLunettes(lunettes);
+  montrer(lunettes, Object.keys(porte));
+  for (const [nom, couleur] of Object.entries(porte)) {
+    corps.getObjectByName(`acc_${nom}`)?.traverse((m) => { if (m.isMesh && new RegExp(`^Acc_(Peint_)?${nom.split('_')[0]}(_|$)`).test(m.material.name)) m.material.color.set(couleur); });
+  }
   const moi = ++essai;
   new THREE.TextureLoader().load(tenue, (t) => {
     if (moi !== essai) { t.dispose(); return; } // une autre tenue a été choisie entre-temps
@@ -219,10 +240,11 @@ async function demarrer() {
   try {
     preparerScene();
     const demande = new URLSearchParams(location.search), perso = demande.get('perso'), lunettes = demande.get('lunettes');
-    // un élève arrive toujours avec ses lunettes : on les montre ou on les cache sans le recharger
-    const gltf = await charger(`/3d/renardeau.glb${perso ? `?perso=${perso}${lunettes ? '&lunettes=1' : ''}` : ''}`);
+    // un élève arrive avec tout le vestiaire : on montre ou on cache sans le recharger
+    const gltf = await charger(`/3d/renardeau.glb${perso ? `?perso=${perso}${lunettes ? '&tout=1' : ''}` : ''}`);
     corps = gltf.scene;
-    if (lunettes) montrerLunettes(lunettes === '1');
+    if (lunettes) lumiereDouce();
+    if (lunettes) montrer(lunettes === '1', (demande.get('porte') || '').split(',').filter(Boolean));
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
     preparerConfettis();

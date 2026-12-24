@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/accessoires.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../widgets/podium.dart';
 
-/// Les vêtements d'un élève : son pull, ses cheveux et ses lunettes. Chaque choix est gardé tout de suite, et se voit partout :
-/// accueil, jeux et grande aventure. Certains pulls se gagnent en réussissant des leçons.
+/// Les vêtements d'un élève : son pull, ses cheveux et ses accessoires. Chaque choix est gardé tout de suite, et se voit partout :
+/// accueil, jeux et grande aventure. Certains pulls et accessoires se gagnent en réussissant des leçons.
 class EcranVestiaire extends StatelessWidget {
   const EcranVestiaire({super.key, required this.progres, required this.eleve});
   final Progres progres;
@@ -17,7 +18,15 @@ class EcranVestiaire extends StatelessWidget {
 
   void _porter({int? pull, (int?,)? cheveux, bool? lunettes}) {
     final t = Equipe.tenue(eleve);
-    Equipe.porter(progres, eleve, Tenue(pull ?? t.pull, cheveux == null ? t.cheveux : cheveux.$1, lunettes ?? t.lunettes));
+    Equipe.porter(progres, eleve, Tenue(pull ?? t.pull, cheveux == null ? t.cheveux : cheveux.$1, lunettes ?? t.lunettes, t.accessoires));
+  }
+
+  void _mettre(String endroit, Porte? porte) => Equipe.porter(progres, eleve, Equipe.tenue(eleve).avec(endroit, porte));
+
+  /// Les lunettes de tous les jours, ou aucune : elles prennent la place des lunettes de fête.
+  void _lunettes(bool oui) {
+    final t = Equipe.tenue(eleve).avec('yeux', null);
+    Equipe.porter(progres, eleve, Tenue(t.pull, t.cheveux, oui, t.accessoires));
   }
 
   @override
@@ -32,9 +41,9 @@ class EcranVestiaire extends StatelessWidget {
             action: BoutonRond(key: const Key('comme-au-debut'), icone: Icons.replay_rounded, nom: 'Comme au début', onTap: () => Equipe.porter(progres, eleve, eleve.tenue)),
             scene: Podium(perso: eleve, couleur: pulls[tenue.pull].couleur),
             panneau: DefaultTabController(
-              length: 3,
+              length: 2 + placards.length,
               child: Column(children: [
-                const Onglets([('pull', 'Pull'), ('cheveux', 'Cheveux'), ('lunettes', 'Lunettes')]),
+                Onglets(defile: true, [('pull', 'Pull'), ('cheveux', 'Cheveux'), for (final p in placards.entries) (p.key, p.value.nom)]),
                 Expanded(
                   child: TabBarView(children: [
                     _page([
@@ -59,12 +68,7 @@ class EcranVestiaire extends StatelessWidget {
                           if (!_pareille(c.couleur, eleve.cheveux) || tenue.cheveux == i) _Choix(key: Key('cheveux-$i'), nom: 'Cheveux ${c.nom}', legende: '${c.nom[0].toUpperCase()}${c.nom.substring(1)}', choisi: tenue.cheveux == i, onTap: () => _porter(cheveux: (i,)), child: _Rond(c.couleur)),
                       ]),
                     ]),
-                    _page([
-                      _cases([
-                        for (final avec in const [true, false])
-                          _Choix(key: Key(avec ? 'avec-lunettes' : 'sans-lunettes'), nom: avec ? 'Avec des lunettes' : 'Sans lunettes', legende: avec ? 'Avec' : 'Sans', choisi: tenue.lunettes == avec, onTap: () => _porter(lunettes: avec), child: CustomPaint(painter: _Lunettes(barrees: !avec))),
-                      ]),
-                    ]),
+                    for (final p in placards.entries) _page(_placard(context, p.key, p.value.choix, tenue)),
                   ]),
                 ),
                 BoutonFinal(key: const Key('garder'), texte: 'Je garde cette tenue !', onTap: () => Navigator.of(context).maybePop()),
@@ -73,6 +77,54 @@ class EcranVestiaire extends StatelessWidget {
           );
         },
       );
+
+  /// Un endroit du corps : rien, ses accessoires, puis les couleurs de celui qui est porté.
+  List<Widget> _placard(BuildContext context, String endroit, List<Accessoire> choix, Tenue tenue) {
+    final porte = tenue.accessoires[endroit], yeux = endroit == 'yeux';
+    final encre = porte?.encre ?? _encre(endroit);
+    return [
+      _cases([
+        _Choix(key: Key('$endroit-rien'), nom: 'Rien', legende: endroit == 'jambes' ? 'Bleu' : (endroit == 'pieds' ? 'Les siennes' : 'Rien'), choisi: porte == null && !(yeux && tenue.lunettes), onTap: () => yeux ? _lunettes(false) : _mettre(endroit, null), child: endroit == 'jambes' ? const _Rond(Color(0xFF3B5478)) : const Icon(Icons.do_not_disturb_alt_rounded, size: 36, color: Color(0x6623324A))),
+        if (yeux) _Choix(key: const Key('avec-lunettes'), nom: 'Lunettes de tous les jours', legende: 'Classiques', choisi: tenue.lunettes, onTap: () => _lunettes(true), child: const CustomPaint(painter: _Lunettes())),
+        for (final a in choix)
+          _Choix(
+            key: Key('$endroit-${a.id}'),
+            nom: a.nom,
+            choisi: porte?.id == a.id,
+            verrou: progres.terminees < a.cours ? 'Réussis ${a.cours} leçons pour gagner : ${a.nom.toLowerCase()}. Tu en as ${progres.terminees}.' : null,
+            legende: progres.terminees < a.cours ? '${a.cours} leçons' : a.nom,
+            onTap: () => _mettre(endroit, (id: a.id, encre: encre)),
+            child: Image.asset(vignette(endroit, a.id), fit: BoxFit.contain, cacheWidth: 200, opacity: progres.terminees < a.cours ? const AlwaysStoppedAnimation(.45) : null),
+          ),
+      ]),
+      if (porte != null) ...[
+        Padding(padding: const EdgeInsets.only(top: 12, bottom: 6), child: Text('Sa couleur', style: Theme.of(context).textTheme.titleMedium)),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          for (final (i, c) in encres.indexed)
+            Semantics(
+              button: true,
+              selected: porte.encre == i,
+              label: 'Couleur : ${c.nom}',
+              excludeSemantics: true,
+              child: GestureDetector(
+                key: Key('$endroit-encre-$i'),
+                onTap: () => _mettre(endroit, (id: porte.id, encre: i)),
+                child: Container(
+                  width: 48,
+                  height: 48,
+                  padding: const EdgeInsets.all(4),
+                  decoration: BoxDecoration(shape: BoxShape.circle, color: Colors.white, border: Border.all(color: porte.encre == i ? Couleurs.orange : const Color(0x1A23324A), width: porte.encre == i ? 3.5 : 1.5)),
+                  child: _Rond(c.couleur),
+                ),
+              ),
+            ),
+        ]),
+      ],
+    ];
+  }
+
+  /// La première couleur proposée à chaque endroit.
+  static int _encre(String endroit) => const {'tete': 0, 'yeux': 8, 'mains': 0, 'jambes': 8, 'pieds': 5, 'dos': 0}[endroit] ?? 0;
 
   Widget _page(List<Widget> enfants) => ListView(padding: const EdgeInsets.fromLTRB(16, 6, 16, 8), children: enfants);
 
@@ -192,20 +244,18 @@ class _Pull extends CustomPainter {
 }
 
 class _Lunettes extends CustomPainter {
-  const _Lunettes({required this.barrees});
-  final bool barrees;
+  const _Lunettes();
 
   @override
   void paint(Canvas canvas, Size s) {
-    final t = Paint()..color = Couleurs.encre.withValues(alpha: barrees ? .45 : 1)..style = PaintingStyle.stroke..strokeWidth = 4..strokeCap = StrokeCap.round;
+    final t = Paint()..color = Couleurs.encre..style = PaintingStyle.stroke..strokeWidth = 4..strokeCap = StrokeCap.round;
     final y = s.height / 2, r = s.width * .19;
     for (final x in [s.width * .25, s.width * .75]) {
       canvas.drawCircle(Offset(x, y), r, t);
     }
     canvas.drawArc(Rect.fromCenter(center: Offset(s.width / 2, y), width: s.width * .14, height: 8), 3.14159, 3.14159, false, t);
-    if (barrees) canvas.drawLine(Offset(s.width * .12, s.height * .88), Offset(s.width * .88, s.height * .12), Paint()..color = Couleurs.rouge..strokeWidth = 4..strokeCap = StrokeCap.round);
   }
 
   @override
-  bool shouldRepaint(_Lunettes ancien) => ancien.barrees != barrees;
+  bool shouldRepaint(_Lunettes ancien) => false;
 }
