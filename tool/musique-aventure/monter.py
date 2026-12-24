@@ -31,7 +31,7 @@ for s, a, b, txt in PLAN:
         if os.path.exists(p) and s != 'fin': h = Image.open(p).convert('RGBA').resize((W, H)); im.paste(h, (0, 0), h)
         i = k - a; e = min(1, i / 7); o = min(1, max(0, (75 - i) / 10)) if s not in ('fin',) else 1
         if e * o > 0 and s not in ('atelier', 'garage') or s in ('atelier', 'garage') and i < 40:
-            q = T.resize((int(W * (0.7 + 0.3 * e)), int(210 * (0.7 + 0.3 * e)))); q.putalpha(q.getchannel('A').point(lambda x, z=e * o: int(x * z))); im.paste(q, ((W - q.width) // 2, (820 if s != 'fin' else 880) + (210 - q.height) // 2), q)
+            q = T.resize((int(W * (0.7 + 0.3 * e)), int(210 * (0.7 + 0.3 * e)))); q.putalpha(q.getchannel('A').point(lambda x, z=e * o: int(x * z))); im.paste(q, ((W - q.width) // 2, (880 if s == 'fin' else 650 if s in ('roule', 'air', 'course', 'tunnel') else 820) + (210 - q.height) // 2), q)
         if avant is not None and i < 6: im = Image.blend(avant, im, (i + 1) / 7)
         v.stdin.write(im.tobytes()); n += 1
     avant = im

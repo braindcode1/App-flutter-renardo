@@ -70,7 +70,7 @@ void (async () => {
     },
     async tremplin() { await debut('vent'); a(() => { window.aventure.prendreKart('vent'); }); await laisser(1); const q = await a(() => { const P = window.aventure.piste(); return P.sur(P.L * 0.38 - 15); }); await placer(q.x, q.z, q.cap); await laisser(0.3); await piloter(2.6); },
     async garage() { await debut('arbre'); a(() => { window.aventure.garage(); }); await laisser(0.7); await filmer(2); },
-    async fin() { await debut('harmonie', { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); await placer(0, 13); await laisser(0.3); await a(() => window.aventure.jeu().donner('etoile')); await filmer(4.5); },
+    async fin() { await debut('arbre', { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); await placer(0, 13); await laisser(0.3); await a(() => window.aventure.jeu().donner('etoile')); await filmer(4.5); },
   };
   // un petit pilote automatique, pour rester au milieu de la piste
   async function piloter(s, chaque) { await filmer(s, async (t) => { if (chaque) await chaque(t); const d = await a(() => { const e = window.aventure.etat(), P = window.aventure.piste(), l = P.lire(e.x, e.z), v = P.sur(l.s + 6, 0); return [v.x - e.x, v.z - e.z, window.aventure.cap()]; }); const c = Math.atan2(d[0], d[1]); let k = c - d[2]; k = Math.atan2(Math.sin(k), Math.cos(k)); await bas('ArrowUp'); if (k > 0.09) { await bas('ArrowLeft'); await haut('ArrowRight'); } else if (k < -0.09) { await bas('ArrowRight'); await haut('ArrowLeft'); } else { await haut('ArrowLeft'); await haut('ArrowRight'); } }); }
