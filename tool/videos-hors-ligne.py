@@ -25,6 +25,7 @@ RACINE = Path(__file__).resolve().parent.parent
 SORTIE, D = RACINE / 'assets/videos-cours', RACINE / 'build/videos-legeres'
 DEPOT = 'braindcode1/App-flutter-renardo'
 BASE = RACINE / 'tool/videos-legeres.json'
+LISTE = 'liste.json'
 COPIES = f'https://github.com/{DEPOT}/releases/download/videos-legeres/'
 QUALITE = {'lecon': '33', 'tuto': '32'}  # plus grand = plus léger
 PAR_PAQUET, LIMITE = 100, 1_900_000_000  # GitHub refuse un fichier de plus de 2 Gio, et l'application pèse 240 Mo sans ses vidéos
@@ -59,7 +60,7 @@ def avec_base(liste):
 
 def liste_en_ligne():
     try:
-        with urllib.request.urlopen(COPIES + 'liste.json', timeout=60) as r:
+        with urllib.request.urlopen(COPIES + LISTE, timeout=60) as r:
             return avec_base(json.load(r))
     except urllib.error.HTTPError as e:
         if e.code == 404:
@@ -107,8 +108,8 @@ def envoyer(faites):
            '--notes', 'Écrit par tool/videos-hors-ligne.py. Ne rien y ranger à la main : voir tool/COMPRESSION.md.')
     # lue une seule fois : juste après un envoi, GitHub rend encore l'ancienne liste, et les paquets précédents seraient oubliés
     liste = avec_base({'paquets': {}, 'videos': {}})
-    if 'liste.json' in vue.stdout.split():
-        liste = avec_base(json.loads(subprocess.check_output(['gh', 'release', 'download', 'videos-legeres', '-R', DEPOT, '-p', 'liste.json', '-O', '-'])))
+    if LISTE in vue.stdout.split():
+        liste = avec_base(json.loads(subprocess.check_output(['gh', 'release', 'download', 'videos-legeres', '-R', DEPOT, '-p', LISTE, '-O', '-'])))
     for i in range(0, len(faites), PAR_PAQUET):
         lot = faites[i:i + PAR_PAQUET]
         z = D / 'paquet.zip'
@@ -119,8 +120,8 @@ def envoyer(faites):
         gh('release', 'upload', 'videos-legeres', str(paquet), '--clobber')
         liste['paquets'][paquet.name] = sha(paquet)
         liste['videos'].update({source: {'paquet': paquet.name, 'nom': nom, 'taille': f.stat().st_size, 'sha256': sha(f)} for nom, source, f in lot})
-        (D / 'liste.json').write_text(json.dumps(liste, indent=0))
-        gh('release', 'upload', 'videos-legeres', str(D / 'liste.json'), '--clobber')
+        (D / LISTE).write_text(json.dumps(liste, indent=0))
+        gh('release', 'upload', 'videos-legeres', str(D / LISTE), '--clobber')
         paquet.unlink()
 
 
