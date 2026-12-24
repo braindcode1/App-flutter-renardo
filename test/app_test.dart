@@ -577,7 +577,8 @@ void main() {
       for (final MapEntry(key: num, value: x) in v.entries) {
         expect(nums, contains(num));
         expect(x.adresse.scheme, 'https');
-        expect(x.adresse.path, endsWith('/lecon-$num.mp4'));
+        // l'ancienne vidéo, ou celle du prof de la matière : lecon-<num>-<prof>.mp4
+        expect(x.adresse.path, matches(RegExp('/lecon-$num(-[a-z]+)?\\.mp4\$')));
         expect(x.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
         expect(x.taille, inInclusiveRange(500000, 8000000));
       }
