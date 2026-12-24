@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""La vidéo de chaque jeu en papier : le tutoriel de Renardeau, puis l'animation finale.
+"""La vidéo de chaque jeu en papier : le tutoriel de Riko, puis l'animation finale.
 
 Usage : python3 tool/videos-kits.py <kit> [kit ...] → build/videos-kits/
 Filme les kits demandés (flutter test tool/site_test.dart), monte les vidéos, puis efface les images brutes.
