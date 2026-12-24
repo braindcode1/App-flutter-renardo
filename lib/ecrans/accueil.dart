@@ -297,7 +297,7 @@ class _BulleMatiere extends StatelessWidget {
                       child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
                     ),
                     SizedBox(height: 3),
-                    Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white)),
+                    FittedBox(fit: BoxFit.scaleDown, child: Text(matiere.court, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white))),
                   ]),
                 ),
               ),

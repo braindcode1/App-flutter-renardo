@@ -1,24 +1,17 @@
 #!/bin/sh
-# Refait les 8 captures de la fiche Google Play (play/captures/) avec les vrais écrans de l'application :
-#   sh tool/captures-store.sh
-# 1. l'exemple de progression (tool/store_test.dart) ; 2. les scènes 3D dans Chromium ; 3. les écrans complets.
+# Les vrais écrans de l'application, avec leur 3D, pour la fiche Google Play : sh tool/captures-store.sh [tel 10v 10h 11v 11h]
+# 1. l'exemple de progression et la liste des scènes utiles (tool/store_test.dart) ; 2. les scènes 3D dans Chromium ;
+# 3. les écrans complets, dans build/store/brut/. Ensuite : node tool/fiche-store.cjs les habille dans play/.
 set -e
 cd "$(dirname "$0")/.."
+export SCENARIO=captures-store.cjs NODE_PATH="${NODE_PATH:-/opt/node22/lib/node_modules}"
 flutter test tool/store_test.dart --dart-define=ETAPE=donnees
-export ECHELLE=2.625 SCENARIO=captures-store.cjs NODE_PATH="${NODE_PATH:-/opt/node22/lib/node_modules}"
-cd jeux-src
-scene() { CAPTURE=$1 LARGEUR=$3 HAUTEUR=$4 ADRESSE=$5 node tester.js "$2"; }
-scene ecole carte 411 743 & p1=$!
-scene aventure aventure 411 823 '/' & p2=$!
-scene circuit circuit 411 743 & p3=$!
-wait $p1; wait $p2; wait $p3
-scene accueil scene 223 250 '/?cadre=boite' & p1=$!
-scene lecon scene 411 823 '/?cadre=plein' & p2=$!
-wait $p1; wait $p2
-pids=
-for jeu in course-du-zodiaque; do scene $jeu $jeu 411 823 & pids="$pids $!"; done
-scene course aventure 411 823 '/' & pids="$pids $!"
-for p in $pids; do wait "$p"; done
-cd ..
-rm -f play/captures/*.png
-flutter test tool/store_test.dart --update-goldens
+for f in ${*:-tel 10v 10h 11v 11h}; do
+  flutter test tool/store_test.dart --dart-define=FORMAT=$f --update-goldens
+  [ -s "build/store/besoins-$f.txt" ] || continue
+  (cd jeux-src && xargs -P "${PARALLELE:-1}" -L1 sh -c '
+    case $0 in ecole) page=carte adr=;; lecon) page=scene adr="/?cadre=plein";; accueil|mouton) page=scene adr="/?cadre=boite";; circuit) page=circuit adr=;; aventure) page=aventure adr=/;; course) page=aventure adr=/; [ $1 -gt 600 ] && ECH=1;; *) page=$0 adr=;; esac
+    [ $0 = mouton ] && export PERSO=mouton
+    CAPTURE=$0 LARGEUR=$1 HAUTEUR=$2 ECHELLE=${ECH:-$3} ADRESSE=$adr timeout 400 node tester.js $page 2>&1 | tail -1' < "../build/store/besoins-$f.txt")
+  flutter test tool/store_test.dart --dart-define=FORMAT=$f --update-goldens
+done

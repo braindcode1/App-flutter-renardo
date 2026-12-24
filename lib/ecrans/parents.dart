@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app/rappels.dart';
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
@@ -11,6 +12,7 @@ import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
 import 'album.dart';
 import 'bilan.dart';
+import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
 import 'onboarding.dart';
@@ -87,7 +89,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.13.0';
+  static const version = '1.15.0';
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
@@ -97,7 +99,7 @@ class Parents extends StatelessWidget {
     final lecons = contenu.activites.where((a) => progres.faite(a.num)).length;
     final etoiles = contenu.activites.fold(0, (n, a) => n + progres.etoiles(a.num));
     final jeuxGagnes = jeux.where((j) => progres.etoilesJeu(j.id) > 0).length;
-    return ListView(
+    return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
       children: [
         // En-tête : Renardeau en famille et le tableau de bord de l'enfant.
@@ -188,6 +190,15 @@ class Parents extends StatelessWidget {
             subtitle: const Text('À télécharger ou à imprimer, recto verso'),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranAlbum(contenu: contenu, progres: progres))),
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
+            key: const Key('carnets'),
+            leading: const _Pastille(Icons.auto_stories_rounded, Couleurs.sapin),
+            title: const Text('Mes livres', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('Les carnets, les cartes et les diplômes à imprimer'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranCarnets(contenu: contenu, progres: progres))),
           ),
           const Divider(height: 1, indent: 72),
           ListTile(
@@ -283,7 +294,7 @@ class Parents extends StatelessWidget {
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (context) => Parcours(
-                      pages: pagesPresentation,
+                      pages: pagesAccueil,
                       progres: progres,
                       onFini: () {
                         Navigator.of(context).pop();
@@ -425,7 +436,7 @@ class Parents extends StatelessWidget {
           child: Text('L\'école de Riko · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
         ),
       ],
-    );
+    ));
   }
 
   /// La politique de confidentialité, lisible dans l'application (aucun lien vers un site).

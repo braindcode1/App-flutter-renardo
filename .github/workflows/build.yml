@@ -99,6 +99,7 @@ jobs:
           cp play/icone-512.png /tmp/play/play-icon.png
           cp play/feature-graphic.png /tmp/play/play-feature-graphic.png
           n=1; for f in play/captures/*.png; do cp "$f" "/tmp/play/play-phone-$(printf '%02d' $n).png"; n=$((n+1)); done
+          n=1; for f in play/tablette/*.png; do cp "$f" "/tmp/play/play-tablette-$(printf '%02d' $n).png"; n=$((n+1)); done
           gh release delete payant-latest --yes --cleanup-tag || true
           gh release create payant-latest dist/* /tmp/play/* --prerelease --target "$GITHUB_SHA" \
             --title "Renardeau, version payante" \

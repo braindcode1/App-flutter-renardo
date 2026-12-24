@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'app/tablette.dart';
 import 'app/theme.dart';
 import 'widgets/controle_overlay.dart';
 import 'data/cartes.dart';
@@ -27,8 +28,7 @@ final clefNavigation = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // tenu debout : une seule mise en page, plus simple pour un enfant
-  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  await orientationNormale(); // le téléphone reste debout, la tablette tourne
   final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
   Sons.permis = () => progres.sonsCircuit;
@@ -55,7 +55,7 @@ class RenardeauApp extends StatelessWidget {
         theme: themeRenardeau(),
         // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
         navigatorKey: clefNavigation,
-        builder: (context, child) => ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!),
+        builder: (context, child) => TexteTablette(child: ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!)),
         home: Demarrage(contenu: contenu, progres: progres, ongletInitial: ongletInitial),
       );
 }
@@ -109,7 +109,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
             : presentation
                 ? Parcours(
                     key: const ValueKey('presentation'),
-                    pages: pagesPresentation,
+                    pages: pagesAccueil,
                     progres: widget.progres,
                     demanderSurnom: true,
                     // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)
@@ -133,6 +133,7 @@ class Coquille extends StatefulWidget {
 }
 
 class _CoquilleState extends State<Coquille> {
+  final _pages = GlobalKey();
   late int onglet = widget.progres.visite ? 0 : widget.ongletInitial;
   late bool visite = widget.progres.visite;
 
@@ -171,19 +172,57 @@ class _CoquilleState extends State<Coquille> {
       Classes(contenu: widget.contenu, progres: widget.progres),
       Parents(contenu: widget.contenu, progres: widget.progres),
     ];
+    const onglets = [
+      ('Accueil', Icons.home_outlined, Icons.home_rounded),
+      ('Mon école', Icons.map_outlined, Icons.map_rounded),
+      ('Jeux', Icons.sports_esports_outlined, Icons.sports_esports_rounded),
+      ('Ma classe', Icons.school_outlined, Icons.school_rounded),
+      ('Parents', Icons.family_restroom_outlined, Icons.family_restroom_rounded),
+    ];
+    final couche = tabletteCouchee(context);
+    void aller(int i) => setState(() => onglet = i);
+    final ecran = SafeArea(
+      key: _pages, // tourner la tablette ne recharge pas les pages
+      bottom: false,
+      child: IndexedStack(index: onglet, children: [for (final (i, page) in pages.indexed) TickerMode(enabled: i == onglet, child: page)]),
+    );
     return Scaffold(
-      body: SafeArea(bottom: false, child: IndexedStack(index: onglet, children: [for (final (i, page) in pages.indexed) TickerMode(enabled: i == onglet, child: page)])),
-      bottomNavigationBar: NavigationBar(
-        selectedIndex: onglet,
-        onDestinationSelected: (i) => setState(() => onglet = i),
-        destinations: const [
-          NavigationDestination(key: Key('onglet-0'), icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home_rounded, color: Couleurs.orange), label: 'Accueil'),
-          NavigationDestination(key: Key('onglet-1'), icon: Icon(Icons.map_outlined), selectedIcon: Icon(Icons.map_rounded, color: Couleurs.orange), label: 'Mon école'),
-          NavigationDestination(key: Key('onglet-2'), icon: Icon(Icons.sports_esports_outlined), selectedIcon: Icon(Icons.sports_esports_rounded, color: Couleurs.orange), label: 'Jeux'),
-          NavigationDestination(key: Key('onglet-3'), icon: Icon(Icons.school_outlined), selectedIcon: Icon(Icons.school_rounded, color: Couleurs.orange), label: 'Ma classe'),
-          NavigationDestination(key: Key('onglet-4'), icon: Icon(Icons.family_restroom_outlined), selectedIcon: Icon(Icons.family_restroom_rounded, color: Couleurs.orange), label: 'Parents'),
-        ],
-      ),
+      // tablette couchée : le menu est à gauche, pour garder toute la hauteur
+      body: couche
+          ? Row(children: [
+              NavigationRail(
+                backgroundColor: Colors.white,
+                indicatorColor: Theme.of(context).navigationBarTheme.indicatorColor,
+                minWidth: 104,
+                groupAlignment: 0,
+                labelType: NavigationRailLabelType.all,
+                selectedLabelTextStyle: const TextStyle(fontFamily: 'Nunito', fontWeight: FontWeight.w800, fontSize: 13, color: Couleurs.orange),
+                unselectedLabelTextStyle: const TextStyle(fontFamily: 'Nunito', fontWeight: FontWeight.w700, fontSize: 13, color: Couleurs.encre),
+                selectedIndex: onglet,
+                onDestinationSelected: aller,
+                destinations: [
+                  for (final (i, (nom, icone, choisie)) in onglets.indexed)
+                    NavigationRailDestination(
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      icon: Icon(icone, key: Key('onglet-$i'), size: 30),
+                      selectedIcon: Icon(choisie, key: Key('onglet-$i'), size: 30, color: Couleurs.orange),
+                      label: Text(nom),
+                    ),
+                ],
+              ),
+              Expanded(child: ecran),
+            ])
+          : ecran,
+      bottomNavigationBar: couche
+          ? null
+          : NavigationBar(
+              selectedIndex: onglet,
+              onDestinationSelected: aller,
+              destinations: [
+                for (final (i, (nom, icone, choisie)) in onglets.indexed)
+                  NavigationDestination(key: Key('onglet-$i'), icon: Icon(icone), selectedIcon: Icon(choisie, color: Couleurs.orange), label: nom),
+              ],
+            ),
     );
   }
 }

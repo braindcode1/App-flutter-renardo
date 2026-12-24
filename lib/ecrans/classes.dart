@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
@@ -32,7 +33,7 @@ class Classes extends StatelessWidget {
         if (c.lecons(contenu).isNotEmpty) c,
     ];
     final toutes = [for (final c in ouvertes) ...c.lecons(contenu)];
-    return ListView(
+    return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
       children: [
         Text('Ma classe', style: t.headlineLarge),
@@ -61,7 +62,7 @@ class Classes extends StatelessWidget {
             ],
           ],
       ],
-    );
+    ));
   }
 
   void _ouvrir(BuildContext context, Classe c) => Navigator.of(context).push(
@@ -266,7 +267,7 @@ class _EcranClasseState extends State<EcranClasse> {
           style: const TextStyle(color: Colors.white, fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
         ),
       ),
-      body: ListView(
+      body: Colonne(child: ListView(
         padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
         children: [
           Score(titre: 'Mes devoirs de ${widget.classe.libelle}', lecons: lecons, progres: p, pose: 'eleve-livre', couleur: couleur),
@@ -318,7 +319,7 @@ class _EcranClasseState extends State<EcranClasse> {
               ),
             ),
         ],
-      ),
+      )),
     );
   }
 }

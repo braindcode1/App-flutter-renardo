@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
@@ -23,6 +24,12 @@ const pagesPresentation = [
   PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),
   PageRenardeau(titre: 'Gagne des cartes !', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.saute, pose: 'eleve-marche', couleur: Couleurs.rouge, icone: Icons.style_rounded),
 ];
+
+/// Les deux carnets en papier, pour travailler sans écran.
+const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.presenterEcran, pose: 'eleve-livre', couleur: Couleurs.sapin, icone: Icons.menu_book_rounded);
+
+/// Tout ce que Riko raconte à la première ouverture.
+const pagesAccueil = [...pagesPresentation, pageCarnets];
 
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
@@ -109,7 +116,7 @@ class _ParcoursState extends State<Parcours> {
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
-          child: Column(children: [
+          child: Colonne(largeur: 720, child: Column(children: [
             Row(children: [
               Expanded(
                 child: Row(children: [
@@ -213,7 +220,7 @@ class _ParcoursState extends State<Parcours> {
                 onTap: _suivant,
               ),
             ),
-          ]),
+          ])),
         ),
       ),
     );

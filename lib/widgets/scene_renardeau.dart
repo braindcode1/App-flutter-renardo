@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../jeux/serveur.dart';
 import 'anim.dart';
@@ -86,9 +87,16 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
     if (pret) envoyer('toucher', []);
   }
 
+  /// Change la tenue de l'élève [e] sans recharger la scène.
+  void habiller(Eleve e, Tenue t) => envoyer('habiller', [
+        {'cheveux': _hex(t.teinte(e)), 'pull': _hex(pulls[t.pull].couleur), 'tenue': '/3d/tenue/pull-${t.pull}.webp', 'lunettes': t.lunettes},
+      ]);
+
+  static String _hex(Color c) => '#${(c.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}';
+
   /// Fond de la scène : une couleur et/ou l'illustration d'une leçon (assets/images/…), floutée.
   void fond({Color? couleur, String? image}) => envoyer('fond', [
-        {'couleur': couleur == null ? null : '#${(couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}', 'image': ServeurJeux.adresseFond(image)},
+        {'couleur': couleur == null ? null : _hex(couleur), 'image': ServeurJeux.adresseFond(image)},
       ]);
 }
 
@@ -117,9 +125,9 @@ class SceneRenardeau extends StatelessWidget {
   static set actif(bool v) => SceneWeb.actif = v;
 
   @override
-  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: _scene);
+  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: (context, guide, _) => _SuitLaTenue(perso: perso ?? guide, controleur: controleur, child: _scene(guide)));
 
-  Widget _scene(BuildContext context, String guide, Widget? _) => _SuitLeDoigt(
+  Widget _scene(String guide) => _SuitLeDoigt(
         controleur: controleur,
         child: SceneWeb(
           key: ValueKey(perso ?? guide), // un autre personnage : une nouvelle scène
@@ -172,4 +180,47 @@ class _SuitLeDoigtState extends State<_SuitLeDoigt> {
         onPointerCancel: (_) => _debut = null,
         child: widget.child,
       );
+}
+
+/// Quand l'enfant change la tenue de l'élève montré, la scène le rhabille en direct.
+class _SuitLaTenue extends StatefulWidget {
+  const _SuitLaTenue({required this.perso, required this.controleur, required this.child});
+  final String perso;
+  final ControleurRenardeau controleur;
+  final Widget child;
+
+  @override
+  State<_SuitLaTenue> createState() => _SuitLaTenueState();
+}
+
+class _SuitLaTenueState extends State<_SuitLaTenue> {
+  late String _vue = Equipe.apparence(widget.perso);
+
+  @override
+  void initState() {
+    super.initState();
+    Equipe.tenues.addListener(_habiller);
+  }
+
+  @override
+  void didUpdateWidget(_SuitLaTenue ancien) {
+    super.didUpdateWidget(ancien);
+    if (ancien.perso != widget.perso) _vue = Equipe.apparence(widget.perso);
+  }
+
+  @override
+  void dispose() {
+    Equipe.tenues.removeListener(_habiller);
+    super.dispose();
+  }
+
+  void _habiller() {
+    final p = Equipe.de(widget.perso), vue = Equipe.apparence(widget.perso);
+    if (p is! Eleve || vue == _vue) return;
+    _vue = vue;
+    widget.controleur.habiller(p, Equipe.tenue(p));
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }

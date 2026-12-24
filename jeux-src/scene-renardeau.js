@@ -3,7 +3,7 @@
 // d'origine et les gestes ajoutés (gestes.js) en fondu sans jamais recharger le modèle.
 //
 // Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
-// .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }).
+// .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }), .habiller({ cheveux, pull, tenue, lunettes }).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
@@ -52,6 +52,7 @@ const commandes = {
   presenter: differer((geste) => pilote.presenter(geste)),
   /** Réaction à une réponse : bravo ou encouragement, une seule fois. */
   reagir: differer((juste) => pilote.reagir(juste)),
+  habiller: differer(habiller),
   /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
   regarder(x, y) { if (pilote && entreeFinie) pilote.regarder(x, y); },
   /** L'enfant touche Renardeau : sa queue remue et il répond par un geste. */
@@ -192,10 +193,36 @@ function image(dt) {
   renderer.render(scene, camera);
 }
 
+let corps = null, essai = 0;
+const matiere = (nom, faire) => corps.traverse((m) => { if (m.isMesh && m.material.name === nom) faire(m); });
+const montrerLunettes = (oui) => matiere('Lunettes', (m) => { m.visible = oui; });
+
+/** Change la tenue d'un élève sans recharger la scène : couleurs des cheveux et du pull (#rrggbb), image de la tenue, lunettes. */
+function habiller({ cheveux, pull, tenue, lunettes }) {
+  matiere('Cheveux', (m) => m.material.color.set(cheveux));
+  montrerLunettes(lunettes);
+  const moi = ++essai;
+  new THREE.TextureLoader().load(tenue, (t) => {
+    if (moi !== essai) { t.dispose(); return; } // une autre tenue a été choisie entre-temps
+    matiere('Tissu', (m) => m.material.color.set(pull));
+    matiere('Material_0', ({ material: m }) => {
+      const avant = m.map;
+      for (const k of ['flipY', 'colorSpace', 'wrapS', 'wrapT', 'magFilter', 'minFilter', 'anisotropy', 'channel']) t[k] = avant[k];
+      m.map = t;
+      m.needsUpdate = true;
+      avant.dispose();
+    });
+  });
+}
+
 async function demarrer() {
   try {
     preparerScene();
-    const gltf = await charger(`/3d/renardeau.glb${new URLSearchParams(location.search).has('perso') ? `?perso=${new URLSearchParams(location.search).get('perso')}` : ''}`);
+    const demande = new URLSearchParams(location.search), perso = demande.get('perso'), lunettes = demande.get('lunettes');
+    // un élève arrive toujours avec ses lunettes : on les montre ou on les cache sans le recharger
+    const gltf = await charger(`/3d/renardeau.glb${perso ? `?perso=${perso}${lunettes ? '&lunettes=1' : ''}` : ''}`);
+    corps = gltf.scene;
+    if (lunettes) montrerLunettes(lunettes === '1');
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
     preparerConfettis();

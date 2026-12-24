@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'eleves.dart';
 import 'progres.dart';
 
 /// Un personnage de L'école de Riko. Tous ont le même squelette, les mêmes gestes et la même bouche mobile.
@@ -55,7 +56,23 @@ abstract final class Equipe {
   /// En classe, chaque matière est présentée par son prof ; sinon, c'est toujours le guide.
   static bool profs = true;
 
-  static Personnage de(String id) => personnages.firstWhere((p) => p.id == id, orElse: () => personnages.first);
+  static Personnage de(String id) => personnages.followedBy(eleves).firstWhere((p) => p.id == id, orElse: () => personnages.first);
+
+  /// Ce que portent les élèves que l'enfant a habillés ; les autres ont leur tenue de départ.
+  static final tenues = ValueNotifier<Map<String, Tenue>>(const {});
+  static Tenue tenue(Eleve e) => tenues.value[e.id] ?? e.tenue;
+  static String _cleTenue(String id) => 'tenue_${id}_v1';
+
+  /// Un personnage et sa tenue : quand l'un des deux change, sa scène 3D est refaite.
+  static String apparence(String id) {
+    final p = de(id);
+    return p is Eleve ? '$id ${tenue(p).code}' : id;
+  }
+
+  static Future<void> porter(Progres p, Eleve e, Tenue t) async {
+    tenues.value = {...tenues.value, e.id: t};
+    await p.prefs.setString(p.cle(_cleTenue(e.id)), t.code);
+  }
 
   /// Celui qui présente une leçon de [matiere] (champ `matiere` des chapitres).
   /// [toujours] : le prof, même si l'enfant préfère son guide en classe (cartes à collectionner).
@@ -63,6 +80,8 @@ abstract final class Equipe {
 
   /// À l'ouverture et quand on change d'enfant : chacun garde son guide.
   static void lire(Progres p) {
+    final portees = {for (final e in eleves) if (p.prefs.getString(p.cle(_cleTenue(e.id))) case final code?) e.id: Tenue.lire(code, e)};
+    if (portees.length != tenues.value.length || portees.entries.any((t) => tenues.value[t.key]?.code != t.value.code)) tenues.value = portees;
     guide.value = de(p.prefs.getString(p.cle(_cle)) ?? 'riko').id;
     profs = p.prefs.getBool(p.cle(_cleProfs)) ?? true;
   }
