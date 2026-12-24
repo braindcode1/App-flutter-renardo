@@ -2,7 +2,7 @@
 import { build } from 'esbuild';
 import { readFileSync, writeFileSync } from 'node:fs';
 const ici = new URL('.', import.meta.url).pathname, sortie = {};
-for (const id of ['tour-des-bonjours', 'pont-de-la-paix', 'ecritures-du-monde', 'valise-du-voyageur']) {
+for (const id of ['tour-des-bonjours', 'pont-de-la-paix', 'ecritures-du-monde', 'valise-du-voyageur', 'calendrier-des-fetes', 'course-du-zodiaque']) {
   const r = await build({ entryPoints: [`${ici}jeux/${id}.js`], bundle: true, format: 'esm', write: false, platform: 'neutral', mainFields: ['module', 'main'], logLevel: 'error' });
   const { PHRASES } = await import(`data:text/javascript;base64,${Buffer.from(r.outputFiles[0].text).toString('base64')}`);
   const source = readFileSync(`${ici}jeux/${id}.js`, 'utf8');

@@ -16,7 +16,7 @@ scene accueil scene 223 250 '/?cadre=boite' & p1=$!
 scene lecon scene 411 823 '/?cadre=plein' & p2=$!
 wait $p1; wait $p2
 pids=
-for jeu in pizzeria-fractions; do scene $jeu $jeu 411 823 & pids="$pids $!"; done
+for jeu in course-du-zodiaque; do scene $jeu $jeu 411 823 & pids="$pids $!"; done
 scene course aventure 411 823 '/' & pids="$pids $!"
 for p in $pids; do wait "$p"; done
 cd ..
