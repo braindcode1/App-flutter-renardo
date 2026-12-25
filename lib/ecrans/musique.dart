@@ -331,37 +331,56 @@ class _SalleInstruments extends StatelessWidget {
       );
 }
 
+/// Un jeu de musique, comme dans la salle de jeux : sa couverture, son icône, son titre et sa petite phrase.
 class _TuileJeu extends StatelessWidget {
   const _TuileJeu({required this.jeu, required this.ouvert, required this.onTap});
   final Jeu jeu;
   final bool ouvert;
   final VoidCallback onTap;
   @override
-  Widget build(BuildContext context) => Semantics(
-        button: true,
-        label: ouvert ? jeu.titre : '${jeu.titre}, encore fermé',
-        child: Material(
-          color: ouvert ? jeu.couleur : Color.lerp(jeu.couleur, _nuit, .5),
-          borderRadius: BorderRadius.circular(22),
-          child: InkWell(
-            key: Key('musique-jeu-${jeu.id}'),
-            borderRadius: BorderRadius.circular(22),
-            onTap: onTap,
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 142),
-              padding: const EdgeInsets.all(12),
-              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                Stack(clipBehavior: Clip.none, children: [
-                  CircleAvatar(radius: 29, backgroundColor: Colors.white, child: Icon(jeu.icone, size: 34, color: jeu.couleur)),
-                  if (!ouvert) const Positioned(right: -7, bottom: -4, child: CircleAvatar(radius: 13, backgroundColor: _nuit, child: Icon(Icons.lock_rounded, size: 16, color: Couleurs.or))),
-                ]),
-                const SizedBox(height: 8),
-                Text(jeu.titre, textAlign: TextAlign.center, textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.15), style: _titre.copyWith(fontSize: 16.5)),
+  Widget build(BuildContext context) {
+    final echelle = MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.15);
+    return Semantics(
+      button: true,
+      label: ouvert ? jeu.titre : '${jeu.titre}, encore fermé',
+      child: Material(
+        color: _loge,
+        borderRadius: BorderRadius.circular(24),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          key: Key('musique-jeu-${jeu.id}'),
+          onTap: onTap,
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Stack(children: [
+              AspectRatio(aspectRatio: 1.12, child: Image.asset(jeu.affiche, fit: BoxFit.cover, alignment: Alignment.topCenter, cacheWidth: 512, excludeFromSemantics: true, errorBuilder: (_, _, _) => ColoredBox(color: jeu.couleur))),
+              if (!ouvert) const Positioned(right: 9, top: 9, child: CircleAvatar(radius: 17, backgroundColor: _nuit, child: Icon(Icons.lock_rounded, size: 21, color: Couleurs.or))),
+              Positioned(
+                left: 9,
+                bottom: 9,
+                child: Container(
+                  width: 58,
+                  height: 58,
+                  padding: const EdgeInsets.all(6),
+                  decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(17), border: Border.all(color: jeu.couleur, width: 3)),
+                  child: Image.asset(jeu.image, fit: BoxFit.contain, cacheWidth: 160, excludeFromSemantics: true, errorBuilder: (_, _, _) => Icon(jeu.icone, color: jeu.couleur)),
+                ),
+              ),
+            ]),
+            Container(
+              width: double.infinity,
+              constraints: const BoxConstraints(minHeight: 92),
+              padding: const EdgeInsets.fromLTRB(11, 9, 11, 11),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(jeu.titre, textScaler: echelle, style: _titre.copyWith(fontSize: 16.5)),
+                const SizedBox(height: 3),
+                Text(jeu.accroche, textScaler: echelle, style: _texte.copyWith(fontSize: 13.5, height: 1.2)),
               ]),
             ),
-          ),
+          ]),
         ),
-      );
+      ),
+    );
+  }
 }
 
 /// L'entrée de la musique, sur l'accueil : le tourne-disque de la forêt.
