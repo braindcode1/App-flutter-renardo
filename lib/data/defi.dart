@@ -1,5 +1,6 @@
 import '../jeux/catalogue.dart';
 import 'contenu.dart';
+import 'parcours_jour.dart';
 import 'progres.dart';
 
 /// « 1 jour, 1 leçon, 1 jeu » : chaque jour, une leçon à faire puis un jeu à jouer. Le tirage est gardé toute la
@@ -19,12 +20,17 @@ class Defi {
 
   static Defi duJour(Contenu c, Progres p) {
     final garde = p.defiEnregistre;
+    final parcours = ParcoursJour.proposer(c, p);
     if (garde != null) {
       final a = c.activites.where((x) => x.num == garde.$1).firstOrNull;
       final j = jeux.where((x) => x.id == garde.$2).firstOrNull;
-      if (a != null && j != null) return Defi(a, j);
+      // Respecte un défi déjà commencé avant une mise à jour ou un changement de classe.
+      if (a != null && j != null && (p.defiReussi || p.faitAujourdhui('lecon:${a.num}') || p.faitAujourdhui('jeu:${j.id}') || (a.num == parcours.lecon.num && j.id == parcours.jeu.id))) return Defi(a, j);
     }
-    final d = tirer(c, p, Progres.maintenant());
+    // Le défi historique et le nouveau parcours partagent les mêmes deux premières étapes.
+    // Les rappels et la série déjà enregistrée restent compatibles, sans deuxième récompense.
+    final d = Defi(parcours.lecon, parcours.jeu);
+    parcours.garder(p);
     p.enregistrerDefi(d.lecon.num, d.jeu.id);
     return d;
   }
