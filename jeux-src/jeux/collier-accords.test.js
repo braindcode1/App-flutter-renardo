@@ -1,2 +1,1 @@
-// Une partie complète ; le 2e et le 7e choix de perle sont d'abord faux exprès (pour entendre la règle).
-module.exports = require('./francais-scenario.cjs')('collier-accords', { erreurs: [1, 6] });
+module.exports=require('./studio-scenario-36-46.cjs').francais('collier-accords',{erreurs:[1,6],total:8,score:6,etoiles:2});

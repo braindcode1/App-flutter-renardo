@@ -3,6 +3,7 @@
 // française. Le bon ballon s'accroche à la montgolfière, qui monte d'un cran. Un mauvais ballon s'envole sans éclater,
 // Renardeau lit la bonne traduction et la phrase est rejouée. 8 phrases pour atteindre les nuages. Jamais de micro.
 import { outils, partie, prefererFaites, couper } from '../anglais.js';
+import { decorMontgolfiere } from '../decor-langues-studio.js';
 
 // activités 78, 81, 82, 83 ; groupe : des phrases qui se traduisent pareil ne sont jamais proposées ensemble
 const PHRASES = [
@@ -27,7 +28,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard } = api;
     const k = await outils(api);
-    api.foret(false);
+    decorMontgolfiere(api);
     const DEPART = 1.3; // la montgolfière flotte déjà un peu : les ballons de réponse restent au-dessus de l'herbe
     const vue = { y: DEPART };
     const cadrer = () => api.cadrer({ debout: [[0, vue.y + 2.6, 11], [0, vue.y + 2.6, 0]], couche: [[0, vue.y + 2.4, 9], [0, vue.y + 2.4, 0]] });
@@ -40,6 +41,11 @@ export default {
     const bord = k.boite(1.4, 0.12, 1.2, '#8A5A33');
     bord.position.y = 0.78;
     ballon.add(nacelle, bord);
+    // Finitions de nacelle: osier stylisé, cercles de maintien et brûleur protégé.
+    for(let i=0;i<8;i++){const latte=k.boite(.055,.68,.035,'#c49b62');latte.position.set(-.56+i*.16,.39,.566);ballon.add(latte);}
+    for(const y of [.23,.48]){const traverse=k.boite(1.25,.04,.045,'#8a5a33');traverse.position.set(0,y,.585);ballon.add(traverse);}
+    const bruleur=k.boite(.39,.20,.37,'#4e5861');bruleur.position.set(0,1.96,0);ballon.add(bruleur);
+    const altitude=k.etiquette(['0 / 8'],.72,.31,{fond:'#FFF8EC'});altitude.position.set(0,.41,.62);ballon.add(altitude);
     for (const [x, z] of [[-0.6, 0.5], [0.6, 0.5], [-0.6, -0.5], [0.6, -0.5]]) {
       const corde = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.6, 4), k.mat('#5b4630'));
       corde.position.set(x * 1.1, 1.6, z);
@@ -52,11 +58,16 @@ export default {
       cote.position.y = 3.75;
       ballon.add(cote);
     }
+    for(const y of [2.98,4.48]){
+      const r=1.45*Math.sqrt(1-((y-3.75)/(1.45*1.15))**2);
+      const ceinture=new THREE.Mesh(new THREE.TorusGeometry(r,.018,6,56),k.mat('#cb9440'));
+      ceinture.rotation.x=Math.PI/2;ceinture.position.y=y;ballon.add(ceinture);
+    }
     ballon.position.set(-0.95, DEPART + 1.4, -1.5);
     scene.add(ballon);
     // Renardeau dans la nacelle : on voit sa tête et ses épaules
     renard.groupe.scale.setScalar(0.72);
-    renard.groupe.position.set(0, 0.05, 0);
+    renard.groupe.position.set(0, 0.43, 0.03);
     renard.groupe.rotation.y = 0.25;
     ballon.add(renard.groupe);
     api.jouer('Wave_One_Hand');
@@ -89,7 +100,7 @@ export default {
       boule.position.y = 1.55;
       const fil = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.55, 4), k.mat('#ffffff'));
       fil.position.y = 0.75;
-      const texte = k.etiquette(couper(p.fr, 13), 1.7, 0.95, { fond: '#FFF8EC' });
+      const texte = k.etiquette(couper(p.fr, 15), 1.72, 1.08, { fond: '#FFF8EC' });
       texte.position.y = 0.2;
       g.add(boule, fil, texte);
       g.position.set(XS[i], vue.y - 4, 1);
@@ -109,13 +120,18 @@ export default {
       async manche(m) {
         for (const b of ballons) if (b.libre) { api.intouchable(b.g); scene.remove(b.g); }
         cible = cibles[m];
-        const autres = api.melanger(PHRASES.filter((p) => p.groupe !== cible.groupe && p.fr !== cible.fr)).slice(0, 2);
+        // Les deux leurres aussi doivent être de groupes et de traductions distincts.
+        const autres=[];
+        for(const p of api.melanger(PHRASES.filter(p=>p.groupe!==cible.groupe&&p.fr!==cible.fr))){
+          if(!autres.some(q=>q.groupe===p.groupe||q.fr===p.fr)) autres.push(p);
+          if(autres.length===2)break;
+        }
         ballons = api.melanger([cible, ...autres]).map(fabriquer);
         if (cible.image) tableau.userData.montrer(cible.image, cible.en);
         tableau.visible = !!cible.image;
         // les ballons montent lentement, puis attendent l'enfant (pas de chronomètre)
         await Promise.all(ballons.map((b, i) => api.tween(b.g.position, { y: vue.y - 0.85 + (i % 2) * 0.25 }, 2.2 + i * 0.2, 'sortie')));
-        return { consigne: cible.en, ecoute: () => k.ecouter(cible.en) };
+        return { consigne: `Écoute : ${cible.en}`, ecoute: () => k.ecouter(cible.en) };
       },
       verifier: (i) => (ballons[i].p === cible
         ? { juste: true, fini: true }
@@ -135,6 +151,7 @@ export default {
         ]);
         ballon.attach(b.g);
         attaches++;
+        altitude.userData.ecrire([`${attaches} / ${MANCHES}`]);
         api.tween(vue, { y: vue.y + CRAN }, 1.2, 'entreeSortie');
         await api.tween(ballon.position, { y: ballon.position.y + CRAN }, 1.2, 'entreeSortie');
       },

@@ -1,2 +1,1 @@
-// Une partie complète ; le 2e et le 8e coup sont d'abord ratés exprès, le 4e se joue en touchant le poisson.
-module.exports = require('./francais-scenario.cjs')('peche-syllabes', { erreurs: [1, 8], touches: [3] });
+module.exports=require('./studio-scenario-36-46.cjs').francais('peche-syllabes',{erreurs:[1,8],touches:[3],total:10,score:8,etoiles:3});
