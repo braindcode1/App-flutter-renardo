@@ -44,7 +44,8 @@ jobs:
         run: |
           npm ci
           npm run build
-          git diff --exit-code -- ../assets/jeux/jeu.bundle.js
+          git diff --exit-code -- ../assets/jeux/jeu.bundle.js ../assets/jeux/scene-aventure.bundle.js
+          node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test aventure-*.test.mjs
 
       - name: Dépendances
         run: flutter pub get
