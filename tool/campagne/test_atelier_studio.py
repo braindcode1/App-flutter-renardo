@@ -4,6 +4,7 @@ import json
 import struct
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 import atelier_studio as a
@@ -89,6 +90,22 @@ class AtelierStudio(unittest.TestCase):
         autre.write_bytes(glb(names=sorted(a.FADASSE_CLIPS)))
         with self.assertRaises(ValueError):
             a.preparer(self.data, self.w / "bad2", "20261225-r4", [f"serie:{autre}"])
+
+    def test_inventaire_archives_local(self):
+        zpath = self.w / "compagnons.zip"
+        with zipfile.ZipFile(zpath, "w") as z:
+            z.writestr("GLB/lapin.glb", glb())
+        r = a.inventaire_archives("20261225-r4", [f"compagnon:{zpath}"])
+        self.assertEqual(r["total_modeles"], 1)
+        self.assertEqual(r["total_clips"], 10)
+        self.assertFalse(r["publication"])
+        self.assertEqual(r["modeles"][0]["sha256"], a.sha(glb()))
+        self.assertEqual(r["archives"][0]["sha256"], a.sha(zpath.read_bytes()))
+        self.assertFalse(self.stage.exists())
+        with self.assertRaises(ValueError):
+            a.inventaire_archives("20261225-r4", [f"compagnon:{zpath}", f"compagnon:{zpath}"])
+        with self.assertRaises(ValueError):
+            a.inventaire_archives("20261225-r4", [f"eleve:{zpath}"])
 
     def test_glb_header(self):
         with self.assertRaises(ValueError):

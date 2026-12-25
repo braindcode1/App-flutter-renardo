@@ -116,6 +116,54 @@ def inspecter_glb(raw: bytes) -> dict:
     }
 
 
+def inventaire_archives(edition: str, inputs: list[str]) -> dict:
+    """Inventaire privé d'archives studio existantes, sans paquets doublés,
+    sans réseau ni activation. Les GLB sont lus un à un et hachés réellement.
+    Une archive livrée peut ensuite servir d'entrée à prepare.
+    """
+    if not EDITION.fullmatch(edition):
+        raise ValueError("édition invalide")
+    archives, modeles, vus = [], [], set()
+    for spec in inputs:
+        famille, sep, chemin = spec.partition(":")
+        if not sep or famille not in FAMILLES:
+            raise ValueError("source doit être famille:chemin")
+        minimum, prefixe = FAMILLES[famille]
+        source = Path(chemin)
+        if source.suffix.lower() != ".zip" or not source.is_file() or source.is_symlink():
+            raise ValueError("l'inventaire exige une archive ZIP locale existante")
+        empreinte = hashlib.sha256()
+        with source.open("rb") as f:
+            for bloc in iter(lambda: f.read(1024 * 1024), b""):
+                empreinte.update(bloc)
+        debut = len(modeles)
+        with zipfile.ZipFile(source) as z:
+            sous = [i for i in z.infolist() if i.filename.lower().endswith(".glb")]
+            for info in sorted(sous, key=lambda a: a.filename):
+                p = Path(info.filename); ident = p.stem
+                if p.is_absolute() or ".." in p.parts or not IDENT.fullmatch(ident) or "--studio-" in ident or info.file_size > MAX_GLB:
+                    raise ValueError("entrée GLB non admise")
+                nom = f"{prefixe}{ident}--studio-{edition}.glb"
+                if nom in vus:
+                    raise ValueError(f"modèle dupliqué : {nom}")
+                meta = inspecter_glb(z.read(info))  # z.read vérifie aussi le CRC de l'entrée
+                fadasse = famille == "serie" and ident == "fadasse"
+                if fadasse and set(meta["animations"]) != FADASSE_CLIPS:
+                    raise ValueError("six clips Fadasse attendus")
+                if not fadasse and (len(meta["animations"]) < minimum or (famille in ("eleve", "prof", "serie") and not meta["squelettes"])):
+                    raise ValueError(f"{nom} : clips ou squelette non conformes")
+                meta.update(nom=nom, famille=famille, archive=source.name, entree=info.filename, crc32=f"{info.CRC:08x}")
+                modeles.append(meta); vus.add(nom)
+        if len(modeles) == debut:
+            raise ValueError(f"aucun GLB trouvé : {source.name}")
+        archives.append(dict(famille=famille, nom=source.name, octets=source.stat().st_size, sha256=empreinte.hexdigest(), modeles=len(modeles)-debut))
+    if not modeles:
+        raise ValueError("au moins une archive requise")
+    return dict(edition=edition, statut="inventaire-local-non-publie", publication=False,
+                archives=archives, modeles=modeles, total_modeles=len(modeles),
+                total_clips=sum(len(x["animations"]) for x in modeles),
+                octets_glb=sum(x["octets"] for x in modeles))
+
 def preparer(data: Path, sortie: Path, edition: str, inputs: list[str]) -> dict:
     if not EDITION.fullmatch(edition):
         raise ValueError("edition doit être AAAAMMJJ-rN (p. ex. 20261225-r2)")
@@ -275,6 +323,10 @@ def main():
     p.add_argument("--sortie", type=Path, required=True)
     p.add_argument("--edition", required=True)
     p.add_argument("--source", action="append", required=True)
+    inv = subs.add_parser("inventaire")
+    inv.add_argument("--edition", required=True)
+    inv.add_argument("--source", action="append", required=True)
+    inv.add_argument("--sortie", type=Path, required=True)
     p = subs.add_parser("activer")
     p.add_argument("--dossier", type=Path, required=True)
     p.add_argument("--adresses", type=Path, required=True)
@@ -283,6 +335,12 @@ def main():
     try:
         if args.action == "prepare":
             print(json.dumps(preparer(args.data, args.sortie, args.edition, args.source), ensure_ascii=False, indent=2))
+        elif args.action == "inventaire":
+            if args.sortie.exists():
+                raise ValueError("ne pas écraser un inventaire")
+            result = inventaire_archives(args.edition, args.source)
+            ecrire(args.sortie, result)
+            print(json.dumps({k:v for k,v in result.items() if k != "modeles"}, ensure_ascii=False))
         else:
             activer(args.dossier, args.adresses, args.sortie)
             print("Catalogue local activé. Aucun déploiement effectué.")
