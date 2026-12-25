@@ -12,6 +12,7 @@ Mis à jour le 22/12/2026.
 | 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
 | 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
 | 630 à 725 | – | **faites, ne pas refaire** (24/12) | celles de l'application | montage en cours, avec les profs Laina et Barnabé (`lots-profs/monde.txt`) | `claude/cours-programme-6e` | **réservé** |
+| 726 à 750 | – | **faites, ne pas refaire** (24/12) | celles de l'application | montage avec les profs Fraisie et le chat (`lots-profs/alimentation.txt`) | `claude/renardeau-payant` | **réservé** |
 
 La leçon 34 est faite depuis le 21/12.
 
