@@ -188,6 +188,19 @@ void main() {
     expect(EtatAventure.lire(jsonEncode({'monde': 'inconnu', 'cristaux': [42, 'terre'], 'sac': relu.aventure.sac})).cristaux, {'terre'});
   });
 
+  test('la position de reprise est bornée et un message retardé ne change pas de monde', () async {
+    final p = await avec();
+    await p.avancerAventure((e) => e.monde = 'grand');
+    await p.avancerAventure((e) => e.synchroniserSac({'position': {'monde': 'grand', 'x': 1500, 'z': -300, 'cap': 1}}));
+    final position = p.aventure.sac['position'];
+    expect(position, {'monde': 'grand', 'x': 1500.0, 'z': -300.0, 'cap': 1.0});
+    await p.avancerAventure((e) => e.synchroniserSac({'position': {'monde': 'terre', 'x': 0, 'z': 0, 'cap': 0}}));
+    expect((await Progres.charger()).aventure.sac['position'], position);
+    expect(EtatAventure.trierPosition({'monde': 'grand', 'x': 2201, 'z': 0, 'cap': 0}), isNull);
+    expect(EtatAventure.trierPosition({'monde': 'grand', 'x': double.nan, 'z': 0, 'cap': 0}), isNull);
+    expect(EtatAventure.trierPosition({'monde': 'triche', 'x': 0, 'z': 0, 'cap': 0}), isNull);
+  });
+
   test('la classe est propre à chaque enfant et guide sans retirer les autres leçons', () async {
     final p = await avec();
     final cp = contenu.activites.firstWhere((a) => a.ageMin == 6);
