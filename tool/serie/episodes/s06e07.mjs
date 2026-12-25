@@ -3,7 +3,7 @@ import { decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../co
 const joie = { humeur: 'joie' }, ici = { decor: decor('terrier', .6) }, tromp = n => new URL(`../sons/${n}_s06.mp3`, import.meta.url).pathname
 const jeu = (o = {}) => objet('tablette_s06', [.35, -.35], o), tempete = (p, o = {}) => objet('tempete_s05', p, { tetu: false, borne: 60, ...o })
 const coin = (o = {}, b = {}) => ({ jeu: jeu(o), caisse: objet('caisse_s06', [1.2, -.3]), bourse: objet('bourse_s06', [1.2, -.3, .44], { n: 10, vers: -.75, ...b }) })
-const gling = (retard = 0) => ({ son: son('etoile-1'), v: .3, retard }), appuie = [{ humeur: 'jeu', est: 'appuie' }, { son: son('ui-touche'), v: .7 }]
+const gling = (retard = 0) => ({ son: son('etoile-1'), v: .3, retard }), appuie = [{ humeur: 'jeu', est: 'appuie' }, { son: son('tampon'), v: .7 }]
 export default {
   titre: 'Le bouton doré du jeu', voix: REPLIQUES + '/s06e07', musique: musique('conte'), volume: .3,
   qui: { Narrateur: '-', Lina: 'lina', 'Noé': 'noe', 'Dame Tempête': 'tempete', Bruno: 'bruno', 'Solène': 'solene' },
