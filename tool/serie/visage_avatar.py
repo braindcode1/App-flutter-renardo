@@ -4,7 +4,7 @@ from pathlib import Path
 from regard_avatar import douceur, iris_texture, tourner
 from sculpt_avatar import sculpture
 MASKS=json.loads(Path(__file__).with_name('sourcils.json').read_text())
-def visage(g,local,id,base):
+def visage(g,local,id,base,portrait_v12=False):
     ac=g['accessors'];bv=g['bufferViews'];meshes=g['meshes'];mats=g['materials'];fin=bytearray()
     def mesh(n):return next(m for m in meshes if m['name']==n)
     def pi(p):return p['attributes']['POSITION']
@@ -30,12 +30,12 @@ def visage(g,local,id,base):
         ac.append(a);return len(ac)-1
     def ajouter(m,noms):
         m.setdefault('extras',{}).setdefault('targetNames',[]).extend(noms);m.setdefault('weights',[]).extend([0]*len(noms))
-    centres,mid=douceur(g,local,id,MASKS)
+    centres,mid=douceur(g,local,id,MASKS,portrait_v12)
     tete=mesh('Tete');bouche=mesh('Bouche');yeux=mesh('Paupieres')
     bp=[ac[pi(p)] for p in bouche['primitives']]
     xmin=min(a['min'][0] for a in bp);xmax=max(a['max'][0] for a in bp);ymin=min(a['min'][1] for a in bp);ymax=max(a['max'][1] for a in bp)
     cx=(xmin+xmax)/2;cy=(ymin+ymax)/2;largeur=max(.001,(xmax-xmin)/2)
-    sculpture(g,local,cx,cy)
+    sculpture(g,local,cx,cy,portrait_v12)
     ids=set(i for x in MASKS[id] for i in x)
     for p in tete['primitives']:
         i=pi(p);n=ac[i]['count'];hair=mats[p['material']]['name']=='Cheveux'

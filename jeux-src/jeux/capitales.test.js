@@ -6,14 +6,15 @@ module.exports = async (page) => {
   for (let m = 0; m < 10; m++) {
     await page.waitForFunction((n) => window.__capitales && window.__capitales.ouvert && window.__capitales.manche === n, m, { timeout: 30000 });
     await page.waitForTimeout(350);
-    const c = await page.evaluate(() => ({ bon: window.__capitales.bon, p: window.__capitales.ecran(...window.__capitales.ou) }));
+    const c = await page.evaluate(() => ({ bon: window.__capitales.bon, p: window.__capitales.ecran(...window.__capitales.ou), villes:window.__capitales.villes, regionale:window.__capitales.regionale, decor:window.__capitales.decor }));
+    if(new Set(c.villes).size!==3||!c.villes.includes(c.regionale)||c.decor!=='passeport')throw Error('voyage/distracteurs non vérifiés');
     // l'épingle de la capitale doit être visible, dans la zone du globe (ni sous la question, ni sous les boutons)
-    if (c.p.face < 0.5 || c.p.x < 20 || c.p.x > 392 || c.p.y < 190 || c.p.y > 640) throw new Error(`voyage ${m + 1} : épingle mal placée ${JSON.stringify(c.p)}`);
+    if (c.p.face < 0.5 || c.p.x < 20 || c.p.x > page.viewportSize().width-20 || c.p.y < 130 || c.p.y > page.viewportSize().height-185) throw new Error(`voyage ${m + 1} : épingle mal placée ${JSON.stringify(c.p)}`);
     await capture(`voyage-${m + 1}`);
     if (m === 4) {
-      await page.mouse.move(206, 380);
+      const v=page.viewportSize();await page.mouse.move(v.width/2,v.height*.43);
       await page.mouse.down();
-      await page.mouse.move(120, 400, { steps: 5 });
+      await page.mouse.move(v.width*.30,v.height*.47, { steps: 5 });
       await page.mouse.up();
     }
     const i = m === 2 || m === 6 ? (c.bon + 1) % 3 : c.bon;

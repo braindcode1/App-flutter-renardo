@@ -8,7 +8,13 @@ double _s(double x) {
 }
 
 /// Relief continu de la peau : préserve la topologie, le rig et les identités.
-List<double> _forme(List<double> p, double cx, double cy) {
+List<double> _forme(
+  List<double> p,
+  double cx,
+  double cy, {
+  double joueAmp = .020,
+  double nezAmp = .036,
+}) {
   final x = p[0], y = p[1], z = p[2], dx = x - cx, tip = cy + .068;
   final front = _s((z - .16) / .14);
   final bas = _g((y - (cy - .065)) / .077) * front;
@@ -37,9 +43,9 @@ List<double> _forme(List<double> p, double cx, double cy) {
       _g((z - .044) / .043);
   final zz =
       z +
-      .020 * joue +
+      joueAmp * joue +
       .021 * bridge +
-      .036 * bout +
+      nezAmp * bout +
       .013 * aile -
       .008 * narine +
       .007 * oreille -
@@ -60,8 +66,9 @@ void sculptureAvatar(
   Map<String, dynamic> g,
   Uint8List local,
   double cx,
-  double cy,
-) {
+  double cy, {
+  bool portraitV12 = false,
+}) {
   final b = ByteData.sublistView(local);
   final ac = (g['accessors'] as List).cast<Map<String, dynamic>>();
   final bv = (g['bufferViews'] as List).cast<Map<String, dynamic>>();
@@ -72,6 +79,16 @@ void sculptureAvatar(
           .cast<Map<String, dynamic>>();
   String mat(Map<String, dynamic> p) =>
       mats[p['material'] as int]['name'] as String;
+  final lunettes =
+      prim('Tete').any((p) => mat(p) == 'Lunettes') ||
+      meshes.any((m) => (m['name'] as String? ?? '').startsWith('acc_yeux_'));
+  List<double> forme(List<double> p) => _forme(
+    p,
+    cx,
+    cy,
+    joueAmp: portraitV12 ? (lunettes ? .012 : .024) : .020,
+    nezAmp: portraitV12 ? (lunettes ? .029 : .039) : .036,
+  );
   int attr(Map<String, dynamic> p, String key) =>
       (p['attributes'] as Map)[key] as int;
   Map<String, dynamic> view(int i) => bv[ac[i]['bufferView'] as int];
@@ -115,7 +132,7 @@ void sculptureAvatar(
       final a = p.toList(), c = p.toList();
       a[k] += eps;
       c[k] -= eps;
-      final fa = _forme(a, cx, cy), fc = _forme(c, cx, cy);
+      final fa = forme(a), fc = forme(c);
       columns.add([for (var l = 0; l < 3; l++) (fa[l] - fc[l]) / (2 * eps)]);
     }
     final cof = [
@@ -170,7 +187,7 @@ void sculptureAvatar(
       ? [for (final s in sum) s / samples]
       : [120.0, 70.0, 43.0];
   for (var j = 0; j < count(i); j++) {
-    final p = get(i, j), q = _forme(p, cx, cy);
+    final p = get(i, j), q = forme(p);
     if ([
       for (var k = 0; k < 3; k++) (p[k] - q[k]).abs(),
     ].any((v) => v > 1e-5)) {
@@ -207,7 +224,7 @@ void sculptureAvatar(
   }
   bounds(i);
   List<double> levres(List<double> p) {
-    final q = _forme(p, cx, cy);
+    final q = forme(p);
     final k = math.min(1.0, (p[0] - cx).abs() / .075);
     q[1] -= .011 * k * k;
     return q;
@@ -220,19 +237,55 @@ void sculptureAvatar(
     final ts = [
       for (final t in p['targets'] as List) (t as Map)['POSITION'] as int,
     ];
-    for (var j = 0; j < count(i); j++) {
-      final a = get(i, j), aa = levres(a);
+    final n = count(i), type = mat(p);
+    final poses = [for (var j = 0; j < n; j++) levres(get(i, j))];
+    final neutre = List<double>.filled(n, 0),
+        volume = List<double>.filled(n, 0);
+    if (portraitV12 && type == 'Bouche' && n == 420) {
+      for (var j = 0; j < 140; j++) {
+        final k = j % 28, mid = (poses[k][1] + poses[112 + k][1]) / 2;
+        neutre[j] = .48 * (mid - poses[j][1]);
+      }
+    } else if (portraitV12 && type == 'Levres' && n == 280) {
+      for (var j = 0; j < n; j++) {
+        final k = j % 28,
+            row = (j % 140) ~/ 28,
+            half = j ~/ 140,
+            mid = (poses[k][1] + poses[140 + k][1]) / 2;
+        neutre[j] =
+            .48 *
+            (mid - poses[half * 140 + k][1]) *
+            const [1.0, .82, .58, .32, .10][row];
+        volume[j] =
+            const [.0010, .0016, .0019, .0008, 0.0][row] *
+            math.pow(math.sin(math.pi * k / 27), .6).toDouble();
+      }
+    }
+    for (var j = 0; j < n; j++) {
+      final a = get(i, j), aa = poses[j];
+      aa[1] += neutre[j];
+      aa[2] += volume[j];
       normal(ni, j, a);
       for (final t in ts) {
         final d = get(t, j),
             dest = levres([for (var k = 0; k < 3; k++) a[k] + d[k]]);
+        dest[2] += volume[j];
         put(t, j, [for (var k = 0; k < 3; k++) dest[k] - aa[k]]);
       }
       put(i, j, aa);
-      if (mat(p) == 'Levres') {
+      if (type == 'Levres') {
         final co = colour(ci, j);
+        var bord = 0.0;
+        if (portraitV12 && n == 280) {
+          final row = (j % 140) ~/ 28, t = j % 28 / 27;
+          bord = math.max(
+            const [.02, .04, .12, .38, .82][row],
+            math.pow((t - .5).abs() * 2, 5).toDouble() * .65,
+          );
+        }
         saveColour(ci, j, [
-          for (var k = 0; k < 3; k++) .62 * co[k] + .38 * mean[k],
+          for (var k = 0; k < 3; k++)
+            (.62 * co[k] + .38 * mean[k]) * (1 - bord) + mean[k] * bord,
         ]);
       }
     }

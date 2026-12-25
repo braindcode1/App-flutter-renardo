@@ -1,5 +1,7 @@
 // Jeu — Devine ce que je décris : bien décrire pour être compris (l'idée du « prompt »).
 // Renardeau décrit un objet en une phrase ; l'enfant touche le bon objet parmi trois.
+import { matiere, solPrairie, eclairage, anneau as anneauDecorBrut, pastille } from './decor-studio-store.js';
+
 const OBJETS = {
   papillon: { le: 'le papillon', phrase: "Je vole et j'ai de grandes ailes." },
   poisson: { le: 'le poisson', phrase: "Je nage dans l'eau." },
@@ -41,28 +43,37 @@ export default {
     const { THREE, scene, camera, renard, hud } = api;
     await api.chargerObjets(NOMS, 1.05);
     api.foret(false);
+    solPrairie(api,'#819E68');
+    eclairage(api,{ciel:'#D9E7F5',sol:'#C3CB9D',soleil:'#FFF0D6',amb:1.04,key:1.58});
+    // Salon de découverte de l'école : tapis tissé, plateforme de bois et bordures laiton.
+    const tapisMusee = new THREE.Mesh(new THREE.CircleGeometry(3.55,48),matiere(THREE,'#CAD6BB','tissu',[7,7]));
+    tapisMusee.rotation.x=-Math.PI/2;tapisMusee.position.set(0,.012,.6);tapisMusee.receiveShadow=true;scene.add(tapisMusee);
+    const bordMusee=anneauDecorBrut(THREE,3.38,.025,'#C6A15F',.025,.18);bordMusee.position.z=.6;scene.add(bordMusee);
+
     api.cadrer({ debout: [[0, 5.0, 11], [0, 2.35, 0]], couche: [[0, 3.4, 8.2], [0, 1.5, 0]] });
     // une petite estrade dessinée en code : Renardeau reste visible derrière l'objet du milieu
     const EST = 0.85;
-    const estrade = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.1, EST, 28), new THREE.MeshLambertMaterial({ color: '#1F5B45' }));
+    const estrade = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.1, EST, 28), matiere(THREE,'#355E4B','bois',[3,1]));
     estrade.position.set(0, EST / 2, -1.5);
     estrade.castShadow = estrade.receiveShadow = true;
-    const tapis = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.9, 0.04, 28), new THREE.MeshLambertMaterial({ color: '#E8731A' }));
+    const tapis = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.9, 0.04, 28), matiere(THREE,'#BD7E45','tissu',[5,5]));
     tapis.position.set(0, EST + 0.02, -1.5);
     tapis.receiveShadow = true;
     scene.add(estrade, tapis);
+    const bordEstrade=anneauDecorBrut(THREE,.96,.035,'#D6B566',EST+.018,.25);bordEstrade.position.z=-1.5;scene.add(bordEstrade);
     renard.groupe.position.set(0, EST + 0.04, -1.5);
     renard.groupe.scale.setScalar(1.15);
     api.jouer('Wave_One_Hand');
 
     // trois socles de couleur dessinés en code (charte : bleu, or, violet)
     const X = [-1.75, 0, 1.75], Z = 1.6, H = 0.5;
+    const anneauDecor=(r,e,c,y)=>anneauDecorBrut(THREE,r,e,c,y,.25);
     const socles = X.map((x, i) => {
       const g = new THREE.Group();
-      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.72, 0.8, H, 28), new THREE.MeshLambertMaterial({ color: ['#2864B7', '#F2B33D', '#7754BC'][i] }));
+      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.72, 0.8, H, 28), matiere(THREE,['#2864B7','#C99D45','#7754BC'][i],'bois',[2,1],.58));
       pied.position.y = H / 2;
       pied.castShadow = pied.receiveShadow = true;
-      const dessus = new THREE.Mesh(new THREE.CylinderGeometry(0.64, 0.64, 0.04, 28), new THREE.MeshLambertMaterial({ color: '#FFF8EC' }));
+      const dessus = new THREE.Mesh(new THREE.CylinderGeometry(0.64, 0.64, 0.04, 28), matiere(THREE,'#FFF1D8','pierre',[2,2],.72));
       dessus.position.y = H + 0.02;
       dessus.receiveShadow = true;
       // anneau qui s'allume pour montrer le bon objet
@@ -70,9 +81,15 @@ export default {
       anneau.rotation.x = Math.PI / 2;
       anneau.position.y = H + 0.03;
       anneau.visible = false;
-      g.add(pied, dessus, anneau);
+      const haut=anneauDecor(.70,.032,'#E7BF72',H);
+      const bas=anneauDecor(.79,.032,'#C8A56B',.055);
+      const chiffre=pastille(api,String(i+1),.43,.27,'#23324A','#FFF8EC');
+      chiffre.position.set(0,H*.46,.735);
+      g.add(pied,dessus,anneau,haut,bas,chiffre);
+
       g.position.set(x, 0, Z);
       scene.add(g);
+      api.touchable(g,()=>choisir(i));
       return { g, anneau };
     });
 
@@ -109,7 +126,7 @@ export default {
       const anciens = poses;
       poses = [];
       for (const o of anciens) { api.intouchable(o); api.tween(o.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.25, 'entreeSortie').then(() => scene.remove(o)); }
-      for (const s of socles) s.anneau.visible = false;
+      for (const s of socles) {s.anneau.visible=false;s.anneau.material.color.set('#2E8B57');}
       manche++;
       if (manche >= MANCHES) return finir();
       if (anciens.length) await api.attendre(0.3);
@@ -143,6 +160,7 @@ export default {
       const o = poses[bon];
       hud.temps((manche + 1) / MANCHES);
       socles[bon].anneau.visible = true;
+      if(i!==bon){socles[i].anneau.visible=true;socles[i].anneau.material.color.set('#C0392B');}
       // le bon objet saute, les deux autres se font petits
       api.tween(o.position, { y: H + 0.55 }, 0.25, 'sortie').then(() => api.tween(o.position, { y: H + 0.04 }, 0.35, 'rebond'));
       poses.forEach((p, k) => { if (k !== bon) api.tween(p.scale, { x: 0.55, y: 0.55, z: 0.55 }, 0.3, 'entreeSortie'); });
@@ -163,7 +181,7 @@ export default {
       }
     };
 
-    const bouton = () => api.boutons([{ html: '🔊', classe: 'bleu', action: () => { if (ouvert) { api.dire(phrase); api.jouer('Talk_with_Hands_Open'); } }, touche: ' ' }]);
+    const bouton = () => api.boutons([{ html: '🔊', classe: 'bleu', action: () => { if (ouvert) { api.dire(phrase); api.jouer('Talk_with_Hands_Open'); } }, touche: ' ' }, ...X.map((_,i)=>({html:String(i+1),classe:['bleu','or','violet'][i],action:()=>choisir(i),touche:String(i+1)}))]);
     bouton();
     exposer();
     // on laisse à Renardeau le temps de dire l'idée du jeu avant la première devinette

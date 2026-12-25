@@ -44,8 +44,17 @@ export default {
   id: 'frise',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#eae4d7');
+    const sol=new THREE.Mesh(new THREE.PlaneGeometry(25,25),new THREE.MeshLambertMaterial({color:'#bca47d'}));sol.rotation.x=-Math.PI/2;sol.receiveShadow=true;scene.add(sol);
+    const planches=new THREE.InstancedMesh(new THREE.BoxGeometry(15,.012,.028),new THREE.MeshLambertMaterial({color:'#967f63'}),24);
+    const pm=new THREE.Matrix4();for(let i=0;i<24;i++) planches.setMatrixAt(i,pm.makeTranslation(0,.01,-3+i*.55));scene.add(planches);
     api.cadrer({ debout: [[0, 5.75, 11.8], [0, 2.6, 0]], couche: [[0, 5.2, 12.5], [0, 2.4, 0]] });
+    // Galerie d'histoire en bois : fond sobre, niche centrale et
+    // corniche en pierre, les véritables illustrations restent visibles.
+    const mur=new THREE.Mesh(new THREE.BoxGeometry(16,10,.18),new THREE.MeshLambertMaterial({color:'#e4ddc9'}));mur.position.set(0,5,-2.8);scene.add(mur);
+    const bois=new THREE.MeshLambertMaterial({color:'#b69a72'});
+    for(const y of [.27,2.1,4.2,6.2]){const r=new THREE.Mesh(new THREE.BoxGeometry(12,.11,.24),bois);r.position.set(0,y,-2.65);scene.add(r);}
+    for(const x of [-3.65,3.65]){const p=new THREE.Mesh(new THREE.BoxGeometry(.24,6.4,.28),bois);p.position.set(x,3.2,-2.65);scene.add(p);}
     renard.groupe.position.set(1.85, 0, 0.5);
     renard.groupe.scale.setScalar(1.2);
     api.jouer('Wave_One_Hand');
@@ -138,7 +147,8 @@ export default {
       fond.position.set(x, YCASE, 0.02);
       const nom = new THREE.Mesh(new THREE.PlaneGeometry(LCASE * 0.92, LCASE * 0.92 * 0.75), ecriture(LIGNES_CASE[k], 400, 300, '#1F5B45', T_CASE, false));
       nom.position.set(x, YCASE, 0.045);
-      frise.add(fond, nom);
+      const numero=new THREE.Mesh(new THREE.PlaneGeometry(.23,.23),ecriture([String(k+1)],96,96,'#7754bc',85));numero.position.set(x,YCASE+.43,.05);
+      frise.add(fond, nom,numero);
       api.touchable(fond, () => poser(k));
       return { x, fond, nom, carte: null };
     });
@@ -173,12 +183,13 @@ export default {
     api.dire(CONSIGNE);
     api.jouer('Talk_with_Hands_Open');
 
-    let manche = -1, juste = 0, places = 0, ouvert = false, choisie = null, coup = 0;
+    let manche = -1, juste = 0, places = 0, ouvert = false, choisie = null, coup = 0, reprises=0;
+    const erreursCarte=new Set();
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     // pour le scénario de test : où toucher, quelle carte va où
     const exposer = () => {
       window.__frise = {
-        ouvert, manche, coup, choisie,
+        ouvert, manche, coup, choisie, reprises, decor:'galerie-histoire',
         cartes: cartes.map((c) => ({ periode: c.k, posee: c.posee, point: ecran(c.g.position) })),
         cases: cases.map((c, k) => ({ libre: !c.carte, point: ecran(centreCase(k, 0)) })),
       };
@@ -190,6 +201,7 @@ export default {
     /** Ranger une carte dans une case de la frise (vol en arc). */
     const ranger = async (c, k) => {
       c.posee = true;
+      cases[k].fond.material.color.set('#F6E3C2');
       cases[k].carte = c;
       api.intouchable(c.g);
       couleurCadre(c);
@@ -236,11 +248,10 @@ export default {
       const p = PERIODES[c.k];
       ouvert = false;
       choisie = null;
-      places++;
       hud.consigne(MANCHES[manche].consigne);
-      hud.temps(places / TOTAL);
       if (c.k === k) {
-        hud.score(++juste);
+        places++;hud.temps(places / TOTAL);
+        if(!erreursCarte.has(c.k)) hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 900);
         hud.question(nb(`Oui ! ${p.fait}`));
         dire(p.fait);
@@ -260,8 +271,13 @@ export default {
         api.apres(1.3, () => cases[k].fond.material.color.set('#F6E3C2'));
         api.tween(c.g.rotation, { z: 0.12 }, 0.1).then(() => api.tween(c.g.rotation, { z: -0.12 }, 0.14)).then(() => api.tween(c.g.rotation, { z: 0 }, 0.1));
         exposer();
-        api.apres(3.2, () => ranger(c, c.k));
-        api.apres(5.0, rouvrir);
+        if(!erreursCarte.has(c.k)){
+          erreursCarte.add(c.k);
+          api.apres(3.2,()=>{choisie=c.k;ouvert=true;cartes.forEach(couleurCadre);cases[c.k].fond.material.color.set('#eed58b');hud.consigne('Réessaie : touche la case dorée.');exposer();});
+        }else{
+          places++;hud.temps(places/TOTAL);
+          api.apres(3.2,()=>ranger(c,c.k));api.apres(5.0,rouvrir);
+        }
       }
     };
 
@@ -283,7 +299,7 @@ export default {
     const nouvelleManche = async () => {
       manche++;
       const m = MANCHES[manche];
-      choisie = null;
+      choisie = null;erreursCarte.clear();
       // les cartes s'envolent de la frise et reviennent en l'air, dans un nouveau désordre
       let ordre = api.melanger([0, 1, 2, 3, 4]);
       if (ordre.every((v, i) => v === i)) ordre = [2, 4, 0, 3, 1];

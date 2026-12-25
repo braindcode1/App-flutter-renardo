@@ -109,7 +109,7 @@ def croissance(g,etape):
         if facteur is not None:node['scale']=[x*facteur for x in node.get('scale',[1,1,1])]
     for scene in g['scenes']:
         roots=scene['nodes'];scene['nodes']=[len(g['nodes'])];g['nodes'].append({'name':'CroissanceRiko','scale':[taille]*3,'children':roots,'extras':{'etape':etape,'tailleRelative':taille}})
-def exporter(id, portes=None, desktop=False, etape=0):
+def exporter(id, portes=None, desktop=False, etape=0, portrait_v12=False):
     portes=portes or {};ch,pu,lu=ELEVES[id]; f=(D/(id+'.bin')).read_bytes();n=struct.unpack_from('<I',f,12)[0];g=json.loads(f[20:20+n]);b=bytearray(f[28+n:]);finition(g,b)
     for m in g['materials']:
         if m['name']=='Cheveux':m['pbrMetallicRoughness']['baseColorFactor']=lineaire(ch)
@@ -127,7 +127,7 @@ def exporter(id, portes=None, desktop=False, etape=0):
     local=bytearray(b); b.extend((D/f'pull-{pu}.bin').read_bytes());b.extend((D/'commun.bin').read_bytes())
     found=pack(g,b,'accessoires.bin',portes)|pack(g,b,'accessoires-plus.bin',portes)
     if found!=set(portes):raise ValueError(f'Accessoires inconnus : {set(portes)-found}')
-    b.extend(visage(g,local,id,len(b)));b[:len(local)]=local
+    b.extend(visage(g,local,id,len(b),portrait_v12));b[:len(local)]=local
     if desktop:deswebp(g,b);gestes(g,b);g['asset']={'version':'2.0','generator':"L'école de Riko"}
     poids(g,b)
     croissance(g,etape)
@@ -135,7 +135,7 @@ def exporter(id, portes=None, desktop=False, etape=0):
     j=json.dumps(g,separators=(',',':'),ensure_ascii=False).encode();j+=b' '*(-len(j)%4)
     return struct.pack('<III',0x46546C67,2,28+len(j)+len(b))+struct.pack('<II',len(j),0x4E4F534A)+j+struct.pack('<II',len(b),0x4E4942)+b
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('sortie',type=Path);p.add_argument('eleves',nargs='*',choices=None);p.add_argument('--porte',default='');p.add_argument('--desktop',action='store_true');p.add_argument('--etape',type=int,choices=range(6),default=0); a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('sortie',type=Path);p.add_argument('eleves',nargs='*',choices=None);p.add_argument('--porte',default='');p.add_argument('--desktop',action='store_true');p.add_argument('--portrait-v12',action='store_true',help='Passe visage expérimentale sans changement de topologie');p.add_argument('--etape',type=int,choices=range(6),default=0); a=p.parse_args()
     portes={z:(ref,int(c)) for z,ref,c in (e.split(':') for e in a.porte.split(',') if e)}
     a.sortie.mkdir(parents=True,exist_ok=True)
-    for id in a.eleves or ELEVES: (a.sortie/(id+'.glb')).write_bytes(exporter(id,portes,a.desktop,a.etape))
+    for id in a.eleves or ELEVES: (a.sortie/(id+'.glb')).write_bytes(exporter(id,portes,a.desktop,a.etape,a.portrait_v12))

@@ -14,7 +14,8 @@ module.exports = async (page) => {
     await page.mouse.move(bx, by);
     await page.mouse.up();
   };
-  const HAUT = 175, BAS = 700; // la zone où volent les fruits, sous la consigne
+  const hauteur=page.viewportSize().height;
+  const HAUT=Math.min(175,Math.round(hauteur*.25)),BAS=Math.min(700,Math.round(hauteur*.81)); // la zone où volent les fruits, sous la consigne
   let appuis = 0, appuiReussi = false;
   const debut = Date.now();
   for (let i = 0; Date.now() - debut < 110000; i++) {

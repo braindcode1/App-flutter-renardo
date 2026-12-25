@@ -41,5 +41,6 @@ module.exports = async (page) => {
   }
   await page.waitForFunction(() => window.__caravelle().fini, null, { timeout: 30000 });
   const e = await etat();
+  if(e.sillage!==12 || !e.capActuel) throw Error('sillage et cap lisible');
   if (e.score !== 5 || e.erreurs !== 1) throw new Error(`score ${e.score}, erreurs ${e.erreurs} (attendu : 5 et 1)`);
 };

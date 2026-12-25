@@ -5,6 +5,8 @@
 // ce qui coule va au fond. Chaque résultat est expliqué. Pas de chrono, pas de vies.
 // Bille, pomme et crayon sont des objets officiels. Bois, clé, caillou, pièce, bouchon, glaçon et plume sont dessinés
 // en code avec des formes simples. Le bassin et la table sont aussi dessinés en code.
+import { bancSciences, materiauGrain, eauOndulee } from '../decor-sciences-studio.js';
+import { enseigne } from '../decor-studio.js';
 const MANCHES = 8;
 const IDEE = "Dans l'eau, certains objets flottent et d'autres coulent. Ce qui compte, c'est s'ils sont légers ou lourds pour leur taille.";
 
@@ -12,7 +14,7 @@ export default {
   id: 'flotte-coule',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    bancSciences(api,{titre:'LABORATOIRE — FLOTTABILITÉ',accent:'#3c7286',theme:'eau'});
     api.cadrer({ debout: [[-0.1, 3.2, 9], [-0.1, 2.3, 0]], couche: [[0, 2.8, 8], [0, 1.9, 0]] });
 
     await api.chargerObjets(['bille'], 0.3);
@@ -27,21 +29,21 @@ export default {
     const lam = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
     const boite = (l, h, p, mat) => new THREE.Mesh(new THREE.BoxGeometry(l, h, p), mat);
 
-    const table = boite(W + 0.5, B, D + 0.5, lam('#D9CDB8'));
+    const table = boite(W + 0.5, B, D + 0.5, materiauGrain(THREE,'#c7af8d','#866746','bois',2,1));
     table.position.set(TX, B / 2, 0);
     table.castShadow = table.receiveShadow = true;
     scene.add(table);
     const fond = boite(W + 0.1, 0.06, D + 0.1, lam('#2864B7'));
     fond.position.set(TX, B + 0.03, 0);
     scene.add(fond);
-    const sable = boite(W - 0.08, 0.04, D - 0.08, lam('#F1D9A7'));
+    const sable = boite(W - 0.08, 0.04, D - 0.08, materiauGrain(THREE,'#e3ca9b','#ac9466'));
     sable.position.set(TX, B + 0.08, 0);
     sable.receiveShadow = true;
     scene.add(sable);
     const dos = boite(W, H, 0.03, lam('#DFF2FF', { transparent: true, opacity: 0.35 }));
     dos.position.set(TX, B + H / 2, -D / 2);
     scene.add(dos);
-    const cadre = lam('#2864B7');
+    const cadre = new THREE.MeshStandardMaterial({color:'#557b96',metalness:.45,roughness:.38});
     for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
       const montant = boite(0.07, H, 0.07, cadre);
       montant.position.set(TX + sx * W / 2, B + H / 2, sz * D / 2);
@@ -63,19 +65,22 @@ export default {
     eau.position.set(TX, (WL + B + 0.06) / 2, 0);
     eau.renderOrder = 2;
     scene.add(eau);
+    const rides=eauOndulee(THREE,'#82c4e6');
     const surface = new THREE.Mesh(new THREE.PlaneGeometry(W - 0.06, D - 0.06),
-      new THREE.MeshBasicMaterial({ color: '#BFE6FF', transparent: true, opacity: 0.35, depthWrite: false }));
+      new THREE.MeshBasicMaterial({ map:rides, color:'#ffffff',transparent:true,opacity:.37,depthWrite:false }));
     surface.rotation.x = -Math.PI / 2;
     surface.position.set(TX, WL + 0.005, 0);
     surface.renderOrder = 3;
     scene.add(surface);
+    enseigne(THREE,scene,'SURFACE',TX+W/2+.42,WL-.10,.78,.85,.25,'#366584');
+    enseigne(THREE,scene,'FOND',TX+W/2+.42,SOL+.08,.78,.85,.25,'#907653');
 
     // ---------- les objets à lâcher
     const aretes = (m, c) => new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry), new THREE.LineBasicMaterial({ color: c }));
     const fab = {
       bois() {
         const g = new THREE.Group();
-        const m = boite(0.62, 0.18, 0.3, lam('#B07A43'));
+        const m = boite(0.62, 0.18, 0.3, materiauGrain(THREE,'#af7840','#77502e','bois'));
         g.add(m, aretes(m, '#6B4423'));
         return g;
       },
@@ -237,7 +242,7 @@ export default {
       hud.question(question());
       api.dire(question());
       api.jouer('Talk_with_Hands_Open');
-      api.apres(0.5, () => { ouvert = true; exposer(); });
+      api.apres(0.5, () => { ouvert = true; verrouiller(false); exposer(); });
     };
 
     const reveler = (juste, it) => {
@@ -245,6 +250,7 @@ export default {
       const verbe = o.flotte ? 'flotte' : 'coule';
       hud.temps((manche + 1) / MANCHES);
       hud.question(o.fait);
+      hud.consigne(`Surface : ${nF} · Fond : ${nC}`);
       if (juste) {
         hud.score(++bons);
         hud.bandeau('Bien prédit !', '#2E8B57', 1100);
@@ -263,6 +269,7 @@ export default {
     const predire = (ditFlotte) => {
       if (!ouvert || !courant) return;
       ouvert = false;
+      verrouiller(true);
       exposer();
       const it = courant;
       const { obj: o, g, r } = it;
@@ -287,11 +294,12 @@ export default {
       }).then(() => reveler(ditFlotte === o.flotte, it));
     };
 
-    api.boutons([
+    const boutons=api.boutons([
       { html: '⬆️ Ça flotte', classe: 'bleu texte', action: () => predire(true), touche: 'ArrowUp' },
       { html: '⬇️ Ça coule', classe: 'violet texte', action: () => predire(false), touche: 'ArrowDown' },
     ]);
 
+    const verrouiller=oui=>boutons.forEach(b=>b.disabled=oui);verrouiller(true);
     hud.consigne('Prédis : ça flotte ou ça coule ?');
     hud.question(IDEE);
     hud.temps(0);
@@ -300,7 +308,7 @@ export default {
     api.apres(6, nouvelle);
 
     return (dt) => {
-      temps += dt;
+      temps += dt;rides.offset.x+=dt*.035;
       // l'objet attend au-dessus du bassin en tournant doucement
       if (courant && ouvert) {
         courant.g.rotation.y += dt * 0.9;

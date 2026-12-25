@@ -10,7 +10,12 @@ typedef RegardAvatar = ({List<OrbiteAvatar> orbites, double milieu});
 
 /// Même opération dans tool/serie/regard_avatar.py. Les yeux, paupières et
 /// orbites sont traités ensemble : pas d'agrandissement d'un globe isolé.
-RegardAvatar adoucirRegard(Map<String, dynamic> g, Uint8List local, String id) {
+RegardAvatar adoucirRegard(
+  Map<String, dynamic> g,
+  Uint8List local,
+  String id, {
+  bool portraitV12 = false,
+}) {
   final b = ByteData.sublistView(local),
       ac = (g['accessors'] as List).cast<Map<String, dynamic>>(),
       bv = (g['bufferViews'] as List).cast<Map<String, dynamic>>();
@@ -75,7 +80,38 @@ RegardAvatar adoucirRegard(Map<String, dynamic> g, Uint8List local, String id) {
       rayon: [(z[0] - a[0]) / 2, (z[1] - a[1]) / 2, z[2] - a[2] - .006],
     ));
   }
-  const facteurs = [.91, .80, .96];
+  final facteurs = portraitV12 ? const [.94, .76, .96] : const [.91, .80, .96];
+  void normalAffine(Map<String, dynamic> p, int j, double w) {
+    if (!portraitV12) return;
+    final i = p['attributes']['NORMAL'] as int;
+    if (ac[i]['componentType'] != 5120) return;
+    final o =
+        off(i) +
+        (bv[ac[i]['bufferView'] as int]['byteStride'] as int? ?? 4) * j;
+    final n = [
+      for (var k = 0; k < 3; k++)
+        b.getInt8(o + k) / 127 / (1 + w * (facteurs[k] - 1)),
+    ];
+    final l = math.sqrt(n.fold<double>(0, (a, v) => a + v * v));
+    if (l > 1e-8)
+      for (var k = 0; k < 3; k++) {
+        b.setInt8(o + k, (n[k] / l * 127).clamp(-127, 127).round());
+      }
+  }
+
+  int colourOffset(Map<String, dynamic> p, int j) {
+    final i = p['attributes']['COLOR_0'] as int;
+    return off(i) +
+        (bv[ac[i]['bufferView'] as int]['byteStride'] as int? ?? 4) * j;
+  }
+
+  List<int> colour(Map<String, dynamic> p, int j) {
+    final o = colourOffset(p, j);
+    return [for (var k = 0; k < 3; k++) b.getUint8(o + k)];
+  }
+
+  final teintOrbites = [List<double>.filled(3, 0), List<double>.filled(3, 0)];
+  final echantillons = [0, 0];
   List<double> affine(List<double> p, List<double> c, [double w = 1]) => [
     for (var k = 0; k < 3; k++)
       c[k] + (p[k] - c[k]) * (1 + w * (facteurs[k] - 1)),
@@ -94,15 +130,54 @@ RegardAvatar adoucirRegard(Map<String, dynamic> g, Uint8List local, String id) {
         doux((2.1 - rad) / .9) *
         doux((p[2] - (c[2] - .045)) / .045) *
         doux(((p[0] - mid).abs() - .013) / .028);
-    if (w > 0) put(ip, j, affine(p, c, w));
+    if (portraitV12 && rad > 1.12 && rad < 1.65 && p[2] > c[2] - .015) {
+      final s = p[0] > mid ? 1 : 0, co = colour(peau, j);
+      for (var k = 0; k < 3; k++) {
+        teintOrbites[s][k] += co[k];
+      }
+      echantillons[s]++;
+    }
+    if (w > 0) {
+      normalAffine(peau, j, w);
+      put(ip, j, affine(p, c, w));
+    }
   }
   maj(ip);
+  if (portraitV12)
+    for (var s = 0; s < 2; s++) {
+      if (echantillons[s] > 0)
+        for (var k = 0; k < 3; k++) {
+          teintOrbites[s][k] /= echantillons[s];
+        }
+    }
   for (final p in [oeil, ...prim(yeux)]) {
     final i = pi(p),
         type = mats[p['material'] as int]['name'],
         orig =
             ((p['targets'] as List?)?.firstOrNull as Map?)?['POSITION'] as int?;
     final ref = <(bool, bool), List<double>>{};
+    final peauPaupiere = <int>{};
+    if (portraitV12 && type == 'Paupiere') {
+      // Runs of the original 22x9 upper-lid grid or 22x8 lower rim. Keep
+      // eyelash and tear-duct colors untouched, without altering indices.
+      var start = 0;
+      while (start < count(i)) {
+        final co = colour(p, start);
+        var end = start + 1;
+        while (end < count(i) &&
+            List.generate(
+              3,
+              (k) => colour(p, end)[k] == co[k],
+            ).every((x) => x)) {
+          end++;
+        }
+        if (end - start == 198 || end - start == 176)
+          for (var j = start; j < end; j++) {
+            peauPaupiere.add(j);
+          }
+        start = end;
+      }
+    }
     if (type == 'Reflet') {
       for (final s in [false, true]) {
         for (final haut in [false, true]) {
@@ -164,7 +239,32 @@ RegardAvatar adoucirRegard(Map<String, dynamic> g, Uint8List local, String id) {
         }
         put(orig, j, [for (var k = 0; k < 3; k++) p1[k] - p0[k]]);
       }
+      normalAffine(p, j, 1);
+      if (peauPaupiere.contains(j)) {
+        final s = a[0] > mid ? 1 : 0;
+        if (echantillons[s] > 0) {
+          final co = colour(p, j), o = colourOffset(p, j);
+          for (var k = 0; k < 3; k++) {
+            b.setUint8(
+              o + k,
+              (.78 * co[k] + .22 * teintOrbites[s][k]).clamp(0, 255).round(),
+            );
+          }
+        }
+      }
       put(i, j, p0);
+    }
+    if (portraitV12 && type == 'Oeil') {
+      // Compensate vertical globe compression in UV space so the iris
+      // retains a near-circular silhouette; no texture or vertex rebuilt.
+      final u = p['attributes']['TEXCOORD_0'] as int;
+      if (ac[u]['componentType'] == 5126) {
+        final st = bv[ac[u]['bufferView'] as int]['byteStride'] as int? ?? 8;
+        for (var j = 0; j < count(u); j++) {
+          final o = off(u) + st * j + 4, v = b.getFloat32(o, Endian.little);
+          b.setFloat32(o, .5 + .90 * (v - .5), Endian.little);
+        }
+      }
     }
     maj(i);
     if (orig != null) maj(orig);
@@ -176,7 +276,7 @@ RegardAvatar adoucirRegard(Map<String, dynamic> g, Uint8List local, String id) {
   for (final groupe in sourcilsIndices[id] ?? const <List<int>>[]) {
     for (final j in groupe) {
       final a = get(ih, j);
-      a[1] -= .013;
+      a[1] -= portraitV12 ? .017 : .013;
       put(ih, j, a);
     }
   }

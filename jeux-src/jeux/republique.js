@@ -39,6 +39,26 @@ export default {
     api.foret(false);
     api.cadrer({ debout: [[0, 4.6, 13.2], [0, 4.4, 0]], couche: [[0, 4.2, 15], [0, 3.6, 0]] });
 
+    // Parvis civique en pierre claire, drapeaux et arcades à l'arrière.
+    const dalleTex=document.createElement('canvas');dalleTex.width=dalleTex.height=128;
+    const dc=dalleTex.getContext('2d');dc.fillStyle='#b8c5c8';dc.fillRect(0,0,128,128);
+    dc.strokeStyle='#8fa3a9';dc.lineWidth=2;dc.strokeRect(0,0,128,128);dc.beginPath();dc.moveTo(64,0);dc.lineTo(64,128);dc.moveTo(0,64);dc.lineTo(128,64);dc.stroke();
+    const texture=new THREE.CanvasTexture(dalleTex);texture.colorSpace=THREE.SRGBColorSpace;texture.wrapS=texture.wrapT=THREE.RepeatWrapping;texture.repeat.set(7,7);
+    const sol=new THREE.Mesh(new THREE.PlaneGeometry(17,17),new THREE.MeshLambertMaterial({map:texture}));sol.rotation.x=-Math.PI/2;sol.position.y=.02;sol.receiveShadow=true;scene.add(sol);
+    const pierre=new THREE.MeshLambertMaterial({color:'#eee3cf'}), corniche=new THREE.MeshLambertMaterial({color:'#cbc5b7'});
+    const mur=new THREE.Mesh(new THREE.BoxGeometry(15,8.4,.28),pierre);mur.position.set(0,4.2,-4.8);scene.add(mur);
+    for(const x of [-5.5,-3.4,0,3.4,5.5]){
+      const col=new THREE.Mesh(new THREE.CylinderGeometry(.18,.24,7.8,12),corniche);col.position.set(x,3.9,-4.52);scene.add(col);
+    }
+    const toit=new THREE.Mesh(new THREE.BoxGeometry(15,.4,.6),corniche);toit.position.set(0,8,-4.6);scene.add(toit);
+    for(const x of [-3.35,3.35]){
+      const mat=new THREE.MeshLambertMaterial({color:'#b8a482'});
+      const matPole=new THREE.Mesh(new THREE.CylinderGeometry(.045,.065,4,8),mat);matPole.position.set(x,2,-3.55);scene.add(matPole);
+      for(const [j,c] of ['#2864b7','#fff8ec','#c0392b'].entries()){
+        const bande=new THREE.Mesh(new THREE.PlaneGeometry(.33,.63),new THREE.MeshLambertMaterial({color:c,side:THREE.DoubleSide}));
+        bande.position.set(x+.17+.33*j,3.62,-3.52);scene.add(bande);
+      }
+    }
     // police du moteur pour les étiquettes, si elle est disponible (sinon police du téléphone)
     await Promise.race([
       document.fonts && document.fonts.load ? document.fonts.load('800 64px Baloo2').catch(() => {}) : Promise.resolve(),
@@ -144,11 +164,11 @@ export default {
     choisies.push(...pioche.filter((q) => !choisies.includes(q)).slice(0, MANCHES - choisies.length));
     const tirage = api.melanger(choisies);
 
-    let manche = -1, juste = 0, ouvert = false, bon = -1;
+    let manche = -1, juste = 0, ouvert = false, bon = -1, tentatives=0, reprises=0;
     const exposer = () => {
       // pour le scénario de test : où toucher, et quel est le bon panneau
       window.__republique = {
-        ouvert, bon, manche,
+        ouvert, bon, manche, tentatives, reprises, decor:'parvis-civique',
         points: panneaux.map((p) => {
           const v = p.centre.clone().project(camera);
           return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
@@ -157,7 +177,7 @@ export default {
     };
 
     const finir = () => {
-      hud.question(null);
+      api.boutons([]);hud.question(null);
       hud.consigne('');
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
       const s = juste > 1 ? 's' : '';
@@ -166,7 +186,7 @@ export default {
 
     const nouvelle = () => {
       for (const p of panneaux) p.matCadre.color.set(p.lieu.couleur);
-      manche++;
+      manche++;tentatives=0;
       if (manche >= MANCHES) return finir();
       const q = tirage[manche];
       bon = panneaux.findIndex((p) => p.lieu.id === q.r);
@@ -175,13 +195,14 @@ export default {
       api.dire(q.q);
       api.jouer('Talk_with_Hands_Open');
       ouvert = true;
-      exposer();
+      boutons();exposer();
     };
 
+    const boutons=()=>api.boutons(panneaux.map((p,i)=>({html:'<span style="font-size:clamp(12px,3.5vw,17px)">'+({'mairie':'Mairie','assemblee':'Assemblée','senat':'Sénat','elysee':'Élysée'}[p.lieu.id])+'</span>',classe:'texte '+['bleu','','violet','vert'][i],action:()=>choisir(i),touche:String(i+1)})));
     const choisir = (i) => {
       if (!ouvert) return;
-      ouvert = false;
-      exposer();
+      ouvert = false;tentatives++;
+      api.boutons([]);exposer();
       const q = tirage[manche];
       const p = panneaux[bon];
       hud.temps((manche + 1) / MANCHES);
@@ -189,9 +210,9 @@ export default {
       p.matCadre.color.set('#2E8B57');
       api.tween(p.g.position, { y: p.y0 + 0.3 }, 0.22, 'sortie').then(() => api.tween(p.g.position, { y: p.y0 }, 0.35, 'rebond'));
       if (i === bon) {
-        hud.score(++juste);
+        if(tentatives===1) hud.score(++juste);else reprises++;
         api.etinceler(p.centre.clone().setZ(p.centre.z + 0.4));
-        hud.bandeau('Bravo !', '#2E8B57', 1000);
+        hud.bandeau(tentatives===1?'Bravo !':'Bien retrouvé !', '#2E8B57', 1000);
         hud.question(q.fait);
         api.dire(`Bravo ! ${q.fait}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Talk_with_Right_Hand_Open' });
@@ -206,7 +227,9 @@ export default {
         hud.question(complet.length <= 105 ? complet : q.fait); // le cartouche ne doit pas descendre sur les panneaux
         api.dire(`Pas tout à fait. C'était ${p.lieu.cetait}. ${q.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(7, nouvelle);
+        if(tentatives===1){
+          api.apres(5,()=>{hud.question(q.q);hud.consigne('Réessaie le bon lieu, sans perdre de point.');ouvert=true;boutons();exposer();});
+        }else api.apres(5,nouvelle);
       }
     };
 

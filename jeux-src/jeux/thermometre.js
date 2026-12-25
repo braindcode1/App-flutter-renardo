@@ -4,6 +4,8 @@
 // Renardeau annonce une situation (« Il neige : −5 °C »). L'enfant fait monter ou descendre le liquide rouge
 // avec les flèches, puis il valide. Une erreur est toujours expliquée, et Renardeau règle le bon niveau.
 // Il n'y a ni chrono, ni vies. La partie compte 8 manches.
+import { materiauGrain } from '../decor-sciences-studio.js';
+import { enseigne } from '../decor-studio.js';
 const SITUATIONS = [
   { t: 20, icone: 'soleil', texte: '🏫 Dans la classe : 20 °C', voix: 'Dans la classe, il fait 20 degrés.', fait: 'À 20 degrés, on est bien pour travailler.' },
   { t: 0, icone: 'flocon', texte: '🧊 Les flaques gèlent : 0 °C', voix: "Les flaques d'eau gèlent : il fait zéro degré.", fait: "À 0 degré, l'eau gèle et devient de la glace." },
@@ -28,7 +30,13 @@ export default {
   id: 'thermometre',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    // Station météo ouverte : auvent et terrasse, ciel qui change selon le thermomètre.
+    const terrasse=new THREE.Mesh(new THREE.PlaneGeometry(24,24),materiauGrain(THREE,'#b4b1a2','#757d71','grain',12,12));terrasse.rotation.x=-Math.PI/2;terrasse.receiveShadow=true;scene.add(terrasse);
+    const matPoteau=materiauGrain(THREE,'#c7ab80','#907352','bois');
+    for(const x of [-3.6,3.6]){const p=new THREE.Mesh(new THREE.BoxGeometry(.16,5.7,.16),matPoteau);p.position.set(x,2.85,-3.6);scene.add(p);}
+    const auvent=new THREE.Mesh(new THREE.BoxGeometry(7.7,.19,1.12),matPoteau);auvent.position.set(0,5.7,-3.6);scene.add(auvent);
+    enseigne(THREE,scene,'STATION MÉTÉO',0,5.4,-3.0,2.7,.48,'#396477');
+    for(let i=0;i<5;i++){const m=new THREE.Mesh(new THREE.IcosahedronGeometry(1,1),new THREE.MeshStandardMaterial({color:['#91a793','#789984','#b0c1a8'][i%3],roughness:1}));m.scale.set(1.7,1.3,1);m.position.set(-5.4+i*2.7,1.05,-6);scene.add(m);}
     api.cadrer({ debout: [[0.2, 3.4, 11.5], [0.2, 3.1, 0]], couche: [[0.2, 3.2, 9], [0.2, 3.0, 0]] });
 
     // ---------- le thermomètre (formes simples)
@@ -38,9 +46,9 @@ export default {
     const yDe = (v) => Y0 + (v - MIN) * K;
     const lam = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
 
-    const cadre = new THREE.Mesh(new THREE.BoxGeometry(1.95, 5.85, 0.1), lam('#1F5B45'));
+    const cadre = new THREE.Mesh(new THREE.BoxGeometry(1.95, 5.85, 0.1), materiauGrain(THREE,'#35624f','#214134','bois'));
     cadre.position.set(1.1, 3.0, -0.2);
-    const planche = new THREE.Mesh(new THREE.BoxGeometry(1.8, 5.7, 0.12), lam('#FFF8EC'));
+    const planche = new THREE.Mesh(new THREE.BoxGeometry(1.8, 5.7, 0.12), new THREE.MeshStandardMaterial({color:'#fff8e9',roughness:.7,metalness:.02}));
     planche.position.set(1.1, 3.0, -0.15);
     const pied = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.16, 0.7), lam('#1F5B45'));
     pied.position.set(1.1, 0.08, -0.15);
@@ -61,6 +69,7 @@ export default {
     const liquide = new THREE.Mesh(geoLiquide, rouge);
     liquide.position.set(TX, YB, 0);
     scene.add(liquide, reservoir, tube, bout, boule);
+    const reflet=new THREE.Mesh(new THREE.CylinderGeometry(.016,.016,4.4,8),new THREE.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:.75}));reflet.position.set(TX-.072,3.15,.10);scene.add(reflet);
 
     // graduations : un trait tous les 5 degrés, un nombre à chaque trait
     const etiquette = (texte, couleur, taillePx) => {
@@ -177,6 +186,8 @@ export default {
       if (v > MAX) { hud.bandeau('Tout en haut !', '#2864B7', 800); return; }
       if (v < MIN) { hud.bandeau('Tout en bas !', '#2864B7', 800); return; }
       valeur = v;
+      hud.consigne(`Valeur lue : ${fmt(valeur)} — valide quand c’est juste`);
+      montrerLecture(valeur,'#2864B7');
       exposer();
     };
 
@@ -206,12 +217,12 @@ export default {
       hud.question(s.texte);
       api.dire(`${s.voix} Règle le liquide sur ${parole(s.t)}.`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.apres(0.5, () => { ouvert = true; exposer(); });
+      api.apres(0.5, () => { ouvert = true; verrouiller(false); exposer(); });
     };
 
     const valider = () => {
       if (!ouvert) return;
-      ouvert = false;
+      ouvert = false;verrouiller(true);
       exposer();
       const s = tirage[manche];
       hud.temps((manche + 1) / MANCHES);
@@ -246,12 +257,13 @@ export default {
     api.touchable(renard.groupe, () => {
       if (ouvert) { const s = tirage[manche]; api.dire(`${s.voix} Règle le liquide sur ${parole(s.t)}.`); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
     });
-    api.boutons([
+    const controles=api.boutons([
       { html: '▼', classe: 'bleu', action: () => bouger(-1), touche: 'ArrowDown' },
       { html: '✔', classe: 'vert', action: valider, touche: 'Enter' },
       { html: '▲', classe: 'rouge', action: () => bouger(1), touche: 'ArrowUp' },
     ]);
 
+    const verrouiller=oui=>controles.forEach(b=>b.disabled=oui);verrouiller(true);
     hud.score(0);
     hud.temps(0);
     hud.consigne('▲ monte, ▼ descend, ✔ quand c\'est juste.');

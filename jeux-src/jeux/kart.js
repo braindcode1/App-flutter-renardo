@@ -63,6 +63,23 @@ export default {
     const NBALISE = 32, support = new THREE.InstancedMesh(new THREE.BoxGeometry(.14,.72,.14), new THREE.MeshLambertMaterial({color:'#fff8ec'}), NBALISE);
     const reflecteur = new THREE.InstancedMesh(new THREE.BoxGeometry(.19,.24,.18), new THREE.MeshLambertMaterial({color:'#e8731a'}),NBALISE);
     support.frustumCulled=reflecteur.frustumCulled=false;scene.add(support,reflecteur);const matrice=new THREE.Matrix4();
+    // Panneaux directionnels avant chaque virage : la flèche suit le vrai tracé,
+    // les petites haies délimitent la prairie sans cacher les étoiles.
+    const textureFleche=toile(THREE,128,96,(g,w,h)=>{
+      g.fillStyle='#fff8dc';g.fillRect(0,0,w,h);g.lineWidth=7;g.strokeStyle='#e8731a';g.strokeRect(4,4,w-8,h-8);
+      g.fillStyle='#23324a';g.beginPath();g.moveTo(20,40);g.lineTo(72,40);g.lineTo(72,22);g.lineTo(110,48);g.lineTo(72,74);g.lineTo(72,56);g.lineTo(20,56);g.closePath();g.fill();
+    });
+    const panneauMat=new THREE.MeshBasicMaterial({map:textureFleche,side:THREE.DoubleSide});
+    const poteauMat=new THREE.MeshLambertMaterial({color:'#3c5a5a'});
+    const panneaux=Array.from({length:6},()=>{
+      const g=new THREE.Group(), p=new THREE.Mesh(new THREE.CylinderGeometry(.055,.075,1.15,8),poteauMat);
+      p.position.y=.575;
+      const fl=new THREE.Mesh(new THREE.PlaneGeometry(.83,.62),panneauMat);fl.position.y=1.28;
+      g.add(p,fl);scene.add(g);return {g,fl};
+    });
+    const haies=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1,1),new THREE.MeshLambertMaterial({color:'#477e51'}),48);
+    haies.frustumCulled=false;scene.add(haies);
+    const transformHaie=new THREE.Object3D();
     // pointillés du milieu
     const traits = [];
     for (let i = 0; i < 18; i++) {
@@ -220,14 +237,14 @@ export default {
     // ---------- état de la course
     const V_ROUTE = 11, V_HERBE = 6.5, V_TURBO = 14;
     let d = 0, x = 0.9, v = 0, vx = 0, turbo = 0, toupie = 0, protege = 0, score = 0, tour = 1, herbe = false, tEtincelle = 0, cap = 0, temps = 0, conseil = 0;
-    let camX = x, visX = 0;
+    let camX = x, visX = 0, sansCommande = 0;
     const RANGS = ['1er', '2e', '3e', '4e'];
     const place = () => 1 + rivaux.filter((r) => r.d > d).length;
     const CONSIGNE = 'Reste sur la route ! Attrape les étoiles.';
     hud.consigne(CONSIGNE);
     hud.temps(1);
     api.dire("Dans cette course, les autres karts sont pilotés par l'ordinateur. Il suit des règles simples, comme : reste au milieu de la route. C'est comme ça qu'on fabrique les concurrents d'un jeu. Appuie sur les grosses flèches pour tourner, et reste sur la route !");
-    const aide = (window.__kart = { x: 0, centre: 0, objets: [], place: 4, tour: 1, d: 0, champignons: 0, herbe: 0, temps: 0, visuels: { officiels: [moi,...rivaux].filter(k=>k.officiel).length, sapins:sapins.length } });
+    const aide = (window.__kart = { x: 0, centre: 0, objets: [], place: 4, tour: 1, d: 0, champignons: 0, herbe: 0, temps: 0, assistances: 0, visuels: { officiels: [moi,...rivaux].filter(k=>k.officiel).length, sapins:sapins.length, panneaux:panneaux.length, haies:haies.count } });
 
     function finir() {
       for (const [c, t, f] of ecoutes) c.removeEventListener(t, f);
@@ -295,7 +312,13 @@ export default {
       const vVoulue = toupie > 0 ? 3 : herbe ? V_HERBE : turbo > 0 ? V_TURBO : V_ROUTE;
       v += Math.max(-14 * dt, Math.min(6 * dt, vVoulue - v));
       // le kart suit à moitié le virage tout seul ; l'enfant fait le reste avec les flèches
-      const vxVoulue = volantVoulu() * 5.6 + 0.5 * pente(d) * v;
+      const commande=volantVoulu();
+      sansCommande=commande===0?sansCommande+dt:0;
+      // Assistance douce uniquement si le kart est sorti de la route et que
+      // l'enfant a relâché les commandes : jamais de collecte automatique.
+      const secours=herbe && sansCommande>.65 ? Math.max(-2.8,Math.min(2.8,-ecart*1.35)) : 0;
+      if(secours) aide.assistances+=dt;
+      const vxVoulue = commande * 5.6 + 0.5 * pente(d) * v + secours;
       vx += (vxVoulue - vx) * Math.min(1, dt * 9);
       x += vx * dt;
       d += v * dt;
@@ -395,6 +418,18 @@ export default {
         matrice.makeTranslation(x,.70,z);reflecteur.setMatrixAt(i,matrice);
       }
       support.instanceMatrix.needsUpdate=reflecteur.instanceMatrix.needsUpdate=true;
+      for(let i=0;i<haies.count;i++){
+        const s=(Math.floor((d-ARRIERE)/3)+Math.floor(i/2))*3,c=i%2?1:-1;
+        transformHaie.position.set(cx(s)+c*(DEMI+2.7+.35*Math.sin(s)),.30,d-s);
+        transformHaie.scale.set(.32+.14*Math.abs(Math.sin(s*3)),.35,.46);
+        transformHaie.rotation.set(0,s*.14,0);transformHaie.updateMatrix();haies.setMatrixAt(i,transformHaie.matrix);
+      }
+      haies.instanceMatrix.needsUpdate=true;
+      panneaux.forEach(({g,fl},i)=>{
+        const s=(Math.floor((d-8)/12)+i+1)*12, virage=cx(s+9)-cx(s), c=virage>=0?-1:1;
+        g.position.set(cx(s)+c*(DEMI+1.25),0,d-s);g.visible=Math.abs(virage)>.52;
+        fl.scale.x=virage>=0?1:-1;
+      });
 
       // mon kart
       const braque = volantVoulu();
@@ -438,7 +473,7 @@ export default {
       const rang = place();
       hud.jauge(`Tour ${tour} / ${TOURS}  ·  Tu es ${RANGS[rang - 1]} sur 4`, Math.min(1, d / FIN));
       hud.temps(1 - d / FIN);
-      hud.consigne(conseil > 0 ? 'Tourne avant le champignon !' : herbe ? "L'herbe ralentit : reviens sur la route !" : CONSIGNE);
+      hud.consigne(conseil > 0 ? 'Tourne avant le champignon !' : herbe ? (sansCommande>.65 ? 'Relâche : le kart revient doucement.' : "L'herbe ralentit : reviens sur la route !") : CONSIGNE);
       Object.assign(aide, { x, centre: cx(d + 5), place: rang, tour, d });
     }
     dessiner(0);

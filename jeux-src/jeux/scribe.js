@@ -363,7 +363,7 @@ export default {
     const boutonsPays = () => {
       essayes = new Set();
       boutonsEls = api.boutons(PAYS.map((p, k) => ({
-        html: `<span style="font-size:19px;line-height:1.1;display:block">${p.nom}</span>`,
+        html: `<span style="font-size:clamp(12px,3.8vw,19px);line-height:1.1;display:block;overflow-wrap:anywhere">${p.nom}</span>`,
         classe: p.classe,
         action: () => choisirTable(k),
       })));

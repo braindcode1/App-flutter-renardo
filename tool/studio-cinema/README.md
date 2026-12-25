@@ -1,0 +1,8 @@
+# Studio cinéma de L'école de Riko
+Deux niveaux de livraison : les GLB/paquets optimisés du mobile restent indépendants de ces outils hors ligne. Les fichiers Blender et GLB cinéma ne sont pas inclus dans le bundle de l'application.
+- `eleves/` : finition V12 des 28 GLB desktop (150 clips chacun), fibre skinnée, paupière basse complémentaire, conservation des animations et des poids existants. Python NumPy/SciPy. Exemple : générer les sources avec `python tool/serie/export_avatar.py /chemin/eleves-source --desktop`, puis `python tool/studio-cinema/eleves/sculpt_groom_integrated_cinema.py tool/enfants/enfants.py /chemin/eleves-source /chemin/eleves-studio`. Choisir un répertoire distinct. Contrôle : `python tool/studio-cinema/eleves/validate_rig.py /chemin/eleves-source /chemin/eleves-studio`. Option `RIKO_GUIDES=/chemin/guides` pour exporter les guides éditables. Blender 4.3 pour la scène et les rendus.
+- `riko/` : Riko lapin, iris par projection réelle, géométrie locale, 189500 courbes natives animées; voir README dédié. 18 clips d'origine préservés.
+- `animaux/` : 18 compagnons en scènes Blender autonomes, 10 clips chacun, pelages, plumes et piquants natifs; voir README-CINEMA.
+- Nouvelle passe visage mobile expérimentale, sans mutation de topologie : `--dart-define=RIKO_PORTRAIT_V12=true` ou `--portrait-v12` lors de l'export Python. Désactivée par défaut, ne modifie pas les fichiers partagés ni le format mobile historique.
+
+Les planches de concept et les rendus des modèles réels ne sont jamais interchangeables. Les scènes sont des variantes de studio éditables, pas des promesses de qualité d'un long métrage Pixar ni une simulation physique complète des poils.

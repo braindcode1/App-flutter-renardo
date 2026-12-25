@@ -12,8 +12,9 @@ Uint8List visageAvatar(
   Uint8List local,
   String id, {
   Uint8List? regards,
+  bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12'),
 }) {
-  final regard = adoucirRegard(g, local, id);
+  final regard = adoucirRegard(g, local, id, portraitV12: portraitV12);
   final b = ByteData.sublistView(local);
   final accessoires = (g['accessors'] as List).cast<Map<String, dynamic>>();
   final vues = (g['bufferViews'] as List).cast<Map<String, dynamic>>();
@@ -128,7 +129,7 @@ Uint8List visageAvatar(
   final cx = (xmin + xmax) / 2,
       cy = (ymin + ymax) / 2,
       largeur = math.max(.001, (xmax - xmin) / 2);
-  sculptureAvatar(g, local, cx, cy);
+  sculptureAvatar(g, local, cx, cy, portraitV12: portraitV12);
   // Deux mouvements de sourcils (lever et froncer), sélectionnés par composants.
   final sourcils = sourcilsIndices[id] ?? const <List<int>>[];
   final tous = {for (final groupe in sourcils) ...groupe};

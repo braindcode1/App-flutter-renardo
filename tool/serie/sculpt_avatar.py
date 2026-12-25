@@ -6,7 +6,7 @@ import math,struct
 def gauss(t):return math.exp(-t*t)
 def smooth(t):
     x=max(0.,min(1.,t));return x*x*(3-2*x)
-def forme(p,cx,cy):
+def forme(p,cx,cy,joue_amp=.020,nez_amp=.036):
     x,y,z=p;dx=x-cx;tip=cy+.068
     front=smooth((z-.16)/.14)
     # Joue et menton plus dessinés, raccord imperceptible au cou.
@@ -27,11 +27,15 @@ def forme(p,cx,cy):
     yy-=.009*min(1.,abs(dx)/.08)**2*bouche
     oreille=gauss((abs(dx)-.302)/.029)*gauss((y-(cy+.106))/.055)*gauss((z-.045)/.060)
     conque=gauss((abs(dx)-.304)/.020)*gauss((y-(cy+.112))/.027)*gauss((z-.044)/.043)
-    zz=z+.020*joue+.021*bridge+.036*bout+.013*aile-.008*narine+.007*oreille-.013*conque
+    zz=z+joue_amp*joue+.021*bridge+nez_amp*bout+.013*aile-.008*narine+.007*oreille-.013*conque
     xx+=side*.008*oreille
     return [xx,yy,zz]
-def sculpture(g,local,cx,cy):
+def sculpture(g,local,cx,cy,portrait_v12=False):
     ac=g['accessors'];bv=g['bufferViews'];mats=g['materials'];tete=next(m for m in g['meshes'] if m['name']=='Tete');bouche=next(m for m in g['meshes'] if m['name']=='Bouche')
+    lunettes=any(mats[p['material']]['name']=='Lunettes' for p in tete['primitives']) or any(m.get('name','').startswith('acc_yeux_') for m in g['meshes'])
+    joue_amp=(.012 if lunettes else .024) if portrait_v12 else .020
+    nez_amp=(.029 if lunettes else .039) if portrait_v12 else .036
+    def model(p):return forme(p,cx,cy,joue_amp,nez_amp)
     pi=lambda p:p['attributes']['POSITION']
     def off(i):a=ac[i];v=bv[a['bufferView']];return v.get('byteOffset',0)+a.get('byteOffset',0)
     def stride(i):return bv[ac[i]['bufferView']].get('byteStride',12)
@@ -47,7 +51,7 @@ def sculpture(g,local,cx,cy):
         n=[x/127 for x in struct.unpack_from('<3b',local,o)]
         epsilon=.0007;columns=[]
         for k in range(3):
-            a=p.copy();b=p.copy();a[k]+=epsilon;b[k]-=epsilon;fa=forme(a,cx,cy);fb=forme(b,cx,cy)
+            a=p.copy();b=p.copy();a[k]+=epsilon;b[k]-=epsilon;fa=model(a);fb=model(b)
             columns.append([(fa[k]-fb[k])/(2*epsilon) for k in range(3)])
         cof=[cross(columns[1],columns[2]),cross(columns[2],columns[0]),cross(columns[0],columns[1])]
         q=[sum(n[i]*cof[i][k] for i in range(3)) for k in range(3)];l=math.sqrt(sum(v*v for v in q))
@@ -63,7 +67,7 @@ def sculpture(g,local,cx,cy):
         if .085<abs(x-cx)<.13 and abs(y-cy)<.045 and z>.26:sample.append(colour(ci,j)[1])
     mean=[sum(a[k] for a in sample)/len(sample) for k in range(3)] if sample else [120,70,43]
     for j in range(ac[i]['count']):
-        p=get(i,j);q=forme(p,cx,cy)
+        p=get(i,j);q=model(p)
         if max(abs(x-y) for x,y in zip(p,q))>1.e-5:normal(ni,j,p);put(i,j,q)
         x,y,z=p;dx=x-cx;tip=cy+.068;av=smooth((z-.265)/.065)
         narine=gauss((abs(dx)-.020)/.0115)*gauss((y-(tip-.031))/.011)*av
@@ -76,18 +80,30 @@ def sculpture(g,local,cx,cy):
     bounds(i)
     # Détend la courbe au repos, mais conserve les expressions articulées.
     def levres(p):
-        q=forme(p,cx,cy);k=min(1.,abs(p[0]-cx)/.075)
+        q=model(p);k=min(1.,abs(p[0]-cx)/.075)
         q[1]-=.011*k*k
         return q
     for p in bouche['primitives']:
         i=pi(p);ni=p['attributes']['NORMAL'];ci=p['attributes']['COLOR_0'];ts=[t['POSITION'] for t in p['targets']]
-        for j in range(ac[i]['count']):
-            a=get(i,j);aa=levres(a);normal(ni,j,a)
+        n=ac[i]['count'];typ=mats[p['material']]['name'];poses=[levres(get(i,j)) for j in range(n)];neutre=[0.]*n;volume=[0.]*n
+        if portrait_v12 and typ=='Bouche' and n==420:
+            for j in range(140):
+                k=j%28;mid=(poses[k][1]+poses[112+k][1])/2;neutre[j]=.48*(mid-poses[j][1])
+        elif portrait_v12 and typ=='Levres' and n==280:
+            for j in range(n):
+                k=j%28;row=(j%140)//28;half=j//140;mid=(poses[k][1]+poses[140+k][1])/2
+                neutre[j]=.48*(mid-poses[half*140+k][1])*[1.,.82,.58,.32,.10][row]
+                volume[j]=[.0010,.0016,.0019,.0008,0.][row]*math.sin(math.pi*k/27)**.6
+        for j in range(n):
+            a=get(i,j);aa=poses[j];aa[1]+=neutre[j];aa[2]+=volume[j];normal(ni,j,a)
             for x in ts:
-                d=get(x,j);dest=levres([a[k]+d[k] for k in range(3)]);put(x,j,[dest[k]-aa[k] for k in range(3)])
+                d=get(x,j);dest=levres([a[k]+d[k] for k in range(3)]);dest[2]+=volume[j];put(x,j,[dest[k]-aa[k] for k in range(3)])
             put(i,j,aa)
-            if mats[p['material']]['name']=='Levres':
-                _,co=colour(ci,j);save_colour(ci,j,[.62*co[k]+.38*mean[k] for k in range(3)])
+            if typ=='Levres':
+                _,co=colour(ci,j);bord=0.
+                if portrait_v12 and n==280:
+                    row=(j%140)//28;t=(j%28)/27;bord=max([.02,.04,.12,.38,.82][row],abs(t-.5)**5*32*.65)
+                save_colour(ci,j,[(.62*co[k]+.38*mean[k])*(1-bord)+mean[k]*bord for k in range(3)])
         bounds(i)
         for t in ts:bounds(t)
     # Micro-variation sur les mèches : subtile, conserve la couleur choisie.
