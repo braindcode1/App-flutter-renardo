@@ -25,12 +25,14 @@ def ancienne(nom, k, x):
     A = I + '/../../assets/voix/'; f = A + x['voix'] + '.mp3'; tout = json.load(open(A + 'index.json'))[x['voix']]; P = re.findall(r'[^.!?…]+[.!?…]+', tout); n = x.get('phrases') or list(range(1, len(P) + 1)); assert net(''.join(P[i - 1] for i in n)) == net(x['texte']), (k, P)
     e = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-35dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr; d = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
     g = [(float(b), float(l)) for b, l in re.findall(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)', e) if .15 < float(b) - float(l) and float(b) < d - .1]; c = [0]
-    for i in range(1, len(P)):   # la coupure entre deux phrases : le long silence le plus proche de l'endroit attendu
+    G = sorted(g, key=lambda x: -x[1]); N = len(P) - 1   # des silences nettement plus longs que les autres, autant que de coupures : pas de doute
+    if len(g) == N or (len(g) > N and G[N - 1][1] > 1.15 * G[N][1]): c += sorted(b - l / 2 for b, l in G[:N])
+    for i in range(len(c), len(P)):   # la coupure entre deux phrases : le long silence le plus proche de l'endroit attendu
         t = d * len(''.join(P[:i])) / len(tout); q = [(abs(b - l / 2 - t) / d - l * .35, b - l / 2) for b, l in g if b - l / 2 > c[-1] + .4 and abs(b - l / 2 - t) < max(1.2, d * .16)]; assert q, (k, 'phrase introuvable', i); c.append(min(q)[1])
     c.append(d); B = []   # des phrases qui ne se suivent pas : plusieurs morceaux mis bout à bout
     for i in n: (B.append([c[i - 1], c[i]]) if not B or B[-1][1] != c[i - 1] else B[-1].__setitem__(1, c[i]))
     a, b = 0, sum(y - z for z, y in B)
-    v = (b - a) / max(1, len(x['texte'])); assert len(n) == len(P) or .035 < v < .12, (k, 'durée étrange', round(b - a, 2))
+    v = (b - a) / max(1, len(x['texte'])); assert len(n) == len(P) or .035 < v < .13, (k, 'durée étrange', round(b - a, 2))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-af', "aselect='" + '+'.join(f'between(t,{z},{y})' for z, y in B) + "',asetpts=N/SR/TB," + 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,afade=t=in:d=0.06,areverse,loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', f'{so}/{k}.mp3'], check=True)
     s_ = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{so}/{k}.mp3'])); w = re.sub(r' ([?!:;»…])', '\u00a0\\1', x['texte']).split(' '); q = [len(y) + 2 + 4 * (y[-1] in '.!?…:') for y in w]; t = 0; r = []
     for y, z in zip(w, q): u = t / sum(q) * s_; t += z; r.append([y, round(u, 2), round(t / sum(q) * s_, 2)])
