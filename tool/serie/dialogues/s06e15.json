@@ -1,0 +1,34 @@
+{
+ "titre": "Le chantier de la capitaine",
+ "lecon": 241,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, une capitaine cherche un équipage. Et quelqu'un colle des petits papiers partout.",
+  "n1": "Sur le port, il y a une affiche. La capitaine cherche quelqu'un de courageux. Point.",
+  "n2": "Mais dans la nuit, quelqu'un a collé des petits papiers.",
+  "n3": "Il y en avait même un sur la capitaine.",
+  "n4": { "texte": "Les filles et les garçons ont les mêmes droits.", "voix": "cours-241", "phrases": [2] },
+  "n5": "Lina répare le moteur. Noé recoud la voile.",
+  "n6": { "texte": "Chacun peut choisir ses jeux et, plus tard, son métier.", "voix": "cours-241", "phrases": [3] }
+ },
+ "Capitaine": {
+  "c1": "Le moteur tousse, la voile a un trou. Il me faut un équipage !",
+  "c2": "Pour les garçons ? J'ai traversé trois océans. J'ai dû mal lire.",
+  "c3": "On range les chaussettes. Pas les gens.",
+  "c4": "Un nuage ? Mais bien sûr. Souffle dans la voile !"
+ },
+ "Lina": {
+  "l1": "Moi, je voulais le moteur…",
+  "l2": "Il ne tousse plus !"
+ },
+ "Noé": {
+  "o1": "Et moi, je voulais coudre.",
+  "o2": "Le trou était gros. J'ai mis un cœur."
+ },
+ "La Brume": {
+  "b1": "C'est moi… Je voulais ranger.",
+  "b2": "Et pour un nuage, il y a un métier ?"
+ },
+ "Solène": {
+  "s1": "Le courage n'a jamais eu d'étiquette."
+ }
+}

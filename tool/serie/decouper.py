@@ -2,10 +2,12 @@
 python3 decouper.py s01e01 <dossier de sortie> <réponses de creative_get_flow_run_status en .json>…
 → <dossier>/<id>.mp3 pour chaque réplique, et mots.json : { id : { par, texte, mots : [[mot, début, fin]] } }"""
 import json, os, re, subprocess, sys
-I = os.path.dirname(os.path.abspath(__file__)); ep, so, *rs = sys.argv[1:]; D = json.load(open(f'{I}/dialogues/{ep}.json')); V = json.load(open(f'{I}/voix.json'))
+I = os.path.dirname(os.path.abspath(__file__)); _ep, so, *rs = sys.argv[1:]
+ep = next(f[:-5] for f in os.listdir(I + '/dialogues') if f == _ep + '.json'); so = os.path.abspath(so)   # seulement un épisode qui existe ; un chemin entier ne peut pas passer pour une option de ffmpeg
+D = json.load(open(f'{I}/dialogues/{ep}.json')); V = json.load(open(f'{I}/voix.json'))
 os.makedirs(so, exist_ok=True); R = {}; net = lambda s: re.sub(r'[^\w]', '', s).lower(); faits = {}
 for r in rs:
-    for m in json.load(open(r))['media']: faits[m.get('nom') or m['voice']['voice_id']] = m; faits[m['voice']['voice_id'], net(re.sub(r'\[[^\]]*\]', '', m.get('prompt', '')))] = m   # deux personnages peuvent avoir la même voix : le texte les départage
+    for m in json.load(open(r))['media']: faits[m['voice']['voice_id']] = m; faits[m['voice']['voice_id'], net(re.sub(r'\[[^\]]*\]', '', m.get('prompt', '')))] = faits[m.get('nom') or m['voice']['voice_id']] = m   # deux personnages peuvent avoir la même voix : le texte les départage
 # Écho a la voix de Noé, passée dans le filtre du robot de l'avatar (tool/voix/avatar.py) : aucun crédit de plus
 FILTRES = {'Écho': "asetrate=44100*0.99,aresample=44100,atempo=1.026,afftfilt=real='hypot(re,im)*sin(0)':imag='hypot(re,im)*cos(0)':win_size=512:overlap=0.75,treble=g=4:f=3500,"}
 def silences(f, L):
@@ -63,7 +65,8 @@ for nom, L in D.items():
     if not L: continue
     m = faits.get(nom) or faits.get((V[nom][1], net(''.join(L.values())))) or faits.get(V[nom][1])
     if not m: print('MANQUE', nom); continue
-    f = f'{so}/_{nom}.mp3'; subprocess.run(['curl', '-sfo', f, m['master_url']], check=True); morceaux = [[]]; tag = False; w = m.get('words') or silences(f, L)
+    assert m['master_url'].startswith('https://'), 'adresse étrange'
+    f = f'{so}/_{nom}.mp3'; subprocess.run(['curl', '-sfo', f, '--', m['master_url']], check=True); morceaux = [[]]; tag = False; w = m.get('words') or silences(f, L)
     for i, x in enumerate(w):
         t = x['text']
         if t == '[long' and w[i + 1]['text'] == 'pause]': morceaux.append([]); tag = True; continue

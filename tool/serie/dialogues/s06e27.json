@@ -1,0 +1,29 @@
+{
+ "titre": "Le dé du destin",
+ "lecon": 161,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, Raymond va gagner. Il en est sûr. Le dé, beaucoup moins.",
+  "n1": "Un dé ne sait pas ce qu'il va faire. C'est pour cela qu'on l'invite.",
+  "n2": "Deux. Trois. Un.",
+  "n3": { "texte": "Un évènement peut être impossible, possible ou certain.", "voix": "cours-161", "phrases": [3] },
+  "n4": "Deux ! Tout le monde rit. Même Raymond."
+ },
+ "Raymond": {
+  "r1": "Je vais faire six. C'est certain !",
+  "r2": "Bon. Je prends mon dé à moi.",
+  "r3": "J'avais peur de perdre devant tout le monde."
+ },
+ "Noé": {
+  "o1": "Il y a six partout ! Ce n'est plus un jeu, ça.",
+  "o2": "Et faire sept ? Impossible !"
+ },
+ "Lina": {
+  "l1": "Faire six, c'est une chance sur six. Possible, mais pas certain."
+ },
+ "Dame Tempête": {
+  "t1": "Moi, quand je perds, je fais une vague. Après, j'ai perdu, et je suis mouillée."
+ },
+ "Solène": {
+  "s1": "On ne choisit pas le dé. On choisit comment on joue."
+ }
+}

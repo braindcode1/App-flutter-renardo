@@ -1,0 +1,30 @@
+{
+ "titre": "La kermesse du bout du monde",
+ "lecon": 386,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, une grande kermesse. Et une toute petite catastrophe.",
+  "n1": "Une kermesse, c'est onze stands, trois guirlandes, et une personne qui a perdu la caisse.",
+  "n2": "Le phare du port dort depuis l'hiver. Son ampoule neuve coûte seize euros.",
+  "n3": { "texte": "Notre stand de gâteaux est prêt !", "voix": "cours-386", "phrases": [1] },
+  "n4": { "texte": "Calculons d'abord nos dépenses et nos recettes.", "voix": "cours-386", "phrases": [2] },
+  "n5": "Les ingrédients : dix-huit euros. La nappe : six euros. Vingt-quatre euros de dépenses.",
+  "n6": "Quarante parts, un euro la part. À la fin, il ne reste que les miettes.",
+  "n7": "Personne n'ose le lui dire.",
+  "n8": { "texte": "Le bénéfice, ce sont les recettes moins les dépenses.", "voix": "cours-386", "phrases": [3] },
+  "n9": { "texte": "Si on vend pour quarante euros et qu'on a dépensé vingt-quatre euros, le bénéfice est de seize euros.", "voix": "cours-386", "phrases": [4] },
+  "n10": "Le phare ouvre un œil. Puis l'autre.",
+  "n11": "Et là-bas, très loin, le château des Brumes… marche."
+ },
+ "Noé": {
+  "o1": "Où est la caisse ? Elle est rouge !",
+  "o2": { "texte": "J'ai gagné !", "voix": "avatar-garcon-gagne" }
+ },
+ "Lina": {
+  "l1": "Trois parts, trois euros. Cinq moins trois : je vous rends deux euros !",
+  "l2": "Œufs, lait, blé : c'est écrit, pour les allergies.",
+  "l3": { "texte": "Regarde !", "voix": "avatar-fille-regarde" }
+ },
+ "Dame Tempête": {
+  "t1": "Je peux… souffler un tout petit peu ?"
+ }
+}
