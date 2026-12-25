@@ -24,14 +24,14 @@ const PAGES = {
 const pageApp = PAGES[id];
 const scene = !!pageApp;
 fs.writeFileSync(path.join(tmp, 'entree.js'), scene ? `import ${JSON.stringify(path.join(__dirname, pageApp.source))};\n` : `import jeu from ${JSON.stringify(path.join(__dirname, 'jeux', id + '.js'))};\nimport { lancer } from ${JSON.stringify(path.join(__dirname, 'moteur.js'))};\nlancer([jeu]);\n`);
-esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(__dirname, 'node_modules')], logLevel: 'warning' });
+esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(__dirname, 'node_modules')], alias: { three: path.join(__dirname, 'node_modules/three') }, logLevel: 'warning' });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
-  if (p === '/3d/renardeau.glb') { // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
+  if (p === '/3d/renardeau.glb') { const perso = new URLSearchParams(q.url.split('?')[1]).get('perso') || process.env.PERSO; // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
     r.writeHead(200, { 'content-type': 'model/gltf-binary' });
-    if (fs.existsSync(path.join(racine, '3d', 'eleves', `${process.env.PERSO}.bin`))) return r.end(Buffer.concat([process.env.PERSO, 'pull-0', 'commun'].map((n) => fs.readFileSync(path.join(racine, '3d', 'eleves', `${n}.bin`))))); // un élève, cheveux blancs : l'application les colore
-    return r.end(Buffer.concat([process.env.PERSO || 'riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d', 'profs', `${n}.bin`)))));
+    if (fs.existsSync(path.join(racine, '3d', 'eleves', `${perso}.bin`))) return r.end(Buffer.concat([perso, 'pull-0', 'commun'].map((n) => fs.readFileSync(path.join(racine, '3d', 'eleves', `${n}.bin`))))); // un élève, cheveux blancs : l'application les colore
+    return r.end(Buffer.concat([perso || 'riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d', 'profs', `${n}.bin`)))));
   }
   if (/^\/3d\/tenue\/pull-\d\.webp$/.test(p)) { r.writeHead(200, { 'content-type': 'image/webp' }); return r.end(fs.readFileSync(path.join(racine, '3d', 'eleves', p.slice(10, 16) + '.bin'))); }
   if (p === '/missions.json') { r.writeHead(200, { 'content-type': 'application/json' }); return r.end(fs.readFileSync(path.join(racine, 'data', 'missions.json'))); }
