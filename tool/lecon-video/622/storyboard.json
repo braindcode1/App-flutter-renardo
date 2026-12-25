@@ -1,0 +1,240 @@
+{
+ "num": 622,
+ "titre": "Les quatre paramètres du son",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-622.mp3",
+ "a_enregistrer": [
+  "La hauteur : grave ou aigu. Plus la fréquence est grande, plus le son est aigu.",
+  "La durée : long ou court. L'intensité : fort ou doux, mesurée en décibels (dB).",
+  "Le timbre : la couleur du son, qui permet de reconnaître une voix ou un instrument.",
+  "Une même note jouée plus fort garde la même hauteur.",
+  "Les musiciens s'accordent sur le la à 440 hertz : l'air vibre alors 440 fois par seconde."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 622",
+   "texte": "Bonjour ! Quatre boutons, et tu peux régler n'importe quel son : hauteur, durée, intensité, timbre ! C'est parti !",
+   "image": "assets/images/musique/cours-622.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.291,
+     "mot": "regler",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les quatre paramètres du son"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "boutons",
+     "texte": "4 réglages du son",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La hauteur",
+   "texte": "La hauteur : grave ou aigu. Plus la fréquence est grande, plus le son est aigu.",
+   "image": "lecon-622-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.07,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.56,
+     "mot": "grande",
+     "texte": "Plus de vibrations : plus aigu",
+     "x": 0.216,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-622-2-suite",
+    "au": 4.88,
+    "mot": "aigu@2"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Durée et intensité",
+   "texte": "La durée : long ou court. L'intensité : fort ou doux, mesurée en décibels (dB).",
+   "image": "lecon-622-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.73,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-622-3-suite",
+    "au": 2.639,
+    "mot": "intensite"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le timbre",
+   "texte": "Le timbre : la couleur du son, qui permet de reconnaître une voix ou un instrument.",
+   "image": "lecon-622-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.276,
+     "mot": "couleur",
+     "texte": "La couleur du son",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Chacun son réglage",
+   "texte": "Une même note jouée plus fort garde la même hauteur.",
+   "image": "lecon-622-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.324,
+     "mot": "hauteur",
+     "texte": "Même hauteur",
+     "x": 0.341,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-622-5-suite",
+    "au": 1.164,
+    "mot": "fort"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Les musiciens s'accordent sur le la à 440 hertz : l'air vibre alors 440 fois par seconde.",
+   "image": "lecon-622-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.39,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La hauteur dit si le son est grave ou aigu. L'intensité dit s'il est fort ou doux. La durée et le timbre complètent son portrait. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-622.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.379,
+     "mot": "hauteur",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.379,
+     "mot": "hauteur",
+     "texte": "Hauteur : grave ou aigu",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.859
+    },
+    {
+     "type": "badge",
+     "au": 3.859,
+     "mot": "intensite",
+     "texte": "Intensité : fort ou doux",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.719
+    },
+    {
+     "type": "badge",
+     "au": 6.719,
+     "mot": "duree",
+     "texte": "Durée et timbre",
+     "x": 0.33,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

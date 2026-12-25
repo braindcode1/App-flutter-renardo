@@ -1,0 +1,211 @@
+{
+ "num": 568,
+ "titre": "Des relations de respect",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 56,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "Avec cet ami, je me sens bien, je ris, je peux dire non. Voilà une belle relation !",
+  "Une bonne relation me fait du bien : on s'écoute et on se respecte. Si une relation me fait du mal, j'en parle à un adulte.",
+  "Tu te sens en confiance. Tu peux donner ton avis, dire non, avoir d'autres amis. On s'écoute, on s'entraide, on s'excuse après une dispute.",
+  "Une relation fait du mal quand l'un commande toujours, menace, se moque, frappe, isole ou oblige à garder des secrets lourds.",
+  "Celui qui subit n'est jamais responsable. Que faire ? En parler à un adulte de confiance.",
+  "Tu peux aussi appeler le 119, gratuit, jour et nuit. En ligne, le 3018 peut aider."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 568",
+   "texte": "Bonjour ! Avec cet ami, je me sens bien, je ris, je peux dire non. Voilà une belle relation ! C'est parti !",
+   "image": "lecon-568-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.82,
+     "mot": "ris",
+     "geste": "Rire"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Des relations de respect"
+    },
+    {
+     "type": "badge",
+     "au": 5.21,
+     "mot": "belle",
+     "texte": "Une belle relation",
+     "x": 0.312,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Elle fait du bien",
+   "texte": "Tu te sens en confiance. Tu peux donner ton avis, dire non, avoir d'autres amis. On s'écoute, on s'entraide, on s'excuse après une dispute.",
+   "image": "lecon-568-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.77,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Elle fait du mal",
+   "texte": "Une relation fait du mal quand l'un commande toujours, menace, se moque, frappe, isole ou oblige à garder des secrets lourds.",
+   "image": "lecon-568-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.92,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.94,
+     "mot": "fait",
+     "texte": "Ce n'est pas normal",
+     "x": 0.299,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Que faire ?",
+   "texte": "Celui qui subit n'est jamais responsable. Que faire ? En parler à un adulte de confiance.",
+   "image": "lecon-568-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.59,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.53,
+     "mot": "jamais",
+     "texte": "Jamais responsable",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.69
+    },
+    {
+     "type": "badge",
+     "au": 4.69,
+     "mot": "adulte",
+     "texte": "J'en parle à un adulte",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des numéros gratuits",
+   "texte": "Tu peux aussi appeler le 119, gratuit, jour et nuit. En ligne, le 3018 peut aider.",
+   "image": "lecon-568-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.4,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-568-5-suite",
+    "au": 4.63,
+    "mot": "3018"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une bonne relation me fait du bien : on s'écoute et on se respecte. Si une relation me fait du mal, j'en parle à un adulte. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-568-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.64,
+     "mot": "respecte",
+     "geste": "Coeur"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "mot": "bien",
+     "texte": "On s'écoute, on se respecte",
+     "x": 0.228,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.28
+    },
+    {
+     "type": "badge",
+     "au": 7.28,
+     "mot": "mal",
+     "texte": "Si ça fait mal, j'en parle",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

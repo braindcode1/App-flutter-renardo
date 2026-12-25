@@ -1,0 +1,205 @@
+{
+ "num": 605,
+ "titre": "Je découvre la flûte à bec",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 52,
+ "deja_dit": "assets/voix/cours-605.mp3",
+ "a_enregistrer": [
+  "La flûte à bec est un instrument à vent de la famille des bois. Elle a un bec où l'on pose les lèvres, et des trous : sept devant et un derrière.",
+  "Plus on bouche de trous depuis le haut, plus la note est grave. Avec le pouce et un doigt devant, on joue un si ; avec deux doigts, un la ; avec trois doigts, un sol.",
+  "Le secret : souffler doucement, comme pour faire de la buée.",
+  "L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans. On l'a trouvée dans une grotte, en Allemagne."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 605",
+   "texte": "Bonjour ! Je souffle tout doucement dans ma flûte à bec, et une note s'envole ! C'est parti !",
+   "image": "assets/images/musique/cours-605.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.491,
+     "mot": "flute",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je découvre la flûte à bec"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "doucement",
+     "texte": "Je souffle tout doucement",
+     "x": 0.234,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un bec et des trous",
+   "texte": "La flûte à bec est un instrument à vent de la famille des bois. Elle a un bec où l'on pose les lèvres, et des trous : sept devant et un derrière.",
+   "image": "lecon-605-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.73,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-605-2-suite",
+    "au": 6.213,
+    "mot": "sept"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Si, la, sol",
+   "texte": "Plus on bouche de trous depuis le haut, plus la note est grave. Avec le pouce et un doigt devant, on joue un si ; avec deux doigts, un la ; avec trois doigts, un sol.",
+   "image": "lecon-605-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.645,
+     "mot": "grave",
+     "texte": "Plus de trous : plus grave",
+     "x": 0.248,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.805
+    },
+    {
+     "type": "badge",
+     "au": 3.805,
+     "mot": "pouce",
+     "texte": "Le pouce, derrière",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le secret du souffle",
+   "texte": "Le secret : souffler doucement, comme pour faire de la buée.",
+   "image": "lecon-605-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans. On l'a trouvée dans une grotte, en Allemagne.",
+   "image": "lecon-605-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.24,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.568,
+     "mot": "grotte",
+     "texte": "Trouvée dans une grotte",
+     "x": 0.252,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Avec mes doigts, je bouche les trous. Plus je bouche de trous, plus la note est grave. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-605.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.21,
+     "mot": "bouche",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.21,
+     "mot": "bouche",
+     "texte": "Mes doigts bouchent les trous",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.27
+    },
+    {
+     "type": "badge",
+     "au": 5.27,
+     "mot": "grave",
+     "texte": "Plus de trous bouchés : plus grave",
+     "x": 0.168,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

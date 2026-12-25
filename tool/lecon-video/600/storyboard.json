@@ -1,0 +1,196 @@
+{
+ "num": 600,
+ "titre": "Long ou court : la durée",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 54,
+ "deja_dit": "assets/voix/cours-600.mp3",
+ "a_enregistrer": [
+  "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons longs.",
+  "On peut la dessiner : un petit point pour un son court, un long trait pour un son long.",
+  "En mélangeant des sons longs et courts, on obtient un rythme.",
+  "L'alphabet morse a été inventé au XIXe siècle pour envoyer des messages à distance avec seulement des signaux courts et des signaux longs."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 600",
+   "texte": "Bonjour ! Ding ! C'est fini. Dooooong… ça dure encore. Un son peut être court ou long ! C'est parti !",
+   "image": "assets/images/musique/cours-600.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.111,
+     "mot": "dure",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Long ou court : la durée"
+    },
+    {
+     "type": "badge",
+     "au": 6.171,
+     "mot": "court",
+     "texte": "Court ou long ?",
+     "x": 0.337,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Courts ou longs",
+   "texte": "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons longs.",
+   "image": "lecon-600-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 8.16,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-600-2-suite",
+    "au": 6.16,
+    "mot": "restent"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je dessine la durée",
+   "texte": "On peut la dessiner : un petit point pour un son court, un long trait pour un son long.",
+   "image": "lecon-600-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-600-3-suite",
+    "au": 3.63,
+    "mot": "trait"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un rythme",
+   "texte": "En mélangeant des sons longs et courts, on obtient un rythme.",
+   "image": "lecon-600-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.739,
+     "mot": "rythme",
+     "texte": "Longs + courts = un rythme",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? L'alphabet morse a été inventé au XIXe siècle pour envoyer des messages à distance avec seulement des signaux courts et des signaux longs.",
+   "image": "lecon-600-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.62,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.56,
+     "mot": "morse",
+     "texte": "L'alphabet morse",
+     "x": 0.317,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La durée d'un son, c'est le temps pendant lequel on l'entend. Avec des sons longs et courts, on fait un rythme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-600.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.38,
+     "mot": "duree",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.38,
+     "mot": "duree",
+     "texte": "La durée d'un son",
+     "x": 0.314,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.46
+    },
+    {
+     "type": "badge",
+     "au": 6.46,
+     "mot": "rythme",
+     "texte": "Sons longs et courts : un rythme",
+     "x": 0.184,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

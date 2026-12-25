@@ -1,0 +1,204 @@
+{
+ "num": 614,
+ "titre": "Mon paysage sonore",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 57,
+ "deja_dit": "assets/voix/cours-614.mp3",
+ "a_enregistrer": [
+  "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
+  "Pense à trois plans : les sons de fond, qui durent (le vent), les sons qui reviennent (les vagues) et les surprises (un cri d'oiseau).",
+  "Dessine ensuite une partition avec tes propres signes : une vague, un point, un zigzag, dans l'ordre du temps, de gauche à droite.",
+  "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 614",
+   "texte": "Bonjour ! Des feuilles qui craquent, un ruisseau, un hibou : ferme les yeux, tu es dans la forêt ! C'est parti !",
+   "image": "assets/images/musique/cours-614.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.131,
+     "mot": "ferme",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mon paysage sonore"
+    },
+    {
+     "type": "badge",
+     "au": 5.651,
+     "mot": "foret",
+     "texte": "Tu es dans la forêt !",
+     "x": 0.297,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les sons d'un lieu",
+   "texte": "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
+   "image": "lecon-614-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.08,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-614-2-suite",
+    "au": 4.92,
+    "mot": "vagues"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Trois plans",
+   "texte": "Pense à trois plans : les sons de fond, qui durent (le vent), les sons qui reviennent (les vagues) et les surprises (un cri d'oiseau).",
+   "image": "lecon-614-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.82,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ma partition",
+   "texte": "Dessine ensuite une partition avec tes propres signes : une vague, un point, un zigzag, dans l'ordre du temps, de gauche à droite.",
+   "image": "lecon-614-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.53,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.27,
+     "mot": "temps",
+     "texte": "De gauche à droite",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-614-4-suite",
+    "au": 3.23,
+    "mot": "vague"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade.",
+   "image": "lecon-614-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.91,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.962,
+     "mot": "eleves",
+     "texte": "Une promenade à écouter",
+     "x": 0.24,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un paysage sonore raconte un lieu avec des sons. Je les choisis, je les range dans l'ordre, puis je les joue. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-614.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.258,
+     "mot": "raconte",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.918,
+     "mot": "lieu",
+     "texte": "Un lieu raconté en sons",
+     "x": 0.263,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.838
+    },
+    {
+     "type": "badge",
+     "au": 5.838,
+     "mot": "ordre",
+     "texte": "Je les range dans l'ordre",
+     "x": 0.256,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

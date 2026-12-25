@@ -1,0 +1,232 @@
+{
+ "num": 569,
+ "titre": "Amitié, sentiments et changements",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 55,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "Un jour content, un jour bougon, et ma voix qui change… Est-ce que c'est normal ? Oui !",
+  "En grandissant, le corps et les émotions changent, chacun à son rythme. Je peux en parler avec un adulte de confiance.",
+  "Entre l'enfance et l'âge adulte, il y a la puberté. Le corps change : on grandit vite, des poils apparaissent, la peau et la voix peuvent changer.",
+  "Chacun change à son rythme : plus tôt ou plus tard, c'est normal.",
+  "Les émotions bougent aussi. On peut passer du rire aux larmes, ou avoir besoin d'être seul.",
+  "On ne se moque pas du corps ni des sentiments. Une question ? Parles-en à un parent, à l'infirmière du collège ou à un médecin."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 569",
+   "texte": "Bonjour ! Un jour content, un jour bougon, et ma voix qui change… Est-ce que c'est normal ? Oui ! C'est parti !",
+   "image": "lecon-569-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.14,
+     "mot": "content",
+     "geste": "Rire"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Amitié, sentiments et changements"
+    },
+    {
+     "type": "badge",
+     "au": 5.6,
+     "mot": "normal",
+     "texte": "Oui, c'est normal !",
+     "x": 0.312,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La puberté",
+   "texte": "Entre l'enfance et l'âge adulte, il y a la puberté. Le corps change : on grandit vite, des poils apparaissent, la peau et la voix peuvent changer.",
+   "image": "lecon-569-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 5.81,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.89,
+     "mot": "puberte",
+     "texte": "La puberté",
+     "x": 0.374,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.95
+    },
+    {
+     "type": "badge",
+     "au": 4.95,
+     "mot": "grandit",
+     "texte": "On grandit vite",
+     "x": 0.337,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.32
+    },
+    {
+     "type": "badge",
+     "au": 8.32,
+     "mot": "voix",
+     "texte": "La voix peut changer",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun son rythme",
+   "texte": "Chacun change à son rythme : plus tôt ou plus tard, c'est normal.",
+   "image": "lecon-569-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.73,
+     "mot": "normal",
+     "texte": "Plus tôt, plus tard : c'est normal",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les émotions bougent",
+   "texte": "Les émotions bougent aussi. On peut passer du rire aux larmes, ou avoir besoin d'être seul.",
+   "image": "lecon-569-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.75,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.33,
+     "mot": "rire",
+     "texte": "Du rire aux larmes",
+     "x": 0.309,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une question ?",
+   "texte": "On ne se moque pas du corps ni des sentiments. Une question ? Parles-en à un parent, à l'infirmière du collège ou à un médecin.",
+   "image": "lecon-569-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.07,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.68,
+     "mot": "moque",
+     "texte": "On ne se moque pas",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : En grandissant, le corps et les émotions changent, chacun à son rythme. Je peux en parler avec un adulte de confiance. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-569-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.08,
+     "mot": "emotions",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.15,
+     "mot": "rythme",
+     "texte": "Chacun à son rythme",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.64
+    },
+    {
+     "type": "badge",
+     "au": 6.64,
+     "mot": "parler",
+     "texte": "Je peux en parler",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

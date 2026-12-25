@@ -1,0 +1,220 @@
+{
+ "num": 611,
+ "titre": "Musiques du monde",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 54,
+ "deja_dit": "assets/voix/cours-611.mp3",
+ "a_enregistrer": [
+  "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse. Le djembé est un tambour que l'on frappe à mains nues.",
+  "En Inde, le sitar est un grand luth au son vibrant. Au Japon, le koto, une longue cithare, se joue assis devant l'instrument.",
+  "Dans les Andes, en Amérique du Sud, la flûte de Pan est faite de tuyaux de différentes longueurs.",
+  "Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 611",
+   "texte": "Bonjour ! La kora d'Afrique, le sitar d'Inde, la flûte des Andes : la musique fait le tour du monde ! C'est parti !",
+   "image": "assets/images/musique/cours-611.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.571,
+     "mot": "flute",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Musiques du monde"
+    },
+    {
+     "type": "badge",
+     "au": 5.631,
+     "mot": "tour",
+     "texte": "La musique fait le tour du monde",
+     "x": 0.177,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Afrique de l'Ouest",
+   "texte": "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse. Le djembé est un tambour que l'on frappe à mains nues.",
+   "image": "lecon-611-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.68,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2,
+     "mot": "21",
+     "texte": "21 cordes",
+     "x": 0.388,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.52
+    },
+    {
+     "type": "badge",
+     "au": 5.52,
+     "mot": "djembe",
+     "texte": "À mains nues",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-611-2-suite",
+    "au": 5.52,
+    "mot": "djembe"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Inde et Japon",
+   "texte": "En Inde, le sitar est un grand luth au son vibrant. Au Japon, le koto, une longue cithare, se joue assis devant l'instrument.",
+   "image": "lecon-611-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.74,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-611-3-suite",
+    "au": 3.75,
+    "mot": "japon"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les Andes",
+   "texte": "Dans les Andes, en Amérique du Sud, la flûte de Pan est faite de tuyaux de différentes longueurs.",
+   "image": "lecon-611-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.41,
+     "mot": "tuyaux",
+     "texte": "Des tuyaux de longueurs différentes",
+     "x": 0.143,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes.",
+   "image": "lecon-611-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.11,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.511,
+     "mot": "fabrique",
+     "texte": "Des bidons martelés",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Partout, les humains fabriquent des instruments avec ce qu'ils trouvent autour d'eux : du bois, des peaux, du métal ou des roseaux. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-611.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.294,
+     "mot": "fabriquent",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.134,
+     "mot": "bois",
+     "texte": "Du bois, des peaux",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.454
+    },
+    {
+     "type": "badge",
+     "au": 6.454,
+     "mot": "metal",
+     "texte": "Du métal, des roseaux",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

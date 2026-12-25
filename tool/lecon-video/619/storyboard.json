@@ -1,0 +1,209 @@
+{
+ "num": 619,
+ "titre": "Je compose une mélodie",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 48,
+ "deja_dit": "assets/voix/cours-619.mp3",
+ "a_enregistrer": [
+  "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
+  "Écris d'abord une question de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé.",
+  "Puis écris la réponse : reprends le début et finis sur do. Ça y est, on se sent arrivé !",
+  "Question : do, ré, mi, do, mi, fa, sol. Réponse : sol, fa, mi, ré, do, ré, do."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 619",
+   "texte": "Bonjour ! Ma mélodie pose une question… puis elle trouve sa réponse ! C'est parti !",
+   "image": "assets/images/musique/cours-619.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.191,
+     "mot": "melodie",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je compose une mélodie"
+    },
+    {
+     "type": "badge",
+     "au": 1.951,
+     "mot": "question",
+     "texte": "Question… et réponse !",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Cinq notes",
+   "texte": "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
+   "image": "lecon-619-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.12,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "mot": "choisis",
+     "texte": "Je choisis 5 notes",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La question",
+   "texte": "Écris d'abord une question de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé.",
+   "image": "lecon-619-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.2,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.855,
+     "mot": "termine",
+     "texte": "Ce n'est pas terminé…",
+     "x": 0.278,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La réponse",
+   "texte": "Puis écris la réponse : reprends le début et finis sur do. Ça y est, on se sent arrivé !",
+   "image": "lecon-619-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.15,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.056,
+     "mot": "arrive",
+     "texte": "On se sent arrivé !",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un exemple",
+   "texte": "Question : do, ré, mi, do, mi, fa, sol. Réponse : sol, fa, mi, ré, do, ré, do.",
+   "image": "lecon-619-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.27,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-619-5-suite",
+    "au": 4.696,
+    "mot": "reponse"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une phrase musicale peut rester en suspens, comme une question. La réponse, elle, se termine souvent sur la note de départ. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-619.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.699,
+     "mot": "question",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.719,
+     "mot": "suspens",
+     "texte": "La question reste en suspens",
+     "x": 0.211,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.739
+    },
+    {
+     "type": "badge",
+     "au": 4.739,
+     "mot": "reponse",
+     "texte": "La réponse se termine",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

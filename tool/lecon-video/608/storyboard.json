@@ -1,0 +1,214 @@
+{
+ "num": 608,
+ "titre": "Mon premier rythme écrit",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 50,
+ "deja_dit": "assets/voix/cours-608.mp3",
+ "a_enregistrer": [
+  "La noire a une petite tête pleine et une queue : elle dure un temps, c'est-à-dire un battement de la pulsation. On peut dire « ta ».",
+  "Deux croches, reliées par une barre, durent un temps à elles deux : elles vont deux fois plus vite. On dit « ti-ti ».",
+  "Le soupir dure aussi un temps, mais c'est un silence : on ne joue pas, et on compte dans sa tête.",
+  "Exemple avec quatre temps : noire, noire, deux croches, noire se dit « ta, ta, ti-ti, ta »."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 608",
+   "texte": "Bonjour ! Une noire marche, deux croches courent, et le soupir se tait. Tu sais lire un rythme ! C'est parti !",
+   "image": "assets/images/musique/cours-608.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.191,
+     "mot": "noire",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mon premier rythme écrit"
+    },
+    {
+     "type": "badge",
+     "au": 2.451,
+     "mot": "croches",
+     "texte": "Tu sais lire un rythme !",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La noire",
+   "texte": "La noire a une petite tête pleine et une queue : elle dure un temps, c'est-à-dire un battement de la pulsation. On peut dire « ta ».",
+   "image": "lecon-608-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.22,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-608-2-suite",
+    "au": 6.36,
+    "mot": "dire"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Deux croches",
+   "texte": "Deux croches, reliées par une barre, durent un temps à elles deux : elles vont deux fois plus vite. On dit « ti-ti ».",
+   "image": "lecon-608-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-608-3-suite",
+    "au": 5.202,
+    "mot": "dit"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le soupir",
+   "texte": "Le soupir dure aussi un temps, mais c'est un silence : on ne joue pas, et on compte dans sa tête.",
+   "image": "lecon-608-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.15,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.162,
+     "mot": "compte",
+     "texte": "Je compte dans ma tête",
+     "x": 0.261,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je lis un rythme",
+   "texte": "Exemple avec quatre temps : noire, noire, deux croches, noire se dit « ta, ta, ti-ti, ta ».",
+   "image": "lecon-608-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.56,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.204,
+     "mot": "dit",
+     "texte": "Ta, ta, ti-ti, ta",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La noire dure un temps. Deux croches durent un temps à elles deux. Le soupir, c'est un temps de silence. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-608.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.379,
+     "mot": "noire",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.379,
+     "mot": "noire",
+     "texte": "La noire : 1 temps",
+     "x": 0.318,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.079
+    },
+    {
+     "type": "badge",
+     "au": 3.079,
+     "mot": "croches",
+     "texte": "2 croches : 1 temps",
+     "x": 0.305,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.119
+    },
+    {
+     "type": "badge",
+     "au": 5.119,
+     "mot": "soupir",
+     "texte": "Le soupir : 1 temps de silence",
+     "x": 0.214,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

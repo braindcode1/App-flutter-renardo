@@ -1,0 +1,211 @@
+{
+ "num": 626,
+ "titre": "Musique, mythes et opéra",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 52,
+ "deja_dit": "assets/voix/cours-626.mp3",
+ "a_enregistrer": [
+  "Quand il joue de la lyre, les animaux s'approchent et les arbres se penchent pour l'écouter.",
+  "Sa femme Eurydice meurt, piquée par un serpent. Orphée descend aux Enfers et chante si bien que le dieu Hadès accepte de la laisser partir, à une condition : ne pas se retourner avant d'être dehors.",
+  "Presque arrivé, il se retourne… et la perd pour toujours.",
+  "En 1607, en Italie, Claudio Monteverdi en fait « L'Orfeo », un des premiers grands opéras."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 626",
+   "texte": "Bonjour ! Avec sa lyre, Orphée charme les animaux, les arbres… et même les Enfers ! C'est parti !",
+   "image": "assets/images/musique/cours-626.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.511,
+     "mot": "charme",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Musique, mythes et opéra"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "lyre",
+     "texte": "Orphée et sa lyre",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Orphée charme tout",
+   "texte": "Quand il joue de la lyre, les animaux s'approchent et les arbres se penchent pour l'écouter.",
+   "image": "lecon-626-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.92,
+     "mot": "ecouter",
+     "texte": "Ils s'approchent pour écouter",
+     "x": 0.208,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Aux Enfers",
+   "texte": "Sa femme Eurydice meurt, piquée par un serpent. Orphée descend aux Enfers et chante si bien que le dieu Hadès accepte de la laisser partir, à une condition : ne pas se retourner avant d'être dehors.",
+   "image": "lecon-626-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.23,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.17,
+     "mot": "condition",
+     "texte": "Ne pas se retourner",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-626-3-suite",
+    "au": 3.77,
+    "mot": "descend"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il se retourne…",
+   "texte": "Presque arrivé, il se retourne… et la perd pour toujours.",
+   "image": "lecon-626-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.724,
+     "mot": "perd",
+     "texte": "Perdue pour toujours",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un opéra",
+   "texte": "En 1607, en Italie, Claudio Monteverdi en fait « L'Orfeo », un des premiers grands opéras.",
+   "image": "lecon-626-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.66,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.348,
+     "mot": "grands",
+     "texte": "Un des premiers grands opéras",
+     "x": 0.193,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour ramener Eurydice, Orphée ne doit pas se retourner. Ce mythe a inspiré l'un des premiers opéras, en mille six cent sept. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-626.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.862,
+     "mot": "mythe",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.762,
+     "mot": "retourner",
+     "texte": "Ne pas se retourner !",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.302
+    },
+    {
+     "type": "badge",
+     "au": 6.302,
+     "mot": "opera",
+     "texte": "1607 : un des premiers opéras",
+     "x": 0.208,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

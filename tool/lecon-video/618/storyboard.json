@@ -1,0 +1,219 @@
+{
+ "num": 618,
+ "titre": "Le blues et le jazz",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 61,
+ "deja_dit": "assets/voix/cours-618.mp3",
+ "a_enregistrer": [
+  "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues. Une phrase est souvent chantée deux fois, puis une autre lui répond.",
+  "Au début du XXe siècle, à La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le jazz est né.",
+  "Les musiciens partent d'un thème connu, puis improvisent chacun leur tour : ils inventent une mélodie sur le moment, en écoutant les autres.",
+  "Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 618",
+   "texte": "Bonjour ! Doum, di-di doum… Le saxophone invente, et la batterie swingue ! C'est parti !",
+   "image": "assets/images/musique/cours-618.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.751,
+     "mot": "batterie",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le blues et le jazz"
+    },
+    {
+     "type": "badge",
+     "au": 3.211,
+     "mot": "saxophone",
+     "texte": "Le saxophone invente !",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le blues",
+   "texte": "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues. Une phrase est souvent chantée deux fois, puis une autre lui répond.",
+   "image": "lecon-618-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.24,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.04,
+     "mot": "peines",
+     "texte": "Des peines et des espoirs",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-618-2-suite",
+    "au": 9.2,
+    "mot": "phrase"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La Nouvelle-Orléans",
+   "texte": "Au début du XXe siècle, à La Nouvelle-Orléans, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le jazz est né.",
+   "image": "lecon-618-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 4.62,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-618-3-suite",
+    "au": 6.742,
+    "mot": "jazz"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Chacun improvise",
+   "texte": "Les musiciens partent d'un thème connu, puis improvisent chacun leur tour : ils inventent une mélodie sur le moment, en écoutant les autres.",
+   "image": "lecon-618-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.05,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.125,
+     "mot": "inventent",
+     "texte": "Ils inventent en jouant",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-618-4-suite",
+    "au": 2.205,
+    "mot": "improvisent"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz.",
+   "image": "lecon-618-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.49,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.748,
+     "mot": "depose",
+     "texte": "Son brevet : 1846",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Le blues et le jazz ont été créés par des musiciens noirs américains. Dans le jazz, on improvise : on invente en jouant. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-618.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 5.782,
+     "mot": "improvise",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.602,
+     "mot": "noirs",
+     "texte": "Créés par des musiciens noirs",
+     "x": 0.206,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.782
+    },
+    {
+     "type": "badge",
+     "au": 5.782,
+     "mot": "improvise",
+     "texte": "Improviser : inventer en jouant",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

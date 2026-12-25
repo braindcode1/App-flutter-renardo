@@ -1,0 +1,214 @@
+{
+ "num": 516,
+ "titre": "Le volume par déplacement d'eau",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 516",
+   "texte": "Bonjour ! Plouf ! Mon caillou fait monter l'eau : je peux mesurer son volume ! C'est parti !",
+   "image": "assets/images/chimie/cours-516.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.89,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.22,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le volume par déplacement d'eau"
+    },
+    {
+     "type": "badge",
+     "au": 2.63,
+     "texte": "Le niveau monte",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Quelle place prend-il ?",
+   "texte": "Comment mesurer le volume d'un caillou ? Il n'a pas une forme simple. Mais il prend de la place, alors il pousse l'eau !",
+   "image": "lecon-516-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.87,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.05,
+     "texte": "Il pousse l'eau",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-516-2-suite",
+    "au": 6.05
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je plonge le caillou",
+   "texte": "Je verse de l'eau dans un récipient gradué : 100 mL. Je fais glisser le caillou dedans, sans éclabousser. Il est entièrement sous l'eau, et le niveau monte à 125 mL.",
+   "image": "lecon-516-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.15,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.94,
+     "texte": "Entièrement sous l'eau",
+     "x": 0.267,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-516-3-suite",
+    "au": 3.98
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La différence",
+   "texte": "Je calcule la différence : 125 - 100 = 25 mL. Le caillou a un volume de 25 mL, ou 25 cm³, car 1 mL = 1 cm³.",
+   "image": "lecon-516-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.43,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.14,
+     "texte": "Volume du caillou : 25 cm³",
+     "x": 0.243,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-516-4-suite",
+    "au": 9.82
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Bien lire",
+   "texte": "Pour bien lire, je pose le récipient à plat et je mets mes yeux à la hauteur de l'eau.",
+   "image": "lecon-516-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.17,
+     "texte": "Le récipient à plat",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.05
+    },
+    {
+     "type": "badge",
+     "au": 3.05,
+     "texte": "Les yeux au niveau de l'eau",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour mesurer le volume d'un caillou, je le plonge dans l'eau et je regarde de combien le niveau monte. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-516.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.27,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.89,
+     "texte": "Je plonge le caillou",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.93
+    },
+    {
+     "type": "badge",
+     "au": 4.93,
+     "texte": "De combien le niveau monte ?",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

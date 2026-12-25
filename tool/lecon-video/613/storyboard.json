@@ -1,0 +1,239 @@
+{
+ "num": 613,
+ "titre": "J'écris les paroles d'une chanson",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-613.mp3",
+ "a_enregistrer": [
+  "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale. Puis viennent les couplets, qui racontent les détails.",
+  "À la fin des lignes, cherche des rimes, des mots qui finissent par le même son : « matin » et « jardin ».",
+  "Compte aussi les syllabes : si la première ligne en a huit, la suivante en aura huit aussi. Comme cela, les mots tombent bien sur la pulsation.",
+  "Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 613",
+   "texte": "Bonjour ! Une idée, un refrain, des rimes : et si tu écrivais ta propre chanson ? C'est parti !",
+   "image": "assets/images/musique/cours-613.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.211,
+     "mot": "idee",
+     "geste": "Idee"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "J'écris les paroles d'une chanson"
+    },
+    {
+     "type": "badge",
+     "au": 4.691,
+     "mot": "chanson",
+     "texte": "J'écris ma chanson",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Refrain et couplets",
+   "texte": "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale. Puis viennent les couplets, qui racontent les détails.",
+   "image": "lecon-613-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.06,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-613-2-suite",
+    "au": 6.72,
+    "mot": "couplets"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les rimes",
+   "texte": "À la fin des lignes, cherche des rimes, des mots qui finissent par le même son : « matin » et « jardin ».",
+   "image": "lecon-613-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 3.29,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.516,
+     "mot": "rimes",
+     "texte": "Le même son à la fin",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je compte les syllabes",
+   "texte": "Compte aussi les syllabes : si la première ligne en a huit, la suivante en aura huit aussi. Comme cela, les mots tombent bien sur la pulsation.",
+   "image": "lecon-613-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.32,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.119,
+     "mot": "suivante",
+     "texte": "8 syllabes, puis 8 syllabes",
+     "x": 0.242,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.959
+    },
+    {
+     "type": "badge",
+     "au": 5.959,
+     "mot": "tombent",
+     "texte": "Bien sur la pulsation",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles.",
+   "image": "lecon-613-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.09,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.199,
+     "mot": "bouche",
+     "texte": "De bouche en bouche",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.639
+    },
+    {
+     "type": "badge",
+     "au": 7.639,
+     "mot": "traditionnelles",
+     "texte": "Chansons traditionnelles",
+     "x": 0.246,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je choisis un sujet, j'écris un refrain court, puis des couplets. Je compte les syllabes pour que tout tombe en rythme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-613.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.343,
+     "mot": "choisis",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.803,
+     "mot": "sujet",
+     "texte": "1. Un sujet",
+     "x": 0.381,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.963
+    },
+    {
+     "type": "badge",
+     "au": 2.963,
+     "mot": "refrain",
+     "texte": "2. Un refrain",
+     "x": 0.361,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.123
+    },
+    {
+     "type": "badge",
+     "au": 4.123,
+     "mot": "couplets",
+     "texte": "3. Des couplets",
+     "x": 0.337,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

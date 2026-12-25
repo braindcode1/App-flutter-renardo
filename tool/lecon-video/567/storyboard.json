@@ -1,0 +1,213 @@
+{
+ "num": 567,
+ "titre": "Dire oui, dire non, respecter la réponse",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 55,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "« Je peux te prendre la main ? » Je demande, j'attends la réponse, et je la respecte.",
+  "Je demande, j'écoute et je respecte la réponse. Moi aussi, je peux dire oui, dire non ou changer d'avis.",
+  "Pour prendre la main de quelqu'un, lui faire un câlin ou emprunter son vélo, on demande d'abord. Puis on écoute la réponse. Un vrai oui est libre : personne n'a insisté, fait peur ou promis un cadeau.",
+  "« Je ne sais pas », un silence ou un visage gêné, ce n'est pas un oui.",
+  "On peut aussi changer d'avis : dire oui, puis stop.",
+  "Mais un enfant n'a jamais à accepter un geste qui le met mal à l'aise, même d'une personne connue. Dans ce cas, on en parle à un adulte."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 567",
+   "texte": "Bonjour ! « Je peux te prendre la main ? » Je demande, j'attends la réponse, et je la respecte. C'est parti !",
+   "image": "lecon-567-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.56,
+     "mot": "demande",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Dire oui, dire non, respecter la réponse"
+    },
+    {
+     "type": "badge",
+     "au": 5.15,
+     "mot": "respecte",
+     "texte": "Je respecte la réponse",
+     "x": 0.272,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je demande d'abord",
+   "texte": "Pour prendre la main de quelqu'un, lui faire un câlin ou emprunter son vélo, on demande d'abord. Puis on écoute la réponse. Un vrai oui est libre : personne n'a insisté, fait peur ou promis un cadeau.",
+   "image": "lecon-567-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.06,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ce n'est pas un oui",
+   "texte": "« Je ne sais pas », un silence ou un visage gêné, ce n'est pas un oui.",
+   "image": "lecon-567-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.05,
+     "mot": "oui",
+     "texte": "Ce n'est pas un oui",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Changer d'avis",
+   "texte": "On peut aussi changer d'avis : dire oui, puis stop.",
+   "image": "lecon-567-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "mot": "stop",
+     "texte": "Oui… puis stop !",
+     "x": 0.33,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-567-4-suite",
+    "au": 2.95,
+    "mot": "stop"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "J'en parle",
+   "texte": "Mais un enfant n'a jamais à accepter un geste qui le met mal à l'aise, même d'une personne connue. Dans ce cas, on en parle à un adulte.",
+   "image": "lecon-567-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.5,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.18,
+     "mot": "aise",
+     "texte": "Jamais obligé",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.71
+    },
+    {
+     "type": "badge",
+     "au": 8.71,
+     "mot": "adulte",
+     "texte": "J'en parle à un adulte",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je demande, j'écoute et je respecte la réponse. Moi aussi, je peux dire oui, dire non ou changer d'avis. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-567-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.76,
+     "mot": "respecte",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "mot": "demande",
+     "texte": "Je demande, j'écoute",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.54
+    },
+    {
+     "type": "badge",
+     "au": 7.54,
+     "mot": "avis",
+     "texte": "Je peux changer d'avis",
+     "x": 0.271,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

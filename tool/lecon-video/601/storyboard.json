@@ -1,0 +1,204 @@
+{
+ "num": 601,
+ "titre": "Do, ré, mi, fa, sol, la, si",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 55,
+ "deja_dit": "assets/voix/cours-601.mp3",
+ "a_enregistrer": [
+  "Pour ranger les sons, les musiciens leur ont donné des noms : do, ré, mi, fa, sol, la, si. Ce sont les sept notes.",
+  "Imagine un escalier : do est la première marche, puis on monte jusqu'au si. À chaque marche, le son devient un peu plus aigu.",
+  "Quand on arrive en haut, on retrouve un nouveau do, plus aigu que le premier. Cette suite de notes s'appelle une gamme.",
+  "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes des premières syllabes d'un chant en latin. Au début, on disait « ut » au lieu de « do » !"
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 601",
+   "texte": "Bonjour ! Do, ré, mi, fa, sol, la, si : sept petites marches pour monter en musique ! C'est parti !",
+   "image": "assets/images/musique/cours-601.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.511,
+     "mot": "monter",
+     "geste": "LeverLesBras"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Do, ré, mi, fa, sol, la, si"
+    },
+    {
+     "type": "badge",
+     "au": 3.351,
+     "mot": "sept",
+     "texte": "7 petites marches",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les sept notes",
+   "texte": "Pour ranger les sons, les musiciens leur ont donné des noms : do, ré, mi, fa, sol, la, si. Ce sont les sept notes.",
+   "image": "lecon-601-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.9,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.56,
+     "mot": "sept@1",
+     "texte": "7 notes",
+     "x": 0.406,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'escalier des sons",
+   "texte": "Imagine un escalier : do est la première marche, puis on monte jusqu'au si. À chaque marche, le son devient un peu plus aigu.",
+   "image": "lecon-601-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.57,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-601-3-suite",
+    "au": 7.259,
+    "mot": "aigu"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un nouveau do",
+   "texte": "Quand on arrive en haut, on retrouve un nouveau do, plus aigu que le premier. Cette suite de notes s'appelle une gamme.",
+   "image": "lecon-601-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.82,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.968,
+     "mot": "gamme",
+     "texte": "C'est une gamme",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes des premières syllabes d'un chant en latin. Au début, on disait « ut » au lieu de « do » !",
+   "image": "lecon-601-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.69,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-601-5-suite",
+    "au": 7.803,
+    "mot": "disait"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Il y a sept noms de notes, toujours dans le même ordre. Après le si, on recommence : do ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-601.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.813,
+     "mot": "noms",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.533,
+     "mot": "sept",
+     "texte": "7 notes, toujours dans l'ordre",
+     "x": 0.21,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.113
+    },
+    {
+     "type": "badge",
+     "au": 5.113,
+     "mot": "recommence",
+     "texte": "Après si, on recommence : do",
+     "x": 0.213,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

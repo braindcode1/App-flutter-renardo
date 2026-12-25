@@ -1,0 +1,236 @@
+{
+ "num": 566,
+ "titre": "Garçons, filles : on choisit ses jeux",
+ "matiere": "Mon corps et les autres",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "scénario à relire ; temps estimés, à recaler sur la voix avec les repères « mot »",
+ "duree_estimee": 56,
+ "deja_dit": null,
+ "a_enregistrer": [
+  "Le rose, la danse, le foot, les robots… Et si c'était pour tout le monde ?",
+  "Il n'y a pas de jeux de filles ou de garçons. Je choisis ce qui me plaît, et je laisse les autres choisir.",
+  "Ce sont des idées toutes faites. On les appelle des stéréotypes. Puis demande-toi : « Est-ce vrai pour tout le monde ? » Non !",
+  "Une fille peut adorer les robots, un garçon peut adorer danser ou s'occuper d'un poupon.",
+  "On choisit un jeu parce qu'il nous plaît. Et si quelqu'un se moque ? On peut répondre : « J'aime ça, et j'ai le droit. »",
+  "Il y a environ cent ans, certains magasins américains conseillaient le rose pour les garçons. Les couleurs n'appartiennent à personne !"
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 566",
+   "texte": "Bonjour ! Le rose, la danse, le foot, les robots… Et si c'était pour tout le monde ? C'est parti !",
+   "image": "lecon-566-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.69,
+     "mot": "robots",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Garçons, filles : on choisit ses jeux"
+    },
+    {
+     "type": "badge",
+     "au": 5.21,
+     "mot": "monde",
+     "texte": "Pour tout le monde !",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des idées toutes faites",
+   "texte": "Ce sont des idées toutes faites. On les appelle des stéréotypes. Puis demande-toi : « Est-ce vrai pour tout le monde ? » Non !",
+   "image": "lecon-566-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.91,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.72,
+     "mot": "stereotypes",
+     "texte": "Des stéréotypes",
+     "x": 0.325,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.37
+    },
+    {
+     "type": "badge",
+     "au": 6.37,
+     "mot": "vrai",
+     "texte": "Est-ce vrai pour tout le monde ?",
+     "x": 0.188,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-566-2-suite",
+    "au": 6.37,
+    "mot": "vrai"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun ses goûts",
+   "texte": "Une fille peut adorer les robots, un garçon peut adorer danser ou s'occuper d'un poupon.",
+   "image": "lecon-566-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.48,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-566-3-suite",
+    "au": 2.5,
+    "mot": "garcon"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je réponds",
+   "texte": "On choisit un jeu parce qu'il nous plaît. Et si quelqu'un se moque ? On peut répondre : « J'aime ça, et j'ai le droit. »",
+   "image": "lecon-566-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.75,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.37,
+     "mot": "plait",
+     "texte": "Parce qu'il me plaît",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.22
+    },
+    {
+     "type": "badge",
+     "au": 7.22,
+     "mot": "droit",
+     "texte": "J'ai le droit",
+     "x": 0.375,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Il y a environ cent ans, certains magasins américains conseillaient le rose pour les garçons. Les couleurs n'appartiennent à personne !",
+   "image": "lecon-566-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.93,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.29,
+     "mot": "personne",
+     "texte": "Les couleurs sont à tous",
+     "x": 0.255,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Il n'y a pas de jeux de filles ou de garçons. Je choisis ce qui me plaît, et je laisse les autres choisir. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-566-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.43,
+     "mot": "choisis",
+     "geste": "Coeur"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.43,
+     "mot": "choisis",
+     "texte": "Je choisis ce qui me plaît",
+     "x": 0.252,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.15
+    },
+    {
+     "type": "badge",
+     "au": 7.15,
+     "mot": "autres",
+     "texte": "Et les autres choisissent aussi",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

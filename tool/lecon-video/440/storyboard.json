@@ -1,0 +1,195 @@
+{
+ "num": 440,
+ "titre": "Les doubles et les amis de 10",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 440",
+   "texte": "Bonjour ! Il manque 3 œufs pour remplir ma boîte de 10. J'en ai donc 7 ! C'est parti !",
+   "image": "lecon-440-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.13,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.01,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les doubles et les amis de 10"
+    },
+    {
+     "type": "badge",
+     "au": 3.73,
+     "texte": "7 œufs + 3 places vides = 10",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les amis de 10",
+   "texte": "Regarde une boîte de dix œufs. S'il y a 7 œufs, il reste 3 places vides, car 7 + 3 = 10.",
+   "image": "lecon-440-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.17,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-440-2-suite",
+    "au": 5.12
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le double",
+   "texte": "Le double d'un nombre, c'est ce nombre ajouté à lui-même. Le double de 6, c'est 6 + 6 = 12.",
+   "image": "lecon-440-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.81,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.54,
+     "texte": "Le double : 6 et encore 6",
+     "x": 0.257,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-440-3-suite",
+    "au": 3.38
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Passer par 10",
+   "texte": "Pour faire 8 + 5, je remplis d'abord la boîte : 8 + 2 = 10. Il reste 3 à ajouter : 10 + 3 = 13.",
+   "image": "lecon-440-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.29,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-440-4-suite",
+    "au": 3.13
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Cinq est un nombre spécial : il est son propre ami de 10, car 5 + 5 = 10. C'est donc aussi un double !",
+   "image": "lecon-440-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.91,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.02,
+     "texte": "5 + 5 : un double et un ami de 10",
+     "x": 0.193,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-440-5-suite",
+    "au": 4.82
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Deux nombres amis de dix font dix ensemble, comme sept et trois. Le double de six, c'est six plus six : douze. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-440-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.71,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.13,
+     "texte": "7 + 3 = 10",
+     "x": 0.395,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.67
+    },
+    {
+     "type": "badge",
+     "au": 5.67,
+     "texte": "Le double de 6 : 12",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

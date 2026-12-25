@@ -1,0 +1,239 @@
+{
+ "num": 612,
+ "titre": "Beethoven et l'Ode à la joie",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 59,
+ "deja_dit": "assets/voix/cours-612.mp3",
+ "a_enregistrer": [
+  "Vers 30 ans, il comprend qu'il devient sourd. Mais il continue de composer : il entend la musique dans sa tête.",
+  "En 1824, on joue à Vienne sa Neuvième symphonie. À la fin, un chœur chante l'Ode à la joie, sur un poème de Schiller qui dit que tous les humains peuvent devenir frères.",
+  "Son thème, la mélodie principale, est simple : les notes se suivent, presque sans saut. Il commence ainsi : mi, mi, fa, sol, sol, fa, mi, ré.",
+  "La mélodie de l'Ode à la joie est l'hymne européen. Il se joue sans paroles : l'Europe a beaucoup de langues, mais la musique parle à tous."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 612",
+   "texte": "Bonjour ! Il n'entendait presque plus, et pourtant il a écrit une des musiques les plus célèbres du monde ! C'est parti !",
+   "image": "assets/images/musique/cours-612.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.171,
+     "mot": "entendait",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Beethoven et l'Ode à la joie"
+    },
+    {
+     "type": "badge",
+     "au": 4.251,
+     "mot": "musiques",
+     "texte": "L'Ode à la joie",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Il devient sourd",
+   "texte": "Vers 30 ans, il comprend qu'il devient sourd. Mais il continue de composer : il entend la musique dans sa tête.",
+   "image": "lecon-612-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.73,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.8,
+     "mot": "tete",
+     "texte": "La musique est dans sa tête",
+     "x": 0.224,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-612-2-suite",
+    "au": 5.8,
+    "mot": "tete"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Vienne, 1824",
+   "texte": "En 1824, on joue à Vienne sa Neuvième symphonie. À la fin, un chœur chante l'Ode à la joie, sur un poème de Schiller qui dit que tous les humains peuvent devenir frères.",
+   "image": "lecon-612-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.74,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.531,
+     "mot": "poeme",
+     "texte": "Un poème de Schiller",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-612-3-suite",
+    "au": 4.771,
+    "mot": "chante"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le thème",
+   "texte": "Son thème, la mélodie principale, est simple : les notes se suivent, presque sans saut. Il commence ainsi : mi, mi, fa, sol, sol, fa, mi, ré.",
+   "image": "lecon-612-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 6.3,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.433,
+     "mot": "commence",
+     "texte": "Des notes voisines",
+     "x": 0.303,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-612-4-suite",
+    "au": 6.633,
+    "mot": "mi@1"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La mélodie de l'Ode à la joie est l'hymne européen. Il se joue sans paroles : l'Europe a beaucoup de langues, mais la musique parle à tous.",
+   "image": "lecon-612-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.05,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.089,
+     "mot": "europeen",
+     "texte": "L'hymne européen",
+     "x": 0.306,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.569
+    },
+    {
+     "type": "badge",
+     "au": 4.569,
+     "mot": "paroles",
+     "texte": "Sans paroles",
+     "x": 0.356,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Beethoven a composé l'Ode à la joie. Elle parle de fraternité, et c'est aujourd'hui l'hymne de l'Europe. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-612.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.479,
+     "mot": "fraternite",
+     "geste": "Coeur"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.179,
+     "mot": "joie",
+     "texte": "Ludwig van Beethoven",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.219
+    },
+    {
+     "type": "badge",
+     "au": 6.219,
+     "mot": "hymne",
+     "texte": "L'hymne de l'Europe",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

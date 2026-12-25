@@ -1,0 +1,218 @@
+{
+ "num": 550,
+ "titre": "Le circuit en symboles",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 550",
+   "texte": "Bonjour ! Plus besoin de dessiner une vraie ampoule : un rond et une croix suffisent ! C'est parti !",
+   "image": "assets/images/techno/cours-550.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.77,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.14,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le circuit en symboles"
+    },
+    {
+     "type": "badge",
+     "au": 3.19,
+     "texte": "La lampe : un rond et une croix",
+     "x": 0.2,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La pile et la lampe",
+   "texte": "La pile : deux traits parallèles, un long pour la borne + et un court pour la borne −. La lampe : un rond avec une croix.",
+   "image": "lecon-550-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.76,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.48,
+     "texte": "Long : borne +",
+     "x": 0.346,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.08
+    },
+    {
+     "type": "badge",
+     "au": 4.08,
+     "texte": "Court : borne −",
+     "x": 0.341,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.6
+    },
+    {
+     "type": "badge",
+     "au": 7.6,
+     "texte": "Un rond avec une croix",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-550-2-suite",
+    "au": 5.84
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Moteur, interrupteur",
+   "texte": "Le moteur : un rond avec la lettre M. L'interrupteur : un trait qui se lève ou se ferme.",
+   "image": "lecon-550-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-550-3-suite",
+    "au": 3.16
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "On échange",
+   "texte": "Et si on échange la place de la lampe et de l'interrupteur ? Tout marche pareil : dans une seule boucle, l'ordre ne change rien.",
+   "image": "lecon-550-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.94,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.85,
+     "texte": "Une seule boucle : même résultat",
+     "x": 0.175,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-550-4-suite",
+    "au": 3.25
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Grâce aux mêmes symboles, un élève français et une élève japonaise peuvent lire le même schéma sans parler la même langue.",
+   "image": "lecon-550-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.33,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.58,
+     "texte": "Les mêmes symboles pour tous",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Sur un schéma électrique, la lampe est un rond avec une croix. Tout le monde utilise les mêmes symboles. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-550.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.56,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.69,
+     "texte": "La lampe : un rond avec une croix",
+     "x": 0.177,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.64
+    },
+    {
+     "type": "badge",
+     "au": 5.64,
+     "texte": "Les mêmes symboles pour tous",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

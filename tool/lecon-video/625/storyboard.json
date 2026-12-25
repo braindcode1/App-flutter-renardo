@@ -1,0 +1,229 @@
+{
+ "num": 625,
+ "titre": "La polyphonie",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 58,
+ "deja_dit": "assets/voix/cours-625.mp3",
+ "a_enregistrer": [
+  "Quand on entend plusieurs voix différentes en même temps, c'est une polyphonie.",
+  "Le bourdon : une voix tient une seule note pendant que l'autre chante. L'ostinato : une voix répète sans cesse un petit motif.",
+  "Le canon : les voix chantent la même mélodie en décalé. Le contrepoint : chaque voix a sa propre mélodie.",
+  "Dans un chœur, on trouve souvent quatre pupitres, du plus aigu au plus grave : soprano, alto, ténor, basse.",
+  "Le cantu in paghjella, un chant polyphonique corse à trois voix transmis à l'oral, est inscrit depuis 2009 au patrimoine culturel immatériel de l'UNESCO."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 625",
+   "texte": "Bonjour ! Plusieurs mélodies en même temps, et pourtant tout s'accorde ! C'est parti !",
+   "image": "assets/images/musique/cours-625.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.231,
+     "mot": "accorde",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La polyphonie"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "melodies",
+     "texte": "Plusieurs mélodies à la fois",
+     "x": 0.227,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Plusieurs voix",
+   "texte": "Quand on entend plusieurs voix différentes en même temps, c'est une polyphonie.",
+   "image": "lecon-625-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Bourdon et ostinato",
+   "texte": "Le bourdon : une voix tient une seule note pendant que l'autre chante. L'ostinato : une voix répète sans cesse un petit motif.",
+   "image": "lecon-625-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.62,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.64,
+     "mot": "tient",
+     "texte": "Une seule note, tenue",
+     "x": 0.277,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.2
+    },
+    {
+     "type": "badge",
+     "au": 7.2,
+     "mot": "motif",
+     "texte": "Un petit motif répété",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-625-3-suite",
+    "au": 4.28,
+    "mot": "ostinato"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Canon et contrepoint",
+   "texte": "Le canon : les voix chantent la même mélodie en décalé. Le contrepoint : chaque voix a sa propre mélodie.",
+   "image": "lecon-625-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.98,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-625-4-suite",
+    "au": 3.907,
+    "mot": "contrepoint"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Quatre pupitres",
+   "texte": "Dans un chœur, on trouve souvent quatre pupitres, du plus aigu au plus grave : soprano, alto, ténor, basse.",
+   "image": "lecon-625-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.45,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le cantu in paghjella, un chant polyphonique corse à trois voix transmis à l'oral, est inscrit depuis 2009 au patrimoine culturel immatériel de l'UNESCO.",
+   "image": "lecon-625-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.04,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.146,
+     "mot": "inscrit",
+     "texte": "Un trésor de l'UNESCO",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La polyphonie, c'est chanter ou jouer plusieurs voix différentes ensemble. Chacun tient la sienne et écoute celle des autres. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-625.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.336,
+     "mot": "chanter",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.456,
+     "mot": "voix",
+     "texte": "Plusieurs voix différentes",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.296
+    },
+    {
+     "type": "badge",
+     "au": 6.296,
+     "mot": "ecoute",
+     "texte": "Je tiens ma voix et j'écoute",
+     "x": 0.232,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

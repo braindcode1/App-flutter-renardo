@@ -1,0 +1,200 @@
+{
+ "num": 623,
+ "titre": "Lire une petite partition",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-623.mp3",
+ "a_enregistrer": [
+  "On regarde d'abord la clé, puis le chiffrage, par exemple 4/4 : le chiffre du haut dit qu'il y a quatre temps par mesure, celui du bas qu'un temps vaut une noire.",
+  "Les barres de mesure séparent les mesures. Les figures donnent la durée : la ronde dure quatre temps, la blanche deux, la noire un, la croche un demi.",
+  "Dans une mesure à 4/4, le total fait toujours quatre temps, silences compris.",
+  "Méthode : dis le rythme, nomme les notes, puis chante les deux ensemble, lentement."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 623",
+   "texte": "Bonjour ! Clé de sol, quatre temps, première note : ta partition t'attend ! C'est parti !",
+   "image": "assets/images/musique/cours-623.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.011,
+     "mot": "cle",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Lire une petite partition"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "mot": "quatre",
+     "texte": "Clé, chiffrage, première note",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Clé et chiffrage",
+   "texte": "On regarde d'abord la clé, puis le chiffrage, par exemple 4/4 : le chiffre du haut dit qu'il y a quatre temps par mesure, celui du bas qu'un temps vaut une noire.",
+   "image": "lecon-623-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.2,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-623-2-suite",
+    "au": 5.6,
+    "mot": "haut"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les durées",
+   "texte": "Les barres de mesure séparent les mesures. Les figures donnent la durée : la ronde dure quatre temps, la blanche deux, la noire un, la croche un demi.",
+   "image": "lecon-623-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    },
+    {
+     "au": 5.84,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-623-3-suite",
+    "au": 4.424,
+    "mot": "ronde"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Toujours quatre temps",
+   "texte": "Dans une mesure à 4/4, le total fait toujours quatre temps, silences compris.",
+   "image": "lecon-623-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.674,
+     "mot": "silences",
+     "texte": "Les silences comptent aussi",
+     "x": 0.222,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ma méthode",
+   "texte": "Méthode : dis le rythme, nomme les notes, puis chante les deux ensemble, lentement.",
+   "image": "lecon-623-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.752,
+     "mot": "lentement",
+     "texte": "Lentement !",
+     "x": 0.364,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une partition se lit de gauche à droite. La mesure regroupe les temps, et le chiffrage dit combien il y en a. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-623.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.101,
+     "mot": "lit",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.101,
+     "mot": "lit",
+     "texte": "De gauche à droite",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.801
+    },
+    {
+     "type": "badge",
+     "au": 3.801,
+     "mot": "mesure",
+     "texte": "Mesure : un groupe de temps",
+     "x": 0.214,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "num": 592,
+ "titre": "Ma voix parlée, ma voix chantée",
+ "matiere": "La musique",
+ "couleur": "#9D174D",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "duree_estimee": 53,
+ "deja_dit": "assets/voix/cours-592.mp3",
+ "a_enregistrer": [
+  "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes. Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
+  "Inspire par le nez, puis souffle lentement, comme sur une bougie. Fais ensuite une sirène toute douce, du grave vers l'aigu : « ouuuu ».",
+  "Attention, chanter, ce n'est pas crier ! Crier fatigue la gorge.",
+  "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales."
+ ],
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 592",
+   "texte": "Bonjour ! Je parle, je chuchote, je chante : ma voix sait faire plein de choses ! C'est parti !",
+   "image": "assets/images/musique/cours-592.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.171,
+     "mot": "chuchote",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma voix parlée, ma voix chantée"
+    },
+    {
+     "type": "badge",
+     "au": 3.271,
+     "mot": "chante",
+     "texte": "Ma voix sait tout faire !",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Parler ou chanter",
+   "texte": "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes. Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
+   "image": "lecon-592-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.39,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-592-2-suite",
+    "au": 5.28,
+    "mot": "chantee"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je m'échauffe",
+   "texte": "Inspire par le nez, puis souffle lentement, comme sur une bougie. Fais ensuite une sirène toute douce, du grave vers l'aigu : « ouuuu ».",
+   "image": "lecon-592-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.18,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.788,
+     "mot": "nez",
+     "texte": "Doucement, par le nez",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.868
+    },
+    {
+     "type": "badge",
+     "au": 4.868,
+     "mot": "sirene",
+     "texte": "La sirène toute douce",
+     "x": 0.278,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-592-3-suite",
+    "au": 4.868,
+    "mot": "sirene"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Chanter sans crier",
+   "texte": "Attention, chanter, ce n'est pas crier ! Crier fatigue la gorge.",
+   "image": "lecon-592-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.252,
+     "mot": "fatigue",
+     "texte": "Crier fatigue la gorge",
+     "x": 0.281,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales.",
+   "image": "lecon-592-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.08,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.716,
+     "mot": "vibrent",
+     "texte": "Ils vibrent très vite",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.196
+    },
+    {
+     "type": "badge",
+     "au": 5.196,
+     "mot": "appelle",
+     "texte": "Les cordes vocales",
+     "x": 0.303,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-592-5-suite",
+    "au": 2.716,
+    "mot": "vibrent"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Quand je chante, je tiens les sons plus longtemps. Avant de chanter, je réveille ma voix tout doucement. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/musique/cours-592.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.524,
+     "mot": "chante",
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.224,
+     "mot": "tiens",
+     "texte": "Je tiens les sons",
+     "x": 0.326,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.204
+    },
+    {
+     "type": "badge",
+     "au": 5.204,
+     "mot": "reveille",
+     "texte": "Je réveille ma voix",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
