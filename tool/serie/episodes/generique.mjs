@@ -22,7 +22,9 @@ const P = [
 /** Les paroles qui tombent entre deux instants, à l'heure de la scène ; `par` : qui les chante à l'image. */
 const paroles = (a, z, par) => P.flatMap(l => { const w = l.filter(q => q[1] >= a - .02 && q[1] < z); return w.length ? [{ chante: w.map(q => q[0]).join(' '), mots: w.map(([x, u, v]) => [x, +(u - a).toFixed(2), +(Math.min(v, z) - a).toFixed(2)]), par }] : [] })
 const scene = (a, z, o, script, par) => ({ fondu: .01, debut: 0, ...o, script: [...paroles(a, z, par), ...script, { attend: +(z - a).toFixed(3) - (o.deja || 0) }], fin: 0 })
-const equipe = () => { const v = C.filter(c => !c.voix), gr = v.filter(c => c.saute), pe = v.filter(c => !c.saute), rang = (L, z, e) => L.map((c, i) => [c.id, { ...c.fait([(i - (L.length - 1) / 2) * e, z]), ry: 0 }]); return Object.fromEntries([...rang(pe, .3, pe.length > 4 ? .46 : .58), ...rang(gr, -1, 1.5)]) }
+const equipe = () => { const v = C.filter(c => !c.voix), gr = v.filter(c => c.saute), pe = v.filter(c => !c.saute), rang = (L, z, e) => L.map((c, i) => [c.id, { ...c.fait([(i - (L.length - 1) / 2) * e, z]), ry: 0 }]); const e = pe.length > 4 ? .46 : .58, bord = (pe.length - 1) / 2 * e + .72
+  // un ou deux grands invités : sur les côtés, jamais cachés derrière les enfants
+  return Object.fromEntries([...rang(pe, .3, e), ...(gr.length > 2 ? rang(gr, -1, 1.5) : gr.map((c, i) => [c.id, { ...c.fait([i ? -bord : bord, -.15]), ry: 0 }]))]) }
 const fete = (depuis = 0) => C.filter(c => !c.voix).flatMap((c, i) => c.geste ? [{ geste: c.id, nom: c.geste, retard: depuis + i * .1 }] : [])
 const saut = (c, a, z) => { if (!c.saute) return []; const r = [], [x, y] = [0, 0]; for (let t = a; t < z - .4; t += .94) r.push({ va: c.id, a: [x, y, c.saute], d: .24, retard: t }, { va: c.id, a: [x, y, 0], d: .24, retard: t + .24 }); return r }
 const EL = [['Terre', '#2c8a1c', 19.55], ['Feu', '#e8380a', 20.6], ['Eau', '#0a55d8', 21.1], ['Air', '#5fc6e8', 21.7], ['Éther', '#6a22e0', 23.15], ['Amour', '#ea2c80', 24.35], ['Lumière', '#ffb400', 25.85]]

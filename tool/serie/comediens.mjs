@@ -28,6 +28,7 @@ export const COMEDIENS = {
   Citronella: { surnom: 'La scientifique qui pétille', id: 'citronella', fait: p => prof('citron', p), geste: 'Idee', decor: ['laboratoire', .6] },
   Bourdon: { surnom: 'Le numéro un, un facteur très poilu', id: 'bourdon', fait: p => objet('bourdon18', p, { h: .8, n: 1, borne: 40, dodo: 3, tetu: false }), decor: ['jardin-fleurs', .6], saute: .3 },
   Cannelle: { surnom: 'La professeure qui défend les bourdons', id: 'cannelle', fait: p => prof('ecureuil', p), geste: 'Saluer', decor: ['potager', .6] },
+  'Roi Caillasse': { surnom: 'Le roi qui range les prairies', id: 'roi-caillasse', fait: forme('vilain-caillou', 1), decor: ['foret-printemps', .6], saute: .2 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
