@@ -1,0 +1,60 @@
+{
+ "titre": "La luciole de métal",
+ "lecon": 282,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une ampoule se prend pour une luciole.",
+  "n1": "Dans la nuit, une ampoule éteinte rêve qu'elle est une luciole.",
+  "n2": "La pile a un plus et un moins. Depuis mardi, ils ne se parlent plus.",
+  "n3": {
+   "texte": "Une pile a deux bornes, et une ampoule a deux contacts : le culot et le plot.",
+   "voix": "cours-282",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Pour allumer l'ampoule, chaque borne de la pile doit toucher un contact différent.",
+   "voix": "cours-282",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Le plus a touché le plot. Le moins a touché le culot. Personne n'a dit pardon. Ça s'est allumé quand même.",
+  "n6": "Une vraie luciole est passée. Elle a hésité. Puis elle lui a dit bonsoir."
+ },
+ "Ampoule": {
+  "a1": "Bzz. Bzz. Je vole. Enfin… je crois.",
+  "a2": "Ça chatouille. Mais ça n'éclaire pas.",
+  "a3": "Oh… Je vois mes amis. Et eux, ils me voient !"
+ },
+ "Plus": {
+  "p1": "Dites au Moins que c'est moi, le plus important.",
+  "p2": "Sans moi, tu ne fais pas de lumière. Sans toi… moi non plus."
+ },
+ "Moins": {
+  "m1": "Dites au Plus que je m'en moque. Plus que lui.",
+  "m2": "Tu vois ? Quand tu veux, tu es moins bête."
+ },
+ "Lina": {
+  "l1": "Le plot, c'est la pointe, en dessous. Le culot, c'est le métal, autour.",
+  "l2": "Avec une petite pile, on peut. Avec une prise, jamais !",
+  "l3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  }
+ },
+ "Noé": {
+  "o1": "Je touche le plus… Rien. Je touche le moins… Rien.",
+  "o2": {
+   "texte": "Abracadabra !",
+   "voix": "avatar-garcon-magie"
+  },
+  "o3": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  }
+ },
+ "Solène": {
+  "s1": "Une lumière de plus dans ma nuit."
+ }
+}

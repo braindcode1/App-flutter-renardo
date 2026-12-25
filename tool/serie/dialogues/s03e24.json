@@ -1,0 +1,54 @@
+{
+ "titre": "La lampe gourmande",
+ "lecon": 543,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une lampe mange toute la nuit.",
+  "n1": "Une lampe mange de l'énergie toute la nuit. Le matin, elle n'est même pas grosse.",
+  "n2": "Sous la ville, la montagne de feu chauffe et éclaire tout le monde. Ce soir, elle n'en peut plus.",
+  "n3": {
+   "texte": "Pour fonctionner, un objet a besoin d'énergie.",
+   "voix": "cours-543",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil.",
+   "voix": "cours-543",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Une fenêtre s'est éteinte. Puis dix. Puis cent. Et au-dessus de la ville, on a revu les étoiles.",
+  "n6": "Elles étaient là depuis le début. Elles attendaient poliment qu'on éteigne."
+ },
+ "Lampe": {
+  "a1": "Encore un peu de lumière… Pour personne… Miam.",
+  "a2": "Tiens. Éteinte, je rêve mieux."
+ },
+ "Volcan": {
+  "v1": "Trente lampes pour une chambre vide… Je suis fatigué, moi.",
+  "v2": "Ah… Merci. Je crois que je vais ronfler."
+ },
+ "Lina": {
+  "l1": "Chaque objet allumé consomme de l'énergie. Alors, quand on sort, on éteint !",
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  }
+ },
+ "Noé": {
+  "o1": "J'ai laissé la lumière pour mon poisson. Il lit, le soir.",
+  "o2": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o3": {
+   "texte": "Bonne nuit !",
+   "voix": "avatar-garcon-bonne-nuit"
+  }
+ },
+ "Solène": {
+  "s1": "Éteins une lampe, il reste mille étoiles."
+ }
+}

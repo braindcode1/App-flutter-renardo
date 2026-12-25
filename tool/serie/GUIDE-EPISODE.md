@@ -56,3 +56,11 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 - **La voix d'Écho** est celle de Noé passée dans un filtre (`FILTRES`, `decouper.py`) : aucun crédit de plus. Ses 80 petites phrases gratuites sont `avatar-robot-*`. Noé et Écho dans le même épisode : deux enregistrements, départagés par leur texte.
 - `teinte: '#2f7bff'` donne une autre couleur à un petit animal (le chien bleu de s04e05).
 - `cours-NN` qui contiennent « I.A. » : l'écrire « IA » dans le dialogue et compter les phrases comme si c'était un seul mot.
+
+### Fermer les yeux
+
+`{ humeur: 'noe', est: 'ferme' }` ferme les yeux d'un élève ou d'un professeur, jusqu'à l'humeur suivante (`content`, `joie`…). Voir s03e18, scène 2.
+
+### Marcher plié en avant
+
+`eleve('lina', place, { courbe: .5 })` : le personnage se penche quand il marche (sous une fumée, sous une branche) et se redresse à l'arrêt. Voir s03e21, scène 3.

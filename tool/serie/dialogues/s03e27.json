@@ -1,0 +1,28 @@
+{
+ "titre": "Le bug de minuit",
+ "lecon": 547,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… à minuit, un robot chante à l'envers.",
+  "n1": "À minuit pile, Tilt chante sa chanson à l'envers. Ce n'est pas laid. C'est inquiétant.",
+  "n2": "Il y a une erreur dans son programme. Elle est minuscule, comme une miette.",
+  "n3": {"texte": "Pour corriger un programme, je le teste, je change une seule instruction, puis je le teste encore.", "voix": "cours-547", "phrases": [3]},
+  "n4": "Première ligne : juste. Deuxième ligne : juste. À la troisième, quelqu'un a écrit : à l'envers.",
+  "n5": "Tilt chante à l'endroit. Mais il a gardé un petit refrain à l'envers. Celui-là, c'est pour lui."
+ },
+ "Tilt": {
+  "t1": "Lune la de clair au ! Oh… Ce n'est pas dans cet ordre.",
+  "t2": "Je suis cassé ? Je suis raté ?",
+  "t3": "Au clair de la lune ! Oh. C'est moi, ça ?"
+ },
+ "Noé": {
+  "o1": "Moi, je me trompe tous les jours. Ça ne m'empêche pas de chanter.",
+  "o2": {"texte": "J'ai une idée !", "voix": "avatar-garcon-idee"}
+ },
+ "Lina": {
+  "l1": "Tu n'es pas raté. Tu as une ligne à corriger. Une seule !",
+  "l2": {"texte": "On danse !", "voix": "avatar-fille-danse"}
+ },
+ "Solène": {
+  "s1": "Se tromper, c'est commencer. Corriger, c'est continuer."
+ }
+}

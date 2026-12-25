@@ -1,0 +1,55 @@
+{
+ "titre": "La prise qui chuchotait",
+ "lecon": 286,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une prise a une drôle de petite tête.",
+  "n1": "Une prise de courant ressemble à un petit visage. C'est justement pour ça qu'il faut se méfier.",
+  "n2": "Ce soir-là, un Brumeux s'est glissé derrière le mur. Il avait pris une toute petite voix.",
+  "n3": {
+   "texte": "L'électricité des prises est très dangereuse : on n'y met jamais les doigts ni un objet.",
+   "voix": "cours-286",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "L'eau conduit l'électricité, alors on ne touche jamais un appareil électrique avec les mains mouillées.",
+   "voix": "cours-286",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Noé a reculé d'un pas. C'est le pas le plus courageux de la saison.",
+  "n6": "Bruno a mis un cache sur la prise. Elle a l'air de dormir. C'est très bien comme ça."
+ },
+ "Grand Brumeux": {
+  "b1": "Viens… Approche ton doigt… C'est pour rire…",
+  "b2": "Personne ne vient jamais jouer avec moi…"
+ },
+ "Bruno": {
+  "u1": "Un fil abîmé ? Je coupe le courant, et je le change. Tu as bien fait de m'appeler."
+ },
+ "Lina": {
+  "l1": "Prise, eau, fil abîmé : on ne touche pas. On appelle un adulte !",
+  "l2": "Joue à cache-cache avec nous ! Dans le brouillard, tu vas gagner.",
+  "l3": {
+   "texte": "Je me cache, compte jusqu'à trois !",
+   "voix": "avatar-fille-cache"
+  }
+ },
+ "Noé": {
+  "o1": "Non. Avec moi, ça ne prend pas.",
+  "o2": "J'étais curieux. Et j'ai reculé quand même.",
+  "o3": {
+   "texte": "Non, non !",
+   "voix": "avatar-garcon-non"
+  },
+  "o4": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-garcon-compter"
+  }
+ },
+ "Solène": {
+  "s1": "Reculer, parfois, c'est avancer."
+ }
+}

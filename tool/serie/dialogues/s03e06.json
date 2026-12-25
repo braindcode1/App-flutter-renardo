@@ -1,0 +1,73 @@
+{
+ "titre": "La charrette aux roues carrées",
+ "lecon": 288,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une charrette a des roues carrées, et mal aux coins.",
+  "n1": "Baptiste vient d'inventer la roue carrée. Il en est très fier. Elle, un peu moins.",
+  "n2": "Le marché est à dix minutes. Ils ont mis trois heures.",
+  "n3": "Les tomates sont arrivées. Les carottes aussi. Toutes ensemble, dans la même purée.",
+  "n4": "Noé a retiré un coin. C'était presque une bonne idée.",
+  "n5": {
+   "texte": "Une roue tourne autour d'un axe placé en son centre.",
+   "voix": "cours-288",
+   "phrases": [
+    2
+   ]
+  },
+  "n6": {
+   "texte": "Faire rouler un objet est bien plus facile que le faire glisser.",
+   "voix": "cours-288",
+   "phrases": [
+    3
+   ]
+  },
+  "n7": "La charrette file. Elle ne dit plus aïe. Elle chante.",
+  "n8": "Et la roue carrée ? Elle ne roule toujours pas. C'est ce qu'on demande à une table."
+ },
+ "Baptiste": {
+  "b1": "Une roue carrée ! Bien plus facile à garer !",
+  "b2": "J'y ai travaillé tout l'hiver. Elle ne sert donc à rien ?",
+  "b3": "Elle ne bouge pas d'un millimètre. J'ai toujours su qu'elle avait du talent."
+ },
+ "Charrette": {
+  "c1": "Garée, je suis très bien. C'est quand j'avance.",
+  "c2": "Aïe. Aïe. Aïe. Aïe. Et ça, c'est un seul tour.",
+  "c3": "Aïe. Aïe. Aïe. Merci. Ça en fait un de moins.",
+  "c4": "Oh… Là, j'ai le mal de mer.",
+  "c5": "Oh ! Le sol est doux. Il a toujours été doux ?"
+ },
+ "Pommeline": {
+  "p1": "J'avais commandé des légumes. Pas de la soupe.",
+  "p2": "Huit heures. Pile à l'heure. Et entiers !"
+ },
+ "Lina": {
+  "l1": "Ce sont les coins qui cognent ! Et si on les enlevait tous ?",
+  "l2": "L'axe n'est pas au milieu ! Il faut le mettre bien au centre.",
+  "l3": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l4": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-garcon-bon-appetit"
+  },
+  "o2": "Quatre coins, c'est trop. Trois, c'est mieux !",
+  "o3": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  },
+  "o4": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  }
+ },
+ "Solène": {
+  "s1": "Ça roule jusqu'ici. J'entends la chanson."
+ }
+}
