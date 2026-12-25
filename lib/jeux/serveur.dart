@@ -23,6 +23,7 @@ class ServeurJeux {
     if (chemin.contains('..')) return null;
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
+    if (chemin == '/choeur') return 'assets/jeux/choeur.html'; // la chanson du passage de classe
     if (chemin == '/recre') return 'assets/jeux/recre.html'; // la cour de récré : l'avatar et les jeux
     // les jeux de cuisine de la cantine
     if (RegExp(r'^/cantine/jeux/(play\.html|sdk\.(js|css)|fonts/[A-Za-z0-9-]+\.woff2|games/[a-z-]+/(img/)?[a-z0-9-]+\.(js|webp|mp3))$').hasMatch(chemin)) return 'assets$chemin';
@@ -36,7 +37,7 @@ class ServeurJeux {
     // la voix de Renardeau qui raconte les contes
     if (chemin == '/voix/bouches.json') return 'assets/voix/bouches.json'; // les lèvres des joueurs de la récré
     if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js', '/scene-choeur.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
     // la présentation de la première ouverture (jeux-src/demo.js)
     if (chemin == '/gsap.min.js') return 'assets/jeux/gsap.min.js';
@@ -109,6 +110,9 @@ class ServeurJeux {
         path: '/recre',
         queryParameters: {'jeu': jeu, 'mode': mode, 'cote': '$cote', 'a': a.id, 'na': a.nom, if (b != null) ...{'b': b.id, 'nb': b.nom}, 'ta': ?tenueA, 'tb': ?tenueB, 'va': ?voixA, 'vb': ?voixB},
       );
+
+  /// Adresse de la chanson du passage de classe (jeux-src/scene-choeur.js) : une danse par classe, une lumière par métal.
+  Uri adresseChoeur({required List<String> copains, required int danse, required int metal, required String couleur}) => Uri.parse('http://127.0.0.1:${_serveur.port}/choeur?copains=${copains.join(',')}&danse=$danse&metal=$metal&couleur=$couleur');
 
   /// Adresse d'un jeu de cuisine de la cantine.
   Uri adresseMiniJeu(String id) => Uri.parse('http://127.0.0.1:${_serveur.port}/cantine/jeux/play.html?g=$id');
