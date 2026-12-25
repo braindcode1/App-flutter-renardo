@@ -1,0 +1,67 @@
+{
+ "titre": "Le devoir qui s'écrivait tout seul",
+ "lecon": 18,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un cahier sans une seule rature. C'est louche.",
+  "n1": "Ce matin, Noé a rendu un cahier parfait. Pas une rature. C'était louche.",
+  "n2": {
+   "texte": "Si l'IA fait tes devoirs, c'est elle qui apprend… pas toi !",
+   "voix": "cours-18",
+   "phrases": [
+    1,
+    2
+   ]
+  },
+  "n3": {
+   "texte": "L'IA peut te donner un indice. Mais la réponse, c'est toi qui la trouves.",
+   "voix": "cours-18",
+   "phrases": [
+    4,
+    5
+   ]
+  },
+  "n4": {
+   "texte": "Même avec des erreurs, c'est ton travail.",
+   "voix": "cours-18",
+   "phrases": [
+    6
+   ]
+  },
+  "n5": "La porte de la récré ne s'ouvre qu'avec une bonne réponse.",
+  "n6": "Quatre ratures et une tache. C'était un cahier très moche. Et c'était le sien."
+ },
+ "Bruno": {
+  "b1": "Zéro faute. Zéro rature. Et zéro Noé, on dirait.",
+  "b2": "Six fois sept, mon grand ?",
+  "b3": "Quarante-deux ! Et cette fois, c'est dans ta tête."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "C'est moi qui l'ai fait !",
+   "voix": "avatar-garcon-moi-fait"
+  },
+  "o2": "Enfin… c'est moi qui ai appuyé sur le bouton.",
+  "o3": "Euh… bleu ?",
+  "o4": "Quarante et un ? Non. Quarante-trois ? Non plus…",
+  "o5": "Trente-cinq, et encore sept… Quarante-deux !"
+ },
+ "Écho": {
+  "e1": "Devoir fini. En une seconde.",
+  "e2": "Quarante-deux.",
+  "e3": {
+   "texte": "Au revoir !",
+   "voix": "avatar-robot-au-revoir"
+  },
+  "e4": "Un indice : cinq fois sept, trente-cinq."
+ },
+ "Lina": {
+  "l1": "Écho a fait tes exercices. Alors, c'est Écho qui va en récré !",
+  "l2": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-fille-encore"
+  }
+ },
+ "Solène": {
+  "s1": "Ta porte a grincé un peu. C'est le bruit du courage."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "titre": "Le banc à deux places",
+ "lecon": 385,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un banc a deux places, et une seule personne.",
+  "n1": "Sur ce banc, il y a deux places. Une seule est usée.",
+  "n2": "Un vieux crabe y goûte seul depuis l'automne. Il apporte toujours deux tasses. Au cas où.",
+  "n3": "Il dit que c'est pour la vue.",
+  "n4": { "texte": "Aider, ce n'est pas seulement donner de l'argent.", "voix": "cours-385", "phrases": [2] },
+  "n5": { "texte": "On peut aussi donner son temps, ses objets ou un coup de main.", "voix": "cours-385", "phrases": [3] },
+  "n6": "Le premier jour, ils regardent la haie. Le deuxième jour, aussi.",
+  "n7": "Le troisième jour, il pleut. Personne ne s'en va.",
+  "n8": "Le huitième jour, la deuxième place commence à s'user. C'est bon signe.",
+  "n9": "Alors le crabe se rappelle qu'il a des pinces.",
+  "n10": "Maintenant, c'est vraiment pour la vue."
+ },
+ "Noé": {
+  "o1": "Tenez, un coquillage !",
+  "o2": { "texte": "C'est super !", "voix": "avatar-garcon-super" }
+ },
+ "Lina": {
+  "l1": { "texte": "Salut !", "voix": "avatar-fille-salut" },
+  "l2": "Cette place est libre ?",
+  "l3": { "texte": "Viens avec moi !", "voix": "avatar-fille-viens" }
+ },
+ "Dame Tempête": {
+  "t1": "Cette place… elle est libre ?"
+ },
+ "Solène": {
+  "s1": "Demander de l'aide, ce n'est jamais une honte. Même tout bas."
+ }
+}

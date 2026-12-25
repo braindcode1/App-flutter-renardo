@@ -1,0 +1,29 @@
+{
+ "titre": "La liste du dragon exigeant",
+ "lecon": 548,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un dragon de bois commande un pont.",
+  "n1": "Le dragon de bois voulait un pont. Pas n'importe lequel.",
+  "n2": "Trois équipes ont construit trois ponts magnifiques. Aucun n'était bleu.",
+  "n3": {"texte": "Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée.", "voix": "cours-548", "phrases": [2, 3]},
+  "n4": "On a construit. Puis on a tout vérifié, ligne par ligne, avec un crayon.",
+  "n5": "Le pont est bleu. Il tient. Il est seize heures vingt-neuf. Le dragon pleure des copeaux.",
+  "n6": "De l'autre côté du pont, il y avait le goûter. Le dragon n'avait pas osé le dire."
+ },
+ "Dragon": {
+  "d1": "Je le veux solide. Léger. Bleu. Et prêt avant le goûter !",
+  "d2": "Il est très beau. Mais il n'est pas bleu. Je l'avais dit. Tout bas, mais je l'avais dit.",
+  "d3": "C'est exactement mon pont. Personne ne m'avait jamais écouté jusqu'au bout."
+ },
+ "Lina": {
+  "l1": "Écrivons tout avant de construire ! Ce que le pont doit faire, et ce qu'il doit respecter.",
+  "l2": {"texte": "Bravo, bravo !", "voix": "avatar-fille-bravo"}
+ },
+ "Noé": {
+  "o1": "Avant le goûter ? Voilà enfin quelqu'un de sérieux.",
+  "o2": {"texte": "J'ai faim !", "voix": "avatar-garcon-faim"}
+ },
+ "Solène": {
+  "s1": "Bien écouter, c'est déjà construire."
+ }
+}

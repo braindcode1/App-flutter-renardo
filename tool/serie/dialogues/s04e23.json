@@ -1,0 +1,59 @@
+{
+ "titre": "Le géant raide",
+ "lecon": 337,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un géant se réveille trop vite. On entend ses genoux.",
+  "n1": "Un géant s'est réveillé. On a entendu ses genoux depuis la vallée.",
+  "n2": "Il a fait trois pas. Au troisième, la montagne a dit aïe.",
+  "n3": {
+   "texte": "Avant de bouger, je m'échauffe pendant environ dix minutes.",
+   "voix": "cours-337",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Je commence doucement, puis je fais tourner mes chevilles, mes genoux et mes épaules.",
+   "voix": "cours-337",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Dix minutes plus tard, il était souple comme une nouille.",
+  "n6": "Et il a couru.",
+  "n7": "Dans la vallée, toutes les tasses ont applaudi."
+ },
+ "Géant": {
+  "g1": {
+   "texte": "Je suis en pleine forme !",
+   "voix": "avatar-geant-forme"
+  },
+  "g2": "Aïe. Aïe. Et aïe. J'ai dormi cent ans sur le même genou.",
+  "g3": {
+   "texte": "Pardon…",
+   "voix": "avatar-geant-pardon"
+  },
+  "g4": {
+   "texte": "C'est super !",
+   "voix": "avatar-geant-super"
+  },
+  "g5": {
+   "texte": "À vos marques, prêts, partez !",
+   "voix": "avatar-geant-course"
+  }
+ },
+ "Noé": {
+  "o1": "Il est rouillé ?",
+  "o2": {
+   "texte": "Je suis en pleine forme !",
+   "voix": "avatar-garcon-forme"
+  }
+ },
+ "Lina": {
+  "l1": "Non. Il est froid. Un corps, ça se réveille tout doucement.",
+  "l2": "Fais comme nous. La cheville. Le genou. Et les épaules !"
+ },
+ "Solène": {
+  "s1": "Voilà donc ce qui a fait danser mes lustres."
+ }
+}

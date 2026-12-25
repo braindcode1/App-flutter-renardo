@@ -1,0 +1,53 @@
+{
+ "titre": "L'affiche qui parlait trop fort",
+ "lecon": 382,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, une affiche crie sous la pluie. Mais que veut-elle vraiment ?",
+  "n1": "Cette affiche promet le bonheur à tout le monde. Elle est accrochée sous la pluie, avec quatre punaises.",
+  "n2": "Toute la ville en a acheté. Le poulpe a huit bras. Ça fait quatre paires.",
+  "n3": "L'hippocampe saute. Les chaussures, elles, restent par terre.",
+  "n4": {
+   "texte": "Avant de choisir, demande-toi si tu en as vraiment besoin.",
+   "voix": "cours-382",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Silence. On entend la pluie. On entend même les punaises.",
+  "n6": "On lui met un parapluie. Elle ne crie plus. Elle n'a plus besoin.",
+  "n7": "Les chaussures ne volent toujours pas. Mais les fleurs s'y plaisent beaucoup."
+ },
+ "L'affiche": {
+  "a1": "Achetez les chaussures volantes ! Et vous serez heureux !",
+  "a2": "Oui ! Très heureux ! Dépêche-toi !",
+  "a3": "Achetez-en onze !",
+  "a4": "On ne me l'avait jamais demandé.",
+  "a5": "Je crie… parce que j'ai froid.",
+  "a6": "Bonsoir. Je n'ai rien à vendre."
+ },
+ "Noé": {
+  "o1": "J'en veux ! Avec ça, je serai heureux.",
+  "o2": {
+   "texte": "Attention, je m'envole !",
+   "voix": "avatar-garcon-avion"
+  },
+  "o3": "En tout petit, il est écrit : ne volent pas.",
+  "o4": "Des chaussures, j'en ai déjà. Et elles ont des lacets !"
+ },
+ "Lina": {
+  "l1": "C'est une publicité. Elle veut te donner envie d'acheter.",
+  "l2": "Qui veut vendre ? Et qu'est-ce qu'on ne nous montre pas ?",
+  "l3": "Et toi, l'affiche ? Tu es heureuse ?",
+  "l4": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  }
+ },
+ "Dame Tempête": {
+  "t1": "J'en ai acheté dix paires. Et je suis toujours triste.",
+  "t2": "Moi, je peux pleuvoir… un peu moins fort."
+ },
+ "Solène": {
+  "s1": "Ce qui crie très fort a parfois besoin qu'on l'écoute."
+ }
+}

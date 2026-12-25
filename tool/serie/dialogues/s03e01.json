@@ -1,0 +1,54 @@
+{
+ "titre": "Le grenier des choses inutiles",
+ "lecon": 277,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un parapluie se met en grève.",
+  "n1": "Dans le grenier de Baptiste, il y a quatre cent douze objets. Il sait à quoi servent quatre cent onze.",
+  "n2": "Ce matin, il pleut. Dehors… et dedans.",
+  "n3": { "texte": "Une cuillère sert à écrire.", "voix": "quiz-277-2" },
+  "n4": { "texte": "Des ciseaux servent à couper.", "voix": "quiz-277-1" },
+  "n5": { "texte": "Une lampe sert à éclairer.", "voix": "quiz-277-4" },
+  "n6": { "texte": "Un parapluie protège de la pluie.", "voix": "quiz-277-3" },
+  "n7": "C'est le quatre cent douzième. Une petite chose grise, sans étiquette.",
+  "n8": "Derrière l'armoire, il y avait une porte. Personne ne l'avait jamais vue.",
+  "n9": { "texte": "Chaque objet sert à quelque chose.", "voix": "cours-277", "phrases": [2] },
+  "n10": "Quatre cent douze objets. Et ce soir, plus personne ne dort dans une boîte."
+ },
+ "Baptiste": {
+  "b1": "Une fuite ! Vite, mon parapluie !",
+  "b2": "En grève ? Mais pourquoi ?",
+  "b3": "Je ne sais pas. Je n'ai jamais su. Pardon.",
+  "b4": "Une clé ! Mais… pour quelle porte ?"
+ },
+ "Parapluie": {
+  "p1": "Non. Nous sommes en grève.",
+  "p2": "Hier, tu m'as pris pour remuer la soupe. La soupe, monsieur !",
+  "p3": "Ah… Enfin des gouttes !",
+  "p4": "Petite, moi, j'ai remué la soupe. Allez, courage !"
+ },
+ "Petite Clé": {
+  "k1": "Et moi ? Je sers à quoi ?",
+  "k2": "Alors je retourne dans ma boîte.",
+  "k3": "Atchoum !",
+  "k4": "Et si je me trompe de porte ?",
+  "k5": "J'ouvre… Je sers à ouvrir !"
+ },
+ "Lina": {
+  "l0": { "texte": "Non, non !", "voix": "avatar-fille-non" },
+  "l1": "Et si on leur rendait leur vrai travail ?",
+  "l2": "Un objet répond à un besoin. Regardons sa forme ! La cruche a une poignée, un creux, un bec…",
+  "l3": "Et toi, tu as un anneau, une tige… et des dents !",
+  "l4": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" }
+ },
+ "Noé": {
+  "o0": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" },
+  "o1": "Elle écrit surtout de la soupe.",
+  "o2": { "texte": "Attends !", "voix": "avatar-garcon-attends" },
+  "o3": "Elle sert à verser !",
+  "o4": "Des dents ? C'est peut-être un peigne !",
+  "o5": { "texte": "Bravo, bravo !", "voix": "avatar-garcon-bravo" }
+ },
+ "Solène": {
+  "s1": "Le monde du Feu s'éveille. Merci, petite clé."
+ }
+}

@@ -36,7 +36,7 @@ class AmiMonde {
 class PartieMonde extends ChangeNotifier {
   PartieMonde._(this.moi, this.tenue, this.hote);
 
-  static const places = 6, port = 47322, _essais = 12, _mondes = {'arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie', 'ile', 'famille', 'grand'};
+  static const places = 6, port = 47322, _essais = 12, _mondes = {'arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie', 'ile', 'famille', 'grand', 'gourmand'};
 
   final Personnage moi;
   final String tenue;

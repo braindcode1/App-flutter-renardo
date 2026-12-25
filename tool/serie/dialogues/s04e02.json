@@ -1,0 +1,71 @@
+{
+ "titre": "Le chat aux mille photos",
+ "lecon": 5,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une machine a trouvé un chat. Ce n'est pas un chat.",
+  "n1": "Ce matin-là, le Boudeur boudait au musée. Il ne demandait rien à personne.",
+  "n2": "Au musée, les chats ont droit à un coussin, du lait, et des grattouilles.",
+  "n3": {
+   "texte": "Les indices, c'est ce que l'IA cherche dans une image !",
+   "voix": "cours-05",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Pour elle, une image, c'est plein de petits points de couleur.",
+   "voix": "cours-05",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Alors, on a montré mille chats à Écho. Des gros, des roux, des endormis. Et un flou.",
+  "n6": "Puis un vrai chat est entré. Il a choisi l'endroit le plus chaud : tout contre Écho."
+ },
+ "Écho": {
+  "e1": "Bonjour, chat.",
+  "e2": "Il fait la tête : oui. Il grogne : oui. C'est un chat.",
+  "e3": "Un. Deux. Trois.",
+  "e4": "Oreilles pointues : non. Moustaches : non. Ce n'est pas un chat.",
+  "e5": {
+   "texte": "Pardon…",
+   "voix": "avatar-robot-pardon"
+  }
+ },
+ "Le Boudeur": {
+  "b1": "Un chat ? Moi ? Est-ce que j'ai une tête à courir après une pelote ?",
+  "b2": "Bon. Un peu plus à gauche.",
+  "b3": {
+   "texte": "Rrrron… pchiiit…",
+   "de": "s01e15/b4"
+  },
+  "b4": "Alors… plus de coussin ? Plus de grattouilles ?",
+  "b5": "D'accord. Cinq minutes. Mais je boude."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Les chats !",
+   "voix": "avatar-garcon-chats"
+  },
+  "o2": "J'en ai un roux, un noir, et un dans une casserole !",
+  "o3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Lina": {
+  "l1": "Écho, combien de chats as-tu vus ?",
+  "l2": "Trois ? Trois chats, et ils faisaient tous la tête !",
+  "l3": "Pas besoin d'être un chat pour avoir un coussin.",
+  "l4": {
+   "texte": "J'ai une question !",
+   "voix": "avatar-fille-question"
+  }
+ },
+ "Pixel": {
+  "p1": "Moi, je suis un chat. Elle m'a dit : bonjour, parapluie."
+ },
+ "Solène": {
+  "s1": "Chut… Il dort. On l'entend ronronner jusqu'ici."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "titre": "La poignée pour petites mains",
+ "lecon": 544,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une porte est trop haute pour un petit.",
+  "n1": "Un enfant de trois ans regarde une porte. La porte ne sait pas qu'elle est trop haute.",
+  "n2": "Baptiste a proposé une échelle. Puis une fusée. Il aime beaucoup les fusées.",
+  "n3": {
+   "texte": "Avant de fabriquer, je cherche plusieurs idées.",
+   "voix": "cours-544",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Je les dessine en croquis, avec des légendes, puis je les compare.",
+   "voix": "cours-544",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "L'enfant a ouvert la porte tout seul. Il l'a refermée. Et il l'a rouverte dix-neuf fois.",
+  "n6": "À la vingtième, il est entré. Derrière, il y avait son manteau. Il était venu pour ça."
+ },
+ "Porte": {
+  "p1": "Personne ne m'a jamais dit que j'étais haute. Moi, je pensais être grande.",
+  "p2": "Oh ! Une petite main. C'est la première fois."
+ },
+ "Baptiste": {
+  "b1": "Une échelle ! Ou alors… une fusée !",
+  "b2": "C'est vrai. Je n'ai pas demandé. Je dessinais déjà."
+ },
+ "Lina": {
+  "l1": "Écoutons d'abord le besoin ! Il veut ouvrir tout seul. Il lui faut une poignée plus basse.",
+  "l2": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Amis garçons": {
+  "t1": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  },
+  "t2": {
+   "texte": "C'est moi qui l'ai fait !",
+   "voix": "avatar-garcon-moi-fait"
+  },
+  "t3": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  }
+ },
+ "Solène": {
+  "s1": "Une bonne idée se met à la hauteur des petits."
+ }
+}

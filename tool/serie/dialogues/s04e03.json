@@ -1,0 +1,63 @@
+{
+ "titre": "L'erreur de la dame de fer",
+ "lecon": 6,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… la tour Eiffel part à la mer. Sans prévenir personne.",
+  "n1": "Écho répond à tout. Très vite, et avec beaucoup d'assurance.",
+  "n2": "La tour Eiffel est très polie. Elle a cru la machine. Elle a pris son sac à main.",
+  "n3": "À Paris, il restait quatre trous, et un pigeon très seul.",
+  "n4": {
+   "texte": "Parfois, elle invente une date ou un nom. Et elle le dit d'un ton très sûr.",
+   "voix": "cours-06",
+   "phrases": [
+    4,
+    5
+   ]
+  },
+  "n5": {
+   "texte": "Alors on vérifie toujours.",
+   "voix": "cours-06",
+   "phrases": [
+    6
+   ]
+  },
+  "n6": "Elle est rentrée avant la nuit. Un goéland s'était accroché. Il aimait bien."
+ },
+ "Noé": {
+  "o1": "Écho, elle est où, la tour Eiffel ?",
+  "o2": "Elle l'a dit si bien ! Alors, je l'ai crue.",
+  "o3": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o4": {
+   "texte": "La mer !",
+   "voix": "avatar-garcon-mer"
+  }
+ },
+ "Écho": {
+  "e1": "À Marseille. J'en suis certaine.",
+  "e2": "Quand j'ai raison, je parle comme ça. Quand je me trompe… je parle comme ça aussi.",
+  "e3": {
+   "texte": "Pardon…",
+   "voix": "avatar-robot-pardon"
+  }
+ },
+ "Dame de fer": {
+  "t1": "À Marseille ? Et personne ne m'avait prévenue !",
+  "t2": "L'eau est délicieuse. Mais ces oiseaux font leurs nids dans ma dentelle.",
+  "t3": "À Paris ? Je me disais, aussi, que la Seine était devenue bien large.",
+  "t4": "Reste, petit. Ici, on dit : bonsoir, Paris."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  },
+  "l2": "Le livre dit : Paris. La carte dit : Paris. Et la carte postale de mamie aussi !",
+  "l3": "Une voix très sûre, ce n'est pas une preuve."
+ },
+ "Solène": {
+  "s1": "Elle est passée sous ma fenêtre. Quelle allure !"
+ }
+}

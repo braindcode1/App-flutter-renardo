@@ -1,0 +1,52 @@
+{
+ "titre": "Trois pas à droite de la lune",
+ "lecon": 293,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une tortue ne sait plus s'arrêter.",
+  "n1": "Une petite tortue de métal obéit à tout. C'est son charme, et son problème.",
+  "n2": "On lui a dit : avance. On a oublié de lui dire : arrête. Elle a fait le tour du ciel. Deux fois.",
+  "n3": {
+   "texte": "Pour programmer un déplacement, on utilise avancer, tourner à gauche et tourner à droite.",
+   "voix": "cours-293",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Une boucle permet de répéter une instruction plusieurs fois.",
+   "voix": "cours-293",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "La tortue a touché le bouton. Le pont des nuages s'est déplié, dans un bruit de fermeture éclair.",
+  "n6": "Ce soir-là, on lui a donné un dernier ordre : repose-toi. Elle a obéi. C'était le plus facile."
+ },
+ "Tortue": {
+  "t1": "Avance ! D'accord. J'avance. J'avance. J'avance…",
+  "t2": "Une question. C'est quand, la fin ?",
+  "t3": "Un, deux, trois. Je tourne à droite. Un, deux. Bouton !"
+ },
+ "Lina": {
+  "l1": "Avance de trois. Tourne à droite. Avance de deux. Un ordre à la fois !",
+  "l2": "Le bouton est tout près de la lune. Il faut juste bien le dire.",
+  "l3": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Noé": {
+  "o1": "Ma mère me dit : range. Elle ne dit jamais quand m'arrêter.",
+  "o2": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  },
+  "o3": {
+   "texte": "On y va !",
+   "voix": "avatar-garcon-on-y-va"
+  }
+ },
+ "Solène": {
+  "s1": "Trois pas, puis deux. On va loin, comme ça."
+ }
+}

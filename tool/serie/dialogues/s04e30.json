@@ -1,0 +1,50 @@
+{
+ "titre": "La lumière du Feu",
+ "lecon": 276,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… Grogne-Braise cherche quelque chose dans la cendre. Fin de la saison.",
+  "n1": "Grogne-Braise avait tout brûlé. Dans la cendre, il cherchait un dessin que quelqu'un lui avait fait.",
+  "n2": "Il voulait éteindre la ville, pour que personne ne voie qu'il était triste.",
+  "n3": {
+   "texte": "Un collage, c'est un assemblage de morceaux de papier ou d'images.",
+   "voix": "cours-276",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": "Un morceau de Lina. Un morceau de Noé. Un pixel d'Écho. Et un peu de colle.",
+  "n5": "Le collage était plus beau que le dessin perdu. Et la braise est devenue un feu de cheminée.",
+  "n6": "Deuxième lumière. Il en reste cinq."
+ },
+ "Grogne-Braise": {
+  "b1": "C'était moi, sur le dessin. Et je souriais.",
+  "b2": "Vous avez gardé une place pour mon sourire ?",
+  "b3": "Approchez. Je ne brûle plus. Je chauffe."
+ },
+ "Lina": {
+  "l1": "On ne peut pas le retrouver. Mais on peut le refaire, tous ensemble."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-garcon-je-suis-la"
+  },
+  "o2": {
+   "texte": "J'ai chaud !",
+   "voix": "avatar-garcon-chaud"
+  }
+ },
+ "Écho": {
+  "e1": {
+   "texte": "C'est moi qui l'ai fait !",
+   "voix": "avatar-robot-moi-fait"
+  },
+  "e2": {
+   "texte": "Je t'aime bien !",
+   "voix": "avatar-robot-je-t-aime-bien"
+  }
+ },
+ "Solène": {
+  "s1": "Oh… Mes mains. Elles n'ont plus froid."
+ }
+}

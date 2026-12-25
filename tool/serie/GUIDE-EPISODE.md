@@ -46,3 +46,23 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 4. Dans le site : `bunx prettier --write` sur les fichiers changés, `bunx tsc --noEmit`, `bunx vitest run histoires serie mcp`, puis commit et envoi sur `main` du site.
 5. Les films, par quatre ou cinq : un zip sans compression avec `serie-*.mp4` et `teaser-*.mp4` (250 Mo au plus). Outils Lovable, projet `03ffc2bc-dfc6-4646-8fc3-5914e4dbedd2` : `get_file_upload_url`, envoi du fichier à l'adresse reçue (PUT, avec les en-têtes reçus), puis `send_message` (`wait: false`) : « Range chaque vidéo du zip comme asset du projet, sans la modifier, sous `src/assets/serie/<nom du fichier>.asset.json`. Ne change rien d'autre. » Attendre avec `get_message` que ce soit fini.
 6. Attendre une minute après le dernier envoi (Lovable doit le recevoir), `deploy_project`, attendre encore une minute, puis ouvrir `https://renardeau-aventure-apprend.lovable.app/serie/catalogue.json` : l'épisode doit avoir `film`, `teaser` et `images`. Un épisode n'est livré que quand cette page le montre ; sinon, republier une fois.
+
+Dans les missions du jeu, l'application ne montre que l'histoire : elle passe les 46 premières secondes (la chanson) et les 32 dernières (« À dimanche », le générique, l'annonce). Un film monté sans l'annonce d'un épisode suivant (dernier d'une saison) doit être ajouté à `HISTOIRE_SEULE` dans `src/lib/histoires.ts` du site : `[46, durée du film − 18]`.
+
+## Tenir un objet dans la main
+`objet('cuillere_s03e01', [0, 0], { h: .42, sur: 'noe', main: 'G', bat: [.3, 2.6] })` : l'objet suit la main (`D` droite, `G` gauche) ; `prise` = où on le tient depuis le bas, `penche`, `bat` = il tape entre ces deux secondes. Déclarer l'objet après celui qui le tient, et donner au personnage un geste des bras (`S_Parle2`, `S_Tend`).
+
+## Des objets qui suivent l'histoire (saison 4)
+- Un objet peut changer d'état sans une seule seconde écrite en dur : dans `objets.js`, lire `etat_s04(x, u)` ; dans le scénario, `{ humeur: 'porte', est: 'ouvre' }`. Quand les vraies voix changent les durées, rien n'est à recaler.
+- **Écho** : `objet('echo_s04e01', place, { h: .92, tetu: false, borne: 62 })`. Son écran suit `humeur` : content, joie, surpris, triste, pense, dort, coeur, sur (très sûre d'elle), pixels, ou un mot (`'=BONJOUR'`).
+- **La voix d'Écho** est celle de Noé passée dans un filtre (`FILTRES`, `decouper.py`) : aucun crédit de plus. Ses 80 petites phrases gratuites sont `avatar-robot-*`. Noé et Écho dans le même épisode : deux enregistrements, départagés par leur texte.
+- `teinte: '#2f7bff'` donne une autre couleur à un petit animal (le chien bleu de s04e05).
+- `cours-NN` qui contiennent « I.A. » : l'écrire « IA » dans le dialogue et compter les phrases comme si c'était un seul mot.
+
+### Fermer les yeux
+
+`{ humeur: 'noe', est: 'ferme' }` ferme les yeux d'un élève ou d'un professeur, jusqu'à l'humeur suivante (`content`, `joie`…). Voir s03e18, scène 2.
+
+### Marcher plié en avant
+
+`eleve('lina', place, { courbe: .5 })` : le personnage se penche quand il marche (sous une fumée, sous une branche) et se redresse à l'arrêt. Voir s03e21, scène 3.

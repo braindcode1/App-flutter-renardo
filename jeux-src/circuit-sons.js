@@ -8,6 +8,8 @@ const volumes = { voix: 1, musique: 1, fond: 1 };
 const force = (v) => v * v; // l'oreille : la moitié du curseur s'entend comme la moitié du son
 let parole = null; // la voix qui parle : pendant ce temps, le reste baisse
 const niveauFond = () => (actif ? VOLUME * force(volumes.fond) * (parole ? 0.45 : 1) : 0);
+/** La part de fond choisie par l'enfant (0 à 1), pour un bruit qui a son propre niveau (grand-ciel.js). */
+export const partFond = () => niveauFond() / VOLUME;
 let moteur = null, fond = null, attente = 0; // ce qui sonne en continu : le moteur, le fond du monde
 
 function contexte() {
@@ -125,6 +127,8 @@ export const sons = {
   piece() { note('sine', 1318, 0, 0.12, 0.4); note('sine', 1760, 0.07, 0.28, 0.35); },
   /** Whoosh de la plaque turbo. */
   turbo() { souffle(0, 0.6, 300, 2400, 0.5); note('sawtooth', 220, 0, 0.5, 0.06, 660); },
+  /** On traverse une porte ronde : le vent monte, six notes s'allument, et l'on arrive. */
+  portail() { souffle(0, 1.5, 180, 2800, 0.42); [262, 330, 392, 494, 587, 784].forEach((f, i) => note('sine', f, i * 0.09, 0.7, 0.16)); note('triangle', 131, 0, 1.4, 0.16, 262); },
   /** Petite fanfare originale quand un jeu s'ouvre (arpège montant + accord). */
   fanfare() {
     const suite = [392, 494, 587, 784];

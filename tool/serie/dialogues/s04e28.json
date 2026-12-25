@@ -1,0 +1,50 @@
+{
+ "titre": "L'eau du champion",
+ "lecon": 346,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… le champion a tout gagné. Il lui manque un verre d'eau.",
+  "n1": "Le champion avait tout gagné. Il ne lui manquait qu'un verre d'eau.",
+  "n2": "Il a couru contre un nuage. Le nuage a gagné. Il s'était reposé, lui.",
+  "n3": {
+   "texte": "Après le sport, je bois de l'eau et je respire calmement.",
+   "voix": "cours-346",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "La nuit, je dors environ dix heures pour bien récupérer.",
+   "voix": "cours-346",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Le champion s'est endormi sur sa médaille. Au réveil, il avait gagné un centimètre de sourire."
+ },
+ "Vitesso": {
+  "v1": "Dormir, c'est perdre ! Boire, c'est ralentir !",
+  "v2": "Je ne suis pas fatigué. C'est le sol qui penche.",
+  "v3": "Mais… c'est délicieux ! Pourquoi personne ne me l'a dit ?",
+  "v4": "J'ai dormi dix heures. Mon record !"
+ },
+ "Lina": {
+  "l1": "Ton corps se répare quand tu dors. Il travaille la nuit, sans faire de bruit.",
+  "l2": {
+   "texte": "Bonne nuit !",
+   "voix": "avatar-fille-bonne-nuit"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o2": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ },
+ "Solène": {
+  "s1": "Même les étoiles se couchent, le matin."
+ }
+}

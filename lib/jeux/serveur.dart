@@ -54,6 +54,7 @@ class ServeurJeux {
     // les cartes à collectionner, personnages des chansons, des comptines et des histoires
     if (chemin == '/cartes/cartes.json') return 'assets/data/cartes.json';
     if (RegExp(r'^/cartes/(carte|vege)-[0-9]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/cartes/(ultra/(eleve|magie)-[a-z0-9-]+|devoirs/[a-z0-9-]+)\.webp$').hasMatch(chemin)) return 'assets$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
     final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|musique|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes|cultures|langues|evar)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
     if (fond != null) return 'assets/images/${fond.group(1)}';

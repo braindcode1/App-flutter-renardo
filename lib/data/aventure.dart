@@ -1,12 +1,14 @@
 import 'dart:convert';
 
 import '../jeux/catalogue.dart';
+import 'aventure_cartes.dart';
 import 'contenu.dart';
 import 'devoirs.dart';
 import 'histoires.dart';
 import 'familles.dart';
 import 'kits.dart';
 import 'progres.dart';
+import 'profils.dart';
 import 'revisions.dart';
 
 /// Un des cinq mondes de l'aventure « Riko et les six éléments » : ses villages sont des matières. Le sixième élément,
@@ -56,11 +58,22 @@ const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logiq
 /// Ce que l'enfant a gagné dans l'aventure. Les pierres, elles, viennent des étoiles des leçons : rien n'est compté deux fois.
 class EtatAventure {
   EtatAventure({this.monde = 'arbre', Set<String>? cristaux, Set<String>? eclats, Set<String>? enigmes, Set<String>? amis, Map<String, Object?>? sac}) : sac = sac ?? {}, cristaux = cristaux ?? {}, eclats = eclats ?? {}, enigmes = enigmes ?? {}, amis = amis ?? {};
+  static const mondesConnus = {'arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie', 'ile', 'famille', 'grand'};
+  static final _idMission = RegExp(r'^s(?:0[1-9]|[1-9][0-9])e(?:0[1-9]|[1-9][0-9])$');
+  static bool missionValide(String id) => _idMission.hasMatch(id);
+  /// Ce que l'enfant a découvert dans le Grand Monde : coffres, maisons, tours du château, voyages et grandes portes.
+  static final _idDecouverte = RegExp(r'^(?:porte|voyage|(?:tresor|maison|chateau)-[a-z0-9-]{1,40})$');
+  static bool conteValide(String id) => mondesConnus.contains(id) || _idDecouverte.hasMatch(id) || (id.startsWith('grand-') && missionValide(id.substring(6)));
+
   factory EtatAventure.lire(String? brut) {
     try {
       final j = jsonDecode(brut ?? '{}') as Map<String, dynamic>;
-      Set<String> s(String c) => {...?(j[c] as List?)?.cast<String>()};
-      return EtatAventure(monde: j['monde'] as String? ?? 'arbre', cristaux: s('cristaux'), eclats: s('eclats'), enigmes: s('enigmes'), amis: s('amis'), sac: trierSac(j['sac']));
+      Set<String> s(String c) => {
+        if (j[c] case final List values)
+          for (final e in values) if (e is String && e.length < 60) e,
+      };
+      final monde = j['monde'];
+      return EtatAventure(monde: monde is String && mondesConnus.contains(monde) ? monde : 'arbre', cristaux: s('cristaux'), eclats: s('eclats'), enigmes: s('enigmes'), amis: s('amis'), sac: trierSac(j['sac']));
     } catch (_) {
       return EtatAventure();
     }
@@ -71,11 +84,32 @@ class EtatAventure {
   /// Le sac de Renardeau : pièces, karts, artefacts achetés, sa piste et son île (la scène 3D le remplit, voir [trierSac]).
   Map<String, Object?> sac;
 
+  /// Point de reprise local ; jamais de coordonnées non finies ni hors des limites du Grand Monde.
+  static Map<String, Object>? trierPosition(Object? brut) {
+    if (brut is! Map) return null;
+    final monde = brut['monde'], x = brut['x'], z = brut['z'], cap = brut['cap'];
+    if (monde is! String || !mondesConnus.contains(monde) ||
+        x is! num || !x.isFinite || x.abs() > 2200 ||
+        z is! num || !z.isFinite || z.abs() > 2200 ||
+        cap is! num || !cap.isFinite) return null;
+    const pi = 3.141592653589793;
+    return {'monde': monde, 'x': x.toDouble(), 'z': z.toDouble(), 'cap': (cap + pi) % (2 * pi) - pi};
+  }
+
   /// Ne garde du sac que ce que le jeu connaît, avec des nombres raisonnables.
   static Map<String, Object?> trierSac(Object? brut) {
     if (brut is! Map) return {};
     int n(String c) => (brut[c] is num ? (brut[c] as num).toInt() : 0).clamp(0, 999999);
-    List<String> l(String c) => [if (brut[c] case final List x) for (final e in x.take(200)) if (e is String && e.length < 60) e];
+    List<String> l(String c) => <String>{
+      if (brut[c] case final List x)
+        for (final e in x) if (e is String && e.length < 60) e,
+    }.take(200).toList();
+    // Les identifiants sont validés avant déduplication ; la grammaire borne naturellement le volume.
+    // Ne jamais tronquer les découvertes valides : il y a déjà 360 épisodes et les mondes.
+    List<String> valides(String c, bool Function(String) accepte) => <String>{
+      if (brut[c] case final List x)
+        for (final e in x) if (e is String && accepte(e)) e,
+    }.toList();
     return {
       'pieces': n('pieces'),
       'depense': n('depense'),
@@ -84,16 +118,48 @@ class EtatAventure {
       'kart': brut['kart'] is String ? brut['kart'] : 'renardeau',
       'artefacts': l('artefacts'),
       'coupes': l('coupes'),
-      'contes': l('contes'),
+      'contes': valides('contes', conteValide),
       'famille': l('famille'),
       'baskets': n('baskets').clamp(0, 3),
       'ressorts': n('ressorts').clamp(0, 3),
       'moteurs': {if (brut['moteurs'] case final Map m) for (final k in m.keys.take(20)) if (k is String && m[k] is num) k: (m[k] as num).toInt().clamp(0, 3)},
-      'missions': [if (brut['missions'] case final List x) for (final e in x.take(360)) if (e is String && RegExp(r'^s\d\de\d\d$').hasMatch(e)) e],
+      'missions': valides('missions', missionValide),
       'tuto': brut['tuto'] == true,
       'vu': brut['vu'] == true,
+      if (trierPosition(brut['position']) case final position?) 'position': position,
       if (brut['piste'] case final Map p when jsonEncode(p).length < 4000) 'piste': p,
     };
+  }
+
+  /// Une réussite n'est jamais effacée par un instantané plus ancien de la scène.
+  void synchroniserSac(Object? brut) {
+    if (brut is! Map) return;
+    final maj = <String, Object?>{
+      ...sac,
+      for (final e in brut.entries) if (e.key is String) (e.key as String): e.value,
+    };
+    if (brut.containsKey('position')) {
+      final position = trierPosition(brut['position']);
+      // Une sauvegarde de l'ancien monde peut arriver après le changement de monde.
+      // Elle ne doit pas écraser le point de reprise du nouveau monde.
+      if (position != null && position['monde'] == monde) {
+        maj['position'] = position;
+      } else {
+        maj['position'] = sac['position'];
+      }
+    }
+    for (final c in ['missions', 'contes']) {
+      maj[c] = [
+        if (sac[c] case final List anciens) ...anciens,
+        if (brut[c] case final List nouveaux) ...nouveaux,
+      ];
+    }
+    sac = trierSac(maj);
+  }
+
+  /// Écrit la réussite dès le message de fin, même si le sac différé n'est pas encore arrivé.
+  void terminerMission(String id) {
+    if (missionValide(id)) synchroniserSac({'missions': [id]});
   }
 
   Map<String, Object> versJson() => {'sac': sac, 'monde': monde, 'cristaux': cristaux.toList(), 'eclats': eclats.toList(), 'enigmes': enigmes.toList(), 'amis': amis.toList()};
@@ -109,16 +175,22 @@ extension Aventure on Progres {
 
   /// Change l'état de l'aventure, et le garde.
   Future<void> avancerAventure(void Function(EtatAventure e) change) async {
-    final e = aventure;
+    final cleSauvegarde = cle(cleAventure);
+    final e = EtatAventure.lire(prefs.getString(cleSauvegarde));
     change(e);
-    await prefs.setString(cle(cleAventure), jsonEncode(e.versJson()));
+    await prefs.setString(cleSauvegarde, jsonEncode(e.versJson()));
     rafraichir();
   }
 
   /// Une question posée par un Brumeux ou un gardien : elle nourrit les révisions, comme un quiz.
   Future<void> repondreAventure(int lecon, int question, {required bool juste}) async {
-    final suivie = revisions.any((r) => r.lecon == lecon && r.question == question);
-    if (suivie) return noterRevision(lecon, question, juste: juste);
+    final suivie = revisions.where((r) => r.lecon == lecon && r.question == question).firstOrNull;
+    final jour = Progres.cleJour(Progres.maintenant());
+    if (suivie != null && !suivie.acquise && suivie.echeance.compareTo(jour) <= 0) {
+      return noterRevision(lecon, question, juste: juste);
+    }
+    // Une bonne réponse répétée le même jour ne saute pas les délais de mémorisation.
+    // Une nouvelle erreur (même après acquisition) mérite toujours une révision.
     if (!juste) await aRevoirDemain(lecon, question);
   }
 }
@@ -129,11 +201,19 @@ List<Activite> leconsDuMonde(MondeElement m, Contenu contenu) => [for (final s i
 /// Les six pierres d'un village : jusqu'à deux leçons réussies, puis les suivantes (la première est conseillée).
 List<Map<String, Object?>> pierresDuVillage(List<Activite> lecons, Progres progres, {int combien = 6}) {
   final faites = [for (final a in lecons) if (progres.faite(a.num)) a], reste = [for (final a in lecons) if (!progres.faite(a.num)) a];
+  final niveau = progres.niveauScolaire;
+  if (niveau != null) {
+    final ordre = {for (final (i, a) in lecons.indexed) a.num: i};
+    reste.sort((a, b) {
+      final difference = niveau.distance(a.ageMin).compareTo(niveau.distance(b.ageMin));
+      return difference != 0 ? difference : ordre[a.num]!.compareTo(ordre[b.num]!);
+    });
+  }
   final suivantes = reste.take(combien - faites.length.clamp(0, 2)).toList();
   final gardees = faites.length > combien - suivantes.length ? faites.sublist(faites.length - (combien - suivantes.length)) : faites;
   return [
     for (final a in [...gardees, ...suivantes])
-      {'num': a.num, 'titre': a.titre, 'metal': const [null, 'bronze', 'argent', 'or'][progres.etoiles(a.num).clamp(0, 3)], 'guide': suivantes.isNotEmpty && a == suivantes.first},
+      {'num': a.num, 'titre': a.titre, 'age': a.ageMin, 'metal': const [null, 'bronze', 'argent', 'or'][progres.etoiles(a.num).clamp(0, 3)], 'guide': suivantes.isNotEmpty && a == suivantes.first},
   ];
 }
 
@@ -146,7 +226,12 @@ List<Map<String, Object>> questionsDuMonde(List<Activite> lecons, Contenu conten
   final autres = [
     for (final a in lecons)
       if (a.quiz && progres.faite(a.num) && a.items.isNotEmpty) (a, (a.num * 3 + jour) % a.items.length),
-  ]..sort((x, y) => ((x.$1.num * 37 + jour * 11) % 101).compareTo((y.$1.num * 37 + jour * 11) % 101));
+  ]..sort((x, y) {
+      final niveau = progres.niveauScolaire;
+      final difference = niveau == null ? 0 : niveau.distance(x.$1.ageMin).compareTo(niveau.distance(y.$1.ageMin));
+      if (difference != 0) return difference;
+      return ((x.$1.num * 37 + jour * 11) % 101).compareTo((y.$1.num * 37 + jour * 11) % 101);
+    });
   final vues = <String>{};
   return [
     for (final (a, q) in [...dues, ...autres])
@@ -172,12 +257,14 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 }
 
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
-Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) {
+Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, Map<String, Object?>? gourmand}) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
   bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
     ...e.versJson(),
     'prenom': progres.surnom,
+    'niveauScolaire': progres.niveauScolaire?.libelle,
+    'cartesAventure': donneesCartesAventure(contenu, progres),
     'ouverture': ouverture,
     'reglages': progres.reglagesAventure,
     'mission': ?mission,
@@ -190,6 +277,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     // ses propres jeux, à poser en panneaux dans le décor de son île
     'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
     'jeux': jeuxAventure(contenu, progres),
+    // la cantine du jour, quand l'enfant est parti au pays Gourmand
+    'gourmand': ?gourmand,
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {

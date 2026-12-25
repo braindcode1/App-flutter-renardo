@@ -1,0 +1,32 @@
+{
+ "titre": "Le coffre à trois questions",
+ "lecon": 171,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un coffre pose trois questions.",
+  "n1": "Ce coffre ne s'ouvre pas avec une clé. Il s'ouvre avec des réponses.",
+  "n2": "Trois sacs de huit perles. On en perd quatre. On partage le reste entre cinq amis. Combien chacun ?",
+  "n3": { "texte": "Un grand problème, c'est plusieurs petits problèmes.", "voix": "cours-171", "phrases": [1] },
+  "n4": { "texte": "Je cherche d'abord ce qu'il faut savoir pour répondre, puis je fais les calculs dans l'ordre.", "voix": "cours-171", "phrases": [3] },
+  "n5": "Dedans, il y avait une carte de l'océan. Et une seule larme."
+ },
+ "Coffre": {
+  "c1": { "texte": "Non, non !", "voix": "avatar-geant-non" },
+  "c2": { "texte": "C'est super !", "voix": "avatar-geant-super" }
+ },
+ "Lina": {
+  "l1": "Facile ! Huit, plus quatre, plus cinq : dix-sept !",
+  "l2": "D'abord, les sacs. Trois fois huit, vingt-quatre.",
+  "l3": "Vingt perles pour cinq amis : quatre chacun !"
+ },
+ "Noé": {
+  "o1": "Tu as tout jeté dans la marmite.",
+  "o2": "J'en perds quatre. Il en reste vingt.",
+  "o3": "Nous aussi, on pleure. Et on n'a même pas de coffre."
+ },
+ "Dame Tempête": {
+  "t1": "C'est à moi. J'ai mis trois serrures, pour que personne ne sache que je pleure."
+ },
+ "Solène": {
+  "s1": "Un grand chagrin, c'est plusieurs petits chagrins. On les ouvre un par un."
+ }
+}

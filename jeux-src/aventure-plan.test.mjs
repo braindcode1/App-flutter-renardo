@@ -1,7 +1,7 @@
 // node aventure-plan.test.mjs : chaque monde est plat sur ses chemins, relié, au-dessus de l'eau, et ses énigmes existent.
 import assert from 'node:assert/strict';
 import { MONDES, ELEMENTS, MELANGES, EPREUVES, melanger, planifier, pierresDuVillage, auSegment } from './aventure-plan.js';
-const V = { famille: [], arbre: [], harmonie: ['cultures', 'evar'], terre: ['biologie', 'geographie', 'histoire', 'cuisine'], feu: ['techno', 'ia', 'art', 'sport', 'securite'], eau: ['chimie', 'maths', 'argent', 'emc'], vent: ['francais', 'anglais', 'espagnol', 'contes', 'musique'], air: ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete', 'langues'] };
+const V = { famille: [], gourmand: ['recettes', 'menus', 'courses', 'aliments', 'jeux'], arbre: [], harmonie: ['cultures', 'evar'], terre: ['biologie', 'geographie', 'histoire', 'cuisine'], feu: ['techno', 'ia', 'art', 'sport', 'securite'], eau: ['chimie', 'maths', 'argent', 'emc'], vent: ['francais', 'anglais', 'espagnol', 'contes', 'musique'], air: ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete', 'langues'] };
 for (const id of Object.keys(MONDES).filter((x) => x !== 'ile')) {
   const p = planifier(id, V[id]);
   assert.equal(p.lieux.length, V[id].length);

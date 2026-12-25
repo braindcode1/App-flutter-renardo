@@ -1,0 +1,94 @@
+{
+ "titre": "D'où viennent les pièces ?",
+ "lecon": 378,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un petit nuage parle à un mur !",
+  "n1": "Le petit nuage a vu un mur donner de l'argent. Depuis, il parle aux murs.",
+  "n2": {
+   "texte": "L'argent ne pousse pas sur les arbres, même dans ma forêt !",
+   "voix": "cours-378",
+   "phrases": [
+    1
+   ]
+  },
+  "n3": {
+   "texte": "Beaucoup d'adultes gagnent de l'argent grâce à leur travail : c'est le salaire.",
+   "voix": "cours-378",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "En France, la monnaie s'appelle l'euro.",
+   "voix": "cours-378",
+   "phrases": [
+    3
+   ]
+  },
+  "n7": "Avec sa première pièce, il a acheté une fleur. Pour le mur."
+ },
+ "La Brume": {
+  "b1": "Bonjour, mur ! Dix coquillages, s'il te plaît.",
+  "b2": "Un travail ? Pour un nuage ?",
+  "b3": {
+   "texte": "C'est tout doux. On dirait moi.",
+   "de": "s01e19/b4"
+  },
+  "b4": {
+   "texte": "Oh… Je pleus de toutes les couleurs !",
+   "de": "s01e14/b4"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  },
+  "l2": "La machine ne donne que l'argent déjà rangé à la banque.",
+  "l3": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l4": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-fille-peur"
+  },
+  "l5": {
+   "texte": "C'est super !",
+   "voix": "avatar-fille-super"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Pousse ! Allez, pousse ! Je crois qu'elle ne m'aime pas.",
+   "de": "s01e04/o3"
+  },
+  "o2": {
+   "texte": "Et si je tire un tout petit peu dessus ?",
+   "de": "s01e04/o4"
+  },
+  "o3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-garcon-compris"
+  },
+  "o4": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  },
+  "o5": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ },
+ "Bruno": {},
+ "Dame Tempête": {},
+ "Riko": {
+  "r1": {
+   "texte": "Merci !",
+   "voix": "avatar-homme-merci"
+  }
+ },
+ "Solène": {
+  "s1": "La nuit te va bien, petit nuage."
+ }
+}

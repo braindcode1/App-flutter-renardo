@@ -36,13 +36,13 @@ export function creerAmis(S) {
 
   /** Dit ma place aux autres : souvent quand je bouge, une fois par seconde sinon. */
   function direPlace(dt) {
-    attente += dt; repos += dt; if (!relie || attente < RYTHME) return; attente = 0; const j = S.joueur, r = (v) => Math.round(v * 100) / 100, e = { m: S.monde.id, x: r(j.x), z: r(j.z), h: r(j.air || 0), a: r(Math.atan2(Math.sin(j.cap), Math.cos(j.cap))), v: r(j.vitesse), k: S.kart.actif ? S.kart.id : null };
+    attente += dt; repos += dt; if (!relie || attente < RYTHME) return; attente = 0; const dans = S.grand?.dedans(), j = dans ? { ...S.grand.vie().retour(), cap: 0, vitesse: 0 } : S.joueur, r = (v) => Math.round(v * 100) / 100, e = { m: S.monde.id, x: r(j.x), z: r(j.z), h: r(j.air || 0), a: r(Math.atan2(Math.sin(j.cap), Math.cos(j.cap))), v: r(j.vitesse), k: S.kart.actif ? S.kart.id : null };
     const t = JSON.stringify(e); if (t === dernier && repos < 1) return; dernier = t; repos = 0; S.envoyer('pos', { e });
   }
   function maj(dt) {
     direPlace(dt);
     for (const a of amis.values()) {
-      const e = a.e, la = !!e && e.m === S.monde.id && !S.cinema.actif(); a.groupe.visible = la; if (!e) continue; a.age += dt;
+      const e = a.e, la = !!e && e.m === S.monde.id && !S.cinema.actif() && !S.grand?.dedans(); a.groupe.visible = la; if (!e) continue; a.age += dt;
       const suite = Math.min(a.age, 0.35) * e.v, k = 1 - Math.exp(-9 * dt), bx = e.x + Math.sin(e.a) * suite, bz = e.z + Math.cos(e.a) * suite; if (Math.hypot(bx - a.x, bz - a.z) > 12) { a.x = bx; a.z = bz; } a.x += (bx - a.x) * k; a.z += (bz - a.z) * k; a.cap = vers(a.cap, e.a, k);
       if (a.bulle > 0 && (a.bulle -= dt) <= 0) etiquette(a, a.nom, 'joue avec toi', '#2864b7');
       if (!la) continue; a.groupe.position.set(a.x, Math.max(S.sol(a.x, a.z), S.monde.plan.mer) + e.h, a.z); a.groupe.rotation.y = a.cap; if (!a.pilote || Math.hypot(a.x - S.joueur.x, a.z - S.joueur.z) > 70) continue;

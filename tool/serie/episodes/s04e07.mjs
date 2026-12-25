@@ -1,0 +1,35 @@
+// Saison 4, épisode 7 : Le devoir qui s'écrivait tout seul (leçon 18 : l'IA peut donner un indice ; la réponse, c'est toi qui la trouves. 6 × 7 = 42, 5 × 7 = 35).
+import { decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const ecole = { decor: decor('ecole-foret', .6) }, joie = { humeur: 'joie' }
+const O = (n, place, o = {}, t) => ({ ...objet(n + '_s04e07', place, o), ...t != null ? { taille: t } : {} }), echo = (place, o = {}) => objet('echo_s04e01', place, { h: .92, tetu: false, borne: 62, ...o }), porte = (place, o = {}) => O('recre', place, o)
+const essai = (n, m, d = 1.1) => [{ humeur: 'cahier', est: n }, { son: son('papier'), v: .5 }, { mot: m, sur: 'cahier', d, fond: '#ffd9d2' }]
+export default {
+  titre: 'Le devoir qui s\'écrivait tout seul', voix: REPLIQUES + '/s04e07', musique: musique('conte'), volume: .34,
+  qui: { Narrateur: '-', Bruno: 'bruno', 'Noé': 'noe', 'Écho': 'echo', Lina: 'lina', 'Solène': 'solene' },
+  scenes: [
+    { ...ecole, fondu: .6, debut: .8, persos: { bruno: prof('ours', [.65, 0]), cahier: O('cahier', [0, 0], { sur: 'bruno', main: 'D', prise: .25, humeur: 'parfait' }, .7), noe: eleve('noe', [-.6, .1], joie) }, // 1. Un cahier trop parfait
+      script: [
+        { titre: 'Le devoir qui s\'écrivait tout seul', petit: 'L\'école de Riko · Saison 4 · Épisode 7', d: 4 }, { regarde: 'bruno', vers: -8 }, { geste: 'bruno', nom: 'S_Ecoute', d: 14 }, { regarde: 'noe', vers: 'bruno' }, { plan: ['noe', 'bruno'], type: 'large', avance: .2 }, { attend: 3.4 }, { plan: ['bruno'], type: 'taille', zoom: .62, dy: -.2, angle: 0, retard: 1.2 }, { dit: 'n1', a: false, pause: .2 }, { plan: ['noe', 'bruno'], type: 'taille' }, { dit: 'b1', a: 'noe', pause: .2 }, { regarde: 'noe', vers: 8 }, { plan: ['noe'], type: 'taille' }, { dit: 'o1', a: false, geste: 'DeuxPouces', pause: .5 }, { humeur: 'noe', est: 'surpris' }, { dit: 'o2', a: false, geste: 'Timide', pause: .4 },
+      ] },
+    { ...ecole, ton: 'soir', persos: { echo: echo([.45, 0]), noe: eleve('noe', [-.45, .05]), cahier: O('cahier', [0, .55], { humeur: 'vide' }, .8) }, // 2. Hier soir
+      script: [
+        { titre: 'Hier soir…', petit: '', d: 1.5 }, { regarde: 'echo', vers: 'cahier' }, { regarde: 'noe', vers: 'cahier' }, { geste: 'noe', nom: 'Bailler' }, { plan: ['noe', 'cahier', 'echo'], type: 'taille' }, { attend: 1.6 }, { geste: 'noe', nom: 'S_Tend' }, { humeur: 'echo', est: 'sur' }, { attend: .5 }, { son: son('jeu-ouvre'), v: .5 }, { humeur: 'cahier', est: 'parfait' }, { fx: 'poussiere', sur: 'cahier', R: .6, h: .4, n: 26, d: 1.6 }, { dit: 'e1', a: false, pause: .4 },
+      ] },
+    { ...ecole, persos: { porte: porte([.75, -.5]), noe: eleve('noe', [-.35, .1]), bruno: prof('ours', [-1.15, 0]) }, // 3. La porte de la récré
+      script: [
+        { regarde: 'noe', vers: 'porte' }, { regarde: 'bruno', vers: 'noe' }, { plan: ['porte'], type: 'moyen', avance: .15 }, { dit: 'n5', a: false, pause: .2 }, { plan: ['bruno', 'noe'], type: 'taille' }, { regarde: 'noe', vers: 'bruno' }, { dit: 'b2', a: 'noe', geste: 'S_Parle1', pause: .5 }, { regarde: 'noe', vers: 5 }, { humeur: 'noe', est: 'surpris' }, { plan: ['noe'], type: 'gros', avance: .12 }, { attend: 1 }, { dit: 'o3', a: false, geste: 'JeNeSaisPas', pause: .3 }, { humeur: 'porte', est: 'non' }, { son: son('tampon'), v: .5 }, { plan: ['noe', 'porte'], type: 'taille' }, { mot: 'Non.', sur: 'porte', d: 1.2, fond: '#ffd9d2' }, { attend: 1.4 },
+      ] },
+    { ...ecole, persos: { porte: porte([1.1, -.6]), echo: echo([-1.9, .25]), noe: eleve('noe', [-.45, -.15]), lina: eleve('lina', [-1.15, -.3]) }, // 4. Écho va en récré
+      script: [
+        { regarde: 'noe', vers: 'echo' }, { va: 'echo', a: [.15, .3], d: 2.4 }, { plan: ['lina', 'noe', 'echo', 'porte'], type: 'moyen', suit: true }, { attend: 2.4 }, { regarde: 'echo', vers: 'porte' }, { dit: 'e2', a: 'porte', pause: .2 }, { humeur: 'porte', est: 'ouvre' }, { son: effet('porte'), v: .6 }, { attend: .9 }, { regarde: 'echo', vers: 'noe' }, { humeur: 'echo', est: 'joie' }, { dit: 'e3', a: 'noe', pause: .1 }, { va: 'echo', a: [.95, .1], d: .8 }, { va: 'echo', a: [1.15, -.55], d: .7 }, { taille: 'echo', a: 0, d: .4, retard: 1.35 }, { attend: 1.9 }, { humeur: 'porte', est: 'ferme' }, { son: son('tampon'), v: .7, retard: .2 }, { humeur: 'noe', est: 'triste' }, { attend: .7 }, { regarde: 'lina', vers: 'noe' }, { regarde: 'noe', vers: 'lina' }, { plan: ['lina', 'noe'], type: 'taille' }, { dit: 'n2', a: false, pause: .2 }, { dit: 'l1', a: 'noe', geste: 'S_Parle2', pause: .4 },
+      ] },
+    { ...ecole, persos: { cahier: O('cahier', [.05, .5], { humeur: 'vide' }), noe: eleve('noe', [-.6, .05]), echo: echo([.75, -.05]), lina: eleve('lina', [-1.25, -.15]) }, // 5. Quatre ratures
+      script: [
+        { regarde: 'noe', vers: 'cahier' }, { regarde: 'lina', vers: 'cahier' }, { regarde: 'echo', vers: 'noe' }, { plan: ['lina', 'noe', 'echo'], type: 'taille' }, { dit: 'n3', a: false, pause: .2 }, ...essai('1', 'bleu ? Non.'), { plan: ['noe', 'cahier'], type: 'taille' }, { attend: 1.1 }, ...essai('3', 'Raté !', 1.6), { dit: 'o4', a: 'cahier', geste: 'Reflechir', pause: .2 }, { humeur: 'noe', est: 'triste' }, { regarde: 'lina', vers: 8 }, { plan: ['lina', 'noe'], type: 'taille' }, { dit: 'l2', a: 'noe', geste: 'PouceLeve', pause: .2 }, ...essai('4', '40 ? Presque !'), { plan: ['cahier'], type: 'large', haut: .06 }, { attend: 1.3 }, { dit: 'n4', a: false, pause: .2 }, { regarde: 'echo', vers: -15 }, { plan: ['echo'], type: 'moyen' }, { dit: 'e4', a: 'noe', pause: .4 }, { regarde: 'noe', vers: 8 }, { humeur: 'noe', est: 'surpris' }, { plan: ['noe'], type: 'gros', avance: .14 }, { dit: 'o5', a: false, geste: 'Compter', pause: .2 }, { humeur: 'noe', est: 'joie' }, { humeur: 'cahier', est: 'fini' }, { son: son('etoile-3'), v: .5 }, { plan: ['cahier'], type: 'large', haut: .06, avance: .1 }, { attend: 1.4 },
+      ] },
+    { ...ecole, persos: { porte: porte([1.05, -.6], { joie: 0 }), noe: eleve('noe', [-.25, .1], joie), cahier: O('cahier', [0, 0], { sur: 'noe', main: 'G', prise: .25, humeur: 'fini' }, .6), bruno: prof('ours', [-1.05, 0]), lina: eleve('lina', [-1.75, -.1], joie) }, // 6. Dans ma tête
+      script: [
+        { regarde: 'bruno', vers: 'noe' }, { regarde: 'noe', vers: 'bruno' }, { geste: 'noe', nom: 'S_Ecoute', d: 5 }, { plan: ['bruno', 'noe'], type: 'taille' }, { dit: 'b3', a: 'noe', geste: 'PouceLeve', pause: .2 }, { humeur: 'porte', est: 'ouvre' }, { son: effet('porte'), v: .6 }, { regarde: 'noe', vers: 'porte' }, { regarde: 'lina', vers: 'porte' }, { plan: ['lina', 'bruno', 'noe', 'porte'], type: 'moyen', avance: .1 }, { fx: 'halo', sur: 'porte', y: .9, R: 3, o: .5 }, { dit: 'n6', a: false, pause: .4 }, { regarde: 'noe', vers: 8 }, { plan: ['noe'], type: 'taille' }, { geste: 'noe', nom: 'Coeur' }, { dit: 's1', a: false, echo: true, pause: .5 }, { regarde: 'lina', vers: 8 }, { plan: ['lina', 'bruno', 'noe', 'porte'], type: 'moyen' }, { geste: 'noe', nom: 'Hourra' }, { geste: 'lina', nom: 'Hourra' }, { titre: 'À dimanche !', petit: 'Épisode 8 : l\'histoire à deux voix', d: 3 }, { attend: 2.8 },
+      ] },
+  ],
+}

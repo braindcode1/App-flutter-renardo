@@ -1,0 +1,35 @@
+"""Les villages refaits : six maisons de conte (mêmes hauteurs qu'avant, murs clairs car le jeu les teinte), le poteau des panneaux et le socle.
+  python decors_e.py <sortie> [nom…]"""
+from atelier import *
+M, P = '#fffaf0', '#d6ccbe'
+def fen(d, x, y, z, ry=0, bac=None, l=.8, h=1, v=None):
+    d.fenetre(x, y, z, l, h, BOIS, ry, simple=True)
+    with d.en(x, y, z, ry):
+        d.bloc(BOIS, 0, 0, .1, .06, h * .95, .06, 0); d.bloc(BOIS, 0, h * .42, .1, l, .06, .06, 0); v and [d.bloc(v, a * l * .92, -.05, .06, l * .42, h * 1.02, .08, 0) for a in (-1, 1)]
+        if bac: d.bloc(BOISF, 0, -.3, .2, l * 1.3, .24, .3, 0); [d.boule(b, l * k, -.02, .22, .15, n=5) for k, b in ((-.42, bac), (0, VERT), (.42, bac))]
+def fum(d, x, y, z, h=1.3): d.bloc('#c9785a', x, y, z, .6, h, .6, .04); d.bloc('#8a5040', x, y + h, z, .76, .16, .76, .03)
+def pans(d, x, z, l, h, p, f=.14):  # les colombages d'une façade
+    for a in (-1, 0, 1): d.bloc(BOISF, x + a * (l / 2 - .12), .3, z, f + .06, h - .3, f, 0)
+    d.bloc(BOISF, x, h - .15, z, l, .18, f, 0); [d.bloc(BOISF, x + a * l * .25, h * .55, z - .02, f, h * .5, f, 0, (0, 0, a * 32)) for a in (-1, 1)]
+def pied(d, l, p): d.bloc(P, 0, 0, 0, l + .3, .35, p + .3, .06)
+def maison_1(d):  # la chaumière et son aile
+    pied(d, 5.2, 4.6); d.bloc(M, -.2, .3, 0, 4.8, 2.9, 4.2, .08); d.toit('#c65a3a', -.2, 3.1, 0, 6.2, 5, 2.6, 4, pignon=(M, 4.8, 4.2)); d.bloc(M, 3.3, 0, -.4, 2.7, 2.2, 3, .08); d.toit('#c65a3a', 3.4, 2.1, -.4, 3.7, 3.6, 1.35, 3, pignon=(M, 2.6, 3)); d.porte(-.2, .3, 2.12, 1.2, 2.05, '#4f8a6a'); fen(d, -1.8, 1.25, 2.12, bac='#ff8fb0'); fen(d, 1.4, 1.25, 2.12, bac='#ffd64a'); fen(d, -.2, 3.6, 2.12, l=.7, h=.8); fen(d, 3.4, .85, 1.14, bac='#ff8fb0'); [fen(d, x, 1.3, -2.12, 180) for x in (-1.4, 1)]; fen(d, -2.62, 1.3, 0, -90); fum(d, -1.5, 4.3, -1.1); d.buisson(-2.6, 2.7, .5); d.buisson(4.2, 1.7, .45); d.bloc(P, -.2, 0, 2.7, 1.7, .18, .8, .04)
+def maison_2(d):  # la maison à colombages, étage en avant
+    pied(d, 5, 4.4); d.bloc(M, 0, .3, 0, 4.7, 2.3, 4, .06); d.bloc(M, 0, 2.6, .15, 5.2, 1.9, 4.5, .06); [d.bloc(BOISF, 0, 2.5, z, 5.4, .22, .24, .03) for z in (2.4, -2.1)]; d.toit('#5f86b8', 0, 4.35, .15, 6.4, 5.2, 2, 4, pignon=(M, 5.2, 4.5)); d.en(0, 2.45, 0); pans(d, 0, 2.4, 5.2, 2.1, 0); d.m.pop(); d.porte(0, .3, 2.02, 1.2, 2, '#d9774a'); [fen(d, a * 1.6, 1.1, 2.02, bac='#ff8fb0') for a in (-1, 1)]; [fen(d, a * 1.28, 3.1, 2.42, l=.7, h=.9) for a in (-1, 1)]; [fen(d, a * 1.3, y, z, 180) for a in (-1, 1) for y, z in ((1.1, -2.02), (3.1, -2.12))]; [fen(d, a * 2.62, 3.1, .15, a * 90) for a in (-1, 1)]; fum(d, 1.7, 5, -1, 1.2); d.buisson(-2.4, 2.6, .45); d.lampion(.95, 2.15, 2.35, .16)
+def maison_3(d):  # la tour ronde et sa maisonnette
+    pied(d, 4, 3.8); d.tour([P, M, M], -1.6, 0, .2, [(1.95, 0), (1.8, .5), (1.65, 3.9)], 14); d.cone('#7a6fc0', -1.6, 3.8, .2, 2.3, 3, 4, 14); d.bloc(M, 1.7, .3, -.1, 3.6, 2.6, 3.4, .06); d.toit('#7a6fc0', 1.8, 2.8, -.1, 4.8, 4.2, 1.9, 4, pignon=(M, 3.5, 3.4)); d.porte(1.6, .3, 1.62, 1.2, 2, '#e0a53a'); fen(d, 3, 1.2, 1.62, l=.65, bac='#ff8fb0'); fen(d, 1.7, 3.2, 1.62, l=.6, h=.7); [fen(d, -1.6 + sin(a) * r, y, .2 + cos(a) * r, math.degrees(a), l=.65, h=.95) for a, r, y in ((0, 1.76, 1.1), (0, 1.7, 2.7), (-1.6, 1.72, 2.2), (pi, 1.75, 1.2))]; [fen(d, x, 1.2, -1.82, 180) for x in (1, 2.5)]; d.boule(OR, -1.6, 6.8, .2, .14, n=6); d.buisson(-2.6, 2.2, .45); fum(d, 2.6, 3.4, -.9, 1.1)
+def maison_4(d):  # la ferme et son grand toit
+    pied(d, 6, 4.2); d.bloc(M, 0, .3, 0, 5.8, 2.4, 3.9, .06); d.en(0, 0, 0, 90); d.toit('#d08a3a', 0, 2.55, 0, 5.6, 6.9, 2.7, 4, pignon=(M, 3.9, 5.8)); d.m.pop()
+    d.bloc(M, 1.4, 2.5, 1.5, 1.7, 1.5, 1.4, .05); d.toit('#d08a3a', 1.4, 3.9, 1.5, 2.3, 2, .85, 2, pignon=(M, 1.7, 1.4)); fen(d, 1.4, 2.95, 2.22, l=.7, h=.8); d.porte(-.6, .3, 1.98, 1.25, 1.95, '#4f7fb0'); [fen(d, x, 1.05, 1.98, bac=c) for x, c in ((-2.1, '#ff8fb0'), (.9, '#ffd64a'), (2.2, '#ff8fb0'))]; [fen(d, x, 1.05, -1.98, 180) for x in (-1.7, 0, 1.7)]; [fen(d, a * 2.93, 1.05, 0, a * 90) for a in (-1, 1)]; fum(d, -1.6, 4.1, -.7, 1.3); d.tour([BOIS, BOISC], 3.4, 0, 1.6, [(.42, 0), (.5, .4), (.42, .85)], 9); d.buisson(-3, 2.2, .5)
+def maison_5(d):  # la haute maison étroite et son pignon à cœur
+    pied(d, 4.2, 4.2); d.bloc(M, 0, .3, 0, 4, 4.2, 4, .06); d.bloc(BOISF, 0, 2.45, 0, 4.12, .18, 4.12, .03); d.toit('#3f9a86', 0, 4.35, 0, 5.3, 4.9, 2.55, 4, pignon=(M, 4, 4)); d.plaque('#d9574a', coeur(.36), .2, 0, 5.45, 2.02, .04); d.porte(-.75, .3, 2.02, 1.2, 1.95, '#c8506a'); fen(d, .95, 1, 2.02, bac='#ffd64a'); [fen(d, a * .95, 3, 2.02, bac='#ff8fb0', l=.7) for a in (-1, 1)]; [fen(d, a * .95, y, -2.02, 180, l=.7) for a in (-1, 1) for y in (1, 3)]; [fen(d, a * 2.02, 3, 0, a * 90) for a in (-1, 1)]; d.bloc(M, 2.9, 0, -.3, 1.8, 1.9, 2.8, .06); d.toit('#3f9a86', 2.95, 1.8, -.3, 2.7, 3.4, 1, 3, pignon=(M, 1.75, 2.8)); fen(d, 2.95, .75, 1.14, l=.65, h=.8); fum(d, 1.1, 5.2, -1, 1.2); d.buisson(1.9, 2.5, .45)
+def maison_6(d):  # la grande maison à deux pignons et son auvent
+    pied(d, 6.4, 4.4); d.bloc(M, 0, .3, -.2, 6.2, 3.3, 3.8, .06); d.en(0, 0, -.2, 90); d.toit('#a8506a', 0, 3.45, 0, 5, 7.2, 2.4, 4, pignon=(M, 3.8, 6.2)); d.m.pop(); d.bloc(M, -1.7, .3, 1.2, 2.6, 4, 2, .06); d.toit('#a8506a', -1.7, 4.2, .7, 3.7, 3.7, 1.9, 4, pignon=(M, 2.6, 3)); fen(d, -1.7, 1.1, 2.22, bac='#ff8fb0', l=.95); fen(d, -1.7, 3.1, 2.22, l=.75); d.plaque(OR, etoile(.28), .16, -1.7, 5, 2.24)
+    d.porte(1.1, .3, 1.72, 1.25, 2, '#4f7fb0'); d.en(1.1, 2.55, 2.1, 0, 14); d.bloc('#a8506a', 0, 0, 0, 2.5, .14, 1.5, .03); d.m.pop(); [d.tube(BOIS, (1.1 + a * 1.05, .1, 2.65), (1.1 + a * 1.05, 2.45, 2.65), .08, n=6) for a in (-1, 1)]; fen(d, 2.55, 1.2, 1.72, l=.65, bac='#ffd64a'); [fen(d, x, y, -2.12, 180) for x, y in ((-2, 1.3), (0, 1.3), (2, 1.3))]; [fen(d, a * 3.12, 1.4, -.2, a * 90) for a in (-1, 1)]; fum(d, 2, 4.6, -.8, 1.5); d.buisson(-3.3, 2.1, .5); d.bloc(P, 1.1, 0, 2.5, 2.4, .2, 1.3, .04)
+def poteau(d):  # même taille, mêmes points d'accroche
+    d.tour([P, ton(P, .12), P], 0, 0, 0, [(.52, 0), (.46, .16), (.3, .3), (.2, .36)], 10); d.tour([BOISF, BOIS, BOIS, BOIS], 0, .3, 0, [(.15, 0), (.13, .3), (.12, 1.6), (.12, 3.45)], 8); [d.tour(OR, 0, y, 0, [(.15, 0), (.17, .05), (.15, .1)], 8) for y in (.62, 3.42)]; d.boule(OR, 0, 3.92, 0, .28, 1, 12); d.fleur(.42, .3, .45, '#ff8fb0'); d.fleur(-.4, .35, .38, '#ffd64a'); d.caillou('#5fae4a', -.42, .1, -.2, .24)
+def socle(d):  # une petite scène de pierre ; le dessus reste à 1,28 m
+    d.tour([ton(P, -.1), P, ton(P, .12), P, ton(P, .2), '#f0b83a', '#ffd76a'], 0, 0, 0, [(2.84, 0), (2.8, .38), (2.45, .46), (2.4, .82), (2.12, .9), (2.12, 1.2), (2, 1.28), (.05, 1.281)], 24)
+    d.en(0, 1.28, 0, 0, -90).plaque('#fff3cf', etoile(1.3), .03) or d.m.pop()
+    for i in range(10): a = tau * (i + .5) / 10; d.boule(LUM, sin(a) * 2.6, .55, cos(a) * 2.6, .13, 1, 8); d.nappe(('#e4574c', '#fff6e6')[i % 2], lambda u, v: (sin(a - .3 + .6 * u) * (2.16 + .05 * v), 1.18 - .3 * v * (.35 + sin(pi * u)), cos(a - .3 + .6 * u) * (2.16 + .05 * v)), 4, 1, .05)
+if __name__ == '__main__': lancer({n.replace('_', '-'): f for n, f in list(globals().items()) if n.startswith(('maison_', 'poteau', 'socle'))})

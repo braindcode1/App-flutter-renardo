@@ -1,0 +1,53 @@
+// Saison 6, épisode 5 : La tirelire de l'hippocampe (leçon 381 : épargner pour un projet).
+import { decor, eleve, bete, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const joie = { humeur: 'joie' }, mer = { decor: decor('mer', .62), ton: 'soir' }, tromp = n => new URL(`../sons/${n}_s06.mp3`, import.meta.url).pathname
+const hippo = (p, o = {}) => bete('hippocampe', .72, p, { tetu: false, borne: 60, ...o }), tempete = (p, o = {}) => objet('tempete_s05', p, { tetu: false, borne: 60, ...o })
+/** Le coin de l'hippocampe : sa tirelire sur la caisse, son dessin, son calendrier. */
+const coin = (n, o = {}) => ({ quai: objet('quai_s06', [0, 0], { n: 22 }), caisse: objet('caisse_s06', [.46, .05, .225]), tirelire: objet('tirelire_s06', [.46, .05, .63], { n }), dessin: objet('projet_s06', [1.06, -.1, .225]), cal: objet('calendrier_s06', [-.62, -.25, .225], { n }), hippo: hippo([-.1, -.05, .225], { ry: 25 }), ...o })
+const cache = (...L) => L.map(i => ({ taille: i, a: 0, d: .01 })), voir = (...L) => L.map(i => ({ taille: i, a: 1, d: .01 })), pop = (i, retard = 0) => [{ taille: i, a: 1, d: .3, retard }, { son: son('carte'), v: .35, retard }]
+const piece = (n, retard = 0) => [{ humeur: 'tirelire', est: String(n), retard }, { son: son('argent'), v: .45, retard }]
+export default {
+  titre: 'La tirelire de l\'hippocampe', voix: REPLIQUES + '/s06e05', musique: musique('conte'), volume: .3,
+  qui: { Narrateur: '-', Lina: 'lina', 'Noé': 'noe', 'Dame Tempête': 'tempete', 'Solène': 'solene' },
+  scenes: [
+    { // 1. Une idée derrière la nageoire
+      ...mer, fondu: .6, debut: .8, persos: coin(0),
+      script: [
+        ...cache('dessin'), { humeur: 'cal', est: '1' }, { titre: 'La tirelire de l\'hippocampe', petit: 'L\'école de Riko · Saison 6, épisode 5', d: 4 }, { son: effet('vent'), v: .08 }, { plan: ['cal', 'hippo', 'tirelire'], type: 'taille', zoom: 1.12, avance: .2 }, { attend: 3.8 }, { regarde: 'hippo', vers: 'tirelire' }, { geste: 'hippo', nom: 'Montre_Devant' }, { plan: ['hippo', 'tirelire'], type: 'taille', avance: .15 }, ...piece(1, 1.2), { dit: 'n1', a: false, pause: .3 }, { regarde: 'hippo', vers: 0 }, { geste: 'hippo', nom: 'Fier' }, { attend: 1.3 },
+        { plan: ['cal', 'hippo', 'tirelire'], type: 'taille' }, { humeur: 'cal', est: '2', retard: .3 }, ...piece(2, .7), { humeur: 'cal', est: '3', retard: 1.3 }, ...piece(3, 1.7), { attend: 2.8 },
+      ] },
+    { // 2. Un vélo ?
+      ...mer, persos: coin(3, { lina: eleve('lina', [-3.4, .5, .225]), noe: eleve('noe', [-2.8, .55, .225], joie) }),
+      script: [
+        ...cache('dessin'), { va: 'noe', a: [-.62, .32], d: 2.4 }, { va: 'lina', a: [-1.25, .3], d: 2.5 }, { plan: ['lina', 'noe', 'hippo'], type: 'taille', suit: true }, { attend: 2.5 }, { regarde: 'hippo', vers: 'noe' }, { dit: 'l1', a: 'tirelire', geste: 'LeverLaMain', pause: .3 }, { regarde: 'hippo', vers: 0 }, { geste: 'hippo', nom: 'Montre_Devant' }, { plan: ['hippo', 'tirelire', 'dessin'], type: 'taille' }, ...pop('dessin', .4), { attend: 1.2 }, { plan: ['dessin'], type: 'large', zoom: .85, avance: .1 }, { attend: 1.6 },
+        { regarde: 'noe', vers: 'dessin' }, { humeur: 'noe', est: 'surpris' }, { plan: ['noe', 'hippo'], type: 'taille', angle: -6 }, { dit: 'o1', a: 'hippo', geste: 'Surpris', pause: .5 }, { plan: ['hippo'], type: 'taille', avance: .15 }, { regarde: 'hippo', vers: 80 }, { regarde: 'hippo', vers: -60, retard: .7 }, { regarde: 'hippo', vers: 0, retard: 1.5 }, { attend: 1.7 }, { geste: 'hippo', nom: 'Surprise' }, { dit: 'n2', a: false, pause: .6 },
+        { humeur: 'noe', est: 'joie' }, { geste: 'hippo', nom: 'Rire' }, { plan: ['lina', 'noe'], type: 'taille', angle: 6 }, { dit: 'l2', a: 'noe', geste: 'Compter', pause: .3 }, { plan: ['tirelire', 'dessin'], type: 'taille', avance: .15 }, { mot: 'Épargner', sur: 'tirelire', d: 3.4, fond: '#cdf3c0', retard: .2 }, { dit: 'n3', a: false, pause: .5 },
+      ] },
+    { // 3. Dame Tempête a des idées
+      ...mer, persos: coin(8, { lina: eleve('lina', [-1.75, .25, .225], { ry: 30 }), noe: eleve('noe', [-1.2, .1, .225], { ry: 30 }), tempete: tempete([3.6, .55, .225], { humeur: 'content' }), chapeau: objet('canotier_s06', [-.1, .6, .24]), trompette: objet('trompette_s06', [.28, .66, .3], { ry: 40 }), ballons: objet('ballons_s06', [-.45, .45, .225], { n: 12 }) }),
+      script: [
+        ...cache('dessin', 'chapeau', 'trompette', 'ballons'), { son: effet('vent'), v: .35 }, { va: 'tempete', a: [1.85, .05], d: 2.2 }, { plan: ['hippo', 'tirelire', 'tempete'], type: 'taille' }, { attend: 2.3 }, { regarde: 'hippo', vers: 'tempete' }, { regarde: 'tempete', vers: 'tirelire' }, { plan: ['tempete'], type: 'taille', angle: -8, avance: .1 }, { dit: 't1', a: 'hippo', pause: .3 }, { plan: ['ballons', 'hippo', 'tirelire', 'tempete'], type: 'taille' }, ...pop('chapeau', .1), ...pop('trompette', 1.1), { son: tromp('pouet'), v: .4, retard: 1.2 }, ...pop('ballons', 2.3), { dit: 't2', a: 'hippo', pause: .4 },
+        { regarde: 'hippo', vers: 'ballons' }, { geste: 'hippo', nom: 'Surprise' }, { plan: ['ballons', 'hippo'], type: 'taille', avance: .2 }, { dit: 'n4', a: false, pause: .2 }, { regarde: 'noe', vers: 'hippo' }, { plan: ['lina', 'noe'], type: 'taille', angle: 8 }, { dit: 'o2', a: 'hippo', geste: 'Attends', pause: .2 }, { regarde: 'hippo', vers: 'dessin' }, ...voir('dessin'), { plan: ['hippo', 'tirelire', 'dessin'], type: 'taille' }, { attend: 1.4 }, { regarde: 'hippo', vers: 0 }, { geste: 'hippo', nom: 'Fier' }, { taille: 'chapeau', a: 0, d: .25, retard: .5 }, { taille: 'trompette', a: 0, d: .25, retard: .7 }, { taille: 'ballons', a: 0, d: .25, retard: .9 }, { attend: 1.7 },
+      ] },
+    { // 4. Et le lendemain ?
+      ...mer, persos: coin(8, { lina: eleve('lina', [-.35, .35, .225], { ry: 30 }), noe: eleve('noe', [-1.0, .2, .225], { ry: 30 }), tempete: tempete([1.35, .45, .225], { humeur: 'fache', ry: -35 }), hippo: hippo([0, -.5, .225], { ry: 25 }), pot: objet('germe_s06', [.68, .72, .225]) }),
+      script: [
+        ...cache('pot', 'dessin', 'cal'), { plan: ['tempete'], type: 'taille', angle: -6, avance: .1 }, { fx: 'brume', d: 4.5 }, { son: effet('pluie'), v: .25 }, { dit: 't3', a: 'lina', pause: .3 }, { regarde: 'lina', vers: 'tempete' }, { plan: ['lina', 'tempete'], type: 'taille' }, { dit: 'l3', a: 'tempete', pause: .7 }, { humeur: 'tempete', est: 'surpris' }, { attend: .9 }, { humeur: 'tempete', est: 'triste' }, { regarde: 'tempete', vers: 0 }, { plan: ['tempete'], type: 'taille', avance: .15 }, { dit: 't4', a: false, pause: .9 }, { plan: ['noe', 'lina', 'tempete'], type: 'taille' }, { dit: 'l4', a: 'tempete', geste: 'Idee', pause: .2 }, ...pop('pot'), { regarde: 'lina', vers: 'pot' }, { regarde: 'tempete', vers: 'pot' }, { attend: .5 }, { plan: ['lina', 'pot', 'tempete'], type: 'taille', angle: 6 }, { dit: 'l5', a: 'tempete', geste: 'S_Tend', pause: .4 }, { humeur: 'tempete', est: 'surpris' }, { attend: 1 }, { humeur: 'tempete', est: 'content' }, { attend: .8 },
+      ] },
+    { // 5. Les dimanches passent
+      ...mer, persos: coin(9, { lina: eleve('lina', [-1.8, .2, .225], { ry: 20 }), noe: eleve('noe', [-1.25, .15, .225], { ry: 20 }) }),
+      script: [
+        { plan: ['cal', 'hippo', 'tirelire'], type: 'taille', avance: .1 }, ...[10, 11, 12, 13, 14, 15].flatMap((n, i) => [{ humeur: 'cal', est: String(n), retard: .3 + i * .75 }, ...piece(n, .55 + i * .75)]), { dit: 'n5', a: false, pause: .9 }, { plan: ['lina', 'noe', 'cal'], type: 'taille' }, { humeur: 'cal', est: '16', retard: .2 }, ...piece(16, .5), { dit: 'o3', a: false, geste: 'Bailler', pause: .4 }, { humeur: 'cal', est: '17', retard: .1 }, ...piece(17, .3), { humeur: 'cal', est: '18', retard: .8 }, ...piece(18, 1), { plan: ['tirelire', 'dessin'], type: 'taille', avance: .15 }, { attend: 1.6 }, { humeur: 'cal', est: '19' }, ...piece(19, .2), { plan: ['cal', 'hippo', 'tirelire'], type: 'taille' }, { attend: 1.2 }, { humeur: 'cal', est: '20', retard: .2 }, { geste: 'hippo', nom: 'Montre_Devant' }, ...piece(20, .8), { son: son('etoile-2'), v: .6, retard: 1 }, { attend: 1.5 }, { geste: 'hippo', nom: 'Danse_Twist' }, { dit: 'n6', a: false, pause: .5 },
+      ] },
+    { // 6. Le vélo
+      ...mer, persos: { quai: objet('quai_s06', [0, 0], { n: 34 }), velo: objet('velo_s06', [-1.5, .2, .225], { tetu: false, borne: 100, ry: 90 }), hippo: hippo([-1.58, .2, .5], { ry: 60 }), lina: eleve('lina', [.1, -.4, .225], { ry: -20, ...joie }), noe: eleve('noe', [-.6, -.4, .225], { ry: -20, ...joie }), tempete: tempete([1.3, -.5, .225], { humeur: 'surpris', ry: -30 }) },
+      script: [
+        { regarde: 'hippo', vers: 70 }, { regarde: 'velo', vers: 90 }, { plan: ['velo', 'hippo'], type: 'taille', avance: .1 }, { attend: 1.6 }, { plan: ['velo', 'noe', 'lina'], type: 'taille' }, { dit: 'o4', a: 'velo', geste: 'LeverLesBras', pause: .1 }, { humeur: 'velo', est: 'roule' }, { son: effet('velo'), v: .4 }, { va: 'velo', a: [2.6, .2], d: 5 }, { va: 'hippo', a: [2.52, .2], d: 5 }, { regarde: 'lina', vers: 40, retard: 2 }, { regarde: 'noe', vers: 40, retard: 1.6 }, { plan: ['velo', 'hippo'], type: 'taille', suit: true, retard: .3 }, { dit: 'n7', a: false, pause: .4 }, { plan: ['noe', 'lina', 'tempete'], type: 'taille', retard: .2 }, { dit: 'o5', a: false, geste: 'Attends', pause: .1 }, { va: 'noe', a: [2, -.3], d: 2.2 }, { tremble: .02, d: .5, retard: .6 }, { son: son('jeu-ouvre'), v: .5, retard: .6 }, { humeur: 'lina', est: 'surpris', retard: .7 }, { attend: 1.7 }, { humeur: 'lina', est: 'joie' }, { plan: ['lina', 'tempete'], type: 'taille' }, { dit: 'l6', a: false, geste: 'Applaudir', pause: .8 },
+      ] },
+    { // 7. Vingt gouttes
+      decor: decor('mer-nuit', .62), ton: 'nuit', persos: { quai: objet('quai_s06', [0, 0], { n: 16 }), lampe: objet('reverbere_s06', [.72, -.2, .2], { humeur: 'allume' }), pot: objet('germe_s06', [.32, .2, .225], { humeur: 'germe' }), tempete: tempete([-.45, .05, .16], { humeur: 'content', ry: 35 }), lina: eleve('lina', [2.6, .1, .225]) },
+      script: [
+        { fx: 'lucioles' }, { regarde: 'tempete', vers: 'pot' }, { plan: ['tempete', 'pot', 'lampe'], type: 'taille', avance: .1 }, { va: 'lina', a: [1.15, .15], d: 1.8 }, { attend: 1.6 }, { plan: ['pot'], type: 'large', zoom: 1.5, avance: .15 }, { humeur: 'pot', est: 'fleur', retard: .7 }, { son: son('etoile-2'), v: .5, retard: 1.2 }, { dit: 't5', a: false, pause: 1 }, { regarde: 'lina', vers: 'tempete' }, { humeur: 'lina', est: 'joie' }, { regarde: 'tempete', vers: 'lina' }, { plan: ['tempete', 'pot', 'lina'], type: 'taille' }, { attend: .8 }, { dit: 's1', a: false, echo: true, pause: .4 }, { titre: 'À dimanche !', petit: 'Épisode 6 : l\'affiche qui parlait trop fort', d: 3.2 }, { attend: 3.2 },
+      ] },
+  ],
+}

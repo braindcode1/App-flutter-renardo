@@ -1,0 +1,59 @@
+{
+ "titre": "L'équipe des derniers choisis",
+ "lecon": 341,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… onze enfants que personne n'a choisis. Sauf eux.",
+  "n1": "Il y a toujours un enfant que l'on choisit en dernier. Ce jour-là, ils étaient onze.",
+  "n2": "Alors, ils se sont choisis entre eux. C'était plus rapide.",
+  "n3": {
+   "texte": "Dans un jeu collectif, je coopère avec mes partenaires et je respecte les règles.",
+   "voix": "cours-341",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": "Ils ont perdu d'un point.",
+  "n5": {
+   "texte": "Que je gagne ou que je perde, je dis bravo aux autres joueurs.",
+   "voix": "cours-341",
+   "phrases": [
+    3
+   ]
+  },
+  "n6": "Et ils ont fait la fête, comme si c'était l'inverse."
+ },
+ "La Brume": {
+  "u1": "Nous, on pousse, on triche, et on rit très fort.",
+  "u2": "On a gagné. Alors, pourquoi c'est vous qui dansez ?",
+  "u3": "On peut être choisis en dernier, nous aussi ?"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "On fait équipe ?",
+   "voix": "avatar-garcon-equipe"
+  },
+  "o2": "Pour moi ! Non, pour moi !",
+  "o3": {
+   "texte": "But !",
+   "voix": "avatar-garcon-but"
+  },
+  "o4": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ },
+ "Lina": {
+  "l1": "On est onze, et chacun joue tout seul. Et si on se passait le ballon ?",
+  "l2": {
+   "texte": "À toi de jouer !",
+   "voix": "avatar-fille-a-toi"
+  },
+  "l3": {
+   "texte": "Viens avec moi !",
+   "voix": "avatar-fille-viens"
+  }
+ },
+ "Solène": {
+  "s1": "Un jour, quelqu'un m'a choisie. Je m'en souviens encore."
+ }
+}

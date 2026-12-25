@@ -1,0 +1,57 @@
+{
+ "titre": "Le visage qui manquait au musée",
+ "lecon": 262,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un cadre vide cherche un visage. Avant six heures.",
+  "n1": "Au musée, il y a un cadre vide. Sur l'étiquette, c'est écrit : portrait de quelqu'un.",
+  "n2": {
+   "texte": "Un portrait représente une personne.",
+   "voix": "cours-262",
+   "phrases": [
+    2
+   ]
+  },
+  "n3": {
+   "texte": "Quand un artiste se représente lui-même, on dit que c'est un autoportrait.",
+   "voix": "cours-262",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": "Un portrait montre un visage. Mais aussi une humeur.",
+  "n5": "Depuis trente ans, elle regardait les portraits. Personne ne l'avait regardée, elle.",
+  "n6": "Ce soir-là, le musée a fermé à six heures dix."
+ },
+ "Cadre": {
+  "c1": "Je suis vide. Et la nuit, un cadre vide, ça fait un courant d'air.",
+  "c2": "Pas mal. Mais il a surtout dessiné un sandwich.",
+  "c3": "Oh… On voit même à quoi elle pense."
+ },
+ "Gardienne": {
+  "g1": "On ferme à six heures. Pas à six heures une.",
+  "g2": "Moi ? Mais je ne suis personne. Je suis la gardienne.",
+  "g3": "C'est moi ? J'ai l'air… gentille."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Dessiner !",
+   "voix": "avatar-garcon-dessiner"
+  },
+  "o2": {
+   "texte": "C'est moi qui l'ai fait !",
+   "voix": "avatar-garcon-moi-fait"
+  },
+  "o3": "Quelqu'un, c'est vous !",
+  "o4": "Ne bougez plus. Vous avez un sourire, là, qui se cache."
+ },
+ "Lina": {
+  "l1": "Elle a l'air sévère. Regarde mieux.",
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  }
+ },
+ "Solène": {
+  "s1": "Un jour, dessine-moi. Je ne bougerai pas."
+ }
+}

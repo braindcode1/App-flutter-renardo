@@ -1,0 +1,54 @@
+{
+ "titre": "Les trois gouttes",
+ "lecon": 257,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… il ne reste que trois gouttes de couleur. Et l'une d'elles manque.",
+  "n1": "Ce matin, l'atelier d'Aubergina s'est réveillé gris. Même la tomate avait l'air d'un caillou.",
+  "n2": {
+   "texte": "En peinture, il y a trois couleurs primaires : le rouge, le jaune et le bleu.",
+   "voix": "cours-257",
+   "phrases": [
+    2
+   ]
+  },
+  "n3": {
+   "texte": "On ne peut pas les fabriquer en mélangeant d'autres couleurs.",
+   "voix": "cours-257",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": "Avec le jaune et le bleu, on a eu du vert. C'était joli. Mais la tomate était vexée.",
+  "n5": {
+   "texte": "Trois petits pots de peinture suffisent pour colorier toute la forêt !",
+   "voix": "cours-257",
+   "phrases": [
+    1
+   ]
+  },
+  "n6": "Et l'atelier est redevenu un matin."
+ },
+ "Aubergina": {
+  "a1": "Mes couleurs ! Il ne me reste que le gris. Et le gris foncé.",
+  "a2": "Avec ces trois gouttes-là, j'en fabrique des centaines !"
+ },
+ "Grogne-Braise": {
+  "g1": "Grrr ! Le gris, c'est reposant ! Personne ne me dit plus : oh, que tu es rouge !",
+  "g2": "C'est la mienne. Je la gardais au chaud.",
+  "g3": "Vous en avez besoin ? De mon rouge à moi ?"
+ },
+ "Lina": {
+  "l1": "Le jaune, le bleu… Il manque le rouge !",
+  "l2": "Le rouge, personne ne sait le fabriquer. Sans toi, on ne peut pas."
+ },
+ "Noé": {
+  "o1": "Mon sandwich est gris. Je l'ai mangé quand même.",
+  "o2": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  }
+ },
+ "Solène": {
+  "s1": "Un coucher de soleil rouge ! J'en avais besoin."
+ }
+}

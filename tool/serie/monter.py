@@ -12,8 +12,9 @@ if not SEUL: bout(0, 0, dur(e[1]), 'o'); bout(1, 0, dur(e[3]), 'f'); bout(2, 0, 
 if suite:
     titre = json.load(open(I + '/realises.json'))[suite]['titre']; c = f'{D}/carton-{suite}.png'
     sp.run(['convert', '-size', '1080x560', 'xc:none', '-gravity', 'north', '-font', T + 'Baloo2-800.ttf', '-pointsize', '50', '-stroke', '#1f2340', '-strokewidth', '14', '-fill', 'white', '-annotate', '+0+20', 'Dans le prochain épisode', '-stroke', 'none', '-annotate', '+0+20', 'Dans le prochain épisode', c], check=True)
+    haut = lambda t: int(sp.check_output(['convert', '-size', '940x', '-background', 'none', '-stroke', '#1f2340', '-strokewidth', '18', '-font', T + 'Baloo2-800.ttf', '-pointsize', str(t), 'caption:' + titre, '-format', '%h', 'info:'])); taille = next(t for t in range(96, 40, -4) if haut(t) <= 400)   # un long titre se fait plus petit : il n'est jamais coupé
     # l'ombre du titre est le titre épaissi : ses lignes se coupent toujours au même endroit
-    t = ['-size', '940x400', '-background', 'none', '-fill', '#ffd95a', '-font', T + 'Baloo2-800.ttf', '-pointsize', '96', '-gravity', 'north', 'caption:' + titre, '-bordercolor', 'none', '-border', '20']
+    t = ['-size', '940x400', '-background', 'none', '-fill', '#ffd95a', '-font', T + 'Baloo2-800.ttf', '-pointsize', str(taille), '-gravity', 'north', 'caption:' + titre, '-bordercolor', 'none', '-border', '20']
     for o in (['-channel', 'A', '-morphology', 'Dilate', 'Disk:9', '+channel', '-fill', '#1f2340', '-colorize', '100'], []): sp.run(['convert', c, '(', *t, *o, ')', '-gravity', 'north', '-geometry', '+0+90', '-composite', c], check=True)
     e += [x for a, d in EXTRAITS[suite] for x in ('-ss', str(a), '-t', str(d), '-i', n(suite))]   # une entrée par extrait : dans le désordre, une seule entrée perdait le son du dernier
     e += ['-i', next(f for f in (f'{D}/annonce-{suite}.mp3', f'{D}/voix/{suite}/annonce.mp3') if os.path.exists(f)), '-loop', '1', '-t', '10', '-i', c, '-i', os.environ['CHANSON'] + '/teasing.mp3']

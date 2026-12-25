@@ -16,6 +16,7 @@ import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
 import 'onboarding.dart';
+import 'telechargements.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/saisie_code.dart';
 import '../widgets/voix.dart';
@@ -89,7 +90,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.16.0';
+  static const version = Version.nom;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
@@ -283,6 +284,18 @@ class Parents extends StatelessWidget {
                 value: progres.lectureAuto,
                 activeThumbColor: Couleurs.orange,
                 onChanged: progres.changerLectureAuto,
+              ),
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('telechargements-videos'),
+                leading: const _Pastille(Icons.offline_pin_rounded, Couleurs.bleu),
+                title: const Text('Vidéos hors connexion', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Packs par classe, place occupée et cache vidéo'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () async {
+                  if (!await accordAdulte(context, progres, raison: 'Les téléchargements et le stockage sont gérés par un adulte.') || !context.mounted) return;
+                  await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranTelechargements(contenu: contenu, progres: progres)));
+                },
               ),
               const Divider(height: 1, indent: 72),
               ListTile(

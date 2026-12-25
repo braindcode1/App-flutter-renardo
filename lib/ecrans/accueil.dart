@@ -26,12 +26,13 @@ import 'livre.dart';
 import 'presentation.dart';
 import 'quiz.dart';
 import 'personnages.dart';
+import 'parcours_jour.dart';
 import 'recre.dart';
 
-/// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
 const phraseAccueil = "Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.";
 
+/// L'accueil : « Bonjour », puis un chemin en six étapes numérotées, et tous les cours au bout.
 class Accueil extends StatelessWidget {
   const Accueil({super.key, required this.contenu, required this.progres, required this.allerA});
   final Contenu contenu;
@@ -47,7 +48,6 @@ class Accueil extends StatelessWidget {
         final suivante = contenu.parcours.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.parcours.last);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
-        final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
         final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
         void jouer() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante)));
         void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
@@ -62,88 +62,122 @@ class Accueil extends StatelessWidget {
         void ouvrirJeu(Jeu j) => progres.ouvert(j, contenu)
             ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
+        const espace = SizedBox(height: 14);
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
-            BoutonAventure(progres: progres, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA)))),
-            const SizedBox(height: 14),
-            BoutonHistoires(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranHistoires(contenu: contenu, progres: progres, allerA: allerA)))),
-            const SizedBox(height: 14),
-            // ——— Renardeau au centre de sa forêt, les matières autour de lui ———
-            Entree(
-              child: Container(
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(30),
-                  gradient: const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
-                ),
-                padding: const EdgeInsets.fromLTRB(12, 14, 12, 16),
-                child: Column(children: [
-                  Row(children: [
-                    if (progres.profils.length > 1)
-                      Padding(
-                        padding: const EdgeInsets.only(right: 8),
-                        child: Semantics(
-                          button: true,
-                          label: 'Changer d\'enfant',
-                          child: GestureDetector(key: const Key('changer-enfant'), onTap: () => changerEnfant(context, progres), child: Portrait(progres.profil, taille: 54)),
+            // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je cuisine, je collectionne ———
+            Entree(child: _Bonjour(contenu: contenu, progres: progres)),
+            _Etape(
+              numero: 1,
+              titre: 'J\'apprends',
+              texte: 'Une leçon, un jeu : c\'est parti !',
+              icone: Icons.menu_book_rounded,
+              couleur: Couleurs.orange,
+              children: [
+                BoutonParcoursJour(contenu: contenu, progres: progres, allerA: allerA),
+                espace,
+                GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: 'Leçon ${suivante.num} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
+                const SizedBox(height: 6),
+                Center(child: Pastille('${chap.titre} · ${suivante.duree} · avec un adulte', couleur: couleur)),
+                if (aRevoir.isNotEmpty) ...[espace, _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)],
+              ],
+            ),
+            _Etape(
+              numero: 2,
+              titre: 'Je choisis ma matière',
+              texte: 'Touche une bulle autour de Riko.',
+              icone: Icons.bubble_chart_rounded,
+              couleur: Couleurs.vert,
+              children: [
+                // Riko au centre de sa forêt, les matières autour de lui
+                Container(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(30),
+                    gradient: const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
+                  ),
+                  padding: const EdgeInsets.fromLTRB(12, 14, 12, 16),
+                  child: Column(children: [
+                    _Ronde(
+                      key: const Key('matieres-autour'),
+                      matieres: presentes,
+                      onTap: matiere,
+                      parole: _BulleParole(contenu: contenu, matieres: presentes),
+                      riko: (hauteur) => Semantics(
+                        button: true,
+                        label: 'Riko te présente l\'appli',
+                        child: GestureDetector(
+                          key: const Key('renardeau-centre'),
+                          onTap: presenter,
+                          child: Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: hauteur),
                         ),
-                      )
-                    else
-                      const SizedBox(width: 4),
-                    Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
-                    BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
-                  ]),
-                  const SizedBox(height: 6),
-                  _Ronde(
-                    key: const Key('matieres-autour'),
-                    matieres: presentes,
-                    onTap: matiere,
-                    parole: _BulleParole(contenu: contenu, matieres: presentes),
-                    riko: (hauteur) => Semantics(
-                      button: true,
-                      label: 'Riko te présente l\'appli',
-                      child: GestureDetector(
-                        key: const Key('renardeau-centre'),
-                        onTap: presenter,
-                        child: Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: hauteur),
                       ),
                     ),
-                  ),
-                  const SizedBox(height: 12),
-                  BoutonPersonnage(key: const Key('choisir-perso'), progres: progres),
-                  const SizedBox(height: 10),
-                  _BoutonPresentation(onTap: presenter),
-                  const SizedBox(height: 12),
-                  Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
-                    _Compteur(icone: Icons.star_rounded, texte: '${progres.total} / ${contenu.activites.length * 3}'),
-                    _Compteur(icone: Icons.check_circle_rounded, texte: '${progres.terminees} / ${contenu.activites.length}'),
+                    const SizedBox(height: 12),
+                    BoutonPersonnage(key: const Key('choisir-perso'), progres: progres),
+                    const SizedBox(height: 10),
+                    _BoutonPresentation(onTap: presenter),
                   ]),
-                ]),
-              ),
+                ),
+              ],
             ),
-            const SizedBox(height: 16),
-            Entree(
-              ordre: 2,
-              child: GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: 'Leçon ${suivante.num} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
+            _Etape(
+              numero: 3,
+              titre: 'Je pars à l\'aventure',
+              texte: 'Une mission réussie ouvre un dessin animé.',
+              icone: Icons.explore_rounded,
+              couleur: Couleurs.bleu,
+              children: [
+                BoutonAventure(progres: progres, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA)))),
+                espace,
+                BoutonHistoires(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranHistoires(contenu: contenu, progres: progres, allerA: allerA)))),
+              ],
             ),
-            const SizedBox(height: 6),
-            Entree(ordre: 3, child: Center(child: Pastille('${chap.titre} · ${suivante.duree} · avec un adulte', couleur: couleur))),
-            if (aRevoir.isNotEmpty) ...[
-              const SizedBox(height: 14),
-              Entree(ordre: 4, child: _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)),
-            ],
-            const SizedBox(height: 14),
-            Entree(ordre: 4, child: _CarteAlbum(album: Album(contenu, progres), onTap: album)),
-            const SizedBox(height: 14),
-            Entree(ordre: 4, child: CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n))),
-            const SizedBox(height: 12),
-            Entree(ordre: 4, child: CarteRecre(progres: progres)),
-            const SizedBox(height: 12),
-            Entree(ordre: 4, child: CarteRecre(progres: progres, avatar: true)),
-            const SizedBox(height: 18),
+            _Etape(
+              numero: 4,
+              titre: 'Je joue avec mes copains',
+              texte: 'La récré, mon avatar et les jeux 3D.',
+              icone: Icons.sports_esports_rounded,
+              couleur: Couleurs.rouge,
+              children: [
+                CarteRecre(progres: progres),
+                const SizedBox(height: 12),
+                CarteRecre(progres: progres, avatar: true),
+                const SizedBox(height: 16),
+                _Titre(texte: 'Mes jeux 3D', detail: '${jeux.where((j) => progres.ouvert(j, contenu)).length} / ${jeux.length} ouverts', action: 'Salle de jeux', onTap: () => allerA(2)),
+                const SizedBox(height: 8),
+                SizedBox(
+                  height: 150,
+                  child: ListView.separated(
+                    key: const Key('jeux-accueil'),
+                    scrollDirection: Axis.horizontal,
+                    itemCount: jeux.length,
+                    separatorBuilder: (_, _) => const SizedBox(width: 10),
+                    itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.ouvert(jeux[i], contenu), onTap: () => ouvrirJeu(jeux[i])),
+                  ),
+                ),
+              ],
+            ),
+            _Etape(
+              numero: 5,
+              titre: 'Je cuisine',
+              texte: 'Une recette à faire en famille.',
+              icone: Icons.restaurant_rounded,
+              couleur: const Color(0xFFC9560C),
+              children: [CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n))],
+            ),
+            _Etape(
+              numero: 6,
+              titre: 'Je garde mes trésors',
+              texte: 'Tout ce que j\'ai gagné sur le chemin.',
+              icone: Icons.emoji_events_rounded,
+              couleur: Couleurs.violet,
+              children: [_CarteAlbum(album: Album(contenu, progres), onTap: album)],
+            ),
+            const SizedBox(height: 30),
 
-            // ——— Tous les cours ———
-            Entree(ordre: 4, child: _Titre(texte: 'Mes cours', detail: '${contenu.activites.length} leçons', action: 'Tout voir', onTap: () => allerA(1))),
+            // ——— Au bout du chemin : tous les cours, rangés par matière ———
+            _Titre(texte: 'Tous mes cours', detail: '${contenu.activites.length} leçons', action: 'Tout voir', onTap: () => allerA(1)),
             const SizedBox(height: 8),
             LayoutBuilder(builder: (context, c) {
               final colonnes = c.maxWidth > 640 ? 3 : 2;
@@ -153,21 +187,6 @@ class Accueil extends StatelessWidget {
                   SizedBox(width: largeur, child: Entree(ordre: 5 + i, child: _CarteMatiere(matiere: m, contenu: contenu, progres: progres, onTap: () => matiere(m)))),
               ]);
             }),
-            const SizedBox(height: 20),
-
-            // ——— Tous les jeux ———
-            Entree(ordre: 12, child: _Titre(texte: 'Mes jeux 3D', detail: '${jeux.where((j) => progres.ouvert(j, contenu)).length} / ${jeux.length} ouverts', action: 'Salle de jeux', onTap: () => allerA(2))),
-            const SizedBox(height: 8),
-            SizedBox(
-              height: 150,
-              child: ListView.separated(
-                key: const Key('jeux-accueil'),
-                scrollDirection: Axis.horizontal,
-                itemCount: jeux.length,
-                separatorBuilder: (_, _) => const SizedBox(width: 10),
-                itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.ouvert(jeux[i], contenu), onTap: () => ouvrirJeu(jeux[i])),
-              ),
-            ),
             const SizedBox(height: 20),
             Carte(
               couleur: Couleurs.orangeClair,
@@ -189,6 +208,100 @@ class Accueil extends StatelessWidget {
       },
     );
   }
+}
+
+/// Le haut de l'accueil : « Bonjour », les étoiles déjà gagnées, et le départ du chemin.
+class _Bonjour extends StatelessWidget {
+  const _Bonjour({required this.contenu, required this.progres});
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  Widget build(BuildContext context) => Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(30),
+          gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
+        ),
+        padding: const EdgeInsets.fromLTRB(14, 10, 12, 12),
+        child: Column(children: [
+          Row(children: [
+            if (progres.profils.length > 1) ...[
+              Semantics(
+                button: true,
+                label: 'Changer d\'enfant',
+                child: GestureDetector(key: const Key('changer-enfant'), onTap: () => changerEnfant(context, progres), child: Portrait(progres.profil, taille: 54)),
+              ),
+              const SizedBox(width: 10),
+            ] else ...[const Renardeau('tete', hauteur: 58), const SizedBox(width: 8)],
+            Expanded(child: Text(progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!', style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: Colors.white, fontSize: 30, height: 1.1))),
+            BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
+          ]),
+          const SizedBox(height: 8),
+          Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
+            _Compteur(icone: Icons.star_rounded, texte: '${progres.total} / ${contenu.activites.length * 3}'),
+            _Compteur(icone: Icons.check_circle_rounded, texte: '${progres.terminees} / ${contenu.activites.length}'),
+          ]),
+        ]),
+      );
+}
+
+/// Une étape du chemin de l'accueil : les pas qui y mènent, son numéro, son nom, puis ce qu'on y fait.
+class _Etape extends StatelessWidget {
+  const _Etape({required this.numero, required this.titre, required this.texte, required this.icone, required this.couleur, required this.children});
+  final int numero;
+  final String titre, texte;
+  final IconData icone;
+  final Color couleur;
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) => Entree(
+        ordre: numero.clamp(1, 4),
+        child: Column(key: Key('etape-$numero'), crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          SizedBox(height: 34, child: CustomPaint(painter: _Chemin(couleur, aDroite: numero.isEven))),
+          MergeSemantics(
+            child: Row(children: [
+              Container(
+                width: 46,
+                height: 46,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(color: couleur, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 3), boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 6, offset: Offset(0, 2))]),
+                child: Text('$numero', textScaler: TextScaler.noScaling, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 24, height: 1, color: Colors.white)),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(titre, style: Theme.of(context).textTheme.headlineSmall!.copyWith(height: 1.1)),
+                  Text(texte, style: const TextStyle(fontWeight: FontWeight.w700, height: 1.2)),
+                ]),
+              ),
+              Icon(icone, color: couleur, size: 32),
+            ]),
+          ),
+          const SizedBox(height: 10),
+          ...children,
+        ]),
+      );
+}
+
+/// Les pointillés entre deux étapes : ils arrivent d'un côté puis de l'autre, et finissent sur le numéro.
+class _Chemin extends CustomPainter {
+  const _Chemin(this.couleur, {required this.aDroite});
+  final Color couleur;
+  final bool aDroite;
+  @override
+  void paint(Canvas canvas, Size s) {
+    final trait = Path()
+      ..moveTo(s.width * (aDroite ? .62 : .4), 3)
+      ..cubicTo(s.width * (aDroite ? .5 : .3), s.height * 1.1, 23 + s.width * .1, -s.height * .1, 23, s.height - 4);
+    for (final m in trait.computeMetrics()) {
+      final pas = m.length / (m.length / 15).round();
+      for (var d = 0.0; d <= m.length + .1; d += pas) {
+        if (m.getTangentForOffset(d.clamp(0, m.length)) case final p?) canvas.drawCircle(p.position, 3.6, Paint()..color = couleur);
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_Chemin a) => a.couleur != couleur || a.aDroite != aDroite;
 }
 
 /// L'album : le score total, et les dernières cartes en éventail.

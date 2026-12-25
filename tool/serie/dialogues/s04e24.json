@@ -1,0 +1,60 @@
+{
+ "titre": "Le triathlon des trois torches",
+ "lecon": 338,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… trois torches, trois épreuves. Et un volcan qui boude.",
+  "n1": "Pour allumer trois torches, il faut une course, un saut et un lancer.",
+  "n2": {
+   "texte": "Pour courir vite, je regarde devant moi et je balance les bras.",
+   "voix": "cours-338",
+   "phrases": [
+    4
+   ]
+  },
+  "n3": {
+   "texte": "Pour sauter loin, on prend de l'élan.",
+   "voix": "quiz-338-3"
+  },
+  "n4": {
+   "texte": "Pour lancer loin, je mets mon bras en arrière, puis je lance vers le haut.",
+   "voix": "cours-338",
+   "phrases": [
+    5
+   ]
+  },
+  "n5": "Il y avait de la place autour du feu. Il y en a toujours."
+ },
+ "Grogne-Braise": {
+  "b1": "Une trop loin. Une trop haute. Et une de l'autre côté de l'eau ! Ha !",
+  "b2": "Moi, on ne m'a jamais proposé de courir.",
+  "b3": "Je ne souris pas. C'est la flamme qui bouge."
+ },
+ "Orangine": {
+  "r1": "Trois épreuves, trois amis. En place !",
+  "r2": "Je note le record. Trois amis, une seule flamme."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "À vos marques, prêts, partez !",
+   "voix": "avatar-garcon-course"
+  },
+  "o2": "J'ai regardé mes chaussures. Elles étaient très belles.",
+  "o3": {
+   "texte": "On fait équipe ?",
+   "voix": "avatar-garcon-equipe"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-fille-encore"
+  },
+  "l2": {
+   "texte": "J'ai gagné !",
+   "voix": "avatar-fille-gagne"
+  }
+ },
+ "Solène": {
+  "s1": "Trois petites lumières de plus, dans ma nuit."
+ }
+}

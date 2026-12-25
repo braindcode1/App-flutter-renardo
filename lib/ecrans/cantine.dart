@@ -10,6 +10,7 @@ import '../widgets/anim.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart' show BoutonEcouter, EcouterClips;
+import 'chaine.dart';
 import 'courses.dart';
 import 'cuisiner.dart';
 import 'livre_recettes.dart';
@@ -71,6 +72,17 @@ class EcranCantine extends StatelessWidget {
               decoration: const BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.vertical(top: Radius.circular(32))),
               padding: EdgeInsets.fromLTRB(marge, 20, marge, 10),
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                _Affiche(
+                  key: const Key('cantine-chaine'),
+                  image: 'assets/cantine/decor-marche.webp',
+                  titre: 'Miamonde, la chaîne de cuisine',
+                  texte: 'Les dessins animés des végéfruités, avec leurs recettes.',
+                  bouton: 'Regarder',
+                  couleur: const Color(0xFFC8372D),
+                  persos: const ['tommy-tomate', 'capitaine-carotte', 'brocolina'],
+                  onTap: () => vers(EcranChaine(cantine: cantine, progres: progres, onLecon: onLecon)),
+                ),
+                const SizedBox(height: 22),
                 Text('Le menu du jour', style: t.headlineSmall),
                 Text(_majuscule(dateEnLettres(d)), style: titreCantine.copyWith(fontSize: 16, color: Couleurs.orange)),
                 const SizedBox(height: 10),

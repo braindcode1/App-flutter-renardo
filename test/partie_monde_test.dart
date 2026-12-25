@@ -32,6 +32,15 @@ void main() {
     }
   });
 
+  test('tous les mondes de la scène sont acceptés', () {
+    final plan = File('jeux-src/aventure-plan.js').readAsStringSync().split('export const MONDES = {')[1].split('\n};')[0];
+    final ids = [for (final m in RegExp(r'^  (\w+): \{', multiLine: true).allMatches(plan)) m[1]!];
+    expect(ids.length, greaterThan(8));
+    for (final id in ids) {
+      expect(PartieMonde.lirePlace({...place, 'm': id}), isNotNull, reason: id);
+    }
+  });
+
   test('trois téléphones se voient, se parlent en mots tout faits, puis se quittent', () async {
     final a = await PartieMonde.creer(qui('riko'), '', sur: ici, hasard: Random(4));
     addTearDown(a.fermer);
