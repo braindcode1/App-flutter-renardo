@@ -1,0 +1,56 @@
+{
+ "titre": "L'escalier qui descendait hier",
+ "lecon": 45,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une grand-mère, un mammouth, et une écharpe beaucoup trop longue.",
+  "n1": "Chaque marche de cet escalier grince d'un siècle différent. La sixième grince en latin.",
+  "n2": {
+   "texte": "Une décennie, c'est dix ans.",
+   "voix": "cours-45",
+   "phrases": [
+    4
+   ]
+  },
+  "n3": {
+   "texte": "Un siècle, c'est cent ans.",
+   "voix": "cours-45",
+   "phrases": [
+    5
+   ]
+  },
+  "n4": {
+   "texte": "Un millénaire, c'est mille ans.",
+   "voix": "cours-45",
+   "phrases": [
+    6
+   ]
+  },
+  "n5": "On a retrouvé l'écharpe bien plus tard, dans la glace. Les savants cherchent encore l'aiguille."
+ },
+ "Lina": {
+  "l1": "Mamie ? Mais… que fais-tu avec un mammouth ?",
+  "l2": "Mamie, c'était comment, ton école ?",
+  "l3": "Le passé proche, on le demande. Le passé lointain, on le cherche !"
+ },
+ "Noé": {
+  "o1": "Cent ans, deux cents ans… J'ai mal aux siècles !",
+  "o2": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  }
+ },
+ "Mamie": {
+  "m1": "Je vous préviens, monsieur : avec tous ces poils, je ferais douze écharpes.",
+  "m2": "On bavarde, ma chérie. La porte est restée ouverte, et tout le monde est entré.",
+  "m3": "On écrivait à la plume. J'ai eu les doigts bleus jusqu'à mes dix ans.",
+  "m4": "Tenez. Elle fait quatre mètres. Il y a des courants d'air, dans le passé."
+ },
+ "Mammouth": {
+  "b1": "Faites, madame. J'ai chaud depuis la fin de l'ère glaciaire.",
+  "b2": "Moi, on peut me demander. Mais j'ai dix mille ans, et une mauvaise mémoire.",
+  "b3": "Je la garderai longtemps. C'est ma spécialité."
+ },
+ "Solène": {
+  "s1": "Trente et unième porte ouverte. Le temps passe… enfin dans le bon sens."
+ }
+}
