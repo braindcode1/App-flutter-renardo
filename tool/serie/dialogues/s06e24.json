@@ -1,0 +1,28 @@
+{
+ "titre": "Le toboggan trop pointu",
+ "lecon": 165,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un toboggan si raide qu'on arrive avant d'être parti.",
+  "n1": "Dame Tempête a construit un toboggan. Noé est en haut.",
+  "n2": "Noé est en bas.",
+  "n3": { "texte": "Un angle est formé par deux demi-droites qui partent d'un même point, le sommet.", "voix": "cours-165", "phrases": [3] },
+  "n4": "Angle droit. Le vieux crabe est parti. Enfin… il attend.",
+  "n5": "Plus grand que l'angle droit : angle obtus. Là, on glisse vers le ciel.",
+  "n6": "Le premier à descendre est le vieux crabe. Le deuxième aussi."
+ },
+ "Noé": {
+  "o1": "C'est déjà fini ?"
+ },
+ "Dame Tempête": {
+  "t1": "Il est pointu. Comme moi !",
+  "t2": "Trop fermé, trop ouvert… Je ne sais pas faire doucement.",
+  "t3": "Aujourd'hui, je suis un peu moins pointue."
+ },
+ "Lina": {
+  "l1": "Un angle aigu, plus petit que l'angle droit. Ouvre-le un peu !",
+  "l2": "On le fait ensemble. Un petit peu. Encore un petit peu. Stop !"
+ },
+ "Solène": {
+  "s1": "S'ouvrir un tout petit peu, c'est déjà beaucoup."
+ }
+}
