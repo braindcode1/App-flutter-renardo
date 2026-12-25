@@ -20,7 +20,7 @@ const MOTS = JSON.parse(readFileSync(join(S.voix, 'mots.json'))), pub = {}; let 
 let t0 = 0; const son = []
 for (const p of S.scenes) {
   let t = p.debut ?? .5; const P = p.persos; Object.assign(p, { voix: [], fx: [], cadres: [], mots: [], panneaux: [], gris: [], tremble: [], eclats: [], titres: [], fondu: p.fondu ?? .3 }); let fin = 0
-  for (const x of Object.values(P)) { x.glb = url(x.glb); if (x.anim) x.anim = url(x.anim); x.chemin = [[0, ...x.place]]; x.gestes = []; x.regards = [[-9, x.ry ?? 0]]; x.humeurs = [[-9, x.humeur || 'content']]; x.tailles = []; x.borne = (x.borne ?? 42) * Math.PI / 180; delete x.ry }
+  for (const x of Object.values(P)) { x.glb = url(x.glb); if (x.anim) x.anim = url(x.anim); x.chemin = [[0, ...x.place]]; x.gestes = []; x.regards = [[-9, x.ry ?? 0]]; x.humeurs = [x.humeur || 'content'].flat().map(q => [-9, q]); x.tailles = []; x.borne = (x.borne ?? 42) * Math.PI / 180; delete x.ry }
   for (const a of p.script) {
     const [k] = Object.keys(a); fin = Math.max(fin, t)
     if (k == 'dit') { const f = join(S.voix, a.dit + '.mp3'), m = MOTS[a.dit], par = S.qui[m.par], d = duree(f), T = t + (a.retard || 0); p.voix.push({ par, t: T, d, env: enveloppe(f), mots: m.mots, texte: m.texte }); son.push({ f, t: t0 + T, v: a.v ?? 1, voix: 1, echo: a.echo })

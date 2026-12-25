@@ -1,0 +1,47 @@
+{
+ "titre": "Le tambour qui ne s'arrête jamais",
+ "lecon": 502,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un tambour demande un jour de congé. Toute la montagne retient son souffle.",
+  "n1": "Posez la main sur votre poitrine, un peu à gauche. Ce tambour joue pour vous depuis le premier jour.",
+  "n2": {
+   "texte": "Le cœur pompe le sang.",
+   "voix": "cours-502",
+   "phrases": [
+    3
+   ]
+  },
+  "n3": {
+   "texte": "Le sang apporte aux muscles de l'oxygène et des nutriments, puis il revient au cœur.",
+   "voix": "cours-502",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": "Ce soir-là, avant de dormir, Noé a posé la main sur son cœur. Et il lui a dit merci."
+ },
+ "Lina": {
+  "l1": "Regarde ! La montagne s'éteint !",
+  "l2": "Écoute bien. Boum… petit silence. Boum… petit silence. Tu te reposes entre deux coups !",
+  "l3": {
+   "texte": "Saute avec moi !",
+   "voix": "avatar-fille-saute"
+  }
+ },
+ "Noé": {
+  "o1": "C'est comme un facteur. Sans lui, plus de livraisons ! Et moi, j'attends des crêpes.",
+  "o2": {
+   "texte": "J'ai chaud !",
+   "voix": "avatar-garcon-chaud"
+  }
+ },
+ "Boum": {
+  "b1": "Cent mille coups par jour, et pas un seul dimanche ! Aujourd'hui, je m'arrête.",
+  "b2": "On ne me remarque que quand je vais trop vite. Jamais un merci.",
+  "b3": "Cent mille petites siestes… Personne ne me l'avait dit.",
+  "b4": "Leurs cœurs battent plus vite ! Ils jouent avec moi !"
+ },
+ "Solène": {
+  "s1": "Vingt-septième porte ouverte. J'entends le tambour. Il bat comme le mien."
+ }
+}

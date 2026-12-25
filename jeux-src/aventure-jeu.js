@@ -70,6 +70,11 @@ export function creerJeu(S) {
     const liste = lieux.map((l, i) => [sorte[i % sorte.length], ...l]);
     if (PAR_MONDE[id] && plan.temple && !S.donnees.eclats.includes(`${id}-roi`)) { const [x, z] = plan.temple; liste.push(plan.lieux.some((l) => !l.cote) ? ['roi', [x + 8, z + 12], [x + 6, z + 9]] : ['roi', [x + 1, z + 17], [x - 1, z + 13]]); }
     if (id === 'harmonie' && !S.donnees.eclats.includes('harmonie-roi')) liste.push(['roi', [3, 14], [-3, 14]]);
+    await inviter(liste);
+  }
+  /** Fait venir des vilains [sorte, d'ici, jusque-là] : au début d'un monde, ou pour une mission du Grand Monde. */
+  async function inviter(liste) {
+    const id = S.monde.id, plan = S.monde.plan;
     await Promise.all(liste.map(async ([type, de, vers]) => {
       const chef = type === 'roi' ? CHEFS[id] : null, T = chef || VILAINS[type], o = await S.sculpte(chef ? chef.modele : `vilain-${type}`, T.haut); if (S.monde.plan !== plan || !o) return;
       const g = new THREE.Group(); g.add(o); if (chef) { if (chef.teinte) S.repeindre(o, chef.teinte); const c = S.parure(id, chef.haut); g.add(c); g.userData.parure = c; } S.monde.groupe.add(S.horsFilm(g)); vilains.push({ v: creerVilain(type, de, vers, chef), g, o, T, parti: 0, phase: Math.random() * 6 });
@@ -130,7 +135,7 @@ export function creerJeu(S) {
   const piste = () => S.monde.piste;
   async function lancerCourse(options = {}) {
     const plan = S.monde.plan, P = piste(); if (!P || course) return; const niveau = coupe?.niveau || options.niveau || reglage.niveau; S.transition(true); await S.prendreKart(); await S.fondu(true); finPouvoir(); kart.objetTenu = null; kart.bulle = 0; majBoutons();
-    const noms = coupe?.noms || Object.keys(AMIS).sort(() => Math.random() - 0.5).slice(0, 3), autres = KARTS.filter((k) => k.id !== kart.id), c = creerCourse(P.L, kart.v, { niveau, tours: P.L < 190 ? 3 : 2 });
+    const noms = coupe?.noms || Object.keys(AMIS).sort(() => Math.random() - 0.5).slice(0, 3), autres = KARTS.filter((k) => k.id !== kart.id), c = creerCourse(P.L, kart.v * (plan.vite || 1), { niveau, tours: P.L < 190 ? 3 : 2 });
     const pilotes = await Promise.all(noms.map(async (n, i) => { const g = new THREE.Group(), t = new THREE.Group(), k = (await S.modele(autres[(i + 1) % autres.length].fichier, 2.5, true)) || (await S.modele(KARTS[0].fichier, 2.5, true)), a = await S.modele(`animaux/${n}`, 1.25); g.add(t); if (k) t.add(k.objet); if (a) { a.objet.position.set(0, 0.42, -0.25); t.add(a.objet); if (a.anim) S.monde.mixers.push(a.anim.mixer); } S.monde.groupe.add(g); return { g, t, a, nom: n }; }));
     if (S.monde.plan !== plan) return S.transition(false);
     const lots = { pommes: [], miels: [] }; for (const [l, nom, h] of [['pommes', 'pomme-de-pin', 0.8], ['miels', 'pot-de-miel', 0.75]]) for (let i = 0; i < 8; i++) { const o = await objet3d(nom, h); o.visible = false; S.monde.groupe.add(o); lots[l].push(o); }
@@ -172,9 +177,9 @@ export function creerJeu(S) {
     const n = Math.round([150, 90, 60, 40][rang] * NIVEAUX[coupe.niveau].prix), neuve = rang === 0 && !S.donnees.coupes.includes(coupe.niveau); S.gagnerPieces(n); if (neuve) { S.donnees.coupes.push(coupe.niveau); for (let i = 1; i <= 3; i++) S.gagnerEclat(`coupe-${coupe.niveau}-${i}`); S.garder(); } S.geste('Victory_Cheer'); sons.fanfare();
     await S.dialogue(rang === 0 ? 'Tu gagnes la grande coupe des éléments !' : 'La coupe est finie', `${texte}\nTu gagnes ${n} pièces${neuve ? ' et 3 étoiles' : ''}.`, ['Hourra !']); coupe = null; ambiance = null;
   }
-  async function demarrerCourse({ monde, niveau, enCoupe }) {
-    reglage = { monde, niveau }; coupe = enCoupe ? { niveau, i: 0, resultats: [], noms: Object.keys(AMIS).sort(() => Math.random() - 0.5).slice(0, 3) } : null;
-    const but = enCoupe ? MONDES_COUPE[0] : monde; if (S.monde.id !== but) await S.aller(but); return lancerCourse();
+  async function demarrerCourse({ monde, niveau, enCoupe, circuit = 0 }) {
+    reglage = { monde, niveau, circuit }; coupe = enCoupe ? { niveau, i: 0, resultats: [], noms: Object.keys(AMIS).sort(() => Math.random() - 0.5).slice(0, 3) } : null;
+    const but = enCoupe ? MONDES_COUPE[0] : monde; if (S.monde.id !== but) await S.aller(but); if (but === 'grand') S.monde.piste = S.monde.plan.circuits[circuit]; return lancerCourse();
   }
 
   // ---------------------------------------------------------------- l'île : les artefacts et les jeux posés par l'enfant
@@ -210,7 +215,7 @@ export function creerJeu(S) {
   }
 
   return {
-    peupler, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
+    peupler, inviter, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
     bouton() { if (kart.actif) void utiliser(); else sauter(); }, lacher,
     vilains: () => vilains.filter((x) => x.v.type !== 'roi').length, vilainProche: () => vilains.filter((x) => x.v.type !== 'roi' && !x.v.parti).map(({ v }) => ({ x: v.x, z: v.z, d: Math.hypot(v.x - joueur.x, v.z - joueur.z) })).sort((a, b) => a.d - b.d)[0] || null,
     enCourse: () => course, aimant: () => pouvoir.type === 'renardeau', invincible,
