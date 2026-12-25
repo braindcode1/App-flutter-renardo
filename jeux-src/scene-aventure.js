@@ -87,7 +87,7 @@ const caches = (o, d) => { monde.lointains.push({ o, d }); return o; };
 /** La hauteur où l'on marche : le sol, ou une passerelle dessus. */
 function sol(x, z) {
   let y = monde.plan.hauteur(x, z);
-  for (const p of monde.passerelles) if (p.y !== null && Math.hypot(x - p.x, z - p.z) < p.r && p.y > y) y = p.y;
+  for (const p of monde.passerelles) if (p.h) { if (Math.hypot(x - p.x, z - p.z) < p.r) y = Math.max(y, p.h(x, z)); } else if (p.y !== null && Math.hypot(x - p.x, z - p.z) < p.r && p.y > y) y = p.y;
   return y;
 }
 const auSec = (x, z) => sol(x, z) > monde.plan.mer + 0.35;
