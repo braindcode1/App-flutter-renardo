@@ -1,17 +1,2 @@
-// jeux/gare-des-temps.test.js
-// Une partie complète : huit trains ; le 3e est envoyé exprès sur un mauvais quai (pour voir l'explication).
-module.exports = async (page) => {
-  const path = require('path');
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__gareDesTemps && window.__gareDesTemps.ouvert && window.__gareDesTemps.manche === n, m, { timeout: 20000 });
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'gare-des-temps-question.png') });
-    const d = await page.evaluate(() => window.__gareDesTemps);
-    const i = m === 2 ? (d.bon + 1) % 3 : d.bon;
-    await page.locator('#bas button').nth(i).click();
-    if (m === 2) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'gare-des-temps-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot126-135.aide.cjs'),id='gare-des-temps',k='__gareDesTemps';
+module.exports=async page=>{for(let m=0;m<8;m++){await H.attendre(page,k,m);const d=await H.etat(page,k);A.equal(new Set(d.tirage.filter(x=>x.t==='pc').map(x=>x.aux)).size,2);A.equal(d.bon,({present:1,imparfait:0,pc:0,futur:2})[d.phrase.t]);if(m===0)await H.capturer(page,id,'question');const i=m===2?(d.bon+1)%3:d.bon;if(m===5)await page.mouse.click(d.points[i][0],d.points[i][1]);else await H.bouton(page,i,m===0);if(m===2){await page.waitForTimeout(170);await H.capturer(page,id,'erreur');}}await H.verifierFin(page,id,7);};

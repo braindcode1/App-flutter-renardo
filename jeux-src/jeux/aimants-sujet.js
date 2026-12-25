@@ -7,7 +7,7 @@
 
 // mots : la phrase en étiquettes ; '@' = le verbe (radical r + terminaison t), suivi de sa ponctuation.
 // s : l'étiquette du sujet ; inf : l'infinitif ; pr : le pronom qui remplace un sujet nom (il, elle, ils).
-const PHRASES = [
+export const PHRASES = [
   { mots: ['Léo', '@', 'à Léa.'], s: 0, r: 'parl', t: 'e', inf: 'parler', pr: 'il' },
   { mots: ['Tu', '@', 'fort.'], s: 0, r: 'parl', t: 'es', inf: 'parler' },
   { mots: ['Nous', '@', 'au ballon.'], s: 0, r: 'jou', t: 'ons', inf: 'jouer' },
@@ -33,6 +33,7 @@ const POLICE = 'bold 64px system-ui, -apple-system, "Segoe UI", Roboto, Arial, s
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const propre = (m) => m.replace(/[.,!?]+$/, '');
 
+export function sujetDivers(melange){const requis=['Je','Tu','Nous','Vous','Ils'].map(m=>melange(PHRASES.filter(p=>p.mots[p.s].toLowerCase()===m.toLowerCase()))[0]);const complexes=melange(PHRASES.filter(p=>p.s===1&&!requis.includes(p))).slice(0,2);const base=[...requis,...complexes];return melange([...base,...melange(PHRASES.filter(p=>!base.includes(p))).slice(0,8-base.length)]);}
 export default {
   id: 'aimants-sujet',
   async creer(api) {
@@ -83,6 +84,11 @@ export default {
       scene.add(pied);
     }
 
+    // Salle d'écriture magnétique : mur lambrissé, rail de magnets, deux repères de grammaire.
+    const fond=new THREE.Mesh(new THREE.BoxGeometry(8,4.7,.2),new THREE.MeshLambertMaterial({color:'#E8DEC7'}));fond.position.set(0,2.35,-1.25);scene.add(fond);
+    for(let i=0;i<13;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.6,1.03,.14),bois);b.position.set((i-6)*.61,.515,-1.08);scene.add(b);}
+    const rail=new THREE.Mesh(new THREE.BoxGeometry(5.9,.12,.2),new THREE.MeshLambertMaterial({color:'#D5BA83'}));rail.position.set(0,1.56,-.1);scene.add(rail);
+    const badges=['1. VERBE','2. SUJET'].map((t,i)=>{const a=dessin([{t,c:'#FFFFFF'}],i?'#2864B7':'#7754BC',.29);const m=new THREE.Mesh(new THREE.PlaneGeometry(a.l,.29),new THREE.MeshBasicMaterial({map:a.tex}));m.position.set(-1.35+i*2.7,4.3,.03);scene.add(m);return m;});
     // ---------- l'aimant en fer à cheval (dessiné en code)
     const aimant = new THREE.Group();
     const arc = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.1, 12, 28, Math.PI), new THREE.MeshLambertMaterial({ color: '#C0392B' }));
@@ -113,14 +119,15 @@ export default {
     const ami = await api.animal('poussin', { taille: 0.55, position: [-1.3, 0, 1.4], tourne: 0.3, toucher: true });
 
     // ---------- état
-    const tirage = api.melanger(PHRASES).slice(0, MANCHES);
+    const tirage = sujetDivers(api.melanger);
     let manche = -1, etape = '', ouvert = false, fini = false, juste = 0, tour = 0;
     let rateEtape = false, rateManche = false, courante = null, iVerbe = -1, tuiles = [], temps = 0;
 
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const exposer = () => {
       window.__aimants = {
-        ouvert, fini, etape, manche, tour, rate: rateEtape, verbe: iVerbe,
+        ouvert, fini, etape, manche, tour, rate: rateEtape, verbe: iVerbe, phrase:courante,
+        sujets:tirage.map(p=>p.mots[p.s]),
         bon: etape === 'verbe' ? iVerbe : etape === 'sujet' ? courante.s : -1,
         points: tuiles.map((t) => ecran(t.base)),
       };
@@ -222,7 +229,7 @@ export default {
         scene.add(t.mesh);
         api.apres(i * 0.12, () => api.tween(t.mesh.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond'));
       });
-      etape = 'verbe';
+      etape = 'verbe';badges[0].material.color.set('#FFFFFF');badges[1].material.color.set('#9AA3AF');
       rateEtape = false;
       rateManche = false;
       hud.consigne(`Phrase ${manche + 1} / ${MANCHES}`);
@@ -260,7 +267,7 @@ export default {
           hud.question(nb(`« ${verbeDe(p)} », c'est le verbe ${p.inf}. Qui est-ce qui ${q3(p)} ?`));
           api.dire(`Oui ! ${verbeDe(p)}, c'est le verbe ${p.inf}. Maintenant, qui est-ce qui ${q3(p)} ? Attrape le sujet.`);
           api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
-          etape = 'sujet';
+          etape = 'sujet';badges[0].material.color.set('#9AA3AF');badges[1].material.color.set('#FFFFFF');
           rateEtape = false;
           api.apres(1.0, ouvrir);
           return;
@@ -276,7 +283,7 @@ export default {
         hud.question(nb(`Sujet : « ${suj} ». Radical « ${p.r} » + terminaison « ${p.t} ».`));
         const debut = rateManche ? 'Bien joué !' : 'Bravo !';
         api.dire(p.pr
-          ? `${debut} Le sujet, c'est ${suj}, comme ${p.pr}. Le verbe ${p.inf} finit par ${lettres}. Le radical ${p.r} ne bouge pas.`
+          ? `${debut} Le sujet, c'est ${suj}, comme ${p.pr}. Le verbe ${p.inf} finit par ${lettres}. Ici, le radical est ${p.r}.`
           : `${debut} Le sujet, c'est ${suj}. Avec ${suj}, le verbe ${p.inf} finit par ${lettres}. Le radical ${p.r} ne bouge pas.`);
         api.jouer(rateManche ? 'Agree_Gesture' : 'Hop_with_Arms_Raised', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(true);

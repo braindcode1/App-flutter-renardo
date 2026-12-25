@@ -1,21 +1,2 @@
-// jeux/ronde-des-mois.test.js
-// Une partie complète : huit manches (4 mois à replacer, 4 « avant / après ») ; la 2e et la 6e sont ratées exprès.
-module.exports = async (page) => {
-  const path = require('path');
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__rondeDesMois && window.__rondeDesMois.ouvert && window.__rondeDesMois.manche === n, m, { timeout: 20000 });
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'ronde-des-mois-question.png') });
-    const d = await page.evaluate(() => window.__rondeDesMois);
-    const pts = await page.evaluate(() => [...document.querySelectorAll('#bas button')].map((b) => {
-      const r = b.getBoundingClientRect();
-      return [r.x + r.width / 2, r.y + r.height / 2];
-    }));
-    const i = m === 1 || m === 5 ? (d.bon + 1) % pts.length : d.bon;
-    await page.mouse.click(pts[i][0], pts[i][1]);
-    if (m === 5) {
-      await page.waitForTimeout(350);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'ronde-des-mois-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot126-135.aide.cjs'),id='ronde-des-mois',k='__rondeDesMois';
+module.exports=async page=>{for(let m=0;m<8;m++){await H.attendre(page,k,m);const d=await H.etat(page,k);A.equal(d.manquants.length,4);A.equal(d.phase,m<4?1:2);if(m===0||m===4)await H.capturer(page,id,m===0?'question':'phase2');const i=m===1||m===5?(d.bon+1)%4:d.bon;await H.bouton(page,i,m===0);if(m===5){await page.waitForTimeout(140);await H.capturer(page,id,'erreur');}}await H.verifierFin(page,id,6);};

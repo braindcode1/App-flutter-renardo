@@ -6,7 +6,7 @@
 // Une erreur est toujours expliquée, puis l'enfant réessaie. Pas de chrono, pas de vies.
 // Trois gros boutons par question au plus : les mots restent entiers sur un téléphone tenu debout.
 // Le décor (sable, Nil, rives vertes, palmiers, pierres) est dessiné en code avec des formes simples.
-const QUESTIONS = [
+export const QUESTIONS = [
   { q: "Quel fleuve traverse l'Égypte ?", ok: 'Le Nil', faux: ['La Seine', 'Le Rhin', 'La Loire'], fait: "L'Égypte s'étend tout le long du Nil." },
   { q: 'Chaque année, le Nil déborde : c\'est la crue. Que laisse-t-elle sur les champs ?', ok: 'Bonne terre', faux: ['Du sable', 'De la neige', 'Des cailloux'], fait: 'La crue dépose une terre fertile, qui permet de cultiver.' },
   { q: "Qui dirige le royaume d'Égypte ?", ok: 'Le pharaon', faux: ['Un scribe', 'Un chevalier', 'Le maire'], fait: "Le pharaon est le roi de l'Égypte." },
@@ -23,6 +23,7 @@ const QUESTIONS = [
 const MANCHES = 8; // 7 étages de pierre + la pointe dorée
 const IDEE = "L'Égypte s'étend le long du Nil. Le pharaon est son roi : il commande l'armée et fait construire temples et tombeaux.";
 
+export function parcoursEgypte(melange){const bases=[0,1,2,4,5,7].map(i=>QUESTIONS[i]);return melange([...bases,...melange(QUESTIONS.filter(q=>!bases.includes(q))).slice(0,2)]);}
 export default {
   id: 'pyramide-pharaon',
   async creer(api) {
@@ -38,6 +39,7 @@ export default {
       scene.add(m);
       return m;
     };
+    scene.fog=null;scene.background=new THREE.Color('#E8D6AB');
     // le désert, le Nil et ses rives fertiles
     plan(140, 140, '#E9CF94', 0, 0, 0);
     plan(80, 1.6, '#5FAE4E', 0, 0.01, -5.6);
@@ -68,6 +70,10 @@ export default {
     [[-3.6, -5.3, 1], [-5.2, -5.8, 1.1], [3.9, -5.2, 0.95], [5.6, -10, 1], [-2, -10.2, 0.9], [2.6, -10.3, 1]]
       .forEach(([x, z, s]) => palmier(x, z, s));
 
+    // Silhouettes de dunes, barque et cultures sur les berges (formes originales, sans importer d'assets).
+    for(let i=0;i<8;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(1,12,8),mat(i%2?'#D8B471':'#E3C482'));m.scale.set(2.7,.7,1.3);m.position.set(-11+i*3.1,-.16,-12);scene.add(m);}
+    const barque=new THREE.Group();const coque=new THREE.Mesh(new THREE.BoxGeometry(1.6,.15,.4),mat('#865031'));coque.position.y=.09;barque.add(coque);const matel=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,1.05,8),mat('#5D4230'));matel.position.y=.57;barque.add(matel);const voile=new THREE.Mesh(new THREE.ConeGeometry(.42,.75,3),new THREE.MeshLambertMaterial({color:'#FFF2CE',side:THREE.DoubleSide}));voile.scale.z=.12;voile.position.set(.24,.62,0);barque.add(voile);barque.position.set(-1.5,0,-7.7);scene.add(barque);
+    for(let i=0;i<8;i++){const m=plan(.62,.44,'#88B54C',-4+i*.72,.025,-5.7);m.receiveShadow=true;}
     // texture de pierres (dessinée en code)
     const c = document.createElement('canvas');
     c.width = 256; c.height = 64;
@@ -122,6 +128,7 @@ export default {
 
     const poser = async (k) => {
       const p = parts[k];
+      poses++;
       p.fantome.visible = false;
       p.bloc.position.set(0, p.y + 4, 0);
       pyr.add(p.bloc);
@@ -138,12 +145,13 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     api.boutons([]);
 
-    const tirage = api.melanger(QUESTIONS).slice(0, MANCHES);
+    const tirage = parcoursEgypte(api.melanger);
     let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, bon = -1, temps = 0;
+    let poses=0;
     let choix = [], els = [], retires = new Set();
 
     const exposer = () => {
-      window['__pyramide-pharaon'] = { ouvert, fini, manche, bon, n: choix.length };
+      window['__pyramide-pharaon'] = { ouvert, fini, manche, bon, n: choix.length, poses, retires:[...retires], question:tirage[manche]?.q };
     };
 
     api.touchable(renard.groupe, () => {
@@ -210,7 +218,7 @@ export default {
       // une bonne réponse et deux fausses au plus : trois gros boutons, jamais de mot coupé
       choix = api.melanger([ok, ...api.melanger(q.faux).slice(0, 2)]);
       bon = choix.indexOf(ok);
-      els = api.boutons(choix.map((t, k) => ({ html: t, classe: `${COULEURS[k]} texte`, action: () => choisir(k) })));
+      els = api.boutons(choix.map((t, k) => ({ html: t, classe: `${COULEURS[k]} texte`, action: () => choisir(k), touche:String(k+1) })));
       hud.consigne(`Bloc ${manche + 1} / ${MANCHES} — touche la bonne réponse`);
       hud.question(q.q);
       api.dire(q.q);
@@ -228,6 +236,7 @@ export default {
 
     return (dt) => {
       temps += dt;
+      barque.position.x=-1.5+Math.sin(temps*.25)*1.8;
       // l'emplacement du prochain bloc clignote doucement
       parts.forEach((p, k) => { p.mf.opacity = k === manche && !fini ? 0.25 + 0.18 * Math.sin(temps * 4) : 0.2; });
     };
