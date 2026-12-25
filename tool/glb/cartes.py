@@ -1,0 +1,30 @@
+"""python cartes.py <dossier> <part> <parts> [--especes | --max N] : un GLB animé par carte (les fichiers déjà faits sont gardés).
+--especes : une seule carte par espèce, avec trois gestes, pour contrôler les formes."""
+import sys, os, time, traceback; sys.path[:0] = [os.path.dirname(os.path.abspath(__file__))]
+import especes as e; from personnage import fabriquer, ecrire; from gestes import tout; from squelette import lire
+d, a, n = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); os.makedirs(d, exist_ok=True); sq = lire(os.path.join(e.RAC, 'assets/3d/profs/fraise.bin')); esp = '--especes' in sys.argv; seul = sys.argv[sys.argv.index('--seul')+1].split(',') if '--seul' in sys.argv else None
+L = e.toutes()
+if esp:
+    import gestes; gestes.C = {z: gestes.C[z] for z in ('Repos', 'Coucou', 'Ultra_Pose') if z in gestes.C}; gestes.CAPTURE = {}
+if esp:
+    vus, M = set(), []
+    for x in L:
+        k = e.cartes()[x[0]]; k = k if x[1] == 'animal' else k['vege']
+        if k['animal'] not in vus: vus.add(k['animal']); M.append((x[0], x[1], x[1][0]+'-'+e.slug(k['animal'])))
+    L = M
+if seul: L = [x for x in L if x[2] in seul]
+ESP = lambda x: (lambda k: x[1]+(k if x[1] == 'animal' else k['vege'])['animal'])(e.cartes()[x[0]])
+G = {}
+for x in L: G.setdefault(ESP(x), []).append(x)   # les cartes d'une même espèce partagent le calcul des gestes
+memo = (None, None); tas = [0]*n; part = [[] for _ in range(n)]
+for q in sorted(G, key=lambda q: -len(G[q])): m = tas.index(min(tas)); part[m] += [(q, x) for x in G[q]]; tas[m] += len(G[q])+2
+for q, (num, g, i) in part[a]:
+    c = f'{d}/{i}.glb'
+    if os.path.exists(c) and not seul: continue
+    try:
+        t = time.time(); f = e.fiche(num, g); f.setdefault('tris', 10000); f.setdefault('texture', 512); f['n_poils'] = int(f.get('n_poils', 9000)*.62)
+        if 'poil' in f: f['poil'] = (f['poil'][0], f['poil'][1]*1.25)
+        else: f['poil'] = (.023, .0052)
+        f['id'] = i; X = fabriquer(f, sq['noms']); t1 = time.time(); cl = memo[1] if memo[0] == q else tout(f, X, sq); memo = (q, cl)
+        k = ecrire(c+'.tmp', f, X, sq, cl); os.replace(c+'.tmp', c); print(i, f'{k/1e6:.2f} Mo', len(cl), f'{t1-t:.0f}+{time.time()-t1:.0f} s', flush=True)
+    except Exception as x: print('RATÉ', num, g, i, repr(x)[:200], flush=True); traceback.print_exc()

@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: '22' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy >/dev/null
       - run: npm ci
         working-directory: jeux-src
       - name: Rendre les leçons de cette part
@@ -35,7 +35,7 @@ jobs:
             P=; if ! git cat-file -e "FETCH_HEAD:projets-riko/$num" 2>/dev/null; then
               P=$PWD/build/projets; bash tool/riko/projet-lecon.sh "$num" "$P" refs/scenarios < /dev/null || { echo "::warning::leçon $num : projet incomplet"; rate=1; continue; }
             fi
-            PROJET=$P bash tool/riko/rendre-neuve.sh "$num" "$prof" || { echo "::warning::leçon $num à revoir"; rate=1; continue; }
+            CONTROLE=1 PROJET=$P bash tool/riko/rendre-neuve.sh "$num" "$prof" || { echo "::warning::leçon $num à revoir"; rate=1; continue; }
             bash tool/riko/en-ligne.sh "build/neuves/lecon-$num-$prof.mp4" || rate=1
           done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/neuves.txt)
           mv build/neuves/*.jpg planches/ 2>/dev/null || true; exit $rate

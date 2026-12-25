@@ -1,0 +1,44 @@
+"""Découpe les voix ElevenLabs d'un épisode : un enregistrement par personnage, les répliques séparées par « [long pause] ».
+python3 decouper.py s01e01 <dossier de sortie> <réponses de creative_get_flow_run_status en .json>…
+→ <dossier>/<id>.mp3 pour chaque réplique, et mots.json : { id : { par, texte, mots : [[mot, début, fin]] } }"""
+import json, os, re, subprocess, sys
+I = os.path.dirname(os.path.abspath(__file__)); ep, so, *rs = sys.argv[1:]; D = json.load(open(f'{I}/dialogues/{ep}.json')); V = json.load(open(f'{I}/voix.json'))
+os.makedirs(so, exist_ok=True); R = {}; net = lambda s: re.sub(r'[^\w]', '', s).lower(); faits = {}
+for r in rs:
+    for m in json.load(open(r))['media']: faits[m['voice']['voice_id']] = m
+def silences(f, L):
+    """Sans l'heure des mots : les plus longs silences séparent les répliques, les mots se partagent le reste."""
+    e = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-38dB:d=0.5', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    fin = m['duration_secs']; g = sorted(((float(b), float(a)) for a, b in re.findall(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)', e) if .3 < float(a) < fin - .2), reverse=True)[:len(L) - 1]; g.sort(key=lambda x: x[1])
+    assert len(g) == len(L) - 1, 'pas assez de silences'; print('  silences', [x[0] for x in g]); de = [0] + [b for _, b in g]; a_ = [b - d for d, b in g] + [fin]; w = []
+    for i, texte in enumerate(L.values()):
+        if i: w += [dict(text='[long', type='word', start=0, end=0), dict(text='pause]', type='word', start=0, end=0)]
+        q = texte.replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace(' :', '\u00a0:').split(' '); n = sum(len(x) + 2 + 4 * (x[-1] in '.!?…:') for x in q); c = 0
+        for x in q: u = c / n; c += len(x) + 2 + 4 * (x[-1] in '.!?…:'); l = a_[i] - de[i]; w.append(dict(text=x, type='word', start=de[i] + l * u, end=de[i] + l * c / n))
+    return w
+for nom, L in D.items():
+    if not isinstance(L, dict): continue
+    m = faits.get(V[nom][1])
+    if not m: print('MANQUE', nom); continue
+    f = f'{so}/_{nom}.mp3'; subprocess.run(['curl', '-sfo', f, m['master_url']], check=True); morceaux = [[]]; tag = False; w = m.get('words') or silences(f, L)
+    for i, x in enumerate(w):
+        t = x['text']
+        if t == '[long' and w[i + 1]['text'] == 'pause]': morceaux.append([]); tag = True; continue
+        if t.startswith('['): tag = True
+        if not tag or x['type'] != 'word': 
+            if x['type'] == 'word': morceaux[-1].append([t, x['start'], x['end']])
+        elif t.endswith(']'):
+            tag = False
+            if morceaux[-1]: morceaux[-1].append(['', x['start'], x['end']])   # un rire, un soupir après la phrase : on le garde
+    assert len(morceaux) == len(L), (nom, len(morceaux), len(L))
+    for (k, texte), M in zip(L.items(), morceaux):
+        assert net(''.join(a for a, _, _ in M)) == net(texte), (k, texte, M)
+        a, b = max(0, M[0][1] - .05), M[-1][2] + .16
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a}', '-to', f'{b}', '-i', f, '-af', f'afade=t=in:d=0.03,areverse,afade=t=in:d=0.08,areverse,loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', f'{so}/{k}.mp3'], check=True)
+        mots = []
+        for t, u, v in M:
+            if not t: continue
+            if re.fullmatch(r'[?!:;»…,.]+', t) and mots: mots[-1][0] += '\u00a0' + t; mots[-1][2] = round(v - a, 2)
+            else: mots.append([t, round(u - a, 2), round(v - a, 2)])
+        R[k] = dict(par=nom, texte=texte, mots=mots, s=round(b - a, 2))
+json.dump(R, open(so + '/mots.json', 'w'), ensure_ascii=False); print(len(R), 'répliques', round(sum(x['s'] for x in R.values()), 1), 's')

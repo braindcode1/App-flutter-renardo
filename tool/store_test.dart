@@ -9,6 +9,7 @@ import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/eleves.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/album.dart';
@@ -16,8 +17,10 @@ import 'package:renardeau/ecrans/aventure.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/ecrans/personnages.dart';
+import 'package:renardeau/ecrans/recre.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/circuit.dart';
+import 'package:renardeau/jeux/recre.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_ecole.dart';
@@ -207,5 +210,10 @@ void main() {
   testWidgets('12-activite', (t) async {
     final p = await progres();
     await capturer(t, '12-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 717))), {'renardeau': 'mouton'});
+  });
+  testWidgets('13-recre', (t) async {
+    Eleve eleve(String id) => eleves.firstWhere((e) => e.id == id);
+    await progres();
+    await capturer(t, '13-recre', app(PartieRecre(jeu: 'foot', mode: ModeRecre.solo, a: eleve('lina'), b: eleve('wei'), onQuitter: () {})), {'recre': 'recre'});
   });
 }
