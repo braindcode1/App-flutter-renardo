@@ -38,7 +38,9 @@ def ancienne(nom, k, x):
     e = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-35dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr; d = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
     g = [(float(b), float(l)) for b, l in re.findall(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)', e) if .15 < float(b) - float(l) and float(b) < d - .1]; c = [0]
     G = sorted(g, key=lambda x: -x[1]); N = len(P) - 1   # des silences nettement plus longs que les autres, autant que de coupures : pas de doute
-    if len(g) == N or (len(g) > N and G[N - 1][1] > 1.15 * G[N][1]): c += sorted(b - l / 2 for b, l in G[:N])
+    if len(g) == N or (len(g) > N and G[N - 1][1] > 1.15 * G[N][1]): 
+        z = [0] + sorted(b - l / 2 for b, l in G[:N]) + [d]   # sauf si une phrase devient trop rapide ou trop lente : c'était un silence au milieu d'une phrase
+        if all(len(p) < 12 or .045 < (y - x_) / len(p) < .12 for p, x_, y in zip(P, z, z[1:])): c = z[:-1]
     for i in range(len(c), len(P)):   # la coupure entre deux phrases : le long silence le plus proche de l'endroit attendu
         t = d * len(''.join(P[:i])) / len(tout); q = [(abs(b - l / 2 - t) / d - l * .35, b - l / 2) for b, l in g if b - l / 2 > c[-1] + .4 and abs(b - l / 2 - t) < max(1.2, d * .16)]; 
         if not q: c = ensemble(P, g, d, len(tout), k); break   # une coupure a pris la place d'une autre : on les cherche toutes ensemble
