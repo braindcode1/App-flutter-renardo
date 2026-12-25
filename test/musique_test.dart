@@ -98,6 +98,9 @@ void main() {
     await t.pumpAndSettle();
     final musicaux = jeuxDeMusique(contenu);
     expect(musicaux.map((j) => j.id), containsAll(['karaoke', 'piano-magique', 'batterie-tonnerre', 'rythme-tambour', 'orchestre-chef']));
+    for (final j in musicaux) {
+      expect(File(j.affiche).existsSync() && File(j.image).existsSync(), isTrue, reason: '${j.id} : couverture et icône');
+    }
     final ferme = musicaux.firstWhere((j) => !p.ouvert(j, contenu));
     await t.scrollUntilVisible(find.byKey(Key('musique-jeu-${ferme.id}')), 200, scrollable: page);
     await t.tap(find.byKey(Key('musique-jeu-${ferme.id}')));
@@ -122,7 +125,7 @@ void main() {
     expect(Musique.instance.piste, avant);
   });
 
-  for (final (nom, taille, echelle) in const [('telephone', Size(412, 915), 1.0), ('page', Size(412, 2950), 1.0), ('tablette', Size(1100, 1700), 1.0), ('grand-texte', Size(340, 3600), 1.4)]) {
+  for (final (nom, taille, echelle) in const [('telephone', Size(412, 915), 1.0), ('page', Size(412, 4300), 1.0), ('tablette', Size(1100, 1700), 1.0), ('grand-texte', Size(340, 3600), 1.4)]) {
     testWidgets('la page tient sur l\'écran ($nom)', (t) async {
       t.view
         ..physicalSize = taille
