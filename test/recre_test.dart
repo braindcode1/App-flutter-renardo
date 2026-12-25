@@ -79,7 +79,7 @@ void main() {
   });
 
   group('un code pour jouer à deux', () {
-    final ici = InternetAddress.loopbackIPv4;
+    final ici = InternetAddress('127.0.0.46'); // une adresse à part : le port fixe n'y est jamais pris par une connexion de passage
 
     test('le code se lit dans les deux sens, même mal recopié', () {
       final a = InternetAddress('192.168.1.42'), autre = InternetAddress('192.168.1.7');

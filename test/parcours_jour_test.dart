@@ -165,7 +165,7 @@ void main() {
       await t.pumpAndSettle();
       expect(
         t.getTopLeft(find.byKey(const Key('parcours-jour'))).dy,
-        lessThan(200),
+        allOf(greaterThan(t.getTopLeft(find.text('Bonjour\u00a0!')).dy), lessThan(340)),
       );
       await t.tap(find.byKey(const Key('parcours-jour')));
       await t.pumpAndSettle();

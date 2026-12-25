@@ -153,10 +153,11 @@ class _EcranHistoiresState extends State<EcranHistoires> {
       );
 }
 
-/// Ouvre le film d'un épisode, et retient qu'il a été vu jusqu'au bout.
-Future<void> voirEpisode(BuildContext context, Progres progres, Episode e) async {
+/// Ouvre le film d'un épisode, et retient qu'il a été vu jusqu'au bout. [mission] : dans le jeu, seulement l'histoire, sans la chanson
+/// d'ouverture ni le générique de fin.
+Future<void> voirEpisode(BuildContext context, Progres progres, Episode e, {bool mission = false}) async {
   if (e.film == null) return;
-  final fini = await EcranFilm.ouvrir(context, e.film!.video, titre: e.titre);
+  final fini = await EcranFilm.ouvrir(context, e.film!.video, titre: e.titre, bornes: mission ? e.film!.histoire : null);
   if (fini == true) await progres.marquerHistoire(e.id);
 }
 
@@ -527,22 +528,21 @@ class _EcranLivreHistoiresState extends State<EcranLivreHistoires> {
   }
 }
 
-/// Un film en plein écran, du premier au dernier instant, ou seulement une séquence (les cinématiques du jeu).
+/// Un film en plein écran, du premier au dernier instant, ou seulement l'histoire (les missions du jeu).
 /// Renvoie `true` s'il a été vu jusqu'au bout, `false` si l'enfant le passe, `null` s'il n'a pas pu être lu.
 class EcranFilm extends StatefulWidget {
-  const EcranFilm({super.key, required this.video, required this.titre, this.debut = 0, this.fin, this.discret = false});
+  const EcranFilm({super.key, required this.video, required this.titre, this.bornes, this.discret = false});
   final VideoSite video;
   final String titre;
 
-  /// En secondes.
-  final int debut;
-  final int? fin;
+  /// Où commence et où finit la partie à montrer, d'après la durée du film ; null : tout le film.
+  final Bornes Function(Duration duree)? bornes;
 
   /// Dans le jeu : si le film ne vient pas, l'écran se referme sans rien dire (la scène 3D raconte à sa place).
   final bool discret;
 
-  static Future<bool?> ouvrir(BuildContext context, VideoSite v, {required String titre, int debut = 0, int? fin, bool discret = false}) =>
-      Navigator.of(context).push<bool>(MaterialPageRoute(fullscreenDialog: true, builder: (_) => EcranFilm(video: v, titre: titre, debut: debut, fin: fin, discret: discret)));
+  static Future<bool?> ouvrir(BuildContext context, VideoSite v, {required String titre, Bornes Function(Duration duree)? bornes, bool discret = false}) =>
+      Navigator.of(context).push<bool>(MaterialPageRoute(fullscreenDialog: true, builder: (_) => EcranFilm(video: v, titre: titre, bornes: bornes, discret: discret)));
 
   @override
   State<EcranFilm> createState() => _EcranFilmState();
@@ -552,6 +552,7 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
   VideoPlayerController? video;
   double avance = 0;
   bool perdu = false, parti = false;
+  Duration? _fin;
 
   @override
   void initState() {
@@ -576,7 +577,10 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
       }
       await v.initialize().timeout(const Duration(seconds: 12));
       if (!mounted) return unawaited(v.dispose());
-      if (widget.debut > 0) await v.seekTo(Duration(seconds: widget.debut));
+      final b = widget.bornes?.call(v.value.duration);
+      _fin = b?.fin;
+      if (b != null && b.debut > Duration.zero) await v.seekTo(b.debut);
+      if (!mounted) return unawaited(v.dispose());
       v.addListener(_suivre);
       setState(() => video = v);
       await v.play();
@@ -598,7 +602,7 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
     if (v == null) return;
     if (v.hasError) return _finir(null);
     EcranAllume.garder(v.isPlaying);
-    final fin = widget.fin == null ? v.duration - const Duration(milliseconds: 150) : Duration(seconds: widget.fin!);
+    final fin = _fin ?? v.duration - const Duration(milliseconds: 150);
     if (v.duration > Duration.zero && v.position >= fin) _finir(true);
   }
 

@@ -189,7 +189,7 @@ class EcranAventureState extends State<EcranAventure> {
         unawaited(p.avancerAventure((e) => e.terminerMission(id)));
         if (id == _mission) _mission = null;
       case 'film':
-        if (Histoires.livre.value?.episodes.where((e) => e.id == id).firstOrNull case final e? when e.film != null) unawaited(_partir(() => voirEpisode(context, p, e)));
+        if (Histoires.livre.value?.episodes.where((e) => e.id == id).firstOrNull case final e? when e.film != null) unawaited(_partir(() => voirEpisode(context, p, e, mission: true)));
       case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
         unawaited(p.avancerAventure((e) => switch (m['type']) {
               'monde' => e.monde = EtatAventure.mondesConnus.contains(id) ? id : e.monde,

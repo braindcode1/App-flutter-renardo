@@ -11,13 +11,25 @@ import 'aventure.dart';
 import 'progres.dart';
 import 'videos_site.dart';
 
-/// Un film de la série : le fichier, et où commencent ses trois séquences (les cinématiques de sa mission).
+/// La partie d'un film à montrer.
+typedef Bornes = ({Duration debut, Duration fin});
+
+/// Un film de la série : le fichier, et où commence et finit son histoire.
 class Film {
   const Film(this.video, [this.sequences = const []]);
   final VideoSite video;
 
-  /// En secondes : début de l'ouverture, du milieu, de la fin.
+  /// En secondes : le début et la fin de l'histoire, quand ce film n'est pas monté comme les autres.
   final List<int> sequences;
+
+  /// La chanson d'ouverture dure 46 s dans tous les films ; « À dimanche », le générique et l'annonce suivante, 32 s (tool/serie/monter.py).
+  static const ouverture = Duration(seconds: 46), generique = Duration(seconds: 32);
+
+  /// L'histoire seule, pour les missions du jeu : sans la chanson d'ouverture ni le générique. Un film trop court reste entier.
+  Bornes histoire(Duration duree) {
+    final debut = sequences.length == 2 ? Duration(seconds: sequences.first) : ouverture, fin = sequences.length == 2 ? Duration(seconds: sequences.last) : duree - generique;
+    return debut < fin && fin <= duree ? (debut: debut, fin: fin) : (debut: Duration.zero, fin: duree - const Duration(milliseconds: 150));
+  }
 }
 
 /// Un lien du catalogue ne peut mener que vers le site, ou vers les fichiers publiés du projet.

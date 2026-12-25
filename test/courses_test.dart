@@ -105,7 +105,7 @@ void main() {
   });
 
   test('trois téléphones de la famille gardent la même liste', () async {
-    final ici = InternetAddress.loopbackIPv4, a = await neuve(), b = await neuve(), d = await neuve();
+    final ici = InternetAddress('127.0.0.47'), /* une adresse à part : le port fixe n'y est jamais pris par une connexion de passage */ a = await neuve(), b = await neuve(), d = await neuve();
     a.mettre(c.recettes[10], 4);
     final hote = await ListeEnFamille.creer(a, eleves[0], sur: ici);
     final p1 = await ListeEnFamille.rejoindre(hote.code, b, eleves[1], depuis: ici), p2 = await ListeEnFamille.rejoindre(hote.code.toLowerCase(), d, eleves[2], depuis: ici);
