@@ -17,7 +17,7 @@ export default {
       ...riv, objets: herbes, persos: { bocal: bocal({ d: 5 }), tempete: tempete([3.3, -.9]), lina: eleve('lina', [-.8, .05]), noe: eleve('noe', [-1.35, -.2]) },
       script: [
         { humeur: 'bocal', est: 'repose' }, { gris: .35, d: 1.5 }, { son: effet('vent'), v: .5 }, { va: 'tempete', a: [.95, -.4], d: 2.4 }, { plan: [[-1.1, 0, 1], 'bocal', [1.05, -.4, 1.3]], type: 'taille', avance: .1 }, { attend: 2.2 }, { regarde: 'tempete', vers: 'bocal' }, { regarde: ['lina', 'noe'], vers: 'tempete' }, { plan: ['tempete'], type: 'taille', zoom: 1.05 }, { dit: 'd1', a: 'bocal', pause: .3 }, { plan: ['bocal', 'tempete'], type: 'taille', zoom: .95 }, ...secousse(.3), { attend: .3 }, { dit: 'n2', a: false, pause: .1 }, ...secousse(0), { attend: 1.5 }, { plan: ['bocal'], type: 'moyen' }, { dit: 'b2', a: false, pause: .4 }, { humeur: 'bocal', est: 'repose' },
-        { plan: ['lina', 'noe'], type: 'taille', angle: 6 }, { dit: 'l3', a: 'tempete', geste: 'Attends', pause: .2 }, { dit: 'l1', a: 'tempete', geste: 'PresenterAGauche', pause: .3 },
+        { regarde: ['lina', 'noe'], vers: 35 }, { plan: ['lina', 'noe'], type: 'taille' }, { dit: 'l3', a: false, geste: 'Attends', pause: .2 }, { dit: 'l1', a: false, geste: 'PresenterAGauche', pause: .3 },
       ] },
     { // 3. Ne rien faire
       ...riv, objets: herbes, persos: { bocal: bocal({ d: 17, bague: true }), tempete: tempete([.98, -.3], { humeur: 'surpris' }), lina: eleve('lina', [-1.35, -.2]), noe: eleve('noe', [-.8, .05]) },
