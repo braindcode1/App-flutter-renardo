@@ -1,0 +1,52 @@
+{
+ "titre": "La course sans gagnant",
+ "lecon": 203,
+ "Narrateur": {
+  "n1": "Ce matin, c'est la grande course de la forêt. Départ à neuf heures. Neuf heures cinq pour l'escargot.",
+  "n2": { "texte": "Le canard, lui, sait marcher, nager et voler.", "voix": "cours-203", "phrases": [4] },
+  "n3": { "texte": "Le serpent rampe, l'oiseau vole et le poisson nage.", "voix": "cours-203", "phrases": [3] },
+  "n4": "Un escargot n'a pas de pattes. Il a un seul pied. Mais ce pied-là est très courageux.",
+  "n5": "Ce jour-là, personne n'a gagné. Et tout le monde s'en souvient encore.",
+  "annonce": "Dimanche prochain… une course où personne ne peut arriver tout seul."
+ },
+ "Pause": {
+  "p1": "Attendez-moi ! Ah. Ils sont déjà loin.",
+  "p2": "Moi ? Mais j'arrive toujours après tout le monde.",
+  "p3": "Il fait tout noir. Je vais doucement… mais j'avance.",
+  "p4": "J'ai passé le tunnel !",
+  "p5": "Moi, je sais. C'est nous."
+ },
+ "Vitesso": {
+  "v1": "Je saute, je cours, je gagne ! Mais… l'eau, non merci.",
+  "v2": "Accroche-toi à mes oreilles !"
+ },
+ "Colvert": {
+  "d1": "Je marche, je nage, je vole. Voilà. J'ai gagné !",
+  "d2": "Coin ! Le trou est petit. Ou c'est moi qui suis grand.",
+  "d3": "Garde ta coquille au sec !"
+ },
+ "Lina": {
+  "l1": "Vitesso saute, Colvert nage, Papi Hulot vole…",
+  "l2": { "texte": "J'ai une idée !", "voix": "avatar-fille-idee" },
+  "l3": "Et pour passer dessous, il faut… ramper !",
+  "l4": "Pause ! On fait un relais. Le témoin, c'est toi.",
+  "l5": { "texte": "Youpi !", "voix": "avatar-fille-youpi" }
+ },
+ "Noé": {
+  "o1": { "texte": "Attention, je m'envole !", "voix": "avatar-garcon-avion" },
+  "o2": "Et le gâteau est de l'autre côté ! C'est une urgence.",
+  "o3": "Qui a gagné ? C'est pour couper le gâteau."
+ },
+ "Riko": {
+  "r1": { "texte": "À vos marques, prêts, partez !", "voix": "avatar-homme-course" },
+  "r2": { "texte": "On fait équipe ?", "voix": "avatar-homme-equipe" },
+  "r3": { "texte": "Bravo, bravo !", "voix": "avatar-homme-bravo" }
+ },
+ "Papi Hulot": {
+  "h1": { "texte": "Chut ! Je ne suis pas Hulot. Je suis un caillou.", "de": "s01e01/h1" },
+  "h2": { "texte": "Une chouette ? Mais oui… J'ai des ailes… J'ai des ailes !", "de": "s01e01/h6" }
+ },
+ "Solène": {
+  "s1": "Septième porte ouverte. Ensemble."
+ }
+}

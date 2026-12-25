@@ -5,6 +5,8 @@ export const { ELEVES, ATELIER, PERSOS, DECORS, REPLIQUES } = process.env, R = n
 export const decor = (n, sol = .6, o = {}) => ({ img: `${DECORS}/decor-${n}.jpg`, sol, ...o }), nature = n => `${R}3d/aventure/${n}.glb`
 export const eleve = (id, place, o = {}) => ({ glb: `${ELEVES}/${id}.glb`, place, ...o }), prof = (id, place, o = {}) => ({ glb: `${ATELIER}/glb-prof-${id}.glb`, place, ...o })
 export const carte = (id, h, place, o = {}) => ({ glb: [`${PERSOS}/${id}.glb`, `${PERSOS}/../tout/${id}.glb`].find(existsSync) || id, h, place, ...o }), chose = (n, h, place, o = {}) => ({ glb: nature(n), h, place, tetu: true, borne: 0, ...o })
+/** Un petit animal (glb/esp/a-*.glb : grenouille, crabe, canard, taupe…) : il emprunte les 150 gestes des cartes, même squelette. */
+export const bete = (id, h, place, o = {}) => ({ glb: `${PERSOS}/../esp/a-${id}.glb`, anim: `${PERSOS}/hulotte.glb`, h, place, ...o })
 export const objet = (n, place, o = {}) => ({ glb: 'objet:' + n, place, tetu: true, borne: 0, ...o })
 export const son = n => `${R}sons/son-${n}.mp3`, effet = n => `${R}musique/effets/${n}.mp3`, musique = n => `${R}musique/aventure/${n}.ogg`
 /** Des arbres et des buissons en vrai volume autour de la scène : ils passent devant et derrière quand la caméra bouge. */

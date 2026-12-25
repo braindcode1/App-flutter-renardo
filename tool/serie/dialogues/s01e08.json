@@ -1,0 +1,41 @@
+{
+ "titre": "L'œuf mystère du mercredi",
+ "lecon": 204,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : un œuf tiède… et personne ne sait qui est dedans.",
+  "n1": "Ce mercredi, dans le terrier, il y a un œuf. Il est tiède. Il a l'air d'écouter.",
+  "n2": { "texte": "La poule pond des œufs : elle est ovipare. La chatte porte ses petits dans son ventre : elle est vivipare.", "voix": "cours-204", "phrases": [2, 3] },
+  "n3": "Toute la nuit, le caillou n'a pas bougé. C'est ce qu'il fait de mieux.",
+  "n4": "Le caneton regarde Noé. Et il décide, sans demander, que c'est sa maman.",
+  "n5": "Au bord de la rivière, une cane cherchait son œuf depuis mardi. Il avait roulé.",
+  "n6": "Depuis, chaque mercredi, le caneton vient dormir contre le caillou. Il trouve ça moelleux."
+ },
+ "Caillou": {
+  "c1": "C'est un bébé chat. Je m'y connais. C'est rond, et ça dort toute la journée.",
+  "c2": "Moi, j'ai dormi au soleil. Je suis encore tiède. Je peux le garder, si vous voulez.",
+  "c3": "Il a de drôles de moustaches, ce chat."
+ },
+ "Lina": {
+  "l1": { "texte": "Regarde !", "voix": "avatar-fille-regarde" },
+  "l2": { "texte": "Non, non !", "voix": "avatar-fille-non" },
+  "l3": "On va demander à un vrai chat !",
+  "l4": "La poule, le canard, la tortue… Eux, ils pondent des œufs !",
+  "l5": "Il faut le garder au chaud, pour que le petit grandisse.",
+  "l6": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" },
+  "l7": "C'est un caneton !"
+ },
+ "Noé": {
+  "o1": { "texte": "J'ai faim !", "voix": "avatar-garcon-faim" },
+  "o2": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" },
+  "o3": "Mais… je n'ai même pas de plumes !",
+  "o4": { "texte": "Attrape-moi !", "voix": "avatar-garcon-attrape" },
+  "o5": { "texte": "Au revoir !", "voix": "avatar-garcon-au-revoir" },
+  "o6": { "texte": "Je suis là pour toi !", "voix": "avatar-garcon-je-suis-la" }
+ },
+ "Pixel": {
+  "p1": "Un chat, dans un œuf ? Quelle idée ! Moi, je suis né du ventre de ma maman. On y est très bien chauffé."
+ },
+ "Solène": {
+  "s1": "Huitième porte ouverte. Bienvenue, toi."
+ }
+}

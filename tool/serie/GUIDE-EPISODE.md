@@ -22,6 +22,7 @@ Puis `creative_get_flow_run_status` jusqu'à la fin, et :
 
 ## Le film
 Pièges déjà vus : les scènes de la planche se comptent à partir de 1 (`s1:3` = 3 s dans la première scène) ; un `plan` lancé pendant qu'un personnage arrive demande `suit: true` ; `fx: 'lumieres'` éblouit, à éviter de près ; un petit objet près de la caméra paraît énorme ; un objet ne doit jamais flotter ; garder la planche sous 1 500 points de large (`L=250 K=8x`).
+L'objet `pancarte` tient 6 lettres au plus ; le décor `jardin-fleurs` est déjà fleuri (sans fleurs : `potager`) ; `bete('grenouille', h, …)` donne un petit animal animé.
 `. $S/env.sh` avant toute commande. Fichiers : `dialogues/s01eNN.json`, `episodes/s01eNN.mjs`.
 - Décors (`decor('nom', sol)`) : bibliotheque chateau-brumes ciel desert ecole-foret espace foret-automne foret-hiver foret-nuit foret-printemps forge grotte jardin-fleurs laboratoire marche mer montagne moyen-age musee portail-temps potager riviere scene-fete temple terrier village-champignons ville-antique ville. Hauteur du sol : reprendre celle des modèles (~0.6).
 - Personnages : `eleve('lina')` (28 élèves : `ls $S/serie/eleves-l`), `prof('riko')` (`ls $S/camp/atelier-l/glb-prof-*` : faon = Flore, riko, ours, loup, chat, …), `carte('id', hauteur)` (animaux et Végéfruités : `ls $S/glb/perso $S/glb/tout`), `chose('vilain-caillou', h)` (`ls assets/3d/aventure`), objets dessinés `objet('gateau')` (objets.js). Un objet manquant se modèle en quelques lignes dans `objets.js` : joli, arrondi, couleurs franches, 0,2 à 1 m ; nom unique.

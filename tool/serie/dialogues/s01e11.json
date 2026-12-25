@@ -1,0 +1,44 @@
+{
+ "titre": "Le chevalier tout mou",
+ "lecon": 207,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : un chevalier tout mou, et une grille très têtue.",
+  "n1": "Le goûter de Noé est dans un panier. Le panier est derrière une grille. Et la grille vient de tomber.",
+  "n2": "Juste à côté, une armure est assise par terre. À l'intérieur, il n'y a personne.",
+  "n3": { "texte": "Un adulte a environ deux cent six os.", "voix": "cours-207", "phrases": [2] },
+  "n4": { "texte": "Le squelette est complet ! Il tient le corps debout et protège les organes.", "voix": "dit-squelette-puzzle-1", "phrases": [1, 2] },
+  "n5": { "texte": "Les muscles tirent sur les os pour les faire bouger.", "voix": "dit-squelette-puzzle-1", "phrases": [3] },
+  "n6": { "texte": "Pour plier le bras, le biceps tire. Pour le tendre, le triceps tire à son tour.", "voix": "cours-495", "phrases": [3, 4] },
+  "n7": "Ce soir-là, le chevalier a dit bonne nuit à tout le monde. Deux fois. Une fois par main."
+ },
+ "Lina": {
+  "l1": "Monsieur le chevalier, vous pouvez lever la grille ?",
+  "l2": "Il lui faut des os, à l'intérieur !",
+  "l3": "Les os ne bougent pas tout seuls. Il manque les muscles !",
+  "l4": { "texte": "Ce n'est pas grave !", "voix": "avatar-fille-pas-grave" },
+  "l5": { "texte": "C'est super !", "voix": "avatar-fille-super" }
+ },
+ "Noé": {
+  "o1": "Mon goûter ! Il est de l'autre côté !",
+  "o2": "Avec un coussin, ça devrait tenir.",
+  "o3": { "texte": "J'ai une idée !", "voix": "avatar-garcon-idee" },
+  "o4": { "texte": "Oui !", "voix": "avatar-garcon-oui" },
+  "o5": { "texte": "Youpi !", "voix": "avatar-garcon-youpi" },
+  "o6": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" }
+ },
+ "Riko": {
+  "r1": { "texte": "Regarde !", "voix": "avatar-homme-regarde" },
+  "r2": { "texte": "Bravo, bravo !", "voix": "avatar-homme-bravo" }
+ },
+ "Chevalier": {
+  "c1": "Si. Il y a moi. Mais je suis tout mou.",
+  "c2": "Une main sans os, vous savez, c'est un gant.",
+  "c3": "Je tiens debout ! Mais… je ne peux pas bouger.",
+  "c4": "Attendez. D'abord, il y a une chose que je veux faire.",
+  "c5": "Trois cents ans que j'attends de faire coucou.",
+  "c6": "Merci. Mais je n'ai pas encore de ventre."
+ },
+ "Solène": {
+  "s1": "Onzième porte ouverte. Bravo, chevalier."
+ }
+}
