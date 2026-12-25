@@ -1,6 +1,7 @@
 """Formes faciales de l'élève : mêmes paramètres que lib/data/visage_avatar.dart."""
 import json, math, struct
 from pathlib import Path
+from regard_avatar import douceur, iris_texture, tourner
 MASKS=json.loads(Path(__file__).with_name('sourcils.json').read_text())
 def visage(g,local,id,base):
     ac=g['accessors'];bv=g['bufferViews'];meshes=g['meshes'];mats=g['materials'];fin=bytearray()
@@ -28,6 +29,7 @@ def visage(g,local,id,base):
         ac.append(a);return len(ac)-1
     def ajouter(m,noms):
         m.setdefault('extras',{}).setdefault('targetNames',[]).extend(noms);m.setdefault('weights',[]).extend([0]*len(noms))
+    centres,mid=douceur(g,local,id,MASKS)
     tete=mesh('Tete');bouche=mesh('Bouche');yeux=mesh('Paupieres')
     bp=[ac[pi(p)] for p in bouche['primitives']]
     xmin=min(a['min'][0] for a in bp);xmax=max(a['max'][0] for a in bp);ymin=min(a['min'][1] for a in bp);ymax=max(a['max'][1] for a in bp)
@@ -41,7 +43,9 @@ def visage(g,local,id,base):
     for p in tete['primitives']:
         i=pi(p);n=ac[i]['count'];hair=mats[p['material']]['name']=='Cheveux'
         p['targets']=[{'POSITION':morph(n,lambda j:[0,.025,.002] if hair and j in ids else None)},{'POSITION':morph(n,lambda j:[.008 if val(i,j,0)<cx else -.008,-.020,.003] if hair and j in ids else None)}]
-    ajouter(tete,['sourcils_haut','sourcils_fronses'])
+        globe=mats[p['material']]['name']=='Oeil'
+        for d in range(4):p['targets'].append({'POSITION':morph(n,lambda j:tourner([val(i,j,k) for k in range(3)],centres,mid,d) if globe else None)})
+    ajouter(tete,['sourcils_haut','sourcils_fronses','regard_g','regard_d','regard_haut','regard_bas'])
     for p in yeux['primitives']:
         i=pi(p);n=ac[i]['count'];orig=p['targets'][0]['POSITION']
         for gauche in [True,False]:p['targets'].append({'POSITION':morph(n,lambda j:[val(orig,j,k) for k in range(3)] if (val(i,j,0)>cx)==gauche else None)})
@@ -53,4 +57,5 @@ def visage(g,local,id,base):
                 k=min(1,max(0,abs(val(i,j,0)-cx)/largeur));return [0,(.010 if sourire else -.014)*k*k,.0015*k]
             p['targets'].append({'POSITION':morph(n,delta)})
     ajouter(bouche,['sourire','triste'])
+    iris_texture(g,fin,id,base)
     fin.extend(b'\0'*(-len(fin)%4));return bytes(fin)

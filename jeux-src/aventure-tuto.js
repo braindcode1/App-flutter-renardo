@@ -1,6 +1,6 @@
 // Les premiers pas : on apprend le joystick, la vue, le saut, le bouton d'action et le kart en les faisant, un geste à la fois.
 // Renardeau explique (voix : assets/voix/, sinon la phrase se lit). Chaque étape attend que l'enfant ait réussi ; on peut passer.
-import { sons, audio } from './circuit-sons.js';
+import { sons, voix, dire } from './circuit-sons.js';
 import { ETAPES, voixTuto } from './aventure-tuto-textes.js';
 import PRETES from './aventure-contes-voix.js';
 
@@ -9,8 +9,8 @@ export function creerTuto(S) {
   let i = -1, fait = 0, depart = null, source = null, fini = null, etoiles = [], attente = 0; const { joueur, kart } = S, boite = $('#tuto');
   const actif = () => i >= 0;
   async function parler(e) {
-    source?.stop?.(); source = null; const nom = voixTuto(e), { ctx, actif: son } = audio(); if (!ctx || !son || globalThis.__film || (nom.startsWith('contes/') && !PRETES.includes(nom))) return;
-    try { const r = await fetch(`/voix/${nom}.mp3`), b = await ctx.decodeAudioData(await r.arrayBuffer()); if (ETAPES[i] !== e) return; source = ctx.createBufferSource(); source.buffer = b; source.connect(ctx.destination); source.start(); } catch (x) { /* la phrase est à l'écran */ }
+    source?.stop(); source = null; const nom = voixTuto(e); if (nom.startsWith('contes/') && !PRETES.includes(nom)) return; // la phrase est à l'écran
+    const b = await voix(nom); if (ETAPES[i] === e) source = dire(b);
   }
   function poserEtoiles(liste) { retirer(); liste.forEach(([dx, dz, h = 0.8]) => { const a = joueur.cap, x = joueur.x + Math.cos(a) * dx + Math.sin(a) * dz, z = joueur.z - Math.sin(a) * dx + Math.cos(a) * dz; const o = S.etoile(); if (!o) return; o.position.set(x, S.sol(x, z) + h, z); S.monde.groupe.add(o); etoiles.push({ o, x, z, h }); }); }
   const retirer = () => { for (const e of etoiles) e.o.parent?.remove(e.o); etoiles = []; };

@@ -155,7 +155,7 @@ void main() {
   test('le fichier 3D à emporter est complet : tenue, tous les gestes, images que tout le monde lit', () {
     Uint8List lire(String f) => File('assets/3d/eleves/$f.bin').readAsBytesSync();
     const tenue = Tenue(1, 3, false, {'tete': (id: 'casquette', encre: 0), 'pieds': (id: 'bottes', encre: 2)});
-    final b = assembler(eleve('yuki'), tenue, [lire('yuki'), lire('pull-1'), lire('commun'), lire('accessoires'), lire('gestes-avatar'), lire('accessoires-plus'), lire('gestes-studio'), lire('visages-avatar')], croissance: 5), d = ByteData.sublistView(b);
+    final b = assembler(eleve('yuki'), tenue, [lire('yuki'), lire('pull-1'), lire('commun'), lire('accessoires'), lire('gestes-avatar'), lire('accessoires-plus'), lire('gestes-studio'), lire('visages-avatar'), lire('regards')], croissance: 5), d = ByteData.sublistView(b);
     expect(d.getUint32(8, Endian.little), b.length);
     final n = d.getUint32(12, Endian.little), g = jsonDecode(utf8.decode(b.sublist(20, 20 + n))) as Map<String, dynamic>, long = ((g['buffers'] as List).single as Map)['byteLength'] as int;
     expect(d.getUint32(20 + n, Endian.little), long);
@@ -163,10 +163,13 @@ void main() {
     for (final v in (g['bufferViews'] as List).cast<Map<String, dynamic>>()) {
       expect((v['byteOffset'] as int? ?? 0) + (v['byteLength'] as int), lessThanOrEqualTo(long));
     }
-    expect(g['animations'] as List, hasLength(18 + 84 + 16));
+    expect(g['animations'] as List, hasLength(18 + 84 + 48));
     expect([for (final a in g['animations'] as List) (a as Map)['name']], contains('Saluer (Salut !)'));
     final studio = (g['animations'] as List).cast<Map<String,dynamic>>().singleWhere((a) => (a['name'] as String).startsWith('Fouetter ('));
     expect((studio['channels'] as List).where((c)=>c['target']['path']=='weights').length,3);
+    for (final a in g['animations'] as List) {
+      expect((a['channels'] as List).where((c)=>c['target']['path']=='weights').length,3,reason:a['name'] as String);
+    }
     expect((g['nodes'] as List).any((n)=>n['name']=='CroissanceRiko'),isTrue);
     expect({for (final i in g['images'] as List) (i as Map)['mimeType']}, isNot(contains('image/webp')));
     expect(g['extensionsUsed'], isNot(contains('EXT_texture_webp')));

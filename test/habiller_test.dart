@@ -8,9 +8,10 @@ import 'package:renardeau/data/eleves.dart';
 
 final _accessoires = File('assets/3d/eleves/accessoires.bin').readAsBytesSync();
 final _plus = File('assets/3d/eleves/accessoires-plus.bin').readAsBytesSync();
+final _regards=File('assets/3d/eleves/regards.bin').readAsBytesSync();
 
 Uint8List glb(Eleve e, Tenue t, {bool tout = false, int croissance = 0}) {
-  final h = habiller(File('assets/3d/eleves/${e.id}.bin').readAsBytesSync(), e, t, accessoires: _accessoires, accessoiresPlus: _plus, tout: tout, croissance: croissance);
+  final h = habiller(File('assets/3d/eleves/${e.id}.bin').readAsBytesSync(), e, t, accessoires: _accessoires, accessoiresPlus: _plus, regards: _regards, tout: tout, croissance: croissance);
   return Uint8List.fromList([...h.debut, ...File('assets/3d/eleves/pull-${t.pull}.bin').readAsBytesSync(), ...File('assets/3d/eleves/commun.bin').readAsBytesSync(), ...h.fin]);
 }
 
@@ -97,7 +98,7 @@ void main() {
       final mats = {for (final m in (g['materials'] as List).cast<Map<String,dynamic>>()) m['name']: m};
       expect(mats['Material_0']!['pbrMetallicRoughness']['metallicFactor'], 0);
       expect(mats['Peau']!['normalTexture']['scale'], .16);
-      expect(mats['Oeil']!['pbrMetallicRoughness']['roughnessFactor'], .20);
+      expect(mats['Oeil']!['pbrMetallicRoughness']['roughnessFactor'], .37);
       expect(mats['Cheveux']!['pbrMetallicRoughness']['roughnessFactor'], .49);
     }
   });
@@ -122,7 +123,7 @@ void main() {
     for (final e in eleves) {
       final b=glb(e,e.tenue), g=entete(b);
       final meshes={for(final m in (g['meshes'] as List).cast<Map<String,dynamic>>()) m['name']:m};
-      expect(meshes['Tete']!['extras']['targetNames'], ['sourcils_haut','sourcils_fronses']);
+      expect(meshes['Tete']!['extras']['targetNames'], ['sourcils_haut','sourcils_fronses','regard_g','regard_d','regard_haut','regard_bas']);
       expect(meshes['Paupieres']!['extras']['targetNames'], ['clignement','clin_g','clin_d']);
       expect(meshes['Bouche']!['extras']['targetNames'], ['ouverte','ronde','large','rire','sourire','triste']);
       for(final name in ['Tete','Paupieres','Bouche']){

@@ -167,7 +167,7 @@ export function creerMissions(S) {
 
   let vu = '';
   function afficher() {
-    const la = m && !S.jeu.enCourse() && !S.tuto.actif() && !S.cinema.actif() && !['famille', 'ile'].includes(S.monde.id); pastille.classList.toggle('la', !!la); if (!la) return;
+    const la = m && !S.jeu.enCourse() && !S.tuto.actif() && !S.cinema.actif() && !['famille', 'ile', 'gourmand'].includes(S.monde.id); pastille.classList.toggle('la', !!la); if (!la) { vu = ''; return; }
     const o = objectif(), b = ici() && buts.length && !(o?.g === 'calmer' && S.jeu.vilains()) ? (o?.g === 'route' ? buts[0] : buts.reduce((x, y) => (Math.hypot(y.x - joueur.x, y.z - joueur.z) < Math.hypot(x.x - joueur.x, x.z - joueur.z) ? y : x))) : o?.g === 'calmer' && ici() ? S.jeu.vilainProche() : null;
     const t = o ? `${etape + 1}/${nombreEtapes(objectifs)} · ${o.t}${o.n > 1 ? ` · ${compte} sur ${o.n}` : ''}` : m.t, f = b ? Math.round((Math.atan2(b.x - joueur.x, b.z - joueur.z) - S.lacet() + Math.PI) * 180 / Math.PI / 6) * 6 : null, d = b ? Math.round(Math.hypot(b.x - joueur.x, b.z - joueur.z) / 3) * 3 : 0, cle = `${t}|${f}|${d}`;
     if (cle === vu) return; vu = cle; $('#mtexte').textContent = t; $('#mloin').textContent = b ? `${Math.max(1, d)} m` : ici() ? '' : `dans ${MONDE[lieuMission(m, S.donnees.cristaux)]}`; $('#mfleche').style.cssText = f === null ? 'display:none' : `transform:rotate(${-f}deg)`;

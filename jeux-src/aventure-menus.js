@@ -30,7 +30,7 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- le menu
   function menu() {
     if (S.occupe()) return; ouvrir('Mon aventure', 'Que veux-tu faire ?', 'tuiles');
-    for (const [nom, mot, ic, coul, action] of [['Le Grand Monde', '36 km de routes', 'kart', '#c98a00', () => { fermer(); if (S.monde.id === 'grand') S.carte(); else S.aller('grand'); }], ['Le pays Gourmand', 'recettes et menus', 'gourmand', '#e07a1f', () => { fermer(); S.aller('gourmand'); }], ['Faire la course', 'contre tes amis', 'kart', '#d5271f', () => courses()], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Mes cartes', 'affinités et galerie', 'livre', '#7754bc', () => cartesAventure()], ['Jouer à deux', 'avec un adulte', 'coeur', '#c43d5e', () => { fermer(); S.envoyer('cooperation'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Riko', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Riko', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
+    for (const [nom, mot, ic, coul, action] of [['Le Grand Monde', '36 km de routes', 'kart', '#c98a00', () => { fermer(); if (S.monde.id === 'grand') S.carte(); else S.aller('grand'); }], ['Le pays Gourmand', 'recettes et menus', 'gourmand', '#e07a1f', () => { fermer(); S.aller('gourmand'); }], ['Jouer à plusieurs', S.amis.relie() ? 'tes amis sont là' : 'sur le même Wi-Fi', 'coeur', '#2864b7', () => amis()], ['Faire la course', 'contre tes amis', 'kart', '#d5271f', () => courses()], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Mes cartes', 'affinités et galerie', 'livre', '#7754bc', () => cartesAventure()], ['Jouer à deux', 'avec un adulte', 'coeur', '#c43d5e', () => { fermer(); S.envoyer('cooperation'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Riko', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Riko', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
       const b = el('button'); b.style.background = coul; b.innerHTML = S.svg(ic); b.append(el('b', '', nom), el('small', '', mot)); b.onclick = action; corps.append(b);
     }
   }
@@ -184,5 +184,15 @@ export function creerMenus(S) {
     if (!S.donnees.vu) { S.donnees.vu = true; S.garder(); }
   }
   $('#ffermer').onclick = fermer;
-  return { jeux, menu, courses, boutique, atelier, cartesAventure, regles, arbre, quiz, fermer, PLACES };
+  // ---------------------------------------------------------------- les amis reliés par le même Wi-Fi (aventure-amis.js)
+  /** Pas encore reliés : l'application ouvre la page des codes. Sinon : où sont les amis, les rejoindre, leur dire un mot. */
+  function amis() {
+    if (!S.amis.relie()) { if (f.classList.contains('la')) fermer(); S.envoyer('amis'); return; }
+    if (!f.classList.contains('la') && S.occupe()) return; const l = S.amis.liste(); ouvrir('Mes amis', l.length ? 'Touche un ami pour le rejoindre' : 'Personne pour l\'instant : donne ton code !', 'niveaux');
+    for (const a of l) { const b = el('button'); b.append(el('b', '', a.nom), el('small', '', a.monde ? S.nomMonde(a.monde) : 'Il arrive…'), el('em', '', a.monde ? 'Rejoindre' : '')); b.onclick = async () => { if (!a.monde) return; fermer(); if (S.jeu.enCourse()) return; if (a.monde === 'harmonie' && S.donnees.cristaux.length < 5) { S.bandeau("Le jardin de l'Amour", 'Il faut les cinq cristaux'); return; } if (a.monde !== S.monde.id) await S.aller(a.monde); S.pres(a.n); }; corps.append(b); }
+    if (l.length) { corps.append(el('h2', '', 'Dire un mot')); const r = el('div', 'motsamis'); for (const m of S.amis.mots()) r.append(bouton(m.texte, () => { fermer(); S.amis.mot(m); }, '')); corps.append(r); }
+    corps.append(bouton('Le code, ou se quitter', () => { fermer(); S.envoyer('amis'); }, 'grand gris'));
+  }
+
+  return { amis, jeux, menu, courses, boutique, atelier, cartesAventure, regles, arbre, quiz, fermer, PLACES };
 }

@@ -9,7 +9,7 @@ from scipy.sparse.csgraph import connected_components
 R=Path(__file__).resolve().parents[2];D=R/'assets/3d/eleves'
 masks={}
 for f in sorted(D.glob('*.bin')):
-    if not f.stem.isalpha() or f.stem in ('commun','accessoires'):continue
+    if not f.stem.isalpha() or f.stem in ('commun','accessoires','regards'):continue
     b=f.read_bytes();n=struct.unpack_from('<I',b,12)[0];g=json.loads(b[20:20+n]);raw=b[28+n:]
     def read(i):
         a=g['accessors'][i];v=g['bufferViews'][a['bufferView']];k={'VEC3':3,'SCALAR':1,'VEC4':4}[a['type']]; t={5121:'u1',5123:'<u2',5125:'<u4',5126:'<f4'}[a['componentType']]

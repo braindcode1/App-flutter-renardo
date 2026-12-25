@@ -14,13 +14,13 @@ import '../data/finition_eleves.dart';
 /// Un seul fichier .glb, que lisent Blender et les sites de 3D.
 Future<Uint8List> fichierAvatar(Eleve e, Tenue tenue, {AssetBundle? bundle, int croissance = 0}) async {
   Future<Uint8List> lire(String f) async => Uint8List.sublistView(await (bundle ?? rootBundle).load('assets/3d/eleves/$f.bin'));
-  final morceaux = [await lire(e.id), await lire('pull-${tenue.pull}'), await lire('commun'), await lire('accessoires'), await lire('gestes-avatar'), await lire('accessoires-plus'), await lire('gestes-studio'), await lire('visages-avatar')];
+  final morceaux = [await lire(e.id), await lire('pull-${tenue.pull}'), await lire('commun'), await lire('accessoires'), await lire('gestes-avatar'), await lire('accessoires-plus'), await lire('gestes-studio'), await lire('visages-avatar'), await lire('regards')];
   return Isolate.run(() => assembler(e, tenue, morceaux, croissance: croissance));
 }
 
 /// [morceaux] : l'élève, son pull, ce qui est commun à tous, les accessoires, les gestes (tool/avatar/gestes.mjs).
 Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissance = 0}) {
-  final h = habiller(morceaux[0], e, tenue, accessoires: morceaux[3], accessoiresPlus: morceaux.length > 5 ? morceaux[5] : null, croissance: croissance), n = ByteData.sublistView(h.debut).getUint32(12, Endian.little);
+  final h = habiller(morceaux[0], e, tenue, accessoires: morceaux[3], accessoiresPlus: morceaux.length > 5 ? morceaux[5] : null, regards: morceaux.length > 8 ? morceaux[8] : null, croissance: croissance), n = ByteData.sublistView(h.debut).getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(h.debut, 20, 20 + n))) as Map<String, dynamic>;
   final tampon = BytesBuilder(copy: false)..add(Uint8List.sublistView(h.debut, 28 + n))..add(morceaux[1])..add(poidsCommuns(h.debut,morceaux[1],morceaux[2]))..add(h.fin);
   final vues = (g['bufferViews'] as List).cast<Map<String, dynamic>>(), acces = (g['accessors'] as List).cast<Map<String, dynamic>>();
@@ -51,6 +51,26 @@ Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissa
     acces.add({'bufferView': vue(octets), ...d});
     return acces.length - 1;
   }
+  if (expressions != null && morceaux.length > 7) {
+    final source=morceaux[7];
+    // Les 18 animations d'origine gardent leur durée et leur mouvement ;
+    // on y ajoute les piste faciales et les clignements coordonnés.
+    for(final clip in (g['animations'] as List).cast<Map<String,dynamic>>()){
+      final exp=visages[clip['name']];
+      if(exp==null||exp['base']!=true)continue;
+      final images=exp['images'] as int,duree=(exp['duree'] as num).toDouble();
+      final t=Float32List.fromList([for(var i=0;i<images;i++) images>1 ? i*duree/(images-1) : 0.0]);
+      final heure=acceder(Uint8List.sublistView(t),{'componentType':5126,'count':images,'type':'SCALAR','min':[0],'max':[t.last]});
+      final canaux=clip['channels'] as List,pistes=clip['samplers'] as List;
+      for(final e in const {'Bouche':6,'Paupieres':3,'Tete':6}.entries){
+        final noeud=os[e.key],off=exp['visage'][e.key] as int?,n=images*e.value;
+        if(noeud==null||off==null)continue;
+        final sortie=acceder(Uint8List.sublistView(source,4+expressions.taille+off,4+expressions.taille+off+4*n),{'componentType':5126,'count':n,'type':'SCALAR'});
+        canaux.add({'sampler':pistes.length,'target':{'node':noeud,'path':'weights'}});
+        pistes.add({'input':heure,'output':sortie,'interpolation':e.key=='Paupieres'?'STEP':'LINEAR'});
+      }
+    }
+  }
   for(final index in [4, if(morceaux.length > 6) 6]) {
     final paquet = morceaux[index], entete = lirePaquet(paquet), t=entete.taille, ips=entete.liste['ips'] as int;
     for (final a in (entete.liste['gestes'] as List).cast<Map<String, dynamic>>()) {
@@ -69,13 +89,13 @@ Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissa
       final debutVisage = index == 6 ? t : expressions?.taille;
       if (expression != null && source != null && debutVisage != null && expression['images'] == images) {
         final parVisage = expression['visage'] as Map<String,dynamic>;
-        for (final e in const {'Bouche':6,'Paupieres':3,'Tete':2}.entries) {
+        for (final e in const {'Bouche':6,'Paupieres':3,'Tete':6}.entries) {
           final noeud = os[e.key], debut=parVisage[e.key] as int?;
           if(noeud==null || debut==null) continue;
           final n=images*e.value;
           final sortie=acceder(Uint8List.sublistView(source,4+debutVisage+debut,4+debutVisage+debut+4*n),{'componentType':5126,'count':n,'type':'SCALAR'});
           canaux.add({'sampler':pistes.length,'target':{'node':noeud,'path':'weights'}});
-          pistes.add({'input':heure,'output':sortie,'interpolation':'LINEAR'});
+          pistes.add({'input':heure,'output':sortie,'interpolation':e.key=='Paupieres'?'STEP':'LINEAR'});
         }
       }
       (g['animations'] as List).add({'name': '${a['nom']} (${a['mot']})', 'channels': canaux, 'samplers': pistes});
@@ -105,7 +125,14 @@ void _images(Map<String, dynamic> g, List<Map<String, dynamic>> vues, BytesBuild
   final corps = tampon.toBytes();
   for (final i in (g['images'] as List).cast<Map<String, dynamic>>()) {
     final v = vues[i['bufferView'] as int], d = v['byteOffset'] as int? ?? 0;
-    final image = img.decodeWebP(Uint8List.sublistView(corps, d, d + (v['byteLength'] as int)));
+    var octets=Uint8List.sublistView(corps,d,d+(v['byteLength'] as int));
+    // Les huit textures interchangeables ont une taille de bloc fixe ; le WebP
+    // lui-même est plus court que ce bloc. Le décodeur Dart attend le RIFF exact.
+    if(octets.length>=12&&ascii.decode(octets.sublist(0,4),allowInvalid:true)=='RIFF'){
+      final longueur=ByteData.sublistView(octets).getUint32(4,Endian.little)+8;
+      if(longueur>=12&&longueur<=octets.length)octets=Uint8List.sublistView(octets,0,longueur);
+    }
+    final image = img.decodeWebP(octets);
     if (image == null) throw const FormatException('image');
     final opaque = !image.hasAlpha || image.every((p) => p.a == image.maxChannelValue);
     i['bufferView'] = vue(opaque ? img.encodeJpg(image, quality: 90) : img.encodePng(image));

@@ -1,9 +1,11 @@
 // Les gestes de tournage, utilisables sans synthèse vocale et sans accessoire obligatoire.
 // Les objets ne sont pas inventés : la vidéo peut les ajouter avec le kit de l'atelier.
+import { VIE_NOMS, gestesVie } from './gestes-vie.js';
 export const STUDIO_NOMS = [
   'Fouetter','Melanger','Gouter','LaverMains','PlanterGraine','Arroser',
   'ObserverLoupe','ObserverCiel','Mesurer','Peindre','DecouperPapier',
   'ClapCinema','PresenterProjet','Filmer','SaluerPublic','RespirerCalme',
+  ...VIE_NOMS,
 ];
 export function gestesStudio({palier,onde,vers,monte,HANCHE,VENTRE,OUVERTE,DOIGTS,JOIE}) {
   const {sin,cos,PI,max,min,abs}=Math;
@@ -12,6 +14,7 @@ export function gestesStudio({palier,onde,vers,monte,HANCHE,VENTRE,OUVERTE,DOIGT
   const pose=(p,f=[0,1,.1],n=[-.3,0,1],d=.15,c=[1,-.5,0])=>({p,f,n,d,c});
   const parle=t=>.25+.30*max(0,onde(t,2.4));
   return {
+    ...gestesVie({palier,onde,vers,monte,HANCHE,VENTRE,OUVERTE,DOIGTS,JOIE}),
     Fouetter:{duree:3.2,mot:'Fouetter la pâte',visage:t=>({sourire:.65,ouvert:parle(t),hausse:.4}),corps:t=>{
       const a=t*PI*3.4;return {D:main(t,3.2,pose([14+4*sin(a),49+2*cos(a),29+3*cos(a)],[0,-.9,.35],[-1,0,0],.72)),G:main(t,3.2,pose([9,47,26],[.4,.15,.8],[0,1,0],.65)),tete:[12,0,onde(t,1.7)*3],dos:[8,0,0]};}},
     Melanger:{duree:3.4,mot:'Mélanger délicatement',visage:t=>({sourire:.7,ouvert:parle(t)}),corps:t=>{

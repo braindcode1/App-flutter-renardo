@@ -266,6 +266,7 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     'niveauScolaire': progres.niveauScolaire?.libelle,
     'cartesAventure': donneesCartesAventure(contenu, progres),
     'ouverture': ouverture,
+    'reglages': progres.reglagesAventure,
     'mission': ?mission,
     // les épisodes qui ont déjà leur dessin animé (lib/data/histoires.dart)
     'films': [for (final x in Histoires.livre.value?.episodes ?? const <Episode>[]) if (x.film != null) {'id': x.id, 'titre': x.titre}],

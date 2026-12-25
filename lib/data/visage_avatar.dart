@@ -2,10 +2,17 @@ import 'dart:math' as math;
 import 'dart:typed_data';
 
 import 'sourcils_indices.dart';
+import 'regard_avatar.dart';
 
 /// Les nouveaux morphs ne dupliquent pas les maillages. Les données creuses
 /// contiennent uniquement les sommets qui bougent, à la suite du GLB habillé.
-Uint8List visageAvatar(Map<String, dynamic> g, Uint8List local, String id) {
+Uint8List visageAvatar(
+  Map<String, dynamic> g,
+  Uint8List local,
+  String id, {
+  Uint8List? regards,
+}) {
+  final regard = adoucirRegard(g, local, id);
   final b = ByteData.sublistView(local);
   final accessoires = (g['accessors'] as List).cast<Map<String, dynamic>>();
   final vues = (g['bufferViews'] as List).cast<Map<String, dynamic>>();
@@ -148,7 +155,8 @@ Uint8List visageAvatar(Map<String, dynamic> g, Uint8List local, String id) {
   for (final p in prim(tete)) {
     final pi = position(p),
         n = count(pi),
-        cheveux = mats[p['material'] as int]['name'] == 'Cheveux';
+        cheveux = mats[p['material'] as int]['name'] == 'Cheveux',
+        globe = mats[p['material'] as int]['name'] == 'Oeil';
     p['targets'] = [
       {
         'POSITION': morph(
@@ -164,9 +172,29 @@ Uint8List visageAvatar(Map<String, dynamic> g, Uint8List local, String id) {
               : null,
         ),
       },
+      for (var d = 0; d < 4; d++)
+        {
+          'POSITION': morph(
+            n,
+            (i) => globe
+                ? tournerRegard(
+                    [for (var k = 0; k < 3; k++) val(pi, i, k)],
+                    regard,
+                    d,
+                  )
+                : null,
+          ),
+        },
     ];
   }
-  ajouter(tete, ['sourcils_haut', 'sourcils_fronses']);
+  ajouter(tete, [
+    'sourcils_haut',
+    'sourcils_fronses',
+    'regard_g',
+    'regard_d',
+    'regard_haut',
+    'regard_bas',
+  ]);
   // Deux clignements indépendants : le morph intégral d'origine reste disponible.
   for (final p in prim(yeux)) {
     final pi = position(p),
@@ -198,6 +226,12 @@ Uint8List visageAvatar(Map<String, dynamic> g, Uint8List local, String id) {
     }
   }
   ajouter(bouche, ['sourire', 'triste']);
+  if (regards != null) {
+    final iris = (g['images'] as List).cast<Map<String, dynamic>>().firstWhere(
+      (i) => i['name'] == 'iris',
+    );
+    iris['bufferView'] = vue(irisAvatar(regards, id));
+  }
   fin.add(Uint8List(-fin.length % 4));
   buffer['byteLength'] = base + fin.length;
   return fin.takeBytes();

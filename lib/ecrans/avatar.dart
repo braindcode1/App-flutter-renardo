@@ -251,8 +251,13 @@ class _EcranAvatarState extends State<EcranAvatar> {
               Text('Studio de mon avatar', style: Theme.of(c).textTheme.titleLarge),
               const Text('Choisis un geste pour voir ton avatar s’animer. Tu pourras réutiliser ce geste dans ton fichier 3D avec un parent.'),
               const SizedBox(height: 12),
-              Flexible(child: SingleChildScrollView(child: Wrap(spacing: 8, runSpacing: 8, children: [
-                for (final g in gestesStudio) ActionChip(key: Key('studio-${g.id}'), avatar: Text(g.emoji), label: Text(g.nom), onPressed: () { Navigator.pop(c); scene.dire(0,g.id); }),
+              Flexible(child: SingleChildScrollView(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                for (final (nom,debut,fin) in sectionsStudio) ...[
+                  Padding(padding: const EdgeInsets.symmetric(vertical: 8), child: Text(nom, style: Theme.of(c).textTheme.titleMedium)),
+                  Wrap(spacing: 8, runSpacing: 8, children: [
+                    for (final g in gestesStudio.sublist(debut,fin)) ActionChip(key: Key('studio-${g.id}'), avatar: Text(g.emoji), label: Text(g.nom), onPressed: () { Navigator.pop(c); scene.dire(0,g.id); }),
+                  ]),
+                ],
               ]))),
             ]),
           ),

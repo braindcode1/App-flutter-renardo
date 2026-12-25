@@ -21,9 +21,14 @@ abstract final class Gourmand {
   static Map<String, Object?>? donnees(Progres p, {required List<({String id, String nom})> jeux, DateTime? date}) {
     final c = _cantine, l = _courses;
     if (c == null || l == null) return null;
-    final d = date ?? DateTime.now(), jour = c.jour(d), cartes = CartesRecettes.de(p);
+    final d = date ?? Progres.maintenant(), jour = c.jour(d), cartes = CartesRecettes.de(p);
+    final recettes = recettesDuJour(c, d);
+    // Choisir une recette jouable dans la cantine : la carte gagnée y valide
+    // le premier objectif. Le mini-jeu est stable pour ce jour, même après réussite.
+    final recetteDefi = recettes.where((r) => r.aliments.length >= 3).firstOrNull ?? recettes.firstOrNull;
+    final jeuDefi = jeux.isEmpty ? null : jeux[_rang(d) % jeux.length];
     return {
-      'recettes': [for (final r in recettesDuJour(c, d)) {'id': r.id, 'nom': r.nom, 'metal': switch (cartes[r.id]) { 1 => 'argent', 2 => 'or', _ => null }}],
+      'recettes': [for (final r in recettes) {'id': r.id, 'nom': r.nom, 'metal': switch (cartes[r.id]) { 1 => 'argent', 2 => 'or', _ => null }}],
       'repas': [
         for (final (i, m) in jour.repas.indexed)
           // la photo du repas : son plat principal, ou son fruit
@@ -33,6 +38,7 @@ abstract final class Gourmand {
       'courses': {'total': l.aAcheter.length, 'prises': l.prises},
       'minijeux': [for (final j in jeux) {'id': j.id, 'nom': j.nom, 'etoiles': p.etoilesJeu('cantine-${j.id}').clamp(0, 3)}],
       'cuisinees': cartes.keys.where(c.parId.containsKey).length,
+      'defi': {'recette': recetteDefi?.id, 'jeu': jeuDefi?.id},
     };
   }
 

@@ -73,6 +73,15 @@ def gestes(g,b):
     visages={a['nom']:a for a in hf['gestes']};os={x.get('name','').replace(':',''):i for i,x in enumerate(g['nodes'])};times={}
     def ac(o,**kw):
         g['accessors'].append({'bufferView':vue(g,b,o),**kw});return len(g['accessors'])-1
+    for clip in g['animations']:
+        face=visages.get(clip['name'])
+        if not face or not face.get('base'):continue
+        count=face['images'];ips=hf['ips'];dur=face['duree'];t=struct.pack(f'<{count}f',*(i*dur/max(1,count-1) for i in range(count)))
+        heure=ac(t,componentType=5126,count=count,type='SCALAR',min=[0],max=[struct.unpack_from('<f',t,len(t)-4)[0]])
+        c=clip['channels'];s=clip['samplers']
+        for name,k in [('Bouche',6),('Paupieres',3),('Tete',6)]:
+            offset=face['visage'][name];n=count*k;out=ac(rf[offset:offset+4*n],componentType=5126,count=n,type='SCALAR')
+            c.append({'sampler':len(s),'target':{'node':os[name],'path':'weights'}});s.append({'input':heure,'output':out,'interpolation':'STEP' if name=='Paupieres' else 'LINEAR'})
     for h,raw,studio in [(h0,raw0,False),(h1,raw1,True)]:
         for a in h['gestes']:
             count=a['images']; ips=h['ips'];key=(count,ips)
@@ -88,9 +97,9 @@ def gestes(g,b):
                 c.append({'sampler':len(s),'target':{'node':node,'path':'translation' if place else 'rotation'}});s.append({'input':times[key],'output':output,'interpolation':'LINEAR'})
             face=a if studio else visages.get(a['nom']);fr=raw if studio else rf
             if face and face['images']==count:
-                for name,k in [('Bouche',6),('Paupieres',3),('Tete',2)]:
+                for name,k in [('Bouche',6),('Paupieres',3),('Tete',6)]:
                     offset=face['visage'][name];n=count*k;out=ac(fr[offset:offset+4*n],componentType=5126,count=n,type='SCALAR')
-                    c.append({'sampler':len(s),'target':{'node':os[name],'path':'weights'}});s.append({'input':times[key],'output':out,'interpolation':'LINEAR'})
+                    c.append({'sampler':len(s),'target':{'node':os[name],'path':'weights'}});s.append({'input':times[key],'output':out,'interpolation':'STEP' if name=='Paupieres' else 'LINEAR'})
             g['animations'].append({'name':f"{a['nom']} ({a['mot']})",'channels':c,'samplers':s})
 def croissance(g,etape):
     if not 1<=etape<=5:return

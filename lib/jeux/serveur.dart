@@ -147,7 +147,7 @@ class ServeurJeux {
         if (p is Eleve) {
           final code = q.uri.queryParameters['tenue']; // un copain venu d'un autre téléphone garde ses vêtements
           final tenue = code == null ? Equipe.tenue(p) : Tenue.lire(code, p);
-          final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), accessoiresPlus: await lire('eleves/accessoires-plus'), tout: q.uri.queryParameters.containsKey('tout'), croissance: Equipe.classeAvatar.value);
+          final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), accessoiresPlus: await lire('eleves/accessoires-plus'), regards: await lire('eleves/regards'), tout: q.uri.queryParameters.containsKey('tout'), croissance: Equipe.classeAvatar.value);
           r.add(h.debut);
           final pull=await lire('eleves/pull-${tenue.pull}');
           r.add(pull);
