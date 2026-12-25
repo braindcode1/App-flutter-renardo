@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/rappels.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/defi.dart';
+import 'package:renardeau/data/parcours_jour.dart';
+import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/classes.dart';
 import 'package:renardeau/widgets/anim.dart';
@@ -31,6 +33,14 @@ void main() {
   }
 
   group('défi du jour', () {
+    test('le parcours et le défi proposent la même leçon et le même jeu adaptés', () async {
+      final p = await progres();
+      await p.changerNiveauScolaire(p.profilActif, NiveauScolaire.ce2);
+      final d = Defi.duJour(contenu, p), parcours = ParcoursJour.proposer(contenu, p);
+      expect(d.lecon.num, parcours.lecon.num);
+      expect(d.jeu.id, parcours.jeu.id);
+      expect(d.lecon.ageMin, 8);
+    });
     test('le même défi toute la journée, une leçon pas encore faite', () async {
       final p = await progres({
         'etoiles_v1': ['1:3', '2:2'],

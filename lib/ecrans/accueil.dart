@@ -26,6 +26,7 @@ import 'livre.dart';
 import 'presentation.dart';
 import 'quiz.dart';
 import 'personnages.dart';
+import 'parcours_jour.dart';
 import 'recre.dart';
 
 /// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
@@ -65,6 +66,8 @@ class Accueil extends StatelessWidget {
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
+            BoutonParcoursJour(contenu: contenu, progres: progres, allerA: allerA),
+            const SizedBox(height: 14),
             BoutonAventure(progres: progres, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA)))),
             const SizedBox(height: 14),
             BoutonHistoires(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranHistoires(contenu: contenu, progres: progres, allerA: allerA)))),
