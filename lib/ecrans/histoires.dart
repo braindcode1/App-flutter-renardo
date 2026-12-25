@@ -15,6 +15,7 @@ import '../widgets/anim.dart';
 import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
+import '../widgets/mini_jeu_attente.dart';
 import 'activite.dart';
 import 'aventure.dart';
 
@@ -552,6 +553,10 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
   VideoPlayerController? video;
   double avance = 0;
   bool perdu = false, parti = false;
+
+  /// Le film se fait attendre : « Attrape les 7 éléments » remplace le rond de chargement.
+  bool jeu = false, pret = false;
+  Timer? _patience;
   Duration? _fin;
 
   /// La boucle de l'application, qui se tait pendant le film.
@@ -563,6 +568,11 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
     unawaited(Musique.instance.changer(null));
     WidgetsBinding.instance.addObserver(this);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+    if (!Version.horsLigne) {
+      _patience = Timer(MiniJeuAttente.patience, () {
+        if (mounted && video == null && !perdu) setState(() => jeu = true);
+      });
+    }
     unawaited(_charger());
   }
 
@@ -585,11 +595,18 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
       _fin = b?.fin;
       if (b != null && b.debut > Duration.zero) await v.seekTo(b.debut);
       if (!mounted) return unawaited(v.dispose());
+      _patience?.cancel();
+      if (jeu) {
+        setState(() => pret = true);
+        await Future<void>.delayed(MiniJeuAttente.annonce);
+        if (!mounted) return unawaited(v.dispose());
+      }
       v.addListener(_suivre);
       setState(() => video = v);
       await v.play();
     } catch (_) {
       unawaited(v?.dispose().catchError((_) {}));
+      _patience?.cancel();
       if (!mounted) return;
       widget.discret ? _finir(null) : setState(() => perdu = true);
     }
@@ -618,6 +635,7 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    _patience?.cancel();
     video?.removeListener(_suivre);
     video?.dispose();
     unawaited(Musique.instance.changer(_fond));
@@ -632,6 +650,9 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
         body: Stack(fit: StackFit.expand, children: [
           if (video case final v?)
             GestureDetector(key: const Key('film'), onTap: () => basculerVideo(v), child: Center(child: AspectRatio(aspectRatio: v.value.aspectRatio, child: VideoPlayer(v))))
+          else if (jeu && !perdu)
+            // tablette : le jeu garde la forme d'un téléphone
+            Center(child: ConstrainedBox(constraints: BoxConstraints(maxWidth: MediaQuery.sizeOf(context).height * .75), child: MiniJeuAttente(avance: avance, pret: pret)))
           else
             Center(
               child: Padding(
