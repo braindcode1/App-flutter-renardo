@@ -115,9 +115,11 @@ class Piece:
             if simple: return
             s.bloc(cadre, 0, 0, .11, .06, h * .98, .05, 0); s.bloc(cadre, 0, h * .42, .11, l, .06, .05, 0); s.bloc(cadre, 0, -.14, .1, l * 1.4, .1, .24)
             if bac: s.bloc(BOIS, 0, -.32, .2, l * 1.2, .22, .26); [s.boule(b if i % 2 else VERT, l * (-.5 + i * .25), -.06, .22, .11, n=6) for i, b in enumerate([bac] * 5)]
-    def toit(s, c, x, y, z, l, p, h, r=4, bord=None, creux=.12, ep=.16):
-        """Toit à deux pans en rangs de tuiles (faîte dans le sens de z), un peu creusé."""
+    def toit(s, c, x, y, z, l, p, h, r=4, bord=None, creux=.12, ep=.16, pignon=None):
+        """Toit à deux pans en rangs de tuiles (faîte dans le sens de z), un peu creusé ; pignon = (couleur, largeur, profondeur) du mur à prolonger jusqu'au toit."""
         with s.en(x, y, z):
+            if pignon:
+                C, L, Q = pignon; T = [min(1, L / l) * i / 4 for i in range(5)]; G = lambda t: h * (1 - t) - creux * h * sin(pi * min(t, 1)) - ep * .9; bas = min(G(T[-1]), 0) - .25; s.plaque(C, [(-l / 2 * T[-1], bas)] + [(-l / 2 * k, G(k)) for k in T[::-1]] + [(l / 2 * k, G(k)) for k in T[1:]] + [(l / 2 * T[-1], bas)], Q)
             for a in (-1, 1):
                 for i in range(r):
                     t, u = i / r, (i + 1.12) / r; F = lambda t: (a * l / 2 * t, h * (1 - t) - creux * h * sin(pi * min(t, 1))); (x1, y1), (x2, y2) = F(t), F(u); s.plaque(ton(c, .07 * (i % 2) - .03), [(x1, y1), (x2, y2 + ep * .55), (x2, y2 - ep * .3), (x1, y1 - ep)], p + .06 * (i % 2), b=0)

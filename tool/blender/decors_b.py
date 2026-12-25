@@ -24,7 +24,7 @@ def biologie(d):  # la serre ronde pleine de plantes
 
 def geographie(d):  # la maison-montagne et sa rose des vents
     pied(d, 3.8); d.tour(['#8f7f6e', '#a08d78', '#b19c84', '#f4f7ff', '#ffffff'], 0, .2, -.3, [(3.4, 0), (3, 1.5), (2.1, 3.3), (1.35, 4.7), (.75, 5.8), (.06, 6.9)], 9, d=.2); d.tour(['#a08d78', '#f4f7ff'], -2, .2, -.4, [(1.6, 0), (.75, 2.7), (.05, 4.1)], 7); d.tour(['#8f7f6e', '#f4f7ff'], 2.15, .2, -.2, [(1.5, 0), (.7, 2.2), (.05, 3.4)], 7, d=.5)
-    [d.sapin(x, z, h, '#4f9a5a') for x, z, h in ((-3, .8, 1.9), (3.1, .9, 1.6), (-2.4, 1.6, 1.3))]; d.bloc('#f3e2bd', 0, .2, 1.7, 2.7, 2.7, 1.9, .1); d.toit(ORANGE, 0, 2.85, 1.7, 3.7, 2.4, 1.4, 3); d.porte(0, .24, 2.68, 1.15, 2, TURQ)
+    [d.sapin(x, z, h, '#4f9a5a') for x, z, h in ((-3, .8, 1.9), (3.1, .9, 1.6), (-2.4, 1.6, 1.3))]; d.bloc('#f3e2bd', 0, .2, 1.7, 2.7, 2.7, 1.9, .1); d.toit(ORANGE, 0, 2.85, 1.7, 3.7, 2.4, 1.4, 3, pignon=('#f3e2bd', 2.7, 1.9)); d.porte(0, .24, 2.68, 1.15, 2, TURQ)
     d.tour([OR, '#fff6e0'], 0, 4.05, 2.92, [(.85, -.08), (.85, .08), (.72, .1)], 16, (90, 0, 0)); d.plaque(ROUGE, etoile(.66, .28, 4), .14, 0, 4.05, 3.02); d.plaque(BLEU, [(a * cos(pi / 4) - b * sin(pi / 4), a * sin(pi / 4) + b * cos(pi / 4)) for a, b in etoile(.42, .3, 4)], .1, 0, 4.05, 3.02); d.boule(OR, 0, 4.05, 3.1, .1, n=6)
     d.nappe('#7cc9ee', lambda u, v: (1.35 + u * .9 + (v - .5) * .5, 2.6 - 2.3 * u, 1.05 + u * 1.6), 5, 1, .1); d.tube(BOISF, (-2.1, .2, 2.4), (-2.1, 2.5, 2.4), .09, n=7); [d.plaque(c, [(0, -.16), (.8, -.16), (1.02, 0), (.8, .16), (0, .16)] if a > 0 else [(0, -.16), (0, .16), (-.8, .16), (-1.02, 0), (-.8, -.16)], .1, -2.1 - a * .15, y, 2.5) for a, y, c in ((1, 2.2, JAUNE), (-1, 1.8, '#7cc65a'))]; d.drapeau(0, 6.85, -.3, 1, .8, ROUGE)
     [d.sapin(x, z, h, '#4f9a5a') for x, z, h in ((-1.2, -3.1, 1.7), (.4, -3.3, 1.3), (1.6, -2.9, 1.8))]
@@ -34,7 +34,7 @@ def histoire(d):  # le petit château fort
     def creneaux(x, y, z, l, n, prof=False): [d.bloc(ton(P, .15), x + (0 if prof else (i - (n - 1) / 2) * l / n), y, z + ((i - (n - 1) / 2) * l / n if prof else 0), .5, .5, .5, .04) for i in range(n)]
     creneaux(0, 3.8, 1.7, 4.6, 5); creneaux(0, 3.8, -2.1, 4.6, 5); creneaux(-2.2, 3.8, -.2, 3.6, 4, True); creneaux(2.2, 3.8, -.2, 3.6, 4, True)
     for a in (-1, 1): d.tour([ton(P, -.12), P, P, ton(P, .12), ton(P, .12)], a * 2.5, .2, 1.6, [(1.02, 0), (.9, .5), (.86, 4), (1.08, 4.3), (1.08, 4.75), (.9, 4.75)], 12); d.cone('#c9503e' if a < 0 else '#3f7fb0', a * 2.5, 4.9, 1.6, 1.2, 1.7, 3, 12); d.fenetre(a * 2.5, 2.7, 2.46, .42, .85, BOISF); d.drapeau(a * 2.5, 6.5, 1.6, .75, .7, JAUNE)
-    d.bloc(ton(P, .06), 0, 3.6, -.7, 2.4, 2.2, 2.2, .08); d.toit('#c9503e', 0, 5.7, -.7, 3.1, 2.7, 1.3, 3); d.fenetre(0, 4.4, .42, .7, .95, BOISF); d.porte(0, .24, 1.8, 1.5, 2.4, BOIS, ton(P, -.35), hublot=False); [d.bloc('#5d5866', 0, .7 + i * .75, 2, 1.42, .1, .06, 0) for i in range(2)]
+    d.bloc(ton(P, .06), 0, 3.6, -.7, 2.4, 2.2, 2.2, .08); d.toit('#c9503e', 0, 5.7, -.7, 3.1, 2.7, 1.3, 3, pignon=(ton(P, .06), 2.4, 2.2)); d.fenetre(0, 4.4, .42, .7, .95, BOISF); d.porte(0, .24, 1.8, 1.5, 2.4, BOIS, ton(P, -.35), hublot=False); [d.bloc('#5d5866', 0, .7 + i * .75, 2, 1.42, .1, .06, 0) for i in range(2)]
     for a in (-1, 1): d.nappe('#c9503e' if a < 0 else '#3f7fb0', lambda u, v: (a * 1.35 + (u - .5) * .55, 3.45 - v * 1.5 - .22 * abs(u - .5) * -2 * (v > .9), 1.86 + .05 * sin(v * 4)), 2, 4, .05); d.plaque(OR, etoile(.17), .06, a * 1.35, 2.9, 1.95)
     dos(d, 2.2, 1.2, 1.6, h=1.1)
 
@@ -127,7 +127,7 @@ def argent(d):  # la tirelire-cochon
     [d.fenetre(a * 2.55, 2.8, .1, .8, .95, '#fff1dc', a * 84) for a in (-1, 1)]
 
 def emc(d):  # la maison de la balance : le juste et l'injuste, le cœur au milieu
-    pied(d, 3.8, fleurs=(BLEU, '#ffffff', JAUNE)); M = '#fff0da'; d.bloc(M, 0, .2, 0, 4.7, 2.9, 3.9, .12); d.bloc(TURQ, 0, .2, 0, 4.85, .45, 4.05, .06); d.toit(TURQ, 0, 3.05, 0, 5.9, 4.7, 1.75, 4)
+    pied(d, 3.8, fleurs=(BLEU, '#ffffff', JAUNE)); M = '#fff0da'; d.bloc(M, 0, .2, 0, 4.7, 2.9, 3.9, .12); d.bloc(TURQ, 0, .2, 0, 4.85, .45, 4.05, .06); d.toit(TURQ, 0, 3.05, 0, 5.9, 4.7, 1.75, 4, pignon=(M, 4.7, 3.9))
     d.porte(0, .24, 1.95, 1.2, 2.05, ORANGE, '#6b5aa8'); [d.fenetre(a * 1.6, 1.25, 1.95, .8, 1.05, TURQ, bac=ROSE) for a in (-1, 1)]; d.plaque(ROSE, coeur(.48), .22, 0, 3.6, 2.1, .06)
     d.tour(OR, 0, 4.65, 0, [(.45, 0), (.3, .25), (.12, .4), (.1, 1.9), (.2, 2)], 10); d.plaque(ROUGE, coeur(.36), .22, 0, 6.95, 0, .06); d.cable(OR, [(-1.9, 6.3, 0), (-1, 6.5, 0), (0, 6.4, 0), (1, 6.5, 0), (1.9, 6.3, 0)], .1, 7)
     for a in (-1, 1):
@@ -138,7 +138,7 @@ def francais(d):  # les crayons et la plume
     pied(d, 3.8); M = '#fff4dc'; d.bloc(M, 0, .2, -.1, 4.3, 3.2, 3.6, .1); [d.bloc('#9fc4ea', 0, .75 + i * .42, 1.72, 4.1, .05, .03, 0) for i in range(6)]
     def crayon(x, z, r, h, c): d.tour([ROSE, '#c9ccd6', c, '#f0cfa0', c], x, .2, z, [(r * .95, 0), (r, .4), (r, .75), (r, h), (r * .38, h + r * 1.9), (.02, h + r * 2.7)], 6, d=pi / 6)
     crayon(-2.45, 1.25, .62, 3.9, JAUNE); crayon(2.45, 1.25, .62, 3.5, ROUGE); crayon(-2.35, -1.5, .55, 4.2, BLEU); crayon(2.35, -1.5, .55, 4.4, '#7cc65a')
-    d.toit(BLEU, 0, 3.35, -.1, 5.4, 4.1, 1.7, 4); d.texte(ROUGE, 'ABC', 1.25, .22, 0, 3.55, 1.98)
+    d.toit(BLEU, 0, 3.35, -.1, 5.4, 4.1, 1.7, 4, pignon=(M, 4.3, 3.6)); d.texte(ROUGE, 'ABC', 1.25, .22, 0, 3.55, 1.98)
     with d.en(.3, 4.7, -.3, 20, 0, -16): d.nappe('#ffffff', lambda u, v: ((v - .5) * 1.15 * sin(pi * min(1, .12 + u)) ** .7 + u * u * .5, .3 + u * 2.6, .12 * sin(v * pi)), 8, 4, .07, .1); d.cable('#c9d6ea', [(0, -.4, 0), (.02, .5, .05), (.12, 1.6, .1), (.4, 2.75, .05)], .06, 5); d.tour(OR, 0, -.75, 0, [(.02, 0), (.12, .35), (.08, .5)], 6)
     d.porte(0, .24, 1.78, 1.2, 2.05, VIOLET, '#4b5a8a'); [d.fenetre(a * 1.38, 1.2, 1.72, .65, 1, BLEU) for a in (-1, 1)]; d.tour(['#38446b', '#4b5a8a', '#38446b'], 2.3, .2, 2.75, [(.4, 0), (.5, .15), (.45, .5), (.22, .6), (.26, .78)], 10)
     dos(d, 1.9, .95, 1.3, BLEU, .7, 1)
@@ -153,7 +153,7 @@ def anglais(d):  # la théière
     dos(d, 0, .4, 1.1, '#fff6e6', .7, .9, 2.95)
 
 def espagnol(d):  # la maison blanche, l'arcade et le soleil
-    pied(d, 3.8, '#dfb48f', fleurs=(ROUGE, ROSE, JAUNE)); M, T = '#fffaf0', '#d9683f'; d.bloc(M, -.6, .2, -.3, 4.2, 3.5, 3.6, .12); d.toit(T, -.6, 3.65, -.3, 5.2, 4.3, 1.25, 4, ep=.22); d.bloc(M, 2, .2, -.3, 1.8, 5, 1.9, .12)
+    pied(d, 3.8, '#dfb48f', fleurs=(ROUGE, ROSE, JAUNE)); M, T = '#fffaf0', '#d9683f'; d.bloc(M, -.6, .2, -.3, 4.2, 3.5, 3.6, .12); d.toit(T, -.6, 3.65, -.3, 5.2, 4.3, 1.25, 4, ep=.22, pignon=(M, 4.2, 3.6)); d.bloc(M, 2, .2, -.3, 1.8, 5, 1.9, .12)
     d.tour([T, ton(T, .1), T], 2, 5.75, -.3, [(1.55, 0), (1.45, .12), (.7, .75), (.05, 1.15)], 4, d=pi / 4); [d.bloc(M, 2 + a * .7, 5.1, -.3 + b * .72, .4, .75, .4, .04) for a in (-1, 1) for b in (-1, 1)]; d.tour(OR, 2, 5.05, -.3, [(.36, 0), (.3, .15), (.16, .5), (.03, .55)], 10)
     for a in (-1, 0, 1): d.tour([M, '#f0e2cc'], -.6 + a * 1.75, .2, 2.1, [(.2, 0), (.16, .15), (.16, 1.9), (.24, 2.05)], 9)
     for a in (-1, 1): q = [(-.88, 2.05)] + [(cos(pi - pi * i / 8) * .7, 2.05 + sin(pi * i / 8) * .62) for i in range(9)] + [(.88, 2.05), (.88, 3), (-.88, 3)]; d.plaque(M, q, .34, -.6 + a * .87, .2, 2.1)
@@ -196,7 +196,7 @@ def temps(d):  # la tour de l'horloge
     for s in (0, 90, 180, -90):
         with d.en(0, 3.75, 0, s): d.tour([OR, OR, '#fffaf0'], 0, 0, 1.4, [(1.08, 0), (1.08, .22), (.92, .24), (.9, .18)], 20, (90, 0, 0)); [d.bloc('#5d5866', sin(tau * i / 12) * .74, cos(tau * i / 12) * .74 - .07, 1.6, .06 if i % 3 else .1, .14, .04, 0, (0, 0, -30 * i)) for i in range(12)]; d.tube(ROUGE, (0, 0, 1.64), (.4, .28, 1.64), .05, .03, 5); d.tube('#38446b', (0, 0, 1.67), (-.12, .68, 1.67), .04, .025, 5); d.boule(OR, 0, 0, 1.68, .09, n=6)
     d.porte(0, .24, 1.82, 1.2, 2, '#c0603a'); [d.fenetre(a * 1.05, 5, 1.24, .4, .6, B, simple=True) for a in (-1, 1)]; d.tour(OR, 0, 5.0, 1.32, [(.26, 0), (.22, .1), (.12, .4), (.02, .45)], 9)
-    for a in (-1, 1): d.bloc(M, a * 2.1, .2, -.1, 1.5, 1.9, 2.4, .1); d.toit(B, a * 2.1, 2.05, -.1, 2.1, 2.9, .85, 3); d.fenetre(a * 2.2, .85, 1.13, .55, .75, B, bac=ROSE)
+    for a in (-1, 1): d.bloc(M, a * 2.1, .2, -.1, 1.5, 1.9, 2.4, .1); d.toit(B, a * 2.1, 2.05, -.1, 2.1, 2.9, .85, 3, pignon=(M, 1.5, 2.4)); d.fenetre(a * 2.2, .85, 1.13, .55, .75, B, bac=ROSE)
     with d.en(2.55, .2, 2.35): d.tour([BOIS, '#dff4fb', '#ffd98a', '#dff4fb', BOIS], 0, 0, 0, [(.42, 0), (.42, .12), (.32, .14), (.06, .55), (.32, .95), (.42, .98), (.42, 1.1)][:6] + [(.42, 1.1)], 10)
     d.fenetre(0, 1.25, -1.55, .8, 1.1, '#4f7fb0', 180, bac=ROSE)
 
@@ -219,7 +219,7 @@ def globe(d, x, y, z, R, mer='#5ab4ea', n=4, sol='#7cc65a', graine=3):  # une pl
 def monde(d):  # le globe sur son pied
     pied(d, 3.8); W = '#a9643a'; d.tour([W, ton(W, .1), W], 0, .2, 0, [(3, 0), (3, .4), (2.4, .7), (1.5, .95), (1, 1.2)], 20); globe(d, 0, 4, -.1, 2.55)
     d.anneau(OR, 0, 4, -.1, 3, .13, 28, 7, (0, 0, 20), .62); [d.tour(OR, sin(math.radians(q)) * -2.6, 4 + cos(math.radians(q)) * 2.6, -.1, [(.2, 0), (.2, .3), (.1, .45)], 8, (0, 0, q)) for q in (20, 200)]
-    d.bloc('#ffe9c8', 0, .2, 2.05, 2.3, 2.45, 1.7, .12); d.toit(ROUGE, 0, 2.55, 2.05, 3, 2.2, 1.05, 3); d.porte(0, .24, 2.93, 1.15, 1.95, BLEU); [d.fenetre(a * 1.18, 1, 2.2, .6, .8, W, a * 90) for a in (-1, 1)]
+    d.bloc('#ffe9c8', 0, .2, 2.05, 2.3, 2.45, 1.7, .12); d.toit(ROUGE, 0, 2.55, 2.05, 3, 2.2, 1.05, 3, pignon=('#ffe9c8', 2.3, 1.7)); d.porte(0, .24, 2.93, 1.15, 1.95, BLEU); [d.fenetre(a * 1.18, 1, 2.2, .6, .8, W, a * 90) for a in (-1, 1)]
     d.nuage(-2.2, 5.6, 1.2, .5); d.nuage(2.3, 3.2, 1.3, .42); d.nuage(1.6, 6.1, -1.4, .45)
     with d.en(1.7, 6, 1.1, -60, 0, 14): d.boule('#ffffff', 0, 0, 0, .2, (3, 1, 1), 8); d.plaque(ROUGE, [(-.15, 0), (.25, 0), (-.3, .8), (-.5, .8)], .05) if False else d.bloc(ROUGE, 0, 0, 0, .28, .06, 1.5, .02); d.bloc(ROUGE, -.5, .05, 0, .2, .3, .05, .02)
 
