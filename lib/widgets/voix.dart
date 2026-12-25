@@ -50,6 +50,9 @@ class Voix extends ChangeNotifier {
   /// Les mots étrangers déjà enregistrés (`en-…`, `zh-…`).
   List<String> get mots => [for (final c in _phraseDe.keys) if (c.startsWith('en-') || motEtranger.hasMatch(c)) c];
 
+  /// Le nom de l'enregistrement qui dit [texte], ou null.
+  String? clipPour(String texte) => _nom(texte, null);
+
   /// Vrai si [texte] (ou [clip]) a un enregistrement. Vrai aussi dans les tests sans son, où rien n'est chargé.
   bool existe(String texte, {String? clip}) => !disponible || _nom(texte, clip) != null;
 

@@ -2,7 +2,7 @@
 // le vent et ses feuilles, les braises, les étincelles, les pétales. Pendant un film ou une course, il fait beau.
 import * as THREE from 'three';
 import * as M from './aventure-matieres.js';
-import { audio } from './circuit-sons.js';
+import { audio, partFond } from './circuit-sons.js';
 
 /** Un jour du jeu dure huit minutes : cinq de jour, deux de nuit, et entre les deux le soir et le matin. */
 export const JOUR = 480;
@@ -50,7 +50,7 @@ export function creerCiel(V) {
 
   // ---------------------------------------------------------------- le bruit de la pluie et du vent
   const bruits = new Map(); function bruit(nom, volume) {
-    if (globalThis.__film) return; const { ctx, actif } = audio(); if (!actif || !ctx) volume = 0; if (genre !== nom && volume > 0.01) { taire(); genre = nom; }
+    if (globalThis.__film) return; const { ctx, actif } = audio(); volume = actif && ctx ? volume * partFond() : 0; if (genre !== nom && volume > 0.01) { taire(); genre = nom; }
     if (volume > 0.01 && ctx && !son) { son = { nom }; const moi = son; if (!bruits.has(nom)) bruits.set(nom, fetch(`/musique/effets/${nom}.mp3`).then((r) => r.arrayBuffer()).then((x) => ctx.decodeAudioData(x)).catch(() => null)); void bruits.get(nom).then((d) => { if (!d || son !== moi) return; const s = ctx.createBufferSource(), v = ctx.createGain(); s.buffer = d; s.loop = true; s.loopStart = 0.12; s.loopEnd = d.duration - 0.12; v.gain.value = 0.0001; s.connect(v).connect(ctx.destination); s.start(); Object.assign(moi, { s, v }); }); }
     if (son?.v) { son.v.gain.setTargetAtTime(Math.max(0.0001, document.hidden ? 0 : volume), ctx.currentTime, 0.7); if (volume <= 0.01) taire(); }
   }

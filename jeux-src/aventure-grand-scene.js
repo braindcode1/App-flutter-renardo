@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { planifierGrand, clairieresDesMissions, hacher, PAYS, RAYON } from './aventure-grand.js';
 import { charger, normaliser } from './commun.js';
-import { sons, audio } from './circuit-sons.js';
+import { sons, dire as direSon, voix as enregistrement } from './circuit-sons.js';
 import VOIX from './grand-voix.js';
 import NEUFS from './grand-neufs.js';
 import * as D from './aventure-decor.js';
@@ -77,7 +77,7 @@ export const planGrand = (mondes) => planifierGrand(Object.fromEntries(PAYS.map(
 
 export function creerGrand(S) {
   const { joueur, kart } = S; let P = null, monde = null, clairieres = new Map(), toutes = [], lieux = [], enCours = false, file = [], base = null, pays = 'terre', reserves = {}, pres = {}, maisons = [], herbes = [], solMat = null, routeMat = null, circuitMat = null, derniere = null;
-  let ciel = null, vie = null, voyages = null, voixLa = null, nuee = null; const morceaux = new Map(), troncons = new Map(), decors = new Map(), persos = new Map(), images = new THREE.TextureLoader(), abonnes = [];
+  let ciel = null, vie = null, voyages = null, voixLa = null, tourVoix = 0, nuee = null; const morceaux = new Map(), troncons = new Map(), decors = new Map(), persos = new Map(), images = new THREE.TextureLoader(), abonnes = [];
 
   // ---------------------------------------------------------------- le sol et les routes, par morceaux
   const C = 48, N = 16;
@@ -256,8 +256,8 @@ export function creerGrand(S) {
   }
   /** Une phrase dite par un habitant, un coffre ou un professeur (assets/voix/contes/vie-*.mp3). Sans fichier, le texte suffit. */
   async function dire(nom) {
-    const { ctx, actif } = audio(); voixLa?.stop?.(); voixLa = null; if (!ctx || !actif || globalThis.__film || !VOIX.includes(nom)) return;
-    try { const r = await fetch(`/voix/contes/vie-${nom}.mp3`); if (!r.ok) return; const b = await ctx.decodeAudioData(await r.arrayBuffer()), s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; g.gain.value = 0.95; s.connect(g).connect(ctx.destination); s.start(); voixLa = s; } catch { /* le texte suffit */ }
+    voixLa?.stop(); voixLa = null; const tour = ++tourVoix; if (!VOIX.includes(nom)) return;
+    const b = await enregistrement(`contes/vie-${nom}`); if (b && tour === tourVoix) voixLa = direSon(b);
   }
   /** Un petit nuage peint une fois pour toutes. */
   function nuage() { if (nuee) return nuee; const c = document.createElement('canvas'); c.width = 128; c.height = 64; const x = c.getContext('2d'); for (const [a, b, r] of [[32, 40, 20], [54, 30, 26], [80, 34, 24], [100, 42, 17], [64, 44, 20]]) { const d = x.createRadialGradient(a, b, 0, a, b, r); d.addColorStop(0, 'rgba(255,255,255,.9)'); d.addColorStop(0.6, 'rgba(255,255,255,.55)'); d.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = d; x.fillRect(0, 0, 128, 64); } return (nuee = new THREE.CanvasTexture(c)); }

@@ -91,7 +91,7 @@ class EcranCantine extends StatelessWidget {
                 Row(children: [
                   Expanded(child: _Raccourci(key: const Key('cantine-semaine'), icone: Icons.calendar_month_rounded, nom: 'Menus de la semaine', couleur: Couleurs.bleu, onTap: () => vers(EcranSemaine(cantine: cantine, progres: progres, date: d)))),
                   const SizedBox(width: 12),
-                  Expanded(child: _Raccourci(key: const Key('cantine-journee'), icone: Icons.wb_sunny_rounded, nom: 'Ma journée idéale', couleur: const Color(0xFFD98200), onTap: () => vers(EcranJournee(cantine: cantine, progres: progres, date: d)))),
+                  Expanded(child: _Raccourci(key: const Key('cantine-journee'), icone: Icons.wb_sunny_rounded, nom: 'Ma journée idéale', couleur: const Color(0xFFD98200), onTap: () => vers(EcranJournee(cantine: cantine, progres: progres, date: d, onLecon: onLecon)))),
                 ]),
                 const SizedBox(height: 12),
                 _Raccourci(key: const Key('cantine-courses'), icone: Icons.shopping_basket_rounded, nom: 'Ma liste de courses', detail: 'Avec tes recettes, à cocher en famille', couleur: Couleurs.vert, onTap: () => ouvrirCourses(context, cantine, progres)),
@@ -477,16 +477,20 @@ class _EcranSemaineState extends State<EcranSemaine> {
 
 /// La journée idéale : une pour chaque jour de l'année.
 class EcranJournee extends StatefulWidget {
-  const EcranJournee({super.key, required this.cantine, required this.progres, required this.date});
+  const EcranJournee({super.key, required this.cantine, required this.progres, required this.date, this.repasInitial, this.onLecon});
   final Cantine cantine;
   final Progres progres;
   final DateTime date;
+  /// La pierre d'un repas ouvre directement ce repas, sans faire défiler.
+  final int? repasInitial;
+  final void Function(BuildContext, int)? onLecon;
   @override
   State<EcranJournee> createState() => _EcranJourneeState();
 }
 
 class _EcranJourneeState extends State<EcranJournee> {
   late DateTime d = widget.date;
+  late int? _repas = (widget.repasInitial ?? -1) >= 0 && (widget.repasInitial ?? -1) < moments.length ? widget.repasInitial : null;
   void _bouge(int n) => setState(() => d = DateTime(d.year, d.month, d.day + n));
 
   @override
@@ -501,13 +505,28 @@ class _EcranJourneeState extends State<EcranJournee> {
           IconButton.filled(key: const Key('jour-apres'), tooltip: 'Jour d\'après', onPressed: () => _bouge(1), icon: const Icon(Icons.chevron_right_rounded)),
         ]),
         const SizedBox(height: 12),
+        if (_repas != null)
+          OutlinedButton.icon(
+            key: const Key('journee-tous-repas'),
+            onPressed: () => setState(() => _repas = null),
+            icon: const Icon(Icons.restaurant_menu_rounded),
+            label: const Text('Voir les quatre repas'),
+          ),
         for (final (i, m) in moments.indexed)
+          if (_repas == null || _repas == i)
           Padding(
             padding: const EdgeInsets.only(bottom: 14),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Row(children: [Container(width: 42, height: 42, decoration: BoxDecoration(color: m.couleur, shape: BoxShape.circle), child: Icon(m.icone, color: Colors.white)), const SizedBox(width: 10), Expanded(child: Text(m.nom, style: t.titleLarge))]),
               const SizedBox(height: 8),
               _Ardoise(cantine: widget.cantine, menu: j.repas[i], progres: widget.progres, compact: true),
+              if (_repas == i && widget.onLecon != null)
+                FilledButton.icon(
+                  key: Key('journee-lecon-$i'),
+                  onPressed: () => widget.onLecon!(context, m.lecon),
+                  icon: const Icon(Icons.school_rounded),
+                  label: const Text('Découvrir la leçon du repas'),
+                ),
             ]),
           ),
         Carte(
