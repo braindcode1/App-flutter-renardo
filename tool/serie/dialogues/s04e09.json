@@ -1,0 +1,60 @@
+{
+ "titre": "La photo du poisson volant",
+ "lecon": 25,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une baleine survole l'école. Il y a même une photo.",
+  "n1": "Sur la photo, une baleine survole l'école. Elle a l'air de savoir où elle va.",
+  "n2": "Tout le monde y croit. On a déjà commandé un très grand filet.",
+  "n3": {
+   "texte": "Ouvre l'œil ! Regarde les mains, les lettres, les ombres.",
+   "voix": "cours-25",
+   "phrases": [
+    3,
+    4
+   ]
+  },
+  "n4": {
+   "texte": "Une image peut être fabriquée par une IA.",
+   "voix": "cours-25",
+   "phrases": [
+    2
+   ]
+  },
+  "n5": {
+   "texte": "Et demande-toi : qui a publié cette image ?",
+   "voix": "cours-25",
+   "phrases": [
+    5
+   ]
+  },
+  "n6": "Une vraie baleine peut bondir hors de l'eau. Pendant une seconde, elle vole."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o2": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-garcon-compter"
+  },
+  "o3": "Et six ! Depuis quand j'ai six doigts, moi ?",
+  "o4": "Cette fois, il y a l'ombre !"
+ },
+ "Lina": {
+  "l1": "Le soleil est là. Alors, où est l'ombre de la baleine ?",
+  "l2": "Et notre école ne s'appelle pas l'école de Kori !",
+  "l3": "Une image inventée, c'est très bien. Il faut juste le dire."
+ },
+ "Écho": {
+  "e1": "C'est moi qui l'ai fabriquée. On me l'a demandé très gentiment."
+ },
+ "Ondine": {
+  "w1": "C'est moi. C'était mon rêve. Je l'ai montré, et tout le monde y a cru.",
+  "w2": "Je ne voulais pas mentir. Je voulais voler.",
+  "w3": "Vous avez vu ? En vrai !"
+ },
+ "Solène": {
+  "s1": "Je garde les deux images. La rêvée, et la vraie."
+ }
+}

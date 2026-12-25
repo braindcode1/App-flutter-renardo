@@ -1,0 +1,61 @@
+{
+ "titre": "Le portrait emprunté",
+ "lecon": 26,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… le visage de Noé se promène sans lui.",
+  "n1": "Ce matin, Noé était partout. Sur les murs, sur les arbres, et même sur un camembert.",
+  "n2": {
+   "texte": "Ta photo, c'est à toi. Celle de tes copains, c'est à eux. On demande toujours avant !",
+   "voix": "cours-26",
+   "phrases": [
+    1,
+    2,
+    3
+   ]
+  },
+  "n3": "Au premier portrait, c'était drôle. Au troisième, un peu moins.",
+  "n4": "Les portraits sont revenus un par un. Le camembert a mis plus longtemps.",
+  "n5": {
+   "texte": "Et on ne se moque jamais avec la photo de quelqu'un.",
+   "voix": "cours-26",
+   "phrases": [
+    5
+   ]
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Coucou, c'est moi !",
+   "voix": "avatar-garcon-coucou"
+  },
+  "o2": "Des moustaches ? Je n'ai jamais dit oui aux moustaches !",
+  "o3": {
+   "texte": "Je suis triste…",
+   "voix": "avatar-garcon-triste"
+  },
+  "o4": "Tu pouvais me demander.",
+  "o5": "Tiens. Celui-là, je te le donne. Et je dis oui."
+ },
+ "Lina": {
+  "l1": "Quelqu'un t'a demandé la permission ?",
+  "l2": "On enlève tout. Et on prévient Riko.",
+  "l3": {
+   "texte": "J'ai fini !",
+   "voix": "avatar-fille-fini"
+  }
+ },
+ "Riko": {
+  "r1": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-homme-je-suis-la"
+  }
+ },
+ "Grand Brumeux": {
+  "g1": "C'est moi… Je n'ai pas de visage à montrer. J'ai pris le tien. Il souriait.",
+  "g2": "Est-ce que… je peux avoir une photo, s'il te plaît ?",
+  "g3": "C'est moi, ça ? Je suis beau. Un peu flou."
+ },
+ "Solène": {
+  "s1": "Personne n'a mon portrait. Un jour, je dirai oui."
+ }
+}

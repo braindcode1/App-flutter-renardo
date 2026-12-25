@@ -43,6 +43,10 @@ export const COMEDIENS = {
   'Dame de fer': { surnom: 'La tour qui a vu la mer', id: 'dame-de-fer', fait: p => objet('tour_s04e03', p, { h: 2.1, sac: 1, joie: 0, borne: 30, tetu: false }), decor: ['mer', .6], saute: .05 },
   Flocon: { surnom: 'Le petit manchot qui cherchait des amis', id: 'flocon', fait: p => bete('manchot', .75, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['bibliotheque', .57] },
   Dromadaire: { surnom: 'On lui a parlé d\'une plage', id: 'dromadaire', fait: p => bete('dromadaire', 1.1, p, { humeur: 'joie' }), geste: 'Danse_Twist', decor: ['bibliotheque', .57] },
+  Masque: { surnom: 'Il est déjà votre ami, dit-il', id: 'masque', fait: p => objet('masque_s04e06', p, { h: 1.25, borne: 40, tetu: false }), decor: ['terrier', .57], ton: 'soir', saute: .1 },
+  Coffre: { surnom: 'Il ne dira rien', id: 'coffre', fait: p => objet('coffre_s04e06', p, { h: .75, joie: 0, humeur: 'ferme', borne: 40, tetu: false }), decor: ['terrier', .57], saute: .15 },
+  'Petite Histoire': { surnom: 'Elle cherche sa fin', id: 'petite-histoire', fait: p => objet('histoire_s04e08', p, { h: .95, joie: 0, borne: 45, tetu: false }), decor: ['bibliotheque', .57], saute: .14 },
+  Ondine: { surnom: 'La baleine qui a volé une seconde', id: 'ondine', fait: p => bete('baleineau', .85, p, { humeur: 'joie' }), geste: 'Saut_De_Joie', decor: ['mer', .6] },
   Rocky: { surnom: 'Le gardien du pont', id: 'rocky', fait: p => prof('raton', p), geste: 'Fort', decor: ['ville', .57] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }

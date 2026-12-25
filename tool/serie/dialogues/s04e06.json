@@ -1,0 +1,60 @@
+{
+ "titre": "Le coffre des petits secrets",
+ "lecon": 10,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un masque très aimable pose beaucoup trop de questions.",
+  "n1": "Lina a trois secrets. Elle les range dans un coffre qui prend son travail très au sérieux.",
+  "n2": "Son adresse. Son mot de passe. Et le fait qu'elle parle à ses plantes.",
+  "n3": "Un soir, un masque est venu. Il était si aimable que la lampe a eu un peu froid.",
+  "n4": {
+   "texte": "Ce qu'on écrit à une IA peut être gardé. Pas de nom de famille, pas de photo. Utilise un surnom !",
+   "voix": "cours-10",
+   "phrases": [
+    3,
+    4,
+    5
+   ]
+  },
+  "n5": "Le masque s'est ennuyé. Un masque sans secret à croquer, ça ne tient pas debout.",
+  "n6": "Dessous, il n'y avait personne."
+ },
+ "Masque": {
+  "m1": "Bonsoir ! Je ne te connais pas, mais je suis déjà ton ami.",
+  "m2": "Moi, j'aime les crêpes, la lune, et ton adresse. Et toi ?",
+  "m3": "Allez… juste ton mot de passe. Un tout petit bout !",
+  "m4": "Capitaine Radis ? Et… c'est tout ?"
+ },
+ "Coffre": {
+  "c1": {
+   "texte": "Non, non !",
+   "voix": "avatar-geant-non"
+  },
+  "c2": {
+   "texte": "Chut, c'est un secret !",
+   "voix": "avatar-geant-secret"
+  },
+  "c3": {
+   "texte": "Merci !",
+   "voix": "avatar-geant-merci"
+  }
+ },
+ "Noé": {
+  "o1": "Facile ! J'habite au numéro…",
+  "o2": "Moi, je parle à mes sandwichs. Avant."
+ },
+ "Lina": {
+  "l1": "Appelez-moi Capitaine Radis.",
+  "l2": "Un vrai ami ne demande pas un mot de passe.",
+  "l3": "Celui-là, je le dis à qui je veux : je parle à mes plantes."
+ },
+ "Riko": {
+  "r1": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-homme-je-suis-la"
+  },
+  "r2": "Une question te gêne ? Tu ne réponds pas, et tu viens me voir."
+ },
+ "Solène": {
+  "s1": "Trois secrets bien gardés. Moi aussi, j'en ai un."
+ }
+}
