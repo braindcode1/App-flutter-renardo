@@ -32,7 +32,7 @@ export default {
       ] },
     { ...reve, persos: { lune: lune(.35, 1.6), pot: O('confiture', [.1, -.2], {}, 1.05), pat: patate([-1.2, .3]) }, // 7. Le plus grand pot du monde
       script: [
-        { fx: 'lucioles' }, { regarde: 'pat', vers: 'pot' }, { plan: ['pat', 'pot', 'lune'], type: 'moyen' }, { va: 'pat', a: [-.45, .25], d: 1.2 }, { va: 'pat', a: [0, -.15, 1.04], d: 1.5 }, { son: son('construit'), v: .4, retard: 2.6 }, { humeur: 'pat', est: 'joie' }, { regarde: 'pat', vers: 10 }, { fx: 'halo', sur: 'pat', y: .5, R: 3 }, { dit: 'n6', a: false, pause: .5 },
+        { fx: 'lucioles' }, { regarde: 'pat', vers: 'pot' }, { plan: ['pat', 'pot', 'lune'], type: 'moyen' }, { va: 'pat', a: [-.45, .25], d: 1.2 }, { va: 'pat', a: [0, -.15, 1.04], d: 1.5 }, { son: son('construit'), v: .4, retard: 2.6 }, { humeur: 'pat', est: 'joie' }, { regarde: 'pat', vers: 10 }, { fx: 'halo', sur: 'pat', y: .55, R: 1.5, o: .5 }, { dit: 'n6', a: false, pause: .5 },
       ] },
     { ...reve, persos: { lune: lune(.35, 1.6), pot: O('confiture', [.1, -.2], { nom: 1 }, 1.05), pat: patate([0, -.15, 1.04], { humeur: 'joie', joie: 0 }), lina: eleve('lina', [-.95, .35], joie) }, // 8. Confiture !
       script: [

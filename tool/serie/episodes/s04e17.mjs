@@ -16,7 +16,7 @@ export default {
       ] },
     { ...nuit, persos: { pot: O('potpeinture', [.12, .45], {}), tab: tab([.75, -.45], 'plat'), noe: eleve('noe', [-1.6, .3]), lina: eleve('lina', [-.8, -.1]) }, // 3. Tout le pot
       script: [
-        { fx: 'lucioles' }, { regarde: 'lina', vers: 'tab' }, { va: 'noe', a: [-.18, .35], d: 1.3 }, { plan: ['lina', 'noe', 'pot'], type: 'taille', suit: true }, { attend: 1.25 }, { humeur: 'pot', est: 'tombe' }, { son: son('tampon'), v: .7 }, { humeur: 'noe', est: 'surpris' }, { attend: .5 }, { regarde: 'noe', vers: 5 }, { dit: 'o1', a: false, geste: 'Timide', pause: .2 }, { plan: ['pot'], type: 'large', haut: .15 }, { dit: 'o2', a: false, pause: .4 }, { regarde: 'lina', vers: 'pot' }, { humeur: 'lina', est: 'joie' }, { plan: ['lina', 'noe', 'pot'], type: 'taille' }, { dit: 'l2', a: 'pot', geste: 'Idee', pause: .3 },
+        { fx: 'lucioles' }, { regarde: 'lina', vers: 'tab' }, { va: 'noe', a: [-.18, .35], d: 1.3 }, { plan: ['lina', 'noe', 'pot'], type: 'taille', suit: true }, { attend: 1.25 }, { humeur: 'pot', est: 'tombe' }, { son: son('tampon'), v: .7 }, { humeur: 'noe', est: 'surpris' }, { attend: .5 }, { regarde: 'noe', vers: 5 }, { dit: 'o1', a: false, geste: 'Timide', pause: .2 }, { plan: ['noe', 'pot'], type: 'taille' }, { dit: 'o2', a: false, pause: .4 }, { regarde: 'lina', vers: 'pot' }, { humeur: 'lina', est: 'joie' }, { plan: ['lina', 'noe', 'pot'], type: 'taille' }, { dit: 'l2', a: 'pot', geste: 'Idee', pause: .3 },
       ] },
     { ...nuit, persos: { tab: tab([.35, -.3], 'plat'), lina: eleve('lina', [-.65, .1], joie), pin: pin('lina') }, // 4. En épaisseur
       script: [
