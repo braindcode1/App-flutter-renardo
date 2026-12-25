@@ -4,7 +4,7 @@ import { readFileSync } from 'fs'
 import { decor, eleve, prof, carte, chose, nature, objet, bois, son } from '../commun.mjs'
 import { COMEDIENS, decorDe } from '../comediens.mjs'
 const { PART = 'ouverture', EP = 's01e01', CHANSON, REALISATEUR = 'Riko by FoodEatUp' } = process.env, ici = new URL('..', import.meta.url).pathname, lis = f => JSON.parse(readFileSync(ici + f))
-const D = lis(`dialogues/${EP}.json`), VOIX = lis('voix.json'), TITRES = lis('realises.json'), noms = Object.keys(D).filter(n => COMEDIENS[n]), ordre = ['Lina', 'Noé', 'Riko'], C = [...ordre.filter(n => noms.includes(n)), ...noms.filter(n => !ordre.includes(n) && n != 'Solène'), ...noms.filter(n => n == 'Solène')].map(n => ({ nom: n, ...COMEDIENS[n] })), n = +EP.slice(4)
+const D = lis(`dialogues/${EP}.json`), VOIX = lis('voix.json'), TITRES = lis('realises.json'), noms = Object.keys(D).filter(n => COMEDIENS[EP + ':' + n] || COMEDIENS[n]), ordre = ['Lina', 'Noé', 'Riko'], C = [...ordre.filter(n => noms.includes(n)), ...noms.filter(n => !ordre.includes(n) && n != 'Solène'), ...noms.filter(n => n == 'Solène')].map(n => ({ nom: n, ...(COMEDIENS[EP + ':' + n] || COMEDIENS[n]) })), n = +EP.slice(4)
 // la chanson, mot par mot (secondes dans ouverture.mp3)
 const P = [
   [["Une", 4.0, 4.81], ["feuille", 4.84, 5.33], ["tombe,", 5.36, 6.31], ["un", 6.34, 6.69], ["nom", 6.72, 7.07], ["s'envole !", 7.1, 7.87]],

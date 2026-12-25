@@ -78,7 +78,7 @@ export function creerCinema(S) {
   /** `id` : un conte, ou une scène toute prête { titre, sous, plans: [{ p, t, d }], musique, eleve } (les missions, l'ouverture). */
   async function jouer(id) {
     const k = typeof id === 'object' ? id : CONTES[id]; if (!k || film) return; const plan = S.monde.plan;
-    const sons = k === id ? [] : await Promise.all(k.plans.map((_, i) => charger(fichierVoix(id, i)))); if (S.monde.plan !== plan) return;
+    const sons = await Promise.all(k.plans.map((x, i) => (k !== id ? charger(fichierVoix(id, i)) : x.v ? charger(x.v) : null))); if (S.monde.plan !== plan) return;
     const axe = plan.chemins.filter(([a, b]) => a === plan.place || Math.hypot(b[0] - a[0], b[1] - a[1]) > 0); let s = []; const but = plan.temple || [0, 6]; // le grand chemin, de la place au temple
     for (let ici = plan.place, n = 0; n < 6; n++) { const suite = axe.filter(([a]) => a === ici).sort((p, q) => Math.hypot(p[1][0] - but[0], p[1][1] - but[1]) - Math.hypot(q[1][0] - but[0], q[1][1] - but[1]))[0]; if (!suite) break; s.push([...suite, Math.hypot(suite[1][0] - suite[0][0], suite[1][1] - suite[0][1]) || 0.01]); ici = suite[1]; }
     if (!s.length) s = [[plan.place, [plan.place[0], plan.place[1] - 6], 6]];
@@ -96,7 +96,7 @@ export function creerCinema(S) {
   /** Une image du film : bouge la caméra et le héros. */
   function filmer(dt, camera, t) {
     const f = film; if (f.i < 0 && attendSon(f.k)) f.t = 0; else { f.t += dt; if (f.i < 0) $('#clap').classList.remove('attend'); }
-    if (f.t >= f.d) { f.i++; const p = f.k.plans[f.i]; if (!p) return finir(); f.t = 0; const b = f.sons[f.i]; f.d = p.d || (b ? b.duration + 1.1 : lecture(p.t)); montrer(p); parler(b); if (globalThis.__film && b) globalThis.__film.push(['voix', fichierVoix(f.id, f.i)]); $('#clap').classList.remove('la'); const l = $('#legende'); l.textContent = p.t.replace(/ ([!?:;♪»])/g, '\u00a0$1'); l.classList.remove('la'); void l.offsetWidth; l.classList.add('la'); f.coupe = true; }
+    if (f.t >= f.d) { f.i++; const p = f.k.plans[f.i]; if (!p) return finir(); f.t = 0; const b = f.sons[f.i]; f.d = p.d || (b ? b.duration + 1.1 : lecture(p.t)); montrer(p); parler(b); if (globalThis.__film && b) globalThis.__film.push(['voix', p.v || fichierVoix(f.id, f.i)]); $('#clap').classList.remove('la'); const l = $('#legende'); l.textContent = p.t.replace(/ ([!?:;♪»])/g, '\u00a0$1'); l.classList.remove('la'); void l.offsetWidth; l.classList.add('la'); f.coupe = true; }
     const p = f.k.plans[Math.max(0, f.i)], k = f.i < 0 ? 0 : Math.min(1, f.t / f.d), e = PLANS[p.p](mix(k, doux(k), 0.5), f.c, p);
     e.pos.y = Math.max(e.pos.y, f.c.sol(e.pos.x, e.pos.z) + 0.35); camera.position.copy(e.pos); camera.up.set(0, 1, 0); camera.lookAt(e.vise); const debout = innerHeight > innerWidth, fov = e.fov * (debout ? 1.28 : 0.86); if (Math.abs(camera.fov - fov) > 0.01) { camera.fov = fov; camera.updateProjectionMatrix(); }
     const large = e.tous ? 0.9 : 0; f.montres.forEach((h, i) => { const q = e.tous ? V(e.tous.x + (i - 2) * large, e.tous.y + (i === 0 ? 0 : 0.05), e.tous.z) : e.heros; h.visible = !!q; if (!q) return; h.scale.setScalar(e.tous && i > 2 ? 0.62 : 1); h.position.copy(q); h.rotation.y = e.tour ? e.tour * 0.4 : t * 0.5; h.rotation.z = e.tour ? Math.sin(e.tour) * 0.5 : 0; h.userData.vit?.(t); if (h.userData.pousse) h.userData.pousse.scale.setScalar(Math.max(0.001, e.pousse || 0)); });

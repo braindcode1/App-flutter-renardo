@@ -8,8 +8,10 @@ import { charger, normaliser } from './commun.js';
 import { sons } from './circuit-sons.js';
 import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
-import { OBJETS } from '../tool/serie/objets.js';
+import { OBJETS } from './objets-films.js';
+import { alleger } from './alleger.js';
 import LIEUX from './grand-lieux.json';
+import MURS_DECORS from './grand-decors.json';
 
 const $ = (s) => document.querySelector(s), TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const NOM_PAYS = { terre: 'Le pays de la Terre', eau: "Le pays de l'Eau", vent: "Le pays de l'Air", feu: 'Le pays du Feu', air: "Le pays de l'Éther", harmonie: "Le pays de l'Amour" };
@@ -50,7 +52,7 @@ class Reserve {
   }
   vider() { this.n = 0; }
   poser(x, y, z, ry, e, teinte) { if (this.n >= this.max) return; this.o.position.set(x, y, z); this.o.rotation.set(0, ry, 0); this.o.scale.setScalar(e); this.o.updateMatrix(); this.c.setRGB(...teinte); for (const [i, m] of this.pieces) { i.setMatrixAt(this.n, this.m.multiplyMatrices(this.o.matrix, m)); i.setColorAt(this.n, this.c); } this.n++; }
-  finir() { for (const [i] of this.pieces) { i.count = this.n; i.instanceMatrix.needsUpdate = true; i.instanceColor.needsUpdate = true; } }
+  finir() { for (const [i] of this.pieces) { i.count = this.n; i.visible = this.n > 0; i.instanceMatrix.needsUpdate = true; i.instanceColor.needsUpdate = true; } }
 }
 
 /** Le revêtement : la route de tous les jours (sable clair, bords crème, pointillés) et celle des circuits (gris, bords rouge et blanc). */
@@ -102,7 +104,7 @@ export function creerGrand(S) {
   function plante(i, j) {
     const cle = i * 4096 + j; if (bois.has(cle)) return bois.get(cle); let r = null; const x = (i + 0.15 + hacher(i, j) * 0.7) * CASE, z = (j + 0.15 + hacher(j, i + 9) * 0.7) * CASE, q = Math.hypot(x, z) < 190 ? 'terre' : PAYS[P.parts(x, z).o.reduce((m, v, k, o) => (v + hacher(i, k + j) * 0.12 > o[m] + 0.06 ? k : m), PAYS.indexOf(P.pays(x, z)))]; let t = hacher(i + 77, j + 13);
     const touffu = 0.55 + 0.9 * Math.max(0, Math.sin(x / 97 + 2) * Math.cos(z / 83)); // des bois et des prés
-    for (const [nom, part, teinte, taille] of BOIS[q]) { if ((t -= part * touffu) > 0) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9 || P.proche(x, z).d < (nom === 'buisson' ? 6.5 : 8.6) || P.terre(x, z) < 5 || P.plats.some((p) => Math.abs(p.x - x) < p.r + 1.5 && Math.abs(p.z - z) < p.r + 1.5 && Math.hypot(p.x - x, p.z - z) < p.r + 1.5) || Math.hypot(x, z) < 30) break; const e = taille * (0.75 + hacher(i + 5, j) * 0.6), l = 0.85 + hacher(j + 3, i) * 0.3; r = { nom, x, z, y: y - 0.08, ry: hacher(i, j + 31) * 6.3, e, teinte: teinte.map((v) => v * l), sorte: hacher(i + 1, j + 1) < 0.5 ? 0 : 1 }; break; }
+    for (const [nom, part, teinte, taille] of BOIS[q]) { if ((t -= part * touffu) > 0) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9 || P.proche(x, z).d < (nom === 'buisson' ? 6.5 : 8.6) || P.terre(x, z) < 5 || P.platsPres(x, z).some((p) => Math.abs(p.x - x) < p.r + 1.5 && Math.abs(p.z - z) < p.r + 1.5 && Math.hypot(p.x - x, p.z - z) < p.r + 1.5) || Math.hypot(x, z) < 30) break; const e = taille * (0.75 + hacher(i + 5, j) * 0.6), l = 0.85 + hacher(j + 3, i) * 0.3; r = { nom, x, z, y: y - 0.08, ry: hacher(i, j + 31) * 6.3, e, teinte: teinte.map((v) => v * l), sorte: hacher(i + 1, j + 1) < 0.5 ? 0 : 1 }; break; }
     if (bois.size > 9000) bois.clear(); bois.set(cle, r); return r;
   }
   let semis = { x: 1e9, z: 1e9 }, gazon = { x: 1e9, z: 1e9 };
@@ -111,11 +113,12 @@ export function creerGrand(S) {
       semis = { x: joueur.x, z: joueur.z }; const i0 = Math.floor(joueur.x / CASE), j0 = Math.floor(joueur.z / CASE), n = 16, fixes = monde.murs.filter((m) => !m.arbre), feuilles = []; for (const l of [reserves, pres]) for (const r of Object.values(l)) for (const x of r) x.vider();
       for (let i = i0 - n; i <= i0 + n; i++) for (let j = j0 - n; j <= j0 + n; j++) { const q = plante(i, j); if (!q) continue; const d = Math.hypot(q.x - joueur.x, q.z - joueur.z); if (d > (q.nom === 'buisson' ? 85 : 172)) continue; const L = (d < 26 ? pres : reserves)[q.nom]; if (!L?.length) continue; L[q.sorte % L.length].poser(q.x, q.y, q.z, q.ry, q.e, q.teinte); if (d < 45 && q.nom !== 'buisson') { fixes.push(Object.assign([q.x, q.z, q.nom === 'rocher' ? q.e * 0.75 : 0.5 * q.e], { arbre: true })); if (q.nom !== 'rocher' && q.nom !== 'palmier') feuilles.push([q.x, q.z, q.e * 1.9]); } }
       for (const h of maisons) { const d = Math.hypot(h.x - joueur.x, h.z - joueur.z); if (d > 240) continue; const L = reserves.maison; if (!L) break; L[h.sorte % L.length].poser(h.x, P.hauteur(h.x, h.z) - 0.06, h.z, h.cap, 1, h.teinte); if (d < 60) fixes.push(Object.assign([h.x, h.z, 3.7], { arbre: true })); }
+      for (const b of P.bords) { const d = Math.hypot(b.x - joueur.x, b.z - joueur.z), L = d < 175 && (d < 60 ? pres : reserves)[`bord-${b.pays}`]; if (!L) continue; L[b.sorte].poser(b.x, P.hauteur(b.x, b.z) - 0.03, b.z, b.cap, 1.12, VERT); if (d < 45) fixes.push(Object.assign([b.x, b.z, 2.3], { arbre: true })); }
       for (const l of [reserves, pres]) for (const r of Object.values(l)) for (const x of r) x.finir(); monde.murs.length = 0; monde.murs.push(...fixes); monde.feuillages.length = 0; monde.feuillages.push(...feuilles);
     }
     if (herbes.length && (force || Math.hypot(joueur.x - gazon.x, joueur.z - gazon.z) > 5)) {
       gazon = { x: joueur.x, z: joueur.z }; const scenesPres = toutes.filter((c) => Math.hypot(c.x - joueur.x, c.z - joueur.z) < 60); for (const h of herbes) h.vider(); const p = 2.6, n = 15, i0 = Math.floor(joueur.x / p), j0 = Math.floor(joueur.z / p);
-      for (let i = i0 - n; i <= i0 + n; i++) for (let j = j0 - n; j <= j0 + n; j++) { const a = hacher(i, j * 3 + 1); if (a > 0.72) continue; const x = (i + hacher(i + 1, j)) * p, z = (j + hacher(i, j + 1)) * p; if (P.proche(x, z).d < 5.4 || P.terre(x, z) < 2.6 || scenesPres.some((c) => Math.hypot(c.x - x, c.z - z) < 9.2)) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9) continue; const k = SOL[P.pays(x, z)], f = a < 0.12, or = P.pays(x, z) === 'vent' || P.pays(x, z) === 'feu', h = herbes[f ? 1 : or ? 2 : 0], l = 0.8 + a * 0.4; h.poser(x, y, z, a * 9, 0.7 + hacher(j, i) * 0.6, f ? [l, l, l] : or ? (P.pays(x, z) === 'feu' ? [1.2 * l, 0.6 * l, 0.5 * l] : [l, l, l]) : k.map((v) => v * l)); }
+      for (let i = i0 - n; i <= i0 + n; i++) for (let j = j0 - n; j <= j0 + n; j++) { const a = hacher(i, j * 3 + 1); if (a > 0.72) continue; const x = (i + hacher(i + 1, j)) * p, z = (j + hacher(i, j + 1)) * p; if (P.proche(x, z).d < 5.4 || P.terre(x, z) < 2.6 || scenesPres.some((c) => Math.hypot(c.x - x, c.z - z) < 14.9)) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9) continue; const k = SOL[P.pays(x, z)], f = a < 0.12, or = P.pays(x, z) === 'vent' || P.pays(x, z) === 'feu', h = herbes[f ? 1 : or ? 2 : 0], l = 0.8 + a * 0.4; h.poser(x, y, z, a * 9, 0.7 + hacher(j, i) * 0.6, f ? [l, l, l] : or ? (P.pays(x, z) === 'feu' ? [1.2 * l, 0.6 * l, 0.5 * l] : [l, l, l]) : k.map((v) => v * l)); }
       for (const h of herbes) h.finir();
     }
   }
@@ -142,10 +145,12 @@ export function creerGrand(S) {
     if (q.startsWith('a:')) return (await S.modele(`objets-anim/${q.slice(2)}`, haut))?.objet || null; if (q.startsWith('v:')) return S.sculpte(q.slice(2), haut);
     const [nom, etape] = q.split(':'); return OBJETS[nom] ? fabriquer({ o: nom, ...(etape ? { etape: +etape } : {}) }, haut) : null;
   }
+  /** Les objets des films attendent quatre choses : l'heure, le volume de leur voix, le carnet du film et la seconde de la scène. Celui qui ne sait pas vivre ici reste immobile. */
+  function essai(m) { const v = m.userData.vit; if (!v) return; m.userData.vit = (t) => v(t, 0, {}, t); try { m.userData.vit(0); } catch { m.userData.vit = (t) => v(t, 0, undefined, t); try { m.userData.vit(0); } catch { delete m.userData.vit; } } }
   function fabriquer(q, haut) {
-    let m; try { m = OBJETS[q.o]({ ...PAR_DEFAUT[q.o], ...q }); } catch (e) { console.warn('objet', q.o, e); return null; }
-    const b = new THREE.Box3().setFromObject(m), t = b.getSize(new THREE.Vector3()), o = new THREE.Group(); if (!(t.y > 0) || t.x > 9 * Math.max(t.y, 0.3)) return null; m.scale.setScalar(Math.min(haut / b.max.y, haut * 1.5 / Math.max(t.x, t.z))); o.add(m); o.userData.vit = m.userData.vit;
-    m.traverse((x) => { x.userData.jeter = true; if (x.isMesh && !x.material.transparent) x.receiveShadow = true; }); return o;
+    let m, b; try { m = OBJETS[q.o]({ ...PAR_DEFAUT[q.o], ...q }); b = new THREE.Box3().setFromObject(m); essai(m); alleger(m); } catch (e) { console.warn('objet', q.o, e); return null; }
+    const t = b.getSize(new THREE.Vector3()), o = new THREE.Group(); if (!(t.y > 0) || t.x > 9 * Math.max(t.y, 0.3)) return null; m.scale.setScalar(Math.min(haut / b.max.y, haut * 1.5 / Math.max(t.x, t.z))); o.add(m); o.userData.vit = m.userData.vit;
+    let n = 0; m.traverse((x) => { n += x.isMesh ? 1 : 0; }); m.traverse((x) => { x.userData.jeter = true; if (x.isMesh && !x.material.transparent) x.receiveShadow = true; if (n > 60) x.castShadow = false; }); return o;
   }
   const PAR_DEFAUT = { orbe: { couleur: '#ff8a5c' }, pancarte: { texte: 'STOP', fond: '#d5342c' }, lettre63: { texte: 'A' }, phrase50: { texte: 'Bonjour' }, haricot: { etape: 2 } };
   const vivre = (o, x, z) => { if (o.userData.vit) monde.majs.push((t) => { if (Math.hypot(x - joueur.x, z - joueur.z) < 46) o.userData.vit(t); }); };
@@ -170,9 +175,11 @@ export function creerGrand(S) {
 
   /** La clairière d'un épisode : le décor, les objets et le personnage du dessin animé. On y découvre l'histoire, le film et la mission. */
   async function clairiere(l) {
-    const m = l.m, q = LIEUX[m.id] || { d: DECOR_PAYS[m.w], q: 'riko', l: (m.o || []).filter((o) => o.o).slice(0, 2).map((o) => ({ m: `objets-anim/${o.o}`, h: 1 })) }; scenes();
+    const m = l.m, q = { d: DECOR_PAYS[m.w], q: 'riko', ...LIEUX[m.id] }; if (!q.l?.length) q.l = (m.o || []).filter((o) => o.o).slice(0, 2).map((o) => ({ m: `objets-anim/${o.o}`, h: 1 })); scenes();
     const [cadre, d] = await Promise.all([S.sculpte('theatre', 11.7), decor(q.d)]); if (S.monde !== monde) return; const g = new THREE.Group(); g.add(new THREE.Mesh(toile, d.fond), new THREE.Mesh(plancher, d.sol)); g.children[1].receiveShadow = true; if (cadre) { cadre.position.z = 0.4; g.add(cadre); } S.poser(g, l.x, l.z, l.cap, 0.02);
     const place = (x, z) => [l.x + Math.cos(l.cap) * x + Math.sin(l.cap) * z, l.z - Math.sin(l.cap) * x + Math.cos(l.cap) * z]; for (const a of [-1.45, -0.95, -0.5, 0, 0.5, 0.95, 1.45]) S.mur(...place(Math.sin(a) * 8.3, -Math.cos(a) * 8.3), 1.35); S.mur(...place(-8.3, 0.4), 0.9); S.mur(...place(8.3, 0.4), 0.9);
+    // tout autour, le même décor en vrai 3D (tool/blender/decors_3d.py) : maisons, arbres, étals, rayonnages… et son sol
+    const autour = await charger(`/3d/aventure/scene-${q.d}.glb`).catch(() => null); if (S.monde !== monde) return; if (autour) { const o = autour.scene.clone(); o.traverse((x) => { if (x.isMesh) { x.castShadow = x.receiveShadow = true; x.material.envMapIntensity = 0.5; } }); S.poser(o, l.x, l.z, l.cap, 0); for (const [x, z, r] of MURS_DECORS[q.d] || []) S.mur(...place(x, z), r); }
     const enseigne = S.horsFilm(S.texte(m.t, `Saison ${+m.id.slice(1, 3)}, épisode ${+m.id.slice(4)}`, S.couleur(m.w))); enseigne.position.set(l.x, P.hauteur(l.x, l.z) + 13, l.z); enseigne.scale.multiplyScalar(1.35); monde.groupe.add(enseigne);
     const X = [2.6, -4.1, 4.9, 0.2], Z = [-2.6, -2.9, -3.9, -5]; await Promise.all(q.l.map(async (c, i) => { const h = borne((c.h || 0.7) * 2.4, 1.1, i ? 3 : 3.6), o = c.o ? fabriquer(c, h) : (await S.modele(c.m, h))?.objet; if (!o || S.monde !== monde) return; const [x, z] = place(X[i], Z[i]); S.poser(o, x, z, l.cap + (X[i] > 0 ? -0.25 : 0.25), 0.18); S.mur(x, z, 0.8); vivre(o, x, z); }));
     const p = await cherPerso(q.q); if (S.monde !== monde) return;
@@ -212,6 +219,7 @@ export function creerGrand(S) {
     especes.forEach((n, i) => { reserves[n] = plantes[i].map((o) => new Reserve(base, o, n === 'buisson' ? 130 : 200)); pres[n] = plantes[i].map((o) => new Reserve(base, o, 26, n !== 'buisson')); });
     const roches = (await Promise.all(['rocher-1', 'rocher-4'].map((n) => S.sculpte(n, 1.3)))).filter(Boolean); reserves.rocher = roches.map((o) => new Reserve(base, o, 120)); pres.rocher = roches.map((o) => new Reserve(base, o, 20, true));
     reserves.maison = (await Promise.all([1, 2, 3, 4, 5, 6].map((n) => S.modele(`aventure/maison-${n}`, [6.2, 6.4, 6.8, 6.2, 7, 7.2][n - 1])))).filter(Boolean).map((m) => new Reserve(base, m.objet, 30, false));
+    for (const [i, l] of (await Promise.all(PAYS.map((p) => Promise.all([1, 2, 3].map((k) => charger(`/3d/aventure/bord-${p}-${k}.glb`)))))).entries()) { const o = l.map((g) => { g.scene.traverse((x) => { if (x.isMesh) x.material.envMapIntensity = 0.5; }); return g.scene; }); reserves[`bord-${PAYS[i]}`] = o.map((x) => new Reserve(base, x, 24)); pres[`bord-${PAYS[i]}`] = o.map((x) => new Reserve(base, x, 8, true)); }
     herbes = await M.touffes([['touffe-herbe', 0.95, 0.75], ['touffe-fleurs', 0.85, 0.8], ['touffe-or', 1, 0.9]]).then((l) => l.map((o) => new Reserve(base, o, 760)));
     // après les clairières gardées pour les épisodes : des maisons, et de grandes choses à regarder
     const pris = {}; for (const m of mis) pris[m.w] = (pris[m.w] || 0) + 1; maisons = [];
@@ -283,11 +291,11 @@ export function creerGrand(S) {
   // ---------------------------------------------------------------- l'histoire de la découverte
   async function intro(encore) {
     const premiere = !S.donnees.contes.includes('grand'); if (!premiere && !encore) return; if (premiere) { S.donnees.contes.push('grand'); S.garder(); }
-    await S.cinema.jouer({ titre: 'Le Grand Monde', sous: 'Le voyage de Riko', musique: 'conte', plans: [{ p: 'grand', t: "Autour de l'Arbre-Livre, il y avait autrefois un monde immense." }, { p: 'grand', i: 1, t: 'Le Grand Brumeux a soufflé, et le monde a oublié ses histoires.' }, { p: 'eleve', t: "Mais chaque dessin animé que tu regardes rend une page : un lieu, son décor et ses personnages reviennent." }, { p: 'grand', i: 2, t: `Six pays, vingt-sept maisons et ${Math.floor(P.longueur / 1000)} kilomètres de routes t'attendent. Prends ton kart !` }] });
+    await S.cinema.jouer({ titre: 'Le Grand Monde', sous: 'Le voyage de Riko', musique: 'conte', eleve: true, plans: [{ p: 'grand', v: 'contes/grand-1', t: "Autour de l'Arbre-Livre, il y avait autrefois un monde immense." }, { p: 'grand', i: 1, v: 'contes/grand-2', t: 'Le Grand Brumeux a soufflé, et le monde a oublié ses histoires.' }, { p: 'eleve', v: 'contes/grand-3', t: "Mais chaque dessin animé que tu regardes rend une page : un lieu, son décor et ses personnages reviennent." }, { p: 'grand', i: 2, v: 'contes/grand-4', t: `Six pays, vingt-sept maisons et ${Math.floor(P.longueur / 1000)} kilomètres de routes t'attendent. Prends ton kart !` }] });
     const s = suite(); if (!s) return; const film = premiere && s.m.id === 's01e01'; const r = await S.dialogue('Riko', film ? "Tout commence par le premier dessin animé : « La forêt qui oubliait ses noms ». On le regarde ensemble ?" : `La suite de l'histoire t'attend : « ${s.m.t} ». La pastille jaune de la carte te montre où.`, film ? ['Voir le dessin animé', 'Partir en kart'] : ['En route !']);
     if (film && r === 0) S.envoyer('film', { id: s.m.id }); else void S.prendreKart();
   }
-  return { maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], hameau: (i) => maisons[i], batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
+  return { maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], bord: (p, k) => P.bords.filter((b) => b.pays === p && b.sorte === k)[4], hameau: (i) => maisons[i], batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
     /** Une leçon vient d'être réussie : les maisons ouvertes se redessinent. */
     rafraichir() { for (const l of lieux) if (l.la && l.rang !== undefined) refermer(l); }, pays: () => pays, attente: () => enCours || lieux.some((l) => !l.la && l.d < l.voir), etat: () => ({ pays, morceaux: morceaux.size, troncons: troncons.size, lieux: lieux.length, ouverts: lieux.filter((l) => l.la).map((l) => l.id), episodes: toutes.length }) };
 }

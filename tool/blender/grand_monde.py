@@ -13,11 +13,11 @@ lin = lambda c: tuple(((x + .055) / 1.055) ** 2.4 if x > .04045 else x / 12.92 f
 hexa = lambda h: lin([int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)])
 
 
-def cuire(ob, force=.55, portee=2.2):
-    """L'ombre de contact, dans la couleur des coins (60 rayons par sommet)."""
+def cuire(ob, force=.55, portee=2.2, nb=60):
+    """L'ombre de contact, dans la couleur des coins (`nb` rayons par sommet)."""
     me = ob.data; bm = bmesh.new(); bm.from_mesh(me); arbre = BVHTree.FromBMesh(bm); bm.free(); random.seed(4)
     rayons = []
-    while len(rayons) < 60:
+    while len(rayons) < nb:
         v = Vector((random.uniform(-1, 1), random.uniform(-1, 1), random.uniform(-1, 1)))
         if .1 < v.length < 1: rayons.append(v.normalized())
     coul = me.color_attributes['Color']; garde = {}
