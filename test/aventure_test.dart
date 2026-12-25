@@ -19,6 +19,7 @@ import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/aventure.dart';
 import 'package:renardeau/ecrans/cantine.dart';
+import 'package:renardeau/ecrans/chaine.dart';
 import 'package:renardeau/ecrans/courses.dart';
 import 'package:renardeau/ecrans/cuisiner.dart';
 import 'package:renardeau/ecrans/kits.dart';
@@ -355,7 +356,7 @@ void main() {
     await t.runAsync(() => Gourmand.charger(p));
     await t.pumpAndSettle();
     expect(c.journal.skip(avant).where((x) => x.contains('"gourmand"')), isNotEmpty);
-    for (final (ou, id, page) in [('recettes', null, EcranRecettes), ('recette', k.recettes.first.id, EcranRecette), ('cartes', null, EcranRecettes), ('menus', null, EcranSemaine), ('journee', 1, EcranJournee), ('courses', null, EcranCourses), ('aliments', null, EcranAliments), ('aliment', k.aliments.first.id, EcranAliment), ('cuisiner', null, EcranCuisiner), ('pays', null, EcranPays), ('minijeu', 'panier-malin', EcranMiniJeu)]) {
+    for (final (ou, id, page) in [('recettes', null, EcranRecettes), ('recette', k.recettes.first.id, EcranRecette), ('cartes', null, EcranRecettes), ('menus', null, EcranSemaine), ('journee', 1, EcranJournee), ('courses', null, EcranCourses), ('aliments', null, EcranAliments), ('aliment', k.aliments.first.id, EcranAliment), ('cuisiner', null, EcranCuisiner), ('pays', null, EcranPays), ('chaine', null, EcranChaine), ('minijeu', 'panier-malin', EcranMiniJeu)]) {
       e.recevoir({'type': 'cantine', 'ou': ou, 'id': id});
       for (var i = 0; i < 8; i++) {
         await t.pump(const Duration(milliseconds: 150));

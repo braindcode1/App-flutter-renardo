@@ -18,6 +18,7 @@ import '../widgets/scene_web.dart';
 import 'activite.dart';
 import 'album.dart';
 import 'cantine.dart';
+import 'chaine.dart';
 import 'cooperation.dart';
 import 'courses.dart';
 import 'cuisiner.dart';
@@ -134,6 +135,7 @@ class EcranAventureState extends State<EcranAventure> {
           'aliment' => switch (c.alimentDe[id]) { final a? => EcranAliment(cantine: c, aliment: a, progres: p), _ => null },
           'cuisiner' => EcranCuisiner(cantine: c, progres: p),
           'pays' => EcranPays(cantine: c, progres: p),
+          'chaine' => EcranChaine(cantine: c, progres: p),
           _ => null,
         };
     if (ou == 'donnees') {
@@ -145,7 +147,7 @@ class EcranAventureState extends State<EcranAventure> {
     }
   }
 
-  static const _pagesCantine = {'recettes', 'recette', 'cartes', 'menus', 'journee', 'courses', 'aliments', 'aliment', 'cuisiner', 'pays'};
+  static const _pagesCantine = {'recettes', 'recette', 'cartes', 'menus', 'journee', 'courses', 'aliments', 'aliment', 'cuisiner', 'pays', 'chaine'};
 
   void _onglet(int i) {
     Navigator.of(context).popUntil((r) => r.isFirst);

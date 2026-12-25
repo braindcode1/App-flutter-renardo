@@ -20,6 +20,13 @@ class Film {
   final List<int> sequences;
 }
 
+/// Un lien du catalogue ne peut mener que vers le site, ou vers les fichiers publiés du projet.
+Uri? lienDuSite(Uri site, Object? x) {
+  if (x is! String || x.isEmpty) return null;
+  final u = site.resolve(x);
+  return u.scheme == 'https' && (u.host == site.host || (u.host == 'github.com' && u.path.startsWith('/braindcode1/App-flutter-renardo/releases/download/'))) ? u : null;
+}
+
 class Saison {
   const Saison(this.n, this.titre, this.element, this.resume, this.image);
   final int n;
@@ -68,12 +75,7 @@ class Histoires {
     if (site.scheme != 'https') throw const FormatException('Le site des films doit être en https');
     version = j['version'] as int;
     premierDimanche = DateTime.parse(j['premierDimanche'] as String);
-    // un lien ne peut mener que vers le site, ou vers les fichiers publiés du projet
-    Uri? lien(Object? x) {
-      if (x is! String || x.isEmpty) return null;
-      final u = site.resolve(x);
-      return u.scheme == 'https' && (u.host == site.host || (u.host == 'github.com' && u.path.startsWith('/braindcode1/App-flutter-renardo/releases/download/'))) ? u : null;
-    }
+    Uri? lien(Object? x) => lienDuSite(site, x);
 
     VideoSite? film(Object? x, String nom) {
       if (x is! Map<String, dynamic>) return null;

@@ -24,7 +24,7 @@ const GEANTS = [['geant-fraise', 1.5], ['geant-carotte', 1.3], ['geant-ananas', 
 export function pierresGourmandes(lieu, G) {
   if (!G) return []; const photo = (x) => (x ? `/cantine/r/${x}.webp` : null), aliment = (x) => (x ? `/cantine/a/${x}.webp` : null);
   if (lieu === 'recettes') return G.recettes.map((r) => ({ image: photo(r.id), mot: r.metal ? 'Refaire' : 'Cuisiner', titre: r.nom, ou: 'recette', id: r.id, metal: r.metal }));
-  if (lieu === 'menus') return [...G.repas.map((r) => ({ image: photo(r.recette) || aliment(r.aliment), mot: 'Regarder', titre: r.nom, ou: 'journee', id: r.id })), { mot: 'Regarder', titre: 'Les menus de la semaine', ou: 'menus' }];
+  if (lieu === 'menus') return [{ image: '/cantine/a/tomate-ronde.webp', mot: 'Regarder', titre: 'Miamonde, la chaîne de cuisine', ou: 'chaine' }, ...G.repas.map((r) => ({ image: photo(r.recette) || aliment(r.aliment), mot: 'Regarder', titre: r.nom, ou: 'journee', id: r.id })), { mot: 'Regarder', titre: 'Les menus de la semaine', ou: 'menus' }];
   if (lieu === 'courses') return [{ mot: 'Ouvrir', titre: G.courses.total ? `Ma liste : ${G.courses.prises} sur ${G.courses.total}` : 'Ma liste de courses', ou: 'courses' }, { mot: 'Jouer', titre: 'Le panier malin', ou: 'minijeu', id: 'panier-malin' }, { mot: 'Visiter', titre: 'Le marché des aliments', ou: 'aliments' }];
   if (lieu === 'aliments') return G.saison.map((a) => ({ image: aliment(a.id), mot: 'Rencontrer', titre: a.nom, ou: 'aliment', id: a.id }));
   return G.minijeux.map((j) => ({ mot: 'Jouer', titre: j.nom, ou: 'minijeu', id: j.id, metal: [null, 'bronze', 'argent', 'or'][j.etoiles] }));
@@ -58,8 +58,8 @@ export function creerGourmand(S) {
     const monde = S.monde, [x, z] = plan.temple, corps = await brut('chateau-gateau'); if (S.monde !== monde) return; if (corps) S.poser(corps, x, z, 0, -0.05); S.mur(x, z, 6);
     const e = S.horsFilm(S.texte('Le château-gâteau', 'la grande cuisine', '#c2459b')); e.position.set(x, plan.hauteur(x, z) + 13.4, z); monde.groupe.add(e);
     S.objet(x, z + 7.8, 2.8, ['Entrer', 'La grande cuisine'], async () => {
-      sons.clic(); const G = S.donnees.gourmand, n = G?.cuisinees || 0, r = await S.dialogue('Le château-gâteau', n ? `Tu as déjà ${n} carte${n > 1 ? 's' : ''}-recette${n > 1 ? 's' : ''} ! On fait quoi ?` : 'Bienvenue dans la grande cuisine ! On fait quoi ?', ['Cuisiner', 'Mes cartes-recettes', 'Les recettes du monde']);
-      partir([{ ou: 'cuisiner' }, { ou: 'cartes' }, { ou: 'pays' }][r] || { ou: 'cuisiner' });
+      sons.clic(); const G = S.donnees.gourmand, n = G?.cuisinees || 0, r = await S.dialogue('Le château-gâteau', n ? `Tu as déjà ${n} carte${n > 1 ? 's' : ''}-recette${n > 1 ? 's' : ''} ! On fait quoi ?` : 'Bienvenue dans la grande cuisine ! On fait quoi ?', ['Cuisiner', 'Voir la chaîne de cuisine', 'Mes cartes-recettes', 'Les recettes du monde']);
+      partir([{ ou: 'cuisiner' }, { ou: 'chaine' }, { ou: 'cartes' }, { ou: 'pays' }][r] || { ou: 'cuisiner' });
     }, { icone: 'etoile', type: 'temple' });
   }
 

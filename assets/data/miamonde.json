@@ -1,0 +1,441 @@
+{
+ "version": 202612251914,
+ "site": "https://renardeau-aventure-apprend.lovable.app",
+ "nom": "Miamonde",
+ "premierDimanche": "2027-01-03",
+ "saisons": [
+  {
+   "n": 1,
+   "titre": "Le potager sans couleurs",
+   "sujet": "Noé découvre les aliments un par un."
+  },
+  {
+   "n": 2,
+   "titre": "Le marché des quatre saisons",
+   "sujet": "Ce qui pousse, et quand."
+  },
+  {
+   "n": 3,
+   "titre": "Les petits cuisiniers",
+   "sujet": "Les gestes, les ustensiles, la sécurité."
+  },
+  {
+   "n": 4,
+   "titre": "La cuisine du monde",
+   "sujet": "Un pays, un plat, une porte."
+  },
+  {
+   "n": 5,
+   "titre": "Le laboratoire des saveurs",
+   "sujet": "Ce qui fond, gonfle, dore et fermente."
+  },
+  {
+   "n": 6,
+   "titre": "La ferme et la mer",
+   "sujet": "D'où viennent le lait, les œufs, le poisson, le blé."
+  },
+  {
+   "n": 7,
+   "titre": "Le matin, midi et soir",
+   "sujet": "Les repas de la journée et la faim qui parle."
+  },
+  {
+   "n": 8,
+   "titre": "La grande liste de courses",
+   "sujet": "Choisir, compter, comparer, porter."
+  },
+  {
+   "n": 9,
+   "titre": "Rien ne se perd",
+   "sujet": "Les restes, les bocaux, le compost."
+  },
+  {
+   "n": 10,
+   "titre": "Les repas de fête",
+   "sujet": "Se réunir, inviter, faire de la place."
+  },
+  {
+   "n": 11,
+   "titre": "Le corps à table",
+   "sujet": "Les os, les dents, le sommeil, l'énergie."
+  },
+  {
+   "n": 12,
+   "titre": "La Grande Table",
+   "sujet": "Trois cent soixante chaises, et une dernière cuillère."
+  }
+ ],
+ "episodes": [
+  {
+   "id": "m01e01",
+   "titre": "La tomate qui n'avait plus de goût",
+   "hote": "Tomatina",
+   "aliment": "tomate-ronde",
+   "recette": "monde-espagne-21",
+   "plat": "Tartine à la tomate et à l'huile d'olive",
+   "liste": [
+    "Pain",
+    "Tomates mûres",
+    "Huile d'olive",
+    "Sel"
+   ],
+   "cours": 391,
+   "probleme": "Fadasse range le goût des tomates. Tout devient gris.",
+   "decouverte": "On goûte avec ses cinq sens.",
+   "film": {
+    "chemin": "/__l5e/assets-v1/b866de28-95f7-429c-bf9f-19e39974a30b/serie-m01e01.mp4",
+    "taille": 33124098,
+    "sha256": "8b54781ef76ea3afb7aa43959d767ee2a8c39cb0de94e56ea1ef0430ed1359d8",
+    "duree": 216
+   }
+  },
+  {
+   "id": "m01e02",
+   "titre": "La carotte qui cherchait sa lumière",
+   "hote": "Carotin",
+   "aliment": "carotte",
+   "recette": "theme-gouters-enfants-49",
+   "plat": "Compote de carotte et d'orange douce",
+   "liste": [],
+   "cours": 732,
+   "probleme": "La carotte refuse de sortir de terre : il fait noir, et elle s'y plaît.",
+   "decouverte": "Une racine se mange. Une feuille et une fleur aussi !"
+  },
+  {
+   "id": "m01e03",
+   "titre": "Le citron qui faisait rire les visages",
+   "hote": "Citronella",
+   "aliment": "citron",
+   "recette": "theme-gouters-enfants-46",
+   "plat": "Compote de mangue et d'ananas",
+   "liste": [],
+   "cours": 391,
+   "probleme": "Plus personne ne fait la grimace. C'est très inquiétant.",
+   "decouverte": "Acide, sucré, salé, amer : la langue reconnaît les saveurs."
+  },
+  {
+   "id": "m01e04",
+   "titre": "Les fraises qui n'attendaient pas",
+   "hote": "Fraisie",
+   "aliment": "fraise",
+   "recette": "theme-gouters-enfants-74",
+   "plat": "Litchis et fraises en brochettes",
+   "liste": [],
+   "cours": 388,
+   "probleme": "Noé veut des fraises en plein hiver. Fraisie dort encore.",
+   "decouverte": "Chaque fruit a sa saison."
+  },
+  {
+   "id": "m01e05",
+   "titre": "La pomme qui ne roulait pas droit",
+   "hote": "Pommeline",
+   "aliment": "pomme",
+   "recette": "theme-air-fryer-249",
+   "plat": "Chips de pomme à la cannelle",
+   "liste": [],
+   "cours": 747,
+   "probleme": "Des pommes un peu cabossées pleurent au fond du panier.",
+   "decouverte": "Une pomme cabossée est bonne quand même : on jette moins."
+  },
+  {
+   "id": "m01e06",
+   "titre": "Le petit pois qui comptait ses frères",
+   "hote": "Pisette",
+   "aliment": "petits-pois",
+   "recette": "theme-bar-pates-51",
+   "plat": "Petits pois étuvés à la menthe fraîche",
+   "liste": [],
+   "cours": 467,
+   "probleme": "Il manque un petit pois dans la cosse. On recompte. Il en manque toujours un.",
+   "decouverte": "Pour cuisiner pour plus de monde, on cherche la part d'une personne."
+  },
+  {
+   "id": "m01e07",
+   "titre": "Le brocoli qui se prenait pour une forêt",
+   "hote": "Broco",
+   "aliment": "brocoli",
+   "recette": "theme-bar-pates-45",
+   "plat": "Brocolis poêlés à l'ail et au piment doux",
+   "liste": [],
+   "cours": 732,
+   "probleme": "Broco a planté une pancarte : défense de manger la forêt.",
+   "decouverte": "On mange aussi les fleurs : le brocoli en est un bouquet."
+  },
+  {
+   "id": "m01e08",
+   "titre": "La poire qui était mûre à minuit",
+   "hote": "Poirella",
+   "aliment": "poire",
+   "recette": "tendance-terroir-35",
+   "plat": "Poire belle-dijonnaise",
+   "liste": [],
+   "cours": 394,
+   "probleme": "Trop dure le lundi, trop molle le mercredi. Il faut l'attraper mardi.",
+   "decouverte": "Le four, c'est avec un adulte. Et un fruit mûrit."
+  },
+  {
+   "id": "m01e09",
+   "titre": "Le champignon qui écoutait la pluie",
+   "hote": "Champi",
+   "aliment": "champignon",
+   "recette": "theme-brunch-classique-02",
+   "plat": "Omelette aux champignons et au gruyère",
+   "liste": [],
+   "cours": 394,
+   "probleme": "Noé veut cueillir un champignon tout seul. Champi se met en travers.",
+   "decouverte": "On ne mange jamais un champignon cueilli sans un adulte qui le connaît vraiment."
+  },
+  {
+   "id": "m01e10",
+   "titre": "L'orange qui avait douze enfants",
+   "hote": "Orangine",
+   "aliment": "orange",
+   "recette": "theme-bar-salades-87",
+   "plat": "Vinaigrette à l'orange et à la moutarde douce",
+   "liste": [],
+   "cours": 467,
+   "probleme": "Douze quartiers, cinq amis. Orangine ne veut fâcher personne.",
+   "decouverte": "Partager, c'est faire des parts justes."
+  },
+  {
+   "id": "m01e11",
+   "titre": "L'aubergine qui n'osait pas chanter",
+   "hote": "Aubergina",
+   "aliment": "aubergine",
+   "recette": "theme-bar-pates-49",
+   "plat": "Dés d'aubergine rôtis au romarin",
+   "liste": [],
+   "cours": 728,
+   "probleme": "Aubergina se trouve trop violette pour monter sur scène.",
+   "decouverte": "On a le droit de ne pas aimer. On goûte d'abord un petit morceau."
+  },
+  {
+   "id": "m01e12",
+   "titre": "La citrouille qui avait peur du noir",
+   "hote": "Potiron",
+   "aliment": "citrouille",
+   "recette": "tendance-tiktok-206",
+   "plat": "Pain à la citrouille en 2 ingrédients",
+   "liste": [],
+   "cours": 388,
+   "probleme": "Le Chef Potiron a perdu sa lanterne. Il refuse de l'avouer.",
+   "decouverte": "En automne, on récolte les pommes et le potiron."
+  },
+  {
+   "id": "m01e13",
+   "titre": "La myrtille qui tachait les secrets",
+   "hote": "Myrtillou",
+   "aliment": "myrtille",
+   "recette": "theme-gouters-enfants-50",
+   "plat": "Compote de myrtille et de banane",
+   "liste": [],
+   "cours": 390,
+   "probleme": "Quelqu'un a mangé la compote. Tout le monde a la langue bleue.",
+   "decouverte": "Avant et après, on se lave les mains."
+  },
+  {
+   "id": "m01e14",
+   "titre": "La banane qui voulait être un téléphone",
+   "hote": "Bananette",
+   "aliment": "banane",
+   "recette": "theme-vegetalien-43",
+   "plat": "Glace de banane congelée au cacao",
+   "liste": [],
+   "cours": 747,
+   "probleme": "Bananette ne répond plus : elle est toute tachetée.",
+   "decouverte": "Une banane très mûre se congèle. On ne jette pas."
+  },
+  {
+   "id": "m01e15",
+   "titre": "Le concombre qui gardait l'eau",
+   "hote": "Concombrine",
+   "aliment": "concombre",
+   "recette": "monde-pologne-07",
+   "plat": "Salade de concombre à la crème",
+   "liste": [],
+   "cours": 210,
+   "probleme": "La source de Miamonde est à sec. Concombrine sait pourquoi.",
+   "decouverte": "L'eau est la seule boisson indispensable."
+  },
+  {
+   "id": "m01e16",
+   "titre": "Le maïs qui racontait le Mexique",
+   "hote": "Cornelio",
+   "aliment": "mais-doux",
+   "recette": "theme-bar-salades-47",
+   "plat": "Maïs doux poêlé à la lime et au paprika",
+   "liste": [],
+   "cours": 645,
+   "probleme": "Cornelio a perdu son accent. Il parle comme une boîte de conserve.",
+   "decouverte": "On cuisine d'abord ce qui pousse près de chez soi."
+  },
+  {
+   "id": "m01e17",
+   "titre": "La betterave qui peignait la nuit",
+   "hote": "Betteravine",
+   "aliment": "betterave-rouge",
+   "recette": "theme-gouters-enfants-38",
+   "plat": "Muffins roses à la betterave et à la framboise",
+   "liste": [],
+   "cours": 233,
+   "probleme": "Un tableau tout rose au musée. L'artiste a les mains très rouges.",
+   "decouverte": "Quand le gâteau cuit, c'est une transformation : on ne revient pas en arrière."
+  },
+  {
+   "id": "m01e18",
+   "titre": "Les épinards qui ne soulevaient rien",
+   "hote": "Épinardo",
+   "aliment": "epinard",
+   "recette": "theme-gouters-enfants-59",
+   "plat": "Crêpes vertes aux épinards et à la banane",
+   "liste": [],
+   "cours": 734,
+   "probleme": "Épinardo promet des muscles en une bouchée. Rien ne se passe.",
+   "decouverte": "Aucun aliment n'est magique : on varie, c'est tout."
+  },
+  {
+   "id": "m01e19",
+   "titre": "Le kiwi qui portait un manteau",
+   "hote": "Kevin Kiwi",
+   "aliment": "kiwi",
+   "recette": "theme-gouters-enfants-63",
+   "plat": "Brochettes de kiwi et de fraise pour les 6-10 ans",
+   "liste": [],
+   "cours": 391,
+   "probleme": "Personne n'invite le kiwi : il a l'air d'un caillou qui a froid.",
+   "decouverte": "Regarder, toucher, sentir : on ne juge pas sur la peau."
+  },
+  {
+   "id": "m01e20",
+   "titre": "La courgette qui courait trop vite",
+   "hote": "Zara",
+   "aliment": "courgette",
+   "recette": "theme-bar-pates-47",
+   "plat": "Rubans de courgette poêlés au citron",
+   "liste": [],
+   "cours": 392,
+   "probleme": "Zara saute toujours des étapes. Son gratin est encore dans le frigo.",
+   "decouverte": "Avant de cuisiner, on lit toute la recette."
+  },
+  {
+   "id": "m01e21",
+   "titre": "L'avocat qui défendait tout le monde",
+   "hote": "Aguacata",
+   "aliment": "avocat",
+   "recette": "monde-mexique-01",
+   "plat": "Guacamole",
+   "liste": [],
+   "cours": 292,
+   "probleme": "Un procès : qui a oublié le citron ? L'avocat devient tout brun.",
+   "decouverte": "Une recette est un algorithme : l'ordre compte."
+  },
+  {
+   "id": "m01e22",
+   "titre": "Les lentilles de l'école en grève",
+   "hote": "Leontine",
+   "aliment": "lentille-verte",
+   "recette": "monde-jordanie-05",
+   "plat": "Mujaddara",
+   "liste": [],
+   "cours": 734,
+   "probleme": "Trois cents lentilles tiennent une pancarte minuscule. Il faut se baisser pour la lire.",
+   "decouverte": "Les légumes secs, on y pense deux fois par semaine."
+  },
+  {
+   "id": "m01e23",
+   "titre": "Le pois chiche qui roulait vers la mer",
+   "hote": "Chicho",
+   "aliment": "pois-chiche",
+   "recette": "theme-bar-salades-22",
+   "plat": "Pois chiches tièdes à la coriandre et au citron vert",
+   "liste": [],
+   "cours": 396,
+   "probleme": "Chicho veut voir d'où viennent ses recettes. Il roule, on le suit.",
+   "decouverte": "Un même aliment voyage de table en table."
+  },
+  {
+   "id": "m01e24",
+   "titre": "La brioche qui respirait",
+   "hote": "Petit Grain",
+   "aliment": "farine-de-ble",
+   "recette": "monde-suede-09",
+   "plat": "Brioche à la cannelle",
+   "liste": [],
+   "cours": 510,
+   "probleme": "La pâte est plate. Elle boude, dit Petit Grain.",
+   "decouverte": "Les levures font gonfler la pâte."
+  },
+  {
+   "id": "m01e25",
+   "titre": "Le yaourt et les minuscules cuisiniers",
+   "hote": "Violette",
+   "aliment": "yaourt",
+   "recette": "monde-grece-29",
+   "plat": "Yaourt grec au miel et aux noix",
+   "liste": [],
+   "cours": 510,
+   "probleme": "Au microscope, quelqu'un cuisine. Il est vraiment très petit.",
+   "decouverte": "Des bactéries changent le lait en yaourt."
+  },
+  {
+   "id": "m01e26",
+   "titre": "Le poireau qui sortait par tous les temps",
+   "hote": "Poireau",
+   "aliment": "poireau",
+   "recette": "theme-bar-pates-55",
+   "plat": "Fondue de poireaux au beurre pour pâtes",
+   "liste": [],
+   "cours": 388,
+   "probleme": "La neige tombe, le potager dort. Une botte verte dépasse.",
+   "decouverte": "Le poireau est un légume d'hiver."
+  },
+  {
+   "id": "m01e27",
+   "titre": "La cacahuète qu'on ne partageait pas",
+   "hote": "Cacahuète",
+   "aliment": "cacahuete",
+   "recette": "theme-gouters-enfants-65",
+   "plat": "Bâtonnets de mangue à la coco râpée",
+   "liste": [],
+   "cours": 746,
+   "probleme": "Un ami ne peut pas goûter le gâteau. Ce n'est pas un caprice.",
+   "decouverte": "Une allergie, c'est sérieux : on n'échange pas son goûter."
+  },
+  {
+   "id": "m01e28",
+   "titre": "Le chocolat qui venait de loin",
+   "hote": "Cacao",
+   "aliment": "chocolat-noir",
+   "recette": "tendance-tiktok-150",
+   "plat": "Chocolat maison en 5 ingrédients",
+   "liste": [],
+   "cours": 386,
+   "probleme": "Une tablette raconte son voyage. Elle n'a jamais vu la mer, elle dormait.",
+   "decouverte": "Entre le champ et la boutique, il y a des gens et des prix."
+  },
+  {
+   "id": "m01e29",
+   "titre": "Le repas de tout le monde",
+   "hote": "Menta",
+   "aliment": "menthe",
+   "recette": "theme-bar-salades-28",
+   "plat": "Petits pois et fèves écossées à la menthe",
+   "liste": [],
+   "cours": 396,
+   "probleme": "Vingt-huit goûts, vingt-huit idées, une seule casserole.",
+   "decouverte": "Goûter un plat d'ailleurs, c'est découvrir une autre culture."
+  },
+  {
+   "id": "m01e30",
+   "titre": "La chaise du nuage",
+   "hote": "Fadasse",
+   "aliment": "yaourt",
+   "recette": "theme-gouters-enfants-75",
+   "plat": "Physalis et myrtilles au fromage blanc",
+   "liste": [],
+   "cours": 210,
+   "probleme": "Fadasse vole le grand repas. Il ne sait pas quoi en faire : il n'a pas de cuillère.",
+   "decouverte": "Personne ne mange bien tout seul."
+  }
+ ]
+}
