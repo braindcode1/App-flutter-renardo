@@ -162,7 +162,7 @@ def generate(a):
     sl=phrases(a)
     if len(sl)>=2:
         sl=sl[:2 if age<=7 else 3]; ordered=[s[1] for s in sl]; choices,solution=shuffled(ordered,n); kind='relier' if n%3==0 else 'assembler'
-        return kind,('Les indices : ' if kind=='relier' else 'Les mots manquants : ')+title,('Relie chaque indice du cours au terme qui complète précisément la phrase.' if kind=='relier' else 'Place les mots dans les phrases du professeur.'),choices,solution,'Relis ce passage du cours : '+sl[0][3], '\n'.join(s[3] for s in sl),[s[2] for s in sl],practical,'notions'
+        return kind,('Les indices : ' if kind=='relier' else 'Les mots manquants : ')+title,('Relie chaque indice du cours au terme qui complète précisément la phrase.' if kind=='relier' else 'Place les mots dans les phrases du professeur.'),choices,solution,'Lis les mots autour du blanc, puis élimine les choix qui ne conviennent pas.', '\n'.join(s[3] for s in sl),[s[2] for s in sl],practical,'notions'
     # Cas rares : reconstituer le plan des activités explicites du cours (pas le quiz).
     if len(ss)>=2 and len(set(ss))>=2:
         ordered=ss[:min(3,len(ss))];choices,solution=shuffled(ordered,n)
