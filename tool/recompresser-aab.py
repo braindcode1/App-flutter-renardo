@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Ré-emballe un AAB NON signé sans perte, en Deflate standard (libdeflate).
+"""Ré-emballe un AAB sans perte, en Deflate standard (libdeflate).
 Ne touche ni aux fichiers ni à leur méthode ZIP (STORED/DEFLATED) ni à BundleConfig.pb.
-Le bundle signé est reconstruit par alleger-aab.sh, puis vérifié par jarsigner.
+Le mode signé explicite conserve les entrées de signature et vérifie le JAR avant remplacement.
 """
 import argparse
 import copy
@@ -9,6 +9,8 @@ import ctypes as C
 import ctypes.util
 import hashlib
 import os
+import shutil
+import subprocess
 from pathlib import Path
 import tempfile
 import zipfile
@@ -69,7 +71,19 @@ def manifest(archive):
              hashlib.sha256(archive.read(e)).digest()) for e in archive.infolist()]
 
 
-def recompresser(path, seuil=495_000_000):
+def commande_jarsigner():
+    outil = shutil.which('jarsigner')
+    return [outil] if outil else ['java', '-m', 'jdk.jartool/sun.security.tools.jarsigner.Main']
+
+
+def verifier_signature(path):
+    resultat = subprocess.run(commande_jarsigner() + ['-verify', str(path)],
+                              capture_output=True, text=True, env={**os.environ, 'LANG': 'C', 'LC_ALL': 'C'})
+    if resultat.returncode or 'jar verified.' not in resultat.stdout or 'unsigned entries' in resultat.stdout:
+        raise RuntimeError('La vérification JAR a échoué : archive originale conservée.')
+
+
+def recompresser(path, seuil=495_000_000, signe=False):
     path = Path(path)
     avant = path.stat().st_size
     if avant < seuil:
@@ -88,15 +102,23 @@ def recompresser(path, seuil=495_000_000):
     try:
         zipfile._get_compressor = encodeur
         with zipfile.ZipFile(path, 'r') as src, zipfile.ZipFile(candidat, 'w', allowZip64=True) as dst:
-            if any(e.filename.upper().startswith('META-INF/') and e.filename.upper().endswith(('.RSA','.SF','.DSA','.EC')) for e in src.infolist()):
-                raise ValueError('Retirer les signatures avant de recomprimer.')
+            signatures = any(e.filename.upper().startswith('META-INF/') and e.filename.upper().endswith(('.RSA','.SF','.DSA','.EC')) for e in src.infolist())
+            if signatures and not signe:
+                raise ValueError('Retirer les signatures ou utiliser le mode signé vérifié.')
+            if signe and not signatures:
+                raise ValueError('Le mode signé exige une signature JAR.')
             dst.comment = src.comment
             for e in src.infolist():
                 if e.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED):
                     raise ValueError(f'Méthode ZIP inattendue : {e.filename}')
                 # Les images et médias déjà comprimés ne méritent pas un encodage lourd.
                 dense = e.compress_type == zipfile.ZIP_DEFLATED and e.file_size >= 65536 and e.compress_size < e.file_size * .97
-                dst.writestr(copy.copy(e), src.read(e), compress_type=e.compress_type, compresslevel=12 if dense else 9)
+                copie = copy.copy(e)
+                dst.writestr(copie, src.read(e), compress_type=e.compress_type, compresslevel=12 if dense else 9)
+                # zipfile ajoute des droits par défaut quand external_attr vaut zéro.
+                # Les entrées META-INF écrites par jarsigner ont légitimement zéro.
+                # Restaurer la valeur avant l'écriture du répertoire central.
+                copie.external_attr = e.external_attr
         zipfile._get_compressor = original
         apres = candidat.stat().st_size
         if apres >= avant:
@@ -106,6 +128,8 @@ def recompresser(path, seuil=495_000_000):
         with zipfile.ZipFile(path, 'r') as src, zipfile.ZipFile(candidat, 'r') as dst:
             if manifest(src) != manifest(dst) or src.comment != dst.comment:
                 raise RuntimeError('Le contenu du bundle a changé : archive originale conservée.')
+        if signe:
+            verifier_signature(candidat)
         os.chmod(candidat, path.stat().st_mode & 0o777)
         os.replace(candidat, path)
         print(f'AAB recomprimé sans perte : {avant:,} → {apres:,} octets ({avant-apres:,} économisés). SHA-256 de chaque entrée vérifiés.')
@@ -119,5 +143,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('bundle', type=Path)
     parser.add_argument('--seuil', type=int, default=495_000_000)
+    parser.add_argument('--signe', action='store_true', help='Conserve et vérifie la signature JAR.')
     args = parser.parse_args()
-    recompresser(args.bundle, args.seuil)
+    recompresser(args.bundle, args.seuil, args.signe)
