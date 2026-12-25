@@ -1,0 +1,40 @@
+{
+ "titre": "La bouteille qui n'était pas vide",
+ "lecon": 219,
+ "Narrateur": {
+  "n1": "Au laboratoire, il y avait une bouteille. Sur son étiquette, un seul mot : rien.",
+  "n2": "Le Boudeur avait un invité. C'était la première fois. Il voulait lui offrir du jus de framboise.",
+  "n3": "On plongea un verre dans l'eau, la tête en bas, avec un mouchoir au fond.",
+  "n4": { "texte": "On ne voit pas l'air, mais on peut le sentir. Il prend de la place et il gonfle les ballons.", "voix": "cours-219", "phrases": [2, 3] },
+  "n5": "On changea l'étiquette. Et la bouteille se tint très droite, toute la nuit.",
+  "annonce": "Dimanche prochain, au bal, plus personne ne sait en quoi il est fait !"
+ },
+ "Bouteille": {
+  "b1": "Ne me regardez pas. Je suis vide. C'est écrit.",
+  "b2": "Hic ! Pardon. Il y a quelqu'un, dedans.",
+  "b3": "De l'air ? Moi ? Alors… je suis pleine depuis toujours ?"
+ },
+ "Le Boudeur": {
+  "g1": "Grrr ! Pourquoi tu recraches mon jus ?",
+  "g2": "Sors de là, l'air ! C'est mon invité qui a soif !",
+  "g3": "Elle a fait un rot. Elle est comme moi."
+ },
+ "Noé": {
+  "o1": "L'entonnoir est bouché ? Non… Il n'y a personne !",
+  "o2": "Le mouchoir est sec ! L'eau n'est pas entrée !"
+ },
+ "Citronella": {
+  "c1": "Il y a quelqu'un d'invisible : de l'air ! Il prend toute la place.",
+  "c2": "Soulevez un peu l'entonnoir. L'air sort, et le jus entre !"
+ },
+ "Lina": {
+  "l1": { "texte": "Ah, j'ai compris !", "voix": "avatar-fille-compris" },
+  "l2": "Et ton invité, le Boudeur, c'est qui ?"
+ },
+ "Perle": {
+  "p1": "C'est moi ! Je suis en avance de trois nuages."
+ },
+ "Solène": {
+  "s1": "Rien n'est jamais tout à fait vide."
+ }
+}
