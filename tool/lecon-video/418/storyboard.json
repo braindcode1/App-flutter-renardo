@@ -1,0 +1,230 @@
+{
+ "num": 418,
+ "titre": "Le futur et l'imparfait",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 418",
+   "texte": "Bonjour ! Quand j'étais petit, je rampais. Quand je serai grand, je volerai… en avion ! C'est parti !",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le futur et l'imparfait"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Avant : l'imparfait",
+   "texte": "Avant, je jouais, tu jouais, il jouait. C'est l'imparfait, pour raconter avant.",
+   "image": "lecon-418-moulin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouais",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "jouais",
+     "y": 0.78,
+     "liste": [
+      [
+       "je jouais",
+       "jouais"
+      ],
+      [
+       "tu jouais",
+       "jouais@2"
+      ],
+      [
+       "il jouait",
+       "jouait"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Plus tard : le futur",
+   "texte": "Plus tard, je jouerai, tu joueras, il jouera. C'est le futur, pour dire ce qui se passera.",
+   "image": "lecon-418-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouerai",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "jouerai",
+     "y": 0.78,
+     "liste": [
+      [
+       "je jouerai",
+       "jouerai"
+      ],
+      [
+       "tu joueras",
+       "joueras"
+      ],
+      [
+       "il jouera",
+       "jouera@3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fin du verbe",
+   "texte": "La fin du verbe dit le moment. Au futur, avec les verbes en e, r, on garde tout l'infinitif, jouer, et on ajoute la fin.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouer",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouer",
+     "texte": "jouer + ai = jouerai",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Être et avoir",
+   "texte": "Être et avoir sont à part. Avant : j'étais, j'avais. Plus tard : je serai, j'aurai.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "j'etais",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "j'etais",
+     "y": 0.78,
+     "liste": [
+      [
+       "j'étais, j'avais",
+       "j'etais"
+      ],
+      [
+       "je serai, j'aurai",
+       "serai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les mots qui aident",
+   "texte": "[curious] Des mots t'aident à choisir : autrefois, pour l'imparfait. Demain, pour le futur.",
+   "image": "lecon-418-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autrefois",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "autrefois",
+     "y": 0.78,
+     "liste": [
+      [
+       "autrefois",
+       "autrefois"
+      ],
+      [
+       "demain",
+       "demain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : pour avant, l'imparfait. Pour plus tard, le futur. Et des petits mots m'aident à choisir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-418-moulin",
+       "texte": "Avant",
+       "detail": "l'imparfait",
+       "au": "l'imparfait"
+      },
+      {
+       "image": "lecon-418-ville",
+       "texte": "Plus tard",
+       "detail": "le futur",
+       "au": "futur"
+      },
+      {
+       "image": "lecon-418-calendrier",
+       "texte": "Des mots",
+       "detail": "autrefois, demain",
+       "au": "mots"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

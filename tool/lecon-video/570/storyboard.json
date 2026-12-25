@@ -1,0 +1,219 @@
+{
+ "num": 570,
+ "titre": "Raconter avec des images",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 570",
+   "texte": "Bonjour ! Trois cases, un crayon, et voilà : mon histoire tient dans ma poche ! C'est parti !",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Raconter avec des images"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La case",
+   "texte": "Dans une bande dessinée, chaque image est une case. On la lit de gauche à droite, puis de haut en bas.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "case",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "case",
+     "texte": "Chaque image est une case",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Trois cases",
+   "texte": "Une case pour avant, une pour pendant, une pour après. Un chat regarde une pelote. Il saute ! Et le voilà tout emmêlé.",
+   "image": "lecon-570-pelote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avant",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "avant",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. avant",
+       "avant"
+      ],
+      [
+       "2. pendant",
+       "pendant"
+      ],
+      [
+       "3. après",
+       "après"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Entre les images",
+   "texte": "Entre les images, c'est toi, lecteur, qui imagines la suite. Ce moment qui manque s'appelle une ellipse.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ellipse",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ellipse",
+     "texte": "Une ellipse",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le même personnage",
+   "texte": "Pour qu'on comprenne, garde le même personnage : même forme, mêmes couleurs.",
+   "image": "lecon-570-emmele",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "forme",
+     "y": 0.78,
+     "liste": [
+      [
+       "même forme",
+       "forme"
+      ],
+      [
+       "mêmes couleurs",
+       "couleurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La taille du plan",
+   "texte": "[curious] Un plan large montre le lieu. Un gros plan montre une émotion. Et tu peux ajouter une bulle, ou un grand plouf !",
+   "image": "lecon-570-gros",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lieu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lieu",
+     "y": 0.78,
+     "liste": [
+      [
+       "plan large : le lieu",
+       "lieu"
+      ],
+      [
+       "gros plan : l'émotion",
+       "émotion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : trois cases, un personnage qui reste le même, et des plans qui changent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-570-pelote",
+       "texte": "3 cases",
+       "detail": "avant, pendant, après",
+       "au": "cases"
+      },
+      {
+       "image": "lecon-570-emmele",
+       "texte": "Un personnage",
+       "detail": "toujours le même",
+       "au": "personnage"
+      },
+      {
+       "image": "lecon-570-gros",
+       "texte": "Des plans",
+       "detail": "large ou gros",
+       "au": "plans"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

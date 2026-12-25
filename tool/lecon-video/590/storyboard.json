@@ -1,0 +1,246 @@
+{
+ "num": 590,
+ "titre": "Prendre des notes",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 590",
+   "texte": "Bonjour ! Écrire moins, retenir plus : le carnet secret des bons élèves ! C'est parti !",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Prendre des notes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "J'écoute et je choisis",
+   "texte": "J'écoute, je choisis, puis j'écris les mots importants. Prendre des notes, ce n'est pas tout recopier.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "J'écoute",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "J'écoute",
+     "y": 0.78,
+     "liste": [
+      [
+       "j'écoute",
+       "J'écoute"
+      ],
+      [
+       "je choisis",
+       "choisis"
+      ],
+      [
+       "j'écris",
+       "j'écris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un exemple",
+   "texte": "Le professeur dit : les volcans se forment là où du magma remonte vers la surface. Je note : volcan, égale, magma remonte.",
+   "image": "lecon-590-volcan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magma",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "magma",
+     "texte": "volcan = magma remonte",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Des signes",
+   "texte": "Une flèche, pour une conséquence. Égale, pour c'est. Plus, pour et.",
+   "image": "lecon-590-signes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conséquence",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "conséquence",
+     "y": 0.78,
+     "liste": [
+      [
+       "→ conséquence",
+       "conséquence"
+      ],
+      [
+       "= c'est",
+       "égale"
+      ],
+      [
+       "+ et",
+       "plus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des abréviations",
+   "texte": "J'écris aussi en plus court les mots comme exemple ou beaucoup.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "exemple",
+     "y": 0.78,
+     "liste": [
+      [
+       "ex. = exemple",
+       "exemple"
+      ],
+      [
+       "bcp = beaucoup",
+       "beaucoup"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Une idée par ligne",
+   "texte": "Une idée par ligne. Et je laisse une marge, pour ajouter une question.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ligne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "1 idée = 1 ligne",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le soir",
+   "texte": "Le soir, je relis mes notes. Je les complète, car je me souviens encore !",
+   "image": "lecon-590-soir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relis",
+     "texte": "Je relis",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je choisis les mots-clés, j'utilise des signes, et le soir, je relis. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-590.webp",
+       "texte": "Je choisis",
+       "detail": "les mots-clés",
+       "au": "choisis"
+      },
+      {
+       "image": "lecon-590-signes",
+       "texte": "Des signes",
+       "detail": "→ = +",
+       "au": "signes"
+      },
+      {
+       "image": "lecon-590-soir",
+       "texte": "Le soir",
+       "detail": "je relis",
+       "au": "soir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

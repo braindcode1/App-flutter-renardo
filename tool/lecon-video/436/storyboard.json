@@ -1,0 +1,242 @@
+{
+ "num": 436,
+ "titre": "Les temps du récit",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 436",
+   "texte": "Bonjour ! Un décor peint derrière, un héros qui court devant : deux temps, un récit ! C'est parti !",
+   "image": "assets/images/francais/cours-436.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les temps du récit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'imparfait",
+   "texte": "La forêt dormait, le vent soufflait : l'imparfait peint le décor. Il dit ce qui dure ou se répète.",
+   "image": "lecon-436-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dormait",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "dormait",
+     "y": 0.78,
+     "liste": [
+      [
+       "dormait",
+       "dormait"
+      ],
+      [
+       "soufflait",
+       "soufflait"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le passé simple",
+   "texte": "Soudain, une branche craqua : le passé simple lance l'action. Tom courut et ferma la porte : les actions se suivent.",
+   "image": "lecon-436-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "craqua",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "craqua",
+     "texte": "craqua",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "simple",
+     "texte": "Passé simple : l'action",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les mots qui aident",
+   "texte": "[curious] Des mots t'aident. Chaque jour va souvent avec l'imparfait. Mais soudain et tout à coup vont avec le passé simple.",
+   "image": "lecon-436-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jour",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "jour",
+     "y": 0.78,
+     "liste": [
+      [
+       "chaque jour",
+       "jour"
+      ],
+      [
+       "soudain",
+       "soudain"
+      ],
+      [
+       "tout à coup",
+       "coup"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir",
+   "texte": "Pour les verbes en e, r, retiens surtout : il ferma, ils fermèrent.",
+   "image": "assets/images/francais/cours-436.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ferma",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ferma",
+     "y": 0.78,
+     "liste": [
+      [
+       "il ferma",
+       "ferma"
+      ],
+      [
+       "ils fermèrent",
+       "fermèrent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "À apprendre",
+   "texte": "D'autres sont à apprendre : il fit, il dit, il prit, il vit, il vint. À l'oral, on préfère le passé composé.",
+   "image": "assets/images/francais/cours-436.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fit",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fit",
+     "y": 0.78,
+     "liste": [
+      [
+       "il fit",
+       "fit"
+      ],
+      [
+       "il dit",
+       "dit"
+      ],
+      [
+       "il prit",
+       "prit"
+      ],
+      [
+       "il vit",
+       "vit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : l'imparfait pour le décor, le passé simple pour l'action, et des petits mots pour m'aider. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-436-foret",
+       "texte": "L'imparfait",
+       "detail": "le décor",
+       "au": "décor"
+      },
+      {
+       "image": "lecon-436-porte",
+       "texte": "Passé simple",
+       "detail": "l'action",
+       "au": "l'action"
+      },
+      {
+       "image": "assets/images/francais/cours-436.webp",
+       "texte": "Des mots",
+       "detail": "soudain, chaque jour",
+       "au": "mots"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

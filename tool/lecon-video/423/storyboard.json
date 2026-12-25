@@ -1,0 +1,202 @@
+{
+ "num": 423,
+ "titre": "Le complément d'objet",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 423",
+   "texte": "Bonjour ! Le verbe lance sa flèche… Qui ou quoi va-t-elle toucher ? C'est parti !",
+   "image": "assets/images/francais/cours-423.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le complément d'objet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Quoi ?",
+   "texte": "Lina regarde quoi ? Un film : c'est le complément d'objet. C'est lui que touche la flèche du verbe !",
+   "image": "lecon-423-film",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quoi",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quoi",
+     "texte": "Lina regarde quoi ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "film",
+     "texte": "un film",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je remplace",
+   "texte": "Je peux dire aussi : Lina le regarde. Si je peux mettre le, la ou les devant le verbe, j'ai trouvé !",
+   "image": "lecon-423-film",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "regarde",
+     "texte": "Lina le regarde.",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Qui ?",
+   "texte": "[curious] Et dans Lina écoute sa grand-mère ? Lina écoute qui ? Sa grand-mère. C'est encore le complément d'objet.",
+   "image": "lecon-423-mamie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "qui",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "qui",
+     "texte": "Lina écoute qui ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À qui ?",
+   "texte": "Parfois, il y a un petit mot, comme à ou de. Lina parle à son frère. Je demande : à qui ?",
+   "image": "lecon-423-frere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "qui",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "qui",
+     "texte": "Lina parle à qui ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le piège",
+   "texte": "Certains verbes n'ont pas de complément d'objet : le lion dort. Et dans elle mange le soir, le soir répond à la question quand.",
+   "image": "lecon-423-lion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dort",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dort",
+     "texte": "Le lion dort. Pas d'objet !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : après le verbe, je demande qui ou quoi. Et je vérifie avec le, la ou les. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-423-film",
+       "texte": "Quoi ?",
+       "detail": "un film",
+       "au": "quoi"
+      },
+      {
+       "image": "lecon-423-mamie",
+       "texte": "Qui ?",
+       "detail": "sa grand-mère",
+       "au": "qui"
+      },
+      {
+       "image": "assets/images/francais/cours-423.webp",
+       "texte": "Je vérifie",
+       "detail": "avec le, la, les",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

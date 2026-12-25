@@ -1,0 +1,227 @@
+{
+ "num": 421,
+ "titre": "J'écris une petite histoire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 421",
+   "texte": "Bonjour ! Une carte, une croix rouge… et si on écrivait l'aventure ensemble ? C'est parti !",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "J'écris une petite histoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le début",
+   "texte": "Au début, je présente mon héros. Dis qui, où et quand. Un matin, Lili trouve une vieille carte dans le jardin.",
+   "image": "lecon-421-jardin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "qui",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.78,
+     "liste": [
+      [
+       "qui ?",
+       "qui"
+      ],
+      [
+       "où ?",
+       "où"
+      ],
+      [
+       "quand ?",
+       "quand"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le problème",
+   "texte": "Ensuite, un problème arrive. Une partie de la carte est déchirée ! Sans problème, il n'y a pas d'aventure.",
+   "image": "lecon-421-dechiree",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "problème",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "problème",
+     "texte": "Un problème !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La fin",
+   "texte": "À la fin, il trouve une solution. Lili regarde le vieux puits, reconnaît le dessin et creuse au bon endroit. Et voilà mon histoire !",
+   "image": "lecon-421-puits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solution",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solution",
+     "texte": "La solution",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mon plan",
+   "texte": "Avant d'écrire, remplis un plan avec trois cases : début, problème, fin. Une ou deux phrases par case.",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "début",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "début",
+     "y": 0.78,
+     "liste": [
+      [
+       "début",
+       "début"
+      ],
+      [
+       "problème",
+       "problème"
+      ],
+      [
+       "fin",
+       "fin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Mes conseils",
+   "texte": "Garde le même temps et les mêmes personnages. Puis ajoute un titre qui donne envie, sans raconter la fin !",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "temps",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "temps",
+     "y": 0.78,
+     "liste": [
+      [
+       "le même temps",
+       "temps"
+      ],
+      [
+       "les mêmes personnages",
+       "personnages"
+      ],
+      [
+       "un titre",
+       "titre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un début, un problème, et une fin avec une solution. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-421-jardin",
+       "texte": "Le début",
+       "detail": "qui, où, quand",
+       "au": "début"
+      },
+      {
+       "image": "lecon-421-dechiree",
+       "texte": "Le problème",
+       "detail": "l'aventure",
+       "au": "problème"
+      },
+      {
+       "image": "lecon-421-puits",
+       "texte": "La fin",
+       "detail": "la solution",
+       "au": "fin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

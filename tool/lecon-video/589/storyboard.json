@@ -1,0 +1,232 @@
+{
+ "num": 589,
+ "titre": "Plusieurs professeurs, un seul agenda",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 589",
+   "texte": "Bonjour ! Maths, histoire, anglais… Mon agenda retient tout, et moi, je respire ! C'est parti !",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Plusieurs professeurs, un seul agenda"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce que je note",
+   "texte": "Je note la matière, le travail et la page, au jour où il faut le rendre.",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "matière",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "matière",
+     "y": 0.78,
+     "liste": [
+      [
+       "la matière",
+       "matière"
+      ],
+      [
+       "le travail",
+       "travail"
+      ],
+      [
+       "la page",
+       "page"
+      ],
+      [
+       "le bon jour",
+       "jour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un exemple",
+   "texte": "Par exemple : maths, exercice quatre, page trente-deux. C'est mieux que : faire les maths !",
+   "image": "lecon-589-exercice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quatre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quatre",
+     "texte": "Maths : ex. 4, page 32",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je regarde plus loin",
+   "texte": "[curious] Une évaluation dans une semaine ? Écris des petits rappels les jours d'avant.",
+   "image": "lecon-418-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rappels",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rappels",
+     "texte": "Des petits rappels",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des couleurs",
+   "texte": "Donne une couleur à chaque matière, la même sur le cahier et sur l'agenda.",
+   "image": "lecon-589-couleurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "couleur",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "couleur",
+     "texte": "1 matière, 1 couleur",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Chaque soir",
+   "texte": "Chaque soir, je regarde mon agenda. Et je coche ce qui est fait !",
+   "image": "lecon-589-soir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agenda",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "agenda",
+     "texte": "Je regarde mon agenda",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "En ligne",
+   "texte": "Le cahier de textes en ligne aide à vérifier, mais il ne remplace pas ta note.",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifier",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifier",
+     "texte": "Pour vérifier",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je note au bon jour, avec des couleurs, et chaque soir, je coche. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-589.webp",
+       "texte": "Au bon jour",
+       "detail": "matière, travail, page",
+       "au": "jour"
+      },
+      {
+       "image": "lecon-589-couleurs",
+       "texte": "Des couleurs",
+       "detail": "par matière",
+       "au": "couleurs"
+      },
+      {
+       "image": "lecon-589-soir",
+       "texte": "Le soir",
+       "detail": "je coche",
+       "au": "soir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
