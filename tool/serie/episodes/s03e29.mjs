@@ -24,7 +24,7 @@ export default {
       ] },
     { ...mont, persos: { rav: O('ravin', [0, -.4]), pt: O('pont', [0, 0], { c: '#3f9cf0' }), dra: dra([1.35, .1], 1.25), lina: eleve('lina', [-1.3, .1], joie), noe: eleve('noe', [-1.85, .3], joie) }, // 5. Seize heures vingt-neuf
       script: [
-        { regarde: 'dra', vers: 'pt' }, ...['lina', 'noe'].map(q => ({ regarde: q, vers: 'pt' })), { plan: [[-1.7, 0, 1.8], [1.6, 0, 1.8]], type: 'taille' }, { mot: '16 h 29', sur: 'pt', d: 2, fond: '#ffe07a', retard: 3 }, { son: effet('sonnette'), v: .25, retard: 3 }, { dit: 'n5', a: false, pause: .4 }, { regarde: 'dra', vers: 0 }, { plan: ['dra'], type: 'large' }, { fx: 'coeur', sur: 'dra', y: 1.75 }, { dit: 'd3', a: false, pause: .5 },
+        { regarde: 'dra', vers: 'pt' }, ...['lina', 'noe'].map(q => ({ regarde: q, vers: 'pt' })), { plan: [[-1.7, 0, 1.8], [1.6, 0, 1.8]], type: 'taille' }, { mot: '16 h 29', sur: 'pt', d: 2, fond: '#ffe07a', retard: 3 }, { son: effet('sonnette'), v: .25, retard: 3 }, { dit: 'n5', a: false, pause: .4 }, { regarde: 'dra', vers: 0 }, { plan: ['dra'], type: 'large' }, { fx: 'coeur', sur: 'dra', y: 1.3, R: 1.2, d: 2 }, { dit: 'd3', a: false, pause: .5 },
       ] },
     { ...mont, persos: { pt: O('pont', [-2.1, -.7], { c: '#3f9cf0' }), gou: O('gouter', [.05, .4]), dra: dra([.95, -.25], 1.35), noe: eleve('noe', [-1.15, .15], joie), lina: eleve('lina', [-.6, -.1], joie) }, // 6. Le goûter
       script: [

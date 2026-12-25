@@ -1,6 +1,6 @@
 // Saison 3, épisode 27 : Le bug de minuit (leçon 547 : tester et corriger un programme).
 import { decor, eleve, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
-const nuit = { ton: 'nuit', decor: decor('bibliotheque', .6, { teinte: '#7480bd' }) }, joie = { humeur: 'joie' }
+const nuit = { ton: 'nuit', decor: decor('bibliotheque', .6, { teinte: '#9ca6e0' }) }, joie = { humeur: 'joie' }
 const til = (p, o = {}) => objet('tilt_s03e18', p, { yeux: -1, tetu: false, borne: 45, ...o }), pro = (p, o = {}) => objet('programme_s03e27', p, o)
 export default {
   titre: 'Le bug de minuit', voix: REPLIQUES + '/s03e27', musique: musique('conte'), volume: .3,
@@ -24,7 +24,7 @@ export default {
       ] },
     { ...nuit, persos: { til: til([0, -.1], { joie: 1 }), noe: eleve('noe', [-.95, .1], joie), lina: eleve('lina', [.95, .1], joie) }, // 5. On teste encore
       script: [
-        ...['noe', 'lina'].map(q => ({ regarde: q, vers: 'til' })), { regarde: 'til', vers: 0 }, { plan: ['til'], type: 'moyen' }, { dit: 't3', a: false, pause: .5 }, { plan: ['noe', 'til', 'lina'], type: 'taille' }, { fx: 'coeur', sur: 'til', y: .9 }, { son: effet('applaudissements'), v: .3 }, { regarde: 'lina', vers: 0 }, { dit: 'l2', a: false, geste: 'S_Danse', pause: .8 },
+        ...['noe', 'lina'].map(q => ({ regarde: q, vers: 'til' })), { regarde: 'til', vers: 0 }, { plan: ['til'], type: 'moyen' }, { dit: 't3', a: false, pause: .5 }, { plan: ['noe', 'til', 'lina'], type: 'taille' }, { fx: 'coeur', sur: 'til', y: .9, d: 1.8 }, { son: effet('applaudissements'), v: .3 }, { regarde: 'lina', vers: 0 }, { dit: 'l2', a: false, geste: 'S_Danse', pause: .8 },
       ] },
     { ...nuit, persos: { til: til([0, -.1], { joie: 0 }), noe: eleve('noe', [-.95, .1], joie), lina: eleve('lina', [.95, .1], joie) }, // 6. Un petit refrain pour lui
       script: [
