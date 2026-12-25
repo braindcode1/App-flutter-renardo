@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 const R = path.join(__dirname, '..'), brut = path.join(R, 'build/store/brut');
 const VUES = [
   { nom: '01-bonjour', ecran: '08-accueil', titre: 'Coucou, moi, c’est Riko !', sous: 'Bienvenue dans l’école où l’on apprend en jouant', pose: 'eleve-marche', fond: ['#2F9E6E', '#17694A'] },
-  { nom: '02-profs', ecran: '04-lecon', titre: 'Un prof rigolo pour chaque matière', sous: '726 leçons, du CP à la sixième', pose: 'tableau', sans: true, fond: ['#F0852E', '#C9540A'] },
+  { nom: '02-profs', ecran: '04-lecon', titre: 'Un prof rigolo pour chaque matière', sous: '750 leçons, du CP à la sixième', pose: 'tableau', sans: true, fond: ['#F0852E', '#C9540A'] },
   { nom: '03-jeux', ecran: '06-jeu-zodiaque', titre: 'J’apprends, puis je joue !', sous: '196 jeux en 3D à débloquer', pose: 'applaudit', fond: ['#3E86D8', '#1D4F9C'] },
   { nom: '04-aventure', ecran: '01-aventure', titre: 'Six mondes à explorer', sous: 'Terre, Feu, Eau, Air, Éther et Amour', pose: 'cartable', fond: ['#7A57CC', '#472B8F'] },
   { nom: '05-monde', ecran: '12-activite', titre: 'Le monde entier à l’école', sous: 'Fêtes, familles et six langues à découvrir', pose: 'lecture', fond: ['#D43A74', '#8F1645'] },
