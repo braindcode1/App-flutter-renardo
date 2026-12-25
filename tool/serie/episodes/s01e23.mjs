@@ -29,7 +29,7 @@ export default {
       ] },
     { ...grotte, persos: { roi: roi([0, -.1]), couronne: couronne(), lina: eleve('lina', [-.85, .05], joie), noe: eleve('noe', [.85, .05], joie), bras: bras([.42, -.45], { humeur: 'tend' }) }, // 6. Devinez laquelle
       script: [
-        b('tend'), { plan: ['lina', 'roi', 'noe'], type: 'taille', avance: .1 }, { regarde: 'roi', vers: 0 }, { geste: 'lina', nom: 'Rire' }, { dit: 'n6', a: false, pause: .5 }, { fx: 'halo', sur: 'roi', y: 1.3, R: 3, d: 3.8 }, { humeur: ['lina', 'noe'], est: 'surpris' }, { dit: 's1', a: false, echo: true, pause: .4 }, { humeur: ['lina', 'noe'], est: 'joie' }, b('serre'), { geste: 'lina', nom: 'Saluer', d: 3 }, { geste: 'noe', nom: 'Saluer', d: 3 }, { titre: 'À dimanche !', petit: 'Épisode 24 : le royaume sous nos pieds', d: 3 }, { attend: 2.8 },
+        { plan: ['lina', 'roi', 'noe'], type: 'taille', avance: .1 }, { regarde: 'roi', vers: 0 }, { geste: 'lina', nom: 'Rire' }, { dit: 'n6', a: false, pause: .5 }, { fx: 'halo', sur: 'roi', y: 1.3, R: 3, d: 3.8 }, { humeur: ['lina', 'noe'], est: 'surpris' }, { dit: 's1', a: false, echo: true, pause: .4 }, { humeur: ['lina', 'noe'], est: 'joie' }, b('serre'), { geste: 'lina', nom: 'Saluer', d: 3 }, { geste: 'noe', nom: 'Saluer', d: 3 }, { titre: 'À dimanche !', petit: 'Épisode 24 : le royaume sous nos pieds', d: 3 }, { attend: 2.8 },
       ] },
   ],
 }
