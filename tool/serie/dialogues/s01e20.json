@@ -1,0 +1,86 @@
+{
+ "titre": "Le grand jour de l'hiver",
+ "lecon": 216,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une marmotte part en voyage. Elle dort debout.",
+  "n1": "Le premier flocon tombe à seize heures trois, sur le nez d'une marmotte qui dort déjà un peu.",
+  "n2": {
+   "texte": "Quand l'hiver arrive, chacun dans la forêt a sa façon de passer le froid !",
+   "voix": "cours-216",
+   "phrases": [
+    1
+   ]
+  },
+  "n3": {
+   "texte": "En hiver, certains animaux hibernent, d'autres migrent ou mangent leurs réserves.",
+   "voix": "cours-216",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Au printemps, la forêt se réveille.",
+   "voix": "cours-216",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Dans la neige, il reste des traces de pas. Elles sont toutes petites, et elles vont vers le château."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l2": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l3": "Chacun a pris l'affaire d'un autre. On échange !",
+  "l4": {
+   "texte": "Bonne nuit !",
+   "voix": "avatar-fille-bonne-nuit"
+  },
+  "l5": {
+   "texte": "Viens avec moi !",
+   "voix": "avatar-fille-viens"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-garcon-froid"
+  },
+  "o2": "Et moi ? Je pars, je dors, ou je mange ?",
+  "o3": {
+   "texte": "Au revoir !",
+   "voix": "avatar-garcon-au-revoir"
+  },
+  "o4": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  }
+ },
+ "Dormette": {
+  "d1": "L'Afrique… c'est avant le lit, ou après ?",
+  "d2": "Mon oreiller ! Merci. Mon cœur va battre tout doucement. C'est normal. On se revoit au printemps…"
+ },
+ "Cannelle": {
+  "k1": "Je dors. Je dors très bien. J'ai… j'ai faim !",
+  "k2": "Moi, je n'hiberne pas ! Je me repose, et je mange mes réserves.",
+  "k3": "Toi, Noé ? Tu rentres goûter."
+ },
+ "Septembre": {
+  "h1": "Je suis en retard ! Mes cousines sont parties en septembre. Moi, je cherchais mon chapeau.",
+  "h2": "Des noisettes ? Je mange des insectes, moi. Et ici, en hiver, il n'y en a presque plus.",
+  "h3": "L'Afrique, c'est à des milliers de kilomètres. Gardez-moi une place au printemps !"
+ },
+ "La Brume": {
+  "b1": "Vite, vite, l'hiver ! Tout le monde dehors !",
+  "b2": "Et moi ? Je n'ai pas de plan.",
+  "b3": "Oh… Je fais de la neige !"
+ },
+ "Solène": {
+  "s1": "Vingtième porte ouverte. À chacun son hiver."
+ }
+}

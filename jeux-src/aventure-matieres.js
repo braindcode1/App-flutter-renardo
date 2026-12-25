@@ -173,14 +173,19 @@ export async function prairie(plan, combien, noms) {
   return groupe;
 }
 
+/** Une touffe seule de chaque sorte [nom, largeur, hauteur], à semer par copies (le Grand Monde). */
+export async function touffes(noms) {
+  return Promise.all(noms.map(async ([nom, l, h]) => { const geo = mergeGeometries([carton([0, -0.04, 0], l, h, [0, 0, 0], null, { pied: true }), carton([0, -0.04, 0], l, h, [0, Math.PI / 2, 0], null, { pied: true })]), g = new THREE.Group(); g.add(new THREE.Mesh(geo, await matiereFeuille(nom, 0.07))); return g; }));
+}
+
 /** Le ciel : un panorama peint tout autour, l'horizon à la bonne hauteur. */
 export async function ciel(monde) {
   const t = await texture(`ciel-${monde}`);
   const m = new THREE.Mesh(new THREE.SphereGeometry(200, 32, 20), new THREE.ShaderMaterial({
-    side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false, uniforms: { t: { value: t } },
+    side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false, uniforms: { t: { value: t }, t2: { value: t }, k: { value: 0 } },
     vertexShader: 'varying vec3 d; void main(){ d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform sampler2D t; varying vec3 d; void main(){ vec3 n = normalize(d); float a = atan(n.x, -n.z) / 6.2831853 + 0.5; float u = abs(fract(a) * 2.0 - 1.0); float e = asin(clamp(n.y, -1.0, 1.0));
-      float v = e > 0.0 ? 0.34 + e / 1.25 * 0.655 : 0.34 + max(e / 0.3, -1.0) * 0.33; gl_FragColor = vec4(texture2D(t, vec2(u, clamp(v, 0.005, 0.995))).rgb, 1.0);
+    fragmentShader: `uniform sampler2D t, t2; uniform float k; varying vec3 d; void main(){ vec3 n = normalize(d); float a = atan(n.x, -n.z) / 6.2831853 + 0.5; float u = abs(fract(a) * 2.0 - 1.0); float e = asin(clamp(n.y, -1.0, 1.0));
+      float v = e > 0.0 ? 0.34 + e / 1.25 * 0.655 : 0.34 + max(e / 0.3, -1.0) * 0.33; vec2 w = vec2(u, clamp(v, 0.005, 0.995)); gl_FragColor = vec4(mix(texture2D(t, w).rgb, texture2D(t2, w).rgb, k), 1.0);
       #include <colorspace_fragment>
     }`,
   }));
@@ -192,20 +197,21 @@ export async function ciel(monde) {
 export function lumiereDuCiel(renderer, ciel) { const p = new THREE.PMREMGenerator(renderer), s = new THREE.Scene(), c = ciel.clone(); c.scale.setScalar(0.2); s.add(c); const e = p.fromScene(s, 0.02, 0.1, 100); p.dispose(); return e; }
 
 /** L'eau : claire et transparente au bord, profonde au large, avec son écume ; ou la lave ; ou la mer de nuages. */
-export function mer(plan, style) {
-  const n = 160, l = plan.rayon + 34, d = new Uint8Array(n * n * 4);
+/** `rayon` : la mer suit l'enfant (le Grand Monde) ; on reçoit alors { objet, suivre(x, z) }. */
+export function mer(plan, style, { rayon = 0 } = {}) {
+  const n = rayon ? 400 : 160, l = plan.rayon + (rayon ? 60 : 34), R = rayon || 198, o = new THREE.Vector2(), d = new Uint8Array(n * n * 4);
   for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const h = plan.mer - plan.hauteur((i + 0.5) / n * 2 * l - l, (j + 0.5) / n * 2 * l - l); d.set([Math.max(0, Math.min(255, 128 + h * 42)), 0, 0, 255], (j * n + i) * 4); }
   const f = new THREE.DataTexture(d, n, n); f.minFilter = f.magFilter = THREE.LinearFilter; f.needsUpdate = true;
   const nuages = plan.mer < -2, lave = plan.monde === 'feu';
-  const m = new THREE.Mesh(new THREE.CircleGeometry(198, 56).rotateX(-Math.PI / 2), new THREE.ShaderMaterial({
+  const m = new THREE.Mesh(new THREE.CircleGeometry(R, 56).rotateX(-Math.PI / 2), new THREE.ShaderMaterial({
     transparent: true, fog: false, depthWrite: !(!nuages && !lave),
-    uniforms: { t: vent, fond: { value: f }, l: { value: l }, c: { value: new THREE.Color(style.mer) }, haut: { value: new THREE.Color(style.haut) }, bas: { value: new THREE.Color(style.brume) }, soleil: { value: new THREE.Color(style.soleil) } },
-    vertexShader: 'varying vec3 p; void main(){ p = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform float t, l; uniform sampler2D fond; uniform vec3 c, haut, bas, soleil; varying vec3 p;
+    uniforms: { t: vent, o: { value: o }, fond: { value: f }, l: { value: l }, c: { value: new THREE.Color(style.mer) }, haut: { value: new THREE.Color(style.haut) }, bas: { value: new THREE.Color(style.brume) }, soleil: { value: new THREE.Color(style.soleil) } },
+    vertexShader: 'uniform vec2 o; varying vec3 p; void main(){ p = position + vec3(o.x, 0.0, o.y); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `uniform float t, l; uniform vec2 o; uniform sampler2D fond; uniform vec3 c, haut, bas, soleil; varying vec3 p;
       float h1(vec2 q){ return fract(sin(dot(q, vec2(41.3, 289.1))) * 43758.5453); }
       float b(vec2 q){ vec2 i = floor(q), f = fract(q); f = f * f * (3.0 - 2.0 * f); return mix(mix(h1(i), h1(i + vec2(1, 0)), f.x), mix(h1(i + vec2(0, 1)), h1(i + vec2(1, 1)), f.x), f.y); }
       float fbm(vec2 q){ return b(q) * 0.5 + b(q * 2.1 + 7.0) * 0.28 + b(q * 4.3 + 3.0) * 0.15 + b(q * 8.9) * 0.07; }
-      void main(){ vec2 q = p.xz; float large = smoothstep(70.0, 190.0, length(q)); vec3 vue = normalize(vec3(cameraPosition.x, cameraPosition.y - ${plan.mer.toFixed(2)}, cameraPosition.z) - vec3(p.x, 0.0, p.z)); vec3 k; float a = 1.0;
+      void main(){ vec2 q = p.xz; float large = smoothstep(${(R * 0.354).toFixed(1)}, ${(R * 0.96).toFixed(1)}, length(q - o)); vec3 vue = normalize(vec3(cameraPosition.x, cameraPosition.y - ${plan.mer.toFixed(2)}, cameraPosition.z) - vec3(p.x, 0.0, p.z)); vec3 k; float a = 1.0;
         ${nuages ? `float n = fbm(q * 0.045 + t * 0.012) * 0.75 + fbm(q * 0.13 - t * 0.02) * 0.25; k = mix(c * 0.78, vec3(1.0), smoothstep(0.32, 0.72, n)); k = mix(k, bas, large);`
     : lave ? `float n = fbm(q * 0.16 + vec2(t * 0.03, t * 0.02)), v = abs(fbm(q * 0.3 - t * 0.035) - 0.5) * 2.0; vec3 croute = vec3(0.13, 0.045, 0.035) * (0.6 + n); vec3 feu = mix(vec3(1.0, 0.18, 0.02), vec3(1.0, 0.78, 0.25), smoothstep(0.18, 0.0, v)); k = mix(croute, feu * 1.5, smoothstep(0.34, 0.06, v) * smoothstep(0.2, 0.55, n + 0.12)); k = mix(k, bas, large * 0.8);`
       : `vec2 e = vec2(0.09, 0.0); float o0 = 0.0, ox = 0.0, oz = 0.0, loin = length(q - cameraPosition.xz), fin = smoothstep(62.0, 38.0, loin); if (loin < 62.0) { o0 = fbm(q * 0.55 + t * vec2(0.16, 0.1)) + fbm(q * 0.9 - t * vec2(0.12, 0.17)) * 0.6; ox = fbm((q + e.xy) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.xy) * 0.9 - t * vec2(0.12, 0.17)) * 0.6; oz = fbm((q + e.yx) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.yx) * 0.9 - t * vec2(0.12, 0.17)) * 0.6; }
@@ -217,8 +223,8 @@ export function mer(plan, style) {
         #include <colorspace_fragment>
       }`,
   }));
-  m.position.y = plan.mer; m.renderOrder = 1;
-  return m;
+  m.position.y = plan.mer; m.renderOrder = 1; if (rayon) m.frustumCulled = false;
+  return rayon ? { objet: m, suivre(x, z) { o.set(x, z); m.position.x = x; m.position.z = z; } } : m;
 }
 
 /** Un halo de lumière (cristaux, lanternes, fenêtres). */

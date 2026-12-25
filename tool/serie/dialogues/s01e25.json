@@ -1,0 +1,48 @@
+{
+ "titre": "Le détective des feuilles",
+ "lecon": 497,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un tas de feuilles qui éternue. Qui est-ce ?",
+  "n1": "Ce matin-là, dans la forêt, il y avait un tas de feuilles en trop. Et il éternuait.",
+  "n2": {
+   "texte": "Une clé de détermination est une suite de questions.",
+   "voix": "cours-497",
+   "phrases": [
+    3
+   ]
+  },
+  "n3": {
+   "texte": "J'observe, je réponds, et je trouve peu à peu le nom de l'espèce.",
+   "voix": "cours-497",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": "Ils l'ont trouvée onze fois. Et onze fois, elle a crié de joie."
+ },
+ "Lina": {
+  "l1": "Ne bouge pas, mystère ! J'ai ma loupe, et j'ai des questions.",
+  "l2": "Une question à la fois, Noé. A-t-il des ailes ?",
+  "l3": "A-t-il huit pattes ?",
+  "l4": "Quatre pattes, des piquants… Tu es un hérisson. Tu es Piquante !",
+  "l5": {
+   "texte": "Je me cache, compte jusqu'à trois !",
+   "voix": "avatar-fille-cache"
+  }
+ },
+ "Noé": {
+  "o1": "C'est un dragon ? Un ours ? Un croissant ?",
+  "o2": "Aïe ! Ça pique !",
+  "o3": "On recommence ! Cette fois, c'est moi qui compte !"
+ },
+ "Piquante": {
+  "p1": "Atchoum ! Je n'ai rien dit. Je suis des feuilles.",
+  "p2": "Non.",
+  "p3": "Non plus. Quatre. Toutes petites.",
+  "p4": "Je joue à cache-cache. Depuis mardi. Personne ne m'a cherchée.",
+  "p5": "Cette fois, je me cache mal. Ce sera plus rapide."
+ },
+ "Solène": {
+  "s1": "Vingt-cinquième porte ouverte. Moi aussi, j'attends qu'on me trouve."
+ }
+}

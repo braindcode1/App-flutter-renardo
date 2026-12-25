@@ -1,0 +1,118 @@
+// Le Grand Monde : une seule île ronde de près de quatre kilomètres, et plus de trente kilomètres de routes où l'on se promène
+// en kart. Six pays (un par élément), un quartier par matière, six circuits, et une clairière par épisode de la série : elles
+// apparaissent quand le film est publié, et le monde grandit. Calculs purs (sans three.js) : `node aventure-grand.test.mjs`.
+import { graine } from './aventure-plan.js';
+
+/** Les six pays, dans l'ordre où l'on tourne autour de l'Arbre-Livre. */
+export const PAYS = ['terre', 'eau', 'vent', 'feu', 'air', 'harmonie'];
+export const RAYON = 1950, BORD = 1760, MILIEU = 940, PLACE = 62, PAS = 5;
+const TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lisse = (a, b, x) => { const t = borne((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
+const hasard = (i, j) => { let n = Math.imul(i, 374761393) + Math.imul(j, 668265263) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
+export const hacher = hasard;
+const bruit = (x, z) => { const i = Math.floor(x), j = Math.floor(z), u = x - i, v = z - j, a = u * u * (3 - 2 * u), b = v * v * (3 - 2 * v); return mix(mix(hasard(i, j), hasard(i + 1, j), a), mix(hasard(i, j + 1), hasard(i + 1, j + 1), a), b); };
+
+/** Une boucle ou un chemin : ses points tous les cinq mètres environ, et de quoi s'y repérer. `cote` positif : à droite de la marche. */
+export function ruban(points, ferme) {
+  const P = points, N = P.length, M = ferme ? N : N - 1, cumul = [0]; for (let i = 0; i < M; i++) { const a = P[i], b = P[(i + 1) % N]; cumul.push(cumul[i] + Math.hypot(b[0] - a[0], b[1] - a[1])); }
+  const L = cumul[M], cherche = (s) => { let a = 0, b = M; while (b - a > 1) { const m = (a + b) >> 1; if (cumul[m] <= s) a = m; else b = m; } return a; };
+  return {
+    L, P, ferme, large: 4,
+    sur(s, cote = 0) {
+      s = ferme ? ((s % L) + L) % L : borne(s, 0, L - 0.001); const i = cherche(s), a = P[i], b = P[(i + 1) % N], c = ferme || i + 2 < N ? P[(i + 2) % N] : b, t = (s - cumul[i]) / (cumul[i + 1] - cumul[i] || 1);
+      const c1 = Math.atan2(b[0] - a[0], b[1] - a[1]); let d = c === b ? 0 : Math.atan2(c[0] - b[0], c[1] - b[1]) - c1; d = Math.atan2(Math.sin(d), Math.cos(d)); const cap = c1 + d * t;
+      return { x: mix(a[0], b[0], t) + Math.cos(cap) * cote, z: mix(a[1], b[1], t) - Math.sin(cap) * cote, cap };
+    },
+    lire(x, z) {
+      let m = null; for (let i = 0; i < M; i++) { const a = P[i], b = P[(i + 1) % N], dx = b[0] - a[0], dz = b[1] - a[1], t = borne(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)), ex = x - a[0] - dx * t, ez = z - a[1] - dz * t, d = ex * ex + ez * ez; if (!m || d < m.d) m = { d, i, t, c: ex * dz - ez * dx }; }
+      return { s: mix(cumul[m.i], cumul[m.i + 1], m.t), ecart: Math.sqrt(m.d) * (m.c > 0 ? 1 : -1) };
+    },
+  };
+}
+/** Une boucle douce par huit points ou plus (Catmull-Rom), découpée tous les cinq mètres. */
+function boucle(coins) {
+  const n = coins.length, fin = [];
+  for (let i = 0; i < n; i++) { const [a, b, c, d] = [-1, 0, 1, 2].map((k) => coins[(i + k + n) % n]), pas = Math.max(2, Math.round(Math.hypot(c[0] - b[0], c[1] - b[1]) / PAS)); for (let j = 0; j < pas; j++) { const t = j / pas, u = (k) => 0.5 * (2 * b[k] + (c[k] - a[k]) * t + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t * t + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t ** 3); fin.push([u(0), u(1)]); } }
+  return fin;
+}
+const polaire = (a, r) => [Math.sin(a) * r, Math.cos(a) * r];
+const grande = (a) => BORD + 62 * Math.sin(a * 5 + 0.7) + 34 * Math.sin(a * 11), moyenne = (a) => MILIEU + 48 * Math.sin(a * 4 + 2) + 26 * Math.sin(a * 9);
+const anneau = (r) => { const p = []; for (let a = 0; a < TAU;) { p.push(polaire(a, r(a))); a += PAS / r(a); } return p; };
+/** L'angle du rayon d'un pays, à une distance donnée : la route serpente. */
+const detour = (i, r) => i * TAU / 6 + 0.085 * Math.sin(r / 190 + i * 1.7) * lisse(80, 400, r);
+
+/** Les formes des six circuits : distance de chaque coin au centre. */
+const CIRCUITS = [
+  { nom: 'Le circuit des Racines', r: [120, 88, 132, 96, 118, 72, 128, 92] }, { nom: 'Le circuit des Vagues', r: [98, 130, 78, 124, 86, 132, 74, 122] },
+  { nom: 'Le circuit des Nuages', r: [134, 100, 84, 122, 134, 90, 82, 118] }, { nom: 'Le circuit du Volcan', r: [90, 126, 112, 70, 130, 104, 128, 76] },
+  { nom: 'Le circuit des Étoiles', r: [130, 80, 126, 82, 128, 78, 130, 84] }, { nom: 'Le circuit des Cœurs', r: [104, 134, 118, 92, 74, 96, 122, 132] },
+];
+
+let garde = null;
+/** `villages` = { terre: ['biologie', …], … } ; `episodes` = le nombre de missions par pays (combien de clairières garder libres). */
+export function planifierGrand(villages) {
+  const cle = JSON.stringify(villages); if (garde?.cle === cle) return garde.plan;
+  const routes = [], ajouter = (id, points, ferme, plus = {}) => { const r = Object.assign(ruban(points, ferme), { id, ...plus }); routes.push(r); return r; };
+  ajouter('place', anneau(() => PLACE), true, { nom: "Le tour de l'Arbre-Livre" });
+  ajouter('milieu', anneau(moyenne), true, { nom: 'La boucle des Pays' }); ajouter('bord', anneau(grande), true, { nom: 'La grande boucle du bord de mer' });
+  const rayons = PAYS.map((p, i) => { const pts = []; for (let r = PLACE; r < BORD + 120; r += PAS) { const a = detour(i, r); if (r >= grande(a)) break; pts.push(polaire(a, r)); } return ajouter(`rayon-${p}`, pts, false, { pays: p }); });
+  const circuits = PAYS.map((p, i) => {
+    const a = (i + 0.5) * TAU / 6, C = polaire(a, 1345), k = CIRCUITS[i], coins = k.r.map((r, j) => { const q = polaire(a + j / 8 * TAU, r); return [C[0] + q[0], C[1] + q[1]]; });
+    const c = ajouter(`circuit-${p}`, boucle(coins), true, { nom: k.nom, pays: p, circuit: true, centre: C, large: 5 }), lien = (de, vers) => { const L = Math.hypot(vers[0] - de[0], vers[1] - de[1]), n = Math.ceil(L / PAS), o = [Math.cos(a) * 18, -Math.sin(a) * 18]; return Array.from({ length: n + 1 }, (_, j) => { const t = j / n, s = Math.sin(t * TAU) ; return [mix(de[0], vers[0], t) + o[0] * s, mix(de[1], vers[1], t) + o[1] * s]; }); };
+    ajouter(`lien-${p}-1`, lien(polaire(a, moyenne(a)), coins[4]), false); ajouter(`lien-${p}-2`, lien(coins[0], polaire(a, grande(a))), false); return c;
+  });
+
+  // ---- la recherche rapide : dans quelle case passe quelle route
+  const CASE = 32, cases = new Map(), num = (i, j) => (i + 200) * 1000 + j + 200, segs = [];
+  routes.forEach((r, k) => { const M = r.ferme ? r.P.length : r.P.length - 1; for (let i = 0; i < M; i++) { const a = r.P[i], b = r.P[(i + 1) % r.P.length], n = segs.push([a[0], a[1], b[0] - a[0], b[1] - a[1], k]) - 1; for (let x = Math.floor((Math.min(a[0], b[0]) - 34) / CASE); x <= Math.floor((Math.max(a[0], b[0]) + 34) / CASE); x++) for (let z = Math.floor((Math.min(a[1], b[1]) - 34) / CASE); z <= Math.floor((Math.max(a[1], b[1]) + 34) / CASE); z++) { const c = num(x, z); (cases.get(c) || cases.set(c, []).get(c)).push(n); } } });
+  /** Jusqu'à 34 m : la distance au milieu de la route la plus proche, et son numéro. */
+  const proche = (x, z) => { let d = 1e9, k = -1; for (const n of cases.get(num(Math.floor(x / CASE), Math.floor(z / CASE))) || []) { const [ax, az, dx, dz, r] = segs[n], t = borne(((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz)), e = (x - ax - dx * t) ** 2 + (z - az - dz * t) ** 2; if (e < d) { d = e; k = r; } } return { d: Math.sqrt(d), k }; };
+
+  // ---- les pays : à qui est ce coin de terre, et la part de chacun près des frontières
+  const pays = (x, z) => PAYS[((Math.round(Math.atan2(x, z) / (TAU / 6)) % 6) + 6) % 6];
+  const parts = (x, z) => { const a = ((Math.atan2(x, z) / (TAU / 6)) + 6) % 6, r = Math.hypot(x, z), i = Math.round(a) % 6, e = a - Math.round(a), w = lisse(0.5 - 30 / Math.max(60, r), 0.5, Math.abs(e)) * 0.5, o = Array(6).fill(0); o[i] = 1 - w; o[(i + (e > 0 ? 1 : 5)) % 6] += w; const c = lisse(230, 90, r); return { o, foret: c }; };
+
+  // ---- le relief : de grandes collines douces ; la route les suit, et tout s'aplanit autour d'elle
+  const doux = (x, z) => 7.5 + 9 * (bruit(x / 230 + 9, z / 230 + 4) - 0.35), socle = (x, z) => { const r = Math.hypot(x, z); return Math.max(2.6, mix(6, doux(x, z), lisse(60, 220, r))); };
+  const plats = [], grille = new Map(), aplanir = (x, z, r) => { const p = { x, z, r, h: socle(x, z) }; plats.push(p); for (let i = Math.floor((x - r - 16) / 48); i <= Math.floor((x + r + 16) / 48); i++) for (let j = Math.floor((z - r - 16) / 48); j <= Math.floor((z + r + 16) / 48); j++) { const c = num(i, j); (grille.get(c) || grille.set(c, []).get(c)).push(p); } return p; };
+  const platsPres = (x, z) => grille.get(num(Math.floor(x / 48), Math.floor(z / 48))) || [];
+  function hauteur(x, z) {
+    const r = Math.hypot(x, z); if (r > RAYON + 90) return -9;
+    const { o } = parts(x, z), s = socle(x, z), n = bruit(x / 74 + 31, z / 74) - 0.5, f = bruit(x / 27, z / 27 + 7) - 0.5;
+    let h = doux(x, z) + n * (9 + 9 * o[3] + 5 * o[2] - 2 * o[5]) + f * 2.4 - 2.6 * o[1] * lisse(120, 300, r); h = mix(s, h, lisse(70, 170, r));
+    const w = lisse(30, 7.5, proche(x, z).d); h = mix(h, s, w);
+    for (const p of platsPres(x, z)) h = mix(h, p.h, lisse(p.r + 14, p.r, Math.hypot(x - p.x, z - p.z)));
+    return h - lisse(RAYON - 75, RAYON + 60, r) * 22;
+  }
+
+  // ---- les quartiers des matières, puis les clairières des épisodes, le long des routes
+  const loin = (x, z, l, d) => l.every((p) => Math.hypot(p.x - x, p.z - z) > d), lieux = [], entrees = [];
+  const secteur = (r, i) => { const [p] = [r.P], out = []; for (let s = 0; s < r.L; s += 7) { const q = r.sur(s); if (pays(q.x, q.z) === PAYS[i] && Math.hypot(q.x, q.z) > 200) out.push(s); } return out; };
+  const candidats = (i, cote) => [rayons[i], routes[1], routes[2]].flatMap((r) => secteur(r, i).flatMap((s) => [1, -1].map((c) => { const q = r.sur(s, c * cote), e = r.sur(s, c * r.large); return { x: q.x, z: q.z, cote: c, ex: e.x, ez: e.z, r: Math.hypot(q.x, q.z) }; }))).filter((c) => pays(c.x, c.z) === PAYS[i]);
+  const libre = (c, marge) => { if (proche(c.x, c.z).d < marge) return false; for (let k = 0; k < 8; k++) if (proche(c.x + Math.sin(k * TAU / 8) * marge, c.z + Math.cos(k * TAU / 8) * marge).d < 5) return false; return circuits.every((x) => Math.hypot(x.centre[0] - c.x, x.centre[1] - c.z) > 175) && c.r < RAYON - 95; };
+  PAYS.forEach((p, i) => {
+    const V = villages[p] || [], C = candidats(i, 36).filter((c) => libre(c, 25)); // bien répartis : chaque maison est la plus loin possible des autres
+    V.forEach((id, k) => { const l = lieux.filter((q) => q.pays === p); let m = null; for (const c of C) { if (!loin(c.x, c.z, lieux, 110)) continue; const d = l.length ? Math.min(...l.map((q) => Math.hypot(q.x - c.x, q.z - c.z))) : 900 - Math.abs(c.r - 430); if (!m || d > m.d) m = { ...c, d }; } if (!m) return; const { x, z, cote, ex, ez } = m; lieux.push({ x, z, cote, id, pays: p, rang: k, ex, ez }); aplanir(x, z, 21); entrees.push([[ex, ez], [x, z]]); });
+  });
+  const toutes = [], clairieres = Object.fromEntries(PAYS.map((p, i) => {
+    const l = []; for (const c of candidats(i, 23).filter((q) => libre(q, 14)).sort((a, b) => a.r - b.r)) { if (!loin(c.x, c.z, toutes, 48) || !loin(c.x, c.z, lieux, 58)) continue; l.push({ x: c.x, z: c.z, cap: Math.atan2(c.ex - c.x, c.ez - c.z), pays: p }); toutes.push(l.at(-1)); }
+    return [p, l];
+  }));
+  for (const l of Object.values(clairieres)) for (const c of l) aplanir(c.x, c.z, 11);
+  /** Une entrée de terre battue relie la route à chaque maison. */
+  const caseEntree = new Map(); for (const e of entrees) for (let t = 0; t <= 1; t += 0.12) { const c = num(Math.floor(mix(e[0][0], e[1][0], t) / CASE), Math.floor(mix(e[0][1], e[1][1], t) / CASE)); for (const d of [-1000, -1, 0, 1, 1000]) { const l = caseEntree.get(c + d) || caseEntree.set(c + d, new Set()).get(c + d); l.add(e); } }
+  const terre = (x, z) => { let d = 99; for (const [a, b] of caseEntree.get(num(Math.floor(x / CASE), Math.floor(z / CASE))) || []) { const dx = b[0] - a[0], dz = b[1] - a[1], t = borne(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)); d = Math.min(d, Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t)); } return d; };
+
+  // ---- ce qu'on trouve sur la route
+  const pieces = [], turbos = [], boites = [], r = graine(77);
+  for (const k of routes) { const c = k.circuit; for (let s = 40, n = 0; s < k.L - 30; s += c ? 62 : 128, n++) { const cote = [0, -1.8, 1.8][n % 3]; if (n % 4 === 2) boites.push(...(c ? [-2.2, 0, 2.2] : [0]).map((e) => k.sur(s, e))); else if (n % (c ? 5 : 9) === 4) turbos.push(k.sur(s, cote)); else for (let i = 0; i < 5; i++) { const q = k.sur(s + i * 3.2, cote + (r() - 0.5) * 0.2); pieces.push([q.x, q.z]); } } }
+  const plan = {
+    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, ilots: [], entrees,
+    routes, circuits, clairieres, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
+    /** Comme dans les autres mondes : moins de 2,6 veut dire « sur la route ». */
+    auChemin: (x, z) => Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),
+  };
+  garde = { cle, plan }; return plan;
+}
+
+/** La clairière de chaque mission : la première mission du pays prend la première clairière. Elle ne changera plus jamais de place. */
+export function clairieresDesMissions(plan, missions) { const n = {}, out = new Map(); for (const m of missions) { const k = n[m.w] = (n[m.w] ?? -1) + 1, c = plan.clairieres[m.w]?.[k]; if (c) out.set(m.id, c); } return out; }
