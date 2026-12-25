@@ -7,10 +7,10 @@ import { COULEURS, symbole } from './aventure-decor.js';
 
 const TAU = Math.PI * 2, ORDRE = ['terre', 'eau', 'vent', 'feu', 'air', 'harmonie'], R = 2.75;
 /** Le monde qui suit, quand on fait le tour des éléments. */
-export const VOISIN = { terre: 'eau', eau: 'vent', vent: 'feu', feu: 'air', air: 'terre', harmonie: 'terre', famille: 'ile', ile: 'famille' };
+export const VOISIN = { terre: 'eau', eau: 'vent', vent: 'feu', feu: 'air', air: 'terre', harmonie: 'terre', famille: 'ile', ile: 'famille', gourmand: 'famille' };
 /** Ce que l'on aperçoit à travers la porte. */
-const VUE = { terre: 'foret-automne', eau: 'riviere', vent: 'ciel', feu: 'forge', air: 'espace', harmonie: 'jardin-fleurs', arbre: 'foret-printemps', famille: 'village-champignons', ile: 'mer', grand: 'montagne' };
-export const TEINTES = { ...COULEURS, arbre: '#3f8f3a', famille: '#e8731a', ile: '#0e8f96', grand: '#f0a51a' };
+const VUE = { terre: 'foret-automne', eau: 'riviere', vent: 'ciel', feu: 'forge', air: 'espace', harmonie: 'jardin-fleurs', arbre: 'foret-printemps', famille: 'village-champignons', ile: 'mer', grand: 'montagne', gourmand: 'marche' };
+export const TEINTES = { ...COULEURS, arbre: '#3f8f3a', famille: '#e8731a', ile: '#0e8f96', grand: '#f0a51a', gourmand: '#e07a1f' };
 
 const images = new THREE.TextureLoader(), vues = new Map();
 function vue(id) {
