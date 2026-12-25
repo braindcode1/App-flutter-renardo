@@ -3,6 +3,7 @@ import 'dart:convert';
 import '../jeux/catalogue.dart';
 import 'contenu.dart';
 import 'devoirs.dart';
+import 'histoires.dart';
 import 'familles.dart';
 import 'kits.dart';
 import 'progres.dart';
@@ -171,12 +172,16 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 }
 
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
-Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
+Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
   bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
     ...e.versJson(),
     'prenom': progres.surnom,
+    'ouverture': ouverture,
+    'mission': ?mission,
+    // les épisodes qui ont déjà leur dessin animé (lib/data/histoires.dart)
+    'films': [for (final x in Histoires.livre.value?.episodes ?? const <Episode>[]) if (x.film != null) {'id': x.id, 'titre': x.titre}],
     'etoiles': progres.total,
     'cadeaux': progres.cadeauxDevoirs((e.sac['devoirs'] as int?) ?? 0),
     // le jeu des cartes est fini : tous les objets lui sont offerts

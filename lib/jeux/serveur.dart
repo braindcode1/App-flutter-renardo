@@ -31,6 +31,7 @@ class ServeurJeux {
     if (chemin == '/aventure') return 'assets/jeux/aventure.html';
     if (RegExp(r'^/aventure/(mat/)?[a-z-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // ses musiques (tool/musique-aventure/composer.py)
+    if (chemin == '/missions.json') return 'assets/data/missions.json';
     if (RegExp(r'^/musique/[a-z]+\.ogg$').hasMatch(chemin)) return 'assets/musique/aventure${chemin.substring(8)}';
     // la voix de Renardeau qui raconte les contes
     if (chemin == '/voix/bouches.json') return 'assets/voix/bouches.json'; // les lèvres des joueurs de la récré

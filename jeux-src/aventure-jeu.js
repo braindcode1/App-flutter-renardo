@@ -27,7 +27,7 @@ export function creerJeu(S) {
   // ---------------------------------------------------------------- la musique suit ce qui se passe
   function ecouter() {
     const roi = vilains.some((v) => v.v.type === 'roi' && !v.v.parti && Math.hypot(v.v.x - joueur.x, v.v.z - joueur.z) < 17) && !kart.actif;
-    const m = invincible() ? 'invincible' : course ? 'course' : roi ? 'roi' : ['arbre', 'harmonie', 'ile', 'famille'].includes(S.monde.id) ? 'foret' : 'monde';
+    const m = invincible() ? 'invincible' : course ? 'course' : roi ? 'roi' : ['ile', 'famille'].includes(S.monde.id) ? 'foret' : 'instru';
     if (document.body.classList.contains('cine')) { ambiance = null; return; } if (m !== ambiance) { ambiance = m; musique(m); }
   }
 
@@ -57,7 +57,7 @@ export function creerJeu(S) {
   const lacher = () => { if (appui > 0 && appui < 0.14) joueur.court = true; appui = 0; };
   function majSaut(dt) {
     if (joueur.air <= 0 && joueur.vy <= 0) return; if (kart.actif) { joueur.air = joueur.vy = 0; return; }
-    if (appui > 0) appui += dt; if (appui > 0.42) appui = 0; joueur.vy -= (appui > 0.1 && joueur.vy > 0 ? 7 : 19) * dt; joueur.air += joueur.vy * dt; if (joueur.air <= 0) { joueur.air = 0; joueur.vy = 0; S.eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 5); }
+    if (appui > 0) appui += dt; if (appui > 0.42) appui = 0; joueur.vy -= (appui > 0.1 && joueur.vy > 0 ? 7 : 19) * dt; joueur.air += joueur.vy * dt; if (joueur.air <= 0) { joueur.air = 0; joueur.vy = 0; sons.atterrir(); S.eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 5); }
   }
 
   // ---------------------------------------------------------------- les petits vilains
@@ -76,7 +76,7 @@ export function creerJeu(S) {
     }));
   }
   function gagner(x) { // un vilain est vaincu : il retrouve le sourire et s'envole
-    const { v, T } = x; x.envol = 0.001; if (v.type === 'roi') { sons.fanfare(); S.gagnerEclat(`${S.monde.id}-roi`); S.bandeau(`${T.nom} sourit !`, `${T.pieces} pièces et une étoile`); for (const c of ARC) S.eclabousser(v.x, joueur.y + 2, v.z, c, 14); } else sons.ecraser();
+    const { v, T } = x; x.envol = 0.001; if (v.type === 'roi') { sons.fanfare(); S.gagnerEclat(`${S.monde.id}-roi`); S.bandeau(`${T.nom} sourit !`, `${T.pieces} pièces et une étoile`); for (const c of ARC) S.eclabousser(v.x, joueur.y + 2, v.z, c, 14); } else { sons.ecraser(); S.missions?.vaincu(); }
     S.gagnerPieces(T.pieces); S.eclabousser(v.x, joueur.y + 0.7, v.z, '#e8ecff', 16);
   }
   function majVilains(dt, t) {
@@ -212,6 +212,7 @@ export function creerJeu(S) {
   return {
     peupler, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
     bouton() { if (kart.actif) void utiliser(); else sauter(); }, lacher,
+    vilains: () => vilains.filter((x) => x.v.type !== 'roi').length, vilainProche: () => vilains.filter((x) => x.v.type !== 'roi' && !x.v.parti).map(({ v }) => ({ x: v.x, z: v.z, d: Math.hypot(v.x - joueur.x, v.z - joueur.z) })).sort((a, b) => a.d - b.d)[0] || null,
     enCourse: () => course, aimant: () => pouvoir.type === 'renardeau', invincible,
     etat: () => ({ air: joueur.air, pouvoir: pouvoir.type, objet: kart.objetTenu, bulle: kart.bulle, vilains: vilains.map((x) => ({ type: x.v.type, x: x.v.x, z: x.v.z, parti: x.v.parti > 0 })), course: course && { d: course.d, place: course.place, tour: course.tour, partie: course.partie, L: course.c.L, but: course.c.but }, coupe: coupe && { i: coupe.i } }),
     essai: { tenir(n) { kart.objetTenu = n; majBoutons(); }, avancerCourse(d) { if (course) course.d += d; } },

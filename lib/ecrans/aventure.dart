@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/aventure.dart';
 import '../data/contenu.dart';
+import '../data/histoires.dart';
 import '../data/kits.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
@@ -13,6 +14,7 @@ import '../widgets/communs.dart';
 import '../widgets/scene_web.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'histoires.dart';
 import 'jeux.dart';
 import 'kits.dart';
 import 'personnages.dart';
@@ -20,7 +22,8 @@ import 'personnages.dart';
 /// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
 class ControleurAventure extends ControleurScene {
   ControleurAventure() : super('aventure');
-  void maj(Contenu contenu, Progres progres) => envoyer('maj', [donneesAventure(contenu, progres)]);
+  /// [ouverture] : la chanson du début ; [mission] : celle choisie sur la page des histoires.
+  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission)]);
   void son(bool actif) => envoyer('son', [actif]);
   void pause(bool oui) => envoyer('pause', [oui]);
 }
@@ -29,12 +32,15 @@ class ControleurAventure extends ControleurScene {
 /// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
 /// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
 class EcranAventure extends StatefulWidget {
-  const EcranAventure({super.key, required this.contenu, required this.progres, required this.allerA, this.controleur});
+  const EcranAventure({super.key, required this.contenu, required this.progres, required this.allerA, this.controleur, this.mission});
   final Contenu contenu;
   final Progres progres;
 
   /// Change d'onglet dans l'application (la porte des parents, « Mes cours »).
   final ValueChanged<int> allerA;
+
+  /// La mission à montrer en premier (l'épisode choisi dans « Les histoires de Riko »).
+  final String? mission;
 
   /// Remplacé dans les tests, pour lire les commandes envoyées.
   final ControleurAventure? controleur;
@@ -48,12 +54,30 @@ class EcranAventureState extends State<EcranAventure> {
   late final scene = widget.controleur ?? ControleurAventure();
   Progres get p => widget.progres;
   bool _ailleurs = false;
+  late String? _mission = widget.mission;
+
+  /// La chanson d'ouverture se joue une fois par lancement de l'application (et on peut la passer).
+  static bool _chantee = false;
 
   @override
   void initState() {
     super.initState();
     scene.son(p.sonsCircuit);
-    scene.maj(widget.contenu, p);
+    scene.maj(widget.contenu, p, ouverture: !_chantee, mission: _mission);
+    _chantee = true;
+    // les films déjà publiés (le livre des histoires) arrivent juste après, sans faire attendre le jeu
+    Histoires.livre.addListener(_films);
+    if (Histoires.livre.value == null) unawaited(Histoires.charger());
+  }
+
+  void _films() {
+    if (mounted && !_ailleurs) scene.maj(widget.contenu, p, mission: _mission);
+  }
+
+  @override
+  void dispose() {
+    Histoires.livre.removeListener(_films);
+    super.dispose();
   }
 
   /// Ouvre une page de l'application ; au retour, le monde montre ce qui a changé.
@@ -65,7 +89,7 @@ class EcranAventureState extends State<EcranAventure> {
     _ailleurs = false;
     if (!mounted) return;
     scene.pause(false);
-    scene.maj(widget.contenu, p);
+    scene.maj(widget.contenu, p, mission: _mission);
   }
 
   Future<void> _pousser(Widget page) => _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page)));
@@ -99,6 +123,10 @@ class EcranAventureState extends State<EcranAventure> {
         if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
       case 'sac':
         unawaited(p.avancerAventure((e) => e.sac = EtatAventure.trierSac(m['sac'])));
+      case 'mission':
+        if (id == _mission) _mission = null; // réussie : déjà rangée dans le sac
+      case 'film':
+        if (Histoires.livre.value?.episodes.where((e) => e.id == id).firstOrNull case final e? when e.film != null) unawaited(_partir(() => voirEpisode(context, p, e)));
       case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
         unawaited(p.avancerAventure((e) => switch (m['type']) {
               'monde' => e.monde = id,
