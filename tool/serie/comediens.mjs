@@ -1,5 +1,5 @@
 // Les comédiens de la série : un personnage = son 3D, son surnom et son entrée dans le générique. Pour un nouvel épisode, on ajoute seulement les nouveaux venus.
-import { decor, eleve, prof, carte, chose } from './commun.mjs'
+import { decor, eleve, prof, carte, chose, objet, bete } from './commun.mjs'
 const forme = (n, h, o = {}) => p => ({ ...chose(n, h, p), borne: 60, dodo: 2.4, tetu: false, ...o })
 /** nom : { surnom, fait(place), geste, decor, ton, corps rigide ? (saute au lieu de danser) } */
 export const COMEDIENS = {
@@ -13,6 +13,21 @@ export const COMEDIENS = {
   Caillou: { surnom: 'Le rocher qui fête ses deux mille ans', id: 'caillou', fait: forme('vilain-caillou', .75), decor: ['riviere', .56], saute: .35, chapeau: true },
   Tournesol: { surnom: 'Celui qui dit bonjour à tout le monde', id: 'fleur', fait: p => carte('soleillade', 1, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['jardin-fleurs', .6] },
   'Le Boudeur': { surnom: 'Il boude, mais il écoute', id: 'boudeur', fait: forme('vilain-chataigne', .75), decor: ['terrier', .6], saute: .2 },
+  Bruno: { surnom: 'Le professeur qui finit les restes', id: 'bruno', fait: p => prof('ours', p), geste: 'Fort', decor: ['village-champignons', .6] },
+  Pixel: { surnom: 'Le chat qui sait d\'où il vient', id: 'pixel', fait: p => prof('chat', p), geste: 'Saluer', decor: ['bibliotheque', .6] },
+  Filoche: { surnom: 'L\'araignée qui a huit pattes, et c\'est très bien', id: 'filoche', fait: p => objet('bete5', p, { bete: 'araignee', h: .7, borne: 50, humeur: 'joie' }), decor: ['jardin-fleurs', .6], saute: .14 },
+  'Juge Fourmi': { surnom: 'Il compte vite, il réfléchit après', id: 'juge', fait: p => objet('bete5', p, { bete: 'fourmi', h: .75, juge: true, borne: 50 }), decor: ['village-champignons', .6], saute: .16 },
+  'La Brume': { surnom: 'Le petit nuage qui fait des bêtises', id: 'nuage', fait: forme('vilain-nuage', .7), decor: ['marche', .56], saute: .2 },
+  Pause: { surnom: 'L\'escargot qui n\'arrive jamais en retard, juste après', id: 'pause', fait: p => objet('escargot7', p, { h: .95, cadre: .7, borne: 95, ry: 25, tetu: false, dodo: 1.2 }), geste: 'Coucou', decor: ['foret-printemps', .61] },
+  Vitesso: { surnom: 'Le lièvre qui n\'aime pas l\'eau', id: 'vitesso', fait: p => carte('vitesso', .95, p), geste: 'Saut_De_Joie', decor: ['foret-printemps', .61] },
+  Colvert: { surnom: 'Il marche, il nage, il vole, il s\'en vante', id: 'colvert', fait: p => carte('savoirnager', .95, p), geste: 'Fier', decor: ['montagne', .6] },
+  Chevalier: { surnom: 'L\'armure qui rêvait de dire coucou', id: 'chevalier', fait: p => objet('chevalier11', p, { etape: 2, geste: 'coucou', h: 1.35, borne: 40, tetu: false }), decor: ['musee', .56], saute: .15 },
+  Dragon: { surnom: 'L\'allumeur d\'étoiles', id: 'dragon', fait: forme('dragon-bois', 1.05, { dodo: 1.4 }), decor: ['montagne', .53], saute: .12 },
+  Croco: { surnom: 'Le crocodile le plus élégant de la neige', id: 'croco', fait: p => objet('croco10', p, { h: 1.05, borne: 50, humeur: 'doudoune' }), decor: ['foret-hiver', .6], saute: .12 },
+  Harfang: { surnom: 'Dans la neige, personne ne le voit', id: 'harfang', fait: p => bete('harfang-des-neiges', .9, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['foret-hiver', .6] },
+  Citronella: { surnom: 'La scientifique qui pétille', id: 'citronella', fait: p => prof('citron', p), geste: 'Idee', decor: ['laboratoire', .6] },
+  Bourdon: { surnom: 'Le numéro un, un facteur très poilu', id: 'bourdon', fait: p => objet('bourdon18', p, { h: .8, n: 1, borne: 40, dodo: 3, tetu: false }), decor: ['jardin-fleurs', .6], saute: .3 },
+  Cannelle: { surnom: 'La professeure qui défend les bourdons', id: 'cannelle', fait: p => prof('ecureuil', p), geste: 'Saluer', decor: ['potager', .6] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })

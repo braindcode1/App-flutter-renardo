@@ -1,0 +1,40 @@
+{
+ "titre": "Le souffle du dragon enrhumé",
+ "lecon": 209,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : un dragon tousse, et chaque toux éteint une étoile.",
+  "n1": "Tout là-haut, un dragon de bois allume les étoiles en soufflant dessus. Mais depuis mardi, il tousse.",
+  "n2": "Une étoile s'éteint. Puis deux. Puis celle que Noé préférait.",
+  "n3": { "texte": "Quand tu inspires, l'air entre dans tes deux poumons.", "voix": "cours-209", "phrases": [4] },
+  "n4": { "texte": "L'oxygène passe alors dans le sang.", "voix": "cours-209", "phrases": [5] },
+  "n5": { "texte": "Inspire… … … … … expire…", "voix": "cours-209", "phrases": [1, 2] },
+  "n6": "Alors tout le monde a respiré ensemble. Le dragon, Lina, Noé, et même la montagne, un peu.",
+  "n7": "Cette nuit-là, le dragon a ronflé très fort. Et pas une étoile n'a bougé."
+ },
+ "Dragon": {
+  "d1": "A… a… atchoum !",
+  "d2": "Je souffle, je souffle, je souffle… et après, il n'y a plus d'air !",
+  "d3": "Rien à faire. Je suis un dragon vide.",
+  "d4": "Oh ! Ça rentre… et ça sort. C'est bien rangé !",
+  "d5": "Mais quand je dormirai… qui va y penser ?"
+ },
+ "Lina": {
+  "l1": { "texte": "Regarde !", "voix": "avatar-fille-regarde" },
+  "l2": { "texte": "On y va !", "voix": "avatar-fille-on-y-va" },
+  "l3": "Tu souffles tout le temps. Tu as oublié d'inspirer !",
+  "l4": "On inspire, les poumons se remplissent. On expire, ils se vident.",
+  "l5": "Avec nous, doucement !",
+  "l6": "Noé ! Il faut souffler, aussi !",
+  "l7": "Tes poumons ! Ils travaillent même quand tu dors."
+ },
+ "Noé": {
+  "o1": { "texte": "J'ai un peu peur…", "voix": "avatar-garcon-peur" },
+  "o2": { "texte": "J'ai une idée !", "voix": "avatar-garcon-idee" },
+  "o3": "Souffle plus fort ! Moi, sur mes bougies, ça marche.",
+  "o4": { "texte": "Je respire, tout va bien.", "voix": "avatar-garcon-calme" },
+  "o5": "La mienne ! C'est la mienne !"
+ },
+ "Solène": {
+  "s1": "Treizième porte ouverte. Quel beau ciel !"
+ }
+}

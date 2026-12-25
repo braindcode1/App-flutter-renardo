@@ -1,0 +1,43 @@
+{
+ "titre": "L'assiette arc-en-ciel",
+ "lecon": 210,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un marchand de bonbons, et un village qui a mal au ventre.",
+  "n1": "La cuisinière du village n'a qu'une passion : ranger les couleurs avant de les manger.",
+  "n2": "À trois heures, tout le village se tenait le ventre.",
+  "n3": { "texte": "Rouge, vert, violet, orange : cette famille mange l'arc-en-ciel !", "de": "s00e14/n3" },
+  "n4": { "texte": "Les féculents donnent une énergie qui dure.", "de": "s00e14/n4" },
+  "n5": { "texte": "Poisson, œuf, viande ou lentilles : pour bien grandir, on alterne !", "de": "s00e14/n5" },
+  "n6": { "texte": "Lait, yaourt ou fromage : ils apportent du calcium, qui aide tes os à grandir solides.", "de": "s00e14/n6" },
+  "n7": { "texte": "Pour être en forme, mange de tout, avec au moins cinq fruits et légumes par jour. Bois de l'eau, la seule boisson indispensable.", "de": "s00e14/n7" },
+  "n8": "Depuis, au village, on mange un arc-en-ciel par jour. Même quand il pleut. Surtout quand il pleut."
+ },
+ "Fraisie": {
+  "f1": "Rouge avec rouge, vert avec vert. Et personne ne goûte avant moi !",
+  "f2": "C'est un bonbon déguisé.",
+  "f3": "Assieds-toi. Il reste une place. Et du bleu.",
+  "f4": "On ne jette rien. Les bonbons, c'est pour les jours de fête. Et ce soir, c'est fête !"
+ },
+ "Lina": {
+  "l1": { "texte": "J'ai une idée !", "voix": "avatar-fille-idee" },
+  "l2": "Il faut un peu de tout. Chacun apporte une couleur !",
+  "l3": { "texte": "Non, non !", "voix": "avatar-fille-non" },
+  "l4": { "texte": "On danse !", "voix": "avatar-fille-danse" }
+ },
+ "Noé": {
+  "o1": { "texte": "J'ai faim !", "voix": "avatar-garcon-faim" },
+  "o2": { "texte": "J'ai mal au ventre…", "voix": "avatar-garcon-mal-ventre" },
+  "o3": { "texte": "J'ai soif !", "voix": "avatar-garcon-soif" },
+  "o4": { "texte": "Je suis en pleine forme !", "voix": "avatar-garcon-forme" },
+  "o5": { "texte": "Bon appétit !", "voix": "avatar-garcon-bon-appetit" }
+ },
+ "La Brume": {
+  "b1": "Bonbons ! Rien que des bonbons ! Matin, midi et soir !",
+  "b2": "Moi aussi, j'ai mal. Et je n'ai même pas de ventre.",
+  "b3": "Celui-là est vert. C'est un légume ?",
+  "b4": "Oh… Je pleus de toutes les couleurs !"
+ },
+ "Solène": {
+  "s1": "Quatorzième porte ouverte. Et bon appétit, vous tous."
+ }
+}

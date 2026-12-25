@@ -1,0 +1,42 @@
+{
+ "titre": "Le crocodile en doudoune",
+ "lecon": 206,
+ "Narrateur": {
+  "n1": "Dans la forêt de neige, il y a un crocodile en doudoune. Même lui, il trouve ça bizarre.",
+  "n2": "Au désert, c'est pareil. Enfin… c'est le contraire.",
+  "n3": { "texte": "Chaque animal vit dans un milieu qui lui donne nourriture et abri.", "voix": "cours-206", "phrases": [2] },
+  "n4": { "texte": "Le canard a des pattes palmées pour nager dans la mare.", "voix": "cours-206", "phrases": [3] },
+  "n5": "Depuis, la doudoune est à Noé. Dans la poche, il y avait un poisson.",
+  "annonce": "Dimanche prochain… un crocodile qui a très, très froid."
+ },
+ "Croco": {
+  "c1": "J'ai suivi la pancarte. Rivière, eau tiède. Elle est dure, votre eau tiède.",
+  "c2": "J'ai toujours froid. Mais je suis très élégant.",
+  "c3": "Oh… de l'eau ! Du soleil ! Je suis chez moi !",
+  "c4": "Tiens, petit. Moi, je n'en ai plus besoin."
+ },
+ "Harfang": {
+  "h1": "On m'avait promis de la neige. Elle est jaune, et elle brûle.",
+  "h2": "Mon manteau ? Ce sont mes plumes, mon garçon. Ça ne s'enlève pas.",
+  "h3": "Dans la neige, personne ne me voit. Coucou !"
+ },
+ "Lina": {
+  "l1": "Un crocodile ? Dans la neige ?",
+  "l2": "Ce n'est pas le manteau qu'il faut changer. C'est l'endroit !",
+  "l3": { "texte": "On y va !", "voix": "avatar-fille-on-y-va" },
+  "l4": "Regarde ses yeux : tout en haut, pour guetter au-dessus de l'eau !"
+ },
+ "Noé": {
+  "o1": "Et avec mon bonnet ?",
+  "o2": "Vous n'avez qu'à enlever votre manteau !",
+  "o3": { "texte": "J'ai froid !", "voix": "avatar-garcon-froid" },
+  "o4": { "texte": "Merci !", "voix": "avatar-garcon-merci" },
+  "o5": { "texte": "Je suis en pleine forme !", "voix": "avatar-garcon-forme" }
+ },
+ "Flore": {
+  "f1": "Une doudoune garde la chaleur. Mais son corps en fabrique très peu : il se chauffe au soleil."
+ },
+ "Solène": {
+  "s1": "Dixième porte ouverte. Chacun est à sa place."
+ }
+}

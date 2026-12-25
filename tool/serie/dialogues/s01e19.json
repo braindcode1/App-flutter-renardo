@@ -1,0 +1,46 @@
+{
+ "titre": "Les ouvriers trop petits",
+ "lecon": 215,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… des ouvriers si petits qu'ils tiennent dans une cuillère.",
+  "n1": "Dans une cuillère, des millions d'ouvriers travaillent, sans jamais demander de vacances.",
+  "n2": { "texte": "On peut voir les microbes sans microscope.", "voix": "quiz-390-4" },
+  "n3": { "texte": "Ils sont trop petits pour mes yeux, mais ils sont partout autour de nous !", "de": "s00e19/n3" },
+  "n4": { "texte": "Les levures font gonfler le pain.", "de": "s00e19/n4" },
+  "n5": { "texte": "Certains rendent malade, mais beaucoup sont utiles, comme les levures du pain.", "de": "s00e19/n5" },
+  "n6": { "texte": "Je frotte pendant environ trente secondes, puis je rince et je sèche.", "de": "s00e19/n6" },
+  "n8": { "texte": "Merci, les microbes !", "de": "s00e19/n8" },
+  "n7": "Depuis, le petit nuage dit bonjour à sa cuillère. On ne sait jamais qui travaille dedans."
+ },
+ "Lina": {
+  "l1": "Et si on allait les voir, ces microbes ?",
+  "l2": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" },
+  "l3": { "texte": "Bravo, bravo !", "voix": "avatar-fille-bravo" }
+ },
+ "Noé": {
+  "o1": { "texte": "J'ai faim !", "voix": "avatar-garcon-faim" },
+  "o2": "C'est du pain, ça ? On dirait une assiette.",
+  "o3": { "texte": "On y va !", "voix": "avatar-garcon-on-y-va" },
+  "o4": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" },
+  "o5": { "texte": "Un, deux, trois, quatre, cinq !", "voix": "avatar-garcon-compter" }
+ },
+ "La Brume": {
+  "b1": "Des microbes ! Tous méchants ! Jetez la levure !",
+  "b2": "Et les méchants, alors ?",
+  "b3": "Elle gonfle ! Elle gonfle ! C'est un nuage, comme moi ?",
+  "b4": "C'est tout doux. On dirait moi."
+ },
+ "Bruno": {
+  "r1": "Sans levure, mon pain reste tout plat.",
+  "r2": "Le premier morceau est pour toi, petit.",
+  "r3": { "texte": "Délicieux aussi.", "de": "s01e06/b2" }
+ },
+ "Citronella": {
+  "c1": "Ah non ! Pour les voir, il faut un microscope. Approchez !",
+  "c2": "Les levures mangent les sucres de la pâte, et elles soufflent des bulles de gaz.",
+  "c3": "Contre ceux-là : de l'eau et du savon !"
+ },
+ "Solène": {
+  "s1": "Dix-neuvième porte ouverte. Merci, les tout-petits."
+ }
+}

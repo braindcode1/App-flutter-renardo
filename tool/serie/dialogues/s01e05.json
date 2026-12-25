@@ -1,0 +1,45 @@
+{
+ "titre": "Le procès de l'araignée",
+ "lecon": 201,
+ "Narrateur": {
+  "n1": "Au jardin, à la fraîche, Filoche répare sa toile. Vingt-sept passages. Jamais un de plus.",
+  "n2": { "texte": "Soulève doucement une pierre : tout un petit peuple vit dessous !", "voix": "cours-201", "phrases": [1] },
+  "n3": "Et ce petit peuple a un tribunal.",
+  "n4": { "texte": "Un insecte a six pattes, comme la fourmi et la coccinelle.", "voix": "cours-201", "phrases": [2] },
+  "n5": { "texte": "L'araignée a huit pattes : ce n'est pas un insecte.", "voix": "cours-201", "phrases": [3] },
+  "n6": "Ce soir-là, Filoche a fait un vingt-huitième passage. Pour le plaisir.",
+  "annonce": "Dimanche prochain… une araignée, et deux pattes de trop !"
+ },
+ "Juge Fourmi": {
+  "j1": "Halte ! Huit pattes ? Tu en as volé deux !",
+  "j2": "Huit moins six : deux. Deux pattes volées !",
+  "j3": "Je vois toujours huit pattes. Dont deux qui sentent le pied.",
+  "j4": "L'escargot ? Zéro.",
+  "j5": "Six ! Quel scandale ! Ah… non.",
+  "j6": "Au secours ! Ça colle ! Elle va me manger !",
+  "j7": "Pardon, madame. Nous avons bien compté. Mais nous avons mal réfléchi."
+ },
+ "Filoche": {
+  "f1": "Volé ? Mais… ce sont les miennes !",
+  "f2": "Je veux bien en rendre deux. Mais je ne sais pas lesquelles.",
+  "f3": "Vous avez de la chance, monsieur le juge. J'ai déjà déjeuné.",
+  "f4": "Tenez : un fil. Le plus solide."
+ },
+ "Lina": {
+  "l1": { "texte": "J'ai une question !", "voix": "avatar-fille-question" },
+  "l2": "Monsieur le juge, combien de pattes a l'escargot ?",
+  "l3": "Alors, on lui en a volé six ?",
+  "l4": "Il n'a rien perdu : ce n'est pas un insecte. Et Filoche non plus !",
+  "l5": { "texte": "Bravo, bravo !", "voix": "avatar-fille-bravo" }
+ },
+ "Noé": {
+  "o1": { "texte": "Un, deux, trois, quatre, cinq !", "voix": "avatar-garcon-compter" },
+  "o2": "Six, sept, huit. Aïe.",
+  "o3": { "texte": "J'ai une idée !", "voix": "avatar-garcon-idee" },
+  "o4": "On cache deux pattes dans mes chaussettes !",
+  "o5": { "texte": "C'est trop drôle !", "voix": "avatar-garcon-drole" }
+ },
+ "Solène": {
+  "s1": "Cinquième porte ouverte. Merci, Filoche."
+ }
+}

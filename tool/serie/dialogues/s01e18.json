@@ -1,0 +1,43 @@
+{
+ "titre": "Le dernier bourdon",
+ "lecon": 214,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : un bourdon cherche un bourdon. Depuis trois jours.",
+  "n1": "Le bourdon numéro un cherche le bourdon numéro deux. Cela fait trois jours. Il a même regardé dans une chaussette.",
+  "n2": { "texte": "L'abeille transporte le pollen d'une fleur à l'autre : c'est la pollinisation.", "voix": "cours-507", "phrases": [4] },
+  "n3": { "texte": "Ensuite, la fleur peut devenir un fruit.", "voix": "cours-507", "phrases": [5] },
+  "n4": { "texte": "La biodiversité, c'est la variété de tous les êtres vivants.", "voix": "cours-214", "phrases": [2] },
+  "n5": { "texte": "Chacun peut la protéger avec des gestes simples.", "voix": "cours-214", "phrases": [3] },
+  "n6": { "texte": "On ne laisse aucun déchet : la nature n’est pas une poubelle.", "voix": "dit-valise-du-voyageur-51" },
+  "n7": "Un jour passe. Puis vingt. L'herbe pousse, et le bourdon attend.",
+  "n8": "Numéro deux n'était pas perdu. Il cherchait des fleurs, un peu plus loin.",
+  "n9": "Depuis, le jardin fait un bruit tout rond."
+ },
+ "Bourdon": {
+  "b1": "Numéro deux ? C'est vous ?",
+  "b2": "Non. Vous êtes trop grand. Et vous n'avez pas de rayures.",
+  "b3": "Regardez ce jardin. Tout est tondu, tout est propre. Même mon ventre est vide.",
+  "b4": "Et le bourdon aussi ! Je suis un facteur très poilu.",
+  "b5": "Numéro deux ! Et trois, et quatre, et cinq… Toute la famille !",
+  "b6": "Vous, monsieur Noé, vous serez le numéro treize."
+ },
+ "Lina": {
+  "l1": "Il n'y a plus une seule fleur sauvage !",
+  "l2": { "texte": "J'ai une idée !", "voix": "avatar-fille-idee" },
+  "l3": "On laisse un coin d'herbes hautes, et on sème des fleurs !",
+  "l4": { "texte": "Regarde !", "voix": "avatar-fille-regarde" }
+ },
+ "Noé": {
+  "o1": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" },
+  "o2": { "texte": "Non, non !", "voix": "avatar-garcon-non" },
+  "o3": "Plus de pommes ? On commence quand ?",
+  "o4": { "texte": "C'est moi qui l'ai fait !", "voix": "avatar-garcon-moi-fait" },
+  "o5": { "texte": "Attention, je m'envole !", "voix": "avatar-garcon-avion" }
+ },
+ "Cannelle": {
+  "c1": "Sans fleurs, plus de bourdons. Et sans bourdons, beaucoup moins de pommes !"
+ },
+ "Solène": {
+  "s1": "Dix-huitième porte ouverte. Ça bourdonne jusqu'ici !"
+ }
+}

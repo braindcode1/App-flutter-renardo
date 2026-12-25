@@ -1,0 +1,33 @@
+{
+ "titre": "Le fil invisible",
+ "lecon": 212,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : un roi coupe l'herbe, et c'est un héron qui a faim.",
+  "n1": "Le Roi Caillasse aime les choses bien rangées. Ce matin, il a rangé la prairie.",
+  "n2": "Plus d'herbe : le criquet est parti. Plus de criquet : la grenouille est partie. Et le héron a le ventre vide.",
+  "n3": { "texte": "Une chaîne alimentaire commence par une plante. Ensuite, chacun est mangé par le suivant.", "voix": "dit-chaine-alimentaire-1", "phrases": [2, 3] },
+  "n5": "Il a plu. Il a fait soleil. Et un matin, le fil s'est retendu.",
+  "n6": "Depuis, le Roi a un fil au poignet. Il ne l'enlève jamais."
+ },
+ "Lina": {
+  "l1": "Regarde ! Il y a un fil. Il les relie tous.",
+  "l2": "Si un maillon disparaît, toute la chaîne est perturbée.",
+  "l3": "Il faut replanter l'herbe !",
+  "l4": "Voilà. Maintenant, si."
+ },
+ "Noé": {
+  "o1": "Tenez, monsieur le héron. C'est au fromage.",
+  "o2": "J'ai peint les cailloux en vert ! Il va peut-être croire que…",
+  "o3": { "texte": "Ah, j'ai compris !", "voix": "avatar-garcon-compris" },
+  "o4": { "texte": "Youpi !", "voix": "avatar-garcon-youpi" }
+ },
+ "Riko": { "r1": { "texte": "Bravo, bravo !", "voix": "avatar-homme-bravo" } },
+ "Roi Caillasse": {
+  "k1": "Voilà. Un tapis. Rien ne dépasse.",
+  "k2": "Je n'ai coupé que de l'herbe !",
+  "k3": "Un seul brin… et tout tombe.",
+  "k4": "Et moi ? Je ne suis au bout d'aucun fil.",
+  "k5": "Ça tire un peu. C'est agréable."
+ },
+ "Solène": { "s1": "Seizième porte ouverte. Elle ne tenait qu'à un fil." }
+}

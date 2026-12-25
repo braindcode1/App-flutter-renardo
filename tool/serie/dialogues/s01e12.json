@@ -1,0 +1,40 @@
+{
+ "titre": "Le toboggan de la tartine",
+ "lecon": 208,
+ "Narrateur": {
+  "n1": "Une tartine tombe toujours du mauvais côté. Celle-ci tombe du bon : dans la bouche d'un ours.",
+  "n2": "Les dents coupent, écrasent. La salive mouille tout.",
+  "n3": "L'estomac, c'est un pétrin. Il malaxe, il malaxe…",
+  "n4": { "texte": "Les nutriments passent ensuite dans le sang pour nourrir tout le corps.", "voix": "cours-208", "phrases": [3] },
+  "n5": { "texte": "Les aliments passent par la bouche, l'œsophage, l'estomac et l'intestin.", "voix": "cours-208", "phrases": [2] },
+  "n6": "Ce soir-là, Bruno a mangé sa tartine plus lentement. Par politesse.",
+  "annonce": "Dimanche prochain… Lina et Noé vont visiter un ventre. De l'intérieur."
+ },
+ "Bruno": {
+  "b1": "Elle est bonne, cette confiture. Elle brille, même.",
+  "b2": "Oh… Ça gargouille. Ce n'est pas très poli, mais c'est normal.",
+  "b3": "Atchoum !",
+  "b4": "Ce qui reste va aux toilettes. Et ça, c'est privé."
+ },
+ "Lina": {
+  "l1": "Bruno ! Tu as avalé l'éclat de lumière !",
+  "l2": "C'est l'œsophage ! Ses muscles nous poussent vers le bas.",
+  "l3": "Regarde ! La tartine est devenue toute petite. Elle nourrit Bruno !",
+  "l4": "Je l'ai ! L'éclat, lui, ne se mange pas."
+ },
+ "Noé": {
+  "o1": "Adieu, la tartine. Elle était jeune.",
+  "o2": "C'est un long tuyau. Il est replié comme mes chaussettes.",
+  "o3": "Et le reste, il va où ?",
+  "o4": { "texte": "J'ai un peu peur…", "voix": "avatar-garcon-peur" },
+  "o5": { "texte": "Youpi !", "voix": "avatar-garcon-youpi" },
+  "o6": { "texte": "J'ai faim !", "voix": "avatar-garcon-faim" }
+ },
+ "Riko": {
+  "r1": "Je vous rends tout petits. Suivez la tartine !",
+  "r2": { "texte": "Abracadabra !", "voix": "avatar-homme-magie" }
+ },
+ "Solène": {
+  "s1": "Douzième porte ouverte. Et bon appétit."
+ }
+}

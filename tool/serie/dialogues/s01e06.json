@@ -1,0 +1,85 @@
+{
+ "titre": "Le banquet des trois assiettes",
+ "lecon": 202,
+ "Narrateur": {
+  "annonce": "Dimanche prochain : une course… et personne ne veut gagner tout seul.",
+  "n1": "Trois assiettes, trois invités, et sur la nappe, un silence de cuillère.",
+  "n2": "Personne n'a vu la Piquante changer les assiettes. Personne, sauf vous.",
+  "n3": "Le lapin regarde le poisson. Le poisson regarde le lapin.",
+  "n4": {
+   "texte": "Le lapin est herbivore et le loup est carnivore.",
+   "voix": "cours-202",
+   "phrases": [
+    2
+   ]
+  },
+  "n5": {
+   "texte": "Le sanglier est omnivore : il mange des plantes et des petits animaux.",
+   "voix": "cours-202",
+   "phrases": [
+    3
+   ]
+  },
+  "n6": {
+   "texte": "Une carotte crue fait du bruit quand on la croque.",
+   "voix": "quiz-391-3"
+  },
+  "n7": "La Piquante baisse le nez. Trois invités, trois assiettes. Pas une pour elle.",
+  "n8": "Ce soir-là, au banquet des trois assiettes, il y en avait quatre."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-fille-bon-appetit"
+  },
+  "l2": "Attends… Quelqu'un a mélangé les assiettes !",
+  "l3": "Arrête, Noé ! Regarde plutôt leur bouche.",
+  "l4": "Le lapin a des dents pour couper l'herbe, et pour la broyer.",
+  "l5": "Papi Hulot a un bec crochu, pour attraper des petites bêtes.",
+  "l6": "Et Bruno… des crocs devant, des dents plates au fond. Les deux !",
+  "l7": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l8": "C'est toi qui as tout mélangé ? Pourquoi ?"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o2": "Oh ! Des spaghettis !",
+  "o3": {
+   "texte": "J'ai mal au ventre…",
+   "voix": "avatar-garcon-mal-ventre"
+  },
+  "o4": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-garcon-idee"
+  },
+  "o5": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  },
+  "o6": {
+   "texte": "Viens avec moi !",
+   "voix": "avatar-garcon-viens"
+  }
+ },
+ "Papi Hulot": {
+  "h1": "Une carotte ? Ça s'attrape par quel bout ?",
+  "h2": {
+   "texte": "Des vers de terre. Avec un peu de mousse.",
+   "de": "s01e01/h4"
+  }
+ },
+ "Bruno": {
+  "b1": "Moi ? C'est délicieux.",
+  "b2": "Délicieux aussi.",
+  "b3": "Herbivore : des plantes. Carnivore : des animaux. Omnivore : les deux. Et le dessert !",
+  "b4": "Et moi, je finirai les restes."
+ },
+ "Solène": {
+  "s1": "Sixième porte ouverte. Il y a toujours une place à table."
+ }
+}
