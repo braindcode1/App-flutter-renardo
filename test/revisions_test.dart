@@ -152,7 +152,7 @@ void main() {
     await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranBilan(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     expect(find.textContaining('Rien cette semaine'), findsOneWidget);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('ajouter-enfant')));
     await t.pumpAndSettle();

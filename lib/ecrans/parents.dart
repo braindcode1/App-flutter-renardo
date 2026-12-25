@@ -205,12 +205,12 @@ class Parents extends StatelessWidget {
           ListTile(
             key: const Key('enfants'),
             leading: const _Pastille(Icons.groups_rounded, Couleurs.bleu),
-            title: const Text('Mes enfants', style: TextStyle(fontWeight: FontWeight.w800)),
-            subtitle: Text(progres.profils.length == 1 ? 'Ajoutez un frère ou une sœur' : progres.profils.map((p) => p.nom).join(', ')),
+            title: const Text('Mes enfants et leur classe', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(progres.profils.length == 1 && progres.niveauScolaire == null ? 'Choisissez la classe, ajoutez un frère ou une sœur' : progres.profils.map((p) => p.niveau == null ? p.nom : '${p.nom} (${p.niveau!.libelle})').join(', ')),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () async {
               if (!await accordAdulte(context, progres, raison: 'Les enfants sont gérés par un adulte.') || !context.mounted) return;
-              await Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranEnfants(progres: progres)));
+              await Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranEnfants(contenu: contenu, progres: progres)));
             },
           ),
           const Divider(height: 1, indent: 72),

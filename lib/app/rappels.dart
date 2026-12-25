@@ -9,7 +9,9 @@ import 'package:timezone/timezone.dart' as tz;
 
 import '../data/contenu.dart';
 import '../data/defi.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 
 /// Un texte de notification : titre et message.
 typedef TexteRappel = ({String titre, String texte});
@@ -22,6 +24,18 @@ abstract final class TextesRappel {
     texte:
         'Aujourd\'hui : la leçon « ${d.lecon.titre} », puis le jeu « ${d.jeu.titre} ». '
         '${serie > 0 ? 'Déjà $serie jour${serie > 1 ? 's' : ''} de suite, bravo !' : '1 jour, 1 leçon, 1 jeu : on y va ?'}',
+  );
+
+  /// En juin : la classe est finie, un adulte choisit la suite.
+  static TexteRappel passage(Profil p, NiveauScolaire suivant) => (
+    titre: '${p.surnom.isEmpty ? 'Tu as' : '${p.surnom} a'} fini ${p.niveau!.avecArticle} ! 🎓',
+    texte: 'Bravo pour cette année ! Avec un adulte, choisis la suite : ${suivant.avecArticle} t\'attend.',
+  );
+
+  /// À la rentrée, si rien n'est encore décidé.
+  static TexteRappel rentree(Profil p, NiveauScolaire suivant) => (
+    titre: 'C\'est la rentrée ! 🎒',
+    texte: '${p.surnom.isEmpty ? 'Tu passes' : '${p.surnom} passe'} en ${suivant.nom} ? Un adulte peut changer la classe dans Riko.',
   );
 
   static const suivants = <TexteRappel>[
@@ -41,9 +55,37 @@ abstract final class Rappels {
   static bool actif = !kIsWeb;
   static const heure = 17;
   static const _premierId = 1700; // 1700 à 1706 : aujourd'hui et les six jours suivants
+  static const _premierPassage = 1720; // 1720 à 1723 : juin, un par enfant ; 1730 à 1733 : la rentrée
   static final _plugin = FlutterLocalNotificationsPlugin();
   static bool _pret = false;
   static Timer? _attente;
+
+  static NotificationDetails _detailsPassage(TexteRappel t) => NotificationDetails(
+    android: AndroidNotificationDetails(
+      'changer_de_classe',
+      'Changer de classe',
+      channelDescription: 'En juin, Riko propose la classe suivante. Un adulte décide.',
+      icon: 'ic_stat_defi',
+      color: const Color(0xFFE8731A),
+      largeIcon: const DrawableResourceAndroidBitmap('renardeau_notif'),
+      styleInformation: BigTextStyleInformation(t.texte),
+      category: AndroidNotificationCategory.reminder,
+    ),
+    iOS: const DarwinNotificationDetails(),
+  );
+
+  /// Le passage de classe de chaque enfant : le 15 juin, puis le 1er septembre si l'adulte n'a encore rien décidé.
+  static List<(int, DateTime, TexteRappel)> programmePassages(Progres p, DateTime maintenant) => [
+    if (p.rappelPassage)
+      for (final e in p.profils)
+        if ((e.niveau?.suivant, p.scolaritePour(e.id).lastOrNull) case (final suivant?, final derniere?)) ...[
+          for (final (id, quand, t) in [
+            (_premierPassage + e.rang, Scolarite.jourDuPassage(derniere.annee), TextesRappel.passage(e, suivant)),
+            (_premierPassage + 10 + e.rang, Scolarite.jourDeRentree(derniere.annee), TextesRappel.rentree(e, suivant)),
+          ])
+            if (quand.isAfter(maintenant)) (id, quand, t),
+        ],
+  ];
 
   static NotificationDetails _details(TexteRappel t) => NotificationDetails(
     android: AndroidNotificationDetails(
@@ -127,8 +169,23 @@ abstract final class Rappels {
       for (var i = 0; i < 7; i++) {
         await _plugin.cancel(id: _premierId + i);
       }
-      if (!p.rappelDefi) return;
       final maintenant = DateTime.now();
+      for (var i = 0; i < Profils.maximum; i++) {
+        await _plugin.cancel(id: _premierPassage + i);
+        await _plugin.cancel(id: _premierPassage + 10 + i);
+      }
+      for (final (id, quand, t) in programmePassages(p, maintenant)) {
+        await _plugin.zonedSchedule(
+          id: id,
+          scheduledDate: tz.TZDateTime(tz.local, quand.year, quand.month, quand.day, quand.hour),
+          notificationDetails: _detailsPassage(t),
+          androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+          title: t.titre,
+          body: t.texte,
+          payload: 'classe',
+        );
+      }
+      if (!p.rappelDefi) return;
       for (final (i, quand, t) in programme(c, p, maintenant)) {
         await _plugin.zonedSchedule(
           id: _premierId + i,

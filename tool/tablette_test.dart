@@ -117,7 +117,7 @@ void main() {
     'livre': (p) => app(EcranLivre(livre: Livre.values.first, classe: classes.firstWhere((c) => c.age != null), contenu: contenu, progres: p)),
     'kit': (p) => app(EcranKit(kit: kits.first, contenu: contenu, progres: p)),
     'personnages': (p) => app(EcranPersonnages(progres: p)),
-    'enfants': (p) => app(EcranEnfants(progres: p)),
+    'enfants': (p) => app(EcranEnfants(contenu: contenu, progres: p)),
     'bilan': (p) => app(EcranBilan(contenu: contenu, progres: p)),
     'atelier': (p) => app(Atelier(progres: p)),
     'salle': (p) => app(Scaffold(body: FeuilleSalle(salle: contenu.salles.firstWhere((s) => s.id == 'cultures'), contenu: contenu, progres: p))),

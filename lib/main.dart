@@ -9,13 +9,16 @@ import 'data/contenu.dart';
 import 'data/kits.dart';
 import 'data/monde.dart';
 import 'data/controle_parental.dart';
+import 'data/profils.dart';
 import 'data/progres.dart';
+import 'data/scolarite.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/classes.dart';
 import 'ecrans/ecole.dart';
 import 'ecrans/jeux.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
+import 'ecrans/scolarite.dart';
 import 'ecrans/visite.dart';
 import 'widgets/sons.dart';
 import 'widgets/voix.dart';
@@ -34,6 +37,7 @@ Future<void> main() async {
   Sons.permis = () => progres.sonsCircuit;
   Equipe.lire(progres);
   progres.addListener(() => Equipe.lire(progres)); // un autre enfant : son guide
+  await progres.preparerScolarite();
   await Album.charger();
   await chargerKits();
   await CarteDevoir.charger();
@@ -76,6 +80,9 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   /// L'animation d'ouverture (coupée dans les tests, comme la voix).
   bool ouverture = Voix.disponible;
 
+  /// Plusieurs enfants : chacun choisit son portrait, et arrive dans sa classe.
+  late bool quiJoue = widget.progres.profils.length > 1;
+
   @override
   void initState() {
     super.initState();
@@ -112,6 +119,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
                     pages: pagesAccueil,
                     progres: widget.progres,
                     demanderSurnom: true,
+                    demanderClasse: true,
                     creerAvatar: true,
                     // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)
                     onFini: () async {
@@ -120,6 +128,8 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
                       if (mounted) setState(() => presentation = false);
                     },
                   )
+                : quiJoue
+                ? EcranQuiJoue(key: const ValueKey('qui-joue'), progres: widget.progres, onChoisi: () => setState(() => quiJoue = false))
                 : Coquille(key: const ValueKey('app'), contenu: widget.contenu, progres: widget.progres, ongletInitial: widget.ongletInitial),
       );
 }

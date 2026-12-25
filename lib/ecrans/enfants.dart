@@ -2,11 +2,14 @@ import 'package:flutter/material.dart';
 
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/contenu.dart';
 import '../data/controle_parental.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../widgets/communs.dart';
 import '../widgets/saisie_code.dart';
+import 'scolarite.dart';
 
 /// Le portrait d'un enfant : une image officielle de Renardeau dans sa couleur.
 class Portrait extends StatelessWidget {
@@ -48,6 +51,7 @@ Future<void> changerEnfant(BuildContext context, Progres progres) async {
                     Portrait(p, taille: 88),
                     const SizedBox(height: 8),
                     Text(p.nom, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: p.couleur)),
+                    if (p.niveau case final n?) Text(n.classe.libelle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
                   ]),
                 ),
               ),
@@ -56,15 +60,22 @@ Future<void> changerEnfant(BuildContext context, Progres progres) async {
       ),
     ),
   );
-  if (id == null || id == progres.profilActif || !context.mounted) return;
-  final limite = progres.profils.any((p) => ControleParental(progres, profil: p.id).limiteMinutes > 0);
-  if (limite && !await demanderCode(context, progres, raison: 'Pour changer d\'enfant')) return;
-  await progres.choisirProfil(id);
+  if (id != null && context.mounted) await prendreEnfant(context, progres, id);
 }
 
-/// Les enfants de la famille : ajouter, renommer, retirer. Ouvert depuis l'espace Parents, avec l'accord d'un adulte.
+/// Donne l'appareil à cet enfant. Faux : l'adulte n'a pas donné son accord.
+Future<bool> prendreEnfant(BuildContext context, Progres progres, String id) async {
+  if (id == progres.profilActif) return true;
+  final limite = progres.profils.any((p) => ControleParental(progres, profil: p.id).limiteMinutes > 0);
+  if (limite && !await demanderCode(context, progres, raison: 'Pour changer d\'enfant')) return false;
+  await progres.choisirProfil(id);
+  return true;
+}
+
+/// Les enfants de la famille : ajouter, renommer, retirer, et choisir la classe de chacun. Ouvert depuis l'espace Parents, avec l'accord d'un adulte.
 class EcranEnfants extends StatelessWidget {
-  const EcranEnfants({super.key, required this.progres});
+  const EcranEnfants({super.key, required this.contenu, required this.progres});
+  final Contenu contenu;
   final Progres progres;
 
   Future<String?> _surnom(BuildContext context, String titre, String avant) {
@@ -109,7 +120,7 @@ class EcranEnfants extends StatelessWidget {
         body: ListenableBuilder(
           listenable: progres,
           builder: (context, _) => Colonne(child: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
-            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps. La classe choisie adapte les conseils de Riko, sans fermer les autres cours.', style: Theme.of(context).textTheme.bodyMedium),
+            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps. Sa classe choisit ses cours et ses jeux, sans fermer les autres.', style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 14),
             for (final p in progres.profils) ...[
               Carte(
@@ -122,20 +133,17 @@ class EcranEnfants extends StatelessWidget {
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(p.nom, style: Theme.of(context).textTheme.titleLarge),
                       Text(p.id == progres.profilActif ? 'Joue en ce moment' : 'En attente de son tour', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
-                      DropdownButton<String>(
+                      const SizedBox(height: 6),
+                      FilledButton.icon(
                         key: Key('niveau-${p.rang}'),
-                        value: p.niveau?.name ?? 'libre',
-                        isExpanded: true,
-                        items: [
-                          const DropdownMenuItem(value: 'libre', child: Text('Tous les niveaux')),
-                          for (final n in NiveauScolaire.values)
-                            DropdownMenuItem(value: n.name, child: Text('Classe : ${n.libelle}')),
-                        ],
-                        onChanged: (id) {
-                          if (id == null) return;
-                          final niveau = NiveauScolaire.values.where((n) => n.name == id).firstOrNull;
-                          progres.changerNiveauScolaire(p.id, niveau);
-                        },
+                        style: FilledButton.styleFrom(backgroundColor: p.niveau == null ? Couleurs.orange : couleurDeClasse(p.niveau!), padding: const EdgeInsets.symmetric(horizontal: 14)),
+                        icon: Icon(progres.passagePour(p.id) != null ? Icons.celebration_rounded : Icons.school_rounded, size: 20),
+                        label: Text(switch ((p.niveau, progres.passagePour(p.id))) {
+                          (null, _) => 'Choisir sa classe',
+                          (final n?, null) => 'Classe : ${n.libelle}',
+                          (final n?, final s?) => '${n.libelle} fini : passer en ${s.nom} ?',
+                        }),
+                        onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranScolarite(contenu: contenu, progres: progres, id: p.id))),
                       ),
                     ]),
                   ),
@@ -162,7 +170,11 @@ class EcranEnfants extends StatelessWidget {
                 label: const Text('Ajouter un enfant'),
                 onPressed: () async {
                   final s = await _surnom(context, 'Surnom de l\'enfant', '');
-                  if (s != null) await progres.ajouterProfil(s);
+                  if (s == null) return;
+                  final id = await progres.ajouterProfil(s);
+                  if (id == null || !context.mounted) return;
+                  final n = await demanderClasse(context, titre: s.trim().isEmpty ? 'Quelle est sa classe ?' : 'En quelle classe est ${s.trim()} ?');
+                  if (n != null) await progres.changerNiveauScolaire(id, n);
                 },
               ),
             if (progres.profils.length == 1) ...[

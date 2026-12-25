@@ -255,11 +255,13 @@ void main() {
 
   testWidgets('la classe se choisit dans la fiche parentale de chaque enfant', (t) async {
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('niveau-0')));
     await t.pumpAndSettle();
-    await t.tap(find.text('Classe : CE2').last);
+    await t.tap(find.byKey(const Key('changer-classe')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('choix-ce2')));
     await t.pumpAndSettle();
     expect(p.niveauScolaire, NiveauScolaire.ce2);
   });
