@@ -68,6 +68,14 @@ export function creerGourmand(S) {
     for (let k = 0, i = 0; k < 400 && i < 18; k++) { const a = k * 2.39996, r = 8 + (k * 7.3) % (plan.rayon - 15), x = Math.sin(a) * r, z = Math.cos(a) * r, [, R] = GEANTS[i % 6]; if (plan.auChemin(x, z) < R + 2.4 || Math.abs(Math.hypot(x, z) - plan.anneau) < R + 3.4 || plan.plats.some((p) => Math.hypot(p.x - x, p.z - z) < p.r + R + 0.4) || plan.lieux.some((l) => Math.abs(l.x - x) < 11 + R && z > l.z - 9 && z < l.z + 19) || mis.some((m) => Math.hypot(m[0] - x, m[1] - z) < 9) || plan.hauteur(x, z) < plan.mer + 0.9) continue; const o = M[i % 6]?.clone(); if (o) { o.scale.setScalar(0.85 + (i % 3) * 0.2); S.poser(o, x, z, a * 1.7, -0.1); S.caches(o, 95); S.mur(x, z, R); mis.push([x, z]); } i++; }
   }
 
+  /** L'entrée du pays, à l'accueil : la grande marmite au bord du chemin de l'Arbre-Livre, et Fraisie qui invite. */
+  async function porte(plan) {
+    const monde = S.monde, x = 7, z = 13.4, cap = -0.62, corps = await brut('maison-m-cuisine'); if (!corps || monde.plan !== plan || S.monde !== monde) return; corps.scale.setScalar(0.74);
+    S.poser(corps, x, z, cap, -0.03); S.mur(x, z, 2.5); const px = x + Math.sin(cap) * 3.5, pz = z + Math.cos(cap) * 3.5, entrer = () => { sons.clic(); return S.aller('gourmand'); };
+    const e = S.horsFilm(S.texte('La cantine', 'le pays Gourmand', '#e07a1f')); e.position.set(x, plan.base + 6, z); e.scale.multiplyScalar(0.75); monde.groupe.add(e); S.objet(px, pz, 2.2, ['Entrer', 'Le pays Gourmand'], entrer, { icone: 'gourmand', type: 'arche', monde: 'gourmand' });
+    void (async () => { const g = await charger('/3d/renardeau.glb?perso=fraise').catch(() => null); if (!g || S.monde !== monde) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.6), fx = px - 1.5, fz = pz - 1.3, mx = new THREE.AnimationMixer(o), an = g.animations.find((k) => k.name === 'Wave_One_Hand') || g.animations[0]; o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); S.poser(o, fx, fz, -0.3); S.mur(fx, fz, 0.35); if (an) mx.clipAction(an).play(); monde.mixers.push(mx); })();
+  }
+
   /** Construit le pays : appelé par la scène quand le sol est prêt. */
   async function batir(plan) {
     await Promise.all([...plan.lieux.map((l) => lieu(plan, l)), chateau(plan), geants(plan)]); const monde = S.monde; if (monde.plan !== plan) return;
@@ -76,5 +84,5 @@ export function creerGourmand(S) {
   }
   const FILM = { titre: 'Le pays Gourmand', sous: 'Bienvenue à table', plans: [{ p: 'large', t: 'Au pays Gourmand, les chemins sentent le pain chaud, et les fraises sont plus grandes que toi.' }, { p: 'village', i: 0, t: "Ici, chaque pierre cache une vraie recette de la cantine. On la cuisine avec un adulte." }, { p: 'village', i: 2, t: 'Au marché, ta liste de courses t\'attend. Au potager, on rencontre les aliments de saison.' }, { p: 'large2', t: 'Et tout là-haut, le château-gâteau garde la grande cuisine. Tu viens ?' }] };
   const conseil = () => { const G = S.donnees.gourmand; return !G ? 'Cinq lieux à visiter' : G.cuisinees ? `${G.cuisinees} recette${G.cuisinees > 1 ? 's' : ''} cuisinée${G.cuisinees > 1 ? 's' : ''}` : 'Choisis ta première recette'; };
-  return { preparer, batir, conseil, film: FILM, partir };
+  return { preparer, porte, batir, conseil, film: FILM, partir };
 }
