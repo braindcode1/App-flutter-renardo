@@ -445,8 +445,10 @@ async function batir(id, restaurer = false) {
   }
   monde = { id, plan, piste: plan.piste || (plan.anneau ? pisteAnneau(plan.anneau) : null), groupe: new THREE.Group(), objets: [], murs: [], passerelles: [], feuillages: [], couverts: [], gens: null, majs: [], mixers: [], aPrendre: [], lointains: [], suivis: 0 };
   scene.add(monde.groupe);
+  document.body.classList.toggle('gourmand', id === 'gourmand');
+  document.body.classList.remove('gourmand-proche');
   grand?.fermer(); ambiance.intensity = 0.95; soleil.intensity = 3.1;
-  scene.fog = new THREE.Fog(style.brume, plan.grand ? 80 : 38, plan.grand ? 238 : 165); soleil.color.set(style.soleil); ambiance.color.set(style.bas).lerp(new THREE.Color('#ffffff'), 0.55); cam.distance = id === 'arbre' ? 10.5 : id === 'harmonie' ? 10 : 8.4; cam.recul = cam.distance; cam.hauteur = id === 'arbre' ? 0.3 : 0.38; ambiance.groundColor.set(style.herbe[1]);
+  scene.fog = new THREE.Fog(style.brume, plan.grand ? 80 : 38, plan.grand ? 238 : 165); soleil.color.set(style.soleil); ambiance.color.set(style.bas).lerp(new THREE.Color('#ffffff'), 0.55); cam.distance = id === 'arbre' ? 10.5 : id === 'harmonie' ? 10 : id === 'gourmand' ? 10.1 : 8.4; cam.recul = cam.distance; cam.hauteur = id === 'arbre' ? 0.3 : id === 'gourmand' ? 0.32 : 0.38; ambiance.groundColor.set(style.herbe[1]);
   const [voute, sol2] = await Promise.all([M.ciel(peau), M.matiereSol(peau)]);
   monde.ciel = voute; scene.environment?.dispose?.(); scene.environment = M.lumiereDuCiel(renderer, voute).texture; scene.environmentIntensity = 0.55;
   monde.groupe.add(monde.ciel); if (!plan.grand) monde.groupe.add(D.terrain(plan, style, sol2), M.mer(plan, style));
@@ -780,14 +782,20 @@ function filmer(dt) {
   const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas + (joueur.vehicule?.userData.hauteur ? joueur.vehicule.userData.hauteur - 0.38 : 0); // sous un tunnel, la caméra descend et se rapproche
   // un arbre ou un mur entre la caméra et lui : la caméra se rapproche
   let d = (kart.actif ? 8.6 + Math.min(2, joueur.vitesse * 0.1) : joueur.vehicule?.userData.recul || cam.distance) * (debout ? 1 : 0.85);
-  const champ = (debout ? 58 : 46) + (kart.actif ? Math.min(17, Math.max(0, joueur.vitesse - 6) * 0.95) : 0); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix(); }
+  const champ = (debout ? 58 : 46) + (monde.id === 'gourmand' && !kart.actif && !joueur.vehicule ? 6 : 0) + (kart.actif ? Math.min(17, Math.max(0, joueur.vitesse - 6) * 0.95) : 0); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix(); }
   d += (3.9 - d) * cam.bas;
   if (cam.bas < 0.3 && !joueur.vehicule && !grand?.dedans()) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
   if (!joueur.vehicule) for (const [fx, fz, fr] of monde.feuillages) { const ex = fx - joueur.x, ez = fz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)); if (le > 0 && le < d + fr && cote < fr) d = Math.max(3.4, Math.min(d, le - Math.sqrt(Math.max(0, fr * fr - cote * cote)))); }
   // elle s'approche en douceur, et attend un peu avant de reculer : plus de va-et-vient en longeant les arbres
   cam.recul ??= d; if (d < cam.recul - 0.05) cam.attend = 0.7; else cam.attend = Math.max(0, (cam.attend || 0) - dt); if (d < cam.recul || !cam.attend) cam.recul += (d - cam.recul) * doux(d < cam.recul ? 6 : 1.6, dt); d = cam.recul;
   const x = joueur.x + Math.sin(cam.lacet) * Math.cos(h) * d, z = joueur.z + Math.cos(cam.lacet) * Math.cos(h) * d;
-  cam.cible.lerp(cam.but.set(joueur.x, joueur.y + 1.45 + joueur.air * 0.35, joueur.z), doux(12, dt));
+  // Au Pays Gourmand, cadrer aussi la pierre et sa photo près de l'enfant.
+  // Une rotation manuelle ou un déplacement en kart garde la caméra habituelle.
+  const focus = monde.id === 'gourmand' && proche?.gourmand && !kart.actif && !joueur.vehicule && !cam.libre && cam.bas < 0.3 ? proche : null;
+  cam.cible.lerp(cam.but.set(
+    joueur.x + (focus ? (focus.x - joueur.x) * 0.38 : 0),
+    joueur.y + 1.45 + joueur.air * 0.35 + (focus ? 0.45 : 0),
+    joueur.z + (focus ? (focus.z - joueur.z) * 0.38 : 0)), doux(12, dt));
   const y = Math.max(cam.cible.y + Math.sin(h) * d + 0.25, sol(x, z) + 0.9);
   camera.position.lerp(cam.but.set(x, y, z), doux(10, dt)); camera.lookAt(cam.cible);
   monde.ciel.position.set(camera.position.x, 0, camera.position.z);
@@ -824,7 +832,7 @@ const ICONES = {
 const svg = (n) => `<svg viewBox="0 0 48 48" aria-hidden="true">${ICONES[n] || ICONES.etoile}</svg>`;
 const ecrire = (n, t) => { n.textContent = t; return n; };
 let finBandeau = 0;
-function bandeau(titre, sous) { ecrire($('#titre'), titre); ecrire($('#sous'), sous); $('#bandeau').classList.add('la'); finBandeau = temps + 4.2; }
+function bandeau(titre, sous) { ecrire($('#titre'), titre); ecrire($('#sous'), sous); $('#bandeau').classList.add('la'); finBandeau = temps + (monde?.id === 'gourmand' ? 2.8 : 4.2); }
 /** Demande à l'application si cette phrase est enregistrée (assets/voix/index.json) ; elle répond par `aventure.voix`. Sinon la phrase se lit. Seule la première ligne est dite. */
 let phraseDite = '', voixDite = null;
 function parler(phrase) {
@@ -873,8 +881,8 @@ function majBouton() {
   if (!parle && !transition && joueur.vehicule?.userData.sortie) { const o = joueur.vehicule.userData.sortie(); if (o) m = { o, d: 0 }; }
   if (m?.o.passe && m.d < (kart.actif ? 1.7 : 0.95) && joueur.vitesse > (kart.actif ? 3 : 1) && !jeu.enCourse() && !tuto.actif()) { m.o.action(); return; } // on passe les portes en marchant ou en roulant (pas pendant la leçon de jeu)
   if ((m?.o || null) === proche) return;
-  proche = m?.o || null; const b = $('#agir'); b.classList.toggle('la', !!proche); $('#aide').classList.toggle('la', !!proche);
-  if (proche) { b.innerHTML = svg(proche.icone); b.style.background = D.COULEURS[proche.icone] || { livre: '#2864b7', jeu: '#7754bc', brume: '#5b6f9c', coffre: '#b97a00', papier: '#0e8f96', coeur: '#e0446a', kart: '#d5271f', outil: '#0e8f96' }[proche.icone] || '#e8731a'; b.setAttribute('aria-label', proche.texte[0]); ecrire($('#verbe'), proche.texte[0]); ecrire($('#quoi'), proche.texte[1]); }
+  proche = m?.o || null; document.body.classList.toggle('gourmand-proche', monde.id === 'gourmand' && !!proche?.gourmand); const b = $('#agir'); b.classList.toggle('la', !!proche); $('#aide').classList.toggle('la', !!proche);
+  if (proche) { b.innerHTML = svg(proche.icone); b.style.background = D.COULEURS[proche.icone] || { livre: '#2864b7', jeu: '#7754bc', brume: '#5b6f9c', coffre: '#b97a00', papier: '#0e8f96', coeur: '#e0446a', kart: '#d5271f', outil: '#0e8f96' }[proche.icone] || '#e8731a'; b.setAttribute('aria-label', proche.texte.join(' : ')); ecrire($('#verbe'), proche.texte[0]); ecrire($('#quoi'), proche.texte[1]); }
 }
 let vuCompteur = '';
 /** Le tableau de bord du kart : la vitesse, et les chevaux du moteur. */
@@ -930,7 +938,8 @@ function commandes() {
   const fin = (e) => { if (e.pointerId === manche.id) lacherManche(); if (glisse?.id === e.pointerId) glisse = null; };
   zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', fin); zone.addEventListener('lostpointercapture', fin); addEventListener('blur', lacherManche);
   document.addEventListener('pointerdown', () => { debloquer(); reveiller(); }, { capture: true });
-  $('#agir').onclick = () => { debloquer(); if (proche && !parle && !transition) { const o = proche; joueur.vitesse = 0; proche = null; $('#agir').classList.remove('la'); $('#aide').classList.remove('la'); o.action(); } };
+  $('#agir').onclick = () => { debloquer(); if (proche && !parle && !transition) { const o = proche; joueur.vitesse = 0; proche = null; document.body.classList.remove('gourmand-proche'); $('#agir').classList.remove('la'); $('#aide').classList.remove('la'); o.action(); } };
+  $('#aide').onclick = () => { if (monde?.id === 'gourmand') $('#agir').click(); };
   $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule || grand?.dedans()) return; if (kart.actif) quitterKart(); else void prendreKart(); };
   $('#pouvoirs').onclick = () => { debloquer(); reveiller(); void pouvoirs?.carnet(); };
   $('#sortir').onclick = fermerGarage; $('#menu').onclick = () => { debloquer(); reveiller(); menus.menu(); };
@@ -966,7 +975,7 @@ function image(dt) {
   if (!monde?.ciel || enPause || prepare || (reglages.ouvert() && !cinema.actif())) return;
   // une image lente est découpée en petits pas : il avance toujours à la même vitesse, sans traverser un mur
   const n = Math.max(1, Math.ceil(dt / 0.034)), p = dt / n; for (let i = 0; i < n; i++) { temps += p; bouger(p); suivre(p); jeu.maj(p, temps); }
-  M.vent.value = temps; amis.maj(dt); majAnimations(dt); tuto.maj(dt, temps); missions.maj(dt, temps); compteur();
+  M.vent.value = temps; amis.maj(dt); majAnimations(dt); tuto.maj(dt, temps); missions.maj(dt, temps); gourmand.majMission(); compteur();
   renard.scale.setScalar(kart.actif ? assis : 1);
   if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap); o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * ASSISE.z, o.position.y + ASSISE.y, joueur.z - b * ASSISE.z); renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
   else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, doux(24, dt)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
