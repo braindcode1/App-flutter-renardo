@@ -17,6 +17,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/perfect.dart';
 import '../widgets/renardeau3d.dart';
+import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
 
@@ -71,7 +72,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
   /// La question du devoir : elle change d'une leçon à l'autre.
   late final question = a.num % a.items.length;
   int i = 0, lue = 0;
-  bool aide = false, dejaFait = false;
+  bool aide = false, dejaFait = false, videoIllisible = false;
   bool? choix;
   EtapeDevoir get etape => etapes[i];
 
@@ -97,6 +98,12 @@ class _EcranDevoirState extends State<EcranDevoir> {
     setState(() => i++);
     if (etape == EtapeDevoir.ecoute) _parler([clipCours]);
     if (etape == EtapeDevoir.lis) _parler([phrase('toi')]);
+  }
+
+  /// Sans connexion : le devoir se fait très bien sans la vidéo.
+  void _sansVideo() {
+    setState(() => videoIllisible = true);
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('La vidéo demande Internet la première fois. Fais ton devoir, tu la verras plus tard !')));
   }
 
   void _demanderAide() {
@@ -198,6 +205,10 @@ class _EcranDevoirState extends State<EcranDevoir> {
             const SizedBox(height: 10),
             Bulle('Salut ! C\'est l\'heure des devoirs !', lu: 'Salut ! Bienvenue dans l\'école de Riko !', clip: phrase('salut'), couleur: couleur, taille: 18),
             const SizedBox(height: 12),
+            if (widget.contenu.devoirs[a.num] case final v? when !videoIllisible) ...[
+              VideoCours(key: const Key('video-devoir'), video: v, titre: a.titre, image: a.image, appel: 'Un élève présente', genre: 'Un élève présente son devoir', couleur: couleur, debout: true, secours: _sansVideo),
+              const SizedBox(height: 12),
+            ],
             Carte(
               bord: clair,
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

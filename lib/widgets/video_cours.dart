@@ -14,7 +14,7 @@ import 'voix.dart';
 /// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
-  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, this.depart = false, required this.secours});
+  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, this.depart = false, this.debout = false, required this.secours});
   final VideoSite video;
   final String titre, appel, genre;
 
@@ -24,6 +24,9 @@ class VideoCours extends StatefulWidget {
 
   /// Lance la vidéo dès l'ouverture de la page.
   final bool depart;
+
+  /// Vidéo en hauteur (9:16) : « Mon devoir ».
+  final bool debout;
   final VoidCallback secours;
 
   @override
@@ -100,7 +103,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   }
 
   Future<void> _pleinEcran() async {
-    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.titre, couleur: widget.couleur)));
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.titre, couleur: widget.couleur, debout: widget.debout)));
   }
 
   @override
@@ -116,11 +119,18 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   @override
   Widget build(BuildContext context) => Semantics(
         label: '${widget.genre} : ${widget.titre}',
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(20),
-          child: AspectRatio(
-            aspectRatio: 16 / 9,
-            child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran),
+        child: Center(
+          heightFactor: 1,
+          child: ConstrainedBox(
+            // une vidéo en hauteur se déplie quand elle commence : avant, son affiche est large, comme les autres
+            constraints: BoxConstraints(maxWidth: widget.debout && video != null ? 320 : double.infinity),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(20),
+              child: AspectRatio(
+                aspectRatio: widget.debout && video != null ? 9 / 16 : 16 / 9,
+                child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran),
+              ),
+            ),
           ),
         ),
       );
@@ -203,12 +213,13 @@ class _BoutonRond extends StatelessWidget {
       );
 }
 
-/// La même vidéo, téléphone couché, sans interrompre la lecture.
+/// La même vidéo en plein écran, téléphone couché (sauf une vidéo en hauteur), sans interrompre la lecture.
 class _PleinEcran extends StatefulWidget {
-  const _PleinEcran({required this.video, required this.titre, required this.couleur});
+  const _PleinEcran({required this.video, required this.titre, required this.couleur, this.debout = false});
   final VideoPlayerController video;
   final String titre;
   final Color couleur;
+  final bool debout;
   @override
   State<_PleinEcran> createState() => _PleinEcranState();
 }
@@ -217,7 +228,7 @@ class _PleinEcranState extends State<_PleinEcran> {
   @override
   void initState() {
     super.initState();
-    SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
+    if (!widget.debout) SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
   }
 

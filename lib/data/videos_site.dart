@@ -27,6 +27,9 @@ class VideoSite {
   /// Les tutoriels, par identifiant de jeu.
   static Map<String, VideoSite> tutos(String texte) => _lire(texte, 'tuto', (id) => id);
 
+  /// Les vidéos « Mon devoir », par numéro de leçon (assets/data/videos-devoirs.json).
+  static Map<int, VideoSite> devoirs(String texte) => _lire(texte, 'devoir', int.parse);
+
   static Map<K, VideoSite> _lire<K>(String texte, String genre, K Function(String) cle) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final site = Uri.parse(j['site'] as String);
