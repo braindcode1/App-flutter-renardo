@@ -368,14 +368,15 @@ async function forets(plan) {
     const a = [-1.95, -1.32, -0.72, 0.72, 1.32, 1.95][i], x = Math.sin(a) * 13.5, z = Math.cos(a) * 11.5 + 1.5;
     porte(e, x, z, Math.atan2(-x * 0.7, 19 - z), 0.68, 'Partir');
   });
-  const kg = await modele('circuit/stand-jeu', 4.6, true); if (kg && monde.plan === plan) { poser(D.aplatir(kg.objet) || kg.objet, 6.4, 18.5, -0.9); mur(6.4, 18.5, 1.9); objet(4.6, 17.6, 2.8, ['Ouvrir', 'Le garage des karts'], garage, { icone: 'kart', type: 'garage' }); const e = texte('Le garage', 'des karts', '#d5271f'); e.position.set(6.4, plan.base + 4.6, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e)); }
+  const kg = await modele('circuit/stand-jeu', 4.6, true); if (kg && monde.plan === plan) { poser(D.aplatir(kg.objet) || kg.objet, 11.6, 17.6, -1); mur(11.6, 17.6, 1.9); objet(9.7, 18.6, 2.8, ['Ouvrir', 'Le garage des karts'], garage, { icone: 'kart', type: 'garage' }); const e = texte('Le garage', 'des karts', '#d5271f'); e.position.set(11.6, plan.base + 4.6, 17.6); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e)); }
+  await gourmand.porte(plan); // la cantine, au bord du chemin
   if (donnees.jeux.length) { // la porte de tous les jeux, face au garage
     poser(D.porteJeu('#7754bc'), -6.6, 23.6, 1.45).scale.setScalar(1.35); for (const c of [-1.3, 1.3]) mur(-6.6 + Math.cos(1.45) * c, 23.6 - Math.sin(1.45) * c, 0.35); objet(-5.6, 23.6, 2.5, ['Jouer', 'Tous les jeux'], () => menus.jeux(), { icone: 'jeu', type: 'jeu' });
     const e = texte('Tous les jeux', `${donnees.jeux.filter((j) => !j.num && !j.manque).length} ouverts sur ${donnees.jeux.length}`, '#7754bc'); e.position.set(-6.6, plan.base + 5.5, 23.6); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e));
   }
   if (!equipe.some((a) => a.id === 'luciole')) void (async () => { // Luciole invite au village de la famille
-    const g = await gabarit('aventure/famille'); if (!g || monde.plan !== plan) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), 'soeur'); poser(o, 3.4, 13.4, -0.5); mur(3.4, 13.4, 0.4); const mx = new THREE.AnimationMixer(o); mx.clipAction(g.animations.find((a) => a.name === 'Wave_One_Hand')).play(); monde.mixers.push(mx);
-    objet(3.1, 13.9, 2.1, ['Suivre', 'Luciole, ta petite sœur'], async () => { sons.clic(); if (await dialogue('Luciole', 'Tout le monde est à la maison ! Tu viens ? Mémé a fait des crêpes.', ['On y va !', 'Plus tard']) === 0) void aller('famille'); }, { icone: 'coeur', type: 'ami' });
+    const g = await gabarit('aventure/famille'); if (!g || monde.plan !== plan) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), 'soeur'); poser(o, -3.4, 11.8, 0.4); mur(-3.4, 11.8, 0.4); const mx = new THREE.AnimationMixer(o); mx.clipAction(g.animations.find((a) => a.name === 'Wave_One_Hand')).play(); monde.mixers.push(mx);
+    objet(-3, 12.3, 2.1, ['Suivre', 'Luciole, ta petite sœur'], async () => { sons.clic(); if (await dialogue('Luciole', 'Tout le monde est à la maison ! Tu viens ? Mémé a fait des crêpes.', ['On y va !', 'Plus tard']) === 0) void aller('famille'); }, { icone: 'coeur', type: 'ami' });
   })();
   await Promise.all([['ecureuil', -4.6, 15], ['herisson', 5.6, 8.5], ['lapin', -5.4, 7.5]].filter(([id]) => !equipe.some((a) => a.id === id)).map(([id, x, z]) => animal(id, x, z, '')));
 }
@@ -826,9 +827,11 @@ function majPlan() {
 }
 /** Le voile entre deux scènes ; avec le nom d'un monde, c'est le tunnel de lumière de sa porte. */
 const fondu = (oui, vers = null) => new Promise((ok) => { const v = $('#voile'); if (oui) { v.classList.toggle('tunnel', !!vers); if (vers) v.style.setProperty('--c', LUEURS[vers]); } v.classList.toggle('la', oui); setTimeout(ok, oui ? 420 : 300); });
+// la place de chaque île dans l'image /aventure/carte.webp, en % (tool/blender/carte_mondes.py) : le bouton est posé sur sa rive, devant
+const CARTE = [['terre', 24.5, 23.5], ['feu', 50, 20.5], ['air', 75.5, 25], ['arbre', 50, 45], ['eau', 21.5, 47], ['vent', 78.5, 47], ['gourmand', 27, 69], ['harmonie', 51, 65.5], ['ile', 77, 69], ['famille', 27, 87], ['grand', 69.5, 86]];
 function ouvrirCarte() {
   if (parle || transition) return; parle = true; majInterface(); sons.clic(); const l = $('#lieux'); l.replaceChildren();
-  for (const [e, x, y] of [['arbre', 50, 37], ['terre', 13, 21], ['feu', 60, 17], ['eau', 15, 50], ['vent', 86, 50], ['air', 86, 25], ['harmonie', 50, 64], ['ile', 84, 72], ['famille', 17, 73], ['grand', 50, 82], ['gourmand', 27, 88]]) {
+  for (const [e, x, y] of CARTE) {
     if (e === 'harmonie' && donnees.cristaux.length < 5) continue;
     const b = document.createElement('button'), d = donnees.mondes[e]; b.style.cssText = `left:${x}%;top:${y}%`; b.innerHTML = `<i style="background:${D.COULEURS[e] || '#e8731a'}">${svg(e === 'gourmand' ? 'gourmand' : e === 'famille' ? 'coeur' : e === 'grand' ? 'kart' : e === 'arbre' || e === 'ile' ? 'maison' : e === 'harmonie' ? 'coeur' : e)}</i><b>${NOMS[e]}</b>${d ? `<small>${donnees.cristaux.includes(e) ? 'rallumé !' : `${d.faites} sur ${d.total}`}</small>` : ''}`;
     if (e === monde.id) b.classList.add('ici'); b.onclick = () => { if (e === monde.id) fermerCarte(); else void aller(e); }; l.append(b);

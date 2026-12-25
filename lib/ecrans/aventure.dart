@@ -357,7 +357,7 @@ class BoutonAventure extends StatelessWidget {
           child: SizedBox(
             height: MediaQuery.sizeOf(context).height < 1000 ? 150 : 190, // toutes les matières tiennent dessous
             child: Stack(fit: StackFit.expand, children: [
-              Image.asset('assets/jeux/aventure/carte.webp', fit: BoxFit.cover, alignment: const Alignment(0, -.45), errorBuilder: (_, _, _) => const ColoredBox(color: Color(0xFF3B9BD8))),
+              Image.asset('assets/jeux/aventure/carte.webp', fit: BoxFit.cover, alignment: const Alignment(0, .36), errorBuilder: (_, _, _) => const ColoredBox(color: Color(0xFF3B9BD8))),
               const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Colors.transparent, Color(0xD9173A5E)], stops: [.35, 1]))),
               Positioned(
                 left: 18,
