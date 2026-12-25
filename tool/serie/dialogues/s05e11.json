@@ -1,0 +1,81 @@
+{
+ "titre": "Le thermomètre qui avait chaud",
+ "lecon": 227,
+ "Narrateur": {
+  "n1": "Sur la place, un petit trait rouge montait quand il faisait chaud, et descendait quand il faisait froid. Il n'avait pas d'autre ambition.",
+  "n2": "Ce matin-là, il annonça quarante degrés. Tout le monde le crut. Enfin, presque.",
+  "n5": {
+   "texte": "Quand il fait chaud, le liquide du thermomètre monte.",
+   "voix": "cours-227",
+   "phrases": [
+    2
+   ]
+  },
+  "n6": {
+   "texte": "On mesure la température en degrés Celsius.",
+   "voix": "cours-227",
+   "phrases": [
+    3
+   ]
+  },
+  "n7": "Vingt et un degrés. L'écharpe s'en alla. La bouée resta. Elle se trouvait élégante.",
+  "annonce": "Dimanche prochain, un thermomètre a un coup de chaud, et un canard sort en écharpe et en bouée !"
+ },
+ "Thermomètre": {
+  "t1": "Quarante degrés ! C'est moi qui le dis !",
+  "t2": "Cassé, moi ? Je n'ai jamais menti d'un seul degré !",
+  "t3": "Je redescends… Trente… Vingt-cinq… Vingt et un ! Ah, que c'est bon.",
+  "t4": "Merci. J'avais une théière dans le dos."
+ },
+ "Colvert": {
+  "c1": "Une écharpe, et une bouée. Comme ça, je suis prêt à tout.",
+  "c2": "J'ai trop chaud au cou, et froid à la bouée. C'est fatigant.",
+  "c3": "Du thé ? Il fallait le dire tout de suite !"
+ },
+ "Lina": {
+  "l1": "Il ne se trompe pas. Il mesure la théière !",
+  "l2": "On se met à la hauteur de ses yeux, et on attend.",
+  "l4": {
+   "texte": "J'ai une question !",
+   "voix": "avatar-fille-question"
+  },
+  "l5": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l6": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  },
+  "l7": "Quarante ? C'est bizarre. On est très bien, à l'ombre."
+ },
+ "Noé": {
+  "o2": {
+   "texte": "J'ai chaud !",
+   "voix": "avatar-garcon-chaud"
+  },
+  "o3": {
+   "texte": "Non, non !",
+   "voix": "avatar-garcon-non"
+  },
+  "o4": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-garcon-pas-compris"
+  },
+  "o5": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o6": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o7": {
+   "texte": "Ça va ?",
+   "voix": "avatar-garcon-ca-va"
+  }
+ },
+ "Solène": {
+  "sol": "Avant de dire qu'il se trompe, regardez ce qui le touche."
+ }
+}
