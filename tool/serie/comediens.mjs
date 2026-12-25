@@ -57,6 +57,9 @@ export const COMEDIENS = {
   Couronne: { surnom: 'En or, de la pointe aux talons', id: 'couronne', fait: p => objet('couronne_s05e17', p, { h: .75, humeur: 'joie', borne: 40, tetu: false }), decor: ['temple', .56], saute: .1 },
   'Bouteille d\'eau': { surnom: 'Pleine à ras bord', id: 'bouteille', fait: p => objet('eau_s05e18', p, { sorte: 'bouteille', h: 1, humeur: 'fier', borne: 40, tetu: false }), decor: ['foret-hiver', .56] },
   Gourde: { surnom: 'Elle garde toujours une petite place', id: 'gourde', fait: p => objet('eau_s05e18', p, { sorte: 'gourde', h: .85, humeur: 'joie', borne: 40, tetu: false }), decor: ['foret-hiver', .56] },
+  Sablier: { surnom: 'Il a toute sa vie trois minutes', id: 'sablier', fait: p => objet('sablier_s05e19', p, { h: 1, humeur: 'joie', borne: 40, tetu: false, niv: .5 }), decor: ['riviere', .56] },
+  'Chronomètre': { surnom: 'Il compte les miettes de seconde', id: 'chrono', fait: p => objet('chrono_s05e19', p, { h: 1, humeur: 'fier', borne: 40, tetu: false }), decor: ['riviere', .56] },
+  Cascade: { surnom: 'Elle se prend pour un rideau', id: 'cascade', fait: p => objet('cascade_s05e19', p, { h: 1.5, humeur: 'joie', borne: 40, tetu: true }), decor: ['riviere', .56] },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
