@@ -11,6 +11,8 @@ import 'package:renardeau/data/histoires.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/data/profils.dart';
+import 'package:renardeau/ecrans/enfants.dart';
 import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/aventure.dart';
@@ -160,6 +162,98 @@ void main() {
         if (o['o'] case final String n when n != 'etoile') expect(File('assets/3d/objets-anim/$n.glb').existsSync() || File(ServeurJeux.fichier('/3d/objets-anim/$n.glb')!).existsSync(), isTrue, reason: n);
       }
     }
+  });
+
+
+  test('les 360 découvertes et les contes des mondes survivent à la sauvegarde, sans doublons', () async {
+    final ids = [for (var s = 1; s <= 12; s++) for (var e = 1; e <= 30; e++)
+      's${s.toString().padLeft(2, '0')}e${e.toString().padLeft(2, '0')}'];
+    final p = await avec();
+    final contes = ['arbre', 'grand', for (final id in ids) 'grand-$id'];
+    await p.avancerAventure((e) => e.synchroniserSac({
+      'contes': [for (var i = 0; i < 201; i++) 'invalide', ...contes, contes.first, 'grand-s00e01'],
+      'missions': [for (var i = 0; i < 361; i++) 'faux', ...ids, ids.first, 's01e00'],
+      'pieces': 777,
+    }));
+    final relu = await Progres.charger();
+    expect(relu.aventure.sac['contes'], contes);
+    expect(relu.aventure.sac['missions'], ids);
+    await relu.avancerAventure((e) => e.synchroniserSac({'contes': ['grand'], 'missions': [ids.first]}));
+    expect(relu.aventure.sac['contes'], contes);
+    expect(relu.aventure.sac['missions'], ids);
+    expect(relu.aventure.sac['pieces'], 777);
+    // L'identifiant de la prochaine saison reste compatible.
+    await relu.avancerAventure((e) => e.terminerMission('s13e01'));
+    expect(relu.aventure.sac['missions'], [...ids, 's13e01']);
+    expect(EtatAventure.lire(jsonEncode({'monde': 'inconnu', 'cristaux': [42, 'terre'], 'sac': relu.aventure.sac})).cristaux, {'terre'});
+  });
+
+  test('la classe est propre à chaque enfant et guide sans retirer les autres leçons', () async {
+    final p = await avec();
+    final cp = contenu.activites.firstWhere((a) => a.ageMin == 6);
+    final sixieme = contenu.activites.firstWhere((a) => a.ageMin == 11);
+    final lecons = [sixieme, cp];
+    expect(p.niveauScolaire, isNull);
+    expect(pierresDuVillage(lecons, p).first['num'], sixieme.num);
+    await p.changerNiveauScolaire('', NiveauScolaire.cp);
+    expect(pierresDuVillage(lecons, p).first['num'], cp.num);
+    expect(pierresDuVillage(lecons, p).map((a) => a['num']), contains(sixieme.num));
+    expect(donneesAventure(contenu, p)['niveauScolaire'], 'CP');
+    await p.ajouterProfil('Riko');
+    final autre = p.profils.last.id;
+    await p.choisirProfil(autre);
+    expect(p.niveauScolaire, isNull);
+    await p.changerNiveauScolaire(autre, NiveauScolaire.sixieme);
+    expect(pierresDuVillage(lecons, p).first['num'], sixieme.num);
+    await p.choisirProfil('');
+    expect((await Progres.charger()).niveauScolaire, NiveauScolaire.cp);
+    await p.changerNiveauScolaire('', null);
+    expect(p.niveauScolaire, isNull);
+  });
+
+  test('les révisions dues passent avant les souvenirs et les répétitions immédiates ne sautent pas de jour', () async {
+    final horloge = Progres.maintenant;
+    addTearDown(() => Progres.maintenant = horloge);
+    Progres.maintenant = () => DateTime(2026, 12, 21);
+    final a = contenu.activites.firstWhere((a) => a.quiz && a.items.isNotEmpty);
+    final suivantes = contenu.activites.where((x) => x.num != a.num && x.quiz && x.items.isNotEmpty).take(7).toList();
+    final p = await avec({'etoiles_v1': [for (final x in [a, ...suivantes]) '${x.num}:3']});
+    await p.repondreAventure(a.num, 0, juste: false);
+    await p.repondreAventure(a.num, 0, juste: true);
+    expect(p.revisions.single.etape, 0);
+    Progres.maintenant = () => DateTime(2026, 12, 22);
+    final questions = questionsDuMonde([a, ...suivantes], contenu, p);
+    expect(questions.first['lecon'], a.num);
+    expect(questions.first['q'], 0);
+    await p.repondreAventure(a.num, 0, juste: true);
+    await p.repondreAventure(a.num, 0, juste: true);
+    expect(p.revisions.single.etape, 1);
+    expect(p.revisions.single.echeance, '2026-12-25');
+  });
+
+  testWidgets('la classe se choisit dans la fiche parentale de chaque enfant', (t) async {
+    final p = await avec();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(progres: p)));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('niveau-0')));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Classe : CE2').last);
+    await t.pumpAndSettle();
+    expect(p.niveauScolaire, NiveauScolaire.ce2);
+  });
+
+  testWidgets('un message de fin seul sauvegarde la mission, puis un sac ancien ne l’efface pas', (t) async {
+    final p = await avec(), c = ControleurAventure();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpAndSettle();
+    final e = t.state<EcranAventureState>(find.byType(EcranAventure));
+    e.recevoir({'type': 'mission', 'id': 's12e30'});
+    await t.pumpAndSettle();
+    expect(p.missions, {'s12e30'});
+    e.recevoir({'type': 'sac', 'sac': {'missions': ['s01e01']}});
+    await t.pumpAndSettle();
+    expect(p.missions, {'s12e30', 's01e01'});
+    expect((await Progres.charger()).missions, p.missions);
   });
 
   testWidgets('la scène ouvre les pages de l\'application et reçoit les progrès au retour', (t) async {
