@@ -82,5 +82,6 @@ export const COMEDIENS = {
   Capitaine: { surnom: 'Trois océans, et pas un petit papier', id: 'capitaine', fait: p => bete('pelican', 1.05, p), geste: 'Saluer', decor: ['mer', .62] },
   Ginette: { surnom: 'Elle parle depuis 1998', id: 'ginette', fait: p => bete('mouette', .95, p), geste: 'Saluer', decor: ['mer', .62] },
   Raymond: { surnom: 'Il parle aussi depuis 1998', id: 'raymond', fait: p => bete('mouette', .95, p), geste: 'Saluer', decor: ['mer', .62] },
+  Bulle: { surnom: 'Un poisson, un château, un tuba', id: 'bulle', fait: p => objet('bulle_s06', p, { tetu: false, borne: 25 }), decor: ['ecole-foret', .6] },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
