@@ -31,6 +31,9 @@ export const COMEDIENS = {
   'Roi Caillasse': { surnom: 'Le roi qui range les prairies', id: 'roi-caillasse', fait: forme('vilain-caillou', 1), decor: ['foret-printemps', .6], saute: .2 },
   Virgule: { surnom: 'Quarante ans de rangement, une fenêtre ouverte', id: 'virgule', fait: p => carte('bedeo', .95, p), geste: 'Coucou', decor: ['bibliotheque', .6] },
   'Zéphirine': { surnom: 'Ni chauve, ni souris, mais vexée', id: 'zeph', fait: p => carte('quiceca', .95, p), geste: 'Fier', decor: ['foret-automne', .6] },
+  Baptiste: { surnom: 'Quatre cent douze objets, et il les aime tous', id: 'baptiste', fait: p => prof('castor', p), geste: 'Saluer', decor: ['forge', .57] },
+  Parapluie: { surnom: 'Le parapluie qui a remué la soupe', id: 'parapluie', fait: p => objet('parapluie_s03e01', p, { h: 1.05, borne: 45, tetu: false, dodo: 1.8 }), decor: ['forge', .57], saute: .16 },
+  'Petite Clé': { surnom: 'Elle ne savait pas à quoi elle sert', id: 'petite-cle', fait: p => objet('cle_s03e01', p, { h: .8, joie: 0, borne: 45, tetu: false, dodo: 2 }), decor: ['temple', .56], saute: .25 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })

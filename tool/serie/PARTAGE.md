@@ -13,3 +13,6 @@ Le compte ElevenLabs est commun : avant chaque lot, lire ce qui reste (`account_
 - Une même voix pour un même personnage dans toute la série : la prendre dans `voix.json`.
 - Un seul envoi Lovable à la fois, plusieurs films par envoi, puis une publication. Si une autre demande tourne, attendre.
 - Les 3D des personnages sont protégées : jamais dans ce dépôt, qui est public. Aucun MP4 dans Git.
+
+## Préparer un épisode sans crédit
+`attente.py` fabrique des voix d'attente (muettes, à la bonne durée) : on règle tout le film, on le regarde, puis on paie les voix une seule fois. La fiche attend dans `fiches/sSSeNN.json` ; on ne la range avec `fiche.py` qu'une fois les vraies voix posées, après avoir recalé les secondes des extraits. Jamais de `.pret` dans la vraie file avec des voix d'attente.
