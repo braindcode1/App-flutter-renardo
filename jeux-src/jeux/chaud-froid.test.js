@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('chaud-froid', 8);
+module.exports=require('../lot81-90.aide.cjs').planches('chaud-froid',8);

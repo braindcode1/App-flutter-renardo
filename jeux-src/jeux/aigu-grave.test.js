@@ -1,29 +1,16 @@
-// jeux/aigu-grave.test.js
-// Une partie complète : on touche « Écouter », puis huit questions. La 3e et la 6e sont ratées exprès,
-// pour voir l'explication de l'erreur.
-const path = require('path');
-const capture = (nom) => path.join(__dirname, '..', 'captures-test', nom);
-
-module.exports = async (page) => {
-  const cliquerBouton = async (i) => {
-    const boite = await page.locator('#bas button').nth(i).boundingBox();
-    await page.mouse.click(boite.x + boite.width / 2, boite.y + boite.height / 2);
-  };
-
-  await page.waitForFunction(() => window.__aiguGrave && window.__aiguGrave.phase === 'intro', null, { timeout: 20000 });
-  await page.waitForTimeout(250);
-  await cliquerBouton(0);
-
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__aiguGrave && window.__aiguGrave.ouvert && window.__aiguGrave.manche === n, m, { timeout: 20000 });
-    await page.waitForTimeout(200);
-    if (m === 0) await page.screenshot({ path: capture('aigu-grave-question.png') });
-    const d = await page.evaluate(() => window.__aiguGrave);
-    const i = m === 2 || m === 5 ? 1 - d.bon : d.bon;
-    await cliquerBouton(i);
-    if (m === 2) {
-      await page.waitForTimeout(350);
-      await page.screenshot({ path: capture('aigu-grave-erreur.png') });
+const assert=require('node:assert/strict');
+const H=require('../lot81-90.aide.cjs'),id='aigu-grave',k='__aiguGrave';
+module.exports=async page=>{
+  await page.waitForFunction(()=>window.__aiguGrave?.phase==='intro',null,{timeout:60000});
+  await H.bouton(page,0,true);
+  for(let m=0;m<8;m++){
+    await H.attendre(page,k,m);let d=await H.etat(page,k);
+    assert.ok(['aigu','grave'].includes(d.son.hauteur));
+    if(m===0){await H.capturer(page,id,'question');const n=d.relectures;await H.bouton(page,2);
+      d=await H.etat(page,k);assert.equal(d.relectures,n+1);
     }
+    await H.bouton(page,m===2||m===5?1-d.bon:d.bon);
+    if(m===2){await page.waitForTimeout(200);await H.capturer(page,id,'erreur');}
   }
+  await H.verifierFin(page,id,6);
 };

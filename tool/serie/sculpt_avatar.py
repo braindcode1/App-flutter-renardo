@@ -78,6 +78,24 @@ def sculpture(g,local,cx,cy,portrait_v12=False):
         facteur=1-.14*narine+.025*relief-.09*conque+grain
         save_colour(ci,j,[co[k]*facteur*(1+joue*[.018,-.012,-.018][k]) for k in range(3)])
     bounds(i)
+    # Le ruban supérieur des lèvres historique est orienté à l'envers.
+    # Correction idempotente et identique à Flutter, sans changer les
+    # triangles géométriquement ni les cibles de morphing.
+    def orienter_levres(p,i,ni):
+        ii=p['indices'];ct=ac[ii]['componentType']
+        if ct not in (5123,5125) or ac[ni]['componentType']!=5120:return
+        fmt='H' if ct==5123 else 'I';size=2 if ct==5123 else 4
+        step=bv[ac[ii]['bufferView']].get('byteStride',size)
+        nord=bv[ac[ni]['bufferView']].get('byteStride',4)
+        def ilec(j):return struct.unpack_from('<'+fmt,local,off(ii)+j*step)[0]
+        for j in range(0,ac[ii]['count']-2,3):
+            ia,ib,ic=(ilec(j+k) for k in range(3));a,v,w=(get(i,k) for k in (ia,ib,ic))
+            q=cross([v[k]-a[k] for k in range(3)],[w[k]-a[k] for k in range(3)])
+            normals=[struct.unpack_from('<3b',local,off(ni)+nord*k) for k in (ia,ib,ic)]
+            dot=sum(q[k]*sum(n[k] for n in normals) for k in range(3))
+            if dot < -1.e-12:
+                struct.pack_into('<'+fmt,local,off(ii)+(j+1)*step,ic)
+                struct.pack_into('<'+fmt,local,off(ii)+(j+2)*step,ib)
     # Détend la courbe au repos, mais conserve les expressions articulées.
     def levres(p):
         q=model(p);k=min(1.,abs(p[0]-cx)/.075)
@@ -85,7 +103,9 @@ def sculpture(g,local,cx,cy,portrait_v12=False):
         return q
     for p in bouche['primitives']:
         i=pi(p);ni=p['attributes']['NORMAL'];ci=p['attributes']['COLOR_0'];ts=[t['POSITION'] for t in p['targets']]
-        n=ac[i]['count'];typ=mats[p['material']]['name'];poses=[levres(get(i,j)) for j in range(n)];neutre=[0.]*n;volume=[0.]*n
+        n=ac[i]['count'];typ=mats[p['material']]['name']
+        if typ=='Levres':orienter_levres(p,i,ni)
+        poses=[levres(get(i,j)) for j in range(n)];neutre=[0.]*n;volume=[0.]*n
         if portrait_v12 and typ=='Bouche' and n==420:
             for j in range(140):
                 k=j%28;mid=(poses[k][1]+poses[112+k][1])/2;neutre[j]=.48*(mid-poses[j][1])

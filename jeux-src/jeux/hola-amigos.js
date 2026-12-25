@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/hola-amigos.js
 // Jeu — ¡Hola, los animales! (espagnol, après la leçon 177 « Hola, adiós : saluer en espagnol »).
 // Les animaux officiels arrivent un par un sur la colline et saluent en espagnol (¡Hola!, ¡Adiós!, ¡Buenos días!).
@@ -49,19 +50,28 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#8DA77A');eclairage(api,{ciel:'#E4EAF4',sol:'#B6AA83',soleil:'#FFF1D3',amb:1.03,key:1.57});
     api.cadrer({ debout: [[0, 3.1, 11], [0, 3.1, 0]], couche: [[0, 3.6, 12.5], [0, 2.4, 1]] });
     api.boutons([]);
 
     // la colline où montent les animaux
-    const terre = new THREE.MeshLambertMaterial({ color: '#B98352' });
+    const terre = matiere(THREE,'#B98352','pierre',[9,3],.95);
     const colline = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.25, HAUT, 48),
-      [terre, new THREE.MeshLambertMaterial({ color: '#7CC65A' }), terre]);
+      [terre,matiere(THREE,'#91B36D','herbe',[5,5],.96),terre]);
     colline.position.set(0, HAUT / 2, 1.2);
     colline.receiveShadow = true;
     scene.add(colline);
 
     // le poteau et les trois planches (une par traduction)
-    const bois = new THREE.MeshLambertMaterial({ color: '#8A5A33' });
+    const bois = matiere(THREE,'#8A5A33','bois',[2,4],.83);
+    // Petite place de rencontre : pavés sous les amis, fanions festifs derrière eux.
+    const place=new THREE.Mesh(new THREE.CircleGeometry(2.05,36),matiere(THREE,'#D6BA88','pierre',[5,5],.92));
+    place.rotation.x=-Math.PI/2;place.position.set(0,HAUT+.012,2.1);scene.add(place);
+    const fil=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-2.1,3.8,1.3),new THREE.Vector3(0,3.52,1.3),new THREE.Vector3(2.1,3.8,1.3)]),new THREE.LineBasicMaterial({color:'#785436'}));scene.add(fil);
+    for(let i=0;i<9;i++){
+      const x=-1.85+i*.46,y=3.52+Math.abs(x)*.13,g=new THREE.Shape();g.moveTo(-.17,0);g.lineTo(.17,0);g.lineTo(0,-.27);g.closePath();
+      const f=new THREE.Mesh(new THREE.ShapeGeometry(g),new THREE.MeshStandardMaterial({color:['#D65C3E','#F0C759','#2F7C72'][i%3],side:THREE.DoubleSide,roughness:.9}));f.position.set(x,y,1.3);scene.add(f);
+    }
     for (const x of [-1.3, 1.3]) {
       const p = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.08, 2.15, 10), bois);
       p.position.set(x, 1.075, PZ - 0.08);
@@ -249,6 +259,7 @@ export default {
       });
       await arriver(q);
       dessinerBulle(s.es);
+      hud.question('« '+s.es+' » • touche Riko pour réécouter.');
       bulle.visible = true;
       bulle.scale.setScalar(0.01);
       api.tween(bulle.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond');
@@ -276,6 +287,7 @@ export default {
       const bon = tirage[manche];
       hud.temps((manche + 1) / MANCHES);
       const pb = planches[bon];
+      hud.question('« '+s.es+' » = '+s.fr);
       pb.face.color.set('#9BE7B8');
       api.tween(pb.m.scale, { x: 1.05, y: 1.15 }, 0.15, 'sortie').then(() => api.tween(pb.m.scale, { x: 1, y: 1 }, 0.4, 'rebond'));
       dessinerBulle(s.es, `= ${s.fr}`);
@@ -289,7 +301,7 @@ export default {
         api.apres(4.5, suite);
       } else {
         const pf = planches[i];
-        pf.face.color.set('#B8BEC8');
+        pf.face.color.set('#EBA99C');
         api.tween(pf.m.rotation, { z: 0.08 }, 0.1, 'sortie').then(() => api.tween(pf.m.rotation, { z: 0 }, 0.5, 'elastique'));
         hud.bandeau(`C'était « ${s.fr} »`, '#C0392B', 2000);
         q?.ami?.reagir(false);
@@ -306,7 +318,7 @@ export default {
       courant.q?.ami?.jouer('Coucou');
     });
 
-    hud.consigne('Écoute, puis touche la bonne traduction.');
+    hud.consigne('Écoute, puis touche la bonne traduction. Riko répète si tu le touches.');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);

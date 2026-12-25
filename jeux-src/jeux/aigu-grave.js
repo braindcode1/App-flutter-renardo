@@ -10,7 +10,21 @@
 const MANCHES = 8;
 const IDEE = "Un son aigu est haut, comme le cri d'une souris. Un son grave est bas, comme le meuh d'une vache.";
 const VOLUME = "Fort ou doux, ce n'est pas pareil : c'est le volume du son.";
-const GRIS = '#5B6B85';
+const GRIS='#5B6B85';
+export function sonParametres(son){
+  // Même onde et même enveloppe pour toutes les hauteurs; seule la fréquence ou le niveau change.
+  return {frequence:son.hauteur==='aigu'?1046.5:130.8,gain:({fort:.24,moyen:.12,doux:.035})[son.volume]??.12,onde:'sine'};
+}
+export function tirerSons(melanger,hasard){
+  const types=['h','h','v','h','v','h','v','h'];
+  const hH=[...melanger(['aigu','grave']),...melanger(['aigu','grave',hasard(2)?'aigu':'grave'])];
+  const vV=melanger(['fort','doux',hasard(2)?'fort':'doux']);let ih=0,iv=0;
+  return types.map(type=>{
+    if(type==='h'){const hauteur=hH[ih++],piege=hauteur==='aigu'?'doux':'fort';
+      return {type,hauteur,volume:ih<=2?'moyen':(hasard(3)?piege:(piege==='doux'?'fort':'doux'))};}
+    return {type,volume:vV[iv++],hauteur:hasard(2)?'aigu':'grave'};
+  });
+}
 
 export default {
   id: 'aigu-grave',
@@ -21,7 +35,7 @@ export default {
     await api.chargerObjets(['etoile'], 0.5);
 
     // ---------- son (WebAudio, généré dans le téléphone). Le contexte est créé au premier geste de l'enfant.
-    let ctx = null;
+    let ctx=null;const actifs=new Set();let relectures=0;
     const creerCtx = () => {
       if (ctx) return ctx;
       const C = window.AudioContext || window.webkitAudioContext;
@@ -37,19 +51,19 @@ export default {
 
     const note = (c, f, t, d, g, aigu) => {
       const o = c.createOscillator();
-      o.type = aigu ? 'triangle' : 'sawtooth';
+      o.type='sine';
       o.frequency.value = f;
       const filtre = c.createBiquadFilter();
       filtre.type = 'lowpass';
-      filtre.frequency.value = aigu ? 5000 : 1100;
+      filtre.frequency.value=4200;
       const v = c.createGain();
       v.gain.setValueAtTime(0.0001, t);
       v.gain.exponentialRampToValueAtTime(g, t + 0.03);
       v.gain.setValueAtTime(g, t + d - 0.1);
       v.gain.exponentialRampToValueAtTime(0.0001, t + d);
       o.connect(filtre).connect(v).connect(c.destination);
-      o.start(t);
-      o.stop(t + d + 0.03);
+      actifs.add(o);o.onended=()=>{actifs.delete(o);try{o.disconnect();filtre.disconnect();v.disconnect();}catch{}};o.start(t);
+      o.stop(t+d+.03);
     };
     /** Petit motif de trois notes (ta-ti-ta) : aigu (do aigu) ou grave (do grave), fort, moyen ou doux. */
     const jouerSon = (s) => {
@@ -57,9 +71,8 @@ export default {
         const c = creerCtx();
         if (!c) return;
         if (c.state === 'suspended') c.resume().catch(() => {});
-        const aigu = s.hauteur === 'aigu';
-        const base = aigu ? 1046.5 : 130.8;
-        const g = { fort: 0.32, moyen: 0.13, doux: 0.03 }[s.volume] || 0.13;
+        for(const o of actifs){try{o.stop();}catch{}}actifs.clear();
+        const aigu=s.hauteur==='aigu',params=sonParametres(s),base=params.frequence,g=params.gain;
         let t = c.currentTime + 0.05;
         for (const k of [1, 1.26, 1]) { note(c, base * k, t, 0.34, g, aigu); t += 0.4; }
       } catch (e) { /* pas de son sur cet appareil : le jeu continue */ }
@@ -71,6 +84,15 @@ export default {
     plancher.position.set(0, 0.015, 0.2);
     plancher.receiveShadow = true;
     scene.add(plancher);
+    // Studio acoustique : parois isolantes, régie et motifs de mousse.
+    scene.background=new THREE.Color('#E3E9F8');
+    const box=(w,h,d,x,y,z,c)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshLambertMaterial({color:c}));a.position.set(x,y,z);a.castShadow=a.receiveShadow=true;scene.add(a);return a;};
+    box(11,7,.14,0,3.55,-2.5,'#DCE5F3');
+    for(const x of [-3.1,3.1]){
+      box(1.35,4.6,.15,x,2.7,-2.28,'#384767');
+      for(let j=0;j<8;j++)box(1.15,.22,.11,x,.85+j*.50,-2.11,j%2?'#62729B':'#9AA9C8');
+    }
+    for(let i=0;i<14;i++)box(.025,.013,4.6,-3.15+i*.48,.023,.2,'#C49A5C');
 
     // ---------- haut-parleur (à gauche) : petit cône en haut (aigus), gros cône en bas (graves)
     const HP = { x: -1.7, z: -0.8 };
@@ -98,6 +120,12 @@ export default {
     cone(2.3, 0.22, matTweeter);
     cone(1.4, 0.46, matWoofer);
     scene.add(hp);
+    // Vumètre masqué pendant l'écoute : il ne révèle le niveau qu'après la réponse.
+    const niveaux=[];
+    for(let i=0;i<3;i++){
+      const m=new THREE.Mesh(new THREE.BoxGeometry(.16,.44,.10),new THREE.MeshLambertMaterial({color:'#BFC9D8'}));
+      m.position.set(HP.x-.30+i*.23,.57,HP.z+.55);scene.add(m);niveaux.push(m);
+    }
 
     // ---------- échelle des sons (à droite) : barres longues en bas (grave), courtes en haut (aigu)
     const EC = { x: 1.55, z: -0.8 };
@@ -178,6 +206,7 @@ export default {
     };
     /** Après la réponse : l'étoile montre la hauteur et le bon cône brille. Les cercles montrent le volume. */
     const montrer = (s) => {
+      const n=s.volume==='fort'?3:s.volume==='doux'?1:2;niveaux.forEach((b,i)=>b.material.color.set(i<n?'#F2B33D':'#BFC9D8'));
       const aigu = s.hauteur === 'aigu';
       (aigu ? matTweeter : matWoofer).color.set('#F2B33D');
       const y = (aigu ? Y_AIGU : Y_GRAVE) - 0.25;
@@ -189,28 +218,12 @@ export default {
     };
     const effacer = () => {
       matTweeter.color.set(GRIS);
-      matWoofer.color.set(GRIS);
+      matWoofer.color.set(GRIS);niveaux.forEach(b=>b.material.color.set('#BFC9D8'));
       api.tween(etoile.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.3, 'sortie');
     };
 
     // ---------- les manches
-    const tirer = () => {
-      const types = ['h', 'h', 'v', 'h', 'v', 'h', 'v', 'h'];
-      const hH = [...api.melanger(['aigu', 'grave']), ...api.melanger(['aigu', 'grave', api.hasard(2) ? 'aigu' : 'grave'])];
-      const vV = api.melanger(['fort', 'doux', api.hasard(2) ? 'fort' : 'doux']);
-      let ih = 0, iv = 0;
-      return types.map((type) => {
-        if (type === 'h') {
-          const hauteur = hH[ih++];
-          // les premiers sons ont un volume moyen ; ensuite, des pièges (aigu doux, grave fort)
-          const piege = hauteur === 'aigu' ? 'doux' : 'fort';
-          const volume = ih <= 2 ? 'moyen' : (api.hasard(3) ? piege : (piege === 'doux' ? 'fort' : 'doux'));
-          return { type, hauteur, volume };
-        }
-        return { type, volume: vV[iv++], hauteur: api.hasard(2) ? 'aigu' : 'grave' };
-      });
-    };
-    const tirage = tirer();
+    const tirage=tirerSons(api.melanger,api.hasard);
 
     const expliquer = (s) => {
       if (s.type === 'h') {
@@ -227,14 +240,14 @@ export default {
 
     let manche = -1, juste = 0, ouvert = false, bon = -1, phase = 'chargement';
     const exposer = () => {
-      const etatJeu = { phase, ouvert, bon, manche, juste };
+      const etatJeu={phase,ouvert,bon,manche,juste,relectures,son:tirage[manche]??null};
       window.__aiguGrave = etatJeu;
       window['__aigu-grave'] = etatJeu;
     };
 
     const rejouer = () => {
       if (!ouvert) return;
-      ecouterSon(tirage[manche]);
+      relectures++;exposer();ecouterSon(tirage[manche]);
       api.jouer('Listening_Gesture', { boucle: false, puis: 'Idle_11' });
     };
     api.touchable(renard.groupe, rejouer);
@@ -352,7 +365,9 @@ export default {
         montrer(s);
         vache?.jouer('Coucou');
       });
-      api.apres(7.8, nouvelle);
+      api.apres(7.8,()=>{effacer();hud.question('Même hauteur : maintenant un son doux.');api.dire('Même hauteur, son doux.');ecouterSon({hauteur:'aigu',volume:'doux'});montrer({hauteur:'aigu',volume:'doux'});});
+      api.apres(10.4,()=>{effacer();hud.question('Même hauteur : maintenant un son fort.');api.dire('Même hauteur, son fort.');ecouterSon({hauteur:'aigu',volume:'fort'});montrer({hauteur:'aigu',volume:'fort'});});
+      api.apres(13,nouvelle);
     };
 
     hud.consigne('Touche « Écouter » pour commencer.');

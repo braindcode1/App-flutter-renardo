@@ -164,6 +164,55 @@ void sculptureAvatar(
     }
   }
 
+  // Les deux rubans de lèvres sont construits indépendamment. Le ruban
+  // supérieur historique avait ses faces orientées à l'envers, ce qui créait
+  // une ligne noire sous un éclairage physique (notamment en export Blender).
+  // Réorienter chaque triangle à partir de sa normale de sommet; ne changer
+  // ni les sommets, ni les poids, ni les cibles morphs. Idempotent.
+  void orienterLevres(Map<String, dynamic> p, int pi, int ni) {
+    final ii = p['indices'] as int;
+    final type = ac[ii]['componentType'] as int;
+    if (type != 5123 && type != 5125) return;
+    if (ac[ni]['componentType'] != 5120) return;
+    final taille = type == 5123 ? 2 : 4;
+    int index(int j) {
+      final o = address(ii, j, taille);
+      return taille == 2
+          ? b.getUint16(o, Endian.little)
+          : b.getUint32(o, Endian.little);
+    }
+
+    void mettre(int j, int v) {
+      final o = address(ii, j, taille);
+      if (taille == 2) {
+        b.setUint16(o, v, Endian.little);
+      } else {
+        b.setUint32(o, v, Endian.little);
+      }
+    }
+
+    for (var j = 0; j + 2 < count(ii); j += 3) {
+      final ia = index(j), ib = index(j + 1), ic = index(j + 2);
+      final a = get(pi, ia), v = get(pi, ib), w = get(pi, ic);
+      final n = _cross(
+        [for (var k = 0; k < 3; k++) v[k] - a[k]],
+        [for (var k = 0; k < 3; k++) w[k] - a[k]],
+      );
+      var dot = 0.0;
+      for (var k = 0; k < 3; k++) {
+        dot +=
+            n[k] *
+            (b.getInt8(address(ni, ia, 4) + k) +
+                b.getInt8(address(ni, ib, 4) + k) +
+                b.getInt8(address(ni, ic, 4) + k));
+      }
+      if (dot < -1e-12) {
+        mettre(j + 1, ic);
+        mettre(j + 2, ib);
+      }
+    }
+  }
+
   final peau = prim('Tete').firstWhere((p) => mat(p) == 'Peau');
   final i = attr(peau, 'POSITION'),
       ni = attr(peau, 'NORMAL'),
@@ -238,6 +287,7 @@ void sculptureAvatar(
       for (final t in p['targets'] as List) (t as Map)['POSITION'] as int,
     ];
     final n = count(i), type = mat(p);
+    if (type == 'Levres') orienterLevres(p, i, ni);
     final poses = [for (var j = 0; j < n; j++) levres(get(i, j))];
     final neutre = List<double>.filled(n, 0),
         volume = List<double>.filled(n, 0);
