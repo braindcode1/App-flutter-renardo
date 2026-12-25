@@ -50,6 +50,8 @@ export const COMEDIENS = {
   Miroir: { surnom: 'Il réfléchit beaucoup', id: 'miroir', fait: p => objet('miroir_s05e13', p, { h: 1.25, humeur: 'joie', net: true, borne: 25, tetu: false }), decor: ['terrier', .56] },
   Robinet: { surnom: 'Le nez qui coule, toujours poli', id: 'robinet', fait: p => objet('robinet_s05e15', p, { h: 1.35, humeur: 'joie', borne: 25, tetu: false }), decor: ['terrier', .56] },
   'Goutte grise': { surnom: 'Grise le matin, claire le soir', id: 'grise', fait: p => objet('grise_s05e15', p, { h: .7, humeur: 'joie', borne: 50, tetu: false }), decor: ['grotte', .56], saute: .15 },
+  'Gâteau': { surnom: 'Il avait des projets', id: 'gateau', fait: p => objet('gateau_s05e16', p, { h: .8, humeur: 'joie', borne: 40, tetu: false }), decor: ['potager', .56], saute: .1 },
+  Poule: { surnom: 'Un œuf chaque matin', id: 'poule', fait: p => objet('poule_s05e16', p, { h: 1, humeur: 'content', borne: 40, tetu: false }), decor: ['potager', .56], saute: .1 },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
