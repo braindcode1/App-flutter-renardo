@@ -3,7 +3,7 @@ python3 separer.py <réponses.json> <dossier de sortie> s01e21 s01e22 s01e23   �
 L'ordre des répliques est celui des dialogues, épisode après épisode, sans les voix déjà payées."""
 import itertools, json, os, re, subprocess, sys, tempfile
 I = os.path.dirname(os.path.abspath(__file__)); rep, so, *eps = sys.argv[1:]; V = json.load(open(f'{I}/voix.json')); os.makedirs(so, exist_ok=True)
-D = {e: {V[q][1]: [x for x in L.values() if isinstance(x, str)] for q, L in json.load(open(f'{I}/dialogues/{e}.json')).items() if isinstance(L, dict)} for e in eps}; R = {e: [] for e in eps}
+D = {e: [(V[q][1], q, x) for q, L in json.load(open(f'{I}/dialogues/{e}.json')).items() if isinstance(L, dict) for x in L.values() if isinstance(x, str)] for e in eps}; R = {e: [] for e in eps}
 mot = lambda t, a, b: dict(text=t, type='word', start=a, end=b)
 def coupes(m, L):
     """Pas d'heure pour les mots : on cherche les pauses, chacune près de l'endroit attendu."""
@@ -28,12 +28,12 @@ def coupes(m, L):
         for x in q: u = c / n; c += len(x) + 2 + 4 * (x[-1] in '.!?…:'); w.append(mot(x, a + (b - a) * u, a + (b - a) * c / n))
     return w
 for m in json.load(open(rep))['media']:
-    v = m['voice']['voice_id']; L = [(e, x) for e in eps for x in D[e].get(v, [])]; w = m.get('words') or coupes(m, [x for _, x in L]); M = [[]]; i = 0
+    v = m['voice']['voice_id']; L = [((e, q), x) for e in eps for z, q, x in D[e] if z == v]; w = m.get('words') or coupes(m, [x for _, x in L]); M = [[]]; i = 0
     while i < len(w):
         if w[i]['text'] == '[long' and w[i + 1]['text'] == 'pause]': M.append([]); i += 2; continue
         M[-1].append(w[i]); i += 1
     assert len(M) == len(L), (v, len(M), len(L))
-    for e in eps:
-        q = [x for (z, _), x in zip(L, M) if z == e]
-        if q: R[e].append({**m, 'words': [y for i, x in enumerate(q) for y in ([mot('[long', 0, 0), mot('pause]', 0, 0)] if i else []) + x]})
+    for e, nom in dict.fromkeys(z for z, _ in L):   # deux personnages peuvent partager une voix
+        q = [x for (z, _), x in zip(L, M) if z == (e, nom)]
+        R[e].append({**m, 'nom': nom, 'words': [y for i, x in enumerate(q) for y in ([mot('[long', 0, 0), mot('pause]', 0, 0)] if i else []) + x]})
 for e in eps: json.dump({'media': R[e]}, open(f'{so}/{e}.json', 'w'), ensure_ascii=False); print(e, len(R[e]), 'personnages')
