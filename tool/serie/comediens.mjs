@@ -39,6 +39,14 @@ export const COMEDIENS = {
   Ampoule: { surnom: 'Elle s\'allume avant de réfléchir', id: 'ampoule', fait: p => objet('ampoule_s03e03', p, { h: .85, allume: 0, joie: 0, borne: 45, tetu: false, dodo: 1.8 }), decor: ['musee', .56], ton: 'nuit', saute: .14 },
   Lupo: { surnom: 'Le professeur qui aime les vieilles choses', id: 'lupo', fait: p => prof('loup', p), geste: 'Saluer', decor: ['musee', .56] },
   'Boîte': { surnom: 'Elle boite quand il lui manque un outil', id: 'boite', fait: p => objet('boiteoutils_s03e04', p, { h: .7, droite: 1, joie: 0, borne: 45, tetu: false, dodo: 1.6 }), decor: ['forge', .57], saute: .16 },
+  Charrette: { surnom: 'Elle compte ses coins', id: 'charrette', fait: p => objet('charrette_s03e06', p, { roue: 'ronde', legumes: true, joie: 0 }), decor: ['marche', .56], saute: .1 },
+  Pommeline: { surnom: 'Elle a commandé des légumes, pas de la soupe', id: 'pommeline', fait: p => prof('pomme', p), geste: 'Applaudir', decor: ['marche', .56] },
+  Horloge: { surnom: 'Trois cents ans, et le hoquet', id: 'horloge', fait: p => objet('horloge_s03e07', p, { h: 1.2, heure: 12, guerie: 0, joie: 0, borne: 25, tetu: false }), decor: ['ville', .6], saute: .08 },
+  Pico: { surnom: 'Une souris très honnête', id: 'pico', fait: p => prof('souris', p), geste: 'Saluer', decor: ['ville', .6] },
+  'Éléphant': { surnom: 'Il a rendez-vous avec le soleil', id: 'elephant', fait: p => bete('elephant', .95, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['ville', .6] },
+  Ascenseur: { surnom: 'Complet, surtout quand il a peur', id: 'ascenseur', fait: p => objet('ascenseur_s03e08', p, { h: 1.2, borne: 25, tetu: false }), decor: ['ville', .6], saute: .06 },
+  Plus: { surnom: 'Le plus fier de la pile', id: 'plus', fait: p => objet('borne_s03e10', p, { signe: '+', h: .75, joint: -1, joie: 0, borne: 40, tetu: false }), decor: ['foret-nuit', .63], ton: 'nuit', saute: .16 },
+  Moins: { surnom: 'Elle parle moins, mais elle pense plus', id: 'moins', fait: p => objet('borne_s03e10', p, { signe: '-', h: .75, joint: -1, joie: 0, borne: 40, tetu: false }), decor: ['foret-nuit', .63], ton: 'nuit', saute: .16 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
