@@ -10,6 +10,7 @@ import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/devoirs.dart';
+import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/data/familles.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
@@ -236,6 +237,29 @@ void main() {
       await t.pumpWidget(const SizedBox());
     });
   }
+
+  testWidgets('la vidéo « Mon devoir » est proposée quand elle existe', (t) async {
+    t.view
+      ..physicalSize = const Size(412, 2400)
+      ..devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final devoirs = VideoSite.devoirs(File('assets/data/videos-devoirs.json').readAsStringSync());
+    final c = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync(), devoirs: devoirs);
+    expect(devoirs.keys.toSet().difference({for (final a in c.activites) a.num}), isEmpty);
+    expect(devoirs.length, 500);
+    for (final v in devoirs.values) {
+      expect(v.adresse.scheme, 'https');
+      expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
+    }
+    final p = await avec();
+    for (final (num, vue) in [(12, findsOneWidget), (700, findsNothing)]) {
+      await t.pumpWidget(MaterialApp(key: ValueKey(num), theme: themeRenardeau(), home: EcranDevoir(activite: c.activites.firstWhere((a) => a.num == num), contenu: c, progres: p)));
+      await t.pump(const Duration(milliseconds: 400));
+      expect(find.byKey(const Key('video-devoir')), vue);
+      expect(t.takeException(), isNull);
+    }
+    await t.pumpWidget(const SizedBox());
+  });
 
   testWidgets('le devoir se fait du début à la fin, avec de l\'aide', (t) async {
     t.view

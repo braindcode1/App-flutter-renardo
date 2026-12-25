@@ -43,15 +43,38 @@ void main() {
 
   group('les mots de l\'avatar', () {
     test('chaque mot a son geste, ses réponses, et sa phrase à enregistrer', () {
-      final gestes = File('jeux-src/gestes-avatar.js').readAsStringSync(), voix = jsonDecode(File('tool/voix/avatar.json').readAsStringSync()) as Map<String, dynamic>;
+      final gestes = File('jeux-src/gestes-avatar.js').readAsStringSync() + File('jeux-src/gestes.js').readAsStringSync(), voix = jsonDecode(File('tool/voix/avatar.json').readAsStringSync()) as Map<String, dynamic>;
       for (final m in motDe.values) {
         expect(gestes, contains('${m.geste}: {'), reason: m.id);
+        expect(File(m.image).existsSync(), isTrue, reason: m.image);
         for (final r in m.reponses) {
           expect(motDe, contains(r), reason: m.id);
         }
       }
       expect({for (final m in motDe.values) m.id: m.texte}, voix);
       expect(motsRecre, hasLength(8));
+      for (final t in themes) {
+        expect(File(imageGeste(t.geste)).existsSync(), isTrue, reason: t.nom);
+      }
+    });
+
+    test('chaque voix dit tous les mots de ses boutons, et la récré aussi ; les lèvres suivent', () {
+      Map<String, dynamic> lire(String f) => jsonDecode(File(f).readAsStringSync()) as Map<String, dynamic>;
+      final index = lire('assets/voix/index.json'), bouches = lire('assets/voix/bouches.json'), recre = lire('tool/voix/recre.json')['joueur'] as Map<String, dynamic>;
+      void clip(String c, String texte) {
+        expect((index[c] as String?)?.replaceAll('’', "'"), texte.replaceAll('’', "'"), reason: c);
+        expect(bouches, contains(c));
+        expect(File('assets/voix/$c.mp3').existsSync(), isTrue, reason: c);
+      }
+
+      // les questions des copains ne sont dites que par les élèves : une fille ou un garçon
+      final questionsCopain = {for (final q in questions) q.question.id, copains.id, pareil.id};
+      for (final v in voixAvatar) {
+        for (final m in motDe.values) {
+          if (!questionsCopain.contains(m.id) || v.id == 'fille' || v.id == 'garcon') clip(Avatar.clip(v.id, m), m.texte);
+        }
+        recre.forEach((id, texte) => clip('recre-${v.id}-$id', '$texte'));
+      }
     });
   });
 
@@ -129,7 +152,7 @@ void main() {
     });
   });
 
-  test('le fichier 3D à emporter est complet : tenue, 49 gestes, images que tout le monde lit', () {
+  test('le fichier 3D à emporter est complet : tenue, tous les gestes, images que tout le monde lit', () {
     Uint8List lire(String f) => File('assets/3d/eleves/$f.bin').readAsBytesSync();
     const tenue = Tenue(1, 3, false, {'tete': (id: 'casquette', encre: 0), 'pieds': (id: 'bottes', encre: 2)});
     final b = assembler(eleve('yuki'), tenue, [lire('yuki'), lire('pull-1'), lire('commun'), lire('accessoires'), lire('gestes-avatar')]), d = ByteData.sublistView(b);
@@ -140,7 +163,7 @@ void main() {
     for (final v in (g['bufferViews'] as List).cast<Map<String, dynamic>>()) {
       expect((v['byteOffset'] as int? ?? 0) + (v['byteLength'] as int), lessThanOrEqualTo(long));
     }
-    expect(g['animations'] as List, hasLength(18 + 31));
+    expect(g['animations'] as List, hasLength(18 + 84));
     expect([for (final a in g['animations'] as List) (a as Map)['name']], contains('Saluer (Salut !)'));
     expect({for (final i in g['images'] as List) (i as Map)['mimeType']}, isNot(contains('image/webp')));
     expect(g['extensionsUsed'], isNot(contains('EXT_texture_webp')));
@@ -228,7 +251,7 @@ void main() {
 
   testWidgets('l\'avatar parle avec les boutons et se fait un copain', (t) async {
     final p = await ouvrir(t, (p) => EcranAvatar(progres: p));
-    expect(find.byKey(const Key('voix-fille')), findsNothing); // pas encore de voix enregistrée : on ne la propose pas
+    expect(find.byKey(const Key('ma-voix')), findsNothing); // pas encore de voix enregistrée : on ne la propose pas
     await t.tap(find.byKey(const Key('ami-noe')));
     await t.pump(const Duration(seconds: 2));
     await t.pump(const Duration(milliseconds: 2400));

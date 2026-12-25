@@ -26,8 +26,8 @@ enum ModeRecre { solo, deux, ligne }
 class ControleurRecre extends ControleurScene {
   ControleurRecre() : super('recre');
 
-  /// Le joueur [qui] (0 : l'avatar, 1 : le copain) fait un geste.
-  void dire(int qui, String geste) => envoyer('dire', [qui, geste]);
+  /// Le joueur [qui] (0 : l'avatar, 1 : le copain) fait un geste ; dans une partie, il dit aussi le [mot], avec sa voix.
+  void dire(int qui, String geste, [String? mot]) => envoyer('dire', [qui, geste, ?mot]);
 
   /// Ses lèvres suivent la piste d'une voix enregistrée, qui commence maintenant.
   void levres(int qui, String? bouche) => envoyer('levres', [qui, bouche, DateTime.now().millisecondsSinceEpoch]);

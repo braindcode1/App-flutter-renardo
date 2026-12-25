@@ -1,8 +1,8 @@
 // La cour de récré : l'avatar de l'enfant et un copain d'école, pour discuter (jeu=cour) ou jouer (foot, basket, billes,
 // pingpong, tennis). Page assets/jeux/recre.html, ouverte par lib/ecrans/recre.dart et lib/ecrans/avatar.dart.
 //
-// Adresse : ?jeu=…&mode=solo|deux|ligne&cote=0|1&a=<perso>&b=<perso>&na=<nom>&nb=<nom>[&tb=<tenue du copain>][&vite]
-// Commandes (Flutter → page) : window.recre.dire(qui, geste), .levres(qui, piste, debut), .recevoir(message), .photo(), .inviter(b, nb).
+// Adresse : ?jeu=…&mode=solo|deux|ligne&cote=0|1&a=<perso>&b=<perso>&na=<nom>&nb=<nom>[&va=<voix>&vb=<voix>][&tb=<tenue du copain>][&vite]
+// Commandes (Flutter → page) : window.recre.dire(qui, geste[, mot]), .levres(qui, piste, debut), .recevoir(message), .photo(), .inviter(b, nb).
 // Messages (page → Flutter) : pret, envoi { m } (à porter à l'autre téléphone), fin { points }, photo { image }, encore.
 // Le joueur 0 est du côté de +z, le joueur 1 de l'autre ; dans une partie à deux téléphones, chacun voit la cour de son côté,
 // et décide seul de ses propres coups. Les règles sont dans recre-regles.js.
@@ -10,6 +10,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, REPOS } from './commun.js';
+import { creerVoix } from './recre-voix.js';
 import { arrete, balle, billesDepart, BUT, CERCLE, dedans, MANCHES, POINTS, rouler, sortie, TERRAINS, trajet } from './recre-regles.js';
 
 const Q = new URLSearchParams(location.search), $ = (s) => document.querySelector(s), { min, max, abs, sin, PI, random } = Math;
@@ -25,13 +26,19 @@ const vise = new THREE.Vector3(), oeil = new THREE.Vector3(), visee = new THREE.
 
 // ---------- petits sons fabriqués sur place
 let audio = null;
+const contexte = () => (audio ||= new AudioContext());
 function son(f, d = 0.09, type = 'sine', vol = 0.12, vers = f) {
   try {
-    audio ||= new AudioContext(); const t = audio.currentTime, o = audio.createOscillator(), g = audio.createGain();
+    const t = contexte().currentTime, o = audio.createOscillator(), g = audio.createGain();
     o.type = type; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(vers, t + d);
     g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + d); o.connect(g).connect(audio.destination); o.start(t); o.stop(t + d);
   } catch { /* sans son */ }
 }
+// ---------- l'arbitre, les joueurs et les copains (recre-voix.js)
+const voix = creerVoix({ contexte, noms: [Q.get('va'), Q.get('vb')], levres: (i, piste, debut, sec) => perso[i]?.pilote.dire(sec, { piste, debut }), muet: jeu === 'cour' || Q.has('vite') });
+let accueil = false;
+/** L'arbitre ouvre la partie ; si le son attend un premier appui, il parle à ce moment-là. */
+function accueillir() { if (contexte().state !== 'running') { accueil = true; return; } accueil = false; void voix.cour(); void voix.suite([['arbitre', jeu]]); }
 const bravo = () => [523, 659, 784].forEach((f, i) => setTimeout(() => son(f, 0.18, 'triangle', 0.12), i * 90));
 
 // ---------- décor
@@ -106,7 +113,7 @@ let effacer = 0;
 function annoncer(t) { const a = $('#annonce'); a.textContent = t; a.classList.add('la'); clearTimeout(effacer); effacer = setTimeout(() => a.classList.remove('la'), 1100 / vite); }
 function afficher(tour = null) { [...$('#score').children].forEach((d, i) => { d.children[0].textContent = noms[i]; d.children[1].textContent = points[i]; d.classList.toggle('joue', tour === i); }); }
 function boutons(liste = []) { $('#bas').replaceChildren(...liste.map(([t, f]) => { const b = document.createElement('button'); b.textContent = t; b.onclick = () => { debloquer(); f(); }; return b; })); }
-function debloquer() { if (audio?.state === 'suspended') void audio.resume(); }
+function debloquer() { if (audio?.state === 'suspended') void audio.resume().then(() => { if (accueil && !fini) accueillir(); }); }
 // deux téléphones n'avancent pas exactement ensemble : chaque coup porte le numéro de sa manche, et attend son tour s'il arrive tôt
 let partie = 0; const attente = [], cle = () => partie * 1000 + regles.manche();
 const emettre = (m) => { if (mode === 'ligne') envoyer('envoi', { m: { ...m, c: cle() } }); };
@@ -119,9 +126,10 @@ function terminer() {
   $('#fin h1').textContent = g === null ? 'Égalité !' : mode !== 'deux' && g === moi ? 'Gagné, bravo !' : `${noms[g]} gagne !`;
   $('#fin p').textContent = `${a} à ${b}. ${g === null ? 'Vous êtes aussi forts !' : mode === 'solo' && g === 1 ? 'Bien joué quand même. On recommence ?' : 'Belle partie !'}`;
   $('#fin').hidden = false; if (g !== null) { geste(g, 'Bubble_Dance'); geste(1 - g, 'Applaudir'); } else geste(0, 'TapeLa'), geste(1, 'TapeLa');
+  void voix.foule('ouais', 0.6); void voix.suite(g === null ? [['arbitre', 'nul'], [1, 'egalite']] : [['arbitre', 'fin'], [g, 'gagne'], [1 - g, 'bravo']]);
   envoyer('fin', { points }); if (encoreAttendu) rejouer(true);
 }
-function rejouer(deLui = false) { if (!fini) return; partie++; if (!deLui) emettre({ k: 'encore' }); fini = false; encoreAttendu = false; points = [0, 0]; $('#fin').hidden = true; afficher(); regles.debut(); envoyer('encore'); }
+function rejouer(deLui = false) { if (!fini) return; partie++; if (!deLui) emettre({ k: 'encore' }); fini = false; encoreAttendu = false; points = [0, 0]; $('#fin').hidden = true; afficher(); regles.debut(); accueillir(); envoyer('encore'); }
 
 /** L'endroit touché, sur un plan (par défaut le sol). */
 const rayon = new THREE.Raycaster(), plan = new THREE.Plane();
@@ -145,6 +153,7 @@ function foot() {
     T.groupe.position.set(-0.42, 0, 0.75); T.groupe.rotation.set(0, PI - 0.25, 0); G.groupe.position.set(0, 0, Z + 0.25); G.groupe.rotation.set(0, 0, 0); T.pilote.lancer(REPOS, true); G.pilote.lancer(REPOS, true);
     if (vueGardien()) regarder(0, 3.7, Z - 3.6, 0, 0.35, -1.6); else regarder(0.6, 2.35, 5.3, 0, 0.75, Z);
     toile.visible = !vueGardien(); afficher(tireur());
+    if (n === 2 * MANCHES - 2) voix.dire('arbitre', 'derniere'); else if (n) voix.dire(gardien(), 'tire', { chance: 0.35 });
     if (mode === 'deux') { texte(`${noms[gardien()]}, choisis ton côté en secret !`); boutons([['Gauche', -1.5], ['Milieu', 0], ['Droite', 1.5]].map(([t, x]) => [t, () => { plonger(x); boutons(); texte(`${noms[tireur()]}, touche le but pour tirer !`); }])); }
     else if (ici(tireur())) texte('Touche le but, là où tu veux tirer !');
     else if (ordi(tireur())) { texte('Prépare-toi à plonger !'); attendre(1.7).then(() => { if (etape !== 'choix') return; texte('Touche le côté où va le ballon !'); tirer((random() - 0.5) * 4, 0.25 + random() * 1.35); }); }
@@ -159,8 +168,8 @@ function foot() {
   }
   function arrivee() {
     const sauve = plonge !== null && arrete(tir.x, tir.y, plonge); etape = 'fin'; cible.visible = false; texte();
-    if (sauve) { annoncer('Arrêté !'); son(220, 0.2, 'square', 0.06, 110); geste(gardien(), 'Fort'); const d = b.position.clone(); anim.animer(0.7, (k) => b.position.set(d.x + d.x * k, max(0.13, d.y + 0.9 * sin(k * PI) - d.y * k), d.z + 2.6 * k)); }
-    else { annoncer('But !'); point(tireur()); const d = b.position.clone(); anim.animer(0.5, (k) => b.position.set(d.x, max(0.13, d.y * (1 - k * k)), d.z - 0.6 * k)); }
+    if (sauve) { void voix.foule('oh'); void voix.suite([[gardien(), 'arret'], ['arbitre', 'arret', 0.5], [tireur(), ['presque', 'rate'], 0.4]]); annoncer('Arrêté !'); son(220, 0.2, 'square', 0.06, 110); geste(gardien(), 'Fort'); const d = b.position.clone(); anim.animer(0.7, (k) => b.position.set(d.x + d.x * k, max(0.13, d.y + 0.9 * sin(k * PI) - d.y * k), d.z + 2.6 * k)); }
+    else { void voix.foule('ouais'); void voix.suite([[tireur(), ['but', 'but-2']], ['arbitre', 'but', 0.5], [gardien(), ['joli', 'bien-joue'], 0.35]]); annoncer('But !'); point(tireur()); const d = b.position.clone(); anim.animer(0.5, (k) => b.position.set(d.x, max(0.13, d.y * (1 - k * k)), d.z - 0.6 * k)); }
     attendre(2.3).then(() => { if (++n >= 2 * MANCHES) terminer(); else manche(); });
   }
   return {
@@ -199,6 +208,7 @@ function basket() {
     const i = qui(), x = [0, -0.9, 0.9, -0.5, 0.5][Math.floor(n / 2) % 5]; etape = 'vise'; t = 0;
     perso[i].groupe.position.set(x, 0, 0.3); perso[i].groupe.rotation.set(0, PI + Math.atan2(x, 4.2), 0); perso[1 - i].groupe.position.set(x > 0 ? -2 : 2, 0, -1.2); perso[1 - i].groupe.rotation.set(0, x > 0 ? 1.1 : -1.1, 0);
     perso[i].pilote.lancer(REPOS, true); p0.set(x + 0.26, 1.12, -0.1); b.position.copy(p0); regarder(x * 0.5 + 0.9, 2.1, 4.4, 0, 1.9, Z); afficher(i); $('#jauge').hidden = !ici(i);
+    if (n === 2 * MANCHES - 2) voix.dire('arbitre', 'derniere'); else if (n) voix.dire(i, ['vise', 'a-moi'], { chance: 0.35 });
     if (ici(i)) { texte(mode === 'deux' ? `À ${noms[i]} ! Lance quand la barre est dans le vert.` : 'Lance quand la barre est dans le vert !'); boutons([['Je lance !', () => { if (etape !== 'vise') return; const f = p(); lancer(f); emettre({ k: 'lance', p: f }); }]]); }
     else { boutons(); texte(`${noms[i]} se concentre…`); if (ordi(i)) attendre(1.5).then(() => lancer(borne(0.5 + (random() + random() - 1) * 0.24, 0, 1))); }
   }
@@ -207,8 +217,8 @@ function basket() {
     const ok = dedans(f), trop = f - 0.5, z = ok ? Z : Z + (trop < 0 ? borne(-trop * 3.4, 0.36, 1.5) : -borne(trop, 0.16, 0.2)), y = ok ? H + 0.05 : trop < 0 ? H - 0.1 : H + 0.45, a = b.position.clone();
     anim.animer(1.05, (k) => { b.position.set(a.x * (1 - k), a.y + (y - a.y) * k + 1.5 * 4 * k * (1 - k) * 0.55, a.z + (z - a.z) * k); b.rotation.x -= 0.14; }).then(() => {
       const d = b.position.clone();
-      if (ok) { annoncer('Panier !'); son(900, 0.18, 'triangle', 0.08, 400); point(qui()); filet.scale.y = 1.25; anim.animer(0.3, (k) => { filet.scale.y = 1.25 - 0.25 * k; }); }
-      else { annoncer(trop < 0 ? 'Trop court !' : 'Trop fort !'); son(160, 0.14, 'square', 0.06, 90); }
+      if (ok) { void voix.foule('ouais'); void voix.suite([[qui(), ['panier', 'panier-2']], ['arbitre', 'panier', 0.4], [1 - qui(), ['joli', 'bien-joue'], 0.35]]); annoncer('Panier !'); son(900, 0.18, 'triangle', 0.08, 400); point(qui()); filet.scale.y = 1.25; anim.animer(0.3, (k) => { filet.scale.y = 1.25 - 0.25 * k; }); }
+      else { void voix.foule('oh', 0.35); void voix.suite([[qui(), trop < 0 ? 'court' : 'fort'], ['arbitre', 'rate', 0.3]]); annoncer(trop < 0 ? 'Trop court !' : 'Trop fort !'); son(160, 0.14, 'square', 0.06, 90); }
       return anim.animer(0.75, (k) => b.position.set(d.x, d.y + (0.15 - d.y) * k * k, d.z + (ok ? 0.1 : trop < 0 ? 0.3 : 1.6) * k));
     }).then(() => { son(110, 0.1, 'triangle', 0.2, 70); return attendre(0.9); }).then(() => { if (++n >= 2 * MANCHES) terminer(); else manche(); });
   }
@@ -234,7 +244,7 @@ function billes() {
   function tirer(vx, vz) { if (etape !== 'vise') return; Object.assign(calot(), { vx, vz }); etape = 'roule'; reste = 0; fleche.visible = false; texte(); son(700, 0.05, 'triangle', 0.15); }
   function arret() {
     const i = tour % 2, g = tas.slice(0, 7).filter((b) => b.la && sortie(b)); etape = 'compte'; for (const b of g) { b.la = false; points[i]++; } afficher(i);
-    if (g.length) { bravo(); annoncer(g.length > 1 ? `${g.length} billes !` : 'Une bille !'); geste(i, 'JaiGagne'); geste(1 - i, 'Applaudir'); } else annoncer('Raté !');
+    if (g.length) { void voix.foule('ouais', 0.4); void voix.suite([[i, g.length > 1 ? 'billes' : 'bille'], [1 - i, ['joli', 'bien-joue'], 0.4]]); bravo(); annoncer(g.length > 1 ? `${g.length} billes !` : 'Une bille !'); geste(i, 'JaiGagne'); geste(1 - i, 'Applaudir'); } else { void voix.suite([[i, ['rate', 'presque']], ['arbitre', 'rate', 0.25]]); annoncer('Raté !'); }
     attendre(g.length ? 2 : 1.2).then(() => { tour++; if (!restent() || tour >= 20) terminer(); else manche(); });
   }
   return {
@@ -270,14 +280,16 @@ function echanges(genre) {
     if (ici(sert)) texte(`${mode === 'deux' ? noms[sert] + ', ' : ''}touche l'écran pour servir !`.replace(/^./, (c) => c.toUpperCase()));
     else { texte(`${noms[sert]} va servir…`); const e = nm; if (ordi(sert)) attendre(1.1).then(() => { if (e === nm) servir(); }); }
   }
-  function servir() { if (etape !== 'service') return; etape = 'elan'; geste(sert, 'CoupDeRaquette'); attendre(0.62).then(() => { if (etape === 'elan') frapper(sert, null); }); }
+  function servir() { if (etape !== 'service') return; etape = 'elan'; voix.dire(sert, 'sers', { chance: 0.45, patience: 200 }); geste(sert, 'CoupDeRaquette'); attendre(0.62).then(() => { if (etape === 'elan') frapper(sert, null); }); }
   /** Le joueur `i` renvoie la balle : elle rebondira en `xb`, du côté où glisse le doigt. */
   function frapper(i, xa) {
     const depart = xa ?? x[i] + S(i) * t.portee * 0.35, xb = borne(ordi(i) ? (random() - 0.5) * 1.5 * t.l : borne(elan[i], -1, 1) * t.l * 0.72 + (random() - 0.5) * t.l * 0.5, -t.l * 0.8, t.l * 0.8), m = { k: 'frappe', a: depart, b: xb, T: duree() };
     envol(i, m.a, m.b, m.T); emettre(m);
   }
-  function envol(i, xa, xb, T) { if (echange === 0) texte(ici(1 - i) && mode === 'solo' ? 'Glisse ton doigt pour suivre la balle !' : ''); etape = 'jeu'; echange++; vol = { i, xa, xb, T, u: 0, rebond: false, swing: false, k: trajet(t, i, xa, xb).k, xc: trajet(t, i, xa, xb).xc }; rate = ordi(1 - i) ? (random() < 0.12 + echange * 0.012 ? (random() < 0.5 ? -1 : 1) * t.portee * 1.7 : 0) : 0; son(loin ? 340 : 900, 0.06, 'triangle', 0.2, loin ? 180 : 700); }
-  function perdu(i) { if (etape !== 'jeu') return; etape = 'point'; sert = 1 - i; annoncer(mode !== 'deux' && i !== moi ? 'Point pour toi !' : `Point : ${noms[1 - i]}`); point(1 - i); marque.visible = false; attendre(2).then(() => { if (points[1 - i] >= POINTS) terminer(); else manche(); }); }
+  function envol(i, xa, xb, T) { if (echange === 0) texte(ici(1 - i) && mode === 'solo' ? 'Glisse ton doigt pour suivre la balle !' : ''); etape = 'jeu'; echange++; if (echange === 6) { void voix.foule('allez', 0.4); voix.dire('arbitre', 'echange'); } vol = { i, xa, xb, T, u: 0, rebond: false, swing: false, k: trajet(t, i, xa, xb).k, xc: trajet(t, i, xa, xb).xc }; rate = ordi(1 - i) ? (random() < 0.12 + echange * 0.012 ? (random() < 0.5 ? -1 : 1) * t.portee * 1.7 : 0) : 0; son(loin ? 340 : 900, 0.06, 'triangle', 0.2, loin ? 180 : 700); }
+  function perdu(i) { if (etape !== 'jeu') return; etape = 'point'; sert = 1 - i; void voix.foule('ouais', 0.4);
+    if (points[1 - i] + 1 < POINTS) void voix.suite([[1 - i, ['point', 'ouiii']], points[1 - i] + 1 === POINTS - 1 ? ['arbitre', 'balle-de-match'] : [i, ['joli', 'presque', 'drole'], 0.4]]);
+    annoncer(mode !== 'deux' && i !== moi ? 'Point pour toi !' : `Point : ${noms[1 - i]}`); point(1 - i); marque.visible = false; attendre(2).then(() => { if (points[1 - i] >= POINTS) terminer(); else manche(); }); }
   return {
     debut() { sert = nm = 0; x[0] = x[1] = cible[0] = cible[1] = 0; manche(); },
     maj(dt) {
@@ -322,10 +334,10 @@ function discuter() {
 
 const JEUX = { foot, basket, billes, pingpong: () => echanges('pingpong'), tennis: () => echanges('tennis'), cour: discuter };
 window.recre = {
-  /** `qui` (0 : l'avatar, 1 : le copain) fait le geste de son mot. */
-  dire(qui, nom) { perso[qui]?.pilote.jouer(nom, { boucle: false }); },
+  /** `qui` (0 : l'avatar, 1 : le copain) fait le geste de son mot ; `mot` : et le dit (dans une partie). */
+  dire(qui, nom, mot = '') { perso[qui]?.pilote.jouer(nom, { boucle: false }); if (mot) voix.mot(qui, mot); },
   /** La voix enregistrée du mot commence : ses lèvres suivent la piste. */
-  levres(qui, bouche, debut) { perso[qui]?.pilote.levres?.parler(bouche, debut); },
+  levres(qui, bouche, debut) { perso[qui]?.pilote.dire((bouche?.length ?? 40) / 20, { piste: bouche, debut }); },
   /** Un coup venu de l'autre téléphone. */
   recevoir(m) { if (!m || !regles) return; if (m.k === 'encore') { if (Math.floor(m.c / 1000) > partie) { encoreAttendu = !fini; rejouer(true); } } else if (Number.isFinite(m.c) && attente.length < 200) { attente.push(m); lireCoups(); } },
   /** Un nouveau copain entre dans la cour ; null : il s'en va. */
@@ -355,6 +367,9 @@ async function partir() {
     for (let k = 0; k < vite; k++) { anim.maj(dt); if (!fini) regles.maj(dt); lireCoups(); for (const p of perso) p?.pilote.maj(dt); }
     const d = min(1, dt * 4.5 * vite); camera.position.lerp(oeil, d); visee.lerp(vise, d); camera.lookAt(visee); renderer.render(scene, camera);
   }, 0.05, qualite);
+  // l'application passe derrière : la cour se tait
+  document.addEventListener('visibilitychange', () => { if (!audio) return; if (document.hidden) void audio.suspend(); else void audio.resume(); });
   envoyer('pret');
+  if (jeu !== 'cour' && !Q.has('vite')) { accueillir(); voix.preparer([[0, ['but', 'panier', 'point', 'rate', 'ouiii']], [1, ['but', 'panier', 'point', 'arret', 'ouiii']]]); }
 }
 partir().catch((e) => envoyer('erreur', { message: String(e?.message || e) }));

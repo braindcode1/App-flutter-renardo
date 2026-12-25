@@ -200,6 +200,16 @@ function presenter(cote, autre, b, vite) {
   return { [cote]: { ...OUVERTE, p: [35, 66 + b * 1.5, 20 + vite * 0.6] }, [autre]: HANCHE, tete: [-2, s * (15 + b * 9), s * -4], dos: [0, s * 9, s * -3], bassin: [-s * 1.2, 0, 0] };
 }
 
+/** Retard (en secondes) d'un os sur le mouvement : la tête un peu, puis les doigts, du pouce au petit doigt. */
+const RETARDS = { Head: 0.03, HandThumb: 0.03, HandIndex: 0.04, HandMiddle: 0.055, HandRing: 0.07, HandPinky: 0.085 };
+const retard = (o) => { const c = Object.keys(RETARDS).find((x) => o.includes(x) && (x !== 'Head' || o === 'Head')); return c ? RETARDS[c] + (/[2-4]$/.test(o) ? 0.025 : 0) : 0; };
+/** Les mêmes rotations, `d` images plus tard ; un geste qui se répète reste sans raccord. */
+function suivre(v, n, d, boucle) {
+  const r = new Float32Array(v.length), a = new THREE.Quaternion(), b = new THREE.Quaternion(), lire = (q, i) => q.fromArray(v, (boucle ? (i + n - 1) % (n - 1) : max(0, i)) * 4);
+  for (let i = 0; i < n; i++) { const x = i - d, j = Math.floor(x); lire(a, j).slerp(lire(b, j + 1), x - j).toArray(r, i * 4); if (i) { let s = 0; for (let k = 0; k < 4; k++) s += r[i * 4 + k] * r[i * 4 - 4 + k]; if (s < 0) for (let k = 0; k < 4; k++) r[i * 4 + k] *= -1; } }
+  return r;
+}
+
 const DOIGT = ['Thumb', 'Index', 'Middle', 'Ring', 'Pinky'];
 const RAD = PI / 180;
 const HANCHES = [0.25, 35.42, 7.87]; // leur place dans la pose de départ du modèle
@@ -389,6 +399,8 @@ function preparer(racine, repos) {
       bassin.position.toArray(lieux, i * 3);
       if (!i) for (const o of Object.keys(positions)) positions[o] = os[o].position.toArray();
     }
+    // la vie des mains et de la tête : elles suivent le corps avec un peu de retard, les petits doigts en dernier
+    for (const o of noms) { const r = retard(o); if (r) val[o] = suivre(val[o], n, r / pas, g.boucle); }
     const tracks = noms.map((o) => new THREE.QuaternionKeyframeTrack(`${os[o].name}.quaternion`, temps, val[o]));
     tracks.push(new THREE.VectorKeyframeTrack(`${bassin.name}.position`, temps, lieux));
     for (const [o, p] of Object.entries(positions)) tracks.push(new THREE.VectorKeyframeTrack(`${os[o].name}.position`, [0], p));

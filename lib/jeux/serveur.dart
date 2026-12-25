@@ -33,6 +33,7 @@ class ServeurJeux {
     // ses musiques (tool/musique-aventure/composer.py)
     if (RegExp(r'^/musique/[a-z]+\.ogg$').hasMatch(chemin)) return 'assets/musique/aventure${chemin.substring(8)}';
     // la voix de Renardeau qui raconte les contes
+    if (chemin == '/voix/bouches.json') return 'assets/voix/bouches.json'; // les lèvres des joueurs de la récré
     if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
     if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
@@ -99,12 +100,12 @@ class ServeurJeux {
   Uri adresseAventure() => Uri.parse('http://127.0.0.1:${_serveur.port}/aventure');
 
   /// Adresse de la cour de récré (jeux-src/scene-recre.js). [tenues] : ce que portent les deux élèves, quand ce n'est pas la tenue gardée ici.
-  Uri adresseRecre({required String jeu, String mode = 'solo', int cote = 0, required Eleve a, Eleve? b, String? tenueA, String? tenueB}) => Uri(
+  Uri adresseRecre({required String jeu, String mode = 'solo', int cote = 0, required Eleve a, Eleve? b, String? tenueA, String? tenueB, String? voixA, String? voixB}) => Uri(
         scheme: 'http',
         host: '127.0.0.1',
         port: _serveur.port,
         path: '/recre',
-        queryParameters: {'jeu': jeu, 'mode': mode, 'cote': '$cote', 'a': a.id, 'na': a.nom, if (b != null) ...{'b': b.id, 'nb': b.nom}, 'ta': ?tenueA, 'tb': ?tenueB},
+        queryParameters: {'jeu': jeu, 'mode': mode, 'cote': '$cote', 'a': a.id, 'na': a.nom, if (b != null) ...{'b': b.id, 'nb': b.nom}, 'ta': ?tenueA, 'tb': ?tenueB, 'va': ?voixA, 'vb': ?voixB},
       );
 
   /// Adresse d'un jeu de cuisine de la cantine.

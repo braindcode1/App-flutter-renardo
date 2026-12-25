@@ -41,7 +41,7 @@ class _EcranRecreState extends State<EcranRecre> {
     return [for (final e in eleves) if (amis.contains(e.id) && e.id != moi.id) e, for (final e in eleves) if (!amis.contains(e.id) && e.id != moi.id) e];
   }
 
-  void _jouer(String jeu, Eleve moi, Eleve copain) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => PartieRecre(jeu: jeu, mode: mode, a: moi, b: copain, onQuitter: () => Navigator.of(context).pop())));
+  void _jouer(String jeu, Eleve moi, Eleve copain) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => PartieRecre(jeu: jeu, mode: mode, a: moi, b: copain, voix: Avatar.voix(widget.progres, moi), onQuitter: () => Navigator.of(context).pop())));
 
   Future<void> _inviter(Eleve moi) async {
     if (!await porteParentale(context, raison: 'Jouer avec un ami relie deux téléphones du même Wi-Fi.') || !mounted) return;
@@ -433,7 +433,7 @@ class _Bandeau extends StatelessWidget {
 
 /// Une partie, en plein écran. [partie] : celle de deux téléphones ; les coups passent par elle.
 class PartieRecre extends StatefulWidget {
-  const PartieRecre({super.key, required this.jeu, required this.mode, required this.a, required this.b, required this.onQuitter, this.partie, this.tenueB});
+  const PartieRecre({super.key, required this.jeu, required this.mode, required this.a, required this.b, required this.onQuitter, this.partie, this.tenueB, this.voix});
   final String jeu;
   final ModeRecre mode;
 
@@ -444,6 +444,9 @@ class PartieRecre extends StatefulWidget {
 
   /// La tenue du copain, quand elle vient de l'autre téléphone.
   final String? tenueB;
+
+  /// La voix choisie pour l'avatar ; sinon, celle qui va avec l'élève.
+  final String? voix;
 
   @override
   State<PartieRecre> createState() => _PartieRecreState();
@@ -479,7 +482,7 @@ class _PartieRecreState extends State<PartieRecre> {
   }
 
   void _dire(int qui, Mot m) {
-    scene.dire(qui, m.geste);
+    scene.dire(qui, m.geste, m.id);
     _efface?.cancel();
     _efface = Timer(const Duration(milliseconds: 2400), () => mounted ? setState(() => _bulle = null) : null);
     setState(() {
@@ -530,6 +533,8 @@ class _PartieRecreState extends State<PartieRecre> {
                     b: widget.b,
                     tenueA: _moi == 1 ? widget.tenueB : null,
                     tenueB: _moi == 0 ? widget.tenueB : null,
+                    voixA: widget.voix ?? Avatar.voixDe(widget.a),
+                    voixB: Avatar.voixDe(widget.b),
                   ),
                   onMessage: _message,
                   delai: const Duration(seconds: 30),

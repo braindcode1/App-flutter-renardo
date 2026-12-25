@@ -1,0 +1,303 @@
+{
+ "version": 202612250059,
+ "site": "https://renardeau-aventure-apprend.lovable.app",
+ "premierDimanche": "2027-01-03",
+ "saisons": [
+  {
+   "n": 1,
+   "titre": "La forêt qui oubliait ses noms",
+   "element": "Terre",
+   "resume": "Une feuille tombe de l’Arbre-Livre, et la forêt oublie ce qu’elle est. Lina et Noé réapprennent le vivant, un nom après l’autre.",
+   "image": "decor-foret-printemps"
+  },
+  {
+   "n": 2,
+   "titre": "Le voyage dans le temps",
+   "element": "Terre",
+   "resume": "Le portail du temps s’ouvre. De la Préhistoire à nos jours, il faut remettre les siècles dans l’ordre pour apaiser le Roi Caillasse.",
+   "image": "decor-portail-temps"
+  },
+  {
+   "n": 3,
+   "titre": "La forge des inventeurs",
+   "element": "Feu",
+   "resume": "Toutes les inventions sont en panne. On répare, on construit, on comprend comment marchent les choses.",
+   "image": "decor-forge"
+  },
+  {
+   "n": 4,
+   "titre": "Les machines qui rêvent",
+   "element": "Feu",
+   "resume": "Écho, une machine très polie, apprend à créer avec les enfants. Mais qui a vraiment les idées ?",
+   "image": "decor-laboratoire"
+  },
+  {
+   "n": 5,
+   "titre": "La ronde de l’eau",
+   "element": "Eau",
+   "resume": "Dame Tempête a mélangé la glace, l’eau et la vapeur. On suit une goutte nommée Perle.",
+   "image": "decor-riviere"
+  },
+  {
+   "n": 6,
+   "titre": "Le port des larmes",
+   "element": "Eau",
+   "resume": "Compter, partager, se parler, s’entraider : au port, on apprend à vivre ensemble. Et à comprendre une colère.",
+   "image": "decor-mer"
+  },
+  {
+   "n": 7,
+   "titre": "Le pays où l’on vole les mots",
+   "element": "Air",
+   "resume": "Le Baron Bourrasque souffle les lettres, les points et la fin des contes. Il faut les rattraper.",
+   "image": "decor-ciel"
+  },
+  {
+   "n": 8,
+   "titre": "Le concert du bout du monde",
+   "element": "Air",
+   "resume": "Musique, anglais, espagnol : pour suivre le château qui voyage, il faut savoir écouter.",
+   "image": "decor-scene-fete"
+  },
+  {
+   "n": 9,
+   "titre": "La clé des étoiles",
+   "element": "Éther",
+   "resume": "Le Comte Éclipse a posé un couvercle sur le Soleil. Planètes, ombres et échecs mènent à lui.",
+   "image": "decor-espace"
+  },
+  {
+   "n": 10,
+   "titre": "L’école du ciel",
+   "element": "Éther",
+   "resume": "Apprendre à apprendre, choisir ensemble, dire bonjour partout : la dernière porte des cinq éléments.",
+   "image": "decor-ecole-foret"
+  },
+  {
+   "n": 11,
+   "titre": "Le jardin aux mille tables",
+   "element": "Amour",
+   "resume": "Familles, fêtes, voisins, voyages : on entre dans le cœur du Grand Brumeux.",
+   "image": "decor-jardin-fleurs"
+  },
+  {
+   "n": 12,
+   "titre": "La princesse et la septième lumière",
+   "element": "Lumière",
+   "resume": "Tout ce que l’on a appris sert maintenant dans la vraie vie. Au bout du chemin : Solène.",
+   "image": "decor-chateau-brumes"
+  }
+ ],
+ "episodes": [
+  {
+   "id": "s01e01",
+   "titre": "La forêt qui oubliait ses noms",
+   "resume": "Sur chaque feuille de l’Arbre-Livre, un nom est écrit. Une nuit, le Grand Brumeux en vole une. Le lendemain, plus un oiseau ne chante, et Papi Hulot, la chouette, se prend pour un caillou.",
+   "lecon": 198,
+   "apprend": "Animal, végétal ou objet ?"
+  },
+  {
+   "id": "s01e02",
+   "titre": "Le caillou qui voulait un anniversaire",
+   "resume": "Un petit rocher fête son anniversaire, et il pleure : il n’a pas grandi d’un centimètre. Lina et Noé le mesurent, lui donnent du gâteau, attendent. Rien.",
+   "lecon": 197,
+   "apprend": "Qu’est-ce qu’un être vivant ?"
+  },
+  {
+   "id": "s01e03",
+   "titre": "La plante qui ne disait plus bonjour",
+   "resume": "Tous les matins, le tournesol de Flore dit bonjour à tout le monde. Aujourd’hui, il penche et ne dit plus rien. La terre est sèche, et un rideau cache la fenêtre.",
+   "lecon": 199,
+   "apprend": "Les besoins d’une plante"
+  },
+  {
+   "id": "s01e04",
+   "titre": "Le voyage de la plus petite graine",
+   "resume": "Une graine peut dormir tout un hiver. Elle rêve d’une seule chose : le bruit d’une goutte. Il faut traverser le ravin du potager, mais le pont n’existe pas encore : il est rangé dans une graine de haricot.",
+   "lecon": 200,
+   "apprend": "De la graine à la plante"
+  },
+  {
+   "id": "s01e05",
+   "titre": "Le procès de l’araignée",
+   "resume": "Au jardin, à la fraîche, une araignée répare sa toile. Vingt-sept passages, jamais un de plus. On accuse l’araignée d’être un insecte menteur. Les fourmis du jury sont très fâchées.",
+   "lecon": 201,
+   "apprend": "Les petites bêtes du jardin"
+  },
+  {
+   "id": "s01e06",
+   "titre": "Le banquet des trois assiettes",
+   "resume": "Trois invités, une seule soupe, et dans la salle un silence de cuillère. La Piquante a mélangé les menus. Le lapin a un poisson, le hibou une carotte, et l’ours, lui, trouve tout parfait.",
+   "lecon": 202,
+   "apprend": "Que mangent les animaux ?"
+  },
+  {
+   "id": "s01e07",
+   "titre": "La course sans gagnant",
+   "resume": "Ce matin, on organise la plus grande course de la forêt. Le départ est donné à neuf heures, neuf heures cinq pour l’escargot. Il y a une rivière, un ciel et un tunnel : personne ne peut tout faire seul.",
+   "lecon": 203,
+   "apprend": "Comment se déplacent-ils ?"
+  },
+  {
+   "id": "s01e08",
+   "titre": "L’œuf mystère du mercredi",
+   "resume": "Un œuf attend dans un nid de laine. Il est tiède. Il a l’air d’écouter. Est-ce une poule, une tortue, un canard ? Le Caillou grognon jure que c’est un bébé chat.",
+   "lecon": 204,
+   "apprend": "Œuf ou bébé : naître chez les animaux"
+  },
+  {
+   "id": "s01e09",
+   "titre": "La chambre fermée du papillon",
+   "resume": "Il y a des chambres où l’on entre chenille. On n’en ressort que lorsque l’on est prêt. Le Boudeur veut ouvrir la chrysalide tout de suite. Il déteste attendre.",
+   "lecon": 205,
+   "apprend": "La métamorphose du papillon et de la grenouille"
+  },
+  {
+   "id": "s01e10",
+   "titre": "Le crocodile en doudoune",
+   "resume": "Le premier temple est fermé par quatre portes : la mare, la forêt, la prairie et la mer. Les animaux se sont trompés de porte. Une grenouille grelotte dans la mer, un crabe s’ennuie dans la prairie.",
+   "lecon": 206,
+   "apprend": "Chaque animal dans son milieu"
+  },
+  {
+   "id": "s01e11",
+   "titre": "Le chevalier tout mou",
+   "resume": "Dans un couloir du vieux château, une armure est tombée assise. À l’intérieur, il n’y a personne, et ce personne se sent tout mou. Pour lever la grille, il faut une main qui tire. Mais une main sans os, c’est un gant.",
+   "lecon": 207,
+   "apprend": "Le squelette et les muscles"
+  },
+  {
+   "id": "s01e12",
+   "titre": "Le toboggan de la tartine",
+   "resume": "Une tartine tombe toujours du mauvais côté. Celle-ci tombe du bon : dans la bouche d’un ours. Tout petits, Lina et Noé doivent suivre la tartine pour retrouver l’éclat avalé.",
+   "lecon": 208,
+   "apprend": "Le trajet des aliments : la digestion"
+  },
+  {
+   "id": "s01e13",
+   "titre": "Le souffle du dragon enrhumé",
+   "resume": "Là-haut, un dragon de bois tousse depuis mardi. Chaque toux éteint une étoile. Il a oublié comment on respire. Il souffle, il souffle, et il oublie d’inspirer.",
+   "lecon": 209,
+   "apprend": "Respirer : les poumons"
+  },
+  {
+   "id": "s01e14",
+   "titre": "L’assiette arc-en-ciel",
+   "resume": "La cuisinière du village n’a qu’une passion : ranger les couleurs avant de les manger. Un Brumeux ne cuisine que des bonbons. À trois heures, le village entier est couché sur le ventre.",
+   "lecon": 210,
+   "apprend": "Manger équilibré"
+  },
+  {
+   "id": "s01e15",
+   "titre": "La ville qui ne dormait pas",
+   "resume": "À minuit, dans la forêt, on entend d’habitude vingt-deux ronflements. Ce soir, zéro. Le Boudeur a volé la nuit. Le lendemain, les élèves mettent leur chaussure sur la tête et leur chapeau au pied.",
+   "lecon": 211,
+   "apprend": "Le sommeil, les dents et l’hygiène"
+  },
+  {
+   "id": "s01e16",
+   "titre": "Le fil invisible",
+   "resume": "Entre l’herbe, la sauterelle, la grenouille et le héron, il y a un fil. Personne ne le voit. Tout le monde y tient. Le Roi Caillasse coupe l’herbe à ras. Et soudain, c’est le héron qui a faim.",
+   "lecon": 212,
+   "apprend": "Les chaînes alimentaires"
+  },
+  {
+   "id": "s01e17",
+   "titre": "La bibliothèque des bêtes",
+   "resume": "Une bibliothécaire range les animaux depuis quarante ans. Hier, un courant d’air a tout mélangé. La chauve-souris est rangée avec les oiseaux. Elle est vexée, et elle a raison.",
+   "lecon": 213,
+   "apprend": "Classer les animaux par ce qu’ils ont"
+  },
+  {
+   "id": "s01e18",
+   "titre": "Le dernier bourdon",
+   "resume": "Le bourdon numéro un cherche le bourdon numéro deux. Cela fait trois jours. Sans fleurs sauvages, plus de bourdons. Sans bourdons, bientôt plus de pommes.",
+   "lecon": 214,
+   "apprend": "La biodiversité et sa protection"
+  },
+  {
+   "id": "s01e19",
+   "titre": "Les ouvriers trop petits",
+   "resume": "Dans une cuillère, des milliers d’ouvriers travaillent sans jamais demander de vacances. Un Brumeux crie : tous les microbes sont méchants ! Le boulanger n’ose plus faire de pain.",
+   "lecon": 215,
+   "apprend": "Les micro-organismes : microbes et levures"
+  },
+  {
+   "id": "s01e20",
+   "titre": "Le grand jour de l’hiver",
+   "resume": "Le premier flocon tombe à seize heures trois, sur le nez d’un hérisson qui dormait déjà un peu. Un vent de brume presse tout le monde. Qui part ? Qui dort ? Qui reste ? Chacun a perdu son plan.",
+   "lecon": 216,
+   "apprend": "Les saisons et la vie des êtres vivants"
+  },
+  {
+   "id": "s01e21",
+   "titre": "La danse des charnières",
+   "resume": "Au bal du village, un pantin danse comme une planche. Il s’appelle Droit, et il en souffre. On lui a retiré les coudes, les genoux et les poignets. Il ne peut même plus faire coucou.",
+   "lecon": 493,
+   "apprend": "Mes articulations"
+  },
+  {
+   "id": "s01e22",
+   "titre": "La porte des centimètres",
+   "resume": "Derrière la porte de l’école, il y a des traits au crayon. Chaque trait est un anniversaire. Un sort a figé tout le monde. Lina mesure un mètre vingt-huit depuis onze jours, et cela l’agace.",
+   "lecon": 494,
+   "apprend": "Je grandis"
+  },
+  {
+   "id": "s01e23",
+   "titre": "Le bras de fer du Roi Caillasse",
+   "resume": "Le Roi Caillasse a gagné mille bras de fer. Il n’a jamais serré une main. Il bloque la grotte. Pour passer, il faut plier son bras de pierre.",
+   "lecon": 495,
+   "apprend": "Biceps et triceps"
+  },
+  {
+   "id": "s01e24",
+   "titre": "Le royaume sous nos pieds",
+   "resume": "Sous une seule semelle de Lina vivent plus d’êtres qu’elle ne pourra jamais en compter. La terre est dure comme du pain oublié : les vers de terre sont partis.",
+   "lecon": 496,
+   "apprend": "La vie cachée du sol"
+  },
+  {
+   "id": "s01e25",
+   "titre": "Le détective des feuilles",
+   "resume": "Un détective laisse toujours une question derrière lui. Et cette question a toujours deux réponses. Un masque de feuilles s’est glissé dans la forêt. Qui est-il ?",
+   "lecon": 497,
+   "apprend": "La clé de détermination"
+  },
+  {
+   "id": "s01e26",
+   "titre": "La mare aux mille voisins",
+   "resume": "La mare fait douze pas de long. C’est assez pour un têtard, une libellule et un secret. Une goutte de brume l’a troublée. Les voisins ne se reconnaissent plus.",
+   "lecon": 499,
+   "apprend": "L’écosystème de la mare"
+  },
+  {
+   "id": "s01e27",
+   "titre": "Le tambour qui ne s’arrête jamais",
+   "resume": "Posez la main à gauche, un peu au milieu. Ce tambour joue pour vous depuis le premier jour. Le tambour de la montagne s’est arrêté. Sans lui, la porte du temple ne reçoit plus sa force.",
+   "lecon": 502,
+   "apprend": "Le cœur et le sang au travail"
+  },
+  {
+   "id": "s01e28",
+   "titre": "La pomme qui se souvenait d’une fleur",
+   "resume": "Une pomme garde un secret. Coupez-la en deux, dans la largeur : il y a une étoile dedans. Le Roi Caillasse veut cueillir les fleurs du pommier pour sa couronne.",
+   "lecon": 507,
+   "apprend": "De la fleur au fruit"
+  },
+  {
+   "id": "s01e29",
+   "titre": "Les éboueurs de l’automne",
+   "resume": "En novembre, quatorze mille feuilles tombent dans la clairière. Au printemps, il n’y en a plus une seule. Qui a rangé ? Le Roi Caillasse a chassé les petits nettoyeurs. Les feuilles montent jusqu’aux fenêtres.",
+   "lecon": 508,
+   "apprend": "Les décomposeurs du sol"
+  },
+  {
+   "id": "s01e30",
+   "titre": "La clé de la première Terre",
+   "resume": "Au pied du temple, il y a trente pierres. Lina en a trente dans la poche : une par jour passé ici. Le Roi Caillasse barre la porte. Il ne se rappelle plus pourquoi il est si dur.",
+   "lecon": 504,
+   "apprend": "Agir pour la biodiversité"
+  }
+ ]
+}

@@ -100,12 +100,6 @@ class _EcranDevoirState extends State<EcranDevoir> {
     if (etape == EtapeDevoir.lis) _parler([phrase('toi')]);
   }
 
-  /// Sans connexion : le devoir se fait très bien sans la vidéo.
-  void _sansVideo() {
-    setState(() => videoIllisible = true);
-    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('La vidéo demande Internet la première fois. Fais ton devoir, tu la verras plus tard !')));
-  }
-
   void _demanderAide() {
     setState(() => aide = true);
     unawaited(Voix.instance.direSuite(filAide));
@@ -165,6 +159,23 @@ class _EcranDevoirState extends State<EcranDevoir> {
   Widget _suivant(String texte, {IconData icone = Icons.arrow_forward_rounded, VoidCallback? onTap}) =>
       Padding(padding: const EdgeInsets.only(top: 16), child: GrosBouton(key: const Key('suivant'), texte: texte, icone: icone, couleur: couleur, hauteur: 62, onTap: onTap ?? _avancer));
 
+  /// La vidéo « Mon devoir » : un élève montre comment lire et présenter la leçon.
+  Widget _video() => videoIllisible
+      ? Center(
+          child: TextButton.icon(
+            key: const Key('video-devoir-reessayer'),
+            onPressed: () => setState(() => videoIllisible = false),
+            icon: const Icon(Icons.wifi_off_rounded),
+            label: const Text("La vidéo n'est pas arrivée. Réessayer"),
+          ),
+        )
+      : Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 250),
+            child: VideoCours(key: const Key('video-devoir'), video: a.videoDevoir!, titre: a.titre, image: a.image, appel: 'Un élève te montre', genre: 'Vidéo du devoir', couleur: couleur, format: 9 / 16, secours: () => setState(() => videoIllisible = true)),
+          ),
+        );
+
   Widget _mots() => Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 10, children: [
         for (final m in motsCles)
           Container(
@@ -205,10 +216,6 @@ class _EcranDevoirState extends State<EcranDevoir> {
             const SizedBox(height: 10),
             Bulle('Salut ! C\'est l\'heure des devoirs !', lu: 'Salut ! Bienvenue dans l\'école de Riko !', clip: phrase('salut'), couleur: couleur, taille: 18),
             const SizedBox(height: 12),
-            if (widget.contenu.devoirs[a.num] case final v? when !videoIllisible) ...[
-              VideoCours(key: const Key('video-devoir'), video: v, titre: a.titre, image: a.image, appel: 'Un élève présente', genre: 'Un élève présente son devoir', couleur: couleur, debout: true, secours: _sansVideo),
-              const SizedBox(height: 12),
-            ],
             Carte(
               bord: clair,
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -233,6 +240,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
                   ),
                 ]),
               ),
+            if (a.videoDevoir != null) ...[const SizedBox(height: 14), _video()],
             _suivant('Je commence', icone: Icons.play_arrow_rounded),
           ],
         EtapeDevoir.ecoute => [
