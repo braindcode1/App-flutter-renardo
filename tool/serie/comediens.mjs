@@ -34,6 +34,11 @@ export const COMEDIENS = {
   Baptiste: { surnom: 'Quatre cent douze objets, et il les aime tous', id: 'baptiste', fait: p => prof('castor', p), geste: 'Saluer', decor: ['forge', .57] },
   Parapluie: { surnom: 'Le parapluie qui a remué la soupe', id: 'parapluie', fait: p => objet('parapluie_s03e01', p, { h: 1.05, borne: 45, tetu: false, dodo: 1.8 }), decor: ['forge', .57], saute: .16 },
   'Petite Clé': { surnom: 'Elle ne savait pas à quoi elle sert', id: 'petite-cle', fait: p => objet('cle_s03e01', p, { h: .8, joie: 0, borne: 45, tetu: false, dodo: 2 }), decor: ['temple', .56], saute: .25 },
+  Aubergina: { surnom: 'La dame au chapeau de verre', id: 'aubergina', fait: p => prof('aubergine', p), geste: 'Reverence', decor: ['village-champignons', .57] },
+  Bougie: { surnom: 'Elle danse quand on respire', id: 'bougie', fait: p => objet('bougie_s03e03', p, { h: .85, joie: 0, borne: 45, tetu: false, dodo: 1.6 }), decor: ['musee', .56], ton: 'nuit', saute: .14 },
+  Ampoule: { surnom: 'Elle s\'allume avant de réfléchir', id: 'ampoule', fait: p => objet('ampoule_s03e03', p, { h: .85, allume: 0, joie: 0, borne: 45, tetu: false, dodo: 1.8 }), decor: ['musee', .56], ton: 'nuit', saute: .14 },
+  Lupo: { surnom: 'Le professeur qui aime les vieilles choses', id: 'lupo', fait: p => prof('loup', p), geste: 'Saluer', decor: ['musee', .56] },
+  'Boîte': { surnom: 'Elle boite quand il lui manque un outil', id: 'boite', fait: p => objet('boiteoutils_s03e04', p, { h: .7, droite: 1, joie: 0, borne: 45, tetu: false, dodo: 1.6 }), decor: ['forge', .57], saute: .16 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
