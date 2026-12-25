@@ -24,6 +24,9 @@ export const GARDE = {
   capitaine: { h: 1.05, habit: '#2f5f8f', bord: '#ffcb45', ceinture: '#c5482c', manches: true, cheveux: '#3a241a', coupe: 'long', coiffe: 'tricorne', jambe: '#fff0d8', pied: '#4a3226', peau: '#d9a074' },
   anaya: { h: .98, robe: true, habit: '#f3e2bc', bord: '#c5482c', ceinture: '#4f9e8a', cheveux: '#1f1512', coupe: 'long', peau: '#a8683f', pied: '#a8683f' },
   jeanne: { h: 1.0, robe: true, manches: true, habit: '#6f7fa8', bord: '#fff0d8', ceinture: '#c5482c', cheveux: '#5a3a26', coupe: 'chignon', coiffe: 'foulard', coiffeC: '#fff6ee', peau: '#f0c4a0' },
+  gustave: { h: 1.08, habit: '#3f5f8f', bord: '#ffcb45', ceinture: '#4a3226', manches: true, cheveux: '#4a3226', coupe: 'court', coiffe: 'beret', coiffeC: '#2b3a5a', moustache: '#4a3226', jambe: '#3a4660', pied: '#2b2220', peau: '#eab48c' },
+  geant: { h: 2.3, habit: '#7a9f5a', bord: '#fff0d0', ceinture: '#7a4a24', manches: true, cheveux: '#a5602c', coupe: 'court', barbe: '#a5602c', barbeL: 1.2, sourcils: '#a5602c', jambe: '#4f6f9e', pied: '#6b4327', peau: '#f0c4a0' },
+  jardinier: { h: 1.05, habit: '#6f9a4a', bord: '#fff0d0', ceinture: '#8a5a32', manches: true, cheveux: '#d9d4c8', coupe: 'court', barbe: '#e8e2d4', barbeL: 1, sourcils: '#d0c8b8', coiffe: 'paille', jambe: '#7a5a3a', pied: '#4a3226', peau: '#eab48c' },
   olympe: { h: 1.04, robe: true, manches: true, habit: '#8f5fb0', bord: '#ffd9e4', ceinture: '#ffd9e4', cheveux: '#c9b8a8', coupe: 'chignon', peau: '#f3cfb0', yeux: '#4f7f6a' },
 }
 export const gens = (nom, place, o = {}) => objet('gens31', place, { borne: 60, tetu: false, dodo: 1.2, ...GARDE[nom], ...o })
