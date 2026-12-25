@@ -3,6 +3,8 @@
 // il vise l'étoile qui arrive, contourne les champignons et sinon revient au milieu de la route.
 // window.__kart = { x, centre, objets: [{ etoile, dans (m), x }], place, tour, d }.
 module.exports = async (page) => {
+  const visuels = await page.evaluate(() => window.__kart.visuels);
+  if (visuels.officiels !== 4 || visuels.sapins !== 26) throw new Error('Modèles de course ou arbres manquants : ' + JSON.stringify(visuels));
   await page.click('#bas button:first-child'); // de vrais appuis Playwright sur les deux gros boutons
   await page.click('#bas button:last-child');
   // KART_PILOTE=distrait : contrôle à la main d'une course sans tourner (herbe, champignons, 4e place)

@@ -1,10 +1,12 @@
 // jeux/alerte-volcan.js
 // Jeu — Alerte volcan (Terre et espace, après la leçon « Les volcans »).
-// Un volcan dessiné en code fume au loin, derrière un petit village. À chaque manche, Renardeau pose une question.
+// Le volcan sculpté officiel fume au loin, derrière un petit village. À chaque manche, Renardeau pose une question.
 // Une manche sur deux porte sur la leçon (magma, lave, cratère, éruption effusive ou explosive, volcanologues).
 // L'autre porte sur les bons gestes (écouter les consignes, partir avec un adulte, se protéger des cendres).
 // L'enfant touche un gros bouton. Une erreur est toujours expliquée. Personne n'est blessé.
-// Il n'y a ni chrono ni vies. Le volcan, la lave, la fumée, les cendres et les maisons sont des formes three.js.
+// Il n'y a ni chrono ni vies. Les effets sont dessinés en code ; le modèle officiel est local, avec un repli simple.
+import { modeleOfficiel, toile, cielDegrade, themeHud } from '../pilotes-visuels.js';
+
 const LECON = [
   { q: 'Sous la terre, il fait si chaud que des roches fondent. Comment s\'appelle cette roche fondue ?', bon: 'Le magma', faux: ['La neige', 'Le sable'], fait: 'La roche fondue sous la terre, c\'est le magma.', effet: 'fumee' },
   { q: 'Le magma sort du volcan. Comment s\'appelle-t-il dehors ?', bon: 'La lave', faux: ['La boue', 'La glace'], fait: 'En surface, le magma s\'appelle la lave.', effet: 'lave' },
@@ -27,63 +29,83 @@ export default {
   id: 'alerte-volcan',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
-    api.cadrer({ debout: [[0, 3.2, 12], [0, 4.2, -6]], couche: [[0, 3.4, 12.5], [0, 3.4, -6]] });
+    themeHud('volcan');
+    scene.background = cielDegrade(THREE, '#aa778c', '#edb589', [[0.7, 0.48, 0.72, 'rgba(255,215,146,.65)']]);
+    scene.fog = new THREE.Fog('#d7a07d', 17, 47);
+    for (const o of scene.children) {
+      if (o.isHemisphereLight) { o.color.set('#fff2cf'); o.groundColor.set('#78503d'); o.intensity = 1.65; }
+      if (o.isDirectionalLight) { o.color.set('#ffe3b3'); o.intensity = 2.3; o.position.set(-5, 8, 6); }
+    }
+    api.cadrer({ debout: [[0, 3.8, 11.8], [0, 3.1, -4.5]], couche: [[0, 3.8, 12.5], [0, 3.1, -4.5]] });
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
-
-    // ---------- le volcan (cône tronqué), son cratère rougeoyant et trois coulées de lave
-    const VZ = -6, VH = 5.2, RHAUT = 0.9, RBAS = 4.2;
-    const volcan = new THREE.Mesh(new THREE.CylinderGeometry(RHAUT, RBAS, VH, 40), mat('#7A5A45'));
-    volcan.position.set(0, VH / 2, VZ);
-    volcan.castShadow = volcan.receiveShadow = true;
-    scene.add(volcan);
-    const bord = new THREE.Mesh(new THREE.TorusGeometry(0.82, 0.12, 8, 32), mat('#4E3A2E'));
-    bord.rotation.set(Math.PI / 2, 0, 0);
-    bord.position.set(0, VH + 0.02, VZ);
-    scene.add(bord);
-    const matCratere = new THREE.MeshBasicMaterial({ color: '#E8731A' });
-    const cratere = new THREE.Mesh(new THREE.CylinderGeometry(0.76, 0.76, 0.06, 32), matCratere);
-    cratere.position.set(0, VH + 0.01, VZ);
-    scene.add(cratere);
-
-    const pente = Math.atan((RBAS - RHAUT) / VH);
-    const longueur = Math.hypot(RBAS - RHAUT, VH);
-    const matLave = new THREE.MeshBasicMaterial({ color: '#E8531A', side: THREE.DoubleSide });
-    const laves = [0, 0.55, -0.5].map((angle) => {
-      const geo = new THREE.PlaneGeometry(0.45, longueur);
-      geo.translate(0, -longueur / 2, 0);
-      const coulee = new THREE.Mesh(geo, matLave);
-      coulee.rotation.set(-pente, 0, 0);
-      coulee.position.set(0, VH + 0.02, RHAUT + 0.06);
-      coulee.scale.set(1, 0.001, 1);
-      const pivot = new THREE.Group();
-      pivot.position.set(0, 0, VZ);
-      pivot.rotation.set(0, angle, 0);
-      pivot.add(coulee);
-      scene.add(pivot);
-      return coulee;
-    });
-    let nLave = 0;
-
-    // ---------- un petit village (maisons en code), loin de la lave
-    for (const [x, z, c] of [[2.5, -2.2, '#FFF8EC'], [-3.0, -2.8, '#F2B33D']]) {
-      const corps = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.9, 1.0), mat(c));
-      corps.position.set(x, 0.45, z);
-      corps.castShadow = corps.receiveShadow = true;
-      const toit = new THREE.Mesh(new THREE.ConeGeometry(0.95, 0.7, 4), mat('#C0392B'));
-      toit.rotation.set(0, Math.PI / 4, 0);
-      toit.position.set(x, 1.25, z);
-      toit.castShadow = true;
-      const porte = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.45), mat('#23324A'));
-      porte.position.set(x, 0.23, z + 0.51);
-      scene.add(corps, toit, porte);
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(90, 90), mat('#ac8960'));
+    sol.rotation.x = -Math.PI / 2; sol.receiveShadow = true; scene.add(sol);
+    const refuge = new THREE.Mesh(new THREE.CircleGeometry(4.3, 40), mat('#afa76f'));
+    refuge.rotation.x = -Math.PI / 2; refuge.position.set(0, 0.015, 1.9); refuge.scale.y = 0.65; refuge.receiveShadow = true; scene.add(refuge);
+    // Relief doux à l'horizon : un village reste au premier plan, loin du volcan.
+    for (const [x, z, h] of [[-8, -14, 5], [7, -15, 5.5], [-12, -18, 7], [13, -19, 7]]) {
+      const colline = new THREE.Mesh(new THREE.ConeGeometry(6.5, h, 9), mat('#99765e'));
+      colline.position.set(x, h / 2 - 0.35, z); scene.add(colline);
     }
 
+    // ---------- volcan sculpté officiel (modèle de la région du Feu), et repli autonome
+    const VZ = -7.2, VH = 5.8, RHAUT = 0.9, RBAS = 4.2;
+    const volcanModele = await modeleOfficiel(THREE, 'aventure/volcan', VH);
+    const matieresLave = [];
+    if (volcanModele) {
+      volcanModele.groupe.position.set(0, 0, VZ);
+      volcanModele.groupe.traverse(o => {
+        if (!o.isMesh) return;
+        for (const m of [o.material].flat()) if (m?.name === 'lave') {
+          // Le fichier a déjà de vraies coulées sculptées et texturées.
+          m.emissiveIntensity = 0.8; matieresLave.push(m);
+        }
+      });
+      scene.add(volcanModele.groupe);
+    }
+    const laves = []; let matCratere = null;
+    if (!volcanModele) {
+      const volcan = new THREE.Mesh(new THREE.CylinderGeometry(RHAUT, RBAS, VH, 32), mat('#7A5A45'));
+      volcan.position.set(0, VH / 2, VZ); volcan.castShadow = volcan.receiveShadow = true; scene.add(volcan);
+      const bord = new THREE.Mesh(new THREE.TorusGeometry(0.82, 0.12, 8, 32), mat('#4E3A2E'));
+      bord.rotation.x = Math.PI / 2; bord.position.set(0, VH + 0.02, VZ); scene.add(bord);
+      matCratere = new THREE.MeshBasicMaterial({ color: '#E8731A' });
+      const cratere = new THREE.Mesh(new THREE.CylinderGeometry(0.76, 0.76, 0.06, 32), matCratere);
+      cratere.position.set(0, VH + 0.01, VZ); scene.add(cratere);
+      const pente = Math.atan((RBAS - RHAUT) / VH), longueur = Math.hypot(RBAS - RHAUT, VH);
+      const matLave = new THREE.MeshBasicMaterial({ color: '#E8531A', side: THREE.DoubleSide });
+      for (const angle of [0, 0.55, -0.5]) {
+        const geo = new THREE.PlaneGeometry(0.45, longueur); geo.translate(0, -longueur / 2, 0);
+        const coulee = new THREE.Mesh(geo, matLave); coulee.rotation.x = -pente;
+        coulee.position.set(0, VH + 0.02, RHAUT + 0.06); coulee.scale.y = 0.001;
+        const pivot = new THREE.Group(); pivot.position.set(0, 0, VZ); pivot.rotation.y = angle; pivot.add(coulee); scene.add(pivot); laves.push(coulee);
+      }
+    }
+    let nLave = 0, laveActive = 0;
+    const lueur = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: toile(THREE, 96, 96, (g, w, h) => {
+        const r = g.createRadialGradient(w/2,h/2,2,w/2,h/2,w/2);
+        r.addColorStop(0,'rgba(255,234,130,.94)'); r.addColorStop(0.45,'rgba(255,113,35,.48)'); r.addColorStop(1,'rgba(255,99,15,0)');
+        g.fillStyle=r;g.fillRect(0,0,w,h);
+      }), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: .7
+    }));
+    lueur.position.set(0, VH - 0.15, VZ + 0.3); lueur.scale.setScalar(1.7); scene.add(lueur);
+
+    // ---------- village : maisons officielles (deux modèles, sans personnage dessiné)
+    const maisons = [[2.55, -1.7, 'maison-1', '#FFF8EC'], [-2.7, -2.0, 'maison-3', '#F2B33D']];
+    await Promise.all(maisons.map(async ([x, z, fichier, c]) => {
+      const officiel = await modeleOfficiel(THREE, 'aventure/' + fichier, 1.55, { rotation: x > 0 ? -.16 : .16 });
+      if (officiel) { officiel.groupe.position.set(x,0,z); scene.add(officiel.groupe); return; }
+      const corps = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.9, 1.0), mat(c)); corps.position.set(x, 0.45, z); corps.castShadow = corps.receiveShadow = true;
+      const toit = new THREE.Mesh(new THREE.ConeGeometry(0.95, 0.7, 4), mat('#C0392B')); toit.rotation.y = Math.PI / 4; toit.position.set(x, 1.25, z); toit.castShadow = true;
+      scene.add(corps, toit);
+    }));
+
     // ---------- fumée qui sort du cratère
-    const geoB = new THREE.SphereGeometry(0.5, 12, 10);
+    const geoB = new THREE.SphereGeometry(0.5, 9, 7);
     const bouffees = [];
-    for (let i = 0; i < 40; i++) {
-      const m = new THREE.Mesh(geoB, new THREE.MeshLambertMaterial({ color: '#9AA0A8', transparent: true, opacity: 0, depthWrite: false }));
+    for (let i = 0; i < 23; i++) {
+      const m = new THREE.Mesh(geoB, new THREE.MeshLambertMaterial({ color: '#a69b96', transparent: true, opacity: 0, depthWrite: false }));
       m.visible = false;
       scene.add(m);
       bouffees.push({ m, t: 0, vie: 1, actif: false, vx: 0 });
@@ -99,29 +121,30 @@ export default {
       b.m.visible = true;
     };
 
-    // ---------- cendres qui tombent doucement
-    const geoC = new THREE.SphereGeometry(0.045, 6, 5);
-    const matC = new THREE.MeshLambertMaterial({ color: '#5B5F66' });
-    const grains = [];
-    for (let i = 0; i < 70; i++) {
-      const m = new THREE.Mesh(geoC, matC);
-      m.visible = false;
-      scene.add(m);
-      grains.push({ m, actif: false, vx: 0, vy: 0 });
-    }
-    const semer = () => {
-      const g = grains.find((x) => !x.actif);
-      if (!g) return;
-      g.actif = true;
-      g.vx = 0.3 + Math.random() * 0.3;
-      g.vy = 1.2 + Math.random() * 0.8;
-      g.m.position.set(-3.5 + Math.random() * 6.5, 6.5 + Math.random() * 1.5, -3 + Math.random() * 5);
-      g.m.visible = true;
+    // ---------- cendres / braises : deux nuages de points réutilisés, deux dessins au lieu de 70 maillages
+    const creerNuage = (n, couleur, size) => {
+      const positions = new Float32Array(n * 3); positions.fill(-1000);
+      const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(positions, 3).setUsage(THREE.DynamicDrawUsage));
+      const points = new THREE.Points(geo, new THREE.PointsMaterial({ color: couleur, size, transparent: true, opacity: .8, depthWrite: false }));
+      points.frustumCulled = false; scene.add(points); return { positions, geo };
     };
-
-    let force = 1, cendres = 0, accuF = 0, accuC = 0, temps = 0;
+    const cendreNuage = creerNuage(64, '#645953', 0.085);
+    const braisesNuage = creerNuage(26, '#ffd48c', 0.11);
+    const grains = Array.from({length:64}, () => ({ actif:false, vx:0, vy:0 }));
+    const braises = Array.from({length:26}, () => ({ actif:false, t:0, vx:0, vy:0, vz:0 }));
+    const semer = () => {
+      const i = grains.findIndex(x => !x.actif); if (i < 0) return;
+      const g = grains[i]; g.actif=true;g.vx=.3+Math.random()*.3;g.vy=1.2+Math.random()*.8;
+      cendreNuage.positions.set([-3.5+Math.random()*6.5,6.5+Math.random()*1.5,-3+Math.random()*5], i*3);
+    };
+    const etincelle = () => {
+      const i = braises.findIndex(x=>!x.actif); if(i<0) return;
+      const g=braises[i];g.actif=true;g.t=0;g.vx=(Math.random()-.5)*1.3;g.vy=1.1+Math.random()*.8;g.vz=(Math.random()-.5)*.8;
+      braisesNuage.positions.set([(Math.random()-.5)*.65,VH-.05,VZ+(Math.random()-.5)*.6],i*3);
+    };
+    let force = 1, cendres = 0, accuF = 0, accuC = 0, accuE = 0, temps = 0;
     const illustrer = (effet) => {
-      if (effet === 'lave' && nLave < laves.length) api.tween(laves[nLave++].scale, { y: 1 }, 2.5, 'entreeSortie');
+      if (effet === 'lave') { laveActive = 8; if (nLave < laves.length) api.tween(laves[nLave++].scale, { y: 1 }, 2.5, 'entreeSortie'); }
       if (effet === 'cendres') { force = 3; cendres = 9; }
       if (effet === 'fumee') force = Math.min(3, force + 0.5);
     };
@@ -140,7 +163,7 @@ export default {
 
     let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, els = [], labels = [];
     const exposer = () => {
-      const e = { ouvert, fini, manche, bon, nb: labels.length, labels };
+      const e = { ouvert, fini, manche, bon, nb: labels.length, labels, volcanOfficiel: !!volcanModele };
       window.__alerteVolcan = e;
       window['__alerte-volcan'] = e;
     };
@@ -156,7 +179,7 @@ export default {
       hud.question(null);
       hud.consigne('Tout le monde est à l\'abri !');
       force = 0.6;
-      cendres = 0;
+      cendres = 0; laveActive=0;
       exposer();
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
       ami?.reagir(true);
@@ -219,7 +242,21 @@ export default {
     return (dt) => {
       temps += dt;
       // le cratère rougeoie
-      matCratere.color.setHSL(0.07 + 0.02 * Math.sin(temps * 3), 0.95, 0.5 + 0.06 * Math.sin(temps * 5));
+      laveActive = Math.max(0, laveActive - dt);
+      matCratere?.color.setHSL(0.07 + 0.02 * Math.sin(temps * 3), 0.95, 0.5 + 0.06 * Math.sin(temps * 5));
+      for (const m of matieresLave) {
+        m.emissiveIntensity = .8 + .11 * Math.sin(temps * 3) + (laveActive > 0 ? .7 : 0);
+        for (const t of new Set([m.map, m.emissiveMap])) if (t) t.offset.y = -temps*.012 % 1;
+      }
+      const l = 1.7 + .13 * Math.sin(temps*2.7) + (laveActive>0 ? .22 : 0); lueur.scale.setScalar(l);
+      lueur.material.opacity = fini ? .36 : .7;
+      accuE += dt * (laveActive > 0 ? 11 : 3);
+      while(accuE>=1){accuE--;etincelle();}
+      for(let i=0;i<braises.length;i++){const g=braises[i];if(!g.actif)continue;const j=i*3;g.t+=dt;
+        if(g.t>1.6){g.actif=false;braisesNuage.positions.set([-1000,-1000,-1000],j);continue;}
+        braisesNuage.positions[j]+=g.vx*dt;braisesNuage.positions[j+1]+=g.vy*dt;braisesNuage.positions[j+2]+=g.vz*dt;
+      }
+      braisesNuage.geo.attributes.position.needsUpdate=true;
       // fumée
       accuF += dt * force * 2.5;
       while (accuF >= 1) { accuF -= 1; souffler(); }
@@ -239,12 +276,12 @@ export default {
         accuC += dt * 22;
         while (accuC >= 1) { accuC -= 1; semer(); }
       }
-      for (const g of grains) {
-        if (!g.actif) continue;
-        g.m.position.y -= dt * g.vy;
-        g.m.position.x += dt * g.vx;
-        if (g.m.position.y < 0.02) { g.actif = false; g.m.visible = false; }
+      for (let i=0;i<grains.length;i++) {
+        const g=grains[i];if(!g.actif)continue;const j=i*3;
+        cendreNuage.positions[j+1] -= dt*g.vy;cendreNuage.positions[j] += dt*g.vx;
+        if(cendreNuage.positions[j+1]<.02){g.actif=false;cendreNuage.positions.set([-1000,-1000,-1000],j);}
       }
+      cendreNuage.geo.attributes.position.needsUpdate=true;
       if (cendres <= 0 && force > 1.2 && !fini) force = Math.max(1.2, force - dt * 0.1);
     };
   },

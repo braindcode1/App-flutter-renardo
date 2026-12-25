@@ -10,6 +10,8 @@ module.exports = async (page) => {
     }, m, { timeout: 30000 });
     await page.waitForTimeout(300);
     const d = await page.evaluate(() => window['__voyage-planetes']);
+    if (d.visuels.orbites !== 8 || d.visuels.places !== Math.min(m,8)) throw new Error('Une orbite ou planète manque : ' + JSON.stringify(d.visuels));
+    if(m===8) await page.screenshot({path:path.join(__dirname,'..','captures-test','voyage-planetes-scene.png')});
     const i = m === 2 || m === 8 ? (d.bon + 1) % d.n : d.bon;
     const centres = await page.$$eval('#bas button', (bs) => bs.map((b) => {
       const r = b.getBoundingClientRect();

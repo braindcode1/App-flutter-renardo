@@ -11,12 +11,14 @@ import '../data/histoires.dart';
 import '../data/kits.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
+import '../data/profils.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
 import '../widgets/scene_web.dart';
 import 'activite.dart';
 import 'album.dart';
 import 'cantine.dart';
+import 'cooperation.dart';
 import 'courses.dart';
 import 'cuisiner.dart';
 import 'histoires.dart';
@@ -61,6 +63,7 @@ class EcranAventureState extends State<EcranAventure> {
   late final scene = widget.controleur ?? ControleurAventure();
   Progres get p => widget.progres;
   bool _ailleurs = false;
+  late final String _profil;
   late String? _mission = widget.mission;
 
   /// La chanson d'ouverture se joue une fois par lancement de l'application (et on peut la passer).
@@ -69,6 +72,7 @@ class EcranAventureState extends State<EcranAventure> {
   @override
   void initState() {
     super.initState();
+    _profil = p.profilActif;
     scene.son(p.sonsCircuit);
     scene.maj(widget.contenu, p, ouverture: !_chantee, mission: _mission);
     _chantee = true;
@@ -78,7 +82,7 @@ class EcranAventureState extends State<EcranAventure> {
   }
 
   void _films() {
-    if (mounted && !_ailleurs) scene.maj(widget.contenu, p, mission: _mission);
+    if (mounted && !_ailleurs && p.profilActif == _profil) scene.maj(widget.contenu, p, mission: _mission);
   }
 
   @override
@@ -92,11 +96,15 @@ class EcranAventureState extends State<EcranAventure> {
     if (_ailleurs || !mounted) return;
     _ailleurs = true;
     scene.pause(true);
-    await page();
-    _ailleurs = false;
-    if (!mounted) return;
-    scene.pause(false);
-    scene.maj(widget.contenu, p, mission: _mission);
+    try {
+      await page();
+    } finally {
+      _ailleurs = false;
+      if (mounted && p.profilActif == _profil) {
+        scene.pause(false);
+        scene.maj(widget.contenu, p, mission: _mission);
+      }
+    }
   }
 
   Future<void> _pousser(Widget page) => _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page)));
@@ -151,6 +159,7 @@ class EcranAventureState extends State<EcranAventure> {
 
   @visibleForTesting
   void recevoir(Map<String, dynamic> m) {
+    if (!mounted || p.profilActif != _profil) return; // une ancienne WebView ne modifie pas un autre enfant
     final id = m['id'];
     switch (m['type']) {
       case 'pierre':
@@ -161,6 +170,10 @@ class EcranAventureState extends State<EcranAventure> {
         }
       case 'cantine':
         _cantine(m['ou'], id);
+      case 'album-cartes':
+        unawaited(_pousser(EcranAlbum(contenu: widget.contenu, progres: p, vue: Vue.cartes)));
+      case 'cooperation':
+        unawaited(_partir(() => EcranCooperation.ouvrir(context, p)));
       case 'maison':
         unawaited(_pousser(EcranMaison(contenu: widget.contenu, progres: p, onglet: _onglet)));
       case 'atelier':
@@ -169,14 +182,15 @@ class EcranAventureState extends State<EcranAventure> {
       case 'reponse':
         if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
       case 'sac':
-        unawaited(p.avancerAventure((e) => e.sac = EtatAventure.trierSac(m['sac'])));
-      case 'mission':
-        if (id == _mission) _mission = null; // réussie : déjà rangée dans le sac
+        unawaited(p.avancerAventure((e) => e.synchroniserSac(m['sac'])));
+      case 'mission' when id is String && EtatAventure.missionValide(id):
+        unawaited(p.avancerAventure((e) => e.terminerMission(id)));
+        if (id == _mission) _mission = null;
       case 'film':
         if (Histoires.livre.value?.episodes.where((e) => e.id == id).firstOrNull case final e? when e.film != null) unawaited(_partir(() => voirEpisode(context, p, e)));
       case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
         unawaited(p.avancerAventure((e) => switch (m['type']) {
-              'monde' => e.monde = id,
+              'monde' => e.monde = EtatAventure.mondesConnus.contains(id) ? id : e.monde,
               'cristal' => e.cristaux.add(id),
               'eclat' => e.eclats.add(id),
               'enigme' => e.enigmes.add(id),
@@ -241,6 +255,8 @@ class _ListeMondes extends StatelessWidget {
       color: Couleurs.creme,
       child: ListView(padding: const EdgeInsets.fromLTRB(16, 20, 16, 28), children: [
         Text('Les cinq mondes', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
+        if (progres.niveauScolaire case final niveau?)
+          Text('Leçons conseillées pour la classe ${niveau.libelle}', textAlign: TextAlign.center),
         const SizedBox(height: 90),
         for (final m in mondesElements)
           if (mondes[m.id] case {'faites': final int faites, 'total': final int total, 'villages': final List<Object?> villages})

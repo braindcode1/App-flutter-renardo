@@ -94,14 +94,35 @@ class _EcranHistoiresState extends State<EcranHistoires> {
           final ouverts = [for (final e in h.episodes) if (h.etat(e, progres) == EtatEpisode.ouvert) e];
           void livre(Episode e) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranLivreHistoires(contenu: contenu, progres: progres, histoires: h, depart: e, versJeu: (id) => _jeu(context, id))));
           return ListView(padding: EdgeInsets.zero, children: [
-            _Affiche(episode: vedette, vue: vues.contains(vedette.id), regarder: () => voirEpisode(context, progres, vedette), livre: () => livre(vedette)),
+            _Affiche(episode: vedette, vue: vues.contains(vedette.id), disponible: h.etat(vedette, progres) == EtatEpisode.ouvert, regarder: () => voirEpisode(context, progres, vedette), livre: () => livre(vedette)),
             if (suivant != null) Padding(padding: const EdgeInsets.fromLTRB(16, 6, 16, 0), child: Entree(ordre: 1, child: _Prochain(episode: suivant, histoires: h, progres: progres, mission: () => _jeu(context, suivant.id)))),
-            _Rang(
-              titre: 'Saison 1 · ${h.saisons.first.element}',
-              sous: '${ouverts.length} histoire${ouverts.length > 1 ? 's' : ''} à regarder, ${h.episodes.length} en tout',
-              hauteur: 266,
-              enfants: [for (final e in h.episodes) _Vignette(episode: e, etat: h.etat(e, progres), vue: vues.contains(e.id), date: e == suivant ? h.date(e) : null, onTap: () => livre(e))],
+            if (h.manquants > 0) Padding(
+              padding: const EdgeInsets.fromLTRB(18, 18, 18, 0),
+              child: Container(
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(color: Colors.white.withValues(alpha: .10), borderRadius: BorderRadius.circular(18)),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  const Icon(Icons.info_outline_rounded, color: Color(0xFFFFE08A)),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text('${h.manquants} fiches d’épisodes ne figurent pas dans le dernier catalogue reçu. Les histoires déjà reçues restent là ; les dates et les missions ne changent pas.', key: const Key('histoires-catalogue-incomplet'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700))),
+                ]),
+              ),
             ),
+            for (final s in h.saisons)
+              if (h.episodesDeSaison(s.n).isNotEmpty)
+                _Rang(
+                  titre: 'Saison ${s.n} · ${s.element}',
+                  sous: '${ouverts.where((e) => e.numeroSaison == s.n).length} à regarder · ${h.episodesDeSaison(s.n).length} fiches sur ${Histoires.episodesParSaison}${h.manquantsSaison(s.n) > 0 ? ' (${h.manquantsSaison(s.n)} non reçues)' : ''}',
+                  hauteur: 266,
+                  enfants: [
+                    for (final e in h.episodesDeSaison(s.n)) _Vignette(episode: e, etat: h.etat(e, progres), vue: vues.contains(e.id), date: e == suivant ? h.date(e) : null, onTap: () => livre(e)),
+                  ],
+                ),
+            if (h.saisons.any((s) => h.episodesDeSaison(s.n).isEmpty))
+              Padding(
+                padding: const EdgeInsets.fromLTRB(18, 16, 18, 0),
+                child: Text('Saisons sans fiche reçue : ${h.saisons.where((s) => h.episodesDeSaison(s.n).isEmpty).map((s) => s.n).join(', ')}.', style: const TextStyle(color: Color(0xFFD9CCFF), fontWeight: FontWeight.w700)),
+              ),
             _Rang(
               titre: 'Les héros',
               hauteur: 142,
@@ -145,7 +166,7 @@ class _GrosBouton extends StatelessWidget {
   final String texte;
   final IconData icone;
   final Color couleur, encre;
-  final VoidCallback onTap;
+  final VoidCallback? onTap;
   @override
   Widget build(BuildContext context) => FilledButton.icon(
         key: cle,
@@ -173,9 +194,9 @@ class _Etiquette extends StatelessWidget {
 
 /// La grande affiche : l'épisode à regarder maintenant.
 class _Affiche extends StatelessWidget {
-  const _Affiche({required this.episode, required this.vue, required this.regarder, required this.livre});
+  const _Affiche({required this.episode, required this.vue, required this.disponible, required this.regarder, required this.livre});
   final Episode episode;
-  final bool vue;
+  final bool vue, disponible;
   final VoidCallback regarder, livre;
   @override
   Widget build(BuildContext context) {
@@ -192,7 +213,7 @@ class _Affiche extends StatelessWidget {
           child: ShaderMask(
             blendMode: BlendMode.dstIn,
             shaderCallback: (r) => const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Colors.black, Colors.black, Colors.transparent], stops: [0, .72, 1]).createShader(r),
-            child: GestureDetector(onTap: regarder, child: _imageDe(episode, 'scene', alignment: const Alignment(0, .35))),
+            child: GestureDetector(onTap: disponible ? regarder : null, child: _imageDe(episode, 'scene', alignment: const Alignment(0, .35))),
           ),
         ),
         const IgnorePointer(child: DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0x99100A30), Color(0x00100A30), Color(0x00100A30), Color(0xCC1B1147)], stops: [0, .24, .5, 1])))),
@@ -210,14 +231,14 @@ class _Affiche extends StatelessWidget {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 560),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                _Etiquette(vue ? 'Déjà vue, encore !' : 'Nouvelle histoire', icone: vue ? Icons.replay_rounded : Icons.star_rounded),
+                _Etiquette(!disponible ? 'En attente de publication' : vue ? 'Déjà vue, encore !' : 'Nouvelle histoire', icone: vue ? Icons.replay_rounded : Icons.star_rounded),
                 const SizedBox(height: 8),
                 Text(episode.titre, textAlign: TextAlign.center, style: _blanc.copyWith(fontSize: t.width > 600 ? 50 : 38)),
                 const SizedBox(height: 6),
                 Text('Épisode ${episode.n}', style: _blanc.copyWith(fontSize: 18, fontWeight: FontWeight.w700)),
                 const SizedBox(height: 14),
                 Row(children: [
-                  Expanded(flex: 3, child: _GrosBouton(cle: const Key('regarder-histoire'), texte: 'Regarder', icone: Icons.play_arrow_rounded, couleur: Couleurs.orange, onTap: regarder)),
+                  Expanded(flex: 3, child: _GrosBouton(cle: const Key('regarder-histoire'), texte: disponible ? 'Regarder' : 'Film indisponible', icone: Icons.play_arrow_rounded, couleur: Couleurs.orange, onTap: disponible ? regarder : null)),
                   const SizedBox(width: 10),
                   Expanded(flex: 2, child: _GrosBouton(cle: const Key('livre-histoire'), texte: 'Le livre', icone: Icons.auto_stories_rounded, couleur: Colors.white, encre: Couleurs.encre, onTap: livre)),
                 ]),
@@ -273,7 +294,7 @@ class _Prochain extends StatelessWidget {
                 Text(episode.titre, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 23, height: 1.05, color: Couleurs.encre)),
                 const SizedBox(height: 8),
                 if (gagne || n == 0)
-                  const Text('Le dessin animé arrive très bientôt.', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))
+                  const Text('Le dessin animé n’est pas encore disponible.', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))
                 else ...[
                   Text('Elle s\'ouvre ${histoires.date(episode)}.', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                   const SizedBox(height: 6),
@@ -360,7 +381,7 @@ class _Vignette extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 7),
-            Text(date?.replaceFirst('dimanche', 'Dimanche') ?? (ouvert ? 'À regarder' : 'Bientôt'), maxLines: 1, style: _blanc.copyWith(fontSize: 16, color: ouvert || date != null ? const Color(0xFFFFE08A) : const Color(0xFFB9AEE0))),
+            Text(episode.cataloguePrecedent ? 'Catalogue précédent' : date?.replaceFirst('dimanche', 'Dimanche') ?? (ouvert ? 'À regarder' : episode.film == null ? 'Film en préparation' : 'Bientôt'), maxLines: 1, style: _blanc.copyWith(fontSize: 16, color: ouvert || date != null ? const Color(0xFFFFE08A) : const Color(0xFFB9AEE0))),
           ]),
         ),
       ),

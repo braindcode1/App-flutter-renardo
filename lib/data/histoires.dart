@@ -28,11 +28,16 @@ class Saison {
 
 /// Un épisode de « L'école de Riko et les sept éléments ». Sans [film], il est encore en fabrication.
 class Episode {
-  const Episode({required this.id, required this.n, required this.titre, required this.resume, required this.lecon, required this.apprend, this.film, this.teaser, this.images = const {}});
+  const Episode({required this.id, required this.n, required this.titre, required this.resume, required this.lecon, required this.apprend, this.film, this.teaser, this.images = const {}, this.cataloguePrecedent = false});
   final String id, titre, resume, apprend;
 
   /// Son numéro dans toute la série, à partir de 1.
   final int n;
+  int get numeroSaison => (n - 1) ~/ Histoires.episodesParSaison + 1;
+  int get numeroEpisode => (n - 1) % Histoires.episodesParSaison + 1;
+
+  /// Une fiche connue auparavant mais absente du dernier catalogue reçu.
+  final bool cataloguePrecedent;
   final int lecon;
   final Film? film;
 
@@ -51,11 +56,15 @@ class Episode {
 /// Où en est un épisode pour cet enfant.
 enum EtatEpisode { ouvert, prochain, ferme }
 
+/// Distingue une fiche non reçue d'un épisode connu dont le film est encore en fabrication.
+enum EtatPublicationEpisode { absentCatalogue, enPreparation, publie, cataloguePrecedent }
+
 /// Le livre des histoires (assets/data/histoires.json, tool/serie/histoires.py ; le même fichier est sur le site). Le premier épisode est ouvert. Ensuite,
 /// un épisode s'ouvre de deux façons : l'enfant réussit sa mission dans le jeu des six éléments, ou il attend son dimanche.
 class Histoires {
   Histoires(String catalogue) {
     final j = jsonDecode(catalogue) as Map<String, dynamic>, site = Uri.parse(j['site'] as String);
+    _json = j;
     if (site.scheme != 'https') throw const FormatException('Le site des films doit être en https');
     version = j['version'] as int;
     premierDimanche = DateTime.parse(j['premierDimanche'] as String);
@@ -72,12 +81,14 @@ class Histoires {
       return u == null ? null : VideoSite(nom: nom, adresse: u, taille: x['taille'] as int? ?? 0, sha256: x['sha256'] as String? ?? '', duree: x['duree'] as int?);
     }
 
-    saisons = [for (final s in (j['saisons'] as List).cast<Map<String, dynamic>>()) Saison(s['n'] as int, s['titre'] as String, s['element'] as String, s['resume'] as String, s['image'] as String)];
+    saisons = [for (final s in (j['saisons'] as List).cast<Map<String, dynamic>>()) Saison(s['n'] as int, s['titre'] as String, s['element'] as String, s['resume'] as String, s['image'] as String)]..sort((a, b) => a.n.compareTo(b.n));
+    final ids = <String>{};
     episodes = [
-      for (final (i, e) in (j['episodes'] as List).cast<Map<String, dynamic>>().indexed)
+      for (final e in (j['episodes'] as List).cast<Map<String, dynamic>>())
         Episode(
           id: e['id'] as String,
-          n: i + 1,
+          n: numero(e['id'] as String),
+          cataloguePrecedent: e['cataloguePrecedent'] == true,
           titre: e['titre'] as String,
           resume: e['resume'] as String,
           lecon: e['lecon'] as int,
@@ -92,8 +103,64 @@ class Histoires {
               if (lien(value) case final u?) key: u,
           },
         ),
-    ];
+    ]..sort((a, b) => a.n.compareTo(b.n));
+    if (episodes.any((e) => !ids.add(e.id))) throw const FormatException('Épisode en double');
     if (episodes.isEmpty || saisons.isEmpty) throw const FormatException('Catalogue vide');
+  }
+
+  static const episodesParSaison = 30;
+  static final _id = RegExp(r'^s([0-9]{2})e([0-9]{2})$');
+
+  /// Le numéro appartient à l'ID, pas à l'ordre dans un catalogue (qui peut être incomplet).
+  static int numero(String id) {
+    final m = _id.firstMatch(id);
+    if (m == null) throw FormatException('Identifiant d épisode invalide', id);
+    final s = int.parse(m[1]!), e = int.parse(m[2]!);
+    if (s < 1 || e < 1 || e > episodesParSaison) throw FormatException('Identifiant d épisode invalide', id);
+    return (s - 1) * episodesParSaison + e;
+  }
+
+  static String identifiant(int saison, int episode) => 's${saison.toString().padLeft(2, '0')}e${episode.toString().padLeft(2, '0')}';
+
+  late final Map<String, dynamic> _json;
+
+  List<Episode> episodesDeSaison(int n) => [for (final e in episodes) if (e.numeroSaison == n) e];
+  Episode? parId(String id) => episodes.where((e) => e.id == id).firstOrNull;
+  EtatPublicationEpisode publication(String id) {
+    final e = parId(id);
+    if (e == null) return EtatPublicationEpisode.absentCatalogue;
+    if (e.cataloguePrecedent) return EtatPublicationEpisode.cataloguePrecedent;
+    return e.film == null ? EtatPublicationEpisode.enPreparation : EtatPublicationEpisode.publie;
+  }
+
+  /// Les trous restent visibles : un épisode ne change ni d'identifiant ni de dimanche lorsqu'ils sont comblés.
+  int manquantsSaison(int saison) => episodesParSaison - episodesDeSaison(saison).where((e) => !e.cataloguePrecedent).length;
+  int get manquants => saisons.fold(0, (n, s) => n + manquantsSaison(s.n));
+
+  /// Une publication partielle n'efface pas un épisode déjà reçu. Une fiche présente dans le catalogue
+  /// courant remplace volontairement son ancienne version (même si le film a été retiré).
+  String fusionnerAvec(Histoires ancien) {
+    final courants = (_json['episodes'] as List).cast<Map<String, dynamic>>();
+    final ids = {for (final e in courants) e['id']};
+    final ss = (_json['saisons'] as List).cast<Map<String, dynamic>>();
+    final numeros = {for (final s in ss) s['n']};
+    // Un ancien lien relatif doit encore pointer vers son site original.
+    final siteAncien = Uri.parse(ancien._json['site'] as String);
+    Map<String, dynamic> garder(Map<String, dynamic> e) {
+      final copie = {...e, 'cataloguePrecedent': true};
+      for (final k in ['film', 'teaser']) {
+        if (e[k] case final Map<String, dynamic> v when v['chemin'] is String) copie[k] = {...v, 'chemin': siteAncien.resolve(v['chemin'] as String).toString()};
+      }
+      if (e['images'] case final Map<String, dynamic> images) {
+        copie['images'] = {for (final MapEntry(:key, :value) in images.entries) if (value is String) key: siteAncien.resolve(value).toString()};
+      }
+      return copie;
+    }
+    return jsonEncode({
+      ..._json,
+      'saisons': [...ss, for (final s in (ancien._json['saisons'] as List).cast<Map<String, dynamic>>()) if (!numeros.contains(s['n'])) s],
+      'episodes': [...courants, for (final e in (ancien._json['episodes'] as List).cast<Map<String, dynamic>>()) if (!ids.contains(e['id'])) garder(e)],
+    });
   }
 
   /// Le livre montré : celui de l'application, puis celui du site dès qu'il est plus récent.
@@ -105,7 +172,7 @@ class Histoires {
 
   /// Ouvre le livre rangé sur l'appareil, puis demande au site s'il y a du nouveau : un épisode ajouté sur le site arrive
   /// ainsi dans l'application sans la mettre à jour. Rien n'est envoyé ; sans Internet, le dernier livre reçu reste là.
-  static Future<Histoires> charger() async {
+  static Future<Histoires> charger({bool actualiser = true}) async {
     var h = livre.value;
     if (h == null) {
       h = Histoires(await rootBundle.loadString('assets/data/histoires.json'));
@@ -119,7 +186,7 @@ class Histoires {
       }
       livre.value ??= h;
     }
-    if (!Version.horsLigne) unawaited(actualiser());
+    if (!Version.horsLigne && actualiser) unawaited(Histoires.actualiser());
     return livre.value!;
   }
 
@@ -142,8 +209,13 @@ class Histoires {
         o.addAll(m);
         if (o.length > 2 << 20) return;
       }
-      final texte = utf8.decode(o), h = Histoires(texte);
-      if (h.version <= (livre.value?.version ?? 0)) return;
+      var texte = utf8.decode(o), h = Histoires(texte);
+      final ancien = livre.value;
+      if (h.version <= (ancien?.version ?? 0)) return;
+      if (ancien != null) {
+        texte = h.fusionnerAvec(ancien);
+        h = Histoires(texte);
+      }
       final f = await _garde, neuf = File('${f.path}.neuf');
       await neuf.writeAsString(texte, flush: true);
       await neuf.rename(f.path);
@@ -163,7 +235,9 @@ class Histoires {
   /// Le dimanche où l'épisode s'ouvre tout seul ; l'épisode 1 est ouvert tout de suite.
   DateTime dimanche(Episode e) => DateTime(premierDimanche.year, premierDimanche.month, premierDimanche.day + 7 * (e.n - 2));
 
-  bool _peut(Episode e, Progres p) => e.n == 1 || p.missions.contains(e.id) || !Progres.maintenant().isBefore(dimanche(e));
+  // Un épisode réellement vu reste acquis, même si sa date historique était calculée
+  // selon un ancien catalogue incomplet.
+  bool _peut(Episode e, Progres p) => e.n == 1 || p.missions.contains(e.id) || p.histoiresVues.contains(e.id) || !Progres.maintenant().isBefore(dimanche(e));
 
   EtatEpisode etat(Episode e, Progres p) {
     if (e.film != null && _peut(e, p)) return EtatEpisode.ouvert;
