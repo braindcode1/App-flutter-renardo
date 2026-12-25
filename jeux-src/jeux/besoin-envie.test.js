@@ -1,23 +1,2 @@
-// jeux/besoin-envie.test.js
-// Une partie complète : huit cartes ; la 3e est rangée dans le mauvais bac exprès, pour voir l'explication.
-// Si la 3e est une carte « ça dépend », les deux bacs sont justes et l'on garde le premier.
-const path = require('path');
-
-module.exports = async (page) => {
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => {
-      const d = window['__besoin-envie'];
-      return d && d.ouvert && d.manche === n;
-    }, m, { timeout: 30000 });
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'besoin-envie-carte.png') });
-    const d = await page.evaluate(() => window['__besoin-envie']);
-    let choix = d.bonne === 'envie' ? 1 : 0;
-    if (m === 2 && d.bonne !== 'deux') choix = 1 - choix;
-    await page.locator('#bas button').nth(choix).click();
-    if (m === 2) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'besoin-envie-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot146-155.aide.cjs'),id='besoin-envie',k='__besoin-envie';
+module.exports=async page=>{let err=false,contextes=0;for(let m=0;m<8;m++){await H.attendre(page,k,m);const d=await H.etat(page,k);A.equal(Object.values(d.compte).reduce((a,b)=>a+b,0),m);let i=d.bonne==='envie'?1:0;if(m===0)await H.capturer(page,id,'question');if(d.bonne==='deux'){i=contextes++===0?2:1;await H.capturer(page,id,'contexte'+contextes);}else if(!err&&m>=1){i=1-i;err=true;await H.bouton(page,i);await page.waitForTimeout(170);await H.capturer(page,id,'erreur');continue;}await H.bouton(page,i,m===0);}A.equal(contextes,2);A.ok(err);await H.verifierFin(page,id,7);};

@@ -1,19 +1,2 @@
-// jeux/juste-prix.test.js
-// Une partie complète : huit manches ; la 3e (même quantité) et la 6e (quantités différentes) sont ratées exprès.
-// La 1re réponse se fait en touchant le stand, les autres avec les gros boutons.
-const path = require('path');
-module.exports = async (page) => {
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__justePrix && window.__justePrix.ouvert && window.__justePrix.manche === n, m, { timeout: 20000 });
-    await page.waitForTimeout(250);
-    if (m === 3) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'juste-prix-aide.png') });
-    const d = await page.evaluate(() => window.__justePrix);
-    const i = m === 2 || m === 5 ? 1 - d.bon : d.bon;
-    if (m === 0) await page.mouse.click(d.points[i][0], d.points[i][1]);
-    else await page.locator('#bas button').nth(i).click();
-    if (m === 5) {
-      await page.waitForTimeout(350);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'juste-prix-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot146-155.aide.cjs'),id='juste-prix',k='__justePrix';
+module.exports=async page=>{const combos=new Set();for(let m=0;m<8;m++){await H.attendre(page,k,m);const d=await H.etat(page,k),o=d.offre;A.equal(d.bon,o.p[0]*o.q[1]<o.p[1]*o.q[0]?0:1);if(m>=3){A.equal(o.type,'quantite');combos.add(o.q[o.petit]+','+o.k);}if(m===0||m===3)await H.capturer(page,id,m===0?'question':'aide');const i=m===2||m===5?1-d.bon:d.bon;if(m===0)await page.mouse.click(d.points[i][0],d.points[i][1]);else await H.bouton(page,i);if(m===5){await page.waitForTimeout(180);await H.capturer(page,id,'erreur');}}A.equal(combos.size,5);await H.verifierFin(page,id,6);};

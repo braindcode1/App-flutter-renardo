@@ -1,21 +1,2 @@
-// jeux/numeros-urgence.test.js
-// Une partie complète : neuf manches ; la 2e et la 6e sont ratées exprès (pour voir l'explication).
-module.exports = async (page) => {
-  const path = require('path');
-  const etat = () => page.evaluate(() => window.__numerosUrgence);
-  for (let m = 0; m < 9; m++) {
-    await page.waitForFunction((n) => window.__numerosUrgence && window.__numerosUrgence.ouvert && window.__numerosUrgence.manche === n, m, { timeout: 25000 });
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'numeros-urgence-question.png') });
-    const d = await etat();
-    let i = d.bons[0];
-    if (m === 1 || m === 5) {
-      for (let k = 0; k < d.nb; k++) if (!d.bons.includes(k)) { i = k; break; }
-    }
-    await page.locator('#bas button').nth(i).click();
-    if (m === 1) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'numeros-urgence-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot146-155.aide.cjs'),id='numeros-urgence',k='__numerosUrgence';
+module.exports=async page=>{let alt=0;for(let m=0;m<9;m++){await H.attendre(page,k,m);const d=await H.etat(page,k);A.equal(d.simulation,true);if(d.situation.vital)A.ok(d.bons.includes(d.choix.indexOf('112')));if(m===0)await H.capturer(page,id,'question');let i=d.bons[0];if(m===1||m===5)i=d.choix.findIndex((c,j)=>!d.bons.includes(j));else if(d.situation.vital){i=d.choix.indexOf('112');alt++;}A.ok(i>=0);await H.bouton(page,i,m===0);if(m===1){await page.waitForTimeout(170);await H.capturer(page,id,'erreur');}}A.ok(alt>=2);await H.verifierFin(page,id,7);};

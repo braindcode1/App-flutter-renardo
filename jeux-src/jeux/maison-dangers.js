@@ -14,12 +14,12 @@ const SUR = {
   plaque: "Cette plaque n'a pas servi : elle est froide.",
   bouilloire: 'La bouilloire est au fond, loin du bord.',
   couteau: 'Le couteau est rangé, loin du bord.',
-  produit: 'Le produit est bien fermé.',
+  produit: 'Le produit est fermé. Un adulte le garde dans un rangement hors de portée.',
   four: 'Le four est éteint.',
 };
 
 // Une seule bonne réponse par manche ; chaque mauvaise réponse a son explication.
-const SCENES = [
+export const SCENES = [
   {
     cible: 'casserole',
     voir: "La queue de la casserole dépasse : on pourrait l'accrocher.",
@@ -62,7 +62,7 @@ const SCENES = [
       { t: 'Te le donner', dit: "Non : un produit ménager, ce n'est pas pour jouer." },
       { t: 'Ne rien faire', dit: 'Ouvert, il peut se renverser. Un adulte le ferme et le range.' },
     ],
-    fait: 'Un adulte ferme le produit et le range en hauteur.',
+    fait: 'Un adulte ferme le produit et le range dans un placard fermé, hors de portée des enfants.',
   },
   {
     cible: 'plaque',
@@ -88,14 +88,13 @@ const SCENES = [
   },
   {
     cible: null,
-    question: 'Si un jour tu te brûles un peu, que fais-tu ?',
+    question: 'Si tu te brûles, quel est ton premier réflexe ?',
     choix: [
-      { t: 'Eau fraîche', juste: true },
-      { t: 'Du beurre', dit: 'Non : jamais de beurre sur une brûlure. De l\'eau fraîche !' },
-      { t: 'Un glaçon', dit: 'Non : pas de glaçon sur une brûlure. De l\'eau fraîche du robinet.' },
-      { t: 'Ne rien dire', dit: 'Non : préviens tout de suite un adulte. Il va t\'aider.' },
+      { t: 'Un adulte', juste: true },
+      { t: 'Du beurre', dit: 'Non : jamais de beurre sur une brûlure. Préviens un adulte !' },
+      { t: 'Un glaçon', dit: 'Non : pas de glaçon sur une brûlure. Préviens un adulte !' },
     ],
-    fait: "Tu préviens tout de suite un adulte et tu passes la peau sous l'eau fraîche, plusieurs minutes.",
+    fait: "Préviens tout de suite un adulte. Il refroidit la brûlure à l'eau du robinet tempérée, environ 20 minutes, et demande un avis médical.",
   },
 ];
 
@@ -129,6 +128,9 @@ export default {
     poser(boite(0.06, 1.1, 0.03, '#1F5B45'), -1.8, 2.7, -3.42);
     poser(boite(1.4, 0.06, 0.03, '#1F5B45'), -1.8, 2.7, -3.42);
 
+    // Placard haut fermé et crédence carrelée : le produit ménager quitte réellement le plan de travail.
+    for(let x=-3;x<=3;x++)for(let y=0;y<2;y++)poser(boite(.39,.39,.04,(x+y)%2?'#E4E6DD':'#C9D8D1'),x*.4,1.63+y*.4,-3.42);
+    poser(boite(.96,.72,.44,'#D9B58A'),1.4,2.53,-3.24);const placardPorte=poser(boite(.92,.66,.08,'#A98B65'),1.4,2.53,-2.98);poser(boite(.25,.05,.05,'#72563C'),1.4,2.45,-2.92);
     // ---------- l'îlot de cuisine
     poser(boite(3.4, 0.86, 2.4, '#F4E3C3'), 0, 0.43, 0);
     poser(boite(3.56, 0.08, 2.56, '#EFE7DA'), 0, 0.9, 0);
@@ -239,7 +241,7 @@ export default {
         else { couteau.position.set(0.95, Y, 0.1); couteau.rotation.set(0, 0, 0); }
       },
       produit: (d) => {
-        if (d) { bouchon.position.set(-0.24, 0.065, 0.12); bouchon.rotation.set(0, 0, Math.PI / 2); }
+        produit.position.set(d?1.35:1.4,d?Y:2.2,d?-.6:-3.10);if (d) { bouchon.position.set(-0.24, 0.065, 0.12); bouchon.rotation.set(0, 0, Math.PI / 2); }
         else { bouchon.position.set(0, 0.625, 0); bouchon.rotation.set(0, 0, 0); }
       },
       four: (d) => { chaleur.four = d ? 1 : 0; },
@@ -259,10 +261,7 @@ export default {
         api.tween(couteau.position, { x: 0.95, z: 0.1 }, 0.9, 'entreeSortie'),
         api.tween(couteau.rotation, { y: 0 }, 0.9, 'entreeSortie'),
       ]),
-      produit: () => Promise.all([
-        api.tween(bouchon.position, { x: 0, y: 0.625, z: 0 }, 0.7, 'sortie'),
-        api.tween(bouchon.rotation, { z: 0 }, 0.7, 'sortie'),
-      ]),
+      produit: async()=>{await Promise.all([api.tween(bouchon.position,{x:0,y:.625,z:0},.7,'sortie'),api.tween(bouchon.rotation,{z:0},.7,'sortie')]);await api.tween(placardPorte.position,{x:2.33},.35,'sortie');await api.tween(produit.position,{x:1.4,y:2.2,z:-3.10},.8,'entreeSortie');await api.tween(placardPorte.position,{x:1.4},.35,'sortie');},
       four: async () => {
         await api.tween(porte.rotation, { x: 1.35 }, 0.5, 'sortie');
         plat.visible = true;
@@ -297,7 +296,7 @@ export default {
     const exposer = () => {
       const s = scenes[manche];
       window.__maisonDangers = {
-        phase, ouvert, manche, total: TOTAL, essais, erreursB, bonBouton, nbBoutons: ordre.length,
+        phase, ouvert, manche, total: TOTAL, essais, erreursB, bonBouton, nbBoutons: ordre.length, pointsScore:points, produitY:produit.position.y,
         danger: s ? s.cible : null,
         points: Object.fromEntries(Object.entries(objets).map(([k, o]) => [k, ecran(centre(o))])),
       };
@@ -325,7 +324,7 @@ export default {
       ordre = api.melanger(s.choix);
       bonBouton = ordre.findIndex((c) => c.juste);
       const couleurs = ['bleu', 'vert', 'violet', 'encre'];
-      els = api.boutons(ordre.map((c, i) => ({ html: c.t, classe: `${couleurs[i]} texte`, action: () => choisir(i) })));
+      els = api.boutons(ordre.map((c, i) => ({ html: c.t, classe: `${couleurs[i]} texte`, action: () => choisir(i), touche:String(i+1) })));
       hud.question(s.question);
       api.dire(s.question);
       api.jouer('Talk_with_Left_Hand_Raised', { boucle: false, puis: 'Idle_11' });
@@ -347,7 +346,7 @@ export default {
       ETATS[s.cible](true);
       phase = 'toucher';
       ouvert = false;
-      const q = "Qu'est-ce qui n'est pas sûr ? Touche-le.";
+      const q = "Qu'est-ce qui n'est pas sûr ? Montre-le sur l'écran, sans toucher en vrai.";
       hud.question(q);
       api.dire(q);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
