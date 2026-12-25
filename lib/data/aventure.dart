@@ -58,7 +58,7 @@ const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logiq
 /// Ce que l'enfant a gagné dans l'aventure. Les pierres, elles, viennent des étoiles des leçons : rien n'est compté deux fois.
 class EtatAventure {
   EtatAventure({this.monde = 'arbre', Set<String>? cristaux, Set<String>? eclats, Set<String>? enigmes, Set<String>? amis, Map<String, Object?>? sac}) : sac = sac ?? {}, cristaux = cristaux ?? {}, eclats = eclats ?? {}, enigmes = enigmes ?? {}, amis = amis ?? {};
-  static const mondesConnus = {'arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie', 'ile', 'famille', 'grand'};
+  static const mondesConnus = {'arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie', 'ile', 'famille', 'grand', 'gourmand'};
   static final _idMission = RegExp(r'^s(?:0[1-9]|[1-9][0-9])e(?:0[1-9]|[1-9][0-9])$');
   static bool missionValide(String id) => _idMission.hasMatch(id);
   static bool conteValide(String id) => mondesConnus.contains(id) || (id.startsWith('grand-') && missionValide(id.substring(6)));
@@ -255,7 +255,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 }
 
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
-Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) {
+Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, Map<String, Object?>? gourmand}) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
   bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
@@ -274,6 +274,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     // ses propres jeux, à poser en panneaux dans le décor de son île
     'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
     'jeux': jeuxAventure(contenu, progres),
+    // la cantine du jour, quand l'enfant est parti au pays Gourmand
+    'gourmand': ?gourmand,
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {

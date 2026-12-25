@@ -4,7 +4,9 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/aventure.dart';
+import '../data/cantine.dart';
 import '../data/contenu.dart';
+import '../data/gourmand.dart';
 import '../data/histoires.dart';
 import '../data/kits.dart';
 import '../data/personnages.dart';
@@ -15,17 +17,22 @@ import '../widgets/communs.dart';
 import '../widgets/scene_web.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'cantine.dart';
 import 'cooperation.dart';
+import 'courses.dart';
+import 'cuisiner.dart';
 import 'histoires.dart';
 import 'jeux.dart';
 import 'kits.dart';
+import 'mini_jeux.dart';
 import 'personnages.dart';
+import 'recettes.dart';
 
 /// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
 class ControleurAventure extends ControleurScene {
   ControleurAventure() : super('aventure');
   /// [ouverture] : la chanson du début ; [mission] : celle choisie sur la page des histoires.
-  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission)]);
+  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission, gourmand: Gourmand.donnees(progres, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)]))]);
   void son(bool actif) => envoyer('son', [actif]);
   void pause(bool oui) => envoyer('pause', [oui]);
 }
@@ -102,6 +109,43 @@ class EcranAventureState extends State<EcranAventure> {
 
   Future<void> _pousser(Widget page) => _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page)));
 
+  /// Le pays Gourmand demande la cantine du jour.
+  Future<void> _lireCantine() async {
+    try {
+      await Gourmand.charger(p);
+    } on Object {
+      return; // illisible : le pays s'ouvre sans ses pierres
+    }
+    if (mounted && p.profilActif == _profil) scene.maj(widget.contenu, p, mission: _mission);
+  }
+
+  /// Une pierre du pays Gourmand : sa page de la cantine.
+  void _cantine(Object? ou, Object? id) {
+    final d = DateTime.now();
+    Widget? page(Cantine c) => switch (ou) {
+          'recettes' => EcranRecettes(cantine: c, progres: p),
+          'recette' => switch (c.parId[id]) { final r? => EcranRecette(cantine: c, recette: r, progres: p), _ => null },
+          'cartes' => EcranRecettes(cantine: c, progres: p, mesCartes: true),
+          'menus' => EcranSemaine(cantine: c, progres: p, date: d),
+          'journee' => EcranJournee(cantine: c, progres: p, date: d),
+          'courses' => EcranCourses(cantine: c, progres: p),
+          'aliments' => EcranAliments(cantine: c, progres: p),
+          'aliment' => switch (c.alimentDe[id]) { final a? => EcranAliment(cantine: c, aliment: a, progres: p), _ => null },
+          'cuisiner' => EcranCuisiner(cantine: c, progres: p),
+          'pays' => EcranPays(cantine: c, progres: p),
+          _ => null,
+        };
+    if (ou == 'donnees') {
+      unawaited(_lireCantine());
+    } else if (ou == 'minijeu') {
+      if (miniJeux.where((j) => j.id == id).firstOrNull case final j?) unawaited(_pousser(EcranMiniJeu(jeu: j, progres: p)));
+    } else if (_pagesCantine.contains(ou)) {
+      unawaited(_pousser(PageCantine(page: (c) => page(c) ?? EcranCantine(cantine: c, progres: p))));
+    }
+  }
+
+  static const _pagesCantine = {'recettes', 'recette', 'cartes', 'menus', 'journee', 'courses', 'aliments', 'aliment', 'cuisiner', 'pays'};
+
   void _onglet(int i) {
     Navigator.of(context).popUntil((r) => r.isFirst);
     widget.allerA(i);
@@ -123,6 +167,8 @@ class EcranAventureState extends State<EcranAventure> {
         if (jeux.where((j) => j.id == id).firstOrNull case final j?) {
           unawaited(_partir(() => FicheJeu.ouvrir(context, jeu: j, contenu: widget.contenu, progres: p, versActivites: () => _onglet(1))));
         }
+      case 'cantine':
+        _cantine(m['ou'], id);
       case 'album-cartes':
         unawaited(_pousser(EcranAlbum(contenu: widget.contenu, progres: p, vue: Vue.cartes)));
       case 'cooperation':
