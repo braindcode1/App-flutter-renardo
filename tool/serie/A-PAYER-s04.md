@@ -1,14 +1,14 @@
 # Saison 4 : les voix à payer
 
-Films réglés avec des voix d'attente. Aucun crédit dépensé. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
+Épisodes 1 à 5 : voix payées et enregistrées le 25 décembre 2026. Épisodes 6 à 20 : films réglés avec des voix d'attente. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
 
 | Épisode | Titre | Film réglé | Lettres à payer |
 |---|---|---|---|
-| s04e01 | La machine qui disait bonjour | oui | 1 065 |
-| s04e02 | Le chat aux mille photos | oui | 1 001 |
-| s04e03 | L'erreur de la dame de fer | oui | 941 |
-| s04e04 | La question en trois morceaux | oui | 940 |
-| s04e05 | Les trois témoins | oui | 968 |
+| s04e01 | La machine qui disait bonjour | oui | 0 (payé) |
+| s04e02 | Le chat aux mille photos | oui | 0 (payé) |
+| s04e03 | L'erreur de la dame de fer | oui | 0 (payé) |
+| s04e04 | La question en trois morceaux | oui | 0 (payé) |
+| s04e05 | Les trois témoins | oui | 0 (payé) |
 | s04e06 | Le coffre des petits secrets | oui | 931 |
 | s04e07 | Le devoir qui s'écrivait tout seul | oui | 741 |
 | s04e08 | L'histoire à deux voix | oui | 804 |
@@ -24,4 +24,4 @@ Films réglés avec des voix d'attente. Aucun crédit dépensé. Une fois le bud
 | s04e18 | Le pont vert et les nénuphars | oui | 726 |
 | s04e19 | Le cheval sur le mur | oui | 749 |
 | s04e20 | Vingt-quatre images par seconde | oui | 662 |
-| **Total** | 20 épisodes | | **15 929** |
+| **Total** | 20 épisodes | | **11 014** |
