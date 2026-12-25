@@ -1,0 +1,66 @@
+{
+ "titre": "Le bouton doré du jeu",
+ "lecon": 383,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un bouton doré n'arrive plus à fermer les yeux.",
+  "n1": "Dans ce jeu, un bouton doré clignote. Il clignote depuis si longtemps qu'il a mal aux yeux.",
+  "n2": "Juste à côté, un vrai porte-monnaie vient de maigrir.",
+  "n3": "Le poisson est ravi. Mais il lui manque un chapeau, paraît-il.",
+  "n4": {
+   "texte": "Avant tout achat sur Internet, demande toujours à un adulte.",
+   "voix": "cours-383",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "On éteint le jeu. Pour la première fois, le bouton doré ferme les yeux.",
+  "n6": "Bruno a fabriqué un costume de requin, en carton. Prix : zéro coquillage."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai gagné !",
+   "voix": "avatar-garcon-gagne"
+  },
+  "o2": "Un costume de requin ! Cinq cents pièces… Oh, c'est pour de faux !",
+  "o3": "Dix coquillages ! Des vrais !",
+  "o4": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  },
+  "o5": "Bruno… J'ai appuyé. J'ai dépensé tes coquillages.",
+  "o6": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  },
+  "o7": {
+   "texte": "Attrape-moi !",
+   "voix": "avatar-garcon-attrape"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  },
+  "l2": "Cent pièces du jeu coûtent deux vrais coquillages. Alors, cinq cents pièces…",
+  "l3": {
+   "texte": "On y va !",
+   "voix": "avatar-fille-on-y-va"
+  },
+  "l4": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Dame Tempête": {
+  "t1": "Appuie ! Vite ! Moi, j'appuie sur tout, très fort.",
+  "t2": "Chut… Il ronfle."
+ },
+ "Bruno": {
+  "b1": "Merci de me l'avoir dit. C'était le plus difficile.",
+  "b2": "On va demander un remboursement. Et mettre un mot de passe."
+ },
+ "Solène": {
+  "s1": "Quand un bouton te presse, prends ton temps."
+ }
+}
