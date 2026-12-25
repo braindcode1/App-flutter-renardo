@@ -33,7 +33,7 @@ export default {
     { // 5. Le premier jour, le deuxième
       ...vue, persos: cote({ noe: eleve('noe', [-1.35, .1], { borne: 180, ry: dos - 10 }) }),
       script: [
-        { mot: 'Jour 1', sur: 'crabe', d: 2, fond: '#fff3bf' }, { plan: [[0, .3, .6]], type: 'large', zoom: 1.4, avance: .12 }, { attend: .2 }, { dit: 'n6', a: false, pause: .1 }, { regarde: 'lina', vers: 'crabe' }, { attend: .9 }, { regarde: 'lina', vers: dos }, { attend: .9 },
+        { mot: 'Jour 1', sur: 'crabe', d: 2, fond: '#fff3bf' }, { plan: [[0, .3, .75]], type: 'large', zoom: 2.1, avance: .12 }, { attend: .2 }, { dit: 'n6', a: false, pause: .1 }, { regarde: 'lina', vers: 'crabe' }, { attend: .9 }, { regarde: 'lina', vers: dos }, { attend: .9 },
       ] },
     { // 6. La pluie
       ...jardin, persos: { ...banc('u3'), ...assis(), lina: lina(), pluie: objet('pluie_s06', [0, .1], { humeur: 'fine', l: 4.5, p: 2, trou: [0, .1, .85, 1.45] }), para: objet('parapluie_s06', [0, -.42], { haut: 1.85, r: 1.05 }) },
@@ -53,7 +53,7 @@ export default {
     { // 9. Vraiment pour la vue
       ...vue, persos: { ...cote({}, 'coupe'), banc: objet('banc_s06', [0, .3], { borne: 180, ry: dos, humeur: 'u8' }) },
       script: [
-        { plan: [[0, .3, .75]], type: 'large', zoom: 1.35, avance: .25 }, { attend: .8 }, { dit: 'n10', a: false, pause: .5 }, { regarde: 'lina', vers: 'crabe' }, { attend: 1.6 },
+        { plan: [[0, .3, .75]], type: 'large', zoom: 2.1, avance: .2 }, { attend: .8 }, { dit: 'n10', a: false, pause: .5 }, { regarde: 'lina', vers: 'crabe' }, { attend: 1.6 },
       ] },
     { // 10. Une place libre
       ...jardin, ton: 'nuit', persos: { ...banc('u8'), lina: eleve('lina', [1.35, .25], { ry: -40 }), ...assis(joie), ...tasses(), tempete: objet('tempete_s05', [2.9, .5], { tetu: false, borne: 60, humeur: 'triste', h: 1.05 }) },
