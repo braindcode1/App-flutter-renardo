@@ -22,7 +22,11 @@
    "texte": "Une cuillère peut être en métal.",
    "voix": "quiz-278-2"
   },
-  "n8": "Elle a gardé le chapeau en verre. Elle le met les jours de fête, quand il ne pleut pas de cailloux."
+  "n8": "Elle a gardé le chapeau en verre. Elle le met les jours de fête, quand il ne pleut pas de cailloux.",
+  "n9": {
+   "texte": "Le verre est un matériau qui ne casse jamais.",
+   "voix": "quiz-278-3"
+  }
  },
  "Aubergina": {
   "a1": "Il est magnifique. Mais j'ai les oreilles glacées.",
@@ -44,6 +48,10 @@
   "l4": {
    "texte": "Regarde !",
    "voix": "avatar-fille-regarde"
+  },
+  "l5": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
   }
  },
  "Noé": {
@@ -55,6 +63,14 @@
   "o3": {
    "texte": "C'est super !",
    "voix": "avatar-garcon-super"
+  },
+  "o4": {
+   "texte": "Le foot !",
+   "voix": "avatar-garcon-foot"
+  },
+  "o5": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
   }
  },
  "Solène": {
