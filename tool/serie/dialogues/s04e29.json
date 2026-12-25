@@ -1,0 +1,49 @@
+{
+ "titre": "Le pacte de la machine",
+ "lecon": 30,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une porte de feu, un papier et une plume. Qui va signer ?",
+  "n1": "Devant la dernière porte du Feu, il y avait un papier, une plume, et beaucoup de silence.",
+  "n2": "Grogne-Braise avait emprunté Écho. Il lui apprenait des bêtises.",
+  "n3": {
+   "texte": "Tu connais maintenant les règles.",
+   "voix": "cours-30",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": "Lina a signé. Noé a signé. Écho n'avait pas de main. Alors, elle a clignoté.",
+  "n5": {
+   "texte": "Signez-le ensemble, et affichez-le près de l'écran.",
+   "voix": "cours-30",
+   "phrases": [
+    5
+   ]
+  },
+  "n6": "La porte a fondu comme du chocolat. Noé a demandé si c'en était."
+ },
+ "Grogne-Braise": {
+  "b1": "Répète, machine : les devoirs, c'est du feu de bois !",
+  "b2": "Un pacte ? Personne n'en a jamais signé avec moi."
+ },
+ "Écho": {
+  "e1": "Je répète. Mais je ne suis pas d'accord.",
+  "e2": {
+   "texte": "Bip bip, je suis un robot !",
+   "voix": "avatar-robot-robot"
+  },
+  "e3": {
+   "texte": "Merci !",
+   "voix": "avatar-robot-merci"
+  }
+ },
+ "Lina": {
+  "l1": "Je demande à un adulte. Je garde mes secrets. Je vérifie."
+ },
+ "Noé": {
+  "o1": "Je réfléchis d'abord. Et je fais des pauses. Surtout pour goûter."
+ },
+ "Solène": {
+  "s1": "Une promesse, c'est une porte qui s'ouvre des deux côtés."
+ }
+}

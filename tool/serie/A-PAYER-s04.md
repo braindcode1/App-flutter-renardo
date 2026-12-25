@@ -1,6 +1,6 @@
 # Saison 4 : les voix à payer
 
-Épisodes 1 à 5 : voix payées et enregistrées le 25 décembre 2026. Épisodes 6 à 25 : films réglés avec des voix d'attente. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
+Épisodes 1 à 5 : voix payées et enregistrées le 25 décembre 2026. Épisodes 6 à 30 : films réglés avec des voix d'attente. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
 
 | Épisode | Titre | Film réglé | Lettres à payer |
 |---|---|---|---|
@@ -29,4 +29,9 @@
 | s04e23 | Le géant raide | oui | 544 |
 | s04e24 | Le triathlon des trois torches | oui | 538 |
 | s04e25 | L'équipe des derniers choisis | oui | 582 |
-| **Total** | 25 épisodes | | **13 777** |
+| s04e26 | Le cœur du volcan | oui | 601 |
+| s04e27 | Le chef d'orchestre sous le chapeau | oui | 609 |
+| s04e28 | L'eau du champion | oui | 606 |
+| s04e29 | Le pacte de la machine | oui | 690 |
+| s04e30 | La lumière du Feu | oui | 698 |
+| **Total** | 30 épisodes | | **16 981** |
