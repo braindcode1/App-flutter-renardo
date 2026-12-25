@@ -26,6 +26,8 @@ import { creerMenus } from './aventure-menus.js';
 import { creerMissions } from './aventure-missions.js';
 import { creerTuto } from './aventure-tuto.js';
 import { creerGrand, planGrand } from './aventure-grand-scene.js';
+import { creerPorte, piedsDePorte, VOISIN, TEINTES as LUEURS } from './aventure-portes.js';
+import NEUFS from './grand-neufs.js';
 import { FAMILLE, habiller, membre } from './famille.js';
 import { reveiller, pauseMusique } from './aventure-musique.js';
 import { sons, debloquer, regler } from './circuit-sons.js';
@@ -183,10 +185,11 @@ async function semerDecor(plan, style) {
 function village(plan, style, v, lieu) {
   const travaux = [];
   travaux.push((async () => {
+    if (NEUFS.includes(`maison-m-${v.id}`)) { const m = await sculpte(`maison-m-${v.id}`, plan.grand ? 7.6 : 6); if (m && monde.plan === plan) poser(m, lieu.x, lieu.z - 3.6, 0, -0.1); return; }
     const m = await modele(v.modele.startsWith('ile-') ? `circuit/${v.modele}` : `carte/${v.modele}`, v.modele.startsWith('ile-') ? 7.6 : 6, v.modele.startsWith('ile-'));
     if (m && monde.plan === plan) { const u = D.aplatir(m.objet); poser(u || m.objet, lieu.x, lieu.z - 3.6, 0, -0.05); if (!u && m.anim) monde.mixers.push(m.anim.mixer); }
   })());
-  mur(lieu.x, lieu.z - 3.6, 3);
+  mur(lieu.x, lieu.z - 3.6, plan.grand ? 3.5 : 2.9);
   const enseigne = texte(v.nom, v.faites >= v.total ? 'tout est rallumé !' : `${v.faites} sur ${v.total}`, v.couleur); horsFilm(enseigne); enseigne.position.set(lieu.x, plan.hauteur(lieu.x, lieu.z) + 6.6, lieu.z - 2.6); monde.groupe.add(enseigne);
   travaux.push(sculpte('pierre-runes', 2.45).then((taille) => { if (monde.plan === plan) pierresDuVillage(lieu, v.pierres.length).forEach((q, i) => {
     const p = v.pierres[i], o = D.pierre(p.metal, p.guide, v.couleur, taille && cloner(taille)); if (!p.guide) caches(o, 48); poser(o, q.x, q.z, Math.atan2(q.x - lieu.x, q.z - lieu.z)); mur(q.x, q.z, 0.75);
@@ -354,21 +357,18 @@ async function lumiereAmour() {
 }
 
 async function forets(plan) {
-  const [corps, porche] = await Promise.all([sculpte('arbre-livre', 21), sculpte('arche-pierre', 5.6)]); if (monde.plan !== plan) return;
+  const [corps] = await Promise.all([sculpte('arbre-livre', 21)]); if (monde.plan !== plan) return;
   const arbre = D.arbreLivre(donnees.cristaux, corps); poser(arbre, 0, 0, corps ? -0.12 : 0, corps ? -0.35 : 0); mur(0, 0, corps ? 6 : 3.5);
   objet(0, corps ? 7 : 4.6, 2.6, ['Entrer', "La maison dans l'arbre"], () => { sons.clic(); envoyer('maison'); }, { icone: 'maison', type: 'maison' });
-  // six arches en demi-cercle devant l'arbre : les cinq mondes, et le jardin de l'Amour quand tout est rallumé
-  const fini = donnees.cristaux.length >= 5;
+  // six portes rondes en demi-cercle devant l'arbre : les cinq mondes, et le jardin de l'Amour quand tout est rallumé
   [...ELEMENTS, 'harmonie'].forEach((e, i) => {
-    const a = [-1.95, -1.32, -0.72, 0.72, 1.32, 1.95][i], x = Math.sin(a) * 13.5, z = Math.cos(a) * 11.5 + 1.5, o = D.arche(e, donnees.cristaux.includes(e) || (e === 'harmonie' && fini), porche && cloner(porche));
-    poser(o, x, z, Math.atan2(-x * 0.7, 19 - z)); for (const c of [-1.5, 1.5]) mur(x + Math.cos(o.rotation.y) * c, z - Math.sin(o.rotation.y) * c, 0.55);
-    objet(x, z, 2.2, e === 'harmonie' && !fini ? ['Regarder', "Le jardin de l'Amour dort"] : ['Partir', D_NOM(e)], () => (e === 'harmonie' && !fini ? dialogue("Le jardin de l'Amour", "Cette arche s'ouvrira quand les cinq lumières brilleront dans l'arbre.", ["D'accord"]) : aller(e)), { icone: e === 'harmonie' ? 'coeur' : e, type: 'arche', monde: e });
+    const a = [-1.95, -1.32, -0.72, 0.72, 1.32, 1.95][i], x = Math.sin(a) * 13.5, z = Math.cos(a) * 11.5 + 1.5;
+    porte(e, x, z, Math.atan2(-x * 0.7, 19 - z), 0.68, 'Partir');
   });
-  { const x = -9.6, z = 11.5, o = D.arche('harmonie', true, porche && cloner(porche)); poser(o, x, z, 0.95).scale.setScalar(1.15); for (const c of [-1.7, 1.7]) mur(x + Math.cos(0.95) * c, z - Math.sin(0.95) * c, 0.55); objet(x, z, 2.4, ['Partir', 'Le Grand Monde'], () => aller('grand'), { icone: 'kart', type: 'arche', monde: 'grand' }); const e = texte('Le Grand Monde', '30 km de routes', '#0e8f96'); e.position.set(x, plan.base + 7.4, z); e.scale.multiplyScalar(0.8); monde.groupe.add(horsFilm(e)); }
   const kg = await modele('circuit/stand-jeu', 4.6, true); if (kg && monde.plan === plan) { poser(D.aplatir(kg.objet) || kg.objet, 6.4, 18.5, -0.9); mur(6.4, 18.5, 1.9); objet(4.6, 17.6, 2.8, ['Ouvrir', 'Le garage des karts'], garage, { icone: 'kart', type: 'garage' }); const e = texte('Le garage', 'des karts', '#d5271f'); e.position.set(6.4, plan.base + 4.6, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e)); }
   if (donnees.jeux.length) { // la porte de tous les jeux, face au garage
-    poser(D.porteJeu('#7754bc'), -6.8, 18.5, 0.9).scale.setScalar(1.35); for (const c of [-1.3, 1.3]) mur(-6.8 + Math.cos(0.9) * c, 18.5 - Math.sin(0.9) * c, 0.35); objet(-5.9, 19.1, 2.5, ['Jouer', 'Tous les jeux'], () => menus.jeux(), { icone: 'jeu', type: 'jeu' });
-    const e = texte('Tous les jeux', `${donnees.jeux.filter((j) => !j.num && !j.manque).length} ouverts sur ${donnees.jeux.length}`, '#7754bc'); e.position.set(-6.8, plan.base + 5.5, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e));
+    poser(D.porteJeu('#7754bc'), -6.6, 23.6, 1.45).scale.setScalar(1.35); for (const c of [-1.3, 1.3]) mur(-6.6 + Math.cos(1.45) * c, 23.6 - Math.sin(1.45) * c, 0.35); objet(-5.6, 23.6, 2.5, ['Jouer', 'Tous les jeux'], () => menus.jeux(), { icone: 'jeu', type: 'jeu' });
+    const e = texte('Tous les jeux', `${donnees.jeux.filter((j) => !j.num && !j.manque).length} ouverts sur ${donnees.jeux.length}`, '#7754bc'); e.position.set(-6.6, plan.base + 5.5, 23.6); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e));
   }
   if (!equipe.some((a) => a.id === 'luciole')) void (async () => { // Luciole invite au village de la famille
     const g = await gabarit('aventure/famille'); if (!g || monde.plan !== plan) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), 'soeur'); poser(o, 3.4, 13.4, -0.5); mur(3.4, 13.4, 0.4); const mx = new THREE.AnimationMixer(o); mx.clipAction(g.animations.find((a) => a.name === 'Wave_One_Hand')).play(); monde.mixers.push(mx);
@@ -445,7 +445,8 @@ async function batir(id) {
   monde.groupe.add(monde.ciel); if (!plan.grand) monde.groupe.add(D.terrain(plan, style, sol2), M.mer(plan, style));
   const pre = plan.grand ? null : { arbre: [1500, [['touffe-herbe', 0.8, 0.85, 0.7], ['touffe-fleurs', 0.2, 0.75, 0.75]]], terre: [2600, [['touffe-herbe', 0.8, 0.9, 0.75], ['touffe-fleurs', 0.2, 0.8, 0.8]]], feu: [420, [['touffe-or', 1, 0.8, 0.7]]], eau: [1500, [['touffe-herbe', 0.8, 0.8, 0.65], ['touffe-fleurs', 0.2, 0.75, 0.75]]], vent: [2800, [['touffe-or', 0.88, 1, 0.95], ['touffe-fleurs', 0.12, 0.8, 0.8]]], harmonie: [1700, [['touffe-herbe', 0.55, 0.8, 0.6], ['touffe-fleurs', 0.45, 0.9, 0.9]]] }[peau];
   if (pre) { const p = await M.prairie(plan, ...pre); monde.groupe.add(p); for (const o of p.children) { const c = o.boundingSphere.center; monde.lointains.push({ o, d: 46, x: c.x, z: c.z }); } }
-  [joueur.x, joueur.z] = plan.depart; joueur.y = sol(joueur.x, joueur.z); joueur.cap = plan.cap ?? Math.PI; joueur.saut = null; joueur.vehicule = null; cam.lacet = joueur.cap - Math.PI; cam.libre = 0;
+  const seuil = (plan.portes || []).find((p) => p.id === venu); venu = null; // on ressort devant la porte du monde que l'on quitte
+  [joueur.x, joueur.z] = seuil ? [seuil.x + Math.sin(seuil.cap) * 8.5, seuil.z + Math.cos(seuil.cap) * 8.5] : plan.depart; joueur.y = sol(joueur.x, joueur.z); joueur.cap = seuil ? seuil.cap : plan.cap ?? Math.PI; joueur.saut = null; joueur.vehicule = null; cam.lacet = joueur.cap - Math.PI; cam.libre = 0;
   for (const [i, a] of equipe.entries()) { a.x = joueur.x + (i ? 1.4 : -1.4); a.z = joueur.z + 1.4; monde.groupe.add(a.objet); if (a.anim) monde.mixers.push(a.anim.mixer); }
   if (plan.grand) { await Promise.all([grand.batir(plan), route(plan)]); majHud(); fondPlan = null; return; }
   const travaux = [semerDecor(plan, style), ramasser(plan), route(plan), depart(plan), lanternes(plan)];
@@ -454,29 +455,46 @@ async function batir(id) {
     const dm = donnees.mondes[id];
     dm.villages.forEach((v, i) => travaux.push(village(plan, style, v, plan.lieux[i])));
     enigme(plan); travaux.push(quai(plan), leTemple(plan)); brumes(plan, dm.questions);
-    const porche = await sculpte('arche-pierre', 5.6), retour = D.arche('terre', true, porche), rx = -4.6, rz = plan.depart[1] - 0.5; poser(retour, rx, rz, 1.1); retour.children.at(-1).visible = false; for (const c of [-1.5, 1.5]) mur(rx + Math.cos(1.1) * c, rz - Math.sin(1.1) * c, 0.55); objet(rx, rz, 2, ['Rentrer', "La forêt de l'Arbre-Livre"], () => aller('arbre'), { icone: 'maison', type: 'arche' });
   }
+  plan.seuils.forEach((s, i) => porte(i ? VOISIN[id] : 'grand', s.x, s.z, s.cap, id === 'arbre' ? 0.95 : 0.8, id === 'arbre' ? 'Partir' : 'Traverser'));
   await Promise.all(travaux);
   majHud(); dessinerPlan();
 }
 const placerDepart = () => { [joueur.x, joueur.z] = monde.plan.depart; joueur.y = sol(joueur.x, joueur.z); joueur.cap = Math.PI; cam.lacet = 0; };
+const nomDe = (id) => ({ grand: 'Le Grand Monde', arbre: "La forêt de l'Arbre-Livre", famille: 'Le village de la famille', ile: 'Mon île' }[id] || D_NOM(id));
+/** Une grande porte ronde vers un autre monde. On la passe à pied ou en kart, ou avec le bouton. */
+function porte(id, x, z, cap, echelle = 1, verbe = 'Traverser') {
+  const ferme = id === 'harmonie' && donnees.cristaux.length < 5, o = creerPorte(id, { ouverte: !ferme, allumees: donnees.cristaux }), nom = nomDe(id), animee = o.userData.maj;
+  o.userData.maj = null; poser(o, x, z, cap, -0.04).scale.setScalar(echelle); monde.majs.push((t, dt) => animee(t, dt, Math.hypot(x - joueur.x, z - joueur.z))); piedsDePorte(mur, x, z, cap, echelle);
+  const e = texte(nom, ferme ? 'dort encore' : id === 'grand' ? '36 km de routes' : 'par la porte ronde', LUEURS[id]); e.position.set(x, monde.plan.hauteur(x, z) + 9.3 * echelle, z); e.scale.multiplyScalar(0.72 * Math.max(0.8, echelle)); monde.groupe.add(horsFilm(e));
+  const passer = () => { o.userData.passer(); void aller(id); };
+  objet(x, z, 2.6 * Math.max(0.85, echelle), ferme ? ['Regarder', "Le jardin de l'Amour dort"] : [verbe, nom], () => (ferme ? dialogue("Le jardin de l'Amour", "Cette porte s'ouvrira quand les cinq lumières brilleront dans l'arbre.", ["D'accord"]) : passer()), { icone: id === 'harmonie' || id === 'famille' ? 'coeur' : id === 'grand' ? 'kart' : id === 'arbre' || id === 'ile' ? 'maison' : id, type: 'arche', monde: id, passe: !ferme });
+  return o;
+}
+let venu = null; // le monde d'où l'on arrive : on ressort devant sa porte
 async function aller(id, refaire = false) {
   if (transition || (id === monde.id && !refaire)) return;
   if (id === 'harmonie' && donnees.cristaux.length < 5) { bandeau("Le jardin de l'Amour", 'Il faut les cinq cristaux'); return; }
-  transition = true; if (jeu.enCourse()) jeu.finirCourse(null); fermerCarte(); sons.turbo(); await fondu(true); donnees.monde = id;
+  transition = true; if (jeu.enCourse()) jeu.finirCourse(null); fermerCarte(); sons.portail(); await fondu(true, refaire ? null : id); venu = refaire ? null : monde.id; donnees.monde = id;
   try { await construire(id); } catch (e) { console.error(e); envoyer('erreur', { message: String(e?.message || e) }); }
-  envoyer('monde', { id }); await fondu(false); transition = false; bandeau(monde.plan.nom, conseil()); jeu.ecouter(); sons.ambiance(id); await raconter(id); if (id !== 'arbre' && !donnees.vu) menus.regles();
+  envoyer('monde', { id }); await fondu(false, id); transition = false; bandeau(monde.plan.nom, conseil()); jeu.ecouter(); sons.ambiance(id); await raconter(id); if (id !== 'arbre' && !donnees.vu) menus.regles();
+}
+/** La forêt n'est que le début : quand on sait jouer, Riko propose de passer la grande porte (une seule fois). */
+async function inviter() {
+  if (monde.id !== 'arbre' || donnees.contes.includes('grand') || donnees.contes.includes('porte')) return false; donnees.contes.push('porte'); garder(); if (kart.actif) quitterKart();
+  if ((await dialogue('Riko', "Tu vois la grande porte ronde ? Derrière, il y a un seul grand monde : tous les pays y sont reliés par des routes. On y va ?", ['On traverse !', 'Plus tard'])) !== 0) return false;
+  void aller('grand'); return true;
 }
 /** Le conte du monde : tout seul la première fois, puis quand on veut depuis le menu. */
 async function raconter(id, encore = false) {
   if (id === 'grand') { if (!cinema || jeu.enCourse()) return; if (kart.actif) quitterKart(); return grand.intro(encore); }
   if (!cinema || jeu.enCourse() || (!encore && donnees.contes.includes(id))) return;
-  if (kart.actif) quitterKart(); if (!donnees.contes.includes(id)) { donnees.contes.push(id); garder(); } renard.visible = false; await cinema.jouer(id); renard.visible = true; if (id === 'arbre' && !donnees.tuto) { await tuto.lancer(); } bandeau(monde.plan.nom, conseil());
+  if (kart.actif) quitterKart(); if (!donnees.contes.includes(id)) { donnees.contes.push(id); garder(); } renard.visible = false; await cinema.jouer(id); renard.visible = true; if (id === 'arbre' && !donnees.tuto) { await tuto.lancer(); if (await inviter()) return; } bandeau(monde.plan.nom, conseil());
 }
 /** Ce qu'il faut faire maintenant, en une phrase. */
 function conseil() {
   const id = monde.id;
-  if (id === 'arbre') return donnees.cristaux.length ? `${donnees.cristaux.length} lumière${donnees.cristaux.length > 1 ? 's' : ''} sur 6 rallumée${donnees.cristaux.length > 1 ? 's' : ''}` : 'Choisis une arche pour partir';
+  if (id === 'arbre') return donnees.cristaux.length ? `${donnees.cristaux.length} lumière${donnees.cristaux.length > 1 ? 's' : ''} sur 6 rallumée${donnees.cristaux.length > 1 ? 's' : ''}` : 'Choisis une porte pour partir';
   if (id === 'grand') { const s = grand.suite(); return s ? `Prochaine page : ${s.m.t}` : 'Prends ton kart et explore !'; }
   if (id === 'ile') return Object.keys(reparer(donnees.piste).poses).length ? 'Ta piste, tes décors, tes jeux' : 'Touche « Construire » pour la décorer';
   if (id === 'famille') { const n = Object.keys(PLACES_FAMILLE).length - donnees.famille.length; return n > 0 ? `Encore ${n} personne${n > 1 ? 's' : ''} à rencontrer` : "Range l'arbre de la famille"; }
@@ -719,6 +737,7 @@ const ICONES = {
   conte: '<path d="M5 12h38v26H5z" fill="#fff"/><path d="M20 18v14l12-7z" fill="#b0416b"/><path d="M5 12l6-7h6l-6 7zM19 12l6-7h6l-6 7zM33 12l6-7h4v5l-2 2z" fill="#fff"/>',
   outil: '<path d="M31 6a11 11 0 0 0-10 15L6 36l6 6 15-15a11 11 0 0 0 14-14l-7 7-6-1-1-6 7-7a11 11 0 0 0-3 0z" fill="#fff"/>',
   kart: '<circle cx="12" cy="36" r="7" fill="#fff"/><circle cx="37" cy="36" r="7" fill="#fff"/><path d="M4 31c0-6 5-8 11-8l4-9h8l2 9h9c5 0 7 3 7 8h-3a8 8 0 0 0-14 2H20a8 8 0 0 0-15-2z" fill="#fff"/><path d="M29 13l7-3" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+  porte: '<circle cx="24" cy="23" r="14" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="11 3.700"/><circle cx="24" cy="23" r="6" fill="#fff"/><path d="M8 42h32" stroke="#fff" stroke-width="5" stroke-linecap="round"/>',
   livre: '<path d="M4 10c7-3 13-2 20 2 7-4 13-5 20-2v27c-7-3-13-2-20 2-7-4-13-5-20-2z" fill="#fff"/><path d="M24 12v27" stroke="#c9d3e2" stroke-width="3"/>',
   jeu: '<path d="M14 14h20c8 0 11 6 11 13s-3 9-7 9-5-5-9-5H19c-4 0-5 5-9 5s-7-2-7-9 3-13 11-13z" fill="#fff"/><path d="M15 19v8M11 23h8" stroke="#23324a" stroke-width="3"/><circle cx="32" cy="21" r="2.500" fill="#23324a"/><circle cx="36" cy="26" r="2.500" fill="#23324a"/>',
   parler: '<path d="M8 8h32a5 5 0 0 1 5 5v16a5 5 0 0 1-5 5H24l-10 9v-9H8a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5z" fill="#fff"/>',
@@ -761,7 +780,7 @@ function majInterface() { document.body.classList.toggle('parle', parle); }
 function majBouton() {
   let m = null; if (!parle && !transition && !joueur.vehicule && !joueur.saut) for (const o of monde.objets) { if (jeu.enCourse()) break; const d = Math.hypot(o.x - joueur.x, o.z - joueur.z); if (d < o.r && (!m || d < m.d)) m = { o, d }; }
   if (!parle && !transition && joueur.vehicule?.userData.sortie) { const o = joueur.vehicule.userData.sortie(); if (o) m = { o, d: 0 }; }
-  if (kart.actif && m?.o.type === 'arche' && m.d < 1.7 && joueur.vitesse > 3 && !jeu.enCourse() && !tuto.actif()) { m.o.action(); return; } // on passe les arches en roulant (pas pendant la leçon de jeu)
+  if (m?.o.passe && m.d < (kart.actif ? 1.7 : 0.95) && joueur.vitesse > (kart.actif ? 3 : 1) && !jeu.enCourse() && !tuto.actif()) { m.o.action(); return; } // on passe les portes en marchant ou en roulant (pas pendant la leçon de jeu)
   if ((m?.o || null) === proche) return;
   proche = m?.o || null; const b = $('#agir'); b.classList.toggle('la', !!proche); $('#aide').classList.toggle('la', !!proche);
   if (proche) { b.innerHTML = svg(proche.icone); b.style.background = D.COULEURS[proche.icone] || { livre: '#2864b7', jeu: '#7754bc', brume: '#5b6f9c', coffre: '#b97a00', papier: '#0e8f96', coeur: '#e0446a', kart: '#d5271f', outil: '#0e8f96' }[proche.icone] || '#e8731a'; b.setAttribute('aria-label', proche.texte[0]); ecrire($('#verbe'), proche.texte[0]); ecrire($('#quoi'), proche.texte[1]); }
@@ -780,7 +799,8 @@ function majPlan() {
   for (const o of monde.objets) { const t = { pierre: o.guide ? '#ffe600' : o.metal ? '#ffffff' : '#c7ccd6', jeu: '#b48cff', temple: '#ff5a4a', arche: '#ffffff', course: '#ff3b30', garage: '#ff3b30', brume: '#5b6f9c', tresor: '#ffb300', mission: '#ffd23d' }[o.type]; if (!t) continue; const [a, b] = P(o.x, o.z); x.fillStyle = t; x.beginPath(); x.arc(a, b, o.type === 'temple' || o.type === 'mission' ? 5 : o.guide ? 4.5 : 2.6, 0, 7); x.fill(); }
   const [a, b] = P(joueur.x, joueur.z); x.save(); x.translate(a, b); x.rotate(-joueur.cap + Math.PI); x.fillStyle = '#e8731a'; x.strokeStyle = '#fff'; x.lineWidth = 2; x.beginPath(); x.moveTo(0, -8); x.lineTo(6, 6); x.lineTo(0, 3); x.lineTo(-6, 6); x.closePath(); x.fill(); x.stroke(); x.restore();
 }
-const fondu = (oui) => new Promise((ok) => { $('#voile').classList.toggle('la', oui); setTimeout(ok, oui ? 420 : 300); });
+/** Le voile entre deux scènes ; avec le nom d'un monde, c'est le tunnel de lumière de sa porte. */
+const fondu = (oui, vers = null) => new Promise((ok) => { const v = $('#voile'); if (oui) { v.classList.toggle('tunnel', !!vers); if (vers) v.style.setProperty('--c', LUEURS[vers]); } v.classList.toggle('la', oui); setTimeout(ok, oui ? 420 : 300); });
 function ouvrirCarte() {
   if (parle || transition) return; parle = true; majInterface(); sons.clic(); const l = $('#lieux'); l.replaceChildren();
   for (const [e, x, y] of [['arbre', 50, 37], ['terre', 13, 21], ['feu', 60, 17], ['eau', 15, 50], ['vent', 86, 50], ['air', 86, 25], ['harmonie', 50, 64], ['ile', 84, 72], ['famille', 17, 73], ['grand', 50, 82]]) {
@@ -869,7 +889,7 @@ window.aventure = {
     const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, devoirs: 0, missions: [], tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
     if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto', 'devoirs', 'missions']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
     const recu = rangerCadeaux(); missions?.choisir();
-    if (!demarre) { demarre = true; const { ouverture } = d; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); prete = true; if (ouverture) await cinema.jouer(OUVERTURE); sons.ambiance(monde.id); if (donnees.contes.includes(monde.id)) bandeau(recu ? 'Bravo pour tes devoirs !' : monde.plan.nom, recu || conseil()); else await raconter(monde.id); return; }
+    if (!demarre) { demarre = true; const { ouverture } = d; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); prete = true; if (ouverture) await cinema.jouer(OUVERTURE); sons.ambiance(monde.id); if (monde.id === 'arbre' && donnees.tuto && donnees.contes.includes('arbre') && await inviter()) return; if (donnees.contes.includes(monde.id)) bandeau(recu ? 'Bravo pour tes devoirs !' : monde.plan.nom, recu || conseil()); else await raconter(monde.id); return; }
     if (!prete) return; // le monde se construit encore : les données sont déjà à jour
     if (recu) { sons.fanfare(); bandeau('Bravo pour tes devoirs !', recu); }
     const id = monde.id, m = donnees.mondes[id], a = avant?.mondes[id]; if (id === 'grand') { grand.agrandir(); const f = Object.values(donnees.mondes).reduce((t, x) => t + x.faites, 0), g = Object.values(avant?.mondes || {}).reduce((t, x) => t + x.faites, 0); if (f !== g) grand.rafraichir(); if (f > g) { geste('Victory_Cheer'); sons.fanfare(); bandeau('Une pierre rallumée !', conseil()); } } donnees.monde = id;
@@ -901,7 +921,7 @@ async function demarrer() {
   const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
   const S = {
     quitterKart, get missions() { return missions; }, get cinema() { return cinema; }, get tuto() { return tuto; },
-    lumieres: { ambiance, soleil }, joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: () => (monde.plan.grand ? grand.carte() : ouvrirCarte()), carteDesMondes: ouvrirCarte, get grand() { return grand; }, get menus() { return menus; }, village, texte, arbres, camera: () => camera, transitionEnCours: () => transition, nomMonde: (id) => D_NOM(id),
+    lumieres: { ambiance, soleil }, joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, porte, garage, svg, etoiles, carte: () => (monde.plan.grand ? grand.carte() : ouvrirCarte()), carteDesMondes: ouvrirCarte, get grand() { return grand; }, get menus() { return menus; }, village, texte, arbres, camera: () => camera, transitionEnCours: () => transition, nomMonde: nomDe,
     recadrer: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); camera.position.set(joueur.x + Math.sin(cam.lacet) * 8, joueur.y + 4, joueur.z + Math.cos(cam.lacet) * 8); },
     menage: () => { acteurs = acteurs.filter((a) => { let q = a.objet; while (q.parent) q = q.parent; return q === scene || equipe.some((e) => e.objet === a.objet); }); }, panneau: D.panneau, couleur: (e) => D.COULEURS[e] || '#e8731a',
     get monde() { return monde; }, get donnees() { return donnees; }, get jeu() { return jeu; }, repeindre: D.repeindre, parure: D.parure, etoile: () => modeleEtoile && cloner(modeleEtoile), lacet: () => cam.lacet, regarde: () => cam.libre > 0, equipe: () => equipe, parleAvec: () => parle, ecureuil: () => { const o = monde.objets.find((x) => x.type === 'ami'); if (o) eclabousser(o.x, sol(o.x, o.z) + 2, o.z, '#ffd84a', 30); }, occupe: () => parle || transition, parle: (o) => { parle = o; majInterface(); }, transition: (o) => { transition = o; },

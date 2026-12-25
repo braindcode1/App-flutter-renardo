@@ -91,6 +91,8 @@ export const sons = {
   piece() { note('sine', 1318, 0, 0.12, 0.4); note('sine', 1760, 0.07, 0.28, 0.35); },
   /** Whoosh de la plaque turbo. */
   turbo() { souffle(0, 0.6, 300, 2400, 0.5); note('sawtooth', 220, 0, 0.5, 0.06, 660); },
+  /** On traverse une porte ronde : le vent monte, six notes s'allument, et l'on arrive. */
+  portail() { souffle(0, 1.5, 180, 2800, 0.42); [262, 330, 392, 494, 587, 784].forEach((f, i) => note('sine', f, i * 0.09, 0.7, 0.16)); note('triangle', 131, 0, 1.4, 0.16, 262); },
   /** Petite fanfare originale quand un jeu s'ouvre (arpège montant + accord). */
   fanfare() {
     const suite = [392, 494, 587, 784];

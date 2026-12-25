@@ -9,6 +9,6 @@ export const ETAPES = [
   { id: 'grand-saut', montre: 'garder', t: 'Garde le doigt appuyé : c\'est un grand saut !' },
   { id: 'agir', montre: 'agir', t: 'Approche-toi de l\'écureuil. Un bouton rond apparaît : touche-le pour lui parler.' },
   { id: 'kart', montre: 'kart', t: 'Touche le bouton rouge : voilà ton kart ! Pousse le rond vers la gauche ou la droite pour tourner.' },
-  { id: 'fin', v: 'bravo-1', t: 'Bravo ! Tu sais tout faire. Choisis une arche, et pars à l\'aventure !' },
+  { id: 'fin', v: 'bravo-1', t: 'Bravo ! Tu sais tout faire. Passe une porte ronde, et pars à l\'aventure !' },
 ];
 export const voixTuto = (e) => e.v || `contes/tuto-${e.id}`;

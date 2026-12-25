@@ -89,6 +89,10 @@ export function planifierGrand(villages) {
   // ---- les quartiers des matières, puis les clairières des épisodes, le long des routes
   const loin = (x, z, l, d) => l.every((p) => Math.hypot(p.x - x, p.z - z) > d), lieux = [], entrees = [];
   const secteur = (r, i) => { const [p] = [r.P], out = []; for (let s = 0; s < r.L; s += 7) { const q = r.sur(s); if (pays(q.x, q.z) === PAYS[i] && Math.hypot(q.x, q.z) > 200) out.push(s); } return out; };
+  // ---- les grandes portes rondes : une au début de chaque pays, trois au pied de l'Arbre-Livre
+  const portes = [...PAYS.map((id, i) => { const q = rayons[i].sur(66, 14), e = rayons[i].sur(38, 0); return { id, x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z) }; }), ...[['arbre', 0], ['famille', -0.95], ['ile', 0.95]].map(([id, a]) => { const [x, z] = polaire(a, 31); return { id, x, z, cap: a, centre: true }; })];
+  for (const q of portes) aplanir(q.x, q.z, 6.5);
+
   const candidats = (i, cote) => [rayons[i], routes[1], routes[2]].flatMap((r) => secteur(r, i).flatMap((s) => [1, -1].map((c) => { const q = r.sur(s, c * cote), e = r.sur(s, c * r.large); return { x: q.x, z: q.z, cote: c, ex: e.x, ez: e.z, r: Math.hypot(q.x, q.z) }; }))).filter((c) => pays(c.x, c.z) === PAYS[i]);
   const libre = (c, marge) => { if (proche(c.x, c.z).d < marge) return false; for (let k = 0; k < 8; k++) if (proche(c.x + Math.sin(k * TAU / 8) * marge, c.z + Math.cos(k * TAU / 8) * marge).d < 5) return false; return circuits.every((x) => Math.hypot(x.centre[0] - c.x, x.centre[1] - c.z) > 175) && c.r < RAYON - 95; };
   PAYS.forEach((p, i) => {
@@ -127,7 +131,7 @@ export function planifierGrand(villages) {
   const pieces = [], turbos = [], boites = [], r = graine(77);
   for (const k of routes) { const c = k.circuit; for (let s = 40, n = 0; s < k.L - 30; s += c ? 62 : 128, n++) { const cote = [0, -1.8, 1.8][n % 3]; if (n % 4 === 2) boites.push(...(c ? [-2.2, 0, 2.2] : [0]).map((e) => k.sur(s, e))); else if (n % (c ? 5 : 9) === 4) turbos.push(k.sur(s, cote)); else for (let i = 0; i < 5; i++) { const q = k.sur(s + i * 3.2, cote + (r() - 0.5) * 0.2); pieces.push([q.x, q.z]); } } }
   const plan = {
-    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, tresors, ballons, quais, ilots: [], entrees,
+    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, tresors, portes, ballons, quais, ilots: [], entrees,
     routes, circuits, clairieres, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
     /** Comme dans les autres mondes : moins de 2,6 veut dire « sur la route ». */
     auChemin: (x, z) => Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),

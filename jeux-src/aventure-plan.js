@@ -88,6 +88,10 @@ export function planifier(monde, villages = [], ile = null) {
     chemins.push([proche ? [proche.x, proche.z] : place, i.quai]);
   }
   const plats = [{ x: depart[0], z: depart[1], r: 5 }, { x: place[0], z: place[1], r: 7 }, ...(ilots.length ? [{ x: temple[0], z: temple[1], r: 10 }] : [{ x: 0, z: 0, r: 13 }]), ...lieux.map((l) => ({ ...l, r: 9.5 })), ...ilots.map((i) => ({ x: i.quai[0], z: i.quai[1], r: 4 }))];
+  // les grandes portes rondes (aventure-portes.js) : celle du Grand Monde à gauche de l'arrivée, celle du monde voisin à droite
+  const zp = depart[1] - (monde === 'harmonie' ? 5 : monde === 'famille' ? 4 : 14), seuils = monde === 'arbre' ? [{ x: -9, z: 17.5, cap: 0.75 }] : [-1, 1].map((c) => ({ x: c * 8.2, z: zp, cap: -c * 0.5 }));
+  for (const s of seuils) plats.push({ x: s.x, z: s.z, r: 4 });
+  if (m.flottant) for (const s of seuils) chemins.push([depart, [s.x, s.z]]); // là-haut, un pont y mène
 
   const auChemin = (x, z) => { let d = anneau ? Math.max(0, Math.abs(Math.hypot(x, z) - anneau) - 1.1) : Infinity; for (const [a, b] of chemins) d = Math.min(d, auSegment(x, z, a, b)[0]); return d; };
   function hauteur(x, z) {
@@ -108,13 +112,13 @@ export function planifier(monde, villages = [], ile = null) {
     const bord = m.rayon + n(x * 1.7, z * 1.7) * 2.2;
     return mix(y, m.mer - 3, lisse(bord - 3.5, bord + 2.5, r));
   }
-  return { monde: monde === 'famille' ? 'arbre' : monde, famille: monde === 'famille', ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, hauteur, auChemin };
+  return { monde: monde === 'famille' ? 'arbre' : monde, famille: monde === 'famille', ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, seuils, hauteur, auChemin };
 }
 
 /** L'île de l'enfant : sa piste au milieu, et des emplacements plats pour ses décors. `ile` : { theme, piste, places }. */
 function planIle({ theme, piste, places }) {
   const m = MONDES.ile, n = bruit(29), a = piste.sur(10), depart = [a.x, a.z], chemins = [[depart, depart]]; // on arrive sur sa piste, juste après la ligne
-  const plats = [...places.map((p) => ({ x: p.x, z: p.z, r: p.dehors ? 4.6 : 3.8 }))];
+  const plats = [...places.map((p) => ({ x: p.x, z: p.z, r: p.dehors ? 4.6 : 3.8 }))], q = piste.sur(26, -8.5), seuils = [{ x: q.x, z: q.z, cap: Math.atan2(a.x - q.x, a.z - q.z) }]; plats.push({ x: q.x, z: q.z, r: 4 });
   // la distance à la piste est lue dans une grille : le sol et les plantes la demandent des milliers de fois
   const G = 2 * m.rayon + 9, grille = new Float32Array(G * G).fill(-1), mi = (G - 1) / 2;
   const noeud = (i, j) => { if (i < 0 || j < 0 || i >= G || j >= G) return 40; const k = j * G + i; if (grille[k] < 0) grille[k] = Math.abs(piste.lire(i - mi, j - mi).ecart); return grille[k]; };
@@ -124,7 +128,7 @@ function planIle({ theme, piste, places }) {
     let libre = lisse(2.2, 7.5, auChemin(x, z)); for (const p of plats) libre = Math.min(libre, lisse(p.r * 0.8, p.r * 1.5, Math.hypot(x - p.x, z - p.z)));
     return mix(m.base + n(x, z) * m.relief * libre, m.mer - 3, lisse(m.rayon + n(x * 1.7, z * 1.7) * 2 - 3.5, m.rayon + n(x * 1.7, z * 1.7) * 2 + 2.5, Math.hypot(x, z)));
   }
-  return { monde: theme, ile: true, cap: a.cap, ...m, anneau: 0, piste, depart, place: depart, temple: null, lieux: [], chemins, ilots: [], plats, hauteur, auChemin };
+  return { monde: theme, ile: true, cap: a.cap, ...m, anneau: 0, piste, depart, place: depart, temple: null, lieux: [], chemins, ilots: [], plats, seuils, hauteur, auChemin };
 }
 
 /** Les pierres d'un village : sur un demi-cercle devant le bâtiment, tournées vers le chemin. */
