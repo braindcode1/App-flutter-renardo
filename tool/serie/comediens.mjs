@@ -59,6 +59,8 @@ export const COMEDIENS = {
   Grenouille: { surnom: 'Elle finit toujours son mot', id: 'grenouille', fait: p => bete('grenouille', .62, p, { humeur: 'joie' }), geste: 'Saut_De_Joie', decor: ['riviere', .56] },
   Cheval: { surnom: 'Il court depuis dix-huit mille ans', id: 'cheval', fait: p => objet('paroi_s04e19', p, { h: 1.35, humeur: 'court', tetu: false, borne: 25 }), decor: ['grotte', .57], saute: .06 },
   'Capitaine Radis': { surnom: 'Héros, légume, cascadeur', id: 'radis', fait: p => objet('toile_s04e20', p, { h: 1.5, humeur: 'film', tetu: false, borne: 25 }), decor: ['scene-fete', .6], ton: 'nuit', saute: .06 },
+  'Géant': { surnom: 'Il a dormi cent ans sur le même genou', id: 'geant', fait: p => objet('geant_s04e23', p, { h: 1.5, humeur: 'souple', tetu: false, borne: 30 }), decor: ['montagne', .6], saute: .06 },
+  Souris: { surnom: 'Elle habite un tableau', id: 'souris', fait: p => bete('souris', .8, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['montagne', .6] },
   Rocky: { surnom: 'Le gardien du pont', id: 'rocky', fait: p => prof('raton', p), geste: 'Fort', decor: ['ville', .57] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }

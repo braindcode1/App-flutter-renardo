@@ -1,6 +1,6 @@
 # Saison 4 : les voix à payer
 
-Épisodes 1 à 5 : voix payées et enregistrées le 25 décembre 2026. Épisodes 6 à 20 : films réglés avec des voix d'attente. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
+Épisodes 1 à 5 : voix payées et enregistrées le 25 décembre 2026. Épisodes 6 à 25 : films réglés avec des voix d'attente. Une fois le budget donné : un seul appel par personnage et par épisode, puis recaler `extraits` dans la fiche.
 
 | Épisode | Titre | Film réglé | Lettres à payer |
 |---|---|---|---|
@@ -24,4 +24,9 @@
 | s04e18 | Le pont vert et les nénuphars | oui | 726 |
 | s04e19 | Le cheval sur le mur | oui | 749 |
 | s04e20 | Vingt-quatre images par seconde | oui | 662 |
-| **Total** | 20 épisodes | | **11 014** |
+| s04e21 | Le caillou vedette | oui | 588 |
+| s04e22 | La route qui rapetissait | oui | 511 |
+| s04e23 | Le géant raide | oui | 544 |
+| s04e24 | Le triathlon des trois torches | oui | 538 |
+| s04e25 | L'équipe des derniers choisis | oui | 582 |
+| **Total** | 25 épisodes | | **13 777** |
