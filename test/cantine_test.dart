@@ -239,9 +239,11 @@ void main() {
       for (final a in c.aliments) ...voixAliment(a),
       for (final n in c.nutriments) 'nutriment-${n.id}',
       for (final m in moments) ...[clipVoix('repas', m.nom.substring(3)), '${clipVoix('repas', m.nom.substring(3))}-astuce'],
-      for (final j in miniJeux) 'mini-${j.id}',
+      for (final j in miniJeux) ...['mini-${j.id}', 'mini-${j.id}-regle'],
       for (final x in ['semaine', 'journee', 'recettes', 'pays', 'marche', 'livre']) 'cantine-$x',
-      ...['courses-famille', 'recette-mains', 'cuisine-marche', 'cuisine-carte'],
+      ...['courses-famille', 'recette-mains', 'cuisine-marche', 'cuisine-carte', 'cuisine-invente', 'cuisine-plein', 'cuisine-cherche', 'cuisine-avant', 'cuisine-creation'],
+      ...['recette-carte', 'recette-four', 'recette-allergie', 'courses-placard', 'courses-partage'],
+      ...['ami-wifi', 'ami-code', 'ami-relies', 'ami-choisis', 'ami-qui', 'histoires-accueil', 'visite-album', 'visite-recre', 'visite-avatar', 'visite-classe', 'visite-defi', 'accueil-habiller'],
     }.where((x) => !voix.containsKey(x) || !File('assets/voix/$x.mp3').existsSync());
     expect(manque, isEmpty);
   });

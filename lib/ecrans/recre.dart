@@ -12,7 +12,7 @@ import '../data/progres.dart';
 import '../data/videos_site.dart';
 import '../jeux/partie_en_ligne.dart';
 import '../jeux/recre.dart';
-import '../widgets/ecouter.dart' show BoutonEcouter;
+import '../widgets/ecouter.dart' show BoutonEcouter, EcouterClips;
 import '../widgets/podium.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/scene_web.dart';
@@ -45,7 +45,7 @@ class _EcranRecreState extends State<EcranRecre> {
 
   Future<void> _inviter(Eleve moi) async {
     if (!await porteParentale(context, raison: 'Jouer avec un ami relie deux téléphones du même Wi-Fi.') || !mounted) return;
-    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCode(moi: moi)));
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCode(moi: moi, auto: widget.progres.lectureAuto)));
   }
 
   @override
@@ -69,7 +69,7 @@ class _EcranRecreState extends State<EcranRecre> {
                   decoration: const BoxDecoration(color: Couleurs.creme, borderRadius: BorderRadius.vertical(top: Radius.circular(32))),
                   padding: const EdgeInsets.fromLTRB(16, 18, 16, 4),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                      Text('Avec qui joues-tu ?', style: t.titleLarge),
+                      Row(children: [Expanded(child: Text('Avec qui joues-tu ?', style: t.titleLarge)), const EcouterClips(['visite-recre', 'ami-qui'], couleur: Couleurs.bleu)]),
                       const SizedBox(height: 10),
                       SizedBox(
                         height: 78,
@@ -553,8 +553,11 @@ class _PartieRecreState extends State<PartieRecre> {
 
 /// Inviter un ami, ou le rejoindre, avec un code ; puis choisir le jeu.
 class EcranCode extends StatefulWidget {
-  const EcranCode({super.key, required this.moi});
+  const EcranCode({super.key, required this.moi, this.auto = false});
   final Eleve moi;
+
+  /// La lecture automatique est choisie.
+  final bool auto;
 
   @override
   State<EcranCode> createState() => _EcranCodeState();
@@ -607,18 +610,18 @@ class _EcranCodeState extends State<EcranCode> {
   @override
   Widget build(BuildContext context) {
     final p = partie;
-    if (p == null || p.etat != EtatPartie.liee) return _page(p == null ? _choix() : _attente(p));
+    if (p == null || p.etat != EtatPartie.liee) return p == null ? _page(_choix(), const ['ami-wifi']) : _page(_attente(p), const ['ami-code']);
     return ValueListenableBuilder(
       valueListenable: p.jeu,
       builder: (context, jeu, _) => jeu == null
-          ? _page(_liee(p))
+          ? _page(_liee(p), [p.cote == 0 ? 'ami-choisis' : 'ami-relies'])
           : PartieRecre(key: ValueKey(jeu), jeu: jeu, mode: ModeRecre.ligne, a: p.cote == 0 ? p.moi : p.ami!, b: p.cote == 0 ? p.ami! : p.moi, partie: p, tenueB: p.tenueAmi, onQuitter: p.quitterJeu),
     );
   }
 
-  Widget _page(List<Widget> enfants) => Scaffold(
+  Widget _page(List<Widget> enfants, List<String> voix) => Scaffold(
         backgroundColor: Couleurs.creme,
-        appBar: AppBar(title: const Text('Jouer avec un ami'), backgroundColor: Couleurs.creme),
+        appBar: AppBar(title: const Text('Jouer avec un ami'), backgroundColor: Couleurs.creme, actions: [EcouterClips(voix, key: ValueKey(voix.first), auto: widget.auto, couleur: Couleurs.bleu)]),
         body: ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 28), children: enfants),
       );
 

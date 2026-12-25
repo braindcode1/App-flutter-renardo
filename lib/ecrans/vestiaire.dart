@@ -5,6 +5,7 @@ import '../data/accessoires.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/podium.dart';
 
 /// Les vêtements d'un élève : son pull, ses cheveux et ses accessoires. Chaque choix est gardé tout de suite, et se voit partout :
@@ -38,7 +39,7 @@ class EcranVestiaire extends StatelessWidget {
             titre: "Les vêtements ${RegExp('^[AEIOUYÉ]').hasMatch(eleve.nom) ? "d'" : 'de '}${eleve.nom}",
             couleur: pulls[tenue.pull].couleur,
             partScene: 44,
-            action: BoutonRond(key: const Key('comme-au-debut'), icone: Icons.replay_rounded, nom: 'Comme au début', onTap: () => Equipe.porter(progres, eleve, eleve.tenue)),
+            action: Row(mainAxisSize: MainAxisSize.min, children: [const EcouterClips(['accueil-habiller'], couleur: Couleurs.violet), BoutonRond(key: const Key('comme-au-debut'), icone: Icons.replay_rounded, nom: 'Comme au début', onTap: () => Equipe.porter(progres, eleve, eleve.tenue))]),
             scene: Podium(perso: eleve, couleur: pulls[tenue.pull].couleur),
             panneau: DefaultTabController(
               length: 2 + placards.length,

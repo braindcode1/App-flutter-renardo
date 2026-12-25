@@ -121,7 +121,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: Couleurs.creme,
-        appBar: AppBar(backgroundColor: Couleurs.creme, title: Text(p.surnom.isEmpty ? 'Mon album' : 'L\'album de ${p.surnom}')),
+        appBar: AppBar(backgroundColor: Couleurs.creme, title: Text(p.surnom.isEmpty ? 'Mon album' : 'L\'album de ${p.surnom}'), actions: const [EcouterClips(['visite-album'], couleur: Couleurs.sapin)]),
         body: ListenableBuilder(listenable: p, builder: (context, _) => _page(context, Album(widget.contenu, p))),
       );
 

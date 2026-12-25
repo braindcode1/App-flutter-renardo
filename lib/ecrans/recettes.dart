@@ -175,7 +175,7 @@ class _EcranRecetteState extends State<EcranRecette> {
   Future<void> _cuisinee() async {
     if (!await porteParentale(context, raison: 'Vous avez cuisiné cette recette ensemble ? Bravo !') || !mounted) return;
     await CartesRecettes.gagner(widget.progres, r, enVrai: true);
-    if (mounted) await montrerCarteGagnee(context, r, 2);
+    if (mounted) await montrerCarteGagnee(context, r, 2, auto: widget.progres.lectureAuto);
   }
 
   @override
@@ -275,7 +275,7 @@ class _EcranRecetteState extends State<EcranRecette> {
                     ]),
                   ]),
                 bloc([
-                  Row(children: [Expanded(child: Text('On cuisine !', style: t.titleLarge)), const EcouterClips(['recette-mains'], couleur: Couleurs.sapin)]),
+                  Row(children: [Expanded(child: Text('On cuisine !', style: t.titleLarge)), EcouterClips(['recette-mains', if (r.four != null && r.cuisson > 0) 'recette-four', if (r.allergenes.isNotEmpty) 'recette-allergie'], couleur: Couleurs.sapin)]),
                   const SizedBox(height: 4),
                   const Wrap(spacing: 8, runSpacing: 6, children: [
                     Etiquette('À toi', icone: Icons.child_care_rounded, couleur: Couleurs.sapin, fond: Color(0xFFE2F3EA)),
@@ -371,7 +371,7 @@ class _EcranRecetteState extends State<EcranRecette> {
 }
 
 /// La carte qui vient d'être gagnée, en grand, avec des confettis.
-Future<void> montrerCarteGagnee(BuildContext context, Recette r, int sorte) => showDialog<void>(
+Future<void> montrerCarteGagnee(BuildContext context, Recette r, int sorte, {bool auto = false}) => showDialog<void>(
       context: context,
       barrierColor: Colors.black87,
       builder: (context) => Stack(alignment: Alignment.center, children: [
@@ -383,7 +383,7 @@ Future<void> montrerCarteGagnee(BuildContext context, Recette r, int sorte) => s
             const SizedBox(height: 12),
             Entree(echelle: .5, child: CarteRetournee(r, sorte: sorte, hauteur: (MediaQuery.sizeOf(context).height * .58).clamp(280, 560))),
             const SizedBox(height: 10),
-            Text('Touche la carte pour la retourner', style: titreCantine.copyWith(fontSize: 16, color: Colors.white)),
+            Row(mainAxisSize: MainAxisSize.min, children: [Flexible(child: Text('Touche la carte pour la retourner', style: titreCantine.copyWith(fontSize: 16, color: Colors.white))), EcouterClips(const ['recette-carte'], auto: auto, couleur: Couleurs.sapin)]),
             const SizedBox(height: 12),
             FilledButton(key: const Key('fermer-carte'), onPressed: () => Navigator.of(context).pop(), child: const Text('Super !')),
           ]),

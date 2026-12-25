@@ -11,6 +11,7 @@ import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../jeux/recre.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/podium.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
@@ -207,7 +208,7 @@ class _EcranAvatarState extends State<EcranAvatar> {
             titre: moi.nom,
             couleur: couleur,
             partScene: 52,
-            action: BoutonRond(key: const Key('avatar-changer'), icone: Icons.switch_account_rounded, nom: "Changer d'avatar", onTap: () => EcranPersonnages.ouvrir(context, progres)),
+            action: Row(mainAxisSize: MainAxisSize.min, children: [const EcouterClips(['visite-avatar'], couleur: Couleurs.violet), BoutonRond(key: const Key('avatar-changer'), icone: Icons.switch_account_rounded, nom: "Changer d'avatar", onTap: () => EcranPersonnages.ouvrir(context, progres))]),
             scene: Stack(children: [
               Positioned.fill(
                 child: SceneWeb(
