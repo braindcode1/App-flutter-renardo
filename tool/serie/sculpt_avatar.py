@@ -115,7 +115,22 @@ def sculpture(g,local,cx,cy,portrait_v12=False):
                 neutre[j]=.48*(mid-poses[half*140+k][1])*[1.,.82,.58,.32,.10][row]
                 volume[j]=[.0010,.0016,.0019,.0008,0.][row]*math.sin(math.pi*k/27)**.6
         for j in range(n):
-            a=get(i,j);aa=poses[j];aa[1]+=neutre[j];aa[2]+=volume[j];normal(ni,j,a)
+            a=get(i,j);aa=poses[j];aa[1]+=neutre[j];aa[2]+=volume[j]
+            # Contact labial V12 optionnel, sans modifier les endpoints de parole.
+            if portrait_v12 and n==280 and typ=='Levres':
+                t=(j%28)/27.;row=(j%140)//28;half=j//140
+                gate=max(0.,math.sin(math.pi*t))**.75
+                centre=.0071*gate*(.92+.08*math.cos(2*math.pi*t))
+                wave=.0010*gate*(.50*math.cos(5*math.pi*(t-.5))+.17*math.sin(3*math.pi*t))
+                scale=.87/.6
+                aa[1]+=scale*((-1 if half==0 else 1)*centre*[.50,.21,.03,0.,0.][row]+wave*[1.,.60,.25,.06,0.][row])
+                if half==1:
+                    aa[2]+=scale*.0019*gate*[.85,1.,.72,.24,0.][row]
+                    aa[1]-=scale*.0010*gate*[0.,.26,.78,.45,0.][row]
+                else:aa[2]+=scale*.00055*gate*[.50,1.,.60,.10,0.][row]
+            elif portrait_v12 and n==420 and typ=='Bouche' and j<140:
+                aa[2]-=(.87/.6)*.004*max(0.,math.sin(math.pi*(j%28)/27))**.75
+            normal(ni,j,a)
             for x in ts:
                 d=get(x,j);dest=levres([a[k]+d[k] for k in range(3)]);dest[2]+=volume[j];put(x,j,[dest[k]-aa[k] for k in range(3)])
             put(i,j,aa)

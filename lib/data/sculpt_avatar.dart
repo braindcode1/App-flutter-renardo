@@ -315,6 +315,39 @@ void sculptureAvatar(
       final a = get(i, j), aa = poses[j];
       aa[1] += neutre[j];
       aa[2] += volume[j];
+      // Contact labial au repos, en repère GLB (0,87 / 0,6).
+      // Les quatre endpoints de parole ci-dessous ne reçoivent PAS ce
+      // correctif, leurs deltas sont recalculés depuis ce nouveau repos.
+      if (portraitV12 && n == 280 && type == 'Levres') {
+        final t = (j % 28) / 27.0, row = (j % 140) ~/ 28, half = j ~/ 140;
+        final gate = math
+            .pow(math.max(0, math.sin(math.pi * t)), .75)
+            .toDouble();
+        final centre = .0071 * gate * (.92 + .08 * math.cos(2 * math.pi * t));
+        final wave =
+            .0010 *
+            gate *
+            (.50 * math.cos(5 * math.pi * (t - .5)) +
+                .17 * math.sin(3 * math.pi * t));
+        const scale = .87 / .6;
+        aa[1] +=
+            scale *
+            ((half == 0 ? -1 : 1) *
+                    centre *
+                    const [.50, .21, .03, 0.0, 0.0][row] +
+                wave * const [1.0, .60, .25, .06, 0.0][row]);
+        if (half == 1) {
+          aa[2] += scale * .0019 * gate * const [.85, 1.0, .72, .24, 0.0][row];
+          aa[1] -= scale * .0010 * gate * const [0.0, .26, .78, .45, 0.0][row];
+        } else {
+          aa[2] += scale * .00055 * gate * const [.50, 1.0, .60, .10, 0.0][row];
+        }
+      } else if (portraitV12 && n == 420 && type == 'Bouche' && j < 140) {
+        final gate = math
+            .pow(math.max(0, math.sin(math.pi * (j % 28) / 27)), .75)
+            .toDouble();
+        aa[2] -= (.87 / .6) * .004 * gate;
+      }
       normal(ni, j, a);
       for (final t in ts) {
         final d = get(t, j),

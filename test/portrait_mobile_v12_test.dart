@@ -170,6 +170,17 @@ void main() {
           lessThan((a.v(m0, 14, 3)[1] - a.v(m0, 126, 3)[1]).abs()),
           reason: e.id,
         );
+        // Contact au repos : le ruban intérieur se touche, mais chaque
+        // phonème articulé peut encore ouvrir la bouche pleinement.
+        final lp = b.prim('Bouche', 'Levres');
+        final li = lp['attributes']['POSITION'] as int;
+        final baseGap = b.v(li, 14, 3)[1] - b.v(li, 154, 3)[1];
+        expect(baseGap, inInclusiveRange(-.007, -.002), reason: e.id);
+        for (final t in (lp['targets'] as List).take(4)) {
+          final ti = (t as Map)['POSITION'] as int;
+          final openGap = baseGap + b.v(ti, 14, 3)[1] - b.v(ti, 154, 3)[1];
+          expect(openGap, greaterThan(.025), reason: e.id);
+        }
         final sk0 = a.prim('Tete', 'Peau')['attributes']['POSITION'] as int;
         final sk1 = b.prim('Tete', 'Peau')['attributes']['POSITION'] as int;
         expect(
