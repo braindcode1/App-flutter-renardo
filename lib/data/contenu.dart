@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../app/version.dart';
 import 'videos_site.dart';
 
 /// Contenu du livre « L'IA pour les enfants » (assets/data/ia-enfants.json).
@@ -62,6 +63,7 @@ class Activite {
         image = j['image'] as String?,
         reponseIa = j['reponse_ia'] as String?,
         video = j['video'] as VideoSite?,
+        videoDevoir = j['video_devoir'] as VideoSite?,
         apprendre = j['apprendre'] as String,
         explication = j['explication'] as String,
         savais = j['savais'] as String,
@@ -90,6 +92,9 @@ class Activite {
 
   /// La vidéo de cours, si elle est prête sur le site.
   final VideoSite? video;
+
+  /// La vidéo « Mon devoir », debout : le professeur explique, un élève lit et présente.
+  final VideoSite? videoDevoir;
   final List<String> etapes, items;
   final List<bool> reponses;
 
@@ -174,14 +179,14 @@ class Contenu {
   Chapitre chapitre(int n) => chapitres.firstWhere((c) => c.n == n);
 
   /// [reponsesIa] : le contenu de assets/data/reponses-ia.json (numéro de l'activité → réponse de l'I.A.).
-  static Contenu depuisJson(String texte, {String? reponsesIa, Map<int, VideoSite> videos = const {}, Map<String, VideoSite> tutos = const {}}) {
+  static Contenu depuisJson(String texte, {String? reponsesIa, Map<int, VideoSite> videos = const {}, Map<int, VideoSite> devoirs = const {}, Map<String, VideoSite> tutos = const {}}) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final ia = reponsesIa == null ? const <String, dynamic>{} : jsonDecode(reponsesIa) as Map<String, dynamic>;
     return Contenu._(
       [for (final c in j['chapitres'] as List) Chapitre.fromJson(c as Map<String, dynamic>)],
       [
         for (final a in j['activites'] as List)
-          Activite.fromJson({...a as Map<String, dynamic>, if (ia['${a['num']}'] != null) 'reponse_ia': ia['${a['num']}'], 'video': videos[a['num']]}),
+          Activite.fromJson({...a as Map<String, dynamic>, if (ia['${a['num']}'] != null) 'reponse_ia': ia['${a['num']}'], 'video': videos[a['num']], 'video_devoir': devoirs[a['num']]}),
       ],
       [for (final r in j['regles'] as List) Regle(r['titre'] as String, r['texte'] as String)],
       [for (final l in j['lexique'] as List) (l['mot'] as String, l['definition'] as String)],
@@ -204,13 +209,22 @@ class Contenu {
     } catch (_) {
       // pas de vidéo : la leçon animée
     }
+    var devoirs = <int, VideoSite>{};
+    // la version sans Internet n'emporte pas ces vidéos : le devoir s'y fait avec la voix du professeur
+    if (!Version.horsLigne) {
+      try {
+        devoirs = VideoSite.devoirs(await b.loadString('assets/data/videos-devoirs.json'));
+      } catch (_) {
+        // pas de vidéo : le devoir se fait sans elle
+      }
+    }
     var tutos = <String, VideoSite>{};
     try {
       tutos = VideoSite.tutos(await b.loadString('assets/data/tutos-jeux.json'));
     } catch (_) {
       // pas de tutoriel : la règle écrite et dite par Renardeau
     }
-    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos, tutos: tutos);
+    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos, devoirs: devoirs, tutos: tutos);
   }
 }
 

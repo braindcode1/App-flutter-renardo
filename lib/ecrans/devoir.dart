@@ -17,6 +17,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/perfect.dart';
 import '../widgets/renardeau3d.dart';
+import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
 
@@ -71,7 +72,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
   /// La question du devoir : elle change d'une leçon à l'autre.
   late final question = a.num % a.items.length;
   int i = 0, lue = 0;
-  bool aide = false, dejaFait = false;
+  bool aide = false, dejaFait = false, videoIllisible = false;
   bool? choix;
   EtapeDevoir get etape => etapes[i];
 
@@ -158,6 +159,23 @@ class _EcranDevoirState extends State<EcranDevoir> {
   Widget _suivant(String texte, {IconData icone = Icons.arrow_forward_rounded, VoidCallback? onTap}) =>
       Padding(padding: const EdgeInsets.only(top: 16), child: GrosBouton(key: const Key('suivant'), texte: texte, icone: icone, couleur: couleur, hauteur: 62, onTap: onTap ?? _avancer));
 
+  /// La vidéo « Mon devoir » : un élève montre comment lire et présenter la leçon.
+  Widget _video() => videoIllisible
+      ? Center(
+          child: TextButton.icon(
+            key: const Key('video-devoir-reessayer'),
+            onPressed: () => setState(() => videoIllisible = false),
+            icon: const Icon(Icons.wifi_off_rounded),
+            label: const Text("La vidéo n'est pas arrivée. Réessayer"),
+          ),
+        )
+      : Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 250),
+            child: VideoCours(key: const Key('video-devoir'), video: a.videoDevoir!, titre: a.titre, image: a.image, appel: 'Un élève te montre', genre: 'Vidéo du devoir', couleur: couleur, format: 9 / 16, secours: () => setState(() => videoIllisible = true)),
+          ),
+        );
+
   Widget _mots() => Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 10, children: [
         for (final m in motsCles)
           Container(
@@ -222,6 +240,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
                   ),
                 ]),
               ),
+            if (a.videoDevoir != null) ...[const SizedBox(height: 14), _video()],
             _suivant('Je commence', icone: Icons.play_arrow_rounded),
           ],
         EtapeDevoir.ecoute => [

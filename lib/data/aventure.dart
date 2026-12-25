@@ -88,6 +88,7 @@ class EtatAventure {
       'baskets': n('baskets').clamp(0, 3),
       'ressorts': n('ressorts').clamp(0, 3),
       'moteurs': {if (brut['moteurs'] case final Map m) for (final k in m.keys.take(20)) if (k is String && m[k] is num) k: (m[k] as num).toInt().clamp(0, 3)},
+      'missions': [if (brut['missions'] case final List x) for (final e in x.take(360)) if (e is String && RegExp(r'^s\d\de\d\d$').hasMatch(e)) e],
       'tuto': brut['tuto'] == true,
       'vu': brut['vu'] == true,
       if (brut['piste'] case final Map p when jsonEncode(p).length < 4000) 'piste': p,

@@ -46,6 +46,9 @@ class _EcranAvatarState extends State<EcranAvatar> {
   _Rencontre? rencontre;
   Mot? bulle;
   int qui = 0;
+
+  /// Le bouton du haut choisi : 0, les copains ; puis les thèmes des mots.
+  int _theme = 0;
   Timer? _suite;
 
   /// Vrai pendant que le copain répond : les boutons attendent.
@@ -233,40 +236,100 @@ class _EcranAvatarState extends State<EcranAvatar> {
       );
 
   Widget _panneauMots(Eleve moi) {
-    final voix = [for (final v in voixAvatar) if (_enregistree(v.id)) v];
-    return DefaultTabController(
-      length: themes.length + 1,
-      child: Column(children: [
-        Onglets([('copains', 'Copains'), for (final t in themes) (t.nom, t.nom)], defile: true),
-        if (voix.length > 1)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 4),
-            child: Wrap(spacing: 8, children: [
-              for (final v in voix)
-                ChoiceChip(
-                  key: Key('voix-${v.id}'),
-                  label: Text('${v.image} ${v.nom}'),
-                  selected: Avatar.voix(progres, moi) == v.id,
-                  onSelected: (_) async {
-                    await Avatar.choisirVoix(progres, v.id);
-                    if (mounted) _dire(0, motDe['salut']!, moi);
-                  },
-                ),
-            ]),
-          ),
-        Expanded(
-          child: TabBarView(children: [
-            _ongletCopains(moi),
-            for (final t in themes)
-              SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(14, 6, 14, 20),
-                child: Wrap(spacing: 10, runSpacing: 10, alignment: WrapAlignment.center, children: [for (final m in t.mots) BoutonMot(m: m, onTap: () => _parler(m, moi))]),
+    final voix = [for (final v in voixAvatar) if (_enregistree(v.id)) v], sienne = Avatar.voix(progres, moi);
+    final maVoix = voixAvatar.firstWhere((v) => v.id == sienne);
+    return Column(children: [
+      const SizedBox(height: 10),
+      if (voix.length > 1)
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14),
+          child: Row(children: [
+            Expanded(
+              child: FilledButton(
+                key: const Key('ma-voix'),
+                onPressed: () => _choisirVoix(moi, voix),
+                style: FilledButton.styleFrom(backgroundColor: Couleurs.violet, minimumSize: const Size(0, 54), shape: const StadiumBorder(), textStyle: _titre),
+                child: FittedBox(child: Text('${maVoix.image}  Ma voix : ${maVoix.nom}')),
               ),
+            ),
+            const SizedBox(width: 10),
+            FilledButton(
+              key: const Key('surprise'),
+              onPressed: () => _parler(_auHasard(), moi),
+              style: FilledButton.styleFrom(backgroundColor: Couleurs.orange, minimumSize: const Size(0, 54), shape: const StadiumBorder(), padding: const EdgeInsets.symmetric(horizontal: 18), textStyle: _titre),
+              child: const Text('🎲  Surprise'),
+            ),
           ]),
         ),
-      ]),
-    );
+      SizedBox(
+        height: 104,
+        child: ListView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.fromLTRB(10, 10, 10, 6), children: [
+          _BoutonTheme(nom: 'Copains', image: imageGeste('CopainCopain'), couleur: Couleurs.rouge, choisi: _theme == 0, onTap: () => setState(() => _theme = 0)),
+          for (final (i, t) in themes.indexed) _BoutonTheme(nom: t.nom, image: imageGeste(t.geste), couleur: _couleurs[i], choisi: _theme == i + 1, onTap: () => setState(() => _theme = i + 1)),
+        ]),
+      ),
+      Expanded(
+        child: _theme == 0
+            ? _ongletCopains(moi)
+            : GridView.extent(
+                key: ValueKey('mots-$_theme'),
+                maxCrossAxisExtent: 132,
+                childAspectRatio: .78,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                padding: const EdgeInsets.fromLTRB(14, 6, 14, 20),
+                children: [for (final m in themes[_theme - 1].mots) VignetteMot(m: m, couleur: _couleurs[_theme - 1], actif: qui == 0 && bulle?.id == m.id, onTap: () => _parler(m, moi))],
+              ),
+      ),
+    ]);
   }
+
+  static const _titre = TextStyle(fontFamily: 'Baloo2', fontSize: 19, fontWeight: FontWeight.w800);
+  static const _couleurs = [Couleurs.orange, Couleurs.vert, Couleurs.bleu, Color(0xFFD6457F), Couleurs.violet, Color(0xFF0E8A94)];
+
+  Mot _auHasard() {
+    final l = _theme == 0 ? [for (final t in themes) ...t.mots] : themes[_theme - 1].mots;
+    Mot m;
+    do {
+      m = l[_hasard.nextInt(l.length)];
+    } while (m.id == bulle?.id);
+    return m;
+  }
+
+  /// De grandes cartes : on touche une voix, elle dit « Salut ! », et c'est la sienne.
+  Future<void> _choisirVoix(Eleve moi, List<({String id, String nom, String image})> voix) => showModalBottomSheet<void>(
+        context: context,
+        backgroundColor: Couleurs.creme,
+        isScrollControlled: true,
+        barrierColor: Colors.black26,
+        builder: (context) => SafeArea(
+          child: ListenableBuilder(
+            listenable: progres,
+            builder: (context, _) => SingleChildScrollView(
+              padding: const EdgeInsets.fromLTRB(16, 18, 16, 16),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                Text('Touche une voix pour l\'écouter', textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleLarge),
+                const SizedBox(height: 14),
+                Wrap(spacing: 10, runSpacing: 10, alignment: WrapAlignment.center, children: [
+                  for (final v in voix)
+                    _CarteVoix(
+                      key: Key('voix-${v.id}'),
+                      nom: v.nom,
+                      image: v.image,
+                      choisie: Avatar.voix(progres, moi) == v.id,
+                      onTap: () async {
+                        await Avatar.choisirVoix(progres, v.id);
+                        if (mounted) _dire(0, motDe['salut']!, moi);
+                      },
+                    ),
+                ]),
+                const SizedBox(height: 16),
+                FilledButton(key: const Key('voix-choisie'), onPressed: () => Navigator.of(context).pop(), style: FilledButton.styleFrom(minimumSize: const Size(220, 54), textStyle: _titre), child: const Text("C'est ma voix !")),
+              ]),
+            ),
+          ),
+        ),
+      );
 
   Widget _ongletCopains(Eleve moi) {
     final amis = Avatar.amis(progres), autres = [for (final e in eleves) if (e.id != moi.id) e];
@@ -307,6 +370,108 @@ class _EcranAvatarState extends State<EcranAvatar> {
       Center(child: TextButton(onPressed: _partir, child: const Text('Plus tard'))),
     ]);
   }
+}
+
+/// Un thème : une grande pastille avec l'élève en action.
+class _BoutonTheme extends StatelessWidget {
+  const _BoutonTheme({required this.nom, required this.image, required this.couleur, required this.choisi, required this.onTap});
+  final String nom, image;
+  final Color couleur;
+  final bool choisi;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        button: true,
+        selected: choisi,
+        child: InkWell(
+          key: Key('onglet-$nom'),
+          borderRadius: BorderRadius.circular(22),
+          onTap: onTap,
+          child: SizedBox(
+            width: 82,
+            child: Column(children: [
+              AnimatedContainer(
+                duration: const Duration(milliseconds: 180),
+                width: 62,
+                height: 62,
+                decoration: BoxDecoration(shape: BoxShape.circle, color: choisi ? couleur : couleur.withValues(alpha: .16), border: Border.all(color: choisi ? couleur : Colors.white, width: 3)),
+                child: ClipOval(child: Image.asset(image, fit: BoxFit.cover, alignment: Alignment.topCenter, excludeFromSemantics: true, errorBuilder: (_, _, _) => const SizedBox())),
+              ),
+              const SizedBox(height: 2),
+              Expanded(child: FittedBox(child: Text(nom, style: TextStyle(fontFamily: 'Baloo2', fontSize: 16, fontWeight: choisi ? FontWeight.w800 : FontWeight.w600, color: choisi ? couleur : Couleurs.encre, height: 1.1)))),
+            ]),
+          ),
+        ),
+      );
+}
+
+/// Un mot à dire, avec l'élève en train de faire le geste : on le choisit sans savoir lire.
+class VignetteMot extends StatelessWidget {
+  const VignetteMot({super.key, required this.m, required this.couleur, required this.actif, required this.onTap});
+  final Mot m;
+  final Color couleur;
+  final bool actif;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => AnimatedScale(
+        scale: actif ? 1.04 : 1,
+        duration: const Duration(milliseconds: 160),
+        child: Material(
+          color: actif ? Color.alphaBlend(couleur.withValues(alpha: .22), Colors.white) : Colors.white,
+          elevation: 2,
+          shadowColor: Colors.black26,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(22), side: BorderSide(color: actif ? couleur : couleur.withValues(alpha: .25), width: actif ? 4 : 2)),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            key: Key('mot-${m.id}'),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(6, 6, 6, 6),
+              child: Column(children: [
+                Expanded(child: Image.asset(m.image, fit: BoxFit.contain, excludeFromSemantics: true, errorBuilder: (_, _, _) => const SizedBox())),
+                SizedBox(
+                  height: 40,
+                  child: Center(child: Text(m.texte, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontFamily: 'Baloo2', fontSize: 16, fontWeight: FontWeight.w700, color: Couleurs.encre, height: 1.1))),
+                ),
+              ]),
+            ),
+          ),
+        ),
+      );
+}
+
+class _CarteVoix extends StatelessWidget {
+  const _CarteVoix({super.key, required this.nom, required this.image, required this.choisie, required this.onTap});
+  final String nom, image;
+  final bool choisie;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        button: true,
+        selected: choisie,
+        child: Material(
+          color: choisie ? const Color(0xFFE9DFFA) : Colors.white,
+          elevation: 2,
+          shadowColor: Colors.black26,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24), side: BorderSide(color: choisie ? Couleurs.violet : Colors.transparent, width: 4)),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(24),
+            onTap: onTap,
+            child: SizedBox(
+              width: 100,
+              height: 112,
+              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                Text(image, style: const TextStyle(fontSize: 40, height: 1.15)),
+                Text(nom, style: const TextStyle(fontFamily: 'Baloo2', fontSize: 18, fontWeight: FontWeight.w800, color: Couleurs.encre, height: 1.1)),
+                Icon(choisie ? Icons.check_circle_rounded : Icons.volume_up_rounded, size: 22, color: Couleurs.violet),
+              ]),
+            ),
+          ),
+        ),
+      );
 }
 
 /// Un mot à dire.

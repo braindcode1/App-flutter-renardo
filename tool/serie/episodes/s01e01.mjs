@@ -91,7 +91,7 @@ export default {
         { plan: ['feuille'], type: 'large', zoom: 2 }, { dit: 's3', echo: true, a: false }, { humeur: 'noe', est: 'surpris' }, { plan: ['noe', 'lina'], type: 'taille', angle: -8 }, { dit: 'o5', a: 'lina', geste: 'JaiFaim' }, { humeur: ['lina', 'noe'], est: 'joie' }, { geste: 'lina', nom: 'Rire' }, { attend: .9 },
         { plan: ['lina'], type: 'gros', avance: .14 }, { dit: 'l14', a: 'feuille', geste: 'Fort' }, { plan: ['riko', 'lina', 'noe'], type: 'taille' }, { dit: 'r4', a: 'lina' },
         { va: 'feuille', a: [.35, -.75, 1.6], d: 2.4 }, { va: 'lina', a: [-2.6, 2.4], d: 7, retard: .8 }, { va: 'noe', a: [-1.7, 2.7], d: 6.6, retard: .5 }, { va: 'riko', a: [-3.4, 1.7], d: 7, retard: .9 }, { regarde: 'lina', vers: 'noe' }, { regarde: 'noe', vers: 'lina' },
-        { plan: ['arbre'], type: 'moyen', avance: -.3, haut: .04 }, { son: son('monde') }, { fx: 'poussiere', sur: 'arbre', R: 2, h: 1.6, n: 60 }, { fx: 'lumieres', sur: 'arbre', y: 2.1, R: 1.4 }, { dit: 'n7', pause: .3 }, { titre: 'À demain !', petit: 'Épisode 2 : le caillou qui voulait un anniversaire', d: 3 }, { attend: 2.8 },
+        { plan: ['arbre'], type: 'moyen', avance: -.3, haut: .04 }, { son: son('monde') }, { fx: 'poussiere', sur: 'arbre', R: 2, h: 1.6, n: 60 }, { fx: 'lumieres', sur: 'arbre', y: 2.1, R: 1.4 }, { dit: 'n7', pause: .3 }, { titre: 'À dimanche !', petit: 'Épisode 2 : le caillou qui voulait un anniversaire', d: 3 }, { attend: 2.8 },
       ] },
   ],
 }

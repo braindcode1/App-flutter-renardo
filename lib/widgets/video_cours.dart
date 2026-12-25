@@ -14,7 +14,7 @@ import 'voix.dart';
 /// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
-  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, this.depart = false, required this.secours});
+  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, this.depart = false, this.format = 16 / 9, required this.secours});
   final VideoSite video;
   final String titre, appel, genre;
 
@@ -25,6 +25,9 @@ class VideoCours extends StatefulWidget {
   /// Lance la vidéo dès l'ouverture de la page.
   final bool depart;
   final VoidCallback secours;
+
+  /// Largeur sur hauteur : 16/9 pour un cours, 9/16 pour une vidéo debout (« Mon devoir »).
+  final double format;
 
   @override
   State<VideoCours> createState() => _VideoCoursState();
@@ -100,7 +103,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   }
 
   Future<void> _pleinEcran() async {
-    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.titre, couleur: widget.couleur)));
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.titre, couleur: widget.couleur, format: widget.format)));
   }
 
   @override
@@ -119,8 +122,8 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
         child: ClipRRect(
           borderRadius: BorderRadius.circular(20),
           child: AspectRatio(
-            aspectRatio: 16 / 9,
-            child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran),
+            aspectRatio: widget.format,
+            child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran, format: widget.format),
           ),
         ),
       );
@@ -159,11 +162,12 @@ Future<void> basculerVideo(VideoPlayerController v) async {
 
 /// L'image, un appui n'importe où pour la pause, la barre d'avancement et le bouton « en grand ».
 class LecteurVideo extends StatelessWidget {
-  const LecteurVideo({super.key, required this.video, required this.couleur, required this.grand, this.dejaGrand = false});
+  const LecteurVideo({super.key, required this.video, required this.couleur, required this.grand, this.dejaGrand = false, this.format = 16 / 9});
   final VideoPlayerController video;
   final Color couleur;
   final VoidCallback grand;
   final bool dejaGrand;
+  final double format;
 
   @override
   Widget build(BuildContext context) => ValueListenableBuilder(
@@ -171,7 +175,7 @@ class LecteurVideo extends StatelessWidget {
         builder: (context, v, _) {
           final fini = v.isInitialized && v.position >= v.duration - const Duration(milliseconds: 300);
           return Stack(fit: StackFit.expand, children: [
-            GestureDetector(key: const Key('video-lecteur'), onTap: () => basculerVideo(video), child: ColoredBox(color: Colors.black, child: Center(child: AspectRatio(aspectRatio: 16 / 9, child: VideoPlayer(video))))),
+            GestureDetector(key: const Key('video-lecteur'), onTap: () => basculerVideo(video), child: ColoredBox(color: Colors.black, child: Center(child: AspectRatio(aspectRatio: format, child: VideoPlayer(video))))),
             if (!v.isPlaying) IgnorePointer(child: ColoredBox(color: Colors.black26, child: Center(child: _BoutonRond(icone: fini ? Icons.replay_rounded : Icons.play_arrow_rounded, couleur: couleur)))),
             Positioned(left: 0, right: 0, bottom: 0, child: VideoProgressIndicator(video, allowScrubbing: true, padding: const EdgeInsets.only(top: 14), colors: const VideoProgressColors(playedColor: Couleurs.or, bufferedColor: Colors.white24, backgroundColor: Colors.white38))),
             Positioned(
@@ -203,12 +207,13 @@ class _BoutonRond extends StatelessWidget {
       );
 }
 
-/// La même vidéo, téléphone couché, sans interrompre la lecture.
+/// La même vidéo en grand (téléphone couché, ou debout pour une vidéo debout), sans interrompre la lecture.
 class _PleinEcran extends StatefulWidget {
-  const _PleinEcran({required this.video, required this.titre, required this.couleur});
+  const _PleinEcran({required this.video, required this.titre, required this.couleur, required this.format});
   final VideoPlayerController video;
   final String titre;
   final Color couleur;
+  final double format;
   @override
   State<_PleinEcran> createState() => _PleinEcranState();
 }
@@ -217,7 +222,8 @@ class _PleinEcranState extends State<_PleinEcran> {
   @override
   void initState() {
     super.initState();
-    SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
+    // une vidéo debout se regarde téléphone debout
+    SystemChrome.setPreferredOrientations(widget.format < 1 ? [DeviceOrientation.portraitUp] : [DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
   }
 
@@ -231,7 +237,7 @@ class _PleinEcranState extends State<_PleinEcran> {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: Colors.black,
-        body: LecteurVideo(video: widget.video, couleur: widget.couleur, dejaGrand: true, grand: () => Navigator.of(context).pop()),
+        body: LecteurVideo(video: widget.video, couleur: widget.couleur, dejaGrand: true, format: widget.format, grand: () => Navigator.of(context).pop()),
       );
 }
 
