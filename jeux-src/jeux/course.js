@@ -1,10 +1,13 @@
 // Jeu 1 — La course aux étoiles : ramasse les étoiles, évite les champignons.
+import { courseStudio } from '../decor-studio.js';
 export default {
   id: 'course',
   async creer(api) {
-    const { scene, renard, hud, COULOIRS } = api;
+    const { THREE, scene, renard, hud, COULOIRS } = api;
     await api.chargerObjets(['etoile', 'champignon'], 0.9);
-    api.foret(true);
+    const decor = courseStudio(api);
+    const bouclier = new THREE.Mesh(new THREE.SphereGeometry(.97,18,12),new THREE.MeshBasicMaterial({color:'#b8e3ff',transparent:true,opacity:.17,depthWrite:false}));
+    bouclier.visible=false;scene.add(bouclier);
     renard.groupe.rotation.y = Math.PI;
     api.cadrer({ debout: [[0, 5.6, 8.4], [0, 0.2, -4]], couche: [[0, 3.4, 6.2], [0, 1.1, -5]] });
     api.jouer('Running');
@@ -24,7 +27,7 @@ export default {
       temps += dt;
       const dz = (7 + Math.min(temps, DUREE) * 0.09) * dt;
       dist += dz;
-      api.defiler(dz);
+      decor.defiler(dz);
       invincible -= dt;
       if (dist > prochain) {
         prochain = dist + 5.5;
@@ -41,7 +44,9 @@ export default {
       const cible = COULOIRS[couloir];
       renard.groupe.position.x += (cible - renard.groupe.position.x) * Math.min(1, dt * 12);
       renard.groupe.rotation.z = (cible - renard.groupe.position.x) * -0.18;
-      renard.groupe.visible = invincible <= 0 || Math.floor(invincible * 12) % 2 === 0;
+      renard.groupe.visible = true; // pas de scintillement rapide lors d'une collision
+      bouclier.visible=invincible>0;bouclier.position.copy(renard.groupe.position);bouclier.position.y+=.84;
+      if(location.search.includes('vite'))window.__course={couloir,vies,score,bouclier:bouclier.visible};
       for (let i = choses.length - 1; i >= 0; i--) {
         const ch = choses[i];
         ch.o.position.z += dz;
@@ -59,6 +64,7 @@ export default {
           hud.bandeau('Aïe ! Un champignon !', '#C0392B');
           api.etinceler(ch.o.position, '#C0392B');
           if (vies <= 0) {
+            bouclier.visible=false;
             api.jouer('Confused_Scratch');
             return api.terminer(etoiles(), `Tu as ramassé ${score} étoiles !`);
           }
@@ -67,6 +73,7 @@ export default {
       }
       hud.temps(1 - temps / DUREE);
       if (temps >= DUREE) {
+        bouclier.visible=false;
         api.jouer('Victory_Cheer');
         renard.groupe.rotation.y = 0;
         api.terminer(etoiles(), `Tu as ramassé ${score} étoiles !`);

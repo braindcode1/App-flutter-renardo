@@ -49,15 +49,16 @@ const srv = http.createServer((q, r) => {
   fs.createReadStream(f).pipe(r);
 }).listen(0, async () => {
   const base = `http://127.0.0.1:${srv.address().port}`;
-  const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const nav = await chromium.launch({ ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}), args: ['--no-sandbox', '--no-zygote', '--in-process-gpu', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await nav.newPage({ viewport: { width: Number(process.env.LARGEUR || 412), height: Number(process.env.HAUTEUR || 870) }, deviceScaleFactor: Number(process.env.ECHELLE || 1) });
-  const erreurs = [], dehors = [];
+  const erreurs = [], dehors = [], capturesEchouees=[];
   page.on('pageerror', (e) => erreurs.push(String(e.stack || e).slice(0, 700)));
   page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
   page.on('request', (q) => { if (!q.url().startsWith(base) && !q.url().startsWith('blob:') && !q.url().startsWith('data:')) dehors.push(q.url()); });
   // contrôle des boutons du bas : un texte coupé est signalé (412 × 870)
   await page.addInitScript(() => {
     window.__debordements = [];
+    if(location.search.includes('pas-test')){Object.defineProperty(document,'hidden',{get:()=>false});Object.defineProperty(document,'visibilityState',{get:()=> 'visible'});}
     const voir = () => requestAnimationFrame(() => requestAnimationFrame(() => {
       for (const b of document.querySelectorAll('#bas button')) {
         const r = b.getBoundingClientRect();
@@ -69,27 +70,32 @@ const srv = http.createServer((q, r) => {
     }));
     addEventListener('DOMContentLoaded', () => { const bas = document.querySelector('#bas'); if (bas) new MutationObserver(voir).observe(bas, { childList: true }); });
   });
-  await page.goto(scene ? `${base}${process.env.ADRESSE || pageApp.adresse}` : `${base}/?jeu=${id}&vite`);
+  await page.goto(scene ? `${base}${process.env.ADRESSE || pageApp.adresse}` : `${base}/?jeu=${id}&vite${process.env.PAS_TEST?'&pas-test':''}`);
   const messages = () => page.evaluate(() => (window.__messages || []).map((m) => JSON.parse(m)));
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }).catch(() => erreurs.push('le jeu ne démarre pas'));
   await page.waitForTimeout(1500);
+  if (process.env.DEBUG_JEU) console.error({demarrage: await messages(), erreurs});
   fs.mkdirSync(path.join(__dirname, 'captures-test'), { recursive: true });
-  await page.screenshot({ path: path.join(__dirname, 'captures-test', `${id}.png`) });
+  if(process.env.CAPTURE_INIT!=='0'){
+    if(process.env.PAS_TEST)await page.evaluate(()=>window.dormir?.(true));
+    await page.screenshot({ path: path.join(__dirname,'captures-test',`${id}.png`),timeout:30000 }).catch(e=>capturesEchouees.push('initiale: '+e.message));
+    if(process.env.PAS_TEST)await page.evaluate(()=>window.dormir?.(false));
+  }
   const scenario = process.env.SCENARIO ? path.resolve(process.env.SCENARIO) : scene ? path.join(__dirname, pageApp.scenario) : path.join(__dirname, 'jeux', `${id}.test.js`);
   let fin = null;
-  if (fs.existsSync(scenario)) {
+  if (fs.existsSync(scenario)&&!process.env.SMOKE_ONLY) {
     try { await require(scenario)(page); } catch (e) { erreurs.push(`scénario : ${e}`); }
-    await page.screenshot({ path: path.join(__dirname, 'captures-test', `${id}-partie.png`) });
     if (!scene) {
       await page.waitForFunction(() => (window.__messages || []).some((m) => m.includes('"type":"fin"')), null, { timeout: 120000 }).catch(() => erreurs.push('pas de message « fin »'));
       fin = (await messages()).find((m) => m.type === 'fin') || null;
     }
+    if(process.env.CAPTURE_FIN!=='0'){await page.evaluate(()=>window.dormir?.(true)).catch(()=>{});await page.screenshot({path:path.join(__dirname,'captures-test',`${id}-partie.png`),timeout:30000}).catch(e=>capturesEchouees.push('partie: '+e.message));}
   }
   const ms = await messages();
   const debordements = scene ? [] : await page.evaluate(() => window.__debordements || []);
   for (const t of debordements) erreurs.push(`bouton coupé : ${t}`);
   for (const m of ms) if (m.type === 'erreur') erreurs.push(m.message);
-  console.log(JSON.stringify({ jeu: id, pret: ms.some((m) => m.type === 'pret'), fin, phrasesLues: ms.filter((m) => m.type === 'dire').length, animations: ms.filter((m) => m.type === 'animation').map((m) => m.nom), erreurs, requetesExternes: dehors }, null, 1));
+  console.log(JSON.stringify({ jeu: id, pret: ms.some((m) => m.type === 'pret'), fin, phrasesLues: ms.filter((m) => m.type === 'dire').length, animations: ms.filter((m) => m.type === 'animation').map((m) => m.nom), erreurs, capturesEchouees, requetesExternes: dehors }, null, 1));
   await nav.close(); srv.close();
   process.exit(erreurs.length || dehors.length ? 1 : 0);
 });
