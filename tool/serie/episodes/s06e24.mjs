@@ -35,7 +35,7 @@ export default {
     { // 6. Un peu moins pointue
       ...mer, persos: { tob: tob('54', false), tempete: tempete([P - .16, -.2, 1.01], { humeur: 'content' }), noe: eleve('noe', [-1.45, .35], joie), lina: eleve('lina', [1.5, .1], joie), crabe: crabe([-.75, .55]) },
       script: [
-        { plan: [[-1.35, .1, 2.35], [1.35, .1, 2.35]], type: 'large', zoom: 1.12 }, { regarde: ['noe', 'lina', 'crabe'], vers: 'tempete' }, { regarde: 'tempete', vers: 0 }, { dit: 't3', a: false, pause: .1 }, { humeur: 'tempete', est: 'joie' }, { va: 'tempete', a: [P + 1.25, -.1, .05], d: 1.1 }, { regarde: 'tempete', vers: 0 }, { son: local('eau'), v: .4 }, { attend: 1.1 }, { geste: 'noe', nom: 'Hourra' }, { geste: 'lina', nom: 'Hourra' }, { regarde: 'tempete', vers: 0 }, { attend: 1 }, { fx: 'halo', sur: 'tempete', d: 2.5 }, { dit: 's1', a: false, echo: true, pause: .5 }, { titre: 'À dimanche !', petit: 'Épisode 25 : la virgule qui voyage', d: 3.2 }, { attend: 3.2 },
+        { plan: [[-1.35, .1, 2.35], [1.35, .1, 2.35]], type: 'large', zoom: 1.12 }, { regarde: ['noe', 'lina', 'crabe'], vers: 'tempete' }, { regarde: 'tempete', vers: 0 }, { dit: 't3', a: false, pause: .1 }, { humeur: 'tempete', est: 'joie' }, { va: 'tempete', a: [P + 1.25, -.1, .05], d: 1.1 }, { regarde: 'tempete', vers: 0 }, { son: local('eau'), v: .4 }, { attend: 1.1 }, { geste: 'noe', nom: 'Hourra' }, { geste: 'lina', nom: 'Hourra' }, { regarde: 'tempete', vers: 0 }, { attend: 1 }, { fx: 'halo', sur: 'tempete', d: 2.5 }, { dit: 's1', a: false, echo: true, pause: .5 }, { titre: 'À dimanche !', petit: 'Épisode 25 : la virgule voyageuse', d: 3.2 }, { attend: 3.2 },
       ] },
   ],
 }
