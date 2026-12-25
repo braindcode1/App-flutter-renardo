@@ -1,0 +1,48 @@
+{
+ "titre": "La machine qui disait bonjour",
+ "lecon": 1,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une machine dit bonjour à tout le monde. Même aux portes.",
+  "n1": "Au fond de la forge, il y a une machine très polie. Elle s'appelle Écho.",
+  "n2": "Elle dit bonjour à tout le monde. Le marteau n'a jamais répondu.",
+  "n3": "Noé n'avait qu'un seul sandwich. C'était donc un immense cadeau.",
+  "n4": { "texte": "C'est un programme qui a appris avec énormément d'exemples !", "voix": "cours-01", "phrases": [2] },
+  "n5": { "texte": "Mais elle ne pense pas comme toi, et elle n'a pas de sentiments.", "voix": "cours-01", "phrases": [4] },
+  "n6": "Noé de face. Noé de profil. Noé avec un seau. Cent fois.",
+  "n7": "Cette porte était fermée depuis cent ans. Personne n'avait pensé à lui dire bonjour."
+ },
+ "Écho": {
+  "e1": "Bonjour, seau. Bonjour, marteau. Bonjour, seau.",
+  "e2": "Bonjour, marteau.",
+  "e3": { "texte": "Merci !", "voix": "avatar-robot-merci" },
+  "e4": "Bonjour, sandwich.",
+  "e5": "Je ne mange pas. Je ne dors pas. Je dis bonjour.",
+  "e6": { "texte": "Je ne sais pas !", "voix": "avatar-robot-sais-pas" },
+  "e7": "Bonjour… Noé.",
+  "e9": "Bonjour, porte.",
+  "e8": "Bonjour, Noé. Bonjour, Noé. Bonjour, Noé…"
+ },
+ "Noé": {
+  "o1": "Elle est vivante ! Elle m'a parlé !",
+  "o2": "Marteau ? Moi ?",
+  "o3": "Tiens. C'est mon sandwich. Enfin… c'était.",
+  "o4": { "texte": "Je suis triste…", "voix": "avatar-garcon-triste" },
+  "o5": "Elle a dit mon nom !",
+  "o6": "Elle ne m'aime pas. Mais moi, je l'aime bien. Ça suffit pour deux.",
+  "o7": { "texte": "Bon appétit !", "voix": "avatar-garcon-bon-appetit" }
+ },
+ "Lina": {
+  "l1": { "texte": "J'ai une question !", "voix": "avatar-fille-question" },
+  "l2": "Écho, est-ce que tu es vivante ?",
+  "l3": { "texte": "J'ai une idée !", "voix": "avatar-fille-idee" },
+  "l4": "On va lui montrer des Noé !",
+  "l5": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" }
+ },
+ "Pixel": {
+  "p1": "Elle ne boude pas. C'est une intelligence artificielle : un programme, fabriqué par des humains.",
+  "p2": "Elle a écouté des milliers de bonjours. Mais des Noé, elle n'en a jamais vu."
+ },
+ "Solène": {
+  "s1": "Bonjour, Écho. Moi aussi, j'ai une porte."
+ }
+}

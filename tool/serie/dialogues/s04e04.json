@@ -1,0 +1,61 @@
+{
+ "titre": "La question en trois morceaux",
+ "lecon": 7,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une question perd ses dents. Et un dromadaire arrive.",
+  "n1": "À la bibliothèque, un petit manchot cherche des amis. Il a regardé sous tous les livres.",
+  "n2": {
+   "texte": "Une question floue donne une réponse floue.",
+   "voix": "cours-07",
+   "phrases": [
+    1
+   ]
+  },
+  "n3": "Écho répond toujours. Encore faut-il qu'elle sache à quelle question.",
+  "n4": {
+   "texte": "Dis quoi, combien et pour qui.",
+   "voix": "cours-07",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Une bonne question, c'est comme une clé. Il ne doit pas lui manquer une dent.",
+  "n6": "Ce soir-là, il a neigé dans la bibliothèque. Personne n'a eu froid."
+ },
+ "Flocon": {
+  "f1": "Chez moi, tout est blanc. Ici, je n'ai personne avec qui glisser.",
+  "f2": "Il est gentil. Mais il a trop chaud, et moi, j'ai peur du sable.",
+  "f3": "Vous aussi, vous avez les pieds froids ?"
+ },
+ "Noé": {
+  "o1": "Écho, donne-moi un truc !",
+  "o2": "Bon. Des animaux !",
+  "o3": "Trois animaux qui vivent dans la neige… pour un petit manchot tout seul !",
+  "o4": {
+   "texte": "S'il te plaît !",
+   "voix": "avatar-garcon-svp"
+  }
+ },
+ "Écho": {
+  "e1": "Voici un truc.",
+  "e2": "Voici des animaux. Il m'en reste douze mille.",
+  "e3": "Un harfang, un renne, une hermine. Avec plaisir."
+ },
+ "Dromadaire": {
+  "d1": "Bonsoir. On m'a parlé d'une plage."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-fille-pas-compris"
+  },
+  "l2": "Ta question est trop floue. Quoi ? Combien ? Et pour qui ?",
+  "l3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  }
+ },
+ "Solène": {
+  "s1": "Ma question à moi est prête. Quoi ? Une fenêtre ouverte. Pour qui ? Pour nous tous."
+ }
+}
