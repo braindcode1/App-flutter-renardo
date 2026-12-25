@@ -1,0 +1,87 @@
+{
+ "titre": "De zéro à cent",
+ "lecon": 228,
+ "Narrateur": {
+  "n1": "Au pied du barrage, il y avait une vanne. Elle ne s'ouvrait qu'à la vapeur. C'était dans son contrat.",
+  "n2": "En bas, la vallée avait soif. Personne ne lui avait montré le contrat.",
+  "n3": {
+   "texte": "L'eau gèle à zéro degré et elle bout à cent degrés.",
+   "voix": "cours-228",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Elle peut être solide, liquide ou gazeuse.",
+   "voix": "cours-228",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "La vallée but. Et Perle, là-haut, essaya un nouveau métier : petit nuage.",
+  "annonce": "Dimanche prochain, une goutte prend un bain de zéro à cent degrés, pour une vanne très capricieuse !"
+ },
+ "Vanne": {
+  "v1": "Pas de vapeur, pas d'ouverture. Je ne discute pas.",
+  "v2": "Tiède ? Je suis une vanne, pas une tisane.",
+  "v3": "Oh… de la vraie vapeur ! Ça chatouille !"
+ },
+ "Thermomètre": {
+  "t1": "Zéro degré. De la glace. Bonjour, mademoiselle.",
+  "t2": "Cinquante. Encore un petit effort.",
+  "t3": "Quatre-vingt-dix-huit… Quatre-vingt-dix-neuf… Cent !"
+ },
+ "Perle": {
+  "p1": "À zéro, je dors. Réveillez-moi doucement.",
+  "p2": "Cinquante… C'est un très bon bain. On s'arrête là ?",
+  "p3": "Ça bulle ! Ça bulle ! Je m'envole !"
+ },
+ "Riko": {
+  "r1": "L'eau chaude, c'est l'affaire des grands. Vous, reculez de trois pas.",
+  "r2": "Au niveau de la mer, elle bout à cent degrés. En montagne, un peu avant."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-fille-compter"
+  },
+  "l3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l4": {
+   "texte": "Au revoir !",
+   "voix": "avatar-fille-au-revoir"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "S'il te plaît !",
+   "voix": "avatar-garcon-svp"
+  },
+  "o2": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  },
+  "o3": {
+   "texte": "Regarde !",
+   "voix": "avatar-garcon-regarde"
+  },
+  "o4": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  },
+  "o5": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o6": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  }
+ }
+}

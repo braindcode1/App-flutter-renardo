@@ -46,6 +46,7 @@ export const COMEDIENS = {
   Berthe: { surnom: 'Elle a tout vu, enfin presque', id: 'berthe', fait: p => objet('poisson_s05e08', p, { h: .88, noeud: true, borne: 50, tetu: false }), decor: ['riviere', .56], saute: .1 },
   Boue: { surnom: 'Jamais pressée', id: 'boue', fait: p => objet('bocal_s05e09', p, { h: 1.05, pose: true, bague: true, tetu: true }), decor: ['riviere', .56], saute: .04 },
   'Thermomètre': { surnom: 'Il n\'a jamais menti d\'un degré', id: 'thermo', fait: p => objet('thermometre_s05e11', p, { h: 1, humeur: 'joie', borne: 40, tetu: false }), decor: ['marche', .6], saute: .1 },
+  Vanne: { surnom: 'Elle a un contrat', id: 'vanne', fait: p => objet('vanne_s05e12', p, { h: .8, humeur: 'joie', borne: 30, tetu: false }), decor: ['riviere', .56] },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
