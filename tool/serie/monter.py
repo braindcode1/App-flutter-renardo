@@ -11,7 +11,7 @@ if not SEUL: bout(0, 0, dur(e[1]), 'o'); bout(1, 0, dur(e[3]), 'f'); bout(2, 0, 
 if suite:
     titre = json.load(open(I + '/realises.json'))[suite]['titre']; c = f'{D}/carton-{suite}.png'
     sp.run(['convert', '-size', '1080x560', 'xc:none', '-gravity', 'north', '-font', T + 'Baloo2-800.ttf', '-pointsize', '50', '-stroke', '#1f2340', '-strokewidth', '14', '-fill', 'white', '-annotate', '+0+20', 'Dans le prochain épisode', '-stroke', 'none', '-annotate', '+0+20', 'Dans le prochain épisode', c], check=True)
-    for s in (['-stroke', '#1f2340', '-strokewidth', '18'], ['-stroke', 'none']): sp.run(['convert', c, '(', '-size', '940x400', '-background', 'none', '-fill', '#ffd95a', *s, '-font', T + 'Baloo2-800.ttf', '-pointsize', '96', '-gravity', 'north', 'caption:' + titre, ')', '-gravity', 'north', '-geometry', '+0+110', '-composite', c], check=True)
+    for s in (['-stroke', '#1f2340', '-strokewidth', '18'], ['-stroke', 'transparent', '-strokewidth', '18']): sp.run(['convert', c, '(', '-size', '940x400', '-background', 'none', '-fill', '#ffd95a', *s, '-font', T + 'Baloo2-800.ttf', '-pointsize', '96', '-gravity', 'north', 'caption:' + titre, ')', '-gravity', 'north', '-geometry', '+0+110', '-composite', c], check=True)
     e += [x for a, d in EXTRAITS[suite] for x in ('-ss', str(a), '-t', str(d), '-i', n(suite))]   # une entrée par extrait : dans le désordre, une seule entrée perdait le son du dernier
     e += ['-i', next(f for f in (f'{D}/annonce-{suite}.mp3', f'{D}/voix/{suite}/annonce.mp3') if os.path.exists(f)), '-loop', '1', '-t', '10', '-i', c, '-i', os.environ['CHANSON'] + '/teasing.mp3']
     for k, (a, d) in enumerate(EXTRAITS[suite]): bout(3 + k, 0, d, f't{k}', .12 if k < 2 else 1)
