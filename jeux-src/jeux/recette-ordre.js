@@ -108,6 +108,8 @@ export default {
     const nappe = new THREE.Mesh(new THREE.BoxGeometry(2.62, 0.02, 0.3), new THREE.MeshLambertMaterial({ color: '#C0392B' }));
     nappe.position.set(0.6, 0.91, 1.3);
     scene.add(nappe);
+    const dessous=[];
+    for(let i=0;i<6;i++)for(let j=0;j<2;j++){const a=new THREE.Mesh(new THREE.BoxGeometry(.16,.022,.12),new THREE.MeshLambertMaterial({color:(i+j)%2?'#fff8ec':'#d99e90'}));a.position.set(.1+i*.18,.925,1.23+j*.13);scene.add(a);dessous.push(a);}
 
     let decor = null;
     const poserDecor = (noms) => {
@@ -131,7 +133,7 @@ export default {
 
     // ---------- état
     let r = -1, rec = RECETTES[0], faites = [], ordre = [], offerts = [], exclus = new Set();
-    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, essai = 0;
+    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, essai = 0,indices=0,indiceEssai=-1;
 
     const LIGNE = (i) => 300 + i * 95;
     const ecrire = (t, x, y, taille, couleur, poids, max) => {
@@ -178,9 +180,9 @@ export default {
     const exposer = () => {
       const els = [...document.querySelectorAll('#bas button')];
       window.__recette = {
-        ouvert, fini, manche, essai,
+        ouvert, fini, manche, essai,indices,dessous:dessous.length,
         bons: offerts.map((e, i) => (possible(e) ? i : -1)).filter((i) => i >= 0),
-        points: els.map((b) => { const q = b.getBoundingClientRect(); return [Math.round(q.left + q.width / 2), Math.round(q.top + q.height / 2)]; }),
+        points: els.slice(0,offerts.length).map((b) => { const q = b.getBoundingClientRect(); return [Math.round(q.left + q.width / 2), Math.round(q.top + q.height / 2)]; }),
       };
     };
 
@@ -201,7 +203,7 @@ export default {
     const ouvrir = () => {
       if (fini) return;
       offerts = ordre.filter((e) => !exclus.has(e.id) && !faites.includes(e));
-      api.boutons(offerts.map((e) => ({ html: e.court, classe: `${COULEURS[rec.etapes.indexOf(e)]} texte`, action: () => choisir(e) })));
+      api.boutons([...offerts.map(e=>({html:`<span style="font-size:clamp(12px,4vw,20px);line-height:1.04;display:block;overflow-wrap:anywhere">${e.court}</span>`,classe:`${COULEURS[rec.etapes.indexOf(e)]} texte`,action:()=>choisir(e)})),{html:'<span style="font-size:12px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceEssai===essai)return;indiceEssai=essai;indices++;const faux=offerts.find(e=>!possible(e));const t=faux?faux.pourquoi:'Regarde les étapes déjà faites et les ingrédients.';hud.question(t);api.dire(t);exposer();}}]);
       hud.question(question());
       ouvert = true;
       essai++;

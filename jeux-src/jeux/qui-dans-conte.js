@@ -192,6 +192,8 @@ export default {
     }
     livre.position.set(0, 4.0, -4.6);
     scene.add(livre);
+    const marquePages=[];
+    for(const x of [-1.6,1.6]){const a=piece(new THREE.BoxGeometry(.20,.75,.035),M('#d9a64a'),x,3.8,-4.43);scene.add(a);marquePages.push(a);}
 
     // ---------- socles (même plan que les solides : deux rangées de deux)
     const PLACES = [
@@ -235,7 +237,7 @@ export default {
 
     // ---------- déroulé
     const tirage = api.melanger(objets).slice(0, MANCHES);
-    let etape = 'intro', ouvert = false, manche = -1, bon = -1, bonTitre = -1, juste = 0, cible = null, btns = [];
+    let etape = 'intro', ouvert = false, manche = -1, bon = -1, bonTitre = -1, juste = 0, cible = null, btns = [],repriseObjet=false,repriseTitre=false,reprises=0;
 
     const ecran = (x, y, z) => {
       const v = new THREE.Vector3(x, y, z).project(camera);
@@ -243,7 +245,7 @@ export default {
     };
     const exposer = () => {
       const e = {
-        etape, ouvert, manche, bon, bonTitre,
+        etape, ouvert, manche, bon, bonTitre,repriseObjet,repriseTitre,reprises,marquePages:marquePages.length,
         points: postes.map((p) => ecran(p.x, p.y0 + (p.objet ? p.objet.h / 2 : 0.6), p.z)),
       };
       window.__quiDansConte = e;
@@ -268,7 +270,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;repriseObjet=false;repriseTitre=false;
       if (manche >= MANCHES) return finir();
       etape = 'objet';
       api.boutons([]);
@@ -299,7 +301,7 @@ export default {
       hud.question(phrase);
       api.dire(phrase);
       api.jouer('Talk_with_Left_Hand_Raised', { boucle: false, puis: 'Idle_11' });
-      btns = api.boutons(CONTES.map((c, i) => ({ html: c.bouton, classe: `${c.classe} texte`, action: () => choisirTitre(i) })));
+      btns = api.boutons(CONTES.map((c, i) => ({ html: `<span style="font-size:clamp(12px,4vw,20px);line-height:1.04;display:block;overflow-wrap:anywhere">${c.bouton}</span>`, classe: `${c.classe} texte`, action: () => choisirTitre(i) })));
       api.apres(0.5, () => { ouvert = true; exposer(); });
       exposer();
     };
@@ -311,7 +313,7 @@ export default {
       const p = postes[bon];
       sauter(p);
       if (i === bon) {
-        hud.score(++juste);
+        if(!repriseObjet)hud.score(++juste);else reprises++;
         api.etinceler(new THREE.Vector3(p.x, p.y0 + p.objet.h / 2 + 0.3, p.z + 0.6));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`Oui ! C'est ${cible.nom}.`);
@@ -327,7 +329,7 @@ export default {
         hud.question(explication);
         api.dire(`Pas tout à fait. ${explication}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(4.5, demanderTitre);
+        if(!repriseObjet){repriseObjet=true;api.apres(4,()=>{hud.question('Réessaie : '+cible.indice);api.dire(cible.indice);ouvert=true;exposer();});}else api.apres(4.5,demanderTitre);
       }
     }
 
@@ -340,7 +342,7 @@ export default {
       if (btns[bonTitre]) btns[bonTitre].style.outline = '5px solid #F2B33D';
       const p = postes[bon];
       if (i === bonTitre) {
-        hud.score(++juste);
+        if(!repriseTitre)hud.score(++juste);else reprises++;
         if (p.objet) api.etinceler(new THREE.Vector3(p.x, p.y0 + p.objet.h / 2 + 0.3, p.z + 0.6));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`Oui : ${c.titre} ! ${c.fait}`);
@@ -352,7 +354,7 @@ export default {
         hud.question(`C'était ${c.titre}. ${c.fait}`);
         api.dire(`Pas tout à fait. On trouve ${cible.nom} dans ${c.titre}. ${c.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(5.5, nouvelle);
+        if(!repriseTitre){repriseTitre=true;api.apres(4,()=>{hud.question('Réessaie : quel est le titre du conte ?');api.dire('Quel est le titre du conte ?');ouvert=true;exposer();});}else api.apres(5.5,nouvelle);
       }
     }
 

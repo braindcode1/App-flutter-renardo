@@ -81,6 +81,8 @@ export default {
     const enseigne = plaque(['Gâteaux maison'], 2.4, 0.45, { fond: '#E8731A', couleur: '#FFF8EC' });
     enseigne.position.set(0, 3.92, 0.6);
     scene.add(enseigne);
+    const fanions=[];
+    for(let i=0;i<8;i++){const m=new THREE.Mesh(new THREE.ConeGeometry(.15,.24,3),mat(['#e8731a','#2e8b57','#2864b7','#f2b33d'][i%4]));m.rotation.z=Math.PI;m.position.set(-1.75+i*.5,3.38,.8);scene.add(m);fanions.push(m);}
     bloc(3.62, 2.02, 0.05, '#1F5B45', 0, 2.25, -0.42);
     const fondTableau = new THREE.Mesh(new THREE.PlaneGeometry(3.5, 1.9), new THREE.MeshBasicMaterial({ color: '#FFF8EC' }));
     fondTableau.position.set(0, 2.25, -0.39);
@@ -346,10 +348,10 @@ export default {
     });
 
     // ---------- déroulé
-    let manche = -1, juste = 0, ouvert = false, fini = false, cx = [];
+    let manche = -1, juste = 0, ouvert = false, fini = false, cx = [],reprise=false,reprises=0;
     const exposer = () => {
       const m = plan[manche];
-      window.__kermesse = { ouvert, fini, manche, bon: ouvert && m ? m.bon : -1, n: m ? m.choix.length : 0 };
+      window.__kermesse = { ouvert, fini, manche, bon: ouvert && m ? m.bon : -1, n: m ? m.choix.length : 0,reprise,reprises,fanions:fanions.length };
     };
     const COULEURS = ['texte', 'vert texte', 'bleu texte', 'violet texte'];
 
@@ -369,7 +371,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= MANCHES) return finir();
       const m = plan[manche];
       if (m.groupes) cx = montrer(m.groupes.map((g) => ({ ...g, pop: true })));
@@ -383,7 +385,7 @@ export default {
       hud.question(nb(m.q));
       api.dire(aDire(m.q));
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.boutons(m.choix.map((c, i) => ({ html: c.t, classe: COULEURS[i], action: () => choisir(i) })));
+      api.boutons(m.choix.map((c, i) => ({ html: `<span style="font-size:clamp(15px,4.7vw,23px);line-height:1.04;display:block;overflow-wrap:anywhere">${c.t}</span>`, classe: COULEURS[i], action: () => choisir(i) })));
       api.apres(0.5, () => { ouvert = true; exposer(); });
     };
 
@@ -398,7 +400,7 @@ export default {
       const ici = new THREE.Vector3(cx[cx.length - 1], 2.5, 0);
       const client = m.client !== undefined ? amis[m.client] : null;
       if (i === m.bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(ici);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(nb(m.bien));
@@ -412,7 +414,7 @@ export default {
         hud.question(nb(texte));
         api.dire(aDire(`Pas tout à fait. ${texte}`));
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(7, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{hud.question(nb('Réessaie : '+m.q));api.dire(aDire('Réessaie : '+m.q));ouvert=true;exposer();});}else api.apres(7,nouvelle);
       }
     };
 
