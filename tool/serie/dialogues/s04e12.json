@@ -1,0 +1,49 @@
+{
+ "titre": "Écho et le chagrin",
+ "lecon": 28,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… quelqu'un pleure derrière un arbre. Écho a sept solutions.",
+  "n1": "Ce soir, quelqu'un pleure derrière un arbre. L'arbre fait semblant de ne rien entendre.",
+  "n2": {
+   "texte": "L'IA répond vite, mais elle ne peut pas te faire un câlin ni rire avec toi pour de vrai !",
+   "voix": "cours-28",
+   "phrases": [
+    1
+   ]
+  },
+  "n3": "Lina est restée tout près. Elle n'a rien dit pendant quatre minutes. C'était la bonne réponse.",
+  "n4": {
+   "texte": "Si tu es triste ou inquiet, parle à une vraie personne.",
+   "voix": "cours-28",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Écho n'a pas de bras. Alors, elle a baissé la lumière. Et elle s'est tue."
+ },
+ "Écho": {
+  "e1": "Bonjour, chagrin.",
+  "e2": "Solution une : boire de l'eau. Solution deux : un mouchoir. Solution trois : danser.",
+  "e3": "Solution sept : recommencer à la solution une."
+ },
+ "Piquou": {
+  "p1": "Mon meilleur ami a déménagé. De l'autre côté du lac.",
+  "p2": "Merci, madame. Mais ça ne marche pas.",
+  "p3": "Un hérisson, personne ne le serre dans ses bras. Ça pique.",
+  "p4": "Tu crois qu'il pense à moi ?"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  },
+  "l2": "Aïe. Ce n'est rien. Reste.",
+  "l3": "Demain, on lui écrit une lettre. Ce soir, on est là."
+ },
+ "Noé": {
+  "o1": "J'ai apporté un gâteau. Ce n'est pas une solution. C'est un gâteau."
+ },
+ "Solène": {
+  "s1": "Je connais ce chagrin-là. Il est plus léger à deux."
+ }
+}

@@ -14,4 +14,9 @@ Films réglés avec des voix d'attente. Aucun crédit dépensé. Une fois le bud
 | s04e08 | L'histoire à deux voix | oui | 804 |
 | s04e09 | La photo du poisson volant | oui | 768 |
 | s04e10 | Le portrait emprunté | oui | 692 |
-| **Total** | 10 épisodes | | **8 851** |
+| s04e11 | L'écran sans fond | oui | 654 |
+| s04e12 | Écho et le chagrin | oui | 849 |
+| s04e13 | Les trois gouttes | oui | 775 |
+| s04e14 | Le violet qui n'existait pas | oui | 592 |
+| s04e15 | Le lac froid et la maison chaude | oui | 677 |
+| **Total** | 15 épisodes | | **12 398** |

@@ -47,6 +47,12 @@ export const COMEDIENS = {
   Coffre: { surnom: 'Il ne dira rien', id: 'coffre', fait: p => objet('coffre_s04e06', p, { h: .75, joie: 0, humeur: 'ferme', borne: 40, tetu: false }), decor: ['terrier', .57], saute: .15 },
   'Petite Histoire': { surnom: 'Elle cherche sa fin', id: 'petite-histoire', fait: p => objet('histoire_s04e08', p, { h: .95, joie: 0, borne: 45, tetu: false }), decor: ['bibliotheque', .57], saute: .14 },
   Ondine: { surnom: 'La baleine qui a volé une seconde', id: 'ondine', fait: p => bete('baleineau', .85, p, { humeur: 'joie' }), geste: 'Saut_De_Joie', decor: ['mer', .6] },
+  'Écran': { surnom: 'Il avale les après-midi', id: 'ecran', fait: p => objet('ecran_s04e11', p, { h: 1.25, humeur: 'faim', borne: 40, tetu: false }), decor: ['terrier', .57], saute: .12 },
+  Piquou: { surnom: 'Le hérisson qu\'on serre quand même', id: 'piquou', fait: p => bete('herisson', .75, p, { humeur: 'joie' }), geste: 'Coucou_Timide', decor: ['foret-nuit', .63], ton: 'nuit' },
+  'Grogne-Braise': { surnom: 'Il ne se calme pas, il est très calme', id: 'grogne-braise', fait: p => objet('grogne_s04e13', p, { h: 1.15, humeur: 'fache', borne: 40, tetu: false }), decor: ['forge', .57], saute: .16 },
+  Prune: { surnom: 'Elle attendait sa couleur', id: 'prune', fait: p => objet('prune_s04e14', p, { h: .9, humeur: 'violette', joie: 0, borne: 45, tetu: false }), decor: ['potager', .6], saute: .14 },
+  Rouge: { surnom: 'Goutte très sûre d\'elle', id: 'rouge', fait: p => objet('goutte_s04e13', p, { couleur: '#e8302f', h: .7, joie: 0, borne: 45, tetu: false }), decor: ['potager', .6], geste: 'Hourra' },
+  Bleu: { surnom: 'Goutte qui danse très bien', id: 'bleu', fait: p => objet('goutte_s04e13', p, { couleur: '#2f6fe8', k: 2, h: .7, joie: 0, borne: 45, tetu: false }), decor: ['potager', .6], geste: 'Hourra' },
   Rocky: { surnom: 'Le gardien du pont', id: 'rocky', fait: p => prof('raton', p), geste: 'Fort', decor: ['ville', .57] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
