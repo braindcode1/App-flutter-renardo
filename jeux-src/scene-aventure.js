@@ -25,10 +25,12 @@ import { creerCinema } from './aventure-cinema.js';
 import { creerMenus } from './aventure-menus.js';
 import { creerMissions } from './aventure-missions.js';
 import { creerTuto } from './aventure-tuto.js';
+import { creerReglages } from './aventure-reglages.js';
+import { creerAmis } from './aventure-amis.js';
 import { creerGrand, planGrand } from './aventure-grand-scene.js';
 import { FAMILLE, habiller, membre } from './famille.js';
 import { reveiller, pauseMusique } from './aventure-musique.js';
-import { sons, debloquer, regler } from './circuit-sons.js';
+import { sons, debloquer, regler, dire, voix as enregistrement } from './circuit-sons.js';
 
 const $ = (s) => document.querySelector(s);
 const FRUITS = ['fraise', 'carotte', 'citrouille', 'melon', 'orange', 'banane', 'poireau', 'citron'];
@@ -40,7 +42,7 @@ const VITESSE = { pas: 1.6, trot: 3.8, course: 7.6, sprint: 1.15 };
 /** De 0 à 1, le même mouvement quel que soit le nombre d'images par seconde. */
 const doux = (vite, dt) => 1 - Math.exp(-vite * dt);
 
-let g3d;
+let g3d, reglages = null, amis = null;
 let renderer, scene, camera, soleil, ambiance, pilote, renard, ombre;
 let donnees = null, monde = null; // { id, plan, groupe, objets, passerelles, majs, mixers }
 let temps = 0, enPause = false, parle = false, coeurs = 3, transition = false;
@@ -469,8 +471,8 @@ async function aller(id, refaire = false) {
 /** Le conte du monde : tout seul la première fois, puis quand on veut depuis le menu. */
 async function raconter(id, encore = false) {
   if (id === 'grand') { if (!cinema || jeu.enCourse()) return; if (kart.actif) quitterKart(); return grand.intro(encore); }
-  if (!cinema || jeu.enCourse() || (!encore && donnees.contes.includes(id))) return;
-  if (kart.actif) quitterKart(); if (!donnees.contes.includes(id)) { donnees.contes.push(id); garder(); } renard.visible = false; await cinema.jouer(id); renard.visible = true; if (id === 'arbre' && !donnees.tuto) { await tuto.lancer(); } bandeau(monde.plan.nom, conseil());
+  if (!cinema || jeu.enCourse() || (!encore && donnees.contes.includes(id))) { if (cinema && !encore) void accueillir(id); return; }
+  if (kart.actif) quitterKart(); voixDite?.stop(); renard.visible = false; await cinema.jouer(id); renard.visible = true; if (!donnees.contes.includes(id)) { donnees.contes.push(id); garder(); } if (id === 'arbre' && !donnees.tuto) { await tuto.lancer(); } bandeau(monde.plan.nom, conseil());
 }
 /** Ce qu'il faut faire maintenant, en une phrase. */
 function conseil() {
@@ -518,11 +520,13 @@ const angleVers = (a, b, k) => { let d = (b - a) % (Math.PI * 2); if (d > Math.P
 
 /** Au volant : il tourne en douceur, ralentit dans l'herbe, fonce sur les plaques turbo. */
 function conduire(dt, force, mx, my) {
+  const volant = reglages?.volant(dt) ?? null, frein = volant !== null && my > 0.45; if (frein) force = 0; // téléphone penché : le rond ne sert plus qu'à avancer et à freiner
   kart.turbo = Math.max(0, kart.turbo - dt); kart.etoile = Math.max(0, kart.etoile - dt);
   const route = monde.plan.auChemin(joueur.x, joueur.z) < 2.6 || kart.turbo > 0 || kart.etoile > 0, max = kart.v * (monde.plan.vite || 1) * (kart.turbo > 0 ? 1.65 : kart.etoile > 0 ? 1.3 : 1) * (route ? 1 : 0.62), but = force < 0.12 ? 0 : (kart.etourdi > 0 ? 0.2 : 1) * max * Math.max(0.45, force);
-  joueur.vitesse += (but - joueur.vitesse) * Math.min(1, dt * (but > joueur.vitesse ? (kart.turbo > 0 ? 5 : 1.5) : 2.2));
-  let d = 0;
-  if (force >= 0.12) { d = Math.atan2(mx, my) + cam.lacet - joueur.cap; d = Math.atan2(Math.sin(d), Math.cos(d)); const tour = kart.t * (joueur.vitesse < 3 ? 1.7 : 1) * dt; joueur.cap += Math.max(-tour, Math.min(tour, d)); }
+  joueur.vitesse += (but - joueur.vitesse) * Math.min(1, dt * (but > joueur.vitesse ? (kart.turbo > 0 ? 5 : 1.5) : frein ? 5 : 2.2));
+  let d = 0; // le braquage est progressif : pousser un peu de côté tourne un peu
+  if (volant !== null) { d = -THREE.MathUtils.clamp(volant + mx * 0.9, -1, 1); joueur.cap += d * kart.t * 0.85 * Math.min(1, joueur.vitesse / 4) * dt; }
+  else if (force >= 0.12) { d = Math.atan2(mx, my) + cam.lacet - joueur.cap; d = Math.atan2(Math.sin(d), Math.cos(d)); joueur.cap += THREE.MathUtils.clamp(d / 0.4, -1, 1) * kart.t * (joueur.vitesse < 3 ? 1.7 : 1) * dt; }
   kart.penche += ((Math.max(-1, Math.min(1, d * 1.4)) * Math.min(1, joueur.vitesse / 8)) - kart.penche) * Math.min(1, dt * 6);
   sons.moteur(joueur.vitesse, { pousse: but > joueur.vitesse + 0.3, herbe: !route, derape: Math.abs(kart.penche) > 0.6 && joueur.vitesse > 6 });
   if (joueur.vitesse > 3 && (kart.roule += dt) > 0.09) { kart.roule = 0; const c = kart.etoile > 0 ? ['#ff6b6b', '#ffe35c', '#7fe08a', '#5cb8ff', '#b48cff'][Math.floor(temps * 12) % 5] : kart.turbo > 0 ? '#ffb02e' : D.STYLES[monde.plan.monde].chemin; if (route ? kart.turbo > 0 || kart.etoile > 0 || Math.abs(kart.penche) > 0.45 : true) eclabousser(joueur.x - Math.sin(joueur.cap) * 1.2, joueur.y + 0.25, joueur.z - Math.cos(joueur.cap) * 1.2, c, 5); }
@@ -531,17 +535,18 @@ async function prendreKart(id = donnees.kart || 'renardeau') {
   const k = K.KARTS.find((x) => x.id === id) || K.KARTS[0];
   if (kart.fichier !== k.fichier) {
     const m = (await modele(k.fichier, 2.7, true)) || (await modele(K.KARTS[0].fichier, 2.7, true)); if (!m) return;
-    if (kart.objet) scene.remove(kart.objet); Object.assign(kart, { objet: m.objet, anim: m.anim, fichier: k.fichier, h: new THREE.Box3().setFromObject(m.objet).getSize(new THREE.Vector3()).y }); scene.add(m.objet);
+    if (kart.objet) scene.remove(kart.objet); m.objet.visible = false; Object.assign(kart, { objet: m.objet, anim: m.anim, fichier: k.fichier, h: new THREE.Box3().setFromObject(m.objet).getSize(new THREE.Vector3()).y }); scene.add(m.objet);
   }
   Object.assign(kart, { actif: true, id: k.id, v: K.vitesseDe(k, donnees.moteurs[k.id] || 0), t: k.t, turbo: 0, etoile: 0 }); kart.objet.visible = true; joueur.geste = 0; joueur.vitesse = 0; kart.anim?.jouer('Repos'); sons.demarrage(); setTimeout(() => { if (kart.actif) sons.klaxon(); }, 900); $('#kart').classList.add('ici');
-  eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 26); for (const a of equipe) a.objet.visible = false; jeu.majBoutons();
+  eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 26); for (const a of equipe) a.objet.visible = false; jeu.majBoutons(); reglages.caler(); reglages.appliquer();
 }
-function quitterKart() { if (!kart.actif) return; kart.actif = false; kart.objet.visible = false; joueur.vitesse = 0; sons.moteur(0); $('#kart').classList.remove('ici'); eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 20); for (const a of equipe) { a.x = joueur.x; a.z = joueur.z; a.objet.visible = true; } jeu.majBoutons(); if (jeu.enCourse()) jeu.finirCourse(null); }
+function quitterKart() { if (!kart.actif) return; kart.actif = false; reglages.appliquer(); kart.objet.visible = false; joueur.vitesse = 0; sons.moteur(0); $('#kart').classList.remove('ici'); eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 20); for (const a of equipe) { a.x = joueur.x; a.z = joueur.z; a.objet.visible = true; } jeu.majBoutons(); if (jeu.enCourse()) jeu.finirCourse(null); }
 
 /** Assis dans le kart : les jambes pliées, les mains vers le volant (par-dessus l'animation, sans changer le modèle). */
-const OS = {};
-function asseoir() {
-  if (!OS.fait) { OS.fait = true; g3d.traverse((o) => { if (o.isBone) OS[o.name.replace(/^mixamorig/, '')] = o; }); }
+const squelettes = new WeakMap();
+function osDe(corps) { let OS = squelettes.get(corps); if (!OS) { squelettes.set(corps, OS = {}); corps.traverse((o) => { if (o.isBone) OS[o.name.replace(/^mixamorig/, '')] = o; }); } return OS; }
+function asseoir(corps = g3d) {
+  const OS = osDe(corps);
   const plier = (n, x, y = 0, z = 0) => OS[n]?.rotateX(x).rotateY(y).rotateZ(z);
   for (const [c, m] of [['Left', 1], ['Right', -1]]) { plier(`${c}UpLeg`, -1.35, 0, m * 0.12); plier(`${c}Leg`, 1.25); plier(`${c}Arm`, 0.75, 0, m * -0.35); plier(`${c}ForeArm`, 0.2, 0, m * 0.5); }
 }
@@ -682,8 +687,23 @@ function suivre(dt) {
     a.objet.position.set(a.x, Math.max(sol(a.x, a.z), monde.plan.mer) + (d > 0.6 ? Math.abs(Math.sin(temps * 10 + i)) * 0.22 : 0), a.z);
   });
 }
+/** Sa tête ne cache pas la route quand on regarde par ses yeux. */
+function voirTete(oui) { const t = osDe(g3d).Head; if (t) t.scale.setScalar(oui ? 1 : 0.001); }
+/** La vue du conducteur : la caméra est à la place de ses yeux ; on voit ses bras et le capot. */
+function conducteur(dt) {
+  if (!cam.libre) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(16, dt));
+  const a = joueur.cap, debout = innerHeight > innerWidth, champ = (debout ? 80 : 62) + Math.min(10, Math.max(0, joueur.vitesse - 6) * 0.6); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 5); camera.updateProjectionMatrix(); }
+  const y = kart.objet.position.y + YEUX.y; cam.haut = cam.haut === undefined || Math.abs(y - cam.haut) > 1.5 ? y : cam.haut + (y - cam.haut) * doux(18, dt); // les bosses sont adoucies
+  camera.position.set(joueur.x - Math.sin(a) * YEUX.z, cam.haut, joueur.z - Math.cos(a) * YEUX.z);
+  camera.lookAt(cam.but.set(camera.position.x - Math.sin(cam.lacet) * 6, cam.haut - 0.95 - (cam.hauteur - 0.36) * 4, camera.position.z - Math.cos(cam.lacet) * 6)); camera.rotateZ(kart.penche * 0.05);
+  cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); monde.ciel.position.set(camera.position.x, 0, camera.position.z); eclairer(joueur);
+}
+const YEUX = { y: 1.5, z: 0.12 };
 function filmer(dt) {
   cam.libre = Math.max(0, cam.libre - dt);
+  const yeux = kart.actif && reglages.valeurs.vue && !joueur.vehicule;
+  if (yeux !== !!cam.yeux) { cam.yeux = yeux; cam.haut = undefined; voirTete(!yeux); if (!yeux) { cam.lacet = joueur.cap - Math.PI; camera.position.set(joueur.x + Math.sin(cam.lacet) * 6, joueur.y + 3.4, joueur.z + Math.cos(cam.lacet) * 6); } }
+  if (yeux) return conducteur(dt);
   if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule && kart.actif) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(2.6, dt));
   else if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule) { const arriere = Math.abs(Math.sin((joueur.cap - Math.PI - cam.lacet) / 2)) > 0.93; if (!arriere) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(0.95, dt)); }
   if (joueur.vehicule) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 1.2));
@@ -733,11 +753,17 @@ const svg = (n) => `<svg viewBox="0 0 48 48" aria-hidden="true">${ICONES[n] || I
 const ecrire = (n, t) => { n.textContent = t; return n; };
 let finBandeau = 0;
 function bandeau(titre, sous) { ecrire($('#titre'), titre); ecrire($('#sous'), sous); $('#bandeau').classList.add('la'); finBandeau = temps + 4.2; }
+/** Demande à l'application si cette phrase est enregistrée (assets/voix/index.json) ; elle répond par `aventure.voix`. Sinon la phrase se lit. */
+let phraseDite = '', voixDite = null;
+function parler(phrase) { voixDite?.stop(); voixDite = null; phraseDite = phrase; if (phrase) envoyer('dit', { texte: phrase }); }
+/** En arrivant dans un monde déjà raconté, Riko présente un de ses villages, chaque fois un autre. */
+let tourAccueil = 0;
+async function accueillir(id) { const v = donnees.mondes[id]?.villages; if (!v?.length || jeu.enCourse()) return; const x = v[tourAccueil++ % v.length].id, b = (await enregistrement(`presente-${x}`)) || (await enregistrement(`salle-${x}`)); if (b && monde.id === id && !parle && !transition && !cinema.actif()) { voixDite?.stop(); voixDite = dire(b); } }
 /** Une question ou une phrase, avec un ou deux gros boutons ; renvoie le numéro du bouton. */
 function dialogue(qui, phrase, boutons, question = false) {
-  parle = true; majInterface(); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', question); const b = $('#choix'); b.replaceChildren();
+  parle = true; majInterface(); parler(phrase); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', question); const b = $('#choix'); b.replaceChildren();
   p.classList.add('la'); if (joueur.geste <= 0 && !question) pilote.jouer('Listening_Gesture', { boucle: true });
-  return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));
+  return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); parler(''); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));
 }
 /** La roue des éléments : on en choisit deux. */
 function melange(but) {
@@ -788,21 +814,24 @@ function ouvrirCarte() {
 }
 function fermerCarte() { if ($('#carte').classList.contains('la')) { $('#carte').classList.remove('la'); parle = false; majInterface(); } }
 
-const placerManche = () => { $('#manche').style.cssText = `left:0;top:0;bottom:auto;transform:translate3d(${manche.ox - 70}px,${manche.oy - 70}px,0)`; };
+const placerManche = () => { const c = manche.R + 14; $('#manche').style.cssText = `left:0;right:auto;top:0;bottom:auto;width:${c * 2}px;height:${c * 2}px;transform:translate3d(${manche.ox - c}px,${manche.oy - c}px,0)`; };
+/** Le rond grandit avec l'écran : une petite main et une tablette ont chacune le leur. */
+const taillerManche = () => { manche.R = THREE.MathUtils.clamp(Math.min(innerWidth, innerHeight) * 0.155, 52, 84); };
 /** Le doigt pousse le rond : au-delà du bord, le rond suit le doigt (changer de sens est immédiat, on ne perd jamais la commande). */
 function pousser(px, py) {
   let dx = px - manche.ox, dy = py - manche.oy, d = Math.hypot(dx, dy);
   if (d > manche.R) { const k = (d - manche.R) / d; manche.ox += dx * k; manche.oy += dy * k; dx -= dx * k; dy -= dy * k; d = manche.R; placerManche(); }
   const f = THREE.MathUtils.clamp((d / manche.R - manche.morte) / (manche.pleine - manche.morte), 0, 1); // rien au tout début, à fond un peu avant le bord
+  if (f >= 1 && !manche.plein) reglages.toc(); manche.plein = f >= 1; $('#manche').style.setProperty('--a', `${Math.atan2(dx, -dy)}rad`); $('#manche').classList.toggle('pousse', f > 0);
   manche.x = d ? dx / d * f : 0; manche.y = d ? dy / d * f : 0; $('#boule').style.transform = `translate3d(${dx}px,${dy}px,0)`; $('#manche').classList.toggle('fond', f >= 1);
 }
-function lacherManche() { Object.assign(manche, { id: null, x: 0, y: 0 }); $('#boule').style.transform = ''; const b = $('#manche'); b.style.cssText = ''; b.classList.remove('tenu', 'fond'); }
+function lacherManche() { Object.assign(manche, { id: null, x: 0, y: 0, plein: false }); $('#boule').style.transform = ''; const b = $('#manche'); b.style.cssText = ''; b.classList.remove('tenu', 'fond', 'pousse'); }
 
 function commandes() {
   const zone = $('#scene'), base = $('#manche'); let glisse = null;
   zone.addEventListener('pointerdown', (e) => {
     debloquer(); reveiller(); zone.setPointerCapture(e.pointerId);
-    if (e.clientX < innerWidth * 0.55 && e.clientY > innerHeight * 0.3 && manche.id === null) { Object.assign(manche, { id: e.pointerId, ox: e.clientX, oy: e.clientY, x: 0, y: 0 }); placerManche(); base.classList.add('tenu'); } else glisse = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    const cote = reglages.valeurs.gauche ? innerWidth - e.clientX : e.clientX; if (cote < innerWidth * 0.55 && e.clientY > innerHeight * 0.3 && manche.id === null) { reglages.toc(); taillerManche(); Object.assign(manche, { id: e.pointerId, ox: e.clientX, oy: e.clientY, x: 0, y: 0 }); base.classList.add('tenu'); placerManche(); } else glisse = { id: e.pointerId, x: e.clientX, y: e.clientY };
   });
   zone.addEventListener('pointermove', (e) => {
     if (e.pointerId === manche.id) pousser(e.clientX, e.clientY); else if (glisse?.id === e.pointerId) { cam.lacet -= (e.clientX - glisse.x) * 0.0075; cam.hauteur = THREE.MathUtils.clamp(cam.hauteur + (e.clientY - glisse.y) * 0.004, 0.12, 1.05); cam.libre = 3.5; glisse.x = e.clientX; glisse.y = e.clientY; }
@@ -814,6 +843,7 @@ function commandes() {
   $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule) return; if (kart.actif) quitterKart(); else void prendreKart(); };
   $('#sortir').onclick = fermerGarage; $('#menu').onclick = () => { debloquer(); reveiller(); menus.menu(); };
   for (const [n, f] of [['#sauter', () => { jeu.bouton(); }], ['#lancer', () => jeu.lancerBoule()]]) $(n).addEventListener('pointerdown', (e) => { e.preventDefault(); debloquer(); f(); });
+  $('#amis').onclick = () => { debloquer(); menus.amis(); };
   $('#plan').onclick = () => (monde.plan.grand ? grand.carte() : ouvrirCarte()); $('#fermer').onclick = fermerCarte;
   addEventListener('keydown', (e) => { if (e.key.startsWith('Arrow')) touches.add(e.key); else if (e.key === ' ') { if (!e.repeat) jeu.bouton(); } else if (e.key === 'Enter') $('#agir').onclick(); else if (e.key === 'x') jeu.lancerBoule(); }); addEventListener('keyup', (e) => { touches.delete(e.key); if (e.key === ' ') jeu.lacher(); }); for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => jeu.lacher());
 }
@@ -841,14 +871,14 @@ function alleger(dt) {
 }
 
 function image(dt) {
-  if (!monde?.ciel || enPause || prepare) return;
+  if (!monde?.ciel || enPause || prepare || (reglages.ouvert() && !cinema.actif())) return;
   // une image lente est découpée en petits pas : il avance toujours à la même vitesse, sans traverser un mur
   const n = Math.max(1, Math.ceil(dt / 0.034)), p = dt / n; for (let i = 0; i < n; i++) { temps += p; bouger(p); suivre(p); jeu.maj(p, temps); }
-  M.vent.value = temps; majAnimations(dt); tuto.maj(dt, temps); missions.maj(dt, temps); compteur();
+  M.vent.value = temps; amis.maj(dt); majAnimations(dt); tuto.maj(dt, temps); missions.maj(dt, temps); compteur();
   renard.scale.setScalar(kart.actif ? assis : 1);
   if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap); o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * ASSISE.z, o.position.y + ASSISE.y, joueur.z - b * ASSISE.z); renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
   else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, doux(24, dt)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
-  pilote.maj(dt); if (kart.actif) asseoir(); for (const m of monde.mixers) if (!m.loin) m.update(dt); for (const f of monde.majs) f(temps, dt); majEtincelles(dt); if (cinema.actif()) camera.layers.disable(1); else camera.layers.enable(1); if (cinema.actif()) { renard.visible = cinema.eleve(); cinema.filmer(dt, camera, temps); monde.ciel.position.set(camera.position.x, 0, camera.position.z); } else filmer(dt); majBouton();
+  pilote.maj(dt); if (kart.actif) { asseoir(); if (cam.yeux) voirTete(false); } for (const m of monde.mixers) if (!m.loin) m.update(dt); for (const f of monde.majs) f(temps, dt); majEtincelles(dt); if (cinema.actif()) camera.layers.disable(1); else camera.layers.enable(1); if (cinema.actif()) { renard.visible = cinema.eleve(); cinema.filmer(dt, camera, temps); monde.ciel.position.set(camera.position.x, 0, camera.position.z); } else filmer(dt); majBouton();
   if (++monde.suivis % 8 === 0 && (fondPlan || monde.plan.grand)) majPlan();
   // les personnages et les objets animés lointains se reposent
   if (monde.suivis % 20 === 0) { const f = cinema.foyer() || joueur; for (const l of monde.lointains) { const v = Math.hypot((l.x ?? l.o.position.x) - f.x, (l.z ?? l.o.position.z) - f.z) < l.d; l.o.visible = v; if (l.m) l.m.loin = !v; } }
@@ -864,15 +894,19 @@ window.aventure = {
   async maj(d) {
     const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, devoirs: 0, missions: [], tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
     if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto', 'devoirs', 'missions']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
-    const recu = rangerCadeaux(); missions?.choisir();
-    if (!demarre) { demarre = true; const { ouverture } = d; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); prete = true; if (ouverture) await cinema.jouer(OUVERTURE); sons.ambiance(monde.id); if (donnees.contes.includes(monde.id)) bandeau(recu ? 'Bravo pour tes devoirs !' : monde.plan.nom, recu || conseil()); else await raconter(monde.id); return; }
+    if (!avant) reglages.lire(d.reglages); const recu = rangerCadeaux(); missions?.choisir();
+    if (!demarre) { demarre = true; const { ouverture } = d; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); prete = true; if (ouverture) await cinema.jouer(OUVERTURE); sons.ambiance(monde.id); if (donnees.contes.includes(monde.id)) { bandeau(recu ? 'Bravo pour tes devoirs !' : monde.plan.nom, recu || conseil()); void accueillir(monde.id); } else await raconter(monde.id); return; }
     if (!prete) return; // le monde se construit encore : les données sont déjà à jour
     if (recu) { sons.fanfare(); bandeau('Bravo pour tes devoirs !', recu); }
     const id = monde.id, m = donnees.mondes[id], a = avant?.mondes[id]; if (id === 'grand') { grand.agrandir(); const f = Object.values(donnees.mondes).reduce((t, x) => t + x.faites, 0), g = Object.values(avant?.mondes || {}).reduce((t, x) => t + x.faites, 0); if (f !== g) grand.rafraichir(); if (f > g) { geste('Victory_Cheer'); sons.fanfare(); bandeau('Une pierre rallumée !', conseil()); } } donnees.monde = id;
     if (m && a && JSON.stringify([m.villages, donnees.papier]) !== JSON.stringify([a.villages, avant.papier])) { const ou = { x: joueur.x, z: joueur.z, cap: joueur.cap, lacet: cam.lacet }; await construire(id); if (auSec(ou.x, ou.z)) { Object.assign(joueur, { x: ou.x, z: ou.z, cap: ou.cap, y: sol(ou.x, ou.z) }); cam.lacet = ou.lacet; } if (m.faites > a.faites) { geste('Victory_Cheer'); sons.fanfare(); eclabousser(joueur.x, joueur.y + 2, joueur.z, '#ffd84a', 40); bandeau('Une pierre rallumée !', conseil()); } } else majHud();
   },
   son(actif) { regler(!!actif); reveiller(); },
-  pause(oui) { enPause = !!oui; if (manche.id !== null) lacherManche(); touches.clear(); pauseMusique(oui); if (oui) { sons.moteur(0); sons.ambiance(null); } else if (monde) sons.ambiance(monde.id); },
+  /** L'enregistrement de la phrase affichée (réponse au message `dit`). */
+  async voix(nom, texte) { const b = await enregistrement(nom); if (b && parle && texte === phraseDite) voixDite = dire(b); },
+  /** Ce que font les amis reliés (aventure-amis.js). */
+  amis(m) { amis?.recevoir(m); },
+  pause(oui) { enPause = !!oui; if (manche.id !== null) lacherManche(); touches.clear(); pauseMusique(oui); if (oui) { sons.moteur(0); sons.ambiance(null); voixDite?.stop(); } else if (monde) sons.ambiance(monde.id); },
   /** Pour les essais automatiques. */
   etat() { return { ...jeu?.etat(), monde: monde?.id, kart: kart.actif, vitesse: joueur.vitesse, pieces: donnees?.pieces, x: joueur.x, z: joueur.z, y: joueur.y, coeurs, parle, transition, proche: proche?.texte, objets: monde?.objets.map((o) => ({ type: o.type, x: o.x, z: o.z, texte: o.texte })), equipe: equipe.map((a) => a.id), passages: monde?.passerelles.filter((p) => p.y !== null).length, dessins: renderer.info.render.calls, triangles: renderer.info.render.triangles }; },
   placer(x, z, cap = Math.PI) { Object.assign(joueur, { x, z, cap, y: sol(x, z), saut: null }); cam.lacet = cap - Math.PI; cam.cible.set(x, joueur.y + 1.4, z); camera.position.set(x + Math.sin(cam.lacet) * 7, joueur.y + 4, z + Math.cos(cam.lacet) * 7); cam.libre = 0; joueur.vitesse = 0; },
@@ -885,7 +919,9 @@ window.aventure = {
   glisser(dx, dz) { joueur.x += dx; joueur.z += dz; },
   tomber(h) { joueur.air = h; joueur.vy = -0.5; },
   raconter: (id) => raconter(id, true), missions: () => missions,
-  aller, garage, prendreKart, quitterKart, lancerCourse: (o) => jeu.lancerCourse(o), course: () => jeu.etat().course, jeu: () => jeu, menus: () => menus, cinema: () => cinema, tuto: () => tuto, piste: () => monde.piste, grand: () => grand,
+  essaiDialogue: (...a) => dialogue(...a), capJoueur: () => joueur.cap,
+  aller, garage, reglages: () => reglages, lesAmis: () => amis, camera: () => ({ x: camera.position.x, y: camera.position.y, z: camera.position.z, fov: camera.fov, yeux: !!cam.yeux }), manche: () => ({ ...manche }),
+   prendreKart, quitterKart, lancerCourse: (o) => jeu.lancerCourse(o), course: () => jeu.etat().course, jeu: () => jeu, menus: () => menus, cinema: () => cinema, tuto: () => tuto, piste: () => monde.piste, grand: () => grand,
 };
 
 async function demarrer() {
@@ -896,6 +932,7 @@ async function demarrer() {
   await document.fonts?.load('800 40px Baloo2').catch(() => {});
   const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
   const S = {
+    asseoir, pres: (n) => { const a = amis.liste().find((x) => x.n === n); if (!a || a.monde !== monde.id) return; for (let k = 0; k < 16; k++) { const t = k * Math.PI / 4, r = 2.4 + Math.floor(k / 8) * 1.6, x = a.x + Math.sin(t) * r, z = a.z + Math.cos(t) * r; if (auSec(x, z) && !monde.murs.some(([mx, mz, mr]) => Math.hypot(mx - x, mz - z) < mr + 0.6)) { window.aventure.placer(x, z, Math.atan2(a.x - x, a.z - z)); return; } } }, lacher: () => { lacherManche(); touches.clear(); }, get amis() { return amis; }, get reglages() { return reglages; },
     quitterKart, get missions() { return missions; }, get cinema() { return cinema; }, get tuto() { return tuto; },
     joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: () => (monde.plan.grand ? grand.carte() : ouvrirCarte()), carteDesMondes: ouvrirCarte, get grand() { return grand; }, get menus() { return menus; }, village, texte, arbres, camera: () => camera, transitionEnCours: () => transition, nomMonde: (id) => D_NOM(id),
     recadrer: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); camera.position.set(joueur.x + Math.sin(cam.lacet) * 8, joueur.y + 4, joueur.z + Math.cos(cam.lacet) * 8); },
@@ -904,7 +941,7 @@ async function demarrer() {
     modeleRenardeau: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
     derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
-  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'grand' ? 'dans le Grand Monde' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); missions = creerMissions(S); grand = creerGrand(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
+  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'grand' ? 'dans le Grand Monde' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); reglages = creerReglages(S); amis = creerAmis(S); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); missions = creerMissions(S); grand = creerGrand(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
   cadrer(); addEventListener('resize', cadrer); commandes(); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image, 0.1);
   envoyer('pret');
 }

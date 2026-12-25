@@ -172,6 +172,10 @@ void main() {
     await t.pumpAndSettle();
     expect(c.journal.where((x) => x.startsWith('window.aventure.maj(')), hasLength(1));
     final e = t.state<EcranAventureState>(find.byType(EcranAventure));
+    e.recevoir({'type': 'reglages', 'reglages': {'voix': .4, 'pencher': true, 'musique': 'fort'}});
+    e.recevoir({'type': 'pos', 'e': {'m': 'terre'}});
+    await t.pump();
+    expect((donneesAventure(contenu, p)['reglages']! as Map), containsPair('voix', .4));
     e.recevoir({'type': 'pierre', 'num': 40});
     await t.pumpAndSettle();
     expect(find.byType(EcranActivite), findsOneWidget);

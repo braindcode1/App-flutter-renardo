@@ -3,6 +3,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
+import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';
 
 import '../jeux/serveur.dart';
 
@@ -103,15 +105,21 @@ class _SceneWebState extends State<SceneWeb> {
     widget.controleur._veille(!TickerMode.valuesOf(context).enabled);
   }
 
+  /// Le son des scènes est à nous (assets/voix, assets/musique) : Riko peut parler sans attendre que l'enfant touche l'écran.
+  static PlatformWebViewControllerCreationParams parametres() => WebViewPlatform.instance is WebKitWebViewPlatform
+      ? WebKitWebViewControllerCreationParams(allowsInlineMediaPlayback: true, mediaTypesRequiringUserAction: const {})
+      : const PlatformWebViewControllerCreationParams();
+
   Future<void> _lancer() async {
     try {
       final serveur = await ServeurJeux.partage();
-      final c = WebViewController()
+      final c = WebViewController.fromPlatformCreationParams(parametres())
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(Colors.transparent)
         ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => _recevoir(m.message))
         // la scène ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
+      if (c.platform case final AndroidWebViewController a) await a.setMediaPlaybackRequiresUserGesture(false);
       await c.loadRequest(widget.adresse(serveur));
       if (!mounted) return;
       setState(() => web = c);

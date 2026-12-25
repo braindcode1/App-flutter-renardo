@@ -1,19 +1,25 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../app/theme.dart';
 import '../data/aventure.dart';
+import '../data/avatar.dart' show motsRecre;
 import '../data/contenu.dart';
 import '../data/histoires.dart';
 import '../data/kits.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
+import '../jeux/partie_monde.dart';
 import '../widgets/communs.dart';
+import '../widgets/porte_parentale.dart';
 import '../widgets/scene_web.dart';
+import '../widgets/voix.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'amis.dart';
 import 'histoires.dart';
 import 'jeux.dart';
 import 'kits.dart';
@@ -24,7 +30,12 @@ class ControleurAventure extends ControleurScene {
   ControleurAventure() : super('aventure');
   /// [ouverture] : la chanson du début ; [mission] : celle choisie sur la page des histoires.
   void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission)]);
-  void son(bool actif) => envoyer('son', [actif]);
+
+  /// La phrase affichée a cet enregistrement.
+  void voix(String clip, String texte) => envoyer('voix', [clip, texte]);
+
+  /// Ce que font les amis reliés (jeux-src/aventure-amis.js).
+  void amis(Map<String, Object?> m) => envoyer('amis', [m]);
   void pause(bool oui) => envoyer('pause', [oui]);
 }
 
@@ -62,7 +73,7 @@ class EcranAventureState extends State<EcranAventure> {
   @override
   void initState() {
     super.initState();
-    scene.son(p.sonsCircuit);
+    unawaited(Voix.instance.preparer());
     scene.maj(widget.contenu, p, ouverture: !_chantee, mission: _mission);
     _chantee = true;
     // les films déjà publiés (le livre des histoires) arrivent juste après, sans faire attendre le jeu
@@ -74,8 +85,43 @@ class EcranAventureState extends State<EcranAventure> {
     if (mounted && !_ailleurs) scene.maj(widget.contenu, p, mission: _mission);
   }
 
+  // ---- à plusieurs, sur le même Wi-Fi
+  PartieMonde? _partie;
+  StreamSubscription<Map<String, Object?>>? _amis;
+
+  /// Reçoit ou quitte une partie (page des codes).
+  @visibleForTesting
+  void relier(PartieMonde? partie) {
+    if (partie == _partie) return;
+    unawaited(_amis?.cancel());
+    final avant = _partie;
+    _partie = partie;
+    if (avant != null) {
+      scene.amis({'t': 'fin'});
+      scheduleMicrotask(avant.dispose);
+    }
+    if (partie == null) return;
+    scene.amis({'t': 'debut', 'mots': [for (final m in motsRecre) {'id': m.id, 'texte': m.texte}]});
+    for (final a in partie.amis) {
+      scene.amis(a.versScene());
+    }
+    _amis = partie.nouvelles.listen((m) {
+      scene.amis(m);
+      if (m['t'] == 'fin') scheduleMicrotask(() => mounted ? relier(null) : null);
+    });
+  }
+
+  Future<void> _ouvrirAmis() async {
+    if (_ailleurs) return;
+    if (_partie == null && !await porteParentale(context, raison: 'Jouer à plusieurs relie des téléphones du même Wi-Fi.')) return;
+    if (!mounted) return;
+    await _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAmis(partie: _partie, onPartie: relier))));
+  }
+
   @override
   void dispose() {
+    unawaited(_amis?.cancel());
+    _partie?.dispose();
     Histoires.livre.removeListener(_films);
     super.dispose();
   }
@@ -123,6 +169,20 @@ class EcranAventureState extends State<EcranAventure> {
         if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
       case 'sac':
         unawaited(p.avancerAventure((e) => e.sac = EtatAventure.trierSac(m['sac'])));
+      case 'reglages':
+        unawaited(p.garderReglagesAventure(m['reglages']));
+      case 'toc':
+        unawaited(HapticFeedback.selectionClick());
+      case 'dit':
+        if (m['texte'] case final String t) {
+          if (Voix.instance.clipPour(t) case final clip?) scene.voix(clip, t);
+        }
+      case 'amis':
+        unawaited(_ouvrirAmis());
+      case 'pos':
+        _partie?.place(m['e']);
+      case 'mot' when id is String:
+        _partie?.dire(id);
       case 'mission':
         if (id == _mission) _mission = null; // réussie : déjà rangée dans le sac
       case 'film':
