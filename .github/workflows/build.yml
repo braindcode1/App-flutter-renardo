@@ -82,6 +82,12 @@ jobs:
           cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
       # Les symboles de débogage (37 Mo) sont rangés à part et le bundle est signé de nouveau : au-delà de 500 Mo environ, l'envoi à Google Play est refusé (erreur 413).
+      - name: Compression AAB sans perte
+        if: env.HAS_KEYSTORE == 'true'
+        run: |
+          python3 -c 'import ctypes.util; assert ctypes.util.find_library("deflate")' || { sudo apt-get update && sudo apt-get install -y libdeflate0; }
+          python3 tool/test_recompresser_aab.py
+
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
         env:
@@ -103,6 +109,16 @@ jobs:
         with:
           name: renardeau
           path: dist/
+
+      # Un AAB trop lourd ne doit pas rendre inaccessible l'APK de test déjà construit.
+      - name: APK de test en cas de blocage AAB
+        if: failure() && github.event_name == 'pull_request' && hashFiles('dist/renardeau.apk') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: renardeau-apk-test
+          path: |
+            dist/renardeau.apk
+            dist/renardeau.apk.sha256
 
       - uses: actions/upload-artifact@v4
         if: env.HAS_KEYSTORE == 'true'
