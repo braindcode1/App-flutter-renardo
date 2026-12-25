@@ -1,16 +1,19 @@
 // Les lieux du Grand Monde du jeu : pour chaque épisode déjà mis en scène, son décor, ses objets et ses personnages (jeux-src/grand-lieux.json).
-//   node tool/serie/lieux-jeu.mjs   (depuis la racine) ; à relancer quand un épisode est ajouté dans tool/serie/episodes/.
+//   node tool/serie/lieux-jeu.mjs [autres dossiers d'épisodes…]   (depuis la racine ; les autres dossiers complètent, ex. la branche d'une autre saison) ; à relancer quand un épisode est ajouté dans tool/serie/episodes/.
 import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url'
 const R = path.resolve(import.meta.dirname, '../..'), D = path.join(R, 'tool/serie/episodes'), aventure = new Set(fs.readdirSync(path.join(R, 'assets/3d/aventure')).map(f => f.replace('.glb', ''))), animaux = new Set(fs.readdirSync(path.join(R, 'assets/3d/animaux')).map(f => f.replace('.glb', '')))
 const simple = v => ['string', 'number', 'boolean'].includes(typeof v), out = {}
-for (const f of fs.readdirSync(D).filter(f => /^s\d\de\d\d\.mjs$/.test(f)).sort()) {
-  const e = (await import(pathToFileURL(path.join(D, f)))).default, decors = {}, vus = new Map()
+const source = fs.readFileSync(path.join(R, 'tool/serie/objets.js'), 'utf8'), connu = o => new RegExp(`(^|[\\s{,.])['"]?${o}['"]?\\s*(:|=|\\()`, 'm').test(source), deja = new Set()
+const fichiers = [D, ...process.argv.slice(2)].flatMap(d => fs.readdirSync(d).filter(f => /^s\d\de\d\d\.mjs$/.test(f) && !deja.has(f) && deja.add(f)).map(f => [f, d])).sort((a, b) => (a[0] < b[0] ? -1 : 1))
+for (const [f, d] of fichiers) {
+  let e; try { e = (await import(pathToFileURL(path.join(d, f)))).default } catch (x) { console.warn(f, x.message); continue }
+  const decors = {}, vus = new Map()
   for (const s of e.scenes) {
-    const k = String(s.decor?.img || s.decor || '').match(/decor-([a-z-]+)/)?.[1]; if (k) decors[k] = (decors[k] || 0) + 1
+    const k = String(s.decor?.img || s.decor || '').match(/decor-([a-z-]+)/)?.[1]?.replace(/-nuit$/, x => fs.existsSync(path.join(R, `assets/jeux/aventure/${String(s.decor?.img || s.decor).match(/decor-[a-z-]+/)[0]}.webp`)) ? x : ''); if (k) decors[k] = (decors[k] || 0) + 1
     for (const p of Object.values(s.persos || {})) {
       const g = p.glb || '', n = g.replace(/.*\//, '').replace('.glb', ''), prof = n.match(/^glb-prof-(.+)$/)?.[1]
       const q = g.startsWith('objet:') ? { o: g.slice(6), ...Object.fromEntries(Object.entries(p).filter(([c, v]) => simple(v) && !['glb', 'x', 'y', 'z', 'ry', 'cache'].includes(c))) } : prof ? { p: prof } : ['lina', 'noe'].includes(n) ? { p: n } : aventure.has(n) ? { m: `aventure/${n}` } : animaux.has(n.replace(/^a-/, '')) ? { m: `animaux/${n.replace(/^a-/, '')}` } : null
-      if (!q || ['oeuf8', 'fil16'].includes(q.o)) continue; if (p.h) q.h = p.h; const c = q.o || q.p || q.m, v = vus.get(c); if (v) v.n++; else vus.set(c, { n: 1, q })
+      if (!q || ['oeuf8', 'fil16'].includes(q.o) || (q.o && !connu(q.o))) continue; if (p.h) q.h = p.h; const c = q.o || q.p || q.m, v = vus.get(c); if (v) v.n++; else vus.set(c, { n: 1, q })
     }
   }
   const l = [...vus.values()].sort((a, b) => b.n - a.n).map(v => v.q), qui = l.filter(q => q.p), choses = l.filter(q => !q.p).slice(0, 4)
