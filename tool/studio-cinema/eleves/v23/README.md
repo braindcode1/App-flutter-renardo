@@ -93,3 +93,7 @@ git worktree add --detach ../riko-base-v23 0ac4d73864a2fc0d96c12df2ff0d4f48fa50b
 ```
 
 Sans portrait expérimental, aucun accessoire, étape par défaut 0. Exemple de preuve : Noé original SHA-256 8e9c0ccd6c530e80d12cb3bc794a60090fce42718bcad789d0d5fefcc38b7b2a, 150 clips, taille 13 781 468 octets. Un ancien export 118 animations ne peut pas servir de référence pour une V22/V23 existante.
+
+Le fichier ORIGINALS_SHA256.txt permet de contrôler les 28 entrées historiques par sha256sum -c depuis le dossier des GLB exportés. Les 28 empreintes ont été confirmées en reconstruisant les fichiers à la révision indiquée.
+
+La finition pigmentaire facultative V24 s'active avec --harmonise-teinte dans assembler_finitions_studio.py. Elle ne modifie que les textures des mains et des ongles, sans changer l'identité, les poids, la géométrie ou les 150 clips. Les deux archives V23 de la première livraison ne l'incluent pas.

@@ -15,16 +15,18 @@ const DEMANDES = [
 ];
 const EXPLIQUE = {
   '0+': "Au chaud, la glace fond : elle devient de l'eau liquide.",
-  '1+': "À 100 degrés, l'eau bout : elle devient de la vapeur.",
+  '1+': "À pression atmosphérique normale, l'eau bout vers 100 °C. La vapeur est invisible ; les petites gouttes du nuage la rendent visible.",
   '2-': "En refroidissant, la vapeur redevient de l'eau liquide.",
   '1-': "Sous 0 degré, l'eau gèle : elle devient de la glace.",
   '0-': "C'est déjà de la glace : le froid ne la fait pas fondre.",
   '2+': "C'est déjà de la vapeur : la chauffer encore ne la change pas.",
 };
-const IDEE = "L'eau change d'état. Sous 0 degré, elle gèle en glace. Au chaud, la glace fond. À 100 degrés, l'eau bout et devient vapeur.";
+const IDEE = "Simulation : l'eau gèle vers 0 °C, la glace fond et l'eau bout vers 100 °C à pression normale. Le nuage blanc représente les gouttelettes condensées.";
 const N = 8;
 const UN = [[0, 1], [1, 0], [1, 2], [2, 1]];
 const DEUX = [[0, 2], [2, 0]];
+export const cibleChangement=(de,dir)=>Math.max(0,Math.min(2,de+dir));
+export const tirageTransitions=(melanger)=>[...melanger(UN),...melanger([...DEUX,...melanger(UN).slice(0,2)])];
 
 const arrondi = (g, x, y, w, h, r) => {
   g.beginPath();
@@ -50,6 +52,16 @@ export default {
     plateau.position.set(0.3, 1.44, 0);
     plateau.castShadow = plateau.receiveShadow = true;
     scene.add(plateau);
+    // Laboratoire de démonstration : surface carrelée, protection transparente et petits boutons lumineux.
+    const acier=new THREE.MeshStandardMaterial({color:'#BCCBD1',metalness:.4,roughness:.4}),fondMat=new THREE.MeshLambertMaterial({color:'#CFE1E4'});
+    const box=(x,y,z,w,h,d,m)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);a.position.set(x,y,z);scene.add(a);return a;};
+    box(.30,1.507,0,2.73,.014,1.43,fondMat);
+    for(let i=0;i<7;i++)box(-.98+i*.42,1.516,0,.011,.004,1.4,acier);
+    for(let i=0;i<4;i++)box(.3,1.516,-.60+i*.40,2.69,.004,.012,acier);
+    for(const x of [-.94,1.56])box(x,2.12,-.66,.08,1.24,.08,acier);
+    const ecran=box(.3,2.11,-.68,2.5,1.17,.03,new THREE.MeshBasicMaterial({color:'#D0F1FF',opacity:.17,transparent:true,depthWrite:false}));
+    box(.3,2.73,-.68,2.58,.055,.05,acier);
+
     for (const [x, z] of [[-0.95, -0.62], [1.55, -0.62], [-0.95, 0.62], [1.55, 0.62]]) {
       const pied = new THREE.Mesh(new THREE.BoxGeometry(0.12, 1.38, 0.12), bois);
       pied.position.set(x, 0.69, z);
@@ -199,7 +211,7 @@ export default {
     // ---------- état du jeu
     const niv = { g: 1, e: 0, v: 0 };
     const th = { t: TEMP[0] };
-    const tirage = [...api.melanger(UN), ...api.melanger([...DEUX, ...api.melanger(UN).slice(0, 2)])];
+    const tirage=tirageTransitions(api.melanger);
     let manche = -1, juste = 0, ouvert = false, etatEau = 0, cible = 0, sansFaute = true, temps = 0, derniere = IDEE, dernierT = null;
 
     const exposer = () => {
@@ -273,7 +285,7 @@ export default {
       exposer();
       const de = etatEau;
       const besoin = Math.sign(cible - de);
-      const vers = Math.max(0, Math.min(2, de + dir));
+      const vers = cibleChangement(de,dir);
       const expl = EXPLIQUE[`${de}${dir > 0 ? '+' : '-'}`];
       effet(dir);
       if (vers !== de) changer(vers, 1); else bloque(de, dir);
@@ -307,7 +319,7 @@ export default {
     dessinerThermo(th.t);
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Chauffe ou refroidis pour obtenir ce que je demande.');
+    hud.consigne('Simulation du laboratoire : chauffe ou refroidis.');
     hud.question(IDEE);
     api.dire(`Le glaçon voyageur ! ${IDEE}`);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

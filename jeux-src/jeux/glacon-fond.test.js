@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/glacon-fond.test.js
 // Une partie complète : huit manches ; le premier appui des manches 2 et 6 est fait exprès dans le mauvais sens
 // (pour voir l'explication), puis on corrige.
@@ -27,9 +28,10 @@ module.exports = async (page) => {
       await page.waitForFunction(() => !window['__glacon-fond'].ouvert, null, { timeout: 5000 });
       if (exprès && m === 1) {
         await page.waitForTimeout(500);
-        await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'glacon-fond-erreur.png') });
+        await H.capturer(page,'glacon-fond','erreur');
       }
       if (++appuis > 40) throw new Error("trop d'appuis");
     }
   }
+  await H.fin(page,'glacon-fond',6);
 };

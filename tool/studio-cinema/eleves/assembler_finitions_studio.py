@@ -10,6 +10,7 @@ import numpy as np
 from mains_studio import read_glb,write_glb,finish as mains,array
 from poignets_studio import finish as poignets
 from tissus_studio import finish as tissus
+from mains_teinte import finish as harmoniser_teinte
 from verifier_mains_studio import decode
 
 def verify(src_g,src_b,g,b):
@@ -60,10 +61,11 @@ def verify(src_g,src_b,g,b):
     assert hands==2 and cuffs==1
     return {'clips':len(g['animations']),'mains':hands,'poignets':cuffs,'triangles_mains':tri_count,'ongle_max_mm':round(max_nail*1000,3),'poignet_max_mm':round(max_cuff*1000,3)}
 
-def process(src,tmp,validator,fleece=False):
+def process(src,tmp,validator,fleece=False,harmonise=False):
     g,b=read_glb(src);old_g,old_b=copy.deepcopy(g),bytes(b)
     hand=mains(g,b);cuff=poignets(g,b)
     textile=tissus(g,b) if fleece else None
+    teinte=harmoniser_teinte(g,b) if harmonise else None
     report=verify(old_g,old_b,g,b)
     write_glb(tmp,g,b); del old_b,old_g,g,b
     # Khronos package path explicitly supplied by caller, validated in real GLB.
@@ -72,11 +74,11 @@ def process(src,tmp,validator,fleece=False):
     strict=json.loads(c.stdout)
     assert strict['errors']==0
     sha=hashlib.sha256(tmp.read_bytes()).hexdigest()
-    report.update(eleve=src.stem,octets=tmp.stat().st_size,sha256=sha,khronos=strict,texture_molleton=textile is not None,masque_molleton=textile)
+    report.update(eleve=src.stem,octets=tmp.stat().st_size,sha256=sha,khronos=strict,texture_molleton=textile is not None,masque_molleton=textile,harmonisation_peau=teinte)
     return report
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('source',type=Path);p.add_argument('archive',type=Path);p.add_argument('--validator',type=Path,required=True);p.add_argument('--fleece',action='store_true');p.add_argument('--ids',nargs='*');p.add_argument('--keep-pilotes',type=Path)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('source',type=Path);p.add_argument('archive',type=Path);p.add_argument('--validator',type=Path,required=True);p.add_argument('--fleece',action='store_true');p.add_argument('--harmonise-teinte',action='store_true');p.add_argument('--ids',nargs='*');p.add_argument('--keep-pilotes',type=Path)
     a=p.parse_args()
     files=[f for f in sorted(a.source.glob('*.glb')) if not a.ids or f.stem in a.ids]
     if not files:raise ValueError('Aucun GLB')
@@ -89,7 +91,7 @@ def main():
         t=Path(temp)
         with zipfile.ZipFile(unfinished,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=5,allowZip64=True) as z:
             for src in files:
-                tmp=t/src.name;r=process(src,tmp,a.validator,a.fleece);reports.append(r)
+                tmp=t/src.name;r=process(src,tmp,a.validator,a.fleece,a.harmonise_teinte);reports.append(r)
                 z.write(tmp,'GLB/'+src.name)
                 if a.keep_pilotes:
                     import shutil

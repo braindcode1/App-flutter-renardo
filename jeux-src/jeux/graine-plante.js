@@ -20,6 +20,10 @@ const FLEURS = [
   { nom: 'la primevère', petale: '#F7E27A', coeur: '#E8731A', graine: '#6B4423' },
 ];
 const MANCHES = 6;
+export function ordreMelange(melanger) {
+  for (let k=0;k<8;k++) { const o=melanger([0,1,2,3]); if (!o.every((v,i)=>v===i)) return o; }
+  return [2,0,3,1];
+}
 const IDEE = "Tout commence par une graine. Dans la terre, avec de l'eau, elle germe : une pousse sort, grandit en plante, puis la plante fleurit.";
 const TABLE = 1.3; // hauteur du plateau de la table
 const X = [-1.92, -0.64, 0.64, 1.92]; // les quatre places, de 1 à 4
@@ -56,6 +60,11 @@ export default {
       g.add(mesh(G.pot, mats.pot, 0, 0.23, 0));
       g.add(mesh(G.bord, mats.bord, 0, 0.51, 0));
       g.add(mesh(G.terre, mats.terre, 0, 0.54, 0, 1, 0.3, 1));
+      const grains = new THREE.InstancedMesh(new THREE.SphereGeometry(.021,5,4), M('#9A6E48'), 25);
+      const d=new THREE.Object3D();
+      for(let i=0;i<25;i++){const a=i*2.39996,r=.28*Math.sqrt((i+.5)/25);d.position.set(r*Math.cos(a),.58+.036*(1-r/.28),r*Math.sin(a));d.scale.set(1,.4,.7);d.updateMatrix();grains.setMatrixAt(i,d.matrix);}
+      g.add(grains);
+      g.add(mesh(new THREE.TorusGeometry(.298,.019,6,24),mats.bord,0,.11,0)); g.children[g.children.length-1].rotation.x=Math.PI/2;
       const haut = new THREE.Group();
       haut.position.y = SOL;
       g.add(haut);
@@ -82,8 +91,9 @@ export default {
           const tete = new THREE.Group();
           tete.position.set(0, h + 0.06, 0.05);
           const matP = M(fl.petale);
-          for (let k = 0; k < 9; k++) {
-            const a = (k / 9) * Math.PI * 2;
+          const nb=fl.gros?17:fl.nom.includes('coquelicot')?5:fl.nom.includes('pensée')?5:11;
+          for (let k = 0; k < nb; k++) {
+            const a = (k / nb) * Math.PI * 2;
             tete.add(mesh(G.boule, matP, Math.cos(a) * 0.2, Math.sin(a) * 0.2, 0, 0.14, 0.075, 0.04, a));
           }
           const r = fl.gros ? 0.15 : 0.1;
@@ -103,6 +113,15 @@ export default {
     const tablier = new THREE.Mesh(new THREE.BoxGeometry(4.9, 0.42, 0.06), boisF);
     tablier.position.set(0, TABLE - 0.33, 0.67);
     scene.add(plateau, tablier);
+    // Vraie serre pédagogique : armature, carreaux transparents, planches et bacs sur les côtés.
+    const cadre=M('#527B69'), verre=new THREE.MeshBasicMaterial({color:'#D0EEE4',transparent:true,opacity:.22,depthWrite:false,side:THREE.DoubleSide});
+    for(let i=0;i<6;i++){const x=-4+i*1.6;scene.add(mesh(new THREE.BoxGeometry(.08,4.7,.1),cadre,x,2.4,-2.8));
+      if(i<5)scene.add(mesh(new THREE.PlaneGeometry(1.48,2.0),verre,x+.8,3.54,-2.85));}
+    scene.add(mesh(new THREE.BoxGeometry(8.2,.09,.13),cadre,0,2.5,-2.8),mesh(new THREE.BoxGeometry(8.2,.09,.13),cadre,0,4.76,-2.8));
+    for(let k=0;k<5;k++) scene.add(mesh(new THREE.BoxGeometry(4.87,.012,.014),boisF,0,TABLE+.003,-.38+k*.23));
+    for(const x of [-3.15,3.15]){scene.add(mesh(new THREE.BoxGeometry(.7,.5,1.1),boisF,x,.25,-.6));
+      for(let i=0;i<7;i++)scene.add(mesh(G.boule,mats.feuille,x+.24*Math.cos(i*2.4),.62+i%2*.08,-.55+.33*Math.sin(i*2.4),.12,.18,.07,.5*Math.sin(i)));}
+
     for (const x of [-2.3, 2.3]) for (const z of [-0.4, 0.6]) {
       const pied = new THREE.Mesh(new THREE.BoxGeometry(0.12, TABLE - 0.12, 0.12), boisF);
       pied.position.set(x, (TABLE - 0.12) / 2, z);
@@ -212,22 +231,21 @@ export default {
       api.jouer(juste >= 11 ? 'Victory_Cheer' : 'Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
       ami?.reagir(true);
       const s = juste > 1 ? 's' : '';
-      api.terminer(juste >= 16 ? 3 : juste >= 11 ? 2 : 1, `${juste} étape${s} sur ${MANCHES * 3} du premier coup. Graine, pousse, plante, fleur !`);
+      api.terminer(juste >= 21 ? 3 : juste >= 12 ? 2 : 1, `${juste} étape${s} sur ${MANCHES * 4} du premier coup. Graine, pousse, plante, fleur !`);
     };
 
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
       const fl = fleurs[manche + 1];
-      let o;
-      do { o = api.melanger([0, 1, 2, 3]); } while (o.every((s, i) => s === i));
+      const o=ordreMelange(api.melanger);
       ordre = o;
       etape = 0;
       erreur = false;
       panneaux.forEach((p) => p.dessiner(null));
       montrer(fl, o, true);
       items.fleur = fl;
-      hud.consigne(`Manche ${manche + 1} / ${MANCHES} — touche les étapes dans l'ordre`);
+      hud.consigne(`Manche ${manche + 1} / ${MANCHES} — ordre de croissance`);
       hud.temps(manche / MANCHES);
       poserQuestion(`Comment pousse ${fl.nom} ? Touche les étapes dans l'ordre.`);
       api.dire(question);
@@ -252,7 +270,7 @@ export default {
     };
 
     const toucher = (s) => {
-      if (!ouvert || etape > 2) return;
+      if (!ouvert || etape >= 4) return;
       const g = items[s];
       if (s < etape) { sautiller(g); return; } // déjà à sa place : rien ne change
       if (s === etape) {
@@ -270,8 +288,7 @@ export default {
         hud.temps((manche + (etape + 1) / 4) / MANCHES);
         etape++;
         exposer();
-        if (etape === 3) {
-          etape = 4; // la fleur est forcément la dernière : la manche est finie
+        if (etape === 4) { // chaque étape, même la fleur, est réellement choisie
           exposer();
           api.apres(0.8, reussite);
         } else {
@@ -307,6 +324,7 @@ export default {
     panneaux.forEach((p, k) => p.dessiner(ETAPES[k].mot));
     exposer();
     api.apres(7, nouvelle);
+    api.boutons(X.map((_,i)=>({html:'Pot '+(i+1),classe:'texte',touche:String(i+1),action:()=>toucher(ordre[i])})));
 
     return (dt) => {
       temps += dt;
