@@ -38,6 +38,6 @@ Leçons écrites et contrôlées par un outil (longueurs, doublons exacts, forma
 - **179 leçons sont dans l'application**, relues une fois : explication, texte parlé, « le savais-tu », questions et réponses. Les étapes, la phrase magique, le conseil à l'adulte et la réponse de l'I.A. n'ont été contrôlés que par l'outil : à lire par un adulte.
 - **Sujets sensibles** : 498 (fécondation), 500 (puberté), 503 (organes de la reproduction et règles). À relire en premier.
 - **Chiffres et règles qui changent** : 554 (vote, nationalité), 555 (dépenses publiques 2024), 559 (nombre de députés), 563 (horaires du 3018), 580 (casque à vélo), 583 (savoir-nager).
-- **Mon corps et les autres (564 à 569)** : brouillons dans tool/programme/lecons/evar.json, **absents de l'application**. Un professionnel doit les relire avant.
+- **Mon corps et les autres (564 à 569)** : validé par Mika et ajouté à l'application. Les voix et les vidéos restent à faire. Une relecture par un professionnel reste conseillée.
 - **Images** : 443 et 451 montrent d'autres nombres que l'exemple du texte ; 526 à 528 sont des dessins de cartes, pas des cartes exactes.
 - **En avance sur le programme**, selon la vérification dans les textes officiels : 465 (divisibilité par 3 et 9, programme de 5e) et 489 (passé simple espagnol, programme de 4e). 548 et 552 vont aussi un peu plus loin que le cycle 3.

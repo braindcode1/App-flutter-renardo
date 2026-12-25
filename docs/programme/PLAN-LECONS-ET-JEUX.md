@@ -412,6 +412,6 @@ Les leçons sans jeu à elles reprennent un jeu proche de leur matière, comme a
 - Aucun micro : l'application n'écoute jamais l'enfant. Au karaoké, il chante et touche les syllabes en rythme.
 - Les sons des instruments sont fabriqués par l'application, sans fichier acheté.
 - Chansons traditionnelles ou originales seulement : Frère Jacques, Au clair de la lune, Sur le pont d'Avignon, Une souris verte, Alouette, À la claire fontaine, Ah ! vous dirai-je, maman, Il était un petit navire, Dans la forêt lointaine, Cadet Rousselle, La Marseillaise, l'Ode à la joie.
-- « Mon corps et les autres » est facultatif : relecture par un professionnel et accès ouvert par le parent.
+- « Mon corps et les autres » est dans l'application depuis le 25 décembre 2026 : textes validés par Mika. Il manque encore les voix et les vidéos.
 - L'histoire est complète en 6e. La salle « La géométrie » existe sans leçon : la géométrie reste dans les maths.
 

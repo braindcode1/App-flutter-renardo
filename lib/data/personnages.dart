@@ -44,7 +44,7 @@ const personnages = <Personnage>[
 ];
 
 /// Les matières sans prof à elles : un prof voisin les présente.
-const _voisins = {'cultures': 'emc', 'langues': 'monde'};
+const _voisins = {'cultures': 'emc', 'evar': 'emc', 'langues': 'monde'};
 
 /// Le guide choisi par l'enfant et les profs des classes.
 abstract final class Equipe {

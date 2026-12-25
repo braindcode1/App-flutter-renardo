@@ -161,6 +161,7 @@ const objetsMagiques = {
   'monde': 'Les semelles à ressorts',
   'citoyennete': 'La lanterne',
   'cultures': 'La boussole des cœurs',
+  'evar': 'Le bouclier du respect',
   'langues': 'Le coquillage des paroles',
 };
 

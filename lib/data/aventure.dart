@@ -33,20 +33,20 @@ const mondesElements = [
   MondeElement('air', ElementCarte.ether, 'Le monde de l\'Éther', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete', 'langues'], 'fusee-tables'),
 ];
 
-/// Le jardin de l'Amour a son village lui aussi : « Le monde et nous ». Il s'ouvre avec les cinq lumières ; avant, ses
+/// Le jardin de l'Amour a son village lui aussi : « Le monde et nous » et « Mon corps et les autres ». Il s'ouvre avec les cinq lumières ; avant, ses
 /// leçons se font dans « Mon école ». Ses cartes ont l'élément Éther, et l'aide de l'Amour ([CarteDuel.aidee]).
-const jardinAmour = MondeElement('harmonie', ElementCarte.ether, 'Le jardin de l\'Amour', ['cultures'], '');
+const jardinAmour = MondeElement('harmonie', ElementCarte.ether, 'Le jardin de l\'Amour', ['cultures', 'evar'], '');
 
 /// Tous les endroits qui ont des villages.
 const lieuxElements = [...mondesElements, jardinAmour];
 
 /// Le bâtiment des matières qui n'ont pas de salle à elles : les îles du circuit des jeux.
-const _batiments = {'biologie': 'ile-vivant', 'geographie': 'ile-geographie', 'techno': 'ile-techno', 'art': 'ile-arts', 'sport': 'ile-stade', 'chimie': 'ile-laboratoire', 'emc': 'ile-republique', 'espagnol': 'ile-espagnol', 'terre': 'ile-espace', 'cultures': 'ile-ville', 'langues': 'ile-bibliotheque'};
+const _batiments = {'biologie': 'ile-vivant', 'geographie': 'ile-geographie', 'techno': 'ile-techno', 'art': 'ile-arts', 'sport': 'ile-stade', 'chimie': 'ile-laboratoire', 'emc': 'ile-republique', 'espagnol': 'ile-espagnol', 'terre': 'ile-espace', 'cultures': 'ile-ville', 'evar': 'ile-monde', 'langues': 'ile-bibliotheque'};
 
 /// L'animal de la forêt qui accueille dans chaque village.
 const _animaux = {
   'biologie': 'blaireau', 'geographie': 'lapin', 'histoire': 'loup', 'cuisine': 'poule', 'techno': 'castor', 'ia': 'souris', 'art': 'canard', 'sport': 'faon', 'securite': 'ours', 'chimie': 'canard', 'maths': 'castor', //
-  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'musique': 'canard', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton', 'cultures': 'poule', 'langues': 'tortue',
+  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'musique': 'canard', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton', 'cultures': 'poule', 'evar': 'lapin', 'langues': 'tortue',
 };
 
 /// Le nom court d'un village, pour son enseigne.

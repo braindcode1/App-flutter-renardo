@@ -104,7 +104,7 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                     leading: Icon(widget.progres.finVue ? Icons.emoji_events_rounded : Icons.lock_rounded, color: Couleurs.or, size: 34),
                     title: Text('La carte suprême', style: _titre.copyWith(fontSize: 19)),
                     subtitle: Text(widget.progres.finVue ? 'Touche pour revoir la fin du jeu.' : 'Réunis les ${magies.length} cartes magiques : Riko se transforme !', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
-                    onTap: () => widget.progres.finVue ? FeteFinale.montrer(context, FinDuJeu(magies)) : unawaited(Voix.instance.dire('Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême !')),
+                    onTap: () => widget.progres.finVue ? FeteFinale.montrer(context, FinDuJeu(magies)) : unawaited(Voix.instance.dire('Réunis toutes les cartes magiques, et tu gagnes la carte suprême !')),
                   ),
                   const SizedBox(height: 22),
                   Text('Mes familles', style: _titre.copyWith(fontSize: 26)),

@@ -6822,6 +6822,78 @@
    "nom": "Rassurine"
   }
  },
+ "564": {
+  "animal": "Hérisson",
+  "nom": "Mabulle",
+  "pouvoir": "Bulle à moi",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*litchi",
+   "animal": "Litchi",
+   "nom": "Bullichi"
+  }
+ },
+ "565": {
+  "animal": "Ours",
+  "nom": "Confidou",
+  "pouvoir": "Coffre ouvert",
+  "effet": "C",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Confinoix"
+  }
+ },
+ "566": {
+  "animal": "Panda",
+  "nom": "Toujeux",
+  "pouvoir": "Tous les jeux",
+  "effet": "P",
+  "fiche": "panda",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Libétoile"
+  }
+ },
+ "567": {
+  "animal": "Suricate",
+  "nom": "Ouinon",
+  "pouvoir": "Réponse respectée",
+  "effet": "R",
+  "fiche": "suricate",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Pommoui"
+  }
+ },
+ "568": {
+  "animal": "Loutre",
+  "nom": "Copindor",
+  "pouvoir": "Dos à dos",
+  "effet": "S",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Cerizami"
+  }
+ },
+ "569": {
+  "animal": "Caméléon",
+  "nom": "Arcémoi",
+  "pouvoir": "Couleurs du cœur",
+  "effet": "X",
+  "fiche": "cameleon",
+  "vege": {
+   "fiche": "*tulipe",
+   "animal": "Tulipe",
+   "nom": "Émotulipe"
+  }
+ },
  "570": {
   "animal": "Souris",
   "nom": "Bédéo",
@@ -8753,7 +8825,7 @@
   }
  },
  "726": {
-  "animal": "Chat",
+  "animal": "Chat gris",
   "nom": "Pixelou",
   "pouvoir": "Double animé",
   "effet": "S",

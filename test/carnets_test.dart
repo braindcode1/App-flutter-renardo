@@ -159,7 +159,7 @@ void main() {
       }
     }
     expect(images.map((f) => f.lengthSync()).reduce((a, b) => a > b ? a : b), lessThan(150 * 1024));
-    expect(images.fold(0, (n, f) => n + f.lengthSync()), lessThan(8000000));
+    expect(images.fold(0, (n, f) => n + f.lengthSync()), lessThan(8200000));
   });
 
   test('les phrases enregistrées sont celles de l\'application', () {
