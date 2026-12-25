@@ -32,6 +32,8 @@ export const COMEDIENS = {
   Virgule: { surnom: 'Quarante ans de rangement, une fenêtre ouverte', id: 'virgule', fait: p => carte('bedeo', .95, p), geste: 'Coucou', decor: ['bibliotheque', .6] },
   'Zéphirine': { surnom: 'Ni chauve, ni souris, mais vexée', id: 'zeph', fait: p => carte('quiceca', .95, p), geste: 'Fier', decor: ['foret-automne', .6] },
   Dormette: { surnom: 'La marmotte qui dort debout', id: 'dormette', fait: p => prof('marmotte', p), geste: 'Bailler', decor: ['terrier', .6] },
+  Droit: { surnom: 'Le pantin qui voulait danser', id: 'droit', fait: p => objet('pantin21', p, { h: 1.15, borne: 30, humeur: ['coudes', 'genoux', 'epaules', 'danse'] }), decor: ['scene-fete', .6] },
+  'La Porte': { surnom: 'Celle qui mesure tout le monde', id: 'porte', fait: p => objet('porte22', p, { h: 1.7, borne: 20 }), decor: ['ecole-foret', .6] },
   Septembre: { surnom: 'L\'hirondelle qui cherchait son chapeau', id: 'hiro', fait: p => bete('hirondelle', .7, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['foret-automne', .6] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
