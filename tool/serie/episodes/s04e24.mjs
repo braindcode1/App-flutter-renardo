@@ -1,0 +1,39 @@
+// Saison 4, épisode 24 : Le triathlon des trois torches (leçon 338 : courir en regardant devant, sauter avec de l'élan, lancer vers le haut).
+import { decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const mont = { decor: decor('montagne', .6) }, soir = { ton: 'soir', decor: decor('montagne', .6, { teinte: '#e8c4d8' }) }, joie = { humeur: 'joie' }
+const torche = (place, o = {}) => objet('torche_s04e24', place, o), grogne = (place, o = {}) => objet('grogne_s04e13', place, { h: 1, humeur: 'fache', borne: 45, tetu: false, ...o })
+const feu = qui => [{ humeur: qui, est: 'allume' }, { son: son('etoile-3'), v: .5 }, { fx: 'halo', sur: qui, y: 1.2, R: 2, o: .5, couleur: '#ffb050' }]
+export default {
+  titre: 'Le triathlon des trois torches', voix: REPLIQUES + '/s04e24', musique: musique('course'), volume: .28,
+  qui: { Narrateur: '-', 'Grogne-Braise': 'grogne', Orangine: 'orangine', 'Noé': 'noe', Lina: 'lina', 'Solène': 'solene' },
+  scenes: [
+    { ...mont, fondu: .6, debut: .8, persos: { t1: torche([-.75, -.3]), t2: torche([0, -.4]), t3: torche([.75, -.3]), grogne: grogne([2.6, .3]) }, // 1. Trois torches éteintes
+      script: [
+        { titre: 'Le triathlon des trois torches', petit: 'L\'école de Riko · Saison 4 · Épisode 24', d: 4 }, { plan: ['t1', 't2', 't3'], type: 'moyen', avance: .15 }, { attend: 3.4 }, { dit: 'n1', a: false, pause: .3 }, { va: 'grogne', a: [.35, .45], d: 2 }, { plan: ['t1', 't2', 'grogne'], type: 'moyen', suit: true }, { attend: 2 }, { regarde: 'grogne', vers: 0 }, { va: 't1', a: [-3.4, -.3], d: 1 }, { son: effet('vent'), v: .5 }, { va: 't2', a: [0, -.4, 2.6], d: 1, retard: .5 }, { va: 't3', a: [3.4, -.3], d: 1, retard: 1 }, { attend: 2 }, { plan: ['grogne'], type: 'moyen' }, { dit: 'b1', a: false, pause: .4 },
+      ] },
+    { ...mont, persos: { orangine: prof('orange', [-.95, -.1]), noe: eleve('noe', [-.2, .15]), lina: eleve('lina', [.4, .05]), malik: eleve('malik', [1, .15]) }, // 2. Trois amis
+      script: [
+        { regarde: 'orangine', vers: 10 }, { regarde: ['noe'][0], vers: 'orangine' }, { regarde: 'lina', vers: 'orangine' }, { regarde: 'malik', vers: 'orangine' }, { plan: ['orangine', 'noe', 'lina', 'malik'], type: 'taille' }, { attend: .4 }, { dit: 'r1', a: false, geste: 'Fort', pause: .3 }, { regarde: 'noe', vers: 5 }, { regarde: 'lina', vers: 0 }, { regarde: 'malik', vers: -5 }, { geste: 'noe', nom: 'Fort' }, { geste: 'lina', nom: 'DeuxPouces' }, { geste: 'malik', nom: 'Fort' }, { attend: 1.4 },
+      ] },
+    { ...mont, persos: { t1: torche([1.35, -.25]), noe: eleve('noe', [-1.35, .1]) }, // 3. La course
+      script: [
+        { plan: ['noe', 't1'], type: 'moyen' }, { regarde: 'noe', vers: 10 }, { dit: 'o1', a: false, geste: 'LeverLesBras', pause: .1 }, { va: 'noe', a: [.15, .3], d: 1.3 }, { attend: 1.2 }, { mot: 'Oups !', sur: 'noe', d: 1.1, fond: '#ffe07a' }, { son: son('tampon'), v: .6 }, { tremble: .02, d: .4 }, { regarde: 'noe', vers: 0 }, { humeur: 'noe', est: 'surpris' }, { attend: .8 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: false, geste: 'Timide', pause: .3 }, { va: 'noe', a: [-1.3, .1], d: 1.5 }, { plan: ['noe', 't1'], type: 'moyen', suit: true }, { attend: 1.5 }, { regarde: 'noe', vers: 't1' }, { humeur: 'noe', est: 'joie' }, { dit: 'n2', a: false, avec: true }, { attend: 1.4 }, { va: 'noe', a: [.8, -.1], d: 1.6 }, { son: effet('vent'), v: .3 }, { attend: 1.6 }, ...feu('t1'), { regarde: 'noe', vers: 0 }, { geste: 'noe', nom: 'Hourra' }, { attend: 1.8 },
+      ] },
+    { ...mont, persos: { tr: objet('tremplin_s04e24', [.1, .1]), t2: torche([1.05, -.05], { haut: 1.45 }), malik: eleve('malik', [-.45, .1]) }, // 4. Le saut
+      script: [
+        { regarde: 'malik', vers: 't2' }, { plan: ['malik', 't2'], type: 'moyen' }, { attend: .6 }, { va: 'malik', a: [-.42, .1, .28], d: .25 }, { va: 'malik', a: [-.4, .1, 0], d: .25 }, { mot: 'Hop.', sur: 'malik', d: 1 }, { attend: 1.4 }, { regarde: 'malik', vers: 0 }, { humeur: 'malik', est: 'triste' }, { attend: .7 }, { plan: [[-1.55, .1, 1.2], [1.8, .1, 1.2], [.2, 0, 2.05]], type: 'moyen' }, { va: 'malik', a: [-1.35, .1], d: 1.1 }, { dit: 'n3', a: false, avec: true }, { attend: 1.3 }, { regarde: 'malik', vers: 't2' }, { humeur: 'malik', est: 'joie' }, { attend: .7 }, { va: 'malik', a: [-.35, .1], d: .75 }, { va: 'malik', a: [.45, .1, .25], d: .4 }, { va: 'malik', a: [.75, .1, 1], d: .35 }, { attend: 1.5 }, ...feu('t2'), { va: 'malik', a: [1.5, .25, .85], d: .3 }, { va: 'malik', a: [1.6, .35, 0], d: .4 }, { attend: 1 }, { regarde: 'malik', vers: 0 }, { geste: 'malik', nom: 'Hourra' }, { mot: 'HOP !', sur: 'malik', d: 1.3, fond: '#cdeccf' }, { attend: 1.6 },
+      ] },
+    { ...mont, persos: { eau: objet('ruisseau', [.45, 0], { l: 1 }), t3: torche([1.55, -.2]), lina: eleve('lina', [-.95, .1]), balle: objet('orbe', [-.6, .2, .65], { couleur: '#ffb52e' }, .6) }, // 5. Le lancer
+      script: [
+        { regarde: 'lina', vers: 't3' }, { plan: ['lina', 't3'], type: 'moyen' }, { attend: .6 }, { geste: 'lina', nom: 'S_Tend' }, { va: 'balle', a: [-.1, .2, .85], d: .3, retard: .5 }, { va: 'balle', a: [.4, .2, .02], d: .35 }, { taille: 'balle', a: 0, d: .15, retard: 1.15 }, { attend: 1.15 }, { mot: 'Plouf.', sur: 'eau', d: 1.2, fond: '#cfefff' }, { son: son('tampon'), v: .3 }, { attend: 1.2 }, { va: 'balle', a: [-1.35, .15, .8], d: .1 }, { taille: 'balle', a: 1, d: .3, retard: .2 }, { regarde: 'lina', vers: 8 }, { plan: ['lina'], type: 'taille' }, { dit: 'l1', a: false, geste: 'Fort', pause: .2 }, { regarde: 'lina', vers: 't3' }, { plan: ['lina', 't3'], type: 'moyen' }, { dit: 'n4', a: false, pause: .1 }, { geste: 'lina', nom: 'LeverLaMain' }, { va: 'balle', a: [-.7, .2, 1.15], d: .3, retard: .3 }, { va: 'balle', a: [-.1, .1, 1.75], d: .3 }, { va: 'balle', a: [.45, 0, 2], d: .3 }, { va: 'balle', a: [1, -.1, 1.75], d: .3 }, { va: 'balle', a: [1.55, -.2, 1.2], d: .3 }, { taille: 'balle', a: 0, d: .15, retard: 1.75 }, { attend: 1.8 }, ...feu('t3'), { regarde: 'lina', vers: 0 }, { dit: 'l2', a: false, geste: 'Hourra', pause: .5 },
+      ] },
+    { ...soir, persos: { t1: torche([-1.15, -.5], { humeur: 'allume' }), t2: torche([-.5, -.65], { humeur: 'allume' }), t3: torche([.15, -.5], { humeur: 'allume' }), noe: eleve('noe', [-.75, .1], joie), lina: eleve('lina', [-.15, .1], joie), grogne: grogne([1.35, .1], { humeur: 'triste' }) }, // 6. De la place
+      script: [
+        { regarde: 'grogne', vers: 30 }, { plan: ['grogne'], type: 'moyen', avance: .1 }, { attend: .8 }, { dit: 'b2', a: false, pause: .5 }, { plan: ['noe', 'lina', 'grogne'], type: 'taille' }, { regarde: 'noe', vers: 'grogne' }, { regarde: 'lina', vers: 'grogne' }, { attend: .5 }, { regarde: 'grogne', vers: 'lina' }, { dit: 'o3', a: false, geste: 'S_Tend', pause: .4 }, { humeur: 'grogne', est: 'joie' }, { va: 'grogne', a: [.65, .15], d: 1.2 }, { attend: 1.3 }, { regarde: 'grogne', vers: 0 }, { plan: ['grogne'], type: 'moyen' }, { dit: 'b3', a: false, pause: .4 },
+      ] },
+    { ...soir, persos: { t1: torche([-1, -.6], { humeur: 'allume' }), t2: torche([0, -.7], { humeur: 'allume' }), t3: torche([1, -.6], { humeur: 'allume' }), orangine: prof('orange', [-1.35, 0], joie), noe: eleve('noe', [-.65, .15], joie), lina: eleve('lina', [-.05, .2], joie), malik: eleve('malik', [.55, .15], joie), grogne: grogne([1.3, .05], { humeur: 'joie', joie: 0 }) }, // 7. Une seule flamme
+      script: [
+        { fx: 'lucioles', couleur: '#ffc070' }, { plan: ['orangine'], type: 'taille' }, { regarde: 'orangine', vers: 8 }, { dit: 'r2', a: false, geste: 'PouceLeve', pause: .3 }, { plan: ['orangine', 'noe', 'lina', 'malik', 'grogne'], type: 'taille', avance: -.08 }, { dit: 'n5', a: false, pause: .3 }, { dit: 's1', a: false, echo: true, pause: .4 }, { geste: 'noe', nom: 'Hourra' }, { geste: 'malik', nom: 'Hourra' }, { titre: 'À dimanche !', petit: 'Épisode 25 : l\'équipe des derniers choisis', d: 3 }, { attend: 2.8 },
+      ] },
+  ],
+}

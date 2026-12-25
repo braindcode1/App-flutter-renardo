@@ -1,0 +1,74 @@
+{
+ "titre": "Le violet qui n'existait pas",
+ "lecon": 258,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une prune cherche sa couleur. Elle n'existe pas encore.",
+  "n1": "Hier, il n'y avait pas de violet. Une prune s'en plaignait depuis le petit déjeuner.",
+  "n2": "Chaque goutte se trouvait très bien toute seule.",
+  "n3": {
+   "texte": "Le rouge et le jaune donnent de l'orange, le jaune et le bleu donnent du vert.",
+   "voix": "cours-258",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Le bleu et le rouge donnent du violet.",
+   "voix": "cours-258",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "La prune s'est regardée dans une flaque. Elle y est restée jusqu'au soir."
+ },
+ "Prune": {
+  "r1": "Je ne suis pas un caillou, jeune homme. Je suis une prune. C'est la lumière.",
+  "r2": "En bleu, j'ai l'air d'avoir froid. En rouge, on me prend pour une tomate !",
+  "r3": "Oh… Je suis violette. Je suis sublime."
+ },
+ "Rouge": {
+  "u1": {
+   "texte": "Non, non !",
+   "voix": "avatar-rigolote-non"
+  },
+  "u2": {
+   "texte": "On danse !",
+   "voix": "avatar-rigolote-danse"
+  },
+  "u3": {
+   "texte": "Youpi !",
+   "voix": "avatar-rigolote-youpi"
+  }
+ },
+ "Bleu": {
+  "v1": {
+   "texte": "Non, non !",
+   "voix": "avatar-douce-non"
+  },
+  "v2": {
+   "texte": "On danse !",
+   "voix": "avatar-douce-danse"
+  },
+  "v3": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-douce-surprise"
+  }
+ },
+ "Noé": {
+  "o1": "Bonjour, caillou !",
+  "o2": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  }
+ },
+ "Lina": {
+  "l1": "Et si vous dansiez ensemble, juste une fois ?",
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  }
+ },
+ "Solène": {
+  "s1": "Du violet ! C'est la couleur de mon ciel, juste avant la nuit."
+ }
+}

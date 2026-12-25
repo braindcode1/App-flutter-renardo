@@ -137,7 +137,7 @@ FAITS=lis(ICI+'/realises.json')
 for e in E:
     if e['id'] not in FAITS: continue
     f=FAITS[e['id']]; D=lis(f"{ICI}/dialogues/{e['id']}.json"); qui={k:(n,t if isinstance(t,str) else t['texte']) for n,L in D.items() if isinstance(L,dict) for k,t in L.items()}
-    ordre=re.findall(r"dit: '(\w+)'",open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read()); blocs=open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read().split('persos: {')[1:]
+    ordre=re.findall(r"dit: '(\w+)'",open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read()); blocs=open(f"{ICI}/episodes/{e['id']}.mjs",encoding='utf8').read(); blocs=re.split(r'persos: (?:\{|\w+\()',blocs)[1:]
     n=len(f['scenes']); assert set(ordre)<=set(qui),(e['id'],set(ordre)-set(qui)); assert len(blocs)==n,(e['id'],len(blocs))
     S=[];P=[]
     for i,b in enumerate(blocs):

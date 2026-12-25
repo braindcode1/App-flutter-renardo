@@ -1,0 +1,65 @@
+{
+ "titre": "La route qui rapetissait",
+ "lecon": 571,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une maison plus petite qu'un ongle. On peut y dormir.",
+  "n1": "Au bout de la route, il y avait une maison plus petite qu'un ongle.",
+  "n2": {
+   "texte": "Plus c'est loin, plus je dessine petit.",
+   "voix": "cours-571",
+   "phrases": [
+    2
+   ]
+  },
+  "n3": {
+   "texte": "Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon.",
+   "voix": "cours-571",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": "Le tableau s'est creusé, comme une vallée. Et ils sont entrés dedans.",
+  "n5": "De près, la maison était très grande. C'est leur montagne, là-bas, qui tenait sur un ongle."
+ },
+ "Souris": {
+  "r1": {
+   "texte": "Coucou, c'est moi !",
+   "voix": "avatar-rigolote-coucou"
+  },
+  "r2": {
+   "texte": "Viens avec moi !",
+   "voix": "avatar-rigolote-viens"
+  },
+  "r3": {
+   "texte": "Bonne nuit !",
+   "voix": "avatar-rigolote-bonne-nuit"
+  }
+ },
+ "Noé": {
+  "o1": "Aïe ! C'est tout plat, dedans !",
+  "o2": "Lina ! Je rapetisse !",
+  "o3": {
+   "texte": "J'ai sommeil…",
+   "voix": "avatar-garcon-sommeil"
+  },
+  "o4": {
+   "texte": "À vos marques, prêts, partez !",
+   "voix": "avatar-garcon-course"
+  }
+ },
+ "Lina": {
+  "l1": "Deux traits tout droits, ce n'est pas une route. C'est une échelle.",
+  "l2": "Mais non. Tu t'éloignes.",
+  "l3": {
+   "texte": "On y va !",
+   "voix": "avatar-fille-on-y-va"
+  },
+  "l4": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  }
+ },
+ "Solène": {
+  "s1": "De ma tour, tout le monde est petit. Alors, je fais de grands signes."
+ }
+}

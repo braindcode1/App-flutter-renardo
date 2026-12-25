@@ -1,0 +1,64 @@
+{
+ "titre": "Les trois témoins",
+ "lecon": 9,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un chien bleu, trois témoins, et un pont qui tombe. Ou pas.",
+  "n1": "Ce matin, un chien bleu a traversé la ville. C'était déjà beaucoup.",
+  "n2": "Une rumeur court plus vite qu'un chien. Et elle grandit en courant.",
+  "n3": {
+   "texte": "Un vrai détective ne croit pas le premier témoin. Il vérifie avec au moins trois indices !",
+   "voix": "cours-09",
+   "phrases": [
+    1,
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Si elles disent pareil, tu peux avoir confiance.",
+   "voix": "cours-09",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Le pont était debout. Il ne savait rien de cette affaire.",
+  "n6": "Le chien, lui, était vraiment bleu. Il sortait d'un atelier de peinture."
+ },
+ "Colvert": {
+  "c1": "Flash spécial ! Un chien bleu a traversé le pont !",
+  "c2": "Flash ! Un chien énorme a cassé le pont !",
+  "c3": "Flash ! Le pont est tombé ! Enfin… on me l'a dit.",
+  "c4": "Flash spécial : tout va bien. C'est moins drôle, mais c'est vrai."
+ },
+ "Noé": {
+  "o1": "Le pont est tombé ? Mais mon goûter est de l'autre côté !",
+  "o2": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  },
+  "o3": {
+   "texte": "Les chiens !",
+   "voix": "avatar-garcon-chiens"
+  }
+ },
+ "Lina": {
+  "l1": "Tu l'as vu tomber, toi ?",
+  "l2": "Il nous faut trois sources : un livre, quelqu'un qui sait, un site sérieux.",
+  "l3": "Le livre dit : pont de pierre, trois cents ans, trois inondations. Solide !",
+  "l4": {
+   "texte": "On y va !",
+   "voix": "avatar-fille-on-y-va"
+  }
+ },
+ "Rocky": {
+  "r1": "Je garde ce pont. Ce matin, il n'est même pas enrhumé."
+ },
+ "Écho": {
+  "e1": "Site de la mairie. Pont : ouvert. Mis à jour ce matin."
+ },
+ "Aubergina": {
+  "a1": "Azur ! Reviens ! Tu n'es pas sec !"
+ },
+ "Solène": {
+  "s1": "Et le chien ? Il va bien ? Moi aussi, je vérifie."
+ }
+}

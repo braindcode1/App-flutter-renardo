@@ -1,0 +1,50 @@
+{
+ "titre": "L'histoire à deux voix",
+ "lecon": 19,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une histoire sans fin n'arrive plus à dormir.",
+  "n1": "Cette histoire commence très bien. Elle n'a pas de fin, et cela l'empêche de dormir.",
+  "n2": {
+   "texte": "Choisis le héros, le lieu, le problème et la solution.",
+   "voix": "cours-19",
+   "phrases": [
+    4
+   ]
+  },
+  "n3": {
+   "texte": "L'IA donne des idées. Mais l'auteur, c'est toi.",
+   "voix": "cours-19",
+   "phrases": [
+    5,
+    6
+   ]
+  },
+  "n4": "Une patate voulait voir la lune de plus près.",
+  "n5": "L'échelle était trop courte. La patate aussi.",
+  "n6": "Alors, elle a grimpé sur le plus grand pot du monde. Et la lune sentait bon la…"
+ },
+ "Petite Histoire": {
+  "h1": "Je m'arrête toujours à : et soudain. Et soudain, quoi ?",
+  "h2": "C'est joli. Mais il n'y a personne dedans.",
+  "h3": "Confiture… Oh. Bonne nuit."
+ },
+ "Écho": {
+  "e1": "Voici huit cents fins. Ils vécurent heureux. Ils vécurent heureux. Ils vécurent…",
+  "e2": "Pour grimper, je propose : une échelle, une fusée, ou un pot."
+ },
+ "Lina": {
+  "l1": "Le héros, c'est une patate. Et le lieu, c'est la nuit !",
+  "l2": "Le pot, j'aime bien. Mais un pot de quoi ? Ça, c'est moi qui choisis.",
+  "l3": "Confiture !"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'adore les histoires !",
+   "voix": "avatar-garcon-histoires"
+  },
+  "o2": "Le problème : elle a le vertige."
+ },
+ "Solène": {
+  "s1": "Bonne nuit, petite histoire. Demain, tu me recommences ?"
+ }
+}
