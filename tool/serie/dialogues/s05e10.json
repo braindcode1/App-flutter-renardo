@@ -1,0 +1,60 @@
+{
+ "titre": "La flaque qui a disparu à midi",
+ "lecon": 226,
+ "Narrateur": {
+  "n1": "À huit heures, il y avait une flaque. À midi, il n'y avait plus qu'un canard perplexe.",
+  "n2": "Il avait presque raison.",
+  "n3": {
+   "texte": "Quand l'eau s'évapore, elle devient de la vapeur d'eau, un gaz invisible.",
+   "voix": "cours-226",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Le soleil et le vent l'aident à s'évaporer plus vite.",
+   "voix": "cours-226",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Le soir, il plut. Un tout petit peu. Juste là.",
+  "annonce": "Dimanche prochain, un canard mène l'enquête : on lui a volé sa flaque !"
+ },
+ "Colvert": {
+  "c1": "On m'a volé ma flaque ! Que personne ne sorte !",
+  "c2": "Vous ! Vos chaussures sont suspectes.",
+  "c3": "Et vous, là-haut ! Avec votre air brillant !",
+  "c4": "Elle s'est envolée ? Sans moi ? Mais c'est moi qui ai des ailes !",
+  "c5": "Je reconnais ce petit creux, là. C'est ma place.",
+  "c6": "Vous êtes en retard."
+ },
+ "Soleil": {
+  "s1": "Moi ? Je l'ai juste un peu réchauffée."
+ },
+ "Noé": {
+  "o1": "Ce matin, j'ai tracé son bord à la craie. Regardez !",
+  "o2": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l2": "Elle est dans l'air. On ne la voit plus, mais elle est là.",
+  "l3": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  }
+ },
+ "Solène": {
+  "sol": "Ce qui s'en va sans bruit revient parfois par le ciel."
+ }
+}
