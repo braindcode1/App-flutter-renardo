@@ -5,13 +5,19 @@ import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { planifierGrand, clairieresDesMissions, hacher, PAYS, RAYON } from './aventure-grand.js';
 import { charger, normaliser } from './commun.js';
-import { sons } from './circuit-sons.js';
+import { sons, audio } from './circuit-sons.js';
+import VOIX from './grand-voix.js';
+import NEUFS from './grand-neufs.js';
 import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
 import { OBJETS } from './objets-films.js';
 import { alleger } from './alleger.js';
 import LIEUX from './grand-lieux.json';
 import MURS_DECORS from './grand-decors.json';
+import { creerCiel } from './grand-ciel.js';
+import { creerVie } from './grand-vie.js';
+import { creerVoyages } from './grand-voyages.js';
+
 
 const $ = (s) => document.querySelector(s), TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const NOM_PAYS = { terre: 'Le pays de la Terre', eau: "Le pays de l'Eau", vent: "Le pays de l'Air", feu: 'Le pays du Feu', air: "Le pays de l'Éther", harmonie: "Le pays de l'Amour" };
@@ -69,7 +75,7 @@ export const planGrand = (mondes) => planifierGrand(Object.fromEntries(PAYS.map(
 
 export function creerGrand(S) {
   const { joueur, kart } = S; let P = null, monde = null, clairieres = new Map(), toutes = [], lieux = [], enCours = false, file = [], base = null, pays = 'terre', reserves = {}, pres = {}, maisons = [], herbes = [], solMat = null, routeMat = null, circuitMat = null, derniere = null;
-  const morceaux = new Map(), troncons = new Map(), decors = new Map(), persos = new Map(), images = new THREE.TextureLoader(), abonnes = [];
+  let ciel = null, vie = null, voyages = null, voixLa = null, nuee = null; const morceaux = new Map(), troncons = new Map(), decors = new Map(), persos = new Map(), images = new THREE.TextureLoader(), abonnes = [];
 
   // ---------------------------------------------------------------- le sol et les routes, par morceaux
   const C = 48, N = 16;
@@ -128,7 +134,7 @@ export function creerGrand(S) {
   async function ouvrir(l) {
     const avant = { g: new Set(monde.groupe.children), o: new Set(monde.objets), m: new Set(monde.mixers), j: new Set(monde.majs), l: new Set(monde.lointains), u: new Set(monde.murs) }, moi = monde; enCours = true;
     try { await l.faire(); } catch (e) { console.warn('lieu', l.id, e); }
-    enCours = false; if (S.monde !== moi) return; l.la = { g: monde.groupe.children.filter((x) => !avant.g.has(x)), o: monde.objets.filter((x) => !avant.o.has(x) && x.type !== 'mission'), m: monde.mixers.filter((x) => !avant.m.has(x)), j: monde.majs.filter((x) => !avant.j.has(x)), l: monde.lointains.filter((x) => !avant.l.has(x)), u: monde.murs.filter((x) => !avant.u.has(x) && !x.arbre) };
+    enCours = false; if (S.monde !== moi) return; l.la = { g: monde.groupe.children.filter((x) => !avant.g.has(x)), o: monde.objets.filter((x) => !avant.o.has(x) && x.type !== 'mission' && !x.vie), m: monde.mixers.filter((x) => !avant.m.has(x)), j: monde.majs.filter((x) => !avant.j.has(x)), l: monde.lointains.filter((x) => !avant.l.has(x)), u: monde.murs.filter((x) => !avant.u.has(x) && !x.arbre && !x.vie) };
   }
   const oter = (liste, x) => { const i = liste.indexOf(x); if (i >= 0) liste.splice(i, 1); };
   function refermer(l) {
@@ -158,7 +164,7 @@ export function creerGrand(S) {
   /** Le quartier d'une matière : sa maison, ses pierres-leçons et son jeu, comme dans les six mondes, au milieu de son univers. */
   async function quartier(l) {
     const v = S.donnees.mondes[l.pays].villages.find((q) => q.id === l.id), U = (UNIVERS[l.id] || []).slice(); if (!v) return;
-    await S.village(P, D.STYLES[l.pays], v, l); if (S.monde !== monde) return; const socle = await S.sculpte('socle', 1.36), geant = await chose(U.shift() || 'a:livre', 4.6), cap = Math.atan2(l.ex - l.x, l.ez - l.z);
+    await S.village(P, D.STYLES[l.pays], v, l); if (S.monde !== monde) return; S.objet(l.x, l.z + 0.9, 2.5, ['Entrer', `La maison : ${v.nom}`], () => void vie.entrer(l), { icone: 'maison', type: 'maison', matiere: l.id }); const socle = await S.sculpte('socle', 1.36), geant = await chose(U.shift() || 'a:livre', 4.6), cap = Math.atan2(l.ex - l.x, l.ez - l.z);
     { const x = l.x + Math.sin(cap) * 15, z = l.z + Math.cos(cap) * 15 ; const c = Math.cos(cap) * 6.4, s = -Math.sin(cap) * 6.4; if (socle) { S.poser(socle, x + c, z + s, 0, -0.05); S.mur(x + c, z + s, 3); } if (geant) { S.poser(geant, x + c, z + s, cap, 1.25); vivre(geant, x, z); if (l.id !== 'sport') monde.majs.push((t) => { geant.rotation.y = cap + Math.sin(t * 0.5) * 0.7; }); } }
     let k = 0; for (const q of U) { const o = await chose(q, 2.1 + (k % 3) * 0.55); if (S.monde !== monde) return; if (!o) continue; const a = -2.5 + k * 1.0, r = 12.4 + (k % 2) * 3.2, x = l.x + Math.sin(a + Math.PI) * r, z = l.z - 3 + Math.cos(a + Math.PI) * r; k++; if (P.proche(x, z).d < 8 || P.terre(x, z) < 3) continue; S.poser(o, x, z, Math.atan2(l.x - x, l.z + 6 - z), -0.03); S.mur(x, z, 1.2); vivre(o, x, z); }
   }
@@ -228,8 +234,19 @@ export function creerGrand(S) {
     P.circuits.forEach((r, i) => { const d = r.sur(0), l = { id: r.id, x: d.x, z: d.z, voir: 200 }; l.faire = () => circuit(r, i); lieux.push(l); });
     { const l = { id: 'arbre', x: 0, z: 0, voir: 260 }; l.faire = coeur; lieux.push(l); }
     PAYS.forEach((p, i) => { for (const [r, titre, sous] of [[P.routes.find((q) => q.id === `rayon-${p}`), NOM_PAYS[p], `${P.lieux.filter((q) => q.pays === p).length} matières`]]) { const q = r.sur(16, 7), l = { id: `poteau-${p}`, x: q.x, z: q.z, voir: 120 }; l.faire = async () => { const o = await S.sculpte('poteau', 4.2); if (!o || S.monde !== monde) return; S.poser(o, q.x, q.z, q.cap + Math.PI); S.mur(q.x, q.z, 0.4); const t = S.horsFilm(S.texte(titre, sous, S.couleur(p))); t.position.set(q.x, P.hauteur(q.x, q.z) + 5.2, q.z); t.scale.multiplyScalar(0.8); monde.groupe.add(t); porteDuMonde(p, r); }; lieux.push(l); } });
-    agrandir(); etendre(999); planter(true); monde.majs.push(maj); for (const l of lieux.filter((q) => (q.d = Math.hypot(q.x - joueur.x, q.z - joueur.z)) < 90)) await ouvrir(l);
+    // la vie : habitants, karts, coffres, maisons ; le ciel ; les voyages et le château
+    const V = { neuf: async (n, h) => (NEUFS.includes(n) ? S.sculpte(n, h) : null), S, P, monde, Reserve, UNIVERS, chose, vivre, cherPerso, dire, recarte: () => { fondCarte = null; }, pays: () => pays, dedans: () => !!vie?.dedans(), nuit: () => ciel?.nuit() || 0, decor: (p) => decor(DECOR_PAYS[p]), nuage, replanter: () => { etendre(999); planter(true); } };
+    vie = creerVie(V); Object.assign(V, { a: vie.a, noter: vie.noter }); ciel = creerCiel(V); ciel.brume.copy(S.scene.fog.color); voyages = creerVoyages(V);
+    for (const q of P.tresors) { const l = { ...q, voir: 105 }; l.faire = () => vie.coffre(q); lieux.push(l); } for (const q of P.quais) { const l = { id: `quai-${q.pays}`, x: q.x, z: q.z, voir: 190 }; l.faire = () => voyages.quai(q); lieux.push(l); } for (const q of P.ballons) { const l = { id: `ballon-${q.pays}`, x: q.x, z: q.z, voir: 190 }; l.faire = () => voyages.terrain(q); lieux.push(l); }
+    agrandir(); etendre(999); planter(true); monde.majs.push(maj, vie.maj, voyages.maj, ciel.maj); for (const l of lieux.filter((q) => (q.d = Math.hypot(q.x - joueur.x, q.z - joueur.z)) < 90)) await ouvrir(l);
   }
+  /** Une phrase dite par un habitant, un coffre ou un professeur (assets/voix/contes/vie-*.mp3). Sans fichier, le texte suffit. */
+  async function dire(nom) {
+    const { ctx, actif } = audio(); voixLa?.stop?.(); voixLa = null; if (!ctx || !actif || globalThis.__film || !VOIX.includes(nom)) return;
+    try { const r = await fetch(`/voix/contes/vie-${nom}.mp3`); if (!r.ok) return; const b = await ctx.decodeAudioData(await r.arrayBuffer()), s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; g.gain.value = 0.95; s.connect(g).connect(ctx.destination); s.start(); voixLa = s; } catch { /* le texte suffit */ }
+  }
+  /** Un petit nuage peint une fois pour toutes. */
+  function nuage() { if (nuee) return nuee; const c = document.createElement('canvas'); c.width = 128; c.height = 64; const x = c.getContext('2d'); for (const [a, b, r] of [[32, 40, 20], [54, 30, 26], [80, 34, 24], [100, 42, 17], [64, 44, 20]]) { const d = x.createRadialGradient(a, b, 0, a, b, r); d.addColorStop(0, 'rgba(255,255,255,.9)'); d.addColorStop(0.6, 'rgba(255,255,255,.55)'); d.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = d; x.fillRect(0, 0, 128, 64); } return (nuee = new THREE.CanvasTexture(c)); }
   /** Le milieu : l'Arbre-Livre, et la porte pour rentrer. */
   async function coeur() {
     const [corps, porche] = await Promise.all([S.sculpte('arbre-livre', 40), S.sculpte('arche-pierre', 5.6)]); if (S.monde !== monde) return; S.poser(D.arbreLivre(S.donnees.cristaux, null), 0, 0).visible = !corps; if (corps) S.poser(corps, 0, 0, -0.12, -0.6); S.mur(0, 0, 11);
@@ -247,9 +264,9 @@ export function creerGrand(S) {
   // ---------------------------------------------------------------- à chaque image
   let tic = 0, cielSuivant = null, melange = 0; const brumeA = new THREE.Color(), brumeB = new THREE.Color();
   function maj(t, dt) {
-    tic++; if (tic % 2 === 0) etendre(2); planter(false); if (tic % 10 === 0) veiller();
-    if (tic % 30 === 0 && !cielSuivant) { const r = Math.hypot(joueur.x, joueur.z), p = r < 150 ? 'terre' : P.pays(joueur.x, joueur.z); if (p !== pays && !S.transitionEnCours()) { pays = p; const st = D.STYLES[p]; cielSuivant = p; melange = 0; brumeA.copy(S.scene.fog.color); brumeB.set(st.brume); void M.texture(`ciel-${p}`).then((x) => { monde.ciel.material.uniforms.t2.value = x; melange = 0.0001; }); if (!S.jeu.enCourse()) { S.bandeau(NOM_PAYS[p], `${P.lieux.filter((q) => q.pays === p).length} matières à visiter`); sons.ambiance(p); } } }
-    if (cielSuivant && melange > 0) { melange = Math.min(1, melange + dt * 0.5); const u = monde.ciel.material.uniforms; u.k.value = melange; S.scene.fog.color.lerpColors(brumeA, brumeB, melange); if (melange >= 1) { u.t.value = u.t2.value; u.k.value = 0; cielSuivant = null; melange = 0; } }
+    if (vie.dedans()) return; tic++; if (tic % 2 === 0) etendre(2); planter(false); if (tic % 10 === 0) veiller();
+    if (tic % 30 === 0 && !cielSuivant) { const r = Math.hypot(joueur.x, joueur.z), p = r < 150 ? 'terre' : P.pays(joueur.x, joueur.z); if (p !== pays && !S.transitionEnCours()) { pays = p; const st = D.STYLES[p]; cielSuivant = p; melange = 0; brumeA.copy(ciel.brume); brumeB.set(st.brume); void M.texture(`ciel-${p}`).then((x) => { monde.ciel.material.uniforms.t2.value = x; melange = 0.0001; }); if (!S.jeu.enCourse()) { S.bandeau(NOM_PAYS[p], `${P.lieux.filter((q) => q.pays === p).length} matières à visiter`); sons.ambiance(p); } } }
+    if (cielSuivant && melange > 0) { melange = Math.min(1, melange + dt * 0.5); const u = monde.ciel.material.uniforms; u.k.value = melange; ciel.brume.lerpColors(brumeA, brumeB, melange); if (melange >= 1) { u.t.value = u.t2.value; u.k.value = 0; cielSuivant = null; melange = 0; } }
   }
 
   // ---------------------------------------------------------------- la carte du Grand Monde
@@ -260,11 +277,12 @@ export function creerGrand(S) {
     const im = 5; x.fillStyle = '#5fc0e4'; for (let i = 0; i < E; i += im) for (let j = 0; j < E; j += im) { const wx = (i + 3) / E * (2 * RAYON + 120) - RAYON - 60, wz = (j + 3) / E * (2 * RAYON + 120) - RAYON - 60; if (Math.hypot(wx, wz) < RAYON - 90 && P.hauteur(wx, wz) < P.mer) { x.beginPath(); x.arc(i + 2, j + 2, 5, 0, TAU); x.fill(); } } x.beginPath(); x.arc(E / 2, E / 2, 28, 0, TAU); x.fillStyle = '#4f9e3c'; x.fill(); x.restore();
     for (const [l, co2, f] of [[13, '#a87846', () => true], [8, '#fff1cf', (r) => !r.circuit], [9, '#e0382e', (r) => r.circuit]]) for (const r of P.routes) { if (!f(r)) continue; x.beginPath(); r.P.forEach(([a, b], i) => (i ? x.lineTo(vers(a), vers(b)) : x.moveTo(vers(a), vers(b)))); if (r.ferme) x.closePath(); x.lineWidth = l; x.lineJoin = 'round'; x.strokeStyle = co2; x.stroke(); }
     for (const l of toutes) { x.beginPath(); for (let i = 0; i < 10; i++) { const a = i * TAU / 10, r = i % 2 ? 4 : 9; x.lineTo(vers(l.x) + Math.sin(a) * r, vers(l.z) - Math.cos(a) * r); } x.closePath(); x.fillStyle = lu(l.m.id) ? '#ffc53d' : '#ffffff'; x.fill(); x.lineWidth = 2; x.strokeStyle = '#8a5a12'; x.stroke(); }
+    for (const t of P.tresors) if (vie?.a(t.id)) { x.fillStyle = '#ffc53d'; x.strokeStyle = '#8a5a12'; x.lineWidth = 2; x.fillRect(vers(t.x) - 7, vers(t.z) - 5, 14, 10); x.strokeRect(vers(t.x) - 7, vers(t.z) - 5, 14, 10); }
     return (fondCarte = c);
   }
   /** La petite carte ronde, en haut à droite : quatre cents mètres autour de lui, et la direction de la suite. */
   function mini(x) {
-    const f = dessiner(), k = E / (2 * RAYON + 120), w = 420 * k; x.fillStyle = '#4fb6dc'; x.fillRect(0, 0, 132, 132); x.drawImage(f, vers(joueur.x) - w / 2, vers(joueur.z) - w / 2, w, w, 0, 0, 132, 132); const z = 132 / 420;
+    const joueur = vie?.dedans() ? { ...vie.retour(), cap: Math.PI } : S.joueur, f = dessiner(), k = E / (2 * RAYON + 120), w = 420 * k; x.fillStyle = '#4fb6dc'; x.fillRect(0, 0, 132, 132); x.drawImage(f, vers(joueur.x) - w / 2, vers(joueur.z) - w / 2, w, w, 0, 0, 132, 132); const z = 132 / 420;
     for (const l of P.lieux) { const a = 66 + (l.x - joueur.x) * z, b = 66 + (l.z - joueur.z) * z; if (a < 0 || a > 132 || b < 0 || b > 132) continue; x.fillStyle = '#23324a'; x.beginPath(); x.moveTo(a, b - 7); x.lineTo(a + 7, b); x.lineTo(a + 5, b + 6); x.lineTo(a - 5, b + 6); x.lineTo(a - 7, b); x.fill(); }
     const s = suite(); if (s) { const dx = s.x - joueur.x, dz = s.z - joueur.z, d = Math.hypot(dx, dz), r = Math.min(55, d * z); x.fillStyle = '#ffd23d'; x.strokeStyle = '#23324a'; x.lineWidth = 2; x.beginPath(); x.arc(66 + dx / (d || 1) * r, 66 + dz / (d || 1) * r, 6, 0, TAU); x.fill(); x.stroke(); }
     x.save(); x.translate(66, 66); x.rotate(-joueur.cap + Math.PI); x.fillStyle = '#e8731a'; x.strokeStyle = '#fff'; x.lineWidth = 2; x.beginPath(); x.moveTo(0, -9); x.lineTo(7, 7); x.lineTo(0, 3); x.lineTo(-7, 7); x.closePath(); x.fill(); x.stroke(); x.restore();
@@ -273,18 +291,20 @@ export function creerGrand(S) {
   function suite() { return toutes.find((l) => l.film && !lu(l.m.id)) || null; }
 
   function carte() {
-    if (S.occupe()) return; S.parle(true); sons.clic(); let p = $('#gcarte'); if (!p) { p = document.createElement('div'); p.id = 'gcarte'; p.innerHTML = '<h1>Le Grand Monde</h1><p id="gsuite"></p><div id="gplan"><div id="gfond"><canvas></canvas><div id="glieux"></div></div></div><div id="gbas"><button id="gmondes">Les autres mondes</button><button id="gfermer">Je continue ici</button></div>'; document.body.append(p); }
+    if (S.occupe()) return; const joueur = vie.dedans() ? { ...vie.retour(), cap: Math.PI } : S.joueur; S.parle(true); sons.clic(); let p = $('#gcarte'); if (!p) { p = document.createElement('div'); p.id = 'gcarte'; p.innerHTML = '<h1>Le Grand Monde</h1><p id="gsuite"></p><div id="gplan"><div id="gfond"><canvas></canvas><div id="glieux"></div></div></div><div id="gbas"><button id="gmondes">Les autres mondes</button><button id="gtemps"></button><button id="gfermer">Je continue ici</button></div>'; document.body.append(p); }
     const fermer = () => { p.classList.remove('la'); S.parle(false); }, c = p.querySelector('canvas'), x = c.getContext('2d'); c.width = c.height = E; x.drawImage(dessiner(), 0, 0); x.save(); x.translate(vers(joueur.x), vers(joueur.z)); x.rotate(-joueur.cap + Math.PI); x.fillStyle = '#e8731a'; x.strokeStyle = '#fff'; x.lineWidth = 6; x.beginPath(); x.moveTo(0, -30); x.lineTo(22, 22); x.lineTo(0, 10); x.lineTo(-22, 22); x.closePath(); x.stroke(); x.fill(); x.restore();
-    const n = toutes.filter((l) => l.film), s = suite(); $('#gsuite').textContent = `${(P.longueur / 1000).toFixed(0)} km de routes · ${n.filter((l) => lu(l.m.id)).length} pages retrouvées sur ${n.length}`; const L = $('#glieux'); L.replaceChildren();
-    const point = (l, nom, classe, couleur, action) => { const b = document.createElement('button'); b.className = classe; b.style.cssText = `left:${vers(l.x) / E * 100}%;top:${vers(l.z) / E * 100}%;--c:${couleur}`; b.innerHTML = S.svg(classe === 'gc' ? 'kart' : classe === 'gs' ? 'conte' : 'maison'); const t = document.createElement('b'); t.textContent = nom; b.append(t); b.setAttribute('aria-label', nom); b.onclick = async () => { fermer(); if ((await S.dialogue(nom, 'On y va tout de suite ?', ['Oui, emmène-moi', "Non, j'y vais en kart"])) === 0) void action(); }; L.append(b); };
+    const n = toutes.filter((l) => l.film), s = suite(); $('#gsuite').textContent = `${(P.longueur / 1000).toFixed(0)} km de routes · ${n.filter((l) => lu(l.m.id)).length} pages sur ${n.length} · ${vie.ouverts()} coffres sur 36 · ${P.lieux.filter((l) => vie.a(`maison-${l.id}`)).length} maisons sur 27`; const L = $('#glieux'); L.replaceChildren();
+    const point = (l, nom, classe, couleur, action) => { const b = document.createElement('button'); b.className = classe; b.style.cssText = `left:${vers(l.x) / E * 100}%;top:${vers(l.z) / E * 100}%;--c:${couleur}`; b.innerHTML = S.svg({ gc: 'kart', gs: 'conte', gb: 'vent', gq: 'eau' }[classe] || 'maison'); const t = document.createElement('b'); t.textContent = nom; b.append(t); b.setAttribute('aria-label', nom); b.onclick = async () => { fermer(); if ((await S.dialogue(nom, 'On y va tout de suite ?', ['Oui, emmène-moi', "Non, j'y vais en kart"])) === 0) void action(); }; L.append(b); };
+    for (const b of P.ballons) point({ x: b.x + 34, z: b.z - 40 }, 'Montgolfière', 'gb', '#e08a2c', () => voyager(b.x + Math.sin(b.cap) * 6, b.z + Math.cos(b.cap) * 6, b.cap + Math.PI)); for (const q of P.quais) point(q, 'Bateau', 'gq', '#2864b7', () => voyager(q.x - Math.sin(q.cap) * 3, q.z - Math.cos(q.cap) * 3, q.cap));
     for (const l of P.lieux) { const v = S.donnees.mondes[l.pays].villages.find((q) => q.id === l.id); if (v) point(l, v.nom, 'gm', v.couleur, () => voyager((l.x + l.ex) / 2, (l.z + l.ez) / 2, Math.atan2(l.x - l.ex, l.z - l.ez))); }
     for (const r of P.circuits) point({ x: r.centre[0], z: r.centre[1] }, r.nom, 'gc', '#d5271f', () => { const q = r.sur(-9); return voyager(q.x, q.z, q.cap); }); if (s) point(s, `La suite : ${s.m.t}`, 'gs', '#e8a51a', () => vers2(s));
+    $('#gtemps').textContent = ciel.nuit() > 0.4 ? 'Voir le jour' : 'Voir la nuit'; $('#gtemps').onclick = () => { fermer(); ciel.avancer(); };
     $('#gmondes').onclick = () => { fermer(); S.carteDesMondes(); }; $('#gfermer').onclick = fermer; p.classList.add('la'); const G = $('#gplan'), W = $('#gfond').offsetWidth; G.scrollTo(vers(joueur.x) / E * W - G.clientWidth / 2, vers(joueur.z) / E * W - G.clientHeight / 2);
   }
   const vers2 = (l) => voyager(l.x + Math.sin(l.cap) * 13, l.z + Math.cos(l.cap) * 13, l.cap + Math.PI);
   /** Voyage immédiat : l'écran se voile, le nouveau coin se construit, et c'est reparti. */
   async function voyager(x, z, cap) {
-    if (S.transitionEnCours() || S.jeu.enCourse()) return; S.transition(true); sons.turbo(); await S.fondu(true); Object.assign(joueur, { x, z, cap, vitesse: 0, saut: null }); joueur.y = S.sol(x, z); S.recadrer(); etendre(999); planter(true);
+    if (S.transitionEnCours() || S.jeu.enCourse()) return; S.transition(true); sons.turbo(); await S.fondu(true); vie.vider(); voyages.abandonner(); Object.assign(joueur, { x, z, cap, vitesse: 0, saut: null }); joueur.y = S.sol(x, z); S.recadrer(); etendre(999); planter(true);
     for (let i = 0; i < 40 && enCours; i++) await new Promise((ok) => setTimeout(ok, 50)); const l = lieux.map((q) => [Math.hypot(q.x - x, q.z - z), q]).filter(([d, q]) => !q.la && d < 70).sort((a, b) => a[0] - b[0])[0]; if (l && !enCours) await ouvrir(l[1]); await S.fondu(false); S.transition(false);
   }
 
@@ -295,7 +315,7 @@ export function creerGrand(S) {
     const s = suite(); if (!s) return; const film = premiere && s.m.id === 's01e01'; const r = await S.dialogue('Riko', film ? "Tout commence par le premier dessin animé : « La forêt qui oubliait ses noms ». On le regarde ensemble ?" : `La suite de l'histoire t'attend : « ${s.m.t} ». La pastille jaune de la carte te montre où.`, film ? ['Voir le dessin animé', 'Partir en kart'] : ['En route !']);
     if (film && r === 0) S.envoyer('film', { id: s.m.id }); else void S.prendreKart();
   }
-  return { maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], bord: (p, k) => P.bords.filter((b) => b.pays === p && b.sorte === k)[4], hameau: (i) => maisons[i], batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
+  return { fermer: () => { ciel?.fermer(); ciel = null; }, dedans: () => !!P && S.monde === monde && !!vie?.dedans(), vie: () => vie, ciel: () => ciel, voyages: () => voyages, plan: () => P, voyagerVers: voyager, maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], bord: (p, k) => P.bords.filter((b) => b.pays === p && b.sorte === k)[4], hameau: (i) => maisons[i], batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
     /** Une leçon vient d'être réussie : les maisons ouvertes se redessinent. */
     rafraichir() { for (const l of lieux) if (l.la && l.rang !== undefined) refermer(l); }, pays: () => pays, attente: () => enCours || lieux.some((l) => !l.la && l.d < l.voir), etat: () => ({ pays, morceaux: morceaux.size, troncons: troncons.size, lieux: lieux.length, ouverts: lieux.filter((l) => l.la).map((l) => l.id), episodes: toutes.length }) };
 }

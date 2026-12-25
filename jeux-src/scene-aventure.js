@@ -438,6 +438,7 @@ async function batir(id) {
   }
   monde = { id, plan, piste: plan.piste || (plan.anneau ? pisteAnneau(plan.anneau) : null), groupe: new THREE.Group(), objets: [], murs: [], passerelles: [], feuillages: [], couverts: [], gens: null, majs: [], mixers: [], aPrendre: [], lointains: [], suivis: 0 };
   scene.add(monde.groupe);
+  grand?.fermer(); ambiance.intensity = 0.95; soleil.intensity = 3.1;
   scene.fog = new THREE.Fog(style.brume, plan.grand ? 80 : 38, plan.grand ? 238 : 165); soleil.color.set(style.soleil); ambiance.color.set(style.bas).lerp(new THREE.Color('#ffffff'), 0.55); cam.distance = id === 'arbre' ? 10.5 : id === 'harmonie' ? 10 : 8.4; cam.recul = cam.distance; cam.hauteur = id === 'arbre' ? 0.3 : 0.38; ambiance.groundColor.set(style.herbe[1]);
   const [voute, sol2] = await Promise.all([M.ciel(peau), M.matiereSol(peau)]);
   monde.ciel = voute; scene.environment?.dispose?.(); scene.environment = M.lumiereDuCiel(renderer, voute).texture; scene.environmentIntensity = 0.55;
@@ -641,13 +642,14 @@ const OUVERTURE = { titre: 'Riko et les six éléments', sous: "L'école de Riko
 
 let foulee = 0;
 function bouger(dt) {
-  if (joueur.vehicule) return;
+  if (joueur.vehicule && !joueur.vehicule.userData.conduire) return;
   joueur.geste = Math.max(0, joueur.geste - dt);
   let mx = manche.x, my = manche.y;
   if (touches.size) { mx = (touches.has('ArrowRight') ? 1 : 0) - (touches.has('ArrowLeft') ? 1 : 0); my = (touches.has('ArrowDown') ? 1 : 0) - (touches.has('ArrowUp') ? 1 : 0); }
   let force = Math.min(1, Math.hypot(mx, my));
   if (force > 0.3 && !parle) joueur.geste = 0; // dès qu'on pousse le rond, il repart : un geste ne bloque jamais
   if (parle || transition || joueur.geste > 0) force = 0;
+  if (joueur.vehicule) { joueur.geste = 0; if (pilote.courante !== REPOS && !parle) pilote.jouer(REPOS); return joueur.vehicule.userData.conduire(dt, mx, my, force, cam.lacet); } // le bateau et la montgolfière du Grand Monde
   const max = (VITESSE.course + donnees.baskets * K.EQUIPEMENT.baskets.gain) * (joueur.elan > 0.9 ? VITESSE.sprint : 1), but = force <= 0 ? 0 : force < 0.45 ? VITESSE.pas + (VITESSE.trot - VITESSE.pas) * force / 0.45 : VITESSE.trot + (max - VITESSE.trot) * Math.min(1, (force - 0.45) / 0.45); joueur.elan = force > 0.92 && !kart.actif && joueur.vitesse > 3 ? (joueur.elan || 0) + dt : 0; // à fond un moment : il sprinte
   if (joueur.elan > 0.9 && Math.floor(temps * 7) !== Math.floor((temps - dt) * 7)) eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 3);
   if (kart.actif) conduire(dt, force, mx, my); else joueur.vitesse += (but - joueur.vitesse) * doux(but > joueur.vitesse ? 11 : 14, dt);
@@ -687,13 +689,13 @@ function filmer(dt) {
   if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule && kart.actif) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(2.6, dt));
   else if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule) { const arriere = Math.abs(Math.sin((joueur.cap - Math.PI - cam.lacet) / 2)) > 0.93; if (!arriere) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(0.95, dt)); }
   if (joueur.vehicule) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 1.2));
-  const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas; // sous un tunnel, la caméra descend et se rapproche
+  const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas + (joueur.vehicule?.userData.hauteur ? joueur.vehicule.userData.hauteur - 0.38 : 0); // sous un tunnel, la caméra descend et se rapproche
   // un arbre ou un mur entre la caméra et lui : la caméra se rapproche
-  let d = (kart.actif ? 8.6 + Math.min(2, joueur.vitesse * 0.1) : cam.distance) * (debout ? 1 : 0.85);
+  let d = (kart.actif ? 8.6 + Math.min(2, joueur.vitesse * 0.1) : joueur.vehicule?.userData.recul || cam.distance) * (debout ? 1 : 0.85);
   const champ = (debout ? 58 : 46) + (kart.actif ? Math.min(17, Math.max(0, joueur.vitesse - 6) * 0.95) : 0); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix(); }
   d += (3.9 - d) * cam.bas;
-  if (cam.bas < 0.3) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
-  for (const [fx, fz, fr] of monde.feuillages) { const ex = fx - joueur.x, ez = fz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)); if (le > 0 && le < d + fr && cote < fr) d = Math.max(3.4, Math.min(d, le - Math.sqrt(Math.max(0, fr * fr - cote * cote)))); }
+  if (cam.bas < 0.3 && !joueur.vehicule && !grand?.dedans()) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
+  if (!joueur.vehicule) for (const [fx, fz, fr] of monde.feuillages) { const ex = fx - joueur.x, ez = fz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)); if (le > 0 && le < d + fr && cote < fr) d = Math.max(3.4, Math.min(d, le - Math.sqrt(Math.max(0, fr * fr - cote * cote)))); }
   // elle s'approche en douceur, et attend un peu avant de reculer : plus de va-et-vient en longeant les arbres
   cam.recul ??= d; if (d < cam.recul - 0.05) cam.attend = 0.7; else cam.attend = Math.max(0, (cam.attend || 0) - dt); if (d < cam.recul || !cam.attend) cam.recul += (d - cam.recul) * doux(d < cam.recul ? 6 : 1.6, dt); d = cam.recul;
   const x = joueur.x + Math.sin(cam.lacet) * Math.cos(h) * d, z = joueur.z + Math.cos(cam.lacet) * Math.cos(h) * d;
@@ -734,10 +736,11 @@ const ecrire = (n, t) => { n.textContent = t; return n; };
 let finBandeau = 0;
 function bandeau(titre, sous) { ecrire($('#titre'), titre); ecrire($('#sous'), sous); $('#bandeau').classList.add('la'); finBandeau = temps + 4.2; }
 /** Une question ou une phrase, avec un ou deux gros boutons ; renvoie le numéro du bouton. */
+/** `question` : true pour vrai ou faux (vert et rouge), 'choix' pour des réponses de la même couleur, l'une sous l'autre. */
 function dialogue(qui, phrase, boutons, question = false) {
-  parle = true; majInterface(); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', question); const b = $('#choix'); b.replaceChildren();
+  parle = true; majInterface(); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', !!question); p.classList.toggle('choix', question === 'choix'); const b = $('#choix'); b.replaceChildren();
   p.classList.add('la'); if (joueur.geste <= 0 && !question) pilote.jouer('Listening_Gesture', { boucle: true });
-  return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));
+  return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = question === 'choix' ? 'egal' : i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));
 }
 /** La roue des éléments : on en choisit deux. */
 function melange(but) {
@@ -757,6 +760,7 @@ function majHud(secousse) {
 function majInterface() { document.body.classList.toggle('parle', parle); }
 function majBouton() {
   let m = null; if (!parle && !transition && !joueur.vehicule && !joueur.saut) for (const o of monde.objets) { if (jeu.enCourse()) break; const d = Math.hypot(o.x - joueur.x, o.z - joueur.z); if (d < o.r && (!m || d < m.d)) m = { o, d }; }
+  if (!parle && !transition && joueur.vehicule?.userData.sortie) { const o = joueur.vehicule.userData.sortie(); if (o) m = { o, d: 0 }; }
   if (kart.actif && m?.o.type === 'arche' && m.d < 1.7 && joueur.vitesse > 3 && !jeu.enCourse() && !tuto.actif()) { m.o.action(); return; } // on passe les arches en roulant (pas pendant la leçon de jeu)
   if ((m?.o || null) === proche) return;
   proche = m?.o || null; const b = $('#agir'); b.classList.toggle('la', !!proche); $('#aide').classList.toggle('la', !!proche);
@@ -811,7 +815,7 @@ function commandes() {
   zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', fin); zone.addEventListener('lostpointercapture', fin); addEventListener('blur', lacherManche);
   document.addEventListener('pointerdown', () => { debloquer(); reveiller(); }, { capture: true });
   $('#agir').onclick = () => { debloquer(); if (proche && !parle && !transition) { const o = proche; joueur.vitesse = 0; proche = null; $('#agir').classList.remove('la'); $('#aide').classList.remove('la'); o.action(); } };
-  $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule) return; if (kart.actif) quitterKart(); else void prendreKart(); };
+  $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule || grand?.dedans()) return; if (kart.actif) quitterKart(); else void prendreKart(); };
   $('#sortir').onclick = fermerGarage; $('#menu').onclick = () => { debloquer(); reveiller(); menus.menu(); };
   for (const [n, f] of [['#sauter', () => { jeu.bouton(); }], ['#lancer', () => jeu.lancerBoule()]]) $(n).addEventListener('pointerdown', (e) => { e.preventDefault(); debloquer(); f(); });
   $('#plan').onclick = () => (monde.plan.grand ? grand.carte() : ouvrirCarte()); $('#fermer').onclick = fermerCarte;
@@ -897,7 +901,7 @@ async function demarrer() {
   const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
   const S = {
     quitterKart, get missions() { return missions; }, get cinema() { return cinema; }, get tuto() { return tuto; },
-    joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: () => (monde.plan.grand ? grand.carte() : ouvrirCarte()), carteDesMondes: ouvrirCarte, get grand() { return grand; }, get menus() { return menus; }, village, texte, arbres, camera: () => camera, transitionEnCours: () => transition, nomMonde: (id) => D_NOM(id),
+    lumieres: { ambiance, soleil }, joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: () => (monde.plan.grand ? grand.carte() : ouvrirCarte()), carteDesMondes: ouvrirCarte, get grand() { return grand; }, get menus() { return menus; }, village, texte, arbres, camera: () => camera, transitionEnCours: () => transition, nomMonde: (id) => D_NOM(id),
     recadrer: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); camera.position.set(joueur.x + Math.sin(cam.lacet) * 8, joueur.y + 4, joueur.z + Math.cos(cam.lacet) * 8); },
     menage: () => { acteurs = acteurs.filter((a) => { let q = a.objet; while (q.parent) q = q.parent; return q === scene || equipe.some((e) => e.objet === a.objet); }); }, panneau: D.panneau, couleur: (e) => D.COULEURS[e] || '#e8731a',
     get monde() { return monde; }, get donnees() { return donnees; }, get jeu() { return jeu; }, repeindre: D.repeindre, parure: D.parure, etoile: () => modeleEtoile && cloner(modeleEtoile), lacet: () => cam.lacet, regarde: () => cam.libre > 0, equipe: () => equipe, parleAvec: () => parle, ecureuil: () => { const o = monde.objets.find((x) => x.type === 'ami'); if (o) eclabousser(o.x, sol(o.x, o.z) + 2, o.z, '#ffd84a', 30); }, occupe: () => parle || transition, parle: (o) => { parle = o; majInterface(); }, transition: (o) => { transition = o; },

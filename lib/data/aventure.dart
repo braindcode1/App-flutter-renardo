@@ -75,7 +75,7 @@ class EtatAventure {
   static Map<String, Object?> trierSac(Object? brut) {
     if (brut is! Map) return {};
     int n(String c) => (brut[c] is num ? (brut[c] as num).toInt() : 0).clamp(0, 999999);
-    List<String> l(String c) => [if (brut[c] case final List x) for (final e in x.take(200)) if (e is String && e.length < 60) e];
+    List<String> l(String c, [int max = 200]) => [if (brut[c] case final List x) for (final e in x.take(max)) if (e is String && e.length < 60) e];
     return {
       'pieces': n('pieces'),
       'depense': n('depense'),
@@ -84,7 +84,7 @@ class EtatAventure {
       'kart': brut['kart'] is String ? brut['kart'] : 'renardeau',
       'artefacts': l('artefacts'),
       'coupes': l('coupes'),
-      'contes': l('contes'),
+      'contes': l('contes', 1000), // les contes, puis les pages, les coffres et les maisons du Grand Monde
       'famille': l('famille'),
       'baskets': n('baskets').clamp(0, 3),
       'ressorts': n('ressorts').clamp(0, 3),
