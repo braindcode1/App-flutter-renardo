@@ -10,6 +10,7 @@ import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
 import { OBJETS } from '../tool/serie/objets.js';
 import LIEUX from './grand-lieux.json';
+import MURS_DECORS from './grand-decors.json';
 
 const $ = (s) => document.querySelector(s), TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const NOM_PAYS = { terre: 'Le pays de la Terre', eau: "Le pays de l'Eau", vent: "Le pays de l'Air", feu: 'Le pays du Feu', air: "Le pays de l'Éther", harmonie: "Le pays de l'Amour" };
@@ -115,7 +116,7 @@ export function creerGrand(S) {
     }
     if (herbes.length && (force || Math.hypot(joueur.x - gazon.x, joueur.z - gazon.z) > 5)) {
       gazon = { x: joueur.x, z: joueur.z }; const scenesPres = toutes.filter((c) => Math.hypot(c.x - joueur.x, c.z - joueur.z) < 60); for (const h of herbes) h.vider(); const p = 2.6, n = 15, i0 = Math.floor(joueur.x / p), j0 = Math.floor(joueur.z / p);
-      for (let i = i0 - n; i <= i0 + n; i++) for (let j = j0 - n; j <= j0 + n; j++) { const a = hacher(i, j * 3 + 1); if (a > 0.72) continue; const x = (i + hacher(i + 1, j)) * p, z = (j + hacher(i, j + 1)) * p; if (P.proche(x, z).d < 5.4 || P.terre(x, z) < 2.6 || scenesPres.some((c) => Math.hypot(c.x - x, c.z - z) < 9.2)) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9) continue; const k = SOL[P.pays(x, z)], f = a < 0.12, or = P.pays(x, z) === 'vent' || P.pays(x, z) === 'feu', h = herbes[f ? 1 : or ? 2 : 0], l = 0.8 + a * 0.4; h.poser(x, y, z, a * 9, 0.7 + hacher(j, i) * 0.6, f ? [l, l, l] : or ? (P.pays(x, z) === 'feu' ? [1.2 * l, 0.6 * l, 0.5 * l] : [l, l, l]) : k.map((v) => v * l)); }
+      for (let i = i0 - n; i <= i0 + n; i++) for (let j = j0 - n; j <= j0 + n; j++) { const a = hacher(i, j * 3 + 1); if (a > 0.72) continue; const x = (i + hacher(i + 1, j)) * p, z = (j + hacher(i, j + 1)) * p; if (P.proche(x, z).d < 5.4 || P.terre(x, z) < 2.6 || scenesPres.some((c) => Math.hypot(c.x - x, c.z - z) < 14.9)) continue; const y = P.hauteur(x, z); if (y < P.mer + 0.9) continue; const k = SOL[P.pays(x, z)], f = a < 0.12, or = P.pays(x, z) === 'vent' || P.pays(x, z) === 'feu', h = herbes[f ? 1 : or ? 2 : 0], l = 0.8 + a * 0.4; h.poser(x, y, z, a * 9, 0.7 + hacher(j, i) * 0.6, f ? [l, l, l] : or ? (P.pays(x, z) === 'feu' ? [1.2 * l, 0.6 * l, 0.5 * l] : [l, l, l]) : k.map((v) => v * l)); }
       for (const h of herbes) h.finir();
     }
   }
@@ -170,9 +171,11 @@ export function creerGrand(S) {
 
   /** La clairière d'un épisode : le décor, les objets et le personnage du dessin animé. On y découvre l'histoire, le film et la mission. */
   async function clairiere(l) {
-    const m = l.m, q = LIEUX[m.id] || { d: DECOR_PAYS[m.w], q: 'riko', l: (m.o || []).filter((o) => o.o).slice(0, 2).map((o) => ({ m: `objets-anim/${o.o}`, h: 1 })) }; scenes();
+    const m = l.m, q = { d: DECOR_PAYS[m.w], q: 'riko', ...LIEUX[m.id] }; if (!q.l?.length) q.l = (m.o || []).filter((o) => o.o).slice(0, 2).map((o) => ({ m: `objets-anim/${o.o}`, h: 1 })); scenes();
     const [cadre, d] = await Promise.all([S.sculpte('theatre', 11.7), decor(q.d)]); if (S.monde !== monde) return; const g = new THREE.Group(); g.add(new THREE.Mesh(toile, d.fond), new THREE.Mesh(plancher, d.sol)); g.children[1].receiveShadow = true; if (cadre) { cadre.position.z = 0.4; g.add(cadre); } S.poser(g, l.x, l.z, l.cap, 0.02);
     const place = (x, z) => [l.x + Math.cos(l.cap) * x + Math.sin(l.cap) * z, l.z - Math.sin(l.cap) * x + Math.cos(l.cap) * z]; for (const a of [-1.45, -0.95, -0.5, 0, 0.5, 0.95, 1.45]) S.mur(...place(Math.sin(a) * 8.3, -Math.cos(a) * 8.3), 1.35); S.mur(...place(-8.3, 0.4), 0.9); S.mur(...place(8.3, 0.4), 0.9);
+    // tout autour, le même décor en vrai 3D (tool/blender/decors_3d.py) : maisons, arbres, étals, rayonnages… et son sol
+    const autour = await charger(`/3d/aventure/scene-${q.d}.glb`).catch(() => null); if (S.monde !== monde) return; if (autour) { const o = autour.scene.clone(); o.traverse((x) => { if (x.isMesh) { x.castShadow = x.receiveShadow = true; x.material.envMapIntensity = 0.5; } }); S.poser(o, l.x, l.z, l.cap, 0); for (const [x, z, r] of MURS_DECORS[q.d] || []) S.mur(...place(x, z), r); }
     const enseigne = S.horsFilm(S.texte(m.t, `Saison ${+m.id.slice(1, 3)}, épisode ${+m.id.slice(4)}`, S.couleur(m.w))); enseigne.position.set(l.x, P.hauteur(l.x, l.z) + 13, l.z); enseigne.scale.multiplyScalar(1.35); monde.groupe.add(enseigne);
     const X = [2.6, -4.1, 4.9, 0.2], Z = [-2.6, -2.9, -3.9, -5]; await Promise.all(q.l.map(async (c, i) => { const h = borne((c.h || 0.7) * 2.4, 1.1, i ? 3 : 3.6), o = c.o ? fabriquer(c, h) : (await S.modele(c.m, h))?.objet; if (!o || S.monde !== monde) return; const [x, z] = place(X[i], Z[i]); S.poser(o, x, z, l.cap + (X[i] > 0 ? -0.25 : 0.25), 0.18); S.mur(x, z, 0.8); vivre(o, x, z); }));
     const p = await cherPerso(q.q); if (S.monde !== monde) return;

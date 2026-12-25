@@ -97,7 +97,7 @@ export function planifierGrand(villages) {
     const l = []; for (const c of candidats(i, 23).filter((q) => libre(q, 14)).sort((a, b) => a.r - b.r)) { if (!loin(c.x, c.z, toutes, 48) || !loin(c.x, c.z, lieux, 58)) continue; l.push({ x: c.x, z: c.z, cap: Math.atan2(c.ex - c.x, c.ez - c.z), pays: p }); toutes.push(l.at(-1)); }
     return [p, l];
   }));
-  for (const l of Object.values(clairieres)) for (const c of l) aplanir(c.x, c.z, 11);
+  for (const l of Object.values(clairieres)) for (const c of l) aplanir(c.x, c.z, 15);
   /** Une entrée de terre battue relie la route à chaque maison. */
   const caseEntree = new Map(); for (const e of entrees) for (let t = 0; t <= 1; t += 0.12) { const c = num(Math.floor(mix(e[0][0], e[1][0], t) / CASE), Math.floor(mix(e[0][1], e[1][1], t) / CASE)); for (const d of [-1000, -1, 0, 1, 1000]) { const l = caseEntree.get(c + d) || caseEntree.set(c + d, new Set()).get(c + d); l.add(e); } }
   const terre = (x, z) => { let d = 99; for (const [a, b] of caseEntree.get(num(Math.floor(x / CASE), Math.floor(z / CASE))) || []) { const dx = b[0] - a[0], dz = b[1] - a[1], t = borne(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)); d = Math.min(d, Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t)); } return d; };
