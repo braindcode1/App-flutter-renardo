@@ -57,7 +57,7 @@ const srv = createServer((q, a) => { const u = decodeURIComponent(q.url.split('?
   if (!f || !existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) })
 await new Promise(r => srv.listen(0, '127.0.0.1', r))
 const nav = [], lancer = async () => { const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); nav.push(b); return b }   // un navigateur par morceau : chacun a son propre moteur graphique
-const ouvrir = async () => { const p = await (await lancer()).newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.log('ERREUR', e.stack); process.exit(1) }); p.on('console', m => { if (m.type() == 'error' && !/404/.test(m.text())) console.log(m.text()) }); await p.goto(`http://127.0.0.1:${srv.address().port}/`); await p.waitForFunction('window.pret', null, { timeout: 300000 }); return p }
+const ouvrir = async () => { const p = await (await lancer()).newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: +process.env.E || 1 }); p.on('pageerror', e => { console.log('ERREUR', e.stack); process.exit(1) }); p.on('console', m => { if (m.type() == 'error' && !/404/.test(m.text())) console.log(m.text()) }); await p.goto(`http://127.0.0.1:${srv.address().port}/`); await p.waitForFunction('window.pret', null, { timeout: 300000 }); return p }
 const image = async (p, t) => { await p.evaluate(t => window.dessine(t), t); return p.screenshot({ type: 'jpeg', quality: 93 }) }
 const dos = mkdtempSync(join(tmpdir(), 'film-'))
 try {
