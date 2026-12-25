@@ -1,0 +1,48 @@
+{
+ "titre": "Les tournesols de minuit",
+ "lecon": 265,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… des tournesols ont fané. Dans un tableau.",
+  "n1": "Un peintre roux aimait tant le jaune qu'il en a fait des fleurs. Il s'appelait Vincent.",
+  "n2": {
+   "texte": "Vincent van Gogh a peint des tournesols dans un vase, avec beaucoup de jaune.",
+   "voix": "cours-265",
+   "phrases": [
+    3
+   ]
+  },
+  "n3": {
+   "texte": "Il posait la peinture en épaisseur, avec des coups de pinceau bien visibles.",
+   "voix": "cours-265",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": "Il les avait peints pour décorer la chambre d'un ami, qui allait arriver.",
+  "n5": "À minuit, dans le tableau, il y eut un peu de vent."
+ },
+ "Tournesols": {
+  "t1": "La brume a bu notre soleil. On ne sait même plus pour qui on a fleuri.",
+  "t2": "C'est propre. C'est plat. On dirait du papier peint.",
+  "t3": "Pour un ami ? Alors, il faut se tenir droit !"
+ },
+ "Lina": {
+  "l1": "Je fais tout doucement. Sans dépasser.",
+  "l2": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l3": "Plus épais ! Avec des traits qui bougent !"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  },
+  "o2": "Tout le pot est tombé. C'est épais.",
+  "o3": "J'aurais bien aimé être cet ami."
+ },
+ "Solène": {
+  "s1": "Du jaune, en pleine nuit. Merci, Vincent."
+ }
+}

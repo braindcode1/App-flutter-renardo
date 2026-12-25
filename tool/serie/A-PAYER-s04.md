@@ -19,4 +19,9 @@ Films réglés avec des voix d'attente. Aucun crédit dépensé. Une fois le bud
 | s04e13 | Les trois gouttes | oui | 775 |
 | s04e14 | Le violet qui n'existait pas | oui | 592 |
 | s04e15 | Le lac froid et la maison chaude | oui | 677 |
-| **Total** | 15 épisodes | | **12 398** |
+| s04e16 | Le visage qui manquait au musée | oui | 768 |
+| s04e17 | Les tournesols de minuit | oui | 626 |
+| s04e18 | Le pont vert et les nénuphars | oui | 726 |
+| s04e19 | Le cheval sur le mur | oui | 749 |
+| s04e20 | Vingt-quatre images par seconde | oui | 662 |
+| **Total** | 20 épisodes | | **15 929** |
