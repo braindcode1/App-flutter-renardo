@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/paquets-de-dix.js
 // Jeu — Les paquets de dix (maths, après la leçon « Dizaines et unités »).
 // Des pommes arrivent en vrac sur une nappe. L'enfant fait des paquets de 10 : chaque paquet part dans un panier,
@@ -6,6 +7,8 @@
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée. Paniers et nappe sont dessinés en code ;
 // les pommes sont l'objet officiel « pomme », le pommier est l'objet animé officiel « arbre » (décor).
 const MANCHES = 6;
+export const uniteDistincte=(d,tirage)=>{const a=1+tirage(8);return a>=d?a+1:a;};
+
 const IDEE = "Dix pommes, c'est une dizaine. Dans 47, le 4 compte les paquets de dix et le 7 compte les pommes toutes seules.";
 
 export default {
@@ -13,6 +16,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'paquets-de-dix');
     api.cadrer({ debout: [[0, 8, 9], [0, 0.5, 0]], couche: [[0, 6.5, 9.5], [0, 0.5, 0]] });
 
     await api.chargerObjets(['pomme'], 0.24);
@@ -72,8 +76,7 @@ export default {
     // ---------- tirage : 6 nombres de 11 à 99, dizaines toutes différentes (de plus en plus grandes),
     // unités de 1 à 9, différentes des dizaines (pour que le nombre « inversé » soit un vrai piège)
     const tirage = api.melanger([1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, MANCHES).sort((a, b) => a - b).map((dz) => {
-      let un;
-      do { un = 1 + api.hasard(9); } while (un === dz);
+      const un=uniteDistincte(dz,api.hasard);
       return { d: dz, u: un };
     });
 
@@ -87,11 +90,11 @@ export default {
     };
 
     const s = (k) => (k > 1 ? 's' : '');
-    let manche = -1, juste = 0, phase = 'attente', libre = false;
+    let manche = -1, juste = 0, phase = 'attente', libre = false, erreur=false;
     let d = 0, u = 0, n = 0, faits = 0, tas = [], choix = [], bon = -1;
 
     const exposer = () => {
-      window.__paquetsDeDix = { manche, phase, libre, n, bon, choix: [...choix], paniers: faits };
+      window.__paquetsDeDix = { manche, phase, libre, n, bon, choix: [...choix], paniers: faits, erreur };
     };
 
     const resume = () => `${d} panier${s(d)} de dix et ${u} pomme${s(u)} toute${s(u)} seule${s(u)} : ${d} dizaine${s(d)} et ${u} unité${s(u)}, c'est ${n}.`;
@@ -120,7 +123,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       ({ d, u } = tirage[manche]);
       n = 10 * d + u;
@@ -209,7 +212,7 @@ export default {
       api.boutons([]);
       hud.temps((manche + 1) / MANCHES);
       if (i === bon) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau(`Bravo ! ${n}`, '#2E8B57', 1200);
         hud.question(`${d} dizaine${s(d)} et ${u} unité${s(u)} : ${n} = ${d * 10} + ${u}`);
         api.dire(`Bravo ! ${d} dizaine${s(d)} et ${u} unité${s(u)}, ça fait ${n}. ${n}, c'est ${d * 10} plus ${u}.`);
@@ -225,7 +228,11 @@ export default {
         api.dire(`Tu as choisi ${x}. ${e}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         pommier?.reagir(false);
-        api.apres(8, finManche);
+        erreur=true;api.apres(3.2,()=>{
+          phase='nombre';hud.question('À toi : dizaines puis unités.');
+          const couleurs=['bleu','violet','encre'];api.boutons(choix.map((x,j)=>({html:String(x),classe:couleurs[j],action:()=>repondre(j),touche:String(j+1)})));
+          libre=true;exposer();
+        });
       }
     };
 

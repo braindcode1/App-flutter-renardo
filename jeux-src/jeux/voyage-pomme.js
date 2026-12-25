@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/voyage-pomme.js
 // Jeu — Le voyage de la pomme (biologie, leçon 208 « Le trajet des aliments : la digestion »).
 // Un tube digestif schématique est dessiné en code sur un grand tableau : bouche, œsophage, estomac, intestin grêle,
@@ -8,10 +9,10 @@
 
 const ETAPES = [
   { id: 'bouche', nom: 'Bouche', le: 'la bouche', dans: 'dans la bouche', route: 'Tout commence dans la bouche.', role: 'broie' },
-  { id: 'oesophage', nom: 'Œsophage', le: "l'œsophage", dans: "dans l'œsophage", route: "Tu avales : la pomme descend dans l'œsophage.", role: 'descend' },
+  { id: 'oesophage', nom: 'Œsophage', court:'Œsoph.', le: "l'œsophage", dans: "dans l'œsophage", route: "Tu avales : la pomme descend dans l'œsophage.", role: 'descend' },
   { id: 'estomac', nom: 'Estomac', le: "l'estomac", dans: "dans l'estomac", route: "L'œsophage mène la pomme jusqu'à l'estomac.", role: 'malaxe' },
-  { id: 'grele', nom: 'Intestin grêle', le: "l'intestin grêle", dans: "dans l'intestin grêle", route: "Après l'estomac, la pomme va dans l'intestin grêle.", role: 'sang' },
-  { id: 'gros', nom: 'Gros intestin', le: 'le gros intestin', dans: 'dans le gros intestin', route: 'Ce qui ne sert pas va ensuite dans le gros intestin.', role: 'restes' },
+  { id: 'grele', nom: 'Intestin grêle', court:'Grêle', le: "l'intestin grêle", dans: "dans l'intestin grêle", route: "Après l'estomac, la pomme va dans l'intestin grêle.", role: 'sang' },
+  { id: 'gros', nom: 'Gros intestin', court:'Gros int.', le: 'le gros intestin', dans: 'dans le gros intestin', route: 'Ce qui ne sert pas va ensuite dans le gros intestin.', role: 'restes' },
 ];
 const ROLES = {
   broie: { btn: 'On broie', fait: 'Dans la bouche, les dents broient et la salive mouille la nourriture.', ailleurs: 'On broie dans la bouche, avec les dents.' },
@@ -19,7 +20,7 @@ const ROLES = {
   malaxe: { btn: 'Ça malaxe', fait: "L'estomac malaxe les aliments, comme un pétrin.", ailleurs: "C'est l'estomac qui malaxe." },
   sang: { btn: 'Vers le sang', fait: "Dans l'intestin grêle, les nutriments passent dans le sang. Le sang les apporte à tout le corps.", ailleurs: "Les nutriments passent dans le sang dans l'intestin grêle." },
   restes: { btn: 'Les restes', fait: "Ce qui ne sert pas va dans le gros intestin, puis sort par l'anus : ce sont les selles.", ailleurs: 'Les restes vont dans le gros intestin.' },
-  respire: { btn: 'On respire', ailleurs: "On respire avec les poumons : les aliments n'y vont jamais !" },
+  respire: { btn: 'On respire', ailleurs: "On respire avec les poumons : normalement les aliments empruntent l'œsophage." },
 };
 const IDEE = 'La digestion transforme les aliments en tout petits morceaux utiles à ton corps. Guide la pomme dans le tube digestif !';
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1');
@@ -29,6 +30,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'voyage-pomme');
     api.cadrer({ debout: [[0.55, 5.05, 11.5], [0.55, 4.75, 0]], couche: [[0.55, 4.3, 9.6], [0.55, 4.0, 0]] });
     await api.chargerObjets(['pomme'], 0.5);
 
@@ -178,10 +180,10 @@ export default {
     // ---------- déroulé
     const manches = [];
     ETAPES.forEach((e, k) => { manches.push({ type: 'route', k }); manches.push({ type: 'role', k }); });
-    let m = -1, juste = 0, ouvert = false, fini = false, bon = -1, choix = [], els = [], question = '', surbrillance = [], t = 0;
+    let m = -1, juste = 0, ouvert = false, fini = false, bon = -1, choix = [], els = [], question = '', surbrillance = [], t = 0, erreur=false;
 
     const exposer = () => {
-      const d = { ouvert, fini, manche: m, bon, nb: choix.length, type: manches[m]?.type || null };
+      const d = { ouvert, fini, manche: m, bon, nb: choix.length, type: manches[m]?.type || null, erreur };
       window['__voyage-pomme'] = d;
       window.__voyagePomme = d;
     };
@@ -246,14 +248,14 @@ export default {
     };
 
     const nouvelle = () => {
-      m++;
+      m++; erreur=false;
       if (m >= manches.length) return finir();
       const { type, k } = manches[m];
       const e = ETAPES[k];
       if (type === 'route') {
         surbrillance = [];
-        const autres = api.melanger(ETAPES.map((x, j) => ({ btn: x.nom, j })).filter((c) => c.j !== k && c.j !== k - 1)).slice(0, 2);
-        choix = api.melanger([{ btn: e.nom, j: k }, { btn: 'Poumons', j: -1 }, ...autres]);
+        const autres = api.melanger(ETAPES.map((x, j) => ({ btn: x.court||x.nom, j })).filter((c) => c.j !== k && c.j !== k - 1)).slice(0, 2);
+        choix = api.melanger([{ btn: e.court||e.nom, j: k }, { btn: 'Poumons', j: -1 }, ...autres]);
         bon = choix.findIndex((c) => c.j === k);
         question = k === 0 ? 'Voici la pomme ! Par où entre-t-elle ?' : `Après ${ETAPES[k - 1].le}, où va la pomme ?`;
       } else {
@@ -288,7 +290,7 @@ export default {
         if (ok) texte = e.route;
         else {
           const c = choix[i];
-          const debut = c.j === -1 ? 'Les aliments ne vont jamais dans les poumons !'
+          const debut = c.j === -1 ? "Normalement, les aliments descendent dans l'œsophage, pas vers les poumons !"
             : c.j > k ? `Pas encore ${ETAPES[c.j].dans} !` : `La pomme est déjà passée ${ETAPES[c.j].dans}.`;
           texte = `${debut} ${e.route}`;
         }
@@ -298,7 +300,7 @@ export default {
       hud.temps((m + 1) / manches.length);
       hud.question(nb(texte));
       if (ok) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 900);
         api.dire(`Bravo ! ${texte}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
@@ -306,6 +308,8 @@ export default {
         hud.bandeau(`C'était : ${choix[bon].btn}`, '#C0392B', 1800);
         api.dire(`Pas tout à fait. ${texte}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        erreur=true;await api.attendre(3.2);
+        els.forEach(el=>{el.classList.remove('vert','rouge');el.style.opacity='';});hud.question(nb(question));ouvert=true;exposer();return;
       }
       if (type === 'route') {
         surbrillance = [e.id];

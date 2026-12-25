@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/mercado-comida.js
 // Jeu — El mercado (espagnol, leçon 190 « La comida : ce que j'aime manger »).
 // Au marché, six caisses dessinées en code portent chacune un aliment (objets animés officiels pain, orange, banane,
@@ -5,7 +6,7 @@
 // Le cochon ou la poule dit en espagnol ce qu'il aime (« ¡Me gusta la fresa! »). L'enfant touche la bonne caisse :
 // l'aliment file dans le panier du client. Une erreur est expliquée (« No me gusta el limón » : ici, c'est le citron).
 // Pas de chrono, pas de vies. La voix du téléphone est française : on lui fait lire la prononciation de la leçon.
-const ALIMENTS = [
+export const ALIMENTS = [
   { id: 'pan', es: 'el pan', son: 'èl pann', fr: 'le pain', modele: 'pain' },
   { id: 'manzana', es: 'la manzana', son: 'la mann-ssa-na', fr: 'la pomme', officiel: 'pomme' },
   { id: 'naranja', es: 'la naranja', son: 'la na-rann-kha', fr: "l'orange", modele: 'orange' },
@@ -19,11 +20,16 @@ const IDEE_DITE = "En espagnol, pour dire j'aime, on dit : mé gouss-ta. Et pour
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const majuscule = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
+export function tirageMarche(melanger){
+ for(let essai=0;essai<30;essai++){const l=melanger([...ALIMENTS,...melanger(ALIMENTS).slice(0,2)]);if(l.every((a,i)=>i===0||a!==l[i-1]))return l;}
+ return [...ALIMENTS,ALIMENTS[0],ALIMENTS[1]];
+}
 export default {
   id: 'mercado-comida',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'mercado-comida');
     api.cadrer({ debout: [[0, 6.2, 11.5], [0, 1.3, 0]], couche: [[0, 5, 10.5], [0, 1.7, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -165,19 +171,13 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // ---------- déroulé
-    const tirage = (() => {
-      for (let essai = 0; essai < 60; essai++) {
-        const l = api.melanger([...ALIMENTS, ...api.melanger(ALIMENTS).slice(0, MANCHES - ALIMENTS.length)]);
-        if (l.every((a, i) => i === 0 || a !== l[i - 1])) return l;
-      }
-      return api.melanger([...ALIMENTS, ...ALIMENTS]).slice(0, MANCHES);
-    })();
-    let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, client = null, demande = null, temps = 0;
+    const tirage=tirageMarche(api.melanger);
+    let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, client = null, demande = null, temps = 0, erreur=false;
 
     const exposer = () => {
       camera.updateMatrixWorld();
       window.__mercado = {
-        ouvert, fini, manche, bon,
+        ouvert, fini, manche, bon, erreur,
         points: postes.map((p) => {
           const v = new THREE.Vector3(p.x, p.y + 0.24, p.z).project(camera);
           return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -236,7 +236,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       const a = tirage[manche];
       client = CLIENTS[manche % 2];
@@ -268,7 +268,7 @@ export default {
       hud.temps((manche + 1) / MANCHES);
       api.tween(p.caisse.position, { y: p.y + 0.3 }, 0.2, 'sortie').then(() => api.tween(p.caisse.position, { y: p.y }, 0.4, 'rebond'));
       if (i === bon) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(nb(`${majuscule(a.es)} (${a.son}), c'est ${a.fr}. Dans le panier !`));
         api.dire(`Bravo ! ${a.son}, c'est ${a.fr}.`);
@@ -286,12 +286,7 @@ export default {
         hud.question(nb(`« No me gusta ${faux.a.es}. » Ici, c'est ${faux.a.fr}. ${majuscule(a.es)}, c'est ${a.fr} !`));
         api.dire(`Ici, c'est ${faux.a.fr} : ${faux.a.son}. Et ${a.son}, c'est ${a.fr}. Regarde le panier !`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(3, () => {
-          api.etinceler(new THREE.Vector3(p.x, p.y + 0.6, p.z + 0.4));
-          livrer(p, c);
-          api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
-        });
-        api.apres(6.5, nouvelle);
+        erreur=true;api.apres(3,()=>{hud.question(demande.ecrit);ouvert=true;exposer();});
       }
     };
 

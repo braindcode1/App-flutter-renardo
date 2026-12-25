@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/rampe-inclinee.js
 // Jeu — La rampe (technologie, leçon « Le plan incliné »).
 // Une caisse doit monter sur un quai. Deux rampes sont posées contre le quai : une courte et raide (d'un côté),
@@ -11,7 +12,7 @@ const H = 1.0; // hauteur du quai (m)
 const C = 0.42; // côté de la caisse (m)
 const RAIDES = [0.6, 0.7, 0.8, 0.9]; // longueur au sol des rampes raides
 const DOUCES = [1.8, 1.9, 2.0, 2.2]; // longueur au sol des rampes douces
-const IDEE = "Un plan incliné, c'est une pente entre le bas et le haut. Avec une rampe, on force moins, mais le chemin est plus long.";
+const IDEE = "Un plan incliné, c'est une pente entre le bas et le haut. Dans ce modèle sans frottement, une rampe demande moins d'effort, mais le chemin est plus long.";
 
 // critere : 'moins' = l'effort le plus petit, 'plus' = l'effort le plus grand, 'court' = le chemin le plus court
 const TYPES = {
@@ -30,6 +31,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'rampe-inclinee');
     api.cadrer({ debout: [[0, 4.2, 10], [0, 2.8, 0]], couche: [[0, 3.2, 8.5], [0, 1.4, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -64,13 +66,13 @@ export default {
     api.boutons([]);
 
     const plan = ['moins', ...api.melanger(['court', 'plus', 'fauteuil', 'moins3', 'court3', 'plus3', 'lacets'])];
-    let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], suivi = null, fini = false, ch = null;
+    let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], suivi = null, fini = false, ch = null, erreur=false;
 
     api.touchable(renard.groupe, () => {
       if (ouvert && plan[manche]) { api.dire(TYPES[plan[manche]].q); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
     });
 
-    const exposer = () => { window.__rampe = { ouvert, fini, manche, bon, nb: choix.length }; };
+    const exposer = () => { window.__rampe = { ouvert, fini, manche, bon, nb: choix.length, erreur }; };
 
     /** Le quai et deux rampes (une raide, une douce, côtés au hasard), centrés à l'écran. */
     const construire = () => {
@@ -184,7 +186,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       const type = TYPES[plan[manche]];
       construire();
@@ -222,7 +224,7 @@ export default {
         const ok = i === bon;
         const t = 'Les lacets font une pente douce : on force moins, mais la route est plus longue.';
         if (ok) {
-          hud.score(++juste);
+          if(!erreur) hud.score(++juste);
           hud.bandeau('Bravo !', '#2E8B57', 1000);
           hud.question(t);
           api.dire(`Bravo ! ${t}`);
@@ -233,7 +235,7 @@ export default {
           api.dire(`Pas tout à fait. Les lacets rallongent la route. ${t}`);
           api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         }
-        api.apres(ok ? 5 : 6.5, nouvelle);
+        if(ok)api.apres(5,nouvelle);else {erreur=true;api.apres(3.2,()=>{hud.question(type.q);ouvert=true;exposer();});}
         return;
       }
 
@@ -246,7 +248,7 @@ export default {
       if (plan[manche] === 'fauteuil') ex += ' Les rampes pour fauteuil ont une pente douce.';
       const mesure = (x) => `effort ${effort(x)} sur 10, chemin ${virgule(x.L)} m`;
       if (i === bon) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         api.etinceler(new THREE.Vector3(ch.x0, H + C + 0.2, 0.3));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`${cap(o.nom)} : ${mesure(o)}. ${ex}`);
@@ -258,7 +260,7 @@ export default {
         hud.question(`Il fallait ${b.nom} : ${mesure(b)}. ${ex}`);
         api.dire(`Pas tout à fait. ${cap(o.nom)} : ${mesure(o)}. La bonne réponse, c'était ${b.nom}. ${ex}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(7, nouvelle);
+        erreur=true;api.apres(3.4,()=>{caisse.position.set(ch.x0,C/2,1.5);caisse.rotation.set(0,0,0);suivi=null;hud.jauge(null);hud.question(type.q);ouvert=true;exposer();});
       }
     };
 

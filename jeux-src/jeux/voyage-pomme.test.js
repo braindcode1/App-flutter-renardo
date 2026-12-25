@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/voyage-pomme.test.js
 // Une partie complète : dix manches ; la 3e et la 6e sont ratées exprès (pour voir l'explication).
 const path = require('path');
@@ -11,7 +12,13 @@ module.exports = async (page) => {
     await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
     if (m === 5) {
       await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'voyage-pomme-erreur.png') });
+      await H.capturer(page,'voyage-pomme','erreur');
+    }
+    if(m===2||m===5){
+      await page.waitForFunction(([k,n])=>window[k]?.ouvert&&window[k].manche===n&&window[k].erreur,['__voyagePomme',m],{timeout:60000});
+      const r=await page.evaluate(k=>window[k],'__voyagePomme');
+      await page.locator('#bas button').nth(r.bon).click();
     }
   }
+  await H.fin(page,'voyage-pomme',8);
 };
