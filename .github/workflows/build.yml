@@ -85,7 +85,7 @@ jobs:
           flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }}
           cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
           bash tool/alleger-aab.sh dist/renardeau-payant.aab android/app/upload-keystore.jks symboles.zip
-          test "$(stat -c %s dist/renardeau-payant.aab)" -lt 510000000 || { echo "::error::Le bundle dépasse 510 Mo : l'envoi à Google Play sera refusé"; exit 1; }
+          test "$(stat -c %s dist/renardeau-payant.aab)" -lt 500000000 || { echo "::error::Le bundle dépasse 500 Mo : l'envoi à Google Play sera refusé"; exit 1; }
 
       - name: Nettoyage de la clé
         if: always()
