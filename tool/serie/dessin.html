@@ -71,7 +71,7 @@ function ou(A, t) {
   const c = A.x.chemin, v = new T.Vector3(c[0][1], c[0][3] || 0, c[0][2]); let s = 0, dir = null, elan = 0, vit = 0
   for (let i = 1; i < c.length; i++) { const [a, x, z, y = 0] = c[i - 1], [b, X, Z, Y = 0] = c[i]; if (X == x && Z == z && Y == y) continue; const l = Math.hypot(X - x, Z - z), d = b - a; if (t < a - .3) break
     const ac = Math.min(.35, d / 3), q = bo(t - a, 0, d), k = (q < ac ? q * q / 2 / ac : q < d - ac ? q - ac / 2 : d - ac - (d - q) ** 2 / 2 / ac) / (d - ac)   // départ et arrêt doux, vitesse égale entre les deux
-    if (t >= a) { v.set(mix(x, X, k), mix(y, Y, k), mix(z, Z, k)); s += l * k } if (l > .05) { const e = lisse((t - a + .12) / .3) * lisse((b - t + .12) / .3); if (e > elan) { elan = e; dir = Math.atan2(X - x, Z - z); vit = l / (d - ac) } } }
+    if (t >= a) { v.set(mix(x, X, k), mix(y, Y, k), mix(z, Z, k)); s += l * k } if (l > .05 && !A.x.droit) { const e = lisse((t - a + .12) / .3) * lisse((b - t + .12) / .3); if (e > elan) { elan = e; dir = Math.atan2(X - x, Z - z); vit = l / (d - ac) } } }
   return { v, s, dir, elan, vit }
 }
 const cible = (E, A, t) => { // vers où il regarde : la personne qui parle, ou ce que dit le scénario
