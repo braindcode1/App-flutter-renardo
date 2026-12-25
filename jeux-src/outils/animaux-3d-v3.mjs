@@ -1,8 +1,9 @@
 // Générateur des 8 animaux de la forêt, copié du dépôt renardeau-3d-co-op (animaux-3d-v3/gen-v3.mjs).
-// Dans Renardeau, l'écureuil a ensuite été repeint en gris au ventre blanc (matériaux du GLB) : pas d'écureuil roux.
+// L’écureuil est gris au ventre blanc, comme dans les ressources officielles.
 import * as THREE from 'three';
 import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
 import fs from 'fs';
+import {sphere, softCone, role, face as faceStudio, sourire, peintureVentre, finitionGLB, details} from './animaux-finition.mjs';
 
 // RENARDEAU — ANIMAUX DE LA FORÊT (version 3). Même principe que animaux-3d-v2/gen-v2.mjs.
 globalThis.FileReader = class {
@@ -10,15 +11,15 @@ globalThis.FileReader = class {
   readAsDataURL(b){ b.arrayBuffer().then(r=>{ this.result='data:'+b.type+';base64,'+Buffer.from(r).toString('base64'); this.onloadend&&this.onloadend(); }); }
 };
 
-const SPH = new THREE.SphereGeometry(1, 32, 20);
-const CONE = new THREE.ConeGeometry(1, 2, 28);
+const SPH = sphere;
+const CONE = softCone;
 const CYL = new THREE.CylinderGeometry(1, 1, 2, 28);
 const BOX = new THREE.BoxGeometry(1, 1, 1);
 const mats = {};
-const mat = (c, rough=0.38) => mats[c+rough] ||= Object.assign(new THREE.MeshStandardMaterial({ color: new THREE.Color(c), roughness: rough, metalness: 0 }), { name: 'mat_'+c.replace('#','') });
+const mat = (c, rough, type) => { const r=rough??(type==='fini'?.40:type==='peau'?.64:.76); return mats[c+r+type] ||= Object.assign(new THREE.MeshStandardMaterial({ color: new THREE.Color(c), roughness: r, metalness: 0 }), { name: type+'_'+c.replace('#','') }); };
 let uid = 0;
 function mesh(geo, color, p=[0,0,0], s=[1,1,1], r=[0,0,0], parent, rough) {
-  const m = new THREE.Mesh(geo, mat(color, rough));
+  const m = new THREE.Mesh(geo, mat(color, rough, role(parent,geo,color,s,rough,p)));
   m.name = 'm' + (uid++);
   m.position.set(...p); m.scale.set(...(typeof s==='number'?[s,s,s]:s)); m.rotation.set(...r);
   parent && parent.add(m); return m;
@@ -38,22 +39,8 @@ function rig(name, headPos){
   return { root, corps, inner, tete };
 }
 // big cute face on a head group; z = front surface distance
-function face(tete, { z=0.36, y=0.04, dx=0.17, size=0.115, cheek='#ff8fa8', cheekY=-0.1, cheekX=0.27, cheekZ, browDz=0.025 }={}){
-  for (const sx of [-1,1]) {
-    const eye=grp(sx<0?'OeilG':'OeilD',[sx*dx,y,z],tete);
-    sph('#fffdf8',[0,0,0],[size*1.1,size*1.28,size*0.72],eye,null,0.25);
-    sph('#704333',[0,-0.006,size*0.44],[size*0.75,size*0.93,size*0.43],eye,null,0.2);
-    sph('#201b30',[0,-0.003,size*0.7],[size*0.57,size*0.76,size*0.24],eye,null,0.2);
-    sph('#ffffff',[-size*0.23,size*0.35,size*0.88],size*0.24,eye,null,0.15);
-    sph('#ffffff',[size*0.25,-size*0.3,size*0.9],size*0.1,eye,null,0.15);
-    sph('#473040',[sx*dx,y+size*1.62,z-browDz],[size*0.58,0.017,0.018],tete,[0,0,-sx*0.16]);
-    if (cheek) sph(cheek,[sx*cheekX,y+cheekY,(cheekZ??z-0.06)],[0.085,0.047,0.033],tete);
-  }
-}
-function smile(tete,y,z,w=0.07){
-  const curve=new THREE.QuadraticBezierCurve3(new THREE.Vector3(-w,y+0.018,z),new THREE.Vector3(0,y-w*0.65,z+0.012),new THREE.Vector3(w,y+0.018,z));
-  mesh(new THREE.TubeGeometry(curve,16,0.009,6,false),'#4a263b',[0,0,0],1,[0,0,0],tete);
-}
+function face(tete,options){ faceStudio(tete,options,grp); }
+function smile(tete,y,z,w=.07){ sourire(tete,y,z,w); }
 function feet(inner, color, pts, s=[0.13,0.08,0.17]){ pts.forEach(p=>sph(color,p,s,inner)); }
 // --- petits outils de la version 3 ---
 // profondeur de la surface d'une tête ellipsoïdale au point (x, y)
@@ -162,7 +149,7 @@ animals.herisson = () => { const C='#dba264', L='#f8e2b8', D='#6b4226', H=[0.44,
   };
   return R; };
 
-animals.ecureuil = () => { const C='#e9823a', L='#fff0d4', D='#b9571f', H=[0.42,0.39,0.38];
+animals.ecureuil = () => { const C='#92939b', L='#f6f1e8', D='#65666e', H=[0.42,0.39,0.38];
   const R = rig('Ecureuil',[0,0.97,0.08]);
   named(sph(C,[0,0.45,0],[0.44,0.45,0.4],R.inner),'CorpsPrincipal'); sph(L,[0,0.4,0.13],[0.31,0.33,0.3],R.inner);
   named(sph(C,[0,0,0],H,R.tete),'TetePrincipale');
@@ -331,10 +318,12 @@ fs.mkdirSync('out-v3',{recursive:true});
 const exporter = new GLTFExporter();
 for (const [key, build] of Object.entries(animals)) {
   const R = build();
+  peintureVentre(R,key);
+  details(R,key);
   // Tête plus grande, comme pour la version 2.
   R.tete.scale.setScalar(1.13);
   R.tete.position.y += 0.045;
-  R.root.userData={version:3,serie:'foret',style:'jouet-cartoon',public:'enfants',units:'metres'};
+  R.root.userData={version:3,serie:'foret',style:'studio-anime',public:'enfants',units:'metres'};
   const anims=[];
   for (const [name,[dur,spec]] of Object.entries(specs())) { Object.assign(spec, R.extra?.[name]||{}); anims.push(clip(name,dur,spec,R)); }
   // Les bras bougent dans toutes les animations sauf Repos (comme la version 2).
@@ -367,6 +356,6 @@ for (const [key, build] of Object.entries(animals)) {
   R.root.updateMatrixWorld(true);
   const scene = new THREE.Scene(); scene.name = R.root.name; scene.add(R.root);
   const buf = await new Promise((res,rej)=>exporter.parse(scene,res,rej,{binary:true,animations:anims}));
-  fs.writeFileSync(`out-v3/${key}.glb`, Buffer.from(buf));
+  fs.writeFileSync(`out-v3/${key}.glb`, finitionGLB(buf));
   console.log(key, (buf.byteLength/1024).toFixed(0)+' KB', anims.map(a=>a.name+':'+a.tracks.length).join(' '));
 }

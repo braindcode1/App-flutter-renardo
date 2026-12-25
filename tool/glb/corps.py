@@ -97,6 +97,37 @@ def corps(f):
     if veg:
         V += [Vol('c', P['Hips']+[0, -.01, 0], P['Spine1'], 'Hips', .03, 'habit', .062, .054), Vol('c', P['Spine1'], P['Spine2']+[0, .02, 0], 'Spine2', .03, 'habit', .054, .046), Vol('c', P['Spine2'], P['Head'], 'Neck', .02, 'poil', .032, .032)]
         for b in f['fruit']: V.append(Vol('e', (x+b[0], y+b[1], z+b[2]), b[3:6], 'Head', b[6] if len(b) > 6 else .012, 'fruit', rot=rz(b[7]) if len(b) > 7 else None))
+        # Sculpture faciale intégrée à la peau du fruit. La profondeur est calculée
+        # sur le champ réel (racines, fruits en grappes ou aplatis), et non sur
+        # une sphère générique. Ces volumes restent attachés à Head.
+        if f.get('relief_visage', True):
+            fruits = [v for v in V if v.z == 'fruit']
+            ex, ey, re = f['yeux']; bx, by, bw = f['bouche']
+            def devant(xx, yy):
+                zs = np.linspace(z+rz_*2.0, z-rz_*1.1, 120)
+                points = np.column_stack((np.full_like(zs, xx), np.full_like(zs, yy), zs))
+                inside = champ(fruits, points) <= 0
+                hits = np.where(inside)[0]
+                if not hits.size or hits[0] == 0: return None
+                k = hits[0]; a, b = zs[k], zs[k-1]
+                for _ in range(10):
+                    m = (a+b)*.5
+                    if champ(fruits, np.array([[xx, yy, m]]))[0] <= 0: a = m
+                    else: b = m
+                return (a+b)*.5
+            ny = by+.48*(ey-by); nz = devant(bx, ny)
+            if nz is not None:
+                # Petit nez doux. L'arête et les ailes sont unies au corps,
+                # aucune sphère séparée ni truffe sombre de mammifère.
+                V += [Vol('e', (bx, ny+.07*re, nz-.15*re), (.33*re, .25*re, .31*re), 'Head', .17*re, 'fruit')]
+                for side in (-1, 1):
+                    xx = bx+side*.21*re; zz = devant(xx, ny-.10*re)
+                    if zz is not None: V.append(Vol('e', (xx, ny-.10*re, zz-.17*re), (.16*re, .11*re, .20*re), 'Head', .13*re, 'fruit'))
+            # Pommettes douces et légèrement bombées, sous et à l'extérieur des yeux.
+            for side in (-1, 1):
+                xx, yy = bx+side*(ex+.37*re), by+.25*(ey-by); zz = devant(xx, yy)
+                if zz is not None:
+                    V.append(Vol('e', (xx, yy, zz-.41*re), (.60*re, .50*re, .49*re), 'Head', .24*re, 'fruit'))
     else:
         g = f.get('ventre', (.135, .150, .120)); hy = P['Hips'][1]
         V += [Vol('e', (0, hy+.035, .008), g, 'Hips', .06, 'tronc'), Vol('e', (0, hy+.13, .004), (g[0]*.92, g[1]*.80, g[2]*.90), 'Spine1', .08, 'tronc'),
