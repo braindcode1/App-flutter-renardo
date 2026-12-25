@@ -1,5 +1,5 @@
 // Saison 5, épisode 11 : Le thermomètre qui avait chaud (leçon 227 : mesurer la température, lire à hauteur des yeux, degrés Celsius).
-import { decor, eleve, carte, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { decor, eleve, carte, objet, son, musique, REPLIQUES } from '../commun.mjs'
 const place = { decor: decor('marche', .6) }, thermo = (p, o = {}) => objet('thermometre_s05e11', p, { tetu: false, borne: 50, niv: 40, ...o }), canard = (p, o = {}) => carte('savoirnager', .8, p, { borne: 55, ...o }), theiere = (p, o = {}) => objet('theiere_s05e11', p, { h: .32, ...o }), tab = p => objet('tabouret_s05e11', p), echarpe = o => objet('echarpe_s05e11', [0, 0], { sur: 'colvert', haut: .63, r: .1, ...o }), bouee = o => objet('bouee_s05e11', [0, 0], { sur: 'colvert', haut: .33, r: .2, ...o })
 export default {
   titre: 'Le thermomètre qui avait chaud', voix: REPLIQUES + '/s05e11', musique: musique('conte'), volume: .36,

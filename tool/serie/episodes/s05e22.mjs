@@ -1,5 +1,5 @@
 // Saison 5, épisode 22 : Le rendez-vous de huit heures et demie (leçon 146 : la petite aiguille dit l'heure, la grande les minutes ; sur le six, c'est la demie).
-import { decor, eleve, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { decor, eleve, objet, effet, musique, REPLIQUES } from '../commun.mjs'
 const jardin = { decor: decor('jardin-fleurs', .56) }, hor = (p, o = {}) => objet('horloge_s05e22', p, { h: 1.75, tetu: true, borne: 40, ...o }), merle = (p, o = {}) => objet('merle_s05e22', p, { h: .42, tetu: true, ...o }), bouq = (p, o = {}) => objet('bouquet_s05e22', p, { h: .34, tetu: true, ...o })
 const anatole = (p, o = {}) => objet('bonhomme_s05e17', p, { h: 1.3, corps: '#4a7a5a', boutons: '#f0d9a0', cheveux: '#e8e2da', moustache: '#e8e2da', sourcils: '#c9c2b8', chapeau: 'feutre', couvre: '#6b4a34', ruban: '#ffc94a', humeur: 'content', borne: 40, tetu: false, ...o })
 const eglantine = (p, o = {}) => objet('bonhomme_s05e17', p, { h: 1.24, corps: '#d9607a', boutons: '#fff3d6', cheveux: '#f3ece6', sourcils: '#c9a8a0', lunettes: '#a8447a', chapeau: 'feutre', couvre: '#f0d9a0', ruban: '#d9607a', pantalon: '#8a4a6a', souliers: '#a8447a', humeur: 'content', borne: 40, tetu: false, ...o })

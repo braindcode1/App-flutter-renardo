@@ -1,5 +1,5 @@
 // Saison 5, épisode 23 : Le goûter des treize brigands (leçon 149 : partager en parts égales, c'est diviser ; 27 = 13 × 2 + 1).
-import { decor, eleve, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { decor, eleve, objet, effet, musique, REPLIQUES } from '../commun.mjs'
 const grotte = { decor: decor('grotte', .6) }, bande = (p, o = {}) => objet('bande_s05e23', p, { h: .98, tetu: true, borne: 40, ...o }), table = (p, o = {}) => objet('table_s05e23', p, { h: .82, tetu: true, borne: 40, ...o }), bis = (p, o = {}) => objet('biscuit_s05e23', p, { h: .4, tetu: false, borne: 60, ...o })
 const chef = (p, o = {}) => objet('bonhomme_s05e17', p, { h: 1.42, corps: '#8a3f3a', ceinture: '#3a2418', boutons: false, cheveux: '#3a2a26', barbe: '#3a2a26', chapeau: 'feutre', couvre: '#2f3350', ruban: '#ffc94a', pantalon: '#4a3a2a', humeur: 'content', borne: 40, tetu: false, ...o })
 const petit = (p, o = {}) => objet('bonhomme_s05e17', p, { h: .92, corps: '#3f8f6a', ceinture: '#4a2f1a', boutons: false, cheveux: '#d9743a', chapeau: 'bonnet', couvre: '#e8a92c', pantalon: '#5a4a7a', humeur: 'content', borne: 40, tetu: false, ...o })
