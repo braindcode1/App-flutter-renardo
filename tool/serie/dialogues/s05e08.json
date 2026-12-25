@@ -1,0 +1,80 @@
+{
+ "titre": "La rivière en colère",
+ "lecon": 224,
+ "Narrateur": {
+  "n1": "Depuis hier, la rivière était toute brune. Elle n'aimait pas qu'on la voie comme ça.",
+  "n2": "Dans l'eau, on ne voyait plus rien. Les poissons se cognaient… et s'excusaient.",
+  "n3": {
+   "texte": "Un filtre laisse passer l'eau et retient les grains de terre.",
+   "voix": "cours-224",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Attention, l'eau filtrée n'est pas forcément bonne à boire.",
+   "voix": "cours-224",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Alors la rivière fit pareil. Elle passa entre ses cailloux, dans son sable. Goutte à goutte.",
+  "annonce": "Dimanche prochain, une rivière en colère… et des poissons très polis !",
+  "annonce6": "Dimanche prochain, deux frères déjeunent ensemble… et ne se parlent jamais."
+ },
+ "Rivière": {
+  "r1": "Ne me regardez pas ! Il a plu. Je ne suis pas présentable.",
+  "r2": "C'est moi… ça ?",
+  "r3": "Maintenant, vous pouvez regarder."
+ },
+ "Gaston": {
+  "g1": "Oh ! Pardon, madame.",
+  "g2": "Pardon, monsieur. Quel homme froid !",
+  "g3": "Berthe ? C'est toi que je cogne depuis hier ?"
+ },
+ "Berthe": {
+  "b1": "Je vous en prie, monsieur.",
+  "b2": "Gaston… Tu as demandé pardon à un caillou."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": "Des cailloux, du sable, un tissu… et on verse doucement !",
+  "l3": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l4": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l5": "Elle est claire, mais il reste des microbes qu'on ne voit pas."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o2": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-garcon-compris"
+  },
+  "o4": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  },
+  "o5": {
+   "texte": "Salut !",
+   "voix": "avatar-garcon-salut"
+  }
+ },
+ "Solène": {
+  "sol": "Derrière une colère, il y a souvent quelqu'un qui n'y voit plus clair."
+ }
+}
