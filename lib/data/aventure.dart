@@ -81,6 +81,18 @@ class EtatAventure {
   /// Le sac de Renardeau : pièces, karts, artefacts achetés, sa piste et son île (la scène 3D le remplit, voir [trierSac]).
   Map<String, Object?> sac;
 
+  /// Point de reprise local ; jamais de coordonnées non finies ni hors des limites du Grand Monde.
+  static Map<String, Object>? trierPosition(Object? brut) {
+    if (brut is! Map) return null;
+    final monde = brut['monde'], x = brut['x'], z = brut['z'], cap = brut['cap'];
+    if (monde is! String || !mondesConnus.contains(monde) ||
+        x is! num || !x.isFinite || x.abs() > 2200 ||
+        z is! num || !z.isFinite || z.abs() > 2200 ||
+        cap is! num || !cap.isFinite) return null;
+    const pi = 3.141592653589793;
+    return {'monde': monde, 'x': x.toDouble(), 'z': z.toDouble(), 'cap': (cap + pi) % (2 * pi) - pi};
+  }
+
   /// Ne garde du sac que ce que le jeu connaît, avec des nombres raisonnables.
   static Map<String, Object?> trierSac(Object? brut) {
     if (brut is! Map) return {};
@@ -111,6 +123,7 @@ class EtatAventure {
       'missions': valides('missions', missionValide),
       'tuto': brut['tuto'] == true,
       'vu': brut['vu'] == true,
+      if (trierPosition(brut['position']) case final position?) 'position': position,
       if (brut['piste'] case final Map p when jsonEncode(p).length < 4000) 'piste': p,
     };
   }
@@ -122,6 +135,16 @@ class EtatAventure {
       ...sac,
       for (final e in brut.entries) if (e.key is String) (e.key as String): e.value,
     };
+    if (brut.containsKey('position')) {
+      final position = trierPosition(brut['position']);
+      // Une sauvegarde de l'ancien monde peut arriver après le changement de monde.
+      // Elle ne doit pas écraser le point de reprise du nouveau monde.
+      if (position != null && position['monde'] == monde) {
+        maj['position'] = position;
+      } else {
+        maj['position'] = sac['position'];
+      }
+    }
     for (final c in ['missions', 'contes']) {
       maj[c] = [
         if (sac[c] case final List anciens) ...anciens,
