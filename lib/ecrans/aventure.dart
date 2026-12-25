@@ -121,21 +121,30 @@ class EcranAventureState extends State<EcranAventure> {
     if (mounted && p.profilActif == enfant) scene.maj(widget.contenu, p, mission: _mission);
   }
 
+  /// Depuis une page ouverte par le jeu, la WebView est déjà en pause.
+  /// Ouvrir la leçon sur la pile de cette page (et non via _partir, qui
+  /// refuserait une deuxième navigation) ; le retour ramène à Miamonde.
+  void _leconCantine(BuildContext page, int num) {
+    if (mounted && p.profilActif == _profil && page.mounted) {
+      EcranActivite.numero(page, widget.contenu, p, num);
+    }
+  }
+
   /// Une pierre du pays Gourmand : sa page de la cantine.
   void _cantine(Object? ou, Object? id) {
-    final d = DateTime.now();
+    final d = Progres.maintenant();
     Widget? page(Cantine c) => switch (ou) {
           'recettes' => EcranRecettes(cantine: c, progres: p),
           'recette' => switch (c.parId[id]) { final r? => EcranRecette(cantine: c, recette: r, progres: p), _ => null },
           'cartes' => EcranRecettes(cantine: c, progres: p, mesCartes: true),
           'menus' => EcranSemaine(cantine: c, progres: p, date: d),
-          'journee' => EcranJournee(cantine: c, progres: p, date: d),
+          'journee' => EcranJournee(cantine: c, progres: p, date: d, repasInitial: id is int ? id : null, onLecon: _leconCantine),
           'courses' => EcranCourses(cantine: c, progres: p),
           'aliments' => EcranAliments(cantine: c, progres: p),
           'aliment' => switch (c.alimentDe[id]) { final a? => EcranAliment(cantine: c, aliment: a, progres: p), _ => null },
           'cuisiner' => EcranCuisiner(cantine: c, progres: p),
           'pays' => EcranPays(cantine: c, progres: p),
-          'chaine' => EcranChaine(cantine: c, progres: p),
+          'chaine' => EcranChaine(cantine: c, progres: p, onLecon: _leconCantine),
           _ => null,
         };
     if (ou == 'donnees') {
@@ -143,7 +152,7 @@ class EcranAventureState extends State<EcranAventure> {
     } else if (ou == 'minijeu') {
       if (miniJeux.where((j) => j.id == id).firstOrNull case final j?) unawaited(_pousser(EcranMiniJeu(jeu: j, progres: p)));
     } else if (_pagesCantine.contains(ou)) {
-      unawaited(_pousser(PageCantine(page: (c) => page(c) ?? EcranCantine(cantine: c, progres: p))));
+      unawaited(_pousser(PageCantine(page: (c) => page(c) ?? EcranCantine(cantine: c, progres: p, onLecon: _leconCantine))));
     }
   }
 

@@ -7,6 +7,7 @@ import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cantine.dart';
 import 'package:renardeau/data/cartes.dart';
+import 'package:renardeau/data/chaine.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/gourmand.dart';
 import 'package:renardeau/data/histoires.dart';
@@ -331,6 +332,9 @@ void main() {
       expect({for (final a in l('saison')) a['id']}, hasLength(5), reason: '$d');
       expect([for (final a in l('saison')) c.alimentDe[a['id']]!.deSaison(d)], everyElement(isTrue));
       expect(l('repas'), hasLength(4));
+      final defi = g['defi']! as Map;
+      expect(l('recettes').map((r) => r['id']), contains(defi['recette']));
+      expect(l('minijeux').map((j) => j['id']), contains(defi['jeu']));
       for (final x in [for (final r in l('recettes')) c.parId[r['id']]!.image, for (final a in l('saison')) c.alimentDe[a['id']]!.image, for (final r in l('repas')) r['recette'] != null ? c.parId[r['recette']]!.image : c.alimentDe[r['aliment']]!.image]) {
         expect(File(x).existsSync(), isTrue, reason: x);
       }
@@ -340,6 +344,14 @@ void main() {
     final g = Gourmand.donnees(p, jeux: const [], date: d)!;
     expect((g['recettes']! as List).first, {'id': r.id, 'nom': r.nom, 'metal': 'or'});
     expect(g['cuisinees'], 1);
+    final jeux = [for (final j in miniJeux) (id: j.id, nom: j.nom)];
+    final choix = Gourmand.donnees(p, jeux: jeux, date: d)!['defi']! as Map;
+    await CartesRecettes.gagner(p, c.parId[choix['recette']]!, enVrai: false);
+    await p.noterJeu('cantine-${choix['jeu']}', etoiles: 1, score: 1);
+    final apres = Gourmand.donnees(p, jeux: jeux, date: d)!;
+    expect(apres['defi'], choix, reason: 'le parcours ne change pas après une réussite');
+    expect((apres['recettes']! as List).cast<Map>().firstWhere((r) => r['id'] == choix['recette'])['metal'], isNotNull);
+    expect((apres['minijeux']! as List).cast<Map>().firstWhere((r) => r['id'] == choix['jeu'])['etoiles'], 1);
   });
 
   testWidgets('chaque pierre du pays Gourmand ouvre sa page de la cantine', (t) async {
@@ -349,6 +361,8 @@ void main() {
     final k = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
     Cantine.prete = k;
     final p = await avec(), c = ControleurAventure();
+    Chaine.programme.value = Chaine(File('assets/data/miamonde.json').readAsStringSync());
+    addTearDown(() => Chaine.programme.value = null);
     await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
     await t.pumpAndSettle();
     final e = t.state<EcranAventureState>(find.byType(EcranAventure)), avant = c.journal.length;
@@ -362,6 +376,27 @@ void main() {
         await t.pump(const Duration(milliseconds: 150));
       }
       expect(find.byType(page), findsOneWidget, reason: ou);
+      if (ou == 'chaine' || ou == 'journee') {
+        final cle = Key(ou == 'chaine' ? 'emission-lecon' : 'journee-lecon-1');
+        final liste = find.byKey(Key(ou == 'chaine' ? 'chaine' : 'journee'));
+        if (ou == 'journee') {
+          expect(find.byKey(const Key('journee-tous-repas')), findsOneWidget);
+          expect(find.text(moments[0].nom), findsNothing, reason: 'la pierre de midi ouvre directement midi');
+        }
+        for (var i = 0; i < 35 && find.byKey(cle).evaluate().isEmpty; i++) {
+          await t.drag(liste, const Offset(0, -250));
+          await t.pump();
+        }
+        await t.ensureVisible(find.byKey(cle));
+        await t.pumpAndSettle();
+        await t.tap(find.byKey(cle));
+        await t.pumpAndSettle();
+        expect(find.byType(EcranActivite), findsOneWidget, reason: 'la leçon doit s’ouvrir même si la WebView est déjà en pause');
+        expect(t.widget<EcranActivite>(find.byType(EcranActivite)).activite.num, ou == 'chaine' ? 391 : moments[1].lecon);
+        Navigator.of(t.element(find.byType(EcranActivite))).pop();
+        await t.pumpAndSettle();
+        expect(find.byType(page), findsOneWidget, reason: 'le retour revient à la page d’origine');
+      }
       Navigator.of(t.element(find.byType(page))).pop();
       await t.pumpAndSettle();
       expect(find.byType(page), findsNothing, reason: ou);
