@@ -87,7 +87,7 @@ const caches = (o, d) => { monde.lointains.push({ o, d }); return o; };
 /** La hauteur où l'on marche : le sol, ou une passerelle dessus. */
 function sol(x, z) {
   let y = monde.plan.hauteur(x, z);
-  for (const p of monde.passerelles) if (p.y !== null && Math.hypot(x - p.x, z - p.z) < p.r && p.y > y) y = p.y;
+  for (const p of monde.passerelles) if (p.h) { if (Math.hypot(x - p.x, z - p.z) < p.r) y = Math.max(y, p.h(x, z)); } else if (p.y !== null && Math.hypot(x - p.x, z - p.z) < p.r && p.y > y) y = p.y;
   return y;
 }
 const auSec = (x, z) => sol(x, z) > monde.plan.mer + 0.35;
@@ -184,12 +184,13 @@ async function semerDecor(plan, style) {
 
 function village(plan, style, v, lieu) {
   const travaux = [];
-  travaux.push((async () => {
+  let enseigne = null; travaux.push((async () => {
+    const maison = await sculpte(`maison-m-${v.id}`, 7.2); if (monde.plan !== plan) return; if (maison) { poser(maison, lieu.x, lieu.z - 3.6, 0, -0.05); if (enseigne) enseigne.position.y += 2.2; return; } // la maison de la matière ; sinon, l'ancienne
     const m = await modele(v.modele.startsWith('ile-') ? `circuit/${v.modele}` : `carte/${v.modele}`, v.modele.startsWith('ile-') ? 7.6 : 6, v.modele.startsWith('ile-'));
     if (m && monde.plan === plan) { const u = D.aplatir(m.objet); poser(u || m.objet, lieu.x, lieu.z - 3.6, 0, -0.05); if (!u && m.anim) monde.mixers.push(m.anim.mixer); }
   })());
   mur(lieu.x, lieu.z - 3.6, 3);
-  const enseigne = texte(v.nom, v.faites >= v.total ? 'tout est rallumé !' : `${v.faites} sur ${v.total}`, v.couleur); horsFilm(enseigne); enseigne.position.set(lieu.x, plan.hauteur(lieu.x, lieu.z) + 6.6, lieu.z - 2.6); monde.groupe.add(enseigne);
+  enseigne = texte(v.nom, v.faites >= v.total ? 'tout est rallumé !' : `${v.faites} sur ${v.total}`, v.couleur); horsFilm(enseigne); enseigne.position.set(lieu.x, plan.hauteur(lieu.x, lieu.z) + 6.6, lieu.z - 2.6); monde.groupe.add(enseigne);
   travaux.push(sculpte('pierre-runes', 2.45).then((taille) => { if (monde.plan === plan) pierresDuVillage(lieu, v.pierres.length).forEach((q, i) => {
     const p = v.pierres[i], o = D.pierre(p.metal, p.guide, v.couleur, taille && cloner(taille)); if (!p.guide) caches(o, 48); poser(o, q.x, q.z, Math.atan2(q.x - lieu.x, q.z - lieu.z)); mur(q.x, q.z, 0.75);
     objet(q.x, q.z, 2.3, [p.metal ? 'Refaire' : 'Apprendre', p.titre], () => { geste('Agree_Gesture'); sons.eclat(); setTimeout(() => envoyer('pierre', { num: p.num }), 450); }, { icone: 'livre', type: 'pierre', guide: p.guide, metal: p.metal });

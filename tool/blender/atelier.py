@@ -136,6 +136,25 @@ class Piece:
         """Des lettres en relief, centrées en x, posées sur y (la police de l'application)."""
         q = bpy.data.curves.new('t', 'FONT'); q.font = bpy.data.fonts.load(str(Path(__file__).parents[2] / 'assets/fonts/Baloo2-800.ttf'), check_existing=True); q.body = mot; q.size = h * 1.4; q.extrude = ep / 2; q.resolution_u = 1; q.align_x = 'CENTER'; q.offset = h * .02; o = bpy.data.objects.new('t', q); bpy.context.collection.objects.link(o); me = o.to_mesh(); v = [tuple(p.co) for p in me.vertices]; f = [tuple(p.vertices) for p in me.polygons]; bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-4); bm.verts.index_update(); v = [tuple(p.co) for p in bm.verts]; f = [tuple(p.index for p in e.verts) for e in bm.faces]; bm.free(); bpy.data.objects.remove(o)
         with s.en(x, y, z, ry, rx, rz): s.mets(v, f, c, .06)
+    def glb(s, chemin, x=0, y=0, z=0, ry=0, k=1, eclat=1.0):
+        """Un modèle déjà fait (couleurs dans les sommets ou les matières, sans image), ajouté à la pièce avec ses couleurs."""
+        avant = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=str(chemin)); neufs = [o for o in bpy.data.objects if o not in avant]; bpy.context.view_layer.update()
+        with s.en(x, y, z, ry, k=k):
+            M = s.m[-1]
+            for o in neufs:
+                if o.type != 'MESH': continue
+                me = o.data; ca = me.color_attributes[0] if len(me.color_attributes) else None; idx, cle = {}, []
+                for v in me.vertices:
+                    q = o.matrix_world @ v.co; c = (round(q.x, 4), round(q.y, 4), round(q.z, 4))
+                    if c not in idx: idx[c] = len(s.v); s.v.append(M @ V((q.x, q.z, -q.y)))
+                    cle.append(idx[c])
+                for p in me.polygons:
+                    f = [cle[i] for i in p.vertices]
+                    if len(set(f)) < 3: continue
+                    m = me.materials[p.material_index] if me.materials else None; b = next((n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED'), None) if m and m.node_tree else None; base = b.inputs['Base Color'].default_value[:3] if b and not b.inputs['Base Color'].is_linked else (1, 1, 1); C = []
+                    for l, vi in zip(p.loop_indices, p.vertices): q = (ca.data[l].color if ca.domain == 'CORNER' else ca.data[vi].color)[:3] if ca else (1, 1, 1); C.append(tuple(min(1, a * e * eclat) for a, e in zip(q, base)))
+                    s.f.append(f); s.c.append(C); s.mat.append(1 if s.brille else 0)
+        for o in neufs: bpy.data.objects.remove(o)
     # -- fin : le maillage, le lissé, l'ombre, la sortie
     def objet(s, force=.5, portee=None, sol=True, angle=48, rayons=32):
         me = bpy.data.meshes.new(s.nom); me.from_pydata([(q.x, -q.z, q.y) for q in s.v], [], s.f); a = me.color_attributes.new('Color', 'FLOAT_COLOR', 'CORNER')
