@@ -1,0 +1,71 @@
+{
+ "titre": "Le sucre cassé en mille",
+ "lecon": 515,
+ "Narrateur": {
+  "n1": "Au marché, un grand pain de sucre se tenait tout droit, tout blanc. On l'appelait Altesse, parce qu'il l'avait demandé.",
+  "n2": "À ce moment-là, une mouche éternua. Une toute petite mouche.",
+  "n3": "On ramassa tout. Les gros morceaux, les petits, et même la poudre sous les pattes de la mouche.",
+  "n4": "Il manquait deux grammes. Tout le monde regarda la mouche. La mouche regarda le marchand.",
+  "n5": "Cassé, coupé, écrasé : quand on garde tous les morceaux, la masse reste la même.",
+  "n6": "Ce jour-là, il y eut du sucre dans tous les thés de la place. Et la mouche reçut une miette, avec un mouchoir.",
+  "annonce": "Dimanche prochain, un pain de sucre se casse en mille morceaux. Pèse-t-il toujours autant ?",
+  "c1": {
+   "texte": "La masse totale ne change pas.",
+   "voix": "cours-515",
+   "phrases": [
+    3
+   ]
+  }
+ },
+ "Pain de sucre": {
+  "p1": "Ne me touchez pas. Je suis un monument.",
+  "p2": "Oh là là… je suis partout.",
+  "p3": "Il a raison. Je me sens toute petite. Enfin… toutes petites.",
+  "p4": "Mille ? Alors je suis toujours moi. En plus facile à partager !",
+  "p5": "Ne m'appelez plus Altesse. Appelez-nous les copains."
+ },
+ "Marchand": {
+  "m1": "Quel beau morceau ! Je vous l'achète dix pièces.",
+  "m2": "Ah non ! Du sucre en miettes, c'est cinq pièces. Regardez : il y en a moins !",
+  "m3": "Ma moustache ? Je… je goûtais. Pour vérifier.",
+  "m4": "Bon. Dix pièces. Et une onzième, pour ma moustache."
+ },
+ "Balance": {
+  "b1": "Mille grammes, tout rond. Au suivant.",
+  "b2": "Silence. Moi, je n'écoute pas les histoires. Je pèse.",
+  "b3": "Neuf cent quatre-vingt-dix-huit. Hum. Quelqu'un a grignoté.",
+  "b4": "Mille grammes. Rien ne s'est perdu. Même pas dans une moustache."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-fille-aide"
+  },
+  "l3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o2": {
+   "texte": "Bien sûr !",
+   "voix": "avatar-garcon-bien-sur"
+  },
+  "o3": {
+   "texte": "Regarde !",
+   "voix": "avatar-garcon-regarde"
+  },
+  "o4": {
+   "texte": "Merci !",
+   "voix": "avatar-garcon-merci"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "titre": "Le goûter des treize brigands",
+ "lecon": 149,
+ "Narrateur": {
+  "n1": "Dans une grotte vivaient treize brigands. Ils faisaient très peur. Surtout aux miettes.",
+  "n2": "Les autres trouvèrent cela un peu moins normal. On cria, on tira sur les barbes, et la grotte trembla.",
+  "n3": "On fit la queue, bien sagement. Un biscuit pour chacun. Puis on recommença.",
+  "n4": "Vingt-six biscuits étaient partagés. Il en restait un, tout seul au milieu de la table.",
+  "n5": "Le chef regarda le biscuit. Le biscuit regarda le chef. C'était très gênant.",
+  "n6": "Quand on partage, ce qu'on ne peut plus donner à tout le monde s'appelle le reste.",
+  "n7": "Ils offrirent donc le dernier biscuit à Noé. Ce n'étaient pas de très bons brigands.",
+  "annonce": "Dimanche prochain, treize brigands ont vingt-sept biscuits. Vont-ils se battre… ou compter ?",
+  "c1": {
+   "texte": "Partager en parts égales, c'est diviser.",
+   "voix": "cours-149",
+   "phrases": [
+    3
+   ],
+   "coupe": [
+    4.15,
+    7.1
+   ]
+  }
+ },
+ "Chef": {
+  "b1": "Brigands ! Voici vingt-sept biscuits. Et nous sommes des gens justes.",
+  "b2": "Moi, je suis le chef. J'en prends douze. C'est normal, j'ai un grand chapeau.",
+  "b3": "Un tour, treize biscuits. Deux tours, vingt-six ! Deux chacun, et ça tombe juste !",
+  "b4": "Le reste ? C'est pour le chef, le reste !",
+  "b5": "Toi, petit. Tu nous as appris à partager. Il est pour toi.",
+  "b6": "Nous avons une réputation. Ne le dites à personne."
+ },
+ "Treizième": {
+  "t1": "Chef, j'ai compté. Nous sommes treize. Le treizième, c'est moi.",
+  "t2": "Chef ! Les miettes tombent, et la grotte aussi !",
+  "t3": "Vingt-sept divisé par treize : deux chacun, et il reste un.",
+  "t4": "Alors, ce ne sera plus égal, Chef.",
+  "t5": "Trop tard, Chef. J'ai déjà envoyé les invitations."
+ },
+ "Biscuit": {
+  "k1": "Euh… pardon. Et moi ?",
+  "k2": "Je ne suis pas un reste. Je suis un cadeau. Il faut juste trouver pour qui.",
+  "k3": "Oh, un garçon poli ! Je suis en de bonnes mains."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Non, non !",
+   "voix": "avatar-garcon-non"
+  },
+  "o2": {
+   "texte": "Merci !",
+   "voix": "avatar-garcon-merci"
+  },
+  "o3": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-garcon-bon-appetit"
+  }
+ }
+}

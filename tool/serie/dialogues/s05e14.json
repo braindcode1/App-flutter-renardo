@@ -1,0 +1,75 @@
+{
+ "titre": "Le tour du monde d'une goutte",
+ "lecon": 230,
+ "Narrateur": {
+  "n1": "Les nuages étaient pleins. Les rivières étaient vides. Quelqu'un avait mal rangé l'eau.",
+  "n2": "Le soleil réchauffa Perle, et elle monta.",
+  "n3": {
+   "texte": "L'eau s'évapore, forme des nuages, puis retombe en pluie ou en neige.",
+   "voix": "cours-230",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Elle rejoint la mer et le cycle recommence.",
+   "voix": "cours-230",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Dame Tempête ne garda plus l'eau. Elle préférait lui dire bonjour.",
+  "annonce": "Dimanche prochain, Dame Tempête collectionne les nuages… et Perle fait le tour du monde !"
+ },
+ "Dame Tempête": {
+  "d1": "C'est ma collection de nuages. On ne touche pas !",
+  "d2": "Encore une goutte ? Range-toi avec les autres.",
+  "d3": "Vous partez… et vous revenez ? Pour de vrai ?",
+  "d4": "Elles sont revenues ! Toutes ! Même la petite !"
+ },
+ "Perle": {
+  "p1": "J'ai été neige, j'ai été thé, et une fois, larme de joie. Une goutte, ça voyage !",
+  "p2": "Laisse-nous tomber. On revient toujours : c'est une ronde !",
+  "p3": "Bonjour, la mer ! À tout à l'heure, les nuages !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "S'il te plaît !",
+   "voix": "avatar-fille-svp"
+  },
+  "l2": {
+   "texte": "Au revoir !",
+   "voix": "avatar-fille-au-revoir"
+  },
+  "l3": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  },
+  "l4": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o2": {
+   "texte": "Regarde !",
+   "voix": "avatar-garcon-regarde"
+  },
+  "o3": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  },
+  "o4": {
+   "texte": "On danse !",
+   "voix": "avatar-garcon-danse"
+  },
+  "o5": {
+   "texte": "Coucou, c'est moi !",
+   "voix": "avatar-garcon-coucou"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "titre": "L'orange qui savait nager",
+ "lecon": 221,
+ "Narrateur": {
+  "n1": "Une orange vivait au bord de la mer. Elle n'y trempait jamais un orteil. Elle n'en avait pas.",
+  "n2": "Tous les trésors partirent à l'eau. Le coffre du goûter resta sur le ponton. Pas sa clé.",
+  "n3": {
+   "texte": "Un bouchon en liège flotte.",
+   "voix": "quiz-221-1"
+  },
+  "n4": {
+   "texte": "Une clé en métal coule.",
+   "voix": "quiz-221-4"
+  },
+  "n5": {
+   "texte": "Les gros objets coulent toujours.",
+   "voix": "quiz-221-3"
+  },
+  "n6": {
+   "texte": "Un gros tronc d'arbre flotte, mais un petit caillou coule.",
+   "voix": "cours-221",
+   "phrases": [
+    3
+   ]
+  },
+  "n7": {
+   "texte": "Certains objets flottent et d'autres coulent.",
+   "voix": "cours-221",
+   "phrases": [
+    2
+   ]
+  },
+  "n8": "Dans le coffre, il y avait du jus d'orange. Personne n'en but. Par politesse.",
+  "annonce": "Dimanche prochain, une orange apprend à nager. Un peu tard !"
+ },
+ "Orange": {
+  "a1": "Nager, moi ? Je suis une orange. Je roule, et c'est bien assez.",
+  "a2": "Au secours, je coule ! Je coule ! Je… Ah non.",
+  "a3": "Il y a plein de petites bulles d'air dans ma peau. C'est mon gilet !",
+  "a4": "Sans ma peau, je coulerais. Alors, on ne m'épluche pas, merci.",
+  "a5": "C'est du jus de quoi ?"
+ },
+ "Caillou": {
+  "k1": "Moi, je coule. Depuis deux mille ans. Toujours tout droit.",
+  "k2": "Pour une fois… c'est utile ?",
+  "k3": "Je l'ai ! Elle chatouille."
+ },
+ "Dame Tempête": {
+  "d1": "À l'eau, tout le monde ! On verra bien qui remonte !"
+ },
+ "Noé": {
+  "o1": "Oh non ! La clé du goûter !",
+  "o2": "Caillou, il nous faut quelqu'un qui coule très bien.",
+  "o3": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o4": {
+   "texte": "Je ne sais pas !",
+   "voix": "avatar-garcon-sais-pas"
+  },
+  "o5": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  },
+  "o6": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-garcon-compter"
+  },
+  "o7": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l2": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l3": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l4": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l5": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  },
+  "l6": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  },
+  "l7": {
+   "texte": "La corde à sauter !",
+   "voix": "avatar-fille-corde"
+  }
+ },
+ "Solène": {
+  "s1": "Flotter ou couler : chacun a son talent."
+ }
+}

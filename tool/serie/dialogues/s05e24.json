@@ -1,0 +1,67 @@
+{
+ "titre": "La pizza de la discorde",
+ "lecon": 141,
+ "Narrateur": {
+  "n1": "Une pizza est ronde pour une raison simple : on peut la couper en amis.",
+  "n2": "Ce soir-là, elle sentait le basilic, la tomate, et un peu les ennuis.",
+  "n3": "Roulette traça une ligne bien droite. Voilà une moitié. Et voilà l'autre moitié.",
+  "n4": "Le Boudeur chercha sous l'assiette. Il n'y avait pas de troisième moitié. Il y avait une miette.",
+  "n5": "Un quart pour Lina, un quart pour Noé, un quart pour le Boudeur. Et le quatrième ? Il attendait.",
+  "n6": "Dame Tempête passait par là, par hasard. C'était la troisième fois qu'elle passait par hasard.",
+  "n7": "Ce soir-là, il n'y eut pas un seul éclair. Juste un nuage qui demandait du basilic.",
+  "annonce": "Dimanche prochain, le Boudeur veut la moitié d'une pizza, un quart, et encore la moitié. Est-ce possible ?",
+  "c1": {
+   "texte": "Si on partage un tout en parts égales, chaque part est une fraction : un demi, un tiers, un quart.",
+   "voix": "cours-141",
+   "phrases": [
+    2
+   ]
+  }
+ },
+ "Le Boudeur": {
+  "g1": "J'ai très faim. Je veux la moitié.",
+  "g2": "Et un quart. C'est petit, un quart. Et encore la moitié !",
+  "g3": "Et ma troisième moitié ? Qui a mangé ma troisième moitié ?",
+  "g4": "Bon. Il reste un quart. Mais à table, on ne souffle pas.",
+  "g5": "Je n'en peux plus. C'est énorme, un quart."
+ },
+ "Roulette": {
+  "r1": "Roulette, pour vous servir. Je coupe droit, et je coupe juste.",
+  "r2": "Une moitié, un quart, et une moitié ? Monsieur, il me faut une deuxième pizza.",
+  "r3": "Deux moitiés, et la pizza est entière. Une moitié de plus, c'est une moitié de trop.",
+  "r4": "Un coup par ici, un coup par là. Quatre parts égales : quatre quarts !",
+  "r5": "Quatre amis, quatre quarts. Ah, que c'est beau. J'en ai la roue qui tremble."
+ },
+ "Dame Tempête": {
+  "t1": "Je ne reste pas. Je regarde. C'est une pizza au basilic ?",
+  "t2": "Pour moi ? Personne ne m'avait jamais gardé une part."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": {
+   "texte": "Viens avec moi !",
+   "voix": "avatar-fille-viens"
+  },
+  "l3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o2": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-garcon-pas-compris"
+  },
+  "o3": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-garcon-bon-appetit"
+  }
+ }
+}

@@ -38,7 +38,8 @@ def ancienne(nom, k, x):
     e = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-35dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr; d = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
     g = [(float(b), float(l)) for b, l in re.findall(r'silence_end: ([\d.]+) \| silence_duration: ([\d.]+)', e) if .15 < float(b) - float(l) and float(b) < d - .1]; c = [0]
     G = sorted(g, key=lambda x: -x[1]); N = len(P) - 1   # des silences nettement plus longs que les autres, autant que de coupures : pas de doute
-    if len(g) == N or (len(g) > N and G[N - 1][1] > 1.15 * G[N][1]): 
+    if 'coupe' in x: c = [0] * len(P)   # réglé à la main
+    elif len(g) == N or (len(g) > N and G[N - 1][1] > 1.15 * G[N][1]): 
         z = [0] + sorted(b - l / 2 for b, l in G[:N]) + [d]   # sauf si une phrase devient trop rapide ou trop lente : c'était un silence au milieu d'une phrase
         if all(len(p) < 12 or .045 < (y - x_) / len(p) < .12 for p, x_, y in zip(P, z, z[1:])): c = z[:-1]
     for i in range(len(c), len(P)):   # la coupure entre deux phrases : le long silence le plus proche de l'endroit attendu
@@ -47,6 +48,7 @@ def ancienne(nom, k, x):
         c.append(min(q)[1])
     c.append(d); B = []   # des phrases qui ne se suivent pas : plusieurs morceaux mis bout à bout
     for i in n: (B.append([c[i - 1], c[i]]) if not B or B[-1][1] != c[i - 1] else B[-1].__setitem__(1, c[i]))
+    if 'coupe' in x: B = [list(x['coupe'])]   # « coupe » : [début, fin] en secondes, réglé à la main quand la recherche se trompe
     a, b = 0, sum(y - z for z, y in B)
     v = (b - a) / max(1, len(x['texte'])); assert len(n) == len(P) or .035 < v < .13, (k, 'durée étrange', round(b - a, 2))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-af', "aselect='" + '+'.join(f'between(t,{z},{y})' for z, y in B) + "',asetpts=N/SR/TB," + 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,afade=t=in:d=0.06,areverse,loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', f'{so}/{k}.mp3'], check=True)
