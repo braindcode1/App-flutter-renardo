@@ -6,3 +6,8 @@ Deux niveaux de livraison : les GLB/paquets optimisés du mobile restent indépe
 - Nouvelle passe visage mobile expérimentale, sans mutation de topologie : `--dart-define=RIKO_PORTRAIT_V12=true` ou `--portrait-v12` lors de l'export Python. Désactivée par défaut, ne modifie pas les fichiers partagés ni le format mobile historique.
 
 Les planches de concept et les rendus des modèles réels ne sont jamais interchangeables. Les scènes sont des variantes de studio éditables, pas des promesses de qualité d'un long métrage Pixar ni une simulation physique complète des poils.
+
+## Détails des mains et du textile, variantes hors ligne
+- mains_studio.py : ongles légèrement arrondis, matière satinée et micro-rugosité, teinte adaptée à la peau. Les poids, triangles, UV, squelettes et les 150 clips existants sont conservés. Quatre essais (Lina, Awa, Kenji, Noé) ont passé le validateur Khronos sans nouvelle erreur et verifier_mains_studio.py. Comparer les rendus de repos plutôt que supposer une amélioration visible à toutes les poses.
+- tissus_studio.py : micro-trame et rugosité de molleton limitées au tissu, sans repeindre le logo original ; sheen facultatif. Variante expérimentale (différence subtile dans le rendu mobile), non activée par défaut. Quatre pilotes ont validé le format GLB. Environ 1,9 Mo supplémentaires par modèle.
+- copier_clip_apercu.py produit uniquement un **GLB temporaire d'aperçu** à un seul clip afin de limiter la mémoire du rendu, jamais le fichier de livraison. rendu_comparatif_glb.mjs, rendu_mains_studio.py, rendu_tissu_studio.py : comparaisons de géométries réelles.

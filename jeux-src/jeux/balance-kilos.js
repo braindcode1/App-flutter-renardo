@@ -121,6 +121,9 @@ export default {
     const nappe = boite(4.3, 0.5, 0.04, '#FFF8EC');
     nappe.position.set(0, TABLE_Y - 0.33, 0.87);
     scene.add(nappe);
+    // Étal : cagettes empilées autour du comptoir, sans gêner les plateaux.
+    const cagettes=[];
+    for(const x of [-2.4,2.4]){const g=new THREE.Group();for(let i=0;i<3;i++){const l=new THREE.Mesh(new THREE.BoxGeometry(.58,.10,.46),new THREE.MeshLambertMaterial({color:i%2?'#c9a477':'#a98256'}));l.position.y=.12+i*.11;g.add(l);}g.position.set(x,0,-.8);scene.add(g);cagettes.push(g);}
     for (let i = 0; i < 8; i++) {
       const bande = boite(0.64, 0.12, 1.6, i % 2 ? '#FFF8EC' : '#E8731A');
       bande.position.set(-2.24 + i * 0.64, 4.75, -1.6);
@@ -222,8 +225,8 @@ export default {
       mesh.position.set(SLOTS[s], y + 1.2, 0);
       droite.g.add(mesh);
       api.tween(mesh.position, { y }, 0.3, 'sortie');
-      api.apres(0.3, () => { charge.d += m.g; });
-      posees.push({ m, mesh, s });
+      const entree={m,mesh,s,comptee:false};posees.push(entree);
+      api.apres(.3,()=>{if(posees.includes(entree)){entree.comptee=true;charge.d=posees.filter(p=>p.comptee).reduce((a,p)=>a+p.m.g,0);}});
     };
     const viderMasses = () => {
       for (const p of posees) droite.g.remove(p.mesh);
@@ -244,11 +247,11 @@ export default {
       const autres = api.melanger(PRODUITS.filter((p) => p !== lampion)).slice(0, MANCHES - 1);
       return api.melanger([lampion, ...autres]);
     })();
-    let manche = -1, juste = 0, cible = 0, total = 0, erreurs = 0, ouvert = false, reussie = false, fini = false;
+    let manche = -1, juste = 0, cible = 0, total = 0, erreurs = 0, ouvert = false, reussie = false, fini = false,annulations=0;
     let produit = null;
 
     const exposer = () => {
-      const etat = { manche, ouvert, reussie, fini, cible, total, erreurs, juste, masses: MASSES.map((m) => m.g) };
+      const etat = { manche, ouvert, reussie, fini, cible, total, erreurs, juste, masses: MASSES.map((m) => m.g),annulations,cagettes:cagettes.length };
       window.__balanceKilos = etat;
       window['__balance-kilos'] = etat;
     };
@@ -376,12 +379,13 @@ export default {
       exposer();
     };
 
-    api.boutons(MASSES.map((m, i) => ({
-      html: m.texte,
+    const annuler=()=>{if(!ouvert||fini||!posees.length)return;const d=posees.pop();total-=d.m.g;hauteurs[d.s]-=d.m.h;charge.d=posees.filter(p=>p.comptee).reduce((a,p)=>a+p.m.g,0);droite.g.remove(d.mesh);annulations++;majEtiquette();hud.question(`Masse retirée. Il manque ${ecrit(cible-total)}.`);api.dire(`Il manque ${dit(cible-total)}.`);exposer();};
+    api.boutons([...MASSES.map((m, i) => ({
+      html: `<span style="font-size:clamp(13px,4vw,20px)">${m.texte}</span>`,
       classe: `${m.classe} texte`.trim(),
       action: () => ajouter(i),
       touche: String(i + 1),
-    })));
+    })),{html:'<span style="font-size:12px">↶<br>Retirer</span>',classe:'texte violet',action:annuler,touche:'Backspace'}]);
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
       api.dire(pourVoix(`${tirage[manche].nom} : ${dit(cible)}. Sur l'autre plateau, il y a ${dit(total)}.`));

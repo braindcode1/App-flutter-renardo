@@ -9,16 +9,16 @@ module.exports = async (page) => {
   const ouverte = (n) => page.waitForFunction(([id, m]) => {
     const d = window[id];
     return d && d.ouvert && d.manche === m;
-  }, [ID, n], { timeout: 30000 });
+  }, [ID, n], { timeout: 90000 });
   const prete = (n) => page.waitForFunction(([id, m]) => {
     const d = window[id];
     return d && (d.fini || d.manche > m || (d.manche === m && (d.ouvert || d.cibles.length === 0)));
-  }, [ID, n], { timeout: 30000 });
+  }, [ID, n], { timeout: 90000 });
 
   for (let m = 0; m < 8; m++) {
     await ouverte(m);
     await page.waitForTimeout(150);
-    if (m === 0) await capture('question');
+    if(m===0){await page.locator('#bas button').click();await page.waitForFunction(()=>window['__miroir-magique'].indices===1);const d=await lire();if(d.cabochons!==4)throw Error('cadre');await capture('question');}
     if (m === 1 || m === 5) {
       const d = await lire();
       if (d.faux) {

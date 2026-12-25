@@ -93,6 +93,9 @@ export default {
     toit.position.set(0, 2.62, 0.3);
     toit.rotation.set(0.28, 0, 0);
     scene.add(toit);
+    // Petits fanions de la promenade du marché.
+    const fanions=[];
+    for(let i=0;i<8;i++){const m=new THREE.Mesh(new THREE.ConeGeometry(.15,.23,3),mat(['#e8731a','#2e8b57','#2864b7','#f2b33d'][i%4]));m.rotation.z=Math.PI;m.position.set(-1.05+i*.30,2.31,.99);scene.add(m);fanions.push(m);}
     for (let i = 0; i < 6; i++) {
       const c = i % 2 ? '#FFF8EC' : '#E8731A';
       ajouter(new THREE.BoxGeometry(0.46, 0.06, 1.25), c, -1.15 + i * 0.46, 0, 0, toit);
@@ -229,11 +232,12 @@ export default {
 
     // ---------- déroulé
     let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, temps = 0;
+    let sequence=0,annulations=0;
     let pose = 0, cible = 0, prix = 0, billet = 0, mode = 'payer', client = clients[0], art = ARTICLES[0];
     let article = null, billetClient = null, consigneDite = IDEE;
 
     const exposer = () => {
-      window['__marche-monnaie'] = { ouvert, fini, manche, mode, prix, cible, pose, valeurs: VALEURS, total: MANCHES };
+      window['__marche-monnaie'] = { ouvert, fini, manche, mode, prix, cible, pose, valeurs: VALEURS, total: MANCHES,annulations,fanions:fanions.length };
     };
     const majJauge = () => {
       if (mode === 'payer') hud.jauge(`Posé : ${pose}\u00a0€ sur ${cible}\u00a0€`, pose / cible);
@@ -343,16 +347,17 @@ export default {
 
     const poser = (v) => {
       if (!ouvert) return;
-      posees.push(piece(v));
+      const p=piece(v);p.ordre=++sequence;posees.push(p);
       pose += v;
       ranger();
       majJauge();
       if (pose === cible) return reussir();
       if (pose > cible) return trop();
-      dire(`${pose} €`);
+      dire(`${pose} € ; il manque ${cible-pose} €.`);
       exposer();
     };
 
+    const annuler=()=>{if(!ouvert||!posees.length)return;const p=posees.reduce((a,b)=>a.ordre>b.ordre?a:b);posees=posees.filter(x=>x!==p);p.s=0;p.y-=.3;sortantes.push(p);pose-=p.v;annulations++;ranger();majJauge();dire(`Retiré : ${p.v} €. Il manque ${cible-pose} €.`);exposer();};
     const finir = () => {
       fini = true;
       ouvert = false;
@@ -368,7 +373,7 @@ export default {
     };
 
     const CLASSES = { 1: 'texte', 2: 'violet texte', 5: 'bleu texte', 10: 'rouge texte' };
-    api.boutons(VALEURS.map((v, i) => ({ html: `${v}&nbsp;€`, classe: CLASSES[v], action: () => poser(v), touche: String(i + 1) })));
+    api.boutons([...VALEURS.map((v,i)=>({html:`<span style="font-size:clamp(15px,4.7vw,22px)">${v} €</span>`,classe:CLASSES[v],action:()=>poser(v),touche:String(i+1)})),{html:'<span style="font-size:12px">↶<br>Retirer</span>',classe:'texte violet',action:annuler,touche:'Backspace'}]);
     api.touchable(renard.groupe, () => { if (ouvert) { dire(consigneDite); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     // présentation : une pièce ou un billet de chaque sorte sur le tapis
