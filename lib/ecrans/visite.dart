@@ -160,7 +160,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     final defile = e == null ? null : Scrollable.maybeOf(e)?.position;
     final debut = widget.page && r != null && defile != null && defile.pixels + r.bottom < h;
     if (e != null && r != null && Scrollable.maybeOf(e) != null && (widget.page || r.top < 0 || r.bottom > h - 110)) {
-      await Scrollable.ensureVisible(e, alignment: !widget.page ? .5 : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
+      await Scrollable.ensureVisible(e, alignment: !widget.page ? (r.height > 150 ? .92 : .5) : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
       await WidgetsBinding.instance.endOfFrame;
       if (!mounted) return;
       _descendu = e;

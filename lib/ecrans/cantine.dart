@@ -9,7 +9,7 @@ import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
-import '../widgets/ecouter.dart' show BoutonEcouter;
+import '../widgets/ecouter.dart' show BoutonEcouter, EcouterClips;
 import 'courses.dart';
 import 'cuisiner.dart';
 import 'livre_recettes.dart';
@@ -145,7 +145,7 @@ class EcranCantine extends StatelessWidget {
                 const SizedBox(height: 22),
                 Text('Les repas de la journée', style: t.headlineSmall),
                 const SizedBox(height: 10),
-                for (final m in moments) Padding(padding: const EdgeInsets.only(bottom: 10), child: _LigneMoment(m, onTap: () => vers(EcranMoment(moment: m, onLecon: onLecon)))),
+                for (final m in moments) Padding(padding: const EdgeInsets.only(bottom: 10), child: _LigneMoment(m, onTap: () => vers(EcranMoment(moment: m, auto: progres.lectureAuto, onLecon: onLecon)))),
                 const SizedBox(height: 14),
                 Text('À collectionner et à imprimer', style: t.headlineSmall),
                 const SizedBox(height: 10),
@@ -382,14 +382,15 @@ class _LigneMoment extends StatelessWidget {
 
 /// Un repas expliqué : pourquoi, quoi mettre dans l'assiette, une astuce, et sa leçon.
 class EcranMoment extends StatelessWidget {
-  const EcranMoment({super.key, required this.moment, this.onLecon});
+  const EcranMoment({super.key, required this.moment, this.auto = false, this.onLecon});
+  final bool auto;
   final Moment moment;
   final void Function(BuildContext context, int lecon)? onLecon;
   @override
   Widget build(BuildContext context) {
     final m = moment, t = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: Text(m.nom)),
+      appBar: AppBar(title: Text(m.nom), actions: [EcouterClips([clipVoix('repas', m.nom.substring(3)), '${clipVoix('repas', m.nom.substring(3))}-astuce'], auto: auto, couleur: m.couleur)]),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 28), children: [
         Container(
           padding: const EdgeInsets.all(18),
@@ -436,7 +437,7 @@ class _EcranSemaineState extends State<EcranSemaine> {
   Widget build(BuildContext context) {
     final l = _lundi;
     return Scaffold(
-      appBar: AppBar(title: const Text('Menus de la semaine')),
+      appBar: AppBar(title: const Text('Menus de la semaine'), actions: [EcouterClips(const ['cantine-semaine'], auto: widget.progres.lectureAuto)]),
       body: ListView(key: const Key('semaine'), padding: const EdgeInsets.fromLTRB(16, 4, 16, 28), children: [
         Row(children: [
           IconButton.filled(key: const Key('semaine-avant'), tooltip: 'Semaine d\'avant', onPressed: () => setState(() => semaine--), icon: const Icon(Icons.chevron_left_rounded)),
@@ -480,7 +481,7 @@ class _EcranJourneeState extends State<EcranJournee> {
   Widget build(BuildContext context) {
     final j = widget.cantine.jour(d), t = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Ma journée idéale')),
+      appBar: AppBar(title: const Text('Ma journée idéale'), actions: [EcouterClips(const ['cantine-journee'], auto: widget.progres.lectureAuto)]),
       body: ListView(key: const Key('journee'), padding: const EdgeInsets.fromLTRB(16, 4, 16, 28), children: [
         Row(children: [
           IconButton.filled(tooltip: 'Jour d\'avant', onPressed: () => _bouge(-1), icon: const Icon(Icons.chevron_left_rounded)),
@@ -526,7 +527,7 @@ class EcranPays extends StatelessWidget {
   Widget build(BuildContext context) {
     final par = <String, List<Recette>>{for (final p in cantine.pays) p: [for (final r in cantine.recettes) if (r.pays == p) r]};
     return Scaffold(
-      appBar: AppBar(title: const Text('Les recettes du monde')),
+      appBar: AppBar(title: const Text('Les recettes du monde'), actions: [EcouterClips(const ['cantine-pays'], auto: progres.lectureAuto)]),
       body: GridView.builder(
         key: const Key('grille-pays'),
         padding: const EdgeInsets.fromLTRB(16, 6, 16, 28),
@@ -596,7 +597,7 @@ class _EcranAlimentsState extends State<EcranAliments> {
           ),
         );
     return Scaffold(
-      appBar: AppBar(title: const Text('Le marché des aliments')),
+      appBar: AppBar(title: const Text('Le marché des aliments'), actions: [EcouterClips(const ['cantine-marche'], auto: widget.progres.lectureAuto)]),
       body: CustomScrollView(key: const Key('aliments'), slivers: [
         SliverToBoxAdapter(child: SizedBox(height: 54, child: ListView(scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 16), children: [onglet(Rayon.legumes), onglet(Rayon.fruits), onglet(null), for (final x in Rayon.values.skip(2)) onglet(x)]))),
         SliverToBoxAdapter(
@@ -629,6 +630,7 @@ class _EcranAlimentsState extends State<EcranAliments> {
                         Text('Où ? ${n.ou}.', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
                       ]),
                     ),
+                    EcouterClips(['nutriment-${n.id}'], couleur: Couleurs.violet),
                   ]),
                 );
               },
@@ -655,6 +657,9 @@ class _EcranAlimentsState extends State<EcranAliments> {
 
 Future<void> ouvrirAliment(BuildContext context, Cantine c, Aliment a, Progres p) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAliment(cantine: c, aliment: a, progres: p)));
 
+/// Ce que dit un aliment : son nom, ce qu'il apporte (deux pouvoirs au plus), et quand en manger.
+List<String> voixAliment(Aliment a) => ['aliment-${a.id}', for (final x in [...a.riche, ...a.source].take(2)) clipVoix('apporte', x), clipVoix('souvent', a.souvent)];
+
 /// Un aliment se présente : ses pouvoirs, ses valeurs pour 100 g, sa saison, et les recettes qui l'invitent.
 class EcranAliment extends StatelessWidget {
   const EcranAliment({super.key, required this.cantine, required this.aliment, required this.progres});
@@ -667,7 +672,7 @@ class EcranAliment extends StatelessWidget {
     final a = aliment, t = Theme.of(context).textTheme, couleur = a.rayon.couleur, recettes = cantine.avec(a), v = a.valeurs, d = Progres.maintenant();
     final presente = a.perso == a.nom ? 'Bonjour, c\'est moi : ${a.nom.toLowerCase()} !' : 'Bonjour, je suis ${a.perso} !';
     return Scaffold(
-      appBar: AppBar(title: Text(a.nom)),
+      appBar: AppBar(title: Text(a.nom), actions: [EcouterClips(voixAliment(a), auto: progres.lectureAuto, couleur: couleur)]),
       body: LayoutBuilder(
         builder: (context, b) => ListView(key: const Key('fiche-aliment'), padding: EdgeInsets.symmetric(horizontal: b.maxWidth > 760 ? (b.maxWidth - 720) / 2 : 16, vertical: 4), children: [
           Container(

@@ -15,7 +15,7 @@ import '../jeux/partie_en_ligne.dart';
 import '../widgets/anim.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
-import '../widgets/ecouter.dart' show Bulle;
+import '../widgets/ecouter.dart' show Bulle, EcouterClips;
 import '../widgets/porte_parentale.dart';
 import 'fabrication.dart';
 import 'recettes.dart';
@@ -506,7 +506,7 @@ class _EcranFamilleCoursesState extends State<EcranFamilleCourses> {
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       if (!l.invite) ...[
         const SizedBox(height: 10),
-        Text('Le code de la famille', textAlign: TextAlign.center, style: t.titleLarge),
+        Row(mainAxisAlignment: MainAxisAlignment.center, children: [Flexible(child: Text('Le code de la famille', textAlign: TextAlign.center, style: t.titleLarge)), const EcouterClips(['courses-famille'], couleur: Couleurs.bleu)]),
         const SizedBox(height: 10),
         Container(padding: const EdgeInsets.symmetric(vertical: 14), decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(26), border: Border.all(color: Couleurs.orange, width: 4)), child: FittedBox(fit: BoxFit.scaleDown, child: Text(l.code, key: const Key('famille-code'), semanticsLabel: l.code.split('').join(' '), style: titreCantine.copyWith(fontSize: 60, letterSpacing: 12)))),
         const SizedBox(height: 8),

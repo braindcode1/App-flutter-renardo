@@ -75,6 +75,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
   @override
   void dispose() {
     _t?.cancel();
+    unawaited(Voix.instance.arreter());
     super.dispose();
   }
 
@@ -111,6 +112,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
       });
 
   void _prendre(String id) {
+    if (widget.progres.lectureAuto && !(libre && panier.contains(id))) unawaited(Voix.instance.direSuite(['aliment-$id']));
     if (panier.contains(id)) {
       if (libre) setState(() => panier.remove(id));
       return;
@@ -274,6 +276,13 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
     return _bulle(texte, perso);
   }
 
+  /// Une consigne écrite autrement à l'écran : dite une fois.
+  void _direClip(String clip) {
+    if (_dernier == clip) return;
+    _dernier = clip;
+    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? Voix.instance.direSuite([clip]) : null);
+  }
+
   Widget _bulle(String texte, String? perso) => Row(children: [
         Image.asset(perso ?? Avatar.de().image, height: 74, cacheHeight: 260, excludeFromSemantics: true, errorBuilder: (_, _, _) => const SizedBox.shrink()),
         const SizedBox(width: 10),
@@ -314,6 +323,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
   // ---- Au marché ----
 
   Widget _marche() {
+    if (!libre) _direClip('cuisine-marche');
     final r = recette;
     final l = libre ? [for (final a in widget.cantine.aliments) if (famille.rayons.contains(a.rayon)) a.id] : etal;
     return Column(children: [
@@ -565,6 +575,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
   // ---- Bravo ----
 
   Widget _bravo() {
+    if (recette != null) _direClip('cuisine-carte');
     final r = recette;
     final (proche, communs) = r == null ? widget.cantine.proche(panier.toSet()) : (r, 0);
     return Stack(children: [

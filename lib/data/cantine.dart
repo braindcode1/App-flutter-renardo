@@ -206,6 +206,9 @@ String? feteDu(DateTime j) {
 }
 
 /// Minuscules, sans accents : pour chercher.
+/// Le nom d'un enregistrement : `clipVoix('apporte', 'vitamine B9')` → `apporte-vitamine-b9`.
+String clipVoix(String sorte, String s) => '$sorte-${simple(s).replaceAll(RegExp('[^a-z0-9]+'), '-').replaceAll(RegExp(r'^-|-$'), '')}';
+
 String simple(String s) {
   const de = 'àâäáãéèêëîïíìôöóòõùûüúçñœæ', vers = 'aaaaaeeeeiiiiooooouuuucnoa';
   final b = StringBuffer();

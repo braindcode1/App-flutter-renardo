@@ -4,6 +4,7 @@ import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/scene_web.dart';
 
 typedef MiniJeu = ({String id, String nom, String texte, Color couleur});
@@ -80,7 +81,7 @@ class _EcranMiniJeuState extends State<EcranMiniJeu> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(widget.jeu.nom), backgroundColor: widget.jeu.couleur, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 21, color: Colors.white)),
+        appBar: AppBar(title: Text(widget.jeu.nom), backgroundColor: widget.jeu.couleur, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 21, color: Colors.white), actions: [EcouterClips(['mini-${widget.jeu.id}'], auto: widget.progres.lectureAuto, couleur: Couleurs.encre)]),
         body: SafeArea(
           top: false,
           child: SceneWeb(

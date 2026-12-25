@@ -6,6 +6,7 @@ import '../data/cantine.dart';
 import '../data/progres.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/pages_livre.dart' show nuitLivre;
 import 'fabrication.dart';
 
@@ -63,7 +64,7 @@ class EcranLivreRecettes extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: nuitLivre,
-        appBar: AppBar(title: const Text('Le livre de recettes'), backgroundColor: nuitLivre, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 22, color: Colors.white)),
+        appBar: AppBar(title: const Text('Le livre de recettes'), actions: [EcouterClips(const ['cantine-livre'], auto: progres.lectureAuto)], backgroundColor: nuitLivre, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 22, color: Colors.white)),
         body: ListenableBuilder(
           listenable: progres,
           builder: (context, _) => ListView(key: const Key('livre-recettes'), padding: const EdgeInsets.fromLTRB(16, 4, 16, 28), children: [

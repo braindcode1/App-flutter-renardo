@@ -24,9 +24,9 @@ def saute(prefixe, n, t, pas): return f"for(let i=0;i<{n};i++){{tl.from('#{prefi
 plats = ''.join(f'<div class="a" id="d{k}" style="left:{100 + k * 218}px;top:556px;width:200px;text-align:center;font:800 32px/1 Baloo2;color:#fff"><div style="width:200px;height:200px;border-radius:50%;border:8px solid #FFC83D;background:url({C}r/{i}.webp) center/cover;box-shadow:0 14px 28px #0007;margin-bottom:14px"></div>{n}</div>' for k, (i, n) in enumerate(PLATS))
 amis = ''.join(f'<img class="a" id="m{k}" src="{C}a/{a}.webp" style="left:{84 + k * 152}px;top:818px;width:168px;height:200px;object-fit:contain;object-position:50% 100%;z-index:9;filter:drop-shadow(0 9px 6px #0006)">' for k, a in enumerate(AMIS))
 p16 = f'<img class="fd" src="{C}decor-cantine.webp" style="filter:blur(3px);transform:scale(1.03)"><div class="fd a" style="background:linear-gradient(90deg,#7A2E05F4 34%,#7A2E05c0 62%,#7A2E0530)"></div>{CADRE}{tt(100, 66, 104, "La cantine<br>FoodEatUp", "t16")}' \
-    f'<div class="tx" id="x1" style="left:104px;top:308px;width:900px">Le menu du jour, la semaine équilibrée et la journée idéale. L\'enfant découvre les aliments, leurs calories et leurs vitamines, puis il cuisine avec un adulte.</div>' \
+    f'<div class="tx" id="x1" style="left:104px;top:308px;width:900px">Le menu du jour, la semaine équilibrée et la journée idéale. L\'enfant découvre les aliments, puis il cuisine avec un adulte.</div>' \
     f'<div class="a" id="x2" style="left:104px;top:486px;font:800 46px/1.1 Baloo2;color:#FFC83D">1 500 recettes, de Noël au bout du monde</div>{plats}{amis}{tel("a1", "e-cantine", 1040, 84, 420, 900, -4)}{tel("a2", "e-marmite", 1440, 150, 384, 822, 5, 6)}<img class="a" id="ca" src="{F}e-carte.png" style="left:1330px;top:520px;width:330px;z-index:12;filter:drop-shadow(0 20px 26px #000b)">'
-p17 = f'<img class="fd" src="{C}decor-marche.webp" style="filter:blur(4px);transform:scale(1.03)"><div class="fd a" style="background:linear-gradient(90deg,#0F3B2AF4 34%,#0F3B2Ac0 62%,#0F3B2A48)"></div>{CADRE}{tt(100, 66, 98, "Le livre de recettes<br>de l’école de Riko", "t17")}' \
+p17 = f'<img class="fd" src="{C}decor-marche.webp" style="filter:blur(4px);transform:scale(1.03)"><div class="fd a" style="background:linear-gradient(90deg,#0F3B2AF4 34%,#0F3B2Ac0 62%,#0F3B2A48)"></div>{CADRE}{tt(100, 66, 88, "Le livre de recettes<br>de l’école de Riko", "t17")}' \
     f'<div class="tx" id="y1" style="left:104px;top:306px;width:800px">Des tomes à télécharger et à imprimer : une recette par page, avec les étapes « avec un adulte » et « à toi ».</div><div class="a" id="y2" style="left:104px;top:494px;font:800 46px/1.1 Baloo2;color:#FFC83D">La liste de courses en famille</div>' \
     f'<div class="tx" id="y3" style="left:104px;top:558px;width:800px">Elle se remplit avec les recettes choisies. Parents et enfants la cochent ensemble sur le même Wi‑Fi, ou on l\'imprime.</div>' \
     f'<img class="a" id="ri" src="{A}profs/riko.webp" style="left:120px;top:772px;height:250px;z-index:9;filter:drop-shadow(0 9px 6px #0006)">' + ''.join(f'<img class="a" id="n{k}" src="{A}eleves/{e}.webp" style="left:{300 + k * 170}px;top:790px;height:232px;z-index:9;filter:drop-shadow(0 9px 6px #0006)">' for k, e in enumerate(['mei', 'malik', 'lina'])) \
@@ -39,7 +39,7 @@ E.ecrire('p16', 159.5, DUREE, f'<div class="pg"><img class="fd" src="{F}brochure
 
 # ---- la vidéo verticale
 import eleves_vertical as V
-V.MOTS[:] = MOTS
+V.MOTS[:] = [(x, t) for t, x in MOTS]
 st = V.groupes(0, 40, w, 30.2)
 dis = ''.join(f'<div class="a" id="d{k}" style="left:{[70, 640, 70, 640][k]}px;top:{[420, 420, 860, 860][k]}px;width:370px;text-align:center"><div style="width:370px;height:370px;border-radius:50%;border:12px solid #FFC83D;background:url({C}r/{i}.webp) center/cover;box-shadow:0 18px 34px #0008"></div></div>' for k, (i, _) in enumerate(PLATS))
 ami = ''.join(f'<img class="a" id="m{k}" src="{C}a/{a}.webp" style="left:{[60, 390, 720][k % 3]}px;top:{[430, 900][k // 3]}px;width:300px;height:430px;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 12px 8px #0007)">' for k, a in enumerate(AMIS))

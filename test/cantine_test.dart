@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
 
@@ -231,4 +232,17 @@ void main() {
       }
     });
   }, timeout: const Timeout(Duration(minutes: 30)));
+
+  test('chaque aliment, nutriment, repas et mini-jeu a sa voix enregistrée', () {
+    final voix = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+    final manque = <String>{
+      for (final a in c.aliments) ...voixAliment(a),
+      for (final n in c.nutriments) 'nutriment-${n.id}',
+      for (final m in moments) ...[clipVoix('repas', m.nom.substring(3)), '${clipVoix('repas', m.nom.substring(3))}-astuce'],
+      for (final j in miniJeux) 'mini-${j.id}',
+      for (final x in ['semaine', 'journee', 'recettes', 'pays', 'marche', 'livre']) 'cantine-$x',
+      ...['courses-famille', 'recette-mains', 'cuisine-marche', 'cuisine-carte'],
+    }.where((x) => !voix.containsKey(x) || !File('assets/voix/$x.mp3').existsSync());
+    expect(manque, isEmpty);
+  });
 }

@@ -10,6 +10,7 @@ import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/porte_parentale.dart';
 import 'cantine.dart' show ouvrirAliment;
 import 'courses.dart';
@@ -98,7 +99,7 @@ class _EcranRecettesState extends State<EcranRecettes> {
         builder: (context, _) {
           final l = _trouver(), g = CartesRecettes.de(widget.progres);
           return Scaffold(
-            appBar: AppBar(title: Text(widget.mesCartes ? 'Mes cartes-recettes' : 'Les recettes FoodEatUp')),
+            appBar: AppBar(title: Text(widget.mesCartes ? 'Mes cartes-recettes' : 'Les recettes FoodEatUp'), actions: [if (!widget.mesCartes) EcouterClips(const ['cantine-recettes'], auto: widget.progres.lectureAuto)]),
             body: CustomScrollView(key: const Key('recettes'), slivers: [
               SliverToBoxAdapter(
                 child: Padding(
@@ -274,7 +275,7 @@ class _EcranRecetteState extends State<EcranRecette> {
                     ]),
                   ]),
                 bloc([
-                  Text('On cuisine !', style: t.titleLarge),
+                  Row(children: [Expanded(child: Text('On cuisine !', style: t.titleLarge)), const EcouterClips(['recette-mains'], couleur: Couleurs.sapin)]),
                   const SizedBox(height: 4),
                   const Wrap(spacing: 8, runSpacing: 6, children: [
                     Etiquette('À toi', icone: Icons.child_care_rounded, couleur: Couleurs.sapin, fond: Color(0xFFE2F3EA)),
