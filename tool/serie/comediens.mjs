@@ -43,6 +43,8 @@ export const COMEDIENS = {
   'Rivière': { surnom: 'Claire, une fois qu\'on l\'écoute', id: 'riviere', fait: p => objet('riviere_s05e08', p, { h: 1, claire: true, humeur: 'joie', borne: 50, tetu: false }), decor: ['riviere', .56], saute: .08 },
   Gaston: { surnom: 'Très poli, même avec les cailloux', id: 'gaston', fait: p => objet('poisson_s05e08', p, { h: .9, c: '#5b9bd8', c2: '#3a6fb0', moustache: true, lunettes: true, borne: 50, tetu: false }), decor: ['riviere', .56], saute: .1 },
   Berthe: { surnom: 'Elle a tout vu, enfin presque', id: 'berthe', fait: p => objet('poisson_s05e08', p, { h: .88, noeud: true, borne: 50, tetu: false }), decor: ['riviere', .56], saute: .1 },
+  Boue: { surnom: 'Jamais pressée', id: 'boue', fait: p => objet('bocal_s05e09', p, { h: 1.05, pose: true, bague: true, tetu: true }), decor: ['riviere', .56], saute: .04 },
+  Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
