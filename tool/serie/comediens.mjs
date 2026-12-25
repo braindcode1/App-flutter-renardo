@@ -78,5 +78,6 @@ export const COMEDIENS = {
   Boue: { surnom: 'Jamais pressée', id: 'boue', fait: p => objet('bocal_s05e09', p, { h: 1.05, pose: true, bague: true, tetu: true }), decor: ['riviere', .56], saute: .04 },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
+  Batelier: { surnom: 'Celui qui attend un tout petit mot', id: 'batelier', fait: p => bete('capybara', .95, p), geste: 'Saluer', decor: ['riviere', .56] },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
