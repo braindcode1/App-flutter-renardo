@@ -8,8 +8,9 @@ if unzip -Z1 "$aab" | grep -q "^$dossier/"; then
   zip -qd "$aab" "$dossier/*"
 fi
 zip -qd "$aab" 'META-INF/MANIFEST.MF' 'META-INF/*.SF' 'META-INF/*.RSA' 'META-INF/*.EC' 'META-INF/*.DSA' || true
-# Le ré-emballage intervient AVANT la signature, sans modification de BundleConfig.pb ni des assets.
-python3 "$(dirname "$0")/recompresser-aab.py" "$aab"
+# jarsigner réécrit les flux Deflate : signer d'abord puis optimiser les octets ZIP.
+# Les signatures JAR portent sur les contenus décompressés et sont revérifiées.
 jarsigner -sigalg SHA256withRSA -digestalg SHA-256 -keystore "$jks" -storepass:env MAGASIN -keypass:env CLE "$aab" "$ALIAS" > /dev/null
+python3 "$(dirname "$0")/recompresser-aab.py" "$aab" --signe
 jarsigner -verify "$aab" | grep -q '^jar verified'
 ls -l "$aab" "$symboles"
