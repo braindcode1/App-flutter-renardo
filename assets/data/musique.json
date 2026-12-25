@@ -1,0 +1,62 @@
+{
+ "version": 202612252130,
+ "site": "https://renardeau-aventure-apprend.lovable.app",
+ "nom": "La musique de Riko",
+ "clips": [
+  {
+   "id": "ecole-de-riko",
+   "titre": "L'école de Riko",
+   "rayon": "ecole",
+   "artiste": "Riko, Lina et Noé",
+   "resume": "La chanson des sept éléments, pour courir à l'école et délivrer la princesse.",
+   "duree": 46,
+   "paroles": [
+    "Une feuille tombe, un nom s'envole !",
+    "Vite, on court, tous à l'école !",
+    "Dans la forêt, y a un secret,",
+    "Viens, Lina ! Viens, Noé !",
+    "La Terre, le Feu, l'Eau et l'Air,",
+    "L'Éther, l'Amour et la Lumière !",
+    "L'école de Riko, hé ! ho !",
+    "Sept éléments, sept grands cadeaux !",
+    "On cherche, on tombe, on rit encore,",
+    "Et ce qu'on sait nous rend plus forts !",
+    "Une princesse à délivrer !"
+   ],
+   "film": {
+    "chemin": "/__l5e/assets-v1/63470326-f8fe-4140-b07a-5d997ff31b57/clip-ecole-de-riko.mp4",
+    "taille": 11561909,
+    "sha256": "d5f2f2b56679fb7cfca4a8e78c3fbedeeb678770af2886161135f8d84408499a"
+   }
+  },
+  {
+   "id": "miamonde",
+   "titre": "Miamonde",
+   "rayon": "cantine",
+   "artiste": "Noé et les Végéfruités",
+   "resume": "La chanson de la cantine, pour goûter le tour du monde en dansant.",
+   "duree": 54,
+   "paroles": [
+    "Un, deux, trois… à table !",
+    "Dans un jardin plein de couleurs,",
+    "Chaque légume a un grand cœur.",
+    "On goûte, on sent, on apprend tout,",
+    "Le monde entier a tant de goûts !",
+    "Prends ton panier, prends ta recette,",
+    "L'aventure est dans l'assiette !",
+    "Miamonde ! Miamonde !",
+    "Viens faire le tour du monde !",
+    "On lave, on coupe, on mélange, on rit,",
+    "Avec les Végéfruités, tout est permis !",
+    "Miamonde ! Miamonde !",
+    "Une cuillère, et l'on fait la ronde !",
+    "Végéfruités… bon appétit !"
+   ],
+   "film": {
+    "chemin": "/__l5e/assets-v1/ae824b7f-1be6-44ab-84f1-7401cb303296/clip-miamonde.mp4",
+    "taille": 14336824,
+    "sha256": "7ce8c61caac6f5638e1058191e2c7e03f63f0320122e845bd7bf5cff7af906f2"
+   }
+  }
+ ]
+}

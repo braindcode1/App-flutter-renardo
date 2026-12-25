@@ -528,11 +528,11 @@ void main() {
       for (final m in matieres) {
         expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
-      // « Bonjour » tout en haut, puis les six étapes du chemin, dans l'ordre
+      // « Bonjour » tout en haut, puis les sept étapes du chemin, dans l'ordre
       double y(Finder f) => t.getTopLeft(f).dy;
       expect(y(find.text('Bonjour\u00a0!')), lessThan(60));
       expect(y(find.byKey(const Key('jouer'))), greaterThan(y(find.byKey(const Key('etape-1')))));
-      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'ouvrir-recre', 'ouvrir-cantine', 'album'].indexed) {
+      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
         await t.scrollUntilVisible(find.byKey(Key('etape-${i + 1}')), 250, scrollable: find.byType(Scrollable).first);
         expect(find.descendant(of: find.byKey(Key('etape-${i + 1}')), matching: find.byKey(Key(cle), skipOffstage: false), skipOffstage: false), findsOneWidget, reason: 'étape ${i + 1}');
       }
