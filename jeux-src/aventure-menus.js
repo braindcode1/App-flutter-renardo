@@ -5,6 +5,7 @@ import { ARTEFACTS, MODELES, THEMES, COINS, MIN, MAX, PLACES, pisteLibre, emplac
 import { FAMILLE, QUESTIONS, membre } from './famille.js';
 import { CONTES } from './aventure-contes.js';
 import { sons } from './circuit-sons.js';
+import { AFFINITES_CARTES, palierCartes, cadeauxIle, reclamerCadeauIle, imageCarte, cartesExposees } from './aventure-cartes.js';
 
 const $ = (s) => document.querySelector(s);
 const el = (balise, classe, texte) => { const n = document.createElement(balise); if (classe) n.className = classe; if (texte !== undefined) n.textContent = texte; return n; };
@@ -29,7 +30,7 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- le menu
   function menu() {
     if (S.occupe()) return; ouvrir('Mon aventure', 'Que veux-tu faire ?', 'tuiles');
-    for (const [nom, mot, ic, coul, action] of [['Le Grand Monde', '36 km de routes', 'kart', '#c98a00', () => { fermer(); if (S.monde.id === 'grand') S.carte(); else S.aller('grand'); }], ['Faire la course', 'contre tes amis', 'kart', '#d5271f', () => courses()], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Riko', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Riko', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
+    for (const [nom, mot, ic, coul, action] of [['Le Grand Monde', '36 km de routes', 'kart', '#c98a00', () => { fermer(); if (S.monde.id === 'grand') S.carte(); else S.aller('grand'); }], ['Le pays Gourmand', 'recettes et menus', 'gourmand', '#e07a1f', () => { fermer(); S.aller('gourmand'); }], ['Faire la course', 'contre tes amis', 'kart', '#d5271f', () => courses()], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Mes cartes', 'affinités et galerie', 'livre', '#7754bc', () => cartesAventure()], ['Jouer à deux', 'avec un adulte', 'coeur', '#c43d5e', () => { fermer(); S.envoyer('cooperation'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Riko', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Riko', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
       const b = el('button'); b.style.background = coul; b.innerHTML = S.svg(ic); b.append(el('b', '', nom), el('small', '', mot)); b.onclick = action; corps.append(b);
     }
   }
@@ -64,6 +65,42 @@ export function creerMenus(S) {
     peindre();
   }
 
+  // ---------------------------------------------------------------- les cartes : affinités, vitrine et cadeaux de l'île.
+  function cartesAventure(element = 'terre') {
+    const d = S.donnees, t = d.cartesAventure?.totaux || {}, aff = AFFINITES_CARTES.find((a) => a.id === element) || AFFINITES_CARTES[0];
+    element = aff.id;
+    ouvrir('Mes cartes', (t.cartes || 0) + ' cartes · ' + (t.familles || 0) + ' familles réunies · ' + (t.magies || 0) + ' magiques', 'jeux');
+    corps.append(el('p', '', 'Tes cartes restent à toi. Elles renforcent tes pouvoirs et font grandir ton île, sans changer les règles du duel.'));
+    const choix = el('div', 'onglets');
+    for (const a of AFFINITES_CARTES) {
+      const b = bouton(a.nom + ' · ' + palierCartes(d, a.id).rang + '/3', () => cartesAventure(a.id), a.id === element ? 'ici' : '');
+      b.style.borderColor = a.id === element ? '#ffd23d' : ''; choix.append(b);
+    }
+    const p = palierCartes(d, element);
+    corps.append(choix, el('h2', '', aff.nom + ' · ' + p.titre), el('p', '', p.cartes + ' cartes, ' + p.familles + '/' + p.total + ' familles complètes. ' + p.prochain));
+    const cadeau = cadeauxIle(d).find((a) => a.id === element), art = el('div', 'article'), i = el('img'), info = el('div');
+    i.src = '/aventure/art-' + cadeau.artefact + '.webp'; i.alt = '';
+    info.append(el('b', '', cadeau.recompense), el('small', '', cadeau.possede ? 'Le décor est à toi !' : cadeau.gagne ? 'Cadeau de tes familles réunies.' : cadeau.mot + ' Réunis trois familles pour le gagner.'));
+    const b = bouton(cadeau.possede ? 'Poser' : cadeau.gagne ? 'Recevoir' : 'À gagner', () => {
+      if (!cadeau.possede && !reclamerCadeauIle(d, element)) return;
+      if (!cadeau.possede) { sons.fanfare(); S.garder(true); }
+      atelier('art:' + cadeau.artefact);
+    }, cadeau.possede ? 'pose' : cadeau.gagne ? 'peut' : 'cher');
+    b.disabled = !cadeau.gagne && !cadeau.possede;
+    art.append(i, info, b); corps.append(el('h2', '', 'Mon décor à gagner'), art);
+    const cartes = (d.cartesAventure?.galerie || []).filter((c) => c.monde === element && imageCarte(c));
+    if (cartes.length) {
+      const g = el('div', 'grille');
+      for (const c of cartes) {
+        const cadre = el('div', 'jeu'), image = el('img'); image.src = imageCarte(c); image.alt = c.nom; image.loading = 'lazy'; image.style.objectFit = 'contain';
+        cadre.append(image, el('b', '', c.nom), el('small', '', c.forme)); g.append(cadre);
+      }
+      corps.append(el('h2', '', 'Ma vitrine'), g, bouton('Exposer une carte sur mon île', () => atelier('carte:' + element)));
+    } else corps.append(el('p', '', 'Cette vitrine attend ta première carte.'));
+    if (t.supreme) corps.append(el('p', '', 'Toutes les cartes magiques sont réunies ! Retrouvez la carte suprême dans votre album.'));
+    corps.append(bouton('Ouvrir mon jeu de cartes', () => { fermer(); S.envoyer('album-cartes'); }, 'grand or'), bouton('Mon île', () => { fermer(); S.aller('ile'); }, 'grand gris'));
+  }
+
   // ---------------------------------------------------------------- la boutique
   function boutique() {
     ouvrir('La boutique', 'Des artefacts pour décorer ton île et ta piste', 'boutique');
@@ -86,14 +123,14 @@ export function creerMenus(S) {
     const n = (nom, a, parent = svg) => { const x = document.createElementNS(NS, nom); for (const [k, v] of Object.entries(a)) x.setAttribute(k, v); parent.append(x); return x; };
     const SOL = { terre: ['#7cc45a', '#3a9fe0', '#e6cf9c'], feu: ['#a8482c', '#ff7a1f', '#d99a68'], eau: ['#9fd98a', '#27b6cf', '#f1e3bd'], vent: ['#dcb75e', '#8fc9e8', '#c79a5e'] };
     const garder = () => { S.donnees.piste = JSON.parse(JSON.stringify(p)); change = true; S.garder(); };
-    const vignette = (v) => { const [g, id] = v.split(':'); return g === 'jeu' ? `/affiches/affiche-${id}.webp` : `/aventure/art-${id}.webp`; };
+    const vignette = (v) => { const [g, id] = v.split(':'); if (g === 'carte') return imageCarte(cartesExposees(S.donnees).find((x) => x.id === id)?.carte); return g === 'jeu' ? `/affiches/affiche-${id}.webp` : `/aventure/art-${id}.webp`; };
     function dessiner() {
       const P = pisteLibre(p.r), [herbe, mer, route] = SOL[p.theme], d = `M${P.pts.map(([x, z]) => `${x.toFixed(1)} ${z.toFixed(1)}`).join('L')}Z`; svg.replaceChildren(); svg.style.background = mer;
       n('circle', { r: 51, fill: '#f6e7bf' }); n('circle', { r: 49, fill: herbe }); n('path', { d, fill: 'none', stroke: '#fff', 'stroke-width': 7.4 }); n('path', { d, fill: 'none', stroke: route, 'stroke-width': 6 }); n('path', { d, fill: 'none', stroke: '#fff9', 'stroke-width': 0.6, 'stroke-dasharray': '2 2.5' });
       const s = P.sur(0); for (let i = 0; i < 6; i++) n('rect', { x: s.x - 0.8, y: s.z - 3 + i, width: 1.6, height: 1, fill: i % 2 ? '#23324a' : '#fff' });
       emplacements(p.r).forEach((e, i) => {
         const v = p.poses[i], g = n('g', { class: 'place', 'data-i': i, transform: `translate(${e.x} ${e.z})` }); n('circle', { r: 5, fill: v ? '#fffdf6' : '#ffffff55', stroke: '#fff', 'stroke-width': 0.9, 'stroke-dasharray': v ? 'none' : '1.8 1.3' }, g);
-        if (v) n('image', { href: vignette(v), x: -4.3, y: -4.3, width: 8.6, height: 8.6 }, g); else n('path', { d: 'M-1.9 0H1.9M0-1.9V1.9', stroke: '#fff', 'stroke-width': 1.1, 'stroke-linecap': 'round' }, g);
+        if (v && vignette(v)) n('image', { href: vignette(v), x: -4.3, y: -4.3, width: 8.6, height: 8.6 }, g); else n('path', { d: 'M-1.9 0H1.9M0-1.9V1.9', stroke: '#fff', 'stroke-width': 1.1, 'stroke-linecap': 'round' }, g);
         g.onclick = () => { if (main) { const surPiste = ARTEFACTS.find((a) => `art:${a.id}` === main)?.sur; if (surPiste && i >= 8) { sons.verrou(); $('#fsous').textContent = 'Celui-ci se pose au-dessus de la piste : choisis un rond dehors.'; return; } for (const k in p.poses) if (p.poses[k] === main) delete p.poses[k]; p.poses[i] = main; sons.pose(); } else if (v) { delete p.poses[i]; sons.plop(); } else { $('#fsous').textContent = 'Choisis d\'abord un décor, en bas.'; sons.clic(); return; } garder(); dessiner(); };
       });
       p.r.forEach((r, i) => { const a = i / COINS * Math.PI * 2, c = n('circle', { class: 'poignee', cx: Math.sin(a) * r, cy: Math.cos(a) * r, r: 3.1, fill: '#fff', stroke: '#e8731a', 'stroke-width': 1.4 }); c.dataset.p = i; });
@@ -107,10 +144,11 @@ export function creerMenus(S) {
     const themes = rangee('themes'), peindreThemes = () => themes.replaceChildren(...Object.entries(THEMES).map(([id, nom]) => { const b = el('button', p.theme === id ? 'ici' : '', nom); b.onclick = () => { p.theme = id; sons.clic(); garder(); peindreThemes(); dessiner(); }; return b; }), ...MODELES.map((m) => { const b = el('button', 'modele', m.nom); b.onclick = () => { p.r = [...m.r]; sons.pose(); garder(); dessiner(); }; return b; }));
     peindreThemes(); corps.append(el('h2', '', 'Mes décors et mes jeux'));
     const palette = rangee('palette'), peindrePalette = () => {
-      const miens = [...S.donnees.artefacts.map((id) => [`art:${id}`, ARTEFACTS.find((a) => a.id === id)?.nom]), ...(S.donnees.mesJeux || []).map((j) => [`jeu:${j.id}`, j.titre])].filter((x) => x[1]);
+      const miens = [...S.donnees.artefacts.map((id) => [`art:${id}`, ARTEFACTS.find((a) => a.id === id)?.nom]), ...(S.donnees.mesJeux || []).map((j) => [`jeu:${j.id}`, j.titre]), ...cartesExposees(S.donnees).map((a) => ['carte:' + a.id, 'Vitrine ' + a.nom])].filter((x) => x[1]);
       palette.replaceChildren(...miens.map(([v, nom]) => { const b = el('button', main === v ? 'ici' : ''), i = el('img'); b.dataset.v = v; i.src = vignette(v); i.alt = ''; i.loading = 'lazy'; b.append(i, el('small', '', nom)); b.onclick = () => { main = main === v ? null : v; sons.clic(); $('#fsous').textContent = main ? `${nom} : touche un rond pour le poser` : 'Tire les ronds blancs pour dessiner ta piste'; peindrePalette(); }; return b; }));
       const b = el('button', 'plus'); b.innerHTML = S.svg('coffre'); b.append(el('small', '', 'La boutique')); b.onclick = boutique; palette.prepend(b);
     }; peindrePalette(); dessiner();
+    corps.append(bouton('Mes cartes et leurs cadeaux', () => cartesAventure(), 'grand gris'));
     corps.append(bouton('Rouler sur ma piste !', () => { retour = null; fermer(); S.aller('ile', change); }));
     retour = () => { if (change && S.monde.id === 'ile') S.aller('ile', true); };
   }
@@ -146,5 +184,5 @@ export function creerMenus(S) {
     if (!S.donnees.vu) { S.donnees.vu = true; S.garder(); }
   }
   $('#ffermer').onclick = fermer;
-  return { jeux, menu, courses, boutique, atelier, regles, arbre, quiz, fermer, PLACES };
+  return { jeux, menu, courses, boutique, atelier, cartesAventure, regles, arbre, quiz, fermer, PLACES };
 }

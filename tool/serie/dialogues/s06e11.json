@@ -1,0 +1,36 @@
+{
+ "titre": "Les quatre masques de Dame Tempête",
+ "lecon": 237,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, Dame Tempête change de tête.",
+  "n1": "Dame Tempête a quatre masques : la joie, la peur, la tristesse et la colère.",
+  "n2": "Elle met toujours le même. Les autres prennent la poussière.",
+  "n3": "Ce matin, elle a rangé le port. À sa façon.",
+  "n4": { "texte": "Quand on a peur, le cœur bat souvent plus vite.", "voix": "quiz-237-2" },
+  "n5": "Celui-là lui va très bien. Dessous, elle avait déjà la même figure.",
+  "n6": { "texte": "La joie, la peur, la colère et la tristesse sont des émotions.", "voix": "cours-237", "phrases": [2] },
+  "n7": { "texte": "Toutes les émotions sont normales.", "voix": "cours-237", "phrases": [3] },
+  "n8": "Un port, ça se redresse à plusieurs. En commençant par le crabe."
+ },
+ "Dame Tempête": {
+  "t1": "Je n'ai rien ! Rien du tout ! Je suis très calme !",
+  "t2": "Youpi. Youpi. Youpi.",
+  "t3": "Et s'il ne revenait jamais ?",
+  "t4": "Mon ballon. Le rouge, de la kermesse. Il s'est envolé…",
+  "t5": "C'était mon premier.",
+  "t6": "Toi, je te garde. On ne sait jamais.",
+  "t7": "Oh. Il a l'air bien, là-haut."
+ },
+ "Lina": {
+  "l1": "Et si tu en essayais un autre ?",
+  "l2": "Le masque sourit. Pas toi.",
+  "l3": "Tu étais triste. Mais ta colère parlait plus fort."
+ },
+ "Noé": {
+  "o1": "Qui ça ?",
+  "o2": { "texte": "Regarde !", "voix": "avatar-garcon-regarde" }
+ },
+ "Solène": {
+  "s1": "On ne choisit pas ce qu'on ressent. Mais on peut le dire."
+ }
+}

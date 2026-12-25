@@ -1,0 +1,96 @@
+{
+ "titre": "Le miroir qui écrivait",
+ "lecon": 229,
+ "Narrateur": {
+  "n1": "Après la douche, un miroir garde la buée. Celui-ci gardait aussi le courrier.",
+  "n2": "La buée s'en alla. La fin du message partit avec elle.",
+  "n3": {
+   "texte": "Quand la vapeur d'eau touche une surface froide, elle redevient liquide. C'est la condensation, et elle forme la buée.",
+   "voix": "cours-229",
+   "phrases": [
+    3,
+    4
+   ],
+   "coupe": [
+    4.95,
+    11.18
+   ]
+  },
+  "n5": "Dehors, il se mit à pleuvoir. Et la pluie avait l'air de savoir où elle allait.",
+  "annonce": "Dimanche prochain, un miroir reçoit du courrier… mais il a oublié la fin !"
+ },
+ "Miroir": {
+  "m1": "Ne m'essuyez pas ! Je suis en train de lire.",
+  "m2": "J'ai trop chaud. Je ne retiens plus rien.",
+  "m3": "Oh ! C'est glacé ! Mais… ça me revient !",
+  "m4": "Voilà. Maintenant, laissez-moi. Je réfléchis."
+ },
+ "Perle": {
+  "p1": "J'étais vapeur. J'ai touché le miroir froid. Et me revoilà !",
+  "p2": "Refroidissez-le ! Toutes mes sœurs vont revenir."
+ },
+ "Solène": {
+  "s1": "Aidez-moi. Suivez…",
+  "s2": "Suivez la pluie."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  },
+  "l2": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  },
+  "l3": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l4": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l5": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l6": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Regarde !",
+   "voix": "avatar-garcon-regarde"
+  },
+  "o2": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-garcon-pas-compris"
+  },
+  "o3": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-garcon-froid"
+  },
+  "o4": {
+   "texte": "On y va !",
+   "voix": "avatar-garcon-on-y-va"
+  },
+  "o5": {
+   "texte": "J'ai chaud !",
+   "voix": "avatar-garcon-chaud"
+  },
+  "o6": {
+   "texte": "Merci !",
+   "voix": "avatar-garcon-merci"
+  },
+  "o7": {
+   "texte": "Abracadabra !",
+   "voix": "avatar-garcon-magie"
+  },
+  "o8": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  }
+ }
+}

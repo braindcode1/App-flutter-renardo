@@ -1,0 +1,44 @@
+// Saison 5, épisode 12 : De zéro à cent (leçon 228 : l'eau gèle à 0 °C et bout à 100 °C au niveau de la mer ; solide, liquide, gaz).
+import { decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const val = { decor: decor('riviere', .56) }, B = -1.35, Y = .6, barrage = (o = {}, x = 0) => objet('barrage_s05e12', [x, B], o), vanne = (o = {}, x = 0) => objet('vanne_s05e12', [x, B + .06, Y], { borne: 30, ...o }), marmite = (p, o = {}) => objet('marmite_s05e12', p, { h: 1.4, ...o }), thermo = (p, o = {}) => objet('thermometre_s05e11', p, { max: 100, niv: 0, tetu: false, borne: 50, ...o }), perle = (p, o = {}) => objet('perle_s05', p, { h: .25, tetu: false, borne: 60, ...o }), M = .55, Z = .1, P = [M, Z, .33], V2 = 1.95
+export default {
+  titre: 'De zéro à cent', voix: REPLIQUES + '/s05e12', musique: musique('conte'), volume: .36,
+  qui: { Narrateur: '-', Vanne: 'vanne', 'Thermomètre': 'thermo', Perle: 'perle', Riko: 'riko', Lina: 'lina', 'Noé': 'noe' },
+  scenes: [
+    { // 1. Le contrat
+      ...val, fondu: .6, debut: .8, persos: { barrage: barrage(), vanne: vanne() },
+      script: [
+        { titre: 'De zéro à cent', petit: 'L\'école de Riko · Saison 5, épisode 12', d: 4 }, { plan: ['vanne', [0, 0]], type: 'taille', zoom: .75, avance: .25, tourne: 12 }, { attend: 3.8 }, { plan: ['vanne'], type: 'taille', zoom: .9, avance: .15 }, { dit: 'n1', a: false, pause: .4 }, { regarde: 'vanne', vers: 25 }, { attend: .5 }, { regarde: 'vanne', vers: -25 }, { attend: .6 }, { regarde: 'vanne', vers: 0 }, { plan: ['vanne'], type: 'taille' }, { dit: 'v1', a: false, pause: .5 }, { plan: ['vanne', [0, .2]], type: 'taille', zoom: .8, avance: -.1 }, { dit: 'n2', a: false, pause: .4 },
+      ] },
+    { // 2. S'il te plaît ?
+      ...val, persos: { barrage: barrage(), vanne: vanne(), noe: eleve('noe', [-3.2, -.3]), lina: eleve('lina', [3.2, -.2]) },
+      script: [
+        { va: 'noe', a: [-.72, -.35], d: 1.9 }, { plan: ['noe', 'vanne'], type: 'taille', suit: true, zoom: .9 }, { attend: 1.9 }, { regarde: 'noe', vers: 0 }, { plan: ['noe'], type: 'moyen', angle: 8 }, { dit: 'o5', a: false, geste: 'JaiFaim', pause: .3 }, { regarde: 'noe', vers: 'vanne' }, { plan: ['noe', 'vanne'], type: 'taille' }, { dit: 'o1', a: 'vanne', geste: 'S_Tend', pause: .4 }, { plan: ['vanne'], type: 'moyen' }, { regarde: 'vanne', vers: -25 }, { attend: .5 }, { regarde: 'vanne', vers: 25 }, { attend: .5 }, { regarde: 'vanne', vers: -25 }, { attend: .5 }, { regarde: 'vanne', vers: 0 },
+        { va: 'lina', a: [.72, -.3], d: 1.7 }, { plan: ['noe', 'vanne', 'lina'], type: 'taille', zoom: .95 }, { attend: 1.5 }, { regarde: 'noe', vers: 'lina' }, { dit: 'o2', a: 'lina', geste: 'JeNeSaisPas', pause: .4 }, { geste: 'lina', nom: 'Reflechir' }, { plan: ['lina'], type: 'taille', angle: -8, avance: .12 }, { attend: 1.6 }, { dit: 'l1', a: false, geste: 'Idee', pause: .5 },
+      ] },
+    { // 3. Zéro degré
+      ...val, persos: { barrage: barrage({}, V2), vanne: vanne({ humeur: 'surpris' }, V2), marmite: marmite([M, Z]), perle: perle(P, { habit: 'glace' }), thermo: thermo([M + .66, Z - .05]), riko: prof('riko', [-3, .1]), lina: eleve('lina', [-.62, .3]), noe: eleve('noe', [-1.25, .05]) },
+      script: [
+        { regarde: ['lina', 'noe'], vers: 'marmite' }, { plan: ['lina', 'marmite', 'thermo'], type: 'taille', avance: .1 }, { attend: 1 }, { va: 'riko', a: [.02, -.35], d: 2 }, { plan: ['lina', 'riko', 'marmite'], type: 'taille', suit: true }, { attend: 1.9 }, { regarde: 'riko', vers: 'lina' }, { regarde: ['lina', 'noe'], vers: 'riko' }, { dit: 'r1', a: 'lina', geste: 'Non_Doigt', pause: .3 }, { va: 'lina', a: [-.95, .4], d: 1.8 }, { va: 'noe', a: [-1.6, .15], d: 1.8 }, { plan: ['noe', 'lina', 'riko'], type: 'taille' }, { dit: 'l2', a: false, pause: .4 }, { regarde: 'riko', vers: 0 }, { geste: 'riko', nom: 'Rire' }, { attend: 1.1 },
+        { regarde: 'riko', vers: 'marmite' }, { plan: ['marmite', 'thermo'], type: 'taille', avance: .1 }, { regarde: 'thermo', vers: 'perle' }, { mot: '0 °C', sur: 'thermo', d: 3, fond: '#cfe9ff' }, { dit: 't1', a: false, pause: .3 }, { plan: ['marmite'], type: 'moyen', avance: .12 }, { dit: 'p1', a: false, pause: .5 },
+      ] },
+    { // 4. Cinquante
+      ...val, persos: { barrage: barrage({}, V2), vanne: vanne({}, V2), marmite: marmite([M, Z]), perle: perle(P, { habit: 'glace' }), thermo: thermo([M + .66, Z - .05]), riko: prof('riko', [-.08, -.2], { ry: 40 }), lina: eleve('lina', [-.95, .4]), noe: eleve('noe', [-1.6, .15]) },
+      script: [
+        { plan: ['riko', 'marmite', 'thermo'], type: 'taille' }, { regarde: 'riko', vers: 'marmite' }, { geste: 'riko', nom: 'S_Tend' }, { attend: .8 }, { son: son('jeu-ouvre'), v: .5 }, { humeur: 'marmite', est: 'eau' }, { attend: .5 }, { plan: ['marmite'], type: 'taille', zoom: 1.1, avance: .12 }, { humeur: 'thermo', est: 'd20' }, { humeur: 'perle', est: 'goutte', retard: 1 }, { son: son('carte'), v: .4, retard: 1 }, { attend: 2.4 }, { humeur: 'thermo', est: 'd50' }, { plan: ['marmite', 'thermo'], type: 'taille' }, { attend: 1 }, { mot: '50 °C', sur: 'thermo', d: 3, fond: '#ffe3b0' }, { dit: 't2', a: false, pause: .2 }, { plan: ['marmite'], type: 'moyen' }, { regarde: 'perle', vers: 'thermo' }, { dit: 'p2', a: false, pause: .4 },
+        { plan: ['vanne'], type: 'taille', avance: .12 }, { dit: 'v2', a: false, pause: .5 }, { plan: ['lina', 'riko', 'marmite'], type: 'taille' }, { regarde: 'riko', vers: 'vanne' }, { regarde: 'lina', vers: 'vanne' }, { attend: .9 }, { regarde: 'riko', vers: 'marmite' }, { geste: 'riko', nom: 'S_Tend' }, { attend: .9 }, { humeur: 'marmite', est: 'frissonne' }, { regarde: 'lina', vers: 'marmite' }, { attend: 1.2 },
+      ] },
+    { // 5. Cent !
+      ...val, persos: { barrage: barrage({}, V2), vanne: vanne({}, V2), marmite: marmite([M, Z], { etat: 'frissonne' }), perle: perle(P), thermo: thermo([M + .66, Z - .05], { niv: 90 }), riko: prof('riko', [-.08, -.2], { ry: 40 }), lina: eleve('lina', [-.95, .4], { ry: 40 }), noe: eleve('noe', [-1.6, .15], { ry: 40 }) },
+      script: [
+        { plan: ['thermo'], type: 'taille', avance: .15 }, { humeur: 'thermo', est: 'd98', retard: .2 }, { humeur: 'thermo', est: 'd100', retard: 3 }, { humeur: 'marmite', est: 'bout', retard: 2.2 }, { dit: 't3', a: false, pause: .2 }, { mot: '100 °C', sur: 'thermo', d: 3, fond: '#ffb9a8' }, { humeur: 'thermo', est: 'joie' }, { humeur: 'perle', est: 'joie' }, { plan: ['marmite'], type: 'taille', zoom: 1.1 }, { attend: .7 }, { dit: 'p3', a: false, pause: .1 }, { humeur: 'perle', est: 'vapeur' }, { va: 'perle', a: [M - .1, Z, 1], d: 1.4 }, { attend: 1.4 }, { plan: ['riko', 'marmite', 'thermo'], type: 'taille', zoom: .95 }, { dit: 'n3', a: false, pause: .3 },
+        { plan: ['lina', 'riko'], type: 'taille', angle: 6 }, { regarde: 'riko', vers: 'lina' }, { regarde: ['lina', 'noe'], vers: 'riko' }, { dit: 'r2', a: 'lina', geste: 'MontrerEnHaut', pause: .4 },
+      ] },
+    { // 6. La vanne chatouillée
+      ...val, persos: { barrage: barrage(), vanne: vanne(), nuage: { ...objet('nuage_s05e10', [1, -.85, .75], { h: .5, tetu: false }), taille: .35 }, lina: eleve('lina', [1.15, .1], { ry: -30 }), noe: eleve('noe', [-1, .1], { ry: 30 }) },
+      script: [
+        { plan: ['vanne', 'nuage'], type: 'taille', zoom: .95 }, { va: 'nuage', a: [.42, -.95, .75], d: 1.6 }, { humeur: 'vanne', est: 'surpris', retard: 1.2 }, { attend: 1.8 }, { humeur: 'vanne', est: 'joie' }, { plan: ['vanne'], type: 'taille', avance: .1 }, { dit: 'v3', a: false, pause: .1 }, { humeur: 'vanne', est: 'ouvert' }, { son: effet('train'), v: .25 }, { attend: .5 }, { humeur: 'barrage', est: 'ouvert' }, { plan: ['noe', 'vanne', 'lina'], type: 'taille', zoom: .85 }, { regarde: ['noe', 'lina'], vers: 'vanne' }, { attend: 1.3 }, { regarde: 'noe', vers: 0 }, { dit: 'o4', a: false, geste: 'Hourra', pause: .3 }, { plan: ['lina', 'vanne'], type: 'taille' }, { dit: 'n4', a: false, pause: .3 }, { regarde: 'lina', vers: 'noe' }, { plan: ['lina'], type: 'moyen', angle: -8 }, { dit: 'l3', a: 'noe', geste: 'Idee', pause: .3 },
+        { va: 'nuage', a: [.75, -.8, 1.35], d: 1 }, { taille: 'nuage', a: 1, d: .8 }, { son: son('carte'), v: .4 }, { plan: ['nuage', 'vanne'], type: 'taille', zoom: .9, avance: .1 }, { dit: 'n5', a: false, pause: .3 }, { va: 'nuage', a: [-.95, .02, 1.3], d: 2 }, { plan: ['noe', 'nuage'], type: 'taille', zoom: .8, suit: true }, { attend: 2 }, { humeur: 'nuage', est: 'pleut' }, { son: effet('pluie'), v: .35 }, { humeur: 'noe', est: 'surpris' }, { attend: 1.4 }, { geste: 'noe', nom: 'Rire' }, { attend: 1.2 }, { plan: ['noe', 'vanne', 'lina'], type: 'taille', zoom: .85 }, { regarde: 'lina', vers: 'nuage' }, { dit: 'l4', a: false, geste: 'Coucou', pause: .2 }, { titre: 'À dimanche !', petit: 'Épisode 13 : le miroir qui écrivait', d: 2.8 }, { attend: 2.8 },
+      ] },
+  ],
+}

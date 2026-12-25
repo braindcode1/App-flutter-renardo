@@ -1,0 +1,34 @@
+{
+ "titre": "Où dorment les vieux jouets",
+ "lecon": 551,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une île faite de jouets presque neufs.",
+  "n1": "Au bout de la ville, il y a une île. Elle est faite de choses presque neuves.",
+  "n2": "Grogne-Braise voulait tout brûler. Sa fumée montait jusqu'à la tour de Solène.",
+  "n3": {"texte": "La vie d'un objet va de la matière première jusqu'au recyclage. Le garder longtemps, c'est protéger la nature.", "voix": "cours-551", "phrases": [2, 3]},
+  "n4": "Noé a trouvé un bouton. Il venait de son propre manteau. Il n'a rien dit.",
+  "n5": "L'ours a retrouvé un œil. Puis il a retrouvé un enfant. Dans cet ordre-là.",
+  "n6": "Grogne-Braise a changé de métier. Il ne brûle plus rien. Il garde le chocolat au chaud."
+ },
+ "Ours": {
+  "u1": "Je ne suis pas cassé. Il me manque un œil. De l'autre, je vois très bien.",
+  "u2": "Oh ! Tu es deux fois plus beau que tout à l'heure."
+ },
+ "Grogne-Braise": {
+  "g1": "Du balai ! C'est vieux, c'est moche, hop, je brûle !",
+  "g2": "Et moi, alors ? On me répare aussi ?"
+ },
+ "Lina": {
+  "l1": "Stop ! Un objet a une vie. On le fabrique, on l'utilise, on le répare. Et seulement à la fin, on le recycle !",
+  "l2": {"texte": "Bien sûr !", "voix": "avatar-fille-bien-sur"}
+ },
+ "Noé": {
+  "o1": {"texte": "J'ai une idée !", "voix": "avatar-garcon-idee"}
+ },
+ "Amis garçons": {
+  "t1": {"texte": "On devient copains ?", "voix": "avatar-garcon-copains"}
+ },
+ "Solène": {
+  "s1": "Rien n'est vieux, quand quelqu'un en prend soin."
+ }
+}

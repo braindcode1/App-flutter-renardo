@@ -1,0 +1,29 @@
+{
+ "titre": "L'urne en coquille",
+ "lecon": 249,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, trente-trois petits papiers se cachent dans une coquille.",
+  "n1": "Que construire en premier, sur le nouveau port ? Un toboggan, ou un kiosque à musique ?",
+  "n2": { "texte": "Un bulletin, une urne, et chacun choisit en secret !", "voix": "cours-249", "phrases": [1] },
+  "n3": "Mille voix. Pour trente-trois habitants.",
+  "n4": { "texte": "Quand on vote, chaque voix compte autant.", "voix": "cours-249", "phrases": [2] },
+  "n5": "Seize partout. Il reste un seul papier.",
+  "n6": { "texte": "La majorité, c'est le plus grand nombre de voix.", "voix": "cours-249", "phrases": [3] },
+  "n7": "Les seize ont aidé les dix-sept. C'est cela, le plus difficile."
+ },
+ "Noé": {
+  "o1": "Moi, j'ai voté pour… Ah non. C'est secret."
+ },
+ "Lina": {
+  "l1": "On compte devant tout le monde. Un papier, une voix.",
+  "l2": "Perdre un vote, ce n'est pas perdre ses amis."
+ },
+ "Dame Tempête": {
+  "t1": "Je compte toute seule. Un, deux, douze, mille. Le kiosque a gagné !",
+  "t2": "Mon kiosque a perdu…",
+  "t3": "Je descends la première. Voilà : c'est un toboggan à eau !"
+ },
+ "Solène": {
+  "s1": "Une voix, c'est petit. Trente-trois, c'est un port."
+ }
+}

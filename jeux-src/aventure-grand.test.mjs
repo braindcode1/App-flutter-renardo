@@ -16,4 +16,11 @@ const vus = new Set([0]), pile = [0]; while (pile.length) { const a = p.routes[p
 for (const k of p.circuits) { assert(k.L > 550 && k.L < 1100, `${k.id} ${k.L}`); const q = k.lire(...k.P[10]); assert(Math.abs(q.ecart) < 0.1); const a = k.sur(50, 3), b = k.lire(a.x, a.z); assert(Math.abs(b.ecart - 3) < 0.4 && Math.abs(b.s - 50) < 2); }
 assert(p.hauteur(RAYON + 60, 0) < 0, 'la mer tout autour');
 let lac = 0; const t2 = performance.now(); for (let i = 0; i < 40000; i++) { const x = Math.sin(i * 1.7) * (i % 1800), z = Math.cos(i * 2.3) * (i % 1800); if (p.hauteur(x, z) < 0) lac++; } const us = (performance.now() - t2) / 40; console.log(`${us.toFixed(1)} µs par hauteur ; ${(lac / 400).toFixed(1)} % de lacs`); assert(us < 12);
+// pour se promener : des coffres, des montgolfières et des pontons dans chaque pays
+assert.equal(p.tresors.length, 36, `${p.tresors.length} coffres`); assert.equal(new Set(p.tresors.map((q) => q.id)).size, 36);
+for (const q of p.tresors) { assert.equal(p.pays(q.x, q.z), q.pays, q.id); assert(p.hauteur(q.x, q.z) > 1.5 && p.proche(q.x, q.z).d > 14 && p.auChemin(q.x, q.z) > 2, q.id); for (const o of p.tresors) if (o !== q) assert(Math.hypot(o.x - q.x, o.z - q.z) > 60, 'deux coffres se touchent'); }
+assert.equal(p.ballons.length, 6, `${p.ballons.length} montgolfières`); assert.equal(p.quais.length, 6, `${p.quais.length} pontons`);
+for (const q of p.quais) assert(p.hauteur(q.x, q.z) > 0.8 && p.hauteur(...q.eau) < -1, `ponton ${q.pays}`);
+const { QUESTIONS, HABITANTS, MAISONS } = await import('./grand-vie-donnees.js'); for (const k of PAYS) { assert.equal(QUESTIONS[k].length, 6); assert.equal(HABITANTS[k].length, 3); for (const q of QUESTIONS[k]) assert(q.length === 5 && new Set(q.slice(1, 4)).size === 3 && q.slice(1, 4).every((t) => t.length < 30), q[0]); }
+for (const l of p.lieux) assert(MAISONS[l.id], l.id);
 console.log('Le Grand Monde : tout est bon');

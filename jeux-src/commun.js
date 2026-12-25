@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { creerGestes, GESTES } from './gestes.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
 /** Message vers l'application Flutter (canal « Renardeau ») ; gardé aussi dans window.__messages pour les tests. */
 export const envoyer = (type, data = {}) => {
@@ -11,7 +12,7 @@ export const envoyer = (type, data = {}) => {
   (window.__messages ||= []).push(msg);
 };
 
-const chargeur = new GLTFLoader();
+const chargeur = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder); // les modèles sont rangés plus serrés (tool/glb/serrer.mjs)
 /** Charge un modèle .glb servi par l'application (aucune requête hors du téléphone). */
 export const charger = (url) => new Promise((ok, ko) => chargeur.load(url, ok, undefined, ko));
 

@@ -1,0 +1,33 @@
+{
+ "titre": "La forge s'éveille",
+ "lecon": 546,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une porte demande une clé qui n'existe pas.",
+  "n1": "Trente inventions attendent devant le temple du Feu. Aucune n'est parfaite. Toutes ont servi.",
+  "n2": "La petite clé a essayé. Elle est entrée tout entière dans la serrure. Puis elle est ressortie.",
+  "n3": {"texte": "Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce.", "voix": "cours-546", "phrases": [2]},
+  "n4": "Le premier essai s'est plié. Alors on a replié le carton exprès, en accordéon. Et là, il a tenu.",
+  "n5": "La maquette est entrée dans la serrure. Elle a tourné. Et la porte s'est ouverte.",
+  "n6": "Derrière, il y avait une salle pleine de machines endormies. L'une d'elles rêvait. Elle a dit : bonjour."
+ },
+ "Porte": {
+  "p1": "Je veux une clé. Très grande. Elle n'existe pas encore.",
+  "p2": "Elle est en carton ? Chut. Je n'ai rien vu."
+ },
+ "Petite Clé": {
+  "k1": "Moi, j'existe. C'est déjà ça ?",
+  "k2": "C'est moi, en grand ? J'ai des épaules !"
+ },
+ "Baptiste": {
+  "b1": "Du carton, de la colle, une idée ! Petite clé, tu seras le modèle."
+ },
+ "Lina": {
+  "l1": {"texte": "Bravo, bravo !", "voix": "avatar-fille-bravo"}
+ },
+ "Noé": {
+  "o1": {"texte": "Abracadabra !", "voix": "avatar-garcon-magie"}
+ },
+ "Solène": {
+  "s1": "Fin de la troisième saison. Dormez bien, petites machines."
+ }
+}

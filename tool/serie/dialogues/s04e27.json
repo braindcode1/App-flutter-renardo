@@ -1,0 +1,52 @@
+{
+ "titre": "Le chef d'orchestre sous le chapeau",
+ "lecon": 344,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… Noé veut marcher. Il éternue. Quelqu'un a mélangé les ordres.",
+  "n1": "Sous chaque chapeau, il y a un chef d'orchestre. Il ne salue jamais.",
+  "n2": "Un sort avait mélangé les ordres. Noé a voulu marcher.",
+  "n3": "Il a voulu dire bonjour. Son pied a dit bonjour.",
+  "n4": {
+   "texte": "Le cerveau reçoit les messages des sens et donne des ordres aux muscles.",
+   "voix": "cours-344",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": {
+   "texte": "Les nerfs transportent ces messages très vite.",
+   "voix": "cours-344",
+   "phrases": [
+    4
+   ]
+  },
+  "n6": "Noé a marché. Puis il a éternué. Mais cette fois, c'était la poussière."
+ },
+ "Cerveau": {
+  "c1": "Silence dans les genoux ! Qui a rangé mes partitions ?",
+  "c2": "L'œil a vu. L'oreille a entendu. Les jambes, à vous !",
+  "c3": "Quel public. Personne ne m'a jamais vu."
+ },
+ "Noé": {
+  "o1": "Atchoum ! Je voulais avancer !",
+  "o2": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  },
+  "o3": {
+   "texte": "On danse !",
+   "voix": "avatar-garcon-danse"
+  },
+  "o4": "Atchoum !"
+ },
+ "Lina": {
+  "l1": "Les messages arrivent. Mais ils se trompent de porte !",
+  "l2": {
+   "texte": "On y va !",
+   "voix": "avatar-fille-on-y-va"
+  }
+ },
+ "Solène": {
+  "s1": "Et toi, sous ton chapeau, qui dirige la musique ?"
+ }
+}

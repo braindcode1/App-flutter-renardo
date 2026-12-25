@@ -1,0 +1,79 @@
+{
+ "titre": "Le chapeau en verre",
+ "lecon": 278,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une dame très élégante, et très enrhumée.",
+  "n1": "Madame Aubergina a commandé un chapeau de laine et une fenêtre en verre.",
+  "n2": "Elle a reçu un chapeau en verre, et une fenêtre en laine. Elle a froid, et elle ne voit rien.",
+  "n3": "Toute la nuit, un petit nuage avait échangé les matières du village. Il trouvait ça plus joli.",
+  "n4": {
+   "texte": "Une vitre est en verre.",
+   "voix": "quiz-278-1"
+  },
+  "n5": {
+   "texte": "Le verre est transparent.",
+   "voix": "quiz-220-2"
+  },
+  "n6": {
+   "texte": "Un tee-shirt est en tissu.",
+   "voix": "quiz-278-4"
+  },
+  "n7": {
+   "texte": "Une cuillère peut être en métal.",
+   "voix": "quiz-278-2"
+  },
+  "n8": "Elle a gardé le chapeau en verre. Elle le met les jours de fête, quand il ne pleut pas de cailloux.",
+  "n9": {
+   "texte": "Le verre est un matériau qui ne casse jamais.",
+   "voix": "quiz-278-3"
+  }
+ },
+ "Aubergina": {
+  "a1": "Il est magnifique. Mais j'ai les oreilles glacées.",
+  "a2": "Et derrière ma fenêtre, est-ce le jour ? Est-ce la nuit ? Est-ce mardi ?",
+  "a3": "Oh… Le monde est revenu. Il y a même un arbre !"
+ },
+ "La Brume": {
+  "b1": "J'ai fait un marteau en coton. Il ne fait plus de bruit !",
+  "b2": "Je voulais juste que tout soit doux, comme moi.",
+  "b3": "Alors le doux aussi a un travail ?"
+ },
+ "Lina": {
+  "l1": "Le verre laisse passer la lumière. La laine garde la chaleur. Chaque matière a son travail !",
+  "l2": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-fille-froid"
+  },
+  "l3": "Oui ! Viens, on a une écharpe à réparer.",
+  "l4": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l5": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  }
+ },
+ "Noé": {
+  "o1": "Ma cuillère est en papier. Ma soupe l'a mangée.",
+  "o2": {
+   "texte": "Non, non !",
+   "voix": "avatar-garcon-non"
+  },
+  "o3": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  },
+  "o4": {
+   "texte": "Le foot !",
+   "voix": "avatar-garcon-foot"
+  },
+  "o5": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  }
+ },
+ "Solène": {
+  "s1": "D'ici, je vois votre lumière. Merci."
+ }
+}

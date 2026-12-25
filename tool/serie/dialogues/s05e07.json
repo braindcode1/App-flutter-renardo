@@ -1,0 +1,85 @@
+{
+ "titre": "Le sucre fantôme",
+ "lecon": 223,
+ "Narrateur": {
+  "n1": "Un morceau de sucre entra dans une tasse. On ne le revit jamais.",
+  "n2": {
+   "texte": "Un vrai détective ne croit pas le premier témoin. Il vérifie avec au moins trois indices !",
+   "voix": "cours-09",
+   "phrases": [
+    1,
+    2
+   ]
+  },
+  "n3": {
+   "texte": "Quand le sucre se dissout, on ne le voit plus, mais il est toujours dans l'eau.",
+   "voix": "cours-223",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": "Si on devenait minuscule, minuscule, voilà peut-être ce qu'on verrait.",
+  "n5": "Une semaine plus tard, l'eau s'était envolée. Au fond de la tasse, quelqu'un brillait.",
+  "annonce": "Dimanche prochain, un morceau de sucre entre dans une tasse… et disparaît !"
+ },
+ "Sucre": {
+  "s1": "Je vais prendre un bain. Je reviens tout de suite !",
+  "s2": "Coucou ! Je vais très bien. Je suis juste… très nombreux !",
+  "s3": "C'était un très, très long bain."
+ },
+ "Cuillère": {
+  "c1": "Je n'ai rien vu. Je suis une cuillère.",
+  "c2": "Bon, d'accord… J'ai tourné. Mais tout doucement !"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai une question !",
+   "voix": "avatar-garcon-question"
+  },
+  "o2": "Pas de miettes, pas de traces… Le sucre a disparu !",
+  "o3": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o4": "C'est sucré ! Et là aussi ! Il est partout !",
+  "o5": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-garcon-compris"
+  },
+  "o6": "Affaire classée.",
+  "o7": {
+   "texte": "Non, non !",
+   "voix": "avatar-garcon-non"
+  },
+  "o8": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'écoute bien.",
+   "voix": "avatar-fille-ecoute"
+  },
+  "l2": "C'est la tisane de Riko. Celle-là, on a le droit de la goûter.",
+  "l3": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l4": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l5": {
+   "texte": "Coucou, c'est moi !",
+   "voix": "avatar-fille-coucou"
+  },
+  "l6": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  }
+ },
+ "Solène": {
+  "sol": "Ce qu'on ne voit plus n'est pas toujours parti."
+ }
+}

@@ -25,3 +25,7 @@ GitHub `videos-legeres`. Ne rien y ajouter ni y effacer. Le HEVC ne va jamais su
 
 Une leçon d'une minute y pèse environ 2,1 Mo. Si l'ensemble devient trop lourd pour un seul APK (GitHub refuse plus de 2 Gio), la construction
 s'arrête et le dit : il faudra alors couper la version sans Internet en deux, avec l'accord du propriétaire.
+
+## Bundle Android payant : compression ZIP sans perte
+
+Au-delà de 495 Mo après signature, `tool/alleger-aab.sh` optimise les entrées Deflate existantes avec `libdeflate` (niveau 12), conserve leur méthode de compression, leurs métadonnées et le `BundleConfig.pb`, puis vérifie les SHA-256 de chaque entrée avant remplacement. Aucun média n'est réencodé ni supprimé. La signature JAR est appliquée avant optimisation (jarsigner recomprime), puis vérifiée avant le remplacement et sur le résultat final, et la limite de 500 Mo reste en vigueur. `python3 tool/test_recompresser_aab.py` vérifie le processus sur des archives de test, dont une réellement signée avec une clé temporaire. Un APK de test déjà fabriqué reste récupérable sur une PR si le bundle signé est bloqué.

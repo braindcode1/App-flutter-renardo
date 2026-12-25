@@ -1,0 +1,52 @@
+{
+"titre": "Le tailleur de la baleine",
+"lecon": 144,
+"Narrateur": {
+"n1": "Au bord de l'eau, un tailleur cousait des gilets très chics. Pour des crabes, surtout.",
+"n2": "La cliente mesurait vingt-cinq mètres. Le tailleur en avala presque une épingle.",
+"n3": "Le tailleur coupa deux mille cinq cents mètres de tissu. Il cousit toute la nuit, et la moitié de la suivante.",
+"n4": "Au matin, le gilet couvrait la plage, le port, et deux îles.",
+"n5": "Son gilet était cent fois trop grand. C'est beaucoup, même pour une baleine.",
+"n6": "Un nombre tout seul ne mesure rien. On écrit toujours l'unité.",
+"n7": "Le gilet était parfait. La baleine rougit, ce qui prend un certain temps.",
+"n8": "Avec le reste du tissu, on fit des voiles pour tous les bateaux du port. Et un tout petit gilet, pour le ruban.",
+"annonce": "Dimanche prochain, un tailleur coud un gilet pour une baleine. Mais il a oublié d'écrire l'unité…",
+"c1": { "texte": "Un mètre, c'est cent centimètres !", "voix": "cours-144", "phrases": [1], "coupe": [0, 1.5] },
+"c2": { "texte": "On choisit l'unité selon la taille.", "voix": "cours-144", "phrases": [5], "coupe": [6.45, 9.1] }
+},
+"Tailleur": {
+"t1": "Un gilet, c'est de la tenue. Même quand on marche de travers.",
+"t2": "Deux mille cinq cents. C'est noté !",
+"t3": "Plus tard, mon ami. Je suis en pleine création.",
+"t4": "Des mètres, voyons ! Ou des centimètres… Oh. Oh non.",
+"t5": "Vingt-cinq… mètres. Cette fois, je l'écris en entier.",
+"t6": "Avec joie ! C'est à combien d'ici ?",
+"t7": "Deux… quoi ?"
+},
+"Baleine": {
+"b1": "Bonjour. Je voudrais un gilet. C'est pour le bal de la marée.",
+"b2": "C'est très joli. C'est pour moi, ou pour la mer ?",
+"b3": "Il tombe bien. Je me sens toute fine.",
+"b4": "Vous venez au bal avec moi ?",
+"b5": "Oh, tout près. Deux.",
+"b6": "Deux kilomètres. Moi aussi, j'apprends."
+},
+"Mètre ruban": {
+"r1": "Cent, deux cents, trois cents… Elle n'en finit pas, cette dame !",
+"r2": "Deux mille cinq cents centimètres. Et je suis trempé.",
+"r3": "Deux mille cinq cents quoi ? Monsieur ? Il faut écrire l'unité !",
+"r4": "Regardez son carnet. Deux mille cinq cents. Mais deux mille cinq cents quoi ?",
+"r5": "Deux mille cinq cents centimètres, ça fait vingt-cinq mètres. Pas un de plus.",
+"r6": "Dix centimètres de large. J'ai vérifié. Deux fois."
+},
+"Lina": {
+"l1": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" },
+"l2": { "texte": "J'ai une question !", "voix": "avatar-fille-question" },
+"l3": { "texte": "C'est trop drôle !", "voix": "avatar-fille-drole" }
+},
+"Noé": {
+"o1": { "texte": "Coucou, c'est moi !", "voix": "avatar-garcon-coucou" },
+"o2": { "texte": "Ah, j'ai compris !", "voix": "avatar-garcon-compris" },
+"o3": { "texte": "Bravo, bravo !", "voix": "avatar-garcon-bravo" }
+}
+}

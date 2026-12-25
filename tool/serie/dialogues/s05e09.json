@@ -1,0 +1,67 @@
+{
+ "titre": "La patience de la boue",
+ "lecon": 225,
+ "Narrateur": {
+  "n1": "Il existe un remède très ancien contre l'eau trouble. Il s'appelle : attendre.",
+  "n2": "Elle secoua le bocal une fois. Deux fois. Trois fois.",
+  "n3": {
+   "texte": "Pendant la décantation, on laisse reposer le mélange sans le toucher.",
+   "voix": "cours-225",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Les grains lourds tombent au fond et l'eau devient plus claire.",
+   "voix": "cours-225",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Une heure passa. Dame Tempête n'avait jamais vu une heure en entier.",
+  "n6": {
+   "texte": "Chut, on ne touche plus au bocal : la terre va tomber toute seule au fond !",
+   "voix": "cours-225",
+   "phrases": [
+    1
+   ]
+  },
+  "annonce": "Dimanche prochain, un remède très ancien… que Dame Tempête déteste !"
+ },
+ "Dame Tempête": {
+  "d1": "Quoi ? Quelque chose qui ne bouge pas ?",
+  "d2": "Et maintenant, on fait quoi ?",
+  "d3": "Rien ? Mais c'est affreux !",
+  "d4": "Ma bague… Je la cherche depuis cent tempêtes."
+ },
+ "Boue": {
+  "b1": "Je descends… Tout doucement…",
+  "b2": "Bon… Je recommence.",
+  "b3": "Voilà… J'y suis."
+ },
+ "Lina": {
+  "l1": "Attendez avec nous, madame.",
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l3": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  }
+ },
+ "Noé": {
+  "o1": "Rien.",
+  "o2": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-garcon-compris"
+  }
+ },
+ "Solène": {
+  "sol": "Parfois, pour retrouver ce qu'on a perdu, il faut arrêter de tout remuer."
+ }
+}

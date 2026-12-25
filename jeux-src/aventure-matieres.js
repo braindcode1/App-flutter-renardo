@@ -179,13 +179,21 @@ export async function touffes(noms) {
 }
 
 /** Le ciel : un panorama peint tout autour, l'horizon à la bonne hauteur. */
+/** La nuit, le soir et la pluie (de 0 à 1) : le ciel et la mer du Grand Monde les suivent (grand-ciel.js). */
+export const nuit = { value: 0 }, soir = { value: 0 }, pluie = { value: 0 };
 export async function ciel(monde) {
   const t = await texture(`ciel-${monde}`);
   const m = new THREE.Mesh(new THREE.SphereGeometry(200, 32, 20), new THREE.ShaderMaterial({
-    side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false, uniforms: { t: { value: t }, t2: { value: t }, k: { value: 0 } },
+    side: THREE.BackSide, depthWrite: false, fog: false, toneMapped: false, uniforms: { t: { value: t }, t2: { value: t }, k: { value: 0 }, nuit, soir, pluie, tps: vent },
     vertexShader: 'varying vec3 d; void main(){ d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform sampler2D t, t2; uniform float k; varying vec3 d; void main(){ vec3 n = normalize(d); float a = atan(n.x, -n.z) / 6.2831853 + 0.5; float u = abs(fract(a) * 2.0 - 1.0); float e = asin(clamp(n.y, -1.0, 1.0));
-      float v = e > 0.0 ? 0.34 + e / 1.25 * 0.655 : 0.34 + max(e / 0.3, -1.0) * 0.33; vec2 w = vec2(u, clamp(v, 0.005, 0.995)); gl_FragColor = vec4(mix(texture2D(t, w).rgb, texture2D(t2, w).rgb, k), 1.0);
+    fragmentShader: `uniform sampler2D t, t2; uniform float k, nuit, soir, pluie, tps; varying vec3 d; void main(){ vec3 n = normalize(d); float a = atan(n.x, -n.z) / 6.2831853 + 0.5; float u = abs(fract(a) * 2.0 - 1.0); float e = asin(clamp(n.y, -1.0, 1.0));
+      float v = e > 0.0 ? 0.34 + e / 1.25 * 0.655 : 0.34 + max(e / 0.3, -1.0) * 0.33; vec2 w = vec2(u, clamp(v, 0.005, 0.995)); vec3 c = mix(texture2D(t, w).rgb, texture2D(t2, w).rgb, k);
+      c = mix(c, vec3(dot(c, vec3(0.3, 0.55, 0.15))) * vec3(0.62, 0.7, 0.76), pluie * 0.75); c = mix(c, vec3(1.0, 0.5, 0.22), soir * 0.72 * smoothstep(0.75, 0.0, abs(e))); c = mix(c, c * vec3(0.05, 0.075, 0.2) + vec3(0.006, 0.012, 0.05), nuit);
+      if (nuit > 0.02 && e > 0.03) { // les étoiles, rangée par rangée, et la lune
+        float r = floor(e * 34.0), m = floor(150.0 * cos((r + 0.5) / 34.0)) + 4.0; vec2 q = vec2(fract(a) * m, e * 34.0), i = vec2(floor(q.x), r), f = fract(q) - 0.5; vec3 h = fract(sin(vec3(dot(i, vec2(41.3, 289.1)), dot(i, vec2(127.7, 61.7)), dot(i, vec2(19.9, 173.3)))) * 43758.5453);
+        c += smoothstep(0.16, 0.0, length(f - (h.xy - 0.5) * 0.5)) * step(0.8, h.z) * (0.7 + 0.5 * sin(tps * (1.0 + h.x * 2.0) + h.y * 40.0)) * nuit * (1.0 - pluie) * smoothstep(0.03, 0.2, e);
+        float l = distance(n, normalize(vec3(-0.42, 0.42, 0.8))); vec2 z = n.xy * 34.0; float tache = smoothstep(0.35, 0.1, length(z - vec2(-14.0, 15.0))) + smoothstep(0.5, 0.2, length(z - vec2(-15.0, 13.8))); c = mix(c, vec3(1.0, 0.95, 0.78) * (1.0 - tache * 0.14), smoothstep(0.085, 0.079, l) * nuit); c += vec3(0.4, 0.42, 0.55) * smoothstep(0.5, 0.07, l) * 0.22 * nuit; }
+      gl_FragColor = vec4(c, 1.0);
       #include <colorspace_fragment>
     }`,
   }));
@@ -205,9 +213,9 @@ export function mer(plan, style, { rayon = 0 } = {}) {
   const nuages = plan.mer < -2, lave = plan.monde === 'feu';
   const m = new THREE.Mesh(new THREE.CircleGeometry(R, 56).rotateX(-Math.PI / 2), new THREE.ShaderMaterial({
     transparent: true, fog: false, depthWrite: !(!nuages && !lave),
-    uniforms: { t: vent, o: { value: o }, fond: { value: f }, l: { value: l }, c: { value: new THREE.Color(style.mer) }, haut: { value: new THREE.Color(style.haut) }, bas: { value: new THREE.Color(style.brume) }, soleil: { value: new THREE.Color(style.soleil) } },
+    uniforms: { t: vent, nuit, soir, o: { value: o }, fond: { value: f }, l: { value: l }, c: { value: new THREE.Color(style.mer) }, haut: { value: new THREE.Color(style.haut) }, bas: { value: new THREE.Color(style.brume) }, soleil: { value: new THREE.Color(style.soleil) } },
     vertexShader: 'uniform vec2 o; varying vec3 p; void main(){ p = position + vec3(o.x, 0.0, o.y); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `uniform float t, l; uniform vec2 o; uniform sampler2D fond; uniform vec3 c, haut, bas, soleil; varying vec3 p;
+    fragmentShader: `uniform float t, l, nuit, soir; uniform vec2 o; uniform sampler2D fond; uniform vec3 c, haut, bas, soleil; varying vec3 p;
       float h1(vec2 q){ return fract(sin(dot(q, vec2(41.3, 289.1))) * 43758.5453); }
       float b(vec2 q){ vec2 i = floor(q), f = fract(q); f = f * f * (3.0 - 2.0 * f); return mix(mix(h1(i), h1(i + vec2(1, 0)), f.x), mix(h1(i + vec2(0, 1)), h1(i + vec2(1, 1)), f.x), f.y); }
       float fbm(vec2 q){ return b(q) * 0.5 + b(q * 2.1 + 7.0) * 0.28 + b(q * 4.3 + 3.0) * 0.15 + b(q * 8.9) * 0.07; }
@@ -219,7 +227,7 @@ export function mer(plan, style, { rayon = 0 } = {}) {
           float fr = pow(1.0 - max(dot(n, vue), 0.0), 3.5); vec3 creux = mix(c * vec3(0.75, 1.12, 1.05) + 0.1, c * 0.5, smoothstep(0.2, 2.6, prof)); k = mix(creux, mix(bas, haut, 0.55), clamp(fr * 0.75, 0.0, 0.8));
           vec3 s = normalize(vec3(-0.45, 0.6, 0.35)); k += soleil * pow(max(dot(reflect(-vue, n), s), 0.0), 90.0) * 0.9; float ecume = smoothstep(0.42, 0.0, prof + sin(t * 1.1 + o0 * 5.0) * 0.12) * smoothstep(0.42, 0.62, fbm(q * 2.6 + t * 0.3) + 0.12); k = mix(k, vec3(1.0), ecume * 0.85);
           a = mix(mix(0.5, 0.93, smoothstep(0.0, 1.6, prof)), 1.0, max(large, fr)); a = max(a, ecume); k = mix(k, bas, large * 0.85);`}
-        gl_FragColor = vec4(k, a);
+        k = mix(k, k * vec3(1.1, 0.72, 0.6), soir * 0.7); k = mix(k, k * vec3(0.1, 0.15, 0.33), nuit); gl_FragColor = vec4(k, a);
         #include <colorspace_fragment>
       }`,
   }));

@@ -1,11 +1,13 @@
 // Jeu — La course de karts : Renardeau pilote un petit kart sur une piste qui tourne, contre trois karts.
 // Idée sur l'IA : les adversaires sont pilotés par l'ordinateur, qui suit des règles simples écrites d'avance
 // (« reste au milieu de la route », « contourne le champignon »). C'est comme ça qu'on fabrique les concurrents d'un jeu.
-// Tout est dessiné en code (karts, piste, podium) sauf Renardeau, les étoiles et les champignons (modèles officiels).
+// La piste et le podium sont procéduraux ; Riko, ses karts, étoiles et champignons viennent des modèles officiels.
+import { modeleOfficiel, toile, cielDegrade, themeHud, hasardLocal } from '../pilotes-visuels.js';
 export default {
   id: 'kart',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
+    themeHud('kart');
     await api.chargerObjets(['etoile', 'champignon'], 0.8);
 
     // ---------- la piste : une route dont le milieu se déplace à gauche et à droite (cx), 3 tours de 270 m
@@ -19,9 +21,15 @@ export default {
     // forêt du moteur (herbe + sapins), sans son chemin droit : les sapins sont replacés le long de la piste
     const avant = new Set(scene.children);
     api.foret(false);
-    scene.fog = new THREE.Fog('#bfe6ff', 26, 64);
-    const sapins = scene.children.filter((o) => !avant.has(o) && o.isGroup)
+    scene.background = cielDegrade(THREE, '#71b7e5', '#d2f3fc', [[0.74, 0.1, 0.45, 'rgba(255,244,184,.65)']]);
+    scene.fog = new THREE.Fog('#c5eaf4', 26, 64);
+    // Le moteur fusionne maintenant chaque arbre en UN Mesh à couleurs de
+    // sommets (l'ancienne recherche isGroup ne trouvait plus aucun sapin).
+    const sapins = scene.children.filter((o) => !avant.has(o) && o.isMesh && o.geometry?.attributes?.color && Math.abs(o.position.x) > DEMI)
       .map((o) => ({ o, cote: Math.sign(o.position.x) || 1, marge: DEMI + 3.3 + (Math.abs(o.position.x) - 3.6) }));
+    const prairie = scene.children.find(o => !avant.has(o) && o.isMesh && o.geometry?.type === 'PlaneGeometry');
+    if (prairie) prairie.material.color.set('#81b964');
+    for (const o of scene.children) if (o.isDirectionalLight) { o.color.set('#fff3c9'); o.intensity = 2.35; }
 
     const PAS = 1.3, N = 52, ARRIERE = 10;
     const plat = (geo, mat, y) => { const m = new THREE.Mesh(geo, mat); m.position.y = y; m.frustumCulled = false; m.receiveShadow = true; scene.add(m); return m; };
@@ -32,7 +40,18 @@ export default {
     geoRoute.setIndex(idx);
     geoRoute.setAttribute('position', new THREE.BufferAttribute(posRoute, 3));
     geoRoute.setAttribute('normal', new THREE.BufferAttribute(new Float32Array((N + 1) * 6).map((_, i) => (i % 3 === 1 ? 1 : 0)), 3));
-    plat(geoRoute, new THREE.MeshLambertMaterial({ color: '#56627a' }), 0.02);
+    const uvRoute = new Float32Array((N + 1) * 4);
+    geoRoute.setAttribute('uv', new THREE.BufferAttribute(uvRoute, 2).setUsage(THREE.DynamicDrawUsage));
+    // Granulat doux de l'asphalte : texture locale minuscule, sans aucun téléchargement.
+    const textureRoute = toile(THREE, 96, 96, (g, w, h) => {
+      g.fillStyle = '#46546a'; g.fillRect(0, 0, w, h);
+      const r = hasardLocal(120); for (let i=0;i<1000;i++) {
+        g.fillStyle = i % 2 ? 'rgba(180,198,219,.07)' : 'rgba(24,35,49,.09)';
+        const t=.5+r()*1.7;g.fillRect(r()*w,r()*h,t,t);
+      }
+    });
+    textureRoute.wrapS = textureRoute.wrapT = THREE.RepeatWrapping;
+    plat(geoRoute, new THREE.MeshLambertMaterial({ map: textureRoute }), 0.02);
     // bordures orange et crème, un carré sur deux
     const geoBord = new THREE.BufferGeometry();
     const posBord = new Float32Array(N * 2 * 18), coulBord = new Float32Array(N * 2 * 18);
@@ -40,6 +59,10 @@ export default {
     geoBord.setAttribute('color', new THREE.BufferAttribute(coulBord, 3));
     plat(geoBord, new THREE.MeshBasicMaterial({ vertexColors: true }), 0.03);
     const C1 = new THREE.Color('#E8731A'), C2 = new THREE.Color('#FFF8EC');
+    // Balises réfléchissantes : 32 supports sont regroupés en deux InstancedMesh.
+    const NBALISE = 32, support = new THREE.InstancedMesh(new THREE.BoxGeometry(.14,.72,.14), new THREE.MeshLambertMaterial({color:'#fff8ec'}), NBALISE);
+    const reflecteur = new THREE.InstancedMesh(new THREE.BoxGeometry(.19,.24,.18), new THREE.MeshLambertMaterial({color:'#e8731a'}),NBALISE);
+    support.frustumCulled=reflecteur.frustumCulled=false;scene.add(support,reflecteur);const matrice=new THREE.Matrix4();
     // pointillés du milieu
     const traits = [];
     for (let i = 0; i < 18; i++) {
@@ -77,7 +100,7 @@ export default {
     portique.add(banniere);
     scene.add(arrivee);
 
-    // ---------- les karts, dessinés en code
+    // ---------- repli des karts, dessinés en code si un fichier officiel manque
     const boite = (l, h, p, couleur, x, y, z, parent) => {
       const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), new THREE.MeshLambertMaterial({ color: couleur }));
       m.position.set(x, y, z);
@@ -132,21 +155,28 @@ export default {
       scene.add(g);
       return { g, corps, roues, volant };
     }
-    const moi = kart('#E8731A', false);
-    // Renardeau (modèle officiel) assis dans son kart : le bas du corps est caché par le châssis
+    async function kartOfficiel(fichier, couleur, casque, rotation) {
+      const anime = await modeleOfficiel(THREE, fichier, 2.3, { emprise:true, rotation });
+      if (!anime) return {...kart(couleur, casque), officiel:false};
+      const g = new THREE.Group(), corps=new THREE.Group();
+      g.add(corps);corps.add(anime.groupe);scene.add(g);anime.jouer('Repos');
+      return {g,corps,roues:[],volant:null,anime,officiel:true};
+    }
+    const moi = await kartOfficiel('circuit/kart-renardeau','#E8731A',false,Math.PI);
+    // Riko conserve son vrai modèle, orienté vers le sens de course.
     moi.corps.add(renard.groupe);
-    renard.groupe.scale.setScalar(0.9);
-    renard.groupe.position.set(0, 0.02, 0.3);
+    renard.groupe.scale.setScalar(moi.officiel ? 0.80 : 0.90);
+    renard.groupe.position.set(0, moi.officiel ? 0.15 : 0.02, 0.30);
     renard.groupe.rotation.y = Math.PI;
     api.jouer('Idle_11');
 
     // ---------- adversaires : pilotés par l'ordinateur avec des règles simples
     const REGLE = { milieu: 2.6, detour: 1.5 };
-    const rivaux = [
-      { nom: 'bleu', couleur: '#2864B7', d: 9, voie: -1.0, vmax: 10.4 },
-      { nom: 'violet', couleur: '#7754BC', d: 6, voie: 1.0, vmax: 9.4 },
-      { nom: 'jaune', couleur: '#F2B33D', d: 3, voie: -0.9, vmax: 8.2 },
-    ].map((r) => ({ ...r, ...kart(r.couleur, true), off: r.voie, v: 0, lat: 0 }));
+    const rivaux = await Promise.all([
+      { nom: 'bleu', couleur: '#2864B7', fichier:'aventure/kart-eau', d: 9, voie: -1.0, vmax: 10.4 },
+      { nom: 'violet', couleur: '#7754BC', fichier:'aventure/kart-nuage', d: 6, voie: 1.0, vmax: 9.4 },
+      { nom: 'jaune', couleur: '#F2B33D', fichier:'aventure/kart-feu', d: 3, voie: -0.9, vmax: 8.2 },
+    ].map(async (r) => ({ ...r, ...await kartOfficiel(r.fichier,r.couleur,true,-Math.PI/2), off: r.voie, v: 0, lat: 0 })));
 
     // ---------- étoiles et champignons, écrits d'avance (le même parcours à chaque partie, en miroir au 2e tour)
     const MOTIF = [['E', 0], ['E', -1.2], ['M', 1.4, -1.1], ['E', 1.2], ['E', 0], ['M', -1.4, 1.1], ['E', -1.2], ['M', 0, 1.5],
@@ -172,6 +202,7 @@ export default {
     const appuis = new Map();
     const lacher = (cle) => appuis.delete(cle);
     const [bG, bD] = api.boutons([{ html: '◀', action: () => {} }, { html: '▶', action: () => {} }]);
+    bG.setAttribute('aria-label','Tourner à gauche'); bD.setAttribute('aria-label','Tourner à droite');
     const ecoutes = [];
     const ecouter = (cible, type, fn) => { cible.addEventListener(type, fn); ecoutes.push([cible, type, fn]); };
     [[bG, -1], [bD, 1]].forEach(([b, sens]) => {
@@ -196,7 +227,7 @@ export default {
     hud.consigne(CONSIGNE);
     hud.temps(1);
     api.dire("Dans cette course, les autres karts sont pilotés par l'ordinateur. Il suit des règles simples, comme : reste au milieu de la route. C'est comme ça qu'on fabrique les concurrents d'un jeu. Appuie sur les grosses flèches pour tourner, et reste sur la route !");
-    const aide = (window.__kart = { x: 0, centre: 0, objets: [], place: 4, tour: 1, d: 0, champignons: 0, herbe: 0, temps: 0 });
+    const aide = (window.__kart = { x: 0, centre: 0, objets: [], place: 4, tour: 1, d: 0, champignons: 0, herbe: 0, temps: 0, visuels: { officiels: [moi,...rivaux].filter(k=>k.officiel).length, sapins:sapins.length } });
 
     function finir() {
       for (const [c, t, f] of ecoutes) c.removeEventListener(t, f);
@@ -326,9 +357,9 @@ export default {
       const base = Math.floor(d / PAS);
       for (let i = 0; i <= N; i++) {
         const s = (base + i) * PAS - ARRIERE, c = cx(s), z = d - s;
-        posRoute.set([c - DEMI, 0, z, c + DEMI, 0, z], i * 6);
+        posRoute.set([c - DEMI, 0, z, c + DEMI, 0, z], i * 6); uvRoute.set([0,s/6,1,s/6],i*4);
       }
-      geoRoute.attributes.position.needsUpdate = true;
+      geoRoute.attributes.position.needsUpdate = true; geoRoute.attributes.uv.needsUpdate = true;
       let k = 0;
       for (let i = 0; i < N; i++) {
         const s0 = (base + i) * PAS - ARRIERE, s1 = s0 + PAS, c0 = cx(s0), c1 = cx(s1), z0 = d - s0, z1 = d - s1;
@@ -358,6 +389,12 @@ export default {
       arrivee.visible = sLigne - d < 66;
       portique.visible = sLigne > 0 && sLigne - d > 1.5;           // de près, le portique ne passe pas devant la caméra
       for (const a of sapins) a.o.position.x = cx(d - a.o.position.z) + a.cote * a.marge;
+      for(let i=0;i<NBALISE;i++){
+        const s=(Math.floor((d-ARRIERE)/4)+Math.floor(i/2))*4,cote=i%2?1:-1,x=cx(s)+cote*(DEMI+.75),z=d-s;
+        matrice.makeTranslation(x,.36,z);support.setMatrixAt(i,matrice);
+        matrice.makeTranslation(x,.70,z);reflecteur.setMatrixAt(i,matrice);
+      }
+      support.instanceMatrix.needsUpdate=reflecteur.instanceMatrix.needsUpdate=true;
 
       // mon kart
       const braque = volantVoulu();
@@ -366,7 +403,8 @@ export default {
       moi.g.rotation.y = cap + (toupie > 0 ? (1 - toupie / 0.9) * Math.PI * 2 : 0);
       moi.corps.rotation.z = braque * -0.05;
       moi.corps.position.y = herbe ? Math.abs(Math.sin(temps * 30)) * 0.05 : 0;  // ça secoue dans l'herbe
-      moi.volant.rotation.z = -braque * 0.9;
+      if (moi.volant) moi.volant.rotation.z = -braque * 0.9;
+      moi.anime?.jouer(turbo > 0 ? 'Turbo' : v > .4 ? 'Roule' : 'Repos'); moi.anime?.maj(dt);
       renard.groupe.rotation.z = braque * -0.08;
       for (const r of moi.roues) { r.roue.rotation.x -= (v * dt) / 0.27; if (r.avant) r.pivot.rotation.y = -braque * 0.4; }
       moi.g.visible = protege <= 0 || toupie > 0 || Math.floor(protege * 10) % 2 === 0;
@@ -377,6 +415,8 @@ export default {
         r.g.visible = rel > -11 && rel < 64;
         r.g.position.set(cx(r.d) + r.off, 0, -rel);
         r.g.rotation.y = -Math.atan(pente(r.d) + r.lat / Math.max(r.v, 4));
+        r.corps.rotation.z = -Math.max(-.05,Math.min(.05,r.lat*.025));
+        r.anime?.maj(dt);
         for (const w of r.roues) w.roue.rotation.x -= (r.v * dt) / 0.27;
       }
       aide.objets = [];

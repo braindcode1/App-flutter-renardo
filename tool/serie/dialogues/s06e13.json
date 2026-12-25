@@ -1,0 +1,34 @@
+{
+ "titre": "Le petit mot magique du batelier",
+ "lecon": 240,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un batelier attend quelque chose. Il ne dira pas quoi.",
+  "n1": "Pour aller chez la grand-mère de Lina, il faut traverser. Il y a une barque. Et un batelier.",
+  "n2": "Mais il n'avance pas. Il attend quelque chose.",
+  "n3": "La barque a reculé. Elle est vexée.",
+  "n4": "On lui crie dessus en dix-sept langues. Dans les dix-sept, il manque un mot.",
+  "n5": "Le batelier pose sa rame. On ne lui avait pas dit bonjour depuis mardi.",
+  "n6": { "texte": "Bonjour, s'il te plaît, merci, pardon et au revoir sont des mots magiques.", "voix": "cours-240", "phrases": [2] },
+  "n7": { "texte": "Être poli, c'est respecter les autres.", "voix": "cours-240", "phrases": [3] }
+ },
+ "Noé": {
+  "o1": "Un ticket ? Des sous ? Un gâteau ?",
+  "o2": { "texte": "Merci !", "voix": "avatar-garcon-merci" }
+ },
+ "Lina": {
+  "l1": "Et si on recommençait par le début ?",
+  "l2": "Bonjour, monsieur ! S'il vous plaît, est-ce qu'on peut traverser ?"
+ },
+ "Dame Tempête": {
+  "t1": "Avance ! Allez ! Plus vite que ça !",
+  "t2": "Bonjour… Et pardon, pour la barque."
+ },
+ "Batelier": {
+  "b1": "Bonjour. Montez donc.",
+  "b2": "Il reste une place. Une grande.",
+  "b3": "Au revoir ! Revenez me dire bonjour."
+ },
+ "Solène": {
+  "s1": "Un bonjour, ça ne pèse rien. Et ça fait avancer les barques."
+ }
+}

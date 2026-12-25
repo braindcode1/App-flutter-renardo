@@ -1,0 +1,68 @@
+{
+ "titre": "Le gâteau qui voulait redevenir œuf",
+ "lecon": 232,
+ "Narrateur": {
+  "n1": "Un gâteau sortit du four avec un regret.",
+  "n2": "La poule couva le gâteau toute la matinée. Il devint tiède.",
+  "n3": {
+   "texte": "Quand une transformation fabrique de nouvelles substances, on ne peut pas revenir en arrière.",
+   "voix": "cours-232",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Un œuf cuit ne redeviendra jamais un œuf cru.",
+   "voix": "cours-232",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "On lui proposa une part. Il refusa poliment : il se connaissait trop bien.",
+  "annonce": "Dimanche prochain, un gâteau veut redevenir un œuf. Et il a déjà choisi sa poule !"
+ },
+ "Gâteau": {
+  "g1": "Avant, j'étais un œuf. J'avais des projets.",
+  "g2": "Bonjour, maman. Je rentre à la maison.",
+  "g3": "Regardez : je reviens en arrière !",
+  "g4": "Pour moi ? Attention, j'ai le glaçage sensible."
+ },
+ "Poule": {
+  "b1": "Mon petit… tu as une bougie sur la tête.",
+  "b2": "Des œufs, j'en fais un chaque matin. Un gâteau comme toi, je n'ai jamais réussi."
+ },
+ "Perle": {
+  "p1": {
+   "texte": "J'ai été neige, j'ai été thé, et une fois, larme de joie. Une goutte, ça voyage !",
+   "de": "s05e14/p1"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  },
+  "l2": {
+   "texte": "Joyeux anniversaire !",
+   "voix": "avatar-fille-anniversaire"
+  },
+  "l3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o2": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  },
+  "o3": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-garcon-je-suis-la"
+  }
+ }
+}

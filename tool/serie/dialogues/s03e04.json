@@ -1,0 +1,63 @@
+{
+ "titre": "La boîte qui boitait",
+ "lecon": 280,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une boîte à outils cherche son marteau.",
+  "n1": "C'est une vieille boîte à outils. Elle boite de la gauche. On lui a pris son marteau, et un marteau, ça pèse.",
+  "n2": "Ce matin, le pont a perdu une planche. De l'autre côté, il y a le goûter.",
+  "n3": {
+   "texte": "Pour planter un clou, je prends le marteau, pas la cuillère !",
+   "voix": "cours-280",
+   "phrases": [
+    1
+   ]
+  },
+  "n4": {
+   "texte": "Le tournevis sert à scier le bois.",
+   "voix": "quiz-280-2"
+  },
+  "n5": {
+   "texte": "Le marteau sert à enfoncer un clou.",
+   "voix": "quiz-280-1"
+  },
+  "n6": {
+   "texte": "La règle sert à tracer un trait droit.",
+   "voix": "quiz-280-3"
+  },
+  "n7": "Le pont tient. La cuillère est retournée à la soupe, soulagée. La boîte marche droit."
+ },
+ "Boîte": {
+  "t1": "Tic, toc. Tic… rien. Vous entendez ? Il me manque un pas.",
+  "t2": "Le tournevis, c'est pour les vis ! La scie, c'est pour couper. Avec un adulte !",
+  "t3": "Mon marteau ! Tu as grossi. Non ? Alors c'est moi qui ai maigri."
+ },
+ "Baptiste": {
+  "b1": "Moi, je tiens la scie. Vous, vous tenez le compte.",
+  "b2": "C'est moi qui l'avais. Je m'en servais… pour casser des noix. Pardon."
+ },
+ "Lina": {
+  "l1": "Un outil, un geste. Cherchons le bon !",
+  "l2": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l3": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Noé": {
+  "o1": "J'ai tapé vingt fois. Le clou va bien. La cuillère, moins.",
+  "o2": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o3": {
+   "texte": "On y va !",
+   "voix": "avatar-garcon-on-y-va"
+  }
+ },
+ "Solène": {
+  "s1": "Un pont de plus vers moi. Merci."
+ }
+}

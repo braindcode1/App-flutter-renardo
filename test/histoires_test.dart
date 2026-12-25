@@ -89,6 +89,52 @@ void main() {
     expect([h.etat(deux, p), h.vedette(p), h.prochain(p)], [EtatEpisode.ouvert, deux, trois]);
   });
 
+  test('catalogue clairsemé : dates, identifiants, lacunes et missions restent stables', () async {
+    final j = catalogue(['s01e01']);
+    final anciens = (j['episodes'] as List).cast<Map<String, dynamic>>();
+    final tard = {...anciens.first, 'id': 's03e05', 'titre': 'Épisode de saison trois', 'film': film('s03e05')};
+    final sparse = Histoires(jsonEncode({...j, 'episodes': [tard, anciens.first]}));
+    final e = sparse.parId('s03e05')!;
+    expect(e.n, 65);
+    expect(e.numeroSaison, 3);
+    expect(e.numeroEpisode, 5);
+    expect(sparse.episodes.map((e) => e.id), ['s01e01', 's03e05']);
+    expect(sparse.publication('s02e01'), EtatPublicationEpisode.absentCatalogue);
+    expect(sparse.publication(e.id), EtatPublicationEpisode.publie);
+    expect(sparse.manquantsSaison(2), 30);
+    expect(sparse.manquants, 358);
+    final dimanche = sparse.dimanche(e);
+    final plein = Histoires(jsonEncode({...j, 'episodes': [tard, {...anciens.first, 'id': 's02e01'}, anciens.first]}));
+    expect(plein.dimanche(plein.parId(e.id)!), dimanche);
+    Progres.maintenant = () => DateTime(2026, 12, 28);
+    final p = await progres([e.id]);
+    expect(sparse.etat(e, p), EtatEpisode.ouvert);
+    expect(plein.etat(plein.parId(e.id)!, p), EtatEpisode.ouvert);
+    final dejaVu = await progres();
+    expect(plein.etat(plein.parId(e.id)!, dejaVu), isNot(EtatEpisode.ouvert));
+    await dejaVu.marquerHistoire(e.id);
+    expect(plein.etat(plein.parId(e.id)!, dejaVu), EtatEpisode.ouvert);
+    expect(() => Histoires.numero('s01e31'), throwsFormatException);
+    expect(() => Histoires.numero('s00e01'), throwsFormatException);
+    expect(() => Histoires(jsonEncode({...j, 'episodes': [tard, tard]})), throwsFormatException);
+  });
+
+  test('publication partielle : les fiches précédentes restent identifiées ; un film retiré explicitement ne revient pas', () {
+    final j = catalogue(['s01e01', 's01e02']);
+    final anciens = (j['episodes'] as List).cast<Map<String, dynamic>>();
+    final ancien = Histoires(jsonEncode(j));
+    final nouvelleFiche = {...anciens.first}..remove('film');
+    final neuf = Histoires(jsonEncode({...j, 'version': ancien.version + 1, 'episodes': [nouvelleFiche]}));
+    final fusion = Histoires(neuf.fusionnerAvec(ancien));
+    expect(fusion.version, neuf.version);
+    expect(fusion.episodes.length, ancien.episodes.length);
+    expect(fusion.parId('s01e01')!.film, isNull);
+    expect(fusion.publication('s01e01'), EtatPublicationEpisode.enPreparation);
+    expect(fusion.publication('s01e02'), EtatPublicationEpisode.cataloguePrecedent);
+    expect(fusion.parId('s01e02')!.film!.video.adresse, ancien.parId('s01e02')!.film!.video.adresse);
+    expect(fusion.manquantsSaison(1), 29);
+  });
+
   test('un épisode ajouté sur le site arrive sans mise à jour, et reste là sans Internet', () async {
     final d = Directory.systemTemp.createTempSync('histoires'), neuf = catalogue(['s01e01', 's01e02', 's01e03']);
     neuf['version'] = 999912312359;

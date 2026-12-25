@@ -1,0 +1,63 @@
+{
+ "titre": "Le téléphone à roulette",
+ "lecon": 279,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un vieux téléphone a quelque chose à dire. Lentement.",
+  "n1": "Autrefois, pour appeler quelqu'un, on tournait un cadran. On avait le temps de changer d'avis.",
+  "n2": "Au musée, la nuit, les objets d'hier se croient plus beaux. Ceux d'aujourd'hui se croient plus malins.",
+  "n3": {
+   "texte": "Les objets changent avec le temps.",
+   "voix": "cours-279",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Autrefois on s'éclairait à la bougie, aujourd'hui on allume une ampoule.",
+   "voix": "cours-279",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Puis il y eut une panne. L'ampoule, très maligne, s'éteignit la première.",
+  "n6": "Ce soir-là, la bougie apprit à l'ampoule à danser. L'ampoule apprit à la bougie à ne pas fondre de trac."
+ },
+ "Bougie": {
+  "b1": "Moi, je danse. Toi, tu fais clic.",
+  "b2": "Venez. Quand on a peur du noir, on se rapproche.",
+  "b3": "Un, deux… Et surtout, on ne me souffle pas dessus."
+ },
+ "Ampoule": {
+  "a1": "Clic, justement ! Une seconde, et on voit tout.",
+  "a2": "Il fait noir. Je ne connais pas le noir. C'est grand ?",
+  "a3": "Tu éclairais déjà, avant moi ? Alors… merci, grand-mère."
+ },
+ "Lupo": {
+  "p1": "La lampe à huile, la bougie, l'ampoule : trois époques, un seul travail. Éclairer !"
+ },
+ "Lina": {
+  "l1": "Et si vous aviez le même travail ?",
+  "l2": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-fille-peur"
+  },
+  "l3": {
+   "texte": "Merci !",
+   "voix": "avatar-fille-merci"
+  }
+ },
+ "Noé": {
+  "o1": "Où est-ce qu'on appuie ? Ah. On tourne. Et on attend. Et on tourne.",
+  "o2": {
+   "texte": "Allô, tu m’entends ?",
+   "voix": "avatar-garcon-allo"
+  },
+  "o3": {
+   "texte": "Et maintenant, la musique !",
+   "voix": "avatar-garcon-guitare"
+  }
+ },
+ "Solène": {
+  "s1": "Allô ? Oui. Je vous entends."
+ }
+}

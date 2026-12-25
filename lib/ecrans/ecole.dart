@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/ecole.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
 import '../widgets/defi_du_jour.dart';
@@ -13,6 +14,7 @@ import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'livre.dart';
+import 'explorer_ecole.dart';
 
 /// Ce que Renardeau dit en présentant son école (clip → phrase).
 const phrasesEcole = {
@@ -212,6 +214,7 @@ class _MonEcoleState extends State<MonEcole> {
           contenu: widget.contenu,
           progres: widget.progres,
           liste: liste,
+          explorer: () { setState(_arreter); Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranExplorerEcole(contenu: widget.contenu, progres: widget.progres))); },
           visiter: e == null ? _visiter : null,
           basculer: SceneWeb.actif || SceneWeb.rendu != null ? () => setState(() => liste = !liste) : null,
         ),
@@ -279,10 +282,11 @@ class _BandeauVisite extends StatelessWidget {
 }
 
 class _Entete extends StatelessWidget {
-  const _Entete({required this.contenu, required this.progres, required this.liste, this.visiter, this.basculer});
+  const _Entete({required this.contenu, required this.progres, required this.liste, required this.explorer, this.visiter, this.basculer});
   final Contenu contenu;
   final Progres progres;
   final bool liste;
+  final VoidCallback explorer;
   final VoidCallback? visiter, basculer;
 
   @override
@@ -293,14 +297,18 @@ class _Entete extends StatelessWidget {
           final etoiles = contenu.activites.fold(0, (n, a) => n + progres.etoiles(a.num));
           return Row(children: [
             Expanded(
-              child: Container(
-                padding: const EdgeInsets.fromLTRB(16, 6, 16, 8),
-                decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(22), boxShadow: const [BoxShadow(color: Color(0x2223324A), blurRadius: 8, offset: Offset(0, 3))]),
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-                  Text('Mon école', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: Couleurs.orange)),
-                  Text('$faites leçons faites · $etoiles étoiles', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
-                ]),
-              ),
+              child: Semantics(button: true, label: 'Explorer les matières', child: Material(
+                color: Colors.white, borderRadius: BorderRadius.circular(22), elevation: 3,
+                child: InkWell(key: const Key('explorer-ecole'), borderRadius: BorderRadius.circular(22), onTap: explorer,
+                  child: Padding(padding: const EdgeInsets.fromLTRB(12, 6, 8, 8), child: Row(children: [
+                    Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                      Text('Mon école', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: Couleurs.orange)),
+                      Text('$faites leçons faites · $etoiles étoiles', maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
+                    ])),
+                    const Icon(Icons.search_rounded, color: Couleurs.orange, size: 23),
+                  ])),
+                ),
+              )),
             ),
             if (progres.diplome) ...[
               const SizedBox(width: 8),
@@ -385,7 +393,7 @@ class _CarteSalle extends StatelessWidget {
         Expanded(
           child: Container(
             decoration: BoxDecoration(color: couleurHex(salle.matiere.clair), borderRadius: BorderRadius.circular(16)),
-            child: Renardeau(salle.matiere.pose, hauteur: 90),
+            child: Image.asset(Equipe.de(Equipe.presentateur(salle.id, toujours: true)).image, fit: BoxFit.contain, errorBuilder: (_, __, ___) => Renardeau(salle.matiere.pose, hauteur: 90)),
           ),
         ),
         const SizedBox(height: 6),

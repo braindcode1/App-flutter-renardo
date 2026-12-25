@@ -1,0 +1,61 @@
+{
+ "titre": "Le doigt qui commandait la lumière",
+ "lecon": 284,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une lampe n'arrive plus à dormir.",
+  "n1": "Chaque soir, à dix-neuf heures, Mei éteint et rallume trois fois. En face, quelqu'un lui répond.",
+  "n2": "Ce soir, clic… rien. L'interrupteur est collé. En face, on attend.",
+  "n3": {
+   "texte": "Quand l'interrupteur est fermé, l'ampoule s'allume.",
+   "voix": "cours-284",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": {
+   "texte": "Quand l'interrupteur est ouvert, le chemin est coupé et l'ampoule s'éteint.",
+   "voix": "cours-284",
+   "phrases": [
+    5
+   ]
+  },
+  "n5": "Grogne-Braise a gardé une veilleuse. Une toute petite. Pour décorer, dit-il.",
+  "n6": "Clic, clic, clic. En face, on a répondu. Et puis, quelqu'un a ouvert la fenêtre."
+ },
+ "Lampe": {
+  "a1": "Je suis allumée depuis mardi. J'ai l'ampoule qui pique.",
+  "a2": "Oh… Le noir. Comme c'est confortable."
+ },
+ "Grogne-Braise": {
+  "g1": "J'ai tout collé ! Plus de clic, plus de nuit !",
+  "g2": "Moi, peur du noir ? Jamais ! Un peu. Bon. Beaucoup."
+ },
+ "Amis filles": {
+  "m1": "Elle m'attend. Elle va croire que je suis fâchée."
+ },
+ "Lina": {
+  "l1": "L'interrupteur, c'est un pont ! Baissé, le courant passe. Levé, il s'arrête.",
+  "l2": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  },
+  "l3": {
+   "texte": "Bonne nuit !",
+   "voix": "avatar-fille-bonne-nuit"
+  }
+ },
+ "Noé": {
+  "o1": "Le noir, c'est la même chambre. Elle a juste fermé les yeux.",
+  "o2": {
+   "texte": "J'ai sommeil…",
+   "voix": "avatar-garcon-sommeil"
+  },
+  "o3": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  }
+ },
+ "Solène": {
+  "s1": "Clic, clic, clic. Moi aussi, je réponds."
+ }
+}

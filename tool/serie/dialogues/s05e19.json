@@ -1,0 +1,80 @@
+{
+ "titre": "Trois minutes de sable",
+ "lecon": 512,
+ "Narrateur": {
+  "n1": "Il était une fois un sablier qui ne savait dire qu'une seule chose : trois minutes. Mais il le disait très bien.",
+  "n2": "Derrière la cascade, il y avait une grotte. Et dans la grotte, disait-on, les arcs-en-ciel venaient se reposer.",
+  "n3": "Trois minutes, quand on attend, c'est long comme un dimanche sans gâteau. Alors ils se racontèrent des histoires. Et le sable en profita pour couler.",
+  "n4": "Le dernier grain tomba. Il ne fit aucun bruit. Mais la cascade l'entendit.",
+  "n5": "Et le soir, quand les enfants demandèrent encore un petit moment avant de dormir, personne ne discuta. On retourna le sablier.",
+  "annonce": "Dimanche prochain, une cascade s'ouvre toutes les trois minutes. Il faut plonger au bon moment !",
+  "c1": {
+   "texte": "Un sablier mesure une durée.",
+   "voix": "cours-512",
+   "phrases": [
+    2
+   ]
+  },
+  "c2": {
+   "texte": "Avec plus de sable, ou un trou plus petit, le temps est plus long.",
+   "voix": "cours-512",
+   "phrases": [
+    3
+   ]
+  }
+ },
+ "Sablier": {
+  "s1": "Trois minutes. Ni plus, ni moins. C'est toute ma conversation.",
+  "s2": "Moi, je ne vais pas vite. Mais je ne me trompe jamais. Retournez-moi, s'il vous plaît.",
+  "s3": "Quand le haut est vide, c'est l'heure. Pas avant.",
+  "s4": "On me retourne, et on recommence. Je suis une histoire sans fin de trois minutes.",
+  "s5": "Bien sûr, je vais t'apprendre. Ça prend trois minutes."
+ },
+ "Chronomètre": {
+  "k1": "Trois minutes, c'est tout ? Moi, je connais les heures, les secondes, et même les miettes de seconde !",
+  "k2": "Facile ! Je compte, et hop ! Un, deux, tr…",
+  "k3": "J'ai bu la tasse. Quelqu'un sait quelle heure il est, à l'intérieur de moi ?",
+  "k4": "Dis… tu m'apprends à aller doucement ?"
+ },
+ "Cascade": {
+  "d1": "Halte ! Je suis un rideau. J'ouvre toutes les trois minutes, et je me referme sans dire pardon.",
+  "d2": "Trop tôt, mon petit. Mais maintenant, tu es très propre.",
+  "d3": "Mesdames, messieurs… c'est l'heure. Entrez !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l2": {
+   "texte": "J'adore les histoires !",
+   "voix": "avatar-fille-histoires"
+  },
+  "l3": {
+   "texte": "C'est super !",
+   "voix": "avatar-fille-super"
+  },
+  "l4": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-fille-encore"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "À vos marques, prêts, partez !",
+   "voix": "avatar-garcon-course"
+  },
+  "o2": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-garcon-froid"
+  },
+  "o3": {
+   "texte": "On y va !",
+   "voix": "avatar-garcon-on-y-va"
+  },
+  "o4": {
+   "texte": "J'ai sommeil…",
+   "voix": "avatar-garcon-sommeil"
+  }
+ }
+}

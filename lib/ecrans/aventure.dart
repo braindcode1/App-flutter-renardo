@@ -4,26 +4,36 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/aventure.dart';
+import '../data/cantine.dart';
 import '../data/contenu.dart';
+import '../data/gourmand.dart';
 import '../data/histoires.dart';
 import '../data/kits.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
+import '../data/profils.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
 import '../widgets/scene_web.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'cantine.dart';
+import 'chaine.dart';
+import 'cooperation.dart';
+import 'courses.dart';
+import 'cuisiner.dart';
 import 'histoires.dart';
 import 'jeux.dart';
 import 'kits.dart';
+import 'mini_jeux.dart';
 import 'personnages.dart';
+import 'recettes.dart';
 
 /// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
 class ControleurAventure extends ControleurScene {
   ControleurAventure() : super('aventure');
   /// [ouverture] : la chanson du début ; [mission] : celle choisie sur la page des histoires.
-  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission)]);
+  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission, gourmand: Gourmand.donnees(progres, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)]))]);
   void son(bool actif) => envoyer('son', [actif]);
   void pause(bool oui) => envoyer('pause', [oui]);
 }
@@ -54,6 +64,7 @@ class EcranAventureState extends State<EcranAventure> {
   late final scene = widget.controleur ?? ControleurAventure();
   Progres get p => widget.progres;
   bool _ailleurs = false;
+  late final String _profil;
   late String? _mission = widget.mission;
 
   /// La chanson d'ouverture se joue une fois par lancement de l'application (et on peut la passer).
@@ -62,6 +73,7 @@ class EcranAventureState extends State<EcranAventure> {
   @override
   void initState() {
     super.initState();
+    _profil = p.profilActif;
     scene.son(p.sonsCircuit);
     scene.maj(widget.contenu, p, ouverture: !_chantee, mission: _mission);
     _chantee = true;
@@ -71,7 +83,7 @@ class EcranAventureState extends State<EcranAventure> {
   }
 
   void _films() {
-    if (mounted && !_ailleurs) scene.maj(widget.contenu, p, mission: _mission);
+    if (mounted && !_ailleurs && p.profilActif == _profil) scene.maj(widget.contenu, p, mission: _mission);
   }
 
   @override
@@ -85,14 +97,57 @@ class EcranAventureState extends State<EcranAventure> {
     if (_ailleurs || !mounted) return;
     _ailleurs = true;
     scene.pause(true);
-    await page();
-    _ailleurs = false;
-    if (!mounted) return;
-    scene.pause(false);
-    scene.maj(widget.contenu, p, mission: _mission);
+    try {
+      await page();
+    } finally {
+      _ailleurs = false;
+      if (mounted && p.profilActif == _profil) {
+        scene.pause(false);
+        scene.maj(widget.contenu, p, mission: _mission);
+      }
+    }
   }
 
   Future<void> _pousser(Widget page) => _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page)));
+
+  /// Le pays Gourmand demande la cantine du jour.
+  Future<void> _lireCantine() async {
+    final enfant = p.profilActif;
+    try {
+      await Gourmand.charger(p);
+    } on Object {
+      return; // illisible : le pays s'ouvre sans ses pierres
+    }
+    if (mounted && p.profilActif == enfant) scene.maj(widget.contenu, p, mission: _mission);
+  }
+
+  /// Une pierre du pays Gourmand : sa page de la cantine.
+  void _cantine(Object? ou, Object? id) {
+    final d = DateTime.now();
+    Widget? page(Cantine c) => switch (ou) {
+          'recettes' => EcranRecettes(cantine: c, progres: p),
+          'recette' => switch (c.parId[id]) { final r? => EcranRecette(cantine: c, recette: r, progres: p), _ => null },
+          'cartes' => EcranRecettes(cantine: c, progres: p, mesCartes: true),
+          'menus' => EcranSemaine(cantine: c, progres: p, date: d),
+          'journee' => EcranJournee(cantine: c, progres: p, date: d),
+          'courses' => EcranCourses(cantine: c, progres: p),
+          'aliments' => EcranAliments(cantine: c, progres: p),
+          'aliment' => switch (c.alimentDe[id]) { final a? => EcranAliment(cantine: c, aliment: a, progres: p), _ => null },
+          'cuisiner' => EcranCuisiner(cantine: c, progres: p),
+          'pays' => EcranPays(cantine: c, progres: p),
+          'chaine' => EcranChaine(cantine: c, progres: p),
+          _ => null,
+        };
+    if (ou == 'donnees') {
+      unawaited(_lireCantine());
+    } else if (ou == 'minijeu') {
+      if (miniJeux.where((j) => j.id == id).firstOrNull case final j?) unawaited(_pousser(EcranMiniJeu(jeu: j, progres: p)));
+    } else if (_pagesCantine.contains(ou)) {
+      unawaited(_pousser(PageCantine(page: (c) => page(c) ?? EcranCantine(cantine: c, progres: p))));
+    }
+  }
+
+  static const _pagesCantine = {'recettes', 'recette', 'cartes', 'menus', 'journee', 'courses', 'aliments', 'aliment', 'cuisiner', 'pays', 'chaine'};
 
   void _onglet(int i) {
     Navigator.of(context).popUntil((r) => r.isFirst);
@@ -106,6 +161,7 @@ class EcranAventureState extends State<EcranAventure> {
 
   @visibleForTesting
   void recevoir(Map<String, dynamic> m) {
+    if (!mounted || p.profilActif != _profil) return; // une ancienne WebView ne modifie pas un autre enfant
     final id = m['id'];
     switch (m['type']) {
       case 'pierre':
@@ -114,6 +170,12 @@ class EcranAventureState extends State<EcranAventure> {
         if (jeux.where((j) => j.id == id).firstOrNull case final j?) {
           unawaited(_partir(() => FicheJeu.ouvrir(context, jeu: j, contenu: widget.contenu, progres: p, versActivites: () => _onglet(1))));
         }
+      case 'cantine':
+        _cantine(m['ou'], id);
+      case 'album-cartes':
+        unawaited(_pousser(EcranAlbum(contenu: widget.contenu, progres: p, vue: Vue.cartes)));
+      case 'cooperation':
+        unawaited(_partir(() => EcranCooperation.ouvrir(context, p)));
       case 'maison':
         unawaited(_pousser(EcranMaison(contenu: widget.contenu, progres: p, onglet: _onglet)));
       case 'atelier':
@@ -122,14 +184,15 @@ class EcranAventureState extends State<EcranAventure> {
       case 'reponse':
         if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
       case 'sac':
-        unawaited(p.avancerAventure((e) => e.sac = EtatAventure.trierSac(m['sac'])));
-      case 'mission':
-        if (id == _mission) _mission = null; // réussie : déjà rangée dans le sac
+        unawaited(p.avancerAventure((e) => e.synchroniserSac(m['sac'])));
+      case 'mission' when id is String && EtatAventure.missionValide(id):
+        unawaited(p.avancerAventure((e) => e.terminerMission(id)));
+        if (id == _mission) _mission = null;
       case 'film':
         if (Histoires.livre.value?.episodes.where((e) => e.id == id).firstOrNull case final e? when e.film != null) unawaited(_partir(() => voirEpisode(context, p, e)));
       case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
         unawaited(p.avancerAventure((e) => switch (m['type']) {
-              'monde' => e.monde = id,
+              'monde' => e.monde = EtatAventure.mondesConnus.contains(id) ? id : e.monde,
               'cristal' => e.cristaux.add(id),
               'eclat' => e.eclats.add(id),
               'enigme' => e.enigmes.add(id),
@@ -194,6 +257,8 @@ class _ListeMondes extends StatelessWidget {
       color: Couleurs.creme,
       child: ListView(padding: const EdgeInsets.fromLTRB(16, 20, 16, 28), children: [
         Text('Les cinq mondes', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
+        if (progres.niveauScolaire case final niveau?)
+          Text('Leçons conseillées pour la classe ${niveau.libelle}', textAlign: TextAlign.center),
         const SizedBox(height: 90),
         for (final m in mondesElements)
           if (mondes[m.id] case {'faites': final int faites, 'total': final int total, 'villages': final List<Object?> villages})

@@ -1,0 +1,64 @@
+{
+ "titre": "Le robinet et le grand voyage",
+ "lecon": 231,
+ "Narrateur": {
+  "n1": "Quand on ferme un robinet, on croit que l'eau s'arrête. En fait, elle commence à peine.",
+  "n2": {
+   "texte": "Les eaux usées sont nettoyées dans une station d'épuration avant de retourner à la rivière.",
+   "voix": "cours-231",
+   "phrases": [
+    4
+   ]
+  },
+  "n3": {
+   "texte": "L'eau potable est nettoyée avant d'arriver au robinet.",
+   "voix": "cours-231",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": "À la rivière, deux gouttes se dirent bonjour. Personne ne sut laquelle avait été grise.",
+  "annonce": "Dimanche prochain, une goutte toute grise prend un grand bain… et un robinet s'enrhume !"
+ },
+ "Robinet": {
+  "r1": "Bonjour. Eau propre, à votre service !",
+  "r2": "Fermez-moi bien. Sinon, j'ai le nez qui coule."
+ },
+ "Goutte grise": {
+  "g1": "Ne me regarde pas. J'ai lavé des mains pleines de boue.",
+  "g2": "Voilà. Pour moi, le voyage est fini.",
+  "g3": "Oh ! On voit à travers moi !"
+ },
+ "Perle": {
+  "p1": "Fini ? Mais non ! En bas de la ville, il y a une station. Viens !",
+  "p2": "Tu vois ? Tu étais claire, là-dessous."
+ },
+ "Lina": {
+  "l2": {
+   "texte": "Merci !",
+   "voix": "avatar-fille-merci"
+  },
+  "l4": {
+   "texte": "Au revoir !",
+   "voix": "avatar-fille-au-revoir"
+  }
+ },
+ "Noé": {
+  "o2": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  },
+  "o3": {
+   "texte": "J'ai fini !",
+   "voix": "avatar-garcon-fini"
+  },
+  "o4": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-garcon-compris"
+  },
+  "o5": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  }
+ }
+}

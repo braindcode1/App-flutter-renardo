@@ -1,0 +1,57 @@
+{
+ "titre": "Les bouteilles déguisées",
+ "lecon": 373,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un bidon s'est déguisé en jus de fruits.",
+  "n1": "Sous l'évier, un bidon s'est déguisé en jus de fruits. C'est très mal imité.",
+  "n2": "Le Boudeur avait très soif. Et il ne sait pas lire les étiquettes.",
+  "n3": {
+   "texte": "Les produits ménagers et les médicaments ne se touchent pas et ne se goûtent pas.",
+   "voix": "cours-373",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Le losange au bord rouge veut dire : attention, danger !",
+   "voix": "cours-373",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Cannelle a rangé le bidon tout en haut, dans le placard qui ferme à clé.",
+  "n6": "Le Boudeur a bu un grand verre d'eau. Il a trouvé ça délicieux. Il a boudé un peu, pour la forme."
+ },
+ "Bidon": {
+  "b1": "Bonjour ! Je suis un jus. De… de fruits. Bleus.",
+  "b2": "D'accord, d'accord. Je lave les sols. Et je le fais très bien."
+ },
+ "Le Boudeur": {
+  "g1": "J'ai soif. Personne ne me donne jamais rien.",
+  "g2": "C'est transparent. Ça n'a pas de goût. J'en veux encore."
+ },
+ "Cannelle": {
+  "k1": "Vous m'avez appelée, et personne n'y a touché. C'est parfait."
+ },
+ "Lina": {
+  "l1": "Regarde le losange rouge. On ne touche pas, on ne goûte pas, on prévient un adulte !",
+  "l2": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  }
+ },
+ "Noé": {
+  "o1": "Un jus de fruits, ça ne vit pas sous l'évier.",
+  "o2": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  },
+  "o3": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  }
+ },
+ "Solène": {
+  "s1": "L'eau ne se déguise jamais."
+ }
+}

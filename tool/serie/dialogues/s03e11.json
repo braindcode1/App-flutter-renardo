@@ -1,0 +1,56 @@
+{
+ "titre": "Le cercle des amis du courant",
+ "lecon": 283,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un petit courant refuse de partir seul.",
+  "n1": "Le courant électrique est très sociable. Il ne part jamais s'il n'est pas sûr de pouvoir revenir.",
+  "n2": "Ce soir, un tout petit fil s'est coupé. Et la ville s'est éteinte, maison par maison.",
+  "n3": {
+   "texte": "Quand la boucle est complète, le circuit est fermé et l'ampoule s'allume.",
+   "voix": "cours-283",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Si un fil est débranché, le circuit est ouvert et l'ampoule s'éteint.",
+   "voix": "cours-283",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Le fil a retrouvé le fil. La ville s'est rallumée, fenêtre après fenêtre.",
+  "n6": "Cette nuit-là, le courant a fait mille fois le tour. Il n'était pas fatigué. Il était attendu."
+ },
+ "Étincelle": {
+  "e1": "Je pars, je tourne, je reviens. Sinon, je ne pars pas !",
+  "e2": "Un trou ! Moi, je ne saute pas les trous. J'ai le vertige.",
+  "e3": "Ma boucle ! Elle est entière ! Je reviens tout de suite !"
+ },
+ "Baptiste": {
+  "b1": "Je coupe le courant, je mets mes gants. Et hop, un fil tout neuf !"
+ },
+ "Lina": {
+  "l1": "Faisons une ronde ! Toi, tu es le fil. Toi aussi. Et moi aussi !",
+  "l2": "Une main lâche… et tout s'arrête !",
+  "l3": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l4": "Un vrai fil coupé, on n'y touche pas. On appelle un adulte."
+ },
+ "Noé": {
+  "o1": "J'ai lâché pour me gratter le nez. Pardon, la ville.",
+  "o2": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  },
+  "o3": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  }
+ },
+ "Solène": {
+  "s1": "Une ville allumée. Merci, petite ronde."
+ }
+}

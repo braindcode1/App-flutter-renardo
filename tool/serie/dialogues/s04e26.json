@@ -1,0 +1,51 @@
+{
+ "titre": "Le cœur du volcan",
+ "lecon": 342,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un volcan a le cœur qui s'emballe. Posez la main sur le vôtre.",
+  "n1": "Un volcan a un cœur. Il bat lentement. Une fois tous les cent ans.",
+  "n2": "Ce matin-là, il battait cent fois par minute. C'était beaucoup, pour une montagne.",
+  "n3": {
+   "texte": "Le cœur est un muscle qui envoie le sang dans tout le corps.",
+   "voix": "cours-342",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Quand tu cours, il bat plus vite pour apporter de l'oxygène à tes muscles.",
+   "voix": "cours-342",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Lina a marché à côté de lui. Lentement. Puis encore plus lentement.",
+  "n6": "Et le volcan a repris le rythme d'une sieste."
+ },
+ "Grogne-Braise": {
+  "b1": "Je cours ! Je ne sais plus pourquoi, mais je cours !",
+  "b2": "M'arrêter ? On s'arrête comment ?",
+  "b3": "Oh. On entend les oiseaux, quand on ne court pas."
+ },
+ "Lina": {
+  "l1": "Pose ta main là. Tu sens ? Il travaille pour toi.",
+  "l2": {
+   "texte": "Je respire, tout va bien.",
+   "voix": "avatar-fille-calme"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Attends !",
+   "voix": "avatar-garcon-attends"
+  },
+  "o2": "Il tape plus fort que mon réveil !",
+  "o3": {
+   "texte": "J'ai sommeil…",
+   "voix": "avatar-garcon-sommeil"
+  }
+ },
+ "Solène": {
+  "s1": "Boum… boum… J'entends la montagne qui dort."
+ }
+}

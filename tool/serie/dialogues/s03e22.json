@@ -1,0 +1,53 @@
+{
+ "titre": "La casserole au long nez",
+ "lecon": 372,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une casserole a le nez qui dépasse.",
+  "n1": "Une casserole a tourné sa queue vers le vide. Elle n'y pense pas. C'est bien le problème.",
+  "n2": "Un Brumeux passait par là. Il a senti la sauce. Il a approché un tabouret.",
+  "n3": {
+   "texte": "Dans la cuisine, la queue des casseroles se tourne vers l'intérieur.",
+   "voix": "cours-372",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Le four, le couteau et le feu, c'est toujours avec un adulte.",
+   "voix": "cours-372",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Un geste du poignet, et l'accident n'a pas eu lieu. Personne n'a applaudi. Lina, si.",
+  "n6": "Les accidents qui n'arrivent pas ne font aucun bruit. Il faut bien écouter."
+ },
+ "Casserole": {
+  "c1": "Mon nez dépasse ? Et alors ? C'est mon plus beau profil.",
+  "c2": "Ah. Vu d'ici, c'était très bête. Merci, madame."
+ },
+ "Grand Brumeux": {
+  "b1": "Mmm… Juste une goutte de sauce… Une toute petite…",
+  "b2": "Une cuillère… pour moi ? Assis ? À table ?"
+ },
+ "Cannelle": {
+  "k1": "On s'éloigne du feu, s'il vous plaît. La queue, c'est moi qui la tourne."
+ },
+ "Lina": {
+  "l1": "Stop ! On n'attrape rien au-dessus du feu. On recule, et on appelle un adulte !",
+  "l2": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Noé": {
+  "o1": "Moi, je mets la table. C'est le seul métier où on ne se brûle pas.",
+  "o2": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-garcon-bon-appetit"
+  }
+ },
+ "Solène": {
+  "s1": "Un petit geste, et la soirée reste douce."
+ }
+}

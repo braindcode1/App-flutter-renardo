@@ -1,0 +1,52 @@
+{
+ "titre": "Le robot qui n'osait pas avancer",
+ "lecon": 294,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un robot a peur des murs.",
+  "n1": "Le robot Tilt a deux roues, une antenne, et peur des murs.",
+  "n2": "Quelqu'un a caché ses capteurs. Il avance comme on avance la nuit, vers le réfrigérateur.",
+  "n3": {
+   "texte": "Un robot perçoit grâce à ses capteurs, décide grâce à son programme et agit grâce à ses moteurs.",
+   "voix": "cours-294",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Les capteurs sont un peu comme nos sens.",
+   "voix": "cours-294",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Tilt a vu le mur. Il a tourné. Puis il a recommencé, juste pour le plaisir de ne pas se cogner.",
+  "n6": "Le mur, lui, n'a rien dit. Mais il avait l'air soulagé."
+ },
+ "Tilt": {
+  "t1": "Il y a un mur ? Où ça, un mur ? Aïe. Merci. Trouvé.",
+  "t2": "Je préfère rester ici. Ici, je connais.",
+  "t3": "Je le vois ! Il est là ! Et moi, je tourne !"
+ },
+ "Lina": {
+  "l1": "Ses capteurs mesurent. Son programme décide. Ses moteurs avancent. Sans capteurs, il ne sait rien !",
+  "l2": "Ferme les yeux, Noé. Tu vois ? Toi aussi, tu marches tout doucement.",
+  "l3": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  }
+ },
+ "Noé": {
+  "o1": "Deux petits yeux dans la boîte à biscuits. Il ne reste plus de biscuits. C'est une autre enquête.",
+  "o2": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  },
+  "o3": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  }
+ },
+ "Solène": {
+  "s1": "On avance mieux quand on voit. Et quand on nous regarde."
+ }
+}

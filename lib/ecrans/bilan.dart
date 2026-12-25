@@ -8,6 +8,7 @@ import '../data/profils.dart';
 import '../data/progres.dart';
 import '../widgets/communs.dart';
 import 'enfants.dart';
+import 'suivi.dart';
 
 /// Le bilan de la semaine, pour les parents : ce qui a été fait, ce qui est retenu, et une idée à faire ensemble.
 class EcranBilan extends StatelessWidget {
@@ -58,6 +59,8 @@ class EcranBilan extends StatelessWidget {
             _jours(b),
           ]),
         ),
+        const SizedBox(height: 12),
+        OutlinedButton.icon(key: const Key('ouvrir-suivi'), icon: const Icon(Icons.insights_rounded), label: const Text('Suivre les matières et les révisions'), onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranSuivi(contenu: contenu, progres: progres)))),
         if (b.vide) ...[
           const SizedBox(height: 16),
           const Invitation(pose: 'lecture', titre: 'On commence ce soir ?', texte: 'Une leçon dure dix à quinze minutes. Regardez la vidéo ensemble, puis laissez votre enfant vous l\'expliquer.', couleur: Couleurs.sapin),

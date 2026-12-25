@@ -1,0 +1,66 @@
+{
+ "titre": "L'écran sans fond",
+ "lecon": 27,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un écran avale les après-midi. Il a encore faim.",
+  "n1": "Il est dix-sept heures. Noé regarde un tout petit épisode.",
+  "n2": "Il est dix-sept heures. Il est toujours dix-sept heures. Il est vingt heures.",
+  "n3": "Dehors, un ballon attendait. Un ballon sait attendre, mais ça le dégonfle.",
+  "n4": {
+   "texte": "Écran, jeux dehors, lecture, copains : une bonne journée, c'est un bel équilibre !",
+   "voix": "cours-27",
+   "phrases": [
+    1
+   ]
+  },
+  "n5": {
+   "texte": "Ton corps a besoin de bouger, de lire, de dormir.",
+   "voix": "cours-27",
+   "phrases": [
+    2
+   ]
+  },
+  "n6": {
+   "texte": "Avec tes parents, choisis un moment pour les écrans.",
+   "voix": "cours-27",
+   "phrases": [
+    3
+   ]
+  },
+  "n7": "Dehors, la lumière du soir avait exactement la couleur d'un abricot."
+ },
+ "Écran": {
+  "k1": "Encore un ? Le suivant commence dans trois, deux, un…",
+  "k2": "Miam. Un après-midi entier ! Il avait un goût de parc.",
+  "k3": "Une pause ? On a le droit ? Oh, merci. J'ai les yeux carrés, moi."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  },
+  "o2": "Mais… où est passé mon après-midi ?",
+  "o3": {
+   "texte": "J'ai sommeil…",
+   "voix": "avatar-garcon-sommeil"
+  },
+  "o4": {
+   "texte": "Attrape-moi !",
+   "voix": "avatar-garcon-attrape"
+  }
+ },
+ "Lina": {
+  "l1": "On choisit un temps. Un épisode, une pause, et dehors !",
+  "l2": {
+   "texte": "À toi de jouer !",
+   "voix": "avatar-fille-a-toi"
+  },
+  "l3": {
+   "texte": "On joue ?",
+   "voix": "avatar-fille-on-joue"
+  }
+ },
+ "Solène": {
+  "s1": "De ma fenêtre, moi, je vois l'abricot en entier."
+ }
+}
