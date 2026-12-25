@@ -33,7 +33,7 @@ for (const p of S.scenes) {
     else if (k == 'plan') p.cadres.push({ ...a, sur: a.plan, t0: t + (a.retard || 0) })
     else if (k == 'geste') P[a.geste].gestes.push([t + (a.retard || 0), a.nom, a.v || 1, a.d])
     else if (k == 'regarde') P[a.regarde].regards.push([t + (a.retard || 0), a.vers])
-    else if (k == 'humeur') for (const i of [a.humeur].flat()) P[i].humeurs.push([t, a.est])
+    else if (k == 'humeur') for (const i of [a.humeur].flat()) P[i].humeurs.push([t + (a.retard || 0), a.est])
     else if (k == 'son') son.push({ f: a.son, t: t0 + t + (a.retard || 0), v: a.v ?? .5 })
     else if (k == 'fx') p.fx.push({ ...a, type: a.fx, t0: t + (a.retard || 0), t1: a.d ? t + (a.retard || 0) + a.d : 1e3 })
     else if (k == 'taille') P[a.taille].tailles.push([t + (a.retard || 0), a.d || .4, a.a])

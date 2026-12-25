@@ -12,9 +12,9 @@ export default {
       script: [
         { titre: 'L\'erreur de la dame de fer', petit: 'L\'école de Riko · Saison 4 · Épisode 3', d: 4 }, { plan: ['echo', 'tour'], type: 'moyen', avance: .15 }, { attend: 3.4 }, { plan: ['echo'], type: 'moyen', avance: .1 }, { mot: 'Quatre !', sur: 'echo', d: .9, fond: '#ffe07a' }, { mot: 'Bleu !', sur: 'echo', d: .9, retard: 1, fond: '#cfefff' }, { mot: 'Mardi !', sur: 'echo', d: 1.1, retard: 2, fond: '#cdeccf' }, { humeur: 'echo', est: 'sur' }, { dit: 'n1', a: false, pause: .3 }, { humeur: 'echo', est: 'content' }, { va: 'noe', a: [-.8, .3], d: 1.6 }, { plan: ['noe', 'echo'], type: 'taille', suit: true }, { attend: 1.5 }, { regarde: 'noe', vers: 'echo' }, { regarde: 'echo', vers: 'noe' }, { dit: 'o1', a: 'echo', geste: 'S_Parle1', pause: .1 }, { humeur: 'echo', est: 'sur' }, { son: son('etoile-3'), v: .4 }, { plan: ['echo'], type: 'moyen', zoom: 1.02, angle: -10 }, { dit: 'e1', a: false, pause: .4 }, { regarde: 'tour', vers: 0 }, { mot: '!', sur: 'tour', d: 1 }, { plan: ['tour'], type: 'moyen' }, { attend: .9 }, { plan: [[1.25, -1.2, V]], type: 'moyen', zoom: .85, dy: .28, avance: .1 }, { dit: 't1', a: false, pause: .4 },
       ] },
-    { ...ville, persos: { tour: tour([-.7, -.5], { sac: 1, borne: 55 }), pig: bete('pigeon', .3, [-1.5, .5]) }, // 2. Elle part
+    { ...ville, persos: { tour: tour([.7, -.5], { sac: 1, borne: 55 }), pig: bete('pigeon', .3, [1.5, .5]) }, // 2. Elle part
       script: [
-        { regarde: 'pig', vers: 'tour' }, { regarde: 'tour', vers: 40 }, { va: 'tour', a: [2.6, -.4], d: 6, retard: .8 }, { plan: ['tour', 'pig'], type: 'moyen' }, ...pas(9, 1.1), { tremble: .015, d: 6 }, { fx: 'poussiere', sur: 'tour', R: 1.1, h: .25, n: 30, d: 7 }, { plan: ['tour'], type: 'moyen', suit: true, retard: 2.4 }, { dit: 'n2', a: false, pause: .5 },
+        { regarde: 'pig', vers: 'tour' }, { regarde: 'tour', vers: -40 }, { va: 'tour', a: [-2.6, -.4], d: 6, retard: .8 }, { plan: ['tour', 'pig'], type: 'moyen' }, ...pas(9, 1.1), { tremble: .015, d: 6 }, { fx: 'poussiere', sur: 'tour', R: 1.1, h: .25, n: 30, d: 7 }, { plan: ['tour'], type: 'moyen', suit: true, retard: 2.4 }, { dit: 'n2', a: false, pause: .5 },
       ] },
     { ...mer, persos: { eau: O('eau', [0, .1], { R: 1.35 }), tour: tour([0, -.05], { sac: 1 }), m1: mouette([.36, .12, .815]), m2: mouette([-.4, .1, .815]), m3: mouette([1.7, .5]) }, // 3. Les goélands sont ravis
       script: [
@@ -26,7 +26,7 @@ export default {
       ] },
     { ...ville, persos: { carte: O('carte', [.65, -.35], { humeur: 'marseille' }), lina: eleve('lina', [-.45, .05]), livre: O('livre', [0, 0], { sur: 'lina', main: 'D', prise: .1 }, .72), noe: eleve('noe', [-1.2, -.1]) }, // 5. On vérifie
       script: [
-        { regarde: 'lina', vers: 15 }, { regarde: 'noe', vers: 'lina' }, { geste: 'lina', nom: 'S_Ecoute', d: 2.6 }, { plan: ['noe', 'lina', 'carte'], type: 'taille' }, { son: son('papier'), v: .6 }, { humeur: 'carte', est: 'paris' }, { son: son('etoile-2'), v: .4 }, { plan: ['carte'], type: 'moyen', zoom: .82, retard: 2.3 }, { mot: 'Paris', sur: 'livre', d: 1.6, fond: '#ffd9d2' }, { dit: 'l2', a: false, pause: .3 },
+        { regarde: 'lina', vers: 15 }, { regarde: 'noe', vers: 'lina' }, { geste: 'lina', nom: 'S_Ecoute', d: 2.6 }, { plan: ['noe', 'lina', 'carte'], type: 'taille' }, { son: son('papier'), v: .6 }, { humeur: 'carte', est: 'paris' }, { son: son('etoile-2'), v: .4 }, { plan: ['carte'], type: 'moyen', zoom: .82, retard: 2.3 }, { humeur: 'livre', est: 'postale', retard: 4.1 }, { plan: ['lina'], type: 'taille', retard: 4.3 }, { dit: 'l2', a: false, pause: .3 },
       ] },
     { ...ville, persos: { echo: echo([.35, .05], { humeur: 'sur' }), lina: eleve('lina', [-.5, .1]), noe: eleve('noe', [-1.2, -.1]) }, // 6. Le même ton
       script: [
