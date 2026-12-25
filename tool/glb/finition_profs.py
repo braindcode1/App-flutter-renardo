@@ -136,7 +136,7 @@ def main():
     p.sortie.mkdir(parents=True,exist_ok=True)
     gestes=(p.source/'gestes.bin').read_bytes()
     if not p.complet:(p.sortie/'gestes.bin').write_bytes(gestes)
-    ids=p.ids or [f.stem for f in sorted(p.source.glob('*.bin')) if f.stem not in {'gestes','riko'}]
+    ids=p.ids or [f.stem for f in sorted(p.source.glob('*.bin')) if f.stem not in {'gestes','riko','finition-textures'} and not f.stem.startswith('texture-')]
     for id in ids:
         if id in {'riko','gestes'}:raise ValueError('Riko et la banque de gestes sont exclus du traitement')
         out=p.sortie/(id+('.glb' if p.complet else '.bin'))
