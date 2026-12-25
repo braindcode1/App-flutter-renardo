@@ -1,7 +1,7 @@
 """Assemble l'épisode complet : ouverture + film + générique de fin + 10 secondes du prochain épisode + « À demain ».
 python3 monter.py <dossier des films> s01e01 [s01e02]   (ouv-s01e01.mp4, ep1.mp4, fin-s01e01.mp4, annonce-s01e02.mp3, ep2.mp4 → complet-s01e01.mp4)"""
 import json, os, subprocess as sp, sys
-I = os.path.dirname(os.path.abspath(__file__)); D, ep = sys.argv[1:3]; suite = sys.argv[3] if len(sys.argv) > 3 else None; n = lambda e: f'{D}/ep{(int(e[1:3]) - 1) * 30 + int(e[4:])}.mp4'   # ep31 = s02e01
+I = os.path.dirname(os.path.abspath(__file__)); D, ep = sys.argv[1:3]; suite = sys.argv[3] if len(sys.argv) > 3 else None; n = lambda e: next((f for f in (f'{D}/ep{(int(e[1:3]) - 1) * 30 + int(e[4:])}.mp4', f'{D}/ep{int(e[4:])}.mp4') if os.path.exists(f)), f'{D}/ep{int(e[4:])}.mp4')   # ep31 = s02e01, ou ep1 dans le dossier de la saison 2 (tourne.sh)
 EXTRAITS = json.load(open(I + '/extraits.json'))   # les 10 secondes du teasing : (début, durée) dans le film, 2,3 + 2,2 + 5,5 s, la dernière avec sa réplique
 SEUL = ep == 'teaser'   # python3 monter.py <dossier> teaser s01e02 : les 10 secondes seules
 F = 14.38; dur = lambda f: float(sp.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])); T = f'{I}/../campagne/kit/'
