@@ -103,12 +103,13 @@ class EcranAventureState extends State<EcranAventure> {
 
   /// Le pays Gourmand demande la cantine du jour.
   Future<void> _lireCantine() async {
+    final enfant = p.profilActif;
     try {
       await Gourmand.charger(p);
     } on Object {
       return; // illisible : le pays s'ouvre sans ses pierres
     }
-    if (mounted && p.profilActif == _profil) scene.maj(widget.contenu, p, mission: _mission);
+    if (mounted && p.profilActif == enfant) scene.maj(widget.contenu, p, mission: _mission);
   }
 
   /// Une pierre du pays Gourmand : sa page de la cantine.

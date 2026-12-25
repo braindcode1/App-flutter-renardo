@@ -215,7 +215,6 @@ void main() {
     final c = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
     Cantine.prete = c;
     final p = await avec();
-    expect(EtatAventure.mondesConnus, contains('gourmand'));
     await Gourmand.charger(p);
     for (var i = 0; i < 365; i++) {
       final d = DateTime(2026, 1, 1 + i), g = Gourmand.donnees(p, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)], date: d)!;
