@@ -55,6 +55,8 @@ export const COMEDIENS = {
   Roi: { surnom: 'Il ferme tout à double tour', id: 'roi', fait: p => objet('bonhomme_s05e17', p, { h: 1.3, corps: '#7d3fb8', cape: '#b3202f', barbe: '#f4efe8', moustache: '#fffdf8', cheveux: '#f4efe8', ceinture: '#5a3a26', humeur: 'mefiant', borne: 40, tetu: false }), decor: ['temple', .56] },
   Bijoutier: { surnom: 'Honnête, mais il a chaud', id: 'bijoutier', fait: p => objet('bonhomme_s05e17', p, { h: 1.15, corps: '#3f8f8a', tablier: '#c98b4a', lunettes: '#d8a23a', moustache: '#5a3a26', cheveux: '#5a3a26', sueur: true, borne: 40, tetu: false }), decor: ['temple', .56] },
   Couronne: { surnom: 'En or, de la pointe aux talons', id: 'couronne', fait: p => objet('couronne_s05e17', p, { h: .75, humeur: 'joie', borne: 40, tetu: false }), decor: ['temple', .56], saute: .1 },
+  'Bouteille d\'eau': { surnom: 'Pleine à ras bord', id: 'bouteille', fait: p => objet('eau_s05e18', p, { sorte: 'bouteille', h: 1, humeur: 'fier', borne: 40, tetu: false }), decor: ['foret-hiver', .56] },
+  Gourde: { surnom: 'Elle garde toujours une petite place', id: 'gourde', fait: p => objet('eau_s05e18', p, { sorte: 'gourde', h: .85, humeur: 'joie', borne: 40, tetu: false }), decor: ['foret-hiver', .56] },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
