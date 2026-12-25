@@ -130,6 +130,10 @@ class Piece:
     def drapeau(s, x, y, z, h=2, l=1.2, c='#ff6b6b', ry=0, m=OR): s.tube(m, (x, y, z), (x, y + h, z), h * .025, n=5); s.boule(m, x, y + h, z, h * .05, n=6); s.en(x, y, z, ry); s.nappe(c, lambda u, v: (u * l, h * .95 - (.12 + v * .76) * h * .42 * (1 - u * .85) - h * .2 * u, sin(u * 5) * l * .09), 5, 1, h * .02); s.m.pop()
     def lampion(s, x, y, z, r=.2, c=LUM):  # petite lampe suspendue
         s.tour('#4a4048', x, y + r * 1.1, z, [(r * .9, 0), (r * .2, r * .6)], 6); s.tour(c, x, y - r, z, [(r * .5, 0), (r * .85, r * .5), (r * .85, r * 1.5), (r * .5, r * 2.1)], 6, g=0)
+    def texte(s, c, mot, h, ep, x, y, z, ry=0, rx=0, rz=0):
+        """Des lettres en relief, centrées en x, posées sur y (la police de l'application)."""
+        q = bpy.data.curves.new('t', 'FONT'); q.font = bpy.data.fonts.load(str(Path(__file__).parents[2] / 'assets/fonts/Baloo2-800.ttf'), check_existing=True); q.body = mot; q.size = h * 1.4; q.extrude = ep / 2; q.resolution_u = 1; q.align_x = 'CENTER'; q.offset = h * .02; o = bpy.data.objects.new('t', q); bpy.context.collection.objects.link(o); me = o.to_mesh(); v = [tuple(p.co) for p in me.vertices]; f = [tuple(p.vertices) for p in me.polygons]; bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-4); bm.verts.index_update(); v = [tuple(p.co) for p in bm.verts]; f = [tuple(p.index for p in e.verts) for e in bm.faces]; bm.free(); bpy.data.objects.remove(o)
+        with s.en(x, y, z, ry, rx, rz): s.mets(v, f, c, .06)
     # -- fin : le maillage, le lissé, l'ombre, la sortie
     def objet(s, force=.5, portee=None, sol=True, angle=48, rayons=32):
         me = bpy.data.meshes.new(s.nom); me.from_pydata([(q.x, -q.z, q.y) for q in s.v], [], s.f); a = me.color_attributes.new('Color', 'FLOAT_COLOR', 'CORNER')
