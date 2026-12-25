@@ -211,7 +211,7 @@ export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
     const clip = gestes.clip(nom);
     return clip ? (actions[nom] = mixer.clipAction(clip)) : null;
   };
-  let courante = null, derniereParole = '', dernierToucher = '', parleJusqua = 0, temps = 0;
+  let courante = null, derniereParole = '', dernierToucher = '', parleJusqua = 0, direJusqua = 0, temps = 0;
   let montre = null, attente = 12; // le geste pour montrer ce dont il parle ; le prochain petit geste tout seul
   const auHasard = (noms, sauf) => { const c = noms.filter((n) => n !== sauf); return c[Math.floor(Math.random() * c.length)]; };
   const enParole = () => { const n = courante?.getClip().name; return PAROLES.includes(n) || (n && n === montre); };
@@ -259,6 +259,8 @@ export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
       file.push(...puis);
       if (parleJusqua <= temps) { if (enBoucle()) apresParole(); } else if (maintenant || enBoucle()) parlerEncore();
     },
+    /** Ses lèvres suivent une voix, sans rien changer à ce que fait son corps (les joueurs de la récré, l'avatar). */
+    dire(secondes, { piste, debut } = {}) { vie.levres?.parler(piste, debut); direJusqua = temps + secondes; },
     /** Gestes joués une fois chacun, dans l'ordre, puis retour au repos. */
     enchainer(noms) { parleJusqua = 0; file.length = 0; file.push(...noms); apresParole(); },
     /** Pose la bouche mobile (animerBouche). */
@@ -279,7 +281,7 @@ export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
       temps += dt;
       vie.avant();
       mixer.update(dt);
-      vie.apres(dt, courante?.getClip().name, temps < parleJusqua, courante?.time);
+      vie.apres(dt, courante?.getClip().name, temps < Math.max(parleJusqua, direJusqua), courante?.time);
       if (vivant && temps > attente && courante === actions[REPOS]) lancer(auHasard(ATTENTES), false);
       // fin du temps de parole : la suite en fondu, sans attendre la fin du geste
       if (parleJusqua && temps >= parleJusqua && enParole()) {

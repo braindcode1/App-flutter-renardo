@@ -20,6 +20,7 @@ import 'aventure.dart';
 import 'album.dart';
 import 'cantine.dart';
 import 'enfants.dart';
+import 'histoires.dart';
 import 'jeux.dart';
 import 'livre.dart';
 import 'presentation.dart';
@@ -65,6 +66,8 @@ class Accueil extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
             BoutonAventure(progres: progres, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA)))),
+            const SizedBox(height: 14),
+            BoutonHistoires(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranHistoires(contenu: contenu, progres: progres, allerA: allerA)))),
             const SizedBox(height: 14),
             // ——— Renardeau au centre de sa forêt, les matières autour de lui ———
             Entree(

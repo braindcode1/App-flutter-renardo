@@ -85,7 +85,7 @@ void main() {
     expect(devoirs, isNotEmpty);
     expect({for (final a in contenu.activites) a.num}, containsAll(devoirs.keys));
     for (final MapEntry(key: n, value: v) in devoirs.entries) {
-      expect(v.nom, 'devoir-$n');
+      expect(v.nom, 'mon-devoir-$n');
       expect('${v.adresse}', 'https://github.com/braindcode1/App-flutter-renardo/releases/download/videos-devoirs/mon-devoir-$n.mp4');
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: '$n');
       expect(v.taille, inInclusiveRange(1000000, 25000000), reason: '$n');
