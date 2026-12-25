@@ -34,6 +34,7 @@ export const COMEDIENS = {
   Perle: { surnom: 'Une goutte, trois habits', id: 'perle', fait: p => objet('perle_s05', p, { h: .75, humeur: 'joie', borne: 50, tetu: false }), decor: ['riviere', .56], saute: .2 },
   'Dame Tempête': { surnom: 'Elle mélange tout, même ses chagrins', id: 'tempete', fait: p => objet('tempete_s05', p, { borne: 50, tetu: false }), decor: ['mer', .62], saute: .1 },
   Bouteille: { surnom: 'Elle est pleine depuis toujours', id: 'bouteille', fait: p => objet('bouteille_s05', p, { h: 1, etat: 'air', humeur: 'joie', borne: 50, tetu: false }), decor: ['laboratoire', .57], saute: .12 },
+  'L\'affiche': { surnom: 'Elle crie, parce qu\'il pleut', id: 'affiche', fait: p => objet('affiche_s06', p, { humeur: 'crie', borne: 30, tetu: false }), decor: ['ville', .6], saute: .08 },
   'Monsieur Poulpe': { surnom: 'Huit bras, huit pistons, un grand cœur', id: 'poulpe', fait: p => objet('poulpe_s06', p, { humeur: 'joue', borne: 50, tetu: false }), decor: ['mer', .62], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
