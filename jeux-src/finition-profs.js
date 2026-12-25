@@ -107,6 +107,68 @@ export function finirMuseauRiko(racine,mailles){
   return nb;
 }
 
+const VEGE = new Set(['aubergine','brocoli','carotte','champignon','citron','citrouille','fraise','myrtille','orange','petitpois','poire','pomme','tomate']);
+/** Microrelief procédural des pièces qui n'ont aucun UV dans les anciens GLB :
+ * coque de fruit, feuilles, oreilles et queues. Texture 128×256, partagée
+ * entre les matériaux de même famille du personnage, sans texture réseau. */
+function reliefAccessoire(type){
+  const W=128,H=256,Z=new Float32Array(W*H),out=new Uint8Array(W*H*4);
+  let seed=90323+type.length*199;
+  const rand=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)/4294967296-.5;};
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    const u=x/W,v=y/H;
+    if(type==='fur'){
+      Z[y*W+x]=.57*Math.sin(2*Math.PI*(u*46+.48*Math.sin(v*12)))+.21*Math.sin(2*Math.PI*(u*67-.42*Math.sin(v*17)));
+    }else if(type==='leaf'){
+      Z[y*W+x]=.36*Math.sin(2*Math.PI*(u*12+Math.sin(v*18)*.65))+.15*Math.sin(2*Math.PI*(u*24+v*3));
+    }else{
+      Z[y*W+x]=.11*rand();
+    }
+  }
+  // Pores irréguliers plutôt qu'un motif de grille sur la peau des fruits.
+  if(type==='fruit')for(let j=0;j<1250;j++){
+    const px=(rand()+.5)*W,py=(rand()+.5)*H,r=.58+(rand()+.5)*1.3,amp=.16+(rand()+.5)*.24;
+    for(let y=Math.floor(py)-3;y<=Math.floor(py)+3;y++)for(let x=Math.floor(px)-3;x<=Math.floor(px)+3;x++){
+      const d=((x-px)**2+(y-py)**2)/(r*r);
+      Z[((y+H)%H)*W+(x+W)%W]-=amp*Math.exp(-d);
+    }
+  }
+  const get=(x,y)=>Z[((y+H)%H)*W+(x+W)%W];
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    const d=.29*(get(x+1,y)-get(x-1,y)),e=.29*(get(x,y+1)-get(x,y-1));
+    const q=norm([-d,-e,1]),i=(y*W+x)*4;
+    out.set([...q.map(v=>Math.round((v*.5+.5)*255)),255],i);
+  }
+  const t=new THREE.DataTexture(out,W,H,THREE.RGBAFormat);
+  t.wrapS=t.wrapT=THREE.RepeatWrapping;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.needsUpdate=true;
+  return t;
+}
+function finirAccessoires(racine,id){
+  const types=new Map();
+  racine.traverse(m=>{
+    const mat=m.material,g=m.geometry;
+    if(!m.isSkinnedMesh||!g||!mat?.name?.startsWith('Accessoire')||mat.normalMap)return;
+    const a=g.attributes.position;if(!a||a.count<20)return;
+    const couleur=mat.color,vege=VEGE.has(id);
+    const vert=couleur.g>couleur.r*1.16&&couleur.g>couleur.b*1.20;
+    const type=vege?(vert?'leaf':'fruit'):'fur';
+    if(!types.has(type))types.set(type,reliefAccessoire(type));
+    const uv=new Float32Array(a.count*2),color=new Float32Array(a.count*3);
+    let ymin=Infinity,ymax=-Infinity;
+    for(let i=0;i<a.count;i++){const y=a.getY(i);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);}
+    for(let i=0;i<a.count;i++){
+      const [x,y,z]=xyz(a,i),v=(y-ymin)/Math.max(.001,ymax-ymin);
+      uv.set([x*2.7+z*.88,y*2.7],2*i);
+      const n=.019*Math.sin(x*56+y*37)*Math.sin(z*45-y*21),f=.92+.10*v+n;
+      color.set([f,f*(.99+.01*v),f*(.98+.02*v)],3*i);
+    }
+    if(!g.attributes.uv)g.setAttribute('uv',new THREE.BufferAttribute(uv,2));
+    if(!g.attributes.color){g.setAttribute('color',new THREE.BufferAttribute(color,3));mat.vertexColors=true;}
+    mat.normalMap=types.get(type);mat.normalScale.set(type==='fruit'?.43:.56,type==='fruit'?.43:.56);
+    mat.metalness=0;mat.roughness=type==='fur'?.82:type==='leaf'?.69:.58;mat.needsUpdate=true;
+  });
+}
+
 /** Retourne le nombre de sommets remaniés ; zéro pour un modèle non compatible. */
 export function finirProfesseur(racine){
   if(racine.userData.rikoFinitionProf)return 0;
@@ -131,6 +193,6 @@ export function finirProfesseur(racine){
       mats.add(mat);mat.metalness*=.70;mat.roughness*=.94;if(mat.normalMap)mat.normalScale.multiplyScalar(.78);
     }
   });
-  if(nb)racine.userData.rikoFinitionProf=true;
+  if(nb){racine.userData.rikoFinitionProf=true;if(racine.userData.rikoProfId)finirAccessoires(racine,racine.userData.rikoProfId);}
   return nb;
 }

@@ -4,7 +4,7 @@ import 'dart:typed_data';
 /// Indique à Three.js qu'il s'agit d'un professeur historique, dont la
 /// sculpture doit s'appliquer *après* l'assemblage de sa bouche dynamique.
 /// Ne change ni le maillage ni les octets de la banque de gestes commune.
-Uint8List marquerProfesseur(Uint8List source) {
+Uint8List marquerProfesseur(Uint8List source, {String? id}) {
   try {
     if (source.length < 28) return source;
     final b = ByteData.sublistView(source);
@@ -18,17 +18,21 @@ Uint8List marquerProfesseur(Uint8List source) {
         b.getUint32(24 + taille, Endian.little) != 0x004e4942) {
       return source;
     }
-    final g = jsonDecode(
-      utf8.decode(source.sublist(20, 20 + taille)),
-    ) as Map<String, dynamic>;
+    final g =
+        jsonDecode(utf8.decode(source.sublist(20, 20 + taille)))
+            as Map<String, dynamic>;
     final scene =
         (g['scenes'] as List)[(g['scene'] as int?) ?? 0]
             as Map<String, dynamic>;
     final extras =
         (scene['extras'] as Map?)?.cast<String, dynamic>() ??
         <String, dynamic>{};
-    if (extras['rikoProfHistorique'] == true) return source;
+    if (extras['rikoProfHistorique'] == true &&
+        (id == null || extras['rikoProfId'] == id)) {
+      return source;
+    }
     extras['rikoProfHistorique'] = true;
+    if (id != null) extras['rikoProfId'] = id;
     scene['extras'] = extras;
     final j = utf8.encode(jsonEncode(g));
     final nouveau = (j.length + 3) & ~3;

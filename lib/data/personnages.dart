@@ -8,7 +8,7 @@ import 'profils.dart';
 class Personnage {
   const Personnage(this.id, this.nom, this.role, this.matiere, this.couleur);
 
-  /// [id] : assets/3d/profs/`id`.bin et assets/profs/`id`.webp. [matiere] : la classe où il enseigne ; vide pour la direction.
+  /// [id] : assets/3d/profs-mobile/`id`.bin (source : assets/3d/profs/) et assets/profs/`id`.webp. [matiere] : la classe où il enseigne ; vide pour la direction.
   final String id, nom, role, matiere;
   final Color couleur;
   String get image => 'assets/profs/$id.webp';
