@@ -1,4 +1,5 @@
 // Les comédiens de la série : un personnage = son 3D, son surnom et son entrée dans le générique. Pour un nouvel épisode, on ajoute seulement les nouveaux venus.
+import { gens } from './gens.mjs'
 import { decor, eleve, prof, carte, chose, objet, bete } from './commun.mjs'
 const forme = (n, h, o = {}) => p => ({ ...chose(n, h, p), borne: 60, dodo: 2.4, tetu: false, ...o })
 /** nom : { surnom, fait(place), geste, decor, ton, corps rigide ? (saute au lieu de danser) } */
@@ -40,6 +41,15 @@ export const COMEDIENS = {
   Droit: { surnom: 'Le pantin qui voulait danser', id: 'droit', fait: p => objet('pantin21', p, { h: 1.15, borne: 30, humeur: ['coudes', 'genoux', 'epaules', 'danse'] }), decor: ['scene-fete', .6] },
   'La Porte': { surnom: 'Celle qui mesure tout le monde', id: 'porte', fait: p => objet('porte22', p, { h: 1.7, borne: 20 }), decor: ['ecole-foret', .6] },
   Septembre: { surnom: 'L\'hirondelle qui cherchait son chapeau', id: 'hiro', fait: p => bete('hirondelle', .7, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['foret-automne', .6] },
+  Mamie: { surnom: 'Quatre mètres d\'écharpe et les doigts bleus', id: 'mamie', fait: p => gens('mamie', p, { humeur: 'salue' }), decor: ['portail-temps', .6] },
+  Mammouth: { surnom: 'Il a chaud depuis dix mille ans', id: 'mam', fait: p => objet('mammouth31', p, { h: 1.15, borne: 30, humeur: 'echarpe' }), decor: ['foret-hiver', .6] },
+  Germaine: { surnom: 'La poussière qui a connu Jules César', id: 'ger', fait: p => objet('poussiere32', p, { h: .62, borne: 30 }), decor: ['musee', .6], saute: .08 },
+  'Théodore': { surnom: 'Le vase cassé à un mariage', id: 'theo', fait: p => objet('pot32', p, { h: 1, borne: 30 }), decor: ['musee', .6], saute: .05 },
+  Oum: { surnom: 'Il parle au feu, et le feu répond', id: 'oum', fait: p => gens('oum', p, { humeur: 'leve' }), decor: ['grotte', .6] },
+  Ama: { surnom: 'La première à dire : il était une fois', id: 'ama', fait: p => gens('ama', p, { humeur: 'coeur' }), decor: ['grotte', .6] },
+  Tamar: { surnom: 'Celle qui regarde par terre', id: 'tamar', fait: p => gens('tamar', p, { humeur: 'salue' }), decor: ['montagne', .6] },
+  'Petit Grain': { surnom: 'Un grain de blé, bientôt quarante', id: 'grain', fait: p => objet('grain34', p, { h: .7, borne: 30, humeur: 'joie' }), decor: ['montagne', .6], saute: .12 },
+  Biquette: { surnom: 'Elle ne dit rien, mais elle sent tout', id: 'biq', fait: p => bete('chevre', .95, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['montagne', .6] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
