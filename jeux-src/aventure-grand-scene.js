@@ -9,6 +9,7 @@ import { sons } from './circuit-sons.js';
 import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
 import { OBJETS } from './objets-films.js';
+import { alleger } from './alleger.js';
 import LIEUX from './grand-lieux.json';
 import MURS_DECORS from './grand-decors.json';
 
@@ -144,10 +145,12 @@ export function creerGrand(S) {
     if (q.startsWith('a:')) return (await S.modele(`objets-anim/${q.slice(2)}`, haut))?.objet || null; if (q.startsWith('v:')) return S.sculpte(q.slice(2), haut);
     const [nom, etape] = q.split(':'); return OBJETS[nom] ? fabriquer({ o: nom, ...(etape ? { etape: +etape } : {}) }, haut) : null;
   }
+  /** Les objets des films attendent quatre choses : l'heure, le volume de leur voix, le carnet du film et la seconde de la scène. Celui qui ne sait pas vivre ici reste immobile. */
+  function essai(m) { const v = m.userData.vit; if (!v) return; m.userData.vit = (t) => v(t, 0, {}, t); try { m.userData.vit(0); } catch { m.userData.vit = (t) => v(t, 0, undefined, t); try { m.userData.vit(0); } catch { delete m.userData.vit; } } }
   function fabriquer(q, haut) {
-    let m; try { m = OBJETS[q.o]({ ...PAR_DEFAUT[q.o], ...q }); } catch (e) { console.warn('objet', q.o, e); return null; }
-    const b = new THREE.Box3().setFromObject(m), t = b.getSize(new THREE.Vector3()), o = new THREE.Group(); if (!(t.y > 0) || t.x > 9 * Math.max(t.y, 0.3)) return null; m.scale.setScalar(Math.min(haut / b.max.y, haut * 1.5 / Math.max(t.x, t.z))); o.add(m); o.userData.vit = m.userData.vit;
-    m.traverse((x) => { x.userData.jeter = true; if (x.isMesh && !x.material.transparent) x.receiveShadow = true; }); return o;
+    let m, b; try { m = OBJETS[q.o]({ ...PAR_DEFAUT[q.o], ...q }); b = new THREE.Box3().setFromObject(m); essai(m); alleger(m); } catch (e) { console.warn('objet', q.o, e); return null; }
+    const t = b.getSize(new THREE.Vector3()), o = new THREE.Group(); if (!(t.y > 0) || t.x > 9 * Math.max(t.y, 0.3)) return null; m.scale.setScalar(Math.min(haut / b.max.y, haut * 1.5 / Math.max(t.x, t.z))); o.add(m); o.userData.vit = m.userData.vit;
+    let n = 0; m.traverse((x) => { n += x.isMesh ? 1 : 0; }); m.traverse((x) => { x.userData.jeter = true; if (x.isMesh && !x.material.transparent) x.receiveShadow = true; if (n > 60) x.castShadow = false; }); return o;
   }
   const PAR_DEFAUT = { orbe: { couleur: '#ff8a5c' }, pancarte: { texte: 'STOP', fond: '#d5342c' }, lettre63: { texte: 'A' }, phrase50: { texte: 'Bonjour' }, haricot: { etape: 2 } };
   const vivre = (o, x, z) => { if (o.userData.vit) monde.majs.push((t) => { if (Math.hypot(x - joueur.x, z - joueur.z) < 46) o.userData.vit(t); }); };
