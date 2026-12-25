@@ -12,6 +12,7 @@ import '../data/histoires.dart';
 import '../data/progres.dart';
 import '../data/videos_site.dart';
 import '../widgets/anim.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
@@ -82,6 +83,7 @@ class _EcranHistoiresState extends State<EcranHistoires> {
               icon: const Icon(Icons.arrow_back_rounded),
             ),
           ),
+          Positioned(right: 8, top: MediaQuery.paddingOf(context).top + 12, child: EcouterClips(const ['histoires-accueil'], auto: progres.lectureAuto && progres.histoiresVues.isEmpty)),
         ]),
       );
 

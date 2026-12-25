@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
@@ -6,6 +8,7 @@ import '../widgets/cantine.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/scene_web.dart';
+import '../widgets/voix.dart';
 
 typedef MiniJeu = ({String id, String nom, String texte, Color couleur});
 
@@ -72,8 +75,12 @@ class _EcranMiniJeuState extends State<EcranMiniJeu> {
 
   void _message(Map<String, dynamic> m) {
     switch (m['type']) {
+      case 'debut':
+        unawaited(Voix.instance.arreter()); // la partie commence : la règle se tait
       case 'fin':
-        widget.progres.noterJeu('cantine-${widget.jeu.id}', etoiles: (m['etoiles'] as num? ?? 1).toInt().clamp(0, 3), score: (m['score'] as num? ?? 0).toInt());
+        final etoiles = (m['etoiles'] as num? ?? 1).toInt().clamp(0, 3);
+        widget.progres.noterJeu('cantine-${widget.jeu.id}', etoiles: etoiles, score: (m['score'] as num? ?? 0).toInt());
+        if (widget.progres.lectureAuto) unawaited(Voix.instance.direSuite([etoiles == 0 ? 'reaction-presque' : 'bravo-$etoiles']));
       case 'quitter':
         Navigator.of(context).maybePop();
     }
@@ -81,7 +88,7 @@ class _EcranMiniJeuState extends State<EcranMiniJeu> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(widget.jeu.nom), backgroundColor: widget.jeu.couleur, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 21, color: Colors.white), actions: [EcouterClips(['mini-${widget.jeu.id}'], auto: widget.progres.lectureAuto, couleur: Couleurs.encre)]),
+        appBar: AppBar(title: Text(widget.jeu.nom), backgroundColor: widget.jeu.couleur, foregroundColor: Colors.white, titleTextStyle: titreCantine.copyWith(fontSize: 21, color: Colors.white), actions: [EcouterClips(['mini-${widget.jeu.id}', 'mini-${widget.jeu.id}-regle'], auto: widget.progres.lectureAuto, couleur: Couleurs.encre)]),
         body: SafeArea(
           top: false,
           child: SceneWeb(

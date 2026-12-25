@@ -169,7 +169,7 @@ class _Liste extends StatelessWidget {
                 ],
                 if (courses.placard.isNotEmpty) ...[
                   const SizedBox(height: 18),
-                  Text('Regarde dans le placard', style: t.titleLarge),
+                  Row(children: [Flexible(child: Text('Regarde dans le placard', style: t.titleLarge)), const EcouterClips(['courses-placard'], couleur: Couleurs.sapin)]),
                   const Text('Il en faut juste un peu. Touche ce que tu as déjà.', style: TextStyle(fontWeight: FontWeight.w700)),
                   const SizedBox(height: 8),
                   Wrap(spacing: 8, runSpacing: 8, children: [for (final x in courses.placard) _puce(x, false)]),
@@ -451,7 +451,7 @@ class _EcranFamilleCoursesState extends State<EcranFamilleCourses> {
   @override
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: Couleurs.creme,
-        appBar: AppBar(title: const Text('La liste en famille'), backgroundColor: Couleurs.creme),
+        appBar: AppBar(title: const Text('La liste en famille'), backgroundColor: Couleurs.creme, actions: const [EcouterClips(['courses-partage'], couleur: Couleurs.bleu)]),
         body: ValueListenableBuilder(
           valueListenable: ListeEnFamille.enCours,
           builder: (context, l, _) => LayoutBuilder(

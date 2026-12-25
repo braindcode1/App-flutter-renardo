@@ -112,7 +112,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
       });
 
   void _prendre(String id) {
-    if (widget.progres.lectureAuto && !(libre && panier.contains(id))) unawaited(Voix.instance.direSuite(['aliment-$id']));
+    if (widget.progres.lectureAuto && !(libre && panier.contains(id))) unawaited(Voix.instance.direSuite(libre && panier.length >= 8 ? const ['cuisine-plein'] : ['aliment-$id', if (!libre && !cherches.contains(id)) 'cuisine-cherche']));
     if (panier.contains(id)) {
       if (libre) setState(() => panier.remove(id));
       return;
@@ -323,7 +323,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
   // ---- Au marché ----
 
   Widget _marche() {
-    if (!libre) _direClip('cuisine-marche');
+    _direClip(libre ? 'cuisine-invente' : 'cuisine-marche');
     final r = recette;
     final l = libre ? [for (final a in widget.cantine.aliments) if (famille.rayons.contains(a.rayon)) a.id] : etal;
     return Column(children: [
@@ -575,7 +575,7 @@ class _EcranCuisinerState extends State<EcranCuisiner> {
   // ---- Bravo ----
 
   Widget _bravo() {
-    if (recette != null) _direClip('cuisine-carte');
+    _direClip(recette != null ? 'cuisine-carte' : 'cuisine-creation');
     final r = recette;
     final (proche, communs) = r == null ? widget.cantine.proche(panier.toSet()) : (r, 0);
     return Stack(children: [

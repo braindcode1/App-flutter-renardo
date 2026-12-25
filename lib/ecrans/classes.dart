@@ -8,6 +8,7 @@ import '../data/progres.dart';
 import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import '../widgets/defi_du_jour.dart';
+import '../widgets/ecouter.dart' show EcouterClips;
 import 'activite.dart';
 
 /// Ma classe : les cours de chaque classe, et le total des devoirs faits, compté en étoiles.
@@ -36,7 +37,7 @@ class Classes extends StatelessWidget {
     return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
       children: [
-        Text('Ma classe', style: t.headlineLarge),
+        Row(children: [Expanded(child: Text('Ma classe', style: t.headlineLarge)), const EcouterClips(['visite-classe', 'visite-defi'])]),
         const Text(
           'Le défi du jour, les cours de chaque classe et tes étoiles',
           style: TextStyle(fontWeight: FontWeight.w700, color: Couleurs.orange),
