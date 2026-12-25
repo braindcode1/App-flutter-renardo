@@ -1,6 +1,7 @@
 // jeux/devise-republique.js
 // Jeu — Liberté, Égalité, Fraternité (EMC, après la leçon 242). D'abord reconstituer la devise sur le fronton de la
 // mairie (dessiné en code), puis associer chaque mot à une situation simple de la vie de classe.
+import { reprisePlanches } from '../reprise-planches.js';
 import { scenePlanches, partiePlanches, ecrire, vitrine } from '../planches.js';
 
 const MOTS = ['Liberté', 'Égalité', 'Fraternité'];
@@ -30,6 +31,13 @@ export default {
   id: 'devise-republique',
   async creer(api) {
     const decor = scenePlanches(api);
+    const { THREE:T, scene:S }=decor;
+    const pierre=new T.MeshLambertMaterial({color:'#e4d6bb'}),or=new T.MeshLambertMaterial({color:'#b69761'});
+    for(const x of [-2.4,2.4]){
+      const col=new T.Mesh(new T.CylinderGeometry(.13,.19,4.6,12),pierre);col.position.set(x,2.3,-.4);S.add(col);
+      for(const y of [.23,4.55]){const m=new T.Mesh(new T.BoxGeometry(.52,.19,.52),or);m.position.set(x,y,-.4);S.add(m);}
+    }
+    const corniche=new T.Mesh(new T.BoxGeometry(5.5,.18,.55),pierre);corniche.position.set(0,6.12,-.4);S.add(corniche);
     const v = vitrine(api);
     await v.montrer('objet', 'cartable', { taille: 0.65 });
     const vus = [null, null, null];
@@ -56,6 +64,7 @@ export default {
         async apres(ok) { v.ami?.reagir(ok); },
       });
     }
+    reprisePlanches(api, 'devise-republique', manches, { decor:'fronton-mairie', consigne:(m,i)=>i<3?"Replace le mot de la devise.":"Réessaie : quelle valeur de la devise reconnais-tu ?" });
     partiePlanches(api, {
       id: 'devise-republique', decor, manches,
       consigne: 'Question',

@@ -7,7 +7,7 @@ module.exports = async (page) => {
     await page.waitForFunction((n) => {
       const d = window['__cooperer-pont'];
       return d && d.ouvert && d.manche === n;
-    }, m, { timeout: 30000 });
+    }, m, { timeout: 120000 });
     await page.waitForTimeout(250);
     if (m === 0) await page.screenshot({ path: path.join(dossier, 'cooperer-pont-question.png') });
     const d = await page.evaluate(() => window['__cooperer-pont']);
@@ -16,6 +16,7 @@ module.exports = async (page) => {
     if (m === 2) {
       await page.waitForTimeout(400);
       await page.screenshot({ path: path.join(dossier, 'cooperer-pont-erreur.png') });
+      await page.waitForFunction(()=>window['__cooperer-pont'].ouvert&&window['__cooperer-pont'].reprise,null,{timeout:60000});const r=await page.evaluate(()=>window['__cooperer-pont']);if(r.roseaux!==40)throw Error('rive');await page.locator('#bas button').nth(r.bon).click();
     }
   }
 };

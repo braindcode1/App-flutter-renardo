@@ -2,6 +2,7 @@
 // Jeu — Le drapeau (EMC, après la leçon 243). L'enfant peint le drapeau français bande par bande (bleu près du mât,
 // blanc, rouge), puis répond à des questions sur les symboles : Marianne, le 14 Juillet, La Marseillaise.
 // Le mât et le drapeau 3D sont dessinés en code ; le drapeau se peint au fil des réponses.
+import { reprisePlanches } from '../reprise-planches.js';
 import { scenePlanches, partiePlanches, ecrire, PLACE } from '../planches.js';
 
 const BANDES = [
@@ -35,12 +36,14 @@ export default {
   async creer(api) {
     const { THREE, scene } = api;
     const decor = scenePlanches(api);
+    const socle=new THREE.Mesh(new THREE.CylinderGeometry(.20,.29,.10,18),new THREE.MeshLambertMaterial({color:'#b8b2a1'}));socle.position.set(PLACE[0]-.45,PLACE[1]+.05,PLACE[2]);scene.add(socle);
+    const pommeau=new THREE.Mesh(new THREE.SphereGeometry(.055,12,8),new THREE.MeshLambertMaterial({color:'#e3b65b'}));pommeau.position.set(PLACE[0]-.45,PLACE[1]+1.36,PLACE[2]);scene.add(pommeau);
     // le mât et le drapeau 3D, à droite de Renardeau
     const mat = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 1.35, 10), new THREE.MeshLambertMaterial({ color: '#D0D4DA' }));
     mat.position.set(PLACE[0] - 0.45, PLACE[1] + 0.675, PLACE[2]);
     scene.add(mat);
     const bandes3d = BANDES.map((b, i) => {
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.5), new THREE.MeshLambertMaterial({ color: '#B8BEC8', side: THREE.DoubleSide }));
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.5, 10, 2), new THREE.MeshLambertMaterial({ color: '#B8BEC8', side: THREE.DoubleSide }));
       m.position.set(PLACE[0] - 0.28 + i * 0.3, PLACE[1] + 1.08, PLACE[2]);
       scene.add(m);
       return m;
@@ -71,6 +74,7 @@ export default {
     for (const m of api.melanger(QUESTIONS)) {
       manches.push({ question: m.q, choix: m.choix, bon: 0, explication: m.ex, dessin(g, l, h) { peindre(g, l, h, 3); } });
     }
+    reprisePlanches(api, 'drapeau-tricolore', manches, { decor:'pied-drapeau', consigne:(m,i)=>i<3?"Choisis la couleur à peindre sur la bande.":"Réessaie : quel est le symbole de la République ?" });
     partiePlanches(api, {
       id: 'drapeau-tricolore', decor, manches,
       consigne: 'Question',
@@ -84,7 +88,7 @@ export default {
     let temps = 0;
     return (dt) => {
       temps += dt;
-      bandes3d.forEach((b, i) => { b.rotation.y = Math.sin(temps * 3 + i * 0.8) * 0.15; });
+      bandes3d.forEach((b,i)=>{const p=b.geometry.attributes.position;for(let k=0;k<p.count;k++){const x=p.getX(k)+.3*i+.15;p.setZ(k,.10*(x/.9)*Math.sin(temps*3-x*5));}p.needsUpdate=true;b.geometry.computeVertexNormals();});
     };
   },
 };
