@@ -885,7 +885,7 @@
  "s06e16": {
   "titre": "Le pont de cordes",
   "decor": [
-   "La montagne",
+   "Montagne",
    "decor-montagne.jpg"
   ],
   "resume": "En montagne, le pont de cordes s'est décroché. Il faut huit mains en même temps pour le tendre. Chacun essaie tout seul, et le pont boude.",
@@ -897,6 +897,23 @@
    "On pose tout, et on se parle.",
    "Un, deux, trois, tirez !",
    "On traverse ensemble."
+  ]
+ },
+ "s06e17": {
+  "titre": "Le débat des mouettes",
+  "decor": [
+   "La mer",
+   "decor-mer.jpg"
+  ],
+  "resume": "Il faut reconstruire le port. À gauche ou à droite ? Ginette et Raymond parlent en même temps depuis 1998, et personne n'a rien compris.",
+  "fin": "Avec un coquillage, chacun parle à son tour. Les deux mouettes découvrent qu'elles étaient d'accord depuis le début.",
+  "scenes": [
+   "Deux mouettes parlent en même temps.",
+   "À gauche, ou à droite ?",
+   "Celui qui a le coquillage parle.",
+   "Chacun son tour, et une surprise.",
+   "On a le droit de changer d'avis.",
+   "Un nouveau sujet pour les mouettes."
   ]
  }
 }
