@@ -33,6 +33,7 @@ export const COMEDIENS = {
   'Zéphirine': { surnom: 'Ni chauve, ni souris, mais vexée', id: 'zeph', fait: p => carte('quiceca', .95, p), geste: 'Fier', decor: ['foret-automne', .6] },
   Dormette: { surnom: 'La marmotte qui dort debout', id: 'dormette', fait: p => prof('marmotte', p), geste: 'Bailler', decor: ['terrier', .6] },
   'Tire-Bouchon': { surnom: 'Le ver de terre, ingénieur en trous', id: 'ver', fait: p => objet('ver24', p, { h: 1.05, borne: 30 }), decor: ['potager', .6] },
+  Boum: { surnom: 'Cent mille coups par jour, sans dimanche', id: 'boum', fait: p => objet('tambour27', p, { h: 1, borne: 30, humeur: 'joue' }), decor: ['montagne', .6] },
   Quatorze: { surnom: 'Le cloporte qui rêvait de la mer', id: 'clo', fait: p => objet('cloporte24', p, { h: .62, borne: 30, ry: 22 }), decor: ['potager', .6], saute: .12 },
   Piquante: { surnom: 'Elle se cache depuis mardi', id: 'piq', fait: p => bete('herisson', .8, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['foret-automne', .6] },
   'Madame Rainette': { surnom: 'La concierge de la mare', id: 'rai', fait: p => objet('rainette26', p, { h: .95, borne: 30 }), decor: ['riviere', .6], saute: .16 },
