@@ -102,11 +102,18 @@ export function planifierGrand(villages) {
   const caseEntree = new Map(); for (const e of entrees) for (let t = 0; t <= 1; t += 0.12) { const c = num(Math.floor(mix(e[0][0], e[1][0], t) / CASE), Math.floor(mix(e[0][1], e[1][1], t) / CASE)); for (const d of [-1000, -1, 0, 1, 1000]) { const l = caseEntree.get(c + d) || caseEntree.set(c + d, new Set()).get(c + d); l.add(e); } }
   const terre = (x, z) => { let d = 99; for (const [a, b] of caseEntree.get(num(Math.floor(x / CASE), Math.floor(z / CASE))) || []) { const dx = b[0] - a[0], dz = b[1] - a[1], t = borne(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)); d = Math.min(d, Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t)); } return d; };
 
+  // ---- le bord des routes : un petit ensemble (tente, mare, potager, cristaux…) de temps en temps, d'un côté puis de l'autre
+  const bords = [], pasDeCircuit = routes.filter((r) => !r.circuit);
+  pasDeCircuit.forEach((r, k) => { for (let s = 30, n = k; s < r.L - 20; s += 44, n++) for (const c of n % 2 ? [1, -1] : [-1, 1]) {
+    const q = r.sur(s, c * 9.6), e = r.sur(s, 0), d = Math.hypot(q.x, q.z), loinDesPlats = plats.every((p) => Math.hypot(p.x - q.x, p.z - q.z) > p.r + (p.r > 5 ? 5 : 26)); if (d < 60 || d > RAYON - 60 || !loinDesPlats || proche(q.x, q.z).d < 8.4 || terre(q.x, q.z) < 9 || hauteur(q.x, q.z) < 1.6 || circuits.some((x) => Math.abs(x.lire(q.x, q.z).ecart) < 14)) continue;
+    bords.push({ x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z), pays: d < 190 ? 'terre' : pays(q.x, q.z), sorte: n % 3 }); aplanir(q.x, q.z, 3.6); break;
+  } });
+
   // ---- ce qu'on trouve sur la route
   const pieces = [], turbos = [], boites = [], r = graine(77);
   for (const k of routes) { const c = k.circuit; for (let s = 40, n = 0; s < k.L - 30; s += c ? 62 : 128, n++) { const cote = [0, -1.8, 1.8][n % 3]; if (n % 4 === 2) boites.push(...(c ? [-2.2, 0, 2.2] : [0]).map((e) => k.sur(s, e))); else if (n % (c ? 5 : 9) === 4) turbos.push(k.sur(s, cote)); else for (let i = 0; i < 5; i++) { const q = k.sur(s + i * 3.2, cote + (r() - 0.5) * 0.2); pieces.push([q.x, q.z]); } } }
   const plan = {
-    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, ilots: [], entrees,
+    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, ilots: [], entrees,
     routes, circuits, clairieres, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
     /** Comme dans les autres mondes : moins de 2,6 veut dire « sur la route ». */
     auChemin: (x, z) => Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),
