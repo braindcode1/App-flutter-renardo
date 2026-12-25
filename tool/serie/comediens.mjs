@@ -38,6 +38,9 @@ export const COMEDIENS = {
   Vinaigre: { surnom: 'Il pique, mais il t\'aime bien', id: 'vinaigre', fait: p => objet('frere_s05e06', p, { c: 'vinaigre', h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .12 },
   Sucre: { surnom: 'Fondu, mais pas perdu', id: 'sucre', fait: p => objet('sucre_s05e07', p, { h: .85, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .14 },
   'Cuillère': { surnom: 'Elle n\'a rien vu', id: 'cuillere', fait: p => objet('cuillere_s05e07', p, { h: 1.05, humeur: 'nerveuse', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .06 },
+  'Rivière': { surnom: 'Claire, une fois qu\'on l\'écoute', id: 'riviere', fait: p => objet('riviere_s05e08', p, { h: 1, claire: true, humeur: 'joie', borne: 50, tetu: false }), decor: ['riviere', .56], saute: .08 },
+  Gaston: { surnom: 'Très poli, même avec les cailloux', id: 'gaston', fait: p => objet('poisson_s05e08', p, { h: .9, c: '#5b9bd8', c2: '#3a6fb0', moustache: true, lunettes: true, borne: 50, tetu: false }), decor: ['riviere', .56], saute: .1 },
+  Berthe: { surnom: 'Elle a tout vu, enfin presque', id: 'berthe', fait: p => objet('poisson_s05e08', p, { h: .88, noeud: true, borne: 50, tetu: false }), decor: ['riviere', .56], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
