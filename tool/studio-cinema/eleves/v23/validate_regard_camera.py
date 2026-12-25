@@ -15,7 +15,7 @@ for c,d in zip(idle['channels'],new['channels']):
   changed.append((name,t['path']));x=A.arr(before['output']);y=B.arr(after['output']);assert x.shape==y.shape
   if name=='mixamorig:Head':assert t['path']=='rotation' and np.allclose(np.linalg.norm(y,axis=1),1,atol=2e-6)
   elif name=='Tete':x=x.reshape(-1,6);y=y.reshape(-1,6);assert np.array_equal(x[:,:2],y[:,:2]) and np.all((y[:,2:]>=0)&(y[:,2:]<=1))
-  elif name=='Paupieres':x=x.reshape(-1,3);y=y.reshape(-1,3);assert np.array_equal(x[:,1:],y[:,1:]) and np.array_equal(x[x[:,0]>=.999,0],y[x[:,0]>=.999,0])
+  elif name=='Paupieres':x=x.reshape(-1,3);y=y.reshape(-1,3);assert np.array_equal(x[:,1:],y[:,1:]);closed=np.max(x,axis=1)>=.999;assert np.array_equal(x[closed,0],y[closed,0])
   else:raise AssertionError((name,t['path']))
 assert set(changed)=={('mixamorig:Head','rotation'),('Tete','weights'),('Paupieres','weights')}
 print(Path(sys.argv[2]).name,'150 original animation JSON exact; BIN prefix exact; geometry/rig/materials exact; new clip changes only Head/eyes/lids; original full blink and brow + mouth/body tracks retained',flush=True)

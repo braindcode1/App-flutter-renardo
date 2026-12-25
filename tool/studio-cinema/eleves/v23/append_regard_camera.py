@@ -16,7 +16,7 @@ def rot_between(a,b):
  a=norm(a);b=norm(b);cross=np.cross(a,b);s=np.linalg.norm(cross);c=np.clip(a@b,-1,1)
  if s<1e-9:return Rotation.identity() if c>0 else Rotation.from_rotvec(norm(np.cross(a,[1,0,0] if abs(a[0])<.9 else [0,1,0]))*np.pi)
  return Rotation.from_rotvec(cross/s*math.atan2(s,c))
-def compute(inp,out,yaw=9.,kenji=False):
+def compute(inp,out,yaw=9.,kenji=False,lid_rest=None):
  a=GLB(inp);g=a.g;assert len(g['animations'])==150,'Require an original 150-clip studio model';old=next(v for v in g['animations'] if v['name']=='Idle_11');new=copy.deepcopy(old);new['name']='Regard_Camera';new['extras']={'purpose':'Opt-in studio reference, keep original clips','sourceClip':'Idle_11','cameraYawDegrees':yaw,'cameraHeight':'eye-level','bodyTracks':'original','headPitch':'horizontal with 0.4 degree natural breathing'}
  parents={j:i for i,n in enumerate(g['nodes']) for j in n.get('children',[])};head=next(i for i,n in enumerate(g['nodes']) if n.get('name')=='mixamorig:Head');chain=[];j=head
  while j is not None:chain.append(j);j=parents.get(j)
@@ -48,7 +48,7 @@ def compute(inp,out,yaw=9.,kenji=False):
  for i,t in enumerate(tt):
   current,_=world(t,interp(np.clip(t,headt[0],headt[-1])));d=current*rest.inv();R,F,U=d.apply([1,0,0]),d.apply([0,0,1]),d.apply([0,1,0]);h=math.degrees(math.atan2(cam@R,cam@F));v=math.degrees(math.atan2(cam@U,math.hypot(cam@R,cam@F)));angles.append((h,v));ww[i,2:]=[np.clip(h/10.5,0,1),np.clip(-h/10.5,0,1),np.clip(v/5.5,0,1),np.clip(-v/5.5,0,1)]
  replace(tete,'weights',ww.reshape(-1,1).astype('f4'))
- lid=next(i for i,n in enumerate(g['nodes']) if n.get('name')=='Paupieres');lt,lw,_=tracks[(lid,'weights')];lw=lw.reshape(-1,3).copy();offset=-.032 if kenji else .018;lw[:,0]=lw[:,0]+offset*(1-np.clip(lw[:,0],0,1))**2;replace(lid,'weights',lw.reshape(-1,1).astype('f4'))
+ lid=next(i for i,n in enumerate(g['nodes']) if n.get('name')=='Paupieres');lt,lw,_=tracks[(lid,'weights')];lw=lw.reshape(-1,3).copy();offset=(-.085 if kenji else .018) if lid_rest is None else float(lid_rest);assert -.18<=offset<=.08;new['extras']['lidRestAdjustment']=offset;closure=np.max(np.clip(lw,0,1),axis=1);lw[:,0]=lw[:,0]+offset*(1-closure)**2;replace(lid,'weights',lw.reshape(-1,1).astype('f4'))
  g['animations'].append(new);a.save(out);print(Path(out).name,'original 150 retained, extra clip',new['name'],'duration',duration,'gaze_h/v extrema',np.round(np.asarray(angles).min(axis=0),3).tolist(),np.round(np.asarray(angles).max(axis=0),3).tolist(),flush=True)
 if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('input');p.add_argument('output');p.add_argument('--camera-yaw',type=float,default=9.);p.add_argument('--kenji-alert',action='store_true');args=p.parse_args();compute(args.input,args.output,args.camera_yaw,args.kenji_alert)
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('input');p.add_argument('output');p.add_argument('--camera-yaw',type=float,default=9.);p.add_argument('--kenji-alert',action='store_true');p.add_argument('--lid-rest',type=float,help='Optional portrait-only lid rest adjustment (-.18 to .08).');args=p.parse_args();compute(args.input,args.output,args.camera_yaw,args.kenji_alert,args.lid_rest)
