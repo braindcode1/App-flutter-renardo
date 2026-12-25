@@ -65,7 +65,8 @@ try {
   console.log('durée', D.toFixed(1), S.scenes.map(p => p.t0.toFixed(1)).join(' ')); if (process.env.VOIR) for (const p of S.scenes) console.log(p.t0.toFixed(1), p.voix.map(v => v.texte.slice(0, 14) + '@' + (p.t0 + v.t).toFixed(1)).join(' | '))
   if (process.env.CONTROLE) { const p = await ouvrir(); console.log(await p.evaluate(([d, f]) => window.controle(d, f), [D, F])) }   // les têtes, sur tout le film
   else if (temps) {
-    const p = await ouvrir(), fs = []; const a = Date.now(); for (const [i, t] of temps.split(',').entries()) { const [, s, u] = t.match(/^s(\d+):(.*)/) || [], f = join(dos, i + '.jpg'); writeFileSync(f, await image(p, s ? S.scenes[s - 1].t0 + +u : +t)); fs.push(f) }
+    const p = await ouvrir(), fs = []; if (process.env.NU) await p.addStyleTag({ content: '#st,#mots,#pan,#titre{display:none!important}' });   // NU=1 : l'image seule, sans texte (affiches)
+    const a = Date.now(); for (const [i, t] of temps.split(',').entries()) { const [, s, u] = t.match(/^s(\d+):(.*)/) || [], f = join(dos, i + '.jpg'); writeFileSync(f, await image(p, s ? S.scenes[s - 1].t0 + +u : +t)); fs.push(f) }
     console.log(((Date.now() - a) / fs.length).toFixed(0), 'ms par image'); execFileSync('montage', [...fs, '-resize', (process.env.L || 360) + 'x', '-tile', process.env.K || '5x', '-geometry', '+4+4', so])
   } else {
     const total = Math.round(D * F), M = N * 6, bouts = Array(M); let suivant = 0
