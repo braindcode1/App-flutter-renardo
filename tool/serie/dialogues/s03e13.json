@@ -1,0 +1,53 @@
+{
+ "titre": "Le pont de cuivre",
+ "lecon": 285,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… trois ponts, une étincelle, un seul bon chemin.",
+  "n1": "Dans la grotte, il y a un trésor. Devant le trésor, il y a un trou. Et devant le trou, une étincelle qui hésite.",
+  "n2": "Le pont de bois ? Elle s'arrête. Le pont de plastique ? Elle s'arrête aussi. Elle est polie, mais bloquée.",
+  "n3": {
+   "texte": "Les métaux laissent passer l'électricité : ce sont des conducteurs.",
+   "voix": "cours-285",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Le plastique, le bois et le verre ne la laissent pas passer : ce sont des isolants.",
+   "voix": "cours-285",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "L'étincelle a pris le cuivre. Lina a pris le bois. Chacun son chemin.",
+  "n6": "Dans le coffre, il n'y avait pas d'or. Il y avait une lampe. Elle attendait une étincelle."
+ },
+ "Étincelle": {
+  "e1": "Je dois passer ! De l'autre côté, quelqu'un m'attend. J'en suis presque sûre.",
+  "e2": "Du bois ? Non, merci. Je n'entre pas.",
+  "e3": "Oh ! Du cuivre ! Ça glisse tout seul !",
+  "e4": "C'était donc moi, qu'elle attendait."
+ },
+ "Lina": {
+  "l1": "Le métal la laisse passer, le plastique l'arrête. Voilà pourquoi les fils ont un manteau !",
+  "l2": "Moi, je prends le bois. On ne marche jamais là où passe le courant.",
+  "l3": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  }
+ },
+ "Noé": {
+  "o1": "Un trésor ! Du chocolat ?",
+  "o2": {
+   "texte": "Je tiens en équilibre.",
+   "voix": "avatar-garcon-equilibre"
+  },
+  "o3": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  }
+ },
+ "Solène": {
+  "s1": "Le trésor, c'était d'arriver."
+ }
+}

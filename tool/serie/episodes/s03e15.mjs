@@ -1,0 +1,30 @@
+// Saison 3, épisode 15 : Le mode d'emploi du géant (leçon 281 : utiliser un objet sans danger).
+import { decor, eleve, carte, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const maison = { decor: decor('forge', .57) }, joie = { humeur: 'joie' }, H = 2.3
+const O = (n, place, o = {}) => objet(n + '_s03e15', place, o), geant = (p, o = {}) => carte('brown', H, p, o), cape = () => ({ cape: O('rideau', [0, 0], { sur: 'geant', haut: .6, cape: 1, large: 1.5, haut2: 1.35 }) })
+export default {
+  titre: 'Le mode d\'emploi du géant', voix: REPLIQUES + '/s03e15', musique: musique('conte'), volume: .34,
+  qui: { Narrateur: '-', 'Géant': 'geant', Lina: 'lina', 'Noé': 'noe', 'Solène': 'solene' },
+  scenes: [
+    { ...maison, fondu: .6, debut: .8, persos: { fen: O('fenetre', [.95, -1.1]), rid: O('rideau', [.95, -.85], { haut2: 2.5, large: 1.5 }), geant: geant([-.5, -.1]), aig: O('aiguille', [.55, .55]), bou: O('bouton', [-1.3, .6]), not: O('notice', [1.25, .55]) }, // 1. Trois lignes
+      script: [
+        { titre: 'Le mode d\'emploi du géant', petit: 'L\'école de Riko · Saison 3 · Épisode 15', d: 4 }, { plan: ['geant', 'rid'], type: 'taille', avance: .1 }, { attend: 3.3 }, { regarde: 'geant', vers: 'bou' }, { plan: ['bou', 'aig', 'not'], type: 'moyen', retard: 1.6 }, { mot: '1 mètre', sur: 'aig', d: 1.8, fond: '#cfefff', retard: 1.8 }, { mot: '3 lignes', sur: 'not', d: 1.8, fond: '#ffe07a', retard: 3.6 }, { dit: 'n1', a: false, pause: .3 }, { regarde: 'geant', vers: 0 }, { plan: ['geant'], type: 'taille' }, { dit: 'g1', a: false, geste: 'Fier', pause: .4 },
+      ] },
+    { ...maison, persos: { fen: O('fenetre', [1.0, -1.1]), geant: geant([-.1, 0]), ...cape(), lina: eleve('lina', [-3, .5]), noe: eleve('noe', [-3.6, .4]) }, // 2. Cousu
+      script: [
+        { geste: 'geant', nom: 'Reflechit' }, { son: son('ciseaux'), v: .5 }, { son: son('papier'), v: .6, retard: .8 }, { plan: ['geant'], type: 'large', tourne: 20 }, { dit: 'n2', a: false, pause: .2 }, { va: 'geant', a: [.35, .1], d: 1.4 }, { va: 'geant', a: [-.1, .1], d: 1.4 }, { tremble: .015, d: 2.6 }, { attend: 2.8 }, { regarde: 'geant', vers: 0 }, { plan: ['geant'], type: 'taille' }, { dit: 'g2', a: false, geste: 'Triste', pause: .3 }, { va: 'lina', a: [-1.0, .5], d: 1.8 }, { va: 'noe', a: [-1.6, .4], d: 1.8 }, { plan: ['noe', 'lina', 'geant'], type: 'taille', suit: true }, { attend: 1.8 }, { regarde: 'noe', vers: 5 }, { humeur: 'noe', est: 'joie' }, { plan: ['noe', 'lina'], type: 'taille' }, { dit: 'o1', a: 'geant', geste: 'S_Parle3', pause: .4 },
+      ] },
+    { ...maison, persos: { geant: geant([.95, -.2]), ...cape(), lina: eleve('lina', [-.65, .4]), noe: eleve('noe', [-1.3, .25]) }, // 3. Demander à un adulte
+      script: [
+        { regarde: 'lina', vers: 5 }, { plan: ['lina', 'noe'], type: 'taille' }, { panneau: ['Ça coupe', 'Ça brûle', 'Électricité'] }, { coche: 0, ok: false, retard: .9 }, { coche: 1, ok: false, retard: 1.6 }, { coche: 2, ok: false, retard: 2.6 }, { dit: 'n3', a: false, pause: .3 }, { finPanneau: true }, { plan: ['noe', 'lina', 'geant'], type: 'taille' }, { dit: 'n4', a: false, pause: .2 }, { regarde: 'geant', vers: 'lina' }, { plan: ['geant'], type: 'taille' }, { dit: 'g3', a: false, geste: 'Surprise', pause: .3 }, { plan: ['lina', 'geant'], type: 'taille' }, { dit: 'l2', a: 'geant', geste: 'MontrerEnHaut', pause: .3 }, { regarde: 'lina', vers: 5 }, { plan: ['lina'], type: 'taille' }, { dit: 'l1', a: false, geste: 'Compter', pause: .4 },
+      ] },
+    { ...maison, persos: { geant: geant([.55, -.15]), ...cape(), lina: eleve('lina', [-3, .55]), cis: objet('ciseaux_s03e01', [0, 0], { h: .4, sur: 'lina', main: 'D', prise: -.07, penche: 3.14 }), noe: eleve('noe', [-1.45, -.25]) }, // 4. Point par point
+      script: [
+        { va: 'lina', a: [-.6, .5], d: 3 }, { plan: ['noe', 'lina', 'geant'], type: 'taille', suit: true }, { mot: 'Pointes en bas', sur: 'lina', d: 1.8, fond: '#cdeccf', retard: 1.8 }, { dit: 'n5', a: false, pause: .5 }, { regarde: 'lina', vers: 'geant' }, { regarde: 'geant', vers: 'lina' }, { geste: 'lina', nom: 'S_Tend' }, ...Array.from({ length: 8 }, (_, i) => ({ son: son('ciseaux'), v: .35, retard: .2 + i * .7 })), { plan: ['lina', 'geant'], type: 'taille' }, { taille: 'cape', a: 0, d: .5, retard: 4.9 }, { fx: 'poussiere', sur: 'geant', R: 1, h: 1.6, n: 26, d: 3, retard: 4.6 }, { dit: 'n6', a: false, pause: .3 }, { humeur: 'geant', est: 'joie' }, { regarde: 'geant', vers: 0 }, { plan: ['geant'], type: 'taille' }, { geste: 'geant', nom: 'Danse_Twist' }, { attend: 1.8 }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { humeur: 'noe', est: 'joie' }, { dit: 'o2', a: false, geste: 'Rire', pause: .3 },
+      ] },
+    { ...maison, ton: 'soir', persos: { fen: O('fenetre', [1.55, -1.2]), rid: O('rideau', [1.55, -.95], { haut2: 2.5, large: 1.4 }), geant: geant([-.35, -.2]), not: O('notice', [.95, .5]), de: O('de', [.4, .35], { h: .42 }), aig: { ...O('aiguille', [-1.6, .3]), taille: 0 }, bte: objet('boite_s03e01', [-1.75, .45]), lina: eleve('lina', [1.75, .4], joie), noe: eleve('noe', [2.35, .2], joie) }, // 5. La première ligne
+      script: [
+        { regarde: 'geant', vers: 'not' }, { plan: ['geant', 'not', 'lina'], type: 'taille' }, { geste: 'geant', nom: 'Reflechit' }, { attend: .8 }, { plan: ['not'], type: 'large', avance: .1 }, { dit: 'n7', a: false, pause: .6 }, { regarde: 'geant', vers: 0 }, { plan: ['geant', 'de'], type: 'large' }, { mot: 'Un dé', sur: 'de', d: 2, fond: '#ffe07a', retard: .8 }, { dit: 'g4', a: false, geste: 'Rire', pause: .4 }, { humeur: 'geant', est: 'joie' }, { fx: 'lucioles' }, { plan: ['geant', 'lina', 'noe'], type: 'taille', avance: -.08 }, { dit: 's1', a: false, echo: true, pause: .5 }, { regarde: 'lina', vers: 0 }, { regarde: 'noe', vers: 0 }, { geste: 'lina', nom: 'Coeur' }, { geste: 'noe', nom: 'Hourra' }, { geste: 'geant', nom: 'Coucou' }, { titre: 'À dimanche !', petit: 'Épisode 16 : la recette qui perdait ses étapes', d: 3 }, { attend: 2.8 },
+      ] },
+  ],
+}

@@ -47,6 +47,10 @@ export const COMEDIENS = {
   Ascenseur: { surnom: 'Complet, surtout quand il a peur', id: 'ascenseur', fait: p => objet('ascenseur_s03e08', p, { h: 1.2, borne: 25, tetu: false }), decor: ['ville', .6], saute: .06 },
   Plus: { surnom: 'Le plus fier de la pile', id: 'plus', fait: p => objet('borne_s03e10', p, { signe: '+', h: .75, joint: -1, joie: 0, borne: 40, tetu: false }), decor: ['foret-nuit', .63], ton: 'nuit', saute: .16 },
   Moins: { surnom: 'Elle parle moins, mais elle pense plus', id: 'moins', fait: p => objet('borne_s03e10', p, { signe: '-', h: .75, joint: -1, joie: 0, borne: 40, tetu: false }), decor: ['foret-nuit', .63], ton: 'nuit', saute: .16 },
+  'Étincelle': { surnom: 'Elle ne part jamais sans revenir', id: 'etincelle', fait: p => objet('etincelle_s03e11', p, { h: 1.1, joie: 0, borne: 45, tetu: false }), decor: ['foret-nuit', .63], ton: 'nuit', saute: .16 },
+  Lampe: { surnom: 'Allumée depuis mardi', id: 'lampe', fait: p => objet('lampe_s03e12', p, { h: 1.1, borne: 40, tetu: false, joie: 0 }), decor: ['terrier', .57], saute: .06 },
+  'Grogne-Braise': { surnom: 'Il n\'a pas peur du noir. Enfin, un peu.', id: 'grogne-braise', fait: p => objet('braise_s03e12', p, { h: 1.15, fache: 1, borne: 45, tetu: false }), decor: ['terrier', .57], saute: .1 },
+  'Géant': { surnom: 'Il lit toujours la notice, maintenant', id: 'geant', fait: p => carte('brown', 1.35, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['forge', .57] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
