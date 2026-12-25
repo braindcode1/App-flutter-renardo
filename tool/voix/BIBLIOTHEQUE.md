@@ -2,7 +2,7 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4029 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+4030 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
@@ -16,7 +16,7 @@
 - `it-…` : 42 mots étrangers
 - `ja-…` : 1 mots étrangers
 - `jeu-…` : 202 règles des jeux
-- `kit-…` : 201 jeux en papier
+- `kit-…` : 202 jeux en papier
 - `pt-…` : 42 mots étrangers
 - `quiz-…` : 537 quiz
 - `sw-…` : 1 mots étrangers

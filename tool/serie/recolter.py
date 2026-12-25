@@ -11,10 +11,11 @@ def lire(x):
         try: d = json.loads(x)
         except ValueError: return
         for m in d.get('media', []): vus[m['voice']['voice_id'], net(m['prompt'])] = m
-for l in open(sys.argv[1]): 
+for l in (l for f in sys.argv[1].split(',') for l in open(f)): 
     if 'master_url' in l: lire(json.loads(l))
 for ep in sys.argv[3:]:
     D = json.load(open(f'{I}/dialogues/{ep}.json')); r = []
     for nom, L in D.items():
-        if isinstance(L, dict): m = vus.get((V[nom][1], net(''.join(L.values())))); r += [m] if m else print('MANQUE', ep, nom) or []
+        T = [x for x in L.values() if isinstance(x, str)] if isinstance(L, dict) else []   # les voix déjà payées ({ voix } ou { de }) ne passent pas par ElevenLabs
+        if T: m = vus.get((V[nom][1], net(''.join(T)))); r += [m] if m else print('MANQUE', ep, nom) or []
     os.makedirs(sys.argv[2], exist_ok=True); json.dump({'media': r}, open(f'{sys.argv[2]}/{ep}.json', 'w')); print(ep, len(r))
