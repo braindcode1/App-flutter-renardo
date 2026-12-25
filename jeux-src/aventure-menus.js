@@ -187,11 +187,56 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- les amis reliés par le même Wi-Fi (aventure-amis.js)
   /** Pas encore reliés : l'application ouvre la page des codes. Sinon : où sont les amis, les rejoindre, leur dire un mot. */
   function amis() {
-    if (!S.amis.relie()) { if (f.classList.contains('la')) fermer(); S.envoyer('amis'); return; }
-    if (!f.classList.contains('la') && S.occupe()) return; const l = S.amis.liste(); ouvrir('Mes amis', l.length ? 'Touche un ami pour le rejoindre' : 'Personne pour l\'instant : donne ton code !', 'niveaux');
-    for (const a of l) { const b = el('button'); b.append(el('b', '', a.nom), el('small', '', a.monde ? S.nomMonde(a.monde) : 'Il arrive…'), el('em', '', a.monde ? 'Rejoindre' : '')); b.onclick = async () => { if (!a.monde) return; fermer(); if (S.jeu.enCourse()) return; if (a.monde === 'harmonie' && S.donnees.cristaux.length < 5) { S.bandeau("Le jardin de l'Amour", 'Il faut les cinq cristaux'); return; } if (a.monde !== S.monde.id) await S.aller(a.monde); S.pres(a.n); }; corps.append(b); }
-    if (l.length) { corps.append(el('h2', '', 'Dire un mot')); const r = el('div', 'motsamis'); for (const m of S.amis.mots()) r.append(bouton(m.texte, () => { fermer(); S.amis.mot(m); }, '')); corps.append(r); }
-    corps.append(bouton('Le code, ou se quitter', () => { fermer(); S.envoyer('amis'); }, 'grand gris'));
+    if (!S.amis.relie()) {
+      if (f.classList.contains('la')) fermer();
+      S.envoyer('amis');
+      return;
+    }
+    if (!f.classList.contains('la') && S.occupe()) return;
+    const l = S.amis.liste();
+    ouvrir('Mes amis', l.length ? 'Touche un ami pour le rejoindre' : "Personne pour l'instant : donne ton code !", 'niveaux');
+    for (const a of l) {
+      const b = el('button');
+      b.append(el('b', '', a.nom), el('small', '', a.monde ? S.nomMonde(a.monde) : 'Il arrive…'), el('em', '', a.monde ? 'Rejoindre' : ''));
+      b.onclick = async () => {
+        if (!a.monde) return;
+        fermer();
+        if (S.jeu.enCourse()) return;
+        if (a.monde === 'harmonie' && S.donnees.cristaux.length < 5) {
+          S.bandeau("Le jardin de l'Amour", 'Il faut les cinq cristaux');
+          return;
+        }
+        if (a.monde !== S.monde.id) await S.aller(a.monde);
+        S.pres(a.n);
+      };
+      corps.append(b);
+    }
+    if (l.length) {
+      corps.append(el('h2', '', 'Dire un mot'));
+      const r = el('div', 'motsamis');
+      for (const m of S.amis.mots())
+        r.append(
+          bouton(
+            m.texte,
+            () => {
+              fermer();
+              S.amis.mot(m);
+            },
+            '',
+          ),
+        );
+      corps.append(r);
+    }
+    corps.append(
+      bouton(
+        'Le code, ou se quitter',
+        () => {
+          fermer();
+          S.envoyer('amis');
+        },
+        'grand gris',
+      ),
+    );
   }
 
   return { amis, jeux, menu, courses, boutique, atelier, cartesAventure, regles, arbre, quiz, fermer, PLACES };
