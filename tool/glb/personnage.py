@@ -19,6 +19,20 @@ def normales(p, t):
     n = np.zeros_like(p); f = np.cross(p[t[:, 1]]-p[t[:, 0]], p[t[:, 2]]-p[t[:, 0]])
     for i in range(3): np.add.at(n, t[:, i], f)
     return norme(n)
+def normales_export(p,n):
+    """Normalise sans epsilon les normales valides ; aux pôles dégénérés,
+    reprend la normale d'un voisin géométrique plutôt qu'écrire le vecteur nul."""
+    n=np.asarray(n,float).copy()
+    l=np.linalg.norm(n,axis=1); bon=np.isfinite(n).all(axis=1)&(l>.00001)
+    if np.any(~bon):
+        if np.any(bon):
+            from scipy.spatial import cKDTree
+            _,i=cKDTree(p[bon]).query(p[~bon]); n[~bon]=n[bon][i]
+        else:
+            n[:]=[0.,1.,0.]
+    return n/np.linalg.norm(n,axis=1,keepdims=True)
+
+
 def grille(nu, nv, ferme=False):
     t = []
     for i in range(nu-(0 if ferme else 1)):
@@ -45,16 +59,48 @@ def feuille(base, dir_, haut, L, W, courbe=.4, ondule=0, nu=12, nv=7, pointe=.55
     nerv = .80+.28*(1-np.exp(-(Vv.ravel()/.12)**2))-.10*(np.abs(np.sin((U.ravel()*2.6+np.abs(Vv.ravel())*.7)*np.pi*2)) < .13)
     e = .0018; return np.concatenate([p, p-n*e]), np.concatenate([n, -n]), np.concatenate([t, t[:, ::-1]+len(p)]), np.concatenate([nerv, nerv*.86])
 
-def oeil_image(c1, c2, T=256):
-    y, x = np.mgrid[0:T, 0:T]; x = (x+.5)/T*2-1; y = 1-(y+.5)/T*2; r = np.hypot(x, y); a = np.arctan2(y, x); I = np.ones((T, T, 3))*[.985, .985, 1.]
-    I *= (1-.10*pas(.35, 1, y)-.07*pas(.6, 1, r))[..., None]; R, Q = .63, .37
-    f = .86+.20*np.sin(a*34+np.sin(a*7)*2)*pas(.35, .5, r); g = pas(-.6, .55, -y)[..., None]; iris = (c1*(1-g)+c2*g)*f[..., None]*(.55+.6*pas(R, R*.74, r))[..., None]
-    k = pas(R+.012, R-.012, r)[..., None]; I = I*(1-k)+iris*k; k = pas(Q+.014, Q-.014, r)[..., None]; I = I*(1-k)+np.array([.02, .015, .02])*k
-    for (cx, cy, q) in ((-.20, .27, .155), (.22, -.24, .07)): k = pas(q+.02, q-.015, np.hypot(x-cx, y-cy))[..., None]; I = I*(1-k)+k
-    return (I.clip(0, 1)*255).astype(np.uint8)
+def oeil_image(c1, c2, T=512):
+    """Iris détaillé, sclère ivoire, cornée douce. Pas de grands reflets blancs peints."""
+    y, x = np.mgrid[0:T, 0:T]; x = (x+.5)/T*2-1; y = 1-(y+.5)/T*2
+    r = np.hypot(x, y); a = np.arctan2(y, x)
+    I = np.ones((T, T, 3))*[.967, .951, .925]
+    I *= (1-.055*pas(.25, 1, y)-.095*pas(.68, 1, r))[..., None]
+    R, Q = .68, .385
+    # Fibres radiales de plusieurs longueurs, collerette claire puis anneau limbique foncé.
+    phase = a+.044*np.sin(a*7+r*21)+.018*np.sin(r*45-a*13)
+    fibres = (.91+.11*np.sin(phase*41)+.078*np.sin(phase*73+r*22)+
+              .046*np.sin(phase*117-r*40))
+    g = pas(-.6, .55, -y)[..., None]; iris = (c1*(1-g)+c2*g)*fibres[..., None]
+    iris *= (.53+.48*pas(R, R*.81, r)+.15*np.exp(-((r-.47)/.065)**2))[..., None]
+    k = pas(R+.012,R-.012,r)[..., None]; I=I*(1-k)+iris*k
+    k = pas(Q+.011,Q-.011,r)[..., None]; I=I*(1-k)+np.array([.018,.013,.012])*k
+    # Un reflet principal ovale et un point secondaire discret, sans double disque agressif.
+    k=.88*pas(1.13,.77,np.hypot((x+.205)/.105,(y-.265)/.08))[...,None]; I=I*(1-k)+k
+    k=.46*pas(.048,.025,np.hypot(x-.215,y+.21))[...,None]; I=I*(1-k)+k
+    return (I.clip(0,1)*255).astype(np.uint8)
+
+
+def truffe_detaillee(centre, rayon, teinte, f):
+    """Truffe animale douce, profil légèrement triangulaire et relief narinaire subtil.
+    La pointe reste à sa place sur le museau : les moustaches et le rig sont inchangés.
+    """
+    p, n, t = sphere(centre, [rayon, rayon*.77, rayon*.64], 30, 20)
+    q = (p-centre)/np.array([rayon, rayon*.77, rayon*.64])
+    xx, yy, zz = q.T
+    ampleur = .84+.16*pas(-.85,.70,yy)
+    devant = pas(-.05,.72,zz)
+    creux = np.exp(-((np.abs(xx)-.55)/.18)**2-((yy+.22)/.23)**2)*devant
+    p[:, 0] = centre[0]+(p[:, 0]-centre[0])*ampleur
+    p[:, 2] += rayon*(.09*np.exp(-(xx/.64)**2-((yy-.16)/.68)**2)*devant-.075*creux)
+    n = normales(p,t)
+    # Les pôles d'une sphère paramétrique ont des triangles nuls : garder une normale unitaire.
+    l = np.linalg.norm(n,axis=1); n[l<.5] = norme(q[l<.5])
+    grain = .015*np.sin(xx*91+yy*73)*np.sin(yy*45-zz*35)
+    c = lin(hexa(teinte))*np.clip(1-.17*creux+grain+.04*pas(-.1,.8,yy),.7,1.08)[:,None]
+    return p,n,t,c.clip(0,1)
 
 def fabriquer(f, noms_os):
-    V, P = corps(f); veg = f['famille'] == 'vege'
+    V, P = corps(f); veg = f['famille'] == 'vege'; f['paupiere'] = min(1.25, f.get('paupiere', .95)+.045)
     ex, ey, re = f['yeux']; s2 = (1, -1); arbre = None
     pos, nr, uv, tri = mailler(V, tris=f.get('tris', 14000)); import mathutils; from mathutils.bvhtree import BVHTree
     arbre = BVHTree.FromPolygons(pos.tolist(), tri.tolist())
@@ -69,10 +115,10 @@ def fabriquer(f, noms_os):
     noir = lin(hexa(f.get('trait', '2a1a14')))
     for c, s in (('G', 1), ('D', -1)):
         o = yeux[c]; p, n, t = sphere(o, re, 32, 24); q = (p-o)/re; E.plus(p, n, t, [1, 1, 1], 'Oeil'+c, uv=np.c_[.5+q[:, 0]*.5, .5-q[:, 1]*.5]*1.0)
-        a0 = f.get('paupiere', .95); u, v = np.meshgrid(np.linspace(0, np.pi, 26), np.linspace(0, np.pi, 12), indexing='ij')   # demi-coque : coupe horizontale, puis levée de a0
+        a0 = f['paupiere']; u, v = np.meshgrid(np.linspace(0, np.pi, 26), np.linspace(0, np.pi, 12), indexing='ij')   # demi-coque : coupe horizontale, puis levée de a0
         n = np.stack([np.cos(u), np.sin(u)*np.sin(v), np.sin(u)*np.cos(v)], -1).reshape(-1, 3)@rx(-a0).T; p = o+n*re*1.055; t = grille(26, 12); fn = np.cross(p[t[:, 1]]-p[t[:, 0]], p[t[:, 2]]-p[t[:, 0]])
-        t = np.where(((fn*n[t[:, 0]]).sum(-1) < 0)[:, None], t[:, ::-1], t); cp = coul(o+n*re*1.2+[0, re*.4, 0], n, np.full(len(p), 'fruit' if veg else 'tete'))[0]; D.plus(p, n, t, lin(cp*.93+0*cp), 'Paupiere'+c)
-        u = np.linspace(.12, np.pi-.12, 26); bord = o+(np.stack([np.cos(u), 0*u, np.sin(u)], -1)@rx(-a0).T)*re*1.065; ep = re*(.075 if veg else .055)*np.sin(u)**.5*(1+.5*(np.cos(u)*s > 0)*veg); B.plus(*tube(bord, ep), noir, 'Paupiere'+c)
+        t = np.where(((fn*n[t[:, 0]]).sum(-1) < 0)[:, None], t[:, ::-1], t); cp = coul(o+n*re*1.2+[0, re*.4, 0], n, np.full(len(p), 'fruit' if veg else 'tete'))[0]; D.plus(p, n, t, lin(np.clip(cp*np.array([.985,.962,.95]),0,1)), 'Paupiere'+c)
+        u = np.linspace(.12, np.pi-.12, 26); bord = o+(np.stack([np.cos(u), 0*u, np.sin(u)], -1)@rx(-a0).T)*re*1.065; ep = re*(.048 if veg else .041)*np.sin(u)**.55*(1+.26*(np.cos(u)*s > 0)*veg); B.plus(*tube(bord, ep), noir*.70+lin(cp.mean(0))*.30, 'Paupiere'+c)
         for a in (f.get('cils', (.42, .72, 1.02) if veg else ())):
             d = np.array([s*np.cos(a), 0, np.sin(a)])@rx(-a0).T; x = np.linspace(0, 1, 7)[:, None]; k = norme(d+[s*.5, .75, .15]); B.plus(*tube(o+d*re*1.05+(d*.35*x+k*x*x*.65)*re*.62, re*.075*(1-x[:, 0]*.92), 6), noir, 'Paupiere'+c)
         x = np.linspace(-1, 1, 9); sy = re*f.get('sourcil', 1.42); q = []
@@ -93,9 +139,9 @@ def fabriquer(f, noms_os):
             dents = pose(np.repeat(bx+W*xd, 3), (hd[:, None]*(1-np.array([0, .5, 1]))+hd2[:, None]*np.array([0, .5, 1])), .0036 if not f.get('incisives') else .0065)
             lig = np.concatenate([pose(X, haut, .003), pose(X[::-1], bas[::-1], .003)[1:-1]]); return fond, lang, dents, lig
         def tout(**k):
-            a, b, c, l = forme(**k); L = np.concatenate([l, l[:1]]); d = norme(np.gradient(L, axis=0)); n = np.array([0, 0, 1.]); bb = norme(np.cross(d, n)); r = bw*.052; v = np.linspace(0, 2*np.pi, 6, False)
+            a, b, c, l = forme(**k); L = np.concatenate([l, l[:1]]); d = norme(np.gradient(L, axis=0)); n = np.array([0, 0, 1.]); bb = norme(np.cross(d, n)); r = bw*.037; v = np.linspace(0, 2*np.pi, 6, False)
             return a, b, c, (L[:, None]+(bb[:, None]*np.cos(v)[None, :, None]+n*np.sin(v)[None, :, None])*r).reshape(-1, 3)
-        b0 = tout(sour=.45, ouv=f.get('bouche_ouverte', .34 if veg else .22)); F = [tout(ouv=1, sour=.2), tout(rond=1), tout(sour=1.25, ouv=.0), tout(tri_=1), tout(ouv=.45, large=1, sour=.5)]
+        b0 = tout(sour=.32, ouv=f.get('bouche_ouverte', .18 if veg else .12)); F = [tout(ouv=1, sour=.2), tout(rond=1), tout(sour=1.25, ouv=.0), tout(tri_=1), tout(ouv=.45, large=1, sour=.5)]
         def tr(nu, nv, p): t = grille(nu, nv); g = np.cross(F[0][0][0]*0, [0, 0, 1]); a = p; n = np.cross(a[t[:, 1]]-a[t[:, 0]], a[t[:, 2]]-a[t[:, 0]])[:, 2].sum(); return t if n > 0 else t[:, ::-1]
         lt = []
         for i in range(len(b0[3])//6-1):
@@ -115,7 +161,7 @@ def fabriquer(f, noms_os):
             B.plus(p+g, n, t, c1*(1 if sg else .72), 'Head', m=m)
     # truffe, moustaches
     if f.get('nez'):
-        a, b, c = f['nez']; z, _ = face(0, a); p, n, t = sphere([0, a, z+b*.05], [b, b*.74, b*.62], 20, 12); N.plus(p, n, t, lin(hexa(c)), 'Head')
+        a, b, c = f['nez']; z, _ = face(0, a); p, n, t, nc = truffe_detaillee(np.array([0,a,z+b*.05]), b, c, f); N.plus(p,n,t,nc,'Head')
         if f.get('moustaches', 1):
             for s in s2:
                 for i in (-1, 0, 1):
@@ -166,7 +212,7 @@ def ecrire(chemin, f, X, sq, clips):
     for im, q in ((X['img'], 86), (X['rel'], 80), (X['oeil'], 92)): o = io.BytesIO(); Image.fromarray(im).save(o, 'WEBP', quality=q); ims.append({'bufferView': vue(o.getvalue()), 'mimeType': 'image/webp'})
     J['images'] = ims; J['samplers'] = [{'magFilter': 9729, 'minFilter': 9987}]; J['textures'] = [{'sampler': 0, 'extensions': {'EXT_texture_webp': {'source': i}}} for i in range(3)]; ru = f.get('rugosite', .78)
     J['materials'] = [{'name': 'Corps', 'pbrMetallicRoughness': {'baseColorTexture': {'index': 0}, 'metallicFactor': 0, 'roughnessFactor': ru}, 'normalTexture': {'index': 1, 'scale': f.get('relief', .8)}},
-        {'name': 'Details', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .72}}, {'name': 'Visage', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .85}}, {'name': 'Yeux', 'pbrMetallicRoughness': {'baseColorTexture': {'index': 2}, 'metallicFactor': 0, 'roughnessFactor': .06}}, {'name': 'Brillant', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .28}}]
+        {'name': 'Details', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .72}}, {'name': 'Visage', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .85}}, {'name': 'Yeux', 'pbrMetallicRoughness': {'baseColorTexture': {'index': 2}, 'metallicFactor': 0, 'roughnessFactor': .27}}, {'name': 'Brillant', 'pbrMetallicRoughness': {'metallicFactor': 0, 'roughnessFactor': .42}}]
     # positions sur 16 bits, dans un repère commun remis à l'échelle par le squelette
     tous = np.concatenate([X[k][0] for k in 'CDBEN' if X.get(k)]); ce = (tous.max(0)+tous.min(0))/2; ec = float(np.abs(tous-ce).max()*1.3)
     R0 = {n: sq['R'].get(n, np.eye(3)) for n in noms}; par = dict(sq['parent']); 
@@ -176,8 +222,11 @@ def ecrire(chemin, f, X, sq, clips):
     for n in noms: M = np.eye(4); M[:3, :3] = R0[n]; M[:3, 3] = P[n]; Q = np.eye(4); Q[:3, :3] *= ec; Q[:3, 3] = ce; IB.append((np.linalg.inv(M)@Q).T.ravel())
     ibm = acc(np.array(IB, np.float32).reshape(-1, 16), 'MAT4'); meshes = []; nm = {'C': 'Corps', 'D': 'Details', 'B': 'Visage', 'E': 'Yeux', 'N': 'Brillant'}; ordre = 'CDBE'+('N' if X.get('N') else '')
     for i, k in enumerate(ordre):
-        p, n, t, c, u, j, w, m = X[k]; q = np.round((p-ce)/ec*32767).astype(np.int16); at = {'POSITION': acc(q, 'VEC3', 34962, True, True), 'NORMAL': acc(np.round(norme(n)*127).astype(np.int8), 'VEC3', 34962, True), 'JOINTS_0': acc(j.astype(np.uint8), 'VEC4', 34962)}
-        ww = np.round(w*255).astype(int); ww[:, 0] += 255-ww.sum(1); at['WEIGHTS_0'] = acc(ww.astype(np.uint8), 'VEC4', 34962, True)
+        p, n, t, c, u, j, w, m = X[k]; q = np.round((p-ce)/ec*32767).astype(np.int16); at = {'POSITION': acc(q, 'VEC3', 34962, True, True), 'NORMAL': acc(np.round(normales_export(p,n)*127).astype(np.int8), 'VEC3', 34962, True)}
+        ww = np.floor(w*255).astype(int); reste = 255-ww.sum(1); ii = np.arange(len(ww)); priorite = np.argsort(-(w*255-ww), axis=1);
+        for slot in range(4):
+            rows=ii[reste>slot]; ww[rows,priorite[rows,slot]]+=1
+        jj = np.where(ww>0,j,0); at['JOINTS_0'] = acc(jj.astype(np.uint8),'VEC4',34962); at['WEIGHTS_0'] = acc(ww.astype(np.uint8), 'VEC4', 34962, True)
         if k in 'CE': at['TEXCOORD_0'] = acc(np.round(np.clip(np.c_[u[:, 0], (1-u[:, 1]) if k == 'C' else u[:, 1]], 0, 1)*65535).astype(np.uint16), 'VEC2', 34962, True)
         else: at['COLOR_0'] = acc(np.round(np.c_[c, np.ones(len(c))].clip(0, 1)*255).astype(np.uint8), 'VEC4', 34962, True)
         pr = {'attributes': at, 'indices': acc(t.astype(np.uint16 if len(p) < 65535 else np.uint32).reshape(-1, 1), 'SCALAR', 34963), 'material': i}; me = {'name': nm[k], 'primitives': [pr]}

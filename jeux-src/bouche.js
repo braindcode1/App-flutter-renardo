@@ -3,6 +3,7 @@
 // ouvert le long du pli des lèvres, l'intérieur de la bouche, la langue, les sourcils et les paupières.
 import * as THREE from 'three';
 import { GESTES } from './gestes.js';
+import { finirProfesseur, finirMuseauRiko } from './finition-profs.js';
 
 const octets = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 const reels = ({ max, b64 }) => Float32Array.from(new Int16Array(octets(b64).buffer), (v) => (v / 32767) * max);
@@ -111,6 +112,8 @@ export async function poserBouche(racine, adresse = '/3d/bouche.json') {
   });
   const [, interieur, langue, front, paupieres] = mailles;
   try { teindrePaupieres(paupieres.geometry, front.geometry, corps.material.map.image); } catch { /* sans image lisible : couleur d'origine */ }
+  if (racine.userData.rikoProfHistorique) finirProfesseur(racine);
+  else finirMuseauRiko(racine, mailles);
   return (poids) => {
     const p = (f) => poids[f] || 0;
     for (const m of mailles) m.userData.formes.forEach((f, i) => { m.morphTargetInfluences[i] = p(f); });

@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 
 import '../data/eleves.dart';
 import '../data/finition_eleves.dart';
+import '../data/finition_profs.dart';
 import '../data/personnages.dart';
 
 /// Petit serveur local (127.0.0.1 uniquement) qui sert les jeux 3D et leurs
@@ -154,7 +155,8 @@ class ServeurJeux {
           r.add(poidsCommuns(h.debut,pull,await lire('eleves/commun')));
           r.add(h.fin);
         } else {
-          r.add(await lire('profs/${p.id}'));
+          final original = await lire('profs/${p.id}');
+          r.add(p.id == 'riko' ? original : marquerProfesseur(original));
           r.add(await lire('profs/gestes'));
         }
       } else {
