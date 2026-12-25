@@ -1,0 +1,70 @@
+/* FoodEatUp Game — habillage commun des mini-jeux (accueil, pause, fin, HUD). */
+@font-face { font-family: "Baloo 2"; src: url("fonts/Baloo2-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Baloo 2"; src: url("fonts/Baloo2-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+:root { --fg-nuit: #0F1A23; --fg-bleu: #007BFF; --fg-orange: #FFA500; --fg-creme: #FCF9E6; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: #0B141C; color: #fff; font-family: "Baloo 2", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; overscroll-behavior: none; touch-action: none; user-select: none; -webkit-user-select: none; }
+#jeu { position: fixed; inset: 0; }
+.fg-scene { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(120% 90% at 50% 0%, #1B2B3A 0%, #0B141C 70%); }
+.fg-toile { display: block; touch-action: none; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+@media (min-aspect-ratio: 39/76) { .fg-toile { border-radius: 22px; } }
+
+.fg-hud { position: absolute; top: max(10px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 10px; pointer-events: none; }
+.fg-hud[hidden] { display: none; }
+.fg-pastille { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 4px 14px; border-radius: 999px; background: rgba(15,26,35,.72); border: 2px solid rgba(255,255,255,.16); font-weight: 800; font-size: 19px; line-height: 1; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.fg-pastille[hidden] { display: none; }
+.fg-score .fg-ico { color: #FFD43B; font-size: 20px; }
+.fg-bat { animation: fg-bat .28s ease; }
+@keyframes fg-bat { 40% { transform: scale(1.18); } }
+.fg-centre { font-size: 15px; background: rgba(255,165,0,.92); color: #1b1300; border-color: rgba(255,255,255,.5); }
+.fg-droite { display: flex; align-items: center; gap: 6px; }
+.fg-vies i { font-style: normal; color: rgba(255,255,255,.25); font-size: 18px; }
+.fg-vies i.on { color: #FF5C7A; }
+.fg-temps { font-variant-numeric: tabular-nums; min-width: 66px; justify-content: center; }
+.fg-alerte { background: rgba(239,68,68,.9); animation: fg-bat .5s ease infinite; }
+.fg-rond { pointer-events: auto; width: 40px; height: 40px; border-radius: 50%; border: 2px solid rgba(255,255,255,.2); background: rgba(15,26,35,.72); color: #fff; font-size: 12px; font-weight: 800; cursor: pointer; }
+
+.fg-voile { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; background: rgba(8,14,20,.72); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px); overflow: auto; touch-action: pan-y; }
+.fg-voile[hidden] { display: none; }
+.fg-carte { width: min(100%, 360px); background: linear-gradient(180deg, #FFFFFF 0%, #FFF7E2 100%); color: var(--fg-nuit); border-radius: 26px; box-shadow: 0 24px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(255,255,255,.14); overflow: hidden; text-align: center; animation: fg-entre .35s cubic-bezier(.2,1.2,.3,1); }
+@keyframes fg-entre { from { transform: translateY(24px) scale(.94); opacity: 0; } }
+.fg-couv { position: relative; aspect-ratio: 16 / 10; background: #1B2B3A center / cover no-repeat; }
+.fg-couv::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(180deg, transparent, rgba(255,255,255,.96)); }
+.fg-couv em { position: absolute; top: 12px; left: 12px; z-index: 1; font-style: normal; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; background: rgba(15,26,35,.78); color: #fff; }
+.fg-corps { padding: 0 20px 18px; margin-top: -14px; position: relative; }
+.fg-carte h1 { margin: 0; font-size: 30px; line-height: 1.05; font-weight: 800; letter-spacing: -.01em; }
+.fg-carte h2 { margin: 6px 0 4px; font-size: 26px; line-height: 1.1; font-weight: 800; }
+.fg-accroche { margin: 6px 0 0; font-size: 15px; font-weight: 600; color: #4A5A68; line-height: 1.3; }
+.fg-resto { margin: 8px 0 0; font-size: 13px; font-weight: 600; color: #6B7A88; }
+.fg-btn { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 54px; margin-top: 14px; padding: 8px 18px; border: 0; border-radius: 18px; font: inherit; font-weight: 800; font-size: 20px; color: #fff; text-decoration: none; cursor: pointer; background: linear-gradient(180deg, #2B95FF, #006BE0); box-shadow: 0 6px 0 #004FA8, 0 12px 24px rgba(0,107,224,.35); transition: transform .08s, box-shadow .08s; }
+.fg-btn i { font-style: normal; font-size: 17px; }
+.fg-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 #004FA8; }
+.fg-btn--jouer { min-height: 62px; font-size: 24px; background: linear-gradient(180deg, #FFB929, #FF8A00); box-shadow: 0 6px 0 #C65F00, 0 14px 28px rgba(255,138,0,.4); animation: fg-respire 1.8s ease-in-out infinite; }
+.fg-btn--jouer:active { box-shadow: 0 2px 0 #C65F00; animation: none; }
+@keyframes fg-respire { 50% { transform: scale(1.03); } }
+.fg-btn--clair { background: #EEF3F8; color: var(--fg-nuit); box-shadow: 0 5px 0 #C9D4DF; font-size: 17px; min-height: 48px; }
+.fg-btn--clair:active { box-shadow: 0 1px 0 #C9D4DF; }
+.fg-lien { margin-top: 12px; background: none; border: 0; font: inherit; font-size: 14px; font-weight: 600; color: #6B7A88; text-decoration: underline; cursor: pointer; padding: 8px; }
+.fg-regles { margin-top: 14px; text-align: left; background: #F3F6FA; border-radius: 16px; padding: 10px 14px; }
+.fg-regles summary { font-weight: 800; font-size: 15px; cursor: pointer; list-style: none; }
+.fg-regles summary::after { content: "＋"; float: right; color: #8A98A6; }
+.fg-regles[open] summary::after { content: "－"; }
+.fg-regles ol { margin: 8px 0 2px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.fg-regles li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; font-size: 14px; font-weight: 600; line-height: 1.3; color: #33424F; }
+.fg-regles li span { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--fg-orange); color: #fff; font-weight: 800; font-size: 13px; }
+.fg-record { margin: 10px 0 0; font-size: 14px; font-weight: 600; color: #6B7A88; }
+.fg-record--neuf { color: #E67700; font-weight: 800; font-size: 16px; }
+.fg-carte--petite, .fg-carte--fin { padding: 22px 20px 16px; }
+.fg-etoiles { margin: 0; font-size: 46px; line-height: 1; letter-spacing: 4px; }
+.fg-etoiles i { font-style: normal; display: inline-block; color: #D7DEE6; }
+.fg-etoiles i.on { color: #FFC21A; text-shadow: 0 3px 0 #D48A00; animation: fg-etoile .5s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes fg-etoile { from { transform: scale(0) rotate(-40deg); } }
+.fg-total { margin: 6px 0 0; font-size: 60px; line-height: 1; font-weight: 800; color: var(--fg-bleu); }
+.fg-total small { display: block; font-size: 14px; font-weight: 600; color: #6B7A88; letter-spacing: .06em; text-transform: uppercase; }
+.fg-lot { margin-top: 12px; padding: 10px 12px; border-radius: 16px; background: #FFF1CC; border: 2px dashed #FFB929; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.fg-lot[hidden] { display: none; }
+.fg-lot p { margin: 0 0 4px; }
+.fg-lot .fg-btn { margin-top: 8px; }
+.fg-erreur { display: grid; place-items: center; height: 100%; font-weight: 800; }
+@media (max-height: 620px) { .fg-couv { aspect-ratio: 16 / 7; } .fg-carte h1 { font-size: 24px; } .fg-btn--jouer { min-height: 52px; font-size: 20px; } }
+@media (prefers-reduced-motion: reduce) { .fg-btn--jouer, .fg-alerte, .fg-carte, .fg-etoiles i.on { animation: none; } }

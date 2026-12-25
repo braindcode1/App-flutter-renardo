@@ -240,13 +240,13 @@ Uint8List _petitJpeg(({Uint8List octets, int l, int h}) b) => img.encodeJpg(img.
 
 /// Une illustration à la taille du papier, en JPEG sur fond blanc.
 /// Un professeur garde son fond transparent, en PNG.
-Future<Uint8List?> _illustration(String chemin, int largeur) async {
+Future<Uint8List?> illustrationPapier(String chemin, int largeur) async {
   try {
     final o = await rootBundle.load(chemin);
     final codec = await ui.instantiateImageCodec(o.buffer.asUint8List(o.offsetInBytes, o.lengthInBytes), targetWidth: largeur);
     final image = (await codec.getNextFrame()).image;
     codec.dispose();
-    if (chemin.contains('/profs/')) {
+    if (chemin.contains('/profs/') || chemin.contains('/persos/') || chemin.contains('/cantine/a/') || chemin.contains('/cantine/i/')) {
       final png = (await image.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List();
       image.dispose();
       return png;
@@ -281,7 +281,7 @@ Future<Uint8List> pdfCarnet(BuildContext context, Album album, Carnet carnet, {v
   var faites = 0;
   for (final MapEntry(key: chemin, value: largeur) in aFaire.entries) {
     if (!context.mounted) return Uint8List(0);
-    if (await _illustration(chemin, largeur) case final o?) images[chemin] = o;
+    if (await illustrationPapier(chemin, largeur) case final o?) images[chemin] = o;
     avance?.call(.92 * ++faites / total);
   }
   for (final (i, d) in diplomes.indexed) {
@@ -338,7 +338,7 @@ abstract final class LivrePapier {
     final doc = pw.Document(title: 'Le grand livre des cartes de Riko');
     Future<void> pages(List<String> chemins) async {
       for (final c in chemins) {
-        if (await _illustration(c, 1000) case final o?) {
+        if (await illustrationPapier(c, 1000) case final o?) {
           final image = pw.MemoryImage(o);
           doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
         }

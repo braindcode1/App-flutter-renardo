@@ -4,5 +4,7 @@ export const effectif = {
   jeux: ['kart', 'voyage-planetes', 'fusee-tables', 'alerte-volcan', 'train', 'engrenages', 'robot', 'jardinier-plante'],
   elements: ['terre', 'feu', 'eau', 'air', 'ether', 'amour'],
   cartes: ['carte-37', 'vege-37', 'carte-12', 'vege-120', 'carte-200'],
+  plats: ['monde-france-12', 'persil-frise-01', 'theme-gouters-enfants-55', 'monde-pologne-08', 'theme-gouters-enfants-61'],
+  aliments: ['carotte', 'tomate-ronde', 'brocoli', 'fraise', 'pates', 'poivron-jaune'],
   livres: ['eleve-ce1', 'livre-couverture', 'jeux-ce1'],
 };

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
@@ -84,5 +86,60 @@ class SousTitre extends StatelessWidget {
           Expanded(child: Text(texte, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16.5, height: 1.3, color: Couleurs.encre))),
           if (ecouter) ...[const SizedBox(width: 6), BoutonEcouter(texte, couleur: couleur, taille: 44)],
         ]),
+      );
+}
+
+/// Le bouton « écouter » d'un écran : il joue ses enregistrements l'un après l'autre, et les dit à l'ouverture si
+/// [auto] (la lecture automatique est choisie). La voix se tait quand on quitte l'écran.
+class EcouterClips extends StatefulWidget {
+  const EcouterClips(this.clips, {super.key, this.auto = false, this.couleur = Couleurs.orange, this.taille = 48});
+  final List<String> clips;
+  final bool auto;
+  final Color couleur;
+  final double taille;
+  @override
+  State<EcouterClips> createState() => _EcouterClipsState();
+}
+
+class _EcouterClipsState extends State<EcouterClips> {
+  final voix = Voix.instance;
+  bool get _lit => voix.enCours != null && widget.clips.any((c) => voix.phrase(c) == voix.enCours);
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.auto) WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? voix.direSuite(widget.clips) : null);
+  }
+
+  @override
+  void dispose() {
+    if (_lit) scheduleMicrotask(voix.arreter);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: voix,
+        builder: (context, _) {
+          if (!widget.clips.any((c) => voix.existe('', clip: c))) return const SizedBox.shrink();
+          final lit = _lit;
+          return Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 6),
+            child: Semantics(
+              button: true,
+              label: lit ? 'Arrêter la lecture' : 'Écouter Riko',
+              child: Material(
+                color: lit ? Couleurs.encre : widget.couleur,
+                shape: const CircleBorder(),
+                elevation: 3,
+                child: InkWell(
+                  customBorder: const CircleBorder(),
+                  onTap: () => lit ? voix.arreter() : voix.direSuite(widget.clips),
+                  child: SizedBox(width: widget.taille, height: widget.taille, child: Icon(lit ? Icons.stop_rounded : Icons.volume_up_rounded, color: Colors.white, size: widget.taille * .58)),
+                ),
+              ),
+            ),
+          );
+        },
       );
 }

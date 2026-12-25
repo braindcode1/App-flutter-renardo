@@ -135,6 +135,11 @@
    "nom": "Les langues du monde",
    "source": "BO n° 31 du 30 juillet 2020 (langues vivantes), éveil à la diversité linguistique",
    "priorite": 1
+  },
+  "cuisine": {
+   "nom": "La cuisine",
+   "source": "BO n° 31 du 30 juillet 2020 (sciences, besoins alimentaires) ; repères Manger-Bouger des 4-11 ans, Santé publique France (2024)",
+   "priorite": 1
   }
  },
  "faites": {
@@ -3454,6 +3459,246 @@
    "objectif": "Se présenter en hindi, avec les formes du garçon et de la fille.",
    "image": "Un cahier fermé, un sitar et un cerf-volant posés sur un tapis coloré près d'une fenêtre",
    "fichier": "cours-701.webp"
+  },
+  {
+   "num": 727,
+   "chapitre": 156,
+   "matiere": "cuisine",
+   "classe": "CP",
+   "titre": "Le petit déjeuner",
+   "objectif": "Savoir à quoi sert le petit déjeuner et composer un premier repas qui fait du bien.",
+   "image": "Une table de petit déjeuner au soleil avec du pain, un bol de lait, une pomme coupée, des fraises et une carafe d'eau, près d'une fenêtre ouverte",
+   "fichier": "cours-727.webp"
+  },
+  {
+   "num": 728,
+   "chapitre": 156,
+   "matiere": "cuisine",
+   "classe": "CP",
+   "titre": "Le déjeuner à la cantine",
+   "objectif": "Comprendre comment est composé le repas de midi et oser goûter à la cantine.",
+   "image": "Un plateau de cantine coloré avec des carottes râpées, du riz, des lentilles, un yaourt et une poire, sur une longue table claire dans un réfectoire décoré de plantes",
+   "fichier": "cours-728.webp"
+  },
+  {
+   "num": 729,
+   "chapitre": 156,
+   "matiere": "cuisine",
+   "classe": "CP",
+   "titre": "Le goûter",
+   "objectif": "Savoir à quoi sert le goûter et choisir un goûter simple qui cale bien.",
+   "image": "Un goûter sur un banc de parc en automne : une tartine de pain avec du chocolat, une pomme rouge, une gourde bleue et un petit cartable",
+   "fichier": "cours-729.webp"
+  },
+  {
+   "num": 730,
+   "chapitre": 156,
+   "matiere": "cuisine",
+   "classe": "CE1",
+   "titre": "Le dîner",
+   "objectif": "Comprendre pourquoi on dîne tranquillement et comment le repas du soir prépare une bonne nuit.",
+   "image": "Une table du soir éclairée par une lampe douce avec une soupière fumante, du pain, des bols colorés et une carafe d'eau, la nuit bleue à la fenêtre",
+   "fichier": "cours-730.webp"
+  },
+  {
+   "num": 731,
+   "chapitre": 156,
+   "matiere": "cuisine",
+   "classe": "CE1",
+   "titre": "Une journée bien dans son assiette",
+   "objectif": "Réunir les quatre repas pour imaginer une journée variée, joyeuse et adaptée à sa faim.",
+   "image": "Quatre assiettes colorées posées en cercle autour d'un soleil et d'une lune en bois, avec des fruits, une soupe, du pain et une carafe d'eau",
+   "fichier": "cours-731.webp"
+  },
+  {
+   "num": 732,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE1",
+   "titre": "La famille des fruits et légumes",
+   "objectif": "Connaître ce qu'apportent les fruits et les légumes et les mille façons de les manger.",
+   "image": "Un étal en bois avec des fruits et des légumes rangés en arc-en-ciel : tomates, carottes, citrons, brocolis, myrtilles et aubergines",
+   "fichier": "cours-732.webp"
+  },
+  {
+   "num": 733,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE1",
+   "titre": "La famille des féculents",
+   "objectif": "Reconnaître les féculents et savoir qu'ils donnent une énergie qui dure.",
+   "image": "Une table de moulin avec des épis de blé, un pain rond, des bols de riz et de pâtes, des pommes de terre et du maïs doré",
+   "fichier": "cours-733.webp"
+  },
+  {
+   "num": 734,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE2",
+   "titre": "Viande, poisson, œufs et légumes secs",
+   "objectif": "Connaître les aliments riches en protéines, animaux et végétaux, et apprendre à les alterner.",
+   "image": "Une cuisine avec des bocaux de lentilles, de pois chiches et de haricots rouges, un panier d'œufs, un poisson argenté sur un plat et des herbes",
+   "fichier": "cours-734.webp"
+  },
+  {
+   "num": 735,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE2",
+   "titre": "Les produits laitiers",
+   "objectif": "Savoir ce qu'est un produit laitier, comment le lait se transforme et à quoi sert le calcium.",
+   "image": "Une fromagerie de montagne avec des meules de fromage sur des planches, des pots de yaourt, un bidon de lait et un pré vert à la fenêtre",
+   "fichier": "cours-735.webp"
+  },
+  {
+   "num": 736,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE2",
+   "titre": "Les matières grasses",
+   "objectif": "Distinguer les huiles, le beurre et les graisses cachées, et savoir qu'un peu de gras est utile.",
+   "image": "Des bouteilles d'huile dorée et verte, une coupelle d'olives, des noix et une motte de beurre sur une table en bois, avec un champ de colza derrière",
+   "fichier": "cours-736.webp"
+  },
+  {
+   "num": 737,
+   "chapitre": 157,
+   "matiere": "cuisine",
+   "classe": "CE2",
+   "titre": "L'eau et les autres boissons",
+   "objectif": "Savoir pourquoi l'eau est la seule boisson indispensable et reconnaître les boissons sucrées.",
+   "image": "Une grande carafe d'eau avec des feuilles de menthe et des rondelles de citron, des verres colorés et une gourde, près d'une fontaine dans un jardin d'été",
+   "fichier": "cours-737.webp"
+  },
+  {
+   "num": 738,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "L'énergie des aliments",
+   "objectif": "Comprendre ce que mesure une calorie, sans jamais avoir à compter ce qu'on mange.",
+   "image": "Une petite ville miniature lumineuse posée sur une table de cuisine, avec un moulin, des ampoules, du pain, des fruits et une prise en bois jouet",
+   "fichier": "cours-738.webp"
+  },
+  {
+   "num": 739,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "Les glucides, les sucres et l'amidon",
+   "objectif": "Savoir ce que sont les glucides et distinguer l'amidon, les sucres des fruits et les sucres ajoutés.",
+   "image": "Une chaîne d'anneaux de papier colorés sur une table avec du pain, un bol de riz, des lentilles, des fraises et une balance de cuisine",
+   "fichier": "cours-739.webp"
+  },
+  {
+   "num": 740,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "Les protéines, des briques pour grandir",
+   "objectif": "Comprendre le rôle des protéines et savoir où elles se trouvent.",
+   "image": "Des colliers de perles colorées en bois sur un établi, à côté d'un œuf, d'un bol de lentilles, d'un verre de lait et d'un poisson sur une assiette",
+   "fichier": "cours-740.webp"
+  },
+  {
+   "num": 741,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "Les lipides, une réserve précieuse",
+   "objectif": "Savoir à quoi servent les lipides et reconnaître les graisses à préférer.",
+   "image": "Une bouteille d'huile dorée, des noix, une sardine argentée sur une assiette bleue et un avocat coupé, avec de grandes bulles transparentes autour",
+   "fichier": "cours-741.webp"
+  },
+  {
+   "num": 742,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "Les vitamines et les minéraux",
+   "objectif": "Découvrir des vitamines et des minéraux, leur rôle et les aliments où les trouver.",
+   "image": "Des petits flacons de verre lumineux et colorés sans étiquette, alignés sur une étagère avec un kiwi coupé, un poivron, une carotte et des lentilles",
+   "fichier": "cours-742.webp"
+  },
+  {
+   "num": 743,
+   "chapitre": 158,
+   "matiere": "cuisine",
+   "classe": "CM1",
+   "titre": "Les fibres, amies du ventre",
+   "objectif": "Comprendre ce que sont les fibres, leur rôle dans l'intestin et où les trouver.",
+   "image": "Un jardin imaginaire dans un grand bocal rond avec des collines de céréales, des lentilles, une pomme coupée et de petites créatures rondes colorées et souriantes",
+   "fichier": "cours-743.webp"
+  },
+  {
+   "num": 744,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "CM2",
+   "titre": "Le sucre, les envies et les habitudes",
+   "objectif": "Comprendre d'où vient l'envie de sucré et trouver des idées pour rester libre de ses choix.",
+   "image": "Un chemin bien marqué et un petit chemin nouveau dans un pré, avec une corbeille de fruits d'un côté et un bocal de bonbons fermé de l'autre",
+   "fichier": "cours-744.webp"
+  },
+  {
+   "num": 745,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "CM2",
+   "titre": "Lire une étiquette et le Nutri-Score",
+   "objectif": "Savoir lire une liste d'ingrédients, repérer les additifs et utiliser le Nutri-Score.",
+   "image": "Une grande loupe posée près de boîtes et de bocaux sans aucune écriture, avec cinq pastilles de couleur du vert à l'orange alignées sur la table",
+   "fichier": "cours-745.webp"
+  },
+  {
+   "num": 746,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "CM2",
+   "titre": "Les allergies alimentaires",
+   "objectif": "Comprendre une allergie, l'intolérance et la maladie cœliaque, et savoir comment aider.",
+   "image": "Une table de goûter d'anniversaire avec un gâteau aux fruits, une corbeille de pommes et une petite trousse rouge posée à côté, dans un salon décoré de fanions",
+   "fichier": "cours-746.webp"
+  },
+  {
+   "num": 747,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "CM2",
+   "titre": "Conserver sans gaspiller",
+   "objectif": "Découvrir comment on conserve les aliments d'une saison à l'autre et comment sauver les restes.",
+   "image": "Des étagères de bocaux de tomates, de cornichons et de confitures, des bouquets d'herbes qui sèchent et un panier de légumes biscornus dans un cellier",
+   "fichier": "cours-747.webp"
+  },
+  {
+   "num": 748,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "CM2",
+   "titre": "Les cantines du monde",
+   "objectif": "Découvrir comment mangent les écoliers de plusieurs pays et pourquoi le repas scolaire est important.",
+   "image": "Quatre plateaux-repas de pays différents sur une grande table ronde : riz et soupe, lentilles et galettes, haricots et salade, pain et légumes, avec un globe terrestre au milieu",
+   "fichier": "cours-748.webp"
+  },
+  {
+   "num": 749,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "6e",
+   "titre": "Les boissons énergisantes",
+   "objectif": "Connaître les effets de la caféine et savoir pourquoi ces boissons sont déconseillées aux enfants.",
+   "image": "Une canette lisse sans marque sous une grande loupe, à côté d'un verre d'eau, d'une pomme, d'un ballon et d'un réveil sans chiffres sur une table de nuit",
+   "fichier": "cours-749.webp"
+  },
+  {
+   "num": 750,
+   "chapitre": 159,
+   "matiere": "cuisine",
+   "classe": "6e",
+   "titre": "La publicité et nos envies",
+   "objectif": "Repérer les astuces de la publicité alimentaire et garder son esprit critique.",
+   "image": "Un panneau d'affichage dans une rue avec l'image géante d'un radis brillant sous des projecteurs, un appareil photo sur trépied et un vrai petit radis sur une assiette",
+   "fichier": "cours-750.webp"
   }
  ],
  "jeux": [

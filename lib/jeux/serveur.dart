@@ -16,7 +16,7 @@ class ServeurJeux {
   /// Données passées au jeu (questions du livre pour les portes vrai/faux).
   final Map<String, Object?> config;
 
-  static const _types = {'html': 'text/html; charset=utf-8', 'js': 'text/javascript; charset=utf-8', 'glb': 'model/gltf-binary', 'ttf': 'font/ttf', 'json': 'application/json; charset=utf-8', 'webp': 'image/webp', 'ogg': 'audio/ogg', 'mp3': 'audio/mpeg'};
+  static const _types = {'html': 'text/html; charset=utf-8', 'js': 'text/javascript; charset=utf-8', 'glb': 'model/gltf-binary', 'ttf': 'font/ttf', 'json': 'application/json; charset=utf-8', 'webp': 'image/webp', 'ogg': 'audio/ogg', 'mp3': 'audio/mpeg', 'css': 'text/css; charset=utf-8', 'woff2': 'font/woff2'};
 
   /// Chemin demandé par la page → fichier embarqué. `null` : refusé.
   static String? fichier(String chemin) {
@@ -24,6 +24,8 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
     if (chemin == '/recre') return 'assets/jeux/recre.html'; // la cour de récré : l'avatar et les jeux
+    // les jeux de cuisine de la cantine
+    if (RegExp(r'^/cantine/jeux/(play\.html|sdk\.(js|css)|fonts/[A-Za-z0-9-]+\.woff2|games/[a-z-]+/(img/)?[a-z0-9-]+\.(js|webp|mp3))$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/carte') return 'assets/jeux/carte.html';
     // le grand monde : page, image de la carte et de l'attente
     if (chemin == '/aventure') return 'assets/jeux/aventure.html';
@@ -36,7 +38,7 @@ class ServeurJeux {
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
     // la présentation de la première ouverture (jeux-src/demo.js)
     if (chemin == '/gsap.min.js') return 'assets/jeux/gsap.min.js';
-    if (RegExp(r'^/(profs|carnets)/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/(profs|carnets|cantine/[ar])/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/circuit') return 'assets/jeux/circuit.html';
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
@@ -104,6 +106,9 @@ class ServeurJeux {
         path: '/recre',
         queryParameters: {'jeu': jeu, 'mode': mode, 'cote': '$cote', 'a': a.id, 'na': a.nom, if (b != null) ...{'b': b.id, 'nb': b.nom}, 'ta': ?tenueA, 'tb': ?tenueB},
       );
+
+  /// Adresse d'un jeu de cuisine de la cantine.
+  Uri adresseMiniJeu(String id) => Uri.parse('http://127.0.0.1:${_serveur.port}/cantine/jeux/play.html?g=$id');
 
   /// Adresse du circuit des jeux.
   Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');

@@ -43,6 +43,7 @@ const etapesVisite = [
   EtapeVisite(cible: 'album', titre: 'Ton album', texte: 'Voici ton album. Tu y retrouves tes cartes, tes équipes, tes diplômes et la carte du monde.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.style_rounded),
   EtapeVisite(cible: 'ouvrir-recre', titre: 'La récré', texte: 'C\'est la récré ! Foot, basket, ping-pong, tennis ou billes : joue seul, ou avec un ami.', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.bleu, icone: Icons.sports_soccer_rounded),
   EtapeVisite(cible: 'ouvrir-avatar', titre: 'Ton avatar', texte: 'Ici, c\'est ton avatar. Habille-le, parle avec lui, et fais-toi des copains d\'école !', animation: Animations3D.coucou, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.face_rounded),
+  EtapeVisite(cible: 'ouvrir-cantine', titre: 'La cantine', texte: 'Ici, c\'est la cantine ! Regarde le menu du jour, cuisine avec tes parents, et prépare la liste de courses.', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.vert, icone: Icons.restaurant_rounded),
   EtapeVisite(titre: 'Les petites révisions', texte: 'Chaque jour, je te repose quelques questions déjà vues. C\'est comme ça qu\'on n\'oublie pas !', animation: Animations3D.reflechir, pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.replay_rounded),
   EtapeVisite(cible: 'onglet-0', titre: 'La petite maison', texte: 'La petite maison te ramène toujours ici, à l\'accueil. Si tu es perdu, appuie dessus !', animation: Animations3D.montrerEnBas, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.home_rounded),
   EtapeVisite(cible: 'onglet-1', titre: 'Mon école', texte: 'Ici, c\'est la carte de mon école. Choisis une classe, entre, et fais ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.bleu, icone: Icons.map_rounded),
@@ -159,7 +160,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     final defile = e == null ? null : Scrollable.maybeOf(e)?.position;
     final debut = widget.page && r != null && defile != null && defile.pixels + r.bottom < h;
     if (e != null && r != null && Scrollable.maybeOf(e) != null && (widget.page || r.top < 0 || r.bottom > h - 110)) {
-      await Scrollable.ensureVisible(e, alignment: !widget.page ? .5 : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
+      await Scrollable.ensureVisible(e, alignment: !widget.page ? (r.height > 150 ? .92 : .5) : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
       await WidgetsBinding.instance.endOfFrame;
       if (!mounted) return;
       _descendu = e;

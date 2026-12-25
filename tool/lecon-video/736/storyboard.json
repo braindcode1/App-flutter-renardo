@@ -1,0 +1,274 @@
+{
+ "num": 736,
+ "titre": "Les matières grasses",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-736.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 736",
+   "texte": "Bonjour ! Une goutte d'huile dans l'eau : elle flotte ! Curieux, non ? C'est parti !",
+   "image": "assets/images/cuisine/cours-736.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.52,
+     "texte": "Les matières grasses"
+    },
+    {
+     "type": "badge",
+     "au": 1.82,
+     "texte": "L'huile flotte !",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un peu de gras",
+   "texte": "Ton corps a besoin d'un peu de gras.",
+   "image": "cuisine-736-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "De bonnes huiles",
+   "texte": "Huile d'olive, colza ou noix : une petite quantité suffit !",
+   "image": "assets/images/cuisine/cours-736.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Olive",
+       0.435
+      ],
+      [
+       "Colza",
+       1.075
+      ],
+      [
+       "Noix",
+       1.695
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un litre d'huile est plus léger qu'un litre d'eau. Voilà pourquoi elle flotte !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "💧",
+     "texte": "L'huile flotte"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "L'huile vient de graines ou de fruits que l'on presse, et le beurre vient de la crème du lait. Des graisses se cachent dans les chips et les viennoiseries : c'est pour de temps en temps.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.56,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🧈",
+     "texte": "Huile et beurre",
+     "fin": 4.56
+    },
+    {
+     "type": "fait",
+     "au": 4.76,
+     "emoji": "🥐",
+     "texte": "Graisses cachées"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Il ne faut jamais manger de gras.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On peut faire de l'huile avec des noix.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Ton corps a besoin d'un peu de gras. Huile d'olive, colza ou noix : une petite quantité suffit !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.49,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-736-2",
+       "texte": "Un peu de gras",
+       "detail": "L'huile flotte !",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-736.webp",
+       "texte": "De bonnes huiles",
+       "detail": "Olive, Colza, Noix",
+       "au": 2.5
+      },
+      {
+       "emoji": "💧",
+       "texte": "Le savais-tu ?",
+       "detail": "L'huile flotte",
+       "au": 3.69
+      },
+      {
+       "emoji": "🧈",
+       "texte": "Et aussi",
+       "detail": "Huile et beurre",
+       "au": 4.89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-736.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

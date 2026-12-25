@@ -1,0 +1,270 @@
+{
+ "num": 742,
+ "titre": "Les vitamines et les minéraux",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-742.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 742",
+   "texte": "Bonjour ! Tout petits, invisibles et indispensables : qui sont-ils ? C'est parti !",
+   "image": "assets/images/cuisine/cours-742.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.9400000000000002,
+     "texte": "Les vitamines et les minéraux"
+    },
+    {
+     "type": "badge",
+     "au": 2.24,
+     "texte": "Tout petits",
+     "x": 0.362,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Minuscules et précieux",
+   "texte": "Vitamines et minéraux sont minuscules, mais indispensables.",
+   "image": "cuisine-742-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Varié et coloré",
+   "texte": "Pour les réunir tous, mange varié et coloré !",
+   "image": "assets/images/cuisine/cours-742.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Varié",
+       1.66
+      ],
+      [
+       "Coloré",
+       2.3
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Sans fruits ni légumes frais, les marins d'autrefois tombaient malades : il leur manquait la vitamine C.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "⛵",
+     "texte": "La vitamine C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Le calcium construit les os, et le fer aide le sang à transporter l'oxygène. Les comprimés de vitamines ne sont pas des bonbons : c'est le médecin qui décide.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.53,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🦴",
+     "texte": "Calcium et fer",
+     "fin": 4.53
+    },
+    {
+     "type": "fait",
+     "au": 4.73,
+     "emoji": "🩺",
+     "texte": "Le médecin décide"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les vitamines apportent beaucoup d'énergie.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Il existe treize vitamines.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Vitamines et minéraux sont minuscules, mais indispensables. Pour les réunir tous, mange varié et coloré !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.94,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-742-2",
+       "texte": "Minuscules et précieux",
+       "detail": "Tout petits",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-742.webp",
+       "texte": "Varié et coloré",
+       "detail": "Varié, Coloré",
+       "au": 2.72
+      },
+      {
+       "emoji": "⛵",
+       "texte": "Le savais-tu ?",
+       "detail": "La vitamine C",
+       "au": 4.14
+      },
+      {
+       "emoji": "🦴",
+       "texte": "Et aussi",
+       "detail": "Calcium et fer",
+       "au": 5.56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-742.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

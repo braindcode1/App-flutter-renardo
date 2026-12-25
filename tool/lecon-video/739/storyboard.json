@@ -1,0 +1,270 @@
+{
+ "num": 739,
+ "titre": "Les glucides, les sucres et l'amidon",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-739.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 739",
+   "texte": "Bonjour ! Un spaghetti et une fraise cachent la même famille. Laquelle ? C'est parti !",
+   "image": "assets/images/cuisine/cours-739.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.99,
+     "texte": "Les glucides, les sucres et l'amidon"
+    },
+    {
+     "type": "badge",
+     "au": 2.29,
+     "texte": "La même famille",
+     "x": 0.322,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Muscles et cerveau",
+   "texte": "Les glucides nourrissent tes muscles et ton cerveau.",
+   "image": "cuisine-739-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque jour",
+   "texte": "Chaque jour, choisis surtout des féculents et des fruits entiers.",
+   "image": "assets/images/cuisine/cours-739.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Féculents",
+       1.68
+      ],
+      [
+       "Fruits",
+       2.5
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Ton corps garde une petite réserve de sucre pour les longues parties de ballon.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "⚽",
+     "texte": "Une petite réserve"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "L'amidon est une longue chaîne de petits sucres : il faut du temps pour la couper. Les bonbons et les sodas contiennent des sucres ajoutés : ce sont de petits plaisirs.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.05,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "⛓️",
+     "texte": "Une longue chaîne",
+     "fin": 4.05
+    },
+    {
+     "type": "fait",
+     "au": 4.25,
+     "emoji": "🍬",
+     "texte": "Petits plaisirs"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un fruit entier et un bonbon apportent la même chose.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le glucose circule dans le sang.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Les glucides nourrissent tes muscles et ton cerveau. Chaque jour, choisis surtout des féculents et des fruits entiers.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.71,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-739-2",
+       "texte": "Muscles et cerveau",
+       "detail": "La même famille",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-739.webp",
+       "texte": "Chaque jour",
+       "detail": "Féculents, Fruits",
+       "au": 2.6
+      },
+      {
+       "emoji": "⚽",
+       "texte": "Le savais-tu ?",
+       "detail": "Une petite réserve",
+       "au": 3.91
+      },
+      {
+       "emoji": "⛓️",
+       "texte": "Et aussi",
+       "detail": "Une longue chaîne",
+       "au": 5.21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-739.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

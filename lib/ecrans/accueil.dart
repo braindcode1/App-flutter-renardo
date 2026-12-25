@@ -18,6 +18,7 @@ import '../widgets/renardeau3d.dart';
 import 'activite.dart';
 import 'aventure.dart';
 import 'album.dart';
+import 'cantine.dart';
 import 'enfants.dart';
 import 'jeux.dart';
 import 'livre.dart';
@@ -131,6 +132,8 @@ class Accueil extends StatelessWidget {
             const SizedBox(height: 14),
             Entree(ordre: 4, child: _CarteAlbum(album: Album(contenu, progres), onTap: album)),
             const SizedBox(height: 14),
+            Entree(ordre: 4, child: CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n))),
+            const SizedBox(height: 12),
             Entree(ordre: 4, child: CarteRecre(progres: progres)),
             const SizedBox(height: 12),
             Entree(ordre: 4, child: CarteRecre(progres: progres, avatar: true)),

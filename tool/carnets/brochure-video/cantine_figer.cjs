@@ -1,0 +1,2 @@
+// Les pages 16 et 17 en image : node cantine_figer.cjs <dossier>
+const { chromium } = require('playwright'); (async () => { const b = await chromium.launch(); for (const [t, n] of [[20.95, '16'], [29.9, '17']]) { const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1.6667 }); await p.goto('file://' + process.argv[2] + '/p16.html?nu=1'); await p.evaluate(() => pret()); await p.evaluate((x) => aller(x), t); await p.screenshot({ path: process.argv[2] + '/page-' + n + '.png' }); await p.close(); } await b.close(); })();

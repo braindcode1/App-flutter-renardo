@@ -106,6 +106,21 @@ const scenes = {
     });
     t.to(cartes, { y: '-=12', duration: 0.8, ease: 'sine.inOut', stagger: { each: 0.14, repeat: -1, yoyo: true } }, 3.4);
   },
+  // à la cantine : les plats arrivent en arc, et les aliments sautent autour de Riko
+  cantine(t) {
+    riko(t, 0.62);
+    const c = petit() * 0.31, plats = effectif.plats.map((p, i, tous) => {
+      const d = i - (tous.length - 1) / 2;
+      return image(`/cantine/r/${p}.webp`, c, c, { x: 0.5 + d * 0.2, y: 0.17 + d * d * 0.035, z: 4 - Math.round(Math.abs(d)) }, 'border-radius:50%;border:7px solid #fff;box-shadow:0 10px 22px #0005;');
+    });
+    t.from(plats, { y: -c, rotation: -200, scale: 0.3, duration: 0.9, ease: 'back.out(1.3)', stagger: 0.14 }, 0.1);
+    t.to(plats, { rotation: '+=8', y: '-=7', duration: 1.3, ease: 'sine.inOut', stagger: { each: 0.2, repeat: -1, yoyo: true } }, 1.8);
+    const h = petit() * 0.25, x = [0.09, 0.26, 0.42, 0.58, 0.74, 0.91], amis = effectif.aliments.map((a, i) => image(`/cantine/a/${a}.webp`, h, h, { x: x[i], y: i === 0 || i === 5 ? 0.68 : 0.89, z: 9 }, 'background-size:contain;filter:drop-shadow(0 6px 5px #0004);'));
+    amis.forEach((e, i) => {
+      t.from(e, { y: H() * 1.25, duration: 0.55, ease: 'power2.out' }, 1 + i * 0.22).fromTo(e, { scaleY: 0.72, scaleX: 1.2 }, { scaleY: 1, scaleX: 1, transformOrigin: '50% 100%', duration: 0.6, ease: 'elastic.out(1.2,.4)' }, 1.5 + i * 0.22);
+      t.to(e, { y: '-=16', duration: 0.38, ease: 'power1.out', yoyo: true, repeat: -1, repeatDelay: 0.25 }, 3.2 + i * 0.13);
+    });
+  },
   // les livres à imprimer s'ouvrent comme des pages
   carnets(t) {
     riko(t, 0.64);

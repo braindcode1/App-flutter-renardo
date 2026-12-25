@@ -13,7 +13,9 @@ import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/jeu_du_cours.dart';
+import 'activite.dart';
 import 'atelier.dart';
+import 'cantine.dart';
 import 'fiche_jeu.dart';
 import 'recre.dart';
 
@@ -254,6 +256,7 @@ class _StoreJeuxState extends State<StoreJeux> {
     return [
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: BandeauCreer(progres: progres))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteRecre(progres: progres))),
+      b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n)))),
       b(const TitreRang('À la une')),
       b(SizedBox(
         height: 180 + MediaQuery.textScalerOf(context).scale(66),

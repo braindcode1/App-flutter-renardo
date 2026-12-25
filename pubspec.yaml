@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.19.0+22
+version: 1.20.0+23
 
 environment:
   sdk: ^3.10.0
@@ -101,6 +101,22 @@ flutter:
     - assets/images/terre/
     - assets/images/sport/
     - assets/images/geographie/
+    - assets/cantine/
+    - assets/cantine/a/
+    - assets/cantine/i/
+    - assets/cantine/jeux/
+    - assets/cantine/jeux/fonts/
+    - assets/cantine/jeux/games/atelier-patisserie/
+    - assets/cantine/jeux/games/crepe-party/
+    - assets/cantine/jeux/games/devine-le-vegefruit/
+    - assets/cantine/jeux/games/devine-le-vegefruit/img/
+    - assets/cantine/jeux/games/panier-malin/
+    - assets/cantine/jeux/games/pizza-creator/
+    - assets/cantine/jeux/games/poke-bowl-art/
+    - assets/cantine/jeux/games/potager-du-chef/
+    - assets/cantine/jeux/games/recette-secrete/
+    - assets/cantine/persos/
+    - assets/cantine/r/
   fonts:
     - family: Musique
       fonts:

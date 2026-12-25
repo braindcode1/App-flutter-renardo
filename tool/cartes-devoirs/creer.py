@@ -2,7 +2,7 @@
 
 Sources : arbres.txt et fleurs.txt (nom|nom latin|où|à savoir), materiel.txt (nom|à savoir, par rayon), jeu.txt (les
 22 objets du jeu des éléments : sorte|cle|niveau|prix|nom|à savoir). L'ordre est stable : une leçon garde sa carte.
-Les leçons 564 à 569 (Mon corps et les autres) et 630 à 726 ont leur carte écrite dans monde.txt, avec son numéro.
+Les leçons 564 à 569 (Mon corps et les autres) et 630 à 750 ont leur carte écrite dans monde.txt, avec son numéro.
 """
 import json, os, re, unicodedata
 ICI = os.path.dirname(os.path.abspath(__file__)); RAC = os.path.join(ICI, '..', '..')
