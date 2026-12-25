@@ -1,0 +1,29 @@
+{
+ "titre": "La recette pour la baleine",
+ "lecon": 170,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, une baleine vient dîner. Il va falloir une grande poêle.",
+  "n1": { "texte": "Une crêpe demande 2 œufs pour 4 personnes.", "voix": "cours-170", "phrases": [1] },
+  "n2": "Pour une baleine, on ne sait pas. Personne n'a osé demander.",
+  "n3": "Vingt œufs, et toujours aussi peu de farine. La crêpe quitte la poêle.",
+  "n4": { "texte": "Quand deux quantités sont proportionnelles, si l'une double, l'autre double aussi.", "voix": "cours-170", "phrases": [4] },
+  "n5": "La baleine a tout mangé. Enfin, presque. Elle a laissé une part."
+ },
+ "Bruno": {
+  "b1": "Pour une baleine ? Des œufs ! Encore des œufs !",
+  "b2": "Reviens ! Tu n'es pas cuite !"
+ },
+ "Noé": {
+  "o1": "Madame la baleine, vous mangez comme combien de personnes ?",
+  "o2": "Quarante ! C'est dix fois quatre."
+ },
+ "Lina": {
+  "l1": "Dix fois plus de monde, dix fois plus de tout ! Même la farine."
+ },
+ "Dame Tempête": {
+  "t1": "Une part… pour moi ? Elle est encore chaude."
+ },
+ "Solène": {
+  "s1": "Compter pour tous, c'est n'oublier personne."
+ }
+}
