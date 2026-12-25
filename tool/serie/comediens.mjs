@@ -35,6 +35,7 @@ export const COMEDIENS = {
   'Dame Tempête': { surnom: 'Elle mélange tout, même ses chagrins', id: 'tempete', fait: p => objet('tempete_s05', p, { borne: 50, tetu: false }), decor: ['mer', .62], saute: .1 },
   Verre: { surnom: 'Il se casse pour un rien', id: 'verre', fait: p => objet('matiere_s05', p, { en: 'verre', h: 1, humeur: 'joie', borne: 50, tetu: false }), decor: ['scene-fete', .6], ton: 'soir', saute: .1 },
   Bois: { surnom: 'Avant, c\'était un arbre', id: 'bois', fait: p => objet('matiere_s05', p, { en: 'bois', h: 1, humeur: 'joie', borne: 50, tetu: false }), decor: ['scene-fete', .6], ton: 'soir', saute: .1 },
+  Orange: { surnom: 'Elle a un gilet dans la peau', id: 'orange', fait: p => objet('orange_s05', p, { h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['mer', .62], saute: .14 },
   Bouteille: { surnom: 'Elle est pleine depuis toujours', id: 'bouteille', fait: p => objet('bouteille_s05', p, { h: 1, etat: 'air', humeur: 'joie', borne: 50, tetu: false }), decor: ['laboratoire', .57], saute: .12 },
   Huile: { surnom: 'Il flotte, et il le sait', id: 'huile', fait: p => objet('frere_s05e06', p, { c: 'huile', h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .1 },
   Vinaigre: { surnom: 'Il pique, mais il t\'aime bien', id: 'vinaigre', fait: p => objet('frere_s05e06', p, { c: 'vinaigre', h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .12 },
