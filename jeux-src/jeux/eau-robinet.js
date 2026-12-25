@@ -13,7 +13,7 @@ const ETAPES = [
 ];
 const place = (i) => [i < 4 ? 48 + i * 88 : 48 + (7 - i) * 88, i < 4 ? 46 : 136];
 function chemin(n) {
-  let s = '';
+  let s = '<rect width="360" height="184" rx="12" fill="#ECF7FB"/><path d="M0 94H360" stroke="#B5D9E7" stroke-dasharray="4 7"/>';
   for (let i = 0; i < 7; i++) { const [a, b] = place(i), [c, d] = place(i + 1); s += `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${i < n - 1 ? '#2864B7' : '#C9D3DE'}" stroke-width="10" stroke-linecap="round"/>`; }
   return s + ETAPES.map(([, nom], i) => { const [x, y] = place(i), fait = i < n; const mots = nom.replace(/^L[ea’s]+ ?/, '').split(' '); return `<circle cx="${x}" cy="${y}" r="20" fill="${fait ? '#2864B7' : '#fff'}" stroke="#23324A" stroke-width="3"/><text x="${x}" y="${y + 7}" font-size="19" font-weight="800" fill="${fait ? '#fff' : '#23324A'}">${i + 1}</text>${fait ? `<text x="${x}" y="${y + 35}" font-size="12.5" font-weight="700" fill="#23324A">${mots.join(' ')}</text>` : ''}`; }).join('');
 }
@@ -27,6 +27,15 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerPanneau(api, { ami: ['objet', 'nuage', 1], sol: '#2864B7', haut: 44 });
+    const {THREE,scene}=api;
+    const mat=color=>new THREE.MeshLambertMaterial({color});
+    // Château d'eau miniature et un tuyau, derrière le guide.
+    const poser=(geo,ma,x,y,z)=>{const o=new THREE.Mesh(geo,ma);o.position.set(x,y,z);scene.add(o);return o;};
+    const acier=mat('#99ABBB'),bleu=mat('#478CC6');
+    poser(new THREE.CylinderGeometry(.12,.19,.95,12),acier,-1.72,.47,-.92);
+    poser(new THREE.CylinderGeometry(.35,.25,.35,22),bleu,-1.72,1.06,-.92);
+    poser(new THREE.ConeGeometry(.37,.14,22),acier,-1.72,1.30,-.92);
+    poser(new THREE.CylinderGeometry(.06,.06,.65,12).rotateZ(Math.PI/2),bleu,-1.42,.13,-.7);
     const TOTAL = 11;
     return m.lancer(async () => {
       hud.consigne('Le voyage de l’eau');
@@ -49,8 +58,14 @@ export default {
         const ou = api.hasard(3), perte = 10 * (1 + api.hasard(4)), v = [0, 1, 2, 3].map((i) => (i > ou ? 100 - perte : 100));
         hud.consigne(`Fuite ${f + 1} / 3`);
         hud.question('L’eau coule de gauche à droite. Lis les compteurs : quel tuyau fuit ?');
-        m.panneau(dessin('0 30 360 104', compteurs(v)) + boutons(['A', 'B', 'C'].map((c) => [c, `Tuyau ${c}`]), { hauteur: 78, taille: 22 }));
-        const bien = await m.reponse('ABC'[ou], (x) => { const i = 'ABC'.indexOf(x); return `Tuyau ${x} : ${v[i]} litres entrent et ${v[i + 1]} sortent. Rien n’est perdu ici.`; });
+        m.panneau(dessin('0 30 360 104', compteurs(v)) + boutons(['A', 'B', 'C'].map((c) => [c, `Tuyau ${c}`]), { hauteur: 64, taille: 20 }) + boutons([['debit','Comparer les compteurs','#0E7490']],{hauteur:46,taille:17}));
+        let bien=true;
+        for(;;){const x=await m.clic(null,'ABC'[ou]);
+          if(x==='ABC'[ou])break;
+          if(x==='debit'){hud.question('Compare les nombres de deux compteurs voisins : une baisse indique une fuite.');m.bouton(x).disabled=true;continue;}
+          const i='ABC'.indexOf(x);bien=false;m.bouton(x).disabled=true;m.verdict(false,`Tuyau ${x} : ${v[i]} litres entrent et ${v[i+1]} sortent. Rien n’est perdu ici.`);
+        }
+        m.bouton('ABC'[ou]).classList.add('juste');
         m.verdict(true, `Réparé ! ${perte} litres se perdaient dans ce tuyau.`);
         m.manche(bien, TOTAL);
         await api.attendre(2.4);

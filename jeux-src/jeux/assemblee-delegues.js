@@ -20,6 +20,12 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerPanneau(api, { ami: ['animal', 'herisson', 1], sol: '#2864B7', haut: 46 });
+    const {THREE,scene}=api;
+    // Trois dossiers de délégués sur un pupitre : chacun a une place.
+    const mat=color=>new THREE.MeshLambertMaterial({color});
+    const poser=(geo,ma,x,y,z)=>{const o=new THREE.Mesh(geo,ma);o.position.set(x,y,z);scene.add(o);return o;};
+    poser(new THREE.BoxGeometry(2.5,.12,.40),mat('#9C6D40'),0,.50,-1.23);
+    [-1,0,1].forEach((x,i)=>{poser(new THREE.BoxGeometry(.34,.08,.26),mat(['#2864B7','#7754BC','#0E7490'][i]),x,.60,-1.23);poser(new THREE.CylinderGeometry(.035,.035,.43,8),mat('#967043'),x,.25,-1.23);});
     return m.lancer(async () => {
       hud.consigne('Le conseil des délégués');
       hud.question('Tu es délégué. Écoute chaque demande, puis cherche ce qui est bon pour tous.');
@@ -28,7 +34,7 @@ export default {
         hud.consigne(`Conseil ${i + 1} / ${CONSEILS.length}`);
         hud.question(probleme);
         const lus = new Set();
-        const montrer = (dit) => m.panneau(`<div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:center;font-size:22px">${dit}</div>${boutons(demandes.map(([nom], j) => [`d${j}`, `${lus.has(j) ? '✓ ' : ''}${nom}`]), { hauteur: 76, taille: 19 })}`);
+        const montrer = (dit) => m.panneau(`<div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:center;font-size:20px;border:3px solid #D3B783;background:linear-gradient(180deg,#FFFCF1,#EADBC1)"><div style="display:flex;justify-content:center;gap:12px;margin-bottom:8px">${demandes.map((_,j)=>`<span style="display:inline-block;width:19px;height:19px;border-radius:50%;background:${lus.has(j)?'#2E8B57':'#C2B49A'};border:2px solid #fff"></span>`).join('')}</div>${dit}</div>${boutons(demandes.map(([nom], j) => [`d${j}`, `${lus.has(j) ? '✓ ' : ''}${nom}`]), { hauteur: 76, taille: 19 })}`);
         montrer('Donne la parole à chacun : touche les prénoms.');
         while (lus.size < 3) {
           const j = Number((await m.clic(null, `d${[0, 1, 2].find((n) => !lus.has(n))}`)).slice(1));
@@ -39,8 +45,15 @@ export default {
         await api.attendre(0.8);
         hud.question('Quelle décision sert l’intérêt général ?');
         const ordre = api.melanger([0, 1, 2]);
-        m.panneau(`<div style="flex:1"></div>${boutons(ordre.map((n) => [`p${n}`, propositions[n][0]]), { colonnes: 1, hauteur: 86, taille: 20 })}`);
-        const bien = await m.reponse('p0', (k) => propositions[Number(k.slice(1))][1]);
+        const voter = () => m.panneau(`${boutons(ordre.map((n) => [`p${n}`, propositions[n][0]]), { colonnes: 1, hauteur: 65, taille: 18 })}${boutons([['carnet','Relire les trois demandes','#7754BC']],{hauteur:48,taille:17})}`);
+        voter();let bien=true;
+        for(;;){const k=await m.clic(null,'p0');if(k==='p0')break;
+          if(k==='carnet'){
+            m.panneau(`<div class="carte" style="font-size:15px;overflow:auto;flex:1;border:3px solid #D3B783">${demandes.map(([nom,texte])=>`<div style="padding:3px;border-bottom:1px solid #D5CCB5"><b>${nom}</b> : ${texte}</div>`).join('')}</div>${boutons([['retour','Revenir au vote','#2E8B57']],{hauteur:48,taille:17})}`);
+            await m.clic(['retour']);voter();continue;
+          }
+          bien=false;m.bouton(k).disabled=true;m.verdict(false,propositions[Number(k.slice(1))][1]);
+        }
         m.verdict(true, propositions[0][1]);
         m.manche(bien, CONSEILS.length);
         await api.attendre(3.2);

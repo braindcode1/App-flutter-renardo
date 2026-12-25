@@ -71,6 +71,9 @@ export default {
     for (const [s, de, a] of ARCS) secteur(de, a, 512, SAISONS[s][1]);
     x.strokeStyle = '#FFF8EC'; x.lineWidth = 6;
     for (let k = 0; k < 12; k++) { x.beginPath(); x.moveTo(0, 0); x.lineTo(512 * Math.cos(angle(k)), 512 * Math.sin(angle(k))); x.stroke(); }
+    // Fine graduation claire pour séparer les mois et repérer le défilement.
+    x.strokeStyle='#EBD6A3';x.lineWidth=3;
+    for(let k=0;k<48;k++){const a=angle(k/4);x.beginPath();x.moveTo(500*Math.cos(a),500*Math.sin(a));x.lineTo((k%4?489:477)*Math.cos(a),(k%4?489:477)*Math.sin(a));x.stroke();}
     x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle';
     const courbe = (texte, p, r, taille) => { // lettre par lettre, le long du bord
       x.font = `800 ${taille}px Baloo2, system-ui, sans-serif`;
@@ -148,8 +151,11 @@ export default {
         const autres = api.melanger(saison ? Object.keys(SAISONS).filter((s) => s !== f.bon) : MOIS.map((_, k) => k).filter((k) => Math.min((k - f.bon + 12) % 12, (f.bon - k + 12) % 12) > 1)).slice(0, 2);
         const choix = saison ? Object.keys(SAISONS).filter((s) => s === f.bon || autres.includes(s)) : [f.bon, ...autres].sort((a, b) => a - b);
         const taille = innerWidth < 380 || (couche && innerWidth < 800) ? 16 : 20;
-        m.panneau(`<div class="carte nom">${f.nom}</div>${boutons(choix.map((k) => (saison ? [k, SAISONS[k][0], SAISONS[k][1]] : [k, Cap(MOIS[k])])), { hauteur: hauteur(100), taille })}`);
-        const bien = await m.reponse(String(f.bon), (k) => f.indice);
+        m.panneau(`<div class="carte nom">${f.nom}</div>${boutons(choix.map((k) => (saison ? [k, SAISONS[k][0], SAISONS[k][1]] : [k, Cap(MOIS[k])])), { hauteur: hauteur(82), taille })}${boutons([['indice','Indice du calendrier','#7754BC']],{hauteur:36,taille:15})}`);
+        let bien=true;for(;;){const k=await m.clic(null,String(f.bon));if(k===String(f.bon))break;
+          if(k==='indice'){hud.question(f.indice);m.bouton(k).disabled=true;continue;}
+          bien=false;m.bouton(k).disabled=true;m.verdict(false,f.indice);
+        }
         m.manche(bien, TOTAL);
         m.verdict(true, f.dit);
         await poser(id);
