@@ -1,4 +1,5 @@
-"""Inscrit les films compressés dans le livre des histoires (assets/data/histoires.json) et dans le catalogue du site.
+"""Inscrit les films compressés dans le livre des histoires (assets/data/histoires.json) et dans celui du site (src/data/histoires.json).
+Un film déposé dans Lovable (src/assets/serie/serie-s01e04.mp4) s'ajoute tout seul au catalogue du site : ce programme n'est utile que pour l'inscrire aussi dans l'application.
 python3 tool/serie/films.py <dossier : serie-s01e01.mp4, teaser-s01e02.mp4…> <liens.json : {"serie-s01e01.mp4": "/__l5e/…"}> [<dépôt du site>]"""
 import glob, hashlib, json, os, re, shutil, subprocess as sp, sys, time
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../'); D, liens = sys.argv[1], json.load(open(sys.argv[2])); A = R + 'assets/data/histoires.json'
@@ -11,4 +12,4 @@ for f in sorted(glob.glob(D + '/*.mp4')):
     if m[1] == 'serie' and 'sequences' in S.get(m[2], {}): x['sequences'] = S[m[2]]['sequences']
     E[m[2]]['film' if m[1] == 'serie' else 'teaser'] = x; print(n, x)
 j['version'] = int(time.strftime('%Y%m%d%H%M')); json.dump(j, open(A, 'w'), ensure_ascii=False, indent=1)
-if len(sys.argv) > 3: os.makedirs(sys.argv[3] + '/public/serie', exist_ok=True); shutil.copy(A, sys.argv[3] + '/public/serie/catalogue.json')
+if len(sys.argv) > 3: shutil.copy(A, sys.argv[3] + '/src/data/histoires.json')
