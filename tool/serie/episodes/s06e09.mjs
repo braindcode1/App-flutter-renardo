@@ -18,7 +18,7 @@ export default {
     { // 2. Pour la vue
       ...vue, persos: { haie: objet('haie_s06', [0, -1.5], { l: 7, H: 1.95 }), banc: objet('banc_s06', [0, .3], { borne: 180, ry: dos }), crabe: crabe([.4, .32, .14], { borne: 180, ry: dos }), marin: marin() },
       script: [
-        { plan: [[0, .3, .6]], type: 'large', zoom: 1.5, avance: .25 }, { attend: .5 }, { dit: 'n3', a: false, pause: .3 }, { son: new URL('../sons/question_s06.mp3', import.meta.url).pathname, v: .4 }, { attend: 2 },
+        { plan: [[0, .3, .75]], type: 'large', zoom: 2.3, avance: .15 }, { attend: .5 }, { dit: 'n3', a: false, pause: .3 }, { son: new URL('../sons/question_s06.mp3', import.meta.url).pathname, v: .4 }, { attend: 2 },
       ] },
     { // 3. Un coquillage ?
       ...jardin, persos: { ...banc('u0'), ...assis(), ...tasses(), piece: objet('coquillage_s06', [1.25, .62, .5]), noe: eleve('noe', [2.9, .5], joie), lina: eleve('lina', [3.5, .35], joie) },
