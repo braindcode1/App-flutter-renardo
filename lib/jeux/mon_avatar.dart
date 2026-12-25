@@ -19,8 +19,8 @@ Future<Uint8List> fichierAvatar(Eleve e, Tenue tenue, {AssetBundle? bundle, int 
 }
 
 /// [morceaux] : l'élève, son pull, ce qui est commun à tous, les accessoires, les gestes (tool/avatar/gestes.mjs).
-Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissance = 0}) {
-  final h = habiller(morceaux[0], e, tenue, accessoires: morceaux[3], accessoiresPlus: morceaux.length > 5 ? morceaux[5] : null, regards: morceaux.length > 8 ? morceaux[8] : null, croissance: croissance), n = ByteData.sublistView(h.debut).getUint32(12, Endian.little);
+Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
+  final h = habiller(morceaux[0], e, tenue, accessoires: morceaux[3], accessoiresPlus: morceaux.length > 5 ? morceaux[5] : null, regards: morceaux.length > 8 ? morceaux[8] : null, croissance: croissance, portraitV12: portraitV12), n = ByteData.sublistView(h.debut).getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(h.debut, 20, 20 + n))) as Map<String, dynamic>;
   final tampon = BytesBuilder(copy: false)..add(Uint8List.sublistView(h.debut, 28 + n))..add(morceaux[1])..add(poidsCommuns(h.debut,morceaux[1],morceaux[2]))..add(h.fin);
   final vues = (g['bufferViews'] as List).cast<Map<String, dynamic>>(), acces = (g['accessors'] as List).cast<Map<String, dynamic>>();

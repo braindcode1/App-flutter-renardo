@@ -4,6 +4,7 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/eleves.dart';
+import 'package:renardeau/jeux/mon_avatar.dart';
 
 final _acc = File('assets/3d/eleves/accessoires.bin').readAsBytesSync();
 final _plus = File('assets/3d/eleves/accessoires-plus.bin').readAsBytesSync();
@@ -74,6 +75,12 @@ class G {
     final width =
         {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4, 'MAT4': 16}[a['type']]! *
         size;
+    if (stride(i, width) == width)
+      return Uint8List.sublistView(
+        b,
+        off(i),
+        off(i) + width * (a['count'] as int),
+      );
     return [
       for (var k = 0; k < a['count']; k++)
         ...b.sublist(
@@ -207,4 +214,39 @@ void main() {
       }
     },
   );
+  test('export Dart 150 clips : pistes binaires identiques en V12 opt-in', () {
+    final e = eleves.firstWhere((e) => e.id == 'kenji');
+    final tenue = e.tenue;
+    Uint8List lire(String id) =>
+        File('assets/3d/eleves/$id.bin').readAsBytesSync();
+    final parts = [
+      lire(e.id),
+      lire('pull-${tenue.pull}'),
+      lire('commun'),
+      lire('accessoires'),
+      lire('gestes-avatar'),
+      lire('accessoires-plus'),
+      lire('gestes-studio'),
+      lire('visages-avatar'),
+      lire('regards'),
+    ];
+    final a = G(assembler(e, tenue, parts, croissance: 3, portraitV12: false));
+    final b = G(assembler(e, tenue, parts, croissance: 3, portraitV12: true));
+    sameTopology(a, b, 'Kenji 150 clips');
+    final aa = a.j['animations'] as List, bb = b.j['animations'] as List;
+    expect(aa, hasLength(150));
+    for (var i = 0; i < aa.length; i++) {
+      final s = aa[i]['samplers'] as List, t = bb[i]['samplers'] as List;
+      for (var j = 0; j < s.length; j++)
+        for (final k in ['input', 'output']) {
+          final x = a.raw(s[j][k]), y = b.raw(t[j][k]);
+          expect(x.length, y.length, reason: 'clip $i sampler $j');
+          for (var n = 0; n < x.length; n++) {
+            if (x[n] != y[n]) fail('Clip $i sampler $j $k changed');
+          }
+        }
+    }
+    if (Platform.environment['RIKO_MOBILE_EXPORT'] case final f?)
+      File(f).writeAsBytesSync(b.b);
+  });
 }
