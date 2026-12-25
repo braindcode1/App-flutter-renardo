@@ -6,6 +6,9 @@
   "n2": "Mais quelqu'un, derrière la montagne, avait tout entendu.",
   "n3": { "texte": "Un solide garde sa forme et un liquide coule. Un gaz, comme l'air, prend toute la place.", "voix": "cours-217", "phrases": [2, 3] },
   "n4": { "texte": "Un liquide prend la forme du récipient.", "voix": "quiz-217-3" },
+  "n6": { "texte": "Quand l'eau s'évapore, elle devient de la vapeur d'eau, un gaz invisible.", "voix": "cours-226", "phrases": [3], "coupe": [2.95, 7.25] },
+  "n7": { "texte": "Quand la vapeur d'eau touche une surface froide, elle redevient liquide.", "voix": "cours-229", "phrases": [3], "coupe": [4.9, 8.53] },
+  "n8": { "texte": "Un glaçon, de l'eau, de la vapeur… c'est toujours la même eau qui change d'habit !", "voix": "cours-228", "phrases": [1, 2] },
   "n5": "Le lendemain, sur la table, il ne restait qu'un petit mot : parti en vacances. Signé, le verre.",
   "annonce": "Dimanche prochain, un canard très poli est coincé dans la glace !"
  },
@@ -15,7 +18,7 @@
   "p3": "Aaah… Je coule ! Ça va beaucoup mieux.",
   "p4": "Oh ! Je deviens légère… légère…",
   "p5": "Ici ! Et là ! Et derrière ton oreille !",
-  "p6": "La glace, la goutte, la vapeur : c'est toujours moi ! J'ai trois habits pour voyager !",
+  "p6": "J'ai trois habits pour voyager !",
   "p7": "Tu viens avec nous ?"
  },
  "Dame Tempête": {
@@ -26,12 +29,20 @@
  "Noé": {
   "o1": "Les glaçons s'envolent ! Et la vapeur me tombe sur les pieds !",
   "o2": "Toi, la vapeur, tu es un gaz ! Va partout, mais pas sur mes chaussures !",
-  "o3": "Perle ? Où es-tu ?"
+  "o3": "Perle ? Où es-tu ?",
+  "o4": { "texte": "Attention, je m'envole !", "voix": "avatar-garcon-avion" },
+  "o5": { "texte": "Abracadabra !", "voix": "avatar-garcon-magie" },
+  "o6": { "texte": "Un, deux, trois, quatre, cinq !", "voix": "avatar-garcon-compter" },
+  "o7": { "texte": "C'est trop drôle !", "voix": "avatar-garcon-drole" },
+  "o8": { "texte": "Je n'ai pas compris.", "voix": "avatar-garcon-pas-compris" }
  },
  "Lina": {
   "l1": { "texte": "J'ai une idée !", "voix": "avatar-fille-idee" },
   "l2": "Glaçon, tu es un solide. Tu gardes ta forme, et tu redescends !",
-  "l3": "Elle est devenue un gaz. On ne la voit plus, mais elle est là."
+  "l4": { "texte": "Attends !", "voix": "avatar-fille-attends" },
+  "l5": { "texte": "Ah, j'ai compris !", "voix": "avatar-fille-compris" },
+  "l6": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" },
+  "l7": { "texte": "À demain !", "voix": "avatar-fille-a-demain" }
  },
  "Riko": {
   "r1": "C'est toujours de l'eau ! Rappelez à chacune ce qu'elle est."
