@@ -59,11 +59,14 @@ export function creerPoses(S, plan) {
     if (!await mettre(l, 'restaurant', 0, -1.5, 0, 0)) return; const mur = (x, z, r) => S.mur(...place(l, x, z), r);
     for (let x = -5; x < 5.6; x += 1.6) { mur(x, -3.4, 0.75); mur(x, -9.2, 0.8); } for (const a of [-1, 1]) for (let z = -8; z < -3.6; z += 1.6) mur(a * 5.8, z, 0.8); for (const [x, z] of [[-3.6, 0.7], [0.2, 2.1], [3.7, 0.2]]) mur(x, z, 1.25);
     const marche = await brut('marche'); if (marche && la()) { S.poser(marche, ...place(l, -11.2, 5), l.cap + 1.15); for (const [x, z] of [[-13.2, 7.4], [-12.2, 5], [-11, 2.4]]) mur(x, z, 1.5); }
+    { const [x, z] = place(l, -8.2, 6.2); S.objet(x, z, 2.4, ['Ouvrir', 'Ma liste de courses'], () => { sons.clic(); S.envoyer('cantine', { ou: 'courses' }); }, { icone: 'livre', type: 'courses' }); }
     const p = await charger('/3d/renardeau.glb?perso=fraise').catch(() => null); if (!la()) return; const [cx, cz] = place(l, -0.9, -4.6);
     if (p) { const c = cloner(p.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.95), mx = new AnimationMixer(o), a = p.animations.find((q) => q.name === 'Wave_One_Hand') || p.animations[0]; S.poser(o, cx, cz, l.cap, 0.26); o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); if (a) mx.clipAction(a).play(); monde.mixers.push(mx); monde.lointains.push({ o, m: mx, d: 60, x: cx, z: cz }); }
     const enseigne = S.horsFilm(S.texte('Le restaurant', 'chez Fraisie', S.couleur(l.pays))); enseigne.position.set(l.x, plan.hauteur(l.x, l.z) + 11, l.z); monde.groupe.add(enseigne); let assiette = null;
     const [ox, oz] = place(l, -0.9, -1.6); S.objet(ox, oz, 2.4, ['Commander', 'Le restaurant'], async () => {
-      sons.clic(); const r = await S.dialogue('Fraisie', "Bienvenue au restaurant ! Qu'est-ce qui te ferait plaisir ?", CARTE.map((c) => c[0])), c = CARTE[r]; if (!c || !la()) return;
+      sons.clic(); const k = await S.dialogue('Fraisie', 'Bienvenue au restaurant ! Que veux-tu faire ?', ['Manger quelque chose', 'Voir les menus du jour', 'Partir au pays Gourmand']); if (!la()) return;
+      if (k === 1) return S.envoyer('cantine', { ou: 'menus' }); if (k === 2) return S.aller('gourmand'); if (k !== 0) return;
+      const r = await S.dialogue('Fraisie', "Qu'est-ce qui te ferait plaisir ?", CARTE.map((c) => c[0])), c = CARTE[r]; if (!c || !la()) return;
       if (assiette) monde.groupe.remove(assiette); assiette = await brut(c[1]); if (assiette && la()) { S.poser(assiette, ...place(l, -0.1, -3.2), l.cap); assiette.position.y = plan.hauteur(l.x, l.z) + 1.47; assiette.scale.setScalar(1.15); l.la?.g.push(assiette); }
       S.soigner(); sons.fanfare(); S.geste('Victory_Cheer'); S.eclabousser(ox, plan.hauteur(ox, oz) + 2, oz, '#ffd84a', 16); await S.dialogue('Fraisie', `${c[2]} Et voilà, tu as retrouvé toutes tes forces.`, ['Merci !']);
     }, { icone: 'maison', type: 'restaurant' });

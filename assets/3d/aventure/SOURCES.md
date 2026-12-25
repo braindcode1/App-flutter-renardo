@@ -11,6 +11,7 @@ Modèles **fabriqués pour ce projet** en code avec Blender (`tool/blender/ateli
 | `maison-1..6`, `poteau`, `socle` (refaits, ne viennent plus de Kenney) | `decors_e.py` |
 | `ruisseau`, `etang` | `decors_f.py` |
 | `restaurant`, `marche`, `plat-*` | `decors_g.py` : bâtiment fait ici ; objets de cuisine, étals et vélo venus du jeu de restaurant de FoodEatUp (modélisés en code Blender pour FoodEatUp, même propriétaire) ; plats : Kenney « Food Kit », CC0 (https://kenney.nl) |
+| `chateau-gateau`, `fete-jeux`, `potager`, `geant-*` (le pays Gourmand) | `decors_h.py`, quelques objets de FoodEatUp comme ci-dessus |
 
 Faits avec **Meshy** (texte vers 3D, `meshy-t2.5`, compte du propriétaire du projet, décembre 2026, 15 crédits chacun), puis `preparer-meshy.mjs` : `chateau-princesse` et `repere-eau-2`. Droits : ceux de l'abonnement Meshy du compte.
 

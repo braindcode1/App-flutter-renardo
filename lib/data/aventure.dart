@@ -172,7 +172,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 }
 
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
-Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) {
+Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, Map<String, Object?>? gourmand}) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
   bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
@@ -189,6 +189,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     // ses propres jeux, à poser en panneaux dans le décor de son île
     'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
     'jeux': jeuxAventure(contenu, progres),
+    // la cantine du jour, quand l'enfant est parti au pays Gourmand
+    'gourmand': ?gourmand,
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {

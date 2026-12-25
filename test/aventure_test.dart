@@ -5,8 +5,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
+import 'package:renardeau/data/cantine.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/gourmand.dart';
 import 'package:renardeau/data/histoires.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
@@ -14,7 +16,12 @@ import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/aventure.dart';
+import 'package:renardeau/ecrans/cantine.dart';
+import 'package:renardeau/ecrans/courses.dart';
+import 'package:renardeau/ecrans/cuisiner.dart';
 import 'package:renardeau/ecrans/kits.dart';
+import 'package:renardeau/ecrans/mini_jeux.dart';
+import 'package:renardeau/ecrans/recettes.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
@@ -202,6 +209,61 @@ void main() {
     await t.tap(find.byKey(const Key('piece-Porte des parents')));
     await t.pumpAndSettle();
     expect(onglet, 4);
+  });
+
+  test('le pays Gourmand montre la vraie cantine, chaque jour de l\'année', () async {
+    final c = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
+    Cantine.prete = c;
+    final p = await avec();
+    expect(EtatAventure.mondesConnus, contains('gourmand'));
+    await Gourmand.charger(p);
+    for (var i = 0; i < 365; i++) {
+      final d = DateTime(2026, 1, 1 + i), g = Gourmand.donnees(p, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)], date: d)!;
+      List<Map<String, Object?>> l(String cle) => (g[cle]! as List).cast<Map<String, Object?>>();
+      expect({for (final r in l('recettes')) r['id']}, hasLength(5));
+      expect({for (final a in l('saison')) a['id']}, hasLength(5), reason: '$d');
+      expect([for (final a in l('saison')) c.alimentDe[a['id']]!.deSaison(d)], everyElement(isTrue));
+      expect(l('repas'), hasLength(4));
+      for (final x in [for (final r in l('recettes')) c.parId[r['id']]!.image, for (final a in l('saison')) c.alimentDe[a['id']]!.image, for (final r in l('repas')) r['recette'] != null ? c.parId[r['recette']]!.image : c.alimentDe[r['aliment']]!.image]) {
+        expect(File(x).existsSync(), isTrue, reason: x);
+      }
+    }
+    final d = DateTime(2026, 6, 3), r = Gourmand.recettesDuJour(c, d).first;
+    await CartesRecettes.gagner(p, r, enVrai: true);
+    final g = Gourmand.donnees(p, jeux: const [], date: d)!;
+    expect((g['recettes']! as List).first, {'id': r.id, 'nom': r.nom, 'metal': 'or'});
+    expect(g['cuisinees'], 1);
+  });
+
+  testWidgets('chaque pierre du pays Gourmand ouvre sa page de la cantine', (t) async {
+    t.view.physicalSize = const Size(1080, 2340);
+    t.view.devicePixelRatio = 2.625;
+    addTearDown(t.view.reset);
+    final k = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
+    Cantine.prete = k;
+    final p = await avec(), c = ControleurAventure();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpAndSettle();
+    final e = t.state<EcranAventureState>(find.byType(EcranAventure)), avant = c.journal.length;
+    e.recevoir({'type': 'cantine', 'ou': 'donnees'});
+    await t.runAsync(() => Gourmand.charger(p));
+    await t.pumpAndSettle();
+    expect(c.journal.skip(avant).where((x) => x.contains('"gourmand"')), isNotEmpty);
+    for (final (ou, id, page) in [('recettes', null, EcranRecettes), ('recette', k.recettes.first.id, EcranRecette), ('cartes', null, EcranRecettes), ('menus', null, EcranSemaine), ('journee', 1, EcranJournee), ('courses', null, EcranCourses), ('aliments', null, EcranAliments), ('aliment', k.aliments.first.id, EcranAliment), ('cuisiner', null, EcranCuisiner), ('pays', null, EcranPays), ('minijeu', 'panier-malin', EcranMiniJeu)]) {
+      e.recevoir({'type': 'cantine', 'ou': ou, 'id': id});
+      for (var i = 0; i < 8; i++) {
+        await t.pump(const Duration(milliseconds: 150));
+      }
+      expect(find.byType(page), findsOneWidget, reason: ou);
+      Navigator.of(t.element(find.byType(page))).pop();
+      await t.pumpAndSettle();
+      expect(find.byType(page), findsNothing, reason: ou);
+    }
+    for (final m in [{'ou': 'inconnu'}, {'ou': 'minijeu', 'id': 'rien'}, <String, Object>{}]) {
+      e.recevoir({'type': 'cantine', ...m});
+      await t.pumpAndSettle();
+      expect(find.byType(PageCantine), findsNothing);
+    }
   });
 
   testWidgets('sans 3D, les mêmes leçons restent accessibles', (t) async {

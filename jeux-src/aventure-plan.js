@@ -17,6 +17,7 @@ export const MONDES = {
   harmonie: { nom: "Le jardin de l'Amour", rayon: 28, base: 2, relief: 0.8, mer: -8 },
   famille: { nom: 'Le village de Riko', rayon: 30, base: 1.5, relief: 1.1, mer: 0 },
   ile: { nom: 'Mon île', rayon: 52, base: 1.7, relief: 1.6, mer: 0 },
+  gourmand: { nom: 'Le pays Gourmand', rayon: 62, base: 1.7, relief: 1.9, mer: 0 }, // la cantine (aventure-gourmand.js)
 };
 
 const lisse = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -49,12 +50,13 @@ export function planifier(monde, villages = [], ile = null) {
   if (monde === 'ile') return planIle(ile);
   const m = MONDES[monde], calme = ['arbre', 'harmonie', 'famille'].includes(monde);
   const n = bruit(Object.keys(MONDES).indexOf(monde) + 3);
-  const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : monde === 'famille' ? 13 : 14], temple = [0, -(m.rayon - 13)];
+  const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : monde === 'famille' ? 13 : 14], temple = [0, -(m.rayon - (monde === 'gourmand' ? 16 : 13))];
   // les villages en arc autour de la place : à gauche et à droite, puis vers le temple
   const lieux = villages.map((id, i) => {
     const cote = i % 2 ? 1 : -1, rang = Math.floor(i / 2), rangs = villages.length > 6 ? Math.floor(villages.length / 2) : Math.ceil(villages.length / 2);
     if (calme) return { id, x: (i % 2 ? 1 : -1) * m.rayon * 0.54, z: 3 - rang * 18, cote: cote }; // le jardin de l'Amour : à côté de l'arbre
     if (i === villages.length - 1 && villages.length % 2) return { id, x: 0, z: -(m.rayon * 0.3), cote: 0 };
+    if (monde === 'gourmand') return { id, x: cote * (rang ? 25 : 28), z: rang ? -11 : 21, cote }; // de grands bâtiments : on les écarte
     const z = rangs === 1 ? -2 : mix(13, -(m.rayon * 0.42), rang / (rangs - 1));
     return { id, x: cote * (m.rayon * 0.5 + (rang % 2 ? -2 : 1)), z, cote };
   });
@@ -78,7 +80,7 @@ export function planifier(monde, villages = [], ile = null) {
     }
   }
   // deux îlots au trésor, hors de l'île : l'un par l'énigme de l'élément, l'autre avec un objet en papier
-  const ilots = calme ? [] : [-1, 1].map((c) => {
+  const ilots = calme || monde === 'gourmand' ? [] : [-1, 1].map((c) => {
     const angle = c < 0 ? Math.PI * 1.09 : -Math.PI * 0.09, r = m.rayon + 17;
     const bord = m.rayon - 7, dir = [Math.cos(angle), -Math.sin(angle)];
     return { x: dir[0] * r, z: dir[1] * r, rayon: 5.5, quai: [dir[0] * bord, dir[1] * bord], type: c < 0 ? 'enigme' : 'papier' };
@@ -87,7 +89,7 @@ export function planifier(monde, villages = [], ile = null) {
     const proche = [...lieux].sort((a, b) => Math.hypot(a.x - i.quai[0], a.z - i.quai[1]) - Math.hypot(b.x - i.quai[0], b.z - i.quai[1]))[0];
     chemins.push([proche ? [proche.x, proche.z] : place, i.quai]);
   }
-  const plats = [{ x: depart[0], z: depart[1], r: 5 }, { x: place[0], z: place[1], r: 7 }, ...(ilots.length ? [{ x: temple[0], z: temple[1], r: 10 }] : [{ x: 0, z: 0, r: 13 }]), ...lieux.map((l) => ({ ...l, r: 9.5 })), ...ilots.map((i) => ({ x: i.quai[0], z: i.quai[1], r: 4 }))];
+  const plats = [{ x: depart[0], z: depart[1], r: 5 }, { x: place[0], z: place[1], r: 7 }, ...(ilots.length || monde === 'gourmand' ? [{ x: temple[0], z: temple[1], r: 10 }] : [{ x: 0, z: 0, r: 13 }]), ...lieux.map((l) => ({ ...l, r: monde === 'gourmand' ? 11 : 9.5 })), ...ilots.map((i) => ({ x: i.quai[0], z: i.quai[1], r: 4 }))];
   // les grandes portes rondes (aventure-portes.js) : celle du Grand Monde à gauche de l'arrivée, celle du monde voisin à droite
   const zp = depart[1] - (monde === 'harmonie' ? 5 : monde === 'famille' ? 4 : 14), seuils = monde === 'arbre' ? [{ x: -9, z: 17.5, cap: 0.75 }] : [-1, 1].map((c) => ({ x: c * 8.2, z: zp, cap: -c * 0.5 }));
   for (const s of seuils) plats.push({ x: s.x, z: s.z, r: 4 });
@@ -112,7 +114,7 @@ export function planifier(monde, villages = [], ile = null) {
     const bord = m.rayon + n(x * 1.7, z * 1.7) * 2.2;
     return mix(y, m.mer - 3, lisse(bord - 3.5, bord + 2.5, r));
   }
-  return { monde: monde === 'famille' ? 'arbre' : monde, famille: monde === 'famille', ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, seuils, hauteur, auChemin };
+  return { monde: monde === 'famille' ? 'arbre' : monde === 'gourmand' ? 'terre' : monde, famille: monde === 'famille', gourmand: monde === 'gourmand', ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, seuils, hauteur, auChemin };
 }
 
 /** L'île de l'enfant : sa piste au milieu, et des emplacements plats pour ses décors. `ile` : { theme, piste, places }. */
