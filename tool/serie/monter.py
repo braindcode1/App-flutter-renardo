@@ -18,4 +18,4 @@ if suite:
 if not SEUL: g.append(f"[2:v]trim=start={F},setpts=PTS-STARTPTS,fps=24,scale=720:1280:flags=lanczos,setsar=1,format=yuv420p[vz];[2:a]atrim=start={F},asetpts=PTS-STARTPTS,{A}[az]"); b.append('z')
 g.append(''.join(f'[v{x}][a{x}]' for x in b) + f'concat=n={len(b)}:v=1:a=1[v][a]')
 S = f'{D}/teaser-{suite}.mp4' if SEUL else f'{D}/complet-{ep}.mp4'
-sp.run(['ffmpeg', '-v', 'error', '-y', *e, '-filter_complex', ';'.join(g), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', os.environ.get('CRF', '27'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', S], check=True); print(S, round(dur(S), 1), 's')
+sp.run(['ffmpeg', '-v', 'error', '-y', *e, '-filter_complex', ';'.join(g), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', os.environ.get('PRESET', 'slow'), '-tune', 'animation', '-crf', os.environ.get('CRF', '27'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', S], check=True); print(S, round(dur(S), 1), 's')
