@@ -63,6 +63,9 @@ export const COMEDIENS = {
   'Pain de sucre': { surnom: 'Appelez-le Altesse', id: 'pain', fait: p => objet('pain_s05e20', p, { h: .95, humeur: 'fier', borne: 40, tetu: false }), decor: ['marche', .56] },
   Marchand: { surnom: 'Il goûte, pour vérifier', id: 'marchand', fait: p => objet('bonhomme_s05e17', p, { h: 1.25, corps: '#c7562e', tablier: '#f3e2c0', moustache: '#4a2c1a', cheveux: '#4a2c1a', chapeau: 'beret', couvre: '#2f5fa8', humeur: 'joie', borne: 40, tetu: false }), decor: ['marche', .56] },
   Balance: { surnom: 'Elle n’écoute pas les histoires', id: 'balance', fait: p => objet('balance_s05e20', p, { h: 1, g: 1000, humeur: 'joie', borne: 40, tetu: true }), decor: ['marche', .56] },
+  Tailleur: { surnom: 'Il oublie toujours l’unité', id: 'tailleur', fait: p => objet('bonhomme_s05e17', p, { h: 1.25, corps: '#3f7f8f', tablier: '#f6ead2', poche: '#6b3fb0', cheveux: '#d9d3cc', moustache: '#d9d3cc', sourcils: '#b9b2aa', lunettes: '#c8952e', humeur: 'joie', borne: 40, tetu: false }), decor: ['mer', .62] },
+  Baleine: { surnom: 'Vingt-cinq mètres de timidité', id: 'baleine', fait: p => objet('baleine_s05e21', p, { h: 1.2, gilet: true, humeur: 'joie', borne: 40, tetu: true }), decor: ['mer', .62] },
+  'Mètre ruban': { surnom: 'Cent centimètres, pas un de moins', id: 'ruban', fait: p => objet('ruban_s05e21', p, { h: .85, l: .3, humeur: 'joie', borne: 40, tetu: false }), decor: ['mer', .62] },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
