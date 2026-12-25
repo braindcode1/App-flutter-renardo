@@ -554,9 +554,13 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
   bool perdu = false, parti = false;
   Duration? _fin;
 
+  /// La boucle de l'application, qui se tait pendant le film.
+  final String? _fond = Musique.instance.piste;
+
   @override
   void initState() {
     super.initState();
+    unawaited(Musique.instance.changer(null));
     WidgetsBinding.instance.addObserver(this);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     unawaited(_charger());
@@ -616,6 +620,7 @@ class _EcranFilmState extends State<EcranFilm> with WidgetsBindingObserver {
     WidgetsBinding.instance.removeObserver(this);
     video?.removeListener(_suivre);
     video?.dispose();
+    unawaited(Musique.instance.changer(_fond));
     EcranAllume.garder(false);
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     super.dispose();
