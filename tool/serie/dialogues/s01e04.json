@@ -1,0 +1,38 @@
+{
+ "titre": "Le voyage de la plus petite graine",
+ "lecon": 200,
+ "Narrateur": {
+  "n1": "Dans le potager dort une graine de haricot. Elle a dormi tout l'hiver. Elle rêve d'une seule chose : le bruit d'une goutte.",
+  "n2": { "texte": "Une graine a besoin d'eau pour germer.", "voix": "quiz-200-2" },
+  "n3": { "texte": "Quand le haricot germe, la tige sort avant la racine.", "voix": "quiz-200-3" },
+  "n4": "Oh… pardon, Lina. La racine descend. Et ensuite seulement, la tige monte.",
+  "n5": "Un jour passe. Puis quarante. Noé lui raconte toutes ses recettes. Sauf celle des haricots.",
+  "n6": { "texte": "La graine germe, la plante grandit, puis elle fait des fleurs et des fruits.", "voix": "cours-200", "phrases": [2] },
+  "n7": { "texte": "Dans les fruits, il y a de nouvelles graines.", "voix": "cours-200", "phrases": [3] },
+  "n8": "Depuis ce jour, Noé garde une graine dans sa poche. Il dit que c'est un pont, pour plus tard."
+ },
+ "Lina": {
+  "l1": { "texte": "On y va !", "voix": "avatar-fille-on-y-va" },
+  "l2": "Il n'y a pas de pont. Comment on va passer ?",
+  "l3": { "texte": "Attends !", "voix": "avatar-fille-attends" },
+  "l4": "Ah non, monsieur le narrateur ! D'abord, c'est la racine. Regardez !",
+  "l5": "Non, Noé ! Si tu tires, tu la casses. Elle va à sa vitesse.",
+  "l6": { "texte": "Oh, quelle surprise !", "voix": "avatar-fille-surprise" }
+ },
+ "Noé": {
+  "o1": "Ça, un pont ? C'est un haricot !",
+  "o2": { "texte": "J'ai faim !", "voix": "avatar-garcon-faim" },
+  "o3": "Pousse ! Allez, pousse ! Je crois qu'elle ne m'aime pas.",
+  "o4": "Et si je tire un tout petit peu dessus ?",
+  "o5": { "texte": "Youpi !", "voix": "avatar-garcon-youpi" },
+  "o6": "Celle-là, je ne la mange pas. Je la plante."
+ },
+ "Riko": {
+  "r1": "Le pont ? Il est là, dans ce verre. Il est seulement un peu petit.",
+  "r2": "On ne le mange pas, Noé. On lui donne à boire, et on attend.",
+  "r3": "Les abeilles transportent le pollen, et beaucoup de fleurs deviennent des fruits. Ici, des gousses !"
+ },
+ "Solène": {
+  "s1": "Quatrième porte ouverte. Une si petite graine, et tout un chemin."
+ }
+}

@@ -6,6 +6,7 @@
 //   { va: 'lina', a: [x, z, y], d: 2 } il marche jusque-là ; `attend: true` : la suite attend qu'il soit arrivé
 //   { geste: 'lina', nom, v, d }  { regarde: 'lina', vers: 'noe' | [x, z] | degrés }  { humeur: 'lina', est: 'joie' }
 //   { plan: ['lina', 'noe'], type: 'gros|taille|moyen|large|tresLarge', angle, haut, avance, tourne, suit }
+// Réglages : N navigateurs, E et Q (taille et finesse : E=.6667 Q=.6667 donne du 720 × 1280), CRF, REPRISE, CONTROLE=1, VOIR=1, L et K (planche)
 //   { attend: 1 }  { son: fichier, v }  { fx: type, d, sur, … }  { taille: 'roi', a: 0.3, d: 1 }  { gris: 1, d: 2 }
 //   { chante: 'texte', mots: [[mot, début, fin]], par: ['lina'] }  { defile: [[rôle, nom]], d: 12 }   (génériques)
 //   { mot: 'Vivant !', sur: 'lina', d: 2 }  { panneau: [...], }  { coche: 0, ok: true }  { finPanneau: true }  { titre, petit, d }  { tremble: .03, d }  { eclat: true }
@@ -68,15 +69,17 @@ try {
     console.log(((Date.now() - a) / fs.length).toFixed(0), 'ms par image'); execFileSync('montage', [...fs, '-resize', (process.env.L || 360) + 'x', '-tile', process.env.K || '5x', '-geometry', '+4+4', so])
   } else {
     const total = Math.round(D * F), M = N * 6, bouts = Array(M); let suivant = 0
+    const [reprise, jusqua] = (process.env.REPRISE || '').split('@'), R = reprise ? Math.round(+jusqua * F) : 0, tete = join(dos, 'tete.mp4')   // REPRISE=ouverture.mp4@27.75 : le début, le même à chaque épisode, vient d'un film déjà fait
+    if (R) execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', reprise, '-an', '-frames:v', String(R), '-r', String(F), '-vf', `scale=${1080 * (+process.env.E || 1)}:-2:flags=lanczos,setsar=1`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '12', '-pix_fmt', 'yuv420p', tete])
     await Promise.all([...Array(N).keys()].map(async () => { const p = await ouvrir(); for (;;) { const i = suivant++; if (i >= M) break
-      const a = Math.round(total * i / M), z = Math.round(total * (i + 1) / M), f = bouts[i] = join(dos, i + '.mp4')
+      const a = R + Math.round((total - R) * i / M), z = R + Math.round((total - R) * (i + 1) / M), f = bouts[i] = join(dos, i + '.mp4')
       const e = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', F, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '12', '-pix_fmt', 'yuv420p', f], { stdio: ['pipe', 'inherit', 'inherit'] }), ferme = new Promise((r, x) => e.on('close', c => c ? x('ffmpeg ' + c) : r()))
       for (let k = a; k < z; k++) { const o = await image(p, k / F); if (!e.stdin.write(o)) await new Promise(r => e.stdin.once('drain', r)) } e.stdin.end(); await ferme; console.log(i + 1, '/', M, new Date().toISOString().slice(11, 19)) } await p.close() }))
-    writeFileSync(join(dos, 'l.txt'), bouts.map(f => `file '${f}'`).join('\n'))
+    writeFileSync(join(dos, 'l.txt'), [...R ? [tete] : [], ...bouts].map(f => `file '${f}'`).join('\n'))
     const en = ['-f', 'concat', '-safe', '0', '-i', join(dos, 'l.txt'), '-stream_loop', '-1', '-i', S.musique]; for (const x of son) en.push('-i', x.f)
     const f = son.map((x, i) => `[${i + 2}:a]aresample=48000,aformat=channel_layouts=stereo,volume=${x.v}${x.echo ? ',aecho=0.8:0.7:90|180:0.35|0.2' : ''},adelay=${Math.round(x.t * 1000)}:all=1[s${i}]`), V = son.map((x, i) => x.voix ? `[s${i}]` : '').join(''), E = son.map((x, i) => x.voix ? '' : `[s${i}]`).join(''), nv = son.filter(x => x.voix).length, ne = son.length - nv
 if (!nv) f.push(`[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${S.volume ?? 1},atrim=0:${D}[m]`, `[m]${E}amix=inputs=${1 + ne}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]`)
     else f.push(`${V}amix=inputs=${nv}:normalize=0:duration=longest,apad,atrim=0:${D},asplit[v1][v2]`, `[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=${S.volume ?? .3},atrim=0:${D},afade=t=out:st=${D - 2}:d=2[m]`, '[m][v2]sidechaincompress=threshold=0.03:ratio=5:attack=80:release=600[md]', `[v1][md]${E}amix=inputs=${2 + ne}:normalize=0:duration=first,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]`)
-    execFileSync('ffmpeg', ['-v', 'error', '-y', ...en, '-filter_complex', f.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', D.toFixed(3), so], { stdio: 'inherit' })
+    execFileSync('ffmpeg', ['-v', 'error', '-y', ...en, '-filter_complex', f.join(';'), '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', process.env.CRF || '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', '-t', D.toFixed(3), so], { stdio: 'inherit' })
   }
 } finally { await Promise.all(nav.map(b => b.close())); srv.close(); rmSync(dos, { recursive: true, force: true }) }

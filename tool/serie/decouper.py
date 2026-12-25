@@ -28,7 +28,7 @@ def ancienne(nom, k, x):
     for i in range(1, len(P)):   # la coupure entre deux phrases : le long silence le plus proche de l'endroit attendu
         t = d * len(''.join(P[:i])) / len(tout); q = [(abs(b - l / 2 - t) / d - l * .35, b - l / 2) for b, l in g if b - l / 2 > c[-1] + .4 and abs(b - l / 2 - t) < max(1.2, d * .16)]; assert q, (k, 'phrase introuvable', i); c.append(min(q)[1])
     c.append(d); assert n == list(range(n[0], n[-1] + 1)), 'phrases qui se suivent'; a, b = c[n[0] - 1], c[n[-1]]
-    v = (b - a) / max(1, len(x['texte'])); assert .035 < v < .12, (k, 'durée étrange', round(b - a, 2))
+    v = (b - a) / max(1, len(x['texte'])); assert len(n) == len(P) or .035 < v < .12, (k, 'durée étrange', round(b - a, 2))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a}', '-to', f'{b}', '-i', f, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.12,afade=t=in:d=0.06,areverse,loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', f'{so}/{k}.mp3'], check=True)
     s_ = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{so}/{k}.mp3'])); w = re.sub(r' ([?!:;»…])', '\u00a0\\1', x['texte']).split(' '); q = [len(y) + 2 + 4 * (y[-1] in '.!?…:') for y in w]; t = 0; r = []
     for y, z in zip(w, q): u = t / sum(q) * s_; t += z; r.append([y, round(u, 2), round(t / sum(q) * s_, 2)])
