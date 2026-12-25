@@ -15,7 +15,7 @@ export default {
     { // 2. Des œufs, encore des œufs
       ...mer, persos: { poele: poele('vide', [-.05, 0]), bruno: bruno([1.3, -.1]) },
       script: [
-        { plan: [[-1.1, .1, 1.5], [1.35, .1, 1.5]], type: 'large', zoom: .98 }, { regarde: 'bruno', vers: 'poele' }, { humeur: 'poele', est: 'oeufs', retard: .8 }, { dit: 'b1', a: false, geste: 'LeverLesBras', pause: .6 }, { humeur: 'poele', est: 'fuite' }, { son: local('pouet'), v: .4 }, { dit: 'n3', a: false, pause: .1 }, { geste: 'bruno', nom: 'Surpris' }, { regarde: 'bruno', vers: [-3, .5] }, { dit: 'b2', a: false, pause: .4 },
+        { plan: [[-1.1, .1, 1.5], [1.35, .1, 1.5]], type: 'large', zoom: .98 }, { regarde: 'bruno', vers: 'poele' }, { humeur: 'poele', est: 'oeufs', retard: .8 }, { dit: 'b1', a: false, geste: 'LeverLesBras', pause: .6 }, { humeur: 'poele', est: 'fuite', retard: 2.4 }, { dit: 'n3', a: false, pause: .1 }, { geste: 'bruno', nom: 'Surpris' }, { regarde: 'bruno', vers: [-3, .5] }, { son: local('pouet'), v: .35 }, { dit: 'b2', a: false, pause: .4 },
       ] },
     { // 3. On demande
       ...mer, persos: { bal: baleine([.65, -.45]), noe: eleve('noe', [-2.4, .3]) },
