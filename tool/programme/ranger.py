@@ -1,4 +1,4 @@
-"""Range dans l'application les leçons relues de tool/programme/lecons/ (sauf « Mon corps et les autres »).
+"""Range dans l'application les leçons relues de tool/programme/lecons/.
 
   python3 tool/programme/ranger.py
 
@@ -11,7 +11,7 @@ import pathlib
 
 R = pathlib.Path(__file__).resolve().parents[2]
 DONNEES, REPONSES, PUBSPEC = R / "assets/data/ia-enfants.json", R / "assets/data/reponses-ia.json", R / "pubspec.yaml"
-EN_ATTENTE = {"evar"}  # à relire par un professionnel avant d'entrer dans l'application
+EN_ATTENTE = set()  # les fichiers à relire avant d'entrer dans l'application
 
 
 def ecrire(chemin, contenu):

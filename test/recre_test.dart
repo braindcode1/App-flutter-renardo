@@ -163,7 +163,7 @@ void main() {
     for (final v in (g['bufferViews'] as List).cast<Map<String, dynamic>>()) {
       expect((v['byteOffset'] as int? ?? 0) + (v['byteLength'] as int), lessThanOrEqualTo(long));
     }
-    expect(g['animations'] as List, hasLength(18 + 31));
+    expect(g['animations'] as List, hasLength(18 + 84));
     expect([for (final a in g['animations'] as List) (a as Map)['name']], contains('Saluer (Salut !)'));
     expect({for (final i in g['images'] as List) (i as Map)['mimeType']}, isNot(contains('image/webp')));
     expect(g['extensionsUsed'], isNot(contains('EXT_texture_webp')));

@@ -138,6 +138,7 @@ const matieres = <Matiere>[
     clair: Color(0xFFEDE4FA),
     pose: 'famille',
     icone: Icons.diversity_3_rounded,
+    regroupe: {'emc', 'evar'},
   ),
   Matiere(
     id: 'art',

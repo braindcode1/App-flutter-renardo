@@ -639,12 +639,11 @@ class BoutonHistoires extends StatelessWidget {
           onTap: onTap,
           child: ClipRRect(
             borderRadius: BorderRadius.circular(30),
-            child: SizedBox(
-              height: 132,
-              child: Stack(fit: StackFit.expand, children: [
-                Image.asset(_image('grande-s01e01'), fit: BoxFit.cover, alignment: const Alignment(0, .12)),
-                const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(colors: [Color(0xF2241663), Color(0x88241663), Color(0x00241663)], stops: [0, .5, .85]))),
-                Padding(
+            child: Stack(alignment: Alignment.center, children: [
+                Positioned.fill(child: Image.asset(_image('grande-s01e01'), fit: BoxFit.cover, alignment: const Alignment(0, .12))),
+                const Positioned.fill(child: DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(colors: [Color(0xF2241663), Color(0x88241663), Color(0x00241663)], stops: [0, .5, .85])))),
+                Container(
+                  constraints: const BoxConstraints(minHeight: 132), // plus haut quand le texte est agrandi
                   padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
                   child: Row(children: [
                     Expanded(child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -656,7 +655,6 @@ class BoutonHistoires extends StatelessWidget {
                   ]),
                 ),
               ]),
-            ),
           ),
         ),
       );

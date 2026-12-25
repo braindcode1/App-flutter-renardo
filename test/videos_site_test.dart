@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/recre.dart';
@@ -75,6 +76,19 @@ void main() {
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: id);
       expect(v.taille, greaterThan(100000), reason: id);
       expect(v.duree, inInclusiveRange(10, 90), reason: id);
+    }
+  });
+
+  test('les vidéos « Mon devoir » : une leçon existante, une adresse sûre, et leur place dans le devoir', () {
+    final devoirs = VideoSite.devoirs(File('assets/data/videos-devoirs.json').readAsStringSync());
+    final contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync(), devoirs: devoirs);
+    expect(devoirs, isNotEmpty);
+    expect({for (final a in contenu.activites) a.num}, containsAll(devoirs.keys));
+    for (final MapEntry(key: n, value: v) in devoirs.entries) {
+      expect(v.nom, 'mon-devoir-$n');
+      expect('${v.adresse}', 'https://github.com/braindcode1/App-flutter-renardo/releases/download/videos-devoirs/mon-devoir-$n.mp4');
+      expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: '$n');
+      expect(v.taille, inInclusiveRange(1000000, 25000000), reason: '$n');
     }
   });
 
