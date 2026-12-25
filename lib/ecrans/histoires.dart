@@ -61,7 +61,7 @@ class _EcranHistoiresState extends State<EcranHistoires> {
     if (histoires == null) unawaited(Histoires.charger());
   }
 
-  void _jeu(BuildContext context) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA)));
+  void _jeu(BuildContext context, [String? mission]) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAventure(contenu: contenu, progres: progres, allerA: allerA, mission: mission)));
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -90,10 +90,10 @@ class _EcranHistoiresState extends State<EcranHistoires> {
         builder: (context, _) {
           final vedette = h.vedette(progres), suivant = h.prochain(progres), vues = progres.histoiresVues;
           final ouverts = [for (final e in h.episodes) if (h.etat(e, progres) == EtatEpisode.ouvert) e];
-          void livre(Episode e) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranLivreHistoires(contenu: contenu, progres: progres, histoires: h, depart: e, versJeu: () => _jeu(context))));
+          void livre(Episode e) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranLivreHistoires(contenu: contenu, progres: progres, histoires: h, depart: e, versJeu: (id) => _jeu(context, id))));
           return ListView(padding: EdgeInsets.zero, children: [
             _Affiche(episode: vedette, vue: vues.contains(vedette.id), regarder: () => voirEpisode(context, progres, vedette), livre: () => livre(vedette)),
-            if (suivant != null) Padding(padding: const EdgeInsets.fromLTRB(16, 6, 16, 0), child: Entree(ordre: 1, child: _Prochain(episode: suivant, histoires: h, progres: progres, mission: () => _jeu(context)))),
+            if (suivant != null) Padding(padding: const EdgeInsets.fromLTRB(16, 6, 16, 0), child: Entree(ordre: 1, child: _Prochain(episode: suivant, histoires: h, progres: progres, mission: () => _jeu(context, suivant.id)))),
             _Rang(
               titre: 'Saison 1 · ${h.saisons.first.element}',
               sous: '${ouverts.length} histoire${ouverts.length > 1 ? 's' : ''} à regarder, ${h.episodes.length} en tout',
@@ -434,7 +434,7 @@ class EcranLivreHistoires extends StatefulWidget {
   final Progres progres;
   final Histoires histoires;
   final Episode depart;
-  final VoidCallback versJeu;
+  final ValueChanged<String> versJeu;
   @override
   State<EcranLivreHistoires> createState() => _EcranLivreHistoiresState();
 }
@@ -487,7 +487,7 @@ class _EcranLivreHistoiresState extends State<EcranLivreHistoires> {
         else ...[
           if (e.teaser != null) _GrosBouton(cle: Key('annonce-${e.id}'), texte: 'Voir le teaser', icone: Icons.movie_rounded, couleur: Couleurs.orange, onTap: () => EcranFilm.ouvrir(context, e.teaser!, titre: 'Teaser : ${e.titre}')),
           const SizedBox(height: 10),
-          _GrosBouton(cle: Key('mission-${e.id}'), texte: 'Faire la mission', icone: Icons.sports_esports_rounded, couleur: Couleurs.vert, onTap: widget.versJeu),
+          _GrosBouton(cle: Key('mission-${e.id}'), texte: 'Faire la mission', icone: Icons.sports_esports_rounded, couleur: Couleurs.vert, onTap: () => widget.versJeu(e.id)),
         ],
         if (lecon != null) ...[
           const SizedBox(height: 10),

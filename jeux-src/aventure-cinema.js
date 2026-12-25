@@ -53,6 +53,7 @@ export function creerCinema(S) {
     suivre: (k, c) => { const A = c.axe, s = mix(0.06, 0.94, k) * A.l, f = (d) => { let r = Math.max(0, Math.min(A.l, d)); for (const [a, b, l] of A.s) { if (r <= l) return [mix(a[0], b[0], r / l), mix(a[1], b[1], r / l)]; r -= l; } return A.s.at(-1)[1]; }, [x, z] = f(s), [bx, bz] = f(s - 3.4), [vx, vz] = f(s + 5), h = 0.7 + Math.abs(Math.sin(k * 15)) * 0.35; return { pos: V(bx + 0.8, c.sol(bx, bz) + 1.5, bz + 0.6), vise: V(vx, c.sol(vx, vz) + 1, vz), fov: 50, heros: V(x, c.sol(x, z) + h, z), tour: k * 20 }; },
     proche: (k, c, p) => { const L = p.qui.map((id) => S.monde.gens?.[id]).filter(Boolean); if (!L.length) return PLANS.large(k, c); const x = L.reduce((t, l) => t + l.x, 0) / L.length, z = L.reduce((t, l) => t + l.z, 0) / L.length, h = Math.max(...L.map((l) => l.t)), e = Math.max(0, ...L.map((l) => Math.abs(l.x - x))), y = c.sol(x, z); return { pos: V(x + mix(-0.7, 0.7, k), y + h * (e > 1 ? 1.15 : 0.82), z + mix(3.6, 3.1, k) + e * 2.7), vise: V(x, y + h * 0.6, z), fov: e > 1 ? 46 : 38 }; },
     route: (k, c) => { const P = c.piste; if (!P) return PLANS.survol(k, c); const a = P.sur(P.L * mix(0.03, 0.34, k)), b = P.sur(P.L * mix(0.03, 0.34, k) + 9); return { pos: V(a.x, c.sol(a.x, a.z) + 2.6, a.z), vise: V(b.x, c.sol(b.x, b.z) + 1.8, b.z), fov: 56 }; },
+    eleve: (k) => { const j = S.joueur, a = j.cap + mix(-0.55, 0.5, k), d = mix(4.1, 3.3, k); return { pos: V(j.x + Math.sin(a) * d, j.y + 1.7, j.z + Math.cos(a) * d), vise: V(j.x, j.y + 1.05, j.z), fov: 42 }; },
     heros: (k, c) => { const [x, z] = c.place, y = c.sol(x, z); return { pos: V(x + mix(-2.1, 2.1, k), y + 0.9, z + 3.9), vise: V(x + mix(-0.9, 0.9, k), y + 0.38, z), fov: 38, tous: V(x, y, z) }; },
   };
 
@@ -65,29 +66,37 @@ export function creerCinema(S) {
   function parler(b) { const { ctx, actif } = audio(); if (!b || !ctx || !actif) return; if (globalThis.__film) return; film.source?.stop?.(); const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; g.gain.value = 0.95; s.connect(g).connect(ctx.destination); s.start(ctx.currentTime + 0.3); film.source = s; }
 
   // ---------------------------------------------------------------- jouer un conte
+  /** L'élève se tourne vers le côté le plus dégagé : la caméra, devant lui, ne se retrouve pas dans une maison. */
+  function seTourner() {
+    const j = S.joueur, gene = (a) => { let d = 9; for (const [x, z, r] of [...S.monde.murs, ...S.monde.objets.filter((o) => o.type !== 'mission').map((o) => [o.x, o.z, 0.8]), ...S.monde.feuillages]) for (const k of [1.5, 3, 4.2]) d = Math.min(d, Math.hypot(j.x + Math.sin(a) * k - x, j.z + Math.cos(a) * k - z) - r); return d + (S.auSec(j.x + Math.sin(a) * 4, j.z + Math.cos(a) * 4) ? 0 : -2); };
+    j.cap = Array.from({ length: 16 }, (_, i) => j.cap + i * Math.PI / 8).map((a) => [Math.min(gene(a), gene(a - 0.5), gene(a + 0.5)), a]).sort((p, q) => q[0] - p[0])[0][1];
+  }
+  /** `id` : un conte, ou une scène toute prête { titre, sous, plans: [{ p, t, d }], musique, eleve } (les missions, l'ouverture). */
   async function jouer(id) {
-    const k = CONTES[id]; if (!k || film) return; const plan = S.monde.plan;
-    const sons = await Promise.all(k.plans.map((_, i) => charger(fichierVoix(id, i)))); if (S.monde.plan !== plan) return;
+    const k = typeof id === 'object' ? id : CONTES[id]; if (!k || film) return; const plan = S.monde.plan;
+    const sons = k === id ? [] : await Promise.all(k.plans.map((_, i) => charger(fichierVoix(id, i)))); if (S.monde.plan !== plan) return;
     const axe = plan.chemins.filter(([a, b]) => a === plan.place || Math.hypot(b[0] - a[0], b[1] - a[1]) > 0); let s = []; const but = plan.temple || [0, 6]; // le grand chemin, de la place au temple
     for (let ici = plan.place, n = 0; n < 6; n++) { const suite = axe.filter(([a]) => a === ici).sort((p, q) => Math.hypot(p[1][0] - but[0], p[1][1] - but[1]) - Math.hypot(q[1][0] - but[0], q[1][1] - but[1]))[0]; if (!suite) break; s.push([...suite, Math.hypot(suite[1][0] - suite[0][0], suite[1][1] - suite[0][1]) || 0.01]); ici = suite[1]; }
     if (!s.length) s = [[plan.place, [plan.place[0], plan.place[1] - 6], 6]];
     const c = { plan, R: plan.rayon, place: plan.rayon < 40 ? [0, 17.5] : plan.place, sol: (x, z) => Math.max(plan.hauteur(x, z), plan.mer), piste: S.monde.piste, axe: { s, l: s.reduce((t, x) => t + x[2], 0) } };
-    S.parle(true); document.body.classList.add('cine'); $('#ctitre').textContent = k.titre; $('#csous').textContent = k.sous; $('#clap').classList.add('la'); $('#legende').textContent = ''; musique('conte');
-    return new Promise((ok) => { film = { id, k, c, i: -1, t: 0, d: TITRE, sons, ok, montres: [] }; });
+    const cap = S.joueur.cap; if (k.eleve) seTourner(); S.parle(true); document.body.classList.add('cine'); $('#ctitre').textContent = k.titre; $('#csous').textContent = k.sous; $('#clap').classList.add('la'); $('#legende').textContent = ''; musique(k.musique || 'conte'); $('#clap').classList.toggle('attend', attendSon(k));
+    return new Promise((ok) => { film = { id: k === id ? k.titre : id, k, c, i: -1, t: 0, d: k.debut ?? TITRE, sons, montres: [], ok, cap }; });
   }
+  /** Une chanson attend le premier toucher : le téléphone n'autorise pas le son avant. */
+  const attendSon = (k) => !!k.attend && !globalThis.__film && audio().ctx?.state !== 'running';
   function montrer(p) {
     for (const h of film.montres) S.scene.remove(h); film.montres = []; if (!p) return; const noms = p.h === 'tous' ? ['graine', 'etincelle', 'goutte', 'mot', 'question'] : film.k.heros ? [film.k.heros] : [];
     if (p.mot) film.mot = p.mot; for (const n of noms) { const h = prendre(n, n === 'mot' ? film.mot || 'bonjour' : undefined); S.scene.add(h); film.montres.push(h); }
   }
-  function finir() { if (!film) return; const f = film; montrer(null); f.source?.stop?.(); film = null; document.body.classList.remove('cine'); $('#clap').classList.remove('la'); $('#gris').style.opacity = 0; S.parle(false); S.derriere(); f.ok(); }
+  function finir() { if (!film) return; const f = film; montrer(null); f.source?.stop?.(); film = null; document.body.classList.remove('cine'); $('#clap').classList.remove('la'); $('#gris').style.opacity = 0; S.parle(false); S.joueur.cap = f.cap; S.derriere(); f.ok(); }
   /** Une image du film : bouge la caméra et le héros. */
   function filmer(dt, camera, t) {
-    const f = film; f.t += dt;
-    if (f.t >= f.d) { f.i++; const p = f.k.plans[f.i]; if (!p) return finir(); f.t = 0; const b = f.sons[f.i]; f.d = b ? b.duration + 1.1 : lecture(p.t); montrer(p); parler(b); if (globalThis.__film && b) globalThis.__film.push(['voix', fichierVoix(f.id, f.i)]); $('#clap').classList.remove('la'); const l = $('#legende'); l.textContent = p.t; l.classList.remove('la'); void l.offsetWidth; l.classList.add('la'); f.coupe = true; }
+    const f = film; if (f.i < 0 && attendSon(f.k)) f.t = 0; else { f.t += dt; if (f.i < 0) $('#clap').classList.remove('attend'); }
+    if (f.t >= f.d) { f.i++; const p = f.k.plans[f.i]; if (!p) return finir(); f.t = 0; const b = f.sons[f.i]; f.d = p.d || (b ? b.duration + 1.1 : lecture(p.t)); montrer(p); parler(b); if (globalThis.__film && b) globalThis.__film.push(['voix', fichierVoix(f.id, f.i)]); $('#clap').classList.remove('la'); const l = $('#legende'); l.textContent = p.t.replace(/ ([!?:;♪»])/g, '\u00a0$1'); l.classList.remove('la'); void l.offsetWidth; l.classList.add('la'); f.coupe = true; }
     const p = f.k.plans[Math.max(0, f.i)], k = f.i < 0 ? 0 : Math.min(1, f.t / f.d), e = PLANS[p.p](mix(k, doux(k), 0.5), f.c, p);
     e.pos.y = Math.max(e.pos.y, f.c.sol(e.pos.x, e.pos.z) + 0.35); camera.position.copy(e.pos); camera.up.set(0, 1, 0); camera.lookAt(e.vise); const debout = innerHeight > innerWidth, fov = e.fov * (debout ? 1.28 : 0.86); if (Math.abs(camera.fov - fov) > 0.01) { camera.fov = fov; camera.updateProjectionMatrix(); }
     const large = e.tous ? 0.9 : 0; f.montres.forEach((h, i) => { const q = e.tous ? V(e.tous.x + (i - 2) * large, e.tous.y + (i === 0 ? 0 : 0.05), e.tous.z) : e.heros; h.visible = !!q; if (!q) return; h.scale.setScalar(e.tous && i > 2 ? 0.62 : 1); h.position.copy(q); h.rotation.y = e.tour ? e.tour * 0.4 : t * 0.5; h.rotation.z = e.tour ? Math.sin(e.tour) * 0.5 : 0; h.userData.vit?.(t); if (h.userData.pousse) h.userData.pousse.scale.setScalar(Math.max(0.001, e.pousse || 0)); });
     $('#gris').style.opacity = (e.brume || 0) * 0.72; f.foyer = e.heros || e.vise; S.eclairer(p.p === 'ciel' || p.p === 'mer' ? e.pos : f.foyer); return true;
   }
-  return { jouer, passer: finir, filmer, actif: () => !!film, foyer: () => film?.foyer, etat: () => film && { id: film.id, plan: film.i, t: film.t, d: film.d }, compter: () => film.k.plans.length, avancer(k) { film.t = film.d * k; }, aller(i) { if (film) { film.i = i - 1; film.t = film.d = 0; } } };
+  return { jouer, passer: finir, filmer, actif: () => !!film, eleve: () => !!film?.k.eleve, foyer: () => film?.foyer, etat: () => film && { id: film.id, plan: film.i, t: film.t, d: film.d }, compter: () => film.k.plans.length, avancer(k) { film.t = film.d * k; }, aller(i) { if (film) { film.i = i - 1; film.t = film.d = 0; } } };
 }

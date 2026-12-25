@@ -7,6 +7,7 @@ import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/histoires.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/progres.dart';
@@ -123,12 +124,12 @@ void main() {
   });
 
   test('les objets 3D, images et musiques demandés par la scène existent', () {
-    final js = [for (final f in ['scene-aventure', 'aventure-jeu', 'aventure-piste', 'aventure-vilains', 'aventure-menus']) File('jeux-src/$f.js').readAsStringSync()].join();
+    final js = [for (final f in ['scene-aventure', 'aventure-jeu', 'aventure-piste', 'aventure-vilains', 'aventure-menus', 'aventure-missions']) File('jeux-src/$f.js').readAsStringSync()].join();
     for (final m in RegExp(r"\{ id: '([a-z-]+)', nom: [^\n]*pieces:").allMatches(js)) {
       expect(File('assets/3d/aventure/${m.group(1)}.glb').existsSync(), isTrue, reason: m.group(1));
       expect(File('assets/jeux/aventure/art-${m.group(1)}.webp').existsSync(), isTrue, reason: m.group(1));
     }
-    for (final n in ['foret', 'monde', 'course', 'roi', 'invincible', 'victoire', 'conte']) {
+    for (final n in ['foret', 'monde', 'course', 'roi', 'invincible', 'victoire', 'conte', 'instru', 'ouverture']) {
       expect(File(ServeurJeux.fichier('/musique/$n.ogg')!).existsSync(), isTrue, reason: n);
     }
     for (final m in RegExp(r"\{ id: '([a-z]+)', nom: '[^\n]* pull:").allMatches(File('jeux-src/famille.js').readAsStringSync())) {
@@ -138,6 +139,27 @@ void main() {
       expect(File('assets/jeux/aventure/regle-$l.webp').existsSync(), isTrue, reason: l);
     }
     expect(ServeurJeux.fichier('/musique/../secret.ogg'), isNull);
+  });
+
+  test('les 360 missions se jouent : un monde, un village, une leçon et des objets qui existent', () {
+    final l = ((jsonDecode(File(ServeurJeux.fichier('/missions.json')!).readAsStringSync()) as Map)['missions'] as List).cast<Map<String, dynamic>>();
+    expect(l, hasLength(360));
+    expect({for (final m in l) m['id']}, hasLength(360));
+    final mondes = {for (final m in lieuxElements) m.id: m}, nums = {for (final a in contenu.activites) a.num};
+    for (final m in l) {
+      expect(m['id'], matches(r'^s\d\de\d\d$'));
+      expect(mondes[m['w']]?.matieres, contains(m['v']), reason: '${m['id']} : ${m['w']} ${m['v']}');
+      expect(nums, contains(m['n']), reason: '${m['id']}');
+      for (final k in ['t', 'a', 'b', 'm', 'f']) {
+        expect(m[k], isNotEmpty, reason: '${m['id']} $k');
+      }
+      for (final o in (m['o'] as List).cast<Map<String, dynamic>>()) {
+        expect(['chercher', 'calmer', 'route', 'porter', 'parler'], contains(o['g']));
+        expect(o['n'], inInclusiveRange(1, 8), reason: '${m['id']}');
+        if (o['g'] == 'parler') expect(m['i'], isNotEmpty, reason: '${m['id']} : pas d\'indice');
+        if (o['o'] case final String n when n != 'etoile') expect(File('assets/3d/objets-anim/$n.glb').existsSync() || File(ServeurJeux.fichier('/3d/objets-anim/$n.glb')!).existsSync(), isTrue, reason: n);
+      }
+    }
   });
 
   testWidgets('la scène ouvre les pages de l\'application et reçoit les progrès au retour', (t) async {
@@ -167,6 +189,13 @@ void main() {
     e.recevoir({'type': 'sac', 'sac': {'pieces': 42, 'artefacts': ['fontaine']}});
     await t.pumpAndSettle();
     expect(p.aventure.sac['pieces'], 42);
+    // une mission réussie ouvre l'épisode ; un film inconnu, ou pas encore publié, n'ouvre rien
+    e.recevoir({'type': 'sac', 'sac': {'missions': ['s01e01', 'x']}});
+    e.recevoir({'type': 'mission', 'id': 's01e01'});
+    e.recevoir({'type': 'film', 'id': 's12e30'});
+    await t.pumpAndSettle();
+    expect(p.missions, {'s01e01'});
+    expect(find.byType(EcranAventure), findsOneWidget);
     e.recevoir({'type': 'maison'});
     await t.pumpAndSettle();
     expect(find.byKey(const Key('piece-Mes cartes')), findsOneWidget);

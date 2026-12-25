@@ -3,7 +3,7 @@
 let ctx = null, sortie = null;
 let actif = true;
 const VOLUME = 0.22;
-let moteur = null; // { osc, osc2, filtre, gain }
+let moteur = null, fond = null, attente = 0; // ce qui sonne en continu : le moteur, le fond du monde
 
 function contexte() {
   if (!ctx) {
@@ -115,37 +115,45 @@ export const sons = {
   pose() { note('sine', 190, 0, 0.14, 0.6, 80); note('triangle', 880, 0.06, 0.12, 0.25, 1175); },
   /** Le cadenas : deux notes descendantes, gentilles. */
   verrou() { note('triangle', 494, 0, 0.14, 0.3); note('triangle', 392, 0.13, 0.22, 0.3); },
-  /** Moteur doux du kart : allumé pendant qu'il roule, plus aigu quand il va vite. */
-  moteur(vitesse) {
+  /** Un pas : la terre craque, l'eau clapote, le nuage est doux. Une foulée de course est plus sèche. */
+  pas(sol, court) {
+    const [de, a, v] = { feu: [1500, 420, 0.3], terre: [1100, 300, 0.32], eau: [2300, 700, 0.28], vent: [700, 260, 0.22], air: [2600, 1500, 0.14], herbe: [3200, 1300, 0.2] }[sol] || [900, 280, 0.3], h = 0.9 + Math.random() * 0.2;
+    souffle(0, court ? 0.07 : 0.1, de * h, a * h, v * (court ? 1.25 : 1)); note('sine', (court ? 120 : 95) * h, 0, 0.07, 0.3, 50); if (sol === 'eau') note('sine', 700 * h, 0.02, 0.06, 0.07, 1100);
+  },
+  atterrir() { note('sine', 150, 0, 0.12, 0.5, 55); souffle(0, 0.14, 1300, 260, 0.4); },
+  /** La clé tourne, le moteur tousse puis démarre ; et un petit coup de klaxon. */
+  demarrage() { for (let i = 0; i < 3; i++) note('sawtooth', 70 + i * 8, i * 0.11, 0.09, 0.22, 52); note('sawtooth', 60, 0.36, 0.55, 0.3, 190); souffle(0.36, 0.5, 200, 900, 0.3); },
+  klaxon() { for (const d of [0, 0.17]) { note('square', 440, d, 0.11, 0.12); note('square', 554, d, 0.11, 0.1); } },
+  mission() { [392, 523, 659, 784].forEach((f, i) => note('triangle', f, i * 0.09, 0.22, 0.32)); note('sine', 1046, 0.38, 0.5, 0.26); souffle(0.3, 0.6, 900, 4200, 0.16); },
+  /** Une étape de plus : chaque note monte d'un cran. */
+  etape(n = 0) { const f = 523 * 2 ** ([0, 2, 4, 5, 7, 9, 11, 12][Math.min(7, n)] / 12); note('triangle', f, 0, 0.16, 0.36); note('sine', f * 1.5, 0.08, 0.26, 0.28); },
+  reussi() { [523, 659, 784, 1046].forEach((f, i) => { note('triangle', f, i * 0.12, 0.24, 0.34); note('sine', f / 2, i * 0.12, 0.24, 0.24); }); for (const f of [523, 659, 784, 1046]) note('triangle', f, 0.54, 0.95, 0.17); for (let i = 0; i < 5; i++) note('sine', 1568 + i * 210, 0.6 + i * 0.08, 0.16, 0.13); },
+  /** Le fond de chaque monde, très doux : le vent, la mer, le feu, et de temps en temps un oiseau. null : silence. */
+  ambiance(monde) {
+    if (globalThis.__film) return; if (fond) { fond.gain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.4); fond.source.stop(ctx.currentTime + 2); fond.onde.stop(ctx.currentTime + 2); clearInterval(fond.oiseaux); fond = null; } clearTimeout(attente); if (!monde) return;
+    if (!pret()) { attente = setTimeout(() => sons.ambiance(monde), 1500); return; }
+    const [freq, q, volume, lent, oiseau] = { terre: [420, 0.5, 0.1, 0.12, 1], feu: [240, 0.7, 0.16, 0.5, 0], eau: [620, 0.4, 0.2, 0.14, 0.5], vent: [520, 1.6, 0.2, 0.09, 0.3], air: [1300, 2.4, 0.07, 0.07, 0] }[monde] || [480, 0.5, 0.09, 0.1, 1.4];
+    const n = ctx.sampleRate * 3, tampon = ctx.createBuffer(1, n, ctx.sampleRate), d = tampon.getChannelData(0); let b = 0; for (let i = 0; i < n; i++) { b = 0.97 * b + 0.24 * (Math.random() * 2 - 1); d[i] = b; } for (let i = 0; i < 4000; i++) { const k = i / 4000; d[i] = d[i] * k + d[n - 4000 + i] * (1 - k); } // la boucle ne claque pas
+    const source = ctx.createBufferSource(), filtre = ctx.createBiquadFilter(), gain = ctx.createGain(), onde = ctx.createOscillator(), force = ctx.createGain(); source.buffer = tampon; source.loop = true; source.loopEnd = (n - 4000) / ctx.sampleRate; filtre.type = 'bandpass'; filtre.frequency.value = freq; filtre.Q.value = q;
+    gain.gain.value = 0.0001; gain.gain.setTargetAtTime(volume, ctx.currentTime, 1.2); onde.frequency.value = lent; force.gain.value = volume * 0.5; onde.connect(force).connect(gain.gain); source.connect(filtre).connect(gain).connect(sortie); source.start(); onde.start();
+    fond = { source, gain, onde, oiseaux: setInterval(() => { if (Math.random() < 0.3 * oiseau && !document.hidden) { const f = 2100 + Math.random() * 1400, c = 2 + Math.floor(Math.random() * 3); for (let i = 0; i < c; i++) note('sine', f, i * 0.13, 0.09, 0.05, f * (i % 2 ? 0.8 : 1.25)); } if (monde === 'feu' && Math.random() < 0.5) souffle(0, 0.05, 2600, 900, 0.12); }, 2200) };
+  },
+  /** Le moteur du kart : deux cylindres et un souffle. Il monte en régime quand on pousse, change de vitesse, gronde dans l'herbe et crisse en dérapant. */
+  moteur(vitesse, { pousse = false, herbe = false, derape = false } = {}) {
     if (!pret()) return;
-    if (vitesse <= 0.01) {
-      if (moteur) {
-        const m = moteur;
-        moteur = null;
-        m.gain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.08);
-        m.osc.stop(ctx.currentTime + 0.4);
-        m.osc2.stop(ctx.currentTime + 0.4);
-      }
+    const t = ctx.currentTime;
+    if (vitesse <= 0.01 && !pousse) {
+      if (moteur) { const m = moteur; moteur = null; for (const g of [m.gain, m.crisse]) g.gain.setTargetAtTime(0.0001, t, 0.12); for (const s of m.sources) s.stop(t + 0.7); }
       return;
     }
     if (!moteur) {
-      const osc = ctx.createOscillator(), osc2 = ctx.createOscillator();
-      const filtre = ctx.createBiquadFilter(), gain = ctx.createGain();
-      osc.type = 'sawtooth';
-      osc2.type = 'triangle';
-      filtre.type = 'lowpass';
-      filtre.frequency.value = 420;
-      gain.gain.value = 0.0001;
-      osc.connect(filtre);
-      osc2.connect(filtre);
-      filtre.connect(gain).connect(sortie);
-      osc.start();
-      osc2.start();
-      moteur = { osc, osc2, filtre, gain };
+      const osc = ctx.createOscillator(), osc2 = ctx.createOscillator(), bat = ctx.createOscillator(), force = ctx.createGain(), coups = ctx.createGain(), filtre = ctx.createBiquadFilter(), gain = ctx.createGain(), crisse = ctx.createGain(), fc = ctx.createBiquadFilter(), bruit = ctx.createBufferSource(), n = ctx.sampleRate, tampon = ctx.createBuffer(1, n, n), d = tampon.getChannelData(0);
+      for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1; bruit.buffer = tampon; bruit.loop = true; fc.type = 'bandpass'; fc.frequency.value = 1900; fc.Q.value = 5; crisse.gain.value = 0.0001;
+      osc.type = 'sawtooth'; osc2.type = 'square'; bat.type = 'sine'; force.gain.value = 0.35; coups.gain.value = 0.65; filtre.type = 'lowpass'; filtre.Q.value = 1.1; gain.gain.value = 0.0001;
+      bat.connect(force).connect(coups.gain); osc.connect(filtre); osc2.connect(filtre); filtre.connect(coups).connect(gain).connect(sortie); bruit.connect(fc).connect(crisse).connect(sortie); const sources = [osc, osc2, bat, bruit]; for (const s of sources) s.start(); moteur = { osc, osc2, bat, filtre, gain, crisse, sources };
     }
-    const f = 70 + Math.min(1, vitesse / 20) * 90;
-    moteur.osc.frequency.setTargetAtTime(f, ctx.currentTime, 0.1);
-    moteur.osc2.frequency.setTargetAtTime(f * 1.5, ctx.currentTime, 0.1);
-    moteur.gain.gain.setTargetAtTime(0.09, ctx.currentTime, 0.1);
+    const rapport = Math.min(3, Math.floor(vitesse / 5)), dans = Math.min(1, (vitesse - rapport * 5) / 6), f = 52 + rapport * 13 + dans * 46 + (pousse ? 9 : 0); // quatre vitesses : le régime retombe à chaque passage
+    moteur.osc.frequency.setTargetAtTime(f, t, 0.07); moteur.osc2.frequency.setTargetAtTime(f * 0.502, t, 0.07); moteur.bat.frequency.setTargetAtTime(f / 4, t, 0.07); moteur.filtre.frequency.setTargetAtTime((pousse ? 620 : 360) + vitesse * 24 - (herbe ? 170 : 0), t, 0.1);
+    moteur.gain.gain.setTargetAtTime((pousse ? 0.17 : 0.11) * (herbe ? 1.2 : 1), t, 0.1); moteur.crisse.gain.setTargetAtTime(derape ? 0.12 : 0.0001, t, 0.06);
   },
 };
