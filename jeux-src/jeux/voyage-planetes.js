@@ -5,6 +5,7 @@
 // Pluton apparaît parfois parmi les choix : c'est une planète naine depuis 2006.
 // Manches 9 et 10 : rocheuse ou géante ? Une erreur est toujours expliquée. Pas de chrono, pas de vies.
 // Tailles et distances ne sont pas à l'échelle, et Renardeau le dit au début.
+import { decorPlanetes } from '../decor-exploration-studio.js';
 import { cielDegrade, themeHud, hasardLocal } from '../pilotes-visuels.js';
 
 // Plan lisible en portrait, distances et dimensions volontairement illustratives.
@@ -15,7 +16,7 @@ const ECHELLE = "Attention : ici, les tailles et les distances ne sont pas à l'
 const PHRASE = "Me Voici Toute Mouillée, J'ai Suivi Un Nuage";
 const EXPLIQUE = {
   rocheuse: 'Les rocheuses sont les quatre plus proches du Soleil : elles ont un sol dur.',
-  geante: 'Les géantes sont les quatre plus éloignées : elles sont faites surtout de gaz.',
+  geante: 'Les géantes sont les quatre plus éloignées : Jupiter et Saturne sont gazeuses, Uranus et Neptune sont des géantes de glace.',
 };
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
@@ -64,14 +65,14 @@ const PLANETES = [
     fait: 'Saturne est la 6e planète. Cette géante est entourée de beaux anneaux.' },
   { nom: 'Uranus', le: 'Uranus', mot: 'Un', r: 0.38, x: 1.65, y: -1.55, rocheuse: false,
     peint: bandes(['#A8E0E6', '#9AD6DE', '#B3E6EA', '#9AD6DE']),
-    fait: "Uranus est la 7e planète. C'est une géante, faite surtout de gaz." },
+    fait: "Uranus est la 7e planète. C'est une géante de glace, comme Neptune." },
   { nom: 'Neptune', le: 'Neptune', mot: 'Nuage', r: 0.37, x: 1.23, y: -3.0, rocheuse: false,
     peint: (g, w, h) => {
       bandes(['#3B63C9', '#3357B5', '#4570D6', '#3357B5'])(g, w, h);
       g.fillStyle = '#23324A';
       g.beginPath(); g.ellipse(90, 56, 14, 8, 0, 0, Math.PI * 2); g.fill();
     },
-    fait: 'Neptune est la 8e planète, la plus éloignée du Soleil. Les quatre dernières sont des géantes.' },
+    fait: 'Neptune est la 8e planète, la plus éloignée du Soleil. C’est une géante de glace, comme Uranus.' },
 ];
 const PLUTON = { nom: 'Pluton', le: 'Pluton', pluton: true };
 
@@ -89,6 +90,7 @@ export default {
       if (o.isDirectionalLight) { o.intensity = 1.85; o.color.set('#fff2c9'); o.position.set(-7, 4, 7); }
     }
     const reflet = new THREE.DirectionalLight('#97b8ff', .62); reflet.position.set(6,1,1); scene.add(reflet);
+    decorPlanetes(api);
     api.cadrer({ debout: [[0, -0.65, 9.4], [0, -0.65, 0]], couche: [[0, -0.9, 12], [0, -0.9, 0]] });
     const hasard = hasardLocal(81);
     for(const [nEt, size, couleur, opacity] of [[220,.045,'#c7d9ff',.78],[46,.095,'#fff3d4',.94]]) {
@@ -217,11 +219,12 @@ export default {
     renard.groupe.rotation.set(0, 0.25, 0);
 
     // ---------- déroulé
+    let erreursManche=0;
     let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], courant = null, allume = -1;
     const quiz = api.melanger(['rocheuse', 'geante']);
     const COULEURS = ['bleu', 'violet', 'vert', ''];
 
-    const exposer = () => { window['__voyage-planetes'] = { ouvert, manche, bon, n: choix.length, fini, visuels:{orbites:orbites.length,places:postes.filter(p=>p.place).length,etoiles:266} }; };
+    const exposer = () => { window['__voyage-planetes'] = { ouvert, manche, bon, n: choix.length, fini, erreurs:erreursManche,visuels:{orbites:orbites.length,places:postes.filter(p=>p.place).length,etoiles:266} }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && courant) { api.dire(courant.q); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -292,6 +295,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
+      erreursManche=0;
       if (manche < 8) {
         const p = PLANETES[manche];
         const autres = api.melanger(PLANETES.slice(manche + 1)).slice(0, 3);
@@ -313,7 +317,7 @@ export default {
         bon = choix.indexOf(p);
         courant = {
           type, p,
-          q: type === 'rocheuse' ? 'Laquelle est une planète rocheuse, avec un sol dur ?' : 'Laquelle est une planète géante, faite surtout de gaz ?',
+          q: type === 'rocheuse' ? 'Laquelle est une planète rocheuse, avec un sol dur ?' : 'Laquelle est une planète géante, sans surface rocheuse solide ?',
         };
         hud.consigne(`${manche + 1} / ${MANCHES} — rocheuse ou géante ?`);
         allumer(-1);
@@ -331,9 +335,15 @@ export default {
       exposer();
       api.boutons([]);
       const c = choix[i], p = courant.p, reussi = i === bon;
+      if(!reussi){
+        erreursManche++;
+        const t=courant.type==='ordre'?expliquerOrdre(c,p):{ecrit:EXPLIQUE[courant.type],dit:EXPLIQUE[courant.type]};
+        hud.bandeau('Essaie encore','#C0392B',1500);hud.question(t.ecrit);api.dire(t.dit);api.jouer('Confused_Scratch',{boucle:false,puis:'Idle_11'});
+        api.apres(5,()=>{hud.question(courant.q);api.boutons(choix.map((c,k)=>({html:c.nom,classe:`${COULEURS[k]} texte`.trim(),action:()=>repondre(k),touche:String(k+1)})));ouvert=true;exposer();});return;
+      }
       hud.temps((manche + 1) / MANCHES);
       if (reussi) {
-        hud.score(++juste);
+        if(!erreursManche)hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
       } else {

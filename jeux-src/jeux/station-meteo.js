@@ -3,6 +3,7 @@
 // Trois instruments dessinés en code : thermomètre (à l'ombre sous son petit toit), pluviomètre, girouette.
 // Chaque jour, à 8 h, l'enfant choisit l'instrument utile, puis la caméra s'approche et il lit la mesure.
 // Toutes les réponses sont calculées par le code. Une erreur est toujours expliquée. Pas de chrono, pas de vies.
+import { decorMeteo } from '../decor-exploration-studio.js';
 const MANCHES = 6;
 const JOURS = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
 const IDEE = "Pour décrire le temps qu'il fait, on utilise des instruments de mesure. Chaque jour, à la même heure, on relève les mesures.";
@@ -49,7 +50,7 @@ export default {
   id: 'station-meteo',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    decorMeteo(api);
     api.cadrer({ debout: [[0, 3.2, 12], [0, 2.2, 0]], couche: [[0, 3.2, 12], [0, 2.2, 0]] });
     const vue = { ...VUE_G };
 
@@ -215,6 +216,19 @@ export default {
     let nuage = null;
     try { nuage = await api.objet('nuage', { taille: 1.0, position: [-0.9, 3.9, -5] }); } catch (e) { nuage = null; }
 
+    // Carnet de relevés réel : chaque mesure est conservée et visible au retour à la vue générale.
+    const relevés=Array(MANCHES).fill('—');
+    const carnet=document.createElement('canvas');carnet.width=768;carnet.height=280;
+    const cv=carnet.getContext('2d'),ct=new THREE.CanvasTexture(carnet);ct.colorSpace=THREE.SRGBColorSpace;
+    const dessinerCarnet=()=>{
+      cv.fillStyle='#F9F3DF';cv.fillRect(0,0,768,280);cv.strokeStyle='#6C8E92';cv.lineWidth=8;cv.strokeRect(4,4,760,272);
+      cv.fillStyle='#355D68';cv.textAlign='center';cv.textBaseline='middle';cv.font='bold 34px sans-serif';cv.fillText('CARNET DES RELEVÉS · 8 H',384,36);
+      for(let i=0;i<6;i++){const x=18+(i%3)*246,y=68+Math.floor(i/3)*99;cv.fillStyle=relevés[i]==='—'?'#D8E0C9':'#B7D7CA';cv.fillRect(x,y,238,88);cv.fillStyle='#294F59';cv.font='bold 23px sans-serif';cv.fillText(JOURS[i],x+119,y+21);cv.font='bold 36px sans-serif';cv.fillText(relevés[i],x+119,y+59);}
+      ct.needsUpdate=true;
+    };
+    dessinerCarnet();
+    const carnet3D=new THREE.Mesh(new THREE.PlaneGeometry(5.35,1.78),new THREE.MeshBasicMaterial({map:ct}));carnet3D.position.set(0,4.72,-3.15);scene.add(carnet3D);
+
     // ---------- la partie : 6 jours, 2 instruments de chaque sorte, jamais deux fois de suite
     let types = [];
     for (let k = 0; k < 60; k++) {
@@ -231,11 +245,12 @@ export default {
       return { type, phrase: QUESTIONS[type][k], valeur: type === 'thermo' ? temperatures[k] : type === 'pluvio' ? pluies[k] : vents[k] };
     });
 
+    let erreursInstrument=0,erreursLecture=0;
     let manche = -1, etape = -1, phase = 'intro', ouvert = false, bon = -1, score = 0, fini = false;
     let q = null, courante = IDEE;
 
     const exposer = () => {
-      const s = { ouvert, phase, manche, etape, bon, fini, type: q ? q.type : null };
+      const s = { ouvert, phase, manche, etape, bon, fini, erreurs:phase==='lecture'?erreursLecture:erreursInstrument, score,releves:[...relevés],type: q ? q.type : null };
       window.__stationMeteo = s;
       window['__station-meteo'] = s;
     };
@@ -243,10 +258,10 @@ export default {
 
     const ouvrir = (ph, liste, juste) => {
       if (fini) return;
+      if(phase!==ph)etape++;
       phase = ph;
-      etape++;
       bon = juste;
-      api.boutons(liste.map((b, i) => ({ ...b, action: () => (ph === 'instrument' ? choisirInstrument(i) : lire(i)) })));
+      api.boutons(liste.map((b, i) => ({ ...b, action: () => (ph === 'instrument' ? choisirInstrument(i) : lire(i)),touche:String(i+1) })));
       ouvert = true;
       exposer();
     };
@@ -280,7 +295,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      q = tirage[manche];
+      q = tirage[manche];erreursInstrument=erreursLecture=0;
       phase = 'attente';
       exposer();
       hud.consigne(`${JOURS[manche]}, 8 h · relevé ${manche + 1} / ${MANCHES}`);
@@ -298,18 +313,19 @@ export default {
       const b = INSTRUMENTS[bon];
       sauter(groupes[bon]);
       if (i === bon) {
-        hud.score(++score);
+        if(!erreursInstrument)hud.score(++score);
         api.etinceler(HAUTS[bon]);
         hud.bandeau('Bravo !', '#2E8B57', 900);
         parler(b.oui);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         api.apres(3, lecture);
       } else {
+        erreursInstrument++;
         const f = INSTRUMENTS[i];
         hud.bandeau(`C'était ${b.nom}`, '#C0392B', 1800);
         parler(`${majuscule(f.nom)} mesure ${f.mesure}. Pour ${b.mesure}, c'est ${b.nom}.`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(5, lecture);
+        api.apres(5,()=>{parler(`${q.phrase} Quel instrument faut-il ?`);ouvrir('instrument',INSTRUMENTS.map(x=>({html:x.bouton,classe:x.classe})),INSTRUMENTS.findIndex(x=>x.id===q.type));});
       }
     };
 
@@ -367,19 +383,21 @@ export default {
           : `Regarde bien : la flèche pointe vers ${v.l}, comme ${v.nom}. Le vent vient ${v.de}.`;
         point = new THREE.Vector3(2.2 + v.pos[0] * 0.6, 2.75, -1 + v.pos[1] * 0.6);
       }
-      hud.temps((manche + 1) / MANCHES);
       if (juste) {
-        hud.score(++score);
+        relevés[manche]=ecrit;dessinerCarnet();
+        hud.temps((manche + 1) / MANCHES);if(!erreursLecture)hud.score(++score);
         api.etinceler(point);
         hud.bandeau('Bravo !', '#2E8B57', 900);
         api.jouer('Clapping_Run', { boucle: false, puis: 'Idle_11' });
       } else {
+        erreursLecture++;
         hud.bandeau(`C'était ${ecrit}`, '#C0392B', 1800);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
       }
       nuage?.reagir(juste);
       parler(texte);
-      api.apres(juste ? 4.2 : 6, retour);
+      if(juste)api.apres(4.2,retour);
+      else api.apres(6,()=>{parler(LIRE[q.type]);if(q.type==='girouette')ouvrir('lecture',VENTS.map(v=>({html:v.nom,classe:'encre texte'})),VENTS.indexOf(q.valeur));else {const unite=q.type==='thermo'?'°C':'mm';ouvrir('lecture',q.choix.map(n=>({html:`${n}&nbsp;${unite}`,classe:'violet texte'})),q.choix.indexOf(q.valeur));}});
     };
 
     const retour = async () => {

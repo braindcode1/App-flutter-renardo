@@ -1,34 +1,15 @@
-// jeux/theatre-ombres.test.js
-// Une partie complète : huit ombres ; à la 2e, l'enfant valide d'abord sans bouger la lampe (erreur expliquée).
-module.exports = async (page) => {
-  const path = require('path');
-  const etat = () => page.evaluate(() => window['__theatre-ombres']);
-  const bouton = (i) => page.locator('#bas button').nth(i).click();
-  const attendreOuvert = (m) => page.waitForFunction((n) => {
-    const d = window['__theatre-ombres'];
-    return d && d.ouvert && d.manche === n;
-  }, m, { timeout: 30000 });
-
-  for (let m = 0; m < 8; m++) {
-    await attendreOuvert(m);
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'theatre-ombres-question.png') });
-    if (m === 1) {
-      // la lampe ne part jamais du bon cran : valider tout de suite est une erreur
-      await bouton(2);
-      await page.waitForTimeout(350);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'theatre-ombres-erreur.png') });
-      await attendreOuvert(1);
-    }
-    let d = await etat();
-    let essais = 0;
-    while (d.cran !== d.cible && essais < 12) {
-      await bouton(d.cran < d.cible ? 1 : 0); // Éloigner si la lampe est trop près, sinon Approcher
-      await page.waitForTimeout(120);
-      d = await etat();
-      essais++;
-    }
-    await page.waitForTimeout(300);
-    await bouton(2);
-  }
-};
+const {snap,fin,etat,btn,ouvert,assert}=require('./studio-scenario-116-125.cjs');
+module.exports=async page=>{
+ const key='__theatre-ombres';
+ for(let m=0;m<8;m++){
+  let d=await ouvert(page,key,m);
+  assert(Math.abs(d.rapport-(d.distance+2)/d.distance)<1e-8);
+  if(!m)await snap(page,'theatre-ombres');
+  if(m===1){assert.notEqual(d.cran,d.cible);await btn(page,2);await page.waitForFunction(k=>!window[k].ouvert,key,{timeout:10000});d=await ouvert(page,key,m);}
+  for(let k=0;k<12&&d.cran!==d.cible;k++){const a=d;await btn(page,d.cran<d.cible?1:0);d=await etat(page,key);assert.notEqual(d.cran,a.cran);if(d.distance>a.distance)assert(d.rapport<a.rapport);else assert(d.rapport>a.rapport);}
+  assert.equal(d.cran,d.cible);
+  if(m===2)await snap(page,'theatre-ombres','grande');
+  await btn(page,2);
+ }
+ await fin(page,7);
+}

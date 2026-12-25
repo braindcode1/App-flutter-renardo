@@ -6,25 +6,26 @@
 // Décor dessiné en code (coffre, panneau, tapis) ; personnages : Renardeau et une souris officielle.
 
 // e : l'explication, qui dit aussi où va la carte.
+import { decorCoffre } from '../decor-exploration-studio.js';
 const SECRETS = [
-  { t: 'Mon nom de famille : Dupuis', secret: true, oblig: true, e: 'Ton nom de famille dit qui tu es. Il reste secret : au coffre !' },
-  { t: "J'habite 12 rue des Lilas", secret: true, oblig: true, e: 'Ton adresse dit où tu habites. Elle reste secrète : au coffre !' },
-  { t: 'Mon mot de passe : soleil22', secret: true, oblig: true, e: 'Un mot de passe ne se donne jamais. Il reste secret : au coffre !' },
-  { t: 'Mon école : école des Tilleuls', secret: true, e: "Le nom de ton école dit où te trouver. Il reste secret : au coffre !" },
-  { t: 'Mon numéro : 06 12 34 56 78', secret: true, e: 'Ton numéro de téléphone reste secret : au coffre !' },
+  { t: 'Mon vrai nom de famille', secret: true, oblig: true, e: 'Ton nom de famille dit qui tu es. Il reste secret : au coffre !' },
+  { t: "Mon adresse complète", secret: true, oblig: true, e: 'Ton adresse dit où tu habites. Elle reste secrète : au coffre !' },
+  { t: 'Mon mot de passe', secret: true, oblig: true, e: 'Un mot de passe ne se donne jamais. Il reste secret : au coffre !' },
+  { t: 'Le nom de mon école', secret: true, e: "Le nom de ton école dit où te trouver. Il reste secret : au coffre !" },
+  { t: 'Mon numéro de téléphone', secret: true, e: 'Ton numéro de téléphone reste secret : au coffre !' },
   { t: "Je t'envoie une photo de moi", secret: true, e: 'Les photos de toi restent secrètes : au coffre !' },
   { t: "Je t'envoie une photo de ma famille", secret: true, e: 'Les photos de ta famille restent secrètes : au coffre !' },
 ];
 const LIBRES = [
-  { t: 'Ma couleur préférée : le bleu', secret: false, oblig: true, e: 'Ta couleur préférée ne dit pas qui tu es. Tu peux la dire.' },
-  { t: 'Mon animal préféré : le chat', secret: false, oblig: true, e: 'Ton animal préféré ne dit pas qui tu es. Tu peux le dire.' },
-  { t: "J'ai 8 ans et j'aime le foot", secret: false, e: 'Un enfant de 8 ans qui aime le foot : ça suffit ! Tu peux le dire.' },
-  { t: 'Mon surnom : Petit Loup', secret: false, e: 'Un surnom ne dit pas qui tu es. Tu peux le dire.' },
-  { t: "J'aime les histoires de dragons", secret: false, e: 'Ce que tu aimes ne dit pas qui tu es. Tu peux le dire.' },
-  { t: 'Mon plat préféré : les pâtes', secret: false, e: 'Ton plat préféré ne dit pas qui tu es. Tu peux le dire.' },
+  { t: 'Ma couleur préférée : le bleu', secret: false, oblig: true, e: 'Ta couleur préférée ne dit pas qui tu es. Tu peux en parler sans ajouter d’information personnelle.' },
+  { t: 'Mon animal préféré : le chat', secret: false, oblig: true, e: 'Ton animal préféré ne dit pas qui tu es. Tu peux en parler sans ajouter d’information personnelle.' },
+  { t: "J'aime jouer au foot", secret: false, e: 'Un goût seul ne donne pas ton identité. Si un adulte de confiance est d’accord, tu peux en parler.' },
+  { t: 'Un pseudo inventé : Petit Loup', secret: false, e: 'Un pseudo inventé peut être partagé s’il ne révèle rien de toi.' },
+  { t: "J'aime les histoires de dragons", secret: false, e: 'Ce que tu aimes ne dit pas qui tu es. Tu peux en parler sans ajouter d’information personnelle.' },
+  { t: 'Mon plat préféré : les pâtes', secret: false, e: 'Ton plat préféré ne dit pas qui tu es. Tu peux en parler sans ajouter d’information personnelle.' },
 ];
 const MANCHES = 8;
-const IDEE = "Ce qu'on écrit à une IA peut être enregistré et lu par d'autres personnes. Tes secrets vont au coffre !";
+const IDEE = "Ce qu'on écrit à une IA peut être enregistré. Ces exemples sont fictifs : ne saisis jamais tes vraies données. Tes secrets vont au coffre ! Si tu hésites, demande à un adulte de confiance.";
 const POLICE = '"Nunito", "Trebuchet MS", Arial, sans-serif';
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
@@ -32,7 +33,7 @@ export default {
   id: 'coffre-secrets',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    decorCoffre(api);
     api.cadrer({ debout: [[0, 3, 10.5], [0, 1.5, 0]], couche: [[0, 2.6, 10], [0, 1.6, 0]] });
 
     // ---------- textes dessinés dans un canvas
@@ -192,7 +193,7 @@ export default {
 
     const exposer = () => {
       const e = {
-        ouvert, fini, manche,
+        ouvert, fini, manche, erreurs:erreursManche,
         secret: carte ? carte.secret : null,
         bon: carte ? (carte.secret ? 0 : 1) : -1,
         boutons: [...document.querySelectorAll('#bas button')].map((b) => {
@@ -235,10 +236,11 @@ export default {
       api.terminer(juste >= 7 ? 3 : juste >= 5 ? 2 : 1, `${juste} sur ${MANCHES} ! Nom, adresse, mot de passe : au coffre, jamais pour une IA.`);
     };
 
+    let erreursManche=0;
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      carte = tirage[manche];
+      carte = tirage[manche];erreursManche=0;
       mesh = carteMesh(carte.t, manche + 1);
       mesh.position.set(4.5, Y_CARTE, 3);
       mesh.rotation.set(0, 0, -0.3);
@@ -258,10 +260,9 @@ export default {
       exposer();
       const m = mesh;
       const bon = auCoffre === carte.secret;
-      hud.temps((manche + 1) / MANCHES);
       ami?.reagir(bon);
       if (bon) {
-        hud.score(++juste);
+        hud.temps((manche+1)/MANCHES);if(!erreursManche)hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(nb(carte.e));
         api.dire(`Bravo ! ${carte.e}`);
@@ -269,14 +270,13 @@ export default {
         void ranger(m, carte.secret);
         api.apres(3.8, nouvelle);
       } else {
+        erreursManche++;
         hud.bandeau(carte.secret ? "C'était un secret" : 'Ça, tu peux le dire', '#C0392B', 2000);
         hud.question(nb(carte.e));
         api.dire(`Pas tout à fait. ${carte.e}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         api.tween(m.rotation, { z: 0.15 }, 0.1, 'sortie').then(() => api.tween(m.rotation, { z: 0 }, 0.6, 'elastique'));
-        const secret = carte.secret;
-        api.apres(1.4, () => ranger(m, secret));
-        api.apres(6, nouvelle);
+        api.apres(6,()=>{hud.question(nb('Un secret ? Au coffre. Sinon, dehors.'));ouvert=true;exposer();});
       }
     };
 
