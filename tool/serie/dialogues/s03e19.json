@@ -1,0 +1,54 @@
+{
+ "titre": "La tour, la souris et l'écran",
+ "lecon": 296,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une souris n'aime pas le fromage.",
+  "n1": "Dans cette histoire, la souris n'aime pas le fromage. Elle préfère les tapis.",
+  "n2": "L'ordinateur de la bibliothèque a tout oublié. Tout, sauf un poème. Et encore, sans la fin.",
+  "n3": {
+   "texte": "Le clavier et la souris font entrer les informations, l'écran les fait sortir.",
+   "voix": "cours-296",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Le processeur fait les calculs, comme un cerveau très rapide.",
+   "voix": "cours-296",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Un fil débranché, c'est tout. Baptiste l'a remis. Et chaque pièce a retrouvé sa voix.",
+  "n6": "Personne n'a applaudi tout de suite. C'est ce qui arrive, avec les beaux poèmes."
+ },
+ "Écran": {
+  "e1": "La lune est un bouton… Euh… Un bouton de… Je ne sais plus.",
+  "e2": "La lune est un bouton, cousu sur le manteau du soir. Si tu as froid, petit cœur, il suffit de le voir."
+ },
+ "Souris": {
+  "s1": "Du fromage ? Quelle horreur. Un tapis, s'il vous plaît. Bien lisse.",
+  "s2": "Je clique, je clique, et personne ne m'écoute !"
+ },
+ "Lina": {
+  "l1": "Le clavier et la souris parlent, le processeur réfléchit, la mémoire garde, l'écran montre !",
+  "l2": {
+   "texte": "J'ai une question !",
+   "voix": "avatar-fille-question"
+  }
+ },
+ "Noé": {
+  "o1": "Moi aussi, j'oublie toujours la fin de mes poèmes.",
+  "o2": {
+   "texte": "J'adore les histoires !",
+   "voix": "avatar-garcon-histoires"
+  },
+  "o3": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ },
+ "Solène": {
+  "r1": "On retient mieux à plusieurs."
+ }
+}

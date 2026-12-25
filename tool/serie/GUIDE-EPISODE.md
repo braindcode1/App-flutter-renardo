@@ -49,3 +49,7 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 
 ## Tenir un objet dans la main
 `objet('cuillere_s03e01', [0, 0], { h: .42, sur: 'noe', main: 'G', bat: [.3, 2.6] })` : l'objet suit la main (`D` droite, `G` gauche) ; `prise` = où on le tient depuis le bas, `penche`, `bat` = il tape entre ces deux secondes. Déclarer l'objet après celui qui le tient, et donner au personnage un geste des bras (`S_Parle2`, `S_Tend`).
+
+### Fermer les yeux
+
+`{ humeur: 'noe', est: 'ferme' }` ferme les yeux d'un élève ou d'un professeur, jusqu'à l'humeur suivante (`content`, `joie`…). Voir s03e18, scène 2.

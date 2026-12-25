@@ -51,6 +51,13 @@ export const COMEDIENS = {
   Lampe: { surnom: 'Allumée depuis mardi', id: 'lampe', fait: p => objet('lampe_s03e12', p, { h: 1.1, borne: 40, tetu: false, joie: 0 }), decor: ['terrier', .57], saute: .06 },
   'Grogne-Braise': { surnom: 'Il n\'a pas peur du noir. Enfin, un peu.', id: 'grogne-braise', fait: p => objet('braise_s03e12', p, { h: 1.15, fache: 1, borne: 45, tetu: false }), decor: ['terrier', .57], saute: .1 },
   'Géant': { surnom: 'Il lit toujours la notice, maintenant', id: 'geant', fait: p => carte('brown', 1.35, p, { humeur: 'joie' }), geste: 'Coucou', decor: ['forge', .57] },
+  Toque: { surnom: 'Il suit la recette, même à l\'envers', id: 'toque', fait: p => objet('toque_s03e16', p, { tetu: false, borne: 40, joie: 0 }), decor: ['terrier', .57], saute: .06 },
+  Casserole: { surnom: 'On n\'épluche pas une dame', id: 'casserole', fait: p => objet('casserole_s03e16', p, { h: .75, tetu: false, borne: 40, joie: 0 }), decor: ['terrier', .57], saute: .06 },
+  Tortue: { surnom: 'Elle attend qu\'on lui dise stop', id: 'tortue', fait: p => objet('tortue_s03e17', p, { h: 1, tetu: false, borne: 40, joie: 0 }), decor: ['foret-printemps', .6] },
+  Tilt: { surnom: 'Il ne se cogne plus. Exprès.', id: 'tilt', fait: p => objet('tilt_s03e18', p, { yeux: -1, tetu: false, borne: 40, joie: 0 }), decor: ['laboratoire', .6], saute: .08 },
+  'Écran': { surnom: 'Il connaît un seul poème, mais en entier', id: 'ecran', fait: p => objet('ecran_s03e19', p, { h: 1.1, allume: -1, tetu: false, borne: 40, joie: 0 }), decor: ['bibliotheque', .6] },
+  Souris: { surnom: 'Du fromage ? Quelle horreur.', id: 'souris', fait: p => objet('souris_s03e19', p, { h: .8, tetu: false, borne: 40, joie: 0 }), decor: ['bibliotheque', .6], saute: .1 },
+  Volcan: { surnom: 'Mille ans, et toujours ému', id: 'volcan', fait: p => objet('volcan_s03e20', p, { h: 1.5, tetu: false, borne: 40, joie: 0 }), decor: ['grotte', .6] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
