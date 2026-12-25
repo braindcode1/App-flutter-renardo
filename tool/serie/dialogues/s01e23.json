@@ -1,0 +1,69 @@
+{
+ "titre": "Le bras de fer du Roi Caillasse",
+ "lecon": 495,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… le Roi Caillasse a gagné mille bras de fer. Et il n'a pas un seul ami.",
+  "n1": "Le Roi Caillasse a gagné mille bras de fer. Il n'a jamais serré une main.",
+  "n2": {
+   "texte": "Mais sais-tu qu'il en faut deux pour bouger ton bras ?",
+   "voix": "cours-495",
+   "phrases": [
+    2
+   ]
+  },
+  "n3": {
+   "texte": "Pour plier le bras, le biceps tire.",
+   "voix": "cours-495",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Pour le tendre, le triceps tire à son tour.",
+   "voix": "cours-495",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": {
+   "texte": "Un muscle tire, mais il ne pousse jamais.",
+   "voix": "cours-495",
+   "phrases": [
+    5
+   ]
+  },
+  "n6": "Mille victoires, et une poignée de main. Devinez laquelle il raconte."
+ },
+ "Roi Caillasse": {
+  "k1": "Personne n'entre dans ma grotte sans battre mon bras !",
+  "k2": "Mille et un. Au suivant.",
+  "k3": "Tendre le bras ? Je ne sais que le plier. Mon triceps dort depuis toujours.",
+  "k4": "Oh… Ça tire, derrière. C'est nouveau.",
+  "k5": "C'est ça, une main ? C'est chaud."
+ },
+ "Lina": {
+  "l1": "Et si, au lieu de plier le bras, tu le tendais ?",
+  "l2": {
+   "texte": "On devient copains ?",
+   "voix": "avatar-fille-copains"
+  },
+  "l3": {
+   "texte": "Je respire, tout va bien.",
+   "voix": "avatar-fille-calme"
+  }
+ },
+ "Noé": {
+  "o1": "Je tire ! Je pousse ! Rien ne bouge !",
+  "o2": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  },
+  "o3": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  }
+ },
+ "Solène": {
+  "s1": "Vingt-troisième porte ouverte. Une main tendue, c'est plus fort."
+ }
+}
