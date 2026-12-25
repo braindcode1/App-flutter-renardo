@@ -475,6 +475,8 @@ void main() {
         for (final n in liste('jeux')) '/affiches/affiche-$n.webp',
         for (final n in liste('elements')) '/carnets/element-$n.webp',
         for (final n in liste('cartes')) '/cartes/$n.webp',
+        for (final n in liste('plats')) '/cantine/r/$n.webp',
+        for (final n in liste('aliments')) '/cantine/a/$n.webp',
         for (final n in liste('livres')) '/carnets/$n.webp',
       ];
       expect(adresses.length, greaterThan(40));

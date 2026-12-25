@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../app/carnets_pdf.dart';
 import '../app/impression.dart';
+import '../app/livre_recettes_pdf.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
@@ -18,9 +19,11 @@ import '../widgets/pages_livre.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/saisie_code.dart';
 import 'album.dart' show Sorties;
+import 'cantine.dart';
 import 'fabrication.dart';
 import 'kits.dart';
 import 'livre_cartes.dart';
+import 'livre_recettes.dart';
 import 'onboarding.dart';
 
 /// Le tutoriel des carnets, en quatre étapes, raconté par Riko.
@@ -221,6 +224,13 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                           cadenas: x.adulte,
                         ),
                       livreEnRayon('vers-livre', ColorFiltered(colorFilter: teinte(livre.couleurs), child: Image.asset(ImagesLivre.cartes, fit: BoxFit.cover, excludeFromSemantics: true)), 'Le grand livre des cartes', livre.complet ? 'Complet et offert !' : '$n cartes sur $t', () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranLivreCartes(contenu: widget.contenu, progres: p)))),
+                      livreEnRayon(
+                        'livre-recettes',
+                        const CouvertureRecettes(TomeRecettes('tout', '1 500 recettes', '', [])),
+                        'Le livre de recettes',
+                        'À cuisiner en famille',
+                        () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => PageCantine(page: (c) => EcranLivreRecettes(cantine: c, progres: p)))),
+                      ),
                     ]),
                     const SizedBox(height: 24),
                     Carte(
