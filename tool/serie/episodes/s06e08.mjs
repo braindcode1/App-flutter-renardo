@@ -11,7 +11,7 @@ export default {
     { // 1. Très fier
       ...cafe, fondu: .6, debut: .8, persos: { ...table({ poupee: { humeur: 'sans' } }), baptiste: prof('castor', [.78, -.05], { ry: -15 }) },
       script: [
-        { titre: 'Le café des choses cassées', petit: 'L\'école de Riko · Saison 6, épisode 8', d: 4 }, { plan: [[.1, -.3, .7]], type: 'large', zoom: 1.6, avance: .25 }, { attend: 4 }, { dit: 'n1', a: false, pause: .2 }, { plan: [[-.6, Z, .95]], type: 'large', zoom: .75 }, { attend: .3 }, ...lance, { attend: 2.3 }, { dit: 'n2', a: false, pause: .1 }, ...lance, { regarde: 'baptiste', vers: 'toaster' }, { plan: ['toaster', 'baptiste'], type: 'large', zoom: .85 }, { attend: 2.4 },
+        { titre: 'Le café des choses cassées', petit: 'L\'école de Riko · Saison 6, épisode 8', d: 4 }, { plan: [[.1, -.3, 1.12]], type: 'large', zoom: 1.75, avance: .12 }, { attend: 4 }, { dit: 'n1', a: false, pause: .2 }, { plan: [[-.6, Z, .95]], type: 'large', zoom: .75 }, { attend: .3 }, ...lance, { attend: 2.3 }, { dit: 'n2', a: false, pause: .1 }, ...lance, { regarde: 'baptiste', vers: 'toaster' }, { plan: ['toaster', 'baptiste'], type: 'large', zoom: .85 }, { attend: 2.4 },
       ] },
     { // 2. Le bras droit
       ...cafe, persos: { ...table({ poupee: { humeur: 'sans' } }), baptiste: prof('castor', [.72, 0], { ry: -25 }), noe: eleve('noe', [-2.6, .2]), lina: eleve('lina', [-3.2, .1]) },
