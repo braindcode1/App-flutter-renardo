@@ -12,10 +12,13 @@ if suite:
     titre = json.load(open(I + '/realises.json'))[suite]['titre']; c = f'{D}/carton-{suite}.png'
     sp.run(['convert', '-size', '1080x560', 'xc:none', '-gravity', 'north', '-font', T + 'Baloo2-800.ttf', '-pointsize', '50', '-stroke', '#1f2340', '-strokewidth', '14', '-fill', 'white', '-annotate', '+0+20', 'Dans le prochain épisode', '-stroke', 'none', '-annotate', '+0+20', 'Dans le prochain épisode', c], check=True)
     for s in (['-stroke', '#1f2340', '-strokewidth', '18'], ['-stroke', 'none']): sp.run(['convert', c, '(', '-size', '940x400', '-background', 'none', '-fill', '#ffd95a', *s, '-font', T + 'Baloo2-800.ttf', '-pointsize', '96', '-gravity', 'north', 'caption:' + titre, ')', '-gravity', 'north', '-geometry', '+0+110', '-composite', c], check=True)
-    e += ['-i', n(suite), '-i', next(f for f in (f'{D}/annonce-{suite}.mp3', f'{D}/voix/{suite}/annonce.mp3') if os.path.exists(f)), '-loop', '1', '-t', '10', '-i', c, '-i', os.environ['CHANSON'] + '/teasing.mp3']
-    for k, (a, d) in enumerate(EXTRAITS[suite]): bout(3, a, a + d, f't{k}', .12 if k < 2 else 1)
-    g += ['[vt0][at0][vt1][at1][vt2][at2]concat=n=3:v=1:a=1[tv][ta]', '[5:v]scale=720:-1,format=rgba,fade=t=in:st=1.6:d=0.3:alpha=1[ct]', '[tv][ct]overlay=0:860:shortest=1,fade=t=in:d=0.2,format=yuv420p[vt]', f'[4:a]{A},volume=1.5,adelay=150:all=1[an]', f'[6:a]{A},volume=.32[mu]', '[ta][an][mu]amix=inputs=3:normalize=0:duration=first[at]']; b.append('t')
+    e += [x for a, d in EXTRAITS[suite] for x in ('-ss', str(a), '-t', str(d), '-i', n(suite))]   # une entrée par extrait : dans le désordre, une seule entrée perdait le son du dernier
+    e += ['-i', next(f for f in (f'{D}/annonce-{suite}.mp3', f'{D}/voix/{suite}/annonce.mp3') if os.path.exists(f)), '-loop', '1', '-t', '10', '-i', c, '-i', os.environ['CHANSON'] + '/teasing.mp3']
+    for k, (a, d) in enumerate(EXTRAITS[suite]): bout(3 + k, 0, d, f't{k}', .12 if k < 2 else 1)
+    g += ['[vt0][at0][vt1][at1][vt2][at2]concat=n=3:v=1:a=1[tv][ta]', '[7:v]scale=720:-1,format=rgba,fade=t=in:st=1.6:d=0.3:alpha=1[ct]', '[tv][ct]overlay=0:860:shortest=1,fade=t=in:d=0.2,format=yuv420p[vt]', f'[6:a]{A},volume=1.5,adelay=150:all=1[an]', f'[8:a]{A},volume=.32[mu]', '[ta][an][mu]amix=inputs=3:normalize=0:duration=first[at]']; b.append('t')
 if not SEUL: g.append(f"[2:v]trim=start={F},setpts=PTS-STARTPTS,fps=24,scale=720:1280:flags=lanczos,setsar=1,format=yuv420p[vz];[2:a]atrim=start={F},asetpts=PTS-STARTPTS,{A}[az]"); b.append('z')
 g.append(''.join(f'[v{x}][a{x}]' for x in b) + f'concat=n={len(b)}:v=1:a=1[v][a]')
 S = f'{D}/teaser-{suite}.mp4' if SEUL else f'{D}/complet-{ep}.mp4'
 sp.run(['ffmpeg', '-v', 'error', '-y', *e, '-filter_complex', ';'.join(g), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', os.environ.get('PRESET', 'slow'), '-tune', 'animation', '-crf', os.environ.get('CRF', '27'), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', S], check=True); print(S, round(dur(S), 1), 's')
+son = sp.run(['ffmpeg', '-hide_banner', '-i', S, '-vn', '-af', 'silencedetect=-45dB:d=2.5', '-f', 'null', '-'], capture_output=True, text=True).stderr
+if 'silence_start' in son: print('SILENCE à', [l.split(': ')[1] for l in son.split('\n') if 'silence_start' in l]); sys.exit(1 if SEUL else 0)
