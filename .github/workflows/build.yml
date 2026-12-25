@@ -53,6 +53,11 @@ jobs:
       - name: Analyse
         run: flutter analyze --no-fatal-infos
 
+      - name: Cohérence du catalogue des 750 ateliers
+        run: |
+          python3 tool/generer_ateliers.py
+          git diff --exit-code -- lib/data/ateliers_complements.dart
+
       - name: Tests
         run: flutter test
 

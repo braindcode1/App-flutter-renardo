@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/ateliers_pratiques.dart';
 import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/revisions.dart';
@@ -70,6 +71,37 @@ void main() {
       );
     },
   );
+  test(
+    'le laboratoire compte localement les ateliers, séparément des étoiles et selon la classe',
+    () async {
+      final p = await exemple();
+      final cp = c.activites.firstWhere((a) => a.ageMin == 6);
+      final sixieme = c.activites.firstWhere((a) => a.ageMin == 11);
+      final avant = p.etoiles(cp.num);
+      expect(
+        await p.noterAtelier(atelierParLecon[cp.num]!, profil: p.profilActif),
+        isTrue,
+      );
+      expect(
+        await p.noterAtelier(
+          atelierParLecon[sixieme.num]!,
+          profil: p.profilActif,
+        ),
+        isTrue,
+      );
+      expect(
+        suivreMatieres(
+          c,
+          p,
+          classe: true,
+        ).fold<int>(0, (n, m) => n + m.ateliers),
+        1,
+      );
+      expect(suivreMatieres(c, p).fold<int>(0, (n, m) => n + m.ateliers), 2);
+      expect(p.etoiles(cp.num), avant);
+    },
+  );
+
   testWidgets('afficher le suivi par classe, puis toutes les classes', (
     t,
   ) async {

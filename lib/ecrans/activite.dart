@@ -72,7 +72,7 @@ class _EcranActiviteState extends State<EcranActivite> {
 
   Future<void> _atelierPratique(DefiPratique defi) async {
     await Voix.instance.arreter();
-    if (mounted) await EcranExercicePratique.ouvrir(context, defi, widget.progres, a.titre, imageLecon: a.image, couleurMatiere: couleur);
+    if (mounted) await EcranExercicePratique.ouvrir(context, defi, widget.progres, a.titre, imageLecon: a.image, couleurMatiere: couleur, paires: a.anglais);
   }
 
   Future<void> _laboratoire() async {
