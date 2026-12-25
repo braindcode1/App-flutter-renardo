@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: build-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false # une construction commencée va au bout, même si un autre agent envoie son travail
 
 jobs:
   build:
@@ -74,11 +74,18 @@ jobs:
           cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
           cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
+      # Les symboles de débogage (37 Mo) sont rangés à part et le bundle est signé de nouveau : au-delà de 500 Mo environ, l'envoi à Google Play est refusé (erreur 413).
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
+        env:
+          MAGASIN: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          CLE: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
         run: |
           flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }}
           cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
+          bash tool/alleger-aab.sh dist/renardeau-payant.aab android/app/upload-keystore.jks symboles.zip
+          test "$(stat -c %s dist/renardeau-payant.aab)" -lt 510000000 || { echo "::error::Le bundle dépasse 510 Mo : l'envoi à Google Play sera refusé"; exit 1; }
 
       - name: Nettoyage de la clé
         if: always()
@@ -88,6 +95,12 @@ jobs:
         with:
           name: renardeau
           path: dist/
+
+      - uses: actions/upload-artifact@v4
+        if: env.HAS_KEYSTORE == 'true'
+        with:
+          name: symboles-de-debogage
+          path: symboles.zip
 
       # ReleaseSync (MCP Google Play) lit le .aab et les visuels dans la pré-version payant-latest.
       - name: Pré-version payant-latest
