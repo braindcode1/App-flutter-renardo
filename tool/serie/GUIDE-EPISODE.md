@@ -53,3 +53,7 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 ### Fermer les yeux
 
 `{ humeur: 'noe', est: 'ferme' }` ferme les yeux d'un élève ou d'un professeur, jusqu'à l'humeur suivante (`content`, `joie`…). Voir s03e18, scène 2.
+
+### Marcher plié en avant
+
+`eleve('lina', place, { courbe: .5 })` : le personnage se penche quand il marche (sous une fumée, sous une branche) et se redresse à l'arrêt. Voir s03e21, scène 3.

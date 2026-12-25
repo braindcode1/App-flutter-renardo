@@ -1,0 +1,57 @@
+{
+ "titre": "Quatre pattes sous la fumée",
+ "lecon": 374,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… une alarme sonne, et ce n'est pas pour rire.",
+  "n1": "À quatorze heures vingt, une alarme sonne. Elle ne sonne pas pour embêter. Elle sonne pour sauver.",
+  "n2": "Dans le couloir, Grogne-Braise s'ennuyait. Et quand il s'ennuie, il fume.",
+  "n3": {
+   "texte": "Si l'alarme sonne, on sort tout de suite et on ne revient jamais chercher ses jouets.",
+   "voix": "cours-374",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Une fois dehors, on appelle les pompiers au dix-huit.",
+   "voix": "cours-374",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "On compte. Un, deux, trois, quatre. Il ne manque personne.",
+  "n6": "Grogne-Braise a un nouveau métier. À chaque exercice, c'est lui qui compte les enfants."
+ },
+ "Alarme": {
+  "a1": "Dehors ! Tout le monde dehors ! Sans courir, merci !",
+  "a2": "Ouf. J'ai crié pour rien ? Non. J'ai crié pour vous."
+ },
+ "Grogne-Braise": {
+  "g1": "Personne ne vient jamais me voir…",
+  "g2": "Vous m'avez compté ? Moi aussi ?"
+ },
+ "Cannelle": {
+  "c1": "On sort en marchant. Le dernier ferme la porte. La fumée reste derrière."
+ },
+ "Lina": {
+  "l1": "La fumée monte. Nous, on passe dessous. Baissez-vous !",
+  "l2": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  }
+ },
+ "Noé": {
+  "o1": "Mon doudou est resté dedans… Tant pis. Il est courageux.",
+  "o2": {
+   "texte": "J'ai un peu peur…",
+   "voix": "avatar-garcon-peur"
+  },
+  "o3": {
+   "texte": "Je respire, tout va bien.",
+   "voix": "avatar-garcon-calme"
+  }
+ },
+ "Solène": {
+  "s1": "Se faire tout petit, parfois, c'est très grand."
+ }
+}

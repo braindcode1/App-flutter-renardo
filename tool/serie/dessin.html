@@ -94,6 +94,7 @@ function jouer(E, A, t, tt) {
   const pose = (q, k) => { const c = A.clip(q[1]), l = (t - q[2]) * (q[3] || 1); const te = c.une ? bo(l, 0, c.d - .001) : ((l % c.d) + c.d) % c.d; c.w += k; c.a.time = te }
   const n = quoi(t); let k = 1; for (let i = 1; i <= 6; i++) { const a = quoi(t - i * .05); if (a[0] + a[1] != n[0] + n[1]) { k = lisse((i - .5) / 6); pose(a, (1 - k) * (1 - w.elan)); break } } pose(n, k * (1 - w.elan))
   if (w.elan > 0) { const f = A.foulee(A.jeu.marche) , court = w.vit > f / A.clip(A.jeu.marche).d * 1.75, nom = x.allure || (court ? A.jeu.court : A.jeu.marche), c = A.clip(nom); c.w += w.elan; const ph = (w.s / A.foulee(nom)) % 1; c.a.time = ph * c.d; if (A.jeu.bras) { const q = A.clip(A.jeu.bras[nom]); q.w = (q.w || 0) + w.elan; q.bras = 1; q.a.time = ((ph + (A.dephase ??= dephasage(A))) % 1) * q.d } o.position.copy(v); o.rotation.y = corps }
+  if (x.courbe) { o.rotation.order = 'YXZ'; o.rotation.x = x.courbe * w.elan }   // il marche plié en avant (sous la fumée, sous une branche)
   let W2 = 0; for (const c of Object.values(A.clips)) if (!c.bras) W2 += c.w; for (const c of Object.values(A.clips)) c.a.setEffectiveWeight(c.w / W2)
   // three.js ne réécrit un os que si sa pose change : on remet la tête droite avant, sinon le regard s'ajoute à chaque image et la tête fait le tour
   if (A.tete && A.droite) A.tete.quaternion.copy(A.droite); A.mx.update(0); if (A.tete) (A.droite ??= new T.Quaternion()).copy(A.tete.quaternion)
