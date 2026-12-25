@@ -8,6 +8,7 @@ import { pierresDuVillage } from './aventure-plan.js';
 import { brut } from './grand-poses.js';
 import { sons } from './circuit-sons.js';
 import * as D from './aventure-decor.js';
+import { defiGourmand } from './aventure-gourmand-defi.js';
 
 /** Les cinq lieux, dans l'ordre du plan : à gauche et à droite de la place, puis le dernier au milieu. */
 export const LIEUX_GOURMANDS = ['recettes', 'menus', 'courses', 'aliments', 'jeux'];
@@ -45,8 +46,16 @@ export function creerGourmand(S) {
     const P = pierresGourmandes(l.id, S.donnees.gourmand), taille = await S.sculpte('pierre-runes', 2.45); if (!la()) return;
     await Promise.all(pierresDuVillage(l, P.length).map(async (q, i) => {
       const p = P[i], a = Math.atan2(q.x - l.x, q.z - l.z), o = D.pierre(p.metal, i === 0, F.couleur, taille && cloner(taille)); S.poser(o, q.x, q.z, a); S.mur(q.x, q.z, 0.75);
-      S.objet(q.x, q.z, 1.9, [p.mot, p.titre], () => partir(p), { icone: p.ou === 'minijeu' ? 'jeu' : 'livre', type: 'pierre', guide: i === 0, metal: p.metal });
-      if (p.image) { const t = await image(p.image); if (!t || !la()) return; const plat = new THREE.Group(), dos = new THREE.Mesh(new THREE.CylinderGeometry(0.84, 0.84, 0.09, 32).rotateX(Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#fffaf0', roughness: 0.6 })), face = new THREE.Mesh(new THREE.CircleGeometry(0.74, 32), new THREE.MeshBasicMaterial({ map: t })); face.position.z = 0.05; plat.add(dos, face); plat.position.set(q.x, plan.hauteur(q.x, q.z) + 3.15, q.z); plat.rotation.y = a; monde.groupe.add(plat); const y = plat.position.y; monde.majs.push((s) => { plat.position.y = y + Math.sin(s * 1.4 + i) * 0.07; }); }
+      S.objet(q.x, q.z, 1.9, [p.mot, p.titre], () => partir(p), { icone: p.ou === 'minijeu' ? 'jeu' : 'livre', type: 'pierre', guide: i === 0, metal: p.metal, gourmand: { ou: p.ou, id: p.id } });
+      if (p.image) { const t = await image(p.image); if (!t || !la()) return; const plat = new THREE.Group(), dos = new THREE.Mesh(new THREE.CylinderGeometry(0.84, 0.84, 0.09, 32).rotateX(Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#fffaf0', roughness: 0.6 })), face = new THREE.Mesh(new THREE.CircleGeometry(0.74, 32), new THREE.MeshBasicMaterial({ map: t })); face.position.z = 0.05; plat.add(dos, face); plat.position.set(q.x, plan.hauteur(q.x, q.z) + 3.15, q.z); plat.rotation.y = a; monde.groupe.add(plat); const y = plat.position.y; monde.majs.push((s) => {
+        plat.position.y = y + Math.sin(s * 1.4 + i) * 0.07;
+        // La photo se tourne vers la caméra quand on s'approche : elle ne
+        // devient plus une tranche illisible selon le chemin emprunté.
+        if (Math.hypot(S.joueur.x - q.x, S.joueur.z - q.z) < 14) {
+          const cam = S.camera().position;
+          plat.rotation.y = Math.atan2(cam.x - q.x, cam.z - q.z);
+        }
+      }); }
     }));
     // l'hôte du lieu : un végéfruité de l'école
     const [perso, nom, mot] = F.hote, g = await charger(`/3d/renardeau.glb?perso=${perso}`).catch(() => null); if (!g || !la()) return;
@@ -84,5 +93,36 @@ export function creerGourmand(S) {
   }
   const FILM = { titre: 'Le pays Gourmand', sous: 'Bienvenue à table', plans: [{ p: 'large', t: 'Au pays Gourmand, les chemins sentent le pain chaud, et les fraises sont plus grandes que toi.' }, { p: 'village', i: 0, t: "Ici, chaque pierre cache une vraie recette de la cantine. On la cuisine avec un adulte." }, { p: 'village', i: 2, t: 'Au marché, ta liste de courses t\'attend. Au potager, on rencontre les aliments de saison.' }, { p: 'large2', t: 'Et tout là-haut, le château-gâteau garde la grande cuisine. Tu viens ?' }] };
   const conseil = () => { const G = S.donnees.gourmand; return !G ? 'Cinq lieux à visiter' : G.cuisinees ? `${G.cuisinees} recette${G.cuisinees > 1 ? 's' : ''} cuisinée${G.cuisinees > 1 ? 's' : ''}` : 'Choisis ta première recette'; };
-  return { preparer, porte, batir, conseil, film: FILM, partir };
+  const pastille = document.querySelector('#gmission');
+  let vu = '';
+  function majMission() {
+    const visible = S.monde?.id === 'gourmand' && !S.jeu.enCourse() && !S.tuto.actif() && !S.cinema.actif();
+    pastille.classList.toggle('la', !!visible);
+    if (!visible) { vu = ''; return; }
+    const d = defiGourmand(S.donnees.gourmand), etape = d.suite;
+    const cible = etape && S.monde.objets.find(o => o.gourmand?.ou === etape.ou && o.gourmand?.id === etape.id);
+    const dist = cible ? Math.round(Math.hypot(cible.x - S.joueur.x, cible.z - S.joueur.z)) : null;
+    const angle = cible ? Math.round((Math.atan2(cible.x - S.joueur.x, cible.z - S.joueur.z) - S.lacet() + Math.PI) * 180 / Math.PI / 8) * 8 : null;
+    const progress = d.etapes.length ? `Défi gourmand · ${d.faites}/${d.etapes.length}` : 'Pays Gourmand';
+    const texte = d.detail, distance = dist === null ? '' : `${Math.max(1, dist)} m`;
+    const cle = `${progress}|${d.titre}|${texte}|${distance}|${angle}`;
+    if (cle === vu) return;
+    vu = cle;
+    pastille.querySelector('#gprogress').textContent = progress;
+    pastille.querySelector('#gdist').textContent = distance;
+    pastille.querySelector('#gtitre').textContent = d.titre;
+    pastille.querySelector('#gdetail').textContent = texte;
+    const fleche = pastille.querySelector('#gflech');
+    fleche.style.display = angle === null ? 'none' : '';
+    fleche.style.transform = angle === null ? '' : `rotate(${-angle}deg)`;
+    pastille.setAttribute('aria-label', `${progress} : ${d.titre}. ${texte} ${distance}`);
+  }
+  pastille.onclick = async () => {
+    if (S.monde?.id !== 'gourmand' || S.occupe()) return;
+    const d = defiGourmand(S.donnees.gourmand);
+    const texte = d.etapes.length ? d.etapes.map(e => `${e.fait ? '✓' : '○'} ${e.texte} : ${e.nom}`).join('\n') : d.detail;
+    const r = await S.dialogue('Mon défi gourmand', texte, d.suite ? ['Ouvrir cette activité', 'Continuer à explorer'] : ['Continuer à explorer'], 'choix');
+    if (d.suite && r === 0) partir(d.suite);
+  };
+  return { preparer, porte, batir, conseil, film: FILM, partir, majMission };
 }

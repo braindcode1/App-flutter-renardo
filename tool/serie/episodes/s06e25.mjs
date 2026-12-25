@@ -37,7 +37,7 @@ export default {
     { // 6. N'y pense même pas
       ...marche, persos: { prix: prix('2,50'), ...gin([1, .12]), ...ray([-.95, .3]), ...pains, crabe: bete('crabe', .42, [-1.45, -.1], joie) },
       script: [
-        { plan: tous, type: 'large', zoom: 1.02 }, { regarde: 'ray', vers: 'gin' }, { regarde: ['gin', 'crabe'], vers: 'ray' }, { dit: 'r2', a: false, pause: .1 }, { humeur: 'prix', est: '0,25' }, { son: local('pouet'), v: .3 }, { attend: .5 }, { regarde: 'gin', vers: 0 }, { dit: 'g2', a: false, pause: .1 }, { humeur: 'prix', est: '2,50' }, { son: son('tampon'), v: .45 }, { geste: 'ray', nom: 'Rire' }, { geste: 'crabe', nom: 'Rire' }, { attend: 1.1 }, { plan: ['prix'], type: 'large', zoom: .85, avance: .08 }, { fx: 'halo', sur: 'prix', d: 2.5 }, { dit: 's1', a: false, echo: true, pause: .5 }, { titre: 'À dimanche !', petit: 'Épisode 26 : une crêpe pour la baleine', d: 3.2 }, { attend: 3.2 },
+        { plan: tous, type: 'large', zoom: 1.02 }, { regarde: 'ray', vers: 'gin' }, { regarde: ['gin', 'crabe'], vers: 'ray' }, { dit: 'r2', a: false, pause: .1 }, { humeur: 'prix', est: '0,25' }, { son: local('pouet'), v: .3 }, { attend: .5 }, { regarde: 'gin', vers: 0 }, { dit: 'g2', a: false, pause: .1 }, { humeur: 'prix', est: '2,50' }, { son: son('tampon'), v: .45 }, { geste: 'ray', nom: 'Rire' }, { geste: 'crabe', nom: 'Rire' }, { attend: 1.1 }, { plan: ['prix'], type: 'large', zoom: .85, avance: .08 }, { fx: 'halo', sur: 'prix', d: 2.5 }, { dit: 's1', a: false, echo: true, pause: .5 }, { titre: 'À dimanche !', petit: 'Épisode 26 : la recette pour la baleine', d: 3.2 }, { attend: 3.2 },
       ] },
   ],
 }
