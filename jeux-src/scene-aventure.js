@@ -571,7 +571,17 @@ function quitterKart() { if (!kart.actif) return; kart.actif = false; reglages.a
 
 /** Assis dans le kart : les jambes pliées, les mains vers le volant (par-dessus l'animation, sans changer le modèle). */
 const squelettes = new WeakMap();
-function osDe(corps) { let OS = squelettes.get(corps); if (!OS) { squelettes.set(corps, OS = {}); corps.traverse((o) => { if (o.isBone) OS[o.name.replace(/^mixamorig/, '')] = o; }); } return OS; }
+function osDe(corps) {
+  let OS = squelettes.get(corps);
+  if (!OS) {
+    OS = {};
+    squelettes.set(corps, OS);
+    corps.traverse((o) => {
+      if (o.isBone) OS[o.name.replace(/^mixamorig/, '')] = o;
+    });
+  }
+  return OS;
+}
 function asseoir(corps = g3d) {
   const OS = osDe(corps);
   const plier = (n, x, y = 0, z = 0) => OS[n]?.rotateX(x).rotateY(y).rotateZ(z);
@@ -733,15 +743,30 @@ function suivre(dt) {
   });
 }
 /** Sa tête ne cache pas la route quand on regarde par ses yeux. */
-function voirTete(oui) { const t = osDe(g3d).Head; if (t) t.scale.setScalar(oui ? 1 : 0.001); }
+function voirTete(oui) {
+  const t = osDe(g3d).Head;
+  if (t) t.scale.setScalar(oui ? 1 : 0.001);
+}
 /** La vue du conducteur : la caméra est à la place de ses yeux ; on voit ses bras et le capot. */
 function conducteur(dt) {
   if (!cam.libre) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(16, dt));
-  const a = joueur.cap, debout = innerHeight > innerWidth, champ = (debout ? 80 : 62) + Math.min(10, Math.max(0, joueur.vitesse - 6) * 0.6); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 5); camera.updateProjectionMatrix(); }
-  const y = kart.objet.position.y + YEUX.y; cam.haut = cam.haut === undefined || Math.abs(y - cam.haut) > 1.5 ? y : cam.haut + (y - cam.haut) * doux(18, dt); // les bosses sont adoucies
+  const a = joueur.cap,
+    debout = innerHeight > innerWidth,
+    champ = (debout ? 80 : 62) + Math.min(10, Math.max(0, joueur.vitesse - 6) * 0.6);
+  if (Math.abs(champ - camera.fov) > 0.05) {
+    camera.fov += (champ - camera.fov) * Math.min(1, dt * 5);
+    camera.updateProjectionMatrix();
+  }
+  const y = kart.objet.position.y + YEUX.y;
+  cam.haut = cam.haut === undefined || Math.abs(y - cam.haut) > 1.5 ? y : cam.haut + (y - cam.haut) * doux(18, dt); // les bosses sont adoucies
   camera.position.set(joueur.x - Math.sin(a) * YEUX.z, cam.haut, joueur.z - Math.cos(a) * YEUX.z);
-  camera.lookAt(cam.but.set(camera.position.x - Math.sin(cam.lacet) * 6, cam.haut - 0.95 - (cam.hauteur - 0.36) * 4, camera.position.z - Math.cos(cam.lacet) * 6)); camera.rotateZ(kart.penche * 0.05);
-  cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); monde.ciel.position.set(camera.position.x, 0, camera.position.z); eclairer(joueur);
+  camera.lookAt(
+    cam.but.set(camera.position.x - Math.sin(cam.lacet) * 6, cam.haut - 0.95 - (cam.hauteur - 0.36) * 4, camera.position.z - Math.cos(cam.lacet) * 6),
+  );
+  camera.rotateZ(kart.penche * 0.05);
+  cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z);
+  monde.ciel.position.set(camera.position.x, 0, camera.position.z);
+  eclairer(joueur);
 }
 const YEUX = { y: 1.5, z: 0.12 };
 function filmer(dt) {
@@ -802,13 +827,27 @@ let finBandeau = 0;
 function bandeau(titre, sous) { ecrire($('#titre'), titre); ecrire($('#sous'), sous); $('#bandeau').classList.add('la'); finBandeau = temps + 4.2; }
 /** Demande à l'application si cette phrase est enregistrée (assets/voix/index.json) ; elle répond par `aventure.voix`. Sinon la phrase se lit. Seule la première ligne est dite. */
 let phraseDite = '', voixDite = null;
-function parler(phrase) { voixDite?.stop(); voixDite = null; phraseDite = String(phrase).split('\n')[0]; if (phraseDite) envoyer('dit', { texte: phraseDite }); }
+function parler(phrase) {
+  voixDite?.stop();
+  voixDite = null;
+  phraseDite = String(phrase).split('\n')[0];
+  if (phraseDite) envoyer('dit', { texte: phraseDite });
+}
 /** En arrivant dans un monde déjà raconté, Riko présente un de ses villages, chaque fois un autre. */
 let tourAccueil = 0;
-async function accueillir(id) { const v = donnees.mondes[id]?.villages; if (!v?.length || jeu.enCourse()) return; const x = v[tourAccueil++ % v.length].id, b = (await enregistrement(`presente-${x}`)) || (await enregistrement(`salle-${x}`)); if (b && monde.id === id && !parle && !transition && !cinema.actif()) { voixDite?.stop(); voixDite = dire(b); } }
+async function accueillir(id) {
+  const v = donnees.mondes[id]?.villages;
+  if (!v?.length || jeu.enCourse()) return;
+  const x = v[tourAccueil++ % v.length].id,
+    b = (await enregistrement(`presente-${x}`)) || (await enregistrement(`salle-${x}`));
+  if (b && monde.id === id && !parle && !transition && !cinema.actif()) {
+    voixDite?.stop();
+    voixDite = dire(b);
+  }
+}
 /** Une question ou une phrase, avec un ou deux gros boutons ; renvoie le numéro du bouton. */
 /** `question` : true pour vrai ou faux (vert et rouge), 'choix' pour des réponses de la même couleur, l'une sous l'autre. */
-function dialogue(qui, phrase, boutons, question = false) {
+function dialogue(qui, phrase, boutons, question = '') {
   parle = true; majInterface(); parler(phrase); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', !!question); p.classList.toggle('choix', question === 'choix'); const b = $('#choix'); b.replaceChildren();
   p.classList.add('la'); if (joueur.geste <= 0 && !question) pilote.jouer('Listening_Gesture', { boucle: true });
   return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = question === 'choix' ? 'egal' : i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); parler(''); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));

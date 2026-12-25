@@ -44,8 +44,11 @@ export function regler(on) {
 const suiveurs = [];
 /** Remet chaque voie à son niveau (réglage, voix qui parle). */
 function doser() {
-  if (!ctx) return; const t = ctx.currentTime;
-  sortie.gain.setTargetAtTime(niveauFond(), t, 0.08); voie.gain.setTargetAtTime(0.95 * force(volumes.voix), t, 0.05); for (const f of suiveurs) f();
+  if (!ctx) return;
+  const t = ctx.currentTime;
+  sortie.gain.setTargetAtTime(niveauFond(), t, 0.08);
+  voie.gain.setTargetAtTime(0.95 * force(volumes.voix), t, 0.05);
+  for (const f of suiveurs) f();
 }
 /** Change un ou plusieurs volumes (0 à 1). */
 export function volume(v = {}) { for (const k of Object.keys(volumes)) if (Number.isFinite(v[k])) volumes[k] = Math.min(1, Math.max(0, v[k])); doser(); return { ...volumes }; }
@@ -56,15 +59,48 @@ export const suivreVolumes = (f) => suiveurs.push(f);
 /** Dit un enregistrement, une voix à la fois. Couper les bruitages ne coupe pas la voix. Renvoie { stop } ou null. */
 export function dire(tampon, retard = 0) {
   if (!tampon || !contexte() || globalThis.__film) return null;
-  parole?.stop(); const s = ctx.createBufferSource(); s.buffer = tampon; s.connect(voie);
-  const moi = { stop() { if (parole === moi) { parole = null; doser(); } try { s.stop(); } catch { /* déjà finie */ } } };
-  s.onended = () => { if (parole === moi) { parole = null; doser(); } }; s.start(ctx.currentTime + retard); parole = moi; doser(); return moi;
+  parole?.stop();
+  const s = ctx.createBufferSource();
+  s.buffer = tampon;
+  s.connect(voie);
+  const moi = {
+    stop() {
+      if (parole === moi) {
+        parole = null;
+        doser();
+      }
+      try {
+        s.stop();
+      } catch {
+        /* déjà finie */
+      }
+    },
+  };
+  s.onended = () => {
+    if (parole === moi) {
+      parole = null;
+      doser();
+    }
+  };
+  s.start(ctx.currentTime + retard);
+  parole = moi;
+  doser();
+  return moi;
 }
 const clips = new Map();
 /** Charge /voix/<nom>.mp3 ; null s'il manque. Un échec n'est pas gardé : on réessaiera. */
 export async function voix(nom) {
   if (clips.has(nom)) return clips.get(nom);
-  try { const r = await fetch(`/voix/${nom}.mp3`); if (!r.ok || !contexte()) return null; const b = await ctx.decodeAudioData(await r.arrayBuffer()); if (clips.size > 24) clips.delete(clips.keys().next().value); clips.set(nom, b); return b; } catch { return null; }
+  try {
+    const r = await fetch(`/voix/${nom}.mp3`);
+    if (!r.ok || !contexte()) return null;
+    const b = await ctx.decodeAudioData(await r.arrayBuffer());
+    if (clips.size > 24) clips.delete(clips.keys().next().value);
+    clips.set(nom, b);
+    return b;
+  } catch {
+    return null;
+  }
 }
 // l'écran se rallume, ou l'enfant revient d'une autre application : le son repart sans attendre un toucher
 if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { if (!document.hidden && ctx) debloquer(); });
