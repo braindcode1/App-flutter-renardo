@@ -64,7 +64,7 @@ class Voix extends ChangeNotifier {
       index.forEach((clip, texte) {
         _phraseDe[clip] = '$texte';
         // un mot étranger se joue par son nom : écrit pareil, il ne remplace pas une phrase française
-        if (!motEtranger.hasMatch(clip) && !clip.startsWith('avatar-') && !clip.startsWith('recre-')) _clipDe[_propre('$texte')] = clip;
+        if (!motEtranger.hasMatch(clip) && !clip.startsWith('avatar-') && !clip.startsWith('recre-') && !clip.startsWith('aliment-')) _clipDe[_propre('$texte')] = clip;
       });
       final bouches = jsonDecode(await rootBundle.loadString('assets/voix/bouches.json')) as Map<String, dynamic>;
       bouches.forEach((clip, piste) => _boucheDe[clip] = '$piste');

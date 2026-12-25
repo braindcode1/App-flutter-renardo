@@ -40,6 +40,13 @@ class EcranActivite extends StatefulWidget {
   final Duration? dureeVoix;
   final Progres progres;
   final Activite activite;
+
+  /// Ouvre la leçon numéro [n], si elle existe.
+  static void numero(BuildContext context, Contenu contenu, Progres progres, int n) {
+    final a = contenu.activites.where((a) => a.num == n).firstOrNull;
+    if (a != null) Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: a)));
+  }
+
   @override
   State<EcranActivite> createState() => _EcranActiviteState();
 }

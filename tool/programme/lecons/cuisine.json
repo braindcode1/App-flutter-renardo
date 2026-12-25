@@ -1,0 +1,968 @@
+{
+ "chapitres": [
+  {
+   "n": 156,
+   "titre": "Les repas de la journée",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "famille",
+   "accroche": "Du petit déjeuner au dîner, une journée qui fait du bien.",
+   "contenu": [
+    "Le petit déjeuner",
+    "Le déjeuner à la cantine",
+    "Le goûter",
+    "Le dîner",
+    "Une journée bien dans son assiette"
+   ],
+   "classe": "CP-CE1",
+   "matiere": "cuisine"
+  },
+  {
+   "n": 157,
+   "titre": "Les familles d'aliments",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "reflechit",
+   "accroche": "Légumes, féculents, poissons, laitages, huiles et eau.",
+   "contenu": [
+    "La famille des fruits et légumes",
+    "La famille des féculents",
+    "Viande, poisson, œufs et légumes secs",
+    "Les produits laitiers",
+    "Les matières grasses",
+    "L'eau et les autres boissons"
+   ],
+   "classe": "CE1-CE2",
+   "matiere": "cuisine"
+  },
+  {
+   "n": 158,
+   "titre": "Les trésors cachés des aliments",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "eleve-tablette",
+   "accroche": "L'énergie, les protéines, les vitamines et les fibres.",
+   "contenu": [
+    "L'énergie des aliments",
+    "Les glucides, les sucres et l'amidon",
+    "Les protéines, des briques pour grandir",
+    "Les lipides, une réserve précieuse",
+    "Les vitamines et les minéraux",
+    "Les fibres, amies du ventre"
+   ],
+   "classe": "CM1",
+   "matiere": "cuisine"
+  },
+  {
+   "n": 159,
+   "titre": "Bien choisir ce que je mange",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "eleve-trophee",
+   "accroche": "Les envies, les étiquettes, les allergies et la publicité.",
+   "contenu": [
+    "Le sucre, les envies et les habitudes",
+    "Lire une étiquette et le Nutri-Score",
+    "Les allergies alimentaires",
+    "Conserver sans gaspiller",
+    "Les cantines du monde",
+    "Les boissons énergisantes",
+    "La publicité et nos envies"
+   ],
+   "classe": "CM2-6e",
+   "matiere": "cuisine"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 156,
+   "titre": "Le petit déjeuner",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Ton corps n'a rien mangé de la nuit. Au réveil, il a soif et souvent faim !",
+   "apprendre": "Savoir à quoi sert le petit déjeuner et composer un premier repas qui fait du bien.",
+   "explication": "Pendant la nuit, tu ne manges pas, mais ton corps <b>travaille</b> quand même : ton cœur bat, tu respires, tu grandis. Le matin, le <b>petit déjeuner</b> lui redonne de l'eau et de l'<b>énergie</b> pour courir, jouer et écouter en classe. Un petit déjeuner peut réunir quatre amis : <b>de l'eau</b>, <b>du pain</b> ou des flocons d'avoine, <b>un fruit</b> et <b>un produit laitier</b>, comme du lait ou un yaourt. Les céréales en boîte sont souvent très sucrées : on les garde plutôt pour de temps en temps. Tu n'as pas faim au réveil ? Ce n'est pas grave ! Bois un peu d'eau, habille-toi, puis essaie de nouveau. Tu peux aussi emporter un fruit et du pain pour plus tard. Dans certains pays, on prend de la <b>soupe</b> ou du <b>riz</b> le matin.",
+   "savais": "Déjeuner veut dire « arrêter de jeûner », donc recommencer à manger. Le petit déjeuner porte bien son nom !",
+   "etapes": [
+    "Demain matin, bois d'abord un verre d'eau et écoute ton ventre : a-t-il faim ?",
+    "Dessine ton petit déjeuner préféré avec du pain, un fruit, un laitage et de l'eau.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de six ans cinq petits déjeuners simples et variés, avec un fruit à chaque fois.",
+   "conseil": "Un enfant qui n'a pas faim au réveil peut manger un peu plus tard. Mangez avec lui quand c'est possible : votre appétit donne envie, sans forcer.",
+   "items": [
+    "Pendant la nuit, le corps continue de travailler.",
+    "Il faut se forcer à manger, même sans faim.",
+    "Un fruit peut faire partie du petit déjeuner.",
+    "Tous les enfants du monde mangent la même chose le matin.",
+    "Boire de l'eau au réveil fait du bien."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le petit déjeuner réveille ton corps. De l'eau, du pain, un fruit et un laitage : te voilà prêt !",
+   "type": "vraifaux",
+   "num": 727,
+   "image": "assets/images/cuisine/cours-727.webp"
+  },
+  {
+   "chap": 156,
+   "titre": "Le déjeuner à la cantine",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un plateau, des copains et peut-être un légume mystère : à table !",
+   "apprendre": "Comprendre comment est composé le repas de midi et oser goûter à la cantine.",
+   "explication": "Le <b>déjeuner</b> est le repas du milieu de la journée. Il te donne de quoi tenir tout l'après-midi. À la cantine, une équipe prépare des menus <b>variés</b>. On y trouve souvent des <b>légumes</b> ou des crudités, un <b>féculent</b> comme les pâtes ou le riz, puis de la viande, du poisson, un œuf ou des <b>lentilles</b>. À la fin, il y a un fruit ou un laitage. En France, les cantines scolaires servent au moins <b>un repas sans viande ni poisson</b> chaque semaine. Un plat ne te dit rien ? Regarde-le, sens-le, puis <b>goûte un petit morceau</b>. Tu as le droit de ne pas aimer. Il faut parfois goûter plusieurs fois pour s'habituer. Prends ton temps, mâche bien et parle doucement : ton ventre te dira quand il est rempli.",
+   "savais": "Il faut parfois goûter un aliment une dizaine de fois, à des jours différents, avant de l'apprécier.",
+   "etapes": [
+    "Regarde le prochain menu de la cantine avec un adulte et trouve le légume du jour.",
+    "Goûte une bouchée d'un aliment nouveau et choisis un mot : croquant, doux, acide ou salé.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans comment goûter un légume inconnu à la cantine, sans se forcer.",
+   "conseil": "Demandez « qu'as-tu découvert ? » plutôt que « as-tu tout fini ? ». Allergie ou repas particulier : prévenez l'école, qui met en place un accueil adapté.",
+   "items": [
+    "Le déjeuner est le repas du milieu de la journée.",
+    "On doit aimer un plat dès la première fois.",
+    "Les lentilles peuvent remplacer la viande dans un repas.",
+    "Il faut manger le plus vite possible.",
+    "On peut goûter un tout petit morceau."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "À la cantine, regarde, sens, puis goûte un petit morceau. Tu as le droit de ne pas aimer.",
+   "type": "vraifaux",
+   "num": 728,
+   "image": "assets/images/cuisine/cours-728.webp"
+  },
+  {
+   "chap": 156,
+   "titre": "Le goûter",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "L'école est finie et ton ventre gargouille ? C'est l'heure du goûter !",
+   "apprendre": "Savoir à quoi sert le goûter et choisir un goûter simple qui cale bien.",
+   "explication": "Entre le déjeuner et le dîner, il se passe beaucoup de temps. Le <b>goûter</b> est un petit repas qui aide les enfants à attendre le soir. Un bon goûter est simple : choisis <b>un ou deux aliments</b>, comme du pain avec un peu de chocolat, un <b>fruit</b>, une compote, un yaourt ou un verre de lait. Pour boire, l'<b>eau</b> est parfaite. Les biscuits et les gâteaux, c'est bon aussi : on les garde pour <b>certains jours</b>, et on peut les cuisiner en famille. Essaie de t'asseoir et de goûter <b>sans écran</b> : quand on regarde une vidéo, on oublie d'écouter son ventre. Un seul goûter suffit, pas trop près du dîner. Tu n'as pas faim cet après-midi ? Alors va jouer : le goûter n'est <b>pas obligatoire</b>.",
+   "savais": "En France, le goûter s'appelle parfois « le quatre-heures », car on le prenait vers quatre heures de l'après-midi.",
+   "etapes": [
+    "Ferme les yeux et demande à ton ventre : ai-je faim, ou est-ce que je m'ennuie ?",
+    "Prépare avec un adulte un goûter avec un fruit et du pain, puis mange-le assis.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un menu de goûters pour cinq jours d'école, simple, bon et pas trop sucré.",
+   "conseil": "Un horaire régulier et une corbeille de fruits à portée de main aident plus que les interdits. Évitez de faire du goûter une récompense ou une punition.",
+   "items": [
+    "Le goûter aide à attendre le dîner.",
+    "Le goûter est obligatoire, même sans faim.",
+    "Du pain et un fruit font un bon goûter.",
+    "On écoute mieux son ventre devant un écran.",
+    "Un gâteau fait maison, c'est bien de temps en temps."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au goûter, choisis un ou deux aliments, assieds-toi et savoure. Si tu n'as pas faim, va jouer !",
+   "type": "vraifaux",
+   "num": 729,
+   "image": "assets/images/cuisine/cours-729.webp"
+  },
+  {
+   "chap": 156,
+   "titre": "Le dîner",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Le soir, on ralentit. Une soupe qui fume, et chacun raconte sa journée !",
+   "apprendre": "Comprendre pourquoi on dîne tranquillement et comment le repas du soir prépare une bonne nuit.",
+   "explication": "Le <b>dîner</b> est le repas du soir. Il aide ton corps à passer la nuit sans avoir faim. On peut le penser comme la <b>suite du déjeuner</b> : si tu as mangé du poisson à midi, pourquoi pas des lentilles ou un œuf ce soir ? Un dîner simple suffit : une <b>soupe de légumes</b>, des pâtes, un yaourt et un fruit, par exemple. C'est aussi un moment pour <b>se parler</b>. On pose les écrans, on met la table ensemble et chacun raconte une chose de sa journée. Mieux vaut manger <b>tranquillement</b> et garder un peu de temps avant d'aller au lit. Le cola et le thé contiennent de la <b>caféine</b>, qui peut empêcher de dormir : le soir, on boit de l'eau. Entre six et douze ans, on a besoin de <b>neuf à douze heures</b> de sommeil.",
+   "savais": "Le mot « souper » vient de « soupe ». En Belgique, en Suisse et au Québec, on appelle encore souvent ainsi le repas du soir.",
+   "etapes": [
+    "Demande ce que chacun a mangé à midi, puis proposez ensemble un dîner différent.",
+    "Mets la table et prépare une question à poser à chaque personne pendant le repas.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi dix questions amusantes à poser en famille pendant le dîner, pour des enfants de sept ans.",
+   "conseil": "Pas le temps de cuisiner ? Des légumes surgelés nature, un œuf et du pain font un bon dîner. Le calme du repas compte autant que le menu.",
+   "items": [
+    "Le dîner est le repas du soir.",
+    "Il faut toujours manger de la viande midi et soir.",
+    "La caféine peut empêcher de dormir.",
+    "Le cola est la meilleure boisson avant d'aller au lit.",
+    "Le dîner est un bon moment pour se parler."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le soir, mange tranquillement, sans écran, et raconte ta journée. Ton corps se prépare à bien dormir.",
+   "type": "vraifaux",
+   "num": 730,
+   "image": "assets/images/cuisine/cours-730.webp"
+  },
+  {
+   "chap": 156,
+   "titre": "Une journée bien dans son assiette",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Quatre rendez-vous, de l'eau et du jeu : dessinons une belle journée !",
+   "apprendre": "Réunir les quatre repas pour imaginer une journée variée, joyeuse et adaptée à sa faim.",
+   "explication": "Imagine une journée où ton corps se sent bien. Le matin : de l'eau, du pain, un fruit et un laitage. À midi : des <b>légumes</b>, un <b>féculent</b> et une source de <b>protéines</b>, comme du poisson, un œuf ou des pois chiches. Au goûter : un fruit ou une tartine. Le soir : une soupe, du riz, un yaourt. Entre les repas, on boit de l'<b>eau</b>, et on <b>bouge</b> au moins une heure dans la journée. Cherche les couleurs : un aliment <b>vert</b>, un <b>orange</b>, un <b>rouge</b>. Mais aucune journée n'est parfaite, et ce n'est pas le but ! Un anniversaire avec du gâteau, un jour sans légumes, une grande faim après le sport : tout cela est <b>normal</b>. C'est sur <b>plusieurs jours</b> que l'équilibre se fait. Ton corps change, et ta faim aussi.",
+   "savais": "À partir de six ans, bouger au moins une heure par jour est conseillé. Danser dans le salon ou aller à l'école à pied, cela compte !",
+   "etapes": [
+    "Dessine une horloge et place dessus tes quatre repas, un moment de jeu et le coucher.",
+    "Colorie un arc-en-ciel avec les aliments que tu as mangés aujourd'hui.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine une journée de repas variés et joyeux pour un enfant de sept ans, avec du temps pour jouer.",
+   "conseil": "Regardez la semaine plutôt que l'assiette du jour. Évitez les mots « bon » et « mauvais » aliment : parlez de tous les jours et de temps en temps.",
+   "items": [
+    "L'équilibre se fait sur plusieurs jours.",
+    "Un morceau de gâteau gâche toute la journée.",
+    "On peut avoir plus faim un jour de sport.",
+    "Il faut manger exactement la même quantité chaque jour.",
+    "Bouger fait partie d'une belle journée."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une belle journée, c'est de la variété, de l'eau, du jeu et du sommeil. Et l'équilibre se fait sur plusieurs jours !",
+   "type": "vraifaux",
+   "num": 731,
+   "image": "assets/images/cuisine/cours-731.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "La famille des fruits et légumes",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Rouge, vert, violet, orange : cette famille mange l'arc-en-ciel !",
+   "apprendre": "Connaître ce qu'apportent les fruits et les légumes et les mille façons de les manger.",
+   "explication": "Racine, feuille, tige, fleur ou graine : on mange <b>toutes les parties</b> des plantes ! La carotte est une <b>racine</b>, la salade une <b>feuille</b>, l'asperge une <b>tige</b> et le brocoli un bouquet de <b>fleurs</b> encore fermées. Les fruits et les légumes apportent de l'eau, des <b>vitamines</b>, des minéraux et des <b>fibres</b>. Leurs couleurs montrent qu'ils ne contiennent pas tous la même chose : c'est pour cela qu'on les <b>varie</b>. Le plus simple est d'en mettre un à <b>chaque repas</b>. Frais, surgelés ou en conserve, crus ou cuits, en soupe ou en gratin : ils comptent tous ! Un <b>jus</b> ne remplace pas un fruit entier, car il a perdu presque toutes ses fibres. Une portion d'enfant est petite : regarde ce qui tient dans <b>ta main</b>.",
+   "savais": "Le concombre contient environ 95 % d'eau : on le croque presque comme on boit !",
+   "etapes": [
+    "Trouve dans la cuisine une racine, une feuille et un fruit, puis range-les par couleur.",
+    "Avec un adulte, prépare le même légume de deux façons : cru, puis cuit. Lequel préfères-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne cinq idées amusantes pour faire découvrir des légumes nouveaux à un enfant de sept ans.",
+   "conseil": "Proposez un même légume sous plusieurs formes, sans insister. Les surgelés et les conserves nature sont pratiques et souvent moins chers.",
+   "items": [
+    "La carotte est une racine.",
+    "Un verre de jus remplace un fruit entier.",
+    "Les légumes surgelés comptent aussi.",
+    "Tous les fruits et légumes apportent la même chose.",
+    "On peut en mettre à chaque repas."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Racine, feuille ou fleur, cru ou cuit : varie les couleurs et mets un fruit ou un légume à chaque repas.",
+   "type": "vraifaux",
+   "num": 732,
+   "image": "assets/images/cuisine/cours-732.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "La famille des féculents",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Pâtes, riz, pain, patates : voici les champions de la longue course !",
+   "apprendre": "Reconnaître les féculents et savoir qu'ils donnent une énergie qui dure.",
+   "explication": "Les <b>féculents</b> contiennent beaucoup d'<b>amidon</b>, une réserve d'énergie fabriquée par les plantes. On y trouve les <b>céréales</b>, comme le blé, le riz, le maïs et l'avoine, et tout ce que l'on prépare avec : le <b>pain</b>, les <b>pâtes</b>, la semoule. Il y a aussi la <b>pomme de terre</b>, le manioc et l'igname, qui poussent sous la terre. Ton corps coupe l'amidon en petits morceaux de sucre, <b>peu à peu</b>. Voilà pourquoi tu peux jouer longtemps sans avoir faim. On peut en manger <b>tous les jours</b>. Quand le grain garde son enveloppe, on dit qu'il est <b>complet</b> : pain complet, riz complet. Il contient alors plus de <b>fibres</b>. Les frites viennent aussi de la pomme de terre, mais elles sont cuites dans l'huile : on en mange de temps en temps.",
+   "savais": "Mâche longtemps un morceau de pain nature : il devient un peu sucré. Ta salive commence déjà à couper l'amidon !",
+   "etapes": [
+    "Fais l'expérience du pain : mâche une bouchée pendant une minute et note ce qui change.",
+    "Cherche dans le placard cinq féculents et range-les : grains, pâtes, farine, pain.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans la différence entre le riz blanc et le riz complet.",
+   "conseil": "Alternez les féculents blancs et complets ; les versions semi-complètes sont une bonne étape. En cas de maladie cœliaque, suivez l'avis du médecin.",
+   "items": [
+    "Le riz et les pâtes sont des féculents.",
+    "La pomme de terre pousse sur un arbre.",
+    "Le pain complet contient plus de fibres que le pain blanc.",
+    "On ne doit jamais manger de féculents.",
+    "L'amidon donne de l'énergie peu à peu."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les féculents donnent une énergie qui dure. Pain, riz, pâtes ou pommes de terre : change souvent !",
+   "type": "vraifaux",
+   "num": 733,
+   "image": "assets/images/cuisine/cours-733.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "Viande, poisson, œufs et légumes secs",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Un œuf et une lentille ont un point commun. Mène l'enquête !",
+   "apprendre": "Connaître les aliments riches en protéines, animaux et végétaux, et apprendre à les alterner.",
+   "explication": "La viande, le poisson, les œufs et les <b>légumes secs</b> se ressemblent peu. Pourtant, ils apportent tous des <b>protéines</b>, utiles pour grandir. Les <b>légumes secs</b> sont des graines : lentilles, pois chiches, haricots rouges. Ils apportent aussi des <b>fibres</b>, et l'on conseille d'en manger au moins <b>deux fois par semaine</b>. Le <b>poisson</b>, c'est deux fois par semaine également, dont un poisson gras comme la sardine. Il n'est pas nécessaire de manger de la viande <b>tous les jours</b> : on change ! Le jambon et les saucisses sont salés : c'est pour de temps en temps. Certaines familles ne mangent pas de viande, par <b>choix</b>, par <b>goût</b> ou selon leur <b>religion</b>. On respecte l'assiette de chacun. Associer des graines et des céréales, comme le riz et les haricots, est une très bonne idée.",
+   "savais": "L'Organisation des Nations unies a choisi le 10 février comme Journée mondiale des légumineuses, la famille des lentilles et des pois.",
+   "etapes": [
+    "Écris les sept jours et choisis pour chacun : poisson, œuf, légumes secs, volaille ou viande.",
+    "Trie des lentilles, des pois chiches et des haricots, puis invente un tableau en les collant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à une famille trois plats faciles sans viande, avec des légumes secs, pour des enfants de huit ans.",
+   "conseil": "Des lentilles cuisent sans trempage et les conserves dépannent. Si votre enfant ne mange aucun produit animal, demandez conseil à un médecin.",
+   "items": [
+    "Les lentilles apportent des protéines.",
+    "Il faut manger de la viande à chaque repas.",
+    "La sardine est un poisson gras.",
+    "Les pois chiches sont des petits cailloux.",
+    "On respecte les choix de chaque famille."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Poisson, œuf, viande ou lentilles : pour bien grandir, on alterne ! Pense aux légumes secs deux fois par semaine.",
+   "type": "vraifaux",
+   "num": 734,
+   "image": "assets/images/cuisine/cours-734.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "Les produits laitiers",
+   "pose": "eleve-tablette",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Comment le lait devient-il yaourt ? Grâce à de tout petits ouvriers !",
+   "apprendre": "Savoir ce qu'est un produit laitier, comment le lait se transforme et à quoi sert le calcium.",
+   "explication": "Le <b>lait</b> de vache, de chèvre ou de brebis peut se transformer. Pour faire un <b>yaourt</b>, on ajoute de bonnes <b>bactéries</b> au lait tiède. Elles l'épaississent et lui donnent un goût un peu acide. Pour faire du <b>fromage</b>, on fait cailler le lait, puis on l'égoutte. Certains fromages vieillissent des mois dans une cave ! Le lait, le yaourt et le fromage apportent des protéines et du <b>calcium</b>, qui aide à construire des <b>os</b> et des dents solides. Pour les enfants, on conseille <b>trois produits laitiers par jour</b>. Le beurre et la crème viennent du lait, mais on les range avec les <b>matières grasses</b>. Certaines personnes digèrent mal le lait, ou y sont <b>allergiques</b>. Le calcium se trouve aussi ailleurs : dans les amandes, certains légumes, les légumes secs et certaines eaux.",
+   "savais": "Il faut dix à douze litres de lait pour fabriquer un kilogramme de fromage à pâte dure, comme l'emmental.",
+   "etapes": [
+    "Goûte un yaourt nature : cherche le goût acide, puis ajoute des morceaux de fruit.",
+    "Dessine en trois cases le voyage du lait : la ferme, la fabrique, puis ton assiette.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de huit ans comment on fabrique un yaourt, étape par étape.",
+   "conseil": "Un enfant ne digère pas le lait ? Ne supprimez pas tout seul une famille d'aliments : un médecin aide à trouver la cause et les bons remplaçants.",
+   "items": [
+    "Le yaourt est fait avec du lait et de bonnes bactéries.",
+    "Le beurre compte comme un produit laitier riche en calcium.",
+    "Le calcium aide à construire les os.",
+    "Tous les fromages se fabriquent en une heure.",
+    "Certaines personnes ne peuvent pas boire de lait."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Lait, yaourt ou fromage : ils apportent du calcium, qui aide tes os à grandir solides.",
+   "type": "vraifaux",
+   "num": 735,
+   "image": "assets/images/cuisine/cours-735.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "Les matières grasses",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Une goutte d'huile dans l'eau : elle flotte ! Curieux, non ?",
+   "apprendre": "Distinguer les huiles, le beurre et les graisses cachées, et savoir qu'un peu de gras est utile.",
+   "explication": "Les <b>matières grasses</b> sont partout en cuisine : l'<b>huile</b>, le <b>beurre</b>, la crème. L'huile vient de plantes, comme le colza, l'olive ou la noix : on <b>presse</b> les graines ou les fruits. Le beurre vient de la <b>crème</b> du lait que l'on bat longtemps. Ton corps a besoin d'un peu de gras pour ton <b>cerveau</b>, ta peau et pour utiliser certaines <b>vitamines</b>. On peut donc en mettre <b>tous les jours, en petite quantité</b>. Les huiles de colza, de noix et d'olive sont conseillées, et une noisette de beurre est très bonne sur du pain. D'autres graisses sont <b>cachées</b> : dans les chips, les viennoiseries ou certains biscuits. On ne les voit pas, mais elles sont là. Les <b>noix</b> et les amandes non salées apportent aussi de bonnes graisses.",
+   "savais": "Si l'huile flotte sur l'eau, c'est qu'elle est moins dense : un litre d'huile est plus léger qu'un litre d'eau.",
+   "etapes": [
+    "Verse une cuillère d'huile dans un verre d'eau, remue, puis attends : que se passe-t-il ?",
+    "Pose une chips et un morceau de pomme sur du papier : lequel laisse une tache transparente ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne une recette de vinaigrette facile à préparer par un enfant de huit ans, et explique pourquoi elle se mélange.",
+   "conseil": "Une cuillère d'huile de colza ou de noix dans la salade suffit souvent. Pas de fruits à coque entiers avant six ans, à cause du risque d'étouffement.",
+   "items": [
+    "L'huile flotte sur l'eau.",
+    "Il ne faut jamais manger de gras.",
+    "Le beurre est fait avec la crème du lait.",
+    "Les chips ne contiennent pas de graisse.",
+    "On peut faire de l'huile avec des noix."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ton corps a besoin d'un peu de gras. Huile d'olive, colza ou noix : une petite quantité suffit !",
+   "type": "vraifaux",
+   "num": 736,
+   "image": "assets/images/cuisine/cours-736.webp"
+  },
+  {
+   "chap": 157,
+   "titre": "L'eau et les autres boissons",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Ton corps est fait de plus de la moitié d'eau. Et si tu buvais un peu ?",
+   "apprendre": "Savoir pourquoi l'eau est la seule boisson indispensable et reconnaître les boissons sucrées.",
+   "explication": "L'eau transporte ce que tu manges, aide à <b>digérer</b> et te rafraîchit quand tu transpires. Tu en perds toute la journée : dans l'urine, la sueur et même la <b>respiration</b>. Il faut donc en boire <b>souvent</b>, aux repas et entre les repas, sans attendre d'avoir très soif. Bois davantage quand il fait <b>chaud</b> ou quand tu fais du <b>sport</b>. En France, l'eau du robinet est <b>contrôlée régulièrement</b>. Les sodas, les sirops et les jus contiennent beaucoup de <b>sucres</b>. Avant onze ans, on conseille de ne pas dépasser <b>un demi-verre</b> de boisson sucrée par jour, et on peut très bien s'en passer. Tu veux du goût ? Ajoute à ton eau des feuilles de <b>menthe</b>, une rondelle de citron ou quelques framboises. Le lait compte plutôt comme un aliment.",
+   "savais": "Quand tu souffles sur une vitre froide, la buée qui apparaît est de l'eau : elle vient de ta respiration.",
+   "etapes": [
+    "Prépare une carafe d'eau avec de la menthe ou des rondelles de fruit et goûte après une heure.",
+    "Regarde la couleur de ton urine : très foncée, elle te dit souvent qu'il faut boire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois eaux parfumées aux fruits, sans sucre, à préparer pour une fête d'enfants de huit ans.",
+   "conseil": "Laissez une gourde ou une carafe à portée de main. Un enfant qui a très soif tout le temps, et longtemps, doit voir un médecin.",
+   "items": [
+    "Plus de la moitié du corps est faite d'eau.",
+    "On perd de l'eau seulement quand on pleure.",
+    "Il faut boire davantage quand il fait chaud.",
+    "Les sodas sont indispensables pour vivre.",
+    "On peut parfumer l'eau avec de la menthe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'eau est la seule boisson indispensable. Bois souvent, surtout quand il fait chaud ou quand tu cours.",
+   "type": "vraifaux",
+   "num": 737,
+   "image": "assets/images/cuisine/cours-737.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "L'énergie des aliments",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Sauter, réfléchir, dormir : tout cela demande de l'énergie !",
+   "apprendre": "Comprendre ce que mesure une calorie, sans jamais avoir à compter ce qu'on mange.",
+   "explication": "Une voiture électrique a besoin d'une batterie, un feu a besoin de bois. Ton corps, lui, trouve son <b>énergie</b> dans les aliments. Pour mesurer cette énergie, les scientifiques utilisent une unité : la <b>kilocalorie</b>, que l'on appelle souvent « calorie », ou le <b>kilojoule</b>. C'est comme le mètre pour une longueur. Une calorie n'est donc <b>ni bonne ni mauvaise</b> : c'est une mesure ! Ton corps dépense de l'énergie même quand tu dors, et davantage quand tu <b>grandis</b> ou que tu cours. Trois familles en fournissent : les <b>glucides</b>, les <b>lipides</b> et les <b>protéines</b>. L'eau n'en apporte pas, pourtant elle est indispensable. Un enfant n'a <b>pas besoin de compter</b>. Son corps possède un bel instrument : la <b>faim</b>, puis la sensation d'en avoir assez.",
+   "savais": "Même au repos, ton cerveau travaille beaucoup : chez l'adulte, il utilise environ un cinquième de l'énergie du corps.",
+   "etapes": [
+    "Cherche sur une étiquette les mots kilojoules et kilocalories : ce sont deux unités pour la même mesure.",
+    "Avant et après un repas, note ta faim avec un dessin : ventre vide, bien, ou trop plein.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans ce qu'est une calorie, avec une comparaison amusante et sans parler de poids.",
+   "conseil": "Ne faites pas compter les calories à un enfant. S'il parle souvent de son poids ou se prive de manger, parlez-en sans attendre à un médecin.",
+   "items": [
+    "La calorie est une unité de mesure.",
+    "Un enfant doit compter tout ce qu'il mange.",
+    "Le corps utilise de l'énergie même pendant le sommeil.",
+    "L'eau apporte beaucoup d'énergie.",
+    "La faim est un signal utile."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une calorie mesure l'énergie, comme un mètre mesure une longueur. Pas besoin de compter : écoute ta faim !",
+   "type": "vraifaux",
+   "num": 738,
+   "image": "assets/images/cuisine/cours-738.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "Les glucides, les sucres et l'amidon",
+   "pose": "eleve-tablette",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Un spaghetti et une fraise cachent la même famille. Laquelle ?",
+   "apprendre": "Savoir ce que sont les glucides et distinguer l'amidon, les sucres des fruits et les sucres ajoutés.",
+   "explication": "Les <b>glucides</b> sont les principaux fournisseurs d'énergie de ton corps et de ton <b>cerveau</b>. Cette famille réunit deux sortes d'aliments. L'<b>amidon</b> du pain, du riz et des lentilles est une très longue chaîne de petits sucres : il faut du temps pour la couper. Les <b>sucres</b>, plus petits, ont un goût sucré. On les trouve dans les <b>fruits</b> et dans le lait, avec de l'eau, des vitamines ou des fibres. Mais on en <b>ajoute</b> aussi dans les bonbons, les sodas et les gâteaux. À la fin de la digestion, ton corps obtient surtout du <b>glucose</b>, que le <b>sang</b> transporte partout. Les muscles et le foie en gardent une petite <b>réserve</b>. Chaque jour, on choisit surtout des féculents et des fruits entiers. Les produits très sucrés restent des <b>petits plaisirs</b>.",
+   "savais": "La réserve de glucose de ton corps s'appelle le glycogène. Elle aide tes muscles pendant une longue partie de ballon.",
+   "etapes": [
+    "Fabrique une chaîne d'amidon avec des trombones ou des anneaux de papier, puis coupe-la petit à petit.",
+    "Sur trois étiquettes, repère les lignes « glucides » et « dont sucres », puis compare.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans la différence entre l'amidon et le sucre, avec l'image d'une chaîne.",
+   "conseil": "Parlez de « sucres ajoutés » plutôt que de supprimer le sucré : un fruit n'est pas un bonbon. En cas de diabète, suivez les conseils de l'équipe soignante.",
+   "items": [
+    "L'amidon est une longue chaîne de petits sucres.",
+    "Le riz ne contient aucun glucide.",
+    "Le glucose circule dans le sang.",
+    "Un fruit entier et un bonbon apportent la même chose.",
+    "Le cerveau utilise du glucose."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les glucides nourrissent tes muscles et ton cerveau. Chaque jour, choisis surtout des féculents et des fruits entiers.",
+   "type": "vraifaux",
+   "num": 739,
+   "image": "assets/images/cuisine/cours-739.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "Les protéines, des briques pour grandir",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Tes cheveux et tes muscles sont construits avec les mêmes briques !",
+   "apprendre": "Comprendre le rôle des protéines et savoir où elles se trouvent.",
+   "explication": "Ton corps se <b>répare</b> et se <b>construit</b> sans arrêt. Pour cela, il utilise des <b>protéines</b>. Imagine un collier dont chaque perle est un <b>acide aminé</b>. Il existe <b>vingt</b> sortes de perles principales. En changeant leur ordre, le corps fabrique des milliers de protéines différentes : pour les <b>muscles</b>, la peau, les <b>cheveux</b> ou pour se défendre contre les microbes. Quand tu manges un œuf ou des lentilles, la digestion <b>défait les colliers</b>, et ton corps réutilise les perles. Mais il ne sait pas fabriquer toutes les perles : <b>neuf</b> doivent venir des aliments. On trouve des protéines dans la viande, le poisson, les œufs, les laitages, et aussi dans les <b>légumes secs</b>, le soja et les céréales. En variant, on réunit toutes les perles. Les poudres de protéines ne sont <b>pas pour les enfants</b>.",
+   "savais": "Tes ongles, tes cheveux, la corne du rhinocéros et les plumes contiennent la même famille de protéines : la kératine.",
+   "etapes": [
+    "Enfile des perles de couleur dans un ordre, puis dans un autre : tu as créé deux « protéines ».",
+    "Trouve dans ta cuisine deux sources de protéines animales et deux sources végétales.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de neuf ans le voyage d'une protéine, de l'œuf dans l'assiette jusqu'au muscle.",
+   "conseil": "Une alimentation variée couvre en général les besoins en protéines d'un enfant. Aucun complément ni poudre sans l'avis d'un médecin.",
+   "items": [
+    "Les protéines aident à construire les muscles.",
+    "On trouve des protéines seulement dans la viande.",
+    "La digestion défait les protéines en petits morceaux.",
+    "Les enfants ont besoin de poudre de protéines.",
+    "Les cheveux contiennent des protéines."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les protéines sont des colliers de perles. Ton corps les défait, puis construit tes muscles, ta peau et tes cheveux.",
+   "type": "vraifaux",
+   "num": 740,
+   "image": "assets/images/cuisine/cours-740.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "Les lipides, une réserve précieuse",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "L'ours s'en sert pour passer l'hiver. Et toi, à quoi te servent-ils ?",
+   "apprendre": "Savoir à quoi servent les lipides et reconnaître les graisses à préférer.",
+   "explication": "<b>Lipides</b> est le nom savant des <b>graisses</b>. Ils apportent beaucoup d'énergie dans peu de place : c'est une excellente <b>réserve</b>. Ils gardent la chaleur, protègent les organes et forment l'<b>enveloppe</b> de chacune de tes cellules. Ton <b>cerveau</b> en contient beaucoup ! Ils permettent aussi d'utiliser les vitamines <b>A, D, E et K</b>. Il en existe plusieurs sortes. Les graisses <b>insaturées</b>, souvent liquides, se trouvent dans l'huile de colza, les noix et les poissons gras. Parmi elles, les <b>oméga 3</b> sont importants, car ton corps ne sait pas fabriquer lui-même celui des plantes. Les graisses <b>saturées</b>, souvent solides, se trouvent dans le beurre, la charcuterie et beaucoup de viennoiseries : on en mange <b>moins</b>. Avoir de la graisse dans le corps est normal et <b>nécessaire</b>.",
+   "savais": "Le colibri fait des réserves de graisse avant de migrer. Certains traversent ainsi le golfe du Mexique sans se poser !",
+   "etapes": [
+    "Compare dans la cuisine une graisse solide et une graisse liquide : d'où viennent-elles ?",
+    "Cherche trois aliments qui contiennent des oméga 3 : une huile, un fruit à coque et un poisson.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans pourquoi le corps a besoin de lipides, sans parler de poids.",
+   "conseil": "Ne supprimez pas le gras de l'assiette d'un enfant : choisissez plutôt sa qualité. Colza, noix et poissons gras apportent des oméga 3.",
+   "items": [
+    "Les lipides forment l'enveloppe des cellules.",
+    "Les graisses ne servent à rien.",
+    "Les noix apportent des oméga 3.",
+    "Toutes les graisses sont identiques.",
+    "Certaines vitamines ont besoin de lipides."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les lipides protègent tes cellules et nourrissent ton cerveau. On préfère le colza, les noix et les poissons gras.",
+   "type": "vraifaux",
+   "num": 741,
+   "image": "assets/images/cuisine/cours-741.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "Les vitamines et les minéraux",
+   "pose": "eleve-tablette",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Tout petits, invisibles et indispensables : qui sont-ils ?",
+   "apprendre": "Découvrir des vitamines et des minéraux, leur rôle et les aliments où les trouver.",
+   "explication": "Les <b>vitamines</b> et les <b>minéraux</b> n'apportent pas d'énergie, mais sans eux, rien ne fonctionne bien. Il en faut de <b>toutes petites quantités</b>. Il existe <b>treize vitamines</b>. La vitamine <b>C</b>, dans le kiwi, le poivron et l'orange, aide le corps à se défendre. La vitamine <b>A</b> aide à voir quand il fait sombre : ton corps peut la fabriquer avec l'orangé des carottes. La vitamine <b>D</b> aide à fixer le calcium sur les os ; ta <b>peau</b> en fabrique avec le soleil. Du côté des minéraux, le <b>calcium</b> construit les os, le <b>fer</b> aide le sang à transporter l'oxygène, et l'<b>iode</b> aide à grandir. On trouve du fer dans la viande et les lentilles, de l'iode dans le poisson. Manger <b>varié</b> suffit en général : on ne prend jamais de comprimés tout seul.",
+   "savais": "Autrefois, des marins privés de fruits et de légumes frais pendant des mois tombaient malades du scorbut : il leur manquait la vitamine C.",
+   "etapes": [
+    "Associe chaque aliment à son trésor : kiwi, lait, lentilles, poisson, carotte.",
+    "Compose sur le papier une salade avec trois couleurs et cherche les vitamines qu'elle contient.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente cinq vitamines ou minéraux à un enfant de neuf ans comme les personnages d'une équipe.",
+   "conseil": "Les comprimés de vitamines ne sont pas des bonbons : gardez-les hors de portée. Seul un médecin décide s'il en faut, par exemple pour la vitamine D.",
+   "items": [
+    "Il existe treize vitamines.",
+    "Les vitamines apportent beaucoup d'énergie.",
+    "La peau fabrique de la vitamine D avec le soleil.",
+    "On peut prendre des comprimés de vitamines comme des bonbons.",
+    "Le fer aide le sang à transporter l'oxygène."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Vitamines et minéraux sont minuscules, mais indispensables. Pour les réunir tous, mange varié et coloré !",
+   "type": "vraifaux",
+   "num": 742,
+   "image": "assets/images/cuisine/cours-742.webp"
+  },
+  {
+   "chap": 158,
+   "titre": "Les fibres, amies du ventre",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Ton intestin abrite des milliards d'habitants. Devine leur plat préféré !",
+   "apprendre": "Comprendre ce que sont les fibres, leur rôle dans l'intestin et où les trouver.",
+   "explication": "Les <b>fibres</b> viennent uniquement des <b>plantes</b>. Ce sont des morceaux que nous ne savons <b>pas digérer</b> tout seuls. Alors, à quoi servent-elles ? Certaines gonflent avec l'eau, comme une <b>éponge</b> : elles aident les selles à avancer, et le ventre se sent mieux. Elles font durer la sensation d'avoir <b>bien mangé</b>. D'autres nourrissent les milliards de <b>bactéries</b> qui vivent dans ton gros intestin : c'est le <b>microbiote</b>. En échange, ces bactéries fabriquent des substances utiles à ton corps. On trouve des fibres dans les <b>légumes secs</b>, les fruits avec leur peau, les légumes, les noix et les céréales <b>complètes</b>. La plupart des gens n'en mangent pas assez. On en ajoute <b>peu à peu</b>, et on boit de l'eau : le ventre a besoin de s'habituer.",
+   "savais": "Les baleines, les vaches et les termites ont aussi des microbes qui les aident à digérer ce qu'ils ne savent pas digérer seuls.",
+   "etapes": [
+    "Pose une petite éponge sèche dans l'eau et observe : c'est ainsi que certaines fibres gonflent.",
+    "Trouve chaque jour un aliment riche en fibres et note-le pendant une semaine.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de neuf ans une journée dans la ville des bactéries de l'intestin.",
+   "conseil": "Augmentez les fibres doucement, avec de l'eau. Un mal de ventre qui dure, revient souvent ou réveille la nuit mérite un avis médical.",
+   "items": [
+    "Les fibres viennent des plantes.",
+    "On trouve beaucoup de fibres dans le lait.",
+    "Des bactéries utiles vivent dans l'intestin.",
+    "Il faut manger d'un coup le plus de fibres possible.",
+    "Les lentilles contiennent des fibres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les fibres viennent des plantes. Elles aident ton ventre et nourrissent les bonnes bactéries de ton intestin.",
+   "type": "vraifaux",
+   "num": 743,
+   "image": "assets/images/cuisine/cours-743.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Le sucre, les envies et les habitudes",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un biscuit, puis un autre... Est-ce la faim, ou une habitude ?",
+   "apprendre": "Comprendre d'où vient l'envie de sucré et trouver des idées pour rester libre de ses choix.",
+   "explication": "Presque tous les bébés aiment le goût <b>sucré</b> dès la naissance : c'est naturel. Quand on mange quelque chose de bon, le <b>cerveau</b> libère un messager, la <b>dopamine</b>, qui donne envie de recommencer. Si l'on mange du sucré toujours au même moment, une <b>habitude</b> se crée : l'envie arrive toute seule, même sans faim. Est-ce une <b>addiction</b> ? Ce mot désigne une maladie : on ne peut plus s'arrêter, même si cela fait du mal. Pour le sucre, les scientifiques ne sont <b>pas tous d'accord</b>. Mais ils savent que trop de sucre abîme les <b>dents</b> et peut, avec le temps, nuire à la santé. Bonne nouvelle : le goût <b>s'habitue</b> ! Si l'on sucre un peu moins, petit à petit, on trouve bon ce qui semblait fade. Avoir envie de sucré n'est <b>pas une faute</b>.",
+   "savais": "Dans une liste d'ingrédients, le sucre change souvent de nom : sirop de glucose, saccharose, dextrose ou fructose, par exemple.",
+   "etapes": [
+    "La prochaine fois que tu as envie de sucré, pose-toi trois questions : ai-je faim, soif, ou est-ce que je m'ennuie ?",
+    "Goûte un yaourt nature avec un fruit pendant cinq jours et note si ton goût change.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de dix ans des idées gentilles et concrètes pour changer une habitude sucrée, sans se priver ni culpabiliser.",
+   "conseil": "Ni interdit ni récompense : un aliment défendu attire encore plus. Si l'enfant mange en cachette ou se sent mal, parlez-en doucement avec un médecin.",
+   "items": [
+    "Les bébés aiment le goût sucré dès la naissance.",
+    "Avoir envie de sucré est une faute.",
+    "On peut s'habituer à manger un peu moins sucré.",
+    "Tous les scientifiques disent que le sucre est une drogue.",
+    "Trop de sucre peut abîmer les dents."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Avoir envie de sucré, c'est naturel. Demande-toi : ai-je faim, soif, ou est-ce une habitude ? Tu peux la changer doucement.",
+   "type": "vraifaux",
+   "num": 744,
+   "image": "assets/images/cuisine/cours-744.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Lire une étiquette et le Nutri-Score",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Cette petite étiquette raconte tout. Prends ta loupe de détective !",
+   "apprendre": "Savoir lire une liste d'ingrédients, repérer les additifs et utiliser le Nutri-Score.",
+   "explication": "Sur un emballage, l'image donne envie, mais l'<b>étiquette</b> informe. Commence par la <b>liste des ingrédients</b> : ils sont écrits du <b>plus présent au moins présent</b>. Si le sucre arrive en premier, c'est l'ingrédient principal ! Les <b>allergènes</b> sont écrits d'une façon bien visible, souvent en gras. Les <b>additifs</b> colorent, conservent ou épaississent : ils portent un nom ou un <b>code</b>, la lettre E suivie d'un numéro. Ils sont autorisés après des contrôles, mais on conseille de préférer les listes <b>courtes</b>. Le <b>Nutri-Score</b> classe les produits de <b>A</b>, vert foncé, à <b>E</b>, orange foncé. Il sert surtout à comparer des produits <b>du même type</b>, comme deux céréales. En France, il n'est <b>pas obligatoire</b>. Un E ne veut pas dire « interdit » : on en mange moins souvent.",
+   "savais": "Tous les codes ne cachent pas un produit inventé : E300 est la vitamine C, et E100 est le jaune du curcuma.",
+   "etapes": [
+    "Compare les étiquettes de deux paquets de céréales : quel ingrédient est écrit en premier ?",
+    "Cherche un aliment avec un seul ingrédient, puis un autre qui en a plus de dix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une fausse étiquette simple de biscuit et explique à un enfant de dix ans comment la lire.",
+   "conseil": "Une pomme n'a pas de Nutri-Score, et c'est très bien ! Utilisez-le pour comparer deux produits voisins, sans classer les aliments en bons et mauvais.",
+   "items": [
+    "Les ingrédients sont écrits du plus présent au moins présent.",
+    "Le Nutri-Score est obligatoire sur tous les produits en France.",
+    "E300 est le code de la vitamine C.",
+    "Un produit classé E est interdit.",
+    "Les allergènes doivent être bien visibles."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Sur l'étiquette, le premier ingrédient est le plus présent. Et le Nutri-Score sert à comparer deux produits semblables.",
+   "type": "vraifaux",
+   "num": 745,
+   "image": "assets/images/cuisine/cours-745.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Les allergies alimentaires",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Une cacahuète, c'est minuscule. Pour certains, c'est pourtant un grand danger.",
+   "apprendre": "Comprendre une allergie, l'intolérance et la maladie cœliaque, et savoir comment aider.",
+   "explication": "Une <b>allergie</b> est une erreur du système qui nous défend. Il prend un aliment inoffensif pour un <b>ennemi</b>. Le corps réagit : boutons, lèvres qui gonflent, mal au ventre, difficulté à <b>respirer</b>. Une petite quantité peut suffire. Chez les enfants, les aliments souvent en cause sont l'<b>arachide</b>, l'œuf, le lait et les <b>fruits à coque</b>. L'<b>intolérance</b> au lait est différente : le corps digère mal son sucre, et le ventre fait mal. Dans la <b>maladie cœliaque</b>, le gluten du blé abîme l'intestin. Seul un <b>médecin</b> peut dire ce qu'il en est. À l'école, un document appelé <b>PAI</b> explique comment protéger l'élève. Pour aider : ne force jamais, <b>n'échange pas</b> ton goûter et ne te moque pas. Si quelqu'un gonfle ou respire mal, appelle vite un <b>adulte</b>, qui fait le <b>15</b> ou le <b>112</b>.",
+   "savais": "L'arachide, ou cacahuète, n'est pas une noix : c'est une légumineuse, cousine du pois, et elle mûrit sous la terre.",
+   "etapes": [
+    "Demande autour de toi si quelqu'un a une allergie et ce qu'il faut faire pour l'aider.",
+    "Joue la scène avec un adulte : un ami respire mal. Qui appelles-tu ? Que dis-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de dix ans comment inviter à son anniversaire un ami allergique aux arachides, pour que tout se passe bien.",
+   "conseil": "Ne supprimez pas un aliment sans avis médical. En cas d'allergie connue, gardez la trousse d'urgence avec l'enfant et montrez à ses proches comment l'utiliser.",
+   "items": [
+    "Une allergie est une erreur du système de défense.",
+    "On peut forcer un ami allergique à goûter.",
+    "Une petite quantité peut suffire à déclencher une réaction.",
+    "L'arachide est une sorte de noix.",
+    "Si quelqu'un respire mal, on appelle vite un adulte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une allergie, ce n'est pas un caprice. N'échange pas ton goûter, et si un ami respire mal, appelle vite un adulte.",
+   "type": "vraifaux",
+   "num": 746,
+   "image": "assets/images/cuisine/cours-746.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Conserver sans gaspiller",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Des tomates en hiver, sans avion ni magie ? Ouvre donc ce bocal !",
+   "apprendre": "Découvrir comment on conserve les aliments d'une saison à l'autre et comment sauver les restes.",
+   "explication": "L'été donne trop de tomates, l'hiver n'en donne pas. Depuis toujours, on cherche à <b>conserver</b>. Les <b>microbes</b> ont besoin d'eau, de chaleur et de temps : il suffit de leur compliquer la vie ! On peut <b>sécher</b> les abricots et les herbes, <b>saler</b> le poisson, mettre des cornichons dans le <b>vinaigre</b> ou cuire des fruits avec du sucre pour faire de la <b>confiture</b>. Vers 1800, le Français <b>Nicolas Appert</b> a l'idée de chauffer des aliments dans des bocaux bien fermés : c'est la <b>conserve</b>. Le <b>froid</b>, lui, ralentit les microbes. Au réfrigérateur, on place devant ce qui doit être mangé <b>en premier</b>. Un légume tordu est aussi bon qu'un légume droit. Et les restes, vite mis au froid, deviennent une <b>soupe</b>, une omelette ou une salade.",
+   "savais": "Dans le monde, environ un cinquième de la nourriture proposée aux consommateurs est jeté, selon les Nations unies.",
+   "etapes": [
+    "Fais sécher des herbes la tête en bas, dans un coin sec, puis observe-les chaque jour.",
+    "Avec un adulte, range le réfrigérateur : ce qui se mange en premier va devant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à une famille cinq façons de transformer les restes du réfrigérateur en repas, avec des enfants de dix ans.",
+   "conseil": "Les conserves maison demandent une hygiène stricte et un vrai temps de cuisson : c'est un travail d'adulte. Dans le doute, on ne goûte pas, on jette.",
+   "items": [
+    "Le froid ralentit les microbes.",
+    "Un légume tordu n'est pas bon à manger.",
+    "Nicolas Appert a mis au point la conserve.",
+    "Le séchage ajoute de l'eau aux aliments.",
+    "Les restes peuvent devenir une soupe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Sécher, congeler, mettre en bocal : on garde les saveurs d'une saison à l'autre, et l'on jette beaucoup moins.",
+   "type": "vraifaux",
+   "num": 747,
+   "image": "assets/images/cuisine/cours-747.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Les cantines du monde",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Au Japon, ce sont les élèves qui servent le repas. Tu essaies ?",
+   "apprendre": "Découvrir comment mangent les écoliers de plusieurs pays et pourquoi le repas scolaire est important.",
+   "explication": "Dans le monde, au moins <b>466 millions d'enfants</b> reçoivent un repas à l'école. En <b>Finlande</b>, il est gratuit pour tous depuis <b>1948</b>. Au <b>Japon</b>, les élèves mettent un tablier et <b>servent leurs camarades</b>, souvent dans la classe : riz, soupe, poisson, légumes. En <b>Inde</b>, un immense programme offre un repas chaud à plus de cent millions d'écoliers, souvent du riz ou des galettes avec des lentilles. Au <b>Brésil</b>, une partie des aliments est achetée à de <b>petites fermes</b> de la région. Ailleurs, on apporte sa boîte de la maison. Pour certains enfants, le repas de l'école est le plus complet de la journée : il aide à <b>apprendre</b> et donne envie de <b>venir en classe</b>. Les plats changent, mais l'idée est la même : bien nourrir chacun et <b>manger ensemble</b>.",
+   "savais": "Au Japon, le repas de l'école a un nom : « kyūshoku ». Des nutritionnistes préparent les menus et en parlent aux élèves.",
+   "etapes": [
+    "Trouve la Finlande, le Japon, l'Inde et le Brésil sur une carte ou un globe.",
+    "Invente le menu d'une cantine du monde avec un plat, un légume et un fruit de quatre pays.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare un repas de cantine en Finlande, au Japon, en Inde et au Brésil pour un enfant de dix ans.",
+   "conseil": "Cuisinez ensemble un plat simple d'un autre pays. Certains enfants n'ont pas toujours assez à manger : parlez-en avec tact ; l'école et la mairie peuvent aider.",
+   "items": [
+    "En Finlande, le repas de l'école est gratuit.",
+    "Les élèves de tous les pays mangent la même chose.",
+    "Au Japon, les élèves servent leurs camarades.",
+    "Un repas à l'école n'aide pas à apprendre.",
+    "Au Brésil, de petites fermes nourrissent des écoles."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Partout dans le monde, des enfants mangent à l'école. Les plats changent, mais on partage le même plaisir : manger ensemble.",
+   "type": "vraifaux",
+   "num": 748,
+   "image": "assets/images/cuisine/cours-748.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "Les boissons énergisantes",
+   "pose": "erreur",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Elle promet de la force et des exploits. Et si on lisait l'étiquette ?",
+   "apprendre": "Connaître les effets de la caféine et savoir pourquoi ces boissons sont déconseillées aux enfants.",
+   "explication": "Une boisson <b>énergisante</b> contient surtout de l'eau, souvent beaucoup de <b>sucre</b>, et de la <b>caféine</b>. La caféine ne donne pas d'énergie : elle <b>excite</b> le système nerveux et <b>cache la fatigue</b>. Le corps, lui, est toujours fatigué ! Elle peut faire battre le cœur trop vite, rendre nerveux, donner mal à la tête et <b>empêcher de dormir</b>. Plus on est petit, plus l'effet est fort. En Europe, ces boissons doivent porter un avertissement : <b>déconseillé aux enfants</b> et aux femmes enceintes ou allaitantes. Dans certains pays, comme la Pologne et la Lituanie, on n'a pas le droit d'en vendre aux moins de <b>dix-huit ans</b>. Ne les confonds pas avec les boissons pour <b>sportifs</b> : à ton âge, pour le sport, <b>l'eau suffit</b>. La vraie énergie vient du <b>sommeil</b>, des repas et du mouvement.",
+   "savais": "La caféine se trouve aussi dans le café, le thé, le cola et le guarana, une plante d'Amazonie. Le cacao en contient un peu.",
+   "etapes": [
+    "Avec un adulte, cherche sur trois boissons si l'étiquette parle de caféine.",
+    "Prépare une phrase pour refuser gentiment quand un ami te propose une canette.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de onze ans ce que fait la caféine dans le corps et donne des idées contre la fatigue.",
+   "conseil": "Parlez-en sans dramatiser : ces boissons circulent dès le collège. Cœur qui s'emballe, malaise ou mal à la poitrine après en avoir bu : appelez le 15.",
+   "items": [
+    "La caféine peut empêcher de dormir.",
+    "Les boissons énergisantes sont faites pour les enfants.",
+    "La caféine cache la fatigue.",
+    "Pour le sport, un enfant a besoin d'une boisson énergisante.",
+    "Le guarana contient de la caféine."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La caféine cache la fatigue, elle ne l'enlève pas. Pour retrouver de l'énergie, rien ne vaut le sommeil, l'eau et un bon repas.",
+   "type": "vraifaux",
+   "num": 749,
+   "image": "assets/images/cuisine/cours-749.webp"
+  },
+  {
+   "chap": 159,
+   "titre": "La publicité et nos envies",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Pourquoi le burger de l'affiche est-il toujours plus beau que le vrai ?",
+   "apprendre": "Repérer les astuces de la publicité alimentaire et garder son esprit critique.",
+   "explication": "Une <b>publicité</b> n'est pas là pour informer : elle est faite pour <b>donner envie d'acheter</b>. Ses astuces sont nombreuses : des <b>couleurs</b> vives, une <b>musique</b> qui reste en tête, une mascotte rigolote, un <b>cadeau</b> dans la boîte, une star. Elle ne vend pas seulement un biscuit, mais une <b>émotion</b> : la joie, les amis, l'aventure. Au magasin, les produits pour enfants sont parfois placés à la hauteur de <b>leurs yeux</b>. En ligne, c'est plus difficile à voir : une vidéo, un jeu ou un <b>influenceur</b> peut être payé pour montrer une marque. La loi demande alors de l'écrire clairement. En France, les publicités pour les aliments sucrés, gras ou salés portent un <b>message de santé</b>. Aimer une publicité n'est pas grave ! L'important est de se demander : <b>qui parle, et que veut-il</b> ?",
+   "savais": "Pour les photos, des spécialistes appelés stylistes culinaires choisissent le plus beau produit et le préparent pendant des heures.",
+   "etapes": [
+    "Choisis une publicité et trouve trois astuces : couleur, musique, cadeau, star ou promesse.",
+    "Invente l'affiche d'un légume pour donner envie à tes amis d'en goûter.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de onze ans à créer une publicité drôle et honnête pour un légume, puis à expliquer les astuces utilisées.",
+   "conseil": "Regardez une publicité ensemble et coupez le son : que reste-t-il ? Faites la liste avant les courses, et laissez l'enfant choisir un produit.",
+   "items": [
+    "Une publicité cherche à donner envie d'acheter.",
+    "Un influenceur n'est jamais payé par une marque.",
+    "Une musique peut aider à retenir une marque.",
+    "La photo d'un paquet montre toujours le vrai produit.",
+    "On peut aimer une publicité et garder son esprit critique."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Devant une publicité, pose-toi deux questions : qui parle, et que veut-il ? Ensuite, c'est toi qui choisis.",
+   "type": "vraifaux",
+   "num": 750,
+   "image": "assets/images/cuisine/cours-750.webp"
+  }
+ ],
+ "reponses": {
+  "727": "Voici cinq petits déjeuners faciles à préparer avec un adulte.\n\n1. Une tartine de pain complet avec un peu de beurre, une pomme en morceaux et un verre de lait.\n2. Un bol de flocons d'avoine avec du lait et des rondelles de banane.\n3. Un yaourt nature, des fraises en été ou une clémentine en hiver, et du pain.\n4. Une tranche de pain avec un morceau de fromage et de la compote.\n5. Une crêpe d'hier avec une poire et du fromage blanc.\n\nEt toujours un verre d'eau !\n\nTu n'as pas besoin de tout finir. Mange doucement, puis demande à ton ventre s'il en veut encore. Si tu n'as pas faim, emporte un fruit et un morceau de pain pour la matinée, si ton école est d'accord. Si tu ne peux pas manger un aliment, un adulte t'aide à le remplacer.",
+  "728": "Joue au détective du goût !\n\n1. Regarde : quelle est sa couleur ? Est-il lisse, rond, tout frisé ?\n2. Sens : cette odeur te rappelle-t-elle quelque chose ?\n3. Goûte : prends un morceau aussi petit qu'un petit pois. Croque lentement.\n4. Décris : est-ce doux, amer, croquant, fondant ?\n5. Décide : tu en reprends, ou tu dis « pas aujourd'hui ».\n\nDire « je n'aime pas encore » est plus drôle que « beurk ». Et c'est plus gentil pour la personne qui a cuisiné !\n\nTu peux retrouver le même légume un autre jour, cuisiné autrement : une carotte râpée ne ressemble pas à une purée de carottes. Si tu as une allergie, tu ne goûtes rien de nouveau sans l'accord d'un adulte qui le sait. Et si un repas te fait mal au ventre, dis-le à un adulte.",
+  "729": "Cinq jours, cinq goûters !\n\nLundi : du pain et deux carrés de chocolat, avec un verre d'eau.\nMardi : une banane et un yaourt nature.\nMercredi : un gâteau préparé ensemble, comme un gâteau au yaourt.\nJeudi : une tartine de fromage et du raisin ou une pomme.\nVendredi : une compote sans sucre ajouté et du pain.\n\nTu peux échanger les jours comme tu veux. Le mercredi, invite quelqu'un à cuisiner avec toi : casser les œufs et mélanger, c'est déjà un jeu.\n\nAvant de te resservir, bois un peu et attends un petit moment : ton ventre met du temps à dire qu'il est content. S'il a encore faim, prends un fruit ou du pain. Et si tu goûtes au centre de loisirs, pas besoin d'un second goûter à la maison.",
+  "730": "Voici dix questions pour faire parler toute la table !\n\n1. Quel a été ton meilleur moment aujourd'hui ?\n2. Qui t'a fait rire ?\n3. Qu'as-tu appris de nouveau ?\n4. As-tu aidé quelqu'un ?\n5. Si ce plat était une couleur, laquelle ?\n6. Quel animal aimerais-tu inviter à dîner ?\n7. Quel légume serait un super-héros ?\n8. Quelle odeur aimes-tu dans la cuisine ?\n9. Où aimerais-tu pique-niquer ?\n10. Que veux-tu faire demain ?\n\nChacun a le droit de dire « je passe ». On écoute sans se moquer et sans couper la parole.\n\nTu peux écrire ces questions sur des petits papiers et en tirer un chaque soir. Pendant que l'on parle, on mange plus lentement, et l'on sent mieux quand on n'a plus faim.",
+  "731": "Voici une journée d'école qui sent bon !\n\nSept heures : un verre d'eau, une tartine, une clémentine et un bol de lait.\nRécréation : on court, on saute, on joue.\nMidi : des carottes râpées, du poisson avec du riz et des petits pois, puis une poire.\nQuatre heures et demie : du pain avec du chocolat, de l'eau, puis une partie de ballon.\nSept heures du soir : une soupe de courge, une omelette, du pain et un yaourt.\nEnsuite : une histoire, et au lit !\n\nCe n'est qu'un exemple. Tu peux remplacer le poisson par des lentilles, le riz par de la semoule, le lait par un yaourt.\n\nEt si tu as moins faim un soir, tu manges moins. Si tu as encore faim, tu te ressers. Ton corps sait beaucoup de choses. Si ta faim change beaucoup pendant longtemps, parles-en à un adulte.",
+  "732": "Cinq idées à essayer !\n\n1. La brochette arc-en-ciel : une tomate cerise, un morceau de concombre, une boule de melon.\n2. Le légume mystère : goûte les yeux fermés et devine.\n3. La soupe magique : choisis deux légumes, un adulte les fait cuire, puis vous mixez. Quelle couleur obtenez-vous ?\n4. Le jardin sur la fenêtre : fais pousser des radis. On goûte plus volontiers ce qu'on a planté.\n5. Le musée des légumes : dessine celui du jour et donne-lui un nom d'artiste.\n\nTu n'es pas obligé de tout aimer. Note tes découvertes dans un carnet avec un soleil, un nuage ou un point d'interrogation. Dans quelques semaines, goûte de nouveau les nuages : tes goûts changent en grandissant !",
+  "733": "Imagine un grain de riz avec un petit manteau.\n\nQuand on le récolte, le grain porte une enveloppe brune, le son. Si on lui laisse ce manteau, c'est du riz complet : il est brun, un peu croquant et contient plus de fibres. Si on enlève le manteau, c'est du riz blanc : il est plus doux, il cuit plus vite, mais il a moins de fibres.\n\nLes deux donnent de l'énergie. On n'est pas obligé de choisir pour toujours : on peut mélanger moitié blanc, moitié complet.\n\nC'est la même histoire pour le blé. Avec le grain entier, on fait de la farine complète et du pain brun. Sans l'enveloppe, on obtient une farine blanche.\n\nPetit défi : au marché ou au magasin, cherche avec un adulte trois produits qui portent le mot « complet ».",
+  "734": "Trois plats pleins de couleurs, à cuisiner avec un adulte.\n\n1. Le chili sans viande : des haricots rouges, des tomates, un oignon et du maïs, servis avec du riz.\n2. Le dahl doux : des lentilles corail qui fondent dans du lait de coco avec un peu de curcuma. En Inde, il existe d'innombrables recettes de lentilles.\n3. La salade du soleil : des pois chiches, du concombre, des tomates et du citron, avec de la semoule.\n\nL'enfant peut rincer les graines, verser, mélanger et décorer. L'adulte s'occupe du couteau et du feu.\n\nPourquoi mélanger des graines et des céréales ? Leurs protéines se complètent, comme deux pièces d'un puzzle. Beaucoup de peuples l'ont découvert il y a longtemps : maïs et haricots au Mexique, semoule et pois chiches au Maghreb, riz et lentilles en Inde.",
+  "735": "Voici le voyage du yaourt.\n\n1. On chauffe le lait pour détruire les microbes gênants.\n2. On le laisse tiédir : trop chaud, il abîmerait nos petits ouvriers.\n3. On ajoute de bonnes bactéries, appelées ferments. On peut utiliser un yaourt nature : il en contient déjà !\n4. On verse dans des pots et on les garde bien au tiède pendant plusieurs heures.\n5. Les bactéries mangent le sucre du lait et fabriquent un acide. Le lait s'épaissit.\n6. On met les pots au réfrigérateur : le travail s'arrête presque.\n\nTu peux en préparer avec un adulte, car il faut chauffer du lait et garder tout très propre.\n\nEt si l'on ne boit pas de lait de vache ? Il existe des boissons au soja enrichies en calcium. Une famille peut demander conseil à un médecin pour bien choisir.",
+  "736": "La vinaigrette qui danse !\n\nIl te faut : une cuillère à soupe de vinaigre ou de citron, une petite cuillère de moutarde et trois cuillères à soupe d'huile.\n\n1. Mets le vinaigre et la moutarde dans un petit pot.\n2. Ajoute l'huile.\n3. Ferme bien le couvercle.\n4. Secoue en dansant pendant vingt secondes !\n\nRegarde : l'huile et le vinaigre, qui ne s'aiment pas, sont mélangés. Les petites gouttes d'huile restent séparées grâce à la moutarde, qui les empêche de se regrouper. Cela s'appelle une émulsion. La mayonnaise en est une aussi.\n\nGoûte avant d'ajouter du sel, ou mets plutôt des herbes. Attention : la moutarde fait partie des aliments qui peuvent donner une allergie. On peut alors s'en passer et secouer juste avant de servir.",
+  "737": "Trois eaux de fête !\n\n1. L'eau du jardin : des feuilles de menthe et des rondelles de concombre.\n2. L'eau rose : quelques framboises légèrement écrasées et une rondelle de citron.\n3. L'eau du soleil : des quartiers d'orange et un petit morceau de gingembre.\n\nLave bien les fruits. Un adulte coupe les rondelles. Mets tout dans une carafe d'eau fraîche et laisse une à deux heures au réfrigérateur. Bois l'eau dans la journée.\n\nPour décorer, congèle une framboise dans chaque glaçon. Pour les plus petits, sers sans glaçon et sans morceaux.\n\nTu peux organiser un concours : chacun goûte les trois eaux et devine ce qu'elles contiennent. Demande d'abord si un invité a une allergie. Et garde toujours une carafe d'eau toute simple : c'est la reine de la table !",
+  "738": "Imagine que ton corps est une petite ville.\n\nLa nuit, quelques lampes restent allumées : le cœur, les poumons, le cerveau. Le jour, tout s'anime : les jambes courent, les mains dessinent, la tête réfléchit. Pour faire tourner la ville, il faut de l'énergie. Elle arrive avec les aliments.\n\nLa calorie sert à mesurer cette énergie, comme la minute mesure le temps. Personne ne dit qu'une minute est gentille ou méchante !\n\nTa ville a aussi un standard téléphonique. Quand les réserves baissent, il appelle : « J'ai faim ! » Quand tout va bien, il dit : « Merci, c'est assez. » Le message met un petit moment à arriver, alors mange tranquillement.\n\nMais une ville a aussi besoin d'eau, de briques et d'ouvriers. L'énergie ne suffit pas : il faut des aliments variés.",
+  "739": "Prends des anneaux de papier. Un seul anneau, c'est un petit sucre : le glucose. Deux anneaux accrochés, c'est encore un sucre, comme celui du sucrier. Maintenant, accroche des centaines d'anneaux : voilà de l'amidon !\n\nQuand tu manges un bonbon, les anneaux sont déjà presque seuls. Ils arrivent vite dans le sang.\n\nQuand tu manges des lentilles ou du pain complet, ton corps doit couper la longue chaîne. Les fibres ralentissent encore le travail. L'énergie arrive donc plus doucement.\n\nEt le fruit ? Il contient des petits sucres, mais aussi de l'eau et des fibres. Il faut le croquer et le mâcher.\n\nEssaie : fabrique une chaîne de vingt anneaux et chronomètre le temps qu'il faut pour les séparer un par un. Tu viens de jouer au système digestif !",
+  "740": "Le voyage commence dans une assiette, avec un œuf dur.\n\nTes dents le coupent en morceaux. Dans l'estomac, tout devient une bouillie, et les colliers de protéines commencent à s'ouvrir. Dans l'intestin, de minuscules ciseaux détachent les perles : les acides aminés.\n\nLes perles passent dans le sang et partent en voyage. Un muscle de ta jambe a travaillé pendant la récréation. Il en attrape quelques-unes et fabrique un nouveau collier, juste comme il faut.\n\nD'autres perles servent à faire pousser un cheveu, à refermer une petite blessure ou à fabriquer des défenseurs contre les microbes.\n\nLe corps ne garde pas de grande réserve de perles. Voilà pourquoi on en mange régulièrement. Et pour devenir plus fort, il faut aussi bouger, dormir et laisser du temps au temps !",
+  "741": "Les lipides ont plusieurs métiers. En voici quatre !\n\nMaçon : chaque cellule de ton corps est entourée d'une fine enveloppe de lipides, un peu comme une bulle de savon.\n\nÉlectricien : autour de beaucoup de nerfs, une gaine riche en lipides aide les messages à filer plus vite.\n\nLivreur : certaines vitamines voyagent avec les lipides. Un peu d'huile sur des carottes râpées aide ton corps à profiter de leur trésor orange.\n\nGardien : ils tiennent chaud et protègent les organes contre les chocs. Le phoque, dans l'eau glacée, en sait quelque chose !\n\nOn n'a donc pas besoin de les fuir. On choisit souvent l'huile de colza, les noix ou la sardine, et on garde les chips et les viennoiseries pour certains jours. Un peu de tout, avec plaisir, cela suffit.",
+  "742": "Voici l'équipe des Minuscules !\n\nVita C, la gardienne : elle aide le corps à se défendre. Elle habite dans le kiwi, le poivron et le chou. Elle n'aime pas les longues cuissons.\n\nCapitaine Calcium, le bâtisseur : il rend les os et les dents solides. On le trouve dans les laitages, les amandes et certaines eaux.\n\nSoleil D, son amie : elle aide le calcium à se fixer. La peau la fabrique au soleil. En hiver, il en manque souvent, et un médecin peut en donner.\n\nSuper Fer, le transporteur : dans le sang, il aide à porter l'oxygène. Il vit dans la viande, les lentilles et les pois chiches. Avec Vita C, il passe mieux : ajoute du citron sur tes lentilles !\n\nIode, le chef d'orchestre : il aide à fabriquer des messages qui font grandir. Il aime la mer : cherche-le dans le poisson.",
+  "743": "Bienvenue à Microbiville !\n\nHuit heures : la ville se réveille. Un train de pain complet arrive. « Des fibres ! » crient les habitants. Ils sont des milliards, et chacun a son métier.\n\nMidi : voici les lentilles et une pomme avec sa peau. Quel festin ! Les bactéries croquent les fibres et fabriquent des substances qui nourrissent les murs de l'intestin.\n\nParfois, elles fabriquent aussi un peu de gaz. Hum ! C'est normal, et cela arrive à tout le monde.\n\nQuatre heures : un verre d'eau arrive. Les fibres gonflent et poussent doucement ce qui ne sert plus vers la sortie.\n\nLe soir : une soupe de légumes. Il y a de nouveaux habitants à nourrir, car chacun préfère une plante différente. Plus on varie les plantes, plus la ville est vivante.\n\nBonne nuit, Microbiville !",
+  "744": "Une habitude, c'est comme un chemin dans l'herbe : plus on y marche, plus il est visible. Pour en changer, on dessine un autre chemin à côté.\n\n1. Observe. Quand l'envie arrive-t-elle ? Devant un écran ? Après l'école ?\n2. Attends dix minutes. Bois de l'eau, sors, dessine. Parfois, l'envie s'en va.\n3. Remplace un peu. Un fruit et du pain à la place de certains biscuits.\n4. Change petit à petit. Mélange un yaourt sucré avec un yaourt nature.\n5. Savoure. Un dessert choisi, mangé assis et sans écran, est bien meilleur.\n\nTu as repris trois bonbons ? Ce n'est pas un échec. Demain est un autre jour.\n\nSi la nourriture te rend triste, te fait honte, ou si tu manges en cachette, parle à un adulte de confiance. Un médecin sait écouter sans juger.",
+  "745": "Voici un biscuit inventé.\n\nIngrédients : farine de blé, sucre, beurre (lait), chocolat, œufs, sel, poudre à lever E500.\n\nQue nous dit cette liste ?\n\n1. La farine est en premier : c'est l'ingrédient le plus présent.\n2. Le sucre est deuxième : il y en a beaucoup.\n3. Le blé, le lait et les œufs sont des allergènes : ils doivent bien se voir.\n4. E500 est un additif. C'est du bicarbonate, qui aide la pâte à gonfler.\n\nCherche ensuite le tableau des valeurs. Il est donné pour 100 grammes : très pratique pour comparer deux biscuits. Regarde les lignes « dont sucres » et « sel ».\n\nEt la photo géante sur le devant ? Elle sert à donner envie. Parfois, il y a une belle fraise dessinée et presque pas de fraise dedans. Le détective vérifie toujours la liste !",
+  "746": "Avant la fête, un adulte de la maison téléphone aux parents de ton ami. Il demande : à quoi est-il allergique ? Peut-il y en avoir des traces ? Où est sa trousse d'urgence ? Comment s'en sert-on ?\n\nPour le goûter, on choisit ensemble des aliments sûrs : des fruits frais lavés, ou un gâteau dont la recette a été vérifiée. On lit chaque étiquette, même celle des bonbons. On utilise des ustensiles bien propres, et on garde les emballages.\n\nPendant la fête, on se lave les mains, on n'échange pas les assiettes et on ne force personne. Un adulte sait où est la trousse.\n\nSi ton ami a des boutons, gonfle ou respire mal, préviens tout de suite un adulte. Il utilise la trousse et appelle le 15 ou le 112.\n\nLe mieux ? Préparer le même gâteau pour tout le monde : personne n'est mis à part !",
+  "747": "Cinq idées pour un réfrigérateur presque vide !\n\n1. La soupe de tout : les légumes un peu mous, une pomme de terre, de l'eau. Un adulte cuit et mixe.\n2. L'omelette surprise : des œufs, un reste de légumes, un peu de fromage.\n3. Le riz voyageur : du riz d'hier, bien gardé au froid et vite réchauffé, avec des petits pois et un œuf.\n4. Les croûtons dorés : du pain dur en cubes, un peu d'huile, quelques minutes au four avec un adulte.\n5. La compote de secours : les pommes ridées et les poires trop mûres.\n\nRègle d'or : un reste se met vite au froid et se mange dans les deux ou trois jours. S'il sent mauvais, s'il a changé de couleur ou si tu as un doute, on ne le goûte pas.\n\nAvant les courses, dessine ce qui reste à la maison. Ta liste sera plus courte !",
+  "748": "Faisons un tour de cantine !\n\nEn Finlande : un plat chaud, une salade, du pain et un verre de lait. Les élèves se servent eux-mêmes et rapportent leur assiette.\n\nAu Japon : du riz, une soupe miso, un poisson, des légumes et du lait. Les élèves distribuent les plats, disent « itadakimasu » avant de commencer, puis aident à ranger.\n\nEn Inde : du riz ou des galettes, un plat de lentilles et des légumes. Le menu change selon les régions.\n\nAu Brésil : souvent du riz et des haricots, avec de la salade et un fruit.\n\nAs-tu remarqué ? Le riz et les graines, lentilles ou haricots, voyagent dans plusieurs pays. Ce sont des amis de longue date.\n\nAttention : dans chaque pays, les écoles ne font pas toutes pareil. Et toi, qu'est-ce qu'un élève étranger trouverait étonnant dans ta cantine ?",
+  "749": "Dans ton cerveau, une petite molécule, l'adénosine, s'accumule pendant la journée. Elle dit : « Il est temps de se reposer. » La caféine lui ressemble un peu. Elle prend sa place, et le message n'arrive plus. Tu te sens réveillé, mais la fatigue attend derrière la porte !\n\nQuelques heures plus tard, le message revient. Et si tu as mal dormi, tu es encore plus fatigué le lendemain. C'est un cercle.\n\nQue faire quand on est fatigué ?\n1. Boire un grand verre d'eau.\n2. Sortir marcher dix minutes à la lumière.\n3. Manger un fruit et du pain si l'on a faim.\n4. Se coucher plus tôt, sans écran dans la chambre.\n\nPour refuser : « Non merci, ça m'empêche de dormir. » Pas besoin d'en dire plus. Et si la fatigue dure plusieurs semaines, parles-en à un médecin.",
+  "750": "Voici notre vedette : le radis !\n\nSlogan : « Radis Boum, le légume qui répond quand on le croque ! »\nImage : un radis avec des lunettes de soleil, sur une planche à roulettes.\nMusique : trois notes et un grand « croc ! ».\nPromesse honnête : « Il pousse en un mois environ. Il pique un peu. »\n\nCherchons les astuces. Le slogan est court et drôle : on le retient. Le personnage rend le radis sympathique. Le bruit donne envie de croquer. La planche à roulettes fait penser à l'aventure, mais manger un radis n'apprend pas à en faire !\n\nUne publicité honnête ne ment pas et n'oublie pas l'essentiel. Une publicité trompeuse promettrait : « Radis Boum te rend invincible ! »\n\nÀ toi : choisis un légume, trouve trois astuces, puis demande à un ami de les découvrir. Tu verras, après, on ne regarde plus les affiches de la même façon."
+ }
+}

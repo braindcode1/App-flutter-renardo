@@ -1,0 +1,278 @@
+{
+ "num": 733,
+ "titre": "La famille des féculents",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-733.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 733",
+   "texte": "Bonjour ! Pâtes, riz, pain, patates : voici les champions de la longue course ! C'est parti !",
+   "image": "assets/images/cuisine/cours-733.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 3.2800000000000002,
+     "texte": "La famille des féculents"
+    },
+    {
+     "type": "badge",
+     "au": 3.58,
+     "texte": "Les champions",
+     "x": 0.342,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une énergie qui dure",
+   "texte": "Les féculents donnent une énergie qui dure.",
+   "image": "cuisine-733-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On change souvent",
+   "texte": "Pain, riz, pâtes ou pommes de terre : change souvent !",
+   "image": "assets/images/cuisine/cours-733.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Pain",
+       0.12
+      ],
+      [
+       "Riz",
+       0.78
+      ],
+      [
+       "Pâtes",
+       1.26
+      ],
+      [
+       "Patates",
+       1.68
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Mâche longtemps du pain : il devient un peu sucré, car ta salive coupe l'amidon.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🍞",
+     "texte": "Le pain devient sucré"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Les féculents contiennent de l'amidon, une réserve d'énergie fabriquée par les plantes. Quand le grain garde son enveloppe, il est complet, et il contient plus de fibres.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.43,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌾",
+     "texte": "L'amidon",
+     "fin": 4.43
+    },
+    {
+     "type": "fait",
+     "au": 4.63,
+     "emoji": "🍚",
+     "texte": "Le grain complet"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La pomme de terre pousse sur un arbre.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le pain complet contient plus de fibres que le pain blanc.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Les féculents donnent une énergie qui dure. Pain, riz, pâtes ou pommes de terre : change souvent !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.55,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-733-2",
+       "texte": "Une énergie qui dure",
+       "detail": "Les champions",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-733.webp",
+       "texte": "On change souvent",
+       "detail": "Pain, Riz, Pâtes, Patates",
+       "au": 2.52
+      },
+      {
+       "emoji": "🍞",
+       "texte": "Le savais-tu ?",
+       "detail": "Le pain devient sucré",
+       "au": 3.75
+      },
+      {
+       "emoji": "🌾",
+       "texte": "Et aussi",
+       "detail": "L'amidon",
+       "au": 4.97
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-733.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

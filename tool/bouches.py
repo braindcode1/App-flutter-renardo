@@ -1,4 +1,5 @@
-"""Pistes labiales de Renardeau : python3 tool/bouches.py  → assets/voix/bouches.json
+"""Pistes labiales de Renardeau : python3 tool/bouches.py [--neuves]  → assets/voix/bouches.json
+--neuves : seulement les voix sans piste (le modèle s'apprend sur elles et sur une voix sur huit), en moins d'une minute.
 
 Pour chaque enregistrement ElevenLabs (assets/voix/*.mp3), la bouche à lui donner 20 fois par seconde :
   1. le texte de la phrase donne la suite des formes de bouche (jeux-src/outils/visemes.mjs, règles de TalkingHead) ;
@@ -10,6 +11,7 @@ Demande numpy, ffmpeg et node (`npm ci` dans jeux-src).
 """
 import json
 import subprocess
+import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -118,11 +120,18 @@ def piste(chemin, volume):
 
 def main():
     mots = json.loads(subprocess.run(['node', RACINE / 'jeux-src/outils/visemes.mjs'], capture_output=True, check=True).stdout)
-    pistes = {}
+    f = VOIX / 'bouches.json'
+    neuves = '--neuves' in sys.argv
+    pistes = {c: x for c, x in json.loads(f.read_text()).items() if c in mots} if neuves else {}
+    deja = set(pistes)
     with ProcessPoolExecutor() as p:
         # une voix par langue : chacune son modèle sonore
         for anglais in (False, True):
             clips = sorted(c for c in mots if c.startswith('en-') == anglais)
+            if neuves:
+                clips = [c for i, c in enumerate(clips) if i % 8 == 0 or c not in deja] if any(c not in deja for c in clips) else []
+            if not clips:
+                continue
             sons, volumes = zip(*p.map(ecouter, clips, chunksize=8))
             suites, modele = [mots[c] for c in clips], None
             for _ in range(7):
@@ -130,8 +139,7 @@ def main():
                 modele = apprendre(sons, chemins)
             y, v = np.concatenate(chemins), np.concatenate(volumes)
             print('en' if anglais else 'fr', len(clips), 'clips ; part du temps et volume moyen :', {n: (round(float((y == i).mean()), 3), round(float(v[y == i].mean()), 2)) for i, n in enumerate(NOMS) if (y == i).any()})
-            pistes |= {c: piste(k, w) for c, k, w in zip(clips, chemins, volumes)}
-    f = VOIX / 'bouches.json'
+            pistes |= {c: piste(k, w) for c, k, w in zip(clips, chemins, volumes) if c not in deja}
     f.write_text(json.dumps(dict(sorted(pistes.items())), separators=(',', ':')) + '\n')
     n = np.array([SIGNES.index(c) for p in pistes.values() for c in p])
     print(f'{len(pistes)} pistes, {len(n) / 20 / 60:.0f} min, {f.stat().st_size // 1024} Ko')

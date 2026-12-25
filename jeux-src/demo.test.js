@@ -1,6 +1,6 @@
 // La présentation animée (demo.js) : SCENARIO=demo.test.js ADRESSE='/?cadre=boite' LARGEUR=372 HAUTEUR=480 node tester.js scene
 module.exports = async (page) => {
-  for (const n of (process.env.DEMOS || 'bonjour,profs,jeux,mondes,cartes,carnets,parents').split(',')) {
+  for (const n of (process.env.DEMOS || 'bonjour,profs,jeux,mondes,cartes,cantine,carnets,parents').split(',')) {
     await page.evaluate((d) => window.renardeau.demo(d), n);
     await page.waitForTimeout(Number(process.env.ATTENTE || 7000));
     const cassees = await page.evaluate(async () => {

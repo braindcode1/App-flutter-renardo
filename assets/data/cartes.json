@@ -8836,6 +8836,300 @@
    "nom": "Avatomate"
   }
  },
+ "727": {
+  "animal": "Coq",
+  "nom": "Tartinel",
+  "pouvoir": "Réveil gourmand",
+  "effet": "V",
+  "fiche": "coq",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Aubinelle"
+  }
+ },
+ "728": {
+  "animal": "Castor",
+  "nom": "Plateaubois",
+  "pouvoir": "Goûteur courageux",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Cantinella"
+  }
+ },
+ "729": {
+  "animal": "Hamster",
+  "nom": "Quatreheures",
+  "pouvoir": "Joues pleines",
+  "effet": "R",
+  "fiche": "hamster",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Goûtinelle"
+  }
+ },
+ "730": {
+  "animal": "Chouette",
+  "nom": "Veloutine",
+  "pouvoir": "Soupe du soir",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Bonsoirette"
+  }
+ },
+ "731": {
+  "animal": "Girafon",
+  "nom": "Équilibro",
+  "pouvoir": "Journée arc-en-ciel",
+  "effet": "C",
+  "fiche": "girafon",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Arcencielle"
+  }
+ },
+ "732": {
+  "animal": "Chenille",
+  "nom": "Croquefeuille",
+  "pouvoir": "Mille couleurs",
+  "effet": "P",
+  "fiche": "chenille",
+  "vege": {
+   "fiche": "*brocoli",
+   "animal": "Brocoli",
+   "nom": "Bouquetine"
+  }
+ },
+ "733": {
+  "animal": "Zèbre",
+  "nom": "Longtrot",
+  "pouvoir": "Énergie qui dure",
+  "effet": "V",
+  "fiche": "zebre",
+  "pays": "la",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Amidonna"
+  }
+ },
+ "734": {
+  "animal": "Loutre",
+  "nom": "Alternou",
+  "pouvoir": "Menu malin",
+  "effet": "C",
+  "fiche": "loutre",
+  "pays": "ne",
+  "vege": {
+   "fiche": "*lentille",
+   "animal": "Lentille",
+   "nom": "Légumia"
+  }
+ },
+ "735": {
+  "animal": "Chèvre",
+  "nom": "Lactina",
+  "pouvoir": "Os solides",
+  "effet": "B",
+  "fiche": "chevre",
+  "pays": "kz",
+  "vege": {
+   "fiche": "*amande",
+   "animal": "Amande",
+   "nom": "Calcinette"
+  }
+ },
+ "736": {
+  "animal": "Mésange",
+  "nom": "Goutadou",
+  "pouvoir": "Goutte d'or",
+  "effet": "D",
+  "fiche": "mesange",
+  "pays": "bf",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Oléina"
+  }
+ },
+ "737": {
+  "animal": "Grenouille",
+  "nom": "Carafine",
+  "pouvoir": "Source fraîche",
+  "effet": "R",
+  "fiche": "grenouille",
+  "pays": "ls",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Fraîchette"
+  }
+ },
+ "738": {
+  "animal": "Écureuil gris",
+  "nom": "Watounet",
+  "pouvoir": "Batterie pleine",
+  "effet": "V",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Énergilla"
+  }
+ },
+ "739": {
+  "animal": "Abeille",
+  "nom": "Glucidor",
+  "pouvoir": "Sucre lent",
+  "effet": "P",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*betterave",
+   "animal": "Betterave",
+   "nom": "Sucrinette"
+  }
+ },
+ "740": {
+  "animal": "Fourmi",
+  "nom": "Briquette",
+  "pouvoir": "Bâtisseuse",
+  "effet": "B",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*pois",
+   "animal": "Pois chiche",
+   "nom": "Protéinette"
+  }
+ },
+ "741": {
+  "animal": "Ours",
+  "nom": "Doudouillet",
+  "pouvoir": "Manteau douillet",
+  "effet": "D",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Omégane"
+  }
+ },
+ "742": {
+  "animal": "Perroquet",
+  "nom": "Vitamino",
+  "pouvoir": "Trésor minuscule",
+  "effet": "C",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Vitamia"
+  }
+ },
+ "743": {
+  "animal": "Âne",
+  "nom": "Fibrillon",
+  "pouvoir": "Ventre content",
+  "effet": "R",
+  "fiche": "ane",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Fibrella"
+  }
+ },
+ "744": {
+  "animal": "Souris",
+  "nom": "Envinou",
+  "pouvoir": "Choix libre",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Doucette"
+  }
+ },
+ "745": {
+  "animal": "Taupe",
+  "nom": "Étiquetta",
+  "pouvoir": "Loupe secrète",
+  "effet": "D",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Lupette"
+  }
+ },
+ "746": {
+  "animal": "Éléphanteau",
+  "nom": "Protegeo",
+  "pouvoir": "Bouclier d'ami",
+  "effet": "D",
+  "fiche": "elephanteau",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Prudencia"
+  }
+ },
+ "747": {
+  "animal": "Mulot",
+  "nom": "Bocalin",
+  "pouvoir": "Réserve d'hiver",
+  "effet": "B",
+  "fiche": "mulot",
+  "pays": "rs",
+  "vege": {
+   "fiche": "*prune",
+   "animal": "Prune",
+   "nom": "Confiturine"
+  }
+ },
+ "748": {
+  "animal": "Cigogne",
+  "nom": "Cantinou",
+  "pouvoir": "Tour du monde",
+  "effet": "V",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Voyagelle"
+  }
+ },
+ "749": {
+  "animal": "Loir",
+  "nom": "Dodorine",
+  "pouvoir": "Sieste magique",
+  "effet": "S",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*menthe",
+   "animal": "Menthe",
+   "nom": "Dodolina"
+  }
+ },
+ "750": {
+  "animal": "Caméléon",
+  "nom": "Publicaméléon",
+  "pouvoir": "Œil malin",
+  "effet": "C",
+  "fiche": "cameleon",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Radistar"
+  }
+ },
  "fiches": {
   "chouette": [
    "Forêts et vieux arbres creux",

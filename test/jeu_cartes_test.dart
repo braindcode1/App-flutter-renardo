@@ -246,7 +246,7 @@ void main() {
     final devoirs = VideoSite.devoirs(File('assets/data/videos-devoirs.json').readAsStringSync());
     final c = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync(), devoirs: devoirs);
     expect(devoirs.keys.toSet().difference({for (final a in c.activites) a.num}), isEmpty);
-    expect(devoirs.length, inInclusiveRange(480, 500)); // les dernières arrivent en ligne
+    expect(devoirs.length, 500);
     for (final v in devoirs.values) {
       expect(v.adresse.scheme, 'https');
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));

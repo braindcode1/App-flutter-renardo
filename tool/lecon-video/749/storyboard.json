@@ -1,0 +1,274 @@
+{
+ "num": 749,
+ "titre": "Les boissons énergisantes",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-749.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 749",
+   "texte": "Bonjour ! Elle promet de la force et des exploits. Et si on lisait l'étiquette ? C'est parti !",
+   "image": "assets/images/cuisine/cours-749.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.9599999999999997,
+     "texte": "Les boissons énergisantes"
+    },
+    {
+     "type": "badge",
+     "au": 2.26,
+     "texte": "Lisons l'étiquette",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La fatigue cachée",
+   "texte": "La caféine cache la fatigue, elle ne l'enlève pas.",
+   "image": "cuisine-749-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La vraie énergie",
+   "texte": "Pour retrouver de l'énergie, rien ne vaut le sommeil, l'eau et un bon repas.",
+   "image": "assets/images/cuisine/cours-749.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Sommeil",
+       2.395
+      ],
+      [
+       "Eau",
+       3.175
+      ],
+      [
+       "Repas",
+       4.035
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La caféine se cache aussi dans le thé, le cola et le café.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "☕",
+     "texte": "Où est la caféine ?"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Elle peut faire battre le cœur trop vite et empêcher de dormir. En Europe, ces boissons sont déconseillées aux enfants. Pour le sport, l'eau suffit.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.21,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "💓",
+     "texte": "Le cœur s'emballe",
+     "fin": 3.21
+    },
+    {
+     "type": "fait",
+     "au": 3.41,
+     "emoji": "🏃",
+     "texte": "Pour le sport : l'eau"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Pour le sport, un enfant a besoin d'une boisson énergisante.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "La caféine peut empêcher de dormir.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! La caféine cache la fatigue, elle ne l'enlève pas. Pour retrouver de l'énergie, rien ne vaut le sommeil, l'eau et un bon repas.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.36,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-749-2",
+       "texte": "La fatigue cachée",
+       "detail": "Lisons l'étiquette",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-749.webp",
+       "texte": "La vraie énergie",
+       "detail": "Sommeil, Eau, Repas",
+       "au": 2.93
+      },
+      {
+       "emoji": "☕",
+       "texte": "Le savais-tu ?",
+       "detail": "Où est la caféine ?",
+       "au": 4.56
+      },
+      {
+       "emoji": "💓",
+       "texte": "Et aussi",
+       "detail": "Le cœur s'emballe",
+       "au": 6.19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-749.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}
