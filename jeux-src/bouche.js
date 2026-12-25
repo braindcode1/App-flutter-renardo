@@ -53,8 +53,8 @@ function visageEleve(racine) {
   return (poids) => {
     const p = (f) => poids[f] || 0;
     const rire = Math.min(p('sourire'), p('ouvert'));
-    const formes = { rire, ouverte: p('ouvert') - rire, ronde: p('rond'), large: p('etire'), clignement: Math.max(p('hautG'), p('hautD')) > 0.45 ? 1 : 0 }; // à demi fermée, la paupière passerait dans l'œil
-    for (const m of mailles) for (const [f, i] of Object.entries(m.morphTargetDictionary)) m.morphTargetInfluences[i] = formes[f] || 0;
+    const formes = { rire, ouverte: p('ouvert') - rire, ronde: p('rond'), large: p('etire'), sourire: .45 * p('sourire') * (1-rire), triste: p('triste')*.75, sourcils_haut:p('hausse'), sourcils_fronses:p('fronce'), clignement: Math.max(p('hautG'), p('hautD')) > 0.45 ? 1 : 0, clin_g: p('hautG') > .45 ? 1 : 0, clin_d: p('hautD') > .45 ? 1 : 0 }; // à demi fermée, la paupière passerait dans l'œil
+    for (const m of mailles) for (const [f, i] of Object.entries(m.morphTargetDictionary)) m.morphTargetInfluences[i] = f === 'clignement' && 'clin_g' in m.morphTargetDictionary ? 0 : formes[f] || 0;
   };
 }
 

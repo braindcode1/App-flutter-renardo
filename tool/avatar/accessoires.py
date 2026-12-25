@@ -274,7 +274,7 @@ open(D+'accessoires.bin','wb').write(struct.pack('<I',len(js))+js+o); print('acc
 # ---------- les cheveux : ce qui reste visible sous un chapeau d'abord
 for f in sorted(os.listdir(D)):
     I=f[:-4]
-    if I.startswith(('pull','commun','accessoires')): continue
+    if I.startswith(('pull','commun','accessoires','gestes','visages')): continue
     g,B,b=lire(I); d=len(b)-len(B); b=bytearray(b)
     if not g['asset'].get('extras',{}).get('ombre'):
         ombres.tete(g,B,b,d,acc,vue); g['asset']['extras']=dict(ombre=1)

@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 
 import '../data/eleves.dart';
+import '../data/finition_eleves.dart';
 import '../data/personnages.dart';
 
 /// Petit serveur local (127.0.0.1 uniquement) qui sert les jeux 3D et leurs
@@ -146,10 +147,11 @@ class ServeurJeux {
         if (p is Eleve) {
           final code = q.uri.queryParameters['tenue']; // un copain venu d'un autre téléphone garde ses vêtements
           final tenue = code == null ? Equipe.tenue(p) : Tenue.lire(code, p);
-          final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), tout: q.uri.queryParameters.containsKey('tout'));
+          final h = habiller(await lire('eleves/${p.id}'), p, tenue, accessoires: await lire('eleves/accessoires'), accessoiresPlus: await lire('eleves/accessoires-plus'), tout: q.uri.queryParameters.containsKey('tout'), croissance: Equipe.classeAvatar.value);
           r.add(h.debut);
-          r.add(await lire('eleves/pull-${tenue.pull}'));
-          r.add(await lire('eleves/commun'));
+          final pull=await lire('eleves/pull-${tenue.pull}');
+          r.add(pull);
+          r.add(poidsCommuns(h.debut,pull,await lire('eleves/commun')));
           r.add(h.fin);
         } else {
           r.add(await lire('profs/${p.id}'));

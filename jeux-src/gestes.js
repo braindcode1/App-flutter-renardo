@@ -9,6 +9,7 @@
 // suit la tête, `c` où part le coude. Sans description, le bras garde la pose de repos.
 import * as THREE from 'three';
 import { gestesAvatar } from './gestes-avatar.js';
+import { gestesStudio } from './gestes-studio.js';
 
 const V = (a) => new THREE.Vector3(...a);
 const { sin, cos, PI, max, min, abs } = Math;
@@ -193,6 +194,7 @@ export const GESTES = {
 };
 
 Object.assign(GESTES, gestesAvatar({ doux, monte, palier, onde, vers, HANCHE, OUVERTE, VENTRE, POING_HAUT, DOIGTS, JOIE, RIRE }));
+Object.assign(GESTES, gestesStudio({doux,monte,palier,onde,vers,HANCHE,OUVERTE,VENTRE,DOIGTS,JOIE}));
 
 /** Il montre un écran posé à côté de lui : le bras de ce côté tendu, paume ouverte, l'autre main sur la hanche. */
 function presenter(cote, autre, b, vite) {
