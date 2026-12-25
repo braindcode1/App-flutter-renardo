@@ -13,6 +13,8 @@ Modèles **fabriqués pour ce projet** en code avec Blender (`tool/blender/ateli
 | `restaurant`, `marche`, `plat-*` | `decors_g.py` : bâtiment fait ici ; objets de cuisine, étals et vélo venus du jeu de restaurant de FoodEatUp (modélisés en code Blender pour FoodEatUp, même propriétaire) ; plats : Kenney « Food Kit », CC0 (https://kenney.nl) |
 | `chateau-gateau`, `fete-jeux`, `potager`, `geant-*` (le pays Gourmand) | `decors_h.py`, quelques objets de FoodEatUp comme ci-dessus |
 
+Images : `assets/jeux/aventure/carte.webp` (les onze mondes) est calculée par `tool/blender/carte_mondes.py` avec les modèles de ce dossier ; `arbre.webp` garde son image, avec la marmite du pays Gourmand ajoutée.
+
 Faits avec **Meshy** (texte vers 3D, `meshy-t2.5`, compte du propriétaire du projet, décembre 2026, 15 crédits chacun), puis `preparer-meshy.mjs` : `chateau-princesse` et `repere-eau-2`. Droits : ceux de l'abonnement Meshy du compte.
 
 Higgsfield : aucun fichier.
