@@ -15,6 +15,7 @@ import 'bilan.dart';
 import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
+import 'fetes.dart';
 import 'onboarding.dart';
 import 'telechargements.dart';
 import '../widgets/porte_parentale.dart';
@@ -246,6 +247,15 @@ class Parents extends StatelessWidget {
                 subtitle: Text('${Equipe.de(Equipe.guide.value).nom} accompagne votre enfant'),
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () => EcranPersonnages.ouvrir(context, progres),
+              ),
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('jours-de-fete'),
+                leading: const _Pastille(Icons.celebration_rounded, Couleurs.noel),
+                title: const Text('Les jours de fête', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Noël, Pâques, la rentrée… l\'application se déguise'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranFetes(contenu: contenu, progres: progres))),
               ),
               const Divider(height: 1, indent: 72),
               SwitchListTile(

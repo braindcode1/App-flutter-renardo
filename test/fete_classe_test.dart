@@ -12,6 +12,9 @@ import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/devoirs.dart';
+import 'package:renardeau/data/familles.dart';
+import 'package:renardeau/data/perfection.dart';
+import 'package:renardeau/data/personnages.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/passage.dart';
 import 'package:renardeau/data/profils.dart';
@@ -118,6 +121,19 @@ void main() {
     }
   });
 
+  test('de l\'or partout : la carte cachée de la classe, avec l\'élève choisi, une seule fois', () async {
+    final p = await annee(NiveauScolaire.ce2, 3), a = AnneeFinie(Album(contenu, p), NiveauScolaire.ce2);
+    expect(a.parfaite, isTrue);
+    await Equipe.choisir(p, 'kenji');
+    await p.feterClasse(NiveauScolaire.ce2, NiveauScolaire.cm1, parfaite: a.parfaite);
+    await Equipe.choisir(p, 'lina');
+    await p.feterClasse(NiveauScolaire.ce2, NiveauScolaire.cm1, parfaite: true);
+    expect([for (final c in p.cartesCachees) (c.flamme, c.eleve.id)], [(FlammePerfect.ce2, 'kenji')], reason: 'la première gagnée reste');
+    expect(Duel(Album(contenu, p)).magiePrete, isTrue);
+    await Equipe.choisir(p, 'riko');
+    expect(AnneeFinie(Album(contenu, await annee(NiveauScolaire.ce2, 2)), NiveauScolaire.ce2).parfaite, isFalse);
+  });
+
   testWidgets('dix-huit fêtes, chaque acte tient sur un petit téléphone, un grand et une tablette couchée', (t) async {
     for (final n in NiveauScolaire.values) {
       for (final e in [1, 2, 3]) {
@@ -126,7 +142,7 @@ void main() {
           ecran(t, taille);
           for (final x in Acte.values) {
             final a = AnneeFinie(Album(contenu, p), n);
-            if ((x == Acte.monde && a.pays.isEmpty) || (x == Acte.ultra && a.ultras.isEmpty)) continue;
+            if ((x == Acte.monde && a.pays.isEmpty) || (x == Acte.ultra && a.ultras.isEmpty) || (x == Acte.perfect && !a.parfaite)) continue;
             await ouvrir(t, p, n, n.suivant, x);
             await t.pump(const Duration(milliseconds: 700));
             await t.pump(const Duration(milliseconds: 2600));
@@ -183,7 +199,7 @@ void main() {
   testWidgets('captures', (t) async {
     ecran(t);
     final p = await annee(NiveauScolaire.cp, 3);
-    for (final (x, ms) in const [(Acte.debut, 3000), (Acte.cartes, 700), (Acte.cartes, 6000), (Acte.monde, 3200), (Acte.diplomes, 4200), (Acte.riko, 2500), (Acte.profs, 9000), (Acte.chanson, 36000), (Acte.chanson, 102000), (Acte.coffre, 2000), (Acte.cadeaux, 4500), (Acte.bienvenue, 1200), (Acte.bienvenue, 4000), (Acte.livre, 2500)]) {
+    for (final (x, ms) in const [(Acte.debut, 3000), (Acte.cartes, 700), (Acte.cartes, 6000), (Acte.monde, 3200), (Acte.diplomes, 4200), (Acte.riko, 2500), (Acte.profs, 9000), (Acte.chanson, 36000), (Acte.chanson, 102000), (Acte.coffre, 2000), (Acte.cadeaux, 4500), (Acte.perfect, 4200), (Acte.perfect, 6300), (Acte.perfect, 11500), (Acte.bienvenue, 1200), (Acte.bienvenue, 4000), (Acte.livre, 2500)]) {
       await ouvrir(t, p, NiveauScolaire.cp, NiveauScolaire.ce1, x);
       await t.pump(const Duration(milliseconds: 100));
       await t.pump(Duration(milliseconds: ms));

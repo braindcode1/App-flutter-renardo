@@ -23,6 +23,7 @@ class ServeurJeux {
     if (chemin.contains('..')) return null;
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
+    if (RegExp(r'^/fetes/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets$chemin'; // les images des fêtes
     if (chemin == '/choeur') return 'assets/jeux/choeur.html'; // la chanson du passage de classe
     if (chemin == '/recre') return 'assets/jeux/recre.html'; // la cour de récré : l'avatar et les jeux
     // les jeux de cuisine de la cantine
@@ -112,7 +113,7 @@ class ServeurJeux {
       );
 
   /// Adresse de la chanson du passage de classe (jeux-src/scene-choeur.js) : une danse par classe, une lumière par métal.
-  Uri adresseChoeur({required List<String> copains, required int danse, required int metal, required String couleur}) => Uri.parse('http://127.0.0.1:${_serveur.port}/choeur?copains=${copains.join(',')}&danse=$danse&metal=$metal&couleur=$couleur');
+  Uri adresseChoeur({required List<String> copains, required int danse, required int metal, required String couleur, bool noel = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/choeur?copains=${copains.join(',')}&danse=$danse&metal=$metal&couleur=$couleur${noel ? '&noel' : ''}');
 
   /// Adresse d'un jeu de cuisine de la cantine.
   Uri adresseMiniJeu(String id) => Uri.parse('http://127.0.0.1:${_serveur.port}/cantine/jeux/play.html?g=$id');

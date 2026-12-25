@@ -6,5 +6,6 @@ export const effectif = {
   cartes: ['carte-37', 'vege-37', 'carte-12', 'vege-120', 'carte-200'],
   plats: ['monde-france-12', 'persil-frise-01', 'theme-gouters-enfants-55', 'monde-pologne-08', 'theme-gouters-enfants-61'],
   aliments: ['carotte', 'tomate-ronde', 'brocoli', 'fraise', 'pates', 'poivron-jaune'],
+  fetes: ['superkart-riko', 'fete-noel', 'fete-paques', 'fete-rentree', 'fete-annee'],
   livres: ['eleve-ce1', 'livre-couverture', 'jeux-ce1'],
 };

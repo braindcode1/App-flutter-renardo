@@ -106,6 +106,9 @@ abstract final class Calendrier {
 /// La fête du jour, selon la date et les réglages des parents.
 extension Fetes on Progres {
   /// « Aperçu » dans l'espace Parents : l'application se déguise tout de suite, jusqu'à ce qu'on l'arrête ou qu'on la ferme.
+  /// Coupé dans les tests : leurs écrans ne changent pas avec la date du jour.
+  static bool actives = true;
+
   static final apercu = ValueNotifier<Fete?>(null);
 
   bool feteAllumee(Fete f) => prefs.getBool('fete_${f.name}_v1') ?? true;
@@ -117,7 +120,7 @@ extension Fetes on Progres {
 
   Fete? get feteDuJour {
     final d = Progres.maintenant();
-    return apercu.value ?? Fete.values.where((f) => feteAllumee(f) && f.contient(d)).firstOrNull;
+    return apercu.value ?? (!Fetes.actives ? null : Fete.values.where((f) => feteAllumee(f) && f.contient(d)).firstOrNull);
   }
 
   /// La voix de la fête : une fois par jour et par enfant.

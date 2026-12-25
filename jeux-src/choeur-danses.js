@@ -4,6 +4,14 @@ const { sin, cos, abs, PI, floor, max } = Math;
 /** La phrase en cours à l'instant `t` ; -1 avant la première. */
 export function lignesDe(lignes, t) { let i = -1; while (i + 1 < lignes.length && lignes[i + 1][0] <= t) i++; return i; }
 
+/** L'heure `t` en battements : la chanson peut accélérer, la danse la suit. */
+export function battementDe(l, t) {
+  if (t <= l[0]) return (t - l[0]) / (l[1] - l[0]);
+  let a = 0, b = l.length - 1; if (t >= l[b]) return b + (t - l[b]) / (l[b] - l[b - 1]);
+  while (b - a > 1) { const m = (a + b) >> 1; if (l[m] <= t) a = m; else b = m; }
+  return a + (t - l[a]) / (l[b] - l[a]);
+}
+
 /** Le rang du prof qui chante la phrase `i` : un prof par phrase, dans l'ordre. */
 export function partDeChant(lignes, i) { return lignes.slice(0, i).filter((l) => l[1] === 'p').length % 4; }
 

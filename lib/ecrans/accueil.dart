@@ -7,7 +7,11 @@ import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
 import '../data/profils.dart';
+import '../data/fetes.dart';
+import '../data/noel.dart';
 import '../data/progres.dart';
+import '../widgets/decor_fete.dart';
+import 'fetes.dart';
 import '../data/revisions.dart';
 import '../data/scolarite.dart';
 import '../jeux/catalogue.dart';
@@ -47,7 +51,7 @@ class Accueil extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     return ListenableBuilder(
-      listenable: progres,
+      listenable: Listenable.merge([progres, Fetes.apercu]),
       builder: (context, _) {
         final niveau = progres.niveauScolaire, suivante = progres.prochaineLecon(contenu);
         final chap = contenu.chapitre(suivante.chap);
@@ -72,6 +76,7 @@ class Accueil extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
             // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je chante, je cuisine, je collectionne ———
+            if (progres.feteDuJour case final f?) ...[BanniereFete(key: ValueKey(f), progres: progres, fete: f, actions: f == Fete.noel ? actionsNoel(context, progres) : const []), espace] else if (progres.carteNoelAOuvrir) ...[actionsNoel(context, progres).first, espace],
             Entree(child: _Bonjour(contenu: contenu, progres: progres, versClasse: () => allerA(3))),
             CartePassage(contenu: contenu, progres: progres, versClasse: () => allerA(3)),
             _Etape(
@@ -238,7 +243,7 @@ class _Bonjour extends StatelessWidget {
   Widget build(BuildContext context) => Container(
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(30),
-          gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
+          gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: progres.feteDuJour == null ? const [Color(0xFF3E9A72), Couleurs.sapin] : [Color.lerp(progres.feteDuJour!.couleur, Colors.white, .12)!, progres.feteDuJour!.couleur]),
         ),
         padding: const EdgeInsets.fromLTRB(14, 10, 12, 12),
         child: Column(children: [

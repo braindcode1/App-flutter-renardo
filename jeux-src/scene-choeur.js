@@ -1,21 +1,24 @@
-// La chanson du passage de classe : Riko, quatre profs et trois copains chantent et dansent sur la scène de l'école.
+// Les chansons des fêtes : Riko, quatre profs et trois copains chantent et dansent sur la scène de l'école, au passage de
+// classe, et à Noël (Riko en Père Noël, les profs en lutins, sous la neige).
 // Page assets/jeux/choeur.html, ouverte par lib/widgets/choeur.dart.
 //
-// Adresse : ?copains=<id,id,id>&danse=<0 à 5>&metal=<0 à 2>&couleur=<hex sans dièse>
+// Adresse : ?copains=<id,id,id>&danse=<0 à 5>&metal=<0 à 2>&couleur=<hex sans dièse>[&noel]
 // Commandes (Flutter → page) : window.choeur.chanter(debut, chanson), .taire(), .coffre(etat).
-//   debut : l'instant (Date.now()) où la chanson a commencé ; chanson : { tempo, phase, fin, lignes: [[s, qui, texte]…], bouche }.
+//   debut : l'instant (Date.now()) où la chanson a commencé ; chanson : { battements, fin, lignes: [[s, qui, texte]…], bouche }.
 // Messages (page → Flutter) : pret, erreur.
 // Chaque classe a sa danse (danse), chaque métal sa lumière et ses confettis (metal) : 18 spectacles.
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { boucleImages, charger, creerRendu, envoyer, normaliser, ombreDouce, piloteRenardeau, qualiteAuto, REPOS } from './commun.js';
-import { lignesDe, partDeChant, pas, placeDeRonde } from './choeur-danses.js';
+import { battementDe, lignesDe, partDeChant, pas, placeDeRonde } from './choeur-danses.js';
+import { costumer } from './choeur-costumes.js';
 
 const Q = new URLSearchParams(location.search), { min, max, sin, cos, PI, floor, random } = Math;
 const danse = min(5, max(0, Number(Q.get('danse')) || 0)), metal = min(2, max(0, Number(Q.get('metal')) || 0));
 const couleur = new THREE.Color(`#${/^[0-9a-f]{6}$/i.test(Q.get('couleur') || '') ? Q.get('couleur') : 'e8731a'}`);
-const METAUX = ['#e09a55', '#dfe7f0', '#ffcf4a'];
+const noel = Q.has('noel');
+const METAUX = noel ? ['#ffffff', '#ffffff', '#ffffff'] : ['#e09a55', '#dfe7f0', '#ffcf4a'];
 const profs = ['ours', 'loup', 'petitpois', 'orange'], copains = (Q.get('copains') || 'lina,noe,awa').split(',').filter((x) => /^[a-z]+$/.test(x)).slice(0, 3);
 
 const MARCHE = 0.52;
@@ -34,9 +37,18 @@ const oeil = new THREE.Vector3(0, 1.6, 8), vise = new THREE.Vector3(0, 1, 0), vi
 const mat = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.7, ...o });
 const poser = (geo, m, x, y, z, parent = scene) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; parent.add(o); return o; };
 
+function sapin(x, z, h) {
+  const g = new THREE.Group(), vert = mat('#1f7a45', { roughness: 0.9 }), neige = mat('#ffffff', { roughness: 0.95 }); g.position.set(x, 0, z); g.scale.setScalar(h); scene.add(g);
+  poser(new THREE.CylinderGeometry(0.08, 0.1, 0.24, 10), mat('#6b4423'), 0, 0.12, 0, g);
+  for (const [y, r, k] of [[0.42, 0.46, 0.5], [0.72, 0.36, 0.44], [0.98, 0.24, 0.36]]) { poser(new THREE.ConeGeometry(r, k, 24), vert, 0, y, 0, g); poser(new THREE.ConeGeometry(r * 0.62, k * 0.55, 24), neige, 0, y + k * 0.235, 0, g); }
+  const boules = ['#d3202c', '#ffcf4a', '#ffffff']; for (let i = 0; i < 14; i++) { const a = i * 2.4, y = 0.28 + (i / 14) * 0.62, r = 0.45 - (i / 14) * 0.27; poser(new THREE.SphereGeometry(0.036, 12, 10), mat(boules[i % 3], { metalness: 0.4, roughness: 0.25 }), cos(a) * r, y, sin(a) * r, g); }
+  const e = poser(new THREE.OctahedronGeometry(0.09), mat('#ffcf4a', { emissive: '#ffb400', emissiveIntensity: 0.6 }), 0, 1.22, 0, g); e.scale.z = 0.5;
+}
+function paquet(x, z, l, c, ruban) { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = x * 1.7; scene.add(g); poser(new THREE.BoxGeometry(l, l, l), mat(c, { roughness: 0.6 }), 0, l / 2, 0, g); const m = mat(ruban, { roughness: 0.4 }); poser(new THREE.BoxGeometry(l * 1.02, l * 1.02, l * 0.18), m, 0, l / 2, 0, g); poser(new THREE.BoxGeometry(l * 0.18, l * 1.02, l * 1.02), m, 0, l / 2, 0, g); for (const s of [-1, 1]) { const n = poser(new THREE.TorusGeometry(l * 0.16, l * 0.05, 8, 16), m, s * l * 0.15, l * 1.1, 0, g); n.rotation.z = s * 0.6; } }
+
 function decor() {
   // la scène : deux marches rondes au liseré du métal
-  const bois = mat('#7a4527', { roughness: 0.55 }), tapis = mat(couleur.clone().multiplyScalar(0.62), { roughness: 0.95 }), lisere = mat(METAUX[metal], { metalness: 0.75, roughness: 0.28, emissive: METAUX[metal], emissiveIntensity: 0.12 });
+  const bois = mat(noel ? '#ffffff' : '#7a4527', { roughness: 0.55 }), tapis = mat(couleur.clone().multiplyScalar(0.62), { roughness: 0.95 }), lisere = mat(METAUX[metal], { metalness: 0.75, roughness: 0.28, emissive: METAUX[metal], emissiveIntensity: 0.12 });
   poser(new THREE.CylinderGeometry(3.7, 3.85, 0.3, 64), bois, 0, -0.15, 0);
   poser(new THREE.CylinderGeometry(3.45, 3.45, 0.02, 64), tapis, 0, 0.008, 0);
   const bord = poser(new THREE.TorusGeometry(3.72, 0.06, 12, 96), lisere, 0, 0, 0); bord.rotation.x = PI / 2;
@@ -44,6 +56,7 @@ function decor() {
   // une étoile au sol
   const e = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.42 : 0.95, a = i * PI / 5 + PI / 2; e[i ? 'lineTo' : 'moveTo'](cos(a) * r, sin(a) * r); }
   const etoile = poser(new THREE.ShapeGeometry(e), new THREE.MeshStandardMaterial({ color: METAUX[metal], metalness: 0.4, roughness: 0.4 }), 0, 0.022, 0.75); etoile.rotation.x = -PI / 2; etoile.castShadow = false;
+  if (noel) { sapin(-1.25, -2.6, 3.3); sapin(1.25, -2.6, 3.3); sapin(-2.75, -1.6, 2.3); sapin(2.75, -1.6, 2.3); sapin(-3.1, 0.2, 1.1); sapin(3.1, 0.2, 1.1); paquet(-1.75, 1.35, 0.4, '#d3202c', '#ffffff'); paquet(-1.3, 1.85, 0.28, '#ffffff', '#d3202c'); paquet(1.75, 1.4, 0.38, '#ffffff', '#d3202c'); paquet(1.3, 1.9, 0.27, '#1f7a45', '#ffcf4a'); }
   // les projecteurs : un cône de lumière par métal gagné, et deux de plus
   for (let i = 0; i < 2 + metal * 2; i++) {
     const c = new THREE.Mesh(new THREE.ConeGeometry(1, 7, 32, 1, true).translate(0, -3.5, 0), new THREE.MeshBasicMaterial({ color: i % 2 ? METAUX[metal] : couleur, transparent: true, opacity: 0.13, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
@@ -53,7 +66,7 @@ function decor() {
 
 /** Le coffre-cadeau, au-dessus de la troupe ; il descend, tremble, puis s'ouvre. */
 function faireCoffre() {
-  coffre = new THREE.Group(); const bleu = mat('#2748c9', { roughness: 0.45 }), or = mat('#f3b52f', { metalness: 0.8, roughness: 0.25, emissive: '#8a5a00', emissiveIntensity: 0.25 });
+  coffre = new THREE.Group(); const bleu = mat(noel ? '#c3202c' : '#2748c9', { roughness: 0.45 }), or = mat('#f3b52f', { metalness: 0.8, roughness: 0.25, emissive: '#8a5a00', emissiveIntensity: 0.25 });
   poser(new THREE.BoxGeometry(1.1, 0.55, 0.72), bleu, 0, 0.275, 0, coffre); for (const x of [-0.5, 0.5]) poser(new THREE.BoxGeometry(0.12, 0.57, 0.76), or, x, 0.275, 0, coffre); poser(new THREE.BoxGeometry(1.14, 0.08, 0.76), or, 0, 0.53, 0, coffre);
   const c = (coffre.userData.couvercle = new THREE.Group()); c.position.set(0, 0.56, -0.36); coffre.add(c);
   const rond = poser(new THREE.CylinderGeometry(0.36, 0.36, 1.1, 28, 1, false, 0, PI), bleu, 0, 0, 0.36, c); rond.rotation.z = PI / 2; for (const x of [-0.5, 0.5]) { const b = poser(new THREE.CylinderGeometry(0.385, 0.385, 0.12, 28, 1, false, 0, PI), or, x, 0, 0.36, c); b.rotation.z = PI / 2; }
@@ -64,13 +77,13 @@ function faireCoffre() {
 
 /** Les confettis : plus il y a d'étoiles, plus il y en a. */
 function faireConfettis() {
-  const n = [90, 170, 280][metal], m = new THREE.InstancedMesh(new THREE.PlaneGeometry(0.07, 0.11), new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }), n), teintes = [METAUX[metal], couleur, '#ffffff', '#ff7a59', '#57b04f', '#4aa3ff'];
+  const n = noel ? 260 : [90, 170, 280][metal], m = new THREE.InstancedMesh(noel ? new THREE.CircleGeometry(0.035, 8) : new THREE.PlaneGeometry(0.07, 0.11), new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }), n), teintes = noel ? ['#ffffff'] : [METAUX[metal], couleur, '#ffffff', '#ff7a59', '#57b04f', '#4aa3ff'];
   confettis = { m, grains: Array.from({ length: n }, (_, i) => { m.setColorAt(i, new THREE.Color(teintes[i % teintes.length])); return { x: (random() - 0.5) * 8, y: random() * 6, z: (random() - 0.5) * 4 - 0.3, v: 0.5 + random() * 0.8, a: random() * 6, w: 1 + random() * 3 }; }) };
   m.frustumCulled = false; m.visible = false; scene.add(m);
 }
 
 async function amener(p) {
-  const gltf = await charger(`/3d/renardeau.glb?perso=${p.id}`), corps = normaliser(gltf.scene, p.h);
+  const gltf = await charger(`/3d/renardeau.glb?perso=${p.id}`), corps = normaliser(gltf.scene, p.h); if (noel) costumer(gltf.scene, p);
   p.groupe = new THREE.Group(); p.groupe.add(corps, ombreDouce(1.05, 0.85)); p.groupe.position.set(p.x, (p.y || 0) + 0.02, p.z); scene.add(p.groupe);
   const bouche = await poserBouche(gltf.scene).catch(() => null); p.pilote = piloteRenardeau(gltf, { vivant: true });
   if (bouche) p.pilote.levres = animerBouche(bouche);
@@ -88,9 +101,10 @@ function nouvelleLigne(i, t) {
     const chante = l[1] === 't' || (l[1] === 'p' ? p.role === 'p' && p.rang === prof : p.role === l[1]);
     p.chante = chante;
     if (chante) p.pilote.dire(duree, { piste: chanson.bouche, debut }); else p.pilote.dire(0, {});
-    if (/lève les bras/.test(texte)) geste(p, 'LeverLesBras');
+    if (l[1] === 'x') geste(p, ['Bubble_Dance', 'Tourner', 'Hourra', 'Applaudir'][(k + i) % 4]);
+    else if (/lève les bras|Ouvre-la|joyeux Noël/.test(texte)) geste(p, 'LeverLesBras');
     else if (/[Bb]ravo/.test(texte)) geste(p, 'Applaudir');
-    else if (l[1] === 't') { if (/pas de plus/.test(texte)) geste(p, k % 2 ? 'Bubble_Dance' : 'Hourra'); }
+    else if (l[1] === 't') { if (/pas de plus|vacances|danse/.test(texte)) geste(p, k % 2 ? 'Bubble_Dance' : 'Hourra'); }
     else if (chante) geste(p, ['Talk_with_Hands_Open', 'Talk_with_Left_Hand_Raised', 'Talk_with_Right_Hand_Open'][i % 3]);
     else geste(p, i % 2 ? 'Applaudir' : REPOS, !(i % 2));
   }
@@ -99,6 +113,7 @@ function nouvelleLigne(i, t) {
   if (l[1] === 'r' && etatCoffre === 'cache') { oeil.set(0.5 * (i % 2 ? 1 : -1), 1.35, max(3.4, 2.4 / large)); vise.set(0, 0.95, 0.7); }
   else if (l[1] === 'p') { const p = troupe.find((x) => x.role === 'p' && x.rang === prof); oeil.set(p.x * 0.85, 2.45, 1.35); vise.set(p.x, 1.5, -1); }
   else if (l[1] === 'c') { oeil.set(i % 2 ? 1.2 : -1.2, 1.4, max(4.2, 3.3 / large)); vise.set(0, 0.95, 0.3); }
+  else if (/voici mon cadeau|carte de Riko/.test(texte)) { oeil.set(0, 1.5, max(3.6, 2.6 / large)); vise.set(0, 1.6, 0); }
   else { oeil.set((i % 3 - 1) * (large < 0.8 ? 0.45 : 1.3), 1.9 + (i % 2) * 0.5, loin); vise.set(0, etatCoffre === 'cache' ? 1.15 : 1.5, 0); }
 }
 
@@ -114,10 +129,12 @@ function tailler() { renderer.setSize(innerWidth, innerHeight, false); camera.as
 
 const o3 = new THREE.Object3D();
 function image(dt) {
-  const t = chanson ? (Date.now() - debut) / 1000 : performance.now() / 1000, temps = chanson ? ((t - chanson.phase) * chanson.tempo) / 60 : t * 1.2;
+  const t = chanson ? (Date.now() - debut) / 1000 : performance.now() / 1000, temps = chanson ? battementDe(chanson.battements, t) : t * 1.2;
   if (chanson) { const i = lignesDe(chanson.lignes, t); if (i !== ligne && i >= 0) { ligne = i; nouvelleLigne(i, t); } }
-  const refrain = chanson && ligne >= 0 && chanson.lignes[ligne][1] === 't', b = floor(temps);
-  if (b !== battement) battement = b;
+  const refrain = chanson && ligne >= 0 && 'tx'.includes(chanson.lignes[ligne][1]), b = floor(temps);
+  if (b !== battement) { battement = b; // la musique seule : une nouvelle danse tous les huit temps
+    if (chanson && ligne >= 0 && chanson.lignes[ligne][1] === 'x' && b % 8 === 0) for (const [k, p] of troupe.entries()) if (p.pilote) geste(p, ['Bubble_Dance', 'Hourra', 'Tourner', 'Applaudir', 'LeverLesBras'][(k + b / 8) % 5]);
+  }
   for (const [k, p] of troupe.entries()) {
     if (!p.pilote) continue;
     p.pilote.maj(dt);

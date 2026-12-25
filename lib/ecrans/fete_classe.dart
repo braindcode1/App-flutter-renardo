@@ -6,12 +6,14 @@ import 'package:flutter/services.dart';
 
 import '../data/cartes.dart';
 import '../data/passage.dart';
+import '../data/perfection.dart';
 import '../data/personnages.dart';
 import '../data/profils.dart';
 import '../data/scolarite.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/carte_pays.dart';
+import '../widgets/carte_perfect.dart';
 import '../widgets/carte_ultra.dart';
 import '../widgets/choeur.dart';
 import '../widgets/sons.dart';
@@ -19,7 +21,7 @@ import '../widgets/voix.dart';
 import 'scolarite.dart' show couleurDeClasse;
 
 /// Les actes de la grande fête, dans l'ordre. Un acte vide (aucun pays, aucune carte Ultra…) est sauté.
-enum Acte { debut, cartes, monde, ultra, diplomes, riko, profs, chanson, coffre, cadeaux, bienvenue, livre }
+enum Acte { debut, cartes, monde, ultra, diplomes, riko, profs, chanson, coffre, cadeaux, perfect, bienvenue, livre }
 
 /// La manière dont les cartes arrivent : une par classe.
 enum ArriveeCartes { eventail, cascade, vague, spirale, ronde, fusee }
@@ -70,9 +72,13 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
     Acte.chanson,
     Acte.coffre,
     Acte.cadeaux,
+    if (a.parfaite) Acte.perfect,
     Acte.bienvenue,
     Acte.livre,
   ];
+
+  /// La carte cachée, gagnée avec de l'or partout.
+  late final CarteSecrete secrete = a.progres.cartesCachees.where((c) => c.flamme.niveau == niveau).firstOrNull ?? (flamme: FlammePerfect.de(niveau), eleve: Perfection.eleveChoisi);
   late Acte acte = widget.depart;
 
   /// L'heure dans l'acte, en secondes.
@@ -98,9 +104,13 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
         Acte.chanson => _chanson?.fin ?? 129,
         Acte.coffre => 5,
         Acte.cadeaux => 7,
+        Acte.perfect => 16,
         Acte.bienvenue => 6.4,
         Acte.livre => 5,
       };
+
+  /// Dans l'acte « Perfect », l'instant où la flamme se réveille.
+  static const _eclair = 5.4;
 
   /// Ces deux actes attendent l'enfant.
   bool _attend(Acte x) => x == Acte.coffre || x == Acte.livre;
@@ -122,6 +132,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
         Acte.chanson => const [],
         Acte.coffre => const [(.4, 'classe-coffre')],
         Acte.cadeaux => const [(.6, 'classe-cadeau')],
+        Acte.perfect => const [(.2, 'perfect-attends'), (_eclair, 'perfect-cri'), (_eclair + 4.2, 'perfect-carte')],
         Acte.bienvenue => [(.7, _clipBienvenue)],
         Acte.livre => const [(.4, 'classe-livre')],
       };
@@ -137,6 +148,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
         Acte.chanson => const [],
         Acte.coffre => const [(.1, 'son-construit')],
         Acte.cadeaux => const [(0, 'son-or'), (1, 'son-carte'), (2, 'son-carte'), (3, 'son-carte')],
+        Acte.perfect => const [(.1, 'son-monde'), (1.4, 'son-etoile-1'), (2.6, 'son-etoile-2'), (3.8, 'son-etoile-3'), (_eclair - .1, 'son-or'), (_eclair + 1.2, 'son-or'), (_eclair + 3, 'son-carte')],
         Acte.bienvenue => const [(.1, 'son-monde'), (1, 'son-or')],
         Acte.livre => const [(.2, 'son-papier')],
       };
@@ -202,7 +214,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
   Future<void> _chanter() async {
     final c = _chanson ??= await Chanson.charger();
     if (!mounted || acte != Acte.chanson) return;
-    final depuis = await _lecteur.jouer();
+    final depuis = await _lecteur.jouer(c);
     if (!mounted || acte != Acte.chanson) return unawaited(_lecteur.arreter());
     _coffre = 'cache';
     _choeur
@@ -220,8 +232,9 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
     for (final (x, s) in _sons(acte)) {
       if (x > _avant && x <= t) unawaited(Sons.jouer(s));
     }
+    if (acte == Acte.perfect && _avant < _eclair && t >= _eclair) unawaited(HapticFeedback.heavyImpact());
     if (acte == Acte.chanson) {
-      final e = t >= Chanson.ouverture ? 'ouvert' : t >= Chanson.coffre ? 'ferme' : 'cache';
+      final e = t >= (_chanson?.ouverture ?? 1e9) ? 'ouvert' : t >= (_chanson?.coffre ?? 1e9) ? 'ferme' : 'cache';
       if (e != _coffre) {
         _coffre = e;
         _choeur.coffre(e);
@@ -327,6 +340,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
         Acte.chanson => _laChanson(s, marge),
         Acte.coffre => _leCoffre(s, marge),
         Acte.cadeaux => _cadeaux(s, marge),
+        Acte.perfect => _perfect(s, marge),
         Acte.bienvenue => _bienvenue(s, marge),
         Acte.livre => _livre(s, marge),
       },
@@ -597,7 +611,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
   }
 
   List<Widget> _laChanson(Size s, EdgeInsets m) => [
-        if (_coffre == 'ouvert') ..._objets(s, s.height * .2, min(s.width * .25, s.height * .15), Chanson.ouverture + .4),
+        if (_coffre == 'ouvert') ..._objets(s, s.height * .2, min(s.width * .25, s.height * .15), _chanson!.ouverture + .4),
         if (_chanson case final c?) Positioned(left: 14, right: 14, bottom: m.bottom + 18, child: Center(child: ParolesChantees(chanson: c, temps: t))),
       ];
 
@@ -665,6 +679,49 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
           );
         }(),
       _image('assets/fetes/coffre-ouvert.webp', s.width / 2, s.height - m.bottom - 4, h2),
+    ];
+  }
+
+  /// De l'or partout : l'élève choisi par l'enfant rassemble son énergie, un éclair, « Perfect ! », le feu d'artifice, et sa
+  /// carte cachée apparaît.
+  List<Widget> _perfect(Size s, EdgeInsets m) {
+    final f = secrete.flamme, monte = k(0, _eclair, Curves.easeInQuad), apres = t - _eclair, eclat = apres < 0 ? 0.0 : (1 - apres / 1.1).clamp(0.0, 1.0), carte = k(_eclair + 2.4, 1.6, Curves.easeOutBack);
+    final centre = Offset(s.width / 2, s.height * .5), h = min(s.height * .46, s.width * .9), tremble = apres < 0 ? monte * 5 : 0.0;
+    final w = min(s.width * .7, (s.height - m.top - m.bottom - 250) * tailleCarte.aspectRatio), hc = w / tailleCarte.aspectRatio, mot = k(_eclair, .55, Curves.elasticOut), haut = k(_eclair + 2.2, .7, Curves.easeInOut);
+    return [
+      ColoredBox(color: Color.lerp(nuit, f.sombre, k(0, 1))!),
+      IgnorePointer(child: CustomPaint(painter: FlammesPainter(f, t * .8, apres < 0 ? .25 + .75 * monte : 1, centre), size: Size.infinite)),
+      if (apres > 0) IgnorePointer(child: CustomPaint(painter: FeuDArtifice(t, [f.couleur, f.claire, const Color(0xFFFFE28A), Colors.white]), size: Size.infinite)),
+      if (carte < 1)
+        Positioned(
+          left: centre.dx - h / 2 + sin(t * 61) * tremble,
+          top: centre.dy - h * .55 - monte * 26 + cos(t * 53) * tremble,
+          width: h,
+          height: h,
+          child: Opacity(opacity: (1 - carte).clamp(0.0, 1.0), child: ColorFiltered(colorFilter: ColorFilter.mode(f.claire.withValues(alpha: (.15 + .6 * monte * (apres < 0 ? 1 : eclat)).clamp(0.0, 1.0)), BlendMode.srcATop), child: Image.asset(secrete.eleve.image, fit: BoxFit.contain, excludeFromSemantics: true))),
+        ),
+      if (apres < 0) _titre('De l\'or partout !', m.top + 40, taille: 46, teinte: f.claire),
+      if (carte > 0)
+        Positioned(
+          left: (s.width - w) / 2,
+          top: m.top + 118 + max(0.0, (s.height - m.top - m.bottom - 250 - hc) / 2),
+          width: w,
+          child: Transform(
+            alignment: Alignment.center,
+            transform: Matrix4.identity()..setEntry(3, 2, .0013)..scaleByDouble(max(.05, carte), max(.05, carte), 1, 1)..rotateY((1 - k(_eclair + 2.4, 2.2)) * 6 * pi + sin(t * 1.4) * .14),
+            child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(w * .07), boxShadow: [BoxShadow(color: f.couleur, blurRadius: 60, spreadRadius: 6)]), child: CartePerfect(secrete, t: t / 5 % 1)),
+          ),
+        ),
+      if (apres > 0)
+        Positioned(
+          left: 10,
+          right: 10,
+          top: s.height * .36 + (m.top + 18 - s.height * .36) * haut,
+          height: 128 - 44 * haut,
+          child: Transform.scale(scale: mot, child: Transform.rotate(angle: -.05 * (1 - haut), child: FittedBox(child: Text('PERFECT !', style: titreCarte.copyWith(fontSize: 96, letterSpacing: 2, color: Colors.white, shadows: [Shadow(color: f.couleur, blurRadius: 26), Shadow(color: f.sombre, offset: const Offset(0, 6))]))))),
+        ),
+      if (carte > .9) _bulle('Ta carte secrète ! Il n\'y en a que six dans toute l\'école.', m.bottom + 28, debut: _eclair + 4.2, bord: f.couleur),
+      if (eclat > 0) IgnorePointer(child: ColoredBox(color: Colors.white.withValues(alpha: eclat))),
     ];
   }
 
@@ -763,6 +820,39 @@ class _Medaille extends StatelessWidget {
           Text(metal.nom, style: titreCarte.copyWith(fontSize: taille * .23, color: metal.sombre)),
         ]),
       );
+}
+
+/// Un grand feu d'artifice : dix fusées à la fois, qui montent puis éclatent.
+class FeuDArtifice extends CustomPainter {
+  FeuDArtifice(this.t, this.teintes);
+  final double t;
+  final List<Color> teintes;
+
+  @override
+  void paint(Canvas canvas, Size s) {
+    final p = Paint();
+    for (var i = 0; i < 10; i++) {
+      final u = t * .5 + i * .271, tour = u.floor(), c = u - tour, r = Random(tour * 31 + i), x = s.width * (.06 + .88 * r.nextDouble()), y = s.height * (.06 + .5 * r.nextDouble()), couleur = teintes[(i + tour) % teintes.length];
+      if (c < .3) {
+        final m = Curves.easeOut.transform(c / .3), yy = s.height + (y - s.height) * m;
+        for (var j = 0; j < 6; j++) {
+          canvas.drawCircle(Offset(x, yy + j * 9), 3.4 - j * .45, p..color = couleur.withValues(alpha: 1 - j * .16));
+        }
+        continue;
+      }
+      final e = (c - .3) / .7, portee = s.shortestSide * (.2 + .16 * r.nextDouble()), n = 34;
+      for (var j = 0; j < n; j++) {
+        final a = j * 2 * pi / n + r.nextDouble() * .05, d = Curves.easeOutCubic.transform(e) * portee * (j % 3 == 0 ? 1 : j % 3 == 1 ? .74 : .48);
+        for (var q = 0; q < 3; q++) {
+          final d2 = d * (1 - q * .07);
+          canvas.drawCircle(Offset(x + cos(a) * d2, y + sin(a) * d2 + e * e * 46), (3.6 - q) * (1 - e * .5), p..color = (j % 4 == 0 ? Colors.white : couleur).withValues(alpha: (1 - e) * (1 - q * .3)));
+        }
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(FeuDArtifice old) => old.t != t;
 }
 
 /// Le ciel de la fête. Bronze : des étincelles qui montent. Argent : en plus, de grands rayons qui tournent. Or : en plus,

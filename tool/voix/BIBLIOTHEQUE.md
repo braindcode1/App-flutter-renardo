@@ -2,7 +2,7 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4063 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+4083 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
@@ -22,13 +22,15 @@
 - `sw-…` : 1 mots étrangers
 - `zh-…` : 38 mots étrangers
 
-## accueil (5)
+## accueil (7)
 
 - `accueil` : Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.
 - `accueil-avatar` : Maintenant, crée ton avatar ! Touche un visage, et regarde-le arriver.
 - `accueil-habiller` : Habille-le comme tu veux ! Choisis sa couleur et ses accessoires. Avec tes leçons, tu vas en gagner d'autres.
 - `accueil-cantine` : À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !
 - `accueil-classe` : Avec un adulte, touche ta classe. Je te prépare tes leçons et tes jeux !
+- `accueil-montee` : À la fin de l'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.
+- `accueil-fetes` : Et les jours de fête, toute l'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.
 
 ## activite (1)
 
@@ -442,6 +444,10 @@
 - `bravo-2` : Bien joué ! Tu peux rejouer pour faire encore mieux.
 - `bravo-1` : Bien joué ! Essaie encore, tu vas y arriver.
 
+## cahier (1)
+
+- `cahier-vacances` : Voici ton cahier de vacances. Dix minutes par jour, et le reste du temps, on joue !
+
 ## cantine (7)
 
 - `cantine-bienvenue` : Bienvenue à la cantine ! Regarde le menu du jour, puis viens cuisiner.
@@ -514,7 +520,7 @@
 - `cartes-supreme-26` : Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême !
 - `cartes-supreme-toutes` : Réunis toutes les cartes magiques, et tu gagnes la carte suprême !
 
-## classe (19)
+## classe (22)
 
 - `classe-debut` : C'est le grand jour ! Ton année d'école est finie. Viens, toute l'école t'attend !
 - `classe-cartes` : Regarde toutes les cartes que tu as gagnées ! Le bronze, l'argent, et l'or.
@@ -535,6 +541,9 @@
 - `classe-sixieme` : Bienvenue en sixième ! Le collège t'ouvre ses portes, et moi, je reste avec toi.
 - `classe-cinquieme` : Tu as fini la sixième ! La cinquième t'attend. Bravo à toi !
 - `classe-refaire` : On continue ensemble ! Cette année, on va gagner toutes tes étoiles.
+- `classe-choisir` : Quelle est ta classe ? Choisis-la avec un adulte : tes leçons et tes jeux passeront devant.
+- `classe-finie` : Tu as fini ton année ! Viens voir la grande fête qui t'attend.
+- `classe-suite` : Et maintenant ? Un adulte choisit ta classe, et la grande fête commence !
 
 ## courses (4)
 
@@ -629,6 +638,19 @@
 - `mini-potager-du-chef-regle` : Glisse un légume vers son voisin pour en aligner trois. Remplis la commande du client avant la fin du temps !
 - `mini-recette-secrete-regle` : Glisse les cartes pour remettre la recette dans l'ordre. Vérifie, puis fais chaque geste demandé.
 
+## noel (10)
+
+- `noel-spectacle` : Ho ho ho ! C'est moi, Riko ! J'ai mis l'habit du Père Noël, et les profs sont mes lutins. On a une chanson pour toi !
+- `noel-patience` : Ta carte de Noël s'ouvre le vingt-cinq décembre. Encore un peu de patience !
+- `noel-carte` : Et voici mon cadeau : ta carte de Noël ! Touche-la pour découvrir son pouvoir.
+- `noel-pouvoir-cp` : Flocon doux ! Si tu perds une manche, il te protège : Riko ne marque pas le point.
+- `noel-pouvoir-ce1` : Étoile filante ! Elle ajoute vingt points à ta force.
+- `noel-pouvoir-ce2` : Grelot magique ! Dix points de plus, et en cas d'égalité, c'est toi qui gagnes.
+- `noel-pouvoir-cm1` : Hotte pleine ! Si tu gagnes la manche, elle compte double.
+- `noel-pouvoir-cm2` : Aurore boréale ! Tu échanges ta force avec celle de Riko.
+- `noel-pouvoir-sixieme` : Grand Nord ! Trente points de plus, et si tu perds, il te protège.
+- `noel-jeu` : Range-la bien : tu pourras la jouer une fois dans chaque duel de cartes !
+
 ## nutriment (18)
 
 - `nutriment-calcium` : Le calcium. Il construit des os et des dents solides.
@@ -675,6 +697,12 @@
 - `page-21` : À chaque leçon réussie, tu gagnes une carte pour ta collection.
 - `page-22` : Et pour vous, les parents : pas de publicité, pas d'abonnement, pas de compte. Et c'est vous qui choisissez le temps d'écran.
 
+## perfect (3)
+
+- `perfect-attends` : Attends… Tu as de l'or partout ! Je sens une énergie incroyable…
+- `perfect-cri` : Perfect ! Tu as réveillé la flamme cachée !
+- `perfect-carte` : Voici ta carte secrète. Il n'y en a que six dans toute l'école !
+
 ## presente (27)
 
 - `presente-bonjour` : Coucou ! Bienvenue à l'école de Riko. Il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?
@@ -711,6 +739,10 @@
 - `prof-lupo` : Bravo ! Tu connais maintenant de grandes histoires, et tu commences la tienne.
 - `prof-pisette` : Bravo, bravo ! Toute l'école chante pour toi !
 - `prof-orangine` : Quel exploit ! Prends de l'élan, et saute dans la classe d'après !
+
+## qui (1)
+
+- `qui-joue` : Qui joue aujourd'hui ? Touche ton portrait pour aller dans ta classe !
 
 ## reaction (2)
 

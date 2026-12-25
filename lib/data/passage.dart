@@ -3,6 +3,7 @@ import 'cartes.dart';
 import 'contenu.dart';
 import 'familles.dart';
 import 'monde.dart';
+import 'perfection.dart';
 import 'profils.dart';
 import 'progres.dart';
 import 'scolarite.dart';
@@ -46,6 +47,9 @@ class AnneeFinie {
 
   /// Les mêmes seuils que les médailles de « Ma classe ».
   Metal get metal => part >= .75 ? Metal.or : (part >= .4 ? Metal.argent : Metal.bronze);
+
+  /// De l'or à toutes les leçons : la fête a un acte de plus, et une carte cachée.
+  bool get parfaite => lecons.isNotEmpty && etoiles == lecons.length * 3;
 
   /// Les cartes de l'année, les plus précieuses d'abord.
   late final List<(CarteAlbum, Metal)> cartes = [
@@ -94,13 +98,15 @@ extension Passage on Progres {
 
   /// Garde la fête (pour la revoir), et range le cadeau de la classe dans le sac de l'aventure. Refaire une classe ne
   /// reprend rien, et ne donne pas deux fois le même objet.
-  Future<void> feterClasse(NiveauScolaire niveau, NiveauScolaire? vers) async {
+  /// [parfaite] : de l'or partout, donc sa carte cachée aussi.
+  Future<void> feterClasse(NiveauScolaire niveau, NiveauScolaire? vers, {bool parfaite = false}) async {
     final deja = fetesVecues.any((f) => f.niveau == niveau), c = CadeauDeClasse.de(niveau);
     await prefs.setStringList(cle(_cleFetes), [
       for (final e in prefs.getStringList(cle(_cleFetes)) ?? const <String>[])
         if (!e.startsWith('${niveau.name}|')) e,
       '${niveau.name}|${vers?.name ?? ''}|${Scolarite.anneeDuPassage(Progres.maintenant())}',
     ]);
+    if (parfaite) await gagnerCarteSecrete(niveau);
     if (deja) return rafraichir();
     await avancerAventure((e) {
       final sac = Map<String, Object?>.of(e.sac);

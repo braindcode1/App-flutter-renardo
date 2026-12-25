@@ -8,6 +8,8 @@ import 'cartes.dart';
 import 'contenu.dart';
 import 'devoirs.dart';
 import 'monde.dart';
+import 'noel.dart';
+import 'perfection.dart';
 import 'progres.dart';
 
 /// Le nom de la carte la plus forte. Un seul endroit à changer pour la renommer partout (la voix « cartes-cri » le dit
@@ -308,6 +310,8 @@ class Duel {
     final familles = FamilleCartes.toutes(album);
     magies = CarteMagique.toutes(album, familles).where((m) => m.gagnee).toList();
     supreme = album.progres.finVue;
+    noel = album.progres.carteNoel;
+    cachees = album.progres.cartesCachees.length;
     final mesFamilles = [for (final f in familles) if (f.gagnees.isNotEmpty) f];
     final amis = {for (final f in mesFamilles) if (f.gagnees.contains(Membre.animal)) (Album.catalogue['${f.num}'] as Map)['fiche'] as String};
     final possibles = [
@@ -338,7 +342,16 @@ class Duel {
 
   /// Avec la carte suprême, la carte magique se joue à chaque manche.
   late final bool supreme;
-  bool get magiePrete => magies.isNotEmpty && !magieJouee;
+  /// La carte de Noël de Riko, si l'enfant l'a ouverte : une fois par duel, à la place de la carte magique.
+  late final PouvoirNoel? noel;
+  bool noelJoue = false;
+  bool get noelPret => noel != null && !noelJoue;
+
+  /// Les points de la dernière manche : (moi, Riko).
+  (int, int) points = (0, 0);
+  /// Les cartes cachées Perfect se jouent comme une carte magique.
+  late final int cachees;
+  bool get magiePrete => (magies.isNotEmpty || cachees > 0) && !magieJouee;
   final Random _hasard;
   final main = <CarteDuel>[], riko = <CarteDuel>[];
   late final int pretees;
@@ -351,18 +364,24 @@ class Duel {
   bool get gagne => moi > lui;
 
   /// Joue une manche : 1 gagnée, 0 égalité, -1 perdue.
-  int jouer(CarteDuel c, Force f, {bool avecMagie = false}) {
-    final aide = avecMagie && magiePrete;
+  int jouer(CarteDuel c, Force f, {bool avecMagie = false, bool avecNoel = false}) {
+    final aide = avecMagie && magiePrete, cadeau = avecNoel && !aide && noelPret ? noel : null;
     if (aide && !supreme) magieJouee = true;
-    final face = enFace, a = c.contre(face, f) + (aide ? magie : 0), b = face.contre(c, f);
+    if (cadeau != null) noelJoue = true;
+    final face = enFace;
+    var a = c.contre(face, f) + (aide ? magie : 0) + (cadeau?.points ?? 0), b = face.contre(c, f);
+    // l'aurore boréale échange les deux forces, si c'est utile
+    if ((cadeau?.echange ?? false) && b > a) (a, b) = (b, a);
+    if ((cadeau?.egalite ?? false) && a == b) a++;
+    points = (a, b);
     main.remove(c);
     manche++;
     if (a > b) {
-      moi += c.effet == 'P' ? 2 : 1;
+      moi += c.effet == 'P' || (cadeau?.double ?? false) ? 2 : 1;
       return 1;
     }
     if (b > a) {
-      if (c.effet != 'B') lui++;
+      if (c.effet != 'B' && !(cadeau?.protege ?? false)) lui++;
       return -1;
     }
     return 0;

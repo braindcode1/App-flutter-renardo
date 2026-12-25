@@ -14,6 +14,7 @@ import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/scolarite.dart';
 import 'package:renardeau/ecrans/enfants.dart';
+import 'package:renardeau/ecrans/fete_classe.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
 import 'package:renardeau/ecrans/scolarite.dart';
 import 'package:renardeau/ecrans/store.dart';
@@ -288,9 +289,14 @@ void main() {
     await photo(t, '8-choix-adulte');
     await t.tap(find.byKey(const Key('suite-monter')));
     await t.pumpAndSettle();
-    expect(find.text('Bienvenue en CE1 !'), findsOneWidget);
-    await photo(t, '9-nouvelle-classe');
-    await t.tap(find.byKey(const Key('voir-classe')));
+    // la grande fête s'ouvre toute seule ; ici sans animation, un bouton passe chaque acte (test/fete_classe_test.dart)
+    expect(find.byType(FeteDeClasse), findsOneWidget);
+    for (var i = 0; i < 14 && find.byKey(const Key('fete-finie')).evaluate().isEmpty; i++) {
+      final suite = find.byKey(const Key('fete-suite'));
+      suite.evaluate().isEmpty ? await t.tapAt(const Offset(200, 500)) : await t.tap(suite);
+      await t.pump(const Duration(milliseconds: 300));
+    }
+    await t.tap(find.byKey(const Key('fete-finie')));
     await t.pumpAndSettle();
     expect(find.text('Ma classe : CE1'), findsOneWidget);
     expect(find.byKey(const Key('passage')), findsNothing);

@@ -7,11 +7,14 @@ import '../app/carnets_pdf.dart';
 import '../app/impression.dart';
 import '../app/livre_recettes_pdf.dart';
 import '../app/theme.dart';
+import '../data/cahiers.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
 import '../data/livre_cartes.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
@@ -19,6 +22,7 @@ import '../widgets/pages_livre.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/saisie_code.dart';
 import 'album.dart' show Sorties;
+import 'cahier.dart';
 import 'cantine.dart';
 import 'fabrication.dart';
 import 'kits.dart';
@@ -214,6 +218,8 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                     Wrap(alignment: WrapAlignment.center, spacing: 8, children: [for (final x in _classes) _pastille('classe-${x.court}', x.court, x == classe, Couleurs.orange, () => setState(() => classe = x))]),
                     const SizedBox(height: 14),
                     Wrap(spacing: 16, runSpacing: 24, children: [
+                      if (NiveauScolaire.values.where((n) => n.age == classe.age).firstOrNull case final n?)
+                        livreEnRayon('cahier-vacances', Image.asset(CahierVacances(n).couverture, fit: BoxFit.cover, excludeFromSemantics: true), 'Le cahier de vacances', 'Du ${CahierVacances(n).de} ${n.suivant == null || n.suivant == NiveauScolaire.sixieme ? 'à la' : 'au'} ${CahierVacances(n).vers}', () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCahier(progres: p, niveau: n, contenu: widget.contenu)))),
                       for (final x in Livre.values)
                         livreEnRayon(
                           'livre-${x.name}',

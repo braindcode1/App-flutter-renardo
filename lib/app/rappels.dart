@@ -9,6 +9,8 @@ import 'package:timezone/timezone.dart' as tz;
 
 import '../data/contenu.dart';
 import '../data/defi.dart';
+import '../data/fetes.dart';
+import '../data/noel.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
 import '../data/scolarite.dart';
@@ -38,6 +40,12 @@ abstract final class TextesRappel {
     texte: '${p.surnom.isEmpty ? 'Tu passes' : '${p.surnom} passe'} en ${suivant.nom} ? Un adulte peut changer la classe dans Riko.',
   );
 
+  /// Le matin de Noël : la carte offerte par Riko, avec le pouvoir de sa classe.
+  static TexteRappel noel(Profil p) => (
+    titre: '🎁 ${p.surnom.isEmpty ? 'Riko t\'offre' : '${p.surnom}, Riko t\'offre'} ta carte de Noël !',
+    texte: 'Joyeux Noël ! Ouvre ta carte, et découvre son pouvoir${p.niveau == null ? '' : ' de ${p.niveau!.nom}'} : ${PouvoirNoel.de(p.niveau).nom}.',
+  );
+
   static const suivants = <TexteRappel>[
     (titre: 'C\'est l\'heure du défi avec Riko ! 🐰', texte: 'Une petite leçon, puis un jeu : 1 jour, 1 leçon, 1 jeu. Tu viens ?'),
     (titre: 'Riko a préparé ton défi ⭐', texte: 'Une leçon surprise et un jeu t\'attendent. À faire avec un adulte à côté de toi.'),
@@ -56,6 +64,7 @@ abstract final class Rappels {
   static const heure = 17;
   static const _premierId = 1700; // 1700 à 1706 : aujourd'hui et les six jours suivants
   static const _premierPassage = 1720; // 1720 à 1723 : juin, un par enfant ; 1730 à 1733 : la rentrée
+  static const _premierNoel = 1740; // 1740 à 1743 : le 25 décembre, un par enfant
   static final _plugin = FlutterLocalNotificationsPlugin();
   static bool _pret = false;
   static Timer? _attente;
@@ -86,6 +95,33 @@ abstract final class Rappels {
             if (quand.isAfter(maintenant)) (id, quand, t),
         ],
   ];
+
+  /// La carte de Noël de chaque enfant, le 25 décembre à 9 heures.
+  static List<(int, DateTime, TexteRappel)> programmeNoel(Progres p, DateTime maintenant) {
+    if (!p.rappelFetes || !p.feteAllumee(Fete.noel)) return const [];
+    final cette = NoelDeRiko.jourDeLaCarte(maintenant.year), quand = cette.isAfter(maintenant) ? cette : NoelDeRiko.jourDeLaCarte(maintenant.year + 1);
+    return [for (final e in p.profils) (_premierNoel + e.rang, quand, TextesRappel.noel(e))];
+  }
+
+  static NotificationDetails _detailsNoel(TexteRappel t) => NotificationDetails(
+    android: AndroidNotificationDetails(
+      'jours_de_fete',
+      'Les jours de fête',
+      channelDescription: 'Le 25 décembre, Riko offre une carte.',
+      icon: 'ic_stat_defi',
+      color: const Color(0xFFB3262E),
+      largeIcon: const DrawableResourceAndroidBitmap('noel_notif'),
+      styleInformation: BigPictureStyleInformation(
+        const DrawableResourceAndroidBitmap('noel_banniere'),
+        largeIcon: const DrawableResourceAndroidBitmap('noel_notif'),
+        hideExpandedLargeIcon: true,
+        contentTitle: t.titre,
+        summaryText: t.texte,
+      ),
+      category: AndroidNotificationCategory.reminder,
+    ),
+    iOS: const DarwinNotificationDetails(),
+  );
 
   static NotificationDetails _details(TexteRappel t) => NotificationDetails(
     android: AndroidNotificationDetails(
@@ -173,16 +209,18 @@ abstract final class Rappels {
       for (var i = 0; i < Profils.maximum; i++) {
         await _plugin.cancel(id: _premierPassage + i);
         await _plugin.cancel(id: _premierPassage + 10 + i);
+        await _plugin.cancel(id: _premierNoel + i);
       }
-      for (final (id, quand, t) in programmePassages(p, maintenant)) {
+      final noel = programmeNoel(p, maintenant);
+      for (final (id, quand, t) in [...programmePassages(p, maintenant), ...noel]) {
         await _plugin.zonedSchedule(
           id: id,
           scheduledDate: tz.TZDateTime(tz.local, quand.year, quand.month, quand.day, quand.hour),
-          notificationDetails: _detailsPassage(t),
+          notificationDetails: id >= _premierNoel ? _detailsNoel(t) : _detailsPassage(t),
           androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
           title: t.titre,
           body: t.texte,
-          payload: 'classe',
+          payload: id >= _premierNoel ? 'noel' : 'classe',
         );
       }
       if (!p.rappelDefi) return;

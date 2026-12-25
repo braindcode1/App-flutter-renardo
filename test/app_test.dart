@@ -485,6 +485,7 @@ void main() {
         for (final n in liste('plats')) '/cantine/r/$n.webp',
         for (final n in liste('aliments')) '/cantine/a/$n.webp',
         for (final n in liste('livres')) '/carnets/$n.webp',
+        for (final n in liste('fetes')) '/fetes/$n.webp',
       ];
       expect(adresses.length, greaterThan(40));
       for (final a in adresses) {

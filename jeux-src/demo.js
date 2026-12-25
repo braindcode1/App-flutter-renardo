@@ -134,6 +134,24 @@ const scenes = {
     t.to(livres, { rotationY: -14, duration: 1.4, ease: 'sine.inOut', stagger: { each: 0.3, repeat: -1, yoyo: true } }, 2.4);
   },
   // ce que l'application promet aux parents
+  // les six classes en escalier, et le superkart tout en haut
+  montee(t) {
+    riko(t, 0.6);
+    const l = petit() * 0.15, marches = ['CP', 'CE1', 'CE2', 'CM1', 'CM2', '6e'].map((n, i) => pose(`width:${l}px;height:${l}px;border-radius:26%;display:grid;place-content:center;color:#fff;background:${['#E8731A', '#2E8B57', '#2864B7', '#C0392B', '#1F5B45', '#7754BC'][i]};border:4px solid #fff;font:800 ${l * 0.38}px/1 Baloo2;box-shadow:0 8px 18px #0004;`, { x: 0.1 + i * 0.14, y: 0.42 - i * 0.055, z: 4, html: n }));
+    t.from(marches, { y: '+=260', scale: 0, duration: 0.7, ease: 'back.out(1.8)', stagger: 0.32 }, 0.2);
+    t.to(marches, { y: '-=10', duration: 0.5, ease: 'sine.inOut', stagger: { each: 0.12, repeat: -1, yoyo: true } }, 2.6);
+    const h = petit() * 0.34, kart = image(`/fetes/${effectif.fetes[0]}.webp`, h * 0.75, h, { x: 0.84, y: 0.74, z: 9 }, BLANC + 'border-radius:18px;');
+    t.from(kart, { x: L() * 1.4, rotation: 40, duration: 0.9, ease: 'back.out(1.3)' }, 2.6);
+    t.to(kart, { rotation: 5, duration: 1.1, ease: 'sine.inOut', repeat: -1, yoyo: true }, 3.6);
+  },
+  // l'école se déguise : les images des fêtes tournent autour de lui
+  fetes(t) {
+    riko(t, 0.62);
+    const l = petit() * 0.44, places = [[0.27, 0.15], [0.74, 0.21], [0.26, 0.86], [0.75, 0.82]];
+    const vues = effectif.fetes.slice(1).map((n, i) => image(`/fetes/${n}.webp`, l, l * 0.667, { x: places[i][0], y: places[i][1], z: i < 2 ? 4 : 9 }));
+    t.from(vues, { scale: 0, rotation: () => gsap.utils.random(-50, 50), duration: 0.8, ease: 'back.out(1.7)', stagger: 0.7 }, 0.2);
+    t.to(vues, { rotation: (i) => (i % 2 ? 4 : -4), duration: 1.3, ease: 'sine.inOut', stagger: { each: 0.2, repeat: -1, yoyo: true } }, 3.4);
+  },
   parents(t) {
     riko(t, 0.62);
     const trait = 'fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"';

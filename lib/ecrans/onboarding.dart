@@ -40,11 +40,19 @@ const pagesAccueil = [
   PageRenardeau(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
   pageCantine,
   pageCarnets,
+  pageMontee,
+  pageFetes,
   PageRenardeau(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
 ];
 
 /// La cantine : cuisiner ensemble, avec le menu, les recettes et la liste de courses.
 const pageCantine = PageRenardeau(titre: 'À table !', texte: 'À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.orange, demo: 'cantine');
+
+/// La grande fête de fin d'année, et le passage de classe.
+const pageMontee = PageRenardeau(titre: 'Monte de classe !', texte: 'À la fin de l\'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.bleu, demo: 'montee');
+
+/// Les jours de fête : Noël, Pâques, la rentrée…
+const pageFetes = PageRenardeau(titre: 'Les jours de fête', texte: 'Et les jours de fête, toute l\'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.noel, demo: 'fetes');
 
 /// Les deux carnets en papier, pour travailler sans écran.
 const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');

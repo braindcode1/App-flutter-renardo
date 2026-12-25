@@ -18,38 +18,54 @@ enum Chanteur {
   riko('Riko', Color(0xFF2E8B57)),
   copains('Les copains', Color(0xFF2F78C4)),
   prof('Un prof', Color(0xFF8E4FB0)),
-  tous('Tous ensemble !', Color(0xFFD9480F));
+  tous('Tous ensemble !', Color(0xFFD9480F)),
+  personne('', Color(0xFFD9480F));
 
   const Chanteur(this.nom, this.couleur);
   final String nom;
   final Color couleur;
-  static Chanteur de(String c) => const {'r': riko, 'c': copains, 'p': prof}[c] ?? tous;
+  static Chanteur de(String c) => const {'r': riko, 'c': copains, 'p': prof, 'x': personne}[c] ?? tous;
 }
 
 typedef Phrase = ({double debut, Chanteur qui, String texte});
 
-/// « Un pas de plus », la chanson du passage de classe (assets/musique/un-pas-de-plus.json, écrit par
-/// tool/chanson/bouche.py) : ses phrases minutées et les mouvements de la bouche.
+/// Une chanson des fêtes (assets/musique/`nom`.json, écrit par tool/chanson/bouche.py) : ses phrases minutées, ses
+/// battements et les mouvements de la bouche.
 class Chanson {
-  Chanson(this.brut)
+  Chanson(this.nom, this.titre, this.brut, {required this.coffre, required this.ouverture})
       : fin = (brut['fin'] as num).toDouble(),
-        tempo = (brut['tempo'] as num).toDouble(),
-        phase = (brut['phase'] as num).toDouble(),
+        battements = [for (final b in brut['battements'] as List) (b as num).toDouble()],
         phrases = [for (final l in (brut['lignes'] as List).cast<List<dynamic>>()) (debut: (l[0] as num).toDouble(), qui: Chanteur.de(l[1] as String), texte: l[2] as String)];
   final Map<String, dynamic> brut;
-  final double fin, tempo, phase;
+  final double fin;
+  final List<double> battements;
+
+  /// Le coffre arrive, puis s'ouvre.
+  final double coffre, ouverture;
+  final String nom, titre;
+  String get audio => 'musique/$nom.mp3';
   final List<Phrase> phrases;
-
-  static const audio = 'musique/un-pas-de-plus.mp3';
-
-  /// Riko annonce le cadeau (« Qui a grandi ? »), puis « ouvre ton cadeau ! ».
-  static const coffre = 89.6, ouverture = 98.6;
 
   /// Les profs qui chantent, dans l'ordre de leurs phrases (jeux-src/scene-choeur.js).
   static const profs = ['ours', 'loup', 'petitpois', 'orange'];
 
-  static Chanson? _une;
-  static Future<Chanson> charger() async => _une ??= Chanson(jsonDecode(await rootBundle.loadString('assets/musique/un-pas-de-plus.json')) as Map<String, dynamic>);
+  static final _toutes = <String, Chanson>{};
+  static Future<Map<String, dynamic>> _lire(String nom) async => jsonDecode(await rootBundle.loadString('assets/musique/$nom.json')) as Map<String, dynamic>;
+
+  /// « Un pas de plus », au passage de classe : « Qui a grandi ? », puis « ouvre ton cadeau ! ».
+  static Future<Chanson> charger() async => _toutes['classe'] ??= Chanson('un-pas-de-plus', 'Un pas de plus', await _lire('un-pas-de-plus'), coffre: 89.6, ouverture: 98.6);
+
+  /// La chanson de Noël : « C'est la carte de Riko ! », puis « Ouvre-la ! ».
+  static Future<Chanson> noel() async => _toutes['noel'] ??= Chanson('noel-de-riko', 'Ho ho ho, c\'est les vacances !', await _lire('noel-de-riko'), coffre: 91.9, ouverture: 98.2);
+
+  /// L'heure [t] en battements, comme jeux-src/choeur-danses.js : la danse suit la chanson, même quand elle accélère.
+  double battement(double t) {
+    final l = battements;
+    if (t <= l.first) return (t - l[0]) / (l[1] - l[0]);
+    if (t >= l.last) return l.length - 1 + (t - l.last) / (l.last - l[l.length - 2]);
+    final i = l.lastIndexWhere((b) => b <= t);
+    return i + (t - l[i]) / (l[i + 1] - l[i]);
+  }
 
   /// La phrase chantée à l'instant [t] ; -1 : pas encore.
   int rang(double t) => phrases.lastIndexWhere((p) => p.debut <= t);
@@ -80,13 +96,13 @@ class ControleurChoeur extends ControleurScene {
 class LecteurChanson {
   AudioPlayer? _lecteur;
 
-  Future<double> jouer() async {
+  Future<double> jouer(Chanson c) async {
     if (!Voix.disponible) return 0;
     try {
       await Voix.melanger();
       final l = _lecteur ??= AudioPlayer(playerId: 'chanson');
       await l.setReleaseMode(ReleaseMode.stop);
-      await l.play(AssetSource(Chanson.audio), volume: .9);
+      await l.play(AssetSource(c.audio), volume: .9);
       return await position() ?? 0;
     } catch (_) {
       return 0; // pas de son sur cet appareil : la fête continue
@@ -114,7 +130,7 @@ class LecteurChanson {
 
 /// La scène 3D de la chanson ; tant qu'elle charge, ou si le téléphone ne peut pas, la troupe dessinée danse à sa place.
 class SceneChoeur extends StatelessWidget {
-  const SceneChoeur({super.key, required this.controleur, required this.niveau, required this.metal, required this.couleur, required this.temps, required this.chanson});
+  const SceneChoeur({super.key, required this.controleur, required this.niveau, required this.metal, required this.couleur, required this.temps, required this.chanson, this.noel = false});
   final ControleurChoeur controleur;
   final NiveauScolaire niveau;
   final Metal metal;
@@ -124,17 +140,21 @@ class SceneChoeur extends StatelessWidget {
   final double? temps;
   final Chanson? chanson;
 
+  /// Riko en Père Noël, les profs en lutins, sous la neige.
+  final bool noel;
+
   @override
   Widget build(BuildContext context) => SceneWeb(
         controleur: controleur,
-        adresse: (s) => s.adresseChoeur(copains: [for (final e in copainsDeScene()) e.id], danse: niveau.index, metal: metal.index, couleur: (couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')),
-        repli: TroupeDessinee(niveau: niveau, temps: temps, chanson: chanson),
+        adresse: (s) => s.adresseChoeur(copains: [for (final e in copainsDeScene()) e.id], danse: niveau.index, metal: metal.index, couleur: (couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0'), noel: noel),
+        repli: TroupeDessinee(noel: noel, niveau: niveau, temps: temps, chanson: chanson),
       );
 }
 
 /// Toute la troupe en dessins : elle fait la danse de la classe, et celui qui chante avance en grandissant.
 class TroupeDessinee extends StatelessWidget {
-  const TroupeDessinee({super.key, required this.niveau, required this.temps, required this.chanson});
+  const TroupeDessinee({super.key, required this.niveau, required this.temps, required this.chanson, this.noel = false});
+  final bool noel;
   final NiveauScolaire niveau;
   final double? temps;
   final Chanson? chanson;
@@ -151,9 +171,9 @@ class TroupeDessinee extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
-        final s = c.biggest, t = temps ?? 0, ch = chanson, b = ch == null ? 0.0 : (t - ch.phase) * ch.tempo / 60, i = ch == null || temps == null ? -1 : ch.rang(t);
+        final s = c.biggest, t = temps ?? 0, ch = chanson, b = ch == null ? 0.0 : ch.battement(t), i = ch == null || temps == null ? -1 : ch.rang(t);
         final qui = i < 0 ? null : ch!.phrases[i].qui, prof = qui == Chanteur.prof ? ch!.profDe(i).id : null;
-        final derriere = [for (final id in const ['souris', 'ours', 'loup', 'petitpois', 'orange', 'faon']) Equipe.de(id)], devant = <Personnage>[copainsDeScene()[0], Equipe.de('riko'), ...copainsDeScene().skip(1)];
+        final derriere = [if (!noel) for (final id in const ['souris', 'ours', 'loup', 'petitpois', 'orange', 'faon']) Equipe.de(id)], devant = <Personnage>[copainsDeScene()[0], Equipe.de('riko'), ...copainsDeScene().skip(1)];
         final h = min(s.height * .3, s.width * .56), sol = s.height * .7;
         Widget un(Personnage p, int k, double x, double y, double haut) {
           final chante = qui == Chanteur.tous || (qui == Chanteur.riko && p.id == 'riko') || (qui == Chanteur.copains && p is Eleve) || p.id == prof;
@@ -167,12 +187,13 @@ class TroupeDessinee extends StatelessWidget {
             child: Transform(
               alignment: Alignment.bottomCenter,
               transform: Matrix4.rotationZ(a)..scaleByDouble(miroir, 1, 1, 1),
-              child: Image.asset(p.image, fit: BoxFit.contain, alignment: Alignment.bottomCenter, excludeFromSemantics: true),
+              child: Image.asset(noel && p.id == 'riko' ? 'assets/fetes/riko-pere-noel.webp' : p.image, fit: BoxFit.contain, alignment: Alignment.bottomCenter, excludeFromSemantics: true),
             ),
           );
         }
 
         return Stack(clipBehavior: Clip.none, children: [
+          if (noel) Positioned(left: 0, right: 0, top: sol - h * 1.62 - sin(b * pi).abs() * h * .08, height: h * 1.1, child: Transform.scale(scale: qui == Chanteur.prof ? 1.1 : 1, child: Image.asset('assets/fetes/lutins.webp', fit: BoxFit.contain, excludeFromSemantics: true))),
           for (final (k, p) in derriere.indexed) un(p, k + 4, s.width * (k + .5) / derriere.length, sol - h * .5, h * .78),
           for (final (k, p) in devant.indexed) un(p, k, s.width * (k + .5) / devant.length, sol, h * (p.id == 'riko' ? 1.08 : .95)),
           if (qui != null)
@@ -206,14 +227,14 @@ class ParolesChantees extends StatelessWidget {
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 2),
           decoration: BoxDecoration(color: couleur, borderRadius: BorderRadius.circular(20)),
-          child: Text(p == null ? 'Un pas de plus' : p.qui == Chanteur.prof ? chanson.profDe(i).nom : p.qui.nom, style: style.copyWith(fontSize: 16, color: Colors.white)),
+          child: Text(p == null || p.qui == Chanteur.personne ? chanson.titre : p.qui == Chanteur.prof ? chanson.profDe(i).nom : p.qui.nom, style: style.copyWith(fontSize: 16, color: Colors.white)),
         ),
         const SizedBox(height: 6),
-        if (p == null)
-          Text('♪  ♪  ♪', style: style.copyWith(color: couleur))
+        if (p == null || p.texte.isEmpty)
+          Row(mainAxisSize: MainAxisSize.min, children: [for (var n = 0; n < 3; n++) Transform.translate(offset: Offset(0, 4 * sin(temps * 6 + n)), child: Icon(Icons.music_note_rounded, size: 32, color: couleur))])
         else
           Text.rich(TextSpan(children: [TextSpan(text: p.texte.substring(0, n), style: TextStyle(color: couleur)), TextSpan(text: p.texte.substring(n))]), textAlign: TextAlign.center, style: style),
-        if (suite != null) ...[const SizedBox(height: 4), Text(suite.texte, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, color: Color(0xFF5B6779)))],
+        if (suite != null && suite.texte.isNotEmpty) ...[const SizedBox(height: 4), Text(suite.texte, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, color: Color(0xFF5B6779)))],
       ]),
     );
   }

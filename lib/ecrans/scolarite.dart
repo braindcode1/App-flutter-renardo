@@ -3,15 +3,21 @@ import 'package:flutter/material.dart';
 import '../app/rappels.dart';
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/passage.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
 import '../data/scolarite.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
+import '../widgets/ecouter.dart';
+import '../widgets/voix.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/saisie_code.dart';
+import 'cahier.dart';
 import 'enfants.dart';
+import 'fete_classe.dart';
 
 /// La couleur de chaque classe, la même partout.
 Color couleurDeClasse(NiveauScolaire n) => const [Couleurs.orange, Couleurs.vert, Couleurs.bleu, Couleurs.rouge, Couleurs.sapin, Couleurs.violet][n.index];
@@ -125,6 +131,8 @@ class EcranQuiJoue extends StatelessWidget {
                     const Renardeau('applaudit', hauteur: 130),
                     Text('Qui joue ?', style: Theme.of(context).textTheme.headlineLarge),
                     const Text('Touche ton portrait pour aller dans ta classe.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
+                    const SizedBox(height: 8),
+                    const BoutonEcouter('Qui joue aujourd\'hui ? Touche ton portrait pour aller dans ta classe !', clip: 'qui-joue'),
                     const SizedBox(height: 20),
                     LayoutBuilder(
                       builder: (context, c) => Wrap(alignment: WrapAlignment.center, spacing: 14, runSpacing: 14, children: [
@@ -167,6 +175,7 @@ typedef _Suite = ({String cle, NiveauScolaire niveau, String titre, String texte
 List<_Suite> _suites(NiveauScolaire n) => [
       if (n.suivant case final s?) (cle: 'monter', niveau: s, titre: 'Passer en ${s.nom}', texte: 'La suite normale du programme.', icone: Icons.arrow_upward_rounded),
       if (n.suivant?.suivant case final s?) (cle: 'sauter', niveau: s, titre: 'Sauter une classe : ${s.libelle}', texte: 'Les cours de ${n.suivant!.nom} restent ouverts pour vérifier.', icone: Icons.keyboard_double_arrow_up_rounded),
+      if (n.suivant == null) (cle: 'finir', niveau: n, titre: 'Fêter la fin de la sixième', texte: 'Les cours de cinquième arriveront plus tard. Tout reste ouvert.', icone: Icons.celebration_rounded),
       (cle: 'refaire', niveau: n, titre: 'Refaire ${n.avecArticle}', texte: 'Riko repropose les leçons à consolider. Étoiles et cartes gardées.', icone: Icons.replay_rounded),
     ];
 
@@ -265,7 +274,7 @@ class EcranScolarite extends StatelessWidget {
                   Text('Changer de classe', style: t.titleLarge),
                   const SizedBox(height: 8),
                   for (final s in _suites(n))
-                    if (n.suivant != null || s.cle != 'refaire') _BoutonSuite(suite: s, onTap: () => _appliquer(context, p, s)),
+                    if (s.cle != 'finir') _BoutonSuite(suite: s, onTap: () => _appliquer(context, p, s)),
                   if (n.suivant == null) const Text('La sixième est la dernière classe pour le moment. Les cours de cinquième arriveront plus tard.', style: TextStyle(fontWeight: FontWeight.w600)),
                   const SizedBox(height: 14),
                   Text('Son chemin', style: t.titleLarge),
@@ -292,6 +301,20 @@ class EcranScolarite extends StatelessWidget {
                       child: RappelDeJuin(progres: progres),
                     ),
                   ],
+                  if (progres.profilActif == id)
+                    for (final f in progres.fetesVecues) ...[
+                      const SizedBox(height: 12),
+                      Carte(
+                        padding: EdgeInsets.zero,
+                        child: ListTile(
+                          key: Key('revoir-fete-${f.niveau.name}'),
+                          leading: Icon(Icons.celebration_rounded, color: couleurDeClasse(f.niveau), size: 32),
+                          title: Text('Revoir la fête de ${f.niveau.nom}', style: t.titleMedium),
+                          trailing: const Icon(Icons.play_circle_fill_rounded, color: Couleurs.orange, size: 34),
+                          onTap: () => FeteDeClasse.montrer(context, AnneeFinie(Album(contenu, progres), f.niveau), f.vers),
+                        ),
+                      ),
+                    ],
                 ],
               ]),
             ),
@@ -329,7 +352,7 @@ class CartePassage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = progres.niveauScolaire, s = progres.passagePour(progres.profilActif);
-    if (n == null || s == null) return const SizedBox.shrink();
+    if (n == null || (s == null && !progres.finDeSixieme(progres.profilActif))) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(top: 14),
       child: Carte(
@@ -344,10 +367,10 @@ class CartePassage extends StatelessWidget {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('Tu as fini ${n.avecArticle} !', style: Theme.of(context).textTheme.titleLarge),
-              Text('Viens voir ce qui t\'attend : ${s.avecArticle}.', style: const TextStyle(fontWeight: FontWeight.w700)),
+              Text('Viens voir la grande fête qui t\'attend !', style: const TextStyle(fontWeight: FontWeight.w700)),
             ]),
           ),
-          const Icon(Icons.chevron_right_rounded, color: Couleurs.orange, size: 34),
+          const BoutonEcouter('Tu as fini ton année ! Viens voir la grande fête qui t\'attend.', clip: 'classe-finie', taille: 46),
         ]),
       ),
     );
@@ -367,6 +390,13 @@ class EcranPassage extends StatefulWidget {
 class _EcranPassageState extends State<EcranPassage> {
   late final ancien = widget.progres.niveauScolaire!;
   NiveauScolaire? nouveau;
+  bool fini = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.progres.lectureAuto) Voix.instance.direClip('classe-suite');
+  }
 
   Future<void> _choisir() async {
     if (!await accordAdulte(context, widget.progres, raison: 'La classe est choisie par un adulte.') || !mounted) return;
@@ -386,8 +416,19 @@ class _EcranPassageState extends State<EcranPassage> {
       ),
     );
     if (s == null) return;
-    await widget.progres.passerEn(widget.progres.profilActif, s.niveau);
-    if (mounted) setState(() => nouveau = s.niveau);
+    final p = widget.progres, annee = AnneeFinie(Album(widget.contenu, p), ancien), vers = s.cle == 'finir' ? null : s.niveau;
+    await p.feterClasse(ancien, vers, parfaite: annee.parfaite);
+    await p.passerEn(p.profilActif, s.niveau);
+    if (!mounted) return;
+    setState(() {
+      nouveau = s.niveau;
+      fini = vers == null;
+    });
+    final suite = await FeteDeClasse.montrer(context, annee, vers);
+    if (!mounted || suite == null) return;
+    if (suite == 'livre') return EcranCahier.ouvrir(context, p, ancien);
+    Navigator.of(context).pop();
+    widget.versClasse();
   }
 
   @override
@@ -413,7 +454,7 @@ class _EcranPassageState extends State<EcranPassage> {
                   Entree(
                     ordre: 1,
                     child: Text(
-                      n == null ? 'Bravo$prenom !' : refait ? 'On continue ensemble !' : 'Bienvenue en ${n.nom} !',
+                      n == null ? 'Bravo$prenom !' : fini ? 'Bravo, la sixième est finie !' : refait ? 'On continue ensemble !' : 'Bienvenue en ${n.nom} !',
                       textAlign: TextAlign.center,
                       style: t.headlineLarge!.copyWith(color: couleur),
                     ),
@@ -441,7 +482,7 @@ class _EcranPassageState extends State<EcranPassage> {
                       ),
                     ),
                     const SizedBox(height: 20),
-                    GrosBouton(key: const Key('choisir-suite'), texte: 'Et maintenant ?', sousTexte: 'Un adulte choisit ta classe', icone: Icons.family_restroom_rounded, couleur: Couleurs.orange, hauteur: 86, onTap: _choisir),
+                    GrosBouton(key: const Key('choisir-suite'), texte: 'Ma grande fête !', sousTexte: 'Un adulte choisit d\'abord ta classe', icone: Icons.celebration_rounded, couleur: Couleurs.orange, hauteur: 86, onTap: _choisir),
                   ] else
                     GrosBouton(
                       key: const Key('voir-classe'),
@@ -502,7 +543,7 @@ class CarteChoisirClasse extends StatelessWidget {
               const Text('Avec un adulte, choisis-la : tes leçons et tes jeux passent devant.', style: TextStyle(fontWeight: FontWeight.w700)),
             ]),
           ),
-          const Icon(Icons.chevron_right_rounded, color: Couleurs.orange, size: 34),
+          const BoutonEcouter('Quelle est ta classe ? Choisis-la avec un adulte : tes leçons et tes jeux passeront devant.', clip: 'classe-choisir', taille: 46),
         ]),
       );
 }
