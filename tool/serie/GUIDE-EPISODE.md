@@ -49,3 +49,10 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 
 ## Tenir un objet dans la main
 `objet('cuillere_s03e01', [0, 0], { h: .42, sur: 'noe', main: 'G', bat: [.3, 2.6] })` : l'objet suit la main (`D` droite, `G` gauche) ; `prise` = où on le tient depuis le bas, `penche`, `bat` = il tape entre ces deux secondes. Déclarer l'objet après celui qui le tient, et donner au personnage un geste des bras (`S_Parle2`, `S_Tend`).
+
+## Des objets qui suivent l'histoire (saison 4)
+- Un objet peut changer d'état sans une seule seconde écrite en dur : dans `objets.js`, lire `etat_s04(x, u)` ; dans le scénario, `{ humeur: 'porte', est: 'ouvre' }`. Quand les vraies voix changent les durées, rien n'est à recaler.
+- **Écho** : `objet('echo_s04e01', place, { h: .92, tetu: false, borne: 62 })`. Son écran suit `humeur` : content, joie, surpris, triste, pense, dort, coeur, sur (très sûre d'elle), pixels, ou un mot (`'=BONJOUR'`).
+- **La voix d'Écho** est celle de Noé passée dans un filtre (`FILTRES`, `decouper.py`) : aucun crédit de plus. Ses 80 petites phrases gratuites sont `avatar-robot-*`. Noé et Écho dans le même épisode : deux enregistrements, départagés par leur texte.
+- `teinte: '#2f7bff'` donne une autre couleur à un petit animal (le chien bleu de s04e05).
+- `cours-NN` qui contiennent « I.A. » : l'écrire « IA » dans le dialogue et compter les phrases comme si c'était un seul mot.

@@ -39,6 +39,11 @@ export const COMEDIENS = {
   Ampoule: { surnom: 'Elle s\'allume avant de réfléchir', id: 'ampoule', fait: p => objet('ampoule_s03e03', p, { h: .85, allume: 0, joie: 0, borne: 45, tetu: false, dodo: 1.8 }), decor: ['musee', .56], ton: 'nuit', saute: .14 },
   Lupo: { surnom: 'Le professeur qui aime les vieilles choses', id: 'lupo', fait: p => prof('loup', p), geste: 'Saluer', decor: ['musee', .56] },
   'Boîte': { surnom: 'Elle boite quand il lui manque un outil', id: 'boite', fait: p => objet('boiteoutils_s03e04', p, { h: .7, droite: 1, joie: 0, borne: 45, tetu: false, dodo: 1.6 }), decor: ['forge', .57], saute: .16 },
+  'Écho': { surnom: 'La machine qui dit bonjour aux marteaux', id: 'echo', fait: p => objet('echo_s04e01', p, { h: .92, borne: 45, tetu: false, humeur: 'joie' }), decor: ['forge', .57], saute: .12 },
+  'Dame de fer': { surnom: 'La tour qui a vu la mer', id: 'dame-de-fer', fait: p => objet('tour_s04e03', p, { h: 2.1, sac: 1, joie: 0, borne: 30, tetu: false }), decor: ['mer', .6], saute: .05 },
+  Flocon: { surnom: 'Le petit manchot qui cherchait des amis', id: 'flocon', fait: p => bete('manchot', .75, p, { humeur: 'joie' }), geste: 'Coucou_Deux_Mains', decor: ['bibliotheque', .57] },
+  Dromadaire: { surnom: 'On lui a parlé d\'une plage', id: 'dromadaire', fait: p => bete('dromadaire', 1.1, p, { humeur: 'joie' }), geste: 'Danse_Twist', decor: ['bibliotheque', .57] },
+  Rocky: { surnom: 'Le gardien du pont', id: 'rocky', fait: p => prof('raton', p), geste: 'Fort', decor: ['ville', .57] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })
