@@ -135,6 +135,14 @@ void main() {
     expect(fusion.manquantsSaison(1), 29);
   });
 
+  test('dans une mission, le film ne montre que l\'histoire : ni la chanson d\'ouverture, ni le générique', () {
+    final v = Histoires(jsonEncode(catalogue(['s01e01']))).parId('s01e01')!.film!;
+    const s = Duration(seconds: 1);
+    expect(v.histoire(s * 218), (debut: s * 46, fin: s * 186));
+    expect(Film(v.video, const [46, 127]).histoire(s * 145), (debut: s * 46, fin: s * 127), reason: 'un film sans annonce, d\'après le catalogue');
+    expect(v.histoire(s * 60).debut, Duration.zero, reason: 'un film trop court reste entier');
+  });
+
   test('un épisode ajouté sur le site arrive sans mise à jour, et reste là sans Internet', () async {
     final d = Directory.systemTemp.createTempSync('histoires'), neuf = catalogue(['s01e01', 's01e02', 's01e03']);
     neuf['version'] = 999912312359;

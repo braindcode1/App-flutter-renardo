@@ -528,9 +528,14 @@ void main() {
       for (final m in matieres) {
         expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
-      // la porte de l'aventure ouvre l'accueil ; la suite est juste dessous
-      expect(find.byKey(const Key('aventure')), findsOneWidget);
-      await t.scrollUntilVisible(find.byKey(const Key('jouer')), 200, scrollable: find.byType(Scrollable).first);
+      // « Bonjour » tout en haut, puis les six étapes du chemin, dans l'ordre
+      double y(Finder f) => t.getTopLeft(f).dy;
+      expect(y(find.text('Bonjour\u00a0!')), lessThan(60));
+      expect(y(find.byKey(const Key('jouer'))), greaterThan(y(find.byKey(const Key('etape-1')))));
+      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'ouvrir-recre', 'ouvrir-cantine', 'album'].indexed) {
+        await t.scrollUntilVisible(find.byKey(Key('etape-${i + 1}')), 250, scrollable: find.byType(Scrollable).first);
+        expect(find.descendant(of: find.byKey(Key('etape-${i + 1}')), matching: find.byKey(Key(cle), skipOffstage: false), skipOffstage: false), findsOneWidget, reason: 'étape ${i + 1}');
+      }
       // une matière ouvre ses seules leçons
       await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(const Key('matiere-maths')));
@@ -542,7 +547,7 @@ void main() {
       await t.pageBack();
       await t.pumpAndSettle();
       // un jeu fermé mène à la salle de jeux
-      await t.scrollUntilVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')), 300, scrollable: find.byType(Scrollable).first);
+      await t.scrollUntilVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')), -300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
       await t.pumpAndSettle();
       await t.tap(find.byKey(Key('accueil-jeu-${jeux.first.id}')));

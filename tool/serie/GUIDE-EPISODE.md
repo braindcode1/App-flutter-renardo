@@ -47,6 +47,8 @@ L'application lit `/serie/catalogue.json` sur le site : dès qu'un film y est, l
 5. Les films, par quatre ou cinq : un zip sans compression avec `serie-*.mp4` et `teaser-*.mp4` (250 Mo au plus). Outils Lovable, projet `03ffc2bc-dfc6-4646-8fc3-5914e4dbedd2` : `get_file_upload_url`, envoi du fichier à l'adresse reçue (PUT, avec les en-têtes reçus), puis `send_message` (`wait: false`) : « Range chaque vidéo du zip comme asset du projet, sans la modifier, sous `src/assets/serie/<nom du fichier>.asset.json`. Ne change rien d'autre. » Attendre avec `get_message` que ce soit fini.
 6. Attendre une minute après le dernier envoi (Lovable doit le recevoir), `deploy_project`, attendre encore une minute, puis ouvrir `https://renardeau-aventure-apprend.lovable.app/serie/catalogue.json` : l'épisode doit avoir `film`, `teaser` et `images`. Un épisode n'est livré que quand cette page le montre ; sinon, republier une fois.
 
+Dans les missions du jeu, l'application ne montre que l'histoire : elle passe les 46 premières secondes (la chanson) et les 32 dernières (« À dimanche », le générique, l'annonce). Un film monté sans l'annonce d'un épisode suivant (dernier d'une saison) doit être ajouté à `HISTOIRE_SEULE` dans `src/lib/histoires.ts` du site : `[46, durée du film − 18]`.
+
 ## Tenir un objet dans la main
 `objet('cuillere_s03e01', [0, 0], { h: .42, sur: 'noe', main: 'G', bat: [.3, 2.6] })` : l'objet suit la main (`D` droite, `G` gauche) ; `prise` = où on le tient depuis le bas, `penche`, `bat` = il tape entre ces deux secondes. Déclarer l'objet après celui qui le tient, et donner au personnage un geste des bras (`S_Parle2`, `S_Tend`).
 
