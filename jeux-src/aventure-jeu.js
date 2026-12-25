@@ -8,6 +8,7 @@ import { ARTEFACTS, emplacements } from './aventure-piste.js';
 import { KARTS, PRIX, EQUIPEMENT } from './aventure-kart.js';
 import { musique } from './aventure-musique.js';
 import { sons } from './circuit-sons.js';
+import { poserVitrine } from './aventure-cartes-ile.js';
 
 const $ = (s) => document.querySelector(s);
 const ARC = ['#ff6b6b', '#ffb347', '#ffe35c', '#7fe08a', '#5cb8ff', '#b48cff'];
@@ -187,6 +188,7 @@ export function creerJeu(S) {
     const lieux = emplacements(reglages.r);
     await Promise.all(Object.entries(reglages.poses).map(async ([k, v]) => {
       const p = lieux[k], [genre, id] = v.split(':'); if (!p) return;
+      if (genre === 'carte') return poserVitrine(S, plan, p, id);
       if (genre === 'jeu') {
         const j = (S.donnees.mesJeux || []).find((x) => x.id === id); if (!j) return; const t = await new THREE.TextureLoader().loadAsync(`/affiches/affiche-${id}.webp`).catch(() => null); if (S.monde.plan !== plan) return; if (t) t.colorSpace = THREE.SRGBColorSpace;
         const g = S.panneau(t); S.poser(g, p.x, p.z, p.cap); S.mur(p.x, p.z, 1.6); S.objet(p.x + Math.sin(p.cap) * 1.6, p.z + Math.cos(p.cap) * 1.6, 3, ['Jouer', j.titre], () => { sons.turbo(); setTimeout(() => S.envoyer('jeu', { id }), 350); }, { icone: 'jeu', type: 'jeu' }); return;

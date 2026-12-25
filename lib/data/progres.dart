@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -109,6 +111,30 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Les réglages du monde des éléments, changés sans en sortir (jeux-src/aventure-reglages.js). Au début, un enfant qui avait coupé les
+  /// bruitages garde ce silence, mais il entend la voix de Riko : elle ne dépend plus d'eux.
+  Map<String, Object?> get reglagesAventure {
+    Object? garde;
+    try {
+      garde = jsonDecode(_prefs.getString('aventure_reglages_v1') ?? '{}');
+    } on FormatException {
+      garde = null;
+    }
+    final fond = sonsCircuit ? 1 : 0;
+    return {'voix': 1, 'musique': fond, 'fond': fond, ...trierReglages(garde)};
+  }
+
+  /// Des volumes de 0 à 1 et des choix oui ou non ; tout le reste est ignoré.
+  static Map<String, Object?> trierReglages(Object? r) => {
+        if (r is Map) ...{
+          for (final k in const ['voix', 'musique', 'fond', 'sens'])
+            if (r[k] case final num v when v >= 0 && v <= 1) k: v,
+          for (final k in const ['pencher', 'vue', 'gauche', 'vibre'])
+            if (r[k] case final bool v) k: v,
+        },
+      };
+  Future<void> garderReglagesAventure(Object? r) => _prefs.setString('aventure_reglages_v1', jsonEncode(trierReglages(r)));
+
   /// Renardeau lit les textes tout seul à l'ouverture d'un écran.
   bool get lectureAuto => _prefs.getBool(_cleVoix) ?? true;
   Future<void> changerLectureAuto(bool v) async {
@@ -214,7 +240,7 @@ class Progres extends ChangeNotifier {
   }
 
   Future<void> toutEffacer() async {
-    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1']) {
+    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1']) {
       await _prefs.remove(cle(c));
     }
     await _prefs.remove(cle(_cleJeux));

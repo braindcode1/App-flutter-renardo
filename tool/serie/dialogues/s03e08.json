@@ -1,0 +1,62 @@
+{
+ "titre": "L'éléphant au sixième étage",
+ "lecon": 290,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un éléphant veut monter au sixième étage.",
+  "n1": "Un éléphant a rendez-vous au sixième étage. Il n'est pas en retard. Pour l'instant.",
+  "n2": "L'ascenseur a peur de lui. L'escalier aussi, mais il ne dit rien.",
+  "n3": {
+   "texte": "Avec une poulie fixe, tu tires vers le bas et la charge monte.",
+   "voix": "cours-290",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Avec plusieurs poulies, tu forces moins, mais tu tires plus de corde.",
+   "voix": "cours-290",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Ils tiraient quatre mètres de corde. L'éléphant montait d'un mètre. Personne n'était pressé, sauf le soleil.",
+  "n6": "Le soleil s'est couché à l'heure. L'éléphant était là. Il n'a pas parlé pendant longtemps."
+ },
+ "Éléphant": {
+  "e1": "J'ai rendez-vous avec le coucher du soleil. D'en bas, je ne vois que des genoux.",
+  "e2": "Je peux rentrer le ventre, si ça aide.",
+  "e3": "Oh… Je monte ! Ne regardez pas mes pieds.",
+  "e4": "C'est grand, le monde. Moi qui croyais que c'était moi."
+ },
+ "Ascenseur": {
+  "a1": "Deux personnes, maximum. Vous êtes combien, là-dedans ?",
+  "a2": "Désolé. Je suis complet. Depuis que je vous ai vu."
+ },
+ "Lina": {
+  "l1": "Une corde, une roue avec un creux… C'est une poulie !",
+  "l2": "Et si on mettait plusieurs poulies ?",
+  "l3": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l4": {
+   "texte": "On fait équipe ?",
+   "voix": "avatar-fille-equipe"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Pouêt ! Un éléphant !",
+   "voix": "avatar-garcon-elephant"
+  },
+  "o2": "Je tire, je tire… et c'est moi qui monte !",
+  "o3": {
+   "texte": "Youpi !",
+   "voix": "avatar-garcon-youpi"
+  },
+  "o4": "La citrouille est montée. L'éléphant, c'est pareil… en plus rond."
+ },
+ "Solène": {
+  "s1": "Bonsoir, soleil. Bonsoir, éléphant."
+ }
+}

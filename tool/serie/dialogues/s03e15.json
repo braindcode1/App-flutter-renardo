@@ -1,0 +1,57 @@
+{
+ "titre": "Le mode d'emploi du géant",
+ "lecon": 281,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un géant s'est cousu à son rideau.",
+  "n1": "Un géant coud un bouton. Son aiguille mesure un mètre. Sa notice, trois lignes.",
+  "n2": "Il ne l'a pas lue. Il est maintenant cousu à son rideau.",
+  "n3": {
+   "texte": "Certains objets coupent, brûlent ou marchent à l'électricité.",
+   "voix": "cours-281",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "En cas de doute, je demande toujours à un adulte.",
+   "voix": "cours-281",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": {
+   "texte": "Je porte les ciseaux fermés, pointes vers le bas.",
+   "voix": "quiz-281-2"
+  },
+  "n6": "On l'a décousu, point par point. Il y en avait trois cent deux. Il les avait bien faits.",
+  "n7": "Il a enfin lu la première ligne. Elle disait : éloignez le rideau."
+ },
+ "Géant": {
+  "g1": "Une notice ? Je suis grand. Les grands savent tout.",
+  "g2": "Je crois que je viens d'épouser le rideau.",
+  "g3": "Mais je suis un adulte ! Moi, je demande à qui ?",
+  "g4": "Ligne deux : mettez un dé. Oh. Voilà pourquoi ça piquait."
+ },
+ "Lina": {
+  "l1": "On lit la notice, on protège ses doigts, on range ses outils. Dans l'ordre !",
+  "l2": "À quelqu'un qui a lu la notice !",
+  "l3": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  }
+ },
+ "Noé": {
+  "o1": "Il a une très belle cape. Avec une fenêtre au bout.",
+  "o2": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  },
+  "o3": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  }
+ },
+ "Solène": {
+  "s1": "Même les géants commencent par la ligne un."
+ }
+}

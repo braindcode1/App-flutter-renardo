@@ -15,7 +15,7 @@ export const STYLES = {
   air: { haut: '#3b3a86', bas: '#dd8f96', brume: '#dd8f96', herbe: ['#8fd3a0', '#66b58f'], chemin: '#f7e6c4', roche: '#8b7fb0', mer: '#f6d9ec', soleil: '#ffe0d0', element: '#7b52d6' },
   harmonie: { haut: '#6b8df0', bas: '#f0bd84', brume: '#f0bd84', herbe: ['#8fd35f', '#5fb95a'], chemin: '#f6dfae', roche: '#a08a78', mer: '#ffeef2', soleil: '#fff0d0', element: '#e0446a' },
 };
-export const COULEURS = { ile: '#2e8b57', terre: '#3f8f3a', feu: '#d9481c', eau: '#1b77c9', vent: '#12908a', air: '#7b52d6', harmonie: '#e0446a' };
+export const COULEURS = { ile: '#2e8b57', terre: '#3f8f3a', feu: '#d9481c', eau: '#1b77c9', vent: '#12908a', air: '#7b52d6', harmonie: '#e0446a', gourmand: '#e07a1f' };
 
 const mats = new Map();
 /** Une matière mate partagée par couleur. */

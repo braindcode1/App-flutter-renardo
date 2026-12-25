@@ -1,0 +1,55 @@
+{
+ "titre": "La recette qui perdait ses étapes",
+ "lecon": 292,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un robot épluche une casserole.",
+  "n1": "Pour faire un œuf à la coque, il faut d'abord un œuf. Cela semble évident. Ça ne l'est pas pour tout le monde.",
+  "n2": "Le robot Toque avait toutes les étapes. Un courant d'air les a mélangées. Il les a suivies quand même.",
+  "n3": {
+   "texte": "Un algorithme est une suite d'instructions rangées dans un ordre précis.",
+   "voix": "cours-292",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Une recette de cuisine est un algorithme !",
+   "voix": "cours-292",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Trois minutes, c'est long, quand on regarde un œuf. L'œuf, lui, n'a rien dit.",
+  "n6": "L'œuf était parfait. La casserole a demandé un pansement. On lui en a mis deux."
+ },
+ "Toque": {
+  "t1": "Étape un : attendre trois minutes. Étape deux : éplucher la casserole.",
+  "t2": "J'obéis à la recette. Personne ne m'a dit que la recette était fausse.",
+  "t3": "L'eau d'abord. Puis l'œuf. Puis j'attends. Oh ! C'est beaucoup plus logique."
+ },
+ "Casserole": {
+  "c1": "Monsieur ! On n'épluche pas une dame !",
+  "c2": "Un pansement. Avec des petites fleurs, si possible."
+ },
+ "Lina": {
+  "l1": "Il ne se trompe pas. Il suit les étapes. C'est l'ordre qui est faux !",
+  "l2": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-fille-bon-appetit"
+  }
+ },
+ "Noé": {
+  "o1": "Moi, un jour, j'ai mis mes chaussures avant mes chaussettes.",
+  "o2": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Solène": {
+  "s1": "Une chose après l'autre. Même la tendresse."
+ }
+}

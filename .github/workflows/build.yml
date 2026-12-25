@@ -44,13 +44,19 @@ jobs:
         run: |
           npm ci
           npm run build
-          git diff --exit-code -- ../assets/jeux/jeu.bundle.js
+          git diff --exit-code -- ../assets/jeux/jeu.bundle.js ../assets/jeux/scene-aventure.bundle.js
+          node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test aventure-*.test.mjs
 
       - name: Dépendances
         run: flutter pub get
 
       - name: Analyse
         run: flutter analyze --no-fatal-infos
+
+      - name: Cohérence du catalogue des 750 ateliers
+        run: |
+          python3 tool/generer_ateliers.py
+          git diff --exit-code -- lib/data/ateliers_complements.dart
 
       - name: Tests
         run: flutter test
@@ -70,11 +76,18 @@ jobs:
       - name: APK de test
         run: |
           mkdir -p dist
-          flutter build apk --release --flavor internet --build-number=${{ github.run_number }}
+          version=$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)
+          flutter build apk --release --flavor internet --build-number=${{ github.run_number }} --dart-define="APP_VERSION=$version"
           cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
           cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
       # Les symboles de débogage (37 Mo) sont rangés à part et le bundle est signé de nouveau : au-delà de 500 Mo environ, l'envoi à Google Play est refusé (erreur 413).
+      - name: Compression AAB sans perte
+        if: env.HAS_KEYSTORE == 'true'
+        run: |
+          python3 -c 'import ctypes.util; assert ctypes.util.find_library("deflate")' || { sudo apt-get update && sudo apt-get install -y libdeflate0; }
+          python3 tool/test_recompresser_aab.py
+
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
         env:
@@ -82,7 +95,8 @@ jobs:
           CLE: ${{ secrets.ANDROID_KEY_PASSWORD }}
           ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
         run: |
-          flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }}
+          version=$(sed -n 's/^version: *\([^+]*\).*/\1/p' pubspec.yaml)
+          flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }} --dart-define="APP_VERSION=$version"
           cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
           bash tool/alleger-aab.sh dist/renardeau-payant.aab android/app/upload-keystore.jks symboles.zip
           test "$(stat -c %s dist/renardeau-payant.aab)" -lt 500000000 || { echo "::error::Le bundle dépasse 500 Mo : l'envoi à Google Play sera refusé"; exit 1; }
@@ -95,6 +109,16 @@ jobs:
         with:
           name: renardeau
           path: dist/
+
+      # Un AAB trop lourd ne doit pas rendre inaccessible l'APK de test déjà construit.
+      - name: APK de test en cas de blocage AAB
+        if: failure() && github.event_name == 'pull_request' && hashFiles('dist/renardeau.apk') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: renardeau-apk-test
+          path: |
+            dist/renardeau.apk
+            dist/renardeau.apk.sha256
 
       - uses: actions/upload-artifact@v4
         if: env.HAS_KEYSTORE == 'true'

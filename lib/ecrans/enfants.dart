@@ -109,7 +109,7 @@ class EcranEnfants extends StatelessWidget {
         body: ListenableBuilder(
           listenable: progres,
           builder: (context, _) => Colonne(child: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
-            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps.', style: Theme.of(context).textTheme.bodyMedium),
+            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps. La classe choisie adapte les conseils de Riko, sans fermer les autres cours.', style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 14),
             for (final p in progres.profils) ...[
               Carte(
@@ -122,6 +122,21 @@ class EcranEnfants extends StatelessWidget {
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(p.nom, style: Theme.of(context).textTheme.titleLarge),
                       Text(p.id == progres.profilActif ? 'Joue en ce moment' : 'En attente de son tour', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
+                      DropdownButton<String>(
+                        key: Key('niveau-${p.rang}'),
+                        value: p.niveau?.name ?? 'libre',
+                        isExpanded: true,
+                        items: [
+                          const DropdownMenuItem(value: 'libre', child: Text('Tous les niveaux')),
+                          for (final n in NiveauScolaire.values)
+                            DropdownMenuItem(value: n.name, child: Text('Classe : ${n.libelle}')),
+                        ],
+                        onChanged: (id) {
+                          if (id == null) return;
+                          final niveau = NiveauScolaire.values.where((n) => n.name == id).firstOrNull;
+                          progres.changerNiveauScolaire(p.id, niveau);
+                        },
+                      ),
                     ]),
                   ),
                   IconButton(

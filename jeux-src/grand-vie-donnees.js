@@ -1,0 +1,95 @@
+// Ce que disent les habitants, les coffres et les maisons du Grand Monde. Les voix : assets/voix/contes/vie-<nom>.mp3, la liste dans grand-voix.js.
+/** Six coffres par pays : [question, bonne réponse, autre, autre, ce qu'on retient]. Les réponses sont mélangées à l'écran. */
+export const QUESTIONS = {
+  terre: [
+    ["Qu'est-ce qu'une plante boit par ses racines ?", "De l'eau", 'Du lait', 'De la lumière', "Les racines boivent l'eau du sol. La lumière, ce sont les feuilles qui l'attrapent."],
+    ['Combien de pattes a une araignée ?', 'Huit', 'Six', 'Dix', "Huit pattes : ce n'est pas un insecte. Les insectes en ont six."],
+    ['De quel côté le Soleil se lève-t-il ?', "À l'est", "À l'ouest", 'Au nord', "Il se lève à l'est et se couche à l'ouest."],
+    ['Avec quoi dessinait-on dans les grottes ?', 'De la terre et du charbon', 'Des feutres', 'Des craies de cire', "Avec du charbon et de l'ocre, une terre rouge ou jaune."],
+    ["Le plus souvent, avec quelle céréale fait-on le pain ?", 'Le blé', 'Le riz', 'Le maïs', 'On écrase les grains de blé : cela donne la farine.'],
+    ['Quel est le plus long fleuve de France ?', 'La Loire', 'La Seine', 'Le Rhône', 'La Loire parcourt environ mille kilomètres.'],
+  ],
+  eau: [
+    ["Dehors, il fait moins cinq degrés. L'eau de la flaque…", 'gèle', 'bout', 'devient chaude', "L'eau gèle à zéro degré, et elle bout à cent degrés."],
+    ['Combien font sept fois huit ?', '56', '54', '64', 'Sept fois sept font quarante-neuf. Encore sept : cinquante-six.'],
+    ['Combien faut-il de billets de cinq euros pour faire vingt euros ?', 'Quatre', 'Cinq', 'Trois', 'Cinq, dix, quinze, vingt : quatre billets.'],
+    ['Quelle est la moitié de cinquante ?', '25', '20', '30', 'Vingt-cinq et vingt-cinq font cinquante.'],
+    ["Je ne suis pas d'accord avec un ami. Que faire ?", "L'écouter et en parler", 'Crier plus fort', 'Ne plus lui parler', "On peut ne pas être d'accord et rester amis."],
+    ['Combien de côtés a un triangle ?', 'Trois', 'Quatre', 'Cinq', 'Trois côtés, et trois angles aussi.'],
+  ],
+  vent: [
+    ['Un cheval, des…', 'chevaux', 'chevals', 'cheveaux', 'Beaucoup de mots en « al » font « aux » au pluriel.'],
+    ['En anglais, que veut dire « cat » ?', 'Le chat', 'Le chapeau', 'La voiture', 'Le chapeau, c\'est « hat ». La voiture, c\'est « car ».'],
+    ['En espagnol, que veut dire « gracias » ?', 'Merci', 'Bonjour', 'Au revoir', 'Bonjour se dit « hola », et au revoir « adiós ».'],
+    ['Dans le conte, de quelle couleur est le chaperon ?', 'Rouge', 'Bleu', 'Vert', "Le Petit Chaperon rouge va voir sa grand-mère."],
+    ['Combien de cordes a un violon ?', 'Quatre', 'Six', 'Huit', "Quatre cordes. La guitare, elle, en a six d'habitude."],
+    ['Le chien dort. Quel mot est le verbe ?', 'dort', 'chien', 'le', "Le verbe dit ce que fait le chien : il dort."],
+  ],
+  feu: [
+    ['Du bleu et du jaune mélangés donnent…', 'du vert', 'du violet', "de l'orange", 'Bleu et jaune font du vert. Rouge et jaune font de l\'orange.'],
+    ['En France, quel est le numéro des pompiers ?', 'Le 18', 'Le 15', 'Le 17', "Le 18 pour les pompiers. Et le 112 marche dans toute l'Europe."],
+    ['Avant de faire du sport, il faut…', "s'échauffer", 'manger un gros gâteau', 'faire la sieste', 'Les muscles chauds se blessent moins.'],
+    ['Comment une intelligence artificielle apprend-elle ?', 'Avec beaucoup d\'exemples', 'En rêvant', 'Avec une baguette magique', "Avec des exemples. Elle peut se tromper : on vérifie toujours."],
+    ['À vélo, que met-on sur la tête ?', 'Un casque', 'Un bonnet', 'Une couronne', 'Le casque protège la tête si on tombe.'],
+    ['Laquelle de ces inventions est la plus ancienne ?', 'La roue', 'Le vélo', 'La voiture', 'La roue a plus de cinq mille ans !'],
+  ],
+  air: [
+    ['Combien de planètes tournent autour du Soleil ?', 'Huit', 'Neuf', 'Sept', 'Huit planètes. La Terre est la troisième.'],
+    ['Combien de minutes y a-t-il dans une heure ?', '60', '100', '24', "Soixante minutes dans une heure, et vingt-quatre heures dans un jour."],
+    ['Deux, quatre, six, huit… Quel nombre vient ensuite ?', 'Dix', 'Neuf', 'Douze', 'On ajoute deux à chaque fois.'],
+    ['En combien de temps la Terre fait-elle le tour du Soleil ?', 'Un an', 'Un jour', 'Un mois', 'Un tour du Soleil, cela fait une année.'],
+    ['Pour bien retenir une leçon, le mieux est de…', 'la revoir plusieurs jours', 'la lire une seule fois', 'la cacher sous son lit', 'Un peu chaque jour, et le cerveau retient mieux.'],
+    ['Quelle est la devise de la France ?', 'Liberté, Égalité, Fraternité', 'Force, Courage, Victoire', 'Soleil, Mer, Montagne', "On peut la lire sur les mairies et sur les écoles."],
+  ],
+  harmonie: [
+    ['Ton ami est triste. Que peux-tu faire ?', "Lui demander ce qu'il a", 'Te moquer', 'Partir sans rien dire', "Écouter un ami, cela l'aide déjà beaucoup."],
+    ["À quoi sert de demander pardon ?", 'À réparer une erreur', 'À avoir un cadeau', 'À gagner le jeu', 'Tout le monde se trompe. Demander pardon aide à réparer.'],
+    ['Dans quel pays la pizza est-elle née ?', 'En Italie', 'Au Japon', 'Au Brésil', "À Naples, une grande ville d'Italie."],
+    ["Sur quel continent se trouve l'Égypte ?", 'En Afrique', 'En Europe', 'En Amérique', "L'Égypte est en Afrique, sauf un petit bout : le Sinaï est en Asie."],
+    ['Dans quelle ville se dresse la tour Eiffel ?', 'À Paris', 'À Londres', 'À Rome', 'Elle est à Paris depuis 1889.'],
+    ["Quand quelqu'un parle, que fait-on ?", "On l'écoute jusqu'au bout", 'On lui coupe la parole', 'On chante plus fort', 'Chacun son tour : comme cela, tout le monde est entendu.'],
+  ],
+};
+/** Trois habitants par pays : [personnage de l'école ou animal, son nom, phrase, phrase]. */
+export const HABITANTS = {
+  terre: [['fraise', 'Fraisie', 'Bonjour ! Ici, la terre sent bon. Je cherche des herbes pour ma soupe.', "Tu as vu les coffres dorés ? Il y en a six dans chaque pays."], ['animaux/lapin', 'Le lapin', 'Je cours, je cours… mais toi, avec ton kart, tu vas plus vite que moi !', "Quand il pleut au pays de l'Eau, regarde bien le ciel après."], ['animaux/poule', 'La poule', 'Cot cot ! Tu sais que les poules descendent des dinosaures ? Fais attention à moi !', "J'ai pondu un œuf ce matin. Je ne sais plus où. C'est embêtant."]],
+  eau: [['ours', 'Bruno', "J'ai compté les vagues. J'en suis à mille deux cent douze. Chut, je continue.", 'Au bord de la mer, il y a un bateau. Tu peux le prendre, il est à tout le monde.'], ['animaux/canard', 'Le canard', "La pluie ? J'adore ! Je n'ai même pas besoin de parapluie.", "L'eau glisse sur mes plumes. Pratique, non ?"], ['animaux/tortue', 'La tortue', "Je suis partie hier. J'arrive demain. Il fait beau, je ne suis pas pressée.", 'Rien ne sert de courir, il faut partir à point. Une tortue de ma famille est célèbre pour ça.']],
+  vent: [['souris', 'Plume', "Écoute le vent : il raconte des histoires. Moi, je les écris.", "Un mot nouveau par jour, et tu en auras trois cent soixante-cinq dans un an !"], ['animaux/mouton', 'Le mouton', "Avec ce vent, ma laine est toute décoiffée. Bêêê !", 'Les montgolfières montent parce que l\'air chaud est plus léger. Malin, non ?'], ['animaux/vache', 'La vache', 'Meuh ! En anglais, je dis « moo ». Je suis bilingue.', "Je mange de l'herbe toute la journée. C'est un vrai métier."]],
+  feu: [['castor', 'Baptiste', 'Je répare tout : les karts, les ponts, les réveils. Sauf les chaussettes.', 'Le garage est ouvert ! Avec tes pièces, tu peux renforcer ton moteur.'], ['animaux/cochon', 'Le cochon', 'Il fait chaud, au pays du Feu ! Je cherche une belle flaque de boue.', "La boue me protège du soleil. C'est ma crème solaire à moi !"], ['animaux/poussin', 'Le poussin', "Piou ! Je suis petit, mais j'ai déjà vu le volcan.", 'Piou piou ! Un jour, je conduirai un kart. Un tout petit kart.']],
+  air: [['champignon', 'Champi', 'La nuit, au pays de l\'Éther, on voit des milliers d\'étoiles. Reviens ce soir !', 'Le château de la princesse flotte au loin. Il se rapproche à chaque saison que tu finis.'], ['animaux/faon', 'Le faon', 'Mes taches me cachent dans la forêt. Tu m\'avais vu ?', 'Doucement… Écoute. Tu entends les étoiles ?'], ['animaux/chouette', 'La chouette', "Hou hou ! Je peux tourner la tête presque tout autour. Et toi ?", 'La nuit, je vois très bien. Le jour, je bâille.']],
+  harmonie: [['mouton', 'Laina', 'Un bonjour, un sourire, et la journée commence bien. Bonjour à toi !', "Aujourd'hui, j'ai dit trois mercis. Et toi ?"], ['animaux/herisson', 'Le hérisson', 'Je pique un peu, mais je suis très gentil. On fait un câlin de loin ?', 'Je mange les limaces du jardin. Les fleurs me disent merci.'], ['animaux/ecureuil', "L'écureuil", "J'ai caché mes noisettes partout ! Mais où, déjà ?", "Les noisettes que j'oublie deviennent des arbres. Je suis jardinier sans le savoir !"]],
+};
+/** Dans chaque maison, le professeur raconte une chose étonnante : [professeur, son nom, ce qu'il dit]. */
+export const MAISONS = {
+  biologie: ['ecureuil', 'Cannelle', "Un écureuil oublie une partie des graines qu'il cache. Et certaines deviennent des arbres !"],
+  geographie: ['faon', 'Flore', "La Loire est le plus long fleuve de France : environ mille kilomètres, des montagnes jusqu'à l'océan."],
+  histoire: ['loup', 'Lupo', 'Les peintures de la grotte de Lascaux ont environ vingt mille ans. Quatre adolescents les ont découvertes en 1940.'],
+  cuisine: ['fraise', 'Fraisie', 'Le pain gonfle grâce à la levure : de minuscules êtres vivants qui fabriquent des bulles de gaz.'],
+  techno: ['castor', 'Baptiste', "La roue a plus de cinq mille ans. Et on s'en sert encore tous les jours !"],
+  ia: ['chat', 'Pixel', 'Une intelligence artificielle apprend avec des exemples. Elle peut se tromper : il faut toujours vérifier.'],
+  art: ['aubergine', 'Aubergina', "Avec du bleu, du rouge et du jaune, on peut mélanger des dizaines d'autres couleurs."],
+  sport: ['orange', 'Orangine', "Ton cœur est un muscle. Quand tu cours, il bat plus vite pour nourrir tes jambes."],
+  securite: ['raton', 'Rocky', "Dans toute l'Europe, un seul numéro appelle les secours : le 112. Il est gratuit."],
+  chimie: ['citron', 'Citronella', "La glace flotte sur l'eau. En gelant, l'eau prend plus de place, alors la glace est plus légère."],
+  maths: ['ours', 'Bruno', "Les Romains n'avaient pas de chiffre pour écrire zéro. Pas facile pour compter !"],
+  argent: ['pomme', 'Pommeline', "Avant les pièces, on échangeait : un panier de blé contre un pot, par exemple. Cela s'appelle le troc."],
+  emc: ['mouton', 'Laina', "Voter, c'est donner son avis. Et chaque voix compte autant que les autres."],
+  francais: ['souris', 'Plume', 'Dans le mot « cœur », le O et le E se tiennent la main. On les écrit collés !'],
+  anglais: ['myrtille', 'Myrtillou', "« Breakfast », le petit déjeuner en anglais, veut dire : arrêter le jeûne. Comme « déjeuner » en français !"],
+  espagnol: ['tomate', 'Tomatina', "En espagnol, une question commence par un point d'interrogation à l'envers. Comme ça, on est prévenu !"],
+  contes: ['citrouille', 'Potiron', "L'histoire de Cendrillon se raconte dans de très nombreux pays. Chacun a sa version !"],
+  musique: ['petitpois', 'Pisette', "Un son, c'est de l'air qui vibre. Plus il vibre vite, plus le son est aigu."],
+  terre: ['champignon', 'Champi', "La Lune s'éloigne de la Terre d'environ quatre centimètres par an. On a encore le temps de lui dire bonjour !"],
+  temps: ['marmotte', 'Dormette', "Une année bissextile a trois cent soixante-six jours. Le jour en plus, c'est le vingt-neuf février."],
+  logique: ['herisson', 'Pico', "Aux échecs, le cavalier est la seule pièce qui saute par-dessus les autres."],
+  apprendre: ['poire', 'Poirella', "Pendant que tu dors, ton cerveau range ce que tu as appris. Bien dormir, c'est déjà réviser !"],
+  monde: ['blaireau', 'Barnabé', "L'océan recouvre à peu près sept dixièmes de la Terre. C'est pour cela qu'on l'appelle la planète bleue."],
+  citoyennete: ['brocoli', 'Broco', 'Le quatorze juillet, la France fait la fête. On pense à 1789 et à la prise de la Bastille.'],
+  langues: ['blaireau', 'Barnabé', "On parle environ sept mille langues sur la Terre. Et toi, combien en connais-tu ?"],
+  cultures: ['mouton', 'Laina', "Au Japon, on se salue en s'inclinant. En France, on se serre souvent la main. Partout, on se dit bonjour !"],
+  evar: ['mouton', 'Laina', 'Toutes les émotions sont utiles. Si tu en ressens une très grande, parles-en à un adulte de confiance.'],
+};
+export const CHATEAU = {
+  loin: "Je m'appelle Solène. Le Grand Brumeux garde mon château dans le ciel. Finis une saison, et il se rapprochera de toi !",
+  la: "Tu as réussi ! Les douze saisons sont finies, et le château touche la terre. Merci, je suis libre !",
+};

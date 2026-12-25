@@ -1,0 +1,61 @@
+{
+ "titre": "La soupe de dix litres",
+ "lecon": 156,
+ "Narrateur": {
+  "n1": "Pour la fête, il fallait dix litres de soupe, et une cuillère très courageuse.",
+  "n2": "La marmite ouvrit un œil. Elle n'aimait pas qu'on la réveille avec une carotte.",
+  "n3": "Cent, c'était beaucoup. Dix, c'était peu. Mais personne n'avait dit cent quoi, ni dix quoi.",
+  "n4": "Elles parlaient très fort, mais pas de la même chose.",
+  "n5": "Et dans un litre, il y a cent centilitres. C'est la même quantité, avec deux noms.",
+  "n6": "Cinq louches, cinq litres : la moitié. Encore cinq, et la soupe arriva pile au trait.",
+  "n7": "On servit tout le monde. Puis Lina remplit un dernier bol, et personne n'y toucha.",
+  "n8": "Pour quelqu'un qui n'est pas encore arrivé. Sur le bol, il y avait un nom : Solène.",
+  "annonce": "Dimanche prochain, une marmite réclame dix, et une louche en apporte cent. Qui va déborder ?",
+  "c1": {
+   "texte": "La contenance se mesure en litres.",
+   "voix": "cours-156",
+   "phrases": [
+    3
+   ]
+  }
+ },
+ "Louche": {
+  "u1": "Présente ! Louche, grande cuillère, et zéro peur de la soupe.",
+  "u2": "Dix ? Facile ! Moi, j'en porte cent à chaque voyage.",
+  "u3": "Cent centilitres !",
+  "u4": "Alors une louche pleine, c'est un litre ? Je suis un litre ? Moi ?",
+  "u5": "Dix ! Je ne sens plus mon manche."
+ },
+ "Marmite": {
+  "m1": "Il m'en faut dix. Dix, et pas une goutte de plus.",
+  "m2": "Cent ? Mais je vais déborder jusqu'au village !",
+  "m3": "Dix litres !",
+  "m4": "Enchantée, Litre. Revenez donc dix fois.",
+  "m5": "Et ce bol-là, il est pour qui ?",
+  "m6": "Alors je le garde au chaud. J'ai tout mon temps."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une question !",
+   "voix": "avatar-fille-question"
+  },
+  "l2": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-garcon-compter"
+  },
+  "o2": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o3": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  }
+ }
+}

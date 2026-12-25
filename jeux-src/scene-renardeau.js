@@ -212,7 +212,8 @@ const CHAPEAUX = new Set(['tete_casquette', 'tete_bonnet', 'tete_paille']);
 /** Montre ce que l'élève porte (`<endroit>_<forme>`) parmi tous les accessoires reçus ; un chapeau couvre le dessus des cheveux. */
 function montrer(lunettes, porte) {
   const chapeau = porte.some((p) => CHAPEAUX.has(p));
-  corps.traverse((o) => { if (o.name.startsWith('acc_')) o.visible = porte.includes(o.name.slice(4)); });
+  // un chapeau de deux matières arrive en plusieurs morceaux (acc_tete_casquette, acc_tete_casquette_1…) : ils suivent tous leur nom de départ
+  corps.traverse((o) => { if (o.name.startsWith('acc_')) o.visible = porte.includes(o.name.split('_').slice(1, 3).join('_')); });
   matiere('Lunettes', (m) => { m.visible = lunettes; });
   matiere('Accessoires', (m) => { m.visible = !chapeau; });
   matiere('Cheveux', ({ geometry: g }) => g.setDrawRange(0, chapeau && g.userData.sousChapeau ? g.userData.sousChapeau : Infinity));
@@ -224,7 +225,7 @@ function habiller({ cheveux, pull, tenue, lunettes, porte = {} }) {
   matiere('Cheveux', (m) => m.material.color.set(cheveux));
   montrer(lunettes, Object.keys(porte));
   for (const [nom, couleur] of Object.entries(porte)) {
-    corps.getObjectByName(`acc_${nom}`)?.traverse((m) => { if (m.isMesh && new RegExp(`^Acc_(Peint_)?${nom.split('_')[0]}(_|$)`).test(m.material.name)) m.material.color.set(couleur); });
+    corps.traverse((m) => { if (m.isMesh && m.name.startsWith(`acc_${nom}`) && new RegExp(`^Acc_(Peint_)?${nom.split('_')[0]}(_|$)`).test(m.material.name)) m.material.color.set(couleur); });
   }
   const moi = ++essai;
   new THREE.TextureLoader().load(tenue, (t) => {

@@ -5,6 +5,8 @@ import { graine } from './aventure-plan.js';
 
 /** Les six pays, dans l'ordre où l'on tourne autour de l'Arbre-Livre. */
 export const PAYS = ['terre', 'eau', 'vent', 'feu', 'air', 'harmonie'];
+/** L'intérieur des maisons : une grande pièce, loin en mer, où l'on arrive par la porte. */
+export const PIECE = { x: 6000, z: 0, sol: 6, large: 8, long: 6.4 };
 export const RAYON = 1950, BORD = 1760, MILIEU = 940, PLACE = 62, PAS = 5;
 const TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lisse = (a, b, x) => { const t = borne((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const hasard = (i, j) => { let n = Math.imul(i, 374761393) + Math.imul(j, 668265263) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
@@ -76,17 +78,21 @@ export function planifierGrand(villages) {
   const plats = [], grille = new Map(), aplanir = (x, z, r) => { const p = { x, z, r, h: socle(x, z) }; plats.push(p); for (let i = Math.floor((x - r - 16) / 48); i <= Math.floor((x + r + 16) / 48); i++) for (let j = Math.floor((z - r - 16) / 48); j <= Math.floor((z + r + 16) / 48); j++) { const c = num(i, j); (grille.get(c) || grille.set(c, []).get(c)).push(p); } return p; };
   const platsPres = (x, z) => grille.get(num(Math.floor(x / 48), Math.floor(z / 48))) || [];
   function hauteur(x, z) {
-    const r = Math.hypot(x, z); if (r > RAYON + 90) return -9;
+    const r = Math.hypot(x, z); if (r > RAYON + 90) return Math.abs(x - PIECE.x) < 60 && Math.abs(z - PIECE.z) < 60 ? PIECE.sol : -9;
     const { o } = parts(x, z), s = socle(x, z), n = bruit(x / 74 + 31, z / 74) - 0.5, f = bruit(x / 27, z / 27 + 7) - 0.5;
     let h = doux(x, z) + n * (9 + 9 * o[3] + 5 * o[2] - 2 * o[5]) + f * 2.4 - 2.6 * o[1] * lisse(120, 300, r); h = mix(s, h, lisse(70, 170, r));
-    const w = lisse(30, 7.5, proche(x, z).d); h = mix(h, s, w);
-    for (const p of platsPres(x, z)) h = mix(h, p.h, lisse(p.r + 14, p.r, Math.hypot(x - p.x, z - p.z)));
+    const d = proche(x, z).d, w = lisse(30, 7.5, d), bord = lisse(5, 8.2, d); h = mix(h, s, w);
+    for (const p of platsPres(x, z)) h = mix(h, p.h, lisse(p.r + 14, p.r, Math.hypot(x - p.x, z - p.z)) * bord); // la route, elle, ne penche pas
     return h - lisse(RAYON - 75, RAYON + 60, r) * 22;
   }
 
   // ---- les quartiers des matières, puis les clairières des épisodes, le long des routes
   const loin = (x, z, l, d) => l.every((p) => Math.hypot(p.x - x, p.z - z) > d), lieux = [], entrees = [];
   const secteur = (r, i) => { const [p] = [r.P], out = []; for (let s = 0; s < r.L; s += 7) { const q = r.sur(s); if (pays(q.x, q.z) === PAYS[i] && Math.hypot(q.x, q.z) > 200) out.push(s); } return out; };
+  // ---- les grandes portes rondes : une au début de chaque pays, trois au pied de l'Arbre-Livre
+  const portes = [...PAYS.map((id, i) => { const q = rayons[i].sur(66, 14), e = rayons[i].sur(38, 0); return { id, x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z) }; }), ...[['arbre', 0], ['famille', -0.95], ['ile', 0.95], ['gourmand', -1.9]].map(([id, a]) => { const [x, z] = polaire(a, 31); return { id, x, z, cap: a, centre: true }; })];
+  for (const q of portes) aplanir(q.x, q.z, 6.5);
+
   const candidats = (i, cote) => [rayons[i], routes[1], routes[2]].flatMap((r) => secteur(r, i).flatMap((s) => [1, -1].map((c) => { const q = r.sur(s, c * cote), e = r.sur(s, c * r.large); return { x: q.x, z: q.z, cote: c, ex: e.x, ez: e.z, r: Math.hypot(q.x, q.z) }; }))).filter((c) => pays(c.x, c.z) === PAYS[i]);
   const libre = (c, marge) => { if (proche(c.x, c.z).d < marge) return false; for (let k = 0; k < 8; k++) if (proche(c.x + Math.sin(k * TAU / 8) * marge, c.z + Math.cos(k * TAU / 8) * marge).d < 5) return false; return circuits.every((x) => Math.hypot(x.centre[0] - c.x, x.centre[1] - c.z) > 175) && c.r < RAYON - 95; };
   PAYS.forEach((p, i) => {
@@ -99,15 +105,41 @@ export function planifierGrand(villages) {
   }));
   for (const l of Object.values(clairieres)) for (const c of l) aplanir(c.x, c.z, 15);
   /** Une entrée de terre battue relie la route à chaque maison. */
-  const caseEntree = new Map(); for (const e of entrees) for (let t = 0; t <= 1; t += 0.12) { const c = num(Math.floor(mix(e[0][0], e[1][0], t) / CASE), Math.floor(mix(e[0][1], e[1][1], t) / CASE)); for (const d of [-1000, -1, 0, 1, 1000]) { const l = caseEntree.get(c + d) || caseEntree.set(c + d, new Set()).get(c + d); l.add(e); } }
+  const caseEntree = new Map(), ranger = () => { caseEntree.clear(); for (const e of entrees) for (let t = 0; t <= 1; t += Math.min(0.12, 14 / Math.hypot(e[1][0] - e[0][0], e[1][1] - e[0][1]))) { const c = num(Math.floor(mix(e[0][0], e[1][0], t) / CASE), Math.floor(mix(e[0][1], e[1][1], t) / CASE)); for (const d of [-1000, -1, 0, 1, 1000]) { const l = caseEntree.get(c + d) || caseEntree.set(c + d, new Set()).get(c + d); l.add(e); } } }; ranger();
   const terre = (x, z) => { let d = 99; for (const [a, b] of caseEntree.get(num(Math.floor(x / CASE), Math.floor(z / CASE))) || []) { const dx = b[0] - a[0], dz = b[1] - a[1], t = borne(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz)); d = Math.min(d, Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t)); } return d; };
+
+  // ---- le restaurant de chaque pays : la place libre la plus proche de l'Arbre-Livre, sur la route du pays
+  const restos = PAYS.map((p, i) => { let m = null; for (const r of [rayons[i], routes[1]]) for (let s = 0; s < r.L; s += 7) for (const c of [1, -1]) for (const co of [21, 25, 30]) {
+    const q = r.sur(s, c * co), R = Math.hypot(q.x, q.z); if (R < 150 || (m && R >= m.r) || pays(q.x, q.z) !== p || proche(q.x, q.z).d < co - 3 || !loin(q.x, q.z, toutes, 46) || !loin(q.x, q.z, lieux, 50) || Array.from({ length: 8 }).some((_, k) => proche(q.x + Math.sin(k * TAU / 8) * 14, q.z + Math.cos(k * TAU / 8) * 14).d < 5)) continue; const e = r.sur(s, 0); m = { x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z), pays: p, r: R };
+  } if (m) aplanir(m.x, m.z, 15); return m; }).filter(Boolean);
+  // ---- pour voyager autrement : une montgolfière et un ponton par pays
+  const ballons = PAYS.map((p, i) => { let m = null; for (const c of candidats(i, 25)) { if (!libre(c, 13) || c.r < 330 || !plats.every((q) => Math.hypot(q.x - c.x, q.z - c.z) > q.r + 17)) continue; const d = Math.abs(c.r - 560); if (!m || d < m.d) m = { x: c.x, z: c.z, cap: Math.atan2(c.ex - c.x, c.ez - c.z), pays: p, d, ex: c.ex, ez: c.ez }; } if (!m) return null; aplanir(m.x, m.z, 9); entrees.push([[m.ex, m.ez], [m.x, m.z]]); return m; }).filter(Boolean);
+  const quais = PAYS.map((p, i) => { for (const e of [0.16, -0.16, 0.24, -0.24, 0.08, -0.08]) { const a = i * TAU / 6 + e; let q = 0; for (let d = RAYON - 110; d < RAYON + 60; d += 1) if (hauteur(...polaire(a, d)) < 1.1) { q = d; break; } if (!q) continue; const [ex, ez] = polaire(a, grande(a)), [x, z] = polaire(a, q - 3); if (proche(ex, ez).d > 7 || hauteur(x, z) < 1) continue; let sec = true; for (let t = 0; t <= 1; t += 0.05) if (hauteur(mix(ex, x, t), mix(ez, z, t)) < 1) sec = false; if (!sec) continue; let f = q + 8; while (f < RAYON + 60 && hauteur(...polaire(a, f)) > -1.7) f++; entrees.push([[ex, ez], [x, z]]); return { x, z, cap: a, pays: p, long: f - q + 3, eau: polaire(a, f + 3) }; } return null; }).filter(Boolean);
+  ranger();
+
+  // ---- un arrêt de bus et un banc au bord de la route, près de chaque quartier
+  const arrets = []; for (const l of lieux) { const r = routes[proche(l.ex, l.ez).k], { s, ecart } = r.lire(l.ex, l.ez); for (const d of [17, -17, 24, -24, 31, -31]) { if (!r.ferme && (s + d < 12 || s + d > r.L - 12)) continue; const q = r.sur(s + d, Math.sign(ecart) * 9), e = r.sur(s + d, 0); if (proche(q.x, q.z).d < 8 || terre(q.x, q.z) < 7 || plats.some((p) => Math.hypot(p.x - q.x, p.z - q.z) < p.r + 3.5)) continue; arrets.push({ x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z), id: l.id }); aplanir(q.x, q.z, 3.4); break; } }
+
+  // ---- le bord des routes : un petit ensemble (tente, mare, potager, cristaux…) de temps en temps, d'un côté puis de l'autre
+  const bords = [], pasDeCircuit = routes.filter((r) => !r.circuit);
+  pasDeCircuit.forEach((r, k) => { for (let s = 30, n = k; s < r.L - 20; s += 44, n++) for (const c of n % 2 ? [1, -1] : [-1, 1]) {
+    const q = r.sur(s, c * 9.6), e = r.sur(s, 0), d = Math.hypot(q.x, q.z), loinDesPlats = plats.every((p) => Math.hypot(p.x - q.x, p.z - q.z) > p.r + (p.r > 5 ? 5 : 26)); if (d < 60 || d > RAYON - 60 || !loinDesPlats || proche(q.x, q.z).d < 8.4 || terre(q.x, q.z) < 9 || hauteur(q.x, q.z) < 1.6 || circuits.some((x) => Math.abs(x.lire(q.x, q.z).ecart) < 14)) continue;
+    bords.push({ x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z), pays: d < 190 ? 'terre' : pays(q.x, q.z), sorte: (n + Math.floor(n / 6)) % 6 }); aplanir(q.x, q.z, 3.6); break;
+  } });
+
+  // ---- six coffres cachés par pays : un peu à l'écart des routes, sur un sol presque plat, loin les uns des autres
+  const tousTresors = [], tresors = PAYS.flatMap((p, i) => {
+    const C = candidats(i, 19).filter((c) => { const h = hauteur(c.x, c.z); return h > 2 && proche(c.x, c.z).d > 15 && terre(c.x, c.z) > 8 && c.r < RAYON - 90 && Math.abs(hauteur(c.x + 1.2, c.z) - h) + Math.abs(hauteur(c.x, c.z + 1.2) - h) < 0.55 && plats.every((q) => Math.hypot(q.x - c.x, q.z - c.z) > q.r + 5) && circuits.every((x) => Math.abs(x.lire(c.x, c.z).ecart) > 16); }), l = [];
+    for (let k = 0; k < 6 && C.length; k++) { let m = null; C.forEach((c, j) => { if (tousTresors.some((q) => Math.hypot(q.x - c.x, q.z - c.z) < 90)) return; const d = (l.length ? Math.min(...l.map((q) => Math.hypot(q.x - c.x, q.z - c.z))) : 700 - Math.abs(c.r - 420)) * (0.75 + hasard(j, i * 7 + k) * 0.5); if (!m || d > m.d) m = { ...c, d }; }); if (!m) break; const q = { x: m.x, z: m.z, cap: Math.atan2(m.ex - m.x, m.ez - m.z), pays: p, k, id: `tresor-${p}-${k + 1}` }; l.push(q); tousTresors.push(q); }
+    return l;
+  });
 
   // ---- ce qu'on trouve sur la route
   const pieces = [], turbos = [], boites = [], r = graine(77);
   for (const k of routes) { const c = k.circuit; for (let s = 40, n = 0; s < k.L - 30; s += c ? 62 : 128, n++) { const cote = [0, -1.8, 1.8][n % 3]; if (n % 4 === 2) boites.push(...(c ? [-2.2, 0, 2.2] : [0]).map((e) => k.sur(s, e))); else if (n % (c ? 5 : 9) === 4) turbos.push(k.sur(s, cote)); else for (let i = 0; i < 5; i++) { const q = k.sur(s + i * 3.2, cote + (r() - 0.5) * 0.2); pieces.push([q.x, q.z]); } } }
   const plan = {
-    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, ilots: [], entrees,
-    routes, circuits, clairieres, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
+    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, tresors, portes, ballons, quais, ilots: [], entrees,
+    routes, circuits, clairieres, arrets, restos, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
     /** Comme dans les autres mondes : moins de 2,6 veut dire « sur la route ». */
     auChemin: (x, z) => Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),
   };

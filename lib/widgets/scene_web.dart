@@ -3,6 +3,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
+import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';
 
 import '../jeux/serveur.dart';
 
@@ -23,6 +25,10 @@ class ControleurScene {
 
   bool get pret => _pret;
 
+  /// Pour vérifier que la scène cesse de dessiner hors écran et en arrière-plan.
+  @visibleForTesting
+  bool get enVeille => _dort;
+
   @protected
   void envoyer(String commande, List<Object?> args) {
     final js = 'window.$objet.$commande(${args.map(jsonEncode).join(',')})';
@@ -42,7 +48,10 @@ class ControleurScene {
     if (_pret) _direVeille();
   }
 
-  void _direVeille() => _web?.runJavaScript('window.dormir && window.dormir($_dort)').catchError((Object _) {});
+  void _direVeille() {
+    final sauvegarde = _dort && objet == 'aventure' ? 'window.aventure && window.aventure.flush && window.aventure.flush();' : '';
+    _web?.runJavaScript('${sauvegarde}window.dormir && window.dormir($_dort)').catchError((Object _) {});
+  }
 
   void _brancher(WebViewController web) {
     _web = web;
@@ -85,14 +94,21 @@ class SceneWeb extends StatefulWidget {
   State<SceneWeb> createState() => _SceneWebState();
 }
 
-class _SceneWebState extends State<SceneWeb> {
+class _SceneWebState extends State<SceneWeb> with WidgetsBindingObserver {
   WebViewController? web;
   bool pret = false, erreur = !SceneWeb.actif;
   Timer? _delai;
+  bool _visible = true;
+  bool _applicationActive = true;
+
+  void _actualiserVeille() => widget.controleur._veille(!_visible || !_applicationActive);
 
   @override
   void initState() {
     super.initState();
+    final binding = WidgetsBinding.instance;
+    _applicationActive = binding.lifecycleState == null || binding.lifecycleState == AppLifecycleState.resumed;
+    binding.addObserver(this);
     if (SceneWeb.actif) unawaited(_lancer());
   }
 
@@ -100,22 +116,36 @@ class _SceneWebState extends State<SceneWeb> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    widget.controleur._veille(!TickerMode.valuesOf(context).enabled);
+    _visible = TickerMode.valuesOf(context).enabled;
+    _actualiserVeille();
   }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    _applicationActive = state == AppLifecycleState.resumed;
+    _actualiserVeille();
+  }
+
+  /// Le son des scènes est à nous (assets/voix, assets/musique) : Riko peut parler sans attendre que l'enfant touche l'écran.
+  static PlatformWebViewControllerCreationParams parametres() => WebViewPlatform.instance is WebKitWebViewPlatform
+      ? WebKitWebViewControllerCreationParams(allowsInlineMediaPlayback: true, mediaTypesRequiringUserAction: const {})
+      : const PlatformWebViewControllerCreationParams();
 
   Future<void> _lancer() async {
     try {
       final serveur = await ServeurJeux.partage();
-      final c = WebViewController()
+      final c = WebViewController.fromPlatformCreationParams(parametres())
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(Colors.transparent)
         ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => _recevoir(m.message))
         // la scène ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
-      await c.loadRequest(widget.adresse(serveur));
+      if (c.platform case final AndroidWebViewController a) await a.setMediaPlaybackRequiresUserGesture(false);
       if (!mounted) return;
+      // Le message « pret » peut arriver avant la fin de loadRequest.
       setState(() => web = c);
       _delai = Timer(widget.delai, _echec);
+      await c.loadRequest(widget.adresse(serveur));
     } catch (_) {
       _echec();
     }
@@ -135,6 +165,7 @@ class _SceneWebState extends State<SceneWeb> {
     if (!mounted) return;
     switch (m['type']) {
       case 'pret':
+        if (web == null || erreur) return;
         _delai?.cancel();
         widget.controleur._brancher(web!);
         setState(() => pret = true);
@@ -151,6 +182,7 @@ class _SceneWebState extends State<SceneWeb> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _delai?.cancel();
     widget.controleur._debrancher();
     super.dispose();

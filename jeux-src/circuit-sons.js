@@ -1,8 +1,15 @@
 // Sons du circuit, fabriqués à la volée en WebAudio : aucun fichier, aucune musique existante, volume doux.
 // Les navigateurs n'autorisent le son qu'après un toucher : `debloquer()` est appelé au premier toucher.
-let ctx = null, sortie = null;
+let ctx = null, sortie = null, voie = null;
 let actif = true;
 const VOLUME = 0.22;
+/** Les trois réglages de l'enfant, de 0 à 1 : la voix, la musique, et le fond (bruitages, nature, moteur). Ils ne dépendent pas l'un de l'autre. */
+const volumes = { voix: 1, musique: 1, fond: 1 };
+const force = (v) => v * v; // l'oreille : la moitié du curseur s'entend comme la moitié du son
+let parole = null; // la voix qui parle : pendant ce temps, le reste baisse
+const niveauFond = () => (actif ? VOLUME * force(volumes.fond) * (parole ? 0.45 : 1) : 0);
+/** La part de fond choisie par l'enfant (0 à 1), pour un bruit qui a son propre niveau (grand-ciel.js). */
+export const partFond = () => niveauFond() / VOLUME;
 let moteur = null, fond = null, attente = 0; // ce qui sonne en continu : le moteur, le fond du monde
 
 function contexte() {
@@ -11,8 +18,9 @@ function contexte() {
     if (!AC) return null;
     ctx = new AC();
     sortie = ctx.createGain();
-    sortie.gain.value = actif ? VOLUME : 0;
+    sortie.gain.value = niveauFond();
     sortie.connect(ctx.destination);
+    voie = ctx.createGain(); voie.gain.value = 0.95 * force(volumes.voix); voie.connect(ctx.destination);
   }
   return ctx;
 }
@@ -21,7 +29,7 @@ function contexte() {
 export function debloquer() {
   const premier = !ctx;
   const c = contexte();
-  if (c && c.state === 'suspended') c.resume().catch(() => {});
+  if (c && c.state !== 'running') c.resume().catch(() => {}); // « suspended », ou « interrupted » après un appel
   return premier && !!c;
 }
 
@@ -30,8 +38,72 @@ export const pret = () => !!ctx && ctx.state === 'running';
 /** Coupe ou remet le son (préférence gardée par l'application). */
 export function regler(on) {
   actif = !!on;
-  if (sortie) sortie.gain.setTargetAtTime(actif ? VOLUME : 0, ctx.currentTime, 0.05);
+  doser();
 }
+
+const suiveurs = [];
+/** Remet chaque voie à son niveau (réglage, voix qui parle). */
+function doser() {
+  if (!ctx) return;
+  const t = ctx.currentTime;
+  sortie.gain.setTargetAtTime(niveauFond(), t, 0.08);
+  voie.gain.setTargetAtTime(0.95 * force(volumes.voix), t, 0.05);
+  for (const f of suiveurs) f();
+}
+/** Change un ou plusieurs volumes (0 à 1). */
+export function volume(v = {}) { for (const k of Object.keys(volumes)) if (Number.isFinite(v[k])) volumes[k] = Math.min(1, Math.max(0, v[k])); doser(); return { ...volumes }; }
+/** La musique (aventure-musique.js) : son niveau, et quand il change. */
+export const niveauMusique = () => (actif ? force(volumes.musique) * (parole ? 0.4 : 1) : 0);
+export const suivreVolumes = (f) => suiveurs.push(f);
+
+/** Dit un enregistrement, une voix à la fois. Couper les bruitages ne coupe pas la voix. Renvoie { stop } ou null. */
+export function dire(tampon, retard = 0) {
+  if (!tampon || !contexte() || globalThis.__film) return null;
+  parole?.stop();
+  const s = ctx.createBufferSource();
+  s.buffer = tampon;
+  s.connect(voie);
+  const moi = {
+    stop() {
+      if (parole === moi) {
+        parole = null;
+        doser();
+      }
+      try {
+        s.stop();
+      } catch {
+        /* déjà finie */
+      }
+    },
+  };
+  s.onended = () => {
+    if (parole === moi) {
+      parole = null;
+      doser();
+    }
+  };
+  s.start(ctx.currentTime + retard);
+  parole = moi;
+  doser();
+  return moi;
+}
+const clips = new Map();
+/** Charge /voix/<nom>.mp3 ; null s'il manque. Un échec n'est pas gardé : on réessaiera. */
+export async function voix(nom) {
+  if (clips.has(nom)) return clips.get(nom);
+  try {
+    const r = await fetch(`/voix/${nom}.mp3`);
+    if (!r.ok || !contexte()) return null;
+    const b = await ctx.decodeAudioData(await r.arrayBuffer());
+    if (clips.size > 24) clips.delete(clips.keys().next().value);
+    clips.set(nom, b);
+    return b;
+  } catch {
+    return null;
+  }
+}
+// l'écran se rallume, ou l'enfant revient d'une autre application : le son repart sans attendre un toucher
+if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { if (!document.hidden && ctx) debloquer(); });
 
 /** Le contexte partagé avec la musique de l'aventure. */
 export const audio = () => ({ ctx: contexte(), actif });
@@ -91,6 +163,8 @@ export const sons = {
   piece() { note('sine', 1318, 0, 0.12, 0.4); note('sine', 1760, 0.07, 0.28, 0.35); },
   /** Whoosh de la plaque turbo. */
   turbo() { souffle(0, 0.6, 300, 2400, 0.5); note('sawtooth', 220, 0, 0.5, 0.06, 660); },
+  /** On traverse une porte ronde : le vent monte, six notes s'allument, et l'on arrive. */
+  portail() { souffle(0, 1.5, 180, 2800, 0.42); [262, 330, 392, 494, 587, 784].forEach((f, i) => note('sine', f, i * 0.09, 0.7, 0.16)); note('triangle', 131, 0, 1.4, 0.16, 262); },
   /** Petite fanfare originale quand un jeu s'ouvre (arpège montant + accord). */
   fanfare() {
     const suite = [392, 494, 587, 784];

@@ -1,0 +1,61 @@
+{
+ "titre": "La mer à deux étages",
+ "lecon": 520,
+ "Narrateur": {
+  "n1": "Ce matin-là, la mer avait deux étages. En bas, de l'eau. En haut, de l'huile, qui n'avait rien à faire là.",
+  "n2": "Mado s'était posée une seule fois. Elle avait traversé toute la baie sans le vouloir.",
+  "n3": "Elle souffla. La tache devint trois fois plus grande.",
+  "n4": "On attacha toutes les bouées du port. Cela fit un long collier, et on le passa autour de la tache.",
+  "n5": "Pour une tempête, ne rien faire est un travail très difficile. Dame Tempête retint son souffle, et le collier se resserra.",
+  "n6": "Louche après louche, la mer perdit son étage du haut.",
+  "n7": "Le lendemain, les bouées étaient toutes revenues au port. Bien rangées. Par couleur.",
+  "n8": "Le vent, c'était elle.",
+  "annonce": "Dimanche prochain, la mer a deux étages ! L'eau est en bas, l'huile est en haut. Qui va faire le ménage ?",
+  "c1": {
+   "texte": "L'eau et l'huile ne se mélangent pas. Pour un même volume, l'huile est moins lourde, alors elle se place au-dessus.",
+   "voix": "cours-520",
+   "phrases": [
+    2,
+    3
+   ]
+  }
+ },
+ "Mado": {
+  "m1": "Ma mer est toute collante ! Je ne peux plus me poser !",
+  "m2": "Toi ? Rien. Surtout, rien !",
+  "m3": "De l'eau ! De la vraie ! Elle mouille !"
+ },
+ "Dame Tempête": {
+  "t1": "Reculez. Je souffle dessus, et on n'en parle plus.",
+  "t2": "Bon. Je n'ai rien dit.",
+  "t3": "Et moi, qu'est-ce que je fais ?",
+  "t4": "Ne me regardez pas comme ça. C'est le vent."
+ },
+ "Huile": {
+  "h1": "C'est ma cousine. Elle s'est perdue. Dans la famille, on flotte, c'est plus fort que nous.",
+  "h2": "Viens, cousine. On rentre à la maison."
+ },
+ "Riko": {
+  "i1": "Elle reste toujours au-dessus ? Alors on peut l'entourer, et la ramasser par le haut !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l2": {
+   "texte": "Merci !",
+   "voix": "avatar-fille-merci"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "On fait équipe ?",
+   "voix": "avatar-garcon-equipe"
+  },
+  "o2": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ }
+}

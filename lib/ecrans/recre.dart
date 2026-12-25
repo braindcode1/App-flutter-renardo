@@ -18,6 +18,7 @@ import '../widgets/porte_parentale.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/video_cours.dart';
 import 'avatar.dart';
+import 'cooperation.dart';
 
 /// L'espace récré : football, basket, ping-pong, tennis et billes, contre un copain de la classe, à deux sur ce téléphone, ou avec un
 /// ami sur le sien grâce à un code.
@@ -97,6 +98,8 @@ class _EcranRecreState extends State<EcranRecre> {
                       Text('Choisis ton jeu !', style: t.titleLarge),
                       const SizedBox(height: 10),
                       GrilleRecre(moi: moi, onJeu: (j) => _jouer(j, moi, copain)),
+                      const SizedBox(height: 16),
+                      CarteCooperation(progres: widget.progres),
                       const SizedBox(height: 16),
                       _Bandeau(
                         key: const Key('recre-code'),

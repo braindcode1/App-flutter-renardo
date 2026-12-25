@@ -1,0 +1,24 @@
+{
+ "titre": "Le palais plié en deux",
+ "lecon": 155,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un palais perd sa moitié.",
+  "n1": "Le palais de l'Eau a deux moitiés pareilles. Elles se regardent toute la journée.",
+  "n2": "Un jour, Dame Tempête a claqué la porte.",
+  "n3": { "texte": "Une figure a un axe de symétrie si, pliée le long de cet axe, ses deux moitiés se superposent exactement.", "voix": "cours-155", "phrases": [3] },
+  "n4": "Il manque une petite fissure. On la rajoute, par politesse."
+ },
+ "Dame Tempête": {
+  "t1": "J'étais fâchée contre la porte. Pas contre le palais.",
+  "t2": "Là-bas, une tour à trois pas. Donc ici, une tour à trois pas !"
+ },
+ "Noé": {
+  "o1": "On n'a pas le plan. Comment on fait ?"
+ },
+ "Lina": {
+  "l1": "Le plan, c'est l'autre moitié ! Chaque point a son jumeau, à la même distance."
+ },
+ "Solène": {
+  "s1": "On peut réparer sans faire semblant que rien n'a cassé."
+ }
+}

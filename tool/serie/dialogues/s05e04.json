@@ -1,0 +1,111 @@
+{
+ "titre": "Le bal des quatre matières",
+ "lecon": 220,
+ "Narrateur": {
+  "n1": "Au grand bal des matières, le Bois danse avec le Verre. C'est délicat. Surtout pour le Verre.",
+  "n2": "La musique s'arrêta. Chacun regarda ses mains, et personne ne les reconnut.",
+  "n3": {
+   "texte": "Un objet peut être en bois, en métal, en plastique, en verre ou en tissu.",
+   "voix": "cours-278",
+   "phrases": [
+    4
+   ],
+   "coupe": [
+    4.3,
+    9.6
+   ]
+  },
+  "n4": {
+   "texte": "Le verre est transparent.",
+   "voix": "quiz-220-2"
+  },
+  "n5": {
+   "texte": "Le bois vient des arbres.",
+   "voix": "quiz-220-1"
+  },
+  "n6": {
+   "texte": "Le métal est dur et le plastique est léger.",
+   "voix": "cours-220",
+   "phrases": [
+    3
+   ],
+   "coupe": [
+    8.15,
+    10.6
+   ]
+  },
+  "n7": {
+   "texte": "Le verre ne se casse jamais.",
+   "voix": "quiz-220-3"
+  },
+  "n8": "Cette nuit-là, le Verre dansa jusqu'au matin. La Laine lui marcha onze fois sur les pieds. Il ne sentit rien.",
+  "annonce": "Dimanche prochain, au bal, plus personne ne sait en quoi il est fait !"
+ },
+ "Verre": {
+  "v1": "Doucement, monsieur. Je me casse pour un rien.",
+  "v2": "Et moi, je suis en quoi ? En fromage ?",
+  "v3": "Je suis en verre ! Et je suis entier !",
+  "v4": "Avec vous, madame la Laine, je n'ai plus peur de tomber."
+ },
+ "Bois": {
+  "b1": "Pardon. Avant, j'étais un arbre. Je dansais moins.",
+  "b2": "Je sens la forêt. Et j'ai une feuille qui pousse, là.",
+  "b3": "Moi, je danserai avec la chaise. Nous sommes de la même famille."
+ },
+ "Dame Tempête": {
+  "d1": "Des masques ! Plus personne ne saura qui est qui !",
+  "d2": "Et moi ? Je suis en quoi ?"
+ },
+ "Noé": {
+  "o1": "Je te vois à travers lui !",
+  "o2": {
+   "texte": "Boum, tchak, boum !",
+   "voix": "avatar-garcon-batterie"
+  },
+  "o3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  },
+  "o4": {
+   "texte": "Bien sûr !",
+   "voix": "avatar-garcon-bien-sur"
+  },
+  "o5": {
+   "texte": "On danse !",
+   "voix": "avatar-garcon-danse"
+  },
+  "o6": {
+   "texte": "Je ne sais pas !",
+   "voix": "avatar-garcon-sais-pas"
+  }
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l3": {
+   "texte": "Non, non !",
+   "voix": "avatar-fille-non"
+  },
+  "l4": {
+   "texte": "Coucou, c'est moi !",
+   "voix": "avatar-fille-coucou"
+  },
+  "l5": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l6": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Solène": {
+  "s1": "En pluie, Dame Tempête. Et la pluie, tout le monde l'attend."
+ }
+}

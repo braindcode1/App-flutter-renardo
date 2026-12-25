@@ -1,0 +1,31 @@
+{
+ "titre": "La phrase qui fait de l'ombre",
+ "lecon": 250,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, une petite phrase devient une très grosse armoire.",
+  "n1": "Lundi, quelqu'un a dit une méchante phrase à Bulle. Elle pesait très peu.",
+  "n2": "Mais mardi, mercredi, jeudi, elle est revenue. Et elle est devenue une armoire.",
+  "n3": "Trois canards rient. Les autres regardent leurs chaussures.",
+  "n4": { "texte": "Le harcèlement, c'est faire du mal à quelqu'un encore et encore.", "voix": "cours-250", "phrases": [2] },
+  "n5": { "texte": "Si tu es victime ou témoin, parle à un adulte de confiance.", "voix": "cours-250", "phrases": [3] },
+  "n6": "Flore a parlé aux trois canards, et ça s'est arrêté. On peut aussi appeler le 3018. C'est gratuit.",
+  "n7": { "texte": "Si quelqu'un te fait du mal encore et encore, tu as le droit d'en parler !", "voix": "cours-250", "phrases": [1] }
+ },
+ "Bulle": {
+  "b1": "Je reste ici. Il fait un peu sombre.",
+  "b2": "Elle est vide, maintenant. Je vais y ranger mon tuba."
+ },
+ "Noé": {
+  "o1": "J'ai tout vu. Et je n'ai rien dit. Alors, je le dis.",
+  "o2": "Un poisson… avec un tuba ?"
+ },
+ "Lina": {
+  "l1": "Bulle, on peut s'asseoir à côté de toi ?"
+ },
+ "Flore": {
+  "f1": "Merci de m'en parler. Bulle, ce n'est pas ta faute. Je m'en occupe."
+ },
+ "Solène": {
+  "s1": "Un chagrin qu'on raconte devient moins lourd à porter."
+ }
+}

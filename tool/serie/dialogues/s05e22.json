@@ -1,0 +1,49 @@
+{
+"titre": "Le rendez-vous de huit heures et demie",
+"lecon": 146,
+"Narrateur": {
+"n1": "Anatole et Églantine aimaient beaucoup les oiseaux. Et aussi, un tout petit peu, se rencontrer.",
+"n2": "Anatole avait peur d'être en retard. Le lendemain, il arriva donc à six heures.",
+"n3": "Les deux aiguilles se disputèrent si fort que l'horloge en perdit son tic. Il ne resta que le tac.",
+"n4": "Et quand la grande aiguille arrive sur le six, elle a fait la moitié du tour. C'est la demie.",
+"n5": "L'horloge repartit. La petite se plaça entre le huit et le neuf. La grande, bien droite, sur le six.",
+"n6": "Il avait une feuille sur le chapeau, et un escargot sur le soulier.",
+"n7": "Ils ne regardèrent pas beaucoup le merle. Le merle, très poli, fit semblant de regarder ailleurs.",
+"annonce": "Dimanche prochain, deux amis ont rendez-vous à huit heures et demie. Mais les aiguilles de l'horloge se disputent…",
+"c1": { "texte": "La petite aiguille dit l'heure, la grande dit les minutes.", "voix": "cours-146", "phrases": [2], "coupe": [1.0, 4.45] },
+"c2": { "texte": "Une heure dure soixante minutes.", "voix": "cours-146", "phrases": [3], "coupe": [4.58, 6.6] }
+},
+"Anatole": {
+"a1": "Demain, huit heures et demie ? Il paraît qu'un merle chante très juste.",
+"a2": "J'ai pris un peu d'avance. Deux heures et demie. Au cas où.",
+"a3": "Neuf heures ? Midi ? Oh non, je l'ai ratée ! Et mon bouquet qui a soif…",
+"a4": "Huit heures trente. C'est maintenant. Je ne respire plus.",
+"a5": "Moi ? Non, non. J'arrive à peine.",
+"a6": "Huit heures et demie. Je viendrai… un tout petit peu en avance."
+},
+"Églantine": {
+"e1": "Huit heures et demie. C'est noté. J'apporte les jumelles.",
+"e2": "Huit heures et demie, pile ! Vous attendez depuis longtemps ?",
+"e3": "Chut… Écoutez. Le merle !",
+"e4": "Demain, même heure ?"
+},
+"Grande aiguille": {
+"g1": "Regardez-moi ! Je suis la plus grande, donc c'est moi qui commande.",
+"g2": "Moi, je fais tout le tour pendant que Madame avance d'un seul chiffre !",
+"g3": "Et moi, les minutes. Soixante à chaque tour. C'est du sport !",
+"g4": "Alors… on a besoin de moi ?"
+},
+"Petite aiguille": {
+"p1": "Pardon. Je suis petite, mais c'est moi qui dis l'heure. Il est six heures.",
+"p2": "Justement. Je ne cours pas. Je réfléchis.",
+"p3": "Moi, je montre les heures.",
+"p4": "Bien sûr. Sans vous, je serais toujours à peu près."
+},
+"Lina": {
+"l1": { "texte": "J'ai une question !", "voix": "avatar-fille-question" },
+"l2": { "texte": "Ah, j'ai compris !", "voix": "avatar-fille-compris" }
+},
+"Noé": {
+"o2": { "texte": "Chut, c'est un secret !", "voix": "avatar-garcon-secret" }
+}
+}

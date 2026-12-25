@@ -1,0 +1,72 @@
+{
+ "titre": "L'horloge qui avait le hoquet",
+ "lecon": 289,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… l'horloge de la place a le hoquet.",
+  "n1": "Sur la place, il y a une horloge. Elle fait tic. Elle fait tac. Et depuis lundi, elle fait hic.",
+  "n2": "Le boulanger ouvre en retard. L'école finit en avance. Personne ne se plaint de l'école.",
+  "n3": "Derrière la petite porte, il y a des roues. Elles se tiennent par les dents.",
+  "n4": {
+   "texte": "Deux roues dentées qui s'emboîtent tournent en sens inverse.",
+   "voix": "cours-289",
+   "phrases": [
+    2
+   ]
+  },
+  "n5": {
+   "texte": "Une petite roue de dix dents fait deux tours quand une grande roue de vingt dents en fait un.",
+   "voix": "cours-289",
+   "phrases": [
+    3
+   ]
+  },
+  "n6": "La grande roue attend la dent qui manque. Elle attend… et elle saute.",
+  "n7": "Clic. La dent retrouve sa place. Le hoquet, lui, ne retrouve plus la sienne.",
+  "n8": "Il est midi. Il est midi pour tout le monde. C'est un très beau moment."
+ },
+ "Horloge": {
+  "h1": "Tic. Tac. Hic ! Oh, pardon.",
+  "h2": "J'ai trois cents ans, mon petit. Les fantômes, je leur donne l'heure.",
+  "h3": "Boire la tête en bas ? À midi, il serait six heures !",
+  "h4": "Hic ! C'est là. Juste là. Ça chatouille.",
+  "h5": "Tic. Tac. Tic. Tac. Oh… Comme c'est reposant."
+ },
+ "Pico": {
+  "p1": "Une dent par terre ? Je l'ai ramassée. Je suis une souris, c'est mon métier.",
+  "p2": "Et j'ai laissé une pièce. Je suis une souris honnête."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Je me cache, compte jusqu'à trois !",
+   "voix": "avatar-fille-cache"
+  },
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l3": "La petite roue a… neuf dents. Il en manque une !",
+  "l4": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l5": "L'une tourne à droite, l'autre à gauche. Elles dansent !"
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Bouh, un fantôme !",
+   "voix": "avatar-garcon-fantome"
+  },
+  "o2": "Moi aussi, j'en ai perdu une. Et je n'ai même pas le hoquet !",
+  "o3": {
+   "texte": "Je ne sais pas !",
+   "voix": "avatar-garcon-sais-pas"
+  },
+  "o4": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ },
+ "Solène": {
+  "s1": "Midi. Moi aussi, je l'ai entendu."
+ }
+}

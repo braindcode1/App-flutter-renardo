@@ -1,0 +1,30 @@
+{
+ "titre": "Trois chiffres pour une vie",
+ "lecon": 254,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, trois petits chiffres font venir une grande aide.",
+  "n1": "Il y a des numéros que l'on apprend par cœur, en espérant ne jamais s'en servir.",
+  "n2": "Le batelier est tombé. Il ne répond pas. Et la foule fait ce que font les foules : du bruit.",
+  "n3": { "texte": "Pour aider, je protège, j'alerte et je secours.", "voix": "cours-254", "phrases": [2] },
+  "n4": { "texte": "Le cent douze est le numéro d'urgence européen, et il est gratuit.", "voix": "cours-254", "phrases": [3] },
+  "n5": "Lina ne raccroche pas. Elle attend qu'on le lui dise.",
+  "n6": "Dame Tempête a retenu le vent. Tout le vent. Elle est devenue très ronde.",
+  "n7": { "texte": "Ces numéros ne servent jamais pour jouer.", "voix": "cours-404", "phrases": [3] }
+ },
+ "Noé": {
+  "o1": "Une algue ! Je l'enlève. Reculez, il lui faut de la place.",
+  "o2": "On ne le bouge pas. Je lui mets une couverture, et je lui parle."
+ },
+ "Lina": {
+  "l1": "Bonjour, je m'appelle Lina. Je suis au port, sur le quai. Le batelier est tombé, il ne répond pas."
+ },
+ "Batelier": {
+  "b1": "Merci. S'il vous plaît. Bonjour."
+ },
+ "Dame Tempête": {
+  "t1": "Il dit les trois à la fois. Il va mieux !"
+ },
+ "Solène": {
+  "s1": "Trois chiffres, une voix calme, et quelqu'un arrive."
+ }
+}

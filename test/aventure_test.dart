@@ -5,16 +5,27 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
+import 'package:renardeau/data/cantine.dart';
 import 'package:renardeau/data/cartes.dart';
+import 'package:renardeau/data/chaine.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/gourmand.dart';
 import 'package:renardeau/data/histoires.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/data/profils.dart';
+import 'package:renardeau/ecrans/enfants.dart';
 import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/aventure.dart';
+import 'package:renardeau/ecrans/cantine.dart';
+import 'package:renardeau/ecrans/chaine.dart';
+import 'package:renardeau/ecrans/courses.dart';
+import 'package:renardeau/ecrans/cuisiner.dart';
 import 'package:renardeau/ecrans/kits.dart';
+import 'package:renardeau/ecrans/mini_jeux.dart';
+import 'package:renardeau/ecrans/recettes.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
@@ -162,6 +173,111 @@ void main() {
     }
   });
 
+
+  test('les 360 découvertes et les contes des mondes survivent à la sauvegarde, sans doublons', () async {
+    final ids = [for (var s = 1; s <= 12; s++) for (var e = 1; e <= 30; e++)
+      's${s.toString().padLeft(2, '0')}e${e.toString().padLeft(2, '0')}'];
+    final p = await avec();
+    final contes = ['arbre', 'grand', for (final id in ids) 'grand-$id'];
+    await p.avancerAventure((e) => e.synchroniserSac({
+      'contes': [for (var i = 0; i < 201; i++) 'invalide', ...contes, contes.first, 'grand-s00e01'],
+      'missions': [for (var i = 0; i < 361; i++) 'faux', ...ids, ids.first, 's01e00'],
+      'pieces': 777,
+    }));
+    final relu = await Progres.charger();
+    expect(relu.aventure.sac['contes'], contes);
+    expect(relu.aventure.sac['missions'], ids);
+    await relu.avancerAventure((e) => e.synchroniserSac({'contes': ['grand'], 'missions': [ids.first]}));
+    expect(relu.aventure.sac['contes'], contes);
+    expect(relu.aventure.sac['missions'], ids);
+    expect(relu.aventure.sac['pieces'], 777);
+    // L'identifiant de la prochaine saison reste compatible.
+    await relu.avancerAventure((e) => e.terminerMission('s13e01'));
+    expect(relu.aventure.sac['missions'], [...ids, 's13e01']);
+    expect(EtatAventure.lire(jsonEncode({'monde': 'inconnu', 'cristaux': [42, 'terre'], 'sac': relu.aventure.sac})).cristaux, {'terre'});
+  });
+
+  test('la position de reprise est bornée et un message retardé ne change pas de monde', () async {
+    final p = await avec();
+    await p.avancerAventure((e) => e.monde = 'grand');
+    await p.avancerAventure((e) => e.synchroniserSac({'position': {'monde': 'grand', 'x': 1500, 'z': -300, 'cap': 1}}));
+    final position = p.aventure.sac['position'];
+    expect(position, {'monde': 'grand', 'x': 1500.0, 'z': -300.0, 'cap': 1.0});
+    await p.avancerAventure((e) => e.synchroniserSac({'position': {'monde': 'terre', 'x': 0, 'z': 0, 'cap': 0}}));
+    expect((await Progres.charger()).aventure.sac['position'], position);
+    expect(EtatAventure.trierPosition({'monde': 'grand', 'x': 2201, 'z': 0, 'cap': 0}), isNull);
+    expect(EtatAventure.trierPosition({'monde': 'grand', 'x': double.nan, 'z': 0, 'cap': 0}), isNull);
+    expect(EtatAventure.trierPosition({'monde': 'triche', 'x': 0, 'z': 0, 'cap': 0}), isNull);
+  });
+
+  test('la classe est propre à chaque enfant et guide sans retirer les autres leçons', () async {
+    final p = await avec();
+    final cp = contenu.activites.firstWhere((a) => a.ageMin == 6);
+    final sixieme = contenu.activites.firstWhere((a) => a.ageMin == 11);
+    final lecons = [sixieme, cp];
+    expect(p.niveauScolaire, isNull);
+    expect(pierresDuVillage(lecons, p).first['num'], sixieme.num);
+    await p.changerNiveauScolaire('', NiveauScolaire.cp);
+    expect(pierresDuVillage(lecons, p).first['num'], cp.num);
+    expect(pierresDuVillage(lecons, p).map((a) => a['num']), contains(sixieme.num));
+    expect(donneesAventure(contenu, p)['niveauScolaire'], 'CP');
+    await p.ajouterProfil('Riko');
+    final autre = p.profils.last.id;
+    await p.choisirProfil(autre);
+    expect(p.niveauScolaire, isNull);
+    await p.changerNiveauScolaire(autre, NiveauScolaire.sixieme);
+    expect(pierresDuVillage(lecons, p).first['num'], sixieme.num);
+    await p.choisirProfil('');
+    expect((await Progres.charger()).niveauScolaire, NiveauScolaire.cp);
+    await p.changerNiveauScolaire('', null);
+    expect(p.niveauScolaire, isNull);
+  });
+
+  test('les révisions dues passent avant les souvenirs et les répétitions immédiates ne sautent pas de jour', () async {
+    final horloge = Progres.maintenant;
+    addTearDown(() => Progres.maintenant = horloge);
+    Progres.maintenant = () => DateTime(2026, 12, 21);
+    final a = contenu.activites.firstWhere((a) => a.quiz && a.items.isNotEmpty);
+    final suivantes = contenu.activites.where((x) => x.num != a.num && x.quiz && x.items.isNotEmpty).take(7).toList();
+    final p = await avec({'etoiles_v1': [for (final x in [a, ...suivantes]) '${x.num}:3']});
+    await p.repondreAventure(a.num, 0, juste: false);
+    await p.repondreAventure(a.num, 0, juste: true);
+    expect(p.revisions.single.etape, 0);
+    Progres.maintenant = () => DateTime(2026, 12, 22);
+    final questions = questionsDuMonde([a, ...suivantes], contenu, p);
+    expect(questions.first['lecon'], a.num);
+    expect(questions.first['q'], 0);
+    await p.repondreAventure(a.num, 0, juste: true);
+    await p.repondreAventure(a.num, 0, juste: true);
+    expect(p.revisions.single.etape, 1);
+    expect(p.revisions.single.echeance, '2026-12-25');
+  });
+
+  testWidgets('la classe se choisit dans la fiche parentale de chaque enfant', (t) async {
+    final p = await avec();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(progres: p)));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('niveau-0')));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Classe : CE2').last);
+    await t.pumpAndSettle();
+    expect(p.niveauScolaire, NiveauScolaire.ce2);
+  });
+
+  testWidgets('un message de fin seul sauvegarde la mission, puis un sac ancien ne l’efface pas', (t) async {
+    final p = await avec(), c = ControleurAventure();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpAndSettle();
+    final e = t.state<EcranAventureState>(find.byType(EcranAventure));
+    e.recevoir({'type': 'mission', 'id': 's12e30'});
+    await t.pumpAndSettle();
+    expect(p.missions, {'s12e30'});
+    e.recevoir({'type': 'sac', 'sac': {'missions': ['s01e01']}});
+    await t.pumpAndSettle();
+    expect(p.missions, {'s12e30', 's01e01'});
+    expect((await Progres.charger()).missions, p.missions);
+  });
+
   testWidgets('la scène ouvre les pages de l\'application et reçoit les progrès au retour', (t) async {
     t.view.physicalSize = const Size(1080, 2340);
     t.view.devicePixelRatio = 2.625;
@@ -172,6 +288,10 @@ void main() {
     await t.pumpAndSettle();
     expect(c.journal.where((x) => x.startsWith('window.aventure.maj(')), hasLength(1));
     final e = t.state<EcranAventureState>(find.byType(EcranAventure));
+    e.recevoir({'type': 'reglages', 'reglages': {'voix': .4, 'pencher': true, 'musique': 'fort'}});
+    e.recevoir({'type': 'pos', 'e': {'m': 'terre'}});
+    await t.pump();
+    expect((donneesAventure(contenu, p)['reglages']! as Map), containsPair('voix', .4));
     e.recevoir({'type': 'pierre', 'num': 40});
     await t.pumpAndSettle();
     expect(find.byType(EcranActivite), findsOneWidget);
@@ -202,6 +322,94 @@ void main() {
     await t.tap(find.byKey(const Key('piece-Porte des parents')));
     await t.pumpAndSettle();
     expect(onglet, 4);
+  });
+
+  test('le pays Gourmand montre la vraie cantine, chaque jour de l\'année', () async {
+    final c = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
+    Cantine.prete = c;
+    final p = await avec();
+    await Gourmand.charger(p);
+    for (var i = 0; i < 365; i++) {
+      final d = DateTime(2026, 1, 1 + i), g = Gourmand.donnees(p, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)], date: d)!;
+      List<Map<String, Object?>> l(String cle) => (g[cle]! as List).cast<Map<String, Object?>>();
+      expect({for (final r in l('recettes')) r['id']}, hasLength(5));
+      expect({for (final a in l('saison')) a['id']}, hasLength(5), reason: '$d');
+      expect([for (final a in l('saison')) c.alimentDe[a['id']]!.deSaison(d)], everyElement(isTrue));
+      expect(l('repas'), hasLength(4));
+      final defi = g['defi']! as Map;
+      expect(l('recettes').map((r) => r['id']), contains(defi['recette']));
+      expect(l('minijeux').map((j) => j['id']), contains(defi['jeu']));
+      for (final x in [for (final r in l('recettes')) c.parId[r['id']]!.image, for (final a in l('saison')) c.alimentDe[a['id']]!.image, for (final r in l('repas')) r['recette'] != null ? c.parId[r['recette']]!.image : c.alimentDe[r['aliment']]!.image]) {
+        expect(File(x).existsSync(), isTrue, reason: x);
+      }
+    }
+    final d = DateTime(2026, 6, 3), r = Gourmand.recettesDuJour(c, d).first;
+    await CartesRecettes.gagner(p, r, enVrai: true);
+    final g = Gourmand.donnees(p, jeux: const [], date: d)!;
+    expect((g['recettes']! as List).first, {'id': r.id, 'nom': r.nom, 'metal': 'or'});
+    expect(g['cuisinees'], 1);
+    final jeux = [for (final j in miniJeux) (id: j.id, nom: j.nom)];
+    final choix = Gourmand.donnees(p, jeux: jeux, date: d)!['defi']! as Map;
+    await CartesRecettes.gagner(p, c.parId[choix['recette']]!, enVrai: false);
+    await p.noterJeu('cantine-${choix['jeu']}', etoiles: 1, score: 1);
+    final apres = Gourmand.donnees(p, jeux: jeux, date: d)!;
+    expect(apres['defi'], choix, reason: 'le parcours ne change pas après une réussite');
+    expect((apres['recettes']! as List).cast<Map>().firstWhere((r) => r['id'] == choix['recette'])['metal'], isNotNull);
+    expect((apres['minijeux']! as List).cast<Map>().firstWhere((r) => r['id'] == choix['jeu'])['etoiles'], 1);
+  });
+
+  testWidgets('chaque pierre du pays Gourmand ouvre sa page de la cantine', (t) async {
+    t.view.physicalSize = const Size(1080, 2340);
+    t.view.devicePixelRatio = 2.625;
+    addTearDown(t.view.reset);
+    final k = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
+    Cantine.prete = k;
+    final p = await avec(), c = ControleurAventure();
+    Chaine.programme.value = Chaine(File('assets/data/miamonde.json').readAsStringSync());
+    addTearDown(() => Chaine.programme.value = null);
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpAndSettle();
+    final e = t.state<EcranAventureState>(find.byType(EcranAventure)), avant = c.journal.length;
+    e.recevoir({'type': 'cantine', 'ou': 'donnees'});
+    await t.runAsync(() => Gourmand.charger(p));
+    await t.pumpAndSettle();
+    expect(c.journal.skip(avant).where((x) => x.contains('"gourmand"')), isNotEmpty);
+    for (final (ou, id, page) in [('recettes', null, EcranRecettes), ('recette', k.recettes.first.id, EcranRecette), ('cartes', null, EcranRecettes), ('menus', null, EcranSemaine), ('journee', 1, EcranJournee), ('courses', null, EcranCourses), ('aliments', null, EcranAliments), ('aliment', k.aliments.first.id, EcranAliment), ('cuisiner', null, EcranCuisiner), ('pays', null, EcranPays), ('chaine', null, EcranChaine), ('minijeu', 'panier-malin', EcranMiniJeu)]) {
+      e.recevoir({'type': 'cantine', 'ou': ou, 'id': id});
+      for (var i = 0; i < 8; i++) {
+        await t.pump(const Duration(milliseconds: 150));
+      }
+      expect(find.byType(page), findsOneWidget, reason: ou);
+      if (ou == 'chaine' || ou == 'journee') {
+        final cle = Key(ou == 'chaine' ? 'emission-lecon' : 'journee-lecon-1');
+        final liste = find.byKey(Key(ou == 'chaine' ? 'chaine' : 'journee'));
+        if (ou == 'journee') {
+          expect(find.byKey(const Key('journee-tous-repas')), findsOneWidget);
+          expect(find.text(moments[0].nom), findsNothing, reason: 'la pierre de midi ouvre directement midi');
+        }
+        for (var i = 0; i < 35 && find.byKey(cle).evaluate().isEmpty; i++) {
+          await t.drag(liste, const Offset(0, -250));
+          await t.pump();
+        }
+        await t.ensureVisible(find.byKey(cle));
+        await t.pumpAndSettle();
+        await t.tap(find.byKey(cle));
+        await t.pumpAndSettle();
+        expect(find.byType(EcranActivite), findsOneWidget, reason: 'la leçon doit s’ouvrir même si la WebView est déjà en pause');
+        expect(t.widget<EcranActivite>(find.byType(EcranActivite)).activite.num, ou == 'chaine' ? 391 : moments[1].lecon);
+        Navigator.of(t.element(find.byType(EcranActivite))).pop();
+        await t.pumpAndSettle();
+        expect(find.byType(page), findsOneWidget, reason: 'le retour revient à la page d’origine');
+      }
+      Navigator.of(t.element(find.byType(page))).pop();
+      await t.pumpAndSettle();
+      expect(find.byType(page), findsNothing, reason: ou);
+    }
+    for (final m in [{'ou': 'inconnu'}, {'ou': 'minijeu', 'id': 'rien'}, <String, Object>{}]) {
+      e.recevoir({'type': 'cantine', ...m});
+      await t.pumpAndSettle();
+      expect(find.byType(PageCantine), findsNothing);
+    }
   });
 
   testWidgets('sans 3D, les mêmes leçons restent accessibles', (t) async {

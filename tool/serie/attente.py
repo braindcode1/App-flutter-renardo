@@ -5,7 +5,7 @@ import glob, json, os, subprocess, sys
 I = os.path.dirname(os.path.abspath(__file__)); S = os.environ['STUDIO'] + '/attente'; os.makedirs(S, exist_ok=True)
 for d in glob.glob(os.environ['REPLIQUES'] + '/s??e??'):
     if not os.path.lexists(f'{S}/{os.path.basename(d)}'): os.symlink(d, f'{S}/{os.path.basename(d)}')
-for ep in sys.argv[1:]:
+for ep in [f[:-5] for f in sorted(os.listdir(I + '/dialogues')) if f.endswith('.json') and f[:-5] in sys.argv[1:]]:   # seulement des épisodes qui existent
     o = f'{S}/{ep}'; os.path.islink(o) and os.unlink(o)
     subprocess.run([sys.executable, I + '/decouper.py', ep, o], check=True, stdout=subprocess.DEVNULL); R = json.load(open(o + '/mots.json')); n = 0
     for nom, L in json.load(open(f'{I}/dialogues/{ep}.json')).items():

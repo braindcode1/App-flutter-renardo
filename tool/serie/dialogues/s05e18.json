@@ -1,0 +1,72 @@
+{
+ "titre": "La bouteille trop pleine de l'hiver",
+ "lecon": 511,
+ "Narrateur": {
+  "n1": "Un soir d'hiver, on oublia une bouteille dehors. Elle n'était pas contente. Mais elle était pleine.",
+  "n2": "C'est pour ça qu'en hiver, on vide les tuyaux du jardin. La glace est plus forte qu'eux.",
+  "n3": "Une nuit, un peu d'eau s'était glissée dans une fente du rocher. Elle avait gelé. Elle avait poussé. Et le rocher avait fait : crac.",
+  "n4": "Et ce soir-là, quand l'hiver frappa à la porte, la bouteille répondit : entrez, il y a de la place.",
+  "annonce": "Dimanche prochain, une bouteille passe la nuit dehors. Au matin, elle a une drôle de tête !",
+  "c1": {
+   "texte": "Quand l'eau gèle, elle prend plus de place.",
+   "voix": "cours-511",
+   "phrases": [
+    2
+   ]
+  },
+  "c2": {
+   "texte": "Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
+   "voix": "cours-511",
+   "phrases": [
+    3
+   ]
+  }
+ },
+ "Bouteille d'eau": {
+  "b1": "Pleine à ras bord ! Pas une bulle de libre. Voilà l'élégance.",
+  "b2": "Oh ! Ça pousse ! Quelqu'un pousse à l'intérieur !",
+  "b3": "Ne me regardez pas. J'ai avalé l'hiver.",
+  "b4": "Tout ça… avec un peu d'eau ? Alors je ne suis pas gonflée. Je suis puissante !",
+  "b5": "Bois une gorgée, s'il te plaît. J'aimerais garder une petite place."
+ },
+ "Gourde": {
+  "g1": "Moi, je garde toujours une petite place. On ne sait jamais qui peut venir.",
+  "g2": "L'hiver est passé, cette nuit. Je l'ai mis dans la petite place."
+ },
+ "Thermomètre": {
+  "t1": "Zéro degré ! Moins deux ! Moins quatre ! Qui dit mieux ?",
+  "t2": "Moins six ! Adjugé à l'hiver !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  },
+  "l2": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l3": {
+   "texte": "C'est super !",
+   "voix": "avatar-fille-super"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-garcon-froid"
+  },
+  "o2": {
+   "texte": "Bien sûr !",
+   "voix": "avatar-garcon-bien-sur"
+  },
+  "o3": {
+   "texte": "Bouh, un fantôme !",
+   "voix": "avatar-garcon-fantome"
+  },
+  "o4": {
+   "texte": "On y va !",
+   "voix": "avatar-garcon-on-y-va"
+  }
+ }
+}
