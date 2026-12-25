@@ -38,6 +38,20 @@ void main() {
     return Progres.charger();
   }
 
+  test('chaque phrase d\'un tutoriel a sa voix', () {
+    final voix = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map).cast<String, String>();
+    // comme Voix : l'enregistrement du kit, ou la même phrase dite ailleurs (« Découpe les cartes. » sert à plusieurs jeux)
+    final parTexte = {for (final e in voix.entries) if (!e.key.startsWith('avatar-') && !e.key.startsWith('recre-') && !e.key.startsWith('aliment-')) e.value.trim(): e.key};
+    final manque = <String>{};
+    for (final k in kits) {
+      for (final (nom, texte) in [('intro', k.intro), for (final (i, e) in k.etapes.indexed) ('${i + 1}', e), ('regle', k.regle)]) {
+        final clip = voix.containsKey('kit-${k.voix}-$nom') ? 'kit-${k.voix}-$nom' : parTexte[texte.trim()] ?? 'kit-${k.voix}-$nom';
+        if (voix[clip] != texte || !File('assets/voix/$clip.mp3').existsSync()) manque.add('$clip : $texte${voix[clip] == null ? '' : ' (dit : ${voix[clip]})'}');
+      }
+    }
+    expect(manque, isEmpty);
+  });
+
   test('chaque kit a son jeu, son image et ses feuilles', () {
     expect({for (final k in kits) k.id}, hasLength(kits.length));
     expect({for (final k in kits) k.jeu}, {for (final j in jeux) j.id}, reason: 'un jeu en papier pour chaque jeu');

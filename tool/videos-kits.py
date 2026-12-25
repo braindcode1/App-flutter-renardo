@@ -15,6 +15,8 @@ sortie = R + '/build/videos-kits'
 # les noms viennent des fichiers du dépôt, pas de la ligne de commande ni des JSON
 KITS = [f[4:-5] for f in sorted(os.listdir(R + '/assets/kits')) if f.startswith('kit-') and f.endswith('.webp')]
 VOIX = {f: f'{R}/assets/voix/{f}' for f in os.listdir(R + '/assets/voix')}
+# la même phrase sert à plusieurs jeux : comme dans l'application, on la retrouve aussi par son texte
+PAR_TEXTE = {t.strip(): VOIX.get(n + '.mp3') for n, t in json.load(open(R + '/assets/voix/index.json')).items() if not n.startswith(('avatar-', 'recre-', 'aliment-'))}
 choix = [k for k in KITS if k in sys.argv[1:]]
 os.makedirs(sortie, exist_ok=True)
 choix = [k for k in choix if not os.path.exists(f'{sortie}/jeu-papier-{k}.webp')]
@@ -32,7 +34,7 @@ for k in choix:
     for m, (nom, texte) in enumerate(info['textes']):
         f = f'{tuto}/{m}.rgba'
         n = os.path.getsize(f) // IMAGE
-        son = VOIX.get(f"kit-{info['voix']}-{nom}.mp3")
+        son = VOIX.get(f"kit-{info['voix']}-{nom}.mp3") or PAR_TEXTE.get(texte.strip())
         a_voix = son is not None
         total = max(n / 15 + .8, (duree(son) + 1.1) if a_voix else 1.4 + len(texte) / 15)
         if a_voix: voix.append((son, t + .3))
