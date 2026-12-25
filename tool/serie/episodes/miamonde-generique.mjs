@@ -1,7 +1,8 @@
 // Les génériques de Miamonde, les mêmes pour tous les épisodes : seuls les comédiens, le titre et la recette changent (COMEDIENS_M).
 // PART=ouverture|fin EP=m01e01 CHANSON=<dossier de ouverture.mp3 et fin.mp3> node dessin.mjs episodes/miamonde-generique.mjs sortie.mp4
 import { readFileSync } from 'fs'
-import { decor, eleve, prof, chose, objet, son } from '../commun.mjs'
+import { decor, eleve, objet, son } from '../commun.mjs'
+import { profM as prof, choseM as chose } from '../miamonde-assets.mjs'
 const { PART = 'ouverture', EP = 'm01e01', CHANSON } = process.env, S = JSON.parse(readFileSync(new URL('../../miamonde/s01.json', import.meta.url))), E = S.episodes[+EP.slice(-2) - 1], suite = S.episodes[+EP.slice(-2)]
 const ob = (n, p, h, o = {}) => objet(n, p, { h, ...o }), J = { humeur: 'joie' }, nuage = (p, h = .6, o = {}) => chose('vilain-nuage', h, p, { borne: 40, tetu: false, flotte: .06, ...o })
 const C = { m01e01: [['noe', p => eleve('noe', p, J), 'Noé', 'Il n\'aimait rien. Il n\'avait rien goûté.', 'terrier'], ['tom', p => prof('tomate', p, J), 'Tomatina', 'La gardienne des tomates', 'marche'], ['pot', p => prof('citrouille', p, J), 'Chef Potiron', 'Un filet, pas une rivière !', 'potager'], ['fad', p => nuage(p, .95), 'Fadasse', 'Pour vous desservir', 'ciel']],

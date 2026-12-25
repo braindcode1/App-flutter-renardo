@@ -36,6 +36,7 @@ FAMILLES = {"eleve": (150, "glb-eleve-"), "prof": (18, "glb-prof-"),
             "compagnon": (10, "glb-compagnon-"), "serie": (163, "glb-")}
 EDITION = re.compile(r"\d{8}-r[1-9][0-9]{0,3}\Z")
 IDENT = re.compile(r"[a-z0-9][a-z0-9-]{0,63}\Z")
+FADASSE_CLIPS = {"Repos_Flotte", "Joie", "Regard_Timide", "Curieux", "Surprise", "Cligne"}
 EXTRA_ELEVES = {"arjun": "Arjun", "wei": "Wei", "yuki": "Yuki"}
 
 
@@ -139,10 +140,19 @@ def preparer(data: Path, sortie: Path, edition: str, inputs: list[str]) -> dict:
             if nom in noms or nom in vus or nom in versions:
                 raise ValueError(f"collision de version : {nom}; incrémenter l'édition")
             meta = inspecter_glb(raw)
-            if len(meta["animations"]) < attendu:
-                raise ValueError(f"{nom} : {len(meta['animations'])} animations, minimum {attendu}")
-            if famille in ("eleve", "prof", "serie") and not meta["squelettes"]:
-                raise ValueError(f"{nom} : squelette absent")
+            # Fadasse est le nuage animé par morphes et transformations, non
+            # humanoïde. Exception étroite : les six vrais clips nommés sont
+            # exigés et le fichier statique reste exclu. Tout autre héros
+            # de série doit garder son squelette et au moins 163 gestes.
+            fadasse = famille == "serie" and ident == "fadasse"
+            if fadasse:
+                if set(meta["animations"]) != FADASSE_CLIPS:
+                    raise ValueError(f"{nom} : six clips Fadasse attendus")
+            else:
+                if len(meta["animations"]) < attendu:
+                    raise ValueError(f"{nom} : {len(meta['animations'])} animations, minimum {attendu}")
+                if famille in ("eleve", "prof", "serie") and not meta["squelettes"]:
+                    raise ValueError(f"{nom} : squelette absent")
             title = titres.get(modele, "")
             if title:
                 title = (title.split(" : ", 1)[1] if " : " in title else

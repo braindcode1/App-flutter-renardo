@@ -6,6 +6,8 @@
 // Si le point d'appui est assez près du gros animal, la planche bascule et le gros animal monte.
 // Les poids sont des poids de jeu (pancarte sur chaque animal) ; le calcul est celui d'un vrai levier :
 // poids × distance au point d'appui, de chaque côté. Pas de chrono, pas de vies.
+import { courTechnique } from '../decor-technique-studio.js';
+import { materiauGrain } from '../decor-sciences-studio.js';
 const ANIMAUX = {
   souris: { nom: 'la souris', du: 'de la souris', poids: 1, taille: 0.45 },
   poussin: { nom: 'le poussin', du: 'du poussin', poids: 1, taille: 0.45 },
@@ -38,11 +40,11 @@ export default {
   id: 'levier-balance',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    courTechnique(api,'levier');
     api.cadrer({ debout: [[0, 3.6, 11.5], [0, 1.9, 0]], couche: [[0, 3.0, 9], [0, 1.4, 0]] });
 
     // ---------- la piste du point d'appui (graduations au sol)
-    const piste = new THREE.Mesh(new THREE.PlaneGeometry(3.5, 1.0), new THREE.MeshLambertMaterial({ color: '#E9D3A6' }));
+    const piste = new THREE.Mesh(new THREE.PlaneGeometry(3.5, 1.0), materiauGrain(THREE,'#d7c6a6','#9c8461'));
     piste.rotation.x = -Math.PI / 2;
     piste.position.y = 0.01;
     piste.receiveShadow = true;
@@ -60,9 +62,9 @@ export default {
     forme.lineTo(0.36, 0);
     forme.lineTo(0, H);
     forme.closePath();
-    const geoAppui = new THREE.ExtrudeGeometry(forme, { depth: 0.8, bevelEnabled: false });
+    const geoAppui = new THREE.ExtrudeGeometry(forme,{depth:.8,bevelEnabled:true,bevelSize:.018,bevelThickness:.018,bevelSegments:2});
     geoAppui.translate(0, 0, -0.4);
-    const appui = new THREE.Mesh(geoAppui, new THREE.MeshLambertMaterial({ color: '#E8731A' }));
+    const appui = new THREE.Mesh(geoAppui, new THREE.MeshStandardMaterial({color:'#e29742',metalness:.25,roughness:.48}));
     appui.castShadow = appui.receiveShadow = true;
     scene.add(appui);
 
@@ -71,7 +73,7 @@ export default {
     planche.position.y = H;
     const barre = new THREE.Group();
     planche.add(barre);
-    const bois = new THREE.Mesh(new THREE.BoxGeometry(DEMI * 2, 0.14, 0.7), new THREE.MeshLambertMaterial({ color: '#C98A4B' }));
+    const bois = new THREE.Mesh(new THREE.BoxGeometry(DEMI * 2, 0.14, 0.7), materiauGrain(THREE,'#ba8d5d','#745438','bois',4,1));
     bois.position.y = 0.07;
     bois.castShadow = bois.receiveShadow = true;
     barre.add(bois);
@@ -80,6 +82,8 @@ export default {
       bout.position.set(x, 0.08, 0);
       barre.add(bout);
     }
+    const boulonMat=new THREE.MeshStandardMaterial({color:'#967b62',metalness:.4,roughness:.35});
+    for(const x of [-2.31,2.31])for(const z of [-.22,.22]){const b=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.02,12),boulonMat);b.position.set(x,.15,z);barre.add(b);}
     scene.add(planche);
 
     // ---------- Renardeau, derrière la balançoire
@@ -157,7 +161,9 @@ export default {
     let m = -1, sb = 1, idx = 0, p = 0, pVu = 0, ouvert = false, essais = 0, juste = 0, bonIdx = 0;
     let petit = null, gros = null, bascule = false, phraseManche = '';
 
+    let controles=[];
     const exposer = () => {
+      controles.forEach(b=>b.disabled=!ouvert);
       window.__levier = { ouvert, manche: m, idx, bonIdx, sb, essais, juste };
     };
     exposer();
@@ -197,6 +203,8 @@ export default {
       if (n === idx) { hud.bandeau('Bout de la piste', '#2864B7', 700); return; }
       idx = n;
       p = idx * PAS;
+      const fmt=n=>n.toFixed(2).replace('.',',');
+      hud.consigne(`Petit : ${fmt(A+sb*p)} m · Gros : ${fmt(A-sb*p)} m`);
       exposer();
     };
 
@@ -306,11 +314,12 @@ export default {
       }
     };
 
-    api.boutons([
+    controles=api.boutons([
       { html: '◀', classe: 'bleu', action: () => bouger(-1), touche: 'ArrowLeft' },
       { html: 'Saute !', classe: 'vert texte', action: () => { void sauter(); }, touche: 'Enter' },
       { html: '▶', classe: 'bleu', action: () => bouger(1), touche: 'ArrowRight' },
     ]);
+    controles.forEach(b=>b.disabled=true);
     api.glisser((s) => { if (s === 'gauche') bouger(-1); else if (s === 'droite') bouger(1); });
     api.touchable(renard.groupe, () => { if (ouvert && phraseManche) { api.dire(phraseManche); api.jouer('Talk_with_Left_Hand_Raised', { boucle: false, puis: 'Idle_11' }); } });
 

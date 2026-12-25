@@ -9,10 +9,10 @@ from pathlib import Path
 import atelier_studio as a
 
 
-def glb(n=10):
+def glb(n=10, names=None):
     g = {"asset": {"version": "2.0"}, "buffers": [{"byteLength": 4}],
          "nodes": [{"mesh": 0}], "scenes": [{"nodes": [0]}],
-         "meshes": [{"primitives": []}], "animations": [{"name": f"Clip{i}"} for i in range(n)]}
+         "meshes": [{"primitives": []}], "animations": [{"name": name} for name in (names if names is not None else [f"Clip{i}" for i in range(n)])]}
     j = json.dumps(g).encode()
     j += b" " * (-len(j) % 4)
     return (struct.pack("<5I", 0x46546C67, 2, 28 + len(j) + 4, len(j), 0x4E4F534A)
@@ -74,6 +74,21 @@ class AtelierStudio(unittest.TestCase):
             out.write(b"alteration")
         with self.assertRaises(ValueError):
             a.activer(self.stage, mapf, self.w / "tampered")
+
+    def test_fadasse_morph_character(self):
+        f = self.w / "fadasse.glb"
+        f.write_bytes(glb(names=sorted(a.FADASSE_CLIPS)))
+        a.preparer(self.data, self.stage, "20261225-r3", [f"serie:{f}"])
+        meta = a.lire(self.stage / "candidat" / a.VERSIONS)["glb-fadasse--studio-20261225-r3.glb"]
+        self.assertEqual(set(meta["animations"]), a.FADASSE_CLIPS)
+        self.assertEqual(meta["squelettes"], 0)
+        f.write_bytes(glb(6))
+        with self.assertRaises(ValueError):
+            a.preparer(self.data, self.w / "bad", "20261225-r4", [f"serie:{f}"])
+        autre = self.w / "carotin.glb"
+        autre.write_bytes(glb(names=sorted(a.FADASSE_CLIPS)))
+        with self.assertRaises(ValueError):
+            a.preparer(self.data, self.w / "bad2", "20261225-r4", [f"serie:{autre}"])
 
     def test_glb_header(self):
         with self.assertRaises(ValueError):

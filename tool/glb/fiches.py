@@ -57,6 +57,16 @@ def peau(base, sombre=None, motif=None, habit='c9b2ea', habit2='f1e8ff', botte='
             # Deux lignes de couture claires le long de la jonction tige/semelle.
             seam=np.exp(-((p[:,1]-.017)/.0027)**2)*s
             C=mel(C,H(revers),.28*seam*(.72+.28*np.sin(p[:,0]*360)**2))
+            if f.get('cinema_hd'):
+                chemise=z=='chemise';ourlet=z=='ourlet';sole=z=='semelle'
+                C[chemise]=H(f.get('chemise','e9d8b8'))*(.94+.08*t[chemise,None]);C[ourlet]=H(habit2)*.96;C[sole]=H(f.get('semelle','92623b'))*(.88+.12*t[sole,None])
+                cloth=np.isin(z,['habit','chemise','revers','ourlet','bas']); leath=np.isin(z,['botte','semelle'])
+                u1=p[:,0]*390+p[:,2]*420;v1=p[:,1]*460
+                grain_t=(.5+.5*np.sin(u1+np.sin(v1)*.26))*(.5+.5*np.sin(v1+np.sin(u1)*.22));grain_l=bruit(p*180+11)
+                h+=cloth*(grain_t-.5)*.12+leath*(grain_l-.5)*.16
+                C*= (1+cloth*.026*(grain_t-.5)+leath*.035*(grain_l-.5))[:,None]
+                # Couture du col, variation fibre par fibre, cuir plus clair à l'extrémité.
+                C=mel(C,H(revers),.12*cloth*pas(.38,.66,np.sin(p[:,1]*234)**2)*pas(.90,1,bruit(p*66)))
             return np.clip(C*(.97+.06*t[:, None]), 0, 1), h
         return col
     return fab
@@ -79,7 +89,19 @@ def feuilles(liste, c1='4f9a3a', c2='8ccf5a'):
             sidevein=np.exp(-((np.sin(np.pi*(u*5.7-np.abs(vv)*.46)))/.20)**2)*pas(.08,.2,u)*pas(.98,.75,u)*pas(.04,.18,np.abs(vv))
             mid=np.exp(-(vv/.105)**2)*pas(1,.80,u)
             C=mel(C,b,.19*sidevein+.30*mid); C*=np.where(np.arange(len(p))<len(p)//2,1.05,.86)[:,None]
-            x['D'].plus(p, n, t, C.clip(0,1), 'Head')
+            x['D'].plus(p, n, t, C.clip(0,1), 'Head',mat='feuille')
+            if f.get('cinema_hd'):
+                # Nervure centrale et embranchements suivent exactement le maillage bombé.
+                Q=p[:nu*nv].reshape(nu,nv,3);N=n[:nu*nv].reshape(nu,nv,3);mid=nv//2
+                line=Q[1:-1,mid]+N[1:-1,mid]*.0011
+                pp,nn,tt=tube(line,np.linspace(max(.0007,l[5]*.018),.00035,len(line)),7)
+                x['D'].plus(pp,nn,tt,(a*.38+b*.62).clip(0,1),'Head',mat='feuille')
+                for row in (4,8,12,16):
+                    for side in (-1,1):
+                        cols=np.arange(mid,mid+side*(mid-1),side); rows=np.clip(row+np.arange(len(cols))//2,0,nu-2)
+                        q=Q[rows,cols]+N[rows,cols]*.0006
+                        pp,nn,tt=tube(q,np.linspace(.00062,.00022,len(q)),5)
+                        x['D'].plus(pp,nn,tt,(a*.68+b*.32).clip(0,1),'Head',mat='feuille')
     return g
 def fanes_carotte(liste, c1='427d2c', c2='95c15c'):
     """Feuilles composées de carotte, avec rachis courbe et folioles en paires.
@@ -130,11 +152,16 @@ def robe(c='c9b2ea', c2='f3eaff', y=.310, L=.125, r=.066, R=.135, n=9, forme='ju
         g_ = (np.abs(p[:, 0])/(R)*.5)*Vv.ravel(); j = np.zeros((m, 4), int); w = np.zeros((m, 4)); j[:, 0] = N.index('Hips'); j[:, 1] = N.index('LeftUpLeg'); j[:, 2] = N.index('RightUpLeg'); av = .42*Vv.ravel()*pas(-.6, .8, p[:, 2]/R); w[:, 1] = av*pas(-.3, .7, p[:, 0]/R); w[:, 2] = av*pas(-.3, .7, -p[:, 0]/R); w[:, 0] = 1-w[:, 1]-w[:, 2]
         if forme=='petale':
             lower=p*np.array([.94,1,.94])+[0,-.021,0]; lower_c=(C*.60+lin(H(c2))*.40).clip(0,1)
-            x['D'].plus(lower,nn,t,lower_c,j=j,w=w); x['D'].plus(lower-nn*.0018,-nn,t[:,::-1],lower_c*.72,j=j,w=w)
-        x['D'].plus(p, nn, t, C.clip(0, 1), j=j, w=w); x['D'].plus(p-nn*.002, -nn, t[:, ::-1], (C*.6).clip(0, 1), j=j, w=w)
+            x['D'].plus(lower,nn,t,lower_c,j=j,w=w,mat='tissu'); x['D'].plus(lower-nn*.0018,-nn,t[:,::-1],lower_c*.72,j=j,w=w,mat='tissu')
+        x['D'].plus(p, nn, t, C.clip(0, 1), j=j, w=w,mat='tissu'); x['D'].plus(p-nn*.002, -nn, t[:, ::-1], (C*.6).clip(0, 1), j=j, w=w,mat='tissu')
         if forme=='petale':
+            if x['f'].get('cinema_hd'):
+                for i,ang in enumerate(np.linspace(0,2*np.pi,n,False)):
+                    direction=np.array([np.sin(ang)*.57,-1,np.cos(ang)*.57]);base=np.array([np.sin(ang)*r,y+.008,np.cos(ang)*r*.94]);normal=np.array([np.sin(ang),.05,np.cos(ang)])
+                    pp,nn,tt,vv=feuille(base,direction,normal,L*.92,2*np.pi*R/n*.85,-.12,.025,18,11,.72)
+                    x['D'].plus(pp,nn,tt,(lin(H(c))*(.82+.24*vv[:,None])).clip(0,1),'Hips',mat='tissu')
             edge=np.arange(8,len(p),9); P0=p[edge]; pn,n0,t0=tube(P0,.0020,6)
-            x['D'].plus(pn,n0,t0,lin(H(c2))*.80,j=np.repeat(j[edge],6,0),w=np.repeat(w[edge],6,0))
+            x['D'].plus(pn,n0,t0,lin(H(c2))*.80,j=np.repeat(j[edge],6,0),w=np.repeat(w[edge],6,0),mat='tissu')
             zz,_=x['face'](0,y+.055)
             if zz is not None:fleurs([(0,y+.055,zz+.006,(0,.22,1),.025,c2,'Spine1')],repere=False)(x)
     g.tenue = 1
@@ -251,6 +278,10 @@ def m_hibou(masque, bord, raies):
 def m_taupe(C, p, n, z, k): return C
 def m_souris(C, p, n, z, k): v = (z == 'tronc') & (np.abs(p[:, 0]) < .115) & (p[:, 1] > .33) & ((np.abs(p[:, 0]) > .040+.10*np.maximum(0, .45-p[:, 1])) | (p[:, 2] < 0)); C[v] = (H('6d7344')*(.8+.35*bruit(p*110))[:, None])[v]; return C
 def m_fraise(C, h, p, n, z, k):
+    if k['f'].get('cinema_hd'):
+        from cinema_vege import texture_akenes
+        a=texture_akenes(C,h,p,z,k['f'])
+        if a is not None:return a
     # Akènes ovoïdes légèrement irréguliers, chacun dans une petite fossette.
     q = z == 'fruit'; o = np.array(k['f']['tete'][:3]); d = p-o
     th = np.arctan2(d[:,0],d[:,2]); radius=np.maximum(np.hypot(d[:,0],d[:,2]),.028)
