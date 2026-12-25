@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/ateliers_pratiques.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
 import '../data/revisions.dart';
@@ -17,9 +18,15 @@ class SuiviMatiere {
     this.etoiles,
     this.revisionsDues,
     this.revisionsConsolidees,
+    this.ateliers,
   );
   final Salle salle;
-  final int total, faites, etoiles, revisionsDues, revisionsConsolidees;
+  final int total,
+      faites,
+      etoiles,
+      revisionsDues,
+      revisionsConsolidees,
+      ateliers;
   double get part => total == 0 ? 0 : faites / total;
 }
 
@@ -27,6 +34,7 @@ List<SuiviMatiere> suivreMatieres(Contenu c, Progres p, {bool classe = false}) {
   final niveau = p.niveauScolaire;
   final dues = p.questionsDuJour(c);
   final revisions = p.revisions;
+  final badges = p.ateliersReussis();
   final data = <SuiviMatiere>[];
   for (final s in c.salles) {
     final activites = [
@@ -43,6 +51,9 @@ List<SuiviMatiere> suivreMatieres(Contenu c, Progres p, {bool classe = false}) {
         activites.fold(0, (n, a) => n + p.etoiles(a.num)),
         dues.where((q) => nums.contains(q.lecon.num)).length,
         revisions.where((r) => nums.contains(r.lecon) && r.acquise).length,
+        activites
+            .where((a) => badges.contains(atelierParLecon[a.num]?.id))
+            .length,
       ),
     );
   }
@@ -75,7 +86,8 @@ class _EcranSuiviState extends State<EcranSuivi> {
           total = data.fold(0, (n, m) => n + m.total),
           faites = data.fold(0, (n, m) => n + m.faites),
           revisions = data.fold(0, (n, m) => n + m.revisionsDues),
-          consolidees = data.fold(0, (n, m) => n + m.revisionsConsolidees);
+          consolidees = data.fold(0, (n, m) => n + m.revisionsConsolidees),
+          ateliers = data.fold(0, (n, m) => n + m.ateliers);
       return Scaffold(
         backgroundColor: Couleurs.creme,
         appBar: AppBar(
@@ -164,6 +176,27 @@ class _EcranSuiviState extends State<EcranSuivi> {
                             '$consolidees',
                             'Consolidées',
                             Icons.check_circle_outline_rounded,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.science_rounded,
+                          color: Colors.white,
+                          size: 20,
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            '$ateliers/$total ateliers pratiques réussis',
+                            key: const Key('suivi-ateliers'),
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w800,
+                            ),
                           ),
                         ),
                       ],
@@ -301,6 +334,14 @@ class _EcranSuiviState extends State<EcranSuivi> {
                             '${m.faites} sur ${m.total} leçons · ${m.etoiles} étoiles',
                             style: const TextStyle(
                               fontWeight: FontWeight.w800,
+                              fontSize: 13,
+                            ),
+                          ),
+                          Text(
+                            '${m.ateliers}/${m.total} ateliers pratiques',
+                            style: const TextStyle(
+                              color: Couleurs.violet,
+                              fontWeight: FontWeight.w700,
                               fontSize: 13,
                             ),
                           ),

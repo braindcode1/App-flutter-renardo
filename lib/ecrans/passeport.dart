@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/cantine.dart';
+import '../data/ateliers_pratiques.dart';
 import '../data/contenu.dart';
 import '../data/familles.dart';
 import '../data/kits.dart';
@@ -11,6 +12,7 @@ import '../data/profils.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import 'activite.dart';
+import 'atelier_pratique.dart';
 import 'album.dart';
 import 'aventure.dart';
 import 'cantine.dart';
@@ -227,6 +229,16 @@ class _EcranPasseportState extends State<EcranPasseport> {
                 icone: Icons.sports_esports_rounded,
                 couleur: Couleurs.orange,
                 onTap: _jeux,
+              ),
+              _LienPasseport(
+                key: const Key('passeport-laboratoire'),
+                titre: 'Mon laboratoire',
+                nombre:
+                    '${p.ateliersReussis().length}/${ateliersPratiques.length} réussis',
+                sous: 'Un atelier pratique par leçon',
+                icone: Icons.science_rounded,
+                couleur: Couleurs.violet,
+                onTap: () => EcranLaboratoire.ouvrir(context, contenu, p),
               ),
               _LienPasseport(
                 key: const Key('passeport-kits'),

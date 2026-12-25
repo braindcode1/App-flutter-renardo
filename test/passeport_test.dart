@@ -11,6 +11,8 @@ import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/cantine.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/ateliers_pratiques.dart';
+import 'package:renardeau/ecrans/atelier_pratique.dart';
 import 'package:renardeau/data/devoirs.dart';
 import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
@@ -181,6 +183,23 @@ void main() {
       image.dispose();
     });
   }
+
+  testWidgets(
+    'le passeport montre le vrai progrès du laboratoire et ouvre son catalogue',
+    (t) async {
+      final p = await exemple(capture: true);
+      await p.noterAtelier(atelierParLecon[750]!, profil: p.profilActif);
+      await mobile(t, EcranPasseport(contenu: contenu, progres: p));
+      final lien = find.byKey(const Key('passeport-laboratoire'));
+      await t.scrollUntilVisible(lien, 250);
+      await t.ensureVisible(lien);
+      await t.pumpAndSettle();
+      expect(find.text('1/750 réussis'), findsOneWidget);
+      await t.tap(lien);
+      await t.pumpAndSettle();
+      expect(find.byType(EcranLaboratoire), findsOneWidget);
+    },
+  );
 
   testWidgets(
     'ouvre le passeport depuis l’album et guide jusqu’à la vraie leçon',
