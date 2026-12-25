@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'sourcils_indices.dart';
 import 'regard_avatar.dart';
+import 'sculpt_avatar.dart';
 
 /// Les nouveaux morphs ne dupliquent pas les maillages. Les données creuses
 /// contiennent uniquement les sommets qui bougent, à la suite du GLB habillé.
@@ -127,28 +128,7 @@ Uint8List visageAvatar(
   final cx = (xmin + xmax) / 2,
       cy = (ymin + ymax) / 2,
       largeur = math.max(.001, (xmax - xmin) / 2);
-  // Affine légèrement le relief du nez en conservant la silhouette et la couleur d'origine.
-  final peau = prim(
-    tete,
-  ).firstWhere((p) => mats[p['material'] as int]['name'] == 'Peau');
-  final pi = position(peau), pa = accessoires[pi];
-  final lo = [double.infinity, double.infinity, double.infinity],
-      hi = [-double.infinity, -double.infinity, -double.infinity];
-  for (var j = 0; j < count(pi); j++) {
-    final x = val(pi, j, 0), y = val(pi, j, 1), z = val(pi, j, 2);
-    final u = (x - cx) / .066, v = (y - (cy + .074)) / .066;
-    final k = math.max(0.0, 1 - u * u - v * v),
-        avant = ((z - .28) / .075).clamp(0.0, 1.0);
-    final zn = z + .006 * k * k * avant;
-    b.setFloat32(off(pi) + pas(pi) * j + 8, zn, Endian.little);
-    final p = [x, y, b.getFloat32(off(pi) + pas(pi) * j + 8, Endian.little)];
-    for (var k = 0; k < 3; k++) {
-      lo[k] = math.min(lo[k], p[k]);
-      hi[k] = math.max(hi[k], p[k]);
-    }
-  }
-  pa['min'] = lo;
-  pa['max'] = hi;
+  sculptureAvatar(g, local, cx, cy);
   // Deux mouvements de sourcils (lever et froncer), sélectionnés par composants.
   final sourcils = sourcilsIndices[id] ?? const <List<int>>[];
   final tous = {for (final groupe in sourcils) ...groupe};

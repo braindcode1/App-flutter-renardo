@@ -99,7 +99,7 @@ void main() {
       expect(mats['Material_0']!['pbrMetallicRoughness']['metallicFactor'], 0);
       expect(mats['Peau']!['normalTexture']['scale'], .16);
       expect(mats['Oeil']!['pbrMetallicRoughness']['roughnessFactor'], .37);
-      expect(mats['Cheveux']!['pbrMetallicRoughness']['roughnessFactor'], .49);
+      expect(mats['Cheveux']!['pbrMetallicRoughness']['roughnessFactor'], .60);
     }
   });
 
@@ -134,6 +134,24 @@ void main() {
       }
       final n=ByteData.sublistView(b).getUint32(12,Endian.little);
       expect(ByteData.sublistView(b).getUint32(20+n,Endian.little),b.length-28-n);
+    }
+  });
+
+  test('la sculpture du nez et du contour garde le maillage des 28 visages', () {
+    (int, double) peau(Uint8List b) {
+      final g = entete(b);
+      final m = (g['meshes'] as List).cast<Map>().firstWhere((m)=>m['name']=='Tete');
+      final p = (m['primitives'] as List).cast<Map>().firstWhere((p)=>
+        (g['materials'] as List)[p['material']]['name']=='Peau');
+      final a = (g['accessors'] as List)[p['attributes']['POSITION']] as Map;
+      return (a['count'] as int, (a['max'][2] as num).toDouble());
+    }
+    for(final e in eleves) {
+      final original=peau(File('assets/3d/eleves/${e.id}.bin').readAsBytesSync());
+      final nouveau=peau(glb(e,e.tenue));
+      expect(nouveau.$1,original.$1,reason:e.id);
+      expect(nouveau.$2-original.$2,greaterThan(.022),reason:e.id);
+      expect(nouveau.$2-original.$2,lessThan(.076),reason:e.id);
     }
   });
 

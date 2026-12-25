@@ -2,6 +2,7 @@
 import json, math, struct
 from pathlib import Path
 from regard_avatar import douceur, iris_texture, tourner
+from sculpt_avatar import sculpture
 MASKS=json.loads(Path(__file__).with_name('sourcils.json').read_text())
 def visage(g,local,id,base):
     ac=g['accessors'];bv=g['bufferViews'];meshes=g['meshes'];mats=g['materials'];fin=bytearray()
@@ -34,11 +35,7 @@ def visage(g,local,id,base):
     bp=[ac[pi(p)] for p in bouche['primitives']]
     xmin=min(a['min'][0] for a in bp);xmax=max(a['max'][0] for a in bp);ymin=min(a['min'][1] for a in bp);ymax=max(a['max'][1] for a in bp)
     cx=(xmin+xmax)/2;cy=(ymin+ymax)/2;largeur=max(.001,(xmax-xmin)/2)
-    peau=next(p for p in tete['primitives'] if mats[p['material']]['name']=='Peau');i=pi(peau);lo=[math.inf]*3;hi=[-math.inf]*3
-    for j in range(ac[i]['count']):
-        x,y,z=(val(i,j,k) for k in range(3));u=(x-cx)/.066;v=(y-(cy+.074))/.066;k=max(0,1-u*u-v*v);avant=min(1,max(0,(z-.28)/.075));zn=f32(z+.006*k*k*avant)
-        struct.pack_into('<f',local,offset(i)+stride(i)*j+8,zn);p=[x,y,zn];lo=[min(x,y) for x,y in zip(lo,p)];hi=[max(x,y) for x,y in zip(hi,p)]
-    ac[i]['min']=lo;ac[i]['max']=hi
+    sculpture(g,local,cx,cy)
     ids=set(i for x in MASKS[id] for i in x)
     for p in tete['primitives']:
         i=pi(p);n=ac[i]['count'];hair=mats[p['material']]['name']=='Cheveux'
