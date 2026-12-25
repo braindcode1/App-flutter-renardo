@@ -52,6 +52,9 @@ export const COMEDIENS = {
   'Goutte grise': { surnom: 'Grise le matin, claire le soir', id: 'grise', fait: p => objet('grise_s05e15', p, { h: .7, humeur: 'joie', borne: 50, tetu: false }), decor: ['grotte', .56], saute: .15 },
   'Gâteau': { surnom: 'Il avait des projets', id: 'gateau', fait: p => objet('gateau_s05e16', p, { h: .8, humeur: 'joie', borne: 40, tetu: false }), decor: ['potager', .56], saute: .1 },
   Poule: { surnom: 'Un œuf chaque matin', id: 'poule', fait: p => objet('poule_s05e16', p, { h: 1, humeur: 'content', borne: 40, tetu: false }), decor: ['potager', .56], saute: .1 },
+  Roi: { surnom: 'Il ferme tout à double tour', id: 'roi', fait: p => objet('bonhomme_s05e17', p, { h: 1.3, corps: '#7d3fb8', cape: '#b3202f', barbe: '#f4efe8', moustache: '#fffdf8', cheveux: '#f4efe8', ceinture: '#5a3a26', humeur: 'mefiant', borne: 40, tetu: false }), decor: ['temple', .56] },
+  Bijoutier: { surnom: 'Honnête, mais il a chaud', id: 'bijoutier', fait: p => objet('bonhomme_s05e17', p, { h: 1.15, corps: '#3f8f8a', tablier: '#c98b4a', lunettes: '#d8a23a', moustache: '#5a3a26', cheveux: '#5a3a26', sueur: true, borne: 40, tetu: false }), decor: ['temple', .56] },
+  Couronne: { surnom: 'En or, de la pointe aux talons', id: 'couronne', fait: p => objet('couronne_s05e17', p, { h: .75, humeur: 'joie', borne: 40, tetu: false }), decor: ['temple', .56], saute: .1 },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }

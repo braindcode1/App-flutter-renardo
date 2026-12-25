@@ -1,0 +1,64 @@
+{
+ "titre": "La couronne du roi méfiant",
+ "lecon": 234,
+ "Narrateur": {
+  "n1": "Il était une fois un roi si méfiant qu'il fermait sa porte à clé… de l'intérieur et de l'extérieur.",
+  "n2": "Même masse. Mais le roi plissa un œil, puis l'autre.",
+  "n3": "L'eau monta jusqu'au trait. Avec un lingot d'or de même masse, elle monta au même trait. Pas une goutte de plus.",
+  "n4": "On ouvrit une fenêtre. Le bijoutier sécha. Et le roi, pour la première fois, laissa la clé sur la porte.",
+  "annonce": "Dimanche prochain, un roi soupçonne sa couronne. Elle devra prendre un bain… devant tout le monde !",
+  "c1": {
+   "texte": "Un bouchon et un caillou de la même taille n'ont pas du tout la même masse !",
+   "voix": "cours-234",
+   "phrases": [
+    1
+   ]
+  },
+  "c2": {
+   "texte": "La masse se mesure en grammes avec une balance, le volume se mesure en litres avec un verre doseur.",
+   "voix": "cours-234",
+   "phrases": [
+    2
+   ]
+  }
+ },
+ "Roi": {
+  "r1": "Tout en or, dis-tu ? Alors pourquoi transpires-tu ?",
+  "r2": "Couronne ! Regarde-moi bien. Es-tu en or ?",
+  "r3": "C'est exactement ce que dirait une menteuse.",
+  "r4": "Hmm. Et si elle était plus grosse à l'intérieur ?",
+  "r5": "Mais alors… s'il disait vrai, pourquoi avait-il si chaud ?",
+  "r6": "Couronne… je te demande pardon."
+ },
+ "Bijoutier": {
+  "b1": "Votre couronne, Sire. Tout en or. Je le jure sur mon tablier.",
+  "b2": "Moi ? Transpirer ? C'est… c'est de la rosée.",
+  "b3": "Sire… vos fenêtres sont fermées depuis onze ans."
+ },
+ "Couronne": {
+  "k1": "Oui.",
+  "k2": "Un bain ? Moi ? Devant tout le monde ?",
+  "k3": "Voilà. En or. De la pointe jusqu'aux talons.",
+  "k4": "C'est oublié. Mais je garde la baignoire."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-fille-drole"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Tu peux m'aider ?",
+   "voix": "avatar-garcon-aide"
+  },
+  "o2": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-garcon-bravo"
+  }
+ }
+}
