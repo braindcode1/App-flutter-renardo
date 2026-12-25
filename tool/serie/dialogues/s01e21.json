@@ -1,0 +1,62 @@
+{
+ "titre": "La danse des charnières",
+ "lecon": 493,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… un pantin voudrait danser. Il lui manque juste les genoux.",
+  "n1": "Au bal du village, il y a un pantin qui danse comme une planche. Il s'appelle Droit, et il en souffre.",
+  "n2": {
+   "texte": "Une articulation se trouve entre deux os.",
+   "voix": "quiz-493-4"
+  },
+  "n3": {
+   "texte": "Le coude et le genou plient.",
+   "voix": "cours-493",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": {
+   "texte": "L'épaule et la hanche peuvent tourner.",
+   "voix": "cours-493",
+   "phrases": [
+    5
+   ]
+  },
+  "n5": "Ils ont tourné jusqu'à la dernière lanterne. Droit est tombé une fois. C'était exprès."
+ },
+ "Droit": {
+  "d1": "Voulez-vous danser ? Je vous préviens : je tombe d'un seul bloc.",
+  "d2": "On m'a pris mes coudes et mes genoux. Je ne peux même plus faire coucou.",
+  "d3": "Coucou ! Oh… ça plie ! Coucou, la lune ! Coucou, la soupe !",
+  "d4": "Monsieur Noé, m'accordez-vous cette danse ?"
+ },
+ "La Brume": {
+  "b1": "C'est moi. Je n'ai pas de genoux. Alors, j'ai pris les siens.",
+  "b2": "Et moi, je plie où ?"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-fille-surprise"
+  },
+  "l2": "Toi, tu flottes. C'est encore mieux !",
+  "l3": {
+   "texte": "On danse !",
+   "voix": "avatar-fille-danse"
+  }
+ },
+ "Noé": {
+  "o1": "Un os, ça ne plie pas. Sans rien entre les deux, il reste tout raide !",
+  "o2": {
+   "texte": "Bien sûr !",
+   "voix": "avatar-garcon-bien-sur"
+  },
+  "o3": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Solène": {
+  "s1": "Vingt et unième porte ouverte. J'entends la musique d'ici."
+ }
+}

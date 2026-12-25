@@ -1,0 +1,60 @@
+{
+ "titre": "La porte des centimètres",
+ "lecon": 494,
+ "Narrateur": {
+  "annonce": "Dimanche prochain… à l'école, plus personne ne grandit. C'est la faute d'une porte.",
+  "n1": "Derrière la porte de l'école, il y a des traits au crayon. Chaque trait est un anniversaire.",
+  "n2": {
+   "texte": "Mon corps grandit un peu chaque année.",
+   "voix": "cours-494",
+   "phrases": [
+    3
+   ]
+  },
+  "n3": {
+   "texte": "Je peux le mesurer avec une toise.",
+   "voix": "cours-494",
+   "phrases": [
+    4
+   ]
+  },
+  "n4": {
+   "texte": "Chacun grandit à son rythme, et c'est normal.",
+   "voix": "cours-494",
+   "phrases": [
+    5
+   ]
+  },
+  "n5": "Le nouveau trait est tout petit. Pour le voir, il a fallu une loupe."
+ },
+ "La Porte": {
+  "p1": "Sans chaussures, s'il vous plaît. Et le dos bien droit.",
+  "p2": "Un mètre vingt-huit. Comme hier. Comme il y a onze jours.",
+  "p3": "Monsieur Noé, descendez de ce livre.",
+  "p4": "C'est un sort. Quelqu'un a crié : je suis le plus grand, et toi, le plus petit ! Depuis, je suis coincée.",
+  "p5": "Ah ! Ça chatouille… Un mètre vingt-huit, et deux millimètres !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Je suis en colère !",
+   "voix": "avatar-fille-colere"
+  },
+  "l2": "Grandir, ce n'est pas une course. Et regarde : ta dent bouge !",
+  "l3": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-fille-bravo"
+  }
+ },
+ "Noé": {
+  "o1": "Et moi ? Je suis plus petit qu'elle. Je vais rester petit toute ma vie ?",
+  "o2": "C'était moi. J'avais mis deux bonnets.",
+  "o3": {
+   "texte": "Pardon…",
+   "voix": "avatar-garcon-pardon"
+  },
+  "o4": "Ma dent ! Elle est tombée ! Alors, je grandis !"
+ },
+ "Solène": {
+  "s1": "Vingt-deuxième porte ouverte. Et celle-là sait compter."
+ }
+}

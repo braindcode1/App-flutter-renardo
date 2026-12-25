@@ -3,8 +3,9 @@
   "private": true,
   "description": "Sources des jeux 3D (three.js) embarqués dans l'application Flutter.",
   "scripts": {
-    "build": "esbuild jeu.js scene-renardeau.js scene-circuit.js scene-carte.js scene-aventure.js scene-recre.js --bundle --minify --format=iife --target=es2019 --outdir=../assets/jeux --entry-names=[name].bundle",
+    "build": "esbuild --alias:three=./node_modules/three jeu.js scene-renardeau.js scene-circuit.js scene-carte.js scene-aventure.js scene-recre.js --bundle --minify --format=iife --target=es2019 --outdir=../assets/jeux --entry-names=[name].bundle",
     "test:circuit": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON circuit-plan.test.mjs",
+    "test:grand": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON aventure-grand.test.mjs",
     "test:recre": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON recre-regles.test.mjs",
     "build:lecon-hf": "esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=../build/lecon-video/renardeau-lecon.js"
   },

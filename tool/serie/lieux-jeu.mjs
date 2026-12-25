@@ -1,0 +1,19 @@
+// Les lieux du Grand Monde du jeu : pour chaque épisode déjà mis en scène, son décor, ses objets et ses personnages (jeux-src/grand-lieux.json).
+//   node tool/serie/lieux-jeu.mjs   (depuis la racine) ; à relancer quand un épisode est ajouté dans tool/serie/episodes/.
+import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url'
+const R = path.resolve(import.meta.dirname, '../..'), D = path.join(R, 'tool/serie/episodes'), aventure = new Set(fs.readdirSync(path.join(R, 'assets/3d/aventure')).map(f => f.replace('.glb', ''))), animaux = new Set(fs.readdirSync(path.join(R, 'assets/3d/animaux')).map(f => f.replace('.glb', '')))
+const simple = v => ['string', 'number', 'boolean'].includes(typeof v), out = {}
+for (const f of fs.readdirSync(D).filter(f => /^s\d\de\d\d\.mjs$/.test(f)).sort()) {
+  const e = (await import(pathToFileURL(path.join(D, f)))).default, decors = {}, vus = new Map()
+  for (const s of e.scenes) {
+    const k = String(s.decor?.img || s.decor || '').match(/decor-([a-z-]+)/)?.[1]; if (k) decors[k] = (decors[k] || 0) + 1
+    for (const p of Object.values(s.persos || {})) {
+      const g = p.glb || '', n = g.replace(/.*\//, '').replace('.glb', ''), prof = n.match(/^glb-prof-(.+)$/)?.[1]
+      const q = g.startsWith('objet:') ? { o: g.slice(6), ...Object.fromEntries(Object.entries(p).filter(([c, v]) => simple(v) && !['glb', 'x', 'y', 'z', 'ry', 'cache'].includes(c))) } : prof ? { p: prof } : ['lina', 'noe'].includes(n) ? { p: n } : aventure.has(n) ? { m: `aventure/${n}` } : animaux.has(n.replace(/^a-/, '')) ? { m: `animaux/${n.replace(/^a-/, '')}` } : null
+      if (!q || ['oeuf8', 'fil16'].includes(q.o)) continue; if (p.h) q.h = p.h; const c = q.o || q.p || q.m, v = vus.get(c); if (v) v.n++; else vus.set(c, { n: 1, q })
+    }
+  }
+  const l = [...vus.values()].sort((a, b) => b.n - a.n).map(v => v.q), qui = l.filter(q => q.p), choses = l.filter(q => !q.p).slice(0, 4)
+  out[f.slice(0, 6)] = { d: Object.keys(decors).sort((a, b) => decors[b] - decors[a])[0], q: (qui.find(q => !['lina', 'noe'].includes(q.p)) || qui[0] || { p: 'riko' }).p, l: choses }
+}
+fs.writeFileSync(path.join(R, 'jeux-src/grand-lieux.json'), `{\n${Object.entries(out).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n}\n`); console.log(Object.keys(out).length, 'lieux')

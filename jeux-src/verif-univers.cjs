@@ -1,0 +1,11 @@
+// Vérifie que chaque objet des univers et des clairières du Grand Monde existe et se dessine : node verif-univers.cjs
+const { chromium } = require('playwright'), esbuild = require('esbuild'), fs = require('fs'), path = require('path'), R = path.join(__dirname, '..');
+(async () => {
+  const src = fs.readFileSync(path.join(__dirname, 'aventure-grand-scene.js'), 'utf8').replace('const PAR_DEFAUT', 'globalThis.__D = null; const PAR_DEFAUT'), def = src.match(/PAR_DEFAUT = (\{.*\});/)[1];
+  const js = esbuild.buildSync({ stdin: { contents: `import * as T from 'three'; import { OBJETS } from '../tool/serie/objets.js'; import { UNIVERS } from './aventure-grand-scene.js'; import L from './grand-lieux.json'; const D=${def}; const out=[]; let ici=''; const ce=console.error; console.error=(...a)=>out.push(ici+' : '+a.join(' '));
+  const essai=(q,ou)=>{ ici=ou+' '+q.o; if(!OBJETS[q.o]) return out.push(ici+' : inconnu'); try{ const m=OBJETS[q.o]({...D[q.o],...q}), t=new T.Box3().setFromObject(m).getSize(new T.Vector3()); if(!(t.y>0)||t.x>9*Math.max(t.y,.3)) out.push(ici+' : taille '+t.toArray().map(v=>v.toFixed(2))); m.userData.vit?.(1);}catch(e){out.push(ici+' : '+e.message)} };
+  const f=[]; for(const [k,l] of Object.entries(UNIVERS)) for(const x of l){ if(x[1]===':') f.push([k,x]); else { const [o,e]=x.split(':'); essai({o,...(e?{etape:+e}:{})},k);} } for(const [k,v] of Object.entries(L)) for(const q of v.l) if(q.o) essai(q,k); else f.push([k,q.m]); globalThis.R={out,f};`, resolveDir: __dirname, loader: 'js' }, bundle: true, write: false, format: 'iife', alias: { three: path.join(__dirname, 'node_modules/three') } }).outputFiles[0].text;
+  const nav = await chromium.launch(), p = await nav.newPage(); await p.setContent('<html></html>'); await p.addScriptTag({ content: js }); const { out, f } = await p.evaluate(() => globalThis.R); await nav.close();
+  for (const [k, x] of f) { const c = x.startsWith('a:') ? `objets-anim/${x.slice(2)}` : x.startsWith('v:') ? `aventure/${x.slice(2)}` : x; if (!fs.existsSync(path.join(R, 'assets/3d', `${c}.glb`))) out.push(`${k} ${c} : pas de fichier`); }
+  console.log(out.length ? [...new Set(out)].join('\n') : 'Tous les objets sont bons'); process.exit(out.length ? 1 : 0);
+})();
