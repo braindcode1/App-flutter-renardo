@@ -8,6 +8,6 @@ export const carte = (id, h, place, o = {}) => ({ glb: [`${PERSOS}/${id}.glb`, `
 /** Un petit animal (glb/esp/a-*.glb : grenouille, crabe, canard, taupe…) : il emprunte les 150 gestes des cartes, même squelette. */
 export const bete = (id, h, place, o = {}) => ({ glb: `${PERSOS}/../esp/a-${id}.glb`, anim: `${PERSOS}/hulotte.glb`, h, place, ...o })
 export const objet = (n, place, o = {}) => ({ glb: 'objet:' + n, place, tetu: true, borne: 0, ...o })
-export const son = n => `${R}sons/son-${n}.mp3`, effet = n => `${R}musique/effets/${n}.mp3`, musique = n => `${R}musique/aventure/${n}.ogg`
+export const son = (n, dossier) => dossier === 'effets' ? effet(n) : `${R}sons/son-${n}.mp3`, effet = n => `${R}musique/effets/${n}.mp3`, musique = n => `${R}musique/aventure/${n}.ogg`
 /** Des arbres et des buissons en vrai volume autour de la scène : ils passent devant et derrière quand la caméra bouge. */
 export const bois = (g = 1, large = 5) => { const a = i => { const x = Math.sin(i * 91.7 + g * 13.3) * 43758.5; return x - Math.floor(x) }, L = []; for (let i = 0; i < 9; i++) { const c = i % 2 ? 1 : -1, n = ['buisson-1', 'feuillu-1', 'buisson-2', 'feuillu-2', 'buisson-1', 'sapin', 'buisson-2', 'fleur-lumiere', 'buisson-1'][i], h = /buisson/.test(n) ? .5 + a(i) * .4 : /fleur/.test(n) ? .7 : 2.6 + a(i) * 1.2; L.push({ glb: nature(n), h, x: c * (1.9 + a(i + 20) * (large - 1.9)), z: /buisson|fleur/.test(n) ? -1.4 - a(i + 40) * 2 : -3 - a(i + 40) * 3.4, ry: a(i + 60) * 360 }) } return L }
