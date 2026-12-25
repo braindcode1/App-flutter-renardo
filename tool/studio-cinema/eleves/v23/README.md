@@ -97,3 +97,13 @@ Sans portrait expérimental, aucun accessoire, étape par défaut 0. Exemple de 
 Le fichier ORIGINALS_SHA256.txt permet de contrôler les 28 entrées historiques par sha256sum -c depuis le dossier des GLB exportés. Les 28 empreintes ont été confirmées en reconstruisant les fichiers à la révision indiquée.
 
 La finition pigmentaire facultative V24 s'active avec --harmonise-teinte dans assembler_finitions_studio.py. Elle ne modifie que les textures des mains et des ongles, sans changer l'identité, les poids, la géométrie ou les 150 clips. Les deux archives V23 de la première livraison ne l'incluent pas.
+
+## Regard caméra facultatif (151e clip, variantes séparées)
+Pour un avatar de film qui regarde réellement la caméra, créer un fichier séparé à 151 clips, sans remplacer le pack 150 clips :
+
+```bash
+python "$STUDIO/append_regard_camera.py" /chemin/vers/lina-finitions-150.glb /chemin/vers/lina-regard-151.glb
+python "$STUDIO/validate_regard_camera.py" /chemin/vers/lina-finitions-150.glb /chemin/vers/lina-regard-151.glb
+```
+
+Le clip Regard_Camera de 1,867 s réutilise le corps Idle_11 et les expressions existantes, ajuste la rotation de tête et les poids de regard/paupières (caméra eye level, azimut 9° par défaut). Les 150 clips, les squelettes, les matériaux, les maillages et le BIN existant sont conservés à l'identique. Pour Kenji seulement, --kenji-alert ajuste légèrement l'ouverture de repos sans changer l'identité. Variante testée sur Lina avec mains/poignets et harmonie pigmentaire V24, 0 erreur Khronos. Non activée sur mobile ou dans les packs 150 clips.
