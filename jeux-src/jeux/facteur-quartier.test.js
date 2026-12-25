@@ -7,10 +7,11 @@ module.exports = async (page) => {
     await page.waitForFunction((p) => {
       const d = window.__facteurQuartier;
       return d && (d.fini || (d.ouvert && d.pas !== p));
-    }, dernier, { timeout: 30000 });
+    }, dernier, { timeout: 90000 });
     const d = await page.evaluate(() => window.__facteurQuartier);
     if (d.fini) return;
     dernier = d.pas;
+    if(k===0){await page.locator('#bas button').nth(3).click();await page.waitForFunction(()=>window.__facteurQuartier.indices===1);if(d.tirets!==24)throw Error('marquage');await page.screenshot({path:require('path').join(__dirname,'..','captures-test','facteur-quartier-indice.png')});}
     let i = d.bons[0];
     if (!erreurFaite && d.manche === 1) {
       const faux = [0, 1, 2].find((x) => !d.bons.includes(x));

@@ -84,6 +84,8 @@ export default {
     cadre.position.set(0, 0.08, 0);
     cadre.receiveShadow = true;
     scene.add(cadre);
+    const coins=[];for(const x of [-1,1])for(const z of [-1,1]){const m=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,.025,12),new THREE.MeshBasicMaterial({color:'#F2B33D'}));m.position.set(x*(N*S/2+.065),.17,z*(N*S/2+.065));scene.add(m);coins.push(m);}
+    const traceL=new THREE.Group();scene.add(traceL);const effacerTrace=()=>{for(const m of [...traceL.children]){m.geometry.dispose();m.material.dispose();traceL.remove(m);}};
     const caseGeo = new THREE.BoxGeometry(S, 0.04, S);
     const clair = mat('#FFF8EC'), fonce = mat('#2E8B57');
     for (let i = 0; i < N * N; i++) {
@@ -156,7 +158,7 @@ export default {
     // ---------- état de la partie
     let manche = -1, pos = cle(2, 2), bloque = new Set(), pions = [], etoiles = new Map(), total = 1;
     let coups = 0, opt = 1, aide = false, ouvert = false, fini = false, parfaits = 0, possibles = [], texteManche = '', temps = 0;
-    let saut = null;
+    let saut = null, traces=0;
 
     const posCase = (i) => { const [x, z] = xz(i); return new THREE.Vector3(x, HAUT, z); };
     const poserCavalier = (i) => { const [x, z] = xz(i); cavalier.position.set(x, HAUT, z); };
@@ -183,7 +185,7 @@ export default {
       camera.updateMatrixWorld();
       const interdite = [...Array(N * N).keys()].find((i) => i !== pos && !bloque.has(i) && !voisinsL(pos).includes(i));
       window.__cheminCavalier = {
-        ouvert, fini, manche, coups, opt, pos,
+        ouvert, fini, manche, coups, opt, pos,traces,coins:coins.length,
         possibles: [...possibles],
         suivant: ouvert ? prochain() : -1,
         interdite: interdite ?? -1,
@@ -251,7 +253,7 @@ export default {
 
     async function jouerCoup(i) {
       ouvert = false;
-      cacherPossibles();
+      cacherPossibles();effacerTrace();
       anneau.visible = false;
       exposer();
       const de = pos;
@@ -372,7 +374,8 @@ export default {
       api.terminer(parfaits >= 5 ? 3 : parfaits >= 3 ? 2 : 1, phrase);
     }
 
-    api.boutons([{ html: '💡 Aide', classe: 'violet texte', action: demanderAide, touche: ' ' }]);
+    const montrerL=()=>{if(!ouvert||!possibles.length||traceL.children.length)return;const d=possibles[0];const [x0,z0]=xz(pos),[x1,z1]=xz(d);const dx=x1-x0,dz=z1-z0;const [xm,zm]=Math.abs(dx)>Math.abs(dz)?[x1,z0]:[x0,z1];for(const [ax,az,bx,bz] of [[x0,z0,xm,zm],[xm,zm,x1,z1]]){const m=new THREE.Mesh(new THREE.BoxGeometry(Math.abs(bx-ax)+.07,.025,Math.abs(bz-az)+.07),new THREE.MeshBasicMaterial({color:'#e8b44d'}));m.position.set((ax+bx)/2,HAUT+.035,(az+bz)/2);traceL.add(m);}traces++;hud.question('Deux cases, puis une : le saut forme un L.');api.dire('Deux cases puis une. Le cavalier saute en L.');exposer();};
+    api.boutons([{html:'<span style="font-size:18px">💡 Aide</span>',classe:'violet texte',action:demanderAide,touche:' '},{html:'<span style="font-size:18px">Voir le L</span>',classe:'bleu texte',action:montrerL}]);
     hud.consigne('Le chemin du cavalier');
     hud.question(IDEE);
     hud.score(0);

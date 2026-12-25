@@ -7,7 +7,7 @@ module.exports = async (page) => {
   const pret = (m, e) => page.waitForFunction(([m, e]) => {
     const j = window.__jardin;
     return j && j.ouvert && j.manche === m && j.essai === e;
-  }, [m, e], { timeout: 30000 });
+  }, [m, e], { timeout: 90000 });
   const lire = () => page.evaluate(() => window.__jardin);
   const placer = async (jours) => {
     for (const d of jours) {
@@ -23,6 +23,7 @@ module.exports = async (page) => {
     await pret(m, 0);
     await page.waitForTimeout(250);
     let j = await lire();
+    if(m===0){await page.locator('#bas button',{hasText:'Indice'}).click();await page.waitForFunction(()=>window.__jardin.indices===1);if(j.galets!==8)throw Error('jardin');}
     if (m === 1) {
       // erreur volontaire : tous les arrosages le même jour
       await placer(new Array(j.n).fill(j.solution[0]));

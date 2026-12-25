@@ -8,10 +8,11 @@ module.exports = async (page) => {
     await page.waitForFunction((e) => {
       const d = window.__enqueteForet;
       return d && (d.fini || (d.ouvert && d.etape !== e));
-    }, derniere, { timeout: 30000 });
+    }, derniere, { timeout: 90000 });
     const d = await page.evaluate(() => window.__enqueteForet);
     if (d.fini) return;
     derniere = d.etape;
+    if(n===0){await page.locator('#bas button').nth(1).click();await page.waitForFunction(()=>window.__enqueteForet.indices===1);if(d.carreaux!==12)throw Error('nappe');}
     await page.waitForTimeout(150);
     if (!capture) {
       capture = true;

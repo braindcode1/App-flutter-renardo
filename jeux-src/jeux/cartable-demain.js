@@ -155,7 +155,7 @@ export default {
   id: 'cartable-demain',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#F6E9D2');
     api.cadrer({ debout: [[0, 2.4, 10.5], [0, 1.9, 0]], couche: [[0, 2.8, 11], [0, 2.0, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -175,6 +175,9 @@ export default {
     tapis.position.set(0, 0.02, 3.6);
     tapis.receiveShadow = true;
     scene.add(mur, plancher, plinthe, tapis);
+    const patere=new THREE.Group();
+    const l=new THREE.Mesh(new THREE.BoxGeometry(1.2,.12,.08),mat('#967144'));l.position.y=.2;patere.add(l);
+    for(const x of [-.42,0,.42]){const a=new THREE.Mesh(new THREE.CylinderGeometry(.045,.045,.18,8),mat('#e2bd65'));a.rotation.x=Math.PI/2;a.position.set(x,.2,.08);patere.add(a);}patere.position.set(-2.2,1.25,-2.14);scene.add(patere);
 
     // ---------- l'emploi du temps de demain, au mur (dessiné dans un canvas)
     const toile = document.createElement('canvas');
@@ -332,7 +335,7 @@ export default {
     const Z_OBJETS = 3.6;
     const tirage = [MANCHES[0], ...api.melanger(MANCHES.slice(1))];
     let numJouet = api.hasard(JOUETS.length);
-    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false;
+    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false,indices=0,indiceDonne=false;
     let items = [], question = '', voixCourte = '';
 
     const ecran = (v) => {
@@ -342,7 +345,7 @@ export default {
     };
     const exposer = () => {
       window.__cartableDemain = {
-        ouvert, fini, manche,
+        ouvert, fini, manche,indices,patere:patere.children.length,
         items: items.map((it) => ({
           id: it.id, besoin: it.besoin, dedans: it.dedans,
           point: ecran(new THREE.Box3().setFromObject(it.g).getCenter(new THREE.Vector3())),
@@ -391,6 +394,7 @@ export default {
 
     const ranger = (it) => {
       it.dedans = true;
+      hud.consigne(`${items.filter(x=>x.besoin&&x.dedans).length}/${items.filter(x=>x.besoin).length} affaires dans le cartable`);
       api.intouchable(it.g);
       exposer();
       const p = it.g.position;
@@ -463,7 +467,7 @@ export default {
       manche++;
       vider();
       if (manche >= N) return finir();
-      erreurs = 0;
+      erreurs = 0;indiceDonne=false;
       const def = tirage[manche];
       const { besoin, laisse } = composer(def);
       const ids = api.melanger([...besoin, ...laisse]);
@@ -495,7 +499,7 @@ export default {
       hud.consigne(`Cartable ${manche + 1} / ${N} — touche ce qu'il faut`);
       hud.question(nb(question));
       api.dire(voix);
-      api.boutons([{ html: "✔ C'est prêt", classe: 'vert texte', action: pret, touche: 'Enter' }]);
+      api.boutons([{html:'<span style="font-size:19px">✔ C’est prêt</span>',classe:'vert texte',action:pret,touche:'Enter'},{html:'<span style="font-size:18px">🔁 Vérifier</span>',classe:'texte bleu',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;const n=items.filter(x=>x.besoin&&!x.dedans).length;const t=n?`Il reste ${n} affaire${n>1?'s':''} à ranger.`:'Tout est rangé.';hud.question(nb(t+' Relis le tableau.'));api.dire(t+' '+voixCourte);exposer();}}]);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       exposer();
       api.apres(0.6, () => { ouvert = true; exposer(); });

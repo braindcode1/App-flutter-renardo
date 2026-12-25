@@ -160,6 +160,10 @@ export default {
     banc.position.set(0, 0.06, 3.75);
     banc.receiveShadow = true;
     scene.add(banc);
+    const jambes=[];
+    for(const x of [-2.1,2.1])for(const z of [3.52,3.98]){const a=new THREE.Mesh(new THREE.BoxGeometry(.14,.17,.14),mat('#8A5A33'));a.position.set(x,.085,z);scene.add(a);jambes.push(a);}
+    const galets=[];
+    for(let i=0;i<8;i++){const a=new THREE.Mesh(new THREE.SphereGeometry(.10,10,6),mat('#d6c6a9'));a.scale.set(1,.35,.8);a.position.set(Math.sin(i/8*Math.PI*2)*.92,.05,-1.5+Math.cos(i/8*Math.PI*2)*.92);scene.add(a);galets.push(a);}
 
     const POS = {
       1: [[128, 189]],
@@ -245,7 +249,7 @@ export default {
 
     // ---------- état de la partie
     const tirage = api.melanger(QUESTIONS);
-    let cfg = null, q = null, manche = -1, essai = 0, juste = 0, ouvert = false, fini = false, temps = 0;
+    let cfg = null, q = null, manche = -1, essai = 0, juste = 0, ouvert = false, fini = false, temps = 0,indices=0,indiceDonne=false;
     const places = () => tuiles.reduce((s, t) => s + t.n, 0);
     const hauteur = (taille) => 0.25 + 2.35 * (taille / cfg.meilleur);
 
@@ -257,7 +261,7 @@ export default {
     };
     const exposer = () => {
       window.__jardin = {
-        ouvert, fini, manche, essai,
+        ouvert, fini, manche, essai,indices,galets:galets.length,
         n: cfg ? cfg.n : 0,
         bloque: cfg ? cfg.bloque : -1,
         solution: cfg ? cfg.solution : [],
@@ -267,11 +271,12 @@ export default {
     };
 
     const texteConsigne = () => `Question : ${q.q} Place ${pluriel(cfg.n, 'arrosage')} avant vendredi.${cfg.raison ? ' ' + cfg.raison : ''}`;
-    const majJauge = () => hud.jauge(`Arrosages placés : ${places()} / ${cfg.n}`, places() / cfg.n);
+    const majJauge=()=>hud.jauge(`${places()}/${cfg.n} arrosages · ${tuiles.filter(t=>t.n>0).length} jours`,places()/cfg.n);
 
     const boutonsManche = () => api.boutons([
-      { html: '↺ Effacer', classe: 'encre texte', action: effacer, touche: 'Backspace' },
-      { html: '💧 Arroser', classe: 'bleu texte', action: arroser, touche: 'Enter' },
+      { html: '<span style="font-size:17px">↺ Effacer</span>', classe: 'encre texte', action: effacer, touche: 'Backspace' },
+      { html: '<span style="font-size:17px">💧 Arroser</span>', classe: 'bleu texte', action: arroser, touche: 'Enter' },
+      {html:'<span style="font-size:17px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;hud.question('Essaie après une nuit : étale les arrosages sur plusieurs jours.');api.dire('Répartis les arrosages sur plusieurs jours.');exposer();}},
     ]);
 
     const preparer = () => {
@@ -292,7 +297,7 @@ export default {
       if (manche >= MANCHES.length) return finir();
       cfg = { ...MANCHES[manche] };
       q = tirage[manche % tirage.length];
-      essai = 0;
+      essai = 0;indiceDonne=false;
       // seuil de floraison et meilleure répartition, calculés en essayant toutes les répartitions
       const permis = JOURS.map((_, d) => d !== cfg.bloque);
       const tous = repartitions(cfg.n, permis).map((p) => ({ p, taille: simuler(p).taille }));

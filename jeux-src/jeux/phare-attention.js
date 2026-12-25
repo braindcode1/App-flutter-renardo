@@ -44,6 +44,10 @@ export default {
     plage.rotation.x = -Math.PI / 2;
     plage.position.set(0, 0.012, -2.8);
     scene.add(mer, plage);
+    const bouees=[];
+    for(const [x,z,c] of [[-2.6,-4.2,'#eb8054'],[2.6,-4.2,'#eb8054'],[-3.4,-6.5,'#f1cb67'],[3.4,-6.5,'#f1cb67']]){
+      const a=new THREE.Mesh(new THREE.TorusGeometry(.14,.04,8,18),lambert(c));a.rotation.x=Math.PI/2;a.position.set(x,.04,z);scene.add(a);bouees.push(a);
+    }
 
     const ZP = -12;
     const ile = new THREE.Mesh(new THREE.CylinderGeometry(2.0, 2.5, 0.5, 24), lambert('#8E8A80'));
@@ -110,7 +114,7 @@ export default {
 
     const postes = PLACES.map(([x, y]) => ({ x, y, item: null }));
     const plan = [api.melanger([1, 2, 1, 2]), api.melanger([1, 2, 1, 2])];
-    let manche = -1, phase = 0, juste = 0, erreurs = 0, ouvert = false, fini = false, temps = 0;
+    let manche = -1, phase = 0, juste = 0, erreurs = 0, ouvert = false, fini = false, temps = 0,rappels=0;
     const consigneManche = () => `Touche seulement ${NOMS[PHASES[phase].cible].les}.`;
 
     const ecran = (x, y, z) => {
@@ -121,7 +125,7 @@ export default {
     const exposer = () => {
       const libres = postes.map((p, i) => (p.item && p.item.etat === 'la' ? i : -1)).filter((i) => i >= 0);
       window.__phare = {
-        ouvert, fini, manche, phase,
+        ouvert, fini, manche, phase,rappels,bouees:bouees.length,
         cibles: libres.filter((i) => postes[i].item.cible),
         distractions: libres.filter((i) => !postes[i].item.cible),
         points: postes.map((p) => ecran(p.x, p.y, 0)),
@@ -175,6 +179,7 @@ export default {
       erreurs = 0;
       hud.consigne(`Manche ${manche + 1} / ${MANCHES}`);
       hud.question(nb(consigneManche()));
+      const [b]=api.boutons([{html:'<span style="font-size:16px">🔁 Rappel</span>',classe:'texte bleu',action:()=>{if(!ouvert)return;rappels++;hud.question(nb(consigneManche()));api.dire(consigneManche());exposer();}}]);b.style.height='48px';
       api.dire(consigneManche());
       api.apres(0.6, () => { if (!fini) { ouvert = true; exposer(); } });
       exposer();
@@ -243,7 +248,7 @@ export default {
       ouvert = false;
       exposer();
       hud.question(null);
-      hud.consigne('');
+      hud.consigne('');api.boutons([]);
       hud.temps(1);
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
       ami?.reagir(true);
