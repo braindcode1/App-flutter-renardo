@@ -1,0 +1,67 @@
+{
+ "titre": "La nuit où il plut des lettres",
+ "lecon": 230,
+ "Narrateur": {
+  "n1": "Cette nuit-là, il ne pleuvait pas des cordes. Il pleuvait des mots.",
+  "n2": "Il y avait Mamie Rosée, trois cousins, et le petit Ploc, qui était encore là-haut.",
+  "n3": "Seulement, la pluie tombe comme elle veut. Et les mots aussi.",
+  "n4": "Cela donnait : Regardez l'eau bouge mon château où. Personne n'était d'accord. Surtout le où.",
+  "n5": "L'eau chaude devint vapeur, et la vapeur monta, tout doucement, jusqu'à Ploc.",
+  "n6": "Dans le nuage, les gouttes se serrèrent les unes contre les autres. Et cette fois, elles se mirent d'accord avant de tomber.",
+  "n7": "Mon château bouge. Regardez où l'eau remonte.",
+  "n8": "De l'eau qui remonte ? Personne n'avait jamais vu cela. Sauf Ploc, qui trouvait que c'était une très bonne idée.",
+  "annonce": "Dimanche prochain, il pleut des mots ! Solène envoie un message… mais la pluie l'a mélangé.",
+  "c1": {
+   "texte": "L'eau s'évapore, forme des nuages, puis retombe en pluie ou en neige.",
+   "voix": "cours-230",
+   "phrases": [
+    2
+   ]
+  }
+ },
+ "Perle": {
+  "p1": "Coucou, c'est Perle ! J'ai amené toute la famille !",
+  "p2": "On apporte un message de Solène. Un mot chacun !",
+  "p3": "Ne bouge pas, Ploc ! C'est nous qui remontons !",
+  "p4": "Un mot après l'autre. Et Ploc en dernier, pour finir la phrase.",
+  "p5": "On file, la mer nous attend. À la prochaine pluie !"
+ },
+ "Mamie Rosée": {
+  "r1": "De mon temps, on tombait en rang.",
+  "r2": "Oh, que c'est chaud ! Je me sens légère comme à cent ans !",
+  "r3": "Toute la famille est venue te chercher, mon petit."
+ },
+ "Ploc": {
+  "k1": "Je suis là-haut ! J'ai un mot, moi aussi. Mais j'ai le vertige.",
+  "k2": "Mamie ! Perle ! Vous êtes montées pour moi ?",
+  "k3": "Alors je ne tombe pas. J'arrive !",
+  "k4": "On remonte ? Dites, on remonte ?"
+ },
+ "Riko": {
+  "i1": "Ma théière est toute chaude. Qui veut redevenir un nuage ?"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-fille-pas-compris"
+  },
+  "l2": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l3": {
+   "texte": "Au revoir !",
+   "voix": "avatar-fille-au-revoir"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Oh, quelle surprise !",
+   "voix": "avatar-garcon-surprise"
+  },
+  "o2": {
+   "texte": "C'est super !",
+   "voix": "avatar-garcon-super"
+  }
+ }
+}
