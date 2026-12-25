@@ -1,5 +1,6 @@
 // Jeu — La batterie du tonnerre (musique, « Je découvre la batterie »). La batterie montre un rythme, l'enfant refait
 // les coups dans l'ordre, à sa vitesse ; puis solo libre.
+import { decorBatterie } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 
 const FUTS = {
@@ -14,6 +15,7 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { ami: ['objet', 'tambour', 1], sol: '#C0392B' });
+    decorBatterie(api);
     await m.charger(Object.keys(FUTS).map((f) => `instruments/batterie-${f}`));
     const dessiner = (libre = false) => m.panneau(`<div style="flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">${Object.entries(FUTS).map(([k, [n, son, coul]]) => `<button class="mb" style="--c:${coul};font-size:18px;border-radius:32px" data-k="${k}">${n}<small>${son}</small></button>`).join('')}</div>${libre ? '<div class="rang" style="flex:none;height:60px"><button class="mb" style="--c:#E8731A" data-k="fini">J’ai fini</button></div>' : ''}`);
     const taper = (k) => { m.jouer(`instruments/batterie-${k}`); m.allumer(k, 0.22); };
@@ -23,11 +25,11 @@ export default {
       hud.question('Écoute les coups, regarde les lumières, puis refais-les.');
       await m.bouton1('Prendre les baguettes', '#C0392B');
       dessiner();
-      let justes = 0;
+      let justes=0;const studio={rythme:0,essais:0,coup:0,justes:0};window.__batterieStudio=studio;
       for (const [i, r] of RYTHMES.entries()) {
         let essais = 0;
-        for (let ok = false; !ok && essais < 3;) {
-          essais++;
+        for(let ok=false;!ok;){
+          essais++;studio.rythme=i;studio.essais=essais;studio.coup=0;
           hud.consigne(`Rythme ${i + 1} / ${RYTHMES.length} — ${r.length} coups`);
           hud.question('Écoute…');
           api.jouer('Listening_Gesture');
@@ -35,7 +37,8 @@ export default {
           for (const k of r) { taper(k); await api.attendre(0.5); }
           hud.question('À toi !');
           ok = true;
-          for (const [j, k] of r.entries()) {
+          for(const [j,k] of r.entries()){
+            studio.coup=j;hud.consigne(`Rythme ${i+1}/${RYTHMES.length} · coup ${j+1}/${r.length}`);
             const x = await m.clic(null, k);
             taper(x);
             if (x === k) continue;
@@ -45,7 +48,7 @@ export default {
           }
           if (!ok) await api.attendre(2.4);
         }
-        if (essais === 1) hud.score(++justes);
+        if(essais===1)hud.score(++justes);studio.justes=justes;
         hud.temps((i + 1) / RYTHMES.length);
         await api.attendre(0.3);
         m.verdict(true, r.map((k) => FUTS[k][1]).join(' – '));

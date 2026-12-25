@@ -1,4 +1,5 @@
 // Jeu — Qui fait ce son ? (musique, « Le timbre »). L'enfant écoute un instrument et retrouve son nom.
+import { decorTimbre } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 
 // nom, famille (expliquée après la réponse) ; les 3 listes vont du plus connu au plus rare
@@ -14,6 +15,7 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { ami: ['animal', 'chouette', 1], sol: '#0E7490' });
+    decorTimbre(api);
     const manches = SONS.flatMap((o, i) => api.melanger(Object.keys(o)).slice(0, [4, 3, 2][i]).map((k) => ({ k, o })));
     await m.charger(manches.map((x) => `qui-joue/${x.k}`));
     const TEINTES = ['#C0392B', '#2864B7', '#2E8B57', '#7754BC'];
@@ -22,11 +24,11 @@ export default {
       hud.consigne('Ouvre grand tes oreilles');
       hud.question('Chaque instrument a sa voix à lui : c’est le timbre. Qui joue ?');
       await m.bouton1('Écouter');
-      let justes = 0, son = null;
-      for (const [i, { k, o }] of manches.entries()) {
+      let justes=0,son=null;const studio={manche:0,justes:0,relectures:0};window.__timbreStudio=studio;
+      for(const [i,{k,o}] of manches.entries()){studio.manche=i;
         const choix = api.melanger([k, ...api.melanger(Object.keys(o).filter((x) => x !== k)).slice(0, 3)]);
         hud.consigne(`Son ${i + 1} / ${manches.length}`);
-        hud.question('Qui fait ce son ?');
+        hud.question('Qui fait ce son ? Tu peux réécouter autant de fois que tu veux.');
         api.jouer('Listening_Gesture');
         m.panneau(`<div class="rang" style="flex:none;height:76px"><button class="mb" style="--c:#E8731A" data-k="encore">Écouter encore</button></div><div style="flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:10px">${choix.map((x, j) => `<button class="mb" style="--c:${TEINTES[j]}" data-k="${x}">${o[x][0]}</button>`).join('')}</div>`);
         son?.arreter();
@@ -35,11 +37,12 @@ export default {
         for (;;) {
           const x = await m.clic(null, k);
           if (x === k) break;
+          if(x==='encore')studio.relectures++;
           if (x !== 'encore') { premier = false; m.bouton(x).disabled = true; m.verdict(false, `Ce n’est pas ${o[x][0]}. Réécoute bien !`); }
           son.arreter();
           son = m.jouer(`qui-joue/${k}`);
         }
-        if (premier) hud.score(++justes);
+        if(premier)hud.score(++justes);studio.justes=justes;
         hud.temps((i + 1) / manches.length);
         m.bouton(k).classList.add('juste');
         m.verdict(true, `C’est ${o[k][0]} : ${o[k][1]}.`);
