@@ -1,5 +1,5 @@
 // Saison 3, épisode 20 : Le croquis au dos d'un ticket (leçon 295 : concevoir un objet).
-import { decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { bruit, decor, eleve, prof, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
 const atelier = { decor: decor('forge', .57) }, grotte = { decor: decor('grotte', .6) }, joie = { humeur: 'joie' }
 const O = (n, place, o = {}) => objet(n + '_s03e20', place, o), vol = (p, o = {}) => O('volcan', p, { tetu: false, borne: 30, ...o }), bat = (p, sorte, o = {}) => O('bateau', p, { sorte, ...o })
 export default {
@@ -20,7 +20,7 @@ export default {
       ] },
     { ...grotte, persos: { lave: O('lave', [0, 0]), b1: bat([-.75, .45, .04], 'plat', { verse: 2.3, coule: 3.2 }), b2: { ...bat([-.75, .45, .04], 'lourd', { coule: 6.6 }), taille: 0 }, lina: eleve('lina', [-1.1, 1.3]), noe: eleve('noe', [1.05, 1.3]) }, // 4. Le premier coule, le deuxième aussi
       script: [
-        ...['lina', 'noe'].map(q => ({ regarde: q, vers: 'b1' })), { plan: [[-1.05, .4, 1.2], [1.05, .4, 1.2]], type: 'taille', haut: .16 }, { va: 'b1', a: [0, .45, .04], d: 2 }, { mot: 'Essai 1', sur: 'b1', d: 1.6, fond: '#cfefff' }, { son: effet('eau'), v: .5, retard: 2.3 }, { attend: 4.4 }, { taille: 'b2', a: 1, d: .3 }, { va: 'b2', a: [0, .45, .04], d: 1.9 }, { mot: 'Essai 2', sur: 'b2', d: 1.6, fond: '#cfefff' }, { son: effet('eau'), v: .5, retard: 2.2 }, { attend: 4 }, { regarde: 'noe', vers: 5 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: false, geste: 'JeNeSaisPas', pause: .3 }, { regarde: 'lina', vers: 5 }, { plan: ['lina'], type: 'taille' }, { geste: 'lina', nom: 'Reflechir' }, { dit: 'n4', a: false, pause: .4 },
+        ...['lina', 'noe'].map(q => ({ regarde: q, vers: 'b1' })), { plan: [[-1.05, .4, 1.2], [1.05, .4, 1.2]], type: 'taille', haut: .16 }, { va: 'b1', a: [0, .45, .04], d: 2 }, { mot: 'Essai 1', sur: 'b1', d: 1.6, fond: '#cfefff' }, { son: bruit('eau'), v: .5, retard: 2.3 }, { attend: 4.4 }, { taille: 'b2', a: 1, d: .3 }, { va: 'b2', a: [0, .45, .04], d: 1.9 }, { mot: 'Essai 2', sur: 'b2', d: 1.6, fond: '#cfefff' }, { son: bruit('eau'), v: .5, retard: 2.2 }, { attend: 4 }, { regarde: 'noe', vers: 5 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: false, geste: 'JeNeSaisPas', pause: .3 }, { regarde: 'lina', vers: 5 }, { plan: ['lina'], type: 'taille' }, { geste: 'lina', nom: 'Reflechir' }, { dit: 'n4', a: false, pause: .4 },
       ] },
     { ...atelier, persos: { t: objet('souche5', [.6, .25], { h: .42 }), tic: O('ticket', [1.35, .1], {}), b3: { ...bat([.6, .25, .42], 'creux', { gateau: false }), taille: 0 }, bap: prof('castor', [-.35, .1]) }, // 5. Creux comme un bol
       script: [

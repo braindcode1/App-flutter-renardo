@@ -1,5 +1,5 @@
 // Saison 3, épisode 23 : Les bouteilles déguisées (leçon 373 : les produits dangereux). Personne ne touche ni ne goûte le bidon : seule Cannelle, l'adulte, le range.
-import { decor, eleve, prof, chose, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { bruit, decor, eleve, prof, chose, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
 const cuisine = { decor: decor('terrier', .57) }, joie = { humeur: 'joie' }
 const O = (n, place, o = {}) => objet(n + '_s03e23', place, o), bid = (p, o = {}) => O('bidon', p, { tetu: false, borne: 30, ...o }), bou = (p, o = {}) => ({ ...chose('vilain-chataigne', .72, p), borne: 45, dodo: 1.4, tetu: false, ...o })
 export default {
@@ -24,7 +24,7 @@ export default {
       ] },
     { ...cuisine, ton: 'soir', persos: { tab: objet('souche5', [.1, .3], { h: .36 }), ver: objet('verre14', [.1, .3, .36], { h: .32 }), bou: bou([.85, .3]), noe: eleve('noe', [-.6, .15], joie), lina: eleve('lina', [-1.2, 0], joie) }, // 5. Un grand verre d'eau
       script: [
-        { regarde: 'noe', vers: 5 }, { plan: ['noe', 'tab'], type: 'taille' }, { dit: 'o3', a: false, geste: 'JaiFaim', pause: .3 }, { regarde: 'noe', vers: 'bou' }, { regarde: 'bou', vers: 'ver' }, { plan: ['noe', 'tab', 'bou'], type: 'taille' }, { son: effet('eau'), v: .3 }, { dit: 'n6', a: false, pause: .4 }, { regarde: 'bou', vers: 0 }, { plan: ['tab', 'bou'], type: 'taille' }, { dit: 'g2', a: false, pause: .5 }, { fx: 'lucioles' }, { plan: ['lina', 'noe', 'tab', 'bou'], type: 'taille', avance: -.06 }, { dit: 's1', a: false, echo: true, pause: .5 }, { regarde: 'noe', vers: 0 }, { regarde: 'lina', vers: 0 }, { geste: 'lina', nom: 'Coeur' }, { geste: 'noe', nom: 'Hourra' }, { titre: 'À dimanche !', petit: 'Épisode 24 : la lampe gourmande', d: 3 }, { attend: 2.8 },
+        { regarde: 'noe', vers: 5 }, { plan: ['noe', 'tab'], type: 'taille' }, { dit: 'o3', a: false, geste: 'JaiFaim', pause: .3 }, { regarde: 'noe', vers: 'bou' }, { regarde: 'bou', vers: 'ver' }, { plan: ['noe', 'tab', 'bou'], type: 'taille' }, { son: bruit('eau'), v: .3 }, { dit: 'n6', a: false, pause: .4 }, { regarde: 'bou', vers: 0 }, { plan: ['tab', 'bou'], type: 'taille' }, { dit: 'g2', a: false, pause: .5 }, { fx: 'lucioles' }, { plan: ['lina', 'noe', 'tab', 'bou'], type: 'taille', avance: -.06 }, { dit: 's1', a: false, echo: true, pause: .5 }, { regarde: 'noe', vers: 0 }, { regarde: 'lina', vers: 0 }, { geste: 'lina', nom: 'Coeur' }, { geste: 'noe', nom: 'Hourra' }, { titre: 'À dimanche !', petit: 'Épisode 24 : la lampe gourmande', d: 3 }, { attend: 2.8 },
       ] },
   ],
 }

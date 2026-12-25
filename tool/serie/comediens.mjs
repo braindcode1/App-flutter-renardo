@@ -61,6 +61,7 @@ export const COMEDIENS = {
   Alarme: { surnom: 'Elle crie, mais c\'est pour vous', id: 'alarme', fait: p => objet('alarme_s03e21', p, { tetu: false, borne: 30, joie: 0 }), decor: ['bibliotheque', .6] },
   Bidon: { surnom: 'Pas du tout un jus de fruits', id: 'bidon', fait: p => objet('bidon_s03e23', p, { h: 1, tetu: false, borne: 30 }), decor: ['terrier', .57], saute: .06 },
   Porte: { surnom: 'Elle se croyait grande', id: 'porte', fait: p => objet('porte_s03e25', p, { tetu: false, borne: 30 }), decor: ['forge', .57] },
+  Ours: { surnom: 'Un œil neuf, et tout le reste d\'origine', id: 'ours', fait: p => objet('ours_s03e28', p, { oeil: -1, joie: 0, tetu: false, borne: 35 }), decor: ['mer', .58] },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })

@@ -1,5 +1,5 @@
 // Saison 3, épisode 16 : La recette qui perdait ses étapes (leçon 292 : l'algorithme).
-import { decor, eleve, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
+import { bruit, decor, eleve, objet, son, effet, musique, REPLIQUES } from '../commun.mjs'
 const cuisine = { decor: decor('terrier', .57) }, joie = { humeur: 'joie' }, H = .54
 const O = (n, place, o = {}) => objet(n + '_s03e16', place, o), toq = (p, o = {}) => O('toque', p, { tetu: false, borne: 45, ...o }), cas = (p, o = {}) => O('casserole', p, { tetu: false, borne: 40, ...o })
 const ET = [['Bouillir|l\'eau', '#4fa3e0'], ['Plonger|l\'œuf', '#e98a3c'], ['Attendre|3 min', '#5fae6a']], eta = (n, i, p) => O('etape', p, { n, t: ET[i][0], c: ET[i][1], phase: i * 2 })
@@ -25,7 +25,7 @@ export default {
       ] },
     { ...cuisine, persos: { four: O('fourneau', [.5, -.1], { feu: .8 }), cas: cas([.5, -.1, H], { eau: 1, bout: 2.2, oeuf: 3.0 }), toq: toq([-.5, .1], { joie: 1, gestes: [[.8, 3.6]] }), noe: eleve('noe', [-1.25, .05]) }, // 5. Trois minutes, c'est long
       script: [
-        { regarde: 'toq', vers: 'cas' }, { regarde: 'noe', vers: 'cas' }, { plan: ['toq', 'four', 'cas'], type: 'taille', haut: .12 }, { son: effet('eau'), v: .3, retard: .8 }, { dit: 't3', a: false, pause: .3 }, { panneau: ['1 min', '2 min', '3 min'] }, { coche: 0, ok: true, retard: 1.4 }, { coche: 1, ok: true, retard: 3 }, { coche: 2, ok: true, retard: 4.6 }, { son: son('etoile-1'), v: .3, retard: 1.4 }, { son: son('etoile-2'), v: .3, retard: 3 }, { son: son('etoile-3'), v: .4, retard: 4.6 }, { plan: ['noe', 'toq', 'four'], type: 'taille' }, { dit: 'n5', a: false, pause: .5 }, { finPanneau: true }, { regarde: 'noe', vers: 5 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: false, geste: 'JaiFaim', pause: .3 },
+        { regarde: 'toq', vers: 'cas' }, { regarde: 'noe', vers: 'cas' }, { plan: ['toq', 'four', 'cas'], type: 'taille', haut: .12 }, { son: bruit('eau'), v: .3, retard: .8 }, { dit: 't3', a: false, pause: .3 }, { panneau: ['1 min', '2 min', '3 min'] }, { coche: 0, ok: true, retard: 1.4 }, { coche: 1, ok: true, retard: 3 }, { coche: 2, ok: true, retard: 4.6 }, { son: son('etoile-1'), v: .3, retard: 1.4 }, { son: son('etoile-2'), v: .3, retard: 3 }, { son: son('etoile-3'), v: .4, retard: 4.6 }, { plan: ['noe', 'toq', 'four'], type: 'taille' }, { dit: 'n5', a: false, pause: .5 }, { finPanneau: true }, { regarde: 'noe', vers: 5 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: false, geste: 'JaiFaim', pause: .3 },
       ] },
     { ...cuisine, persos: { t: objet('souche5', [0, .3], { h: .4 }), oeuf: O('coque', [0, .3, .4]), cas: cas([.75, .3], { pansement: 4.3, joie: 8 }), toq: toq([1.75, -.2], { joie: 0 }), lina: eleve('lina', [-.7, .1], joie), noe: eleve('noe', [-1.35, 0], joie) }, // 6. Deux pansements
       script: [
