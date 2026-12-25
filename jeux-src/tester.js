@@ -73,12 +73,24 @@ const srv = http.createServer((q, r) => {
   await page.goto(scene ? `${base}${process.env.ADRESSE || pageApp.adresse}` : `${base}/?jeu=${id}&vite${process.env.PAS_TEST?'&pas-test':''}`);
   const messages = () => page.evaluate(() => (window.__messages || []).map((m) => JSON.parse(m)));
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }).catch(() => erreurs.push('le jeu ne démarre pas'));
-  await page.waitForTimeout(1500);
+  if(process.env.PAS_TEST&&!scene)await page.waitForFunction(()=>typeof window.__captureJeu==="function",null,{timeout:60000}).catch(()=>{});
+  else await page.waitForTimeout(1500);
   if (process.env.DEBUG_JEU) console.error({demarrage: await messages(), erreurs});
   fs.mkdirSync(path.join(__dirname, 'captures-test'), { recursive: true });
+  const capturerCanvas=async(suffix='')=>{
+    if(!process.env.PAS_TEST||scene)return;
+    try{
+      await page.evaluate(()=>window.dormir?.(true));
+      const data=await page.evaluate(()=>window.__captureJeu());
+      if(!data.startsWith('data:image/png;base64,')||data.length<100)throw Error('canvas vide');
+      fs.writeFileSync(path.join(__dirname,'captures-test',`${id}${suffix}-canvas.png`),Buffer.from(data.split(',')[1],'base64'));
+    }catch(e){capturesEchouees.push('canvas'+suffix+': '+e.message);}
+    finally{await page.evaluate(()=>window.dormir?.(false)).catch(()=>{});}
+  };
+  if(process.env.CAPTURE_CANVAS==='1')await capturerCanvas();
   if(process.env.CAPTURE_INIT!=='0'){
     if(process.env.PAS_TEST)await page.evaluate(()=>window.dormir?.(true));
-    await page.screenshot({ path: path.join(__dirname,'captures-test',`${id}.png`),timeout:30000 }).catch(e=>capturesEchouees.push('initiale: '+e.message));
+    await page.screenshot({path:path.join(__dirname,'captures-test',`${id}.png`),timeout:30000}).catch(e=>capturesEchouees.push('initiale: '+e.message));
     if(process.env.PAS_TEST)await page.evaluate(()=>window.dormir?.(false));
   }
   const scenario = process.env.SCENARIO ? path.resolve(process.env.SCENARIO) : scene ? path.join(__dirname, pageApp.scenario) : path.join(__dirname, 'jeux', `${id}.test.js`);

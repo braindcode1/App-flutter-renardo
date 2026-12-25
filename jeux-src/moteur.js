@@ -412,6 +412,8 @@ export async function lancer(jeux) {
       if(!testAccelere || ++imageTest%3===0)renderer.render(scene, camera);
     };
     if(testAccelere){
+      // Capture du vrai canvas WebGL, seulement en scénario automatisé.
+      window.__captureJeu=()=>{renderer.render(scene,camera);return renderer.domElement.toDataURL("image/png");};
       // Horloge déterministe des scénarios headless : le rendu logiciel ne
       // dicte pas la vitesse de simulation du jeu. Jamais utilisée en jeu réel.
       let timer=null;
