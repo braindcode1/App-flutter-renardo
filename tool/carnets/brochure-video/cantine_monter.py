@@ -19,7 +19,7 @@ def coudre(x, y):
     n = E(f); r = np.linspace(0, 1, n, dtype=np.float32); return np.concatenate([x[:-n], x[-n:] * (1 - r) + y[:n] * r, y[n:]])
 son = coudre(coudre(avant[:E(a)], milieu), avant[E(b):]); son.tofile(D + '/son.raw')
 print('son', round(len(son) / H, 2), 's, prévu', round(len(avant) / H + (N - A + DE) / IPS, 2))
-for nom, film, (L, l) in (('brochure', 'p16', (1280, 720)), ('presentation', 'v16', (720, 1280))):
+for nom, film, (L, l) in ([x for x in (('brochure', 'p16', (1280, 720)), ('presentation', 'v16', (720, 1280))) if x[0] in (sys.argv[4:] or x)]):
     g = f'[0:v]split[x][y];[x]trim=end_frame={DE},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[a];[y]trim=start_frame={A},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[c];[1:v]scale={L}:{l}:flags=lanczos,setpts=PTS-STARTPTS,format=yuv420p,setsar=1[b];[a][b][c]concat=n=3:v=1,fps={IPS}[v]'
     ff('-i', f'{P}/{nom}.mp4', '-i', f'{D}/{film}.mp4', '-f', 'f32le', '-ac', 1, '-ar', H, '-i', D + '/son.raw', '-filter_complex', g, '-map', '[v]', '-map', '2:a', '-c:v', 'libx264', '-profile:v', 'high', '-preset', 'medium', '-tune', 'animation', '-crf', 27, '-c:a', 'aac', '-b:a', '112k', '-movflags', '+faststart', '-map_metadata', '-1', f'{O}/{nom}.mp4')
     print(nom, round(os.path.getsize(f'{O}/{nom}.mp4') / 1e6, 1), 'Mo')

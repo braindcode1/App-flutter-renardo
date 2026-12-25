@@ -124,7 +124,7 @@ class _AtelierState extends State<Atelier> {
                     ]),
                     const SizedBox(height: 10),
                     if (jeux.isEmpty)
-                      const Carte(child: Text('Tu n\'as pas encore de jeu. Appuie sur le gros bouton violet pour commencer !', style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)))
+                      const Invitation(pose: 'applaudit', titre: 'Ton premier jeu t\'attend', texte: 'Tu n\'as pas encore de jeu. Appuie sur le gros bouton violet pour commencer !', couleur: Couleurs.violet)
                     else
                       for (final j in jeux.reversed) ...[
                         _CarteMonJeu(

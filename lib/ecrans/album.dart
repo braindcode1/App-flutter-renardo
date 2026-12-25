@@ -204,7 +204,8 @@ class _EcranAlbumState extends State<EcranAlbum> {
   /// Les cartes des devoirs : la nature (arbres et fleurs), le matériel, et les objets du jeu des éléments.
   List<Widget> _vueDevoirs(BuildContext context) {
     final gagnees = p.cartesDevoirs, faits = {for (final c in gagnees) c.id};
-    final liste = famille == null ? gagnees.reversed.toList() : CarteDevoir.de(famille!);
+    // rien de gagné : on montre des cartes mystère, pour donner envie
+    final liste = famille != null ? CarteDevoir.de(famille!) : gagnees.isEmpty ? [for (final f in FamilleDevoir.values) ...CarteDevoir.de(f).take(1)] : gagnees.reversed.toList();
     int n(FamilleDevoir f) => gagnees.where((c) => c.famille == f).length;
     return [
       _bloc([
@@ -249,7 +250,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             Expanded(
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
-                child: Carte(padding: const EdgeInsets.all(10), child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(ic, color: c), Text(' $n / ${kits.length} $t', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16))])),
+                child: Carte(padding: const EdgeInsets.all(10), child: FittedBox(fit: BoxFit.scaleDown, child: Row(children: [Icon(ic, color: c), Text(' $n / ${kits.length} $t', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16))]))),
               ),
             ),
         ]),

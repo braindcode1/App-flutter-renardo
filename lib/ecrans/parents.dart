@@ -250,7 +250,7 @@ class Parents extends StatelessWidget {
               SwitchListTile(
                 key: const Key('rappel-defi'),
                 secondary: const _Pastille(Icons.notifications_active_rounded, Couleurs.orange),
-                title: const Text('Rappel du défi à 17 h', style: TextStyle(fontWeight: FontWeight.w800)),
+                title: const Text('Rappel du défi à 17\u00a0h', style: TextStyle(fontWeight: FontWeight.w800)),
                 subtitle: const Text('« 1 jour, 1 leçon, 1 jeu » : Riko le rappelle chaque jour. Programmé dans le téléphone, sans Internet.'),
                 value: progres.rappelDefi,
                 activeThumbColor: Couleurs.orange,

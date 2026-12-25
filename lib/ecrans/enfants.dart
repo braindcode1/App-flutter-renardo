@@ -150,6 +150,10 @@ class EcranEnfants extends StatelessWidget {
                   if (s != null) await progres.ajouterProfil(s);
                 },
               ),
+            if (progres.profils.length == 1) ...[
+              const SizedBox(height: 18),
+              const Invitation(pose: 'famille', titre: 'Un frère, une sœur ?', texte: 'Ajoutez jusqu\'à ${Profils.maximum} enfants sur cet appareil. Chacun garde sa progression et ses cartes.', couleur: Couleurs.sapin),
+            ],
           ])),
         ),
       );

@@ -397,8 +397,8 @@ class _CarteSalle extends StatelessWidget {
         Row(children: [
           const Icon(Icons.star_rounded, color: Couleurs.or, size: 18),
           Text(' ${stats.etoiles}', style: const TextStyle(fontWeight: FontWeight.w800)),
-          const Spacer(),
-          Flexible(child: Text(stats.noteTexte, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: stats.commencee ? Couleurs.sapin : Couleurs.violet))),
+          const SizedBox(width: 6),
+          Expanded(child: Text(stats.noteTexte, textAlign: TextAlign.end, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: stats.commencee ? Couleurs.sapin : Couleurs.violet))),
         ]),
       ]),
     );

@@ -677,7 +677,15 @@ class _EcranDuelState extends State<EcranDuel> {
   Widget _choix() {
     final c = choisie;
     if (c == null) {
-      return Text(duel.pretees > 0 && duel.manche == 0 ? 'Riko te prête ${duel.pretees} carte${duel.pretees > 1 ? 's' : ''}. Gagne les tiennes avec les leçons !' : 'Touche une de tes cartes, en bas.', textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16));
+      // une grande invite : la flèche montre les cartes, en bas
+      return Container(
+        padding: const EdgeInsets.fromLTRB(20, 18, 20, 12),
+        decoration: BoxDecoration(color: Colors.white10, borderRadius: BorderRadius.circular(26), border: Border.all(color: Couleurs.or.withValues(alpha: .6), width: 2)),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Text(duel.pretees > 0 && duel.manche == 0 ? 'Riko te prête ${duel.pretees} carte${duel.pretees > 1 ? 's' : ''}. Gagne les tiennes avec les leçons !' : 'Touche une de tes cartes, en bas.', textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 18)),
+          const Icon(Icons.keyboard_double_arrow_down_rounded, color: Couleurs.or, size: 44),
+        ]),
+      );
     }
     return Column(children: [
       Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(c.element.icone, color: c.element.clair), const SizedBox(width: 6), Flexible(child: Text('Élément ${c.element.nom}${c.aidee ? ' · animal ami +10' : ''}', style: _titre.copyWith(fontSize: 17, color: c.element.clair)))]),

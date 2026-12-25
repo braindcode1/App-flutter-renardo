@@ -58,6 +58,10 @@ class EcranBilan extends StatelessWidget {
             _jours(b),
           ]),
         ),
+        if (b.vide) ...[
+          const SizedBox(height: 16),
+          const Invitation(pose: 'lecture', titre: 'On commence ce soir ?', texte: 'Une leçon dure dix à quinze minutes. Regardez la vidéo ensemble, puis laissez votre enfant vous l\'expliquer.', couleur: Couleurs.sapin),
+        ],
         _titre(context, Icons.emoji_events_rounded, 'Ses points forts'),
         Carte(
           child: forts.isEmpty

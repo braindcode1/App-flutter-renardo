@@ -19,7 +19,7 @@ class TomeRecettes {
   int get pages => recettes.isEmpty ? 0 : 3 + (recettes.length / parSommaire).ceil() + recettes.length;
 
   /// Mesuré sur les tomes, en octets.
-  double get poids => 420000.0 + recettes.length * 62000;
+  double get poids => 420000.0 + recettes.length * 48000;
   String get fichier => 'Livre-de-recettes-Riko-$id';
 
   static List<TomeRecettes> tous(Cantine c, Progres? p) {

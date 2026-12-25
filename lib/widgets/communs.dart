@@ -43,6 +43,59 @@ class Carte extends StatelessWidget {
   }
 }
 
+/// Un écran encore vide : une scène de théâtre avec le guide de l'enfant, et ce qui l'attend ici.
+class Invitation extends StatelessWidget {
+  const Invitation({super.key, required this.pose, required this.titre, required this.texte, this.couleur = Couleurs.orange, this.enfant});
+  final String pose, titre, texte;
+  final Color couleur;
+
+  /// Le bouton, s'il y en a un.
+  final Widget? enfant;
+  @override
+  Widget build(BuildContext context) {
+    final clair = Color.lerp(couleur, Colors.white, .78)!;
+    return Carte(
+      padding: EdgeInsets.zero,
+      child: Column(children: [
+        ClipRRect(
+          borderRadius: const BorderRadius.vertical(top: Radius.circular(22)),
+          child: CustomPaint(
+            painter: _Rayons(clair, Color.lerp(couleur, Colors.white, .62)!),
+            child: SizedBox(width: double.infinity, height: 190, child: Align(alignment: Alignment.bottomCenter, child: ExcludeSemantics(child: Renardeau(pose, hauteur: 176)))),
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(18, 14, 18, 18),
+          child: Column(children: [
+            Text(titre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall!.copyWith(color: Color.lerp(couleur, Couleurs.encre, .25))),
+            const SizedBox(height: 6),
+            Text(texte, textAlign: TextAlign.center, style: Theme.of(context).textTheme.bodyMedium),
+            if (enfant != null) ...[const SizedBox(height: 14), enfant!],
+          ]),
+        ),
+      ]),
+    );
+  }
+}
+
+class _Rayons extends CustomPainter {
+  const _Rayons(this.fond, this.rayon);
+  final Color fond, rayon;
+  @override
+  void paint(Canvas canvas, Size s) {
+    canvas.drawRect(Offset.zero & s, Paint()..color = fond);
+    final c = Offset(s.width / 2, s.height * .62), r = s.width + s.height;
+    const pas = 3.141592653589793 / 8;
+    for (var i = 0; i < 8; i++) {
+      canvas.drawPath(Path()..moveTo(c.dx, c.dy)..arcTo(Rect.fromCircle(center: c, radius: r), i * 2 * pas, pas, false)..close(), Paint()..color = rayon.withValues(alpha: .55));
+    }
+    canvas.drawOval(Rect.fromCenter(center: Offset(c.dx, s.height), width: s.width * .62, height: 44), Paint()..color = rayon);
+  }
+
+  @override
+  bool shouldRepaint(_Rayons o) => o.fond != fond || o.rayon != rayon;
+}
+
 class Etoiles extends StatelessWidget {
   const Etoiles(this.nb, {super.key, this.taille = 22});
   final int nb;
