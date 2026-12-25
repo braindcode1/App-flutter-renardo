@@ -77,6 +77,7 @@ export const COMEDIENS = {
   Roulette: { surnom: 'Elle coupe droit, et elle coupe juste', id: 'roulette', fait: p => objet('roulette_s05e24', p, { h: 1.15, humeur: 'joie', borne: 40, tetu: false }), decor: ['village-champignons', .58] },
   Louche: { surnom: 'Grande cuillère, zéro peur', id: 'louche', fait: p => objet('louche_s05e25', p, { h: 1.15, etat: 'pleine', humeur: 'joie', borne: 40, tetu: false }), decor: ['scene-fete', .58] },
   Marmite: { surnom: 'Dix litres, pas une goutte de plus', id: 'marmite', fait: p => objet('marmite_s05e25', p, { h: 1, l: 10, humeur: 'content', borne: 40, tetu: true }), decor: ['scene-fete', .58] },
+  Marius: { surnom: 'Pêcheur très poli', id: 'marius', fait: p => objet('bonhomme_s05e17', p, { h: 1.22, corps: '#f2b62e', cheveux: '#c9c2ba', barbe: '#c9c2ba', sourcils: '#a9a29a', chapeau: 'bonnet', couvre: '#2f6fa8', pantalon: '#2f4a6a', souliers: '#3f8f6a', humeur: 'joie', borne: 40, tetu: false }), decor: ['mer', .62] },
   Soleil: { surnom: 'Il a juste un peu réchauffé', id: 'soleil', fait: p => objet('soleil_s05e10', p, { h: 1, borne: 40, tetu: false }), decor: ['ecole-foret', .6], saute: .1 },
   Dormette: { surnom: 'La marmotte qui dort debout', id: 'dormette', fait: p => prof('marmotte', p), geste: 'Bailler', decor: ['terrier', .6] },
   'Tire-Bouchon': { surnom: 'Le ver de terre, ingénieur en trous', id: 'ver', fait: p => objet('ver24', p, { h: 1.05, borne: 30 }), decor: ['potager', .6] },
