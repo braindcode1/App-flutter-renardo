@@ -34,6 +34,8 @@ export const COMEDIENS = {
   Perle: { surnom: 'Une goutte, trois habits', id: 'perle', fait: p => objet('perle_s05', p, { h: .75, humeur: 'joie', borne: 50, tetu: false }), decor: ['riviere', .56], saute: .2 },
   'Dame Tempête': { surnom: 'Elle mélange tout, même ses chagrins', id: 'tempete', fait: p => objet('tempete_s05', p, { borne: 50, tetu: false }), decor: ['mer', .62], saute: .1 },
   Bouteille: { surnom: 'Elle est pleine depuis toujours', id: 'bouteille', fait: p => objet('bouteille_s05', p, { h: 1, etat: 'air', humeur: 'joie', borne: 50, tetu: false }), decor: ['laboratoire', .57], saute: .12 },
+  Huile: { surnom: 'Il flotte, et il le sait', id: 'huile', fait: p => objet('frere_s05e06', p, { c: 'huile', h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .1 },
+  Vinaigre: { surnom: 'Il pique, mais il t\'aime bien', id: 'vinaigre', fait: p => objet('frere_s05e06', p, { c: 'vinaigre', h: .95, humeur: 'joie', borne: 50, tetu: false }), decor: ['terrier', .6], saute: .12 },
   'Solène': { surnom: 'La princesse du château des Brumes', id: 'solene', decor: ['chateau-brumes', .6], ton: 'nuit', voix: true, fait: p => chose('lanterne', .8, p) },
 }
 export const decorDe = c => ({ decor: decor(c.decor[0], c.decor[1]), ton: c.ton })

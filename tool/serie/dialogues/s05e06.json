@@ -1,0 +1,101 @@
+{
+ "titre": "La vinaigrette des deux frères",
+ "lecon": 222,
+ "Narrateur": {
+  "n1": "Ils étaient frères. Ils se voyaient tous les midis, et ne se parlaient jamais.",
+  "n2": "Ce soir-là, il y avait un grand banquet. Et la salade était toute nue.",
+  "n3": {
+   "texte": "Dans un mélange homogène, on ne voit qu'une seule chose.",
+   "voix": "cours-222",
+   "phrases": [
+    2
+   ]
+  },
+  "n4": {
+   "texte": "Dans un mélange hétérogène, on voit au moins deux choses différentes.",
+   "voix": "cours-222",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Le lendemain, à midi, ils étaient en avance. Tous les deux.",
+  "annonce": "Dimanche prochain, un morceau de sucre entre dans une tasse… et disparaît !"
+ },
+ "Huile": {
+  "h1": "Dites à mon frère qu'il pique.",
+  "h2": "Je n'y peux rien. Je suis léger, je flotte.",
+  "h3": "Oh… Tu sens la pomme. Comme le jardin de Maman.",
+  "h4": "À demain midi, petit frère ?"
+ },
+ "Vinaigre": {
+  "v1": "Dites au mien qu'il colle !",
+  "v2": "Évidemment ! Il se met encore au-dessus !",
+  "v3": "Et toi, tu sens le soleil.",
+  "v4": "À demain midi. Mais qu'on nous secoue bien fort !"
+ },
+ "Fraisie": {
+  "f1": "Le sirop, c'est facile : on tourne, et tout devient rose.",
+  "f2": "Alors, on les secoue !"
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l2": "Le jaune en haut, le rouge en bas. On voit encore les deux !",
+  "l3": {
+   "texte": "On danse !",
+   "voix": "avatar-fille-danse"
+  },
+  "l4": {
+   "texte": "Bon appétit !",
+   "voix": "avatar-fille-bon-appetit"
+  },
+  "l5": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l6": {
+   "texte": "On fait équipe ?",
+   "voix": "avatar-fille-equipe"
+  },
+  "l7": {
+   "texte": "Un, deux, trois, quatre, cinq !",
+   "voix": "avatar-fille-compter"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  },
+  "o2": {
+   "texte": "J'ai soif !",
+   "voix": "avatar-garcon-soif"
+  },
+  "o3": "Ils se séparent déjà… Vite, la salade !",
+  "o4": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  },
+  "o5": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  },
+  "o6": {
+   "texte": "Abracadabra !",
+   "voix": "avatar-garcon-magie"
+  },
+  "o7": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-garcon-pas-compris"
+  },
+  "o8": {
+   "texte": "Et un, et deux, en musique !",
+   "voix": "avatar-garcon-chef"
+  }
+ },
+ "Solène": {
+  "s1": "On peut être différents, et faire un beau repas."
+ }
+}
