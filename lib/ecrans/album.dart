@@ -28,6 +28,7 @@ import 'jeu_cartes.dart';
 import 'kits.dart';
 import 'monde.dart';
 import 'onboarding.dart';
+import 'passeport.dart';
 
 /// Fabrique un PDF (avec une barre d'avancement), puis l'imprime ou le télécharge. Un adulte donne son accord : cela
 /// sort de l'application et use de l'encre.
@@ -130,6 +131,8 @@ class _EcranAlbumState extends State<EcranAlbum> {
           padding: const EdgeInsets.fromLTRB(18, 8, 18, 14),
           sliver: SliverList.list(children: [
             _Score(a),
+            const SizedBox(height: 14),
+            GrosBouton(key: const Key('album-passeport'), texte: 'Mon passeport', sousTexte: 'Éléments, école, cartes et découvertes', icone: Icons.explore_rounded, couleur: Couleurs.sapin, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranPasseport(contenu: widget.contenu, progres: p)))),
             const SizedBox(height: 14),
             _ChoixCollection(p),
             const SizedBox(height: 14),

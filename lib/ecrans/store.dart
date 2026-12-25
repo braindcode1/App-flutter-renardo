@@ -16,6 +16,7 @@ import '../widgets/jeu_du_cours.dart';
 import 'activite.dart';
 import 'atelier.dart';
 import 'cantine.dart';
+import 'cooperation.dart';
 import 'fiche_jeu.dart';
 import 'recre.dart';
 
@@ -257,6 +258,7 @@ class _StoreJeuxState extends State<StoreJeux> {
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: BandeauCreer(progres: progres))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteRecre(progres: progres))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n)))),
+      b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteCooperation(progres: progres))),
       b(const TitreRang('À la une')),
       b(SizedBox(
         height: 180 + MediaQuery.textScalerOf(context).scale(66),

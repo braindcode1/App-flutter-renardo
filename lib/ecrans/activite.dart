@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/ateliers_pratiques.dart';
 import '../data/progres.dart';
 import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
@@ -19,6 +20,7 @@ import '../widgets/renardeau3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
+import 'atelier_pratique.dart';
 import 'devoir.dart';
 import '../jeux/catalogue.dart';
 import 'jeux.dart';
@@ -66,6 +68,16 @@ class _EcranActiviteState extends State<EcranActivite> {
     if (!mounted) return;
     await EcranQuiz.ouvrir(context, activite: a, progres: widget.progres, couleur: couleur, clair: clair, contenu: widget.contenu);
     await _perfect();
+  }
+
+  Future<void> _atelierPratique(DefiPratique defi) async {
+    await Voix.instance.arreter();
+    if (mounted) await EcranExercicePratique.ouvrir(context, defi, widget.progres, a.titre, imageLecon: a.image, couleurMatiere: couleur);
+  }
+
+  Future<void> _laboratoire() async {
+    await Voix.instance.arreter();
+    if (mounted) await EcranLaboratoire.ouvrir(context, widget.contenu, widget.progres);
   }
 
   /// La cinquième carte de la famille vient d'arriver : la fusion.
@@ -220,6 +232,10 @@ class _EcranActiviteState extends State<EcranActivite> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
               CartesDuJeu(contenu: widget.contenu, progres: widget.progres, lecon: a),
+              if (atelierParLecon[a.num] case final defi?) ...[
+                const SizedBox(height: 12),
+                BandeauAtelierPratique(defi: defi, progres: widget.progres, ouvrir: () => _atelierPratique(defi), catalogue: _laboratoire),
+              ],
               const SizedBox(height: 10),
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), perso: prof, animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),

@@ -1,15 +1,16 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-Application pour les 6-11 ans, à utiliser avec un adulte : 406 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
-artificielle, 164 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
-enfants » des Ateliers de Renardeau.
+L'école de Riko est une application Flutter pour les 6–11 ans, à utiliser avec un adulte. Le catalogue embarque actuellement **750 activités pédagogiques**, 27 matières actives du CP à la 6e, 196 mini-jeux dans le catalogue principal et 360 missions d'aventure. Les cartes, les devoirs, les personnages, les carnets imprimables, le jeu de création, la cantine FoodEatUp et la récréation complètent le parcours d'apprentissage.
+
+La progression se calcule localement à partir des activités et des jeux réussis : l'école, les cartes et l'aventure utilisent les mêmes acquis. Les contenus diffusés en ligne évoluent indépendamment de la version de l'application.
 
 ## Principes
 - **Aucune IA dans l'application**, aucun compte, aucune publicité, aucun traceur. Les étoiles et le surnom
   restent sur l'appareil (`shared_preferences`).
 - **Pas de micro** : Renardeau parle avec ses enregistrements (`assets/voix/`, jamais la voix du téléphone), il n'écoute jamais. En anglais,
   l'enfant écoute les enregistrements `assets/voix/en-*.mp3` et répète s'il le veut : rien n'est enregistré.
-- **Porte parentale** (une multiplication) avant tout lien vers l'extérieur.
+- **Porte parentale** avant les liens extérieurs, les opérations de téléchargement/impression sensibles et les parties à deux téléphones. Le contrôle parental peut définir un code et une limite par enfant.
+- **Réseau** : les jeux embarqués sont servis localement. Les vidéos et le catalogue d'histoires peuvent être reçus depuis le site dans la version Internet ; la récréation entre deux appareils utilise le réseau Wi-Fi local, sans compte ni messagerie libre.
 - **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
   (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets
   3D de `assets/3d/objets/` viennent du même projet.

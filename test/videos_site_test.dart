@@ -13,17 +13,24 @@ void main() {
   late HttpServer serveur;
   late int demandes;
   late List<int> envoi;
+  late Duration delai;
   final octets = List.generate(300000, (i) => i % 251);
 
   setUp(() async {
     dossier = await Directory.systemTemp.createTemp('videos');
     demandes = 0;
     envoi = octets;
+    delai = Duration.zero;
     serveur = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
     serveur.listen((r) async {
       demandes++;
-      r.response.add(envoi);
-      await r.response.close();
+      if (delai > Duration.zero) await Future<void>.delayed(delai);
+      try {
+        r.response.add(envoi);
+        await r.response.close();
+      } catch (_) {
+        // Le client peut avoir arrêté un téléchargement en attente.
+      }
     });
   });
   tearDown(() async {
@@ -61,6 +68,58 @@ void main() {
     await serveur.close(force: true);
     await expectLater(videotheque().obtenir(v), throwsA(isA<SocketException>()));
     expect(fichiers(), isEmpty);
+  });
+
+  test('l’annulation peut fermer une requête bloquée avant la première réponse', () async {
+    delai = const Duration(milliseconds: 900);
+    var stop = false;
+    final b = videotheque();
+    final reception = b.obtenir(video(), annule: () => stop);
+    final termine = expectLater(reception, throwsA(anyOf(isA<HttpException>(), isA<SocketException>())));
+    for (var i = 0; demandes == 0 && i < 50; i++) {
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+    }
+    expect(demandes, 1);
+    stop = true;
+    await termine.timeout(const Duration(seconds: 2));
+    expect(fichiers(), isEmpty);
+  });
+
+  test('une vidéo du cache de taille correcte mais d’empreinte erronée est retéléchargée', () async {
+    final b = videotheque(), v = video();
+    final fichier = await b.obtenir(v);
+    await fichier.writeAsBytes(List.filled(octets.length, 1));
+    expect((await b.inventaire()).presente(v), true); // l'inventaire local ne lit pas tous les films
+    expect((await b.obtenir(v)).readAsBytesSync(), octets);
+    expect(demandes, 2);
+  });
+
+  test('le budget arrête les packs avant le réseau ; seules les vidéos du cache sont retirées', () async {
+    final b = videotheque(), v = video();
+    await expectLater(b.obtenir(v, budget: v.taille - 1), throwsA(isA<BudgetVideosDepasse>()));
+    expect(demandes, 0);
+    final fichier = await b.obtenir(v, budget: v.taille);
+    final autre = VideoSite(nom: 'lecon-8', adresse: v.adresse, taille: v.taille, sha256: v.sha256);
+    await expectLater(b.obtenir(autre, budget: v.taille * 2 - 1), throwsA(isA<BudgetVideosDepasse>()));
+    expect(demandes, 1);
+    expect((await b.inventaire()).total, v.taille);
+    final notes = File('${dossier.path}/etoiles.json')..writeAsStringSync('pas touché');
+    final inconnu = File('${fichier.parent.path}/autre.txt')..writeAsStringSync('pas touché');
+    await b.effacer([autre]);
+    expect(await fichier.exists(), true);
+    await b.effacer([v]);
+    expect(await fichier.exists(), false);
+    await b.obtenir(autre);
+    await b.effacerTout();
+    expect((await b.inventaire()).total, 0);
+    expect(await notes.readAsString(), 'pas touché');
+    expect(await inconnu.readAsString(), 'pas touché');
+  });
+
+  test('nom de cache et empreinte invalides ne peuvent pas sortir du dossier', () {
+    final v = video();
+    expect(() => VideothequeSite.nomFichier(VideoSite(nom: '../etoiles', adresse: v.adresse, taille: 1, sha256: v.sha256)), throwsFormatException);
+    expect(() => VideothequeSite.nomFichier(VideoSite(nom: 'lecon-1', adresse: v.adresse, taille: 1, sha256: 'x')), throwsFormatException);
   });
 
   test('les tutoriels de jeux : chacun a son jeu au catalogue, une adresse du site et une durée', () {
