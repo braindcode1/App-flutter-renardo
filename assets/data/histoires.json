@@ -1,5 +1,5 @@
 {
- "version": 202612250059,
+ "version": 202612250128,
  "site": "https://renardeau-aventure-apprend.lovable.app",
  "premierDimanche": "2027-01-03",
  "saisons": [
@@ -94,14 +94,26 @@
    "titre": "La forêt qui oubliait ses noms",
    "resume": "Sur chaque feuille de l’Arbre-Livre, un nom est écrit. Une nuit, le Grand Brumeux en vole une. Le lendemain, plus un oiseau ne chante, et Papi Hulot, la chouette, se prend pour un caillou.",
    "lecon": 198,
-   "apprend": "Animal, végétal ou objet ?"
+   "apprend": "Animal, végétal ou objet ?",
+   "film": {
+    "chemin": "/__l5e/assets-v1/219e6865-fed6-4dcb-9939-0aed84bf626d/serie-s01e01.mp4",
+    "taille": 37919102,
+    "sha256": "9edabcbfc3d504e5b5532d32b8836b29ee5a4462e419bc26a9c8774712663645",
+    "duree": 301
+   }
   },
   {
    "id": "s01e02",
    "titre": "Le caillou qui voulait un anniversaire",
    "resume": "Un petit rocher fête son anniversaire, et il pleure : il n’a pas grandi d’un centimètre. Lina et Noé le mesurent, lui donnent du gâteau, attendent. Rien.",
    "lecon": 197,
-   "apprend": "Qu’est-ce qu’un être vivant ?"
+   "apprend": "Qu’est-ce qu’un être vivant ?",
+   "teaser": {
+    "chemin": "/__l5e/assets-v1/865f2d0a-0fda-463c-9dab-e755823c70b3/teaser-s01e02.mp4",
+    "taille": 1236278,
+    "sha256": "d2074e8c42bb40c9681e94d479236ed94644e1267b858637b3b9c0dabc0c1672",
+    "duree": 10
+   }
   },
   {
    "id": "s01e03",
