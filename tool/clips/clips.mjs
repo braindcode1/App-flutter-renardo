@@ -183,4 +183,4 @@ const scenes = L.map(({ a, lieu, persos, script, o }, i) => { const z = L[i + 1]
   const chante = lignes.flatMap(([q, , w]) => { const m = w.filter(x => x[1] >= a - .02 && x[1] < z); return m.length ? [{ chante: m.map(x => x[0]).join(' '), mots: m.map(([x, u, v]) => [x, +Math.max(0, u - a).toFixed(2), +(Math.min(v, z) - a).toFixed(2)]), par: chanteurs(q, persos) }] : [] })
   const garde = script.filter(x => !(x.retard >= d - .25)).map(x => x.titre || x.fx ? x : { ...x, dehors: true })   // rien ne déborde sur le plan suivant
   return { decor: decor(lieu, SOL[lieu] || .6, o.ton == 'nuit' && !/nuit|fete/.test(lieu) ? { teinte: '#6f7bd6' } : {}), ton: o.ton, persos, fondu: i && i < L.length - 1 ? .01 : .4, debut: 0, fin: 0, long: +d.toFixed(3), script: [...chante, ...garde, { attend: +d.toFixed(3) }] } })
-export default { titre: CLIP, voix: process.env.MOTS, musique: new URL(`../../assets/musique/${CLIP}.mp3`, import.meta.url).pathname, volume: 1, qui: { Narrateur: '-' }, scenes }
+export default { titre: CLIP, voix: process.env.MOTS, musique: new URL(`../../assets/musique/${CLIP}.ogg`, import.meta.url).pathname, volume: 1, qui: { Narrateur: '-' }, scenes }

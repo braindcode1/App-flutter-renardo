@@ -161,9 +161,9 @@ def karaoke(cle):
     duree = (t + 2) * 60 / tempo
     base = accompagner(ch, intro) + [(t, 2, 1, h(n), 60) for n in TRIADES[ch[-1].split('/')[-1]].split()]
     pr = {0: 74, 1: 24, 2: 32}
-    ecrire(f'karaoke/{cle}.mp3', rendre(notes + base, tempo, pr, duree), .6)
-    ecrire(f'karaoke/{cle}-sans-melodie.mp3', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
-    return {'id': cle, 'titre': titre, 'origine': origine, 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.mp3', 'sans_melodie': f'karaoke/{cle}-sans-melodie.mp3', 'syllabes': syl}
+    ecrire(f'karaoke/{cle}.ogg', rendre(notes + base, tempo, pr, duree), .6)
+    ecrire(f'karaoke/{cle}-sans-melodie.ogg', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
+    return {'id': cle, 'titre': titre, 'origine': origine, 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.ogg', 'sans_melodie': f'karaoke/{cle}-sans-melodie.ogg', 'syllabes': syl}
 
 
 # --- chansons d'enfants : partitions du domaine public (Wikipédia, et recueil de Weckerlin de 1870 sur Wikisource), transposées ---
@@ -294,9 +294,9 @@ def enfant(cle):
     dernier = [h(n) for n in TRIADES[accords.split()[-1].split(':')[0]].split()]
     base += [(fin, 2, 1, n, 60) for n in dernier]
     duree, pr = (fin + 2) * 60 / tempo, {0: 74, 1: 24, 2: 32}
-    ecrire(f'karaoke/{cle}.mp3', rendre(notes + base, tempo, pr, duree), .6)
-    ecrire(f'karaoke/{cle}-sans-melodie.mp3', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
-    return {'id': cle, 'titre': titre, 'origine': 'traditionnel', 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.mp3', 'sans_melodie': f'karaoke/{cle}-sans-melodie.mp3', 'syllabes': syl}
+    ecrire(f'karaoke/{cle}.ogg', rendre(notes + base, tempo, pr, duree), .6)
+    ecrire(f'karaoke/{cle}-sans-melodie.ogg', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
+    return {'id': cle, 'titre': titre, 'origine': 'traditionnel', 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.ogg', 'sans_melodie': f'karaoke/{cle}-sans-melodie.ogg', 'syllabes': syl}
 
 
 # --- boucles du studio : 4 mesures à 100, toutes sur do, la mineur, fa, sol : elles se superposent ------

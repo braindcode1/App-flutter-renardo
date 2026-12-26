@@ -44,7 +44,7 @@ class Chanson {
   /// Le coffre arrive, puis s'ouvre.
   final double coffre, ouverture;
   final String nom, titre;
-  String get audio => 'musique/$nom.mp3';
+  String get audio => 'musique/$nom.ogg';
   final List<Phrase> phrases;
 
   /// Les profs qui chantent, dans l'ordre de leurs phrases (jeux-src/scene-choeur.js).
