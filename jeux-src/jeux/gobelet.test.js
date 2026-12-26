@@ -1,9 +1,11 @@
-// Une partie complète : six manches, on touche toujours le gobelet du milieu dès que la question est posée.
-module.exports = async (page) => {
-  for (let i = 0; i < 6; i++) {
-    await page.waitForFunction(() => document.querySelector('#consigne').textContent.startsWith('Où est'), null, { timeout: 30000 });
-    await page.waitForTimeout(150);
-    await page.mouse.click(206, 550);
-    await page.waitForFunction(() => !document.querySelector('#consigne').textContent.startsWith('Où est'), null, { timeout: 5000 });
-  }
+// Six manches : toucher réellement les gobelets à l'écran, dont une erreur volontaire.
+module.exports=async(page)=>{
+ for(let i=0;i<6;i++){
+  await page.waitForFunction(m=>window.__gobelet?.().phase==='choix'&&window.__gobelet().manche===m,i,{timeout:30000});
+  const d=await page.evaluate(()=>window.__gobelet());
+  const j=i===2?(d.bon+1)%3:d.bon;
+  if(i===1)await page.click('#bas button:nth-child('+(j+1)+')');
+  else await page.mouse.click(d.points[j][0],d.points[j][1]);
+  await page.waitForFunction(()=>window.__gobelet().phase!=='choix',null,{timeout:5000});
+ }
 };

@@ -12,6 +12,7 @@ import '../data/avatar.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
+import '../data/profils.dart';
 import '../jeux/mon_avatar.dart';
 import '../widgets/porte_parentale.dart';
 
@@ -48,7 +49,7 @@ class _EcranMonAvatarState extends State<EcranMonAvatar> {
       final png = (await image.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List();
       final dossier = await getTemporaryDirectory(), nom = 'mon-avatar-${widget.eleve.id}';
       final glb = File('${dossier.path}/$nom.glb'), carte = File('${dossier.path}/$nom.png');
-      await glb.writeAsBytes(await fichierAvatar(widget.eleve, tenue), flush: true);
+      await glb.writeAsBytes(await fichierAvatar(widget.eleve, tenue, croissance: widget.progres.niveauScolaire?.index ?? 0), flush: true);
       await carte.writeAsBytes(png, flush: true);
       await SharePlus.instance.share(ShareParams(files: [XFile(glb.path, mimeType: 'model/gltf-binary'), XFile(carte.path, mimeType: 'image/png')], text: prompt, subject: 'Mon avatar'));
     } catch (_) {
@@ -71,11 +72,14 @@ class _EcranMonAvatarState extends State<EcranMonAvatar> {
       appBar: AppBar(title: const Text('Donne vie à ton avatar'), backgroundColor: Couleurs.creme),
       body: ListView(key: const Key('mon-avatar'), padding: const EdgeInsets.fromLTRB(20, 4, 20, 30), children: [
         Center(child: RepaintBoundary(key: _carte, child: CarteAvatar(eleve: widget.eleve, tenue: tenue, amis: Avatar.amis(widget.progres).length, photo: widget.photo))),
+        const SizedBox(height: 16),
+        if (widget.progres.niveauScolaire case final niveau?)
+          Center(child: Chip(avatar: const Icon(Icons.school_rounded), label: Text('Mon avatar grandit : ${niveau.libelle}'))),
         const SizedBox(height: 20),
         for (final (i, e) in const [
           'Appelle un parent : on fait cela ensemble.',
           'Touche « Emporter mon avatar » : tu reçois sa carte et son fichier 3D.',
-          'Le parent ouvre son outil d\'IA, y met la carte, puis colle le prompt.',
+          'Le parent ouvre son outil d\'IA, y joint le fichier 3D et la carte, puis colle le prompt.',
           'Regardez la vidéo ensemble. Il y a une erreur ? Dites à l\'IA ce qu\'il faut changer.',
         ].indexed)
           Padding(
@@ -111,7 +115,7 @@ class _EcranMonAvatarState extends State<EcranMonAvatar> {
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(color: Couleurs.orangeClair, borderRadius: BorderRadius.circular(20)),
           child: const Text(
-            'Pour les parents : beaucoup d\'outils d\'IA sont interdits avant 13 ou 18 ans, et certains sont payants. C\'est à vous de les utiliser, avec votre compte. Ne donnez ni le prénom, ni la photo, ni la voix de votre enfant : l\'avatar suffit. Le fichier .glb s\'ouvre aussi dans Blender, un logiciel gratuit ; ses gestes y sont déjà.',
+            'Pour les parents : beaucoup d\'outils d\'IA sont interdits avant 13 ou 18 ans, et certains sont payants. C\'est à vous de les utiliser, avec votre compte. Ne donnez ni le prénom, ni la photo, ni la voix de votre enfant : l\'avatar suffit. Le fichier .glb s\'ouvre aussi dans Blender, un logiciel gratuit ; ses gestes y sont déjà. Si votre outil dispose du MCP de Riko, utilisez ses décors et ses voix officielles, jamais les données de l\'enfant.',
             style: TextStyle(fontWeight: FontWeight.w700, height: 1.35),
           ),
         ),

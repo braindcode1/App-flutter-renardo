@@ -1,5 +1,6 @@
 // Miamonde, saison 1, épisode 1 : La tomate qui n'avait plus de goût (cinq sens, mains propres, tartine à la tomate).
-import { decor, eleve, prof, chose, objet, son, musique, REPLIQUES } from '../commun.mjs'
+import { decor, eleve, objet, son, musique, REPLIQUES } from '../commun.mjs'
+import { profM as prof, choseM as chose } from '../miamonde-assets.mjs'
 const ob = (n, p, h, o = {}) => objet(n, p, { h, ...o }), joie = { humeur: 'joie' }
 const nuage = (p, h = .6, o = {}) => chose('vilain-nuage', h, p, { borne: 40, tetu: false, flotte: .06, ...o })
 const cuisine = { decor: decor('terrier', .6) }, pays = { decor: decor('marche', .57) }

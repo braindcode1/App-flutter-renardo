@@ -15,6 +15,7 @@ module.exports = async (page) => {
     if (m === 2) {
       await page.waitForTimeout(400);
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'emotions-amis-erreur.png') });
+      await page.waitForFunction(()=>window['__emotions-amis'].ouvert&&window['__emotions-amis'].reprise,null,{timeout:60000});const r=await page.evaluate(()=>window['__emotions-amis']);if(r.coussins!==4)throw Error('coin calme');await page.mouse.click(...r.boutons[r.bon]);
     }
   }
 };

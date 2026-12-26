@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('pictogrammes', 8);
+module.exports = require('../reprise-planches.aide.cjs')('pictogrammes', 8, 'atelier-securite');

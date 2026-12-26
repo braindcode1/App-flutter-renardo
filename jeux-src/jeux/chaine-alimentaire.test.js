@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/chaine-alimentaire.test.js
 // Une partie complète : sept chaînes de trois êtres vivants, touchés dans l'ordre.
 // Deux erreurs exprès (chaîne 2, première place ; chaîne 5, deuxième place) pour voir l'explication.
@@ -14,17 +15,18 @@ module.exports = async (page) => {
   for (let m = 0; m < 7; m++) {
     for (let s = 0; s < 3; s++) {
       let d = await attendre();
-      if (m === 0 && s === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'chaine-alimentaire-question.png') });
+      if (m === 0 && s === 0) await H.capturer(page,'chaine-alimentaire','question');
       if ((m === 1 && s === 0) || (m === 4 && s === 1)) {
         const faux = d.points.findIndex((p, i) => i !== d.bon && !d.places[i]);
         await page.mouse.click(d.points[faux][0], d.points[faux][1]);
         if (m === 1) {
           await page.waitForTimeout(300);
-          await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'chaine-alimentaire-erreur.png') });
+          await H.capturer(page,'chaine-alimentaire','erreur');
         }
         d = await attendre();
       }
-      await page.mouse.click(d.points[d.bon][0], d.points[d.bon][1]);
+      if(m===6&&s===2) await page.locator('#bas button').nth(d.bon).click();else await page.mouse.click(...d.points[d.bon]);
     }
   }
+  await H.fin(page,'chaine-alimentaire',5);
 };

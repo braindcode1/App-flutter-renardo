@@ -28,10 +28,15 @@ const PAYS = [
 export default {
   id: 'capitales',
   async creer(api) {
-    const { renard, hud } = api;
+    const { renard, hud, THREE, scene } = api;
     ciel(api);
     api.cadrer({ debout: [[0, 0, 12], [0, 0, 0]], couche: [[0, -0.6, 13], [0, -0.6, 0]] });
     const monde = creerMonde(api, { rayon: 2.75, position: [0, 1.0, 0], depart: [30, 10] });
+    // Passeport de voyage: cercle doré et petits cachets derrière le
+    // globe, hors de la zone tactile ; il évoque un instrument du voyageur.
+    const cercle=new THREE.Mesh(new THREE.TorusGeometry(3.0,.026,8,90),new THREE.MeshBasicMaterial({color:'#c7a86c'}));cercle.position.set(0,1.0,-.9);scene.add(cercle);
+    const cachets=[];
+    for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.CircleGeometry(.115,20),new THREE.MeshBasicMaterial({color:'#7a8191'}));m.position.set(-1.35+i*.30,-2.16,-.02);scene.add(m);cachets.push(m);}
     // Renardeau commente, en bas à gauche, devant le globe (il ne cache jamais le pays montré, toujours au centre)
     // (tout près de la caméra : le globe agrandi, jusqu'à 2,2 fois, ne l'avale jamais)
     const SOL = -1.34, X = -0.88, Z = 7.5;
@@ -47,16 +52,16 @@ export default {
     monde.tournerVers(30, 10, 3.2, 1);
 
     const voyage = api.melanger(PAYS).slice(0, MANCHES);
-    let manche = -1, juste = 0, ouvert = false, bon = -1, els = [];
-    const exposer = () => { window.__capitales = { ouvert, manche, bon, juste, ecran: (lat, lon) => monde.ecran(lat, lon), ou: manche >= 0 && manche < MANCHES ? voyage[manche].ou : null }; };
+    let manche = -1, juste = 0, ouvert = false, bon = -1, els = [], villes=[], regionale=null;
+    const exposer = () => { window.__capitales = { ouvert, manche, bon, juste, villes, regionale, decor:'passeport', ecran: (lat, lon) => monde.ecran(lat, lon), ou: manche >= 0 && manche < MANCHES ? voyage[manche].ou : null }; };
 
     // trois gros boutons empilés : un nom de ville entier, écrit gros, par bouton
     const proposer = (villes) => {
       els = api.boutons(villes.map((v, i) => ({ html: `<b>${v}</b>`, classe: 'texte bleu', action: () => choisir(i), touche: String(i + 1) })));
       const bas = document.querySelector('#bas');
       bas.style.flexDirection = 'column';
-      bas.style.gap = '12px';
-      for (const el of els) { el.style.flex = 'none'; el.style.height = '54px'; el.style.fontSize = '28px'; el.style.borderRadius = '20px'; el.style.boxShadow = '0 6px 0 #183f77'; }
+      bas.style.gap = '8px';
+      for (const el of els) { el.style.flex = 'none'; el.style.height = Math.min(54,Math.max(43,innerHeight*.075))+'px'; el.style.fontSize = Math.min(28,Math.max(21,innerWidth*.064))+'px'; el.style.borderRadius = '20px'; el.style.boxShadow = '0 6px 0 #183f77'; }
     };
 
     const finir = () => {
@@ -91,7 +96,13 @@ export default {
       monde.eclairer({ pays: p.ne });
       monde.epingle(p.ou[0], p.ou[1]);
       monde.verrou = false;
-      const villes = api.melanger([p.ville, ...api.melanger(PAYS.filter((q) => q !== p)).slice(0, 2).map((q) => q.ville)]);
+      // Un piège proche géographiquement et un autre plus éloigné :
+      // apprendre à distinguer les capitales d'une même région.
+      const autres=PAYS.filter(q=>q!==p);
+      const distance=q=>{const dy=q.ou[0]-p.ou[0],dx=((q.ou[1]-p.ou[1]+540)%360-180)*Math.cos(p.ou[0]*Math.PI/180);return dx*dx+dy*dy;};
+      const proche=api.melanger([...autres].sort((a,b)=>distance(a)-distance(b)).slice(0,3))[0];
+      const loin=api.melanger(autres.filter(q=>q!==proche))[0];
+      regionale=proche.ville;villes = api.melanger([p.ville,proche.ville,loin.ville]);
       bon = villes.indexOf(p.ville);
       proposer(villes);
       ouvert = true;
@@ -102,6 +113,7 @@ export default {
       if (!ouvert) return;
       ouvert = false;
       const p = voyage[manche];
+      cachets[manche].material.color.set(i===bon?'#5eb38c':'#d7b072');
       hud.temps((manche + 1) / MANCHES);
       // le bon bouton passe au vert ; un mauvais choix passe au rouge
       const teinte = (el, fond, ombre) => { el.style.background = fond; el.style.boxShadow = `0 6px 0 ${ombre}`; };

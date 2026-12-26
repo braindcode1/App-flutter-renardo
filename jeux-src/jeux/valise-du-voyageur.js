@@ -127,6 +127,7 @@ export default {
     const boite = (l, h, p, mat, x, y, z, parent = valise) => { const o = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), mat); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; parent.add(o); return o; };
     boite(L, 0.06, P, doublure, 0, 0.05, 0);
     for (const s of [-1, 1]) { boite(L, H, 0.06, cuir, 0, H / 2, s * P / 2); boite(0.06, H, P + 0.06, cuir, s * L / 2, H / 2, 0); boite(0.12, 0.12, 0.05, metal, s * 0.45, H - 0.08, P / 2 + 0.04); }
+    const sangle=lambert('#A86B2D');for(const x of [-0.5,0.5])boite(0.11,H*0.85,0.025,sangle,x,H*0.46,P/2+0.045);
     const poignee = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.03, 8, 20, Math.PI), metal);
     poignee.position.set(0, H * 0.55, P / 2 + 0.06);
     poignee.rotation.x = Math.PI / 2;
@@ -218,25 +219,30 @@ export default {
         const utiles = objets.filter((o) => o[4]).map((o) => o[0]);
         hud.consigne(`Voyage ${v + 1} / 2 — quatre objets utiles`);
         question(`Choisis quatre objets utiles ${p.au}.`);
-        m.panneau(boutons(objets.map(([k, t]) => [k, t, '#2864B7']), { colonnes: 2, hauteur: couche ? Math.min(66, innerHeight * 0.14) : Math.min(92, innerHeight * 0.118), taille: couche ? 16 : 18 }));
+        const pris=new Set(), faux=new Set();
+        const montrerObjets=()=>{
+          m.panneau(`<div style="flex:none;display:flex;align-items:center;justify-content:center;gap:7px;color:#23324A;background:#FFF8EC;border-radius:12px;padding:4px"><b>${pris.size}/4</b>${Array.from({length:4},(_,j)=>`<span style="display:inline-block;width:17px;height:12px;background:${j<pris.size?'#2E8B57':'#C9D3DE'};border-radius:4px"></span>`).join('')}</div>${boutons(objets.map(([k,t])=>[k,t,'#2864B7']),{colonnes:2,hauteur:couche?Math.min(52,innerHeight*.11):Math.min(80,innerHeight*.096),taille:couche?15:16})}${boutons([['fiche','Relire la fiche du pays','#7754BC']],{hauteur:36,taille:15})}`);
+          for(const k of [...pris,...faux]){const b=m.bouton(k);b.disabled=true;if(pris.has(k))b.classList.add('net','juste');}
+        };montrerObjets();
         let bien = true;
         while (utiles.length) {
           const k = await m.clic(null, utiles[0]);
+          if(k==='fiche'){m.panneau(`<div class="carte fiche" style="font-size:17px"><span>Langue : <b>${p.fiche[0]}</b></span><span>Monnaie : <b>${p.fiche[1]}</b></span><span>Bonjour : <b>${p.fiche[2]}</b></span></div>${boutons([['retour','Revenir à la valise','#2E8B57']],{hauteur:56,taille:17})}`);await m.clic(['retour']);montrerObjets();continue;}
           const [, , forme, couleur, utile, pourquoi] = objets.find((o) => o[0] === k);
           const b = m.bouton(k);
           b.disabled = true;
           if (utile) {
-            utiles.splice(utiles.indexOf(k), 1);
+            utiles.splice(utiles.indexOf(k), 1);pris.add(k);
             b.classList.add('net', 'juste');
             m.manche(bien, TOTAL);
             bien = true;
             hud.bandeau('Utile !', '#1F5B45', 800);
             question(`${pourquoi}${utiles.length ? ` Encore ${utiles.length} !` : ''}`, pourquoi);
-            void lancer(forme, couleur, true);
+            void lancer(forme, couleur, true);montrerObjets();
           } else {
-            bien = false;
+            bien = false;faux.add(k);
             m.verdict(false, pourquoi);
-            void lancer(forme, couleur, false);
+            void lancer(forme, couleur, false);montrerObjets();
           }
         }
         await api.attendre(1);

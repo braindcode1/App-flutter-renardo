@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('grotte-peinte', 6);
+module.exports=require('../lot81-90.aide.cjs').planches('grotte-peinte',6);

@@ -1,32 +1,19 @@
-// jeux/vivant-ou-pas.test.js
-// Une partie complète : huit éléments ; le 3e et le 6e sont mal rangés exprès (pour voir l'explication),
-// le 7e est rangé en touchant le panier (si le toucher ne passe pas, on utilise le bouton).
-const path = require('path');
-module.exports = async (page) => {
-  const N = 8;
-  for (let m = 0; m < N; m++) {
-    await page.waitForFunction((n) => {
-      const d = window.__vivantOuPas;
-      return d && d.ouvert && d.manche === n;
-    }, m, { timeout: 30000 });
-    await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'vivant-ou-pas-question.png') });
-    const d = await page.evaluate(() => window.__vivantOuPas);
-    let vivant = d.vivant;
-    if (m === 2 || m === 5) vivant = !vivant;
-    const i = vivant ? 0 : 1;
-    if (m === 6) {
-      const p = d.paniers[i];
-      await page.mouse.click(p[0], p[1]);
-      await page.waitForTimeout(200);
-      const encore = await page.evaluate((n) => window.__vivantOuPas.ouvert && window.__vivantOuPas.manche === n, m);
-      if (encore) await page.locator('#bas button').nth(i).click();
-    } else {
-      await page.locator('#bas button').nth(i).click();
+const assert=require('node:assert/strict'),{snap,fin}=require('./studio-scenario-36-46.cjs');
+module.exports=async page=>{
+  const cat=[0,0];
+  for(let m=0;m<8;m++){
+    await page.waitForFunction(n=>window.__vivantOuPas?.ouvert&&window.__vivantOuPas.manche===n,m,{timeout:30000});
+    const d=await page.evaluate(()=>window.__vivantOuPas);
+    const i=d.vivant?0:1;cat[i]++;assert.equal(d.contenu.reduce((a,b)=>a+b),m);
+    if(!m)await snap(page,'vivant-ou-pas');
+    if([2,5].includes(m)){
+      await page.locator('#bas button').nth(1-i).dispatchEvent('pointerdown');
+      await page.waitForFunction(n=>window.__vivantOuPas?.ouvert&&window.__vivantOuPas.manche===n&&window.__vivantOuPas.erreurs===1,m,{timeout:30000});
     }
-    if (m === 2) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'vivant-ou-pas-erreur.png') });
-    }
+    if(m===6){
+      await page.mouse.click(...d.paniers[i]);
+      await page.waitForFunction(()=>!window.__vivantOuPas.ouvert,null,{timeout:10000});
+    }else await page.locator('#bas button').nth(i).dispatchEvent('pointerdown');
   }
-};
+  assert.deepEqual(cat,[4,4]);await fin(page,6,2);
+}

@@ -118,6 +118,11 @@ export default {
     table.add(plaque);
     table.position.set(0.55, 0, 0.6);
     atelier.add(table);
+    // Objets d'écriture sur la table : encrier, plume, pile de plis cachetés.
+    const encrier=new THREE.Mesh(new THREE.CylinderGeometry(.10,.15,.21,12),new THREE.MeshLambertMaterial({color:'#273c43'}));encrier.position.set(1.13,1.18,.27);table.add(encrier);
+    const plume=boite(.045,.42,.04,'#e8d5aa');plume.position.set(1.17,1.40,.27);plume.rotation.z=-.42;table.add(plume);
+    for(let i=0;i<3;i++){const pli=boite(.35,.028,.28,'#f3e3b4');pli.position.set(1.25,1.1+i*.03,-.22);pli.rotation.y=i*.10;table.add(pli);}
+    const cire=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,.025,12),new THREE.MeshLambertMaterial({color:'#b94436'}));cire.position.set(1.25,1.2,-.22);table.add(cire);
 
     // cahier ouvert posé sur la table : deux couvertures, des pages qui s'empilent
     const cahier = new THREE.Group();
@@ -199,7 +204,7 @@ export default {
     api.touchable(renard.groupe, () => { api.dire(repeter); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); });
     api.boutons([]);
 
-    const aide = (window.__doleances = { phase: 'debut', ouvert: false, manche: -1, bon: -1 });
+    const aide = (window.__doleances = { phase: 'debut', ouvert: false, manche: -1, bon: -1, reprises:0, accessoires:6 });
     let score = 0;
     hud.score(0);
     hud.temps(0);
@@ -269,9 +274,9 @@ export default {
     // ---------- manche 2
     const ordreBoutons = api.melanger(EVENEMENTS.map((e, i) => i));
     let restants = [...ordreBoutons];
-    let place = 0;
+    let place = 0; let reprise=false;
     const boutons2 = () => {
-      api.boutons(restants.map((i) => ({ html: `<span style="display:block;font-size:17px;line-height:1.15">${EVENEMENTS[i].bouton}</span>`, classe: 'bleu texte', action: () => choisir(i) })));
+      api.boutons(restants.map((i) => ({ html: `<span style="display:block;font-size:clamp(12px,4vw,17px);line-height:1.1;overflow-wrap:anywhere">${EVENEMENTS[i].bouton}${reprise?'<small style="display:block;margin-top:3px;font-size:12px">'+EVENEMENTS[i].date+'</small>':''}</span>`, classe: 'bleu texte', action: () => choisir(i) })));
       Object.assign(aide, { phase: 'frise', ouvert: true, manche: place, bon: restants.indexOf(place) });
     };
     const remplir = (k) => {
@@ -313,7 +318,14 @@ export default {
       aide.ouvert = false;
       const ev = EVENEMENTS[place];
       const juste = i === place;
-      if (juste) hud.score(++score);
+      if(!juste && !reprise){
+        reprise=true;aide.reprises++;
+        hud.bandeau('Reprends la frise', '#7754BC',1700);
+        hud.question('Indice : cherche la date '+ev.date+'.');api.dire('Indice : cherche la date '+ev.date+'.');
+        api.boutons([]);api.apres(3.2,boutons2);return;
+      }
+      if (juste && !reprise) hud.score(++score);
+      reprise=false;
       hud.temps((FEUILLES + place + 1) / MAX);
       hud.bandeau(juste ? 'Bravo !' : `D'abord : ${ev.date}`, juste ? '#2E8B57' : '#C0392B', 1600);
       // le cartouche garde un texte court (il ne doit pas cacher la frise) ; Renardeau dit l'explication complète

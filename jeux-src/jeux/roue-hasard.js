@@ -49,6 +49,9 @@ export default {
     socle.position.set(0, 0.1, -0.22);
     socle.castShadow = socle.receiveShadow = true;
     scene.add(pied, socle);
+    // Couronne de huit repères sur le pourtour fixe. Aucune mise ni récompense aléatoire.
+    const repereRoue=[];
+    for(let i=0;i<SECTEURS;i++){const a=i/SECTEURS*Math.PI*2;const m=new THREE.Mesh(new THREE.SphereGeometry(.045,10,8),new THREE.MeshBasicMaterial({color:'#e4c47f'}));m.position.set(Math.sin(a)*(R+.16),Y+Math.cos(a)*(R+.16),.12);scene.add(m);repereRoue.push(m);}
 
     const roue = new THREE.Group();
     roue.position.set(0, Y, 0);
@@ -189,9 +192,9 @@ export default {
       () => vocab(reps[2]), comparer, () => vocab(reps[3]), () => duo(duos[1]),
     ];
 
-    let manche = -1, juste = 0, ouvert = false, fini = false, q = null;
+    let manche = -1, juste = 0, ouvert = false, fini = false, q = null,reprise=false,reprises=0;
     const exposer = () => {
-      window.__roueHasard = { ouvert, fini, manche, bon: q ? q.bon : -1, choix: q ? q.choix.length : 0 };
+      window.__roueHasard = { ouvert, fini, manche, bon: q ? q.bon : -1, choix: q ? q.choix.length : 0,reprise,reprises,repereRoue:repereRoue.length };
     };
 
     api.touchable(renard.groupe, () => {
@@ -212,16 +215,14 @@ export default {
         `${juste} bonne${s} réponse${s} sur ${MANCHES}. On ne prévoit pas le hasard, mais on compare les chances !`);
     };
 
-    const nouvelle = () => {
-      manche++;
-      if (manche >= MANCHES) return finir();
-      q = PLAN[manche]();
-      colorer(q.secteurs);
-      const els = api.boutons(q.choix.map((c, i) => ({ html: c.titre, classe: `${c.classe || ''} texte`, action: () => choisir(i) })));
+    const afficherChoix=()=>{
+      const els = api.boutons(q.choix.map((c, i) => ({ html: `<span style="display:block;font-size:clamp(15px,4.7vw,23px);line-height:1.04;overflow-wrap:anywhere">${c.titre}</span>`, classe: `${c.classe || ''} texte`, action: () => choisir(i) })));
       els.forEach((el, i) => {
         const c = q.choix[i].couleur;
         if (c) { el.style.background = c.hex; el.style.color = c.texte || '#FFFFFF'; }
       });
+    };
+    const nouvelle=()=>{manche++;reprise=false;if(manche>=MANCHES)return finir();q=PLAN[manche]();colorer(q.secteurs);afficherChoix();
       hud.consigne(`Manche ${manche + 1} / ${MANCHES} · avant de lancer`);
       hud.question(q.texte);
       api.dire(q.texte);
@@ -237,7 +238,7 @@ export default {
       hud.temps((manche + 1) / MANCHES);
       let pause;
       if (i === q.bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(q.explication);
         api.dire(`Bravo ! ${q.explication}`);
@@ -252,6 +253,7 @@ export default {
         api.dire(t);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
+        if(!reprise){reprise=true;api.apres(4,()=>{hud.question('Réessaie : '+q.texte);api.dire('Compte les secteurs puis réessaie.');afficherChoix();ouvert=true;exposer();});return;}
         pause = 5;
       }
       api.apres(pause, async () => {

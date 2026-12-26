@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "gestesSha256": "cac2445691a771abcbdc3afa9db687fbb9957b172d966c01b05fc4c90bb830f8",
+  "modeles": {
+    "aubergine": {
+      "sourceSha256": "d9048a1aee388f42bf5c86690c4c6fdabc0f41fa0b88666ed502646c84c699c9",
+      "reconstruitSha256": "18819065268ab723711e2b579ffbf0c78d141c96edd2f56b4565af50e007c294",
+      "octets": 2443396,
+      "textureStudio": true
+    },
+    "blaireau": {
+      "sourceSha256": "b297631c942dc70dbac3e6fccac32e116ae6d08f0d83bbba671074c6109be1cd",
+      "reconstruitSha256": "bc405a46fbb0500ea09975568a614e86764eaefdb508bcda88cf3140452bdd8b",
+      "octets": 2138404,
+      "textureStudio": true
+    },
+    "brocoli": {
+      "sourceSha256": "5a32abc7499373b164cea9d4b9a031840a5deb1c60815d000771cee5a57759a2",
+      "reconstruitSha256": "04a9cb2aa2b188066c1c53fdd768d1da1015bf83cf8279192647e62b6294cfc0",
+      "octets": 2944480,
+      "textureStudio": true
+    },
+    "carotte": {
+      "sourceSha256": "7249b4264f8f0dbb6a8a225a792360b5fab579e74530500c5718723df7e592aa",
+      "reconstruitSha256": "e4162d3706713321fcc1cf10c1b44e13a43ee29c282c96ec55b5540e48a4e328",
+      "octets": 2469692,
+      "textureStudio": true
+    },
+    "castor": {
+      "sourceSha256": "e3d8608cfaf4edc80072fb1d1f49b0f93c1485bc00757f24568284964c99b237",
+      "reconstruitSha256": "95e8e175da81284d565240d79a11931d8b885a4afca91df1572731abe49ee486",
+      "octets": 2208688,
+      "textureStudio": true
+    },
+    "champignon": {
+      "sourceSha256": "fda20f822e762e70b56a6c2f6929caf32590195470034abbb3c26969607f5d20",
+      "reconstruitSha256": "9327dda1b786413fbd7999497747368d9c7644027fc97b09de6c848a86f9325f",
+      "octets": 2845744,
+      "textureStudio": true
+    },
+    "chat": {
+      "sourceSha256": "9afb67a74d3552b3e7338153853148c3e949aea4d6f1a571d8aecaa4a85f4a15",
+      "reconstruitSha256": "46a232d043a2160b97aa6929e4195a0b46eebe2ae3672b8299fb3bf80b47dcd7",
+      "octets": 2021400,
+      "textureStudio": true
+    },
+    "citron": {
+      "sourceSha256": "a865fbcf3ec5980eb5dbd507a301f9a6d4792c8bdfac7945389404d594c399cc",
+      "reconstruitSha256": "8787868adf54ad0d4dc6eb84721f6f3a302020becf45a128bb965cdb7b0d962f",
+      "octets": 2498012,
+      "textureStudio": true
+    },
+    "citrouille": {
+      "sourceSha256": "5f3deb576089906f6bfc695491c731ed62b0accc99f6fbcd7d126a963c9e0fe9",
+      "reconstruitSha256": "5504b0e299d5f230ff2418e7a62deee02d6057982e6aa8b013ae3ae721490af8",
+      "octets": 2426908,
+      "textureStudio": true
+    },
+    "ecureuil": {
+      "sourceSha256": "d4c1981a91c091dec0cf68a4c3f7829f3b660e2516641c938d5beb3b5ce00236",
+      "reconstruitSha256": "849adaf31f289ea0faaf4bfdfb80ab08f000304c68c27d081ed75d377c3ec2b1",
+      "octets": 2135932,
+      "textureStudio": true
+    },
+    "faon": {
+      "sourceSha256": "151ce23b01097144770669bdaba72c02056c1c626f97fadb7d421ec0f39edddd",
+      "reconstruitSha256": "133fa72f4f078fa4f1fb6a74c275482e0a670e0593a00f9dd30044ab3d065a5c",
+      "octets": 2151044,
+      "textureStudio": true
+    },
+    "fraise": {
+      "sourceSha256": "74bd3801f148a8fad750343393402a422d31402fbf6d0c9ac4c7b4ab5f5d6e1f",
+      "reconstruitSha256": "e11b443f696c8758c03352d6aed23dea4dd3835bb146c21e7801e346517b5432",
+      "octets": 2802148,
+      "textureStudio": true
+    },
+    "herisson": {
+      "sourceSha256": "313c6b56c0b26b4a91ce17812ce59c24c305be87ae95b4bf974af1f6fb118836",
+      "reconstruitSha256": "fd91b6e3563463c179c412fd3faefef4a10736b085f11bb732a9bf1d1642cb92",
+      "octets": 2245664,
+      "textureStudio": true
+    },
+    "loup": {
+      "sourceSha256": "ce0eb1b9c4eb56b4ff53eec4067a0683ce3a5c912971af5048572c06c0462b8d",
+      "reconstruitSha256": "a3e245098d8f250f115aa15b5ab2136de35602c2765981bd2912fa899403127e",
+      "octets": 1946804,
+      "textureStudio": true
+    },
+    "marmotte": {
+      "sourceSha256": "73be3d9d07aa5f6e5e473e4f576ee15e502dc63576934bfab2b0a1419091de4d",
+      "reconstruitSha256": "421990f9570b6fd8fd5f2fe0ef7c3219e522028e705766785c5723830b8066cd",
+      "octets": 2200316,
+      "textureStudio": true
+    },
+    "mouton": {
+      "sourceSha256": "2f665209c1c5afcdf548da8d9bda6abd462c3eb56fa166f9d078669999256db6",
+      "reconstruitSha256": "2ce2c8027585a2aec40edb1a246ad630d702520e7ceabf2e95a807d434449a15",
+      "octets": 2726200,
+      "textureStudio": true
+    },
+    "myrtille": {
+      "sourceSha256": "662430c6e469b53ff2df1bf8b743e8d2da4e2421d8e69672943112c022aecb38",
+      "reconstruitSha256": "e592ca61000a0229dd671e6bc9958ccaab1e83fdf234b13e546c9b6f081017b9",
+      "octets": 2467512,
+      "textureStudio": true
+    },
+    "orange": {
+      "sourceSha256": "6dffa6ec41756aad222b7605c307262d0d2447b65b84ddb83fb06db96620daa5",
+      "reconstruitSha256": "81372d6e12ea36a86d7c87ce8e9fca622f58f5e75b55585e2f4129bdc7e65b60",
+      "octets": 2489884,
+      "textureStudio": true
+    },
+    "ours": {
+      "sourceSha256": "42e8806e3ad053ed23972e3a543cba02945d5ceee2ecb8c24a3333f3326abff7",
+      "reconstruitSha256": "f5a4bfca5f37ffe56a2b583116bad5421b9479a601e9c161f7981046106bf7fb",
+      "octets": 2125484,
+      "textureStudio": true
+    },
+    "petitpois": {
+      "sourceSha256": "fc5691d88beb3680053626d521aaa979bcd3928b743e122a8471b48faacf579b",
+      "reconstruitSha256": "8373839c231baf76e37e60ce71962ef0893d71162963c7c43e2e56d84c543fe7",
+      "octets": 2487508,
+      "textureStudio": true
+    },
+    "poire": {
+      "sourceSha256": "760fd0ad21325ee36985b66c2f96be5db165eb8cde41b7e58100796b2393ca02",
+      "reconstruitSha256": "0744ef3872d51f37c9278e9858b76d8eb869bc0f2f2da2f36833186cff42b480",
+      "octets": 2418764,
+      "textureStudio": true
+    },
+    "pomme": {
+      "sourceSha256": "b929e90e27686935f99a1e4da9d48d9bb57b88c09621c5eacefcec440541de11",
+      "reconstruitSha256": "813d910ecc63a9cb64d5db7ade6edeb4cd8dd6f31406c596a30aaf3abe591942",
+      "octets": 2402320,
+      "textureStudio": true
+    },
+    "raton": {
+      "sourceSha256": "e71987b0e1e133d12c05afa15f2f1fe25811c9cfa2e45dfa353c7a393e421289",
+      "reconstruitSha256": "a9856a624418638f23f9326e9f2b8d54637ebfd7e9045bd34fce13316a240f02",
+      "octets": 2178104,
+      "textureStudio": true
+    },
+    "riko": {
+      "sourceSha256": "d8387db347ac583c32662d2af606cb637438dbf3bc20de5ad769fb0e733f5c67",
+      "reconstruitSha256": "d8387db347ac583c32662d2af606cb637438dbf3bc20de5ad769fb0e733f5c67",
+      "octets": 2407632,
+      "textureStudio": false
+    },
+    "souris": {
+      "sourceSha256": "cf51fe119f694689e27bd9609a0e9453c18bf35ec781bf36e13665b53dd035fd",
+      "reconstruitSha256": "0156cf717b7561e434bef3a597158a9b39abc39ae341791aece10dd9300ed993",
+      "octets": 2126452,
+      "textureStudio": true
+    },
+    "tomate": {
+      "sourceSha256": "62365a91f2c6e9128f3b94c0b1eceba3d0c136fff91058e73eaf2e9f370c0549",
+      "reconstruitSha256": "69917d1aeef20bdee5df0d3e81215e1913029c4d3ef215d9d94b30206d6cbd70",
+      "octets": 2473456,
+      "textureStudio": true
+    }
+  }
+}

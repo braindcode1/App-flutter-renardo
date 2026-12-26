@@ -60,7 +60,7 @@ if quoi == 'prepare':
 else:
     O = S + '/camp/paquets/'; ordre = ['feed', 'reseau', 'couv', 'mini', 'devoir', 'perso', 'fond', 'modele', 'musique', 'scene', 'livre', 'ecran', 'lecon', 'carte', 'glb', 'video']; tri = lambda n: (ordre.index(n.split('-')[0]), [int(x) if x.isdigit() else 0 for x in re.split(r'(\d+)', n)], n)
     # les paquets déjà en ligne (S/camp/figes.json) ne changent plus : les nouveaux fichiers vont dans de nouveaux paquets
-    idx = lire(S + '/camp/figes.json') if os.path.exists(S + '/camp/figes.json') else []; deja = {n for x in idx for n, _ in x['e']}; F = [(n, A + n) for n in sorted(os.listdir(A), key=tri)] + [(os.path.basename(f), f) for f in sorted(glob.glob(S + '/camp/final/livre-*.mp4'))]; paq = None; t = 0
+    idx = lire(S + '/camp/figes.json') if os.path.exists(S + '/camp/figes.json') else []; deja = {e[0] for x in idx for e in x['e']}; F = [(n, A + n) for n in sorted(os.listdir(A), key=tri)] + [(os.path.basename(f), f) for f in sorted(glob.glob(S + '/camp/final/livre-*.mp4'))]; paq = None; t = 0
     for n, f in F:
         if n in deja: continue
         o = os.path.getsize(f)
@@ -69,4 +69,12 @@ else:
     paq and paq.close()
 
     for f in [] if not os.path.exists(S + '/dev/PRET') else sorted(glob.glob(S + '/dev/mp4/devoir-*.mp4')): idx.append(dict(f=os.path.basename(f), e=[[os.path.basename(f), os.path.getsize(f)]]))
-    json.dump(idx, open(SITE + 'atelier.json', 'w'), ensure_ascii=False, separators=(',', ':')); T = {n: titre(n) for n, _ in F if not re.match(r'(feed|couv|mini|devoir|livre-\d)', n)}; json.dump(T, open(SITE + 'atelier-titres.json', 'w'), ensure_ascii=False, indent=0); print(len(idx), 'paquets', len(F), 'fichiers', len(T), 'titres')
+    json.dump(idx, open(SITE + 'atelier.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    # Les titres des fichiers gelés (y compris les éditions Studio importées)
+    # restent avec leurs paquets, même si leurs sources ne sont plus dans A.
+    T = lire(SITE + 'atelier-titres.json') if os.path.exists(SITE + 'atelier-titres.json') else {}
+    connus = {e[0] for x in idx for e in x['e']}
+    T = {n: t for n, t in T.items() if n in connus}
+    T.update({n: titre(n) for n, _ in F if n not in T and not re.match(r'(feed|couv|mini|devoir|livre-\d)', n)})
+    json.dump(T, open(SITE + 'atelier-titres.json', 'w'), ensure_ascii=False, indent=0)
+    print(len(idx), 'paquets', len(F), 'fichiers', len(T), 'titres')

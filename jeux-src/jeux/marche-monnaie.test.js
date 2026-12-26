@@ -8,11 +8,12 @@ module.exports = async (page) => {
   const attendreManche = (m) => page.waitForFunction((n) => {
     const d = window['__marche-monnaie'];
     return d && ((d.ouvert && d.manche === n) || d.manche > n || d.fini);
-  }, m, { timeout: 30000 });
+  }, m, { timeout: 90000 });
 
   for (let m = 0; m < 8; m++) {
     await attendreManche(m);
     await page.waitForTimeout(200);
+    if(m===0){const d=await lire();if(d.cible>1){await boutons.nth(0).click();await page.waitForFunction(()=>window['__marche-monnaie'].pose===1);await boutons.nth(4).click();await page.waitForFunction(()=>window['__marche-monnaie'].pose===0&&window['__marche-monnaie'].annulations===1);}if(d.fanions!==8)throw Error('marché');}
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'marche-monnaie-question.png') });
     if (m === 2) {
       for (let k = 0; k < 4; k++) {

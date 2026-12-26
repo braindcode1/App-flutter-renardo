@@ -5,6 +5,9 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 
 import 'accessoires.dart';
+import 'finition_eleves.dart';
+import 'croissance_avatar.dart';
+import 'visage_avatar.dart';
 import 'personnages.dart';
 
 /// Un élève de la classe : le corps et les gestes communs, sa tête, et la tenue choisie par l'enfant.
@@ -111,9 +114,11 @@ List<double> _lineaire(Color c) => [for (final v in [c.r, c.g, c.b]) v <= .04045
 /// Le fichier 3D de [e] ([octets] : assets/3d/eleves/`id`.bin), dans la [tenue] choisie : `debut`, puis le pull, puis commun.bin, puis
 /// `fin`. Les cheveux et les poignets prennent leur couleur ; [accessoires] (accessoires.bin) donne ce qui est porté. Avec [tout], rien
 /// n'est retiré : la scène montre et cache elle-même, sans recharger l'élève.
-({Uint8List debut, Uint8List fin}) habiller(Uint8List octets, Eleve e, Tenue tenue, {Uint8List? accessoires, bool tout = false}) {
+({Uint8List debut, Uint8List fin}) habiller(Uint8List octets, Eleve e, Tenue tenue, {Uint8List? accessoires, Uint8List? accessoiresPlus, Uint8List? regards, bool tout = false, int croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
   final b = ByteData.sublistView(octets), n = b.getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(octets, 20, 20 + n))) as Map<String, dynamic>;
+  final suite = Uint8List.fromList(Uint8List.sublistView(octets, 20 + n));
+  finitionEleve(g, Uint8List.sublistView(suite, 8));
   final matieres = (g['materials'] as List).cast<Map<String, dynamic>>();
   void teindre(String nom, Color c) {
     for (final m in matieres.where((m) => m['name'] == nom)) {
@@ -134,18 +139,27 @@ List<double> _lineaire(Color c) => [for (final v in [c.r, c.g, c.b]) v <= .04045
     }
   }
   final long = ((g['buffers'] as List).first as Map)['byteLength'] as int;
-  final fin = accessoires == null || (tenue.accessoires.isEmpty && !tout) ? Uint8List(0) : poserAccessoires(g, accessoires, tenue.accessoires, _lineaire, tous: tout);
+  final fin = BytesBuilder(copy: false);
+  if (tenue.accessoires.isNotEmpty || tout) {
+    for (final paquet in [accessoires, accessoiresPlus]) {
+      if (paquet != null) {
+        fin.add(poserAccessoires(g, paquet, tenue.accessoires, _lineaire, tous: tout));
+      }
+    }
+  }
+  fin.add(visageAvatar(g, Uint8List.sublistView(suite, 8), e.id, regards: regards, portraitV12: portraitV12));
+  croissanceAvatar(g, croissance);
+  final complement = fin.takeBytes();
   var json = utf8.encode(jsonEncode(g));
   json = Uint8List.fromList([...json, for (var i = json.length; i % 4 != 0; i++) 32]);
-  final suite = Uint8List.sublistView(octets, 20 + n);
   final r = Uint8List(20 + json.length + suite.length)
     ..setAll(0, Uint8List.sublistView(octets, 0, 20))
     ..setAll(20, json)
     ..setAll(20 + json.length, suite);
-  final total = long + fin.length; // le tampon, en-tête de morceau compris juste après le JSON
+  final total = long + complement.length; // le tampon, en-tête de morceau compris juste après le JSON
   ByteData.sublistView(r)
     ..setUint32(8, 28 + json.length + total, Endian.little)
     ..setUint32(12, json.length, Endian.little)
     ..setUint32(20 + json.length, total, Endian.little);
-  return (debut: r, fin: fin);
+  return (debut: r, fin: complement);
 }

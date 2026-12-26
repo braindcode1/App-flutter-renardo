@@ -23,6 +23,8 @@ export default {
     const bord = new THREE.Mesh(new THREE.BoxGeometry(4.45, 0.06, 2.45), new THREE.MeshLambertMaterial({ color: '#F2B33D' }));
     bord.position.set(0, 0.03, 2.95);
     scene.add(bord, plateau);
+    // Douze petits clous de bordure dorés.
+    const clous=[];for(let i=0;i<6;i++)for(let z of [1.84,4.06]){const a=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.025,8),new THREE.MeshBasicMaterial({color:'#f9d984'}));a.position.set(-1.9+i*.76,.108,z);scene.add(a);clous.push(a);}
 
     // Renardeau à gauche, la souris à droite, tournés vers le plateau
     renard.groupe.position.set(-1.9, 0, -0.8);
@@ -33,11 +35,11 @@ export default {
 
     const pl = (k, mot) => `${k} ${mot}${k > 1 ? 's' : ''}`;
     const etoiles = [];
-    let manche = -1, n = 0, gagnees = 0, ouvert = false, fini = false, coup = 0, phase2 = false;
+    let manche = -1, n = 0, gagnees = 0, ouvert = false, fini = false, coup = 0, phase2 = false,indices=0,indiceCoup=-1;
     let btns = [];
 
     const exposer = () => {
-      window.__derniere = { ouvert, fini, manche, reste: n, conseil: n % 4 || 1, coup, gagnees };
+      window.__derniere = { ouvert, fini, manche, reste: n, conseil: n % 4 || 1, coup, gagnees,indices,clous:clous.length };
     };
 
     /** Pose `nb` étoiles sur le plateau, en deux rangées centrées. */
@@ -87,8 +89,9 @@ export default {
       const couleurs = ['', 'vert', 'bleu'];
       const liste = [];
       for (let k = 1; k <= Math.min(3, n); k++) {
-        liste.push({ html: `Prendre ${k}`, classe: `${couleurs[k - 1]} texte`, action: () => choisir(k), touche: String(k) });
+        liste.push({ html: `<span style="font-size:clamp(15px,4.6vw,23px)">Prendre ${k}</span>`, classe: `${couleurs[k - 1]} texte`, action: () => choisir(k), touche: String(k) });
       }
+      if(phase2)liste.push({html:'<span style="font-size:13px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceCoup===coup)return;indiceCoup=coup;indices++;const r=n%4;const texte=r?`Garde un multiple de 4 pour la souris : prends ${r}.`:'Il reste un multiple de 4. Choisis et observe le tour suivant.';hud.question(texte);api.dire(texte);exposer();}});
       btns = api.boutons(liste);
       griser(false);
       ouvert = true;

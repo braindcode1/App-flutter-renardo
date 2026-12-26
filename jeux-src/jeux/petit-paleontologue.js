@@ -3,6 +3,7 @@
 // Leçon 334 « Les fossiles racontent le passé ». Pas de chrono, pas de vies ; une erreur est toujours expliquée.
 // Les fossiles sont dessinés en code avec des formes simples (spirale, feuille, empreinte de pas, coquille, dent, os).
 
+import { decorFouille } from '../decor-exploration-studio.js';
 const FOSSILES = [
   { id: 'ammonite', bouton: 'Ammonite', nom: 'une ammonite',
     desc: "Une coquille enroulée en spirale : c'est une ammonite.",
@@ -31,7 +32,7 @@ export default {
   id: 'petit-paleontologue',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+
     api.cadrer({ debout: [[0, 7, 5.6], [0, 1.0, -0.3]], couche: [[0, 6.5, 6.5], [0, 0.8, -0.2]] });
 
     const M = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -54,7 +55,7 @@ export default {
     sol.rotation.set(-Math.PI / 2, 0, 0);
     sol.position.set(0, 0.006, 0.2);
     sol.receiveShadow = true;
-    scene.add(sol);
+    scene.add(sol);decorFouille(api,sol);
 
     const ZC = 0.6; // centre du carré de fouille
     // couches de roche : la plus profonde (en bas) est la plus ancienne, la plus foncée
@@ -226,7 +227,7 @@ export default {
     };
     const exposer = () => {
       window[CLE] = {
-        phase, manche, ouvert, bon, nettoyees,
+        phase, manche, ouvert, bon, nettoyees, erreurs:erreursNom,
         noms: choix.map((f) => f.bouton),
         rangs: Z.map((z) => [ecran(X[0], Y0 + H, z), ecran(X[3], Y0 + H, z)]),
         fossile: ecran(0, Y0, ZC),
@@ -292,7 +293,7 @@ export default {
       phase = 'fin';
       ouvert = false;
       exposer();
-      api.boutons([]);
+      document.querySelector('#bas').style.display='';api.boutons([]);
       hud.consigne('');
       hud.question(null);
       api.jouer(juste >= 3 ? 'Victory_Cheer' : 'Motivational_Cheer');
@@ -321,7 +322,7 @@ export default {
       nettoyees = 0;
       attente = 0;
       indice = false;
-      api.boutons([]);
+      document.querySelector('#bas').style.display='';api.boutons([]);
       hud.consigne(`Fouille ${manche + 1} / ${N} : frotte le sable`);
       hud.question('Frotte le sable pour découvrir le fossile.');
       api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' });
@@ -330,13 +331,14 @@ export default {
       exposer();
     };
 
-    const demander = () => {
+    let erreursNom=0;
+    const demander = (reprise=false) => {
       const f = ordre[manche];
-      const autres = api.melanger(FOSSILES.filter((x) => x !== f)).slice(0, 3);
-      choix = api.melanger([f, ...autres]);
-      bon = choix.indexOf(f);
+      if(!reprise){erreursNom=0;const autres=api.melanger(FOSSILES.filter(x=>x!==f)).slice(0,3);choix=api.melanger([f,...autres]);bon=choix.indexOf(f);}
       const COUL = ['bleu', 'vert', 'violet', ''];
       api.boutons(choix.map((x, i) => ({ html: x.bouton, classe: `${COUL[i]} texte`.trim(), action: () => repondre(i), touche: String(i + 1) })));
+      const bas=document.querySelector('#bas');bas.style.display='grid';bas.style.gridTemplateColumns='repeat(2,minmax(0,1fr))';
+      bas.querySelectorAll('button').forEach(b=>{b.style.height='48px';b.style.fontSize='22px';b.style.borderRadius='14px';});
       hud.consigne(`Fouille ${manche + 1} / ${N} : quel est son nom ?`);
       phase = 'nom';
       ouvert = true;
@@ -364,10 +366,9 @@ export default {
       ouvert = false;
       phase = 'explication';
       const f = choix[bon];
-      api.boutons([]);
-      hud.temps((manche + 1) / N);
+      document.querySelector('#bas').style.display='';api.boutons([]);
       if (i === bon) {
-        hud.score(++juste);
+        hud.temps((manche+1)/N);if(!erreursNom)hud.score(++juste);
         api.etinceler(new THREE.Vector3(0, Y0 + 0.5, ZC + 0.3));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(f.fait);
@@ -376,12 +377,13 @@ export default {
         exposer();
         api.apres(5.5, nouvelle);
       } else {
+        erreursNom++;
         hud.bandeau(`C'était ${f.nom}`, '#C0392B', 2200);
         hud.question(f.desc);
         api.dire(`Ce n'était pas ${choix[i].nom}. ${f.desc} ${f.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
         exposer();
-        api.apres(7.5, nouvelle);
+        api.apres(7.5,()=>{hud.question('Quel est ce fossile ?');demander(true);});
       }
     }
 

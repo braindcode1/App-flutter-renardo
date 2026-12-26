@@ -129,12 +129,12 @@ class SceneRenardeau extends StatelessWidget {
   static set actif(bool v) => SceneWeb.actif = v;
 
   @override
-  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: (context, guide, _) => _SuitLaTenue(perso: perso ?? guide, controleur: controleur, child: _scene(guide)));
+  Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: (context, guide, _) => _SuitLaTenue(perso: perso ?? guide, controleur: controleur, child: ValueListenableBuilder(valueListenable: Equipe.classeAvatar, builder: (context, classe, _) => _scene(guide, classe))));
 
-  Widget _scene(String guide) => _SuitLeDoigt(
+  Widget _scene(String guide, int classe) => _SuitLeDoigt(
         controleur: controleur,
         child: SceneWeb(
-          key: ValueKey(perso ?? guide), // un autre personnage : une nouvelle scène
+          key: ValueKey(Equipe.de(perso ?? guide) is Eleve ? "${perso ?? guide}-$classe" : perso ?? guide), // un autre personnage : une nouvelle scène
           controleur: controleur,
           adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree, perso: perso ?? guide),
           repli: LayoutBuilder(

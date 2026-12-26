@@ -1,6 +1,8 @@
 // Jeu — La salade de fruits : les fruits sautent des paniers, on les coupe en glissant le doigt (ou en les touchant).
 // On ne coupe pas ce qui n'est pas un fruit (bille, voiture, crayon, champignon).
 // Idée sur l'IA : pour reconnaître un fruit, une IA a vu beaucoup d'exemples ; l'enfant, lui, les reconnaît d'un coup d'œil.
+import { matiere, textureMatiere, solPrairie, eclairage, anneau } from './decor-studio-store.js';
+
 export default {
   id: 'fruits',
   async creer(api) {
@@ -9,6 +11,7 @@ export default {
     await api.chargerObjets(['voiture', 'crayon', 'champignon'], 0.95);
     await api.chargerObjets(['bille'], 0.62); // une vraie petite bille, pour qu'on ne la prenne pas pour un fruit rond
     api.foret(false);
+    solPrairie(api,'#82A66A');eclairage(api,{ciel:'#DDEBF4',sol:'#ABC092',soleil:'#FFF1D6',amb:1.10,key:1.85});
     api.cadrer({ debout: [[0, 3.3, 10.5], [0, 3.9, 0]], couche: [[0, 2.3, 9], [0, 2.7, 0]] });
 
     const ZP = 3; // plan vertical où volent les fruits
@@ -24,21 +27,25 @@ export default {
 
     // ---------- deux paniers en osier dessinés en code : les fruits en sautent
     const PANIERS = [0.3, 1.45];
-    const osier = new THREE.MeshLambertMaterial({ color: '#B9793B', side: THREE.DoubleSide });
-    const osierFonce = new THREE.MeshLambertMaterial({ color: '#8A5A33' });
+    const osier = matiere(THREE,'#B9793B','tissu',[5,3],.93);osier.side=THREE.DoubleSide;
+    const osierFonce = matiere(THREE,'#8A5A33','bois',[3,1],.84);
+    // Petit plan de travail de pique-nique au pied des paniers, hors zone de coupe.
+    const nappe=new THREE.Mesh(new THREE.BoxGeometry(2.9,.05,1.52),matiere(THREE,'#D6B38B','tissu',[7,4],.94));
+    nappe.position.set(.66,.015,ZP);nappe.receiveShadow=true;scene.add(nappe);
+
     for (const x of PANIERS) {
       const p = new THREE.Group();
       const corps = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.4, 0.5, 18, 1, true), osier);
       corps.position.y = 0.25;
       corps.castShadow = true;
       p.add(corps);
-      for (const [y, r] of [[0.5, 0.57], [0.3, 0.5], [0.12, 0.44]]) {
+      for (const [y, r] of [[0.5,0.57],[0.42,.545],[0.34,.52],[0.26,.49],[.18,.465],[0.10,.44]]) {
         const cercle = new THREE.Mesh(new THREE.TorusGeometry(r, y === 0.5 ? 0.05 : 0.025, 8, 24), osierFonce);
         cercle.rotation.x = Math.PI / 2;
         cercle.position.y = y;
         p.add(cercle);
       }
-      const fond = new THREE.Mesh(new THREE.CircleGeometry(0.52, 18), new THREE.MeshLambertMaterial({ color: '#5c3b20' }));
+      const fond = new THREE.Mesh(new THREE.CircleGeometry(0.52, 18), matiere(THREE,'#664324','tissu',[4,4],.96));
       fond.rotation.x = -Math.PI / 2;
       fond.position.y = 0.4;
       p.add(fond);
@@ -47,19 +54,39 @@ export default {
     }
 
     // ---------- les fruits, dessinés en code : deux moitiés (A : x ≤ 0, B : x ≥ 0) collées, que l'on sépare à la coupe
-    const mat = (couleur) => new THREE.MeshLambertMaterial({ color: couleur, side: THREE.DoubleSide });
-    // l'intérieur du fruit (la tranche) : couleur franche, cachée tant que le fruit est entier
-    const dedans = (couleur) => new THREE.MeshBasicMaterial({ color: couleur, side: THREE.DoubleSide });
+    const peauCache=new Map(),interieurCache=new Map();
+    const mat = (couleur) => {
+      if(!peauCache.has(couleur)){
+        const rugosite=['#F28C1E','#F7D51D','#E0242F'].includes(couleur)?.67:.45;
+        const m=matiere(THREE,couleur,'fruit',[2,2],rugosite);m.side=THREE.DoubleSide;
+        // La peau des agrumes et des fraises réfléchit la lumière différemment des pommes.
+        m.bumpScale=rugosite>.6?.025:.009;peauCache.set(couleur,m);
+      }
+      return peauCache.get(couleur);
+    };
+    // Chair texturée et légèrement lumineuse, pour bien voir la tranche.
+    const dedans = (couleur) => {
+      if(!interieurCache.has(couleur)){
+        const t=textureMatiere(THREE,couleur,'fruit',[1,1]);
+        interieurCache.set(couleur,new THREE.MeshStandardMaterial({map:t,color:0xffffff,emissive:couleur,emissiveIntensity:.055,roughness:.72,side:THREE.DoubleSide}));
+      }
+      return interieurCache.get(couleur);
+    };
+
     const V2 = (x, y) => new THREE.Vector2(x, y);
     /** Profil (demi-silhouette) : t va de -π/2 (bas) à π/2 (haut). */
-    const profil = (f, n = 18) => Array.from({ length: n + 1 }, (_, i) => { const p = f(-Math.PI / 2 + (i / n) * Math.PI); return V2(Math.max(0.0001, p[0]), p[1]); });
+    const profil = (f, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const p = f(-Math.PI / 2 + (i / n) * Math.PI); return V2(Math.max(0.0001, p[0]), p[1]); });
     /** Deux moitiés d'un solide de révolution, avec la chair visible sur la tranche. */
     const moities = (pts, peau, ecorce, chair, reduit = 0.86) => {
       const forme = new THREE.Shape([...pts, ...[...pts].reverse().map((p) => V2(-p.x, p.y))]);
-      const tranche = new THREE.ShapeGeometry(forme, 6);
+      const tranche = new THREE.ShapeGeometry(forme, 8);
+      // UV de la chair normalisés sur la coupe, évite un atlas rétréci sur les petits pépins.
+      const p=tranche.attributes.position,uv=tranche.attributes.uv;let ymax=-Infinity,ymin=Infinity,r=0;
+      for(let i=0;i<p.count;i++){r=Math.max(r,Math.abs(p.getX(i)));ymax=Math.max(ymax,p.getY(i));ymin=Math.min(ymin,p.getY(i));}
+      for(let i=0;i<p.count;i++)uv.setXY(i,.5+p.getX(i)/(2*Math.max(r,.01)),(p.getY(i)-ymin)/Math.max(.01,ymax-ymin));uv.needsUpdate=true;
       const A = new THREE.Group(), B = new THREE.Group();
       for (const [g, debut, tourne, sens] of [[A, Math.PI, Math.PI / 2, 1], [B, 0, -Math.PI / 2, -1]]) {
-        const demi = new THREE.Mesh(new THREE.LatheGeometry(pts, 22, debut, Math.PI), mat(peau));
+        const demi = new THREE.Mesh(new THREE.LatheGeometry(pts, 30, debut, Math.PI), mat(peau));
         demi.castShadow = true;
         const bord = new THREE.Mesh(tranche.clone().rotateY(tourne), dedans(ecorce));
         const coeur = new THREE.Mesh(tranche.clone().scale(reduit, reduit, 1).rotateY(tourne), dedans(chair));
@@ -185,13 +212,15 @@ export default {
     const ecran = (v) => {
       pe.copy(v.o.position).project(camera);
       pb.copy(v.o.position); pb.x += v.r; pb.project(camera);
-      return { x: (pe.x + 1) / 2 * innerWidth, y: (1 - pe.y) / 2 * innerHeight, r: Math.abs(pb.x - pe.x) / 2 * innerWidth };
+      const r0=Math.abs(pb.x-pe.x)/2*innerWidth;
+      return {x:(pe.x+1)/2*innerWidth,y:(1-pe.y)/2*innerHeight,r:r0*Math.max(.28,v.o.scale.x),k:r0/v.r};
     };
 
     // ---------- état de la partie
     let temps = 0, score = 0, vies = 3, repos = 0, prochaine = 1, serie = 0, dernier = '';
     const vols = []; // tout ce qui est en l'air
-    const dits = new Set();
+    const dits = new Set(),fruitsVus=new Set();
+    let retourConsigne=0;
     hud.vies(vies);
     hud.temps(1);
     hud.consigne(CONSIGNE);
@@ -243,7 +272,9 @@ export default {
     };
     const vague = () => {
       const max = temps < 10 ? 1 : temps < 30 ? 2 : 3;
-      const n = 1 + api.hasard(max);
+      const encore=6-vols.filter(v=>!v.coupe).length;
+      if(encore<=0){prochaine=temps+.45;return;}
+      const n = Math.min(encore,1+api.hasard(max));
       // un objet « pas un fruit » de temps en temps, jamais pendant les 12 premières secondes, un seul par vague
       const intrus = temps > 12 && Math.random() < 0.34 ? api.hasard(n) : -1;
       for (let i = 0; i < n; i++) api.apres(i * 0.4, () => { if (!api.etat.fini) lancer(i !== intrus); });
@@ -257,6 +288,7 @@ export default {
       if (v.fruit) {
         hud.score(++score);
         serie++;
+        if(!fruitsVus.has(v.nom)){fruitsVus.add(v.nom);if(repos<=0){hud.consigne(v.nom.charAt(0).toUpperCase()+v.nom.slice(1)+' coupé'+(['pomme','orange','pastèque','fraise','poire'].includes(v.nom)?'e':'')+' !');retourConsigne=temps+1.15;}}
         // la coupe suit le geste : les deux moitiés s'écartent de part et d'autre du trait
         v.o.traverse((m) => { if (m.userData.tranche) m.visible = true; });
         v.o.rotation.z = angle - Math.PI / 2;
@@ -265,7 +297,7 @@ export default {
         api.etinceler(v.o.position, v.etincelle);
         api.etinceler(v.o.position);
         if (serie % 5 === 0) {
-          hud.bandeau(serie >= 10 ? 'Quel coup d\'œil !' : 'Bien coupé !', '#2E8B57', 800);
+          hud.bandeau(`${serie} fruits d'affilée !`, '#2E8B57', 800);
           api.jouer('Hop_with_Arms_Raised', { boucle: false, puis: 'Idle_11' });
           ami?.reagir(true);
         } else api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
@@ -377,13 +409,14 @@ export default {
     // pour le scénario de test : ce qui vole, en pixels
     window.__fruitsEtat = () => ({ temps, score, vies, fini: api.etat.fini });
     window.__fruits = () => vols.filter((v) => !v.coupe && v.age > 0.15).map((v) => {
-      const e = ecran(v), k = e.r / v.r, t = Math.max(0, v.vy / v.G); // t : secondes de jeu avant le sommet de la cloche
+      const e = ecran(v), k = e.k, t = Math.max(0, v.vy / v.G); // t : secondes de jeu avant le sommet de la cloche
       return { nom: v.nom, fruit: v.fruit, ...e, vx: v.vx * k, monte: v.vy > 0, t, xSommet: e.x + v.vx * t * k, ySommet: e.y - (v.vy > 0 ? (v.vy * v.vy) / (2 * v.G) : 0) * k };
     });
 
     return (dt) => {
       temps += dt;
       repos -= dt;
+      if(retourConsigne&&temps>=retourConsigne){retourConsigne=0;if(repos<=0)hud.consigne(CONSIGNE);}
       hud.temps(1 - temps / DUREE);
       if (temps >= prochaine && temps < DUREE - 3.2) vague();
       for (let i = vols.length - 1; i >= 0; i--) {

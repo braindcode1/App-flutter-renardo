@@ -13,7 +13,7 @@ const AVANT = 1.8; // Renardeau attend à 1,8 m avant le carrefour
 const B = 11; // la ville va de -B à +B carrefours
 const MANCHES = 8;
 // les trois flèches : à gauche, tout droit, à droite (même ordre que les panneaux au sol)
-const DIRS = [
+export const DIRS = [
   { en: 'Turn left.', fr: 'tourne à gauche', fleche: 'à gauche', tourne: Math.PI / 2 },
   { en: 'Go straight ahead.', fr: 'va tout droit', fleche: 'tout droit', tourne: 0 },
   { en: 'Turn right.', fr: 'tourne à droite', fleche: 'à droite', tourne: -Math.PI / 2 },
@@ -26,7 +26,7 @@ const IDEE = 'Pour trouver le musée, on demande poliment son chemin. Puis on é
 const devant = (phi) => [Math.round(-Math.sin(phi)), Math.round(-Math.cos(phi))];
 
 /** Tire un chemin de 8 directions qui ne repasse jamais par un carrefour et reste dans la ville. */
-function tracer(api) {
+export function tracer(api) {
   const essayer = (seq) => {
     for (let k = 2; k < seq.length; k++) if (seq[k] === seq[k - 1] && seq[k] === seq[k - 2]) return null;
     let x = 0, z = 0, phi = 0;
@@ -153,6 +153,15 @@ export default {
     toits.instanceColor.needsUpdate = true;
     ville.add(dalles, corps, toits);
 
+    // Passages piétons au parcours utile, lanternes et façades avec portes et fenêtres instanciées.
+    const geoZebre=new THREE.PlaneGeometry(.19,1.3);geoZebre.rotateX(-Math.PI/2);
+    const zebres=new THREE.InstancedMesh(geoZebre,out.mat('#F7EEDA'),noeudsM.length*20);let iz=0;
+    for(const [x,z] of noeudsM)for(let k=0;k<4;k++)for(let j=0;j<5;j++){
+      const a=k*Math.PI/2;fantome.position.set(x+Math.cos(a)*(j-2)*.24+Math.sin(a)*1.13,.013,z-Math.sin(a)*(j-2)*.24+Math.cos(a)*1.13);fantome.rotation.set(0,a,0);fantome.scale.set(1,1,1);fantome.updateMatrix();zebres.setMatrixAt(iz++,fantome.matrix);
+    }ville.add(zebres);
+    const fenetres=new THREE.InstancedMesh(new THREE.BoxGeometry(.37,.45,.05),out.mat('#567B9A'),nm*4);let nf=0;const mm=new THREE.Matrix4();
+    for(let i=0;i<nm;i++){corps.getMatrixAt(i,mm);const x=mm.elements[12],z=mm.elements[14],w=mm.elements[0],h=mm.elements[5],d=mm.elements[10];for(const cote of [-1,1])for(const dx of [-.35,.35]){fantome.position.set(x+dx,.08+h*.55,z+cote*(d/2+.025));fantome.rotation.set(0,0,0);fantome.scale.set(1,1,1);fantome.updateMatrix();fenetres.setMatrixAt(nf++,fantome.matrix);}}
+    ville.add(fenetres);
     // le parc : pelouse, mare et arbres dessinés en code
     const pelouse = out.boite(3.9, 0.1, 3.9, '#7CC25A');
     pelouse.position.set(centreParc[0], 0.12, centreParc[1]);
@@ -254,7 +263,7 @@ export default {
     const cacher = () => { for (const p of pads) p.visible = false; };
 
     let bon = -1, t = 0;
-    window.__cityWalk = { pose, chemin: chemin.seq };
+    window.__cityWalk = { pose, chemin: chemin.seq, noeuds:chemin.noeuds, etape:0 };
 
     const jeu = partie(api, {
       total: MANCHES,
@@ -278,6 +287,7 @@ export default {
         const d = DIRS[bon];
         return { consigne: `On te répond : « ${d.en} » Touche la bonne flèche.`, ecoute: () => out.ecouter(d.en) };
       },
+      boutons(m,rejouer){return [{html:'🔊 Écouter',classe:'bleu texte',action:rejouer,touche:' '},...['←','↑','→'].map((html,i)=>({html,action:()=>jeu.toucher(i),touche:['ArrowLeft','ArrowUp','ArrowRight'][i]}))];},
       verifier(i) {
         if (i === bon) return { juste: true, fini: true };
         const d = DIRS[bon];
@@ -300,7 +310,7 @@ export default {
         else pose.phi = phi2;
         await api.tween(pose, { x: N2[0] - AVANT * f2[0], z: N2[1] - AVANT * f2[1] }, 1.4, 'lineaire');
         api.jouer('Idle_11');
-        etape++;
+        etape++;window.__cityWalk.etape=etape;
       },
       async mal(i) {
         const p = pads[i], b = pads[bon];

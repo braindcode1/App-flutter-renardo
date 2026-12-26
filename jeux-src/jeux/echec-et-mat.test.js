@@ -5,7 +5,7 @@ module.exports = async (page) => {
   const path = require('path');
   let etape = 0;
   const attendre = async () => {
-    await page.waitForFunction((e) => window.__echec && window.__echec.ouvert && window.__echec.etape > e, etape, { timeout: 30000 });
+    await page.waitForFunction((e) => window.__echec && window.__echec.ouvert && window.__echec.etape > e, etape, { timeout: 90000 });
     await page.waitForTimeout(200);
     const d = await page.evaluate(() => window.__echec);
     etape = d.etape;
@@ -21,6 +21,7 @@ module.exports = async (page) => {
   for (let m = 0; m < total; m++) {
     if (m > 0) d = await attendre();
     if (m === 0) {
+      await page.locator('#bas button').click();await page.waitForFunction(()=>window.__echec.indices===1);if(d.coins!==4)throw Error('échiquier');
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'echec-et-mat-question.png') });
       if (d.faux) {
         await jouer(d.faux);

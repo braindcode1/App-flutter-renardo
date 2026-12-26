@@ -7,7 +7,7 @@ module.exports = async (page) => {
   for (let m = 0; m < 8; m++) {
     await page.waitForFunction((n) => window.__saisons && window.__saisons.ouvert && window.__saisons.phase === 'saisons' && window.__saisons.manche === n, m, { timeout: 20000 });
     await page.waitForTimeout(300);
-    const d = await page.evaluate(() => window.__saisons);
+    const d = await page.evaluate(() => window.__saisons);if(d.cycles!==4||d.decor!=='roue-et-repere-terre')throw Error('quatre questions de succession et roue attendues');
     await photo(`q${m + 1}`);
     if (m === 0) await page.click('#bas button'); // 🔊 : Renardeau relit la phrase
     const choix = m === 2 ? IDS[(IDS.indexOf(d.bon) + 1) % 4] : d.bon;

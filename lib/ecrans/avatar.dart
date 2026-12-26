@@ -7,9 +7,11 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/avatar.dart';
+import '../data/avatar_studio.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/progres.dart';
+import '../data/profils.dart';
 import '../jeux/recre.dart';
 import '../widgets/ecouter.dart' show EcouterClips;
 import '../widgets/podium.dart';
@@ -205,7 +207,7 @@ class _EcranAvatarState extends State<EcranAvatar> {
             _occupe = false;
           }
           return PageScene(
-            titre: moi.nom,
+            titre: progres.niveauScolaire == null ? moi.nom : '${moi.nom} · ${progres.niveauScolaire!.libelle}',
             couleur: couleur,
             partScene: 52,
             action: Row(mainAxisSize: MainAxisSize.min, children: [const EcouterClips(['visite-avatar'], couleur: Couleurs.violet), BoutonRond(key: const Key('avatar-changer'), icone: Icons.switch_account_rounded, nom: "Changer d'avatar", onTap: () => EcranPersonnages.ouvrir(context, progres))]),
@@ -228,12 +230,38 @@ class _EcranAvatarState extends State<EcranAvatar> {
                   BoutonRond(key: const Key('avatar-habiller'), icone: Icons.checkroom_rounded, nom: "L'habiller", onTap: () => EcranVestiaire.ouvrir(context, progres, moi)),
                   const SizedBox(height: 8),
                   BoutonRond(key: const Key('avatar-emporter'), icone: Icons.badge_rounded, nom: 'Ma carte et mon fichier 3D', onTap: () => _emporter(moi)),
+                  const SizedBox(height:8),
+                  BoutonRond(key: const Key('avatar-studio'), icone: Icons.movie_creation_outlined, nom: 'Studio des gestes', onTap: _studio),
                 ]),
               ),
             ]),
             panneau: rencontre != null ? _panneauRencontre(moi) : _panneauMots(moi),
           );
         },
+      );
+
+  Future<void> _studio() => showModalBottomSheet<void>(
+        context: context,
+        showDragHandle: true,
+        isScrollControlled: true,
+        builder: (c) => SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Studio de mon avatar', style: Theme.of(c).textTheme.titleLarge),
+              const Text('Choisis un geste pour voir ton avatar s’animer. Tu pourras réutiliser ce geste dans ton fichier 3D avec un parent.'),
+              const SizedBox(height: 12),
+              Flexible(child: SingleChildScrollView(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                for (final (nom,debut,fin) in sectionsStudio) ...[
+                  Padding(padding: const EdgeInsets.symmetric(vertical: 8), child: Text(nom, style: Theme.of(c).textTheme.titleMedium)),
+                  Wrap(spacing: 8, runSpacing: 8, children: [
+                    for (final g in gestesStudio.sublist(debut,fin)) ActionChip(key: Key('studio-${g.id}'), avatar: Text(g.emoji), label: Text(g.nom), onPressed: () { Navigator.pop(c); scene.dire(0,g.id); }),
+                  ]),
+                ],
+              ]))),
+            ]),
+          ),
+        ),
       );
 
   Widget _panneauMots(Eleve moi) {

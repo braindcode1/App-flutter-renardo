@@ -10,7 +10,7 @@
 
 const ALIMENTS = {
   pain: { nom: 'le pain', html: '🍞 Pain', fam: 'feculent', anim: true, couleur: '#D9A55B' },
-  champignon: { nom: 'le champignon', html: '🍄 Champignon', fam: 'legume', couleur: '#C8B9A6', dit: 'Le champignon se mange comme un légume' },
+  champignon: { nom: 'le champignon', html: '🍄 Champi', fam: 'legume', couleur: '#C8B9A6', dit: 'Le champignon se mange comme un légume' },
   poisson: { nom: 'le poisson', html: '🐟 Poisson', fam: 'proteine', couleur: '#2864B7' },
   pomme: { nom: 'la pomme', html: '🍎 Pomme', fam: 'fruit', couleur: '#C0392B' },
   banane: { nom: 'la banane', html: '🍌 Banane', fam: 'fruit', anim: true, couleur: '#F2D33D' },
@@ -69,6 +69,18 @@ export default {
     nappe.position.set(0, 0.006, 0.9);
     nappe.receiveShadow = true;
     scene.add(nappe);
+    // Table de cantine avec ourlet tissé, serviette et couverts en inox.
+    const inox=new THREE.MeshStandardMaterial({color:'#BFCAD1',metalness:.65,roughness:.32}),tissu=new THREE.MeshLambertMaterial({color:'#B6DBCC'}),bois=new THREE.MeshLambertMaterial({color:'#9A6845'});
+    const placerM=(geo,mat,x,y,z)=>{const a=new THREE.Mesh(geo,mat);a.position.set(x,y,z);a.castShadow=true;scene.add(a);return a;};
+    placerM(new THREE.BoxGeometry(6.5,.12,5.4),bois,0,-.071,.9);
+    for(const z of [-1.77,3.57])placerM(new THREE.BoxGeometry(6.45,.026,.035),tissu,0,.015,z);
+    for(const x of [-3.21,3.21])placerM(new THREE.BoxGeometry(.035,.026,5.35),tissu,x,.015,.9);
+    const serv=placerM(new THREE.BoxGeometry(.76,.035,.68),tissu,-2.14,.026,1.58);serv.rotation.y=.12;
+    placerM(new THREE.BoxGeometry(.07,.045,.58),inox,-1.96,.07,1.62);
+    for(let i=0;i<4;i++)placerM(new THREE.BoxGeometry(.027,.024,.20),inox,-2.015+i*.036,.07,1.25);
+    placerM(new THREE.BoxGeometry(.095,.035,.58),inox,-2.3,.07,1.68);
+    const cuill=placerM(new THREE.SphereGeometry(.12,12,8),inox,-2.3,.075,1.3);cuill.scale.set(.7,.19,1.28);
+
 
     // l'assiette : quatre parts colorées, avec le nom de chaque famille
     const PX = -0.4, PZ = 1.5, R = 1.15;
@@ -212,8 +224,8 @@ export default {
         fait: "Le pain est un féculent, comme les pâtes et le riz. Il donne de l'énergie." },
       { q: "Il faut des légumes dans l'assiette. Lequel choisis-tu ?", bon: 'champignon', options: ['champignon', 'chocolat', f1, 'pain'], place: 'legume',
         fait: 'Le champignon se mange comme un légume. Des légumes à chaque repas, c\'est bien !' },
-      { q: 'Pour grandir, il faut de la viande, du poisson ou un œuf. Lequel est là ?', bon: 'poisson', options: ['poisson', f2, 'pain', 'bonbon'], place: 'proteine',
-        fait: 'Le poisson, la viande et l\'œuf aident ton corps à grandir.' },
+      { q: 'Quel aliment apporte des protéines, utiles pour grandir ?', bon: 'poisson', options: ['poisson', f2, 'pain', 'bonbon'], place: 'proteine',
+        fait: 'Les protéines aident à grandir : on en trouve dans le poisson, les œufs et les légumineuses.' },
       { q: 'Pour le dessert, choisis un fruit.', bon: f1, options: [f1, 'chocolat', 'bonbon', 'champignon'], place: 'fruit1',
         fait: `${cap(ALIMENTS[f1].nom)} est un fruit. Les fruits apportent des vitamines.` },
       { duo: true, q: 'Pendant le repas, que bois-tu ?', item: 'gobelet', place: 'eau',
@@ -233,15 +245,15 @@ export default {
     ];
     const N = MANCHES.length;
 
-    let manche = -1, juste = 0, ouvert = false, bonIdx = -1, nb = 0, temps = 0;
+    let manche = -1, juste = 0, ouvert = false, bonIdx = -1, nb = 0, temps = 0, erreur=false;
     let courante = null, rangee = [];
 
-    const exposer = () => { window['__assiette-equilibree'] = { ouvert, manche, bon: bonIdx, nb }; };
+    const exposer = () => { window['__assiette-equilibree'] = { ouvert, manche, bon: bonIdx, nb, erreur }; };
 
     const finir = () => {
       api.boutons([]);
       hud.consigne('');
-      const bilan = 'Une assiette équilibrée : des légumes, un féculent, de la viande, du poisson ou un œuf, des fruits et de l\'eau. Le sucré, un petit peu.';
+      const bilan = "Un repas varié : légumes, féculents, protéines (poisson, œuf, légumineuses…), fruits et de l'eau. Le sucré de temps en temps.";
       hud.question(bilan);
       api.dire(`${juste} bonnes réponses sur ${N} ! ${bilan}`);
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
@@ -249,7 +261,7 @@ export default {
     };
 
     const nouvelle = async () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= N) return finir();
       const m = MANCHES[manche];
       courante = m;
@@ -289,7 +301,7 @@ export default {
       hud.temps((manche + 1) / N);
       const bonne = m.duo ? rangee[0] : rangee[bonIdx];
       if (ok) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         const t = m.duo ? m.bravo : m.fait;
         hud.question(t);
@@ -310,8 +322,10 @@ export default {
         hud.question(t);
         api.dire(`Pas tout à fait. ${t}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
+        erreur=true;api.apres(3.2,()=>{hud.question(m.q);ouvert=true;exposer();});
+        return; // aucune nourriture n'est servie avant une décision correcte de l'élève.
       }
-      // le bon aliment va toujours dans l'assiette : l'enfant voit la bonne réponse
+      // Le bon aliment va dans l'assiette uniquement après sa sélection.
       const autres = rangee.filter((e) => e !== bonne);
       placer(bonne, m.place);
       rangee = [];

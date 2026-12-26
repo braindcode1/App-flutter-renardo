@@ -146,6 +146,13 @@ export default {
     fanion.position.set(0, 3.55, -0.75 + 0.22);
     bateau.add(carree, bandeVoile, vergue, latine, fanion);
     scene.add(bateau);
+    // Sillage léger du navire, orienté avec la coque et visible sur les vagues.
+    const sillage=new THREE.Group();
+    const ecume=new THREE.MeshBasicMaterial({color:'#e4faff',transparent:true,opacity:.48,depthWrite:false,side:THREE.DoubleSide});
+    for(let i=0;i<12;i++){
+      const m=new THREE.Mesh(new THREE.CircleGeometry(.23+i*.026,12),ecume);
+      m.rotation.x=-Math.PI/2;m.scale.set(1.1,.38,1);m.position.set((i%2?1:-1)*(.35+i*.035),.025,1.42+i*.23);sillage.add(m);
+    }scene.add(sillage);
     // Renardeau, debout sur le château arrière, toujours tourné vers l'enfant
     bateau.add(renard.groupe);
     renard.groupe.scale.setScalar(0.72);
@@ -263,11 +270,12 @@ export default {
     let attend = false, tourne = false;
     let angle = 0; // angle affiché (suit indice en douceur)
     const bonne = () => INDEX[caps[manche]];
-    const ecrire = () => hud.consigne(`${CAP_TEXTE[caps[manche]]} Tourne, puis ⛵`);
+    const ecrire = () => hud.consigne(`Cap : ${caps[manche]} · actuel : ${DIRECTIONS[indice]}`);
 
     const tourner = (sens) => {
       if (!attend || tourne) return;
       indice = (indice + sens + 8) % 8;
+      ecrire();
       tourne = true;
       api.apres(0.22, () => { tourne = false; });
     };
@@ -326,13 +334,13 @@ export default {
 
     await chargementFond;
     ecrire();
-    api.dire('Au quinzième siècle, les marins partent au grand large sur des caravelles. La boussole indique le nord : elle les aide à trouver leur route.');
+    api.dire('Au quinzième siècle, les marins partent au grand large sur des caravelles. La boussole indique le nord : elle les aide à trouver leur route. Tourne, puis touche le bateau pour naviguer.');
     attend = true;
     api.apres(7, () => { if (manche === 0 && attend) api.dire(CAP_TEXTE[caps[0]]); }); // après la phrase d'accueil
 
     // état lisible par le test
     window.__caravelle = () => {
-      return { manche, cap: caps[manche], indice, bon: manche < NB_CAPS ? bonne() : null, attend: attend && !tourne, score, erreurs, fini: api.etat.fini, caps };
+      return { manche, cap: caps[manche], indice, bon: manche < NB_CAPS ? bonne() : null, attend: attend && !tourne, score, erreurs, fini: api.etat.fini, caps, sillage:sillage.children.length, capActuel:VERS[DIRECTIONS[indice]] };
     };
 
     let t = 0;
@@ -344,6 +352,7 @@ export default {
       ecart = Math.atan2(Math.sin(ecart), Math.cos(ecart));
       angle += ecart * Math.min(1, dt * 12);
       bateau.rotation.y = -angle;
+      sillage.rotation.y=-angle;sillage.position.set(bateau.position.x,0,bateau.position.z);ecume.opacity=attend ? .20 : .50;
       bateau.rotation.z = Math.sin(t * 1.6) * 0.03; // il se balance sur les vagues
       bateau.position.y = Math.sin(t * 2.1) * 0.04;
       renard.groupe.rotation.y = angle; // Renardeau regarde toujours l'enfant

@@ -60,16 +60,18 @@ export default {
   id: 'grand-forum-metiers',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#F1D9A7');
     api.cadrer({ debout: [[0, 4, 10.5], [0, 2.6, 0]], couche: [[0, 3.4, 11], [0, 2.2, 0]] });
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
 
     // ---------- décor du forum : sol, grand mur, bande orange, fanions
-    const sol = new THREE.Mesh(new THREE.PlaneGeometry(8, 7.5), mat('#F1D9A7'));
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), mat('#F1D9A7'));
     sol.rotation.set(-Math.PI / 2, 0, 0);
     sol.position.set(0, 0.01, 1.4);
     sol.receiveShadow = true;
     scene.add(sol);
+    // Dalles de circulation entre les stands, sans modifier les contenus d'urgence.
+    const dalles=new THREE.InstancedMesh(new THREE.BoxGeometry(.25,.02,.22),mat('#d6b98a'),36);const a=new THREE.Matrix4();for(let i=0;i<36;i++)dalles.setMatrixAt(i,a.makeTranslation(-1.88+(i%12)*.34,.023,1.6+Math.floor(i/12)*.31));scene.add(dalles);
     const mur = new THREE.Mesh(new THREE.BoxGeometry(7.5, 4.3, 0.3), mat('#FFF8EC'));
     mur.position.set(0, 2.15, -2.2);
     mur.receiveShadow = true;
@@ -180,12 +182,12 @@ export default {
     const q112 = QNUM.find((q) => q.r === '112');
     manches.push(...[...api.melanger(QNUM.filter((q) => q !== q112)).slice(0, 2), q112].map((q) => ({ type: 'numero', ...q })));
 
-    let manche = -1, juste = 0, ouvert = false, fini = false, introNumeros = false;
+    let manche = -1, juste = 0, ouvert = false, fini = false, introNumeros = false,reprise=false,reprises=0;
     let choix = [], bons = [], bon = -1, temps = 0;
 
     const exposer = () => {
       window[CLE] = {
-        ouvert, fini, manche, bon, bons: [...bons],
+        ouvert, fini, manche, bon, bons: [...bons],reprise,reprises,dalles:dalles.count,
         points: postes.map((p) => {
           const v = p.face.getWorldPosition(new THREE.Vector3()).project(camera);
           return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -210,7 +212,7 @@ export default {
     };
 
     const nouvelle = async () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= TOTAL) return finir();
       const q = manches[manche];
       if (q.type === 'numero' && !introNumeros) {
@@ -256,7 +258,7 @@ export default {
       const p = postes[i];
       const centre = p.face.getWorldPosition(new THREE.Vector3());
       if (bons.includes(i)) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         sauter(p);
         api.etinceler(centre.clone().add(new THREE.Vector3(0, 0.3, 0.4)));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
@@ -286,7 +288,7 @@ export default {
         api.dire(`Pas tout à fait. ${t}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
-        api.apres(7, nouvelle);
+        if(!reprise){reprise=true;api.apres(5.5,()=>{hud.question(nb('Réessaie : '+q.q));api.dire(q.q);ouvert=true;exposer();});}else api.apres(7,nouvelle);
       }
     };
     postes.forEach((p, i) => api.touchable(p.g, () => choisir(i)));

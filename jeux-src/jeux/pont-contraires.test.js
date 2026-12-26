@@ -1,26 +1,2 @@
-// jeux/pont-contraires.test.js
-// Une partie complète : huit planches ; à la 3e, l'enfant touche d'abord un piège (pour voir l'explication).
-const path = require('path');
-module.exports = async (page) => {
-  const lire = () => page.evaluate(() => window['__pont-contraires']);
-  const attendreOuvert = (m) => page.waitForFunction((n) => {
-    const d = window['__pont-contraires'];
-    return d && d.ouvert && d.manche === n;
-  }, m, { timeout: 30000 });
-  for (let m = 0; m < 8; m++) {
-    await attendreOuvert(m);
-    await page.waitForTimeout(200);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'pont-contraires-question.png') });
-    let d = await lire();
-    if (m === 2) {
-      const faux = d.points.findIndex((p, i) => p && i !== d.bon);
-      await page.mouse.click(d.points[faux][0], d.points[faux][1]);
-      await page.waitForTimeout(300);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'pont-contraires-erreur.png') });
-      await attendreOuvert(m);
-      await page.waitForTimeout(200);
-      d = await lire();
-    }
-    await page.mouse.click(d.points[d.bon][0], d.points[d.bon][1]);
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot126-135.aide.cjs'),id='pont-contraires',k='__pont-contraires';
+module.exports=async page=>{for(let m=0;m<8;m++){await H.attendre(page,k,m);let d=await H.etat(page,k);A.equal(d.repere,m);if(m===0||m===7)await H.capturer(page,id,m===0?'question':'pont');if(m===2){const faux=d.points.findIndex((p,i)=>p&&i!==d.bon);await page.mouse.click(d.points[faux][0],d.points[faux][1]);await page.waitForTimeout(150);await H.capturer(page,id,'erreur');await H.attendre(page,k,m);d=await H.etat(page,k);A.equal(d.erreurs,1);A.equal(d.points[faux],null);}await page.mouse.click(d.points[d.bon][0],d.points[d.bon][1]);}await H.verifierFin(page,id,7);A.equal((await H.etat(page,k)).repere,8);};

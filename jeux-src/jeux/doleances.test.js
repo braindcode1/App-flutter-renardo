@@ -23,6 +23,7 @@ module.exports = async (page) => {
     const n = await page.locator('#bas button').count();
     const i = k === 1 ? (d.bon + 1) % n : d.bon;
     await page.locator('#bas button').nth(i).dispatchEvent('pointerdown');
+    if(k===1){await attendre('frise',k);const r=await page.evaluate(()=>window.__doleances);if(r.reprises!==1 || r.accessoires!==6)throw Error('reprise / atelier');await page.locator('#bas button').nth(r.bon).dispatchEvent('pointerdown');}
   }
   await page.waitForFunction(() => window.__doleances.phase === 'fin' || document.querySelector('#question').textContent.startsWith('Les 5'), null, { timeout: 30000 });
 };

@@ -6,7 +6,7 @@
 // Une erreur est toujours expliquée, puis la même situation est reproposée.
 // Décor (allées, fontaine, cabane d'accueil, banc) dessiné en code ; compagnons officiels : un canard et une fleur.
 
-const SITUATIONS = [
+export const SITUATIONS = [
   {
     q: "Au parc, Riko ne voit plus son adulte. Que fait-il d'abord ?",
     bien: "Oui ! D'abord, on s'arrête et on respire. On ne court pas partout.",
@@ -35,17 +35,17 @@ const SITUATIONS = [
     ],
   },
   {
-    q: 'Des personnes travaillent dans le parc. Comment les reconnaître ?',
-    bien: "Oui ! Une gardienne ou un gardien du parc porte un badge. On peut lui demander de l'aide.",
+    q: 'Où trouver une personne qui travaille dans le parc ?',
+    bien: "Oui ! Va au guichet d'accueil, tout près, visible de ton adulte. Demande à la personne en uniforme qui y travaille.",
     choix: [
-      { t: 'Un badge', bon: true },
-      { t: 'Un ballon', pourquoi: "Tout le monde peut avoir un ballon. Les personnes qui travaillent là ont un badge." },
-      { t: 'Une glace', pourquoi: "Une glace ne montre pas qui travaille ici. On cherche plutôt un badge." },
+      { t: 'Accueil du parc', bon: true },
+      { t: 'Un ballon', pourquoi: "Un ballon ne prouve rien. Cherche le guichet d'accueil avec une personne qui y travaille." },
+      { t: 'Une glace', pourquoi: "Une glace ne montre pas qui travaille ici. Cherche l'accueil, près des autres personnes." },
     ],
   },
   {
     q: "Qui d'autre peut l'aider ?",
-    bien: "Oui ! Un parent avec des enfants peut aussi l'aider.",
+    bien: "Oui ! Demande à une famille d'appeler une personne du parc, en restant dans un endroit public.",
     choix: [
       { t: 'Une famille', bon: true },
       { t: 'Le toboggan', pourquoi: "Le toboggan ne peut pas parler ! Un parent avec des enfants, lui, peut aider." },
@@ -53,7 +53,7 @@ const SITUATIONS = [
     ],
   },
   {
-    q: 'La gardienne lui demande qui il est. Que dit-il ?',
+    q: 'La gardienne au guichet lui demande qui il est. Que dit-il ?',
     bien: "Oui ! Il dit son prénom et son nom. Comme ça, on peut retrouver son adulte.",
     choix: [
       { t: 'Prénom, nom', bon: true },
@@ -62,8 +62,8 @@ const SITUATIONS = [
     ],
   },
   {
-    q: "Pour appeler son adulte, que peut-il donner, s'il le connaît ?",
-    bien: "Oui ! Le numéro de téléphone de son adulte. Comme ça, on peut l'appeler.",
+    q: "À la gardienne identifiée, que peut-il donner pour appeler son adulte ?",
+    bien: "Oui ! S'il le connaît, le numéro de téléphone de son adulte, seulement à la gardienne ou à la police.",
     choix: [
       { t: 'Le numéro', bon: true },
       { t: 'Son âge', pourquoi: "Avec l'âge, on ne peut pas appeler. Il faut le numéro de téléphone de son adulte." },
@@ -172,6 +172,10 @@ export default {
     cabane.rotation.set(0, -0.25, 0);
     scene.add(cabane);
 
+    // Signalétique publique : rendez-vous, guichet identifié et allée balisée.
+    const rdv=boite(.11,1.25,.12,'#455E5A');rdv.position.set(-2.0,.625,-1.05);scene.add(rdv);
+    const tx=document.createElement('canvas');tx.width=384;tx.height=128;const cx=tx.getContext('2d');cx.fillStyle='#2D6B6A';cx.fillRect(0,0,384,128);cx.fillStyle='#FFF8EC';cx.font='bold 34px sans-serif';cx.textAlign='center';cx.fillText('RENDEZ-VOUS',192,50);cx.font='25px sans-serif';cx.fillText('FONTaine'.toUpperCase(),192,95);const tt=new THREE.CanvasTexture(tx);tt.colorSpace=THREE.SRGBColorSpace;const signe=new THREE.Mesh(new THREE.PlaneGeometry(1.3,.44),new THREE.MeshBasicMaterial({map:tt}));signe.position.set(-2,1.55,-1.0);scene.add(signe);
+    for(let i=0;i<7;i++){const dalle=boite(.22,.045,.22,'#C6B494');dalle.position.set(-1.3,.04,-1.2+i*.55);scene.add(dalle);}
     // banc
     const banc = new THREE.Group();
     const assise = boite(1.3, 0.08, 0.42, '#8a5a33');
@@ -189,11 +193,12 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // compagnons (le jeu continue sans eux s'ils ne chargent pas)
-    const canard = await api.animal('canard', { taille: 0.55, position: [-1.5, 0, 2.8], tourne: 0.4 });
-    await api.objet('fleur', { taille: 0.6, position: [1.45, 0, 3.2], tourne: -0.3 });
+    const canard = await api.animal('canard', { taille: 0.55, position: [-1.5, 0, 2.8], tourne: 0.4 }).catch(()=>null);
+    const adulte=await api.animal('mouton',{taille:1.05,position:[1.15,0,3.6],tourne:-.3}).catch(()=>null);if(adulte?.groupe)adulte.groupe.visible=false;
+    await api.objet('fleur', { taille: 0.6, position: [1.45, 0, 3.2], tourne: -0.3 }).catch(()=>null);
 
     let manche = -1, essai = 0, bons = 0, ouvert = false, bon = -1, nombre = 3, fini = false, temps = 0;
-    const exposer = () => { window['__perdu-trouve'] = { ouvert, manche, essai, bon, nombre, fini, total: N, score: bons }; };
+    const exposer = () => { window['__perdu-trouve'] = { ouvert, manche, essai, bon, nombre, fini, total: N, score: bons, reunion:!!adulte?.groupe?.visible }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && manche >= 0) { api.dire(SITUATIONS[manche].q); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -215,7 +220,7 @@ export default {
       fini = true;
       ouvert = false;
       api.boutons([]);
-      hud.consigne('');
+      hud.consigne('');if(adulte?.groupe){adulte.groupe.visible=true;adulte.jouer('Coucou');}
       const texte = "Riko a retrouvé son adulte ! On s'arrête, on demande de l'aide, et on ne suit personne.";
       hud.question(texte);
       api.dire(texte);

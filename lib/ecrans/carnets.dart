@@ -14,7 +14,6 @@ import '../data/kits.dart';
 import '../data/livre_cartes.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
-import '../data/scolarite.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';

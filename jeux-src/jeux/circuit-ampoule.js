@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/circuit-ampoule.js
 // Jeu — Allume l'ampoule ! (technologie, leçon 282 « La pile et l'ampoule »).
 // Un circuit est fixé sur un panneau : une pile, deux fils, une ampoule sur sa douille, parfois un interrupteur.
@@ -27,12 +28,13 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#849E77');eclairage(api,{ciel:'#E8F0F6',sol:'#C0BFA0',soleil:'#FFF1D8',amb:1.04,key:1.52});
     api.cadrer({ debout: [[0, 3.7, 10.5], [0, 3.7, 0]], couche: [[0, 3.2, 9.5], [0, 2.8, 0]] });
 
     // ---------- repères du circuit (plan vertical z = Z, devant le panneau)
     const Z = 0.35, YP = 1.4, YB = 3.4, XW = 1.7, SW0 = 2.05, SW1 = 2.75;
     const P_MOINS = [-0.86, YP], P_PLUS = [0.97, YP];
-    const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
+    const mat = (c) => new THREE.MeshStandardMaterial({ color:c,roughness:.7,metalness:['#B8BEC6','#AEB6BF','#8C96A0','#D9822B'].includes(c)?.65:0 });
     const INVISIBLE = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false });
 
     /** Mot écrit (canvas dessiné en code, aucune image externe). */
@@ -54,12 +56,13 @@ export default {
     };
 
     // ---------- panneau en bois, cadre vert sapin, deux pieds
-    const planche = new THREE.Mesh(new THREE.BoxGeometry(4.9, 4.9, 0.15), mat('#EBD9B4'));
+    const planche = new THREE.Mesh(new THREE.BoxGeometry(4.9, 4.9, 0.15), matiere(THREE,'#EBD9B4','bois',[1,3],.85));
+    planche.material.bumpScale=.003;
     planche.position.set(0, 2.95, 0);
     planche.castShadow = planche.receiveShadow = true;
     scene.add(planche);
     for (const [w, h, x, y] of [[5.05, 0.14, 0, 5.4], [5.05, 0.14, 0, 0.5], [0.14, 4.9, -2.47, 2.95], [0.14, 4.9, 2.47, 2.95]]) {
-      const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.2), mat('#1F5B45'));
+      const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.2), matiere(THREE,'#1F5B45','bois',[2,4],.72));
       b.position.set(x, y, 0.02);
       scene.add(b);
     }
@@ -69,6 +72,12 @@ export default {
       pied.castShadow = true;
       scene.add(pied);
     }
+    // Vis de fixation et embouts isolants : une maquette d'atelier, pas un appareil branché au secteur.
+    const visMat=new THREE.MeshStandardMaterial({color:'#BBA46F',metalness:.7,roughness:.45});
+    for(const x of [-2.32,2.32])for(const y of [.64,5.25]){
+      const v=new THREE.Mesh(new THREE.CylinderGeometry(.065,.065,.028,10),visMat);v.rotation.x=Math.PI/2;v.position.set(x,y,.135);scene.add(v);
+    }
+    const titre=etiquette('ATELIER • PETITE PILE',.23,'#255842');titre.position.set(0,5.08,.12);scene.add(titre);
     const mot = (texte, x, y, h) => { const m = etiquette(texte, h); m.position.set(x, y, 0.09); scene.add(m); return m; };
     mot('pile', 0, 0.78, 0.3);
     mot('ampoule', 1.05, 4.25, 0.26);
@@ -119,7 +128,7 @@ export default {
       pas.position.y = y;
       ampoule.add(pas);
     }
-    const verreMat = new THREE.MeshLambertMaterial({ color: '#FFF8EC', transparent: true, opacity: 0.45, emissive: '#FFC93C', emissiveIntensity: 0 });
+    const verreMat = new THREE.MeshStandardMaterial({ color:'#FFF8EC',transparent:true,opacity:.32,roughness:.18,metalness:.04,depthWrite:false,emissive:'#FFC93C',emissiveIntensity:0 });
     const verre = new THREE.Mesh(new THREE.SphereGeometry(0.45, 32, 24), verreMat);
     verre.position.y = 0.7;
     ampoule.add(verre);
@@ -171,7 +180,7 @@ export default {
     scene.add(fils);
     const MAT_FIL = { L: mat('#23324A'), R: mat('#C0392B') };
     const MAT_CUIVRE = mat('#D9822B');
-    const MAT_FICELLE = mat('#CDB07A');
+    const MAT_FICELLE = matiere(THREE,'#CDB07A','tissu',[1,6],.97);
     const GEO_BOULE = new THREE.SphereGeometry(0.06, 12, 10);
     const tactilesFils = [];
     const tactile = (o, f) => { api.touchable(o, f); tactilesFils.push(o); };
@@ -292,6 +301,11 @@ export default {
 
     let manche = -1, juste = 0, erreurs = 0, ouvert = false, texteManche = '';
     let lum = 0, cibleLum = 0, avance = 0, temps = 0;
+    // Le statut du circuit est écrit (pas seulement une couleur) et l'enfant peut réécouter la consigne.
+    const etatFerme=etiquette('CIRCUIT FERMÉ',.26,'#285E42');
+    const etatOuvert=etiquette('CIRCUIT OUVERT',.26,'#913B2A');
+    for(const b of [etatFerme,etatOuvert]){b.position.set(0,4.7,.15);scene.add(b);}
+    api.boutons([{html:'🔊 Réécouter',classe:'texte bleu',action:()=>{if(ouvert&&texteManche)api.dire(texteManche);}}]);
 
     api.touchable(renard.groupe, () => { if (ouvert && texteManche) { api.dire(texteManche); api.jouer('Talk_with_Hands_Open'); } });
     api.touchable(pile, () => toucher('pile'));
@@ -312,7 +326,7 @@ export default {
     const exposer = () => {
       const reste = pannes.filter((q) => !q.ok);
       window['__circuit-ampoule'] = {
-        ouvert, manche, reste: reste.length, juste,
+        ouvert, manche, reste: reste.length, juste, circuitFerme:reste.length===0,
         cibles: reste.map((p) => ecran(pointPanne(p))),
         leurre: ecran(new THREE.Vector3(0, YP, Z + 0.32)),
       };
@@ -430,8 +444,8 @@ export default {
       api.etinceler(new THREE.Vector3(ici.x, ici.y, Z + 0.4));
       const info = PANNES[p.type];
       if (pannes.some((q) => !q.ok)) {
-        hud.bandeau('Bien vu ! Encore un problème…', '#7754BC', 1400);
-        hud.question(info.fait);
+        hud.bandeau('Bien vu ! Il reste 1 panne.', '#7754BC', 1400);
+        hud.question(info.fait+' Mais le circuit est encore ouvert.');
         api.dire(`${info.fait} Il reste encore un problème.`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         exposer();
@@ -469,9 +483,10 @@ export default {
       temps += dt;
       lum += (cibleLum - lum) * Math.min(1, dt * 5);
       verreMat.emissiveIntensity = lum * 1.4;
-      verreMat.opacity = 0.45 + 0.4 * lum;
+      verreMat.opacity = 0.32 + 0.35 * lum;
+      etatFerme.visible=cibleLum===1;etatOuvert.visible=cibleLum===0;
       filMat.color.copy(FIL_OFF).lerp(FIL_ON, lum);
-      haloMat.opacity = lum * 0.28;
+      haloMat.opacity = lum * 0.16;
       lumiere.intensity = lum * 10;
       const voir = lum > 0.4;
       avance = (avance + dt * 1.1) % LONGUEUR;

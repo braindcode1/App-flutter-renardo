@@ -21,7 +21,7 @@ const ETRES = {
   lion: { label: 'le lion', le: 'le lion', Le: 'Le lion', animal: 'lion', taille: 1 },
 };
 // ids : la chaîne dans l'ordre ; liens[k] : pourquoi ids[k] est mangé par ids[k + 1].
-const CHAINES = [
+export const CHAINES = [
   { ids: ['herbe', 'mouton', 'loup'], liens: ["Le mouton broute l'herbe.", 'Le loup chasse le mouton.'] },
   { ids: ['herbe', 'vache', 'lion'], liens: ["La vache broute l'herbe.", 'Le lion peut chasser la vache.'] },
   { ids: ['graines', 'souris', 'loup'], liens: ['La souris grignote des graines.', 'Le loup attrape aussi de petits animaux, comme la souris.'] },
@@ -40,6 +40,9 @@ const SLOTS = [-2.1, 0, 2.1];
 const Z_ATT = 2.2;
 const ATTENTE = [-1.8, 0, 1.8];
 
+export function melangerChaine(ids,melanger){
+  const r=melanger(ids.slice());return r.every((v,i)=>v===ids[i])?[ids[2],ids[0],ids[1]]:r;
+}
 export default {
   id: 'chaine-alimentaire',
   async creer(api) {
@@ -79,6 +82,13 @@ export default {
     dessus.position.set(0, 2.5, Z_SLOT);
     dessus.receiveShadow = true;
     scene.add(estrade, dessus);
+    // Galerie de sciences naturelles : panneau bois et empreintes d'herbes, sous les flèches.
+    const bois=new THREE.MeshLambertMaterial({color:'#936A47'}),plante=new THREE.MeshLambertMaterial({color:'#59905B'});
+    for(let i=0;i<12;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.45,1.05,.045),bois);m.position.set(-2.78+i*.505,.52,Z_SLOT+.825);scene.add(m);}
+    const touffes=new THREE.InstancedMesh(new THREE.ConeGeometry(.05,.4,5),plante,48),d=new THREE.Object3D();
+    for(let i=0;i<48;i++){const x=i<24?-3.25:3.25;d.position.set(x+.38*Math.sin(i*2.39),.17,1.2+.65*Math.cos(i*2.39));d.rotation.z=.23*Math.sin(i*1.7);d.updateMatrix();touffes.setMatrixAt(i,d.matrix);}scene.add(touffes);
+    // Trois rôles, repérés uniquement sur les places à construire.
+    for(let i=0;i<3;i++){const badge=new THREE.Mesh(new THREE.PlaneGeometry(1.7,.32),new THREE.MeshBasicMaterial({map:texture(['1. Producteur','2. Consommateur','3. Consommateur'][i],{police:49})}));badge.position.set(SLOTS[i],2.20,Z_SLOT+.86);scene.add(badge);}
     const panneau = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 5.6 * 150 / 1024),
       new THREE.MeshBasicMaterial({ map: texture('→  veut dire  « est mangé par »', { l: 1024, h: 150, police: 64 }) }));
     panneau.position.set(0, 1.55, Z_SLOT + 0.81);
@@ -282,7 +292,7 @@ export default {
       etape = 0;
       erreurs = 0;
       api.apres(0.45, () => {
-        affiches = api.melanger(chaine.ids).map((id, i) => {
+        affiches = melangerChaine(chaine.ids,api.melanger).map((id, i) => {
           const p = PIONS[id];
           p.place = false;
           const g = p.groupe;
@@ -369,6 +379,7 @@ export default {
     api.dire(`Qui mange qui ? ${IDEE} La flèche veut dire : est mangé par. Touche les êtres vivants dans le bon ordre.`);
     exposer();
     api.apres(7, nouvelle);
+    api.boutons(ATTENTE.map((_,i)=>({html:'Pion '+(i+1),classe:'texte',touche:String(i+1),action:()=>{if(affiches[i])choisir(affiches[i]);}})));
 
     return (dt) => {
       temps += dt;

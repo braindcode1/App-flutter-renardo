@@ -17,9 +17,10 @@ module.exports = async (page) => {
       try { await page.locator('#bas button').nth(i).click({ timeout: 3000 }); } catch (e) { /* secours plus bas */ }
     }
     if (!(await parti())) await page.keyboard.press(i === 0 ? 'ArrowLeft' : 'ArrowRight');
-    if (m === 2) {
+    if (m === 2 || m===5) {
       await page.waitForTimeout(700);
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'regles-classe-erreur.png') });
+      await page.waitForFunction(()=>window.__reglesClasse.ouvert&&window.__reglesClasse.reprise,null,{timeout:60000});const r=await etat();if(r.banquette!==3)throw Error('banc');await page.locator('#bas button').nth(r.bon).click();
     }
   }
 };

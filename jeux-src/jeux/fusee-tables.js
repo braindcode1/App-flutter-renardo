@@ -36,6 +36,9 @@ export default {
     anneau.rotation.set(Math.PI / 2, 0, 0);
     anneau.position.set(RX, PAD + 0.01, RZ);
     scene.add(pas, anneau);
+    // Balises du pas de tir : elles s'allument à chaque résultat juste.
+    const balises=[];
+    for(let i=0;i<MANCHES;i++){const a=i/ MANCHES*Math.PI*2;const m=new THREE.Mesh(new THREE.CylinderGeometry(.065,.085,.12,8),new THREE.MeshBasicMaterial({color:'#7a8795'}));m.position.set(RX+Math.cos(a)*1.02,.08,RZ+Math.sin(a)*1.02);scene.add(m);balises.push(m);}
 
     // ---------- réservoir : tube transparent, carburant orange qui monte, une graduation par manche
     const TX = 1.85, TZ = 0.2, BASE = 0.22, H = 1.8;
@@ -124,12 +127,12 @@ export default {
       return debut + fond;
     };
 
-    let manche = -1, juste = 0, plein = 0, erreurs = 0, ouvert = false, fini = false, choix = [];
+    let manche = -1, juste = 0, plein = 0, erreurs = 0, ouvert = false, fini = false, choix = [],indices=0,indiceDonne=false;
     const exposer = () => {
-      window.__fuseeTables = { ouvert, fini, manche, bon: manche >= 0 && manche < MANCHES ? tirage[manche].r : -1, choix: [...choix] };
+      window.__fuseeTables = { ouvert, fini, manche, bon: manche >= 0 && manche < MANCHES ? tirage[manche].r : -1, choix: [...choix],indices,balises:balises.filter(x=>x.material.color.getHexString()==='f2b33d').length };
     };
     const COULEURS = ['bleu', 'vert', 'violet'];
-    const montrerBoutons = () => api.boutons(choix.map((v, i) => ({ html: String(v), classe: COULEURS[i], action: () => choisir(v), touche: String(i + 1) })));
+    const montrerBoutons=()=>api.boutons([...choix.map((v,i)=>({html:String(v),classe:COULEURS[i],action:()=>choisir(v),touche:String(i+1)})),{html:'<span style="font-size:13px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;const q=tirage[manche];const texte=`${q.n} groupes de ${q.t} : ${somme(q.t,q.n)}.`;hud.question(texte);api.dire(oral(texte));exposer();}}]);
     const jauge = () => hud.jauge(`Réservoir : ${plein} / ${MANCHES}`, plein / MANCHES);
 
     api.touchable(renard.groupe, () => {
@@ -170,7 +173,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) { void decoller(); return; }
-      erreurs = 0;
+      erreurs = 0;indiceDonne=false;
       const q = tirage[manche];
       choix = api.melanger([q.r, ...pieges(q)]);
       hud.consigne(`Multiplication ${manche + 1} / ${MANCHES}`);
@@ -188,7 +191,7 @@ export default {
       const q = tirage[manche];
       if (v === q.r) {
         if (erreurs === 0) hud.score(++juste);
-        plein++;
+        balises[plein].material.color.set('#F2B33D');plein++;
         jauge();
         hud.temps(plein / MANCHES);
         api.boutons([]);

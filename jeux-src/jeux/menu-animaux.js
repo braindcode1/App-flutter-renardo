@@ -10,9 +10,9 @@ const ANIMAUX = [
   { id: 'tortue', nom: 'la tortue', regime: 'herbe', taille: 0.85, fait: "Cette tortue de terre mange des plantes, comme l'herbe et les feuilles. C'est un herbivore." },
   { id: 'loup', nom: 'le loup', regime: 'viande', taille: 1.25, fait: "Le loup chasse d'autres animaux et mange leur viande. C'est un carnivore." },
   { id: 'lion', nom: 'le lion', regime: 'viande', taille: 1.35, fait: "Le lion chasse et mange de la viande. C'est un carnivore." },
-  { id: 'poule', nom: 'la poule', regime: 'graines', taille: 1.0, fait: "La poule picore surtout des graines. Elle est granivore." },
-  { id: 'poussin', nom: 'le poussin', regime: 'graines', taille: 0.75, fait: "Le poussin picore surtout de petites graines. Il est granivore." },
-  { id: 'souris', nom: 'la souris', regime: 'graines', taille: 0.75, fait: "La souris grignote surtout des graines. Elle est granivore." },
+  { id: 'poule', nom: 'la poule', regime: 'graines', taille: 1.0, fait: "La poule apprécie les graines, mais mange aussi des insectes : elle est omnivore." },
+  { id: 'poussin', nom: 'le poussin', regime: 'graines', taille: 0.75, fait: "Le poussin picore de petites graines et d'autres aliments : il est omnivore." },
+  { id: 'souris', nom: 'la souris', regime: 'graines', taille: 0.75, fait: "La souris aime les graines mais peut aussi manger des insectes : elle est omnivore." },
 ];
 const REPAS = [
   { id: 'herbe', html: '🌿 Herbe', classe: 'vert', bord: '#2E8B57', groupe: 'herbivore' },
@@ -20,7 +20,7 @@ const REPAS = [
   { id: 'graines', html: '🌾 Graines', classe: '', bord: '#F2B33D', groupe: 'granivore' },
 ];
 const MANCHES = 8;
-const IDEE = "Chaque animal a son menu : les herbivores mangent des plantes, les carnivores de la viande, les granivores des graines.";
+const IDEE = "Chaque animal a ses préférences : herbivores, carnivores, granivores ou omnivores (qui mangent de plusieurs familles). Choisis le repas proposé qui lui convient.";
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
 export default {
@@ -37,6 +37,13 @@ export default {
     sol.position.set(0, 0.01, 0.6);
     sol.receiveShadow = true;
     scene.add(sol);
+    // Cour de nourrissage : clôtures et allée gravillonnée, zone de repas en bois.
+    const bois=mat('#946340'),claire=mat('#B88954');const box=(x,y,z,w,h,d,m)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);a.position.set(x,y,z);a.castShadow=true;scene.add(a);};
+    for(let i=0;i<9;i++)box(-4+i, .49,-2.9,.12,.98,.14,bois);
+    for(const y of [.35,.76])box(0,y,-2.9,8,.13,.1,claire);
+    for(let i=0;i<8;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.97,.035,.56),claire);b.position.set(-3.43+i*.98,.035,3.15);b.receiveShadow=true;scene.add(b);}
+    const gravel=new THREE.InstancedMesh(new THREE.SphereGeometry(.07,6,4),mat('#C8AF85'),54),d=new THREE.Object3D();
+    for(let i=0;i<54;i++){const a=i*2.4,r=2.9+.45*Math.sin(i*3.35);d.position.set(r*Math.cos(a),.045,.6+r*Math.sin(a));d.scale.set(1,.28,.7);d.updateMatrix();gravel.setMatrixAt(i,d.matrix);}scene.add(gravel);
 
     // estrade de l'animal
     const POD = { x: 0.95, z: -0.9, h: 0.55 };
@@ -138,11 +145,11 @@ export default {
     };
 
     const tirage = api.melanger(ANIMAUX).slice(0, MANCHES);
-    let manche = -1, juste = 0, ouvert = false, bon = -1, actuel = null;
+    let manche = -1, juste = 0, ouvert = false, bon = -1, actuel = null, erreur=false;
 
     const exposer = () => {
       window['__menu-animaux'] = {
-        ouvert, manche, bon, total: MANCHES,
+        ouvert, manche, bon, erreur, total: MANCHES,
         points: plats.map((p) => {
           const v = new THREE.Vector3(p.g.position.x, 0.25, p.g.position.z).project(camera);
           return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
@@ -184,8 +191,8 @@ export default {
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
       if (actuel) corps[actuel.id].ami?.jouer('Danse');
       const s = juste > 1 ? 's' : '';
-      api.dire(`${juste} bon${s} repas sur ${MANCHES}. Herbivore, carnivore, granivore : chaque animal a son menu !`);
-      api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, `${juste} bon${s} repas sur ${MANCHES}. Herbivore, carnivore, granivore : chacun son menu !`);
+      api.dire(`${juste} bon${s} repas sur ${MANCHES}. Plantes, viande, graines : chaque animal a ses préférences !`);
+      api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, `${juste} bon${s} repas sur ${MANCHES}. Plantes, viande, graines : chacun son menu !`);
     };
 
     const question = () => `${cap(actuel.nom)} a faim ! Que lui donnes-tu ?`;
@@ -195,7 +202,7 @@ export default {
       if (manche >= MANCHES) return finir();
       const a = tirage[manche];
       if (actuel !== a) { if (actuel) montrer(actuel, false); actuel = a; montrer(a, true); }
-      bon = REPAS.findIndex((r) => r.id === a.regime);
+      bon = REPAS.findIndex((r) => r.id === a.regime); erreur=false;
       hud.consigne(`Animal ${manche + 1} / ${MANCHES} — donne-lui son repas`);
       hud.question(question());
       api.dire(question());
@@ -207,10 +214,10 @@ export default {
       if (!ouvert || i < 0) return;
       ouvert = false;
       exposer();
-      const a = actuel, c = corps[a.id], r = REPAS[bon];
+      const a = actuel, c = corps[a.id];
       hud.temps((manche + 1) / MANCHES);
       if (i === bon) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         nourrir(i);
         api.apres(0.6, () => c.ami?.reagir(true));
         hud.bandeau('Miam ! Bravo !', '#2E8B57', 1100);
@@ -222,13 +229,12 @@ export default {
         secouer(i);
         sauter(bon);
         c.ami?.reagir(false);
-        hud.bandeau(`${cap(a.nom)} est ${r.groupe}`, '#C0392B', 2200);
+        erreur=true; hud.bandeau('Essaie un autre repas', '#C0392B', 2200);
         const exp = `Ce n'est pas le bon repas pour ${a.nom}. ${a.fait}`;
         hud.question(exp);
         api.dire(`Pas tout à fait. ${exp}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(2.2, () => nourrir(bon));
-        api.apres(6.5, nouvelle);
+        api.apres(3.2, () => {hud.question(question()); ouvert=true; exposer();});
       }
     };
 

@@ -9,7 +9,7 @@
 
 // t : 're' (re = encore), 'famille' (même famille), 'pareil' (veut presque dire la même chose),
 // 'autre' (contraire d'un autre mot, donné dans `de`).
-const PAIRES = [
+export const PAIRES = [
   { mot: 'lourd', contraire: 'léger', pieges: [{ m: 'alourdir', t: 'famille' }, { m: 'lent', t: 'autre', de: 'rapide' }] },
   { mot: 'visible', contraire: 'invisible', pieges: [{ m: 'vision', t: 'famille' }, { m: 'propre', t: 'autre', de: 'sale' }] },
   { mot: 'coller', contraire: 'décoller', pieges: [{ m: 'recoller', t: 're' }, { m: 'colle', t: 'famille' }] },
@@ -26,7 +26,7 @@ const PAIRES = [
   { mot: 'propre', contraire: 'sale', pieges: [{ m: 'propreté', t: 'famille' }, { m: 'froid', t: 'autre', de: 'chaud' }] },
   { mot: 'allumer', contraire: 'éteindre', pieges: [{ m: 'rallumer', t: 're' }, { m: 'petit', t: 'autre', de: 'grand' }] },
 ];
-const OBLIGES = ['lourd', 'visible', 'coller']; // les exemples de la leçon sont toujours joués
+const OBLIGES = ['lourd', 'visible', 'coller', 'heureux', 'possible']; // les exemples de la leçon sont toujours joués
 const MANCHES = 8;
 const PREFIXES = ['mal', 'in', 'im', 'dé'];
 const IDEE = "Deux mots contraires veulent dire l'inverse, comme lourd et léger, ou visible et invisible.";
@@ -41,14 +41,14 @@ const XS = Array.from({ length: MANCHES }, (_, i) => -2.4 + 0.3 + i * 0.6);
 const nb = (t) => t.replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1');
 
 /** Pourquoi le mot touché n'est pas le contraire (calculé à partir du type de piège). */
-const pourquoi = (it, p) => {
+export const pourquoi = (it, p) => {
   if (p.t === 're') return `Re veut dire « encore » : ${p.m}, c'est ${it.mot} encore. Ce n'est pas le contraire.`;
   if (p.t === 'famille') return `« ${p.m} » est de la même famille que « ${it.mot} ». Il parle de la même chose, ce n'est pas l'inverse.`;
   if (p.t === 'pareil') return `« ${p.m} » veut presque dire la même chose que « ${it.mot} ». Cherche l'inverse.`;
   return `« ${p.m} » est le contraire de « ${p.de} ». Cherche le contraire de « ${it.mot} ».`;
 };
 /** Le petit morceau ajouté au début du mot, s'il y en a un (« in » dans invisible). */
-const morceau = (it) => PREFIXES.find((p) => it.contraire === p + it.mot);
+export const morceau = (it) => PREFIXES.find((p) => it.contraire === p + it.mot);
 
 export default {
   id: 'pont-contraires',
@@ -107,6 +107,12 @@ export default {
       vagues.push(v);
     }
 
+    // Berges paysagées, galets, roseaux et repères de construction (8 planches).
+    for(const x of [-2.8,2.8])for(let i=0;i<9;i++){
+      const g=new THREE.Mesh(new THREE.DodecahedronGeometry(.2,0),mat(i%2?'#BAB8AA':'#8F9A91'));g.scale.set(1,.5,1.15);g.position.set(x,.09,-6+i*1.35);scene.add(g);
+      if(i%2===0)for(let j=0;j<3;j++){const f=new THREE.Mesh(new THREE.CylinderGeometry(.025,.04,.5,5),mat('#6D9A54'));f.rotation.z=(j-1)*.27;f.position.set(x+(j-1)*.12,.25,-6+i*1.35);scene.add(f);}
+    }
+    const reperePont=XS.map(x=>{const f=new THREE.Mesh(new THREE.BoxGeometry(.48,.025,.79),new THREE.MeshLambertMaterial({color:'#D0E5F0',transparent:true,opacity:.38}));f.position.set(x,.035,Z_PONT);scene.add(f);return f;});
     // ---------- poteaux du pont
     for (const x of [-2.55, 2.55]) {
       for (const z of [Z_PONT - 0.75, Z_PONT + 0.75]) {
@@ -155,7 +161,7 @@ export default {
     };
     const exposer = () => {
       window['__pont-contraires'] = {
-        ouvert, fini, manche, bon,
+        ouvert, fini, manche, bon, item, erreurs, repere:reperePont.filter(x=>!x.visible).length,
         points: planches.map((p) => (p.vole || p.grise ? null : ecran(p.g.position))),
       };
     };
@@ -210,6 +216,7 @@ export default {
       panneau.ecrire(item.mot);
       panneauG.scale.set(0.85, 0.85, 0.85);
       api.tween(panneauG.scale, { x: 1, y: 1, z: 1 }, 0.5, 'rebond');
+      api.boutons([{html:"🔊 Mot",classe:"bleu texte",touche:" ",action:()=>{if(ouvert)api.dire(question());}}]);
       hud.consigne(`Planche ${manche + 1} / ${MANCHES} : touche le contraire`);
       hud.question(question());
       api.dire(`Le contraire de ${item.mot} ?`);
@@ -236,7 +243,7 @@ export default {
         ami?.reagir(true);
         api.etinceler(p.g.position.clone());
         // la planche vole se poser sur le pont, dans le sens du chemin
-        const xs = XS[manche];
+        const xs = XS[manche];reperePont[manche].visible=false;
         api.tween(p.g.rotation, { x: 0, y: Math.PI / 2 }, 0.8, 'entreeSortie');
         api.tween(p.g.scale, { x: 0.92, y: 0.8, z: 0.78 }, 0.8, 'entreeSortie');
         api.tween(p.g.position, { y: 1.0 }, 0.4, 'sortie').then(() => api.tween(p.g.position, { y: 0.06 }, 0.4, 'entreeSortie'));
@@ -275,7 +282,7 @@ export default {
       ouvert = false;
       planches = [];
       exposer();
-      hud.consigne('');
+      hud.consigne('');api.boutons([]);
       hud.question('Le pont est fini !');
       hud.temps(1);
       await marcher(3.1, 0);

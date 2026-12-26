@@ -14,9 +14,10 @@ module.exports = async (page) => {
     const d = await page.evaluate(etat);
     const i = m === 1 || m === 4 ? (d.bon + 1) % 3 : d.bon;
     await page.mouse.click(d.points[i][0], d.points[i][1]);
-    if (m === 1) {
+    if (m === 1 || m===4) {
       await page.waitForTimeout(350);
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'non-harcelement-erreur.png') });
+      await page.waitForFunction(()=>window['__non-harcelement'].ouvert&&window['__non-harcelement'].reprise,null,{timeout:60000});const r=await page.evaluate(etat);if(r.decor!=='mur-accueil')throw Error('décor');await page.mouse.click(...r.points[r.bon]);
     }
   }
 };

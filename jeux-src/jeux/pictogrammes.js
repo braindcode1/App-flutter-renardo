@@ -1,6 +1,7 @@
 // jeux/pictogrammes.js
 // Jeu — Danger ou pas danger ? (chimie, après la leçon 235). Un pictogramme de danger (losange rouge, dessiné en code)
 // apparaît : l'enfant dit ce qu'il veut dire, puis choisit le bon réflexe. Jamais toucher : on appelle un adulte.
+import { reprisePlanches } from '../reprise-planches.js';
 import { scenePlanches, partiePlanches, ecrire, vitrine } from '../planches.js';
 
 function losange(g, l, h, dessin) {
@@ -77,6 +78,12 @@ export default {
   id: 'pictogrammes',
   async creer(api) {
     const decor = scenePlanches(api);
+    const { THREE:T, scene:S }=decor;
+    const coffre=new T.Group();
+    const bloc=(x,y,z,l,h,p,c)=>{const a=new T.Mesh(new T.BoxGeometry(l,h,p),new T.MeshLambertMaterial({color:c}));a.position.set(x,y,z);coffre.add(a);};
+    bloc(0,.66,0,.9,1.3,.55,'#c7c1aa');for(const x of [-.22,.22]){bloc(x,.67,.29,.41,1.18,.04,'#e1ddc8');bloc(x*.35,.72,.33,.06,.22,.07,'#514f45');}
+    for(let i=0;i<6;i++)bloc(-.375+i*.15,.1,.325,.075,.1,.055,i%2?'#e7b647':'#514f45');
+    coffre.position.set(1.7,2,1.5);coffre.scale.setScalar(.7);S.add(coffre);
     const v = vitrine(api);
     await v.montrer('objet', 'coffre', { taille: 0.7 });
     const pictos = api.melanger(PICTOS);
@@ -100,6 +107,7 @@ export default {
     });
     const r = REFLEXES[2];
     manches.push({ question: r.q, choix: r.choix, bon: 0, explication: r.ex, dessin(g, l, h) { g.fillStyle = '#FFF8EC'; g.fillRect(0, 0, l, h); ecrire(g, 'Danger : je ne touche pas !', l / 2, h / 2, l - 60, 56, '#C0392B'); }, async apres(ok) { v.ami?.reagir(ok); } });
+    reprisePlanches(api, 'pictogrammes', manches, { decor:'atelier-securite', consigne:(m)=>"Réessaie : quel est le bon réflexe ou le sens du symbole ?" });
     partiePlanches(api, {
       id: 'pictogrammes', decor, manches,
       consigne: 'Question',

@@ -66,6 +66,9 @@ export default {
     tige.position.set(C[0], 0.34, 0);
     pied.castShadow = tige.castShadow = true;
     scene.add(pied, tige);
+    // Méridien doré : le globe tourne librement à l'intérieur de son support.
+    const anneau = new THREE.Mesh(new THREE.TorusGeometry(R*1.07,0.023,8,56),metal);
+    anneau.position.set(...C);anneau.rotation.y=0.45;anneau.rotation.z=0.3;scene.add(anneau);
     renard.groupe.position.set(-1.05, 0.04, 0.3);
     renard.groupe.rotation.y = 0.3;
     renard.groupe.scale.setScalar(0.95);
@@ -85,7 +88,7 @@ export default {
       question('Partout, on se dit bonjour, mais pas avec les mêmes mots. Trouve la langue de chaque bonjour !');
       monde.tournerVers(20, 10, 4, 1);
       await m.bouton1('Je pars !');
-      const tour = api.melanger(TOUTES);
+      const tour = api.melanger(TOUTES), carnet=[];
       for (const [i, l] of tour.entries()) {
         const { mot, ou, centre, savoir, epingles = [centre] } = LANGUES[l];
         monde.eteindre();
@@ -106,7 +109,7 @@ export default {
           m.verdict(false, `En ${k}, on dit « ${LANGUES[k].mot} ». Cherche encore, tu vas trouver !`, '');
           entendre(k);
         }
-        m.manche(premier, tour.length);
+        m.manche(premier, tour.length+1);carnet.push(l);
         montrer(l, 1.4).then(() => { for (const [lat, lon] of epingles) monde.epingle(lat, lon, '#E8731A'); api.etinceler(monde.position3D(centre[0], centre[1], R * 1.1)); });
         m.verdict(true, `« ${maj1(mot)} », on le dit ${ou}. ${savoir}`, dit(LANGUES[l]));
         // l'enfant répète le mot, puis repart quand il est prêt
@@ -114,9 +117,14 @@ export default {
         while ((await m.clic(['ok', 'son'])) === 'son') entendre(l);
       }
       monde.eteindre();
+      // Les deux mots proches sont maintenant séparés par un exercice de mémorisation.
+      hud.consigne('Souvenir du voyage');hud.question('Quel bonjour s’écrit avec un accent sur le a ?');
+      m.panneau(`<div class="carte" style="font-size:15px;flex:1;background:#FBF2CE;border:2px solid #D29C3F"><b>Carnet de voyage · ${carnet.length} / ${tour.length}</b><div style="font-size:14px;line-height:1.2">${carnet.map(l=>maj1(l)).join(' · ')}</div></div>${boutons([['hola','Hola — espagnol'],['ola','Olá — portugais']],{hauteur:70,taille:19})}`);
+      m.manche(await m.reponse('ola',()=> 'Le h de hola ne se prononce pas en espagnol ; en portugais olá, le a porte un accent.'),tour.length+1);
+      m.verdict(true,'Olá porte un accent sur le a. Hola commence avec un h silencieux.');await m.bouton1('Fermer mon carnet');
       hud.consigne('');
       monde.tournerVers(20, 10, 3, 1);
-      m.finir(m.etoiles(tour.length), `${m.points()} bonjours sur ${tour.length} trouvés du premier coup.`, 'Saluer quelqu’un dans sa langue, c’est lui faire un petit cadeau.');
+      m.finir(m.etoiles(tour.length+1), `${m.points()} réponses sur ${tour.length+1} trouvées du premier coup.`, 'Saluer quelqu’un dans sa langue, c’est lui faire un petit cadeau.');
     }, (dt) => monde.maj(dt));
   },
 };

@@ -7,6 +7,8 @@
 // Images de l'application : /images/ecriture-*.webp (couleur de secours si elles manquent). Tout le reste est dessiné en code.
 // Aucun personnage dessiné : Renardeau est le seul. Pas de chronomètre.
 
+import { textureSol, enseigne } from '../decor-studio.js';
+
 const CONSIGNE = 'L\'écriture est née vers 3000 av. J.-C. Aide-moi à ranger l\'atelier ! Chaque écriture va avec son pays et son support.';
 
 const PAYS = [
@@ -96,7 +98,7 @@ export default {
       return t;
     };
     const boite = (l, h, p, couleur) => {
-      const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), new THREE.MeshLambertMaterial({ color: couleur }));
+      const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), new THREE.MeshStandardMaterial({ color: couleur,roughness:.8 }));
       m.castShadow = true;
       m.receiveShadow = true;
       return m;
@@ -110,14 +112,24 @@ export default {
       gp.fillStyle = '#9C6C38'; gp.fillRect((i * 97) % 256, i * 32, 3, 30);
     }
     const tp = texture(cp); tp.wrapS = THREE.RepeatWrapping; tp.wrapT = THREE.RepeatWrapping; tp.repeat.set(5, 5);
-    const sol = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshLambertMaterial({ map: tp }));
+    const bois=textureSol(THREE,'#cca778','#8f683f','bois');bois.repeat.set(10,10);
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshStandardMaterial({ map: bois,roughness:.9 }));
     sol.rotation.x = -Math.PI / 2;
     sol.receiveShadow = true;
     scene.add(sol);
-    const mur = new THREE.Mesh(new THREE.PlaneGeometry(30, 12), new THREE.MeshLambertMaterial({ color: '#EAD7B2' }));
+    const platre=textureSol(THREE,'#ead7b2','#b9ac92');platre.repeat.set(6,3);
+    const mur = new THREE.Mesh(new THREE.PlaneGeometry(30, 12), new THREE.MeshStandardMaterial({ map:platre,roughness:.98 }));
     mur.position.set(0, 6, -2.6);
     mur.receiveShadow = true;
     scene.add(mur);
+    // Mobilier d'atelier, en arrière des maquettes et hors zones tactiles.
+    const corniche=boite(8,.12,.2,'#9b7954');corniche.position.set(0,2.45,-2.43);scene.add(corniche);
+    for(const x of [-3.6,3.6]){const e=boite(1.05,1.55,.22,'#97744e');e.position.set(x,.85,-2.32);scene.add(e);
+      for(let j=0;j<3;j++){const s=boite(1.02,.08,.28,'#bb9366');s.position.set(x,.35+j*.48,-2.15);scene.add(s);
+        for(let k=0;k<4;k++){const b=boite(.13,.21+(k%2)*.08,.17,['#be8457','#dfc492','#758c82','#a2664e'][k]);b.position.set(x-.35+k*.23,.49+j*.48,-1.99);scene.add(b);}
+      }
+    }
+    enseigne(THREE,scene,'ATELIER DES SCRIBES',0,2.88,-2.39,3.1,.48,'#725237');
 
     // ---------- les trois tables et leurs maquettes
     const X_TABLES = [-1.98, 0, 1.98], Z_TABLE = -0.9, H_TABLE = 0.9;
@@ -149,11 +161,16 @@ export default {
         mat.position.set(s * 0.8, H_TABLE + 0.36, -0.68);
         g.add(mat);
       }
+      // Compteur d'inventaire : toutes les tables restent lisibles, sans donner la prochaine réponse.
+      const [cc,gc2]=toile(220,70);const tc=texture(cc);
+      const inventaire=new THREE.Mesh(new THREE.PlaneGeometry(.72,.23),new THREE.MeshBasicMaterial({map:tc}));inventaire.position.set(0,H_TABLE-.19,.76);g.add(inventaire);
+      const total=OBJETS.filter(o=>o.pays===k).length;
+      const compter=(n)=>{gc2.fillStyle='#fff5dc';gc2.fillRect(0,0,220,70);gc2.fillStyle=p.couleur;ecrire(gc2,[n+' / '+total+' objets'],110,35,208,37);tc.needsUpdate=true;};compter(0);
       scene.add(g);
-      return { g, socle, panneau, poses: 0 };
+      return { g, socle, panneau, poses: 0, compter };
     });
     const yMaquette = H_TABLE + 0.1;
-    const eau = new THREE.MeshLambertMaterial({ color: '#3F9BD8' });
+    const eau = new THREE.MeshStandardMaterial({ color: '#3F9BD8',roughness:.32,metalness:.1 });
     const riviere = (points, rayon = 0.035) => {
       const courbe = new THREE.CatmullRomCurve3(points.map(([x, z]) => new THREE.Vector3(x, yMaquette + 0.005, z)));
       const m = new THREE.Mesh(new THREE.TubeGeometry(courbe, 40, rayon, 6, false), eau);
@@ -185,6 +202,7 @@ export default {
     // ---------- le tapis roulant, au premier plan
     const Z_TAPIS = 2.35, H_TAPIS = 0.42;
     const tapis = boite(7.2, 0.1, 0.95, '#4A3A2A');
+    tapis.material.map=textureSol(THREE,'#a49482','#4a443e');tapis.material.map.repeat.set(8,1);tapis.material.roughness=.92;
     tapis.position.set(0, H_TAPIS, Z_TAPIS);
     scene.add(tapis);
     for (const s of [-1, 1]) {
@@ -333,7 +351,8 @@ export default {
       let bon = -1;
       if (phase === 'objets' && courant) bon = OBJETS[courant.i].pays;
       if (phase === 'ordre') bon = restants.indexOf(Math.min(...restants));
-      window.__scribe = { phase, ouvert, coup, manche: n, bon, n: boutonsEls.length, tables: PAYS.map((_, k) => ecran(centreTable(k))) };
+      window.__scribe = { phase, ouvert, coup, manche: n, bon, n: boutonsEls.length, tables: PAYS.map((_, k) => ecran(centreTable(k))), inventaire:tables.map(t=>t.poses) };
+      if(phase==='objets')boutonsEls.forEach((b,k)=>{b.disabled=!ouvert||essayes.has(k);});
     };
 
     hud.vies(null);
@@ -344,7 +363,7 @@ export default {
     const boutonsPays = () => {
       essayes = new Set();
       boutonsEls = api.boutons(PAYS.map((p, k) => ({
-        html: `<span style="font-size:19px;line-height:1.1;display:block">${p.nom}</span>`,
+        html: `<span style="font-size:clamp(12px,3.8vw,19px);line-height:1.1;display:block;overflow-wrap:anywhere">${p.nom}</span>`,
         classe: p.classe,
         action: () => choisirTable(k),
       })));
@@ -429,6 +448,7 @@ export default {
     const poser = async (c, k) => {
       const t = tables[k];
       const place = t.poses++;
+      t.compter(t.poses);
       c.cadre.material.color.set('#F2B33D');
       c.cadre.material.emissive.set('#7a5200');
       api.etinceler(c.support.position.clone().add(new THREE.Vector3(0, 1, 0.3)));

@@ -3,6 +3,8 @@
 // puis une locomotive à vapeur dessinée en code roule sur la voie. À chaque gare, une question sur le XIXe siècle.
 // Plateaux dessinés à la main : D = gare de départ, A = gare d'arrivée, U = usine, C = tas de charbon, . = libre.
 // Seule image : /images/decor-industriel.webp (fond de décor) ; une couleur de secours la remplace si besoin.
+import { textureSol } from '../decor-studio.js';
+
 const ETAPES = [
   { plan: ['.....', '....A', '.....', '.UU..', 'D.U..'], cap: 0 },
   { plan: ['..A..', '.....', '.CUC.', '.....', '..D..'], cap: 0 },
@@ -38,9 +40,10 @@ export default {
     scene.fog = null;
     api.cadrer({ debout: [[0, 8.2, 6.2], [0, 0, -1.35]], couche: [[0, 7, 7.5], [0, 0.4, -0.6]] });
 
-    const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
+    const mat = (c) => new THREE.MeshStandardMaterial({ color: c, roughness: .8 });
+    const gazon = textureSol(THREE,'#86b24e','#456b39');gazon.repeat.set(16,16);
     // sol pavé et fond de décor industriel (image autorisée), plaqué sur un grand panneau
-    const sol = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), mat('#86b24e'));
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({map:gazon,roughness:.98}));
     sol.rotation.x = -Math.PI / 2;
     sol.receiveShadow = true;
     scene.add(sol);
@@ -65,7 +68,14 @@ export default {
 
     // ---------- dessin des voies : un morceau = une suite de points ; deux rails et des traverses
     const pos = (c, r) => new THREE.Vector3((c - (NB - 1) / 2) * CASE, 0, (r - (NB - 1) / 2) * CASE);
-    const matRail = mat('#5b6470'), matTraverse = mat('#8a5a33');
+    const matRail = new THREE.MeshStandardMaterial({color:'#677382', roughness:.37, metalness:.3}), matTraverse = mat('#8a5a33');
+    const briques = document.createElement('canvas');briques.width=briques.height=128;
+    const bc=briques.getContext('2d');bc.fillStyle='#b49a7e';bc.fillRect(0,0,128,128);
+    for(let r=0;r<8;r++)for(let c=-1;c<5;c++){bc.fillStyle=['#a45b40','#b5694b','#98513c'][(r*7+c+30)%3];bc.fillRect(c*32+(r%2)*16+1,r*16+1,30,14);}
+    const brickMap=new THREE.CanvasTexture(briques);brickMap.colorSpace=THREE.SRGBColorSpace;
+    const matBriques=new THREE.MeshStandardMaterial({map:brickMap,roughness:.98});
+    const matArdoise=new THREE.MeshStandardMaterial({color:'#56575a',roughness:.92});
+    const matGravier=new THREE.MeshStandardMaterial({map:textureSol(THREE,'#c7bca9','#776c5d'),roughness:1});
     /** Points du morceau posé sur la case (c, r), entré au cap h, sorti au cap h2. */
     const trace = (c, r, h, h2) => {
       const centre = pos(c, r);
@@ -105,6 +115,8 @@ export default {
           g.add(barre(a.clone().addScaledVector(n, s * ECART), b.clone().addScaledVector(n, s * ECART), 0.045, 0.05, 0.16, matRail));
         }
       }
+      // Balast continu sous chaque morceau ; ne masque pas les cases.
+      for(let i=0;i<pts.length-1;i++){const lit=barre(pts[i],pts[i+1],.44,.02,.112,matGravier);lit.castShadow=false;lit.receiveShadow=true;g.add(lit);}
       // traverses régulières le long du morceau
       const longueur = pts.reduce((s, p, i) => (i ? s + p.distanceTo(pts[i - 1]) : 0), 0);
       for (let k = 0; k < 3; k++) {
@@ -135,16 +147,20 @@ export default {
     // ---------- décor du plateau : usines, tas de charbon, gares
     const usine = () => {
       const g = new THREE.Group();
-      const murs = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.5, 0.7), mat('#a4553a'));
+      const murs = new THREE.Mesh(new THREE.BoxGeometry(0.78, 0.5, 0.7), matBriques);
       murs.position.y = 0.37;
-      const toit = new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.06, 0.76), mat('#6e3426'));
+      const toit = new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.06, 0.76), matArdoise);
       toit.position.y = 0.66;
-      const chem = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.75, 10), mat('#7d3f2c'));
+      const chem = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.75, 12), matBriques);
       chem.position.set(0.24, 0.95, -0.15);
       const fen = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.12, 0.02), mat('#F2B33D'));
       fen.position.set(0, 0.42, 0.36);
       for (const m of [murs, toit, chem]) m.castShadow = true;
       g.add(murs, toit, chem, fen);
+      const encad=mat('#403b36');
+      for(const x of [-.22,0,.22]){const p=new THREE.Mesh(new THREE.BoxGeometry(.012,.13,.025),encad);p.position.set(x,.42,.377);g.add(p);}
+      const porte=new THREE.Mesh(new THREE.BoxGeometry(.16,.22,.025),mat('#51443a'));porte.position.set(-.24,.23,.365);g.add(porte);
+      const chapeau=new THREE.Mesh(new THREE.CylinderGeometry(.098,.098,.045,12),matArdoise);chapeau.position.set(.24,1.34,-.15);g.add(chapeau);
       g.userData.cheminee = new THREE.Vector3(0.24, 1.35, -0.15);
       return g;
     };
@@ -152,7 +168,7 @@ export default {
       const g = new THREE.Group();
       const m = mat('#2b2f36');
       for (let i = 0; i < 9; i++) {
-        const b = new THREE.Mesh(new THREE.SphereGeometry(0.11 + (i % 3) * 0.03, 7, 6), m);
+        const b = new THREE.Mesh(new THREE.IcosahedronGeometry(0.11 + (i % 3) * 0.03, 0), m);
         b.position.set(Math.cos(i * 2.1) * 0.22 * (i % 4) / 3, 0.18 + (i > 5 ? 0.12 : 0), Math.sin(i * 2.1) * 0.22 * (i % 4) / 3);
         b.castShadow = true;
         g.add(b);
@@ -223,6 +239,8 @@ export default {
           r.rotation.z = Math.PI / 2;
           r.position.set(x, 0.2, z);
           corps.add(r);
+          for(let k=0;k<4;k++){const rayon=new THREE.Mesh(new THREE.BoxGeometry(.014,.008,.105),mat('#665539'));rayon.position.y=.024;rayon.rotation.y=k*Math.PI/4;r.add(rayon);}
+          const moyeu=new THREE.Mesh(new THREE.CylinderGeometry(.022,.022,.012,10),mat('#5f5242'));moyeu.position.y=.027;r.add(moyeu);
           loco.userData.roues.push(r);
         }
       }
@@ -244,6 +262,9 @@ export default {
     // ---------- état de la partie
     let etape = -1, plateau = null, plan = null, cap = 0, curseur = null, morceaux = [], occupe = true;
     let bonnes = 0, refus = 0, usines = [], tempsFumee = 0, roule = false;
+    // Repère de construction : indique seulement la prochaine case, jamais la réponse.
+    const repere = new THREE.Mesh(new THREE.RingGeometry(.33,.39,4,1,Math.PI/4),new THREE.MeshBasicMaterial({color:'#2864B7',transparent:true,opacity:.85,depthWrite:false,side:THREE.DoubleSide}));
+    repere.rotation.x=-Math.PI/2;repere.position.y=.125;scene.add(repere);
     const caseLibre = (c, r) => c >= 0 && r >= 0 && c < NB && r < NB && (plan[r][c] === '.' || plan[r][c] === 'A');
     const occupee = (c, r) => morceaux.some((m) => m.c === c && m.r === r) || plan[r][c] === 'D';
 
@@ -300,7 +321,15 @@ export default {
       { html: '↱', action: () => poser(1), touche: 'ArrowRight' },
       { html: '⌫', classe: 'encre', action: effacer, touche: 'Backspace' },
     ]);
-    const aide = () => hud.question(nb(`Pose les rails jusqu'à la gare bleue ! (${morceaux.length} morceau${morceaux.length > 1 ? 'x' : ''})`));
+    const aide = () => {
+      const dernier=morceaux.at(-1)||{...curseur,h2:cap};
+      const c=dernier.c+DIR[dernier.h2][0],r=dernier.r+DIR[dernier.h2][1];
+      const dans=c>=0&&r>=0&&c<NB&&r<NB;
+      const libre=dans&&caseLibre(c,r)&&!occupee(c,r);
+      repere.visible=dans;
+      if(dans){repere.position.copy(pos(c,r)).setY(.128);repere.material.color.set(libre?'#2864B7':'#C0392B');}
+      hud.question(nb(libre?`Pose les rails jusqu'à la gare bleue ! (${morceaux.length} morceau${morceaux.length>1?'x':''})`:'La prochaine case est bloquée : efface le dernier morceau.'));
+    };
 
     const ouvrir = () => {
       etape++;
@@ -359,6 +388,7 @@ export default {
     // la locomotive roule de la gare de départ jusqu'à la gare d'arrivée, puis question
     const rouler = async () => {
       occupe = true;
+      repere.visible=false;
       hud.question(null);
       hud.bandeau('La voie est prête !', '#2E8B57', 1200);
       api.jouer('Clapping_Run');

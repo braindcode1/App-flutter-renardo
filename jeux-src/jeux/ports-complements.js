@@ -4,6 +4,7 @@
 // (objet officiel « lampion ») s'allume. Erreur : le voilier hésite et Renardeau pose la question à voix haute.
 // Voiliers 9 à 12 : plusieurs compléments, à envoyer l'un après l'autre. Phrases tirées de la leçon 124 ou écrites
 // pour le jeu. Le phare, l'eau, les quais et le voilier sont dessinés en code ; les mots aussi.
+import { decorPorts } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, rebondir, majuscule } from './francais.js';
 
 const IDEE = 'Le complément de temps répond à quand, le complément de lieu à où, le complément de cause à pourquoi.';
@@ -45,15 +46,15 @@ const PAR_TYPE = { temps: 3, lieu: 3, cause: 2 }; // les 8 premiers voiliers
 const OR = CHARTE.or, ATTENTE = '#C9DBF5', FAIT = '#BFE5C9';
 
 /** « [Hier,] Léa… » → segments du texte et liste des compléments (sans la virgule). */
-const decouper = (texte) => {
+export const decouper = (texte) => {
   const segments = [], complements = [];
   texte.split(/(\[[^\]]+\])/).filter(Boolean).forEach((m) => {
     if (m.startsWith('[')) {
       complements.push({ seg: segments.length, t: m.slice(1, -1).replace(/,$/, '') });
       segments.push({ t: m.slice(1, -1) });
-    } else segments.push({ t: m.trim() });
+    } else if(m.trim()) segments.push({ t: m.trim() });
   });
-  return { segments: segments.filter((s) => s.t), complements };
+  return { segments, complements };
 };
 
 export default {
@@ -65,7 +66,7 @@ export default {
     api.cadrer({ debout: [[0, 5.0, 10.4], [0, 1.9, -1.2]], couche: [[0, 5.0, 12], [0, 1.9, -1.2]] });
 
     // ---------- la baie, l'îlot du phare (Renardeau en est le gardien)
-    o.sol(90, 90, '#3FA7D6');
+    const eau=o.sol(90, 90, '#3FA7D6');
     const ilot = o.cylindre(1.0, 1.2, 0.4, '#9AA3B2', 20);
     ilot.position.set(-2.0, 0.2, -1.4);
     scene.add(ilot);
@@ -108,6 +109,7 @@ export default {
       return { g, halo, type };
     });
 
+    const eauTexture=decorPorts(api,eau,ports);
     // ---------- le voilier : coque, mât et grande voile où la phrase est écrite
     const bateau = new THREE.Group();
     const profil = new THREE.Shape([[-0.9, 0.34], [0.9, 0.34], [0.6, 0], [-0.6, 0]].map(([x, y]) => new THREE.Vector2(x, y)));
@@ -153,7 +155,10 @@ export default {
         let erreurs = 0;
         for (const [k, c] of complements.entries()) {
           ecrire(k);
+          hud.consigne(`Voilier ${n+1}/${voiliers.length} · complément ${k+1}/${complements.length} en or`);
+          hud.question(null);
           const type = types[k];
+          window.__portsStudio={complement:c.t,segment:segments[c.seg].t,actuel:k,total:complements.length,type};
           const dernier = k === complements.length - 1;
           erreurs += await p.demander({
             choix: TYPES.map((t) => ({ texte: PORTS[t].bouton, classe: PORTS[t].classe })), bon: TYPES.indexOf(type),
@@ -164,12 +169,13 @@ export default {
               api.etinceler(port.g.position.clone().setY(3.4));
               ecrire(k + 1);
               await p.dire(`Oui ! « ${majuscule(c.t)} » répond à la question ${PORTS[type].question} ?`);
-              if (dernier) {
+              {
                 await Promise.all([
                   api.tween(bateau.position, { x: port.g.position.x, z: Z_PORTS + 1.0 }, 1.0, 'entreeSortie'),
                   api.tween(bateau.scale, { x: 0.45, y: 0.45, z: 0.45 }, 1.0, 'entreeSortie'),
                 ]);
-                bateau.visible = false;
+                if(dernier) bateau.visible = false;
+                else await Promise.all([api.tween(bateau.position,{x:0,z:Z_BATEAU},.65,'entreeSortie'),api.tween(bateau.scale,{x:1,y:1,z:1},.65)]);
               }
             },
             quandFaux: async () => {
@@ -190,6 +196,7 @@ export default {
     let t = 0;
     return (dt) => {
       t += dt;
+      eauTexture.offset.x=(t*.025)%1;
       bateau.rotation.z = Math.sin(t * 1.4) * 0.03;
       ports.forEach((port, k) => { port.halo.scale.setScalar(1 + Math.sin(t * 4 + k) * 0.08); });
     };

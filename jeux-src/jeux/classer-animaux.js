@@ -60,7 +60,13 @@ export default {
       sol.rotation.x = -Math.PI / 2;
       sol.position.set(x, 0.015, CZ);
       sol.receiveShadow = true;
-      scene.add(sol);
+      // Surface dédiée à chaque groupe, dessinée à partir de sa couverture.
+      const c=document.createElement('canvas');c.width=256;c.height=192;const g=c.getContext('2d');g.fillStyle=cat.clair;g.fillRect(0,0,256,192);g.globalAlpha=.22;g.strokeStyle=cat.couleur;g.lineWidth=2;
+      for(let y=16;y<192;y+=28)for(let x=14;x<256;x+=28){
+        g.beginPath();if(i===0){g.ellipse(x,y,5,12,.5,0,Math.PI*2);g.stroke();g.beginPath();g.moveTo(x-7,y+11);g.lineTo(x+7,y-11);}
+        else if(i===1){g.moveTo(x-7,y+7);g.quadraticCurveTo(x,y-15,x+7,y+7);}
+        else {g.arc(x,y,13,Math.PI,0);g.lineTo(x,y+14);g.closePath();}g.stroke();}
+      const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;sol.material.map=t;sol.material.color.set('#FFFFFF');scene.add(sol);
       const mat = new THREE.MeshLambertMaterial({ color: cat.couleur });
       const barre = (l, h, px, pz, tourne) => {
         const b = new THREE.Mesh(new THREE.BoxGeometry(l, h, 0.08), mat);
@@ -129,7 +135,7 @@ export default {
       a.support = support;
     }
 
-    let manche = -1, juste = 0, ouvert = false, temps = 0;
+    let manche = -1, juste = 0, ouvert = false, temps = 0, erreur=false;
     const compte = { plumes: 0, poils: 0, ecailles: 0 };
 
     const els = api.boutons(CATS.map((cat, i) => ({
@@ -139,7 +145,7 @@ export default {
     const exposer = () => {
       const a = tirage[manche];
       window['__classer-animaux'] = {
-        ouvert, manche, manches: MANCHES,
+        ouvert, manche, manches: MANCHES, erreur, compte:{...compte},
         bon: a ? CATS.findIndex((c) => c.id === a.cat) : -1,
         boutons: els.map((el) => { const r = el.getBoundingClientRect(); return [Math.round(r.x + r.width / 2), Math.round(r.y + r.height / 2)]; }),
       };
@@ -170,7 +176,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       const a = tirage[manche];
       a.support.position.set(PRES.x, 0.04, PRES.z);
@@ -194,7 +200,7 @@ export default {
       const ki = CATS.findIndex((c) => c.id === a.cat);
       hud.temps((manche + 1) / MANCHES);
       if (k === ki) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         api.etinceler(new THREE.Vector3(PRES.x, 1.1, PRES.z + 0.3));
         a.ami?.reagir(true);
@@ -209,8 +215,7 @@ export default {
         hud.question(a.fait);
         api.dire(`Pas tout à fait : ${a.le} n'a pas ${CATS[k].pas}. ${a.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(2.8, () => ranger(a));
-        api.apres(7.5, nouvelle);
+        erreur=true;api.apres(3.5,()=>{hud.question(questionDe(a));ouvert=true;exposer();});
       }
     };
 

@@ -9,6 +9,7 @@
 // suit la tête, `c` où part le coude. Sans description, le bras garde la pose de repos.
 import * as THREE from 'three';
 import { gestesAvatar } from './gestes-avatar.js';
+import { gestesStudio } from './gestes-studio.js';
 
 const V = (a) => new THREE.Vector3(...a);
 const { sin, cos, PI, max, min, abs } = Math;
@@ -193,6 +194,7 @@ export const GESTES = {
 };
 
 Object.assign(GESTES, gestesAvatar({ doux, monte, palier, onde, vers, HANCHE, OUVERTE, VENTRE, POING_HAUT, DOIGTS, JOIE, RIRE }));
+Object.assign(GESTES, gestesStudio({doux,monte,palier,onde,vers,HANCHE,OUVERTE,VENTRE,DOIGTS,JOIE}));
 
 /** Il montre un écran posé à côté de lui : le bras de ce côté tendu, paume ouverte, l'autre main sur la hanche. */
 function presenter(cote, autre, b, vite) {
@@ -263,6 +265,7 @@ function preparer(racine, repos) {
   const pistes = [...new Set(repos.tracks.map((t) => t.name.split('.')[0].replace('mixamorig', '')))].filter((n) => os[n]);
   const doigts = Object.keys(os).filter((n) => /Hand(Thumb|Index|Middle|Ring|Pinky)/.test(n));
   const fige = Object.fromEntries(Object.entries(os).map(([n, o]) => [n, o.quaternion.clone()]));
+  const bassinRepos=bassin.position.clone();
   const noms = [...new Set([...pistes, ...doigts])];
 
   const q = new THREE.Quaternion(), q2 = new THREE.Quaternion(), m = new THREE.Matrix4();
@@ -316,6 +319,7 @@ function preparer(racine, repos) {
     chaine[0].o.updateWorldMatrix(false, true);
   }
 
+  const ancienneVrille={G:0,D:0},proposeVrille={G:0,D:0};
   function poser(cote, h, reperes) {
     const { nom, s, paume, cadre, q0, chaine } = mains[cote];
     for (const { o, r } of chaine) o.quaternion.copy(r);
@@ -324,7 +328,9 @@ function preparer(racine, repos) {
     const pt = V([h.p[0] * s, h.p[1], h.p[2]]), f = V([h.f[0] * s, h.f[1], h.f[2]]).normalize(), n = V([h.n[0] * s, h.n[1], h.n[2]]);
     const cible = pt.applyMatrix4(place);
     f.applyQuaternion(sens); n.applyQuaternion(sens);
-    n.addScaledVector(f, -n.dot(f)).normalize();
+    n.addScaledVector(f, -n.dot(f));
+    if(n.lengthSq()<1e-5){const secours=Math.abs(f.y)<.8?new THREE.Vector3(0,1,0):new THREE.Vector3(0,0,1);n.copy(secours.addScaledVector(f,-secours.dot(f)));}
+    n.normalize();
     const c = V(h.c || COUDE); c.x *= s;
     const epaule = os[`${nom}Shoulder`], haut = os[`${nom}Arm`], avant = os[`${nom}ForeArm`], main = os[`${nom}Hand`];
     const poignet = cible.clone().addScaledVector(f, -7).addScaledVector(n, -2.2);
@@ -337,7 +343,14 @@ function preparer(racine, repos) {
     const naturel = monde(avant).multiply(q0[1].clone().invert()).multiply(D0[`${nom}Hand`].q);
     const ecart = voulu.clone().multiply(naturel.invert()), axe = new THREE.Vector3(0, 1, 0).applyQuaternion(monde(avant));
     const vrille = 2 * Math.atan2(axe.dot(new THREE.Vector3(ecart.x, ecart.y, ecart.z)), ecart.w);
-    orienter(avant, q.setFromAxisAngle(axe, Math.atan2(sin(vrille), cos(vrille)) * 0.5).clone().multiply(monde(avant)));
+    let continu=Math.atan2(sin(vrille),cos(vrille));
+    while(continu-ancienneVrille[cote]>PI)continu-=2*PI;
+    while(continu-ancienneVrille[cote]<-PI)continu+=2*PI;
+    continu=Math.max(-PI*.79,Math.min(PI*.79,continu));
+    // La pronation ne peut pas se retourner d'un demi-tour en une image.
+    continu=ancienneVrille[cote]+Math.max(-.37,Math.min(.37,continu-ancienneVrille[cote]));
+    proposeVrille[cote]=continu;
+    orienter(avant, q.setFromAxisAngle(axe, continu * .5).clone().multiply(monde(avant)));
     orienter(main, voulu);
     liste(h.d ?? 0.15).forEach((d, i) => {
       for (const k of [1, 2]) {
@@ -357,6 +370,7 @@ function preparer(racine, repos) {
     const g = GESTES[nom], pas = 1 / 24, n = Math.round(g.duree / pas) + 1;
     const temps = new Float32Array(n), val = Object.fromEntries(noms.map((o) => [o, new Float32Array(n * 4)])), lieux = new Float32Array(n * 3);
     const positions = Object.fromEntries(pistes.filter((o) => o !== 'Hips').map((o) => [o, null]));
+    ancienneVrille.G=ancienneVrille.D=proposeVrille.G=proposeVrille.D=0;
     for (let i = 0; i < n; i++) {
       const t = min(g.duree, i * pas), c = g.corps(t, g.duree);
       temps[i] = t;
@@ -369,6 +383,8 @@ function preparer(racine, repos) {
       base.updateWorldMatrix(true, true);
       // le dos porte l'inclinaison en trois fois, la tête garde la sienne
       if (c.dos) { tourner(bassin, c.dos, 0.22); for (const o of ['Spine', 'Spine1', 'Spine2']) tourner(os[o], c.dos, 0.26); }
+      // Respiration discrète et périodique du thorax, même pour les gestes muets.
+      tourner(os.Spine1,[.65*sin(2*PI*t/g.duree),0,.22*sin(4*PI*t/g.duree)]);
       if (c.tete) { tourner(os.Neck, c.tete, 0.35); tourner(os.Head, c.tete, 0.65); }
       for (const { p, ou, sens } of pieds) {
         ou.y += saut;
@@ -386,6 +402,7 @@ function preparer(racine, repos) {
       const reperes = { tete: repere('Head'), torse: repere('Spine2') };
       if (c.G || c.mains) bras('G', c.G || c.mains, reperes);
       if (c.D || c.mains) bras('D', c.D || c.mains, reperes);
+      ancienneVrille.G=proposeVrille.G;ancienneVrille.D=proposeVrille.D;
       if (c.tour) {
         q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), c.tour * RAD);
         bassin.quaternion.premultiply(q);
@@ -401,6 +418,39 @@ function preparer(racine, repos) {
     }
     // la vie des mains et de la tête : elles suivent le corps avec un peu de retard, les petits doigts en dernier
     for (const o of noms) { const r = retard(o); if (r) val[o] = suivre(val[o], n, r / pas, g.boucle); }
+    // Anticipation et retour progressif à la pose neutre : aucun changement de durée.
+    // Les poses assises volontairement tenues et les boucles restent intactes.
+    if(!g.boucle){
+      const debutD=Math.min(.18,g.duree*.10),finD=Math.min(.24,g.duree*.13);
+      for(let i=0;i<n;i++){
+        const t=temps[i],k=(g.maintenirDebut?1:doux(t/debutD))*(g.maintenirFin?1:doux((g.duree-t)/finD));
+        if(k>=.9999)continue;
+        for(const o of noms){q.fromArray(val[o],i*4);q2.copy(fige[o]).slerp(q,k);if(i&&q2.dot(q.fromArray(val[o],(i-1)*4))<0)q2.set(-q2.x,-q2.y,-q2.z,-q2.w);q2.toArray(val[o],i*4);}
+        lieux[i*3]=bassinRepos.x+(lieux[i*3]-bassinRepos.x)*k;lieux[i*3+1]=bassinRepos.y+(lieux[i*3+1]-bassinRepos.y)*k;lieux[i*3+2]=bassinRepos.z+(lieux[i*3+2]-bassinRepos.z)*k;
+      }
+    }
+    // Limite la vitesse angulaire des retournements près des singularités IK.
+    // Les trajectoires normales sont inchangées ; les pics se répartissent sur
+    // plusieurs images, sans modifier la durée du geste ou les positions des pieds.
+    for(const o of noms){
+      if(!/Hand|ForeArm|Arm|Shoulder|Head|UpLeg|Leg|Foot|Neck/.test(o))continue;
+      const v=val[o], cap=(/Hand|ForeArm/.test(o)?23:20)*RAD;
+      const limiter=(de,a)=>{q.fromArray(v,de*4);q2.fromArray(v,a*4);const angle=q.angleTo(q2);if(angle>cap){q.slerp(q2,cap/angle).toArray(v,a*4);}};
+      if(g.boucle){
+        const len=n-1;
+        for(let rep=0;rep<6;rep++){
+          for(let i=0;i<len;i++)limiter((i+len-1)%len,i);
+          for(let i=len-1;i>=0;i--)limiter((i+1)%len,i);
+        }
+        v.set(v.subarray(0,4),(n-1)*4);
+      }else{
+        for(let rep=0;rep<3;rep++){
+          for(let i=1;i<n;i++)limiter(i-1,i);
+          for(let i=n-2;i>=0;i--)limiter(i+1,i);
+        }
+      }
+      for(let i=1;i<n;i++){q.fromArray(v,i*4);q2.fromArray(v,(i-1)*4);if(q.dot(q2)<0){for(let k=0;k<4;k++)v[i*4+k]*=-1;}}
+    }
     const tracks = noms.map((o) => new THREE.QuaternionKeyframeTrack(`${os[o].name}.quaternion`, temps, val[o]));
     tracks.push(new THREE.VectorKeyframeTrack(`${bassin.name}.position`, temps, lieux));
     for (const [o, p] of Object.entries(positions)) tracks.push(new THREE.VectorKeyframeTrack(`${os[o].name}.position`, [0], p));

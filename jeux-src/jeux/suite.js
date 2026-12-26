@@ -1,4 +1,6 @@
 // Jeu — La suite logique : repère ce qui se répète pour deviner ce qui vient après.
+import { matiere, solPrairie, eclairage, anneau, pastille } from './decor-studio-store.js';
+
 export default {
   id: 'suite',
   async creer(api) {
@@ -12,6 +14,7 @@ export default {
     };
     await api.chargerObjets(Object.keys(NOMS), 1);
     api.foret(false);
+    solPrairie(api,'#819D70');eclairage(api,{ciel:'#DAE9F0',sol:'#A1B78B',soleil:'#FFF0D6',amb:1.04,key:1.53});
     api.cadrer({ debout: [[0, 6.2, 10.6], [0, 1.75, 0.6]], couche: [[0, 3.4, 9.5], [0, 1.9, 0]] });
     renard.groupe.position.set(0, 0, -2.6);
     api.jouer('Idle_11');
@@ -20,21 +23,25 @@ export default {
     // ----- décor dessiné en code : une étagère pour la suite, trois socles pour les choix
     const Y_RANGEE = 3.05, Z_RANGEE = 0, PAS = 0.8, PETIT = 0.55;
     const Y_SOCLE = 0.3, Z_SOCLE = 3.4, X_SOCLES = [-1.4, 0, 1.4];
-    const planche = new THREE.Mesh(new THREE.BoxGeometry(5.1, 0.12, 0.7), new THREE.MeshLambertMaterial({ color: '#c98f52' }));
+    const planche = new THREE.Mesh(new THREE.BoxGeometry(5.1, 0.12, 0.7), matiere(THREE,'#B57E44','bois',[6,1]));
     planche.position.set(0, Y_RANGEE - 0.06, Z_RANGEE);
     planche.castShadow = true;
     scene.add(planche);
+    const bande=new THREE.Mesh(new THREE.BoxGeometry(5.05,.075,.05),new THREE.MeshStandardMaterial({color:'#E6B967',roughness:.58,metalness:.12}));bande.position.set(0,Y_RANGEE-.06,Z_RANGEE+.36);scene.add(bande);
     for (const x of [-2.3, 2.3]) {
-      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, Y_RANGEE - 0.12, 8), new THREE.MeshLambertMaterial({ color: '#8a5a33' }));
+      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, Y_RANGEE - 0.12, 8), matiere(THREE,'#845D37','bois',[1,3]));
       pied.position.set(x, (Y_RANGEE - 0.12) / 2, Z_RANGEE - 0.2);
       pied.castShadow = true;
       scene.add(pied);
     }
     for (const [i, couleur] of ['#E8731A', '#2864B7', '#7754BC'].entries()) {
-      const s = new THREE.Mesh(new THREE.CylinderGeometry(0.58, 0.66, Y_SOCLE, 28), new THREE.MeshLambertMaterial({ color: couleur }));
+      const s = new THREE.Mesh(new THREE.CylinderGeometry(0.58, 0.66, Y_SOCLE, 28), matiere(THREE,couleur,'bois',[2,1],.62));
       s.position.set(X_SOCLES[i], Y_SOCLE / 2, Z_SOCLE);
       s.castShadow = s.receiveShadow = true;
       scene.add(s);
+      const bord=anneau(THREE,.57,.026,'#E6C57C',Y_SOCLE,.18);bord.position.set(X_SOCLES[i],Y_SOCLE,Z_SOCLE);scene.add(bord);
+      const numero=pastille(api,String(i+1),.31,.23,'#23324A','#FFF8EC');numero.position.set(X_SOCLES[i],.14,Z_SOCLE+.59);scene.add(numero);
+      api.touchable(s,()=>choisir(candidats[i]));
     }
     // la case vide « ? »
     const toile = document.createElement('canvas');
@@ -53,7 +60,7 @@ export default {
     const MANCHES = [['AB', 5], ['AB', 4], ['AAB', 5], ['ABB', 5], ['ABC', 5], ['ABC', 4], ['AABB', 5], ['AABB', 5]];
     const TOTAL = MANCHES.length;
     let manche = -1, juste = 0, occupe = true, temps = 0;
-    let rangee = [], candidats = [], vols = [], courante = null;
+    let rangee = [], candidats = [], vols = [], courante = null, slots=[];
     const tirage = api.melanger(Object.keys(NOMS));
     let pioche = 0;
     const piocher = (sauf) => { let n; do { n = tirage[pioche++ % tirage.length]; } while (sauf.includes(n)); return n; };
@@ -76,6 +83,7 @@ export default {
 
     const vider = () => {
       for (const o of [...rangee, ...candidats.map((k) => k.o)]) { api.intouchable(o); scene.remove(o); }
+      for(const o of slots)scene.remove(o);slots=[];
       rangee = []; candidats = [];
     };
     /** Vol en cloche d'un objet vers une position et une taille (api.tween sur l'avancement). */
@@ -123,6 +131,11 @@ export default {
       courante = { motif, de, montres, bon };
       hud.consigne(`Suite ${manche + 1} / ${TOTAL} : qu'est-ce qui vient après ?`);
       hud.temps(1 - manche / TOTAL);
+      // Des cases neutres rendent chaque position explicite, sans donner la solution.
+      for(let i=0;i<=n;i++){
+        const d=new THREE.Mesh(new THREE.BoxGeometry(.70,.025,.66),new THREE.MeshStandardMaterial({color:'#EFE1C7',roughness:.92}));
+        d.position.set(xCase(i,n+1),Y_RANGEE-.005,Z_RANGEE);scene.add(d);slots.push(d);
+      }
       // la rangée arrive objet par objet
       montres.forEach((nom, i) => {
         const o = api.copie(nom);
@@ -177,6 +190,9 @@ export default {
         await api.tween(k.o.rotation, { z: -0.35 }, 0.16, 'lineaire');
         await api.tween(k.o.rotation, { z: 0 }, 0.1, 'lineaire');
         await voler(k.o, new THREE.Vector3(k.x, Y_SOCLE, Z_SOCLE), 1, 0.6);
+        // Le motif se répète : colorer les cycles uniquement après une erreur.
+        const longueur=m.motif.length;
+        slots.forEach((s,i)=>s.material.color.set(i%longueur===0?'#F2C97C':'#D8E6CB'));
         const texte = expliquer(m);
         hud.question(texte);
         api.dire(`Presque ! ${texte}`);
@@ -193,6 +209,7 @@ export default {
       suivante();
     };
 
+    api.boutons([{html:'🔊',classe:'bleu',action:()=>{if(!occupe&&courante)api.dire(lire(courante.montres)+'… Qu’est-ce qui vient après ?');},touche:' '},...X_SOCLES.map((_,i)=>({html:String(i+1),action:()=>choisir(candidats[i]),touche:String(i+1)}))]);
     hud.consigne('Touche l\'objet qui continue la suite.');
     api.dire("Une I.A. devine souvent la suite en repérant ce qui se répète dans ce qu'elle a déjà vu. À toi ! Regarde la suite, et touche l'objet qui vient après.");
     suivante();

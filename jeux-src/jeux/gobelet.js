@@ -1,4 +1,6 @@
 // Le gobelet magique : suivre des yeux l'objet caché, comme une machine qui suit un objet image après image.
+import { matiere, solPrairie, eclairage, anneau, pastille } from './decor-studio-store.js';
+
 export default {
   id: 'gobelet',
   async creer(api) {
@@ -6,6 +8,7 @@ export default {
     await api.chargerObjets(['gobelet'], 0.85);
     await api.chargerObjets(['etoile'], 0.5);
     api.foret(false);
+    solPrairie(api,'#819D71');eclairage(api,{ciel:'#DDE9EF',sol:'#A5B98B',soleil:'#FFF0D6',amb:1.04,key:1.58});
     api.cadrer({ debout: [[0, 4.3, 10.5], [0, 2.05, 0.6]], couche: [[0, 3.6, 7.6], [0, 1.3, 0.6]] });
     renard.groupe.position.set(0, 0, -1.3);
     api.jouer('Idle_11');
@@ -13,12 +16,12 @@ export default {
 
     // table dessinée en code : plateau, nappe et quatre pieds
     const HAUT = 0.6, ZT = 1.6;
-    const bois = new THREE.MeshLambertMaterial({ color: '#b9793f' });
+    const bois = matiere(THREE,'#A66D3C','bois',[5,3],.65);
     const plateau = new THREE.Mesh(new THREE.BoxGeometry(4.5, 0.16, 2.5), bois);
     plateau.position.set(0, HAUT - 0.08, ZT);
     plateau.castShadow = plateau.receiveShadow = true;
     scene.add(plateau);
-    const nappe = new THREE.Mesh(new THREE.BoxGeometry(4.1, 0.02, 2.1), new THREE.MeshLambertMaterial({ color: '#FFF8EC' }));
+    const nappe = new THREE.Mesh(new THREE.BoxGeometry(4.1, 0.02, 2.1), matiere(THREE,'#E7D7B5','tissu',[7,4],.95));
     nappe.position.set(0, HAUT + 0.005, ZT);
     nappe.receiveShadow = true;
     scene.add(nappe);
@@ -31,6 +34,15 @@ export default {
 
     // trois gobelets retournés ; `leve` monte et descend, `g` glisse sur la table
     const PLACES = [-1.35, 0, 1.35];
+    // Tapis de prestidigitation, bordure fine et trois repères fixes identiques.
+    const bord=new THREE.Mesh(new THREE.BoxGeometry(4.23,.035,2.24),new THREE.MeshStandardMaterial({color:'#D0AD69',metalness:.1,roughness:.65}));
+    bord.position.set(0,HAUT-.012,ZT);scene.add(bord);
+    const reperes=PLACES.map((x,i)=>{
+      const r=anneau(THREE,.46,.022,'#B29A70',HAUT+.035,.1);r.position.set(x,HAUT+.035,ZT);scene.add(r);
+      const n=pastille(api,String(i+1),.29,.21,'#5B4A33','#FFF2D7');n.rotation.x=-Math.PI/2;n.position.set(x,HAUT+.04,ZT+.91);scene.add(n);
+      return r;
+    });
+
     const Y = HAUT + 0.02, LEVE = 0.8;
     const boite = new THREE.Box3().setFromObject(api.copie('gobelet'));
     const hGob = boite.max.y - boite.min.y;
@@ -71,7 +83,7 @@ export default {
     const baisser = (g) => api.tween(g.userData.leve.position, { y: 0 }, 0.4, 'entreeSortie');
 
     const MANCHES = [[3, 0.95], [3, 0.82], [4, 0.72], [5, 0.62], [5, 0.55], [6, 0.5]]; // [échanges, secondes par échange]
-    let manche = -1, trouvees = 0, phase = 'attente', bon = null, dernier = -1;
+    let manche = -1, trouvees = 0, phase = 'attente', bon = null, dernier = -1, ralentir = 0;
     const echanges = []; // déplacements en cours, animés dans la boucle
 
     const echanger = (i, j, duree) => new Promise((ok) => {
@@ -86,6 +98,7 @@ export default {
       manche++;
       if (manche >= MANCHES.length) return finir();
       phase = 'montre';
+      api.boutons([]);for(const r of reperes)r.material.color.set('#B29A70');
       hud.temps(1 - manche / MANCHES.length);
       hud.consigne('Regarde bien…');
       api.jouer('Idle_11');
@@ -107,10 +120,13 @@ export default {
         do { p = api.hasard(3); } while (p === dernier);
         dernier = p;
         const [i, j] = [[0, 1], [1, 2], [0, 2]][p];
-        await echanger(i, j, duree);
+        hud.consigne(`Mélange ${k+1} / ${n} — suis le gobelet !`);
+        await echanger(i, j, duree+ralentir);
         await api.attendre(0.12);
       }
       phase = 'choix';
+      for(const r of reperes)r.material.color.set('#F2B33D');
+      api.boutons(PLACES.map((_,i)=>({html:String(i+1),classe:'bleu',action:()=>choisir(places[i]),touche:String(i+1)})));
       hud.consigne('Où est l\u2019étoile ? Touche un gobelet.');
       if (manche === 0) api.dire('Où est l\u2019étoile ? Touche le bon gobelet.');
       api.jouer('Listening_Gesture');
@@ -119,10 +135,13 @@ export default {
     async function choisir(g) {
       if (phase !== 'choix') return; // touchers ignorés pendant le mélange
       phase = 'reponse';
+      api.boutons([]);
+      reperes[places.indexOf(bon)].material.color.set('#2E8B57');
+      if(g!==bon)reperes[places.indexOf(g)].material.color.set('#C0392B');
       etoile.visible = true;
       const ici = bon.position.clone().setY(Y + 0.45);
       if (g === bon) {
-        hud.score(++trouvees);
+        hud.score(++trouvees);ralentir=Math.max(0,ralentir-.06);
         await lever(g);
         api.etinceler(ici);
         api.etinceler(ici.clone().setY(Y + 0.8), '#E8731A');
@@ -132,6 +151,7 @@ export default {
         await api.attendre(1.5);
         await baisser(g);
       } else {
+        ralentir=Math.min(.18,ralentir+.08);
         await lever(g);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         await api.attendre(0.35);
@@ -149,6 +169,7 @@ export default {
 
     const finir = () => {
       phase = 'fin';
+      api.boutons([]);
       hud.temps(0);
       hud.consigne('');
       api.jouer(trouvees >= 3 ? 'Victory_Cheer' : 'Motivational_Cheer');
@@ -161,6 +182,7 @@ export default {
     api.dire('Une machine peut suivre un objet en le regardant image après image, sans le quitter des yeux. Fais comme elle : suis le gobelet de l\u2019étoile !');
     jouerManche();
 
+    if(new URLSearchParams(location.search).has('vite'))window.__gobelet=()=>({phase,manche,bon:places.indexOf(bon),points:PLACES.map((x)=>{const p=new THREE.Vector3(x,Y+hGob*.48,ZT).project(api.camera);return [(p.x+1)*innerWidth/2,(1-p.y)*innerHeight/2];})});
     const doux = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
     return (dt) => {
       for (let n = echanges.length - 1; n >= 0; n--) {

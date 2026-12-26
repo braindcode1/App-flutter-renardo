@@ -6,7 +6,7 @@
 // aucun accident n'est montré. L'adulte est Papi Mouton (animal officiel). Pas de chrono, pas de vies.
 // Une erreur est toujours expliquée, puis l'enfant rejoue le même geste.
 
-const GESTES = {
+export const GESTES = {
   arret: "🛑 S'arrêter",
   main: '🤝 La main',
   gauche: '👈 À gauche',
@@ -16,14 +16,14 @@ const GESTES = {
   courir: '🏃 Courir',
 };
 
-const MANCHES = [
+export const MANCHES = [
   { id: 'arret', action: 'arret', q: "Tu arrives au passage piéton. Que fais-tu d'abord ?", faire: "tu t'arrêtes au bord du trottoir", fait: "Je m'arrête au bord du trottoir, avant les bandes blanches.", bravo: 'Stop au bord !' },
   { id: 'main', action: 'main', q: 'Te voilà au bord du trottoir. Et maintenant ?', faire: "tu donnes la main à l'adulte", fait: "Dans la rue, je donne toujours la main à l'adulte.", bravo: 'Main dans la main !' },
   { id: 'gauche', action: 'gauche', q: "Avant de traverser, où regardes-tu d'abord ?", faire: 'tu regardes à gauche', fait: "À gauche d'abord : les voitures les plus proches viennent de là. Celle-ci s'arrête.", bravo: 'À gauche !' },
   { id: 'droite', action: 'droite', q: 'Et ensuite, où regardes-tu ?', faire: 'tu regardes à droite', fait: "À droite : cette voiture s'arrête aussi.", bravo: 'À droite !' },
   { id: 'gauche', action: 'gauche2', q: 'Tu as regardé à gauche et à droite. Et maintenant ?', faire: 'tu regardes encore à gauche', fait: 'Encore à gauche, car une voiture a pu arriver. Rien de nouveau !', bravo: 'Encore à gauche !' },
   { id: 'ecouter', action: 'ecouter', q: 'Tout semble calme. Que fais-tu encore ?', faire: "tu écoutes s'il arrive une voiture", fait: "J'écoute : on entend parfois une voiture avant de la voir.", bravo: 'Chut, on écoute !' },
-  { id: 'marcher', action: 'marcher', q: 'Les voitures sont arrêtées. Comment traverses-tu ?', faire: 'tu traverses en marchant, sans courir', fait: "Je traverse en marchant, sans courir, avec l'adulte.", bravo: 'On marche !' },
+  { id: 'marcher', action: 'marcher', q: 'Les voitures sont bien arrêtées, ton adulte dit oui. Comment traverses-tu ?', faire: 'tu traverses en marchant, sans courir', fait: "Je traverse en marchant avec l'adulte, en continuant à observer des deux côtés.", bravo: 'On marche !' },
   {
     id: 'maisons', action: 'maisons', q: "Tu es sur l'autre trottoir. De quel côté marches-tu ?", faire: 'tu marches côté maisons', fait: 'Sur le trottoir, je marche côté maisons, loin des voitures.', bravo: 'Côté maisons !',
     options: [
@@ -37,6 +37,7 @@ const ORDRE = MANCHES.slice(0, 7).map((m) => m.id);
 const IDEE = "Pour traverser, je prends le passage piéton, avec un adulte. Choisis les gestes dans l'ordre !";
 const COULEURS = ['bleu', 'vert', 'violet', 'encre'];
 
+export function choixGestes(k,melanger){const bonne=MANCHES[k].id;if(MANCHES[k].options)return melanger(MANCHES[k].options);let autres=melanger([...new Set([...ORDRE,'courir'])].filter(g=>g!==bonne));if(bonne==='marcher')autres=['courir',...autres.filter(g=>g!=='courir')];return melanger([bonne,...autres.slice(0,3)]).map(g=>({id:g,html:GESTES[g]}));}
 export default {
   id: 'traverse-renardeau',
   async creer(api) {
@@ -83,6 +84,10 @@ export default {
       bloc(0.42, 0.42, 0.05, '#9cc7ef', x + 0.65, 1.3, -5.68);
     });
 
+    // Quartier apaisé : bornes de trottoir, jardinières, bandes d'attente et lampadaires.
+    for(const z of [1.52,-2.9]){for(const x of [-2.1,2.1])bloc(.14,.55,.14,'#536B7B',x,.275,z);for(let i=-3;i<=3;i++)plan(.16,.15,'#E8B84D',i*.3,.14,z+.13);}
+    for(const x of [-3.6,3.6]){bloc(.11,2.4,.11,'#4C5A65',x,1.2,-4.95);bloc(.36,.14,.42,'#F5D798',x,2.45,-4.95);bloc(.8,.3,.5,'#8C7756',x,.15,-3.9);const g=new THREE.Mesh(new THREE.SphereGeometry(.31,10,8),mat('#508E50'));g.position.set(x,.49,-3.9);scene.add(g);}
+    const gestesFaits=Array.from({length:MANCHES.length},(_,i)=>bloc(.19,.035,.19,'#A9B6BA',-1.05+i*.3,.145,4.75));
     // ---------- les voitures (objet officiel), loin de l'écran ; elles arrivent et s'arrêtent avant le passage
     let voitureA = null, voitureB = null;
     try {
@@ -104,7 +109,7 @@ export default {
 
     const avant = new Set(scene.children);
     const adulte = await api.animal('mouton', { taille: 1.2, position: [1.6, 0.12, 3.9], tourne: 0, toucher: true });
-    const corps = adulte ? (scene.children.find((c) => !avant.has(c)) || null) : null;
+    const corps = adulte?.groupe || (adulte ? (scene.children.find((c) => !avant.has(c)) || null) : null);
 
     /** Tourne un objet vers un angle, par le plus court chemin. */
     const tourner = (o, a, d = 0.45) => {
@@ -196,16 +201,11 @@ export default {
     // ---------- déroulé
     let m = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, bon = -1, choix = [];
     const exposer = () => {
-      window['__traverse-renardeau'] = { ouvert, fini, manche: m, bon, nb: choix.length, erreurs, juste };
+      window['__traverse-renardeau'] = { ouvert, fini, manche: m, bon, nb: choix.length, erreurs, juste, choix, gestes:gestesFaits.filter(p=>p.material.color.getHexString()==='2e8b57').length, pos:renard.groupe.position.z, voitures:[voitureA?.position.x,voitureB?.position.x] };
     };
 
     /** Le bon geste et trois autres gestes, sans doublon ; « Courir » est toujours là pour traverser. */
-    const choixPour = (k) => {
-      const bonne = ORDRE[k];
-      let autres = api.melanger([...new Set([...ORDRE, 'courir'])].filter((g) => g !== bonne));
-      if (bonne === 'marcher') autres = ['courir', ...autres.filter((g) => g !== 'courir')];
-      return api.melanger([bonne, ...autres.slice(0, 3)]).map((g) => ({ id: g, html: GESTES[g] }));
-    };
+    const choixPour=k=>choixGestes(k,api.melanger);
     /** Explication d'un geste choisi trop tôt, déjà fait, ou dangereux. */
     const expliquer = (g, k) => {
       const M = MANCHES[k];
@@ -233,7 +233,7 @@ export default {
       const M = MANCHES[m];
       choix = M.options ? api.melanger(M.options) : choixPour(m);
       bon = choix.findIndex((c) => c.id === M.id);
-      api.boutons(choix.map((c, i) => ({ html: c.html, classe: `${COULEURS[i]} texte`, action: () => choisir(i) })));
+      api.boutons(choix.map((c, i) => ({ html: c.html, classe: `${COULEURS[i]} texte`, action: () => choisir(i),touche:String(i+1) })));
       hud.consigne(`Geste ${m + 1} / ${MANCHES.length} — choisis le bon geste`);
       hud.question(M.q);
       api.dire(M.q);
@@ -247,12 +247,13 @@ export default {
       exposer();
       const M = MANCHES[m], c = choix[i];
       if (i === bon) {
+        gestesFaits[m].material.color.set("#2E8B57");
         if (erreurs === 0) hud.score(++juste);
         hud.temps((m + 1) / MANCHES.length);
         hud.bandeau(M.bravo, '#2E8B57', 1100);
         hud.question(M.fait);
         api.dire(erreurs === 0 ? `Bravo ! ${M.fait}` : `Oui ! ${M.fait}`);
-        await Promise.all([ACTIONS[M.action](), api.attendre(3.4)]);
+        await Promise.all([ACTIONS[M.action](), api.attendre(3.4)]);exposer();
         api.apres(0.8, nouvelle);
       } else {
         erreurs++;

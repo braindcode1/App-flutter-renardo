@@ -1,33 +1,19 @@
-// jeux/orchestre-chef.test.js
-// Une partie complète : huit morceaux joués dans l'ordre de la partition ; au 3e morceau, une erreur exprès
-// (pour voir l'explication), puis le bon musicien.
-module.exports = async (page) => {
-  const path = require('path');
-  const cap = (n) => page.screenshot({ path: path.join(__dirname, '..', 'captures-test', n) });
-  const lire = () => page.evaluate(() => window.__orchestreChef);
-  const attendre = (m, k) => page.waitForFunction(
-    (a) => { const d = window.__orchestreChef; return d && d.ouvert && d.manche === a[0] && d.pas === a[1]; },
-    [m, k], { timeout: 30000 },
-  );
-  for (let m = 0; m < 8; m++) {
-    await attendre(m, 0);
-    await page.waitForTimeout(150);
-    if (m === 0) await cap('orchestre-chef-question.png');
-    let d = await lire();
-    const n = d.seq.length;
-    for (let k = 0; k < n; k++) {
-      await attendre(m, k);
-      d = await lire();
-      if (m === 2 && k === 1) {
-        const faux = (d.attendu + 1) % 4;
-        await page.mouse.click(d.points[faux][0], d.points[faux][1]);
-        await page.waitForTimeout(300);
-        await cap('orchestre-chef-erreur.png');
-        await attendre(m, k);
-        d = await lire();
-      }
-      await page.mouse.click(d.points[d.attendu][0], d.points[d.attendu][1]);
-      await page.waitForTimeout(60);
+const assert=require('node:assert/strict');
+const H=require('../lot81-90.aide.cjs'),id='orchestre-chef',k='__orchestreChef';
+module.exports=async page=>{
+  await page.waitForFunction(()=>window.__orchestreChef?.phase==='intro',null,{timeout:60000});
+  await H.bouton(page,0,true);
+  for(let m=0;m<8;m++){
+    await H.attendre(page,k,m,{pas:0});let d=await H.etat(page,k),n=d.seq.length;
+    assert.ok(n>=2&&n<=4);assert.equal(d.seq.some((v,i)=>i>0&&v===d.seq[i-1]),false);
+    if(m===0)await H.capturer(page,id,'question');
+    for(let i=0;i<n;i++){
+      await H.attendre(page,k,m,{pas:i});d=await H.etat(page,k);
+      if(m===2&&i===1){await H.bouton(page,(d.attendu+1)%4);await page.waitForTimeout(180);await H.capturer(page,id,'erreur');await H.attendre(page,k,m,{pas:i});}
+      d=await H.etat(page,k);
+      if(m===4&&i===0)await page.mouse.click(d.points[d.attendu][0],d.points[d.attendu][1]);
+      else await H.bouton(page,d.attendu);
     }
   }
+  await H.verifierFin(page,id,7);
 };

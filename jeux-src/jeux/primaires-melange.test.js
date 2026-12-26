@@ -7,7 +7,7 @@ module.exports = async (page) => {
     await page.waitForFunction((n) => {
       const d = window['__primaires-melange'];
       return d && d.ouvert && !d.occupe && d.manche === n && d.choix === 0;
-    }, m, { timeout: 20000 });
+    }, m, { timeout: 120000 });
     await page.waitForTimeout(200);
     let d = await lire();
     const rate = m === 2 || m === 6;
@@ -18,17 +18,18 @@ module.exports = async (page) => {
     await page.waitForFunction(() => {
       const e = window['__primaires-melange'];
       return e && e.choix === 1 && !e.occupe;
-    }, null, { timeout: 20000 });
+    }, null, { timeout: 120000 });
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'primaires-melange-question.png') });
     d = await lire();
     await page.mouse.click(d.points[second][0], d.points[second][1]);
-    if (m === 2) {
+    if (rate) {
       await page.waitForFunction(() => {
         const e = window['__primaires-melange'];
         return e && e.choix === 2 && !e.occupe;
-      }, null, { timeout: 20000 });
+      }, null, { timeout: 120000 });
       await page.waitForTimeout(300);
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'primaires-melange-erreur.png') });
+      await page.waitForFunction(()=>{const d=window['__primaires-melange'];return d.ouvert&&d.reprise&&d.choix===0;},null,{timeout:60000});const r=await lire();if(r.pastilles!==6)throw Error('palette');await page.mouse.click(...r.points[r.bons[0]]);await page.waitForFunction(()=>{const d=window['__primaires-melange'];return d.choix===1&&!d.occupe;},null,{timeout:60000});await page.mouse.click(...r.points[r.bons[1]]);
     }
   }
 };

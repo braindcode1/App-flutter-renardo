@@ -8,7 +8,7 @@
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée. Les cartes et les bacs sont dessinés en code ;
 // les seuls modèles sont Renardeau et des objets officiels (pomme, gobelet, bonbon, voiture, bille, crayon).
 
-const CARTES = [
+export const CARTES = [
   // besoins
   { id: 'manger', texte: 'Manger un bon repas', type: 'besoin', objet: 'pomme', pourquoi: "Manger est un besoin : sans nourriture, on ne peut pas vivre ni grandir." },
   { id: 'logement', texte: 'Avoir un logement', type: 'besoin', pourquoi: 'Un logement est un besoin : il nous protège du froid et de la pluie.' },
@@ -33,6 +33,7 @@ const IDEE = "Un besoin, c'est ce qu'il faut pour vivre et grandir. Une envie fa
 const FIN = "Les envies ne sont pas interdites, mais on s'occupe d'abord des besoins.";
 const POLICE = '"Nunito", "Arial Rounded MT Bold", Arial, sans-serif';
 
+export function classementCorrect(c,choix){return ['besoin','envie','deux'].includes(choix)&&(c.type==='deux'||c.type===choix);}
 export default {
   id: 'besoin-envie',
   async creer(api) {
@@ -76,10 +77,14 @@ export default {
       return tex;
     };
 
+    // Boutique d'apprentissage (pas d'achat) : étagères pastel et panneau de bilan.
+    const mur=new THREE.Mesh(new THREE.BoxGeometry(8,5,.18),mat('#DDE7E3'));mur.position.set(0,2.5,-1.5);scene.add(mur);
+    for(const x of [-3.1,3.1])for(let i=0;i<3;i++){const o=new THREE.Mesh(new THREE.BoxGeometry(1.05,.17,.5),mat('#9A8465'));o.position.set(x,.9+i*1.12,-1.2);scene.add(o);for(let j=0;j<2;j++){const b=new THREE.Mesh(new THREE.BoxGeometry(.37,.4,.32),mat(j?'#E7B97A':'#91B5B5'));b.position.set(x-.24+j*.48,1.18+i*1.12,-1.15);scene.add(b);}}
+    const bilanC=document.createElement('canvas');bilanC.width=640;bilanC.height=120;const bc=bilanC.getContext('2d');const bt=new THREE.CanvasTexture(bilanC);bt.colorSpace=THREE.SRGBColorSpace;const bilanP=new THREE.Mesh(new THREE.PlaneGeometry(4,.75),new THREE.MeshBasicMaterial({map:bt}));bilanP.position.set(0,4.75,-1.1);scene.add(bilanP);const compte={besoin:0,envie:0,deux:0};const majBilan=()=>{bc.fillStyle='#24485A';bc.fillRect(0,0,640,120);bc.fillStyle='#FFF8EC';bc.font='bold 30px sans-serif';bc.textAlign='center';bc.fillText('BESOINS  '+compte.besoin+'   ·   ENVIES  '+compte.envie,320,43);bc.font='bold 25px sans-serif';bc.fillText('ÇA DÉPEND  '+compte.deux,320,87);bt.needsUpdate=true;};majBilan();
     // ---------- les deux bacs, dessinés en code
     const BACS = {
-      besoin: { x: -1.4, couleur: '#2E8B57', nom: 'BESOIN' },
-      envie: { x: 1.4, couleur: '#7754BC', nom: 'ENVIE' },
+      besoin: { x: -1.55, couleur: '#2E8B57', nom: 'BESOIN' },
+      envie: { x: 1.55, couleur: '#7754BC', nom: 'ENVIE' },
     };
     for (const [cle, b] of Object.entries(BACS)) {
       const g = new THREE.Group();
@@ -112,6 +117,7 @@ export default {
       api.touchable(g, () => repondre(cle));
     }
 
+    const neutre=new THREE.Group();const tapis=new THREE.Mesh(new THREE.CylinderGeometry(.48,.52,.12,24),mat('#526D7E'));tapis.position.y=.06;neutre.add(tapis);const nLabel=new THREE.Mesh(new THREE.PlaneGeometry(.86,.34),new THREE.MeshBasicMaterial({map:texteTexture('ÇA DÉPEND',{w:384,h:152,fond:'#FFF8EC',couleur:'#526D7E',taille:57,cx:192,largeur:360,maxLignes:1})}));nLabel.position.set(0,.27,.39);neutre.add(nLabel);neutre.position.set(0,0,2);scene.add(neutre);BACS.deux={x:0,couleur:'#526D7E',groupe:neutre};api.touchable(neutre,()=>repondre('deux'));
     // ---------- Renardeau, entre les deux bacs, un peu en arrière
     renard.groupe.position.set(0, 0, -1);
     renard.groupe.scale.setScalar(0.8);
@@ -152,7 +158,7 @@ export default {
 
     let manche = -1, juste = 0, ouvert = false, fini = false, carte = null, temps = 0;
     const exposer = () => {
-      window['__besoin-envie'] = { ouvert, fini, manche, total: MANCHES, bonne: ouvert ? tirage[manche].type : null, juste };
+      window['__besoin-envie'] = { ouvert, fini, manche, total: MANCHES, bonne: ouvert ? tirage[manche].type : null, juste, compte:{...compte} };
     };
 
     const finir = () => {
@@ -177,7 +183,7 @@ export default {
       carte.rotation.set(0, 0, -0.5);
       scene.add(carte);
       hud.consigne(`Carte ${manche + 1} / ${MANCHES} — besoin ou envie ?`);
-      hud.question('Besoin ou envie ?');
+      hud.question('Besoin, envie, ou ça dépend de la situation ?');
       api.dire(`${c.texte}. Besoin ou envie ?`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       await Promise.all([
@@ -208,7 +214,7 @@ export default {
       ouvert = false;
       exposer();
       const c = tirage[manche];
-      const bien = c.type === 'deux' || c.type === choix;
+      const bien = classementCorrect(c,choix);compte[c.type]++;majBilan();
       hud.temps((manche + 1) / MANCHES);
       if (bien) {
         hud.score(++juste);
@@ -235,6 +241,7 @@ export default {
     api.boutons([
       { html: 'Besoin', classe: 'vert texte', action: () => repondre('besoin'), touche: 'ArrowLeft' },
       { html: 'Envie', classe: 'violet texte', action: () => repondre('envie'), touche: 'ArrowRight' },
+      {html:'Ça dépend',classe:'bleu texte',action:()=>repondre('deux'),touche:'ArrowDown'},
     ]);
     api.glisser((sens) => { if (sens === 'gauche') repondre('besoin'); else if (sens === 'droite') repondre('envie'); });
     // toucher Renardeau fait relire la carte

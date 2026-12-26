@@ -15,9 +15,9 @@ const VAL = { I: 1, V: 5, X: 10, L: 50 };
 const TABLE = [[50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
 /** 14 → ['X', 'IV'] */
 const morceaux = (n) => { const t = []; for (const [v, r] of TABLE) while (n >= v) { t.push(r); n -= v; } return t; };
-const romain = (n) => morceaux(n).join('');
+export const romain = (n) => morceaux(n).join('');
 /** Valeur d'une écriture (un petit chiffre avant un grand se retire). */
-const valeur = (s) => { let t = 0; for (let i = 0; i < s.length; i++) { const a = VAL[s[i]], b = VAL[s[i + 1]] || 0; t += a < b ? -a : a; } return t; };
+export const valeur = (s) => { let t = 0; for (let i = 0; i < s.length; i++) { const a = VAL[s[i]], b = VAL[s[i + 1]] || 0; t += a < b ? -a : a; } return t; };
 /** Vrai si les chiffres ne font que s'additionner (du plus grand au plus petit). */
 const additif = (s) => [...s].every((l, i) => i === 0 || VAL[s[i - 1]] >= VAL[l]);
 /** « XIV = 10 + (5 − 1) = 14 » */
@@ -53,6 +53,7 @@ function expliquer(s, n) {
   return `${s} ne s'écrit pas ainsi. Pour ${n}, on écrit ${r}.`;
 }
 
+export function valeurActuelle(s){if(!s||!/^[IVX]+$/.test(s))return null;const v=valeur(s);return v>0&&romain(v)===s?v:null;}
 export default {
   id: ID,
   async creer(api) {
@@ -82,6 +83,13 @@ export default {
     }
     boite(5.3, 0.3, 0.9, PIERRE, 0, 2.45, -0.3); // linteau : les blocs se posent dessus (y = 2,6)
 
+    // Cour de temple : dallage, colonnades secondaires et fronton gravé derrière les blocs.
+    for(let i=-5;i<=5;i++)for(let j=0;j<3;j++)boite(.69,.045,.57,(i+j)%2?'#CEBA96':'#F1E5CB',i*.73,.03,1.65+j*.61);
+    for(const x of [-3.1,3.1]){boite(.52,2.2,.55,'#DBCBB0',x,1.1,-.8);boite(.7,.19,.72,'#C6B18F',x,2.25,-.8);}
+    const guide=document.createElement('canvas');guide.width=512;guide.height=96;
+    const ctx=guide.getContext('2d');const texGuide=new THREE.CanvasTexture(guide);texGuide.colorSpace=THREE.SRGBColorSpace;
+    const panneauGuide=new THREE.Mesh(new THREE.PlaneGeometry(3.65,.53),new THREE.MeshBasicMaterial({map:texGuide}));panneauGuide.position.set(0,1.78,-.84);scene.add(panneauGuide);
+    const afficherValeur=(s)=>{ctx.fillStyle='#EFE3C8';ctx.fillRect(0,0,512,96);ctx.fillStyle='#533D2B';ctx.font='bold 33px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';const v=valeurActuelle(s);ctx.fillText(!s?'I = 1  ·  V = 5  ·  X = 10':v===null?s+'  ·  ordre à vérifier':s+' = '+v,256,48,500);texGuide.needsUpdate=true;};afficherValeur('');
     // ---------- la frise des grandes périodes, à l'échelle (de l'an 1 à 2100), sur le devant de la marche
     const LARGEUR = 5.2;
     const xSiecle = (n) => -LARGEUR / 2 + (((n - 0.5) * 100) / 2100) * LARGEUR;
@@ -174,7 +182,7 @@ export default {
     const vider = () => { for (const b of blocs) ecarter(b); blocs.length = 0; };
 
     // ---------- Renardeau
-    renard.groupe.position.set(0, 0.45, 0.4);
+    renard.groupe.position.set(-1.35, 0.45, 0.4);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
@@ -189,12 +197,13 @@ export default {
       return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
     };
     const exposer = () => {
+      afficherValeur(blocs.map(b=>b.l).join(''));
       const enCours = manche >= 0 && manche < MANCHES;
       window[`__${ID}`] = {
         ouvert, fini, manche, juste,
         siecle: enCours ? tirage[manche] : null,
         attendu: enCours ? romain(tirage[manche]) : '',
-        blocs: blocs.map((b) => b.l).join(''),
+        blocs: blocs.map((b) => b.l).join(''), valeur:valeurActuelle(blocs.map(b=>b.l).join('')),
         points: blocs.map((b) => ecran(b.x, Y, Z + 0.3)),
       };
     };

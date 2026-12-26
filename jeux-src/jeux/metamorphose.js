@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/metamorphose.js
 // Jeu — La métamorphose (biologie, leçon 205 « La métamorphose du papillon et de la grenouille »).
 // Une frise à 4 cases est accrochée à un tableau. En dessous, des cartes à symboles simples (dessinées en code dans un
@@ -128,6 +129,7 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'metamorphose');
     // caméra horizontale : frise en haut, cartes au milieu, Renardeau en bas, au premier plan
     api.cadrer({ debout: [[0, 2.4, 11], [0, 2.4, 0]], couche: [[0, 2.6, 8.5], [0, 2.3, 0]] });
 
@@ -213,7 +215,7 @@ export default {
     const exposer = () => {
       const bon = cartes.findIndex((c) => !c.place && c.etape === attendue());
       const faux = cartes.findIndex((c) => !c.place && c.etape !== attendue());
-      window.__metamorphose = { ouvert, manche, cycle, etape: k, bon, faux, points: cartes.map((c) => (c.place ? null : ecran(c.groupe))) };
+      window.__metamorphose = { ouvert, manche, cycle, etape: k, bon, faux, erreurs, points: cartes.map((c) => (c.place ? null : ecran(c.groupe))) };
     };
 
     const creerCarte = (etape, i, couleur) => {
@@ -272,7 +274,11 @@ export default {
       api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' });
     };
     api.touchable(renard.groupe, repeter);
-    api.boutons([{ html: '🔊 Répéter', classe: 'bleu texte', action: repeter, touche: ' ' }]);
+    api.boutons([{ html: '🔊 Répéter', classe: 'bleu texte', action: repeter, touche: ' ' },
+      {html:'Indice',classe:'texte',touche:'i',action:()=>{
+        if(!ouvert)return;const e=attendue();const cy=CYCLES[cycle];const t=k===0?'Tout commence par un œuf.':'Après '+cy.etapes[k-1].nom+', '+e.q;
+        hud.question(t);api.dire(t);
+      }}]);
 
     const finir = () => {
       ouvert = false;

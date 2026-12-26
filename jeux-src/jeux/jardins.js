@@ -63,6 +63,11 @@ export default {
       m.receiveShadow = true;
       scene.add(m);
     };
+    // Médaillons en marbre aux intersections : repères stables pour se rappeler les chemins.
+    const medaillons = new THREE.InstancedMesh(new THREE.CircleGeometry(.33,12),mat('#dac798'),XS.length*ZS.length);
+    const poseMed=new THREE.Object3D();poseMed.rotation.x=-Math.PI/2;
+    let nbMed=0;for(const x of XS) for(const z of ZS){poseMed.position.set(x,.019,z);poseMed.updateMatrix();medaillons.setMatrixAt(nbMed++,poseMed.matrix);}
+    scene.add(medaillons);
     const LA = 1.7; // largeur des allées
     for (const x of XS) allee(LA, 21, x, -7.5);
     for (const z of ZS) allee(10 + LA, LA, 0, z);
@@ -267,8 +272,8 @@ export default {
     placerCamera(null);
 
     // ---------- état de la partie
-    let trouves = 0, justes = 0, deplacements = 0, phase = 'intro', options = [], conseil = -1, bonne = -1, aide = false;
-    const pub = () => { window.__jardins = { phase, noeud: [...noeud], cap, options: [...options], conseil, bonne, trouves, justes, aide }; };
+    let trouves = 0, justes = 0, deplacements = 0, phase = 'intro', options = [], conseil = -1, bonne = -1, aide = false; let indicesChoisis=0; let aideDemandee=false;
+    const pub = () => { window.__jardins = { phase, noeud: [...noeud], cap, options: [...options], conseil, bonne, trouves, justes, aide, indicesChoisis, medaillons:nbMed }; };
     pub();
 
     // distance (en allées) de chaque carrefour à l'emblème le plus proche encore caché
@@ -308,9 +313,9 @@ export default {
         { html: '▲', classe: 'vert', action: () => marcher(1), touche: 'ArrowUp' },
         { html: '▶', classe: 'bleu', action: () => marcher(2), touche: 'ArrowRight' },
       ]);
-      els.forEach((el, i) => { if (!options[i]) { el.style.opacity = '0.25'; el.style.boxShadow = 'none'; } });
+      els.forEach((el, i) => { el.setAttribute('aria-label',['Tourner à gauche','Tout droit','Tourner à droite'][i]); if (!options[i]) { el.disabled=true;el.style.opacity = '0.25'; el.style.boxShadow = 'none'; } });
       // indice : l'enfant cherche depuis un moment → flèche dorée et bouton doré
-      aide = deplacements >= 4 && conseil >= 0;
+      aide = (deplacements >= 4 || aideDemandee) && conseil >= 0;
       fleche.visible = aide;
       if (aide) {
         const k = (cap + SENS[conseil]) % 4;
@@ -326,11 +331,19 @@ export default {
         hud.consigne(`Symboles trouvés : ${trouves} / 3`);
       }
       pub();
+      // Aide volontaire disponible en plus de la flèche automatique.
+      if (!aide && conseil>=0) {
+        const el=document.createElement('button'); el.textContent='Indice ?';
+        el.type='button'; el.style.cssText='position:fixed;right:10px;bottom:104px;z-index:20;background:#fff8dc;color:#23324a;border:2px solid #c69b42;border-radius:20px;padding:8px 13px;font-weight:bold';
+        el.onclick=()=>{if(phase!=='marche')return;indicesChoisis++;aideDemandee=true;el.remove();choixMarche();};
+        document.getElementById('jardins-indice')?.remove();el.id='jardins-indice';document.body.appendChild(el);
+      }
     };
 
     const marcher = async (i) => {
       if (phase !== 'marche' || !options[i]) return;
-      phase = 'pas';
+      document.getElementById('jardins-indice')?.remove();
+      aideDemandee=false;phase = 'pas';
       pub();
       fleche.visible = false;
       cap = (cap + SENS[i]) % 4;
@@ -360,7 +373,7 @@ export default {
       const couleurs = ['bleu', 'violet', ''];
       let repondu = false;
       els = api.boutons(ordre.map((r, i) => ({
-        html: `<b style="display:block;font-size:25px;line-height:1">${ROIS[r]}</b>`, classe: `texte ${couleurs[i]}`, touche: String(i + 1),
+        html: `<b style="display:block;font-size:clamp(16px,5.2vw,25px);line-height:1.05;overflow-wrap:anywhere">${ROIS[r]}</b>`, classe: `texte ${couleurs[i]}`, touche: String(i + 1),
         action: () => {
           if (repondu) return;
           repondu = true;

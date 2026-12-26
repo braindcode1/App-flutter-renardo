@@ -25,6 +25,8 @@ const PAYSAGES = {
   montagne: 'des montagnes, un lac et des sapins',
 };
 const N = 9;
+export const composerPlanMusee = melanger => melanger(['portrait','portrait','portrait','paysage','paysage','paysage','nature','nature','nature']);
+export const indiceObservation=t=>({portrait:'Cherche qui pose au centre du tableau.',paysage:'Observe le ciel, le relief et le lieu représenté.',nature:'Observe les choses qui sont posées ensemble.'})[t];
 const ECART = 5;
 const IDEE = 'Un portrait montre une personne ou un animal. Un paysage montre un lieu. Une nature morte montre des objets.';
 
@@ -32,6 +34,7 @@ export default {
   id: 'musee-renardeau',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
+    scene.background=new THREE.Color('#E9DFCE');scene.fog=null;
 
     // ---------- caméra qui glisse de tableau en tableau
     const cam = { x: 0 };
@@ -98,7 +101,24 @@ export default {
     const mur = new THREE.Mesh(new THREE.PlaneGeometry(140, 9), mat('#FFF8EC'));
     mur.position.set(20, 4.5, -1.32);
     scene.add(mur);
-    boite(scene, 140, 0.22, 0.06, '#8A5A33', 20, 0.11, -1.29);
+    boite(scene,140,.22,.06,'#8A5A33',20,.11,-1.29);
+    // Galerie d'arts : panneaux de bois, pilastres, corniche et deux éclairages doux.
+    boite(scene,140,.16,.12,'#C6A777',20,3.98,-1.20);
+    boite(scene,140,.12,.08,'#9D7650',20,1.0,-1.20);
+    for(let i=0;i<10;i++){
+      const X=i*ECART-2.5;
+      boite(scene,.22,4.0,.22,'#F1E2CA',X,2.0,-1.16);
+      boite(scene,.42,.18,.27,'#D3AA77',X,.15,-1.11);
+      boite(scene,.42,.16,.27,'#D3AA77',X,4.0,-1.11);
+    }
+    const focus=new THREE.PointLight('#FFE0AE',1.8,5.0);focus.position.set(0,4.25,.25);scene.add(focus);
+    const plaque=(g,texte)=>{
+      const c=document.createElement('canvas');c.width=512;c.height=100;
+      const ctx=c.getContext('2d'),t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;
+      const a=new THREE.Mesh(new THREE.PlaneGeometry(1.05,.205),new THREE.MeshBasicMaterial({map:t}));a.position.set(0,-.35,.37);g.add(a);
+      const maj=(txt,col='#23324A')=>{ctx.fillStyle='#FFF8EC';ctx.fillRect(0,0,512,100);ctx.fillStyle=col;ctx.font='bold 50px sans-serif';ctx.textAlign='center';ctx.fillText(txt,256,64,480);t.needsUpdate=true;};
+      maj(texte);return maj;
+    };
 
     /** Une vitrine encadrée sur le mur : intérieur x de -1 à 1, y de 0 à 1,8 (repère local). */
     const cadre = (X, fond, plancher) => {
@@ -118,7 +138,7 @@ export default {
       // petite lampe au-dessus et cartel blanc à droite
       boite(g, 0.6, 0.07, 0.22, '#23324A', 0, 2.12, 0.5);
       boite(g, 0.05, 0.05, 0.4, '#23324A', 0, 2.12, 0.25);
-      boite(g, 0.34, 0.22, 0.02, '#FFFFFF', 1.45, -0.2, -0.36);
+      g.userData.cartel=plaque(g,'ŒUVRE '+(Math.round(X/ECART)+1));
       return g;
     };
 
@@ -169,10 +189,8 @@ export default {
       boite(g, 1.9, 0.03, 0.6, '#FFF8EC', 0, 0.515, 0);
       boite(g, 1.9, 0.18, 0.01, '#FFF8EC', 0, 0.44, 0.3);
       noms.forEach((n, k) => {
-        const o = api.copie(n);
-        o.position.set(-0.55 + k * 0.55, 0.53, 0.02);
-        o.rotation.y = (k - 1) * 0.35;
-        g.add(o);
+        if(!disponibles.has(n))return;
+        const o=api.copie(n);o.position.set(-.55+k*.55,.53,.02);o.rotation.y=(k-1)*.35;g.add(o);
       });
     };
     const lister = (noms) => {
@@ -181,11 +199,12 @@ export default {
     };
 
     // ---------- préparation des neuf tableaux
-    await api.chargerObjets(Object.keys(OBJETS), 0.45);
-    const plan = api.melanger(['portrait', 'portrait', 'portrait', 'paysage', 'paysage', 'paysage', 'nature', 'nature', 'nature']);
+    const disponibles=new Set();
+    await Promise.all(Object.keys(OBJETS).map(async n=>{try{await api.chargerObjets([n],.45);disponibles.add(n);}catch{}}));
+    const plan=composerPlanMusee(api.melanger);
     const choixAnimaux = api.melanger(Object.keys(ANIMAUX)).slice(0, 3);
     const choixPaysages = api.melanger(Object.keys(PAYSAGES));
-    const choixObjets = api.melanger(Object.keys(OBJETS));
+    const choixObjets=api.melanger(disponibles.size?[...disponibles]:Object.keys(OBJETS));
     let kObjet = 0;
     const prendreObjets = () => [0, 1, 2].map(() => choixObjets[(kObjet++) % choixObjets.length]);
 
@@ -227,7 +246,7 @@ export default {
     });
 
     // ---------- Renardeau, à gauche du tableau, sous le cadre
-    renard.groupe.position.set(-1.15, 0, 0.6);
+    renard.groupe.position.set(-.94, 0, 0.6);
     renard.groupe.scale.setScalar(0.75);
     renard.groupe.rotation.y = 0;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Talk_with_Hands_Open' });
@@ -253,12 +272,14 @@ export default {
     };
 
     api.touchable(renard.groupe, () => {
-      if (ouvert) { api.dire('Portrait, paysage ou nature morte ?'); api.jouer('Talk_with_Right_Hand_Open'); }
+      if(ouvert){
+        const indice=indiceObservation(tableaux[manche].type);hud.question('Indice : '+indice);api.dire(indice);api.jouer('Talk_with_Right_Hand_Open');
+      }
     });
 
     const finir = () => {
       hud.question(null);
-      hud.consigne('');
+      hud.consigne('');api.boutons([]);
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
       api.dire(`${juste} sur ${N} ! Portrait, paysage, nature morte : tu sais les reconnaître.`);
       api.terminer(juste >= 8 ? 3 : juste >= 5 ? 2 : 1, `${juste} sur ${N} ! Portrait, paysage, nature morte : tu sais les reconnaître.`);
@@ -274,7 +295,7 @@ export default {
       if (manche > 0) {
         renard.groupe.rotation.y = Math.PI / 2;
         api.jouer('Walking');
-        api.tween(renard.groupe.position, { x: t.X - 1.15 }, 1.6, 'entreeSortie');
+        api.tween(renard.groupe.position, { x: t.X - .94 }, 1.6, 'entreeSortie');
         await api.tween(cam, { x: t.X }, 1.6, 'entreeSortie');
         renard.groupe.rotation.y = 0;
       }
@@ -289,6 +310,7 @@ export default {
       ouvert = false;
       const t = tableaux[manche];
       hud.temps((manche + 1) / N);
+      t.g.userData.cartel(type===t.type?'✓ OBSERVÉ':'→ À REVOIR',type===t.type?'#2E8B57':'#E8731A');
       if (type === t.type) {
         hud.score(++juste);
         exposer();
@@ -318,7 +340,7 @@ export default {
     api.apres(8, nouvelle);
 
     return () => {
-      viser();
+      focus.position.x=cam.x;viser();
     };
   },
 };

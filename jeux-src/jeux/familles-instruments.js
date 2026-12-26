@@ -4,12 +4,12 @@
 // famille avec trois gros boutons (ou en touchant une caisse) : cordes, vents ou percussions.
 // L'instrument vole ensuite dans la bonne caisse. Une erreur est toujours expliquée.
 // Pas de chrono, pas de vies. Aucun personnage n'est dessiné en code : seul Renardeau est un modèle 3D.
-const FAMILLES = [
+export const FAMILLES = [
   { id: 'cordes', nom: 'Cordes', couleur: '#E8731A', classe: 'texte', emoji: '🎻' },
   { id: 'vents', nom: 'Vents', couleur: '#2864B7', classe: 'bleu texte', emoji: '🎺' },
   { id: 'percussions', nom: 'Percussions', couleur: '#2E8B57', classe: 'vert texte', emoji: '🥁' },
 ];
-const INSTRUMENTS = [
+export const INSTRUMENTS = [
   { id: 'guitare', nom: 'la guitare', Nom: 'La guitare', famille: 'cordes', taille: 1.7, fait: 'La guitare a six cordes. On les pince avec les doigts et elles vibrent.' },
   { id: 'violon', nom: 'le violon', Nom: 'Le violon', famille: 'cordes', taille: 1.5, fait: 'Le violon a quatre cordes. On les frotte avec un archet et elles vibrent.' },
   { id: 'harpe', nom: 'la harpe', Nom: 'La harpe', famille: 'cordes', taille: 1.7, fait: 'La harpe a beaucoup de cordes. On les pince avec les doigts.' },
@@ -23,7 +23,11 @@ const INSTRUMENTS = [
 ];
 const MANCHES = 8;
 const IDEE = 'Un instrument fait du son quand quelque chose vibre. On pince ou frotte les cordes, on souffle dans les vents, on frappe ou secoue les percussions.';
-const CLE = '__familles-instruments';
+const CLE='__familles-instruments';
+export function tirerInstruments(melanger){
+  const parFamille=FAMILLES.flatMap(f=>melanger(INSTRUMENTS.filter(n=>n.famille===f.id)).slice(0,2));
+  return melanger([...parFamille,...melanger(INSTRUMENTS.filter(n=>!parFamille.includes(n))).slice(0,MANCHES-parFamille.length)]);
+}
 
 export default {
   id: 'familles-instruments',
@@ -244,6 +248,19 @@ export default {
     estrade.position.set(0, 0.015, 0);
     estrade.receiveShadow = true;
     scene.add(estrade);
+    // Instrumentarium : fond boisé de salle de musique, panneaux acoustiques et frise.
+    scene.background=new THREE.Color('#E7E1D8');
+    boite(scene,11,6,.12,0,3,-2.5,M('#D4C1A3'));
+    for(const x of [-2.7,2.7]){
+      boite(scene,1.08,4.0,.13,x,2.25,-2.23,M('#23324A'));
+      for(let k=0;k<8;k++)boite(scene,.86,.20,.10,x,.65+k*.45,-2.08,M(k%2?'#C19A63':'#E3C79A'));
+    }
+    for(let i=0;i<17;i++)boite(scene,.024,.012,4.6,-3.15+i*.39,.024,.2,MB('#BC9467'));
+    boite(scene,6.6,.12,.15,0,4.15,-2.13,M('#8A5A33'));
+    for(let i=0;i<12;i++){
+      const n=new THREE.Mesh(new THREE.SphereGeometry(.055,8,6),M(FAMILLES[i%3].couleur));
+      n.position.set(-2.2+i*.4,4.28,-2.02);scene.add(n);
+    }
 
     const SOCLE = { x: 0.55, z: 0, haut: 0.82 };
     const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.78, 0.7, 32), M('#D9CDB8'));
@@ -258,18 +275,16 @@ export default {
       const c = document.createElement('canvas');
       c.width = 512; c.height = 160;
       const x = c.getContext('2d');
-      x.fillStyle = '#FFF8EC';
-      x.fillRect(0, 0, 512, 160);
-      let px = 96;
-      x.font = `bold ${px}px sans-serif`;
-      while (x.measureText(texte).width > 470 && px > 30) { px -= 4; x.font = `bold ${px}px sans-serif`; }
-      x.fillStyle = couleur;
-      x.textAlign = 'center';
-      x.textBaseline = 'middle';
-      x.fillText(texte, 256, 84);
-      const t = new THREE.CanvasTexture(c);
-      t.colorSpace = THREE.SRGBColorSpace;
-      return new THREE.Mesh(new THREE.PlaneGeometry(0.92, 0.29), new THREE.MeshBasicMaterial({ map: t }));
+      const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;
+      const mesh=new THREE.Mesh(new THREE.PlaneGeometry(.92,.29),new THREE.MeshBasicMaterial({map:t}));
+      mesh.userData.maj=n=>{
+        x.fillStyle='#FFF8EC';x.fillRect(0,0,512,160);
+        let px=72;x.font='bold '+px+'px sans-serif';
+        while(x.measureText(texte).width>470&&px>30){px-=4;x.font='bold '+px+'px sans-serif';}
+        x.fillStyle=couleur;x.textAlign='center';x.textBaseline='middle';x.fillText(texte,256,57);
+        x.fillStyle='#23324A';x.font='bold 43px sans-serif';x.fillText(n+' rangé'+(n>1?'s':''),256,124);
+        t.needsUpdate=true;
+      };mesh.userData.maj(0);return mesh;
     };
 
     const caisses = FAMILLES.map((f, i) => {
@@ -287,7 +302,7 @@ export default {
       g.position.set(x, 0, z);
       scene.add(g);
       api.touchable(g, () => choisir(i));
-      return { g, x, z };
+      return {g,x,z,eti,n:0};
     });
 
     renard.groupe.position.set(-1.75, 0, 0.3);
@@ -298,14 +313,14 @@ export default {
       if (ouvert && tirage[manche]) { api.dire(question(tirage[manche])); api.jouer('Talk_with_Hands_Open'); }
     });
 
-    api.boutons(FAMILLES.map((f, i) => ({ html: `${f.emoji}<br>${f.nom}`, classe: f.classe, action: () => choisir(i), touche: String(i + 1) })));
+    api.boutons([...FAMILLES.map((f,i)=>({html:f.emoji+'<br>'+f.nom,classe:f.classe,action:()=>choisir(i),touche:String(i+1)})),
+      {html:'💡 Indice',classe:'encre texte',action:()=>indice(),touche:'h'}]);
 
     // ---------- tirage : deux instruments de chaque famille au moins, puis deux au hasard
-    const parFamille = FAMILLES.flatMap((f) => api.melanger(INSTRUMENTS.filter((n) => n.famille === f.id)).slice(0, 2));
-    const reste = api.melanger(INSTRUMENTS.filter((n) => !parFamille.includes(n))).slice(0, MANCHES - parFamille.length);
-    const tirage = api.melanger([...parFamille, ...reste]);
+    const tirage=tirerInstruments(api.melanger);
 
     let manche = -1, juste = 0, ouvert = false, bon = -1, temps = 0, courant = null;
+    const indice=()=>{if(!ouvert||!tirage[manche])return;const inst=tirage[manche];hud.question('Indice : '+inst.fait);api.dire('Indice : '+inst.fait);api.jouer('Talk_with_Right_Hand_Open');};
     const question = (inst) => `Dans quelle famille ranges-tu ${inst.nom} ?`;
 
     const projeter = (x, y, z) => {
@@ -314,7 +329,7 @@ export default {
     };
     const exposer = () => {
       window[CLE] = {
-        ouvert, manche, bon, juste,
+        ouvert,manche,bon,juste,ranges:caisses.map(c=>c.n),
         caisses: caisses.map((c) => projeter(c.x, 0.3, c.z + 0.4)),
         instrument: projeter(SOCLE.x, SOCLE.haut + 0.7, SOCLE.z),
       };
@@ -329,7 +344,7 @@ export default {
           api.tween(g.scale, { x: 0.32, y: 0.32, z: 0.32 }, 0.5, 'sortie'),
         ]);
         await api.tween(g.position, { y: 0.35 }, 0.25, 'entreeSortie');
-        scene.remove(g);
+        scene.remove(g);api.intouchable(g);c.eti.userData.maj(++c.n);
         api.etinceler(new THREE.Vector3(c.x, 0.8, c.z), FAMILLES[i].couleur);
         await api.tween(c.g.scale, { y: 1.15 }, 0.12, 'sortie');
         await api.tween(c.g.scale, { y: 1 }, 0.5, 'elastique');
@@ -337,7 +352,7 @@ export default {
     };
 
     const finir = () => {
-      hud.question(null);
+      hud.question(null);api.boutons([]);
       hud.consigne('');
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
       const s = juste > 1 ? 's' : '';
@@ -357,7 +372,7 @@ export default {
       g.scale.setScalar(0.01);
       scene.add(g);
       api.tween(g.scale, { x: 1, y: 1, z: 1 }, 0.5, 'rebond');
-      courant = g;
+      courant=g;api.touchable(g,indice);
       hud.consigne(`Instrument ${manche + 1} / ${MANCHES} — choisis sa famille`);
       hud.question(question(inst));
       api.dire(question(inst));
@@ -367,13 +382,12 @@ export default {
     };
 
     const choisir = (i) => {
-      if (!ouvert || i < 0 || manche < 0 || manche >= MANCHES) return;
+      if(!ouvert||i<0||i>=FAMILLES.length||manche<0||manche>=MANCHES)return;
       ouvert = false;
       const inst = tirage[manche];
       const fam = FAMILLES[bon];
       const verbe = inst.pluriel ? 'sont' : 'est';
-      const g = courant;
-      courant = null;
+      const g=courant;api.intouchable(g);courant=null;
       hud.temps((manche + 1) / MANCHES);
       if (i === bon) {
         hud.score(++juste);

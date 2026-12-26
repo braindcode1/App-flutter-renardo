@@ -5,6 +5,9 @@
 // Certaines manches demandent seulement de prévoir le sens de la roue bleue.
 // L'idée : deux roues dentées qui se touchent tournent dans des sens contraires.
 // Les roues sont dessinées en code (formes three.js). Pas de chrono, pas de vies.
+import { atelierTechnique } from '../decor-technique-studio.js';
+import { materiauGrain } from '../decor-sciences-studio.js';
+import { enseigne } from '../decor-studio.js';
 const MANCHES = 8;
 const IDEE = 'Deux roues dentées qui se touchent tournent dans des sens contraires.';
 const TYPES = ['placer', 'placer', 'predire', 'placer', 'predire', 'placer', 'predire', 'placer'];
@@ -21,15 +24,15 @@ export default {
   id: 'engrenages',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    atelierTechnique(api,'ATELIER DES ENGRENAGES','engrenages');
     api.cadrer({ debout: [[0, 3.2, 12.5], [0, 3.0, 0]], couche: [[0, 3.0, 12], [0, 2.6, 0]] });
 
     // ---------- le panneau (dessiné en code)
-    const panneau = new THREE.Mesh(new THREE.BoxGeometry(5.8, 4.0, 0.2), new THREE.MeshLambertMaterial({ color: '#FFF8EC' }));
+    const panneau = new THREE.Mesh(new THREE.BoxGeometry(5.8, 4.0, 0.2), materiauGrain(THREE,'#e1d4b7','#ab9b7a','grain',4,3));
     panneau.position.set(0, 3.6, -0.4);
     panneau.receiveShadow = true;
     scene.add(panneau);
-    const bois = new THREE.MeshLambertMaterial({ color: '#1F5B45' });
+    const bois = materiauGrain(THREE,'#567262','#314e42','bois');
     for (const [l, h, x, y] of [[6.0, 0.15, 0, 5.6], [6.0, 0.15, 0, 1.6], [0.15, 4.1, -2.95, 3.6], [0.15, 4.1, 2.95, 3.6]]) {
       const b = new THREE.Mesh(new THREE.BoxGeometry(l, h, 0.3), bois);
       b.position.set(x, y, -0.35);
@@ -42,6 +45,10 @@ export default {
       scene.add(pied);
     }
 
+    enseigne(THREE,scene,'MOTEUR',X0,5.12,-.22,1.35,.30,'#a45a29');
+    enseigne(THREE,scene,'SORTIE',X1,5.12,-.22,1.35,.30,'#386483');
+    const visMat=new THREE.MeshStandardMaterial({color:'#8c958c',metalness:.57,roughness:.40});
+    for(const x of [-2.82,2.82])for(const y of [1.73,5.47]){const vis=new THREE.Mesh(new THREE.CylinderGeometry(.065,.065,.09,8),visMat);vis.rotation.x=Math.PI/2;vis.position.set(x,y,-.09);scene.add(vis);}
     // ---------- une roue dentée : N dents (proportionnel au rayon), une dent centrée sur l'angle 0
     const fabriquer = (R, couleur) => {
       const N = Math.round(R * 20);
@@ -67,10 +74,10 @@ export default {
           forme.holes.push(t);
         }
       }
-      const geo = new THREE.ExtrudeGeometry(forme, { depth: 0.16, bevelEnabled: false, curveSegments: 10 });
+      const geo = new THREE.ExtrudeGeometry(forme, { depth:.15,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:2,curveSegments:10 });
       geo.translate(0, 0, -0.08);
       const g = new THREE.Group();
-      const corps = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: couleur }));
+      const corps = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({color:couleur,metalness:.35,roughness:.45}));
       corps.castShadow = true;
       g.add(corps);
       const moyeu = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.28, 20), new THREE.MeshLambertMaterial({ color: '#23324A' }));
@@ -181,7 +188,8 @@ export default {
 
     api.touchable(renard.groupe, () => { if (ouvert) { api.dire(phrase); api.jouer('Talk_with_Hands_Open'); } });
 
-    const exposer = () => { window.__engrenages = { ouvert, manche, type, bon, faux }; };
+    let controles=[];
+    const exposer = () => { controles.forEach(b=>b.disabled=!ouvert);window.__engrenages = { ouvert, manche, type, bon, faux }; };
 
     const finir = () => {
       ouvert = false;
@@ -215,7 +223,7 @@ export default {
         faux = voulu === sens0 ? 1 : 0;
         hud.question('La roue bleue doit tourner comme la flèche verte. Combien de roues au milieu ?');
         phrase = `Mets des roues au milieu. La roue bleue doit tourner ${mot(voulu)}.`;
-        api.boutons([1, 2, 3].map((k) => ({ html: `${k} ${roue(k)}`, classe: 'texte', action: () => choisirPlacer(k) })));
+        controles=api.boutons([1, 2, 3].map((k) => ({ html: `${k} ${roue(k)}`, classe: 'texte', action: () => choisirPlacer(k) })));
       } else {
         tourne = false;
         const k = comptes.shift();
@@ -225,11 +233,12 @@ export default {
         faux = 1 - bon;
         hud.question('La roue orange va tourner comme sa flèche. Et la roue bleue : ↻ ou ↺ ?');
         phrase = `La roue orange va tourner ${mot(sens0)}. Dans quel sens tournera la roue bleue ?`;
-        api.boutons([
+        controles=api.boutons([
           { html: '↻', classe: 'vert', action: () => choisirPredire(HORAIRE) },
           { html: '↺', classe: 'bleu', action: () => choisirPredire(ANTI) },
         ]);
       }
+      controles.forEach(b=>b.disabled=true);
       api.dire(phrase);
       api.jouer('Talk_with_Hands_Open');
       ouvrir();
@@ -251,6 +260,7 @@ export default {
       exposer();
       hud.temps((manche + 1) / MANCHES);
       placer(k);
+      hud.consigne(`${k+2} roues en tout · Observe leur sens`);
       const res = sensFinal(k);
       if (res === voulu) {
         let t = `Bravo ! Avec ${k} ${roue(k)} au milieu, la roue bleue tourne ${mot(res)}.`;

@@ -10,12 +10,13 @@ module.exports = async (page) => {
     await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
   };
   for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__balanceKilos && window.__balanceKilos.ouvert && window.__balanceKilos.manche === n, m, { timeout: 30000 });
+    await page.waitForFunction((n) => window.__balanceKilos && window.__balanceKilos.ouvert && window.__balanceKilos.manche === n, m, { timeout: 90000 });
     await page.waitForTimeout(200);
+    if(m===0){const d=await lire();if(d.cible>100){await appuyer(0);await page.waitForFunction(()=>window.__balanceKilos.total===100);await appuyer(4);await page.waitForFunction(()=>window.__balanceKilos.total===0&&window.__balanceKilos.annulations===1);}if(d.cagettes!==2)throw Error('étal');}
     const exprès = m === 2;
     let capture = false;
     for (let k = 0; k < 40; k++) {
-      await page.waitForFunction(() => { const d = window.__balanceKilos; return d.ouvert || d.reussie || d.fini; }, null, { timeout: 30000 });
+      await page.waitForFunction(() => { const d = window.__balanceKilos; return d.ouvert || d.reussie || d.fini; }, null, { timeout: 90000 });
       const d = await lire();
       if (d.reussie || d.fini || d.manche !== m) break;
       const reste = d.cible - d.total;

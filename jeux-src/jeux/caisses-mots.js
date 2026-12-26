@@ -3,9 +3,10 @@
 // dans la caisse des noms (orange, une boîte officielle), des verbes (verte, une flèche dessinée) ou des adjectifs
 // (bleue, une étoile officielle). Erreur : l'étiquette revient et Renardeau donne une phrase-test. Pas de chrono.
 // Mots tirés des leçons 103 à 108 ; images /images/fr-<nom>.webp montrées seulement avec leur nom.
+import { decorMarche } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, rebondir, majuscule } from './francais.js';
 
-const IDEE = 'Les mots se rangent en classes : le nom désigne, le verbe dit l\'action, l\'adjectif dit comment c\'est.';
+const IDEE = 'Les mots se rangent en classes : le nom désigne, le verbe dit souvent une action ou un état, l\'adjectif dit comment c\'est.';
 const CONSIGNE = 'Range chaque mot dans sa caisse : les noms, les verbes ou les adjectifs !';
 const RAPPEL = 'Dans la caisse des noms : des animaux, des personnes, des objets, des sentiments. Un nom avec une majuscule, comme Marseille, est un nom propre.';
 
@@ -44,6 +45,7 @@ const MOTS = [
   ['sévère', 2, 'Sévère dit comment est l\'ogre : un ogre sévère. C\'est un adjectif.'],
   ['invisible', 2, 'Invisible dit comment c\'est : on ne le voit pas. C\'est un adjectif.'],
 ];
+const CONTEXTES = {chat:'Le chat dort.',poule:'La poule picore.',maison:'La maison est grande.',trousse:'Ma trousse est bleue.',ardoise:'Mon ardoise est propre.',peur:'La peur disparaît.',ami:'Mon ami arrive.',lapin:'Le lapin saute.',ballon:'Le ballon roule.',Marseille:'Nous visitons Marseille.',Léa:'Léa sourit.',chanter:'Elle aime chanter.',dormir:'Il veut dormir.',coller:'Je vais coller le papier.',parle:'Léo parle doucement.',miaule:'Le chat miaule.',roule:'Le ballon roule.',plier:'Il faut plier la feuille.',rire:'Nous allons rire.',petit:'Un petit chat dort.',grande:'Une grande maison.',rond:'Le ballon est rond.',lourd:'Un sac lourd.',léger:'Le sac est léger.',rusé:'Un renard rusé.',sévère:'Une voix sévère.',invisible:'Un objet invisible.'};
 const PARTIE = [5, 5, 4]; // 14 mots : 5 noms, 5 verbes, 4 adjectifs
 
 export default {
@@ -74,6 +76,7 @@ export default {
       etal.add(bande);
     }
     scene.add(etal);
+    decorMarche(api);
     renard.groupe.position.set(-1.85, 0, -1.75);
     renard.groupe.scale.setScalar(1.15);
 
@@ -93,6 +96,7 @@ export default {
       const titre = o.panneau(c.titre, { l: 1.26, h: 0.46, px: 110, fond: CHARTE.creme });
       titre.position.set(0, 0.42, 0.51);
       g.add(titre);
+      g.userData.titre=titre;g.userData.total=0;
       // le petit signe de la caisse
       let signe;
       if (k === 0) signe = api.copie('boite-fermee');
@@ -127,7 +131,7 @@ export default {
 
     const p = partie(api, { total: PARTIE.reduce((a, b) => a + b, 0), seuils: [12, 8] });
     let courant = null;
-    const ecouter = () => { if (courant) void p.dire(courant, { afficher: false, attendre: false }); };
+    const ecouter = () => { if (courant) void p.dire(CONTEXTES[courant], { afficher: false, attendre: false }); };
     api.touchable(etiquette, ecouter);
     caisses.forEach((c, k) => api.touchable(c, () => p.choisir(k)));
     const extra = [{ html: '🔊', classe: 'violet', action: ecouter, touche: ' ' }];
@@ -148,12 +152,13 @@ export default {
         if (img) image.material = imgs[img];
         await api.tween(etiquette.position, { x: X_ETIQ }, 0.6, 'sortie');
         hud.consigne(`Mot ${n + 1} / ${tirage.length} — dans quelle caisse ?`);
-        hud.question(null);
-        void p.dire(mot, { afficher: false, attendre: false });
+        hud.question(`Dans « ${CONTEXTES[mot]} », classe « ${mot} ».`);
+        void p.dire(CONTEXTES[mot], { afficher: false, attendre: false });
         p.compter(await p.demander({
           choix: CLASSES.map((c) => ({ texte: c.nom, classe: c.classe })), bon: k, points: X.map((x) => o.ecran(new THREE.Vector3(x, 0.5, 1.4))), extra,
           quandBon: async (i) => {
             const cible = caisses[i].position;
+            const d=caisses[i].userData;d.titre.userData.ecrire(`${CLASSES[i].titre} · ${++d.total}`);
             await api.tween(etiquette.position, { x: cible.x, y: 2.4, z: 0.6 }, 0.35, 'sortie');
             await Promise.all([
               api.tween(etiquette.position, { y: 0.5, z: cible.z }, 0.3, 'entreeSortie'),
@@ -168,11 +173,12 @@ export default {
             await api.tween(etiquette.position, { x: X[i] * 0.6, y: 1.1 }, 0.25, 'sortie');
             await api.tween(etiquette.position, { x: X_ETIQ, y: Y_ETIQ }, 0.35, 'rebond');
             await p.dire(test);
+            hud.question(`Dans « ${CONTEXTES[mot]} », classe « ${mot} ».`);
           },
         }));
         tableau.visible = false;
       }
-      p.finir((j) => `${j} mot${j > 1 ? 's' : ''} sur ${tirage.length} bien rangé${j > 1 ? 's' : ''} du premier coup. Le nom désigne, le verbe dit l'action, l'adjectif dit comment c'est !`);
+      p.finir((j) => `${j} mot${j > 1 ? 's' : ''} sur ${tirage.length} bien rangé${j > 1 ? 's' : ''} du premier coup. Le nom désigne, le verbe indique une action ou un état, l'adjectif dit comment c'est !`);
     });
 
     let t = 0;

@@ -5,7 +5,7 @@
 // La réponse vient du temps de chaque phrase, noté dans les données. Une erreur est toujours expliquée.
 // Pas de chrono, pas de vies. Le train, les rails et les quais sont des formes simples three.js. La montre est un objet animé officiel.
 
-const PHRASES = [
+export const PHRASES = [
   // présent → Aujourd'hui
   { p: 'Je joue au ballon.', v: 'joue', t: 'present' },
   { p: 'La petite fille veut boire un chocolat.', v: 'veut', t: 'present' },
@@ -39,7 +39,7 @@ const PHRASES = [
   { p: 'Vous direz merci.', v: 'direz', t: 'futur' },
 ];
 // le quai de chaque temps : 0 = Hier, 1 = Aujourd'hui, 2 = Demain
-const QUAI_DU_TEMPS = { imparfait: 0, pc: 0, present: 1, futur: 2 };
+export const QUAI_DU_TEMPS = { imparfait: 0, pc: 0, present: 1, futur: 2 };
 const QUAIS = [
   { x: -2.2, nom: 'Hier', sous: 'passé', couleur: '#7754BC', classe: 'violet texte' },
   { x: 0, nom: "Aujourd'hui", sous: 'présent', couleur: '#E8731A', classe: 'texte' },
@@ -51,7 +51,7 @@ const ZQ = -1.4; // bout des voies, au pied des quais
 const IDEE = "Le verbe change selon le moment de l'action. Hier, c'est le passé, aujourd'hui le présent, demain le futur.";
 
 /** L'explication, toujours vraie, calculée à partir du temps de la phrase. */
-function explication(ph) {
+export function explication(ph) {
   const v = `« ${ph.v} »`;
   if (ph.t === 'present') return `${v} : c'est le présent. L'action se passe maintenant : quai Aujourd'hui.`;
   if (ph.t === 'imparfait') return `${v} : c'est l'imparfait, un temps du passé : quai Hier.`;
@@ -59,10 +59,11 @@ function explication(ph) {
   return `${v} : c'est le futur. L'action viendra plus tard : quai Demain.`;
 }
 
+export function trainsEquilibres(melange){return melange(['present','imparfait','futur'].flatMap(t=>melange(PHRASES.filter(p=>p.t===t)).slice(0,2)).concat(['avoir','être'].map(aux=>melange(PHRASES.filter(p=>p.t==='pc'&&p.aux===aux))[0])));}
 export default {
   id: 'gare-des-temps',
   async creer(api) {
-    const { THREE, scene, renard, hud } = api;
+    const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
     api.cadrer({ debout: [[0, 6.5, 13.5], [0, 1.2, -0.5]], couche: [[0, 5, 12.5], [0, 1.2, -0.5]] });
 
@@ -155,6 +156,11 @@ export default {
       return support;
     });
 
+    // Halle de gare : verrière, poteaux, horloge du hall et feux d'aiguillage.
+    const hall=boite(7.5,.18,2.8,'#334958');hall.position.set(0,3.7,-3.15);scene.add(hall);
+    const bande=boite(7.5,.29,.12,'#BEA677');bande.position.set(0,3.52,-1.76);scene.add(bande);
+    for(const x of [-3.35,3.35]){const col=boite(.16,3.5,.16,'#516979');col.position.set(x,1.75,-1.9);scene.add(col);}
+    const signal=QUAIS.map(q=>{const t=new THREE.Mesh(new THREE.SphereGeometry(.13,12,8),new THREE.MeshLambertMaterial({color:'#BFC9D1'}));t.position.set(q.x,3.02,-2.8);scene.add(t);return t;});
     // ---------- le train (locomotive + wagon), dessiné en code ; il regarde vers +x
     const train = new THREE.Group();
     const loco = boite(1.2, 0.7, 0.8, '#C0392B');
@@ -193,11 +199,11 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     const montre = await api.objet('montre', { taille: 0.8, position: [-2.3, 0, 3.7], tourne: 0.35, toucher: true });
 
-    const tirage = api.melanger(['present', 'imparfait', 'pc', 'futur']
-      .flatMap((t) => api.melanger(PHRASES.filter((p) => p.t === t)).slice(0, 2)));
+    const tirage=trainsEquilibres(api.melanger);
     let manche = -1, juste = 0, ouvert = false, bon = -1, fini = false;
 
-    const exposer = () => { window.__gareDesTemps = { ouvert, manche, bon, fini }; };
+    const exposer = () => { window.__gareDesTemps = { ouvert, manche, bon, fini, phrase:tirage[manche], tirage, points:panneaux.map(p=>{const v=p.position.clone().project(camera);return [(v.x+1)*innerWidth/2,(1-v.y)*innerHeight/2];}) }; };
+    panneaux.forEach((p,i)=>api.touchable(p,()=>choisir(i)));
 
     api.touchable(renard.groupe, () => {
       if (ouvert) { api.dire(tirage[manche].p); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -222,6 +228,7 @@ export default {
       manche++;
       if (manche >= MANCHES) return finir();
       const ph = tirage[manche];
+      signal.forEach(t=>t.material.color.set("#BFC9D1"));
       ecriteau.userData.ecrire([ph.v]);
       train.scale.set(1, 1, 1);
       train.rotation.set(0, 0, 0);
@@ -254,6 +261,7 @@ export default {
       exposer();
       const ph = tirage[manche];
       const bien = i === bon;
+      signal[bon].material.color.set("#2E8B57");if(!bien)signal[i].material.color.set("#C0392B");
       const expl = explication(ph);
       hud.temps((manche + 1) / MANCHES);
       hud.question(expl);

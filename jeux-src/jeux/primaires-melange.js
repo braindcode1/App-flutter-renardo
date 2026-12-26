@@ -35,6 +35,11 @@ export default {
     tapis.position.set(0, 0.015, 0.5);
     tapis.receiveShadow = true;
     scene.add(tapis);
+    // Palette de pastilles colorées, rappel de l'atelier des peintres.
+    const pastilles=[];
+    for(const [i,c] of ['#d3584e','#efd36c','#4f83c9','#e58b48','#5da86b','#9469ba'].entries()){
+      const p=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,.025,16),new THREE.MeshLambertMaterial({color:c}));p.position.set(i<3?-2.8:2.8,.028,1.3+(i%3)*.65);scene.add(p);pastilles.push(p);
+    }
 
     /** Petite étiquette écrite (texture dessinée en code). */
     const etiquette = (texte, l, h) => {
@@ -205,14 +210,14 @@ export default {
       return t;
     };
     const tirage = tirer();
-    let manche = -1, juste = 0, ouvert = false, occupe = false, choix = [];
+    let manche = -1, juste = 0, ouvert = false, occupe = false, choix = [],reprise=false,reprises=0;
     const vols = [];
     const geoGoutte = new THREE.SphereGeometry(0.26, 20, 14);
 
     const exposer = () => {
       camera.updateMatrixWorld();
       window['__primaires-melange'] = {
-        ouvert, occupe, manche, choix: choix.length,
+        ouvert, occupe, manche, choix: choix.length,reprise,reprises,pastilles:pastilles.length,
         bons: manche >= 0 && manche < MANCHES ? MELANGES[tirage[manche]].pots.map((c) => POTS.indexOf(c)) : [],
         points: pots.map((p) => {
           const v = new THREE.Vector3(p.x, 0.5, p.z).project(camera);
@@ -270,7 +275,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      choix = [];
+      reprise=false;choix = [];
       for (const p of pots) { p.anneau.visible = false; p.anneauMat.color.set('#F2B33D'); }
       // on vide le bocal
       if (peinture.visible) api.tween(peinture.scale, { y: 0.001 }, 0.4, 'entreeSortie').then(() => { if (!choix.length) peinture.visible = false; });
@@ -292,7 +297,7 @@ export default {
       const phrase = `${cap(a)} et ${b}, ça fait ${m.article}.`;
       hud.consigne(`${cap(a)} + ${b} = ${m.nom}`);
       if (m === cible) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau(`Bravo, ${m.nom} !`, '#2E8B57', 1200);
         hud.question(phrase);
         api.dire(`Bravo ! ${phrase}`);
@@ -313,7 +318,7 @@ export default {
           p.anneauMat.color.set('#2E8B57');
           if (bon) api.tween(p.g.position, { y: 0.4 }, 0.25, 'sortie').then(() => api.tween(p.g.position, { y: 0 }, 0.45, 'rebond'));
         }
-        api.apres(6, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{choix=[];for(const p of pots){p.anneau.visible=false;p.anneauMat.color.set('#F2B33D');}peinture.visible=false;peinture.scale.y=.001;hud.question('Réessaie : '+questionManche());api.dire('Refais le mélange avec les deux bonnes couleurs.');ouvert=true;exposer();});}else api.apres(6,nouvelle);
       }
     };
 

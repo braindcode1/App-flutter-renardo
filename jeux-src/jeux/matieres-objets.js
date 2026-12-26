@@ -3,15 +3,15 @@
 // touche le matériau dont il est fait (bois, métal, plastique, tissu). Le tableau montre l'aspect du matériau.
 import { scenePlanches, partiePlanches, ecrire, vitrine } from '../planches.js';
 
-const MATERIAUX = ['bois', 'métal', 'plastique', 'tissu'];
-const OBJETS = [
+export const MATERIAUX = ['bois', 'métal', 'plastique', 'tissu'];
+export const OBJETS = [
   { id: 'table', nom: 'La table', m: 0, ex: 'Cette table est en bois : le bois vient des arbres.', t: 0.7 },
-  { id: 'cle', nom: 'La clé', m: 1, ex: 'La clé est en métal : c\'est dur et solide, ça ne casse pas.', t: 0.6 },
+  { id: 'cle', nom: 'La clé', m: 1, ex: 'La clé est en métal : il est suffisamment dur pour actionner sa serrure.', t: 0.6 },
   { id: 'pantalon', nom: 'Le pantalon', m: 3, ex: 'Le pantalon est en tissu : c\'est souple et doux.', t: 0.75 },
-  { id: 'bonnet', nom: 'Le bonnet', m: 3, ex: 'Le bonnet est en tissu de laine : il tient chaud.', t: 0.6 },
+  { id: 'bonnet', nom: 'Le bonnet', m: 3, ex: 'Ce bonnet est en textile : ses fibres retiennent de l’air et tiennent chaud.', t: 0.6 },
   { id: 'ciseaux', nom: 'Les lames des ciseaux', m: 1, ex: 'Les lames des ciseaux sont en métal, pour bien couper.', t: 0.6 },
-  { id: 'regle', nom: 'La règle', m: 2, ex: 'Cette règle est en plastique : léger, et il ne rouille pas.', t: 0.65 },
-  { id: 'robot', nom: 'Le robot', m: 1, ex: 'Ce robot est en métal, dur et brillant.', t: 0.7 },
+  { id: 'regle', nom: 'La règle', m: 2, ex: 'Cette règle est en plastique : ce matériau peut être léger et ne rouille pas.', t: 0.65 },
+  { id: 'robot', nom: 'La partie brillante du robot', m: 1, ex: 'Dans ce modèle, les parties brillantes représentent du métal. Un robot peut réunir plusieurs matériaux.', t: 0.7 },
   { id: 'coffre', nom: 'Le coffre', m: 0, ex: 'Ce coffre est fait de planches de bois.', t: 0.65 },
 ];
 function echantillon(g, l, h, m) {
@@ -35,16 +35,35 @@ function echantillon(g, l, h, m) {
 export default {
   id: 'matieres-objets',
   async creer(api) {
-    const decor = scenePlanches(api);
-    const v = vitrine(api);
+    const decor=scenePlanches(api,{fond:'#E5F0E8',herbe:'#B4CFBF'});
+    const {THREE,scene}=api;
+    // FabLab : deux étagères d'échantillons, socle d'observation et signal de résultat.
+    const boite=(w,h,d,x,y,z,c)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshLambertMaterial({color:c}));a.position.set(x,y,z);a.castShadow=a.receiveShadow=true;scene.add(a);return a;};
+    boite(11,7,.14,0,3.5,-1.7,'#DFECE5');
+    for(const x of [-3.1,3.1]){
+      boite(1.55,4.65,.12,x,3.45,-1.50,'#FFF8EC');
+      for(const y of [1.32,2.5,3.7,4.88])boite(1.6,.1,.48,x,y,-1.22,'#1F5B45');
+      for(let k=0;k<4;k++){
+        const c=document.createElement('canvas');c.width=640;c.height=400;
+        echantillon(c.getContext('2d'),640,400,k);const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
+        const card=new THREE.Mesh(new THREE.PlaneGeometry(.98,.61),new THREE.MeshBasicMaterial({map:tex}));
+        card.position.set(x,1.68+k*1.18,-.93);scene.add(card);
+      }
+    }
+    const socle=new THREE.Mesh(new THREE.CylinderGeometry(.63,.75,.13,32),new THREE.MeshLambertMaterial({color:'#3A6C59'}));
+    socle.position.set(.9,2.06,3);socle.receiveShadow=true;scene.add(socle);
+    const ring=new THREE.Mesh(new THREE.TorusGeometry(.61,.025,8,36),new THREE.MeshBasicMaterial({color:'#C7E4D0'}));
+    ring.rotation.x=Math.PI/2;ring.position.set(.9,2.13,3);scene.add(ring);
+    const v = vitrine(api,[.9,2.13,3]);
     const manches = api.melanger(OBJETS).slice(0, 8).map((o) => ({
       question: `${o.nom} : de quoi est-ce fait ?`,
       dire: `Regarde bien. ${o.nom} : de quoi est-ce fait ?`,
       choix: MATERIAUX, bon: o.m, explication: o.ex,
       dessin(g, l, h) { echantillon(g, l, h, -1); },
-      async avant() { await v.montrer('objet', o.id, { taille: o.t }); },
+      async avant() { ring.material.color.set('#C7E4D0'); await v.montrer('objet', o.id, { taille: o.t }); },
       async apres(ok) {
         v.ami?.reagir(ok);
+        ring.material.color.set(ok?'#2E8B57':'#E8731A'); api.etinceler(new THREE.Vector3(.9,2.4,3.15),'#F2B33D');
         decor.effacer(); echantillon(decor.g, 640, 400, o.m); decor.maj();
       },
     }));

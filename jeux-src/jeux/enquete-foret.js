@@ -181,6 +181,8 @@ export default {
     nappe.position.set(0, 0.015, 3.4);
     nappe.receiveShadow = true;
     scene.add(nappe);
+    const carreaux=[];
+    for(let i=0;i<6;i++)for(let j=0;j<4;j++)if((i+j)%2===0){const m=new THREE.Mesh(new THREE.PlaneGeometry(.20,.20),new THREE.MeshBasicMaterial({color:'#e4ae99'}));m.rotation.x=-Math.PI/2;m.position.set(-.6+i*.24,.021,3.04+j*.24);scene.add(m);carreaux.push(m);}
     for (const dx of [-0.35, 0.35]) {
       const bande = new THREE.Mesh(new THREE.PlaneGeometry(0.16, 1.0), new THREE.MeshLambertMaterial({ color: '#FFF8EC' }));
       bande.rotation.set(-Math.PI / 2, 0, 0);
@@ -205,7 +207,7 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // ---------- état
-    let manche = -1, juste = 0, ouvert = false, fini = false, ind = [], k = 0, restants = [0, 1, 2, 3], aEcarter = [], erreurs = 0, etape = 0, courant = '';
+    let manche = -1, juste = 0, ouvert = false, fini = false, ind = [], k = 0, restants = [0, 1, 2, 3], aEcarter = [], erreurs = 0, etape = 0, courant = '',indices=0,indiceDonne=false;
     const point = (i) => {
       const v = new THREE.Vector3(PLACES[i][0], 0.55, PLACES[i][1]).project(camera);
       return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -216,7 +218,7 @@ export default {
         ouvert, fini, manche, indice: k, etape,
         aEcarter: [...aEcarter],
         garder: restants.filter((i) => !aEcarter.includes(i)),
-        restants: [...restants],
+        restants: [...restants],indices,carreaux:carreaux.length,
         points: [0, 1, 2, 3].map(point),
       };
       window.__enqueteForet = e;
@@ -225,10 +227,11 @@ export default {
 
     const redire = () => { if (ouvert && courant) { api.dire(courant); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } };
     api.touchable(renard.groupe, redire);
-    api.boutons([{ html: '🔁 Indice', classe: 'bleu texte', action: redire, touche: ' ' }]);
+    const comparer=()=>{if(!ouvert||indiceDonne||!aEcarter.length)return;indiceDonne=true;indices++;const i=aEcarter[0];hud.question('Compare : observe cet animal et relis l’indice.');api.dire('Observe cet animal et compare avec l’indice.');api.etinceler(new THREE.Vector3(PLACES[i][0],.85,PLACES[i][1]+.3),'#F2B33D');exposer();};
+    api.boutons([{html:'<span style="font-size:18px">🔁 Relire</span>',classe:'bleu texte',action:redire,touche:' '},{html:'<span style="font-size:18px">Comparer</span>',classe:'texte violet',action:comparer}]);
 
     const montrer = () => {
-      const { c, pol } = ind[k];
+      indiceDonne=false;const { c, pol } = ind[k];
       const texte = `Le gourmand ${pol ? c.a : c.pas}.`;
       aEcarter = restants.filter((i) => val(c, S[i]) !== pol);
       courant = `Indice ${k + 1} : ${texte}`;
@@ -267,7 +270,7 @@ export default {
       const lui = info.f ? 'elle' : 'lui';
       if (aEcarter.includes(i)) {
         aEcarter = aEcarter.filter((x) => x !== i);
-        restants = restants.filter((x) => x !== i);
+        restants = restants.filter((x) => x !== i);hud.consigne(`Enquête ${manche+1}/${MANCHES} · ${restants.length} suspects`);
         ecrire(panneaux[i], cap(info.nom), 'ecarte');
         anneaux[i].material.color.set('#9AA3AF');
         amis[i]?.reagir(true);

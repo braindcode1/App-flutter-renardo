@@ -104,7 +104,8 @@ export default {
   id: 'morale-fable',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#b79a78');
+    const solInterieur=new THREE.Mesh(new THREE.PlaneGeometry(18,18),new THREE.MeshLambertMaterial({color:'#b79a78'}));solInterieur.rotation.x=-Math.PI/2;solInterieur.receiveShadow=true;scene.add(solInterieur);
     api.cadrer({ debout: [[0, 3.8, 11], [0, 3.8, 0]], couche: [[0, 3.4, 12.5], [0, 2.9, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -123,6 +124,8 @@ export default {
     scene.add(boite(7.8, 3.8, 0.2, '#2864B7', 0, 4.9, -2.6));
     for (const s of [-1, 1]) scene.add(boite(0.9, 3.8, 0.3, '#C0392B', s * 3.45, 4.9, -2.3));
     scene.add(boite(7.8, 0.6, 0.35, '#C0392B', 0, 6.6, -2.3));
+    const lampions=[];
+    for(let i=0;i<7;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.075,12,8),new THREE.MeshBasicMaterial({color:'#f9ce79'}));m.position.set(-2.8+i*.93,2.97,SCENE_Z+1.41);scene.add(m);lampions.push(m);}
 
     // ---------- accessoires (formes simples)
     const deco = {};
@@ -309,12 +312,12 @@ export default {
       ...FABLES.filter((f) => f.lecon),
       ...api.melanger(FABLES.filter((f) => !f.lecon)).slice(0, MANCHES - 2),
     ]);
-    let manche = -1, juste = 0, ouvert = false, bon = -1, fini = false, choix = [];
+    let manche = -1, juste = 0, ouvert = false, bon = -1, fini = false, choix = [],reprise=false,reprises=0;
 
     const exposer = () => {
       camera.updateMatrixWorld();
       const d = {
-        ouvert, manche, bon, fini,
+        ouvert, manche, bon, fini,reprise,reprises,lampions:lampions.length,
         points: panneaux.map((p) => {
           const v = new THREE.Vector3(0, p.y, PZ + 0.05).project(camera);
           return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -346,7 +349,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= MANCHES) return finir();
       const f = tirage[manche];
       montrer(f);
@@ -373,7 +376,7 @@ export default {
       dessiner(pb, f.bonne, 'bon');
       api.tween(pb.grp.scale, { x: 1.05, y: 1.05, z: 1.05 }, 0.2, 'sortie').then(() => api.tween(pb.grp.scale, { x: 1, y: 1, z: 1 }, 0.4, 'rebond'));
       if (i === bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(new THREE.Vector3(0, pb.y + 0.3, PZ + 0.3));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(nb(`La morale : « ${f.bonne} » ${f.explication}`));
@@ -390,7 +393,7 @@ export default {
         api.dire(`Pas tout à fait. La leçon de cette fable, c'est : ${f.bonne} ${f.explication}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         for (const m of enScene) m.ami?.reagir(false);
-        api.apres(7.5, nouvelle);
+        if(!reprise){reprise=true;api.apres(6,()=>{hud.question('Réessaie : quelle leçon retiens-tu ?');api.dire('Quelle leçon retiens-tu ?');ouvert=true;exposer();});}else api.apres(7.5,nouvelle);
       }
     };
 

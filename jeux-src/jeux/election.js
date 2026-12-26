@@ -57,6 +57,17 @@ export default {
     const boite = (l, h, p, couleur) => new THREE.Mesh(new THREE.BoxGeometry(l, h, p), mat(couleur));
 
     api.foret(false);
+    // Maison commune de la forêt : parquet, montants en bois, frise
+    // tricolore neutre. Des décors non interactifs pour les six étapes.
+    const plancher=new THREE.Mesh(new THREE.PlaneGeometry(18,18),mat('#c5a77f'));
+    plancher.rotation.x=-Math.PI/2;plancher.position.y=.018;plancher.receiveShadow=true;scene.add(plancher);
+    for(let i=0;i<18;i++){const joint=boite(.025,.012,16,'#a68862');joint.position.set(i-8.5,.025,0);scene.add(joint);}
+    const mur=boite(15,8.2,.22,'#f1e7d2');mur.position.set(0,4.1,-3.8);scene.add(mur);
+    for(const x of [-4.7,4.7]){const montant=boite(.36,8,.35,'#b58b5e');montant.position.set(x,4,-3.55);scene.add(montant);}
+    const poutre=boite(15,.32,.5,'#b58b5e');poutre.position.set(0,7.9,-3.5);scene.add(poutre);
+    for(const [j,c] of ['#2864b7','#fff8ec','#c0392b'].entries()){
+      const bande=boite(.46,.20,.08,c);bande.position.set(-.46+j*.46,7.53,-3.4);scene.add(bande);
+    }
     // Caméra horizontale : la « scène » (affiches, isoloir, urne, tableau) est à z = 0, en haut de l'écran ;
     // Renardeau et ce que l'enfant tient en main sont devant, à z = 6, en bas de l'écran.
     api.cadrer({ debout: [[0, 3.4, 12], [0, 3.4, 0]], couche: [[0, 3.6, 13.5], [0, 3.4, 0]] });
@@ -320,16 +331,21 @@ export default {
     /** Attend que l'enfant touche l'une des cibles [nom, objet3D] ; renvoie le nom touché. */
     const toucher = (type, cibles, bon = []) => new Promise((ok) => {
       attente = { type, bon, cibles };
-      for (const [nom, o] of cibles) {
-        api.touchable(o, () => {
-          for (const [, o2] of cibles) api.intouchable(o2);
-          attente = null;
-          ok(nom);
-        });
+      let actif=true;
+      const valider=(nom)=>{
+        if(!actif)return;actif=false;
+        for(const [,o2] of cibles)api.intouchable(o2);
+        api.boutons([]);attente=null;ok(nom);
+      };
+      for (const [nom, o] of cibles) api.touchable(o,()=>valider(nom));
+      // Les quatre candidats sont aussi accessibles au clavier et au doigt
+      // sur les boutons, pendant le tri et le choix des finalistes.
+      if(type==='tas'||type==='finalistes'){
+        api.boutons(cibles.map(([nom],i)=>({html:'<span style="font-size:clamp(12px,3.8vw,18px)">'+parId(nom).nom+'</span>',classe:'texte '+['bleu','','violet','vert'][i],touche:String(i+1),action:()=>valider(nom)})));
       }
     });
     window.__election = () => ({
-      fini: api.etat.fini, etape, score, erreurs, temps: api.etat.temps,
+      fini: api.etat.fini, etape, score, erreurs, temps: api.etat.temps, decor:'maison-commune', accessibles: attente && ['tas','finalistes'].includes(attente.type)?attente.cibles.length:0,
       attend: attente ? attente.type : null,
       bon: attente ? attente.bon : [],
       cibles: attente ? attente.cibles.map(([nom, o]) => {
@@ -512,6 +528,7 @@ export default {
         voix++;
         api.dire(texte);
         api.jouer(PAROLE[i % PAROLE.length]);
+        hud.consigne(`3. Dépouillement · ${i} / ${votes.length} classés`);
         hud.question(`Bulletin ${i + 1} sur ${votes.length} : ${c.civ} ${c.nom}`);
         avant = c;
         const n = await toucher('tas', candidats.map((k) => [k.id, k.colonne]), [c.id]);

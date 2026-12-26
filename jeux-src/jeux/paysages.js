@@ -68,6 +68,13 @@ export default {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
     api.cadrer({ debout: [[0, 4.1, 12.5], [0, 3.75, 0]], couche: [[0, 4.2, 14], [0, 3.9, 0]] });
+    // Office de tourisme : panneau de bois et six tampons du carnet de
+    // voyage. Les images des réponses restent les illustrations officielles.
+    const bois=new THREE.MeshLambertMaterial({color:'#b89869'});
+    const panneau=new THREE.Mesh(new THREE.BoxGeometry(7.7,7.8,.22),new THREE.MeshLambertMaterial({color:'#e4d1ad'}));panneau.position.set(0,4.0,-.55);scene.add(panneau);
+    for(const y of [.35,3.8,7.85]){const traverse=new THREE.Mesh(new THREE.BoxGeometry(8,.20,.25),bois);traverse.position.set(0,y,-.4);scene.add(traverse);}
+    const tampons=IDS.map((_,i)=>{const m=new THREE.Mesh(new THREE.CircleGeometry(.17,24),new THREE.MeshBasicMaterial({color:'#b4b2a1'}));m.position.set(-1.32+i*.53,.22,1.15);scene.add(m);return m;});
+    const visites=new Set();
     renard.groupe.position.set(1.75, 0, 1.6);
     renard.groupe.scale.setScalar(1.3);
     api.jouer('Wave_One_Hand');
@@ -155,13 +162,14 @@ export default {
     if (suite[0] === cibles[cibles.length - 1]) suite.reverse();
     cibles = [...cibles, ...suite];
     const tirages = Object.fromEntries(IDS.map((id) => [id, api.melanger([0, 1, 2])]));
-    let manche = -1, juste = 0, ouvert = false, bon = -1, indice = null;
+    let manche = -1, juste = 0, ouvert = false, bon = -1, indice = null, autre=null, indicesUtilises=0;
 
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     // pour le scénario de test : où toucher, quelle est la bonne carte
-    const exposer = () => { window.__paysages = { ouvert, manche, bon, trio: cartes.map((c) => c.id), points: cartes.map((c) => ecran(new THREE.Vector3(c.x, c.y, 0))) }; };
+    const exposer = () => { window.__paysages = { ouvert, manche, bon, indicesUtilises, visites:visites.size, decor:'carnet-voyage', trio: cartes.map((c) => c.id), points: cartes.map((c) => ecran(new THREE.Vector3(c.x, c.y, 0))) }; };
     const redire = () => { if (ouvert) { dire(indice[0]); api.jouer('Talk_with_Hands_Open'); } };
 
+    const indiceBis=()=>{if(!ouvert||!autre)return;const phrase=autre[0];autre=null;indicesUtilises++;hud.question(nb(phrase));dire(phrase);exposer();};
     const finir = () => {
       hud.question(null);
       hud.consigne('');
@@ -178,6 +186,7 @@ export default {
       const trio = api.melanger([cible, ...api.melanger(IDS.filter((id) => id !== cible)).slice(0, 2)]);
       bon = trio.indexOf(cible);
       indice = PAYSAGES[cible].indices[tirages[cible].pop()];
+      autre = PAYSAGES[cible].indices.find(x=>x!==indice);
       // les cartes se retournent : la nouvelle image arrive quand la carte est de profil
       await Promise.all(cartes.map(async (c, i) => {
         await api.attendre(i * 0.08);
@@ -204,7 +213,8 @@ export default {
       if (!ouvert) return;
       ouvert = false;
       exposer();
-      const p = PAYSAGES[cartes[bon].id];
+      const idBon=cartes[bon].id,p = PAYSAGES[idBon];
+      visites.add(idBon);tampons[IDS.indexOf(idBon)].material.color.set('#2E8B57');
       hud.temps((manche + 1) / MANCHES);
       // les noms s'affichent sous les trois cartes ; la bonne grandit, son cadre devient vert, les autres rapetissent
       cartes.forEach((c, k) => {
@@ -231,7 +241,7 @@ export default {
       }
     };
 
-    api.boutons([{ html: '🔊', classe: 'bleu', action: redire, touche: ' ' }]);
+    api.boutons([{ html: '🔊', classe: 'bleu', action: redire, touche: ' ' },{html:'Autre indice',classe:'texte violet',action:indiceBis,touche:'i'}]);
     exposer();
     // on laisse à Renardeau le temps de dire l'idée du jeu avant le premier indice
     api.apres(4.2, nouvelle);

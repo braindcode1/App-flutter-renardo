@@ -4,16 +4,17 @@
 // pose à l'autre bout, ou le jette dans la benne, et la phrase transformée est relue. Autre bloc : la grue le soulève à
 // peine, la phrase « boite », la voix lit la phrase abîmée et Renardeau explique. Phrases écrites pour le jeu, sur le
 // modèle de la leçon 118. La grue, le quai, la benne et les blocs sont dessinés en code ; les mots aussi.
+import { decorGrue } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, trembler, majuscule } from './francais.js';
 
-const IDEE = 'Le complément circonstanciel peut souvent être déplacé ou supprimé ; le sujet, le verbe et le complément d\'objet, non.';
+const IDEE = 'Un complément circonstanciel indique souvent quand, où ou pourquoi ; on peut souvent le déplacer ou le supprimer.';
 const CONSIGNE = 'Avec la grue, attrape le morceau de phrase qu\'on peut déplacer ou enlever sans abîmer la phrase !';
 
 // blocs, rôle de chaque bloc (cc = complément circonstanciel), phrase après déplacement (phrases 1 à 4) ou après
 // suppression (phrases 5 à 8) : un tableau de blocs par complément circonstanciel, rangé par indice de bloc
 const PHRASES = [
   [['Chaque matin,', 'le boulanger', 'prépare', 'le pain.'], ['cc', 'sujet', 'verbe', 'cod'], { 0: ['Le boulanger', 'prépare', 'le pain', 'chaque matin.'] }],
-  [['Les enfants', 'jouent', 'au ballon', 'dans la cour.'], ['sujet', 'verbe', 'cod', 'cc'], { 3: ['Dans la cour,', 'les enfants', 'jouent', 'au ballon.'] }],
+  [['Les enfants', 'déposent', 'le ballon', 'dans la cour.'], ['sujet', 'verbe', 'cod', 'cc'], { 3: ['Dans la cour,', 'les enfants', 'déposent', 'le ballon.'] }],
   [['En hiver,', 'les oiseaux', 'cherchent', 'des graines.'], ['cc', 'sujet', 'verbe', 'cod'], { 0: ['Les oiseaux', 'cherchent', 'des graines', 'en hiver.'] }],
   [['Léa', 'lit', 'une fable', 'avant de dormir.'], ['sujet', 'verbe', 'cod', 'cc'], { 3: ['Avant de dormir,', 'Léa', 'lit', 'une fable.'] }],
   [['Sous la table,', 'le chat', 'dort.'], ['cc', 'sujet', 'verbe'], { 0: ['Le chat', 'dort.'] }],
@@ -33,7 +34,7 @@ const abimee = (blocs, i) => `${sansPoint(phrase(blocs.filter((_, k) => k !== i)
 const pourquoi = (role, t) => ({
   sujet: `Sans « ${sansPoint(t)} », on ne sait plus qui fait l'action !`,
   verbe: 'Sans le verbe, la phrase ne veut plus rien dire !',
-  cod: `« ${sansPoint(t)} » complète le verbe : il reste à sa place, près du verbe.`,
+  cod: `« ${sansPoint(t)} » complète le verbe : l’enlever ferait perdre une information essentielle.`,
 }[role]);
 
 export default {
@@ -49,6 +50,8 @@ export default {
     const quai = o.boite(14, Y_QUAI + 0.2, 4.2, '#B9BEC6');
     quai.position.set(0, (Y_QUAI - 0.2) / 2, -0.3);
     scene.add(quai);
+    decorGrue(api,quai);
+    const mission=o.panneau('← DÉPLACER →',{l:2.1,h:.42,px:110,fond:'#FFF1D1'});mission.position.set(1.3,4.2,-1.3);scene.add(mission);
     const benne = new THREE.Group();
     const fondB = o.boite(1.3, 0.08, 0.8, CHARTE.or);
     fondB.position.y = 0.04;
@@ -114,17 +117,18 @@ export default {
       let x = -(total * k) / 2;
       return brut.map((w) => { const l = w * k; const c = x + l / 2; x += l + ECART * k; return { l, x: c }; });
     };
-    const poser = (textes, vert = false) => {
+    const poser = (textes, vert = false, accent = -1) => {
       for (const b of blocs) { scene.remove(b.g); api.intouchable(b.g); }
       const places = disposer(textes);
       blocs = textes.map((t, i) => {
         const { l, x } = places[i];
         const g = new THREE.Group();
-        const corps = o.boite(l, H_BLOC, 0.5, vert ? CHARTE.vert : COULEURS[i]);
+        const corps = o.boite(l, H_BLOC, 0.5, (vert && (accent===-1||accent===i)) ? CHARTE.vert : COULEURS[i]);
         corps.position.y = H_BLOC / 2;
         const face = o.panneau(t, { l: l - 0.1, h: H_BLOC - 0.1, px: 120, fond: CHARTE.creme, rayon: 0.1, marge: 0.05 });
         face.position.set(0, H_BLOC / 2, 0.26);
-        g.add(corps, face);
+        const numero=o.panneau(String(i+1),{l:.38,h:.28,px:55,marge:.02,fond:'#FFF4D8',bord:'#795D31',rayon:.07});
+        numero.position.set(0,H_BLOC+.13,.26);g.add(corps, face,numero);
         g.position.set(x, Y_QUAI, Z_BLOCS);
         scene.add(g);
         api.touchable(g, () => p.choisir(i));
@@ -153,14 +157,14 @@ export default {
       for (const [n, [textes, roles, apres]] of PHRASES.entries()) {
         const deplacer = n < DEPLACER;
         if (n === DEPLACER) {
-          benne.visible = true;
+          benne.visible = true;mission.userData.ecrire('ENLEVER');
           await p.dire('Maintenant, la grue enlève le morceau : il part dans la benne !');
         }
         poser(textes);
-        hud.consigne(`Phrase ${n + 1} / ${PHRASES.length} — ${deplacer ? 'quel morceau peut bouger ?' : 'quel morceau peut partir ?'}`);
+        hud.consigne(`Phrase ${n + 1} / ${PHRASES.length} — ${deplacer ? 'quel numéro peut bouger ?' : 'quel numéro peut partir ?'}`);
         await p.dire(phrase(textes));
-        p.compter(await p.demander({
-          choix: textes.map((t, i) => ({ texte: t, classe: BOUTONS[i] })), bon: (i) => roles[i] === 'cc',
+        const reponse=p.demander({
+          choix: textes.map((t, i) => ({ texte: String(i+1), classe: BOUTONS[i] })), bon: (i) => roles[i] === 'cc',
           points: blocs.map((b) => o.ecran(new THREE.Vector3(b.x, Y_QUAI + H_BLOC / 2, Z_BLOCS))),
           quandBon: async (i) => {
             const b = blocs[i];
@@ -182,20 +186,22 @@ export default {
               await Promise.all(blocs.filter((_, k) => k !== i).map((a, k) => api.tween(a.g.position, { x: places[k].x }, 0.4, 'entreeSortie')));
             }
             await remonter();
-            poser(nouveaux, true);
+            poser(nouveaux, true, deplacer?(i===0?nouveaux.length-1:0):-1);
             api.etinceler(new THREE.Vector3(0, Y_QUAI + 1.2, Z_BLOCS));
-            await p.dire(`${phrase(nouveaux)} La phrase garde son sens !`);
+            await p.dire(`${phrase(nouveaux)} La phrase garde son action principale !`);
           },
           quandFaux: async (i) => {
             const b = blocs[i];
             await soulever(b, 0.35);
             await trembler(api, blocs.filter((_, k) => k !== i).map((a) => a.g));
-            await p.dire(`${abimee(textes, i)} Oh non, la phrase est abîmée !`);
+            await p.dire(`${abimee(textes, i)} Il manque une information de la phrase !`);
             await p.dire(pourquoi(roles[i], textes[i]));
             await Promise.all([api.tween(b.g.position, { y: Y_QUAI }, 0.3, 'rebond'), descendreA(Y_QUAI + H_BLOC, 0.3)]);
             await remonter();
           },
-        }));
+        });
+        document.querySelectorAll('#bas button').forEach((btn,i)=>btn.setAttribute('aria-label',textes[i]));
+        p.compter(await reponse);
       }
       p.finir((j) => `${j} phrase${j > 1 ? 's' : ''} sur ${PHRASES.length} réussie${j > 1 ? 's' : ''} du premier coup. Le complément circonstanciel peut souvent être déplacé ou supprimé !`);
     });

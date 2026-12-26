@@ -2,12 +2,13 @@ import 'package:flutter/material.dart';
 
 import 'eleves.dart';
 import 'progres.dart';
+import 'profils.dart';
 
 /// Un personnage de L'école de Riko. Tous ont le même squelette, les mêmes gestes et la même bouche mobile.
 class Personnage {
   const Personnage(this.id, this.nom, this.role, this.matiere, this.couleur);
 
-  /// [id] : assets/3d/profs/`id`.bin et assets/profs/`id`.webp. [matiere] : la classe où il enseigne ; vide pour la direction.
+  /// [id] : assets/3d/profs-mobile/`id`.bin (source : assets/3d/profs/) et assets/profs/`id`.webp. [matiere] : la classe où il enseigne ; vide pour la direction.
   final String id, nom, role, matiere;
   final Color couleur;
   String get image => 'assets/profs/$id.webp';
@@ -59,6 +60,7 @@ abstract final class Equipe {
   static Personnage de(String id) => personnages.followedBy(eleves).firstWhere((p) => p.id == id, orElse: () => personnages.first);
 
   /// Ce que portent les élèves que l'enfant a habillés ; les autres ont leur tenue de départ.
+  static final classeAvatar = ValueNotifier<int>(0);
   static final tenues = ValueNotifier<Map<String, Tenue>>(const {});
   static Tenue tenue(Eleve e) => tenues.value[e.id] ?? e.tenue;
   static String _cleTenue(String id) => 'tenue_${id}_v1';
@@ -66,7 +68,7 @@ abstract final class Equipe {
   /// Un personnage et sa tenue : quand l'un des deux change, sa scène 3D est refaite.
   static String apparence(String id) {
     final p = de(id);
-    return p is Eleve ? '$id ${tenue(p).code}' : id;
+    return p is Eleve ? '$id ${tenue(p).code}${classeAvatar.value == 0 ? '' : ' ${classeAvatar.value}'}' : id;
   }
 
   static Future<void> porter(Progres p, Eleve e, Tenue t) async {
@@ -80,6 +82,7 @@ abstract final class Equipe {
 
   /// À l'ouverture et quand on change d'enfant : chacun garde son guide.
   static void lire(Progres p) {
+    classeAvatar.value = p.niveauScolaire?.index ?? 0;
     final portees = {for (final e in eleves) if (p.prefs.getString(p.cle(_cleTenue(e.id))) case final code?) e.id: Tenue.lire(code, e)};
     if (portees.length != tenues.value.length || portees.entries.any((t) => tenues.value[t.key]?.code != t.value.code)) tenues.value = portees;
     guide.value = de(p.prefs.getString(p.cle(_cle)) ?? 'riko').id;

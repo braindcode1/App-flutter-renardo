@@ -4,6 +4,7 @@
 // Recette des pancakes (activité 85), puis celle du shortbread si l'activité 93 est faite ; « Bake for 20 minutes » :
 // Renardeau fait cuire lui-même, la plaque de biscuits apparaît. Jamais de micro.
 import { outils, partie } from '../anglais.js';
+import { decorCuisine } from '../decor-langues-studio.js';
 
 const OBJETS = {
   'en-a-bowl': ['a bowl', 'le saladier'], 'en-flour': ['flour', 'la farine'], 'en-eggs': ['eggs', 'les œufs'],
@@ -33,7 +34,7 @@ export default {
     const { THREE, scene, renard } = api;
     const k = await outils(api);
     await api.chargerObjets(['crepe'], 0.7);
-    api.foret(false);
+
     api.cadrer({ debout: [[0, 3.2, 8.5], [0, 3.0, 0]], couche: [[0, 3, 8.5], [0, 2.8, 0]] });
 
     // ---------- la cuisine : un mur, deux étagères, le plan de travail et le saladier
@@ -52,9 +53,18 @@ export default {
     const dessus = k.boite(5.8, 0.1, 1.2, '#F2E3C6');
     dessus.position.set(0, 0.85, 0.9);
     scene.add(plan, dessus);
+    decorCuisine(api,mur,plan,dessus);
     const saladier = new THREE.Mesh(new THREE.SphereGeometry(0.5, 20, 12, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2), new THREE.MeshLambertMaterial({ color: '#5DA9E9', side: THREE.DoubleSide }));
     saladier.position.set(1.0, 1.4, 1.0); // la demi-sphère du bas : un saladier ouvert vers le haut
     scene.add(saladier);
+    const rebord=new THREE.Mesh(new THREE.TorusGeometry(.5,.026,8,36),k.mat('#cae5ec'));
+    rebord.rotation.x=Math.PI/2;saladier.add(rebord);
+    saladier.visible=false;
+    const pate=new THREE.Mesh(new THREE.CircleGeometry(.33,32),new THREE.MeshLambertMaterial({color:'#E8C994',side:THREE.DoubleSide}));
+    pate.rotation.x=-Math.PI/2;pate.position.set(1.0,1.0,1.0);pate.visible=false;scene.add(pate);
+    let ajouts=0;
+    const recetteBadge=k.etiquette(['Pancakes'],2.05,.43,{fond:'#F8E8CE'});
+    recetteBadge.position.set(1.05,.31,1.60);scene.add(recetteBadge);
     renard.groupe.position.set(-0.1, 0, -0.3);
     renard.groupe.scale.setScalar(1.3);
     api.jouer('Wave_One_Hand');
@@ -97,6 +107,9 @@ export default {
       async manche(m) {
         etape = etapes[m];
         reste = [...etape.noms];
+        recetteBadge.userData.ecrire([etape.recette===0?'Pancakes':'Shortbread']);
+        if(etape.noms[0]==='en-a-bowl'){saladier.visible=false;pate.visible=false;ajouts=0;}
+        window.__cuisineRecette={restants:reste.length,recette:etape.recette,etape:m};
         const autres = api.melanger(Object.keys(OBJETS).filter((n) => !etape.noms.includes(n))).slice(0, 4 - etape.noms.length);
         const quatre = api.melanger([...etape.noms, ...autres]);
         // les panneaux se retournent : la nouvelle image arrive de profil
@@ -104,6 +117,7 @@ export default {
           await api.tween(p.g.rotation, { y: Math.PI / 2 }, 0.2, 'entreeSortie');
           p.nom = quatre[i];
           p.libre = true;
+          p.g.userData.cadre.material.color.set(COULEURS[i]);
           api.touchable(p.g, () => jeu.toucher(i));
           p.g.userData.montrer(p.nom, OBJETS[p.nom][0]);
           p.g.scale.setScalar(1);
@@ -116,6 +130,7 @@ export default {
         const nom = panneaux[i].nom;
         if (reste.includes(nom)) {
           reste = reste.filter((n) => n !== nom);
+          window.__cuisineRecette.restants=reste.length;
           return { juste: true, fini: reste.length === 0 };
         }
         return { juste: false, explication: `${etape.en.replace(/\.$/, '')} : ${etape.fr[0].toLowerCase()}${etape.fr.slice(1)} Ça, c'est ${OBJETS[nom][1]} ; il faut ${et(reste)}.` };
@@ -124,6 +139,7 @@ export default {
         // une copie de l'image glisse dans le saladier ; Renardeau mélange
         const p = panneaux[i];
         p.libre = false;
+        p.g.userData.cadre.material.color.set('#2E8B57');
         api.intouchable(p.g);
         const copie = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 1.4), p.g.userData.vue.material);
         copie.position.copy(p.g.position).add(new THREE.Vector3(0, 0, 0.1));
@@ -132,6 +148,14 @@ export default {
         api.tween(copie.scale, { x: 0.25, y: 0.25, z: 0.25 }, 0.7);
         await api.tween(copie.position, { x: saladier.position.x, y: saladier.position.y + 0.3, z: saladier.position.z }, 0.7, 'entreeSortie');
         scene.remove(copie);
+        if(p.nom==='en-a-bowl'){
+          saladier.visible=true;saladier.scale.setScalar(.05);
+          await api.tween(saladier.scale,{x:1,y:1,z:1},.4,'rebond');
+        }else if(p.nom!=='en-a-spoon'){
+          ajouts++;pate.visible=true;pate.position.y=Math.min(1.34,1.0+.085*ajouts);
+          pate.scale.setScalar(.80+.06*Math.min(ajouts,4));
+        }
+        if(reste.length)api.hud.question(`${etape.en} (${etape.noms.length-reste.length}/${etape.noms.length})`);
         api.etinceler(saladier.position.clone().add(new THREE.Vector3(0, 0.4, 0)));
         api.tween(saladier.rotation, { z: 0.15 }, 0.15).then(() => api.tween(saladier.rotation, { z: 0 }, 0.3, 'elastique'));
       },

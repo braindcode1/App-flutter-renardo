@@ -8,10 +8,10 @@
 // Décor (sol, planches, cônes, grue, briques) dessiné en code avec des formes simples ; Renardeau est le seul personnage.
 
 const MANCHES = 8;
-const IDEE = 'Une phrase commence par une majuscule, finit par un point et a un sens.';
+const IDEE = 'Une phrase commence par une majuscule, finit par un signe de ponctuation et a un sens.';
 
 // Chaque phrase : ses mots séparés par des espaces (le point est une brique à part) et tous ses ordres corrects.
-const PHRASES = [
+export const PHRASES = [
   { genre: 'recit', ordres: ['Le chat dort .'] },
   { genre: 'recit', ordres: ['Le chien court vite .'] },
   { genre: 'recit', ordres: ['Le soleil brille fort .'] },
@@ -47,7 +47,7 @@ const majuscule = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 /** Espaces insécables : jamais de « ? », « ! », « : » ou « » » seul en début de ligne. */
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 /** Écrit une phrase complète à partir de ses briques : « Le chat dort. », « Où est mon sac ? ». */
-const ecrire = (t) => {
+export const ecrire = (t) => {
   const p = t[t.length - 1];
   const mots = t.slice(0, -1).join(' ');
   return p === '.' ? `${mots}.` : `${mots}\u00a0${p}`;
@@ -76,6 +76,8 @@ function arrondi(g, x, y, w, h, r) {
   g.closePath();
 }
 
+export const prefixeValide=(ordres,debut)=>ordres.some(o=>debut.length<=o.length&&debut.every((w,i)=>o[i]===w));
+export function melangerPhrase(ordres,melange){const base=ordres[0];for(let i=0;i<20;i++){const m=melange(base);if(!ordres.some(o=>o.join(' ')===m.join(' ')))return m;}const m=[...base];[m[0],m[m.length-1]]=[m[m.length-1],m[0]];return m;}
 export default {
   id: 'chantier-phrase',
   async creer(api) {
@@ -141,13 +143,19 @@ export default {
     grue.position.set(-3.2, 0, -9);
     scene.add(grue);
 
+    // Palissade de chantier en bois bicolore, caisse et plan de construction (progression réellement mise à jour).
+    for(let i=0;i<17;i++){const p=new THREE.Mesh(new THREE.BoxGeometry(.38,1.12,.11),mat(i%2?'#E7BF75':'#B98647'));p.position.set(-3.2+i*.4,.56,-2.9);scene.add(p);}
+    const planC=document.createElement('canvas');planC.width=640;planC.height=144;const pg=planC.getContext('2d');const ptex=new THREE.CanvasTexture(planC);ptex.colorSpace=THREE.SRGBColorSpace;
+    const pplan=new THREE.Mesh(new THREE.PlaneGeometry(3.2,.72),new THREE.MeshBasicMaterial({map:ptex}));pplan.position.set(0,2.3,-2.9);scene.add(pplan);
+    for(const x of [-1.25,1.25]){const piedPlan=new THREE.Mesh(new THREE.BoxGeometry(.13,2.1,.14),mat('#725334'));piedPlan.position.set(x,1.05,-3.02);scene.add(piedPlan);}
+    const afficherPlan=(pose,total)=>{pg.fillStyle='#174A74';pg.fillRect(0,0,640,144);pg.fillStyle='#F1E8D6';pg.font='bold 30px sans-serif';pg.textAlign='center';pg.fillText('PLAN DE LA PHRASE',320,40);for(let i=0;i<total;i++){pg.fillStyle=i<pose?'#F2B33D':'#5C7C96';const w=560/Math.max(1,total);pg.fillRect(40+i*w,70,w-5,43);}ptex.needsUpdate=true;};afficherPlan(0,4);
     // ---------- Renardeau, le maçon, derrière l'échafaudage
     renard.groupe.position.set(0, 0, -1.9);
     renard.groupe.scale.setScalar(1.1);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
-      api.dire('Commence par le mot avec une majuscule. Le point va à la fin.');
+      api.dire('Commence par le mot avec une majuscule. La ponctuation va à la fin.');indice();
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
     });
     api.boutons([]);
@@ -229,12 +237,13 @@ export default {
     let phrase = null, ordres = [], briques = [], construit = [];
     let curseur = 0, echelleRang = 1, temps = 0;
 
-    const valide = (debut) => ordres.some((o) => debut.every((w, i) => o[i] === w));
+    const valide = (debut) => prefixeValide(ordres,debut);
     const ecran = (v) => {
       const p = v.clone().project(camera);
       return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)];
     };
     const exposer = () => {
+      afficherPlan(construit.length,briques.length);
       let attendu = -1, mauvais = -1;
       briques.forEach((b, i) => {
         if (b.place) return;
@@ -243,13 +252,13 @@ export default {
         if (!ok && mauvais < 0) mauvais = i;
       });
       window.__chantier = {
-        ouvert, fini, complet, manche, pose: construit.length, erreurs: erreursTotal, attendu, mauvais,
+        ouvert, fini, complet, manche, pose: construit.length, erreurs: erreursTotal, attendu, mauvais, ordres, construit:[...construit],
         briques: briques.map((b) => { const [x, y] = ecran(b.groupe.position); return { mot: b.mot, place: b.place, x, y }; }),
       };
     };
 
     const QUESTION = "Remets les briques dans l'ordre.";
-    const QUESTION_1 = 'Commence par le mot avec une majuscule. Le point va à la fin.';
+    const QUESTION_1 = 'Commence par le mot avec une majuscule. La ponctuation va à la fin.';
 
     function expliquer(mot) {
       if (estPoint(mot)) return `${majuscule(NOMS_POINTS[mot])} va tout à la fin de la phrase.`;
@@ -345,8 +354,7 @@ export default {
       for (const b of briques) jeter(b);
       phrase = tirage[manche];
       ordres = phrase.ordres.map((o) => o.split(' '));
-      let mots, n = 0;
-      do { mots = api.melanger(ordres[0]); n++; } while (n < 20 && ordres.some((o) => o.join(' ') === mots.join(' ')));
+      const mots=melangerPhrase(ordres,api.melanger);
       briques = mots.map(fabriquer);
       const total = briques.reduce((s, b) => s + b.larg, 0) + GR * (briques.length - 1);
       echelleRang = Math.min(1, LARGEUR_RANG / total);
@@ -363,6 +371,7 @@ export default {
       construit = [];
       erreurs = 0;
       complet = false;
+      api.boutons([{html:"💡 Indice",classe:"bleu texte",touche:"a",action:()=>{if(ouvert)indice();}}]);
       hud.consigne(`Phrase ${manche + 1} / ${MANCHES}`);
       hud.question(nb(manche === 0 ? QUESTION_1 : QUESTION));
       api.dire(manche === 0 ? QUESTION_1 : 'Nouvelle phrase !');
@@ -380,7 +389,7 @@ export default {
       api.boutons([]);
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
       const etoiles = juste >= 6 ? 3 : juste >= 4 ? 2 : 1;
-      api.terminer(etoiles, `${MANCHES} phrases construites, ${juste} sans erreur. Une phrase : une majuscule, un point et du sens !`);
+      api.terminer(etoiles, `${MANCHES} phrases construites, ${juste} sans erreur. Une phrase : une majuscule, un signe de ponctuation et du sens !`);
     }
 
     // ---------- début : l'idée de la leçon

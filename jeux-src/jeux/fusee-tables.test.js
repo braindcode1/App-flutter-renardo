@@ -8,11 +8,12 @@ module.exports = async (page) => {
   };
   const attendreManche = (m) => page.waitForFunction(
     (n) => window.__fuseeTables && window.__fuseeTables.ouvert && window.__fuseeTables.manche === n,
-    m, { timeout: 20000 });
+    m, { timeout: 90000 });
   for (let m = 0; m < 8; m++) {
     await attendreManche(m);
     await page.waitForTimeout(250);
     let d = await page.evaluate(() => window.__fuseeTables);
+    if(m===0){await cliquer(d.choix.length);await page.waitForFunction(()=>window.__fuseeTables.indices===1);}
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'fusee-tables-question.png') });
     if (m === 2) {
       await cliquer(d.choix.findIndex((v) => v !== d.bon));

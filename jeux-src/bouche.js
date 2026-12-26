@@ -3,6 +3,7 @@
 // ouvert le long du pli des lèvres, l'intérieur de la bouche, la langue, les sourcils et les paupières.
 import * as THREE from 'three';
 import { GESTES } from './gestes.js';
+import { finirProfesseur, finirMuseauRiko } from './finition-profs.js';
 
 const octets = (b64) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 const reels = ({ max, b64 }) => Float32Array.from(new Int16Array(octets(b64).buffer), (v) => (v / 32767) * max);
@@ -52,9 +53,9 @@ function visageEleve(racine) {
   if (!mailles.some((m) => 'clignement' in m.morphTargetDictionary)) return null;
   return (poids) => {
     const p = (f) => poids[f] || 0;
-    const rire = Math.min(p('sourire'), p('ouvert'));
-    const formes = { rire, ouverte: p('ouvert') - rire, ronde: p('rond'), large: p('etire'), clignement: Math.max(p('hautG'), p('hautD')) > 0.45 ? 1 : 0 }; // à demi fermée, la paupière passerait dans l'œil
-    for (const m of mailles) for (const [f, i] of Object.entries(m.morphTargetDictionary)) m.morphTargetInfluences[i] = formes[f] || 0;
+    const rire = .75 * Math.min(p('sourire'), p('ouvert'));
+    const formes = { rire, ouverte: .85 * p('ouvert') - rire, ronde: .72*p('rond'), large: .8*p('etire'), sourire: .45 * p('sourire') * (1-rire), triste: p('triste')*.75, sourcils_haut:p('hausse'), sourcils_fronses:p('fronce'), regard_g:p('regardG'), regard_d:p('regardD'), regard_haut:p('regardH'), regard_bas:p('regardB'), clignement: Math.max(p('hautG'), p('hautD')) > 0.45 ? 1 : 0, clin_g: p('hautG') > .45 ? 1 : 0, clin_d: p('hautD') > .45 ? 1 : 0 }; // à demi fermée, la paupière passerait dans l'œil
+    for (const m of mailles) for (const [f, i] of Object.entries(m.morphTargetDictionary)) m.morphTargetInfluences[i] = f === 'clignement' && 'clin_g' in m.morphTargetDictionary ? 0 : formes[f] || 0;
   };
 }
 
@@ -111,6 +112,8 @@ export async function poserBouche(racine, adresse = '/3d/bouche.json') {
   });
   const [, interieur, langue, front, paupieres] = mailles;
   try { teindrePaupieres(paupieres.geometry, front.geometry, corps.material.map.image); } catch { /* sans image lisible : couleur d'origine */ }
+  if (racine.userData.rikoProfHistorique) finirProfesseur(racine);
+  else finirMuseauRiko(racine, mailles);
   return (poids) => {
     const p = (f) => poids[f] || 0;
     for (const m of mailles) m.userData.formes.forEach((f, i) => { m.morphTargetInfluences[i] = p(f); });
@@ -135,7 +138,7 @@ const EXPRESSIONS = {
   Confused_Scratch: { moue: 0.6, hausse: 0.2, fronce: 0.4, hautG: 0.2 },
 };
 const BOUCHE = ['ouvert', 'rond', 'etire', 'sourire', 'triste', 'moue', 'joues', 'langue'];
-const YEUX = ['hausse', 'fronce', 'peine', 'hautG', 'hautD', 'basG', 'basD'];
+const YEUX = ['hausse', 'fronce', 'peine', 'hautG', 'hautD', 'basG', 'basD','regardG','regardD','regardH','regardB'];
 const VISAGE = [...BOUCHE, ...YEUX];
 const CLIN = 0.17; // durée d'un clignement, en secondes
 
@@ -154,7 +157,7 @@ function visageDe(nom, t) {
 export function animerBouche(regler) {
   const etat = Object.fromEntries(VISAGE.map((f) => [f, 0]));
   const montre = { ...etat };
-  let piste = null, debut = 0, t = 0, clin = 1.5;
+  let piste = null, debut = 0, t = 0, clin = 1.5, prochainRegard=1.1, xRegard=0, yRegard=0;
 
   /** Ouverture (0 à 1) et forme (-1 ronde, 1 étirée) de la piste à cet instant ; null : elle est finie. */
   function lire() {
@@ -180,6 +183,11 @@ export function animerBouche(regler) {
       let son = null;
       if (parle) son = piste ? lire() : inventer();
       const but = { sourire: 0.25 + gaiete * 0.5, ...visageDe(nom, ou) };
+      // Fixations courtes et saccades douces, coordonnées entre les deux yeux.
+      if(t>prochainRegard){prochainRegard=t+1.6+Math.random()*1.8;xRegard=(Math.random()-.5)*.8;yRegard=(Math.random()-.5)*.45;}
+      const haut=/Ciel|MontrerEnHaut/.test(nom||''),bas=/Fouetter|Melanger|Ecrire|Planter|Ramasser|Nouer|Taper|ObserverLoupe/.test(nom||'');
+      const x=xRegard,y=haut ? .65 : bas ? -.5 : yRegard;
+      but.regardG=Math.max(0,x);but.regardD=Math.max(0,-x);but.regardH=Math.max(0,y);but.regardB=Math.max(0,-y);
       if (son) {
         for (const f of BOUCHE) but[f] = 0; // la voix prend la bouche, l'expression garde les yeux
         but.hausse = Math.max(but.hausse || 0, 0.25 + 0.25 * Math.sin(t * 1.9));

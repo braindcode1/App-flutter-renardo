@@ -1,5 +1,7 @@
 // Jeu — Le goûter qui tombe du ciel : attrape ce qui se mange, laisse tomber le reste.
 // Idée sur l'IA : une machine apprend à trier en voyant beaucoup d'exemples de ce qu'il faut garder et laisser.
+import { matiere, solPrairie, eclairage, anneau, pastille, galets } from './decor-studio-store.js';
+
 const BON = { pomme: 'Une pomme', bonbon: 'Un bonbon', crepe: 'Une crêpe' };
 const PAS_BON = { bille: 'Une bille', crayon: 'Un crayon', domino: 'Un domino' };
 const DUREE = 50;
@@ -16,11 +18,17 @@ export function programme(hasard = Math.random) {
   }
   // 6 choses à manger pour 4 qui ne se mangent pas, mélangées ; la première se mange, jamais trois « non » de suite
   const nBon = Math.round(liste.length * 0.6);
-  let sortes;
-  do {
-    sortes = liste.map((_, i) => i < nBon);
-    for (let i = sortes.length - 1; i > 0; i--) { const j = Math.floor(hasard() * (i + 1)); [sortes[i], sortes[j]] = [sortes[j], sortes[i]]; }
-  } while (!sortes[0] || sortes.some((s, i) => i > 1 && !s && !sortes[i - 1] && !sortes[i - 2]));
+  // Construction équilibrée sans boucle de rejet : même avec un générateur
+  // déterministe, 60 % de fruits environ, premier bon, jamais 3 intrus de suite.
+  const sortes=[true];let resteBon=nBon-1,resteNon=liste.length-nBon,serieNon=0;
+  while(resteBon+resteNon){
+    let bon;
+    if(resteNon===0||serieNon===2)bon=true;
+    else if(resteBon===0||resteNon>2*resteBon)bon=false;
+    else bon=hasard()<resteBon/(resteBon+resteNon);
+    sortes.push(bon);
+    if(bon){resteBon--;serieNon=0;}else{resteNon--;serieNon++;}
+  }
   let avant = null;
   liste.forEach((o, i) => {
     o.bon = sortes[i];
@@ -42,17 +50,24 @@ export default {
     await api.chargerObjets([...Object.keys(BON), ...Object.keys(PAS_BON)], 0.78);
     await api.chargerObjets(['boite-ouverte'], 0.8);
     api.foret(false);
+    solPrairie(api,'#83A46D');eclairage(api,{ciel:'#E2EDF0',sol:'#A9C08C',soleil:'#FFF3DC',amb:1.04,key:1.58});
+    // Aire de goûter en plein air : trois pistes en toile espacées, bord en bois.
+    const tableSol=new THREE.Mesh(new THREE.BoxGeometry(4.85,.055,2.10),matiere(THREE,'#AF8250','bois',[6,3]));tableSol.position.set(0,.01,Z);tableSol.receiveShadow=true;scene.add(tableSol);
+    galets(api,[[-2.8,-1,.27],[2.8,-1.3,.32],[-3.1,2.4,.33],[3.3,1.8,.26]]);
+
     api.cadrer({ debout: [[0, 4.3, 8.1], [0, 2.5, 0]], couche: [[0, 3.6, 9], [0, 2.4, 0]] });
     api.jouer('Idle_11');
     const boite = api.copie('boite-ouverte');
     scene.add(boite);
     // trois ronds clairs au sol : les trois colonnes où tombent les objets
-    for (const x of COLONNES) {
-      const rond = new THREE.Mesh(new THREE.RingGeometry(0.5, 0.58, 32), new THREE.MeshBasicMaterial({ color: '#FFF8EC', transparent: true, opacity: 0.7 }));
-      rond.rotation.x = -Math.PI / 2;
-      rond.position.set(x, 0.02, Z);
-      scene.add(rond);
-    }
+    const pistes=COLONNES.map((x,i)=>{
+      const g=new THREE.Group(),t=new THREE.Mesh(new THREE.BoxGeometry(1.34,.04,1.58),matiere(THREE,['#DCC6A3','#E4D9BD','#C9D8B7'][i],'tissu',[3,4],.94));
+      t.position.y=.045;t.receiveShadow=true;g.add(t);
+      const rond=new THREE.Mesh(new THREE.RingGeometry(.49,.57,32),new THREE.MeshBasicMaterial({color:'#FFF8EC',transparent:true,opacity:.8,depthWrite:false}));
+      rond.rotation.x=-Math.PI/2;rond.position.y=.072;g.add(rond);
+      const num=pastille(api,String(i+1),.32,.22,'#425348','#FFF8EC');num.rotation.x=-Math.PI/2;num.position.set(0,.078,.64);g.add(num);
+      g.position.set(x,0,Z);scene.add(g);api.touchable(g,()=>{colonne=i;});return rond;
+    });
     const geoOmbre = new THREE.CircleGeometry(0.5, 28);
 
     const suite = programme();
@@ -79,6 +94,7 @@ export default {
       hud.temps(1 - temps / DUREE);
       // Renardeau glisse vers sa colonne, penché du côté où il va ; la boîte le suit
       const cible = COLONNES[colonne];
+      pistes.forEach((r,i)=>r.material.color.set(i===colonne?'#F2B33D':'#FFF8EC'));
       const g = renard.groupe;
       g.position.x += (cible - g.position.x) * Math.min(1, dt * 11);
       const ecart = cible - g.position.x;
@@ -115,6 +131,7 @@ export default {
             saut = 1;
             if (ch.bon) {
               hud.score(++score);
+              if(score%3===0){hud.bandeau('Bien trié !', '#2E8B57',800);api.jouer('Agree_Gesture',{boucle:false,puis:'Idle_11'});marche=false;}
               api.etinceler(ici);
             } else {
               hud.vies(--vies);

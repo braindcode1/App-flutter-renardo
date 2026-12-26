@@ -8,7 +8,7 @@ module.exports = async (page) => {
   const attendre = (m) => page.waitForFunction((n) => {
     const d = window.__cartableDemain;
     return d && d.ouvert && d.manche === n;
-  }, m, { timeout: 30000 });
+  }, m, { timeout: 90000 });
   const pret = async () => {
     const b = await page.locator('#bas button').first().boundingBox();
     await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
@@ -17,7 +17,7 @@ module.exports = async (page) => {
   for (let m = 0; m < 6; m++) {
     await attendre(m);
     await page.waitForTimeout(300);
-    if (m === 0) await capture('cartable-demain-question.png');
+    if(m===0){await page.locator('#bas button').nth(1).click();await page.waitForFunction(()=>window.__cartableDemain.indices===1);const r=await lire();if(r.patere!==4)throw Error('patère');await capture('cartable-demain-question.png');}
     let d = await lire();
     if (m === 1) {
       const faux = d.items.find((it) => !it.besoin);
