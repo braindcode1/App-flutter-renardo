@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/atelier-formes.js
 // Jeu — L'atelier des formes (arts plastiques, après la leçon 260 « Lignes et formes »).
 // Renardeau décrit un tableau sans sujet précis (« Trois lignes ondulées bleues, en bas »). L'enfant touche le bon
@@ -20,8 +21,8 @@ const T = {
   brisee: { famille: 'ligne', un: 'une ligne brisée', court: 'elle fait des pointes', fait: 'Une ligne brisée fait des pointes, comme un éclair.', svg: '<polyline points="4,32 15,10 26,32 37,10 48,32 60,12"/>' },
   ondulee: { famille: 'ligne', un: 'une ligne ondulée', court: 'elle fait des vagues', fait: 'Une ligne ondulée fait des vagues, comme un serpent.', svg: '<path d="M4 22 Q11 6 18 22 T32 22 T46 22 T60 22"/>' },
   rond: { famille: 'forme', un: 'un rond', court: "il n'a pas de coin", fait: "Le rond est une ligne qui se referme. Il n'a pas de coin.", svg: '<circle cx="32" cy="22" r="17"/>' },
-  carre: { famille: 'forme', un: 'un carré', court: 'il a 4 côtés égaux', fait: 'Le carré a 4 côtés égaux.', svg: '<rect x="15" y="5" width="34" height="34"/>' },
-  rectangle: { famille: 'forme', un: 'un rectangle', court: 'il a deux longs côtés et deux courts', fait: 'Le rectangle a 4 côtés : deux longs et deux courts.', svg: '<rect x="3" y="12" width="58" height="22"/>' },
+  carre: { famille: 'forme', un: 'un carré', court: 'il a 4 côtés égaux', fait: 'Le carré a quatre côtés égaux et quatre angles droits.', svg: '<rect x="15" y="5" width="34" height="34"/>' },
+  rectangle: { famille: 'forme', un: 'un rectangle', court: 'il a deux longs côtés et deux courts', fait: 'Le rectangle a quatre angles droits. Celui-ci est allongé ; le carré est un rectangle particulier.', svg: '<rect x="3" y="12" width="58" height="22"/>' },
   triangle: { famille: 'forme', un: 'un triangle', court: 'il a 3 côtés', fait: 'Le triangle a 3 côtés.', svg: '<polygon points="32,4 59,39 5,39"/>' },
 };
 const icone = (t) => `<svg width="64" height="44" viewBox="0 0 64 44" aria-hidden="true" style="display:block;margin:auto;pointer-events:none" fill="${T[t].famille === 'forme' ? 'rgba(255,255,255,0.3)' : 'none'}" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="miter">${T[t].svg}</svg>`;
@@ -33,6 +34,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'atelier-formes');
     api.cadrer({ debout: [[0, 2.9, 8], [0, 2.24, 0]], couche: [[0, 2.6, 8.5], [0, 1.9, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -190,7 +192,7 @@ export default {
     let manche = -1, juste = 0, ouvert = false, bon = -1, erreurs = 0, fini = false, encadre = false;
     let essayes = new Set(), choix = [], courant = null, oeuvre = null, boutonsEls = [];
     const anims = [];
-    const exposer = () => { window[`__${ID}`] = { ouvert, manche, bon, fini, encadre, total: NB }; };
+    const exposer = () => { window[`__${ID}`] = { ouvert, manche, bon, fini, encadre, total: NB, erreurs, essayes:[...essayes] }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && courant) { api.dire(courant.texte); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -290,7 +292,7 @@ export default {
         // l'erreur est expliquée, sans moquerie, puis l'enfant réessaie
         erreurs++;
         essayes.add(i);
-        if (boutonsEls[i]) boutonsEls[i].style.opacity = '0.35';
+        if (boutonsEls[i]) {boutonsEls[i].style.opacity='0.35';boutonsEls[i].setAttribute('aria-disabled','true');boutonsEls[i].disabled=true;}
         const phrase = `Ça, c'est ${T[f].un} : ${T[f].court}. Cherche ${T[b].un} : ${T[b].court}.`;
         hud.bandeau('Essaie encore', C.rouge, 1400);
         hud.question(phrase);

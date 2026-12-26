@@ -1,26 +1,2 @@
-// jeux/detective-pub.test.js
-// Une partie complète : 6 affiches (4 pubs avec 2 questions, 2 informations). La 2e et la 5e question sont
-// ratées exprès pour voir l'explication.
-const path = require('path');
-module.exports = async (page) => {
-  const CLE = '__detective-pub';
-  let derniere = -1;
-  for (let tour = 0; tour < 30; tour++) {
-    await page.waitForFunction(([cle, n]) => {
-      const d = window[cle];
-      return d && (d.fini || (d.ouvert && d.q > n));
-    }, [CLE, derniere], { timeout: 30000 });
-    const d = await page.evaluate((cle) => window[cle], CLE);
-    if (d.fini) break;
-    derniere = d.q;
-    await page.waitForTimeout(250);
-    if (d.q === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'detective-pub-question.png') });
-    const i = d.q === 1 || d.q === 4 ? (d.bon + 1) % d.n : d.bon;
-    const box = await page.locator('#bas button').nth(i).boundingBox();
-    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-    if (d.q === 1) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'detective-pub-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot146-155.aide.cjs'),id='detective-pub',k='__detective-pub';
+module.exports=async page=>{let dernier=-1,alt=0,rat=0;for(let t=0;t<30;t++){await page.waitForFunction(([k,n])=>window[k]&&(window[k].fini||(window[k].ouvert&&window[k].q>n)),[k,dernier],{timeout:60000});const d=await H.etat(page,k);if(d.fini)break;dernier=d.q;A.ok(d.bons.includes(d.bon));if(d.q===0)await H.capturer(page,id,'question');if(d.affiche.video&&d.etape==='pubinfo')await H.capturer(page,id,'video-fictive');let i=d.bon;if(rat<2&&d.etape==='pubinfo'){i=Array.from({length:d.n},(_,i)=>i).find(i=>!d.bons.includes(i));rat++;}else if(d.bons.length>1){i=d.bons[1];alt++;}A.ok(i>=0);await H.bouton(page,i,d.q===0);if(rat===1&&d.etape==='pubinfo'&&i!==d.bon){await page.waitForTimeout(170);await H.capturer(page,id,'erreur');}}A.equal(dernier,9);A.equal(rat,2);A.ok(alt>=1);await H.verifierFin(page,id,8);};

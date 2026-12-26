@@ -8,7 +8,7 @@ export function boutonsVraiFaux(api, choisir) {
   ]);
 }
 
-function porte(api, x, z, couleur, mot) {
+function porte(api, x, z, couleur, mot, studio=false) {
   const { THREE, scene } = api;
   const g = new THREE.Group();
   const mat = new THREE.MeshLambertMaterial({ color: couleur });
@@ -27,16 +27,26 @@ function porte(api, x, z, couleur, mot) {
   const haut = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.62, 0.2), [mat, mat, mat, mat, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(toile) }), mat]);
   haut.position.y = 3.1;
   g.add(haut);
+  if(studio){
+    const pierre=new THREE.MeshStandardMaterial({color:'#d6c6a9',roughness:.78});
+    const or=new THREE.MeshStandardMaterial({color:'#f5d485',roughness:.46,metalness:.2});
+    for(const dx of [-.6,.6]){
+      for(const [y,w,h] of [[.13,.37,.26],[2.65,.29,.12]]){
+        const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,.30),pierre);m.position.set(dx,y,0);m.castShadow=true;g.add(m);
+      }
+    }
+    const l=new THREE.Mesh(new THREE.BoxGeometry(1.48,.06,.24),or);l.position.y=3.45;g.add(l);
+  }
   g.position.set(x, 0, z);
   scene.add(g);
   return g;
 }
 
 /** Les deux portes, posées à la profondeur `z`. */
-export function portesVraiFaux(api, z = 0) {
+export function portesVraiFaux(api, z = 0, {studio=false}={}) {
   return {
-    vrai: porte(api, api.COULOIRS[0], z, '#2E8B57', 'VRAI'),
-    faux: porte(api, api.COULOIRS[2], z, '#C0392B', 'FAUX'),
+    vrai: porte(api, api.COULOIRS[0], z, '#2E8B57', 'VRAI',studio),
+    faux: porte(api, api.COULOIRS[2], z, '#C0392B', 'FAUX',studio),
   };
 }
 

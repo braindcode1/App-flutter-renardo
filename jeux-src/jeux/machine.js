@@ -3,6 +3,8 @@
 // Un évènement s'affiche ; l'enfant choisit sa période parmi cinq gros boutons-images. Si c'est juste, la machine
 // s'illumine, ses anneaux tournent, le curseur file sur la frise et l'image de la période apparaît dans le grand hublot.
 // Les illustrations sont des fichiers de l'application (/images/periode-*.webp) ; une couleur de secours les remplace.
+import { textureSol, enseigne } from '../decor-studio.js';
+
 const PERIODES = [
   { id: 'prehistoire', nom: 'Préhistoire', la: 'la Préhistoire', dates: 'jusqu\'à -3000', duree: 'La Préhistoire va jusqu\'à vers 3000 av. J.-C.', couleur: '#2E8B57', ombre: '#1c5a37', etiquette: 'Préhis\u00adtoire' },
   { id: 'antiquite', nom: 'Antiquité', la: 'l\'Antiquité', dates: '-3000 à 476', duree: 'L\'Antiquité va de vers 3000 av. J.-C. à 476.', couleur: '#D99A1E', ombre: '#8f6410', etiquette: 'Anti\u00adquité' },
@@ -25,7 +27,7 @@ const EVENEMENTS = [
   { p: 4, texte: 'Napoléon devient empereur, en 1804.', court: 'Napoléon empereur en 1804' },
   { p: 4, texte: 'Les lois Ferry sur l\'école, en 1882.', court: 'Les lois Ferry sur l\'école, en 1882' },
   { p: 4, texte: 'L\'armistice du 11 novembre 1918.', court: 'L\'armistice du 11 novembre 1918' },
-  { p: 4, texte: 'L\'euro remplace le franc, en 2000.', court: 'L\'euro qui remplace le franc, en 2000' },
+  { p: 4, texte: 'Les pièces et billets en euros remplacent le franc, en 2002.', court: 'Les pièces et billets en euros, en 2002' },
 ];
 const MANCHES = 8;
 const nb = (t) => t.replace(/ ([:!?])/g, '\u00a0$1'); // pas de « : » ou « ! » seul en début de ligne
@@ -34,7 +36,19 @@ export default {
   id: 'machine',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    // Atelier steampunk : métal patiné, parquet et arcs de soutien, hors des zones de jeu.
+    scene.background=new THREE.Color('#a9bdcd');scene.fog=new THREE.Fog('#a9bdcd',16,38);
+    const bois=textureSol(THREE,'#b3a18d','#776048','bois');bois.repeat.set(8,8);
+    const sol=new THREE.Mesh(new THREE.PlaneGeometry(22,22),new THREE.MeshStandardMaterial({map:bois,roughness:.8}));sol.rotation.x=-Math.PI/2;sol.receiveShadow=true;scene.add(sol);
+    const caisseMat=new THREE.MeshStandardMaterial({color:'#3e546b',roughness:.72,metalness:.18});
+    const decor=new THREE.Group();scene.add(decor);
+    for(const x of [-4.3,4.3]){
+      const pilier=new THREE.Mesh(new THREE.CylinderGeometry(.18,.34,4.8,14),caisseMat);pilier.position.set(x,2.4,-3.3);decor.add(pilier);
+      const base=new THREE.Mesh(new THREE.BoxGeometry(1.05,.26,1.05),caisseMat);base.position.set(x,.13,-3.3);decor.add(base);
+      for(let k=0;k<4;k++){const tube=new THREE.Mesh(new THREE.TorusGeometry(.24,.045,10,24),new THREE.MeshStandardMaterial({color:'#b79854',roughness:.42,metalness:.58}));tube.rotation.x=Math.PI/2;tube.position.set(x,1.0+k*.85,-3.3);decor.add(tube);}
+    }
+    const plaque=new THREE.Mesh(new THREE.BoxGeometry(7.5,1.08,.22),caisseMat);plaque.position.set(0,7.85,-3.5);decor.add(plaque);
+    enseigne(THREE,decor,'ATELIER DU TEMPS',0,7.85,-3.35,5.2,.72,'#3b4d6b');
     api.cadrer({ debout: [[0, 4.5, 11.5], [0, 4.2, 0]], couche: [[0, 4.4, 13], [0, 4.0, 0]] });
     renard.groupe.position.set(0, 0.42, 0.2);
     renard.groupe.scale.setScalar(1.25);
@@ -42,7 +56,7 @@ export default {
     await Promise.race([document.fonts.load('800 40px Baloo2').catch(() => {}), new Promise((r) => setTimeout(r, 1500))]);
     const POLICE = 'Baloo2, system-ui, sans-serif';
     const basique = (couleur, o = {}) => new THREE.MeshBasicMaterial({ color: couleur, ...o });
-    const mat = (couleur) => new THREE.MeshLambertMaterial({ color: couleur });
+    const mat = (couleur) => new THREE.MeshStandardMaterial({ color: couleur, roughness: couleur==='#F2B33D'?.38:.63, metalness:couleur==='#F2B33D'?.48:.12 });
 
     // ---------- la plateforme ronde
     const machine = new THREE.Group();
@@ -271,7 +285,7 @@ export default {
 
     // ---------- les cinq gros boutons-images
     const boutonsEls = api.boutons(PERIODES.map((p, i) => ({
-      html: `<span style="position:absolute;left:4px;right:4px;bottom:4px;font-size:13px;line-height:1.05;color:#FFF8EC;text-shadow:0 1px 2px #000,0 0 3px #000;hyphens:manual;word-break:normal">${p.etiquette}</span>`,
+      html: `<span style="position:absolute;left:4px;right:4px;bottom:4px;font-size:clamp(10px,2.7vw,13px);line-height:1.05;color:#FFF8EC;text-shadow:0 1px 2px #000,0 0 3px #000;hyphens:manual;word-break:normal">${p.etiquette}</span>`,
       touche: String(i + 1),
       action: () => choisir(i),
     })));
@@ -304,7 +318,10 @@ export default {
     const tirage = api.melanger([...choisis, ...reste]);
 
     let manche = -1, juste = 0, ouvert = false, ev = null, vitesse = 0.25;
-    const exposer = () => { window.__machine = { ouvert, manche, bon: ev ? ev.p : -1 }; };
+    const exposer = () => {
+      window.__machine = { ouvert, manche, bon: ev ? ev.p : -1 };
+      boutonsEls.forEach(el=>{el.disabled=!ouvert;el.setAttribute('aria-disabled',String(!ouvert));});
+    };
 
     const allumer = (couleur) => {
       lueur.material.color.set(couleur);
@@ -420,6 +437,7 @@ export default {
       t += dt;
       // les anneaux tournent doucement au repos ; très vite et en s'inclinant pendant le voyage
       const voyage = vitesse > 1;
+      renard.groupe.position.y=.42+machine.position.y;
       anneaux.forEach((a, k) => {
         a.pivot.rotation.y += a.sens * vitesse * dt * (1 + k * 0.3);
         const cible = voyage ? (k - 1) * 0.6 + Math.sin(t * 6 + k) * 0.25 : Math.sin(t * 0.8 + k * 2) * 0.05;
@@ -427,7 +445,7 @@ export default {
         a.m.material.opacity = voyage ? 0.95 : 0.7 + Math.sin(t * 2 + k) * 0.15;
       });
       aiguilles.forEach((g, k) => { g.rotation.z += (k ? -1 : 1) * (voyage ? 12 : 0.15) * dt; });
-      if (voyage) lampes.forEach((l, k) => { l.scale.setScalar(((Math.floor(t * 20) + k) % 4) === 0 ? 1.6 : 1); });
+      if (voyage) lampes.forEach((l, k) => { l.scale.setScalar(((Math.floor(t * 6) + k) % 4) === 0 ? 1.6 : 1); });
       else lampes.forEach((l) => l.scale.setScalar(1));
       spirale.rotation.z -= dt * (voyage ? 9 : 0.8);
       curseur.rotation.y += dt * 2;

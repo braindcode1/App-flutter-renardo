@@ -81,12 +81,13 @@ jobs:
           cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
           cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
-      # Les symboles de débogage (37 Mo) sont rangés à part et le bundle est signé de nouveau : au-delà de 500 Mo environ, l'envoi à Google Play est refusé (erreur 413).
+      # Les symboles de débogage (37 Mo) sont rangés à part et le bundle est signé de nouveau. La limite de Google porte sur ce que télécharge un téléphone (500 Mo), pas sur le fichier.
       - name: Compression AAB sans perte
         if: env.HAS_KEYSTORE == 'true'
         run: |
           python3 -c 'import ctypes.util; assert ctypes.util.find_library("deflate")' || { sudo apt-get update && sudo apt-get install -y libdeflate0; }
           python3 tool/test_recompresser_aab.py
+          python3 tool/test_taille_aab.py
 
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
@@ -99,7 +100,7 @@ jobs:
           flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }} --dart-define="APP_VERSION=$version"
           cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
           bash tool/alleger-aab.sh dist/renardeau-payant.aab android/app/upload-keystore.jks symboles.zip
-          test "$(stat -c %s dist/renardeau-payant.aab)" -lt 500000000 || { echo "::error::Le bundle dépasse 500 Mo : l'envoi à Google Play sera refusé"; exit 1; }
+          python3 tool/taille-aab.py dist/renardeau-payant.aab
 
       - name: Nettoyage de la clé
         if: always()

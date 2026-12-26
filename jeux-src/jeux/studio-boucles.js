@@ -1,5 +1,6 @@
 // Jeu — Le studio des boucles (musique, « Créer un morceau sur ordinateur »). Douze boucles de quatre mesures, toutes
 // au même tempo : elles se superposent. Cinq missions, puis création libre.
+import { decorBoucles } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 
 const PISTES = [
@@ -15,13 +16,16 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { ami: ['objet', 'robot', 1.1], sol: '#23324A' });
+    decorBoucles(api);
     const boucles = PISTES.flatMap((p) => Object.keys(p.b));
     await m.charger(boucles.map((b) => `boucles/${b}.ogg`));
-    const actif = [null, null, null, null], sons = {};
+    const actif=[null,null,null,null],sons={};
+    const voyants=PISTES.map((p,i)=>{const a=new api.THREE.Mesh(new api.THREE.SphereGeometry(.11,12,8),new api.THREE.MeshBasicMaterial({color:'#3e4b59'}));a.position.set(-.75+i*.5,2.13,-2.61);api.scene.add(a);return a;});
+    window.__bouclesStudio=()=>({actif:[...actif],changements,libre});
     let changements = 0;
 
     const dessiner = (fini = false) => {
-      m.panneau(`${PISTES.map((p, i) => `<div class="rang"><div style="width:76px;display:grid;place-items:center;font-size:17px;color:#fff;background:${p.c};border-radius:16px">${p.nom}</div>${Object.entries(p.b).map(([k, n]) => `<button class="mb${actif[i] === k ? ' choisi' : ''}" style="font-size:17px;--c:${actif[i] === k ? p.c : '#6b7688'}" data-k="${k}">${n}</button>`).join('')}</div>`).join('')}${fini ? '<div class="rang" style="flex:none;height:56px"><button class="mb" style="--c:#E8731A" data-k="fini">J’ai fini mon morceau</button></div>' : ''}`);
+      m.panneau(`${PISTES.map((p, i) => `<div class="rang"><div style="width:64px;display:grid;place-items:center;font-size:15px;color:#fff;background:${p.c};border-radius:16px">${p.nom}</div>${Object.entries(p.b).map(([k, n]) => `<button class="mb${actif[i] === k ? ' choisi' : ''}" style="font-size:14px;padding:2px;--c:${actif[i] === k ? p.c : '#6b7688'}" data-k="${k}" aria-pressed="${actif[i]===k}">${n}</button>`).join('')}</div>`).join('')}${fini ? '<div class="rang" style="flex:none;height:56px"><button class="mb" style="--c:#E8731A" data-k="fini">J’ai fini mon morceau</button></div>' : ''}`);
     };
     let libre = false;
     const changer = (k) => {
@@ -31,7 +35,7 @@ export default {
       if (avant) sons[avant].regler(0);
       actif[i] = avant === k ? null : k;
       if (actif[i]) sons[k].regler(VOLUME[i]);
-      changements++;
+      changements++;voyants[i].material.color.set(actif[i]?PISTES[i].c:'#3e4b59');
       dessiner(libre);
     };
     const n = () => actif.filter(Boolean).length;
@@ -70,9 +74,9 @@ export default {
       changements = 0;
       dessiner(true);
       const fin = m.clic(['fini']);
-      m.aider(() => (changements < 2 ? 'batterie-3' : 'fini'));
+      m.aider(()=>changements===0?'batterie-3':changements===1?'basse-1':'fini');
       await fin;
-      Object.values(sons).forEach((s) => s.arreter(1));
+      Object.values(sons).forEach(s=>s.arreter(1));voyants.forEach(v=>v.material.color.set('#3e4b59'));
       m.finir(changements >= 2 && n() >= 2 ? 3 : 2, `Ton morceau a ${n()} piste${n() > 1 ? 's' : ''}. Tu es compositeur ou compositrice !`, 'Beaucoup de morceaux sont faits de boucles posées les unes sur les autres.');
     };
     return m.lancer(partie);

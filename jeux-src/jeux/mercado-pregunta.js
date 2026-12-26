@@ -12,6 +12,11 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerPanneau(api, { ami: ['objet', 'fraise', 0.9], sol: '#D2600F', haut: 50 });
+    const {THREE,scene}=api;
+    // Cagettes et fruits colorés, sans substituer les assets de personnages.
+    const mat=color=>new THREE.MeshLambertMaterial({color});const bois=mat('#C49569');
+    const poser=(geo,ma,x,y,z)=>{const o=new THREE.Mesh(geo,ma);o.position.set(x,y,z);o.castShadow=true;scene.add(o);return o;};
+    for(let i=0;i<2;i++){const x=i?1.8:-1.8;poser(new THREE.BoxGeometry(.6,.30,.40),bois,x,.19,-.74);for(let j=0;j<3;j++)poser(new THREE.SphereGeometry(.12,12,8),mat(i?'#F0CA41':'#D46137'),x+(j-1)*.18,.41,-.74);}
     const clients = api.melanger(PRODUITS).slice(0, 3), prix = api.melanger([3, 4, 6, 7, 8, 9]), TOTAL = 9;
     const bulle = (es, fr = '') => `<div class="carte" style="flex:1;display:flex;flex-direction:column;justify-content:center;font-size:25px"><b style="color:#D2600F">${es}</b><small style="font-size:17px">${fr}</small></div>`;
     return m.lancer(async () => {
@@ -34,9 +39,9 @@ export default {
         m.verdict(true, '« ¿Cuánto cuestan? » : combien coûtent-ils ? On l’utilise pour plusieurs choses.');
         await api.attendre(2.2);
 
-        let somme = 0, bien = true;
+        let somme = 0, bien = true;const pieces=[];
         hud.question('Lis bien le prix : combien dois-tu payer ?');
-        const montrer = () => m.panneau(bulle(`Son ${NOMBRES[euros]} euros.`, `Dans ta main : ${somme} €`) + boutons([['1', '+ 1 €', '#A97400'], ['2', '+ 2 €', '#A97400'], ['5', '+ 5 €', '#0E7490']], { hauteur: 62, taille: 23 }) + boutons([['vide', 'Recommencer', '#6B7480'], ['payer', 'Pagar', '#2E8B57']], { hauteur: 62, taille: 21 }));
+        const montrer = () => m.panneau(bulle(`Son ${NOMBRES[euros]} euros.`, `Dans ta main : ${somme} €<br><span style="display:inline-flex;flex-wrap:wrap;justify-content:center;gap:3px">${pieces.map(n=>`<span style="border:2px solid #A97400;background:#F7D577;color:#23324A;border-radius:50%;width:26px;height:26px;font-size:12px;line-height:22px">${n}€</span>`).join('')}</span>`) + boutons([['1', '+ 1 €', '#A97400'], ['2', '+ 2 €', '#A97400'], ['5', '+ 5 €', '#0E7490']], { hauteur: 62, taille: 23 }) + boutons([['vide', 'Vider', '#6B7480'], ['retirer','Retirer','#7754BC'], ['payer', 'Pagar', '#2E8B57']], { hauteur: 53, taille: 16 }));
         const piece = () => { const d = euros - somme; if (d < 0) return 'vide'; return d === 0 ? 'payer' : String([5, 2, 1].find((n) => n <= d)); };
         montrer();
         for (;;) {
@@ -47,7 +52,7 @@ export default {
             m.verdict(false, `« ${NOMBRES[euros]} », c’est ${euros}. Tu as ${somme} € dans la main.`);
             continue;
           }
-          somme = k === 'vide' ? 0 : Math.min(20, somme + Number(k));
+          if(k==='vide')pieces.length=0;else if(k==='retirer')pieces.pop();else if(somme+Number(k)<=20)pieces.push(Number(k));somme=pieces.reduce((a,b)=>a+b,0);
           montrer();
         }
         m.manche(bien, TOTAL);

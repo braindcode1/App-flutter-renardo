@@ -13,12 +13,17 @@ const placards = <String, ({String nom, List<Accessoire> choix})>{
     (id: 'paille', nom: 'Chapeau de paille', cours: 4),
     (id: 'casque', nom: 'Casque audio', cours: 8),
     (id: 'couronne', nom: 'Couronne', cours: 20),
+    (id: 'toque', nom: 'Toque de chef', cours: 0),
+    (id: 'beret', nom: 'Béret d’artiste', cours: 3),
+    (id: 'explorateur', nom: 'Chapeau d’explorateur', cours: 8),
   ]),
   'yeux': (nom: 'Lunettes', choix: [
     (id: 'rondes', nom: 'Rondes', cours: 0),
     (id: 'carrees', nom: 'De soleil', cours: 0),
     (id: 'coeurs', nom: 'Cœurs', cours: 6),
     (id: 'etoiles', nom: 'Étoiles', cours: 12),
+    (id: 'hexagonales', nom: 'Hexagonales', cours: 0),
+    (id: 'science', nom: 'Lunettes de laboratoire', cours: 6),
   ]),
   'mains': (nom: 'Gants', choix: [
     (id: 'gants', nom: 'Gants', cours: 0),
@@ -36,6 +41,9 @@ const placards = <String, ({String nom, List<Accessoire> choix})>{
     (id: 'echarpe', nom: 'Écharpe', cours: 0),
     (id: 'sac', nom: 'Sac à dos', cours: 3),
     (id: 'cape', nom: 'Cape', cours: 18),
+    (id: 'noeud', nom: 'Nœud papillon', cours: 0),
+    (id: 'medaille', nom: 'Médaille de réussite', cours: 15),
+    (id: 'randonnee', nom: 'Sac de randonnée', cours: 10),
   ]),
 };
 
@@ -60,7 +68,7 @@ const encres = <({String nom, Color couleur})>[
 typedef Porte = ({String id, int encre});
 
 /// Les chapeaux qui cachent les cheveux du dessus.
-const chapeaux = {'casquette', 'bonnet', 'paille'};
+const chapeaux = {'casquette', 'bonnet', 'paille', 'toque', 'beret', 'explorateur'};
 
 /// Relit `tete:casquette:0,mains:gants:5` ; ce qui n'existe pas est oublié.
 Map<String, Porte> lireAccessoires(String code) {

@@ -207,6 +207,8 @@ export default {
     panneau.position.set(0, BY, -0.08);
     panneau.castShadow = true;
     scene.add(panneau);
+    const coins=[];
+    for(const x of [-2.02,2.02])for(const y of [-2.02,2.02]){const m=new THREE.Mesh(new THREE.SphereGeometry(.055,10,8),new THREE.MeshBasicMaterial({color:'#F2B33D'}));m.position.set(x,BY+y,.03);m.scale.z=.5;scene.add(m);coins.push(m);}
     for (const x of [-1.6, 1.6]) {
       const h = BY - 2.07 + 0.1;
       const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.11, h, 12), new THREE.MeshLambertMaterial({ color: '#8a5a33' }));
@@ -271,7 +273,7 @@ export default {
     try { ami = await api.objet('fraise', { taille: 0.7, position: [1.45, 0, 2], tourne: -0.3 }); } catch (e) { ami = null; }
 
     // ---------- déroulé
-    let m = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, cur = null, temps = 0, question = '';
+    let m = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, cur = null, temps = 0, question = '',indices=0,indiceDonne=false;
 
     const exposer = () => {
       let point = null;
@@ -279,7 +281,7 @@ export default {
         const v = new THREE.Vector3(X(cur.c), Y(cur.r), 0.05).project(camera);
         point = [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
       }
-      window['__sudoku-fruits'] = { ouvert, fini, manche: m, erreurs, bon: cur && !fini ? cur.sol[cur.r][cur.c] : -1, type: cur ? cur.type : null, point };
+      window['__sudoku-fruits'] = { ouvert, fini, manche: m, erreurs, bon: cur && !fini ? cur.sol[cur.r][cur.c] : -1, type: cur ? cur.type : null, point,indices,coins:coins.length };
     };
 
     const choisir = (v) => {
@@ -339,7 +341,7 @@ export default {
     };
 
     function nouvelle() {
-      m++;
+      m++;indiceDonne=false;
       if (m >= MANCHES) return finir();
       erreurs = 0;
       cur = fabriquer(TYPES[m], VIDES[m]);
@@ -381,12 +383,13 @@ export default {
       api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, phrase);
     }
 
-    api.boutons(FRUITS.map((f, i) => ({
-      html: `<img src="${f.url}" alt="" style="height:1.5em;width:1.5em;vertical-align:middle;margin-right:0.2em;border-radius:0.3em">${f.mot}`,
+    const indice=()=>{if(!ouvert||indiceDonne||!cur)return;indiceDonne=true;indices++;montrer(cur.type,cur.r,cur.c,'#F2B33D');hud.question(`Regarde ${NOM[cur.type]} : quel fruit manque ?`);api.dire(`Regarde ${NOM[cur.type]}.`);exposer();};
+    api.boutons([...FRUITS.map((f, i) => ({
+      html: `<span style="display:block;font-size:12px;line-height:1.02"><img src="${f.url}" alt="" style="height:25px;width:25px;border-radius:5px"><br>${f.mot}</span>`,
       classe: 'bleu texte',
       touche: String(i + 1),
       action: () => choisir(i),
-    })));
+    })),{html:'<span style="font-size:12px">Indice</span>',classe:'texte violet',action:indice}]);
     api.touchable(renard.groupe, () => { if (ouvert) { api.dire(question); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     // présentation : une grille complète, puis une ligne, une colonne et un carré surlignés

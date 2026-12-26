@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/cuerpo-renardeau.js
 // Jeu — El cuerpo : les parties du corps en espagnol (après la leçon 194 « El cuerpo »).
 // Renardeau montre une partie de son corps : une flèche et un anneau dorés la désignent, et il fait un geste.
@@ -18,11 +19,15 @@ const cap = (t) => t[0].toUpperCase() + t.slice(1);
 export default {
   id: 'cuerpo-renardeau',
   async creer(api) {
-    const { THREE, scene, renard, hud } = api;
+    const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#91A77B');eclairage(api,{ciel:'#EAF0F5',sol:'#BDB99B',soleil:'#FFF0D8',amb:1.04,key:1.57});
     api.cadrer({ debout: [[0, 1.4, 4.2], [0, 1.15, 0]], couche: [[0, 1.3, 4.6], [0, 1.0, 0]] });
 
     renard.groupe.position.set(0, 0, 0);
+    // Un petit podium anatomique, sans obstacle devant le personnage.
+    const tapis=new THREE.Mesh(new THREE.CircleGeometry(1.32,40),matiere(THREE,'#D6BD89','tissu',[4,4],.95));tapis.rotation.x=-Math.PI/2;tapis.position.y=.008;scene.add(tapis);
+    const bord=new THREE.Mesh(new THREE.TorusGeometry(1.31,.025,8,36),new THREE.MeshStandardMaterial({color:'#947044',metalness:.15,roughness:.66}));bord.rotation.x=Math.PI/2;bord.position.y=.015;scene.add(bord);
     const boite = new THREE.Box3().setFromObject(renard.groupe);
     const H = boite.max.y > 0.5 ? boite.max.y : 1.7;
 
@@ -42,17 +47,26 @@ export default {
     anneau.renderOrder = 5;
     anneau.visible = false;
     scene.add(fleche, anneau);
-    let flecheX = 0, flecheY = 0;
+    let flecheX=0,flecheY=0,partieActive=null;
+    // Les GLB Riko et élèves partagent la nomenclature Mixamo ; Three retire parfois le ':'.
+    const bones=new Map();renard.groupe.traverse(o=>{if(o.isBone&&o.name)bones.set(o.name.toLowerCase().replace(/[^a-z0-9]/g,''),o);});
+    const trouver=n=>[...bones].find(([k])=>k.endsWith(n.toLowerCase().replace(/[^a-z0-9]/g,'')))?.[1];
+    const cibles={cabeza:['head','headtopend'],brazos:['leftarm','leftforearm'],manos:['lefthand','leftHandIndex1'],piernas:['leftupleg','leftleg'],pies:['leftfoot','lefttoebase']};
+    const pointsOs=Object.fromEntries(Object.entries(cibles).map(([id,n])=>[id,n.map(trouver)]));
+    const a3=new THREE.Vector3(),b3=new THREE.Vector3();
+    const suivre=p=>{
+      const r=Math.max(p.r*H,.08),[a,b]=pointsOs[p.id]||[];
+      if(a){a.getWorldPosition(a3);if(b){b.getWorldPosition(b3);a3.lerp(b3,.5);}anneau.position.copy(a3);anneau.position.z+=.39;}
+      else anneau.position.set(p.cx*H,p.cy*H+(p.id==='pies'?.05:0),.35);
+      anneau.scale.set(r,r,1);flecheX=anneau.position.x+r+.05;flecheY=anneau.position.y;fleche.position.z=anneau.position.z+.045;
+      if(camera)anneau.quaternion.copy(camera.quaternion);
+    };
 
     const montrer = (p) => {
-      const r = Math.max(p.r * H, 0.08);
-      anneau.position.set(p.cx * H, p.cy * H + (p.id === 'pies' ? 0.05 : 0), 0.35);
-      anneau.scale.set(r, r, 1);
+      partieActive=p;suivre(p);
       anneau.material.opacity = 0.85;
       anneau.visible = true;
-      flecheX = p.cx * H + r + 0.05;
-      flecheY = anneau.position.y;
-      fleche.position.set(flecheX, flecheY, 0.4);
+      fleche.position.x=flecheX;fleche.position.y=flecheY;
       fleche.visible = true;
       if (p.geste === 'Walking') {
         api.jouer('Walking');
@@ -61,7 +75,7 @@ export default {
         api.jouer(p.geste, { boucle: false, puis: 'Idle_11' });
       }
     };
-    const cacher = () => { fleche.visible = false; anneau.visible = false; };
+    const cacher = () => { fleche.visible = false; anneau.visible = false;partieActive=null; };
 
     // ordre des manches : chaque partie revient, jamais deux fois de suite
     const tirage = [];
@@ -72,7 +86,7 @@ export default {
     }
 
     let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], temps = 0;
-    const exposer = () => { window.__cuerpo = { ouvert, manche, bon, choix: choix.map((c) => c.id) }; };
+    const exposer = () => { window.__cuerpo = { ouvert, manche, bon, choix: choix.map(c=>c.id), partie:tirage[manche]?.id, osTrouves:bones.size, osActif:!!(tirage[manche]&&pointsOs[tirage[manche].id][0]) }; };
     exposer();
 
     api.touchable(renard.groupe, () => {
@@ -102,7 +116,7 @@ export default {
         hud.bandeau('¡Muy bien !', '#2E8B57', 1000);
         hud.question(`${cap(p.fr)} = ${p.es}`);
         api.dire(`Bravo ! ${cap(p.fr)}, en espagnol, ça se dit : ${p.son}.`);
-        api.jouer('Clapping_Run', { boucle: false, puis: 'Idle_11' });
+        api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         api.apres(3.6, nouvelle);
       } else {
         const faux = choix[i];
@@ -140,7 +154,7 @@ export default {
 
     return (dt) => {
       temps += dt;
-      if (fleche.visible) fleche.position.x = flecheX + 0.06 + Math.sin(temps * 6) * 0.05;
+      if(fleche.visible&&partieActive){suivre(partieActive);fleche.position.x=flecheX+.06+Math.sin(temps*6)*.05;fleche.position.y=flecheY;}
       if (anneau.visible) anneau.material.opacity = 0.6 + 0.3 * Math.sin(temps * 5);
     };
   },

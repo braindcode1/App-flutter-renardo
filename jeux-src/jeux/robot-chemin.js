@@ -8,6 +8,8 @@
 // Après deux essais, Renardeau montre un programme qui marche.
 // Pas de chrono et pas de vies.
 // Si le modèle du robot ne se charge pas, un simple pion (cylindre et cône) le remplace sur la grille.
+import { atelierTechnique } from '../decor-technique-studio.js';
+import { materiauGrain } from '../decor-sciences-studio.js';
 const CASE = 1.0;
 const N = 4;
 const MANCHES = 8;
@@ -37,21 +39,22 @@ export default {
   id: 'robot-chemin',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    atelierTechnique(api,'ATELIER DE PROGRAMMATION','robot');
     api.cadrer({ debout: [[0, 7.2, 6.6], [0, 0, -0.9]], couche: [[0, 6.4, 7.2], [0, 0, -0.6]] });
     await api.chargerObjets(['etoile'], 0.62);
 
     const pos = (c, r) => [(c - (N - 1) / 2) * CASE, (r - (N - 1) / 2) * CASE];
 
     // ---------- plateau dessiné en code
-    const socle = new THREE.Mesh(new THREE.BoxGeometry(N * CASE + 0.4, 0.12, N * CASE + 0.4), new THREE.MeshLambertMaterial({ color: '#23324A' }));
+    const socle = new THREE.Mesh(new THREE.BoxGeometry(N * CASE + 0.4, 0.12, N * CASE + 0.4), new THREE.MeshStandardMaterial({color:'#354a53',metalness:.18,roughness:.73}));
     socle.position.y = 0.06;
     socle.receiveShadow = true;
     scene.add(socle);
+    const dalles=[materiauGrain(THREE,'#e4d7b8','#b6a384'),materiauGrain(THREE,'#f5efe0','#c8bea9')];
     for (let c = 0; c < N; c++) {
       for (let r = 0; r < N; r++) {
         const t = new THREE.Mesh(new THREE.BoxGeometry(CASE * 0.94, 0.04, CASE * 0.94),
-          new THREE.MeshLambertMaterial({ color: (c + r) % 2 ? '#FFF8EC' : '#F6E3BC' }));
+          dalles[(c+r)%2]);
         const [x, z] = pos(c, r);
         t.position.set(x, 0.14, z);
         t.receiveShadow = true;
@@ -102,14 +105,16 @@ export default {
     const caisses = [];
     const traces = [];
 
+    let controles=[];
     const exposer = () => {
+      controles.forEach(b=>b.disabled=!ouvert);
       window['__robot-chemin'] = { ouvert, manche, essai, longueur: programme.length, solution: [...solution], boutons: { ...BOUTONS } };
     };
     exposer();
 
     const afficher = (actif = -1) => {
       const t = programme.length ? programme.map((f, i) => (i === actif ? '▸' : '') + DIRS[f].s).join(' ') : '…';
-      hud.question(`Programme : ${t}`);
+      hud.question(`Programme ${programme.length}/${MAX} : ${t}`);
     };
 
     const chercher = (d, e, bloc) => {
@@ -130,7 +135,7 @@ export default {
       return [];
     };
 
-    const effacerTraces = () => { for (const t of traces) scene.remove(t); traces.length = 0; };
+    const effacerTraces=()=>{for(const t of traces){scene.remove(t);t.geometry.dispose();t.material.dispose();}traces.length=0;};
     const tracer = (c, r) => {
       const [x, z] = pos(c, r);
       const p = new THREE.Mesh(new THREE.CircleGeometry(0.12, 16), new THREE.MeshBasicMaterial({ color: '#2864B7', transparent: true, opacity: 0.7 }));
@@ -147,6 +152,8 @@ export default {
       effacerTraces();
     };
 
+    const caisseMat=materiauGrain(THREE,'#77936e','#405b3e','bois');
+    const renfort=new THREE.MeshStandardMaterial({color:'#c7ae83',roughness:.87});
     const preparer = (n) => {
       const miroir = api.hasard(2) === 1;
       const m = ([c, r]) => [miroir ? N - 1 - c : c, r];
@@ -155,9 +162,10 @@ export default {
       caisses.length = 0;
       for (const [c, r] of niveau.o) {
         const g = new THREE.Group();
-        const b = new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.72, 0.72), new THREE.MeshLambertMaterial({ color: '#1F5B45' }));
+        const b = new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.72, 0.72), caisseMat);
         b.castShadow = true;
-        g.add(b, new THREE.LineSegments(new THREE.EdgesGeometry(b.geometry), new THREE.LineBasicMaterial({ color: '#FFF8EC' })));
+        g.add(b);
+        for(const z of [-.366,.366]){for(const x of [-.28,.28]){const m=new THREE.Mesh(new THREE.BoxGeometry(.085,.72,.035),renfort);m.position.set(x,0,z);g.add(m);}const m=new THREE.Mesh(new THREE.BoxGeometry(.66,.09,.04),renfort);m.position.set(0,0,z);m.rotation.z=.70;g.add(m);}
         const [x, z] = pos(c, r);
         g.position.set(x, Y0 + 0.36, z);
         g.scale.setScalar(0.01);
@@ -336,7 +344,7 @@ export default {
       }
     };
 
-    api.boutons([
+    controles=api.boutons([
       { html: '⬅', classe: 'bleu', action: () => ajouter('gauche'), touche: 'ArrowLeft' },
       { html: '⬆', classe: 'bleu', action: () => ajouter('haut'), touche: 'ArrowUp' },
       { html: '⬇', classe: 'bleu', action: () => ajouter('bas'), touche: 'ArrowDown' },
@@ -345,6 +353,7 @@ export default {
       { html: '⌫', classe: 'rouge', action: effacer, touche: 'Backspace' },
     ]);
 
+    controles.forEach(b=>b.disabled=true);
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
       api.dire("Touche les flèches dans l'ordre du chemin, puis le bouton vert.");

@@ -4,9 +4,14 @@
 // window.__kart = { x, centre, objets: [{ etoile, dans (m), x }], place, tour, d }.
 module.exports = async (page) => {
   const visuels = await page.evaluate(() => window.__kart.visuels);
-  if (visuels.officiels !== 4 || visuels.sapins !== 26) throw new Error('Modèles de course ou arbres manquants : ' + JSON.stringify(visuels));
+  if (visuels.officiels !== 4 || visuels.sapins !== 26 || visuels.panneaux !== 6 || visuels.haies !== 48) throw new Error('Modèles de course ou arbres manquants : ' + JSON.stringify(visuels));
   await page.click('#bas button:first-child'); // de vrais appuis Playwright sur les deux gros boutons
   await page.click('#bas button:last-child');
+  // Vérifie la récupération volontaire en relâchant le clavier après une vraie sortie.
+  await page.keyboard.down('ArrowLeft');
+  await page.waitForFunction(()=>window.__kart.herbe>.12,null,{timeout:60000});
+  await page.keyboard.up('ArrowLeft');
+  await page.waitForFunction(()=>window.__kart.assistances>.02,null,{timeout:60000});
   // KART_PILOTE=distrait : contrôle à la main d'une course sans tourner (herbe, champignons, 4e place)
   await page.evaluate((distrait) => {
     const [bG, bD] = document.querySelectorAll('#bas button');

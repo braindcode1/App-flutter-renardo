@@ -5,7 +5,7 @@ module.exports = async (page) => {
   const cliquer = async (e, nom) => {
     const c = e.cibles.find((k) => k.nom === nom);
     if (!c) throw new Error(`cible « ${nom} » absente pendant « ${e.attend} »`);
-    await page.mouse.click(c.x, c.y);
+    if(e.accessibles && (e.score%2===0)){const i=e.cibles.findIndex(x=>x.nom===nom);await page.locator('#bas button').nth(i).click();}else await page.mouse.click(c.x, c.y);
     await page.waitForTimeout(60);
   };
   const fait = {};
@@ -23,5 +23,6 @@ module.exports = async (page) => {
     else await cliquer(e, e.bon[0]);
   }
   const e = await etat();
+  if(e.decor!=='maison-commune')throw Error('décor non initialisé');
   if (e.score !== 12 || e.erreurs !== 1) throw new Error(`score ${e.score}, erreurs ${e.erreurs} (attendu : 12 et 1)`);
 };

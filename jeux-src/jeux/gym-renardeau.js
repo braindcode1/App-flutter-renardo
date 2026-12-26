@@ -5,6 +5,7 @@
 // L'enfant retient la suite, puis touche les cartes des mouvements dans l'ordre.
 // Le public (un mouton et un cochon) regarde en silence et applaudit à la fin.
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée.
+import { decorGym } from '../decor-exploration-studio.js';
 const MOUVEMENTS = [
   { anim: 'Hop_with_Arms_Raised', nom: 'Sauter', mot: 'SAUTER', bouton: '🙌 Sauter', classe: '', couleur: '#E8731A', geste: "un saut, les bras en l'air" },
   { anim: 'Bubble_Dance', nom: 'Danser', mot: 'DANSER', bouton: '💃 Danser', classe: 'violet', couleur: '#7754BC', geste: 'une petite danse' },
@@ -20,7 +21,7 @@ export default {
   id: 'gym-renardeau',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+
     api.cadrer({ debout: [[0, 3.0, 9.5], [0, 2.0, 0]], couche: [[0, 2.6, 9], [0, 1.9, 0]] });
 
     // ---------- décor dessiné en code : mur crème, estrade dorée, anneau qui marque chaque coup de tambour
@@ -36,7 +37,7 @@ export default {
     const anneau = new THREE.Mesh(new THREE.RingGeometry(0.95, 1.12, 48), anneauMat);
     anneau.rotation.set(-Math.PI / 2, 0, 0);
     anneau.position.set(0, 0.17, 0);
-    scene.add(mur, bande, estrade, anneau);
+    scene.add(mur, bande, estrade, anneau);decorGym(api,estrade,mur);
 
     const battement = () => {
       anneau.scale.set(1.3, 1.3, 1.3);
@@ -110,7 +111,7 @@ export default {
 
     const exposer = () => {
       window['__gym-renardeau'] = {
-        ouvert, fini, manche, pos, longueur: suite.length,
+        ouvert, fini, manche, pos, erreurs:erreursManche, longueur: suite.length,
         attendu: ouvert ? suite[pos] : -1,
         boutons: els.map((b) => { const r = b.getBoundingClientRect(); return [Math.round(r.left + r.width / 2), Math.round(r.top + r.height / 2)]; }),
       };
@@ -141,10 +142,11 @@ export default {
       api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1, `${juste} enchaînement${s} sur ${N} ! Une danse, c'est une suite de mouvements qu'on peut répéter.`);
     };
 
+    let erreursManche=0;
     const nouvelle = async () => {
       manche++;
       if (manche >= N) { finir(); return; }
-      suite = tirer(LONGUEURS[manche]);
+      suite = tirer(LONGUEURS[manche]);erreursManche=0;
       pos = 0;
       ouvert = false;
       placer(suite.length);
@@ -180,7 +182,7 @@ export default {
       const c = cases[pos];
       if (k === attendu) {
         const M = MOUVEMENTS[k];
-        montrer(pos, cartes[pos][k]);
+        montrer(pos, cartes[pos][k]);c.cadreMat.color.set('#2E8B57');
         api.etinceler(new THREE.Vector3(c.g.position.x, Y_CARTES, 0.2), M.couleur);
         battement();
         tambour?.jouer('Saut');
@@ -189,7 +191,7 @@ export default {
         if (pos < suite.length) { exposer(); return; }
         ouvert = false;
         exposer();
-        hud.score(++juste);
+        if(!erreursManche)hud.score(++juste);
         hud.temps((manche + 1) / N);
         hud.bandeau('Bravo !', '#2E8B57', 1100);
         hud.question("Bravo ! Tu as refait tout l'enchaînement.");
@@ -198,19 +200,19 @@ export default {
         api.apres(3.4, nouvelle);
         return;
       }
-      // erreur : on explique, on montre le bon enchaînement, puis on passe à la suite
+      // erreur : on explique le mouvement et laisse l'enfant compléter sa suite
       ouvert = false;
       exposer();
-      hud.temps((manche + 1) / N);
+      erreursManche++;
       const M = MOUVEMENTS[attendu];
       c.cadreMat.color.set('#C0392B');
-      for (let i = pos; i < suite.length; i++) montrer(i, cartes[i][suite[i]]);
+      montrer(pos,cartes[pos][attendu]);
       const phrase = `Presque ! Le mouvement ${pos + 1}, c'était « ${M.nom} » : ${M.geste}.`;
       hud.bandeau(`C'était ${M.nom}`, '#C0392B', 2000);
       hud.question(phrase);
-      api.dire(`${phrase} Regarde l'enchaînement en entier.`);
+      api.dire(`${phrase} Réessaie ce mouvement.`);
       api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-      api.apres(5.5, nouvelle);
+      api.apres(4.0,()=>{montrer(pos,attente[pos],false);c.cadreMat.color.set('#23324A');hud.question('À toi ! Continue dans l’ordre.');ouvert=true;exposer();});
     };
 
     hud.consigne('La gym de Riko');

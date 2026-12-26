@@ -15,7 +15,7 @@ const COULEURS = {
 const ORDRE = ['R', 'N', 'B', 'J'];
 
 // motifs symétriques (gauche-droite et haut-bas) : la couleur d'une case manquante se lit dans la case « en face »
-const MOTIFS = [
+export const MOTIFS = [
   ['NBRBN', 'BJRJB', 'RRNRR', 'BJRJB', 'NBRBN'],
   ['BBNBB', 'BNRNB', 'NRJRN', 'BNRNB', 'BBNBB'],
   ['RNRNR', 'NJBJN', 'RBNBR', 'NJBJN', 'RNRNR'],
@@ -42,6 +42,17 @@ const IDEE = "Il y a environ 2 000 ans, Rome est la capitale d'un très grand em
 const QUESTION_CASE = 'Quelle couleur va dans la case entourée ?';
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
+export const miroirsCase=k=>{const r=Math.floor(k/5),c=k%5;return [...new Set([r*5+4-c,(4-r)*5+c,(4-r)*5+4-c])].filter(m=>m!==k);};
+export function manquesValides(g,melange,n=3){
+  const toutes=Array.from({length:25},(_,i)=>i).filter(i=>i!==12);
+  for(let i=0;i<80;i++){
+    const tir=melange(toutes).slice(0,n);const set=new Set(tir);
+    if(tir.every(k=>miroirsCase(k).some(m=>!set.has(m)))&&new Set(tir.map(k=>g[Math.floor(k/5)][k%5])).size>=2)return tir.sort((a,b)=>a-b);
+  }
+  // Secours déterministe : cherche toutes les combinaisons (au plus C(24,4)).
+  const chercher=(debut,t)=>{if(t.length===n){const set=new Set(t);return t.every(k=>miroirsCase(k).some(m=>!set.has(m)))&&new Set(t.map(k=>g[Math.floor(k/5)][k%5])).size>=2?t:null;}for(let i=debut;i<toutes.length;i++){const r=chercher(i+1,[...t,toutes[i]]);if(r)return r;}return null;};
+  return chercher(0,[])||[0,3,11,19].slice(0,n);
+}
 export default {
   id: 'mosaique-romaine',
   async creer(api) {
@@ -78,6 +89,12 @@ export default {
       scene.add(fut, base, chapiteau);
     }
 
+    // Atrium : opus tessellatum, fresque ocre et entablement.
+    const mur=boite(8.8,4.7,.18,'#DEB788');mur.position.set(0,2.4,-1.2);scene.add(mur);
+    for(let k=0;k<11;k++)for(let j=0;j<5;j++){
+      const t=boite(.68,.035,.68,(k+j)%2?'#CBB69B':'#F5E9D1');t.position.set((k-5)*.72,.035,1+j*.72);scene.add(t);
+    }
+    for(const y of [.48,4.25]){const bande=boite(8.8,.21,.08,'#9F4935');bande.position.set(0,y,-1.07);scene.add(bande);}
     // ---------- la mosaïque : cadre, mortier, frise noire et blanche, 25 cases de 4 tesselles
     const panneau = new THREE.Group();
     panneau.position.set(0, 2.85, 0);
@@ -192,25 +209,11 @@ export default {
     let nMotif = 0, nQuestion = 0, q = null, boutonsQ = [], temps = 0;
 
     const exposer = () => {
-      window['__mosaique-romaine'] = { ouvert, fini, manche, type, bon, n: nbChoix, etape, case: iCase, deja, score };
+      window['__mosaique-romaine'] = { ouvert, fini, manche, type, bon, n: nbChoix, etape, case: iCase, deja, score, manques:[...manques], vides:[...vides], grille };
     };
 
     /** Trois cases à vider, jamais le centre ; chacune garde au moins une case « en face » visible. */
-    const choisirManques = (g) => {
-      const toutes = cases.map((_, k) => k).filter((k) => k !== indice(2, 2));
-      let secours = null;
-      for (let essai = 0; essai < 300; essai++) {
-        const choix = api.melanger(toutes).slice(0, 3);
-        const set = new Set(choix);
-        const ok = choix.every((k) => miroirs(k).some((m) => !set.has(m)));
-        if (!ok) continue;
-        const couleurs = new Set(choix.map((k) => g[cases[k].r][cases[k].c]));
-        const trie = choix.sort((a, b) => a - b);
-        if (couleurs.size >= 2) return trie;
-        secours = secours || trie;
-      }
-      return secours || [indice(0, 0), indice(1, 3), indice(3, 1)];
-    };
+    const choisirManques=(g)=>manquesValides(g,api.melanger, nMotif===1?2:nMotif===4?4:3);
     /** Cases symétriques d'une case : gauche-droite, haut-bas, coin opposé. */
     function miroirs(k) {
       const { r, c } = cases[k];
@@ -250,6 +253,7 @@ export default {
       const juste = grille[cases[k].r][cases[k].c];
       if (ORDRE[i] === juste) {
         colorer(k, juste, { anim: true });
+        vides.delete(k);
         api.etinceler(monde(k));
         cible.visible = false;
         repere.visible = false;
@@ -379,6 +383,7 @@ export default {
     // toucher Renardeau : il redit la consigne
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
+      if(type==='motif'){const k=manques[iCase];const m=miroirsCase(k).find(x=>!vides.has(x));if(m!==undefined)placer(repere,m);}
       api.dire(type === 'question' ? q.q : 'Quelle couleur va dans la case entourée ? Regarde la case en face : le motif est pareil des deux côtés.');
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
     });

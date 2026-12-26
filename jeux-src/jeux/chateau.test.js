@@ -17,4 +17,6 @@ module.exports = async (page) => {
     await page.click(`#bas button:nth-child(${d.bon + 1})`);
     if (m === 3) await page.waitForTimeout(900); // la capture « partie » montre le château à moitié construit
   }
+  const d=await page.evaluate(()=>window.__chateau);
+  if(d.reprises!==1 || d.pavage!==60) throw Error('reprise / avant-cour');
 };

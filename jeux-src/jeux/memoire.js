@@ -1,10 +1,11 @@
 // Jeu — Les lampions magiques : répète la suite. Une machine garde en mémoire ce qu'on lui montre, dans l'ordre.
+import { jardinDesLampions, enseigne } from '../decor-studio.js';
 export default {
   id: 'memoire',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     await api.chargerObjets(['lampion'], 0.95);
-    api.foret(false);
+    jardinDesLampions(api);
     api.cadrer({ debout: [[0, 4.6, 10.3], [0, 1.75, 0]], couche: [[0, 3.2, 8.4], [0, 1.2, 0]] });
     renard.groupe.position.set(0, 0, -1.9);
     api.jouer('Idle_11');
@@ -36,6 +37,7 @@ export default {
       g.add(lampion);
       g.position.set(PLACES[i][0], 0, PLACES[i][1]);
       scene.add(g);
+      enseigne(THREE,scene,String(i+1),PLACES[i][0],.17,PLACES[i][1]+.53,.39,.2,couleur);
       // halo et anneau de lumière : hors du groupe, pour ne pas agrandir la zone de toucher
       const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: lueur, color: '#FFD24A', transparent: true, opacity: 0, depthWrite: false }));
       halo.position.set(PLACES[i][0], H_SOCLE + 0.5, PLACES[i][1]);
@@ -98,7 +100,7 @@ export default {
       if (i === attendu) {
         allumer(i, 0.4);
         pos++;
-        if (pos < suite.length) return;
+        if (pos < suite.length) { hud.consigne(`À toi ! ${pos} / ${suite.length} lampions retrouvés.`);return; }
         phase = 'pause';
         manches++;
         hud.score(manches);

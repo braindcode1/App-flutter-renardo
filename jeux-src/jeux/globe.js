@@ -19,10 +19,18 @@ const ASTUCES = {
 export default {
   id: 'globe',
   async creer(api) {
-    const { THREE, renard, hud } = api;
+    const { THREE, renard, hud, scene, camera } = api;
     ciel(api);
     api.cadrer({ debout: [[0, 0, 12], [0, 0, 0]], couche: [[0, -0.3, 15.4], [0, -0.3, 0]] });
     const monde = creerMonde(api, { rayon: 3.05, position: [0, 0.85, 0], depart: [25, 10] });
+    // Anneau d'instrument d'observatoire, derrière la planète : il ne
+    // représente ni un méridien ni un pôle (la Terre reste libre de tourner).
+    const laiton=new THREE.MeshBasicMaterial({color:'#e4c583'});
+    const anneau=new THREE.Mesh(new THREE.TorusGeometry(3.30,.025,6,96),laiton);anneau.position.set(0,.85,-.6);scene.add(anneau);
+    const graduations=new THREE.InstancedMesh(new THREE.BoxGeometry(.035,.13,.025),laiton,32);
+    const repere=new THREE.Object3D();
+    for(let i=0;i<32;i++){const a=i/32*Math.PI*2;repere.position.set(Math.sin(a)*3.42,.85+Math.cos(a)*3.42,-.59);repere.rotation.z=-a;repere.updateMatrix();graduations.setMatrixAt(i,repere.matrix);}
+    scene.add(graduations);
     // Renardeau présente, sous le globe, sur sa petite estrade
     const SOL = -4.42;
     estrade(api, 0, SOL, 4, 0.95);
@@ -38,12 +46,12 @@ export default {
     monde.tournerVers(25, 10, 3.4, 1).then(() => { monde.verrou = false; });
 
     const cibles = api.melanger(CIBLES).slice(0, MANCHES);
-    let manche = -1, juste = 0, ouvert = false;
+    let manche = -1, juste = 0, ouvert = false, aideUtilisee=false, indices=0;
 
     const exposer = () => {
       // pour le scénario de test : la bonne réponse, et de quoi la trouver à l'écran
       window.__globe = {
-        ouvert, manche, juste,
+        ouvert, manche, juste, indices, decor:'instrument-observatoire',
         cible: manche >= 0 && manche < MANCHES ? cibles[manche].cle : null,
         centres: Object.fromEntries(CIBLES.map((c) => [c.cle, c.centre])),
         ecran: (lat, lon) => monde.ecran(lat, lon),
@@ -52,7 +60,7 @@ export default {
     };
 
     const finir = () => {
-      hud.question(null);
+      api.boutons([]);hud.question(null);
       hud.consigne('');
       monde.eteindre();
       monde.verrou = true;
@@ -65,7 +73,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) { exposer(); return finir(); }
-      const c = cibles[manche];
+      const c = cibles[manche];aideUtilisee=false;
       monde.eteindre();
       monde.verrou = false;
       hud.consigne(ASTUCES[c.cle] || `Question ${manche + 1} / ${MANCHES} — tourne, puis touche.`);
@@ -73,9 +81,17 @@ export default {
       api.dire(c.demande);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       ouvert = true;
+      api.boutons([{html:'Indice',classe:'texte bleu',action:indice,touche:'i'},{html:'🔊',classe:'bleu',action:()=>{if(ouvert)api.dire(cibles[manche].demande);},touche:' '}]);
       exposer();
     };
 
+    const indice=()=>{
+      if(!ouvert||aideUtilisee)return;
+      const c=cibles[manche];aideUtilisee=true;indices++;
+      const nord=c.centre[0]>=15?'dans la moitié nord':c.centre[0]<=-15?'dans la moitié sud':'près de l’équateur';
+      const phrase=c.ocean?'Cherche une grande étendue d’eau, '+nord+'.':'Cherche une grande terre, '+nord+'.';
+      hud.bandeau(phrase,'#2864B7',2200);api.dire(phrase);exposer();
+    };
     monde.surToucher((t) => {
       if (!ouvert) return;
       const c = cibles[manche];
@@ -84,8 +100,8 @@ export default {
       const large = monde.zonesAutour(t.lat, t.lon, c.ocean ? 3 : 5);
       const bon = t.zone === c.cle || pres.has(c.cle) || (!t.pays && large.has(c.cle));
       const touche = ZONES[t.zone] || ZONES[[...pres][0]] || null;
-      if (!bon && !touche) return; // (mer fermée : on ne compte rien)
-      ouvert = false;
+      if (!bon && !touche) {hud.bandeau('Une mer intérieure : cherche encore !','#2864B7',1300);return;}
+      ouvert = false;api.boutons([]);
       monde.verrou = true;
       hud.temps((manche + 1) / MANCHES);
       monde.eclairer(c.ocean ? { ocean: c.cle } : { continent: c.cle }, c.ocean ? '#8FE6FF' : '#F2B33D'); // eau : bleu clair lumineux

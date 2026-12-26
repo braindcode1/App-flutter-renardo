@@ -30,6 +30,8 @@ export default {
     fond.position.set(0, 0.03, 0);
     fond.receiveShadow = true;
     scene.add(fond);
+    // Bordure de pierres autour du potager.
+    const pierres=new THREE.InstancedMesh(new THREE.BoxGeometry(.23,.075,.18),mat('#c4b090'),24);const pm=new THREE.Matrix4();for(let i=0;i<24;i++)pierres.setMatrixAt(i,pm.makeTranslation(-COLS*PAS/2+i%12*(COLS*PAS/12),.04,(i<12?1:-1)*(RANGS*PAS/2+.28)));scene.add(pierres);
 
     const geoCase = new THREE.BoxGeometry(PAS - 0.06, 0.05, PAS - 0.06);
     const geoTige = new THREE.CylinderGeometry(0.025, 0.03, 0.16, 6);
@@ -87,7 +89,7 @@ export default {
     const reste = [6, 8, 10, 12, 15, 18, 20].filter((t) => !tirage.includes(t));
     tirage.splice(3, 0, reste[api.hasard(reste.length)]);
 
-    let manche = -1, points = 0, phase = 'attente', ouvert = false, w = 0, h = 0, cible = 0, erreurs = 0, bon = -1, nb = 0;
+    let manche = -1, points = 0, phase = 'attente', ouvert = false, w = 0, h = 0, cible = 0, erreurs = 0, bon = -1, nb = 0,indices=0,indiceDonne=false;
     let cloture = null, planches = [];
 
     /** Tous les rectangles du quadrillage qui ont l'aire t (largeur, nombre de rangées). */
@@ -104,7 +106,7 @@ export default {
     };
     const exposer = () => {
       window['__potager-aires'] = {
-        phase, ouvert, manche, cible, w, h, bon, nb, erreurs, points,
+        phase, ouvert, manche, cible, w, h, bon, nb, erreurs, points,indices,pierres:pierres.count,
         solution: sols(cible)[0] || null,
         cases: cases.map((l, r) => l.map((_, c) => ecran(cx(c), 0.11, cz(r)))),
       };
@@ -185,7 +187,7 @@ export default {
       manche++;
       if (manche >= MANCHES) return finir();
       cible = tirage[manche];
-      erreurs = 0;
+      erreurs = 0;indiceDonne=false;
       bon = -1;
       nb = 0;
       w = 1;
@@ -193,11 +195,11 @@ export default {
       enleverCloture();
       dessiner();
       phase = 'aire';
-      hud.consigne(`Potager ${manche + 1} / ${MANCHES} : touche un carreau, puis Valider.`);
+      hud.consigne(`Potager ${manche + 1}/${MANCHES} · aire ${w*h}/${cible}`);
       hud.question(questionAire());
       api.dire(questionAire());
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.boutons([{ html: '✔ Valider', classe: 'vert texte', action: valider, touche: 'Enter' }]);
+      api.boutons([{html:'✔ Valider',classe:'vert texte',action:valider,touche:'Enter'},{html:'Indice',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne||phase!=='aire')return;indiceDonne=true;indices++;const n=sols(cible)[0][0];hud.question(`Essaie un rectangle de ${n} colonnes. Combien de rangées ?`);api.dire(`Essaie ${n} colonnes.`);exposer();}}]);
       exposer();
       api.apres(0.4, () => { ouvert = true; exposer(); });
     };
@@ -206,6 +208,7 @@ export default {
       if (phase !== 'aire' || !ouvert) return;
       w = c + 1;
       h = r + 1;
+      hud.consigne(`${w} × ${h} = ${w*h} / ${cible} carreaux`);
       dessiner();
       exposer();
     };

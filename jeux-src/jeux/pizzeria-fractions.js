@@ -61,6 +61,9 @@ export default {
     four.position.set(-0.9, 0, -4.4);
     four.scale.setScalar(0.9);
     scene.add(four);
+    // Façade de four : petits carreaux de mosaïque autour du comptoir.
+    const mosaique=new THREE.Group();
+    for(let i=0;i<10;i++){const a=(i/9-.5)*Math.PI;const m=new THREE.Mesh(new THREE.BoxGeometry(.22,.07,.07),new THREE.MeshLambertMaterial({color:i%2?'#e7d8bd':'#c36e52'}));m.position.set(CX+Math.sin(a)*1.66,.51,CZ+Math.cos(a)*1.66);m.rotation.y=a;mosaique.add(m);}scene.add(mosaique);
 
     // ---------- Renardeau le pizzaiolo, et deux clients (animaux officiels)
     renard.groupe.position.set(-1.45, 0, -0.9);
@@ -116,7 +119,7 @@ export default {
       p.fromage.material.color.set(oui ? '#FFE9A0' : '#F6CF5C');
     };
 
-    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, ordre = null;
+    let manche = -1, juste = 0, erreurs = 0, ouvert = false, fini = false, ordre = null,indices=0,indiceDonne=false;
     const choisies = () => parts.filter((p) => p.choisie).length;
     const ecran = (v) => {
       camera.updateMatrixWorld();
@@ -128,14 +131,14 @@ export default {
         ouvert, fini, manche,
         n: parts.length,
         attendu: ordre ? (ordre.a * parts.length) / ordre.b : 0,
-        choisies: choisies(),
+        choisies: choisies(),indices,mosaique:mosaique.children.length,
         etats: parts.map((p) => p.choisie),
         points: parts.map((p) => ecran(new THREE.Vector3(CX + Math.sin(p.mil) * R * 0.55, Y0 + 0.13, CZ + Math.cos(p.mil) * R * 0.55))),
       };
     };
     const majConsigne = () => {
       const k = choisies();
-      hud.consigne(`Pizza ${manche + 1} / ${N} · ${k} ${pl(k)} sur ${parts.length}`);
+      hud.consigne(`Pizza ${manche + 1}/${N} · ${k}/${parts.length} sélectionnées`);
     };
     const texteCommande = () => `${maj(clients[manche % 2].nom)} veut ${ordre.ecrit} de la pizza. Elle est coupée en ${ordre.n} parts égales.`;
 
@@ -191,7 +194,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;indiceDonne=false;
       if (manche >= N) return finir();
       erreurs = 0;
       ordre = tirage[manche];
@@ -270,9 +273,11 @@ export default {
       exposer();
     };
 
+    const indice=()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;const besoin=ordre.a*parts.length/ordre.b;hud.question(`Indice : partage en ${ordre.b} groupes égaux, prends ${ordre.a} groupe(s) : ${besoin} parts.`);api.dire(`Partage en ${ordre.b} groupes égaux et prends ${ordre.a} groupe. Cela fait ${besoin} parts.`);exposer();};
     api.boutons([
-      { html: '🍕 Servir', classe: 'vert texte', action: servir, touche: 'Enter' },
-      { html: '↺ Effacer', classe: 'bleu texte', action: effacer, touche: 'Backspace' },
+      { html:'<span style="font-size:17px">🍕 Servir</span>', classe: 'vert texte', action: servir, touche: 'Enter' },
+      { html: '<span style="font-size:17px">↺ Effacer</span>', classe: 'bleu texte', action: effacer, touche: 'Backspace' },
+      {html:'<span style="font-size:17px">Indice</span>',classe:'texte violet',action:indice},
     ]);
 
     const tirage = [ORDRES[0], ...api.melanger(ORDRES.slice(1))];

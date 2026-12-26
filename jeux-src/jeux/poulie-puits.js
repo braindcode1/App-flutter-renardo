@@ -5,6 +5,8 @@
 // gros boutons. Ensuite, le seau monte : une flèche rouge montre le sens de la traction et la jauge montre l'effort.
 // Pas de chrono, pas de vies. Les formes (puits, seau, roues, corde) sont des géométries three.js.
 // Renardeau et le poussin sont des modèles officiels.
+import { courTechnique } from '../decor-technique-studio.js';
+import { materiauGrain } from '../decor-sciences-studio.js';
 const QUESTIONS = [
   {
     vue: 'sans', demo: 'sans', r: 0,
@@ -74,14 +76,14 @@ export default {
   id: 'poulie-puits',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    courTechnique(api,'puits');
     api.cadrer({ debout: [[0, 3.0, 8.6], [0.1, 2.2, 0]], couche: [[0, 2.6, 8], [0.1, 1.9, 0]] });
 
     const WX = -0.75, R = 0.2, HX = 0.95, HZ = 0.3, YB = 3.25;
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
 
     // ---------- le puits
-    const mur = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.95, 0.8, 32), mat('#B8AFA3'));
+    const mur = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.95, 0.8, 32), materiauGrain(THREE,'#b7b0a5','#77746c','grain',4,2));
     mur.position.set(WX, 0.4, 0);
     mur.castShadow = mur.receiveShadow = true;
     const bord = new THREE.Mesh(new THREE.TorusGeometry(0.88, 0.09, 10, 36), mat('#8C8378'));
@@ -97,17 +99,20 @@ export default {
       ligne.position.set(WX, 0.27 + k * 0.27, 0);
       scene.add(ligne);
     }
+    // Joints verticaux alternés des pierres, autour du puits.
+    const joint=mat('#777168');
+    for(let r=0;r<3;r++)for(let i=0;i<12;i++){const a=(i+r*.5)/12*2*Math.PI;const j=new THREE.Mesh(new THREE.BoxGeometry(.025,.25,.018),joint);j.position.set(WX+Math.cos(a)*.924,.135+r*.265,Math.sin(a)*.924);j.rotation.y=Math.PI/2-a;scene.add(j);}
     for (const dx of [-1.0, 1.0]) {
-      const poteau = new THREE.Mesh(new THREE.BoxGeometry(0.16, 3.4, 0.16), mat('#8A5A33'));
+      const poteau = new THREE.Mesh(new THREE.BoxGeometry(0.16, 3.4, 0.16), materiauGrain(THREE,'#a77b51','#6e4b31','bois'));
       poteau.position.set(WX + dx, 1.7, 0);
       poteau.castShadow = true;
       scene.add(poteau);
     }
-    const barre = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.16, 0.16), mat('#8A5A33'));
+    const barre = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.16, 0.16), materiauGrain(THREE,'#a77b51','#6e4b31','bois'));
     barre.position.set(WX, YB, 0);
     scene.add(barre);
     for (const s of [-1, 1]) {
-      const toit = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.07, 0.9), mat('#C0392B'));
+      const toit = new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.07, 0.9), materiauGrain(THREE,'#ab6350','#753f31','grain',4,2));
       toit.position.set(WX + s * 0.565, 3.535, 0);
       toit.rotation.z = -s * 0.3;
       toit.castShadow = true;
@@ -116,14 +121,15 @@ export default {
 
     // ---------- le seau (origine au fond du seau)
     const seau = new THREE.Group();
-    const corps = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.24, 0.45, 24), mat('#2864B7'));
+    const corps = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.24, 0.45, 24), new THREE.MeshStandardMaterial({color:'#4c7796',metalness:.4,roughness:.38}));
     corps.position.y = 0.225;
     const eau = new THREE.Mesh(new THREE.CircleGeometry(0.27, 24), new THREE.MeshBasicMaterial({ color: '#7FC8FF' }));
     eau.rotation.x = -Math.PI / 2;
     eau.position.y = 0.4;
     const anse = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.025, 6, 20, Math.PI), mat('#23324A'));
     anse.position.y = 0.45;
-    seau.add(corps, eau, anse);
+    const cerclage=new THREE.Mesh(new THREE.TorusGeometry(.298,.025,8,32),new THREE.MeshStandardMaterial({color:'#bcc4c3',metalness:.65,roughness:.38}));cerclage.rotation.x=Math.PI/2;cerclage.position.y=.43;
+    seau.add(corps,eau,anse,cerclage);
     seau.traverse((m) => { if (m.isMesh) m.castShadow = true; });
     seau.position.set(WX, 0.05, 0);
     scene.add(seau);
@@ -235,7 +241,8 @@ export default {
       if (demoActif) {
         const e = EFFORT[m];
         majFleche(e.r * 0.95 * Math.min(1, t * 3), m === 'sans', H);
-        hud.jauge(e.txt, e.r * t);
+        // La jauge représente l'effort requis, pas la progression du seau.
+        hud.jauge(e.txt, e.r);
       } else {
         fleche.visible = false;
       }

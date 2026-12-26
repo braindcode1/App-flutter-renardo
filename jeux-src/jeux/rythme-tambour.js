@@ -8,14 +8,41 @@ const COURT = 0.5;
 const LONG = 1.0;
 const MANCHES = 8;
 const IDEE = "Un rythme, c'est une suite de sons courts et de sons longs. On peut le frapper dans ses mains ou sur un tambour.";
-const GRIS = '#CFC6B4';
+const GRIS='#CFC6B4';
+export function analyserRythme(tapes,motif){
+  if(tapes.length!==motif.length+1 || !motif.length)return false;
+  const gaps=tapes.slice(1).map((t,i)=>t-tapes[i]);
+  if(gaps.some(g=>!Number.isFinite(g)||g<=0))return false;
+  const facteurs=[...motif].map(c=>c==='l'?2:1);
+  const bases=gaps.map((g,i)=>g/facteurs[i]).sort((a,b)=>a-b);
+  const med=a=>a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2;
+  const tempo=med(bases);
+  if(gaps.some((g,i)=>Math.abs(g/(tempo*facteurs[i])-1)>.40))return false;
+  const courts=gaps.filter((_,i)=>facteurs[i]===1).sort((a,b)=>a-b),longs=gaps.filter((_,i)=>facteurs[i]===2).sort((a,b)=>a-b);
+  return !courts.length||!longs.length||med(longs)>=med(courts)*1.38;
+}
 
 export default {
   id: 'rythme-tambour',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
-    api.cadrer({ debout: [[0, 2.3, 8.5], [0, 2.0, 0]], couche: [[0, 2.4, 8], [0, 1.6, 0]] });
+    api.cadrer({debout:[[0,2.4,8.9],[0,2.0,0]],couche:[[0,2.4,8.4],[0,1.6,0]]});
+    scene.background=new THREE.Color('#E5E0F2');
+    // Studio de rythmes : parquet, cloisons acoustiques, estrade et motif d'ondes.
+    const box=(w,h,d,x,y,z,c)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshLambertMaterial({color:c}));a.position.set(x,y,z);a.castShadow=a.receiveShadow=true;scene.add(a);return a;};
+    box(10,6,.12,0,3,-2.1,'#E7DFF1');
+    box(6.7,.16,4.6,0,.08,.2,'#CA9A60');
+    for(let i=0;i<14;i++)box(.022,.012,4.6,-3.15+i*.48,.163,.2,'#A87643');
+    for(const x of [-2.5,2.5]){
+      box(1.0,4,.16,x,2.07,-1.85,'#493E68');
+      for(let j=0;j<9;j++)box(.9,.18,.12,x,.42+j*.41,-1.69,j%2?'#7754BC':'#B09BCD');
+    }
+    const deco=new THREE.Group();deco.position.set(0,4.22,-1.72);
+    for(let i=0;i<15;i++){
+      const h=.14+(.5+.5*Math.sin(i*1.35))*.32;
+      const a=new THREE.Mesh(new THREE.BoxGeometry(.12,h,.04),new THREE.MeshLambertMaterial({color:i%2?'#E8731A':'#7754BC'}));a.position.x=(i-7)*.20;deco.add(a);
+    }scene.add(deco);
 
     // ---------- son du tambour fabriqué en code (aucun fichier, aucune requête)
     let ac = null;
@@ -80,11 +107,12 @@ export default {
     ligne.position.z = 0.05;
     tableau.add(cadre, fond, ligne);
     scene.add(tableau);
-    let disques = [];
+    let disques=[], intervalles=[];
     const geoDisque = new THREE.CylinderGeometry(0.26, 0.26, 0.07, 28);
     const preparer = (p) => {
-      for (const d of disques) tableau.remove(d);
-      disques = [];
+      for(const d of disques){tableau.remove(d);d.material.dispose();}
+      for(const d of intervalles){tableau.remove(d);d.geometry.dispose();d.material.dispose();}
+      disques=[];intervalles=[];
       const U = [...p].reduce((s, c) => s + (c === 'l' ? 2 : 1), 0);
       const u = Math.min(0.95, 3.5 / U);
       let x = -(U * u) / 2;
@@ -94,7 +122,11 @@ export default {
         d.position.set(x, 0, 0.08);
         tableau.add(d);
         disques.push(d);
-        if (i < p.length) x += (p[i] === 'l' ? 2 : 1) * u;
+        if(i<p.length){
+          const l=(p[i]==='l'?2:1)*u;
+          const rail=new THREE.Mesh(new THREE.BoxGeometry(Math.max(.10,l-.10),.065,.02),new THREE.MeshBasicMaterial({color:p[i]==='l'?'#7754BC':'#E8731A'}));
+          rail.position.set(x+l/2,-.34,.10);tableau.add(rail);intervalles.push(rail);x+=l;
+        }
       }
     };
     const griser = () => { for (const d of disques) d.material.color.set(GRIS); };
@@ -114,7 +146,7 @@ export default {
     ];
     const texte = (p) => [...p].map((c) => (c === 'l' ? 'BOUM…  ' : 'BOUM-')).join('') + 'BOUM';
 
-    let manche = -1, juste = 0, ouvert = false, motif = '', coups = [], silence = 0, attente = 0;
+    let manche=-1,juste=0,ouvert=false,motif='',coups=[],silence=0,attente=0,essai=0,phase='intro';
     let els = [];
 
     const exposer = () => {
@@ -123,7 +155,7 @@ export default {
         const r = els[0].getBoundingClientRect();
         bouton = [Math.round(r.left + r.width / 2), Math.round(r.top + r.height / 2)];
       }
-      window.__rythme = { ouvert, manche, motif, coups: motif.length + 1, tapes: coups.length, bouton };
+      window.__rythme={phase,ouvert,manche,motif,coups:motif.length+1,tapes:coups.length,bouton,essai,juste};
     };
 
     const frapper = (i, couleur) => {
@@ -150,20 +182,8 @@ export default {
       api.apres(t + 0.6, ok);
     });
 
-    /** Lit le rythme tapé, sans tenir compte de la vitesse : seuls comptent les écarts longs et courts. */
-    const lire = (ts, p) => {
-      const ecarts = [];
-      for (let i = 1; i < ts.length; i++) ecarts.push(Math.max(0.001, ts[i] - ts[i - 1]));
-      if (!ecarts.length) return '';
-      const min = Math.min(...ecarts), max = Math.max(...ecarts), ratio = max / min;
-      if (!/l/.test(p)) return ratio < 1.7 ? 'c'.repeat(ecarts.length) : 'x';
-      if (ratio < 1.25) return 'c'.repeat(ecarts.length);
-      const seuil = Math.sqrt(min * max);
-      return ecarts.map((g) => (g > seuil ? 'l' : 'c')).join('');
-    };
-
     const finir = () => {
-      ouvert = false;
+      phase='fin';ouvert = false;
       exposer();
       api.boutons([]);
       hud.consigne('');
@@ -175,12 +195,12 @@ export default {
     };
 
     const ouvrir = () => {
-      coups = [];
+      phase='question';coups = [];
       silence = 0;
       attente = 0;
       griser();
       ouvert = true;
-      hud.consigne('Touche le tambour ou le gros bouton.');
+      hud.consigne('Rythme '+(manche+1)+' / '+MANCHES+(essai?' — réessaie':' — à toi !'));
       hud.question('À toi ! Tape le même rythme.');
       api.dire('À toi !');
       api.jouer('Idle_11');
@@ -188,10 +208,9 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      phase='ecoute';manche++;
       if (manche >= MANCHES) return finir();
-      motif = motifs[manche];
-      coups = [];
+      motif=motifs[manche];essai=0;coups=[];
       preparer(motif);
       hud.consigne(`Rythme ${manche + 1} / ${MANCHES} — écoute bien`);
       hud.question('Écoute le tambour…');
@@ -202,12 +221,12 @@ export default {
     };
 
     const evaluer = () => {
-      const N = motif.length + 1, n = coups.length;
+      phase='correction';const N = motif.length + 1, n = coups.length;
       let ok = false, raison = '';
       if (n !== N) {
         raison = `Il y avait ${N} coups, tu en as tapé ${n}.`;
       } else {
-        ok = lire(coups, motif) === motif;
+        ok=analyserRythme(coups,motif);
         if (!ok) raison = /l/.test(motif)
           ? 'Le nombre de coups est bon. Écoute bien les sons longs et les sons courts.'
           : 'Le nombre de coups est bon. Ici, les coups sont réguliers, tous à la même distance.';
@@ -229,10 +248,10 @@ export default {
         api.dire(`${raison} Écoute encore le rythme.`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Listening_Gesture' });
         tambour?.reagir(false);
-        api.apres(2.2, async () => {
-          hud.question(texte(motif));
-          await jouerMotif(motif, '#E8731A');
-          api.apres(1.0, nouvelle);
+        api.apres(2.2,async()=>{
+          hud.question(texte(motif));await jouerMotif(motif,'#E8731A');
+          if(essai===0){essai=1;api.apres(.6,ouvrir);}
+          else api.apres(1,nouvelle);
         });
       }
     };
@@ -259,19 +278,22 @@ export default {
       void jouerMotif(motif, '#E8731A').then(ouvrir);
     };
 
-    els = api.boutons([
-      { html: '🥁 Tape !', classe: 'texte', action: taper, touche: ' ' },
-      { html: '👂 Réécouter', classe: 'bleu texte', action: reecouter, touche: 'r' },
-    ]);
-    api.touchable(cible, taper);
-
-    hud.consigne('Écoute le tambour, puis tape le même rythme.');
-    hud.question(IDEE);
-    hud.temps(0);
-    hud.score(0);
-    api.dire(`Le rythme du tambour ! ${IDEE}`);
+    const commencer=()=>{
+      if(phase!=='intro')return;
+      phase='ecoute';
+      try{if(ac&&ac.state==='suspended')void ac.resume().catch(()=>{});}catch{}
+      els=api.boutons([
+        {html:'🥁 Tape !',classe:'texte',action:taper,touche:' '},
+        {html:'👂 Réécouter',classe:'bleu texte',action:reecouter,touche:'r'},
+      ]);
+      exposer();api.apres(.6,nouvelle);
+    };
+    api.touchable(cible,()=>phase==='intro'?commencer():taper());
+    hud.consigne('Touche Écouter pour lancer le tambour.');
+    hud.question(IDEE);hud.temps(0);hud.score(0);
+    api.dire('Le rythme du tambour ! '+IDEE);
+    els=api.boutons([{html:'🎧 Écouter',classe:'texte vert',action:commencer}]);
     exposer();
-    api.apres(6.5, nouvelle);
 
     return (dt) => {
       if (onde.material.opacity > 0) {

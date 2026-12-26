@@ -4,9 +4,9 @@
 // laissent passer le courant (conducteurs), le bois, le plastique, le verre et la gomme non (isolants).
 import { scenePlanches, partiePlanches, ecrire, arrondi, PLACE } from '../planches.js';
 
-const OBJETS = [
+export const OBJETS = [
   { nom: 'une clé en métal', court: 'clé', conduit: true, couleur: '#9AA4AE' },
-  { nom: 'un crayon en bois', court: 'crayon', conduit: false, couleur: '#E8B04A' },
+  { nom: 'un morceau de bois sec', court: 'bois sec', conduit: false, couleur: '#E8B04A' },
   { nom: 'une bille en verre', court: 'bille', conduit: false, couleur: '#7FD4E8' },
   { nom: 'une gomme', court: 'gomme', conduit: false, couleur: '#F08AA8' },
   { nom: 'une pièce de monnaie', court: 'pièce', conduit: true, couleur: '#D8B24A' },
@@ -49,13 +49,32 @@ export default {
   id: 'conducteur-isolant',
   async creer(api) {
     const { THREE, scene } = api;
-    const decor = scenePlanches(api);
+    const decor=scenePlanches(api,{fond:'#E3EEF5',herbe:'#C1D8E6'});
+    // Laboratoire de démonstration basse tension, panneaux perforés et circuit miniature.
+    const boite=(w,h,d,x,y,z,c)=>{const a=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshLambertMaterial({color:c}));a.position.set(x,y,z);a.castShadow=a.receiveShadow=true;scene.add(a);return a;};
+    boite(11,7,.12,0,3.5,-1.75,'#DFEDF4');
+    const geoTrou=new THREE.CircleGeometry(.033,8),matTrou=new THREE.MeshBasicMaterial({color:'#527286'});
+    for(const x of [-2.9,2.9]){
+      boite(1.4,3.8,.12,x,3.0,-1.55,'#8DA9BA');
+      for(let i=0;i<5;i++)for(let j=0;j<7;j++){
+        const trou=new THREE.Mesh(geoTrou,matTrou);trou.position.set(x-.52+i*.26,1.55+j*.44,-1.475);scene.add(trou);
+      }
+    }
+    boite(1.82,.14,.95,.9,2.08,3.0,'#23324A');
+    const tube=(p,q,c)=>{const a=new THREE.Vector3(...p),b=new THREE.Vector3(...q),d=b.clone().sub(a);const m=new THREE.Mesh(new THREE.CylinderGeometry(.025,.025,d.length(),10),new THREE.MeshLambertMaterial({color:c}));m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());scene.add(m);return m;};
+    boite(.29,.34,.25,.35,2.34,2.72,'#7754BC');boite(.09,.09,.13,.35,2.55,2.72,'#D6DEE5');
+    const sample=boite(.34,.08,.23,.90,2.23,3.36,'#9AA4AE');
+    boite(.08,.14,.14,.70,2.26,3.36,'#9AA4AE');boite(.08,.14,.14,1.1,2.26,3.36,'#9AA4AE');
+    const chemin=[[.35,2.25,2.72],[.18,2.24,2.99],[.18,2.24,3.36],[.70,2.24,3.36],[1.10,2.24,3.36],[1.61,2.24,3.36],[1.61,2.24,2.73],[.90,2.24,2.73],[.35,2.25,2.72]];
+    for(let i=0;i<chemin.length-1;i++)if(i!==3)tube(chemin[i],chemin[i+1],'#C0392B');
+    const points=Array.from({length:5},()=>{const a=new THREE.Mesh(new THREE.SphereGeometry(.052,10,8),new THREE.MeshBasicMaterial({color:'#F2B33D'}));scene.add(a);a.visible=false;return a;});
+    let actif=false,tCircuit=0;
     // une ampoule 3D dessinée en code sur la colline
     const verre = new THREE.Mesh(new THREE.SphereGeometry(0.26, 24, 16), new THREE.MeshStandardMaterial({ color: '#E3E6EA', emissive: '#000000', transparent: true, opacity: 0.9 }));
-    verre.position.set(PLACE[0], PLACE[1] + 0.6, PLACE[2]);
+    verre.position.set(PLACE[0],PLACE[1]+.63,PLACE[2]-.26);
     scene.add(verre);
     const culot = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.22, 16), new THREE.MeshLambertMaterial({ color: '#7A8899' }));
-    culot.position.set(PLACE[0], PLACE[1] + 0.26, PLACE[2]);
+    culot.position.set(PLACE[0],PLACE[1]+.27,PLACE[2]-.26);
     scene.add(culot);
     const lumiere = new THREE.PointLight('#FFE066', 0, 5);
     lumiere.position.set(PLACE[0], PLACE[1] + 0.8, PLACE[2] + 0.5);
@@ -63,7 +82,7 @@ export default {
     const allumer = async (oui) => {
       verre.material.emissive.set(oui ? '#FFD23F' : '#000000');
       verre.material.color.set(oui ? '#FFF2A8' : '#E3E6EA');
-      lumiere.intensity = oui ? 6 : 0;
+      lumiere.intensity = oui ? 6 : 0;actif=oui;points.forEach(p=>{p.visible=oui;});
       if (oui) { verre.scale.setScalar(0.8); await api.tween(verre.scale, { x: 1, y: 1, z: 1 }, 0.4, 'rebond'); }
     };
     const manches = api.melanger(OBJETS).map((o) => ({
@@ -71,9 +90,9 @@ export default {
       choix: ['Oui, elle s\'allume', 'Non, elle reste éteinte'],
       bon: o.conduit ? 0 : 1,
       garderOrdre: true,
-      explication: o.conduit ? `Le métal laisse passer le courant : ${o.nom}, c'est un conducteur. L'ampoule s'allume !` : `${o.nom.charAt(0).toUpperCase() + o.nom.slice(1)} ne laisse pas passer le courant : c'est un isolant. L'ampoule reste éteinte.`,
+      explication: o.conduit ? `Le métal laisse passer le courant : ${o.nom}, c'est un conducteur. L'ampoule s'allume !` : `${o.nom.charAt(0).toUpperCase() + o.nom.slice(1)} ne laisse pas passer le courant : c'est un isolant dans cette expérience avec une petite pile. L'ampoule reste éteinte.`,
       dessin(g, l, h) { circuit(g, l, h, o); },
-      async avant() { await allumer(false); },
+      async avant() { sample.material.color.set(o.couleur);await allumer(false); },
       async apres() {
         decor.effacer(); circuit(decor.g, 640, 400, o, o.conduit); decor.maj();
         await allumer(o.conduit);
@@ -91,6 +110,11 @@ export default {
         dire: `${j} sur ${t} ! Les métaux sont des conducteurs, le bois, le plastique et le verre sont des isolants. Et on ne touche jamais une prise électrique !`,
       }),
     });
-    return () => {};
+    return (dt)=>{
+      tCircuit+=dt;
+      // Les lumières figurent le trajet d'énergie dans le circuit fermé ; pas une visualisation des électrons à l'échelle.
+      if(actif)points.forEach((p,k)=>{const q=(tCircuit*2+k*(chemin.length-1)/points.length)%(chemin.length-1),i=Math.floor(q),u=q-i;
+        p.position.set(...chemin[i]).lerp(new THREE.Vector3(...chemin[i+1]),u);p.position.y+=.045;});
+    };
   },
 };

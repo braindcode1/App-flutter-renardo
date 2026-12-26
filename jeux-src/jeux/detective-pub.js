@@ -6,17 +6,17 @@
 // Pas de chrono, pas de vies : chaque erreur est expliquée. Les affiches sont dessinées dans un canvas (texte et
 // formes simples) ; le produit est un objet officiel, la mascotte est le poussin officiel.
 
-const ASTUCES = {
+export const ASTUCES = {
   couleurs: { bouton: 'Couleurs', nom: 'les couleurs vives', pourquoi: 'Elles attirent ton regard.', absent: 'Les couleurs ici sont calmes.' },
   vite: { bouton: 'Vite !', nom: '« vite, plus que 2 »', pourquoi: 'Ça te pousse à acheter sans réfléchir.', absent: 'Personne ne te presse ici.' },
   mascotte: { bouton: 'Mascotte', nom: 'la mascotte rigolote', pourquoi: 'Un personnage amusant donne envie.', absent: "Il n'y a pas de mascotte ici." },
-  nouveau: { bouton: '«\u00a0Nouveau\u00a0»', nom: 'le mot « nouveau »', pourquoi: "Il donne envie d'essayer.", absent: "Le mot « nouveau » n'est pas écrit ici." },
-  offert: { bouton: '«\u00a0Offert\u00a0»', nom: 'le mot « offert »', pourquoi: 'On croit à un cadeau, mais il faut acheter quand même.', absent: "Le mot « offert » n'est pas écrit ici." },
+  nouveau: { bouton: 'Nouveau', nom: 'le mot « nouveau »', pourquoi: "Il donne envie d'essayer.", absent: "Le mot « nouveau » n'est pas écrit ici." },
+  offert: { bouton: 'Offert', nom: 'le mot « offert »', pourquoi: 'On croit à un cadeau, mais il faut acheter quand même.', absent: "Le mot « offert » n'est pas écrit ici." },
   musique: { bouton: 'Musique', nom: 'la musique joyeuse', pourquoi: 'Elle te met de bonne humeur.', absent: "Il n'y a pas de musique ici." },
 };
 
 // Publicités inventées (aucune marque). astuces : celles que l'affiche montre vraiment.
-const PUBS = [
+export const PUBS = [
   { id: 'bonbons', produit: 'bonbon', quoi: 'des bonbons', titre: 'Bonbons pétillants', lignes: ['Le goût qui fait', 'des étincelles !'], astuces: ['nouveau', 'couleurs'], defaut: 'Elle ne dit pas que trop de sucre abîme les dents.' },
   { id: 'voiture', produit: 'voiture', quoi: 'une petite voiture', titre: 'Voiture de course', lignes: ['La plus rapide', 'de la rue !'], astuces: ['vite'], defaut: 'Elle ne dit pas si la voiture se casse vite.' },
   { id: 'crepes', produit: 'crepe', quoi: 'des crêpes', titre: 'Crêpes du goûter', lignes: ['Le bon goût', 'du dimanche'], astuces: ['offert'], offert: 'Un autocollant OFFERT !', defaut: "Pour avoir l'autocollant, il faut acheter la crêpe." },
@@ -25,8 +25,8 @@ const PUBS = [
   { id: 'etoile', produit: 'etoile', quoi: 'une étoile lumineuse', titre: 'Étoile lumineuse', lignes: ['Elle brille', 'toute la nuit'], astuces: ['nouveau', 'offert'], offert: 'Une pile OFFERTE !', defaut: 'Elle ne dit pas combien de temps la pile dure.' },
 ];
 // La pub cachée : une vidéo où une personne montre un produit ; le petit mot « Publicité » le signale.
-const VIDEO = { id: 'crayons', video: true, produit: 'crayon', quoi: 'des crayons', titre: 'Léa teste ses crayons', lignes: ['Regardez comme', 'ils sont doux !'], astuces: ['musique'] };
-const INFOS = [
+export const VIDEO = { id: 'crayons', video: true, produit: 'crayon', quoi: 'des crayons', titre: 'Léa teste ses crayons', lignes: ['Regardez comme', 'ils sont doux !'], astuces: ['musique'] };
+export const INFOS = [
   { id: 'biblio', info: true, titre: 'Bibliothèque', lignes: ['Ouverte le samedi', 'de 10 h à 12 h'], dit: 'quand la bibliothèque est ouverte' },
   { id: 'fete', info: true, titre: "Fête de l'école", lignes: ['Vendredi à 17 h', 'dans la cour'], dit: 'le jour et le lieu de la fête' },
   { id: 'travaux', info: true, titre: 'Travaux', lignes: ["Pour aller à l'école,", 'passe par le parc'], dit: 'par où passer' },
@@ -35,6 +35,8 @@ const INFOS = [
 const IDEE = "Une publicité sert à te donner envie d'acheter. Elle utilise des astuces : à toi de les trouver !";
 const CLE = '__detective-pub';
 
+export function choisirAffiches(melange){return melange([VIDEO,melange(PUBS.filter(p=>p.astuces.includes('mascotte')))[0],melange(PUBS.filter(p=>p.astuces.includes('vite')))[0],melange(PUBS.filter(p=>p.astuces.includes('offert')))[0],...melange(INFOS).slice(0,2)]);}
+export function choixAstuce(p,melange){const vrais=melange(p.astuces).slice(0,2);const autres=melange(Object.keys(ASTUCES).filter(a=>!p.astuces.includes(a))).slice(0,3-vrais.length);return melange([...vrais,...autres]);}
 export default {
   id: 'detective-pub',
   async creer(api) {
@@ -50,6 +52,9 @@ export default {
     plinthe.position.set(0, 0.2, -0.68);
     scene.add(mur, plinthe);
 
+    // Mur du détective : briques décoratives et lampe au-dessus de l'affiche, panneaux fictifs.
+    const mat=(c)=>new THREE.MeshLambertMaterial({color:c});for(const x of [-2.4,2.4])for(let i=0;i<6;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.65,.39,.07),mat(i%2?'#D8BFAA':'#E7CDB4'));b.position.set(x+(i%2?.15:0),.7+i*.62,-.48);scene.add(b);}
+    const lampe=new THREE.Mesh(new THREE.BoxGeometry(1.8,.15,.25),mat('#35515F'));lampe.position.set(0,4.05,-.36);scene.add(lampe);const diffuse=new THREE.Mesh(new THREE.BoxGeometry(1.5,.04,.22),new THREE.MeshBasicMaterial({color:'#F4DCAA'}));diffuse.position.set(0,3.95,-.28);scene.add(diffuse);
     const W = 640, H = 512;
     const toile = document.createElement('canvas');
     toile.width = W;
@@ -168,7 +173,7 @@ export default {
         ecrire('♪', 95, 175, 90, '#F2B33D');
         ecrire('♫', W - 95, 175, 90, '#F2B33D');
         p.lignes.forEach((l, k) => ecrire(l, W / 2, 262 + k * 50, 42, '#FFF8EC'));
-        ecrire('♪ musique joyeuse ♪', W / 2, 380, 34, '#F2B33D');
+        ecrire('♪ musique joyeuse (indiquée) ♪', W / 2, 380, 30, '#F2B33D');
         // le petit mot « Publicité » : la vidéo est payée par l'entreprise
         g.fillStyle = 'rgba(255,255,255,0.92)';
         rond(W - 220, 432, 180, 36, 8);
@@ -259,13 +264,12 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // ---------- déroulé
-    const pubs = [VIDEO, ...api.melanger(PUBS).slice(0, 3)];
-    const tirage = api.melanger([...pubs, ...api.melanger(INFOS).slice(0, 2)]);
+    const tirage=choisirAffiches(api.melanger);
     const total = tirage.reduce((s, p) => s + (p.info ? 1 : 2), 0);
     let manche = -1, q = -1, etape = '', bon = -1, nb = 0, juste = 0, ouvert = false, fini = false;
-    let produit = null, choix = [], questionCourante = '';
+    let produit = null, choix = [], questionCourante = '',bons=[];
 
-    const exposer = () => { window[CLE] = { ouvert, fini, manche, etape, q, bon, n: nb, total }; };
+    const exposer = () => { window[CLE] = { ouvert, fini, manche, etape, q, bon, n: nb, total, bons:[...bons], affiche:tirage[manche], choix }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && questionCourante) { api.dire(questionCourante); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -274,28 +278,25 @@ export default {
     function poser(texte, liste, bonIndex, et) {
       q++;
       etape = et;
-      bon = bonIndex;
+      bons=Array.isArray(bonIndex)?bonIndex:[bonIndex];bon=bons[0];
       nb = liste.length;
       questionCourante = texte;
       hud.question(texte);
       api.dire(texte);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.boutons(liste.map((b, i) => ({ html: b.html, classe: `${b.classe} texte`, action: () => repondre(i) })));
+      api.boutons(liste.map((b, i) => ({ html: b.html, classe: `${b.classe} texte`, action: () => repondre(i), touche:String(i+1) })));
       api.apres(0.4, () => { if (!fini) { ouvert = true; exposer(); } });
     }
 
     function questionPubInfo(p) {
-      const t = p.video ? 'Cette vidéo : publicité ou information ?' : 'Cette affiche : publicité ou information ?';
-      poser(t, [{ html: 'Publicité', classe: '' }, { html: 'Information', classe: 'bleu' }], p.info ? 1 : 0, 'pubinfo');
+      const t = p.video ? 'Cette vidéo fictive : publicité (pub) ou information (info) ?' : 'Cette affiche : publicité (pub) ou information (info) ?';
+      poser(t, [{ html: 'Pub', classe: '' }, { html: 'Info', classe: 'bleu' }], p.info ? 1 : 0, 'pubinfo');
     }
 
     function questionAstuce(p) {
-      const vraie = p.astuces[api.hasard(p.astuces.length)];
-      const autres = api.melanger(Object.keys(ASTUCES).filter((a) => !p.astuces.includes(a))).slice(0, 3);
-      choix = api.melanger([vraie, ...autres]);
-      const couleurs = ['vert', 'violet', 'bleu', 'encre'];
-      poser(p.video ? 'Quelle astuce utilise cette vidéo ?' : 'Quelle astuce utilise cette pub ?',
-        choix.map((a, i) => ({ html: ASTUCES[a].bouton, classe: couleurs[i] })), choix.indexOf(vraie), 'astuce');
+      choix=choixAstuce(p,api.melanger);
+      const couleurs=['vert','violet','bleu','encre'];
+      poser(p.video?'Quelle astuce est indiquée dans cette vidéo fictive ?':'Quelle astuce vois-tu sur cette pub ?',choix.map((a,i)=>({html:ASTUCES[a].bouton,classe:couleurs[i]})),choix.map((a,i)=>p.astuces.includes(a)?i:-1).filter(i=>i>=0),'astuce');
     }
 
     function explication(p, i, ok) {
@@ -306,7 +307,7 @@ export default {
           : "C'est une publicité cachée. Le petit mot « Publicité » le dit : Léa est payée pour montrer ces crayons.";
         return `${ok ? "Oui, c'est" : "C'était"} une publicité : elle veut te vendre ${p.quoi}. ${p.defaut}`;
       }
-      const vraie = ASTUCES[choix[bon]];
+      const vraie = ASTUCES[choix[ok?i:bon]];
       if (ok) return `Oui, ${vraie.nom} ! ${vraie.pourquoi}`;
       return `${ASTUCES[choix[i]].absent} L'astuce, c'est ${vraie.nom}. ${vraie.pourquoi}`;
     }
@@ -316,7 +317,7 @@ export default {
       ouvert = false;
       exposer();
       const p = tirage[manche];
-      const ok = i === bon;
+      const ok = bons.includes(i);
       const texte = explication(p, i, ok);
       if (ok) {
         hud.score(++juste);

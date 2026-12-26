@@ -6,10 +6,11 @@ module.exports = async (page) => {
   const attendre = (n, err) => page.waitForFunction(([m, e]) => {
     const s = window['__sudoku-fruits'];
     return s && s.ouvert && !s.fini && s.manche === m && (e === null || s.erreurs === e);
-  }, [n, err], { timeout: 30000 });
+  }, [n, err], { timeout: 90000 });
   for (let m = 0; m < 8; m++) {
     await attendre(m, null);
     await page.waitForTimeout(250);
+    if(m===0){await page.locator('#bas button').nth(4).click();await page.waitForFunction(()=>window['__sudoku-fruits'].indices===1);const r=await lire();if(r.coins!==4)throw Error('cadre');}
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'sudoku-fruits-question.png') });
     let d = await lire();
     if (m === 1 || m === 4) {

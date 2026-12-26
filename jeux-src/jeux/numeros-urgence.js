@@ -7,13 +7,13 @@
 // Ton rassurant : aucune image d'accident, seulement Renardeau, un poussin compagnon et un grand téléphone dessiné en code.
 // Pas de chrono, pas de vies ; chaque erreur est expliquée.
 
-const NUMEROS = {
+export const NUMEROS = {
   '15': { role: 'le SAMU, pour la santé', court: 'SAMU', couleur: '#2E8B57', classe: 'vert' },
   '17': { role: 'la police ou la gendarmerie', court: 'Police', couleur: '#2864B7', classe: 'bleu' },
   '18': { role: 'les pompiers', court: 'Pompiers', couleur: '#C0392B', classe: 'rouge' },
   '112': { role: "le numéro d'urgence européen", court: 'Europe', couleur: '#7754BC', classe: 'violet' },
   '119': { role: 'pour les enfants en danger', court: 'Enfance', couleur: '#23324A', classe: 'encre' },
-  '114': { role: 'pour les personnes sourdes, par SMS', court: 'SMS', couleur: '#E8731A', classe: '' },
+  '114': { role: 'pour les personnes qui ne peuvent pas entendre ou parler, par SMS', court: 'SMS', couleur: '#E8731A', classe: '' },
 };
 const TOUS = ['15', '17', '18', '112', '119', '114'];
 
@@ -22,10 +22,10 @@ const F17 = 'Le 17, c\'est la police ou la gendarmerie : elles viennent quand qu
 const F18 = 'Le 18, ce sont les pompiers : ils viennent pour un feu ou un accident.';
 
 // n : le numéro attendu ; vital : le 112 est accepté aussi ; eviter : numéros jamais proposés (réponses discutables).
-const GROUPES = [
+export const GROUPES = [
   [
-    { q: 'Un adulte fait un malaise et ne répond plus.', n: '15', vital: true, fait: F15 },
-    { q: 'Quelqu\'un s\'est fait très mal et ne peut plus bouger.', n: '15', vital: true, fait: F15 },
+    { q: 'Un adulte fait un malaise et ne répond plus.', n: '15', vital: true, autres:['18'], fait: F15 },
+    { q: 'Quelqu\'un s\'est fait très mal et ne peut plus bouger.', n: '15', vital: true, autres:['18'], fait: F15 },
   ],
   [
     { q: 'Tu vois de la fumée sortir d\'une fenêtre.', n: '18', vital: true, fait: F18 },
@@ -33,16 +33,16 @@ const GROUPES = [
   ],
   [
     { q: 'Quelqu\'un casse la porte du voisin pour voler.', n: '17', vital: true, fait: F17 },
-    { q: 'Un inconnu embête des enfants et ne veut pas partir.', n: '17', vital: true, fait: F17 },
+    { q: 'Une personne menace des enfants dans la rue.', n: '17', vital: true, fait: F17 },
   ],
   [
-    { q: 'En vacances en Italie, quelqu\'un fait un malaise.', n: '112', vital: false, fait: 'Le 112 marche partout en Europe, et aussi en France. Les 15, 17 et 18 sont des numéros français.' },
+    { q: 'En vacances en Italie, quelqu\'un fait un malaise.', n: '112', vital: false, fait: 'Le 112 marche dans toute l’Union européenne, et aussi en France. Les 15, 17 et 18 sont des numéros français.' },
   ],
   [
-    { q: 'Un enfant te dit qu\'on lui fait souvent du mal chez lui.', n: '119', vital: false, eviter: ['17', '112'], fait: 'Le 119 écoute les enfants en danger, jour et nuit, gratuitement. Tu peux aussi en parler à un adulte de confiance.' },
+    { q: 'Un enfant te parle de violences chez lui, sans danger immédiat ici.', n: '119', vital: false, eviter: ['17', '112'], fait: 'Le 119 écoute les enfants en danger gratuitement. Si le danger est immédiat, appelle le 17 ou le 112. Parles-en à un adulte de confiance.' },
   ],
   [
-    { q: 'Une personne sourde doit appeler les secours.', n: '114', vital: false, eviter: ['112'], fait: 'Le 114 sert aux personnes sourdes ou malentendantes : on lui écrit par SMS.' },
+    { q: 'En France, une personne ne peut ni entendre ni parler au téléphone. Comment alerter les secours ?', n: '114', vital: false, eviter: ['112'], fait: 'En France, le 114 aide à alerter les secours par SMS si une personne ne peut pas entendre ou parler.' },
   ],
 ];
 
@@ -68,8 +68,9 @@ const T_REPONDRE = {
   ecran: ['Allô ?', 'Je', 'réponds'],
 };
 
-const IDEE = 'En cas d\'urgence, on appelle un numéro gratuit et on reste calme. Le 112 marche partout en Europe.';
+const IDEE = 'En cas d\'urgence, on appelle un numéro gratuit et on reste calme. Le 112 marche dans toute l’Union européenne.';
 
+export function numerosChoix(m,melange){const valides=[m.n,...(m.vital?['112']:[]),...(m.autres||[])];const bons=[...new Set(valides)];const pool=melange(TOUS.filter(c=>!bons.includes(c)&&!(m.eviter||[]).includes(c))).slice(0,4-bons.length);const choix=[...bons,...pool].sort((a,b)=>Number(a)-Number(b));return {choix,bons:choix.map((c,i)=>bons.includes(c)?i:-1).filter(i=>i>=0)};}
 export default {
   id: 'numeros-urgence',
   async creer(api) {
@@ -77,6 +78,10 @@ export default {
     api.foret(false);
     api.cadrer({ debout: [[0, 2.4, 8.2], [0.1, 1.4, 0]], couche: [[0, 2.2, 8.5], [0, 1.3, 0]] });
 
+    // Centre de formation : mur calme, bureau factice et grand avertissement permanent « SIMULATION ».
+    const bloc=(l,h,p,c,x,y,z)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(l,h,p),new THREE.MeshLambertMaterial({color:c}));o.position.set(x,y,z);scene.add(o);return o;};
+    bloc(8,4.2,.18,'#DDE9E7',0,2.1,-1.3);for(let i=0;i<8;i++)bloc(.10,3.8,.08,'#B2C7C6',-3.5+i,1.9,-1.18);bloc(8,.19,.08,'#537C80',0,.35,-1.16);
+    const signC=document.createElement('canvas');signC.width=640;signC.height=110;const sg=signC.getContext('2d');sg.fillStyle='#15394C';sg.fillRect(0,0,640,110);sg.fillStyle='#FFF8EC';sg.textAlign='center';sg.font='bold 38px sans-serif';sg.fillText('SIMULATION · AUCUN APPEL',320,67);const st=new THREE.CanvasTexture(signC);st.colorSpace=THREE.SRGBColorSpace;const panneau=new THREE.Mesh(new THREE.PlaneGeometry(3.9,.67),new THREE.MeshBasicMaterial({map:st}));panneau.position.set(0,3.3,-1.12);scene.add(panneau);
     // ---------- le grand téléphone (dessiné en code), avec un écran en canvas
     const toile = document.createElement('canvas');
     toile.width = 256;
@@ -142,7 +147,7 @@ export default {
     let manche = -1, juste = 0, ouvert = false, choix = [], bons = [], temps = 0;
 
     const exposer = () => {
-      const e = { ouvert, manche, total: N, bons: [...bons], nb: choix.length };
+      const e = { ouvert, manche, total: N, bons: [...bons], nb: choix.length, choix, situation:ordre[manche], simulation:true };
       window.__numerosUrgence = e;
       window['__numeros-urgence'] = e;
     };
@@ -174,9 +179,7 @@ export default {
         api.boutons(choix.map((c, i) => ({ html: c.t, classe: `${['bleu', 'violet', 'encre'][i % 3]} texte`, action: () => repondre(i), touche: String(i + 1) })));
         afficher('Au téléphone', '…', 'que faire ?', '#2864B7');
       } else {
-        const pool = api.melanger(TOUS.filter((c) => c !== m.n && !(m.eviter || []).includes(c))).slice(0, 3);
-        choix = [m.n, ...pool].sort((a, b) => Number(a) - Number(b));
-        bons = choix.map((c, i) => (c === m.n || (m.vital && c === '112') ? i : -1)).filter((i) => i >= 0);
+        ({choix,bons}=numerosChoix(m,api.melanger));
         api.boutons(choix.map((c, i) => ({ html: c, classe: NUMEROS[c].classe, action: () => repondre(i), touche: String(i + 1) })));
         afficher('Urgence', '?', 'quel numéro ?', '#E8731A');
       }
@@ -212,9 +215,7 @@ export default {
         } else {
           const c = choix[i];
           afficher('Appel gratuit', c, NUMEROS[c].court, NUMEROS[c].couleur);
-          const phrase = c === '112' && m.n !== '112'
-            ? `Oui, le 112 marche pour toute urgence. ${m.fait}`
-            : m.fait;
+          const phrase = c !== m.n ? `Oui, le ${c} permet aussi d'alerter les secours dans cette situation. ${m.fait}` : m.fait;
           hud.question(phrase);
           api.dire(`Oui ! ${phrase}`);
         }
@@ -230,7 +231,7 @@ export default {
           api.dire(`Pas tout à fait. ${m.fait}`);
         } else {
           const c = choix[i];
-          const autre = m.vital ? ' ou le 112' : '';
+          const autre = [ ...(m.vital?['112']:[]), ...(m.autres||[]) ].map(n=>' ou le '+n).join('');
           afficher('Appel gratuit', m.n, NUMEROS[m.n].court, NUMEROS[m.n].couleur);
           hud.bandeau(`C'était le ${m.n}`, '#C0392B', 2200);
           const phrase = `Le ${c}, c'est ${NUMEROS[c].role}. Ici, il fallait le ${m.n}${autre}. ${m.fait}`;
@@ -241,7 +242,7 @@ export default {
       }
     }
 
-    hud.consigne('Le bon numéro');
+    hud.consigne('Le bon numéro — simulation');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);

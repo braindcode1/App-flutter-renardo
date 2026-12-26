@@ -5,6 +5,7 @@
 // Une erreur est toujours expliquée (« Avant l'assiette, il y a le moulin : au moulin, le blé est moulu en farine. »).
 // Pas de chrono, pas de vies. Panneaux, flèches et tableau sont dessinés en code. Les compagnons sont des modèles
 // officiels (objets animés, animaux, objets).
+import { decorChamp } from '../decor-exploration-studio.js';
 const MAGASIN = { nom: 'Magasin', fait: 'Le magasin vend les aliments.' };
 const ASSIETTE = { nom: 'Assiette', fait: 'Et voilà, il arrive dans ton assiette !' };
 
@@ -24,11 +25,11 @@ const CHAINES = [
     id: 'lait', titre: 'le lait', de: 'du lait', comp: { type: 'animal', nom: 'vache' },
     depart: { nom: 'Ferme', fait: 'À la ferme, on trait les vaches : c\'est l\'élevage.' },
     etapes: [
-      { nom: 'Laiterie', fait: 'À la laiterie, le lait devient yaourt ou fromage.' },
+      { nom: 'Laiterie', fait: 'À la laiterie, le lait est préparé et conditionné. Une partie peut devenir yaourt ou fromage.' },
       MAGASIN,
       ASSIETTE,
     ],
-    fin: 'Le lait vient de l\'élevage. On le transforme en yaourt ou en fromage.',
+    fin: 'Le lait vient de l’élevage. Il peut être consommé ou transformé.',
   },
   {
     id: 'banane', titre: 'la banane', de: 'de la banane', comp: { type: 'objet', nom: 'banane' },
@@ -38,7 +39,7 @@ const CHAINES = [
       MAGASIN,
       ASSIETTE,
     ],
-    fin: 'La banane vient de loin : elle est importée.',
+    fin: 'Dans ce voyage, la banane arrive de loin par bateau.',
   },
   {
     id: 'chocolat', titre: 'le chocolat', de: 'du chocolat', comp: { type: 'objet', nom: 'chocolat' },
@@ -69,7 +70,7 @@ const CHAINES = [
       { nom: 'Marché', fait: 'Au marché, il les vend lui-même.' },
       ASSIETTE,
     ],
-    fin: 'Acheter à l\'agriculteur, c\'est un circuit court, avec moins de transport.',
+    fin: 'Acheter directement à l’agriculteur est un circuit court, sans intermédiaire.',
   },
   {
     id: 'oeufs', titre: 'les œufs', de: 'des œufs', comp: { type: 'animal', nom: 'poule' },
@@ -82,7 +83,7 @@ const CHAINES = [
     fin: 'Les œufs viennent de l\'élevage, puis un camion les apporte au magasin.',
   },
 ];
-const IDEE = 'Nos aliments font un long voyage : ils sont produits, transformés, transportés, puis vendus.';
+const IDEE = 'Nos aliments sont produits, parfois transformés, puis transportés et vendus. Certains arrivent directement du producteur.';
 const FONDS = ['#E8731A', '#2864B7', '#7754BC', '#2E8B57'];
 const L = 3.0, H = 0.72, HAUT = 6.4, BAS = 1.8;
 const POS_AMI = [-1.95, 0, 0.6];
@@ -91,7 +92,7 @@ export default {
   id: 'champ-assiette',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    decorChamp(api);
     api.cadrer({ debout: [[0, 4.5, 12], [0, 4.2, 0]], couche: [[0, 4.2, 10.5], [0, 3.9, 0]] });
     await api.chargerObjets(['poisson'], 0.7).catch(() => {});
 
@@ -231,11 +232,17 @@ export default {
       };
     };
 
-    const boutonsManche = () => api.boutons(restants.map((e) => ({ html: e.nom, classe: 'bleu texte', action: () => choisir(e) })));
+    const boutonsManche = () => {
+      const bs=api.boutons(restants.map((e,i)=>({html:e.nom,classe:'bleu texte',action:()=>choisir(e),touche:String(i+1)})));
+      const bas=document.querySelector('#bas');const grille=restants.length===4;
+      bas.style.display=grille?'grid':'';bas.style.gridTemplateColumns=grille?'repeat(2,minmax(0,1fr))':'';
+      if(grille)bs.forEach(b=>{b.style.height='48px';b.style.fontSize='22px';b.style.borderRadius='14px';});
+    };
 
     const finir = () => {
       fini = true;
       ouvert = false;
+      document.querySelector('#bas').style.display='';
       api.boutons([]);
       hud.question(null);
       hud.consigne('');
@@ -243,7 +250,7 @@ export default {
       api.jouer(parfaits >= 3 ? 'Victory_Cheer' : 'Motivational_Cheer');
       const s = parfaits > 1 ? 's' : '';
       api.terminer(parfaits >= 5 ? 3 : parfaits >= 3 ? 2 : 1,
-        `${parfaits} voyage${s} parfait${s} sur ${N}. Nos aliments sont produits, transformés, transportés, puis vendus !`);
+        `${parfaits} voyage${s} parfait${s} sur ${N}. Nos aliments sont produits, parfois transformés, puis vendus !`);
     };
 
     const nouvelle = async () => {
@@ -258,7 +265,7 @@ export default {
       if (r.every((e, i) => e === ch.etapes[i])) r = [...r.slice(1), r[0]];
       restants = r;
       consigneQ = `Remets dans l'ordre le voyage ${ch.de}.`;
-      hud.consigne(`Voyage ${m + 1} / ${N} : ${ch.titre}`);
+      hud.consigne(`Voyage ${m+1}/${N} · ${ch.titre} · étape 1/${ch.etapes.length}`);
       hud.question(consigneQ);
       api.dire(`${ch.depart.fait} ${consigneQ}`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
@@ -277,6 +284,7 @@ export default {
         restants = restants.filter((x) => x !== e);
         placer(etape + 1, e);
         etape++;
+        if(etape<ch.etapes.length)hud.consigne(`Voyage ${m+1}/${N} · étape ${etape+1}/${ch.etapes.length}`);
         if (etape === ch.etapes.length) {
           // voyage terminé
           if (erreurs === 0) hud.score(++parfaits);

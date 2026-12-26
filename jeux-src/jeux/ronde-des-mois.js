@@ -6,10 +6,10 @@
 // décembre → janvier). Les réponses sont calculées par le code. Une erreur est toujours expliquée.
 // Pas de chrono, pas de vies. Les stands, flèches et la place sont dessinés en code ; seuls Renardeau et la
 // montre (objet animé officiel) sont des modèles.
-const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+export const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const TEINTES = ['#2864B7', '#2E8B57', '#F2B33D', '#E8731A'];
 const couleur = (i) => TEINTES[Math.floor(((i + 1) % 12) / 3)];
-const mod = (n) => ((n % 12) + 12) % 12;
+export const mod = (n) => ((n % 12) + 12) % 12;
 const Cap = (s) => s[0].toUpperCase() + s.slice(1);
 const POLICE = 'system-ui, "Segoe UI", Roboto, Arial, sans-serif';
 const NB1 = 4;
@@ -18,6 +18,18 @@ const TOTAL = NB1 + NB2;
 const IDEE = 'Une année a 12 mois, de janvier à décembre. Après décembre, une nouvelle année commence en janvier.';
 const COUL = ['bleu', 'vert', 'violet', ''];
 
+export function choisirManquants(melange){
+  // Un mois par groupe de trois; aucun voisin direct, y compris au changement d'année.
+  const valides=[];
+  for(const a of [11,0,1])for(const b of [2,3,4])for(const c of [5,6,7])for(const d of [8,9,10]){
+    const t=[a,b,c,d];if(!t.some(x=>t.some(y=>mod(x-y)===1)))valides.push(t.sort((x,y)=>x-y));
+  }
+  return melange(valides)[0];
+}
+export function questionsAvantApres(melange){
+  const x=melange([1,2,3,4,5,6,7,8,9,10]).slice(0,2);
+  return melange([{x:x[0],sens:'avant'},{x:x[1],sens:'après'},{x:11,sens:'après'},{x:0,sens:'avant'}]);
+}
 export default {
   id: 'ronde-des-mois',
   async creer(api) {
@@ -34,6 +46,13 @@ export default {
     place.receiveShadow = true;
     scene.add(place);
 
+    // Anneau saisonnier en mosaïque et bordure de la place : les quatre saisons restent identifiables.
+    for(let i=0;i<48;i++){
+      const a=i/48*Math.PI*2;
+      const dalle=new THREE.Mesh(new THREE.BoxGeometry(.37,.035,.23),new THREE.MeshLambertMaterial({color:couleur(Math.round(i/4)%12)}));
+      dalle.position.set(3.0*Math.sin(a),.035,-4.05*Math.cos(a));dalle.rotation.y=-a;scene.add(dalle);
+    }
+    const centre=new THREE.Mesh(new THREE.CylinderGeometry(.68,.75,.09,32), new THREE.MeshLambertMaterial({color:'#E8C06F'}));centre.position.set(0,.045,.3);scene.add(centre);
     // douze places réparties à égale distance sur une ellipse (janvier en haut, puis vers la droite)
     const places = (() => {
       const N = 1440, pts = [], cum = [0];
@@ -91,7 +110,7 @@ export default {
       g.textBaseline = 'middle';
       g.fillStyle = !vide && couleur(s.i) === '#F2B33D' ? '#23324A' : '#FFFFFF';
       g.font = `800 56px ${POLICE}`;
-      g.fillText(String(s.i + 1), W / 2, B / 2 + 3);
+      g.fillText(String(s.i + 1) + ' · ' + ['HIVER','PRINTEMPS','ÉTÉ','AUTOMNE'][Math.floor(((s.i+1)%12)/3)], W / 2, B / 2 + 3, W-16);
       const texte = vide ? '?' : Cap(MOIS[s.i]);
       let t = vide ? 170 : 120;
       g.font = `800 ${t}px ${POLICE}`;
@@ -139,14 +158,8 @@ export default {
     const montre = await api.objet('montre', { taille: 0.6, position: [-1.1, 0, 1.25], tourne: 0.4, toucher: true });
 
     // ---------- le tirage
-    let manquants;
-    do {
-      manquants = api.melanger([...Array(12).keys()]).slice(0, NB1).sort((a, b) => a - b);
-    } while (manquants.some((k) => manquants.some((l) => mod(k - l) === 1)));
-    const sensDebut = api.hasard(2);
-    const q2 = api.melanger([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]).slice(0, NB2 - 1)
-      .map((x, j) => ({ x, sens: (j + sensDebut) % 2 ? 'après' : 'avant' }));
-    q2.push(api.hasard(2) ? { x: 11, sens: 'après' } : { x: 0, sens: 'avant' });
+    const manquants=choisirManquants(api.melanger);
+    const q2=questionsAvantApres(api.melanger);
 
     stands.forEach((s) => ecrire(s, manquants.includes(s.i)));
 
@@ -158,7 +171,7 @@ export default {
     };
     const exposer = () => {
       window.__rondeDesMois = {
-        ouvert, manche: m, phase: m < NB1 ? 1 : 2, bon: ouvert ? bonChoix : -1, score: juste,
+        ouvert, manche: m, phase: m < NB1 ? 1 : 2, bon: ouvert ? bonChoix : -1, score: juste, manquants:[...manquants], q2, courant,
         stands: stands.map((s) => ecran(new THREE.Vector3(s.x, 0.35, s.z))),
       };
     };
@@ -245,7 +258,7 @@ export default {
       hud.question(texte);
       api.dire(sansEspace(texte));
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.boutons(choix.map((c, i) => ({ html: Cap(MOIS[c]), classe: `${COUL[i]} texte`.trim(), action: () => repondre(c) })));
+      api.boutons(choix.map((c, i) => ({ html: Cap(MOIS[c]), classe: `${COUL[i]} texte`.trim(), action: () => repondre(c), touche:String(i+1) })));
       exposer();
       api.apres(0.5, () => { ouvert = true; exposer(); });
     };

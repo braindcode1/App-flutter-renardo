@@ -66,6 +66,8 @@ export default {
     const mur = new THREE.Mesh(new THREE.PlaneGeometry(24, 12), mat('#FBE3C4'));
     mur.position.set(0, 6, -0.62);
     scene.add(mur);
+    const mosaique=[];
+    for(let i=0;i<12;i++){const a=new THREE.Mesh(new THREE.BoxGeometry(.24,.24,.035),mat(i%2?'#dce7dc':'#c6d8d1'));a.position.set(-3.3+i*.55,1.4,-.54);scene.add(a);mosaique.push(a);}
     const blanc = mat('#F4F7FA'), dedans = mat('#E6F1F8');
     bloc(3.3, 3.7, 0.08, dedans, 0, 1.85, -0.52);
     bloc(0.12, 3.7, 1.05, blanc, -1.56, 1.85, 0);
@@ -266,10 +268,10 @@ export default {
       return { liste, bon: liste.indexOf(urgents[0]) };
     };
 
-    let manche = -1, juste = 0, ouvert = false, bon = -1, nb = 0, cour = null, items = [], fini = false, question = '';
+    let manche = -1, juste = 0, ouvert = false, bon = -1, nb = 0, cour = null, items = [], fini = false, question = '',reprise=false,reprises=0;
     const exposer = () => {
       window.__frigoMalin = {
-        ouvert, fini, manche, type: cour ? cour.t : '', bon, nb,
+        ouvert, fini, manche, type: cour ? cour.t : '', bon, nb,reprise,reprises,mosaique:mosaique.length,
         points: cour && cour.t === 'A' && !fini ? postes.map((p) => ecran(p.x, Y_ETAGERE + 0.3, 0)) : [],
       };
     };
@@ -288,7 +290,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= MANCHES) return finir();
       cour = plan[manche];
       vider();
@@ -299,7 +301,7 @@ export default {
         bon = a.bon;
         items.forEach((x, i) => poser(i, x.id, lignesDate(x), x.dlc ? ROUGE : BLEU, false, true));
         nb = 3;
-        api.boutons(items.map((x, i) => ({ html: x.nom, classe: 'texte', action: () => choisir(i) })));
+        api.boutons(items.map((x, i) => ({ html: `<span style="font-size:clamp(15px,4.8vw,22px);display:block">${x.nom}</span>`, classe: 'texte', action: () => choisir(i) })));
         question = 'Que faut-il manger en premier ?';
         dit = `Nous sommes le ${date(AUJ)}. Regarde les étiquettes. ${question}`;
       } else if (cour.t === 'B') {
@@ -320,7 +322,7 @@ export default {
         cour.choix = api.melanger(PLATS);
         bon = cour.choix.indexOf(r.r);
         nb = 4;
-        api.boutons(cour.choix.map((t, i) => ({ html: t, classe: 'texte', action: () => choisir(i) })));
+        api.boutons(cour.choix.map((t, i) => ({ html: `<span style="font-size:clamp(13px,4.1vw,20px);line-height:1.04;display:block">${t}</span>`, classe: 'texte', action: () => choisir(i) })));
         question = r.q;
         dit = `Les restes ! ${r.q}`;
       }
@@ -360,7 +362,7 @@ export default {
       hud.temps((manche + 1) / MANCHES);
       hud.question(texte);
       if (ok) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', VERT, 1000);
         api.dire(`Bravo ! ${texte}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
@@ -371,7 +373,7 @@ export default {
         api.dire(`Pas tout à fait. ${texte}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
-        api.apres(7.5, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{hud.question('Réessaie : '+question);api.dire(question);ouvert=true;exposer();});}else api.apres(7.5,nouvelle);
       }
     };
 

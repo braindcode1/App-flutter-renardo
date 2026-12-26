@@ -26,7 +26,7 @@ module.exports = async (page) => {
   await repondre(1); // mauvaise réponse (Pasteur)
   await etape(3);
   await page.waitForTimeout(900);
-  await page.screenshot({ path: require('path').join(__dirname, '..', 'captures-test', 'train-etape3.png') });
+  if(process.env.CAPTURE_INIT!=='0')await page.screenshot({ path: require('path').join(__dirname, '..', 'captures-test', 'train-etape3.png') });
   for (const b of voies[2]) await appuyer(b);
   await repondre(1);
   await page.waitForTimeout(500);

@@ -1,1 +1,2 @@
-module.exports = require('../test-musique.js')('ecritures-du-monde', { rates: [4, 17], photos: [1, 2, 3, 8, 14, 16] });
+// Partie intégrale, vraies interactions tactiles à 360 × 640.
+module.exports = require('../test-panneau-studio.js')('ecritures-du-monde', { aides:['exemple'],rates:[5,16],photos:[2,5,8,14] });

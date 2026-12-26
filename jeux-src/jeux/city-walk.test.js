@@ -1,20 +1,2 @@
-// jeux/city-walk.test.js
-// Une partie complète : 8 carrefours ; au 3e, une mauvaise flèche est touchée exprès (pour voir l'explication).
-module.exports = async (page) => {
-  const path = require('path');
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__anglais && window.__anglais.ouvert && window.__anglais.manche === n, m, { timeout: 30000 });
-    await page.waitForTimeout(250);
-    let d = await page.evaluate(() => window.__anglais);
-    if (m === 2) {
-      const faux = (d.bon + 1) % 3;
-      await page.mouse.click(d.points[faux][0], d.points[faux][1]);
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'city-walk-erreur.png') });
-      await page.waitForFunction((n) => window.__anglais.ouvert && window.__anglais.manche === n, m, { timeout: 30000 });
-      await page.waitForTimeout(250);
-      d = await page.evaluate(() => window.__anglais);
-    }
-    await page.mouse.click(d.points[d.bon][0], d.points[d.bon][1]);
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot126-135.aide.cjs'),id='city-walk',k='__anglais';
+module.exports=async page=>{for(let m=0;m<8;m++){await H.attendre(page,k,m);let d=await H.etat(page,k),w=await H.etat(page,'__cityWalk');A.equal(w.etape,m);A.equal(w.chemin[m],d.bon);A.equal(new Set(w.noeuds.map(p=>p.join(','))).size,9);if(m===0||m===7)await H.capturer(page,id,m===0?'question':'arrivee');if(m===2){const faux=(d.bon+1)%3;await page.mouse.click(d.points[faux][0],d.points[faux][1]);await page.waitForTimeout(180);await H.capturer(page,id,'erreur');await H.attendre(page,k,m);d=await H.etat(page,k);}if(m===4)await H.bouton(page,d.bon+1,true);else await page.mouse.click(d.points[d.bon][0],d.points[d.bon][1]);}await H.verifierFin(page,id,7);A.equal((await H.etat(page,'__cityWalk')).etape,8);};

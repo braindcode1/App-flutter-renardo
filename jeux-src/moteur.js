@@ -394,9 +394,10 @@ export async function lancer(jeux) {
     compte.remove();
     let pas = tempsLisse();
     const qualite = qualiteAuto(renderer, soleil);
+    const testAccelere=params.has('pas-test');let imageTest=0;
     const image = (t) => {
       // ?vite (tests) : le temps du jeu avance 4 fois plus vite
-      const dt = pas(t) * (params.has('vite') ? 4 : 1);
+      const dt = testAccelere ? .12 : pas(t)*(params.has('vite')?4:1);
       qualite(t);
       etat.temps += dt;
       renard.vie.avant();
@@ -406,9 +407,20 @@ export async function lancer(jeux) {
       majAnimations(dt);
       if (!etat.fini && maj) maj(dt);
       majEtincelles(dt);
-      renderer.render(scene, camera);
+      // Les tests en rendu logiciel gardent la simulation à chaque pas,
+      // mais évitent de saturer le GPU par quatre dessins identiques.
+      if(!testAccelere || ++imageTest%3===0)renderer.render(scene, camera);
     };
-    veiller(() => { etat.enPause = false; pas = tempsLisse(); renderer.setAnimationLoop(image); }, () => { etat.enPause = true; renderer.setAnimationLoop(null); });
+    if(testAccelere){
+      // Capture du vrai canvas WebGL, seulement en scénario automatisé.
+      window.__captureJeu=()=>{renderer.render(scene,camera);return renderer.domElement.toDataURL("image/png");};
+      // Horloge déterministe des scénarios headless : le rendu logiciel ne
+      // dicte pas la vitesse de simulation du jeu. Jamais utilisée en jeu réel.
+      let timer=null;
+      veiller(()=>{etat.enPause=false;timer=setInterval(()=>image(performance.now()),30);},()=>{etat.enPause=true;clearInterval(timer);});
+    } else {
+      veiller(() => { etat.enPause = false; pas = tempsLisse(); renderer.setAnimationLoop(image); }, () => { etat.enPause = true; renderer.setAnimationLoop(null); });
+    }
   } catch (e) {
     const c = $('#chargement');
     if (c) c.textContent = 'Oups, le jeu ne se lance pas sur cet appareil.';

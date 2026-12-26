@@ -62,6 +62,12 @@ export default {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
     api.cadrer({ debout: [[0, 4.3, 11.5], [0, 3.75, 0]], couche: [[0, 4.2, 13], [0, 3.8, 0]] });
+    // Place des nations : dallage et rosace neutre (aucun drapeau de
+    // décor qui puisse donner la bonne réponse). Les mâts sont inchangés.
+    const plaza=new THREE.Mesh(new THREE.CircleGeometry(7,48),new THREE.MeshLambertMaterial({color:'#d9cdb8'}));plaza.rotation.x=-Math.PI/2;plaza.position.y=.018;plaza.receiveShadow=true;scene.add(plaza);
+    const bord=new THREE.Mesh(new THREE.RingGeometry(5.3,5.55,48),new THREE.MeshBasicMaterial({color:'#a7b9b9',side:THREE.DoubleSide}));bord.rotation.x=-Math.PI/2;bord.position.y=.024;scene.add(bord);
+    const socleDeco=new THREE.MeshLambertMaterial({color:'#a1b5b6'});
+    for(const x of [-3.6,3.6]){const borne=new THREE.Mesh(new THREE.CylinderGeometry(.13,.25,.72,12),socleDeco);borne.position.set(x,.36,-1);scene.add(borne);}
     renard.groupe.position.set(1.95, 0, 1.5);
     renard.groupe.scale.setScalar(1.25);
     api.jouer('Wave_One_Hand');
@@ -128,14 +134,15 @@ export default {
     dire(IDEE);
 
     const cibles = api.melanger(IDS).slice(0, MANCHES);
-    let manche = -1, juste = 0, ouvert = false, bon = -1, mode = 'toucher', phrase = '', trio = [], els = [];
+    let manche = -1, juste = 0, ouvert = false, bon = -1, mode = 'toucher', phrase = '', trio = [], els = [], indiceDonne=false, indices=0;
 
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     // pour le scénario de test : où toucher, quel est le bon choix
-    const exposer = () => { window.__drapeaux = { ouvert, manche, mode, bon, trio, points: petits.map((m) => ecran(m.centre())), toiles }; };
+    const exposer = () => { window.__drapeaux = { ouvert, manche, mode, bon, trio, indices, decor:'place-nations', points: petits.map((m) => ecran(m.centre())), toiles }; };
 
     const redire = () => { if (ouvert) { dire(phrase); api.jouer('Talk_with_Hands_Open'); } };
 
+    const indice=()=>{if(!ouvert||indiceDonne||mode!=='toucher')return;indiceDonne=true;indices++;const t=PAYS[trio[bon]].desc;hud.question('Indice : '+t);dire(t);exposer();};
     const finir = () => {
       hud.question(null);
       hud.consigne('');
@@ -148,7 +155,7 @@ export default {
     const nouvelle = async () => {
       for (const m of petits) api.intouchable(m.tissu);
       await Promise.all(tous.map((m) => m.baisser()));
-      manche++;
+      manche++;indiceDonne=false;
       if (manche >= MANCHES) return finir();
       const cible = cibles[manche];
       const autres = [];
@@ -162,17 +169,17 @@ export default {
       if (mode === 'toucher') {
         petits.forEach((m, i) => { m.montrer(trio[i]); api.touchable(m.tissu, () => choisir(i)); });
         phrase = `Quel est le drapeau ${PAYS[cible].de}\u00a0?`;
-        hud.consigne(`Question ${manche + 1} / ${MANCHES} — touche le bon drapeau`);
+        hud.consigne(`${manche + 1} / ${MANCHES} — touche le drapeau`);
         hud.question(phrase);
         els = [];
-        api.boutons([{ html: '🔊', classe: 'bleu', action: redire, touche: ' ' }]);
+        api.boutons([{ html: '🔊', classe: 'bleu', action: redire, touche: ' ' },{html:'Indice',classe:'texte violet',action:indice,touche:'i'}]);
       } else {
         grand.montrer(cible);
         const ecrit = "C'est le drapeau de quel pays\u00a0?";
         phrase = `${ecrit} ${maj(PAYS[trio[0]].le)}, ${PAYS[trio[1]].le}, ou ${PAYS[trio[2]].le}\u00a0?`;
-        hud.consigne(`Question ${manche + 1} / ${MANCHES} — choisis le nom du pays`);
+        hud.consigne(`${manche + 1} / ${MANCHES} — nom du pays`);
         hud.question(ecrit);
-        els = api.boutons(trio.map((id, i) => ({ html: `<b style="font-size:21px;line-height:1.1">${PAYS[id].nom}</b>`, classe: `texte ${['bleu', '', 'violet'][i]}`, action: () => choisir(i), touche: String(i + 1) })));
+        els = api.boutons(trio.map((id, i) => ({ html: `<b style="font-size:clamp(13px,4.0vw,21px);line-height:1.1;display:block;overflow-wrap:anywhere">${PAYS[id].nom}</b>`, classe: `texte ${['bleu', '', 'violet'][i]}`, action: () => choisir(i), touche: String(i + 1) })));
       }
       dire(phrase);
       api.jouer('Talk_with_Hands_Open');

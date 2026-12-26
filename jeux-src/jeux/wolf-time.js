@@ -8,10 +8,11 @@ import { partie, outils } from '../anglais.js';
 import { POLICE } from '../textes.js';
 
 const TOTAL = 8;
-const MOTS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+export const MOTS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 const heures = (h) => (h === 1 ? '1 heure' : `${h} heures`);
 const IDEE = "En anglais, on demande l'heure : What's the time? On répond : It's eight o'clock, il est huit heures.";
 
+export function choixHoraires(h,melange,manuel=false){const wrap=n=>((n-1+12)%12)+1;const autres=manuel?[wrap(h-1),wrap(h+1)]:melange(Array.from({length:12},(_,i)=>i+1).filter(x=>x!==h)).slice(0,2);return melange([h,...autres]);}
 export default {
   id: 'wolf-time',
   async creer(api) {
@@ -38,6 +39,12 @@ export default {
     }
     pierres[0].material.color.set('#F2B33D');
 
+    // Jardin du loup : haie fleurie, clôture, arches et cadrans de kiosque.
+    const decor=new THREE.Group();scene.add(decor);
+    for(let i=0;i<11;i++){const x=-4+i*.8;const haie=new THREE.Mesh(new THREE.SphereGeometry(.48,10,8),out.mat(i%2?'#408858':'#37774D'));haie.scale.y=.8;haie.position.set(x,.35,-1.7);decor.add(haie);const p=out.boite(.12,.95,.15,'#DBC8AA');p.position.set(x,.47,-2);decor.add(p);}
+    for(const y of [.35,.75]){const r=out.boite(8.6,.12,.12,'#E8D3A5');r.position.set(0,y,-2);decor.add(r);}
+    for(const x of [-2.7,2.7]){const t=out.boite(.27,4,.27,'#78503A');t.position.set(x,2,-.55);decor.add(t);const v=out.boite(.65,.22,.65,'#D6A75F');v.position.set(x,4.1,-.55);decor.add(v);}
+    const poutre=out.boite(5.8,.22,.42,'#D6A75F');poutre.position.set(0,4.5,-.4);decor.add(poutre);
     // ---------- trois horloges dessinées en code (cadran dans un canvas), sur des poteaux
     const X = [-1.9, 0, 1.9], Y = 3.8, COUL = ['#E8731A', '#2864B7', '#7754BC'];
     const horloges = X.map((x, i) => {
@@ -60,7 +67,7 @@ export default {
 
     const rond = (ctx, x, y, r) => { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); };
     /** Dessine une horloge qui montre h heures pile (grande aiguille sur 12), avec l'heure écrite dessous. */
-    const dessiner = (k, h) => {
+    const dessiner = (k, h, chiffres=true) => {
       const ctx = k.c.getContext('2d');
       ctx.clearRect(0, 0, 256, 320);
       ctx.fillStyle = k.couleur;
@@ -95,7 +102,7 @@ export default {
       ctx.fill();
       ctx.fillStyle = '#FFF8EC';
       ctx.font = `800 34px ${POLICE}`;
-      ctx.fillText(`${h} h`, 128, 288);
+      ctx.fillText(chiffres?`${h} h`:'LIS L’HEURE', 128, 288, 94);
       k.h = h;
       k.tex.needsUpdate = true;
       k.mat.color.set('#ffffff');
@@ -123,6 +130,7 @@ export default {
     const tirage = api.melanger([...speciaux, ...generiques]);
 
     let q = null, choix = [], pas = 0, jeton = 0, premier = true;
+    window.__wolfTime={};
 
     /** Renardeau demande l'heure, puis le loup répond (enregistrement s'il existe, sinon voix anglaise du téléphone). */
     const ecoute = () => {
@@ -143,7 +151,7 @@ export default {
     };
 
     const avancer = async () => {
-      pas = Math.min(TOTAL, pas + 1);
+      pas = Math.min(TOTAL, pas + 1);window.__wolfTime.pas=pas;
       const nx = DEPART + pas * PAS;
       await api.tween(renard.groupe.rotation, { y: Math.PI / 2 }, 0.2);
       api.jouer('Walking');
@@ -160,10 +168,10 @@ export default {
       fin: (juste, total) => `${juste} heure${juste > 1 ? 's' : ''} sur ${total} du premier coup. What's the time? It's eight o'clock : il est huit heures !`,
       async manche(m) {
         q = tirage[m];
-        const autres = api.melanger([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((h) => h !== q.h)).slice(0, 2);
-        choix = api.melanger([q.h, ...autres]);
+        choix=choixHoraires(q.h,api.melanger,m>=4);
+        window.__wolfTime={heure:q.h,choix:[...choix],chiffres:m<4,pas};
         horloges.forEach((k, i) => {
-          dessiner(k, choix[i]);
+          dessiner(k, choix[i],m<4);
           k.g.rotation.set(0, 0, 0);
           k.g.scale.setScalar(0.01);
           api.tween(k.g.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond');
@@ -171,6 +179,7 @@ export default {
         await api.attendre(0.3);
         return { consigne: "What's the time, Mr Wolf? Écoute le loup, puis touche la bonne horloge.", ecoute };
       },
+      boutons(m,rejouer){return [{html:'🔊 Réécouter',classe:'bleu texte',action:rejouer,touche:' '},...horloges.map((k,i)=>({html:String(i+1),action:()=>jeu.toucher(i),touche:String(i+1)}))];},
       verifier(i) {
         const juste = choix[i] === q.h;
         return {

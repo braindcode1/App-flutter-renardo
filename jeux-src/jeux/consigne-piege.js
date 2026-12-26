@@ -43,6 +43,37 @@ const desc = (type, o) => (type === 'petit' ? [S('le plus '), S('petit', true)]
 const nomComplet = (o) => `${o.forme.art}${o.forme.nom} ${o.forme.f ? o.couleur.f : o.couleur.m}`;
 const avantDe = (v) => (VERBES[v].inf.startsWith('e') ? "d'" : 'de ') + VERBES[v].inf;
 
+export const genererConsigne = (api,modele) => {
+      const formes = api.melanger(FORMES).slice(0, 4);
+      const couleurs = api.melanger(COULEURS).slice(0, 4);
+      const tailles = api.melanger(TAILLES);
+      const objets = formes.map((forme, i) => ({ forme, couleur: couleurs[i], taille: tailles[i] }));
+      const petit = tailles.indexOf(Math.min(...tailles)), grand = tailles.indexOf(Math.max(...tailles));
+      const possibles=[];for(const t1 of TYPES)for(const t2 of TYPES)for(let a=0;a<4;a++)for(let b=0;b<4;b++)if(a!==b&&(t1==='petit'?a===petit:t1==='grand'?a===grand:true)&&(t2==='petit'?b===petit:t2==='grand'?b===grand:true))possibles.push({t1,t2,a,b});
+      const {t1,t2,a,b}=possibles[api.hasard(possibles.length)];
+      const v1 = api.hasard(2) ? 'entoure' : 'souligne';
+      const v2 = api.hasard(2) ? 'entoure' : 'souligne';
+      const d1 = desc(t1, objets[a]), d2 = desc(t2, objets[b]);
+      const V = VERBES;
+      let segs;
+      if (modele === 'dabord') {
+        segs = [S("D'abord", true), S(', '), S(V[v1].imp, true), S(' '), ...d1, S('. '), S('Ensuite', true), S(', '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
+      } else if (modele === 'avant') {
+        segs = [S('Avant', true), S(v2 === 'entoure' ? " d'" : ' de '), S(V[v2].inf, true), S(' '), ...d2, S(', '), S(V[v1].imp, true), S(' '), ...d1, S('.')];
+      } else if (modele === 'apres') {
+        segs = [S('Après avoir', true), S(' '), S(V[v1].pp, true), S(' '), ...d1, S(', '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
+      } else {
+        segs = [S(cap(V[v1].imp), true), S(' '), ...d1, S(', '), S('puis', true), S(' '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
+      }
+      return {
+        objets, modele, segments: segs, texte: plat(segs),
+        etapes: [
+          { verbe: v1, cible: a, type: t1, desc: plat(d1), texte: `${V[v1].imp} ${plat(d1)}` },
+          { verbe: v2, cible: b, type: t2, desc: plat(d2), texte: `${V[v2].imp} ${plat(d2)}` },
+        ],
+      };
+    };
+
 export default {
   id: 'consigne-piege',
   async creer(api) {
@@ -50,6 +81,10 @@ export default {
     api.foret(false);
     api.cadrer({ debout: [[0, 4.6, 13], [0, 3.1, 0]], couche: [[0, 3.6, 13.5], [0, 2.4, 0]] });
 
+    // Atelier d'observation : mur bleu nuit doux, frise des étapes et podiums gradués sans révéler la réponse.
+    const mat=(c)=>new THREE.MeshLambertMaterial({color:c});const bloc=(l,h,p,c,x,y,z)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(l,h,p),mat(c));o.position.set(x,y,z);scene.add(o);return o;};
+    bloc(9,5.9,.18,'#D6E4E8',0,2.95,-1.7);for(let i=0;i<9;i++)bloc(.10,4.7,.08,'#9EBAC5',-4+i,2.35,-1.59);bloc(8.7,.16,.1,'#577D94',0,5.65,-1.56);
+    const marqueurs=[-0.6,.6].map((x,i)=>{const r=new THREE.Mesh(new THREE.CylinderGeometry(.28,.28,.05,30),mat('#D0D6DA'));r.rotation.x=Math.PI/2;r.position.set(x,5.25,-1.46);scene.add(r);return r;});
     // quatre socles : deux hauts au fond, deux bas devant (rangées proches pour bien comparer les tailles)
     const PLACES = [
       { x: -1.55, z: -0.4, socle: 3.0 }, { x: 1.55, z: -0.4, socle: 3.0 },
@@ -120,45 +155,12 @@ export default {
     let outil = null, M = null;
     const MODELES = ['puis', ...api.melanger(['puis', 'dabord', 'dabord', 'avant', 'avant', 'avant', 'apres'])];
 
-    const genererManche = (modele) => {
-      const formes = api.melanger(FORMES).slice(0, 4);
-      const couleurs = api.melanger(COULEURS).slice(0, 4);
-      const tailles = api.melanger(TAILLES);
-      const objets = formes.map((forme, i) => ({ forme, couleur: couleurs[i], taille: tailles[i] }));
-      const petit = tailles.indexOf(Math.min(...tailles)), grand = tailles.indexOf(Math.max(...tailles));
-      const cibleDe = (t) => (t === 'petit' ? petit : t === 'grand' ? grand : api.hasard(4));
-      let t1, t2, a, b;
-      do {
-        t1 = TYPES[api.hasard(4)]; t2 = TYPES[api.hasard(4)];
-        a = cibleDe(t1); b = cibleDe(t2);
-      } while (a === b);
-      const v1 = api.hasard(2) ? 'entoure' : 'souligne';
-      const v2 = api.hasard(2) ? 'entoure' : 'souligne';
-      const d1 = desc(t1, objets[a]), d2 = desc(t2, objets[b]);
-      const V = VERBES;
-      let segs;
-      if (modele === 'dabord') {
-        segs = [S("D'abord", true), S(', '), S(V[v1].imp, true), S(' '), ...d1, S('. '), S('Ensuite', true), S(', '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
-      } else if (modele === 'avant') {
-        segs = [S('Avant', true), S(v2 === 'entoure' ? " d'" : ' de '), S(V[v2].inf, true), S(' '), ...d2, S(', '), S(V[v1].imp, true), S(' '), ...d1, S('.')];
-      } else if (modele === 'apres') {
-        segs = [S('Après avoir', true), S(' '), S(V[v1].pp, true), S(' '), ...d1, S(', '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
-      } else {
-        segs = [S(cap(V[v1].imp), true), S(' '), ...d1, S(', '), S('puis', true), S(' '), S(V[v2].imp, true), S(' '), ...d2, S('.')];
-      }
-      return {
-        objets, modele, segments: segs, texte: plat(segs),
-        etapes: [
-          { verbe: v1, cible: a, type: t1, desc: plat(d1), texte: `${V[v1].imp} ${plat(d1)}` },
-          { verbe: v2, cible: b, type: t2, desc: plat(d2), texte: `${V[v2].imp} ${plat(d2)}` },
-        ],
-      };
-    };
+    const genererManche=(modele)=>genererConsigne(api,modele);
 
     const exposer = () => {
       const pas = M ? M.etapes[e] : null, autre = M ? M.etapes[1 - e] : null;
       window['__consigne-piege'] = {
-        ouvert, fini, manche: m, etape: e, outil,
+        ouvert, fini, manche: m, etape: e, outil, modele:M?.modele, erreurs, marques:marques.length,
         verbe: pas ? pas.verbe : null, cible: pas ? pas.cible : -1,
         autre: autre ? autre.cible : -1, autreVerbe: autre ? autre.verbe : null,
         points: postes.map((p) => {
@@ -182,7 +184,7 @@ export default {
     };
 
     // gros boutons : les deux verbes d'action et « Relis »
-    const choisirOutil = (v) => { outil = v; majOutils(); exposer(); };
+    const choisirOutil = (v) => { if(!ouvert||fini)return;outil = v; majOutils(); exposer(); };
     const relire = () => {
       if (!M || !ouvert) return;
       montrer();
@@ -224,7 +226,7 @@ export default {
       m++;
       if (m >= MANCHES) return finir();
       for (const k of marques) scene.remove(k);
-      marques.length = 0;
+      marques.length = 0;marqueurs.forEach(r=>r.material.color.set("#D0D6DA"));
       M = genererManche(MODELES[m]);
       M.objets.forEach((o, i) => poserObjet(postes[i], o));
       e = 0; outil = null; erreurs = 0; erreursEtape = 0; eclaire = false;
@@ -252,7 +254,7 @@ export default {
     const reussir = (i) => {
       ouvert = false;
       const p = postes[i];
-      marquer(i, outil);
+      marquer(i, outil);marqueurs[e].material.color.set("#2E8B57");
       api.etinceler(new THREE.Vector3(p.x, p.y0 + 0.4, p.z + 0.7));
       outil = null;
       majOutils();

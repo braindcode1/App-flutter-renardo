@@ -4,6 +4,7 @@
 // pour que l'ombre portée ait la taille demandée. La taille de l'ombre est calculée par le code :
 // l'objet est à D mètres de l'écran et la lampe à d mètres de l'objet, donc l'ombre est (d + D) / d fois plus
 // grande que l'objet. Plus la lampe est près, plus l'ombre est grande. Pas de chrono, pas de vies.
+import { decorTheatre } from '../decor-exploration-studio.js';
 const CRANS = [0.7, 0.95, 1.3, 1.75, 2.3]; // distance lampe–objet (m), du plus près au plus loin
 const D = 2.0; // distance objet–écran (m)
 const YC = 1.65; // hauteur de la lampe et du centre de l'objet
@@ -24,7 +25,7 @@ export default {
   id: 'theatre-ombres',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    decorTheatre(api);
     api.cadrer({ debout: [[-0.12, 4.2, 7.9], [-0.12, 1.4, -0.6]], couche: [[0.1, 3.6, 8.8], [0.1, 1.5, -0.6]] });
     await api.chargerObjets(OBJETS, 0.42);
 
@@ -109,7 +110,7 @@ export default {
     let cran = 2, cible = -1, type = 'cadre', lampZ = CRANS[2], nFait = 0, courant = null, consigne = '', aDire = IDEE;
 
     const exposer = () => {
-      window['__theatre-ombres'] = { ouvert, fini, manche, cran, cible, crans: CRANS.length, type };
+      window['__theatre-ombres'] = { ouvert, fini, manche, cran, cible, crans: CRANS.length, type,distance:CRANS[cran],rapport:CRANS[cran]?(CRANS[cran]+D)/CRANS[cran]:null };
     };
 
     /** Copie de l'objet peinte d'une seule couleur (ombre ou modèle à atteindre). */
@@ -228,7 +229,7 @@ export default {
       const n = cran + sens;
       if (n < 0) { hud.bandeau("La lampe est tout près de l'objet !", '#2864B7', 1300); return; }
       if (n >= CRANS.length) { hud.bandeau('La lampe est au bout du rail !', '#2864B7', 1300); return; }
-      cran = n;
+      cran = n;hud.consigne(`Ombre ${manche+1}/${MANCHES} · lampe à ${CRANS[cran].toFixed(2).replace('.',',')} m`);
       exposer();
     };
 

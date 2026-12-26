@@ -1,21 +1,2 @@
-// jeux/wolf-time.test.js
-// Une partie complète : huit heures ; la 2e est d'abord ratée exprès (pour voir l'explication), puis réussie.
-module.exports = async (page) => {
-  const path = require('path');
-  for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__anglais && window.__anglais.ouvert && window.__anglais.manche === n, m, { timeout: 30000 });
-    await page.waitForTimeout(250);
-    let d = await page.evaluate(() => window.__anglais);
-    if (m === 1) {
-      const faux = (d.bon + 1) % 3;
-      await page.mouse.click(d.points[faux][0], d.points[faux][1]);
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'wolf-time-erreur.png') });
-      await page.waitForFunction(() => window.__anglais && window.__anglais.ouvert && window.__anglais.manche === 1, null, { timeout: 30000 });
-      await page.waitForTimeout(250);
-      d = await page.evaluate(() => window.__anglais);
-    }
-    await page.mouse.click(d.points[d.bon][0], d.points[d.bon][1]);
-    await page.waitForTimeout(300);
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot126-135.aide.cjs'),id='wolf-time',k='__anglais';
+module.exports=async page=>{for(let m=0;m<8;m++){await H.attendre(page,k,m);let d=await H.etat(page,k),w=await H.etat(page,'__wolfTime');A.equal(w.chiffres,m<4);A.equal(w.choix[d.bon],w.heure);if(m===0||m===4)await H.capturer(page,id,m===0?'question':'phase2');if(m===1){const faux=(d.bon+1)%3;await page.mouse.click(d.points[faux][0],d.points[faux][1]);await page.waitForTimeout(200);await H.capturer(page,id,'erreur');await H.attendre(page,k,m);d=await H.etat(page,k);}if(m===3){await H.bouton(page,0);await H.bouton(page,d.bon+1,true);}else await page.mouse.click(d.points[d.bon][0],d.points[d.bon][1]);}await H.verifierFin(page,id,7);};

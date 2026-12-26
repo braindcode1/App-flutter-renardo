@@ -4,7 +4,7 @@
 module.exports = async (page) => {
   const path = require('path');
   for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__diagramme && window.__diagramme.ouvert && window.__diagramme.manche === n, m, { timeout: 30000 });
+    await page.waitForFunction((n) => window.__diagramme && window.__diagramme.ouvert && window.__diagramme.manche === n, m, { timeout: 90000 });
     await page.waitForTimeout(400);
     const d = await page.evaluate(() => window.__diagramme);
     if (d.phase === 'construire') {
@@ -23,6 +23,7 @@ module.exports = async (page) => {
       if (m === 2) {
         await page.waitForTimeout(400);
         await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'diagramme-foret-erreur.png') });
+        await page.waitForFunction(()=>window.__diagramme.ouvert&&window.__diagramme.reprise,null,{timeout:90000});const r=await page.evaluate(()=>window.__diagramme);if(r.montants!==2)throw Error('cadre');await page.mouse.click(...r.niveaux[1][r.valeurs[1]]);await page.locator('#bas button').first().click();
       }
     } else {
       const i = m === 5 ? (d.bon + 1) % d.choix : d.bon;

@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/numeros-estrellas.js
 // Jeu — Los números : les nombres de 1 à 10 en espagnol (après la leçon 179 « Les nombres de 1 à 10 »).
 // Le mot espagnol est écrit au tableau (« tres »), avec sa prononciation à la française (« tréss »).
@@ -27,6 +28,7 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#8CA67C');eclairage(api,{ciel:'#E6F0F6',sol:'#B6BD90',soleil:'#FFF0D7',amb:1.04,key:1.55});
     api.cadrer({ debout: [[0, 5.85, 11], [0, 5.85, 0]], couche: [[0, 5.0, 13.5], [0, 5.0, 0]] });
     await api.chargerObjets(['etoile'], 0.78);
 
@@ -37,10 +39,10 @@ export default {
     const hEt = t.y;
     const mini = Math.min(t.x, t.y, t.z);
     const orient = mini === t.y ? [Math.PI / 2, 0, 0] : mini === t.x ? [0, Math.PI / 2, 0] : [0, 0, 0];
-    const lambert = (c) => new THREE.MeshLambertMaterial({ color: c });
+    const lambert = (c) => new THREE.MeshStandardMaterial({ color:c,roughness:.78 });
 
     // Le grand mur vert sapin porte les trois panneaux.
-    const mur = new THREE.Mesh(new THREE.BoxGeometry(5.7, 7.9, 0.2), lambert('#1F5B45'));
+    const mur = new THREE.Mesh(new THREE.BoxGeometry(5.7, 7.9, 0.2), matiere(THREE,'#1F5B45','bois',[8,9],.78));
     mur.position.set(0, 5.75, -0.3);
     mur.receiveShadow = true;
     scene.add(mur);
@@ -57,22 +59,24 @@ export default {
     const rangees = [8.25, 5.8, 3.35].map((y, k) => {
       const g = new THREE.Group();
       g.position.set(0, y, 0);
-      const bordMat = lambert(COULEURS[k]);
+      const bordMat=matiere(THREE,'#FFFFFF','bois',[5,2],.79);bordMat.color.set(COULEURS[k]);
       const bord = new THREE.Mesh(new THREE.BoxGeometry(5.35, 2.3, 0.1), bordMat);
       bord.position.z = -0.02;
-      const panMat = lambert('#FFF8EC');
+      const panMat=matiere(THREE,'#FFFFFF','tissu',[5,2],.9);panMat.color.set('#FFF8EC');
       const pan = new THREE.Mesh(new THREE.BoxGeometry(5.1, 2.05, 0.14), panMat);
       pan.position.z = 0.04;
       pan.receiveShadow = true;
       g.add(bord, pan);
       const rond = new THREE.CircleGeometry(0.36, 24);
-      const rondMat = lambert('#EADFC8');
+      const rondMat = matiere(THREE,'#EADFC8','pierre',[2,2],.9);
       for (let i = 0; i < 10; i++) {
         const c = new THREE.Mesh(rond, rondMat);
         c.position.set(caseX(i), caseY(i), 0.115);
         c.receiveShadow = true;
         g.add(c);
       }
+      // Ligne médiane en laiton : deux rangées de cinq clairement séparées.
+      const ligne=new THREE.Mesh(new THREE.BoxGeometry(4.55,.026,.015),lambert('#C6A877'));ligne.position.set(0,0,.13);g.add(ligne);
       scene.add(g);
       api.touchable(g, () => choisir(k));
       return { g, y, couleur: COULEURS[k], bordMat, panMat, etoiles: [], n: 0 };
@@ -147,7 +151,8 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     api.boutons([]);
 
-    const tirage = api.melanger(NOMBRES).slice(0, MANCHES);
+    // Toujours rencontrer les bornes 1 et 10 ; six autres nombres différents par partie.
+    const tirage=api.melanger([NOMBRES[0],NOMBRES[9],...api.melanger(NOMBRES.slice(1,9)).slice(0,MANCHES-2)]);
     let manche = -1, juste = 0, ouvert = false, bon = -1, temps = 0;
 
     const reDire = () => {
@@ -161,7 +166,7 @@ export default {
 
     const exposer = () => {
       window[CLE] = {
-        ouvert, bon, manche, total: MANCHES,
+        ouvert, bon, manche, total: MANCHES, nombre:tirage[manche]?.n??0,
         points: rangees.map((r) => {
           const v = new THREE.Vector3(0, r.y, 0.1).project(camera);
           return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
@@ -222,7 +227,7 @@ export default {
         api.apres(4.5, nouvelle);
       } else {
         const faux = rangees[k];
-        faux.panMat.color.set('#C9CED6');
+        faux.panMat.color.set('#EDB6AA');
         api.tween(faux.g.rotation, { z: 0.04 }, 0.1, 'sortie').then(() => api.tween(faux.g.rotation, { z: 0 }, 0.5, 'elastique'));
         const s = faux.n > 1 ? 's' : '';
         hud.bandeau(`C'était ${q.n} étoile${q.n > 1 ? 's' : ''}`, '#C0392B', 2200);
@@ -234,7 +239,7 @@ export default {
     };
 
     // Présentation : le tableau dit bonjour, les trois panneaux montrent uno, dos et tres.
-    hud.consigne('Lis le mot, puis touche le bon tas.');
+    hud.consigne('Lis le mot, puis touche le bon tas. Touche Riko pour réécouter.');
     hud.question(IDEE_ECRITE);
     hud.temps(0);
     hud.score(0);

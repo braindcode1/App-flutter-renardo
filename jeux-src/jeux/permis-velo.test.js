@@ -1,19 +1,2 @@
-// jeux/permis-velo.test.js
-// Une partie complète : dix manches ; la 2e (équipement) et la 7e (piste) sont ratées exprès pour voir l'explication.
-module.exports = async (page) => {
-  const etat = () => page.evaluate(() => window['__permis-velo']);
-  for (let m = 0; m < 10; m++) {
-    await page.waitForFunction((n) => {
-      const e = window['__permis-velo'];
-      return e && e.ouvert && e.manche === n;
-    }, m, { timeout: 30000 });
-    await page.waitForTimeout(200);
-    const d = await etat();
-    const i = m === 1 || m === 6 ? (d.bon + 1) % d.n : d.bon;
-    await page.locator('#bas button').nth(i).click();
-    if (m === 6) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: require('path').join(__dirname, '..', 'captures-test', 'permis-velo-erreur.png') });
-    }
-  }
-};
+const A=require('node:assert/strict'),H=require('../lot146-155.aide.cjs'),id='permis-velo',k='__permis-velo';
+module.exports=async page=>{for(let m=0;m<10;m++){await H.attendre(page,k,m,{essai:0});let d=await H.etat(page,k);A.equal(d.pret.length,Math.min(m,5));if(m===0||m===5)await H.capturer(page,id,m===0?'question':'piste');if(m===1||m===6){const pos=d.veloX,pret=d.pret.length;await H.bouton(page,(d.bon+1)%d.n);await page.waitForTimeout(200);await H.capturer(page,id,m===1?'erreur-equipement':'erreur');await H.attendre(page,k,m,{essai:1});d=await H.etat(page,k);A.equal(d.pret.length,pret);A.equal(d.veloX,pos);}await H.bouton(page,d.bon,m===0);}await H.verifierFin(page,id,8);A.equal((await H.etat(page,k)).pret.length,5);};

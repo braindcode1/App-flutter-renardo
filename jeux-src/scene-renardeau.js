@@ -207,7 +207,7 @@ function image(dt) {
 
 let corps = null, essai = 0;
 const matiere = (nom, faire) => corps.traverse((m) => { if (m.isMesh && m.material.name === nom) faire(m); });
-const CHAPEAUX = new Set(['tete_casquette', 'tete_bonnet', 'tete_paille']);
+const CHAPEAUX = new Set(['tete_casquette', 'tete_bonnet', 'tete_paille', 'tete_toque', 'tete_beret', 'tete_explorateur']);
 
 /** Montre ce que l'élève porte (`<endroit>_<forme>`) parmi tous les accessoires reçus ; un chapeau couvre le dessus des cheveux. */
 function montrer(lunettes, porte) {

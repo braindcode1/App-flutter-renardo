@@ -1,2 +1,1 @@
-// Une partie complète ; le 2e et le 10e envoi sont d'abord ratés exprès, le 4e se fait en touchant le port.
-module.exports = require('./francais-scenario.cjs')('ports-complements', { erreurs: [1, 9], touches: [3] });
+module.exports=require('./studio-scenario-36-46.cjs').francais('ports-complements',{erreurs:[1,9],touches:[3],total:12,score:10,etoiles:3});

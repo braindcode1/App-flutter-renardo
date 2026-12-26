@@ -70,6 +70,11 @@ def membres(f, P):
         a, e, h = P[c+'Arm'], P[c+'ForeArm'], P[c+'Hand']; s = np.sign(a[0])
         if not f.get('ailes'):
             V += [Vol('c', a, e, c+'Arm', .035, zb, rb*1.1, rb), Vol('c', e, h, c+'ForeArm', .02, zb, rb, rb*.82)]
+            if veg and f.get('cinema_hd'):
+                # Manches courtes, poignets de tissu et peau séparée par zones.
+                d=e-a; end=a+d*.43; sleeve=rb*1.40
+                V += [Vol('c',a-d*.035,end,c+'Arm',.012,'chemise',sleeve,sleeve*.96),
+                      Vol('c',end-d*.015,end+d*.07,c+'Arm',.006,'revers',sleeve*1.035,sleeve*1.00)]
             u = norme(h-e); V.append(Vol('e', h+u*l*.45, (l*.8, l*.62, l*.8), c+'Hand', .015, 'main', rot=np.stack([u, norme(np.cross([0, 0, 1], u)), [0, 0, 1]], 1)))
             for n in ('Index', 'Middle', 'Ring', 'Thumb'):
                 g1, g2 = P[f'{c}Hand{n}1'], P[f'{c}Hand{n}2']; r = l*(.36 if n != 'Thumb' else .38); w = norme(g2-g1)
@@ -84,10 +89,17 @@ def membres(f, P):
             for o in (-.036, 0, .036): V.append(Vol('c', q+np.array([0, -.018, .01]), q+np.array([o, -.026, .082-abs(o)*.5]), c+'ToeBase', .012, 'patte', .016, .012)); V.append(Vol('c', q+np.array([o, -.026, .082-abs(o)*.5]), q+np.array([o*1.15, -.034, .108-abs(o)*.6]), c+'ToeBase', .004, 'griffe', .010, .003))
         else:
             V += [Vol('c', k, m, c+'UpLeg', .05, 'habit' if f.get('short') else f.get('zone_jambe', 'poil'), rj*(1.45 if f.get('short') else 1.25), rj*(1.35 if f.get('short') else 1)), Vol('c', m, q, c+'Leg', .02, f.get('zone_jambe', 'poil'), rj, rj*.85)]
+            if veg and f.get('cinema_hd') and f.get('short'):
+                d=norme(k-m); V.append(Vol('c',m+d*.012,m+d*.035,c+'Leg',.007,'ourlet',rj*1.41,rj*1.43))
             p = f.get('pied', (.040, .034, .066))
             V.append(Vol('e', q+np.array([s*.004, p[1]-.042, p[2]*.55]), p, c+'Foot', .02, zp))
             if zp == 'botte':
                 V += [Vol('c', q+np.array([0, .005, 0]), q+np.array([0, .048, -.002]), c+'Foot', .012, 'botte', .040, .041), Vol('e', q+np.array([0, .056, -.002]), (.046, .013, .046), c+'Foot', .003, 'revers')]
+                if veg and f.get('cinema_hd'):
+                    cx=q[0]+s*.005
+                    V += [Vol('e',(cx,.006,.035),(.046,.008,.075),'LeftFoot' if s>0 else 'RightFoot',.003,'semelle'),
+                          Vol('e',(cx,.013,-.012),(.040,.012,.030),c+'Foot',.005,'semelle'),
+                          Vol('e',(cx,.038,.071),(.036,.024,.037),c+'Foot',.008,'botte')]
             elif not veg:
                 for o in (-.022, 0, .022): V.append(Vol('e', q+np.array([s*.004+o, p[1]-.050, p[2]*1.35-abs(o)*.35]), (.015, .017, .020), c+'ToeBase', .010, zp))
     return V
@@ -96,7 +108,45 @@ def corps(f):
     P = positions(f); V = []; veg = f['famille'] == 'vege'; x, y, z, rx_, ry_, rz_ = f['tete']
     if veg:
         V += [Vol('c', P['Hips']+[0, -.01, 0], P['Spine1'], 'Hips', .03, 'habit', .062, .054), Vol('c', P['Spine1'], P['Spine2']+[0, .02, 0], 'Spine2', .03, 'habit', .054, .046), Vol('c', P['Spine2'], P['Head'], 'Neck', .02, 'poil', .032, .032)]
+        if f.get('cinema_hd'):
+            # Véritable volume d'habit plus étoffé, col et épaules humanisés.
+            adulte=1.16 if f.get('chef_adulte') else 1.
+            V += [Vol('e',P['Hips']+[0,.02,.006],(.075*adulte,.070,.062*adulte),'Hips',.027,'habit'),
+                  Vol('e',P['Spine1']+[0,.025,.002],(.070*adulte,.075,.057*adulte),'Spine1',.030,'habit'),
+                  Vol('e',P['Spine2']+[0,.024,0],(.076*adulte,.056,.054*adulte),'Spine2',.022,'chemise'),
+                  Vol('c',P['Neck']+[0,-.026,0],P['Neck']+[0,-.010,0],'Neck',.006,'revers',.044,.043)]
         for b in f['fruit']: V.append(Vol('e', (x+b[0], y+b[1], z+b[2]), b[3:6], 'Head', b[6] if len(b) > 6 else .012, 'fruit', rot=rz(b[7]) if len(b) > 7 else None))
+        # Sculpture faciale intégrée à la peau du fruit. La profondeur est calculée
+        # sur le champ réel (racines, fruits en grappes ou aplatis), et non sur
+        # une sphère générique. Ces volumes restent attachés à Head.
+        if f.get('relief_visage', True):
+            fruits = [v for v in V if v.z == 'fruit']
+            ex, ey, re = f['yeux']; bx, by, bw = f['bouche']
+            def devant(xx, yy):
+                zs = np.linspace(z+rz_*2.0, z-rz_*1.1, 120)
+                points = np.column_stack((np.full_like(zs, xx), np.full_like(zs, yy), zs))
+                inside = champ(fruits, points) <= 0
+                hits = np.where(inside)[0]
+                if not hits.size or hits[0] == 0: return None
+                k = hits[0]; a, b = zs[k], zs[k-1]
+                for _ in range(10):
+                    m = (a+b)*.5
+                    if champ(fruits, np.array([[xx, yy, m]]))[0] <= 0: a = m
+                    else: b = m
+                return (a+b)*.5
+            ny = by+.48*(ey-by); nz = devant(bx, ny)
+            if nz is not None:
+                # Petit nez doux. L'arête et les ailes sont unies au corps,
+                # aucune sphère séparée ni truffe sombre de mammifère.
+                V += [Vol('e', (bx, ny+.07*re, nz-.15*re), (.33*re, .25*re, .31*re), 'Head', .17*re, 'fruit')]
+                for side in (-1, 1):
+                    xx = bx+side*.21*re; zz = devant(xx, ny-.10*re)
+                    if zz is not None: V.append(Vol('e', (xx, ny-.10*re, zz-.17*re), (.16*re, .11*re, .20*re), 'Head', .13*re, 'fruit'))
+            # Pommettes douces et légèrement bombées, sous et à l'extérieur des yeux.
+            for side in (-1, 1):
+                xx, yy = bx+side*(ex+.37*re), by+.25*(ey-by); zz = devant(xx, yy)
+                if zz is not None:
+                    V.append(Vol('e', (xx, yy, zz-.41*re), (.60*re, .50*re, .49*re), 'Head', .24*re, 'fruit'))
     else:
         g = f.get('ventre', (.135, .150, .120)); hy = P['Hips'][1]
         V += [Vol('e', (0, hy+.035, .008), g, 'Hips', .06, 'tronc'), Vol('e', (0, hy+.13, .004), (g[0]*.92, g[1]*.80, g[2]*.90), 'Spine1', .08, 'tronc'),
@@ -141,9 +191,9 @@ def poids(V, P, noms, s=.013):
 def zone(V, P):
     D = np.stack([v.d(P) for v in V], -1); return np.array([v.z for v in V])[D.argmin(-1)]
 
-def texture(V, pos, uv, tri, couleur, T=1024):
+def texture(V, pos, uv, tri, couleur, T=1024, chunk=0):
     """Position de chaque point de la texture -> couleur et relief (poils, graines…)."""
-    PM = np.zeros((T, T, 3)); M = np.zeros((T, T), bool); q = np.c_[uv[:, 0], 1-uv[:, 1]]*T-.5
+    PM = np.zeros((T, T, 3),dtype=np.float32 if chunk else float); M = np.zeros((T, T), bool); q = np.c_[uv[:, 0], 1-uv[:, 1]]*T-.5
     for t in tri:
         a, b, c = q[t]; x0, y0 = np.floor(np.minimum(np.minimum(a, b), c)-1).astype(int).clip(0); x1, y1 = np.ceil(np.maximum(np.maximum(a, b), c)+1).astype(int).clip(0, T-1)
         X, Y = np.meshgrid(np.arange(x0, x1+1), np.arange(y0, y1+1)); dt = (b[0]-a[0])*(c[1]-a[1])-(c[0]-a[0])*(b[1]-a[1])
@@ -151,8 +201,19 @@ def texture(V, pos, uv, tri, couleur, T=1024):
         u = ((X-a[0])*(c[1]-a[1])-(c[0]-a[0])*(Y-a[1]))/dt; v = ((b[0]-a[0])*(Y-a[1])-(X-a[0])*(b[1]-a[1]))/dt; e = 1.2/max(np.sqrt(abs(dt)), 1)
         k = (u > -e) & (v > -e) & (u+v < 1+e) & ~(M[y0:y1+1, x0:x1+1] & ((u < 0) | (v < 0) | (u+v > 1)))
         PM[y0:y1+1, x0:x1+1][k] = (pos[t[0]]*(1-u-v)[..., None]+pos[t[1]]*u[..., None]+pos[t[2]]*v[..., None])[k]; M[y0:y1+1, x0:x1+1] |= k
-    p = PM[M]; n = gradient(V, p); z = zone(V, p); col, h = couleur(p, n, z)
-    ao = np.clip(.62+.38*np.clip(champ(V, p+n*.045)/.042, 0, 1), 0, 1); col = col*ao[:, None]**np.array([.8, 1, 1.05])
+    p = PM[M]
+    if chunk:
+        # En HD, les espèces à nombreux lobes peuvent dépasser la RAM si on
+        # empile les champs de tous les volumes pour un million de texels à la fois.
+        # Même raster UV et mêmes fonctions de couleur, échantillonnées par blocs.
+        col=np.zeros((len(p),3),dtype=np.float32);h=np.zeros(len(p),dtype=np.float32)
+        for start in range(0,len(p),chunk):
+            end=min(start+chunk,len(p));pp=p[start:end];nn=gradient(V,pp);zz=zone(V,pp);cc,hh=couleur(pp,nn,zz)
+            ao=np.clip(.62+.38*np.clip(champ(V,pp+nn*.045)/.042,0,1),0,1)
+            col[start:end]=cc*ao[:,None]**np.array([.8,1,1.05]);h[start:end]=hh
+    else:
+        n=gradient(V,p);z=zone(V,p);col,h=couleur(p,n,z)
+        ao=np.clip(.62+.38*np.clip(champ(V,p+n*.045)/.042,0,1),0,1);col=col*ao[:,None]**np.array([.8,1,1.05])
     I = np.ones((T, T, 3))*col.mean(0); I[M] = col; H = np.full((T, T), h.mean()); H[M] = h
     from scipy.ndimage import distance_transform_edt
     ind = distance_transform_edt(~M, return_distances=False, return_indices=True); I = I[ind[0], ind[1]]; H = H[ind[0], ind[1]]

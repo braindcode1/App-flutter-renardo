@@ -19,7 +19,7 @@ module.exports = async (page) => {
       else await page.click('#bas button');
     } else {
       const boutons = await page.$$('#bas button');
-      const k = e.manche === 1 ? (e.bon + 1) % boutons.length : e.bon;
+      const k = e.manche === 1 && e.attend!=="reprise" ? (e.bon + 1) % boutons.length : e.bon;
       await boutons[k].dispatchEvent('pointerdown');
       if (e.manche === 1) { await page.waitForTimeout(400); await photo('erreur'); }
     }
@@ -28,5 +28,6 @@ module.exports = async (page) => {
     if (apres.attend === e.attend && apres.manche === e.manche) vus.delete(cle); // geste non pris : on recommence
   }
   const e = await etat();
+  if (e.reprises!==1 || e.aidePosees!==7 || e.bornes!==5) throw Error('bornes / compteur de pose');
   if (e.score !== 6 || e.erreurs !== 1 || e.posees !== 14) throw new Error(`score ${e.score}, erreurs ${e.erreurs}, dalles ${e.posees} (attendu : 6, 1, 14)`);
 };

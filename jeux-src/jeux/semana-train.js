@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/semana-train.js
 // Jeu — El tren de la semana : remettre les wagons du train dans l'ordre des jours en espagnol
 // (leçon 187 « Los días de la semana »). Un train de trois wagons arrive sur un viaduc. Chaque wagon porte un jour
@@ -22,10 +23,11 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#87A66F');eclairage(api,{ciel:'#E5EDF4',sol:'#B4B58B',soleil:'#FFF0D2',amb:1.05,key:1.6});
     api.cadrer({ debout: [[0, 3.0, 11.2], [0, 2.5, 0]], couche: [[0, 3.2, 12], [0, 2.2, 0]] });
 
     // ---------- viaduc et rails (formes simples)
-    const pierre = new THREE.MeshLambertMaterial({ color: '#D9CDB8' });
+    const pierre=matiere(THREE,'#D9CDB8','pierre',[6,4],.94);
     const tablier = new THREE.Mesh(new THREE.BoxGeometry(16, 0.35, 1.5), pierre);
     tablier.position.set(0, 2.325, 0);
     tablier.castShadow = tablier.receiveShadow = true;
@@ -36,13 +38,20 @@ export default {
       pilier.castShadow = pilier.receiveShadow = true;
       scene.add(pilier);
     }
-    const bois = new THREE.MeshLambertMaterial({ color: '#8a5a33' });
+    const bois=matiere(THREE,'#8A5A33','bois',[1,4],.9);
     for (let i = -16; i <= 16; i++) {
       const t = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.04, 0.9), bois);
       t.position.set(i * 0.5, 2.52, 0);
       scene.add(t);
     }
-    const acier = new THREE.MeshLambertMaterial({ color: '#23324A' });
+    const acier=new THREE.MeshStandardMaterial({color:'#3A4753',metalness:.54,roughness:.48});
+    // Arches maçonnées et corniche du viaduc, au fond de la scène.
+    for(const x of [-1.5,1.5]){
+      const a=new THREE.Mesh(new THREE.TorusGeometry(1.14,.11,8,24,Math.PI),matiere(THREE,'#AFA390','pierre',[4,2],.93));a.position.set(x,.96,.78);scene.add(a);
+    }
+    for(const z of [-.79,.79]){
+      const b=new THREE.Mesh(new THREE.BoxGeometry(16,.12,.08),matiere(THREE,'#B09A78','pierre',[12,1],.91));b.position.set(0,2.46,z);scene.add(b);
+    }
     for (const z of [-0.32, 0.32]) {
       const r = new THREE.Mesh(new THREE.BoxGeometry(16, 0.06, 0.08), acier);
       r.position.set(0, 2.56, z);
@@ -71,10 +80,12 @@ export default {
       return new THREE.Mesh(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
     };
 
+    const caisses=JOURS.map(j=>matiere(THREE,j.couleur,'bois',[3,2],.62));
+    const laiton=new THREE.MeshStandardMaterial({color:'#D0B17A',metalness:.55,roughness:.48});
     /** Un wagon (bas du wagon à y = 0 du groupe) avec le jour écrit en espagnol sur le devant. */
     const wagon = (jour) => {
       const g = new THREE.Group();
-      const caisse = new THREE.Mesh(new THREE.BoxGeometry(1.72, 0.95, 1.0), new THREE.MeshLambertMaterial({ color: JOURS[jour].couleur }));
+      const caisse = new THREE.Mesh(new THREE.BoxGeometry(1.72, 0.95, 1.0), caisses[jour]);
       caisse.position.y = 0.775;
       caisse.castShadow = true;
       const toit = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.12, 1.1), acier);
@@ -83,11 +94,13 @@ export default {
       const ecrit = panneau(JOURS[jour].es, '#FFF8EC', '#23324A');
       ecrit.position.set(0, 0.8, 0.505);
       g.add(caisse, toit, ecrit);
+      const bande=new THREE.Mesh(new THREE.BoxGeometry(1.68,.065,.025),new THREE.MeshStandardMaterial({color:'#DBB265',metalness:.35,roughness:.48}));bande.position.set(0,.4,.515);g.add(bande);
       for (const x of [-0.55, 0.55]) {
         const roue = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 1.06, 20), acier);
         roue.rotation.x = Math.PI / 2;
         roue.position.set(x, 0.22, 0);
         g.add(roue);
+        const moyeu=new THREE.Mesh(new THREE.CylinderGeometry(.077,.077,.06,14),laiton);moyeu.rotation.x=Math.PI/2;moyeu.position.set(x,.22,.555);g.add(moyeu);
       }
       for (const x of [-0.9, 0.9]) {
         const attache = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.1, 0.2), acier);
@@ -135,9 +148,8 @@ export default {
 
     // ---------- tirage : chaque jour est la réponse au moins une fois, plus un jour en plus (8 manches)
     const reponses = api.melanger([0, 1, 2, 3, 4, 5, 6]);
-    let extra = api.hasard(7);
-    while (extra === reponses[6]) extra = api.hasard(7);
-    reponses.push(extra);
+    const restants=reponses.filter(j=>j!==reponses[6]);
+    reponses.push(restants[api.hasard(restants.length)]); // tirage borné même avec un hasard constant
     const tirage = reponses.map((a) => {
       const ps = [0, 1, 2].filter((p) => a - p >= 0 && a - p <= 4);
       const p = ps[api.hasard(ps.length)];
@@ -162,7 +174,7 @@ export default {
       const etat = {
         ouvert, manche, fini,
         bon: m ? choix.indexOf(m.a) : -1,
-        choix: choix.map((i) => JOURS[i].es),
+        choix: choix.map((i) => JOURS[i].es), jour:m?JOURS[m.a].es:null,
       };
       window.__semanaTrain = etat;
       window['__semana-train'] = etat;

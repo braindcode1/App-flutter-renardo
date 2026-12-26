@@ -5,6 +5,7 @@
 // l'enfant touche l'endroit où elle va ensuite. Deux tours du cycle : 1er tour « où va-t-elle ? »,
 // 2e tour avec un indice sur ce qui se passe (chaleur, froid, poids, pente). Pas de chrono, pas de vies.
 // Une erreur est toujours expliquée, puis la goutte montre le bon chemin.
+import { materiauGrain, eauOndulee } from '../decor-sciences-studio.js';
 const ETAPES = [
   {
     id: 'mer', nom: 'la mer', mot: 'Mer',
@@ -54,7 +55,10 @@ export default {
   id: 'cycle-eau',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.background=new THREE.Color('#a9d1e4');scene.fog=new THREE.Fog('#a9d1e4',14,36);
+    const terrain=new THREE.Mesh(new THREE.PlaneGeometry(28,28),materiauGrain(THREE,'#8ba873','#567d4d','grain',9,9));terrain.rotation.x=-Math.PI/2;terrain.receiveShadow=true;scene.add(terrain);
+    // Relief lointain indépendant des étapes cliquables.
+    for(let i=0;i<4;i++){const m=new THREE.Mesh(new THREE.IcosahedronGeometry(1,1),new THREE.MeshStandardMaterial({color:['#78998b','#809c85','#94aca2','#79908e'][i],roughness:1}));m.scale.set(2.4,1.7+i%2*.6,.9);m.position.set(-4.5+i*3,1.0,-5);scene.add(m);}
     api.cadrer({ debout: [[0, 4.4, 10.6], [0, 3.65, 0]], couche: [[0, 3.6, 11.5], [0, 2.9, 0]] });
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
     const V = (a) => new THREE.Vector3(a[0], a[1], a[2]);
@@ -99,10 +103,11 @@ export default {
     });
 
     // la mer (plage de sable dessous, vagues blanches)
-    const sable = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.06, 2.3), mat('#F1D9A7'));
+    const sable = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.06, 2.3), materiauGrain(THREE,'#e1c596','#ac9061'));
     sable.position.set(-1.35, 0.03, 0.4);
     scene.add(sable);
-    stations[0].poser(new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.24, 1.9), mat('#2864B7')), [-1.35, 0.14, 0.4]);
+    const ondes=eauOndulee(THREE,'#4e9dc0');
+    stations[0].poser(new THREE.Mesh(new THREE.BoxGeometry(2.1,0.24,1.9),new THREE.MeshStandardMaterial({map:ondes,roughness:.43,metalness:.07})),[-1.35,.14,.4]);
     const vagues = [[-2.0, 0.6], [-1.3, 1.0], [-0.75, 0.3], [-1.7, -0.2]].map(([x, z], i) => {
       const v = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.035, 6, 14, Math.PI), new THREE.MeshBasicMaterial({ color: '#FFFFFF' }));
       stations[0].poser(v, [x, 0.26, z]);
@@ -147,12 +152,14 @@ export default {
     }
 
     // la montagne (sapin, neige au sommet) et la rivière qui descend jusqu'à la mer
-    stations[4].poser(new THREE.Mesh(new THREE.ConeGeometry(1.0, 1.8, 28), mat('#1F5B45')), [1.7, 0.9, -1.0]);
+    stations[4].poser(new THREE.Mesh(new THREE.ConeGeometry(1.0, 1.8, 28), materiauGrain(THREE,'#738e79','#506a57')), [1.7, 0.9, -1.0]);
     stations[4].poser(new THREE.Mesh(new THREE.ConeGeometry(0.34, 0.6, 28), mat('#FFFFFF')), [1.7, 1.51, -1.0]);
+    // Mini forêt et galets à la base de la montagne, hors objets touchables.
+    for(const [x,z,h] of [[2.55,-.9,.65],[2.28,-1.7,.8],[.8,-1.75,.7]]){const tronc=new THREE.Mesh(new THREE.CylinderGeometry(.035,.05,.22,8),mat('#745b43'));tronc.position.set(x,.11,z);scene.add(tronc);for(let i=0;i<2;i++){const f=new THREE.Mesh(new THREE.ConeGeometry(.20-i*.04,h*.65,16),mat('#52795c'));f.position.set(x,.18+h*.23+i*h*.25,z);scene.add(f);}}
     const lit = new THREE.CatmullRomCurve3([
       V([1.65, 1.2, -0.55]), V([1.5, 0.5, -0.25]), V([1.2, 0.06, 0.35]), V([0.5, 0.05, 0.75]), V([-0.2, 0.06, 0.7]), V([-0.45, 0.1, 0.6]),
     ]);
-    const riviere = new THREE.Mesh(new THREE.TubeGeometry(lit, 48, 0.11, 8), mat('#2864B7'));
+    const riviere = new THREE.Mesh(new THREE.TubeGeometry(lit,48,.11,10),new THREE.MeshStandardMaterial({map:ondes,roughness:.42}));
     stations[4].poser(riviere, [1.35, 0.6, 0.0]);
     riviere.position.set(-1.35, -0.6, 0); // le tube est déjà en coordonnées du monde
     const flots = [];
@@ -163,7 +170,7 @@ export default {
     }
 
     // ---------- la goutte (forme simple, sans visage)
-    const gMat = new THREE.MeshLambertMaterial({ color: '#3C8DE0', emissive: '#0d2a55', transparent: true, opacity: 1 });
+    const gMat = new THREE.MeshStandardMaterial({ color:'#3c8de0', roughness:.25, metalness:.02, emissive:'#0d2a55',transparent:true,opacity:1 });
     const goutte = new THREE.Group();
     const boule = new THREE.Mesh(new THREE.SphereGeometry(0.2, 28, 20), gMat);
     const pointe = new THREE.Mesh(new THREE.ConeGeometry(0.19, 0.34, 28), gMat);
@@ -230,7 +237,8 @@ export default {
       const e = ETAPES[ici];
       const q = manche < 5 ? e.q1 : e.q2;
       if (manche === 5) hud.bandeau('Un nouveau tour !', '#7754BC', 1200);
-      hud.consigne(`Manche ${manche + 1} / ${MANCHES} — touche l'étape suivante`);
+      hud.consigne(`Tour ${manche<5?1:2}/2 · ${e.mot} → quelle étape ?`);
+      pulser(ici);
       hud.question(q);
       api.dire(q);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
@@ -265,6 +273,7 @@ export default {
       }
     };
 
+    api.touchable(renard.groupe,()=>{if(ouvert)api.dire(manche<5?ETAPES[ici].q1:ETAPES[ici].q2);});
     hud.vies(null);
     hud.score(0);
     hud.temps(0);
@@ -275,7 +284,7 @@ export default {
     api.apres(6.5, nouvelle);
 
     return (dt) => {
-      t += dt;
+      t += dt;ondes.offset.x+=dt*.04;
       soleil.rotation.z += dt * 0.4;
       for (const w of vagues) w.v.position.y = w.y + Math.sin(t * 2.2 + w.p) * 0.03;
       for (const v of vapeur) {

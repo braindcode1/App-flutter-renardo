@@ -7,6 +7,8 @@
 // Le crayon flotte. Une erreur est toujours expliquée. Il n'y a ni chrono ni vies.
 // Modèles 3D : Renardeau, la bille et le crayon officiels. Le reste (verre, eau, grains, sucre, caillou, cuillère,
 // table) est fait de formes simples three.js.
+import { bancSciences, materiauGrain } from '../decor-sciences-studio.js';
+import { enseigne } from '../decor-studio.js';
 const MATIERES = [
   { id: 'sucre', nom: 'le morceau de sucre', pr: 'il', forme: 'bloc', dissout: true,
     explication: "Le sucre se dissout : il se mélange à l'eau en morceaux si petits qu'on ne les voit plus. Il est toujours là, car l'eau a un goût sucré." },
@@ -39,7 +41,7 @@ export default {
   id: 'melange-sucre',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    bancSciences(api,{titre:'LABORATOIRE DES MÉLANGES',accent:'#8b674b',theme:'melange',sol:'#d6c9b9',mur:'#e8e4d6'});
     api.cadrer({ debout: [[0, 2.9, 7.5], [0, 2.4, 0]], couche: [[0, 2.7, 8], [0, 2.0, 0]] });
 
     // objets officiels (si l'un manque, une forme simple le remplace)
@@ -48,7 +50,7 @@ export default {
     try { await api.chargerObjets(['crayon'], 0.7); aCrayon = true; } catch (e) { aCrayon = false; }
 
     // ---------- table
-    const bois = new THREE.MeshLambertMaterial({ color: '#C98B4F' });
+    const bois = materiauGrain(THREE,'#bf9368','#76583f','bois',2,1);
     const plateau = new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.1, 1.2), bois);
     plateau.position.set(GX, TABLE - 0.05, GZ);
     plateau.castShadow = plateau.receiveShadow = true;
@@ -81,10 +83,12 @@ export default {
     niveau.position.set(GX, SURFACE, GZ);
     niveau.renderOrder = 5;
     scene.add(paroi, fondVerre, bord, eau, niveau);
+    const dissous=enseigne(THREE,scene,'TOUJOURS PRÉSENT',GX,.65,1.05,1.7,.32,'#397258');dissous.visible=false;
+    const reste=enseigne(THREE,scene,'ENCORE VISIBLE',GX,.65,1.05,1.7,.32,'#536886');reste.visible=false;
 
     // ---------- cuillère pour mélanger
     const cuillere = new THREE.Group();
-    const metal = new THREE.MeshLambertMaterial({ color: '#AEB8C4' });
+    const metal = new THREE.MeshStandardMaterial({color:'#aeb8c4',metalness:.46,roughness:.36});
     const tige = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 1.5, 10), metal);
     cuillere.add(tige);
     const creux = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 8), metal);
@@ -237,7 +241,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      nettoyer();
+      nettoyer();dissous.visible=reste.visible=false;
       courant = tirage[manche];
       obj = fabriquer(courant);
       for (const p of obj.morceaux) { p.scale.setScalar(0.01); api.tween(p.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond'); }
@@ -246,12 +250,12 @@ export default {
       hud.question(question());
       api.dire(question());
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.apres(0.6, () => { ouvert = true; exposer(); });
+      api.apres(0.6, () => { ouvert = true; verrouiller(false); exposer(); });
     };
 
     const choisir = async (choix) => {
       if (!ouvert || !obj) return;
-      ouvert = false;
+      ouvert = false;verrouiller(true);
       exposer();
       const m = courant, o = obj;
       hud.question(choix ? 'Tu as choisi : ça se dissout. On verse et on mélange…' : 'Tu as choisi : ça ne se dissout pas. On verse et on mélange…');
@@ -271,15 +275,17 @@ export default {
         api.dire(`Regarde bien le verre. ${m.explication}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
       }
+      dissous.visible=m.dissout;reste.visible=!m.dissout;
       hud.question(m.explication);
       exposer();
       api.apres(bien ? 5 : 6, nouvelle);
     };
 
-    api.boutons([
+    const controles=api.boutons([
       { html: '💧 Ça se dissout', classe: 'vert texte', action: () => choisir(true), touche: 'ArrowLeft' },
       { html: '👀 Ça ne se dissout pas', classe: 'bleu texte', action: () => choisir(false), touche: 'ArrowRight' },
     ]);
+    const verrouiller=oui=>controles.forEach(b=>b.disabled=oui);verrouiller(true);
     api.touchable(renard.groupe, () => {
       if (ouvert && courant) { api.dire(question()); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
     });

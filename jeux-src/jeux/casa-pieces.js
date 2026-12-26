@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/casa-pieces.js
 // Jeu — Mi casa : les pièces de la maison en espagnol (leçon 184).
 // Renardeau emménage. Une maison de poupée ouverte montre quatre pièces, chacune avec son panneau en espagnol :
@@ -35,9 +36,11 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    solPrairie(api,'#88A47B');eclairage(api,{ciel:'#E5EDF2',sol:'#C4BCA2',soleil:'#FFF2D4',amb:1.04,key:1.58});
     api.cadrer({ debout: [[0, 6, 11], [0, 2.4, 0]], couche: [[0, 4.4, 10.5], [0, 2.5, 0]] });
 
-    const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
+    const matMemo=new Map();
+    const mat=c=>{if(!matMemo.has(c)){const bois=['#C99A6B','#8A5A33','#B07A4A','#E9D8B4'].includes(c),tissu=['#2E8B57','#1F5B45','#F2B33D'].includes(c);matMemo.set(c,bois||tissu?matiere(THREE,c,bois?'bois':'tissu',[3,3],.85):new THREE.MeshStandardMaterial({color:c,roughness:.83}));}return matMemo.get(c);};
     const boite = (l, h, p, c, x, y, z, parent = scene) => {
       const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), mat(c));
       m.position.set(x, y, z);
@@ -82,7 +85,7 @@ export default {
     boite(5.7, 0.12, 0.3, '#D9CDB8', 0, 0.06, 0.2);            // marche
     const forme = new THREE.Shape();
     forme.moveTo(-3.05, 0); forme.lineTo(3.05, 0); forme.lineTo(0, 1.25); forme.lineTo(-3.05, 0);
-    const toit = new THREE.Mesh(new THREE.ExtrudeGeometry(forme, { depth: 2.1, bevelEnabled: false }), mat('#C0392B'));
+    const toit = new THREE.Mesh(new THREE.ExtrudeGeometry(forme, { depth: 2.1, bevelEnabled: false }),matiere(THREE,'#B05A41','pierre',[5,4],.87));
     toit.position.set(0, 4.3, -1.9);
     toit.castShadow = true;
     scene.add(toit);
@@ -126,7 +129,7 @@ export default {
 
     // quatre places (bas gauche, bas droite, haut gauche, haut droite), les pièces mélangées une fois par partie
     const POSITIONS = [{ x: -1.35, y0: 0 }, { x: 1.35, y0: 0 }, { x: -1.35, y0: 2.15 }, { x: 1.35, y0: 2.15 }];
-    const SLOTS = [[-0.6, -0.6], [0.05, -0.45], [0.6, -0.55], [-0.4, -1.1]];
+    const SLOTS=[[-.62,-.48],[.05,-.43],[.62,-.48],[-.62,-1.03],[.05,-1.02],[.62,-1.02]];
     const places = api.melanger(PIECES).map((piece, i) => {
       const { x, y0 } = POSITIONS[i];
       const g = new THREE.Group();
@@ -135,11 +138,18 @@ export default {
       boite(2.4, 1.88, 0.06, piece.clair, 0, 1.06, -1.57, g);     // mur du fond coloré
       for (const sx of [-1.16, 1.16]) boite(0.08, 1.88, 1.6, piece.clair, sx, 1.06, -0.8, g);
       DECORS[piece.id](g);
+      // Fenêtre et rideaux, une maison habitable en miniature.
+      boite(.63,.57,.035,'#FFF8EC',-.58,1.2,-1.52,g);
+      boite(.51,.45,.04,'#8FC4D6',-.58,1.2,-1.49,g);
+      boite(.035,.46,.045,'#FFF8EC',-.58,1.2,-1.46,g);boite(.51,.035,.045,'#FFF8EC',-.58,1.2,-1.46,g);
+      for(const dx of [-.32,.32])boite(.12,.58,.055,piece.couleur,-.58+dx,1.2,-1.44,g);
+      const tapis=new THREE.Mesh(new THREE.PlaneGeometry(1.02,.68),matiere(THREE,piece.couleur,'tissu',[2,2],.94));tapis.rotation.x=-Math.PI/2;tapis.position.set(-.42,.125,-.65);g.add(tapis);
       const pan = panneau(piece.es, piece.couleur, '#FFF8EC');
       pan.position.set(0, 1.72, 0.04);
       g.add(pan);
       scene.add(g);
-      const pl = { piece, x, y0, groupe: g, pan, n: 0 };
+      const cadre=new THREE.Mesh(new THREE.BoxGeometry(2.36,.06,.03),new THREE.MeshStandardMaterial({color:'#F4CC72',emissive:'#BD8E34',emissiveIntensity:.3}));cadre.position.set(0,.13,.08);cadre.visible=false;g.add(cadre);
+      const pl = { piece, x, y0, groupe: g, pan, n: 0, cadre };
       api.touchable(g, () => choisir(places.indexOf(pl)));
       return pl;
     });
@@ -169,7 +179,7 @@ export default {
 
     const exposer = () => {
       window['__casa-pieces'] = {
-        ouvert, manche, bon, faux,
+        ouvert, manche, bon, faux, alternatives:tirage[manche]?places.map((p,i)=>tirage[manche].aussi.includes(p.piece.id)?i:-1).filter(i=>i>=0):[],
         pieces: places.map((p) => p.piece.id),
         points: places.map((p) => {
           const v = new THREE.Vector3(p.x, p.y0 + 0.75, 0).project(camera);
@@ -203,6 +213,7 @@ export default {
       const dx = pl.x + slot[0] - DEPOT.x, dy = pl.y0 + 0.12, dz = slot[1] - DEPOT.z;
       for (const m of morceaux) {
         const fin = { x: m.position.x + dx, y: m.position.y + dy, z: m.position.z + dz };
+        const s=m.scale.clone().multiplyScalar(.72);api.tween(m.scale,{x:s.x,y:s.y,z:s.z},.64,'sortie');
         api.tween(m.position, { y: m.position.y + 1.4 }, 0.3, 'sortie')
           .then(() => api.tween(m.position, fin, 0.8, 'entreeSortie'));
       }
@@ -242,6 +253,7 @@ export default {
       hud.temps((manche + 1) / MANCHES);
       api.tween(pl.pan.scale, { x: 1.15, y: 1.15 }, 0.15, 'sortie').then(() => api.tween(pl.pan.scale, { x: 1, y: 1 }, 0.4, 'rebond'));
       if (exact || accepte) {
+        pl.cadre.visible=true;api.apres(2,()=>{pl.cadre.visible=false;});
         hud.score(++juste);
         api.etinceler(new THREE.Vector3(pl.x, pl.y0 + 0.9, 0.3));
         hud.bandeau('¡Muy bien!', '#2E8B57', 1100);
@@ -263,12 +275,13 @@ export default {
         api.dire(`Pas tout à fait. ${cap(pl.piece.es)}, c'est ${pl.piece.fr}. ${cap(o.fr)} va dans ${bonne.piece.es} : ${bonne.piece.fr}. ${o.pourquoi}`);
         ami?.reagir(false);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        bonne.cadre.visible=true;api.apres(3.2,()=>{bonne.cadre.visible=false;});
         api.apres(1.2, () => { api.etinceler(new THREE.Vector3(bonne.x, bonne.y0 + 0.9, 0.3)); ranger(courant, bonne); });
         api.apres(7.5, nouvelle);
       }
     };
 
-    hud.consigne('Lis les panneaux : ce sont les pièces de la casa.');
+    hud.consigne('Lis les panneaux. Touche Riko pour réécouter.');
     hud.question(LISTE);
     hud.temps(0);
     hud.score(0);

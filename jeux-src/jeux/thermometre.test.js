@@ -3,9 +3,9 @@
 // On règle avec les flèches du clavier. On valide une fois sur deux en touchant le gros bouton vert.
 module.exports = async (page) => {
   const path = require('path');
-  const capture = (nom) => page.screenshot({ path: path.join(__dirname, '..', 'captures-test', nom) });
+  const capture = (nom) => process.env.CAPTURE_INIT==='0'?Promise.resolve():page.screenshot({ path: path.join(__dirname, '..', 'captures-test', nom) });
   for (let m = 0; m < 8; m++) {
-    await page.waitForFunction((n) => window.__thermometre && window.__thermometre.ouvert && window.__thermometre.manche === n, m, { timeout: 30000 });
+    await page.waitForFunction((n) => window.__thermometre && window.__thermometre.ouvert && window.__thermometre.manche === n, m, { timeout: 60000 });
     await page.waitForTimeout(200);
     const d = await page.evaluate(() => window.__thermometre);
     let pas = Math.round((d.cible - d.valeur) / d.pas);

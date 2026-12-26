@@ -9,7 +9,7 @@ const SENS = ['soleil', 'eau', 'livre', 'lune', 'maison', 'ami', 'paix'];
 const ECRITURES = {
   latine: { nom: 'Latine', la: 'l’écriture latine', langue: 'fr', couleur: '#E8731A', indice: 'ce sont nos lettres, de A à Z', savoir: 'Le français, l’italien ou le swahili s’écrivent avec ces lettres.', mots: SENS },
   arabe: { nom: 'Arabe', la: 'l’écriture arabe', langue: 'ar', couleur: '#2E8B57', indice: 'les lettres s’attachent, avec des points', savoir: 'Elle se lit de droite à gauche.', mots: ['شمس', 'ماء', 'كتاب', 'قمر', 'بيت', 'صديق', 'سلام'] },
-  chinoise: { nom: 'Chinoise', la: 'l’écriture chinoise', langue: 'zh-CN', couleur: '#C0392B', indice: 'chaque caractère tient dans un petit carré', savoir: 'Chaque caractère note une syllabe qui a un sens.', mots: ['太阳', '水', '书', '月亮', '房子', '朋友', '和平'] },
+  chinoise: { nom: 'Chinoise', la: 'l’écriture chinoise', langue: 'zh-CN', couleur: '#C0392B', indice: 'chaque caractère tient dans un petit carré', savoir: 'Beaucoup de caractères représentent une syllabe et une unité de sens.', mots: ['太阳', '水', '书', '月亮', '房子', '朋友', '和平'] },
   devanagari: { nom: 'Devanagari', la: 'la devanagari', langue: 'hi', couleur: '#7754BC', indice: 'une barre relie le haut des lettres', savoir: 'En Inde, elle sert à écrire le hindi et d’autres langues.', mots: ['सूर्य', 'पानी', 'किताब', 'चाँद', 'घर', 'दोस्त', 'शांति'] },
   grecque: { nom: 'Grecque', la: 'l’écriture grecque', langue: 'el', couleur: '#2864B7', indice: 'on y voit des lettres comme λ, φ ou π', savoir: 'Alpha, bêta : le mot « alphabet » vient d’elle.', mots: ['ήλιος', 'νερό', 'βιβλίο', 'φεγγάρι', 'σπίτι', 'φίλος', 'ειρήνη'] },
   cyrillique: { nom: 'Cyrillique', la: 'l’écriture cyrillique', langue: 'ru', couleur: '#0E7490', indice: 'on y voit des lettres comme д, и ou л', savoir: 'Elle sert à écrire le russe, l’ukrainien ou le bulgare.', mots: ['солнце', 'вода', 'книга', 'луна', 'дом', 'друг', 'мир'] },
@@ -74,6 +74,8 @@ export default {
       const nacelle = new THREE.Mesh(G.nacelle, osier);
       nacelle.position.y = -0.36;
       g.add(nacelle);
+      const ruban=new THREE.Mesh(new THREE.BoxGeometry(0.32,0.034,0.32),new THREE.MeshLambertMaterial({color:'#E6BE79'}));
+      ruban.position.y=-0.32;g.add(ruban);
       for (const x of [-0.12, 0.12]) for (const z of [-0.12, 0.12]) { const c = new THREE.Mesh(G.corde, osier); c.position.set(x, -0.12, z); g.add(c); }
       const c = document.createElement('canvas');
       c.width = 416; c.height = 176;
@@ -113,8 +115,11 @@ export default {
         b.scale.setScalar(1.25);
         api.tween(b.position, { y: 0.75 }, 0.9, 'sortie');
         const autres = api.melanger(cles.filter((x) => x !== k)).slice(0, 2);
-        m.panneau(`<div class="carte mot">${mot(k, n)}</div>${boutons(api.melanger([k, ...autres]).map((x) => [x, ECRITURES[x].nom, '#23324A']), { hauteur: 84, taille: innerWidth < 700 && innerWidth > innerHeight ? 16 : 18 })}`);
-        const bien = await m.reponse(k, (x) => compare(ECRITURES[x]));
+        m.panneau(`<div class="carte mot">${mot(k, n)}</div>${boutons(api.melanger([k, ...autres]).map((x) => [x, ECRITURES[x].nom, '#23324A']), { hauteur: 64, taille: innerWidth < 380 ? 15 : 18 })}${boutons([['exemple','Voir un autre mot','#7754BC']],{hauteur:42,taille:16})}`);
+        let bien=true;for(;;){const c=await m.clic(null,k);if(c===k)break;
+          if(c==='exemple'){m.zone.querySelector('.mot').innerHTML=mot(k,n)+`<div style="font:700 19px/1.1 inherit">Autre mot : ${mot(k,(n+1)%SENS.length)}</div>`;m.bouton(c).disabled=true;continue;}
+          bien=false;m.bouton(c).disabled=true;m.verdict(false,compare(ECRITURES[c]));
+        }
         m.manche(bien, TOTAL);
         m.verdict(true, cest(e));
         m.panneau(`<div class="carte mot">${mot(k, n)}<div>Ce mot veut dire « ${SENS[n]} ». ${e.savoir}</div></div>${boutons([['ok', 'Montgolfière, envole-toi !', '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.17), taille: 21 })}`);

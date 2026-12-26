@@ -120,6 +120,8 @@ export default {
     const dos = new THREE.Mesh(new THREE.BoxGeometry(0.05, 3.12, 0.01), mat('#D9CDB8'));
     dos.position.set(0, 6.09, 0.085);
     scene.add(mur, corniche, couverture, pages, dos);
+    // Fermoirs dorés sur les quatre coins du grand livre.
+    const fermoirs=[];for(const x of [-2.66,2.66])for(const y of [4.57,7.61]){const m=new THREE.Mesh(new THREE.SphereGeometry(.07,10,8),new THREE.MeshBasicMaterial({color:'#F2B33D'}));m.position.set(x,y,.10);m.scale.z=.5;scene.add(m);fermoirs.push(m);}
 
     // cinq lignes du livre : début, problème, aventures, solution, fin
     const LIGNES_Y = [7.29, 6.69, 6.09, 5.49, 4.89];
@@ -166,7 +168,7 @@ export default {
     HEROS.forEach(([n], i) => { amis[n] = liste[i]; });
 
     // ---------- état
-    let conte = -1, manche = -1, prochaine = 1, ouvert = false, fini = false, juste = 0, erreurs = 0, bon = -1, temps = 0;
+    let conte = -1, manche = -1, prochaine = 1, ouvert = false, fini = false, juste = 0, erreurs = 0, bon = -1, temps = 0,indices=0,indiceDonne=false;
     let rempli = [false, false, false, false, false];
 
     const ecran = (v) => {
@@ -175,7 +177,7 @@ export default {
     };
     const exposer = () => {
       window[ID_ETAT] = {
-        ouvert, fini, manche, conte, erreurs, bon, juste,
+        ouvert, fini, manche, conte, erreurs, bon, juste,indices,fermoirs:fermoirs.length,
         points: cartes.map((ca) => (ca.groupe.visible && !ca.eliminee ? ecran(ca.groupe.position) : null)),
       };
     };
@@ -274,7 +276,7 @@ export default {
 
     function nouvelleManche() {
       const c = CONTES[conte];
-      manche++;
+      manche++;indiceDonne=false;
       erreurs = 0;
       const choix = api.melanger([1, 2, 3, 4].filter((i) => i >= prochaine));
       const places = choix.length === 4 ? PLACES : choix.length === 3 ? [PLACES[0], PLACES[1], [0, PLACES[2][1]]] : [PLACES[0], PLACES[1]];
@@ -296,6 +298,7 @@ export default {
       dessinerLignes();
       hud.question(nb(QUESTION));
       api.dire(`${QUESTION} Touche le bon tableau.`);
+      const [b]=api.boutons([{html:'<span style="font-size:16px">Indice des mots</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;const t=ETAPES[prochaine].indice;hud.question(nb(t));api.dire(t);exposer();}}]);b.style.height='48px';
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       exposer();
       api.apres(0.6, () => { if (!fini) { ouvert = true; exposer(); } });
@@ -370,7 +373,7 @@ export default {
     function finir() {
       fini = true;
       ouvert = false;
-      cartes.forEach((ca) => { ca.groupe.visible = false; });
+      cartes.forEach((ca) => { ca.groupe.visible = false; });api.boutons([]);
       exposer();
       hud.question(null);
       hud.consigne('');

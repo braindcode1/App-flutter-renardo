@@ -16,12 +16,13 @@ module.exports = async (page) => {
   };
   const attendreManche = (m) => page.waitForFunction(
     (n) => window.__pizzeria && window.__pizzeria.ouvert && window.__pizzeria.manche === n && window.__pizzeria.choisies === 0,
-    m, { timeout: 20000 });
+    m, { timeout: 90000 });
 
   for (let m = 0; m < 8; m++) {
     await attendreManche(m);
     await page.waitForTimeout(400);
     let d = await etat();
+    if(m===0){await page.locator('#bas button',{hasText:'Indice'}).click();await page.waitForFunction(()=>window.__pizzeria.indices===1);if(d.mosaique!==10)throw Error('atelier');}
     if (m === 2) {
       const faux = d.attendu < d.n ? d.attendu + 1 : d.attendu - 1;
       await choisir(faux);

@@ -5,13 +5,14 @@
 // (« d'abord le tambour, puis la flûte… »). L'enfant touche les musiciens dans l'ordre pour faire jouer le morceau.
 // Une erreur est toujours expliquée et l'enfant peut réessayer. Pas de chrono, pas de vies.
 // Les instruments, les estrades et le rideau sont dessinés en code ; les musiciens sont les animaux officiels.
-const MUSICIENS = [
+export const MUSICIENS = [
   { id: 'tambour', animal: 'lion', qui: 'Le lion', nom: 'le tambour', de: 'du tambour', mot: 'tambour', emoji: '🥁', famille: 'famille des percussions', couleur: '#2E8B57', x: -1.5, z: -1.8, haut: 2.48 },
   { id: 'trompette', animal: 'canard', qui: 'Le canard', nom: 'la trompette', de: 'de la trompette', mot: 'trompette', emoji: '🎺', famille: 'famille des cuivres', couleur: '#7754BC', x: 1.5, z: -1.8, haut: 2.48 },
   { id: 'violon', animal: 'mouton', qui: 'Le mouton', nom: 'le violon', de: 'du violon', mot: 'violon', emoji: '🎻', famille: 'famille des cordes', couleur: '#F2B33D', x: -1.6, z: 0.8, haut: 0.2 },
   { id: 'flute', animal: 'cochon', qui: 'Le cochon', nom: 'la flûte', de: 'de la flûte', mot: 'flûte', emoji: '🎵', famille: 'famille des bois', couleur: '#2864B7', x: 1.6, z: 0.8, haut: 0.2 },
 ];
-const LONGUEURS = [2, 2, 3, 3, 3, 4, 4, 4];
+export const LONGUEURS = [2, 2, 3, 3, 3, 4, 4, 4];
+export function construirePartition(n,hasard){const seq=[];for(let k=0;k<n;k++){const choix=MUSICIENS.map((_,i)=>i).filter(i=>i!==seq[k-1]);seq.push(choix[hasard(choix.length)]);}return seq;}
 const MANCHES = LONGUEURS.length;
 const IDEE = "Le chef d'orchestre guide les musiciens : il montre à chacun quand jouer, en suivant la partition.";
 
@@ -19,7 +20,7 @@ export default {
   id: 'orchestre-chef',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    api.foret(false);scene.background=new THREE.Color('#342A48');
     api.cadrer({ debout: [[0, 4.2, 11.5], [0, 2.2, 0]], couche: [[0, 3.4, 12], [0, 1.9, 0]] });
 
     const mat = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
@@ -46,6 +47,30 @@ export default {
     estrade.position.set(0, 0.125, 3.6);
     estrade.castShadow = estrade.receiveShadow = true;
     scene.add(estrade);
+    // Proscenium : corniches, plancher de bois et petits projecteurs de scène.
+    for(let i=0;i<14;i++)boite(.025,.013,3.2,'#9D6B3B',-3.12+i*.48,.207,.7);
+    for(const x of [-3.35,3.35]){
+      boite(.30,5.6,.38,'#9B2830',x,2.8,-1.80);
+      boite(.40,.16,.50,'#F2B33D',x,5.60,-1.80);
+      boite(.40,.16,.50,'#F2B33D',x,.10,-1.80);
+    }
+    const projecteur=new THREE.PointLight('#FFDDA6',0,4.0);scene.add(projecteur);
+    // Son de repère éducatif : une impulsion/une note isolée, synthétique (pas de morceau connu).
+    let audio=null;
+    const ouvrirAudio=()=>{
+      try{const A=window.AudioContext||window.webkitAudioContext;if(A&&!audio)audio=new A();
+        if(audio?.state==='suspended')audio.resume().catch(()=>{});
+      }catch{}
+    };
+    const sonRepere=i=>{try{
+      ouvrirAudio();if(!audio)return;const t=audio.currentTime;
+      const o=audio.createOscillator(),v=audio.createGain(),f=[145,330,440,660][i];
+      o.type=['sine','triangle','sawtooth','sine'][i];
+      o.frequency.setValueAtTime(f,t);if(i===0)o.frequency.exponentialRampToValueAtTime(54,t+.19);
+      v.gain.setValueAtTime(.0001,t);v.gain.exponentialRampToValueAtTime(i===2?.055:.115,t+.026);
+      v.gain.exponentialRampToValueAtTime(.0001,t+.32);o.connect(v).connect(audio.destination);o.start(t);o.stop(t+.34);
+      o.onended=()=>{try{o.disconnect();v.disconnect();}catch{}};
+    }catch{}};
 
     // ---------- instruments dessinés en code (formes simples)
     const INSTRUMENTS = {
@@ -138,7 +163,11 @@ export default {
       plateau.position.set(dx, 0.69, 0.35);
       const inst = INSTRUMENTS[m.id]();
       inst.position.set(dx, 0.72, 0.35);
-      g.add(disque, pied, plateau, inst);
+      g.add(disque,pied,plateau,inst);
+      const c=document.createElement('canvas');c.width=320;c.height=100;const cx=c.getContext('2d');
+      cx.fillStyle='#FFF8EC';cx.fillRect(0,0,320,100);cx.fillStyle='#23324A';cx.font='bold 44px sans-serif';cx.textAlign='center';cx.fillText(m.mot,160,63,300);
+      const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
+      const badge=new THREE.Mesh(new THREE.PlaneGeometry(.72,.23),new THREE.MeshBasicMaterial({map:tex}));badge.position.set(0,.18,.81);g.add(badge);
       scene.add(g);
       api.touchable(g, () => choisir(i));
       return { ...m, g, disque, inst, dx, ami: null };
@@ -148,9 +177,8 @@ export default {
     await Promise.all(postes.map(async (p) => {
       try {
         p.ami = await api.animal(p.animal, { taille: 0.85, position: [p.x + Math.sign(p.x) * 0.2, p.haut + 0.08, p.z - 0.1], tourne: 0 });
-      } catch (e) {
-        p.ami = null;
-      }
+      } catch(e){p.ami=null;}
+      if(p.ami)api.touchable(p.ami.groupe,()=>choisir(postes.indexOf(p)));
     }));
 
     // ---------- Renardeau, le chef, sur son estrade
@@ -158,14 +186,29 @@ export default {
     renard.groupe.scale.setScalar(0.9);
     api.boutons([]);
 
-    let manche = -1, pas = 0, seq = [], ouvert = false, faute = false, parfaites = 0, temps = 0;
+    let manche=-1,pas=0,seq=[],ouvert=false,faute=false,parfaites=0,temps=0,phase='intro';
+    // Pupitre: la partition reste visible et les cases jouées sont cochées.
+    const C=document.createElement('canvas');C.width=720;C.height=180;const cx=C.getContext('2d'),tex=new THREE.CanvasTexture(C);tex.colorSpace=THREE.SRGBColorSpace;
+    const pupitre=new THREE.Mesh(new THREE.PlaneGeometry(2.4,.60),new THREE.MeshBasicMaterial({map:tex}));
+    pupitre.position.set(0,2.35,1.10);scene.add(pupitre);
+    const majPartition=()=>{
+      cx.fillStyle='#FFF8EC';cx.fillRect(0,0,720,180);
+      cx.fillStyle='#23324A';cx.font='bold 32px sans-serif';cx.textAlign='center';cx.fillText('PARTITION DU CHEF',360,40);
+      if(!seq.length){cx.font='bold 28px sans-serif';cx.fillText('Écoute, puis joue dans l’ordre !',360,114);}
+      else {const w=Math.min(148,650/seq.length);seq.forEach((v,k)=>{
+        const x=360-seq.length*w/2+k*w+7,y=58;cx.fillStyle=k<pas?'#2E8B57':MUSICIENS[v].couleur;
+        cx.fillRect(x,y,w-14,101);cx.fillStyle='#FFF8EC';cx.font='bold 38px sans-serif';cx.fillText(k<pas?'✓':String(k+1),x+(w-14)/2,y+36);
+        cx.font='bold 25px sans-serif';cx.fillText(MUSICIENS[v].mot,x+(w-14)/2,y+81,w-23);
+      });}
+      tex.needsUpdate=true;
+    };majPartition();
 
     const partition = () => 'Partition : ' + seq.map((i, k) => (k < pas ? '✅' : `${MUSICIENS[i].emoji} ${MUSICIENS[i].mot}`)).join('  ➜  ');
     const lecture = () => 'La partition : ' + seq.map((i, k) => (k === 0 ? "d'abord " : 'puis ') + MUSICIENS[i].nom).join(', ') + '.';
 
     const exposer = () => {
       window.__orchestreChef = {
-        ouvert, manche, pas, seq: [...seq], attendu: seq[pas] ?? -1,
+        phase,ouvert,manche,pas,seq:[...seq],attendu:seq[pas]??-1,parfaites,
         points: postes.map((p) => {
           const v = new THREE.Vector3(p.x, p.haut + 0.5, p.z).project(camera);
           return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
@@ -188,21 +231,21 @@ export default {
         n.position.set(p.x + p.dx + (k - 1) * 0.22, p.haut + 1.0 + k * 0.1, p.z + 0.45);
         scene.add(n);
         api.tween(n.position, { y: n.position.y + 1.2, x: n.position.x + (k - 1) * 0.3 }, 0.9 + k * 0.15, 'sortie');
-        api.tween(m, { opacity: 0 }, 0.9 + k * 0.15, 'lineaire').then(() => scene.remove(n));
+        api.tween(m,{opacity:0},.9+k*.15,'lineaire').then(()=>{scene.remove(n);m.dispose();});
       }
     };
 
     /** Le musicien joue : il saute ou danse, son instrument grossit, des notes s'envolent. Renardeau se tourne vers lui. */
     const fairejouer = (i, saut = true) => {
-      const p = postes[i];
-      p.ami?.jouer(saut ? 'Saut' : 'Danse');
+      const p=postes[i];sonRepere(i);projecteur.position.set(p.x,p.haut+1.6,p.z+.4);projecteur.intensity=2.3;
+      api.tween(projecteur,{intensity:0},.8,'sortie');p.ami?.jouer(saut ? 'Saut' : 'Danse');
       api.tween(p.inst.scale, { x: 1.35, y: 1.35, z: 1.35 }, 0.12, 'sortie').then(() => api.tween(p.inst.scale, { x: 1, y: 1, z: 1 }, 0.45, 'elastique'));
       api.tween(renard.groupe.rotation, { y: Math.sign(p.x) * 0.4 }, 0.25, 'sortie');
       notes(p);
     };
 
     const finir = () => {
-      ouvert = false;
+      phase='fin';ouvert=false;api.boutons([]);
       exposer();
       hud.question(null);
       hud.consigne('');
@@ -218,14 +261,9 @@ export default {
       manche++;
       if (manche >= MANCHES) return finir();
       const n = LONGUEURS[manche];
-      seq = [];
-      while (seq.length < n) {
-        const i = api.hasard(MUSICIENS.length);
-        if (i !== seq[seq.length - 1]) seq.push(i);
-      }
+      seq=construirePartition(n,api.hasard);
       pas = 0;
-      faute = false;
-      ouvert = false;
+      faute=false;ouvert=false;phase='question';majPartition();
       hud.consigne(`Morceau ${manche + 1} / ${MANCHES} — joue dans l'ordre`);
       hud.question(partition());
       api.dire(lecture());
@@ -236,12 +274,12 @@ export default {
     };
 
     const choisir = (i) => {
-      if (!ouvert) return;
-      const a = seq[pas];
+      if(!ouvert||i<0||i>=postes.length)return;
+      const a=seq[pas];
       const p = postes[a];
       if (i === a) {
         fairejouer(i);
-        pas++;
+        pas++;majPartition();
         hud.question(partition());
         if (pas >= seq.length) {
           ouvert = false;
@@ -260,9 +298,9 @@ export default {
               api.dire("Le morceau est fini. Tu as suivi la partition jusqu'au bout.");
               api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
             }
-            api.apres(3, nouvelle);
+            api.apres(3,nouvelle);
           });
-        }
+        }else{ouvert=false;api.apres(.28,()=>{ouvert=true;exposer();});}
         exposer();
       } else {
         ouvert = false;
@@ -297,13 +335,15 @@ export default {
     api.dire(`Chef d'orchestre ! ${IDEE}`);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     exposer();
-    const PRESENTE = 5.5;
-    api.apres(PRESENTE, () => api.dire("Voici l'orchestre : le lion au tambour, le canard à la trompette, le mouton au violon et le cochon à la flûte."));
-    postes.forEach((p, i) => api.apres(PRESENTE + i * 1.5, () => {
-      fairejouer(i);
-      hud.question(`${p.emoji} ${p.qui} joue ${p.de} (${p.famille}).`);
-    }));
-    api.apres(PRESENTE + 6.5, nouvelle);
+    const commencer=()=>{
+      if(phase!=='intro')return;phase='presentation';ouvrirAudio();
+      api.boutons(MUSICIENS.map((m,i)=>({html:m.emoji+' '+m.mot,classe:'texte '+(['vert','violet','','bleu'][i]),action:()=>choisir(i),touche:String(i+1)})));
+      api.apres(.4,()=>api.dire('Voici les quatre instruments et leurs sons de repère. Chaque musicien joue quand le chef le demande.'));
+      postes.forEach((p,i)=>api.apres(1.0+i*1.35,()=>{fairejouer(i);hud.question(p.emoji+' '+p.qui+' joue '+p.de+' ('+p.famille+').');}));
+      api.apres(6.6,nouvelle);exposer();
+    };
+    api.boutons([{html:'🎼 Diriger l’orchestre',classe:'texte vert',action:commencer}]);
+    exposer();
 
     return (dt) => {
       temps += dt;

@@ -6,7 +6,7 @@
 // la même quantité des deux côtés. Tous les prix sont inventés et calculés par le code, sans marque.
 // Le moins cher se calcule par produit en croix (entiers en centimes), et les égalités sont impossibles.
 // Pas de chrono, pas de vies : une erreur est toujours expliquée.
-const PRODUITS = [
+export const PRODUITS = [
   { nom: 'pomme', un: 'pomme', des: 'pommes', lot: 'sachet' },
   { nom: 'bille', un: 'bille', des: 'billes', lot: 'sachet' },
   { nom: 'bonbon', un: 'bonbon', des: 'bonbons', lot: 'sachet' },
@@ -20,7 +20,7 @@ const NB = '\u00a0';
 
 const deux = (c) => String(c).padStart(2, '0');
 /** Prix écrit : « 2 € 50 c », « 3 € », « 50 c ». */
-const prix = (p) => {
+export const prix = (p) => {
   const e = Math.floor(p / 100), c = p % 100;
   if (e === 0) return `${c}${NB}c`;
   return c === 0 ? `${e}${NB}€` : `${e}${NB}€${NB}${deux(c)}${NB}c`;
@@ -36,6 +36,36 @@ const majuscule = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 const offre = (P, q, p) => (q === 1 ? `1 ${P.un} : ${prix(p)}` : `${majuscule(P.lot)} de ${q} ${P.des} : ${prix(p)}`);
 const offreDit = (P, q, p) => (q === 1 ? `1 ${P.un} coûte ${prixDit(p)}` : `le ${P.lot} de ${q} ${P.des} coûte ${prixDit(p)}`);
 
+export const COMBOS = [[1, 2], [1, 3], [2, 2], [2, 3], [3, 2]];
+export function fabriquerOffre(type,P,h,combo){
+      const ranger=(M,bas,haut)=>{const i=h(2);M.p[i]=bas;M.p[1-i]=haut;return M;};
+      if (type === 'euros') {
+        const q = 2 + h(3);
+        const e = 1 + h(3);
+        const bas = e * 100 + 55 + 5 * h(9);        // x € 55 c à x € 95 c
+        const haut = (e + 1) * 100 + 10 + 5 * h(7); // (x+1) € 10 c à 40 c
+        return ranger({ type, prod: P, q: [q, q], p: [0, 0] }, bas, haut);
+      }
+      if (type === 'centimes') {
+        const q = 2 + h(3);
+        const e = 1 + h(4);
+        const ca = 10 + 5 * h(15);                  // 10 à 80 c
+        const cb = ca + 5 * (1 + h(3));             // 5 à 15 c de plus
+        return ranger({ type, prod: P, q: [q, q], p: [0, 0] }, e * 100 + ca, e * 100 + cb);
+      }
+      const [q1,k]=combo||COMBOS[h(COMBOS.length)];
+      const p1 = 50 * (1 + h(q1 === 1 ? 2 : 4));
+      const total = k * p1;
+      let p2 = total + (h(2) ? 50 : -50) * (1 + h(2));
+      if (p2 <= p1) p2 = total + 50;
+      const i = h(2);
+      const M = { type, prod: P, q: [0, 0], p: [0, 0], k, petit: i };
+      M.q[i] = q1; M.p[i] = p1;
+      M.q[1 - i] = q1 * k; M.p[1 - i] = p2;
+      return M;
+    }
+
+export const meilleur=(M)=>Math.sign(M.p[0]*M.q[1]-M.p[1]*M.q[0]);
 export default {
   id: 'juste-prix',
   async creer(api) {
@@ -80,6 +110,9 @@ export default {
       return m;
     }
 
+    // Marché pédagogique : pavés, caisse en bois et bannière neutre (prix fictifs).
+    for(let i=0;i<10;i++)for(let j=0;j<3;j++){const b=new THREE.Mesh(new THREE.BoxGeometry(.48,.035,.43),mat((i+j)%2?'#CBB39A':'#E3D0B9'));b.position.set(-2.2+i*.49,.025,1.2+j*.45);scene.add(b);}
+    const mur=new THREE.Mesh(new THREE.BoxGeometry(7.6,5.6,.15),mat('#E8D5B3'));mur.position.set(0,2.8,-1.6);scene.add(mur);
     // ---------- le marché : deux poteaux, un auvent rayé, deux stands l'un au-dessus de l'autre
     for (const x of [-2.45, 2.45]) {
       const p = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 5.2, 10), bois);
@@ -177,37 +210,10 @@ export default {
 
     // ---------- les manches, toutes calculées
     const produits = api.melanger(PRODUITS);
-    const COMBOS = [[1, 2], [1, 3], [2, 2], [2, 3], [3, 2]];
-    const ranger = (M, bas, haut) => { const i = h(2); M.p[i] = bas; M.p[1 - i] = haut; return M; };
-    function fabriquer(type, P) {
-      if (type === 'euros') {
-        const q = 2 + h(3);
-        const e = 1 + h(3);
-        const bas = e * 100 + 55 + 5 * h(9);        // x € 55 c à x € 95 c
-        const haut = (e + 1) * 100 + 10 + 5 * h(7); // (x+1) € 10 c à 40 c
-        return ranger({ type, prod: P, q: [q, q], p: [0, 0] }, bas, haut);
-      }
-      if (type === 'centimes') {
-        const q = 2 + h(3);
-        const e = 1 + h(4);
-        const ca = 10 + 5 * h(15);                  // 10 à 80 c
-        const cb = ca + 5 * (1 + h(3));             // 5 à 15 c de plus
-        return ranger({ type, prod: P, q: [q, q], p: [0, 0] }, e * 100 + ca, e * 100 + cb);
-      }
-      const [q1, k] = COMBOS[h(COMBOS.length)];
-      const p1 = 50 * (1 + h(q1 === 1 ? 2 : 4));
-      const total = k * p1;
-      let p2 = total + (h(2) ? 50 : -50) * (1 + h(2));
-      if (p2 <= p1) p2 = total + 50;
-      const i = h(2);
-      const M = { type, prod: P, q: [0, 0], p: [0, 0], k, petit: i };
-      M.q[i] = q1; M.p[i] = p1;
-      M.q[1 - i] = q1 * k; M.p[1 - i] = p2;
-      return M;
-    }
+    const combos=api.melanger(COMBOS);
     const types = ['euros', 'centimes', h(2) ? 'euros' : 'centimes', 'quantite', 'quantite', 'quantite', 'quantite', 'quantite'];
     const tirage = types.map((t, m) => {
-      const M = fabriquer(t, produits[m % produits.length]);
+      const M=fabriquerOffre(t,produits[m % produits.length],h,m>=3?combos[m-3]:null);
       // moins cher à l'unité : p0 / q0 < p1 / q1  ⇔  p0 × q1 < p1 × q0 (jamais égal par construction)
       const a = M.p[0] * M.q[1], b = M.p[1] * M.q[0];
       if (a === b) { M.p[1] += 50; }
@@ -250,7 +256,7 @@ export default {
 
     const exposer = () => {
       const etat = {
-        ouvert, bon, manche,
+        ouvert, bon, manche, offre:tirage[manche],
         points: stands.map((s) => {
           const v = new THREE.Vector3(0, s.groupe.position.y + 0.86, -0.3).project(camera);
           return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -269,7 +275,7 @@ export default {
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
       ami?.reagir(true);
       const s = juste > 1 ? 's' : '';
-      api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, `${juste} bonne${s} réponse${s} sur ${MANCHES}. Pour trouver le moins cher, compare pour la même quantité !`);
+      api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, `${juste} bonne${s} réponse${s} sur ${MANCHES}. Compare pour la même quantité, puis choisis seulement ce dont tu as besoin !`);
     };
 
     const nouvelle = () => {

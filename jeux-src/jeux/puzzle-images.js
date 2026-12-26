@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/puzzle-images.js
 // Jeu — Le puzzle des images (technologie, après la leçon « L'ordinateur et ses parties »).
 // Une image dessinée en code est coupée en carrés mélangés. L'enfant touche deux carrés pour les échanger,
@@ -103,11 +104,22 @@ const MANCHES = [
   { n: 3, dessin: montgolfiere, titre: 'La montgolfière', points: true },
 ];
 
+export function nombreEchanges(o) {
+ const vu=new Array(o.length).fill(false);let cycles=0;
+ for(let k=0;k<o.length;k++){if(vu[k])continue;cycles++;for(let j=k;!vu[j];j=o[j])vu[j]=true;}
+ return o.length-cycles;
+}
+export function melangePuzzle(n,melanger){
+ const ids=Array.from({length:n*n},(_,i)=>i),assez=o=>n===2?o.every((p,k)=>p!==k):o.filter((p,k)=>p===k).length<=2&&nombreEchanges(o)>=5;
+ for(let i=0;i<32;i++){const o=melanger(ids.slice());if(assez(o))return o;}
+ return ids.slice(1).concat(ids[0]);
+}
 export default {
   id: 'puzzle-images',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'puzzle-images');
     api.cadrer({ debout: [[0, 2.6, 10.5], [0, 2.3, 0]], couche: [[0, 2.5, 9.5], [0, 2.3, 0]] });
 
     const TAILLE = 3.6, CENTRE = new THREE.Vector3(0, 2.95, 0);
@@ -139,13 +151,13 @@ export default {
     scene.add(cadreModele, modele);
 
     let manche = -1, n = 0, pieces = [], ordre = [], choisi = -1, coups = 0, coupsMin = 0, enPlus = 0;
-    let ouvert = false, fini = false, tour = 0, reussies = 0;
+    let ouvert = false, fini = false, tour = 0, reussies = 0, indice=-1;
     const cote = () => TAILLE / n;
     const caseVers = (k) => new THREE.Vector3(CENTRE.x - TAILLE / 2 + cote() * ((k % n) + 0.5), CENTRE.y + TAILLE / 2 - cote() * (Math.floor(k / n) + 0.5), 0);
 
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const exposer = () => {
-      window.__puzzle = { ouvert, fini, manche, tour, choisi, ordre: [...ordre], points: ordre.map((_, k) => ecran(caseVers(k))) };
+      window.__puzzle = { ouvert, fini, manche, tour, choisi, coups, correct:ordre.filter((p,k)=>p===k).length, indice, ordre: [...ordre], points: ordre.map((_, k) => ecran(caseVers(k))) };
     };
 
     function source(m) {
@@ -174,16 +186,7 @@ export default {
     }
 
     // nombre minimum d'échanges pour ranger : n² moins le nombre de cycles
-    function minimum(o) {
-      const vu = new Array(o.length).fill(false);
-      let cycles = 0;
-      for (let k = 0; k < o.length; k++) {
-        if (vu[k]) continue;
-        cycles++;
-        for (let j = k; !vu[j]; j = o[j]) vu[j] = true;
-      }
-      return o.length - cycles;
-    }
+    function minimum(o) { return nombreEchanges(o); }
 
     function marquer() {
       ordre.forEach((piece, k) => { pieces[piece].bord.material.color.set(piece === k ? VERT : CREME); });
@@ -218,8 +221,7 @@ export default {
         api.touchable(mesh, () => toucher(k));
       }
       // assez mélangé : aucune pièce à sa place pour 2 × 2 ; au plus deux pièces à leur place et 5 échanges au moins pour 3 × 3
-      const assez = (o) => (n === 2 ? o.every((p, k) => p !== k) : o.filter((p, k) => p === k).length <= 2 && minimum(o) >= 5);
-      do { ordre = api.melanger(pieces.map((_, k) => k)); } while (!assez(ordre));
+      ordre=melangePuzzle(n,api.melanger);indice=-1;
       coups = 0;
       coupsMin = minimum(ordre);
       ordre.forEach((piece, k) => {
@@ -263,7 +265,7 @@ export default {
         return;
       }
       ouvert = false;
-      coups++;
+      coups++;indice=-1;
       [ordre[a], ordre[b]] = [ordre[b], ordre[a]];
       const va = caseVers(a), vb = caseVers(b);
       api.tween(ga.scale, { x: 1, y: 1, z: 1 }, 0.25, 'sortie');
@@ -306,6 +308,11 @@ export default {
     }
 
     hud.score(0);
+    api.boutons([{html:'Indice',classe:'bleu texte',touche:'i',action:()=>{
+      if(!ouvert||fini)return;
+      indice=ordre.findIndex((v,i)=>v!==i);
+      if(indice>=0){const p=pieces[ordre[indice]];p.bord.material.color.set('#F2B33D');hud.question('Observe cette pièce : elle doit changer de place.');api.dire('Observe cette pièce. Compare-la au modèle.');exposer();}
+    }}]);
     hud.vies(null);
     api.dire(`${IDEE} Coupe-la en morceaux, mélange-les… et refais l'image !`);
     exposer();
