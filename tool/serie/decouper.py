@@ -71,6 +71,7 @@ for nom, L in D.items():
         t = x['text']
         if t == '[long' and w[i + 1]['text'] == 'pause]': morceaux.append([]); tag = True; continue
         if t.startswith('['): tag = True
+        if tag and ']' in t and not t.endswith(']'): tag = False; t = t.split(']', 1)[1]   # « [ton]Bonjour » : l'indication est collée au premier mot
         if not tag or x['type'] != 'word': 
             if x['type'] == 'word': morceaux[-1].append([t, x['start'], x['end']])
         elif t.endswith(']'):
