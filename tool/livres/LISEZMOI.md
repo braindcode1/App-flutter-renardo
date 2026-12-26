@@ -1,3 +1,5 @@
+TERMINÉ
+
 # La bibliothèque de Riko
 
 Branche : `claude/fervent-bohr-lbgz4n` (même nom dans `App-flutter-renardo` et `l-cole-de-riko`). Tout le chantier est dans `tool/livres/`.
@@ -13,7 +15,7 @@ Branche : `claude/fervent-bohr-lbgz4n` (même nom dans `App-flutter-renardo` et 
 
 | Où | Quoi |
 |---|---|
-| Application | `lib/ecrans/bibliotheque.dart`, `liseuse.dart`, `cartes_lecteur.dart` ; catalogue `assets/data/bibliotheque.json`, petites couvertures `assets/bibliotheque/` |
+| Application | `lib/ecrans/bibliotheque.dart`, `liseuse.dart`, `lib/data/cartes_lecteur.dart` ; catalogue `assets/data/bibliotheque.json`, petites couvertures `assets/bibliotheque/` |
 | Grand Monde | `jeux-src/grand-bibliotheque.js` (après un changement : `npm run build` dans `jeux-src/`) |
 | Site | page `/bibliotheque` : lecture, favoris, PDF fabriqué dans le navigateur |
 | Figma | https://www.figma.com/design/kv5e6pe6bDvxXDji0DqFFY : tous les livres, et 32 modèles à modifier |
