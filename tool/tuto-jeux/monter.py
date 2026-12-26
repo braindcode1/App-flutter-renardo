@@ -175,7 +175,9 @@ def monter(nav, i, j):
     if len(ph) == 1 and ' : ' in ph[0]:
         g, dr = ph[0].split(' : ', 1)
         ph = [g + '.', dr[0].upper() + dr[1:]]
-    tv = duree(voix)
+    # pas d'enregistrement pour ce jeu : la règle reste écrite, le temps de la lire, sur la seule musique
+    parle = voix.exists()
+    tv = duree(voix) if parle else len(j['regle']) / 14 + 1
     total = sum(map(len, ph))
     pg = nav.new_page(viewport={'width': 1280, 'height': 720})
     vues = ['debut'] + [f'jeu{k}' for k in range(len(ph))] + ['fin']
@@ -214,8 +216,8 @@ def monter(nav, i, j):
     f += f"[{k + 2}:v]scale=-1:500[r1];[0:v][r1]overlay=x=60:y='150+8*sin(t*4)':shortest=1,format=rgb24,setsar=1[deb];"
     f += f"[{k + 3}:v]scale=-1:500[r2];[{k - 1}:v][r2]overlay=x=60:y='150-14*abs(sin(t*5))':shortest=1,format=rgb24,setsar=1[fi];"
     f += '[deb][jeu][fi]concat=n=3:v=1,format=yuv420p[v];'
-    sons = [(voix, INTRO, 1.0)]
-    libre = INTRO + tv + .25
+    sons = [(voix, INTRO, 1.0)] if parle else []
+    libre = INTRO + tv + .25 if parle else INTRO
     for s in film['sons']:
         nom = s.get('nom') if s['type'] == 'clip' else INDEX.get(re.sub(r'\W+', ' ', s.get('texte') or '').strip().lower())
         fs = nom and R / f'assets/voix/{nom}.mp3'
@@ -232,11 +234,14 @@ def monter(nav, i, j):
         entrees += ['-i', fs]
         a += f'[{base + q}:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(t * 1000)}[s{q}];'
         noms.append(f'[s{q}]')
-    a += ''.join(noms) + f'amix=inputs={len(noms)}:normalize=0,loudnorm=I=-19:TP=-2:LRA=9,aresample=48000,apad=whole_dur={T}[voix];'
+    if noms:
+        a += ''.join(noms) + f'amix=inputs={len(noms)}:normalize=0,loudnorm=I=-19:TP=-2:LRA=9,aresample=48000,apad=whole_dur={T}[voix];'
+    else:
+        a += f'anullsrc=r=48000:cl=mono,atrim=duration={T}[voix];'
     mu = musique(i)
     if mu:
         entrees += ['-stream_loop', '-1', '-i', mu]
-        a += f'[{base + len(sons)}:a]aresample=48000,aformat=channel_layouts=mono,loudnorm=I=-37:TP=-9,aresample=48000,afade=t=out:st={T - 1.4}:d=1.4[mus];[voix][mus]amix=inputs=2:duration=first:normalize=0[a]'
+        a += f'[{base + len(sons)}:a]aresample=48000,aformat=channel_layouts=mono,loudnorm=I={-37 if noms else -24}:TP={-9 if noms else -3},aresample=48000,afade=t=out:st={T - 1.4}:d=1.4[mus];[voix][mus]amix=inputs=2:duration=first:normalize=0[a]'
     else:
         a += '[voix]anull[a]'
     sortie = R / f'build/tuto-jeux/tuto-{i}.mp4'
