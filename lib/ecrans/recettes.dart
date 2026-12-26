@@ -18,7 +18,7 @@ import 'cuisiner.dart';
 
 Future<void> ouvrirRecette(BuildContext context, Cantine c, Recette r, Progres p) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranRecette(cantine: c, recette: r, progres: p)));
 
-/// « Les recettes FoodEatUp » : chercher parmi les 1 500, par repas, par pays, par fête.
+/// « Les recettes FoodEatUp » : chercher parmi les 1 499, par repas, par pays, par fête.
 class EcranRecettes extends StatefulWidget {
   const EcranRecettes({super.key, required this.cantine, required this.progres, this.repas, this.fete, this.pays, this.mesCartes = false});
   final Cantine cantine;

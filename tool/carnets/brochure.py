@@ -157,7 +157,7 @@ corps(114, 965, 680, "Chaque jeu a son tutoriel et son patron.", t=30)
 page('#0E3A5C', 'aventure')
 I(0, 0, 1920, 1080, A + 'jeux/aventure/carte.webp', pos=(.5, .3), g='fond'); R(0, 0, 1920, 1080, NUIT, grad=('90deg', 'rgba(10,20,52,.94)', 'rgba(10,20,52,.12)'), g='fond')
 tel(1130, 90, 380, E + '/play/captures/01-aventure.png', -4, 'ecran'); tel(1510, 180, 350, E + '/play/captures/02-course.png', 5, 'ecran')
-titre(110, 90, 1000, "L'aventure des\n5 éléments.", '#FFFFFF', 120); corps(114, 360, 900, "Des mondes en 3D à explorer, des énigmes à résoudre, des courses de kart et des habitants à aider.", '#E4EEFA', 36)
+titre(110, 90, 1000, "L'aventure des\n6 éléments.", '#FFFFFF', 120); corps(114, 360, 900, "Des mondes en 3D à explorer, des énigmes à résoudre, des courses de kart et des habitants à aider.", '#E4EEFA', 36)
 for i, (n, s, c) in enumerate([('terre', 'Terre', TERRE), ('feu', 'Feu', FEU), ('eau', 'Eau', EAU), ('vent', 'Vent', VENT), ('air', 'Air', AIR)]):
     I(110 + i * 194, 640, 172, 172, U + f'element-{n}.webp', r=86, bord='#FFFFFF', b=6, ombre=1, g='element'); T(100 + i * 194, 830, 192, s, 46, '#FFFFFF', al='center', g='element')
 

@@ -5,13 +5,17 @@ import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/fetes.dart';
+import '../data/anniversaire.dart';
 import '../data/noel.dart';
+import '../data/saisons.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/decor_fete.dart';
 import '../widgets/porte_parentale.dart';
+import 'anniversaire.dart';
 import 'noel.dart';
+import 'theme_fete.dart';
 
 const _mois = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 String jourEcrit(DateTime d) => '${d.day == 1 ? '1er' : d.day} ${_mois[d.month - 1]} ${d.year}';
@@ -86,12 +90,13 @@ class EcranFetes extends StatelessWidget {
                             child: Padding(
                               padding: const EdgeInsets.fromLTRB(10, 0, 10, 8),
                               child: Wrap(spacing: 4, children: [
-                                if (f == Fete.noel) TextButton.icon(key: const Key('voir-spectacle'), onPressed: () => EcranNoel.ouvrir(context, progres), icon: const Icon(Icons.play_circle_fill_rounded), label: const Text('Le spectacle')),
+                                if (f == Fete.anniversaire) TextButton.icon(key: const Key('date-anniversaire'), onPressed: () => demanderAnniversaire(context, progres), icon: const Icon(Icons.edit_calendar_rounded), label: Text(progres.naissance == null ? 'Choisir la date' : 'Changer la date')),
+                                TextButton.icon(key: Key(f == Fete.noel ? 'voir-spectacle' : 'ouverture-${f.name}'), onPressed: () => EcranTheme.ouvrir(context, progres, f), icon: const Icon(Icons.play_circle_fill_rounded), label: Text(f == Fete.noel || f == Fete.anniversaire ? 'Le spectacle' : 'L\'ouverture')),
                                 TextButton.icon(
                                   key: Key('apercu-${f.name}'),
                                   onPressed: () {
                                     Fetes.apercu.value = Fetes.apercu.value == f ? null : f;
-                                    if (Fetes.apercu.value != null) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Aperçu : ${f.nom}. Retournez à l\'accueil pour voir.')));
+                                    if (Fetes.apercu.value != null) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Aperçu : ${f.nom}. Retournez à l\'accueil pour voir le décor et écouter sa musique.')));
                                   },
                                   icon: Icon(Fetes.apercu.value == f ? Icons.stop_circle_rounded : Icons.visibility_rounded),
                                   label: Text(Fetes.apercu.value == f ? 'Arrêter l\'aperçu' : 'Aperçu'),
@@ -111,11 +116,22 @@ class EcranFetes extends StatelessWidget {
       );
 
   String _quand(Fete f, DateTime d) {
+    if (f == Fete.anniversaire && progres.naissance == null) return 'Choisissez le jour et le mois : ils restent dans cet appareil.';
     final j = f.prochaine(d);
     final (a, b) = f.periode(j.year);
     return a == b ? 'Le ${jourEcrit(j)}' : 'Du ${a.day == 1 ? '1er' : a.day}${a.month == b.month ? '' : ' ${_mois[a.month - 1]}'} au ${jourEcrit(b)}';
   }
 }
+
+/// Les boutons de la carte de fête sur l'accueil : son spectacle, sa carte à ouvrir, ou les objectifs de la saison.
+List<Widget> actionsFete(BuildContext context, Progres progres, Fete f) => f == Fete.noel
+    ? actionsNoel(context, progres)
+    : [
+        if (progres.carteFeteAOuvrir(f))
+          GrosBouton(key: const Key('accueil-carte-fete'), texte: f == Fete.anniversaire ? 'Mes cadeaux !' : 'Ouvre ta carte !', sousTexte: 'Un cadeau de Riko', icone: Icons.card_giftcard_rounded, couleur: f.couleur, hauteur: 80, onTap: () => EcranTheme.ouvrir(context, progres, f))
+        else
+          GrosBouton(key: const Key('accueil-ouverture'), texte: f == Fete.anniversaire ? 'Revoir ma fête' : 'Revoir l\'ouverture', icone: Icons.play_circle_fill_rounded, couleur: f.couleur, hauteur: 62, onTap: () => EcranTheme.ouvrir(context, progres, f)),
+      ];
 
 /// Les boutons de la carte de Noël sur l'accueil : le spectacle, et la carte le jour J.
 List<Widget> actionsNoel(BuildContext context, Progres progres) => [

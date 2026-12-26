@@ -8,7 +8,7 @@ import 'package:flutter/services.dart';
 import '../app/theme.dart';
 import 'progres.dart';
 
-/// « La cantine FoodEatUp » : 1 500 recettes à cuisiner avec un adulte, plus de 300 aliments présentés par leur végéfruité, et les menus.
+/// « La cantine FoodEatUp » : près de 1 500 recettes à cuisiner avec un adulte, plus de 300 aliments présentés par leur végéfruité, et les menus.
 /// Fabriqué par `tool/cantine/` ; valeurs des aliments : table Ciqual 2025 de l'ANSES.
 enum Repas {
   petitDej('petit-dej', 'Petit déjeuner', 'Petits déjeuners', Icons.wb_twilight_rounded, Color(0xFFD98200)),

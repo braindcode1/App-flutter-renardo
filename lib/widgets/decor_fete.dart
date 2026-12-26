@@ -105,10 +105,49 @@ class ChutePainter extends CustomPainter {
   static const _douces = [Color(0xFFFFB3C7), Color(0xFFFFE08A), Color(0xFFA9DDF5), Color(0xFFBFE8A8), Color(0xFFD9C2F2)];
   static const _automne = [Color(0xFFE8731A), Color(0xFFD9A441), Color(0xFFC0392B), Color(0xFFB4510B)];
 
+  /// Des fusées qui montent puis s'ouvrent, chacune à son rythme, jamais deux fois au même endroit.
+  void _feux(Canvas canvas, Size s, double t) {
+    for (var i = 0; i < 6; i++) {
+      final tours = 13 + i * 2, v = t * tours + i / 6, u = v - v.floor(), r = Random(i * 97 + v.floor() % tours);
+      final x = s.width * (.1 + r.nextDouble() * .8), y = s.height * (.08 + r.nextDouble() * .42), c = _vives[r.nextInt(5)], grand = 46 + r.nextDouble() * 46;
+      if (u < .22) {
+        final m = Curves.easeOut.transform(u / .22), haut = s.height + (y - s.height) * m;
+        canvas.drawLine(Offset(x, haut), Offset(x, haut + 26 * (1 - m) + 6), Paint()..color = c.withValues(alpha: .8)..strokeWidth = 3..strokeCap = StrokeCap.round);
+        continue;
+      }
+      final e = (u - .22) / .78, d = Curves.easeOutCubic.transform(e), chute = 26 * e * e, p = Paint()..strokeCap = StrokeCap.round;
+      for (var k = 0; k < 28; k++) {
+        final dehors = k.isEven, a = k * pi / 14, loin = grand * d * (dehors ? 1 : .6), v = Offset(cos(a), sin(a)), o = Offset(x, y + chute) + v * loin;
+        p
+          ..color = (dehors ? c : Color.lerp(c, const Color(0xFFFFD76A), .7)!).withValues(alpha: (1 - e) * .95)
+          ..strokeWidth = 3.4 * (1 - e * .5);
+        canvas.drawLine(o - v * (13 * (1 - e)), o, p);
+      }
+    }
+  }
+
+  static const _petales = [Color(0xFFFFB9CE), Color(0xFFFFD6E2), Color(0xFFFF9DBB)];
+
+  void _papillon(Canvas canvas, double l, double bat, Color c) {
+    final aile = Path()
+      ..moveTo(0, 0)
+      ..cubicTo(l * .4, -l * 1.4, l * 1.6, -l * 1.1, l * 1.1, -l * .1)
+      ..cubicTo(l * 1.3, l * .8, l * .4, l * .9, 0, l * .2);
+    for (final cote in const [1.0, -1.0]) {
+      canvas
+        ..save()
+        ..scale(cote * (.35 + .65 * bat.abs()), 1)
+        ..drawPath(aile, Paint()..color = c)
+        ..restore();
+    }
+    canvas.drawLine(Offset(0, -l * .5), Offset(0, l * .6), Paint()..color = const Color(0xFF5A3A22)..strokeWidth = l * .22..strokeCap = StrokeCap.round);
+  }
+
   @override
   void paint(Canvas canvas, Size s) {
+    if (fete.chute == Chute.feux) return _feux(canvas, s, temps.value);
     // chaque objet fait un nombre entier de tours en une minute : la boucle ne se voit pas
-    final t = temps.value, r = Random(3), monte = fete.chute == Chute.ballons || fete.chute == Chute.coeurs, n = fete.chute == Chute.neige ? 54 : 16;
+    final t = temps.value, r = Random(3), monte = fete.chute == Chute.ballons || fete.chute == Chute.coeurs || fete.chute == Chute.bulles, n = fete.chute == Chute.neige ? 54 : 16;
     for (var i = 0; i < n; i++) {
       final tours = 2 + r.nextInt(3), l = fete.chute == Chute.neige ? 2.0 + r.nextDouble() * 3.4 : 13.0 + r.nextDouble() * 12, x0 = r.nextDouble() * s.width, u = (r.nextDouble() + t * tours) % 1.0;
       final y = (monte ? 1 - u : u) * (s.height + 120) - 60, a = sin(t * 2 * pi * (tours + 3) + i), x = x0 + a * 16, p = Paint();
@@ -148,6 +187,21 @@ class ChutePainter extends CustomPainter {
             ..cubicTo(-l * 1.5, -l * .25, -l * .65, -l * 1.15, 0, -l * .4)
             ..cubicTo(l * .65, -l * 1.15, l * 1.5, -l * .25, 0, l * .75);
           canvas.drawPath(c, p..color = Color.lerp(fete.couleur, Colors.white, .35 + (i % 3) * .15)!);
+        case Chute.petales:
+          if (i % 5 == 0) {
+            _papillon(canvas, l * .8, sin(t * 2 * pi * 120 + i), _vives[(i ~/ 5) % 5].withValues(alpha: .9));
+          } else {
+            canvas
+              ..rotate(t * 2 * pi * tours)
+              ..drawOval(Rect.fromCenter(center: Offset.zero, width: l * .85, height: l * 1.35), p..color = _petales[i % 3]);
+          }
+        case Chute.bulles:
+          canvas
+            ..drawCircle(Offset.zero, l * .8, p..color = const Color(0x55A9DDF5))
+            ..drawCircle(Offset.zero, l * .8, Paint()..color = const Color(0xCC5DB6D9)..style = PaintingStyle.stroke..strokeWidth = 1.6)
+            ..drawCircle(Offset(-l * .28, -l * .28), l * .17, Paint()..color = Colors.white);
+        case Chute.feux:
+          break; // dessinés plus haut
       }
       canvas.restore();
     }
@@ -163,7 +217,7 @@ class GuirlandePainter extends CustomPainter {
   final Fete fete;
   @override
   void paint(Canvas canvas, Size s) {
-    final couleurs = switch (fete) { Fete.noel => const [Color(0xFFC81E2B), Colors.white], Fete.paques => ChutePainter._douces, Fete.rentree => ChutePainter._automne, Fete.annee => ChutePainter._vives, _ => [fete.couleur, Color.lerp(fete.couleur, Colors.white, .55)!, Colors.white] };
+    final couleurs = switch (fete) { Fete.noel => const [Color(0xFFC81E2B), Colors.white], Fete.paques => ChutePainter._douces, Fete.rentree => ChutePainter._automne, Fete.annee || Fete.anniversaire || Fete.nouvelAn => ChutePainter._vives, _ => [fete.couleur, Color.lerp(fete.couleur, Colors.white, .55)!, Colors.white] };
     final n = max(8, (s.width / 34).round()), l = s.width / n;
     double y(double x) => 3 + 12 * sin((x / s.width * 3 % 1) * pi);
     final fil = Path()..moveTo(0, y(0));

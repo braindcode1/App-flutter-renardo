@@ -116,7 +116,7 @@ List<double> _lineaire(Color c) => [for (final v in [c.r, c.g, c.b]) v <= .04045
 /// Le fichier 3D de [e] ([octets] : assets/3d/eleves/`id`.bin), dans la [tenue] choisie : `debut`, puis le pull, puis commun.bin, puis
 /// `fin`. Les cheveux et les poignets prennent leur couleur ; [accessoires] (accessoires.bin) donne ce qui est porté. Avec [tout], rien
 /// n'est retiré : la scène montre et cache elle-même, sans recharger l'élève.
-({Uint8List debut, Uint8List fin}) habiller(Uint8List octets, Eleve e, Tenue tenue, {Uint8List? accessoires, Uint8List? accessoiresPlus, Uint8List? regards, bool tout = false, int croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
+({Uint8List debut, Uint8List fin}) habiller(Uint8List octets, Eleve e, Tenue tenue, {Uint8List? accessoires, Uint8List? accessoiresPlus, Uint8List? regards, bool tout = false, num croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
   final b = ByteData.sublistView(octets), n = b.getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(octets, 20, 20 + n))) as Map<String, dynamic>;
   final suite = Uint8List.fromList(Uint8List.sublistView(octets, 20 + n));

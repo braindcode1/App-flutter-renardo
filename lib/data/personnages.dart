@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
+import 'anniversaire.dart';
 import 'eleves.dart';
+import 'fetes.dart';
 import 'progres.dart';
 import 'profils.dart';
 
@@ -57,10 +59,11 @@ abstract final class Equipe {
   /// En classe, chaque matière est présentée par son prof ; sinon, c'est toujours le guide.
   static bool profs = true;
 
+  static bool estEleve(String id) => eleves.any((e) => e.id == id);
   static Personnage de(String id) => personnages.followedBy(eleves).firstWhere((p) => p.id == id, orElse: () => personnages.first);
 
   /// Ce que portent les élèves que l'enfant a habillés ; les autres ont leur tenue de départ.
-  static final classeAvatar = ValueNotifier<int>(0);
+  static final classeAvatar = ValueNotifier<num>(0);
   static final tenues = ValueNotifier<Map<String, Tenue>>(const {});
   static Tenue tenue(Eleve e) => tenues.value[e.id] ?? e.tenue;
   static String _cleTenue(String id) => 'tenue_${id}_v1';
@@ -82,10 +85,13 @@ abstract final class Equipe {
 
   /// À l'ouverture et quand on change d'enfant : chacun garde son guide.
   static void lire(Progres p) {
-    classeAvatar.value = p.niveauScolaire?.index ?? 0;
+    final classe = p.niveauScolaire?.index ?? 0, bonus = p.bonusCroissance;
+    classeAvatar.value = bonus == 0 ? classe : classe + bonus;
     final portees = {for (final e in eleves) if (p.prefs.getString(p.cle(_cleTenue(e.id))) case final code?) e.id: Tenue.lire(code, e)};
     if (portees.length != tenues.value.length || portees.entries.any((t) => tenues.value[t.key]?.code != t.value.code)) tenues.value = portees;
-    guide.value = de(p.prefs.getString(p.cle(_cle)) ?? 'riko').id;
+    final choisi = de(p.prefs.getString(p.cle(_cle)) ?? 'riko').id;
+    // le jour de son anniversaire, et jusqu'au thème suivant, son personnage est partout à la place de Riko
+    guide.value = p.feteDuJour == Fete.anniversaire ? p.personnageDe(choisi, tenues.value.keys) ?? eleves.first.id : choisi;
     profs = p.prefs.getBool(p.cle(_cleProfs)) ?? true;
   }
 

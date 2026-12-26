@@ -1,120 +1,90 @@
-# Prompt Muse — première publication de Renardeau sur Google Play
+# Prompt Muse : publier « L'école de Riko » (version payante) sur Google Play
 
-À coller dans Muse (agent qui pilote le navigateur). Muse fait les clics ; **l'humain reste devant l'écran** et
-tape lui-même tout ce qui est secret (mots de passe, codes 2FA, clé JSON). Aucun secret n'est écrit dans ce prompt.
+Muse pilote le navigateur, tu restes devant l'écran. Muse ne tape jamais un mot de passe, un code, un e-mail ou un moyen de paiement.
+Ouvre d'abord tes sessions Google (Play Console) et GitHub, puis colle le texte ci-dessous.
 
-Avant de lancer Muse :
-1. Publie le site Lovable « Ateliers de Renardeau » (bouton Publier de l'éditeur) pour que la page
-   https://renardeau-atelier-reservations.lovable.app/confidentialite-application soit en ligne.
-2. Sur ton ordinateur : `./tool/creer-cle.sh` (crée la clé d'envoi et pose les 4 secrets GitHub avec `gh`, sans
-   rien afficher). Sans `gh`, Muse t'ouvrira la page des secrets à l'étape 1 et tu colleras les valeurs toi-même.
-3. Fusionne la PR sur `main` : la CI publie `renardeau.aab` dans la pré-version `app-latest`.
-4. Donne à Muse le fichier `kit-muse-renardeau.zip` (textes, icône, image de présentation, 8 captures,
-   `FICHE-A-REMPLIR.md`). Il ne contient aucun secret.
-
-Compte de test : il n'y en a pas, et il n'en faut pas. L'application n'a ni connexion ni compte ; la réponse
-à donner à Google est « Toutes les fonctionnalités sont disponibles sans accès spécial ». N'écris jamais
-d'e-mail ni de mot de passe dans un prompt : les adresses des testeurs, tu les tapes toi-même.
+À régler avant : les 7 amis IA rappellent des marques connues. Ils sont présentés comme « Personnages inventés, non officiels », sans logo,
+mais Google ou une marque peut demander leur retrait. Le mieux est d'avoir un avis avant l'envoi.
 
 ---
 
 ```text
-Tu pilotes mon navigateur pour créer la fiche Google Play de l'application « Renardeau » et préparer sa
-première version en TEST INTERNE. Je suis devant l'écran.
+Tu pilotes mon navigateur pour préparer la publication de l'application Android « L'école de Riko » sur Google Play.
+Je suis devant l'écran. Package : com.braindcode.renardeau.payant (c'est la version payante, à ne pas confondre avec
+com.braindcode.renardeau, une autre application : n'y touche pas).
 
 RÈGLES
-- Ne saisis jamais un mot de passe, un code de validation, une clé ou un moyen de paiement : arrête-toi et
-  demande-moi de le taper moi-même.
-- Ne clique sur aucun bouton qui publie, envoie en examen, déploie, paie ou supprime sans me montrer d'abord
-  ce qui va partir et attendre mon « oui » écrit. Boutons concernés : « Envoyer pour examen », « Publier »,
-  « Lancer le déploiement », « Enregistrer et publier », « Supprimer », tout paiement.
-- N'invente aucune information (adresse, numéro, site, âge) : si un champ n'est pas couvert ci-dessous,
-  demande-moi.
-- Si une page ne ressemble pas à ce qui est décrit (Google change souvent la console), décris ce que tu vois
-  et demande-moi quoi faire, sans improviser.
+- Ne tape jamais un mot de passe, un code, un e-mail, un prix ou un moyen de paiement : arrête-toi, je le fais.
+- Ne clique sur aucun bouton qui publie, envoie en examen, déploie, paie ou supprime sans me montrer d'abord ce qui
+  va partir et attendre mon « oui » écrit.
+- N'invente rien. Si une question n'est pas prévue ici, ou si la page ne ressemble pas à la description, dis-moi ce
+  que tu vois et demande-moi.
+- Ne touche ni aux autres applications, ni aux utilisateurs et autorisations, ni aux paiements du compte.
 - À la fin de chaque étape, dis en une ligne ce qui est fait et ce qui reste.
 
-ÉTAPE 1 — Vérifier les secrets GitHub (lecture seule)
-Ouvre https://github.com/braindcode1/App-flutter-renardo/settings/secrets/actions et vérifie que ces quatre
-noms existent : ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_PASSWORD, ANDROID_KEY_ALIAS.
-S'il en manque un, arrête-toi et dis-moi de lancer ./tool/creer-cle.sh. Si je te réponds que je préfère les
-coller à la main, clique sur « New repository secret », écris seulement le NOM du secret, puis laisse-moi
-coller la valeur et cliquer sur « Add secret » : tu ne lis, ne saisis et ne copies jamais une valeur.
-Ouvre ensuite https://github.com/braindcode1/App-flutter-renardo/releases/tag/app-latest et vérifie que le
-fichier renardeau.aab est présent. Télécharge renardeau.aab dans le dossier Téléchargements. Les textes et les
-images sont dans le dossier kit-muse-renardeau que je t'ai fourni (dézippé) : suis FICHE-A-REMPLIR.md.
+ÉTAPE 1 : récupérer les fichiers
+Ouvre https://github.com/braindcode1/App-flutter-renardo/releases/tag/payant-latest et télécharge :
+- renardeau-payant.aab (l'application, environ 500 Mo : attends la fin du téléchargement) ;
+- play-icon.png, play-feature-graphic.png, play-phone-01 à 08.png, play-tablette-01 et suivants.
+Les textes sont ici (bouton « Raw » pour les copier), sur la branche claude/renardeau-payant :
+https://github.com/braindcode1/App-flutter-renardo/tree/claude/renardeau-payant/play
+(fr-FR/title.txt, fr-FR/short-description.txt, fr-FR/full-description.txt et NOTES-DE-VERSION.txt).
 
-ÉTAPE 2 — Créer l'application
-Ouvre https://play.google.com/console et choisis le compte développeur BraindCode. « Créer une application » :
-- Nom : Renardeau : l'IA des enfants
-- Langue par défaut : Français (France) – fr-FR
-- Application (pas jeu) — Gratuite
-- Coche les deux déclarations (règles du programme pour les développeurs, lois sur l'exportation) après me
-  les avoir montrées.
-Montre-moi le récapitulatif avant de cliquer sur « Créer l'application ».
+ÉTAPE 2 : l'application dans la console
+Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant.
+- Si elle existe : ouvre-la, et dis-moi quelle version est en ligne ou en brouillon. Ne remplace rien sans mon accord.
+- Si elle n'existe pas : « Créer une application ». Nom : L'école de Riko. Langue : français (France). Application (pas
+  un jeu). Payante. Montre-moi les déclarations avant de les cocher, puis attends mon « oui » avant « Créer ».
+  Attention : une application publiée gratuitement ne peut plus devenir payante. Vérifie bien « Payante ».
+- Prix : demande-moi le prix, je le tape. Si la console réclame un profil de paiement, arrête-toi : c'est à moi.
 
-ÉTAPE 3 — Contenu de l'application (menu « Règles > Contenu de l'application »)
-- Politique de confidentialité : https://renardeau-atelier-reservations.lovable.app/confidentialite-application
-  (ouvre d'abord cette adresse dans un onglet : si la page ne s'affiche pas, arrête-toi et dis-moi de
-  publier le site).
-- Accès aux applications : « Toutes les fonctionnalités sont disponibles sans accès spécial ».
-- Annonces : « Non, mon application ne contient pas d'annonces ».
-- Classification du contenu : catégorie « Éducation / Référence » ; réponds « Non » à toutes les questions
-  (violence, sexualité, langage, substances, jeux d'argent, partage de position, achats, échanges entre
-  utilisateurs). Montre-moi le résultat avant d'envoyer.
-- Public cible : 6-8 ans et 9-12 ans. L'application s'adresse aux enfants : accepte le programme
-  « Conçu pour les familles » s'il est proposé, et montre-moi chaque engagement avant de cocher.
-- Sécurité des données : « L'application ne collecte ni ne partage aucune donnée utilisateur ».
-  (Vrai : pas de compte, pas de traceur ; les étoiles et le surnom restent sur l'appareil.)
-- Application d'actualités : Non. Santé : aucune fonctionnalité. Finance : aucune. Administration : Non.
-- Identifiant publicitaire : l'application n'utilise pas d'identifiant publicitaire.
+ÉTAPE 3 : contenu de l'application (Règles > Contenu de l'application)
+- Règles de confidentialité : https://renardeau-aventure-apprend.lovable.app/confidentialite (ouvre-la d'abord : elle
+  doit s'afficher et parler de « L'école de Riko »).
+- Accès à l'application : tout est disponible sans identifiant. Un code parental peut être créé par l'adulte dans
+  l'application ; il n'y en a pas au départ.
+- Annonces : non. Identifiant publicitaire : non.
+- Public cible : 6-8 ans et 9-12 ans. Programme Familles : montre-moi chaque engagement avant de cocher.
+- Classification du contenu : catégorie Éducation / Référence. Violence, peur, sexualité, langage grossier, drogue,
+  jeux d'argent, position, achats dans l'application : non.
+  Précisions, si la question est posée :
+  · des leçons « Mon corps et les autres » apprennent à dire oui ou non, à se respecter et à parler à un adulte de
+    confiance, sans aucune image ni contenu sexuel ;
+  · on peut jouer à plusieurs, seulement sur le même Wi-Fi, avec un code et l'accord d'un parent. On n'échange que des
+    phrases toutes faites : ni texte libre, ni voix, ni image, ni inconnu. Lis-moi la question avant de répondre.
+- Sécurité des données : aucune donnée collectée, aucune donnée partagée. Pas de compte, pas de traceur. Le surnom,
+  le jour d'anniversaire (facultatif, sans l'année) et les progrès restent dans le téléphone. Internet sert à
+  télécharger les vidéos.
+- Contenu créé par une IA dans l'application : non. L'application explique ce qu'est une IA, elle n'en contient pas.
+- Actualités, santé, finance, administration : non.
 
-ÉTAPE 4 — Fiche Play Store (menu « Développer > Fiche Play Store principale »)
-- Nom, description courte et description complète : copie-les depuis les fichiers du kit
-  textes/titre.txt, textes/description-courte.txt, textes/description-complete.txt, sans rien changer.
-- Icône : images/icone-512.png. Image de présentation : images/image-de-presentation-1024x500.png.
-  Captures téléphone : les 8 fichiers de images/captures-telephone/, dans l'ordre des numéros.
-- Catégorie : Éducation. Coordonnées : demande-moi l'e-mail de contact à afficher et le site
-  (https://renardeau-atelier-reservations.lovable.app).
-Enregistre comme brouillon. Ne l'envoie pas en examen.
+ÉTAPE 4 : fiche Play Store principale
+- Nom, description courte, description complète : copie les fichiers de l'étape 1 sans rien changer.
+- Icône : play-icon.png. Image de présentation : play-feature-graphic.png. Téléphone : play-phone-01 à 08 dans l'ordre.
+  Tablettes 7 et 10 pouces : les play-tablette.
+- Catégorie : Éducation. Site : https://renardeau-aventure-apprend.lovable.app. E-mail de contact : je le tape.
+Enregistre en brouillon.
 
-ÉTAPE 5 — Test interne
-Menu « Tester > Tests internes » > « Créer une release ».
-- Signature d'application Play : accepte la clé gérée par Google (choix par défaut).
-- Importe renardeau.aab.
-- Nom de la release : laisse le numéro proposé. Notes de version (fr-FR) :
-  « Première version : 41 activités, 22 jeux 3D avec Renardeau, voix et musique, espace parents. »
-- Testeurs : demande-moi la liste d'e-mails (ou le groupe Google) à ajouter.
-Montre-moi les avertissements de la console. Arrête-toi avant « Lancer le déploiement en test interne » et
-attends mon « oui ».
+ÉTAPE 5 : la version
+Tests > Tests internes > Créer une version.
+- Signature Play : garde la clé gérée par Google. Importe renardeau-payant.aab.
+- Si la console refuse le fichier (code de version déjà utilisé, taille, signature), copie-moi le message exact.
+- Notes de version (fr-FR) : le contenu de NOTES-DE-VERSION.txt.
+- Testeurs : je tape les adresses. Montre-moi les avertissements, puis attends mon « oui » avant de lancer le test interne.
+J'installe alors l'application sur mon téléphone et je l'essaie avec le son.
 
-ÉTAPE 6 — Donner accès au compte de service (pour les mises à jour par le MCP ReleaseSync)
-Menu « Utilisateurs et autorisations » > « Inviter de nouveaux utilisateurs ».
-- Adresse e-mail : demande-moi l'adresse du compte de service ReleaseSync (elle finit par
-  .iam.gserviceaccount.com, je la copie depuis mon coffre) ; ne la devine pas.
-- Autorisations pour l'application Renardeau uniquement : « Gérer les releases de test », « Publier en
-  production, exclure des appareils et utiliser la signature d'application Play », « Gérer la présence sur
-  le Play Store ». Aucune autorisation financière, aucune autorisation sur les autres applications.
-Montre-moi le récapitulatif avant « Inviter l'utilisateur ».
+ÉTAPE 6 : la production, seulement quand je dis « l'essai est bon »
+- Si la console demande un test fermé avant la production (12 testeurs pendant 14 jours pour certains comptes
+  personnels), dis-le-moi et aide-moi à le préparer.
+- Sinon : Production > Créer une version > reprendre la version testée. Pays : demande-moi.
+- « Vérifier la version » : note toutes les erreurs et tous les avertissements.
+- Arrête-toi avant « Envoyer pour examen », montre-moi le récapitulatif et attends mon « oui ».
 
-FIN
-Ne publie rien en production. Donne-moi : l'identifiant du package (attendu : com.braindcode.renardeau), l'état de la release interne,
-la liste des sections de « Contenu de l'application » encore incomplètes, et tout avertissement affiché.
+À LA FIN, donne-moi : le numéro de version envoyé, l'état (test interne, examen, production), les rubriques encore
+incomplètes, et tous les avertissements affichés.
 ```
 
 ---
 
-## Après Muse : les mises à jour par le MCP (ReleaseSync)
-
-Une fois l'application créée et le compte de service invité, Claude peut faire le reste, toujours en deux temps
-(aperçu, accord, puis envoi) :
-
-1. `register_app` : `packageName: com.braindcode.renardeau`, `name: Renardeau`, `githubRepo:
-   braindcode1/app-flutter-renardo`, `githubTag: app-latest`, `githubAsset: renardeau.aab`.
-2. `google_play_publish_release` avec `dryRun: true` (piste `internal`) → montrer le résultat → accord →
-   `dryRun: false`.
-3. `google_play_update_listing` et `google_play_upload_images` pour la fiche, mêmes règles.
-4. `google_play_promote_release` (interne → fermé → production) quand les tests sont bons.
-
-À savoir : Google impose aux **nouveaux comptes développeur personnels** un test fermé avec au moins 12 testeurs
-pendant 14 jours avant la production. Le nom de package `com.braindcode.renardeau` est définitif une fois publié.
+L'examen de Google peut prendre plusieurs jours, davantage pour une application destinée aux enfants. Les vidéos, les épisodes et les clips
+s'ajoutent ensuite par le site, sans nouvelle version.
