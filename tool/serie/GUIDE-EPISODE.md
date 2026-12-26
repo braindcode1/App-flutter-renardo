@@ -66,3 +66,21 @@ Dans les missions du jeu, l'application ne montre que l'histoire : elle passe le
 ### Marcher plié en avant
 
 `eleve('lina', place, { courbe: .5 })` : le personnage se penche quand il marche (sous une fumée, sous une branche) et se redresse à l'arrêt. Voir s03e21, scène 3.
+
+## Des mouvements sans à-coups
+
+Les vidéos neuves sont à 30 images par seconde (`IPS=24` pour l'ancienne cadence ; avec `REPRISE`, 24 par défaut comme le début déjà filmé). Les gestes sont calculés 60 fois par seconde puis arrondis, et un geste glisse vers le suivant en 0,42 s.
+
+- Laisser au moins 0,5 s entre deux gestes de la même personne.
+- Un geste qui tourne en boucle doit porter `boucle: true`, sinon le corps repasse par la pose neutre à chaque tour.
+- Les poings et le doigt pointé se montrent de côté (`n` vers l'intérieur) : de face, la main paraît ouverte.
+- `node tool/serie/gestes-film.test.mjs` après chaque nouveau geste.
+
+Gestes de cinéma (`gestes-film.js`), pour les 28 élèves :
+
+- dire sans parler : `F_HausserEpaules`, `F_NonDoigt`, `F_NonTete`, `F_OuiTete`, `F_Attends`, `F_Viens`, `F_RegardeLa`, `F_CestMoi`, `F_CestToi`, `F_Compter`, `F_SecretOreille`, `F_TopeLa`, `F_PoingContrePoing`, `F_SerrerMain`, `F_CoeurMains`, `F_CoeurPoitrine`, `F_Prier`, `F_CachettesYeux`, `F_ChercherLoin`
+- ressentir : `F_Colere`, `F_Bouder`, `F_BrasCroises`, `F_Soupir`, `F_OufSoulage`, `F_Sursaut`, `F_TremblerFroid`, `F_AvoirChaud`, `F_Fatigue`, `F_Fier`, `F_Impatient`, `F_Curieux`, `F_Eureka`, `F_Amoureux`
+- bouger : `F_Sauter`, `F_SauterJoie`, `F_Etoile`, `F_Esquiver`, `F_SAccroupir`, `F_ShootBallon`, `F_LancerBalle`, `F_RattraperBalle`, `F_CourirSurPlace`, `F_PousserFort`, `F_TirerCorde`, `F_Grimper`, `F_Nager`, `F_Voler`, `F_Equilibre`, `F_TourDansant`
+- danser : `F_DanseVague`, `F_DanseHanches`, `F_DanseDisco`, `F_DansePasCote`, `F_DanseRobotDoux`, `F_DanseCoude`
+- à l'école, à la maison : `F_LeverMainMoi`, `F_LireDebout`, `F_EcrireCarnet`, `F_Balayer`, `F_PorterLourd`, `F_ToquerPorte`, `F_ManetteJeu`
+- de l'aventure : `F_PoseHeros`, `F_LancerSort`, `F_Bouclier`, `F_MarcheDiscrete`, `F_Magicien`, `F_RegarderCarte`, `F_CelebrerVictoire`
