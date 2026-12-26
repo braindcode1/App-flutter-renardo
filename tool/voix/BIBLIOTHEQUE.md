@@ -2,14 +2,14 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4888 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+4911 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
 - `ar-…` : 37 mots étrangers
 - `cours-…` : 750 leçons
 - `de-…` : 44 mots étrangers
-- `dit-…` : 354 phrases des jeux
+- `dit-…` : 377 phrases des jeux
 - `en-…` : 166 mots étrangers
 - `es-…` : 1 mots étrangers
 - `hi-…` : 41 mots étrangers
