@@ -9,6 +9,10 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
+import 'package:crypto/crypto.dart';
+import 'package:renardeau/data/eleves.dart';
+import 'package:renardeau/data/videos_site.dart';
+import 'package:renardeau/data/paquets.dart';
 import 'package:renardeau/data/cahiers.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
@@ -340,16 +344,59 @@ void main() {
       }
     }
     expect([for (final n in NiveauScolaire.values) CahierVacances(n).passage], ['du CP au CE1', 'du CE1 au CE2', 'du CE2 au CM1', 'du CM1 au CM2', 'du CM2 à la 6e', 'de la 6e à la 5e']);
+    // Sans connexion : on le dit, et on peut réessayer.
+    final dossier = Directory.systemTemp.createTempSync('cahiers');
+    addTearDown(() {
+      dossier.deleteSync(recursive: true);
+      VideothequeSite.instance = VideothequeSite();
+      Paquets.oublier();
+    });
+    VideothequeSite.instance = VideothequeSite(dossier: () => Future.error(const SocketException('hors ligne')));
+    await t.pumpWidget(page(EcranCahier(progres: p, niveau: NiveauScolaire.ce2, contenu: contenu)));
+    for (var i = 0; i < 4; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 120)));
+      await t.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.byKey(const Key('cahier-reessayer')), findsOneWidget);
+    await photo(t, 'cahier-attente');
+    // Les paquets du dépôt sont ceux du catalogue ; rangés dans le téléphone, ils s'ouvrent sans connexion.
+    final catalogue = jsonDecode(File('assets/data/paquets.json').readAsStringSync()) as Map<String, dynamic>;
+    expect(catalogue['site'], matches(RegExp(r'^https://raw\.githubusercontent\.com/braindcode1/App-flutter-renardo/[0-9a-f]{40}/en-ligne/$')));
+    Directory('${dossier.path}/videos-cours').createSync();
+    for (final MapEntry(:key, :value) in (catalogue['paquets'] as Map<String, dynamic>).entries) {
+      final f = File('en-ligne/$key.livre'), images = (value['images'] as List).cast<int>();
+      expect(f.lengthSync(), value['taille'], reason: key);
+      expect('${sha256.convert(f.readAsBytesSync())}', value['sha256'], reason: key);
+      expect(images.fold(0, (a, b) => a + b), value['taille'], reason: key);
+      expect(images.length, key.startsWith('perfect-') ? 6 : (key.startsWith('cahier-parents-') ? greaterThan(9) : greaterThan(54)), reason: key);
+      f.copySync('${dossier.path}/videos-cours/$key-${(value['sha256'] as String).substring(0, 12)}.mp4');
+    }
     for (final n in NiveauScolaire.values) {
       for (final parents in const [false, true]) {
-        final pages = await t.runAsync(CahierVacances(n, parents: parents).pages);
-        expect(pages!.length, parents ? greaterThan(9) : greaterThan(54), reason: '${n.name} parents: $parents');
-        expect(pages.first, CahierVacances(n, parents: parents).couverture);
+        final c = CahierVacances(n, parents: parents);
+        expect(catalogue['paquets'], contains(c.paquet));
+        expect(File(c.couverture).existsSync(), isTrue);
       }
     }
-    await t.pumpWidget(page(EcranCahier(progres: p, niveau: NiveauScolaire.ce2, contenu: contenu, parents: true)));
-    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
-    await t.pump(const Duration(milliseconds: 300));
+    for (final e in eleves) {
+      expect(catalogue['paquets'], contains(FlammePerfect.paquet(e.id)));
+    }
+    // Lu pour de vrai, empreinte comprise, hors de l'horloge des essais.
+    final lues = await t.runAsync(() {
+      VideothequeSite.instance = VideothequeSite(dossier: () async => dossier);
+      return Paquets.ouvrir(const CahierVacances(NiveauScolaire.ce2).paquet);
+    });
+    expect(lues, hasLength(56));
+    await t.runAsync(() => Paquets.ouvrir(FlammePerfect.paquet(Perfection.eleveChoisi.id)));
+    await t.tap(find.byKey(const Key('cahier-reessayer')));
+    for (var i = 0; i < 12 && find.byKey(const Key('cahier-pages')).evaluate().isEmpty; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 250)));
+      await t.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.byKey(const Key('cahier-pages')), findsOneWidget);
+    expect(find.text('Page 1 sur 58'), findsOneWidget);
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+    await t.pump(const Duration(milliseconds: 100));
     expect(t.takeException(), isNull);
     await photo(t, 'cahier-parents');
     await t.pumpWidget(const SizedBox());

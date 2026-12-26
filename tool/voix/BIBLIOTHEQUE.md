@@ -2,7 +2,7 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4964 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+4965 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
@@ -1564,11 +1564,12 @@
 - `page-21` : À chaque leçon réussie, tu gagnes une carte pour ta collection.
 - `page-22` : Et pour vous, les parents : pas de publicité, pas d'abonnement, pas de compte. Et c'est vous qui choisissez le temps d'écran.
 
-## perfect (3)
+## perfect (4)
 
 - `perfect-attends` : Attends… Tu as de l'or partout ! Je sens une énergie incroyable…
 - `perfect-cri` : Perfect ! Tu as réveillé la flamme cachée !
 - `perfect-carte` : Voici ta carte secrète. Il n'y en a que six dans toute l'école !
+- `perfect-princesse` : Perfect ! Ton château sort de terre, princesse !
 
 ## presente (27)
 

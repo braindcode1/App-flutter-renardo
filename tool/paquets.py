@@ -6,6 +6,7 @@ public à la première ouverture, puis les garde.
   python3 tool/paquets.py adresse <commit>          → assets/data/paquets.json, qui pointe sur ce commit : ne jamais le retirer
 
 <pages> : les pages de tool/vacances/decouper.py ; <cartes> : les 168 cartes « Perfect » (`classe`-`élève`.webp).
+Les châteaux des princesses (chateau-`classe`.webp) sont, eux, en entier dans assets/cartes/perfect.
 Un .livre, ce sont les images l'une après l'autre ; leurs longueurs et l'empreinte sont dans paquets.json."""
 import hashlib
 import json

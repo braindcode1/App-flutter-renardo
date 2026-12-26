@@ -304,6 +304,8 @@ class PageCartes extends StatelessWidget {
   static CarteSecrete? _gagnee(AnneeFinie a, FlammePerfect f) => a.progres.cartesCachees.where((c) => c.flamme == f).firstOrNull ?? (f.niveau == a.niveau && a.parfaite ? (flamme: f, eleve: Perfection.eleveChoisi) : null);
   static List<String> assets(AnneeFinie a) => [for (final f in {FlammePerfect.de(a.niveau), ...FlammePerfect.values.take(a.niveau.index), FlammePerfect.sixieme}) f.image(_carte(a, f).eleve.id)];
 
+  static String _derniere(AnneeFinie a) => FlammePerfect.sixieme.titre(_carte(a, FlammePerfect.sixieme).eleve);
+
   /// Une carte pas encore gagnée : la même, en gris, avec un cadenas.
   Widget _vue(FlammePerfect f, double l) {
     final gagnee = _gagnee(annee, f) != null, carte = SizedBox(width: l, height: l / tailleCarte.aspectRatio, child: CartePerfect(_carte(annee, f)));
@@ -334,7 +336,7 @@ class PageCartes extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(gagnee ? 'Gagnée cette année !' : 'La carte de cette année', style: titreCarte.copyWith(fontSize: 23)),
                 const SizedBox(height: 6),
-                Text(gagnee ? 'De l\'or à toutes tes leçons : la ${f.nom} est à toi. Quelle énergie !' : 'Elle attend de l\'or à toutes les leçons de ${annee.niveau.nom}. Il te manque $manque étoile${manque > 1 ? 's' : ''} : tu peux encore les gagner dans l\'application.', style: texteCarte.copyWith(fontSize: 17)),
+                Text(gagnee ? 'De l\'or à toutes tes leçons : la ${f.titre(_carte(annee, f).eleve)} est à toi. Quelle énergie !' : 'Elle attend de l\'or à toutes les leçons de ${annee.niveau.nom}. Il te manque $manque étoile${manque > 1 ? 's' : ''} : tu peux encore les gagner dans l\'application.', style: texteCarte.copyWith(fontSize: 17)),
                 if (finale) ...[const SizedBox(height: 10), Text('C\'est la dernière carte, la plus puissante de toutes.', style: texteCarte.copyWith(fontSize: 17))],
               ]),
             ),
@@ -361,7 +363,7 @@ class PageCartes extends StatelessWidget {
                   child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(_gagnee(annee, FlammePerfect.sixieme) == null ? 'La carte finale, à gagner' : 'La carte finale, gagnée !', style: titreCarte.copyWith(fontSize: 22)),
                     const SizedBox(height: 6),
-                    Text('La Flamme blanche est la toute dernière carte secrète. Elle se réveille avec de l\'or partout en sixième.', style: texteCarte.copyWith(fontSize: 16.5)),
+                    Text('La ${_derniere(annee)} est la toute dernière carte secrète. Elle se réveille avec de l\'or partout en sixième.', style: texteCarte.copyWith(fontSize: 16.5)),
                   ]),
                 ),
                 const SizedBox(width: 14),
@@ -371,7 +373,7 @@ class PageCartes extends StatelessWidget {
             ),
           )
         else
-          Expanded(child: bloc(Center(child: Text(gagnee ? 'Tu as tout gagné, du CP à la 6e. Riko et tous les profs sont fiers de toi !' : 'Encore un effort : la Flamme blanche n\'attend plus que toi !', textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 21))), const Color(0xFF9AA6BF))),
+          Expanded(child: bloc(Center(child: Text(gagnee ? 'Tu as tout gagné, du CP à la 6e. Riko et tous les profs sont fiers de toi !' : 'Encore un effort : la ${_derniere(annee)} n\'attend plus que toi !', textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 21))), const Color(0xFF9AA6BF))),
       ]),
     );
   }

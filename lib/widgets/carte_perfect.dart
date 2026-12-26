@@ -19,7 +19,7 @@ class CartePerfect extends StatelessWidget {
   Widget build(BuildContext context) {
     final f = carte.flamme;
     return Semantics(
-      label: 'Carte cachée Perfect : ${f.nom}, ${carte.eleve.nom}, ${f.niveau.libelle}',
+      label: 'Carte cachée Perfect : ${f.titre(carte.eleve)}, ${carte.eleve.nom}, ${f.niveau.libelle}',
       child: ExcludeSemantics(
         child: ALEchelle(
           child: DecoratedBox(
@@ -39,7 +39,7 @@ class CartePerfect extends StatelessWidget {
                       padding: const EdgeInsets.fromLTRB(12, 40, 12, 10),
                       decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [f.sombre.withValues(alpha: 0), f.sombre.withValues(alpha: .95)], stops: const [0, .55])),
                       child: Column(children: [
-                        FittedBox(child: Text(f.nom, style: titreCarte.copyWith(fontSize: 35, color: f.claire))),
+                        FittedBox(child: Text(f.titre(carte.eleve), style: titreCarte.copyWith(fontSize: 35, color: f.claire))),
                         Text('${carte.eleve.nom} · De l\'or partout en ${f.niveau.libelle}', style: titreCarte.copyWith(fontSize: 16, color: Colors.white)),
                       ]),
                     ),

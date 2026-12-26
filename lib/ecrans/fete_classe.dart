@@ -132,7 +132,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
         Acte.chanson => const [],
         Acte.coffre => const [(.4, 'classe-coffre')],
         Acte.cadeaux => const [(.6, 'classe-cadeau')],
-        Acte.perfect => const [(.2, 'perfect-attends'), (_eclair, 'perfect-cri'), (_eclair + 4.2, 'perfect-carte')],
+        Acte.perfect => [const (.2, 'perfect-attends'), (_eclair, secrete.eleve.fille ? 'perfect-princesse' : 'perfect-cri'), const (_eclair + 4.2, 'perfect-carte')],
         Acte.bienvenue => [(.7, _clipBienvenue)],
         Acte.livre => const [(.4, 'classe-livre')],
       };
@@ -162,6 +162,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
       ..addStatusListener((s) {
         if (s == AnimationStatus.completed && !_tranquille && !_attend(acte)) _suite();
       });
+    if (actes.contains(Acte.perfect)) unawaited(DessinPerfect.preparer(Perfection.eleveChoisi.id));
     unawaited(Chanson.charger().then((c) {
       if (mounted) setState(() => _chanson = c);
     }).catchError((Object _) {}));
@@ -683,7 +684,7 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
   }
 
   /// De l'or partout : l'élève choisi par l'enfant rassemble son énergie, un éclair, « Perfect ! », le feu d'artifice, et sa
-  /// carte cachée apparaît.
+  /// carte cachée apparaît. Pour une fille, le château de sa carte sort de terre dans la lumière.
   List<Widget> _perfect(Size s, EdgeInsets m) {
     final f = secrete.flamme, monte = k(0, _eclair, Curves.easeInQuad), apres = t - _eclair, eclat = apres < 0 ? 0.0 : (1 - apres / 1.1).clamp(0.0, 1.0), carte = k(_eclair + 2.4, 1.6, Curves.easeOutBack);
     final centre = Offset(s.width / 2, s.height * .5), h = min(s.height * .46, s.width * .9), tremble = apres < 0 ? monte * 5 : 0.0;
@@ -691,6 +692,24 @@ class FeteDeClasseState extends State<FeteDeClasse> with SingleTickerProviderSta
     return [
       ColoredBox(color: Color.lerp(nuit, f.sombre, k(0, 1))!),
       IgnorePointer(child: CustomPaint(painter: FlammesPainter(f, t * .8, apres < 0 ? .25 + .75 * monte : 1, centre), size: Size.infinite)),
+      if (secrete.eleve.fille)
+        IgnorePointer(
+          child: Align(
+            alignment: Alignment.bottomCenter,
+            child: FractionallySizedBox(
+              heightFactor: .74,
+              widthFactor: 1,
+              child: Transform.translate(
+                offset: Offset(sin(t * 47) * tremble * .4, s.height * .74 * (1 - (.12 + .3 * monte + .58 * k(_eclair, 1.5, Curves.easeOutCubic)))),
+                child: ShaderMask(
+                  shaderCallback: (r) => const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Colors.transparent, Colors.white], stops: [0, .28]).createShader(r),
+                  blendMode: BlendMode.dstIn,
+                  child: Opacity(opacity: .35 + .65 * k(0, _eclair + .6), child: Image.asset(f.chateau, fit: BoxFit.cover, alignment: Alignment.bottomCenter, excludeFromSemantics: true, errorBuilder: (_, _, _) => const SizedBox())),
+                ),
+              ),
+            ),
+          ),
+        ),
       if (apres > 0) IgnorePointer(child: CustomPaint(painter: FeuDArtifice(t, [f.couleur, f.claire, const Color(0xFFFFE28A), Colors.white]), size: Size.infinite)),
       if (carte < 1)
         Positioned(
