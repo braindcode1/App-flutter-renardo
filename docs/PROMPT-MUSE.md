@@ -54,7 +54,8 @@ Télécharge aussi les vidéos (ouvre le lien, puis « Enregistrer la vidéo »)
    Mets en ligne B. Si TikTok refuse la durée, dis-le-moi et mets C à la place.
    Légende : « Bienvenue à L'école de Riko ! Des leçons, des jeux et des livres, du CP à la 6e. 🐰
    #ecole #primaire #apprendreenjouant #parents #lecture »
-3. Avant chaque clic sur « Publier », montre-moi la vidéo, le titre et le compte, et attends mon « oui ».
+3. YouTube et TikTok demandent si la vidéo contient des éléments créés par IA (voix, images) : lis-moi la question, je réponds.
+4. Avant chaque clic sur « Publier », montre-moi la vidéo, le titre et le compte, et attends mon « oui ».
 
 ÉTAPE 2 : l'application dans la console
 Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant.
@@ -85,7 +86,8 @@ Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant
 - Liens externes : une page montre nos publications ; les boutons vers TikTok, YouTube, Instagram, Facebook et le
   magasin s'ouvrent dans une autre application, après une question réservée à l'adulte. Aucun module de ces réseaux
   n'est dans l'application. Si une question porte sur ces liens, dis-le ainsi et montre-moi la question.
-- Contenu créé par une IA dans l'application : non. L'application explique ce qu'est une IA, elle n'en contient pas.
+- IA : l'application ne contient aucune IA et ne génère rien ; elle explique seulement ce qu'est une IA. En revanche, des
+  voix et des images ont été préparées avec des outils d'IA. Si une question porte là-dessus, montre-la-moi.
 - Actualités, santé, finance, administration : non.
 
 ÉTAPE 4 : fiche Play Store principale
