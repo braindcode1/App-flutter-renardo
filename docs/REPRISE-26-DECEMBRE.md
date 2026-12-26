@@ -24,7 +24,10 @@ Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application 
    fusion. Ensuite : `assets/data/tutos-jeux.json`, écrans et site.
 
 ## Auto-école : faite
-- Brochure de 35 pages et vidéo de 7 min 06, avec l'auto-école et « Tous les livres de l'école » (une seule de chaque, sur le site).
+- Brochure de 33 pages et vidéo de 6 min 25 : une journée à l'école de Riko en sept étapes (8 h en classe, 10 h la récré, midi à table, 14 h l'aventure,
+  16 h les cartes, le soir en famille, toute l'année). Riko avance sur un chemin, au bas de chaque page et de chaque image. Une seule de chaque, sur le site.
+  L'auto-école tient en une page et 12 s ; carnets, cahiers et grand livre ne passent qu'une fois. Pour ajouter une nouveauté : la mettre dans son étape
+  (`SUITE` et `Q` de `tool/carnets/brochure-video/fil_monter.py`, `ORDRE` de `fil_pdf.py`), jamais à la fin.
 - Livre du code, cahiers de vacances, lecture à l'écran, clip « Permis de Riko », tutoriels des jeux de la route : faits, films sur le site.
 - Restent les voix : 312 phrases dans `tool/voix/a-enregistrer.json`, à enregistrer avec l'accord de Mika quand les crédits sont rechargés,
   puis les vidéos des leçons 751 à 765.

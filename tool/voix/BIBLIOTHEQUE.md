@@ -2,12 +2,12 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-5034 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+5470 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
 - `ar-…` : 37 mots étrangers
-- `cours-…` : 750 leçons
+- `cours-…` : 765 leçons
 - `de-…` : 44 mots étrangers
 - `dit-…` : 442 phrases des jeux
 - `en-…` : 166 mots étrangers
@@ -15,7 +15,7 @@
 - `hi-…` : 41 mots étrangers
 - `it-…` : 42 mots étrangers
 - `ja-…` : 1 mots étrangers
-- `jeu-…` : 206 règles des jeux
+- `jeu-…` : 210 règles des jeux
 - `kit-…` : 202 jeux en papier
 - `pt-…` : 42 mots étrangers
 - `quiz-…` : 537 quiz
@@ -545,6 +545,117 @@
 - `classe-finie` : Tu as fini ton année ! Viens voir la grande fête qui t'attend.
 - `classe-suite` : Et maintenant ? Un adulte choisit ta classe, et la grande fête commence !
 
+## code (82)
+
+- `code-question-01` : Le feu est rouge. Que fait le conducteur ?
+- `code-reponse-01` : Au rouge, on s'arrête avant la ligne et on attend le vert.
+- `code-question-02` : Le feu passe à l'orange. Que fait le conducteur ?
+- `code-reponse-02` : L'orange veut dire « arrête-toi », sauf si on est déjà trop près pour freiner sans danger.
+- `code-question-03` : Le feu est vert. Que fait le conducteur ?
+- `code-reponse-03` : Au vert, on peut passer. Mais on vérifie d'abord que la route est libre.
+- `code-question-04` : Le petit bonhomme est rouge. Aucune voiture n'arrive. Que fais-tu ?
+- `code-reponse-04` : Une voiture peut arriver très vite. On attend toujours le bonhomme vert.
+- `code-question-05` : Le petit bonhomme est vert. Que fais-tu ?
+- `code-reponse-05` : Même au vert, on vérifie que les voitures sont bien arrêtées.
+- `code-question-06` : Il n'y a personne au stop. Que fait le conducteur ?
+- `code-reponse-06` : Au stop, on s'arrête toujours. Les roues ne tournent plus du tout.
+- `code-question-07` : Que veut dire ce panneau ?
+- `code-reponse-07` : On cède le passage. On s'arrête seulement si quelqu'un arrive.
+- `code-question-08` : À ce croisement, qui passe en premier ?
+- `code-reponse-08` : C'est la priorité à droite.
+- `code-question-09` : Sur cette route, qui laisse passer les autres ?
+- `code-reponse-09` : Le losange jaune veut dire : route prioritaire.
+- `code-question-10` : Avant d'entrer dans le rond-point, que fait le conducteur ?
+- `code-reponse-10` : Avec ce panneau, ceux qui tournent dans le rond-point passent d'abord.
+- `code-question-11` : Un camion de pompiers arrive avec sa sirène. Que fait le conducteur ?
+- `code-reponse-11` : Les secours sont pressés : tout le monde leur laisse le passage.
+- `code-question-12` : Le passage est étroit. Qui passe en premier ?
+- `code-reponse-12` : La flèche rouge, c'est nous : on attend.
+- `code-question-13` : Le passage est étroit. Qui passe en premier ?
+- `code-reponse-13` : La flèche blanche, c'est nous : on passe d'abord. On reste prudent.
+- `code-question-14` : Un enfant attend pour traverser ici. Que fait le conducteur ?
+- `code-reponse-14` : Un piéton qui commence à traverser, ou qui montre qu'il veut traverser, passe en premier.
+- `code-question-15` : Où marches-tu dans la rue ?
+- `code-reponse-15` : Les voitures passent tout près du bord. On marche du côté des maisons.
+- `code-question-16` : Ton ballon roule sur la route. Que fais-tu ?
+- `code-reponse-16` : Un ballon se remplace. Toi, non !
+- `code-question-17` : Pourquoi est-ce dangereux de traverser entre deux voitures garées ?
+- `code-reponse-17` : Un enfant est plus petit qu'une voiture. Il est caché.
+- `code-question-18` : Dans cette zone, qui passe en premier ?
+- `code-reponse-18` : C'est une zone de rencontre. Les voitures roulent à 20 au maximum.
+- `code-question-19` : Il fait nuit. Comment te faire voir ?
+- `code-reponse-19` : Les bandes qui brillent renvoient la lumière des phares.
+- `code-question-20` : Jusqu'à quel âge le casque est-il obligatoire à vélo ?
+- `code-reponse-20` : Avant 12 ans, le casque est obligatoire. Après, il protège toujours aussi bien !
+- `code-question-21` : Qui doit rouler ici ?
+- `code-reponse-21` : Le rond bleu avec un vélo : c'est une piste obligatoire pour les cyclistes.
+- `code-question-22` : À vélo, tu veux tourner à gauche. Que fais-tu ?
+- `code-reponse-22` : On prévient les autres avec le bras, puis on tourne quand c'est libre.
+- `code-question-23` : Qui a le droit de rouler à vélo sur le trottoir ?
+- `code-reponse-23` : Avant 8 ans, c'est permis si on roule au pas et si on laisse passer les piétons.
+- `code-question-24` : À vélo, peut-on mettre des écouteurs ?
+- `code-reponse-24` : Il faut entendre ce qui arrive. Les écouteurs sont interdits à vélo et en voiture pour le conducteur.
+- `code-question-25` : Qui doit attacher sa ceinture en voiture ?
+- `code-reponse-25` : Chaque personne a sa place et sa ceinture, même pour un petit trajet.
+- `code-question-26` : Jusqu'à quel âge faut-il un siège adapté ou un rehausseur ?
+- `code-reponse-26` : La ceinture est faite pour les grands. Le siège te met à la bonne hauteur.
+- `code-question-27` : De quel côté descends-tu de la voiture ?
+- `code-reponse-27` : Côté route, une voiture ou un vélo peut arriver.
+- `code-question-28` : Le téléphone du conducteur sonne. Que fait-il ?
+- `code-reponse-28` : Tenir son téléphone en conduisant est interdit. On répond quand on est garé.
+- `code-question-29` : Le voyage est long. Quand faut-il faire une pause ?
+- `code-reponse-29` : Un conducteur fatigué réagit moins vite. Une pause fait du bien à tous.
+- `code-question-30` : Pourquoi parler doucement en voiture ?
+- `code-reponse-30` : Conduire demande beaucoup d'attention. Les passagers aident en restant calmes.
+- `code-question-31` : À quoi servent les rétroviseurs ?
+- `code-reponse-31` : Le conducteur les regarde souvent, surtout avant de tourner ou de doubler.
+- `code-question-32` : À quoi sert le clignotant ?
+- `code-reponse-32` : Les autres comprennent ce que la voiture va faire.
+- `code-question-33` : Que veut dire le nombre 50 ?
+- `code-reponse-33` : Un rond avec un bord rouge interdit : ici, d'aller plus vite que 50.
+- `code-question-34` : À quelle vitesse roule-t-on au maximum en ville, sans autre panneau ?
+- `code-reponse-34` : Le panneau avec le nom de la ville annonce la limite de 50.
+- `code-question-35` : Il pleut sur l'autoroute. Quelle est la vitesse maximale ?
+- `code-reponse-35` : Sur une route mouillée, on met plus de temps à s'arrêter.
+- `code-question-36` : Une voiture qui roule plus vite s'arrête…
+- `code-reponse-36` : Plus on va vite, plus il faut de place pour s'arrêter.
+- `code-question-37` : Que fait le conducteur quand il voit ce panneau ?
+- `code-reponse-37` : La route glisse. Tous les gestes doivent être doux.
+- `code-question-38` : La voiture est en panne. À quoi sert le gilet jaune ?
+- `code-reponse-38` : On met le gilet avant de sortir, et on se met à l'abri, loin des voitures.
+- `code-question-39` : Quel numéro appelle-t-on en cas d'accident, partout en Europe ?
+- `code-reponse-39` : Le 112 est gratuit. On dit où l'on est et ce qui se passe.
+- `code-question-40` : Sur l'autoroute, la voiture tombe en panne. Où attend la famille ?
+- `code-reponse-40` : On sort du côté de la barrière, avec le gilet, et on attend derrière elle.
+- `code-que-veut-dire` : Que veut dire ce panneau ?
+- `code-cherche` : Maintenant, retrouve le bon panneau.
+
+## conduite (23)
+
+- `conduite-fin` : Tu regardes, tu ralentis, tu laisses passer : c’est ça, bien conduire.
+- `conduite-repart` : Arrêt parfait ! Regarde à gauche, à droite… Tu peux repartir.
+- `conduite-pieton-avis` : Passage piéton : quelqu’un veut traverser. Freine avant la ligne !
+- `conduite-pieton-bravo` : Le piéton engagé passe toujours en premier.
+- `conduite-pieton-oups` : Le piéton était sur le passage : on s’arrête et on le laisse finir.
+- `conduite-feu-avis` : Le feu est rouge : arrête-toi avant la ligne et attends le vert.
+- `conduite-feu-bravo` : Rouge, on s’arrête. Vert, on repart.
+- `conduite-feu-oups` : Le feu était rouge. On attend le vert, même si la rue est vide.
+- `conduite-stop-avis` : Panneau Stop : arrêt complet, on regarde, puis on repart.
+- `conduite-stop-bravo` : Au Stop, on s’arrête toujours, même s’il n’y a personne.
+- `conduite-stop-oups` : Au Stop, les roues doivent s’arrêter complètement.
+- `conduite-zone-avis` : Zone 30 : reste à 30 km/h ou moins. Des enfants jouent près d’ici.
+- `conduite-zone-bravo` : Plus on roule doucement, plus on s’arrête vite.
+- `conduite-zone-oups` : Trop vite ! Dans une zone 30, on ne dépasse jamais 30 km/h.
+- `conduite-droite-avis` : Priorité à droite : une voiture arrive de ta droite. Laisse-la passer.
+- `conduite-droite-bravo` : Celui qui arrive de la droite passe en premier.
+- `conduite-droite-oups` : La voiture venait de ta droite : c’était à elle de passer.
+- `conduite-rond-avis` : Rond-point : ceux qui tournent déjà passent d’abord. Cède le passage !
+- `conduite-rond-bravo` : Au rond-point, on laisse passer ceux qui sont déjà dedans.
+- `conduite-rond-oups` : Une voiture tournait déjà dans le rond-point : on la laisse passer.
+- `conduite-parking-avis` : C’est l’arrivée. Arrête-toi dans la zone bleue du parking.
+- `conduite-parking-bravo` : Bien garé ! Le moteur se coupe, puis on détache sa ceinture.
+- `conduite-parking-oups` : Tu as dépassé la place. Freine un peu plus tôt.
+
 ## courses (4)
 
 - `courses-vide` : Choisis des recettes : la liste de courses se fait toute seule ! Coche avec ta famille, ou imprime-la.
@@ -713,7 +824,7 @@
 - `ecole-visite` : C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.
 - `ecole-fin` : Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?
 
-## fete (16)
+## fete (9)
 
 - `fete-annee` : C'est la fête de l'école ! Aujourd'hui, on danse, on rit, et on dit bravo à tout le monde !
 - `fete-rentree` : C'est la rentrée ! Ton cartable est prêt ? Moi, j'ai hâte de commencer !
@@ -723,13 +834,6 @@
 - `fete-peres` : C'est la fête des pères ! Fais un gros câlin à ton papa, ou à celui qui prend soin de toi.
 - `fete-grandsMeres` : C'est la fête des grands-mères ! Demande-lui de te raconter une histoire de son enfance.
 - `fete-grandsPeres` : C'est la fête des grands-pères ! Demande-lui à quoi il jouait quand il était petit.
-- `fete-nouvelAn` : Bonne année ! Regarde les feux d'artifice ! Et toi, quel est ton vœu ?
-- `fete-hiver` : Voici l'hiver ! Mets ton bonnet et tes gants. Qui fait un bonhomme de neige avec moi ?
-- `fete-printemps` : C'est le printemps ! Les fleurs s'ouvrent, et les oiseaux chantent. Tu les entends ?
-- `fete-ete` : C'est l'été ! Le soleil brille : mets ton chapeau, et bois beaucoup d'eau !
-- `fete-automne` : Voilà l'automne ! Les feuilles deviennent rouges et dorées. Viens, on saute dedans !
-- `fete-carte` : Une carte spéciale, rien que pour toi ! Touche-la pour l'ouvrir.
-- `fete-anniversaire` : Joyeux anniversaire ! C'est ta journée pleine de cadeaux ! Et on commence par ta carte : elle t'offre un super-pouvoir !
 - `fete-pere-noel` : Ho ! Ho ! Ho ! Joyeux Noël, les enfants ! Avez-vous été gentils avec Riko ?
 
 ## fin (5)
@@ -758,6 +862,65 @@
 - `kits-gagne` : Bravo ! Tu as gagné un jeu à fabriquer. Regarde comme il se construit !
 - `kits-bravo` : Quel beau travail ! Ton jeu est prêt. Maintenant, on joue !
 - `kits-page` : Bienvenue dans mon atelier ! Termine un jeu, et gagne le même en papier. Tu l'imprimes, tu le fabriques, et tu joues avec tes amis !
+
+## marque (51)
+
+- `marque-renault` : Renault. Un losange fait de deux rubans.
+- `marque-peugeot` : Peugeot. Une tête de lion dans un blason.
+- `marque-citroen` : Citroën. Deux chevrons, comme deux toits l'un sur l'autre.
+- `marque-ds` : DS. Les lettres D et S, brillantes comme du métal.
+- `marque-alpine` : Alpine. Une lettre A penchée, comme une flèche.
+- `marque-bugatti` : Bugatti. Un ovale rouge entouré de petites perles.
+- `marque-dacia` : Dacia. Un D et un C qui se touchent, comme un maillon.
+- `marque-volkswagen` : Volkswagen. Un V posé sur un W, dans un rond.
+- `marque-audi` : Audi. Quatre anneaux qui se tiennent.
+- `marque-bmw` : BMW. Un rond bleu et blanc, coupé en quatre.
+- `marque-mercedes` : Mercedes-Benz. Une étoile à trois branches dans un cercle.
+- `marque-opel` : Opel. Un éclair dans un cercle.
+- `marque-porsche` : Porsche. Un blason avec un petit cheval noir.
+- `marque-smart` : Smart. Un C gris et une flèche jaune.
+- `marque-mini` : Mini. Un rond avec des ailes.
+- `marque-fiat` : Fiat. Un blason rouge avec quatre lettres.
+- `marque-ferrari` : Ferrari. Un cheval noir debout, sur un fond jaune.
+- `marque-lamborghini` : Lamborghini. Un taureau doré sur un fond noir.
+- `marque-maserati` : Maserati. Un trident, la fourche de Neptune.
+- `marque-alfaromeo` : Alfa Romeo. Une croix rouge et un serpent dans un rond.
+- `marque-abarth` : Abarth. Un scorpion sur un blason jaune et rouge.
+- `marque-lancia` : Lancia. Un blason bleu avec un volant et une lance.
+- `marque-seat` : Seat. Un S coupé en deux.
+- `marque-cupra` : Cupra. Une forme pointue, comme un masque.
+- `marque-skoda` : Skoda. Une flèche avec des ailes, dans un rond.
+- `marque-volvo` : Volvo. Un rond avec une flèche qui monte.
+- `marque-polestar` : Polestar. Une étoile à quatre pointes.
+- `marque-jaguar` : Jaguar. Un jaguar qui bondit.
+- `marque-landrover` : Land Rover. Un ovale vert.
+- `marque-rollsroyce` : Rolls-Royce. Deux R l'un sur l'autre.
+- `marque-bentley` : Bentley. Un B avec deux grandes ailes.
+- `marque-astonmartin` : Aston Martin. De longues ailes ouvertes.
+- `marque-mg` : MG. Les lettres M et G dans une forme à huit côtés.
+- `marque-lotus` : Lotus. Un rond jaune et un triangle vert.
+- `marque-toyota` : Toyota. Trois ovales qui se croisent.
+- `marque-nissan` : Nissan. Un cercle ouvert, avec le nom au milieu.
+- `marque-honda` : Honda. Une lettre H dans un carré arrondi.
+- `marque-mazda` : Mazda. Un M qui ressemble à des ailes.
+- `marque-suzuki` : Suzuki. Un S rouge, tout en angles.
+- `marque-mitsubishi` : Mitsubishi. Trois losanges rouges.
+- `marque-subaru` : Subaru. Six étoiles sur un fond bleu.
+- `marque-lexus` : Lexus. Un L dans un ovale.
+- `marque-hyundai` : Hyundai. Un H penché dans un ovale.
+- `marque-kia` : Kia. Trois lettres rouges dans un ovale. Le logo récent est noir.
+- `marque-ford` : Ford. Un ovale bleu avec le nom écrit à la main.
+- `marque-chevrolet` : Chevrolet. Une croix dorée, comme un nœud papillon.
+- `marque-tesla` : Tesla. Un T pointu.
+- `marque-jeep` : Jeep. Quatre lettres simples. À l'avant : sept fentes.
+- `marque-cadillac` : Cadillac. Un blason fait de petits rectangles.
+- `marque-byd` : BYD. Trois lettres rouges.
+- `marque-leapmotor` : Leapmotor. Deux formes noires qui se répondent.
+
+## marques (2)
+
+- `marques-trouve` : Maintenant, trouve le bon logo.
+- `marques-modele` : La marque, c’est le nom de famille. Le modèle, c’est le prénom !
 
 ## mini (16)
 
@@ -1512,6 +1675,32 @@
 - `monde-43` : Quelle pièce faut-il poser maintenant ?
 - `monde-44` : Mon ami me manque. Veux-tu m’aider à le retrouver ?
 
+## mot (23)
+
+- `mot-trottinette` : La trottinette
+- `mot-velo` : Le vélo
+- `mot-moto` : La moto
+- `mot-voiture` : La voiture
+- `mot-camion` : Le camion
+- `mot-cp1` : Les triangles
+- `mot-cp2` : Les ronds rouges et bleus
+- `mot-cp3` : Je traverse
+- `mot-ce1-1` : Les carrés bleus
+- `mot-ce1-2` : Mon premier rond-point
+- `mot-ce1-3` : Le vélo bien garé
+- `mot-ce2-1` : Qui passe en premier ?
+- `mot-ce2-2` : La tournée des parkings
+- `mot-ce2-3` : Deux ronds-points
+- `mot-cm1-1` : Sur la moto
+- `mot-cm1-2` : Les vitesses
+- `mot-cm1-3` : La première voiture
+- `mot-cm2-1` : Le grand trajet
+- `mot-cm2-2` : Les services
+- `mot-cm2-3` : La livraison en camion
+- `mot-6e-1` : Le copilote
+- `mot-6e-2` : Le carnet presque plein
+- `mot-6e-3` : Le grand examen
+
 ## noel (10)
 
 - `noel-spectacle` : Ho ho ho ! C'est moi, Riko ! J'ai mis l'habit du Père Noël, et les profs sont mes lutins. On a une chanson pour toi !
@@ -1570,6 +1759,186 @@
 - `page-20` : Avec moi, pars explorer six mondes, et découvre les fêtes et les langues de toute la Terre.
 - `page-21` : À chaque leçon réussie, tu gagnes une carte pour ta collection.
 - `page-22` : Et pour vous, les parents : pas de publicité, pas d'abonnement, pas de compte. Et c'est vous qui choisissez le temps d'écran.
+
+## panneau (177)
+
+- `panneau-a1a` : Virage à droite. La route tourne à droite. Le conducteur ralentit avant le virage.
+- `panneau-a1b` : Virage à gauche. La route tourne à gauche. Le conducteur ralentit avant le virage.
+- `panneau-a1c` : Plusieurs virages, le premier à droite. La route tourne plusieurs fois de suite. Le premier virage est à droite.
+- `panneau-a1d` : Plusieurs virages, le premier à gauche. La route tourne plusieurs fois de suite. Le premier virage est à gauche.
+- `panneau-a2a` : Bosses sur la route. La route monte et descend un peu, comme une petite vague. On ralentit.
+- `panneau-a2b` : Ralentisseur. Une bosse est posée exprès sur la route, pour que tout le monde roule doucement.
+- `panneau-a3` : La route devient plus étroite. Il y aura moins de place des deux côtés. On ralentit et on se croise doucement.
+- `panneau-a3a` : La route se resserre à droite. Il y aura moins de place du côté droit.
+- `panneau-a3b` : La route se resserre à gauche. Il y aura moins de place du côté gauche.
+- `panneau-a4` : Route glissante. Les roues peuvent glisser, surtout avec la pluie. On roule doucement.
+- `panneau-a6` : Pont mobile. Le pont peut s'ouvrir pour laisser passer les bateaux.
+- `panneau-a7` : Passage à niveau avec barrières. Un train peut passer. Les barrières se ferment : on attend, toujours.
+- `panneau-a8` : Passage à niveau sans barrière. Un train peut passer et il n'y a pas de barrière. On regarde, on écoute.
+- `panneau-a9` : Traversée de tramway. Un tramway peut passer. Il freine moins vite qu'une voiture : on le laisse passer.
+- `panneau-a13a` : Attention, enfants. Une école ou un parc est tout près. Le conducteur ralentit et regarde partout.
+- `panneau-a13b` : Passage piéton bientôt. Un passage piéton arrive. Le conducteur se prépare à s'arrêter.
+- `panneau-a14` : Autre danger. Attention, un danger ! Souvent, une petite plaque dit lequel.
+- `panneau-a15a1` : Animaux de la ferme. Des vaches peuvent traverser la route.
+- `panneau-a15a2` : Moutons. Un troupeau de moutons peut traverser la route.
+- `panneau-a15b` : Animaux sauvages. Un cerf, un chevreuil ou un sanglier peut surgir, surtout le matin et le soir.
+- `panneau-a15c` : Cavaliers. Des chevaux et leurs cavaliers peuvent être sur la route.
+- `panneau-a16` : Descente dangereuse. La route descend fort. On ralentit et on garde une vitesse basse.
+- `panneau-a17` : Feu tricolore bientôt. Un feu arrive. Il peut être rouge : on se prépare à s'arrêter.
+- `panneau-a18` : On se croise. La route n'est plus à sens unique : des voitures arrivent maintenant en face.
+- `panneau-a19` : Chute de pierres. Des pierres peuvent tomber de la montagne, ou être déjà sur la route.
+- `panneau-a20` : Bord de l'eau. La route arrive au bord d'une rivière ou d'un port.
+- `panneau-a21` : Des cyclistes. Des vélos peuvent traverser ou arriver sur la route. On leur laisse de la place.
+- `panneau-a23` : Avions bas. Un aéroport est tout près. Un avion peut passer juste au-dessus et faire du bruit.
+- `panneau-a24` : Vent fort sur le côté. Le vent peut pousser la voiture. Le conducteur tient bien son volant.
+- `panneau-ab1` : Priorité à droite. Au prochain croisement, on laisse passer ceux qui arrivent de la droite.
+- `panneau-ab2` : Je suis prioritaire au prochain croisement. Au prochain croisement seulement, les autres doivent me laisser passer.
+- `panneau-ab3a` : Cédez le passage. On ralentit et on laisse passer les autres. On s'arrête si quelqu'un arrive.
+- `panneau-ab3b` : Cédez le passage bientôt. Dans 150 mètres, il faudra laisser passer les autres.
+- `panneau-ab4` : Stop. On s'arrête toujours, même si la route a l'air vide. On regarde, puis on repart.
+- `panneau-ab5` : Stop bientôt. Dans 150 mètres, il faudra s'arrêter.
+- `panneau-ab6` : Route prioritaire. Sur cette route, les autres nous laissent passer à chaque croisement.
+- `panneau-ab7` : Fin de la route prioritaire. C'est fini : maintenant, il faut de nouveau regarder qui passe en premier.
+- `panneau-ab25` : Rond-point bientôt. Un rond-point arrive. On laisse passer ceux qui tournent déjà dedans.
+- `panneau-b15` : Laisse passer ceux d'en face. Le passage est étroit. Ceux qui arrivent en face passent les premiers.
+- `panneau-c18` : Tu passes avant ceux d'en face. Le passage est étroit. Ceux d'en face attendent : c'est à nous de passer.
+- `panneau-b0` : Interdit à tous les véhicules. Aucun véhicule n'a le droit de passer, ni dans un sens, ni dans l'autre.
+- `panneau-b1` : Sens interdit. On n'a pas le droit d'entrer par ici : les voitures arrivent en face.
+- `panneau-b2a` : Interdit de tourner à gauche. Au prochain croisement, on ne tourne pas à gauche.
+- `panneau-b2b` : Interdit de tourner à droite. Au prochain croisement, on ne tourne pas à droite.
+- `panneau-b2c` : Interdit de faire demi-tour. On ne peut pas repartir dans l'autre sens.
+- `panneau-b3` : Interdit de doubler. On reste derrière la voiture de devant.
+- `panneau-b3a` : Interdit aux camions de doubler. Les gros camions restent derrière. Les voitures, elles, peuvent doubler.
+- `panneau-b4` : Douane. On s'arrête au poste de douane. Le mot est écrit en deux langues.
+- `panneau-b5a` : Halte, gendarmerie. Les gendarmes font un contrôle : on s'arrête.
+- `panneau-b5b` : Halte, police. Les policiers font un contrôle : on s'arrête.
+- `panneau-b5c` : Halte, péage. On s'arrête pour payer le passage.
+- `panneau-b6a` : Interdit de stationner. On ne laisse pas sa voiture ici. On peut s'arrêter juste le temps de faire monter quelqu'un.
+- `panneau-b6d` : Interdit de s'arrêter. On ne s'arrête pas du tout ici, même une minute.
+- `panneau-b7a` : Interdit aux voitures et aux motos. Les véhicules à moteur ne passent pas, sauf les petits cyclomoteurs. Les vélos passent.
+- `panneau-b7b` : Interdit à tous les moteurs. Aucun véhicule à moteur ne passe. Les vélos et les piétons, oui.
+- `panneau-b8` : Interdit aux camions. Les camions qui transportent des marchandises ne passent pas.
+- `panneau-b9a` : Interdit aux piétons. On ne marche pas ici : c'est trop dangereux à pied.
+- `panneau-b9b` : Interdit aux vélos. Les vélos ne passent pas ici.
+- `panneau-b9c` : Interdit aux charrettes à cheval. Les véhicules tirés par des animaux ne passent pas.
+- `panneau-b9d` : Interdit aux tracteurs. Les tracteurs et les machines de la ferme ne passent pas.
+- `panneau-b9e` : Interdit aux charrettes à bras. On ne pousse pas de charrette ici.
+- `panneau-b9f` : Interdit aux bus et aux cars. Les bus et les cars ne passent pas.
+- `panneau-b9g` : Interdit aux cyclomoteurs. Les petites mobylettes ne passent pas.
+- `panneau-b9h` : Interdit aux motos. Les motos ne passent pas.
+- `panneau-b9i` : Interdit aux caravanes. Une voiture qui tire une caravane ne passe pas.
+- `panneau-b10a` : Trop long : interdit. Les véhicules plus longs que le nombre écrit ne passent pas.
+- `panneau-b11` : Trop large : interdit. Les véhicules plus larges que le nombre écrit ne passent pas.
+- `panneau-b12` : Trop haut : interdit. Les véhicules plus hauts que le nombre écrit ne passent pas. Gare au pont !
+- `panneau-b13` : Trop lourd : interdit. Les véhicules plus lourds que le nombre écrit ne passent pas.
+- `panneau-b13a` : Trop lourd sur deux roues. Il y a une limite de poids pour chaque essieu, la barre qui relie deux roues.
+- `panneau-b14` : Vitesse limitée. On ne roule pas plus vite que le nombre écrit. Ici, 50 kilomètres par heure.
+- `panneau-b16` : Interdit de klaxonner. On garde le calme. Le klaxon, c'est seulement s'il y a un danger tout de suite.
+- `panneau-b17` : Garder de la distance. Il faut laisser au moins 70 mètres avec le véhicule de devant.
+- `panneau-b18a` : Interdit aux produits qui explosent. Les véhicules qui transportent des explosifs ne passent pas.
+- `panneau-b18b` : Interdit aux produits qui salissent l'eau. Les véhicules qui transportent des produits polluants pour l'eau ne passent pas.
+- `panneau-b18c` : Interdit aux produits dangereux. Les camions qui transportent des matières dangereuses ne passent pas.
+- `panneau-b30` : Zone 30. Dans tout le quartier, on roule à 30 au maximum, jusqu'au panneau de fin.
+- `panneau-b6b1` : Zone sans stationnement. Dans tout le quartier, on ne laisse pas sa voiture dans la rue.
+- `panneau-b56` : Zone à accès limité. Seuls certains véhicules ont le droit d'entrer dans ce quartier.
+- `panneau-b211` : Tourne à droite tout de suite. On doit aller à droite, juste avant le panneau.
+- `panneau-b212` : Tourne à gauche tout de suite. On doit aller à gauche, juste avant le panneau.
+- `panneau-b21a1` : Passe à droite. On contourne l'obstacle par la droite.
+- `panneau-b21a2` : Passe à gauche. On contourne l'obstacle par la gauche.
+- `panneau-b21b` : Va tout droit. Au prochain croisement, on doit aller tout droit.
+- `panneau-b21c1` : Tourne à droite au prochain croisement. Une seule direction possible : à droite.
+- `panneau-b21c2` : Tourne à gauche au prochain croisement. Une seule direction possible : à gauche.
+- `panneau-b21d1` : Tout droit ou à droite. On choisit : tout droit, ou à droite. Jamais à gauche.
+- `panneau-b21d2` : Tout droit ou à gauche. On choisit : tout droit, ou à gauche. Jamais à droite.
+- `panneau-b21e` : À droite ou à gauche. On choisit un côté. On ne va pas tout droit.
+- `panneau-b22a` : Piste pour les vélos. Les vélos doivent prendre cette piste. Les voitures et les piétons n'y vont pas.
+- `panneau-b22b` : Chemin pour les piétons. Les piétons doivent marcher ici. C'est leur chemin.
+- `panneau-b22c` : Chemin pour les chevaux. Les cavaliers doivent passer par ce chemin.
+- `panneau-b25` : Vitesse minimale. Il ne faut pas rouler moins vite que le nombre écrit.
+- `panneau-b26` : Chaînes obligatoires. Il y a de la neige : on met des chaînes sur les roues.
+- `panneau-b27a` : Voie des bus. Cette voie est réservée aux bus. Les voitures n'y roulent pas.
+- `panneau-b27b` : Voie des tramways. Cette voie est réservée aux tramways.
+- `panneau-b58` : Équipements d'hiver. En hiver, dans cette région de montagne, il faut des pneus pour la neige ou des chaînes.
+- `panneau-b31` : Fin des interdictions. Les interdictions d'avant sont finies. Les règles habituelles reviennent.
+- `panneau-b33` : Fin de la limite de vitesse. La limite écrite est finie. On reprend la vitesse normale de la route.
+- `panneau-b35` : Fin de l'interdiction de klaxonner. L'interdiction est finie. Mais on klaxonne seulement en cas de danger.
+- `panneau-b51` : Fin de la zone 30. On sort du quartier où l'on roule à 30.
+- `panneau-b53` : Fin de la zone de rencontre. On sort du quartier où les piétons passent les premiers.
+- `panneau-b55` : Fin de l'aire piétonne. On sort du quartier réservé aux piétons.
+- `panneau-b40` : Fin de la piste cyclable. La piste obligatoire pour les vélos s'arrête ici.
+- `panneau-b45a` : Fin de la voie des bus. La voie réservée aux bus s'arrête ici.
+- `panneau-b44` : Fin des chaînes obligatoires. On peut enlever les chaînes des roues.
+- `panneau-c112` : Fin du tunnel. On sort du tunnel. On peut éteindre les feux s'il fait bien jour.
+- `panneau-c108` : Fin de la voie rapide. La route réservée aux véhicules rapides est finie.
+- `panneau-c208` : Fin de l'autoroute. On quitte l'autoroute. On ralentit : la route va changer.
+- `panneau-eb20` : Sortie de la ville. On sort de la ville ou du village. Le nom est barré en rouge.
+- `panneau-eb10` : Entrée de la ville. On entre dans une ville ou un village. On roule à 50 au maximum, sauf autre panneau.
+- `panneau-c1a` : Parking. On peut garer sa voiture ici.
+- `panneau-c12` : Sens unique. Toutes les voitures vont dans le même sens. Personne n'arrive en face.
+- `panneau-c13a` : Impasse. La rue est fermée au bout. Il faudra faire demi-tour.
+- `panneau-c13b` : Impasse à droite. La rue qui part à droite est fermée au bout.
+- `panneau-c13c` : Impasse, sauf pour les piétons. Les voitures sont bloquées au bout, mais on peut passer à pied.
+- `panneau-c13d` : Impasse, sauf à pied et à vélo. Les voitures sont bloquées au bout. Les piétons et les vélos passent.
+- `panneau-c20a` : Passage piéton. C'est ici que les piétons traversent. Les conducteurs les laissent passer.
+- `panneau-c20c` : Passage du tramway. C'est ici que le tramway traverse la route.
+- `panneau-b52` : Zone de rencontre. Les piétons passent les premiers, même sur la route. On roule à 20 au maximum.
+- `panneau-b54` : Aire piétonne. La rue est pour les piétons. Les rares véhicules roulent au pas.
+- `panneau-c5` : Station de taxis. Les taxis attendent leurs clients ici.
+- `panneau-c6` : Arrêt de bus. Le bus s'arrête ici.
+- `panneau-c8` : Place d'arrêt d'urgence. Si la voiture est en panne, on peut s'arrêter ici, loin des autres.
+- `panneau-c111` : Entrée d'un tunnel. On entre dans un tunnel. On allume les feux et on ne s'arrête pas.
+- `panneau-c107` : Voie rapide. Route réservée aux véhicules rapides. Pas de piétons, pas de vélos, pas de tracteurs.
+- `panneau-c207` : Autoroute. On roule à 130 au maximum, et à 110 quand il pleut. Jamais de piétons ni de vélos.
+- `panneau-c113` : Piste cyclable conseillée. Une piste est faite pour les vélos. Ils peuvent la prendre.
+- `panneau-c115` : Voie verte. Un chemin pour se promener à pied ou à vélo, sans voitures.
+- `panneau-c24a` : Un vélo peut arriver en face. La rue est à sens unique pour les voitures, mais pas pour les vélos.
+- `panneau-c24b` : Les voies se séparent. Le panneau montre où va chaque voie. On choisit la bonne avant.
+- `panneau-c26a` : Voie de détresse. Si les freins ne marchent plus, on va dans ce bac de graviers pour s'arrêter.
+- `panneau-c29b` : Voie pour doubler bientôt. Un peu plus loin, il y aura deux voies : on pourra doubler.
+- `panneau-c30` : La voie pour doubler s'arrête. Il n'y a plus qu'une voie. On se range l'un derrière l'autre.
+- `panneau-c4a` : Vitesse conseillée. On conseille de rouler à cette vitesse.
+- `panneau-c62` : Ticket de péage. On prend un ticket ici. On paiera à la sortie de l'autoroute.
+- `panneau-c64b` : Péage par carte. À ce guichet, on paie avec une carte.
+- `panneau-c64c` : Péage avec des pièces. À ce guichet, on paie avec des pièces.
+- `panneau-c64d` : Télépéage. Une petite boîte dans la voiture paie toute seule : la barrière s'ouvre.
+- `panneau-c3` : Risque d'incendie. La forêt est sèche. Pas de feu, et on ne jette rien par la fenêtre.
+- `panneau-e39` : Bienvenue en France. On entre dans un pays de l'Union européenne : son nom est entouré de douze étoiles.
+- `panneau-sr3a` : Radar. La vitesse des voitures est contrôlée par un appareil.
+- `panneau-ce1` : Poste de secours. Ici, on peut soigner quelqu'un.
+- `panneau-ce2a` : Téléphone d'urgence. Un téléphone pour appeler les secours.
+- `panneau-ce4a` : Camping pour les tentes. On peut planter sa tente ici.
+- `panneau-ce4b` : Camping pour les caravanes. On peut venir ici avec une caravane.
+- `panneau-ce5a` : Auberge de jeunesse. Un endroit simple pour dormir pendant un voyage.
+- `panneau-ce5b` : Chambre d'hôtes ou gîte. On peut dormir chez des gens qui accueillent les voyageurs.
+- `panneau-ce6a` : Départ de randonnée. Un sentier commence ici. En route, à pied !
+- `panneau-ce6b` : Départ de ski de fond. Une piste de ski de fond commence ici.
+- `panneau-ce7` : Pique-nique. Des tables pour manger dehors.
+- `panneau-ce10` : Embarcadère. On prend un bateau ici, même avec la voiture.
+- `panneau-ce12` : Toilettes. Ouf, il y a des toilettes !
+- `panneau-ce14` : Installations pour personnes handicapées. Cet endroit est adapté aux personnes en fauteuil roulant.
+- `panneau-ce15g` : Essence et recharge. On trouve de l'essence, et des prises pour les voitures électriques.
+- `panneau-ce15i` : Recharge électrique. On branche sa voiture électrique ici.
+- `panneau-ce16` : Restaurant. On peut manger un repas.
+- `panneau-ce17` : Hôtel. On peut dormir ici.
+- `panneau-ce18` : Boissons et en-cas. On peut boire quelque chose et manger un petit en-cas.
+- `panneau-ce19` : Mise à l'eau des bateaux. On peut mettre un petit bateau à l'eau.
+- `panneau-ce20a` : Téléphérique. Une cabine suspendue monte dans la montagne.
+- `panneau-ce20b` : Télésiège. On monte dans la montagne sur un siège suspendu.
+- `panneau-ce21` : Point de vue. On s'arrête pour admirer le paysage.
+- `panneau-ce22` : Radio de la route. On écoute cette radio pour savoir s'il y a des bouchons.
+- `panneau-ce23` : Jeux d'enfants. Une aire de jeux ! C'est le moment de se dégourdir les jambes.
+- `panneau-ce25` : Distributeur d'argent. On peut retirer des billets.
+- `panneau-ce26` : Gonflage des pneus. On vérifie et on gonfle ses pneus.
+- `panneau-ce28` : Dépannage. On peut faire réparer sa voiture.
+- `panneau-ce29` : Extincteur. Un appareil pour éteindre un début de feu.
+- `panneau-ce30a` : Sortie de secours. Dans un tunnel, on sort par là s'il y a un danger. Il est toujours vert.
+- `panneau-m1` : Dans 50 mètres. Cette petite plaque dit à quelle distance se trouve ce qui est annoncé au-dessus.
+- `panneau-m2` : Sur 50 mètres. Cette petite plaque dit sur quelle longueur la règle est valable.
+- `panneau-m6h` : Sauf personnes handicapées. La place est réservée aux personnes handicapées. On la laisse toujours libre.
+- `panneau-m9v2` : Sauf les vélos. La règle du panneau du dessus ne concerne pas les vélos.
+- `panneau-m6a` : Fourrière. Une voiture mal garée ici peut être emportée par une dépanneuse.
+- `panneau-m4p` : Pour les piétons. Le panneau du dessus concerne seulement les piétons.
+- `panneau-m12f` : Les vélos peuvent passer. Au feu rouge, un vélo peut continuer dans ce sens s'il laisse passer tout le monde.
 
 ## perfect (4)
 
@@ -1845,6 +2214,68 @@
 - `repas-diner` : Le soir, on se retrouve en famille. Un repas simple aide à bien dormir, et à avoir faim le lendemain matin.
 - `repas-diner-astuce` : Mets la table, et raconte le meilleur moment de ta journée !
 
+## route (59)
+
+- `route-tuto-bienvenue` : Bienvenue sur les routes du Grand Monde ! Ici, tu prépares ton permis de Riko.
+- `route-tuto-choisir` : Choisis comment tu te déplaces : en trottinette, à vélo, à moto, en voiture ou en camion.
+- `route-tuto-conduire` : Pousse le rond vers le haut pour avancer, vers la gauche ou la droite pour tourner. Relâche pour t’arrêter.
+- `route-tuto-panneaux` : Quand tu passes devant un panneau, je te dis son nom. Il entre dans ton carnet des panneaux.
+- `route-tuto-missions` : La flèche jaune montre ta mission. Suis-la !
+- `route-tuto-rond` : Au rond-point, on laisse passer ceux qui tournent déjà, puis on tourne par la droite.
+- `route-tuto-parking` : Pour te garer, entre dans la place qui brille, et arrête-toi complètement.
+- `route-tuto-stop` : Au stop, on s’arrête vraiment, on regarde, puis on repart.
+- `route-tuto-permis` : Réussis les missions de ta classe, année après année, puis passe l’examen : le permis de Riko sera à toi !
+- `route-vehicule-trottinette` : La trottinette : on se tient debout, et on pousse avec le pied. Elle a deux petites roues. Casque sur la tête !
+- `route-vehicule-velo` : Le vélo : deux grandes roues, et c’est toi le moteur ! Tu pédales, la chaîne fait tourner la roue arrière. Casque obligatoire avant douze ans.
+- `route-vehicule-moto` : La moto : deux grosses roues et un moteur. Pas de carrosserie pour protéger : casque et gants. On la conduit à partir de seize ans, avec un permis.
+- `route-vehicule-voiture` : La voiture : quatre roues, un moteur, une carrosserie. Tout le monde attache sa ceinture. On la conduit avec le permis.
+- `route-vehicule-camion` : Le camion : long et très lourd. Il freine et tourne plus lentement, et son conducteur ne voit pas tout. Ne reste jamais juste à côté !
+- `route-bravo` : Bravo, mission réussie !
+- `route-etape` : Très bien ! Étape suivante.
+- `route-garer` : Bien garé !
+- `route-arret` : Bel arrêt ! Tu peux repartir.
+- `route-rond` : Rond-point réussi !
+- `route-sens-rond` : Oups ! Au rond-point, on tourne par la droite.
+- `route-vite` : Doucement ! Arrête-toi complètement.
+- `route-classe-finie` : Tu as fini toutes les missions de ton année. Bravo !
+- `route-permis` : Félicitations ! Tu as réussi : voici ton permis de Riko et ta carte magique !
+- `route-casque` : Mets toujours ton casque !
+- `route-cp1` : Les triangles. Trouve trois panneaux en triangle : ils disent attention !
+- `route-cp2` : Les ronds rouges et bleus. Trouve deux panneaux ronds au bord rouge : c’est interdit.
+- `route-cp2-2` : Maintenant, deux ronds bleus : c’est obligatoire.
+- `route-cp3` : Je traverse. Trouve un panneau du passage piéton.
+- `route-cp3-2` : Trouve un stop et arrête-toi vraiment devant lui.
+- `route-ce1-1` : Les carrés bleus. Les carrés bleus renseignent. Trouves-en quatre.
+- `route-ce1-2` : Mon premier rond-point. Va jusqu’au rond-point et fais-en le tour, par la droite.
+- `route-ce1-3` : Le vélo bien garé. Trouve un panneau qui parle des vélos.
+- `route-ce1-3-2` : Va au parking et gare ton vélo dans la place qui brille.
+- `route-ce2-1` : Qui passe en premier ?. Trouve trois panneaux de priorité.
+- `route-ce2-1-2` : Arrête-toi à un stop.
+- `route-ce2-2` : La tournée des parkings. Trouve cinq panneaux que tu n’as pas encore dans ton carnet.
+- `route-ce2-3` : Deux ronds-points. Fais le tour d’un rond-point.
+- `route-ce2-3-2` : Encore un ! Cherche le rond-point suivant.
+- `route-cm1-1` : Sur la moto. À moto, trouve cinq panneaux de danger.
+- `route-cm1-1-2` : Freine et arrête-toi à un stop.
+- `route-cm1-2` : Les vitesses. Trouve les panneaux de vitesse : la zone trente et la limite.
+- `route-cm1-2-2` : Prends un rond-point sans te presser.
+- `route-cm1-3` : La première voiture. Conduis la voiture jusqu’au parking et gare-la.
+- `route-cm2-1` : Le grand trajet. Passe par un rond-point.
+- `route-cm2-1-2` : Trouve six panneaux nouveaux.
+- `route-cm2-1-3` : Termine au parking.
+- `route-cm2-2` : Les services. Trouve où faire le plein, manger et dormir.
+- `route-cm2-2-2` : Gare-toi pour la pause.
+- `route-cm2-3` : La livraison en camion. En camion, prends le rond-point tout doucement.
+- `route-cm2-3-2` : Gare le camion pour livrer les colis.
+- `route-6e-1` : Le copilote. Trouve huit panneaux nouveaux.
+- `route-6e-1-2` : Arrête-toi à un stop.
+- `route-6e-1-3` : Puis un rond-point.
+- `route-6e-2` : Le carnet presque plein. Trouve dix panneaux nouveaux.
+- `route-6e-3` : Le grand examen. Un dernier stop.
+- `route-6e-3-2` : Un dernier rond-point.
+- `route-6e-3-3` : Gare-toi parfaitement.
+- `route-6e-3-4` : Passe l’examen du code, vingt questions !
+- `route-ce2-2-2` : Gare-toi pour la pause.
+
 ## salle (27)
 
 - `salle-ia` : Bienvenue dans la classe de l'I.A. ! Une I.A., c'est quoi ? On mène l'enquête, et on apprend à bien s'en servir, toujours avec un adulte.
@@ -2024,25 +2455,3 @@
 - `avatar-douce-karate` (7 voix) : Hi-ya ! Karaté !
 - `avatar-douce-equilibre` (7 voix) : Je tiens en équilibre.
 - `avatar-douce-elephant` (7 voix) : Pouêt ! Un éléphant !
-
-## anniversaire (8)
-
-- `anniversaire-grandi` : Voici ton super-pouvoir ! Et regarde… ton personnage a grandi !
-- `anniversaire-date` : Quel jour est ton anniversaire ? Demande à un adulte !
-- `rentree-cp` : Le cartable bouclier ! Il te protège.
-- `rentree-ce1` : Le crayon magique ! Tu gagnes les égalités.
-- `rentree-ce2` : La gomme échangeuse ! Elle échange les forces.
-- `rentree-cm1` : La règle d'or ! Ta victoire compte double.
-- `rentree-cm2` : Le compas étoilé ! Il te protège.
-- `rentree-sixieme` : Le globe des savoirs ! Victoire double.
-- `anniversaire-cp` : La bougie bouclier ! Elle te protège.
-- `anniversaire-ce1` : Le ballon géant ! Tu gagnes les égalités.
-- `anniversaire-ce2` : L'arc-en-ciel surprise ! Il échange les forces.
-- `anniversaire-cm1` : Le gâteau double ! Ta victoire compte deux fois.
-- `anniversaire-cm2` : L'étoile des vœux ! Elle veille sur toi.
-- `anniversaire-sixieme` : La couronne de lumière ! Ta victoire compte double.
-
-## saison (2)
-
-- `saison-bilan` : La saison est finie ! Regarde tout ce que tu as réussi.
-- `saison-objectifs` : Voici tes trois objectifs de la saison. Réussis-les, et ta carte passera du bronze à l'argent, puis à l'or !
