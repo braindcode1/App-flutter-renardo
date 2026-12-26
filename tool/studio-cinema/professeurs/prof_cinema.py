@@ -3,6 +3,8 @@ Les entrées sont les 25 GLB autonomes d'export_professeurs.py. Le profil de jeu
 """
 import argparse,zlib,hashlib
 from signatures import *
+from portrait_vivant import preparer as preparer_portrait,sculpter as sculpter_portrait,nez as nez_bruno,matiere as matiere_vivante,finir_sourcils
+from pelages_complexes import hmask as base_herisson,quills,toison,oreilles_laine,museau_laina,nez_laina,nez_pico
 from bouquets import construire as bouquets_brocoli
 from botanique_complexe import fusion,brocoli,champignon,silhouette_complexe
 from atelier_costume import veste
@@ -16,6 +18,7 @@ from pathlib import Path
 
 def make(src,dest,version=9):
  k=src.stem;a=Asset(src);g=a.g;b=Build(a);b.version=version;rng=np.random.default_rng(zlib.crc32(k.encode()));m=mats(a,k,rng,version);f=Face(k,b,m,version);
+ if version>=20:preparer_portrait(f)
  if version>=7:caractere(f)
  if version>=8:autres_especes(f)
  if version>=13:silhouette_complexe(f)
@@ -23,12 +26,19 @@ def make(src,dest,version=9):
  if version>=3:finitions_optiques(f)
  if version>=4:pre(f)
  if version>=11:fusion(f)
+ if version>=18 and f.id=='herisson':base_herisson(f)
+ if version>=19 and f.id=='mouton':museau_laina(f)
+ if version>=20:sculpter_portrait(f)
  if version>=4:full_atlas(f,a);sous_pull(f) if version>=10 else veste(f,src) if version>=9 else vraie_capuche(f,src)
- if version>=16 and f.id=='champignon':garnir_encolure(f,src)
+ if (version>=16 and f.id=='champignon' or version>=17 and f.id=='brocoli' or version>=19):garnir_encolure(f,src)
+ if version>=20:matiere_vivante(f)
  f.head();f.eyes();
- if version<11 or f.animal:f.nose()
+ if version>=22:finir_sourcils(f)
+ if version<11 or f.animal:(nez_bruno(f) if version>=20 and f.id=='ours' else nez_laina(f) if version>=19 and f.id=='mouton' else nez_pico(f) if version>=19 and f.id=='herisson' else f.nose())
  f.mouth();lunettes_v3(f) if version>=3 else f.glasses()
- if f.animal:ears(f);(sculpt_locks if version>=2 else hair)(f,rng)
+ if f.animal:
+  oreilles_laine(f) if version>=18 and f.id=='mouton' else ears(f)
+  (quills if version>=18 and f.id=='herisson' else toison if version>=18 and f.id=='mouton' else sculpt_locks if version>=2 else hair)(f,rng)
  else:
   if version>=14 and f.id=='brocoli':bouquets_brocoli(f,rng)
   elif version>=11 and f.id=='brocoli':brocoli(f,rng)
@@ -54,7 +64,7 @@ def make(src,dest,version=9):
  if version>=9:
   keep &= ~((q[:,1]>-.015)&(np.abs(q[:,0]+.008)<.275)&(q[:,2]>-.204)&(q[:,2]<.33))
  if version>=10:keep=selection_vetement(src)
- if version>=16 and f.id=='champignon':keep=enlever_revers_decoupe(f,q,keep)
+ if (version>=16 and f.id=='champignon' or version>=17 and f.id=='brocoli' or version>=19):keep=enlever_revers_decoupe(f,q,keep)
  I=I[keep];pr['indices']=a.acc(I,'SCALAR',5123,bounds=True,elem=True);g['materials'][pr['material']]['pbrMetallicRoughness']['metallicFactor']=0.; g['materials'][1]['pbrMetallicRoughness']['roughnessFactor']=.76
  # Original tail/backpack remains byte-exact (vertices, skin weights, UVs); only replaced ear, fruit-shell and crown faces are retired.
  acc=next((m for m in g['meshes'] if m['name']=='Accessoires'),None)
@@ -73,5 +83,5 @@ def make(src,dest,version=9):
  g['asset'].setdefault('extras',{})['rikoProfCinema']={'version':int(version),'species':k,'source':hashlib.sha256(src.read_bytes()).hexdigest(),'purpose':'cinematic / not in mobile bundle','clips':18,'morphs':32}
  a.write(dest);print(k,dest.stat().st_size,sum(len(q['primitives']) for q in g['meshes']),'primitives',flush=True)
 if __name__=='__main__':
- arg=argparse.ArgumentParser(description=__doc__);arg.add_argument('debut',type=Path);arg.add_argument('fin',type=Path);arg.add_argument('ids',nargs='*');arg.add_argument('--version',type=int,choices=range(1,17),default=9);p=arg.parse_args();p.fin.mkdir(parents=True,exist_ok=True)
+ arg=argparse.ArgumentParser(description=__doc__);arg.add_argument('debut',type=Path);arg.add_argument('fin',type=Path);arg.add_argument('ids',nargs='*');arg.add_argument('--version',type=int,choices=range(1,23),default=9);p=arg.parse_args();p.fin.mkdir(parents=True,exist_ok=True)
  for k in p.ids or sorted(PROFILES):make(p.debut/(k+'.glb'),p.fin/(k+'.glb'),p.version)

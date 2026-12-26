@@ -55,7 +55,7 @@ class Face:
    if self.id=='poire' or self.id=='pomme':col+=G((x+.27)/.19)[:,None]*G((y-.52)/.25)[:,None]*front[:,None]*[.095,-.038,-.014]
   return np.clip(col,0,1)
  def head(self):
-  p,f,u=sphere(self.geo,139 if self.id=='fraise' and self.V>=7 else 106 if self.id=='fraise' and self.V>=2 else 109 if not self.animal and self.V>=11 else 70,245 if self.id=='fraise' and self.V>=7 else 192 if self.id=='fraise' and self.V>=2 else 198 if not self.animal and self.V>=11 else 128);c=self.headcolor(p)
+  p,f,u=sphere(self.geo,139 if self.id=='fraise' and self.V>=7 else 106 if self.id=='fraise' and self.V>=2 else 109 if (not self.animal and self.V>=11 or self.V>=19 and self.id=='mouton') else 70,245 if self.id=='fraise' and self.V>=7 else 192 if self.id=='fraise' and self.V>=2 else 198 if (not self.animal and self.V>=11 or self.V>=19 and self.id=='mouton') else 128);c=self.headcolor(p)
   # Correctifs localisés, pas de transformation linéaire du crâne ou du haut du buste.
   x,y,z=p.T;front=smooth((z-.105)/.22);q=G((np.abs(x-self.cx)-.190)/.116)*G((y-.383)/.10)*front;mid=G((x-self.cx)/.156)*G((y-.343)/.096)*front
   def dv(a,b,c):return np.stack([a,b,c],-1)

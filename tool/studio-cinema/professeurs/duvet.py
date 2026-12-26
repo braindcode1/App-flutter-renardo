@@ -23,9 +23,11 @@ def hair_bind(ob,mat):
 
 def ajouter(glb,id):
  if id not in AN:return
- rng=np.random.default_rng(zlib.crc32(id.encode())+1958);sc=bpy.context.scene;c=bpy.data.collections.new('GROOM • Duvet et poils de garde éditables');sc.collection.children.link(c);mat=shader();total=0
+ rng=np.random.default_rng(zlib.crc32(id.encode())+1958);sc=bpy.context.scene;c=bpy.data.collections.new('GROOM • Duvet et poils de garde éditables');sc.collection.children.link(c);mat=shader();total=0;film20=any(im.name.startswith('Truffe • dessin des îlots') for im in bpy.data.images)
+ if film20:
+  hair=next(n for n in mat.node_tree.nodes if n.type=='BSDF_HAIR_PRINCIPLED');hair.inputs['Roughness'].default_value=.57;hair.inputs['Radial Roughness'].default_value=.67;hair.inputs['Coat'].default_value=.008
  # Materials matched by prefix, not slot index. GLB importer may split crease vertices, hence sampling actual Blender topology.
- for target,classes,basecount,part in [('visage',['Fourrure courte'],59000,'Pelage du visage'),('Accessoires',['Cartilage doux','Mèches de fourrure sculptées'],14500,'Oreilles et mèches'),('Accessoires',['Mèches de fourrure sculptées'],13000,'Mèches peignées'),('front',['Sourcils velours'],2200,'Sourcils')]:
+ for target,classes,basecount,part in [('visage',['Fourrure courte'],59000,'Pelage du visage'),('Accessoires',['Cartilage doux','Mèches de fourrure sculptées'],14500,'Oreilles et mèches'),('Accessoires',['Mèches de fourrure sculptées'],13000,'Mèches peignées'),('front',['Sourcils velours'],2200,'Sourcils')]+([('Accessoires',['toison crêpée'],24500,'Crêpage de la toison')] if id=='mouton' and any('toison crêpée' in m.name for m in bpy.data.materials) else [])+([('paupieres',['Rebords paupières'],4500,'Duvet des paupières')] if film20 else []):
   obj=next((o for o in bpy.data.objects if o.type=='MESH' and o.data.name==target),None)
   if obj is None and target=='Accessoires':obj=next((o for o in bpy.data.objects if o.type=='MESH' and o.data.name=='Mesh_0'),None)
   if not obj:continue
@@ -38,6 +40,8 @@ def ajouter(glb,id):
    # Whisker shafts also share cartilage material; do not grow hairs on them. Inner pinna gets only fine down.
    valid&=(by>.625)&~((np.abs(bx)<.27)&(by>.77))
   if part=='Mèches peignées':valid&=(by>.77)&(np.abs(bx)<.28)
+  if part=='Duvet des paupières':
+   uv=mesh.uv_layers[0];vt=np.empty((len(uv.data),2),'f4');uv.data.foreach_get('uv',vt.ravel());outward=1.-vt[L,1].mean(1);valid&=(outward>.34)&(outward<.91)
   valid&=(area>1e-6);prob=area*valid
   if prob.sum()<=0:continue
   density=float(os.environ.get('RIKO_PROF_DENSITE','1.85'));K=int(basecount*density*(.81 if id=='mouton' else 1));ix=rng.choice(len(T),K,p=prob/prob.sum());I=T[ix];a=rng.random(K);h=rng.random(K);s=np.sqrt(a);B=np.stack([1-s,s*(1-h),s*h],1);p=np.sum(P[I]*B[:,:,None],axis=1);nr=un(np.sum(N[I]*B[:,:,None],axis=1));faceN=un(ar[ix]);bad=(nr*faceN).sum(1)<0;nr[bad]*=-1
@@ -47,13 +51,23 @@ def ajouter(glb,id):
   if part=='Oreilles et mèches':flow=np.stack([.65*np.sign(xf),.36+0*xf,-.34+1.12*(yf-.68)],1)
   if part=='Mèches peignées':
    fl=-1 if id in ['souris','blaireau','marmotte'] else 1;flow=np.stack([fl*(.52+.22*np.cos(xf*7)),.51+.16*np.sin(xf*8),.22-.68*np.clip((fl*xf+.11)/.34,0,1)],1)
+  if part=='Crêpage de la toison':flow=np.stack([.51*np.sin(xf*7+.3),.31+.25*np.sin(yf*5),-.66+.15*np.cos(xf*10)],1)
+  if part=='Duvet des paupières':flow=np.stack([.21*np.sign(xf),.13+0*xf,np.where(yf>.538,.51,-.47)],1)
   if part=='Sourcils':flow=np.stack([np.sign(xf),-.08+0*xf,.13-.25*np.abs(xf)],1)
   flow=un(flow-nr*np.sum(flow*nr,1)[:,None]);null=np.linalg.norm(flow,axis=1)<.25;flow[null]=un(np.cross(nr[null],np.tile([1.,0.,0.],(null.sum(),1))));tang=un(np.cross(nr,flow));jitter=np.clip(rng.normal(0,.15,K),-.4,.4);flow=un(flow+tang*jitter[:,None]);guard=rng.random(K)<(.072 if part=='Pelage du visage' else .047)
   length=rng.uniform(.31,.67,K) if part=='Pelage du visage' else rng.uniform(.22,.62,K) if part=='Oreilles et mèches' else rng.uniform(.36,.78,K) if part=='Mèches peignées' else rng.uniform(.16,.33,K)
+  if part=='Crêpage de la toison':length=rng.uniform(.28,.65,K)
   if part=='Pelage du visage':
    length*=1-.44*np.exp(-((xf/.21)**2+((yf-.4)/.105)**2))*np.clip((zf-.1)/.2,0,1);length*=1+.30*np.clip(np.abs(xf)/.46,0,1)
+  if film20 and part=='Pelage du visage':
+   zones=np.clip((np.abs(xf)-.15)/.23,0,1)*np.clip((.66-yf)/.25,0,1);length*=1.11+.30*zones
+  if part=='Duvet des paupières':length=rng.uniform(.09,.19,K)
   length*=np.where(guard,rng.uniform(1.38,1.96,K),1.)*1.37
-  rootlift=rng.uniform(.27,.53,K);sidebend=rng.normal(0,.075,K);ts=np.array([0.,.29,.64,1.]);pts=p[:,None]+length[:,None,None]*(flow[:,None]*(ts[None,:,None]*.91)+nr[:,None]*(np.sin(ts[None,:,None]*1.47)*rootlift[:,None,None]) +tang[:,None]*ts[None,:,None]**2*sidebend[:,None,None]);pts-=nr[:,None]*.008
+  rootlift=rng.uniform(.31,.60,K) if film20 and part=='Pelage du visage' else rng.uniform(.27,.53,K);sidebend=rng.normal(0,.075,K);ts=np.array([0.,.29,.64,1.]);pts=p[:,None]+length[:,None,None]*(flow[:,None]*(ts[None,:,None]*.91)+nr[:,None]*(np.sin(ts[None,:,None]*1.47)*rootlift[:,None,None]) +tang[:,None]*ts[None,:,None]**2*sidebend[:,None,None]);pts-=nr[:,None]*.008
+  if film20 and part=='Pelage du visage':
+   clump=np.sin(18*xf+9*yf+2.7*np.sin(yf*11))*rng.uniform(.04,.12,K);pts+=tang[:,None]*length[:,None,None]*clump[:,None,None]*ts[None,:,None]**1.4
+  if part=='Crêpage de la toison':
+   phase=rng.uniform(-np.pi,np.pi,K);amp=length*rng.uniform(.09,.18,K);pts+=tang[:,None]*amp[:,None,None]*(np.sin(2.4*np.pi*ts[None,:]+phase[:,None])-np.sin(phase[:,None]))[:,:,None]*ts[None,:,None]
   # Express every real point in triangle barycentric coords + its local signed normal distance; stable under facial/rig deformation.
   e1=P[I[:,1]]-P[I[:,0]];e2=P[I[:,2]]-P[I[:,0]];rel=pts-P[I[:,0]][:,None];d00=(e1*e1).sum(1);d01=(e1*e2).sum(1);d11=(e2*e2).sum(1);d20=(rel*e1[:,None]).sum(2);d21=(rel*e2[:,None]).sum(2);den=np.maximum(d00*d11-d01**2,1e-12);w1=(d11[:,None]*d20-d01[:,None]*d21)/den[:,None];w2=(d00[:,None]*d21-d01[:,None]*d20)/den[:,None];bary=np.stack([1-w1-w2,w1,w2],-1);hh=(rel*faceN[:,None]).sum(2)
   # Sample artist-authored coat colours as linear values, never flat brown/white across all species.
@@ -61,7 +75,7 @@ def ajouter(glb,id):
   if att:
    cv=np.empty((len(att.data),4),np.float32);att.data.foreach_get('color',cv.ravel());q=cv[I if att.domain=='POINT' else L[ix],:3];col=(q*B[:,:,None]).sum(1)
   else:col=np.tile([.29,.19,.11],(K,1))
-  cvar=np.clip(rng.lognormal(-.008,.09,K),.73,1.32);col=np.clip(col*cvar[:,None],.003,1.);colors=np.clip(col[:,None]*(.82+.24*ts)[None,:,None],0,1);colors=np.concatenate([colors,np.ones((K,4,1))],axis=2).astype('f4');r0=rng.uniform(.013,.023,K) if part=='Pelage du visage' else rng.uniform(.011,.019,K);rad=r0[:,None]*np.array([.74,1.,.68,.052])[None,:];curve=bpy.data.hair_curves.new(part);curve.add_curves([4]*K);curve.attributes['position'].data.foreach_set('vector',pts.astype('f4').ravel());curve.attributes.new('radius','FLOAT','POINT').data.foreach_set('value',rad.astype('f4').ravel());curve.color_attributes.new(name='TeinteRacine',type='BYTE_COLOR',domain='POINT').data.foreach_set('color',colors.ravel())
+  cvar=np.clip(rng.lognormal(-.008,.09,K),.73,1.32);col=np.clip(col*cvar[:,None],.003,1.);colors=np.clip(col[:,None]*(.82+.24*ts)[None,:,None],0,1);colors=np.concatenate([colors,np.ones((K,4,1))],axis=2).astype('f4');r0=rng.uniform(.013,.023,K) if part=='Pelage du visage' else rng.uniform(.011,.019,K);r0*=1.28 if film20 and part=='Pelage du visage' else .58 if part=='Duvet des paupières' else 1.;rad=r0[:,None]*np.array([.74,1.,.68,.052])[None,:];curve=bpy.data.hair_curves.new(part);curve.add_curves([4]*K);curve.attributes['position'].data.foreach_set('vector',pts.astype('f4').ravel());curve.attributes.new('radius','FLOAT','POINT').data.foreach_set('value',rad.astype('f4').ravel());curve.color_attributes.new(name='TeinteRacine',type='BYTE_COLOR',domain='POINT').data.foreach_set('color',colors.ravel())
   for v in range(3):curve.attributes.new('Triangle'+str(v),'INT','POINT').data.foreach_set('value',np.repeat(I[:,v],4).astype('i4'))
   curve.attributes.new('AncrageBarycentrique','FLOAT_VECTOR','POINT').data.foreach_set('vector',bary.astype('f4').ravel());curve.attributes.new('EcartNormal','FLOAT','POINT').data.foreach_set('value',hh.astype('f4').ravel());curve.materials.append(mat);co=bpy.data.objects.new(part,curve);c.objects.link(co);co.parent=obj.parent;co.matrix_parent_inverse=obj.matrix_parent_inverse.copy();co.matrix_basis=obj.matrix_basis.copy();mod=co.modifiers.new('Racines attachées au visage animé','NODES');mod.node_group=hair_bind(obj,mat);co['Riko_Fibres']=K;co['Riko_Surface_Suivie']=obj.name;co['Riko_Points_Par_Fibre']=4;total+=K;print('RIKO_PROF_GROOM',id,part,K,'fibres',flush=True)
  sc['Riko_Prof_Fibres']=total;sc['Riko_Prof_Groom']='Hair Curves natifs / triangles et déport normal après skin et shape keys';print('RIKO_PROF_GROOM_TOTAL',id,total,flush=True)

@@ -6,6 +6,10 @@ from pathlib import Path
 import bpy,numpy as np
 from mathutils import Vector
 ap=argparse.ArgumentParser();ap.add_argument('glb',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--views',default='3q');ap.add_argument('--size',type=int,default=540);ap.add_argument('--samples',type=int,default=24);ap.add_argument('--native',action='store_true');ap.add_argument('--save',action='store_true');ap.add_argument('--blenddir',type=Path);ap.add_argument('--nofur',action='store_true');ap.add_argument('--pose',default='neutre');ap.add_argument('--verify',action='store_true');args=ap.parse_args(sys.argv[sys.argv.index('--')+1:]);name=args.glb.stem;out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
+_entree_temporaire=None
+if not args.glb.is_file():
+ import importlib.util,atexit
+ ss=Path(__file__).with_name('entree_archivee.py');sp=importlib.util.spec_from_file_location('riko_entree_archivee',ss);arc=importlib.util.module_from_spec(sp);sp.loader.exec_module(arc);args.glb,_entree_temporaire=arc.resoudre(args.glb);atexit.register(_entree_temporaire.cleanup)
 bpy.ops.wm.read_factory_settings(use_empty=True);bpy.ops.import_scene.gltf(filepath=str(args.glb.resolve()));arm=next(o for o in bpy.data.objects if o.type=='ARMATURE');sc=bpy.context.scene
 # Blender uses auxiliary mesh(es) for bone custom-shapes. Never include these in renders.
 for o in bpy.data.objects:
@@ -53,7 +57,7 @@ if args.native:
   if p is None:continue
   if 'Peau organique' in mat.name or 'Rebords' in mat.name or 'Cartilage' in mat.name or 'Nez satiné' in mat.name:
    p.subsurface_method='RANDOM_WALK';p.inputs['Subsurface Weight'].default_value=.135 if 'Peau' in mat.name else .095;p.inputs['Subsurface Radius'].default_value=(1,.46,.25);p.inputs['Subsurface Scale'].default_value=.0035
-  if 'Material_0'==mat.name or 'Capuche en jersey' in mat.name:p.inputs['Sheen Weight'].default_value=.24;p.inputs['Sheen Roughness'].default_value=.77
+  if 'Material_0'==mat.name or 'Capuche en jersey' in mat.name or ('Parementure' in mat.name and 'Champi' not in mat.name) or 'Jersey intérieur assorti' in mat.name:p.inputs['Sheen Weight'].default_value=.24;p.inputs['Sheen Roughness'].default_value=.77
   if 'Fourrure' in mat.name or 'Mèches' in mat.name or 'Sourcils' in mat.name:p.inputs['Sheen Weight'].default_value=.23;p.inputs['Sheen Roughness'].default_value=.7
   if 'Cornée' in mat.name:p.inputs['IOR'].default_value=1.376;p.inputs['Coat Roughness'].default_value=.13
  import importlib.util

@@ -34,9 +34,12 @@ def vrais_akenes(f):
   n=normal(f,d);p=f.geo(*d);dv=np.array([0.,1.,0.]);vv=normalize(dv-n*(n@dv));u=normalize(np.cross(vv,n));tilt=.20*np.sin(i*2.37);b=normalize(vv+u*tilt);a=normalize(np.cross(b,n))
   # Recessed at one end, proud but never detached at the tapered end of the achene.
   g=sphere(lambda x,y,z:p+(x*r*(.71+.105*y))[...,None]*a+(y*r*1.35)[...,None]*b+(.0027+.0046*z+.0019*y)[...,None]*n,12,22)
-  px=g[0];rel=(px-p);Y=rel@b/(r*1.35);X=rel@a/(r*.71);nut=rgb('e3b454')*(.95+.065*np.sin(i*2.27));C=np.broadcast_to(nut,(len(px),3)).copy()*(1+.095*Y[:,None]);groove=np.exp(-((X-.18)/.21)**2-((Y+.02)/.77)**2);C*=1-.15*groove[:,None];f.b.add('Accessoires-HD',f.m['seed'],g,np.clip(C,0,1))
+  px=g[0];rel=(px-p);Y=rel@b/(r*1.35);X=rel@a/(r*.71);nut=(rgb(('dfb361','d8aa59','dac075','c69455','cfac69','cb9555')[i%6])*(.94+.08*np.sin(i*2.27)) if f.V>=21 else rgb('e3b454')*(.95+.065*np.sin(i*2.27)));C=np.broadcast_to(nut,(len(px),3)).copy()*(1+.095*Y[:,None]);groove=np.exp(-((X-.18)/.21)**2-((Y+.02)/.77)**2);C*=1-.15*groove[:,None];f.b.add('Accessoires-HD',f.m['seed'],g,np.clip(C,0,1))
 
 def calice(f,rng):
+ if f.V>=21 and f.id=='fraise':
+  from croissance_organique import port_fraise
+  return port_fraise(f,rng)
  from silhouettes import lock
  green=rgb({'fraise':'447632','tomate':'4d7835','aubergine':'476d40'}[f.id]);nn={'fraise':8,'tomate':6,'aubergine':5}[f.id];m=f.m['leaf'];U=np.array([0.,1.,0.]);origin=f.geo(0,1,0);base=origin+.002*U
  for j in range(nn):

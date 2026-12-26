@@ -23,6 +23,11 @@ def fusion(f):
    col=flatcol(p);x,y,z=p.T;th=np.arctan2(x-f.cx,z-f.cz);v=(y-f.cy)/f.ry
    if isbroc:
     line=np.maximum(0,np.cos(9*th+.5*np.sin(v*2)+.32))**5;higher=smooth((v-.14)/.64);col=mix(col,np.broadcast_to(rgb('6d9658'),col.shape),.42*higher);col*=1+.070*line[:,None]*(.2+.8*higher[:,None]);
+    if f.V>=18:
+     rib=0*v
+     for n in range(8):
+      ang=n*2*np.pi/8+.30+.13*np.sin(4.4*n)+.16*v*np.sin(n+.1);dv=np.arctan2(np.sin(th-ang),np.cos(th-ang));hi=smooth((v-(.15+.09*np.cos(1.81*n)))/.62);rib+=np.exp(-(dv/(.13+.057*hi))**2)*hi
+     col=mix(col,np.broadcast_to(rgb('a6b981'),col.shape),.24*np.clip(rib,0,1))
    else:
     # Cicatrice de voile pigmentée, ni anneau séparé ni bord surélevé.
     scar=np.exp(-((v-(.60+.044*np.cos(6*th+.6)+.016*np.sin(19*th)))/.026)**2)*(.48+.25*np.sin(th*5)+.2*np.sin(th*9+.5));col*=1-.074*scar[:,None]
@@ -39,6 +44,9 @@ def fusion(f):
   f.factors=fa
 
 def legume_matiere(f,id):
+ if f.V>=17:
+  from epidermes import matiere
+  return matiere(f,id)
  a=f.b.a;rng=np.random.default_rng(8826 if id=='brocoli' else 1935);H=W=384;yy,xx=np.mgrid[:H,:W];n=rng.normal(size=(H,W));g=gaussian_filter(n,1.1,mode='wrap');g=(g-g.mean())/(g.std()+1e-8);p=gaussian_filter(n,(2.75,.65),mode='wrap');p/=p.std();h=(.39*g+.23*n if id=='brocoli' else .23*p+.10*g);dy,dx=np.gradient(h);N=normalize(np.stack([-dx,-dy,np.ones_like(h)],-1));im=lambda v:Image.fromarray(np.uint8(np.clip(v,0,1)*255+.5));nr=a.image('Biologie • '+id+' • microrelief',im(N*.5+.5));rough=np.clip((.76 if id=='brocoli' else .65)+.043*g,.43,.98);rt=a.image('Biologie • '+id+' • rugosité',im(np.stack([np.ones_like(g),rough,0*g],-1)),True);return a.mat('HD • '+('Bourgeons de brassica imbriqués' if id=='brocoli' else 'Cuticule et lamelles de champignon'),rough=1.,normalTex=(nr,.53 if id=='brocoli' else .37),orm=rt,double=True)
 def brocoli(f,rng):
  # Entire crown = one continuous triangulated surface. Three scales: branch heads > lobes > flower buds.
@@ -84,7 +92,15 @@ def silhouette_complexe(f):
    w=np.array([0,.31,.48,.62,.72,.81,.875,.89,.86,.92,.93,.74,0]) if broc else np.array([0,.35,.60,.77,.83,.827,.839,.81,.775,.855,.94,.81,0])
   fn=PchipInterpolator(v,w)
   def profile(y,t):
-   y=np.asarray(y);rad=fn(np.clip(y,-1,1));rad=np.where(y<-.956,w[1]*np.sqrt(np.clip((y+1)/.044,0,1)),rad);rad=np.where(y>.962,w[-2]*np.sqrt(np.clip((1-y)/.038,0,1)),rad);r=rad/np.sqrt(np.maximum(.000002,1-y*y));grain=(.017 if broc else .009)*np.cos((7 if broc else 6)*t+.18*y)*(.36+.64*smooth((y-.06)/.7));return r*(1+grain+.017*np.sin(t+.5)),r*(1+.48*grain)
+   y=np.asarray(y);rad=fn(np.clip(y,-1,1));rad=np.where(y<-.956,w[1]*np.sqrt(np.clip((y+1)/.044,0,1)),rad);rad=np.where(y>.962,w[-2]*np.sqrt(np.clip((1-y)/.038,0,1)),rad);r=rad/np.sqrt(np.maximum(.000002,1-y*y));grain=(.017 if broc else .009)*np.cos((7 if broc else 6)*t+.18*y)*(.36+.64*smooth((y-.06)/.7));
+   if broc and f.V>=17:
+    # The anterior branch roots now grow FROM the continuous skin/morph surface; no perched geometry at the forehead.
+    rib=0*t;fork=0*t
+    for n in range(8):
+     angle=n*2*np.pi/8+.30+.13*np.sin(4.4*n)+.16*y*np.sin(n+.1);d=np.arctan2(np.sin(t-angle),np.cos(t-angle));V=smooth((y-(.15+.09*np.cos(1.81*n)))/.62);rib+=np.exp(-(d/(.215+.060*V))**2)*V
+     for side in (-1,1):fork+=np.exp(-((d-side*.18*smooth((y-.63)/.32))/.092)**2)*smooth((y-.56)/.36)
+    grain+=(.168 if f.V>=18 else .091)*rib+(.074 if f.V>=18 else .034)*fork
+   return r*(1+grain+.017*np.sin(t+.5)),r*(1+(.88 if broc and f.V>=17 else .48)*grain)
   f.factors=profile
  elif typ=='aubergine':
   f.rx=.440;f.ry=.491;f.base=rgb('5f356c');f.muzzle=rgb('97648c');old=f.factors

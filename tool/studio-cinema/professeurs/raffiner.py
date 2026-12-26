@@ -19,12 +19,15 @@ def neck(f):
  p,t,u=sphere(fn,22,44);s=smooth((p[:,1]-.044)/.157);j=np.zeros((len(p),4),'u1');w=np.zeros((len(p),4),np.float32);j[:,0]=4;j[:,1]=5;w[:,0]=1-s;w[:,1]=s;j[w<1e-8]=0;c=f.headcolor(p)*.93;f.b.add('Accessoires-HD',f.m['head'],(p,t,u*2),c,node=(j,w))
 def seed_dirs(f):
  rng=np.random.default_rng(349);dirs=[];rad=[]
- for li,l in enumerate(np.linspace(-1.105,1.185,11)):
-  nn=max(8,round(25*np.cos(l)));alpha=(li%2)*pi/nn
+ for li,l in enumerate(np.linspace(-1.145 if f.V>=21 else -1.105,1.245 if f.V>=21 else 1.185,14 if f.V>=21 else 11)):
+  nn=max(8,round((29 if f.V>=21 else 25)*np.cos(l)));alpha=(li%2)*pi/nn
   for theta in np.arange(nn)*2*pi/nn+alpha:
    th=theta+rng.uniform(-.041,.041);ll=l+rng.uniform(-.025,.025);d=np.array([np.sin(th)*np.cos(ll),np.sin(ll),np.cos(th)*np.cos(ll)]);p=f.geo_base(*d);x,y,z=p
-   if z>.085 and .215<y<.737 and abs(x-f.cx)<(.249 if f.V>=7 else .291):continue
-   dirs.append(d);rad.append(rng.uniform(.0105,.0153) if f.V>=7 else rng.uniform(.0072,.0105))
+   if f.V>=21:
+    xx=abs(x-f.cx);oeil=((xx-f.ex)/.138)**2+((y-f.ey)/.103)**2;ligne=f.mx+.037*min(1,(xx/.144)**2);bouche=(xx<.146 and abs(y-ligne)<.053);centre=(xx<.064 and .385<y<.491)
+    if z>.085 and (oeil<1.14 or bouche or centre):continue
+   elif z>.085 and .215<y<.737 and abs(x-f.cx)<(.249 if f.V>=7 else .291):continue
+   dirs.append(d);rad.append(rng.uniform(.0082,.0123) if f.V>=21 else rng.uniform(.0105,.0153) if f.V>=7 else rng.uniform(.0072,.0105))
  return np.array(dirs),np.array(rad)
 def refine(f):
  f.mw=.147 if f.animal else .127
@@ -87,9 +90,9 @@ def finitions_optiques(f):
 def lunettes_v3(f):
  # Check clearance against the actual scalloped cheek/eyelid volume all around the rim, not against a plane.
  for sd in (-1,1):
-  ec=f.cx+sd*f.ex;rx=.152 if f.animal else .148;ry=.148;v=np.linspace(0,2*pi,100);X=ec+rx*np.cos(v);Y=f.ey-.004+ry*np.sin(v);base=f.eyez(sd,ec,f.ey)+.020;plane=base-sd*(X-ec)*.34-(Y-f.ey)*.08-.018*np.cos(v)**2;surface=f.surf(X,Y)+.014;Z=(plane+surface+np.sqrt((plane-surface)**2+.006**2))/2;g=tube(np.stack([X,Y,Z+.0025*(f.V>=7)],-1),(.0124 if f.V>=7 else .0081)+.001*np.sin(v+.06),.0105 if f.V>=7 else .0079,12);f.b.add('Accessoires-HD',f.m['frame'],g)
+  ec=f.cx+sd*f.ex;rx=(.143 if f.animal else .142) if f.V>=22 else .152 if f.animal else .148;ry=(.126 if f.animal else .129) if f.V>=22 else .148;lev=.0075 if f.V>=22 else -.004;v=np.linspace(0,2*pi,100);X=ec+rx*np.cos(v);Y=f.ey+lev+ry*np.sin(v);base=f.eyez(sd,ec,f.ey)+.020;plane=base-sd*(X-ec)*.34-(Y-f.ey)*.08-.018*np.cos(v)**2;surface=f.surf(X,Y)+.014;Z=(plane+surface+np.sqrt((plane-surface)**2+.006**2))/2;g=tube(np.stack([X,Y,Z+.0025*(f.V>=7)],-1),(.0094+.00175*(.5+.5*np.sin(v)) if f.V>=22 else .0124 if f.V>=7 else .0081)+.001*np.sin(v+.06),.0085 if f.V>=22 else .0105 if f.V>=7 else .0079,12);f.b.add('Accessoires-HD',f.m['frame'],g)
   # Retain form continuity into the hinges and follow the actual outer skull until the ear.
-  x0=ec+sd*rx;y0=f.ey-.004;z0=float(Z[0 if sd>0 else len(v)//2]);t=np.linspace(0,1,55);Y=y0+.060*np.sin(t*pi*.8)-.008*t*t;Z=z0-.535*t;v=(Y-f.cy)/f.ry;height=np.sqrt(np.maximum(.001,1-v*v));ang=np.arccos(np.clip((Z-f.cz)/(f.rz*height),-1,1));ww,dd=f.factors(v,sd*ang);margin=(.007-.013*smooth((t-.58)/.40)) if f.V>=4 else np.minimum(.037,.016+.035*np.pi*t);Xs=f.cx+sd*(f.rx*height*ww*np.sin(ang)+margin);round0=x0+sd*((.073 if f.V>=4 else .135)*np.sin(np.pi*t/2));X=f.cx+sd*np.maximum(sd*(round0-f.cx),sd*(Xs-f.cx));X=(1-smooth(t/.25))*round0+smooth(t/.25)*X;ra=.0068+.0015*(1-t);f.b.add('Accessoires-HD',f.m['frame'],tube(np.stack([X,Y,Z],-1),ra,ra*.85,10));f.b.add('Accessoires-HD',f.m['gold'],bulb([x0+sd*.003,y0,z0],[.0084,.0055,.0067],11,16))
+  x0=ec+sd*rx;y0=f.ey+lev;z0=float(Z[0 if sd>0 else len(v)//2]);t=np.linspace(0,1,55);Y=y0+.060*np.sin(t*pi*.8)-.008*t*t;Z=z0-.535*t;v=(Y-f.cy)/f.ry;height=np.sqrt(np.maximum(.001,1-v*v));ang=np.arccos(np.clip((Z-f.cz)/(f.rz*height),-1,1));ww,dd=f.factors(v,sd*ang);margin=(.007-.013*smooth((t-.58)/.40)) if f.V>=4 else np.minimum(.037,.016+.035*np.pi*t);Xs=f.cx+sd*(f.rx*height*ww*np.sin(ang)+margin);round0=x0+sd*((.073 if f.V>=4 else .135)*np.sin(np.pi*t/2));X=f.cx+sd*np.maximum(sd*(round0-f.cx),sd*(Xs-f.cx));X=(1-smooth(t/.25))*round0+smooth(t/.25)*X;ra=.0068+.0015*(1-t);f.b.add('Accessoires-HD',f.m['frame'],tube(np.stack([X,Y,Z],-1),ra,ra*.85,10));f.b.add('Accessoires-HD',f.m['gold'],bulb([x0+sd*.003,y0,z0],[.0084,.0055,.0067],11,16))
   # Tear duct pigment sits at the medial commissure, never inside the pupil.
   x=ec-sd*.109;yt,yb=f.aperture(sd,np.array([-sd*.978]));yy=float((yt[0]+yb[0])*.5);zz=f.eyez(sd,x,yy)+.0015;g=bulb([x,yy,zz],[.0082,.0038,.0030],10,16);f.b.add('Accessoires-HD',f.m['ear'],g,np.clip(f.base*.30+rgb('c18c82')*.65,0,1))
- t=np.linspace(-1,1,37);X=f.cx+t*(f.ex-(.152 if f.animal else .148)+.005);Y=f.ey+.015+.015*(1-t*t);Z=np.maximum(f.eyez(1,f.cx+f.ex,f.ey)+.022+.152*.34-.019-.011*(1-t*t),f.surf(X,Y)+.012);f.b.add('Accessoires-HD',f.m['frame'],tube(np.stack([X,Y,Z],-1),.0068,.0068,10))
+ t=np.linspace(-1,1,37);X=f.cx+t*(f.ex-rx+.005);Y=f.ey+(.024 if f.V>=22 else .015)+.015*(1-t*t);Z=np.maximum(f.eyez(1,f.cx+f.ex,f.ey)+.022+rx*.34-.019-.011*(1-t*t),f.surf(X,Y)+.012);f.b.add('Accessoires-HD',f.m['frame'],tube(np.stack([X,Y,Z],-1),.0068,.0068,10))

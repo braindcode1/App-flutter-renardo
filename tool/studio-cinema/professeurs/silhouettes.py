@@ -6,10 +6,12 @@ def earweights(p,side,y0,dy):
 def ears(face):
  f=face;id=f.id;b=f.b;m=f.m;point=id in ['chat','loup','ecureuil','faon'];R=.163 if id=='souris' else .124 if id not in ['chat','loup','faon'] else .151;H=.193 if id=='souris' else .221 if point else .132
  if f.V>=7:R*=1.22 if id in ["souris","ours","castor"] else 1.10;H*=1.28 if id in ["souris","ours","castor"] else 1.13
+ if f.V>=18 and id=='herisson':R*=.77;H*=.76
+ if f.V>=20 and id=='ours':R*=.93;H*=.83
  for side in (-1,1):
-  y0=.732 if point else .771 if id=='souris' else .773;y0+=.046 if f.V>=7 else 0;cx=f.cx+side*(.326 if id=='souris' else .335 if not point else .320);cz=.078 if f.V>=7 else .038;T,V=np.meshgrid(np.linspace(-pi,pi,69),np.linspace(.003,1.,27));cs=np.cos(T);ss=np.sin(T); taper=.97-.56*((ss+1)*.5)**1.4 if point else 1+.08*ss
+  y0=.732 if point else .771 if id=='souris' else .773;y0+=.046 if f.V>=7 else 0;y0-=.073 if f.V>=18 and id=='herisson' else 0;cx=f.cx+side*(.326 if id=='souris' else .335 if not point else .320);cz=.078 if f.V>=7 else .038;T,V=np.meshgrid(np.linspace(-pi,pi,69),np.linspace(.003,1.,27));cs=np.cos(T);ss=np.sin(T); taper=.97-.56*((ss+1)*.5)**1.4 if point else 1+.08*ss
   X=cx+R*cs*V*taper+side*H*(.63 if id=='faon' and f.V>=4 else .26)*ss*V;Y=y0+H*ss*V; outer=.043+.043*np.exp(-((V-.84)/.13)**2)+.018*V;Z=cz+outer-side*.19*(X-cx)-.013*(Y-y0)/H;P=np.stack([X,Y,Z],-1).reshape(-1,3);F=grid(*V.shape,rev=True);U=np.stack([(T+pi)/(2*pi)*2,V*2],-1).reshape(-1,2)
-  col=np.broadcast_to(f.base,(len(P),3)).copy();cart=rgb('cf9290') if id=='souris' else rgb('c18c7d') if id in ['chat','loup'] else rgb('bb8b73');cc=(1-smooth((V-.68)/.19))*(.85+.11*(1-V));col=mix(col,np.broadcast_to(cart,col.shape),cc.ravel());j=earweights(P,side,y0-H,H*2);b.add('Accessoires-HD',m['ear'],(P,F,U),col,node=j)
+  col=np.broadcast_to(f.base,(len(P),3)).copy();cart=rgb('cf9290') if id=='souris' else rgb('b47e71') if f.V>=20 and id=='ours' else rgb('c18c7d') if id in ['chat','loup'] else rgb('bb8b73');cc=(1-smooth((V-.68)/.19))*(.85+.11*(1-V));col=mix(col,np.broadcast_to(cart,col.shape),cc.ravel());j=earweights(P,side,y0-H,H*2);b.add('Accessoires-HD',m['ear'],(P,F,U),col,node=j)
   K=np.linspace(0,1,13)[:,None];x=cx+(X[-1]-cx)*(1-.998*K);y=y0+(Y[-1]-y0)*(1-.998*K);z=Z[-1][None,:]-.070*np.sin(K*pi/2)*(.6+.4*np.cos(K*pi/2));pp=np.stack([x,y,z],-1).reshape(-1,3);uv=np.stack(np.broadcast_arrays((T[0:1]+pi)/(2*pi),K),-1).reshape(-1,2);b.add('Accessoires-HD',m['hair'],(pp,grid(*x.shape,rev=True),uv),f.base,node=earweights(pp,side,y0-H,H*2))
   # inner cartilage ridge, nested into the ear cup not a separate pink disc
   t=np.linspace(-.9,.85,42);X=cx+side*R*(.17+.19*t*t);Y=y0+H*t*.57;Z=cz+.047+ .013*(1-t*t)-side*.19*(X-cx);rad=.002+.008*(1-t*t);geo=tube(np.stack([X,Y,Z],-1),rad,rad*.58,8);b.add('Accessoires-HD',m['ear'],geo,cart*1.04,node=earweights(geo[0],side,y0-H,H*2))

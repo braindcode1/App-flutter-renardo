@@ -41,7 +41,9 @@ def construire(f,rng):
   # Smaller flower-head lobes rise out of each main bouquet, all fused geometrically.
   for j in range(7):
    th=j*2*pi/7+rng.uniform(-.26,.26);rad=rng.uniform(.45,.79);phi=rng.uniform(.42,.77);c=ct+rr*np.array([rad*np.sin(th),phi,rad*np.cos(th)]);dv=rng.uniform(.031,.050);add(c,np.array([dv*1.04,dv*.86,dv]),.017)
- P,F,N=iso(field,ax);tri=P[F];area=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1);height=(tri[:,0,1]-Y);prob=area*np.clip(.34+3*(height+.093),.10,1.35);K=4100;ix=rng.choice(len(F),K,p=prob/prob.sum());a=np.sqrt(rng.random(K));b=rng.random(K);B=np.stack([1-a,a*(1-b),a*b],1);buds=(P[F[ix]]*B[:,:,None]).sum(1);tr=cKDTree(buds);dist,ci=tr.query(P,k=4);width=rng.uniform(.010,.018,K);amp=rng.uniform(.0028,.0068,K);ww=np.exp(-1.35*(dist/width[ci])**2);small=(amp[ci]*ww).sum(1);pollen=(rng.uniform(-.23,.29,K)[ci]*ww).sum(1);mask=smooth((P[:,1]-(Y-.094))/.128);H=np.clip(small,0,.0122)*(.51+.49*mask);P=P+N*H[:,None];hgt=(P[:,1]-Y);value=np.clip(.07+.44*smooth((hgt+.068)/.175)+H*21+pollen*.18+.09*N[:,1],0,.94);base=np.broadcast_to(rgb('294d37'),(len(value),3));tips=np.broadcast_to(rgb('638b46'),base.shape);col=mix(base,tips,value);under=(1-smooth((hgt+.092)/.086))*(1-smooth((N[:,1]+.60)/.90));col=mix(col,np.broadcast_to(rgb('64905a'),base.shape),.75*under);uv=np.stack([(P[:,0]*1.3+P[:,2]*.75)*8,P[:,1]*9],1);
+ P,F,N=iso(field,ax);tri=P[F];area=np.linalg.norm(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]),axis=1);height=(tri[:,0,1]-Y);prob=area*np.clip(.34+3*(height+.093),.10,1.35);K=4100;ix=rng.choice(len(F),K,p=prob/prob.sum());a=np.sqrt(rng.random(K));b=rng.random(K);B=np.stack([1-a,a*(1-b),a*b],1);buds=(P[F[ix]]*B[:,:,None]).sum(1);tr=cKDTree(buds);dist,ci=tr.query(P,k=4);width=rng.uniform(.010,.018,K);amp=rng.uniform(.0028,.0068,K);ww=np.exp(-1.35*(dist/width[ci])**2);small=(amp[ci]*ww).sum(1);pollen=(rng.uniform(-.23,.29,K)[ci]*ww).sum(1);mask=smooth((P[:,1]-(Y-.094))/.128);H=np.clip(small,0,.0122)*(.51+.49*mask);P=P+N*H[:,None];hgt=(P[:,1]-Y);value=np.clip(.07+.44*smooth((hgt+.068)/.175)+H*21+pollen*.18+.09*N[:,1],0,.94);
+ if f.V>=17:value=np.clip(.112+.19*smooth((hgt+.068)/.175)+.31*np.max(ww,axis=1)+pollen*.18+.076*N[:,1],0,.90)
+ base=np.broadcast_to(rgb('284b3a' if f.V>=17 else '294d37'),(len(value),3));tips=np.broadcast_to(rgb('689058' if f.V>=17 else '638b46'),base.shape);col=mix(base,tips,value);under=(1-smooth((hgt+.092)/.086))*(1-smooth((N[:,1]+.60)/.90));col=mix(col,np.broadcast_to(rgb('64905a'),base.shape),.75*under);uv=np.stack([(P[:,0]*1.3+P[:,2]*.75)*8,P[:,1]*9],1);
  if f.V>=16:
   # Les tétraèdres de l’isovaleur peuvent avoir une quasi-aire de 1e-12 :
   # en ce point seul, la normale du champ continu est mieux conditionnée que la somme des aires du maillage discret.
@@ -49,10 +51,12 @@ def construire(f,rng):
  else:f.b.add('Accessoires-HD',m,(P,F,uv),np.clip(col,0,1))
  # Short anatomical forks connect deep inside the stalk and each peripheral cluster. Foreground forks are concealed, not disconnected rods.
  for j,(end,rr) in enumerate(zip(cs[6:],rs[6:])):
-  v=end-[x0,Y,z0];th=np.arctan2(v[0],v[2]);vis=np.cos(th);high=(.698+.028*max(0,vis) if f.V>=15 else .761+.053*max(0,vis));frac=np.clip((high-f.cy)/f.ry,-.97,.97);ds=np.sqrt(1-frac*frac);surface=f.geo(ds*np.sin(th),frac,ds*np.cos(th));inside=np.array([x0+(surface[0]-x0)*(.905 if f.V>=15 else .81),high-.018,z0+(surface[2]-z0)*(.905 if f.V>=15 else .81)]);E=end+np.array([.0,-rr[1]*.31,0]);t=np.linspace(0,1,25);q=inside+(E-inside)*t[:,None];q[:,0]+=.009*np.sin(th)*np.sin(pi*t);q[:,1]+=.008*np.sin(pi*t);
+  v=end-[x0,Y,z0];th=np.arctan2(v[0],v[2]);vis=np.cos(th);
+  if f.V>=17 and vis>(.29 if f.V>=18 else -.21):continue # Foreground forks are integrated into the stalk, never light green floating fingers.
+  high=(.698+.028*max(0,vis) if f.V>=15 else .761+.053*max(0,vis));frac=np.clip((high-f.cy)/f.ry,-.97,.97);ds=np.sqrt(1-frac*frac);surface=f.geo(ds*np.sin(th),frac,ds*np.cos(th));inside=np.array([x0+(surface[0]-x0)*(.905 if f.V>=15 else .81),high-.018,z0+(surface[2]-z0)*(.905 if f.V>=15 else .81)]);E=end+np.array([.0,-rr[1]*.31,0]);t=np.linspace(0,1,25);q=inside+(E-inside)*t[:,None];q[:,0]+=.009*np.sin(th)*np.sin(pi*t);q[:,1]+=.008*np.sin(pi*t);
   if f.V>=15:
    # Nervure souple, enchâssée dans le front sur la moitié de son trajet, puis soudée sous un bouquet.
-   bulge=.066*np.sin(pi*t)**.77;q[:,0]+=np.sin(th)*bulge;q[:,2]+=np.cos(th)*bulge*.83
-  rad=((.054-.030*t) if f.V>=15 else (.034-.014*t))*(1-.20*max(0,vis));g=tube(q,rad,rad*.81,11);c=np.array([rgb('85a665')*(1-ti)+rgb('5f8955')*ti for ti in np.repeat(t,12)]);f.b.add('Accessoires-HD',f.m['leaf'],g,c)
+   bulge=(.041 if f.V>=18 else .066)*np.sin(pi*t)**.77;q[:,0]+=np.sin(th)*bulge;q[:,2]+=np.cos(th)*bulge*.83
+  rad=((.040-.019*t) if f.V>=18 else (.054-.030*t) if f.V>=15 else (.034-.014*t))*(1-.20*max(0,vis));g=tube(q,rad,rad*.81,11);c=np.array([rgb('85a665')*(1-ti)+rgb('5f8955')*ti for ti in np.repeat(t,12)]);f.b.add('Accessoires-HD',f.m['leaf'],g,c)
   for sign in (-1,1):
    t2=np.linspace(0,1,13);E2=E+np.array([np.cos(th)*sign*.043,.013,-np.sin(th)*sign*.043]);q2=q[15]+(E2-q[15])*t2[:,None];rad=.0128-.0042*t2;f.b.add('Accessoires-HD',f.m['leaf'],tube(q2,rad,rad*.8,7),rgb('74975d'))

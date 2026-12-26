@@ -1,54 +1,36 @@
-# Studio cinéma des professeurs de L’École de Riko · V16
+# Studio des professeurs : complément V22
+Ce dossier produit et contrôle les personnages 3D de L’École de Riko. Les concepts de référence ne sont pas des captures du jeu. Tous les rendus de preuve et toute la séquence de cantine proviennent des véritables modèles ; aucun service d’IA ni accès au réseau n'est nécessaire pour les rejouer, une fois les outils installés.
 
-Pipeline hors ligne, reproductible à partir des 25 modèles animés historiques. Cette distribution ne remplace jamais les assets mobiles de l’application. Les photographies générées ou concepts de direction artistique ne sont pas inclus dans les rendus documentaires. Ce dossier peut être ajouté tel quel sous `tool/studio-cinema/professeurs` du dépôt.
+## Utiliser le complément (sans Blender)
+Conserver le pack d'origine **Riko_25_Professeurs_V16_30_Gestes_GLB.zip**, sans l'extraire ni le modifier. Il s’agit du pack de studio, pas du profil mobile. Le complément contient une retouche zstd par professeur pour ne pas redistribuer le poids des deux versions. Python 3 et zstd suffisent :
+```sh
+python appliquer_retouches.py Riko_25_Professeurs_V16_30_Gestes_GLB.zip Riko_Retouches_Cinema.zip export ours fraise
+# Sans identifiants en fin de commande : reconstituer tout le catalogue.
+```
+Le résultat est un GLB **autonome**, lisible directement dans Blender ou Three.js, avec textures intégrées, 52 articulations, 32 entrées de morph (16 contrôles nommés), 18 mouvements historiques et 12 gestes de classe. Après sa création il ne dépend ni de ce complément ni du pack V16. La reconstruction vérifie SHA-256 pour l'archive de départ, chaque source, la retouche et le résultat. Un fichier personnalisé déjà présent n'est jamais écrasé.
 
-## Environnement ayant produit le lot
-- Python 3.12.16 ; NumPy 2.3.5 ; SciPy 1.17.0 ; Pillow 13.0.0. Bibliothèque standard + compilateur C + libm pour le raster de contrôle (`cc`).
-- Node.js ; Three 0.187.0 ; Playwright 1.66.1 ; Chromium compatible importé via `@sparticuz/chromium@158.0.1` ; `gltf-validator@2.0.0-dev.3.10`. Seuls les contrôles Khronos et WebGL en ont besoin.
-- Blender 4.3.2 déjà installé, Cycles CPU. Le binaire Intel Open Image Denoise 2.3.3 est facultatif pour lisser les preuves sans altérer la scène. Les scripts ne téléchargent aucun modèle, aucune photo, aucune texture, aucun service tiers.
+## Recherche et itérations
+V17–V19 : boutons de Broco, fibres et lamelles de Champi, piquants de Pico, toison continue et oreilles articulées de Laina, parementure prélevée dans l’atlas original de chaque uniforme. V20 : nouveau dessin de la truffe et des pavillons de Bruno, modelé clair du museau, nouvelles fibres éditables sur les paupières ; la première passe des nouveaux iris était trop terne. V21 : akènes en loges plus petits, deux couronnes de sépales à nervation et pédoncule sectionné de Fraisie, véritables mèches bouclées sur la surface de Laina. V22 : reflet principal perceptible, iris retravaillé et monture ajustée pour laisser le nez et l'expression se lire en trois quarts. Les arts restent une interprétation stylisée, pas une reconstitution photographique ni une équivalence avec un studio de cinéma.
 
-## 1. Les entrées
-Utiliser les GLB autonomes d’origine, **pas** les GLB du profil mobile. Ils proviennent de l’outil officiel `tool/glb/export_professeurs.py` ; sa propre notice décrit la préparation par `textures_profs.py --preview`. Mettre les 25 modèles dans le même répertoire `entrees`. Le modèle historique Carotin, `carotte.glb`, est nécessaire pour la segmentation du costume, même si on ne construit que Champi. Le manifeste fourni avec le ZIP final enregistre le SHA-256 de chaque GLB de départ.
-
-## 2. Régénérer un professeur ou l’ensemble du pack
+## Régénérer à partir des 25 sources d’origine
+Voir **REPRODUIRE_V16.md** pour préparer les GLB autonomes d’origine, les dépendances, le fichier des matières et la banque de gestes. Garder la version V16 figée pour reproduire exactement la livraison historique. Pour reconstruire un GLB de cette édition à partir des sources, sans complément :
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MALLOC_ARENA_MAX=2
-python -m pip install -r requirements.txt
-npm install --prefix outils-node three@0.187.0 playwright@1.66.1 @sparticuz/chromium@158.0.1 gltf-validator@2.0.0-dev.3.10
-export RIKO_NODE_PACKAGES="$PWD/outils-node"
-mkdir -p essai/18 essai/30
-python prof_cinema.py entrees essai/18 champignon --version 16
-python inserer_gestes.py essai/18/champignon.glb 12-gestes-enseignants.npz essai/30/champignon.glb
-node valider_khronos.mjs essai/30/champignon.glb
-
-mkdir -p lot && cp LIRE-MOI-livraison.md lot/LIRE-MOI.md
-python production_30_gestes.py entrees /chemin/depot/lib/data/personnages.dart 12-gestes-enseignants.npz lot --version 16
-# Si l'on n'a besoin que des noms et des matières, utiliser catalogue_professeurs.dart fourni à la place du fichier Dart du dépôt.
+export RIKO_NODE_PACKAGES="/chemin/vers/le/projet-node"
+python pilote_sans_doublon.py /chemin/vers/GLB_origine etude 12-gestes-enseignants.npz 22 ours fraise
 ```
-Le fichier `Riko_25_Professeurs_V16_30_Gestes_GLB.zip` résultant est vérifié à sa fermeture : contrôle Khronos, égalité binaire des 18 animations d’origine, mains et inverse bind matrices, normalisation des quaternions, 52 os et 53 canaux (rotations + translation du bassin) par nouveau geste, relecture SHA+CRC de chaque membre. Le générateur n'accède pas au réseau. Les 12 gestes sont des animations stylisées, pas des captures de mouvement d'acteurs.
-
-## 3. Vérifier WebGL et bâtir les scènes natives
+Le répertoire `etude/mouvements` contient les GLB autonomes. Le programme teste les 18 pistes avant l’insertion de la banque et lance le validateur Khronos sur les fichiers à 30 pistes ; il termine par une projection CPU de contrôle. Les dépendances de calcul sont NumPy, SciPy, Pillow (versions dans requirements.txt), un petit compilateur C et, pour les vérifications, Node avec gltf-validator. zstd n'est nécessaire qu'à la création / application du complément.
 ```sh
-mkdir -p controles
-export RIKO_NODE_PACKAGES="$PWD/outils-node" RIKO_RENDER_THREADS=1
-python qa_webgl_archive.py lot "$PWD/controles/atelier.lock"
-python scenes_depuis_archive.py lot "$PWD/controles/atelier.lock" /chemin/optionnel/vers/oidnDenoise
-python portfolio_catalogue.py lot CPU
-python portfolio_catalogue.py lot Cycles
+python lot_retouches.py Riko_25_Professeurs_V16_30_Gestes_GLB.zip /chemin/vers/GLB_origine 12-gestes-enseignants.npz complement --version 22
 ```
-Le premier script applique, dans un moteur WebGL, le clin d’œil, la parole, le salut et les douze nouveaux gestes à chaque exemplaire sorti du ZIP. Le second crée les scènes Blender, les rouvre dans un processus neuf, vérifie le rig, cinq poses, six regards dirigés, les racines des fibres animales, et 7 évaluations par nouveau geste. Les nouveaux examens ne désactivent temporairement que le calcul du duvet déjà vérifié ; les os et leurs positions sont effectivement évalués. Pour un seul modèle, les scripts `studio.py`, `rendre_blend.py` et `verifier_blend.py` permettent les mêmes opérations. Exemple :
-```sh
-blender -b -t 1 --python-exit-code 20 -P studio.py -- essai/30/champignon.glb essais-photos --native --save --blenddir scenes --views none
-blender -b scenes/champignon.blend -t 1 --python-exit-code 21 -P verifier_blend.py -- controles/champi.json
-blender -b scenes/champignon.blend -t 1 --python-exit-code 22 -P rendre_blend.py -- essais-photos 3q,profil,contre-plongee 600 32 neutre
-```
-Le shader de peau utilise une diffusion sous la surface native ; les animaux ont de vraies courbes de fourrure attachées aux sommets des surfaces déformées par des coordonnées barycentriques. Les scènes incluent les textures. Les matières PBR standards et les formes animées sont dans le GLB ; la fourrure éditable, le plateau, les commandes de regard et les réglages Cycles se trouvent dans le `.blend`.
+Le producteur assemble un personnage à la fois, compare ses 30 animations point par point avec V16, vérifie nœuds, peau, morphs, mains et inverse bind matrices, teste Khronos, code la retouche, reconstruit **réellement** le GLB puis vérifie son SHA avant d'écrire l'archive. Les modifications portent sur les formes, les shaders, la couture et l’expression, pas sur les données des 30 gestes.
 
-## 4. Recadrer une preuve et réutiliser les gestes
+## Tourner réellement une leçon et une galerie d'expressions
+Pour le film de la cantine : `node film_cantine.mjs Riko_25_Professeurs_V16_30_Gestes_GLB.zip sortie`. Instructions et cadrage dans `Refaire_la_sequence.md`. Démo d'une leçon de partage des six fraises, sans audio. Les légendes et accessoires peuvent être modifiés dans le code.
 ```sh
-python rendu_cpu.py essai/30/champignon.glb portrait.jpg 22 610
-python rendu_cpu.py essai/30/champignon.glb lamelles.jpg 25 610 -.50 macro-lamelles
-python gestes_classe.py entrees/ours.glb banque-regénérée.npz
-python exporter_banque_glb.py essai/30/champignon.glb banque-seule.glb
+blender -b -t 1 --python-exit-code 20 -P studio.py -- etude/mouvements/ours.glb preuves --native --save --blenddir scenes --views none
+blender -b scenes/ours.blend -t 1 --python-exit-code 21 -P verifier_blend.py -- validation-ours.json
+blender -b scenes/ours.blend -t 1 --python-exit-code 22 -P rendre_blend.py -- preuves 3q,profil 536 28 neutre
+blender -b scenes/ours.blend -t 1 --python-exit-code 24 -P portrait_acteur.py -- portraits ecouter 555 28
 ```
-Le raster CPU est un moteur de contrôle géométrique : perspective, rig/squelette réels, profondeur, tangentes, textures et rugosité PBR. Ce n'est pas le moteur Cycles. Les images 2D et les scènes téléchargeables sont explicitement distinguées dans les planches. `REFERENCES_BOTANIQUES.md` et `REFERENCES_STUDIO.md` documentent les observations de forme et les méthodes de profil cinéma sans redistribuer de photos de référence.
+Le dernier exemple applique le vrai geste de classe, les morphs et les commandes de regard dans la scène et choisit un cadrage contenant la tête et les mains. Les variantes sont `ecouter`, `inviter`, `bravo`, `expliquer`. L'original .blend n'est pas réécrit. En interchangeant les identifiants des personnages, la même procédure fonctionne pour tous les rigs de ce catalogue.

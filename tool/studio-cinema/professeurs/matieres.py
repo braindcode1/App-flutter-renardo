@@ -47,4 +47,7 @@ def mats(a,key,rng,version=2):
  if version>=3:
   # One small, softly feathered standard portrait-card reflection baked into the portable iris. Native area lights still add real corneal highlights.
   u=np.hypot((X+.012)/.0064,(Y-.040)/.0079);gl=(1-smooth((u-.70)/.35))*.89;col=col*(1-gl[...,None])+np.array([1.,.971,.903])*gl[...,None];u=np.hypot((X-.015)/.0027,(Y+.008)/.0025);gl=(1-smooth((u-.30)/.75))*.39;col=col*(1-gl[...,None])+np.array([.85,.88,.90])*gl[...,None]
+ if version>=20:
+  from portrait_vivant import iris
+  col=iris(X,Y,({'ours':'875334','fraise':'865548'} if version>=22 else {'ours':'755333','fraise':'815349'}).get(key,eye),key,version)
  eyeTex=a.image('HD_Iris_'+key+'_radial',im(col),True);d['eye']=a.mat('HD • Cornée et iris '+key,rough=.20 if version>=2 else .30,coat=.56 if version>=2 else .39,baseTex=eyeTex);return d

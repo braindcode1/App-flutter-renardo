@@ -89,6 +89,8 @@ class Build:
    if gr!=group:continue
    pts,fc,uv,norm,col,js,ws,sh=zip(*all);P=np.concatenate(pts);offset=np.cumsum([0]+[len(q) for q in pts]);F=np.concatenate([q+o for q,o in zip(fc,offset)]);N=np.concatenate(norm);attrs={'POSITION':a.acc(P,bounds=True),'NORMAL':a.acc(N),'JOINTS_0':a.acc(np.concatenate(js),'VEC4',5121),'WEIGHTS_0':a.acc(np.concatenate(ws),'VEC4',5126)};U=np.concatenate([q if q is not None else np.zeros((len(p),2)) for q,p in zip(uv,pts)]);attrs['TEXCOORD_0']=a.acc(U,'VEC2')
    if a.g['materials'][mt].get('extras',{}).get('RikoSurfaceEntiere'):attrs['TEXCOORD_1']=a.acc(U/np.array([6.,3.]),'VEC2')
+   rect=a.g['materials'][mt].get('extras',{}).get('RikoRectangleDuVraiTissu');
+   if rect is not None:attrs['TEXCOORD_1']=a.acc(U*np.array(rect[:2])+np.array(rect[2:]),'VEC2')
    if any(c is not None for c in col):attrs['COLOR_0']=a.acc(np.column_stack([np.round(linear(np.concatenate([c if c is not None else np.ones((len(p),3)) for c,p in zip(col,pts)]))*255),np.full(len(P),255)]),'VEC4',5121,True)
    if 'normalTexture' in a.g['materials'][mt]:
     dv1=P[F[:,1]]-P[F[:,0]];dv2=P[F[:,2]]-P[F[:,0]];d1=U[F[:,1]]-U[F[:,0]];d2=U[F[:,2]]-U[F[:,0]];det=d1[:,0]*d2[:,1]-d2[:,0]*d1[:,1];valid=np.abs(det)>1e-10;d=np.where(valid,det,1.);tf=(dv1*d2[:,1,None]-dv2*d1[:,1,None])/d[:,None];bf=(dv2*d1[:,0,None]-dv1*d2[:,0,None])/d[:,None];tf[~valid]=0;bf[~valid]=0;t=np.zeros_like(P);b=np.zeros_like(P)
