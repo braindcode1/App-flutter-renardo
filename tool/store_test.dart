@@ -228,6 +228,7 @@ void main() {
   for (final (nom, descend) in const [('20-auto-ecole', 0.0), ('22-histoires', 0.0), ('23-cuisine', 0.0), ('24-kits', 0.0)]) {
     testWidgets(nom, (t) async {
       final p = await progres();
+      if (nom == '22-histoires') Progres.maintenant = () => DateTime(2026, 12, 29, 10); // l'épisode suivant se compte en dodos
       String lire(String f) => File('assets/data/$f.json').readAsStringSync();
       final ecran = switch (nom) {
         '20-auto-ecole' => EcranAutoEcole(contenu: contenu, progres: p, allerA: (_) {}, code: CodeDeLaRoute(lire('permis'))),
