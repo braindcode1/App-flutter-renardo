@@ -46,7 +46,7 @@ if __name__ == '__main__':
     js = "tourne('#av',.05);" + ''.join(f"tourne('#{p}',{t});" for p, t in zip(ORDRE, FIN))
     js += de('#t31', .75, 'x:-260') + de('#a0', 1.4, 'x:-260') + rang('k', 4, 2.4, .5, "scale:0,duration:.45,ease:'back.out(1.6)'") + de('#g0', q(1), 'y:900') + rang('p', 6, q(2), .3) + de('#g2', q(2, 'carnet') - .6, 'y:900') + de('#a1', q(2, 'nom'), 'x:-260') + de('#g1', q(3), 'y:900') + de('#g3', q(4), 'y:900')
     js += de('#t32', 26.5, 'x:-260') + de('#b0', 26.9, 'x:-260') + rang('l', 6, 27.2, .2) + de('#b3', 27.4, 'y:900') + de('#b2', 28.2, 'y:900') + de('#b1', 28.6, 'x:-260')
-    js += de('#t33', q(6), 'x:-260') + de('#c0', q(6) + .7, 'x:-260') + de('#c3', q(6, 'examen'), 'y:900') + de('#c1', q(7, 'permis') - .2, 'scale:1.7', .35) + de('#c2', q(7, 'carte') - .1, "scale:0,rotationY:-360,transformPerspective:1600", .8) + de('#c4', q(7, 'magique') + .5, 'y:120')
+    js += "gsap.set('#c2',{transformPerspective:1600});" + de('#t33', q(6), 'x:-260') + de('#c0', q(6) + .7, 'x:-260') + de('#c3', q(6, 'examen'), 'y:900') + de('#c1', q(7, 'permis') - .2, 'scale:1.7', .35) + de('#c2', q(7, 'carte') - .1, "scale:0,rotationY:-360", .8) + de('#c4', q(7, 'magique') + .5, 'y:120')
     js += de('#t34', 47.7, 'x:-260') + de('#d0', 48.4, 'x:-260') + de('#e0', q(8, 'carnets') - .2, 'x:-260') + rang('m', 6, q(8, 'carnets'), .25) + de('#e1', q(9, 'cahier') - .2, 'x:-260') + rang('n', 6, q(9, 'cahier'), .25) + de('#e2', 55.6, 'x:260') + rang('o', 2, 55.8, .4) + de('#o2', 56.4, 'y:900') + de('#d1', q(10), 'x:-260')
     E.ecrire('p31', T0, DUREE, f'<div class="pg"><img class="fd" src="{F}brochure-ap.png"></div>' + ''.join(f'<div class="pg" id="{p}">{P[p]}</div>' for p in reversed(ORDRE)) + f'<div class="pg" id="av"><img class="fd" src="{F}brochure-av.png"></div>', js)
 
@@ -72,11 +72,11 @@ if __name__ == '__main__':
     ]
     quand = [s[2] for s in S]
     monte = lambda s, t: f"tl.from('#{s}',{{y:1750,rotation:-9,duration:.55,ease:'back.out(1.1)'}},{t});"
-    x = "tl.to('#av',{xPercent:-100,duration:.32,ease:'power2.inOut'},.12);" + ''.join(f"tl.to('#{S[k][0]}',{{xPercent:-100,duration:.32,ease:'power2.inOut'}},{(quand + [DUREE - .7])[k + 1]});" for k in range(len(S)))
+    x = "gsap.set('#c2',{transformPerspective:1600});tl.to('#av',{xPercent:-100,duration:.32,ease:'power2.inOut'},.12);" + ''.join(f"tl.to('#{S[k][0]}',{{xPercent:-100,duration:.32,ease:'power2.inOut'}},{(quand + [DUREE - .7])[k + 1]});" for k in range(len(S)))
     x += ''.join(f"tl.from('#u{k}',{{scale:1.6,opacity:0,duration:.3,ease:'power4.in'}},{t + .25});" for k, t in enumerate(quand))
     for i, k in [('x0', 0), ('x1', 1), ('x2', 2), ('x3', 3), ('x4', 4), ('x6', 6), ('x7', 7), ('x8', 8)]: x += monte(i, quand[k] + .45)
     x += rang('y', 5, q(1, 'trottinette') - .1, .85) + rang('p', 6, q(2) + .5, .5) + rang('l', 6, quand[5] + .4, .2) + rang('m', 6, quand[9] + .5, .22) + f"tl.from('#z0',{{scale:0,rotation:-40,duration:.5,ease:'back.out(1.4)'}},{q(8, 'vous') - .1});" + rang('n', 6, quand[10] + .5, .3) + rang('o', 3, quand[11] + .4, .4) + monte('x9', quand[11] + 1.7)
-    x += f"tl.from('#u12',{{scale:0,duration:.35,ease:'back.out(2)'}},{quand[11] + 2.4});tl.from('#c1',{{scale:2.2,opacity:0,duration:.35,ease:'power4.in'}},{q(7, 'permis') - .3}).to('#c1',{{y:-150,scale:.8,duration:.5,ease:'power2.inOut'}},{q(7, 'carte') - .5});tl.from('#c2',{{scale:0,rotationY:-540,transformPerspective:1600,duration:.9,ease:'back.out(1.2)'}},{q(7, 'carte') - .1}).to('#c2',{{rotationY:360,duration:1.6,ease:'power1.inOut'}},44.6);"
+    x += f"tl.from('#u12',{{scale:0,duration:.35,ease:'back.out(2)'}},{quand[11] + 2.4});tl.from('#c1',{{scale:2.2,opacity:0,duration:.35,ease:'power4.in'}},{q(7, 'permis') - .3}).to('#c1',{{y:-150,scale:.8,duration:.5,ease:'power2.inOut'}},{q(7, 'carte') - .5});tl.from('#c2',{{scale:0,rotationY:-540,duration:.9,ease:'back.out(1.2)'}},{q(7, 'carte') - .1}).to('#c2',{{rotationY:360,duration:1.6,ease:'power1.inOut'}},44.6);"
     G = []
     for f, d in VOIX:            # une phrase à la fois : un sous-titre ne déborde jamais sur la suivante
         V['MOTS'][:] = [(m, t) for m, t in M[f]]; fin = d + V['MOTS'][-1][1] + .9

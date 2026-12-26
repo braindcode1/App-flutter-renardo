@@ -1,7 +1,7 @@
 # Fabriquer une vidéo de L'école de Riko
 
 Il faut Node, `ffmpeg`, et Playwright : `npm i playwright && npx playwright install chromium`.
-Téléchargez dans un même dossier tous les fichiers de `/kit-video/` : fabriquer.cjs, visuel.js, visuel.css, couverture.js, personnage.cjs, personnage.js, demarrage.sh, Baloo2-800.ttf, Nunito-700.ttf.
+Téléchargez dans un même dossier tous les fichiers de `/kit-video/` : fabriquer.cjs, visuel.js, visuel.css, couverture.js, animations.js, personnage.cjs, personnage.js, demarrage.sh, Baloo2-800.ttf, Nunito-700.ttf.
 
 ## Les étapes
 1. **L'idée** : une seule idée par vidéo, 15 à 35 secondes. Respectez le thème du jour : lundi astuce, mardi cours, mercredi fait main, jeudi conseil, vendredi quiz, samedi jeu, dimanche parents.
@@ -15,6 +15,11 @@ Téléchargez dans un même dossier tous les fichiers de `/kit-video/` : fabriqu
 ## Les plans (`modele`)
 `accroche` (un personnage), `image`, `carte`, `cartes` (1 à 5), `etape` (avec `numero`), `quiz` (`question`, `reponse` true ou false), `ecran` (un écran de l'application), `duo` (2 personnages), `fin` (jusqu'à 4 personnages, `phrase`).
 Pour tous : `titre`, `images`, `voix`, `texte`, `duree`, `fond`.
+
+## Les animations (`modele` aussi)
+`compteur` (`nombre`, `phrase`), `autour` (un écran, puis 6 images), `etiquettes` (un écran, `mots`), `mosaique` (6 images, `"debout": true` pour des livres), `eventail` (2 à 6 livres ou cartes), `livre` (la couverture, puis les pages), `feu` (`phrase`), `decompte` (`de`, `phrase`), `tampon` (une image large, `tampon`), `magique` (une carte, ou recto et verso), `artifice` (un personnage), `defile` (des personnages, `mots` = leurs prénoms), `escalier` (`mots`, un personnage).
+Un exemple prêt à copier pour chacune est dans `animations.json`, son aperçu animé est sur `/agenda/animations`.
+Pour changer de plan autrement, ajoutez `"passage"` : `glisse`, `monte`, `zoom`, `page` ou `rond`.
 
 ## Un personnage qui bouge
 `node personnage.cjs glb-prof-riko.glb Wave_One_Hand riko 24` fabrique une suite d'images. Dans le plan : `"images": [{"suite": "riko", "ips": 24}]`. Sans nom de geste, la commande donne la liste des 18 gestes.

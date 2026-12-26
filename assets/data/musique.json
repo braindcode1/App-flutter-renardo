@@ -1,5 +1,5 @@
 {
-  "version": 202612261500,
+  "version": 202612261501,
   "site": "https://renardeau-aventure-apprend.lovable.app",
   "nom": "La musique de Riko",
   "clips": [
@@ -103,7 +103,12 @@
         "Bonne route, Riko !",
         "Bonne route !",
         "Bonne route, Riko !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/af47d15e-e940-41ee-ae8a-1700cae50a91/clip-permis-de-riko.mp4",
+        "taille": 29483084,
+        "sha256": "0e1efbfa28ac2bc2242245aa0e34492528f073258757e7f126b2dfbd563fe2c0"
+      }
     },
     {
       "id": "c-est-la-rentree",

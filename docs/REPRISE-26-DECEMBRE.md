@@ -23,6 +23,15 @@ Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application 
 4. Jeux IA : `tool/riko/lots/tutos.txt` et `papier.txt` contiennent les quatre jeux ; les ateliers `tutos-riko.yml` et `papier-riko.yml` partent à la
    fusion. Ensuite : `assets/data/tutos-jeux.json`, écrans et site.
 
+## Auto-école : faite
+- Brochure de 35 pages et vidéo de 7 min 06, avec l'auto-école et « Tous les livres de l'école » (une seule de chaque, sur le site).
+- Livre du code, cahiers de vacances, lecture à l'écran, clip « Permis de Riko », tutoriels des jeux de la route : faits, films sur le site.
+- Restent les voix : 312 phrases dans `tool/voix/a-enregistrer.json`, à enregistrer avec l'accord de Mika quand les crédits sont rechargés,
+  puis les vidéos des leçons 751 à 765.
+- À voir avant l'envoi sur Google Play : les logos des marques de voitures (marques déposées).
+- Animations à réutiliser : `tool/campagne/kit/animations.js` et `animations.json`, aperçus par `tool/campagne/apercus-animations.cjs`,
+  visibles sur `/agenda/animations`. Toute nouvelle animation s'ajoute là, puis se copie dans `public/kit-video/` du site.
+
 ## Auto-école : une seule vidéo TikTok et une seule brochure (pour l'agent de l'auto-école)
 Demande de Mika : la grande vidéo de présentation reste **la seule vidéo TikTok complète**, et la brochure **la seule brochure complète**.
 L'auto-école s'ajoute dedans ; on ne publie pas de deuxième vidéo ni de deuxième brochure.
