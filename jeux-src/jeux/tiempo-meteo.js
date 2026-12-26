@@ -1,3 +1,4 @@
+import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/tiempo-meteo.js
 // Jeu — ¿Qué tiempo hace? (espagnol, après la leçon 189). Le ciel du tableau change (soleil, nuages, pluie, neige,
 // vent) : l'enfant touche la phrase espagnole de la météo. Ciel, nuages, gouttes et flocons dessinés en code.
@@ -20,8 +21,8 @@ function nuage(g, x, y, s, couleur = '#FFFFFF') {
   }
 }
 function dessinerCiel(g, l, h, m) {
-  g.fillStyle = m.ciel;
-  g.fillRect(0, 0, l, h);
+  const ciel=g.createLinearGradient(0,0,0,h);ciel.addColorStop(0,m.ciel);ciel.addColorStop(1,'#F1F4F4');g.fillStyle=ciel;
+  g.fillRect(0,0,l,h);
   g.fillStyle = '#7CC65A';
   g.fillRect(0, h - 70, l, 70);
   if (m.type === 'sol') {
@@ -97,10 +98,26 @@ export default {
   async creer(api) {
     const { THREE, scene } = api;
     const decor = scenePlanches(api);
+    solPrairie(api,'#89A774');eclairage(api,{ciel:'#E8F0F6',sol:'#BBC49A',soleil:'#FFF0D7',amb:1.04,key:1.55});
+    decor.cadre.children[0].material=matiere(THREE,'#90663E','bois',[5,3],.82);
+    const colline=scene.children.find(o=>o.isMesh&&o.geometry?.parameters?.radiusTop===3&&o.geometry?.parameters?.height===2);
+    if(colline){const terre=matiere(THREE,'#B68D61','pierre',[6,3],.92);colline.material=[terre,matiere(THREE,'#8DB46E','herbe',[4,4],.96),terre];}
+    // Le ciel réel réagit également : soleil et nuages volumétriques, pluie/flocons en un seul lot de points.
+    let type='sol',temps=0;
+    const soleil=new THREE.Mesh(new THREE.SphereGeometry(.38,16,12),new THREE.MeshBasicMaterial({color:'#FFE498'}));soleil.position.set(4.6,6.1,-9);scene.add(soleil);
+    const nuages=new THREE.Group(),nc=new THREE.MeshStandardMaterial({color:'#DAE1E9',roughness:1});
+    for(let i=0;i<3;i++){const nu=new THREE.Group();for(let j=0;j<4;j++){const b=new THREE.Mesh(new THREE.SphereGeometry(.46,12,8),nc);b.position.set((j-1.5)*.51,.1*Math.sin(j),0);b.scale.set(1.2,.65,.7);nu.add(b);}nu.position.set(-3.2+i*3.2,5.75+(i%2)*.65,-7.2);nuages.add(nu);}scene.add(nuages);
+    const p=new Float32Array(42*3);for(let i=0;i<42;i++){p[i*3]=-4.3+(i*1.73)%8.6;p[i*3+1]=1.7+(i*2.31)%4.5;p[i*3+2]=-1.3+(i*1.93)%2.5;}
+    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(p,3));const pm=new THREE.PointsMaterial({color:'#AEE4FF',size:.06,transparent:true,opacity:.8,depthWrite:false});const precipitation=new THREE.Points(geo,pm);scene.add(precipitation);precipitation.visible=false;
+    const mancheAir=new THREE.Group();
+    const poteau=new THREE.Mesh(new THREE.CylinderGeometry(.036,.045,2.4,8),new THREE.MeshStandardMaterial({color:'#8A633D',roughness:.9}));poteau.position.y=1.2;mancheAir.add(poteau);
+    const manche=new THREE.Mesh(new THREE.ConeGeometry(.19,.62,16,1,true),new THREE.MeshStandardMaterial({color:'#D65F41',roughness:.82,side:THREE.DoubleSide}));manche.rotation.z=-Math.PI/2;manche.position.set(.31,2.25,0);mancheAir.add(manche);mancheAir.position.set(-3.15,0,-1.7);scene.add(mancheAir);mancheAir.visible=false;
+    const regler=t=>{type=t;window.__meteoType=t;soleil.visible=t==='sol';nuages.visible=['nuages','pluie','neige'].includes(t);nc.color.set(t==='pluie'?'#8793A3':'#E3E9EE');precipitation.visible=t==='pluie'||t==='neige';pm.color.set(t==='neige'?'#FFFFFF':'#9ADCF8');pm.size=t==='neige'?.11:.055;mancheAir.visible=t==='vent';};regler('sol');
     scene.background = new THREE.Color('#BFE6FF');
     let parapluie = null;
     try { parapluie = await api.objet('parapluie', { taille: 0.9, position: [0.9, 2.0, 3.0], tourne: -0.3 }); } catch { parapluie = null; }
-    const tirage = [...api.melanger(METEOS.slice(0, 4)), ...api.melanger(METEOS)].slice(0, 8);
+    // Toutes les cinq météos, y compris le vent, sont rencontrées à chaque partie.
+    const tirage=[...api.melanger(METEOS),...api.melanger(METEOS).slice(0,3)];
     const manches = tirage.map((m) => {
       const autres = api.melanger(METEOS.filter((x) => x !== m)).slice(0, 2);
       const choix = api.melanger([m, ...autres]);
@@ -112,10 +129,11 @@ export default {
         explication: `${m.fr.charAt(0).toUpperCase() + m.fr.slice(1)} : en espagnol, on dit ${m.dit}.`,
         dessin(g, l, h) { dessinerCiel(g, l, h, m); ecrire(g, '?', l - 50, 50, 80, 70, '#23324A'); },
         async avant() {
+          regler(m.type);
           void api.tween(scene.background, { r: new THREE.Color(m.ciel).r, g: new THREE.Color(m.ciel).g, b: new THREE.Color(m.ciel).b }, 0.6, 'sortie');
           await api.attendre(0.3);
         },
-        async apres(ok) { parapluie?.reagir(ok); },
+        async apres(ok) { parapluie?.reagir(ok);api.hud.question(m.es+' = '+m.fr); },
       };
     });
     partiePlanches(api, {
@@ -128,6 +146,7 @@ export default {
         dire: `${j} sur ${t} ! Assé sol, youbé, niéba : tu sais dire le temps qu'il fait en espagnol !`,
       }),
     });
-    return () => {};
+    return dt=>{temps+=dt;if(precipitation.visible){const a=geo.attributes.position.array,s=type==='pluie'?3.3:.85;for(let i=0;i<42;i++){a[i*3+1]-=s*dt;if(a[i*3+1]<1.4)a[i*3+1]+=4.8;if(type==='neige')a[i*3]+=.035*Math.sin(temps+i)*dt;}geo.attributes.position.needsUpdate=true;}if(mancheAir.visible)mancheAir.rotation.y=.27*Math.sin(temps*2.8);};
+
   },
 };

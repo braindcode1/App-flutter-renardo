@@ -1,6 +1,7 @@
 // jeux/ecrans-malins.js
 // Jeu — Les écrans malins (EMC, après la leçon 255). Une situation s'affiche sur une tablette dessinée en code :
 // l'enfant choisit le bon réflexe (demander à un adulte, garder ses informations pour soi, faire des pauses…).
+import { reprisePlanches } from '../reprise-planches.js';
 import { scenePlanches, partiePlanches, ecrire, arrondi, vitrine } from '../planches.js';
 
 function tablette(g, l, h, texte) {
@@ -35,6 +36,13 @@ export default {
   id: 'ecrans-malins',
   async creer(api) {
     const decor = scenePlanches(api);
+    const {THREE:T,scene:S}=decor;
+    const lampe=new T.Group();
+    const base=new T.Mesh(new T.CylinderGeometry(.20,.24,.055,12),new T.MeshLambertMaterial({color:'#385874'}));lampe.add(base);
+    const tige=new T.Mesh(new T.CylinderGeometry(.03,.04,.65,8),new T.MeshLambertMaterial({color:'#688aab'}));tige.position.y=.33;lampe.add(tige);
+    const abat=new T.Mesh(new T.ConeGeometry(.20,.20,16),new T.MeshLambertMaterial({color:'#ebd59d'}));abat.position.set(.03,.72,0);lampe.add(abat);
+    lampe.position.set(1.7,2,1.55);S.add(lampe);
+    const support=new T.Mesh(new T.BoxGeometry(.68,.08,.42),new T.MeshLambertMaterial({color:'#3c5166'}));support.position.set(1.12,2.04,2);S.add(support);
     const v = vitrine(api);
     await v.montrer('objet', 'robot', { taille: 0.7 });
     const manches = api.melanger(SITUATIONS).slice(0, 7).map((s) => ({
@@ -42,6 +50,7 @@ export default {
       dessin(g, l, h) { tablette(g, l, h, s.ecran); },
       async apres(ok) { v.ami?.reagir(ok); },
     }));
+    reprisePlanches(api, 'ecrans-malins', manches, { decor:'coin-numerique', consigne:()=>"Réessaie : quel geste rend l'écran plus sûr ?" });
     partiePlanches(api, {
       id: 'ecrans-malins', decor, manches,
       consigne: 'Situation',

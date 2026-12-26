@@ -169,6 +169,8 @@ export default {
     cadre.position.set(0, (H - 0.01) / 2, 0);
     cadre.castShadow = cadre.receiveShadow = true;
     scene.add(cadre);
+    const coins=[];
+    for(const x of [-1,1])for(const z of [-1,1]){const m=new THREE.Mesh(new THREE.CylinderGeometry(.065,.065,.028,12),new THREE.MeshBasicMaterial({color:'#e4c47f'}));m.position.set(x*(bord/2-.075),H+.016,z*(bord/2-.075));scene.add(m);coins.push(m);}
     const geoCase = new THREE.PlaneGeometry(S, S);
     const geoMarque = new THREE.PlaneGeometry(S * 0.9, S * 0.9);
     const clair = new THREE.MeshLambertMaterial({ color: '#F6E3BF' });
@@ -254,7 +256,7 @@ export default {
       if (tirage.length >= MANCHES) break;
     }
     const total = tirage.length;
-    let manche = -1, score = 0, ouvert = false, etape = 0, essais = 0, sel = -1, dests = [], indice = -1, fini = false, temps = 0;
+    let manche = -1, score = 0, ouvert = false, etape = 0, essais = 0, sel = -1, dests = [], indice = -1, fini = false, temps = 0,indices=0,indiceDonne=false;
     let pb = null, pos = null;
 
     const ecran = (x, y, z) => {
@@ -265,7 +267,7 @@ export default {
     const point = (i) => { const [x, z] = xz(i); return ecran(x, H + (pos && pos[i] ? 0.28 : 0.02), z); };
     const exposer = () => {
       window.__echec = {
-        ouvert, manche, etape, score, total, fini,
+        ouvert, manche, etape, score, total, fini,indices,coins:coins.length,
         sol: pb ? [point(pb.mats[0].de), point(pb.mats[0].vers)] : null,
         faux: pb && pb.faux ? [point(pb.faux.de), point(pb.faux.vers)] : null,
       };
@@ -426,10 +428,11 @@ export default {
       if (manche >= total) { finir(); return; }
       pb = tirage[manche];
       pos = pb.pos;
-      essais = 0; indice = -1; sel = -1; dests = [];
+      essais = 0; indice = -1; sel = -1; dests = [];indiceDonne=false;
       afficher(pos, true);
       peindre();
-      hud.consigne(`Problème ${manche + 1} / ${total} — touche une pièce, puis sa case`);
+      hud.consigne(`Problème ${manche + 1}/${total} · échec et mat`);
+      const [b]=api.boutons([{html:'<span style="font-size:16px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;lacher();indice=pb.mats[0].de;peindre();hud.question('La pièce jaune peut faire mat. Cherche sa bonne case.');api.dire('La pièce jaune peut faire mat.');exposer();}}]);b.style.height='48px';
       hud.temps(manche / total);
       const q = pb.mats.length > 1 ? 'Les blancs jouent. Trouve un coup qui fait échec et mat !' : "Les blancs jouent. Trouve le coup qui fait échec et mat !";
       hud.question(q);
@@ -442,7 +445,7 @@ export default {
       ouvert = false;
       exposer();
       hud.question(null);
-      hud.consigne('');
+      hud.consigne('');api.boutons([]);
       hud.temps(1);
       api.jouer(score >= total / 2 ? 'Victory_Cheer' : 'Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
       const s = score > 1 ? 's' : '';

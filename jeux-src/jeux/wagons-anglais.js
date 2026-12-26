@@ -4,6 +4,7 @@
 // chacun s'accroche derrière la locomotive. Phrase complète : le train part et la phrase anglaise est jouée.
 // Un wagon mal placé revient doucement sur la voie de garage, avec un indice. 6 phrases. Jamais de micro.
 import { outils, partie, prefererFaites } from '../anglais.js';
+import { decorGare } from '../decor-langues-studio.js';
 
 // activités 81, 82, 87, 91, 92, 95, 96, 97, 99
 const PHRASES = [
@@ -12,8 +13,8 @@ const PHRASES = [
   ['I like apples.', ['I', 'like', 'apples'], "J'aime les pommes.", 81, "D'abord qui aime : I, puis like, puis ce qu'on aime : apples."],
   ["I'm seven years old.", ["I'm", 'seven', 'years old'], "J'ai sept ans.", 82, "En anglais, on dit « je suis sept ans » : I'm seven years old."],
   ['I go to school.', ['I', 'go', 'to school'], "Je vais à l'école.", 87, "D'abord qui : I, puis l'action : go, puis où : to school."],
-  ["I wake up at 7 o'clock.", ['I', 'wake up', "at 7 o'clock"], 'Je me réveille à 7 heures.', 92, "D'abord qui : I, puis l'action : wake up, puis l'heure à la fin."],
-  ["He wakes up at 8 o'clock.", ['He', 'wakes up', "at 8 o'clock"], 'Il se réveille à 8 heures.', 92, "He, c'est il : il vient en premier. L'heure vient à la fin."],
+  ["I wake up at 7 o'clock.", ['I', 'wake up', "at 7 o'clock"], 'Je me réveille à 7 heures.', 92, "Dans notre phrase modèle : I, puis wake up, puis l'heure à la fin."],
+  ["He wakes up at 8 o'clock.", ['He', 'wakes up', "at 8 o'clock"], 'Il se réveille à 8 heures.', 92, "Dans notre phrase modèle, He vient en premier, puis wakes up et l'heure."],
   ['She goes to school.', ['She', 'goes', 'to school'], "Elle va à l'école.", 92, "She, c'est elle : elle vient en premier, puis goes, puis to school."],
   ['I play basketball.', ['I', 'play', 'basketball'], 'Je joue au basket.', 92, "D'abord qui : I, puis l'action : play, puis le jeu : basketball."],
   ['A dog is bigger than a cat.', ['A dog', 'is bigger', 'than', 'a cat'], "Un chien est plus grand qu'un chat.", 95, "Comme en français : un chien, est plus grand, que, un chat."],
@@ -31,7 +32,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard } = api;
     const k = await outils(api);
-    api.foret(false);
+    decorGare(api,k);
     api.cadrer({ debout: [[0, 8.4, 7.4], [0, 0, -0.2]], couche: [[0, 8, 9.5], [0, 0, -0.8]] });
 
     // ---------- deux voies : la voie principale (à gauche) et la voie de garage (à droite), et un quai
@@ -64,6 +65,17 @@ export default {
     const cheminee = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 0.5, 10), k.mat('#23324A'));
     cheminee.position.set(0, 1.35, -0.75);
     loco.add(corps, chassis, cabine, cheminee);
+    const roues=(g,positions,rayon=.23)=>{
+      for(const x of [-.54,.54])for(const z of positions){
+        const roue=new THREE.Mesh(new THREE.CylinderGeometry(rayon,rayon,.13,20),k.mat('#344351'));
+        roue.rotation.z=Math.PI/2;roue.position.set(x,rayon,z);g.add(roue);
+        const moyeu=new THREE.Mesh(new THREE.CylinderGeometry(rayon*.42,rayon*.42,.16,12),k.mat('#b3b0a7'));
+        moyeu.rotation.z=Math.PI/2;moyeu.position.copy(roue.position);g.add(moyeu);
+      }
+    };
+    roues(loco,[-.62,.02,.65],.25);
+    for(const z of [-.60,.05]){const bague=new THREE.Mesh(new THREE.TorusGeometry(.455,.036,7,32),k.mat('#d6ae5e'));bague.position.set(0,.75,z);loco.add(bague);}
+    const tampon=k.boite(.66,.16,.12,'#23324A');tampon.position.set(0,.28,-1.03);loco.add(tampon);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.position.set(0, 0.45, 0.55);
     renard.groupe.rotation.y = 0;
@@ -71,6 +83,8 @@ export default {
     loco.position.set(XT, 0, LOCO);
     train.add(loco);
     scene.add(train);
+    const avancement=k.etiquette(['0 / 3 mots'],1.6,.65,{fond:'#FFF8EC'});
+    avancement.rotation.x=-1;avancement.position.set(XT,1.95,LOCO-.95);train.add(avancement);
     api.jouer('Wave_One_Hand');
     // un petit train jouet, compagnon de Renardeau, attend au bout du quai (on peut le toucher)
     const ami = await api.objet('train', { taille: 0.85, position: [0.05, 0.25, 4.1], tourne: 0, toucher: true });
@@ -84,6 +98,9 @@ export default {
       const panneau = k.etiquette(texte, 2.2, 0.95, { fond: '#FFF8EC' });
       panneau.rotation.x = -1.0;
       panneau.position.set(0, 1.05, 0);
+      const chassis=k.boite(1.25,.16,1.26,'#334452');chassis.position.y=.19;g.add(chassis);
+      roues(g,[-.42,.42],.18);
+      const attache=k.boite(.25,.11,.21,'#455462');attache.position.set(0,.24,-.69);g.add(attache);
       g.add(caisse, panneau);
       g.position.set(XG, 0, PLACES[rang]);
       scene.add(g);
@@ -96,11 +113,12 @@ export default {
     const jeu = partie(api, {
       total: MANCHES,
       titre: 'Phrase',
-      idee: 'Lis la phrase en français, puis range les wagons pour l\'écrire en anglais !',
+      idee: 'Lis la phrase en français. Assemble notre phrase modèle anglaise du début à la fin !',
       fin: (j, t) => `${j} phrase${j > 1 ? 's' : ''} sur ${t} construite${j > 1 ? 's' : ''} du premier coup. En anglais, l'ordre des mots compte !`,
       async manche(m) {
         phrase = cibles[m];
         pose = 0;
+        avancement.userData.ecrire([`0 / ${phrase.morceaux.length} mots`]);
         // les wagons de la phrase, mélangés (jamais déjà dans le bon ordre)
         let ordre = api.melanger(phrase.morceaux.map((_, i) => i));
         if (ordre.every((v, i) => v === i)) ordre = [...ordre.slice(1), ordre[0]];
@@ -112,7 +130,7 @@ export default {
       },
       verifier: (i) => (wagons[i].texte === phrase.morceaux[pose]
         ? { juste: true, fini: pose + 1 === phrase.morceaux.length }
-        : { juste: false, explication: phrase.indice }),
+        : { juste: false, explication: `Le wagon « ${wagons[i].texte} » ne vient pas ici. ${phrase.indice}` }),
       async bien(i) {
         const w = wagons[i];
         w.garage = false;
@@ -122,6 +140,7 @@ export default {
         await api.tween(w.g.position, { x: XT, z: PLACES[pose] }, 0.6, 'entreeSortie');
         train.attach(w.g);
         pose++;
+        avancement.userData.ecrire([`${pose} / ${phrase.morceaux.length} mots`]);
       },
       async mal(i) {
         // le wagon s'avance, puis revient doucement sur la voie de garage

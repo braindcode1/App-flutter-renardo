@@ -1,1 +1,1 @@
-module.exports = require('../test-musique.js')('theatre-repliques', { rates: [4] });
+const A=require('node:assert/strict'),{scenario}=require('../lot176-185.aide.cjs');module.exports=scenario('theatre-repliques','__theatre',6,({d,k,choix},m)=>{if(d?.phase!=='question')return{};A.equal(d.bon,k);if(d.i===0&&!m.faux1){m.faux1=true;return{k:choix.find(x=>x!==k),photo:'question',erreur:'erreur-personnage'};}if(d.i===5&&!m.faux2){m.faux2=true;return{k:choix.find(x=>x!==k),photo:'didascalie',erreur:'erreur-didascalie'};}return{};},(_,m)=>{A.ok(m.faux1&&m.faux2);});

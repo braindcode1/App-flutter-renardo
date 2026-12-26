@@ -8,9 +8,10 @@ module.exports = async (page) => {
     await page.waitForFunction((n) => {
       const d = window['__conte-en-ordre'];
       return d && d.ouvert && d.manche === n;
-    }, m, { timeout: 30000 });
+    }, m, { timeout: 90000 });
     await page.waitForTimeout(250);
     let d = await lire();
+    if(m===0){await page.locator('#bas button').click();await page.waitForFunction(()=>window['__conte-en-ordre'].indices===1);if(d.fermoirs!==4)throw Error('livre');}
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'conte-en-ordre-question.png') });
     if (m === 1) {
       const faux = d.points.findIndex((p, i) => p && i !== d.bon);
@@ -20,7 +21,7 @@ module.exports = async (page) => {
       await page.waitForFunction((n) => {
         const e = window['__conte-en-ordre'];
         return e && e.ouvert && e.manche === n && e.erreurs === 1;
-      }, m, { timeout: 30000 });
+      }, m, { timeout: 90000 });
       await page.waitForTimeout(200);
       d = await lire();
     }

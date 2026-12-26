@@ -75,6 +75,11 @@ export default {
       scene.add(p);
     });
 
+    // Ombres de stalactites et reliefs irréguliers en marge des peintures.
+    const roche=new THREE.MeshLambertMaterial({color:'#765b40'});
+    for(let i=0;i<9;i++){const h=.60+.45*Math.abs(Math.sin(i*2.7));const r=new THREE.Mesh(new THREE.ConeGeometry(.18+.07*(i%3),h,6),roche);r.rotation.z=Math.PI;r.position.set(-3.55+i*.88,8.85-h*.45,.68);scene.add(r);}
+    const rebords=new THREE.InstancedMesh(new THREE.DodecahedronGeometry(1,0),roche,12),o=new THREE.Object3D();
+    for(let i=0;i<12;i++){o.position.set((i%2?1:-1)*(2.9+.3*(i%3)),.23+(i%3)*.10,1.2+Math.floor(i/2)*.38);o.scale.set(.18+.06*(i%3),.15+.04*(i%2),.22);o.rotation.set(0,i*.7,0);o.updateMatrix();rebords.setMatrixAt(i,o.matrix);}scene.add(rebords);
     // ---------- la lueur : une petite boule chaude et un halo, dessinés en code, avec une lumière qui éclaire la paroi
     const halo = (taille, couleur) => {
       const c = document.createElement('canvas');
@@ -155,18 +160,16 @@ export default {
       if (p) cible.set(Math.max(-2.6, Math.min(2.6, p.x)), Math.max(1.3, Math.min(7, p.y)), Z_LUEUR);
     };
     let doigt = null;
-    toile.addEventListener('pointerdown', (e) => {
-      if (!actif()) return;
-      doigt = e.pointerId;
-      viser(e);
-    });
-    addEventListener('pointermove', (e) => { if (doigt === e.pointerId && actif()) viser(e); });
+    const commencer=(e)=>{if(!actif())return;doigt=e.pointerId;viser(e);};
+    const suivre=(e)=>{if(doigt===e.pointerId&&actif())viser(e);};
+    toile.addEventListener('pointerdown',commencer);addEventListener('pointermove',suivre);
     const lever = (e) => { if (doigt === e.pointerId) doigt = null; };
     addEventListener('pointerup', lever);
     addEventListener('pointercancel', lever);
+    const nettoyer=()=>{toile.removeEventListener('pointerdown',commencer);removeEventListener('pointermove',suivre);removeEventListener('pointerup',lever);removeEventListener('pointercancel',lever);};
 
     // ---------- déroulement
-    let phase = 'intro', trouvees = 0, indices = 0, depuis = 0, bonne = -1, parle = 0;
+    let phase = 'intro', trouvees = 0, indices = 0, depuis = 0, bonne = -1, parle = 0, indiceRetour=0;
     const dire = (texte, duree = 0) => {
       hud.question(nb(texte));
       api.dire(texte);
@@ -220,7 +223,9 @@ export default {
 
     // indice doux si l'enfant cherche longtemps (aucune pénalité visible, aucun compte à rebours)
     const indice = () => {
-      const reste = peintures.filter((p) => !p.trouvee);
+      if(phase!=='cherche'||indiceRetour>0)return;
+      const reste = peintures.filter((p) => !p.trouvee);if(!reste.length)return;
+      indiceRetour=3;depuis=0;
       const p = reste.reduce((a, b) => (a.m.position.distanceTo(lueur.position) < b.m.position.distanceTo(lueur.position) ? a : b));
       indices++;
       p.pouls = 3;
@@ -231,7 +236,7 @@ export default {
 
     // une petite question pour finir : pourquoi la vraie grotte de Lascaux est fermée
     const quiz = () => {
-      phase = 'quiz';
+      phase = 'quiz';nettoyer();
       parle++;
       cible.set(0, 1.4, Z_LUEUR); // la lueur redescend pour laisser voir les quatre peintures
       const q = 'En France, la grotte de Lascaux, en Dordogne, est célèbre. La vraie grotte est fermée au public. Pourquoi ?';
@@ -274,18 +279,18 @@ export default {
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const exposer = () => {
       window.__grotte = {
-        phase, trouvees, bonne, indices,
+        phase, trouvees, bonne, indices, decor:'reliefs-grotte',
         lueur: ecran(lueur.position),
         peintures: peintures.map((p) => ({ nom: p.nom, pt: ecran(new THREE.Vector3(p.x, p.y, 0.03)), allumee: p.eclat >= 0.55, trouvee: p.trouvee })),
       };
     };
-    api.boutons([]);
+    api.boutons([{html:'Indice',classe:'texte violet',action:indice,touche:'i'}]);
     compter();
     exposer();
 
     let t = 0, vu = 0;
     return (dt) => {
-      t += dt;
+      t += dt;indiceRetour=Math.max(0,indiceRetour-dt);
       // la lueur suit le doigt en douceur et tremble un peu
       lueur.position.lerp(cible, Math.min(1, dt * 9));
       lumiere.intensity = 9 + Math.sin(t * 7) * 0.5 + Math.sin(t * 13) * 0.3;

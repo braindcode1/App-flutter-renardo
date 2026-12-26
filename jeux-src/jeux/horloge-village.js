@@ -49,6 +49,7 @@ export default {
     place.position.set(0, 0.012, 1.4);
     place.receiveShadow = true;
     scene.add(place);
+    const paves=new THREE.InstancedMesh(new THREE.BoxGeometry(.25,.025,.22),mat('#bda586'),45);const pm=new THREE.Matrix4();for(let i=0;i<45;i++)paves.setMatrixAt(i,pm.makeTranslation((i%5-2)*.28,.02,1.95+Math.floor(i/5)*.24));scene.add(paves);
 
     const maison = (x, z, mur, toit, ry) => {
       const g = new THREE.Group();
@@ -173,12 +174,12 @@ export default {
       ? `${q.quoi} commence à ${long(q.debut)} et dure ${q.txt}. Règle l'heure de la fin !`
       : `Il est ${long(q.cible)}. Règle l'horloge !`);
 
-    let manche = -1, juste = 0, ouvert = false, fini = false;
+    let manche = -1, juste = 0, ouvert = false, fini = false,reprise=false,reprises=0;
     let t = 0, aff = 0; // t : l'heure réglée ; aff : l'heure affichée (les aiguilles la rejoignent en douceur)
     const proche = (x) => x + 720 * Math.round((aff - x) / 720);
 
     const exposer = () => {
-      window.__horloge = { ouvert, fini, manche, cible: ouvert ? manches[manche].cible : -1, t: mod(t) };
+      window.__horloge = { ouvert, fini, manche, cible: ouvert ? manches[manche].cible : -1, t: mod(t),reprise,reprises,paves:paves.count };
     };
 
     const tourner = (pas) => { if (!ouvert) return; t += pas; exposer(); };
@@ -198,7 +199,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= N) return finir();
       const q = manches[manche];
       let dep = q.debut;
@@ -223,7 +224,7 @@ export default {
       const q = manches[manche];
       hud.temps((manche + 1) / N);
       if (mod(t) === q.cible) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(new THREE.Vector3(0, CY + 1.3, 1.2));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         poule?.reagir(true);
@@ -251,16 +252,15 @@ export default {
         api.dire(`Pas tout à fait : ton horloge montre ${long(t)}. ${q.type === 'duree' ? `${long(q.debut)} plus ${q.txt}, ça fait ${long(q.cible)}. ` : ''}Pour ${long(q.cible)}, ${petiteLong(q.cible)} et ${grandeLong(q.cible)}. Regarde !`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         // l'horloge se règle toute seule sur la bonne heure
-        api.apres(1.4, () => { t = proche(q.cible); });
-        api.apres(7, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{hud.question('Réessaie : '+question(q));api.dire(parole(q));ouvert=true;exposer();});}else{api.apres(1.4,()=>{t=proche(q.cible);});api.apres(7,nouvelle);}
       }
     };
 
     api.boutons([
-      { html: '◀ Petite', classe: 'bleu texte', action: () => tourner(-60), touche: 'ArrowLeft' },
-      { html: 'Petite ▶', classe: 'bleu texte', action: () => tourner(60), touche: 'ArrowRight' },
-      { html: 'Grande ▶', classe: 'texte', action: () => tourner(15), touche: 'ArrowUp' },
-      { html: '✔ Valider', classe: 'vert texte', action: valider, touche: 'Enter' },
+      { html:'<span style="font-size:16px">◀ Petite</span>', classe: 'bleu texte', action: () => tourner(-60), touche: 'ArrowLeft' },
+      { html:'<span style="font-size:16px">Petite ▶</span>', classe: 'bleu texte', action: () => tourner(60), touche: 'ArrowRight' },
+      { html:'<span style="font-size:16px">Grande ▶</span>', classe: 'texte', action: () => tourner(15), touche: 'ArrowUp' },
+      { html:'<span style="font-size:16px">✔ Valider</span>', classe: 'vert texte', action: valider, touche: 'Enter' },
     ]);
 
     api.touchable(renard.groupe, () => {

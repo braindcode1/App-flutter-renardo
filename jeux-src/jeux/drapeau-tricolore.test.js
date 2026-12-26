@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('drapeau-tricolore', 7);
+module.exports = require('../reprise-planches.aide.cjs')('drapeau-tricolore', 7, 'pied-drapeau');

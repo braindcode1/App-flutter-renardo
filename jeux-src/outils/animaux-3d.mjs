@@ -8,20 +8,21 @@
 import * as THREE from 'three';
 import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
 import fs from 'fs';
+import {sphere, softCone, role, face as faceStudio, sourire, peintureVentre, finitionGLB, details} from './animaux-finition.mjs';
 
 globalThis.FileReader = class {
   readAsArrayBuffer(b){ b.arrayBuffer().then(r=>{ this.result=r; this.onloadend&&this.onloadend(); }); }
   readAsDataURL(b){ b.arrayBuffer().then(r=>{ this.result='data:'+b.type+';base64,'+Buffer.from(r).toString('base64'); this.onloadend&&this.onloadend(); }); }
 };
 
-const SPH = new THREE.SphereGeometry(1, 32, 20);
-const CONE = new THREE.ConeGeometry(1, 2, 28);
+const SPH = sphere;
+const CONE = softCone;
 const CYL = new THREE.CylinderGeometry(1, 1, 2, 28);
 const mats = {};
-const mat = (c, rough=0.38) => mats[c+rough] ||= Object.assign(new THREE.MeshStandardMaterial({ color: new THREE.Color(c), roughness: rough, metalness: 0 }), { name: 'mat_'+c.replace('#','') });
+const mat = (c, rough, type) => { const r=rough??(type==='fini'?.40:type==='peau'?.64:.76); return mats[c+r+type] ||= Object.assign(new THREE.MeshStandardMaterial({ color: new THREE.Color(c), roughness: r, metalness: 0 }), { name: type+'_'+c.replace('#','') }); };
 let uid = 0;
 function mesh(geo, color, p=[0,0,0], s=[1,1,1], r=[0,0,0], parent, rough) {
-  const m = new THREE.Mesh(geo, mat(color, rough));
+  const m = new THREE.Mesh(geo, mat(color, rough, role(parent,geo,color,s,rough,p)));
   m.name = 'm' + (uid++);
   m.position.set(...p); m.scale.set(...(typeof s==='number'?[s,s,s]:s)); m.rotation.set(...r);
   parent && parent.add(m); return m;
@@ -39,22 +40,8 @@ function rig(name, headPos){
   return { root, corps, inner, tete };
 }
 // big cute face on a head group; z = front surface distance
-function face(tete, { z=0.36, y=0.04, dx=0.17, size=0.115, cheek='#ff8fa8', cheekY=-0.1, cheekX=0.27, cheekZ }={}){
-  for (const sx of [-1,1]) {
-    const eye=grp(sx<0?'OeilG':'OeilD',[sx*dx,y,z],tete);
-    sph('#fffdf8',[0,0,0],[size*1.1,size*1.28,size*0.72],eye,null,0.25);
-    sph('#704333',[0,-0.006,size*0.44],[size*0.75,size*0.93,size*0.43],eye,null,0.2);
-    sph('#201b30',[0,-0.003,size*0.7],[size*0.57,size*0.76,size*0.24],eye,null,0.2);
-    sph('#ffffff',[-size*0.23,size*0.35,size*0.88],size*0.24,eye,null,0.15);
-    sph('#ffffff',[size*0.25,-size*0.3,size*0.9],size*0.1,eye,null,0.15);
-    sph('#473040',[sx*dx,y+size*1.62,z-0.025],[size*0.58,0.017,0.018],tete,[0,0,-sx*0.16]);
-    if (cheek) sph(cheek,[sx*cheekX,y+cheekY,(cheekZ??z-0.06)],[0.085,0.047,0.033],tete);
-  }
-}
-function smile(tete,y,z,w=0.07){
-  const curve=new THREE.QuadraticBezierCurve3(new THREE.Vector3(-w,y+0.018,z),new THREE.Vector3(0,y-w*0.65,z+0.012),new THREE.Vector3(w,y+0.018,z));
-  mesh(new THREE.TubeGeometry(curve,16,0.009,6,false),'#4a263b',[0,0,0],1,[0,0,0],tete);
-}
+function face(tete,options){ faceStudio(tete,options,grp); }
+function smile(tete,y,z,w=.07){ sourire(tete,y,z,w); }
 function feet(inner, color, pts, s=[0.13,0.08,0.17]){ pts.forEach(p=>sph(color,p,s,inner)); }
 
 const animals = {};
@@ -114,8 +101,8 @@ animals.cochon = () => { const C='#ff8fb5', D='#ff5f93';
   sph(C,[0,0.46,0],[0.5,0.46,0.46],R.inner);
   sph(C,[0,0,0],[0.42,0.38,0.38],R.tete);
   face(R.tete,{z:0.32,y:0.08,dx:0.18,cheek:D,cheekY:-0.12,cheekX:0.29});
-  cyl(D,[0,-0.08,0.38],[0.13,0.05,0.1],R.tete,[Math.PI/2,0,0]);
-  for (const sx of [-1,1]) sph('#b8336a',[sx*0.05,-0.08,0.435],[0.025,0.035,0.012],R.tete);
+  sph(D,[0,-0.08,0.375],[0.145,0.095,0.065],R.tete,null,.58);
+  for (const sx of [-1,1]) sph('#a24963',[sx*0.052,-0.074,0.433],[0.018,0.026,0.008],R.tete,[0,sx*.20,0],.68);
   smile(R.tete,-0.23,0.33,0.05);
   for (const [n,sx] of [['OreilleG',-1],['OreilleD',1]]) { const g=grp(n,[sx*0.25,0.28,0.02],R.tete); cone(D,[sx*0.04,0.08,0],[0.12,0.13,0.06],g,[0.35,0,-sx*0.45]); }
   for (const sx of [-1,1]) sph(C,[sx*0.44,0.48,0.12],[0.1,0.15,0.1],R.inner,[0,0,sx*0.5]);
@@ -140,7 +127,7 @@ animals.tortue = () => { const C='#5fe07a', S='#17a35a', S2='#0f7f47';
 function cat(name, C, L, opts){ // wolf / lion
   const R = rig(name,[0,0.97,0.08]);
   sph(C,[0,0.45,0],[0.44,0.45,0.4],R.inner); sph(L,[0,0.4,0.13],[0.31,0.33,0.3],R.inner);
-  if (opts.mane) for(let i=0;i<12;i++){const a=i/12*Math.PI*2; sph(opts.mane,[Math.cos(a)*0.4,Math.sin(a)*0.38+0.02,-0.06],[0.17,0.17,0.15],R.tete);}
+  if (opts.mane) for(let i=0;i<19;i++){const a=i/19*Math.PI*2, shade=i%3===0?'#d85c1c':i%3===1?'#e77b25':'#ff9b35'; sph(shade,[Math.cos(a)*0.39,Math.sin(a)*0.36+0.02,-0.06],[0.13,0.22,0.17],R.tete,[0,0,a-Math.PI/2],.83);}
   sph(C,[0,0,0],[0.42,0.39,0.38],R.tete);
   face(R.tete,{z:0.31,y:0.08,dx:0.17});
   sph(L,[0,-0.1,0.33],[0.19,0.13,0.13],R.tete);
@@ -217,6 +204,8 @@ fs.mkdirSync('out-v2',{recursive:true});
 const exporter = new GLTFExporter();
 for (const [key, build] of Object.entries(animals)) {
   const R = build();
+  peintureVentre(R,key);
+  details(R,key);
   // Larger head, compact body; preserve species silhouette and limb pivots.
   R.tete.scale.setScalar(1.13);
   R.tete.position.y += 0.045;
@@ -228,7 +217,7 @@ for (const [key, build] of Object.entries(animals)) {
   if(['souris','cochon','loup','lion'].includes(key)) for(const sx of [-1,1]){
     sph('#ffb9ce',[sx*0.2,0.087,0.272],[0.046,0.022,0.009],R.inner);
   }
-  R.root.userData={version:2,style:'jouet-cartoon',public:'enfants',units:'metres'};
+  R.root.userData={version:2,style:'studio-anime',public:'enfants',units:'metres'};
   const anims = clips(R);
   const eyeScale=[1,1,1];
   const blink=(dur)=>({st:[0,dur*.4,dur*.43,dur*.47,dur*.5,dur],s:[eyeScale,eyeScale,[1,.08,1],[1,.08,1],eyeScale,eyeScale]});
@@ -273,6 +262,6 @@ for (const [key, build] of Object.entries(animals)) {
   R.root.updateMatrixWorld(true);
   const scene = new THREE.Scene(); scene.name = R.root.name; scene.add(R.root);
   const buf = await new Promise((res,rej)=>exporter.parse(scene,res,rej,{binary:true,animations:anims}));
-  fs.writeFileSync(`out-v2/${key}.glb`, Buffer.from(buf));
+  fs.writeFileSync(`out-v2/${key}.glb`, finitionGLB(buf));
   console.log(key, (buf.byteLength/1024).toFixed(0)+' KB', anims.map(a=>a.name+':'+a.tracks.length).join(' '));
 }

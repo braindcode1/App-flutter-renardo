@@ -155,7 +155,7 @@ export function partiePlanches(api, o) {
     }
   }
 
-  let manche = -1, juste = 0, ouvert = false, ordre = [];
+  let manche = -1, juste = 0, ouvert = false, ordre = [], erreurManche=false;
   const proj = (x, y, z) => {
     camera.updateMatrixWorld();
     const v = new THREE.Vector3(x, y, z).project(camera);
@@ -164,7 +164,7 @@ export function partiePlanches(api, o) {
   const exposer = () => {
     const m = o.manches[manche];
     window[`__${o.id}`] = {
-      ouvert, manche,
+      ouvert, manche, erreurManche,
       bon: m ? ordre.indexOf(m.bon) : -1,
       points: m ? ordre.map((_, k) => proj(planches[k].x, planches[k].y, PZ + 0.04)) : [],
     };
@@ -193,7 +193,7 @@ export function partiePlanches(api, o) {
 
   const nouvelle = async () => {
     manche++;
-    ouvert = false;
+    ouvert = false; erreurManche=false;
     exposer();
     if (manche >= total) { finir(); return; }
     const m = o.manches[manche];
@@ -234,12 +234,12 @@ export function partiePlanches(api, o) {
     const choisi = ordre[k];
     const kb = ordre.indexOf(m.bon);
     const pb = planches[kb];
-    hud.temps((manche + 1) / total);
+    if (choisi === m.bon || !m.reessayer) hud.temps((manche + 1) / total);
     pb.face.color.set('#9BE7B8');
     void api.tween(pb.m.scale, { x: 1.05, y: 1.15 }, 0.15, 'sortie').then(() => api.tween(pb.m.scale, { x: 1, y: 1 }, 0.4, 'rebond'));
     const ok = choisi === m.bon;
     if (ok) {
-      hud.score(++juste);
+      if(!erreurManche) hud.score(++juste);
       api.etinceler(new THREE.Vector3(pb.x, pb.y, PZ + 0.3));
       hud.bandeau('Bravo !', '#2E8B57', 1100);
       api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
@@ -253,6 +253,15 @@ export function partiePlanches(api, o) {
       api.dire(`Pas tout à fait ! ${m.explication}`);
     }
     void (async () => {
+      if(!ok && m.reessayer){
+        // Option explicite par manche : l'enfant fait lui-même la correction.
+        erreurManche=true;
+        if(m.apresErreur) await m.apresErreur();
+        await api.attendre(3.2);
+        planches.forEach(p=>{p.face.color.set('#ffffff');p.m.rotation.z=0;});
+        if(m.dessin){decor.effacer();m.dessin(decor.g,TL,TH);decor.maj();}
+        hud.question(m.question);api.jouer('Listening_Gesture');ouvert=true;exposer();return;
+      }
       if (m.apres) await m.apres(ok);
       await api.attendre(ok ? 3.2 : 4.8);
       api.jouer('Idle_11');

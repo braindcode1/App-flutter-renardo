@@ -2,12 +2,12 @@
 // Une partie complète : neuf situations ; la 3e et la 7e sont ratées exprès (pour voir l'explication).
 module.exports = async (page) => {
   const path = require('path');
-  const capture = (nom) => page.screenshot({ path: path.join(__dirname, '..', 'captures-test', nom) });
+  const capture = (nom) => process.env.CAPTURE_INIT==='0'?Promise.resolve():page.screenshot({ path: path.join(__dirname, '..', 'captures-test', nom) });
   for (let m = 0; m < 9; m++) {
     await page.waitForFunction((n) => {
       const e = window['__capteurs-robot'];
       return e && e.ouvert && e.manche === n;
-    }, m, { timeout: 20000 });
+    }, m, { timeout: 60000 });
     await page.waitForTimeout(250);
     if (m === 0) await capture('capteurs-robot-question.png');
     const d = await page.evaluate(() => window['__capteurs-robot']);

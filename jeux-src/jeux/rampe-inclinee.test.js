@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/rampe-inclinee.test.js
 // Une partie complète : huit manches ; la 3e est ratée exprès (pour voir l'explication).
 module.exports = async (page) => {
@@ -11,7 +12,13 @@ module.exports = async (page) => {
     await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
     if (m === 0) {
       await page.waitForTimeout(700);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'rampe-inclinee-montee.png') });
+      await H.capturer(page,'rampe-inclinee','montee');
+    }
+    if(m===2){
+      await page.waitForFunction(([k,n])=>window[k]?.ouvert&&window[k].manche===n&&window[k].erreur,['__rampe',m],{timeout:60000});
+      const r=await page.evaluate(k=>window[k],'__rampe');
+      await page.locator('#bas button').nth(r.bon).click();
     }
   }
+  await H.fin(page,'rampe-inclinee',7);
 };

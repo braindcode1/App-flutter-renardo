@@ -5,6 +5,8 @@
 // coton, sable, cailloux. On verse ensuite l'eau du bassin : la boue reste dans le filtre et l'eau coule plus claire.
 // Manches : 2 constructions, 3 « couche manquante », 1 construction, puis « peut-on la boire ? » (non : les microbes
 // restent). Une erreur est toujours expliquée. Pas de chrono, pas de vies. Tout le décor est dessiné en code.
+import { bancSciences, materiauGrain } from '../decor-sciences-studio.js';
+import { enseigne } from '../decor-studio.js';
 const COUCHES = [
   { mot: 'Coton', Nom: 'Le coton', va: 'va', est: 'est', classe: 'bleu',
     role: 'Tout en bas, le coton retient les plus petites saletés et empêche le sable de couler.' },
@@ -29,7 +31,7 @@ export default {
   id: 'filtre-eau',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    bancSciences(api,{titre:'ATELIER DE FILTRATION',accent:'#577e68',theme:'filtre',sol:'#cbd1c5'});
     api.cadrer({ debout: [[0, 3.4, 11], [0, 2.9, 0]], couche: [[0, 3.2, 9], [0, 2.5, 0]] });
 
     const FX = 0.5, R = 0.68, H = 0.55, Y0 = 1.6, HAUT = Y0 + 3 * H;
@@ -75,7 +77,7 @@ export default {
     };
 
     // ---------- support en bois
-    const bois = mat('#8A5A33');
+    const bois = materiauGrain(THREE,'#a47950','#6a4e37','bois');
     for (const s of [-1, 1]) {
       const poteau = new THREE.Mesh(new THREE.BoxGeometry(0.14, 4.0, 0.14), bois);
       poteau.position.set(FX + s * 1.1, 2.0, 0);
@@ -90,6 +92,7 @@ export default {
     anneau.rotation.x = Math.PI / 2;
     anneau.position.set(FX, 3.9, 0);
     scene.add(anneau);
+    enseigne(THREE,scene,'CLAIRE ≠ POTABLE',FX,.48,.75,1.95,.42,'#9b4537');
 
     // ---------- le filtre : bouteille retournée (transparente), couches, eau boueuse en haut
     const filtre = new THREE.Group();
@@ -138,7 +141,7 @@ export default {
     const creerCouche = (i) => {
       const g = new THREE.Group();
       if (i === 0) {
-        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H * 0.8, 36), mat('#F3F0EA'));
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H * 0.8, 36), materiauGrain(THREE,'#f1eee8','#bab7ad'));
         base.position.y = H * 0.4;
         g.add(base);
         const blanc = mat('#FFFFFF');
@@ -149,7 +152,7 @@ export default {
           g.add(b);
         }
       } else if (i === 1) {
-        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 36), mat('#E3C27E'));
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 36), materiauGrain(THREE,'#e4c384','#9a763f'));
         base.position.y = H / 2;
         g.add(base);
         const grain = mat('#C49A52');
@@ -162,7 +165,7 @@ export default {
           g.add(p);
         }
       } else {
-        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H * 0.75, 36), mat('#6F7784'));
+        const base = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H * 0.75, 36), materiauGrain(THREE,'#7c8790','#424b53'));
         base.position.y = H * 0.375;
         g.add(base);
         for (let k = 0; k < 18; k++) {
@@ -251,9 +254,11 @@ export default {
 
     api.touchable(renard.groupe, () => { if (ouvert) { api.dire(qCourante); api.jouer('Talk_with_Hands_Open'); } });
 
+    let controles=[];
+    const verrouiller=oui=>controles.forEach(b=>b.disabled=oui);
     const boutonsCouches = () => {
       ordre = api.melanger([0, 1, 2]);
-      api.boutons(ordre.map((i) => ({ html: COUCHES[i].mot, classe: `texte ${COUCHES[i].classe}`, action: () => choisir(i) })));
+      controles=api.boutons(ordre.map((i) => ({ html: COUCHES[i].mot, classe: `texte ${COUCHES[i].classe}`, action: () => choisir(i) })));
     };
 
     const ouvrir = (texte, parler = true) => {
@@ -266,7 +271,7 @@ export default {
         labelQ.position.y = Y0 + niveau * H + H / 2;
         labelQ.visible = true;
       }
-      ouvert = true;
+      ouvert = true;verrouiller(false);
       etape++;
       exposer();
     };
@@ -323,7 +328,7 @@ export default {
       await api.attendre(0.3);
       verse = false;
       if (premierCoup) hud.score(++juste);
-      hud.bandeau('Eau claire !', '#2864B7', 1100);
+      hud.bandeau('Plus claire, pas potable !', '#2864B7', 1100);
       api.etinceler(new THREE.Vector3(FX, 1.0, 0.6), '#8FD3FF');
       ami?.reagir(true);
       api.jouer('Hop_with_Arms_Raised', { boucle: false, puis: 'Idle_11' });
@@ -359,7 +364,7 @@ export default {
     const choisir = (i) => {
       if (!ouvert) return;
       const p = plan[manche];
-      ouvert = false;
+      ouvert = false;verrouiller(true);
       fente.visible = false;
       labelQ.visible = false;
       exposer();
@@ -434,7 +439,7 @@ export default {
       } else if (p.type === 'manque') {
         boutonsCouches();
         for (let i = 0; i < 3; i++) if (i !== p.manque) placer(i, false);
-        niveau = p.manque;
+        niveau = p.manque;verrouiller(true);
         exposer();
         api.apres(0.6, () => ouvrir(`Voici ${eau.nom}. Il manque une couche ${POS[niveau]} du filtre. Laquelle ?`));
       } else {
@@ -442,7 +447,7 @@ export default {
         niv.verre = 0.72;
         saletes.visible = true;
         saletes.scale.setScalar(1);
-        api.boutons([
+        controles=api.boutons([
           { html: 'Oui', classe: 'texte violet', action: () => choisir(0) },
           { html: 'Non', classe: 'texte bleu', action: () => choisir(1) },
         ]);

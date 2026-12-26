@@ -60,6 +60,8 @@ export default {
     const fond = new THREE.Mesh(new THREE.BoxGeometry(N * C + 0.04, N * C + 0.04, 0.03), mat('#8C9BB0'));
     fond.position.set(0, YC, 0.01);
     scene.add(cadre, fond);
+    const cabochons=[];
+    for(const x of [-1,1])for(const y of [-1,1]){const a=new THREE.Mesh(new THREE.SphereGeometry(.055,10,8),new THREE.MeshBasicMaterial({color:'#fff5cc'}));a.position.set(x*(N*C/2+.065),YC+y*(N*C/2+.065),.005);a.scale.z=.4;scene.add(a);cabochons.push(a);}
     for (const x of [-1.3, 1.3]) {
       const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.8, 10), mat('#8A5A33'));
       pied.position.set(x, 0.4, -0.14);
@@ -90,7 +92,7 @@ export default {
     const ami = await api.animal('poussin', { taille: 0.5, position: [-1.0, 0, 2.4], tourne: 0.3 });
 
     // ---------- état
-    let manche = -1, ouvert = false, fini = false, parfaites = 0, erreurs = 0, explication = false;
+    let manche = -1, ouvert = false, fini = false, parfaites = 0, erreurs = 0, explication = false,indices=0,indiceDonne=false;
     let axeCourant = 'v', coteModele = 'a', couleur = COULEURS[0], modeleCourant = [], consigneManche = '';
     let restants = new Set();
 
@@ -115,7 +117,7 @@ export default {
     const exposer = () => {
       const faux = cases.find((k) => k.etat === 'vide' && cote(axeCourant, k.r, k.c) !== coteModele && !restants.has(k.i));
       window[ID] = {
-        ouvert, fini, manche, axe: axeCourant,
+        ouvert, fini, manche, axe: axeCourant,indices,cabochons:cabochons.length,
         cibles: [...restants].map((i) => ecran(cases[i])),
         faux: faux ? ecran(faux) : null,
       };
@@ -162,7 +164,7 @@ export default {
       fini = true;
       ouvert = false;
       exposer();
-      hud.consigne('');
+      hud.consigne('');api.boutons([]);
       const dont = parfaites > 0 ? `, dont ${parfaites} sans erreur` : '';
       const phrase = `Tu as complété les ${MANCHES} figures${dont} ! On compte les carreaux jusqu'à l'axe.`;
       hud.question(phrase);
@@ -198,7 +200,7 @@ export default {
       manche++;
       if (manche >= MANCHES) return finir();
       const motif = MOTIFS[manche];
-      erreurs = 0;
+      erreurs = 0;indiceDonne=false;
       explication = false;
       restants = new Set();
       for (const k of cases) k.etat = 'vide';
@@ -231,6 +233,7 @@ export default {
       hud.question(consigneManche);
       api.dire(consigneManche);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
+      const [b]=api.boutons([{html:'<span style="font-size:16px">Indice</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne||!restants.size)return;indiceDonne=true;indices++;indice();exposer();}}]);b.style.height='48px';
       api.apres(0.6, () => { ouvert = true; exposer(); });
     };
 

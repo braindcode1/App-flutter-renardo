@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/puzzle-images.test.js
 // Une partie complète : à chaque tour, on remet à sa place la première pièce mal placée (deux touchers).
 // Au premier puzzle, on touche deux fois le même carré (le choix s'annule) pour vérifier ce cas.
@@ -11,16 +12,18 @@ module.exports = async (page) => {
       { timeout: 30000 },
     );
     const d = await page.evaluate(() => window.__puzzle);
-    if (d.fini) return;
+    if (d.fini) {await H.fin(page,'puzzle-images',3);return;}
     dernier = d.tour;
     await page.waitForTimeout(250);
     if (!capture && d.manche === 1) {
       capture = true;
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'puzzle-images-3x3.png') });
+      await H.capturer(page,'puzzle-images','3x3');
     }
     const a = d.ordre.findIndex((p, q) => p !== q);
     const b = d.ordre.indexOf(a);
     if (!annule) {
+      await page.locator('#bas button').first().click();
+      await page.waitForFunction(()=>window.__puzzle?.indice>=0);
       annule = true;
       await page.mouse.click(d.points[a][0], d.points[a][1]);
       await page.waitForTimeout(200);

@@ -5,7 +5,7 @@
 // 2) Le vélo suit la piste du permis : feu rouge, feu vert, l'adulte qui dit « Arrête-toi », le STOP, tourner
 //    (5 manches). Pas de chrono, pas de vies ; chaque erreur est expliquée et la bonne conduite est montrée.
 // Le vélo, le feu, le panneau STOP et la piste sont dessinés en code avec des formes simples.
-const EQUIP = [
+export const EQUIP = [
   {
     id: 'casque', nom: 'Le casque', role: 'il protège la tête',
     indice: "Il protège ta tête. Il est obligatoire avant 12 ans. Qu'est-ce que c'est ?",
@@ -29,12 +29,12 @@ const EQUIP = [
   {
     id: 'gilet', nom: 'Le gilet', role: 'il se voit de loin',
     indice: "Tu l'enfiles comme une veste. Il est jaune et se voit de loin.",
-    fait: 'Avec le gilet jaune, les autres te voient bien, même de loin.',
+    fait: 'Un gilet rétroréfléchissant aide à être visible. Il est obligatoire hors ville la nuit ou si la visibilité est mauvaise.',
   },
 ];
 
 // Piste : le premier choix de chaque manche est la bonne réponse (les boutons sont mélangés ensuite).
-const STATIONS = [
+export const STATIONS = [
   {
     id: 'feu', panneau: 'feu', arret: 0,
     manches: [
@@ -57,7 +57,7 @@ const STATIONS = [
   {
     id: 'tourner', panneau: 'route', arret: 0,
     manches: [
-      { q: 'Tu veux tourner à gauche. Que fais-tu ?', choix: ['Bras tendu', 'Je fonce', 'Je zigzague'], fait: 'Pour tourner, je regarde bien autour de moi, puis je tends le bras du côté où je vais.' },
+      { q: 'Tu veux tourner à gauche. Que fais-tu ?', choix: ['Bras tendu', 'Je fonce', 'Je zigzague'], fait: 'Avec l’adulte, je vérifie autour et derrière moi, je signale avec mon bras puis je tourne seulement quand la voie est libre.' },
     ],
   },
 ];
@@ -107,6 +107,12 @@ export default {
     const routeGauche = sol(1.4, 8, '#7D8794', 1.4, 0.012, -4.25);
     routeGauche.visible = false;
 
+    // Circuit d'entraînement : allée colorée, plots et un portique de vérification des équipements.
+    for(let i=0;i<7;i++){const x=-3+i;const b=maille(new THREE.ConeGeometry(.115,.36,12),mat('#F2A33B'));b.position.set(x,.18,1.37);scene.add(b);const a=maille(new THREE.BoxGeometry(.24,.04,.24),mat('#F7E5D2'));a.position.set(x,.02,1.37);scene.add(a);}
+    const checkC=document.createElement('canvas');checkC.width=640;checkC.height=110;const checkG=checkC.getContext('2d');const checkT=new THREE.CanvasTexture(checkC);checkT.colorSpace=THREE.SRGBColorSpace;
+    const liste=new THREE.Mesh(new THREE.PlaneGeometry(3.8,.66),new THREE.MeshBasicMaterial({map:checkT}));liste.position.set(0,2.0,-2.2);scene.add(liste);
+    for(const x of [-1.6,1.6]){const p=maille(new THREE.BoxGeometry(.09,1.7,.1),mat('#516C7C'));p.position.set(x,.85,-2.24);scene.add(p);}
+    const afficherChecklist=(n)=>{checkG.fillStyle='#213C50';checkG.fillRect(0,0,640,110);checkG.fillStyle='#FFF8EC';checkG.font='bold 30px sans-serif';checkG.textAlign='center';checkG.fillText('VÉLO VÉRIFIÉ AVEC UN ADULTE',320,34);for(let i=0;i<5;i++){checkG.fillStyle=i<n?'#81DDB0':'#637B8D';checkG.fillRect(50+i*110,58,98,36);}checkT.needsUpdate=true;};afficherChecklist(0);
     // ---------- le feu
     const gris = mat('#9AA3AF');
     const feu = new THREE.Group();
@@ -288,7 +294,7 @@ export default {
     const POINTS = { casque: [-0.24, 1.05, 0], freins: [0.39, 0.96, 0], lumieres: [0.44, 0.88, 0.1], sonnette: [0.33, 1.04, 0.13], gilet: [-0.5, 0.82, 0] };
     const pret = new Set();
     const installer = (id) => {
-      pret.add(id);
+      pret.add(id);afficherChecklist(pret.size);
       if (id === 'casque') apparaitre(casque);
       if (id === 'gilet') apparaitre(gilet);
       if (id === 'sonnette') {
@@ -316,14 +322,14 @@ export default {
     const ami = await api.animal('poussin', { taille: 0.4, position: [-2.25, 0, -0.85], tourne: 0.4 }).catch(() => null);
 
     // ---------- déroulé
-    let ouvert = false, fini = false, manche = -1, bon = -1, nChoix = 0, juste = 0, question = IDEE;
-    const exposer = () => { window['__permis-velo'] = { ouvert, fini, manche, bon, n: nChoix }; };
+    let ouvert = false, fini = false, manche = -1, bon = -1, nChoix = 0, juste = 0, question = IDEE,essai=0,station=null;
+    const exposer = () => { window['__permis-velo'] = { ouvert, fini, manche, bon, n: nChoix,essai,pret:[...pret],station,veloX:velo.position.x }; };
     api.touchable(renard.groupe, () => { if (ouvert) { api.dire(question); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); } });
     api.boutons([]);
 
     /** Pose une question avec des boutons-mots ; renvoie l'indice du bouton touché. */
-    const demander = (q, choix, juste1, etape) => new Promise((ok) => {
-      manche++;
+    const demander = (q, choix, juste1, etape,reprise=false) => new Promise((ok) => {
+      if(!reprise){manche++;essai=0;}else essai++;
       question = q;
       bon = juste1;
       nChoix = choix.length;
@@ -333,7 +339,7 @@ export default {
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       api.boutons(choix.map((t, i) => ({
         html: t,
-        classe: `${COULEURS[i % COULEURS.length]} texte`,
+        classe: `${COULEURS[i % COULEURS.length]} texte`,touche:String(i+1),
         action: () => {
           if (!ouvert) return;
           ouvert = false;
@@ -346,7 +352,7 @@ export default {
     });
 
     const bravo = (texte) => {
-      hud.score(++juste);
+      if(essai===0)hud.score(++juste);
       hud.bandeau('Bravo !', '#2E8B57', 1000);
       hud.question(texte);
       api.dire(`Bravo ! ${texte}`);
@@ -365,22 +371,11 @@ export default {
     async function equiper() {
       hud.jauge('Vélo prêt : 0 / 5', 0);
       for (const e of api.melanger(EQUIP)) {
-        const choix = api.melanger([e, ...api.melanger(EQUIP.filter((x) => x !== e)).slice(0, 3)]);
-        const i = await demander(e.indice, choix.map((c) => c.nom), choix.indexOf(e), 'équipe ton vélo');
-        hud.temps((manche + 1) / TOTAL);
-        installer(e.id);
-        hud.jauge(`Vélo prêt : ${pret.size} / 5`, pret.size / 5);
-        if (choix[i] === e) {
-          bravo(e.fait);
-          await api.attendre(5);
-        } else {
-          const f = choix[i];
-          const t = `Tu as choisi ${f.nom.toLowerCase()} : ${f.role}. Ici, c'était ${e.nom.toLowerCase()}.`;
-          oups(`C'était ${e.nom.toLowerCase()}`, t, `${t} ${e.fait}`);
-          await api.attendre(3.2);
-          hud.question(e.fait);
-          await api.attendre(3.5);
-        }
+        const choix = api.melanger([e, ...api.melanger(EQUIP.filter((x) => x !== e)).slice(0, 2)]);
+        let i=await demander(e.indice,choix.map(c=>c.nom.replace(/^L[ae]s? /i,'')),choix.indexOf(e),'équipe ton vélo');
+        while(choix[i]!==e){const f=choix[i];const t=`${f.nom} : ${f.role}. Ici, il faut ${e.nom.toLowerCase()}. Réessaie !`;oups('Réessaie',t,t);await api.attendre(3.8);i=await demander(e.indice,choix.map(c=>c.nom.replace(/^L[ae]s? /i,'')),choix.indexOf(e),'équipe ton vélo',true);}
+        installer(e.id);hud.temps((manche+1)/TOTAL);hud.jauge(`Vélo prêt : ${pret.size} / 5`,pret.size/5);bravo(e.fait);await api.attendre(4);
+
       }
     }
 
@@ -404,7 +399,7 @@ export default {
       await api.tween(velo.position, { x: 3.9 }, 2.2, 'entreeSortie');
 
       for (const s of STATIONS) {
-        montrer(s.panneau);
+        station=s.id;montrer(s.panneau);
         if (s.panneau === 'feu') couleurFeu(0);
         velo.rotation.set(0, 0, 0);
         velo.position.set(-3.8, 0, 0.5);
@@ -412,16 +407,10 @@ export default {
         for (const m of s.manches) {
           if (m.vert) { couleurFeu(2); await api.attendre(0.4); }
           const choix = api.melanger(m.choix);
-          const i = await demander(m.q, choix, choix.indexOf(m.choix[0]), 'la piste');
-          hud.temps((manche + 1) / TOTAL);
-          if (choix[i] === m.choix[0]) {
-            bravo(m.fait);
-            api.etinceler(new THREE.Vector3(velo.position.x, 1.4, 0.6));
-            await api.attendre(5);
-          } else {
-            oups(`Il fallait : ${m.choix[0]}`, `Pas tout à fait. ${m.fait}`, `Pas tout à fait. Tu as choisi : ${choix[i]}. ${m.fait}`);
-            await api.attendre(6.5);
-          }
+          let i=await demander(m.q,choix,choix.indexOf(m.choix[0]),'la piste');
+          while(choix[i]!==m.choix[0]){oups('On attend',`Pas tout à fait. ${m.fait}`,`Pas tout à fait. ${m.fait}`);await api.attendre(4);i=await demander(m.q,choix,choix.indexOf(m.choix[0]),'la piste',true);}
+          hud.temps((manche+1)/TOTAL);bravo(m.fait);api.etinceler(new THREE.Vector3(velo.position.x,1.4,.6));await api.attendre(4);
+
         }
         if (s.id === 'tourner') {
           await api.tween(velo.position, { x: 1.4 }, 1.6, 'entreeSortie');

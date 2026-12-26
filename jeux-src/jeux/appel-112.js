@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/appel-112.js
 // Jeu — J'appelle le 112 (EMC, leçon 254 « Les gestes qui sauvent et le 112 »).
 // Une histoire imaginée : au parc, Mamie ne se sent pas bien et s'assoit sur le banc. On ne voit pas Mamie, rien de
@@ -66,7 +67,7 @@ const MANCHES = [
       { t: 'Personne', pourquoi: 'Si personne n\'est appelé, les secours ne savent pas qu\'il faut venir.' },
     ],
     fait: 'Le 112 est le numéro d\'urgence européen. Il est gratuit. Il y a aussi le 15, le 17 et le 18.',
-    tel: { lignes: ['112', 'appel', 'en cours'], tailles: [1.4, 0.75, 0.75], fond: '#2E8B57' },
+    tel: { lignes: ['112', 'appel fictif', 'simulation'], tailles: [1.4, 0.75, 0.75], fond: '#2E8B57' },
   },
   {
     etape: 1,
@@ -138,6 +139,7 @@ export default {
     const { THREE, scene, renard, hud } = api;
     void MOTS;
     api.foret(false);
+    decorApprentissage(api, 'appel-112');
     api.cadrer({ debout: [[0, 3, 8.5], [0, 1.5, 0]], couche: [[0, 2.6, 9], [0, 1.3, 0]] });
 
     // ---------- panneau de texte dessiné dans un canvas
@@ -172,6 +174,7 @@ export default {
     };
 
     // ---------- décor : allée, banc, couverture
+    const simulation=ecran(4.0,.38);simulation.position.set(0,3.8,-1.7);simulation.userData.ecrire(['SIMULATION · AUCUN APPEL'],'#23324A','#FFF8EC',[.9]);scene.add(simulation);
     const allee = new THREE.Mesh(new THREE.PlaneGeometry(40, 1.4), new THREE.MeshLambertMaterial({ color: '#f1d9a7' }));
     allee.rotation.set(-Math.PI / 2, 0, 0);
     allee.position.set(0, 0.01, -1.7);
@@ -248,8 +251,8 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     const ami = await api.animal('poussin', { taille: 0.45, position: [-0.2, 0, 1.6], tourne: 0, toucher: true });
 
-    let m = -1, juste = 0, ouvert = false, bon = -1, fini = false, actif = -1, choix = [], els = [];
-    const exposer = () => { window.__appel112 = { ouvert, manche: m, bon, n: choix.length, fini }; };
+    let m = -1, juste = 0, ouvert = false, bon = -1, fini = false, actif = -1, choix = [], els = [], erreur=false;
+    const exposer = () => { window.__appel112 = { ouvert, manche: m, bon, n: choix.length, fini, erreur, simulation:true }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && MANCHES[m]) { api.dire(MANCHES[m].q); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -278,7 +281,7 @@ export default {
     };
 
     const nouvelle = () => {
-      m++;
+      m++; erreur=false;
       if (m >= MANCHES.length) return finir();
       const q = MANCHES[m];
       effets(q.debut);
@@ -303,7 +306,7 @@ export default {
       els[bon]?.classList.remove('bleu');
       els[bon]?.classList.add('vert');
       if (i === bon) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(nb(q.fait));
         api.dire(`Bravo ! ${q.fait}`);
@@ -321,12 +324,14 @@ export default {
         api.dire(`Pas tout à fait. ${t}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
-        effets(q);
-        api.apres(7.5, nouvelle);
+        erreur=true;api.apres(3.2,()=>{
+          els.forEach(el=>{el.classList.remove('vert','rouge');el.classList.add('bleu');});
+          hud.question(nb(q.q));ouvert=true;exposer();
+        });
       }
     };
 
-    hud.consigne('Protéger, alerter, secourir');
+    hud.consigne('Simulation : protéger, alerter, secourir');
     hud.question(nb(IDEE));
     hud.temps(0);
     hud.score(0);

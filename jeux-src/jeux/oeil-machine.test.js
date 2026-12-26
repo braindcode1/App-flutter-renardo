@@ -1,22 +1,12 @@
-// jeux/oeil-machine.test.js
-// Une partie complète : huit images ; on répond après 1 à 4 cases ouvertes, la 3e image est ratée exprès.
-const path = require('path');
-module.exports = async (page) => {
-  for (let m = 0; m < 8; m++) {
-    const n = 1 + (m % 4);
-    await page.waitForFunction(([mm, nn]) => {
-      const d = window['__oeil-machine'];
-      return d && d.ouvert && d.manche === mm && d.ouverts >= nn;
-    }, [m, n], { timeout: 30000 });
-    await page.waitForTimeout(150);
-    if (m === 1) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'oeil-machine-question.png') });
-    const d = await page.evaluate(() => window['__oeil-machine']);
-    const i = m === 2 ? (d.bon + 1) % 3 : d.bon;
-    const b = await page.locator('#bas button').nth(i).boundingBox();
-    await page.mouse.click(b.x + b.width / 2, b.y + b.height / 2);
-    if (m === 2) {
-      await page.waitForTimeout(400);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'oeil-machine-erreur.png') });
-    }
-  }
-};
+const {snap,fin,etat,btn,ouvert,assert}=require('./studio-scenario-116-125.cjs');
+module.exports=async page=>{
+ const key='__oeil-machine';
+ for(let m=0;m<8;m++){
+  let d=await ouvert(page,key,m);const n=1+m%4;assert.equal(d.ouverts,1);
+  if(!m){await page.waitForTimeout(1500);assert.equal((await etat(page,key)).ouverts,1,'révélation automatique');}
+  for(let k=1;k<n;k++){await btn(page,3);d=await etat(page,key);assert.equal(d.ouverts,k+1);}
+  if(m===1){await page.waitForFunction(n=>window.__oeilVisuels()>=n,n,{timeout:30000});await snap(page,'oeil-machine');}
+  if(m===2){await btn(page,(d.bon+1)%3);d=await ouvert(page,key,m,{erreurs:1});assert.equal(d.ouverts,n+1);}
+  await btn(page,d.bon);
+ }await fin(page,19);
+}

@@ -11,11 +11,12 @@ module.exports = async (page) => {
     await photo(`q${m + 1}-${d.trio.join('_')}`);
     const i = m === 2 || m === 5 ? (d.bon + 1) % 3 : d.bon;
     if (d.mode === 'toucher') {
-      if (m === 0) await page.click('#bas button'); // 🔊 : Renardeau redit la question
+      if (m === 0) {await page.locator('#bas button').first().click();await page.locator('#bas button').nth(1).click();} // 🔊 : Renardeau redit la question
       await page.mouse.click(d.points[i][0], d.points[i][1]);
     } else {
       await page.click(`#bas button:nth-child(${i + 1})`);
     }
     if (m === 2 || m === 5) { await page.waitForTimeout(500); await photo(`erreur${m + 1}`); }
   }
+  const d=await page.evaluate(()=>window.__drapeaux);if(d.indices!==1||d.decor!=='place-nations')throw Error('indice ou place non vérifié');
 };

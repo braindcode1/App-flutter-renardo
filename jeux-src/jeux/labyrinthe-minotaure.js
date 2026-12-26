@@ -137,7 +137,8 @@ export default {
 
     let N = 3, mid = 1, murs = null, dist = null, lab = null;
     let cur = [0, 0], pile = [], file = [], bouge = false, porte = false;
-    let phase = 'attente', manche = -1, juste = 0, tic = 0, enErreur = false, texte = '', t = 0;
+    let phase = 'attente', manche = -1, juste = 0, tic = 0, enErreur = false, texte = '', t = 0,indices=0,piliers=0;
+    const anneauIndice=new THREE.Mesh(new THREE.TorusGeometry(S*.28,.035,8,24),new THREE.MeshBasicMaterial({color:'#F2B33D'}));anneauIndice.rotation.x=-Math.PI/2;anneauIndice.visible=false;scene.add(anneauIndice);
     const tirage = api.melanger([
       ...api.melanger(QUESTIONS.filter((q) => q.r === 0)).slice(0, 3),
       ...api.melanger(QUESTIONS.filter((q) => q.r === 1)).slice(0, 3),
@@ -153,6 +154,7 @@ export default {
       lab = new THREE.Group();
       scene.add(lab);
       const L = N * S;
+      piliers=0;for(const x of [-S*.62,S*.62]){const m=new THREE.Mesh(new THREE.CylinderGeometry(.10,.15,.46,10),new THREE.MeshLambertMaterial({color:'#d2bea0'}));m.position.set(x,.23,L/2+.24);lab.add(m);piliers++;}
       const dalle = new THREE.Mesh(new THREE.PlaneGeometry(L, L), matSol);
       dalle.rotation.set(-Math.PI / 2, 0, 0);
       dalle.position.set(0, 0.01, 0);
@@ -229,17 +231,19 @@ export default {
       const prochain = d ? DIRS[d].touche : null;
       window['__labyrinthe-minotaure'] = {
         phase, manche, bouge, tic, fini: phase === 'fini', taille: N, case: cur.slice(),
-        prochain,
+        prochain,indices,piliers,
         mauvaise: Object.values(DIRS).map((v) => v.touche).find((k) => k !== prochain) || null,
         bon: phase === 'question' ? tirage[manche].r : -1,
       };
     }
 
+    const indice=()=>{if(bouge||!['entree','sortie'].includes(phase))return;const d=prochainDir();if(!d)return;const v=voisin(cur[0],cur[1],d);if(!v)return;indices++;anneauIndice.position.copy(monde(v[0],v[1]));anneauIndice.position.y=.075;anneauIndice.visible=true;hud.question('Indice : avance vers le cercle doré.');api.dire('Avance vers le cercle doré.');exposer();};
     const fleches = () => api.boutons([
       { html: '⬅️', classe: 'bleu', action: () => deplacer('o'), touche: 'ArrowLeft' },
       { html: '⬆️', classe: 'bleu', action: () => deplacer('n'), touche: 'ArrowUp' },
       { html: '⬇️', classe: 'bleu', action: () => deplacer('s'), touche: 'ArrowDown' },
-      { html: '➡️', classe: 'bleu', action: () => deplacer('e'), touche: 'ArrowRight' },
+      {html:'➡️',classe:'bleu',action:()=>deplacer('e'),touche:'ArrowRight'},
+      {html:'<span style="font-size:13px">Indice</span>',classe:'texte violet',action:indice},
     ]);
     api.glisser((sens) => deplacer({ gauche: 'o', droite: 'e', haut: 'n', bas: 's' }[sens]));
 
@@ -253,7 +257,7 @@ export default {
     }
 
     function deplacer(d) {
-      tic++;
+      tic++;anneauIndice.visible=false;
       if (!d || bouge || (phase !== 'entree' && phase !== 'sortie')) { exposer(); return; }
       const [r, c] = cur;
       const v = voisin(r, c, d);
@@ -320,7 +324,7 @@ export default {
     }
 
     function auCentre() {
-      phase = 'question';
+      anneauIndice.visible=false;phase = 'question';
       enErreur = false;
       porte = true;
       etoile.scale.setScalar(0.3);

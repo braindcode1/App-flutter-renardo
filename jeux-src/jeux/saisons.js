@@ -105,6 +105,15 @@ export default {
       api.touchable(g, () => choisir(id));
       panneaux[id] = { g, cadre, x, y };
     }
+    // Frise circulaire des saisons dans le décor : les quatre couleurs
+    // se suivent, sans signaler la réponse de la question en cours.
+    const couronne=new THREE.Mesh(new THREE.RingGeometry(3.28,3.45,64),new THREE.MeshBasicMaterial({color:'#dfbd8b',side:THREE.DoubleSide}));
+    couronne.position.set(0,4.78,-.32);groupePanneaux.add(couronne);
+    for(const [i,id] of IDS.entries()){
+      const a=i/4*Math.PI*2-Math.PI/4;
+      const rep=new THREE.Mesh(new THREE.CircleGeometry(.15,24),new THREE.MeshBasicMaterial({color:SAISONS[id].couleur}));
+      rep.position.set(Math.sin(a)*3.36,4.78+Math.cos(a)*3.36,-.30);groupePanneaux.add(rep);
+    }
     // un poteau central en bois porte les quatre panneaux
     const poteau = new THREE.Mesh(new THREE.BoxGeometry(0.26, 7.8, 0.18), new THREE.MeshLambertMaterial({ color: '#8a5a33' }));
     poteau.position.set(0, 3.9, -0.25);
@@ -142,7 +151,10 @@ export default {
     const motNuit = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.6 * 140 / 400), etiquette('🌙 nuit', '#FFF8EC', 400, 140, 92, '#23324A'));
     motNuit.position.set(2.1, -1.95, 0.8);
     motJour.visible = motNuit.visible = false;
-    ciel.add(astre, terre, ombre, motJour, motNuit);
+    // Repère solidaire de la Terre : il passe réellement du jour à la nuit.
+    const repere=new THREE.Mesh(new THREE.SphereGeometry(.09,12,10),new THREE.MeshBasicMaterial({color:'#f9a54e'}));repere.position.set(0,0,1.36);terre.add(repere);
+    const rayons=new THREE.Group();for(let j=-1;j<=1;j++){const ligne=new THREE.Mesh(new THREE.BoxGeometry(1.05,.026,.026),new THREE.MeshBasicMaterial({color:'#f6ce67'}));ligne.position.set(-.6,j*.45,0);rayons.add(ligne);}
+    ciel.add(astre, terre, ombre, motJour, motNuit,rayons);
 
     const dire = (t) => api.dire(t.replace(/\u00a0/g, ' '));
     const IDEE = 'Il y a quatre saisons. Écoute, puis touche la bonne saison !';
@@ -155,13 +167,14 @@ export default {
     const tirage = Object.fromEntries(IDS.map((id) => [id, api.melanger(INDICES[id]).slice(0, 2)]));
     let ordre;
     do { ordre = api.melanger([...IDS, ...IDS]); } while (ordre.some((s, i) => i > 0 && s === ordre[i - 1]));
-    const questions = ordre.map((id) => ({ id, indice: tirage[id].pop() }));
+    const vus=new Set();
+    const questions=ordre.map(id=>{const indice=tirage[id].pop(),ancien=IDS[(IDS.indexOf(id)+3)%4],cycle=vus.has(id);vus.add(id);return {id,cycle,ancien,indice:cycle?['🔄','Quelle saison vient après '+SAISONS[ancien].nom+' ?',indice[2]]:indice};});
 
     let manche = -1, juste = 0, ouvert = false, phase = 'saisons', bonJN = null, jnFaits = 0, jnJustes = 0;
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const exposer = () => {
       window.__saisons = {
-        ouvert, manche, phase, bon: phase === 'saisons' && manche >= 0 && manche < MANCHES ? questions[manche].id : bonJN,
+        ouvert, manche, phase, cycles:questions.filter(q=>q.cycle).length, decor:'roue-et-repere-terre', bon: phase === 'saisons' && manche >= 0 && manche < MANCHES ? questions[manche].id : bonJN,
         points: Object.fromEntries(IDS.map((id) => [id, ecran(new THREE.Vector3(panneaux[id].x, panneaux[id].y + 0.2, 0))])),
       };
     };
@@ -285,7 +298,7 @@ export default {
         hud.score(++juste);
         api.etinceler(new THREE.Vector3(bonP.x, bonP.y, 0.6));
         hud.bandeau('Bravo !', '#2E8B57', 900);
-        const t = `Oui ! ${s.en}, ${q.indice[2]}.`;
+        const t = q.cycle?`Oui ! Après ${SAISONS[q.ancien].nom}, vient ${s.nom}.`:`Oui ! ${s.en}, ${q.indice[2]}.`;
         hud.question(nb(t));
         dire(t);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
@@ -294,7 +307,7 @@ export default {
       } else {
         // l'erreur est expliquée : on montre la bonne saison
         panneaux[id].cadre.material.color.set('#C0392B');
-        const t = `Non, c'est ${s.nom}. ${s.en}, ${q.indice[2]}.`;
+        const t = q.cycle?`Après ${SAISONS[q.ancien].nom}, vient ${s.nom}.`:`C'est ${s.nom}. ${s.en}, ${q.indice[2]}.`;
         hud.question(nb(t));
         dire(t);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });

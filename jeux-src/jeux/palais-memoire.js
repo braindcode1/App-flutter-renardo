@@ -72,6 +72,8 @@ export default {
       nom.position.set(p.x, 0.065, p.z - 0.38);
       scene.add(nom);
     });
+    const pasJardin=[];
+    for(let i=0;i<5;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.37,.03,.24),new THREE.MeshLambertMaterial({color:'#b8b2a1'}));m.position.set(0,.02,3.04+i*.28);scene.add(m);pasJardin.push(m);}
     const creme = '#FFF8EC';
     bloc(4.92, MUR, 0.12, creme, 0, MUR / 2, -2.4);
     bloc(4.92, MUR, 0.12, creme, 0, MUR / 2, 2.4);
@@ -124,9 +126,9 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // ---------- état
-    let phase = 'intro', tour = 0, manche = -1, bon = -1, ouvert = false, juste = 0;
+    let phase = 'intro', tour = 0, manche = -1, bon = -1, ouvert = false, juste = 0,repetitions=0;
     let repondre = null, pret = null, questionCourante = '', poses = [];
-    const exposer = () => { window['__palais-memoire'] = { phase, tour, manche, bon, ouvert, juste }; };
+    const exposer = () => { window['__palais-memoire'] = { phase, tour, manche, bon, ouvert, juste,repetitions,pasJardin:pasJardin.length }; };
 
     api.touchable(renard.groupe, () => {
       if (ouvert && questionCourante) { api.dire(questionCourante); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
@@ -141,7 +143,7 @@ export default {
       r(i);
     };
     const boutonsPieces = () => api.boutons(PIECES.map((p, i) => ({
-      html: p.titre, classe: `${p.classe} texte`, action: () => choisir(i), touche: String(i + 1),
+      html: `<span style="display:block;font-size:clamp(13px,4.2vw,20px);line-height:1.04;overflow-wrap:anywhere">${p.titre}</span>`, classe: `${p.classe} texte`, action: () => choisir(i), touche: String(i + 1),
     })));
 
     /** Renardeau range les objets : chaque pièce reçoit au plus deux objets, toutes sont utilisées dès 4 objets. */
@@ -251,7 +253,7 @@ export default {
         phase = 'regarde';
         hud.question(`Retiens où sont les ${objs.length} objets. Prends ton temps.`);
         api.dire(`Regarde bien où sont les ${objs.length} objets. Quand tu as retenu, appuie sur « J'ai retenu ».`);
-        api.boutons([{ html: "J'ai retenu", classe: 'vert texte', touche: ' ', action: () => { if (pret) { const r = pret; pret = null; r(); } } }]);
+        api.boutons([{html:'<span style="font-size:18px">J’ai retenu</span>',classe:'vert texte',touche:' ',action:()=>{if(pret){const r=pret;pret=null;r();}}},{html:'<span style="font-size:17px">🔁 Réviser</span>',classe:'texte violet',action:()=>{if(!pret)return;repetitions++;const texte=poses.map(o=>`${cap(o.nom)} : ${PIECES[o.piece].nom}`).join('. ')+'.';hud.question(texte);api.dire(texte);exposer();}}]);
         await new Promise((ok) => { pret = ok; exposer(); });
 
         phase = 'ferme';

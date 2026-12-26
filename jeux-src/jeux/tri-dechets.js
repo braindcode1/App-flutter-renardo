@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/tri-dechets.js
 // Jeu — Le centre de tri (chimie, leçon 236 « Trier et recycler les matériaux »).
 // Des déchets arrivent sur un tapis roulant dessiné en code. L'enfant choisit le bon bac : verre,
@@ -21,6 +22,7 @@ export default {
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'tri-dechets');
     api.cadrer({ debout: [[0, 5.5, 11], [0, 1.5, -2]], couche: [[0, 4.6, 11.5], [0, 1.5, -1.5]] });
     await api.chargerObjets(['bocal-ferme', 'boite-fermee', 'pomme', 'crepe', 'champignon', 'crayon', 'voiture'], 0.85);
 
@@ -163,7 +165,7 @@ export default {
       { nom: 'un vieux journal', bac: 1, fait: 'Le papier se recycle. Dans beaucoup de communes, il va dans le bac jaune avec les emballages.', faire: journal },
       { nom: 'une bouteille en plastique', bac: 1, fait: 'Le plastique de certaines bouteilles devient de nouvelles bouteilles ou des fibres pour des vêtements.', faire: () => bouteille('#8EC9F0', 0.7, '#2864B7', '#F2B33D') },
       { nom: 'une pomme abîmée', bac: 2, fait: 'Les restes de fruits peuvent aller au compost. Ils deviennent de la terre pour les plantes.', faire: () => api.copie('pomme') },
-      { nom: 'un reste de crêpe', bac: 2, fait: 'Les restes de repas peuvent aller au compost. Le mieux, c\'est de ne pas trop en jeter !', faire: () => api.copie('crepe') },
+      { nom: 'un reste de crêpe', bac: 2, fait: 'Certains composts acceptent les restes de repas : vérifie les consignes locales. Le mieux, c\'est de ne pas trop en jeter !', faire: () => api.copie('crepe') },
       { nom: 'un champignon abîmé', bac: 2, fait: 'Les épluchures et les aliments abîmés peuvent aller au compost.', faire: () => api.copie('champignon') },
       { nom: 'un crayon usé', bac: 3, fait: "Un petit crayon usé n'est pas un emballage : il va avec le reste. Utilise-le jusqu'au bout !", faire: () => api.copie('crayon') },
       { nom: 'une assiette cassée', bac: 3, fait: "La vaisselle n'est pas du verre d'emballage : elle ne va pas au conteneur à verre, mais avec le reste.", faire: assiette },
@@ -183,7 +185,7 @@ export default {
 
     api.boutons(BACS.map((b, i) => ({ html: b.bouton, classe: 'encre texte', action: () => choisir(i), touche: String(i + 1) })));
 
-    let manche = -1, juste = 0, ouvert = false, courant = null, roule = false, tourne = false;
+    let manche = -1, juste = 0, ouvert = false, courant = null, roule = false, tourne = false, erreur=false;const comptes=[0,0,0,0];
     const cap = (t) => t[0].toUpperCase() + t.slice(1);
     const ecran = (v) => {
       camera.updateMatrixWorld();
@@ -193,7 +195,7 @@ export default {
     const exposer = () => {
       window['__tri-dechets'] = {
         ouvert,
-        manche,
+        manche, erreur, comptes:[...comptes],
         bon: ouvert ? tirage[manche].bac : -1,
         points: BX.map((x) => ecran(new THREE.Vector3(x, 0.8, BZ + 0.46))),
       };
@@ -225,7 +227,7 @@ export default {
     };
 
     const nouvelle = async () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       const d = tirage[manche];
       const o = d.faire();
@@ -260,7 +262,7 @@ export default {
       const o = courant;
       hud.temps((manche + 1) / MANCHES);
       if (i === b) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);comptes[b]++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(d.fait);
         api.dire(`Bravo ! ${cap(d.nom)} va ${BACS[b].dans}. ${d.fait}`);
@@ -279,9 +281,7 @@ export default {
         const faux = bacs[i];
         api.tween(faux.rotation, { z: 0.12 }, 0.1, 'sortie').then(() => api.tween(faux.rotation, { z: 0 }, 0.5, 'elastique'));
         await api.attendre(0.6);
-        await jeter(o, b);
-        api.etinceler(new THREE.Vector3(BX[b], 1.6, BZ + 0.3), '#2864B7');
-        api.apres(6.5, nouvelle);
+        erreur=true;await api.tween(o.position,{x:0,y:2.2,z:.4},.7,'entreeSortie');api.apres(2.5,()=>{tourne=true;hud.question('À toi de trier '+d.nom+'.');ouvert=true;exposer();});
       }
     };
 

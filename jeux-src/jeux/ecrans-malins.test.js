@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('ecrans-malins', 7);
+module.exports = require('../reprise-planches.aide.cjs')('ecrans-malins', 7, 'coin-numerique');

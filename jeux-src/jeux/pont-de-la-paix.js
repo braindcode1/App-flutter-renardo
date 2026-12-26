@@ -55,6 +55,8 @@ export default {
     const terre = lambert('#B98352'), herbe = lambert('#7CC65A');
     for (const s of [-1, 1]) poser(new THREE.CylinderGeometry(1.7, 1.85, H, 40), [terre, herbe, terre], s * (LARGE / 2 + 1.7), H / 2, 0);
     // poteaux et cordes du pont : les planches viennent s'y poser
+    const roseau=lambert('#5E8B4F'), tigeRoseau=new THREE.CylinderGeometry(0.018,0.025,0.45,6);
+    for(let i=0;i<8;i++){const cote=i%2?1:-1;const r=poser(tigeRoseau,roseau,cote*(1.55+(i%3)*0.12),0.25,-0.95-(i%4)*0.12);r.rotation.z=cote*0.15;}
     const bois = lambert('#8A5A33'), corde = lambert('#E3C28B'), cordeGeo = new THREE.CylinderGeometry(0.025, 0.025, LARGE + 0.2, 8).rotateZ(Math.PI / 2), poteau = new THREE.CylinderGeometry(0.06, 0.07, 0.75, 10);
     for (const z of [-0.5, 0.5]) {
       for (const s of [-1, 1]) poser(poteau, bois, s * (LARGE / 2 + 0.1), H + 0.36, z);
@@ -89,8 +91,12 @@ export default {
       for (const [i, [situation, ...phrases]] of DISPUTES.entries()) {
         hud.consigne(`Planche ${i + 1} / ${DISPUTES.length}`);
         question('Quelle phrase apaise ?', situation);
-        m.panneau(`<div class="carte situation">${situation}</div>${boutons(api.melanger([0, 1, 2]).map((n, j) => [`p${n}`, `« ${phrases[n][0]} »`, ['#2864B7', '#7754BC', '#0E7490'][j]]), { colonnes: 1, hauteur: innerWidth > innerHeight ? Math.min(56, innerHeight * 0.112) : Math.min(74, innerHeight * 0.085), taille: 19 })}`);
-        const bien = await m.reponse('p0', (k) => phrases[Number(k.slice(1))][1]);
+        m.panneau(`<div class="carte situation">${situation}</div>${boutons(api.melanger([0, 1, 2]).map((n, j) => [`p${n}`, `« ${phrases[n][0]} »`, ['#2864B7', '#7754BC', '#0E7490'][j]]), { colonnes: 1, hauteur: innerWidth > innerHeight ? Math.min(48, innerHeight * 0.10) : Math.min(62, innerHeight * 0.076), taille: 17 })}${boutons([['strategie','Une idée pour s’apaiser','#7754BC']],{hauteur:38,taille:15})}`);
+        const indices=['D’abord une pause pour se calmer.','Parle de ce que tu ressens.','Laisse l’autre finir sa phrase.','Une solution doit convenir aux deux.','Reconnais l’erreur et cherche à réparer.','Demande une aide extérieure si besoin.','Quand quelqu’un te fait du mal chaque jour, parles-en vite à un adulte.'];
+        let bien=true;for(;;){const k=await m.clic(null,'p0');if(k==='p0')break;
+          if(k==='strategie'){hud.question(indices[i]);m.bouton(k).disabled=true;continue;}
+          bien=false;m.bouton(k).disabled=true;m.verdict(false,phrases[Number(k.slice(1))][1]);
+        }
         m.manche(bien, DISPUTES.length);
         m.verdict(true, phrases[0][1]);
         await poserPlanche(i);

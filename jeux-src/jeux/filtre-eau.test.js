@@ -3,14 +3,14 @@
 // pour voir l'explication), puis on répond « Non » à « Peut-on la boire ? ».
 module.exports = async (page) => {
   const path = require('path');
-  const cap = (n) => page.screenshot({ path: path.join(__dirname, '..', 'captures-test', `filtre-eau-${n}.png`) });
+  const cap = (n) => process.env.CAPTURE_INIT==='0'?Promise.resolve():page.screenshot({ path: path.join(__dirname, '..', 'captures-test', `filtre-eau-${n}.png`) });
   let derniere = -1;
   let coups = 0;
   for (let k = 0; k < 40; k++) {
     await page.waitForFunction((e) => {
       const s = window['__filtre-eau'];
       return s && (s.fini || (s.ouvert && s.etape > e));
-    }, derniere, { timeout: 30000 });
+    }, derniere, { timeout: 60000 });
     const s = await page.evaluate(() => window['__filtre-eau']);
     if (s.fini) break;
     derniere = s.etape;

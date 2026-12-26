@@ -70,6 +70,9 @@ export default {
         scene.add(poteau);
       }
     }
+    // Petits roseaux stylisés au bord de l'eau, hors du passage.
+    const roseaux=new THREE.InstancedMesh(new THREE.ConeGeometry(.055,.38,5),new THREE.MeshLambertMaterial({color:'#6c9d4b'}),40);
+    const rose=new THREE.Object3D();for(let i=0;i<40;i++){const cote=i%2?1:-1;rose.position.set(cote*(1.55+(i%5)*.11),.19,.55-Math.floor(i/2)*.22);rose.rotation.z=(i%3-1)*.20;rose.updateMatrix();roseaux.setMatrixAt(i,rose.matrix);}scene.add(roseaux);
     // drapeau d'arrivée sur l'autre rive
     const mat = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.4, 8), new THREE.MeshLambertMaterial({ color: '#23324A' }));
     mat.position.set(-1.4, 0.7, -4.3);
@@ -145,10 +148,10 @@ export default {
     api.boutons([]);
 
     const tirage = [...api.melanger(SITUATIONS).slice(0, MANCHES - 1), DERNIERE];
-    let manche = -1, juste = 0, poses = 0, ouvert = false, bon = -1, choixIds = [], temps = 0;
+    let manche = -1, juste = 0, poses = 0, ouvert = false, bon = -1, choixIds = [], temps = 0,reprise=false,reprises=0;
 
     const exposer = () => {
-      window['__cooperer-pont'] = { ouvert, manche, bon, choix: [...choixIds], juste, poses };
+      window['__cooperer-pont'] = { ouvert, manche, bon, choix: [...choixIds], juste, poses,reprise,reprises,roseaux:roseaux.count };
     };
 
     /** Les deux amis soulèvent une planche ensemble, puis elle va se poser sur le pont. */
@@ -188,7 +191,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      const s = tirage[manche];
+      reprise=false;const s = tirage[manche];
       const qui = AMIS[s.qui];
       for (const id of ORDRE) anneaux[id].visible = false;
       anneaux[s.qui].material.color.set('#E8731A');
@@ -200,7 +203,7 @@ export default {
       choixIds = ORDRE.filter((id) => id !== s.qui);
       bon = choixIds.indexOf(s.aide);
       api.boutons(choixIds.map((id, i) => ({
-        html: `${AMIS[id].emoji} ${AMIS[id].bouton}`,
+        html: `<span style="font-size:clamp(12px,3.8vw,20px);line-height:1.04;display:block">${AMIS[id].emoji}<br>${AMIS[id].bouton}</span>`,
         classe: `${AMIS[id].classe} texte`,
         action: () => choisir(i),
         touche: String(i + 1),
@@ -224,7 +227,7 @@ export default {
       anneaux[s.aide].visible = true;
       hud.temps((manche + 1) / MANCHES);
       if (i === bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`${aide.Nom} ${aide.atout}. Ensemble, ils posent la planche !`);
         api.dire(`Bravo ! ${aide.Nom} ${aide.atout}. Ensemble, ${qui.nom} et ${aide.nom} posent la planche.`);
@@ -240,8 +243,7 @@ export default {
         api.dire(`Pas tout à fait. ${explication} Ils posent la planche ensemble.`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
         amis[s.aide]?.jouer('Coucou');
-        api.apres(1.6, () => poserPlanche(s.qui, s.aide));
-        api.apres(7, nouvelle);
+        if(!reprise){reprise=true;api.apres(5.5,()=>{hud.question('Réessaie : qui peut aider '+qui.nom+' ?');api.dire('Réessaie, choisis l’ami qui peut aider.');ouvert=true;exposer();});}else{api.apres(1.6,()=>poserPlanche(s.qui,s.aide));api.apres(7,nouvelle);}
       }
     };
 

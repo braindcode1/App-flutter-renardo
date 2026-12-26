@@ -5,6 +5,7 @@
 // L'autre porte sur les bons gestes (écouter les consignes, partir avec un adulte, se protéger des cendres).
 // L'enfant touche un gros bouton. Une erreur est toujours expliquée. Personne n'est blessé.
 // Il n'y a ni chrono ni vies. Les effets sont dessinés en code ; le modèle officiel est local, avec un repli simple.
+import { decorVolcan } from '../decor-exploration-studio.js';
 import { modeleOfficiel, toile, cielDegrade, themeHud } from '../pilotes-visuels.js';
 
 const LECON = [
@@ -15,11 +16,12 @@ const LECON = [
   { q: 'La lave épaisse bouche la cheminée. Les gaz la font exploser en cendres. Quelle éruption est-ce ?', bon: 'Explosive', faux: ['Effusive'], fait: 'Une lave épaisse qui explose en cendres et en blocs, c\'est une éruption explosive. C\'est arrivé à la montagne Pelée, en Martinique, en 1902.', effet: 'cendres' },
   { q: 'Qui surveille les volcans pour prévenir la population ?', bon: 'Volcanologue', faux: ['Boulanger', 'Facteur'], fait: 'Les volcanologues surveillent les volcans pour prévenir la population.', effet: 'fumee' },
 ];
+// Gestes adaptés enfants, source officielle : https://www.georisques.gouv.fr/sites/default/files/2024-10/PIMS.pdf
 const SECURITE = [
-  { q: 'Le volcan se réveille. Les adultes donnent des consignes. Que fais-tu ?', bon: 'J\'écoute', faux: ['Je vais voir', 'Je joue'], fait: 'D\'abord, on écoute bien les consignes des adultes.', effet: 'fumee' },
-  { q: 'Il faut s\'éloigner du volcan. Avec qui pars-tu ?', bon: 'Un adulte', faux: ['Tout seul', 'Mon doudou'], fait: 'On s\'éloigne du volcan en restant avec un adulte.', effet: 'lave' },
+  { q: 'Le volcan se réveille. Les secours donnent des consignes. Que fais-tu ?', bon: 'J\'écoute', faux: ['Je vais voir', 'Je joue'], fait: 'D\'abord, écoute les autorités et reste avec ton adulte de confiance.', effet: 'fumee' },
+  { q: 'Les autorités demandent une évacuation. Avec qui pars-tu ?', bon: 'Un adulte', faux: ['Tout seul', 'Mon doudou'], fait: 'On suit l’évacuation indiquée par les autorités avec un adulte.', effet: 'lave' },
   { q: 'Des cendres tombent du ciel. Que fais-tu ?', bon: 'Je me couvre', faux: ['Je les goûte', 'Je danse'], fait: 'On se protège des cendres. On couvre son nez, sa bouche et ses yeux.', effet: 'cendres' },
-  { q: 'Où te mets-tu à l\'abri des cendres ?', bon: 'À la maison', faux: ['Dans le parc', 'Sur le toit'], fait: 'On s\'abrite à l\'intérieur, fenêtres fermées, jusqu\'à ce que les adultes disent que c\'est fini.', effet: 'cendres' },
+  { q: 'Où te mets-tu à l\'abri des cendres ?', bon: 'Dans un bâtiment clos', faux: ['Dans le parc', 'Sur le toit'], fait: 'On reste dans un bâtiment clos, portes et fenêtres fermées, avec un adulte qui suit les consignes officielles.', effet: 'cendres' },
 ];
 const MANCHES = 8;
 const IDEE = 'Sous la terre, le magma remonte et sort par le cratère : c\'est une éruption. Quand un volcan se réveille, on écoute les consignes.';
@@ -36,6 +38,7 @@ export default {
       if (o.isHemisphereLight) { o.color.set('#fff2cf'); o.groundColor.set('#78503d'); o.intensity = 1.65; }
       if (o.isDirectionalLight) { o.color.set('#ffe3b3'); o.intensity = 2.3; o.position.set(-5, 8, 6); }
     }
+    decorVolcan(api);
     api.cadrer({ debout: [[0, 3.8, 11.8], [0, 3.1, -4.5]], couche: [[0, 3.8, 12.5], [0, 3.1, -4.5]] });
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
     const sol = new THREE.Mesh(new THREE.PlaneGeometry(90, 90), mat('#ac8960'));
@@ -161,9 +164,10 @@ export default {
     const tirage = [];
     for (let i = 0; i < MANCHES / 2; i++) tirage.push(choisisL[i], SECURITE[i]);
 
+    let erreursManche=0;
     let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, els = [], labels = [];
     const exposer = () => {
-      const e = { ouvert, fini, manche, bon, nb: labels.length, labels, volcanOfficiel: !!volcanModele };
+      const e = { ouvert, fini, manche, erreurs:erreursManche, bon, nb: labels.length, labels, volcanOfficiel: !!volcanModele };
       window.__alerteVolcan = e;
       window['__alerte-volcan'] = e;
     };
@@ -192,10 +196,9 @@ export default {
       ouvert = false;
       exposer();
       const q = tirage[manche];
-      hud.temps((manche + 1) / MANCHES);
-      if (els[bon]) els[bon].className = 'gros vert texte';
       if (i === bon) {
-        hud.score(++juste);
+        hud.temps((manche+1)/MANCHES);if(els[bon])els[bon].className='gros vert texte';
+        if(!erreursManche)hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(q.fait);
         api.dire(`Bravo ! ${q.fait}`);
@@ -204,20 +207,21 @@ export default {
         ami?.reagir(true);
         api.apres(5, nouvelle);
       } else {
+        erreursManche++;
         if (els[i]) els[i].className = 'gros encre texte';
         hud.bandeau(`C'était : ${q.bon}`, '#C0392B', 2000);
         hud.question(`La bonne réponse : ${q.bon}. ${q.fait}`);
         api.dire(`Pas tout à fait. La bonne réponse, c'était : ${q.bon}. ${q.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
-        api.apres(7, nouvelle);
+        api.apres(7,()=>{hud.question(q.q);els=api.boutons(labels.map((t,k)=>({html:t,classe:COULEURS[k],action:()=>choisir(k),touche:String(k+1)})));ouvert=true;exposer();});
       }
     };
 
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      const q = tirage[manche];
+      const q = tirage[manche];erreursManche=0;
       labels = api.melanger([q.bon, ...q.faux]);
       bon = labels.indexOf(q.bon);
       els = api.boutons(labels.map((t, k) => ({ html: t, classe: COULEURS[k], action: () => choisir(k), touche: String(k + 1) })));

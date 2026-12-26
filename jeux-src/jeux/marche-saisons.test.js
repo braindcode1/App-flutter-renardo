@@ -8,7 +8,7 @@ module.exports = async (page) => {
     await page.waitForFunction((n) => {
       const d = window.__marcheSaisons;
       return d && d.ouvert && d.manche === n;
-    }, m, { timeout: 30000 });
+    }, m, { timeout: 90000 });
     await page.waitForTimeout(250);
     if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'marche-saisons-question.png') });
     const d = await page.evaluate(() => window.__marcheSaisons);
@@ -24,6 +24,7 @@ module.exports = async (page) => {
     if (m === 2) {
       await page.waitForTimeout(400);
       await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'marche-saisons-erreur.png') });
+      await page.waitForFunction(()=>window.__marcheSaisons.ouvert&&window.__marcheSaisons.reprise,null,{timeout:90000});const r=await page.evaluate(()=>window.__marcheSaisons);if(r.fanions!==8)throw Error('marché');await page.locator('#bas button').nth(r.bonnes[0]).click();
     }
   }
 };

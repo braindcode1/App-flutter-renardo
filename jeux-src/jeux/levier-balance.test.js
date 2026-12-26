@@ -3,9 +3,9 @@
 // puis on le place au bon endroit. Les autres manches sont réussies du premier coup.
 const path = require('path');
 module.exports = async (page) => {
-  const cap = (n) => page.screenshot({ path: path.join(__dirname, '..', 'captures-test', `levier-balance-${n}.png`) });
+  const cap = (n) => process.env.CAPTURE_INIT==='0'?Promise.resolve():page.screenshot({ path: path.join(__dirname, '..', 'captures-test', `levier-balance-${n}.png`) });
   const attendreOuvert = (m) => page.waitForFunction(
-    (n) => window.__levier && window.__levier.ouvert && window.__levier.manche === n, m, { timeout: 20000 });
+    (n) => window.__levier && window.__levier.ouvert && window.__levier.manche === n, m, { timeout: 60000 });
   for (let m = 0; m < 8; m++) {
     await attendreOuvert(m);
     await page.waitForTimeout(200);

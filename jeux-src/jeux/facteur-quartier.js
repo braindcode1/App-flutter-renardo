@@ -64,6 +64,12 @@ export default {
       monde.add(tH, tV, rH, rV);
     }
 
+    // Marquage au sol des rues : tirets blancs sur les sections droites, sans masquer les passages.
+    const tirets=[];
+    for(let i=0;i<3;i++)for(let j of [-1,1]){
+      const x=(i-1)*S,z=j*S/2;
+      for(let k of [-.22,.22]){const a=boite(.07,.012,.22,'#d9e1e6');a.position.set(x,.039,z+k);monde.add(a);tirets.push(a);const b=boite(.22,.012,.07,'#d9e1e6');b.position.set(z+k,.039,x);monde.add(b);tirets.push(b);}
+    }
     // étiquettes écrites (toujours à l'endroit, face à l'écran)
     const etiquette = (texte, couleur, l = 2.0, h = 0.5) => {
       const c = document.createElement('canvas');
@@ -250,11 +256,11 @@ export default {
     renard.groupe.rotation.y = Math.PI - vue.a;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
-    let m = -1, juste = 0, erreursManche = 0, erreursPas = 0, ouvert = false, fini = false, pas = 0;
+    let m = -1, juste = 0, erreursManche = 0, erreursPas = 0, ouvert = false, fini = false, pas = 0,indices=0,indicePas=-1;
     let depart = 'poste', cible = null, bons = [], trajet = [], nbPas = 0, pietonDit = false, temps = 0;
 
     const exposer = () => {
-      window.__facteurQuartier = { ouvert, fini, manche: m, pas, bons: [...bons], cible: cible ? cible.cle : null };
+      window.__facteurQuartier = { ouvert, fini, manche: m, pas, bons: [...bons], cible: cible ? cible.cle : null,indices,tirets:tirets.length };
     };
 
     /** Nombre de rues à parcourir pour arriver, depuis un carrefour et une direction (sans demi-tour). */
@@ -436,12 +442,13 @@ export default {
       ouvrir();
     };
 
-    api.boutons(NOMS.map((n, k) => ({
-      html: ['⬅️ ', '⬆️ ', '➡️ '][k] + n,
+    const indice=()=>{if(!ouvert||!bons.length||indicePas===pas)return;indicePas=pas;indices++;hud.question(`Regarde le plan : essaie ${NOMS[bons[0]]}.`);api.dire(`Essaie ${NOMS[bons[0]]}.`);exposer();};
+    api.boutons([...NOMS.map((n, k) => ({
+      html: `<span style="font-size:clamp(12px,4vw,20px);line-height:1.04;display:block">${['⬅️','⬆️','➡️'][k]}<br>${n}</span>`,
       classe: ['bleu texte', 'vert texte', 'violet texte'][k],
       action: () => choisir(k),
       touche: ['ArrowLeft', 'ArrowUp', 'ArrowRight'][k],
-    })));
+    })),{html:'<span style="font-size:13px">Indice</span>',classe:'texte violet',action:indice}]);
 
     hud.consigne('Le facteur du quartier');
     hud.question(IDEE);

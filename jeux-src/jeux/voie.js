@@ -121,6 +121,16 @@ export default {
     terre.position.set(0, 0.01, Z0 - ((DALLES - 1) * PAS) / 2);
     terre.receiveShadow = true;
     scene.add(terre);
+    // Bornes milliaires et accotements : leur répétition rend visible la longueur de la route.
+    const bornes = [];
+    for (let i=0; i<DALLES; i+=3) {
+      const z=zDalle(i), g=new THREE.Group();
+      const socle=boite(.37,.13,.37,'#a79a80');socle.position.y=.065;
+      const pierre=cylindre(.13,.68,'#e1d4b8');pierre.position.y=.46;
+      const chiffre=panneauTexte(String(i+1),.23,.20,'#e1d4b8','#574738');chiffre.position.set(0,.52,.139);
+      g.add(socle,pierre,chiffre);g.position.set(-1.48,0,z);scene.add(g);bornes.push(g);
+      const pav=boite(.16,.045,2.7,'#b3a68a');pav.position.set(1.33,.025,z-1);scene.add(pav);
+    }
     const PIERRES = ['#b9b2a6', '#a9a196', '#c4bdb0', '#9f978b'];
     const dalles = [];
     for (let i = 0; i < DALLES; i++) {
@@ -272,7 +282,7 @@ export default {
     const montrer = (g) => { const e = g.userData.e || 1; g.visible = true; g.scale.setScalar(0.01); return api.tween(g.scale, { x: e, y: e, z: e }, 0.55, 'rebond'); };
 
     let posees = 0, score = 0, erreurs = 0, manche = 0;
-    let attente = null; // { type: 'dalle' | 'question', bon, ok }
+    let aidePosees = 0, reprises=0; let attente = null; // { type: 'dalle' | 'question', bon, ok }
     const majTexte = () => {
       hud.consigne(`La voie romaine : ${posees} / ${DALLES} dalles`);
       hud.temps(posees / DALLES);
@@ -311,28 +321,29 @@ export default {
         ok();
       };
       attente = { type: 'dalle', bon: 0 };
-      api.boutons([{ html: '<span style="font-size:30px">Poser une dalle</span>', classe: 'texte', action: fait, touche: 'Enter' }]);
+      aidePosees++;
+      api.boutons([{ html: '<span style="font-size:24px">Poser la dalle '+(posees+1)+' / '+DALLES+'</span>', classe: 'texte', action: fait, touche: 'Enter' }]);
       api.touchable(cible, fait);
     });
 
     /** Pose la question ; renvoie true si la réponse est juste. */
-    const poserQuestion = (Q) => new Promise((ok) => {
+    const poserQuestion = (Q, reprise=false) => new Promise((ok) => {
       const ordre = api.melanger(Q.choix.map((_, i) => i));
-      const taille = Q.choix.length > 2 ? 21 : 24;
+      const taille = Q.choix.length > 2 ? Math.min(21,innerWidth*.047) : Math.min(24,innerWidth*.058);
       const classes = ['bleu', 'violet', 'vert'];
-      attente = { type: 'question', bon: ordre.indexOf(Q.r) };
+      attente = { type: reprise?'reprise':'question', bon: ordre.indexOf(Q.r) };
       api.boutons(ordre.map((i, k) => ({
-        html: `<span style="font-size:${taille}px;line-height:1.1;display:block">${Q.choix[i]}</span>`,
+        html: `<span style="font-size:${taille}px;line-height:1.1;display:block;overflow-wrap:anywhere">${Q.choix[i]}</span>`,
         classe: `texte ${classes[k]}`,
         touche: String(k + 1),
         action: () => {
-          if (!attente || attente.type !== 'question') return;
+          if (!attente || !['question','reprise'].includes(attente.type)) return;
           attente = null;
           api.boutons([]);
           ok(i === Q.r);
         },
       })));
-      dire(Q.q);
+      dire(reprise? "On réessaie : "+Q.q : Q.q);
     });
 
     window.__voie = () => {
@@ -341,7 +352,7 @@ export default {
         const p = cible.position.clone().project(camera);
         pt = [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)];
       }
-      return { fini: api.etat.fini, attend: attente ? attente.type : null, bon: attente ? attente.bon : null, cible: pt, manche, posees, score, erreurs };
+      return { fini: api.etat.fini, attend: attente ? attente.type : null, bon: attente ? attente.bon : null, cible: pt, manche, posees, score, erreurs, aidePosees, reprises, bornes: bornes.length };
     };
 
     async function partie() {
@@ -368,7 +379,11 @@ export default {
           hud.bandeau(`C'était : ${Q.choix[Q.r]}`, '#C0392B', 1600);
           reagir('Confused_Scratch');
           await api.attendre(0.8);
-          await api.attendre(dire(`${Q.fait} On continue la route ensemble.`));
+          await api.attendre(dire(`${Q.fait} Réessaie !`));
+          reprises++;
+          const corrige=await poserQuestion(Q,true);
+          if(corrige) hud.bandeau('Bien retenu !','#2E8B57',1000);
+          else await api.attendre(dire(`C’était : ${Q.choix[Q.r]}. On continue ensemble.`));
           await poserDalle();
         }
         if (Q.monument) {

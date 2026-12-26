@@ -303,6 +303,8 @@ export default {
     });
     zones.forEach((z, i) => api.touchable(z, () => choisir(i)));
 
+    // Trois chemins relient les paysages à l'aire d'observation.
+    const chemins=[];for(const ty of TYPES){const a=new THREE.Mesh(new THREE.BoxGeometry(.50,.018,2.1),mat(ty.id==='ville'?'#9ba6ac':ty.id==='village'?'#d9c39b':'#b8a374'));a.position.set(ty.x,.018,1.1);scene.add(a);chemins.push(a);}
     // socle où arrivent les éléments
     const socle = new THREE.Group();
     cyl(socle, 0.75, 0.8, 0.38, '#D9CDB8', 0, 0, 0, 32);
@@ -323,13 +325,13 @@ export default {
     const tirage = api.melanger([...parType('ville').slice(0, 3), ...parType('village').slice(0, 3), ...parType('campagne').slice(0, 3)]);
     const TOTAL = tirage.length;
     const places = { ville: 0, village: 0, campagne: 0 };
-    let manche = -1, juste = 0, ouvert = false, courant = null, presente = false, t = 0;
+    let manche = -1, juste = 0, ouvert = false, courant = null, presente = false, t = 0,reprise=false,reprises=0;
 
     const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const indexType = (type) => TYPES.findIndex((ty) => ty.id === type);
     const exposer = () => {
       window['__ville-campagne'] = {
-        ouvert, manche, total: TOTAL,
+        ouvert, manche, total: TOTAL,reprise,reprises,chemins:chemins.length,
         bon: ouvert && tirage[manche] ? indexType(tirage[manche].type) : -1,
         points: zones.map((z) => ecran(new THREE.Vector3(z.position.x, 0.5, z.position.z))),
       };
@@ -337,7 +339,7 @@ export default {
 
     const question = () => `${cap(tirage[manche].nom)} : en ville, au village ou à la campagne ?`;
 
-    api.boutons(TYPES.map((ty, i) => ({ html: ty.bouton, classe: ty.classe, action: () => choisir(i), touche: String(i + 1) })));
+    api.boutons(TYPES.map((ty, i) => ({ html: `<span style="display:block;font-size:clamp(14px,4.6vw,22px);line-height:1.05;overflow-wrap:anywhere">${ty.bouton}</span>`, classe: ty.classe, action: () => choisir(i), touche: String(i + 1) })));
     api.touchable(renard.groupe, () => { if (ouvert) { api.dire(question()); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     /** L'élément s'envole vers son paysage et s'y pose. */
@@ -367,7 +369,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= TOTAL) return finir();
       const e = tirage[manche];
       courant = e.faire();
@@ -392,7 +394,7 @@ export default {
       presente = false;
       hud.temps((manche + 1) / TOTAL);
       if (TYPES[i].id === e.type) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(e.explication);
         api.dire(`Bravo ! ${e.explication}`);
@@ -410,8 +412,7 @@ export default {
         vache?.reagir(false);
         api.etinceler(new THREE.Vector3(zones[i].position.x, 0.8, zones[i].position.z + 0.6), '#C0392B');
         api.tween(objet.rotation, { z: 0.25 }, 0.1, 'sortie').then(() => api.tween(objet.rotation, { z: 0 }, 0.5, 'elastique'));
-        api.apres(1.0, () => ranger(objet, e.type));
-        api.apres(6.5, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{presente=true;hud.question('Réessaie : '+question());api.dire('Choisis le paysage correct.');ouvert=true;exposer();});}else{api.apres(1,()=>ranger(objet,e.type));api.apres(6.5,nouvelle);}
       }
     };
 

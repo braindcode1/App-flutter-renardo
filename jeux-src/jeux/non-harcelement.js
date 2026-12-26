@@ -106,9 +106,13 @@ export default {
   id: 'non-harcelement',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#dce4dc');
+    const solAccueil=new THREE.Mesh(new THREE.PlaneGeometry(15,15),new THREE.MeshLambertMaterial({color:'#c7b9a2'}));solAccueil.rotation.x=-Math.PI/2;solAccueil.receiveShadow=true;scene.add(solAccueil);
     api.cadrer({ debout: [[0.1, 5.1, 10.5], [0.1, 5.1, 0]], couche: [[0.3, 3.2, 10], [0.3, 3.0, 0]] });
     api.boutons([]);
+    // Mur d’accueil et bande de couleurs rassurantes derrière les trois réactions.
+    const panneauFond=new THREE.Mesh(new THREE.BoxGeometry(9,10,.15),new THREE.MeshLambertMaterial({color:'#dce4dc'}));panneauFond.position.set(0,5,-1.5);scene.add(panneauFond);
+    const bandeFond=new THREE.Mesh(new THREE.BoxGeometry(9,.35,.06),new THREE.MeshLambertMaterial({color:'#8cbaa4'}));bandeFond.position.set(0,3,-1.4);scene.add(bandeFond);
 
     // ---------- tableau de réponses : trois panneaux empilés sur deux poteaux
     const PX = 0.65, LARG = 4.2, HAUT = 1.55;
@@ -194,12 +198,12 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     const tirage = api.melanger(SITUATIONS).slice(0, MANCHES);
-    let manche = -1, juste = 0, ouvert = false, bon = -1, options = [];
+    let manche = -1, juste = 0, ouvert = false, bon = -1, options = [],reprise=false,reprises=0;
 
     const exposer = () => {
       camera.updateMatrixWorld();
       window['__non-harcelement'] = {
-        ouvert, manche, bon,
+        ouvert, manche, bon,reprise,reprises,decor:'mur-accueil',
         points: panneaux.map((p) => {
           const v = new THREE.Vector3(PX, p.y, 0).project(camera);
           return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
@@ -229,7 +233,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      const sit = tirage[manche];
+      reprise=false;const sit = tirage[manche];
       options = api.melanger(sit.choix.map(([t, pourquoi]) => ({ t, pourquoi })));
       bon = options.findIndex((o) => o.pourquoi === null);
       panneaux.forEach((p, k) => {
@@ -237,7 +241,7 @@ export default {
         p.groupe.scale.setScalar(0.85);
         api.tween(p.groupe.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond');
       });
-      hud.consigne(`Situation ${manche + 1} / ${MANCHES} — touche la bonne réaction`);
+      hud.consigne(`Situation ${manche + 1} / ${MANCHES} — ta réaction`);
       hud.question(sit.s);
       api.dire(`${sit.s} Que fais-tu ?`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
@@ -255,7 +259,7 @@ export default {
       api.tween(pb.groupe.scale, { x: 1.06, y: 1.06, z: 1.06 }, 0.2, 'sortie')
         .then(() => api.tween(pb.groupe.scale, { x: 1, y: 1, z: 1 }, 0.4, 'rebond'));
       if (i === bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(new THREE.Vector3(PX, pb.y + 0.3, 0.4));
         hud.bandeau('Bonne réaction !', '#2E8B57', 1100);
         hud.question(sit.bien);
@@ -270,7 +274,7 @@ export default {
         api.dire(`Pas tout à fait. ${options[i].pourquoi} La bonne réaction : ${options[bon].t} ${sit.bien}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
         api.apres(3.5, () => api.jouer('Idle_11'));
-        api.apres(8, nouvelle);
+        if(!reprise){reprise=true;api.apres(6,()=>{hud.question('Réessaie : choisis la réaction qui aide.');api.dire('Choisis la réaction qui aide.');ouvert=true;exposer();});}else api.apres(8,nouvelle);
       }
     };
 
@@ -279,7 +283,7 @@ export default {
     // ---------- présentation : les trois bons réflexes
     hud.score(0);
     hud.temps(0);
-    hud.consigne('Lis la situation, puis touche la bonne réaction.');
+    hud.consigne('Lis, puis choisis une réaction.');
     hud.question(IDEE);
     api.dire(`Je réagis ! ${IDEE}`);
     montrerRappel();

@@ -1,5 +1,6 @@
 // Jeu — L'erreur de la machine : la machine a rangé quatre objets ensemble, mais elle s'est trompée une fois.
 // Idée sur l'IA : une machine peut se tromper, c'est à toi de vérifier.
+import { laboStudio, enseigne } from '../decor-studio.js';
 export default {
   id: 'intrus',
   async creer(api) {
@@ -18,7 +19,7 @@ export default {
     const le = (n) => `${MOTS[n][0]} ${MOTS[n][1]}`;
     const Le = (n) => le(n).replace(/^l/, 'L');
     await api.chargerObjets(Object.keys(MOTS), 0.95);
-    api.foret(false);
+    laboStudio(api,'ATELIER DU DÉTECTIVE','#776ca1');
     api.cadrer({ debout: [[0, 5.2, 10.5], [0, 2.1, 0.4]], couche: [[0, 3.6, 8.4], [0, 1.2, 0.6]] });
     renard.groupe.position.set(-1.0, 0, 0.2);
     api.jouer('Talk_with_Hands_Open');
@@ -28,7 +29,7 @@ export default {
     // le tapis de rangement, dessiné en code (violet, bord or, quatre cases crème)
     const Z = 2.5, XS = [-1.77, -0.59, 0.59, 1.77];
     const plat = (l, p, couleur, y) => {
-      const m = new THREE.Mesh(new THREE.BoxGeometry(l, 0.04, p), new THREE.MeshLambertMaterial({ color: couleur }));
+      const m = new THREE.Mesh(new THREE.BoxGeometry(l, 0.04, p), new THREE.MeshStandardMaterial({ color: couleur, roughness: .8 }));
       m.position.set(0, y, Z);
       m.receiveShadow = true;
       scene.add(m);
@@ -36,10 +37,11 @@ export default {
     };
     plat(4.86, 1.7, '#F2B33D', 0.02);
     plat(4.72, 1.54, '#7754BC', 0.035);
-    const cases = XS.map((x) => { const c = plat(1.04, 1.2, '#FFF8EC', 0.05); c.position.x = x; return c; });
+    const cases = XS.map((x,i) => { const c = plat(1.04, 1.2, '#FFF8EC', 0.05); c.position.x = x;
+      enseigne(THREE,scene,String(i+1),x,.18,Z+.68,.30,.15,'#504579');return c; });
     // la machine qui range : une boîte avec une lampe et une antenne, à côté de Renardeau
     const machine = new THREE.Group();
-    const boite = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.5, 1), new THREE.MeshLambertMaterial({ color: '#2864B7' }));
+    const boite = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.5, 1), new THREE.MeshStandardMaterial({ color: '#2864B7',roughness:.42,metalness:.16 }));
     boite.position.y = 0.75; boite.castShadow = true;
     const ecran = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.5, 0.06), new THREE.MeshLambertMaterial({ color: '#23324A' }));
     ecran.position.set(0, 1.0, 0.52);
@@ -50,6 +52,7 @@ export default {
     const lampe = new THREE.Mesh(new THREE.SphereGeometry(0.13, 14, 12), new THREE.MeshBasicMaterial({ color: '#F2B33D' }));
     lampe.position.set(0.35, 2.05, 0);
     machine.add(boite, ecran, fente, tige, lampe);
+    for(let i=0;i<3;i++){const b=new THREE.Mesh(new THREE.CylinderGeometry(.062,.062,.06,14),new THREE.MeshStandardMaterial({color:['#eecc69','#d17462','#78ac8b'][i],roughness:.5}));b.rotation.x=Math.PI/2;b.position.set(-.27+i*.27,.66,.55);machine.add(b);}
     machine.position.set(1.15, 0, -0.1);
     scene.add(machine);
     // l'anneau qui montre l'intrus après une erreur
@@ -69,10 +72,11 @@ export default {
 
     let n = 0, juste = 0, objets = [], intrus = null, libre = false, temps = 0, dernierIntrus = null;
     const ecranXY = (o) => { const v = o.position.clone().setY(0.45).project(camera); return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)]; };
+    const caseXY = (c) => { const v=c.position.clone().setY(.09).add(new THREE.Vector3(0,0,.4)).project(camera);return [Math.round((v.x+1)/2*innerWidth),Math.round((1-v.y)/2*innerHeight)]; };
     const ouvrir = (oui) => {
       libre = oui;
       // repère pour le test automatique : où toucher à l'écran
-      window.__intrus = oui ? { manche: n + 1, intrus: ecranXY(intrus), autre: ecranXY(objets.find((o) => o !== intrus)) } : null;
+      window.__intrus = oui ? { manche: n + 1, intrus: ecranXY(intrus), intrusCase: caseXY(cases[objets.indexOf(intrus)]), autre: ecranXY(objets.find((o) => o !== intrus)) } : null;
     };
 
     const manche = async () => {
@@ -153,6 +157,7 @@ export default {
       manche();
     };
 
+    cases.forEach((c,i)=>api.touchable(c,()=>{if(objets[i])toucher(objets[i]);}));
     hud.question(null);
     hud.consigne("Touche l'intrus !");
     api.dire("La machine a rangé quatre objets ensemble, mais elle s'est trompée une fois. Une machine peut se tromper : c'est à toi de vérifier. Touche l'intrus !");

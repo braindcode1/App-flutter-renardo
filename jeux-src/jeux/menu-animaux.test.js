@@ -1,3 +1,4 @@
+const H=require('../lot56-65.aide.cjs');
 // jeux/menu-animaux.test.js
 // Une partie complète : huit animaux. La 3e et la 6e réponses sont fausses exprès (pour voir l'explication),
 // la 4e se fait en touchant le bol dans la scène, les autres avec les gros boutons.
@@ -10,7 +11,7 @@ module.exports = async (page) => {
       return d && d.ouvert && d.manche === n;
     }, m, { timeout: 30000 });
     await page.waitForTimeout(250);
-    if (m === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'menu-animaux-question.png') });
+    if (m === 0) await H.capturer(page,'menu-animaux','question');
     const d = await lire();
     const i = m === 2 || m === 5 ? (d.bon + 1) % 3 : d.bon;
     if (m === 3) {
@@ -23,7 +24,12 @@ module.exports = async (page) => {
     }
     if (m === 2) {
       await page.waitForTimeout(350);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'menu-animaux-erreur.png') });
+      await H.capturer(page,'menu-animaux','erreur');
+    }
+    if(m===2||m===5){
+      await page.waitForFunction(n=>window['__menu-animaux']?.ouvert&&window['__menu-animaux'].manche===n&&window['__menu-animaux'].erreur,m,{timeout:30000});
+      const rev=await lire(); await page.locator('#bas button').nth(rev.bon).click();
     }
   }
+  await H.fin(page,'menu-animaux',6);
 };

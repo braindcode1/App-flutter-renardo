@@ -1,0 +1,25 @@
+{
+  "mode": "reconstruction depuis la distribution de sources isolée. Aucun GLB de production utilisé en entrée.",
+  "banque_arrays_identiques_au_recalcul": true,
+  "graines_deterministes": true,
+  "mesures": [
+    {
+      "id": "brocoli",
+      "sha256_GLB_reproduit": "8fc7809f26bc767a0ad10ec8c527c2bfa182b00906b8c8e00862b4647ff93d40",
+      "sha256_GLB_dans_livraison": "8fc7809f26bc767a0ad10ec8c527c2bfa182b00906b8c8e00862b4647ff93d40",
+      "erreurs_khronos": 0
+    },
+    {
+      "id": "champignon",
+      "sha256_GLB_reproduit": "3c88f77e95259c2101904ae01317991aa7fc73138a2100fce2f4506e0c0dc13a",
+      "sha256_GLB_dans_livraison": "3c88f77e95259c2101904ae01317991aa7fc73138a2100fce2f4506e0c0dc13a",
+      "erreurs_khronos": 0
+    },
+    {
+      "id": "souris",
+      "sha256_GLB_reproduit": "2f7edba1f942f70e5923904bbe1434a5c336555e0f03ebc617a902643bc399d4",
+      "sha256_GLB_dans_livraison": "2f7edba1f942f70e5923904bbe1434a5c336555e0f03ebc617a902643bc399d4",
+      "erreurs_khronos": 0
+    }
+  ]
+}

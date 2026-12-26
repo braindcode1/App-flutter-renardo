@@ -63,6 +63,11 @@ export default {
     bord.rotation.x = Math.PI / 2;
     bord.position.set(0, 0.05, 0.3);
     scene.add(tapis, bord);
+    // Coin calme : petits coussins colorés tout autour du tapis.
+    const coussins=[];
+    for(const [x,z,c] of [[-1.6,-.6,'#eaa18c'],[-.9,-1.3,'#c7afed'],[.9,-1.3,'#7dc7ba'],[1.6,-.6,'#e5c775']]){
+      const m=new THREE.Mesh(new THREE.SphereGeometry(.35,16,10),new THREE.MeshLambertMaterial({color:c}));m.scale.set(1,.26,.85);m.position.set(x,.16,z);scene.add(m);coussins.push(m);
+    }
 
     // Renardeau à gauche, tourné vers son ami
     renard.groupe.position.set(-0.95, 0, 0.4);
@@ -186,11 +191,11 @@ export default {
     tirage = api.melanger(tirage);
     tirage.forEach((t, i) => { t.a = amis.length ? amis[i % amis.length] : null; });
 
-    let manche = -1, juste = 0, ouvert = false, bon = -1, temps = 0, phrase = '';
+    let manche = -1, juste = 0, ouvert = false, bon = -1, temps = 0, phrase = ''; let reprise=false,reprises=0;
 
     const exposer = () => {
       window['__emotions-amis'] = {
-        ouvert, bon, manche,
+        ouvert, bon, manche, reprise,reprises,coussins:coussins.length,
         boutons: [...document.querySelectorAll('#bas button')].map((b) => {
           const r = b.getBoundingClientRect();
           return [Math.round(r.x + r.width / 2), Math.round(r.y + r.height / 2)];
@@ -211,7 +216,7 @@ export default {
     const nouvelle = async () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      cacherMeteo();
+      reprise=false;cacherMeteo();
       const q = tirage[manche];
       const a = q.a;
       hud.consigne(`Manche ${manche + 1} / ${MANCHES} — quelle émotion ?`);
@@ -243,7 +248,7 @@ export default {
       hud.temps((manche + 1) / MANCHES);
       montrerMeteo(e.id);
       if (i === bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(METEO_POS.clone().add(new THREE.Vector3(0, 0, 0.4)));
         hud.bandeau(`Bravo ! ${e.emoji} ${e.mot}`, '#2E8B57', 1200);
         hud.question(e.fait);
@@ -257,11 +262,11 @@ export default {
         hud.question(`Ici, c'est plutôt ${e.nom}. ${e.fait}`);
         api.dire(`Pas tout à fait. Tu as choisi ${c.nom}. Ici, ${nom} ressent plutôt ${e.nom}. ${e.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(6.5, nouvelle);
+        if(!reprise){reprise=true;api.apres(5,()=>{hud.question('Réessaie : quelle émotion ressent '+nom+' ?');api.dire('Réessaie, en regardant la météo.');ouvert=true;exposer();});}else api.apres(6.5,nouvelle);
       }
     };
 
-    api.boutons(EMOTIONS.map((e, i) => ({ html: `${e.emoji} ${e.mot}`, classe: e.classe, action: () => choisir(i), touche: String(i + 1) })));
+    api.boutons(EMOTIONS.map((e, i) => ({ html: `<span style="font-size:clamp(12px,4vw,20px);line-height:1.04;display:block">${e.emoji}<br>${e.mot}</span>`, classe: e.classe, action: () => choisir(i), touche: String(i + 1) })));
     api.touchable(renard.groupe, () => { if (ouvert && phrase) { api.dire(phrase); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     hud.score(0);

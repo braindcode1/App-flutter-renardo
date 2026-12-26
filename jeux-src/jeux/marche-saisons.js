@@ -65,6 +65,9 @@ export default {
     const plateau = forme(new THREE.BoxGeometry(4.15, 0.06, 1.3), '#C8955A', 0, 1.33, -1.2);
     plateau.receiveShadow = true;
     scene.add(table, plateau);
+    // Fanions de saison aux couleurs du marché.
+    const fanions=[];
+    for(let i=0;i<8;i++){const m=forme(new THREE.ConeGeometry(.14,.22,3),['#e3a9c5','#f2b33d','#e8731a','#7f9ec4'][i%4],-1.75+i*.5,2.38,-1.2);m.rotation.z=Math.PI;scene.add(m);fanions.push(m);}
     for (const x of [-2.05, 2.05]) scene.add(forme(new THREE.CylinderGeometry(0.06, 0.06, 2.6, 8), '#8A5A33', x, 1.3, -1.6));
     for (let k = 0; k < 8; k++) scene.add(forme(new THREE.BoxGeometry(0.52, 0.3, 0.55), k % 2 ? '#FFF8EC' : '#E8731A', -1.82 + k * 0.52, 2.6, -1.55));
     const cagette = forme(new THREE.BoxGeometry(1.0, 0.45, 0.75), '#B98B55', 0, 0.225, 0.9);
@@ -255,10 +258,10 @@ export default {
     let ami = null;
     try { ami = await api.objet('panier', { taille: 0.75, position: [1.95, 0, 0.6], tourne: -0.35, toucher: true }); } catch (e) { ami = null; }
 
-    api.boutons(SAISONS.map((s, i) => ({ html: s.nom, classe: s.classe, action: () => choisir(i), touche: String(i + 1) })));
+    api.boutons(SAISONS.map((s, i) => ({ html: `<span style="font-size:clamp(11px,3.2vw,18px);line-height:1.12;display:block;overflow-wrap:anywhere">${s.nom}</span>`, classe: s.classe, action: () => choisir(i), touche: String(i + 1) })));
 
     const tirage = api.melanger(PRODUITS);
-    let manche = -1, juste = 0, ouvert = false, fini = false, courant = null;
+    let manche = -1, juste = 0, ouvert = false, fini = false, courant = null,reprise=false,reprises=0;
 
     const ecran = (v) => { const q = v.clone().project(camera); return [Math.round(((q.x + 1) / 2) * innerWidth), Math.round(((1 - q.y) / 2) * innerHeight)]; };
     const bonnesDe = (p) => p.saisons.map((id) => SAISONS.findIndex((s) => s.id === id));
@@ -266,7 +269,7 @@ export default {
       const p = manche >= 0 && manche < TOTAL ? tirage[manche] : null;
       window.__marcheSaisons = window['__marche-saisons'] = {
         ouvert, fini, manche, total: TOTAL,
-        produit: p ? p.id : null,
+        produit: p ? p.id : null,reprise,reprises,fanions:fanions.length,
         bonnes: p ? bonnesDe(p) : [],
         points: SAISONS.map((s) => ecran(new THREE.Vector3(s.x, s.y + 0.3, s.z + 0.72))),
       };
@@ -297,7 +300,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= TOTAL) return finir();
       const p = tirage[manche];
       courant = fabriquer[p.id]();
@@ -324,7 +327,7 @@ export default {
       courant = null;
       hud.temps((manche + 1) / TOTAL);
       if (bonnes.includes(i)) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`Bravo ! ${p.fait}`);
         api.dire(`Bravo ! ${p.fait}`);
@@ -342,9 +345,7 @@ export default {
         api.dire(`Pas tout à fait. ${texte}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
         ami?.reagir(false);
-        voler(item, bonnes[0]);
-        for (const k of bonnes.slice(1)) api.etinceler(new THREE.Vector3(SAISONS[k].x, SAISONS[k].y + 0.8, SAISONS[k].z + 0.3), '#F2B33D');
-        api.apres(6.5, nouvelle);
+        if(!reprise){reprise=true;courant=item;for(const k of bonnes)api.etinceler(new THREE.Vector3(SAISONS[k].x,SAISONS[k].y+.8,SAISONS[k].z+.3),'#F2B33D');api.apres(5,()=>{hud.question('Réessaie : où ranges-tu '+p.nom+' ?');api.dire('Choisis un panier de saison.');ouvert=true;exposer();});}else{voler(item,bonnes[0]);api.apres(6.5,nouvelle);}
       }
     }
 

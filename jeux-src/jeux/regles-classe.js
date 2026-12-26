@@ -50,6 +50,11 @@ export default {
     const plinthe = new THREE.Mesh(new THREE.BoxGeometry(16, 0.2, 0.05), new THREE.MeshLambertMaterial({ color: '#C9A27A' }));
     plinthe.position.set(0, 0.1, -1.33);
     scene.add(plinthe);
+    // Épis de parquet et banc de rangement de la classe, sans gêner les deux portes.
+    const banquette=new THREE.Group(),boisR=new THREE.MeshLambertMaterial({color:'#b48b60'});
+    const assise=new THREE.Mesh(new THREE.BoxGeometry(1.0,.10,.45),boisR);assise.position.y=.35;banquette.add(assise);
+    for(const x of [-.40,.40]){const p=new THREE.Mesh(new THREE.BoxGeometry(.09,.35,.34),boisR);p.position.set(x,.175,0);banquette.add(p);}
+    banquette.position.set(0,0,-1.03);scene.add(banquette);
     // frise colorée en haut du mur
     const couleursFrise = ['#E8731A', '#2E8B57', '#2864B7', '#7754BC', '#F2B33D', '#C0392B'];
     for (let k = 0; k < 16; k++) {
@@ -153,8 +158,8 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     api.boutons([
-      { html: '✓ Respectueux', classe: 'vert texte', action: () => choisir(0), touche: 'ArrowLeft' },
-      { html: '✗ Pas respectueux', classe: 'rouge texte', action: () => choisir(1), touche: 'ArrowRight' },
+      { html: '<span style="font-size:clamp(17px,5vw,25px)">✓ Respectueux</span>', classe: 'vert texte', action: () => choisir(0), touche: 'ArrowLeft' },
+      { html: '<span style="font-size:clamp(17px,5vw,25px)">✗ Pas respectueux</span>', classe: 'rouge texte', action: () => choisir(1), touche: 'ArrowRight' },
     ]);
 
     // 4 situations respectueuses et 4 qui ne le sont pas, dans le désordre
@@ -162,11 +167,11 @@ export default {
       ...api.melanger(COMPORTEMENTS.filter((c) => c.ok)).slice(0, MANCHES / 2),
       ...api.melanger(COMPORTEMENTS.filter((c) => !c.ok)).slice(0, MANCHES / 2),
     ]);
-    let manche = -1, juste = 0, ouvert = false, temps = 0;
+    let manche = -1, juste = 0, ouvert = false, temps = 0,reprises=0,reprise=false;
 
     const exposer = () => {
       window.__reglesClasse = {
-        ouvert, manche, juste,
+        ouvert, manche, juste,reprise,reprises,banquette:banquette.children.length,
         bon: tirage[manche] ? (tirage[manche].ok ? 0 : 1) : -1,
         points: portes.map((p) => {
           const v = new THREE.Vector3(p.x, 1.1, ZP).project(camera);
@@ -187,7 +192,7 @@ export default {
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      const q = tirage[manche];
+      reprise=false;const q = tirage[manche];
       hud.consigne(`Situation ${manche + 1} / ${MANCHES} : choisis la bonne porte`);
       hud.question(q.t);
       api.dire(`${q.t} Est-ce respectueux ?`);
@@ -211,7 +216,7 @@ export default {
       api.tween(renard.groupe.rotation, { y: 0 }, 0.4);
       const verdict = q.ok ? 'C\'est respectueux' : 'Ce n\'est pas respectueux';
       if (bonne) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.tween(p.pivot.rotation, { y: -1.75 }, 0.6, 'sortie');
         api.etinceler(new THREE.Vector3(p.x, 2.0, -0.9));
         api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
@@ -236,7 +241,7 @@ export default {
       await api.tween(renard.groupe.position, { x: BASE.x, z: BASE.z }, 1.2, 'entreeSortie');
       await api.tween(renard.groupe.rotation, { y: 0 }, 0.25);
       api.jouer('Idle_11');
-      nouvelle();
+      if(!bonne&&!reprise){reprise=true;hud.question('Réessaie : '+q.t);api.dire('Choisis la porte correcte.');ouvert=true;exposer();}else nouvelle();
     };
 
     hud.consigne('Écoute, puis choisis la bonne porte.');

@@ -5,6 +5,7 @@
 // Une erreur est toujours expliquée. Pas de chrono, pas de vies. 8 manches, environ une minute et demie.
 // Modèles : animaux officiels, objets animés officiels, objets officiels. Tapis et paniers dessinés en code.
 
+import { decorVivant } from '../decor-langues-studio.js';
 const PLANTES = [
   { id: 'fleur', type: 'objet', taille: 1.2, vivant: true, nom: 'la fleur', fait: "La fleur est vivante : elle boit de l'eau, grandit et fait des graines." },
   { id: 'arbre', type: 'objet', taille: 1.45, vivant: true, nom: "l'arbre", fait: "L'arbre est vivant : il naît d'une graine, grandit et vieillit." },
@@ -46,7 +47,7 @@ export default {
   id: 'vivant-ou-pas',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    decorVivant(api);
     api.cadrer({ debout: [[0, 3.4, 8], [0, 1.5, 0]], couche: [[0, 3.0, 7.6], [0, 1.1, 0]] });
 
     // ---------- étiquettes dessinées en code (canvas)
@@ -113,7 +114,7 @@ export default {
       panneau.position.set(0, 0.38, 0.55);
       g.add(panneau);
       scene.add(g);
-      p.groupe = g;
+      p.groupe = g;p.panneau=panneau;
       p.contenu = 0;
       api.touchable(g, () => choisir(p.vivant));
     }
@@ -155,14 +156,13 @@ export default {
           const ok = await sansBloquer(api.chargerObjets([e.id], e.taille).then(() => true), 8);
           if (ok) { g.add(api.copie(e.id)); modele = true; }
         } else {
-          const avant = new Set(scene.children);
           const opts = { taille: e.taille, position: [LOIN, 0, 0], tourne: 0, toucher: false };
-          ami = await sansBloquer(e.type === 'animal' ? api.animal(e.id, opts) : api.objet(e.id, opts), 10);
-          if (ami) {
-            const nouveaux = scene.children.filter((c) => !avant.has(c) && c !== g);
-            for (const c of nouveaux) { c.position.x -= LOIN; g.add(c); }
-            modele = nouveaux.length > 0;
-          }
+          const pending=e.type==='animal'?api.animal(e.id,opts):api.objet(e.id,opts);
+          ami=await sansBloquer(pending,10);
+          if(ami?.groupe){
+            ami.groupe.position.set(0,0,0);g.add(ami.groupe);modele=true;
+          }else if(!ami){pending.then(a=>{if(a?.groupe)scene.remove(a.groupe)}).catch(()=>{});}
+
         }
       } catch (err) { modele = false; }
       if (!modele) { ami = null; g.add(caisse(e)); }
@@ -171,7 +171,7 @@ export default {
     const liste = [];
     for (const e of choix) liste.push(await fabriquer(e));
 
-    let manche = -1, juste = 0, ouvert = false, courant = null, t = 0;
+    let manche = -1, juste = 0, ouvert = false, courant = null, t = 0, erreursManche=0;
 
     const projeter = (x, y, z) => {
       const v = new THREE.Vector3(x, y, z).project(camera);
@@ -179,7 +179,7 @@ export default {
     };
     const exposer = () => {
       const d = {
-        ouvert, manche, total: N, juste,
+        ouvert, manche, total: N, juste, erreurs:erreursManche, contenu:PANIERS.map(p=>p.contenu),
         vivant: courant ? courant.vivant : null,
         nom: courant ? courant.id : null,
         paniers: PANIERS.map((p) => projeter(p.x, 0.45, Z_PANIER + 0.3)),
@@ -190,6 +190,7 @@ export default {
 
     const ranger = (e, p, bravo) => {
       const n = p.contenu++;
+      p.panneau.material.map.dispose();p.panneau.material.map=etiquette(p.texte+' · '+p.contenu,p.fonce);p.panneau.material.needsUpdate=true;
       const ox = [-0.15, 0.16, 0, -0.08, 0.12, 0.02, -0.14, 0.1][n % 8];
       const oz = [0.06, -0.08, 0.14, -0.16, 0.08, -0.02, -0.06, 0.12][n % 8];
       api.tween(e.g.scale, { x: 0.7, y: 0.7, z: 0.7 }, 0.45, 'sortie');
@@ -211,13 +212,13 @@ export default {
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
       const s = juste > 1 ? 's' : '';
       api.dire(`${juste} sur ${N} ! Souviens-toi : ${IDEE}`);
-      api.terminer(juste >= 7 ? 3 : juste >= 5 ? 2 : 1, `${juste} bonne${s} réponse${s} sur ${N}. Un être vivant naît, se nourrit, grandit et meurt !`);
+      api.terminer(juste >= 7 ? 3 : juste >= 5 ? 2 : 1, `${juste} bonne${s} réponse${s} sur ${N} du premier coup. Un être vivant naît, se nourrit, grandit et meurt !`);
     };
 
     const nouvelle = () => {
       manche++;
       if (manche >= N) return finir();
-      courant = liste[manche];
+      courant = liste[manche];erreursManche=0;
       const g = courant.g;
       g.position.set(0, HAUT_TAPIS, -8);
       g.rotation.set(0, 0, 0);
@@ -244,9 +245,8 @@ export default {
       const e = courant;
       const bon = PANIERS.find((p) => p.vivant === e.vivant);
       e.g.rotation.y = 0;
-      hud.temps((manche + 1) / N);
       if (vivant === e.vivant) {
-        hud.score(++juste);
+        hud.temps((manche+1)/N);if(!erreursManche)hud.score(++juste);
         exposer();
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(e.fait);
@@ -256,14 +256,15 @@ export default {
         api.apres(0.6, () => ranger(e, bon, true));
         api.apres(4.6, nouvelle);
       } else {
+        erreursManche++;
         const faux = PANIERS.find((p) => p.vivant === vivant);
         api.tween(faux.groupe.rotation, { z: 0.15 }, 0.1, 'sortie').then(() => api.tween(faux.groupe.rotation, { z: 0 }, 0.6, 'elastique'));
-        hud.bandeau(e.vivant ? "C'était vivant" : "Ce n'est pas vivant", '#C0392B', 2200);
+        hud.bandeau('Essaie encore', '#C0392B', 2200);
         hud.question(e.fait);
         api.dire(`Pas tout à fait. ${e.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(1.8, () => ranger(e, bon, false));
-        api.apres(6.8, nouvelle);
+        e.ami?.reagir(false);
+        api.apres(5,()=>{hud.question(`${Maj(e.nom)} : vivant ou non vivant ?`);ouvert=true;exposer();});
       }
     };
 

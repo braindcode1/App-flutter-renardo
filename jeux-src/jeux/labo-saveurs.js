@@ -31,7 +31,8 @@ export default {
   id: 'labo-saveurs',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#ded2b7');
+    const solInterieur=new THREE.Mesh(new THREE.PlaneGeometry(18,18),new THREE.MeshLambertMaterial({color:'#ded2b7'}));solInterieur.rotation.x=-Math.PI/2;solInterieur.receiveShadow=true;scene.add(solInterieur);
     api.cadrer({ debout: [[0, 2.2, 5.5], [0, 1.45, 0]], couche: [[0, 2.4, 6.5], [0, 1.2, 0]] });
 
     let bonbonOk = true;
@@ -54,6 +55,8 @@ export default {
     // ---------- décor du labo : mur, étagère, table, plateau
     scene.add(piece(new THREE.BoxGeometry(9, 4.6, 0.2), '#FFF8EC', [0, 2.3, -2.6]));
     scene.add(piece(new THREE.BoxGeometry(9, 0.25, 0.22), '#2E8B57', [0, 1.1, -2.58]));
+    const carreaux=[];
+    for(let i=0;i<14;i++){const m=piece(new THREE.BoxGeometry(.27,.20,.035),i%2?'#e1eadc':'#b9d5cb',[-1.95+i*.30,1.42,-2.46]);scene.add(m);carreaux.push(m);}
     scene.add(piece(new THREE.BoxGeometry(2.8, 0.07, 0.4), '#8a5a33', [0.3, 2.2, -2.35]));
     ['#E8731A', '#2864B7', '#2E8B57', '#7754BC', '#F2B33D'].forEach((c, i) => {
       scene.add(piece(new THREE.CylinderGeometry(0.12, 0.12, 0.3, 16), c, [-0.7 + i * 0.5, 2.39, -2.35]));
@@ -201,9 +204,9 @@ export default {
     // ---------- état de la partie
     const dispo = ALIMENTS.filter((a) => a.forme !== 'bonbon' || bonbonOk);
     const tirage = api.melanger(SAVEURS.flatMap((s) => api.melanger(dispo.filter((a) => a.s === s.id)).slice(0, PAR_SAVEUR)));
-    let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, courant = null, tAnim = 0;
+    let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, courant = null, tAnim = 0,reprise=false,reprises=0;
 
-    const exposer = () => { window['__labo-saveurs'] = { ouvert, fini, manche, bon }; };
+    const exposer = () => { window['__labo-saveurs'] = { ouvert, fini, manche, bon,reprise,reprises,carreaux:carreaux.length }; };
 
     const retirer = () => {
       const ancien = courant;
@@ -240,7 +243,7 @@ export default {
     };
 
     const nouvelle = async () => {
-      manche++;
+      manche++;reprise=false;
       if (manche >= MANCHES) return finir();
       retirer();
       await api.attendre(0.3);
@@ -266,7 +269,7 @@ export default {
         api.tween(g.position, { y: PLACE[1] + 0.35 }, 0.25, 'sortie').then(() => api.tween(g.position, { y: PLACE[1] }, 0.4, 'rebond'));
       }
       if (i === bon) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         api.etinceler(new THREE.Vector3(PLACE[0], PLACE[1] + 0.8, PLACE[2] + 0.4));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(`Oui, ${S.mot.toLowerCase()} ! ${a.fait}`);
@@ -279,11 +282,11 @@ export default {
         hud.question(`Pas ${choisi.mot.toLowerCase()} : ${a.fait}`);
         api.dire(`Pas tout à fait, tu as choisi ${choisi.mot.toLowerCase()}. ${a.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(6.5, () => { api.jouer('Idle_11'); nouvelle(); });
+        if(!reprise){reprise=true;api.apres(5,()=>{hud.question('Réessaie : '+question());api.dire(question());ouvert=true;exposer();});}else api.apres(6.5,()=>{api.jouer('Idle_11');nouvelle();});
       }
     };
 
-    api.boutons(SAVEURS.map((s, i) => ({ html: s.mot, classe: `${s.classe} texte`, action: () => choisir(i), touche: String(i + 1) })));
+    api.boutons(SAVEURS.map((s, i) => ({ html: `<span style="font-size:clamp(15px,4.6vw,23px)">${s.mot}</span>`, classe: `${s.classe} texte`, action: () => choisir(i), touche: String(i + 1) })));
 
     hud.consigne('Le labo des saveurs');
     hud.question(IDEE);

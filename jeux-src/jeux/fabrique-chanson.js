@@ -2,6 +2,7 @@
 // histoire animée. Ses personnages sont les cartes à collectionner : les 406 animaux et les 406 Végéfruités.
 // Couplets, comptines et histoires sont écrits pour le jeu ; les comptines et les histoires sont lues à voix haute
 // (assets/musique/histoires/, textes dans textes.json). Aucun micro, rien n'est enregistré.
+import { decorFabrique } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 import { creerCartes } from '../cartes.js';
 
@@ -65,6 +66,8 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { sol: '#E8731A' });
+    const atelier=decorFabrique(api);
+    m.zone.dataset.jeu='fabrique-chanson';const responsive=document.createElement('style');responsive.textContent='#mus[data-jeu="fabrique-chanson"] [data-k="vege"]{font-size:16px;padding:2px;overflow-wrap:normal}';document.head.append(responsive);
     const cartes = await creerCartes(api, m);
     const textes = await fetch('/musique/histoires/textes.json').then((r) => r.json());
     await m.charger([...Object.keys(RYTHMES), ...Object.keys(MELODIES), 'basse-1', 'accords-guitare'].map((b) => `boucles/${b}.ogg`));
@@ -86,8 +89,9 @@ export default {
     const sapins = api.scene.children.filter((o) => o.isGroup && o.children[0]?.geometry?.type === 'CylinderGeometry');
     /** Installe le lieu : couleur du ciel, couleur du sol, sapins ou non. Renardeau raconte derrière les personnages. */
     const planter = (couleur, terre = '#8fd16a', foret = true) => {
-      api.scene.background.set(couleur);
+      atelier.visible=false;api.scene.background.set(couleur);
       for (const o of decorFixe.splice(0)) api.scene.remove(o);
+      if(sol&&api.scene.userData.solOriginalFabrique)sol.material=api.scene.userData.solOriginalFabrique;
       sol?.material.color.set(terre);
       for (const a of sapins) a.visible = foret;
       m.zone.style.setProperty('--haut', '150px');
@@ -258,11 +262,13 @@ export default {
       }, `Ton histoire avec ${heros.nom} et ${ami.nom} est prête : bravo, l’artiste !`, 'Une histoire a un héros, un souci, une idée et une fin. Raconte la tienne à quelqu’un !');
     };
 
+    const studio={mode:null,rimes:0,repetitions:0,phase:'choix'};window.__fabriqueStudio=studio;
     const partie = async () => {
       hud.consigne('Aucun micro : personne ne t’enregistre');
       hud.question('Que veux-tu créer aujourd’hui ?');
       m.panneau(boutons({ chanson: 'Ma chanson', comptine: 'Ma comptine', histoire: 'Mon histoire animée' }, ['#7754BC', '#D2600F', '#2E8B57'], { chanson: 'trouve les rimes', comptine: 'choisis tes personnages', histoire: 'invente et regarde' }));
       const quoi = await m.clic(null, () => souhait(['chanson', 'comptine', 'histoire']))
+      studio.mode=quoi;
       if (quoi === 'comptine') return comptine();
       if (quoi === 'histoire') return histoire();
       return chanson();
@@ -272,7 +278,7 @@ export default {
       hud.consigne('1. Le thème');
       hud.question('De quoi parle ta chanson ?');
       m.panneau(`<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1">${Object.entries(THEMES).map(([k, t]) => `<button class="mb grand" style="--c:${t.c}" data-k="${k}">${t.nom}</button>`).join('')}</div>`);
-      const theme = THEMES[await m.clic(null, 'foret')];
+      const theme=THEMES[await m.clic(null,()=>souhait(Object.keys(THEMES)))];studio.phase='rimes';
       const paroles = [];
       let justes = 0;
       for (const [i, [un, deux, rime, ...autres]] of theme.vers.entries()) {
@@ -289,20 +295,20 @@ export default {
           m.bouton(k).disabled = true;
           m.verdict(false, `« ${k} » ne finit pas par le même son. Lis les deux vers à voix haute.`);
         }
-        if (premier) hud.score(++justes);
+        if (premier) hud.score(++justes);studio.rimes=justes;
         m.bouton(rime).classList.add('juste');
         m.verdict(true, `${un.replace(/,$/, '')}… ${rime} : ça rime !`);
         paroles.push(un, `${deux} ${rime}.`);
         await api.attendre(1.6);
       }
-      hud.consigne('3. Le rythme');
+      studio.phase='arrangement';hud.consigne('3. Le rythme');
       hud.question('Quel rythme pour ta chanson ? Écoute, puis valide.');
       const rythme = await essayer(RYTHMES, ['#C0392B', '#D2600F', '#A97400']);
       hud.consigne('4. La mélodie');
       hud.question('Quel instrument joue l’air ? Écoute, puis valide.');
       const air = await essayer(MELODIES, ['#7754BC', '#2864B7', '#2E8B57']);
 
-      const danseurs = [await cartes.choisir('Qui danse sur ta chanson ?'), await cartes.choisir('Et qui danse avec ?')];
+      studio.phase='cartes';const danseurs = [await cartes.choisir('Qui danse sur ta chanson ?'), await cartes.choisir('Et qui danse avec ?')];
 
       hud.consigne('Ta chanson');
       hud.question('Chante tes paroles avec la musique !');
@@ -310,6 +316,7 @@ export default {
       api.cadrer({ debout: [[0, 1.4, 6.4], [0, 0.4, 0]], couche: [[1.9, 1.7, 6.2], [1.9, 1.25, 0]] });
       api.renard.groupe.position.set(0, 0.04, -0.9);
       for (const [i, d] of danseurs.entries()) (await cartes.personnage(d, { x: i ? 0.95 : -0.95, z: 0.5, taille: 1.2 })).mode('danse');
+      for(;;){studio.phase='spectacle';studio.repetitions++;
       m.panneau('<div class="carte" id="vers" style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:8px;font-size:21px"></div>');
       api.jouer('Bubble_Dance');
       const t0 = m.heure() + 0.1;
@@ -321,6 +328,9 @@ export default {
         await api.attendre(PAS);
       }
       pistes.forEach((p) => p.arreter(0.8));
+      studio.phase='fin';m.panneau('<div class="rang"><button class="mb grand" style="--c:#7754BC" data-k="revoir">Rejouer</button><button class="mb grand" style="--c:#2E8B57" data-k="fini">J’ai fini</button></div>');
+      if(await m.clic(null,'fini')==='fini')break;
+      }
       m.finir(justes === 4 ? 3 : justes >= 2 ? 2 : 1, `Ta chanson « ${theme.nom} » est prête : ${justes} rimes trouvées du premier coup !`, 'Une rime, c’est le même son à la fin de deux vers.');
     };
     /** Écouter autant qu'on veut, puis valider. */

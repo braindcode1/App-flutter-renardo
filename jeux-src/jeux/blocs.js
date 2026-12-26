@@ -1,5 +1,8 @@
 // Jeu — Les briques de Renardeau : des pièces de cubes tombent dans un puits ; une ligne pleine disparaît.
 // Idée sur l'IA : un programme suit des règles simples, toujours les mêmes — c'est avec elles qu'on fabrique un jeu.
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { matiere, solPrairie, eclairage } from './decor-studio-store.js';
+
 export default {
   id: 'blocs',
   async creer(api) {
@@ -10,6 +13,7 @@ export default {
     const centre = (x, y) => [X0 + (x + 0.5) * C, Y0 + (y + 0.5) * C];
 
     api.foret(false);
+    solPrairie(api,'#819D72');eclairage(api,{ciel:'#DDE9EF',sol:'#A8B88A',soleil:'#FFF0D5',amb:1.04,key:1.55});
     api.cadrer({ debout: [[0, 3.1, 8.5], [0, 2.55, 0]], couche: [[0, 2.8, 10.7], [0, 2.25, 0]] });
     renard.groupe.position.set(1.62, 0, -0.2);
     renard.groupe.rotation.y = -0.3;
@@ -17,7 +21,7 @@ export default {
 
     // ----- le puits, dessiné en code : fond crème quadrillé, cadre sapin
     const boite = (l, h, p, couleur, x, y, z) => {
-      const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), new THREE.MeshLambertMaterial({ color: couleur }));
+      const m = new THREE.Mesh(new RoundedBoxGeometry(l,h,p,1,Math.min(.035,l*.22,h*.22,p*.22)),matiere(THREE,couleur,couleur==='#FFF8EC'?'tissu':'bois',[3,3]));
       m.position.set(x, y, z);
       m.castShadow = true;
       scene.add(m);
@@ -28,6 +32,9 @@ export default {
     boite(LARGEUR + 0.28, 0.16, C + 0.2, '#1F5B45', xm, 0.08, 0);
     boite(0.14, HAUTEUR + 0.1, C + 0.2, '#1F5B45', X0 - 0.07, Y0 + HAUTEUR / 2 + 0.05, 0);
     boite(0.14, HAUTEUR + 0.1, C + 0.2, '#1F5B45', X0 + LARGEUR + 0.07, Y0 + HAUTEUR / 2 + 0.05, 0);
+    // Incrustations de laiton sur le cadre, sans masquer le puits ni ses cases.
+    boite(.045,HAUTEUR,.045,'#CDA966',X0-.075,Y0+HAUTEUR/2,.355);
+    boite(.045,HAUTEUR,.045,'#CDA966',X0+LARGEUR+.075,Y0+HAUTEUR/2,.355);
     const trait = new THREE.MeshBasicMaterial({ color: '#23324A', transparent: true, opacity: 0.1 });
     for (let i = 1; i < COLS; i++) {
       const t = new THREE.Mesh(new THREE.PlaneGeometry(0.02, HAUTEUR), trait);
@@ -42,11 +49,11 @@ export default {
 
     // ----- les cubes : une couleur de la charte par forme, une pastille claire devant pour bien les lire
     const COULEURS = ['#E8731A', '#2E8B57', '#2864B7', '#7754BC', '#F2B33D'];
-    const geoCube = new THREE.BoxGeometry(C * 0.92, C * 0.92, C * 0.92);
-    const geoFace = new THREE.BoxGeometry(C * 0.56, C * 0.56, 0.03);
+    const geoCube = new RoundedBoxGeometry(C*.92,C*.92,C*.92,1,.045);
+    const geoFace = new RoundedBoxGeometry(C*.56,C*.56,.03,1,.012);
     const matieres = COULEURS.map((c) => ({
-      corps: new THREE.MeshLambertMaterial({ color: c }),
-      face: new THREE.MeshLambertMaterial({ color: new THREE.Color(c).lerp(new THREE.Color('#ffffff'), 0.38) }),
+      corps: new THREE.MeshStandardMaterial({ color: c,roughness:.51,metalness:.06 }),
+      face: new THREE.MeshStandardMaterial({color:new THREE.Color(c).lerp(new THREE.Color('#ffffff'),.38),roughness:.64,metalness:.02}),
     }));
     const cube = (forme) => {
       const g = new THREE.Group();
@@ -114,7 +121,7 @@ export default {
 
     // ----- état de la partie
     const grille = Array.from({ length: RANGS }, () => Array(COLS).fill(null));
-    let piece = null, suivante = null, sac = [], temps = 0, chute = 0, lignes = 0, numero = 0, alerte = false;
+    let piece = null, suivante = null, sac = [], temps = 0, chute = 0, lignes = 0, numero = 0, alerte = false, verrou=-1, corrections=0;
     const aide = (window.__blocs = { cols: COLS, rangs: RANGS, grille: [], rots: null, rot: 0, x: 0, y: 0, numero: 0, lignes: 0, libre: false });
     const pas = () => 0.9 - 0.3 * Math.min(1, temps / DUREE);   // une rangée toutes les 0,9 s au début, 0,6 s à la fin
     const tirer = () => { if (!sac.length) sac = api.melanger([0, 1, 2, 3, 4]); return sac.pop(); };
@@ -124,6 +131,7 @@ export default {
       return gx >= 0 && gx < COLS && gy >= 0 && gy < RANGS && !grille[gy][gx];
     });
     const fond = () => { let y = piece.y; while (libre(cases(), piece.x, y - 1)) y--; return y; };
+    const hauteurRemplie=()=>grille.reduce((h,r,i)=>r.some(Boolean)?i+1:h,0);
     const publier = () => {
       aide.grille = grille.map((r) => r.map((c) => (c ? 1 : 0)));
       aide.libre = !!piece;
@@ -186,7 +194,7 @@ export default {
       }
       piece = p;
       numero++;
-      chute = 0;
+      chute = 0;verrou=-1;corrections=0;
       montrerOmbre();
     };
 
@@ -204,8 +212,9 @@ export default {
       for (let y = 0; y < RANGS; y++) if (grille[y].every(Boolean)) pleines.push(y);
       publier();
       if (!pleines.length) {
-        const haut = grille.findIndex((r) => !r.some(Boolean));
+        const haut = hauteurRemplie();
         if (haut >= 7 && !alerte) { alerte = true; hud.consigne('Ça monte ! Remplis une ligne en entier.'); }
+        if(!alerte){const proche=Math.max(...grille.map(r=>r.filter(Boolean).length));hud.consigne(proche>=4?`Encore ${COLS-proche} cube${COLS-proche===1?'':'s'} pour une ligne !`:'Une ligne pleine disparaît !');}
         return api.apres(0.12, nouvelle);
       }
       lignes += pleines.length;
@@ -215,7 +224,7 @@ export default {
       for (const y of pleines) {
         for (let x = 0; x < COLS; x++) {
           api.tween(grille[y][x].scale, { x: 0.05, y: 0.05, z: 0.05 }, 0.28, 'entreeSortie');
-          if (x % 2 === 0) { const [X, Y] = centre(x + 0.5, y); api.etinceler(new THREE.Vector3(X, Y, 0.4)); }
+          if (x % 2 === 0) { const [X, Y] = centre(x, y); api.etinceler(new THREE.Vector3(X, Y, 0.4)); }
         }
       }
       api.apres(0.32, () => {
@@ -227,7 +236,7 @@ export default {
         for (let y = 0; y < RANGS; y++) {
           for (let x = 0; x < COLS; x++) if (grille[y][x]) api.tween(grille[y][x].position, { y: centre(x, y)[1] }, 0.22, 'rebond');
         }
-        if (alerte && grille.findIndex((r) => !r.some(Boolean)) < 6) { alerte = false; hud.consigne('Une ligne pleine disparaît !'); }
+        if (alerte && hauteurRemplie() < 6) { alerte = false; hud.consigne('Une ligne pleine disparaît !'); }
         publier();
         api.apres(0.28, nouvelle);
       });
@@ -236,6 +245,7 @@ export default {
     const bouger = (dx) => {
       if (!piece || !libre(cases(), piece.x + dx, piece.y)) return;
       piece.x += dx;
+      if(verrou>=0&&corrections++<3)verrou=0;
       montrerOmbre();
     };
     const tourner = () => {
@@ -247,6 +257,7 @@ export default {
       for (const [dx, dy] of [[0, 0], [-1, 0], [1, 0], [-2, 0], [0, 1], [-1, 1]]) {
         if (libre(cs, piece.x + dx, piece.y + dy)) {
           piece.rot = rot; piece.x += dx; piece.y += dy;
+          if(verrou>=0&&corrections++<3)verrou=0;
           return montrerOmbre();
         }
       }
@@ -274,10 +285,15 @@ export default {
       if (temps >= DUREE) return finir(false);
       if (!piece) return;
       chute += dt;
-      if (chute >= pas()) {
-        chute = 0;
-        if (libre(cases(), piece.x, piece.y - 1)) { piece.y--; montrerOmbre(); } else return poser();
+      if(verrou>=0){
+        if(libre(cases(),piece.x,piece.y-1)){verrou=-1;chute=0;}
+        else if((verrou+=dt)>.34)return poser();
       }
+      if (chute >= pas()&&verrou<0) {
+        chute = 0;
+        if (libre(cases(), piece.x, piece.y - 1)) { piece.y--; montrerOmbre(); } else verrou=0;
+      }
+
       // les cubes glissent vers leur case (mouvement doux, la case reste la vérité)
       const k = Math.min(1, dt * 18);
       cases().forEach(([cx, cy], i) => {

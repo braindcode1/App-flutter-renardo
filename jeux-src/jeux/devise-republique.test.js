@@ -1,1 +1,1 @@
-module.exports = require('../planches.aide.cjs')('devise-republique', 8);
+module.exports = require('../reprise-planches.aide.cjs')('devise-republique', 8, 'fronton-mairie');

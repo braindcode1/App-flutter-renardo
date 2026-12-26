@@ -1,5 +1,6 @@
 // Jeu — Le karaoké de la forêt (musique). Dix-huit airs traditionnels, du domaine public ou originaux. Les syllabes
 // s'allument au bon moment ; l'enfant chante et touche le gros bouton à chaque syllabe. Aucun micro.
+import { decorKaraoke } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 import { creerCartes, imageCarte } from '../cartes.js';
 
@@ -18,10 +19,12 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { sol: '#7754BC' });
+    decorKaraoke(api);
     const cartes = await creerCartes(api, m);
     const { karaoke } = await fetch('/musique/sons.json').then((r) => r.json());
     let chanson = null, son = null, depart = 0, ligne = -1, touches = 0, danseur = null;
-    const position = () => (m.heure() - depart) * m.vitesse;
+    const position = () => Math.max(0,(m.heure()-depart)*m.vitesse);
+    window.__karaokeStudio=()=>({choix:chanson?.id,total:chanson?.syllabes.length||0,touches,temps:son?position():0,lecture:!!son});
     const lignes = () => chanson.syllabes.reduce((t, s, i) => { (t[s.ligne] ||= []).push({ ...s, i }); return t; }, []);
     let texte = [];
 
@@ -43,12 +46,13 @@ export default {
         el.style.textDecoration = ici ? 'underline' : 'none';
       }
       hud.temps(Math.min(1, t / chanson.duree));
+      const p=m.zone.querySelector('#suivi');if(p)p.textContent=`${touches} / ${chanson.syllabes.length} syllabes`;
     };
     /** La syllabe visée par un appui : la plus proche, avec une marge pour le retard du doigt et du haut-parleur. */
     const visee = () => {
       const t = position() - 0.1;
-      let mieux = null, d = 0.32;
-      for (const s of chanson.syllabes) { const e = Math.abs(t - s.debut); if (!s.touchee && e < d) { d = e; mieux = s; } }
+      let mieux=null,d=Infinity;
+      for(const s of chanson.syllabes){const e=Math.abs(t-s.debut),marge=Math.max(.24,Math.min(.46,s.duree*.65));if(!s.touchee&&e<marge&&e<d){d=e;mieux=s;}}
       return mieux;
     };
 
@@ -64,7 +68,7 @@ export default {
         const k = await m.clic(null, () => window.__chanson && ids.indexOf(window.__chanson) >= (page + 1) * PAR_PAGE ? 'suite' : window.__chanson || ids[0]); // __chanson : choix du test
         if (k !== 'suite') choix = k;
       }
-      chanson = karaoke.find((k) => k.id === choix);
+      chanson = {...karaoke.find(k=>k.id===choix),syllabes:karaoke.find(k=>k.id===choix).syllabes.map(s=>({...s,touchee:false}))};
       hud.question(`${chanson.titre.replace(/ \(.*/, '')} : avec la mélodie pour t’aider ?`);
       m.panneau('<div class="rang" style="margin-top:auto;flex:none;height:120px"><button class="mb" style="--c:#2E8B57" data-k="fichier">Avec la mélodie<small>pour apprendre</small></button><button class="mb" style="--c:#C0392B" data-k="sans_melodie">Sans la mélodie<small>comme un artiste</small></button></div>');
       const fichier = chanson[await m.clic(null, 'fichier')];
@@ -82,7 +86,7 @@ export default {
         await api.attendre(0.6);
       }
       texte = lignes().filter(Boolean);
-      m.panneau('<div class="carte" id="vers" style="flex:none;height:138px;display:flex;flex-direction:column;justify-content:center"></div><div class="rang"><button class="mb grand" style="--c:#E8731A" data-k="tap">Touche<small>à chaque syllabe</small></button></div>');
+      m.panneau('<div class="carte" id="vers" style="flex:none;height:138px;display:flex;flex-direction:column;justify-content:center"></div><div class="rang"><button class="mb grand" style="--c:#E8731A" data-k="tap">Touche<small id="suivi">à chaque syllabe</small></button></div>');
       hud.question('Chante, et touche le bouton à chaque syllabe !');
       api.jouer('Bubble_Dance');
       danseur?.mode('danse');
@@ -99,7 +103,7 @@ export default {
       });
       m.aider(() => (visee() ? 'tap' : null));
       while (position() < chanson.duree - 0.2 && !api.etat.fini) await api.attendre(0.1);
-      son = null;
+      son?.arreter(.08);son = null;
       danseur?.mode('saute');
       const total = chanson.syllabes.length;
       m.finir(touches >= total * 0.6 ? 3 : touches >= total * 0.3 ? 2 : 1, `Tu as suivi ${touches} syllabes sur ${total} de « ${chanson.titre.replace(/ \(.*/, '')} ».`, 'Chanter, c’est suivre ensemble les mots, l’air et le rythme.');

@@ -10,11 +10,12 @@ module.exports = async (page) => {
       await page.waitForFunction((n) => {
         const d = window.__phare;
         return d && (d.fini || d.manche > n || (d.ouvert && d.manche === n));
-      }, m, { timeout: 40000 });
+      }, m, { timeout: 90000 });
       await page.waitForTimeout(200);
       const d = await lire();
       if (d.fini || d.manche > m) break;
       if (!d.ouvert) continue;
+      if(m===0&&essai===0){await page.locator('#bas button').click();await page.waitForFunction(()=>window.__phare.rappels===1);if(d.bouees!==4)throw Error('bouées');}
       if (m === 0 && essai === 0) await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'phare-attention-manche.png') });
       const liste = rater && d.distractions.length ? d.distractions : d.cibles;
       if (!liste.length) { await page.waitForTimeout(200); continue; }

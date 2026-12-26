@@ -63,6 +63,11 @@ export default {
     herbe.rotation.x = -Math.PI / 2;
     herbe.receiveShadow = true;
     scene.add(herbe);
+    // Avant-cour pavée : arrivée des visiteurs par le chemin empierré, en dehors du chantier.
+    const pavage = new THREE.InstancedMesh(new THREE.BoxGeometry(.37,.04,.30), PIERRE2, 60);
+    const matrice=new THREE.Matrix4();
+    for(let i=0;i<60;i++) matrice.makeTranslation((i%5-2)*.40+(Math.floor(i/5)%2)*.13,.027,2.2+Math.floor(i/5)*.32),pavage.setMatrixAt(i,matrice);
+    pavage.receiveShadow=true;scene.add(pavage);
     renard.groupe.position.set(1.58, 0, 2.9);
     renard.groupe.rotation.y = -0.45;
     renard.groupe.scale.setScalar(0.72);
@@ -228,8 +233,8 @@ export default {
 
     // ---------- déroulement : 5 pièces puis la question des redevances
     const TOTAL = PIECES.length + 1;
-    let manche = -1, points = 0, premier = true, ouvert = false;
-    const aide = (window.__chateau = { manche: -1, bon: -1, ouvert: false, n: 0 });
+    let manche = -1, points = 0, premier = true, ouvert = false; let reprises=0;
+    const aide = (window.__chateau = { manche: -1, bon: -1, ouvert: false, n: 0, reprises:0, pavage:60 });
     hud.vies(null);
     hud.score(0);
     hud.temps(0);
@@ -241,7 +246,7 @@ export default {
       hud.question(texte);
       api.dire(texte);
       const els = api.boutons(choix.map((c, i) => ({
-        html: `<span style="font-size:22px;line-height:1.08;display:block">${c.bouton}</span>`,
+        html: `<span style="font-size:clamp(15px,4.7vw,22px);line-height:1.08;display:block;overflow-wrap:anywhere">${c.bouton}</span>`,
         classe: ['bleu', 'violet', ''][i % 3],
         action: () => repondre(c, i),
       })));
@@ -255,9 +260,12 @@ export default {
           api.jouer('Clapping_Run', { boucle: false, puis: 'Idle_11' });
           surBon();
         } else {
+          if (!premier && els[i].disabled) return;
           premier = false;
+          aide.reprises=++reprises;
           els[i].disabled = true;
           els[i].style.opacity = '0.35';
+          els[i].setAttribute('aria-label', c.bouton+' — déjà essayé');
           hud.bandeau('Pas tout à fait…', '#7754BC', 1000);
           api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
           const phrase = `${c.c_est} Essaie encore !`;
@@ -276,6 +284,7 @@ export default {
       manche++;
       hud.temps(manche / TOTAL);
       if (manche < PIECES.length) {
+        hud.consigne('Château fort : '+manche+' / '+PIECES.length+' pièces construites');
         const p = PIECES[manche];
         const autres = api.melanger(PIECES.filter((q) => q !== p)).slice(0, 2);
         const choix = api.melanger([p, ...autres]);

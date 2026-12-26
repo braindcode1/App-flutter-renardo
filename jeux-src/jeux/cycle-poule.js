@@ -20,8 +20,9 @@ function oeuf(g, x, y, s, fendu = false) {
   }
 }
 function etapes(g, l, h, montrees) {
-  g.fillStyle = '#FFF8EC';
-  g.fillRect(0, 0, l, h);
+  const fond=g.createLinearGradient(0,0,0,h);fond.addColorStop(0,'#F9E6BE');fond.addColorStop(1,'#FDF8E9');g.fillStyle=fond;g.fillRect(0,0,l,h);
+  // Paille en traits fins et nid sous les cases, illustration d'un poulailler.
+  g.strokeStyle='#D8B471';g.lineWidth=2;for(let i=0;i<36;i++){const x=(i*67)%l;g.beginPath();g.moveTo(x,390-i%3*8);g.lineTo(x+24,373+i%4*3);g.stroke();}
   const noms = ['1', '2', '3'];
   for (let i = 0; i < 3; i++) {
     const x = 110 + i * 210;
@@ -43,7 +44,7 @@ function etapes(g, l, h, montrees) {
   if (!montrees[0]) oeuf(g, 110, 185, 0.6);
 }
 
-const OEUFS = [
+export const OEUFS = [
   { id: 'canard', nom: 'Le canard', oui: true, pourquoi: 'Le canard est un oiseau : il naît d\'un œuf.' },
   { id: 'tortue', nom: 'La tortue', oui: true, pourquoi: 'La tortue pond des œufs dans le sable.' },
   { id: 'vache', nom: 'La vache', oui: false, pourquoi: 'Le veau grandit dans le ventre de sa mère, puis il naît.' },
@@ -52,22 +53,31 @@ const OEUFS = [
   { id: 'cochon', nom: 'Le cochon', oui: false, pourquoi: 'Les porcelets naissent du ventre de la truie.' },
 ];
 
+export function choisirAnimaux(melanger){
+  // Deux ovipares + trois vivipares garantis, quelle que soit la permutation.
+  return melanger([...melanger(OEUFS.filter(a=>a.oui)),...melanger(OEUFS.filter(a=>!a.oui)).slice(0,3)]);
+}
 export default {
   id: 'cycle-poule',
   async creer(api) {
-    const decor = scenePlanches(api);
+    const decor = scenePlanches(api,{fond:'#E4EEC8',herbe:'#C1CE8C'});
+    const {THREE,scene}=api;const bois=new THREE.MeshLambertMaterial({color:'#B78955'}),toit=new THREE.MeshLambertMaterial({color:'#A95E3D'});
+    const poser=(geo,mat,x,y,z)=>{const a=new THREE.Mesh(geo,mat);a.position.set(x,y,z);a.castShadow=true;scene.add(a);return a;};
+    // Poulailler derrière la colline, sans masquer le tableau.
+    for(const x of [-2.5,2.5]){poser(new THREE.BoxGeometry(.8,1.0,.62),bois,x,2.1,.4);const t=poser(new THREE.ConeGeometry(.65,.5,4),toit,x,2.82,.4);t.rotation.y=Math.PI/4;}
+    for(let i=0;i<8;i++){const a=i*2.39996;const b=poser(new THREE.CylinderGeometry(.025,.025,.5,5),bois,2.8*Math.cos(a),2.08,1.2+2.8*Math.sin(a));b.rotation.z=.55*Math.sin(a);}
     const v = vitrine(api);
     const montrer = (id, taille = 0.75) => v.montrer('animal', id, { taille });
     const vus = [null, null, null];
     const ordre = [
       { q: 'Au tout début de la vie d\'une poule, il y a…', choix: ['un œuf', 'un poussin', 'une poule'], bon: 0, ex: 'Au début, il y a un œuf. La poule le couve pour le garder au chaud.', mot: 'œuf' },
       { q: 'Quand l\'œuf éclot, il en sort…', choix: ['un poussin', 'une poule', 'un canard'], bon: 0, ex: 'Le poussin casse la coquille avec son bec et sort de l\'œuf.', mot: 'poussin', animal: 'poussin' },
-      { q: 'En grandissant, le poussin devient…', choix: ['une poule', 'un œuf', 'une souris'], bon: 0, ex: 'Le poussin grandit et devient une poule. Elle pondra à son tour des œufs.', mot: 'poule', animal: 'poule' },
+      { q: 'En grandissant, ce poussin femelle devient…', choix: ['une poule', 'un œuf', 'une souris'], bon: 0, ex: 'Une femelle devient une poule, un mâle un coq. La poule peut pondre des œufs.', mot: 'poule', animal: 'poule' },
     ];
     const manches = ordre.map((e, i) => ({
       question: e.q,
       choix: e.choix,
-      bon: e.bon,
+      bon: e.bon, reessayer:true,
       explication: e.ex,
       dessin(g, l, h) { etapes(g, l, h, vus); },
       async apres() {
@@ -78,12 +88,12 @@ export default {
         if (e.animal) await montrer(e.animal, e.animal === 'poule' ? 0.8 : 0.55);
       },
     }));
-    for (const a of api.melanger(OEUFS).slice(0, 5)) {
+    for (const a of choisirAnimaux(api.melanger)) {
       manches.push({
         question: `${a.nom} naît-il d'un œuf ?`,
         choix: ['Oui, d\'un œuf', 'Non'],
         bon: a.oui ? 0 : 1,
-        garderOrdre: true,
+        garderOrdre: true, reessayer:true,
         explication: a.pourquoi,
         dessin(g, l, h) {
           g.fillStyle = '#FFF8EC';

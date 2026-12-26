@@ -7,8 +7,8 @@
 // Aucun choix n'est jugé : les étoiles ne dépendent que des calculs. Aucun argent réel, aucun achat.
 // Tout est dessiné en code avec des formes simples (table, tirelire, pièces, cerf-volant), sauf Renardeau et
 // les petites envies (objets officiels).
-const PRIX = 12;
-const PAR_SEMAINE = 2;
+export const PRIX = 12;
+export const PAR_SEMAINE = 2;
 const MAX = 8;
 const ENVIES = [
   { obj: 'bonbon', nom: 'un bonbon', court: '🍬 Bonbon' },
@@ -20,6 +20,8 @@ const IDEE = "Épargner, c'est mettre de l'argent de côté au lieu de le dépen
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const pl = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 
+export const semainesRestantes=total=>Math.max(0,Math.ceil((PRIX-total)/PAR_SEMAINE));
+export const bilanBudget=(semaine,total)=>({recu:semaine*PAR_SEMAINE,epargne:total,depense:semaine*PAR_SEMAINE-total});
 export default {
   id: 'tirelire-projet',
   async creer(api) {
@@ -51,6 +53,11 @@ export default {
       return new THREE.Mesh(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map: t }));
     };
 
+    // Atelier du projet : papier peint doux, panneau carnet de budget et étagère.
+    const mur=new THREE.Mesh(new THREE.BoxGeometry(7,4.2,.18),mat('#D8E6E0'));mur.position.set(0,2.1,-1.55);scene.add(mur);
+    for(let i=0;i<8;i++){const p=new THREE.Mesh(new THREE.BoxGeometry(.04,4.0,.04),mat('#BCD1C8'));p.position.set(-3.1+i*.82,2,-1.43);scene.add(p);}
+    const carnet=document.createElement('canvas');carnet.width=640;carnet.height=154;const cg=carnet.getContext('2d');const ct=new THREE.CanvasTexture(carnet);ct.colorSpace=THREE.SRGBColorSpace;const tableau=new THREE.Mesh(new THREE.PlaneGeometry(3.7,.89),new THREE.MeshBasicMaterial({map:ct}));tableau.position.set(0,3.15,-1.3);scene.add(tableau);
+    const afficherCarnet=(n,total)=>{const b=bilanBudget(n,total);cg.fillStyle='#F4EBD5';cg.fillRect(0,0,640,154);cg.fillStyle='#263D40';cg.font='bold 31px sans-serif';cg.textAlign='center';cg.fillText('CARNET DU PROJET · ARGENT FICTIF',320,38);cg.font='bold 30px sans-serif';cg.fillText(`Reçu ${b.recu} €  ·  Dépensé ${b.depense} €`,320,91);cg.font='bold 24px sans-serif';cg.fillText(`Mis de côté ${b.epargne} € / 12 €`,320,133);ct.needsUpdate=true;};afficherCarnet(0,0);
     // ---------- table et tirelire en verre (les pièces s'empilent dedans : c'est la barre du projet)
     const JX = 1.15, JZ = 0.3, HAUT_TABLE = 0.7, EP = 0.08;
     const table = new THREE.Mesh(new THREE.BoxGeometry(1.1, HAUT_TABLE, 0.9), mat('#C98B52'));
@@ -166,7 +173,7 @@ export default {
     let temps = 0;
 
     const exposer = () => {
-      window.__tirelire = { ouvert, fini, phase, semaine, etape, bon, nb: nbBoutons, total, bonnes, calculs };
+      window.__tirelire = { ouvert, fini, phase, semaine, etape, bon, nb: nbBoutons, total, bonnes, calculs, budget:bilanBudget(semaine,total), pile:pile.length };
     };
     const majConsigne = () => {
       hud.consigne(`Semaine ${Math.max(1, semaine)} / ${MAX} · tirelire : ${affiche} € / ${PRIX} €`);
@@ -203,13 +210,13 @@ export default {
       exposer();
       api.boutons([]);
       const manque = PRIX - total;
-      const n = Math.ceil(manque / PAR_SEMAINE);
-      const t = `Il te manque ${manque} €. Encore ${pl(n, 'semaine')} de patience, et le cerf-volant sera à toi !`;
+      const n = semainesRestantes(total);
+      const t = `Il te manque ${manque} €. En mettant 2 € de côté chaque semaine, il faut encore ${pl(n, 'semaine')}. Chaque choix est permis !`;
       hud.question(nb(t));
       api.dire(t);
       api.jouer('Motivational_Cheer');
       api.apres(3.2, () => api.terminer(etoiles(),
-        `Encore ${pl(n, 'semaine')} pour le cerf-volant. ${bilan()} Épargner, c'est mettre de côté pour un projet.`));
+        `Encore ${pl(n, 'semaine')} en économisant 2 € par semaine pour le cerf-volant. ${bilan()} Épargner, c'est mettre de côté pour un projet.`));
     };
 
     const suite = () => {
@@ -225,7 +232,7 @@ export default {
       exposer();
       api.boutons([]);
       calculs++;
-      affiche = total;
+      affiche = total;afficherCarnet(semaine,total);
       majConsigne();
       if (i === bon) {
         hud.score(++bonnes);

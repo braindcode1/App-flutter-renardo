@@ -5,6 +5,8 @@
 // le capteur qui convient : un faisceau bleu pour la distance, des phares jaunes pour la lumière, un éclair rouge
 // sur le pare-chocs pour le contact. Une erreur est toujours expliquée. Pas de chrono, pas de vies.
 // Le décor (piste, mur, table, canapé, ballon, carton…) est dessiné en code avec des formes simples.
+import { atelierTechnique } from '../decor-technique-studio.js';
+import { materiauGrain } from '../decor-sciences-studio.js';
 const CAPTEURS = {
   lumiere: { nom: 'lumière' },
   contact: { nom: 'contact' },
@@ -37,7 +39,7 @@ export default {
   id: 'capteurs-robot',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
-    api.foret(false);
+    atelierTechnique(api,'LABORATOIRE DES CAPTEURS','capteurs');
     api.cadrer({ debout: [[0, 3.2, 6.6], [0, 1.4, -0.6]], couche: [[0, 2.6, 6.4], [0, 1.2, -0.6]] });
 
     // ---------- lumières du moteur (pour la nuit)
@@ -68,7 +70,8 @@ export default {
     };
 
     // ---------- piste et estrade de Renardeau
-    scene.add(plan(3.9, 2.5, lambert('#23324A'), 0.008, 0.1, Z), plan(3.75, 2.35, lambert('#FFF8EC'), 0.012, 0.1, Z));
+    scene.add(plan(3.9,2.5,lambert('#23324A'),.008,.1,Z),plan(3.75,2.35,materiauGrain(THREE,'#eee8d8','#b9b19e','grain',3,2),.012,.1,Z));
+    for(let i=0;i<7;i++){const rep=plan(.035,.13,new THREE.MeshBasicMaterial({color:'#577078'}),.017,-1.45+i*.5,Z+1.02);scene.add(rep);}
     scene.add(boite(2.2, 0.6, 1.3, '#1F5B45', 0, 0.3, -2.6));
     renard.groupe.position.set(0, 0.6, -2.6);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -115,7 +118,7 @@ export default {
         for (const y of [0.33, 0.66, 0.99]) g.add(boite(0.32, 0.03, 1.62, '#FFF8EC', 1.35, y, Z));
       },
       carton(g) {
-        g.add(boite(0.7, 0.7, 0.7, '#F2B33D', 1.35, 0.35, Z));
+        const carton=boite(.7,.7,.7,'#c9a36f',1.35,.35,Z);carton.material=materiauGrain(THREE,'#ceac7e','#8f7455');g.add(carton);
         g.add(boite(0.72, 0.72, 0.12, '#E8731A', 1.35, 0.35, Z));
       },
       ballon(g) {
@@ -228,7 +231,9 @@ export default {
     const tirage = api.melanger(SITUATIONS).slice(0, MANCHES);
     let manche = -1, juste = 0, ouvert = false, courante = null, temps = 0;
 
+    let controles=[];
     const exposer = () => {
+      controles.forEach(b=>b.disabled=!ouvert);
       window['__capteurs-robot'] = { ouvert, manche, juste, bon: courante ? ORDRE.indexOf(courante.r) : -1 };
     };
 
@@ -279,17 +284,20 @@ export default {
         api.dire(`Pas tout à fait. Il fallait le capteur de ${nom}. ${s.pourquoi}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
       }
-      api.apres(bien ? 6 : 7.5, nouvelle);
-      await api.attendre(0.6);
-      await DEMOS[s.id]();
-      if (bien) api.etinceler(new THREE.Vector3(rob.x, HAUT + 0.3, Z + 0.2));
+      // La nouvelle scène n'écrase jamais un effet de démo encore actif.
+      const debut=api.etat.temps;
+      hud.consigne(`Capteur de ${nom} — regarde le robot`);
+      await api.attendre(.6);await DEMOS[s.id]();
+      if(bien)api.etinceler(new THREE.Vector3(rob.x,HAUT+.3,Z+.2));
+      api.apres(Math.max(1.5,(bien?6:7.5)-(api.etat.temps-debut)),nouvelle);
     };
 
-    api.boutons([
+    controles=api.boutons([
       { html: '💡 Lumière', classe: 'texte', action: () => choisir('lumiere'), touche: '1' },
       { html: '✋ Contact', classe: 'rouge texte', action: () => choisir('contact'), touche: '2' },
       { html: '📏 Distance', classe: 'bleu texte', action: () => choisir('distance'), touche: '3' },
     ]);
+    controles.forEach(b=>b.disabled=true);
     api.touchable(renard.groupe, () => { if (ouvert && courante) { api.dire(courante.q); api.jouer('Talk_with_Hands_Open'); } });
 
     // présentation : le robot montre ses trois capteurs

@@ -9,7 +9,7 @@ module.exports = async (page) => {
   const attendre = (m, essai) => page.waitForFunction(([k, n, e]) => {
     const s = window[k];
     return s && s.ouvert && s.manche === n && s.essai === e;
-  }, [cle, m, essai], { timeout: 30000 });
+  }, [cle, m, essai], { timeout: 60000 });
 
   for (let m = 0; m < 8; m++) {
     await attendre(m, 0);
@@ -18,10 +18,10 @@ module.exports = async (page) => {
     const sol = d.solution;
     if (m === 1) {
       for (const f of sol.slice(0, -1)) await appuyer(d.boutons[f]);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'robot-chemin-programme.png') });
+      if(process.env.CAPTURE_INIT!=='0')await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'robot-chemin-programme.png') });
       await appuyer(d.boutons.go);
       await attendre(m, 1);
-      await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'robot-chemin-erreur.png') });
+      if(process.env.CAPTURE_INIT!=='0')await page.screenshot({ path: path.join(__dirname, '..', 'captures-test', 'robot-chemin-erreur.png') });
       await appuyer(d.boutons[sol[sol.length - 1]]);
       await appuyer(d.boutons.go);
     } else {

@@ -5,6 +5,7 @@
 // « Confirmé » (les trois disent oui), « Faux » (les trois disent non) ou « À vérifier » (elles ne disent pas toutes
 // la même chose). La bonne réponse est calculée par le code à partir des trois réponses. Pas de chrono, pas de vies.
 // Podiums, bulles, livre, tableau et ordinateur sont dessinés en code avec des formes simples.
+import { decorSources } from '../decor-exploration-studio.js';
 const SOURCES = [
   { nom: 'Le livre', animal: 'mouton', couleur: '#2864B7', icone: 'livre' },
   { nom: 'La maîtresse', animal: 'vache', couleur: '#7754BC', icone: 'tableau' },
@@ -34,7 +35,7 @@ const FAUX = [
   { t: 'Les serpents ont quatre pattes.', info: "Les serpents n'ont pas de pattes." },
 ];
 const MANCHES = 7;
-const IDEE = "Une source, c'est l'endroit d'où vient une information. Quand une IA te dit quelque chose, vérifie dans d'autres sources !";
+const IDEE = "Une source, c'est l'endroit d'où vient une information. Quand une IA te dit quelque chose, vérifie avec des sources fiables et indépendantes, qui ne se copient pas !";
 
 /** Rectangle arrondi (chemin canvas). */
 function arrondi(ctx, x, y, l, h, r) {
@@ -55,7 +56,7 @@ export default {
   id: 'trois-sources',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    decorSources(api);
     api.cadrer({ debout: [[0, 4.5, 11], [0, 2.2, 0]], couche: [[0, 4, 12], [0, 1.7, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -171,12 +172,13 @@ export default {
       return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
     };
     const exposer = () => {
-      window.__troisSources = { ouvert, choix: choixOuvert, fini, manche, bon, demandes: [...demandes], points: postes.map((p) => ecran(p.bulle)) };
+      window.__troisSources = { ouvert, choix: choixOuvert, fini, manche, erreurs:erreursManche, bon, demandes: [...demandes], points: postes.map((p) => ecran(p.bulle)) };
     };
 
+    window.__sourcesVisuels=()=>postes.map(p=>p.bulle.scale.x);
     const explication = (q) => {
       const b = attendue(q.reps);
-      if (b === 0) return 'Les trois sources disent oui : tu peux avoir confiance.';
+      if (b === 0) return 'Les trois sources du jeu disent oui : l’information est confirmée ici. Dans la vraie vie, vérifie aussi leur fiabilité.';
       if (b === 1) return `Les trois sources disent non : c'est faux. ${q.fait.info}`;
       return `${SOURCES[q.autre].nom} ne dit pas comme les autres : il faut vérifier ailleurs. ${q.fait.info || q.fait.t}`;
     };
@@ -189,15 +191,19 @@ export default {
       hud.consigne('');
       exposer();
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
-      api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1, `${juste} sur ${MANCHES} ! Si 3 sources disent pareil, tu peux avoir confiance.`);
+      api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1, `${juste} sur ${MANCHES} ! Compare plusieurs sources fiables et indépendantes ; même plusieurs sources peuvent se tromper.`);
     };
 
+    const lisibles=(bs)=>bs.forEach(b=>{b.style.fontSize='20px';b.style.padding='0 4px';b.style.height='68px';b.style.borderRadius='18px';});
+    const boutonsSources=()=>lisibles(api.boutons(SOURCES.map((src,i)=>({html:(demandes[i]?'✓ ':'')+['Livre','Prof','Site'][i],classe:['bleu texte','violet texte','vert texte'][i],action:()=>interroger(i),touche:String(i+1)}))));
+    const boutonsConclusion=()=>lisibles(api.boutons(CHOIX.map((c,k)=>({html:c.html,classe:c.classe,action:()=>choisir(k),touche:String(k+1)}))));
+    let erreursManche=0;
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      const q = tirage[manche];
+      const q = tirage[manche];erreursManche=0;choixOuvert=false;
       bon = attendue(q.reps);
-      demandes = [false, false, false];
+      demandes = [false, false, false];boutonsSources();
       for (const p of postes) p.bulle.userData.ecrire(['Touche-moi'], '#FFF8EC', '#E8731A', '#E8731A');
       hud.consigne(`Enquête ${manche + 1} / ${MANCHES} : touche les 3 sources`);
       hud.question(`Une IA dit : «\u00a0${q.fait.t}\u00a0»`);
@@ -218,12 +224,12 @@ export default {
       const phrase = `${p.src.nom} dit : ${r === 'oui' ? "oui, c'est vrai" : "non, ce n'est pas vrai"}.`;
       const n = demandes.filter(Boolean).length;
       if (n === 3) {
-        choixOuvert = true;
+        choixOuvert = true;boutonsConclusion();
         hud.consigne('Alors : confirmé, faux ou à vérifier ?');
         api.dire(`${phrase} Alors, à toi de choisir !`);
         api.jouer('Listening_Gesture', { boucle: false, puis: 'Idle_11' });
       } else {
-        hud.consigne(`Source ${n} / 3 : interroge les autres`);
+        boutonsSources();hud.consigne(`Source ${n} / 3 : interroge les autres`);
         api.dire(phrase);
       }
       exposer();
@@ -241,10 +247,9 @@ export default {
       const q = tirage[manche];
       const ok = k === bon;
       const expl = explication(q);
-      hud.temps((manche + 1) / MANCHES);
       for (const p of postes) p.ami?.reagir(ok);
       if (ok) {
-        hud.score(++juste);
+        hud.temps((manche+1)/MANCHES);if(!erreursManche)hud.score(++juste);
         hud.bandeau('Bravo, détective !', '#2E8B57', 1100);
         hud.question(expl);
         api.dire(`Bravo ! ${expl}`);
@@ -252,15 +257,16 @@ export default {
         api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
         api.apres(4.5, nouvelle);
       } else {
+        erreursManche++;
         hud.bandeau(`C'était «\u00a0${CHOIX[bon].html}\u00a0»`, '#C0392B', 2200);
         hud.question(`Pas tout à fait. ${expl}`);
         api.dire(`Pas tout à fait. ${expl}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(6, nouvelle);
+        api.apres(6,()=>{hud.consigne('Alors : confirmé, faux ou à vérifier ?');hud.question(`Une IA dit : « ${q.fait.t} »`);ouvert=choixOuvert=true;exposer();});
       }
     };
 
-    api.boutons(CHOIX.map((c, k) => ({ html: c.html, classe: c.classe, action: () => choisir(k), touche: String(k + 1) })));
+    api.boutons([]);
     for (const p of postes) p.bulle.userData.ecrire(['Bonjour !'], '#FFF8EC', '#E8731A', '#E8731A');
     hud.consigne('Le détective des sources');
     hud.question(IDEE);

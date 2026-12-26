@@ -73,6 +73,9 @@ export default {
     ajouter(new THREE.PlaneGeometry(D - G, 40).rotateX(-Math.PI / 2), lambert('#4FA8E0'), CX, EAU, -8, false);
     const vagueGeo = new THREE.PlaneGeometry(0.36, 0.04).rotateX(-Math.PI / 2), ecume = new THREE.MeshBasicMaterial({ color: '#D9F1FF', transparent: true, opacity: 0.8 });
     const vagues = Array.from({ length: 12 }, (_, i) => ajouter(vagueGeo, ecume, CX + (((i * 7) % 5) - 2) * 0.19, EAU + 0.015, 4 - i * 1.1, false));
+    // Petites pousses sur le bord, en retrait de la zone traversée.
+    const jonc=new THREE.CylinderGeometry(0.016,0.022,0.30,6),vert=lambert('#6A9E59');
+    for(let i=0;i<10;i++){const t=ajouter(jonc,vert,(i%2?G-0.18:D+0.18),0.15,-3+(i%5)*0.21);t.rotation.z=i%2?0.12:-0.12;}
     // sur la rive d'arrivée : douze pierres numérotées, de la plus lointaine à la plus proche, sous une guirlande de lampions
     const pierreGeo = new THREE.CylinderGeometry(0.23, 0.26, 0.1, 24), numeroGeo = new THREE.PlaneGeometry(0.24, 0.24).rotateX(-Math.PI / 2 + 0.35);
     const places = ORDRE.map((_, i) => {
@@ -194,9 +197,13 @@ export default {
         presenter(choix);
         hud.consigne(`Arrivée ${i + 1} / ${ORDRE.length}`);
         question('Qui arrive maintenant ?', a.indice);
-        m.panneau(`<div class="carte indice">${a.indice}</div><div class="animaux">${choix.map((c) => `<button class="mb" style="--b:${ANIMAUX[c].couleur}" data-k="${c}">${jetons.vignette(`zodiaque-${c}`)}<span>${ANIMAUX[c].nom}</span></button>`).join('')}</div>`);
-        const bien = await m.reponse(k, (c) => (arrives.has(c) ? deja(c) : ANIMAUX[c].pas));
-        m.manche(bien, TOTAL);
+        m.panneau(`<div class="carte indice" style="flex-direction:column"><small style="color:#0E7490;font-size:13px;font-weight:800">${i?`${i} arrivé${i>1?'s':''} · Dernier : ${ANIMAUX[ORDRE[i-1]].nom}`:'Départ · 0 sur 12'}</small><span>${a.indice}</span></div><div class="animaux">${choix.map((c) => `<button class="mb" style="--b:${ANIMAUX[c].couleur}" data-k="${c}">${jetons.vignette(`zodiaque-${c}`)}<span>${ANIMAUX[c].nom}</span></button>`).join('')}</div>`);
+        // Le résultat précédent reste disponible sans révéler l'animal attendu.
+        let bien=true;for(;;){const c=await m.clic(null,k);if(c===k)break;
+          bien=false;m.bouton(c).disabled=true;m.verdict(false,arrives.has(c)?deja(c):ANIMAUX[c].pas);
+          if(arrives.has(c))hud.question(`${deja(c)} Les animaux déjà arrivés ne repartent pas.`);
+        }
+        m.manche(bien, TOTAL+1);
         m.verdict(true, a.dit);
         m.zone.innerHTML = '';
         partis.add(k);
@@ -204,17 +211,21 @@ export default {
         await debarquer(k);
         await m.bouton1(i + 1 < ORDRE.length ? 'Qui vient ensuite ?' : 'Trois petites questions');
       }
+      hud.consigne('Mémoire de la légende');hud.question('Quel animal est arrivé juste après le rat ?');
+      m.panneau(`<div class="carte" style="flex:1;font-size:17px">La première pierre est celle du rat. La deuxième ?</div>${boutons([['buffle','Buffle'],['tigre','Tigre'],['lapin','Lapin']],{hauteur:58,taille:19})}`);
+      m.manche(await m.reponse('buffle',()=> 'Le buffle a porté le rat. Le rat a sauté devant lui.'),TOTAL+1);
+      m.verdict(true,'Le buffle arrive deuxième.');await m.bouton1('Trois questions');
       for (const [i, [q, ...choix]] of QUESTIONS.entries()) {
         hud.consigne(`Question ${i + 1} / ${QUESTIONS.length}`);
         question(q);
         m.panneau(`<div style="flex:1"></div>${boutons(api.melanger([0, 1, 2]).map((n, j) => [`q${n}`, choix[n][0], ['#2864B7', '#7754BC', '#0E7490'][j]]), { colonnes: 1, hauteur: innerWidth > innerHeight ? Math.min(66, innerHeight * 0.15) : Math.min(80, innerHeight * 0.095), taille: 21 })}`);
-        m.manche(await m.reponse('q0', (n) => choix[Number(n.slice(1))][1]), TOTAL);
+        m.manche(await m.reponse('q0', (n) => choix[Number(n.slice(1))][1]), TOTAL+1);
         m.verdict(true, choix[0][1]);
         await m.bouton1(i + 1 < QUESTIONS.length ? 'Continuer' : 'J’ai fini');
       }
       hud.consigne('');
       ORDRE.forEach((k, i) => api.apres(i * 0.12, () => void aller(k, surPierre(k), 0.5, 0.25)));
-      m.finir(m.etoiles(TOTAL), `${m.points()} bonnes réponses sur ${TOTAL} du premier coup.`, IDEE);
+      m.finir(m.etoiles(TOTAL+1), `${m.points()} bonnes réponses sur ${TOTAL+1} du premier coup.`, IDEE);
     }, (dt) => {
       temps += dt;
       vagues.forEach((v, i) => { v.position.z += dt * 0.35; if (v.position.z > 5) v.position.z -= 13.2; v.scale.x = 0.8 + 0.25 * Math.sin(temps * 1.6 + i); });

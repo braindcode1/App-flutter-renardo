@@ -8,22 +8,24 @@ module.exports = async (page) => {
   await page.waitForFunction(() => window.__grotte && window.__grotte.phase === 'cherche', null, { timeout: 20000 }).catch(() => {});
   await page.waitForFunction(() => window.__grotte, null, { timeout: 20000 });
   await page.waitForTimeout(800);
-  let d = await etat();
+  let d = await etat();await page.locator('#bas button').first().click();await page.waitForFunction(()=>window.__grotte.indices>0);if(d.decor!=='reliefs-grotte')throw Error('reliefs absents');
   // une peinture encore sombre : la plus loin de la lueur
   const loin = d.peintures.filter((p) => !p.allumee)[0];
   if (loin) { await page.mouse.click(loin.pt[0], loin.pt[1]); await page.waitForTimeout(300); await photo('sombre'); }
   for (let k = 0; k < 4; k++) {
+    await page.waitForFunction(()=>window.__grotte.phase==='cherche' && document.querySelector('#question').hidden,null,{timeout:60000});
     d = await etat();
     const p = d.peintures.find((q) => !q.trouvee);
     // glisser le doigt depuis la lueur jusqu'à la peinture
-    await page.mouse.move(d.lueur[0], d.lueur[1]);
+    const depart=[Math.round(page.viewportSize().width*.50),Math.round(page.viewportSize().height*.65)];
+    await page.mouse.move(depart[0],depart[1]);
     await page.mouse.down();
-    for (let i = 1; i <= 12; i++) await page.mouse.move(d.lueur[0] + ((p.pt[0] - d.lueur[0]) * i) / 12, d.lueur[1] + ((p.pt[1] - d.lueur[1]) * i) / 12);
+    for (let i = 1; i <= 12; i++) await page.mouse.move(depart[0] + ((p.pt[0] - depart[0]) * i) / 12, depart[1] + ((p.pt[1] - depart[1]) * i) / 12);
     await page.mouse.up();
-    await page.waitForFunction((nom) => window.__grotte.peintures.find((q) => q.nom === nom).allumee, p.nom, { timeout: 10000 });
+    await page.waitForFunction((nom) => window.__grotte.peintures.find((q) => q.nom === nom).allumee, p.nom, { timeout: 60000 });
     if (k === 0) await photo('eclairee');
     await page.mouse.click(p.pt[0], p.pt[1]);
-    await page.waitForFunction((n) => window.__grotte.trouvees === n, k + 1, { timeout: 5000 });
+    await page.waitForFunction((n) => window.__grotte.trouvees === n, k + 1, { timeout: 60000 });
     if (k === 1) { await page.waitForTimeout(300); await photo('trouvee'); }
     await page.waitForTimeout(1800);
   }

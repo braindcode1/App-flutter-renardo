@@ -1,11 +1,26 @@
 // Jeu — Saute, Renardeau ! : un seul bouton, on saute par-dessus les champignons et on attrape les étoiles en l'air.
 // Idée sur l'IA : une machine apprend en essayant beaucoup de fois et en corrigeant ses erreurs.
+import { matiere, solPrairie, eclairage } from './decor-studio-store.js';
+
 export default {
   id: 'saut',
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     await api.chargerObjets(['etoile', 'champignon'], 0.8);
     api.foret(true);
+    solPrairie(api,'#6F9B64');eclairage(api,{ciel:'#DDE8F0',sol:'#A7BD8A',soleil:'#FFF0D2',amb:1.02,key:1.62});
+    // Sentier sablonneux, texture continue, balises latérales réemployées pendant la course.
+    const cheminSol=scene.children.find(o=>o.isMesh&&o.geometry?.parameters?.width===4.6&&o.geometry?.parameters?.height===140);
+    if(cheminSol)cheminSol.material=matiere(THREE,'#D7BA83','pierre',[2,48],.97);
+    const balises=[];
+    const bois=matiere(THREE,'#9B6B42','bois',[1,2]),teteMat=new THREE.MeshStandardMaterial({color:'#F4D691',roughness:.76});
+    for(let i=0;i<18;i++){
+      const g=new THREE.Group(),m=new THREE.Mesh(new THREE.CylinderGeometry(.065,.09,.43,8),bois),t=new THREE.Mesh(new THREE.CylinderGeometry(.10,.10,.08,12),teteMat);
+      m.position.y=.215;t.position.y=.43;g.add(m,t);g.position.set(i%2?-2.34:2.34,0,-Math.floor(i/2)*5+3);scene.add(g);balises.push(g);
+    }
+    const repere = new THREE.Mesh(new THREE.RingGeometry(.62,.68,36),new THREE.MeshBasicMaterial({color:'#F2B33D',transparent:true,opacity:.08,depthWrite:false}));
+    repere.rotation.x=-Math.PI/2;repere.position.y=.028;scene.add(repere);
+
     renard.groupe.rotation.y = Math.PI;
     api.cadrer({ debout: [[0, 5.6, 8.4], [0, 0.6, -4]], couche: [[0, 3.6, 6.4], [0, 1.4, -5]] });
     api.jouer('Running');
@@ -36,6 +51,7 @@ export default {
     }
     const choses = [];
     let temps = 0, score = 0, vies = 3, invincible = 0, saut = -1, envie = -1, dernierAie = -9;
+    let invitation=false;
     const aide = (window.__saut = { dans: 99, enLair: false, proposees });
 
     const sauter = () => {
@@ -45,7 +61,8 @@ export default {
       api.jouer('Hop_with_Arms_Raised');
     };
     api.boutons([{ html: '<b>Saute !</b>', classe: 'texte', action: sauter, touche: ' ' }]);
-    const surEcran = (e) => { if (!e.target.closest || !e.target.closest('button')) sauter(); };
+    const toile=document.querySelector('#scene');
+    const surEcran = (e) => { if(e.target===toile) sauter(); };
     document.addEventListener('pointerdown', surEcran);
     const nbEtoiles = () => (score >= 15 ? 3 : score >= 7 ? 2 : 1);
     const finir = (gagne) => {
@@ -67,7 +84,7 @@ export default {
         saut += dt;
         if (saut >= SAUT) {
           saut = -1;
-          if (temps - envie < 0.15) { saut = 0; envie = -1; } else api.jouer('Running');
+          if (temps - envie < 0.18) { saut = 0; envie = -1; } else api.jouer('Running');
         } else { const s = saut / SAUT; y = 4 * HAUT * s * (1 - s); }
       }
       renard.groupe.position.y = y;
@@ -113,7 +130,15 @@ export default {
       const avant = temps;
       // petits pas de 0,02 s : même si l'image saccade, aucun champignon ne « traverse » Renardeau
       for (let reste = dt; reste > 1e-6 && !api.etat.fini; reste -= 0.02) pas(Math.min(0.02, reste));
-      api.defiler(chemin(temps) - chemin(avant));
+      const avanc=chemin(temps)-chemin(avant);api.defiler(avanc);
+      for(const b of balises){b.position.z+=avanc;if(b.position.z>8)b.position.z-=45;}
+      // Indice temporel discret (pas un obstacle) : un anneau se remplit à l'approche.
+      const imminent=aide.dans>=0&&aide.dans<.52&&saut<0&&invincible<=0;
+      repere.material.opacity=imminent?.78:.09;
+      repere.scale.setScalar(imminent?1.15:1);
+      if(imminent&&!invitation&&dernierAie<0){hud.consigne('Saute maintenant !');invitation=true;}
+      else if(!imminent&&invitation&&dernierAie<0){hud.consigne('Saute par-dessus les champignons !');invitation=false;}
+
       const y = renard.groupe.position.y;
       aide.enLair = saut >= 0;
       ombre.scale.setScalar(1 - 0.35 * (y / HAUT));

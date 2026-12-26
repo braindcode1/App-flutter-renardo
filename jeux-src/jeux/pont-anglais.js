@@ -3,6 +3,7 @@
 // Renardeau avance d'un pas. Une manche sur quatre, c'est l'inverse : une image s'allume, trois boutons font entendre
 // trois mots, puis l'enfant touche la pierre du bon mot. 8 pierres pour atteindre l'autre rive. Jamais de micro.
 import { outils, partie, prefererFaites } from '../anglais.js';
+import { textureSol, enseigne } from '../decor-studio.js';
 
 // mots seuls des activités 79, 80, 81, 84, 86, 88, 90 et 95 (sans les nombres) ; act = activité où on les apprend
 const MOTS = [
@@ -36,14 +37,22 @@ export default {
       return m;
     };
     const loin = BORD - 0.6 - (PIERRES - 1) * PAS - 0.6; // début de l'autre rive
-    plan(40, 20, '#8fd16a', BORD + 10);
-    plan(40, 30, '#8fd16a', loin - 15);
-    plan(40, BORD - loin, '#3FA7D6', (BORD + loin) / 2, 0.01);
+    const herbe=textureSol(THREE,'#91bd7a','#547b45');herbe.repeat.set(12,12);
+    const rive1=plan(40, 20, '#8fd16a', BORD + 10),rive2=plan(40,30,'#8fd16a',loin-15);
+    const vert=new THREE.MeshStandardMaterial({map:herbe,roughness:.95});rive1.material=rive2.material=vert;
+    const eau=plan(40,BORD-loin,'#3FA7D6',(BORD+loin)/2,.01);
+    const vague=document.createElement('canvas');vague.width=vague.height=128;const ctx=vague.getContext('2d');ctx.fillStyle='#459dc6';ctx.fillRect(0,0,128,128);
+    for(let i=0;i<24;i++){ctx.strokeStyle=i%3?'rgba(181,226,228,.22)':'rgba(224,243,235,.35)';ctx.lineWidth=1+(i%2);ctx.beginPath();for(let x=0;x<=128;x+=4){const y=(i*17)%128+Math.sin(x*.09+i)*2.8;if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);}ctx.stroke();}
+    const tEau=new THREE.CanvasTexture(vague);tEau.colorSpace=THREE.SRGBColorSpace;tEau.wrapS=tEau.wrapT=THREE.RepeatWrapping;tEau.repeat.set(16,6);
+    eau.material=new THREE.MeshStandardMaterial({map:tEau,color:'#e2eff1',roughness:.38,metalness:.05});
+    const galet=new THREE.IcosahedronGeometry(.23,1),matGalet=new THREE.MeshStandardMaterial({color:'#aaa494',roughness:.92});
+    for(const z of [BORD,loin])for(let i=0;i<20;i++){const m=new THREE.Mesh(galet,matGalet);m.position.set(-6+i*.63,.045,z+Math.sin(i*2.7)*.09);m.scale.set(1+.2*Math.sin(i),.45,.8);scene.add(m);}
+    enseigne(THREE,scene,'WELCOME !',0,1.15,loin-1.6,2.1,.52,'#2864B7');
     for (let i = 0; i < 9; i++) {
       const sapin = new THREE.Group();
       const tronc = k.boite(0.25, 0.8, 0.25, '#8a5a33');
       tronc.position.y = 0.4;
-      const cone = new THREE.Mesh(new THREE.ConeGeometry(0.8, 2, 9), k.mat(['#2e8b57', '#3aa565', '#1f5b45'][i % 3]));
+      const cone = new THREE.Mesh(new THREE.IcosahedronGeometry(.85,2),new THREE.MeshStandardMaterial({color:['#56834e','#6b9960','#407450'][i%3],roughness:1}));cone.scale.set(1,1.2,.9);
       cone.position.y = 1.7;
       sapin.add(tronc, cone);
       sapin.position.set(-6 + i * 1.5 + (i % 2) * 0.4, 0, loin - 1.6 - (i % 3) * 1.1);
@@ -62,7 +71,8 @@ export default {
     // ---------- les trois pierres : un disque gris, penché vers l'enfant, avec une image (ou un numéro) dessus
     const pierres = XS.map((x, i) => {
       const g = new THREE.Group();
-      const disque = new THREE.Mesh(new THREE.CylinderGeometry(0.74, 0.8, 0.22, 20), k.mat('#9aa3ad'));
+      const pierre=textureSol(THREE,'#b3b0a5','#777f7b');
+      const disque = new THREE.Mesh(new THREE.CylinderGeometry(0.74, 0.8, 0.22, 32),new THREE.MeshStandardMaterial({map:pierre,roughness:.96}));
       disque.castShadow = true;
       const dessus = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 1.1), new THREE.MeshBasicMaterial({ color: '#FFF8EC' }));
       dessus.rotation.x = -Math.PI / 2;
@@ -86,6 +96,9 @@ export default {
     const panneau = k.tableau(1.3, '#F2B33D');
     panneau.visible = false;
     scene.add(panneau);
+
+    // Reflets doux des pierres sur l'eau, jamais une cible interactive.
+    const reflets=XS.map(x=>{const r=new THREE.Mesh(new THREE.RingGeometry(.69,.78,40),new THREE.MeshBasicMaterial({color:'#d2e7ec',transparent:true,opacity:.45,side:THREE.DoubleSide}));r.rotation.x=-Math.PI/2;r.position.set(x,.023,0);scene.add(r);return r;});
 
     // ---------- les mots de la partie : d'abord ceux des activités déjà faites
     const cibles = prefererFaites(api, MOTS, PIERRES);
@@ -118,7 +131,7 @@ export default {
         }
         await api.attendre(0.45);
         return inverse
-          ? { consigne: 'Écoute les trois mots : lequel va avec l\'image ?', ecoute: ecouterTrio }
+          ? { consigne: 'Écoute les trois mots : touche la pierre portant le bon numéro.', ecoute: ecouterTrio }
           : { consigne: 'Écoute le mot anglais, puis touche la bonne image !', ecoute: () => k.ecouter(cible.en) };
       },
       boutons: (m, ecoute) => (m % 4 === 3
@@ -184,9 +197,10 @@ export default {
     let t = 0;
     return (dt) => {
       t += dt;
+      tEau.offset.x=(t*.025)%1;tEau.offset.y=(t*.01)%1;
       cadrer();
       // les pierres dansent un peu sur l'eau
-      pierres.forEach((p, i) => { if (p.flotte) p.g.position.y = 0.6 + Math.sin(t * 2 + i * 2) * 0.04; });
+      pierres.forEach((p, i) => { if (p.flotte) p.g.position.y = 0.6 + Math.sin(t * 2 + i * 2) * 0.04;const r=reflets[i];r.visible=Boolean(p.flotte&&p.g.visible);r.position.z=p.g.position.z;r.position.x=p.g.position.x;r.scale.setScalar(1+Math.sin(t*2+i)*.055);});
     };
   },
 };

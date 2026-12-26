@@ -105,6 +105,9 @@ export default {
     fond.position.set(-0.825, 1.825, -0.3);
     fond.receiveShadow = true;
     scene.add(fond);
+    // Tableau d'observation encadré par deux montants de bois.
+    const montant=[];
+    for(const x of [-3.03,1.38]){const a=new THREE.Mesh(new THREE.BoxGeometry(.14,3.8,.18),new THREE.MeshLambertMaterial({color:'#a5875d'}));a.position.set(x,1.9,-.31);scene.add(a);montant.push(a);}
     const axe = new THREE.Mesh(new THREE.PlaneGeometry(0.05, MAX * U + 0.2), new THREE.MeshBasicMaterial({ color: ENCRE }));
     axe.position.set(-2.4, BASE + (MAX * U + 0.2) / 2, -0.235);
     scene.add(axe);
@@ -156,7 +159,7 @@ export default {
       type: types[t],
     }));
 
-    let m = -1, tour = -1, juste = 0, ouvert = false, phase = 'intro', bon = -1, nbChoix = 0;
+    let m = -1, tour = -1, juste = 0, ouvert = false, phase = 'intro', bon = -1, nbChoix = 0,reprise=false,reprises=0;
     const hauteurs = [0, 0, 0];
 
     const ecran = (v) => {
@@ -166,7 +169,7 @@ export default {
     };
     const exposer = () => {
       window.__diagramme = {
-        ouvert, phase, manche: m, bon, choix: nbChoix,
+        ouvert, phase, manche: m, bon, choix: nbChoix,reprise,reprises,montants:montant.length,
         valeurs: tour >= 0 && tour < TOURS ? [...tours[tour].v] : [],
         niveaux: XB.map((x) => Array.from({ length: MAX + 1 }, (_, k) => ecran(new THREE.Vector3(x, BASE + k * U, 0.1)))),
       };
@@ -215,7 +218,7 @@ export default {
       tour++;
       m++;
       const r = tours[tour];
-      phase = 'construire';
+      phase = 'construire';reprise=false;
       bon = -1;
       nbChoix = 0;
       hauteurs.fill(0);
@@ -250,7 +253,7 @@ export default {
       const faux = [0, 1, 2].filter((b) => hauteurs[b] !== r.v[b]);
       hud.temps((m + 1) / TOTAL);
       if (!faux.length) {
-        hud.score(++juste);
+        if(!reprise)hud.score(++juste);else reprises++;
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question('Chaque barre montre le bon nombre de votes.');
         api.dire("Bravo ! Chaque barre monte jusqu'au bon nombre de votes.");
@@ -261,12 +264,13 @@ export default {
       } else {
         const b = faux[0];
         const g = GOUTERS[r.g[b]];
-        const txt = `La barre ${g.de} doit monter jusqu'à ${r.v[b]}, comme dans le tableau.${faux.length > 1 ? ' Je corrige aussi les autres barres.' : ''}`;
+        const txt = `La barre ${g.de} doit monter jusqu'à ${r.v[b]}, comme dans le tableau.${faux.length > 1 ? ' Vérifie aussi les autres barres.' : ''}`;
         hud.bandeau('Pas tout à fait', '#C0392B', 1400);
         hud.question(txt);
         api.dire(txt);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(false);
+        if(!reprise){reprise=true;faux.forEach(f=>api.etinceler(new THREE.Vector3(XB[f],BASE+r.v[f]*U,.3),'#F2B33D'));api.apres(4,()=>{hud.question('Réessaie : touche la bonne hauteur.');api.boutons([{html:'✔ Vérifier',classe:'vert texte',action:verifier,touche:'Enter'}]);ouvert=true;exposer();});return;}
         faux.forEach((f) => {
           hauteurs[f] = r.v[f];
           api.tween(barres[f].scale, { y: r.v[f] * U }, 0.6, 'rebond');

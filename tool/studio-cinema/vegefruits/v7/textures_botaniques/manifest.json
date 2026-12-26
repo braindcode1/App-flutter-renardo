@@ -1,0 +1,382 @@
+{
+  "source_sha256": "529ebb66c304eb2ca30c0f652c194ab3f2809e42c00eede00f6ee00b4edc547f",
+  "source": "GPT Images, generated for L’école de Riko, no external textures",
+  "materials": [
+    {
+      "id": "tomate",
+      "file": "tomate.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "3c24416eb94ec67b8d6d6cc11f43f6ade3fbac575505d9af8ebe0e7f3b73e1b6",
+      "source": "GPT Images macro albedo reference, original material swatch, diffuse neutral; trimmed from a 2x2 sheet"
+    },
+    {
+      "id": "racine",
+      "file": "racine.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "5d1b34a3cd27bdebee6457858947ae89c2054a98fc21e5b1e6dac3fcf3e29348",
+      "source": "GPT Images macro albedo reference, original material swatch, diffuse neutral; trimmed from a 2x2 sheet"
+    },
+    {
+      "id": "courge",
+      "file": "courge.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "420f8ffbdcd32432da14c7ad754c86fa9193429d7922a2fd5b5c79ecffd5b046",
+      "source": "GPT Images macro albedo reference, original material swatch, diffuse neutral; trimmed from a 2x2 sheet"
+    },
+    {
+      "id": "fraise",
+      "file": "fraise.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "21fb633566e9a0439b37efb869e6d09a6746c13ee36376ad39e9ad37cf192198",
+      "source": "GPT Images macro albedo reference, original material swatch, diffuse neutral; trimmed from a 2x2 sheet"
+    },
+    {
+      "id": "citron",
+      "file": "citron.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "9a4d682410ebd31aaed3642b06b91dd5464d3d2860e26ddd570d87bebbf2d73d",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "754d874bff522ace6cb31bb664b6f5b8f6b50942923d8ecc8f07fc7ad43e2b54",
+      "quadrant": 0
+    },
+    {
+      "id": "orange",
+      "file": "orange.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "055aaf1fe9aecb68d20076df1b3ce36333470c92b3f59168d7eba47a1d3a61a3",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "754d874bff522ace6cb31bb664b6f5b8f6b50942923d8ecc8f07fc7ad43e2b54",
+      "quadrant": 1
+    },
+    {
+      "id": "pomme",
+      "file": "pomme.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "384dd811e25a6eabe17ce312605cb57770ff83609bc1359059d54c440f650e84",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "754d874bff522ace6cb31bb664b6f5b8f6b50942923d8ecc8f07fc7ad43e2b54",
+      "quadrant": 2
+    },
+    {
+      "id": "poire",
+      "file": "poire.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "c558effc9229c96c1aadd51e7b077f740652a16531286834185e6fff48cb823f",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "754d874bff522ace6cb31bb664b6f5b8f6b50942923d8ecc8f07fc7ad43e2b54",
+      "quadrant": 3
+    },
+    {
+      "id": "aubergine",
+      "file": "aubergine.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "ea74bf2f2dc50927a2eb36723b8d4cffd74fe1a1ff59b399a442e25e65548e51",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "0df4302ebbd8547f27d43097096a5df42e0c0aa79232becfa3551eea138a36a5",
+      "quadrant": 0
+    },
+    {
+      "id": "concombre",
+      "file": "concombre.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "99f7c9d272382f18dba29b7ff65da57b73aa6dfd55870152b750ade15704c94f",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "0df4302ebbd8547f27d43097096a5df42e0c0aa79232becfa3551eea138a36a5",
+      "quadrant": 1
+    },
+    {
+      "id": "courgette",
+      "file": "courgette.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "d9ca13285fecf69788161fe1415bde131af65bace59da5f1669bdaca98e32f26",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "0df4302ebbd8547f27d43097096a5df42e0c0aa79232becfa3551eea138a36a5",
+      "quadrant": 2
+    },
+    {
+      "id": "avocat",
+      "file": "avocat.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "9fa13652a84986bf05b4098101f192ab51b60e9eb2a2ce472064c6c7f8935ade",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "0df4302ebbd8547f27d43097096a5df42e0c0aa79232becfa3551eea138a36a5",
+      "quadrant": 3
+    },
+    {
+      "id": "ananas",
+      "file": "ananas.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "1a24c2ed0dbc4625a918b233b479e44c049d63c7b4a6e80e723dfb953148d7fd",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "240f7175233ea09a4cb22f9bc9d2267eb439b6f8fd4ded206a87189dd664d27a",
+      "quadrant": 0
+    },
+    {
+      "id": "brocoli",
+      "file": "brocoli.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "b97c880ef76197e3f48a8f5a889edf210cc18d18d665275f11e3b61f55a10ecb",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "240f7175233ea09a4cb22f9bc9d2267eb439b6f8fd4ded206a87189dd664d27a",
+      "quadrant": 1
+    },
+    {
+      "id": "chou-fleur",
+      "file": "chou-fleur.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "d8407e5bbcb0ea8fcf3b8d32d95a177ff37e2d31df9ecbbe0c97035518265747",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "240f7175233ea09a4cb22f9bc9d2267eb439b6f8fd4ded206a87189dd664d27a",
+      "quadrant": 2
+    },
+    {
+      "id": "mais",
+      "file": "mais.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "9a39b9c9bde75addd3977e0cf5d7e26cd21a46a047dc56179906aa6612537519",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "240f7175233ea09a4cb22f9bc9d2267eb439b6f8fd4ded206a87189dd664d27a",
+      "quadrant": 3
+    },
+    {
+      "id": "pois",
+      "file": "pois.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "50d869a3083238b9a6cba2c76de4c7f354a1737e109cc2b5dea9c4b349789a25",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "4bab80e2aa8874849f9ad162c645a392e85652cad63b011ee5cf5d9567108cb9",
+      "quadrant": 0
+    },
+    {
+      "id": "pois-chiche",
+      "file": "pois-chiche.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "fe6e58e42e43c1ce32629665022fd9edeaf955c0e0cdab695b260ce315834a44",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "4bab80e2aa8874849f9ad162c645a392e85652cad63b011ee5cf5d9567108cb9",
+      "quadrant": 1
+    },
+    {
+      "id": "lentille",
+      "file": "lentille.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "21eca8818615eabd7eb7ed9a71bb8e37a9467ce0c5e11d893bd39e8882f772de",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "4bab80e2aa8874849f9ad162c645a392e85652cad63b011ee5cf5d9567108cb9",
+      "quadrant": 2
+    },
+    {
+      "id": "arachide",
+      "file": "arachide.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "1fc477454530148bb593d1d066ee8778db829cea14e85c07e75638d9c2208321",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "4bab80e2aa8874849f9ad162c645a392e85652cad63b011ee5cf5d9567108cb9",
+      "quadrant": 3
+    },
+    {
+      "id": "champignon",
+      "file": "champignon.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "842903a98ca53db18c4c06cdf8ab0c851cc5dae3aa8111bb0abc97c6d43679c8",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "c5dfe7e1bac712d3183783d8264decb48fc07af3033e8f5af9d20e6023bf2b98",
+      "quadrant": 0
+    },
+    {
+      "id": "pruine",
+      "file": "pruine.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "7ea9518c17ab0be826219cc2b8a085b32eaa741f10371e5e277320f8a4b4c535",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "c5dfe7e1bac712d3183783d8264decb48fc07af3033e8f5af9d20e6023bf2b98",
+      "quadrant": 1
+    },
+    {
+      "id": "banane",
+      "file": "banane.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "1c370e31de78d11093535163eb9932751c0b7e38c90192e8bf5cd54eef7ef6d0",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "c5dfe7e1bac712d3183783d8264decb48fc07af3033e8f5af9d20e6023bf2b98",
+      "quadrant": 2
+    },
+    {
+      "id": "kiwi",
+      "file": "kiwi.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "f461a4cdd137dcc29384c67169d06f236b3dbddb226822636543c6d376e10d51",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "c5dfe7e1bac712d3183783d8264decb48fc07af3033e8f5af9d20e6023bf2b98",
+      "quadrant": 3
+    },
+    {
+      "id": "betterave",
+      "file": "betterave.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "906a7d7d9052472b336503bbf649497787ba419e6cb295a0789d162bcc57853b",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "b6dd5195269329c13bd6d11c76d891484a076f5a994f93a064e408612cd15325",
+      "quadrant": 0
+    },
+    {
+      "id": "epinard",
+      "file": "epinard.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "58fb4b32eedc86ee070b7573eb515907df5076ddbf14189a5179335a9f288cc6",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "b6dd5195269329c13bd6d11c76d891484a076f5a994f93a064e408612cd15325",
+      "quadrant": 1
+    },
+    {
+      "id": "menthe",
+      "file": "menthe.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "3c35567ee88228454a22801b73511ba42699f342c2535ea9c3e6015763bd0650",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "b6dd5195269329c13bd6d11c76d891484a076f5a994f93a064e408612cd15325",
+      "quadrant": 2
+    },
+    {
+      "id": "poireau",
+      "file": "poireau.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "e9239abbef10f50c7a70b97c11314d8f24939c9d99f5dc6fbb4cd0be34eb7d13",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "b6dd5195269329c13bd6d11c76d891484a076f5a994f93a064e408612cd15325",
+      "quadrant": 3
+    },
+    {
+      "id": "ble",
+      "file": "ble.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "41d3713a6fbc9d60d97cad774fcbe8ae4b2690934d891b9d62a011afc9c61f67",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "750fe92a558b674f7c607ffb54f9a075bb969ecb30ed9d00d8dc47a2c4c085b3",
+      "quadrant": 0
+    },
+    {
+      "id": "cacao",
+      "file": "cacao.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "f70ded80f3493268c5ec4e897cd71bb721845ae040ee1e2529df94f506143321",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "750fe92a558b674f7c607ffb54f9a075bb969ecb30ed9d00d8dc47a2c4c085b3",
+      "quadrant": 1
+    },
+    {
+      "id": "yaourt",
+      "file": "yaourt.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "748ca8e9639102da58ab9aa59b2fd889145580b6eb73e97da34ffcc67d9e130b",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "750fe92a558b674f7c607ffb54f9a075bb969ecb30ed9d00d8dc47a2c4c085b3",
+      "quadrant": 2
+    },
+    {
+      "id": "artichaut",
+      "file": "artichaut.png",
+      "pixels": [
+        603,
+        603
+      ],
+      "sha256": "04b6a341bdf6363cb05ff69671a67e60ea249160457e1acb2b38d7daace97d9e",
+      "source": "GPT Images original diffuse botanical swatch",
+      "sheet_sha256": "750fe92a558b674f7c607ffb54f9a075bb969ecb30ed9d00d8dc47a2c4c085b3",
+      "quadrant": 3
+    }
+  ]
+}

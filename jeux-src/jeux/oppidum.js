@@ -11,6 +11,8 @@
 // api.config.faites (numéros des activités terminées, envoyés par l'application) ouvre le niveau 2 si 77 y figure ;
 // sans cette liste (tests, aperçu), les deux niveaux sont joués.
 
+import { textureSol } from '../decor-studio.js';
+
 const CONSIGNE = 'Une cité s\'organise autour de lieux qui ont chacun un rôle. On construit une cité ! Pose chaque lieu à sa place et écoute à quoi il sert.';
 const ACTIVITE_CELTES = 77;
 
@@ -98,7 +100,7 @@ export default {
       g.textBaseline = 'middle';
       lignes.forEach((l, i) => g.fillText(l, x, y + (i - (lignes.length - 1) / 2) * t * interligne));
     };
-    const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
+    const mat = (c) => new THREE.MeshStandardMaterial({ color: c,roughness:.88 });
     const maille = (geo, m, x = 0, y = 0, z = 0) => {
       const o = new THREE.Mesh(geo, m);
       o.position.set(x, y, z);
@@ -118,7 +120,8 @@ export default {
     const INCLINE = -0.75; // panneaux et cartes penchés vers l'enfant (la caméra regarde d'en haut)
 
     // ---------- sol et Renardeau
-    const sol = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), mat('#A9C46A'));
+    const gazon=textureSol(THREE,'#a9c46a','#667b42');gazon.repeat.set(12,12);
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(40, 40),new THREE.MeshStandardMaterial({map:gazon,roughness:1}));
     sol.rotation.x = -Math.PI / 2;
     sol.receiveShadow = true;
     scene.add(sol);
@@ -196,7 +199,27 @@ export default {
     // ================= NIVEAU 1 : ATHÈNES =================
     const athenes = new THREE.Group();
     scene.add(athenes);
-    const ROCHE = mat('#C2AD84');
+    const rocheTex=textureSol(THREE,'#c2ad84','#8d7e63');rocheTex.repeat.set(2,2);
+    const ROCHE = new THREE.MeshStandardMaterial({map:rocheTex,roughness:1});
+    const pierre=mat('#ded3bd'),tuile=mat('#b76b48');
+    // Miniatures bâties au fil de la partie, à côté des cartes explicatives.
+    function miniature(k){
+      const g=new THREE.Group();
+      if(k===0){
+        g.add(maille(new THREE.BoxGeometry(.8,.08,.54),pierre,0,.04,0));
+        for(const x of [-.31,-.1,.1,.31])for(const z of [-.19,.19])g.add(maille(new THREE.CylinderGeometry(.035,.045,.36,10),pierre,x,.25,z));
+        g.add(maille(new THREE.BoxGeometry(.8,.07,.53),pierre,0,.46,0));
+        const toit=maille(new THREE.CylinderGeometry(0,.42,.18,4,1),tuile,0,.58,0);toit.rotation.y=Math.PI/4;toit.scale.z=.74;g.add(toit);
+      }else if(k===1){
+        for(let i=0;i<4;i++){const m=maille(new THREE.BoxGeometry(.76-i*.1,.08,.1),pierre,0,.08+i*.045,-.06-i*.12);g.add(m);}
+        g.add(maille(new THREE.CylinderGeometry(.11,.14,.12,12),pierre,0,.06,.12));
+      }else{
+        g.add(maille(new THREE.BoxGeometry(.7,.06,.36),pierre,0,.03,0));
+        for(const x of [-.27,0,.27])g.add(maille(new THREE.CylinderGeometry(.035,.045,.28,10),pierre,x,.17,-.12));
+        g.add(maille(new THREE.BoxGeometry(.74,.055,.38),tuile,0,.34,-.03));
+      }
+      return g;
+    }
     // l'Acropole : colline haute, sommet plat
     const acropole = new THREE.Group();
     acropole.position.set(-1.55, 0, -1.75);
@@ -258,6 +281,7 @@ export default {
     const choisirLieu = (i) => {
       if (!ouvert || phase !== 'athenes' || cartesLieux[i].posee) return;
       choisie = i;
+      premier=!cartesLieux[i].essayeFaux;
       for (const c of cartesLieux) {
         if (c.posee) continue;
         const s = c.i === i ? ECH * 1.12 : ECH;
@@ -266,6 +290,7 @@ export default {
       }
       for (const z of zones) if (!z.occupee) api.tween(z.anneau.scale, { x: 1.25, y: 1.25 }, 0.25, 'rebond').then(() => api.tween(z.anneau.scale, { x: 1, y: 1 }, 0.3)).catch(() => {});
       hud.consigne('Touche sa place sur le terrain');
+      hud.question(nb('Lieu choisi : '+cartesLieux[i].o.nom));
       api.jouer('Listening_Gesture', { boucle: false, puis: 'Idle_11' });
       exposerAthenes();
     };
@@ -290,7 +315,7 @@ export default {
         const reste = cartesLieux.some((x) => !x.posee);
         api.apres(4.2, () => { if (reste) rouvrirAthenes(); else questionVote().catch(() => {}); });
       } else {
-        premier = false;
+        premier = false;c.essayeFaux=true;
         cadreCouleur(c, '#E8731A');
         api.tween(c.support.scale, { x: ECH, y: ECH, z: ECH }, 0.25).catch(() => {});
         hud.bandeau('Pas tout à fait…', '#7754BC', 1000);
@@ -320,6 +345,8 @@ export default {
       cadreCouleur(c, '#2E8B57', '#0b3d22');
       zones[k].anneau.visible = false;
       const cible = sommetZone(k);
+      const batiment=miniature(k);batiment.position.copy(cible).add(new THREE.Vector3(k===2?-.67:0,0,-.38));batiment.scale.setScalar(.02);athenes.add(batiment);
+      api.tween(batiment.scale,{x:1,y:1,z:1},.7,'rebond').catch(()=>{});
       const p = c.support.position;
       const s = k === 2 ? 0.95 : 0.85;
       await Promise.all([
@@ -418,7 +445,7 @@ export default {
     celtes.add(maille(new THREE.CylinderGeometry(R + 0.1, R + 1.1, HC2, 28), mat('#7FA650'), CX, HC2 / 2, CZ));
     // les bois au pied de la colline
     const tronc = new THREE.CylinderGeometry(0.06, 0.08, 0.35, 6);
-    const feuillage = new THREE.ConeGeometry(0.3, 0.75, 8);
+    const feuillage = new THREE.IcosahedronGeometry(.34,2);
     const verts = ['#2e8b57', '#3aa565', '#1f5b45'];
     for (let i = 0; i < 22; i++) {
       const a = (i / 22) * Math.PI * 2;
@@ -465,7 +492,9 @@ export default {
           h.position.set(x, 0, z);
           h.scale.setScalar(s);
           h.add(maille(new THREE.CylinderGeometry(0.3, 0.3, 0.3, 16), mat('#E6D3A8'), 0, 0.15, 0));
-          h.add(maille(new THREE.ConeGeometry(0.42, 0.45, 16), mat('#C9A24A'), 0, 0.52, 0));
+          const chaume=mat('#C9A24A');
+          h.add(maille(new THREE.ConeGeometry(0.42, 0.45, 20), chaume, 0, 0.52, 0));
+          for(let j=0;j<3;j++){const ceinture=maille(new THREE.TorusGeometry(.35-j*.08,.018,5,20),mat('#aa843b'),0,.38+j*.095,0);ceinture.rotation.x=Math.PI/2;h.add(ceinture);}
           h.add(maille(new THREE.BoxGeometry(0.12, 0.2, 0.02), mat('#4A3A2A'), 0, 0.1, 0.3));
           g.add(h);
         }
@@ -475,7 +504,7 @@ export default {
         const g = new THREE.Group();
         g.position.set(1.0, 0, 0.85);
         g.add(maille(new THREE.BoxGeometry(0.55, 0.32, 0.42), mat('#B8763A'), 0, 0.16, 0));
-        const toit = maille(new THREE.ConeGeometry(0.46, 0.32, 4), mat('#C9A24A'), 0, 0.48, 0);
+        const toit = maille(new THREE.ConeGeometry(0.46, 0.32, 4), mat('#b99645'), 0, 0.48, 0);
         toit.rotation.y = Math.PI / 4;
         g.add(toit);
         feu = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.1, 0.03), new THREE.MeshBasicMaterial({ color: '#F28C28' }));

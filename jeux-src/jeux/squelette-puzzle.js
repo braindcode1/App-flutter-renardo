@@ -38,6 +38,11 @@ export default {
     tableau.position.set(CX, 2.55, -0.3);
     tableau.receiveShadow = true;
     scene.add(tableau);
+    // Salle d'anatomie : quadrillage discret gradué et rail d'atelier.
+    const ligne=new THREE.MeshBasicMaterial({color:'#4C805F',transparent:true,opacity:.48});
+    for(let i=0;i<9;i++){const b=boite(2.36,.009,.012,ligne);b.position.set(CX,.35+i*.55,-.25);scene.add(b);}
+    for(let i=0;i<5;i++){const b=boite(.009,4.7,.012,ligne);b.position.set(CX-1.08+i*.54,2.55,-.25);scene.add(b);}
+    const rail=boite(2.8,.12,.32,bois);rail.position.set(CX,.16,.02);scene.add(rail);
     for (const [w, h, x, y] of [[2.6, 0.1, CX, 4.98], [2.6, 0.1, CX, 0.12], [0.1, 4.96, CX - 1.25, 2.55], [0.1, 4.96, CX + 1.25, 2.55]]) {
       const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.12), bois);
       b.position.set(x, y, -0.27);
@@ -109,7 +114,8 @@ export default {
         const main = boite(0.17, 0.2, 0.06);
         main.position.y = -0.76;
         avant.add(main);
-        for (const x of [-0.055, 0, 0.055]) { const d = boite(0.035, 0.14, 0.04); d.position.set(x, -0.92, 0); avant.add(d); }
+        for (let i=0;i<4;i++){const d=boite(.026,.11+.025*Math.sin(i*Math.PI/3),.038);d.position.set(-.057+i*.038,-.92,0);avant.add(d);}
+        const pouce=boite(.030,.10,.04);pouce.position.set(.085,-.79,0);pouce.rotation.z=.55;avant.add(pouce);
         g.add(avant);
         // le muscle (rouge) qui apparaîtra une fois le bras posé
         const muscle = new THREE.Mesh(new THREE.SphereGeometry(1, 18, 14), new THREE.MeshLambertMaterial({ color: '#C0392B' }));
@@ -188,14 +194,14 @@ export default {
     api.boutons([]);
 
     const tirage = api.melanger(ORDRE);
-    let manche = -1, juste = 0, ouvert = false, t = 0, enAttente = null;
+    let manche = -1, juste = 0, ouvert = false, t = 0, enAttente = null, erreur=false;
     api.touchable(renard.groupe, () => {
       if (ouvert) { api.dire(`Où ${PIECES[tirage[manche]].va} ${PIECES[tirage[manche]].nom} ? Touche sa place.`); api.jouer('Talk_with_Hands_Open'); }
     });
 
     const exposer = () => {
       window['__squelette-puzzle'] = {
-        ouvert, manche, piece: manche >= 0 && manche < MANCHES ? tirage[manche] : null,
+        ouvert, manche, erreur, piece: manche >= 0 && manche < MANCHES ? tirage[manche] : null,
         points: slots.map((s) => {
           const v = new THREE.Vector3(s.x, s.y, 0.45).project(camera);
           return { kind: s.kind, libre: s.libre, xy: [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)] };
@@ -247,7 +253,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= MANCHES) return finir();
       const k = tirage[manche], p = PIECES[k];
       const piece = construire[k]();
@@ -274,7 +280,7 @@ export default {
       const k = tirage[manche], p = PIECES[k], piece = enAttente;
       hud.temps((manche + 1) / MANCHES);
       if (s.kind === k) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(p.fait);
         api.dire(`Bravo ! ${cap(p.nom)} ${p.va} là. ${p.fait}`);
@@ -292,8 +298,9 @@ export default {
         hud.question(explication);
         api.dire(`${explication} ${p.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(1.6, () => placer(piece, bon));
-        api.apres(6.5, nouvelle);
+        erreur=true;
+        bon.anneau.material.color.set('#9BE7B8');
+        api.apres(3.5, () => {bon.anneau.material.color.set('#E8731A');hud.question('À toi de replacer '+p.nom+'.');ouvert=true;exposer();});
       }
     };
 

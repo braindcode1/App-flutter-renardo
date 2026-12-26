@@ -1,3 +1,4 @@
+import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/jardinier-plante.js
 // Jeu — Le petit jardinier (biologie, après la leçon « Les besoins d'une plante »).
 // Une plante dessinée en code (pot, tige, feuilles, fleur) montre un indice : terre sèche et craquelée, placard sombre,
@@ -81,6 +82,7 @@ export default {
   async creer(api) {
     const { THREE, scene, renard, hud } = api;
     api.foret(false);
+    decorApprentissage(api, 'jardinier-plante');
     api.cadrer({ debout: [[0, 2.0, 6.5], [0, 1.5, 0]], couche: [[0, 2.4, 7.5], [0, 1.4, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
@@ -306,11 +308,11 @@ export default {
     if (piege(tirage[0])) { const j = tirage.findIndex((k) => !piege(k)); [tirage[0], tirage[j]] = [tirage[j], tirage[0]]; }
     for (let i = 1; i < tirage.length - 1; i++) if (tirage[i] === tirage[i - 1]) [tirage[i], tirage[i + 1]] = [tirage[i + 1], tirage[i]];
 
-    let manche = -1, juste = 0, ouvert = false, fini = false, temps = 0;
+    let manche = -1, juste = 0, ouvert = false, fini = false, temps = 0, erreur=false;
     const exposer = () => {
       const s = manche >= 0 && manche < N ? SITUATIONS[tirage[manche]] : null;
       window.__jardinier = {
-        ouvert, fini, manche,
+        ouvert, fini, manche, erreur,
         situation: s ? tirage[manche] : null,
         bon: ouvert && s ? BESOINS.findIndex((b) => b.id === s.besoin) : -1,
       };
@@ -445,7 +447,7 @@ export default {
     };
 
     const nouvelle = async () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= N) return finir();
       const s = SITUATIONS[tirage[manche]];
       hud.consigne(`Plante ${manche + 1} / ${N} : que lui manque-t-il ?`);
@@ -466,7 +468,7 @@ export default {
       const b = BESOINS[k];
       hud.temps((manche + 1) / N);
       if (b.id === s.besoin) {
-        hud.score(++juste);
+        if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(s.bravo);
         api.dire(s.bravo);
@@ -483,9 +485,7 @@ export default {
         hud.question(texte);
         api.dire(texte);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        await api.attendre(2.5);
-        await reparer(s);
-        await api.attendre(3.5);
+        erreur=true;await api.attendre(3);hud.question(s.indice);ouvert=true;exposer();return;
       }
       void nouvelle();
     };

@@ -3,6 +3,7 @@
 // portent des syllabes écrites en code. Manches 1 à 6 : pêcher la première syllabe du mot. Manches 7 à 10
 // (« J'assemble ») : toucher les deux syllabes du mot dans l'ordre. Découpages de l'oral, comme dans la leçon.
 // Images : /images/fr-<mot>.webp ; l'étang, le ponton et le seau sont dessinés en code.
+import { decorEtang } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, rebondir, majuscule } from './francais.js';
 
 const IDEE = 'Un mot se découpe en syllabes : mo-to, la-pin. Pour lire, on assemble les syllabes.';
@@ -10,13 +11,12 @@ const CONSIGNE = 'Regarde l\'image et écoute le mot. Pêche le poisson qui port
 
 // mot → image et syllabes (découpage de l'oral)
 const MOTS = {
-  moto: ['moto', 'mo', 'to'], lapin: ['lapin', 'la', 'pin'], papillon: ['papillon', 'pa', 'pi', 'llon'],
-  robot: ['robot', 'ro', 'bot'], vélo: ['velo', 'vé', 'lo'], tomate: ['tomate', 'to', 'ma', 'te'],
+  moto: ['moto', 'mo', 'to'], lapin: ['lapin', 'la', 'pin'],
+  robot: ['robot', 'ro', 'bot'], vélo: ['velo', 'vé', 'lo'], tomate: ['tomate', 'to', 'mate'],
   bateau: ['bateau', 'ba', 'teau'], cadeau: ['cadeau', 'ca', 'deau'], soleil: ['soleil', 'so', 'leil'],
   domino: ['domino', 'do', 'mi', 'no'], canard: ['canard', 'ca', 'nard'], chameau: ['chameau', 'cha', 'meau'],
   chocolat: ['chocolat', 'cho', 'co', 'lat'], radis: ['radis', 'ra', 'dis'], sapin: ['sapin', 'sa', 'pin'],
-  banane: ['banane', 'ba', 'na', 'ne'], melon: ['melon', 'me', 'lon'], lavabo: ['lavabo', 'la', 'va', 'bo'],
-  nuage: ['nuage', 'nu', 'age'],
+  banane: ['banane', 'ba', 'nane'], melon: ['melon', 'me', 'lon'], lavabo: ['lavabo', 'la', 'va', 'bo'],
 };
 const DEUX = ['moto', 'lapin', 'robot', 'vélo', 'bateau', 'cadeau', 'soleil', 'canard', 'chameau', 'radis', 'sapin', 'melon'];
 const LEURRES = ['lu', 'li', 'mu'];
@@ -64,6 +64,7 @@ export default {
       scene.add(n);
     }
 
+    const eauTexture = decorEtang(api, eau);
     // ---------- le panneau de l'image, au-dessus de l'étang ; on le touche pour réentendre le mot
     const imgs = await o.images(Object.values(MOTS).map((m) => m[0]));
     const cadre = new THREE.Group();
@@ -85,8 +86,9 @@ export default {
       const p = api.copie('poisson');
       p.rotation.y = Math.PI / 2;
       const etiquette = o.panneau('', { l: 1.05, h: 0.62, px: 150, fond: '#FFFFFF', bord: CHARTE.bleu });
-      scene.add(p, etiquette);
-      return { p, etiquette, x: 0, z: 2.6, actif: false, nage: true };
+      const zone=new THREE.Mesh(new THREE.BoxGeometry(1.04,1.95,.68),new THREE.MeshBasicMaterial({visible:false}));
+      scene.add(p, etiquette,zone);
+      return { p, etiquette,zone, x: 0, z: 2.6, actif: false, nage: true };
     });
     let nb = 3;
     const placer = (n) => {
@@ -94,11 +96,11 @@ export default {
       const xs = n === 3 ? [-0.85, 0.55, 1.95] : [-1.25, -0.1, 1.05, 2.2];
       poissons.forEach((f, i) => {
         f.actif = i < n;
-        f.p.visible = f.etiquette.visible = f.actif;
+        f.p.visible = f.etiquette.visible = f.zone.visible = f.actif;
         f.x = xs[i] ?? 0;
         f.z = i % 2 ? 1.75 : 2.35;
         f.nage = true;
-        f.p.position.set(f.x, 0.05, f.z);
+        f.p.position.set(f.x, 0.05, f.z);f.zone.position.set(f.x,.98,f.z);
         f.p.scale.setScalar(1);
       });
     };
@@ -108,8 +110,10 @@ export default {
     const ecouter = () => { if (courant) void p.dire(courant, { afficher: false, attendre: false }); };
     api.touchable(cadre, ecouter);
     const extra = [{ html: '🔊', classe: 'bleu', action: ecouter, touche: ' ' }];
-    poissons.forEach((f, i) => api.touchable(f.p, () => p.choisir(i)));
-    const points = () => poissons.slice(0, nb).map((f) => o.ecran(new THREE.Vector3(f.x, 0.4, f.z)));
+    let correspondance = [];
+    const selection = (idx) => { const i = correspondance.indexOf(idx); if (i >= 0 && poissons[idx].actif) p.choisir(i); };
+    poissons.forEach((f,i)=>{api.touchable(f.p,()=>selection(i));api.touchable(f.etiquette,()=>selection(i));api.touchable(f.zone,()=>selection(i));});
+    const points = () => correspondance.map(i => o.ecran(new THREE.Vector3(poissons[i].x, 1.05, poissons[i].z)));
 
     const pecher = async (f) => {
       f.nage = false;
@@ -117,7 +121,7 @@ export default {
       await api.tween(f.p.position, { x: (f.x + POS_SEAU.x) / 2, y: 2.4 }, 0.35, 'sortie');
       await api.tween(f.p.position, { x: POS_SEAU.x, y: POS_SEAU.y, z: POS_SEAU.z }, 0.35, 'entreeSortie');
       await api.tween(f.p.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.2);
-      f.p.visible = f.etiquette.visible = false;
+      f.p.visible = f.etiquette.visible = f.zone.visible = false;
       api.etinceler(POS_SEAU, CHARTE.vert);
     };
     const replonger = async (f) => {
@@ -141,7 +145,8 @@ export default {
       const leurres = [];
       for (const s of pool) if (leurres.length < 2 && !proches(s, att) && !leurres.some((l) => proches(l, s))) leurres.push(s);
       const syl = api.melanger([att, ...leurres]);
-      placer(3);
+      placer(syl.length);
+      correspondance = syl.map((_,i)=>i);
       syl.forEach((s, i) => poissons[i].etiquette.userData.ecrire(s));
       image.material = imgs[img];
       montrer('');
@@ -168,9 +173,9 @@ export default {
       const [img, a, b] = MOTS[m];
       const autres = api.melanger(DEUX.filter((x) => x !== m)).flatMap((x) => MOTS[x].slice(1));
       const leurres = [];
-      for (const s of autres) if (leurres.length < 2 && ![a, b, ...leurres].some((l) => proches(l, s))) leurres.push(s);
+      for (const s of autres) if (leurres.length < 1 && ![a, b, ...leurres].some((l) => proches(l, s))) leurres.push(s);
       const syl = api.melanger([a, b, ...leurres]);
-      placer(4);
+      placer(syl.length);
       syl.forEach((s, i) => poissons[i].etiquette.userData.ecrire(s));
       image.material = imgs[img];
       montrer('');
@@ -179,16 +184,21 @@ export default {
       await p.dire(`J'assemble ! Touche les deux syllabes de ${m}, dans l'ordre.`);
       let erreurs = 0;
       for (const [k, cible] of [a, b].entries()) {
+        correspondance = syl.map((_,i)=>i).filter(i=>poissons[i].actif);
+        const options = correspondance.map(i=>syl[i]);
+        hud.consigne(`Mot ${p.etat.manche+1} / ${MANCHES} — syllabe ${k+1} / 2`);
+        window.__pecheStudio={phase:'assembler',restants: options.length,etape:k,options};
         erreurs += await p.demander({
-          choix: syl.map((s) => ({ texte: s })), bon: syl.indexOf(cible), points: points(),
+          choix: options.map((s) => ({ texte: s })), bon: options.indexOf(cible), points: points(), extra,
           quandBon: async (i) => {
-            await pecher(poissons[i]);
-            poissons[i].actif = false;
+            const idx=correspondance[i];
+            await pecher(poissons[idx]);
+            poissons[idx].actif = false;
             montrer('', k ? [a, b] : [a]);
             await p.dire(k ? `${a}… ${b} : ${m} !` : `${a}…`);
           },
           quandFaux: async (i) => {
-            await replonger(poissons[i]);
+            await replonger(poissons[correspondance[i]]);
             await p.dire(k ? `Après ${a}, on entend ${b} : ${a}-${b}.` : `${majuscule(m)} commence par ${a}.`);
           },
         });
@@ -213,6 +223,7 @@ export default {
     let t = 0;
     return (dt) => {
       t += dt;
+      eauTexture.offset.x=(t*.025)%1;
       const saute = Math.floor(t / 1.3) % 4;
       const phase = (t % 1.3) / 1.3;
       poissons.forEach((f, i) => {

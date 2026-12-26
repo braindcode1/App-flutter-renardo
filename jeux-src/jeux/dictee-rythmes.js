@@ -1,5 +1,6 @@
 // Jeu — La dictée de rythmes (musique, « Mon premier rythme écrit »). Trois signes d'un temps chacun : la noire (un
 // son), les deux croches (deux sons), le soupir (silence). On écoute, puis on écrit.
+import { decorDictee } from '../decor-musique-studio.js';
 import { creerMusique } from '../musique.js';
 
 const trait = 'stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"';
@@ -18,12 +19,13 @@ export default {
   async creer(api) {
     const { hud } = api;
     const m = await creerMusique(api, { ami: ['objet', 'tambour', 1], sol: '#2864B7' });
+    decorDictee(api);
     const PULSE = 'instruments/batterie-baguettes', COUP = 'instruments/batterie-caisse-claire';
     await m.charger([PULSE, COUP]);
     let ecrit = [], attendu = [];
     const dessiner = (allume = -1) => m.panneau(`<div class="rang" style="flex:1.1">${attendu.map((_, i) => `<div style="flex:1;display:grid;place-items:center;border-radius:18px;background:${i === allume ? '#FFE7D1' : '#FFF8EC'};color:#23324A;border:4px ${ecrit[i] ? 'solid #23324A' : 'dashed #9aa3b2'}">${ecrit[i] ? dessin(ecrit[i]) : ''}</div>`).join('')}</div>
 <div class="rang" style="flex:1.4">${Object.entries(SIGNES).map(([k, [n, s]], i) => `<button class="mb" style="font-size:17px;--c:${['#C0392B', '#2864B7', '#7754BC'][i]}" data-k="${k}">${dessin(k, 48)}<br>${n}<small>${s}</small></button>`).join('')}</div>
-<div class="rang" style="flex:none;height:60px"><button class="mb" style="--c:#E8731A" data-k="encore">Écouter</button><button class="mb" style="--c:#23324A" data-k="efface">Effacer</button></div>`);
+<div class="rang" style="flex:none;height:60px"><button class="mb" style="--c:#E8731A" data-k="encore">Écouter</button><button class="mb" style="--c:#23324A" data-k="efface">Effacer 1</button></div>`);
     /** Joue un rythme : les baguettes marquent chaque temps, la caisse claire dit le rythme. */
     const entendre = async (r) => {
       api.jouer('Listening_Gesture');
@@ -43,9 +45,9 @@ export default {
       hud.consigne('Un signe = un temps');
       hud.question('Les baguettes marquent les temps. Écoute le tambour, puis écris le rythme.');
       await m.bouton1('Écouter');
-      let justes = 0;
+      let justes=0;const studio={rythme:0,justes:0,positions:0};window.__dicteeStudio=studio;
       for (const [i, r] of RYTHMES.entries()) {
-        attendu = r; ecrit = [];
+        attendu=r;ecrit=[];studio.rythme=i;studio.positions=0;
         hud.consigne(`Rythme ${i + 1} / ${RYTHMES.length} — ${r.length} temps`);
         hud.question('Écoute…');
         await entendre(r);
@@ -54,8 +56,8 @@ export default {
         for (;;) {
           const k = await m.clic(null, r[ecrit.length]);
           if (k === 'encore') { await entendre(r); continue; }
-          if (k === 'efface') { ecrit = []; dessiner(); continue; }
-          ecrit.push(k);
+          if(k==='efface'){ecrit.pop();studio.positions=ecrit.length;dessiner();continue;}
+          ecrit.push(k);studio.positions=ecrit.length;hud.consigne(`Rythme ${i+1}/${RYTHMES.length} · ${ecrit.length}/${r.length} temps`);
           dessiner();
           if (ecrit.length < r.length) continue;
           const f = r.findIndex((x, j) => x !== ecrit[j]);
@@ -63,10 +65,10 @@ export default {
           premier = false;
           m.verdict(false, `Au temps ${f + 1}, on entend ${SIGNES[r[f]][1] === 'silence' ? 'un silence' : SIGNES[r[f]][1]} : ce n’est pas ${SIGNES[ecrit[f]][0]}. Réécoute.`);
           await api.attendre(2.6);
-          ecrit = ecrit.slice(0, f);
+          ecrit=ecrit.slice(0,f);studio.positions=ecrit.length;
           await entendre(r);
         }
-        if (premier) hud.score(++justes);
+        if(premier)hud.score(++justes);studio.justes=justes;
         hud.temps((i + 1) / RYTHMES.length);
         m.verdict(true, 'Le rythme est bien écrit !');
         await api.attendre(1.7);

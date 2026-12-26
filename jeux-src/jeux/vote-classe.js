@@ -29,7 +29,7 @@ export default {
   id: 'vote-classe',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
-    api.foret(false);
+    scene.fog=null;scene.background=new THREE.Color('#e1d5bc');
     api.cadrer({ debout: [[0, 4.6, 13], [0, 2.6, 0]], couche: [[0, 3.8, 12], [0, 1.6, 0]] });
     const lambert = (c) => new THREE.MeshLambertMaterial({ color: c });
 
@@ -58,6 +58,10 @@ export default {
       return new THREE.Mesh(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
     };
 
+    // Salle de vote : parquet et paroi de mairie, plutôt qu'une clairière.
+    const solVote=new THREE.Mesh(new THREE.PlaneGeometry(18,18),lambert('#c9ac83'));solVote.rotation.x=-Math.PI/2;solVote.position.y=.016;solVote.receiveShadow=true;scene.add(solVote);
+    const murVote=new THREE.Mesh(new THREE.BoxGeometry(15,9,.18),lambert('#e1d5bc'));murVote.position.set(0,4.5,-4);scene.add(murVote);
+    const friseVote=new THREE.InstancedMesh(new THREE.BoxGeometry(.32,.23,.06),lambert('#b39667'),24);const vm=new THREE.Matrix4();for(let i=0;i<24;i++)friseVote.setMatrixAt(i,vm.makeTranslation(-6+i*.52,4.25,-3.88));scene.add(friseVote);
     // estrade où se forment les piles de bulletins
     const estrade = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.6, 1.6), lambert('#D9CDB8'));
     estrade.position.set(0, 0.3, -1.2);
@@ -171,11 +175,11 @@ export default {
     };
 
     const tirage = api.melanger(SORTIES);
-    let iSortie = 0, manche = -1, juste = 0, ouvert = false, nb = 0, temps = 0;
+    let iSortie = 0, manche = -1, juste = 0, ouvert = false, nb = 0, temps = 0,indices=0,indiceDonne=false;
     const ronde = { type: '', bon: -1, gagnant: 0, cible: 0, total: 0, valeurs: [] };
 
     const exposer = () => {
-      window['__vote-classe'] = { ouvert, manche, bon: ronde.bon, nb, fini: api.etat.fini };
+      window['__vote-classe'] = { ouvert, manche, bon: ronde.bon, nb,indices,decor:'salle-de-vote', fini: api.etat.fini };
     };
 
     const finir = () => {
@@ -202,7 +206,7 @@ export default {
         type: TYPES[manche], bon: -1, valeurs: voix, total: voix.reduce((a, b) => a + b, 0),
         gagnant: voix.indexOf(Math.max(...voix)), cible: api.hasard(n),
       });
-      nb = 0;
+      nb = 0;indiceDonne=false;
       exposer();
       preparer(sorties, voix);
       remplir(ronde.total);
@@ -235,7 +239,7 @@ export default {
         ronde.bon = nombres.indexOf(v);
       }
       nb = choix.length;
-      api.boutons(choix.map((c, i) => ({ ...c, action: () => repondre(i) })));
+      const boutons=api.boutons([...choix.map((c,i)=>({...c,html:`<span style="font-size:${ronde.type==='gagne'?'clamp(13px,4.4vw,24px)':'clamp(22px,7vw,34px)'}">${c.html}</span>`,action:()=>repondre(i)})),{html:'<span style="font-size:13px">Compter</span>',classe:'texte violet',action:()=>{if(!ouvert||indiceDonne)return;indiceDonne=true;indices++;boutons[nb].disabled=true;const e=colonnes.map(c=>{const a=etiquette(String(c.v),'#23324A',.55,.45);a.position.set(c.x,.68+c.v*.2+.3,-.9);bureau.add(a);return a;});api.dire('Regarde les nombres sur les piles.');api.apres(3.2,()=>e.forEach(a=>a.removeFromParent()));exposer();}}]);
       hud.consigne(`Vote ${manche + 1} / ${MANCHES} — choisis en bas`);
       hud.question(q);
       api.dire(q);

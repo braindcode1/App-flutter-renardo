@@ -11,7 +11,7 @@ const ETATS = [
   { titre: 'GAZ', bouton: 'Gaz', un: 'un gaz', couleur: '#7754BC', classe: 'violet' },
 ];
 // etat : 0 solide, 1 liquide, 2 gaz. officiel : objet officiel ; sinon une forme dessinée en code.
-const CHOSES = [
+export const CHOSES = [
   { id: 'bille', etat: 0, officiel: 'bille', nom: 'la bille', fait: 'La bille garde sa forme. On peut la prendre dans la main.' },
   { id: 'pomme', etat: 0, officiel: 'pomme', nom: 'la pomme', fait: 'La pomme garde sa forme, même posée dans un bol.' },
   { id: 'crayon', etat: 0, officiel: 'crayon', nom: 'le crayon', fait: 'Le crayon est dur et garde sa forme.' },
@@ -31,6 +31,9 @@ const N = PAR_ETAT * 3;
 const IDEE = "Un solide garde sa forme. Un liquide coule et prend la forme de son récipient. Un gaz s'étale partout où il peut.";
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
+export function choixEquilibre(melanger){
+  return melanger([0,1,2].flatMap(e=>melanger(CHOSES.filter(c=>c.etat===e)).slice(0,PAR_ETAT)));
+}
 export default {
   id: 'trois-etats',
   async creer(api) {
@@ -54,6 +57,13 @@ export default {
     socle.position.set(1.05, HAUT + 0.06, -2.0);
     socle.receiveShadow = true;
     scene.add(estrade, bord, socle);
+    // Paillasse avec carreaux, étagère graduée et matériel derrière le présentoir.
+    const cadre=lam('#607887'),carreau=lam('#E4EEF1'),joint=lam('#AFC6CE');
+    const box=(x,y,z,w,h,d,m)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);scene.add(b);return b;};
+    box(0,3,-4.05,6,2.4,.08,carreau);for(let i=0;i<11;i++)box(-3+i*.60,3,-3.99,.019,2.4,.015,joint);
+    for(let i=0;i<5;i++)box(0,1.8+i*.6,-3.99,6,.019,.015,joint);
+    box(0,3.85,-3.87,5.5,.11,.42,cadre);
+    for(let i=0;i<4;i++){const a=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,.43,16,1,true),new THREE.MeshPhongMaterial({color:'#BDD7EA',transparent:true,opacity:.45,side:THREE.DoubleSide}));a.position.set(-2.2+i*.45,4.11,-3.8);scene.add(a);}
     const P0 = new THREE.Vector3(1.05, HAUT + 0.12, -2.0);
 
     renard.groupe.position.set(-1.35, HAUT, -2.3);
@@ -204,14 +214,13 @@ export default {
     const animes = [];
 
     // ---------- déroulé
-    const choisirDe = (e) => api.melanger(CHOSES.filter((c) => c.etat === e)).slice(0, PAR_ETAT);
-    const tirage = api.melanger([...choisirDe(0), ...choisirDe(1), ...choisirDe(2)]);
-    let manche = -1, juste = 0, ouvert = false, chose = null, courant = null, temps = 0;
+    const tirage=choixEquilibre(api.melanger);
+    let manche = -1, juste = 0, ouvert = false, chose = null, courant = null, temps = 0, erreur=false;
 
     const exposer = () => {
       camera.updateMatrixWorld();
       window['__trois-etats'] = {
-        ouvert, manche, total: N,
+        ouvert, manche, total: N, erreur, remplis:bocaux.map(b=>b.rempli),
         bon: chose ? chose.etat : -1,
         points: bocaux.map((b) => {
           const v = new THREE.Vector3(b.x, 0.6, Z + 0.3).project(camera);
@@ -237,7 +246,7 @@ export default {
     };
 
     const nouvelle = () => {
-      manche++;
+      manche++; erreur=false;
       if (manche >= N) return finir();
       chose = tirage[manche];
       courant = construire(chose);
@@ -271,12 +280,9 @@ export default {
       exposer();
       const bon = chose.etat;
       const obj = courant;
-      courant = null;
-      hud.temps((manche + 1) / N);
-      ranger(obj, bon);
       const e = ETATS[bon];
       if (k === bon) {
-        hud.score(++juste);
+        courant=null;hud.temps((manche+1)/N);ranger(obj,bon);if(!erreur) hud.score(++juste);
         hud.bandeau('Bravo !', '#2E8B57', 1000);
         hud.question(chose.fait);
         api.dire(`Bravo ! ${cap(chose.nom)}, c'est ${e.un}. ${chose.fait}`);
@@ -293,7 +299,7 @@ export default {
         hud.question(`${cap(chose.nom)}, c'est ${e.un}. ${chose.fait}`);
         api.dire(`Pas tout à fait. ${cap(chose.nom)}, c'est ${e.un}, pas ${ETATS[k].un}. ${chose.fait}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(6.5, () => { api.jouer('Idle_11'); nouvelle(); });
+        erreur=true;api.apres(3.4,()=>{hud.question('À toi de ranger '+chose.nom+'.');ouvert=true;exposer();});
       }
     };
 
