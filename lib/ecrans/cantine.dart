@@ -120,7 +120,7 @@ class EcranCantine extends StatelessWidget {
                 ),
                 const SizedBox(height: 22),
                 Row(children: [Expanded(child: Text('Les recettes FoodEatUp', style: t.headlineSmall)), TextButton(key: const Key('toutes-recettes'), onPressed: () => vers(EcranRecettes(cantine: cantine, progres: progres)), child: Text('Tout voir', style: titreCantine.copyWith(fontSize: 17, color: Couleurs.orange)))]),
-                const Text('1 500 recettes à cuisiner avec tes parents.', style: TextStyle(fontWeight: FontWeight.w700)),
+                const Text('1 499 recettes à cuisiner avec tes parents.', style: TextStyle(fontWeight: FontWeight.w700)),
                 const SizedBox(height: 10),
                 GridView.count(
                   shrinkWrap: true,
@@ -794,7 +794,7 @@ class CarteCantine extends StatelessWidget {
         key: const Key('ouvrir-cantine'),
         image: 'assets/cantine/decor-cantine.webp',
         titre: 'La cantine FoodEatUp',
-        texte: 'Le menu du jour, 1 500 recettes et des jeux de cuisine.',
+        texte: 'Le menu du jour, 1 499 recettes et des jeux de cuisine.',
         bouton: 'À table !',
         couleur: const Color(0xFFC9560C),
         persos: const ['capitaine-carotte', 'brocolina', 'tommy-tomate'],

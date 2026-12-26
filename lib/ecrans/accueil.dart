@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/anniversaire.dart';
+import '../data/saisons.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
@@ -11,6 +13,8 @@ import '../data/fetes.dart';
 import '../data/noel.dart';
 import '../data/progres.dart';
 import '../widgets/decor_fete.dart';
+import 'anniversaire.dart';
+import 'saison.dart';
 import 'fetes.dart';
 import '../data/revisions.dart';
 import '../data/scolarite.dart';
@@ -79,7 +83,12 @@ class Accueil extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
             // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je chante, je cuisine, je collectionne ———
-            if (progres.feteDuJour case final f?) ...[BanniereFete(key: ValueKey(f), progres: progres, fete: f, actions: f == Fete.noel ? actionsNoel(context, progres) : const []), espace] else if (progres.carteNoelAOuvrir) ...[actionsNoel(context, progres).first, espace],
+            if (progres.feteDuJour case final f? when Fetes.apercu.value != null || f.enGrand(Progres.maintenant()) || progres.carteFeteAOuvrir(f)) ...[
+              BanniereFete(key: ValueKey(f), progres: progres, fete: f, actions: actionsFete(context, progres, f)),
+              espace,
+            ] else if (progres.carteNoelAOuvrir) ...[...actionsNoel(context, progres), espace],
+            if (Fetes.actives) ...[CarteMaSaison(progres: progres), espace],
+            if (progres.anniversaireADemander) ...[CarteDateAnniversaire(progres: progres), espace],
             Entree(child: _Bonjour(contenu: contenu, progres: progres, versClasse: () => allerA(3))),
             CartePassage(contenu: contenu, progres: progres, versClasse: () => allerA(3)),
             _Etape(

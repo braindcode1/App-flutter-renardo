@@ -244,7 +244,7 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                       livreEnRayon('vers-livre', ColorFiltered(colorFilter: teinte(livre.couleurs), child: Image.asset(ImagesLivre.cartes, fit: BoxFit.cover, excludeFromSemantics: true)), 'Le grand livre des cartes', livre.complet ? 'Complet et offert !' : '$n cartes sur $t', () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranLivreCartes(contenu: widget.contenu, progres: p)))),
                       livreEnRayon(
                         'livre-recettes',
-                        const CouvertureRecettes(TomeRecettes('tout', '1 500 recettes', '', [])),
+                        const CouvertureRecettes(TomeRecettes('tout', '1 499 recettes', '', [])),
                         'Le livre de recettes',
                         'À cuisiner en famille',
                         () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => PageCantine(page: (c) => EcranLivreRecettes(cantine: c, progres: p)))),

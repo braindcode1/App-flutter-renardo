@@ -8,6 +8,7 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../data/cartes.dart';
 import '../data/eleves.dart';
+import '../data/fetes.dart';
 import '../data/personnages.dart';
 import '../data/profils.dart';
 import 'scene_web.dart';
@@ -57,6 +58,26 @@ class Chanson {
 
   /// La chanson de Noël : « C'est la carte de Riko ! », puis « Ouvre-la ! ».
   static Future<Chanson> noel() async => _toutes['noel'] ??= Chanson('noel-de-riko', 'Ho ho ho, c\'est les vacances !', await _lire('noel-de-riko'), coffre: 91.9, ouverture: 98.2);
+
+  /// La chanson d'une fête ou d'une saison ; chacune finit par « Ouvre ta carte ! », où le coffre s'ouvre.
+  static bool existe(Fete f) => _desFetes.containsKey(f);
+  static Future<Chanson> de(Fete f) async {
+    final (nom, titre, coffre, ouverture) = _desFetes[f]!;
+    return _toutes[nom] ??= Chanson(nom, titre, await _lire(nom), coffre: coffre, ouverture: ouverture);
+  }
+
+  /// Le nom du fichier de la chanson d'une fête : c'est aussi celui de son clip.
+  static String? nomDe(Fete? f) => switch (f) { Fete.noel => 'noel-de-riko', Fete.annee => 'un-pas-de-plus', _ => _desFetes[f]?.$1 };
+
+  static const _desFetes = {
+    Fete.anniversaire: ('joyeux-anniversaire', 'Joyeux anniversaire !', 71.1, 80.1),
+    Fete.nouvelAn: ('bonne-annee', 'Bonne année !', 62.1, 67.3),
+    Fete.hiver: ('vive-l-hiver', 'Vive l\'hiver !', 68.3, 74.6),
+    Fete.printemps: ('vive-le-printemps', 'Vive le printemps !', 59.8, 63.3),
+    Fete.ete: ('plouf-c-est-l-ete', 'Plouf, c\'est l\'été !', 71.9, 74.4),
+    Fete.automne: ('marche-dans-les-feuilles', 'Marche dans les feuilles', 58.5, 61.4),
+    Fete.rentree: ('c-est-la-rentree', 'C\'est la rentrée !', 74.0, 78.7),
+  };
 
   /// L'heure [t] en battements, comme jeux-src/choeur-danses.js : la danse suit la chanson, même quand elle accélère.
   double battement(double t) {
@@ -130,7 +151,7 @@ class LecteurChanson {
 
 /// La scène 3D de la chanson ; tant qu'elle charge, ou si le téléphone ne peut pas, la troupe dessinée danse à sa place.
 class SceneChoeur extends StatelessWidget {
-  const SceneChoeur({super.key, required this.controleur, required this.niveau, required this.metal, required this.couleur, required this.temps, required this.chanson, this.noel = false});
+  const SceneChoeur({super.key, required this.controleur, required this.niveau, required this.metal, required this.couleur, required this.temps, required this.chanson, this.noel = false, this.fete});
   final ControleurChoeur controleur;
   final NiveauScolaire niveau;
   final Metal metal;
@@ -143,18 +164,22 @@ class SceneChoeur extends StatelessWidget {
   /// Riko en Père Noël, les profs en lutins, sous la neige.
   final bool noel;
 
+  /// Le décor et les chapeaux d'une autre fête.
+  final Fete? fete;
+
   @override
   Widget build(BuildContext context) => SceneWeb(
         controleur: controleur,
-        adresse: (s) => s.adresseChoeur(copains: [for (final e in copainsDeScene()) e.id], danse: niveau.index, metal: metal.index, couleur: (couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0'), noel: noel),
-        repli: TroupeDessinee(noel: noel, niveau: niveau, temps: temps, chanson: chanson),
+        adresse: (s) => s.adresseChoeur(copains: [for (final e in copainsDeScene()) e.id], danse: niveau.index, metal: metal.index, couleur: (couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0'), noel: noel, fete: fete?.name),
+        repli: TroupeDessinee(noel: noel, fete: fete, niveau: niveau, temps: temps, chanson: chanson),
       );
 }
 
 /// Toute la troupe en dessins : elle fait la danse de la classe, et celui qui chante avance en grandissant.
 class TroupeDessinee extends StatelessWidget {
-  const TroupeDessinee({super.key, required this.niveau, required this.temps, required this.chanson, this.noel = false});
+  const TroupeDessinee({super.key, required this.niveau, required this.temps, required this.chanson, this.noel = false, this.fete});
   final bool noel;
+  final Fete? fete;
   final NiveauScolaire niveau;
   final double? temps;
   final Chanson? chanson;
@@ -187,7 +212,7 @@ class TroupeDessinee extends StatelessWidget {
             child: Transform(
               alignment: Alignment.bottomCenter,
               transform: Matrix4.rotationZ(a)..scaleByDouble(miroir, 1, 1, 1),
-              child: Image.asset(noel && p.id == 'riko' ? 'assets/fetes/riko-pere-noel.webp' : p.image, fit: BoxFit.contain, alignment: Alignment.bottomCenter, excludeFromSemantics: true),
+              child: Image.asset(p.id != 'riko' ? p.image : noel ? 'assets/fetes/riko-pere-noel.webp' : fete?.riko ?? p.image, fit: BoxFit.contain, alignment: Alignment.bottomCenter, excludeFromSemantics: true),
             ),
           );
         }

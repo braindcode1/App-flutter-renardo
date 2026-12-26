@@ -12,14 +12,14 @@ import '../data/finition_eleves.dart';
 
 /// Le fichier 3D que l'enfant emporte : son élève habillé comme dans l'application, avec les gestes de l'école et ceux de l'avatar.
 /// Un seul fichier .glb, que lisent Blender et les sites de 3D.
-Future<Uint8List> fichierAvatar(Eleve e, Tenue tenue, {AssetBundle? bundle, int croissance = 0}) async {
+Future<Uint8List> fichierAvatar(Eleve e, Tenue tenue, {AssetBundle? bundle, num croissance = 0}) async {
   Future<Uint8List> lire(String f) async => Uint8List.sublistView(await (bundle ?? rootBundle).load('assets/3d/eleves/$f.bin'));
   final morceaux = [await lire(e.id), await lire('pull-${tenue.pull}'), await lire('commun'), await lire('accessoires'), await lire('gestes-avatar'), await lire('accessoires-plus'), await lire('gestes-studio'), await lire('visages-avatar'), await lire('regards')];
   return Isolate.run(() => assembler(e, tenue, morceaux, croissance: croissance));
 }
 
 /// [morceaux] : l'élève, son pull, ce qui est commun à tous, les accessoires, les gestes (tool/avatar/gestes.mjs).
-Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {int croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
+Uint8List assembler(Eleve e, Tenue tenue, List<Uint8List> morceaux, {num croissance = 0, bool portraitV12 = const bool.fromEnvironment('RIKO_PORTRAIT_V12')}) {
   final h = habiller(morceaux[0], e, tenue, accessoires: morceaux[3], accessoiresPlus: morceaux.length > 5 ? morceaux[5] : null, regards: morceaux.length > 8 ? morceaux[8] : null, croissance: croissance, portraitV12: portraitV12), n = ByteData.sublistView(h.debut).getUint32(12, Endian.little);
   final g = jsonDecode(utf8.decode(Uint8List.sublistView(h.debut, 20, 20 + n))) as Map<String, dynamic>;
   final tampon = BytesBuilder(copy: false)..add(Uint8List.sublistView(h.debut, 28 + n))..add(morceaux[1])..add(poidsCommuns(h.debut,morceaux[1],morceaux[2]))..add(h.fin);

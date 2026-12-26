@@ -1,4 +1,5 @@
-// Les costumes de Noël de la troupe : les couleurs du sweat changent dans l'image du personnage (jamais le modèle), et un
+// Les costumes de la troupe, pour Noël et pour chaque thème (jour de l'an, saisons, anniversaire : costumer(racine, p, fete)).
+// À Noël : les couleurs du sweat changent dans l'image du personnage (jamais le modèle), et un
 // bonnet est posé sur sa tête. Riko est le Père Noël, les profs sont les lutins, les copains portent un petit bonnet.
 import * as THREE from 'three';
 
@@ -42,9 +43,60 @@ function bonnet(l, lutin) {
   return g;
 }
 
-/** Habille un personnage qui vient d'être chargé, encore dans sa pose de départ. */
-export function costumer(racine, p) {
+const VIVES = ['#ff5a7e', '#ffc62e', '#4fb8ff', '#6cc24a', '#b06cff', '#ff8a3c'];
+const maille = (geo, m, x, y, z, g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = true; g.add(o); return o; };
+
+/** Un chapeau pointu de fête, à rayures et à pompon. */
+function pointu(l, c, d, or) {
+  const g = new THREE.Group(), o = or ? { metalness: 0.75, roughness: 0.25 } : {}, r = l * 0.72, h = l * 2;
+  for (let i = 0; i < 6; i++) maille(new THREE.CylinderGeometry(r * (1 - (i + 1) / 6.2), r * (1 - i / 6.2), h / 6, 28), mat(i % 2 ? d : c, o), 0, h / 12 + i * h / 6, 0, g);
+  maille(new THREE.SphereGeometry(l * 0.24, 18, 14), mat(d, o), 0, h, 0, g); return g;
+}
+/** Un bonnet de laine à revers et à pompon. */
+function laine(l, c, d) {
+  const g = new THREE.Group(), dome = maille(new THREE.SphereGeometry(l * 1.02, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), mat(c, { roughness: 1 }), 0, l * 0.12, 0, g); dome.scale.y = 1.05;
+  const b = maille(new THREE.TorusGeometry(l * 0.98, l * 0.2, 12, 32), mat(d, { roughness: 1 }), 0, l * 0.08, 0, g); b.rotation.x = Math.PI / 2;
+  maille(new THREE.SphereGeometry(l * 0.34, 18, 14), mat(d, { roughness: 1 }), 0, l * 1.4, 0, g); return g;
+}
+/** Un chapeau de paille et son ruban. */
+function paille(l, ruban) {
+  const g = new THREE.Group(), p = mat('#efcf86', { roughness: 1 });
+  maille(new THREE.CylinderGeometry(l * 1.9, l * 1.95, l * 0.09, 40), p, 0, l * 0.1, 0, g); const d = maille(new THREE.SphereGeometry(l * 1.02, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), p, 0, l * 0.12, 0, g); d.scale.y = 0.95;
+  maille(new THREE.CylinderGeometry(l * 1.03, l * 1.05, l * 0.26, 32), mat(ruban), 0, l * 0.25, 0, g); return g;
+}
+/** Une couronne de fleurs, ou de feuilles d'automne. */
+function couronne(l, feuilles) {
+  const g = new THREE.Group(), C = feuilles ? ['#d9772b', '#e8a23a', '#b9502a', '#c98f2f'] : ['#ff8fb8', '#ffffff', '#ffd84a', '#c79bff'], t = maille(new THREE.TorusGeometry(l, l * 0.1, 10, 36), mat(feuilles ? '#8f5a2a' : '#4f9a4a'), 0, l * 0.1, 0, g); t.rotation.x = Math.PI / 2;
+  for (let i = 0; i < 12; i++) {
+    const a = i / 12 * Math.PI * 2, x = Math.cos(a) * l, z = Math.sin(a) * l, c = mat(C[i % 4]);
+    if (feuilles) { const f = maille(new THREE.OctahedronGeometry(l * 0.36), c, x, l * 0.24, z, g); f.scale.set(0.9, 1, 0.28); f.rotation.set(0.3, -a + Math.PI / 2, i % 2 ? 0.7 : -0.7); }
+    else { for (let k = 0; k < 5; k++) { const b = k / 5 * Math.PI * 2; maille(new THREE.SphereGeometry(l * 0.13, 10, 8), c, x + Math.cos(b) * l * 0.16 * Math.sin(a), l * 0.2 + Math.sin(b) * l * 0.16, z - Math.cos(b) * l * 0.16 * Math.cos(a), g); } maille(new THREE.SphereGeometry(l * 0.1, 10, 8), mat(i % 4 === 2 ? '#ff8a3c' : '#ffc62e'), x * 1.08, l * 0.2, z * 1.08, g); }
+  }
+  return g;
+}
+/** Une casquette neuve, la visière devant. */
+function casquette(l, c, d) {
+  const g = new THREE.Group(), dome = maille(new THREE.SphereGeometry(l * 1.06, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), mat(c), 0, l * 0.1, 0, g); dome.scale.y = 0.9;
+  const v = maille(new THREE.CylinderGeometry(l * 0.98, l * 1.02, l * 0.09, 30, 1, false, -Math.PI / 2, Math.PI), mat(d), 0, l * 0.14, l * 0.55, g); v.scale.z = 1.05; v.rotation.x = 0.14;
+  maille(new THREE.SphereGeometry(l * 0.13, 12, 10), mat(d), 0, l * 1.06, 0, g); return g;
+}
+const CHAPEAUX = {
+  rentree: (l, i) => casquette(l, VIVES[i % 6], i % 2 ? '#ffffff' : '#fff3c4'),
+  anniversaire: (l, i) => pointu(l, VIVES[i % 6], i % 2 ? '#ffffff' : '#fff3c4'),
+  nouvelAn: (l, i) => pointu(l, i % 2 ? '#dfe7f0' : '#f3b52f', i % 2 ? '#f3b52f' : '#2748c9', true),
+  hiver: (l, i) => laine(l, ['#2a6fd0', '#d3405a', '#2f9a8a', '#e0a02c', '#7a56c8', '#4aa3d8'][i % 6], '#ffffff'),
+  printemps: (l) => couronne(l, false),
+  ete: (l, i) => paille(l, VIVES[i % 6]),
+  automne: (l) => couronne(l, true),
+};
+
+/** Habille un personnage qui vient d'être chargé, encore dans sa pose de départ. rang : sa place dans la troupe. */
+export function costumer(racine, p, fete = 'noel', rang = 0) {
   const c = COSTUMES[p.id] || ELEVE;
+  if (fete !== 'noel') {
+    racine.updateWorldMatrix(true, true); const tete = racine.getObjectByName('mixamorigHead') || racine.getObjectByName('Head'); if (!tete || !CHAPEAUX[fete]) return;
+    const ou = tete.getWorldPosition(new THREE.Vector3()), b = CHAPEAUX[fete](c.large * p.h, rang); b.position.set(ou.x, c.haut * p.h, ou.z); b.rotation.set(-0.08, 0, 0); b.updateMatrixWorld(true); tete.attach(b); return;
+  }
   if (c.teintes.length) racine.traverse((m) => { if (m.isMesh && m.material?.map) m.material = repeindre(m.material, c.teintes); });
   racine.updateWorldMatrix(true, true);
   const tete = racine.getObjectByName('mixamorigHead') || racine.getObjectByName('Head'); if (!tete) return;

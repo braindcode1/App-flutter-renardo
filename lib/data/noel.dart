@@ -1,9 +1,10 @@
 import 'fetes.dart';
 import 'profils.dart';
 import 'progres.dart';
+import 'saisons.dart';
 
 /// Le pouvoir de la carte de Noël offerte par Riko : un par classe. Il se joue une fois dans chaque duel de cartes.
-enum PouvoirNoel {
+enum PouvoirNoel implements PouvoirCarte {
   cp(NiveauScolaire.cp, 'Flocon doux', 'Si tu perds la manche, il te protège : Riko ne marque pas.', protege: true),
   ce1(NiveauScolaire.ce1, 'Étoile filante', 'Elle ajoute 20 points à ta force.', points: 20),
   ce2(NiveauScolaire.ce2, 'Grelot magique', '10 points de plus, et tu gagnes les égalités.', points: 10, egalite: true),
@@ -13,14 +14,20 @@ enum PouvoirNoel {
 
   const PouvoirNoel(this.niveau, this.nom, this.texte, {this.points = 0, this.protege = false, this.egalite = false, this.double = false, this.echange = false});
   final NiveauScolaire niveau;
+  @override
   final String nom, texte;
+  @override
   final int points;
 
   /// Si la manche est perdue, Riko ne marque pas. Une égalité devient une victoire. Une manche gagnée vaut deux points.
   /// Les deux forces sont échangées quand Riko a la plus grande.
+  @override
   final bool protege, egalite, double, echange;
 
   String get image => 'assets/fetes/noel-carte-$name.webp';
+  @override
+  String get etiquette => 'Carte de Noël';
+  @override
   String get clip => 'noel-pouvoir-$name';
 
   /// Sans classe choisie : la carte du CP.

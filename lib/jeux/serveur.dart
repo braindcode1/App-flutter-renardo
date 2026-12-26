@@ -117,7 +117,7 @@ class ServeurJeux {
       );
 
   /// Adresse de la chanson du passage de classe (jeux-src/scene-choeur.js) : une danse par classe, une lumière par métal.
-  Uri adresseChoeur({required List<String> copains, required int danse, required int metal, required String couleur, bool noel = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/choeur?copains=${copains.join(',')}&danse=$danse&metal=$metal&couleur=$couleur${noel ? '&noel' : ''}');
+  Uri adresseChoeur({required List<String> copains, required int danse, required int metal, required String couleur, bool noel = false, String? fete}) => Uri.parse('http://127.0.0.1:${_serveur.port}/choeur?copains=${copains.join(',')}&danse=$danse&metal=$metal&couleur=$couleur${noel ? '&noel' : ''}${fete == null ? '' : '&fete=$fete'}');
 
   /// Adresse d'un jeu de cuisine de la cantine.
   Uri adresseMiniJeu(String id) => Uri.parse('http://127.0.0.1:${_serveur.port}/cantine/jeux/play.html?g=$id');
