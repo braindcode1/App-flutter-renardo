@@ -6,7 +6,11 @@ import 'package:flutter/widgets.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const SizedBox.expand(child: ColoredBox(color: Color(0xFF2E8B57))));
-  final tous = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets();
+  // Les fichiers cachés (.gitkeep, vides) ne sont jamais mis dans l'application par Android.
+  final tous = [
+    for (final f in (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets())
+      if (!f.contains('/.')) f,
+  ];
   final absents = <String>[];
   final lus = <String, int>{};
   for (final f in tous) {
