@@ -16,6 +16,7 @@ import 'package:renardeau/ecrans/fabrication.dart';
 import 'package:renardeau/ecrans/lecture.dart';
 import 'package:renardeau/ecrans/livre_code.dart';
 import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/sons.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -114,6 +115,51 @@ void main() {
     await t.pumpAndSettle();
     expect(find.text('Page 57 sur 69'), findsOneWidget);
     await photo(t, cle, 'code-jeux');
+    // le plein écran garde la page, et la rend en sortant
+    await t.tap(find.byKey(const Key('plein-ecran')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('page-apres')).last);
+    await t.pumpAndSettle();
+    await photo(t, cle, 'plein');
+    await t.tap(find.byKey(const Key('quitter-plein-ecran')));
+    await t.pumpAndSettle();
+    expect(find.text('Page 58 sur 69'), findsOneWidget);
+    expect(t.takeException(), isNull);
+  });
+
+  testWidgets('la page se tourne avec le doigt, avec un bruit de papier', (t) async {
+    Anim.actives = true;
+    final sons = <String>[];
+    Sons.temoin = sons.add;
+    addTearDown(() {
+      Anim.actives = false;
+      Sons.temoin = null;
+    });
+    ecran(t, const Size(412, 915));
+    await ranger(t);
+    final cle = GlobalKey();
+    await t.pumpWidget(cadre(cle, EcranLivreCode(progres: await avec())));
+    await t.pump();
+    final livre = find.byKey(const Key('cahier-pages'));
+    // un petit geste : la feuille se soulève, puis retombe
+    await t.drag(livre, const Offset(-70, 0));
+    await t.pumpAndSettle();
+    expect(find.text('Page 1 sur 69'), findsOneWidget);
+    expect(sons, isEmpty);
+    final geste = await t.startGesture(t.getCenter(livre));
+    for (var k = 0; k < 9; k++) {
+      await geste.moveBy(const Offset(-20, 0));
+      await t.pump(const Duration(milliseconds: 40));
+    }
+    await photo(t, cle, 'tourne', anime: true);
+    await geste.up();
+    await t.pumpAndSettle();
+    expect(find.text('Page 2 sur 69'), findsOneWidget);
+    expect(sons, ['son-page-2']);
+    await t.fling(livre, const Offset(200, 0), 900);
+    await t.pumpAndSettle();
+    expect(find.text('Page 1 sur 69'), findsOneWidget);
+    expect(sons, hasLength(2));
     expect(t.takeException(), isNull);
   });
 

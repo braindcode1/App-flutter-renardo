@@ -17,7 +17,7 @@ from pathlib import Path
 from PIL import Image
 
 R = Path(__file__).parents[2]
-ILL, SORTIE = Path(sys.argv[1]), Path(sys.argv[2])
+ILL, SORTIE = Path(sys.argv[1]).resolve(), Path(sys.argv[2])
 CODE, ROUTE = (json.loads((R / f'assets/data/{n}.json').read_text()) for n in ('permis', 'route'))
 SIGNE = {p['id']: p for p in CODE['panneaux']}
 CLASSES = {'CP': '#C97A00', 'CE1': '#DE5F0B', 'CE2': '#CF3535', 'CM1': '#1279B8', 'CM2': '#2B4BC0', '6e': '#1F7A4D'}

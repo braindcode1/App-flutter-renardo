@@ -15,16 +15,3 @@ Captures avant/après : `captures-blender/`.
 
 Ordre : `pipeline_carte.py` (traiter_tout) → `emblemes_salles.py` (traiter_salles) → `compresser.mjs` → `verifier_compression.py`.
 Pour Renardeau : importer à 30 images/s (`scene.render.fps = 30`) avant `renardeau_anims.ameliorer(armature)`, sinon l'export raccourcit les clips.
-
-## Cinématique « Bienvenue dans mon école »
-
-`assets/videos/ecole-intro.mp4` (14,7 s, 1280×720, 30 i/s) : Renardeau présente l'école sur sa voix `ecole-intro.mp3`
-(vue aérienne → Renardeau salue → travelling devant les classes → le drapeau de la visite → vue d'ensemble).
-La mâchoire suit l'ouverture de bouche de `assets/voix/bouches.json`. Musique de fond : `nature.mp3` à faible volume.
-
-```
-blender -b --factory-startup -P cinematique_ecole.py -- <dépôt> ecole.blend
-blender -b ecole.blend -P rendre_cinematique.py -- images 1-440 100
-ffmpeg -framerate 30 -i images/f%04d.png -i assets/voix/ecole-intro.mp3 (voix décalée de 2 s) ... ecole-intro.mp4
-```
-La vidéo n'est pas encore lue par l'appli (il faudrait un lecteur vidéo dans `lib/ecrans/ecole.dart`).
