@@ -143,6 +143,19 @@ void main() {
     expect(v.histoire(s * 60).debut, Duration.zero, reason: 'un film trop court reste entier');
   });
 
+  test('un film spécial est à part : toujours à regarder, sans changer les épisodes ni leurs dimanches', () {
+    final j = catalogue(['s01e01']), avant = Histoires(jsonEncode(j));
+    j['speciaux'] = [
+      {'id': 'ia01', 'titre': 'C\'est quoi, une IA ?', 'resume': 'r', 'lecon': 1, 'apprend': 'a', 'film': {'chemin': '/films/ia01.mp4', 'taille': 1}},
+    ];
+    final h = Histoires(jsonEncode(j));
+    expect(h.episodes.length, avant.episodes.length);
+    expect(h.dimanche(h.episodes[1]), avant.dimanche(avant.episodes[1]));
+    expect([for (final e in h.films) e.id], ['s01e01', 'ia01']);
+    // un catalogue plus récent qui n'en parle pas ne l'efface pas
+    expect(Histoires(avant.fusionnerAvec(h)).speciaux.single.id, 'ia01');
+  });
+
   test('un épisode ajouté sur le site arrive sans mise à jour, et reste là sans Internet', () async {
     final d = Directory.systemTemp.createTempSync('histoires'), neuf = catalogue(['s01e01', 's01e02', 's01e03']);
     neuf['version'] = 999912312359;
