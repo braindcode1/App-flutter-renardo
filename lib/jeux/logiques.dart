@@ -32,13 +32,13 @@ const _jeux = <Logique, String>{
   Logique.compter:
       'numeros-estrellas thermometre vote-classe paquets-de-dix marche-monnaie fusee-tables pizzeria-fractions balance-kilos horloge-village diagramme-foret potager-aires station-meteo colonnes-romaines wolf-time juste-prix tirelire-projet kermesse-ecole',
   Logique.construire:
-      'voie chateau train oppidum collier-accords squelette-puzzle circuit-ampoule filtre-eau devise-republique drapeau-tricolore cooperer-pont engrenages atelier-formes pyramide-pharaon pont-contraires assiette-equilibree fabrique-chanson studio-boucles metropole-batisseur',
+      'atelier-prompt prise-mcp voie chateau train oppidum collier-accords squelette-puzzle circuit-ampoule filtre-eau devise-republique drapeau-tricolore cooperer-pont engrenages atelier-formes pyramide-pharaon pont-contraires assiette-equilibree fabrique-chanson studio-boucles metropole-batisseur',
   Logique.essayer:
       'globe grotte jardins caravelle glacon-fond flotte-coule melange-sucre primaires-melange conducteur-isolant levier-balance poulie-puits jardinier-plante rampe-inclinee theatre-ombres petit-paleontologue grotte-peinte flute-charmeur proprietes-angles balance-inconnue microscope-cellules abeille-pollen colonne-liquides terre-saisons',
   Logique.ecouter:
       'devinette tour-des-bonjours pont-anglais montgolfiere-anglais cuisine-anglais peche-syllabes grue-phrases solides hola-amigos colores-lampions granja-espanol tiempo-meteo cuerpo-renardeau mercado-comida aigu-grave city-walk aimants-sujet facteur-quartier qui-dans-conte morale-fable paysages qui-fait-ce-son dictee-rythmes escalier-notes tour-monde-musiques',
   Logique.choisir:
-      'portes pont-de-la-paix valise-du-voyageur calendrier-des-fetes republique drapeaux capitales saisons machine pictogrammes emotions-amis regles-classe non-harcelement ecrans-malins capteurs-robot appel-112 alerte-volcan traverse-renardeau permis-velo perdu-trouve maison-dangers numeros-urgence frigo-malin grand-forum-metiers guitare-feu-camp musique-humeur marche-pourcentages theatre-repliques eau-robinet assemblee-delegues mercado-pregunta',
+      'amis-ia chatbot-agent portes pont-de-la-paix valise-du-voyageur calendrier-des-fetes republique drapeaux capitales saisons machine pictogrammes emotions-amis regles-classe non-harcelement ecrans-malins capteurs-robot appel-112 alerte-volcan traverse-renardeau permis-velo perdu-trouve maison-dangers numeros-urgence frigo-malin grand-forum-metiers guitare-feu-camp musique-humeur marche-pourcentages theatre-repliques eau-robinet assemblee-delegues mercado-pregunta',
   Logique.bouger: 'course saut panier blocs fruits kart karaoke piano-magique',
 };
 
