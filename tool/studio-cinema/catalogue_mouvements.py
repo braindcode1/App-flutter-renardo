@@ -14,7 +14,7 @@ from typing import Iterable
 
 MAX_GLB=200_000_000
 TYPES={5120:('b',1),5121:('B',1),5122:('h',2),5123:('H',2),5125:('I',4),5126:('f',4)}
-FAM_MIN={'eleve':150,'prof':18,'mascotte':18,'compagnon':10,'serie':163,'variante':1}
+FAM_MIN={'eleve':150,'prof':18,'mascotte':18,'compagnon':10,'serie':163,'ia':183,'variante':1}
 
 def sources(p:Path):
     if p.is_file() and p.suffix.lower()=='.zip':

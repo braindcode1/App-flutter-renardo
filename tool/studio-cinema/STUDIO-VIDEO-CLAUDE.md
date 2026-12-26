@@ -37,3 +37,7 @@ python tool/studio-cinema/catalogue_mouvements.py \
 ```
 
 Le catalogue ne contient ni adresse privée ni URL fictive. Pour l'intégration site/MCP, préparer les paquets avec tool/campagne/atelier_studio.py après vérification de la capacité de stockage et des adresses de livraison. Ne pas activer les versions lourdes sans CDN réellement disponible. Les versions précédentes demeurent accessibles.
+
+### Prototypes de mascottes IA
+
+La famille `ia` exige 183 clips par GLB ; son inventaire ne concerne que des prototypes privés, non affiliés, non activés en production. `verifier_mascottes_ia.py` compare les noms des 53 articulations, les 183 noms/durées, le nombre de maillages/triangles et la diversité des transformations avec un GLB Miamonde de référence. À compléter par Khronos et les tests de relecture de chaque geste.
