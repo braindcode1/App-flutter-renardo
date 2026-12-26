@@ -116,10 +116,10 @@ void main() {
       ),
     );
     await t.pumpAndSettle();
-    expect(find.text('16/125'), findsOneWidget);
+    expect(find.text('16/126'), findsOneWidget);
     await t.tap(find.byKey(const Key('suivi-toutes')));
     await t.pumpAndSettle();
-    expect(find.text('16/750'), findsOneWidget);
+    expect(find.text('16/765'), findsOneWidget);
     expect(t.takeException(), isNull);
   });
   testWidgets('capture réelle du suivi sur téléphone', (t) async {

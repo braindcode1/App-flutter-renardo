@@ -1,6 +1,6 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-L'école de Riko est une application Flutter pour les 6–11 ans, à utiliser avec un adulte. Le catalogue embarque actuellement **750 activités pédagogiques**, 27 matières actives du CP à la 6e, 196 mini-jeux dans le catalogue principal et 360 missions d'aventure. Les cartes, les devoirs, les personnages, les carnets imprimables, le jeu de création, la cantine FoodEatUp et la récréation complètent le parcours d'apprentissage.
+L'école de Riko est une application Flutter pour les 6–11 ans, à utiliser avec un adulte. Le catalogue embarque actuellement **765 activités pédagogiques**, 27 matières actives du CP à la 6e, 196 mini-jeux dans le catalogue principal et 360 missions d'aventure. Les cartes, les devoirs, les personnages, les carnets imprimables, le jeu de création, la cantine FoodEatUp et la récréation complètent le parcours d'apprentissage.
 
 La progression se calcule localement à partir des activités et des jeux réussis : l'école, les cartes et l'aventure utilisent les mêmes acquis. Les contenus diffusés en ligne évoluent indépendamment de la version de l'application.
 
@@ -14,7 +14,7 @@ La progression se calcule localement à partir des activités et des jeux réuss
 - **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
   (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets
   3D de `assets/3d/objets/` viennent du même projet.
-- **Laboratoire des savoirs** : un atelier par leçon (750, toutes matières et classes). Les 60 ateliers initiaux restent intacts ; 55 autres sont rédigés spécifiquement, 53 travaillent les paires linguistiques, 44 reconstituent les étapes d'un carnet et 538 manipulent des notions du texte officiel. Les compléments dérivent exclusivement du contenu embarqué, pas des réponses aux quiz ; ils ne sont pas tous relus individuellement. Les réussites restent locales, sans créditer les étoiles du quiz. Le catalogue est virtualisé, filtrable par matière, classe, recherche et geste. Régénérer avec `python3 tool/generer_ateliers.py` après mise à jour des leçons.
+- **Laboratoire des savoirs** : un atelier par leçon (765, toutes matières et classes). Les 60 ateliers initiaux restent intacts ; 55 autres sont rédigés spécifiquement, 53 travaillent les paires linguistiques, 44 reconstituent les étapes d'un carnet et 538 manipulent des notions du texte officiel. Les compléments dérivent exclusivement du contenu embarqué, pas des réponses aux quiz ; ils ne sont pas tous relus individuellement. Les réussites restent locales, sans créditer les étoiles du quiz. Le catalogue est virtualisé, filtrable par matière, classe, recherche et geste. Régénérer avec `python3 tool/generer_ateliers.py` après mise à jour des leçons.
 - **Mon atelier de jeux** (onglet Jeux) : l'enfant fabrique un petit jeu (vrai ou faux, quiz à 3 réponses, remettre
   dans l'ordre) pour un parent ou un copain, sur le même téléphone. Ses jeux restent sur l'appareil, ne donnent ni
   étoiles ni diplôme ; ils sont joués par le jeu 3D générique `jeux-src/jeux/atelier.js` (`lib/ecrans/atelier.dart`).

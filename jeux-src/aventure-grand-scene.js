@@ -1,6 +1,7 @@
 // Le Grand Monde à l'écran (le plan est dans aventure-grand.js) : le sol, les routes, les arbres et les lieux naissent autour de
 // l'enfant et disparaissent derrière lui. Un quartier par matière, une clairière par épisode publié, une carte pour voyager,
 // et le fil de l'histoire : chaque dessin animé rend une page au monde.
+import { panneauxDesRoutes } from './grand-auto-ecole.js';
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { planifierGrand, clairieresDesMissions, hacher, PAYS, RAYON } from './aventure-grand.js';
@@ -252,6 +253,7 @@ export function creerGrand(S) {
     const V = { neuf: async (n, h) => (NEUFS.includes(n) ? S.sculpte(n, h) : null), S, P, monde, Reserve, UNIVERS, chose, vivre, cherPerso, dire, recarte: () => { fondCarte = null; }, pays: () => pays, dedans: () => !!vie?.dedans(), nuit: () => ciel?.nuit() || 0, decor: (p) => decor(DECOR_PAYS[p]), nuage, replanter: () => { etendre(999); planter(true); } };
     vie = creerVie(V); Object.assign(V, { a: vie.a, noter: vie.noter }); ciel = creerCiel(V); ciel.brume.copy(S.scene.fog.color); voyages = creerVoyages(V);
     for (const q of P.tresors) { const l = { ...q, voir: 105 }; l.faire = () => vie.coffre(q); lieux.push(l); } for (const q of P.quais) { const l = { id: `quai-${q.pays}`, x: q.x, z: q.z, voir: 190 }; l.faire = () => voyages.quai(q); lieux.push(l); } for (const q of P.ballons) { const l = { id: `ballon-${q.pays}`, x: q.x, z: q.z, voir: 190 }; l.faire = () => voyages.terrain(q); lieux.push(l); }
+    lieux.push(...panneauxDesRoutes(S, V));
     agrandir(); etendre(999); planter(true); monde.majs.push(maj, vie.maj, voyages.maj, ciel.maj); for (const l of lieux.filter((q) => (q.d = Math.hypot(q.x - joueur.x, q.z - joueur.z)) < 90)) await ouvrir(l);
   }
   /** Une phrase dite par un habitant, un coffre ou un professeur (assets/voix/contes/vie-*.mp3). Sans fichier, le texte suffit. */
@@ -328,7 +330,7 @@ export function creerGrand(S) {
     const s = suite(); if (!s) return; const film = premiere && s.m.id === 's01e01'; const r = await S.dialogue('Riko', film ? "Tout commence par le premier dessin animé : « La forêt qui oubliait ses noms ». On le regarde ensemble ?" : `La suite de l'histoire t'attend : « ${s.m.t} ». La pastille jaune de la carte te montre où.`, film ? ['Voir le dessin animé', 'Partir en kart'] : ['En route !']);
     if (film && r === 0) S.envoyer('film', { id: s.m.id }); else void S.prendreKart();
   }
-  return { lieu: (debut) => lieux.find((l) => l.id.startsWith(debut)), arret: (i) => P.arrets[i], fermer: () => { ciel?.fermer(); ciel = null; }, dedans: () => !!P && S.monde === monde && !!vie?.dedans(), vie: () => vie, ciel: () => ciel, voyages: () => voyages, plan: () => P, voyagerVers: voyager, maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], bord: (p, k) => P.bords.filter((b) => b.pays === p && b.sorte === k)[4], hameau: (i) => maisons[i], repere: (nom) => lieux.find((l) => l.id.startsWith(nom)), batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
+  return { lieu: (debut) => lieux.find((l) => l.id.startsWith(debut)), lieuxDits: (debut) => lieux.filter((l) => l.id.startsWith(debut)).map((l) => [l.x, l.z, l.code]), arret: (i) => P.arrets[i], fermer: () => { ciel?.fermer(); ciel = null; }, dedans: () => !!P && S.monde === monde && !!vie?.dedans(), vie: () => vie, ciel: () => ciel, voyages: () => voyages, plan: () => P, voyagerVers: voyager, maison: (id) => P.lieux.find((l) => l.id === id), circuit: (i) => P.circuits[i], bord: (p, k) => P.bords.filter((b) => b.pays === p && b.sorte === k)[4], hameau: (i) => maisons[i], repere: (nom) => lieux.find((l) => l.id.startsWith(nom)), batir, agrandir, mini, carte, voyager, intro, suite, clairiereDe: (id) => { const c = clairieres.get(id); return c ? { ...c, l: c } : null; }, vers: vers2, places, maisonProche(id) { const c = clairieres.get(id); return P.lieux.reduce((a, b) => (Math.hypot(b.x - c.x, b.z - c.z) < Math.hypot(a.x - c.x, a.z - c.z) ? b : a)); },
     /** Une leçon vient d'être réussie : les maisons ouvertes se redessinent. */
     rafraichir() { for (const l of lieux) if (l.la && l.rang !== undefined) refermer(l); }, pays: () => pays, attente: () => enCours || lieux.some((l) => !l.la && l.d < l.voir), etat: () => ({ pays, morceaux: morceaux.size, troncons: troncons.size, lieux: lieux.length, ouverts: lieux.filter((l) => l.la).map((l) => l.id), episodes: toutes.length }) };
 }

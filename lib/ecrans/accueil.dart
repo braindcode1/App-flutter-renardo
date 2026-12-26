@@ -34,6 +34,7 @@ import 'histoires.dart';
 import 'jeux.dart';
 import 'livre.dart' show EcranMatiere;
 import 'musique.dart';
+import 'auto_ecole.dart';
 import 'salle_ia.dart';
 import 'presentation.dart';
 import 'quiz.dart';
@@ -181,6 +182,8 @@ class Accueil extends StatelessWidget {
                 ),
                 const SizedBox(height: 16),
                 BoutonSalleIa(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranSalleIa(contenu: contenu, progres: progres, allerA: allerA)))),
+                const SizedBox(height: 12),
+                BoutonAutoEcole(progres: progres, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAutoEcole(contenu: contenu, progres: progres, allerA: allerA)))),
               ],
             ),
             _Etape(

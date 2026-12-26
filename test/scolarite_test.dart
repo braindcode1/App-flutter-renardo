@@ -228,7 +228,7 @@ void main() {
     expect(find.byType(EcranQuiJoue), findsNothing);
     expect(p.surnom, 'Zoé');
     expect(find.descendant(of: find.byKey(const Key('ma-classe')), matching: find.text('CP')), findsOneWidget);
-    expect(find.textContaining('48 / 125'), findsOneWidget, reason: 'ses cours de CP, pas les 750 de l\'école');
+    expect(find.textContaining('48 / 126'), findsOneWidget, reason: 'ses cours de CP, pas les 765 de l\'école');
     await photo(t, '3-accueil');
     await t.tap(find.byKey(const Key('ma-classe')));
     await t.pumpAndSettle();
