@@ -42,6 +42,11 @@ String cheminAffiche(String id) => 'assets/jeux/affiches/affiche-$id.webp';
 /// histoire, anglais).
 const jeux = [
   Jeu(id: 'course', titre: 'La course aux étoiles', accroche: 'Cours avec Riko !', regle: 'Ramasse les étoiles et évite les champignons. Appuie sur les grosses flèches pour changer de chemin.', pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.directions_run_rounded, seuil: 1),
+  // La salle IA : les sept amis IA (jeux-src/salon-ia.js). Personnages inventés, non officiels ; aucune IA dans ces jeux.
+  Jeu(id: 'amis-ia', titre: "Les 7 amis IA", accroche: "Qui est qui ? Que demander ?", regle: "Rencontre sept I.A. célèbres. Pour chaque demande, choisis : on l'envoie, ou on ne l'envoie pas ?", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.groups_rounded, seuil: 1, activite: 1),
+  Jeu(id: 'chatbot-agent', titre: "Chatbot ou agent ?", accroche: "Il répond, ou il agit ?", regle: "Un chatbot répond avec des mots. Un agent agit, avec des outils. Pour chaque travail, choisis le bon !", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.smart_toy_rounded, seuil: 1, activite: 2),
+  Jeu(id: 'atelier-prompt', titre: "L'atelier du prompt", accroche: "Construis ta demande", regle: "Un prompt, c'est ta demande à l'I.A. Construis-le en trois morceaux : qui tu es, ce que tu veux, et comment.", pose: 'eleve-tablette', couleur: Couleurs.orange, icone: Icons.edit_note_rounded, seuil: 1, activite: 7),
+  Jeu(id: 'prise-mcp', titre: "La prise magique du MCP", accroche: "Branche l'IA aux outils", regle: "Un MCP, c'est une prise entre une I.A. et des outils. Branche-la avec un adulte, puis fabrique ton épisode !", pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.power_rounded, seuil: 1, activite: 30),
   Jeu(id: 'tri', titre: "J'entraîne ma machine", accroche: 'Animal ou objet ?', regle: 'Une I.A. apprend avec des exemples. Montre-lui douze exemples : animal, ou objet ?', pose: 'eleve-tablette', couleur: Couleurs.violet, icone: Icons.smart_toy_rounded, seuil: 2),
   Jeu(id: 'intrus', titre: "L'erreur de la machine", accroche: "Trouve l'intrus !", regle: "La machine a rangé quatre objets ensemble, mais elle s'est trompée une fois. Touche l'intrus : celui qui ne va pas avec les trois autres.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.search_rounded, seuil: 4),
   Jeu(id: 'memoire', titre: 'Les lampions magiques', accroche: "Répète la suite de lumières", regle: "Regarde bien les lampions s'allumer, puis touche-les dans le même ordre. La suite s'allonge à chaque manche réussie.", pose: 'lecture', couleur: Couleurs.rouge, icone: Icons.lightbulb_rounded, seuil: 6),
@@ -260,7 +265,7 @@ Map<int, Jeu> jeuxDesCours(Contenu contenu) => _jeuxDesCours[contenu] ??= () {
           final Jeu j;
           if (parLecon[a.num] != null) {
             j = parLecon[a.num]!;
-          } else if (siens.isNotEmpty) {
+          } else if (siens.isNotEmpty && c.matiere != null && c.matiere != 'ia') { // les leçons d'IA gardent leurs jeux, sauf celles qui ont le leur
             j = siens[tour++ % siens.length];
           } else if (c.matiere == null || c.matiere == 'ia' || voisins.isEmpty) {
             j = libres[(a.num - 1) % libres.length];

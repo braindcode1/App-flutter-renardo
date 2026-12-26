@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { hacher, PAYS, PIECE } from './aventure-grand.js';
+import { meubler } from './grand-salle-ia.js';
 import { normaliser } from './commun.js';
 import { sons } from './circuit-sons.js';
 import { KARTS } from './aventure-kart.js';
@@ -103,13 +104,14 @@ export function creerVie(V) {
     const murs = mat(clair, { side: THREE.BackSide }), bas = mat(c.clone().lerp(new THREE.Color('#7a5a3c'), 0.35), { side: THREE.BackSide }); for (const [w, h, d, y, m] of [[L * 2, H, Z * 2, H / 2, murs], [L * 2 - 0.06, 1.1, Z * 2 - 0.06, 0.55, bas]]) { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [m, m, null, null, m, m].map((q) => q || new THREE.MeshBasicMaterial({ visible: false }))); b.position.y = y; b.receiveShadow = true; G.add(b); }
     const tapis = new THREE.Mesh(new THREE.CircleGeometry(3.1, 48).rotateX(-Math.PI / 2), mat(c)), t2 = new THREE.Mesh(new THREE.RingGeometry(2.3, 2.6, 48).rotateX(-Math.PI / 2), mat('#fff6dd')); tapis.position.y = 0.035; t2.position.y = 0.045; tapis.receiveShadow = t2.receiveShadow = true; G.add(tapis, t2);
     // la grande image du mur du fond, avec son cadre, et le nom de la matière
-    const img = await V.decor(l.pays).catch(() => null), bois = mat('#8a5a34'); if (img) { const t = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 2.9), new THREE.MeshBasicMaterial({ map: img.t, fog: false })), u = t.geometry.attributes.uv; for (let i = 0; i < 4; i++) u.setY(i, 0.33 + u.getY(i) * 0.62); t.position.set(0, 3.05, -Z + 0.14); G.add(t); boite(6.8, 3.3, 0.1, 0, 3.05, -Z + 0.06, bois); }
-    const nom = S.texte(v.nom, 'la maison', v.couleur); nom.position.set(0, H + 0.3, -Z + 0.4); nom.scale.multiplyScalar(0.62); G.add(nom);
+    const img = l.id === 'ia' ? await new THREE.TextureLoader().loadAsync('/affiches/affiche-amis-ia.webp').then((t) => { t.colorSpace = THREE.SRGBColorSpace; return { t }; }).catch(() => null) : await V.decor(l.pays).catch(() => null), bois = mat('#8a5a34'); if (img) { const t = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 2.9), new THREE.MeshBasicMaterial({ map: img.t, fog: false })), u = t.geometry.attributes.uv; for (let i = 0; i < 4; i++) u.setY(i, 0.33 + u.getY(i) * 0.62); t.position.set(0, 3.05, -Z + 0.14); G.add(t); boite(6.8, 3.3, 0.1, 0, 3.05, -Z + 0.06, bois); }
+    const nom = S.texte(l.id === 'ia' ? 'La salle IA' : v.nom, l.id === 'ia' ? 'les 7 amis' : 'la maison', v.couleur); nom.position.set(0, H + 0.3, -Z + 0.4); nom.scale.multiplyScalar(0.62); G.add(nom);
     // une bibliothèque de chaque côté
     const livres = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshStandardMaterial({ roughness: 0.8 }), 150), o = new THREE.Object3D(), teinte = new THREE.Color(); let n = 0; for (const s of [-1, 1]) { const x = s * (L - 0.45); boite(0.7, 0.12, 4.4, x, 3.5, -2.6, bois); for (const y of [0.15, 1.25, 2.35]) { boite(0.7, 0.1, 4.4, x, y, -2.6, bois); for (let z = -4.6, i = 0; z < -0.7 && n < 150; i++) { const e = 0.1 + hacher(i, y * 9 + s) * 0.1, h = 0.6 + hacher(i, y * 7 - s) * 0.32; o.position.set(x, y + 0.05 + h / 2, z + e / 2); o.scale.set(0.45, h, e); o.rotation.x = 0; o.updateMatrix(); livres.setMatrixAt(n, o.matrix); livres.setColorAt(n++, teinte.setHSL(hacher(i, y + s * 3), 0.55, 0.55)); z += e + (hacher(i, 4) < 0.12 ? 0.5 : 0.02); } } for (const z of [-4.8, -0.4]) boite(0.7, 3.5, 0.1, x, 1.75, z, bois); S.mur(X + x, ZZ - 1.4, 0.8); S.mur(X + x, ZZ - 2.6, 0.8); S.mur(X + x, ZZ - 3.8, 0.8); } livres.count = n; G.add(livres);
     // la porte, au milieu du mur de devant
     const seuil = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.3).rotateX(-Math.PI / 2), mat(c.clone().multiplyScalar(0.8))); seuil.position.set(0, 0.04, Z - 0.8); G.add(seuil);
-    monde.groupe.add(G); const meuble = await V.neuf(`meuble-m-${l.id}`, 2.6); if (meuble) { meuble.position.set(0, 0, -Z + 1.6); G.add(meuble); }
+    monde.groupe.add(G); const meuble = l.id !== 'ia' && await V.neuf(`meuble-m-${l.id}`, 2.6); if (meuble) { meuble.position.set(0, 0, -Z + 1.6); G.add(meuble); }
+    if (l.id === 'ia') { await meubler(S, V, G); return G; } // la salle IA : les sept amis, les bornes de jeu et le grand écran
     // les objets de la matière, sur de petits socles
     const places = [[-3.6, -4.6], [3.6, -4.6], [-5.6, 1.6], [5.6, 1.6], [-5.2, 4.4], [5.2, 4.4]]; await Promise.all((V.UNIVERS[l.id] || []).slice(0, 6).map(async (q, i) => { const e = await V.chose(q, i < 2 ? 1.7 : 1.35); if (!e) return; const [x, z] = places[i], b = new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.95, 0.5, 24), mat('#fff3da')); b.position.set(x, 0.25, z); b.receiveShadow = b.castShadow = true; G.add(b); e.position.set(x, 0.5, z); e.rotation.y = Math.atan2(-x, -z + 2); G.add(e); S.mur(X + x, ZZ + z, 0.95); V.vivre(e, X, ZZ); }));
     return G;

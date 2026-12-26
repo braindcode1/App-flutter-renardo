@@ -42,7 +42,7 @@ for (const p of S.scenes) {
     else if (k == 'panneau') p.panneaux.push({ items: a.panneau, coches: {}, t0: t, t1: 1e3 })
     else if (k == 'coche') p.panneaux.at(-1).coches[a.coche] = [t + (a.retard || 0), a.ok !== false]
     else if (k == 'finPanneau') p.panneaux.at(-1).t1 = t
-    else if (k == 'titre') p.titres.push({ texte: a.titre, petit: a.petit, t0: t, t1: t + (a.d || 3) })
+    else if (k == 'titre') p.titres.push({ texte: a.titre, petit: a.petit, t0: t + (a.retard || 0), t1: t + (a.retard || 0) + (a.d || 3) })
     else if (k == 'tremble') p.tremble.push([t, t + (a.d || 1), a.tremble])
     else if (k == 'eclat') p.eclats.push(t)
     else throw 'action inconnue : ' + k

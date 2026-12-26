@@ -2,20 +2,20 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4911 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+4980 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
 - `ar-…` : 37 mots étrangers
 - `cours-…` : 750 leçons
 - `de-…` : 44 mots étrangers
-- `dit-…` : 377 phrases des jeux
+- `dit-…` : 442 phrases des jeux
 - `en-…` : 166 mots étrangers
 - `es-…` : 1 mots étrangers
 - `hi-…` : 41 mots étrangers
 - `it-…` : 42 mots étrangers
 - `ja-…` : 1 mots étrangers
-- `jeu-…` : 202 règles des jeux
+- `jeu-…` : 206 règles des jeux
 - `kit-…` : 202 jeux en papier
 - `pt-…` : 42 mots étrangers
 - `quiz-…` : 537 quiz
