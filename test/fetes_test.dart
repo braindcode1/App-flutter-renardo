@@ -631,7 +631,7 @@ void main() {
     for (final f in Fete.values) {
       final m = File('assets/${f.musique}');
       expect(m.existsSync(), isTrue, reason: f.name);
-      expect(m.lengthSync(), inInclusiveRange(150000, 600000), reason: f.name);
+      expect(m.lengthSync(), inInclusiveRange(90000, 400000), reason: f.name);
     }
     // sans attendre le lecteur : ce qu'on entend change tout de suite, et la file peut venir de l'horloge d'un test d'écran
     final m = Musique.instance;
@@ -641,7 +641,7 @@ void main() {
     });
     m.changer(Musique.accueil);
     m.habiller(Fete.noel.musique);
-    expect(m.entendue, 'musique/fetes/noel.mp3');
+    expect(m.entendue, 'musique/fetes/noel.ogg');
     m.changer('musique/reflexion.mp3');
     expect(m.entendue, 'musique/reflexion.mp3'); // un jeu garde sa boucle
     m.changer(null);
