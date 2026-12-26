@@ -1,0 +1,614 @@
+{
+ "chapitres": [
+  {
+   "n": 160,
+   "titre": "Les panneaux de la route",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "pose": "reflechit",
+   "accroche": "Triangles, ronds et carrés : chaque forme a un message.",
+   "contenu": [
+    "Les formes des panneaux",
+    "Attention, danger !",
+    "C'est interdit !",
+    "C'est obligatoire !",
+    "Les panneaux qui informent"
+   ],
+   "classe": "CP-CE2",
+   "matiere": "securite"
+  },
+  {
+   "n": 161,
+   "titre": "Les règles de la route",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "pose": "tableau",
+   "accroche": "Stop, priorité, rond-point, vitesse et ceinture.",
+   "contenu": [
+    "Stop ou cédez le passage ?",
+    "La priorité à droite",
+    "Le rond-point",
+    "La vitesse et l'arrêt",
+    "En voiture, bien attaché"
+   ],
+   "classe": "CE1-CM2",
+   "matiere": "securite"
+  },
+  {
+   "n": 162,
+   "titre": "En route vers le permis",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "pose": "eleve-trophee",
+   "accroche": "L'autoroute, la conduite, les marques et les étapes du permis.",
+   "contenu": [
+    "L'autoroute",
+    "Comment conduit-on ?",
+    "Les marques de voitures",
+    "Jouer aux panneaux en voiture",
+    "Du vélo au permis de conduire"
+   ],
+   "classe": "CE1-CM2",
+   "matiere": "securite"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 160,
+   "titre": "Les formes des panneaux",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un panneau parle sans dire un mot. Regarde sa forme : elle te dit déjà presque tout !",
+   "apprendre": "Reconnaître la famille d'un panneau à sa forme et à sa couleur.",
+   "explication": "Au bord des routes, les <b>panneaux</b> donnent des messages aux conducteurs, aux cyclistes et aux piétons. Pas besoin de savoir lire : leur <b>forme</b> et leur <b>couleur</b> parlent. Un <b>triangle</b> au bord rouge dit : attention, danger ! Un <b>rond rouge</b> dit : c'est interdit. Un <b>rond bleu</b> dit : c'est obligatoire. Un <b>carré bleu</b> donne un renseignement, comme un parking ou un hôpital. Deux panneaux ont une forme rien qu'à eux : le <b>stop</b>, avec ses huit côtés, et le <b>cédez le passage</b>, un triangle posé sur sa pointe. Même couverts de neige, ou vus de derrière, on les reconnaît ! La prochaine fois que tu montes en voiture, choisis une forme et cherche-la. Tu verras, il y en a partout.",
+   "savais": "Le panneau stop a la même forme dans presque tous les pays du monde : huit côtés, un octogone.",
+   "etapes": [
+    "Dessine un triangle, un rond rouge, un rond bleu et un carré bleu, et dis ce que chacun veut dire.",
+    "Pendant un trajet, trouve un panneau de chaque forme avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans la différence entre un panneau triangle, un rond rouge, un rond bleu et un carré bleu.",
+   "conseil": "Pendant vos trajets, nommez d'abord la forme, puis le sens : « triangle, donc danger ». L'enfant devine vite des panneaux qu'il n'a jamais vus.",
+   "items": [
+    "Un triangle au bord rouge annonce un danger.",
+    "Un rond rouge veut dire que c'est obligatoire.",
+    "Un rond bleu dit ce qu'il faut faire.",
+    "Il faut savoir lire pour comprendre tous les panneaux.",
+    "Le panneau stop a huit côtés."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Triangle, danger. Rond rouge, interdit. Rond bleu, obligatoire. Carré bleu, renseignement. Tu connais déjà les quatre familles !",
+   "type": "vraifaux",
+   "num": 751,
+   "image": "assets/images/securite/cours-751.webp"
+  },
+  {
+   "chap": 160,
+   "titre": "Attention, danger !",
+   "pose": "eleve-tablette",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un triangle au bord rouge ? Le conducteur lève le pied. Devine pourquoi !",
+   "apprendre": "Comprendre les panneaux de danger et ce que le conducteur fait en les voyant.",
+   "explication": "Les panneaux de <b>danger</b> sont des <b>triangles</b> avec un bord <b>rouge</b>. Le petit dessin noir au milieu raconte ce qui arrive : un <b>virage</b>, une bosse, des enfants, un cerf, un passage à niveau. Ils sont posés <b>avant</b> le danger : environ 150 mètres avant à la campagne, et environ 50 mètres avant en ville. Le conducteur a donc le temps de <b>ralentir</b> et de bien regarder. Quand tu vois deux enfants qui marchent, c'est qu'une école ou un parc est tout près. Quand tu vois un cerf qui saute, un animal peut sortir du bois, surtout tôt le matin et le soir. Le panneau ne dit pas « stop » : il dit « prépare-toi ». C'est comme un ami qui te prévient d'une marche avant que tu trébuches.",
+   "savais": "Le cerf dessiné sur le panneau est en plein saut. Un vrai cerf peut sauter une barrière de deux mètres !",
+   "etapes": [
+    "Cherche dans l'application cinq panneaux triangles et invente l'histoire de chacun.",
+    "En voiture, dis « danger » dès que tu vois un triangle, puis explique ce qu'il annonce.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une petite devinette pour cinq panneaux de danger : virage, école, animaux sauvages, route glissante et passage à niveau.",
+   "conseil": "Quand vous voyez un triangle, dites à voix haute ce que vous faites : « Je ralentis, une école est tout près. » L'enfant comprend que le panneau change la conduite.",
+   "items": [
+    "Le panneau de danger est posé avant le danger.",
+    "Un triangle au bord rouge oblige à s'arrêter.",
+    "Le cerf annonce que des animaux sauvages peuvent traverser.",
+    "Quand il voit un panneau de danger, le conducteur accélère.",
+    "Deux enfants dessinés annoncent souvent une école."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un triangle au bord rouge ? Un danger arrive. Le conducteur ralentit, regarde bien et se prépare.",
+   "type": "vraifaux",
+   "num": 752,
+   "image": "assets/images/securite/cours-752.webp"
+  },
+  {
+   "chap": 160,
+   "titre": "C'est interdit !",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un rond rouge, c'est comme un « non » poli. Que défend-il de faire ?",
+   "apprendre": "Lire les panneaux ronds et rouges et dire ce qu'ils interdisent.",
+   "explication": "Un panneau <b>rond</b> avec du <b>rouge</b> dit une <b>interdiction</b>. Le plus célèbre est tout rouge avec une barre blanche : c'est le <b>sens interdit</b>. On n'entre pas, car des voitures arrivent en face. Si un vélo est dessiné dans un rond au bord rouge, les vélos ne passent pas. Si c'est un piéton, on ne marche pas là. Un nombre, comme 30 ou 50, donne la <b>vitesse maximale</b> : on roule à cette vitesse ou moins vite, jamais plus. Un rond <b>bleu et rouge</b> avec une barre dit qu'on ne laisse pas sa voiture ici. Avec deux barres en croix, on ne s'arrête même pas une minute. Et quand l'interdiction est finie ? Un rond blanc barré de noir le dit. Ces règles ne sont pas là pour embêter : elles évitent que l'on se cogne.",
+   "savais": "Le panneau sens interdit est rouge et blanc dans toute l'Europe. On le reconnaît donc même en vacances !",
+   "etapes": [
+    "Dessine un panneau d'interdiction pour ta chambre, avec un rond au bord rouge.",
+    "Compte les sens interdits que tu vois pendant un trajet à pied.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris les règles de ma chambre avec trois panneaux d'interdiction amusants et explique à quoi sert chacun.",
+   "conseil": "Demandez à l'enfant pourquoi l'interdiction existe : « Que se passerait-il si on entrait quand même ? » Une règle comprise est plus facile à suivre.",
+   "items": [
+    "Un rond rouge avec une barre blanche est un sens interdit.",
+    "Le nombre dans un rond au bord rouge est une vitesse à ne pas dépasser.",
+    "Un vélo dans un rond au bord rouge veut dire que les vélos doivent passer.",
+    "Avec deux barres en croix, on peut garer sa voiture toute la journée.",
+    "Un rond blanc barré de noir annonce la fin d'une interdiction."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Un rond avec du rouge, c'est une interdiction. Sens interdit, vitesse à ne pas dépasser, vélos interdits : regarde le dessin !",
+   "type": "vraifaux",
+   "num": 753,
+   "image": "assets/images/securite/cours-753.webp"
+  },
+  {
+   "chap": 160,
+   "titre": "C'est obligatoire !",
+   "pose": "cartable",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un rond tout bleu avec une flèche blanche : la route te montre le chemin !",
+   "apprendre": "Reconnaître les panneaux ronds et bleus et suivre ce qu'ils demandent.",
+   "explication": "Un panneau <b>rond et bleu</b> dit ce qu'il <b>faut</b> faire : c'est une <b>obligation</b>. Une <b>flèche</b> blanche montre la direction à prendre : à droite, à gauche ou tout droit. Deux flèches ? On a le choix entre les deux. Un <b>vélo</b> blanc sur un rond bleu indique une piste que les cyclistes doivent prendre. Un adulte et un enfant dessinés montrent un chemin fait pour les <b>piétons</b>. Attention à ne pas confondre : un rond <b>bleu</b> avec un vélo dit « les vélos passent ici ». Un rond au bord <b>rouge</b> avec un vélo dit « les vélos ne passent pas ». La couleur change tout ! Une barre rouge sur un rond bleu veut dire que l'obligation est finie. Le <b>bleu</b> guide, le <b>rouge</b> interdit : voilà un secret bien utile.",
+   "savais": "À la montagne, un rond bleu montre une roue avec des chaînes : on doit les mettre pour rouler sur la neige.",
+   "etapes": [
+    "Fabrique deux flèches bleues en papier et guide quelqu'un dans la maison.",
+    "Compare un vélo sur fond bleu et un vélo dans un rond au bord rouge : que faut-il faire ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Crée un parcours dans le salon avec cinq panneaux ronds et bleus et raconte le trajet du début à la fin.",
+   "conseil": "Jouez au parcours fléché à la maison : l'enfant pose les panneaux bleus et vous les suivez. Trompez-vous exprès : il sera ravi de vous corriger.",
+   "items": [
+    "Un rond bleu dit ce qu'il faut faire.",
+    "Un vélo sur un rond bleu interdit la piste aux vélos.",
+    "Une flèche blanche montre la direction obligatoire.",
+    "Un adulte et un enfant sur un rond bleu montrent un chemin pour piétons.",
+    "Le bleu et le rouge veulent dire la même chose."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Rond bleu, obligatoire ! Suis la flèche, prends la piste, marche sur ton chemin. Le bleu guide, le rouge interdit.",
+   "type": "vraifaux",
+   "num": 754,
+   "image": "assets/images/securite/cours-754.webp"
+  },
+  {
+   "chap": 160,
+   "titre": "Les panneaux qui informent",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "10 min",
+   "bulle": "Une envie de pique-nique ? Besoin de toilettes ? Un carré bleu va t'aider !",
+   "apprendre": "Lire les panneaux carrés et rectangulaires et trouver les renseignements utiles.",
+   "explication": "Les panneaux <b>carrés</b> ou <b>rectangulaires</b> donnent des <b>informations</b>. Un <b>P</b> blanc sur du bleu montre un parking. Une grande flèche blanche annonce un <b>sens unique</b>. Un T avec un trait rouge prévient d'une <b>impasse</b> : la rue est fermée au bout. Un piéton dans un triangle blanc, sur un carré bleu, montre le <b>passage piéton</b>. Le nom d'une ville dans un cadre rouge annonce l'<b>entrée de la ville</b> : on roule à 50 au maximum, sauf si un autre panneau dit autre chose. Le même nom barré veut dire qu'on en sort. Les carrés blancs au bord bleu montrent des <b>services</b> : une tasse, un lit, une tente, une croix rouge. Grâce à eux, on trouve où manger, dormir, jouer ou se faire soigner, même dans un pays dont on ne parle pas la langue.",
+   "savais": "La couleur du fond des grandes flèches de direction aide aussi : le bleu mène à l'autoroute, le vert aux grandes villes.",
+   "etapes": [
+    "Cherche cinq services pour un long voyage et range-les du plus utile au moins utile.",
+    "En arrivant dans une ville, trouve le panneau avec son nom et dis la vitesse maximale.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte le voyage d'une famille d'écureuils qui utilise un parking, une aire de jeux, des toilettes et un point de vue.",
+   "conseil": "Confiez une mission au départ : « Tu es responsable des pauses. Préviens-nous quand tu vois un carré avec une tasse. » L'enfant participe au voyage.",
+   "items": [
+    "Un carré bleu avec un P montre un parking.",
+    "Dans une impasse, la rue est fermée au bout.",
+    "Le nom de la ville barré veut dire que l'on y entre.",
+    "Une tasse dessinée annonce un magasin de vaisselle.",
+    "À l'entrée d'une ville, on roule à 50 au maximum, sauf autre panneau."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Un carré donne un renseignement : un parking, un passage piéton, des toilettes ou un endroit pour jouer. Ouvre l'œil !",
+   "type": "vraifaux",
+   "num": 755,
+   "image": "assets/images/securite/cours-755.webp"
+  },
+  {
+   "chap": 161,
+   "titre": "Stop ou cédez le passage ?",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Personne à l'horizon… Faut-il vraiment s'arrêter au stop ? La réponse est oui !",
+   "apprendre": "Faire la différence entre le stop et le cédez le passage, et connaître les feux.",
+   "explication": "À un croisement, tout le monde ne peut pas passer en même temps. Au <b>feu tricolore</b>, c'est facile : au <b>rouge</b>, on s'arrête ; au <b>vert</b>, on passe après avoir regardé. L'<b>orange</b> dit « arrête-toi », sauf si l'on est déjà trop près pour freiner sans danger. Quand il n'y a pas de feu, des panneaux aident. Le <b>stop</b> est rouge avec huit côtés. On s'arrête <b>toujours</b>, même s'il n'y a personne : les roues ne tournent plus du tout. On regarde, puis on repart. Le <b>cédez le passage</b> est un triangle sur la pointe. On <b>ralentit</b> et on laisse passer les autres. On s'arrête seulement si quelqu'un arrive. Au sol aussi, il y a un indice : une ligne pleine pour le stop, une ligne en pointillés pour le cédez le passage.",
+   "savais": "Les premiers panneaux stop, aux États-Unis, étaient blancs ou jaunes. Le rouge est arrivé en 1954.",
+   "etapes": [
+    "Joue au stop avec un camion jouet : les roues doivent être complètement arrêtées.",
+    "Avec un adulte, observe un stop pendant cinq minutes et compte les voitures qui s'arrêtent bien.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine un dialogue entre le panneau stop et le panneau cédez le passage, qui se demandent lequel est le plus utile.",
+   "conseil": "Au stop, comptez « un, deux, trois » à voix haute avec l'enfant pendant l'arrêt. Il retient que l'on s'arrête vraiment, même sur une route vide.",
+   "items": [
+    "Au stop, on s'arrête même s'il n'y a personne.",
+    "Au cédez le passage, on s'arrête toujours.",
+    "Le cédez le passage est un triangle sur la pointe.",
+    "Quand le feu passe à l'orange, on accélère.",
+    "Au feu vert, on regarde quand même avant de passer."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au stop, on s'arrête toujours. Au cédez le passage, on ralentit et on laisse passer. Et au feu rouge, on attend le vert.",
+   "type": "vraifaux",
+   "num": 756,
+   "image": "assets/images/securite/cours-756.webp"
+  },
+  {
+   "chap": 161,
+   "titre": "La priorité à droite",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Aucun feu, aucun panneau : alors, qui passe ? Regarde à ta droite !",
+   "apprendre": "Comprendre qui passe en premier à un croisement sans feu ni panneau.",
+   "explication": "Imagine un <b>croisement</b> sans feu, sans stop et sans aucun panneau. Deux voitures arrivent. Qui passe ? En France, une règle répond toujours : on laisse passer celui qui arrive de la <b>droite</b>. C'est la <b>priorité à droite</b>. Un triangle avec une croix noire peut l'annoncer, mais la règle marche aussi sans panneau. D'autres panneaux la changent. Un <b>losange jaune</b> dit : cette route est <b>prioritaire</b>, ceux qui arrivent des autres rues attendent. Le même losange barré dit que c'est fini. Les <b>secours</b> passent avant tout le monde quand ils ont leur sirène et leur lumière bleue. Et même si l'on est prioritaire, on reste <b>prudent</b> : l'autre a peut-être oublié de regarder. On ne force jamais le passage. Un regard, un petit signe de la main, et chacun passe à son tour.",
+   "savais": "Au Royaume-Uni, au Japon ou en Australie, on roule à gauche ! Là-bas, les règles ne sont pas les mêmes qu'en France.",
+   "etapes": [
+    "Dessine un croisement, pose trois petites voitures et décide qui passe en premier.",
+    "Sur un trajet, repère un losange jaune et explique ce qu'il veut dire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique la priorité à droite avec trois animaux qui arrivent en même temps à un croisement de la forêt.",
+   "conseil": "Droite et gauche se mélangent souvent. Une petite gommette sur la main droite pendant le jeu aide l'enfant à répondre sans hésiter.",
+   "items": [
+    "Sans panneau ni feu, on laisse passer celui qui vient de la droite.",
+    "La plus grosse voiture passe toujours en premier.",
+    "Un losange jaune annonce une route prioritaire.",
+    "On laisse passer les pompiers qui ont leur sirène.",
+    "Quand on est prioritaire, on n'a plus besoin de regarder."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pas de feu, pas de panneau ? On laisse passer celui qui arrive de la droite. Et même quand on est prioritaire, on regarde.",
+   "type": "vraifaux",
+   "num": 757,
+   "image": "assets/images/securite/cours-757.webp"
+  },
+  {
+   "chap": 161,
+   "titre": "Le rond-point",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "On tourne, on tourne… mais dans quel sens ? Et comment sort-on du manège ?",
+   "apprendre": "Savoir comment on entre, on tourne et on sort d'un rond-point.",
+   "explication": "Un <b>rond-point</b>, c'est un croisement en forme d'anneau. En France, on y tourne toujours dans le même sens : le sens <b>inverse des aiguilles d'une montre</b>. Avant d'entrer, un triangle avec trois flèches qui tournent prévient le conducteur, et un <b>cédez le passage</b> l'attend. Il <b>laisse passer</b> ceux qui sont déjà dans l'anneau, car ils sont prioritaires. Quand la place est libre, il entre par la droite. Pour sortir, il met son <b>clignotant</b> à droite : les autres savent alors qu'il s'en va. S'il a raté sa sortie, ce n'est pas grave : il refait un tour ! À vélo, on fait un rond-point avec un adulte, ou on descend et on marche sur le trottoir. À pied, on ne traverse jamais au milieu : on utilise les <b>passages piétons</b>, sur les côtés.",
+   "savais": "La France est le pays du monde qui compte le plus de ronds-points : plusieurs dizaines de milliers !",
+   "etapes": [
+    "Pose une assiette sur la table et fais tourner une petite voiture dans le bon sens.",
+    "Au prochain rond-point, compte les sorties à voix haute avec le conducteur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris un rond-point imaginaire décoré par un artiste et explique comment y entrer et en sortir.",
+   "conseil": "Au rond-point, commentez vos gestes : « Je laisse passer, j'entre, je mets mon clignotant, je sors. » L'enfant retient l'ordre comme une comptine.",
+   "items": [
+    "En France, on tourne dans le sens inverse des aiguilles d'une montre.",
+    "Celui qui veut entrer passe avant ceux qui sont déjà dans l'anneau.",
+    "Pour sortir, on met le clignotant à droite.",
+    "Un piéton traverse le rond-point par le milieu.",
+    "Si l'on rate sa sortie, on peut refaire un tour."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au rond-point, on laisse passer, on entre à droite, on tourne, puis le clignotant annonce la sortie. Raté ? On refait un tour !",
+   "type": "vraifaux",
+   "num": 758,
+   "image": "assets/images/securite/cours-758.webp"
+  },
+  {
+   "chap": 161,
+   "titre": "La vitesse et l'arrêt",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Même le meilleur conducteur ne peut pas s'arrêter d'un coup. Pourquoi ?",
+   "apprendre": "Comprendre pourquoi une voiture ne s'arrête jamais tout de suite.",
+   "explication": "Quand un conducteur voit un ballon rouler sur la route, il lui faut environ <b>une seconde</b> pour réagir : ses yeux voient, son cerveau décide, son pied appuie. Pendant cette seconde, la voiture continue d'avancer ! C'est la <b>distance de réaction</b>. Ensuite, les freins ralentissent les roues : c'est la <b>distance de freinage</b>. Les deux ensemble font la <b>distance d'arrêt</b>. À 30 kilomètres par heure, il faut environ <b>13 mètres</b> pour s'arrêter sur une route sèche. À 50, il en faut environ <b>28</b> : plus que deux autobus à la file ! Sur une route <b>mouillée</b>, c'est encore plus long. Voilà pourquoi on roule à 30 près des écoles, et pourquoi on ne traverse jamais juste devant une voiture. Voilà aussi pourquoi le conducteur laisse un grand espace, au moins <b>deux secondes</b>, avec la voiture de devant.",
+   "savais": "Quand la vitesse est multipliée par deux, la distance de freinage est multipliée par quatre !",
+   "etapes": [
+    "Mesure 13 grands pas dehors : c'est à peu près la distance d'arrêt à 30 kilomètres par heure.",
+    "En voiture, choisis un arbre et compte les secondes entre la voiture de devant et la vôtre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de dix ans pourquoi une voiture a besoin de plus de place pour s'arrêter quand il pleut.",
+   "conseil": "Mesurez ensemble 13 mètres, puis 28 mètres, sur un trottoir large ou dans un parc. Voir la différence en vrai marque bien plus qu'un chiffre.",
+   "items": [
+    "Un conducteur met environ une seconde à réagir.",
+    "À 50, une voiture s'arrête sur la même distance qu'à 30.",
+    "Sur une route mouillée, il faut plus de place pour s'arrêter.",
+    "Pendant que le conducteur réagit, la voiture est déjà arrêtée.",
+    "On laisse au moins deux secondes avec la voiture de devant."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une voiture ne s'arrête jamais d'un coup. Plus elle va vite, plus il lui faut de place. Alors, on ne traverse jamais juste devant elle.",
+   "type": "vraifaux",
+   "num": 759,
+   "image": "assets/images/securite/cours-759.webp"
+  },
+  {
+   "chap": 161,
+   "titre": "En voiture, bien attaché",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Clic ! Ce petit bruit est le plus important de tout le voyage.",
+   "apprendre": "Connaître les bons gestes du passager : siège, ceinture, portière et calme.",
+   "explication": "En voiture, tu es un <b>passager</b>, et tu as un vrai rôle. D'abord, tu t'assois sur ton <b>siège auto</b> ou ton <b>rehausseur</b>. En France, il est obligatoire jusqu'à <b>10 ans</b>, sauf si tu es déjà assez grand pour la ceinture des adultes. Il te met à la bonne hauteur : la ceinture passe sur l'<b>épaule</b> et sur le haut des <b>cuisses</b>, jamais sur le cou ni sous le bras. Puis, clic ! Tu attaches ta <b>ceinture</b>, même pour un tout petit trajet. Pendant le voyage, tu parles doucement, car le conducteur doit bien regarder la route. Tu ne lances rien et tu ne touches pas à la portière. À l'arrivée, tu attends qu'un adulte te dise oui, puis tu descends du côté du <b>trottoir</b>. Avant dix ans, ta place est à l'arrière.",
+   "savais": "La ceinture à trois points a été inventée en 1959 par un ingénieur suédois. Depuis, elle a protégé énormément de personnes.",
+   "etapes": [
+    "Demain, sois le chef du clic : vérifie que tout le monde est attaché avant de partir.",
+    "Montre à un adulte où passe ta ceinture : sur l'épaule et sur le haut des cuisses.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une petite chanson de quatre lignes pour ne jamais oublier d'attacher sa ceinture.",
+   "conseil": "Ne démarrez qu'après avoir entendu chaque clic. Donnez à l'enfant le rôle de copilote sécurité : il vérifie tout le monde, y compris vous.",
+   "items": [
+    "On attache sa ceinture même pour un petit trajet.",
+    "La ceinture passe sous le bras.",
+    "Le rehausseur met l'enfant à la bonne hauteur.",
+    "On descend du côté de la route.",
+    "Parler doucement aide le conducteur."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je m'assois, je m'attache, clic ! La ceinture passe sur l'épaule. À l'arrivée, je descends du côté du trottoir.",
+   "type": "vraifaux",
+   "num": 760,
+   "image": "assets/images/securite/cours-760.webp"
+  },
+  {
+   "chap": 162,
+   "titre": "L'autoroute",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Pas de feux, pas de croisements, pas de vélos… Bienvenue sur l'autoroute !",
+   "apprendre": "Découvrir les règles de l'autoroute et savoir quoi faire en cas de panne.",
+   "explication": "L'<b>autoroute</b> est une route faite pour les longs voyages. Toutes les voitures roulent dans le <b>même sens</b>, et celles qui vont dans l'autre sens sont séparées par une barrière. Il n'y a ni feu, ni croisement. Les piétons, les vélos et les tracteurs n'ont <b>pas le droit</b> d'y aller. On roule à <b>130</b> au maximum, et à <b>110</b> quand il pleut. On reste sur la voie de <b>droite</b>, et on va à gauche seulement pour doubler. Tout à droite, une bande reste vide : la <b>bande d'arrêt d'urgence</b>. Elle sert seulement aux pannes et aux secours. Si la voiture tombe en panne, on enfile le <b>gilet jaune</b>, on sort du côté droit et on attend <b>derrière la barrière</b>. Puis on appelle avec un téléphone orange, ou on fait le <b>112</b>. Toutes les deux heures, une <b>pause</b> !",
+   "savais": "Sur l'autoroute, de petites bornes donnent un numéro et une direction. En les lisant, on dit aux secours exactement où l'on est.",
+   "etapes": [
+    "Prépare avec un adulte la liste de ce qu'il faut dans la voiture : gilets, eau, triangle, trousse de secours.",
+    "Au prochain long voyage, note l'heure des pauses : une au moins toutes les deux heures.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare le plan d'un voyage de cinq heures sur l'autoroute, avec les pauses et des jeux calmes pour chacune.",
+   "conseil": "Montrez où sont rangés les gilets : dans l'habitacle, pas dans le coffre. Répétez ensemble, à l'arrêt chez vous, la sortie du côté droit.",
+   "items": [
+    "Les vélos n'ont pas le droit de rouler sur l'autoroute.",
+    "Quand il pleut, on peut rouler à 130.",
+    "La bande d'arrêt d'urgence sert aux pannes et aux secours.",
+    "En cas de panne, on attend dans la voiture.",
+    "On fait une pause au moins toutes les deux heures."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Sur l'autoroute, on roule à droite et on fait des pauses. En cas de panne : gilet jaune, sortie à droite, et derrière la barrière !",
+   "type": "vraifaux",
+   "num": 761,
+   "image": "assets/images/securite/cours-761.webp"
+  },
+  {
+   "chap": 162,
+   "titre": "Comment conduit-on ?",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Volant, pédales, miroirs : le conducteur est un vrai chef d'orchestre !",
+   "apprendre": "Découvrir le volant, les pédales, les rétroviseurs et le travail du conducteur.",
+   "explication": "Conduire, c'est faire plusieurs choses <b>en même temps</b>. Les mains tiennent le <b>volant</b>, qui fait tourner les roues avant. Le pied droit s'occupe de deux pédales : l'<b>accélérateur</b> pour avancer, le <b>frein</b> pour ralentir. Dans certaines voitures, une troisième pédale, l'<b>embrayage</b>, sert à changer de vitesse. Les yeux travaillent le plus. Ils regardent loin devant, puis dans les trois <b>rétroviseurs</b> : un au milieu et un de chaque côté. Il reste pourtant un endroit caché, l'<b>angle mort</b>. Alors, le conducteur tourne la tête. Avant de changer de direction, il met son <b>clignotant</b>. Il ne touche pas à son téléphone, il est reposé et il n'a pas bu d'alcool. Pour l'aider, sois un bon <b>copilote</b> : calme, attentif, et champion des panneaux ! Toi, tu ne touches ni au volant, ni aux boutons.",
+   "savais": "L'angle mort d'un camion est immense. À vélo ou à pied, on ne reste jamais à côté d'un camion : le chauffeur ne nous voit pas.",
+   "etapes": [
+    "Assieds-toi sur une chaise avec une assiette comme volant et joue les gestes : ceinture, rétroviseurs, clignotant, départ.",
+    "Demande à un adulte de te montrer les rétroviseurs et les pédales, moteur éteint.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte ce que font les yeux, les mains et les pieds d'un conducteur pendant une minute de conduite en ville.",
+   "conseil": "Voiture garée, moteur éteint, clés dans votre poche : laissez l'enfant s'asseoir à votre place. Il verra que beaucoup de choses sont cachées autour de la voiture.",
+   "items": [
+    "Le volant fait tourner les roues avant.",
+    "Le pied droit appuie sur le frein et l'accélérateur en même temps.",
+    "L'angle mort est un endroit que les rétroviseurs ne montrent pas.",
+    "Le clignotant prévient que l'on va tourner.",
+    "Le conducteur peut lire un message s'il roule lentement."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Les mains au volant, les yeux partout, un pied pour avancer ou freiner : conduire demande toute l'attention. Sois un bon copilote !",
+   "type": "vraifaux",
+   "num": 762,
+   "image": "assets/images/securite/cours-762.webp"
+  },
+  {
+   "chap": 162,
+   "titre": "Les marques de voitures",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un losange, quatre anneaux, un lion… Chaque voiture a sa signature !",
+   "apprendre": "Reconnaître des marques de voitures à leur logo et à leur pays.",
+   "explication": "Chaque voiture porte à l'avant un petit dessin : son <b>logo</b>. C'est la signature de sa <b>marque</b>, l'entreprise qui l'a fabriquée. Un <b>losange</b> ? C'est une Renault. Deux <b>chevrons</b>, comme deux toits ? Une Citroën. Un <b>lion</b> ? Une Peugeot. Ces trois marques sont nées en France. Quatre <b>anneaux</b> ? Une Audi, d'Allemagne. Trois ovales qui se croisent ? Une Toyota, du Japon. Un <b>cheval</b> debout sur du jaune ? Une Ferrari, d'Italie. Attention, la <b>marque</b> et le <b>modèle</b> sont deux choses différentes. La marque, c'est comme un nom de famille : Renault. Le modèle, c'est comme un prénom : Twingo, Clio ou Mégane. On dit donc « une Renault Twingo ». Le nom du modèle est souvent écrit à l'arrière de la voiture. Aucune marque n'est « la meilleure » : on s'amuse à les reconnaître !",
+   "savais": "La marque Peugeot a fabriqué des moulins à café et des scies avant de fabriquer des voitures.",
+   "etapes": [
+    "Dessine de mémoire trois logos, puis vérifie-les dans l'application.",
+    "Avec un adulte, sur un parking, trouve cinq marques et le pays de chacune.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une marque de voitures : son nom, son logo, son pays et le nom de ses trois premiers modèles.",
+   "conseil": "Jouez à l'arrêt ou depuis votre siège, jamais près des voitures qui roulent. Aidez l'enfant à séparer la marque (Renault) et le modèle (Twingo).",
+   "items": [
+    "Le logo permet de reconnaître la marque.",
+    "La Twingo est une marque de voitures.",
+    "Renault, Peugeot et Citroën sont nées en France.",
+    "Toutes les voitures viennent du même pays.",
+    "La marque ressemble à un nom de famille, et le modèle à un prénom."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La marque, c'est le nom de famille. Le modèle, c'est le prénom. Alors on dit : une Renault Twingo !",
+   "type": "vraifaux",
+   "num": 763,
+   "image": "assets/images/securite/cours-763.webp"
+  },
+  {
+   "chap": 162,
+   "titre": "Jouer aux panneaux en voiture",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "10 min",
+   "bulle": "« On arrive bientôt ? » Avec ce jeu, tu ne poseras plus la question !",
+   "apprendre": "Transformer un trajet en jeu calme en observant les panneaux et les voitures.",
+   "explication": "Un trajet en voiture, c'est une <b>chasse au trésor</b> ! De ton siège, bien attaché, tu peux jouer à observer. Premier jeu, la <b>chasse aux panneaux</b> : choisis une famille, par exemple les triangles, et trouve cinq panneaux avant l'arrivée. Deuxième jeu, les <b>marques</b> : chacun choisit un logo et compte les voitures. Troisième jeu, le <b>panneau mystère</b> : quelqu'un décrit un panneau sans dire son nom, les autres devinent. Une règle est très importante : on parle <b>doucement</b> et on ne demande jamais au conducteur de regarder. C'est le <b>passager</b> qui joue, le conducteur <b>conduit</b>. Si tu as mal au cœur, lève les yeux, regarde loin devant et respire tranquillement. Et à la pause, on compte les points ! Le grand gagnant choisit le jeu suivant.",
+   "savais": "Regarder loin devant aide contre le mal de voiture : tes yeux et tes oreilles racontent alors la même chose à ton cerveau.",
+   "etapes": [
+    "Avant le prochain trajet, choisis ta mission : cinq triangles, trois ronds bleus ou un stop.",
+    "Joue au panneau mystère : décris la forme, la couleur et le dessin sans dire le nom.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un bingo de voyage avec neuf choses à repérer depuis la voiture, sans déranger le conducteur.",
+   "conseil": "Vous conduisez ? Ne participez pas aux recherches. Laissez un autre passager vérifier les réponses, ou comptez les points pendant la pause.",
+   "items": [
+    "Pendant le jeu, on reste bien attaché.",
+    "On demande au conducteur de tourner la tête pour regarder.",
+    "On parle doucement pour ne pas gêner le conducteur.",
+    "Regarder loin devant aide quand on a mal au cœur.",
+    "Le conducteur doit jouer en conduisant."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "De ton siège, bien attaché, cherche les triangles, les ronds et les carrés. Le passager joue, le conducteur conduit !",
+   "type": "vraifaux",
+   "num": 764,
+   "image": "assets/images/securite/cours-764.webp"
+  },
+  {
+   "chap": 162,
+   "titre": "Du vélo au permis de conduire",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Le permis, c'est loin ? Pas tant que ça : tu as déjà commencé !",
+   "apprendre": "Connaître les étapes qui mènent, année après année, au permis de conduire.",
+   "explication": "Le <b>permis de conduire</b> ne s'apprend pas en un jour. En France, tout commence à l'école primaire avec l'<b>APER</b>, une attestation qui montre que tu sais marcher, rouler et être passager prudemment. Au collège, tu passes l'<b>ASSR</b>, une attestation de sécurité routière : une en <b>cinquième</b>, une autre en <b>troisième</b>. Dès <b>14 ans</b>, on peut conduire un petit cyclomoteur avec le permis AM. Dès <b>15 ans</b>, on peut apprendre à conduire une voiture avec un adulte : c'est la <b>conduite accompagnée</b>. Il faut d'abord réussir le <b>code</b> : 40 questions avec des images, et au moins <b>35 bonnes réponses</b>. Ensuite vient l'examen de <b>conduite</b>, avec un inspecteur. Depuis 2024, on peut avoir le permis dès <b>17 ans</b>. En attendant, chaque trajet à pied, à vélo ou en voiture t'entraîne déjà !",
+   "savais": "Au code, on répond à quarante questions, et on a le droit de se tromper cinq fois.",
+   "etapes": [
+    "Dessine un chemin avec les étapes : APER, ASSR, code, conduite. Entoure celle où tu es.",
+    "Demande à un adulte de te raconter le jour où il a passé son permis.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une lettre à toi-même plus tard, pour le jour où tu passeras ton permis de conduire.",
+   "conseil": "Montrez votre permis et racontez votre examen, même les ratés. L'enfant comprend qu'apprendre prend du temps et que l'on peut recommencer.",
+   "items": [
+    "Le code comporte quarante questions.",
+    "On peut conduire une voiture seul à dix ans.",
+    "L'ASSR se passe au collège.",
+    "Il faut répondre juste à toutes les questions du code.",
+    "La conduite accompagnée est possible dès quinze ans."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "À pied, à vélo, puis au collège et au code : chaque étape te rapproche du permis. Et tu as déjà commencé !",
+   "type": "vraifaux",
+   "num": 765,
+   "image": "assets/images/securite/cours-765.webp"
+  }
+ ],
+ "reponses": {
+  "751": "Les panneaux de la route ressemblent à une grande famille où chacun a son habit.\n\n1. Le triangle au bord rouge dit : attention ! Un danger arrive, par exemple un virage ou des enfants qui sortent de l'école.\n2. Le rond rouge dit : non ! Ce qui est dessiné est interdit.\n3. Le rond bleu dit : fais-le ! La flèche ou le dessin montre ce qui est obligatoire.\n4. Le carré bleu dit : bon à savoir ! Il montre un parking, un arrêt de bus ou un passage piéton.\n\nVoici une phrase pour t'en souvenir : le triangle prévient, le rouge interdit, le bleu oblige, le carré renseigne.\n\nEt si tu vois un panneau à huit côtés, c'est le stop. Il est unique ! Demain, sur le chemin de l'école, essaie d'en trouver un de chaque sorte avec un adulte.",
+  "752": "Voici cinq devinettes de panneaux. Cache la réponse et fais jouer ta famille !\n\n1. Je suis une flèche tordue. Avec moi, on tourne le volant. Qui suis-je ? Le virage.\n2. Nous sommes deux, nous marchons, et nous avons peut-être un cartable. Qui sommes-nous ? Les enfants près d'une école.\n3. Je saute très haut et j'habite dans les bois. Qui suis-je ? Le cerf des animaux sauvages.\n4. Ma voiture laisse derrière elle deux traces qui zigzaguent. Qui suis-je ? La route glissante.\n5. Je ressemble à une petite barrière de jardin. Pourtant, je parle de trains. Qui suis-je ? Le passage à niveau avec barrières.\n\nÀ chaque réponse, le conducteur fait la même chose : il ralentit et il regarde bien. Tu peux en inventer d'autres avec les panneaux de la leçon.",
+  "753": "Voici trois panneaux pour ta chambre. Dessine-les dans un rond au bord rouge.\n\n1. Une chaussette toute seule. Il est interdit de laisser traîner une chaussette sans sa jumelle.\n2. Un pied qui écrase une brique de jeu. Il est interdit de laisser les briques par terre. Les pieds disent merci !\n3. Un tambour avec une lune. Il est interdit de faire du bruit quand quelqu'un dort.\n\nPour chaque panneau, dis pourquoi la règle existe. Une bonne règle protège quelqu'un ou aide à vivre ensemble. Sur la route, c'est pareil : le sens interdit évite que deux voitures se retrouvent nez à nez.\n\nDemande à ta famille quel panneau il faudrait ajouter dans la cuisine. Et n'oublie pas le panneau de fin d'interdiction : un rond blanc avec une barre noire !",
+  "754": "Voici un parcours de cinq panneaux bleus à construire dans le salon avec un adulte.\n\n1. Départ devant la porte. Pose une flèche qui va tout droit : on avance jusqu'au canapé.\n2. Devant le canapé, pose une flèche vers la droite : on tourne autour de la table.\n3. Près de la fenêtre, pose un rond avec un piéton : ici, on marche doucement.\n4. Ensuite, dessine un vélo : on fait semblant de pédaler sur place cinq fois.\n5. Enfin, pose deux flèches, une à gauche et une à droite. Le joueur choisit son chemin jusqu'à l'arrivée.\n\nPour les fabriquer, découpe des ronds dans du papier bleu et colle des dessins blancs. Celui qui oublie un panneau revient au départ. Et sur la vraie route, tu sauras tout de suite ce que le bleu demande.",
+  "755": "La famille Écureuil part voir la mer. Dans la petite voiture, chacun surveille les panneaux.\n\nAprès deux heures de route, Noisette crie : « Un carré avec des jeux ! » Maman prend la sortie. Les enfants grimpent, glissent et rient. Un autre panneau montre deux silhouettes : ouf, voilà les toilettes.\n\nUn peu plus loin, Gland repère des rayons noirs qui partent d'un point. C'est un point de vue ! La famille s'arrête et découvre toute la vallée. On voit même la mer, minuscule et brillante.\n\nEnfin, la voiture arrive en ville. Papa cherche un P blanc sur du bleu. « Parking à droite ! » annonce Noisette. La voiture est garée, tout le monde prend son sac.\n\n« Sans les panneaux, dit Gland, on aurait raté les jeux ! » Et toi, quel panneau cherches-tu en premier pendant un voyage ?",
+  "756": "Un matin, au bord de la route, deux panneaux discutent.\n\n« Moi, dit Stop, je suis le plus important ! Devant moi, tout le monde s'arrête, même le facteur, même la nuit. »\n« Moi, répond Cédez-le-passage, je suis plus souple. Si la route est libre, on ralentit, on regarde et on avance. »\n« Mais pourquoi es-tu la tête en bas ? » demande Stop.\n« Pour qu'on me reconnaisse de loin, même sous la neige. Et toi, pourquoi as-tu huit côtés ? »\n« Pour la même raison ! » s'amuse Stop.\n\nIls réfléchissent un moment. Là où l'on voit mal, il faut s'arrêter : c'est le travail de Stop. Là où l'on voit bien, il suffit de laisser passer : c'est le travail de Cédez-le-passage.\n\n« Alors, on est utiles tous les deux ! » disent-ils ensemble. Et une petite voiture, qui avait bien ralenti, leur fait un clin de phare.",
+  "757": "Dans la forêt, trois chemins se croisent au pied du grand chêne. Ce matin, Hérisson, Lapin et Castor arrivent tous ensemble, chacun sur sa trottinette.\n\n« Moi d'abord, je suis pressé ! » dit Lapin.\n« Non, moi, je suis le plus gros ! » dit Castor.\n\nHibou, sur sa branche, connaît la règle. « Être pressé ou être gros, cela ne compte pas. Regarde à ta droite. S'il y a quelqu'un, laisse-le passer. »\n\nLapin regarde : à sa droite, il y a Castor. Lapin attend. Castor regarde : à sa droite, il y a Hérisson. Castor attend. Hérisson regarde : à sa droite, le chemin est vide. Il passe ! Ensuite, Castor avance, puis Lapin.\n\nPersonne ne s'est cogné, et tout le monde est à l'heure. Essaie avec trois jouets sur une feuille : à chaque fois, demande qui est à droite.",
+  "758": "Bienvenue au rond-point du Grand Jardin ! Un artiste y a planté un arrosoir géant, haut comme une maison. Autour, des milliers de fleurs changent de couleur à chaque saison.\n\nVoici comment on le visite en voiture.\n\n1. On approche doucement. Un triangle avec trois flèches qui tournent prévient les conducteurs.\n2. On regarde à gauche, car les voitures de l'anneau arrivent de là. On les laisse passer.\n3. Quand la place est libre, on entre et on tourne autour de l'arrosoir.\n4. On compte les sorties : une, deux, trois. Juste après la deuxième, le conducteur met son clignotant à droite.\n5. On sort à la troisième.\n\nEt si l'on veut admirer l'arrosoir encore une fois ? On refait un tour ! Dessine à ton tour ce que tu mettrais au milieu de ton rond-point.",
+  "759": "As-tu déjà couru en chaussettes sur du carrelage ? Quand tu veux t'arrêter, tu glisses ! Une voiture vit la même chose sur une route mouillée.\n\nQuand la route est sèche, les pneus s'accrochent bien au sol. Les freins ralentissent les roues, et la voiture s'arrête. Quand il pleut, une fine couche d'eau se glisse entre les pneus et la route. Les pneus s'accrochent moins bien. La voiture continue donc plus loin avant de s'arrêter.\n\nC'est pour cela que les pneus ont des rainures, ces petits sillons creusés dans le caoutchouc. Ils chassent l'eau sur les côtés.\n\nQue fait le conducteur quand il pleut ? Il roule moins vite, il laisse plus d'espace devant lui et il allume ses feux. Et toi, à pied, tu attends que les voitures soient bien arrêtées avant de traverser.",
+  "760": "Voici une petite chanson à chanter avant de partir. Tu peux taper dans tes mains à chaque « clic ».\n\nJe grimpe sur mon siège, je suis bien installé,\nClic, clic, clic, ma ceinture est attachée !\nSur mon épaule, bien à plat, sans être tournée,\nClic, clic, clic, le voyage peut commencer !\n\nAprès la chanson, fais ton tour de chef : regarde si chaque personne a bien fait « clic », même le conducteur, même mamie. Vérifie aussi que ta ceinture n'est pas tordue et qu'elle passe sur ton épaule.\n\nSi ton manteau est très gros, demande à un adulte de l'ouvrir ou de l'enlever : la ceinture sera plus près de ton corps et te tiendra mieux. Et si quelque chose te gêne, dis-le avant le départ, pas pendant que la voiture roule.",
+  "761": "Voici un plan pour un voyage de cinq heures. On part à neuf heures, bien reposés.\n\n1. De neuf heures à dix heures et demie : on roule. Jeu calme : trouver tous les panneaux ronds.\n2. Pause de vingt minutes : on boit, on court un peu, on va aux toilettes.\n3. Jusqu'à midi et demi : on roule. Jeu calme : reconnaître les marques des voitures.\n4. Grande pause d'une heure : pique-nique et aire de jeux. Le conducteur se repose.\n5. Jusqu'à quinze heures : on roule. Jeu calme : raconter une histoire chacun son tour.\n6. Petite pause, puis dernière demi-heure de route.\n\nÀ chaque départ, on vérifie les ceintures. Et si le conducteur bâille ou se frotte les yeux, on s'arrête plus tôt que prévu. Arriver un peu en retard, ce n'est pas grave du tout.",
+  "762": "Une minute de conduite en ville, c'est comme une danse très précise.\n\nDix secondes. Les yeux regardent loin devant. Un triangle annonce une école. Le pied droit quitte l'accélérateur, la voiture ralentit.\nVingt secondes. Un regard dans le rétroviseur du milieu : quelqu'un suit, mais il est loin. Tout va bien.\nTrente secondes. Des enfants attendent au passage piéton. Le pied appuie doucement sur le frein. La voiture s'arrête.\nQuarante secondes. Les enfants ont traversé. Les yeux vérifient à droite, à gauche, puis la voiture repart.\nCinquante secondes. Il faut tourner à droite. Rétroviseur, clignotant, tête tournée pour voir l'angle mort : un vélo passe. On l'attend.\nSoixante secondes. Les mains tournent le volant. La voiture est dans la bonne rue.\n\nEn une minute, les yeux ont regardé partout. Voilà pourquoi un passager calme est si précieux !",
+  "763": "Voici une marque inventée : Nuagia !\n\n1. Son logo est un petit nuage rond avec deux roues dessous. On le reconnaît de très loin.\n2. Elle est née en Bretagne, au bord de la mer, dans un ancien atelier de bateaux.\n3. Son premier modèle s'appelle Brise. C'est une petite voiture ronde, facile à garer.\n4. Le deuxième s'appelle Tempête. Elle est grande, pour les familles qui emmènent beaucoup de bagages.\n5. Le troisième s'appelle Arc-en-ciel. Chaque portière a une couleur différente !\n\nPour créer la tienne, choisis d'abord une forme simple. Les meilleurs logos se dessinent en quelques traits : un losange, une étoile, des anneaux. Trouve ensuite un nom facile à dire. Enfin, donne un prénom à chaque modèle. Dessine tout sur une feuille, et présente ta marque à ta famille comme au salon de l'auto !",
+  "764": "Voici un bingo de voyage. Recopie les neuf cases sur une feuille, trois par trois, avant de partir.\n\nPremière ligne : un triangle, un rond bleu, un stop.\nDeuxième ligne : une vache ou un cheval dans un pré, une voiture rouge, un pont.\nTroisième ligne : un carré avec une tasse, un camion plus long que trois voitures, le nom d'une ville.\n\nQuand tu vois une chose, fais une croix dans la case. Trois croix en ligne ? Dis « bingo » d'une voix douce, sans crier. Le conducteur n'a pas besoin de regarder : c'est un autre passager qui vérifie.\n\nTu peux jouer avec un frère, une sœur ou tout seul. Au retour, change trois cases : un éléphant sur un camion de cirque, qui sait ? Et si tu as mal au cœur, pose ta feuille et regarde loin devant.",
+  "765": "Bonjour, moi du futur !\n\nAujourd'hui, tu passes ton permis de conduire. Tu as peut-être un peu peur, et c'est normal. Souviens-toi : quand nous avions dix ans, nous connaissions déjà les triangles, les ronds rouges et les ronds bleus. Nous savions nous arrêter au stop sur notre vélo.\n\nRespire. Attache ta ceinture. Règle ton siège et tes rétroviseurs. Regarde loin devant. Si tu fais une erreur, ne t'arrête pas d'y croire : beaucoup de gens réussissent la deuxième fois.\n\nEt quand tu auras ton permis, n'oublie pas tes promesses : jamais de téléphone au volant, une pause toutes les deux heures, et beaucoup de patience avec les vélos et les piétons. Tu as été l'un d'eux !\n\nBonne route,\ntoi, à dix ans.\n\nGlisse ta lettre dans une enveloppe et demande à un adulte de la garder."
+ }
+}

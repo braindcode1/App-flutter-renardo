@@ -9130,6 +9130,186 @@
    "nom": "Radistar"
   }
  },
+ "751": {
+  "animal": "Pie",
+  "nom": "Formette",
+  "pouvoir": "Œil des formes",
+  "effet": "C",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Panonette"
+  }
+ },
+ "752": {
+  "animal": "Faon",
+  "nom": "Prudencio",
+  "pouvoir": "Oreilles en alerte",
+  "effet": "D",
+  "fiche": "faon",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Alertino"
+  }
+ },
+ "753": {
+  "animal": "Sanglier",
+  "nom": "Halterou",
+  "pouvoir": "Barrière rouge",
+  "effet": "B",
+  "fiche": "sanglier",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Nonradi"
+  }
+ },
+ "754": {
+  "animal": "Mouette",
+  "nom": "Flécheline",
+  "pouvoir": "Cap tout droit",
+  "effet": "V",
+  "fiche": "mouette",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Flèchille"
+  }
+ },
+ "755": {
+  "animal": "Pigeon",
+  "nom": "Repérou",
+  "pouvoir": "Bonne adresse",
+  "effet": "S",
+  "fiche": "pigeon",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Informix"
+  }
+ },
+ "756": {
+  "animal": "Hérisson",
+  "nom": "Stopinou",
+  "pouvoir": "Arrêt net",
+  "effet": "D",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Stopomate"
+  }
+ },
+ "757": {
+  "animal": "Âne",
+  "nom": "Droitou",
+  "pouvoir": "Après toi",
+  "effet": "C",
+  "fiche": "ane",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Aprevous"
+  }
+ },
+ "758": {
+  "animal": "Escargot",
+  "nom": "Tournelot",
+  "pouvoir": "Spirale magique",
+  "effet": "X",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Giratouille"
+  }
+ },
+ "759": {
+  "animal": "Lièvre",
+  "nom": "Freinette",
+  "pouvoir": "Glissade contrôlée",
+  "effet": "V",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Dérapane"
+  }
+ },
+ "760": {
+  "animal": "Kangourou",
+  "nom": "Clicpoche",
+  "pouvoir": "Poche bien fermée",
+  "effet": "B",
+  "fiche": "kangourou",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Ceinturine"
+  }
+ },
+ "761": {
+  "animal": "Cigogne",
+  "nom": "Longuevoie",
+  "pouvoir": "Grand voyage",
+  "effet": "V",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Autoperge"
+  }
+ },
+ "762": {
+  "animal": "Chouette",
+  "nom": "Rétrovise",
+  "pouvoir": "Vue tout autour",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Volantine"
+  }
+ },
+ "763": {
+  "animal": "Paon",
+  "nom": "Logorel",
+  "pouvoir": "Mille signatures",
+  "effet": "P",
+  "fiche": "paon",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Logorange"
+  }
+ },
+ "764": {
+  "animal": "Perroquet",
+  "nom": "Copilou",
+  "pouvoir": "Jumelles de voyage",
+  "effet": "S",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Bingorin"
+  }
+ },
+ "765": {
+  "animal": "Chamois",
+  "nom": "Diplomontagne",
+  "pouvoir": "Dernière marche",
+  "effet": "R",
+  "fiche": "chamois",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Permiana"
+  }
+ },
  "fiches": {
   "chouette": [
    "Forêts et vieux arbres creux",
