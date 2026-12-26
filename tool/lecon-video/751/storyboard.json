@@ -1,0 +1,266 @@
+{
+ "num": 751,
+ "titre": "Les formes des panneaux",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-751.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 751",
+   "texte": "Bonjour ! Un panneau parle sans dire un mot. Regarde sa forme : elle te dit déjà presque tout ! C'est parti !",
+   "image": "assets/images/securite/cours-751.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 3.0500000000000003,
+     "texte": "Les formes des panneaux"
+    },
+    {
+     "type": "badge",
+     "au": 3.35,
+     "texte": "Sans dire un mot",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Danger, interdit, obligatoire",
+   "texte": "Triangle, danger. Rond rouge, interdit. Rond bleu, obligatoire.",
+   "image": "route-751-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le carré renseigne",
+   "texte": "Carré bleu, renseignement. Tu connais déjà les quatre familles !",
+   "image": "assets/images/securite/cours-751.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Renseignement",
+       1.02
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Dans presque tous les pays du monde, le panneau stop a huit côtés.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🛑",
+     "texte": "Huit côtés"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Le cédez le passage est un triangle posé sur sa pointe : il est facile à reconnaître. En voiture, choisis une forme, et cherche-la tout le long du chemin !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.56,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🔻",
+     "texte": "Sur la pointe",
+     "fin": 4.56
+    },
+    {
+     "type": "fait",
+     "au": 4.76,
+     "emoji": "🔍",
+     "texte": "Cherche une forme"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un rond rouge veut dire que c'est obligatoire.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Un triangle au bord rouge annonce un danger.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Triangle, danger. Rond rouge, interdit. Rond bleu, obligatoire. Carré bleu, renseignement. Tu connais déjà les quatre familles !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.4,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-751-2",
+       "texte": "Danger, interdit, obligatoire",
+       "detail": "Sans dire un mot",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-751.webp",
+       "texte": "Le carré renseigne",
+       "detail": "Renseignement",
+       "au": 3.45
+      },
+      {
+       "emoji": "🛑",
+       "texte": "Le savais-tu ?",
+       "detail": "Huit côtés",
+       "au": 5.6
+      },
+      {
+       "emoji": "🔻",
+       "texte": "Et aussi",
+       "detail": "Sur la pointe",
+       "au": 7.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-751.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

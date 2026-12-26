@@ -29,6 +29,7 @@ P_V = [(190, 810), (540, 810), (890, 810), (715, 1090), (365, 1090), (190, 1370)
 if __name__ == '__main__':
     import eleves as E
     from eleves import A, F, D, CADRE, tt
+    if not os.path.exists(D + 'mots.json'): open(D + 'mots.json', 'w').write('[]')   # eleves_vertical.py le lit ; ses mots sont remplacés juste après
     src = open(os.path.dirname(os.path.abspath(__file__)) + '/eleves_vertical.py').read(); V = {}; exec(src[:src.index('\n# ')], V)
     M = json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/fil-voix.json'))
     def mots(f, de, a, inst, fin): V['MOTS'][:] = [(m, t) for m, t in M[f] if de <= t + .05 < a]; return V['groupes'](-1, 99, inst, fin)

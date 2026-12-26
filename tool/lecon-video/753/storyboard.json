@@ -1,0 +1,270 @@
+{
+ "num": 753,
+ "titre": "C'est interdit !",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-753.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 753",
+   "texte": "Bonjour ! Un rond rouge, c'est comme un « non » poli. Que défend-il de faire ? C'est parti !",
+   "image": "assets/images/securite/cours-753.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.0700000000000003,
+     "texte": "C'est interdit !"
+    },
+    {
+     "type": "badge",
+     "au": 2.37,
+     "texte": "Un « non » poli",
+     "x": 0.322,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Rond rouge, interdit",
+   "texte": "Un rond avec du rouge, c'est une interdiction.",
+   "image": "route-753-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Regarde le dessin",
+   "texte": "Sens interdit, vitesse à ne pas dépasser, vélos interdits : regarde le dessin !",
+   "image": "assets/images/securite/cours-753.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Sens interdit",
+       0.145
+      ],
+      [
+       "Vélos interdits",
+       2.765
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le sens interdit est rouge et blanc dans toute l'Europe, même en vacances !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌍",
+     "texte": "Partout en Europe"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Un nombre dans un rond rouge, c'est la vitesse à ne jamais dépasser. Ces règles ne sont pas là pour embêter : elles évitent que l'on se cogne.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.74,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "5️⃣",
+     "texte": "Jamais plus vite",
+     "fin": 3.74
+    },
+    {
+     "type": "fait",
+     "au": 3.94,
+     "emoji": "🛡️",
+     "texte": "Elles protègent"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un vélo dans un rond au bord rouge veut dire que les vélos doivent passer.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Un rond rouge avec une barre blanche est un sens interdit.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Un rond avec du rouge, c'est une interdiction. Sens interdit, vitesse à ne pas dépasser, vélos interdits : regarde le dessin !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.54,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-753-2",
+       "texte": "Rond rouge, interdit",
+       "detail": "Un « non » poli",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-753.webp",
+       "texte": "Regarde le dessin",
+       "detail": "Sens interdit, Vélos interdits",
+       "au": 3.02
+      },
+      {
+       "emoji": "🌍",
+       "texte": "Le savais-tu ?",
+       "detail": "Partout en Europe",
+       "au": 4.74
+      },
+      {
+       "emoji": "5️⃣",
+       "texte": "Et aussi",
+       "detail": "Jamais plus vite",
+       "au": 6.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-753.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

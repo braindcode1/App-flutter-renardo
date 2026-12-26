@@ -285,7 +285,6 @@ void main() {
       // pas encore enregistrées : la phrase reste écrite, en silence. À retirer d’ici dès que l’enregistrement est posé.
       const aEnregistrer = {
         "Bravo !",
-        "Que veut dire ce panneau ?",
       };
       expect(aEnregistrer.where((t) => index.containsValue(t) || !phrases.containsKey(t)), isEmpty, reason: 'liste à raccourcir');
       for (final MapEntry(key: texte, value: jeu) in phrases.entries) {

@@ -17,25 +17,26 @@
 Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application montre « Bientôt ».
 1. Neuf clips (`tool/clips/clips.mjs`, un rendu par `CLIP=<id>`) : rendre, regarder, compresser (crf 27, faststart), déposer sur le site dans
    `src/assets/musique/clip-<id>.mp4`, ajouter taille et sha256 dans `musique.json` (site et application), publier le site.
-2. Brochure (31 pages) et grande vidéo de présentation (6 min 04) : faites et sur le site, avec toutes les nouveautés. Reste l'auto-école,
-   voir la partie suivante.
+2. Brochure (31 pages) et grande vidéo de présentation (6 min 04) : faites et sur le site, avec toutes les nouveautés. La suite est
+   dans la partie « Auto-école : faite ».
 3. Miamonde, saison 2 : 30 épisodes à rendre (`tool/serie/episodes/m02eNN.mjs`), génériques, affiches, catalogue.
 4. Jeux IA : `tool/riko/lots/tutos.txt` et `papier.txt` contiennent les quatre jeux ; les ateliers `tutos-riko.yml` et `papier-riko.yml` partent à la
    fusion. Ensuite : `assets/data/tutos-jeux.json`, écrans et site.
 
 ## Auto-école : faite
-- Brochure de 33 pages et vidéo de 6 min 25 : une journée à l'école de Riko en sept étapes (8 h en classe, 10 h la récré, midi à table, 14 h l'aventure,
+- Brochure de 34 pages et vidéo de 6 min 44 : une journée à l'école de Riko en sept étapes (8 h en classe, 10 h la récré, midi à table, 14 h l'aventure,
   16 h les cartes, le soir en famille, toute l'année). Riko avance sur un chemin, au bas de chaque page et de chaque image. Une seule de chaque, sur le site.
-  L'auto-école tient en une page et 12 s ; carnets, cahiers et grand livre ne passent qu'une fois. Pour ajouter une nouveauté : la mettre dans son étape
+  L'auto-école tient en une page et 12 s, la bibliothèque de Riko en une page et 15 s (« Bientôt » tant que ses livres ne sont pas dans l'application) ; carnets, cahiers et grand livre ne passent qu'une fois. Pour ajouter une nouveauté : la mettre dans son étape
   (`SUITE` et `Q` de `tool/carnets/brochure-video/fil_monter.py`, `ORDRE` de `fil_pdf.py`), jamais à la fin.
 - Livre du code, cahiers de vacances, lecture à l'écran, clip « Permis de Riko », tutoriels des jeux de la route : faits, films sur le site.
-- Restent les voix : 312 phrases dans `tool/voix/a-enregistrer.json`, à enregistrer avec l'accord de Mika quand les crédits sont rechargés,
-  puis les vidéos des leçons 751 à 765.
+- Voix : les 312 phrases de la route sont enregistrées (Simon, `eleven_v4`), dans `assets/voix`. Rien à régénérer.
+  Vidéos des leçons 751 à 765 : scénarios et voix faits par `tool/permis/videos.py` (textes dans `videos.txt`), montées par « Leçons du monde »
+  (`lots-profs/route.txt`) ; les regarder, les mettre en ligne, puis relancer `tool/riko/liste-videos.py`.
 - À voir avant l'envoi sur Google Play : les logos des marques de voitures (marques déposées).
 - Animations à réutiliser : `tool/campagne/kit/animations.js` et `animations.json`, aperçus par `tool/campagne/apercus-animations.cjs`,
   visibles sur `/agenda/animations`. Toute nouvelle animation s'ajoute là, puis se copie dans `public/kit-video/` du site.
 
-## Auto-école : une seule vidéo TikTok et une seule brochure (pour l'agent de l'auto-école)
+## Auto-école : une seule vidéo TikTok et une seule brochure (consigne d'origine, faite ; gardée pour les règles)
 Demande de Mika : la grande vidéo de présentation reste **la seule vidéo TikTok complète**, et la brochure **la seule brochure complète**.
 L'auto-école s'ajoute dedans ; on ne publie pas de deuxième vidéo ni de deuxième brochure.
 

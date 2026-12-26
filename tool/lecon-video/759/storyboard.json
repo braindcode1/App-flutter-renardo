@@ -1,0 +1,266 @@
+{
+ "num": 759,
+ "titre": "La vitesse et l'arrêt",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-759.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 759",
+   "texte": "Bonjour ! Même le meilleur conducteur ne peut pas s'arrêter d'un coup. Pourquoi ? C'est parti !",
+   "image": "assets/images/securite/cours-759.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.0700000000000003,
+     "texte": "La vitesse et l'arrêt"
+    },
+    {
+     "type": "badge",
+     "au": 2.37,
+     "texte": "Pas d'un coup",
+     "x": 0.342,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Vite, c'est plus long",
+   "texte": "Une voiture ne s'arrête jamais d'un coup. Plus elle va vite, plus il lui faut de place.",
+   "image": "route-759-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Jamais juste devant",
+   "texte": "Alors, on ne traverse jamais juste devant elle.",
+   "image": "assets/images/securite/cours-759.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Jamais devant",
+       1.98
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Quand on roule deux fois plus vite, il faut quatre fois plus de place pour freiner.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "4️⃣",
+     "texte": "Quatre fois plus long"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Le conducteur met environ une seconde à réagir, et pendant ce temps, la voiture avance. Sur une route mouillée, il faut encore plus de place pour s'arrêter.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.79,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "⏱️",
+     "texte": "Une seconde",
+     "fin": 4.79
+    },
+    {
+     "type": "fait",
+     "au": 4.99,
+     "emoji": "🌧️",
+     "texte": "Encore plus long"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "À 50, une voiture s'arrête sur la même distance qu'à 30.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Sur une route mouillée, il faut plus de place pour s'arrêter.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Une voiture ne s'arrête jamais d'un coup. Plus elle va vite, plus il lui faut de place. Alors, on ne traverse jamais juste devant elle.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.38,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-759-2",
+       "texte": "Vite, c'est plus long",
+       "detail": "Pas d'un coup",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-759.webp",
+       "texte": "Jamais juste devant",
+       "detail": "Jamais devant",
+       "au": 2.94
+      },
+      {
+       "emoji": "4️⃣",
+       "texte": "Le savais-tu ?",
+       "detail": "Quatre fois plus long",
+       "au": 4.58
+      },
+      {
+       "emoji": "⏱️",
+       "texte": "Et aussi",
+       "detail": "Une seconde",
+       "au": 6.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-759.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}
