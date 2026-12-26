@@ -20,6 +20,8 @@ class Eleve extends Personnage {
   final int pull;
   final bool lunettes;
 
+  bool get fille => role == 'Une élève';
+
   @override
   String get image => 'assets/eleves/$id.webp';
 

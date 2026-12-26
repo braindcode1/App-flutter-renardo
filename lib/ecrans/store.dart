@@ -5,7 +5,9 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/atelier.dart';
 import '../data/contenu.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
 import '../jeux/logiques.dart';
@@ -19,6 +21,7 @@ import 'cantine.dart';
 import 'cooperation.dart';
 import 'fiche_jeu.dart';
 import 'recre.dart';
+import 'scolarite.dart';
 
 const _gris = Color(0xFF5B6575);
 const _trait = Color(0xFFDDE1E8);
@@ -86,7 +89,11 @@ class StoreJeux extends StatefulWidget {
 
 class _StoreJeuxState extends State<StoreJeux> {
   _Vue vue = _Vue.pourToi;
-  FiltresStore f = const FiltresStore();
+  late NiveauScolaire? niveau = widget.progres.niveauScolaire;
+  late FiltresStore f = _sesJeux;
+
+  /// « Tous les jeux » commence par ceux de sa classe ; « Tout afficher » montre les autres.
+  FiltresStore get _sesJeux => FiltresStore(classe: niveau?.classe);
   final recherche = TextEditingController();
   final defile = ScrollController();
   MesJeux? mesJeux;
@@ -97,13 +104,25 @@ class _StoreJeuxState extends State<StoreJeux> {
   @override
   void initState() {
     super.initState();
+    progres.addListener(_changement);
     MesJeux.charger().then((m) {
       if (mounted) setState(() => mesJeux = m);
     });
   }
 
+  /// Un autre enfant, ou une autre classe : le magasin se range pour elle.
+  void _changement() {
+    if (progres.niveauScolaire == niveau) return;
+    setState(() {
+      niveau = progres.niveauScolaire;
+      f = _sesJeux;
+      recherche.clear();
+    });
+  }
+
   @override
   void dispose() {
+    progres.removeListener(_changement);
     recherche.dispose();
     defile.dispose();
     super.dispose();
@@ -246,15 +265,19 @@ class _StoreJeuxState extends State<StoreJeux> {
   // ---- « Pour toi » : la vitrine
 
   List<Widget> _vitrine() {
-    final ouverts = [for (final j in jeux) if (progres.ouvert(j, contenu)) j];
+    // les jeux de sa classe, et ceux qui ne suivent aucune leçon ; sans classe choisie, tous
+    final classe = niveau?.classe, siens = [for (final j in jeux) if (classe == null || (classeDuJeu(j, contenu) ?? classe) == classe) j];
+    final rayons = [for (final (ile, liste) in jeuxParIle(contenu)) if ([for (final j in liste) if (siens.contains(j)) j] case final l when l.isNotEmpty) (ile, l)];
+    final ouverts = [for (final j in siens) if (progres.ouvert(j, contenu)) j];
     final joues = [for (final j in ouverts) if (progres.etoilesJeu(j.id) > 0) j];
     final prets = [for (final j in ouverts) if (progres.etoilesJeu(j.id) == 0) j];
-    final fermes = [for (final j in jeux) if (!ouverts.contains(j)) j];
+    final fermes = [for (final j in siens) if (!ouverts.contains(j)) j];
     // à la une : des jeux prêts, puis un jeu de quelques matières différentes
-    final une = <Jeu>[...prets.take(2), for (final (_, l) in jeuxParIle(contenu)) ?l.where((j) => !prets.take(2).contains(j) && j.activite != null).firstOrNull].take(6).toList();
+    final une = <Jeu>[...prets.take(2), for (final (_, l) in rayons) ?l.where((j) => !prets.take(2).contains(j) && j.activite != null).firstOrNull].take(6).toList();
     final videos = [for (final j in [...prets, ...fermes, ...joues]) if (contenu.tutos.containsKey(j.id)) j];
     Widget b(Widget w) => SliverToBoxAdapter(child: w);
     return [
+      if (classe != null) b(_BandeauClasse(niveau: niveau!, nombre: jeux.where((j) => classeDuJeu(j, contenu) == classe).length, onTap: () => _montrer(_Vue.tous, _sesJeux))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: BandeauCreer(progres: progres))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteRecre(progres: progres))),
       b(Padding(padding: const EdgeInsets.fromLTRB(14, 14, 14, 0), child: CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n)))),
@@ -287,10 +310,11 @@ class _StoreJeuxState extends State<StoreJeux> {
           child: ListView.builder(scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 14), itemCount: videos.length.clamp(0, 12), itemBuilder: (_, i) => Padding(padding: const EdgeInsets.only(right: 12), child: SizedBox(width: 262, child: CarteVideo(jeu: videos[i], contenu: contenu, petite: true, onTap: () => _ouvrir(videos[i], video: true))))),
         )),
       ],
-      for (final (ile, liste) in jeuxParIle(contenu)) ...[
-        b(TitreRang(nomMatiere(ile), icone: ile.icone, couleur: ile.couleur, plus: liste.length > 3 ? () => _montrer(_Vue.tous, FiltresStore(ile: ile)) : null)),
+      for (final (ile, liste) in rayons) ...[
+        b(TitreRang(nomMatiere(ile), icone: ile.icone, couleur: ile.couleur, plus: liste.length > 3 || classe != null ? () => _montrer(_Vue.tous, FiltresStore(ile: ile)) : null)),
         b(RangJeux(jeux: liste, contenu: contenu, progres: progres, onJeu: _ouvrir)),
       ],
+      if (classe != null) b(Padding(padding: const EdgeInsets.fromLTRB(14, 20, 14, 0), child: OutlinedButton.icon(key: const Key('jeux-toutes-classes'), icon: const Icon(Icons.apps_rounded), label: Text('Voir les ${jeux.length} jeux de toutes les classes'), onPressed: () => _montrer(_Vue.tous, const FiltresStore())))),
     ];
   }
 
@@ -778,6 +802,41 @@ class _Filtre extends StatelessWidget {
                   if (liste) Icon(Icons.arrow_drop_down_rounded, color: actif ? Colors.white : Couleurs.encre),
                 ]),
               ),
+            ),
+          ),
+        ),
+      );
+}
+
+/// Les jeux de sa classe, d'un appui.
+class _BandeauClasse extends StatelessWidget {
+  const _BandeauClasse({required this.niveau, required this.nombre, required this.onTap});
+  final NiveauScolaire niveau;
+  final int nombre;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(14, 14, 14, 0),
+        child: Material(
+          color: couleurDeClasse(niveau),
+          borderRadius: BorderRadius.circular(22),
+          child: InkWell(
+            key: const Key('jeux-de-ma-classe'),
+            borderRadius: BorderRadius.circular(22),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(14, 10, 10, 10),
+              child: Row(children: [
+                const Icon(Icons.school_rounded, color: Colors.white, size: 34),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text('Mes jeux de ${niveau.nom}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 21, height: 1.1, color: Colors.white)),
+                    Text('$nombre jeux avec tes leçons', style: const TextStyle(fontWeight: FontWeight.w700, color: Colors.white)),
+                  ]),
+                ),
+                const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 32),
+              ]),
             ),
           ),
         ),

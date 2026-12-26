@@ -4,12 +4,18 @@ import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/matieres.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../widgets/cartes_a_gagner.dart';
+import '../widgets/anim.dart' show GrosBouton;
 import '../widgets/communs.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/ecouter.dart' show EcouterClips;
 import 'activite.dart';
+import 'livre.dart' show EcranMatiere;
+import 'scolarite.dart';
 
 /// Ma classe : les cours de chaque classe, et le total des devoirs faits, compté en étoiles.
 class Classes extends StatelessWidget {
@@ -33,6 +39,7 @@ class Classes extends StatelessWidget {
       for (final c in classes)
         if (c.lecons(contenu).isNotEmpty) c,
     ];
+    if (progres.niveauScolaire case final niveau?) return _maClasse(context, niveau, ouvertes);
     final toutes = [for (final c in ouvertes) ...c.lecons(contenu)];
     return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
@@ -62,6 +69,60 @@ class Classes extends StatelessWidget {
               const SizedBox(height: 10),
             ],
           ],
+      ],
+    ));
+  }
+
+  /// La classe de l'enfant d'abord, matière par matière ; puis celles d'avant, et celles d'après.
+  Widget _maClasse(BuildContext context, NiveauScolaire niveau, List<Classe> ouvertes) {
+    final t = Theme.of(context).textTheme, couleur = couleurDeClasse(niveau), lecons = niveau.lecons(contenu), suivante = progres.prochaineLecon(contenu);
+    final siennes = [
+      for (final m in matieres)
+        if ([for (final a in m.activites(contenu)) if (a.ageMin == niveau.age) a] case final l when l.isNotEmpty) (m, l),
+    ];
+    List<Widget> autres(String titre, String texte, List<NiveauScolaire> liste) => [
+      if (liste.isNotEmpty) ...[
+        const SizedBox(height: 22),
+        Text(titre, style: t.titleLarge),
+        Text(texte, style: const TextStyle(fontWeight: FontWeight.w600)),
+        const SizedBox(height: 8),
+        for (final n in liste) ...[
+          _TuileClasse(classe: n.classe, lecons: n.lecons(contenu), couleur: couleurDeClasse(n), clair: Color.lerp(couleurDeClasse(n), Colors.white, .85)!, progres: progres, ouvrir: () => _ouvrir(context, n.classe)),
+          const SizedBox(height: 10),
+        ],
+      ],
+    ];
+    return Colonne(child: ListView(
+      padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+      children: [
+        Row(children: [Expanded(child: Text('Ma classe : ${niveau.classe.libelle}', style: t.headlineLarge!.copyWith(color: couleur))), const EcouterClips(['visite-defi'])]),
+        CartePassage(contenu: contenu, progres: progres, versClasse: () {}),
+        const SizedBox(height: 14),
+        Score(titre: 'Mes devoirs de ${niveau.nom}', lecons: lecons, progres: progres, pose: 'eleve-livre', couleur: couleur),
+        const SizedBox(height: 14),
+        CarteDefi(contenu: contenu, progres: progres),
+        const SizedBox(height: 14),
+        GrosBouton(
+          key: const Key('continuer-classe'),
+          texte: lecons.any((a) => progres.faite(a.num)) ? 'Continuer' : 'Commencer',
+          sousTexte: suivante.titre,
+          icone: Icons.play_circle_fill_rounded,
+          hauteur: 86,
+          couleur: couleur,
+          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante))),
+        ),
+        const SizedBox(height: 22),
+        Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+          Expanded(child: Text('Mes matières', style: t.titleLarge)),
+          TextButton(key: Key('classe-${niveau.classe.court}'), onPressed: () => _ouvrir(context, niveau.classe), child: Text('Les ${lecons.length} cours', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16))),
+        ]),
+        const SizedBox(height: 4),
+        for (final (m, l) in siennes) ...[
+          _TuileMatiere(matiere: m, lecons: l, progres: progres, ouvrir: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranClasse(contenu: contenu, progres: progres, classe: niveau.classe, matiere: m)))),
+          const SizedBox(height: 8),
+        ],
+        ...autres('Mes classes d\'avant', 'Pour réviser quand tu veux.', progres.classesAvant.reversed.toList()),
+        ...autres('Les classes d\'après', 'Trop facile ? Va voir plus loin.', progres.classesApres),
       ],
     ));
   }
@@ -155,6 +216,39 @@ class _TuileClasse extends StatelessWidget {
   }
 }
 
+/// Une matière de sa classe : son icône, ses cours faits, ses étoiles.
+class _TuileMatiere extends StatelessWidget {
+  const _TuileMatiere({required this.matiere, required this.lecons, required this.progres, required this.ouvrir});
+  final Matiere matiere;
+  final List<Activite> lecons;
+  final Progres progres;
+  final VoidCallback ouvrir;
+
+  @override
+  Widget build(BuildContext context) {
+    final faites = lecons.where((a) => progres.faite(a.num)).length;
+    return Carte(
+      key: Key('ma-matiere-${matiere.id}'),
+      padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
+      onTap: ouvrir,
+      child: Row(children: [
+        CircleAvatar(radius: 24, backgroundColor: matiere.couleur, child: Icon(matiere.icone, color: Colors.white, size: 26)),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(matiere.titre, style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 4),
+            ClipRRect(borderRadius: BorderRadius.circular(8), child: LinearProgressIndicator(value: faites / lecons.length, minHeight: 9, color: matiere.couleur, backgroundColor: matiere.clair)),
+          ]),
+        ),
+        const SizedBox(width: 12),
+        if (faites == lecons.length) const Icon(Icons.check_circle_rounded, color: Couleurs.vert) else Text('$faites / ${lecons.length}', style: TextStyle(fontWeight: FontWeight.w800, color: matiere.couleur)),
+        Icon(Icons.chevron_right_rounded, color: matiere.couleur, size: 28),
+      ]),
+    );
+  }
+}
+
 /// Barre de progression arrondie.
 class Jauge extends StatelessWidget {
   const Jauge({super.key, required this.valeur, required this.couleur, this.hauteur = 10});
@@ -232,7 +326,10 @@ class Score extends StatelessWidget {
 
 /// Les cours d'une classe, rangés par matière, avec le score de la classe.
 class EcranClasse extends StatefulWidget {
-  const EcranClasse({super.key, required this.contenu, required this.progres, required this.classe});
+  const EcranClasse({super.key, required this.contenu, required this.progres, required this.classe, this.matiere});
+
+  /// Seulement cette matière de la classe.
+  final Matiere? matiere;
   final Contenu contenu;
   final Progres progres;
   final Classe classe;
@@ -248,13 +345,14 @@ class _EcranClasseState extends State<EcranClasse> {
 
   Widget _page(BuildContext context, Widget? _) {
     final t = Theme.of(context).textTheme;
-    final (couleur, clair) = couleursDe(widget.classe);
-    final lecons = widget.classe.lecons(widget.contenu);
+    final m = widget.matiere, deMatiere = m == null ? null : {for (final a in m.activites(widget.contenu)) a.num};
+    final (couleur, clair) = m == null ? couleursDe(widget.classe) : (m.couleur, m.clair);
+    final lecons = [for (final a in widget.classe.lecons(widget.contenu)) if (deMatiere?.contains(a.num) ?? true) a];
     final p = widget.progres;
     final album = Album(widget.contenu, p);
     final visibles = lecons.where((a) => filtre == 0 || (filtre == 1) != p.faite(a.num)).toList();
     final chapitres = {for (final c in widget.contenu.chapitres) c.n: c};
-    final matieres = {for (final m in widget.contenu.matieres) m.id: m};
+    final salles = {for (final m in widget.contenu.matieres) m.id: m};
     final groupes = <String, List<Activite>>{};
     for (final a in visibles) {
       groupes.putIfAbsent(chapitres[a.chap]?.matiere ?? 'autre', () => []).add(a);
@@ -264,14 +362,14 @@ class _EcranClasseState extends State<EcranClasse> {
         backgroundColor: couleur,
         foregroundColor: Colors.white,
         title: Text(
-          'Ma classe : ${widget.classe.libelle}',
+          m == null ? 'Ma classe : ${widget.classe.libelle}' : '${m.titre} · ${widget.classe.court}',
           style: const TextStyle(color: Colors.white, fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
         ),
       ),
       body: Colonne(child: ListView(
         padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
         children: [
-          Score(titre: 'Mes devoirs de ${widget.classe.libelle}', lecons: lecons, progres: p, pose: 'eleve-livre', couleur: couleur),
+          Score(titre: m == null ? 'Mes devoirs de ${widget.classe.libelle}' : 'Mes étoiles de ${widget.classe.libelle}', lecons: lecons, progres: p, pose: 'eleve-livre', couleur: couleur),
           const SizedBox(height: 14),
           Wrap(
             spacing: 8,
@@ -288,7 +386,7 @@ class _EcranClasseState extends State<EcranClasse> {
           ),
           for (final e in groupes.entries) ...[
             const SizedBox(height: 16),
-            _EnTete(matieres[e.key], e.value, p),
+            _EnTete(salles[e.key], e.value, p),
             const SizedBox(height: 8),
             for (final a in e.value) ...[
               LigneLecon(
@@ -304,6 +402,15 @@ class _EcranClasseState extends State<EcranClasse> {
               ),
               const SizedBox(height: 8),
             ],
+          ],
+          if (m != null && m.activites(widget.contenu).length > lecons.length) ...[
+            const SizedBox(height: 8),
+            OutlinedButton.icon(
+              key: const Key('matiere-toutes-classes'),
+              icon: const Icon(Icons.travel_explore_rounded),
+              label: const Text('Cette matière dans toutes les classes'),
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: widget.contenu, progres: p, matiere: m))),
+            ),
           ],
           if (visibles.isEmpty)
             Padding(

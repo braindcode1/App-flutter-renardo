@@ -27,8 +27,11 @@ class Progres extends ChangeNotifier {
 
   static Future<Progres> charger() async => Progres(await SharedPreferences.getInstance());
 
-  Map<int, int> get _carte {
-    final brut = _prefs.getStringList(cle(_cle)) ?? const [];
+  Map<int, int> get _carte => etoilesPour(profilActif);
+
+  /// Les étoiles d'un enfant de la famille, même si ce n'est pas lui qui joue.
+  Map<int, int> etoilesPour(String profil) {
+    final brut = _prefs.getStringList(cleDe(profil, _cle)) ?? const [];
     return {
       for (final e in brut)
         if (e.contains(':')) int.parse(e.split(':')[0]): int.parse(e.split(':')[1]),
@@ -240,7 +243,7 @@ class Progres extends ChangeNotifier {
   }
 
   Future<void> toutEffacer() async {
-    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1']) {
+    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'scolarite_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1']) {
       await _prefs.remove(cle(c));
     }
     await _prefs.remove(cle(_cleJeux));

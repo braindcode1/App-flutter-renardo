@@ -7,7 +7,9 @@ import '../app/tablette.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
 import '../data/histoires.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../data/videos_site.dart';
 import '../widgets/communs.dart';
 
@@ -50,7 +52,7 @@ class _EcranTelechargementsState extends State<EcranTelechargements>
   late int _budget = _budgets.contains(widget.progres.prefs.getInt(_cleBudget))
       ? widget.progres.prefs.getInt(_cleBudget)!
       : 1024;
-  late String _niveau = classes.where((c) => c.age != null).first.court;
+  late String _niveau = widget.progres.niveauScolaire?.classe.court ?? classes.where((c) => c.age != null).first.court;
   InventaireVideos? _cache;
   Histoires? _histoires;
   bool _cours = true,

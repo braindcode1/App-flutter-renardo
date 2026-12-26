@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../app/impression.dart';
 import '../app/theme.dart';
 import '../data/progres.dart';
+import '../widgets/mini_jeu_attente.dart';
 import '../widgets/pages_livre.dart';
 import '../widgets/saisie_code.dart';
 
@@ -14,7 +15,7 @@ String enMo(num octets) => '${octets < 1e7 ? (octets / 1e6).toStringAsFixed(1).r
 
 const _titre = TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, height: 1.15, color: Colors.white);
 
-/// Prépare un livre en montrant sa couverture et l'avancement, puis l'imprime ou l'enregistre. Tout se fait dans le
+/// Prépare un livre en montrant sa couverture et l'avancement (et le petit jeu, si c'est long), puis l'imprime ou l'enregistre. Tout se fait dans le
 /// téléphone, sans connexion. Un adulte donne son accord, sauf s'il vient de le faire ([accord]).
 Future<void> fabriquerLivre(
   BuildContext context,
@@ -47,7 +48,7 @@ class EcranFabrication extends StatefulWidget {
   State<EcranFabrication> createState() => _EcranFabricationState();
 }
 
-class _EcranFabricationState extends State<EcranFabrication> {
+class _EcranFabricationState extends State<EcranFabrication> with AttenteJouee {
   double avance = 0;
   Uint8List? pdf;
   bool rate = false;
@@ -55,16 +56,19 @@ class _EcranFabricationState extends State<EcranFabrication> {
   @override
   void initState() {
     super.initState();
+    commencerAttente();
     WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_faire()));
   }
 
   Future<void> _faire() async {
     try {
       final o = await widget.fabriquer(context, (v) => mounted ? setState(() => avance = v) : null);
+      await finirAttente(rate: o.isEmpty);
       if (!mounted) return;
       setState(() => o.isEmpty ? rate = true : pdf = o);
       if (o.isNotEmpty) await _sortir(widget.imprimer);
     } catch (_) {
+      await finirAttente(rate: true);
       if (mounted) setState(() => rate = pdf == null);
     }
   }
@@ -78,7 +82,7 @@ class _EcranFabricationState extends State<EcranFabrication> {
       canPop: pret,
       child: Scaffold(
         backgroundColor: nuitLivre,
-        body: DecoratedBox(
+        body: jeu ? vueDuJeu(avance, nom: 'Ton livre') : DecoratedBox(
           decoration: const BoxDecoration(gradient: RadialGradient(center: Alignment(0, -.35), radius: 1.1, colors: [Color(0xFF3E4F96), nuitLivre])),
           child: SafeArea(
             child: Center(

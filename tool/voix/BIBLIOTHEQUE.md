@@ -2,7 +2,7 @@
 
 Écrit par `python3 tool/voix/bibliotheque.py`. Avant de payer une nouvelle voix, cherche ici : `python3 tool/voix/bibliotheque.py <mots>`.
 
-4980 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
+5034 enregistrements dans `assets/voix/`. Voix de Riko : Simon (ElevenLabs `mvhJVdVoTWVUtL4keT7W`, eleven_v4).
 
 ## Propres à une leçon, un jeu ou une langue
 
@@ -22,12 +22,15 @@
 - `sw-…` : 1 mots étrangers
 - `zh-…` : 38 mots étrangers
 
-## accueil (4)
+## accueil (7)
 
 - `accueil` : Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.
 - `accueil-avatar` : Maintenant, crée ton avatar ! Touche un visage, et regarde-le arriver.
 - `accueil-habiller` : Habille-le comme tu veux ! Choisis sa couleur et ses accessoires. Avec tes leçons, tu vas en gagner d'autres.
 - `accueil-cantine` : À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !
+- `accueil-classe` : Avec un adulte, touche ta classe. Je te prépare tes leçons et tes jeux !
+- `accueil-montee` : À la fin de l'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.
+- `accueil-fetes` : Et les jours de fête, toute l'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.
 
 ## activite (1)
 
@@ -441,6 +444,10 @@
 - `bravo-2` : Bien joué ! Tu peux rejouer pour faire encore mieux.
 - `bravo-1` : Bien joué ! Essaie encore, tu vas y arriver.
 
+## cahier (1)
+
+- `cahier-vacances` : Voici ton cahier de vacances. Dix minutes par jour, et le reste du temps, on joue !
+
 ## cantine (7)
 
 - `cantine-bienvenue` : Bienvenue à la cantine ! Regarde le menu du jour, puis viens cuisiner.
@@ -512,6 +519,31 @@
 - `cartes-ether` : Son élément est l'Éther. Il est fort contre la terre.
 - `cartes-supreme-26` : Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême !
 - `cartes-supreme-toutes` : Réunis toutes les cartes magiques, et tu gagnes la carte suprême !
+
+## classe (22)
+
+- `classe-debut` : C'est le grand jour ! Ton année d'école est finie. Viens, toute l'école t'attend !
+- `classe-cartes` : Regarde toutes les cartes que tu as gagnées ! Le bronze, l'argent, et l'or.
+- `classe-monde` : Et voici les pays que tu as conquis. Quel grand voyage !
+- `classe-ultra` : Attention, ça brille ! Voici tes cartes les plus fortes : tes cartes Ultra Instinct !
+- `classe-diplomes` : Et maintenant, tes diplômes. Tu les as bien mérités !
+- `classe-bronze` : Tu as bien travaillé, et tu as osé essayer. Je suis fier de toi !
+- `classe-argent` : Quelle belle année ! Tu as appris tant de choses. Je suis très fier de toi !
+- `classe-or` : Une année en or ! Tu es une étoile de l'école. Je suis tellement fier de toi !
+- `classe-profs` : Tous tes professeurs sont venus pour te dire bravo !
+- `classe-coffre` : Et ce n'est pas fini. Un cadeau t'attend. Touche le coffre !
+- `classe-cadeau` : Un superkart, des chaussures magiques, et un artefact ! Ils t'attendent dans ton aventure.
+- `classe-livre` : Ton cahier de vacances est prêt. Demande à un adulte de l'imprimer. Bonnes vacances !
+- `classe-ce1` : Bienvenue au CE1 ! Tu vas lire de vraies histoires, et compter jusqu'à mille.
+- `classe-ce2` : Bienvenue au CE2 ! Tu vas poser des multiplications, et partir à la découverte du passé.
+- `classe-cm1` : Bienvenue au CM1 ! Les fractions, les grands nombres et les grandes histoires t'attendent.
+- `classe-cm2` : Bienvenue au CM2 ! C'est la dernière année avant le collège. Quelle aventure !
+- `classe-sixieme` : Bienvenue en sixième ! Le collège t'ouvre ses portes, et moi, je reste avec toi.
+- `classe-cinquieme` : Tu as fini la sixième ! La cinquième t'attend. Bravo à toi !
+- `classe-refaire` : On continue ensemble ! Cette année, on va gagner toutes tes étoiles.
+- `classe-choisir` : Quelle est ta classe ? Choisis-la avec un adulte : tes leçons et tes jeux passeront devant.
+- `classe-finie` : Tu as fini ton année ! Viens voir la grande fête qui t'attend.
+- `classe-suite` : Et maintenant ? Un adulte choisit ta classe, et la grande fête commence !
 
 ## courses (4)
 
@@ -680,6 +712,18 @@
 - `ecole-intro` : Bienvenue à l'école de Riko ! Et ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !
 - `ecole-visite` : C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.
 - `ecole-fin` : Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?
+
+## fete (9)
+
+- `fete-annee` : C'est la fête de l'école ! Aujourd'hui, on danse, on rit, et on dit bravo à tout le monde !
+- `fete-rentree` : C'est la rentrée ! Ton cartable est prêt ? Moi, j'ai hâte de commencer !
+- `fete-noel` : Joyeux Noël ! Le Père Noël est passé par l'école, tout habillé de rouge et de blanc.
+- `fete-paques` : Joyeuses Pâques ! J'ai caché des œufs dans toute l'école. Ouvre bien les yeux !
+- `fete-meres` : C'est la fête des mères ! Fais un gros câlin à ta maman, ou à celle qui prend soin de toi.
+- `fete-peres` : C'est la fête des pères ! Fais un gros câlin à ton papa, ou à celui qui prend soin de toi.
+- `fete-grandsMeres` : C'est la fête des grands-mères ! Demande-lui de te raconter une histoire de son enfance.
+- `fete-grandsPeres` : C'est la fête des grands-pères ! Demande-lui à quoi il jouait quand il était petit.
+- `fete-pere-noel` : Ho ! Ho ! Ho ! Joyeux Noël, les enfants ! Avez-vous été gentils avec Riko ?
 
 ## fin (5)
 
@@ -1461,6 +1505,19 @@
 - `monde-43` : Quelle pièce faut-il poser maintenant ?
 - `monde-44` : Mon ami me manque. Veux-tu m’aider à le retrouver ?
 
+## noel (10)
+
+- `noel-spectacle` : Ho ho ho ! C'est moi, Riko ! J'ai mis l'habit du Père Noël, et les profs sont mes lutins. On a une chanson pour toi !
+- `noel-patience` : Ta carte de Noël s'ouvre le vingt-cinq décembre. Encore un peu de patience !
+- `noel-carte` : Et voici mon cadeau : ta carte de Noël ! Touche-la pour découvrir son pouvoir.
+- `noel-pouvoir-cp` : Flocon doux ! Si tu perds une manche, il te protège : Riko ne marque pas le point.
+- `noel-pouvoir-ce1` : Étoile filante ! Elle ajoute vingt points à ta force.
+- `noel-pouvoir-ce2` : Grelot magique ! Dix points de plus, et en cas d'égalité, c'est toi qui gagnes.
+- `noel-pouvoir-cm1` : Hotte pleine ! Si tu gagnes la manche, elle compte double.
+- `noel-pouvoir-cm2` : Aurore boréale ! Tu échanges ta force avec celle de Riko.
+- `noel-pouvoir-sixieme` : Grand Nord ! Trente points de plus, et si tu perds, il te protège.
+- `noel-jeu` : Range-la bien : tu pourras la jouer une fois dans chaque duel de cartes !
+
 ## nutriment (18)
 
 - `nutriment-calcium` : Le calcium. Il construit des os et des dents solides.
@@ -1507,6 +1564,13 @@
 - `page-21` : À chaque leçon réussie, tu gagnes une carte pour ta collection.
 - `page-22` : Et pour vous, les parents : pas de publicité, pas d'abonnement, pas de compte. Et c'est vous qui choisissez le temps d'écran.
 
+## perfect (4)
+
+- `perfect-attends` : Attends… Tu as de l'or partout ! Je sens une énergie incroyable…
+- `perfect-cri` : Perfect ! Tu as réveillé la flamme cachée !
+- `perfect-carte` : Voici ta carte secrète. Il n'y en a que six dans toute l'école !
+- `perfect-princesse` : Perfect ! Ton château sort de terre, princesse !
+
 ## presente (27)
 
 - `presente-bonjour` : Coucou ! Bienvenue à l'école de Riko. Il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?
@@ -1536,6 +1600,17 @@
 - `presente-musique` : En musique, on chante, on écoute, on découvre les instruments du monde entier, et on invente ses propres mélodies.
 - `presente-cultures` : Ici, c'est la classe du monde et nous ! Ma famille, les règles, les fêtes, les croyances et les pays : plus on se connaît, mieux on vit ensemble.
 - `presente-langues` : Voici la classe des langues du monde ! Chinois, arabe, portugais, italien, allemand et hindi : dis bonjour, compte, et voyage sans bouger.
+
+## prof (4)
+
+- `prof-bruno` : Bravo ! Tu sais compter, calculer, et surtout, tu n'abandonnes jamais.
+- `prof-lupo` : Bravo ! Tu connais maintenant de grandes histoires, et tu commences la tienne.
+- `prof-pisette` : Bravo, bravo ! Toute l'école chante pour toi !
+- `prof-orangine` : Quel exploit ! Prends de l'élan, et saute dans la classe d'après !
+
+## qui (1)
+
+- `qui-joue` : Qui joue aujourd'hui ? Touche ton portrait pour aller dans ta classe !
 
 ## reaction (2)
 

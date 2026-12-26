@@ -8,11 +8,15 @@ import '../data/cartes.dart';
 import '../data/contenu.dart';
 
 import '../data/familles.dart';
+import '../data/noel.dart';
+import '../data/perfection.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/carte_devoir.dart';
 import '../widgets/carte_pays.dart';
+import '../widgets/carte_perfect.dart';
+import '../widgets/carte_noel.dart';
 import '../widgets/carte_ultra.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/fin_du_jeu.dart';
@@ -68,6 +72,10 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                 padding: const EdgeInsets.fromLTRB(18, 4, 18, 14),
                 sliver: SliverList.list(children: [
                   _Vitrine(toutes.where((f) => f.complete).firstOrNull ?? toutes.first, reunies: reunies),
+                  if (widget.progres.carteNoel case final n?) ...[
+                    const SizedBox(height: 16),
+                    Center(child: SizedBox(width: 232, child: CarteRelief(aura: ElementCarte.feu, enfant: (p, t) => CarteNoel(n)))),
+                  ],
                   const SizedBox(height: 16),
                   GrosBouton(key: const Key('duel'), texte: 'Duel contre Riko', sousTexte: '${widget.progres.duelsGagnes} duel${widget.progres.duelsGagnes > 1 ? 's' : ''} gagné${widget.progres.duelsGagnes > 1 ? 's' : ''}', icone: Icons.sports_kabaddi_rounded, couleur: ElementCarte.feu.couleur, onTap: () => Navigator.of(context).push(_page(EcranDuel(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
@@ -76,6 +84,17 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   GrosBouton(key: const Key('livre-cartes'), texte: 'Mon livre des cartes', sousTexte: 'Il se colorie avec chaque carte gagnée', icone: Icons.auto_stories_rounded, couleur: ElementCarte.terre.couleur, onTap: () => Navigator.of(context).push(_page(EcranLivreCartes(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
                   GrosBouton(key: const Key('mes-livres'), texte: 'Mes livres à imprimer', sousTexte: 'Les carnets, les cartes et les diplômes', icone: Icons.print_rounded, couleur: ElementCarte.eau.couleur, onTap: () => Navigator.of(context).push(_page(EcranCarnets(contenu: widget.contenu, progres: widget.progres)))),
+                  const SizedBox(height: 18),
+                  Text('Mes cartes secrètes', style: _titre.copyWith(fontSize: 26)),
+                  Text('${widget.progres.cartesCachees.length} sur 6 · De l\'or à toutes les leçons d\'une classe', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15)),
+                  const SizedBox(height: 10),
+                  SizedBox(
+                    height: 176,
+                    child: ListView(key: const Key('cartes-secretes'), scrollDirection: Axis.horizontal, children: [
+                      for (final f in FlammePerfect.values)
+                        Padding(padding: const EdgeInsets.only(right: 10), child: switch (widget.progres.cartesCachees.where((c) => c.flamme == f).firstOrNull) { final c? => CartePerfect(c), null => const CartePerfectCachee() }),
+                    ]),
+                  ),
                   const SizedBox(height: 18),
                   Text('Mes cartes magiques', style: _titre.copyWith(fontSize: 26)),
                   Row(children: [
@@ -572,6 +591,9 @@ class _EcranDuelState extends State<EcranDuel> {
   /// La carte magique est posée pour cette manche.
   bool magie = false;
 
+  /// La carte de Noël est posée pour cette manche.
+  bool noel = false;
+
   @override
   void initState() {
     super.initState();
@@ -597,7 +619,8 @@ class _EcranDuelState extends State<EcranDuel> {
   void _jouer(Force f) {
     final c = choisie!, contre = duel.enFace;
     magie = magie && duel.magiePrete;
-    final r = duel.jouer(c, f, avecMagie: magie);
+    noel = noel && !magie && duel.noelPret;
+    final r = duel.jouer(c, f, avecMagie: magie, avecNoel: noel);
     setState(() {
       force = f;
       face = contre;
@@ -612,7 +635,7 @@ class _EcranDuelState extends State<EcranDuel> {
     setState(() {
       if (duel.finie) duel = Duel(Album(widget.contenu, widget.progres), hasard: widget.hasard);
       choisie = face = null;
-      magie = false;
+      magie = noel = false;
       force = null;
       resultat = null;
     });
@@ -697,11 +720,31 @@ class _EcranDuelState extends State<EcranDuel> {
             key: const Key('jouer-magie'),
             style: FilledButton.styleFrom(backgroundColor: magie ? Couleurs.or : Colors.white24, foregroundColor: magie ? Couleurs.encre : Colors.white, side: const BorderSide(color: Couleurs.or, width: 2)),
             onPressed: () {
-              setState(() => magie = !magie);
+              setState(() {
+                magie = !magie;
+                noel = false;
+              });
               if (magie) unawaited(Sons.jouer('son-etoile-3'));
             },
             icon: Icon(magie ? Icons.check_circle_rounded : Icons.auto_fix_high_rounded, size: 22),
             label: Text('Carte magique +${Duel.magie}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
+          ),
+        ),
+      if (duel.noelPret)
+        Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: FilledButton.icon(
+            key: const Key('jouer-noel'),
+            style: FilledButton.styleFrom(backgroundColor: noel ? Colors.white : Couleurs.noel, foregroundColor: noel ? Couleurs.noel : Colors.white, side: const BorderSide(color: Colors.white, width: 2)),
+            onPressed: () {
+              setState(() {
+                noel = !noel;
+                magie = false;
+              });
+              if (noel) _dire([duel.noel!.clip]);
+            },
+            icon: Icon(noel ? Icons.check_circle_rounded : Icons.ac_unit_rounded, size: 22),
+            label: Text('Carte de Noël : ${duel.noel!.nom}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
           ),
         ),
       const SizedBox(height: 8),
@@ -727,7 +770,8 @@ class _EcranDuelState extends State<EcranDuel> {
   }
 
   Widget _fin() {
-    final c = choisie!, r = resultat!, f = force!, a = c.contre(face!, f) + (magie ? Duel.magie : 0), b = face!.contre(c, f);
+    final c = choisie!, r = resultat!, f = force!;
+    final (a, b) = duel.points;
     final texte = r > 0 ? 'Manche gagnée !' : r == 0 ? 'Égalité ! On continue.' : 'Riko gagne cette manche.';
     final pourquoi = c.element.bat(face!.element) ? '${c.element.avecArticle} est plus fort${c.element == ElementCarte.eau || c.element == ElementCarte.terre ? 'e' : ''} : +20 pour toi !' : face!.element.bat(c.element) ? '${face!.element.avecArticle} donne +20 à Riko.' : null;
     return Column(children: [

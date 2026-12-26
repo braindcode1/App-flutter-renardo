@@ -9,14 +9,20 @@ import 'data/contenu.dart';
 import 'data/kits.dart';
 import 'data/monde.dart';
 import 'data/controle_parental.dart';
+import 'data/profils.dart';
 import 'data/progres.dart';
+import 'data/noel.dart';
+import 'data/scolarite.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/classes.dart';
 import 'ecrans/ecole.dart';
 import 'ecrans/jeux.dart';
+import 'ecrans/noel.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
+import 'ecrans/scolarite.dart';
 import 'ecrans/visite.dart';
+import 'widgets/decor_fete.dart';
 import 'widgets/sons.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
@@ -34,6 +40,7 @@ Future<void> main() async {
   Sons.permis = () => progres.sonsCircuit;
   Equipe.lire(progres);
   progres.addListener(() => Equipe.lire(progres)); // un autre enfant : son guide
+  await progres.preparerScolarite();
   await Album.charger();
   await chargerKits();
   await CarteDevoir.charger();
@@ -76,6 +83,13 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   /// L'animation d'ouverture (coupée dans les tests, comme la voix).
   bool ouverture = Voix.disponible;
 
+  /// Plusieurs enfants : chacun choisit son portrait, et arrive dans sa classe.
+  late bool quiJoue = widget.progres.profils.length > 1;
+
+  /// En décembre, le spectacle de Riko accueille l'enfant, une fois ; le jour J, sa carte de Noël l'attend.
+  bool noelVu = false;
+  bool get noel => !noelVu && Voix.disponible && (widget.progres.spectacleNoelAVoir || widget.progres.carteNoelAOuvrir);
+
   @override
   void initState() {
     super.initState();
@@ -105,19 +119,38 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   Widget build(BuildContext context) => AnimatedSwitcher(
         duration: const Duration(milliseconds: 350),
         child: ouverture
-            ? Ouverture(key: const ValueKey('ouverture'), onFini: () => setState(() => ouverture = false))
+            ? Ouverture(
+                key: const ValueKey('ouverture'),
+                onFini: () {
+                  setState(() => ouverture = false);
+                  if (!presentation && quiJoue && widget.progres.lectureAuto) Voix.instance.direClip('qui-joue');
+                },
+              )
             : presentation
                 ? Parcours(
                     key: const ValueKey('presentation'),
                     pages: pagesAccueil,
                     progres: widget.progres,
                     demanderSurnom: true,
+                    demanderClasse: true,
                     creerAvatar: true,
                     // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)
                     onFini: () async {
                       await widget.progres.demanderVisite();
                       await widget.progres.marquerAccueilVu();
                       if (mounted) setState(() => presentation = false);
+                    },
+                  )
+                : quiJoue
+                ? EcranQuiJoue(key: const ValueKey('qui-joue'), progres: widget.progres, onChoisi: () => setState(() => quiJoue = false))
+                : noel
+                ? EcranNoel(
+                    key: const ValueKey('noel'),
+                    progres: widget.progres,
+                    depart: widget.progres.spectacleNoelAVoir ? ActeNoel.bonjour : ActeNoel.carte,
+                    onFini: () async {
+                      await widget.progres.voirSpectacleNoel();
+                      if (mounted) setState(() => noelVu = true);
                     },
                   )
                 : Coquille(key: const ValueKey('app'), contenu: widget.contenu, progres: widget.progres, ongletInitial: widget.ongletInitial),
@@ -161,7 +194,7 @@ class _CoquilleState extends State<Coquille> {
 
   @override
   Widget build(BuildContext context) => Stack(children: [
-        Positioned.fill(child: ExcludeSemantics(excluding: visite, child: Builder(builder: _application))),
+        Positioned.fill(child: ExcludeSemantics(excluding: visite, child: HabillageFete(progres: widget.progres, enfant: Builder(builder: _application)))),
         if (visite) Positioned.fill(child: VisiteGuidee(progres: widget.progres, racine: context, onFini: widget.progres.terminerVisite)),
       ]);
 
@@ -185,7 +218,7 @@ class _CoquilleState extends State<Coquille> {
     final ecran = SafeArea(
       key: _pages, // tourner la tablette ne recharge pas les pages
       bottom: false,
-      child: IndexedStack(index: onglet, children: [for (final (i, page) in pages.indexed) TickerMode(enabled: i == onglet, child: page)]),
+      child: IndexedStack(index: onglet, children: [for (final (i, page) in pages.indexed) TickerMode(enabled: i == onglet, child: i == 0 || i == 3 ? FondFete(progres: widget.progres, child: page) : page)]),
     );
     return Scaffold(
       // tablette couchée : le menu est à gauche, pour garder toute la hauteur

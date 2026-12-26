@@ -467,7 +467,7 @@ void main() {
     await capturer(t, 'qui-joue', RenardeauApp(contenu: contenu, progres: p), avant: () => t.tap(find.byKey(const Key('changer-enfant'))));
   });
   testWidgets('gestion des enfants', (t) async {
-    await capturer(t, 'mes-enfants', app(EcranEnfants(progres: await famille())));
+    await capturer(t, 'mes-enfants', app(EcranEnfants(contenu: contenu, progres: await famille())));
   });
   testWidgets('bilan', (t) async {
     await capturer(t, 'bilan', app(EcranBilan(contenu: contenu, progres: await famille())));

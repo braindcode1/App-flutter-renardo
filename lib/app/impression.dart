@@ -31,8 +31,8 @@ Uint8List _jpeg(_Brute b) => img.encodeJpg(
 
 /// Dessine un écran hors de l'écran, en haute définition : le papier montre exactement la même carte que l'application.
 /// Les images de [assets] sont chargées avant.
-Future<Uint8List> dessiner(BuildContext context, Widget dessin, Size taille, {required double echelle, List<String> assets = const [], int qualite = 90}) async {
-  final image = await rendre(context, dessin, taille, echelle: echelle, assets: assets);
+Future<Uint8List> dessiner(BuildContext context, Widget dessin, Size taille, {required double echelle, List<String> assets = const [], List<Uint8List> memoire = const [], int qualite = 90}) async {
+  final image = await rendre(context, dessin, taille, echelle: echelle, assets: assets, memoire: memoire);
   final octets = (await image.toByteData(format: ui.ImageByteFormat.rawStraightRgba))!.buffer.asUint8List();
   final brute = (octets: octets, largeur: image.width, hauteur: image.height, qualite: qualite);
   image.dispose();
@@ -40,10 +40,13 @@ Future<Uint8List> dessiner(BuildContext context, Widget dessin, Size taille, {re
 }
 
 /// La même chose, gardée comme image de l'écran (le papier des animations).
-Future<ui.Image> rendre(BuildContext context, Widget dessin, Size taille, {required double echelle, List<String> assets = const []}) async {
+Future<ui.Image> rendre(BuildContext context, Widget dessin, Size taille, {required double echelle, List<String> assets = const [], List<Uint8List> memoire = const []}) async {
   final ecran = View.of(context);
   for (final a in assets) {
     if (context.mounted) await precacheImage(AssetImage(a), context, onError: (_, _) {});
+  }
+  for (final o in memoire) {
+    if (context.mounted) await precacheImage(MemoryImage(o), context, onError: (_, _) {});
   }
   final limite = RenderRepaintBoundary();
   final vue = RenderView(
