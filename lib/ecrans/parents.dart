@@ -15,6 +15,7 @@ import 'bilan.dart';
 import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
+import 'cahier.dart';
 import 'fetes.dart';
 import 'onboarding.dart';
 import 'telechargements.dart';
@@ -256,6 +257,15 @@ class Parents extends StatelessWidget {
                 subtitle: const Text('Noël, Pâques, la rentrée… l\'application se déguise'),
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranFetes(contenu: contenu, progres: progres))),
+              ),
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('cahier-des-parents'),
+                leading: const _Pastille(Icons.menu_book_rounded, Couleurs.sapin),
+                title: const Text('Le cahier des parents', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Les vacances d\'été : les résultats, le programme, toutes les réponses'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => EcranCahier.ouvrir(context, progres, progres.niveauScolaire ?? NiveauScolaire.cp, parents: true),
               ),
               const Divider(height: 1, indent: 72),
               SwitchListTile(

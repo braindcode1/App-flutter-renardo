@@ -9,6 +9,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
+import 'package:renardeau/data/cahiers.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/devoirs.dart';
@@ -317,6 +318,30 @@ void main() {
     await t.pump();
     expect(t.takeException(), isNull);
     await photo(t, 'cahier-bilan');
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('les pages de l\'enfant et des parents : cartes secrètes gagnées ou grises, résultats par matière', (t) async {
+    ecran(t);
+    final p = await enfant();
+    await p.gagnerCarteSecrete(NiveauScolaire.cp);
+    await p.gagnerCarteSecrete(NiveauScolaire.ce2);
+    for (final n in NiveauScolaire.values) {
+      final a = AnneeFinie(Album(contenu, p), n);
+      final r = resultatsDe(a);
+      expect(r.fold(0, (x, y) => x + y.total), a.lecons.length, reason: n.name);
+      expect(r.fold(0, (x, y) => x + y.etoiles), a.etoiles);
+      for (final (nom, w) in [('cartes', PageCartes(annee: a) as Widget), ('resultats', PageResultats(annee: a) as Widget)]) {
+        await t.pumpWidget(page(Center(child: AspectRatio(aspectRatio: 595 / 842, child: FittedBox(child: SizedBox(width: 595, height: 842, child: w))))));
+        await t.pump();
+        expect(t.takeException(), isNull, reason: '$nom ${n.name}');
+        if (nom == 'cartes') expect(find.byIcon(Icons.lock_rounded), findsNWidgets({for (final f in FlammePerfect.values) if (f.niveau.index <= n.index || f == FlammePerfect.sixieme) f}.length - p.cartesCachees.where((c) => c.flamme.niveau.index <= n.index).length));
+        if (n == NiveauScolaire.cp || n == NiveauScolaire.ce2 || n == NiveauScolaire.sixieme) await photo(t, 'cahier-$nom-${n.name}');
+      }
+    }
+    await t.pumpWidget(page(EcranCahier(progres: p, niveau: NiveauScolaire.ce2, contenu: contenu, parents: true)));
+    await t.pump(const Duration(milliseconds: 300));
+    expect(t.takeException(), isNull);
     await t.pumpWidget(const SizedBox());
   });
 }

@@ -11,10 +11,12 @@ import '../data/cahiers.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/passage.dart';
+import '../data/perfection.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
 import '../data/scolarite.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_perfect.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/voix.dart';
 import 'album.dart' show Sorties;
@@ -23,17 +25,18 @@ import 'scolarite.dart' show couleurDeClasse;
 
 const _a4 = Size(595, 842);
 
-/// Le cahier de vacances d'une classe : on le feuillette, et un adulte l'imprime ou le télécharge.
+/// Le cahier de vacances d'une classe, ou celui de ses [parents] : on le feuillette, et un adulte l'imprime ou le télécharge.
 class EcranCahier extends StatefulWidget {
-  const EcranCahier({super.key, required this.progres, required this.niveau, this.contenu});
+  const EcranCahier({super.key, required this.progres, required this.niveau, this.contenu, this.parents = false});
   final Progres progres;
   final NiveauScolaire niveau;
   final Contenu? contenu;
+  final bool parents;
 
-  static Future<void> ouvrir(BuildContext context, Progres p, NiveauScolaire n) async {
+  static Future<void> ouvrir(BuildContext context, Progres p, NiveauScolaire n, {bool parents = false}) async {
     final contenu = await Contenu.charger();
     if (!context.mounted) return;
-    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCahier(progres: p, niveau: n, contenu: contenu)));
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCahier(progres: p, niveau: n, contenu: contenu, parents: parents)));
   }
 
   @override
@@ -41,7 +44,7 @@ class EcranCahier extends StatefulWidget {
 }
 
 class _EcranCahierState extends State<EcranCahier> {
-  late final cahier = CahierVacances(widget.niveau);
+  late final cahier = CahierVacances(widget.niveau, parents: widget.parents);
   late final annee = AnneeFinie(Album(widget.contenu!, widget.progres), widget.niveau);
   final _pages = PageController(viewportFraction: .86);
   List<String> images = const [];
@@ -51,7 +54,7 @@ class _EcranCahierState extends State<EcranCahier> {
   void initState() {
     super.initState();
     unawaited(cahier.pages().then((l) => mounted ? setState(() => images = l) : null));
-    if (widget.progres.lectureAuto) unawaited(Voix.instance.direClip('cahier-vacances'));
+    if (widget.progres.lectureAuto && !widget.parents) unawaited(Voix.instance.direClip('cahier-vacances'));
   }
 
   @override
@@ -60,15 +63,19 @@ class _EcranCahierState extends State<EcranCahier> {
     super.dispose();
   }
 
-  /// La couverture, « Mon année », puis les autres pages.
-  int get total => images.isEmpty ? 0 : images.length + 1;
-  Widget _page(int n) => n == 1 ? PageBilan(annee: annee) : Image.asset(images[n == 0 ? 0 : n - 1], fit: BoxFit.fill, semanticLabel: 'Page ${n + 1}');
+  /// La couverture, les pages faites pour cet enfant, puis les autres pages.
+  late final List<(Widget, List<String>)> perso = widget.parents
+      ? [(PageResultats(annee: annee), const <String>[])]
+      : [(PageBilan(annee: annee), PageBilan.assets), (PageCartes(annee: annee), PageCartes.assets(annee))];
+  int get total => images.isEmpty ? 0 : images.length + perso.length;
+  String? _image(int n) => n == 0 ? images[0] : (n > perso.length ? images[n - perso.length] : null);
+  Widget _page(int n) => switch (_image(n)) { final i? => Image.asset(i, fit: BoxFit.fill, semanticLabel: 'Page ${n + 1}'), null => perso[n - 1].$1 };
 
   Future<Uint8List> _pdf(BuildContext context, void Function(double) avance) async {
     final doc = pw.Document(title: cahier.nom, author: 'L\'école de Riko');
     for (var n = 0; n < total; n++) {
       if (!context.mounted) break;
-      final octets = await dessiner(context, SizedBox.fromSize(size: _a4, child: _page(n)), _a4, echelle: 2, qualite: 82, assets: n == 1 ? PageBilan.assets : [images[n == 0 ? 0 : n - 1]]);
+      final octets = await dessiner(context, SizedBox.fromSize(size: _a4, child: _page(n)), _a4, echelle: 2, qualite: 82, assets: switch (_image(n)) { final i? => [i], null => perso[n - 1].$2 });
       final image = pw.MemoryImage(octets);
       doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
       avance((n + 1) / total);
@@ -111,9 +118,9 @@ class _EcranCahierState extends State<EcranCahier> {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
             child: Column(children: [
-              const Row(children: [
-                Expanded(child: Text('10 minutes par jour. Les réponses sont à la fin, pour les parents.', style: TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5))),
-                BoutonEcouter('Voici ton cahier de vacances. Dix minutes par jour, et le reste du temps, on joue !', clip: 'cahier-vacances', taille: 48),
+              Row(children: [
+                Expanded(child: Text(widget.parents ? 'Les résultats de votre enfant, le programme et toutes les réponses.' : '10 minutes par jour. Les réponses sont dans le cahier des parents.', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5))),
+                if (!widget.parents) const BoutonEcouter('Voici ton cahier de vacances. Dix minutes par jour, et le reste du temps, on joue !', clip: 'cahier-vacances', taille: 48),
               ]),
               const SizedBox(height: 8),
               Sorties(
@@ -210,6 +217,173 @@ class PageBilan extends StatelessWidget {
           ),
         ]),
       ),
+    );
+  }
+}
+
+/// Le fond et le titre des pages faites par l'application, au même style que les pages dessinées dans Figma.
+class _PagePerso extends StatelessWidget {
+  const _PagePerso({required this.sur, required this.titre, required this.couleur, required this.numero, required this.child});
+  final String sur, titre;
+  final Color couleur;
+  final int numero;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
+        child: DefaultTextStyle(
+          style: texteCarte,
+          child: ColoredBox(
+            color: Color.lerp(Colors.white, couleur, .07)!,
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              Container(
+                height: 70,
+                color: couleur,
+                padding: const EdgeInsets.fromLTRB(34, 9, 34, 0),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(sur, style: titreCarte.copyWith(fontSize: 12.5, color: Colors.white)), Expanded(child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.topLeft, child: Text(titre, style: titreCarte.copyWith(fontSize: 25, color: Colors.white, height: 1.25))))]),
+              ),
+              Expanded(child: Padding(padding: const EdgeInsets.fromLTRB(34, 16, 34, 8), child: child)),
+              Padding(padding: const EdgeInsets.only(bottom: 9), child: CircleAvatar(radius: 13.5, backgroundColor: couleur, child: Text('$numero', style: titreCarte.copyWith(fontSize: 15, color: Colors.white)))),
+            ]),
+          ),
+        ),
+      );
+}
+
+/// « Mes cartes secrètes » : la carte Perfect de l'année, en couleurs si elle est gagnée ; celles des classes d'avant ; et
+/// la dernière, la flamme blanche de la sixième, en gris tant qu'elle reste à gagner.
+class PageCartes extends StatelessWidget {
+  const PageCartes({super.key, required this.annee});
+  final AnneeFinie annee;
+
+  static CarteSecrete _carte(AnneeFinie a, FlammePerfect f) => _gagnee(a, f) ?? (flamme: f, eleve: Perfection.eleveChoisi);
+  static CarteSecrete? _gagnee(AnneeFinie a, FlammePerfect f) => a.progres.cartesCachees.where((c) => c.flamme == f).firstOrNull ?? (f.niveau == a.niveau && a.parfaite ? (flamme: f, eleve: Perfection.eleveChoisi) : null);
+  static List<String> assets(AnneeFinie a) => [for (final f in {FlammePerfect.de(a.niveau), ...FlammePerfect.values.take(a.niveau.index), FlammePerfect.sixieme}) f.image(_carte(a, f).eleve.id)];
+
+  /// Une carte pas encore gagnée : la même, en gris, avec un cadenas.
+  Widget _vue(FlammePerfect f, double l) {
+    final gagnee = _gagnee(annee, f) != null, carte = SizedBox(width: l, height: l / tailleCarte.aspectRatio, child: CartePerfect(_carte(annee, f)));
+    if (gagnee) return carte;
+    return Stack(alignment: Alignment.center, children: [
+      ColorFiltered(colorFilter: const ColorFilter.matrix([.24, .5, .1, 0, 34, .24, .5, .1, 0, 34, .24, .5, .1, 0, 38, 0, 0, 0, 1, 0]), child: carte),
+      Container(padding: EdgeInsets.all(l * .06), decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle), child: Icon(Icons.lock_rounded, size: l * .2, color: const Color(0xFF4A5672))),
+    ]);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final f = FlammePerfect.de(annee.niveau), finale = f == FlammePerfect.sixieme, avant = FlammePerfect.values.take(annee.niveau.index).toList(), gagnee = _gagnee(annee, f) != null;
+    final manque = annee.lecons.length * 3 - annee.etoiles;
+    Widget bloc(Widget enfant, Color bord) => Container(width: double.infinity, padding: const EdgeInsets.all(14), decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20), border: Border.all(color: bord, width: 2)), child: enfant);
+    final titre = titreCarte.copyWith(fontSize: 19);
+    return _PagePerso(
+      sur: 'Mon année de ${annee.niveau.nom}',
+      titre: 'Mes cartes secrètes',
+      couleur: const Color(0xFF3B3A86),
+      numero: 3,
+      child: Column(children: [
+        bloc(
+          Row(children: [
+            _vue(f, finale ? 250 : 196),
+            const SizedBox(width: 18),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(gagnee ? 'Gagnée cette année !' : 'La carte de cette année', style: titreCarte.copyWith(fontSize: 23)),
+                const SizedBox(height: 6),
+                Text(gagnee ? 'De l\'or à toutes tes leçons : la ${f.nom} est à toi. Quelle énergie !' : 'Elle attend de l\'or à toutes les leçons de ${annee.niveau.nom}. Il te manque $manque étoile${manque > 1 ? 's' : ''} : tu peux encore les gagner dans l\'application.', style: texteCarte.copyWith(fontSize: 17)),
+                if (finale) ...[const SizedBox(height: 10), Text('C\'est la dernière carte, la plus puissante de toutes.', style: texteCarte.copyWith(fontSize: 17))],
+              ]),
+            ),
+          ]),
+          f.couleur,
+        ),
+        const SizedBox(height: 12),
+        if (avant.isNotEmpty) ...[
+          bloc(
+            Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Mes années d\'avant', style: titre),
+              const SizedBox(height: 8),
+              Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [for (final x in avant) Column(children: [_vue(x, finale ? 82 : 88), const SizedBox(height: 4), Text(x.niveau.nom, style: titreCarte.copyWith(fontSize: 14))])]),
+            ]),
+            const Color(0xFFC4CBE0),
+          ),
+          const SizedBox(height: 12),
+        ],
+        if (!finale)
+          Expanded(
+            child: bloc(
+              Row(children: [
+                Expanded(
+                  child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(_gagnee(annee, FlammePerfect.sixieme) == null ? 'La carte finale, à gagner' : 'La carte finale, gagnée !', style: titreCarte.copyWith(fontSize: 22)),
+                    const SizedBox(height: 6),
+                    Text('La Flamme blanche est la toute dernière carte secrète. Elle se réveille avec de l\'or partout en sixième.', style: texteCarte.copyWith(fontSize: 16.5)),
+                  ]),
+                ),
+                const SizedBox(width: 14),
+                FittedBox(child: _vue(FlammePerfect.sixieme, 160)),
+              ]),
+              const Color(0xFF9AA6BF),
+            ),
+          )
+        else
+          Expanded(child: bloc(Center(child: Text(gagnee ? 'Tu as tout gagné, du CP à la 6e. Riko et tous les profs sont fiers de toi !' : 'Encore un effort : la Flamme blanche n\'attend plus que toi !', textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 21))), const Color(0xFF9AA6BF))),
+      ]),
+    );
+  }
+}
+
+/// La page des parents : les résultats de l'année, matière par matière. Rien n'est envoyé : tout vient du téléphone.
+class PageResultats extends StatelessWidget {
+  const PageResultats({super.key, required this.annee});
+  final AnneeFinie annee;
+
+  static String _avis(ResultatMatiere r) {
+    if (r.faites == 0) return 'À découvrir';
+    final part = r.etoiles / (r.faites * 3);
+    if (part < .5) return 'À revoir';
+    return part >= .75 && r.faites == r.total ? 'Acquis' : 'En bonne voie';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    const encre = Color(0xFF3E4C6B);
+    final l = resultatsDe(annee), prenom = annee.progres.surnom, b = bilanDe(annee), h = (520 / (l.length + 1)).clamp(18.0, 30.0), petit = texteCarte.copyWith(fontSize: (h * .52).clamp(10.5, 14.5));
+    Widget chiffre(String n, String mot) => Expanded(child: Column(children: [Text(n, style: titreCarte.copyWith(fontSize: 25, color: encre)), Text(mot, style: texteCarte.copyWith(fontSize: 13))]));
+    Widget rang(List<Widget> c, {Color? fond}) => Container(height: h, color: fond, padding: const EdgeInsets.symmetric(horizontal: 10), child: Row(children: [Expanded(flex: 36, child: c[0]), Expanded(flex: 15, child: c[1]), Expanded(flex: 30, child: c[2]), Expanded(flex: 19, child: Align(alignment: Alignment.centerRight, child: c[3]))]));
+    final tete = petit.copyWith(fontWeight: FontWeight.w800, color: Colors.white);
+    return _PagePerso(
+      sur: 'Pour vous, les parents',
+      titre: prenom.isEmpty ? 'Les résultats de votre enfant' : 'Les résultats de $prenom',
+      couleur: encre,
+      numero: 2,
+      child: Column(children: [
+        Container(
+          padding: const EdgeInsets.symmetric(vertical: 8),
+          decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(18), border: Border.all(color: const Color(0xFFC4CBE0), width: 2)),
+          child: Row(children: [chiffre('${b.lecons} sur ${b.total}', 'leçons'), chiffre('${b.etoiles} sur ${b.total * 3}', 'étoiles'), chiffre('${b.diplomes}', 'diplômes'), chiffre('${b.cartes}', 'cartes')]),
+        ),
+        const SizedBox(height: 10),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(14),
+          child: Column(children: [
+            rang([Text('Classe de ${annee.niveau.nom}', style: tete), Text('Leçons', style: tete), Text('Étoiles gagnées', style: tete), Text('Notre avis', style: tete)], fond: encre),
+            for (final (i, r) in l.indexed)
+              rang([
+                Text(r.matiere.titre, maxLines: 1, overflow: TextOverflow.ellipsis, style: petit),
+                Text('${r.faites} / ${r.total}', style: petit),
+                Row(children: [
+                  Expanded(child: ClipRRect(borderRadius: BorderRadius.circular(9), child: LinearProgressIndicator(value: r.etoiles / (r.total * 3), minHeight: 8, color: const Color(0xFF23804A), backgroundColor: const Color(0xFFDDE2EC)))),
+                  SizedBox(width: 52, child: Text('${r.etoiles}/${r.total * 3}', textAlign: TextAlign.right, style: petit)),
+                ]),
+                Text(_avis(r), style: petit.copyWith(fontWeight: FontWeight.w800, color: switch (_avis(r)) { 'Acquis' => const Color(0xFF23804A), 'En bonne voie' => const Color(0xFF9A5B00), 'À revoir' => const Color(0xFFB03318), _ => const Color(0xFF56627C) })),
+              ], fond: i.isEven ? Colors.white : const Color(0xFFEEF1F7)),
+          ]),
+        ),
+        const SizedBox(height: 8),
+        Expanded(child: Align(alignment: Alignment.topLeft, child: Text('« Acquis » : toutes les leçons sont faites, avec au moins les trois quarts des étoiles. Une matière « à revoir » se reprend dans l\'application, dix minutes à la fois, pendant l\'été.', style: texteCarte.copyWith(fontSize: 13)))),
+      ]),
     );
   }
 }

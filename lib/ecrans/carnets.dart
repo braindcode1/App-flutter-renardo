@@ -219,7 +219,20 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                     const SizedBox(height: 14),
                     Wrap(spacing: 16, runSpacing: 24, children: [
                       if (NiveauScolaire.values.where((n) => n.age == classe.age).firstOrNull case final n?)
-                        livreEnRayon('cahier-vacances', Image.asset(CahierVacances(n).couverture, fit: BoxFit.cover, excludeFromSemantics: true), 'Le cahier de vacances', 'Du ${CahierVacances(n).de} ${n.suivant == null || n.suivant == NiveauScolaire.sixieme ? 'à la' : 'au'} ${CahierVacances(n).vers}', () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCahier(progres: p, niveau: n, contenu: widget.contenu)))),
+                        for (final parents in const [false, true])
+                          if (CahierVacances(n, parents: parents) case final c)
+                            livreEnRayon(
+                              parents ? 'cahier-parents' : 'cahier-vacances',
+                              Image.asset(c.couverture, fit: BoxFit.cover, excludeFromSemantics: true),
+                              parents ? 'Le cahier des parents' : 'Le cahier de vacances',
+                              'Du ${c.de} ${n.suivant == null || n.suivant == NiveauScolaire.sixieme ? 'à la' : 'au'} ${c.vers}',
+                              () async {
+                                if (parents && !await accordAdulte(context, p, raison: 'Ce cahier montre les réponses : il est pour les parents.')) return;
+                                if (!context.mounted) return;
+                                await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranCahier(progres: p, niveau: n, contenu: widget.contenu, parents: parents)));
+                              },
+                              cadenas: parents,
+                            ),
                       for (final x in Livre.values)
                         livreEnRayon(
                           'livre-${x.name}',
