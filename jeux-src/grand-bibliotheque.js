@@ -90,7 +90,7 @@ export function creerBibliotheque(S, plan, cherPerso) {
     const ronde = new THREE.Group(), R = 12.6, dosG = [], facesG = []; for (let i = 0; i < N; i++) { const a = i / N * TAU, y = 10.2 + Math.sin(a * 3) * 1.5, m = [Math.sin(a) * R, y, Math.cos(a) * R, a, Math.sin(i * 2.4) * 0.09]; dosG.push(...place(livre(1.95, 2.6, 0.42, DOS[i]), ...m)); facesG.push(...place([face(1.9, 2.54, i).toNonIndexed().translate(0, 0, 0.215)], ...m)); }
     const tours = new THREE.Mesh(mergeGeometries(dosG), peinture); tours.castShadow = true; ronde.add(tours); const papier = new THREE.MeshStandardMaterial({ map: tex, color: tex ? '#ffffff' : '#fff6e0', roughness: 0.6, envMapIntensity: 0.4 }); ronde.add(new THREE.Mesh(mergeGeometries(facesG), papier)); ronde.position.z = -1.6; G.add(ronde);
     jeter(G); S.poser(G, L.x, L.z, L.cap, -0.74); for (const [x, z, r] of [[-3.6, -3, 4.2], [3.6, -3, 4.2], [0, -3, 4.4], [-6, 1.7, 1.1], [6, 1.7, 1.1], [-2.95, 1.9, 0.9], [2.95, 1.9, 0.9], [-4.5, 1.5, 0.9], [4.5, 1.5, 0.9]]) S.mur(...ou(x, z), r);
-    const enseigne = S.horsFilm(S.texte('La bibliothèque de Riko', 'mille histoires à découvrir', '#1f5b45')); enseigne.position.set(L.x, sol + 16.6, L.z); enseigne.scale.multiplyScalar(1.45); monde.groupe.add(enseigne);
+    const enseigne = S.horsFilm(S.texte('La bibliothèque de Riko', 'des histoires à découvrir', '#1f5b45')); enseigne.position.set(L.x, sol + 16.6, L.z); enseigne.scale.multiplyScalar(1.45); monde.groupe.add(enseigne);
 
     // sept pupitres en arc : les familles d'histoires
     const pied = mergeGeometries([rond(0.62, 0.78, 0.22, 20, '#c98b4e', 0, 0.11, 0), rond(0.17, 0.26, 1.1, 12, '#8a5128', 0, 0.72, 0), boite(1.5, 0.12, 1.05, '#c98b4e', 0, 1.36, 0, 0.42), boite(0.74, 0.1, 0.96, '#fffaf0', -0.37, 1.47, 0.0, 0.42, 0, 0.1), boite(0.74, 0.1, 0.96, '#fffaf0', 0.37, 1.47, 0.0, 0.42, 0, -0.1)]);
@@ -128,7 +128,7 @@ export function creerBibliotheque(S, plan, cherPerso) {
     if ((await S.dialogue('Riko', 'Alors, quelle histoire va te choisir ?', ['Choisir un livre', 'Je me promène encore'])) === 0) lire({});
   }
   const plans = (i, t, d) => ({ p: 'bibliotheque', i, t, v: `contes/bibliotheque-${i + 1}`, l: L, film, d });
-  const FILM = { titre: 'La bibliothèque de Riko', sous: 'Mille histoires à découvrir', musique: 'conte', plans: [
+  const FILM = { titre: 'La bibliothèque de Riko', sous: 'Des histoires plein les étagères', musique: 'conte', plans: [
     plans(0, 'Au pied de l’Arbre-Livre, il y a une maison dont le toit est un livre ouvert.'), plans(1, 'Ici, les histoires ne dorment jamais. Elles volent, elles tournent, elles attendent quelqu’un.'),
     plans(2, 'Des héros, des princesses, des fables, des chansons et des recettes : sept pupitres, sept univers.'), plans(3, 'Bonjour ! Moi, c’est Riko, et voici ma bibliothèque. Choisis un livre, tourne les pages, et écoute.'),
     plans(4, 'Pousse la porte. Une histoire a déjà ton nom sur le bout de la langue.'),

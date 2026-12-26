@@ -40,7 +40,7 @@ def livres_fables():
     return [dict(genre='fable', src=i, titre=c['titre'], resume=c['accroche'], persos=[], lecons=[111, 399]) for i, (c, _) in enumerate(FABLES)]
 
 
-LECON_CHANT = next((n for n, a in sorted(g.LECONS.items()) if re.search(r'chant|chanson|rythme', a['titre'], re.I)), 111)
+LECON_CHANT = 592 if 592 in g.LECONS else 111
 
 
 def dessin(nom, k):
