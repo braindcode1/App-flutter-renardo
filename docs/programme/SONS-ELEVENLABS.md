@@ -44,7 +44,7 @@ Raccourcies par montage, sans nouvelle génération (l'air et le vent étaient c
 ## La route (auto-école) : enregistrée le 26 décembre 2026
 
 312 phrases de Simon (`mvhJVdVoTWVUtL4keT7W`, `eleven_v4`, une seule prise) : panneaux (`panneau-…`), questions et réponses du code (`code-…`),
-conduite (`conduite-…`) et marques (`marque-…`). Elles sont dans `assets/voix`, avec leur ligne dans `index.json` ; `a-enregistrer.json` est vide.
+conduite (`conduite-…`) et marques (`marque-…`). Et 22 phrases du jeu « Le permis vélo » (`permis-velo-…`), qui était muet. Elles sont dans `assets/voix`, avec leur ligne dans `index.json` ; `a-enregistrer.json` est vide.
 
 ## « Le monde et nous » et « Les langues du monde »
 
