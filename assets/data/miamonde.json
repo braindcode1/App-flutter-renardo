@@ -276,7 +276,7 @@
    "aliment": "betterave-rouge",
    "recette": "theme-gouters-enfants-38",
    "plat": "Muffins roses à la betterave et à la framboise",
-   "liste": [],
+   "liste": ["Betterave cuite", "Framboises", "Farine", "Œufs"],
    "cours": 233,
    "probleme": "Un tableau tout rose au musée. L'artiste a les mains très rouges.",
    "decouverte": "Quand le gâteau cuit, c'est une transformation : on ne revient pas en arrière."
@@ -288,7 +288,7 @@
    "aliment": "epinard",
    "recette": "theme-gouters-enfants-59",
    "plat": "Crêpes vertes aux épinards et à la banane",
-   "liste": [],
+   "liste": ["Épinards", "Banane", "Farine", "Lait"],
    "cours": 734,
    "probleme": "Épinardo promet des muscles en une bouchée. Rien ne se passe.",
    "decouverte": "Aucun aliment n'est magique : on varie, c'est tout."
@@ -300,7 +300,7 @@
    "aliment": "kiwi",
    "recette": "theme-gouters-enfants-63",
    "plat": "Brochettes de kiwi et de fraise pour les 6-10 ans",
-   "liste": [],
+   "liste": ["Kiwis", "Fraises", "Citron", "Menthe"],
    "cours": 391,
    "probleme": "Personne n'invite le kiwi : il a l'air d'un caillou qui a froid.",
    "decouverte": "Regarder, toucher, sentir : on ne juge pas sur la peau."
@@ -312,7 +312,7 @@
    "aliment": "courgette",
    "recette": "theme-bar-pates-47",
    "plat": "Rubans de courgette poêlés au citron",
-   "liste": [],
+   "liste": ["Courgettes", "Citron", "Ail", "Persil"],
    "cours": 392,
    "probleme": "Zara saute toujours des étapes. Son gratin est encore dans le frigo.",
    "decouverte": "Avant de cuisiner, on lit toute la recette."
@@ -324,7 +324,7 @@
    "aliment": "avocat",
    "recette": "monde-mexique-01",
    "plat": "Guacamole",
-   "liste": [],
+   "liste": ["Avocats", "Citrons verts", "Tomate", "Coriandre"],
    "cours": 292,
    "probleme": "Un procès : qui a oublié le citron ? L'avocat devient tout brun.",
    "decouverte": "Une recette est un algorithme : l'ordre compte."
@@ -336,7 +336,7 @@
    "aliment": "lentille-verte",
    "recette": "monde-jordanie-05",
    "plat": "Mujaddara",
-   "liste": [],
+   "liste": ["Lentilles", "Riz basmati", "Oignons", "Cumin"],
    "cours": 734,
    "probleme": "Trois cents lentilles tiennent une pancarte minuscule. Il faut se baisser pour la lire.",
    "decouverte": "Les légumes secs, on y pense deux fois par semaine."
