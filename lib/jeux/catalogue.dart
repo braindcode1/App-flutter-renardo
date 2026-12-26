@@ -40,6 +40,9 @@ String cheminAffiche(String id) => 'assets/jeux/affiches/affiche-$id.webp';
 /// idée du livre et s'ouvrent au fil des activités ; les suivants s'ouvrent
 /// chacun avec une activité précise (créer un jeu, citoyenneté, géographie,
 /// histoire, anglais).
+/// Les jeux qui ne sont pas liés à une leçon : 5 de la récré, 8 petits jeux de cuisine, la grande cantine, le duel de cartes et l'aventure des six éléments.
+const autresJeux = 5 + 8 + 1 + 1 + 1;
+
 const jeux = [
   Jeu(id: 'course', titre: 'La course aux étoiles', accroche: 'Cours avec Riko !', regle: 'Ramasse les étoiles et évite les champignons. Appuie sur les grosses flèches pour changer de chemin.', pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.directions_run_rounded, seuil: 1),
   // La salle IA : les sept amis IA (jeux-src/salon-ia.js). Personnages inventés, non officiels ; aucune IA dans ces jeux.

@@ -1,19 +1,22 @@
 """Remonte les deux vidéos dans l'ordre d'une journée (fil.py), avec un chemin que Riko suit du début à la fin.
     python3 fil_monter.py <dossier> <dossier des vidéos d'avant l'auto-école> <sortie> [presentation|brochure]
-Le dossier contient ph, vh, pa, va, pb, vb en .mp4 (fil.py puis filmer.cjs). Le son est le même pour les deux ; --planche s'arrête au plan de montage."""
+Le dossier contient ph, vh, pa, va, pb, vb, pl, vl en .mp4 (fil.py puis filmer.cjs). Le son est le même pour les deux ; --planche s'arrête au plan de montage."""
 import os, subprocess, sys
 import numpy as np
 from PIL import Image
 from fil_bande import bande
-from fil import ETAPES, AUTO, DUREE_AUTO, BIBLIO, DUREE_BIBLIO, VOIX_A, IPS, VJ
+from fil import ETAPES, AUTO, DUREE_AUTO, BIBLIO, DUREE_BIBLIO, LIRE, DUREE_LIRE, VOIX_A, IPS, VJ
 D, P, O = sys.argv[1:4]; R = os.path.dirname(os.path.abspath(__file__)) + '/../../../'; H = 44100; A = R + 'assets/'
 # les passages gardés : de, à (s, pour le son), puis pour chaque vidéo la première et la dernière image propres (sans la transition d'avant ni celle d'après)
 Q = {'intro': (0, 15.2, (0, 0), (367, 357)), 'classes': (15.25, 73.6, (376, 374), (1771, 1761)), 'salle-ia': (282.5, 295.65, (6790, 6798), (7095, 7095)), 'ateliers': (299.15, 310.8, (7188, 7180), (7440, 7457)),
      'eleves': (128.0, 159.9, (3080, 3083), (3830, 3828)), 'jeux': (73.7, 104.8, (1783, 1778), (2512, 2508)), 'cantine': (161.7, 190.2, (3890, 3882), (4554, 4554)), 'miamonde': (270.6, 282.4, (6507, 6516), (6781, 6779)),
      'monde': (243.3, 253.7, (5855, 5841), (6092, 6090)), 'histoires': (253.72, 270.55, (6099, 6109), (6500, 6497)), 'cartes': (106.35, 127.9, (2557, 2552), (3068, 3050)), 'duel': (190.3, 211.1, (4562, 4571), (5069, 5058)),
      'parents': (211.12, 239.5, (5075, 5079), (5742, 5740)), 'annee': (310.85, 350.05, (7467, 7474), (8396, 8400)), 'fin': (354.6, 364.33, (8511, 8511), (8743, 8743))}
-SUITE = [['classes', 'salle-ia', 'ateliers'], ['eleves', 'jeux'], ['cantine', 'miamonde'], ['monde', 'AUTO', 'histoires'], ['cartes', 'duel'], ['BIBLIO', 'parents'], ['annee']]
-PAGE = {'AUTO': (AUTO, DUREE_AUTO, 'a'), 'BIBLIO': (BIBLIO, DUREE_BIBLIO, 'b')}   # voix, durée, dernière lettre du film
+if os.path.exists(P + '/chiffres.txt'):    # les vidéos d'avant sont passées par chiffres.py : l'intro et les jeux à fabriquer y sont plus longs
+    from chiffres import DEC_INTRO, decale
+    Q = {n: ((0, 15.2 + DEC_INTRO / IPS, d, tuple(x + DEC_INTRO for x in f)) if n == 'intro' else (de + decale(round((de + .1) * IPS)) / IPS, au + decale(round(au * IPS)) / IPS, tuple(x + decale(x) for x in d), tuple(x + decale(x) for x in f))) for n, (de, au, d, f) in Q.items()}
+SUITE = [['classes', 'salle-ia', 'ateliers'], ['eleves', 'jeux'], ['cantine', 'miamonde'], ['monde', 'AUTO', 'histoires'], ['cartes', 'duel'], ['BIBLIO', 'LIRE', 'parents'], ['annee']]
+PAGE = {'AUTO': (AUTO, DUREE_AUTO, 'a'), 'BIBLIO': (BIBLIO, DUREE_BIBLIO, 'b'), 'LIRE': (LIRE, DUREE_LIRE, 'l')}   # voix, durée, dernière lettre du film
 PLAN = [('intro', None)]             # (passage, étape) ; ('CARTE', k) pour la carte d'étape
 for k, l in enumerate(SUITE): PLAN += [('CARTE', k)] + [(n, k) for n in l]
 PLAN.append(('fin', None))

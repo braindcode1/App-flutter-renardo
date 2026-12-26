@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/cartes.dart';
+import '../data/eleves.dart';
 import '../data/kits.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
@@ -278,6 +279,47 @@ class PageAlbumKits extends StatelessWidget {
             ),
           ]),
         ),
+      ),
+    );
+  }
+}
+
+/// La carte de l'avatar en 3D, dans l'atelier : l'enfant l'habille, puis l'emporte avec un adulte.
+class RectoAvatar extends StatelessWidget {
+  const RectoAvatar(this.eleve, {super.key});
+  final Eleve eleve;
+  @override
+  Widget build(BuildContext context) {
+    const c = Couleurs.violet;
+    return Semantics(
+      label: 'Jeu à fabriquer : mon avatar en 3D',
+      child: _Cadre(
+        couleur: c,
+        child: Stack(children: [
+          Positioned(
+            left: 0,
+            right: 0,
+            top: 0,
+            height: 276,
+            child: DecoratedBox(
+              decoration: const BoxDecoration(gradient: RadialGradient(center: Alignment(0, -.2), radius: .8, colors: [Colors.white, c])),
+              child: Padding(padding: const EdgeInsets.only(top: 26), child: Image.asset(eleve.image, fit: BoxFit.contain, alignment: Alignment.topCenter, errorBuilder: (_, _, _) => const Icon(Icons.face_rounded, size: 120, color: Colors.white))),
+            ),
+          ),
+          Positioned(left: 9, top: 9, child: PastilleCarte(couleur: c, bord: Colors.white, child: Row(mainAxisSize: MainAxisSize.min, children: [const Icon(Icons.view_in_ar_rounded, size: 15, color: Colors.white), Text(' En 3D', style: titreCarte.copyWith(fontSize: 13, color: Colors.white))]))),
+          const Positioned(left: 0, right: 0, top: 270, bottom: 0, child: ColoredBox(color: Color(0xFFFFFBF2))),
+          const Positioned(left: 8, right: 8, top: 250, height: 42, child: Ruban('Mon avatar en 3D', couleur: c, bord: Metal.or, taille: 22)),
+          Positioned(
+            left: 12,
+            right: 12,
+            top: 300,
+            bottom: 12,
+            child: Column(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
+              FittedBox(fit: BoxFit.scaleDown, child: Text('Habille-le, puis emporte-le !', style: titreCarte.copyWith(fontSize: 16))),
+              FittedBox(fit: BoxFit.scaleDown, child: Row(children: [const Icon(Icons.family_restroom_rounded, size: 20, color: c), Text(' Avec un adulte', style: texteCarte.copyWith(fontSize: 13, fontWeight: FontWeight.w800))])),
+            ]),
+          ),
+        ]),
       ),
     );
   }

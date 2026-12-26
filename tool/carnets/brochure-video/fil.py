@@ -2,10 +2,11 @@
     python3 fil.py <dossier>   -> <dossier>/{ph,vh}.html (les sept cartes d'étape), {pa,va}.html (l'auto-école, une seule page) et {pb,vb}.html (la bibliothèque), à filmer avec filmer.cjs
 fil_monter.py remonte ensuite les deux vidéos, fil_pdf.py la brochure. Les voix du fil sont ici : fil-journee.mp3, fil-biblio.mp3 et leurs mots minutés, fil-voix.json.
 Le dossier est celui d'auto_ecole.py (écrans e-*.png, permis.png, magique.png). Les couvertures viennent de livres.py.
-La bibliothèque porte la pastille « Bientôt » tant que ses livres ne sont pas dans l'application : BIENTOT = '' l'enlève (et la dernière voix de BIBLIO avec)."""
+La page {pl,vl} montre ce qu'on lit (culture, cuisine, savoirs) et l'atelier des mots ; sa voix, fil-lire.mp3, finit par deux voix de tool/livres/voix (mot-citrouille, lire-oui).
+Pour remettre une pastille « Bientôt » sur la bibliothèque : BIENTOT = 'Bientôt' (et le dernier passage de fil-biblio.mp3, 15,93 à 17,75)."""
 import json, math, os, sys
 IPS = 24
-VJ, VB = 'fil-journee', 'fil-biblio'
+VJ, VB, VL = 'fil-journee', 'fil-biblio', 'fil-lire'
 # heure, titre, image ronde, décor, durée de la carte (s), passage de la voix fil-journee (de, à)
 ETAPES = [
  ('8 h', 'En classe', 'fetes/fete-rentree.webp', 'images/histoires/decor-bibliotheque.webp', 5.0, (0, 3.9)),
@@ -20,9 +21,10 @@ SOMMAIRE = ['les leçons, les vidéos, le quiz, le devoir', 'les élèves, les j
 VOIX_A = .75                       # la voix commence .75 s après le début de la carte
 AUTO = [(VJ, .35, 26.42, 31.87), (VJ, 6.0, 32.82, 34.97), (VJ, 8.4, 35.89, 39.6)]   # voix, début, de, à
 DUREE_AUTO = 12.5
-BIENTOT = 'Bientôt'
-BIBLIO = [(VB, .35, 0, 2.7), (VB, 3.15, 4.15, 9.5), (VB, 8.65, 10.55, 14.98), (VB, 13.2, 15.93, 17.75)]
-DUREE_BIBLIO = 15.25
+BIENTOT = ''
+BIBLIO = [(VB, .35, 0, 2.7), (VB, 3.15, 4.15, 9.5), (VB, 8.65, 10.55, 14.98)]
+DUREE_BIBLIO = 13.5
+LIRE = [(VL, .3, 0, 17.6)]; DUREE_LIRE = 18.5
 P_H = [(175 + 262 * k, 790 + (-50 if k % 2 else 35)) for k in range(7)]
 P_V = [(190, 810), (540, 810), (890, 810), (715, 1090), (365, 1090), (190, 1370), (540, 1370)]; FIN_V = (890, 1370)
 
@@ -105,7 +107,7 @@ if __name__ == '__main__':
     V['ecrire']('va', 0, DUREE_AUTO, ''.join(f'<div class="pg" id="{i}">{h}</div>' for i, h in reversed(B)), G, js)
 
     # ---- la bibliothèque de Riko : des couvertures du catalogue, un livre qui s'ouvre
-    C = 'file://' + os.path.dirname(os.path.abspath(__file__)) + '/livres/'; c = '#143D2A'; b1, b2, b3, b4 = [x[1] for x in BIBLIO]
+    C = 'file://' + os.path.dirname(os.path.abspath(__file__)) + '/livres/'; c = '#143D2A'; b1, b2, b3 = [x[1] for x in BIBLIO]; b4 = 13.2
     couv = lambda i, x, y, l, z=4, r=0: f'<img class="a" id="b{i}" src="{C}{i}.webp" style="left:{x}px;top:{y}px;width:{l}px;height:{l * 4 // 3}px;border-radius:4px 12px 12px 4px;box-shadow:0 12px 24px #0009;z-index:{z};transform:rotate({r}deg)">'
     PAGES = [('decor-jardin-fleurs', f'<img class="a" src="{C}tournesol.webp" style="left:12%;bottom:4%;height:74%"><img class="a" src="{A}renardeau/renardeau-eleve-marche.webp" style="right:12%;bottom:4%;height:62%">', 'Les tournesols<br>baissent la tête.'), ('decor-chateau-brumes', f'<img class="a" src="{A}eleves/aya.webp" style="left:0;right:0;margin:auto;bottom:2%;height:92%">', 'Aya la voit.<br>Aya bâille aussi !')]
     vue = lambda k: f'<div class="a" style="inset:0;background:url({A}images/histoires/{PAGES[k][0]}.webp) center/cover;overflow:hidden">{PAGES[k][1]}</div>'
@@ -117,7 +119,7 @@ if __name__ == '__main__':
     dit = [next(t for m, t in M[VB] if m.startswith(w)) - 4.15 + b2 for w in ('princesses', 'enquêtes', 'dragons', 'étoiles')]
     o = f'<img class="fd" src="{A}images/histoires/decor-bibliotheque.webp" style="filter:blur(4px);transform:scale(1.04)"><div class="fd a" style="background:linear-gradient(90deg,{c}F5 34%,{c}B0 70%,{c}66)"></div>{CADRE}' + tt(100, 66, 92, 'La bibliothèque', 't0') + tt(100, 162, 92, 'de Riko', 't1')
     o += tx('a0', 296, 'Riko lit l’histoire, l’enfant tourne les pages, et il apprend à lire tout seul.', 38, 670)
-    o += ''.join(f'<div class="a" id="k{k}" style="left:{104 + k * 224}px;top:492px;width:215px;font:700 30px/1.2 Nunito;color:#fff"><div style="font:800 80px/1 Baloo2;color:#FFC83D;white-space:nowrap">{n}</div>{t}</div>' for k, (n, t) in enumerate([('25', 'rayons à<br>explorer'), ('1 250', 'livres<br>au catalogue'), ('3 à 12', 'ans, chacun<br>à son niveau')]))
+    o += ''.join(f'<div class="a" id="k{k}" style="left:{[104, 262, 600][k]}px;top:492px;width:{[150, 330, 230][k]}px;font:700 30px/1.2 Nunito;color:#fff"><div style="font:800 80px/1 Baloo2;color:#FFC83D;white-space:nowrap">{n}</div>{t}</div>' for k, (n, t) in enumerate([('28', 'rayons à<br>explorer'), ('+ 1 500', 'livres à lire,<br>à télécharger'), ('3 à 12', 'ans, chacun<br>à son niveau')]))
     o += f'<img class="a" id="rl" src="{A}renardeau/renardeau-eleve-livre.webp" style="left:330px;top:668px;height:350px;filter:drop-shadow(0 12px 12px #0007);z-index:6">' + past(100, 760, 52, -7)
     o += ''.join(couv(i, 830 + i % 6 * 170, 82 + i // 6 * 228, 158) for i in range(12)) + livre(890, 570, 440, 400, 48)
     js = de('#t0', .1, 'x:-260') + de('#t1', .25, 'x:-260') + de('#rl', .5, 'y:420') + ''.join(pop(f'#b{i}', round(.6 + i * .12, 2)) for i in range(12)) + de('#a0', b3, 'x:-260') + ''.join(pop(f'#k{i}', round(b2 + 1 + i * 1.1, 2)) for i in range(3))
@@ -132,3 +134,29 @@ if __name__ == '__main__':
     js = ''.join(f"tl.to('#s{k}',{{xPercent:-100,duration:.32,ease:'power2.inOut'}},{t:.2f});" for k, t in enumerate([s1, s2])) + ''.join(f"tl.from('#u{k}',{{scale:1.6,opacity:0,duration:.3,ease:'power4.in'}},{t + .1:.2f});" for k, t in enumerate([0, s1 + .1, s2 + .1])) + ''.join(f"tl.from('#m{i}',{{scale:0,duration:.4,ease:'back.out(1.5)'}},{.35 + i * .08:.2f});" for i in range(12)) + "tl.from('#rl',{y:900,duration:.55,ease:'back.out(1.1)'},1.1);"
     js += ''.join(f"tl.from('#b{i}',{{y:1500,rotation:{[-40, 40][i % 2]},duration:.5,ease:'back.out(1.1)'}},{t - .25:.2f});" for i, t in enumerate(dit)) + f"tl.from('#lv',{{scale:.3,duration:.5,ease:'back.out(1.2)'}},{s2 + .3}).to('#fe',{{rotationY:-180,duration:1,ease:'power1.inOut'}},{b3 + .95}).from('#r2',{{y:900,duration:.5,ease:'back.out(1.1)'}},{s2 + .8});" + (f"tl.from('#bt',{{scale:3,opacity:0,duration:.35,ease:'power4.in'}},{b4});" if BIENTOT else '')
     V['ecrire']('vb', 0, DUREE_BIBLIO, ''.join(f'<div class="pg" id="{i}" style="isolation:isolate">{h}</div>' for i, h in reversed(P)), st(BIBLIO, DUREE_BIBLIO), js)
+
+    # ---- à lire et à prononcer : trois vrais livres, une histoire et un savoir, puis l'atelier des mots
+    W = lambda m, n=0: round([t for x, t in M[VL] if x.startswith(m)][n] + .3, 2); k1, k2, k3, k4 = W('culture'), W('cuisine'), W('savoirs'), W('Et'); ci, tr, mo, ou = W('Ci…'), W('trouille'), W('Citrouille'), W('Oui')
+    LV = [('12', 'La culture', '#C2347B', k1), ('menu', 'La cuisine', '#B07A00', k2), ('13', 'Les savoirs', '#0B6FA0', k3)]; vio = '#4A2A86'
+    bulle = lambda id, x, y, t, s, f, plus='': f'<div class="a" id="{id}" style="left:{x}px;top:{y}px;background:{f};color:#fff;border:5px solid #fff;border-radius:60px;padding:{s * .3:.0f}px {s * .6:.0f}px {s * .06:.0f}px;font:800 {s}px/1.1 Baloo2;white-space:nowrap;box-shadow:0 10px 20px #0007;{plus}">{t}</div>'
+    couvre = lambda id, f, x, y, l, plus='': f'<img class="a" id="{id}" src="{C}{f}.webp" style="left:{x}px;top:{y}px;width:{l}px;height:{l * 4 // 3}px;border-radius:4px 14px 14px 4px;box-shadow:0 14px 28px #0009;{plus}">'
+    son = lambda s: f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="#fff"><path d="M3 9v6h4l5 5V4L7 9z"/><path d="M15 8a5 5 0 0 1 0 8M17.5 5a9 9 0 0 1 0 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>'
+    def atelier(x, y, l, s):          # le mot en deux syllabes, puis entier, avec le haut-parleur
+        carte = lambda id, xx, ll, m, f: f'<div class="a" id="{id}" style="left:{xx}px;top:{y}px;width:{ll}px;height:{s * 1.5:.0f}px;background:{f};border:6px solid #fff;border-radius:26px;text-align:center;font:800 {s}px/{s * 1.62:.0f}px Baloo2;color:#fff;box-shadow:0 12px 22px #0006">{m}</div>'
+        g = round(l * .3)
+        return carte('sy0', x, g, 'ci', '#E0315B') + carte('sy1', x + g + 20, l - g - 20, 'trouille', '#1F8A4C') + f'<div class="a" id="mo" style="left:{x}px;top:{y + s * 1.5 + 34:.0f}px;width:{l}px;height:{s * 1.5:.0f}px;background:#fff;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:{s * .3:.0f}px;font:800 {s}px/1 Baloo2;color:{vio};box-shadow:0 12px 22px #0006"><span style="display:grid;place-items:center;width:{s * 1.05:.0f}px;height:{s * 1.05:.0f}px;border-radius:50%;background:#FF8A1E">{son(round(s * .7))}</span><span style="padding-top:{s * .16:.0f}px">citrouille</span></div>'
+    dire = pop('#sy0', ci - .15, '.3') + pop('#sy1', tr - .1, '.3') + pop('#mo', mo - .15, '.35') + pop('#oui', ou - .1, '.35')
+    o = f'<img class="fd" src="{A}images/histoires/decor-bibliotheque.webp" style="filter:blur(6px);transform:scale(1.05)"><div class="fd a" style="background:{c}E0"></div><div class="a" style="left:1130px;top:0;width:790px;height:1080px;background:linear-gradient({vio},#6B45C6)"></div>{CADRE}' + tt(90, 56, 104, 'Plus de 1 500 livres', 't0') + f'<div class="tx" id="a0" style="left:96px;top:178px;width:1000px;font-size:44px">à lire ou à télécharger</div>'
+    o += ''.join(couvre(f'l{i}', f, 96 + i * 340, 300, 290) + bulle(f'e{i}', 96 + i * 340 + 145, 650, n, 40, k, 'transform:translateX(-50%);') for i, (f, n, k, _) in enumerate(LV))
+    o += ''.join(couvre(f'h{i}', f, x, 762, 188) + f'<div class="a" id="n{i}" style="left:{x + 208}px;top:{800}px;width:270px;color:#fff;font:800 42px/1.12 Baloo2">{t}</div>' for i, (f, x, t) in enumerate([('menu-histoire', 96, 'Toujours<br>une histoire…'), ('menu-recette', 600, '… et quelque<br>chose à<br>apprendre')]))
+    o += tt(1190, 60, 76, 'L’atelier des mots', 't2') + f'<div class="a" id="a1" style="left:1194px;top:152px;width:640px;color:#fff;font:700 36px/1.25 Nunito">Apprendre à lire, et bien prononcer : on lit, on écoute, on répète.</div><img class="a" id="pc" src="{A}profs/citrouille.webp" style="left:1300px;top:270px;height:350px;filter:drop-shadow(0 12px 12px #0007)">' + bulle('oui', 1530, 330, 'Tu sais lire<br>ce mot !', 40, '#E0315B', 'transform:rotate(5deg);') + atelier(1194, 640, 650, 104)
+    js = de('#t0', .1, 'x:-260') + de('#a0', .3, 'x:-260') + ''.join(f"tl.from('#l{i}',{{y:900,rotation:{[-30, 25, 30][i]},duration:.55,ease:'back.out(1.1)'}},{t - .25:.2f}).from('#e{i}',{{opacity:0,duration:.2}},{t + .4:.2f});" for i, (*_, t) in enumerate(LV)) + ''.join(f"tl.from('#h{i}',{{y:420,duration:.5,ease:'back.out(1.1)'}},{t}).from('#n{i}',{{opacity:0,duration:.3}},{t + .25});" for i, t in enumerate([W('histoire') - .3, W('quelque') - .2]))
+    js += de('#t2', k4 - .1, 'x:260') + de('#a1', W('apprends') - .1, 'x:260') + f"tl.from('#pc',{{y:900,duration:.55,ease:'back.out(1.1)'}},{k4 + .2});" + dire
+    E.ecrire('pl', 0, DUREE_LIRE, f'<div class="pg">{o}</div>', js)
+    z1, z2 = W('Dans') - .1, k4 - .1
+    P = [('s0', fv(.6) + ti('u0', 'Plus de<br>1 500 livres', 110, 150) + bulle('a0', 540, 440, 'à lire ou à télécharger', 62, '#E0315B', 'transform:translateX(-50%);') + ''.join(couvre(f'l{i}', f, 35 + i * 340, 640 + i % 2 * 150, 330) + bulle(f'e{i}', 200 + i * 340, 1050 + i % 2 * 150, n, 54, k, 'transform:translateX(-50%);') for i, (f, n, k, _) in enumerate(LV))),
+         ('s1', fv(.6) + ti('u1', 'Toujours<br>une histoire', 110, 150) + couvre('h0', 'menu-histoire', 90, 500, 480, 'transform:rotate(-3deg);') + couvre('h1', 'menu-recette', 500, 720, 480, 'transform:rotate(3deg);z-index:5;') + bulle('n0', 60, 1180, '… et quelque<br>chose à apprendre', 66, '#E0315B', 'z-index:6;transform:rotate(-3deg);')),
+         ('s2', f'<div class="fd a" style="background:linear-gradient({vio},#6B45C6)"></div>' + ti('u2', 'L’atelier<br>des mots', 110, 150) + f'<div class="a" id="a1" style="left:0;top:432px;width:1080px;text-align:center;color:#fff;font:800 58px/1.2 Baloo2">Apprendre à lire,<br>et bien prononcer</div><img class="a" id="pc" src="{A}profs/citrouille.webp" style="left:180px;top:590px;height:400px;filter:drop-shadow(0 12px 12px #0007)">' + bulle('oui', 480, 670, 'Tu sais lire<br>ce mot !', 72, '#E0315B', 'transform:rotate(5deg);') + atelier(110, 1010, 860, 116))]
+    js = ''.join(f"tl.to('#s{k}',{{xPercent:-100,duration:.32,ease:'power2.inOut'}},{t:.2f});" for k, t in enumerate([z1, z2])) + ''.join(f"tl.from('#u{k}',{{scale:1.6,opacity:0,duration:.3,ease:'power4.in'}},{t + .1:.2f});" for k, t in enumerate([0, z1 + .1, z2 + .1])) + pop('#a0', .9) + ''.join(f"tl.from('#l{i}',{{y:1500,rotation:{[-35, 35, -35][i]},duration:.55,ease:'back.out(1.1)'}},{t - .25:.2f}).from('#e{i}',{{opacity:0,duration:.2}},{t + .4:.2f});" for i, (*_, t) in enumerate(LV))
+    js += f"tl.from('#h0',{{y:1500,duration:.5,ease:'back.out(1.1)'}},{z1 + .3}).from('#h1',{{y:1300,duration:.5,ease:'back.out(1.1)'}},{W('quelque') - .3});" + pop('#n0', W('quelque')) + f"tl.from('#a1',{{opacity:0,duration:.3}},{W('apprends')}).from('#pc',{{y:1400,duration:.55,ease:'back.out(1.1)'}},{z2 + .5});" + dire
+    V['ecrire']('vl', 0, DUREE_LIRE, ''.join(f'<div class="pg" id="{i}" style="isolation:isolate">{h}</div>' for i, h in reversed(P)), st(LIRE, DUREE_LIRE), js)

@@ -519,7 +519,7 @@ class _BulleParoleState extends State<_BulleParole> {
   Timer? _tic;
 
   List<String> get _phrases => [
-        if (widget.niveau case final n?) 'Coucou ! Tes ${n.lecons(widget.contenu).length} leçons de ${n.nom} t\'attendent.' else 'Coucou ! Ici, ${widget.contenu.activites.length} leçons et ${jeux.length} jeux t\'attendent.',
+        if (widget.niveau case final n?) 'Coucou ! Tes ${n.lecons(widget.contenu).length} leçons de ${n.nom} t\'attendent.' else 'Coucou ! Ici, ${widget.contenu.activites.length} leçons et ${jeux.length + autresJeux} jeux t\'attendent.',
         for (final m in widget.matieres) '${m.titre} : ${m.accroche.toLowerCase()} (${m.activites(widget.contenu).where((a) => widget.niveau == null || a.ageMin == widget.niveau!.age).length} leçons).',
         'Et ${jeux.length} jeux en 3D pour jouer après les leçons !',
         'Touche-moi : je te fais la visite !',

@@ -86,6 +86,11 @@ void main() {
     }
   });
 
+  test('204 jeux en papier et l\'avatar en 3D : 205 jeux à fabriquer ; 220 jeux en tout', () {
+    expect(kits.length + 1, 205);
+    expect(jeux.length + autresJeux, 220);
+  });
+
   test('le dé fermé est un vrai cube', () {
     final p = [for (final m in sceneDuKit(kits.firstWhere((k) => k.id == 'de'), 1).morceaux) ...m.espace];
     for (final (a, b) in [(p.map((q) => q.x), 58), (p.map((q) => q.y), 58), (p.map((q) => q.z), 58)]) {
@@ -101,20 +106,26 @@ void main() {
     final p = await avec(['chateau:3:9']);
     await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranKits(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
-    expect(find.text('1 jeu gagné sur ${kits.length}'), findsOneWidget);
+    expect(find.text('1 jeu gagné sur ${kits.length}, et ton avatar en 3D !'), findsOneWidget);
     await t.tap(find.byKey(const Key('kit-chateau')));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('kit-imprimer')), findsOneWidget);
     await t.pageBack();
     await t.pumpAndSettle();
+    expect(find.byKey(const Key('kit-avatar')), findsOneWidget, reason: 'le 205e jeu à fabriquer');
     await t.tap(find.byKey(const Key('kits-plier')));
     await t.pumpAndSettle();
+    expect(find.byKey(const Key('kit-avatar')), findsNothing);
     expect(find.byKey(const Key('kit-chateau')), findsNothing);
+    await t.ensureVisible(find.byKey(const Key('kit-bateau')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('kit-bateau')));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('kit-imprimer')), findsNothing);
     expect(find.byKey(const Key('jouer-pour-gagner')), findsOneWidget);
     await t.pageBack();
+    await t.pumpAndSettle();
+    await t.drag(find.byType(CustomScrollView), const Offset(0, 1200));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('kits-tous')));
     await t.enterText(find.byKey(const Key('kits-chercher')), 'pyramide');
