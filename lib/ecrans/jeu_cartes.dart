@@ -9,6 +9,7 @@ import '../data/cartes.dart';
 import '../data/contenu.dart';
 
 import '../data/familles.dart';
+import '../data/cartes_lecteur.dart';
 import '../data/noel.dart';
 import '../data/perfection.dart';
 import '../data/progres.dart';
@@ -18,6 +19,7 @@ import '../widgets/carte_devoir.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/carte_perfect.dart';
 import '../widgets/carte_fete.dart';
+import '../widgets/carte_lecteur.dart';
 import '../widgets/carte_noel.dart';
 import 'saison.dart';
 import '../widgets/carte_ultra.dart';
@@ -30,6 +32,7 @@ import 'activite.dart';
 import 'album.dart';
 import 'carnets.dart';
 import 'livre_cartes.dart';
+import 'pouvoirs_lecteur.dart';
 
 const _nuit = Color(0xFF101A3C);
 const _titre = TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, height: 1.1, color: Colors.white);
@@ -77,7 +80,7 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   _Vitrine(toutes.where((f) => f.complete).firstOrNull ?? toutes.first, reunies: reunies),
                   if (widget.progres.carteDeDuel case final n?) ...[
                     const SizedBox(height: 16),
-                    Center(child: SizedBox(width: 232, child: CarteRelief(aura: ElementCarte.feu, enfant: (p, t) => n is PouvoirNoel ? CarteNoel(n) : CarteFeteVue(n as CarteFete)))),
+                    Center(child: SizedBox(width: 232, child: CarteRelief(aura: ElementCarte.feu, enfant: (p, t) => switch (n) { final PouvoirNoel x => CarteNoel(x), final CarteLecteur x => CarteLecteurVue(x, eleve: Perfection.eleveChoisi, t: t), _ => CarteFeteVue(n as CarteFete) }))),
                   ],
                   const SizedBox(height: 12),
                   GrosBouton(key: const Key('cartes-fetes'), texte: 'Mes cartes de fête', sousTexte: 'Une à chaque fête et à chaque saison', icone: Icons.celebration_rounded, couleur: widget.progres.saison.fete.couleur, onTap: () => EcranSaison.ouvrir(context, widget.progres)),
@@ -97,9 +100,11 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                     height: 176,
                     child: ListView(key: const Key('cartes-secretes'), scrollDirection: Axis.horizontal, children: [
                       for (final f in FlammePerfect.values)
-                        Padding(padding: const EdgeInsets.only(right: 10), child: switch (widget.progres.cartesCachees.where((c) => c.flamme == f).firstOrNull) { final c? => CartePerfect(c), null => const CartePerfectCachee() }),
+                        Padding(padding: const EdgeInsets.only(right: 10), child: switch (widget.progres.cartesCachees.where((c) => c.flamme == f).firstOrNull) { final c? => CartePerfect(c, pouvoir: widget.progres.pouvoirDe(f)?.nom), null => const CartePerfectCachee() }),
                     ]),
                   ),
+                  const SizedBox(height: 14),
+                  GrosBouton(key: const Key('cartes-lecteur'), texte: 'Mes super-pouvoirs de lecture', sousTexte: '${widget.progres.cartesLecteur.length} sur ${CarteLecteur.values.length} · Une carte tous les 50 livres', icone: Icons.auto_stories_rounded, couleur: Couleurs.violet, onTap: () => Navigator.of(context).push(_page(EcranPouvoirsLecteur(progres: widget.progres)))),
                   const SizedBox(height: 18),
                   Text('Mes cartes magiques', style: _titre.copyWith(fontSize: 26)),
                   Row(children: [
@@ -748,7 +753,7 @@ class _EcranDuelState extends State<EcranDuel> {
               });
               if (noel) _dire([?duel.noel!.clip]);
             },
-            icon: Icon(noel ? Icons.check_circle_rounded : Icons.ac_unit_rounded, size: 22),
+            icon: Icon(noel ? Icons.check_circle_rounded : (duel.noel is CarteLecteur ? Icons.auto_stories_rounded : Icons.ac_unit_rounded), size: 22),
             label: Text('${duel.noel!.etiquette} : ${duel.noel!.nom}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
           ),
         ),

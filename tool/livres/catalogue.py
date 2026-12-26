@@ -341,4 +341,6 @@ if __name__ == '__main__':
     t = Counter(l['titre'] for l in LIVRES)
     print('titres en double :', [k for k, v in t.items() if v > 1])
     print(Counter(l['genre'] for l in LIVRES), 'épisodes', sum(l['genre'] == 'serie' for l in LIVRES))
+    for l in LIVRES:
+        l["titre"], l["resume"] = (re.sub(r"\bcoeur", "cœur", re.sub(r"\boeuf", "œuf", t)) for t in (l["titre"], l["resume"]))
     (ICI / 'livres.json').write_text('[\n' + ',\n'.join(json.dumps(l, ensure_ascii=False) for l in LIVRES) + '\n]\n')

@@ -577,7 +577,14 @@ def fabrique(l):
     for p in pg:  # une page muette dont le texte exact a déjà été dit quelque part : on reprend cette voix
         if not p['voix'] and p['texte'] and (v := dits().get(__import__('voix').dit(p['texte']))):
             p['voix'] = [v]
+        p['texte'] = lier(p['texte'])
+        p['html'] = re.sub(r'>[^<]+', lambda m: lier(m[0]), p['html'])
     return pg
+
+
+def lier(t):
+    """« oeufs » s'écrit « œufs »."""
+    return re.sub(r'\b(c|b|s|n|m|v)?(o)e(?=uf|ur|ud|uvr|il|u\b|ux\b)', lambda m: (m[1] or '') + ('Œ' if m[0].isupper() or m[2] == 'O' else 'œ'), t, flags=re.I) if re.search('oe', t, re.I) else t
 
 
 @lru_cache(None)

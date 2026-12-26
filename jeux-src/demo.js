@@ -121,6 +121,18 @@ const scenes = {
       t.to(e, { y: '-=16', duration: 0.38, ease: 'power1.out', yoyo: true, repeat: -1, repeatDelay: 0.25 }, 3.2 + i * 0.13);
     });
   },
+  // la bibliothèque : les livres volent hors de l'étagère et se posent autour de lui
+  livres(t) {
+    riko(t, 0.62);
+    const l = petit() * 0.27, places = [[0.2, 0.15, -8], [0.5, 0.11, 2], [0.8, 0.15, 8], [0.13, 0.55, -6], [0.87, 0.55, 6], [0.8, 0.88, 5]];
+    const livres = effectif.biblio.map((n, i) => {
+      const e = image(`/bibliotheque/${n}.webp`, l, l * 1.333, { x: places[i][0], y: places[i][1], z: i < 5 ? 4 : 9 }, 'border-radius:4px 12px 12px 4px;box-shadow:0 10px 24px #0005,inset 7px 0 0 #0002;');
+      gsap.set(e, { rotation: places[i][2], transformPerspective: 800, transformOrigin: '0% 50%' });
+      return e;
+    });
+    t.from(livres, { y: H() * 0.6, x: (i) => (i % 2 ? 90 : -90), scale: 0.2, rotationY: -170, opacity: 0, duration: 1, ease: 'back.out(1.3)', stagger: 0.24 }, 0.2);
+    t.to(livres, { rotationY: -22, y: '-=8', duration: 1.3, ease: 'sine.inOut', stagger: { each: 0.22, repeat: -1, yoyo: true } }, 2.6);
+  },
   // les livres à imprimer s'ouvrent comme des pages
   carnets(t) {
     riko(t, 0.64);

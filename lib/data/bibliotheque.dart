@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
@@ -115,6 +114,23 @@ class LivreOuvert {
   }
 }
 
+/// Un mot avec son image et sa voix, pour les jeux de lecture.
+typedef MotImage = ({String mot, String clip, String image});
+
+/// Un poème à apprendre : ses strophes, ses voix (`<clip>-0` le titre, `-1`, `-2`… les strophes, `-a` l'astuce).
+class Poeme {
+  Poeme.fromJson(Map<String, dynamic> j)
+      : livre = j['i'] as String,
+        clip = j['c'] as String,
+        astuce = j['a'] as String,
+        auteur = j['par'] as String?,
+        strophes = [for (final s in j['v'] as List) (s as List).cast<String>()];
+  final String livre, clip, astuce;
+  final String? auteur;
+  final List<List<String>> strophes;
+  List<String> get vers => [for (final s in strophes) ...s];
+}
+
 /// La bibliothèque de Riko.
 class Bibliotheque {
   Bibliotheque(String catalogue) {
@@ -124,6 +140,8 @@ class Bibliotheque {
     familles = (j['familles'] as Map<String, dynamic>).cast<String, String>();
     rayons = [for (final r in (j['rayons'] as List).cast<Map<String, dynamic>>()) Rayon.fromJson(r)];
     livres = [for (final l in (j['livres'] as List).cast<Map<String, dynamic>>()) LivreRiko.fromJson(l)];
+    poemes = [for (final x in ((j['poemes'] as List?) ?? const []).cast<Map<String, dynamic>>()) Poeme.fromJson(x)];
+    mots = [for (final x in ((j['mots'] as List?) ?? const []).cast<List<dynamic>>()) (mot: x[0] as String, clip: x[1] as String, image: 'assets/cantine/a/${x[2]}.webp')];
     for (final l in livres) {
       (_parRayon[l.rayon] ??= []).add(l);
       _parId[l.id] = l;
@@ -135,6 +153,10 @@ class Bibliotheque {
   late final Map<String, String> familles;
   late final List<Rayon> rayons;
   late final List<LivreRiko> livres;
+
+  /// Les poèmes à savoir par cœur, et les mots qui ont une image et une voix.
+  late final List<Poeme> poemes;
+  late final List<MotImage> mots;
   final _parRayon = <String, List<LivreRiko>>{};
   final _parId = <String, LivreRiko>{};
 
@@ -255,7 +277,7 @@ extension LecteurDeRiko on Progres {
     rafraichir();
   }
 
-  /// Les paliers de la médaille du lecteur.
-  static const paliersLecteur = [5, 10, 25, 50, 100, 200, 350, 500, 1000, 1500];
+  /// Les paliers du lecteur : trois médailles, puis une carte tous les cinquante livres (lib/data/cartes_lecteur.dart).
+  static final paliersLecteur = [5, 10, 25, for (var n = 50; n <= 1750; n += 50) n];
   int get prochainPalierLecteur => paliersLecteur.firstWhere((p) => p > livresLus.length, orElse: () => paliersLecteur.last);
 }

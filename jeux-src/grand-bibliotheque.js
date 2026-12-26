@@ -1,5 +1,5 @@
-// La bibliothèque de Riko dans le Grand Monde, au pied de l'Arbre-Livre : un bâtiment coiffé d'un livre ouvert, vingt-huit livres
-// géants (un par rayon) qui tournent autour, des livres-oiseaux dans le ciel, et sept pupitres : un par famille d'histoires.
+// La bibliothèque de Riko dans le Grand Monde, au pied de l'Arbre-Livre : un bâtiment coiffé d'un livre ouvert, un livre
+// géant par rayon qui tournent autour, des livres-oiseaux dans le ciel, et sept pupitres : un par famille d'histoires.
 // Tout est dessiné ici, en quelques morceaux ; seules les couvertures sont une image (/aventure/bibliotheque.webp, faite par
 // tool/livres/planche_monde.py). On lit dans l'application : S.envoyer('bibliotheque', { famille }).
 import * as THREE from 'three';
@@ -10,9 +10,9 @@ import { sons } from './circuit-sons.js';
 import { BIBLIOTHEQUE as LIEU } from './aventure-grand.js';
 
 
-const COLONNES = 7, RANGS = 4, N = COLONNES * RANGS;
+const COLONNES = 8, RANGS = 5;
 /** Les rayons, dans l'ordre de la planche des couvertures : [couleur du dos]. */
-export const DOS = ['#D7263D', '#1B1B2F', '#1F6FD0', '#3E8E2F', '#4B3B78', '#A8480F', '#2C7A4B', '#0B6E99', '#8A5A12', '#0E7C7B', '#B8336A', '#C8511B', '#B07A00', '#34568B', '#C0392B', '#8E4FB0', '#C2407E', '#D9602B', '#5B3CC4', '#C2347B', '#1C6E5A', '#3A56B8', '#7A5A1E', '#3D4DB7', '#3F9A3A', '#D4447A', '#9A5B12', '#137A8B'];
+export const DOS = ['#D7263D', '#1B1B2F', '#1F6FD0', '#3E8E2F', '#4B3B78', '#A8480F', '#2C7A4B', '#0B6E99', '#8A5A12', '#0E7C7B', '#B8336A', '#C8511B', '#B07A00', '#34568B', '#C0392B', '#8E4FB0', '#C2407E', '#D9602B', '#5B3CC4', '#C2347B', '#1C6E5A', '#3A56B8', '#7A5A1E', '#3D4DB7', '#3F9A3A', '#D4447A', '#9A5B12', '#6C5BB8', '#14809C', '#137A8B', '#24508F', '#8A3FA0', '#4B7F1B', '#B3261E', '#1D4E9E', '#3C4F76', '#0B7A75'], N = DOS.length;
 /** Les sept familles : [identifiant, nom, ce qu'on y trouve, rang de sa couverture sur la planche]. */
 export const FAMILLES = [
   ['histoires', 'Les histoires', 'des héros, des mangas et des enquêtes', 0], ['contes', 'Contes et fables', 'des princesses, des dragons et La Fontaine', 5], ['chansons', 'Les chansons', 'des paroles qui s’allument en musique', 25],
@@ -86,7 +86,7 @@ export function creerBibliotheque(S, plan, cherPerso) {
     const lampes = new THREE.Mesh(mergeGeometries([-1, 1].map((c) => new THREE.SphereGeometry(0.36, 16, 12).translate(c * 2.95, 7.42, 3.1))), lueur('#ffd88a', 1.6)); G.add(lampes);
     // la porte à deux battants : elle s'ouvre quand on s'approche
     const battants = [-1, 1].map((c) => { const p = new THREE.Group(), m = new THREE.Mesh(mergeGeometries([boite(1.62, 3.5, 0.16, '#1f5b45', -c * 0.81, 2.45, 0), boite(1.2, 1.3, 0.06, '#2f7a5c', -c * 0.81, 3.2, 0.1), boite(1.2, 1.1, 0.06, '#2f7a5c', -c * 0.81, 1.65, 0.1), peint(new THREE.SphereGeometry(0.11, 10, 8), '#f2b33d', -c * 1.4, 2.5, 0.18)]), peinture); m.castShadow = true; p.add(m); p.position.set(c * 1.62, 0, 1.6); G.add(p); return p; });
-    // vingt-huit grands livres, un par rayon, qui font la ronde
+    // un grand livre par rayon : ils font la ronde
     const ronde = new THREE.Group(), R = 12.6, dosG = [], facesG = []; for (let i = 0; i < N; i++) { const a = i / N * TAU, y = 10.2 + Math.sin(a * 3) * 1.5, m = [Math.sin(a) * R, y, Math.cos(a) * R, a, Math.sin(i * 2.4) * 0.09]; dosG.push(...place(livre(1.95, 2.6, 0.42, DOS[i]), ...m)); facesG.push(...place([face(1.9, 2.54, i).toNonIndexed().translate(0, 0, 0.215)], ...m)); }
     const tours = new THREE.Mesh(mergeGeometries(dosG), peinture); tours.castShadow = true; ronde.add(tours); const papier = new THREE.MeshStandardMaterial({ map: tex, color: tex ? '#ffffff' : '#fff6e0', roughness: 0.6, envMapIntensity: 0.4 }); ronde.add(new THREE.Mesh(mergeGeometries(facesG), papier)); ronde.position.z = -1.6; G.add(ronde);
     jeter(G); S.poser(G, L.x, L.z, L.cap, -0.74); for (const [x, z, r] of [[-3.6, -3, 4.2], [3.6, -3, 4.2], [0, -3, 4.4], [-6, 1.7, 1.1], [6, 1.7, 1.1], [-2.95, 1.9, 0.9], [2.95, 1.9, 0.9], [-4.5, 1.5, 0.9], [4.5, 1.5, 0.9]]) S.mur(...ou(x, z), r);

@@ -22,6 +22,7 @@ import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'bibliotheque.dart';
 import 'amis.dart';
 import 'cantine.dart';
 import 'chaine.dart';
@@ -230,6 +231,8 @@ class EcranAventureState extends State<EcranAventure> {
         }
       case 'cantine':
         _cantine(m['ou'], id);
+      case 'bibliotheque':
+        unawaited(_partir(() => EcranBibliotheque.ouvrir(context, widget.contenu, p, famille: m['famille'] is String ? m['famille'] as String : null)));
       case 'album-cartes':
         unawaited(_pousser(EcranAlbum(contenu: widget.contenu, progres: p, vue: Vue.cartes)));
       case 'cooperation':
