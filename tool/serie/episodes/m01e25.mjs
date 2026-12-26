@@ -8,7 +8,7 @@ export default {
   titre: "Le yaourt et les minuscules cuisiniers", voix: REPLIQUES + '/m01e25', musique: musique('monde'), volume: .28,
   qui: { Narrateur: '-', 'Noé': 'noe', Violette: 'hot', Fadasse: 'fad', Potiron: 'pot' },
   scenes: [
-    { ...lieu, fondu: .6, debut: .6, persos: { tab: ob('table12', [.15, .1], .53), mic: ob('microscope105', [.15, .13, .53], .5), noe: eleve('noe', [-2.3, 0]), hot: prof('violette', [.95, 0]) }, // 1. Au microscope
+    { ...lieu, fondu: .6, debut: .6, persos: { tab: ob('table12', [.15, .1], .53), mic: ob('microscope105', [.15, .13, .53], .62), noe: eleve('noe', [-2.3, 0]), hot: prof('violette', [.95, 0]) }, // 1. Au microscope
       script: [
         { titre: "Le yaourt et les minuscules cuisiniers", petit: 'Miamonde · Saison 1 · Épisode 25', d: 3.6 }, { regarde: 'hot', vers: 'mic' }, { plan: [[-1.1, 0, 1.6], [1.15, 0, 1.6]], type: 'large', avance: .15 }, { attend: 3.2 }, { plan: [[-1, 0, 1.45], [1, 0, 1.45]], type: 'moyen', avance: .1 }, { dit: 'n1', a: false, pause: .3 }, { va: 'noe', a: [-.85, 0], d: 1.6 }, { attend: 1.7 }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { dit: 'o1', a: false, geste: 'S_Parle1', pause: .3 }, { plan: ['hot'], type: 'taille' }, { regarde: 'hot', vers: 0 }, { dit: 'r1', a: false, geste: 'S_Parle1', pause: .4 },
       ] },
