@@ -11,7 +11,7 @@
 //   { chante: 'texte', mots: [[mot, début, fin]], par: ['lina'] }  { defile: [[rôle, nom]], d: 12 }   (génériques)
 //   { mot: 'Vivant !', sur: 'lina', d: 2 }  { panneau: [...], }  { coche: 0, ok: true }  { finPanneau: true }  { titre, petit, d }  { tremble: .03, d }  { eclat: true }
 import { createServer } from 'http'; import { existsSync, readFileSync, mkdtempSync, rmSync, writeFileSync } from 'fs'; import { createRequire } from 'module'
-import { resolve, dirname, join } from 'path'; import { fileURLToPath, pathToFileURL } from 'url'; import { spawn, execFileSync } from 'child_process'; import { tmpdir } from 'os'
+import { resolve, relative, dirname, join } from 'path'; import { fileURLToPath, pathToFileURL } from 'url'; import { spawn, execFileSync } from 'child_process'; import { tmpdir } from 'os'
 const ici = dirname(fileURLToPath(import.meta.url)), rac = resolve(ici, '../..'), { chromium } = createRequire(import.meta.url)('playwright')
 const [sc, so, temps] = process.argv.slice(2), N = +process.env.N || 4, F = 24, S = (await import(pathToFileURL(resolve(sc)))).default
 const duree = f => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])
@@ -56,7 +56,7 @@ const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', 
 for (const x of [S.musique, ...son.map(x => x.f)]) if (!existsSync(x)) { console.log('SON ABSENT', x); process.exit(1) }   // avant de tourner, pas après
 const srv = createServer((q, a) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u == '/') return a.writeHead(200, { 'content-type': 'text/html;charset=utf-8' }).end(page)
   const f = pub[u] || (u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/serie/') ? ici + u.slice(6) : u.startsWith('/jeux/') ? rac + '/jeux-src/' + u.slice(6) : u.startsWith('/assets/jeux/images/') ? rac + u : u.startsWith('/clips/images/') ? rac + '/tool' + u : u.startsWith('/glb/') ? rac + '/tool' + u : u.startsWith('/kit/') ? rac + '/tool/campagne' + u : null)
-  if (!f || !existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) })
+  if (!f || (!pub[u] && relative(rac, resolve(f)).startsWith('..')) || !existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) })
 await new Promise(r => srv.listen(0, '127.0.0.1', r))
 const nav = [], lancer = async () => { const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); nav.push(b); return b }   // un navigateur par morceau : chacun a son propre moteur graphique
 const ouvrir = async () => { const p = await (await lancer()).newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: +process.env.E || 1 }); p.on('pageerror', e => { console.log('ERREUR', e.stack); process.exit(1) }); p.on('console', m => { if (m.type() == 'error' && !/404/.test(m.text())) console.log(m.text()) }); await p.goto(`http://127.0.0.1:${srv.address().port}/`); await p.waitForFunction('window.pret', null, { timeout: 300000 }); return p }

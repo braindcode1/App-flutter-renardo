@@ -13,4 +13,4 @@ const [f, sortie, k = 2] = process.argv.slice(2), polices = path.join(__dirname,
   console.log(JSON.stringify(await p.evaluate(() => [...document.querySelectorAll('.page')].flatMap((s, i) => { const m = s.querySelector('main'); if (!m) return []; const h = m.getBoundingClientRect(), bas = Math.max(...[...m.querySelectorAll('*')].map(e => e.getBoundingClientRect().bottom)), d = Math.max(...[...m.querySelectorAll('*')].map(e => e.getBoundingClientRect().right)), dedans = [...m.querySelectorAll('.boite,.vignette,.oie')].filter(e => e.scrollHeight > e.clientHeight + 2).length; return bas > h.bottom + 1 || d > h.right + 1 || dedans ? [[i + 1, Math.round(bas - h.bottom), Math.round(d - h.right), dedans]] : [] }))))
   for (const [i, s] of pages.entries()) await s.screenshot({ path: `${sortie}/${String(i + 1).padStart(2, '0')}.png` })
   await b.close()
-})()
+})().catch((e) => { console.error(e); process.exit(1); })

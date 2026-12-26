@@ -8,4 +8,4 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
     fs.writeFileSync(path.join(dossier, `${nom}.webp`), Buffer.from(u.split(',')[1], 'base64'));
   }
   await b.close(); console.log(L.length, 'images');
-})();
+})().catch((e) => { console.error(e); process.exit(1); });

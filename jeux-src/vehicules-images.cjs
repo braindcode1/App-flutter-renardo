@@ -11,4 +11,4 @@ const esbuild = require('esbuild'), { chromium } = require('playwright'), fs = r
   for (const id of ['trottinette', 'velo', 'moto', 'voiture', 'camion']) { const png = path.join(require('os').tmpdir(), `${id}.png`); fs.writeFileSync(png, Buffer.from((await p.evaluate((i) => window.photo(i), id)).split(',')[1], 'base64'));
     execFileSync('python3', ['-c', `from PIL import Image\nim=Image.open(${JSON.stringify(png)});im=im.crop(im.getbbox());im.thumbnail((420,320));im.save(${JSON.stringify(path.join(__dirname, '..', 'assets', 'jeux', 'images', `route-${id}.webp`))},quality=86,method=6)`]); }
   await b.close();
-})();
+})().catch((e) => { console.error(e); process.exit(1); });
