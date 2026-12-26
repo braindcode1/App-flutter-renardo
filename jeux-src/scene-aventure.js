@@ -24,6 +24,7 @@ import { pisteAnneau, pisteLibre, emplacements, reparer } from './aventure-piste
 import { creerJeu } from './aventure-jeu.js';
 import { creerCinema } from './aventure-cinema.js';
 import { creerMenus } from './aventure-menus.js';
+import { creerGuide } from './aventure-guide.js';
 import { creerMissions } from './aventure-missions.js';
 import { creerEpreuvesPouvoirs } from './aventure-pouvoirs.js';
 import { positionGrand, repriseGrand } from './aventure-position.js';
@@ -56,7 +57,7 @@ const { animer, maj: majAnimations } = creerAnimateur();
 const joueur = { x: 0, z: 0, y: 0, cap: Math.PI, vitesse: 0, geste: 0, saut: null, vehicule: null };
 const cam = { lacet: 0, hauteur: 0.36, distance: 7.4, libre: 0, cible: new THREE.Vector3(), but: new THREE.Vector3() };
 const kart = { actif: false, id: null, objet: null, anim: null, v: 11, t: 2.5, turbo: 0, etoile: 0, roule: 0, penche: 0, fichier: null };
-let finPieces = 0, jeu = null, menus = null, cinema = null, tuto = null, missions = null, pouvoirs = null, grand = null, gourmand = null, modeleEtoile = null;
+let finPieces = 0, jeu = null, menus = null, cinema = null, tuto = null, missions = null, guide = null, pouvoirs = null, grand = null, gourmand = null, modeleEtoile = null;
 const manche = { id: null, x: 0, y: 0, ox: 0, oy: 0, R: 56, morte: 0.1, pleine: 0.86 }, touches = new Set();
 const gabarits = new Map(), equipe = [];
 let proche = null; // l'objet à portée du bouton
@@ -1038,7 +1039,7 @@ window.aventure = {
   cap: () => cam.lacet + Math.PI,
   glisser(dx, dz) { joueur.x += dx; joueur.z += dz; },
   tomber(h) { joueur.air = h; joueur.vy = -0.5; },
-  raconter: (id) => raconter(id, true), missions: () => missions,
+  raconter: (id) => raconter(id, true), missions: () => missions, guide: () => guide,
   essaiDialogue: (...a) => dialogue(...a), capJoueur: () => joueur.cap,
   aller, garage, reglages: () => reglages, lesAmis: () => amis, camera: () => ({ x: camera.position.x, y: camera.position.y, z: camera.position.z, fov: camera.fov, yeux: !!cam.yeux }), manche: () => ({ ...manche }),
   prendreKart, quitterKart, lancerCourse: (o) => jeu.lancerCourse(o), course: () => jeu.etat().course, jeu: () => jeu, menus: () => menus, cinema: () => cinema, tuto: () => tuto, piste: () => monde.piste, grand: () => grand, plan: () => monde.plan,
@@ -1061,7 +1062,7 @@ async function demarrer() {
     modeleRenardeau: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
     derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
-  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'grand' ? 'dans le Grand Monde' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); reglages = creerReglages(S); amis = creerAmis(S); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); missions = creerMissions(S); grand = creerGrand(S); gourmand = creerGourmand(S); pouvoirs = creerEpreuvesPouvoirs(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
+  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'grand' ? 'dans le Grand Monde' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); reglages = creerReglages(S); amis = creerAmis(S); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); S.guide = guide = creerGuide(S); missions = creerMissions(S); grand = creerGrand(S); gourmand = creerGourmand(S); pouvoirs = creerEpreuvesPouvoirs(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
   cadrer(); addEventListener('resize', cadrer); commandes();
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
   addEventListener('pagehide', flush); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image, 0.1);

@@ -165,12 +165,13 @@ export function creerMissions(S) {
   }
   pastille.onclick = () => void fiche();
 
-  let vu = '';
-  function afficher() {
-    const la = m && !S.jeu.enCourse() && !S.tuto.actif() && !S.cinema.actif() && !['famille', 'ile', 'gourmand'].includes(S.monde.id); pastille.classList.toggle('la', !!la); if (!la) { vu = ''; return; }
+  const montrer = S.guide.pastille(pastille);
+  /** La petite flèche du haut et les flèches de la route (aventure-guide.js) ; pendant une mission de la route, c'est elle qui guide. */
+  function afficher(dt) {
+    if (S.grand?.route?.()?.etat().mission) { montrer(null, dt); return; }
+    const la = m && !S.jeu.enCourse() && !S.tuto.actif() && !S.cinema.actif() && !S.grand?.dedans?.() && !['famille', 'ile', 'gourmand'].includes(S.monde.id); if (!la) { S.guide.suivre(null); montrer(null, dt); return; }
     const o = objectif(), b = ici() && buts.length && !(o?.g === 'calmer' && S.jeu.vilains()) ? (o?.g === 'route' ? buts[0] : buts.reduce((x, y) => (Math.hypot(y.x - joueur.x, y.z - joueur.z) < Math.hypot(x.x - joueur.x, x.z - joueur.z) ? y : x))) : o?.g === 'calmer' && ici() ? S.jeu.vilainProche() : null;
-    const t = o ? `${etape + 1}/${nombreEtapes(objectifs)} · ${o.t}${o.n > 1 ? ` · ${compte} sur ${o.n}` : ''}` : m.t, f = b ? Math.round((Math.atan2(b.x - joueur.x, b.z - joueur.z) - S.lacet() + Math.PI) * 180 / Math.PI / 6) * 6 : null, d = b ? Math.round(Math.hypot(b.x - joueur.x, b.z - joueur.z) / 3) * 3 : 0, cle = `${t}|${f}|${d}`;
-    if (cle === vu) return; vu = cle; $('#mtexte').textContent = t; $('#mloin').textContent = b ? `${Math.max(1, d)} m` : ici() ? '' : `dans ${MONDE[lieuMission(m, S.donnees.cristaux)]}`; $('#mfleche').style.cssText = f === null ? 'display:none' : `transform:rotate(${-f}deg)`;
+    montrer({ texte: o ? o.t : m.t, compte: o ? (o.n > 1 ? `${compte}/${o.n}` : '') : '', cap: S.guide.suivre(b, dt), lieu: ici() ? '' : `dans ${MONDE[lieuMission(m, S.donnees.cristaux)]}` }, dt);
   }
   function maj(dt, t) {
     if (!m || !S.monde?.ciel) return; if (pose !== S.monde.plan && !occupe) void poser();
@@ -180,7 +181,7 @@ export function creerMissions(S) {
     }
     for (const b of buts) { if (b.tourne) { b.tourne.rotation.y = t * 1.6; } if (b.face) { b.face.rotation.y = Math.atan2(joueur.x - b.x, joueur.z - b.z); b.face.scale.setScalar((b === buts[0] ? 1.1 : 0.75) + Math.sin(t * 4) * 0.04); } }
     if (porte) porte.position.set(joueur.x, joueur.y + joueur.air + (kart.actif ? 2.2 : 2.05) + Math.sin(t * 5) * 0.05, joueur.z);
-    afficher();
+    afficher(dt);
   }
   return { lancer, actuelle: () => m, maj, vaincu, choisir: maj2, commencer, fiche, pret, etat: () => ({ id: m?.id, lecon: m?.n, monde: m && lieuMission(m, S.donnees.cristaux), g: objectif()?.g, etape, total: nombreEtapes(objectifs), compte, buts: buts.map((b) => ({ x: b.x, z: b.z })), faites: faites().length, occupe }) };
 }

@@ -89,7 +89,7 @@ async function jouer(branche) {
       const a = {x,z,r,texte,action,...plus}; S.monde.objets.push(a); return a;
     },
     modele: async () => null, etoile: () => null, eclabousser() {}, geste() {}, bandeau() {}, quitterKart() {},
-    tuto: { actif: () => false }, cinema: { jouer: async () => {}, actif: () => false }, jeu: { enCourse: () => false, vilains: () => false }, lacet: () => 0,
+    guide: { suivre: () => null, pastille: () => () => {} }, tuto: { actif: () => false }, cinema: { jouer: async () => {}, actif: () => false }, jeu: { enCourse: () => false, vilains: () => false }, lacet: () => 0,
     envoyer(type, donnees) { messages.push({ type, ...donnees }); },
     gagnerPieces(n) { pieces += n; }, garder(immediat) { sauvegardes.push(immediat); },
     async dialogue(titre, phrase, boutons) {
