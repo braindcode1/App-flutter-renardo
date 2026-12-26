@@ -25,7 +25,7 @@ RÈGLES
 ÉTAPE 1 : récupérer les fichiers
 Ouvre https://github.com/braindcode1/App-flutter-renardo/releases/tag/payant-latest et télécharge :
 - renardeau-payant.aab (l'application, plus de 500 Mo : attends la fin du téléchargement ; c'est normal, Google compte à part le paquet de médias) ;
-- play-icon.png, play-feature-graphic.png, play-phone-01 à 08.png, play-tablette-01 et suivants.
+- play-icon.png, play-feature-graphic.png, play-phone-01 à 08.png, play-tablette-01 à 08.png.
 Les textes sont ici (bouton « Raw » pour les copier), sur la branche claude/renardeau-payant :
 https://github.com/braindcode1/App-flutter-renardo/tree/claude/renardeau-payant/play
 (fr-FR/title.txt, fr-FR/short-description.txt, fr-FR/full-description.txt et NOTES-DE-VERSION.txt).
@@ -53,15 +53,22 @@ Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant
   · on peut jouer à plusieurs, seulement sur le même Wi-Fi, avec un code et l'accord d'un parent. On n'échange que des
     phrases toutes faites : ni texte libre, ni voix, ni image, ni inconnu. Lis-moi la question avant de répondre.
 - Sécurité des données : aucune donnée collectée, aucune donnée partagée. Pas de compte, pas de traceur. Le surnom,
-  le jour d'anniversaire (facultatif, sans l'année) et les progrès restent dans le téléphone. Internet sert à
-  télécharger les vidéos.
+  le jour d'anniversaire (facultatif, sans l'année) et les progrès restent dans le téléphone. Internet sert seulement à
+  recevoir les vidéos, les livres et le sujet du jour.
+- Liens externes : une page montre nos publications ; les boutons vers TikTok, YouTube, Instagram, Facebook et le
+  magasin s'ouvrent dans une autre application, après une question réservée à l'adulte. Aucun module de ces réseaux
+  n'est dans l'application. Si une question porte sur ces liens, dis-le ainsi et montre-moi la question.
 - Contenu créé par une IA dans l'application : non. L'application explique ce qu'est une IA, elle n'en contient pas.
 - Actualités, santé, finance, administration : non.
 
 ÉTAPE 4 : fiche Play Store principale
 - Nom, description courte, description complète : copie les fichiers de l'étape 1 sans rien changer.
 - Icône : play-icon.png. Image de présentation : play-feature-graphic.png. Téléphone : play-phone-01 à 08 dans l'ordre.
-  Tablettes 7 et 10 pouces : les play-tablette.
+  Tablettes 7 et 10 pouces : play-tablette-01 à 08 dans l'ordre, les mêmes dans les deux cases.
+- Vidéo de présentation : Google accepte une seule vidéo, par un lien YouTube. Demande-moi le lien. La vidéo doit être
+  publique ou non répertoriée, sans publicité, sans limite d'âge. Si je n'ai pas de lien, laisse la case vide.
+- Si le menu « Play Shorts » existe (vidéos courtes debout, aujourd'hui aux États-Unis et sur invitation), dis-le-moi
+  sans rien envoyer.
 - Catégorie : Éducation. Site : https://renardeau-aventure-apprend.lovable.app. E-mail de contact : je le tape.
 Enregistre en brouillon.
 

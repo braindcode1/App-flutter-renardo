@@ -1,31 +1,39 @@
 // Habille les vrais écrans (build/store/brut, voir tool/captures-store.sh) pour la fiche Google Play : une phrase, Riko, l'appareil.
-//   SEULES=09 node tool/fiche-store.cjs : seulement les vues dont le nom commence ainsi, sans toucher aux autres ni à la bannière.
+//   SEULES=route,cuisine node tool/fiche-store.cjs : seulement les vues dont le nom contient ces mots, sans toucher aux autres ni à la bannière.
 //   node tool/fiche-store.cjs  →  play/captures/ (téléphone, 1080 × 1920) et play/tablette/ (1920 × 1080)
 // Riko : ses images officielles (assets/renardeau), jamais redessinées.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const R = path.join(__dirname, '..'), brut = path.join(R, 'build/store/brut');
-const VUES = [
-  { nom: '01-bonjour', ecran: '08-accueil', titre: 'Coucou, moi, c’est Riko !', sous: 'Bienvenue dans l’école où l’on apprend en jouant', pose: 'eleve-marche', fond: ['#2F9E6E', '#17694A'] },
-  { nom: '02-profs', ecran: '04-lecon', titre: 'Un prof rigolo pour chaque matière', sous: '765 leçons, du CP à la sixième', pose: 'tableau', sans: true, fond: ['#F0852E', '#C9540A'] },
-  { nom: '03-jeux', ecran: '06-jeu-zodiaque', titre: 'J’apprends, puis je joue !', sous: '196 jeux en 3D à débloquer', pose: 'applaudit', fond: ['#3E86D8', '#1D4F9C'] },
-  { nom: '04-aventure', ecran: '01-aventure', titre: 'Six mondes à explorer', sous: 'Terre, Feu, Eau, Air, Éther et Amour', pose: 'cartable', fond: ['#7A57CC', '#472B8F'] },
-  { nom: '05-monde', ecran: '12-activite', titre: 'Le monde entier à l’école', sous: 'Fêtes, familles et six langues à découvrir', pose: 'lecture', fond: ['#D43A74', '#8F1645'] },
-  { nom: '06-cartes', ecran: '05-cartes', titre: 'Une leçon réussie, une carte gagnée', sous: 'En bronze, en argent ou en or', pose: 'eleve-trophee', fond: ['#E0A21B', '#A86A05'] },
-  { nom: '07-recre', ecran: '13-recre', titre: 'C’est la récré !', sous: 'Cinq sports, seul ou à deux, avec ton avatar', pose: 'eleve-livre', sans: true, fond: ['#1593A5', '#0A5866'] },
-  { nom: '08-parents', ecran: '11-parents', titre: 'Parents, vous gardez la main', sous: 'Sans publicité, sans abonnement, sans compte', pose: 'famille', fond: ['#2B4A6F', '#182C47'] },
-  // « Riko chaque jour » : VUES=build/store/brut RATIO=3 flutter test test/reseaux_test.dart --plain-name store
-  { nom: '09-chaque-jour', ecran: 'jour', titre: 'Chaque matin, une surprise !', sous: 'Un nouveau sujet s’ouvre à 7 h', pose: 'applaudit', fond: ['#5A3FB5', '#1B2A63'] },
-  { nom: '10-cadenas', ecran: 'tiktok', titre: 'Un cadenas s’ouvre chaque jour', sous: 'Jeux, quiz, astuces et cours, toute l’année', pose: 'eleve-marche', fond: ['#E8487F', '#9A1560'] },
-  { nom: '11-videos', ecran: 'youtube', titre: 'Toutes les vidéos de Riko', sous: 'Pour en sortir, un adulte ouvre la porte', pose: 'famille', fond: ['#1593A5', '#0A5866'] },
+// 16 vues, 16 choses différentes : 8 sur téléphone, 8 sur tablette (Google en accepte 8 par type d'appareil).
+// brut : le début du nom du fichier. « store- » : test/reseaux_test.dart ; « livre- » : tool/bibliotheque_captures_test.dart.
+const TELEPHONE = [
+  { nom: '01-bonjour', brut: 'tel-08-accueil', titre: 'Coucou, moi, c’est Riko !', sous: 'Bienvenue dans l’école où l’on apprend en jouant', pose: 'eleve-marche', fond: ['#2F9E6E', '#17694A'] },
+  { nom: '02-profs', brut: 'tel-04-lecon', titre: 'Un prof rigolo pour chaque matière', sous: '765 leçons, du CP à la sixième', pose: 'tableau', sans: true, fond: ['#F0852E', '#C9540A'] },
+  { nom: '03-jeux', brut: 'tel-06-jeu-zodiaque', titre: 'J’apprends, puis je joue !', sous: '220 jeux à débloquer', pose: 'applaudit', fond: ['#3E86D8', '#1D4F9C'] },
+  { nom: '04-bibliotheque', brut: 'tel-livre-bibliotheque', titre: 'Plus de 1 500 livres à lire', sous: 'Contes, fables, BD, super-héros…', pose: 'lecture', fond: ['#E0A21B', '#A86A05'] },
+  { nom: '05-aventure', brut: 'tel-01-aventure', titre: 'Six mondes à explorer', sous: 'Terre, Feu, Eau, Air, Éther et Amour', pose: 'cartable', fond: ['#7A57CC', '#472B8F'] },
+  { nom: '06-cartes', brut: 'tel-05-cartes', titre: 'Une leçon réussie, une carte gagnée', sous: 'En bronze, en argent ou en or', pose: 'eleve-trophee', fond: ['#D43A74', '#8F1645'] },
+  { nom: '07-chaque-jour', brut: 'store-tel-jour', titre: 'Chaque matin, une surprise !', sous: 'Un nouveau sujet s’ouvre à 7 h', pose: 'applaudit', fond: ['#5A3FB5', '#1B2A63'] },
+  { nom: '08-parents', brut: 'tel-11-parents', titre: 'Parents, vous gardez la main', sous: 'Sans publicité, sans abonnement, sans compte', pose: 'famille', fond: ['#2B4A6F', '#182C47'] },
 ];
-const SEULES = process.env.SEULES?.split(','), choisies = VUES.filter((v) => !SEULES || SEULES.some((s) => v.nom.startsWith(s)));
-const fichier = (v, large) => path.join(brut, `${v.nom > '09' ? (large ? 'store-10h' : 'store-tel') : large ? '10h' : 'tel'}-${v.ecran}.png`);
+const TABLETTE = [
+  { nom: '01-livre', brut: '10h-livre-liseuse', titre: 'Riko te lit l’histoire', sous: 'On tourne les pages, on écoute, on apprend', pose: 'lecture', fond: ['#E0A21B', '#A86A05'] },
+  { nom: '02-lire', brut: '10h-livre-atelier', titre: 'J’apprends à lire', sous: 'Lettres, syllabes et mots à prononcer', pose: 'tableau', fond: ['#F0852E', '#C9540A'] },
+  { nom: '03-histoires', brut: '10h-22-histoires', titre: 'Un dessin animé le dimanche', sous: 'Les histoires de Riko et de sa bande', pose: 'applaudit', fond: ['#5A3FB5', '#1B2A63'] },
+  { nom: '04-recre', brut: '10h-13-recre', titre: 'C’est la récré !', sous: 'Cinq sports, seul ou à deux, avec ton avatar', pose: 'eleve-livre', fond: ['#1593A5', '#0A5866'] },
+  { nom: '05-route', brut: '10h-20-auto-ecole', titre: 'La route, ça s’apprend', sous: 'Les panneaux, les règles et le permis de Riko', pose: 'eleve-marche', fond: ['#D43A74', '#8F1645'] },
+  { nom: '06-fabriquer', brut: '10h-24-kits', titre: 'Des jeux à fabriquer', sous: 'On imprime, on découpe, on plie… et on joue !', pose: 'cartable', fond: ['#2F9E6E', '#17694A'] },
+  { nom: '07-cuisine', brut: '10h-23-cuisine', titre: 'Tous en cuisine !', sous: 'Un menu par jour et ses recettes', pose: 'eleve-trophee', fond: ['#D8504A', '#8F2019'] },
+  { nom: '08-monde', brut: '10h-12-activite', titre: 'Le monde entier à l’école', sous: 'Fêtes, familles et six langues à découvrir', pose: 'famille', fond: ['#3E86D8', '#1D4F9C'] },
+];
+const SEULES = process.env.SEULES?.split(','), choisies = (vues) => vues.filter((v) => !SEULES || SEULES.some((s) => v.nom.includes(s)));
+const fichier = (v) => path.join(brut, `${v.brut}.png`);
 const lire = (f, t) => `data:${t};base64,${fs.readFileSync(f).toString('base64')}`;
 const police = lire(path.join(R, 'assets/fonts/Baloo2-800.ttf'), 'font/ttf'), nunito = lire(path.join(R, 'assets/fonts/Nunito-800.ttf'), 'font/ttf');
 
 const page = (v, large) => {
-  const f = fichier(v, large);
+  const f = fichier(v);
   return `<!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:B;src:url(${police})}@font-face{font-family:N;src:url(${nunito})}
 *{box-sizing:border-box;margin:0}body{width:${large ? 1920 : 1080}px;height:${large ? 1080 : 1920}px;overflow:hidden;position:relative;background:linear-gradient(${large ? 115 : 170}deg,${v.fond[0]},${v.fond[1]});color:#fff;font-family:N}
@@ -43,8 +51,8 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
     const dossier = path.join(R, large ? 'play/tablette' : 'play/captures');
     if (!SEULES) fs.rmSync(dossier, { recursive: true, force: true }); fs.mkdirSync(dossier, { recursive: true });
     const p = await nav.newPage({ viewport: large ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
-    for (const v of choisies) {
-      if (!fs.existsSync(fichier(v, large))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
+    for (const v of choisies(large ? TABLETTE : TELEPHONE)) {
+      if (!fs.existsSync(fichier(v))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
       await p.setContent(page(v, large)); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);
       const coupe = await p.evaluate(() => document.querySelector('.t').getBoundingClientRect().bottom);
       if (!large && coupe > 440) console.log('titre trop long :', v.nom, coupe);
