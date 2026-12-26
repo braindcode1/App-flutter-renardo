@@ -276,7 +276,7 @@
    "aliment": "betterave-rouge",
    "recette": "theme-gouters-enfants-38",
    "plat": "Muffins roses à la betterave et à la framboise",
-   "liste": [],
+   "liste": ["Betterave cuite", "Framboises", "Farine", "Œufs"],
    "cours": 233,
    "probleme": "Un tableau tout rose au musée. L'artiste a les mains très rouges.",
    "decouverte": "Quand le gâteau cuit, c'est une transformation : on ne revient pas en arrière."
@@ -288,7 +288,7 @@
    "aliment": "epinard",
    "recette": "theme-gouters-enfants-59",
    "plat": "Crêpes vertes aux épinards et à la banane",
-   "liste": [],
+   "liste": ["Épinards", "Banane", "Farine", "Lait"],
    "cours": 734,
    "probleme": "Épinardo promet des muscles en une bouchée. Rien ne se passe.",
    "decouverte": "Aucun aliment n'est magique : on varie, c'est tout."
@@ -300,7 +300,7 @@
    "aliment": "kiwi",
    "recette": "theme-gouters-enfants-63",
    "plat": "Brochettes de kiwi et de fraise pour les 6-10 ans",
-   "liste": [],
+   "liste": ["Kiwis", "Fraises", "Citron", "Menthe"],
    "cours": 391,
    "probleme": "Personne n'invite le kiwi : il a l'air d'un caillou qui a froid.",
    "decouverte": "Regarder, toucher, sentir : on ne juge pas sur la peau."
@@ -312,7 +312,7 @@
    "aliment": "courgette",
    "recette": "theme-bar-pates-47",
    "plat": "Rubans de courgette poêlés au citron",
-   "liste": [],
+   "liste": ["Courgettes", "Citron", "Ail", "Persil"],
    "cours": 392,
    "probleme": "Zara saute toujours des étapes. Son gratin est encore dans le frigo.",
    "decouverte": "Avant de cuisiner, on lit toute la recette."
@@ -324,7 +324,7 @@
    "aliment": "avocat",
    "recette": "monde-mexique-01",
    "plat": "Guacamole",
-   "liste": [],
+   "liste": ["Avocats", "Citrons verts", "Tomate", "Coriandre"],
    "cours": 292,
    "probleme": "Un procès : qui a oublié le citron ? L'avocat devient tout brun.",
    "decouverte": "Une recette est un algorithme : l'ordre compte."
@@ -336,7 +336,7 @@
    "aliment": "lentille-verte",
    "recette": "monde-jordanie-05",
    "plat": "Mujaddara",
-   "liste": [],
+   "liste": ["Lentilles", "Riz basmati", "Oignons", "Cumin"],
    "cours": 734,
    "probleme": "Trois cents lentilles tiennent une pancarte minuscule. Il faut se baisser pour la lire.",
    "decouverte": "Les légumes secs, on y pense deux fois par semaine."
@@ -348,7 +348,7 @@
    "aliment": "pois-chiche",
    "recette": "theme-bar-salades-22",
    "plat": "Pois chiches tièdes à la coriandre et au citron vert",
-   "liste": [],
+   "liste": ["Pois chiches", "Citron vert", "Coriandre", "Cumin"],
    "cours": 396,
    "probleme": "Chicho veut voir d'où viennent ses recettes. Il roule, on le suit.",
    "decouverte": "Un même aliment voyage de table en table."
@@ -360,7 +360,7 @@
    "aliment": "farine-de-ble",
    "recette": "monde-suede-09",
    "plat": "Brioche à la cannelle",
-   "liste": [],
+   "liste": ["Farine de blé", "Lait", "Levure de boulanger", "Beurre", "Cannelle"],
    "cours": 510,
    "probleme": "La pâte est plate. Elle boude, dit Petit Grain.",
    "decouverte": "Les levures font gonfler la pâte."
@@ -372,7 +372,7 @@
    "aliment": "yaourt",
    "recette": "monde-grece-29",
    "plat": "Yaourt grec au miel et aux noix",
-   "liste": [],
+   "liste": ["Yaourt grec", "Miel", "Noix"],
    "cours": 510,
    "probleme": "Au microscope, quelqu'un cuisine. Il est vraiment très petit.",
    "decouverte": "Des bactéries changent le lait en yaourt."
@@ -384,7 +384,7 @@
    "aliment": "poireau",
    "recette": "theme-bar-pates-55",
    "plat": "Fondue de poireaux au beurre pour pâtes",
-   "liste": [],
+   "liste": ["Poireaux", "Beurre", "Crème fraîche"],
    "cours": 388,
    "probleme": "La neige tombe, le potager dort. Une botte verte dépasse.",
    "decouverte": "Le poireau est un légume d'hiver."
@@ -396,7 +396,7 @@
    "aliment": "cacahuete",
    "recette": "theme-gouters-enfants-65",
    "plat": "Bâtonnets de mangue à la coco râpée",
-   "liste": [],
+   "liste": ["Mangue", "Noix de coco râpée", "Citron vert", "Miel"],
    "cours": 746,
    "probleme": "Un ami ne peut pas goûter le gâteau. Ce n'est pas un caprice.",
    "decouverte": "Une allergie, c'est sérieux : on n'échange pas son goûter."
@@ -406,9 +406,9 @@
    "titre": "Le chocolat qui venait de loin",
    "hote": "Cacao",
    "aliment": "chocolat-noir",
-   "recette": "tendance-tiktok-150",
-   "plat": "Chocolat maison en 5 ingrédients",
-   "liste": [],
+   "recette": "paques-nids-de-paques-au-chocolat-et-aux-cereal",
+   "plat": "Nids au chocolat et aux céréales",
+   "liste": ["Chocolat noir", "Beurre", "Flocons de maïs", "Petits œufs en chocolat"],
    "cours": 386,
    "probleme": "Une tablette raconte son voyage. Elle n'a jamais vu la mer, elle dormait.",
    "decouverte": "Entre le champ et la boutique, il y a des gens et des prix."
@@ -420,7 +420,7 @@
    "aliment": "menthe",
    "recette": "theme-bar-salades-28",
    "plat": "Petits pois et fèves écossées à la menthe",
-   "liste": [],
+   "liste": ["Petits pois", "Fèves", "Menthe", "Beurre"],
    "cours": 396,
    "probleme": "Vingt-huit goûts, vingt-huit idées, une seule casserole.",
    "decouverte": "Goûter un plat d'ailleurs, c'est découvrir une autre culture."
@@ -432,7 +432,7 @@
    "aliment": "yaourt",
    "recette": "theme-gouters-enfants-75",
    "plat": "Physalis et myrtilles au fromage blanc",
-   "liste": [],
+   "liste": ["Fromage blanc", "Myrtilles", "Physalis", "Miel"],
    "cours": 210,
    "probleme": "Fadasse vole le grand repas. Il ne sait pas quoi en faire : il n'a pas de cuillère.",
    "decouverte": "Personne ne mange bien tout seul."

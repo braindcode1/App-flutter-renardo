@@ -31,7 +31,7 @@ for (const p of S.scenes) {
     else if (k == 'chante') { const m = a.mots, T = t + (a.retard || 0), d = m.at(-1)[2] + .1, env = Array.from({ length: Math.ceil(d * F) }, (_, i) => m.some(q => i / F >= q[1] && i / F < q[2]) ? .5 + .35 * Math.abs(Math.sin(i * 1.1)) : 0); for (const par of a.par || ['-']) p.voix.push({ par, t: T, d, env, mots: m, texte: a.chante }) }   // la chanson est dans la musique : ici, seulement les bouches et les paroles
     else if (k == 'defile') p.defile = { lignes: a.defile, t0: t, d: a.d }
     else if (k == 'plan') p.cadres.push({ ...a, sur: a.plan, t0: t + (a.retard || 0) })
-    else if (k == 'geste') P[a.geste].gestes.push([t + (a.retard || 0), a.nom, a.v || 1, a.d])
+    else if (k == 'geste') for (const q of [].concat(a.geste)) P[q].gestes.push([t + (a.retard || 0), a.nom, a.v || 1, a.d])
     else if (k == 'regarde') for (const q of [].concat(a.regarde)) P[q].regards.push([t + (a.retard || 0), a.vers])
     else if (k == 'humeur') for (const i of [a.humeur].flat()) P[i].humeurs.push([t + (a.retard || 0), a.est])
     else if (k == 'son') son.push({ f: a.son, t: t0 + t + (a.retard || 0), v: a.v ?? .5 })
