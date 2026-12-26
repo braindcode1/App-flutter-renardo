@@ -406,15 +406,23 @@ class Chant extends CustomPainter {
   @override
   void paint(Canvas canvas, Size s) {
     final n = rang(chant, temps.value);
-    for (var i = 0; i <= n; i++) {
-      final x = chant[i], r = Rect.fromLTWH(x.x * s.width, x.y * s.height, x.l * s.width, x.h * s.height).inflate(s.width * .006);
-      canvas.drawRRect(
-        RRect.fromRectAndRadius(r, Radius.circular(s.width * .012)),
-        Paint()
-          ..blendMode = BlendMode.multiply
-          ..color = i == n ? const Color(0xFFFFC93C) : Color.lerp(couleur, Colors.white, .72)!,
-      );
+    if (n < 0) return;
+    // un seul dessin pour tout ce qui est déjà chanté : deux syllabes voisines ne se superposent pas
+    Path marque(Iterable<Syllabe> l) {
+      final p = Path();
+      for (final x in l) {
+        p.addRRect(RRect.fromRectAndRadius(Rect.fromLTWH(x.x * s.width, x.y * s.height, x.l * s.width, x.h * s.height).inflate(s.width * .006), Radius.circular(s.width * .012)));
+      }
+      return p;
     }
+
+    final ici = marque([chant[n]]);
+    Paint encre(Color c) => Paint()
+      ..blendMode = BlendMode.multiply
+      ..color = c;
+    canvas
+      ..drawPath(Path.combine(PathOperation.difference, marque(chant.take(n)), ici), encre(Color.lerp(couleur, Colors.white, .72)!))
+      ..drawPath(ici, encre(const Color(0xFFFFC93C)));
   }
 
   @override

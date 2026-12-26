@@ -1,6 +1,8 @@
 // Habille les vrais écrans (build/store/brut, voir tool/captures-store.sh) pour la fiche Google Play : une phrase, Riko, l'appareil.
 //   SEULES=route,cuisine node tool/fiche-store.cjs : seulement les vues dont le nom contient ces mots, sans toucher aux autres ni à la bannière.
 //   node tool/fiche-store.cjs  →  play/captures/ (téléphone, 1080 × 1920) et play/tablette/ (1920 × 1080)
+//   node tool/fiche-store.cjs livres  →  play/bibliotheque/captures et tablette : la bibliothèque de Riko (écrans bruts :
+//   flutter test tool/bibliotheque_captures_test.dart --dart-define=STORE=oui --dart-define=LIVRES=… --update-goldens)
 // Riko : ses images officielles (assets/renardeau), jamais redessinées.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
@@ -28,12 +30,23 @@ const TABLETTE = [
   { nom: '08-monde', brut: '10h-12-activite', titre: 'Le monde entier à l’école', sous: 'Fêtes, familles et six langues à découvrir', pose: 'famille', fond: ['#3E86D8', '#1D4F9C'] },
 ];
 const SEULES = process.env.SEULES?.split(','), choisies = (vues) => vues.filter((v) => !SEULES || SEULES.some((s) => v.nom.includes(s)));
-const fichier = (v) => path.join(brut, `${v.brut}.png`);
+const LIVRES = [
+  { nom: '01-bibliotheque', ecran: 'livre-etageres', titre: 'Plus de 1 700 livres à lire', sous: 'Contes, BD, mangas, sciences, cuisine…', pose: 'lecture', fond: ['#2F9E6E', '#17694A'] },
+  { nom: '02-liseuse', ecran: 'livre-fable', titre: 'Mon livre prend vie !', sous: 'Je tourne la page, et l’histoire commence', pose: 'eleve-livre', fond: ['#F0852E', '#C9540A'] },
+  { nom: '03-lire', ecran: 'livre-jeu-juste', titre: 'Je joue, j’apprends à lire !', sous: 'Douze jeux, du premier son à la phrase', pose: 'dictee', fond: ['#3E86D8', '#1D4F9C'] },
+  { nom: '04-chansons', ecran: 'livre-karaoke', titre: 'Et si on chantait ?', sous: 'Les paroles s’allument en rythme', pose: 'applaudit', sans: true, fond: ['#D43A74', '#8F1645'] },
+  { nom: '05-pouvoirs', ecran: 'livre-palier-20', titre: 'Lire donne des super-pouvoirs', sous: '35 cartes, une tous les 50 livres', pose: 'eleve-trophee', sans: true, fond: ['#7A57CC', '#472B8F'] },
+  { nom: '06-bravo', ecran: 'livre-fete-15-2400', titre: 'Chaque lecteur a son château', sous: 'Une fête quand la collection grandit', pose: 'eleve-marche', sans: true, fond: ['#E0A21B', '#A86A05'] },
+  { nom: '07-poemes', ecran: 'livre-poeme-1', titre: 'Un poème par cœur ? Facile !', sous: 'Une phrase-astuce et cinq petites étapes', pose: 'tableau', fond: ['#1593A5', '#0A5866'] },
+  { nom: '08-fiche', ecran: 'livre-fiche', titre: 'Un livre pour chaque âge', sous: 'Téléchargé une fois, il se lit sans Internet', pose: 'famille', fond: ['#2B4A6F', '#182C47'] },
+];
+const livres = process.argv.includes('livres'), sorties = livres ? 'play/bibliotheque' : 'play';
+const fichier = (v, large) => path.join(brut, `${v.brut ?? `${large ? '10h' : 'tel'}-${v.ecran}`}.png`);
 const lire = (f, t) => `data:${t};base64,${fs.readFileSync(f).toString('base64')}`;
 const police = lire(path.join(R, 'assets/fonts/Baloo2-800.ttf'), 'font/ttf'), nunito = lire(path.join(R, 'assets/fonts/Nunito-800.ttf'), 'font/ttf');
 
 const page = (v, large) => {
-  const f = fichier(v);
+  const f = fichier(v, large);
   return `<!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:B;src:url(${police})}@font-face{font-family:N;src:url(${nunito})}
 *{box-sizing:border-box;margin:0}body{width:${large ? 1920 : 1080}px;height:${large ? 1080 : 1920}px;overflow:hidden;position:relative;background:linear-gradient(${large ? 115 : 170}deg,${v.fond[0]},${v.fond[1]});color:#fff;font-family:N}
@@ -48,11 +61,11 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
 (async () => {
   const nav = await chromium.launch();
   for (const large of [false, true]) {
-    const dossier = path.join(R, large ? 'play/tablette' : 'play/captures');
+    const dossier = path.join(R, sorties, large ? 'tablette' : 'captures');
     if (!SEULES) fs.rmSync(dossier, { recursive: true, force: true }); fs.mkdirSync(dossier, { recursive: true });
     const p = await nav.newPage({ viewport: large ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
-    for (const v of choisies(large ? TABLETTE : TELEPHONE)) {
-      if (!fs.existsSync(fichier(v))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
+    for (const v of choisies(livres ? LIVRES : large ? TABLETTE : TELEPHONE)) {
+      if (!fs.existsSync(fichier(v, large))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
       await p.setContent(page(v, large)); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);
       const coupe = await p.evaluate(() => document.querySelector('.t').getBoundingClientRect().bottom);
       if (!large && coupe > 440) console.log('titre trop long :', v.nom, coupe);
@@ -60,7 +73,7 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
     }
     await p.close();
   }
-  if (SEULES) return nav.close();
+  if (SEULES || livres) return nav.close();
   // la bannière (1024 × 500) : Riko, sa famille et des profs
   const b = await nav.newPage({ viewport: { width: 1024, height: 500 } });
   const image = (f) => lire(path.join(R, f), 'image/webp');

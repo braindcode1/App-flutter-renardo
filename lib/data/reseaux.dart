@@ -102,10 +102,10 @@ class Reseaux {
   /// De la plus récente à la plus ancienne.
   late final List<Publication> publications;
 
-  /// Le sujet du jour, puis le livre et le devoir du même jour.
+  /// Le sujet du jour, puis le livre, le devoir et le bonus du même jour.
   List<Publication> get duJour => publications.where((p) => p.date == publications.first.date).toList()
     ..sort((a, b) => _rang(a).compareTo(_rang(b)));
-  static int _rang(Publication p) => switch (p.liste) { 'livres' => 1, 'devoir' => 2, _ => 0 };
+  static int _rang(Publication p) => switch (p.liste) { 'livres' => 1, 'devoir' => 2, 'plus' => 3, _ => 0 };
   List<Publication> de(String? liste) => liste == null ? publications : publications.where((p) => p.liste == liste).toList();
 
   /// Le rendez-vous de chaque jour, du lundi au dimanche.

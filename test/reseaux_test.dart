@@ -128,7 +128,9 @@ void main() {
       expect(find.textContaining('Mercredi 13 janvier à 7 h'), findsOneWidget);
       await vue(t, '$nom-jour');
       for (final r in Reseau.values) {
-        await t.scrollUntilVisible(find.byKey(Key('page-${r.name}')), -300, scrollable: find.byType(Scrollable).first);
+        t.state<ScrollableState>(find.byType(Scrollable).first).position.jumpTo(0);
+        await t.pump();
+        await t.scrollUntilVisible(find.byKey(Key('page-${r.name}')), 200, scrollable: find.byType(Scrollable).first);
         await t.tap(find.byKey(Key('page-${r.name}')));
         await t.pump();
         await t.pump(const Duration(milliseconds: 300));
@@ -210,7 +212,7 @@ void main() {
     Reseaux.fil.value = janvier;
     await poser(t, const EcranReseaux(), taille: const Size(390, 1500));
     expect(find.text('mardi 12 janvier'), findsOneWidget);
-    expect(find.text('27 publications'), findsOneWidget);
+    expect(find.text('37 publications'), findsOneWidget);
     // 7 h passées, la page du site pas encore reçue : l'ancien sujet ne se dit plus « du jour »
     Progres.maintenant = () => janvier.prochain!.ouvre;
     await t.pump(const Duration(seconds: 31));
@@ -219,7 +221,7 @@ void main() {
     await t.pump();
     expect(find.text('Le sujet du jour'), findsOneWidget);
     expect(find.text('mercredi 13 janvier'), findsOneWidget);
-    expect(find.text('28 publications'), findsOneWidget);
+    expect(find.text('38 publications'), findsOneWidget);
     expect(find.text('Le sujet neuf'), findsWidgets);
     expect(find.textContaining('Jeudi 14 janvier à 7 h'), findsOneWidget);
     await t.pumpWidget(const SizedBox());

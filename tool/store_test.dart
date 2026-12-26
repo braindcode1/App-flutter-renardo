@@ -178,7 +178,7 @@ void main() {
   testWidgets('05-cartes', (t) async {
     final p = await progres();
     await capturer(t, '05-cartes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)), {}, avant: () async {
-      await t.drag(find.byType(CustomScrollView), const Offset(0, -690));
+      await t.drag(find.byType(CustomScrollView), const Offset(0, -725));
       await t.pump(const Duration(seconds: 1));
     });
   });

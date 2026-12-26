@@ -89,6 +89,9 @@ enum CarteLecteur implements PouvoirCarte {
 
   /// Combien de livres il faut avoir lus.
   int get livres => numero * pas;
+
+  /// « 1 000 livres ».
+  String get enLivres => '${livres < 1000 ? '' : '1\u00a0'}${livres < 1000 ? livres : '${livres % 1000}'.padLeft(3, '0')} livres';
   NiveauLecteur get niveau => NiveauLecteur.values[index ~/ 5];
   bool get transformation => compagnon == null;
   String? get image => compagnon == null ? null : 'assets/cartes/carte-$compagnon.webp';
