@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import 'aventure.dart';
 import 'progres.dart';
 
 typedef FamillePanneaux = ({String id, String titre, String forme, String regle, String couleur});
@@ -51,6 +52,23 @@ const seuilPermis = 17;
 const premiereLeconCode = 751, derniereLeconCode = 765;
 
 extension PermisDeRiko on Progres {
+  static const _cleDate = 'permis_le_v1', _cleFete = 'permis_fete_v1';
+
+  List<String> get _decouvertes => [if (aventure.sac['contes'] case final List l) for (final e in l) if (e is String) e];
+
+  /// Les missions de la route réussies dans le Grand Monde, et les panneaux notés en y roulant.
+  int get missionsRoute => _decouvertes.where((e) => e.startsWith('route-') && e != 'route-tuto').length;
+  int get panneauxCroises => _decouvertes.where((e) => e.startsWith('panneau-')).length;
+
+  /// Le jour où le permis a été fêté (null tant qu'il ne l'a pas été).
+  DateTime? get datePermis => DateTime.tryParse(prefs.getString(cle(_cleDate)) ?? '');
+  bool get permisFete => prefs.getBool(cle(_cleFete)) ?? false;
+  Future<void> feterPermis() async {
+    await prefs.setBool(cle(_cleFete), true);
+    if (datePermis == null) await prefs.setString(cle(_cleDate), DateTime.now().toIso8601String());
+    rafraichir();
+  }
+
   static const _cle = 'vus_en_route_v1';
   int get meilleurExamen => recordJeu('permis-riko');
   bool get permisObtenu => meilleurExamen >= seuilPermis;

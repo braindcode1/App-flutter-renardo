@@ -26,6 +26,9 @@ def p(n, texte, **plus): return ('panneaux', texte, dict(n=n, **plus))
 rond = lambda t: ('rond', t, {})
 garer = lambda t: ('garer', t, {})
 stop = lambda t, code='ab4': ('arret', t, dict(code=code))
+# Le mot écrit sous l'image, dans la page de la route (le titre entier est dit : clip mot-<mission>).
+MOTS = {'cp1': 'Triangles', 'cp2': 'Ronds', 'cp3': 'Je traverse', 'ce1-1': 'Carrés', 'ce1-2': 'Rond-point', 'ce1-3': 'Vélo garé', 'ce2-1': 'Qui passe ?', 'ce2-2': 'Parkings', 'ce2-3': 'Deux tours',
+        'cm1-1': 'Moto', 'cm1-2': 'Vitesse', 'cm1-3': 'Voiture', 'cm2-1': 'Voyage', 'cm2-2': 'Services', 'cm2-3': 'Livraison', '6e-1': 'Copilote', '6e-2': 'Carnet', '6e-3': 'Examen'}
 CLASSES = [
     ('CP', [
         ('cp1', 'Les triangles', 'trottinette', [p(3, 'Trouve trois panneaux en triangle : ils disent attention !', familles=['danger'])]),
@@ -39,7 +42,7 @@ CLASSES = [
     ]),
     ('CE2', [
         ('ce2-1', 'Qui passe en premier ?', 'velo', [p(3, 'Trouve trois panneaux de priorité.', familles=['priorite']), stop('Arrête-toi à un stop.')]),
-        ('ce2-2', 'La tournée des parkings', 'trottinette', [p(5, 'Trouve cinq panneaux que tu n’as pas encore dans ton carnet.', neufs=True)]),
+        ('ce2-2', 'La tournée des parkings', 'trottinette', [p(5, 'Trouve cinq panneaux que tu n’as pas encore dans ton carnet.', neufs=True), garer('Gare-toi pour la pause.')]),
         ('ce2-3', 'Deux ronds-points', 'velo', [rond('Fais le tour d’un rond-point.'), rond('Encore un ! Cherche le rond-point suivant.')]),
     ]),
     ('CM1', [
@@ -63,13 +66,16 @@ DIT = {
     'sens-rond': 'Oups ! Au rond-point, on tourne par la droite.', 'vite': 'Doucement ! Arrête-toi complètement.', 'classe-finie': 'Tu as fini toutes les missions de ton année. Bravo !',
     'permis': 'Félicitations ! Tu as réussi : voici ton permis de Riko et ta carte magique !', 'casque': 'Mets toujours ton casque !',
 }
-missions = [dict(id=i, classe=c, titre=t, vehicule=v, etapes=[dict(sorte=s, texte=x, **plus) for s, x, plus in e]) for c, l in CLASSES for i, t, v, e in l]
+missions = [dict(id=i, classe=c, titre=t, mot=MOTS[i], vehicule=v, etapes=[dict(sorte=s, texte=x, **plus) for s, x, plus in e]) for c, l in CLASSES for i, t, v, e in l]
 voix = {f'route-tuto-{k}': t for k, t in TUTO}
 voix.update({f'route-vehicule-{k}': t for k, t in VEHICULES.items()})
 voix.update({f'route-{k}': t for k, t in DIT.items()})
 for m in missions:
     voix[f"route-{m['id']}"] = f"{m['titre']}. {m['etapes'][0]['texte']}"
     for n, e in enumerate(m['etapes'][1:], 2): voix[f"route-{m['id']}-{n}"] = e['texte']
+# les mots seuls, coupés au début des enregistrements ci-dessus
+voix.update({f'mot-{k}': t.split(' :')[0] for k, t in VEHICULES.items()})
+voix.update({f"mot-{m['id']}": m['titre'] for m in missions})
 R = Path(__file__).resolve().parents[2]
 (R / 'assets/data/route.json').write_text(json.dumps(dict(tuto=[dict(id=k, t=t) for k, t in TUTO], missions=missions, voix=voix), ensure_ascii=False, indent=1) + '\n')
 print(len(missions), 'missions ·', len(voix), 'phrases ·', sum(map(len, voix.values())), 'caractères')

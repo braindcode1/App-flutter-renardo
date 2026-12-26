@@ -8,9 +8,12 @@ import '../data/contenu.dart';
 import '../data/permis.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
+import '../widgets/permis_riko.dart';
+import '../widgets/voix.dart';
 import 'activite.dart';
 import 'aventure.dart';
 import 'fiche_jeu.dart';
+import 'permis_riko.dart';
 import 'musique.dart' show TuileJeu;
 
 const _route = Color(0xFF1C2B44), _carte = Color(0xFF2B3F61), _gris = Color(0xFFD5DEEE), _rose = Color(0xFFF7B9CB);
@@ -45,6 +48,21 @@ class _EcranAutoEcoleState extends State<EcranAutoEcole> {
   void initState() {
     super.initState();
     if (_code == null) unawaited(CodeDeLaRoute.charger().then((c) => mounted ? setState(() => _code = c) : null));
+  }
+
+  bool _fete = false;
+
+  /// L'examen vient d'être réussi : le permis et la carte magique se dévoilent, une seule fois.
+  void _feter() {
+    if (_fete || !widget.progres.permisObtenu || widget.progres.permisFete || ModalRoute.of(context)?.isCurrent != true) return;
+    _fete = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? unawaited(EcranPermis.ouvrir(context, widget.progres)) : null);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _feter();
   }
 
   void _onglet(int i) {
@@ -229,14 +247,20 @@ void _fiche(BuildContext context, {required String image, required String titre,
       ),
     ));
 
-void _fichePanneau(BuildContext context, Panneau x, FamillePanneaux f) => _fiche(context, image: x.image, titre: x.nom, haut: f.titre, couleur: couleurHex(f.couleur), lignes: [('', x.sens), ('Sa forme', '${f.forme}. ${f.regle}')]);
+void _fichePanneau(BuildContext context, Panneau x, FamillePanneaux f) {
+  unawaited(Voix.instance.direClip('panneau-${x.id}'));
+  _fiche(context, image: x.image, titre: x.nom, haut: f.titre, couleur: couleurHex(f.couleur), lignes: [('', x.sens), ('Sa forme', '${f.forme}. ${f.regle}')]);
+}
 
-void _ficheMarque(BuildContext context, Marque m) => _fiche(context, image: m.image, titre: m.nom, haut: m.terre, couleur: Couleurs.bleu, lignes: [
+void _ficheMarque(BuildContext context, Marque m) {
+  unawaited(Voix.instance.direClip('marque-${m.id}'));
+  _fiche(context, image: m.image, titre: m.nom, haut: m.terre, couleur: Couleurs.bleu, lignes: [
       ('Son signe', m.signe),
       if (m.modeles.isNotEmpty) ('Ses voitures', m.modeles.join(', ')),
       if (m.an != null) ('Née en', '${m.an}'),
       if (m.savais.isNotEmpty) ('Le savais-tu\u00a0?', m.savais),
     ]);
+}
 
 /// Le haut de la page : le retour, le titre et la porte de la salle en 3D.
 class _Entree extends StatelessWidget {
@@ -273,26 +297,47 @@ class CartePermis extends StatelessWidget {
   final Progres progres;
   @override
   Widget build(BuildContext context) {
-    final obtenu = progres.permisObtenu, score = progres.meilleurExamen, nom = progres.surnom.trim();
+    if (progres.permisObtenu) {
+      return Semantics(
+        button: true,
+        label: 'Mon permis de Riko et ma carte magique',
+        child: GestureDetector(
+          key: const Key('carte-permis'),
+          onTap: () => unawaited(EcranPermis.ouvrir(context, progres)),
+          child: ExcludeSemantics(
+            child: Column(children: [
+              ConstrainedBox(constraints: const BoxConstraints(maxWidth: 560), child: LicenceRiko(titulaireDe(progres))),
+              const SizedBox(height: 10),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+                decoration: BoxDecoration(color: Couleurs.orange, borderRadius: BorderRadius.circular(30), border: Border.all(color: Colors.white, width: 3)),
+                child: Row(mainAxisSize: MainAxisSize.min, children: [const Icon(Icons.auto_awesome_rounded, color: Colors.white), const SizedBox(width: 8), Text('Ma carte magique', style: _titre.copyWith(fontSize: 20))]),
+              ),
+            ]),
+          ),
+        ),
+      );
+    }
+    final score = progres.meilleurExamen, missions = progres.missionsRoute, panneaux = progres.panneauxCroises;
     return Container(
       key: const Key('carte-permis'),
       padding: const EdgeInsets.fromLTRB(14, 14, 18, 14),
       decoration: BoxDecoration(color: _rose, borderRadius: BorderRadius.circular(26), border: Border.all(color: Colors.white, width: 3)),
       child: Row(children: [
-        Opacity(opacity: obtenu ? 1 : .55, child: Image.asset('assets/jeux/icones/icone-permis-riko.webp', width: 104, cacheWidth: 320, excludeFromSemantics: true)),
+        Stack(alignment: Alignment.center, children: [
+          Opacity(opacity: .45, child: Image.asset('assets/jeux/icones/icone-permis-riko.webp', width: 104, cacheWidth: 320, excludeFromSemantics: true)),
+          const CircleAvatar(radius: 24, backgroundColor: Color(0xFF4A1626), child: Icon(Icons.lock_rounded, color: Colors.white, size: 28)),
+        ]),
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(obtenu ? (nom.isEmpty ? 'Permis de Riko' : 'Permis de $nom') : 'Mon permis de Riko', style: _titre.copyWith(fontSize: 24, color: const Color(0xFF4A1626))),
+            Text('Mon permis de Riko', style: _titre.copyWith(fontSize: 24, color: const Color(0xFF4A1626))),
             const SizedBox(height: 4),
             Text(
-              obtenu
-                  ? 'Examen réussi\u00a0: $score sur 20. Valable à pied, à vélo et comme copilote\u00a0!'
-                  : score > 0
-                      ? 'Ton meilleur examen\u00a0: $score sur 20. Il faut $seuilPermis bonnes réponses.'
-                      : 'Vingt questions. Il faut $seuilPermis bonnes réponses.',
+              score > 0 ? 'Ton meilleur examen\u00a0: $score sur 20. Il faut $seuilPermis bonnes réponses.' : 'Réussis l\'examen\u00a0: $seuilPermis bonnes réponses sur 20.',
               style: _texte.copyWith(color: const Color(0xFF4A1626)),
             ),
+            if (missions + panneaux > 0) Text('Grand Monde\u00a0: $missions mission${missions > 1 ? 's' : ''}, $panneaux panneau${panneaux > 1 ? 'x' : ''}.', style: _texte.copyWith(color: const Color(0xFF4A1626))),
           ]),
         ),
       ]),

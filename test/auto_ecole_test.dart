@@ -10,6 +10,7 @@ import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/permis.dart';
+import 'package:renardeau/widgets/permis_riko.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/auto_ecole.dart';
 import 'package:renardeau/jeux/catalogue.dart';
@@ -38,13 +39,13 @@ void main() {
     return Progres.charger();
   }
 
-  Future<void> photo(WidgetTester t, GlobalKey cle, String nom) async {
+  Future<void> photo(WidgetTester t, GlobalKey cle, String nom, {bool anime = false}) async {
     await t.runAsync(() async {
       for (final e in find.byType(Image).evaluate()) {
         await precacheImage((e.widget as Image).image, e);
       }
     });
-    await t.pumpAndSettle();
+    anime ? await t.pump(const Duration(milliseconds: 100)) : await t.pumpAndSettle();
     final dossier = Platform.environment['CAPTURES'];
     if (dossier == null) return;
     await t.runAsync(() async {
@@ -136,11 +137,59 @@ void main() {
     await photo(t, cle, 'voiture-marques');
   });
 
+  testWidgets('l\'examen réussi dévoile une fois le permis et la carte magique, qui se retourne', (t) async {
+    Anim.actives = true;
+    addTearDown(() => Anim.actives = false);
+    ecran(t, const Size(412, 915));
+    final p = await avec(), cle = GlobalKey();
+    await p.noterJeu('permis-riko', etoiles: 3, score: 18);
+    await t.pumpWidget(cadre(cle, EcranAutoEcole(contenu: contenu, progres: p, allerA: (_) {}, code: code)));
+    Future<void> avance(int dixiemes) async {
+      for (var i = 0; i < dixiemes; i++) {
+        await t.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    await avance(8);
+    expect(find.byKey(const Key('film-permis')), findsOneWidget);
+    var avant = 8;
+    for (final (i, x) in const [15, 42, 68, 95, 118, 145].indexed) {
+      await avance(x - avant);
+      await photo(t, cle, 'film-$i', anime: true);
+      avant = x + 1;
+    }
+    await avance(45); // le film finit seul, la carte arrive
+    expect(find.byKey(const Key('carte-magique')), findsOneWidget);
+    expect(p.permisFete, isTrue);
+    expect(p.datePermis, isNotNull);
+    await photo(t, cle, 'permis-face', anime: true);
+    await t.tap(find.byKey(const Key('carte-magique')));
+    for (var i = 0; i < 10; i++) {
+      await t.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.text('MES CINQ RÈGLES D’OR'), findsOneWidget);
+    await photo(t, cle, 'permis-dos', anime: true);
+    expect(t.takeException(), isNull);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('la feuille du permis à découper', (t) async {
+    ecran(t, const Size(1123, 794));
+    final cle = GlobalKey(), qui = Titulaire(nom: 'Lina', photo: 'assets/renardeau/renardeau-eleve-marche.webp', score: 19, date: DateTime(2027, 3, 1), missions: 18, panneaux: 142, classe: 'CM2');
+    await t.pumpWidget(cadre(cle, FeuillePermis(qui)));
+    await t.pumpAndSettle();
+    await photo(t, cle, 'permis-feuille');
+    expect(t.takeException(), isNull);
+  });
+
   for (final (nom, taille, echelle, permis) in const [('telephone', Size(412, 915), 1.0, false), ('page', Size(412, 5200), 1.0, true), ('tablette', Size(1100, 3600), 1.0, true), ('grand-texte', Size(340, 9000), 1.4, false)]) {
     testWidgets('la page tient sur l\'écran ($nom)', (t) async {
       ecran(t, taille);
       final p = await avec(), cle = GlobalKey();
-      if (permis) await p.noterJeu('permis-riko', etoiles: 3, score: 18);
+      if (permis) {
+        await p.noterJeu('permis-riko', etoiles: 3, score: 18);
+        await p.feterPermis();
+      }
       await t.pumpWidget(cadre(cle, EcranAutoEcole(contenu: contenu, progres: p, allerA: (_) {}, code: code), echelle));
       await t.pumpAndSettle();
       await photo(t, cle, nom);

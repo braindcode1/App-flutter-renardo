@@ -5,10 +5,11 @@ import ROUTE from '../assets/data/route.json';
 import { PANNEAUX, panneau, imagePanneau } from './auto-ecole.js';
 import { ROND, PARKING, surParking } from './aventure-grand.js';
 import { planter } from './grand-auto-ecole.js';
-import { VEHICULES, vehicule, garerVehicule } from './vehicules.js';
+import { creerPage } from './route-page.js';
+import { vehicule, garerVehicule } from './vehicules.js';
 import { sons, voix as enregistrement, dire } from './circuit-sons.js';
 
-export const CLASSES = ['CP', 'CE1', 'CE2', 'CM1', 'CM2', '6e'];
+import { CLASSES } from './route-page.js';
 const TAU = Math.PI * 2;
 const mats = {}, M = (c, plus) => (mats[c + (plus ? 1 : 0)] ??= new THREE.MeshStandardMaterial({ color: c, roughness: 0.92, envMapIntensity: 0.4, ...plus }));
 const blanc = new THREE.MeshBasicMaterial({ color: '#f4f4ee', toneMapped: false });
@@ -92,12 +93,9 @@ export function creerRoute(S, V) {
 
   // ---- ce qui s'affiche : la mission, sa flèche, la balise au-dessus du but
   const css = document.createElement('style'); css.textContent = `#broute{position:fixed;right:24px;top:198px;width:66px;height:66px;border-radius:50%;border:4px solid #fff;background:#2864b7;box-shadow:0 5px 0 #0004;padding:0;display:grid;place-items:center}#broute img{width:42px;height:42px}
-.enmission #mission{display:none!important}.parle #broute,.cine #broute,.parle #rmission,.cine #rmission{opacity:0;pointer-events:none}#rmission{position:fixed;left:12px;right:104px;top:150px;width:fit-content;max-width:330px;display:none;align-items:center;gap:9px;background:#163a6bee;color:#fff;border:3px solid #ffd23d;border-radius:22px;padding:8px 14px 8px 8px;text-align:left;font:inherit;line-height:1.15;z-index:3}#rmission.la{display:flex}#rmission svg{width:34px;height:34px;flex:none}#rmission b{display:block;font-size:17px}#rmission small{font-size:14px}
-#route{position:fixed;inset:0;z-index:9;background:#163a6b;color:#fff;overflow:auto;padding:max(14px,env(safe-area-inset-top)) 14px 24px;display:none}#route.la{display:block}#route h1{margin:2px 0 4px;font-size:27px;text-align:center}#route h2{margin:18px 0 8px;font-size:20px}#route p{margin:0 0 8px;text-align:center}#route .g{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-#route button{font:inherit;border:0;border-radius:20px;text-align:left;padding:12px 14px;background:#fff;color:#1d2433;box-shadow:0 4px 0 #0005}#route button b{display:block;font-size:19px}#route button small{display:block;font-size:14px;line-height:1.3}#route button.faite{background:#c9f0d2}#route button[disabled]{opacity:.45}#route .f{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}#route .f button{text-align:center;background:#ffc53d;font-weight:700}`; document.head.append(css);
+.enmission #mission{display:none!important}.parle #broute,.cine #broute,.parle #rmission,.cine #rmission{opacity:0;pointer-events:none}#rmission{position:fixed;left:12px;right:104px;top:150px;width:fit-content;max-width:330px;display:none;align-items:center;gap:9px;background:#163a6bee;color:#fff;border:3px solid #ffd23d;border-radius:22px;padding:8px 14px 8px 8px;text-align:left;font:inherit;line-height:1.15;z-index:3}#rmission.la{display:flex}#rmission svg{width:34px;height:34px;flex:none}#rmission b{display:block;font-size:17px}#rmission small{font-size:14px}`; document.head.append(css);
   const bouton = document.createElement('button'); bouton.id = 'broute'; bouton.setAttribute('aria-label', 'La route : véhicules et missions'); bouton.innerHTML = `<img src="${imagePanneau('ab25')}" alt="">`; document.body.append(bouton);
   const carton = document.createElement('button'); carton.id = 'rmission'; carton.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 41 41 24 32 7 41z" fill="#ffd23d" stroke="#7a3f00" stroke-width="3" stroke-linejoin="round"/></svg><span><b></b><small></small></span>'; document.body.append(carton);
-  const page = document.createElement('div'); page.id = 'route'; document.body.append(page);
   const balise = new THREE.Mesh(new THREE.ConeGeometry(0.9, 1.8, 20).rotateX(Math.PI), new THREE.MeshBasicMaterial({ color: '#ffd23d', toneMapped: false })), disque = new THREE.Mesh(new THREE.RingGeometry(1.6, 2.2, 40).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffd23d', toneMapped: false })); balise.visible = disque.visible = false; monde.groupe.add(balise, disque);
   function montrer() {
     const e = etape(); carton.classList.toggle('la', !!e); document.body.classList.toggle('enmission', !!e); if (!e) { balise.visible = disque.visible = false; return; }
@@ -125,23 +123,12 @@ export function creerRoute(S, V) {
     if (!V.a('route-tuto')) V.noter('route-tuto'); ouvrir();
   }
 
-  // ---- la page de la route : le véhicule, puis les missions année par année
-  function fermer() { page.classList.remove('la'); S.parle(false); }
-  function ouvrir() {
-    if (S.occupe() || S.cinema.actif()) return; S.parle(true); sons.clic(); page.replaceChildren(); page.classList.add('la');
-    const t = (n, texte, ou = page) => { const x = document.createElement(n); x.textContent = texte; ou.append(x); return x; }, grille = () => { const g = document.createElement('div'); g.className = 'g'; page.append(g); return g; };
-    const carte = (g, titre, lignes, action, plus = '') => { const b = document.createElement('button'); b.className = plus; t('b', titre, b); for (const l of lignes) t('small', l, b); b.onclick = action; g.append(b); return b; };
-    t('h1', 'La route de Riko'); t('p', `Ton carnet : ${appris()} panneaux sur ${PANNEAUX.length} · ${ROUTE.missions.filter((m) => faite(m.id)).length} missions sur ${ROUTE.missions.length}`);
-    t('h2', 'Comment te déplaces-tu ?'); const v = grille();
-    for (const w of VEHICULES) carte(v, w.nom, [`${w.roues} · ${w.force}`, `Où : ${w.ou}`, w.age], () => { fermer(); sons.piece(); void S.prendreKart(w.id); void S.dialogue(w.nom, `${w.dit} ${w.age}.`, ['En route !']); void parler(`route-vehicule-${w.id}`); }, kart.actif && kart.id === w.id ? 'faite' : '');
-    for (const c of CLASSES) {
-      t('h2', `${c} : mes missions`); const g = grille(), ferme = CLASSES.indexOf(c) > rang();
-      for (const m of ROUTE.missions.filter((x) => x.classe === c)) carte(g, `${faite(m.id) ? '✔ ' : ''}${m.titre}`, [ferme ? `Elle t’attend en ${c}.` : m.etapes[0].texte, vehicule(m.vehicule).nom], () => void commencer(m), faite(m.id) ? 'faite' : '').disabled = ferme;
-    }
-    const f = document.createElement('div'); f.className = 'f'; page.append(f);
-    carte(f, 'Le tutoriel', [], () => void tutoriel()); if (enCours) carte(f, 'Arrêter la mission', [], () => { enCours = null; montrer(); fermer(); }); carte(f, 'Fermer', [], fermer);
-  }
-  bouton.onclick = () => { if (page.classList.contains('la')) fermer(); else if (!V.a('route-tuto') && !S.occupe()) void tutoriel(); else ouvrir(); };
+  // ---- la page de la route : des images, un mot, et la voix (route-page.js)
+  const page = creerPage({ parler, clic: () => sons.clic(), a: V.a, faite, rang, actif: () => kart.actif && kart.id, enCours: () => enCours?.m.id,
+    rouler: (w) => { fermer(); sons.piece(); void S.prendreKart(w.id); S.bandeau(w.nom, 'En route !'); }, commencer: (m) => void commencer(m), arreter: () => { enCours = null; montrer(); fermer(); }, tutoriel: () => void tutoriel(), fermer: () => fermer() });
+  function fermer() { page.cacher(); S.parle(false); }
+  function ouvrir() { if (S.occupe() || S.cinema.actif()) return; S.parle(true); sons.clic(); page.montrer(); }
+  bouton.onclick = () => { if (page.la()) fermer(); else if (!V.a('route-tuto') && !S.occupe()) void tutoriel(); else ouvrir(); };
 
   // ---------------------------------------------------------------- à chaque image
   let t0 = 0, angle = null;
@@ -162,7 +149,7 @@ export function creerRoute(S, V) {
     }
   }
   return {
-    lieux, maj, ouvrir, tutoriel, commencer: (id) => commencer(ROUTE.missions.find((m) => m.id === id)), signes: (l) => { signes = l; }, suivante, fermer: () => { document.body.classList.remove('enmission'); bouton.remove(); carton.remove(); page.remove(); css.remove(); enCours = null; },
+    lieux, maj, ouvrir, tutoriel, commencer: (id) => commencer(ROUTE.missions.find((m) => m.id === id)), signes: (l) => { signes = l; }, suivante, fermer: () => { document.body.classList.remove('enmission'); bouton.remove(); carton.remove(); page.enlever(); css.remove(); enCours = null; },
     etat: () => ({ mission: enCours?.m.id, etape: enCours?.i, n: enCours?.n, cible: enCours && cible(), appris: appris(), faites: ROUTE.missions.filter((m) => faite(m.id)).map((m) => m.id) }),
   };
 }

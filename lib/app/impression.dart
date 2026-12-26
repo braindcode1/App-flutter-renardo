@@ -19,6 +19,7 @@ import '../widgets/carte_kit.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/equipe.dart';
 import '../widgets/feuilles_kits.dart';
+import '../widgets/permis_riko.dart';
 import 'theme.dart';
 
 /// Une image brute à compresser hors du fil de l'interface.
@@ -204,6 +205,15 @@ Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles
     await ajouter(p, {'assets/renardeau/renardeau-tete.webp', for (final (c, m) in p.places) ...[c.prof.image, if (m != null) c.image]}.toList());
     avance?.call((i + 1) / pages.length);
   }
+  return doc.save();
+}
+
+/// Le permis de Riko et sa carte magique, à découper : une feuille A4 couchée.
+Future<Uint8List> pdfPermis(BuildContext context, FeuillePermis feuille, {double echelle = 2.4, void Function(double)? avance}) async {
+  final doc = pw.Document(title: 'Le permis de Riko');
+  final image = pw.MemoryImage(await dessiner(context, feuille, tailleDiplome, echelle: echelle, assets: feuille.images));
+  doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
+  avance?.call(1);
   return doc.save();
 }
 

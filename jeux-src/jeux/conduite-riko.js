@@ -8,6 +8,7 @@ import { imagePanneau } from '../auto-ecole.js';
 const VOIE = 1.55, LARGE = 6.4, VMAX = 50 / 4.6, KMH = 4.6, FIN = 372; // 4,6 : la vitesse affichée se lit en km/h, sur un village à l'échelle d'un jouet
 const REGLE = 'Appuie sur la pédale verte pour avancer, sur la rouge pour freiner. Lis bien les panneaux !', FINALE = 'Tu regardes, tu ralentis, tu laisses passer : c’est ça, bien conduire.';
 /** s : la ligne à ne pas franchir trop tôt. avis : ce que Riko dit en approchant ; bravo et oups : l'explication. */
+const REPART = 'Arrêt parfait ! Regarde à gauche, à droite… Tu peux repartir.';
 const SITUATIONS = [
   { id: 'pieton', s: 48, panneaux: ['c20a'], nom: 'Passage piéton', avis: 'Passage piéton : quelqu’un veut traverser. Freine avant la ligne !', bravo: 'Le piéton engagé passe toujours en premier.', oups: 'Le piéton était sur le passage : on s’arrête et on le laisse finir.' },
   { id: 'feu', s: 98, panneaux: [], nom: 'Feu tricolore', avis: 'Le feu est rouge : arrête-toi avant la ligne et attends le vert.', bravo: 'Rouge, on s’arrête. Vert, on repart.', oups: 'Le feu était rouge. On attend le vert, même si la rue est vide.' },
@@ -73,7 +74,7 @@ export default {
       if (S.id === 'stop') { feu.visible = true; feu.position.set(-34, 0.16, -(S.s + 3.8)); feu.rotation.y = -Math.PI / 2; }
       if (S.id === 'rond') nuage.visible = true;
     };
-    const reussir = () => { const S = SITUATIONS[i]; if (!essais) hud.score(++points); hud.bandeau('Bravo !'); dire(S.bravo); api.etinceler(moi.position.clone().setY(1.6)); etape = 'fait'; essais = 0; i++; hud.temps(i / SITUATIONS.length); scene2 = null; };
+    const reussir = () => { const S = SITUATIONS[i]; if (!essais) hud.score(++points); hud.bandeau('Bravo !'); dire(S.bravo); api.dire(S.bravo); api.etinceler(moi.position.clone().setY(1.6)); etape = 'fait'; essais = 0; i++; hud.temps(i / SITUATIONS.length); scene2 = null; };
     const rater = () => { const S = SITUATIONS[i]; essais++; hud.bandeau('On recommence', '#C2410C'); dire(S.oups); api.dire(S.oups); etape = 'faute'; pause = 3.4; v = 0; };
     // un tour du rond-point pour la voiture nuage : angle 0 = notre entrée (en bas), sens inverse des aiguilles d'une montre
     const tourner = (a) => { nuage.position.set(Math.sin(a) * RP.r, 0.16, -RP.s + Math.cos(a) * RP.r); nuage.rotation.y = a - Math.PI / 2; };
@@ -92,11 +93,11 @@ export default {
         scene2.t += dt; const c = scene2, pres = d < 9 && d > -0.3, immobile = v < 0.12; if (pres && immobile) arret += dt; else if (d > 0) arret = 0;
         if (S.id === 'pieton') { if (d < 24) c.parti = true; const p = pieton?.groupe; if (c.parti && p && p.position.x > -4.3) { p.position.x -= 1.75 * dt; p.position.y = 0.12 + Math.abs(Math.sin(c.t * 7)) * 0.09; } c.libre = !p || p.position.x < -0.6; if (d <= 0) c.libre ? reussir() : rater(); }
         else if (S.id === 'feu') { if (arret > 2.2) { c.libre = true; allumer('vert'); } if (d <= 0) c.libre ? reussir() : rater(); }
-        else if (S.id === 'stop') { feu.position.x += (arret > 0 || feu.position.x > -30 ? 8 : 0) * dt; if (arret > 1.4) c.libre = true; if (c.libre && !c.dit) { c.dit = true; dire('Arrêt parfait ! Regarde à gauche, à droite… Tu peux repartir.'); } if (d <= 0) c.libre ? reussir() : rater(); }
+        else if (S.id === 'stop') { feu.position.x += (arret > 0 || feu.position.x > -30 ? 8 : 0) * dt; if (arret > 1.4) c.libre = true; if (c.libre && !c.dit) { c.dit = true; dire(REPART); api.dire(REPART); } if (d <= 0) c.libre ? reussir() : rater(); }
         else if (S.id === 'zone') { if (d <= -3 && s < S.fin && v * KMH > 33) rater(); else if (s >= S.fin) reussir(); }
         else if (S.id === 'droite') { if (d < 22) c.parti = true; if (c.parti) bleue.position.x -= 7.4 * dt; c.libre = bleue.position.x < -2.5; if (d <= 0) c.libre ? reussir() : rater(); }
         else if (S.id === 'rond') { c.a = (c.a ?? -2.6) + (d < 24 ? 0.72 : 0) * dt; if (c.a < 1.9) tourner(c.a); else { nuage.position.x += 5 * dt; nuage.rotation.y = -Math.PI / 2; } c.libre = c.a > 0.75; if (d <= 0) c.libre ? reussir() : rater(); }
-        else if (S.id === 'parking') { if (s > S.fin) rater(); else if (d <= 0 && v < 0.12) { reussir(); fini = true; api.jouer('Victory_Cheer'); hud.jauge(null); api.boutons([]); const e = points >= 6 ? 3 : points >= 4 ? 2 : 1; api.apres(1.6, () => { dire(FINALE); api.terminer(e, `${points} situations sur ${SITUATIONS.length} réussies du premier coup !`); }); } }
+        else if (S.id === 'parking') { if (s > S.fin) rater(); else if (d <= 0 && v < 0.12) { reussir(); fini = true; api.jouer('Victory_Cheer'); hud.jauge(null); api.boutons([]); const e = points >= 6 ? 3 : points >= 4 ? 2 : 1; api.apres(1.6, () => { dire(FINALE); api.dire(FINALE); api.terminer(e, `${points} situations sur ${SITUATIONS.length} réussies du premier coup !`); }); } }
       }
       // le rond-point et la voiture du Stop finissent leur chemin même quand la situation est passée
       if (scene2 === null) { if (bleue.visible) bleue.position.x -= 7.4 * dt; if (nuage.visible && i > 5) nuage.position.x += 5 * dt; if (feu.visible) feu.position.x += 8 * dt; }

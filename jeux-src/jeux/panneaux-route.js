@@ -17,20 +17,20 @@ export default {
         hud.consigne(`Panneau ${i + 1} / ${TOTAL}`); hud.question(i ? 'De quelle famille est-il ?' : REGLE); window.__ecole = { phase: 'famille', i };
         m.panneau(m.signe(p.id) + m.choix(FAM.map(([k, t, c]) => [k, t, c]), { deux: true }));
         const bien = await m.reponse(fam, () => `${POURQUOI[fam]} Essaie encore !`); m.manche(bien, TOTAL); m.verdict(true); hud.question(null); await api.attendre(0.5);
-        await m.expliquer(m.signe(p.id) + m.fiche(p.nom, `${POURQUOI[fam]} ${p.sens}`));
+        api.dire(`${p.nom}. ${p.sens}`); await m.expliquer(m.signe(p.id) + m.fiche(p.nom, `${POURQUOI[fam]} ${p.sens}`));
       }
       const L = api.melanger(route.filter((p) => p.famille !== 'plaque')).slice(0, B + C);
       for (const [i, p] of L.slice(0, B).entries()) {
-        hud.consigne(`Panneau ${A + i + 1} / ${TOTAL}`); hud.question('Que veut dire ce panneau ?'); window.__ecole = { phase: 'sens', i };
+        hud.consigne(`Panneau ${A + i + 1} / ${TOTAL}`); hud.question('Que veut dire ce panneau ?'); if (!i) api.dire('Que veut dire ce panneau ?'); window.__ecole = { phase: 'sens', i };
         m.panneau(m.signe(p.id) + m.choix(api.melanger([p, ...leurres(api, p, 2, route)]).map((x) => [x.id, x.nom])));
         const bien = await m.reponse(p.id, (k) => `Ça, ce serait un autre panneau. Regarde bien le dessin.`); m.manche(bien, TOTAL); m.verdict(true); hud.question(null); await api.attendre(0.5);
-        await m.expliquer(m.signe(p.id) + m.fiche(p.nom, p.sens));
+        api.dire(`${p.nom}. ${p.sens}`); await m.expliquer(m.signe(p.id) + m.fiche(p.nom, p.sens));
       }
       api.dire(CHERCHE);
       for (const [i, p] of L.slice(B).entries()) {
         hud.consigne(`Panneau ${A + B + i + 1} / ${TOTAL}`); hud.question(`Trouve : ${p.nom}`); window.__ecole = { phase: 'cherche', i };
         m.panneau(m.grille(api.melanger([p, ...leurres(api, p, 3, route)]).map((x) => [x.id, imagePanneau(x.id)])));
-        const bien = await m.reponse(p.id, (k) => `Celui-là veut dire : ${PANNEAUX.find((x) => x.id === k).nom}. Cherche : ${p.nom}.`); m.manche(bien, TOTAL); m.verdict(true); await api.attendre(1.1);
+        const bien = await m.reponse(p.id, (k) => `Celui-là veut dire : ${PANNEAUX.find((x) => x.id === k).nom}. Cherche : ${p.nom}.`); m.manche(bien, TOTAL); m.verdict(true); api.dire(`${p.nom}. ${p.sens}`); await api.attendre(2.6);
       }
       m.finir(m.etoiles(TOTAL), `${m.points()} panneaux sur ${TOTAL} du premier coup !`, FIN);
     });

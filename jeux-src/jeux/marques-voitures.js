@@ -18,14 +18,14 @@ export default {
         hud.consigne(`Voiture ${i + 1} / ${TOTAL}`); hud.question(i ? 'C’est quelle marque ?' : REGLE); window.__ecole = { phase: 'logo', i };
         m.panneau(m.logo(x.id) + m.choix(api.melanger([x, ...autres(x, 3)]).map((y) => [y.id, y.nom]), { deux: true }));
         const bien = await m.reponse(x.id, (k) => `Non, ${marque(k).nom}, c’est : ${marque(k).signe.toLowerCase()}`); m.manche(bien, TOTAL); m.verdict(true); hud.question(null); await api.attendre(0.5);
-        await m.expliquer(m.logo(x.id) + m.fiche(`${x.nom} · ${x.terre}`, `${x.signe} ${x.savais}`));
+        api.dire(`${x.nom}. ${x.signe}`); await m.expliquer(m.logo(x.id) + m.fiche(`${x.nom} · ${x.terre}`, `${x.signe} ${x.savais}`));
       }
       api.dire(TROUVE);
       const vus = new Set(L.map((x) => x.id));
       for (const [i, x] of api.melanger(sues.filter((y) => !vus.has(y.id))).slice(0, B).entries()) {
         hud.consigne(`Voiture ${A + i + 1} / ${TOTAL}`); hud.question(`Trouve le logo : ${x.nom}`); window.__ecole = { phase: 'trouve', i };
         m.panneau(m.grille(api.melanger([x, ...autres(x, 3)]).map((y) => [y.id, imageMarque(y.id)])));
-        const bien = await m.reponse(x.id, (k) => `Celui-là, c’est ${marque(k).nom}. Cherche ${x.nom} : ${x.signe.toLowerCase()}`); m.manche(bien, TOTAL); m.verdict(true); await api.attendre(1.1);
+        const bien = await m.reponse(x.id, (k) => `Celui-là, c’est ${marque(k).nom}. Cherche ${x.nom} : ${x.signe.toLowerCase()}`); m.manche(bien, TOTAL); m.verdict(true); api.dire(`${x.nom}. ${x.signe}`); await api.attendre(2.2);
       }
       api.dire(MODELE);
       for (const [i, x] of [marque('renault'), ...api.melanger(sues.filter((y) => y.id !== 'renault')).slice(0, C - 1)].entries()) {
