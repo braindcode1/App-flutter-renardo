@@ -54,7 +54,7 @@ void main() {
 
   test('chaque émission a une vraie recette, un vrai aliment et sa leçon', () {
     final ch = Chaine(lire('assets/data/miamonde.json')), lecons = {for (final a in (jsonDecode(lire('assets/data/ia-enfants.json')) as Map)['activites'] as List) (a as Map)['num']};
-    expect(ch.emissions, hasLength(30));
+    expect(ch.emissions, hasLength(60));
     expect(ch.saisons, hasLength(12));
     expect(ch.emissions.first.film, isNotNull);
     for (final e in ch.emissions) {
