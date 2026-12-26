@@ -31,8 +31,8 @@ Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application 
 - Livre du code, cahiers de vacances, lecture à l'écran, clip « Permis de Riko », tutoriels des jeux de la route : faits, films sur le site.
 - Voix : les 312 phrases de la route sont enregistrées (Simon, `eleven_v4`), dans `assets/voix`. Rien à régénérer.
   Vidéos des leçons 751 à 765 : scénarios et voix faits par `tool/permis/videos.py` (textes dans `videos.txt`), montées par « Leçons du monde »
-  (`lots-profs/route.txt`) ; les regarder, les mettre en ligne, puis relancer `tool/riko/liste-videos.py`.
-- À voir avant l'envoi sur Google Play : les logos des marques de voitures (marques déposées).
+  (`lots-profs/route.txt`) : regardées, compressées, en ligne sur le site (`src/assets/lecons`) et dans `videos-cours.json`.
+- Les logos des marques de voitures restent (décision de Mika, 26 décembre).
 - Animations à réutiliser : `tool/campagne/kit/animations.js` et `animations.json`, aperçus par `tool/campagne/apercus-animations.cjs`,
   visibles sur `/agenda/animations`. Toute nouvelle animation s'ajoute là, puis se copie dans `public/kit-video/` du site.
 

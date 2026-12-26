@@ -122,6 +122,20 @@ void main() {
     expect(() => VideothequeSite.nomFichier(VideoSite(nom: 'lecon-1', adresse: v.adresse, taille: 1, sha256: 'x')), throwsFormatException);
   });
 
+  test('les leçons de la route ont leur vidéo ; une adresse d\'un autre site est refusée', () {
+    final texte = File('assets/data/videos-cours.json').readAsStringSync();
+    expect(VideoSite.depuisJson(texte).keys, containsAll([for (var n = 751; n <= 765; n++) n]));
+    for (final hote in ['https://autre-site.lovable.app', 'http://${VideoSite.siteActuel}', 'https://github.com']) {
+      final faux = jsonEncode({
+        'site': 'https://renardeau-learn-and-play.lovable.app',
+        'videos': {
+          '751': {'chemin': '$hote/lecon.mp4', 'taille': 1, 'sha256': 'a' * 64},
+        },
+      });
+      expect(() => VideoSite.depuisJson(faux), throwsFormatException, reason: hote);
+    }
+  });
+
   test('les tutoriels de jeux : chacun a son jeu au catalogue, une adresse du site et une durée', () {
     final tutos = VideoSite.tutos(File('assets/data/tutos-jeux.json').readAsStringSync());
     final ids = {for (final j in jeux) j.id, for (final j in jeuxRecre) 'recre-${j.id}'};

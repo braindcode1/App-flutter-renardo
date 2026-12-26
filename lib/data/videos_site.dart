@@ -26,6 +26,9 @@ class VideoSite {
   /// Son emplacement dans la version sans Internet (`tool/videos-hors-ligne.py`).
   String get embarquee => 'assets/videos-cours/$nom.mp4';
 
+  /// Le site de L'école de Riko : il range aussi des vidéos de leçons (751 à 765).
+  static const siteActuel = 'renardeau-aventure-apprend.lovable.app';
+
   static Map<int, VideoSite> depuisJson(String texte) => _lire(texte, 'lecon', int.parse);
 
   /// Les vidéos « Mon devoir », par numéro de leçon.
@@ -40,7 +43,7 @@ class VideoSite {
     if (site.scheme != 'https') throw const FormatException('Le site des vidéos doit être en https');
     Uri adresse(String chemin) {
       final u = site.resolve(chemin);
-      if (u.scheme != 'https' || (u.host != site.host && !(u.host == 'github.com' && u.path.startsWith('/braindcode1/App-flutter-renardo/releases/download/')))) {
+      if (u.scheme != 'https' || (u.host != site.host && u.host != siteActuel && !(u.host == 'github.com' && u.path.startsWith('/braindcode1/App-flutter-renardo/releases/download/')))) {
         throw FormatException('Adresse de vidéo non autorisée', chemin);
       }
       return u;
