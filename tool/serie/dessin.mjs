@@ -51,8 +51,8 @@ for (const p of S.scenes) {
   p.decor = { ...p.decor, img: url(p.decor.img) }; p.objets = (p.objets || []).map(x => ({ ...x })); p.decor.sol ??= .6; for (const x of p.objets || []) x.glb = url(x.glb); delete p.script
   p.t0 = t0; p.s = p.long ?? +(Math.max(fin, t) + (p.fin ?? .4)).toFixed(2); t0 += p.s
 }
-const D = t0, page = readFileSync(join(ici, 'dessin.html'), 'utf8').replace('__S__', () => JSON.stringify({ scenes: S.scenes, F, Q: +process.env.Q || .75 }))
-const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf' }
+const D = t0, page = readFileSync(join(ici, 'dessin.html'), 'utf8').replace('__S__', () => JSON.stringify({ mots: S.mots, scenes: S.scenes, F, Q: +process.env.Q || .75 })).replace('</style>', () => (S.style || '') + '</style>')
+const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf', woff2: 'font/woff2' }
 for (const x of [S.musique, ...son.map(x => x.f)]) if (!existsSync(x)) { console.log('SON ABSENT', x); process.exit(1) }   // avant de tourner, pas après
 const srv = createServer((q, a) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u == '/') return a.writeHead(200, { 'content-type': 'text/html;charset=utf-8' }).end(page)
   const f = pub[u] || (u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/serie/') ? ici + u.slice(6) : u.startsWith('/jeux/') ? rac + '/jeux-src/' + u.slice(6) : u.startsWith('/assets/jeux/images/') ? rac + u : u.startsWith('/clips/images/') ? rac + '/tool' + u : u.startsWith('/glb/') ? rac + '/tool' + u : u.startsWith('/kit/') ? rac + '/tool/campagne' + u : null)
