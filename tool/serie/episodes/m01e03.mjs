@@ -1,0 +1,45 @@
+// Miamonde, saison 1, épisode 3 : Le citron qui faisait rire les visages (sucré, salé, acide, amer, umami ; compote de mangue et d'ananas).
+import { decor, eleve, objet, son, musique, REPLIQUES } from '../commun.mjs'
+import { profM as prof, choseM as chose } from '../miamonde-assets.mjs'
+const ob = (n, p, h, o = {}) => objet(n, p, { h, ...o }), joie = { humeur: 'joie' }
+const nuage = (p, h = .6, o = {}) => chose('vilain-nuage', h, p, { borne: 40, tetu: false, flotte: .06, humeur: 'colere', ...o })
+const marche = { decor: decor('marche', .6) }, cuisine = { decor: decor('terrier', .6) }
+const foule = (z = -.75) => ({ tom: prof('tomate', [-1.15, z], joie), car: prof('carotte', [-.38, z - .15], joie), fra: prof('fraise', [z < -.9 ? 1.75 : 1.15, z], joie) })
+export default {
+  titre: 'Le citron qui faisait rire les visages', voix: REPLIQUES + '/m01e03', musique: musique('monde'), volume: .28,
+  qui: { Narrateur: '-', 'Noé': 'noe', Citronella: 'cit', Fadasse: 'fad', Potiron: 'pot' },
+  scenes: [
+    { ...marche, fondu: .6, debut: .6, persos: { ...foule(), noe: eleve('noe', [2.1, .25]) }, // 1. Le marché des sourires
+      script: [
+        { titre: 'Le citron qui faisait rire les visages', petit: 'Miamonde · Saison 1 · Épisode 3', d: 3.6 }, { regarde: ['tom', 'car', 'fra'], vers: 0 }, { plan: [[-1.3, -.7, 1.5], [1.3, -.7, 1.5]], type: 'large', avance: .15 }, { attend: 3.2 }, { dit: 'n1', a: false, pause: .2 }, { va: 'noe', a: [.35, .2], d: 2.4 }, { plan: [[-1.1, -.5, 1.4], [1, 0, 1.4]], type: 'large', avance: .12 }, { attend: 2.5 }, { regarde: 'noe', vers: 'car' }, { attend: .7 }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { dit: 'o1', a: false, geste: 'SeGratterLaTete', pause: .4 },
+      ] },
+    { ...marche, persos: { ...foule(-1), noe: eleve('noe', [-.6, .1]), cit: prof('citron', [2.1, .1]), lou: ob('citron83', [2.6, .45], .22) }, // 2. Citronella
+      script: [
+        { va: 'cit', a: [.55, .1], d: 1.7 }, { plan: [[-.9, 0, 1.5], [.9, 0, 1.5]], type: 'moyen', avance: .12 }, { regarde: 'noe', vers: 'cit' }, { attend: 1.8 }, { regarde: 'cit', vers: 'noe' }, { plan: ['cit'], type: 'taille' }, { regarde: 'cit', vers: 0 }, { dit: 'c1', a: false, geste: 'S_Parle1', pause: .3 }, { plan: ['noe'], type: 'taille' }, { dit: 'o2', a: 'cit', geste: 'Timide', pause: .25 }, { plan: ['noe', 'cit'], type: 'taille' }, { regarde: 'cit', vers: 'noe' }, { dit: 'c2', a: 'noe', geste: 'S_Parle2', pause: .3 }, { va: 'lou', a: [.1, .5], d: 3.4 }, { plan: [[-.7, .2, 1.1], [.9, .2, 1.1]], type: 'moyen' }, { regarde: ['noe', 'cit'], vers: 'lou' }, { dit: 'n2', a: false, pause: .4 },
+      ] },
+    { ...marche, persos: { cit: prof('citron', [-.7, .05]), noe: eleve('noe', [.7, .05]), c1: ob('citron83', [0, .4], .3, { n: 3 }), fad: nuage([2.6, .1, 1.3]) }, // 3. Fadasse range le jaune
+      script: [
+        { va: 'fad', a: [0, -.3, 1.15], d: 1.8 }, { son: son('vent', 'effets'), v: .35 }, { regarde: ['cit', 'noe'], vers: 'fad' }, { humeur: ['cit', 'noe'], est: 'surpris' }, { plan: [[-.9, 0, 1.6], [.9, 0, 1.6]], type: 'moyen', avance: .12 }, { attend: 1.7 }, { regarde: 'fad', vers: 0 }, { plan: ['fad'], type: 'taille' }, { dit: 'f1', a: false, pause: .2 }, { gris: 1, d: 1.4 }, { fx: 'brume', d: 5 }, { plan: [[-.9, 0, 1.6], [.9, 0, 1.6]], type: 'moyen' }, { taille: 'c1', a: 0, d: .5 }, { va: 'fad', a: [-2.8, -.3, 1.6], d: 2.2 }, { attend: 1.2 }, { humeur: ['cit', 'noe'], est: 'triste' }, { regarde: 'cit', vers: 'noe' }, { regarde: 'noe', vers: 'cit' }, { attend: 1.5 },
+      ] },
+    { decor: decor('laboratoire', .6), gris0: .45, persos: { cit: prof('citron', [-.95, .1]), lan: ob('langue83', [.05, -.35], 1.05), noe: eleve('noe', [1.0, .1]), lp: ob('loupe22', [-.45, .35, .1], .42, { borne: 40 }) }, // 4. La langue et ses goûts
+      script: [
+        { regarde: 'noe', vers: 'cit' }, { regarde: 'cit', vers: 'noe' }, { plan: [[-1, 0, 1.4], [1.05, 0, 1.4]], type: 'moyen', avance: .1 }, { va: 'lp', a: [.2, .35, .1], d: 4.4 }, { gris: 0, d: 2.5 }, { dit: 'c3', a: false, geste: 'S_Parle1', pause: .2 }, { plan: [[-.55, -.2, 1.35], [.65, -.2, 1.35]], type: 'taille', avance: .1 }, { mot: 'Sucré', sur: 'lan', d: .7, retard: 0 }, { mot: 'Salé', sur: 'lan', d: .75, retard: .8 }, { mot: 'Acide', sur: 'lan', d: .75, retard: 1.65, fond: '#fff3a0' }, { mot: 'Amer', sur: 'lan', d: .9, retard: 2.5 }, { mot: 'Umami', sur: 'lan', d: 2.6, retard: 3.6 }, { dit: 'c4', a: false, pause: .2 }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { humeur: 'noe', est: 'content' }, { dit: 'o3', a: false, geste: 'Reflechir', pause: .5 },
+      ] },
+    { ...cuisine, gris0: .6, persos: { pot: prof('citrouille', [-.68, -.25], joie), noe: eleve('noe', [.68, -.25]), tab: ob('table12', [0, .45], .55), fru: ob('fruits83', [-.24, .45, .535], .34), cit: ob('citron83', [.28, .5, .535], .17, { coupe: true }) }, // 5. La recette
+      script: [
+        { plan: [[-.8, 0, 1.35], [.8, 0, 1.35]], type: 'moyen', avance: .12 }, { panneau: ['Mangue', 'Ananas', 'Eau', 'Sucre', 'Citron'] }, ...[.4, 1.2, 2.2, 3.1, 4.3].flatMap((t, i) => [{ coche: i, retard: t }, { son: son('tampon'), v: .35, retard: t }]), { dit: 'p1', a: false, geste: 'S_Parle1', pause: .6 }, { finPanneau: true }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { fx: 'poussiere', sur: 'noe', d: 4.4, R: 1.2, h: 1, n: 60 }, { son: son('pluie', 'effets'), v: .3 }, { mot: 'Mains propres !', sur: 'noe', d: 3.6, fond: '#c9ecff' }, { dit: 'n4', a: false, pause: .3 }, { plan: ['pot', 'noe'], type: 'taille' }, { regarde: 'pot', vers: 'noe' }, { regarde: 'noe', vers: 'pot' }, { dit: 'n5', a: false, pause: .2 }, { dit: 'p2', a: 'noe', geste: 'Non', pause: .2 }, { humeur: 'noe', est: 'joie' }, { geste: 'noe', nom: 'Rire', d: 1.4 }, { attend: 1.3 },
+      ] },
+    { ...marche, gris0: .75, persos: { cit: prof('citron', [-.75, -.2]), noe: eleve('noe', [.35, -.2]), tab: ob('table12', [.35, .45], .55), com: ob('compote83', [.35, .47, .535], .25) }, // 6. La bouchée
+      script: [
+        { regarde: 'noe', vers: 'com' }, { regarde: 'cit', vers: 'noe' }, { plan: [[-.9, 0, 1.3], [.8, 0, 1.3]], type: 'moyen', avance: .1 }, { attend: 1.1 }, { plan: ['noe'], type: 'taille' }, { va: 'com', a: [.35, .12, .74], d: .7 }, { attend: 1 }, { taille: 'com', a: 0, d: .2 }, { regarde: 'noe', vers: 0 }, { gris: 0, d: 2.4 }, { humeur: 'noe', est: 'ferme', retard: 2.5 }, { humeur: 'noe', est: 'surpris', retard: 3.6 }, { son: son('etoile-3'), v: .5, retard: 2.5 }, { fx: 'poussiere', sur: 'noe', R: 2, h: 1.4, n: 90, retard: 2.5 }, { dit: 'o4', a: false, pause: .2 }, { humeur: 'noe', est: 'ferme' }, { attend: .9 }, { humeur: ['noe', 'cit'], est: 'joie' }, { plan: ['cit', 'noe'], type: 'taille' }, { regarde: 'noe', vers: 'cit' }, { fx: 'halo', sur: 'cit', y: .7, R: 2.4, d: 5 }, { dit: 'c5', a: 'noe', geste: 'Crie_Hourra', pause: .5 },
+      ] },
+    { ...marche, persos: { ...foule(-.35), cit: prof('citron', [.4, -.5], joie), g1: ob('gouttes83', [-1.15, .1, 1.05], 1.25, { borne: 40 }), g2: ob('gouttes83', [0, 0, 1.05], 1.25, { borne: 40 }), g3: ob('gouttes83', [1.15, .1, 1.05], 1.25, { borne: 40 }) }, // 7. Trois gouttes
+      script: [
+        { regarde: ['tom', 'car', 'fra', 'cit'], vers: 0 }, { plan: [[-1.3, -.3, 1.6], [1.3, -.3, 1.6]], type: 'large', avance: .18 }, ...['tom', 'car', 'fra', 'cit'].flatMap(i => [{ humeur: i, est: 'triste', retard: 2.3 }, { geste: i, nom: 'Degout', d: 2.2, retard: 2.3 }, { mot: 'Ouh !', sur: i, d: .9, retard: i == 'tom' || i == 'cit' ? 2.4 : 3.4, fond: '#fff3a0' }]), { son: son('tampon'), v: .6, retard: 2.4 }, { dit: 'n3', a: false, pause: .5 }, { taille: 'g1', a: 0, d: .3 }, { taille: 'g2', a: 0, d: .3 }, { taille: 'g3', a: 0, d: .3 }, { humeur: ['tom', 'car', 'fra', 'cit'], est: 'joie' }, { geste: 'tom', nom: 'Fou_Rire', d: 2.6 }, { geste: 'car', nom: 'Fou_Rire', d: 2.6 }, { geste: 'fra', nom: 'Fou_Rire', d: 2.6 }, { geste: 'cit', nom: 'Saut_De_Joie', d: 2.6 }, { fx: 'confettis' }, { son: son('gagne'), v: .45 }, { attend: 2.2 },
+      ] },
+    { decor: decor('jardin-fleurs', .6), ton: 'soir', persos: { gt: ob('grandetable80', [0, -1.15], 1.02), noe: eleve('noe', [-.45, .35], joie), cit: prof('citron', [.45, .35], joie), fad: nuage([1.0, -1.5, 1.75], .55) }, // 8. La Grande Table
+      script: [
+        { plan: [[-1.2, 0, 1.8], [1.2, 0, 1.8]], type: 'large', avance: .15 }, { fx: 'lucioles' }, { regarde: 'noe', vers: 'cit' }, { regarde: 'cit', vers: 'noe' }, { dit: 'n7', a: false, pause: .3 }, { plan: ['noe'], type: 'taille' }, { regarde: 'noe', vers: 0 }, { dit: 'o5', a: false, geste: 'Hourra', pause: .4 }, { plan: ['fad'], type: 'taille' }, { regarde: 'fad', vers: 0 }, { humeur: 'fad', est: 'triste' }, { dit: 'n8', a: false, pause: .3 }, { dit: 'f2', a: false, pause: .3 }, { plan: [[-1.1, 0, 1.7], [1.1, 0, 1.7]], type: 'moyen' }, { regarde: ['noe', 'cit'], vers: 0 }, { geste: 'noe', nom: 'Saluer', d: 3 }, { geste: 'cit', nom: 'Saluer', d: 3 }, { titre: 'À table !', petit: 'Ta mission : la compote mangue-ananas, avec un adulte', d: 4 }, { attend: 3.8 },
+      ] },
+  ],
+}
