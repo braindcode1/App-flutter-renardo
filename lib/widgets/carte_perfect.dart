@@ -1,7 +1,9 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../data/paquets.dart';
 import '../data/perfection.dart';
 import 'carte_collection.dart';
 
@@ -28,7 +30,7 @@ class CartePerfect extends StatelessWidget {
                 borderRadius: BorderRadius.circular(15),
                 child: Stack(fit: StackFit.expand, children: [
                   ColoredBox(color: f.sombre),
-                  Image.asset(f.image(carte.eleve.id), fit: BoxFit.cover, errorBuilder: (_, _, _) => Image.asset(carte.eleve.image, fit: BoxFit.contain)),
+                  DessinPerfect(carte),
                   Positioned(
                     left: 0,
                     right: 0,
@@ -61,6 +63,43 @@ class CartePerfect extends StatelessWidget {
         ),
       ),
     );
+  }
+}
+
+/// Le dessin de la carte : en petit tout de suite, puis en grand dès qu'il est arrivé (il reste ensuite dans le téléphone).
+class DessinPerfect extends StatefulWidget {
+  const DessinPerfect(this.carte, {super.key});
+  final CarteSecrete carte;
+
+  /// Les six dessins d'un élève, en grand. Sans connexion, on garde les petits.
+  static Future<void> preparer(String eleve) async {
+    try {
+      await Paquets.ouvrir(FlammePerfect.paquet(eleve));
+    } on Object {
+      return;
+    }
+  }
+
+  @override
+  State<DessinPerfect> createState() => _DessinPerfectState();
+}
+
+class _DessinPerfectState extends State<DessinPerfect> {
+  @override
+  void initState() {
+    super.initState();
+    if (Paquets.prets(FlammePerfect.paquet(widget.carte.eleve.id)) == null) {
+      unawaited(DessinPerfect.preparer(widget.carte.eleve.id).then((_) => mounted ? setState(() {}) : null));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final (flamme: f, eleve: e) = widget.carte;
+    final petit = Image.asset(f.image(e.id), fit: BoxFit.cover, filterQuality: FilterQuality.medium, errorBuilder: (_, _, _) => Image.asset(e.image, fit: BoxFit.contain));
+    final grand = Paquets.prets(FlammePerfect.paquet(e.id));
+    if (grand == null) return petit;
+    return Stack(fit: StackFit.expand, children: [petit, Image.memory(grand[f.index], fit: BoxFit.cover, gaplessPlayback: true, errorBuilder: (_, _, _) => const SizedBox())]);
   }
 }
 

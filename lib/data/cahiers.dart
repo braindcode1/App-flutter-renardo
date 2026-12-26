@@ -1,5 +1,3 @@
-import 'package:flutter/services.dart' show AssetManifest, rootBundle;
-
 import 'contenu.dart';
 import 'fetes.dart';
 import 'passage.dart';
@@ -7,8 +5,8 @@ import 'profils.dart';
 import 'progres.dart';
 import 'scolarite.dart';
 
-/// Un cahier de vacances : on révise la classe finie, et on prépare la suivante. Les pages (assets/livres-vacances/
-/// `classe`-01.webp…) sont dessinées dans Figma par tool/vacances/ ; les pages 2 et 3, le bilan de l'année et les cartes
+/// Un cahier de vacances : on révise la classe finie, et on prépare la suivante. Les pages sont dessinées
+/// dans Figma par tool/vacances/ ; les pages 2 et 3, le bilan de l'année et les cartes
 /// secrètes, sont faites par l'application avec les réussites de l'enfant.
 ///
 /// Le cahier des [parents] va avec : les résultats de l'enfant (page 2), le programme, les réponses, les solutions des jeux.
@@ -24,15 +22,9 @@ class CahierVacances {
   /// « du CP au CE1 », « du CM2 à la 6e », « de la 6e à la 5e ».
   String get passage => '${niveau == NiveauScolaire.sixieme ? 'de la' : 'du'} $de ${niveau.index >= NiveauScolaire.cm2.index ? 'à la' : 'au'} $vers';
   String get fichier => '${parents ? 'Cahier-des-parents' : 'Cahier-de-vacances'}-$de-$vers';
-  String get _debut => 'assets/livres-vacances/${parents ? 'parents-' : ''}${niveau.name}-';
-  String get couverture => page(1);
-  String page(int n) => '$_debut${n.toString().padLeft(2, '0')}.webp';
-
-  /// Les pages présentes dans l'application, dans l'ordre.
-  Future<List<String>> pages() async {
-    final tout = (await AssetManifest.loadFromAssetBundle(rootBundle)).listAssets();
-    return [for (final a in tout) if (a.startsWith(_debut)) a]..sort();
-  }
+  /// La couverture est dans l'application ; les pages arrivent d'Internet la première fois (lib/data/paquets.dart).
+  String get couverture => 'assets/livres-vacances/${parents ? 'parents-' : ''}${niveau.name}-01.webp';
+  String get paquet => 'cahier-${parents ? 'parents-' : ''}${niveau.name}';
 }
 
 /// L'année en chiffres, pour la page « Mon année ».

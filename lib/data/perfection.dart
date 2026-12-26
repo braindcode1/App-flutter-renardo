@@ -22,7 +22,9 @@ enum FlammePerfect {
   final Color couleur, claire, sombre;
 
   static FlammePerfect de(NiveauScolaire n) => values.firstWhere((f) => f.niveau == n);
+  /// Le dessin en petit, dans l'application ; en grand, il est dans le paquet de l'élève (lib/data/paquets.dart).
   String image(String eleve) => 'assets/cartes/perfect/$name-$eleve.webp';
+  static String paquet(String eleve) => 'perfect-$eleve';
 }
 
 /// Une carte cachée gagnée : sa flamme, et l'élève qui était l'avatar de l'enfant ce jour-là.

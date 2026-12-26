@@ -7,9 +7,11 @@ import 'package:pdf/widgets.dart' as pw;
 
 import '../app/impression.dart';
 import '../app/theme.dart';
+import '../app/version.dart';
 import '../data/cahiers.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/paquets.dart';
 import '../data/passage.dart';
 import '../data/perfection.dart';
 import '../data/profils.dart';
@@ -47,14 +49,28 @@ class _EcranCahierState extends State<EcranCahier> {
   late final cahier = CahierVacances(widget.niveau, parents: widget.parents);
   late final annee = AnneeFinie(Album(widget.contenu!, widget.progres), widget.niveau);
   final _pages = PageController(viewportFraction: .86);
-  List<String> images = const [];
+  List<Uint8List> images = const [];
+  double recu = 0;
+  bool rate = false;
   int i = 0;
 
   @override
   void initState() {
     super.initState();
-    unawaited(cahier.pages().then((l) => mounted ? setState(() => images = l) : null));
+    unawaited(_chercher());
     if (widget.progres.lectureAuto && !widget.parents) unawaited(Voix.instance.direClip('cahier-vacances'));
+  }
+
+  /// Les pages arrivent d'Internet la première fois ; ensuite, le cahier s'ouvre sans connexion.
+  Future<void> _chercher() async {
+    setState(() => rate = false);
+    try {
+      if (!widget.parents) unawaited(DessinPerfect.preparer(Perfection.eleveChoisi.id));
+      final l = await Paquets.ouvrir(cahier.paquet, annule: () => !mounted, avance: (x) => mounted ? setState(() => recu = x) : null);
+      if (mounted) setState(() => images = l);
+    } on Object {
+      if (mounted) setState(() => rate = true);
+    }
   }
 
   @override
@@ -68,20 +84,47 @@ class _EcranCahierState extends State<EcranCahier> {
       ? [(PageResultats(annee: annee), const <String>[])]
       : [(PageBilan(annee: annee), PageBilan.assets), (PageCartes(annee: annee), PageCartes.assets(annee))];
   int get total => images.isEmpty ? 0 : images.length + perso.length;
-  String? _image(int n) => n == 0 ? images[0] : (n > perso.length ? images[n - perso.length] : null);
-  Widget _page(int n) => switch (_image(n)) { final i? => Image.asset(i, fit: BoxFit.fill, semanticLabel: 'Page ${n + 1}'), null => perso[n - 1].$1 };
+  Uint8List? _image(int n) => n == 0 ? images[0] : (n > perso.length ? images[n - perso.length] : null);
+  Widget _page(int n) => switch (_image(n)) { final i? => Image.memory(i, fit: BoxFit.fill, gaplessPlayback: true, semanticLabel: 'Page ${n + 1}'), null => perso[n - 1].$1 };
+
+  /// Les élèves des cartes secrètes de cet enfant.
+  Set<String> get _eleves => {Perfection.eleveChoisi.id, for (final c in widget.progres.cartesCachees) c.eleve.id};
 
   Future<Uint8List> _pdf(BuildContext context, void Function(double) avance) async {
     final doc = pw.Document(title: cahier.nom, author: 'L\'école de Riko');
     for (var n = 0; n < total; n++) {
       if (!context.mounted) break;
-      final octets = await dessiner(context, SizedBox.fromSize(size: _a4, child: _page(n)), _a4, echelle: 2, qualite: 82, assets: switch (_image(n)) { final i? => [i], null => perso[n - 1].$2 });
+      final octets = await dessiner(context, SizedBox.fromSize(size: _a4, child: _page(n)), _a4, echelle: 2, qualite: 82, assets: _image(n) == null ? perso[n - 1].$2 : const [], memoire: _image(n) == null ? [for (final e in _eleves) ...?Paquets.prets(FlammePerfect.paquet(e))] : [_image(n)!]);
       final image = pw.MemoryImage(octets);
       doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
       avance((n + 1) / total);
     }
     return doc.save();
   }
+
+  Widget _attente(TextTheme t) => Center(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Flexible(child: Image.asset(cahier.couverture, excludeFromSemantics: true)),
+          const SizedBox(height: 14),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 26),
+            child: Text(
+              Version.horsLigne
+                  ? 'Ce cahier est dans la version avec Internet.'
+                  : rate
+                      ? 'Il faut Internet pour la première ouverture. Ensuite, le cahier reste dans le téléphone.'
+                      : 'Ton cahier arrive…',
+              textAlign: TextAlign.center,
+              style: t.titleMedium,
+            ),
+          ),
+          const SizedBox(height: 10),
+          if (rate && !Version.horsLigne)
+            FilledButton.icon(key: const Key('cahier-reessayer'), onPressed: _chercher, icon: const Icon(Icons.refresh_rounded), label: const Text('Réessayer'))
+          else if (!rate)
+            SizedBox(width: 220, child: LinearProgressIndicator(value: recu == 0 ? null : recu, minHeight: 10, borderRadius: BorderRadius.circular(9))),
+        ]),
+      );
 
   @override
   Widget build(BuildContext context) {
@@ -94,7 +137,7 @@ class _EcranCahierState extends State<EcranCahier> {
           const SizedBox(height: 12),
           Expanded(
             child: total == 0
-                ? const Center(child: CircularProgressIndicator())
+                ? _attente(t)
                 : PageView.builder(
                     key: const Key('cahier-pages'),
                     controller: _pages,
