@@ -33,6 +33,12 @@ const liste = JSON.parse(fs.readFileSync(process.argv[2])); const N = +(process.
         if (s.length) soucis.push([t.html, s])
         const n = await p.locator('.p').count()
         fs.mkdirSync(t.dossier, { recursive: true })
+        // karaoké : l'heure et la place de chaque syllabe, en millièmes de la page
+        const k = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('.p')].map((s, j) => {
+          const o = s.getBoundingClientRect(), m = (x, d) => Math.round(x / d * 1000)
+          return [j, [...s.querySelectorAll('[data-t]')].map(e => { const r = e.getBoundingClientRect(); return [...e.dataset.t.split(',').map(Number), m(r.left - o.left, 900), m(r.top - o.top, 1200), m(r.width, 900), m(r.height, 1200)] })]
+        }).filter(x => x[1].length)))
+        if (Object.keys(k).length) fs.writeFileSync(`${t.dossier}/k.json`, JSON.stringify(k))
         for (let j = 0; j < n; j++) await p.screenshot({ path: `${t.dossier}/${String(j + 1).padStart(2, '0')}.jpg`, type: 'jpeg', quality: 90, fullPage: true, clip: { x: 0, y: j * 1200, width: 900, height: 1200 } })
       } catch (e) { soucis.push([t.html, ['erreur ' + e.message.slice(0, 200)]]) }
     }

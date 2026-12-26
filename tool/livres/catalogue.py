@@ -1,4 +1,4 @@
-"""Le catalogue : 25 catégories × 50 livres, 6 ou 7 livres par tranche d'âge dans chacune.
+"""Le catalogue : 27 catégories × 50 livres, 6 ou 7 livres par tranche d'âge dans chacune.
 
   python3 tool/livres/catalogue.py        écrit tool/livres/livres.json et vérifie les comptes"""
 import json, random, re
@@ -33,6 +33,8 @@ CATS = [
     ('religions', 'Religions et sagesses', 'Comprendre pour mieux vivre ensemble', '#7A5A1E', '#F8EFDC'),
     ('ia', 'L’I.A. et les robots', 'Des machines, des idées et ta tête à toi', '#3D4DB7', '#E4E7FB'),
     ('saga', 'La saga des cinq éléments', 'Cinq saisons, cinq boss et une brume', '#3F9A3A', '#F2E27A'),
+    ('chansons', 'Chansons et karaoké', 'Des paroles qui s’allument et des gestes à faire', '#D4447A', '#FFE4EE'),
+    ('fables', 'Les fables de La Fontaine', 'Des animaux qui en savent long', '#9A5B12', '#FBEBD0'),
     ('coloriages', 'Coloriages', 'Des histoires à finir avec tes crayons', '#137A8B', '#E0F4F6'),
 ]
 NOMS_CATS = {c[0]: c for c in CATS}
@@ -210,6 +212,9 @@ def construire():
     pose('emotions', par_age([l_serie(e) for e in r] + lecons_libres(50 - len(r), 'emc', 'sport', 'securite', 'apprendre')))
     pose('jeux', [dict(genre='jeux', src=i, titre=t[0], resume=t[1], persos=[t[4]], lecons=[]) for i, t in enumerate(lignes('jeux.txt'))])
     pose('coloriages', [dict(genre='coloriage', src=i, titre=t[0], resume=t[1], persos=[FICHES[x]['nom'] for x in t[3].split()], lecons=[]) for i, t in enumerate(lignes('coloriages.txt'))])
+    import chants
+    pose('chansons', chants.livres_chansons())
+    pose('fables', chants.livres_fables())
     ordre = {c[0]: i for i, c in enumerate(CATS)}
     LIVRES.sort(key=lambda l: (ordre[l['cat']], l['id']))
     if manq:

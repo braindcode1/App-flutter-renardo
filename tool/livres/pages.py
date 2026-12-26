@@ -566,7 +566,7 @@ def recueil(l):
     return r + [fin(l, ['Quel moment as-tu préféré ?', 'Et toi, qu’aurais-tu fait ?', 'À qui vas-tu raconter cette histoire ?', 'Quelle question te reste-t-il ?'][len(l['titre']) % 4])]
 
 
-GENRES = {'saga': lambda l: __import__('saga').episode(l), 'recueil': recueil, 'serie': serie, 'vf': potager, 'lecon': lecon, 'miam': miam, 'menu': menu, 'metiers': metier, 'pays': pays_, 'arbres': arbres_, 'jeux': lambda l: J.livre_jeux(l), 'coloriage': lambda l: J.livre_coloriage(l)}
+GENRES = {'chanson': lambda l: __import__('chants').chanson(l), 'fable': lambda l: __import__('chants').fable(l), 'saga': lambda l: __import__('saga').episode(l), 'recueil': recueil, 'serie': serie, 'vf': potager, 'lecon': lecon, 'miam': miam, 'menu': menu, 'metiers': metier, 'pays': pays_, 'arbres': arbres_, 'jeux': lambda l: J.livre_jeux(l), 'coloriage': lambda l: J.livre_coloriage(l)}
 
 
 def fabrique(l):

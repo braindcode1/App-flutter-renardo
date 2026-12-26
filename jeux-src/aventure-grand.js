@@ -8,6 +8,8 @@ export const PAYS = ['terre', 'eau', 'vent', 'feu', 'air', 'harmonie'];
 /** L'intérieur des maisons : une grande pièce, loin en mer, où l'on arrive par la porte. */
 export const PIECE = { x: 6000, z: 0, sol: 6, large: 8, long: 6.4 };
 export const RAYON = 1950, BORD = 1760, MILIEU = 940, PLACE = 62, PAS = 5;
+/** La bibliothèque de Riko : sur la pelouse de l'Arbre-Livre, entre deux pays (grand-bibliotheque.js). */
+export const BIBLIOTHEQUE = { x: Math.sin(2.42) * 40, z: Math.cos(2.42) * 40, cap: 2.42 };
 const TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lisse = (a, b, x) => { const t = borne((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const hasard = (i, j) => { let n = Math.imul(i, 374761393) + Math.imul(j, 668265263) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
 export const hacher = hasard;
@@ -92,6 +94,7 @@ export function planifierGrand(villages) {
   // ---- les grandes portes rondes : une au début de chaque pays, trois au pied de l'Arbre-Livre
   const portes = [...PAYS.map((id, i) => { const q = rayons[i].sur(66, 14), e = rayons[i].sur(38, 0); return { id, x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z) }; }), ...[['arbre', 0], ['famille', -0.95], ['ile', 0.95], ['gourmand', -1.9]].map(([id, a]) => { const [x, z] = polaire(a, 31); return { id, x, z, cap: a, centre: true }; })];
   for (const q of portes) aplanir(q.x, q.z, 6.5);
+  aplanir(BIBLIOTHEQUE.x, BIBLIOTHEQUE.z, 15);
 
   const candidats = (i, cote) => [rayons[i], routes[1], routes[2]].flatMap((r) => secteur(r, i).flatMap((s) => [1, -1].map((c) => { const q = r.sur(s, c * cote), e = r.sur(s, c * r.large); return { x: q.x, z: q.z, cote: c, ex: e.x, ez: e.z, r: Math.hypot(q.x, q.z) }; }))).filter((c) => pays(c.x, c.z) === PAYS[i]);
   const libre = (c, marge) => { if (proche(c.x, c.z).d < marge) return false; for (let k = 0; k < 8; k++) if (proche(c.x + Math.sin(k * TAU / 8) * marge, c.z + Math.cos(k * TAU / 8) * marge).d < 5) return false; return circuits.every((x) => Math.hypot(x.centre[0] - c.x, x.centre[1] - c.z) > 175) && c.r < RAYON - 95; };

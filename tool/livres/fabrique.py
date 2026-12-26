@@ -2,7 +2,8 @@
 
 Pour chaque livre : <id>.livre (lu par l'application et le site), <id>.pdf (à imprimer), <id>.webp (couverture), <id>.json (fiche).
 Format .livre : « RIKOLIV1 », longueur de l'en-tête (4 octets, petit-boutiste), en-tête JSON, puis les fichiers bout à bout.
-En-tête : {"id", "titre", "pages": [{"i": octets de l'image, "a": octets de la voix, "t": texte}]}."""
+En-tête : {"id", "titre", "pages": [{"i": octets de l'image, "a": octets de la voix, "t": texte, "k": [[début ms, durée ms, x, y, l, h]…]}]}.
+« k » (chansons) : la place de chaque syllabe, en millièmes de la page, à allumer pendant la musique."""
 import hashlib, io, struct, subprocess, sys, tempfile, shutil
 from pages import *
 
@@ -32,11 +33,13 @@ def emballe(l, pg, dos, sortie):
     im = sorted(Path(dos).glob('*.jpg'))
     assert len(im) == len(pg), (l['id'], len(im), len(pg))
     blocs, tete = [], []
+    k = Path(dos) / 'k.json'
+    k = json.loads(k.read_text()) if k.exists() else {}
     with tempfile.TemporaryDirectory() as t:
         for p, i in zip(pg, im):
             a, b = web(i, 900, 72), audio(p['voix'], t)
             blocs += [a, b]
-            tete.append({'i': len(a), 'a': len(b), 't': p['texte']})
+            tete.append({'i': len(a), 'a': len(b), 't': p['texte'], **({'k': k[str(len(tete))]} if str(len(tete)) in k else {})})
     h = json.dumps({'id': l['id'], 'titre': l['titre'], 'pages': tete}, ensure_ascii=False).encode()
     d = b'RIKOLIV1' + struct.pack('<I', len(h)) + h + b''.join(blocs)
     (sortie / f'{l["id"]}.livre').write_bytes(d)

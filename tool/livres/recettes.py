@@ -58,7 +58,8 @@ def recette_pages(r, a, petit=False):
     pan = ''.join(f'<div class="rc-ing">{img(image_ing(x)) or "<em></em>"}<b class="ajuste">{e_(esp(court(x[0])))}</b><span>{e_(quantite(x)) or "à ton goût"}</span></div>' for x in ing[:16])
     h2 = f'<img class="fond" src="{u(CANT / "decor-marche.webp")}"><div class="rc-voile"></div><div class="rc-tete"><h2>Le panier</h2><p>Pose tout sur la table et coche ce que tu as.</p></div><div class="rc-grille" style="grid-template-columns:repeat({col},1fr)">{pan}</div>'
     et = r['etapes']
-    par = 6 if a >= 5 else 4
+    long = max(len(s[0]) + len(s[1]) for s in et)
+    par = 3 if long > 260 else 4 if a < 5 or long > 150 else 5
     nb = max(1, -(-len(et) // par))
     taille = -(-len(et) // nb)
     gestes = []
