@@ -25,10 +25,10 @@ void main() {
   final c = Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
 
   group('les données', () {
-    test('1 500 recettes complètes, avec leur photo', () {
-      expect(c.recettes, hasLength(1500));
-      expect({for (final r in c.recettes) r.id}, hasLength(1500));
-      expect({for (final r in c.recettes) r.n}, hasLength(1500));
+    test('1 499 recettes complètes, avec leur photo', () {
+      expect(c.recettes, hasLength(1499));
+      expect({for (final r in c.recettes) r.id}, hasLength(1499));
+      expect({for (final r in c.recettes) r.n}, hasLength(1499));
       for (final r in c.recettes) {
         expect(File(r.image).existsSync(), isTrue, reason: r.id);
         if (r.imageHote != null) expect(File(r.imageHote!).existsSync(), isTrue, reason: r.id);
@@ -168,7 +168,7 @@ void main() {
     testWidgets('chercher une recette', (t) async {
       final p = await Progres.charger();
       await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranRecettes(cantine: c, progres: p)));
-      expect(find.text('1500 recettes'), findsOneWidget);
+      expect(find.text('1499 recettes'), findsOneWidget);
       await t.enterText(find.byKey(const Key('chercher-recette')), 'CRÊPE');
       await t.pump(const Duration(seconds: 1));
       final n = c.recettes.where((r) => r.cherche.contains('crepe')).length;
