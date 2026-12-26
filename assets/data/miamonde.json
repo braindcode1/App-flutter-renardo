@@ -1,5 +1,5 @@
 {
- "version": 202612251914,
+ "version": 202612261500,
  "site": "https://renardeau-aventure-apprend.lovable.app",
  "nom": "Miamonde",
  "premierDimanche": "2027-01-03",
@@ -436,6 +436,515 @@
    "cours": 210,
    "probleme": "Fadasse vole le grand repas. Il ne sait pas quoi en faire : il n'a pas de cuillère.",
    "decouverte": "Personne ne mange bien tout seul."
+  },
+  {
+   "id": "m02e01",
+   "titre": "Le raisin qui avait trop d'amis",
+   "hote": "Rémi Raisin",
+   "aliment": "raisin",
+   "recette": "fete-economiques-01",
+   "plat": "Salade de raisins blancs, céleri branche et mimolette",
+   "liste": [
+    "Raisin blanc sans pépins",
+    "Céleri branche",
+    "Mimolette demi-vieille",
+    "Cerneaux de noix"
+   ],
+   "cours": 388,
+   "probleme": "À la fin de l'été, une grappe s'étire tellement qu'elle bouche l'entrée du marché.",
+   "decouverte": "Une grappe se mange grain par grain, et se partage de la même façon."
+  },
+  {
+   "id": "m02e02",
+   "titre": "La figue qui n'avait pas de fleur",
+   "hote": "Figue",
+   "aliment": "figue",
+   "recette": "theme-brunch-classique-76",
+   "plat": "Figues fraîches au miel et aux amandes effilées",
+   "liste": [
+    "Figue fraîche",
+    "Miel liquide",
+    "Amandes effilées",
+    "Jus de citron"
+   ],
+   "cours": 391,
+   "probleme": "Figue pleure : tous les arbres ont des fleurs, sauf le sien.",
+   "decouverte": "Les fleurs de la figue sont à l'intérieur : c'est ce qu'on croque."
+  },
+  {
+   "id": "m02e03",
+   "titre": "La noix qui ne voulait pas s'ouvrir",
+   "hote": "Nina Noix",
+   "aliment": "noix",
+   "recette": "theme-vegetarien-08",
+   "plat": "Salade de mâche, poire et gorgonzola à la vinaigrette de noix",
+   "liste": [
+    "Mâche",
+    "Poire",
+    "Gorgonzola",
+    "Noix"
+   ],
+   "cours": 746,
+   "probleme": "Nina Noix a perdu la clé de sa coquille.",
+   "decouverte": "Une coquille protège ; et la noix fait partie des allergies qu'on annonce toujours."
+  },
+  {
+   "id": "m02e04",
+   "titre": "Le potimarron qui croyait être un marron",
+   "hote": "Pia Potimarron",
+   "aliment": "potimarron",
+   "recette": "theme-bar-pates-70",
+   "plat": "Gratin de macaronis au potimarron et au cantal",
+   "liste": [
+    "Macaronis secs",
+    "Potimarron",
+    "Cantal affiné râpé",
+    "Lait entier"
+   ],
+   "cours": 388,
+   "probleme": "Pia Potimarron s'inscrit au concours des marrons.",
+   "decouverte": "Deux noms qui se ressemblent peuvent cacher deux familles différentes."
+  },
+  {
+   "id": "m02e05",
+   "titre": "La châtaigne et le marron d'Inde",
+   "hote": "César Châtaigne",
+   "aliment": "chataigne",
+   "recette": "fete-economiques-61",
+   "plat": "Poêlée de champignons de Paris, châtaignes et persil",
+   "liste": [
+    "Champignons de Paris bruns",
+    "Châtaignes cuites sous vide",
+    "Échalotes",
+    "Ail"
+   ],
+   "cours": 394,
+   "probleme": "Noé remplit ses poches de marrons, dans la cour de l'école.",
+   "decouverte": "Le marron de la cour ne se mange pas : il rend malade. On demande toujours à un adulte."
+  },
+  {
+   "id": "m02e06",
+   "titre": "Le chou-fleur qui voulait un bouquet",
+   "hote": "Claudette Chou-fleur",
+   "aliment": "chou-fleur",
+   "recette": "claudette-chou-fleur-07",
+   "plat": "Taboulé de chou-fleur aux herbes",
+   "liste": [
+    "Chou-fleur",
+    "Tomates fermes",
+    "Concombre",
+    "Oignons nouveaux"
+   ],
+   "cours": 732,
+   "probleme": "Claudette attend qu'on l'offre pour un anniversaire.",
+   "decouverte": "Du chou-fleur, on mange la fleur avant qu'elle ne s'ouvre."
+  },
+  {
+   "id": "m02e07",
+   "titre": "L'oignon qui faisait pleurer tout le monde",
+   "hote": "Oignon",
+   "aliment": "oignon",
+   "recette": "l-oignon-pleureur-08",
+   "plat": "Omelette baveuse aux oignons fondants et comté",
+   "liste": [
+    "Oignons bruns",
+    "Œufs frais",
+    "Beurre doux",
+    "Comté râpé"
+   ],
+   "cours": 391,
+   "probleme": "Personne ne veut s'asseoir à côté de l'oignon. On ressort toujours en larmes.",
+   "decouverte": "Coupé, l'oignon lâche un gaz qui pique les yeux ; en cuisant, il devient doux."
+  },
+  {
+   "id": "m02e08",
+   "titre": "Le navet qui avait mauvaise réputation",
+   "hote": "Nina Navet",
+   "aliment": "navet",
+   "recette": "naveto-05",
+   "plat": "Salade croquante de navet violet, pomme verte et chèvre frais",
+   "liste": [
+    "Navets violets nouveaux",
+    "Pommes Granny Smith",
+    "Fromage de chèvre frais",
+    "Noisettes décortiquées"
+   ],
+   "cours": 388,
+   "probleme": "Au cinéma, on dit « quel navet ! ». Nina Navet ne va plus au cinéma.",
+   "decouverte": "Un mot moqueur ne dit rien du goût : le navet frais est croquant et un peu sucré."
+  },
+  {
+   "id": "m02e09",
+   "titre": "Le panais qu'on avait oublié",
+   "hote": "Panais",
+   "aliment": "panais",
+   "recette": "theme-air-fryer-31",
+   "plat": "Panais rôtis à l'érable et au thym",
+   "liste": [
+    "Panais",
+    "Sirop d'érable",
+    "Thym frais",
+    "Ail"
+   ],
+   "cours": 728,
+   "probleme": "Une porte du Moyen Âge s'ouvre. Panais attend depuis longtemps qu'on l'appelle.",
+   "decouverte": "Avant la pomme de terre, on mangeait souvent du panais en Europe."
+  },
+  {
+   "id": "m02e10",
+   "titre": "Le chou rouge qui changeait de couleur",
+   "hote": "Chou rouge",
+   "aliment": "chou-rouge",
+   "recette": "chou-rouge-08",
+   "plat": "Limonade magique au chou rouge, gingembre et citron",
+   "liste": [
+    "Chou rouge",
+    "Citron",
+    "Gingembre",
+    "Sucre"
+   ],
+   "cours": 391,
+   "probleme": "La limonade est bleue. Puis violette. Puis rose. Noé jure qu'il n'a rien fait.",
+   "decouverte": "Le jus de chou rouge change de couleur avec le citron."
+  },
+  {
+   "id": "m02e11",
+   "titre": "La clémentine de la récré",
+   "hote": "Clémentine",
+   "aliment": "clementine",
+   "recette": "theme-gouters-enfants-67",
+   "plat": "Quartiers de clémentine trempés dans le yaourt",
+   "liste": [
+    "Clémentines",
+    "Yaourt nature entier",
+    "Miel liquide",
+    "Cannelle en poudre"
+   ],
+   "cours": 467,
+   "probleme": "Clémentine a dix quartiers et Noé a onze copains.",
+   "decouverte": "On peut partager une clémentine sans couteau : elle est déjà découpée."
+  },
+  {
+   "id": "m02e12",
+   "titre": "La mâche qui parlait la bouche pleine",
+   "hote": "Mâche",
+   "aliment": "mache",
+   "recette": "fete-economiques-03",
+   "plat": "Salade de mâche, clémentines et croûtons à l'ail",
+   "liste": [
+    "Mâche",
+    "Clémentines",
+    "Pain de campagne rassis",
+    "Gousses d'ail"
+   ],
+   "cours": 394,
+   "probleme": "On dit à Mâche : « Mâche ! ». Elle croit qu'on l'appelle.",
+   "decouverte": "Mâcher longtemps aide le ventre à travailler ; et on lave bien les feuilles."
+  },
+  {
+   "id": "m02e13",
+   "titre": "L'endive qui dormait dans le noir",
+   "hote": "Endive",
+   "aliment": "endive",
+   "recette": "fete-economiques-09",
+   "plat": "Salade d'endives croquantes, pomme et comté à la vinaigrette de noix",
+   "liste": [
+    "Endives",
+    "Pommes croquantes acidulées",
+    "Comté AOP",
+    "Cerneaux de noix"
+   ],
+   "cours": 732,
+   "probleme": "Dans la grotte, quelqu'un a éteint la lumière. « Laissez ! » dit une voix pâle.",
+   "decouverte": "L'endive pousse sans lumière : c'est pour cela qu'elle reste blanche."
+  },
+  {
+   "id": "m02e14",
+   "titre": "Le céleri-rave qui se trouvait laid",
+   "hote": "Capucine Céleri rave",
+   "aliment": "celeri-rave",
+   "recette": "celeri-rave-02",
+   "plat": "Velouté de céleri-rave, noisettes torréfiées",
+   "liste": [
+    "Céleri-rave",
+    "Pomme de terre farineuse",
+    "Oignon blanc",
+    "Beurre doux"
+   ],
+   "cours": 391,
+   "probleme": "Capucine se cache sous un bonnet. Elle a des bosses et des racines.",
+   "decouverte": "Sous une peau toute cabossée, la chair est claire et douce."
+  },
+  {
+   "id": "m02e15",
+   "titre": "Le topinambour qu'on confondait",
+   "hote": "Topinambour",
+   "aliment": "topinambour",
+   "recette": "topinambour-01",
+   "plat": "Velouté de topinambour à l'huile de noisette et croûtons dorés",
+   "liste": [
+    "Topinambours",
+    "Oignon",
+    "Beurre",
+    "Huile de noisette"
+   ],
+   "cours": 388,
+   "probleme": "On le prend pour du gingembre. Puis pour une pomme de terre. Puis pour un caillou.",
+   "decouverte": "Le topinambour est un cousin du tournesol : on mange ce qui pousse sous la terre."
+  },
+  {
+   "id": "m02e16",
+   "titre": "Les choux de Bruxelles qui boudaient",
+   "hote": "Chou de Bruxelles",
+   "aliment": "chou-de-bruxelles",
+   "recette": "tendance-tiktok-96",
+   "plat": "Choux de Bruxelles écrasés",
+   "liste": [
+    "Choux de Bruxelles",
+    "Beurre",
+    "Gousse d'ail",
+    "Fleur de sel"
+   ],
+   "cours": 732,
+   "probleme": "Trente petits choux font la tête. Trente fois « beurk », ça fatigue.",
+   "decouverte": "La cuisson change tout : dorés au four, ils deviennent croustillants."
+  },
+  {
+   "id": "m02e17",
+   "titre": "L'ail qui voulait un baiser",
+   "hote": "Alice Ail",
+   "aliment": "ail",
+   "recette": "monde-chine-35",
+   "plat": "Concombre écrasé à l'ail (拍黄瓜 pāi huángguā)",
+   "liste": [
+    "Concombres",
+    "Ail",
+    "Sauce soja",
+    "Huile de sésame"
+   ],
+   "cours": 747,
+   "probleme": "Alice Ail envoie des baisers. Le château se vide.",
+   "decouverte": "Une petite gousse parfume tout un plat : fort ne veut pas dire beaucoup."
+  },
+  {
+   "id": "m02e18",
+   "titre": "Le radis qui arriva le premier",
+   "hote": "Rita Radis rouge",
+   "aliment": "radis-rouge",
+   "recette": "radis-rose-04",
+   "plat": "Tartine ricotta, radis rose, miel et citron",
+   "liste": [
+    "Radis roses",
+    "Pain au levain",
+    "Ricotta",
+    "Citron"
+   ],
+   "cours": 388,
+   "probleme": "L'hiver n'a pas fini que Rita Radis tape déjà à la porte.",
+   "decouverte": "Semé au printemps, le radis est prêt en quelques semaines."
+  },
+  {
+   "id": "m02e19",
+   "titre": "La rhubarbe aux grandes feuilles",
+   "hote": "Rita Rhubarbe",
+   "aliment": "rhubarbe",
+   "recette": "tendance-terroir-151",
+   "plat": "Tarte à la rhubarbe",
+   "liste": [
+    "Pâte brisée",
+    "Rhubarbe",
+    "Sucre en poudre",
+    "Crème fraîche épaisse"
+   ],
+   "cours": 394,
+   "probleme": "Il pleut. Noé prend une feuille de rhubarbe pour parapluie, et la porte à sa bouche.",
+   "decouverte": "De la rhubarbe, on cuit seulement la tige : les feuilles sont toxiques."
+  },
+  {
+   "id": "m02e20",
+   "titre": "L'asperge qui sortait la tête",
+   "hote": "Adam Asperge verte",
+   "aliment": "asperge-verte",
+   "recette": "paques-lasagnes-du-printemps-aux-petits-pois-et",
+   "plat": "Lasagnes du printemps aux petits pois et asperges",
+   "liste": [
+    "Plaques de lasagne",
+    "Asperges vertes",
+    "Petits pois",
+    "Ricotta"
+   ],
+   "cours": 732,
+   "probleme": "Adam Asperge sort la tête de terre et demande : « C'est l'heure ? »",
+   "decouverte": "L'asperge est une jeune tige : on la cueille avant qu'elle ne devienne un petit arbre."
+  },
+  {
+   "id": "m02e21",
+   "titre": "Le fenouil qui sentait le bonbon",
+   "hote": "Fenouil",
+   "aliment": "fenouil",
+   "recette": "fenouil-03",
+   "plat": "Salade sicilienne fenouil, orange et olives noires",
+   "liste": [
+    "Fenouil",
+    "Oranges",
+    "Olives noires",
+    "Huile d'olive"
+   ],
+   "cours": 391,
+   "probleme": "Noé suit une odeur de bonbon. Il trouve un légume, un peu gêné.",
+   "decouverte": "Le nez fait une grande partie du goût : le fenouil sent l'anis."
+  },
+  {
+   "id": "m02e22",
+   "titre": "L'artichaut et son cœur",
+   "hote": "Arthur Artichaut",
+   "aliment": "artichaut",
+   "recette": "fete-aperitifs-28",
+   "plat": "Tartinade d'artichaut, parmesan et zeste de citron",
+   "liste": [
+    "Cœurs d'artichaut",
+    "Parmesan",
+    "Citron",
+    "Ail"
+   ],
+   "cours": 747,
+   "probleme": "Arthur Artichaut porte une armure. Il dit qu'il n'a pas de cœur.",
+   "decouverte": "On mange l'artichaut feuille à feuille, et le cœur est au milieu."
+  },
+  {
+   "id": "m02e23",
+   "titre": "La framboise qui ne tenait pas en place",
+   "hote": "Framboise",
+   "aliment": "framboise",
+   "recette": "theme-gouters-enfants-40",
+   "plat": "Compote de framboise et de banane",
+   "liste": [
+    "Framboises",
+    "Bananes",
+    "Sucre de canne"
+   ],
+   "cours": 467,
+   "probleme": "Une barquette part du marché. À la maison, c'est déjà de la compote.",
+   "decouverte": "Un fruit fragile voyage mal : on le choisit près de chez soi et on le mange vite."
+  },
+  {
+   "id": "m02e24",
+   "titre": "La cerise qui voulait être deux",
+   "hote": "Chloé Cerise",
+   "aliment": "cerise",
+   "recette": "cereza-cereza-10",
+   "plat": "Overnight oats cerise et amande",
+   "liste": [
+    "Cerises fraîches ou surgelées dénoyautées",
+    "Flocons d'avoine",
+    "Lait entier",
+    "Yaourt à la grecque"
+   ],
+   "cours": 394,
+   "probleme": "Chloé Cerise a perdu sa jumelle dans l'arbre.",
+   "decouverte": "On enlève toujours le noyau : il est dur, et il ne s'avale pas."
+  },
+  {
+   "id": "m02e25",
+   "titre": "L'abricot qui sentait l'été",
+   "hote": "Anaïs Abricot",
+   "aliment": "abricot",
+   "recette": "thym-07",
+   "plat": "Abricots rôtis au miel et thym, crème mascarpone",
+   "liste": [
+    "Thym frais",
+    "Abricots bien mûrs",
+    "Miel de lavande ou de thym",
+    "Beurre doux"
+   ],
+   "cours": 391,
+   "probleme": "Anaïs est dure et fâchée. On l'a cueillie en février.",
+   "decouverte": "Un fruit mûrit mieux en sa saison : on le sent avant de le choisir."
+  },
+  {
+   "id": "m02e26",
+   "titre": "Les haricots qui tenaient à un fil",
+   "hote": "Haricot vert",
+   "aliment": "haricot-vert",
+   "recette": "monde-grece-30",
+   "plat": "Haricots verts mijotés à la tomate (Φασολάκια λαδερά)",
+   "liste": [
+    "Haricots verts",
+    "Pommes de terre à chair ferme",
+    "Tomates mûres râpées",
+    "Oignon"
+   ],
+   "cours": 747,
+   "probleme": "Un haricot grimpe si haut qu'il ne veut plus redescendre.",
+   "decouverte": "Le haricot vert se cueille jeune ; cru, il fait mal au ventre : on le cuit toujours."
+  },
+  {
+   "id": "m02e27",
+   "titre": "La pastèque qui avait avalé la mer",
+   "hote": "Wanda Pastèque",
+   "aliment": "pasteque",
+   "recette": "wanda-pasteque-01",
+   "plat": "Salade pastèque, feta et menthe fraîche",
+   "liste": [
+    "Pastèque",
+    "Feta AOP",
+    "Oignon rouge",
+    "Menthe fraîche"
+   ],
+   "cours": 210,
+   "probleme": "Wanda Pastèque fait « plouf » quand elle marche.",
+   "decouverte": "La pastèque est presque tout en eau : elle désaltère quand il fait chaud."
+  },
+  {
+   "id": "m02e28",
+   "titre": "Les trois poivrons du feu rouge",
+   "hote": "Paulo Poivron rouge",
+   "aliment": "poivron-rouge",
+   "recette": "theme-bar-pates-48",
+   "plat": "Poêlée de poivrons tricolores à la marjolaine",
+   "liste": [
+    "Poivron rouge",
+    "Poivron jaune",
+    "Poivron vert",
+    "Huile d'olive"
+   ],
+   "cours": 388,
+   "probleme": "Un vert, un jaune et un rouge se disputent un carrefour. Plus personne ne passe.",
+   "decouverte": "Le poivron vert devient souvent jaune ou rouge en mûrissant : c'est une question de temps."
+  },
+  {
+   "id": "m02e29",
+   "titre": "La courge qui gardait le soleil",
+   "hote": "César Courge doubeurre",
+   "aliment": "courge-doubeurre",
+   "recette": "vanessa-vanille-06",
+   "plat": "Velouté de butternut à la vanille",
+   "liste": [
+    "Gousse de vanille",
+    "Courge butternut",
+    "Oignon",
+    "Beurre doux"
+   ],
+   "cours": 388,
+   "probleme": "Le premier froid revient. Dans le terrier, quelqu'un brille un peu.",
+   "decouverte": "Certaines courges cueillies à l'automne se gardent plusieurs mois, au sec."
+  },
+  {
+   "id": "m02e30",
+   "titre": "Le nuage au marché",
+   "hote": "Rico Raisin blanc",
+   "aliment": "raisin-blanc",
+   "recette": "fete-cocktails-sans-alcool-86",
+   "plat": "Raisin blanc et thym en coupe",
+   "liste": [
+    "Jus de raisin blanc",
+    "Raisin blanc",
+    "Thym",
+    "Citron"
+   ],
+   "cours": 388,
+   "probleme": "Un an a passé. Fadasse revient au marché avec la petite cuillère. Il n'ose pas entrer.",
+   "decouverte": "Les saisons reviennent toujours. On peut revenir aussi, et dire pardon."
   }
  ]
 }
