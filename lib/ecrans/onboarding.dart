@@ -7,7 +7,9 @@ import '../app/theme.dart';
 import '../data/accessoires.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/scolarite.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/geste.dart';
@@ -15,6 +17,7 @@ import '../widgets/podium.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
+import 'scolarite.dart';
 import 'recre.dart';
 
 /// Une page racontée par Renardeau.
@@ -37,11 +40,19 @@ const pagesAccueil = [
   PageRenardeau(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
   pageCantine,
   pageCarnets,
+  pageMontee,
+  pageFetes,
   PageRenardeau(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
 ];
 
 /// La cantine : cuisiner ensemble, avec le menu, les recettes et la liste de courses.
 const pageCantine = PageRenardeau(titre: 'À table !', texte: 'À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.orange, demo: 'cantine');
+
+/// La grande fête de fin d'année, et le passage de classe.
+const pageMontee = PageRenardeau(titre: 'Monte de classe !', texte: 'À la fin de l\'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.bleu, demo: 'montee');
+
+/// Les jours de fête : Noël, Pâques, la rentrée…
+const pageFetes = PageRenardeau(titre: 'Les jours de fête', texte: 'Et les jours de fête, toute l\'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.noel, demo: 'fetes');
 
 /// Les deux carnets en papier, pour travailler sans écran.
 const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');
@@ -74,11 +85,14 @@ const pagesCartes = [
 
 /// Des pages racontées par Renardeau, avec le choix du surnom à la première ouverture.
 class Parcours extends StatefulWidget {
-  const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.creerAvatar = false, this.etiquette = 'Bienvenue'});
+  const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.demanderClasse = false, this.creerAvatar = false, this.etiquette = 'Bienvenue'});
   final List<PageRenardeau> pages;
   final Progres progres;
   final VoidCallback onFini;
   final bool demanderSurnom;
+
+  /// Après le surnom, un adulte donne la classe de l'enfant (il peut aussi la choisir plus tard).
+  final bool demanderClasse;
 
   /// Après les pages, l'enfant construit son avatar ([pagesAvatar]).
   final bool creerAvatar;
@@ -93,11 +107,13 @@ class _ParcoursState extends State<Parcours> {
 
   /// La dernière étape de la présentation est le choix du surnom.
   late final pages = [...widget.pages, if (widget.creerAvatar) ...pagesAvatar];
-  int get total => pages.length + (widget.demanderSurnom ? 1 : 0);
+  int get total => pages.length + (widget.demanderSurnom ? 1 : 0) + (widget.demanderClasse ? 1 : 0);
   bool get surSurnom => widget.demanderSurnom && i == pages.length;
+  bool get surClasse => widget.demanderClasse && i == total - 1;
+  late NiveauScolaire? classe = widget.progres.niveauScolaire;
 
   /// 0 : choisir l'élève ; 1 : l'habiller ; -1 : une autre page.
-  int get etapeAvatar => widget.creerAvatar && !surSurnom && i >= widget.pages.length ? i - widget.pages.length : -1;
+  int get etapeAvatar => widget.creerAvatar && !surSurnom && !surClasse && i >= widget.pages.length ? i - widget.pages.length : -1;
 
   /// L'élève choisi ; null tant que l'enfant n'en a touché aucun (Riko reste alors le guide).
   Eleve? avatar = Equipe.de(Equipe.guide.value) is Eleve ? Equipe.de(Equipe.guide.value) as Eleve : null;
@@ -115,6 +131,9 @@ class _ParcoursState extends State<Parcours> {
   static const _surnomTitre = 'Choisis ton surnom';
   static const _surnomTexte = 'Invente un surnom de détective. Pas ton vrai nom : c\'est notre premier secret !';
 
+  static const _classeTitre = 'Quelle est ta classe ?';
+  static const _classeTexte = 'Avec un adulte, touche ta classe. Je te prépare tes leçons et tes jeux !';
+
   @override
   void initState() {
     super.initState();
@@ -124,7 +143,7 @@ class _ParcoursState extends State<Parcours> {
 
   /// L'école s'anime autour de lui, page après page.
   void _demo() {
-    if (pages.any((p) => p.demo != null) && etapeAvatar < 0) renard.demo(surSurnom ? null : pages[i].demo);
+    if (pages.any((p) => p.demo != null) && etapeAvatar < 0) renard.demo(surSurnom || surClasse ? null : pages[i].demo);
   }
 
   /// Renardeau en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
@@ -132,7 +151,7 @@ class _ParcoursState extends State<Parcours> {
 
   void _lire() {
     if (!widget.progres.lectureAuto || !mounted) return;
-    renard.lire(surSurnom ? _surnomTexte : pages[i].texte);
+    renard.lire(surClasse ? _classeTexte : surSurnom ? _surnomTexte : pages[i].texte);
   }
 
   void _aller(int page) {
@@ -155,6 +174,7 @@ class _ParcoursState extends State<Parcours> {
     if (i < total - 1) return _aller(i + 1);
     await Voix.instance.arreter();
     if (widget.demanderSurnom) await widget.progres.changerSurnom(champ.text);
+    if (classe case final n? when widget.demanderClasse) await widget.progres.changerNiveauScolaire(widget.progres.profilActif, n);
     widget.onFini();
   }
 
@@ -251,9 +271,9 @@ class _ParcoursState extends State<Parcours> {
 
   @override
   Widget build(BuildContext context) {
-    final p = surSurnom ? null : pages[i];
-    final couleur = p?.couleur ?? Couleurs.orange;
-    final texte = p?.texte ?? _surnomTexte;
+    final p = surSurnom || surClasse ? null : pages[i];
+    final couleur = p?.couleur ?? (surClasse && classe != null ? couleurDeClasse(classe!) : Couleurs.orange);
+    final texte = p?.texte ?? (surClasse ? _classeTexte : _surnomTexte);
     return Scaffold(
       backgroundColor: Couleurs.creme,
       body: GestureDetector(
@@ -332,11 +352,12 @@ class _ParcoursState extends State<Parcours> {
                 const SizedBox(height: 8),
                 Entree(
                   ordre: 1,
-                  child: Text(p?.titre ?? _surnomTitre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: couleur, fontSize: 26)),
+                  child: Text(p?.titre ?? (surClasse ? _classeTitre : _surnomTitre), textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: couleur, fontSize: 26)),
                 ),
                 const SizedBox(height: 8),
                 Entree(ordre: 2, child: SousTitre(texte, couleur: couleur)),
                 if (etapeAvatar == 0) _visages() else if (etapeAvatar == 1) _placard(),
+                if (surClasse) ...[const SizedBox(height: 12), Entree(ordre: 3, child: ChoixClasse(choisie: classe, onChoix: (n) => setState(() => classe = n))), if (classe?.suivant != null) RappelDeJuin(progres: widget.progres, porte: true)],
                 if (surSurnom) ...[
                   const SizedBox(height: 12),
                   Entree(

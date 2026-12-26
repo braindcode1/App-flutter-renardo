@@ -8,6 +8,7 @@ import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/videos_site.dart';
+import 'mini_jeu_attente.dart';
 import 'voix.dart';
 
 /// La vidéo de cours d'une leçon, présentée par Renardeau : incluse dans la version sans Internet ; dans l'autre, téléchargée
@@ -36,6 +37,10 @@ class VideoCours extends StatefulWidget {
 class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   VideoPlayerController? video;
   bool ouverture = false;
+
+  /// Le téléchargement dure : « Attrape les 7 éléments » remplace le rond de chargement.
+  bool jeu = false, pret = false;
+  Timer? _patience;
   double avance = 0;
 
   @override
@@ -61,8 +66,14 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
     if (video != null) return basculerVideo(video!);
     setState(() {
       ouverture = true;
+      jeu = pret = false;
       avance = 0;
     });
+    if (!Version.horsLigne) {
+      _patience = Timer(MiniJeuAttente.patience, () {
+        if (mounted && ouverture) setState(() => jeu = true);
+      });
+    }
     VideoPlayerController? v;
     try {
       await Voix.instance.arreter();
@@ -79,6 +90,12 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
       }
       await v.initialize().timeout(const Duration(seconds: 12));
       if (!mounted) return unawaited(v.dispose());
+      _patience?.cancel();
+      if (jeu) {
+        setState(() => pret = true);
+        await Future<void>.delayed(MiniJeuAttente.annonce);
+        if (!mounted) return unawaited(v.dispose());
+      }
       v.addListener(_suivre);
       setState(() {
         video = v;
@@ -86,6 +103,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
       });
       await v.play();
     } catch (_) {
+      _patience?.cancel();
       unawaited(v?.dispose().catchError((_) {}));
       if (mounted) widget.secours();
     }
@@ -110,6 +128,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     Voix.instance.removeListener(_voix);
+    _patience?.cancel();
     video?.removeListener(_suivre);
     video?.dispose();
     EcranAllume.garder(false);
@@ -123,7 +142,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
           borderRadius: BorderRadius.circular(20),
           child: AspectRatio(
             aspectRatio: widget.format,
-            child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran, format: widget.format),
+            child: video == null ? (jeu && ouverture ? MiniJeuAttente(avance: avance, pret: pret, nom: 'La vidéo') : _affiche()) : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran, format: widget.format),
           ),
         ),
       );

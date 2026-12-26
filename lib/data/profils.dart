@@ -2,8 +2,9 @@ import 'package:flutter/material.dart' show Color;
 
 import '../app/theme.dart';
 import 'progres.dart';
+import 'scolarite.dart';
 
-/// Classe choisie par l'adulte pour guider les leçons, sans en verrouiller aucune.
+/// Classe choisie par l'adulte : ses leçons et ses jeux passent devant, sans en verrouiller aucun (voir scolarite.dart).
 enum NiveauScolaire {
   cp('CP', 6),
   ce1('CE1', 7),
@@ -51,13 +52,15 @@ extension Profils on Progres {
 
   NiveauScolaire? get niveauScolaire => niveauScolairePour(profilActif);
 
-  Future<void> changerNiveauScolaire(String id, NiveauScolaire? niveau) async {
+  /// [annee] : l'année d'école concernée (par défaut, celle en cours, ou la rentrée pendant l'été).
+  Future<void> changerNiveauScolaire(String id, NiveauScolaire? niveau, {int? annee}) async {
     if (!_ids.contains(id)) return;
     final cle = Progres.cleDe(id, _cleNiveau);
     if (niveau == null) {
       await prefs.remove(cle);
     } else {
       await prefs.setString(cle, niveau.name);
+      await noterAnnee(id, niveau, annee ?? Scolarite.anneeDe(Progres.maintenant()));
     }
     rafraichir();
   }
@@ -68,9 +71,10 @@ extension Profils on Progres {
     rafraichir();
   }
 
-  Future<void> ajouterProfil(String surnom) async {
+  /// Ajoute un enfant et rend son identifiant (null s'il n'y a plus de place).
+  Future<String?> ajouterProfil(String surnom) async {
     final ids = _ids.skip(1).toList();
-    if (ids.length + 1 >= maximum) return;
+    if (ids.length + 1 >= maximum) return null;
     var n = 2;
     while (ids.contains('p$n')) {
       n++;
@@ -78,6 +82,7 @@ extension Profils on Progres {
     await prefs.setString(Progres.cleDe('p$n', 'surnom_v1'), surnom.trim());
     await prefs.setStringList(_cleListe, [...ids, 'p$n']);
     rafraichir();
+    return 'p$n';
   }
 
   Future<void> renommerProfil(String id, String surnom) async {

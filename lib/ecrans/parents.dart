@@ -15,6 +15,8 @@ import 'bilan.dart';
 import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
+import 'cahier.dart';
+import 'fetes.dart';
 import 'onboarding.dart';
 import 'telechargements.dart';
 import '../widgets/porte_parentale.dart';
@@ -205,12 +207,12 @@ class Parents extends StatelessWidget {
           ListTile(
             key: const Key('enfants'),
             leading: const _Pastille(Icons.groups_rounded, Couleurs.bleu),
-            title: const Text('Mes enfants', style: TextStyle(fontWeight: FontWeight.w800)),
-            subtitle: Text(progres.profils.length == 1 ? 'Ajoutez un frère ou une sœur' : progres.profils.map((p) => p.nom).join(', ')),
+            title: const Text('Mes enfants et leur classe', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(progres.profils.length == 1 && progres.niveauScolaire == null ? 'Choisissez la classe, ajoutez un frère ou une sœur' : progres.profils.map((p) => p.niveau == null ? p.nom : '${p.nom} (${p.niveau!.libelle})').join(', ')),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () async {
               if (!await accordAdulte(context, progres, raison: 'Les enfants sont gérés par un adulte.') || !context.mounted) return;
-              await Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranEnfants(progres: progres)));
+              await Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranEnfants(contenu: contenu, progres: progres)));
             },
           ),
           const Divider(height: 1, indent: 72),
@@ -246,6 +248,24 @@ class Parents extends StatelessWidget {
                 subtitle: Text('${Equipe.de(Equipe.guide.value).nom} accompagne votre enfant'),
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () => EcranPersonnages.ouvrir(context, progres),
+              ),
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('jours-de-fete'),
+                leading: const _Pastille(Icons.celebration_rounded, Couleurs.noel),
+                title: const Text('Les jours de fête', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Noël, Pâques, la rentrée… l\'application se déguise'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranFetes(contenu: contenu, progres: progres))),
+              ),
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('cahier-des-parents'),
+                leading: const _Pastille(Icons.menu_book_rounded, Couleurs.sapin),
+                title: const Text('Le cahier des parents', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Les vacances d\'été : les résultats, le programme, toutes les réponses'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => EcranCahier.ouvrir(context, progres, progres.niveauScolaire ?? NiveauScolaire.cp, parents: true),
               ),
               const Divider(height: 1, indent: 72),
               SwitchListTile(

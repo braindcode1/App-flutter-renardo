@@ -9,6 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/personnages.dart';
 import 'package:renardeau/data/eleves.dart';
+import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/ecrans/activite.dart';
@@ -366,6 +367,12 @@ void main() {
       await t.enterText(find.byKey(const Key('surnom')), 'Zorro');
       await t.tap(find.byKey(const Key('suivant')));
       await t.pumpAndSettle();
+      expect(p.accueilVu, isFalse, reason: 'il reste la classe à choisir');
+      await t.tap(find.byKey(const Key('choix-ce1')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('suivant')));
+      await t.pumpAndSettle();
+      expect(p.niveauScolaire, NiveauScolaire.ce1);
       expect(p.surnom, 'Zorro');
       expect(p.accueilVu, isTrue);
       final bulle = find.byKey(const Key('visite'));
@@ -478,6 +485,7 @@ void main() {
         for (final n in liste('plats')) '/cantine/r/$n.webp',
         for (final n in liste('aliments')) '/cantine/a/$n.webp',
         for (final n in liste('livres')) '/carnets/$n.webp',
+        for (final n in liste('fetes')) '/fetes/$n.webp',
       ];
       expect(adresses.length, greaterThan(40));
       for (final a in adresses) {

@@ -79,7 +79,7 @@ class EcranExplorerEcole extends StatefulWidget {
 class _EcranExplorerEcoleState extends State<EcranExplorerEcole> {
   final champ = TextEditingController();
   FiltreEcole filtre = FiltreEcole.toutes;
-  bool maClasse = false;
+  late bool maClasse = widget.progres.niveauScolaire != null;
   @override
   void dispose() {
     champ.dispose();

@@ -7,8 +7,13 @@ import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
 import '../data/profils.dart';
+import '../data/fetes.dart';
+import '../data/noel.dart';
 import '../data/progres.dart';
+import '../widgets/decor_fete.dart';
+import 'fetes.dart';
 import '../data/revisions.dart';
+import '../data/scolarite.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
@@ -19,16 +24,18 @@ import 'activite.dart';
 import 'aventure.dart';
 import 'album.dart';
 import 'cantine.dart';
+import 'classes.dart' show EcranClasse;
 import 'enfants.dart';
 import 'histoires.dart';
 import 'jeux.dart';
-import 'livre.dart';
+import 'livre.dart' show EcranMatiere;
 import 'musique.dart';
 import 'presentation.dart';
 import 'quiz.dart';
 import 'personnages.dart';
 import 'parcours_jour.dart';
 import 'recre.dart';
+import 'scolarite.dart';
 
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
 const phraseAccueil = "Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.";
@@ -44,14 +51,15 @@ class Accueil extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     return ListenableBuilder(
-      listenable: progres,
+      listenable: Listenable.merge([progres, Fetes.apercu]),
       builder: (context, _) {
-        final suivante = contenu.parcours.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.parcours.last);
+        final niveau = progres.niveauScolaire, suivante = progres.prochaineLecon(contenu);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
-        final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
+        // les matières de sa classe ; sans classe choisie, toutes
+        final presentes = [for (final m in matieres) if (m.activites(contenu).any((a) => niveau == null || a.ageMin == niveau.age)) m];
         void jouer() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante)));
-        void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
+        void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => niveau == null ? EcranMatiere(contenu: contenu, progres: progres, matiere: m) : EcranClasse(contenu: contenu, progres: progres, classe: niveau.classe, matiere: m)));
         final aRevoir = progres.questionsDuJour(contenu);
         void reviser() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranQuiz.revision(revisions: aRevoir.take(Revisions.parSeance).toList(), progres: progres)));
         void album() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAlbum(contenu: contenu, progres: progres)));
@@ -68,7 +76,9 @@ class Accueil extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
             // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je chante, je cuisine, je collectionne ———
-            Entree(child: _Bonjour(contenu: contenu, progres: progres)),
+            if (progres.feteDuJour case final f?) ...[BanniereFete(key: ValueKey(f), progres: progres, fete: f, actions: f == Fete.noel ? actionsNoel(context, progres) : const []), espace] else if (progres.carteNoelAOuvrir) ...[actionsNoel(context, progres).first, espace],
+            Entree(child: _Bonjour(contenu: contenu, progres: progres, versClasse: () => allerA(3))),
+            CartePassage(contenu: contenu, progres: progres, versClasse: () => allerA(3)),
             _Etape(
               numero: 1,
               titre: 'J\'apprends',
@@ -78,7 +88,7 @@ class Accueil extends StatelessWidget {
               children: [
                 BoutonParcoursJour(contenu: contenu, progres: progres, allerA: allerA),
                 espace,
-                GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: 'Leçon ${suivante.num} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
+                GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: niveau == null || suivante.ageMin != niveau.age ? 'Leçon ${suivante.num} · ${suivante.titre}' : '${niveau.libelle} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
                 const SizedBox(height: 6),
                 Center(child: Pastille('${chap.titre} · ${suivante.duree} · avec un adulte', couleur: couleur)),
                 if (aRevoir.isNotEmpty) ...[espace, _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)],
@@ -103,7 +113,7 @@ class Accueil extends StatelessWidget {
                       key: const Key('matieres-autour'),
                       matieres: presentes,
                       onTap: matiere,
-                      parole: _BulleParole(contenu: contenu, matieres: presentes),
+                      parole: _BulleParole(contenu: contenu, matieres: presentes, niveau: niveau),
                       riko: (hauteur) => Semantics(
                         button: true,
                         label: 'Riko te présente l\'appli',
@@ -186,27 +196,27 @@ class Accueil extends StatelessWidget {
             const SizedBox(height: 30),
 
             // ——— Au bout du chemin : tous les cours, rangés par matière ———
-            _Titre(texte: 'Tous mes cours', detail: '${contenu.activites.length} leçons', action: 'Tout voir', onTap: () => allerA(1)),
+            if (niveau == null) _Titre(texte: 'Tous mes cours', detail: '${contenu.activites.length} leçons', action: 'Tout voir', onTap: () => allerA(1)) else _Titre(texte: 'Mes cours de ${niveau.nom}', detail: '${niveau.lecons(contenu).length} leçons', action: 'Ma classe', onTap: () => allerA(3)),
             const SizedBox(height: 8),
             LayoutBuilder(builder: (context, c) {
               final colonnes = c.maxWidth > 640 ? 3 : 2;
               final largeur = (c.maxWidth - 12 * (colonnes - 1)) / colonnes;
               return Wrap(spacing: 12, runSpacing: 12, children: [
                 for (final (i, m) in presentes.indexed)
-                  SizedBox(width: largeur, child: Entree(ordre: 5 + i, child: _CarteMatiere(matiere: m, contenu: contenu, progres: progres, onTap: () => matiere(m)))),
+                  SizedBox(width: largeur, child: Entree(ordre: 5 + i, child: _CarteMatiere(matiere: m, contenu: contenu, progres: progres, niveau: niveau, onTap: () => matiere(m)))),
               ]);
             }),
             const SizedBox(height: 20),
-            Carte(
+            if (niveau == null) CarteChoisirClasse(progres: progres) else Carte(
               couleur: Couleurs.orangeClair,
-              onTap: () => allerA(3),
+              onTap: () => allerA(1),
               child: Row(children: [
                 const Renardeau('cartable', hauteur: 84),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text('Le programme scolaire, en jouant', style: t.titleLarge),
-                    const Text('Choisis ta classe, du CP à la terminale.', style: TextStyle(fontWeight: FontWeight.w700)),
+                    Text('Et les autres classes ?', style: t.titleLarge),
+                    Text('Toute l\'école reste ouverte : ${contenu.activites.length} leçons.', style: const TextStyle(fontWeight: FontWeight.w700)),
                   ]),
                 ),
                 const Icon(Icons.chevron_right_rounded, color: Couleurs.orange, size: 34),
@@ -221,14 +231,19 @@ class Accueil extends StatelessWidget {
 
 /// Le haut de l'accueil : « Bonjour », les étoiles déjà gagnées, et le départ du chemin.
 class _Bonjour extends StatelessWidget {
-  const _Bonjour({required this.contenu, required this.progres});
+  const _Bonjour({required this.contenu, required this.progres, required this.versClasse});
   final Contenu contenu;
   final Progres progres;
+  final VoidCallback versClasse;
+
+  /// Ses étoiles et ses cours : ceux de sa classe, sinon toute l'école.
+  List<Activite> get _lecons => progres.niveauScolaire?.lecons(contenu) ?? contenu.activites;
+
   @override
   Widget build(BuildContext context) => Container(
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(30),
-          gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
+          gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: progres.feteDuJour == null ? const [Color(0xFF3E9A72), Couleurs.sapin] : [Color.lerp(progres.feteDuJour!.couleur, Colors.white, .12)!, progres.feteDuJour!.couleur]),
         ),
         padding: const EdgeInsets.fromLTRB(14, 10, 12, 12),
         child: Column(children: [
@@ -245,9 +260,10 @@ class _Bonjour extends StatelessWidget {
             BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
           ]),
           const SizedBox(height: 8),
-          Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
-            _Compteur(icone: Icons.star_rounded, texte: '${progres.total} / ${contenu.activites.length * 3}'),
-            _Compteur(icone: Icons.check_circle_rounded, texte: '${progres.terminees} / ${contenu.activites.length}'),
+          Wrap(alignment: WrapAlignment.center, spacing: 7, runSpacing: 7, children: [
+            if (progres.niveauScolaire case final n?) Semantics(button: true, child: GestureDetector(key: const Key('ma-classe'), onTap: versClasse, child: _Compteur(icone: Icons.school_rounded, texte: n.classe.libelle, couleur: couleurDeClasse(n)))),
+            _Compteur(icone: Icons.star_rounded, texte: '${_lecons.fold(0, (s, a) => s + progres.etoiles(a.num))} / ${_lecons.length * 3}'),
+            _Compteur(icone: Icons.check_circle_rounded, texte: '${_lecons.where((a) => progres.faite(a.num)).length} / ${_lecons.length}'),
           ]),
         ]),
       );
@@ -473,7 +489,8 @@ class _BulleMatiere extends StatelessWidget {
 
 /// La bulle de Renardeau : il présente, à tour de rôle, chaque matière puis les jeux.
 class _BulleParole extends StatefulWidget {
-  const _BulleParole({required this.contenu, required this.matieres});
+  const _BulleParole({required this.contenu, required this.matieres, this.niveau});
+  final NiveauScolaire? niveau;
   final Contenu contenu;
   final List<Matiere> matieres;
   @override
@@ -485,8 +502,8 @@ class _BulleParoleState extends State<_BulleParole> {
   Timer? _tic;
 
   List<String> get _phrases => [
-        'Coucou ! Ici, ${widget.contenu.activites.length} leçons et ${jeux.length} jeux t\'attendent.',
-        for (final m in widget.matieres) '${m.titre} : ${m.accroche.toLowerCase()} (${m.activites(widget.contenu).length} leçons).',
+        if (widget.niveau case final n?) 'Coucou ! Tes ${n.lecons(widget.contenu).length} leçons de ${n.nom} t\'attendent.' else 'Coucou ! Ici, ${widget.contenu.activites.length} leçons et ${jeux.length} jeux t\'attendent.',
+        for (final m in widget.matieres) '${m.titre} : ${m.accroche.toLowerCase()} (${m.activites(widget.contenu).where((a) => widget.niveau == null || a.ageMin == widget.niveau!.age).length} leçons).',
         'Et ${jeux.length} jeux en 3D pour jouer après les leçons !',
         'Touche-moi : je te fais la visite !',
       ];
@@ -560,14 +577,17 @@ class _Titre extends StatelessWidget {
 
 /// Une matière : son illustration, son nom, et où on en est.
 class _CarteMatiere extends StatelessWidget {
-  const _CarteMatiere({required this.matiere, required this.contenu, required this.progres, required this.onTap});
+  const _CarteMatiere({required this.matiere, required this.contenu, required this.progres, required this.onTap, this.niveau});
+
+  /// Seulement les leçons de cette classe.
+  final NiveauScolaire? niveau;
   final Matiere matiere;
   final Contenu contenu;
   final Progres progres;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
-    final activites = matiere.activites(contenu);
+    final activites = [for (final a in matiere.activites(contenu)) if (niveau == null || a.ageMin == niveau!.age) a];
     final faites = activites.where((a) => progres.etoiles(a.num) > 0).length;
     final image = matiere.vitrine(contenu);
     return Semantics(
@@ -653,17 +673,18 @@ class _CarteJeu extends StatelessWidget {
 }
 
 class _Compteur extends StatelessWidget {
-  const _Compteur({required this.icone, required this.texte});
+  const _Compteur({required this.icone, required this.texte, this.couleur = Couleurs.or});
+  final Color couleur;
   final IconData icone;
   final String texte;
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
         decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(22)),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
-          Icon(icone, color: Couleurs.or, size: 26),
-          const SizedBox(width: 6),
-          Text(texte, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19, color: Couleurs.sapin)),
+          Icon(icone, color: couleur, size: 24),
+          const SizedBox(width: 5),
+          Text(texte, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17.5, color: Couleurs.sapin)),
         ]),
       );
 }
