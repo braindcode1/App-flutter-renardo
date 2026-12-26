@@ -25,6 +25,7 @@ import '../widgets/equipe.dart';
 import '../widgets/mini_jeu_attente.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
+import 'fabrication.dart';
 import 'jeu_cartes.dart';
 import 'kits.dart';
 import 'monde.dart';
@@ -84,13 +85,25 @@ class _AttentePdfState extends State<_AttentePdf> with AttenteJouee {
       );
 }
 
-/// Les deux gestes, côte à côte : imprimer et télécharger.
+/// Les deux gestes, côte à côte : imprimer et télécharger. Au-dessus, pour un livre, « Lire à l'écran » ([onLire]).
 class Sorties extends StatelessWidget {
-  const Sorties({super.key, required this.cle, required this.onTap});
+  const Sorties({super.key, required this.cle, required this.onTap, this.onLire});
   final String cle;
   final void Function(bool imprimer)? onTap;
+  final VoidCallback? onLire;
   @override
-  Widget build(BuildContext context) => Row(children: [
+  Widget build(BuildContext context) => Column(mainAxisSize: MainAxisSize.min, children: [
+        if (onLire != null) ...[
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(key: Key('$cle-lire'), style: FilledButton.styleFrom(backgroundColor: const Color(0xFF3E5BB8), padding: const EdgeInsets.symmetric(vertical: 13)), onPressed: onLire, icon: const Icon(Icons.auto_stories_rounded, size: 24), label: const Text('Lire à l\'écran')),
+          ),
+          const SizedBox(height: 9),
+        ],
+        _gestes(),
+      ]);
+
+  Widget _gestes() => Row(children: [
         for (final (imprimer, icone, texte) in const [(true, Icons.print_rounded, 'Imprimer'), (false, Icons.download_rounded, 'Télécharger')]) ...[
           if (!imprimer) const SizedBox(width: 10),
           Expanded(
@@ -212,7 +225,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
         Text('Chaque matière est une équipe. Termine ses leçons pour recruter les joueurs ; son prof est le capitaine !', style: t.bodyMedium),
         if (entamees.isNotEmpty) ...[
           const SizedBox(height: 12),
-          Sorties(cle: 'album', onTap: (i) => sortirPdf(context, p, nom: 'Album-Riko', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
+          Sorties(cle: 'album', onLire: () => fabriquerLivre(context, p, titre: 'L\'album de Riko', fichier: '', pages: pages, couverture: CouvertureAlbum(album: a), lire: true, fabriquer: (c, av) => pdfAlbum(c, a, entamees, avance: av)), onTap: (i) => sortirPdf(context, p, nom: 'Album-Riko', imprimer: i, fabriquer: (av) => pdfAlbum(context, a, entamees, avance: av))),
           const SizedBox(height: 6),
           Text('Mon album en papier : la couverture et mes équipes, $pages pages.', textAlign: TextAlign.center, style: t.bodySmall),
         ],
@@ -281,7 +294,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             ),
         ]),
         const SizedBox(height: 12),
-        Sorties(cle: 'album-jeux', onTap: (i) => sortirPdf(context, p, nom: 'Album-des-jeux', imprimer: i, fabriquer: (av) => pdfAlbumKits(context, p, avance: av))),
+        Sorties(cle: 'album-jeux', onLire: () => fabriquerLivre(context, p, titre: 'L\'album des jeux', fichier: '', pages: PageAlbumKits.pages(p), couverture: PageAlbumKits(progres: p, page: 0), lire: true, fabriquer: (c, av) => pdfAlbumKits(c, p, avance: av)), onTap: (i) => sortirPdf(context, p, nom: 'Album-des-jeux', imprimer: i, fabriquer: (av) => pdfAlbumKits(context, p, avance: av))),
         const SizedBox(height: 6),
         const Text('Mon album de jeux en papier, pour y coller mes cartes.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
       ]),

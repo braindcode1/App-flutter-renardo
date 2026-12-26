@@ -9,6 +9,7 @@ import '../data/progres.dart';
 import '../widgets/mini_jeu_attente.dart';
 import '../widgets/pages_livre.dart';
 import '../widgets/saisie_code.dart';
+import 'lecture.dart';
 
 /// « 4 200 000 octets » → « 4,2 Mo ».
 String enMo(num octets) => '${octets < 1e7 ? (octets / 1e6).toStringAsFixed(1).replaceAll('.', ',') : (octets / 1e6).round()} Mo';
@@ -16,7 +17,8 @@ String enMo(num octets) => '${octets < 1e7 ? (octets / 1e6).toStringAsFixed(1).r
 const _titre = TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, height: 1.15, color: Colors.white);
 
 /// Prépare un livre en montrant sa couverture et l'avancement (et le petit jeu, si c'est long), puis l'imprime ou l'enregistre. Tout se fait dans le
-/// téléphone, sans connexion. Un adulte donne son accord, sauf s'il vient de le faire ([accord]).
+/// téléphone, sans connexion. Un adulte donne son accord, sauf s'il vient de le faire ([accord]). Avec [lire], le livre s'ouvre
+/// à l'écran : rien ne sort du téléphone, l'enfant n'a besoin de personne.
 Future<void> fabriquerLivre(
   BuildContext context,
   Progres progres, {
@@ -24,25 +26,26 @@ Future<void> fabriquerLivre(
   required String fichier,
   required int pages,
   required Widget couverture,
-  required bool imprimer,
+  bool imprimer = false,
+  bool lire = false,
   bool couche = false,
   bool accord = false,
   required Future<Uint8List> Function(BuildContext context, void Function(double) avance) fabriquer,
 }) async {
-  if (!accord && !await accordAdulte(context, progres, raison: imprimer ? 'Imprimer se fait avec un adulte.' : 'Télécharger se fait avec un adulte.')) return;
+  if (!accord && !lire && !await accordAdulte(context, progres, raison: imprimer ? 'Imprimer se fait avec un adulte.' : 'Télécharger se fait avec un adulte.')) return;
   if (!context.mounted) return;
   await Navigator.of(context).push(MaterialPageRoute<void>(
     fullscreenDialog: true,
-    builder: (_) => EcranFabrication(titre: titre, fichier: fichier, pages: pages, couverture: couverture, imprimer: imprimer, couche: couche, fabriquer: fabriquer),
+    builder: (_) => EcranFabrication(titre: titre, fichier: fichier, pages: pages, couverture: couverture, imprimer: imprimer, lire: lire, couche: couche, fabriquer: fabriquer),
   ));
 }
 
 class EcranFabrication extends StatefulWidget {
-  const EcranFabrication({super.key, required this.titre, required this.fichier, required this.pages, required this.couverture, required this.imprimer, required this.couche, required this.fabriquer});
+  const EcranFabrication({super.key, required this.titre, required this.fichier, required this.pages, required this.couverture, required this.imprimer, this.lire = false, required this.couche, required this.fabriquer});
   final String titre, fichier;
   final int pages;
   final Widget couverture;
-  final bool imprimer, couche;
+  final bool imprimer, lire, couche;
   final Future<Uint8List> Function(BuildContext context, void Function(double) avance) fabriquer;
   @override
   State<EcranFabrication> createState() => _EcranFabricationState();
@@ -66,6 +69,10 @@ class _EcranFabricationState extends State<EcranFabrication> with AttenteJouee {
       await finirAttente(rate: o.isEmpty);
       if (!mounted) return;
       setState(() => o.isEmpty ? rate = true : pdf = o);
+      if (o.isNotEmpty && widget.lire) {
+        unawaited(Navigator.of(context).pushReplacement(MaterialPageRoute<void>(builder: (_) => EcranLecture(titre: widget.titre, pdf: o, pages: widget.pages, couche: widget.couche))));
+        return;
+      }
       if (o.isNotEmpty) await _sortir(widget.imprimer);
     } catch (_) {
       await finirAttente(rate: true);

@@ -7,20 +7,23 @@ import 'package:flutter/services.dart';
 import '../widgets/anim.dart';
 import '../data/cartes.dart' show Metal;
 import '../widgets/permis_riko.dart';
+import '../widgets/choeur.dart';
 import '../widgets/sons.dart';
 import '../widgets/voix.dart';
 import 'fete_classe.dart' show FeuDArtifice, FeuxDeFete;
 
 /// Le film du permis : la route de nuit, les panneaux qui filent, les trois feux, puis les feux d'artifice, le permis
-/// tamponné et la carte magique qui jaillit. Seize secondes ; toucher l'écran passe au permis.
+/// tamponné et la carte magique qui jaillit, sur « Le permis de Riko ». Seize secondes ; toucher l'écran passe au permis.
 class FilmPermis extends StatefulWidget {
-  const FilmPermis(this.qui, {super.key});
+  const FilmPermis(this.qui, {super.key, this.chanson});
+  /// La chanson continue sur la page du permis : c'est elle qui garde le lecteur.
+  final LecteurChanson? chanson;
   final Titulaire qui;
   static const duree = 16.0, vert = 5.8, tampon = 8.6, magie = 10.2;
 
-  static Future<void> montrer(BuildContext context, Titulaire qui) => Navigator.of(context).push(PageRouteBuilder<void>(
+  static Future<void> montrer(BuildContext context, Titulaire qui, {LecteurChanson? chanson}) => Navigator.of(context).push(PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 450),
-        pageBuilder: (_, _, _) => FilmPermis(qui),
+        pageBuilder: (_, _, _) => FilmPermis(qui, chanson: chanson),
         transitionsBuilder: (_, a, _, w) => FadeTransition(opacity: a, child: w),
       ));
   @override
@@ -34,7 +37,7 @@ class _FilmPermisState extends State<FilmPermis> with SingleTickerProviderStateM
   double _avant = -1;
   bool _parti = false, _sorti = false;
 
-  static const _sons = [(.1, 'son-rideau'), (2.6, 'son-etoile-1'), (3.7, 'son-etoile-2'), (4.8, 'son-etoile-3'), (FilmPermis.vert, 'son-or'), (FilmPermis.tampon, 'son-tampon'), (FilmPermis.magie, 'son-monde'), (FilmPermis.magie + 1.1, 'son-carte'), (13.2, 'son-or')];
+  static const _sons = [(.1, 'son-rideau'), (2.6, 'son-etoile-1'), (3.7, 'son-etoile-2'), (4.8, 'son-etoile-3'), (FilmPermis.tampon, 'son-tampon'), (FilmPermis.magie, 'son-monde'), (FilmPermis.magie + 1.1, 'son-carte')];
 
   @override
   void initState() {
@@ -58,7 +61,16 @@ class _FilmPermisState extends State<FilmPermis> with SingleTickerProviderStateM
     for (final i in [for (final (id, _) in _RouteDeNuit.bord) 'assets/jeux/images/panneau-$id.webp', widget.qui.photo, 'assets/renardeau/renardeau-eleve-trophee.webp']) {
       unawaited(precacheImage(AssetImage(i), context, onError: (_, _) {}));
     }
-    unawaited(_temps.forward());
+    unawaited(_partir());
+  }
+
+  /// Le feu vert tombe sur le premier mot du refrain.
+  Future<void> _partir() async {
+    if (widget.chanson case final l? when Voix.disponible) {
+      final c = await Chanson.permis();
+      await l.jouer(c, depuis: c.ouverture - FilmPermis.vert);
+    }
+    if (mounted && !_sorti) unawaited(_temps.forward());
   }
 
   void _bande() {
@@ -66,7 +78,6 @@ class _FilmPermisState extends State<FilmPermis> with SingleTickerProviderStateM
     for (final (x, s) in _sons) {
       if (passe(x)) unawaited(Sons.jouer(s));
     }
-    if (passe(FilmPermis.vert + .5)) unawaited(Voix.instance.direClip('route-permis'));
     if (passe(FilmPermis.vert) || passe(FilmPermis.tampon) || passe(FilmPermis.magie + 1.1)) unawaited(HapticFeedback.heavyImpact());
     _avant = t;
   }
@@ -80,9 +91,13 @@ class _FilmPermisState extends State<FilmPermis> with SingleTickerProviderStateM
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
-      if (_parti && !_sorti && _temps.value < 1 && Anim.permises(context)) unawaited(_temps.forward());
+      if (_parti && !_sorti && _temps.value < 1 && Anim.permises(context)) {
+        unawaited(widget.chanson?.reprendre());
+        unawaited(_temps.forward());
+      }
     } else {
       _temps.stop();
+      unawaited(widget.chanson?.pause());
     }
   }
 

@@ -11,6 +11,7 @@ import '../data/progres.dart';
 import '../data/profils.dart';
 import '../widgets/anim.dart';
 import '../data/cartes.dart' show Metal;
+import '../widgets/choeur.dart' show LecteurChanson;
 import '../widgets/permis_riko.dart';
 import 'fabrication.dart';
 import 'fete_classe.dart' show FeuxDeFete;
@@ -30,15 +31,22 @@ class EcranPermis extends StatefulWidget {
   State<EcranPermis> createState() => _EcranPermisState();
 }
 
-class _EcranPermisState extends State<EcranPermis> with TickerProviderStateMixin {
+class _EcranPermisState extends State<EcranPermis> with TickerProviderStateMixin, WidgetsBindingObserver {
   late final _arrivee = AnimationController(vsync: this, duration: const Duration(milliseconds: 1900));
   late final _reflet = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200));
   late final _ciel = AnimationController(vsync: this, duration: const Duration(seconds: 60));
   late final _tour = AnimationController(vsync: this, duration: const Duration(milliseconds: 520));
 
+  /// « Le permis de Riko » : lancée par le film, elle finit sur cette page.
+  final _chanson = LecteurChanson();
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) => unawaited(state == AppLifecycleState.resumed ? _chanson.reprendre() : _chanson.pause());
+
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? unawaited(_commencer()) : null);
   }
 
@@ -54,7 +62,7 @@ class _EcranPermisState extends State<EcranPermis> with TickerProviderStateMixin
 
   Future<void> _film() async {
     _arrivee.value = 0;
-    await FilmPermis.montrer(context, titulaireDe(widget.progres));
+    await FilmPermis.montrer(context, titulaireDe(widget.progres), chanson: _chanson);
     if (mounted) _arriver();
   }
 
@@ -70,6 +78,8 @@ class _EcranPermisState extends State<EcranPermis> with TickerProviderStateMixin
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _chanson.fermer();
     for (final a in [_arrivee, _reflet, _tour, _ciel]) {
       a.dispose();
     }

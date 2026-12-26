@@ -3,6 +3,8 @@ public à la première ouverture, puis les garde.
 
   python3 tool/paquets.py ranger <pages> <cartes>   → en-ligne/*.livre (à envoyer d'abord sur GitHub), et dans l'application
                                                       les couvertures et de petites cartes, pour attendre
+  python3 tool/paquets.py code <pages>              → les deux livres du code de la route (tool/livre-code/), sans toucher au reste ;
+                                                      <pages>/enfant et <pages>/parents : 01.png, 02.png…
   python3 tool/paquets.py adresse <commit>          → assets/data/paquets.json, qui pointe sur ce commit : ne jamais le retirer
 
 <pages> : les pages de tool/vacances/decouper.py ; <cartes> : les 168 cartes « Perfect » (`classe`-`élève`.webp).
@@ -44,6 +46,26 @@ def ranger(pages, cartes):
     print(len(out), 'paquets,', round(sum(p['taille'] for p in out.values()) / 1e6, 1), 'Mo')
 
 
+def code(pages):
+    import io
+    from PIL import Image
+    j = json.loads(CATALOGUE.read_text())
+    for dossier, nom, couverture, n in (('enfant', 'livre-code', 'code-01', 69), ('parents', 'livre-code-parents', 'code-parents-01', 13)):
+        l = sorted((Path(pages) / dossier).glob('[0-9][0-9].png'))
+        assert len(l) == n, (dossier, len(l))
+        octets = []
+        for f in l:
+            b = io.BytesIO()
+            Image.open(f).convert('RGB').save(b, 'WEBP', quality=78, method=6)
+            octets.append(b.getvalue())
+        tout = b''.join(octets)
+        (EN_LIGNE / f'{nom}.livre').write_bytes(tout)
+        j['paquets'][nom] = {'taille': len(tout), 'sha256': hashlib.sha256(tout).hexdigest(), 'images': [len(o) for o in octets]}
+        Image.open(l[0]).convert('RGB').resize((640, 906), Image.LANCZOS).save(RACINE / f'assets/livres-vacances/{couverture}.webp', quality=66, method=6)
+        print(nom, round(len(tout) / 1e6, 1), 'Mo')
+    CATALOGUE.write_text(json.dumps(j, separators=(',', ':')) + '\n')
+
+
 def adresse(commit):
     assert len(commit) == 40, commit
     j = json.loads(CATALOGUE.read_text())
@@ -51,4 +73,4 @@ def adresse(commit):
     CATALOGUE.write_text(json.dumps(j, separators=(',', ':')) + '\n')
 
 
-{'ranger': ranger, 'adresse': adresse}[sys.argv[1]](*sys.argv[2:])
+{'ranger': ranger, 'code': code, 'adresse': adresse}[sys.argv[1]](*sys.argv[2:])

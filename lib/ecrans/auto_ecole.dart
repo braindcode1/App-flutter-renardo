@@ -13,6 +13,7 @@ import '../widgets/voix.dart';
 import 'activite.dart';
 import 'aventure.dart';
 import 'fiche_jeu.dart';
+import 'livre_code.dart';
 import 'permis_riko.dart';
 import 'musique.dart' show TuileJeu;
 
@@ -98,6 +99,38 @@ class _EcranAutoEcoleState extends State<EcranAutoEcole> {
               return CustomScrollView(key: const Key('page-auto-ecole'), slivers: [
                 SliverToBoxAdapter(child: _Entree(entrer: () => _aller(EcranAventure(contenu: widget.contenu, progres: p, allerA: _onglet, lieu: 'securite')))),
                 SliverToBoxAdapter(child: Padding(padding: EdgeInsets.fromLTRB(marge, 14, marge, 0), child: CartePermis(progres: p))),
+                SliverToBoxAdapter(
+                  child: bloc('Mon livre', 'Lis-le ici, ou imprime-le avec un adulte.', Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    for (final parents in const [false, true]) ...[
+                      if (parents) const SizedBox(width: 14),
+                      Expanded(
+                        child: Center(
+                          child: ConstrainedBox(
+                            constraints: const BoxConstraints(maxWidth: 230),
+                            child: Semantics(
+                              button: true,
+                              label: LivreCode(parents: parents).nom,
+                              child: GestureDetector(
+                                key: Key('ouvrir-livre-code${parents ? '-parents' : ''}'),
+                                onTap: () => unawaited(EcranLivreCode.ouvrir(context, p, parents: parents)),
+                                child: ExcludeSemantics(
+                                  child: Column(children: [
+                                    DecoratedBox(
+                                      decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Colors.black45, blurRadius: 13, offset: Offset(4, 8))]),
+                                      child: ClipRRect(borderRadius: const BorderRadius.horizontal(left: Radius.circular(5), right: Radius.circular(13)), child: AspectRatio(aspectRatio: 640 / 906, child: Image.asset(LivreCode(parents: parents).couverture, fit: BoxFit.cover))),
+                                    ),
+                                    const SizedBox(height: 8),
+                                    Text(parents ? 'Pour les parents' : 'Pour moi', style: _titre.copyWith(fontSize: 18)),
+                                  ]),
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ])),
+                ),
                 SliverToBoxAdapter(
                   child: bloc('Les jeux', 'Apprends, conduis, puis passe ton permis\u00a0!', Wrap(spacing: 12, runSpacing: 12, children: [
                     for (final id in jeuxPermis)

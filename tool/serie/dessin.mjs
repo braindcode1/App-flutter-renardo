@@ -55,7 +55,7 @@ const D = t0, page = readFileSync(join(ici, 'dessin.html'), 'utf8').replace('__S
 const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf' }
 for (const x of [S.musique, ...son.map(x => x.f)]) if (!existsSync(x)) { console.log('SON ABSENT', x); process.exit(1) }   // avant de tourner, pas après
 const srv = createServer((q, a) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u == '/') return a.writeHead(200, { 'content-type': 'text/html;charset=utf-8' }).end(page)
-  const f = pub[u] || (u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/serie/') ? ici + u.slice(6) : u.startsWith('/jeux/') ? rac + '/jeux-src/' + u.slice(6) : u.startsWith('/glb/') ? rac + '/tool' + u : u.startsWith('/kit/') ? rac + '/tool/campagne' + u : null)
+  const f = pub[u] || (u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/serie/') ? ici + u.slice(6) : u.startsWith('/jeux/') ? rac + '/jeux-src/' + u.slice(6) : u.startsWith('/assets/jeux/images/') ? rac + u : u.startsWith('/clips/images/') ? rac + '/tool' + u : u.startsWith('/glb/') ? rac + '/tool' + u : u.startsWith('/kit/') ? rac + '/tool/campagne' + u : null)
   if (!f || !existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) })
 await new Promise(r => srv.listen(0, '127.0.0.1', r))
 const nav = [], lancer = async () => { const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); nav.push(b); return b }   // un navigateur par morceau : chacun a son propre moteur graphique
