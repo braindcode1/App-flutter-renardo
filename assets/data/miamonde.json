@@ -166,12 +166,12 @@
    "titre": "La poire qui était mûre à minuit",
    "hote": "Poirella",
    "aliment": "poire",
-   "recette": "tendance-terroir-35",
-   "plat": "Poire belle-dijonnaise",
-   "liste": [],
+   "recette": "theme-vegetalien-46",
+   "plat": "Poires pochées au gingembre et à la vanille",
+   "liste": ["Poires", "Gingembre", "Vanille", "Citron"],
    "cours": 394,
    "probleme": "Trop dure le lundi, trop molle le mercredi. Il faut l'attraper mardi.",
-   "decouverte": "Le four, c'est avec un adulte. Et un fruit mûrit."
+   "decouverte": "Le feu, c'est avec un adulte. Et un fruit mûrit."
   },
   {
    "id": "m01e09",
@@ -180,7 +180,7 @@
    "aliment": "champignon",
    "recette": "theme-brunch-classique-02",
    "plat": "Omelette aux champignons et au gruyère",
-   "liste": [],
+   "liste": ["Œufs", "Champignons de Paris", "Gruyère", "Persil"],
    "cours": 394,
    "probleme": "Noé veut cueillir un champignon tout seul. Champi se met en travers.",
    "decouverte": "On ne mange jamais un champignon cueilli sans un adulte qui le connaît vraiment."
@@ -192,7 +192,7 @@
    "aliment": "orange",
    "recette": "theme-bar-salades-87",
    "plat": "Vinaigrette à l'orange et à la moutarde douce",
-   "liste": [],
+   "liste": ["Oranges", "Moutarde douce", "Vinaigre de cidre", "Huile d'olive"],
    "cours": 467,
    "probleme": "Douze quartiers, cinq amis. Orangine ne veut fâcher personne.",
    "decouverte": "Partager, c'est faire des parts justes."
