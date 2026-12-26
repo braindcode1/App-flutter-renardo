@@ -1,0 +1,57 @@
+{
+ "titre": "Le bal des trois familles",
+ "lecon": 107,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un verbe étouffe sous un chapeau. Vite, des baskets !",
+  "n1": "Ce soir-là, les mots donnaient un bal.",
+  "n2": "Les noms portent des chapeaux, les verbes des baskets, les adjectifs des écharpes de couleur.",
+  "n3": "Le Baron avait échangé tous les costumes. Un verbe étouffait sous un chapeau.",
+  "n4": {
+   "texte": "Le nom désigne un animal, une personne, un objet.",
+   "voix": "cours-107",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": {
+   "texte": "L'adjectif dit comment il est.",
+   "voix": "cours-107",
+   "phrases": [
+    5
+   ]
+  },
+  "n6": {
+   "texte": "Le verbe dit souvent une action.",
+   "voix": "cours-107",
+   "phrases": [
+    6
+   ]
+  },
+  "n7": "Danser a remis ses baskets. C'est lui qui a ouvert le bal, évidemment."
+ },
+ "Lina": {
+  "l1": "Chat, c'est un nom ! Il lui faut un chapeau.",
+  "l2": "Et toi, petit mot rouge ? Tu dis comment c'est. À toi l'écharpe !",
+  "l3": {
+   "texte": "On danse !",
+   "voix": "avatar-fille-danse"
+  }
+ },
+ "Noé": {
+  "o1": "Celui-ci n'arrête pas de courir.",
+  "o2": "Alors c'est un verbe ! Tiens, tes baskets !",
+  "o3": "Et moi, je suis quoi ? Un nom avec une écharpe ?",
+  "o4": {
+   "texte": "C'est trop drôle !",
+   "voix": "avatar-garcon-drole"
+  }
+ },
+ "Baron Bourrasque": {
+  "v1": "J'ai tout mélangé ! C'est plus gai, non ?",
+  "v2": "Et moi, qui m'invite ? Je ne sais que souffler.",
+  "v3": "Souffler ! Mais alors… j'ai droit aux baskets ?"
+ },
+ "Solène": {
+  "s1": "Chacun danse mieux dans ses propres chaussures."
+ }
+}
