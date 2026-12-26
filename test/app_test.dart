@@ -543,6 +543,7 @@ void main() {
       for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
         await t.scrollUntilVisible(find.byKey(Key('etape-${i + 1}')), 250, scrollable: find.byType(Scrollable).first);
         expect(find.descendant(of: find.byKey(Key('etape-${i + 1}')), matching: find.byKey(Key(cle), skipOffstage: false), skipOffstage: false), findsOneWidget, reason: 'étape ${i + 1}');
+        if (i == 3) expect(find.byKey(const Key('salle-ia'), skipOffstage: false), findsOneWidget);
       }
       // une matière ouvre ses seules leçons
       await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);

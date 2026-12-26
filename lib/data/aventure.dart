@@ -257,7 +257,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 }
 
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
-Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, Map<String, Object?>? gourmand}) {
+Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, String? lieu, Map<String, Object?>? gourmand}) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
   bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
@@ -268,6 +268,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     'ouverture': ouverture,
     'reglages': progres.reglagesAventure,
     'mission': ?mission,
+    // la maison du Grand Monde où commencer (« ia » : la salle IA)
+    'lieu': ?lieu,
     // les épisodes qui ont déjà leur dessin animé (lib/data/histoires.dart)
     'films': [for (final x in Histoires.livre.value?.films ?? const <Episode>[]) {'id': x.id, 'titre': x.titre}],
     'etoiles': progres.total,

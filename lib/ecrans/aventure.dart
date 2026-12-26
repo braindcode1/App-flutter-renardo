@@ -39,7 +39,7 @@ import 'recettes.dart';
 class ControleurAventure extends ControleurScene {
   ControleurAventure() : super('aventure');
   /// [ouverture] : la chanson du début ; [mission] : celle choisie sur la page des histoires.
-  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission, gourmand: Gourmand.donnees(progres, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)]))]);
+  void maj(Contenu contenu, Progres progres, {bool ouverture = false, String? mission, String? lieu}) => envoyer('maj', [donneesAventure(contenu, progres, ouverture: ouverture, mission: mission, lieu: lieu, gourmand: Gourmand.donnees(progres, jeux: [for (final j in miniJeux) (id: j.id, nom: j.nom)]))]);
 
   /// La phrase affichée a cet enregistrement.
   void voix(String clip, String texte) => envoyer('voix', [clip, texte]);
@@ -53,7 +53,7 @@ class ControleurAventure extends ControleurScene {
 /// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
 /// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
 class EcranAventure extends StatefulWidget {
-  const EcranAventure({super.key, required this.contenu, required this.progres, required this.allerA, this.controleur, this.mission});
+  const EcranAventure({super.key, required this.contenu, required this.progres, required this.allerA, this.controleur, this.mission, this.lieu});
   final Contenu contenu;
   final Progres progres;
 
@@ -62,6 +62,9 @@ class EcranAventure extends StatefulWidget {
 
   /// La mission à montrer en premier (l'épisode choisi dans « Les histoires de Riko »).
   final String? mission;
+
+  /// La maison du Grand Monde où commencer (« ia » : la salle IA) ; sinon là où l'enfant s'était arrêté.
+  final String? lieu;
 
   /// Remplacé dans les tests, pour lire les commandes envoyées.
   final ControleurAventure? controleur;
@@ -86,8 +89,8 @@ class EcranAventureState extends State<EcranAventure> {
     super.initState();
     _profil = p.profilActif;
     unawaited(Voix.instance.preparer());
-    scene.maj(widget.contenu, p, ouverture: !_chantee, mission: _mission);
-    _chantee = true;
+    scene.maj(widget.contenu, p, ouverture: !_chantee && widget.lieu == null, mission: _mission, lieu: widget.lieu);
+    if (widget.lieu == null) _chantee = true;
     // les films déjà publiés (le livre des histoires) arrivent juste après, sans faire attendre le jeu
     Histoires.livre.addListener(_films);
     if (Histoires.livre.value == null) unawaited(Histoires.charger());
