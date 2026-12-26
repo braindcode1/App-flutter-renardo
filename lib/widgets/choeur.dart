@@ -73,6 +73,7 @@ class Chanson {
     Fete.printemps: ('vive-le-printemps', 'Vive le printemps !', 59.8, 63.3),
     Fete.ete: ('plouf-c-est-l-ete', 'Plouf, c\'est l\'été !', 71.9, 74.4),
     Fete.automne: ('marche-dans-les-feuilles', 'Marche dans les feuilles', 58.5, 61.4),
+    Fete.rentree: ('c-est-la-rentree', 'C\'est la rentrée !', 74.0, 78.7),
   };
 
   /// L'heure [t] en battements, comme jeux-src/choeur-danses.js : la danse suit la chanson, même quand elle accélère.

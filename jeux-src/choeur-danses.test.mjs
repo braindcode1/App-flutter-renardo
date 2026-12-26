@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { battementDe, lignesDe, partDeChant, pas, placeDeRonde } from './choeur-danses.js';
 
-for (const nom of ['un-pas-de-plus', 'noel-de-riko', 'joyeux-anniversaire', 'bonne-annee', 'vive-l-hiver', 'vive-le-printemps', 'plouf-c-est-l-ete', 'marche-dans-les-feuilles']) {
+for (const nom of ['un-pas-de-plus', 'noel-de-riko', 'joyeux-anniversaire', 'bonne-annee', 'vive-l-hiver', 'vive-le-printemps', 'plouf-c-est-l-ete', 'marche-dans-les-feuilles', 'c-est-la-rentree']) {
 const c = JSON.parse(readFileSync(new URL(`../assets/musique/${nom}.json`, import.meta.url), 'utf8'));
 assert.equal(lignesDe(c.lignes, 0), -1);
 for (let t = 0, avant = -99; t < c.fin; t += 0.1) { const b = battementDe(c.battements, t); assert.ok(b > avant && b - avant < 99.5, 'les battements avancent'); avant = b; }

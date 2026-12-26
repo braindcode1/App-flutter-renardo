@@ -216,7 +216,7 @@ class EcranAnniversaireState extends State<EcranAnniversaire> with TickerProvide
     );
   }
 
-  Widget _titre(String s, {Color? couleur}) => FittedBox(child: Text(s, style: titreCarte.copyWith(fontSize: 52, color: couleur ?? f.couleur, shadows: const [Shadow(color: Colors.white, blurRadius: 14)])));
+  Widget _titre(String s, {Color? couleur}) => FittedBox(child: Text(s, style: titreCarte.copyWith(fontSize: 52, color: couleur ?? f.couleur, shadows: const [Shadow(color: Colors.white, offset: Offset(-3, 0), blurRadius: 3), Shadow(color: Colors.white, offset: Offset(3, 0), blurRadius: 3), Shadow(color: Colors.white, offset: Offset(0, -3), blurRadius: 3), Shadow(color: Colors.white, offset: Offset(0, 3), blurRadius: 3), Shadow(color: Colors.white, blurRadius: 16)])));
 
   Widget _page(List<Widget> haut, Widget milieu, List<Widget> bas) => Padding(
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
@@ -263,7 +263,7 @@ class EcranAnniversaireState extends State<EcranAnniversaire> with TickerProvide
                 ouvrir: () async => _aOuvrir ? await p.ouvrirCarteDeClasse(f, moi.id) : CarteFete(f, Progres.maintenant().year, pouvoir: PouvoirDeClasse.de(f, p.niveauScolaire), eleve: moi.id),
                 apres: (x) {
                   setState(() => _carte = x);
-                  if (x.clip case final v?) unawaited(Voix.instance.direClip(v));
+                  unawaited(Voix.instance.direClip(x.clip ?? 'fete-carte'));
                 },
               ),
       ),

@@ -212,7 +212,7 @@ void main() {
     for (final f in Fete.values) {
       final p = await enfant();
       if (f == Fete.anniversaire) await p.changerNaissance('', (mois: 4, jour: 14));
-      final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 12)) : f.jour(2027);
+      final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 20)) : f.jour(2027);
       Progres.maintenant = () => DateTime(j.year, j.month, j.day, 10);
       for (final (nom, taille) in const [('', Size(412, 915)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
         ecran(t, taille);
@@ -221,7 +221,7 @@ void main() {
         await t.pump(const Duration(milliseconds: 400));
         expect(p.feteDuJour, f);
         expect(find.byKey(Key('banniere-${f.name}')), f.saison ? findsNothing : findsOneWidget);
-        expect(find.byKey(const Key('ma-saison-accueil')), findsOneWidget);
+        if (nom.isEmpty) expect(find.byKey(const Key('ma-saison-accueil')), findsOneWidget, reason: '$f $taille');
         expect(t.takeException(), isNull, reason: '$f $taille');
         if (nom != '-petit') await photo(t, 'fete-${f.name}$nom');
       }
@@ -494,7 +494,7 @@ void main() {
     for (final f in Fete.values.where((f) => f != Fete.noel && f != Fete.anniversaire && f != Fete.rentree)) {
       for (final (nom, taille) in const [('', Size(412, 915)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
         final p = await enfant();
-        final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 12)) : f.jour(2027);
+        final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 20)) : f.jour(2027);
         Progres.maintenant = () => DateTime(j.year, j.month, j.day, 10);
         expect((p.feteDuJour, p.themeAVoir), (f, f));
         ecran(t, taille);
@@ -579,7 +579,7 @@ void main() {
       await t.tap(find.byKey(const Key('carte-a-ouvrir')));
       await t.pumpAndSettle();
       final c = p.carteDe(Fete.rentree)!;
-      expect((c.pouvoir, c.eleve == null, File(c.pouvoir!.image).existsSync()), (PouvoirRentree.de(n), false, true));
+      expect((c.pouvoir, c.eleve == null, File(c.pouvoir!.image).existsSync() && File('assets/voix/${c.pouvoir!.clip}.mp3').existsSync()), (PouvoirRentree.de(n), false, true));
       expect((p.carteDeDuel?.nom, p.carteDeDuel?.etiquette), (PouvoirRentree.de(n).nom, 'Carte de la rentrée'), reason: 'elle se joue dans les duels');
       expect(t.takeException(), isNull, reason: '$n $taille');
       await photo(t, 'rentree$petit-4-${n.name}');

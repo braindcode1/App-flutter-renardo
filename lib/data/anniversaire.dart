@@ -18,7 +18,7 @@ abstract interface class PouvoirDeClasse implements Enum {
 
   /// Le décor de la carte ; le personnage de l'enfant est posé dessus.
   String get image;
-  String? get clip;
+  String get clip;
   static PouvoirDeClasse de(Fete f, NiveauScolaire? n) => f == Fete.rentree ? PouvoirRentree.de(n) : PouvoirAnniversaire.de(n);
   static PouvoirDeClasse? lire(Fete f, String nom) => f == Fete.rentree ? PouvoirRentree.values.asNameMap()[nom] : PouvoirAnniversaire.values.asNameMap()[nom];
 }
@@ -44,7 +44,7 @@ enum PouvoirRentree implements PouvoirDeClasse {
   @override
   String get image => 'assets/fetes/rentree-carte-$name.webp';
   @override
-  String? get clip => null;
+  String get clip => 'rentree-$name';
   static PouvoirRentree de(NiveauScolaire? n) => values.firstWhere((p) => p.niveau == n, orElse: () => cp);
 }
 

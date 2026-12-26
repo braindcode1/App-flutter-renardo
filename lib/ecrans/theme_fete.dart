@@ -116,7 +116,7 @@ class _EcranThemeState extends State<EcranTheme> with SingleTickerProviderStateM
         ),
       );
 
-  Widget _titre(String t) => FittedBox(child: Text(t, style: titreCarte.copyWith(fontSize: 56, color: _encre, shadows: [Shadow(color: _nuit ? const Color(0xFF0A1130) : Colors.white, blurRadius: 14)])));
+  Widget _titre(String t) => FittedBox(child: Text(t, style: titreCarte.copyWith(fontSize: 56, color: _encre, shadows: [for (final (x, y) in const [(-3.0, 0.0), (3.0, 0.0), (0.0, -3.0), (0.0, 3.0)]) Shadow(color: _nuit ? const Color(0xFF0A1130) : Colors.white, offset: Offset(x, y), blurRadius: 3), Shadow(color: _nuit ? const Color(0xFF0A1130) : Colors.white, blurRadius: 16)])));
 
   Widget _page(List<Widget> haut, Widget milieu, List<Widget> bas) => Padding(
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),

@@ -49,7 +49,7 @@ for (const p of S.scenes) {
   }
   for (const x of Object.values(P)) { x.regards.sort((a, b) => a[0] - b[0]); x.gestes.sort((a, b) => a[0] - b[0]) }
   p.decor = { ...p.decor, img: url(p.decor.img) }; p.objets = (p.objets || []).map(x => ({ ...x })); p.decor.sol ??= .6; for (const x of p.objets || []) x.glb = url(x.glb); delete p.script
-  p.t0 = t0; p.s = +(Math.max(fin, t) + (p.fin ?? .4)).toFixed(2); t0 += p.s
+  p.t0 = t0; p.s = p.long ?? +(Math.max(fin, t) + (p.fin ?? .4)).toFixed(2); t0 += p.s
 }
 const D = t0, page = readFileSync(join(ici, 'dessin.html'), 'utf8').replace('__S__', () => JSON.stringify({ scenes: S.scenes, F, Q: +process.env.Q || .75 }))
 const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf' }
