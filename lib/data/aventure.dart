@@ -269,7 +269,7 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     'reglages': progres.reglagesAventure,
     'mission': ?mission,
     // les épisodes qui ont déjà leur dessin animé (lib/data/histoires.dart)
-    'films': [for (final x in Histoires.livre.value?.episodes ?? const <Episode>[]) if (x.film != null) {'id': x.id, 'titre': x.titre}],
+    'films': [for (final x in Histoires.livre.value?.films ?? const <Episode>[]) {'id': x.id, 'titre': x.titre}],
     'etoiles': progres.total,
     'cadeaux': progres.cadeauxDevoirs((e.sac['devoirs'] as int?) ?? 0),
     // le jeu des cartes est fini : tous les objets lui sont offerts

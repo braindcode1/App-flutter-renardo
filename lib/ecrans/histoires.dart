@@ -108,6 +108,16 @@ class _EcranHistoiresState extends State<EcranHistoires> {
                 ]),
               ),
             ),
+            if (h.speciaux.any((e) => e.film != null))
+              _Rang(
+                titre: 'Les films spéciaux',
+                sous: 'À regarder quand tu veux',
+                hauteur: 266,
+                enfants: [
+                  for (final e in h.speciaux)
+                    if (e.film != null) _Vignette(key: Key('special-${e.id}'), episode: e, etat: EtatEpisode.ouvert, vue: vues.contains(e.id), date: null, onTap: () => voirEpisode(context, progres, e)),
+                ],
+              ),
             for (final s in h.saisons)
               if (h.episodesDeSaison(s.n).isNotEmpty)
                 _Rang(
@@ -341,7 +351,7 @@ class _Rang extends StatelessWidget {
 
 /// L'affiche d'un épisode, ouverte ou encore fermée.
 class _Vignette extends StatelessWidget {
-  const _Vignette({required this.episode, required this.etat, required this.vue, required this.date, required this.onTap});
+  const _Vignette({super.key, required this.episode, required this.etat, required this.vue, required this.date, required this.onTap});
   final Episode episode;
   final EtatEpisode etat;
   final bool vue;
@@ -352,7 +362,7 @@ class _Vignette extends StatelessWidget {
     final ferme = etat == EtatEpisode.ferme, ouvert = etat == EtatEpisode.ouvert, bord = BorderRadius.circular(20);
     return Semantics(
       button: !ferme,
-      label: 'Épisode ${episode.n}, ${episode.titre}${ferme ? ', bientôt' : ''}',
+      label: '${episode.n == 0 ? 'Film spécial' : 'Épisode ${episode.n}'}, ${episode.titre}${ferme ? ', bientôt' : ''}',
       excludeSemantics: true,
       child: GestureDetector(
         key: Key('episode-${episode.id}'),

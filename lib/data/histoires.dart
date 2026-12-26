@@ -97,27 +97,26 @@ class Histoires {
 
     saisons = [for (final s in (j['saisons'] as List).cast<Map<String, dynamic>>()) Saison(s['n'] as int, s['titre'] as String, s['element'] as String, s['resume'] as String, s['image'] as String)]..sort((a, b) => a.n.compareTo(b.n));
     final ids = <String>{};
-    episodes = [
-      for (final e in (j['episodes'] as List).cast<Map<String, dynamic>>())
-        Episode(
-          id: e['id'] as String,
-          n: numero(e['id'] as String),
-          cataloguePrecedent: e['cataloguePrecedent'] == true,
-          titre: e['titre'] as String,
-          resume: e['resume'] as String,
-          lecon: e['lecon'] as int,
-          apprend: e['apprend'] as String,
-          film: switch (film(e['film'], 'serie-${e['id']}')) {
-            null => null,
-            final f => Film(f, [...?((e['film'] as Map)['sequences'] as List?)?.cast<int>()]),
-          },
-          teaser: film(e['teaser'], 'teaser-${e['id']}'),
-          images: {
-            for (final MapEntry(:key, :value) in ((e['images'] as Map<String, dynamic>?) ?? const {}).entries)
-              if (lien(value) case final u?) key: u,
-          },
-        ),
-    ]..sort((a, b) => a.n.compareTo(b.n));
+    Episode fiche(Map<String, dynamic> e, int n) => Episode(
+      id: e['id'] as String,
+      n: n,
+      cataloguePrecedent: e['cataloguePrecedent'] == true,
+      titre: e['titre'] as String,
+      resume: e['resume'] as String,
+      lecon: e['lecon'] as int,
+      apprend: e['apprend'] as String,
+      film: switch (film(e['film'], 'serie-${e['id']}')) {
+        null => null,
+        final f => Film(f, [...?((e['film'] as Map)['sequences'] as List?)?.cast<int>()]),
+      },
+      teaser: film(e['teaser'], 'teaser-${e['id']}'),
+      images: {
+        for (final MapEntry(:key, :value) in ((e['images'] as Map<String, dynamic>?) ?? const {}).entries)
+          if (lien(value) case final u?) key: u,
+      },
+    );
+    episodes = [for (final e in (j['episodes'] as List).cast<Map<String, dynamic>>()) fiche(e, numero(e['id'] as String))]..sort((a, b) => a.n.compareTo(b.n));
+    speciaux = [for (final e in ((j['speciaux'] as List?) ?? const []).cast<Map<String, dynamic>>()) fiche(e, 0)];
     if (episodes.any((e) => !ids.add(e.id))) throw const FormatException('Épisode en double');
     if (episodes.isEmpty || saisons.isEmpty) throw const FormatException('Catalogue vide');
   }
@@ -172,6 +171,7 @@ class Histoires {
     }
     return jsonEncode({
       ..._json,
+      'speciaux': _json['speciaux'] ?? ancien._json['speciaux'] ?? const [],
       'saisons': [...ss, for (final s in (ancien._json['saisons'] as List).cast<Map<String, dynamic>>()) if (!numeros.contains(s['n'])) s],
       'episodes': [...courants, for (final e in (ancien._json['episodes'] as List).cast<Map<String, dynamic>>()) if (!ids.contains(e['id'])) garder(e)],
     });
@@ -245,6 +245,13 @@ class Histoires {
   late final DateTime premierDimanche;
   late final List<Saison> saisons;
   late final List<Episode> episodes;
+
+  /// Les films hors saison (« ia01 : C'est quoi, une IA ? »), toujours ouverts. Leur `n` vaut 0. À part dans le catalogue : les
+  /// anciennes versions de l'application ne connaissent que « episodes » et passent sans les voir.
+  late final List<Episode> speciaux;
+
+  /// Tous les films qu'on peut regarder, dans l'ordre.
+  Iterable<Episode> get films => episodes.followedBy(speciaux).where((e) => e.film != null);
 
   /// Le dimanche où l'épisode s'ouvre tout seul ; l'épisode 1 est ouvert tout de suite.
   DateTime dimanche(Episode e) => DateTime(premierDimanche.year, premierDimanche.month, premierDimanche.day + 7 * (e.n - 2));
