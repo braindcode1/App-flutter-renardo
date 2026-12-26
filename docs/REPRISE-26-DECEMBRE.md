@@ -14,8 +14,32 @@
 Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application montre « Bientôt ».
 1. Neuf clips (`tool/clips/clips.mjs`, un rendu par `CLIP=<id>`) : rendre, regarder, compresser (crf 27, faststart), déposer sur le site dans
    `src/assets/musique/clip-<id>.mp4`, ajouter taille et sha256 dans `musique.json` (site et application), publier le site.
-2. Brochure (31 pages) et vidéo TikTok : `tool/carnets/brochure-video/nouveautes.py`, `filmer.cjs`, puis `nouveautes_monter.py` ; ensuite le PDF,
-   les images de pages et `presentation.json` du site.
+2. Brochure (31 pages) et grande vidéo de présentation (6 min 04) : faites et sur le site, avec toutes les nouveautés. Reste l'auto-école,
+   voir la partie suivante.
 3. Miamonde, saison 2 : 30 épisodes à rendre (`tool/serie/episodes/m02eNN.mjs`), génériques, affiches, catalogue.
 4. Jeux IA : `tool/riko/lots/tutos.txt` et `papier.txt` contiennent les quatre jeux ; les ateliers `tutos-riko.yml` et `papier-riko.yml` partent à la
    fusion. Ensuite : `assets/data/tutos-jeux.json`, écrans et site.
+
+## Auto-école : une seule vidéo TikTok et une seule brochure (pour l'agent de l'auto-école)
+Demande de Mika : la grande vidéo de présentation reste **la seule vidéo TikTok complète**, et la brochure **la seule brochure complète**.
+L'auto-école s'ajoute dedans ; on ne publie pas de deuxième vidéo ni de deuxième brochure.
+
+Point de départ, dans le dépôt privé du site (`public/`) :
+- `presentation-riko/presentation.mp4` : verticale 720 × 1280, 24 images/s, 364,3 s (8 744 images). C'est la vidéo TikTok complète.
+- `presentation-riko/brochure.mp4` : la même en paysage 1280 × 720, même durée et même son.
+- `presentation-riko/brochure.pdf` (31 pages) et `brochure-riko/01.webp` à `31.webp` ; réglages dans `src/data/presentation.json`.
+- `presentation-riko/nouveautes.mp4` (1 min 55) n'est qu'un extrait déjà contenu dans la grande vidéo.
+
+Où ajouter : juste avant la page de fin « On commence ? », qui débute à l'image 8 511 (354,6 s) et reste la dernière. Dans la brochure,
+l'auto-école prend les pages 31 et suivantes, et la page de fin passe à la suite.
+
+Comment faire (`tool/carnets/brochure-video/`) :
+1. Copier `nouveautes.py` : il décrit les pages paysage et les scènes verticales. Vrais écrans de l'auto-école, même charte, titres courts.
+2. `filmer.cjs` tourne les deux films ; regarder une planche avant de tout rendre.
+3. `nouveautes_monter.py` coud image et son. Mettre `DE = 8493` et `A = 8511` (le passage est entre les deux) et la nouvelle `DUREE`.
+4. `nouveautes_pages.cjs` puis `nouveautes_pdf.py` : pages et PDF ; adapter les numéros et le contrôle « 23 pages » en « 31 pages ».
+5. Mettre à jour `presentation.json` (`brochurePages`, `?v=`), lancer les tests du site, publier, puis regarder et écouter les deux vidéos en entier.
+
+Règles : la voix de la présentation est celle des vidéos actuelles ; demander à Mika avant de dépenser des crédits (il en reste environ 4).
+Vidéos compressées (crf 27, faststart). Riko est un lapin, jamais un renard. Ne promettre que ce que l'application fait vraiment :
+elle prépare et entraîne, elle ne remplace pas une auto-école agréée. Une seule personne à la fois modifie ces fichiers : `git pull` avant.
