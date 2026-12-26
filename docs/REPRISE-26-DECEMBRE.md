@@ -36,7 +36,7 @@ l'auto-école prend les pages 31 et suivantes, et la page de fin passe à la sui
 Comment faire (`tool/carnets/brochure-video/`) :
 1. Copier `nouveautes.py` : il décrit les pages paysage et les scènes verticales. Vrais écrans de l'auto-école, même charte, titres courts.
 2. `filmer.cjs` tourne les deux films ; regarder une planche avant de tout rendre.
-3. `nouveautes_monter.py` coud image et son. Mettre `DE` et `A` autour de l'image 8 511 (là où finit le passage), et la nouvelle `DUREE`.
+3. `nouveautes_monter.py` coud image et son. Mettre `DE = 8493` et `A = 8511` (le passage est entre les deux) et la nouvelle `DUREE`.
 4. `nouveautes_pages.cjs` puis `nouveautes_pdf.py` : pages et PDF ; adapter les numéros et le contrôle « 23 pages » en « 31 pages ».
 5. Mettre à jour `presentation.json` (`brochurePages`, `?v=`), lancer les tests du site, publier, puis regarder et écouter les deux vidéos en entier.
 
