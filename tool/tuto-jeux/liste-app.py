@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from monter import R
 
-SITE = 'https://renardeau-learn-and-play.lovable.app'
+SITE = 'https://renardeau-aventure-apprend.lovable.app'
 
 
 def releve(j):

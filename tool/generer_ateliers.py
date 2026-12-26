@@ -184,6 +184,6 @@ for a in lessons:
     attrs.append('origine: OrigineAtelier.'+source)
     args=[str(a['num']),'GestePratique.'+kind,dart(t),dart(c),listdart(choices),listdart(sol),dart(hint),dart(why)]+attrs
     rows.append('  DefiPratique('+', '.join(args)+'),')
-assert len(rows)+len(manual)==len(lessons)==750
+assert len(rows)+len(manual)==len(lessons)==765
 OUT.write_text('// Généré par tool/generer_ateliers.py à partir du catalogue officiel.\npart of \'ateliers_pratiques.dart\';\n\nconst ateliersComplements = <DefiPratique>[\n'+'\n'.join(rows)+'\n];\n')
 print('Manuels initiaux:',len(manual),'Compléments:',len(rows),'Total:',len(lessons),'Types:',dict(counts));print({k:v[:12] for k,v in examples.items()})
