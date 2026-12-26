@@ -140,6 +140,11 @@
    "nom": "La cuisine",
    "source": "BO n° 31 du 30 juillet 2020 (sciences, besoins alimentaires) ; repères Manger-Bouger des 4-11 ans, Santé publique France (2024)",
    "priorite": 1
+  },
+  "securite": {
+   "nom": "La sécurité",
+   "source": "Code de la route ; arrêté du 24 novembre 1967 (signalisation) ; Sécurité routière ; attestation de première éducation à la route (APER)",
+   "priorite": 1
   }
  },
  "faites": {
@@ -3699,6 +3704,156 @@
    "objectif": "Repérer les astuces de la publicité alimentaire et garder son esprit critique.",
    "image": "Un panneau d'affichage dans une rue avec l'image géante d'un radis brillant sous des projecteurs, un appareil photo sur trépied et un vrai petit radis sur une assiette",
    "fichier": "cours-750.webp"
+  },
+  {
+   "num": 751,
+   "chapitre": 160,
+   "matiere": "securite",
+   "classe": "CP",
+   "titre": "Les formes des panneaux",
+   "objectif": "Reconnaître la famille d'un panneau à sa forme et à sa couleur.",
+   "image": "Un bord de route ensoleillé à la campagne avec quatre panneaux vierges sans aucun signe : un triangle au bord rouge, un rond rouge, un rond bleu et un carré bleu",
+   "fichier": "cours-751.webp"
+  },
+  {
+   "num": 752,
+   "chapitre": 160,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "Attention, danger !",
+   "objectif": "Comprendre les panneaux de danger et ce que le conducteur fait en les voyant.",
+   "image": "Une petite route de forêt au lever du soleil, un panneau triangle au bord rouge sans aucun dessin, et un cerf qui regarde depuis les arbres",
+   "fichier": "cours-752.webp"
+  },
+  {
+   "num": 753,
+   "chapitre": 160,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "C'est interdit !",
+   "objectif": "Lire les panneaux ronds et rouges et dire ce qu'ils interdisent.",
+   "image": "Une rue de petite ville fleurie avec un panneau rond tout rouge à barre blanche à l'entrée, et de petites voitures colorées qui arrivent en face",
+   "fichier": "cours-753.webp"
+  },
+  {
+   "num": 754,
+   "chapitre": 160,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "C'est obligatoire !",
+   "objectif": "Reconnaître les panneaux ronds et bleus et suivre ce qu'ils demandent.",
+   "image": "Une piste cyclable dans un parc avec un panneau rond et bleu sans aucun dessin, un petit hérisson sur un vélo avec un casque",
+   "fichier": "cours-754.webp"
+  },
+  {
+   "num": 755,
+   "chapitre": 160,
+   "matiere": "securite",
+   "classe": "CE2",
+   "titre": "Les panneaux qui informent",
+   "objectif": "Lire les panneaux carrés et rectangulaires et trouver les renseignements utiles.",
+   "image": "Une aire de repos colorée au bord d'une route avec des tables de pique-nique, un toboggan, un parking et une famille d'écureuils gris qui descend d'une petite voiture",
+   "fichier": "cours-755.webp"
+  },
+  {
+   "num": 756,
+   "chapitre": 161,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "Stop ou cédez le passage ?",
+   "objectif": "Faire la différence entre le stop et le cédez le passage, et connaître les feux.",
+   "image": "Un croisement de campagne en jouet avec un panneau rouge à huit côtés sans aucune lettre, une petite voiture jaune bien arrêtée derrière une ligne blanche",
+   "fichier": "cours-756.webp"
+  },
+  {
+   "num": 757,
+   "chapitre": 161,
+   "matiere": "securite",
+   "classe": "CM1",
+   "titre": "La priorité à droite",
+   "objectif": "Comprendre qui passe en premier à un croisement sans feu ni panneau.",
+   "image": "Un croisement de petites routes vu d'en haut dans un village de jouets, trois petites voitures bleue, rouge et jaune arrivent de trois côtés, un hibou sur un arbre",
+   "fichier": "cours-757.webp"
+  },
+  {
+   "num": 758,
+   "chapitre": 161,
+   "matiere": "securite",
+   "classe": "CM1",
+   "titre": "Le rond-point",
+   "objectif": "Savoir comment on entre, on tourne et on sort d'un rond-point.",
+   "image": "Un rond-point vu d'en haut avec un arrosoir géant fleuri au milieu, de petites voitures colorées qui tournent toutes dans le même sens",
+   "fichier": "cours-758.webp"
+  },
+  {
+   "num": 759,
+   "chapitre": 161,
+   "matiere": "securite",
+   "classe": "CM2",
+   "titre": "La vitesse et l'arrêt",
+   "objectif": "Comprendre pourquoi une voiture ne s'arrête jamais tout de suite.",
+   "image": "Une petite voiture rouge qui freine sur une route mouillée brillante, avec une longue bande colorée au sol qui montre la distance jusqu'à un ballon",
+   "fichier": "cours-759.webp"
+  },
+  {
+   "num": 760,
+   "chapitre": 161,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "En voiture, bien attaché",
+   "objectif": "Connaître les bons gestes du passager : siège, ceinture, portière et calme.",
+   "image": "L'arrière d'une voiture confortable avec un petit lapin gris bien attaché sur un rehausseur bleu, la ceinture passe sur son épaule",
+   "fichier": "cours-760.webp"
+  },
+  {
+   "num": 761,
+   "chapitre": 162,
+   "matiere": "securite",
+   "classe": "CM2",
+   "titre": "L'autoroute",
+   "objectif": "Découvrir les règles de l'autoroute et savoir quoi faire en cas de panne.",
+   "image": "Une large autoroute à la campagne au soleil avec des voitures colorées bien espacées sur la voie de droite, une bande vide sur le côté et une barrière",
+   "fichier": "cours-761.webp"
+  },
+  {
+   "num": 762,
+   "chapitre": 162,
+   "matiere": "securite",
+   "classe": "CM2",
+   "titre": "Comment conduit-on ?",
+   "objectif": "Découvrir le volant, les pédales, les rétroviseurs et le travail du conducteur.",
+   "image": "Le tableau de bord d'une voiture jouet vu de l'intérieur avec un grand volant, des rétroviseurs et une route de village ensoleillée devant",
+   "fichier": "cours-762.webp"
+  },
+  {
+   "num": 763,
+   "chapitre": 162,
+   "matiere": "securite",
+   "classe": "CE1",
+   "titre": "Les marques de voitures",
+   "objectif": "Reconnaître des marques de voitures à leur logo et à leur pays.",
+   "image": "Une rangée de petites voitures jouets toutes différentes et colorées sur un parking ensoleillé, vues de face, sans aucun logo ni signe",
+   "fichier": "cours-763.webp"
+  },
+  {
+   "num": 764,
+   "chapitre": 162,
+   "matiere": "securite",
+   "classe": "CE2",
+   "titre": "Jouer aux panneaux en voiture",
+   "objectif": "Transformer un trajet en jeu calme en observant les panneaux et les voitures.",
+   "image": "L'intérieur d'une voiture familiale avec un hérisson et un lapin gris attachés à l'arrière qui regardent par la fenêtre une campagne ensoleillée, une feuille à cases dessinées vides sur les genoux",
+   "fichier": "cours-764.webp"
+  },
+  {
+   "num": 765,
+   "chapitre": 162,
+   "matiere": "securite",
+   "classe": "CM2",
+   "titre": "Du vélo au permis de conduire",
+   "objectif": "Connaître les étapes qui mènent, année après année, au permis de conduire.",
+   "image": "Un chemin coloré en spirale qui monte sur une colline avec quatre étapes : un petit vélo, un casque, un livre ouvert vierge et une petite voiture avec un ruban en haut",
+   "fichier": "cours-765.webp"
   }
  ],
  "jeux": [

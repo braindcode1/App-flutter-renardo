@@ -1,0 +1,54 @@
+# Les marques de voitures à reconnaître dans la rue. Lu par creer.py.
+# id|logo (paquet car-brand-logos)|nom|pays (code)|année de naissance|modèles connus (séparés par ;)|comment reconnaître le logo|le savais-tu|nom écrit dans le logo (1) ou non (0)
+# Les noms et les logos appartiennent à leurs marques : ils servent seulement à les reconnaître. L'application n'est liée à aucune.
+renault|renault-logo.svg|Renault|fr|1899|Twingo;Clio;Mégane;Scénic;Renault 5|Un losange fait de deux rubans.|La Renault 4 a transporté des familles, des facteurs et même des gendarmes.|0
+peugeot|peugeot-logo.svg|Peugeot|fr|1810|208;308;2008;3008|Une tête de lion dans un blason.|Avant les voitures, Peugeot fabriquait des scies et des moulins à café.|1
+citroen|citroen-logo.svg|Citroën|fr|1919|C3;C4;2 CV;Berlingo|Deux chevrons, comme deux toits l'un sur l'autre.|Les deux chevrons rappellent les dents d'un engrenage.|0
+ds|ds-logo.svg|DS|fr|2009|DS 3;DS 4;DS 7|Les lettres D et S, brillantes comme du métal.|Le nom vient de la DS, une voiture célèbre née en 1955.|0
+alpine|alpine-logo.svg|Alpine|fr|1955|A110;A290|Une lettre A penchée, comme une flèche.|Son nom vient des Alpes, où elle gagnait des rallyes.|0
+bugatti|bugatti-logo.svg|Bugatti|fr|1909|Chiron;Veyron|Un ovale rouge entouré de petites perles.|Elle est née en Alsace, à Molsheim.|1
+dacia|dacia-logo.svg|Dacia|ro|1966|Sandero;Duster;Spring;Jogger|Un D et un C qui se touchent, comme un maillon.|La Dacie était le nom de la Roumanie au temps des Romains.|1
+volkswagen|volkswagen-logo.svg|Volkswagen|de|1937|Golf;Polo;Coccinelle;Tiguan|Un V posé sur un W, dans un rond.|En allemand, son nom veut dire « la voiture du peuple ».|0
+audi|audi-logo.svg|Audi|de|1909|A1;A3;Q3|Quatre anneaux qui se tiennent.|Chaque anneau représente une ancienne marque : elles étaient quatre.|0
+bmw|bmw-logo.svg|BMW|de|1916|Série 1;X1;i3|Un rond bleu et blanc, coupé en quatre.|Le bleu et le blanc sont les couleurs de la Bavière.|1
+mercedes|mercedes-benz-logo.svg|Mercedes-Benz|de|1926|Classe A;Classe C;Sprinter|Une étoile à trois branches dans un cercle.|Mercedes était le prénom d'une petite fille.|0
+opel|opel-logo.svg|Opel|de|1862|Corsa;Astra;Mokka|Un éclair dans un cercle.|Opel a d'abord fabriqué des machines à coudre et des vélos.|0
+porsche|porsche-logo.svg|Porsche|de|1931|911;Cayenne;Taycan|Un blason avec un petit cheval noir.|Le cheval vient de la ville de Stuttgart.|1
+smart|smart-logo.png|Smart|de|1994|Fortwo;Forfour|Un C gris et une flèche jaune.|Deux Smart l'une derrière l'autre tiennent presque sur une seule place.|0
+mini|mini-logo.svg|Mini|gb|1959|Cooper;Countryman|Un rond avec des ailes.|La première Mini mesurait trois mètres de long.|1
+fiat|fiat-logo.svg|Fiat|it|1899|500;Panda;Tipo|Un blason rouge avec quatre lettres.|Le T de Fiat, c'est Turin, la ville où elle est née.|1
+ferrari|ferrari-logo.svg|Ferrari|it|1947|Roma;Portofino;F40|Un cheval noir debout, sur un fond jaune.|Le cheval vient d'un aviateur italien, Francesco Baracca.|1
+lamborghini|lamborghini-logo.png|Lamborghini|it|1963|Urus;Huracán;Aventador|Un taureau doré sur un fond noir.|Avant les voitures de sport, elle fabriquait des tracteurs.|1
+maserati|maserati-logo.png|Maserati|it|1914|Ghibli;Grecale|Un trident, la fourche de Neptune.|Il vient d'une fontaine de la ville de Bologne.|0
+alfaromeo|alfa-romeo-logo.svg|Alfa Romeo|it|1910|Giulietta;Giulia;Tonale|Une croix rouge et un serpent dans un rond.|La croix et le serpent sont des symboles de Milan.|1
+abarth|abarth-logo.svg|Abarth|it|1949|595;500e|Un scorpion sur un blason jaune et rouge.|Son créateur, Carlo Abarth, était du signe du Scorpion.|1
+lancia|lancia-logo.png|Lancia|it|1906|Ypsilon;Delta|Un blason bleu avec un volant et une lance.|En italien, lancia veut dire « lance ».|1
+seat|seat-logo.svg|Seat|es|1950|Ibiza;Leon;Ateca|Un S coupé en deux.|Beaucoup de ses modèles portent le nom de villes d'Espagne.|1
+cupra|cupra-logo.svg|Cupra|es|2018|Born;Formentor|Une forme pointue, comme un masque.|Le Formentor porte le nom d'un cap de l'île de Majorque.|1
+skoda|skoda-logo.svg|Skoda|cz|1895|Fabia;Octavia;Enyaq|Une flèche avec des ailes, dans un rond.|L'entreprise a commencé avec des vélos.|1
+volvo|volvo-logo.svg|Volvo|se|1927|XC40;XC60;EX30|Un rond avec une flèche qui monte.|En 1959, elle a inventé la ceinture à trois points, celle de ta voiture.|1
+polestar|polestar-logo.png|Polestar|se|2017|Polestar 2;Polestar 4|Une étoile à quatre pointes.|Son nom veut dire « étoile polaire ».|0
+jaguar|jaguar-logo.svg|Jaguar|gb|1935|F-Pace;E-Type|Un jaguar qui bondit.|La marque a commencé avec des side-cars pour motos.|1
+landrover|land-rover-logo.svg|Land Rover|gb|1948|Defender;Range Rover|Un ovale vert.|Ses premières voitures roulaient surtout dans les champs.|1
+rollsroyce|rolls-royce-logo.svg|Rolls-Royce|gb|1904|Phantom;Ghost|Deux R l'un sur l'autre.|C'est le début des noms de Charles Rolls et Henry Royce.|1
+bentley|bentley-logo.svg|Bentley|gb|1919|Continental;Bentayga|Un B avec deux grandes ailes.|Une Bentley a gagné les 24 Heures du Mans dès 1924.|0
+astonmartin|aston-martin-logo.svg|Aston Martin|gb|1913|DB5;Vantage|De longues ailes ouvertes.|Aston vient d'une colline où elle gagnait des courses.|1
+mg|mg-logo.png|MG|gb|1924|MG4;ZS|Les lettres M et G dans une forme à huit côtés.|MG vient de Morris Garages, un garage d'Oxford.|1
+lotus|lotus-logo.svg|Lotus|gb|1948|Elise;Emira|Un rond jaune et un triangle vert.|Ses voitures sont célèbres parce qu'elles sont très légères.|1
+toyota|toyota-logo.svg|Toyota|jp|1937|Yaris;Corolla;Prius;Aygo|Trois ovales qui se croisent.|La Prius a été la première voiture hybride vendue en grand nombre.|0
+nissan|nissan-logo.svg|Nissan|jp|1933|Micra;Juke;Qashqai;Leaf|Un cercle ouvert, avec le nom au milieu.|La Leaf est l'une des premières voitures électriques vendues partout.|1
+honda|honda-logo.png|Honda|jp|1948|Jazz;Civic|Une lettre H dans un carré arrondi.|Honda fabrique aussi des motos et des tondeuses à gazon.|0
+mazda|mazda-logo.svg|Mazda|jp|1920|Mazda 2;CX-5;MX-5|Un M qui ressemble à des ailes.|Avant les voitures, elle travaillait le liège des bouchons.|1
+suzuki|suzuki-logo.svg|Suzuki|jp|1909|Swift;Jimny;Vitara|Un S rouge, tout en angles.|Au début, elle fabriquait des métiers à tisser.|0
+mitsubishi|mitsubishi-logo.svg|Mitsubishi|jp|1870|Colt;Space Star|Trois losanges rouges.|En japonais, son nom veut dire à peu près « trois diamants ».|0
+subaru|subaru-logo.png|Subaru|jp|1953|Impreza;Forester|Six étoiles sur un fond bleu.|Subaru est le nom japonais d'un groupe d'étoiles, les Pléiades.|0
+lexus|lexus-logo.png|Lexus|jp|1989|UX;NX|Un L dans un ovale.|Cette marque appartient à Toyota.|0
+hyundai|hyundai-logo.svg|Hyundai|kr|1967|i10;i20;Tucson;Kona|Un H penché dans un ovale.|En coréen, son nom veut dire « moderne ».|0
+kia|kia-logo.svg|Kia|kr|1944|Picanto;Niro;Sportage|Trois lettres rouges dans un ovale. Le logo récent est noir.|Kia a commencé par fabriquer des pièces de vélo.|1
+ford|ford-logo.png|Ford|us|1903|Fiesta;Puma;Mustang|Un ovale bleu avec le nom écrit à la main.|La Ford T a été l'une des premières voitures fabriquées à la chaîne.|1
+chevrolet|chevrolet-logo.png|Chevrolet|us|1911|Corvette;Camaro|Une croix dorée, comme un nœud papillon.|Louis Chevrolet, son créateur, était un pilote né en Suisse.|0
+tesla|tesla-logo.svg|Tesla|us|2003|Model 3;Model Y|Un T pointu.|Son nom vient de Nikola Tesla, un savant de l'électricité.|0
+jeep|jeep-logo.svg|Jeep|us|1941|Wrangler;Renegade;Avenger|Quatre lettres simples. À l'avant : sept fentes.|La grille d'une Jeep a sept fentes. Compte-les !|1
+cadillac|cadillac-logo.png|Cadillac|us|1902|Escalade;Lyriq|Un blason fait de petits rectangles.|Son nom vient d'un Français, le fondateur de la ville de Detroit.|0
+byd|byd-logo.svg|BYD|cn|1995|Dolphin;Seal;Atto 3|Trois lettres rouges.|BYD a commencé par fabriquer des piles et des batteries.|1
+leapmotor|leapmotor-logo.png|Leapmotor|cn|2015|T03;C10|Deux formes noires qui se répondent.|C'est une jeune marque de voitures électriques.|0

@@ -19,6 +19,7 @@ import '../widgets/carte_kit.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/equipe.dart';
 import '../widgets/feuilles_kits.dart';
+import '../widgets/permis_riko.dart';
 import 'theme.dart';
 
 /// Une image brute à compresser hors du fil de l'interface.
@@ -207,6 +208,29 @@ Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles
   return doc.save();
 }
 
+/// Le permis de Riko et sa carte magique, à découper : une feuille A4 couchée.
+Future<Uint8List> pdfPermis(BuildContext context, FeuillePermis feuille, {double echelle = 2.4, void Function(double)? avance}) async {
+  final doc = pw.Document(title: 'Le permis de Riko');
+  final image = pw.MemoryImage(await dessiner(context, feuille, tailleDiplome, echelle: echelle, assets: feuille.images));
+  doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
+  avance?.call(1);
+  return doc.save();
+}
+
+/// Un livre dont chaque page A4 est un dessin de l'application : [page] donne ce dessin, ses images et ses octets.
+Future<Uint8List> pdfDePages(BuildContext context, String titre, int total, (Widget, List<String>, List<Uint8List>) Function(int n) page, {void Function(double)? avance}) async {
+  const a4 = Size(595, 842);
+  final doc = pw.Document(title: titre, author: 'L\'école de Riko');
+  for (var n = 0; n < total; n++) {
+    if (!context.mounted) return Uint8List(0);
+    final (w, assets, memoire) = page(n);
+    final image = pw.MemoryImage(await dessiner(context, SizedBox.fromSize(size: a4, child: w), a4, echelle: 2, qualite: 82, assets: assets, memoire: memoire));
+    doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
+    avance?.call((n + 1) / total);
+  }
+  return doc.save();
+}
+
 /// Un ou plusieurs diplômes, un par feuille A4 couchée.
 Future<Uint8List> dessinerDiplome(BuildContext context, FeuilleDiplome d, {double echelle = 2, int qualite = 90}) => dessiner(context, d, tailleDiplome, echelle: echelle, qualite: qualite, assets: ['assets/renardeau/renardeau-${d.pose}.webp', ...d.joueurs]);
 
@@ -258,4 +282,7 @@ abstract final class Sortie {
   static Future<void> Function(Uint8List pdf, String nom, {required bool couche}) imprimer =
       (pdf, nom, {required couche}) async => Printing.layoutPdf(name: nom, format: couche ? PdfPageFormat.a4.landscape : PdfPageFormat.a4, onLayout: (_) => pdf);
   static Future<void> Function(Uint8List pdf, String nom) telecharger = (pdf, nom) async => Printing.sharePdf(bytes: pdf, filename: '$nom.pdf');
+
+  /// Une page d'un PDF, en image, pour la lire à l'écran.
+  static Future<Uint8List> Function(Uint8List pdf, int n) page = (pdf, n) async => (await Printing.raster(pdf, pages: [n], dpi: 130).first).toPng();
 }

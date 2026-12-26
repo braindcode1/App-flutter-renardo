@@ -10,6 +10,11 @@ export const PIECE = { x: 6000, z: 0, sol: 6, large: 8, long: 6.4 };
 export const RAYON = 1950, BORD = 1760, MILIEU = 940, PLACE = 62, PAS = 5;
 /** La bibliothèque de Riko : sur la pelouse de l'Arbre-Livre, entre deux pays (grand-bibliotheque.js). */
 export const BIBLIOTHEQUE = { x: Math.sin(2.42) * 40, z: Math.cos(2.42) * 40, cap: 2.42 };
+/** Le rond-point (rayon du bord, rayon de l'île) et le parking (longueur le long de la route, profondeur). */
+export const ROND = { r: 13, ile: 5.6 }, PARKING = { l: 34, p: 16 };
+/** La place d'un point dans un parking : [le long de la route, vers la route]. */
+export const dansParking = (o, x, z) => { const dx = x - o.x, dz = z - o.z, c = Math.cos(o.cap), s = Math.sin(o.cap); return [dx * c - dz * s, dx * s + dz * c]; };
+export const surParking = (o, a, b) => [o.x + Math.cos(o.cap) * a + Math.sin(o.cap) * b, o.z - Math.sin(o.cap) * a + Math.cos(o.cap) * b];
 const TAU = Math.PI * 2, borne = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lisse = (a, b, x) => { const t = borne((x - a) / (b - a)); return t * t * (3 - 2 * t); }, mix = (a, b, t) => a + (b - a) * t;
 const hasard = (i, j) => { let n = Math.imul(i, 374761393) + Math.imul(j, 668265263) | 0; n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
 export const hacher = hasard;
@@ -137,14 +142,33 @@ export function planifierGrand(villages) {
     return l;
   });
 
+  // ---- les ronds-points : là où la route d'un pays croise la boucle des Pays, puis celle du bord de mer. Placés en dernier : rien d'autre ne bouge.
+  const ronds = PAYS.flatMap((p, i) => [routes[1], routes[2]].map((b, n) => {
+    const r = rayons[i]; let m = null; for (let s = r.L; s > 200; s -= 1.5) { const q = r.sur(s), e = Math.abs(b.lire(q.x, q.z).ecart); if (!m || e < m.e) m = { x: q.x, z: q.z, e, s }; else if (m.e < 6 && e > 40) break; }
+    const o = { x: m.x, z: m.z, pays: p, id: `rond-${p}-${n + 1}`, s: m.s, rayon: r, boucle: b, sb: b.lire(m.x, m.z).s, bout: r.L - m.s < 25 }; (r.ronds ??= []).push(o.s); (b.ronds ??= []).push(o.sb); return o;
+  }));
+  for (const o of ronds) aplanir(o.x, o.z, ROND.r + 1);
+  for (const l of [bords, arrets]) for (let i = l.length - 1; i >= 0; i--) if (ronds.some((o) => Math.hypot(o.x - l[i].x, o.z - l[i].z) < ROND.r + 7)) l.splice(i, 1);
+  // ---- un parking par pays : la place libre au bord d'une route, la plus proche du premier rond-point
+  const parkings = PAYS.map((p, i) => {
+    const o = ronds[i * 2]; let m = null; for (const r of [rayons[i], routes[1], routes[2]]) for (let s = 90; s < r.L - 60; s += 9) for (const c of [-1, 1]) {
+      const q = r.sur(s, c * 17), d = Math.hypot(q.x - o.x, q.z - o.z) + (c > 0 ? 60 : 0); if (d < 45 || (m && d >= m.d) || pays(q.x, q.z) !== p || Math.hypot(q.x, q.z) > RAYON - 110) continue;
+      const coin = (a, b) => r.sur(s + a, c * b); if (![[-20, 26], [0, 26], [20, 26], [-20, 13], [20, 13]].every(([a, b]) => { const k = coin(a, b); return proche(k.x, k.z).d > b - 3.5 && hauteur(k.x, k.z) > 1.8; })) continue;
+      if (plats.some((k) => Math.hypot(k.x - q.x, k.z - q.z) < k.r + 21) || circuits.some((x) => Math.abs(x.lire(q.x, q.z).ecart) < 30) || tousTresors.some((k) => Math.hypot(k.x - q.x, k.z - q.z) < 34) || terre(q.x, q.z) < 20 || Math.abs(Math.sin(r.sur(s + 18).cap - r.sur(s - 18).cap)) > 0.16) continue; const e = r.sur(s); m = { x: q.x, z: q.z, cap: Math.atan2(e.x - q.x, e.z - q.z), pays: p, id: `parking-${p}`, d, route: r, s, cote: c };
+    } if (m) aplanir(m.x, m.z, 19); return m;
+  }).filter(Boolean);
+  /** Le bitume des ronds-points et des parkings : 1 dessus, 0 ailleurs. */
+  const bitume = (x, z) => { for (const o of ronds) if (Math.abs(o.x - x) < 16 && Math.abs(o.z - z) < 16) { const d = Math.hypot(o.x - x, o.z - z); if (d < ROND.r + 1.4) return borne((ROND.r + 1.4 - d) / 1.2); } for (const o of parkings) if (Math.abs(o.x - x) < 26 && Math.abs(o.z - z) < 26) { const [a, b] = dansParking(o, x, z); if (Math.abs(a) < PARKING.l / 2 + 1 && b < 13 && b > -PARKING.p / 2 - 1 && (b < PARKING.p / 2 + 1 || Math.abs(a) < 6)) return 1; } return 0; };
+
   // ---- ce qu'on trouve sur la route
   const pieces = [], turbos = [], boites = [], r = graine(77);
   for (const k of routes) { const c = k.circuit; for (let s = 40, n = 0; s < k.L - 30; s += c ? 62 : 128, n++) { const cote = [0, -1.8, 1.8][n % 3]; if (n % 4 === 2) boites.push(...(c ? [-2.2, 0, 2.2] : [0]).map((e) => k.sur(s, e))); else if (n % (c ? 5 : 9) === 4) turbos.push(k.sur(s, cote)); else for (let i = 0; i < 5; i++) { const q = k.sur(s + i * 3.2, cote + (r() - 0.5) * 0.2); pieces.push([q.x, q.z]); } } }
+  const horsRond = (x, z) => ronds.every((o) => Math.hypot(o.x - x, o.z - z) > ROND.r + 2);
   const plan = {
-    monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, tresors, portes, ballons, quais, ilots: [], entrees,
-    routes, circuits, clairieres, arrets, restos, proche, pays, parts, hauteur, terre, objets: { pieces, turbos, boites, tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
+    ronds, parkings, bitume, monde: 'terre', grand: true, nom: 'Le Grand Monde', rayon: RAYON, rayonFilm: 52, base: 6, mer: 0, vite: 2.5, depart: [0, PLACE + 9], cap: 0, place: [0, 17.5], temple: null, chemins: [], lieux, plats, platsPres, bords, tresors, portes, ballons, quais, ilots: [], entrees,
+    routes, circuits, clairieres, arrets, restos, proche, pays, parts, hauteur, terre, objets: { pieces: pieces.filter((q) => horsRond(...q)), turbos: turbos.filter((q) => horsRond(q.x, q.z)), boites: boites.filter((q) => horsRond(q.x, q.z)), tremplins: [] }, longueur: routes.reduce((t, k) => t + k.L, 0),
     /** Comme dans les autres mondes : moins de 2,6 veut dire « sur la route ». */
-    auChemin: (x, z) => Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),
+    auChemin: (x, z) => bitume(x, z) ? 0 : Math.min(terre(x, z), Math.max(0, proche(x, z).d - 2.6)),
   };
   garde = { cle, plan }; return plan;
 }

@@ -40,9 +40,9 @@ void main() {
     return Progres.charger();
   }
 
-  test('les onze clips ont leur affiche et leurs paroles ; un clip sans film attend derrière le rideau', () {
+  test('les douze clips ont leur affiche et leurs paroles ; un clip sans film attend derrière le rideau', () {
     expect(juke.prets.map((c) => c.id), containsAll(['ecole-de-riko', 'miamonde']));
-    expect(juke.clips.map((c) => c.id), ['ecole-de-riko', 'miamonde', 'c-est-la-rentree', 'joyeux-anniversaire', 'bonne-annee', 'vive-l-hiver', 'vive-le-printemps', 'plouf-c-est-l-ete', 'marche-dans-les-feuilles', 'noel-de-riko', 'un-pas-de-plus']);
+    expect(juke.clips.map((c) => c.id), ['ecole-de-riko', 'miamonde', 'permis-de-riko', 'c-est-la-rentree', 'joyeux-anniversaire', 'bonne-annee', 'vive-l-hiver', 'vive-le-printemps', 'plouf-c-est-l-ete', 'marche-dans-les-feuilles', 'noel-de-riko', 'un-pas-de-plus']);
     for (final c in juke.clips) {
       expect(File(c.image).existsSync(), isTrue, reason: c.id);
       expect(c.paroles, isNotEmpty);

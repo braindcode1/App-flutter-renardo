@@ -398,7 +398,7 @@ void main() {
       expect(f.lengthSync(), value['taille'], reason: key);
       expect('${sha256.convert(f.readAsBytesSync())}', value['sha256'], reason: key);
       expect(images.fold(0, (a, b) => a + b), value['taille'], reason: key);
-      expect(images.length, key.startsWith('perfect-') ? 6 : (key.startsWith('cahier-parents-') ? greaterThan(9) : greaterThan(54)), reason: key);
+      expect(images.length, key.startsWith('perfect-') ? 6 : (key.contains('parents') ? greaterThan(9) : greaterThan(54)), reason: key);
       f.copySync('${dossier.path}/videos-cours/$key-${(value['sha256'] as String).substring(0, 12)}.mp4');
     }
     for (final n in NiveauScolaire.values) {

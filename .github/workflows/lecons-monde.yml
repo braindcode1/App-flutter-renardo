@@ -1,10 +1,10 @@
-# Monte des leçons avec leur prof (tool/lecon-video/lots-profs/monde.txt : « <num> <prof> » par ligne), sur 20 machines.
+# Monte des leçons avec leur prof (tool/lecon-video/lots-profs/monde.txt, ou route.txt pour les leçons 751 à 765 : « <num> <prof> » par ligne), sur 20 machines.
 # Rien n'est mis en ligne : vidéos et images de contrôle restent 90 jours dans les fichiers du calcul.
 name: Leçons du monde
 on:
   push:
-    branches: [claude/cours-programme-6e]
-    paths: [tool/lecon-video/lots-profs/monde.txt]
+    branches: [claude/cours-programme-6e, claude/laughing-pasteur-gtxve2]
+    paths: [tool/lecon-video/lots-profs/monde.txt, tool/lecon-video/lots-profs/route.txt]
 permissions:
   contents: read
 concurrency:
@@ -27,7 +27,7 @@ jobs:
         working-directory: jeux-src
       - name: Monter les leçons de cette part
         run: |
-          awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/lecon-video/lots-profs/monde.txt > /tmp/part.txt
+          awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/lecon-video/lots-profs/${{ github.ref_name == 'claude/laughing-pasteur-gtxve2' && 'route' || 'monde' }}.txt > /tmp/part.txt
           # deux passages : le second ne refait que les leçons ratées
           CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt
           CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt

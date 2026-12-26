@@ -1,0 +1,196 @@
+# Les panneaux du code de la route français, expliqués aux enfants. Lu par creer.py.
+# code officiel|fichier du dessin (paquet @road-signs/fr, d'après Wikimedia Commons)|nom|ce que ça veut dire
+# Textes vérifiés avec l'arrêté du 24 novembre 1967 sur la signalisation des routes. « m » en fin de ligne : à voir souvent en voiture.
+
+= danger
+A1a|A1a|Virage à droite|La route tourne à droite. Le conducteur ralentit avant le virage.|m
+A1b|A1b|Virage à gauche|La route tourne à gauche. Le conducteur ralentit avant le virage.|m
+A1c|A1c|Plusieurs virages, le premier à droite|La route tourne plusieurs fois de suite. Le premier virage est à droite.
+A1d|A1d|Plusieurs virages, le premier à gauche|La route tourne plusieurs fois de suite. Le premier virage est à gauche.
+A2a|A2a|Bosses sur la route|La route monte et descend un peu, comme une petite vague. On ralentit.
+A2b|A2b|Ralentisseur|Une bosse est posée exprès sur la route, pour que tout le monde roule doucement.|m
+A3|A3|La route devient plus étroite|Il y aura moins de place des deux côtés. On ralentit et on se croise doucement.
+A3a|A3a|La route se resserre à droite|Il y aura moins de place du côté droit.
+A3b|A3b|La route se resserre à gauche|Il y aura moins de place du côté gauche.
+A4|A4|Route glissante|Les roues peuvent glisser, surtout avec la pluie. On roule doucement.|m
+A6|France_Road_Sign_A6|Pont mobile|Le pont peut s'ouvrir pour laisser passer les bateaux.
+A7|A7|Passage à niveau avec barrières|Un train peut passer. Les barrières se ferment : on attend, toujours.|m
+A8|A8|Passage à niveau sans barrière|Un train peut passer et il n'y a pas de barrière. On regarde, on écoute.
+A9|A9|Traversée de tramway|Un tramway peut passer. Il freine moins vite qu'une voiture : on le laisse passer.
+A13a|A13a|Attention, enfants|Une école ou un parc est tout près. Le conducteur ralentit et regarde partout.|m
+A13b|A13b|Passage piéton bientôt|Un passage piéton arrive. Le conducteur se prépare à s'arrêter.|m
+A14|A14|Autre danger|Attention, un danger ! Souvent, une petite plaque dit lequel.|m
+A15a1|A15a1|Animaux de la ferme|Des vaches peuvent traverser la route.
+A15a2|A15a2|Moutons|Un troupeau de moutons peut traverser la route.
+A15b|A15b|Animaux sauvages|Un cerf, un chevreuil ou un sanglier peut surgir, surtout le matin et le soir.|m
+A15c|A15c|Cavaliers|Des chevaux et leurs cavaliers peuvent être sur la route.
+A16|A16|Descente dangereuse|La route descend fort. On ralentit et on garde une vitesse basse.
+A17|A17|Feu tricolore bientôt|Un feu arrive. Il peut être rouge : on se prépare à s'arrêter.|m
+A18|A18|On se croise|La route n'est plus à sens unique : des voitures arrivent maintenant en face.
+A19|A19|Chute de pierres|Des pierres peuvent tomber de la montagne, ou être déjà sur la route.
+A20|A20|Bord de l'eau|La route arrive au bord d'une rivière ou d'un port.
+A21|A21|Des cyclistes|Des vélos peuvent traverser ou arriver sur la route. On leur laisse de la place.|m
+A23|A23|Avions bas|Un aéroport est tout près. Un avion peut passer juste au-dessus et faire du bruit.
+A24|A24|Vent fort sur le côté|Le vent peut pousser la voiture. Le conducteur tient bien son volant.
+
+= priorite
+AB1|AB1|Priorité à droite|Au prochain croisement, on laisse passer ceux qui arrivent de la droite.|m
+AB2|AB2|Je suis prioritaire au prochain croisement|Au prochain croisement seulement, les autres doivent me laisser passer.|m
+AB3a|AB3a|Cédez le passage|On ralentit et on laisse passer les autres. On s'arrête si quelqu'un arrive.|m
+AB3b|AB3b|Cédez le passage bientôt|Dans 150 mètres, il faudra laisser passer les autres.
+AB4|AB4|Stop|On s'arrête toujours, même si la route a l'air vide. On regarde, puis on repart.|m
+AB5|AB5|Stop bientôt|Dans 150 mètres, il faudra s'arrêter.
+AB6|AB6|Route prioritaire|Sur cette route, les autres nous laissent passer à chaque croisement.|m
+AB7|AB7|Fin de la route prioritaire|C'est fini : maintenant, il faut de nouveau regarder qui passe en premier.|m
+AB25|France_Road_Sign_AB25|Rond-point bientôt|Un rond-point arrive. On laisse passer ceux qui tournent déjà dedans.|m
+B15|B15|Laisse passer ceux d'en face|Le passage est étroit. Ceux qui arrivent en face passent les premiers.|m
+C18|C18|Tu passes avant ceux d'en face|Le passage est étroit. Ceux d'en face attendent : c'est à nous de passer.|m
+
+= interdiction
+B0|B0|Interdit à tous les véhicules|Aucun véhicule n'a le droit de passer, ni dans un sens, ni dans l'autre.
+B1|B1|Sens interdit|On n'a pas le droit d'entrer par ici : les voitures arrivent en face.|m
+B2a|B2a|Interdit de tourner à gauche|Au prochain croisement, on ne tourne pas à gauche.|m
+B2b|B2b|Interdit de tourner à droite|Au prochain croisement, on ne tourne pas à droite.|m
+B2c|B2c|Interdit de faire demi-tour|On ne peut pas repartir dans l'autre sens.|m
+B3|B3|Interdit de doubler|On reste derrière la voiture de devant.|m
+B3a|B3a|Interdit aux camions de doubler|Les gros camions restent derrière. Les voitures, elles, peuvent doubler.
+B4|B4|Douane|On s'arrête au poste de douane. Le mot est écrit en deux langues.
+B5a|B5a|Halte, gendarmerie|Les gendarmes font un contrôle : on s'arrête.
+B5b|B5b|Halte, police|Les policiers font un contrôle : on s'arrête.
+B5c|B5c2|Halte, péage|On s'arrête pour payer le passage.
+B6a|B6a1|Interdit de stationner|On ne laisse pas sa voiture ici. On peut s'arrêter juste le temps de faire monter quelqu'un.|m
+B6d|B6d|Interdit de s'arrêter|On ne s'arrête pas du tout ici, même une minute.|m
+B7a|B7a|Interdit aux voitures et aux motos|Les véhicules à moteur ne passent pas, sauf les petits cyclomoteurs. Les vélos passent.
+B7b|B7b|Interdit à tous les moteurs|Aucun véhicule à moteur ne passe. Les vélos et les piétons, oui.
+B8|B8|Interdit aux camions|Les camions qui transportent des marchandises ne passent pas.|m
+B9a|B9a|Interdit aux piétons|On ne marche pas ici : c'est trop dangereux à pied.|m
+B9b|B9b|Interdit aux vélos|Les vélos ne passent pas ici.|m
+B9c|B9c|Interdit aux charrettes à cheval|Les véhicules tirés par des animaux ne passent pas.
+B9d|B9d|Interdit aux tracteurs|Les tracteurs et les machines de la ferme ne passent pas.
+B9e|B9e|Interdit aux charrettes à bras|On ne pousse pas de charrette ici.
+B9f|B9f|Interdit aux bus et aux cars|Les bus et les cars ne passent pas.
+B9g|B9g|Interdit aux cyclomoteurs|Les petites mobylettes ne passent pas.
+B9h|B9h|Interdit aux motos|Les motos ne passent pas.
+B9i|B9i|Interdit aux caravanes|Une voiture qui tire une caravane ne passe pas.
+B10a|B10a|Trop long : interdit|Les véhicules plus longs que le nombre écrit ne passent pas.
+B11|B11|Trop large : interdit|Les véhicules plus larges que le nombre écrit ne passent pas.
+B12|B12|Trop haut : interdit|Les véhicules plus hauts que le nombre écrit ne passent pas. Gare au pont !|m
+B13|B13|Trop lourd : interdit|Les véhicules plus lourds que le nombre écrit ne passent pas.
+B13a|B13a|Trop lourd sur deux roues|Il y a une limite de poids pour chaque essieu, la barre qui relie deux roues.
+B14|B14_(50)|Vitesse limitée|On ne roule pas plus vite que le nombre écrit. Ici, 50 kilomètres par heure.|m
+B16|B16|Interdit de klaxonner|On garde le calme. Le klaxon, c'est seulement s'il y a un danger tout de suite.
+B17|B17|Garder de la distance|Il faut laisser au moins 70 mètres avec le véhicule de devant.
+B18a|B18a|Interdit aux produits qui explosent|Les véhicules qui transportent des explosifs ne passent pas.
+B18b|B18b|Interdit aux produits qui salissent l'eau|Les véhicules qui transportent des produits polluants pour l'eau ne passent pas.
+B18c|B18c|Interdit aux produits dangereux|Les camions qui transportent des matières dangereuses ne passent pas.
+B30|B30_(30)|Zone 30|Dans tout le quartier, on roule à 30 au maximum, jusqu'au panneau de fin.|m
+B6b1|B6b1|Zone sans stationnement|Dans tout le quartier, on ne laisse pas sa voiture dans la rue.
+B56|B56|Zone à accès limité|Seuls certains véhicules ont le droit d'entrer dans ce quartier.
+
+= obligation
+B211|B21-1|Tourne à droite tout de suite|On doit aller à droite, juste avant le panneau.
+B212|B21-2|Tourne à gauche tout de suite|On doit aller à gauche, juste avant le panneau.
+B21a1|B21a1|Passe à droite|On contourne l'obstacle par la droite.|m
+B21a2|B21a2|Passe à gauche|On contourne l'obstacle par la gauche.
+B21b|B21b|Va tout droit|Au prochain croisement, on doit aller tout droit.|m
+B21c1|B21c1|Tourne à droite au prochain croisement|Une seule direction possible : à droite.|m
+B21c2|B21c2|Tourne à gauche au prochain croisement|Une seule direction possible : à gauche.|m
+B21d1|B21d1|Tout droit ou à droite|On choisit : tout droit, ou à droite. Jamais à gauche.
+B21d2|B21d2|Tout droit ou à gauche|On choisit : tout droit, ou à gauche. Jamais à droite.
+B21e|B21e|À droite ou à gauche|On choisit un côté. On ne va pas tout droit.
+B22a|B22a|Piste pour les vélos|Les vélos doivent prendre cette piste. Les voitures et les piétons n'y vont pas.|m
+B22b|B22b|Chemin pour les piétons|Les piétons doivent marcher ici. C'est leur chemin.|m
+B22c|B22c|Chemin pour les chevaux|Les cavaliers doivent passer par ce chemin.
+B25|B25_(30)|Vitesse minimale|Il ne faut pas rouler moins vite que le nombre écrit.
+B26|B26|Chaînes obligatoires|Il y a de la neige : on met des chaînes sur les roues.
+B27a|B27a|Voie des bus|Cette voie est réservée aux bus. Les voitures n'y roulent pas.|m
+B27b|B27b|Voie des tramways|Cette voie est réservée aux tramways.
+B58|B58|Équipements d'hiver|En hiver, dans cette région de montagne, il faut des pneus pour la neige ou des chaînes.
+
+= fin
+B31|B31|Fin des interdictions|Les interdictions d'avant sont finies. Les règles habituelles reviennent.|m
+B33|B33_(50)|Fin de la limite de vitesse|La limite écrite est finie. On reprend la vitesse normale de la route.|m
+B35|B35|Fin de l'interdiction de klaxonner|L'interdiction est finie. Mais on klaxonne seulement en cas de danger.
+B51|B51_(30)|Fin de la zone 30|On sort du quartier où l'on roule à 30.|m
+B53|B53|Fin de la zone de rencontre|On sort du quartier où les piétons passent les premiers.
+B55|B55|Fin de l'aire piétonne|On sort du quartier réservé aux piétons.
+B40|B40|Fin de la piste cyclable|La piste obligatoire pour les vélos s'arrête ici.
+B45a|B45a|Fin de la voie des bus|La voie réservée aux bus s'arrête ici.
+B44|B44|Fin des chaînes obligatoires|On peut enlever les chaînes des roues.
+C112|C112|Fin du tunnel|On sort du tunnel. On peut éteindre les feux s'il fait bien jour.
+C108|Voie_express_F_(fin)|Fin de la voie rapide|La route réservée aux véhicules rapides est finie.
+C208|Autoroute_F_(fin)|Fin de l'autoroute|On quitte l'autoroute. On ralentit : la route va changer.|m
+EB20|EB20|Sortie de la ville|On sort de la ville ou du village. Le nom est barré en rouge.|m
+
+= indication
+EB10|EB10|Entrée de la ville|On entre dans une ville ou un village. On roule à 50 au maximum, sauf autre panneau.|m
+C1a|C1a|Parking|On peut garer sa voiture ici.|m
+C12|C12|Sens unique|Toutes les voitures vont dans le même sens. Personne n'arrive en face.|m
+C13a|C13a|Impasse|La rue est fermée au bout. Il faudra faire demi-tour.|m
+C13b|C13b|Impasse à droite|La rue qui part à droite est fermée au bout.
+C13c|C13c|Impasse, sauf pour les piétons|Les voitures sont bloquées au bout, mais on peut passer à pied.
+C13d|C13d|Impasse, sauf à pied et à vélo|Les voitures sont bloquées au bout. Les piétons et les vélos passent.
+C20a|C20a|Passage piéton|C'est ici que les piétons traversent. Les conducteurs les laissent passer.|m
+C20c|C20c|Passage du tramway|C'est ici que le tramway traverse la route.
+B52|B52|Zone de rencontre|Les piétons passent les premiers, même sur la route. On roule à 20 au maximum.|m
+B54|B54|Aire piétonne|La rue est pour les piétons. Les rares véhicules roulent au pas.|m
+C5|C5|Station de taxis|Les taxis attendent leurs clients ici.
+C6|C6|Arrêt de bus|Le bus s'arrête ici.|m
+C8|C8|Place d'arrêt d'urgence|Si la voiture est en panne, on peut s'arrêter ici, loin des autres.
+C111|C111|Entrée d'un tunnel|On entre dans un tunnel. On allume les feux et on ne s'arrête pas.|m
+C107|Voie_express_F|Voie rapide|Route réservée aux véhicules rapides. Pas de piétons, pas de vélos, pas de tracteurs.|m
+C207|Autoroute_F|Autoroute|On roule à 130 au maximum, et à 110 quand il pleut. Jamais de piétons ni de vélos.|m
+C113|C113|Piste cyclable conseillée|Une piste est faite pour les vélos. Ils peuvent la prendre.|m
+C115|C115|Voie verte|Un chemin pour se promener à pied ou à vélo, sans voitures.
+C24a|C24a-2|Un vélo peut arriver en face|La rue est à sens unique pour les voitures, mais pas pour les vélos.
+C24b|C24b|Les voies se séparent|Le panneau montre où va chaque voie. On choisit la bonne avant.
+C26a|C26a|Voie de détresse|Si les freins ne marchent plus, on va dans ce bac de graviers pour s'arrêter.
+C29b|C29b|Voie pour doubler bientôt|Un peu plus loin, il y aura deux voies : on pourra doubler.
+C30|C30|La voie pour doubler s'arrête|Il n'y a plus qu'une voie. On se range l'un derrière l'autre.
+C4a|C4a_(50)|Vitesse conseillée|On conseille de rouler à cette vitesse.
+C62|C62|Ticket de péage|On prend un ticket ici. On paiera à la sortie de l'autoroute.
+C64b|C64b_new|Péage par carte|À ce guichet, on paie avec une carte.
+C64c|C64c1|Péage avec des pièces|À ce guichet, on paie avec des pièces.
+C64d|C64d2|Télépéage|Une petite boîte dans la voiture paie toute seule : la barrière s'ouvre.
+C3|C3|Risque d'incendie|La forêt est sèche. Pas de feu, et on ne jette rien par la fenêtre.
+E39|E39|Bienvenue en France|On entre dans un pays de l'Union européenne : son nom est entouré de douze étoiles.
+SR3a|SR3a|Radar|La vitesse des voitures est contrôlée par un appareil.|m
+
+= service
+CE1|CE1|Poste de secours|Ici, on peut soigner quelqu'un.|m
+CE2a|CE2a|Téléphone d'urgence|Un téléphone pour appeler les secours.|m
+CE4a|CE4a|Camping pour les tentes|On peut planter sa tente ici.
+CE4b|CE4b|Camping pour les caravanes|On peut venir ici avec une caravane.
+CE5a|CE5a|Auberge de jeunesse|Un endroit simple pour dormir pendant un voyage.
+CE5b|CE5b|Chambre d'hôtes ou gîte|On peut dormir chez des gens qui accueillent les voyageurs.
+CE6a|CE6a|Départ de randonnée|Un sentier commence ici. En route, à pied !
+CE6b|CE6b|Départ de ski de fond|Une piste de ski de fond commence ici.
+CE7|CE7|Pique-nique|Des tables pour manger dehors.|m
+CE10|CE10|Embarcadère|On prend un bateau ici, même avec la voiture.
+CE12|CE12|Toilettes|Ouf, il y a des toilettes !|m
+CE14|CE14|Installations pour personnes handicapées|Cet endroit est adapté aux personnes en fauteuil roulant.
+CE15g|CE15g|Essence et recharge|On trouve de l'essence, et des prises pour les voitures électriques.|m
+CE15i|CE15i|Recharge électrique|On branche sa voiture électrique ici.|m
+CE16|CE16|Restaurant|On peut manger un repas.|m
+CE17|CE17|Hôtel|On peut dormir ici.|m
+CE18|CE18|Boissons et en-cas|On peut boire quelque chose et manger un petit en-cas.
+CE19|CE19|Mise à l'eau des bateaux|On peut mettre un petit bateau à l'eau.
+CE20a|CE20a|Téléphérique|Une cabine suspendue monte dans la montagne.
+CE20b|CE20b|Télésiège|On monte dans la montagne sur un siège suspendu.
+CE21|CE21|Point de vue|On s'arrête pour admirer le paysage.
+CE22|CE22|Radio de la route|On écoute cette radio pour savoir s'il y a des bouchons.
+CE23|CE23|Jeux d'enfants|Une aire de jeux ! C'est le moment de se dégourdir les jambes.|m
+CE25|CE25|Distributeur d'argent|On peut retirer des billets.
+CE26|CE26|Gonflage des pneus|On vérifie et on gonfle ses pneus.
+CE28|CE28|Dépannage|On peut faire réparer sa voiture.
+CE29|CE29|Extincteur|Un appareil pour éteindre un début de feu.
+CE30a|CE30a|Sortie de secours|Dans un tunnel, on sort par là s'il y a un danger. Il est toujours vert.|m
+
+= plaque
+M1|M1|Dans 50 mètres|Cette petite plaque dit à quelle distance se trouve ce qui est annoncé au-dessus.
+M2|M2|Sur 50 mètres|Cette petite plaque dit sur quelle longueur la règle est valable.
+M6h|M6h|Sauf personnes handicapées|La place est réservée aux personnes handicapées. On la laisse toujours libre.|m
+M9v2|M9v2|Sauf les vélos|La règle du panneau du dessus ne concerne pas les vélos.|m
+M6a|M6a|Fourrière|Une voiture mal garée ici peut être emportée par une dépanneuse.
+M4p|M4p|Pour les piétons|Le panneau du dessus concerne seulement les piétons.
+M12F|M12F|Les vélos peuvent passer|Au feu rouge, un vélo peut continuer dans ce sens s'il laisse passer tout le monde.

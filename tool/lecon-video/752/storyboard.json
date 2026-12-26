@@ -1,0 +1,270 @@
+{
+ "num": 752,
+ "titre": "Attention, danger !",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-752.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 752",
+   "texte": "Bonjour ! Un triangle au bord rouge ? Le conducteur lève le pied. Devine pourquoi ! C'est parti !",
+   "image": "assets/images/securite/cours-752.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.23,
+     "texte": "Attention, danger !"
+    },
+    {
+     "type": "badge",
+     "au": 2.53,
+     "texte": "Lève le pied !",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un danger arrive",
+   "texte": "Un triangle au bord rouge ? Un danger arrive.",
+   "image": "route-752-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On se prépare",
+   "texte": "Le conducteur ralentit, regarde bien et se prépare.",
+   "image": "assets/images/securite/cours-752.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Je ralentis",
+       0.78
+      ],
+      [
+       "Je regarde",
+       1.5
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un vrai cerf peut sauter une barrière de deux mètres !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🦌",
+     "texte": "Deux mètres de haut"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Deux enfants dessinés ? Une école ou un parc est tout près. Le panneau est posé avant le danger : le conducteur a donc le temps de ralentir.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.34,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏫",
+     "texte": "Une école tout près",
+     "fin": 3.34
+    },
+    {
+     "type": "fait",
+     "au": 3.54,
+     "emoji": "⏱️",
+     "texte": "Posé avant"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Quand il voit un panneau de danger, le conducteur accélère.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Deux enfants dessinés annoncent souvent une école.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Un triangle au bord rouge ? Un danger arrive. Le conducteur ralentit, regarde bien et se prépare.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.86,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-752-2",
+       "texte": "Un danger arrive",
+       "detail": "Lève le pied !",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-752.webp",
+       "texte": "On se prépare",
+       "detail": "Je ralentis, Je regarde",
+       "au": 2.68
+      },
+      {
+       "emoji": "🦌",
+       "texte": "Le savais-tu ?",
+       "detail": "Deux mètres de haut",
+       "au": 4.06
+      },
+      {
+       "emoji": "🏫",
+       "texte": "Et aussi",
+       "detail": "Une école tout près",
+       "au": 5.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-752.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

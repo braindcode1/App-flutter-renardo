@@ -60,6 +60,9 @@ class Chanson {
   static Future<Chanson> noel() async => _toutes['noel'] ??= Chanson('noel-de-riko', 'Ho ho ho, c\'est les vacances !', await _lire('noel-de-riko'), coffre: 91.9, ouverture: 98.2);
 
   /// La chanson d'une fête ou d'une saison ; chacune finit par « Ouvre ta carte ! », où le coffre s'ouvre.
+  /// « Le permis de Riko » : au refrain qui suit le compte à rebours, le feu passe au vert dans le film du permis.
+  static Future<Chanson> permis() async => _toutes['permis'] ??= Chanson('permis-de-riko', 'Le permis de Riko', await _lire('permis-de-riko'), coffre: 0, ouverture: 89.5);
+
   static bool existe(Fete f) => _desFetes.containsKey(f);
   static Future<Chanson> de(Fete f) async {
     final (nom, titre, coffre, ouverture) = _desFetes[f]!;
@@ -117,13 +120,13 @@ class ControleurChoeur extends ControleurScene {
 class LecteurChanson {
   AudioPlayer? _lecteur;
 
-  Future<double> jouer(Chanson c) async {
+  Future<double> jouer(Chanson c, {double depuis = 0}) async {
     if (!Voix.disponible) return 0;
     try {
       await Voix.melanger();
       final l = _lecteur ??= AudioPlayer(playerId: 'chanson');
       await l.setReleaseMode(ReleaseMode.stop);
-      await l.play(AssetSource(c.audio), volume: .9);
+      await l.play(AssetSource(c.audio), volume: .9, position: depuis > 0 ? Duration(milliseconds: (depuis * 1000).round()) : null);
       return await position() ?? 0;
     } catch (_) {
       return 0; // pas de son sur cet appareil : la fête continue

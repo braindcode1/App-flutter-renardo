@@ -1,0 +1,2495 @@
+{
+ "familles": [
+  {
+   "id": "danger",
+   "titre": "Attention, danger",
+   "forme": "Le triangle au bord rouge",
+   "regle": "Il prévient : un danger arrive. On ralentit.",
+   "couleur": "#C0392B"
+  },
+  {
+   "id": "priorite",
+   "titre": "Qui passe en premier ?",
+   "forme": "Des formes à part",
+   "regle": "On les reconnaît même couverts de neige.",
+   "couleur": "#B7791F"
+  },
+  {
+   "id": "interdiction",
+   "titre": "C'est interdit",
+   "forme": "Le rond rouge",
+   "regle": "Il interdit. Ce qui est dessiné, on ne le fait pas.",
+   "couleur": "#A61E1E"
+  },
+  {
+   "id": "obligation",
+   "titre": "C'est obligatoire",
+   "forme": "Le rond bleu",
+   "regle": "Il oblige. On fait ce qui est dessiné.",
+   "couleur": "#1F4FA3"
+  },
+  {
+   "id": "indication",
+   "titre": "Bon à savoir",
+   "forme": "Le carré ou le rectangle",
+   "regle": "Il donne un renseignement utile.",
+   "couleur": "#2864B7"
+  },
+  {
+   "id": "service",
+   "titre": "En chemin",
+   "forme": "Le carré blanc au bord bleu",
+   "regle": "Il montre un endroit utile : manger, dormir, se soigner.",
+   "couleur": "#0E7490"
+  },
+  {
+   "id": "fin",
+   "titre": "C'est fini",
+   "forme": "Une barre en travers",
+   "regle": "La règle d’avant s’arrête ici.",
+   "couleur": "#4A5568"
+  },
+  {
+   "id": "plaque",
+   "titre": "Les petites plaques",
+   "forme": "Sous un panneau",
+   "regle": "Elles précisent le panneau du dessus.",
+   "couleur": "#5B4B8A"
+  }
+ ],
+ "panneaux": [
+  {
+   "id": "a1a",
+   "famille": "danger",
+   "nom": "Virage à droite",
+   "sens": "La route tourne à droite. Le conducteur ralentit avant le virage.",
+   "route": true
+  },
+  {
+   "id": "a1b",
+   "famille": "danger",
+   "nom": "Virage à gauche",
+   "sens": "La route tourne à gauche. Le conducteur ralentit avant le virage.",
+   "route": true
+  },
+  {
+   "id": "a1c",
+   "famille": "danger",
+   "nom": "Plusieurs virages, le premier à droite",
+   "sens": "La route tourne plusieurs fois de suite. Le premier virage est à droite.",
+   "route": false
+  },
+  {
+   "id": "a1d",
+   "famille": "danger",
+   "nom": "Plusieurs virages, le premier à gauche",
+   "sens": "La route tourne plusieurs fois de suite. Le premier virage est à gauche.",
+   "route": false
+  },
+  {
+   "id": "a2a",
+   "famille": "danger",
+   "nom": "Bosses sur la route",
+   "sens": "La route monte et descend un peu, comme une petite vague. On ralentit.",
+   "route": false
+  },
+  {
+   "id": "a2b",
+   "famille": "danger",
+   "nom": "Ralentisseur",
+   "sens": "Une bosse est posée exprès sur la route, pour que tout le monde roule doucement.",
+   "route": true
+  },
+  {
+   "id": "a3",
+   "famille": "danger",
+   "nom": "La route devient plus étroite",
+   "sens": "Il y aura moins de place des deux côtés. On ralentit et on se croise doucement.",
+   "route": false
+  },
+  {
+   "id": "a3a",
+   "famille": "danger",
+   "nom": "La route se resserre à droite",
+   "sens": "Il y aura moins de place du côté droit.",
+   "route": false
+  },
+  {
+   "id": "a3b",
+   "famille": "danger",
+   "nom": "La route se resserre à gauche",
+   "sens": "Il y aura moins de place du côté gauche.",
+   "route": false
+  },
+  {
+   "id": "a4",
+   "famille": "danger",
+   "nom": "Route glissante",
+   "sens": "Les roues peuvent glisser, surtout avec la pluie. On roule doucement.",
+   "route": true
+  },
+  {
+   "id": "a6",
+   "famille": "danger",
+   "nom": "Pont mobile",
+   "sens": "Le pont peut s'ouvrir pour laisser passer les bateaux.",
+   "route": false
+  },
+  {
+   "id": "a7",
+   "famille": "danger",
+   "nom": "Passage à niveau avec barrières",
+   "sens": "Un train peut passer. Les barrières se ferment : on attend, toujours.",
+   "route": true
+  },
+  {
+   "id": "a8",
+   "famille": "danger",
+   "nom": "Passage à niveau sans barrière",
+   "sens": "Un train peut passer et il n'y a pas de barrière. On regarde, on écoute.",
+   "route": false
+  },
+  {
+   "id": "a9",
+   "famille": "danger",
+   "nom": "Traversée de tramway",
+   "sens": "Un tramway peut passer. Il freine moins vite qu'une voiture : on le laisse passer.",
+   "route": false
+  },
+  {
+   "id": "a13a",
+   "famille": "danger",
+   "nom": "Attention, enfants",
+   "sens": "Une école ou un parc est tout près. Le conducteur ralentit et regarde partout.",
+   "route": true
+  },
+  {
+   "id": "a13b",
+   "famille": "danger",
+   "nom": "Passage piéton bientôt",
+   "sens": "Un passage piéton arrive. Le conducteur se prépare à s'arrêter.",
+   "route": true
+  },
+  {
+   "id": "a14",
+   "famille": "danger",
+   "nom": "Autre danger",
+   "sens": "Attention, un danger ! Souvent, une petite plaque dit lequel.",
+   "route": true
+  },
+  {
+   "id": "a15a1",
+   "famille": "danger",
+   "nom": "Animaux de la ferme",
+   "sens": "Des vaches peuvent traverser la route.",
+   "route": false
+  },
+  {
+   "id": "a15a2",
+   "famille": "danger",
+   "nom": "Moutons",
+   "sens": "Un troupeau de moutons peut traverser la route.",
+   "route": false
+  },
+  {
+   "id": "a15b",
+   "famille": "danger",
+   "nom": "Animaux sauvages",
+   "sens": "Un cerf, un chevreuil ou un sanglier peut surgir, surtout le matin et le soir.",
+   "route": true
+  },
+  {
+   "id": "a15c",
+   "famille": "danger",
+   "nom": "Cavaliers",
+   "sens": "Des chevaux et leurs cavaliers peuvent être sur la route.",
+   "route": false
+  },
+  {
+   "id": "a16",
+   "famille": "danger",
+   "nom": "Descente dangereuse",
+   "sens": "La route descend fort. On ralentit et on garde une vitesse basse.",
+   "route": false
+  },
+  {
+   "id": "a17",
+   "famille": "danger",
+   "nom": "Feu tricolore bientôt",
+   "sens": "Un feu arrive. Il peut être rouge : on se prépare à s'arrêter.",
+   "route": true
+  },
+  {
+   "id": "a18",
+   "famille": "danger",
+   "nom": "On se croise",
+   "sens": "La route n'est plus à sens unique : des voitures arrivent maintenant en face.",
+   "route": false
+  },
+  {
+   "id": "a19",
+   "famille": "danger",
+   "nom": "Chute de pierres",
+   "sens": "Des pierres peuvent tomber de la montagne, ou être déjà sur la route.",
+   "route": false
+  },
+  {
+   "id": "a20",
+   "famille": "danger",
+   "nom": "Bord de l'eau",
+   "sens": "La route arrive au bord d'une rivière ou d'un port.",
+   "route": false
+  },
+  {
+   "id": "a21",
+   "famille": "danger",
+   "nom": "Des cyclistes",
+   "sens": "Des vélos peuvent traverser ou arriver sur la route. On leur laisse de la place.",
+   "route": true
+  },
+  {
+   "id": "a23",
+   "famille": "danger",
+   "nom": "Avions bas",
+   "sens": "Un aéroport est tout près. Un avion peut passer juste au-dessus et faire du bruit.",
+   "route": false
+  },
+  {
+   "id": "a24",
+   "famille": "danger",
+   "nom": "Vent fort sur le côté",
+   "sens": "Le vent peut pousser la voiture. Le conducteur tient bien son volant.",
+   "route": false
+  },
+  {
+   "id": "ab1",
+   "famille": "priorite",
+   "nom": "Priorité à droite",
+   "sens": "Au prochain croisement, on laisse passer ceux qui arrivent de la droite.",
+   "route": true
+  },
+  {
+   "id": "ab2",
+   "famille": "priorite",
+   "nom": "Je suis prioritaire au prochain croisement",
+   "sens": "Au prochain croisement seulement, les autres doivent me laisser passer.",
+   "route": true
+  },
+  {
+   "id": "ab3a",
+   "famille": "priorite",
+   "nom": "Cédez le passage",
+   "sens": "On ralentit et on laisse passer les autres. On s'arrête si quelqu'un arrive.",
+   "route": true
+  },
+  {
+   "id": "ab3b",
+   "famille": "priorite",
+   "nom": "Cédez le passage bientôt",
+   "sens": "Dans 150 mètres, il faudra laisser passer les autres.",
+   "route": false
+  },
+  {
+   "id": "ab4",
+   "famille": "priorite",
+   "nom": "Stop",
+   "sens": "On s'arrête toujours, même si la route a l'air vide. On regarde, puis on repart.",
+   "route": true
+  },
+  {
+   "id": "ab5",
+   "famille": "priorite",
+   "nom": "Stop bientôt",
+   "sens": "Dans 150 mètres, il faudra s'arrêter.",
+   "route": false
+  },
+  {
+   "id": "ab6",
+   "famille": "priorite",
+   "nom": "Route prioritaire",
+   "sens": "Sur cette route, les autres nous laissent passer à chaque croisement.",
+   "route": true
+  },
+  {
+   "id": "ab7",
+   "famille": "priorite",
+   "nom": "Fin de la route prioritaire",
+   "sens": "C'est fini : maintenant, il faut de nouveau regarder qui passe en premier.",
+   "route": true
+  },
+  {
+   "id": "ab25",
+   "famille": "priorite",
+   "nom": "Rond-point bientôt",
+   "sens": "Un rond-point arrive. On laisse passer ceux qui tournent déjà dedans.",
+   "route": true
+  },
+  {
+   "id": "b15",
+   "famille": "priorite",
+   "nom": "Laisse passer ceux d'en face",
+   "sens": "Le passage est étroit. Ceux qui arrivent en face passent les premiers.",
+   "route": true
+  },
+  {
+   "id": "c18",
+   "famille": "priorite",
+   "nom": "Tu passes avant ceux d'en face",
+   "sens": "Le passage est étroit. Ceux d'en face attendent : c'est à nous de passer.",
+   "route": true
+  },
+  {
+   "id": "b0",
+   "famille": "interdiction",
+   "nom": "Interdit à tous les véhicules",
+   "sens": "Aucun véhicule n'a le droit de passer, ni dans un sens, ni dans l'autre.",
+   "route": false
+  },
+  {
+   "id": "b1",
+   "famille": "interdiction",
+   "nom": "Sens interdit",
+   "sens": "On n'a pas le droit d'entrer par ici : les voitures arrivent en face.",
+   "route": true
+  },
+  {
+   "id": "b2a",
+   "famille": "interdiction",
+   "nom": "Interdit de tourner à gauche",
+   "sens": "Au prochain croisement, on ne tourne pas à gauche.",
+   "route": true
+  },
+  {
+   "id": "b2b",
+   "famille": "interdiction",
+   "nom": "Interdit de tourner à droite",
+   "sens": "Au prochain croisement, on ne tourne pas à droite.",
+   "route": true
+  },
+  {
+   "id": "b2c",
+   "famille": "interdiction",
+   "nom": "Interdit de faire demi-tour",
+   "sens": "On ne peut pas repartir dans l'autre sens.",
+   "route": true
+  },
+  {
+   "id": "b3",
+   "famille": "interdiction",
+   "nom": "Interdit de doubler",
+   "sens": "On reste derrière la voiture de devant.",
+   "route": true
+  },
+  {
+   "id": "b3a",
+   "famille": "interdiction",
+   "nom": "Interdit aux camions de doubler",
+   "sens": "Les gros camions restent derrière. Les voitures, elles, peuvent doubler.",
+   "route": false
+  },
+  {
+   "id": "b4",
+   "famille": "interdiction",
+   "nom": "Douane",
+   "sens": "On s'arrête au poste de douane. Le mot est écrit en deux langues.",
+   "route": false
+  },
+  {
+   "id": "b5a",
+   "famille": "interdiction",
+   "nom": "Halte, gendarmerie",
+   "sens": "Les gendarmes font un contrôle : on s'arrête.",
+   "route": false
+  },
+  {
+   "id": "b5b",
+   "famille": "interdiction",
+   "nom": "Halte, police",
+   "sens": "Les policiers font un contrôle : on s'arrête.",
+   "route": false
+  },
+  {
+   "id": "b5c",
+   "famille": "interdiction",
+   "nom": "Halte, péage",
+   "sens": "On s'arrête pour payer le passage.",
+   "route": false
+  },
+  {
+   "id": "b6a",
+   "famille": "interdiction",
+   "nom": "Interdit de stationner",
+   "sens": "On ne laisse pas sa voiture ici. On peut s'arrêter juste le temps de faire monter quelqu'un.",
+   "route": true
+  },
+  {
+   "id": "b6d",
+   "famille": "interdiction",
+   "nom": "Interdit de s'arrêter",
+   "sens": "On ne s'arrête pas du tout ici, même une minute.",
+   "route": true
+  },
+  {
+   "id": "b7a",
+   "famille": "interdiction",
+   "nom": "Interdit aux voitures et aux motos",
+   "sens": "Les véhicules à moteur ne passent pas, sauf les petits cyclomoteurs. Les vélos passent.",
+   "route": false
+  },
+  {
+   "id": "b7b",
+   "famille": "interdiction",
+   "nom": "Interdit à tous les moteurs",
+   "sens": "Aucun véhicule à moteur ne passe. Les vélos et les piétons, oui.",
+   "route": false
+  },
+  {
+   "id": "b8",
+   "famille": "interdiction",
+   "nom": "Interdit aux camions",
+   "sens": "Les camions qui transportent des marchandises ne passent pas.",
+   "route": true
+  },
+  {
+   "id": "b9a",
+   "famille": "interdiction",
+   "nom": "Interdit aux piétons",
+   "sens": "On ne marche pas ici : c'est trop dangereux à pied.",
+   "route": true
+  },
+  {
+   "id": "b9b",
+   "famille": "interdiction",
+   "nom": "Interdit aux vélos",
+   "sens": "Les vélos ne passent pas ici.",
+   "route": true
+  },
+  {
+   "id": "b9c",
+   "famille": "interdiction",
+   "nom": "Interdit aux charrettes à cheval",
+   "sens": "Les véhicules tirés par des animaux ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b9d",
+   "famille": "interdiction",
+   "nom": "Interdit aux tracteurs",
+   "sens": "Les tracteurs et les machines de la ferme ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b9e",
+   "famille": "interdiction",
+   "nom": "Interdit aux charrettes à bras",
+   "sens": "On ne pousse pas de charrette ici.",
+   "route": false
+  },
+  {
+   "id": "b9f",
+   "famille": "interdiction",
+   "nom": "Interdit aux bus et aux cars",
+   "sens": "Les bus et les cars ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b9g",
+   "famille": "interdiction",
+   "nom": "Interdit aux cyclomoteurs",
+   "sens": "Les petites mobylettes ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b9h",
+   "famille": "interdiction",
+   "nom": "Interdit aux motos",
+   "sens": "Les motos ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b9i",
+   "famille": "interdiction",
+   "nom": "Interdit aux caravanes",
+   "sens": "Une voiture qui tire une caravane ne passe pas.",
+   "route": false
+  },
+  {
+   "id": "b10a",
+   "famille": "interdiction",
+   "nom": "Trop long : interdit",
+   "sens": "Les véhicules plus longs que le nombre écrit ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b11",
+   "famille": "interdiction",
+   "nom": "Trop large : interdit",
+   "sens": "Les véhicules plus larges que le nombre écrit ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b12",
+   "famille": "interdiction",
+   "nom": "Trop haut : interdit",
+   "sens": "Les véhicules plus hauts que le nombre écrit ne passent pas. Gare au pont !",
+   "route": true
+  },
+  {
+   "id": "b13",
+   "famille": "interdiction",
+   "nom": "Trop lourd : interdit",
+   "sens": "Les véhicules plus lourds que le nombre écrit ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b13a",
+   "famille": "interdiction",
+   "nom": "Trop lourd sur deux roues",
+   "sens": "Il y a une limite de poids pour chaque essieu, la barre qui relie deux roues.",
+   "route": false
+  },
+  {
+   "id": "b14",
+   "famille": "interdiction",
+   "nom": "Vitesse limitée",
+   "sens": "On ne roule pas plus vite que le nombre écrit. Ici, 50 kilomètres par heure.",
+   "route": true
+  },
+  {
+   "id": "b16",
+   "famille": "interdiction",
+   "nom": "Interdit de klaxonner",
+   "sens": "On garde le calme. Le klaxon, c'est seulement s'il y a un danger tout de suite.",
+   "route": false
+  },
+  {
+   "id": "b17",
+   "famille": "interdiction",
+   "nom": "Garder de la distance",
+   "sens": "Il faut laisser au moins 70 mètres avec le véhicule de devant.",
+   "route": false
+  },
+  {
+   "id": "b18a",
+   "famille": "interdiction",
+   "nom": "Interdit aux produits qui explosent",
+   "sens": "Les véhicules qui transportent des explosifs ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b18b",
+   "famille": "interdiction",
+   "nom": "Interdit aux produits qui salissent l'eau",
+   "sens": "Les véhicules qui transportent des produits polluants pour l'eau ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b18c",
+   "famille": "interdiction",
+   "nom": "Interdit aux produits dangereux",
+   "sens": "Les camions qui transportent des matières dangereuses ne passent pas.",
+   "route": false
+  },
+  {
+   "id": "b30",
+   "famille": "interdiction",
+   "nom": "Zone 30",
+   "sens": "Dans tout le quartier, on roule à 30 au maximum, jusqu'au panneau de fin.",
+   "route": true
+  },
+  {
+   "id": "b6b1",
+   "famille": "interdiction",
+   "nom": "Zone sans stationnement",
+   "sens": "Dans tout le quartier, on ne laisse pas sa voiture dans la rue.",
+   "route": false
+  },
+  {
+   "id": "b56",
+   "famille": "interdiction",
+   "nom": "Zone à accès limité",
+   "sens": "Seuls certains véhicules ont le droit d'entrer dans ce quartier.",
+   "route": false
+  },
+  {
+   "id": "b211",
+   "famille": "obligation",
+   "nom": "Tourne à droite tout de suite",
+   "sens": "On doit aller à droite, juste avant le panneau.",
+   "route": false
+  },
+  {
+   "id": "b212",
+   "famille": "obligation",
+   "nom": "Tourne à gauche tout de suite",
+   "sens": "On doit aller à gauche, juste avant le panneau.",
+   "route": false
+  },
+  {
+   "id": "b21a1",
+   "famille": "obligation",
+   "nom": "Passe à droite",
+   "sens": "On contourne l'obstacle par la droite.",
+   "route": true
+  },
+  {
+   "id": "b21a2",
+   "famille": "obligation",
+   "nom": "Passe à gauche",
+   "sens": "On contourne l'obstacle par la gauche.",
+   "route": false
+  },
+  {
+   "id": "b21b",
+   "famille": "obligation",
+   "nom": "Va tout droit",
+   "sens": "Au prochain croisement, on doit aller tout droit.",
+   "route": true
+  },
+  {
+   "id": "b21c1",
+   "famille": "obligation",
+   "nom": "Tourne à droite au prochain croisement",
+   "sens": "Une seule direction possible : à droite.",
+   "route": true
+  },
+  {
+   "id": "b21c2",
+   "famille": "obligation",
+   "nom": "Tourne à gauche au prochain croisement",
+   "sens": "Une seule direction possible : à gauche.",
+   "route": true
+  },
+  {
+   "id": "b21d1",
+   "famille": "obligation",
+   "nom": "Tout droit ou à droite",
+   "sens": "On choisit : tout droit, ou à droite. Jamais à gauche.",
+   "route": false
+  },
+  {
+   "id": "b21d2",
+   "famille": "obligation",
+   "nom": "Tout droit ou à gauche",
+   "sens": "On choisit : tout droit, ou à gauche. Jamais à droite.",
+   "route": false
+  },
+  {
+   "id": "b21e",
+   "famille": "obligation",
+   "nom": "À droite ou à gauche",
+   "sens": "On choisit un côté. On ne va pas tout droit.",
+   "route": false
+  },
+  {
+   "id": "b22a",
+   "famille": "obligation",
+   "nom": "Piste pour les vélos",
+   "sens": "Les vélos doivent prendre cette piste. Les voitures et les piétons n'y vont pas.",
+   "route": true
+  },
+  {
+   "id": "b22b",
+   "famille": "obligation",
+   "nom": "Chemin pour les piétons",
+   "sens": "Les piétons doivent marcher ici. C'est leur chemin.",
+   "route": true
+  },
+  {
+   "id": "b22c",
+   "famille": "obligation",
+   "nom": "Chemin pour les chevaux",
+   "sens": "Les cavaliers doivent passer par ce chemin.",
+   "route": false
+  },
+  {
+   "id": "b25",
+   "famille": "obligation",
+   "nom": "Vitesse minimale",
+   "sens": "Il ne faut pas rouler moins vite que le nombre écrit.",
+   "route": false
+  },
+  {
+   "id": "b26",
+   "famille": "obligation",
+   "nom": "Chaînes obligatoires",
+   "sens": "Il y a de la neige : on met des chaînes sur les roues.",
+   "route": false
+  },
+  {
+   "id": "b27a",
+   "famille": "obligation",
+   "nom": "Voie des bus",
+   "sens": "Cette voie est réservée aux bus. Les voitures n'y roulent pas.",
+   "route": true
+  },
+  {
+   "id": "b27b",
+   "famille": "obligation",
+   "nom": "Voie des tramways",
+   "sens": "Cette voie est réservée aux tramways.",
+   "route": false
+  },
+  {
+   "id": "b58",
+   "famille": "obligation",
+   "nom": "Équipements d'hiver",
+   "sens": "En hiver, dans cette région de montagne, il faut des pneus pour la neige ou des chaînes.",
+   "route": false
+  },
+  {
+   "id": "b31",
+   "famille": "fin",
+   "nom": "Fin des interdictions",
+   "sens": "Les interdictions d'avant sont finies. Les règles habituelles reviennent.",
+   "route": true
+  },
+  {
+   "id": "b33",
+   "famille": "fin",
+   "nom": "Fin de la limite de vitesse",
+   "sens": "La limite écrite est finie. On reprend la vitesse normale de la route.",
+   "route": true
+  },
+  {
+   "id": "b35",
+   "famille": "fin",
+   "nom": "Fin de l'interdiction de klaxonner",
+   "sens": "L'interdiction est finie. Mais on klaxonne seulement en cas de danger.",
+   "route": false
+  },
+  {
+   "id": "b51",
+   "famille": "fin",
+   "nom": "Fin de la zone 30",
+   "sens": "On sort du quartier où l'on roule à 30.",
+   "route": true
+  },
+  {
+   "id": "b53",
+   "famille": "fin",
+   "nom": "Fin de la zone de rencontre",
+   "sens": "On sort du quartier où les piétons passent les premiers.",
+   "route": false
+  },
+  {
+   "id": "b55",
+   "famille": "fin",
+   "nom": "Fin de l'aire piétonne",
+   "sens": "On sort du quartier réservé aux piétons.",
+   "route": false
+  },
+  {
+   "id": "b40",
+   "famille": "fin",
+   "nom": "Fin de la piste cyclable",
+   "sens": "La piste obligatoire pour les vélos s'arrête ici.",
+   "route": false
+  },
+  {
+   "id": "b45a",
+   "famille": "fin",
+   "nom": "Fin de la voie des bus",
+   "sens": "La voie réservée aux bus s'arrête ici.",
+   "route": false
+  },
+  {
+   "id": "b44",
+   "famille": "fin",
+   "nom": "Fin des chaînes obligatoires",
+   "sens": "On peut enlever les chaînes des roues.",
+   "route": false
+  },
+  {
+   "id": "c112",
+   "famille": "fin",
+   "nom": "Fin du tunnel",
+   "sens": "On sort du tunnel. On peut éteindre les feux s'il fait bien jour.",
+   "route": false
+  },
+  {
+   "id": "c108",
+   "famille": "fin",
+   "nom": "Fin de la voie rapide",
+   "sens": "La route réservée aux véhicules rapides est finie.",
+   "route": false
+  },
+  {
+   "id": "c208",
+   "famille": "fin",
+   "nom": "Fin de l'autoroute",
+   "sens": "On quitte l'autoroute. On ralentit : la route va changer.",
+   "route": true
+  },
+  {
+   "id": "eb20",
+   "famille": "fin",
+   "nom": "Sortie de la ville",
+   "sens": "On sort de la ville ou du village. Le nom est barré en rouge.",
+   "route": true
+  },
+  {
+   "id": "eb10",
+   "famille": "indication",
+   "nom": "Entrée de la ville",
+   "sens": "On entre dans une ville ou un village. On roule à 50 au maximum, sauf autre panneau.",
+   "route": true
+  },
+  {
+   "id": "c1a",
+   "famille": "indication",
+   "nom": "Parking",
+   "sens": "On peut garer sa voiture ici.",
+   "route": true
+  },
+  {
+   "id": "c12",
+   "famille": "indication",
+   "nom": "Sens unique",
+   "sens": "Toutes les voitures vont dans le même sens. Personne n'arrive en face.",
+   "route": true
+  },
+  {
+   "id": "c13a",
+   "famille": "indication",
+   "nom": "Impasse",
+   "sens": "La rue est fermée au bout. Il faudra faire demi-tour.",
+   "route": true
+  },
+  {
+   "id": "c13b",
+   "famille": "indication",
+   "nom": "Impasse à droite",
+   "sens": "La rue qui part à droite est fermée au bout.",
+   "route": false
+  },
+  {
+   "id": "c13c",
+   "famille": "indication",
+   "nom": "Impasse, sauf pour les piétons",
+   "sens": "Les voitures sont bloquées au bout, mais on peut passer à pied.",
+   "route": false
+  },
+  {
+   "id": "c13d",
+   "famille": "indication",
+   "nom": "Impasse, sauf à pied et à vélo",
+   "sens": "Les voitures sont bloquées au bout. Les piétons et les vélos passent.",
+   "route": false
+  },
+  {
+   "id": "c20a",
+   "famille": "indication",
+   "nom": "Passage piéton",
+   "sens": "C'est ici que les piétons traversent. Les conducteurs les laissent passer.",
+   "route": true
+  },
+  {
+   "id": "c20c",
+   "famille": "indication",
+   "nom": "Passage du tramway",
+   "sens": "C'est ici que le tramway traverse la route.",
+   "route": false
+  },
+  {
+   "id": "b52",
+   "famille": "indication",
+   "nom": "Zone de rencontre",
+   "sens": "Les piétons passent les premiers, même sur la route. On roule à 20 au maximum.",
+   "route": true
+  },
+  {
+   "id": "b54",
+   "famille": "indication",
+   "nom": "Aire piétonne",
+   "sens": "La rue est pour les piétons. Les rares véhicules roulent au pas.",
+   "route": true
+  },
+  {
+   "id": "c5",
+   "famille": "indication",
+   "nom": "Station de taxis",
+   "sens": "Les taxis attendent leurs clients ici.",
+   "route": false
+  },
+  {
+   "id": "c6",
+   "famille": "indication",
+   "nom": "Arrêt de bus",
+   "sens": "Le bus s'arrête ici.",
+   "route": true
+  },
+  {
+   "id": "c8",
+   "famille": "indication",
+   "nom": "Place d'arrêt d'urgence",
+   "sens": "Si la voiture est en panne, on peut s'arrêter ici, loin des autres.",
+   "route": false
+  },
+  {
+   "id": "c111",
+   "famille": "indication",
+   "nom": "Entrée d'un tunnel",
+   "sens": "On entre dans un tunnel. On allume les feux et on ne s'arrête pas.",
+   "route": true
+  },
+  {
+   "id": "c107",
+   "famille": "indication",
+   "nom": "Voie rapide",
+   "sens": "Route réservée aux véhicules rapides. Pas de piétons, pas de vélos, pas de tracteurs.",
+   "route": true
+  },
+  {
+   "id": "c207",
+   "famille": "indication",
+   "nom": "Autoroute",
+   "sens": "On roule à 130 au maximum, et à 110 quand il pleut. Jamais de piétons ni de vélos.",
+   "route": true
+  },
+  {
+   "id": "c113",
+   "famille": "indication",
+   "nom": "Piste cyclable conseillée",
+   "sens": "Une piste est faite pour les vélos. Ils peuvent la prendre.",
+   "route": true
+  },
+  {
+   "id": "c115",
+   "famille": "indication",
+   "nom": "Voie verte",
+   "sens": "Un chemin pour se promener à pied ou à vélo, sans voitures.",
+   "route": false
+  },
+  {
+   "id": "c24a",
+   "famille": "indication",
+   "nom": "Un vélo peut arriver en face",
+   "sens": "La rue est à sens unique pour les voitures, mais pas pour les vélos.",
+   "route": false
+  },
+  {
+   "id": "c24b",
+   "famille": "indication",
+   "nom": "Les voies se séparent",
+   "sens": "Le panneau montre où va chaque voie. On choisit la bonne avant.",
+   "route": false
+  },
+  {
+   "id": "c26a",
+   "famille": "indication",
+   "nom": "Voie de détresse",
+   "sens": "Si les freins ne marchent plus, on va dans ce bac de graviers pour s'arrêter.",
+   "route": false
+  },
+  {
+   "id": "c29b",
+   "famille": "indication",
+   "nom": "Voie pour doubler bientôt",
+   "sens": "Un peu plus loin, il y aura deux voies : on pourra doubler.",
+   "route": false
+  },
+  {
+   "id": "c30",
+   "famille": "indication",
+   "nom": "La voie pour doubler s'arrête",
+   "sens": "Il n'y a plus qu'une voie. On se range l'un derrière l'autre.",
+   "route": false
+  },
+  {
+   "id": "c4a",
+   "famille": "indication",
+   "nom": "Vitesse conseillée",
+   "sens": "On conseille de rouler à cette vitesse.",
+   "route": false
+  },
+  {
+   "id": "c62",
+   "famille": "indication",
+   "nom": "Ticket de péage",
+   "sens": "On prend un ticket ici. On paiera à la sortie de l'autoroute.",
+   "route": false
+  },
+  {
+   "id": "c64b",
+   "famille": "indication",
+   "nom": "Péage par carte",
+   "sens": "À ce guichet, on paie avec une carte.",
+   "route": false
+  },
+  {
+   "id": "c64c",
+   "famille": "indication",
+   "nom": "Péage avec des pièces",
+   "sens": "À ce guichet, on paie avec des pièces.",
+   "route": false
+  },
+  {
+   "id": "c64d",
+   "famille": "indication",
+   "nom": "Télépéage",
+   "sens": "Une petite boîte dans la voiture paie toute seule : la barrière s'ouvre.",
+   "route": false
+  },
+  {
+   "id": "c3",
+   "famille": "indication",
+   "nom": "Risque d'incendie",
+   "sens": "La forêt est sèche. Pas de feu, et on ne jette rien par la fenêtre.",
+   "route": false
+  },
+  {
+   "id": "e39",
+   "famille": "indication",
+   "nom": "Bienvenue en France",
+   "sens": "On entre dans un pays de l'Union européenne : son nom est entouré de douze étoiles.",
+   "route": false
+  },
+  {
+   "id": "sr3a",
+   "famille": "indication",
+   "nom": "Radar",
+   "sens": "La vitesse des voitures est contrôlée par un appareil.",
+   "route": true
+  },
+  {
+   "id": "ce1",
+   "famille": "service",
+   "nom": "Poste de secours",
+   "sens": "Ici, on peut soigner quelqu'un.",
+   "route": true
+  },
+  {
+   "id": "ce2a",
+   "famille": "service",
+   "nom": "Téléphone d'urgence",
+   "sens": "Un téléphone pour appeler les secours.",
+   "route": true
+  },
+  {
+   "id": "ce4a",
+   "famille": "service",
+   "nom": "Camping pour les tentes",
+   "sens": "On peut planter sa tente ici.",
+   "route": false
+  },
+  {
+   "id": "ce4b",
+   "famille": "service",
+   "nom": "Camping pour les caravanes",
+   "sens": "On peut venir ici avec une caravane.",
+   "route": false
+  },
+  {
+   "id": "ce5a",
+   "famille": "service",
+   "nom": "Auberge de jeunesse",
+   "sens": "Un endroit simple pour dormir pendant un voyage.",
+   "route": false
+  },
+  {
+   "id": "ce5b",
+   "famille": "service",
+   "nom": "Chambre d'hôtes ou gîte",
+   "sens": "On peut dormir chez des gens qui accueillent les voyageurs.",
+   "route": false
+  },
+  {
+   "id": "ce6a",
+   "famille": "service",
+   "nom": "Départ de randonnée",
+   "sens": "Un sentier commence ici. En route, à pied !",
+   "route": false
+  },
+  {
+   "id": "ce6b",
+   "famille": "service",
+   "nom": "Départ de ski de fond",
+   "sens": "Une piste de ski de fond commence ici.",
+   "route": false
+  },
+  {
+   "id": "ce7",
+   "famille": "service",
+   "nom": "Pique-nique",
+   "sens": "Des tables pour manger dehors.",
+   "route": true
+  },
+  {
+   "id": "ce10",
+   "famille": "service",
+   "nom": "Embarcadère",
+   "sens": "On prend un bateau ici, même avec la voiture.",
+   "route": false
+  },
+  {
+   "id": "ce12",
+   "famille": "service",
+   "nom": "Toilettes",
+   "sens": "Ouf, il y a des toilettes !",
+   "route": true
+  },
+  {
+   "id": "ce14",
+   "famille": "service",
+   "nom": "Installations pour personnes handicapées",
+   "sens": "Cet endroit est adapté aux personnes en fauteuil roulant.",
+   "route": false
+  },
+  {
+   "id": "ce15g",
+   "famille": "service",
+   "nom": "Essence et recharge",
+   "sens": "On trouve de l'essence, et des prises pour les voitures électriques.",
+   "route": true
+  },
+  {
+   "id": "ce15i",
+   "famille": "service",
+   "nom": "Recharge électrique",
+   "sens": "On branche sa voiture électrique ici.",
+   "route": true
+  },
+  {
+   "id": "ce16",
+   "famille": "service",
+   "nom": "Restaurant",
+   "sens": "On peut manger un repas.",
+   "route": true
+  },
+  {
+   "id": "ce17",
+   "famille": "service",
+   "nom": "Hôtel",
+   "sens": "On peut dormir ici.",
+   "route": true
+  },
+  {
+   "id": "ce18",
+   "famille": "service",
+   "nom": "Boissons et en-cas",
+   "sens": "On peut boire quelque chose et manger un petit en-cas.",
+   "route": false
+  },
+  {
+   "id": "ce19",
+   "famille": "service",
+   "nom": "Mise à l'eau des bateaux",
+   "sens": "On peut mettre un petit bateau à l'eau.",
+   "route": false
+  },
+  {
+   "id": "ce20a",
+   "famille": "service",
+   "nom": "Téléphérique",
+   "sens": "Une cabine suspendue monte dans la montagne.",
+   "route": false
+  },
+  {
+   "id": "ce20b",
+   "famille": "service",
+   "nom": "Télésiège",
+   "sens": "On monte dans la montagne sur un siège suspendu.",
+   "route": false
+  },
+  {
+   "id": "ce21",
+   "famille": "service",
+   "nom": "Point de vue",
+   "sens": "On s'arrête pour admirer le paysage.",
+   "route": false
+  },
+  {
+   "id": "ce22",
+   "famille": "service",
+   "nom": "Radio de la route",
+   "sens": "On écoute cette radio pour savoir s'il y a des bouchons.",
+   "route": false
+  },
+  {
+   "id": "ce23",
+   "famille": "service",
+   "nom": "Jeux d'enfants",
+   "sens": "Une aire de jeux ! C'est le moment de se dégourdir les jambes.",
+   "route": true
+  },
+  {
+   "id": "ce25",
+   "famille": "service",
+   "nom": "Distributeur d'argent",
+   "sens": "On peut retirer des billets.",
+   "route": false
+  },
+  {
+   "id": "ce26",
+   "famille": "service",
+   "nom": "Gonflage des pneus",
+   "sens": "On vérifie et on gonfle ses pneus.",
+   "route": false
+  },
+  {
+   "id": "ce28",
+   "famille": "service",
+   "nom": "Dépannage",
+   "sens": "On peut faire réparer sa voiture.",
+   "route": false
+  },
+  {
+   "id": "ce29",
+   "famille": "service",
+   "nom": "Extincteur",
+   "sens": "Un appareil pour éteindre un début de feu.",
+   "route": false
+  },
+  {
+   "id": "ce30a",
+   "famille": "service",
+   "nom": "Sortie de secours",
+   "sens": "Dans un tunnel, on sort par là s'il y a un danger. Il est toujours vert.",
+   "route": true
+  },
+  {
+   "id": "m1",
+   "famille": "plaque",
+   "nom": "Dans 50 mètres",
+   "sens": "Cette petite plaque dit à quelle distance se trouve ce qui est annoncé au-dessus.",
+   "route": false
+  },
+  {
+   "id": "m2",
+   "famille": "plaque",
+   "nom": "Sur 50 mètres",
+   "sens": "Cette petite plaque dit sur quelle longueur la règle est valable.",
+   "route": false
+  },
+  {
+   "id": "m6h",
+   "famille": "plaque",
+   "nom": "Sauf personnes handicapées",
+   "sens": "La place est réservée aux personnes handicapées. On la laisse toujours libre.",
+   "route": true
+  },
+  {
+   "id": "m9v2",
+   "famille": "plaque",
+   "nom": "Sauf les vélos",
+   "sens": "La règle du panneau du dessus ne concerne pas les vélos.",
+   "route": true
+  },
+  {
+   "id": "m6a",
+   "famille": "plaque",
+   "nom": "Fourrière",
+   "sens": "Une voiture mal garée ici peut être emportée par une dépanneuse.",
+   "route": false
+  },
+  {
+   "id": "m4p",
+   "famille": "plaque",
+   "nom": "Pour les piétons",
+   "sens": "Le panneau du dessus concerne seulement les piétons.",
+   "route": false
+  },
+  {
+   "id": "m12f",
+   "famille": "plaque",
+   "nom": "Les vélos peuvent passer",
+   "sens": "Au feu rouge, un vélo peut continuer dans ce sens s'il laisse passer tout le monde.",
+   "route": false
+  }
+ ],
+ "marques": [
+  {
+   "id": "renault",
+   "nom": "Renault",
+   "pays": "fr",
+   "terre": "France",
+   "an": 1899,
+   "modeles": [
+    "Twingo",
+    "Clio",
+    "Mégane",
+    "Scénic",
+    "Renault 5"
+   ],
+   "signe": "Un losange fait de deux rubans.",
+   "savais": "La Renault 4 a transporté des familles, des facteurs et même des gendarmes.",
+   "ecrit": false
+  },
+  {
+   "id": "peugeot",
+   "nom": "Peugeot",
+   "pays": "fr",
+   "terre": "France",
+   "an": 1810,
+   "modeles": [
+    "208",
+    "308",
+    "2008",
+    "3008"
+   ],
+   "signe": "Une tête de lion dans un blason.",
+   "savais": "Avant les voitures, Peugeot fabriquait des scies et des moulins à café.",
+   "ecrit": true
+  },
+  {
+   "id": "citroen",
+   "nom": "Citroën",
+   "pays": "fr",
+   "terre": "France",
+   "an": 1919,
+   "modeles": [
+    "C3",
+    "C4",
+    "2 CV",
+    "Berlingo"
+   ],
+   "signe": "Deux chevrons, comme deux toits l'un sur l'autre.",
+   "savais": "Les deux chevrons rappellent les dents d'un engrenage.",
+   "ecrit": false
+  },
+  {
+   "id": "ds",
+   "nom": "DS",
+   "pays": "fr",
+   "terre": "France",
+   "an": 2009,
+   "modeles": [
+    "DS 3",
+    "DS 4",
+    "DS 7"
+   ],
+   "signe": "Les lettres D et S, brillantes comme du métal.",
+   "savais": "Le nom vient de la DS, une voiture célèbre née en 1955.",
+   "ecrit": false
+  },
+  {
+   "id": "alpine",
+   "nom": "Alpine",
+   "pays": "fr",
+   "terre": "France",
+   "an": 1955,
+   "modeles": [
+    "A110",
+    "A290"
+   ],
+   "signe": "Une lettre A penchée, comme une flèche.",
+   "savais": "Son nom vient des Alpes, où elle gagnait des rallyes.",
+   "ecrit": false
+  },
+  {
+   "id": "bugatti",
+   "nom": "Bugatti",
+   "pays": "fr",
+   "terre": "France",
+   "an": 1909,
+   "modeles": [
+    "Chiron",
+    "Veyron"
+   ],
+   "signe": "Un ovale rouge entouré de petites perles.",
+   "savais": "Elle est née en Alsace, à Molsheim.",
+   "ecrit": true
+  },
+  {
+   "id": "dacia",
+   "nom": "Dacia",
+   "pays": "ro",
+   "terre": "Roumanie",
+   "an": 1966,
+   "modeles": [
+    "Sandero",
+    "Duster",
+    "Spring",
+    "Jogger"
+   ],
+   "signe": "Un D et un C qui se touchent, comme un maillon.",
+   "savais": "La Dacie était le nom de la Roumanie au temps des Romains.",
+   "ecrit": true
+  },
+  {
+   "id": "volkswagen",
+   "nom": "Volkswagen",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1937,
+   "modeles": [
+    "Golf",
+    "Polo",
+    "Coccinelle",
+    "Tiguan"
+   ],
+   "signe": "Un V posé sur un W, dans un rond.",
+   "savais": "En allemand, son nom veut dire « la voiture du peuple ».",
+   "ecrit": false
+  },
+  {
+   "id": "audi",
+   "nom": "Audi",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1909,
+   "modeles": [
+    "A1",
+    "A3",
+    "Q3"
+   ],
+   "signe": "Quatre anneaux qui se tiennent.",
+   "savais": "Chaque anneau représente une ancienne marque : elles étaient quatre.",
+   "ecrit": false
+  },
+  {
+   "id": "bmw",
+   "nom": "BMW",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1916,
+   "modeles": [
+    "Série 1",
+    "X1",
+    "i3"
+   ],
+   "signe": "Un rond bleu et blanc, coupé en quatre.",
+   "savais": "Le bleu et le blanc sont les couleurs de la Bavière.",
+   "ecrit": true
+  },
+  {
+   "id": "mercedes",
+   "nom": "Mercedes-Benz",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1926,
+   "modeles": [
+    "Classe A",
+    "Classe C",
+    "Sprinter"
+   ],
+   "signe": "Une étoile à trois branches dans un cercle.",
+   "savais": "Mercedes était le prénom d'une petite fille.",
+   "ecrit": false
+  },
+  {
+   "id": "opel",
+   "nom": "Opel",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1862,
+   "modeles": [
+    "Corsa",
+    "Astra",
+    "Mokka"
+   ],
+   "signe": "Un éclair dans un cercle.",
+   "savais": "Opel a d'abord fabriqué des machines à coudre et des vélos.",
+   "ecrit": false
+  },
+  {
+   "id": "porsche",
+   "nom": "Porsche",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1931,
+   "modeles": [
+    "911",
+    "Cayenne",
+    "Taycan"
+   ],
+   "signe": "Un blason avec un petit cheval noir.",
+   "savais": "Le cheval vient de la ville de Stuttgart.",
+   "ecrit": true
+  },
+  {
+   "id": "smart",
+   "nom": "Smart",
+   "pays": "de",
+   "terre": "Allemagne",
+   "an": 1994,
+   "modeles": [
+    "Fortwo",
+    "Forfour"
+   ],
+   "signe": "Un C gris et une flèche jaune.",
+   "savais": "Deux Smart l'une derrière l'autre tiennent presque sur une seule place.",
+   "ecrit": false
+  },
+  {
+   "id": "mini",
+   "nom": "Mini",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1959,
+   "modeles": [
+    "Cooper",
+    "Countryman"
+   ],
+   "signe": "Un rond avec des ailes.",
+   "savais": "La première Mini mesurait trois mètres de long.",
+   "ecrit": true
+  },
+  {
+   "id": "fiat",
+   "nom": "Fiat",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1899,
+   "modeles": [
+    "500",
+    "Panda",
+    "Tipo"
+   ],
+   "signe": "Un blason rouge avec quatre lettres.",
+   "savais": "Le T de Fiat, c'est Turin, la ville où elle est née.",
+   "ecrit": true
+  },
+  {
+   "id": "ferrari",
+   "nom": "Ferrari",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1947,
+   "modeles": [
+    "Roma",
+    "Portofino",
+    "F40"
+   ],
+   "signe": "Un cheval noir debout, sur un fond jaune.",
+   "savais": "Le cheval vient d'un aviateur italien, Francesco Baracca.",
+   "ecrit": true
+  },
+  {
+   "id": "lamborghini",
+   "nom": "Lamborghini",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1963,
+   "modeles": [
+    "Urus",
+    "Huracán",
+    "Aventador"
+   ],
+   "signe": "Un taureau doré sur un fond noir.",
+   "savais": "Avant les voitures de sport, elle fabriquait des tracteurs.",
+   "ecrit": true
+  },
+  {
+   "id": "maserati",
+   "nom": "Maserati",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1914,
+   "modeles": [
+    "Ghibli",
+    "Grecale"
+   ],
+   "signe": "Un trident, la fourche de Neptune.",
+   "savais": "Il vient d'une fontaine de la ville de Bologne.",
+   "ecrit": false
+  },
+  {
+   "id": "alfaromeo",
+   "nom": "Alfa Romeo",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1910,
+   "modeles": [
+    "Giulietta",
+    "Giulia",
+    "Tonale"
+   ],
+   "signe": "Une croix rouge et un serpent dans un rond.",
+   "savais": "La croix et le serpent sont des symboles de Milan.",
+   "ecrit": true
+  },
+  {
+   "id": "abarth",
+   "nom": "Abarth",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1949,
+   "modeles": [
+    "595",
+    "500e"
+   ],
+   "signe": "Un scorpion sur un blason jaune et rouge.",
+   "savais": "Son créateur, Carlo Abarth, était du signe du Scorpion.",
+   "ecrit": true
+  },
+  {
+   "id": "lancia",
+   "nom": "Lancia",
+   "pays": "it",
+   "terre": "Italie",
+   "an": 1906,
+   "modeles": [
+    "Ypsilon",
+    "Delta"
+   ],
+   "signe": "Un blason bleu avec un volant et une lance.",
+   "savais": "En italien, lancia veut dire « lance ».",
+   "ecrit": true
+  },
+  {
+   "id": "seat",
+   "nom": "Seat",
+   "pays": "es",
+   "terre": "Espagne",
+   "an": 1950,
+   "modeles": [
+    "Ibiza",
+    "Leon",
+    "Ateca"
+   ],
+   "signe": "Un S coupé en deux.",
+   "savais": "Beaucoup de ses modèles portent le nom de villes d'Espagne.",
+   "ecrit": true
+  },
+  {
+   "id": "cupra",
+   "nom": "Cupra",
+   "pays": "es",
+   "terre": "Espagne",
+   "an": 2018,
+   "modeles": [
+    "Born",
+    "Formentor"
+   ],
+   "signe": "Une forme pointue, comme un masque.",
+   "savais": "Le Formentor porte le nom d'un cap de l'île de Majorque.",
+   "ecrit": true
+  },
+  {
+   "id": "skoda",
+   "nom": "Skoda",
+   "pays": "cz",
+   "terre": "Tchéquie",
+   "an": 1895,
+   "modeles": [
+    "Fabia",
+    "Octavia",
+    "Enyaq"
+   ],
+   "signe": "Une flèche avec des ailes, dans un rond.",
+   "savais": "L'entreprise a commencé avec des vélos.",
+   "ecrit": true
+  },
+  {
+   "id": "volvo",
+   "nom": "Volvo",
+   "pays": "se",
+   "terre": "Suède",
+   "an": 1927,
+   "modeles": [
+    "XC40",
+    "XC60",
+    "EX30"
+   ],
+   "signe": "Un rond avec une flèche qui monte.",
+   "savais": "En 1959, elle a inventé la ceinture à trois points, celle de ta voiture.",
+   "ecrit": true
+  },
+  {
+   "id": "polestar",
+   "nom": "Polestar",
+   "pays": "se",
+   "terre": "Suède",
+   "an": 2017,
+   "modeles": [
+    "Polestar 2",
+    "Polestar 4"
+   ],
+   "signe": "Une étoile à quatre pointes.",
+   "savais": "Son nom veut dire « étoile polaire ».",
+   "ecrit": false
+  },
+  {
+   "id": "jaguar",
+   "nom": "Jaguar",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1935,
+   "modeles": [
+    "F-Pace",
+    "E-Type"
+   ],
+   "signe": "Un jaguar qui bondit.",
+   "savais": "La marque a commencé avec des side-cars pour motos.",
+   "ecrit": true
+  },
+  {
+   "id": "landrover",
+   "nom": "Land Rover",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1948,
+   "modeles": [
+    "Defender",
+    "Range Rover"
+   ],
+   "signe": "Un ovale vert.",
+   "savais": "Ses premières voitures roulaient surtout dans les champs.",
+   "ecrit": true
+  },
+  {
+   "id": "rollsroyce",
+   "nom": "Rolls-Royce",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1904,
+   "modeles": [
+    "Phantom",
+    "Ghost"
+   ],
+   "signe": "Deux R l'un sur l'autre.",
+   "savais": "C'est le début des noms de Charles Rolls et Henry Royce.",
+   "ecrit": true
+  },
+  {
+   "id": "bentley",
+   "nom": "Bentley",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1919,
+   "modeles": [
+    "Continental",
+    "Bentayga"
+   ],
+   "signe": "Un B avec deux grandes ailes.",
+   "savais": "Une Bentley a gagné les 24 Heures du Mans dès 1924.",
+   "ecrit": false
+  },
+  {
+   "id": "astonmartin",
+   "nom": "Aston Martin",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1913,
+   "modeles": [
+    "DB5",
+    "Vantage"
+   ],
+   "signe": "De longues ailes ouvertes.",
+   "savais": "Aston vient d'une colline où elle gagnait des courses.",
+   "ecrit": true
+  },
+  {
+   "id": "mg",
+   "nom": "MG",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1924,
+   "modeles": [
+    "MG4",
+    "ZS"
+   ],
+   "signe": "Les lettres M et G dans une forme à huit côtés.",
+   "savais": "MG vient de Morris Garages, un garage d'Oxford.",
+   "ecrit": true
+  },
+  {
+   "id": "lotus",
+   "nom": "Lotus",
+   "pays": "gb",
+   "terre": "Royaume-Uni",
+   "an": 1948,
+   "modeles": [
+    "Elise",
+    "Emira"
+   ],
+   "signe": "Un rond jaune et un triangle vert.",
+   "savais": "Ses voitures sont célèbres parce qu'elles sont très légères.",
+   "ecrit": true
+  },
+  {
+   "id": "toyota",
+   "nom": "Toyota",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1937,
+   "modeles": [
+    "Yaris",
+    "Corolla",
+    "Prius",
+    "Aygo"
+   ],
+   "signe": "Trois ovales qui se croisent.",
+   "savais": "La Prius a été la première voiture hybride vendue en grand nombre.",
+   "ecrit": false
+  },
+  {
+   "id": "nissan",
+   "nom": "Nissan",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1933,
+   "modeles": [
+    "Micra",
+    "Juke",
+    "Qashqai",
+    "Leaf"
+   ],
+   "signe": "Un cercle ouvert, avec le nom au milieu.",
+   "savais": "La Leaf est l'une des premières voitures électriques vendues partout.",
+   "ecrit": true
+  },
+  {
+   "id": "honda",
+   "nom": "Honda",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1948,
+   "modeles": [
+    "Jazz",
+    "Civic"
+   ],
+   "signe": "Une lettre H dans un carré arrondi.",
+   "savais": "Honda fabrique aussi des motos et des tondeuses à gazon.",
+   "ecrit": false
+  },
+  {
+   "id": "mazda",
+   "nom": "Mazda",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1920,
+   "modeles": [
+    "Mazda 2",
+    "CX-5",
+    "MX-5"
+   ],
+   "signe": "Un M qui ressemble à des ailes.",
+   "savais": "Avant les voitures, elle travaillait le liège des bouchons.",
+   "ecrit": true
+  },
+  {
+   "id": "suzuki",
+   "nom": "Suzuki",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1909,
+   "modeles": [
+    "Swift",
+    "Jimny",
+    "Vitara"
+   ],
+   "signe": "Un S rouge, tout en angles.",
+   "savais": "Au début, elle fabriquait des métiers à tisser.",
+   "ecrit": false
+  },
+  {
+   "id": "mitsubishi",
+   "nom": "Mitsubishi",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1870,
+   "modeles": [
+    "Colt",
+    "Space Star"
+   ],
+   "signe": "Trois losanges rouges.",
+   "savais": "En japonais, son nom veut dire à peu près « trois diamants ».",
+   "ecrit": false
+  },
+  {
+   "id": "subaru",
+   "nom": "Subaru",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1953,
+   "modeles": [
+    "Impreza",
+    "Forester"
+   ],
+   "signe": "Six étoiles sur un fond bleu.",
+   "savais": "Subaru est le nom japonais d'un groupe d'étoiles, les Pléiades.",
+   "ecrit": false
+  },
+  {
+   "id": "lexus",
+   "nom": "Lexus",
+   "pays": "jp",
+   "terre": "Japon",
+   "an": 1989,
+   "modeles": [
+    "UX",
+    "NX"
+   ],
+   "signe": "Un L dans un ovale.",
+   "savais": "Cette marque appartient à Toyota.",
+   "ecrit": false
+  },
+  {
+   "id": "hyundai",
+   "nom": "Hyundai",
+   "pays": "kr",
+   "terre": "Corée du Sud",
+   "an": 1967,
+   "modeles": [
+    "i10",
+    "i20",
+    "Tucson",
+    "Kona"
+   ],
+   "signe": "Un H penché dans un ovale.",
+   "savais": "En coréen, son nom veut dire « moderne ».",
+   "ecrit": false
+  },
+  {
+   "id": "kia",
+   "nom": "Kia",
+   "pays": "kr",
+   "terre": "Corée du Sud",
+   "an": 1944,
+   "modeles": [
+    "Picanto",
+    "Niro",
+    "Sportage"
+   ],
+   "signe": "Trois lettres rouges dans un ovale. Le logo récent est noir.",
+   "savais": "Kia a commencé par fabriquer des pièces de vélo.",
+   "ecrit": true
+  },
+  {
+   "id": "ford",
+   "nom": "Ford",
+   "pays": "us",
+   "terre": "États-Unis",
+   "an": 1903,
+   "modeles": [
+    "Fiesta",
+    "Puma",
+    "Mustang"
+   ],
+   "signe": "Un ovale bleu avec le nom écrit à la main.",
+   "savais": "La Ford T a été l'une des premières voitures fabriquées à la chaîne.",
+   "ecrit": true
+  },
+  {
+   "id": "chevrolet",
+   "nom": "Chevrolet",
+   "pays": "us",
+   "terre": "États-Unis",
+   "an": 1911,
+   "modeles": [
+    "Corvette",
+    "Camaro"
+   ],
+   "signe": "Une croix dorée, comme un nœud papillon.",
+   "savais": "Louis Chevrolet, son créateur, était un pilote né en Suisse.",
+   "ecrit": false
+  },
+  {
+   "id": "tesla",
+   "nom": "Tesla",
+   "pays": "us",
+   "terre": "États-Unis",
+   "an": 2003,
+   "modeles": [
+    "Model 3",
+    "Model Y"
+   ],
+   "signe": "Un T pointu.",
+   "savais": "Son nom vient de Nikola Tesla, un savant de l'électricité.",
+   "ecrit": false
+  },
+  {
+   "id": "jeep",
+   "nom": "Jeep",
+   "pays": "us",
+   "terre": "États-Unis",
+   "an": 1941,
+   "modeles": [
+    "Wrangler",
+    "Renegade",
+    "Avenger"
+   ],
+   "signe": "Quatre lettres simples. À l'avant : sept fentes.",
+   "savais": "La grille d'une Jeep a sept fentes. Compte-les !",
+   "ecrit": true
+  },
+  {
+   "id": "cadillac",
+   "nom": "Cadillac",
+   "pays": "us",
+   "terre": "États-Unis",
+   "an": 1902,
+   "modeles": [
+    "Escalade",
+    "Lyriq"
+   ],
+   "signe": "Un blason fait de petits rectangles.",
+   "savais": "Son nom vient d'un Français, le fondateur de la ville de Detroit.",
+   "ecrit": false
+  },
+  {
+   "id": "byd",
+   "nom": "BYD",
+   "pays": "cn",
+   "terre": "Chine",
+   "an": 1995,
+   "modeles": [
+    "Dolphin",
+    "Seal",
+    "Atto 3"
+   ],
+   "signe": "Trois lettres rouges.",
+   "savais": "BYD a commencé par fabriquer des piles et des batteries.",
+   "ecrit": true
+  },
+  {
+   "id": "leapmotor",
+   "nom": "Leapmotor",
+   "pays": "cn",
+   "terre": "Chine",
+   "an": 2015,
+   "modeles": [
+    "T03",
+    "C10"
+   ],
+   "signe": "Deux formes noires qui se répondent.",
+   "savais": "C'est une jeune marque de voitures électriques.",
+   "ecrit": false
+  }
+ ],
+ "questions": [
+  {
+   "theme": "feux",
+   "q": "Le feu est rouge. Que fait le conducteur ?",
+   "choix": [
+    "Il s'arrête",
+    "Il ralentit et passe",
+    "Il klaxonne"
+   ],
+   "explication": "Au rouge, on s'arrête avant la ligne et on attend le vert.",
+   "feu": "rouge"
+  },
+  {
+   "theme": "feux",
+   "q": "Le feu passe à l'orange. Que fait le conducteur ?",
+   "choix": [
+    "Il s'arrête s'il peut le faire sans danger",
+    "Il accélère pour passer",
+    "Il fait demi-tour"
+   ],
+   "explication": "L'orange veut dire « arrête-toi », sauf si on est déjà trop près pour freiner sans danger.",
+   "feu": "orange"
+  },
+  {
+   "theme": "feux",
+   "q": "Le feu est vert. Que fait le conducteur ?",
+   "choix": [
+    "Il regarde, puis il passe",
+    "Il fonce sans regarder",
+    "Il s'arrête"
+   ],
+   "explication": "Au vert, on peut passer. Mais on vérifie d'abord que la route est libre.",
+   "feu": "vert"
+  },
+  {
+   "theme": "feux",
+   "q": "Le petit bonhomme est rouge. Aucune voiture n'arrive. Que fais-tu ?",
+   "choix": [
+    "J'attends le bonhomme vert",
+    "Je traverse en courant",
+    "Je traverse en marchant"
+   ],
+   "explication": "Une voiture peut arriver très vite. On attend toujours le bonhomme vert.",
+   "image": "code-pieton-rouge"
+  },
+  {
+   "theme": "feux",
+   "q": "Le petit bonhomme est vert. Que fais-tu ?",
+   "choix": [
+    "Je regarde des deux côtés, puis je traverse",
+    "Je traverse sans regarder",
+    "Je m'assois au bord"
+   ],
+   "explication": "Même au vert, on vérifie que les voitures sont bien arrêtées.",
+   "image": "code-pieton-vert"
+  },
+  {
+   "theme": "priorite",
+   "q": "Il n'y a personne au stop. Que fait le conducteur ?",
+   "choix": [
+    "Il s'arrête quand même",
+    "Il ralentit seulement",
+    "Il passe vite"
+   ],
+   "explication": "Au stop, on s'arrête toujours. Les roues ne tournent plus du tout.",
+   "panneau": "ab4"
+  },
+  {
+   "theme": "priorite",
+   "q": "Que veut dire ce panneau ?",
+   "choix": [
+    "Je laisse passer les autres",
+    "Les autres me laissent passer",
+    "Je dois toujours m'arrêter"
+   ],
+   "explication": "On cède le passage. On s'arrête seulement si quelqu'un arrive.",
+   "panneau": "ab3a"
+  },
+  {
+   "theme": "priorite",
+   "q": "À ce croisement, qui passe en premier ?",
+   "choix": [
+    "Celui qui arrive de la droite",
+    "Celui qui arrive de la gauche",
+    "La plus grosse voiture"
+   ],
+   "explication": "C'est la priorité à droite.",
+   "panneau": "ab1"
+  },
+  {
+   "theme": "priorite",
+   "q": "Sur cette route, qui laisse passer les autres ?",
+   "choix": [
+    "Ceux qui arrivent des autres rues",
+    "Nous, à chaque croisement",
+    "Personne"
+   ],
+   "explication": "Le losange jaune veut dire : route prioritaire.",
+   "panneau": "ab6"
+  },
+  {
+   "theme": "priorite",
+   "q": "Avant d'entrer dans le rond-point, que fait le conducteur ?",
+   "choix": [
+    "Il laisse passer ceux qui sont déjà dedans",
+    "Il entre sans ralentir",
+    "Il tourne vers la gauche"
+   ],
+   "explication": "Avec ce panneau, ceux qui tournent dans le rond-point passent d'abord.",
+   "panneau": "ab25"
+  },
+  {
+   "theme": "priorite",
+   "q": "Un camion de pompiers arrive avec sa sirène. Que fait le conducteur ?",
+   "choix": [
+    "Il se range pour le laisser passer",
+    "Il roule devant lui",
+    "Il le double"
+   ],
+   "explication": "Les secours sont pressés : tout le monde leur laisse le passage.",
+   "image": "code-pompiers"
+  },
+  {
+   "theme": "priorite",
+   "q": "Le passage est étroit. Qui passe en premier ?",
+   "choix": [
+    "Ceux qui arrivent en face",
+    "Nous",
+    "Le plus rapide"
+   ],
+   "explication": "La flèche rouge, c'est nous : on attend.",
+   "panneau": "b15"
+  },
+  {
+   "theme": "priorite",
+   "q": "Le passage est étroit. Qui passe en premier ?",
+   "choix": [
+    "Nous",
+    "Ceux qui arrivent en face",
+    "Personne"
+   ],
+   "explication": "La flèche blanche, c'est nous : on passe d'abord. On reste prudent.",
+   "panneau": "c18"
+  },
+  {
+   "theme": "pieton",
+   "q": "Un enfant attend pour traverser ici. Que fait le conducteur ?",
+   "choix": [
+    "Il s'arrête et le laisse passer",
+    "Il klaxonne",
+    "Il accélère"
+   ],
+   "explication": "Un piéton qui commence à traverser, ou qui montre qu'il veut traverser, passe en premier.",
+   "panneau": "c20a"
+  },
+  {
+   "theme": "pieton",
+   "q": "Où marches-tu dans la rue ?",
+   "choix": [
+    "Sur le trottoir, loin du bord",
+    "Au bord du trottoir",
+    "Sur la route"
+   ],
+   "explication": "Les voitures passent tout près du bord. On marche du côté des maisons.",
+   "image": "code-trottoir"
+  },
+  {
+   "theme": "pieton",
+   "q": "Ton ballon roule sur la route. Que fais-tu ?",
+   "choix": [
+    "Je m'arrête et j'appelle un adulte",
+    "Je cours le chercher",
+    "Je rampe sous les voitures"
+   ],
+   "explication": "Un ballon se remplace. Toi, non !",
+   "image": "code-ballon"
+  },
+  {
+   "theme": "pieton",
+   "q": "Pourquoi est-ce dangereux de traverser entre deux voitures garées ?",
+   "choix": [
+    "Les conducteurs ne me voient pas",
+    "Je peux salir mes habits",
+    "C'est trop long"
+   ],
+   "explication": "Un enfant est plus petit qu'une voiture. Il est caché.",
+   "image": "code-voitures-garees"
+  },
+  {
+   "theme": "pieton",
+   "q": "Dans cette zone, qui passe en premier ?",
+   "choix": [
+    "Les piétons",
+    "Les voitures",
+    "Les motos"
+   ],
+   "explication": "C'est une zone de rencontre. Les voitures roulent à 20 au maximum.",
+   "panneau": "b52"
+  },
+  {
+   "theme": "pieton",
+   "q": "Il fait nuit. Comment te faire voir ?",
+   "choix": [
+    "Avec des habits clairs et un gilet qui brille",
+    "Avec un manteau noir",
+    "En criant"
+   ],
+   "explication": "Les bandes qui brillent renvoient la lumière des phares.",
+   "image": "code-nuit-pieton"
+  },
+  {
+   "theme": "velo",
+   "q": "Jusqu'à quel âge le casque est-il obligatoire à vélo ?",
+   "choix": [
+    "Jusqu'à 12 ans",
+    "Jusqu'à 4 ans",
+    "Il n'est jamais obligatoire"
+   ],
+   "explication": "Avant 12 ans, le casque est obligatoire. Après, il protège toujours aussi bien !",
+   "image": "code-casque-velo"
+  },
+  {
+   "theme": "velo",
+   "q": "Qui doit rouler ici ?",
+   "choix": [
+    "Les vélos",
+    "Les voitures",
+    "Les piétons"
+   ],
+   "explication": "Le rond bleu avec un vélo : c'est une piste obligatoire pour les cyclistes.",
+   "panneau": "b22a"
+  },
+  {
+   "theme": "velo",
+   "q": "À vélo, tu veux tourner à gauche. Que fais-tu ?",
+   "choix": [
+    "Je regarde derrière et je tends le bras gauche",
+    "Je tourne tout de suite",
+    "Je ferme les yeux"
+   ],
+   "explication": "On prévient les autres avec le bras, puis on tourne quand c'est libre.",
+   "image": "code-tourner-velo"
+  },
+  {
+   "theme": "velo",
+   "q": "Qui a le droit de rouler à vélo sur le trottoir ?",
+   "choix": [
+    "Les enfants de moins de 8 ans, doucement",
+    "Tout le monde",
+    "Les motos"
+   ],
+   "explication": "Avant 8 ans, c'est permis si on roule au pas et si on laisse passer les piétons.",
+   "image": "code-enfant-velo-trottoir"
+  },
+  {
+   "theme": "velo",
+   "q": "À vélo, peut-on mettre des écouteurs ?",
+   "choix": [
+    "Non, c'est interdit",
+    "Oui, si la musique est douce",
+    "Oui, sur la route"
+   ],
+   "explication": "Il faut entendre ce qui arrive. Les écouteurs sont interdits à vélo et en voiture pour le conducteur.",
+   "image": "code-casque-audio"
+  },
+  {
+   "theme": "voiture",
+   "q": "Qui doit attacher sa ceinture en voiture ?",
+   "choix": [
+    "Tout le monde, devant et derrière",
+    "Seulement le conducteur",
+    "Seulement les enfants"
+   ],
+   "explication": "Chaque personne a sa place et sa ceinture, même pour un petit trajet.",
+   "image": "code-ceinture"
+  },
+  {
+   "theme": "voiture",
+   "q": "Jusqu'à quel âge faut-il un siège adapté ou un rehausseur ?",
+   "choix": [
+    "Jusqu'à 10 ans",
+    "Jusqu'à 3 ans",
+    "Jusqu'à 18 ans"
+   ],
+   "explication": "La ceinture est faite pour les grands. Le siège te met à la bonne hauteur.",
+   "image": "code-rehausseur"
+  },
+  {
+   "theme": "voiture",
+   "q": "De quel côté descends-tu de la voiture ?",
+   "choix": [
+    "Du côté du trottoir",
+    "Du côté de la route",
+    "Par la fenêtre"
+   ],
+   "explication": "Côté route, une voiture ou un vélo peut arriver.",
+   "image": "code-portiere"
+  },
+  {
+   "theme": "voiture",
+   "q": "Le téléphone du conducteur sonne. Que fait-il ?",
+   "choix": [
+    "Il ne répond pas et garde les yeux sur la route",
+    "Il répond en conduisant",
+    "Il lit le message"
+   ],
+   "explication": "Tenir son téléphone en conduisant est interdit. On répond quand on est garé.",
+   "image": "code-telephone"
+  },
+  {
+   "theme": "voiture",
+   "q": "Le voyage est long. Quand faut-il faire une pause ?",
+   "choix": [
+    "Au moins toutes les deux heures",
+    "Jamais",
+    "Seulement à l'arrivée"
+   ],
+   "explication": "Un conducteur fatigué réagit moins vite. Une pause fait du bien à tous.",
+   "image": "code-pause"
+  },
+  {
+   "theme": "voiture",
+   "q": "Pourquoi parler doucement en voiture ?",
+   "choix": [
+    "Pour aider le conducteur à bien regarder la route",
+    "Pour écouter les oiseaux",
+    "Pour dormir"
+   ],
+   "explication": "Conduire demande beaucoup d'attention. Les passagers aident en restant calmes.",
+   "image": "code-bruit-voiture"
+  },
+  {
+   "theme": "voiture",
+   "q": "À quoi servent les rétroviseurs ?",
+   "choix": [
+    "À voir derrière et sur les côtés",
+    "À se coiffer",
+    "À décorer"
+   ],
+   "explication": "Le conducteur les regarde souvent, surtout avant de tourner ou de doubler.",
+   "image": "code-retroviseur"
+  },
+  {
+   "theme": "voiture",
+   "q": "À quoi sert le clignotant ?",
+   "choix": [
+    "À prévenir que l'on va tourner",
+    "À éclairer la route",
+    "À dire bonjour"
+   ],
+   "explication": "Les autres comprennent ce que la voiture va faire.",
+   "image": "code-clignotant"
+  },
+  {
+   "theme": "vitesse",
+   "q": "Que veut dire le nombre 50 ?",
+   "choix": [
+    "On roule à 50 au maximum",
+    "On roule à 50 au minimum",
+    "Il reste 50 kilomètres"
+   ],
+   "explication": "Un rond avec un bord rouge interdit : ici, d'aller plus vite que 50.",
+   "panneau": "b14"
+  },
+  {
+   "theme": "vitesse",
+   "q": "À quelle vitesse roule-t-on au maximum en ville, sans autre panneau ?",
+   "choix": [
+    "50 kilomètres par heure",
+    "80 kilomètres par heure",
+    "130 kilomètres par heure"
+   ],
+   "explication": "Le panneau avec le nom de la ville annonce la limite de 50.",
+   "panneau": "eb10"
+  },
+  {
+   "theme": "vitesse",
+   "q": "Il pleut sur l'autoroute. Quelle est la vitesse maximale ?",
+   "choix": [
+    "110 kilomètres par heure",
+    "130 kilomètres par heure",
+    "150 kilomètres par heure"
+   ],
+   "explication": "Sur une route mouillée, on met plus de temps à s'arrêter.",
+   "panneau": "c207"
+  },
+  {
+   "theme": "vitesse",
+   "q": "Une voiture qui roule plus vite s'arrête…",
+   "choix": [
+    "plus loin",
+    "plus près",
+    "au même endroit"
+   ],
+   "explication": "Plus on va vite, plus il faut de place pour s'arrêter.",
+   "image": "code-freiner"
+  },
+  {
+   "theme": "vitesse",
+   "q": "Que fait le conducteur quand il voit ce panneau ?",
+   "choix": [
+    "Il ralentit et tourne doucement",
+    "Il freine d'un coup",
+    "Il accélère"
+   ],
+   "explication": "La route glisse. Tous les gestes doivent être doux.",
+   "panneau": "a4"
+  },
+  {
+   "theme": "secours",
+   "q": "La voiture est en panne. À quoi sert le gilet jaune ?",
+   "choix": [
+    "À être bien vu des autres",
+    "À avoir chaud",
+    "À réparer la voiture"
+   ],
+   "explication": "On met le gilet avant de sortir, et on se met à l'abri, loin des voitures.",
+   "image": "code-triangle"
+  },
+  {
+   "theme": "secours",
+   "q": "Quel numéro appelle-t-on en cas d'accident, partout en Europe ?",
+   "choix": [
+    "Le 112",
+    "Le 12",
+    "Le 2000"
+   ],
+   "explication": "Le 112 est gratuit. On dit où l'on est et ce qui se passe.",
+   "image": "code-appel-112"
+  },
+  {
+   "theme": "secours",
+   "q": "Sur l'autoroute, la voiture tombe en panne. Où attend la famille ?",
+   "choix": [
+    "Derrière la barrière de sécurité",
+    "Dans la voiture",
+    "Au milieu de la route"
+   ],
+   "explication": "On sort du côté de la barrière, avec le gilet, et on attend derrière elle.",
+   "panneau": "c207"
+  }
+ ]
+}

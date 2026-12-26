@@ -19,6 +19,7 @@ import { planifier, pierresDuVillage, graine, melanger, EPREUVES, MELANGES, ELEM
 import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
 import * as K from './aventure-kart.js';
+import { VEHICULES, creerVehicule, casque } from './vehicules.js';
 import { pisteAnneau, pisteLibre, emplacements, reparer } from './aventure-piste.js';
 import { creerJeu } from './aventure-jeu.js';
 import { creerCinema } from './aventure-cinema.js';
@@ -551,25 +552,25 @@ const angleVers = (a, b, k) => { let d = (b - a) % (Math.PI * 2); if (d > Math.P
 function conduire(dt, force, mx, my) {
   const volant = reglages?.volant(dt) ?? null, frein = volant !== null && my > 0.45; if (frein) force = 0; // téléphone penché : le rond ne sert plus qu'à avancer et à freiner
   kart.turbo = Math.max(0, kart.turbo - dt); kart.etoile = Math.max(0, kart.etoile - dt);
-  const route = monde.plan.auChemin(joueur.x, joueur.z) < 2.6 || kart.turbo > 0 || kart.etoile > 0, max = kart.v * (monde.plan.vite || 1) * (kart.turbo > 0 ? 1.65 : kart.etoile > 0 ? 1.3 : 1) * (route ? 1 : 0.62), but = force < 0.12 ? 0 : (kart.etourdi > 0 ? 0.2 : 1) * max * Math.max(0.45, force);
+  const route = monde.plan.auChemin(joueur.x, joueur.z) < 2.6 || kart.turbo > 0 || kart.etoile > 0, max = Math.max(kart.v * (monde.plan.vite || 1), kart.vehicule && !monde.plan.grand ? 6.5 : 0) * (kart.turbo > 0 ? 1.65 : kart.etoile > 0 ? 1.3 : 1) * (route ? 1 : 0.62), but = force < 0.12 ? 0 : (kart.etourdi > 0 ? 0.2 : 1) * max * Math.max(0.45, force);
   joueur.vitesse += (but - joueur.vitesse) * Math.min(1, dt * (but > joueur.vitesse ? (kart.turbo > 0 ? 5 : 1.5) : frein ? 5 : 2.2));
   let d = 0; // le braquage est progressif : pousser un peu de côté tourne un peu
   if (volant !== null) { d = -THREE.MathUtils.clamp(volant + mx * 0.9, -1, 1); joueur.cap += d * kart.t * 0.85 * Math.min(1, joueur.vitesse / 4) * dt; }
   else if (force >= 0.12) { d = Math.atan2(mx, my) + cam.lacet - joueur.cap; d = Math.atan2(Math.sin(d), Math.cos(d)); joueur.cap += THREE.MathUtils.clamp(d / 0.4, -1, 1) * kart.t * (joueur.vitesse < 3 ? 1.7 : 1) * dt; }
   kart.penche += ((Math.max(-1, Math.min(1, d * 1.4)) * Math.min(1, joueur.vitesse / 8)) - kart.penche) * Math.min(1, dt * 6);
-  sons.moteur(joueur.vitesse, { pousse: but > joueur.vitesse + 0.3, herbe: !route, derape: Math.abs(kart.penche) > 0.6 && joueur.vitesse > 6 });
+  if (!kart.vehicule || kart.vehicule.ch) sons.moteur(joueur.vitesse, { pousse: but > joueur.vitesse + 0.3, herbe: !route, derape: Math.abs(kart.penche) > 0.6 && joueur.vitesse > 6 });
   if (joueur.vitesse > 3 && (kart.roule += dt) > 0.09) { kart.roule = 0; const c = kart.etoile > 0 ? ['#ff6b6b', '#ffe35c', '#7fe08a', '#5cb8ff', '#b48cff'][Math.floor(temps * 12) % 5] : kart.turbo > 0 ? '#ffb02e' : D.STYLES[monde.plan.monde].chemin; if (route ? kart.turbo > 0 || kart.etoile > 0 || Math.abs(kart.penche) > 0.45 : true) eclabousser(joueur.x - Math.sin(joueur.cap) * 1.2, joueur.y + 0.25, joueur.z - Math.cos(joueur.cap) * 1.2, c, 5); }
 }
 async function prendreKart(id = donnees.kart || 'renardeau') {
-  const k = K.KARTS.find((x) => x.id === id) || K.KARTS[0];
+  const w = VEHICULES.find((x) => x.id === id), k = w || K.KARTS.find((x) => x.id === id) || K.KARTS[0]; if (w) k.fichier = `vehicule:${w.id}`;
   if (kart.fichier !== k.fichier) {
-    const m = (await modele(k.fichier, 2.7, true)) || (await modele(K.KARTS[0].fichier, 2.7, true)); if (!m) return;
+    const m = w ? { objet: creerVehicule(w.id), anim: null } : (await modele(k.fichier, 2.7, true)) || (await modele(K.KARTS[0].fichier, 2.7, true)); if (!m) return;
     if (kart.objet) scene.remove(kart.objet); m.objet.visible = false; Object.assign(kart, { objet: m.objet, anim: m.anim, fichier: k.fichier, h: new THREE.Box3().setFromObject(m.objet).getSize(new THREE.Vector3()).y }); scene.add(m.objet);
   }
-  Object.assign(kart, { actif: true, id: k.id, v: K.vitesseDe(k, donnees.moteurs[k.id] || 0), t: k.t, turbo: 0, etoile: 0 }); kart.objet.visible = true; joueur.geste = 0; joueur.vitesse = 0; kart.anim?.jouer('Repos'); sons.demarrage(); setTimeout(() => { if (kart.actif) sons.klaxon(); }, 900); $('#kart').classList.add('ici');
+  Object.assign(kart, { actif: true, id: k.id, v: w ? w.v : K.vitesseDe(k, donnees.moteurs[k.id] || 0), t: k.t, turbo: 0, etoile: 0, vehicule: w || null }); coiffer(!!w?.casque); kart.objet.visible = true; joueur.geste = 0; joueur.vitesse = 0; kart.anim?.jouer('Repos'); if (!w || w.ch) { sons.demarrage(); setTimeout(() => { if (kart.actif) sons.klaxon(); }, 900); } else sons.piece(); $('#kart').classList.add('ici');
   eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 26); for (const a of equipe) a.objet.visible = false; jeu.majBoutons(); reglages.caler(); reglages.appliquer();
 }
-function quitterKart() { if (!kart.actif) return; kart.actif = false; reglages.appliquer(); kart.objet.visible = false; joueur.vitesse = 0; sons.moteur(0); $('#kart').classList.remove('ici'); eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 20); for (const a of equipe) { a.x = joueur.x; a.z = joueur.z; a.objet.visible = true; } jeu.majBoutons(); if (jeu.enCourse()) jeu.finirCourse(null); }
+function quitterKart() { if (!kart.actif) return; kart.actif = false; coiffer(false); reglages.appliquer(); kart.objet.visible = false; joueur.vitesse = 0; sons.moteur(0); $('#kart').classList.remove('ici'); eclabousser(joueur.x, joueur.y + 0.8, joueur.z, '#ffffff', 20); for (const a of equipe) { a.x = joueur.x; a.z = joueur.z; a.objet.visible = true; } jeu.majBoutons(); if (jeu.enCourse()) jeu.finirCourse(null); }
 
 /** Assis dans le kart : les jambes pliées, les mains vers le volant (par-dessus l'animation, sans changer le modèle). */
 const squelettes = new WeakMap();
@@ -584,9 +585,21 @@ function osDe(corps) {
   }
   return OS;
 }
-function asseoir(corps = g3d) {
+let chapeau = null;
+/** Le casque suit la tête : obligatoire en trottinette, à vélo et à moto. */
+function coiffer(oui) {
+  if (!oui) { if (chapeau) chapeau.visible = false; return; } if (!chapeau) { const os = osDe(g3d).Head; if (!os) return; renard.updateMatrixWorld(true); const e = os.getWorldScale(new THREE.Vector3()).x, r = renard.scale.x; chapeau = new THREE.Group(); const c = casque(CASQUE.r); c.position.set(0, CASQUE.y, CASQUE.z); chapeau.add(c); chapeau.scale.setScalar(r / e); os.add(chapeau); chapeau.quaternion.copy(os.getWorldQuaternion(new THREE.Quaternion()).invert().multiply(renard.getWorldQuaternion(new THREE.Quaternion()))); } chapeau.visible = true;
+}
+const CASQUE = { r: 0.33, y: 0.2, z: 0.02 };
+function asseoir(corps = g3d, w = corps === g3d ? kart.vehicule : null) {
   const OS = osDe(corps);
   const plier = (n, x, y = 0, z = 0) => OS[n]?.rotateX(x).rotateY(y).rotateZ(z);
+  if (w && w.pose !== 'assis') { // debout sur la trottinette, à cheval sur le vélo ou la moto : les mains vont au guidon
+    const T = kart.objet?.userData.tour || 0; for (const [c, m] of [['Left', 1], ['Right', -1]]) {
+      if (w.pose === 'debout') { plier(`${c}UpLeg`, m * 0.16); plier(`${c}Leg`, 0.12); } else if (w.pose === 'velo') { const a = Math.cos(T + (m > 0 ? 0 : Math.PI)); plier(`${c}UpLeg`, -0.95 - a * 0.36, 0, m * 0.06); plier(`${c}Leg`, 1.15 + a * 0.38); } else { plier(`${c}UpLeg`, -1.05, 0, m * 0.34); plier(`${c}Leg`, 1.2); }
+      plier(`${c}Arm`, 0.75, 0, m * -0.35); plier(`${c}ForeArm`, 0.2, 0, m * 0.5);
+    } return;
+  }
   for (const [c, m] of [['Left', 1], ['Right', -1]]) { plier(`${c}UpLeg`, -1.35, 0, m * 0.12); plier(`${c}Leg`, 1.25); plier(`${c}Arm`, 0.75, 0, m * -0.35); plier(`${c}ForeArm`, 0.2, 0, m * 0.5); }
 }
 
@@ -781,7 +794,7 @@ function filmer(dt) {
   if (joueur.vehicule) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 1.2));
   const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas + (joueur.vehicule?.userData.hauteur ? joueur.vehicule.userData.hauteur - 0.38 : 0); // sous un tunnel, la caméra descend et se rapproche
   // un arbre ou un mur entre la caméra et lui : la caméra se rapproche
-  let d = (kart.actif ? 8.6 + Math.min(2, joueur.vitesse * 0.1) : joueur.vehicule?.userData.recul || cam.distance) * (debout ? 1 : 0.85);
+  let d = (kart.actif ? 8.6 + (kart.vehicule?.recul || 0) + Math.min(2, joueur.vitesse * 0.1) : joueur.vehicule?.userData.recul || cam.distance) * (debout ? 1 : 0.85);
   const champ = (debout ? 58 : 46) + (monde.id === 'gourmand' && !kart.actif && !joueur.vehicule ? 6 : 0) + (kart.actif ? Math.min(17, Math.max(0, joueur.vitesse - 6) * 0.95) : 0); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix(); }
   d += (3.9 - d) * cam.bas;
   if (cam.bas < 0.3 && !joueur.vehicule && !grand?.dedans()) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
@@ -794,7 +807,7 @@ function filmer(dt) {
   const focus = monde.id === 'gourmand' && proche?.gourmand && !kart.actif && !joueur.vehicule && !cam.libre && cam.bas < 0.3 ? proche : null;
   cam.cible.lerp(cam.but.set(
     joueur.x + (focus ? (focus.x - joueur.x) * 0.38 : 0),
-    joueur.y + 1.45 + joueur.air * 0.35 + (focus ? 0.45 : 0),
+    joueur.y + 1.45 + joueur.air * 0.35 + (focus ? 0.45 : 0) + (kart.actif ? kart.vehicule?.haut || 0 : 0),
     joueur.z + (focus ? (focus.z - joueur.z) * 0.38 : 0)), doux(12, dt));
   const y = Math.max(cam.cible.y + Math.sin(h) * d + 0.25, sol(x, z) + 0.9);
   camera.position.lerp(cam.but.set(x, y, z), doux(10, dt)); camera.lookAt(cam.cible);
@@ -886,7 +899,7 @@ function majBouton() {
 }
 let vuCompteur = '';
 /** Le tableau de bord du kart : la vitesse, et les chevaux du moteur. */
-function compteur() { const t = kart.actif ? `${Math.round(joueur.vitesse * (monde.plan.grand ? 3.6 : 7))}|${K.chevaux(K.KARTS.find((k) => k.id === kart.id) || K.KARTS[0], donnees.moteurs[kart.id] || 0)}` : ''; if (t === vuCompteur) return; vuCompteur = t; const c = $('#compteur'); c.classList.toggle('la', !!t); if (t) { const [v, ch] = t.split('|'); c.innerHTML = `<b>${v}</b><span>km/h</span><em>${ch} chevaux</em>`; c.style.setProperty('--v', `${Math.min(1, v / 165) * 270}deg`); } }
+function compteur() { const t = kart.actif ? `${Math.round(joueur.vitesse * (monde.plan.grand ? 3.6 : 7))}|${kart.vehicule ? kart.vehicule.ch : K.chevaux(K.KARTS.find((k) => k.id === kart.id) || K.KARTS[0], donnees.moteurs[kart.id] || 0)}` : ''; if (t === vuCompteur) return; vuCompteur = t; const c = $('#compteur'); c.classList.toggle('la', !!t); if (t) { const [v, ch] = t.split('|'); c.innerHTML = `<b>${v}</b><span>km/h</span><em>${+ch ? `${ch} chevaux` : 'à la force des jambes'}</em>`; c.style.setProperty('--v', `${Math.min(1, v / 165) * 270}deg`); } }
 let fondPlan = null;
 function dessinerPlan() {
   const c = document.createElement('canvas'); c.width = c.height = 132; const x = c.getContext('2d'), p = monde.plan, l = p.rayon + 24, s = D.STYLES[monde.plan.monde], k = 132 / (2 * l), im = x.createImageData(132, 132), a = new THREE.Color(s.herbe[0]).convertLinearToSRGB(), e = new THREE.Color(s.mer).convertLinearToSRGB(), ch = new THREE.Color(s.chemin).convertLinearToSRGB();
@@ -977,8 +990,8 @@ function image(dt) {
   const n = Math.max(1, Math.ceil(dt / 0.034)), p = dt / n; for (let i = 0; i < n; i++) { temps += p; bouger(p); suivre(p); jeu.maj(p, temps); }
   M.vent.value = temps; amis.maj(dt); majAnimations(dt); tuto.maj(dt, temps); missions.maj(dt, temps); gourmand.majMission(); compteur();
   renard.scale.setScalar(kart.actif ? assis : 1);
-  if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap); o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * ASSISE.z, o.position.y + ASSISE.y, joueur.z - b * ASSISE.z); renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
-  else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, doux(24, dt)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
+  if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap), A = kart.vehicule?.assise || ASSISE, ax = A.x || 0; o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * A.z + b * ax, o.position.y + A.y, joueur.z - b * A.z - a * ax); renard.rotation.z = 0; if (kart.vehicule) { o.userData.vit?.(dt, joueur.vitesse, kart.penche * 1.6); renard.rotation.z = o.userData.pente || 0; } renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
+  else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, doux(24, dt)); renard.rotation.z = 0; } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
   pilote.maj(dt); if (kart.actif) { asseoir(); if (cam.yeux) voirTete(false); } for (const m of monde.mixers) if (!m.loin) m.update(dt); for (const f of monde.majs) f(temps, dt); majEtincelles(dt); if (cinema.actif()) camera.layers.disable(1); else camera.layers.enable(1); if (cinema.actif()) { renard.visible = cinema.eleve(); cinema.filmer(dt, camera, temps); monde.ciel.position.set(camera.position.x, 0, camera.position.z); } else filmer(dt); majBouton();
   $('#pouvoirs').hidden = jeu.enCourse() || tuto.actif() || cinema.actif();
   if (++monde.suivis % 8 === 0 && (fondPlan || monde.plan.grand)) majPlan();

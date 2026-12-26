@@ -6,7 +6,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../app/version.dart';
 import 'videos_site.dart';
 
-/// Des images trop lourdes pour l'application : les pages des cahiers de vacances, les cartes secrètes en grand. Elles
+/// Des images trop lourdes pour l'application : les pages des cahiers de vacances et du livre du code, les cartes secrètes en grand. Elles
 /// arrivent d'Internet à la première ouverture, avec leur empreinte (assets/data/paquets.json, tool/paquets.py), puis
 /// restent dans le téléphone avec les vidéos. Rien n'est envoyé.
 abstract final class Paquets {
@@ -31,8 +31,9 @@ abstract final class Paquets {
     final octets = await (await VideothequeSite.instance.obtenir(f, avance: avance, annule: annule)).readAsBytes();
     var i = 0;
     final images = [for (final n in ((_catalogue!['paquets'] as Map<String, dynamic>)[nom]['images'] as List).cast<int>()) Uint8List.sublistView(octets, i, i += n)];
-    // Un seul cahier à la fois en mémoire ; les cartes secrètes sont légères.
-    if (nom.startsWith('cahier-')) _ouverts.removeWhere((k, _) => k.startsWith('cahier-'));
+    // Un seul livre à la fois en mémoire ; les cartes secrètes sont légères.
+    bool livre(String x) => x.startsWith('cahier-') || x.startsWith('livre-');
+    if (livre(nom)) _ouverts.removeWhere((k, _) => livre(k));
     return _ouverts[nom] = images;
   }
 

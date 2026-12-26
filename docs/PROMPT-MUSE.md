@@ -24,7 +24,7 @@ RÈGLES
 
 ÉTAPE 1 : récupérer les fichiers
 Ouvre https://github.com/braindcode1/App-flutter-renardo/releases/tag/payant-latest et télécharge :
-- renardeau-payant.aab (l'application, environ 500 Mo : attends la fin du téléchargement) ;
+- renardeau-payant.aab (l'application, plus de 500 Mo : attends la fin du téléchargement ; c'est normal, Google compte à part le paquet de médias) ;
 - play-icon.png, play-feature-graphic.png, play-phone-01 à 08.png, play-tablette-01 et suivants.
 Les textes sont ici (bouton « Raw » pour les copier), sur la branche claude/renardeau-payant :
 https://github.com/braindcode1/App-flutter-renardo/tree/claude/renardeau-payant/play

@@ -14,10 +14,12 @@ import '../widgets/anim.dart';
 import '../widgets/carte_kit.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/feuilles_kits.dart' show feuillesDuKit;
 import '../widgets/montage.dart';
 import '../widgets/sons.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
+import 'fabrication.dart';
 import 'jeux.dart';
 import 'tutoriel_kit.dart';
 
@@ -84,7 +86,7 @@ class _EcranKitsState extends State<EcranKits> {
           Text('${gagnes.length} jeu${gagnes.length > 1 ? 'x' : ''} gagné${gagnes.length > 1 ? 's' : ''} sur ${kits.length}', key: const Key('kits-compte'), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
           if (aFaire.length > 1) ...[
             const SizedBox(height: 10),
-            Sorties(cle: 'tous-les-kits', onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, aFaire, avance: av))),
+            Sorties(cle: 'tous-les-kits', onLire: () => fabriquerLivre(context, p, titre: 'Mes jeux en papier', fichier: '', pages: aFaire.fold<int>(0, (n, k) => n + 1 + feuillesDuKit(k).length), couverture: Image.asset(aFaire.first.image, fit: BoxFit.cover), lire: true, fabriquer: (c, av) => pdfKits(c, aFaire, avance: av)), onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, aFaire, avance: av))),
             const SizedBox(height: 4),
             Text('Mes ${aFaire.length} prochains jeux à fabriquer, dans un seul document', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
           ],

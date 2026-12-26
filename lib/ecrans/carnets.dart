@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 import 'dart:typed_data';
 
@@ -26,6 +27,7 @@ import 'cantine.dart';
 import 'fabrication.dart';
 import 'kits.dart';
 import 'livre_cartes.dart';
+import 'livre_code.dart';
 import 'livre_recettes.dart';
 import 'onboarding.dart';
 
@@ -232,6 +234,16 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                               },
                               cadenas: parents,
                             ),
+                      for (final parents in const [false, true])
+                        if (LivreCode(parents: parents) case final c)
+                          livreEnRayon(
+                            parents ? 'livre-code-parents' : 'livre-code',
+                            Image.asset(c.couverture, fit: BoxFit.cover, excludeFromSemantics: true),
+                            parents ? 'Le code de la route des parents' : 'Mon livre du code de la route',
+                            parents ? 'Réponses et permis' : 'Du CP à la 6e · ${c.pages} pages',
+                            () => EcranLivreCode.ouvrir(context, p, parents: parents),
+                            cadenas: parents,
+                          ),
                       for (final x in Livre.values)
                         livreEnRayon(
                           'livre-${x.name}',
@@ -301,6 +313,19 @@ class _EcranLivreState extends State<EcranLivre> {
     final salles = [for (final s in widget.contenu.salles) if (s.activites.any((a) => a.ageMin == c.age)) s];
     final paquets = l == Livre.cartes ? Planches.paquets(cartesDuCarnet(album, c, salle: salle).length) : 1;
     final pret = _preparer(l, album, c, salle: salle, avecCartes: avecCartes, paquet: paquet), couverture = _couverture(l, c, widget.progres, matiere: salle?.matiere.titre);
+    void faire({bool imprimer = false, bool lire = false}) => unawaited(fabriquerLivre(
+          context,
+          widget.progres,
+          titre: '${l.nom} · ${c.court}${salle == null ? '' : ' · ${salle!.matiere.titre}'}',
+          fichier: pret.fichier,
+          pages: pret.pages,
+          couverture: couverture,
+          imprimer: imprimer,
+          lire: lire,
+          couche: pret.couche,
+          accord: l.adulte,
+          fabriquer: pret.faire,
+        ));
     return Scaffold(
       backgroundColor: nuitLivre,
       appBar: AppBar(backgroundColor: const Color(0xFF2F4590), foregroundColor: Colors.white, title: FittedBox(child: Text('${l.nom} · ${c.court}', style: _titre.copyWith(fontSize: 22)))),
@@ -320,21 +345,7 @@ class _EcranLivreState extends State<EcranLivre> {
             const SizedBox(height: 6),
             Text(l.texte, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35, color: Colors.white)),
             const SizedBox(height: 14),
-            Sorties(
-              cle: 'livre-${l.name}',
-              onTap: (i) => fabriquerLivre(
-                context,
-                widget.progres,
-                titre: '${l.nom} · ${c.court}${salle == null ? '' : ' · ${salle!.matiere.titre}'}',
-                fichier: pret.fichier,
-                pages: pret.pages,
-                couverture: couverture,
-                imprimer: i,
-                couche: pret.couche,
-                accord: l.adulte,
-                fabriquer: pret.faire,
-              ),
-            ),
+            Sorties(cle: 'livre-${l.name}', onTap: (i) => faire(imprimer: i), onLire: () => faire(lire: true)),
             const SizedBox(height: 18),
             Carte(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

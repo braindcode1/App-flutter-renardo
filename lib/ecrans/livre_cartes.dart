@@ -245,6 +245,17 @@ class _VolumesState extends State<_Volumes> {
   Widget build(BuildContext context) {
     final m = widget.livre.magies.firstWhere((m) => m.id == id);
     final parties = Planches.paquets(LivrePapier.nombre(m));
+    void faire({bool imprimer = false, bool lire = false}) => unawaited(fabriquerLivre(
+          context,
+          widget.progres,
+          titre: 'Le grand livre des cartes · ${m.matiere.titre}',
+          fichier: 'Livre-des-cartes-${Carnet.simple(m.matiere.titre)}-${partie + 1}',
+          pages: LivrePapier.pages(m, partie),
+          couverture: Image.asset(ImagesLivre.matiere(m.id), fit: BoxFit.cover),
+          imprimer: imprimer,
+          lire: lire,
+          fabriquer: (context, av) => LivrePapier.pdf(context, m, partie, avance: av),
+        ));
     return ConstrainedBox(
       constraints: const BoxConstraints(maxWidth: 420),
       child: Column(children: [
@@ -269,19 +280,7 @@ class _VolumesState extends State<_Volumes> {
         const SizedBox(height: 6),
         Text('${LivrePapier.pages(m, partie)} pages, en recto verso', style: _titre.copyWith(fontSize: 15)),
         const SizedBox(height: 10),
-        Sorties(
-          cle: 'livre',
-          onTap: (i) => fabriquerLivre(
-            context,
-            widget.progres,
-            titre: 'Le grand livre des cartes · ${m.matiere.titre}',
-            fichier: 'Livre-des-cartes-${Carnet.simple(m.matiere.titre)}-${partie + 1}',
-            pages: LivrePapier.pages(m, partie),
-            couverture: Image.asset(ImagesLivre.matiere(m.id), fit: BoxFit.cover),
-            imprimer: i,
-            fabriquer: (context, av) => LivrePapier.pdf(context, m, partie, avance: av),
-          ),
-        ),
+        Sorties(cle: 'livre', onTap: (i) => faire(imprimer: i), onLire: () => faire(lire: true)),
       ]),
     );
   }

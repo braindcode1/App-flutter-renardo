@@ -194,7 +194,7 @@ void main() {
       await t.scrollUntilVisible(lien, 250);
       await t.ensureVisible(lien);
       await t.pumpAndSettle();
-      expect(find.text('1/750 réussis'), findsOneWidget);
+      expect(find.text('1/765 réussis'), findsOneWidget);
       await t.tap(lien);
       await t.pumpAndSettle();
       expect(find.byType(EcranLaboratoire), findsOneWidget);

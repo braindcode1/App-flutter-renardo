@@ -247,7 +247,7 @@ void main() {
     test('les cartes, les chansons et les histoires des jeux de musique sont là', () {
       final cartes = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
       final nums = cartes.keys.where((n) => int.tryParse(n) != null);
-      expect(nums, hasLength(750));
+      expect(nums, hasLength(765));
       for (final n in nums) {
         for (final sorte in ['carte', 'vege']) {
           expect(File(ServeurJeux.fichier('/cartes/$sorte-$n.webp')!).existsSync(), isTrue, reason: '$sorte-$n');
