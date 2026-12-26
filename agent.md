@@ -3,6 +3,9 @@
 > **Toute vidéo est compressée avant d'être mise en ligne** : `python3 tool/compresser-video.py <vidéo>`. Règle complète : `tool/COMPRESSION.md`.
 > Vers la version `videos-riko` : `bash tool/riko/en-ligne.sh <vidéo>`, qui le fait.
 
+> **Taille de l'application : lis `docs/TAILLE-APPLICATION.md`.** 500 Mo pour le cœur, et 1 Go en tout grâce au paquet de médias de Google Play
+> (`assets/voix` et `assets/3d` y vont tout seuls). Les vidéos restent sur le site.
+
 > **Vidéos de cours : lis d'abord `tool/lecon-video/REPARTITION.md`** (qui fait quoi, ce qui est déjà payé). Les outils
 > vidéo sont sur `main` : une branche de vidéos part de `main`. Les écrans de la section 1 ne sont pas encore sur `main`.
 

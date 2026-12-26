@@ -1,0 +1,57 @@
+# Prouve, sur un téléphone virtuel, que l'application lit bien les médias rangés dans le paquet de Google Play
+# (docs/TAILLE-APPLICATION.md). Part quand la construction Android change. Rien n'est publié.
+name: Essai du paquet de médias
+
+on:
+  push:
+    paths: ['android/**', tool/essai_paquet_main.dart, .github/workflows/essai-paquet.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: essai-paquet-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+      - name: Place et téléphone virtuel
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Bundle d'essai
+        run: |
+          flutter pub get
+          flutter build appbundle --release --flavor internet --target-platform android-x64 -t tool/essai_paquet_main.dart
+          aab=build/app/outputs/bundle/internetRelease/app-internet-release.aab
+          python3 tool/taille-aab.py $aab
+          unzip -Z1 $aab > /tmp/liste.txt
+          test "$(grep -cE '^base/assets/flutter_assets/assets/(voix|3d)/' /tmp/liste.txt)" = 0
+          test "$(grep -cE '^medias/assets/flutter_assets/assets/voix/.*mp3$' /tmp/liste.txt)" = "$(find assets/voix -name '*.mp3' | wc -l)"
+          curl -sSfL -o /tmp/bundletool.jar https://github.com/google/bundletool/releases/download/1.18.1/bundletool-all-1.18.1.jar
+          java -jar /tmp/bundletool.jar validate --bundle $aab > /dev/null
+          java -jar /tmp/bundletool.jar build-apks --bundle $aab --output /tmp/essai.apks
+          rm -rf build
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          disk-size: 8G
+          ram-size: 3072M
+          script: bash tool/essai-paquet.sh /tmp/essai.apks /tmp/bundletool.jar

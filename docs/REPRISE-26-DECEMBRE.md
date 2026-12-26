@@ -10,8 +10,8 @@
 - À voir avant l'envoi : les 7 amis IA rappellent des marques (présentés « Personnages inventés, non officiels », sans logo).
 - Ne pas toucher : `assets/data/ia-enfants.json` ; ne jamais dessiner de renard (Riko est un lapin) ; aucune planche à imprimer ni lien direct public.
 
-- **Taille** : un téléphone télécharge environ 496 Mo, et « Build Android » s'arrête au-dessus de 500 Mo. Il reste donc environ 4 Mo pour tout ajout
-  (auto-école comprise). Mettre les vidéos et les grandes images sur le site, pas dans l'application ; sons longs en Ogg Vorbis (`-q:a 0`).
+- **Taille** : la règle a changé, lire `docs/TAILLE-APPLICATION.md`. Les voix et la 3D partent dans un paquet de médias : le cœur a de nouveau de la
+  place. Les vidéos et les grandes images restent sur le site ; sons longs en Ogg Vorbis (`-q:a 0`).
 
 ## Ce qui reste, et qui n'exige pas de nouvelle version de l'application
 Les films arrivent par le site : tant qu'un clip n'a pas de film, l'application montre « Bientôt ».
