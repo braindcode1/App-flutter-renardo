@@ -44,13 +44,15 @@ export async function meublerEcole(S, V, G) {
   monde.majs.push((t) => { const k = t % 11, n = k < 5 ? 0 : k < 9.5 ? 2 : 1; lampes.forEach((l, i) => l.material.color.copy(i === n ? l.vive : eteint)); });
 }
 
-const VILLAGE = ['a13a', 'c20a', 'b30', 'a2b', 'c6', 'ce23'], ROUTE = ['ab6', 'a15b', 'b14', 'c113', 'ce7', 'a4', 'ab1', 'ce12', 'a21', 'ce15i', 'b3', 'ce16', 'a14', 'ab2', 'a13b', 'b22a', 'c1a', 'ab3a', 'ce17', 'b33'];
+const VILLAGE = ['a13a', 'c20a', 'b30', 'a2b', 'c6', 'ce23'];
+/** Tous les autres : en roulant assez longtemps, on les croise tous. Les plus courants reviennent souvent. */
+const AILLEURS = PANNEAUX.filter((p) => !/^a1[ab]$/.test(p.id)).map((p) => p.id), SOUVENT = ['ab4', 'ab1', 'ab3a', 'c1a', 'b30', 'a13a', 'c20a', 'ab4', 'b14', 'ce15g'];
 /** Les panneaux au bord des routes : un virage est annoncé par un panneau de virage, un village par un panneau de village. On s'approche, on lit. */
 export function panneauxDesRoutes(S, V) {
-  const { P } = V, L = []; let iv = 0, ir = 0;
-  P.routes.filter((r) => !r.circuit).forEach((r, k) => { for (let s = 52, n = k; s < r.L - 40; s += 96, n++) {
-    const sens = n % 2 ? 1 : -1, q = r.sur(s, sens * 6.6), d = Math.hypot(q.x, q.z); if (P.proche(q.x, q.z).d < 5.6 || P.terre(q.x, q.z) < 4 || P.hauteur(q.x, q.z) < 1.6 || P.platsPres(q.x, q.z).some((p) => Math.hypot(p.x - q.x, p.z - q.z) < p.r + 1.6)) continue; // sens −1 : on roule dans le sens de la route, le panneau est à droite
-    const b = r.sur(s - sens * 42), e = Math.atan2(Math.sin(b.cap - q.cap), Math.cos(b.cap - q.cap)), pres = P.lieux.some((l) => Math.hypot(l.ex - q.x, l.ez - q.z) < 70), id = Math.abs(e) > 0.34 ? (e > 0 ? 'a1b' : 'a1a') : pres || d < 120 ? VILLAGE[iv++ % VILLAGE.length] : ROUTE[ir++ % ROUTE.length], p = panneau(id);
+  const { P } = V, L = []; let iv = 0, ir = 0, is = 0, n2 = 0;
+  P.routes.filter((r) => !r.circuit).forEach((r, k) => { for (let s = 52, n = k; s < r.L - 40; s += 64, n++) {
+    const sens = n % 2 ? 1 : -1, q = r.sur(s, sens * 6.6), d = Math.hypot(q.x, q.z); if (P.proche(q.x, q.z).d < 5.6 || P.terre(q.x, q.z) < 4 || P.hauteur(q.x, q.z) < 1.6 || P.ronds.some((o) => Math.hypot(o.x - q.x, o.z - q.z) < 27) || P.parkings.some((o) => Math.hypot(o.x - q.x, o.z - q.z) < 23) || P.platsPres(q.x, q.z).some((p) => Math.hypot(p.x - q.x, p.z - q.z) < p.r + 1.6)) continue; // sens −1 : on roule dans le sens de la route, le panneau est à droite
+    const b = r.sur(s - sens * 42), e = Math.atan2(Math.sin(b.cap - q.cap), Math.cos(b.cap - q.cap)), pres = P.lieux.some((l) => Math.hypot(l.ex - q.x, l.ez - q.z) < 70), id = Math.abs(e) > 0.34 ? (e > 0 ? 'a1b' : 'a1a') : pres || d < 120 ? VILLAGE[iv++ % VILLAGE.length] : n2++ % 3 === 2 ? SOUVENT[is++ % SOUVENT.length] : AILLEURS[ir++ % AILLEURS.length], p = panneau(id);
     const l = { id: `panneau-${r.id}-${s}`, x: q.x, z: q.z, voir: 95, code: id };
     l.faire = async () => { const g = planter(id, 1.9, 1.5); S.poser(g, q.x, q.z, q.cap + (sens < 0 ? Math.PI : 0)); S.mur(q.x, q.z, 0.3); S.objet(q.x, q.z, 2.7, ['Lire', 'Un panneau'], async () => { const neuf = !V.a(`panneau-${id}`); await S.dialogue(p.nom, p.sens, ['Compris !']); if (neuf) { V.noter(`panneau-${id}`); S.gagnerPieces(3); const n = PANNEAUX.filter((x) => V.a(`panneau-${x.id}`)).length; S.bandeau('Un panneau de plus !', `${n} panneau${n > 1 ? 'x' : ''} appris sur la route`); } }, { icone: 'livre', type: 'panneau', id }); };
     L.push(l);
