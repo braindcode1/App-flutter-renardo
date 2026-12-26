@@ -134,7 +134,7 @@ class _EcranMusiqueState extends State<EcranMusique> {
                     const SizedBox(height: 14),
                     LayoutBuilder(builder: (_, c) {
                       final n = c.maxWidth >= 720 ? 4 : c.maxWidth >= 500 ? 3 : 2;
-                      return Wrap(spacing: 12, runSpacing: 12, children: [for (final x in jeuxM) SizedBox(width: (c.maxWidth - 12 * (n - 1)) / n, child: _TuileJeu(jeu: x, ouvert: widget.progres.ouvert(x, widget.contenu), onTap: () => _jouer(x)))]);
+                      return Wrap(spacing: 12, runSpacing: 12, children: [for (final x in jeuxM) SizedBox(width: (c.maxWidth - 12 * (n - 1)) / n, child: TuileJeu(jeu: x, ouvert: widget.progres.ouvert(x, widget.contenu), onTap: () => _jouer(x)))]);
                     }),
                   ]),
                 ),
@@ -331,10 +331,11 @@ class _SalleInstruments extends StatelessWidget {
       );
 }
 
-/// Un jeu de musique, comme dans la salle de jeux : sa couverture, son icône, son titre et sa petite phrase.
-class _TuileJeu extends StatelessWidget {
-  const _TuileJeu({required this.jeu, required this.ouvert, required this.onTap});
+/// Un jeu de la page ([page] : musique ou ia), comme dans la salle de jeux : sa couverture, son icône, son titre et sa petite phrase.
+class TuileJeu extends StatelessWidget {
+  const TuileJeu({super.key, required this.jeu, required this.ouvert, required this.onTap, this.page = 'musique'});
   final Jeu jeu;
+  final String page;
   final bool ouvert;
   final VoidCallback onTap;
   @override
@@ -348,7 +349,7 @@ class _TuileJeu extends StatelessWidget {
         borderRadius: BorderRadius.circular(24),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
-          key: Key('musique-jeu-${jeu.id}'),
+          key: Key('$page-jeu-${jeu.id}'),
           onTap: onTap,
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Stack(children: [

@@ -30,6 +30,7 @@ import 'histoires.dart';
 import 'jeux.dart';
 import 'livre.dart' show EcranMatiere;
 import 'musique.dart';
+import 'salle_ia.dart';
 import 'presentation.dart';
 import 'quiz.dart';
 import 'personnages.dart';
@@ -73,6 +74,8 @@ class Accueil extends StatelessWidget {
             : allerA(2);
         const espace = SizedBox(height: 14);
         return ListView(
+          // un écran d'avance : la visite guidée trouve le bouton suivant, même plus bas
+          scrollCacheExtent: const ScrollCacheExtent.viewport(1),
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
             // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je chante, je cuisine, je collectionne ———
@@ -167,6 +170,8 @@ class Accueil extends StatelessWidget {
                     itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.ouvert(jeux[i], contenu), onTap: () => ouvrirJeu(jeux[i])),
                   ),
                 ),
+                const SizedBox(height: 16),
+                BoutonSalleIa(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranSalleIa(contenu: contenu, progres: progres, allerA: allerA)))),
               ],
             ),
             _Etape(
