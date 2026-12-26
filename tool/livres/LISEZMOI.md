@@ -26,7 +26,7 @@ Branche de travail : `claude/fervent-bohr-lbgz4n` (même nom dans les trois dép
 
 ## État
 - [x] Catalogue de 1 250 livres, gabarits, épisode pilote S1E12, prototype
-- [ ] Les 59 autres épisodes de la saga (`textes/saga.txt`)
+- [ ] Saga (`textes/saga.txt`) : saisons 1 à 3 écrites (36 épisodes, à contrôler au rendu), saisons 4 et 5 à écrire
 - [ ] Rendu en série : pages, audio, PDF, couvertures
 - [ ] Dépôt des livres dans Figma et sur les versions GitHub
 - [ ] Site : page bibliothèque, liseuse, téléchargement
