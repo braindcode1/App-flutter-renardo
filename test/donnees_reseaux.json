@@ -70,16 +70,25 @@
 "id": "devoir",
 "nom": "Devoirs",
 "serie": "Le devoir du jour"
+},
+{
+"id": "plus",
+"nom": "Bonus",
+"serie": "Les plus de Riko"
 }
 ],
 "presentation": {
 "telephone": {
-"chemin": "/presentation-riko/presentation.mp4?v=ba19b428",
+"chemin": "/presentation-riko/presentation.mp4?v=cdac07fe",
 "affiche": "/presentation-riko/affiche.webp"
 },
 "brochure": {
-"chemin": "/presentation-riko/brochure.mp4?v=ad49adb1",
+"chemin": "/presentation-riko/brochure.mp4?v=d20fddcd",
 "affiche": "/presentation-riko/brochure-affiche.webp"
+},
+"tutoriel": {
+"chemin": "/presentation-riko/riko-chaque-jour.mp4?v=a522b312",
+"affiche": "/presentation-riko/riko-chaque-jour.webp"
 }
 },
 "prochain": {
@@ -128,6 +137,17 @@
 "large": "/atelier/feed-large-2027-01-12.webp"
 },
 {
+"id": "plus-305",
+"date": "2027-01-12",
+"liste": "plus",
+"titre": "L'erreur de la machine",
+"accroche": "Trouve l'intrus !",
+"texte": "Trouve l'intrus !\n\n• La machine s'est trompée une fois. Trouve l'intrus, et touche-le !\n\nTu joues ? : Trouve l'intrus !\n\nTu relèves le défi ?",
+"video": "/__l5e/assets-v1/430cd9bc-d2ac-4d01-959b-ab91e1ebe1c3/plus-305.mp4",
+"post": "/__l5e/assets-v1/744bbbf8-25f9-48e4-80a5-f768726317fe/plus-305-post.jpg",
+"story": "/__l5e/assets-v1/57f47e2b-29c9-4946-9cbf-fb276d02d2c2/plus-305-story.jpg"
+},
+{
 "id": "livre-011",
 "date": "2027-01-11",
 "liste": "livres",
@@ -165,6 +185,17 @@
 "story": "/__l5e/assets-v1/466d3a2b-3fba-4884-95fe-527afbd7668d/story-2027-01-11.jpg",
 "couverture": "/atelier/feed-2027-01-11.webp",
 "large": "/atelier/feed-large-2027-01-11.webp"
+},
+{
+"id": "plus-255",
+"date": "2027-01-11",
+"liste": "plus",
+"titre": "Paris et les grandes villes de France",
+"accroche": "Paris, Lyon, Marseille… En voiture, en train, en pensée : je fais le tour des villes !",
+"texte": "Paris, Lyon, Marseille… En voiture, en train, en pensée : je fais le tour des villes !\n\n• Paris est la ville la plus peuplée de France, devant Marseille et Lyon.\n• Les grandes villes sont souvent près d'un fleuve ou de la mer.\n\nLe savais-tu ? : Marseille est l'une des plus vieilles villes de France : des marins grecs l'ont fondée il y a environ 2 600 ans, sous le nom de Massalia.\n\nTu le savais ?",
+"video": "/__l5e/assets-v1/c4d2796f-d54a-427e-8c9c-d8fbd5233a10/plus-255.mp4",
+"post": "/__l5e/assets-v1/7fea5fb0-7ea1-4075-ab18-6ebc1c693311/plus-255-post.jpg",
+"story": "/__l5e/assets-v1/ff810808-4706-4f52-8202-db304f2f90ab/plus-255-story.jpg"
 },
 {
 "id": "livre-010",
@@ -206,6 +237,17 @@
 "large": "/atelier/feed-large-2027-01-10.webp"
 },
 {
+"id": "plus-069",
+"date": "2027-01-10",
+"liste": "plus",
+"titre": "Quiz express n° 2",
+"accroche": "Trois questions, trois profs : qui fait 3 sur 3 ?",
+"texte": "Trois questions, trois profs : qui fait 3 sur 3 ?\n\n• On peut voir les microbes sans microscope.\n• Au début du conte, on présente le héros.\n• Une plante ne meurt jamais.\n\nAlors, combien sur 3 ?\n\n.\n.\nRéponses : faux, vrai, faux.",
+"video": "/__l5e/assets-v1/5d02ebe4-b941-45e6-8940-cbfc828da9cd/plus-069.mp4",
+"post": "/__l5e/assets-v1/714ffb08-ca7e-4e29-bba0-0543b20a5d58/plus-069-post.jpg",
+"story": "/__l5e/assets-v1/ee69ffd6-3024-48ba-81c7-d9f2e4a03a8c/plus-069-story.jpg"
+},
+{
 "id": "livre-009",
 "date": "2027-01-09",
 "liste": "livres",
@@ -243,6 +285,17 @@
 "story": "/__l5e/assets-v1/a35d4bc7-c788-4439-a555-dca19ef2d6ac/story-2027-01-09.jpg",
 "couverture": "/atelier/feed-2027-01-09.webp",
 "large": "/atelier/feed-large-2027-01-09.webp"
+},
+{
+"id": "plus-354",
+"date": "2027-01-09",
+"liste": "plus",
+"titre": "La classe de Pixel",
+"accroche": "Bienvenue dans la classe de l'I.A. !",
+"texte": "Bienvenue dans la classe de l'I.A. !\n\n• Une IA, c'est quoi ?\n• Poli avec l'IA ?\n• Je teste et je corrige\n\nPixel raconte : Se poser des questions après une lecture aide à mieux retenir l'histoire.\n\nEt toi, ta classe préférée ?",
+"video": "/__l5e/assets-v1/b820dad6-d72e-430d-bd1d-902848053d90/plus-354.mp4",
+"post": "/__l5e/assets-v1/75dca969-eb9b-4f77-a8f9-701dcee35226/plus-354-post.jpg",
+"story": "/__l5e/assets-v1/d7e8dc1b-9f2c-4c23-b05e-3c85adafecd1/plus-354-story.jpg"
 },
 {
 "id": "livre-008",
@@ -284,6 +337,17 @@
 "large": "/atelier/feed-large-2027-01-08.webp"
 },
 {
+"id": "plus-159",
+"date": "2027-01-08",
+"liste": "plus",
+"titre": "Mesurer les angles",
+"accroche": "Un angle droit mesure 90 degrés. Je plie pour trouver la moitié d'un angle !",
+"texte": "Un angle droit mesure 90 degrés. Je plie pour trouver la moitié d'un angle !\n\n• Un angle droit mesure quatre-vingt-dix degrés.\n• On peut ajouter des angles ou les partager en deux par pliage.\n\nPour les parents : Le pliage des coins de feuille permet de construire 90°, 45° et 22,5° sans rapporteur.",
+"video": "/__l5e/assets-v1/62bc7ff6-0c5d-4007-b527-2e30c2993db5/plus-159.mp4",
+"post": "/__l5e/assets-v1/6fbf6666-5bb2-4b78-a593-f1107c4724b9/plus-159-post.jpg",
+"story": "/__l5e/assets-v1/b03bf72d-0ada-4bf1-bf21-3f715aba01c2/plus-159-story.jpg"
+},
+{
 "id": "livre-007",
 "date": "2027-01-07",
 "liste": "livres",
@@ -321,6 +385,17 @@
 "story": "/__l5e/assets-v1/5b510318-65c6-4845-9789-d0d01d45d51b/story-2027-01-07.jpg",
 "couverture": "/atelier/feed-2027-01-07.webp",
 "large": "/atelier/feed-large-2027-01-07.webp"
+},
+{
+"id": "plus-002",
+"date": "2027-01-07",
+"liste": "plus",
+"titre": "Head, shoulders, knees and toes",
+"accroche": "Une comptine pour apprendre ton corps : chante et touche ta tête, tes épaules, tes genoux et tes pieds !",
+"texte": "Une comptine pour apprendre ton corps : chante et touche ta tête, tes épaules, tes genoux et tes pieds !\n\n• Chante la comptine et touche ta tête, tes épaules, tes genoux et tes pieds.\n• Au jeu Simon says, on bouge seulement si Simon le dit !\n\nLe savais-tu ? : Le jeu Simon says existe aussi en France : chez nous, on l'appelle « Jacques a dit ».\n\nTu avais trouvé ? Dis-le en commentaire !",
+"video": "/__l5e/assets-v1/5f1aa4d2-5ee0-4fdb-b741-00ad24d85b5b/plus-002.mp4",
+"post": "/__l5e/assets-v1/bb4ecc75-7ad0-4781-bfb1-7afc64118766/plus-002-post.jpg",
+"story": "/__l5e/assets-v1/c03b0b18-276a-47c9-81c3-3492d5eef811/plus-002-story.jpg"
 },
 {
 "id": "livre-006",
@@ -362,6 +437,28 @@
 "large": "/atelier/feed-large-2027-01-06.webp"
 },
 {
+"id": "plus-224",
+"date": "2027-01-06",
+"liste": "plus",
+"titre": "Explique-moi comme si j'avais 8 ans",
+"accroche": "Tu as le droit de demander une explication plus simple. C'est même très malin !",
+"texte": "Tu as le droit de demander une explication plus simple. C'est même très malin !\n\n• Demande un exemple de tous les jours.\n• Ce n'est pas tricher : c'est apprendre à comprendre.\n\nLe petit plus : Si tu ne comprends toujours pas, demande à ta maîtresse ou ton maître : c'est son métier et elle ou il te connaît !\n\nEt chez vous, comment faites-vous ?",
+"video": "/__l5e/assets-v1/294d153f-ee38-426e-b3e7-29a74e70794d/plus-224.mp4",
+"post": "/__l5e/assets-v1/c6bdea66-c22f-4d99-91c1-ac3b4c04a7ba/plus-224-post.jpg",
+"story": "/__l5e/assets-v1/3f344fb8-d055-4d48-98d8-7c43d451c4f9/plus-224-story.jpg"
+},
+{
+"id": "plus-118",
+"date": "2027-01-06",
+"liste": "plus",
+"titre": "Dire bonjour",
+"accroche": "Répète avec Myrtillou et Pixel !",
+"texte": "Répète avec Myrtillou et Pixel !\n\n• Hello! = Bonjour !\n• Good morning! = Bonjour ! (le matin)\n• Good afternoon! = Bonjour ! (l'après-midi)\n\nQuel mot veux-tu apprendre ensuite ?",
+"video": "/__l5e/assets-v1/4af1867b-58e0-4b2d-a2f6-cd2111533780/plus-118.mp4",
+"post": "/__l5e/assets-v1/30b8c45b-766e-4de8-9a7b-b11229085739/plus-118-post.jpg",
+"story": "/__l5e/assets-v1/fcbc8fe2-74fa-4426-85e6-12cb4fb5b78f/plus-118-story.jpg"
+},
+{
 "id": "livre-005",
 "date": "2027-01-05",
 "liste": "livres",
@@ -401,6 +498,17 @@
 "large": "/atelier/feed-large-2027-01-05.webp"
 },
 {
+"id": "plus-304",
+"date": "2027-01-05",
+"liste": "plus",
+"titre": "La course aux étoiles",
+"accroche": "Cours avec Riko !",
+"texte": "Cours avec Riko !\n\n• Attrape les étoiles ! Évite les champignons. Appuie sur les grosses flèches.\n\nTu joues ? : Cours avec Riko !\n\nTu relèves le défi ?",
+"video": "/__l5e/assets-v1/f4a4ada4-166b-4bbc-9fff-fa8461a4aaba/plus-304.mp4",
+"post": "/__l5e/assets-v1/de82bcd5-75a4-4faf-9f94-048fb8d44e99/plus-304-post.jpg",
+"story": "/__l5e/assets-v1/f376c516-4e7c-4988-8d29-1cf0a09e2089/plus-304-story.jpg"
+},
+{
 "id": "livre-004",
 "date": "2027-01-04",
 "liste": "livres",
@@ -438,6 +546,17 @@
 "story": "/__l5e/assets-v1/4adfc8ec-7f39-4020-b958-1e224351ba2c/story-2027-01-04.jpg",
 "couverture": "/atelier/feed-2027-01-04.webp",
 "large": "/atelier/feed-large-2027-01-04.webp"
+},
+{
+"id": "plus-254",
+"date": "2027-01-04",
+"liste": "plus",
+"titre": "1789 : les droits de l'Homme",
+"accroche": "En août 1789, les privilèges sont abolis et les droits de l'Homme sont écrits !",
+"texte": "En août 1789, les privilèges sont abolis et les droits de l'Homme sont écrits !\n\n• Le quatre août, les privilèges sont abolis.\n• Le vingt-six août, la Déclaration des droits de l'Homme dit : libres et égaux en droits.\n\nLe savais-tu ? : La Déclaration de 1789 est toujours inscrite dans notre Constitution d'aujourd'hui.\n\nTu le savais ?",
+"video": "/__l5e/assets-v1/b96f1cad-405e-4d70-92e3-086f9e5b806a/plus-254.mp4",
+"post": "/__l5e/assets-v1/11b666aa-c775-4cb9-bf0a-f0aa95d79c20/plus-254-post.jpg",
+"story": "/__l5e/assets-v1/f0d7adc1-cdb6-4998-8e7e-5f0b181d8977/plus-254-story.jpg"
 }
 ]
 }

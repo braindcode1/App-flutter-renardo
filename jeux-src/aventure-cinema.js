@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { CONTES, fichierVoix, lecture } from './aventure-contes.js';
 import { musique } from './aventure-musique.js';
 import PRETES from './aventure-contes-voix.js';
+import { regard } from './grand-bibliotheque.js';
 import { audio, dire, voix as enregistrement } from './circuit-sons.js';
 
 const $ = (s) => document.querySelector(s), V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -35,6 +36,7 @@ export function creerCinema(S) {
 
   // ---------------------------------------------------------------- les plans : où est la caméra, où est le héros
   const PLANS = {
+    bibliotheque: regard,
     large: (k, c) => ({ pos: V(mix(-15, 11, k), 9 + k * 2, c.R < 40 ? 37 : c.R * 0.62), vise: V(0, c.R < 40 ? 8 : 5, -4), fov: 44 }),
     large2: (k) => ({ pos: V(mix(3, 0, k), mix(6, 25, k), mix(21, 45, k)), vise: V(0, 6, 0), fov: 46 }),
     monte: (k) => ({ pos: V(mix(17, -9, k), mix(3, 15, k), mix(26, 30, k)), vise: V(0, mix(5, 12, k), 0), fov: 44 }),

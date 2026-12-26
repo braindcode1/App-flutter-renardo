@@ -12,7 +12,7 @@ import 'sons.dart';
 /// deux doigts agrandissent, et le livre s'ouvre en plein écran.
 /// [chapitres] : un mot et sa page, pour y aller d'un geste.
 class Feuilleter extends StatefulWidget {
-  const Feuilleter({super.key, required this.total, required this.page, this.format = a4, this.chapitres = const [], this.couleur = Couleurs.sapin, this.encre = Couleurs.encre, this.debut = 0, this.plein = false});
+  const Feuilleter({super.key, required this.total, required this.page, this.format = a4, this.chapitres = const [], this.couleur = Couleurs.sapin, this.encre = Couleurs.encre, this.debut = 0, this.plein = false, this.ou, this.apres, this.marge = 22});
   static const a4 = Size(595, 842);
   final int total;
   final Widget Function(int n) page;
@@ -22,6 +22,13 @@ class Feuilleter extends StatefulWidget {
 
   /// La page ouverte au départ.
   final int debut;
+
+  /// La page ouverte, suivie et choisie de l'extérieur : l'écran a alors ses propres boutons, et la barre s'en va.
+  final ValueNotifier<int>? ou;
+
+  /// Ce qu'on fait en tournant la dernière page.
+  final VoidCallback? apres;
+  final double marge;
 
   /// Déjà en plein écran : la croix referme, et rend la page où l'on est.
   final bool plein;
@@ -42,14 +49,20 @@ class _FeuilleterState extends State<Feuilleter> with SingleTickerProviderStateM
   @override
   void initState() {
     super.initState();
+    widget.ou?.addListener(_suivre);
     _loupe.addListener(() {
       final a = _loupe.value.getMaxScaleOnAxis() > 1.02;
       if (a != _agrandi) setState(() => _agrandi = a);
     });
   }
 
+  void _suivre() {
+    if (widget.ou!.value != i) _aller(widget.ou!.value);
+  }
+
   @override
   void dispose() {
+    widget.ou?.removeListener(_suivre);
     _ou.dispose();
     _loupe.dispose();
     super.dispose();
@@ -63,6 +76,7 @@ class _FeuilleterState extends State<Feuilleter> with SingleTickerProviderStateM
       if ((n - i).abs() > 1) _ou.value = (n > i ? n - 1 : n + 1).toDouble();
       _loupe.value = Matrix4.identity();
       setState(() => i = n);
+      widget.ou?.value = n;
       if (_ici >= 0) {
         if (_mots[_ici].currentContext case final c?) unawaited(Scrollable.ensureVisible(c, alignment: .5, duration: Anim.permises(context) ? const Duration(milliseconds: 220) : Duration.zero));
       }
@@ -150,7 +164,7 @@ class _FeuilleterState extends State<Feuilleter> with SingleTickerProviderStateM
     final pages = LayoutBuilder(
       key: const Key('cahier-pages'),
       builder: (_, c) {
-        final marge = widget.plein ? 0.0 : 22.0, l = min(c.maxWidth - 2 * marge, c.maxHeight * widget.format.aspectRatio), s = Size(l, l / widget.format.aspectRatio);
+        final marge = widget.plein ? 0.0 : widget.marge, l = min(c.maxWidth - 2 * marge, c.maxHeight * widget.format.aspectRatio), s = Size(l, l / widget.format.aspectRatio);
         return GestureDetector(
           behavior: HitTestBehavior.opaque,
           // agrandie, la page se promène sous le doigt ; sinon, le doigt la tourne
@@ -160,6 +174,7 @@ class _FeuilleterState extends State<Feuilleter> with SingleTickerProviderStateM
               ? null
               : (d) {
                   final e = _ou.value - _prise, vite = d.primaryVelocity ?? 0;
+                  if (_prise == widget.total - 1 && vite < -250 && e >= 0) widget.apres?.call();
                   _aller(vite < -250 && e > 0 || e > .35 ? _prise + 1 : (vite > 250 && e < 0 || e < -.35 ? _prise - 1 : _prise));
                 },
           onHorizontalDragCancel: _agrandi ? null : () => _aller(i),
@@ -212,7 +227,7 @@ class _FeuilleterState extends State<Feuilleter> with SingleTickerProviderStateM
           ),
         ),
       Expanded(child: pages),
-      barre,
+      if (widget.ou == null) barre,
     ]);
   }
 }

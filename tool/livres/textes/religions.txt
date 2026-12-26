@@ -1,0 +1,286 @@
+# = titre | début | fin | leçons liées   puis   image | phrase   (L<num>:<k> = scène de leçon, M<pays> = capitale, D<nom> = fête)
+= Une petite bougie | Il fait nuit. On allume une bougie. | Une bougie toute seule, c'est déjà une fête. | 707,716,717
+L707:2 | À Noël, on allume des lumières.
+L716:2 | À Hanoukka, on allume une bougie de plus chaque soir.
+L717:2 | À Divali, on allume des petites lampes.
+L718:3 | À Vesak, on allume des lanternes.
+= Chut, on entre | Il y a des maisons où l'on parle tout bas. | On ressort. On peut de nouveau courir ! | 640
+L640:2 | Voici une église, une mosquée, une synagogue, un temple.
+L640:3 | On entre doucement.
+L640:5 | On regarde les couleurs. On ne crie pas.
+bibliotheque:souris,riko | Plume marche sur la pointe des pattes.
+= On partage ! | Chez Adam, chez Emma, chez Priya, on met la table. | Il ne reste rien. C'est qu'on était nombreux ! | 714,709
+L709:3 | Chez Emma, on partage une galette.
+L714:2 | Chez Adam, on attend le soir, puis on mange tous ensemble.
+L717:3 | Chez Priya, on partage des douceurs.
+L716:3 | Chez Samuel, on trempe la pomme dans le miel.
+= Les œufs du jardin | Il y a un œuf sous le banc. Et un autre dans la botte ! | Riko a trouvé le dernier. Il était assis dessus. | 711
+L711:1 | C'est Pâques, une fête du printemps.
+L711:3 | On cherche des œufs de toutes les couleurs.
+Dfete-paques | Un œuf, c'est la vie qui commence.
+jardin-fleurs:poule,riko | La poule compte les siens. Il n'en manque pas.
+= Bonne fête, mon ami ! | Aujourd'hui, c'est la fête chez mon ami. Et moi ? | Maintenant, j'attends deux fêtes : la mienne et la sienne. | 646,715
+L715:1 | Il m'apporte un gâteau.
+L715:3 | Je lui dis : « Bonne fête ! »
+L646:1 | Nos fêtes ne sont pas les mêmes.
+ecole-foret:adam,noe | Mais on joue ensemble quand même !
+= Le bain de couleurs | Attention, ça va éclabousser ! | On est tous de la même couleur : multicolores ! | 717
+L717:1 | En Inde, au printemps, c'est Holi.
+L717:2 | On lance des poudres roses, vertes, jaunes et bleues.
+scene-fete:priya,goutte-rouge,goutte-bleue | Priya est rose. Non, bleue. Non, les deux !
+Min | Toute la ville rit.
+= La lanterne qui flotte | Une lanterne se pose sur l'eau. Elle ne fait pas de bruit. | Bonne nuit, petite lanterne. | 718
+L718:1 | Elle a la forme d'une fleur de lotus.
+L718:2 | C'est Vesak, la fête du Bouddha.
+L718:3 | Ce jour-là, on prend soin de tous : les gens, les chats, les fourmis.
+riviere:rainette,cigogne | La grenouille la regarde passer.
+= Qui porte la couronne ? | Dans la galette, il y a une fève. Attention aux dents ! | La couronne est un peu grande. On est roi quand même, jusqu'à demain. | 709
+L709:1 | Le plus jeune se glisse sous la table et dit : « Celle-là est pour toi ! »
+L709:2 | L'Épiphanie rappelle l'histoire des Rois mages, venus de loin.
+L709:4 | Au Mexique, la galette est un anneau de brioche.
+L709:5 | En Espagne, c'est aussi une couronne sucrée.
+scene-fete:roi,riko | « J'ai la fève », dit Riko. Et il l'avale presque.
+= La Lune fait le calendrier | La Lune est toute fine, ce soir. On dirait un sourire. | Et pendant ce temps, le Soleil, lui, fait les saisons. Chacun son travail. | 714,719
+L714:1 | Quand on voit la fine lune, le mois de ramadan peut commencer.
+L714:2 | Le jour, beaucoup de musulmans jeûnent. Le soir, on se retrouve à table.
+L714:3 | C'est un mois de prière et de partage. Les enfants, eux, mangent à midi !
+L719:1 | Douze lunes, c'est un peu plus court qu'une année.
+L714:4 | Alors le ramadan se promène : une fois l'hiver, une fois l'été.
+= Huit soirs pour Samuel | Samuel compte sur ses doigts. Il lui en faut huit. | Le huitième soir, la fenêtre brille tellement que le chat plisse les yeux. | 716
+L716:1 | Le premier soir, une petite flamme. Et une bougie qui sert à allumer les autres.
+L716:2 | Chaque soir de Hanoukka, on en ajoute une.
+scene-fete:samuel,mamie | On joue avec une toupie. Mamie triche. Tout le monde le sait.
+L716:3 | On raconte une très vieille histoire : celle d'une petite fiole d'huile qui dura huit jours.
+= Le pain sans patience | Pour Pessah, on mange un pain tout plat. Pourquoi est-il si plat ? | « Et pourquoi cette nuit est-elle différente ? » demande le plus jeune. Justement : parce qu'on pose des questions. | 716
+L716:3 | On raconte qu'il a fallu partir vite, très vite. La pâte n'a pas eu le temps de lever.
+desert:dromadaire,cigogne | Le récit parle d'un long voyage, vers la liberté.
+L716:4 | Pendant le repas, le plus jeune enfant pose quatre questions.
+Mil | Cette histoire se raconte depuis des milliers d'années.
+= Noël à la plage | Lucas met son bonnet. En Australie, Jack met son maillot. | Ils se sont envoyé une carte postale. L'une avait du sable, l'autre un peu de neige fondue. | 707
+L707:1 | En France, Noël arrive au début de l'hiver.
+L707:3 | En Australie, le 25 décembre, c'est l'été ! On pique-nique sur le sable.
+L707:2 | Pour les chrétiens, Noël fête la naissance de Jésus.
+L707:4 | Pour beaucoup de familles, c'est aussi un moment pour être ensemble.
+Mau | Le sapin a chaud. On lui a mis des lunettes.
+= Les gâteaux des voisins | Ding dong ! Une assiette sonne à la porte. | L'assiette est revenue pleine. Elle a passé la journée à monter et à descendre. | 715
+L715:1 | Derrière l'assiette, il y a Rayan. « C'est l'Aïd ! »
+L715:2 | L'Aïd el-Fitr fête la fin du mois de ramadan.
+L715:4 | Au Maroc, en Turquie, au Sénégal, les gâteaux ne sont pas les mêmes.
+L715:3 | On pense à chacun, et d'abord à ceux qui n'ont pas grand-chose.
+ville:rayan,mamie,riko | Mamie du troisième n'est pas musulmane. Mais elle est très forte en gâteaux.
+= Mille petites lampes | Priya remplit des petites lampes en terre. Une goutte d'huile, une mèche, et hop. | Vue du ciel, la rue ressemblait à une phrase écrite en lumière. | 717
+L717:1 | Il y en a sur les marches, les murs, les fenêtres.
+L717:2 | C'est Divali, une grande fête née en Inde.
+L717:3 | Le mot veut dire « rangée de lampes ». La fête porte bien son nom.
+L657:3 | On raconte que la lumière gagne toujours contre la nuit. Il suffit d'être plusieurs.
+Min | On balaie, on chante, on s'offre des douceurs.
+= Le tour du monde des clochers | D'en haut, la cigogne regarde les toits. Certains montrent le ciel du doigt. | La cigogne s'est posée sur le plus haut. Elle n'a pas choisi. Il y avait de la place, c'est tout. | 640
+L640:1 | Un clocher : on y entend les cloches. C'est une église.
+L640:2 | Un minaret : une voix appelle à la prière. C'est une mosquée.
+Mth | Des toits dorés, en Thaïlande : ce sont des temples bouddhistes.
+Min | Des tours couvertes de statues, en Inde : ce sont des temples hindous.
+L640:4 | Notre-Dame de Paris a plus de huit cents ans. Elle a eu un gros chagrin, un feu. On l'a soignée.
+= L'éléphant sur la porte | Au-dessus de la porte de la grand-mère de Priya, il y a un monsieur à tête d'éléphant. | Priya lui a mis une fleur. « Il n'a rien dit, raconte-t-elle, mais il a eu l'air content. » | 657
+Min | Il s'appelle Ganesh. Beaucoup d'hindous le saluent avant de commencer quelque chose de nouveau.
+L657:1 | L'hindouisme est né en Inde, il y a très longtemps.
+L657:2 | On y raconte des histoires pleines de héros, de singes et de rivières.
+scene-fete:elephant,priya | « Avant une dictée, on peut ? » demande Priya.
+L657:3 | À Divali et à Holi, ces histoires sortent dans la rue.
+= Le prince qui voulait comprendre | Il y a très longtemps, en Asie, un prince vivait dans un palais où tout allait bien. | On l'a appelé le Bouddha. Cela veut dire : celui qui s'est éveillé. | 657,718
+moyen-age:petit-roi | Il s'appelait Siddhartha. On lui cachait la tristesse, la maladie et la vieillesse.
+L718:2 | Un jour, il est sorti. Il a tout vu d'un coup.
+foret-printemps:tortue,riko | Alors il a quitté son palais. Il a cherché longtemps. On raconte qu'il s'est assis sous un grand arbre.
+L718:3 | Il a enseigné à ne pas faire de mal aux êtres vivants, et à regarder le monde avec calme.
+L718:4 | À Vesak, les bouddhistes se souviennent de lui.
+= Trois livres sur une table | Trois livres anciens sont posés côte à côte. Ils ne se disputent pas. | On a refermé la fenêtre. Un courant d'air voulait tourner les pages plus vite que nous. | 651
+L651:1 | La Torah est le livre du judaïsme.
+L651:2 | La Bible est le livre du christianisme.
+bibliotheque:livre,riko | Le Coran est le livre de l'islam.
+L651:3 | Dans chacun, on parle d'un même ancêtre : Abraham.
+L651:5 | On peut les étudier en classe, comme l'histoire. Étudier, ce n'est pas prier.
+= La ville aux trois histoires | Jérusalem est une vieille dame de pierre claire. Elle a la mémoire longue. | Le soir, les pierres gardent la chaleur du jour. Sans demander à qui elle était destinée. | 651
+L651:4 | Trois religions la trouvent importante.
+Mil | Des juifs prient devant un très vieux mur, le Mur occidental.
+L640:2 | Des chrétiens visitent l'église du Saint-Sépulcre.
+L651:2 | Des musulmans prient à la mosquée al-Aqsa.
+desert:colombe,moineau | Les moineaux, eux, visitent tout. Dans la même journée.
+= Pourquoi se couvrir la tête ? | Riko a un chapeau. Doit-il l'enlever ? Doit-il le mettre ? | Riko a demandé à la porte. Il y avait une pancarte. C'est souvent plus simple de demander. | 640,659
+L640:3 | Dans une église, les hommes enlèvent souvent leur chapeau.
+L640:2 | Dans une synagogue, ils se couvrent la tête.
+L640:5 | Dans une mosquée, on enlève ses chaussures.
+Mth | Dans un temple bouddhiste aussi, on se déchausse.
+L659:3 | Le geste change. L'idée est la même : ici, je fais attention.
+= Le calendrier a deux aiguilles | Noël ne bouge jamais. Pâques se promène. Le ramadan voyage. Qui commande ? | Riko a voulu inventer un calendrier des carottes. Il ne dure que jusqu'à la récolte. | 719
+L719:2 | Notre calendrier suit le Soleil : une année, un tour complet de la Terre.
+L719:3 | Le calendrier musulman suit la Lune : l'année y est plus courte d'environ onze jours.
+L719:4 | Le calendrier hébraïque suit les deux. De temps en temps, il ajoute un mois entier !
+L719:1 | Voilà pourquoi certaines fêtes ont l'air de bouger. En vrai, elles sont très à l'heure. À une autre horloge.
+= Jean, Samuel et la colline | Sur la colline, il y a deux maisons anciennes. Une église. Une synagogue. | Aujourd'hui, la clé des deux maisons pend au même clou, chez la gardienne. C'était plus pratique. | 640,646
+montagne:samuel,tom | Tom et Samuel jouent au ballon entre les deux.
+L640:4 | Le ballon tombe dans la cour de l'église. Le prêtre le renvoie. Bon pied.
+L640:2 | Puis dans celle de la synagogue. Le rabbin le renvoie. Meilleur pied.
+L646:2 | « Lequel est le plus fort ? » demande Riko. « Au ballon ? » dit Tom.
+= Je ne crois pas, et alors ? | Chez Zoé, on ne prie pas. À table, on parle surtout du chat. | Zoé et Rayan se sont assis au même endroit. Le banc n'avait rien demandé. | 646
+L646:1 | « Tu ne crois en rien ? » demande quelqu'un. « Si, dit Zoé. Je crois qu'il va pleuvoir. »
+L646:2 | Croire, ne pas croire, changer d'avis : chacun est libre.
+L646:3 | Personne n'a le droit d'obliger quelqu'un.
+L646:5 | Et chacun a le droit d'être respecté.
+L646:4 | En France, la loi le dit depuis 1905. Elle est vieille, mais elle marche encore.
+= La porte sans mur | Au Japon, au bord d'une forêt, il y a une porte rouge. Elle n'a pas de mur. | On repassa sous la porte. De ce côté-ci, le vent avait un autre bruit. | 657
+Mjp | Elle s'appelle un torii. Elle dit : « Ici commence un lieu sacré. »
+L657:4 | Le shinto est une tradition très ancienne du Japon.
+foret-printemps:cigogne,caillou | On y honore les kamis : des esprits liés à la nature, aux arbres, aux rivières, aux ancêtres.
+riviere:goutte-bleue,kenji | Avant d'entrer, Kenji se rince les mains et la bouche.
+montagne:geant,cascade | « Même la montagne a un esprit ? » « Tu l'as déjà regardée de près ? » répond Kenji.
+= Le jour des petites pattes | Le jour de Vesak, dans certains pays, on ouvre des cages. | Riko a relâché un escargot. Il n'était pas prisonnier. Mais il a apprécié le geste. | 718
+L718:1 | Des lanternes en papier se balancent dans les rues.
+Mlk | Au Sri Lanka, des villes entières s'illuminent.
+L718:3 | On donne à manger à ceux qui ont faim, sans demander leur nom.
+L718:4 | Les Nations unies reconnaissent ce jour depuis 1999.
+foret-printemps:hirondelle,fourmi | Et ce jour-là, on regarde un peu mieux où l'on marche.
+= Une fête, cent recettes | Goûte et devine. Quelle fête est-ce ? | On a demandé la recette. On a reçu un tablier. | 709,715,720
+L709:3 | Une galette et une fève : l'Épiphanie.
+L716:2 | Des beignets dorés dans l'huile : Hanoukka.
+L715:4 | Des petits gâteaux aux dattes ou aux amandes : l'Aïd.
+L717:3 | Des douceurs au lait et à la cardamome : Divali.
+L720:3 | Des raviolis pliés comme des petits bateaux : le Nouvel An chinois.
+= Le pèlerin aux grands pieds | Il marche depuis trente jours. Il a trois chaussettes. Personne ne sait pourquoi trois. | À l'arrivée, il s'est assis. Il avait cherché une réponse. Il avait trouvé des jambes. | 657,651
+montagne:capitaine-flore,caillou | Un pèlerinage, c'est un voyage vers un lieu important pour sa foi.
+Msa | Beaucoup de musulmans rêvent d'aller à La Mecque, en Arabie saoudite, au moins une fois dans leur vie.
+Mes | Des chrétiens marchent vers Saint-Jacques-de-Compostelle, en Espagne. On suit des coquilles.
+Min | Des millions d'hindous se baignent dans le Gange, un fleuve sacré.
+L659:4 | Certains marchent sans prier. Ils disent que marcher, déjà, c'est une manière de demander.
+= Le mur qui parlait en carreaux | Dans la mosquée, il n'y a pas de portrait. Il y a mieux : des étoiles qui se tiennent par la main. | Lina a dessiné une étoile, puis une autre. Elle n'a pas trouvé où s'arrêter. C'était l'idée. | 640
+Mma | Bleu, vert, blanc : des milliers de petits carreaux, les zelliges.
+L675:2 | Sur les murs, l'écriture devient dessin. C'est la calligraphie.
+Mtr | À Istanbul, une grande coupole semble posée sur la lumière.
+L640:5 | On enlève ses chaussures. Le tapis est doux comme un secret.
+bibliotheque:ours,craie | Bruno compte les symétries. Il rate son bus.
+= La lumière en morceaux | Dans la cathédrale, il fait sombre. Puis le soleil tourne. | Sur la main d'Emma, il y a un rond bleu. Elle ferme le poing. Il reste dessus. | 640
+L640:4 | Les murs s'allument : ce sont les vitraux.
+Mfr | Des morceaux de verre coloré racontent des histoires à ceux qui ne savaient pas lire.
+moyen-age:inventeur,caillou | Bâtir une cathédrale prenait souvent plus de cent ans. On commençait sans savoir qui finirait.
+L640:3 | Aujourd'hui, les uns y prient. Les autres lèvent la tête. Souvent, ce sont les mêmes.
+= L'arbre à prières | En haut de la montagne, des drapeaux claquent. Cinq couleurs, toujours les mêmes. | Le vent a tourné la page. Il n'avait pas fini sa lecture. | 657
+Mnp | Au Népal et au Tibet, on accroche des drapeaux de prière.
+ciel:flocon,hirondelle | Bleu, blanc, rouge, vert, jaune : le ciel, l'air, le feu, l'eau, la terre.
+montagne:grandmere-ama | On dit que le vent lit les mots et les emporte. Il ne fait pas de résumé.
+Mbt | Au Bhoutan aussi, ils dansent au-dessus des ponts.
+= Les douze travaux de la tolérance | Tolérance. Le mot a l'air sage. En vrai, il a beaucoup de travail. | Le soir, il est fatigué. On le laisse dormir un peu. Pas trop. | 663,650
+L663:3 | Il écoute quelqu'un qui pense autrement. Jusqu'au bout.
+L650:2 | Il jette les idées toutes faites. Elles reviennent. Il recommence.
+L663:2 | Il range : un savoir se vérifie, une croyance se respecte, une opinion se discute.
+L663:4 | Voltaire l'a défendu, au dix-huitième siècle, pour un homme condamné injustement.
+L646:3 | Il ne dit pas que tout le monde a raison. Il dit que tout le monde a une place.
+= Dix chaises pour un repas | Ce soir, on invite le monde entier. Il faut que chacun puisse manger. | À la fin, il restait une carotte. Riko a fait semblant de ne pas la voir. | 645,714
+L645:2 | Adam ne mange pas de porc. Priya ne mange pas de viande du tout.
+L645:3 | Samuel ne mélange pas la viande et le lait. Emma mange de tout, sauf les épinards.
+potager:carotte,courgette,poischiche | Le cuisinier se gratte la tête. Puis il regarde le potager.
+L645:4 | Un grand plat de légumes, des pois chiches, du riz, des herbes. Et du pain, pour pousser.
+L714:2 | On attend le coucher du soleil, pour Adam. Personne n'est mort de faim. Même pas Riko.
+= Le moine et les mille copies | Avant l'imprimerie, un livre, c'était un an de travail et un dos en compote. | Dans la marge, on a retrouvé une petite phrase, vieille de neuf cents ans : « Il fait froid. J'ai fini. » | 641,651
+moyen-age:moine,livre | Frère Anselme copie la Bible. Lettre après lettre. À la page six cents, il éternue.
+L641:2 | À la même époque, à Bagdad ou à Cordoue, on copie le Coran avec le même soin.
+L641:3 | Les scribes juifs copient la Torah sur un rouleau. À la moindre faute dans certains mots, on recommence.
+L641:4 | Au Tibet, on grave les textes à l'envers, sur du bois, pour les imprimer.
+= Le temple dans la montagne rouge | On marche dans un couloir de rochers. Soudain, une façade grande comme une ville. | En repartant, il se retourna. La montagne avait refermé la bouche. | 658,402
+Mjo | À Pétra, en Jordanie, les Nabatéens ont taillé la roche il y a deux mille ans.
+Mgr | À Athènes, le Parthénon était la maison d'Athéna.
+Meg | À Karnak, en Égypte, les colonnes sont si larges qu'il faut être plusieurs pour en faire le tour.
+Mkh | À Angkor, au Cambodge, les racines embrassent les pierres.
+L402:7 | Plus personne ne croit en Zeus. Mais on lit encore ses colères. Les histoires vivent plus longtemps que les temples.
+= Comment le monde a commencé (selon ceux qui le racontent) | Au début, il n'y avait personne pour prendre des notes. Alors chacun a raconté. | Et la science ? Elle raconte aussi. Mais elle demande des preuves, et elle a le droit de se corriger. | 430
+L430:4 | Les Grecs racontaient qu'il y avait d'abord Chaos, un grand vide. Puis vint Gaïa, la Terre.
+L430:5 | Dans la Bible, le livre de la Genèse raconte que Dieu crée le monde en six jours, et se repose le septième.
+L430:6 | Chez les Mayas, le Popol Vuh raconte que les dieux ont façonné les humains avec du maïs.
+L662:2 | Des peuples aborigènes d'Australie racontent un Temps du rêve, où des ancêtres dessinaient les paysages en marchant.
+L430:3 | Certains de ces récits sont sacrés pour des croyants. On les lit tous avec respect.
+= La maîtresse et le grand silence | Un matin, un élève demande : « Madame, il existe, Dieu ? » | À la récré, on en a reparlé. Puis le ballon est arrivé. | 663,646
+ecole-foret:mouton,ibrahim | Laina ne répond pas tout de suite. Les élèves se penchent. On entend le radiateur.
+L663:2 | « Certains en sont sûrs. D'autres sont sûrs que non. D'autres ne savent pas. Ce sont des convictions. »
+L646:4 | « À l'école publique, je n'ai pas à vous dire ce qu'il faut croire. C'est la laïcité. »
+L663:5 | « En revanche, je peux vous apprendre ce que les humains ont cru, bâti, écrit, et pourquoi. »
+ecole-foret:ibrahim,zoe | « Et vous, vous croyez ? » « Ça, dit Laina, c'est dans mon cartable à moi. »
+= Le guerrier qui posa les armes | Il y a plus de deux mille ans, un empereur indien gagna une guerre. Il regarda le champ de bataille. Il ne fit pas de fête. | Ses phrases sont encore gravées dans la pierre. L'une d'elles demande de respecter la religion des autres. | 657
+moyen-age:petit-roi,colombe | Il s'appelait Ashoka. On raconte que ce jour-là, il changea de vie.
+L657:2 | Il suivit l'enseignement du Bouddha. Il fit graver ses lois sur des rochers et des colonnes.
+Min | Il fit creuser des puits et planter des arbres le long des routes, pour l'ombre des voyageurs.
+L657:4 | Bien plus tard, le mahatma Gandhi, un hindou, lutta lui aussi sans violence.
+Mlk | Des moines partirent vers le Sri Lanka. Les idées voyagent pieds nus.
+= La maison de la sagesse | Bagdad, il y a mille deux cents ans. On y paie les traducteurs, dit-on, comme des trésors. | Le livre a changé quatre fois de langue. Il est arrivé jusqu'à toi un peu fatigué, mais entier. | 676,675
+desert:savant,dromadaire | Des caravanes apportent des manuscrits grecs, persans, indiens.
+L676:2 | Musulmans, chrétiens et juifs y travaillent dans les mêmes salles. Ils se disputent. Sur les virgules.
+bibliotheque:savant,livre | Al-Khwarizmi y écrit un livre de calcul. De son nom vient le mot « algorithme ».
+L675:3 | De son titre vient le mot « algèbre ». Bruno se lève et salue.
+espace:savant,soleil | On mesure les étoiles, pour savoir l'heure, la direction, et par curiosité pure.
+= Le carnet de la voisine athée | Madame Lenoir ne croit pas en Dieu. Elle connaît pourtant toutes les églises de la région. | Elle a légué ses carnets à la paroisse. Et une note : « Page 40, vérifiez la gouttière. » | 646,640
+ville:mamie,parapluie | « Pour les chapiteaux », dit-elle. Et parce qu'il y fait frais l'été.
+L640:4 | Elle dessine des sirènes, des musiciens, un cochon qui joue de la cornemuse.
+L646:2 | « Vous devriez croire ! » lui dit monsieur Amar. « Vous devriez dessiner ! » répond-elle.
+scene-fete:mamie,berger | Chaque vendredi, il lui apporte un couscous. Chaque lundi, elle lui rend le plat, plein.
+L646:5 | Ils ne se sont jamais convaincus. Ils ont eu mieux à faire.
+= La nuit des quatre veilleurs | La neige a bloqué le col. Dans le refuge, ils sont quatre, et une seule bûche. | À l'aube, le chasse-neige arriva. Aucun n'avait gagné. La bûche avait suffi. | 651,657,646
+foret-hiver:capitaine,berger | Une pasteure, un imam, un moine bouddhiste et une astronome. On dirait le début d'une blague.
+L651:3 | « Dans mon livre, la lumière arrive dès la première page », dit la pasteure. « Le mien commence par la miséricorde », dit l'imam.
+L718:3 | « Chez nous, on commence par s'asseoir », dit le moine. Il était déjà assis.
+espace:savant,flocon | « Cette lumière, dit l'astronome en montrant une étoile, est partie avant notre naissance. » Il y eut un silence. Le bon.
+foret-hiver:bougie,moineau | Quelqu'un remit une brindille. On ne saura jamais lequel.
+= Le mot de passe de Tombouctou | Au Mali, dans une ville de sable, des familles cachent des livres depuis des siècles. | Aujourd'hui, on les répare page par page, avec un pinceau. Il ne faut pas éternuer. | 676,654
+Mml | À Tombouctou, on étudiait le droit, les étoiles, la médecine et le Coran.
+desert:dromadaire,livre | Les manuscrits arrivaient à dos de dromadaire. Un voyageur raconte qu'on y gagnait plus avec les livres qu'avec le reste.
+L654:4 | En 2012, la guerre les a menacés. Des bibliothécaires et des familles les ont mis à l'abri dans des caisses.
+riviere:batelier,coffre | On les a fait voyager la nuit, en voiture et en pirogue.
+= Le tribunal des idées toutes faites | Le juge entre. Il a une perruque et un doute. | Le verdict tient en une ligne : « Demander avant de croire savoir. » On l'a affiché aux toilettes. C'est là qu'on lit le plus. | 650,663
+L650:1 | Premier accusé : « Ils sont tous pareils. » Il refuse de donner des noms. Il n'en connaît aucun.
+L650:3 | Deuxième accusé : « Je l'ai toujours entendu dire. » Par qui ? « Par tout le monde. » Où ? « Partout. »
+L663:2 | Un témoin s'avance : un fait. Il est petit. Il a des papiers en règle.
+L650:4 | Un second témoin : une rencontre. « On a joué au foot. Après, je n'arrivais plus à dire ils. »
+L655:2 | La défense plaide l'habitude. L'habitude pleure un peu.
+= Les fêtes qu'on n'a pas choisies | En novembre, les cimetières fleurissent. C'est une drôle de saison pour un jardin. | On ne guérit pas de ceux qui manquent. On leur met une place. | 724
+L724:2 | À la Toussaint et le lendemain, beaucoup de familles vont sur les tombes, avec des chrysanthèmes.
+L724:3 | Au Mexique, le Jour des morts sent l'orange et la brioche. On pose sur l'autel ce que la personne aimait.
+Mjp | Au Japon, pendant Obon, on accueille les ancêtres, puis on les raccompagne avec des lanternes sur l'eau.
+foret-automne:lucas,bougie | Lucas a posé un briquet, une grille de mots croisés et un caramel.
+L724:4 | Il s'est assis. Il a raconté le match. Il a perdu deux à un, papi.
+= Le musée des objets sacrés | Dans la vitrine numéro sept, un objet s'ennuie. | Le gardien éteignit la dernière salle. Il ne tournait jamais le dos à la vitrine sept. Par politesse. | 658,662
+musee:gardienne,masque | « Avant, on me portait en dansant », dit le masque. Le carton indique : « Bois, pigments. »
+musee:bougie,livre | « Moi, on m'allumait », dit la lampe. « Moi, on me chantait », dit le livre.
+L662:3 | Certains peuples ont demandé qu'on leur rende des objets, ou des ancêtres. Des musées ont accepté.
+L658:3 | Alors, que faire ? Les garder à l'abri, ou les laisser rentrer ? On en discute, et c'est bien.
+L659:2 | En attendant, on peut les regarder autrement. Non pas « c'est joli », mais « c'est à quelqu'un ».
+= Ce que disait la vieille loi | Le 9 décembre 1905, on vota une loi. Il faisait sans doute froid. | L'article premier tient en deux phrases. On peut l'apprendre par cœur. C'est même conseillé. | 646,661
+musee:borne,livre | Avant, l'État payait des prêtres, des pasteurs, des rabbins. Et se mêlait de leurs affaires.
+L646:4 | La loi sépara les Églises et l'État. L'une ne gouverne plus l'autre.
+L646:2 | Elle garantit la liberté de conscience : croire, ne pas croire, changer.
+L661:2 | Une coutume, ça se suit. Une règle, ça se décide à plusieurs. La loi, elle, est la même pour tous.
+L646:5 | Elle ne dit pas : « Cachez vos dieux. » Elle dit : « L'État n'en a pas, pour que vous puissiez choisir. »
+= La traductrice de l'intraduisible | On lui a confié trois mots. Un par religion, plus un pour la route. | Elle rendit sa copie avec un blanc au milieu. En note, elle avait écrit : « Ici, écouter. » | 651,657,653
+bibliotheque:livre,souris | « Shalom. » Paix, bonjour, au revoir, et quelque chose d'entier. Elle hésite.
+L672:2 | « Salam. » La même racine, de l'autre côté de la rue. Elle sourit.
+L657:2 | « Dharma. » L'ordre du monde, le devoir, la voie. Elle change de stylo.
+L653:3 | « Amen » n'a jamais été traduit. Il a traversé les langues en gardant son manteau.
+= Le dernier gardien du feu | Dans une maison basse, un feu brûle. On dit qu'il n'a pas dormi depuis des siècles. | Il apprit les gestes à une enfant. Le feu la regarda. Il avait déjà vu cela. | 657,664
+Mir | En Iran et en Inde vivent les zoroastriens. Leur religion est l'une des plus anciennes encore pratiquées.
+desert:berger,bougie | Le feu y est un signe de pureté et de lumière. On ne prie pas le feu : on prie devant lui.
+L657:3 | Leur devise tient en trois marches : bonnes pensées, bonnes paroles, bonnes actions.
+Min | En Inde, on les appelle les Parsis. Ils arrivèrent de Perse il y a plus de mille ans.
+L664:3 | Ils ne sont plus très nombreux. Une tradition, c'est comme un feu : cela tient à qui se lève la nuit.
+= Le guide des questions sans fond | Il y a des questions qui ont une réponse. Et il y a les autres, celles qui tiennent chaud. | Dernière page. Elle est blanche. Elle est pour la tienne. | 663,430
+L663:1 | Pourquoi y a-t-il quelque chose plutôt que rien ? Un philosophe allemand l'a demandé. On cherche encore.
+L430:2 | Les religions répondent par des récits, des gestes, des fêtes.
+espace:savant,soleil | Les sciences répondent par des mesures. Elles disent comment. Le pourquoi les fait rougir.
+bibliotheque:livre,savant | La philosophie répond par d'autres questions. C'est agaçant. C'est son métier.
+L663:3 | On peut aimer les trois. On peut n'en aimer qu'une. On peut changer mercredi.
+= Un jour ordinaire à Sarajevo | Dans une même rue, à quelques minutes à pied, il y a une mosquée, une synagogue et deux églises. | La nuit tomba sur les quatre toits en même temps. Elle ne fit pas de cérémonie. | 640,665
+Mba | On appelle parfois la ville « la Jérusalem de l'Europe ».
+L640:1 | Cinq heures : une voix monte du minaret. Le boulanger a déjà les mains dans la farine.
+L640:4 | Midi : les cloches. L'orthodoxe et la catholique ne sont pas tout à fait d'accord sur la seconde.
+L651:5 | La ville a connu la guerre, il n'y a pas si longtemps. Les murs en gardent des trous. On les montre aux enfants.
+ville:samuel,adam,sofia | Seize heures : la sortie de l'école. On ne voit plus que des cartables.
+L665:3 | Vivre ensemble, ici, n'est pas une leçon. C'est une habitude qu'on répare tous les matins.
+= La cérémonie du thé | Quatre personnes, une bouilloire, une fleur. Il ne se passera rien. C'est le programme. | En sortant, elle remarqua que la pluie avait un rythme. Il était là depuis le début. | 657,670
+Mjp | Au Japon, l'art du thé a grandi près du bouddhisme zen. On y apprend à faire une seule chose à la fois.
+L670:3 | Les moines ont rapporté le thé de Chine, il y a très longtemps. Il les aidait à rester éveillés.
+riviere:goutte-bleue | On entre en se baissant : la porte est petite exprès. Même un seigneur y laissait son sabre dehors.
+bibliotheque:kenji,mei | « On attend quoi ? » chuchote Mei. « L'eau », dit Kenji. « Et après ? » « Après, on n'attendra plus. »
+L657:4 | On tourne le bol, on boit, on regarde le fond. On dit parfois : une rencontre, une seule fois.

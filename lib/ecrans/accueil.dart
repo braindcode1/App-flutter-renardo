@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../app/version.dart';
 import '../data/anniversaire.dart';
 import '../data/saisons.dart';
 import '../data/cartes.dart';
@@ -26,6 +27,7 @@ import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import 'activite.dart';
 import 'aventure.dart';
+import 'bibliotheque.dart';
 import 'album.dart';
 import 'cantine.dart';
 import 'classes.dart' show EcranClasse;
@@ -47,7 +49,7 @@ import 'scolarite.dart';
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
 const phraseAccueil = "Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.";
 
-/// L'accueil : « Bonjour », puis un chemin en sept étapes numérotées, et tous les cours au bout.
+/// L'accueil : « Bonjour », puis un chemin en huit étapes numérotées (sept sans Internet), et tous les cours au bout.
 class Accueil extends StatelessWidget {
   const Accueil({super.key, required this.contenu, required this.progres, required this.allerA});
   final Contenu contenu;
@@ -79,12 +81,14 @@ class Accueil extends StatelessWidget {
             ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
         const espace = SizedBox(height: 14);
+        // sans Internet, pas de bibliothèque : les étapes d'après gardent leur numéro d'avant
+        final apres = Version.horsLigne ? 0 : 1;
         return ListView(
           // un écran d'avance : la visite guidée trouve le bouton suivant, même plus bas
           scrollCacheExtent: const ScrollCacheExtent.viewport(1),
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
-            // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je joue, je chante, je cuisine, je collectionne ———
+            // ——— Bonjour ! puis un seul chemin, de haut en bas : j'apprends, je choisis, je pars, je lis, je joue, je chante, je cuisine, je collectionne ———
             if (progres.feteDuJour case final f? when Fetes.apercu.value != null || f.enGrand(Progres.maintenant()) || progres.carteFeteAOuvrir(f)) ...[
               BanniereFete(key: ValueKey(f), progres: progres, fete: f, actions: actionsFete(context, progres, f)),
               espace,
@@ -160,8 +164,17 @@ class Accueil extends StatelessWidget {
                 BoutonHistoires(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranHistoires(contenu: contenu, progres: progres, allerA: allerA)))),
               ],
             ),
+            if (!Version.horsLigne)
+              _Etape(
+                numero: 4,
+                titre: 'Je lis',
+                texte: 'Un livre, une histoire, une chanson.',
+                icone: Icons.auto_stories_rounded,
+                couleur: const Color(0xFFA5521B),
+                children: [BoutonBibliotheque(progres: progres, onTap: () => EcranBibliotheque.ouvrir(context, contenu, progres))],
+              ),
             _Etape(
-              numero: 4,
+              numero: apres + 4,
               titre: 'Je joue avec mes copains',
               texte: 'La récré, mon avatar et les jeux 3D.',
               icone: Icons.sports_esports_rounded,
@@ -190,7 +203,7 @@ class Accueil extends StatelessWidget {
               ],
             ),
             _Etape(
-              numero: 5,
+              numero: apres + 5,
               titre: 'Je chante et je danse',
               texte: 'Les clips de Riko et les jeux musicaux.',
               icone: Icons.music_note_rounded,
@@ -198,7 +211,7 @@ class Accueil extends StatelessWidget {
               children: [BoutonMusique(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMusique(contenu: contenu, progres: progres, allerA: allerA))))],
             ),
             _Etape(
-              numero: 6,
+              numero: apres + 6,
               titre: 'Je cuisine',
               texte: 'Une recette à faire en famille.',
               icone: Icons.restaurant_rounded,
@@ -206,7 +219,7 @@ class Accueil extends StatelessWidget {
               children: [CarteCantine(progres: progres, onLecon: (context, n) => EcranActivite.numero(context, contenu, progres, n))],
             ),
             _Etape(
-              numero: 7,
+              numero: apres + 7,
               titre: 'Je garde mes trésors',
               texte: 'Tout ce que j\'ai gagné sur le chemin.',
               icone: Icons.emoji_events_rounded,

@@ -485,6 +485,7 @@ void main() {
         for (final n in liste('plats')) '/cantine/r/$n.webp',
         for (final n in liste('aliments')) '/cantine/a/$n.webp',
         for (final n in liste('livres')) '/carnets/$n.webp',
+        for (final n in liste('biblio')) '/bibliotheque/$n.webp',
         for (final n in liste('fetes')) '/fetes/$n.webp',
       ];
       expect(adresses.length, greaterThan(40));
@@ -536,14 +537,14 @@ void main() {
       for (final m in matieres) {
         expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
-      // « Bonjour » tout en haut, puis les sept étapes du chemin, dans l'ordre
+      // « Bonjour » tout en haut, puis les huit étapes du chemin, dans l'ordre
       double y(Finder f) => t.getTopLeft(f).dy;
       expect(y(find.text('Bonjour\u00a0!')), lessThan(60));
       expect(y(find.byKey(const Key('jouer'))), greaterThan(y(find.byKey(const Key('etape-1')))));
-      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
+      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'bibliotheque', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
         await t.scrollUntilVisible(find.byKey(Key('etape-${i + 1}')), 250, scrollable: find.byType(Scrollable).first);
         expect(find.descendant(of: find.byKey(Key('etape-${i + 1}')), matching: find.byKey(Key(cle), skipOffstage: false), skipOffstage: false), findsOneWidget, reason: 'étape ${i + 1}');
-        if (i == 3) expect(find.byKey(const Key('salle-ia'), skipOffstage: false), findsOneWidget);
+        if (i == 4) expect(find.byKey(const Key('salle-ia'), skipOffstage: false), findsOneWidget);
       }
       // une matière ouvre ses seules leçons
       await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);

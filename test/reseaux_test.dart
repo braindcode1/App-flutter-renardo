@@ -97,7 +97,7 @@ void main() {
       'instagram': 'https://www.instagram.com/lecolederiko',
       'facebook': 'https://www.facebook.com/profile.php?id=61597672996538',
     });
-    expect(defaut.presentation.keys, ['telephone', 'brochure']);
+    expect(defaut.presentation.keys, ['telephone', 'brochure', 'tutoriel']);
     expect(defaut.prochain!.date, DateTime(2027));
     for (final l in defaut.listes) {
       expect(File('assets/reseaux/rond-${l.id}.webp').existsSync(), isTrue, reason: l.id);
@@ -115,7 +115,7 @@ void main() {
   });
 
   test('le sujet du jour passe avant le livre et le devoir ; à 7 h, il y a du nouveau', () {
-    expect(janvier.duJour.map((p) => p.id), ['2027-01-12', 'livre-012', 'devoir-012']);
+    expect(janvier.duJour.map((p) => p.id), ['2027-01-12', 'livre-012', 'devoir-012', 'plus-305']);
     expect(janvier.aDuNouveau, isFalse);
     Progres.maintenant = () => janvier.prochain!.ouvre;
     expect(janvier.aDuNouveau, isTrue);
@@ -165,6 +165,7 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const Key('presentation-telephone')), findsOneWidget);
     expect(find.byKey(const Key('presentation-brochure')), findsOneWidget);
+    expect(find.byKey(const Key('presentation-tutoriel')), findsOneWidget);
     await vue(t, 'choix');
   });
 

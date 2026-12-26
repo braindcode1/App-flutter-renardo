@@ -30,6 +30,9 @@ class Voix extends ChangeNotifier {
   /// Les enregistrements des « Langues du monde », dits par une voix de la langue : `zh-ni-hao`, `pt-ola`…
   static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi)-[a-z0-9-]+$');
 
+  /// Les morceaux de l'atelier des mots (« ba », « ch », « le ») : ils se jouent par leur nom, jamais à la place d'une phrase.
+  static final morceau = RegExp(r'^(syl|son|outil)-');
+
   static String _propre(String s) => s.replaceAll(RegExp(r'<[^>]+>'), '').replaceAll('IA', 'I.A.').replaceAll('\u00a0', ' ').trim();
 
   static bool _melange = false;
@@ -67,7 +70,7 @@ class Voix extends ChangeNotifier {
       index.forEach((clip, texte) {
         _phraseDe[clip] = '$texte';
         // un mot étranger se joue par son nom : écrit pareil, il ne remplace pas une phrase française
-        if (!motEtranger.hasMatch(clip) && !clip.startsWith('avatar-') && !clip.startsWith('recre-') && !clip.startsWith('aliment-')) _clipDe[_propre('$texte')] = clip;
+        if (!motEtranger.hasMatch(clip) && !clip.startsWith('avatar-') && !clip.startsWith('recre-') && !clip.startsWith('aliment-') && !morceau.hasMatch(clip)) _clipDe[_propre('$texte')] = clip;
       });
       final bouches = jsonDecode(await rootBundle.loadString('assets/voix/bouches.json')) as Map<String, dynamic>;
       bouches.forEach((clip, piste) => _boucheDe[clip] = '$piste');

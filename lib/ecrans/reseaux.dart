@@ -77,11 +77,39 @@ Future<void> choisirPresentation(BuildContext context) async {
                   ),
             ]),
           ),
+          if (p['tutoriel'] case final v?) ...[
+            const SizedBox(height: 16),
+            Text('Les vidéos tutoriels', style: _gras.copyWith(fontSize: 20)),
+            const SizedBox(height: 8),
+            Material(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(24),
+              elevation: 3,
+              clipBehavior: Clip.antiAlias,
+              child: InkWell(
+                key: const Key('presentation-tutoriel'),
+                onTap: () => Navigator.of(context).pop('tutoriel'),
+                child: Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Row(children: [
+                    SizedBox(width: 62, height: 110, child: _Image(v.affiche, rayon: 12, jouer: true)),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Text('Riko chaque jour', style: _gras.copyWith(fontSize: 20)),
+                        const Text('Comment ouvrir le sujet du jour, en 37 secondes', style: TextStyle(fontSize: 14.5, height: 1.2, fontWeight: FontWeight.w700)),
+                      ]),
+                    ),
+                  ]),
+                ),
+              ),
+            ),
+          ],
         ]),
       ),
     ),
   );
-  if (choix != null && context.mounted) await EcranFilm.ouvrir(context, p[choix]!.video, titre: 'La vidéo de Riko');
+  if (choix != null && context.mounted) await EcranFilm.ouvrir(context, p[choix]!.video, titre: choix == 'tutoriel' ? 'Riko chaque jour' : 'La vidéo de Riko');
 }
 
 /// Le bouton de la vidéo de présentation. Absent de la version sans Internet.
@@ -276,6 +304,8 @@ class _EcranReseauxState extends State<EcranReseaux> with _SuitLeJour {
 
   Widget _ecran(BuildContext context) => Scaffold(
         appBar: AppBar(title: const Text('Riko chaque jour'), actions: [
+          if ((widget.reseaux ?? Reseaux.fil.value)?.presentation['tutoriel'] case final v? when !Version.horsLigne)
+            IconButton(key: const Key('tutoriel-reseaux'), tooltip: 'La vidéo tutoriel', onPressed: () => unawaited(EcranFilm.ouvrir(context, v.video, titre: 'Riko chaque jour')), icon: const Icon(Icons.play_circle_fill_rounded, size: 30, color: Couleurs.rouge)),
           if (widget.progres != null) IconButton(key: const Key('aide-reseaux'), tooltip: 'Comment ça marche ?', onPressed: _montrerVisite, icon: const Icon(Icons.help_rounded, size: 30)),
           const SizedBox(width: 6),
         ]),
@@ -790,6 +820,7 @@ class CarteRiko extends StatelessWidget {
     'parents': ('Parents', Color(0xFF1A9DAA), Color(0xFF07606C)),
     'livres': ('Livre', Color(0xFFE0A526), Color(0xFF94610A)),
     'devoir': ('Le devoir du jour', Color(0xFFE0489B), Color(0xFF9A1560)),
+    'plus': ('Bonus', Color(0xFF7BB929), Color(0xFF3F7A0B)),
   };
   static const _amis = ['citron', 'blaireau', 'fraise', 'mouton', 'champignon', 'raton', 'marmotte', 'pomme', 'castor', 'carotte', 'herisson', 'myrtille', 'faon', 'souris'];
 

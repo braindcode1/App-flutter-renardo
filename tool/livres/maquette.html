@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La bibliothèque de Riko</title><style>
+@font-face{font-family:Baloo;src:url(BALOO_)}@font-face{font-family:Nunito;src:url(NUNITO_)}
+*{box-sizing:border-box;margin:0}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}:focus-visible{outline:4px solid #1c6fd1;outline-offset:3px}
+body{font:16px/1.35 Nunito;color:#2b2118;background:#F7EDDB;min-height:100vh}h1,h2,b{font-family:Baloo;font-weight:400}
+header{background:#1F6B3A;color:#fff;padding:18px 20px 0;position:sticky;top:0;z-index:5}header h1{font-size:27px;line-height:1.1}header p{color:#D7F0DC}
+nav{display:flex;gap:4px;overflow-x:auto;padding-top:12px;scrollbar-width:none}nav button{font:17px Baloo;padding:11px 15px 7px;border-radius:14px 14px 0 0;color:#D7F0DC;white-space:nowrap;min-height:44px}nav button[aria-pressed=true]{background:#F7EDDB;color:#1F6B3A}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:26px 16px;padding:24px 18px 60px;max-width:1080px;margin:auto}
+.l{position:relative}.cv{display:block;width:100%;position:relative;aspect-ratio:3/4;border-radius:5px 14px 14px 5px;background:#ccc;box-shadow:0 8px 16px rgba(80,50,20,.28);transition:transform .2s}.cv>img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}.cv::before{content:"";position:absolute;inset:0 auto 0 0;width:9px;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.25),transparent);z-index:1}
+.cv:active{transform:scale(.97)}.l h2{font-size:17px;line-height:1.12;margin-top:11px;text-wrap:balance}.l p{font-size:14px;color:#6b5a48}
+.co{position:relative;margin-bottom:26px}.act{position:absolute;right:6px;bottom:-20px;display:flex;gap:8px;z-index:3}.act button{width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.25);display:grid;place-items:center}.act svg{width:23px;fill:none;stroke:#7a6a58;stroke-width:2.2;stroke-linejoin:round}.act .on.f svg{fill:#E0315B;stroke:#E0315B}.act .on.r svg{fill:#1c6fd1;stroke:#1c6fd1}.act .on{animation:pop .35s}
+@keyframes pop{40%{transform:scale(1.35)}}
+/* un livre lu : reliure dorée, reflet et médaille */
+.lu .cv{padding:8px;background:linear-gradient(135deg,#F7C93E,#FFF3B8 28%,#D9971B 52%,#FFE784 76%,#C98412);box-shadow:0 8px 20px rgba(190,125,10,.5)}.lu .cv>img{border-radius:3px 8px 8px 3px}.lu .cv::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.65) 50%,transparent 58%) 130% 0/280% 100%;animation:refl 5s infinite}@keyframes refl{0%,60%{background-position:130% 0}100%{background-position:-60% 0}}
+.med{position:absolute;left:-8px;bottom:-24px;width:68px;height:68px;z-index:3;display:grid;place-items:center;background:#1F6B3A;color:#fff;font:21px/1 Baloo;padding-top:4px;clip-path:polygon(50% 0,60% 9%,73% 5%,79% 17%,93% 20%,91% 34%,100% 45%,93% 57%,97% 70%,85% 77%,82% 90%,68% 89%,58% 100%,47% 92%,34% 97%,27% 85%,13% 84%,13% 70%,1% 62%,8% 50%,1% 37%,13% 30%,14% 16%,28% 16%,36% 4%)}
+
+.vide{grid-column:1/-1;text-align:center;padding:50px 10px;font-size:19px}
+#li,#fe{position:fixed;inset:0;z-index:20;display:none}#li.o,#fe.o{display:flex}#li{background:#2a2320;flex-direction:column}
+.ht{display:flex;align-items:center;gap:10px;color:#fff;padding:8px 10px;font:18px Baloo}.ht span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ht button,.bas button{min-width:48px;min-height:48px;border-radius:14px;background:#463b35;color:#fff;font:19px Baloo;padding:4px 16px 0}
+.sc{flex:1;min-height:0;display:grid;place-items:center;perspective:1800px;position:relative}.pg{position:absolute;width:min(96vw,calc((100dvh - 136px)*.75));height:auto;border-radius:4px 10px 10px 4px;box-shadow:0 10px 30px rgba(0,0,0,.5);object-fit:contain}.pg.t{transform-origin:0 50%;animation:to .55s ease-in forwards;z-index:2;backface-visibility:hidden}.pg.rv{transform-origin:0 50%;animation:to .55s ease-out reverse forwards;z-index:2;backface-visibility:hidden}@keyframes to{to{transform:rotateY(-115deg);opacity:.4}}
+.bas{display:flex;gap:10px;padding:10px;align-items:center;justify-content:center;color:#fff}.bas i{font:17px Baloo;min-width:70px;text-align:center}.bas .fini{background:#FFD23F;color:#2b2118;padding:6px 24px 2px;font-size:21px;animation:pulse 1.2s infinite}@keyframes pulse{50%{transform:scale(1.05)}}
+#fe{background:radial-gradient(circle at 50% 42%,#2F8F50,#0F3D20);flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;overflow:hidden;gap:8px;padding:16px}
+.ray{position:absolute;left:50%;top:42%;width:220vmax;height:220vmax;margin:-110vmax;background:repeating-conic-gradient(rgba(255,225,120,.2) 0 9deg,transparent 9deg 18deg);animation:tour 40s linear infinite}@keyframes tour{to{transform:rotate(1turn)}}
+.gros{position:relative;width:min(46vw,34vh);aspect-ratio:3/4;animation:arr 1.5s cubic-bezier(.2,1.3,.4,1) both;transform-style:preserve-3d}.gros .cv{height:100%}.gros .med{transform-origin:50%;animation:tamp .45s 1.5s cubic-bezier(.2,1.6,.5,1) both;width:86px;height:86px;font-size:27px;left:-26px;bottom:-20px;background:#E0315B}
+@keyframes arr{0%{transform:translateY(70vh) rotateY(0) scale(.5)}60%{transform:translateY(-20px) rotateY(720deg) scale(1.08)}100%{transform:rotateY(720deg)}}@keyframes tamp{0%{transform:scale(4) rotate(-50deg);opacity:0}100%{transform:rotate(-12deg)}}
+.rk{position:absolute;right:max(-6px,calc(50% - 270px));bottom:-8px;height:min(36vh,300px);animation:saut .7s 1.6s ease-in-out infinite alternate;transform-origin:50% 100%}@keyframes saut{from{transform:translateY(0) scaleY(.96)}to{transform:translateY(-26px)}}
+#fe h2{position:relative;font-size:clamp(46px,13vw,84px);line-height:1;color:#FFD23F;text-shadow:0 5px 0 #0b2c17;margin-top:26px;animation:mont .5s 1.1s both}#fe p{position:relative;font-size:20px;max-width:330px;animation:mont .5s 1.4s both;text-wrap:balance}#fe .ok{position:relative;margin:14px 0 min(30vh,250px);background:#fff;color:#1F6B3A;font:22px Baloo;border-radius:18px;padding:12px 28px 7px;min-height:56px;animation:mont .5s 1.9s both}@keyframes mont{from{opacity:0;transform:translateY(24px)}}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style></head><body><header><h1>La bibliothèque de Riko</h1><p id="n"></p><nav id="nv"></nav></header><main id="g"></main>
+<div id="li" role="dialog" aria-label="Le livre"><div class="ht"><span id="ti"></span><button id="x">Fermer</button></div><div class="sc" id="sc"></div><div class="bas" id="bas"></div></div>
+<div id="fe" role="dialog" aria-label="Bravo"><div class="ray"></div><div class="gros lu" id="gr"></div><h2>Bravo !</h2><p id="ph"></p><button class="ok" id="ok">Voir ma bibliothèque</button><img class="rk" alt="Riko saute de joie" src="RIKO_"><canvas id="c"></canvas></div>
+<script>
+const L=/*LIVRES*/,$=i=>document.getElementById(i);let E;try{E=JSON.parse(localStorage.riko)}catch{}
+E=E||{lu:[L[1].id,L[3].id],fav:[L[1].id],lire:[L[0].id,L[2].id]};let F='tous',B,k=0
+const svg={f:'<svg viewBox="0 0 24 24"><path d="M12 20.5C5 15.5 2.5 12 2.5 8.300a5 5 0 0 1 9.500-2 5 5 0 0 1 9.500 2C21.500 12 19 15.500 12 20.500z"/></svg>',r:'<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.500L6 21z"/></svg>'}
+const N={tous:'Tous',lire:'À lire',fav:'Mes favoris',lu:'Déjà lus'},garde=()=>{try{localStorage.riko=JSON.stringify(E)}catch{}}
+const V={lire:'Touche le marque-page d’un livre : il t’attendra ici.',fav:'Touche le cœur d’un livre que tu aimes.',lu:'Ton premier livre lu brillera ici.'}
+function dessine(){const n=E.lu.length;$('n').textContent=n?`${n} livre${n>1?'s':''} lu${n>1?'s':''}`:'Choisis ton premier livre'
+$('nv').innerHTML=Object.keys(N).map(f=>`<button data-f="${f}" aria-pressed="${f==F}">${N[f]} (${f=='tous'?L.length:E[f].length})</button>`).join('')
+const l=L.filter(b=>F=='tous'||E[F].includes(b.id));$('g').innerHTML=l.map(b=>{const lu=E.lu.includes(b.id),f=E.fav.includes(b.id),r=E.lire.includes(b.id)
+return `<article class="l ${lu?'lu':''}"><div class="co"><button class="cv" data-o="${b.id}" aria-label="Lire ${b.t}${lu?', déjà lu':''}"><img src="${b.p[0]}" alt=""></button><div class="act"><button class="f ${f?'on':''}" data-k="fav" data-b="${b.id}" aria-pressed="${f}" aria-label="Favori">${svg.f}</button><button class="r ${r?'on':''}" data-k="lire" data-b="${b.id}" aria-pressed="${r}" aria-label="À lire">${svg.r}</button></div>${lu?'<div class="med">Lu !</div>':''}</div><h2>${b.t}</h2><p>${b.c}, ${b.a} ans</p></article>`}).join('')||`<p class="vide">${V[F]}</p>`}
+document.onclick=e=>{const t=e.target.closest('button');if(!t)return;if(t.dataset.f){F=t.dataset.f;dessine()}
+if(t.dataset.k){const a=E[t.dataset.k],i=a.indexOf(t.dataset.b);i<0?a.push(t.dataset.b):a.splice(i,1);garde();dessine()}
+if(t.dataset.o){B=L.find(b=>b.id==t.dataset.o);k=0;$('ti').textContent=B.t;$('li').classList.add('o');page()}}
+function page(d){$('sc').innerHTML=(d?`<img class="pg" src="${B.p[d>0?k:k+1]}"><img class="pg ${d>0?'t':'rv'}" src="${B.p[d>0?k-1:k]}">`:`<img class="pg" src="${B.p[k]}" alt="Page ${k+1}">`)
+const fin=k==B.p.length-1;$('bas').innerHTML=`<button id="av" ${k?'':'disabled style="opacity:.3"'} aria-label="Page précédente">◀</button><i>${k+1} / ${B.p.length}</i>`+(fin?'<button class="fini" id="fi">J’ai lu ce livre !</button>':'<button id="ap" aria-label="Page suivante">▶</button>')
+$('av').onclick=()=>va(-1);fin?$('fi').onclick=fete:$('ap').onclick=()=>va(1)}
+function va(d){if(!B||k+d<0||k+d>=B.p.length)return;k+=d;page(d)}
+let x0;$('sc').onpointerdown=e=>{x0=e.clientX;e.preventDefault()};$('sc').onpointerup=e=>{const d=e.clientX-x0;va(Math.abs(d)>30?(d<0?1:-1):(e.clientX<innerWidth/3?-1:1))}
+onkeydown=e=>{if($('li').classList.contains('o')&&!$('fe').classList.contains('o')){if(e.key=='ArrowRight')va(1);if(e.key=='ArrowLeft')va(-1);if(e.key=='Escape')$('x').click()}}
+$('x').onclick=()=>$('li').classList.remove('o')
+let run;function fete(){if(!E.lu.includes(B.id))E.lu.push(B.id);E.lire=E.lire.filter(i=>i!=B.id);garde();const n=E.lu.length
+$('gr').innerHTML=`<div class="cv"><img src="${B.p[0]}" alt=""></div><div class="med">Lu !</div>`;$('ph').textContent=`Tu as lu « ${B.t} ». ${n>1?`Ça fait ${n} livres !`:'C’est ton premier livre !'}`;$('fe').classList.add('o');conf()}
+$('ok').onclick=()=>{cancelAnimationFrame(run);$('fe').classList.remove('o');$('li').classList.remove('o');dessine();scrollTo(0,0)}
+function conf(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=$('c'),g=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const co=['#FFD23F','#E0315B','#4FB3FF','#fff','#FF8A3D','#9BE37A'],P=[]
+const boum=(x,y,n)=>{for(let i=0;i<n;i++){const a=Math.random()*6.28,v=3+Math.random()*11;P.push({x,y,u:Math.cos(a)*v,v:Math.sin(a)*v-5,r:Math.random()*6,s:5+Math.random()*9,c:co[i%6],e:i%3==0})}}
+let t=0;cancelAnimationFrame(run);(function f(){t++;if(t==55||t==90)boum(c.width/2,c.height*.4,90);if(t>100&&t<420&&t%45==0)boum(Math.random()*c.width,c.height*.3*Math.random()+40,34)
+g.clearRect(0,0,c.width,c.height);for(const p of P){p.x+=p.u;p.y+=p.v;p.u*=.985;p.v=p.v*.985+.2;p.r+=.12;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.fillStyle=p.c;if(p.e){g.beginPath();for(let i=0;i<10;i++){const q=i%2?p.s*.45:p.s,a=i*.628;g.lineTo(Math.sin(a)*q,-Math.cos(a)*q)}g.fill()}else g.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6*Math.abs(Math.cos(p.r)));g.restore()}
+if(t<700)run=requestAnimationFrame(f)})()}
+dessine()</script></body></html>
