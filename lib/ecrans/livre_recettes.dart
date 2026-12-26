@@ -50,7 +50,7 @@ class EcranLivreRecettes extends StatelessWidget {
   final Cantine cantine;
   final Progres progres;
 
-  Future<void> _faire(BuildContext context, TomeRecettes t, bool imprimer) => fabriquerLivre(
+  Future<void> _faire(BuildContext context, TomeRecettes t, {bool imprimer = false, bool lire = false}) => fabriquerLivre(
         context,
         progres,
         titre: t.nom,
@@ -58,6 +58,7 @@ class EcranLivreRecettes extends StatelessWidget {
         pages: t.pages,
         couverture: CouvertureRecettes(t),
         imprimer: imprimer,
+        lire: lire,
         fabriquer: (c, avance) => pdfRecettes(t, avance: avance, arrete: () => !c.mounted),
       );
 
@@ -89,8 +90,9 @@ class EcranLivreRecettes extends StatelessWidget {
                               Text('${t.recettes.length} recette${t.recettes.length > 1 ? 's' : ''}, ${t.pages} pages, environ ${enMo(t.poids)}', style: titreCantine.copyWith(fontSize: 14, color: Couleurs.sapin)),
                               const SizedBox(height: 8),
                               Wrap(spacing: 8, runSpacing: 8, children: [
-                                FilledButton.icon(key: Key('telecharger-${t.id}'), style: FilledButton.styleFrom(minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 14)), onPressed: () => _faire(context, t, false), icon: const Icon(Icons.download_rounded), label: const Text('Télécharger')),
-                                OutlinedButton.icon(key: Key('imprimer-${t.id}'), style: OutlinedButton.styleFrom(minimumSize: const Size(48, 48), foregroundColor: Couleurs.encre, textStyle: titreCantine.copyWith(fontSize: 16)), onPressed: () => _faire(context, t, true), icon: const Icon(Icons.print_rounded), label: const Text('Imprimer')),
+                                FilledButton.icon(key: Key('lire-${t.id}'), style: FilledButton.styleFrom(backgroundColor: const Color(0xFF3E5BB8), minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 14)), onPressed: () => _faire(context, t, lire: true), icon: const Icon(Icons.auto_stories_rounded), label: const Text('Lire')),
+                                FilledButton.icon(key: Key('telecharger-${t.id}'), style: FilledButton.styleFrom(minimumSize: const Size(48, 48), padding: const EdgeInsets.symmetric(horizontal: 14)), onPressed: () => _faire(context, t), icon: const Icon(Icons.download_rounded), label: const Text('Télécharger')),
+                                OutlinedButton.icon(key: Key('imprimer-${t.id}'), style: OutlinedButton.styleFrom(minimumSize: const Size(48, 48), foregroundColor: Couleurs.encre, textStyle: titreCantine.copyWith(fontSize: 16)), onPressed: () => _faire(context, t, imprimer: true), icon: const Icon(Icons.print_rounded), label: const Text('Imprimer')),
                               ]),
                             ],
                           ]),

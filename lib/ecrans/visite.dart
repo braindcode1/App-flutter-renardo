@@ -36,10 +36,12 @@ const etapesVisite = [
   EtapeVisite(cible: 'ecouter-accueil', titre: 'Je te lis tout', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
   EtapeVisite(cible: 'jouer', titre: 'Appuie sur le gros bouton', texte: 'Sur l\'accueil, le gros bouton orange lance ta prochaine activité. Un seul appui, et c\'est parti !', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
   EtapeVisite(titre: 'Glisse ton doigt', texte: 'Glisse ton doigt vers le haut pour voir la suite.', geste: Geste.glisserHaut, animation: Animations3D.montrerEnHaut, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.swipe_up_rounded),
+  EtapeVisite(cible: 'riko-chaque-jour', clip: 'reseau-01', titre: 'Riko chaque jour', texte: 'Bienvenue dans « Riko chaque jour » ! Ici, un nouveau sujet s\'ouvre tous les matins, à sept heures.', animation: Animations3D.saute, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.alarm_rounded),
   EtapeVisite(cible: 'matieres-haut', titre: 'Les matières', texte: 'Les bulles autour de moi, ce sont les matières. Touche une bulle, et tu vois toutes ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.vert, icone: Icons.bubble_chart_rounded),
   EtapeVisite(cible: 'choisir-perso', titre: 'Choisis ton copain', texte: 'Touche ici pour changer de copain, ou pour habiller ton élève.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.checkroom_rounded),
   EtapeVisite(cible: 'presentation', titre: 'La visite en 3D', texte: 'Avec ce bouton jaune, je te fais la visite en 3D. Je te présente les matières et les jeux, un par un.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.or, icone: Icons.view_in_ar_rounded),
   EtapeVisite(cible: 'aventure', titre: 'L\'aventure', texte: 'Avec moi, pars explorer six mondes !', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, icone: Icons.explore_rounded),
+  EtapeVisite(cible: 'bibliotheque', titre: 'La bibliothèque', texte: 'Ici, c\'est ma bibliothèque. Touche-la, et choisis un livre !', animation: Animations3D.presenterADroite, pose: 'lecture', couleur: Couleurs.sapin, icone: Icons.auto_stories_rounded),
   EtapeVisite(cible: 'ouvrir-recre', titre: 'La récré', texte: 'C\'est la récré ! Foot, basket, ping-pong, tennis ou billes : joue seul, ou avec un ami.', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.bleu, icone: Icons.sports_soccer_rounded),
   EtapeVisite(cible: 'ouvrir-avatar', titre: 'Ton avatar', texte: 'Ici, c\'est ton avatar. Habille-le, parle avec lui, et fais-toi des copains d\'école !', animation: Animations3D.coucou, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.face_rounded),
   EtapeVisite(cible: 'musique', titre: 'La musique', texte: 'En musique, on chante, on écoute, on découvre les instruments du monde entier, et on invente ses propres mélodies.', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.rouge, icone: Icons.music_note_rounded),
@@ -68,6 +70,16 @@ List<EtapeVisite> etapesVisiteCours({required bool quiz}) => [
   const EtapeVisite(clip: 'cartes-evolution', titre: 'Tes cartes évoluent', texte: 'Avec tes étoiles, tes cartes se métamorphosent : Éveil, Énergie, puis Super !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.violet, icone: Icons.auto_awesome_rounded),
   const EtapeVisite(clip: 'cartes-perfect', titre: 'La famille réunie', texte: 'Toute la famille est réunie ? Perfect ! Les cinq cartes fusionnent.', animation: Animations3D.bravo, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.diversity_1_rounded),
   const EtapeVisite(clip: 'aide-toi', titre: 'On commence !', texte: 'À toi maintenant ! Tu peux le faire !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
+];
+
+/// La visite de « Riko chaque jour ». [ouvert] : un premier sujet est déjà ouvert ; [fermes] : il reste des jours à ouvrir.
+List<EtapeVisite> etapesVisiteReseaux({required bool ouvert, required bool fermes}) => [
+  const EtapeVisite(cible: 'prochain-sujet', clip: 'reseau-01', titre: 'Riko chaque jour', texte: 'Bienvenue dans « Riko chaque jour » ! Ici, un nouveau sujet s\'ouvre tous les matins, à sept heures.', animation: Animations3D.coucou, pose: 'applaudit', couleur: Couleurs.or, icone: Icons.alarm_rounded),
+  if (ouvert) const EtapeVisite(cible: 'sujet-du-jour', clip: 'reseau-02', titre: 'Le sujet du jour', texte: 'Voici le sujet du jour. Touche-le pour lire et regarder la vidéo.', animation: Animations3D.presenterEcran, pose: 'eleve-tablette', couleur: Couleurs.orange, icone: Icons.play_circle_rounded),
+  const EtapeVisite(cible: 'pages-reseaux', clip: 'reseau-03', titre: 'Les quatre pages', texte: 'Choisis une page : TikTok, YouTube, Instagram ou Facebook. Touche un logo pour changer.', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.bleu, icone: Icons.touch_app_rounded),
+  if (fermes) const EtapeVisite(cible: 'cartes-fermees', clip: 'reseau-04', titre: 'Les cartes à cadenas', texte: 'Les cartes avec un cadenas ne sont pas encore ouvertes. Glisse ton doigt pour voir les prochains jours.', geste: Geste.glisserCote, animation: Animations3D.reflechir, pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.lock_rounded),
+  if (ouvert) const EtapeVisite(clip: 'reseau-05', titre: 'Tout revoir', texte: 'Glisse vers le haut pour revoir toutes les publications. Touche une image pour l\'ouvrir.', geste: Geste.glisserHaut, animation: Animations3D.montrerEnHaut, pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.swipe_up_rounded),
+  const EtapeVisite(cible: 'voir-sur', clip: 'reseau-06', titre: 'Avec un adulte', texte: 'Pour aller sur le vrai réseau, demande à un adulte. C\'est lui qui ouvre la porte. À demain matin !', animation: Animations3D.leverLaMain, pose: 'famille', couleur: Couleurs.rouge, icone: Icons.family_restroom_rounded),
 ];
 
 /// Le tutoriel, posé par-dessus la vraie application : l'écran s'assombrit, le bouton expliqué reste éclairé, et
@@ -223,7 +235,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     return LayoutBuilder(builder: (context, c) {
       final ecran = Offset.zero & c.biggest;
       final vise = trou?.inflate(6).intersect(ecran.deflate(3));
-      final auMilieu = e.geste != Geste.toucher; // un geste qui se fait n'importe où : la bulle lui laisse le haut de l'écran
+      final auMilieu = e.geste != Geste.toucher && e.cible == null; // un geste qui se fait n'importe où : la bulle lui laisse le haut de l'écran
       final main = auMilieu ? Offset(c.maxWidth / 2, c.maxHeight * .24) : vise == null
               ? null
               : vise.center.dy > c.maxHeight - 100

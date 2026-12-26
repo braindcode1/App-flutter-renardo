@@ -1,6 +1,7 @@
 import 'anniversaire.dart';
 import 'cartes.dart';
 import 'fetes.dart';
+import 'cartes_lecteur.dart';
 import 'noel.dart';
 import 'progres.dart';
 
@@ -184,8 +185,9 @@ extension SaisonsDeRiko on Progres {
   }
 
   /// La carte spéciale des duels : celle d'anniversaire pendant son thème, celle de Noël pendant les fêtes, sinon la dernière
-  /// ouverte, de saison ou de la rentrée.
+  /// ouverte, de saison ou de la rentrée. Une carte du grand lecteur choisie par l'enfant passe devant.
   PouvoirCarte? get carteDeDuel {
+    if (carteLecteurDuel case final c?) return c;
     final d = Progres.maintenant(), a = carteDe(Fete.anniversaire), s = cartesFetes.where((c) => c.fete.saison || c.fete == Fete.rentree && c.pouvoir != null).firstOrNull ?? a;
     if (a != null && feteDuJour == Fete.anniversaire) return a;
     return d.month == 12 || (d.month == 1 && d.day <= 6) ? carteNoel ?? s : s ?? carteNoel;

@@ -1,0 +1,270 @@
+{
+ "num": 754,
+ "titre": "C'est obligatoire !",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-754.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 754",
+   "texte": "Bonjour ! Un rond tout bleu avec une flèche blanche : la route te montre le chemin ! C'est parti !",
+   "image": "assets/images/securite/cours-754.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.27,
+     "texte": "C'est obligatoire !"
+    },
+    {
+     "type": "badge",
+     "au": 2.57,
+     "texte": "Le bon chemin",
+     "x": 0.342,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Rond bleu, obligatoire",
+   "texte": "Rond bleu, obligatoire ! Suis la flèche, prends la piste, marche sur ton chemin.",
+   "image": "route-754-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Bleu guide, rouge interdit",
+   "texte": "Le bleu guide, le rouge interdit.",
+   "image": "assets/images/securite/cours-754.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le bleu guide",
+       0.625
+      ],
+      [
+       "Le rouge interdit",
+       1.625
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? À la montagne, un rond bleu montre une roue avec des chaînes, pour rouler sur la neige.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "❄️",
+     "texte": "Des chaînes en hiver"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Un vélo sur un rond bleu : la piste est faite pour les vélos. Un vélo dans un rond au bord rouge, c'est le contraire : les vélos ne passent pas.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.46,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🚲",
+     "texte": "La piste des vélos",
+     "fin": 3.46
+    },
+    {
+     "type": "fait",
+     "au": 3.66,
+     "emoji": "🚳",
+     "texte": "Pas de vélos"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le bleu et le rouge veulent dire la même chose.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une flèche blanche montre la direction obligatoire.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Rond bleu, obligatoire ! Suis la flèche, prends la piste, marche sur ton chemin. Le bleu guide, le rouge interdit.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.42,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-754-2",
+       "texte": "Rond bleu, obligatoire",
+       "detail": "Le bon chemin",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-754.webp",
+       "texte": "Bleu guide, rouge interdit",
+       "detail": "Le bleu guide, Le rouge interdit",
+       "au": 2.96
+      },
+      {
+       "emoji": "❄️",
+       "texte": "Le savais-tu ?",
+       "detail": "Des chaînes en hiver",
+       "au": 4.62
+      },
+      {
+       "emoji": "🚲",
+       "texte": "Et aussi",
+       "detail": "La piste des vélos",
+       "au": 6.29
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-754.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "num": 765,
+ "titre": "Du vélo au permis de conduire",
+ "matiere": "La sécurité",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-765.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 765",
+   "texte": "Bonjour ! Le permis, c'est loin ? Pas tant que ça : tu as déjà commencé ! C'est parti !",
+   "image": "assets/images/securite/cours-765.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.31,
+     "texte": "Du vélo au permis de conduire"
+    },
+    {
+     "type": "badge",
+     "au": 2.61,
+     "texte": "Tu as déjà commencé",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#1D4ED8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Étape par étape",
+   "texte": "À pied, à vélo, puis au collège et au code : chaque étape te rapproche du permis.",
+   "image": "route-765-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Déjà en route",
+   "texte": "Et tu as déjà commencé !",
+   "image": "assets/images/securite/cours-765.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Tu as commencé",
+       0.725
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Au code, il y a quarante questions, et on a le droit de se tromper cinq fois.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📝",
+     "texte": "Cinq erreurs, pas plus"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Au collège, tu passeras une attestation de sécurité routière. Dès quinze ans, on peut apprendre à conduire avec un adulte.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.32,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🎒",
+     "texte": "L'ASSR au collège",
+     "fin": 3.32
+    },
+    {
+     "type": "fait",
+     "au": 3.52,
+     "emoji": "🚗",
+     "texte": "Dès 15 ans"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut conduire une voiture seul à dix ans.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le code comporte quarante questions.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! À pied, à vélo, puis au collège et au code : chaque étape te rapproche du permis. Et tu as déjà commencé !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.88,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "route-765-2",
+       "texte": "Étape par étape",
+       "detail": "Tu as déjà commencé",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/securite/cours-765.webp",
+       "texte": "Déjà en route",
+       "detail": "Tu as commencé",
+       "au": 2.69
+      },
+      {
+       "emoji": "📝",
+       "texte": "Le savais-tu ?",
+       "detail": "Cinq erreurs, pas plus",
+       "au": 4.08
+      },
+      {
+       "emoji": "🎒",
+       "texte": "Et aussi",
+       "detail": "L'ASSR au collège",
+       "au": 5.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/securite/cours-765.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

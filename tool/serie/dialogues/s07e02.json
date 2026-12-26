@@ -1,0 +1,60 @@
+{
+ "titre": "L'échelle des syllabes",
+ "lecon": 101,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, un hippopotame attend en haut d'une tour. Il a le temps.",
+  "n1": "En haut de la tour, il y avait un mot. Un mot si long qu'on n'en voyait pas le bout.",
+  "n2": "Noé a pris son souffle. Le mot, lui, avait plus de souffle que Noé.",
+  "n3": "Un mot trop long fait peur. C'est qu'il n'a jamais été coupé en morceaux.",
+  "n4": {
+   "texte": "Pour lire, j'assemble les sons.",
+   "voix": "cours-101",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": {
+   "texte": "L et a, la.",
+   "voix": "cours-101",
+   "phrases": [
+    4
+   ]
+  },
+  "n6": "Une syllabe, un barreau. L'échelle poussait à mesure qu'on lisait.",
+  "n7": "Lina est arrivée en haut. L'hippopotame a préféré prendre l'ascenseur."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "J'ai une idée !",
+   "voix": "avatar-fille-idee"
+  },
+  "l2": "On ne le mange pas en entier. On le coupe !",
+  "l3": "Hip !",
+  "l4": "Po ! Po !",
+  "l5": "Tame ! Hip, po, po, tame. Hippopotame !",
+  "l6": "Il était tout doux, ce mot."
+ },
+ "Noé": {
+  "o1": "Hipopo… popo… Je suis tombé dans les po.",
+  "o2": {
+   "texte": "Je n'ai pas compris.",
+   "voix": "avatar-garcon-pas-compris"
+  },
+  "o3": "Et si je tape dans mes mains ? Un, deux, trois, quatre. Quatre barreaux !",
+  "o4": {
+   "texte": "Encore une fois !",
+   "voix": "avatar-garcon-encore"
+  },
+  "o5": "Cho, co, lat ! Celui-là, je le lis très bien."
+ },
+ "Riko": {
+  "r1": "Personne ne monte une échelle d'un seul bond. Même pas moi, et je suis un lapin.",
+  "r2": {
+   "texte": "Bravo, bravo !",
+   "voix": "avatar-homme-bravo"
+  }
+ },
+ "Solène": {
+  "s1": "Les grands mots ne sont que de petits mots qui se tiennent la main."
+ }
+}

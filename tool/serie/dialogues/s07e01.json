@@ -1,0 +1,60 @@
+{
+ "titre": "Le pays où le vent avait volé les sons",
+ "lecon": 100,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, le vent a volé un son. Et Noé a froid à la tête.",
+  "n1": "Dans le monde de l'Air, les mots se posent sur les fils, comme des hirondelles.",
+  "n2": "Ce matin-là, il en manquait des morceaux.",
+  "n3": "Un chapeau sans son début, ça ne tient pas chaud.",
+  "n4": {
+   "texte": "Une lettre ou un groupe de lettres écrit un son.",
+   "voix": "cours-100",
+   "phrases": [
+    3
+   ]
+  },
+  "n5": "Un c tout seul, un h tout seul : rien. Ils se sont rapprochés, un peu timides.",
+  "n6": {
+   "texte": "Les sons forment des syllabes, et les syllabes forment des mots.",
+   "voix": "cours-100",
+   "phrases": [
+    4
+   ]
+  },
+  "n7": "Le ch est revenu. Le chat aussi. Il n'a pas dit merci : c'est un chat."
+ },
+ "Lina": {
+  "l1": {
+   "texte": "Regarde !",
+   "voix": "avatar-fille-regarde"
+  },
+  "l2": "Noé, où est ton chapeau ?",
+  "l3": "Il manque le bruit du début. Écoute bien : ch… ch… comme quand on dit chut !",
+  "l4": {
+   "texte": "Ah, j'ai compris !",
+   "voix": "avatar-fille-compris"
+  },
+  "l5": "Le c et le h, ensemble !",
+  "l6": "Rendez-le-lui. Sans lui, le chat est un… at."
+ },
+ "Noé": {
+  "o1": {
+   "texte": "J'ai froid !",
+   "voix": "avatar-garcon-froid"
+  },
+  "o2": "Mon apeau ! On m'a volé mon apeau !",
+  "o3": "Ch… apeau. Chapeau ! Il est chaud !",
+  "o4": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  }
+ },
+ "Baron Bourrasque": {
+  "v1": "Je les ai soufflés ! Ils faisaient trop de bruit, ces petits bruits.",
+  "v2": "Ils me tenaient compagnie. Chez moi, on n'entend que moi.",
+  "v3": "Moi aussi, j'en ai un ? Vvv… C'est le début de vent !"
+ },
+ "Solène": {
+  "s1": "Un son tout seul attend toujours quelqu'un."
+ }
+}

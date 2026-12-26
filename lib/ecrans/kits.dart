@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../app/impression.dart';
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/avatar.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
 import '../data/progres.dart';
@@ -14,10 +15,13 @@ import '../widgets/anim.dart';
 import '../widgets/carte_kit.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/feuilles_kits.dart' show feuillesDuKit;
 import '../widgets/montage.dart';
 import '../widgets/sons.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
+import 'avatar.dart' show EcranAvatar;
+import 'fabrication.dart';
 import 'jeux.dart';
 import 'tutoriel_kit.dart';
 
@@ -68,6 +72,8 @@ class _EcranKitsState extends State<EcranKits> {
     // un document de douze jeux au plus : au-delà, le téléphone et l'imprimante peinent
     final aFaire = [for (final k in gagnes) if (!p.kitFabrique(k)) k].take(12).toList();
     final choisis = [for (final k in kits) if ((filtre == null || k.fabrique == filtre) && (mot.isEmpty || _simple('${k.titre} ${k.accroche} ${_jeux[k.jeu]?.titre}').contains(mot))) k];
+    // le 205e jeu à fabriquer : son avatar, à habiller puis à emporter avec un adulte
+    final avatar = filtre == null && _simple('Mon avatar en 3D élève personnage habiller').contains(mot) ? 1 : 0;
     final vus = [...choisis.where(p.kitGagne), ...choisis.where((k) => !p.kitGagne(k))];
     return CustomScrollView(slivers: [
       SliverPadding(
@@ -81,10 +87,10 @@ class _EcranKitsState extends State<EcranKits> {
           const SizedBox(height: 12),
           ClipRRect(borderRadius: BorderRadius.circular(8), child: LinearProgressIndicator(value: gagnes.length / kits.length, minHeight: 14, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair)),
           const SizedBox(height: 4),
-          Text('${gagnes.length} jeu${gagnes.length > 1 ? 'x' : ''} gagné${gagnes.length > 1 ? 's' : ''} sur ${kits.length}', key: const Key('kits-compte'), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
+          Text('${gagnes.length} jeu${gagnes.length > 1 ? 'x' : ''} gagné${gagnes.length > 1 ? 's' : ''} sur ${kits.length}, et ton avatar en 3D !', key: const Key('kits-compte'), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
           if (aFaire.length > 1) ...[
             const SizedBox(height: 10),
-            Sorties(cle: 'tous-les-kits', onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, aFaire, avance: av))),
+            Sorties(cle: 'tous-les-kits', onLire: () => fabriquerLivre(context, p, titre: 'Mes jeux en papier', fichier: '', pages: aFaire.fold<int>(0, (n, k) => n + 1 + feuillesDuKit(k).length), couverture: Image.asset(aFaire.first.image, fit: BoxFit.cover), lire: true, fabriquer: (c, av) => pdfKits(c, aFaire, avance: av)), onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, aFaire, avance: av))),
             const SizedBox(height: 4),
             Text('Mes ${aFaire.length} prochains jeux à fabriquer, dans un seul document', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
           ],
@@ -107,16 +113,17 @@ class _EcranKitsState extends State<EcranKits> {
                 onSelected: (_) => setState(() => filtre = f),
               ),
           ]),
-          if (vus.isEmpty) const Padding(padding: EdgeInsets.only(top: 24), child: Text('Aucun jeu avec ce mot. Essaie un autre mot !', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
+          if (vus.isEmpty && avatar == 0) const Padding(padding: EdgeInsets.only(top: 24), child: Text('Aucun jeu avec ce mot. Essaie un autre mot !', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
         ]),
       ),
       SliverPadding(
         padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),
         sliver: SliverGrid.builder(
           gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(maxCrossAxisExtent: 230, mainAxisSpacing: 16, crossAxisSpacing: 14, childAspectRatio: .69),
-          itemCount: vus.length,
+          itemCount: vus.length + avatar,
           itemBuilder: (context, i) {
-            final k = vus[i];
+            if (i < avatar) return Entree(ordre: 0, child: GestureDetector(key: const Key('kit-avatar'), onTap: () => EcranAvatar.ouvrir(context, p), child: RectoAvatar(Avatar.de())));
+            final k = vus[i - avatar];
             return Entree(
               ordre: i.clamp(0, 6),
               child: GestureDetector(

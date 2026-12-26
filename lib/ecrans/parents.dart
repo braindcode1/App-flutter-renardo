@@ -18,6 +18,7 @@ import 'enfants.dart';
 import 'cahier.dart';
 import 'fetes.dart';
 import 'onboarding.dart';
+import 'reseaux.dart';
 import 'telechargements.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/saisie_code.dart';
@@ -177,6 +178,17 @@ class Parents extends StatelessWidget {
         Carte(
           padding: EdgeInsets.zero,
           child: Column(children: [
+          if (!Version.horsLigne) ...[
+            ListTile(
+              key: const Key('reseaux'),
+              leading: const _Pastille(Icons.play_circle_rounded, Couleurs.rouge),
+              title: const Text('Nos réseaux et nos vidéos', style: TextStyle(fontWeight: FontWeight.w800)),
+              subtitle: const Text('Un sujet chaque jour à 7 h, sur TikTok, YouTube, Instagram et Facebook'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranReseaux(progres: progres))),
+            ),
+            const Divider(height: 1, indent: 72),
+          ],
           ListTile(
             key: const Key('bilan'),
             leading: const _Pastille(Icons.insights_rounded, Couleurs.violet),
@@ -472,7 +484,7 @@ class Parents extends StatelessWidget {
     ));
   }
 
-  /// La politique de confidentialité, lisible dans l'application (aucun lien vers un site).
+  /// La politique de confidentialité, lisible dans l'application (sans lien).
   static final politique = [
     (
       'Ce que l\'application garde',
@@ -502,8 +514,13 @@ class Parents extends StatelessWidget {
         ? ('Vidéos de cours', 'Les vidéos de cours sont dans l\'application. Elle ne se connecte jamais à Internet.')
         : (
               'Vidéos de cours',
-              'Les seules connexions à Internet : une vidéo (environ 4 Mo, 40 Mo pour un épisode de la série) est téléchargée depuis GitHub ou depuis notre site quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion ; et la page des histoires lit sur notre site la liste des épisodes. Comme pour toute page web, l\'hébergeur voit alors l\'adresse Internet de l\'appareil.',
+              'Les seules connexions à Internet : une vidéo (environ 4 Mo, 40 Mo pour un épisode de la série) est téléchargée depuis GitHub ou depuis notre site quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion ; un livre de la bibliothèque (environ 1 Mo) est téléchargé depuis GitHub quand on l\'ouvre ; la page des histoires lit sur notre site la liste des épisodes ; la page « Riko chaque jour » y lit les sujets déjà ouverts, avec leurs images et leurs vidéos. Comme pour toute page web, l\'hébergeur voit alors l\'adresse Internet de l\'appareil.',
             ),
+    if (!Version.horsLigne)
+      (
+        'Liens vers l\'extérieur',
+        'Les boutons vers TikTok, YouTube, Instagram, Facebook et le magasin ouvrent une autre application, seulement après une question réservée aux adultes. Ces services ont leurs propres règles et leur âge minimum. Aucun de leurs outils n\'est dans l\'application.',
+      ),
     ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
     ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),
   ];

@@ -98,10 +98,10 @@ void main() {
   }
 
   test(
-    '750 ateliers reliés aux 750 leçons et six gestes distincts : solutions valides',
+    '765 ateliers reliés aux 765 leçons et six gestes distincts : solutions valides',
     () {
       expect(ateliersPratiquesOriginaux, hasLength(60));
-      expect(ateliersPratiques, hasLength(750));
+      expect(ateliersPratiques, hasLength(765));
       expect(
         atelierParLecon.keys.toSet(),
         contenu.activites.map((a) => a.num).toSet(),
@@ -164,9 +164,9 @@ void main() {
   );
 
   test(
-    'les 690 compléments sont traçables aux données du cours, pas aux quiz',
+    'les 705 compléments sont traçables aux données du cours, pas aux quiz',
     () {
-      expect(ateliersComplements, hasLength(690));
+      expect(ateliersComplements, hasLength(705));
       final origines = <OrigineAtelier, int>{};
       for (final d in ateliersComplements) {
         origines.update(d.origine, (v) => v + 1, ifAbsent: () => 1);

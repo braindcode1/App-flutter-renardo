@@ -1,0 +1,286 @@
+[
+ {
+  "id": "compteur",
+  "sorte": "animation",
+  "titre": "Le compteur",
+  "aide": "Un grand nombre qui grimpe.",
+  "plan": {
+   "modele": "compteur",
+   "titre": "Déjà",
+   "nombre": 765,
+   "phrase": "leçons"
+  }
+ },
+ {
+  "id": "autour",
+  "sorte": "animation",
+  "titre": "Ça saute autour du téléphone",
+  "aide": "Un écran, et jusqu'à 6 images qui sautent autour.",
+  "plan": {
+   "modele": "autour",
+   "titre": "Tous les jeux",
+   "images": [
+    "/kit-video/exemples/ecran.webp",
+    "/jeux-riko/icones/icone-panneaux-route.webp",
+    "/jeux-riko/icones/icone-permis-riko.webp",
+    "/jeux-riko/icones/icone-conduite-riko.webp",
+    "/jeux-riko/icones/icone-course.webp",
+    "/jeux-riko/icones/icone-memoire.webp",
+    "/jeux-riko/icones/icone-portes.webp"
+   ]
+  }
+ },
+ {
+  "id": "etiquettes",
+  "sorte": "animation",
+  "titre": "Les étiquettes",
+  "aide": "Un écran, et jusqu'à 5 mots colorés.",
+  "plan": {
+   "modele": "etiquettes",
+   "titre": "Ton professeur",
+   "images": [
+    "/kit-video/exemples/ecran.webp"
+   ],
+   "mots": [
+    "Il parle",
+    "Il montre",
+    "Il explique"
+   ]
+  }
+ },
+ {
+  "id": "mosaique",
+  "sorte": "animation",
+  "titre": "La mosaïque",
+  "aide": "Jusqu'à 6 images qui se posent une à une.",
+  "plan": {
+   "modele": "mosaique",
+   "titre": "On joue !",
+   "images": [
+    "/jeux-riko/affiches/affiche-course.webp",
+    "/jeux-riko/affiches/affiche-memoire.webp",
+    "/jeux-riko/affiches/affiche-portes.webp",
+    "/jeux-riko/affiches/affiche-permis-riko.webp",
+    "/jeux-riko/affiches/affiche-conduite-riko.webp",
+    "/jeux-riko/affiches/affiche-panneaux-route.webp"
+   ]
+  }
+ },
+ {
+  "id": "eventail",
+  "sorte": "animation",
+  "titre": "L’éventail",
+  "aide": "2 à 6 livres ou cartes qui s’ouvrent en éventail.",
+  "plan": {
+   "modele": "eventail",
+   "titre": "Tous les cahiers",
+   "images": [
+    "/livres-riko/cahier-vacances-cp.webp",
+    "/livres-riko/cahier-vacances-ce1.webp",
+    "/livres-riko/cahier-vacances-ce2.webp",
+    "/livres-riko/cahier-vacances-cm1.webp",
+    "/livres-riko/cahier-vacances-cm2.webp"
+   ]
+  }
+ },
+ {
+  "id": "livre",
+  "sorte": "animation",
+  "titre": "Le livre qui se feuillette",
+  "aide": "La couverture, puis les pages qui se tournent.",
+  "plan": {
+   "modele": "livre",
+   "titre": "On feuillette",
+   "images": [
+    "/livres-riko/livre-code.webp",
+    "/kit-video/exemples/page-1.webp",
+    "/kit-video/exemples/page-2.webp",
+    "/kit-video/exemples/page-3.webp"
+   ],
+   "duree": 5
+  }
+ },
+ {
+  "id": "feu",
+  "sorte": "animation",
+  "titre": "Le feu de la route",
+  "aide": "Rouge, orange, vert, puis ta phrase.",
+  "plan": {
+   "modele": "feu",
+   "titre": "Prêt ?",
+   "phrase": "En route !",
+   "duree": 3.5
+  }
+ },
+ {
+  "id": "decompte",
+  "sorte": "animation",
+  "titre": "Le compte à rebours",
+  "aide": "Un chiffre par seconde, puis ta phrase.",
+  "plan": {
+   "modele": "decompte",
+   "titre": "Attention…",
+   "de": 3,
+   "phrase": "Partez !"
+  }
+ },
+ {
+  "id": "tampon",
+  "sorte": "animation",
+  "titre": "Le coup de tampon",
+  "aide": "Un papier qui tombe, puis un grand tampon.",
+  "plan": {
+   "modele": "tampon",
+   "titre": "Ton permis !",
+   "images": [
+    "/kit-video/exemples/permis.webp"
+   ],
+   "tampon": "Réussi !"
+  }
+ },
+ {
+  "id": "magique",
+  "sorte": "animation",
+  "titre": "La carte magique",
+  "aide": "Une carte qui tourne et qui brille.",
+  "plan": {
+   "modele": "magique",
+   "titre": "Carte magique !",
+   "images": [
+    "/kit-video/exemples/carte.webp"
+   ],
+   "duree": 3.5
+  }
+ },
+ {
+  "id": "artifice",
+  "sorte": "animation",
+  "titre": "Le feu d’artifice",
+  "aide": "Des fusées, et un personnage qui saute de joie.",
+  "plan": {
+   "modele": "artifice",
+   "titre": "Bravo !",
+   "images": [
+    "perso-riko-salut.webp"
+   ],
+   "duree": 4
+  }
+ },
+ {
+  "id": "defile",
+  "sorte": "animation",
+  "titre": "Le défilé",
+  "aide": "Les personnages un par un, avec leur prénom.",
+  "plan": {
+   "modele": "defile",
+   "images": [
+    "perso-riko-salut.webp",
+    "perso-lina-salut.webp",
+    "perso-riko-reflechit.webp"
+   ],
+   "mots": [
+    "Riko",
+    "Lina",
+    "Riko"
+   ],
+   "duree": 3.6
+  }
+ },
+ {
+  "id": "escalier",
+  "sorte": "animation",
+  "titre": "L’escalier",
+  "aide": "Des marches, et un personnage qui monte.",
+  "plan": {
+   "modele": "escalier",
+   "titre": "Du CP à la 6e",
+   "mots": [
+    "CP",
+    "CE1",
+    "CE2",
+    "CM1",
+    "CM2",
+    "6e"
+   ],
+   "images": [
+    "perso-riko-salut.webp"
+   ],
+   "duree": 4.2
+  }
+ },
+ {
+  "id": "passage-glisse",
+  "sorte": "passage",
+  "titre": "La glissade",
+  "aide": "Le plan arrive par le côté.",
+  "plan": {
+   "modele": "image",
+   "passage": "glisse",
+   "titre": "Le plan suivant",
+   "images": [
+    "/jeux-riko/affiches/affiche-permis-riko.webp"
+   ],
+   "duree": 1.6
+  }
+ },
+ {
+  "id": "passage-monte",
+  "sorte": "passage",
+  "titre": "La montée",
+  "aide": "Le plan arrive par le bas.",
+  "plan": {
+   "modele": "image",
+   "passage": "monte",
+   "titre": "Le plan suivant",
+   "images": [
+    "/jeux-riko/affiches/affiche-permis-riko.webp"
+   ],
+   "duree": 1.6
+  }
+ },
+ {
+  "id": "passage-zoom",
+  "sorte": "passage",
+  "titre": "Le zoom",
+  "aide": "Le plan arrive de tout près.",
+  "plan": {
+   "modele": "image",
+   "passage": "zoom",
+   "titre": "Le plan suivant",
+   "images": [
+    "/jeux-riko/affiches/affiche-permis-riko.webp"
+   ],
+   "duree": 1.6
+  }
+ },
+ {
+  "id": "passage-page",
+  "sorte": "passage",
+  "titre": "La page tournée",
+  "aide": "Le plan tourne comme une page.",
+  "plan": {
+   "modele": "image",
+   "passage": "page",
+   "titre": "Le plan suivant",
+   "images": [
+    "/jeux-riko/affiches/affiche-permis-riko.webp"
+   ],
+   "duree": 1.6
+  }
+ },
+ {
+  "id": "passage-rond",
+  "sorte": "passage",
+  "titre": "Le rond",
+  "aide": "Le plan s’ouvre dans un cercle.",
+  "plan": {
+   "modele": "image",
+   "passage": "rond",
+   "titre": "Le plan suivant",
+   "images": [
+    "/jeux-riko/affiches/affiche-permis-riko.webp"
+   ],
+   "duree": 1.6
+  }
+ }
+]

@@ -2,8 +2,6 @@ import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:pdf/pdf.dart';
-import 'package:pdf/widgets.dart' as pw;
 
 import '../app/impression.dart';
 import '../app/theme.dart';
@@ -20,13 +18,13 @@ import '../data/scolarite.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/carte_perfect.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/feuilleter.dart';
 import '../widgets/mini_jeu_attente.dart';
 import '../widgets/voix.dart';
 import 'album.dart' show Sorties;
 import 'fabrication.dart';
 import 'scolarite.dart' show couleurDeClasse;
 
-const _a4 = Size(595, 842);
 
 /// Le cahier de vacances d'une classe, ou celui de ses [parents] : on le feuillette, et un adulte l'imprime ou le télécharge.
 class EcranCahier extends StatefulWidget {
@@ -49,11 +47,9 @@ class EcranCahier extends StatefulWidget {
 class _EcranCahierState extends State<EcranCahier> with AttenteJouee {
   late final cahier = CahierVacances(widget.niveau, parents: widget.parents);
   late final annee = AnneeFinie(Album(widget.contenu!, widget.progres), widget.niveau);
-  final _pages = PageController(viewportFraction: .86);
   List<Uint8List> images = const [];
   double recu = 0;
   bool rate = false;
-  int i = 0;
 
   @override
   void initState() {
@@ -77,12 +73,6 @@ class _EcranCahierState extends State<EcranCahier> with AttenteJouee {
     }
   }
 
-  @override
-  void dispose() {
-    _pages.dispose();
-    super.dispose();
-  }
-
   /// La couverture, les pages faites pour cet enfant, puis les autres pages.
   late final List<(Widget, List<String>)> perso = widget.parents
       ? [(PageResultats(annee: annee), const <String>[])]
@@ -94,17 +84,16 @@ class _EcranCahierState extends State<EcranCahier> with AttenteJouee {
   /// Les élèves des cartes secrètes de cet enfant.
   Set<String> get _eleves => {Perfection.eleveChoisi.id, for (final c in widget.progres.cartesCachees) c.eleve.id};
 
-  Future<Uint8List> _pdf(BuildContext context, void Function(double) avance) async {
-    final doc = pw.Document(title: cahier.nom, author: 'L\'école de Riko');
-    for (var n = 0; n < total; n++) {
-      if (!context.mounted) break;
-      final octets = await dessiner(context, SizedBox.fromSize(size: _a4, child: _page(n)), _a4, echelle: 2, qualite: 82, assets: _image(n) == null ? perso[n - 1].$2 : const [], memoire: _image(n) == null ? [for (final e in _eleves) ...?Paquets.prets(FlammePerfect.paquet(e))] : [_image(n)!]);
-      final image = pw.MemoryImage(octets);
-      doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
-      avance((n + 1) / total);
-    }
-    return doc.save();
-  }
+  Future<Uint8List> _pdf(BuildContext context, void Function(double) avance) => pdfDePages(
+        context,
+        cahier.nom,
+        total,
+        (n) => switch (_image(n)) {
+          final i? => (_page(n), const [], [i]),
+          null => (_page(n), perso[n - 1].$2, [for (final e in _eleves) ...?Paquets.prets(FlammePerfect.paquet(e))]),
+        },
+        avance: avance,
+      );
 
   Widget _attente(TextTheme t) => Center(
         child: Column(mainAxisSize: MainAxisSize.min, children: [
@@ -142,26 +131,8 @@ class _EcranCahierState extends State<EcranCahier> with AttenteJouee {
           Expanded(
             child: total == 0
                 ? _attente(t)
-                : PageView.builder(
-                    key: const Key('cahier-pages'),
-                    controller: _pages,
-                    itemCount: total,
-                    onPageChanged: (n) => setState(() => i = n),
-                    itemBuilder: (_, n) => Center(
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 7),
-                        child: AspectRatio(
-                          aspectRatio: _a4.aspectRatio,
-                          child: DecoratedBox(
-                            decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Colors.black38, blurRadius: 14, offset: Offset(3, 7))]),
-                            child: InteractiveViewer(maxScale: 4, child: FittedBox(child: SizedBox.fromSize(size: _a4, child: _page(n)))),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
+                : Feuilleter(total: total, page: _page, couleur: couleur),
           ),
-          Padding(padding: const EdgeInsets.all(6), child: Text(total == 0 ? '' : 'Page ${i + 1} sur $total', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 14),
             child: Column(children: [

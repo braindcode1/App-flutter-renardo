@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { CONTES, fichierVoix, lecture } from './aventure-contes.js';
 import { musique } from './aventure-musique.js';
 import PRETES from './aventure-contes-voix.js';
+import { regard } from './grand-bibliotheque.js';
 import { audio, dire, voix as enregistrement } from './circuit-sons.js';
 
 const $ = (s) => document.querySelector(s), V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -35,6 +36,7 @@ export function creerCinema(S) {
 
   // ---------------------------------------------------------------- les plans : où est la caméra, où est le héros
   const PLANS = {
+    bibliotheque: regard,
     large: (k, c) => ({ pos: V(mix(-15, 11, k), 9 + k * 2, c.R < 40 ? 37 : c.R * 0.62), vise: V(0, c.R < 40 ? 8 : 5, -4), fov: 44 }),
     large2: (k) => ({ pos: V(mix(3, 0, k), mix(6, 25, k), mix(21, 45, k)), vise: V(0, 6, 0), fov: 46 }),
     monte: (k) => ({ pos: V(mix(17, -9, k), mix(3, 15, k), mix(26, 30, k)), vise: V(0, mix(5, 12, k), 0), fov: 44 }),
@@ -57,6 +59,8 @@ export function creerCinema(S) {
     suivre: (k, c) => { const A = c.axe, s = mix(0.06, 0.94, k) * A.l, f = (d) => { let r = Math.max(0, Math.min(A.l, d)); for (const [a, b, l] of A.s) { if (r <= l) return [mix(a[0], b[0], r / l), mix(a[1], b[1], r / l)]; r -= l; } return A.s.at(-1)[1]; }, [x, z] = f(s), [bx, bz] = f(s - 3.4), [vx, vz] = f(s + 5), h = 0.7 + Math.abs(Math.sin(k * 15)) * 0.35; return { pos: V(bx + 0.8, c.sol(bx, bz) + 1.5, bz + 0.6), vise: V(vx, c.sol(vx, vz) + 1, vz), fov: 50, heros: V(x, c.sol(x, z) + h, z), tour: k * 20 }; },
     proche: (k, c, p) => { const L = p.qui.map((id) => S.monde.gens?.[id]).filter(Boolean); if (!L.length) return PLANS.large(k, c); const x = L.reduce((t, l) => t + l.x, 0) / L.length, z = L.reduce((t, l) => t + l.z, 0) / L.length, h = Math.max(...L.map((l) => l.t)), e = Math.max(0, ...L.map((l) => Math.abs(l.x - x))), y = c.sol(x, z); return { pos: V(x + mix(-0.7, 0.7, k), y + h * (e > 1 ? 1.15 : 0.82), z + mix(3.6, 3.1, k) + e * 2.7), vise: V(x, y + h * 0.6, z), fov: e > 1 ? 46 : 38 }; },
     route: (k, c) => { const P = c.piste; if (!P) return PLANS.survol(k, c); const a = P.sur(P.L * mix(0.03, 0.34, k)), b = P.sur(P.L * mix(0.03, 0.34, k) + 9); return { pos: V(a.x, c.sol(a.x, a.z) + 2.6, a.z), vise: V(b.x, c.sol(b.x, b.z) + 1.8, b.z), fov: 56 }; },
+    /** Un mouvement de caméra écrit par la scène elle-même (les films des missions de la route). */
+    libre: (k, c, p) => p.f(k, c),
     eleve: (k) => { const j = S.joueur, a = j.cap + mix(-0.55, 0.5, k), d = mix(4.1, 3.3, k); return { pos: V(j.x + Math.sin(a) * d, j.y + 1.7, j.z + Math.cos(a) * d), vise: V(j.x, j.y + 1.05, j.z), fov: 42 }; },
     heros: (k, c) => { const [x, z] = c.place, y = c.sol(x, z); return { pos: V(x + mix(-2.1, 2.1, k), y + 0.9, z + 3.9), vise: V(x + mix(-0.9, 0.9, k), y + 0.38, z), fov: 38, tous: V(x, y, z) }; },
   };

@@ -29,9 +29,14 @@ fais('couverture', '#7FA6E8', (p, s, w) => {
 
 fais('bref', OG, (p, s, w) => {
   const t = tel(p, R.play + '08-accueil.png', 290, 620, 500, 0); monte(t, s.d + .1, 1300); tl.fromTo(t, { rotation: -8 }, { rotation: 5, duration: s.duree, ease: 'none' }, s.d);
-  [['On apprend.', 'apprend'], ['On joue.', 'joue'], ['On collectionne.', 'collectionne']].forEach(([x, m], i, a) => { const e = T(p, x, 260, i === 2 ? 122 : 150); frappe(e, w(m) - .1); tl.to(e, { opacity: 0, y: -80, duration: .15 }, i < 2 ? w(a[i + 1][1]) - .15 : w('719') - .15); });
-  const voile = el(p, 'plein', `background:${OG};opacity:0`); tl.to(voile, { opacity: .93, duration: .25 }, w('719') - .1);
-  [[719, '719', 'leçons', 170, OR], [26, '26', 'matières', 540, '#fff'], [196, '196', 'jeux en 3D', 910, OR]].forEach(([n, m, l, y, c], i) => { const g = el(p, 'plein'), a = T(g, n, y, 260, c), b = T(g, l, y + 262, 76); compte(a, n, w(m) - .1, .7); pop(b, w(m) + .15); tl.to(g, { y: -1500, duration: .4, ease: 'power3.in' }, w('sans') - .35 + i * .04); });
+  [['On apprend.', 'apprend'], ['On joue.', 'joue'], ['On collectionne.', 'collectionne']].forEach(([x, m], i, a) => { const e = T(p, x, 260, i === 2 ? 122 : 150); frappe(e, w(m) - .1); tl.to(e, { opacity: 0, y: -80, duration: .15 }, i < 2 ? w(a[i + 1][1]) - .15 : w('765') - .15); });
+  const voile = el(p, 'plein', `background:${OG};opacity:0`); tl.to(voile, { opacity: .93, duration: .25 }, w('765') - .1);
+  [[765, '765', 'leçons', 170, OR], [27, '27', 'matières', 540, '#fff'], [220, '220', 'jeux', 910, OR]].forEach(([n, m, l, y, c], i) => { const g = el(p, 'plein'), a = T(g, n, y, 260, c), b = T(g, l, y + 262, 76); compte(a, n, w(m) - .1, .7); pop(b, w(m) + .15); tl.to(g, { x: -1300, duration: .35, ease: 'power3.in' }, w('la') - .1 + i * .04); });
+  // l'aventure des six éléments, puis les livres
+  const V = el(p, 'plein'), h = w('grande'), fv = w('1 500') - .85; img(V, R.jeux + 'aventure/carte.webp', 'left:0;top:0;width:1080px;height:1920px;object-fit:cover'); el(V, 'plein', 'background:linear-gradient(#07203acc,#07203a66 50%,#07203acc)'); tl.fromTo(V, { x: 1080 }, { x: 0, duration: .35, ease: 'power3.out' }, h - .1); frappe(T(V, "L'aventure<br>des 6 éléments", 120, 126, OR), w('aventure') - .15);
+  ['terre', 'feu', 'eau', 'air', 'ether', 'amour'].forEach((k, i) => { const a = -Math.PI / 2 + i * Math.PI / 3; pop(rond(V, k === 'amour' ? AMOUR : R.ultra + `element-${k}.webp`, 540 + Math.cos(a) * 330 - 125, 890 + Math.sin(a) * 320 - 125, 250, OR), h + .15 + i * .13); }); pop(perso(V, 'riko', 425, 720, 340), h + .25);
+  const B2 = el(p, 'plein', 'background:#4A2A86'); tl.fromTo(B2, { y: 1920 }, { y: 0, duration: .35, ease: 'power3.out' }, fv); frappe(T(B2, 'Plus de', 130, 130), w('1 500') - .6); const nl = T(B2, '1 500', 290, 280, OR); frappe(nl, w('1 500') - .1); pop(T(B2, 'livres à lire<br>ou à télécharger', 565, 84), w('livres') - .1);
+  LIVRES.forEach((f, i) => { const e = el(B2, 'vig', `left:${70 + (i % 3) * 325}px;top:${740 + Math.floor(i / 3) * 370}px;width:290px;height:350px;border-radius:18px`); img(e, f, '', 'plein'); tl.from(e, { y: 1300, rotation: i % 2 ? 25 : -25, duration: .45, ease: 'back.out(1.2)' }, w('1 500') - .4 + i * .09); gsap.set(e, { rotation: 0 }); }); tl.to(B2, { y: -1920, duration: .35, ease: 'power3.in' }, w('sans') - .5); tl.set(V, { visibility: 'hidden' }, w('livres'));
   tl.to(voile, { opacity: .55, duration: .3 }, w('sans') - .2);
   const A = T(p, 'Sans publicité', 480, 120, N, 'background:#fff;left:70px;right:70px;border-radius:60px;padding:28px 0'), B = T(p, 'Sans compte', 800, 120, N, `background:${OR};left:70px;right:70px;border-radius:60px;padding:28px 0`); frappe(A, w('sans') - .1); gsap.set(A, { rotation: -4 }); frappe(B, w('sans', 1) - .1); gsap.set(B, { rotation: 3 });
 });
@@ -58,7 +63,7 @@ fais('profs', VE, (p, s, w) => {
 
 fais('lecons', N, (p, s, w) => {
   img(p, R.jeux + 'affiches/affiche-voyage-planetes.webp', 'left:0;top:0;width:1080px;height:1920px;object-fit:cover'); el(p, 'plein', 'background:linear-gradient(#0c1436cc,#0c143666 40%,#0c1436cc)');
-  const n = T(p, '0', 130, 290, OR); compte(n, 623, s.d + .2, 1); pop(T(p, 'leçons en vidéo', 420, 92), w('vidéo') - .1);
+  const n = T(p, '0', 130, 290, OR); compte(n, 760, s.d + .2, 1); pop(T(p, 'leçons en vidéo', 420, 92), w('vidéo') - .1);
   const t = tel(p, R.play + '04-lecon.png', 270, 560, 540); monte(t, s.d + .3, 1400); tl.fromTo(t, { rotation: 6 }, { rotation: -5, duration: s.duree, ease: 'none' }, s.d);
   [['Il parle', 'parle', 40, 700, OG], ['Il montre', 'montre', 640, 860, '#2C8A4B'], ['Il explique', 'explique', 30, 1040, '#6B45C6']].forEach(([x, m, X, y, c], i) => { const e = el(p, 'bulle', `left:${X}px;top:${y}px;background:${c}`, x); pop(e, w(m) - .08); gsap.set(e, { rotation: i % 2 ? 5 : -5 }); tl.to(e, { opacity: 0, duration: .2 }, w('pause') - .3); });
   const a = el(p, 'touche', `background:#fff;color:${N}`, '<i></i><i></i>'); pop(a, w('pause') - .1); tl.to(a, { rotation: -360, duration: .6 }, w('recommence') - .1); tape(a, w('fois'));
@@ -99,7 +104,8 @@ fais('jeux', '#2E8E57', (p, s, w) => {
 
 fais('manuels', CR, (p, s, w) => {
   const G = el(p, 'plein'), L = ['chateau', 'gobelet', 'montgolfiere-anglais', 'maison-dangers', 'dictee-rythmes', 'echec-et-mat', 'metamorphose', 'tri', 'musee-renardeau']; L.forEach((k, i) => { const e = el(G, 'vig', `left:${45 + (i % 3) * 335}px;top:${560 + Math.floor(i / 3) * 335}px;width:320px;height:320px`); img(e, R.kits + 'kit-' + k + '.webp', '', 'plein'); pop(e, s.d + .15 + i * .07, { de: { rotation: -20 }, a: { rotation: 0 } }); tl.to(e, { rotation: i % 2 ? 3 : -3, duration: .5, yoyo: true, repeat: 9, ease: 'sine.inOut' }, s.d + 1.2); });
-  const n = T(p, '0', 100, 270, OG); compte(n, 196, w('196') - .1, .8); const l = T(p, 'jeux à fabriquer', 370, 100, N); pop(l, w('fabriquer') - .15);
+  const n = T(p, '0', 100, 270, OG); compte(n, 205, w('205') - .1, .8); const l = T(p, 'jeux à fabriquer', 370, 100, N); pop(l, w('fabriquer') - .15);
+  const av = el(p, 'plein'), ec = el(av, 'rond', `left:215px;top:620px;width:650px;height:650px;border-color:${OR};background:radial-gradient(circle at 50% 40%,#fff,#fff0 68%),#6B45C6`); img(ec, ELEVE, 'left:75px;top:30px;width:480px'); frappe(ec, w('avatar') - .25); const na = el(av, 'bulle gros', 'left:50%;top:1200px;background:#6B45C6', 'Son avatar en 3D'); gsap.set(na, { xPercent: -50 }); pop(na, w('avatar') - .05); tl.to(av, { x: 1200, duration: .3, ease: 'power3.in' }, w('imprime') - .4);
   [['On imprime', 'imprime', '#2456B8'], ['On découpe', 'découpe', OG], ['On plie', 'plie', VE], ['On joue !', 'famille', '#6B45C6']].forEach(([x, m, c], i) => { const e = el(p, 'bulle gros', `left:${[60, 420, 100, 400][i]}px;top:${610 + i * 170}px;background:${c}`, x); frappe(e, w(m) - .1); gsap.set(e, { rotation: i % 2 ? 4 : -4 }); });
 });
 
@@ -142,10 +148,10 @@ fais('duel', '#0F2A4A', (p, s, w) => {
 });
 
 fais('supreme', '#1A0F45', (p, s, w) => {
-  const M = 'ia maths francais histoire geographie biologie chimie terre anglais espagnol art musique sport techno logique securite cuisine argent apprendre citoyennete contes monde temps emc cultures langues'.split(' '); const t = T(p, 'Toute une matière ?', 150, 100); pop(t, s.d + .2);
+  const M = 'ia maths francais histoire geographie biologie chimie terre anglais espagnol art musique sport techno logique securite cuisine argent apprendre citoyennete contes monde temps emc cultures langues evar'.split(' '); const t = T(p, 'Toute une matière ?', 150, 100); pop(t, s.d + .2);
   const m = carte(p, 'magie-maths-r', 240, 400, 600); gsap.set(m, { visibility: 'hidden' }); const a = w('magique') - .35; const d = ['ultra-1-r', 'ultra-12-r', 'ultra-2-r'].map((id, i) => { const c = carte(p, id, 340, 620, 400); tl.from(c, { y: 1300, duration: .4 }, s.d + .2 + i * .12).to(c, { x: (i - 1) * 260, rotation: (i - 1) * 12, duration: .4 }, s.d + .7).to(c, { x: 0, y: -60, scale: .3, opacity: 0, duration: .3, ease: 'power2.in' }, a - .3); return c; });
   tl.set(m, { visibility: 'visible' }, a).fromTo(m, { scale: .2, rotationY: 360 }, { scale: 1, rotationY: 0, duration: .6 }, a).to(t, { opacity: 0, duration: .15 }, a - .1); const u = T(p, 'Une carte magique', 200, 112, OR); frappe(u, a + .1); const q = w('Il') - .1; tl.to([m, u], { opacity: 0, scale: .5, duration: .25 }, q);
-  const GX = (i) => (i < 24 ? 55 : 383) + (i % 6) * 164, GY = (i) => 350 + Math.floor(i / 6) * 217; const G = M.map((k, i) => { const c = carte(p, `magie-${k}-r`, GX(i), GY(i), 150); pop(c, q + .05 + i * .03); return c; }); const v = T(p, '26 cartes magiques', 180, 112, OR); frappe(v, w('26.') - .1);
+  const GX = (i) => (i < 24 ? 55 : 301) + (i % 6) * 164, GY = (i) => 350 + Math.floor(i / 6) * 217; const G = M.map((k, i) => { const c = carte(p, `magie-${k}-r`, GX(i), GY(i), 150); pop(c, q + .05 + i * .03); return c; }); const v = T(p, '27 cartes magiques', 180, 112, OR); frappe(v, w('27.') - .1);
   const z = w('se') - .1, n = w('toutes', 1); G.forEach((c, i) => tl.to(c, { x: 540 - 75 - GX(i), y: 820 - 105 - GY(i), rotation: 360, scale: .2, opacity: 0, duration: .55, ease: 'power3.in' }, z - .75 + (i % 6) * .02)); tl.to(v, { opacity: 0, duration: .2 }, z - .4); const L = el(p, 'plein', 'background:#fff'); gsap.set(L, { opacity: 0 }); tl.to(L, { opacity: 1, duration: .12 }, z - .12).to(L, { opacity: 0, duration: .7 }, z + .05);
   const S0 = img(p, R.ultra + 'supreme-riko.webp', 'left:-60px;top:0;width:1200px;height:1920px;object-fit:cover;opacity:0'); tl.to(S0, { opacity: .35, duration: .1 }, z); const X = carte(p, SUPREME, 190, 390, 700); gsap.set(X, { visibility: 'hidden' }); tl.set(X, { visibility: 'visible' }, z).fromTo(X, { scale: .1, rotationY: 720 }, { scale: 1, rotationY: 0, duration: 1, ease: 'power3.out' }, z).to(X, { rotationY: 12, duration: .8, ease: 'sine.inOut' }, z + 1.05); frappe(T(p, 'La carte suprême', 180, 122, OR), w('suprême') - .15);
 }, 'cercle', 2);

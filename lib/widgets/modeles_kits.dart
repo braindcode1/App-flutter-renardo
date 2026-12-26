@@ -168,18 +168,23 @@ List<FeuilleKit> _ordre(Kit k) {
 
 // ------------------------------------------------------------------ Les cartes par deux, et les cartes-questions
 List<FeuilleKit> _paires(Kit k) {
-  final l = k.paires, cases = grille(20, 4, 47, 47), ordre = melange(20, 11 + k.id.length), pays = k.modele == 'drapeaux';
+  final l = k.paires, cases = grille(20, 4, 47, 47), ordre = melange(20, 11 + k.id.length), pays = k.modele == 'drapeaux', dessins = l.isNotEmpty && l.first.$1.startsWith('@');
+  String dessin(String m) => 'assets/jeux/images/${m.substring(1)}.webp';
+  final voiture = dessins ? _voiture[k.id] ?? const <String>[] : const <String>[], loto = grille(voiture.length, 4, 45, 45, y0: 62);
   // couleurs, drapeaux : une image d'un côté, le mot de l'autre
   Color? teinte(String m) => _teinte(m);
   return [
     FeuilleKit(
       titre: k.titre,
       page: '1 / 2',
-      images: [if (pays) for (final c in k.lignes) 'assets/drapeaux/$c.webp'],
+      images: [if (pays) for (final c in k.lignes) 'assets/drapeaux/$c.webp', if (dessins) for (final x in l) dessin(x.$1)],
       dessous: [
         if (pays)
           for (final (i, r) in cases.indexed)
             if (ordre[i] < 10) _image('assets/drapeaux/${k.lignes[ordre[i]]}.webp', Rect.fromCenter(center: r.center, width: 38, height: 28.5), fit: BoxFit.fill),
+        if (dessins)
+          for (final (i, r) in cases.indexed)
+            if (ordre[i] < 10) _image(dessin(l[ordre[i]].$1), Rect.fromCenter(center: r.center, width: 36, height: 36), fit: BoxFit.contain),
       ],
       dessin: (p) {
         for (final (i, r) in cases.indexed) {
@@ -191,6 +196,8 @@ List<FeuilleKit> _paires(Kit k) {
             } else {
               _carteTexte(p, r, Monde.de(k.lignes[n]).nom, k.couleur, max: 8);
             }
+          } else if (dessins && a) {
+            p.coupe(Path()..addRect(r));
           } else if (teinte(l[n].$1) case final c? when l[n].$1 == l[n].$2) {
             // les lampions
             _carteTexte(p, r, '', k.couleur);
@@ -205,8 +212,30 @@ List<FeuilleKit> _paires(Kit k) {
       },
     ),
     _pageDos(k, cases, '2 / 2'),
+    // en plus : la feuille à emporter, à cocher depuis le siège du passager
+    if (voiture.isNotEmpty)
+      FeuilleKit(
+        titre: '${k.titre} : dans la voiture',
+        page: 'en plus',
+        legende: false,
+        images: [for (final v in voiture) dessin(v)],
+        dessous: [for (final (i, r) in loto.indexed) _image(dessin(voiture[i]), Rect.fromCenter(center: r.center + const Offset(0, -3), width: 29, height: 29), fit: BoxFit.contain)],
+        dessin: (p) {
+          p.texte('Tu le vois dehors ? Dis son nom et coche la case. Le conducteur, lui, regarde la route.', const Offset(105, 47), 5.2, largeur: 178);
+          for (final r in loto) {
+            p.c.drawRRect(RRect.fromRectAndRadius(r.deflate(1.5), const Radius.circular(4)), Paint()..style = PaintingStyle.stroke..strokeWidth = .8..color = k.couleur);
+            p.c.drawRRect(RRect.fromRectAndRadius(Rect.fromLTWH(r.right - 12, r.bottom - 12, 8, 8), const Radius.circular(1.6)), Paint()..style = PaintingStyle.stroke..strokeWidth = .7..color = Couleurs.encre);
+          }
+        },
+      ),
   ];
 }
+
+/// Les feuilles à cocher pendant un trajet.
+const _voiture = {
+  'panneaux-route': ['@panneau-ab4', '@panneau-ab3a', '@panneau-b1', '@panneau-c20a', '@panneau-c1a', '@panneau-b14', '@panneau-b30', '@panneau-ab6', '@panneau-ab25', '@panneau-a13a', '@panneau-c12', '@panneau-b6a', '@panneau-b22a', '@panneau-c6', '@panneau-a2b', '@panneau-a14', '@panneau-c13a', '@panneau-ce15g', '@panneau-a17', '@panneau-c207'],
+  'marques-voitures': ['@marque-renault', '@marque-peugeot', '@marque-citroen', '@marque-dacia', '@marque-volkswagen', '@marque-toyota', '@marque-nissan', '@marque-fiat', '@marque-ford', '@marque-bmw', '@marque-audi', '@marque-mercedes', '@marque-opel', '@marque-kia', '@marque-hyundai', '@marque-seat', '@marque-skoda', '@marque-mini', '@marque-volvo', '@marque-tesla'],
+};
 
 List<FeuilleKit> _eclair(Kit k) {
   final l = k.paires, cases = grille(12, 3, 62, 62);

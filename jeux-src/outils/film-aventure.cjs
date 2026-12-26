@@ -3,7 +3,7 @@
 // Le montage (titres, musique, bruitages) : tool/musique-aventure/monter.py
 const path = require('path'), fs = require('fs'), http = require('http'), { chromium } = require('playwright');
 const { donnees } = require('../scene-aventure-donnees.cjs');
-const SCENES = ['arbre', 'lecon', 'vilains', 'roi', 'ami', 'roule', 'course', 'air', 'atelier', 'ile', 'conte', 'tunnel', 'chefs', 'tremplin', 'garage', 'fin'], MONDES = ['terre', 'feu', 'eau', 'vent', 'air', 'harmonie'];
+const SCENES = ['arbre', 'lecon', 'vilains', 'roi', 'ami', 'roule', 'course', 'air', 'atelier', 'ile', 'conte', 'tunnel', 'chefs', 'tremplin', 'garage', 'fin', 'bibliotheque'], MONDES = ['terre', 'feu', 'eau', 'vent', 'air', 'harmonie'];
 const nom = SCENES.find((s) => s === process.argv[2]), dossier = path.join(__dirname, '..', '..', 'build', 'film-aventure'), A = path.join(__dirname, '..', '..', 'assets'), IPS = 30;
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.webp': 'image/webp', '.ttf': 'font/ttf', '.ogg': 'audio/ogg' };
 // seuls les fichiers de assets/, listés au départ, sont servis (et seulement à cette machine)
@@ -60,6 +60,12 @@ void (async () => {
     async ile() { await debut('ile'); a(() => { window.aventure.prendreKart('foret'); }); await laisser(1); const q = await a(() => { const P = window.aventure.piste(); return P.sur(P.L * 0.03); }); await placer(q.x, q.z, q.cap); await laisser(0.3); await piloter(8.5); },
     async conte() { await debut('terre'); a(() => { window.aventure.raconter('terre'); }); await attendre(() => window.aventure.cinema().etat()?.plan === -1); await laisser(1.4); await filmer(1.6); for (const [i, k, d] of [[0, 0.35, 2.2], [1, 0.2, 2], [3, 0.25, 3]]) { await a(([x, y]) => { const c = window.aventure.cinema(); c.aller(x); window.aventure.pas(0.001); c.avancer(y); }, [i, k]); await filmer(d); } },
     async tunnel() { await debut('ile'); a(() => { window.aventure.prendreKart('foret'); }); await laisser(1); const q = await a(() => { const P = window.aventure.piste(), l = P.lire(Math.sin(1.178) * 26, Math.cos(1.178) * 26).s; return P.sur(l - 19); }); await placer(q.x, q.z, q.cap); await laisser(0.3); await piloter(4.4); },
+    /** La bibliothèque de Riko : dehors, puis une image au milieu de chaque plan de son petit film. */
+    async bibliotheque() {
+      await debut('grand'); await laisser(2); if (await a(() => !!window.aventure.cinema().etat())) { await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.textContent.trim().startsWith('Passer'))?.click()); await attendre(() => !window.aventure.cinema().etat()); } await laisser(1); const l = await a(() => { const b = window.aventure.grand().bibliotheque().ou(0, 17); return [b[0], b[1]]; });
+      await placer(...l, 2.42 + Math.PI); await laisser(1.5); await filmer(0.07); a(() => { window.aventure.grand().bibliotheque().presenter(true); });
+      for (let i = 0; i < 5; i++) { await attendre((k) => window.aventure.cinema().etat()?.plan === k, i); await laisser(2.5); await filmer(0.07); }
+    },
     /** Pas un film : chaque chef se bat vraiment (30 pas par seconde, sans affichage), en sautant du sol comme un enfant. */
     async chefs() {
       const choisis = MONDES.filter((m) => !process.env.MONDES || process.env.MONDES.split(',').includes(m)); for (const m of choisis) {

@@ -7,6 +7,7 @@ import 'devoirs.dart';
 import 'histoires.dart';
 import 'familles.dart';
 import 'kits.dart';
+import 'permis.dart';
 import 'progres.dart';
 import 'profils.dart';
 import 'revisions.dart';
@@ -62,7 +63,7 @@ class EtatAventure {
   static final _idMission = RegExp(r'^s(?:0[1-9]|[1-9][0-9])e(?:0[1-9]|[1-9][0-9])$');
   static bool missionValide(String id) => _idMission.hasMatch(id);
   /// Ce que l'enfant a découvert dans le Grand Monde : coffres, maisons, tours du château, voyages et grandes portes.
-  static final _idDecouverte = RegExp(r'^(?:porte|voyage|(?:tresor|maison|chateau)-[a-z0-9-]{1,40})$');
+  static final _idDecouverte = RegExp(r'^(?:porte|voyage|(?:tresor|maison|chateau|panneau|route)-[a-z0-9-]{1,40})$');
   static bool conteValide(String id) => mondesConnus.contains(id) || _idDecouverte.hasMatch(id) || (id.startsWith('grand-') && missionValide(id.substring(6)));
 
   factory EtatAventure.lire(String? brut) {
@@ -264,6 +265,7 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres, {bool ouv
     ...e.versJson(),
     'prenom': progres.surnom,
     'niveauScolaire': progres.niveauScolaire?.libelle,
+    'permis': progres.permisObtenu,
     'cartesAventure': donneesCartesAventure(contenu, progres),
     'ouverture': ouverture,
     'reglages': progres.reglagesAventure,

@@ -31,6 +31,9 @@ Widget _imageDe(Episode e, String sorte, {BoxFit fit = BoxFit.cover, Alignment a
   };
 }
 
+/// L'image d'un épisode, pour les autres écrans (la fin d'un livre).
+Widget imageEpisode(Episode e) => _imageDe(e, 'affiche', alignment: const Alignment(0, .2));
+
 const _blanc = TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, height: 1.05, shadows: [Shadow(blurRadius: 10, color: Color(0xB3000000))]);
 const _nuit = Color(0xFF1B1147);
 const _couleurs = {'Terre': Color(0xFF3FA35B), 'Feu': Color(0xFFEF5A2E), 'Eau': Color(0xFF2E9BE6), 'Air': Color(0xFF5CC9C0), 'Éther': Color(0xFF9A6BF0), 'Amour': Color(0xFFF0558B), 'Lumière': Color(0xFFF7B928)};

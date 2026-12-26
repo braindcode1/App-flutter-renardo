@@ -41,7 +41,12 @@ Voix de Simon, une seule génération par phrase. En attendant, l'application le
 Raccourcies par montage, sans nouvelle génération (l'air et le vent étaient confondus) : `cartes-air`, `cartes-elements`,
 `contes/vent-8` (le monde de l'Air) et `contes/air-9` (le monde de l'Éther).
 
-## « Le monde et nous » et « Les langues du monde » : à enregistrer
+## La route (auto-école) : enregistrée le 26 décembre 2026
+
+312 phrases de Simon (`mvhJVdVoTWVUtL4keT7W`, `eleven_v4`, une seule prise) : panneaux (`panneau-…`), questions et réponses du code (`code-…`),
+conduite (`conduite-…`) et marques (`marque-…`). Et 22 phrases du jeu « Le permis vélo » (`permis-velo-…`), qui était muet. Elles sont dans `assets/voix`, avec leur ligne dans `index.json` ; `a-enregistrer.json` est vide.
+
+## « Le monde et nous » et « Les langues du monde »
 
 Deux listes, écrites par `node jeux-src/phrases.mjs` puis `python3 tool/voix/a_enregistrer.py` :
 

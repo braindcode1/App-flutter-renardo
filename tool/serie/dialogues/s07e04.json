@@ -1,0 +1,58 @@
+{
+ "titre": "Le miroir des contraires",
+ "lecon": 104,
+ "Narrateur": {
+  "annonce": "Dimanche prochain, Noé entre joyeux dans un miroir. Il en ressort triste.",
+  "n1": "Dans ce miroir, on est ce que l'on n'est pas. Les grands y sont petits, et c'est reposant.",
+  "n2": "Noé est entré en riant. C'est l'autre Noé qui est sorti.",
+  "n3": {
+   "texte": "Lourd et léger sont des contraires.",
+   "voix": "cours-104",
+   "phrases": [
+    3
+   ]
+  },
+  "n4": {
+   "texte": "Visible et invisible aussi.",
+   "voix": "cours-104",
+   "phrases": [
+    4
+   ]
+  },
+  "n5": "Ils ont essayé lourd. Noé s'est envolé.",
+  "n6": "Le bon mot n'était pas loin. Il attendait de l'autre côté de triste.",
+  "n7": "Noé a tiré la langue au miroir. Le miroir a rentré la sienne."
+ },
+ "Lina": {
+  "l1": "Noé ? Tu ris à l'envers.",
+  "l2": {
+   "texte": "Attends !",
+   "voix": "avatar-fille-attends"
+  },
+  "l3": "Chaque mot a un mot d'en face. Froid, chaud. Grand, petit. Et triste ?",
+  "l4": "Joyeux ! Le contraire de triste, c'est joyeux !",
+  "l5": {
+   "texte": "Je suis là pour toi !",
+   "voix": "avatar-fille-je-suis-la"
+  }
+ },
+ "Noé": {
+  "o1": {
+   "texte": "Je suis triste…",
+   "voix": "avatar-garcon-triste"
+  },
+  "o2": "Je n'ai pas faim. Du tout. C'est grave ?",
+  "o3": "Et le contraire de moi, c'est qui ?",
+  "o4": {
+   "texte": "J'ai faim !",
+   "voix": "avatar-garcon-faim"
+  }
+ },
+ "Miroir": {
+  "m1": "Bonsoir. Donc, bonjour.",
+  "m2": "Un mot bien choisi, et je rends tout. Je ne garde jamais rien : c'est mon contraire qui garde."
+ },
+ "Solène": {
+  "s1": "On ne connaît bien la lumière qu'en ayant vu l'ombre."
+ }
+}

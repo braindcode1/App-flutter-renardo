@@ -1,0 +1,43 @@
+# Les questions de l'examen du code pour enfants. Lu par creer.py.
+# thème|panneau montré (code) ou image (feu-rouge, feu-orange, feu-vert, image:<nom>)|question|bonne réponse|fausse|fausse|explication
+# Thèmes : feux, priorite, pieton, velo, voiture, vitesse, secours. Sources : Code de la route, Sécurité routière.
+feux|feu-rouge|Le feu est rouge. Que fait le conducteur ?|Il s'arrête|Il ralentit et passe|Il klaxonne|Au rouge, on s'arrête avant la ligne et on attend le vert.
+feux|feu-orange|Le feu passe à l'orange. Que fait le conducteur ?|Il s'arrête s'il peut le faire sans danger|Il accélère pour passer|Il fait demi-tour|L'orange veut dire « arrête-toi », sauf si on est déjà trop près pour freiner sans danger.
+feux|feu-vert|Le feu est vert. Que fait le conducteur ?|Il regarde, puis il passe|Il fonce sans regarder|Il s'arrête|Au vert, on peut passer. Mais on vérifie d'abord que la route est libre.
+feux|image:pieton-rouge|Le petit bonhomme est rouge. Aucune voiture n'arrive. Que fais-tu ?|J'attends le bonhomme vert|Je traverse en courant|Je traverse en marchant|Une voiture peut arriver très vite. On attend toujours le bonhomme vert.
+feux|image:pieton-vert|Le petit bonhomme est vert. Que fais-tu ?|Je regarde des deux côtés, puis je traverse|Je traverse sans regarder|Je m'assois au bord|Même au vert, on vérifie que les voitures sont bien arrêtées.
+priorite|AB4|Il n'y a personne au stop. Que fait le conducteur ?|Il s'arrête quand même|Il ralentit seulement|Il passe vite|Au stop, on s'arrête toujours. Les roues ne tournent plus du tout.
+priorite|AB3a|Que veut dire ce panneau ?|Je laisse passer les autres|Les autres me laissent passer|Je dois toujours m'arrêter|On cède le passage. On s'arrête seulement si quelqu'un arrive.
+priorite|AB1|À ce croisement, qui passe en premier ?|Celui qui arrive de la droite|Celui qui arrive de la gauche|La plus grosse voiture|C'est la priorité à droite.
+priorite|AB6|Sur cette route, qui laisse passer les autres ?|Ceux qui arrivent des autres rues|Nous, à chaque croisement|Personne|Le losange jaune veut dire : route prioritaire.
+priorite|AB25|Avant d'entrer dans le rond-point, que fait le conducteur ?|Il laisse passer ceux qui sont déjà dedans|Il entre sans ralentir|Il tourne vers la gauche|Avec ce panneau, ceux qui tournent dans le rond-point passent d'abord.
+priorite|image:pompiers|Un camion de pompiers arrive avec sa sirène. Que fait le conducteur ?|Il se range pour le laisser passer|Il roule devant lui|Il le double|Les secours sont pressés : tout le monde leur laisse le passage.
+priorite|B15|Le passage est étroit. Qui passe en premier ?|Ceux qui arrivent en face|Nous|Le plus rapide|La flèche rouge, c'est nous : on attend.
+priorite|C18|Le passage est étroit. Qui passe en premier ?|Nous|Ceux qui arrivent en face|Personne|La flèche blanche, c'est nous : on passe d'abord. On reste prudent.
+pieton|C20a|Un enfant attend pour traverser ici. Que fait le conducteur ?|Il s'arrête et le laisse passer|Il klaxonne|Il accélère|Un piéton qui commence à traverser, ou qui montre qu'il veut traverser, passe en premier.
+pieton|image:trottoir|Où marches-tu dans la rue ?|Sur le trottoir, loin du bord|Au bord du trottoir|Sur la route|Les voitures passent tout près du bord. On marche du côté des maisons.
+pieton|image:ballon|Ton ballon roule sur la route. Que fais-tu ?|Je m'arrête et j'appelle un adulte|Je cours le chercher|Je rampe sous les voitures|Un ballon se remplace. Toi, non !
+pieton|image:voitures-garees|Pourquoi est-ce dangereux de traverser entre deux voitures garées ?|Les conducteurs ne me voient pas|Je peux salir mes habits|C'est trop long|Un enfant est plus petit qu'une voiture. Il est caché.
+pieton|B52|Dans cette zone, qui passe en premier ?|Les piétons|Les voitures|Les motos|C'est une zone de rencontre. Les voitures roulent à 20 au maximum.
+pieton|image:nuit-pieton|Il fait nuit. Comment te faire voir ?|Avec des habits clairs et un gilet qui brille|Avec un manteau noir|En criant|Les bandes qui brillent renvoient la lumière des phares.
+velo|image:casque-velo|Jusqu'à quel âge le casque est-il obligatoire à vélo ?|Jusqu'à 12 ans|Jusqu'à 4 ans|Il n'est jamais obligatoire|Avant 12 ans, le casque est obligatoire. Après, il protège toujours aussi bien !
+velo|B22a|Qui doit rouler ici ?|Les vélos|Les voitures|Les piétons|Le rond bleu avec un vélo : c'est une piste obligatoire pour les cyclistes.
+velo|image:tourner-velo|À vélo, tu veux tourner à gauche. Que fais-tu ?|Je regarde derrière et je tends le bras gauche|Je tourne tout de suite|Je ferme les yeux|On prévient les autres avec le bras, puis on tourne quand c'est libre.
+velo|image:enfant-velo-trottoir|Qui a le droit de rouler à vélo sur le trottoir ?|Les enfants de moins de 8 ans, doucement|Tout le monde|Les motos|Avant 8 ans, c'est permis si on roule au pas et si on laisse passer les piétons.
+velo|image:casque-audio|À vélo, peut-on mettre des écouteurs ?|Non, c'est interdit|Oui, si la musique est douce|Oui, sur la route|Il faut entendre ce qui arrive. Les écouteurs sont interdits à vélo et en voiture pour le conducteur.
+voiture|image:ceinture|Qui doit attacher sa ceinture en voiture ?|Tout le monde, devant et derrière|Seulement le conducteur|Seulement les enfants|Chaque personne a sa place et sa ceinture, même pour un petit trajet.
+voiture|image:rehausseur|Jusqu'à quel âge faut-il un siège adapté ou un rehausseur ?|Jusqu'à 10 ans|Jusqu'à 3 ans|Jusqu'à 18 ans|La ceinture est faite pour les grands. Le siège te met à la bonne hauteur.
+voiture|image:portiere|De quel côté descends-tu de la voiture ?|Du côté du trottoir|Du côté de la route|Par la fenêtre|Côté route, une voiture ou un vélo peut arriver.
+voiture|image:telephone|Le téléphone du conducteur sonne. Que fait-il ?|Il ne répond pas et garde les yeux sur la route|Il répond en conduisant|Il lit le message|Tenir son téléphone en conduisant est interdit. On répond quand on est garé.
+voiture|image:pause|Le voyage est long. Quand faut-il faire une pause ?|Au moins toutes les deux heures|Jamais|Seulement à l'arrivée|Un conducteur fatigué réagit moins vite. Une pause fait du bien à tous.
+voiture|image:bruit-voiture|Pourquoi parler doucement en voiture ?|Pour aider le conducteur à bien regarder la route|Pour écouter les oiseaux|Pour dormir|Conduire demande beaucoup d'attention. Les passagers aident en restant calmes.
+voiture|image:retroviseur|À quoi servent les rétroviseurs ?|À voir derrière et sur les côtés|À se coiffer|À décorer|Le conducteur les regarde souvent, surtout avant de tourner ou de doubler.
+voiture|image:clignotant|À quoi sert le clignotant ?|À prévenir que l'on va tourner|À éclairer la route|À dire bonjour|Les autres comprennent ce que la voiture va faire.
+vitesse|B14|Que veut dire le nombre 50 ?|On roule à 50 au maximum|On roule à 50 au minimum|Il reste 50 kilomètres|Un rond avec un bord rouge interdit : ici, d'aller plus vite que 50.
+vitesse|EB10|À quelle vitesse roule-t-on au maximum en ville, sans autre panneau ?|50 kilomètres par heure|80 kilomètres par heure|130 kilomètres par heure|Le panneau avec le nom de la ville annonce la limite de 50.
+vitesse|C207|Il pleut sur l'autoroute. Quelle est la vitesse maximale ?|110 kilomètres par heure|130 kilomètres par heure|150 kilomètres par heure|Sur une route mouillée, on met plus de temps à s'arrêter.
+vitesse|image:freiner|Une voiture qui roule plus vite s'arrête…|plus loin|plus près|au même endroit|Plus on va vite, plus il faut de place pour s'arrêter.
+vitesse|A4|Que fait le conducteur quand il voit ce panneau ?|Il ralentit et tourne doucement|Il freine d'un coup|Il accélère|La route glisse. Tous les gestes doivent être doux.
+secours|image:triangle|La voiture est en panne. À quoi sert le gilet jaune ?|À être bien vu des autres|À avoir chaud|À réparer la voiture|On met le gilet avant de sortir, et on se met à l'abri, loin des voitures.
+secours|image:appel-112|Quel numéro appelle-t-on en cas d'accident, partout en Europe ?|Le 112|Le 12|Le 2000|Le 112 est gratuit. On dit où l'on est et ce qui se passe.
+secours|C207|Sur l'autoroute, la voiture tombe en panne. Où attend la famille ?|Derrière la barrière de sécurité|Dans la voiture|Au milieu de la route|On sort du côté de la barrière, avec le gilet, et on attend derrière elle.

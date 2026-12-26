@@ -9,8 +9,11 @@ import 'carte_collection.dart';
 
 /// Une carte cachée « Perfect » : le dessin en entier, un bord de flamme, le nom de la flamme.
 class CartePerfect extends StatelessWidget {
-  const CartePerfect(this.carte, {super.key, this.t = 0});
+  const CartePerfect(this.carte, {super.key, this.t = 0, this.pouvoir});
   final CarteSecrete carte;
+
+  /// Le super-pouvoir gagné en lisant (lib/data/cartes_lecteur.dart).
+  final String? pouvoir;
 
   /// L'heure des reflets, de 0 à 1.
   final double t;
@@ -41,6 +44,7 @@ class CartePerfect extends StatelessWidget {
                       child: Column(children: [
                         FittedBox(child: Text(f.titre(carte.eleve), style: titreCarte.copyWith(fontSize: 35, color: f.claire))),
                         Text('${carte.eleve.nom} · De l\'or partout en ${f.niveau.libelle}', style: titreCarte.copyWith(fontSize: 16, color: Colors.white)),
+                        if (pouvoir case final x?) FittedBox(child: Row(children: [const Icon(Icons.auto_stories_rounded, size: 18, color: Color(0xFFFFD23F)), const SizedBox(width: 5), Text(x, style: titreCarte.copyWith(fontSize: 16, color: const Color(0xFFFFD23F)))])),
                       ]),
                     ),
                   ),

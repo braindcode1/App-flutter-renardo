@@ -106,7 +106,7 @@ class _EcranChaineState extends State<EcranChaine> {
               const SizedBox(height: 26),
               Text('Les saisons à venir', style: t.headlineSmall),
               const SizedBox(height: 8),
-              for (final s in ch.saisons.skip(1))
+              for (final s in ch.saisons.where((s) => !ch.emissions.any((x) => (x.n - 1) ~/ Histoires.episodesParSaison + 1 == s.n)))
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
                   child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [

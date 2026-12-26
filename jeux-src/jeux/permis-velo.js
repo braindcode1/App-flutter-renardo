@@ -63,6 +63,10 @@ export const STATIONS = [
 ];
 const TOTAL = EQUIP.length + STATIONS.reduce((n, s) => n + s.manches.length, 0); // 10
 const IDEE = 'Le permis vélo ! À vélo, je porte toujours un casque. Et avant de partir, je vérifie mon vélo avec un adulte.';
+const PRET = "Ton vélo est prêt ! Tu mets ton casque bien attaché et ton gilet. En route, doucement, avec l'adulte.";
+const RETENIR = "Casque attaché, vélo vérifié avec l'adulte, et au feu rouge comme au STOP, je m'arrête.", FINALE = `Bravo pour ton permis vélo ! ${RETENIR}`;
+/** Les phrases à enregistrer (tool/permis/voix.py les lit ici ; la première, IDEE, est dite par « jeu-permis-velo »). */
+export const PHRASES = { pret: PRET, fin: FINALE, ...Object.fromEntries([...EQUIP.map((e) => [e.id, e.indice, e.fait]), ...STATIONS.flatMap((s) => s.manches.map((m, i) => [`${s.id}${i + 1}`, m.q, m.fait]))].flatMap(([id, q, fait]) => [[`${id}-q`, q], [`${id}-fait`, fait]])) };
 const COULEURS = ['bleu', 'violet', 'vert', 'encre'];
 
 export default {
@@ -355,7 +359,7 @@ export default {
       if(essai===0)hud.score(++juste);
       hud.bandeau('Bravo !', '#2E8B57', 1000);
       hud.question(texte);
-      api.dire(`Bravo ! ${texte}`);
+      api.dire(texte); // « Bravo ! » est écrit au bandeau ; la voix dit l'explication, qui est enregistrée
       api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
       ami?.reagir(true);
     };
@@ -389,10 +393,9 @@ export default {
     // 2) la piste : feu, adulte, stop, tourner
     async function piste() {
       hud.jauge(null);
-      const t = "Ton vélo est prêt ! Tu mets ton casque bien attaché et ton gilet. En route, doucement, avec l'adulte.";
       hud.consigne('La piste du permis vélo');
-      hud.question(t);
-      api.dire(t);
+      hud.question(PRET);
+      api.dire(PRET);
       api.jouer('Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
       for (const o of [casque, gilet]) api.tween(o.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.4).then(() => { o.visible = false; });
       await api.attendre(2.5);
@@ -408,7 +411,7 @@ export default {
           if (m.vert) { couleurFeu(2); await api.attendre(0.4); }
           const choix = api.melanger(m.choix);
           let i=await demander(m.q,choix,choix.indexOf(m.choix[0]),'la piste');
-          while(choix[i]!==m.choix[0]){oups('On attend',`Pas tout à fait. ${m.fait}`,`Pas tout à fait. ${m.fait}`);await api.attendre(4);i=await demander(m.q,choix,choix.indexOf(m.choix[0]),'la piste',true);}
+          while(choix[i]!==m.choix[0]){oups('On attend',`Pas tout à fait. ${m.fait}`,m.fait);await api.attendre(4);i=await demander(m.q,choix,choix.indexOf(m.choix[0]),'la piste',true);}
           hud.temps((manche+1)/TOTAL);bravo(m.fait);api.etinceler(new THREE.Vector3(velo.position.x,1.4,.6));await api.attendre(4);
 
         }
@@ -432,8 +435,8 @@ export default {
       hud.temps(1);
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
       ami?.jouer('Saut');
-      const phrase = `${juste} sur ${TOTAL} ! Casque attaché, vélo vérifié avec l'adulte, et au feu rouge comme au STOP, je m'arrête.`;
-      api.dire(`Bravo pour ton permis vélo ! ${phrase}`);
+      const phrase = `${juste} sur ${TOTAL} ! ${RETENIR}`;
+      api.dire(FINALE);
       api.terminer(juste >= 8 ? 3 : juste >= 5 ? 2 : 1, phrase);
     }
 

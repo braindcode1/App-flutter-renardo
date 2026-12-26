@@ -276,6 +276,8 @@ void main() {
     final p = await avec();
     await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCarnets(contenu: contenu, progres: p)));
     await t.scrollUntilVisible(find.byKey(const Key('livre-parent')), 150, scrollable: find.byType(Scrollable).first);
+    await t.ensureVisible(find.byKey(const Key('livre-parent')));
+    await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('livre-parent')));
     await t.pumpAndSettle();
     expect(find.byType(EcranLivre), findsNothing, reason: 'la porte parentale d\'abord');

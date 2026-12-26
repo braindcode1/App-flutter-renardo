@@ -41,12 +41,16 @@ const pagesAccueil = [
   PageRenardeau(titre: 'Apprends, puis joue !', texte: 'Quand tu as compris, tu gagnes un jeu. Et il y en a cent quatre-vingt-seize !', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.rouge, demo: 'jeux'),
   PageRenardeau(titre: 'Pars à l\'aventure', texte: 'Avec moi, pars explorer six mondes, et découvre les fêtes et les langues de toute la Terre.', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, demo: 'mondes'),
   PageRenardeau(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
+  pageBibliotheque,
   pageCantine,
   pageCarnets,
   pageMontee,
   pageFetes,
   PageRenardeau(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
 ];
+
+/// La bibliothèque : lire tout seul, ou écouter.
+const pageBibliotheque = PageRenardeau(titre: 'Ma bibliothèque', texte: 'Et voici ma bibliothèque ! Des héros, des mangas, des fables et des chansons. Tu lis tout seul, ou tu écoutes.', animation: Animations3D.presenterADroite, pose: 'lecture', couleur: Couleurs.sapin, demo: 'livres');
 
 /// La cantine : cuisiner ensemble, avec le menu, les recettes et la liste de courses.
 const pageCantine = PageRenardeau(titre: 'À table !', texte: 'À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.orange, demo: 'cantine');

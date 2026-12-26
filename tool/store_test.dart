@@ -7,15 +7,22 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/tablette.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/aventure.dart';
+import 'package:renardeau/data/cantine.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/eleves.dart';
+import 'package:renardeau/data/histoires.dart';
+import 'package:renardeau/data/permis.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/album.dart';
+import 'package:renardeau/ecrans/auto_ecole.dart';
 import 'package:renardeau/ecrans/aventure.dart';
+import 'package:renardeau/ecrans/cantine.dart';
 import 'package:renardeau/ecrans/explication.dart';
+import 'package:renardeau/ecrans/histoires.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/ecrans/kits.dart';
 import 'package:renardeau/ecrans/personnages.dart';
 import 'package:renardeau/ecrans/recre.dart';
 import 'package:renardeau/jeux/catalogue.dart';
@@ -77,6 +84,7 @@ void main() {
 
   /// Une progression d'exemple : quelques leçons par classe, une classe terminée.
   Future<Progres> progres() async {
+    Progres.maintenant = () => DateTime(2027, 3, 10, 10); // un jour d'école, sans fête
     final etoiles = <String>[];
     for (final (i, s) in contenu.salles.indexed) {
       final n = s.id == 'citoyennete' ? s.activites.length : const [6, 0, 4, 3, 5, 2, 4, 3][i % 8];
@@ -170,7 +178,7 @@ void main() {
   testWidgets('05-cartes', (t) async {
     final p = await progres();
     await capturer(t, '05-cartes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)), {}, avant: () async {
-      await t.drag(find.byType(CustomScrollView), const Offset(0, -620));
+      await t.drag(find.byType(CustomScrollView), const Offset(0, -725));
       await t.pump(const Duration(seconds: 1));
     });
   });
@@ -216,4 +224,24 @@ void main() {
     await progres();
     await capturer(t, '13-recre', app(PartieRecre(jeu: 'foot', mode: ModeRecre.solo, a: eleve('lina'), b: eleve('wei'), onQuitter: () {})), {'recre': 'recre'});
   });
+  // les pages sans 3D : descendre de [descend] points avant la photo
+  for (final (nom, descend) in const [('20-auto-ecole', 0.0), ('22-histoires', 0.0), ('23-cuisine', 0.0), ('24-kits', 0.0)]) {
+    testWidgets(nom, (t) async {
+      final p = await progres();
+      if (nom == '22-histoires') Progres.maintenant = () => DateTime(2026, 12, 29, 10); // l'épisode suivant se compte en dodos
+      String lire(String f) => File('assets/data/$f.json').readAsStringSync();
+      final ecran = switch (nom) {
+        '20-auto-ecole' => EcranAutoEcole(contenu: contenu, progres: p, allerA: (_) {}, code: CodeDeLaRoute(lire('permis'))),
+        '22-histoires' => EcranHistoires(contenu: contenu, progres: p, allerA: (_) {}, histoires: Histoires(lire('histoires'))),
+        '23-cuisine' => EcranCantine(cantine: Cantine.lire(lire('recettes'), lire('aliments')), progres: p, date: DateTime(2027, 1, 12, 12)),
+        _ => EcranKits(contenu: contenu, progres: p),
+      };
+      await capturer(t, nom, app(ecran), {}, avant: () async {
+        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+        await t.pump(const Duration(seconds: 1));
+        if (descend > 0) t.state<ScrollableState>(find.byType(Scrollable).first).position.jumpTo(descend);
+        await t.pump(const Duration(seconds: 1));
+      });
+    });
+  }
 }

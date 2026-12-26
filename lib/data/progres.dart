@@ -4,6 +4,10 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'bibliotheque.dart';
+import 'cartes_lecteur.dart';
+import 'codes_secrets.dart';
+import 'lecture.dart';
 import 'saisons.dart';
 
 /// Étoiles gagnées par activité (0 à 3), gardées sur l'appareil uniquement.
@@ -94,6 +98,9 @@ class Progres extends ChangeNotifier {
   /// La visite de la page d'un cours est à faire à la prochaine leçon ouverte.
   bool get visiteCours => _prefs.getBool('visite_cours_v1') ?? false;
   Future<void> terminerVisiteCours() => _prefs.setBool('visite_cours_v1', false);
+  /// La visite de « Riko chaque jour » : à la première ouverture de la page, puis avec son bouton d'aide.
+  bool get visiteReseaux => !(_prefs.getBool('visite_reseaux_vue_v1') ?? false);
+  Future<void> terminerVisiteReseaux() => _prefs.setBool('visite_reseaux_vue_v1', true);
   Future<void> _changerVisite(bool v) async {
     await _prefs.setBool('visite_v1', v);
     notifyListeners();
@@ -247,7 +254,7 @@ class Progres extends ChangeNotifier {
   }
 
   Future<void> toutEffacer() async {
-    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'scolarite_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1', ...SaisonsDeRiko.cles, ...AnniversaireDeRiko.cles]) {
+    for (final c in [...LecteurDeRiko.cles, ...GrandLecteur.clesCartes, 'livres_geste_v1', JardinDesMots.cleJardin, JardinDesMots.clePoemes, CodesSecrets.cleCodes, 'faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'scolarite_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1', 'vus_en_route_v1', ...SaisonsDeRiko.cles, ...AnniversaireDeRiko.cles]) {
       await _prefs.remove(cle(c));
     }
     await _prefs.remove(cle(_cleJeux));

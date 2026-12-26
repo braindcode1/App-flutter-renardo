@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 
 import 'app/tablette.dart';
 import 'app/theme.dart';
+import 'app/version.dart';
 import 'widgets/controle_overlay.dart';
 import 'data/cartes.dart';
 import 'data/contenu.dart';
@@ -238,7 +239,7 @@ class _CoquilleState extends State<Coquille> {
   @override
   Widget build(BuildContext context) => Stack(children: [
         Positioned.fill(child: ExcludeSemantics(excluding: visite, child: HabillageFete(progres: widget.progres, enfant: Builder(builder: _application)))),
-        if (visite) Positioned.fill(child: VisiteGuidee(progres: widget.progres, racine: context, onFini: widget.progres.terminerVisite)),
+        if (visite) Positioned.fill(child: VisiteGuidee(progres: widget.progres, racine: context, etapes: [for (final e in etapesVisite) if (!Version.horsLigne || e.cible != 'riko-chaque-jour') e], onFini: widget.progres.terminerVisite)),
       ]);
 
   Widget _application(BuildContext context) {

@@ -11,7 +11,14 @@ val cleProps = Properties()
 val cleFichier = rootProject.file("key.properties")
 if (cleFichier.exists()) cleFichier.inputStream().use { cleProps.load(it) }
 
+// Google Play : 500 Mo pour le cœur, 1,5 Go de plus par paquet de médias (docs/TAILLE-APPLICATION.md). Dans le .aab seulement :
+// l'APK de test garde tout. Les fichiers gardent leur chemin, le code les lit comme avant (rootBundle, AssetSource).
+val enPaquet = gradle.startParameter.taskNames.any { it.contains("bundle", ignoreCase = true) }
+val dossiersEnPaquet = listOf("voix", "3d")
+val sourcePaquet = rootProject.file("medias/src/main/assets/flutter_assets/assets")
+
 android {
+    if (enPaquet) assetPacks += ":medias"
     namespace = "com.braindcode.renardeau.payant"
     compileSdk = 37 // flutter_local_notifications et androidx.core 1.19 l’exigent ; targetSdk inchangé
     ndkVersion = flutter.ndkVersion
@@ -77,6 +84,24 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+if (enPaquet) {
+    // Flutter range tous les médias dans le cœur : on déplace les dossiers lourds dans le paquet.
+    val copies = tasks.matching { it.name.startsWith("copyFlutterAssets") }
+    copies.configureEach {
+        doLast {
+            sourcePaquet.deleteRecursively()
+            for (racine in outputs.files.files.map { it.resolve("flutter_assets/assets") }.filter { it.isDirectory }) {
+                for (nom in dossiersEnPaquet) {
+                    val de = racine.resolve(nom)
+                    check(de.isDirectory) { "dossier absent : $de" }
+                    check(de.copyRecursively(sourcePaquet.resolve(nom), overwrite = true) && de.deleteRecursively()) { "déplacement incomplet : $de" }
+                }
+            }
+        }
+    }
+    tasks.matching { it.name.contains("assetPack", ignoreCase = true) }.configureEach { dependsOn(copies) }
 }
 
 dependencies {
