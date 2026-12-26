@@ -1,5 +1,5 @@
 {
-  "version": 202612252130,
+  "version": 202612261222,
   "site": "https://renardeau-aventure-apprend.lovable.app",
   "nom": "La musique de Riko",
   "clips": [
@@ -88,7 +88,12 @@
         "Regarde comme tu as grandi, toi !",
         "Dans mon cartable, quelque chose brille…",
         "Ouvre ta carte !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/838dc8c0-8904-4093-b236-d3314ebd982e/clip-c-est-la-rentree.mp4",
+        "taille": 16663753,
+        "sha256": "ee8c77e39e2a11eee108841b088957391612a11613063ed5c074cc6461031c01"
+      }
     },
     {
       "id": "joyeux-anniversaire",
@@ -150,7 +155,12 @@
         "Boum ! Une étoile ! Boum ! Un soleil !",
         "Une nouvelle année qui s'émerveille…",
         "Ouvre ta carte !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/2fb51114-8480-404f-a111-dbab54dff89f/clip-bonne-annee.mp4",
+        "taille": 14324753,
+        "sha256": "4e4869ab4010551c757f5b9351729217c575f5137893dc66fd8aa1ccc6b312fa"
+      }
     },
     {
       "id": "vive-l-hiver",
@@ -177,7 +187,12 @@
         "Bonjour, bonhomme !",
         "Sous la neige, un trésor est caché…",
         "Ouvre ta carte !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/4203843d-f8fc-44f9-b193-60f8ea21ea85/clip-vive-l-hiver.mp4",
+        "taille": 12881017,
+        "sha256": "e32a1acf09214499702e7df7efd7df529c1f2f9feb48650fc47e457ea46472c9"
+      }
     },
     {
       "id": "vive-le-printemps",
@@ -233,7 +248,12 @@
         "Et on repart !",
         "Dans le sable, il y a un trésor…",
         "Ouvre ta carte !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/95873a8e-c6ce-4827-871d-46b3855e1f68/clip-plouf-c-est-l-ete.mp4",
+        "taille": 17977701,
+        "sha256": "cc2c437b6b4fd9aca0e0e2287786aa71c821fa1bfe274900c73dc9a40e924a47"
+      }
     },
     {
       "id": "marche-dans-les-feuilles",
@@ -260,7 +280,12 @@
         "Il garde ses forces pour refaire la vie…",
         "Sous les feuilles, quelque chose brille…",
         "Ouvre ta carte !"
-      ]
+      ],
+      "film": {
+        "chemin": "/__l5e/assets-v1/e2e70927-3b42-45d5-8e53-effa56af75da/clip-marche-dans-les-feuilles.mp4",
+        "taille": 18027848,
+        "sha256": "febcb94e385b020605e7084e8467be7b9f05c420fade59d783a74f6665c3d05f"
+      }
     },
     {
       "id": "noel-de-riko",
