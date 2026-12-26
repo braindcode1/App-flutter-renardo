@@ -378,6 +378,11 @@ void main() {
         expect(File(c.couverture).existsSync(), isTrue);
       }
     }
+    expect(eleves.where((e) => e.fille), hasLength(14));
+    for (final f in FlammePerfect.values) {
+      expect(File(f.chateau).existsSync(), isTrue, reason: f.name);
+      expect([for (final e in eleves.take(2)) f.titre(e)], [f.princesse, f.nom], reason: 'Lina, princesse ; Noé, flamme');
+    }
     for (final e in eleves) {
       expect(catalogue['paquets'], contains(FlammePerfect.paquet(e.id)));
     }
