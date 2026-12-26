@@ -1,0 +1,351 @@
+# titre | début | fin ; puis : motif du métier | ce que dit le personnage
+= La rue qui sentait le pain chaud | Ce matin, la rue des Gourmands se réveille. Mais qui a déjà allumé la lumière ? | À huit heures, tout est prêt. La rue entière dit merci… la bouche pleine !
+^boulang | Je pétris la pâte pendant que la ville dort encore.
+^pâtissi | Je pose la dernière fraise. C'est toujours la plus difficile à ne pas manger !
+^chocolati | Je fais fondre le chocolat doucement, sinon il boude.
+^fromag | Je retourne mes fromages chaque jour, comme on retourne un oreiller.
+^primeur | Je range les fruits en pyramide. Ne prends pas celui du bas !
+^crémi | Je garde le lait et le beurre bien au frais.
+= Tut-tut, tout le monde en route ! | Le bus est plein de voyageurs pressés. Il manque juste quelqu'un pour les conduire. | Terminus ! Tout le monde est arrivé, et personne n'a oublié son parapluie. Enfin, presque.
+^(conducteur|conductrice) de train | Je siffle, je regarde le signal, et le train s'élance.
+^(chauffeur|chauffeuse) de bus | J'ouvre la porte et je dis bonjour à chaque arrêt.
+^pilote d'avion | Avant de décoller, je vérifie toute ma liste. Toute !
+^capitaine de bateau | Je lis le vent, la carte et les vagues.
+^cycliste | Je pédale avec mon casque, même pour aller tout près.
+^(routier|routière)$ | Je transporte des tomates, des livres et parfois un piano.
+= Au secours, un chat dans l'arbre ! | Miaou ! En haut du grand chêne, un petit chat n'ose plus descendre. | Le chat est au chaud. Il ronronne si fort que tout le quartier l'entend.
+^pompi | Je déroule l'échelle et je monte calmement, barreau après barreau.
+^(policier|policière) | Je fais la circulation pour que chacun passe sans danger.
+^infirmi.*scolaire | Je soigne les genoux écorchés et les gros chagrins.
+^vétérinaire$ | J'écoute le cœur du chat. Il fait boum-boum, tout va bien.
+^secouriste | J'apprends à tous les gestes simples qui sauvent.
+^ambulanci | Je conduis vite quand il le faut, doucement quand on peut.
+= Dans le grand jardin de tous | Une graine est tombée de la poche du facteur. Que va-t-elle devenir ? | La graine est devenue un tournesol. Il est si grand qu'il voit la mairie.
+^jardini..?$ | J'arrose le soir, quand la terre a fini d'avoir chaud.
+^maraîch | Je cueille les salades quand elles portent encore la rosée.
+^apicult | Mes abeilles travaillent, et moi je leur dis merci.
+^fleuriste$ | Je marie les couleurs pour faire un bouquet.
+^pépiniériste | J'élève des bébés arbres dans de tout petits pots.
+^(planteur|planteuse) d'arbres | Je plante aujourd'hui l'ombre de demain.
+= La maison qui montait, montait | Sur le terrain vide, il n'y a qu'un panneau : « Ici, bientôt une maison ». | La clé tourne dans la porte neuve. La maison a déjà une odeur de crêpes.
+^architecte | Je dessine la maison avant qu'elle existe.
+^maçon | Je pose les briques bien droites, une rangée après l'autre.
+^charpenti | Je construis le squelette du toit, tout en bois.
+^plombière | Je guide l'eau dans les tuyaux, sans une seule fuite.
+^électrici | Je coupe toujours le courant avant de toucher un fil.
+^peintre en bâtiment | Deux couches de peinture, et le mur a bonne mine !
+= Le cirque arrive ce soir | Un chapiteau rouge a poussé pendant la nuit sur la place. | Le rideau tombe. Dans les poches des enfants, il reste un peu de poussière d'étoiles.
+^acrobate | Je m'entraîne cent fois pour que ça ait l'air facile.
+^clown$ | Je tombe exprès. C'est un vrai travail !
+^jongl | Trois balles, quatre balles… et une tartine !
+^trapéziste | Je m'envole, et quelqu'un m'attrape toujours. C'est la confiance.
+^magici(en|enne)$ | Mon secret ? Je répète, je répète, et je souris.
+^(maître|maîtresse) de cérémonie | Mesdames, messieurs, les enfants : voici le spectacle !
+= Le jour où l'école a changé de maître | La cloche a sonné, mais les élèves ont devant eux six invités surprises. | Le soir, les élèves ont une seule question : « Demain, qui vient ? »
+^(maître d'école|institut) | J'écris la date au tableau, et la journée commence.
+^(directeur|directrice) d'école | Je connais tous les prénoms. Presque tous !
+^bibliothécaire | Je trouve le livre qui t'attend.
+^(cantinier|cantinière) | Je prépare le repas de tout le monde, sans oublier les légumes.
+^profess.*de musique | J'écoute, puis on joue tous ensemble.
+^profess.*de sport | On s'échauffe d'abord, on court après.
+= Le port se réveille | La mer est toute plate. Un bateau rentre, suivi de cent mouettes. | Le phare s'allume. Bonne nuit, le port. Bonne nuit, les bateaux.
+^pêch | Je pars avant le soleil et je laisse les petits poissons grandir.
+^gardi.*de phare | Ma lumière tourne toute la nuit pour montrer la côte.
+^marin$ | Je connais plus de vingt nœuds. Celui-là, c'est un nœud de chaise !
+^ostréicult | J'élève des huîtres, bien rangées au bord de l'eau.
+^(sauveteur|sauveteuse) en mer | Quand la mer se fâche, je sors aider les bateaux.
+^poissonni | Je vends le poisson du matin, posé sur de la glace.
+= Bienvenue à l'hôpital des doudous | L'ours Gaston a perdu un bouton. À l'hôpital des doudous, on le prend très au sérieux. | Gaston a un bouton tout neuf. Il a reçu un bisou, et ça, c'est dans tous les hôpitaux.
+^médecin$ | Je pose des questions avant de chercher la réponse.
+^infirm(ier|ière)$ | Je fais les pansements avec des gestes très doux.
+^chirurgien | Je répare avec de toutes petites coutures.
+^pédiatre | Je soigne les enfants, des bébés aux plus grands.
+^sage-femme | J'aide les bébés à venir au monde.
+^clown d'hôpital | Je prescris un fou rire, matin et soir.
+= La fête foraine a perdu sa musique | Les manèges tournent, mais en silence. Quelqu'un a égaré la musique ! | La musique était cachée… dans l'orgue. La fête peut recommencer !
+^joueuse d'orgue | Je tourne la manivelle et les notes sortent en riant.
+^gardi.*de manège | Je compte les enfants qui montent et ceux qui descendent.
+^marchande? de ballons | Je tiens les ficelles bien serrées, sinon tout s'envole !
+^(vendeur|vendeuse) de glaces | Une boule ou deux ? Vanille ou framboise ?
+^forain | Je monte la fête, puis je la démonte, puis je la remonte ailleurs.
+^(vendeur|vendeuse) de crêpes | Je lance la crêpe en l'air. Attention à la retombée !
+= Six métiers pour une petite chaussure | Une chaussure toute seule attend sur le trottoir. À qui est-elle ? | La chaussure a retrouvé sa sœur jumelle, et son petit pied.
+^cordonni..?r?e?$ | Je recolle, je recouds, je fais durer.
+^coutur | Je pique, je couds, je coupe le fil avec mes ciseaux.
+^tricot | Une maille à l'endroit, une maille à l'envers.
+^(chapelier|chapelière) | Je prends la mesure de ta tête avant de faire ton chapeau.
+^(teinturier|teinturière) | Je trempe le tissu blanc, et il ressort bleu.
+^(repasseur|repasseuse) | Je fais disparaître les plis avec un nuage de vapeur.
+= Le musée fait des bruits la nuit | Toc, toc. Dans le musée fermé, quelqu'un travaille encore. | Le bruit, c'était la vieille horloge qui battait la mesure. Ouf !
+^gardi.*de musée | Je fais ma ronde et je salue chaque statue.
+^sculpt(eur|rice)$ | J'enlève tout ce qui n'est pas la statue.
+^peintre$ | Je mélange deux couleurs et j'en obtiens une nouvelle.
+^guide de musée | Je raconte l'histoire cachée dans le tableau.
+^archéologue | Je creuse avec un pinceau, pas avec une pelleteuse.
+^photographe$ | J'attends la bonne lumière. Clic !
+= La forêt a des gardiens | Le vent a cassé une grosse branche. Dans la forêt, on s'organise. | La forêt respire. Un écureuil applaudit, ou bien il casse une noisette.
+^garde forest | Je veille sur les arbres et sur ceux qui y habitent.
+^bûcheron | Je coupe un arbre, et on en replante d'autres.
+^ornithologue | Je reconnais les oiseaux les yeux fermés, rien qu'à leur chant.
+^(grimpeur-élagueur|grimpeuse-élagueuse) | Je monte dans l'arbre avec des cordes pour couper le bois mort.
+^guide nature | Je montre les traces d'animaux dans la boue.
+^champignonniste | Je fais pousser des champignons à l'abri de la lumière.
+= Le grand match des doudous de légumes | Le stade est plein. Il ne manque que les champions ! | Zéro à zéro ! Alors tout le monde a gagné un goûter.
+^football | Je passe le ballon, car seul on ne gagne pas.
+^arbitre$ | Je siffle la faute, même quand c'est mon ami.
+^entraîn | Je cherche ce que chacun fait le mieux.
+^(commentateur|commentatrice) sporti | Et c'est le but ! Enfin, presque !
+^médecin du sport | Je vérifie que les champions vont bien.
+^mascotte de stade | Je danse pour les deux équipes.
+= La nuit où tout le monde travaillait | Il est minuit. Tu dors. Mais dehors, certaines lampes restent allumées. | Le soleil se lève. Bonne nuit à ceux qui rentrent, bonjour à ceux qui partent !
+^astronome | Je regarde des étoiles dont la lumière a voyagé très longtemps.
+^(allumeur|allumeuse) de réverbères | Autrefois, j'allumais les lampes de la rue une par une.
+^(réceptionniste|portier d'hôtel) | J'accueille les voyageurs, même en pleine nuit.
+^(agent|agente) de sécurité | Je fais ma ronde et je vérifie les portes.
+^(présentateur|présentatrice) télé | Je raconte les nouvelles du jour avec des mots clairs.
+^(compteur|compteuse) d'étoiles | Trois mille deux, trois mille trois… Oh non, j'ai perdu le fil !
+= Une lettre pour le bout du monde | Lina a posté une lettre pour sa cousine, très loin. Quel voyage ! | La réponse arrive : « Bien reçue ! Il y avait du sable dedans. »
+^(facteur|factrice)$ | Je porte les nouvelles jusqu'à ta porte.
+^(agent|agente) de la poste | Je pèse la lettre et je colle le bon timbre.
+^(trieur|agent de tri|agente de tri) | Je range chaque chose avec celles qui lui ressemblent.
+^(contrôleur|contrôleuse) aérien | Je dis aux avions quand ils peuvent passer.
+^(traduct|traducteur) | Je fais passer les mots d'une langue à l'autre.
+^(coursière à vélo|livreu?r?s?e?$) | Je livre à vélo, même quand ça monte.
+= Le théâtre des mille costumes | Ce soir, on joue. Mais le roi a perdu sa couronne ! | La couronne était dans la caisse des légumes. Le public a cru que c'était prévu.
+^(acteur|actrice) | Je deviens un roi, puis une souris, puis moi.
+^costumi | Je couds des habits pour des gens qui n'existent pas.
+^maquill | Trois coups de pinceau, et te voilà tigre.
+^(décorateur|décoratrice) de théâtre | Je construis un château qui tient dans un camion.
+^régisseu | J'appuie sur le bouton, et la nuit tombe sur la scène.
+^marionnettiste | Je parle sans qu'on me voie.
+= Le robot avait besoin d'amis | Un petit robot vient de s'allumer. « Bonjour, je sers à quoi ? » | Le robot sait maintenant arroser les plantes. Et surtout, demander de l'aide.
+^robotici | Je lui apprends à lever le bras. Doucement, le bras !
+^(informatici|programmeu) | J'écris des consignes que la machine suit une par une.
+^électronici | Je soude des pièces plus petites qu'une lentille.
+^(inventeur|inventrice) | Je rate, je note, je recommence autrement.
+^ingénieure?$ | Je calcule avant de construire.
+^(réparateur|réparatrice) d'objets | Je répare avant de jeter.
+= La grande tournée de l'eau | Tu ouvres le robinet. Mais d'où vient cette goutte ? | La goutte repart vers la rivière. Peut-être reviendra-t-elle te voir.
+^hydrologue | Je mesure la rivière et je suis son humeur.
+^technicien.*de l'eau | Je nettoie l'eau et je vérifie qu'elle est bonne à boire.
+^fontaini | Je soigne les fontaines et leurs vieux robinets.
+^égouti | Sous la ville, je garde le chemin des eaux sales bien libre.
+^éclusi | J'ouvre la porte d'eau pour que le bateau monte ou descende.
+^(porteur|porteuse) d'eau | Autrefois, je montais l'eau dans les maisons, seau après seau.
+= Attention, tournage ! | Silence… moteur… Aujourd'hui, la rue est devenue un film. | Sur l'écran, tout dure trois minutes. Il a fallu trois jours !
+^(réalisateur|réalisatrice) | Je raconte l'histoire avec des images.
+^camera | Je tiens la caméra sans respirer.
+^bruit | Pour faire la pluie, je secoue du riz. Écoute !
+^scénariste | J'écris ce que les acteurs vont dire.
+^cascad | Je tombe sur un gros matelas. Ne m'imite pas !
+^(monteur|monteuse) vidéo | Je colle les morceaux dans le bon ordre.
+= Le chantier de la grande cloche | La cloche du village ne sonne plus. On appelle les artisans. | Dong ! Le village entier lève la tête. Il est midi, enfin.
+^horlog(er|ère)$ | J'ouvre l'horloge et j'écoute son tic-tac.
+^forgeron | Je chauffe le fer jusqu'à ce qu'il devienne orange.
+^menuis | Je rabote, et le bois sent bon.
+^taill.*de pierre | Je donne à la pierre une forme qui durera cent ans.
+^couvr | Je marche sur les toits, attaché comme un alpiniste.
+^(sonneur|sonneuse) de cloches | Je tire la corde et la cloche me soulève un peu !
+= L'atelier de papier et d'encre | Une histoire vient d'être écrite. Comment devient-elle un livre ? | Le livre est là. Il sent le neuf. Tu tournes la première page…
+^(écrivain|écrivaine)$ | J'écris une phrase, je la barre, j'en trouve une meilleure.
+^illustrat | Je dessine ce que les mots n'ont pas dit.
+^correct | Je chasse les fautes. Aucune ne m'échappe !
+^imprimeu | Ma machine avale du blanc et rend des pages.
+^relieu | Je couds les pages ensemble pour qu'elles ne se perdent pas.
+^libraire | Je pose le livre dans la vitrine. Il attend quelqu'un.
+= Que la musique commence ! | Un piano est tombé en panne juste avant le concert. | La dernière note reste en l'air. Puis : bravo, bravo, bravo !
+^accordeu.*pianos | Je tends chaque corde jusqu'à ce qu'elle chante juste.
+^violoniste | Je pose l'archet, et le violon se met à parler.
+^(chef|cheffe) d'orchestre$ | Je ne joue d'aucun instrument… et je les joue tous.
+^luthi | Je fabrique des violons avec du bois, de la colle et du temps.
+^(batteur|batteuse) | Boum, tchak ! Je tiens le rythme de tout le monde.
+^chant(eur|euse)$ | Je chauffe ma voix avant de chanter.
+= Les gardiens du temps qu'il fait | Un drôle de nuage est posé sur l'école. Personne ne sait ce qu'il veut. | Il voulait pleuvoir, tout simplement. Vite, les bottes !
+^météorolog | Je lis le ciel avec des ballons et des satellites.
+^(moniteur|monitrice) de voile | Je sens d'où vient le vent, sur ma joue.
+^(moniteur|monitrice) de ski | Plante du bâton, on tourne ! Voilà !
+^technicien.*éolien | Je grimpe réparer les éoliennes, au-dessus des nuages bas.
+^installat.*solaires | Je pose des panneaux qui boivent le soleil.
+^guide de montagne | Si le temps change, on fait demi-tour. C'est ça, être courageux.
+= Les explorateurs de tout petit et de très grand | Une pierre bizarre est arrivée au laboratoire. Elle est ronde, et elle pèse lourd. | C'était un œuf de dinosaure… en pierre ! Il a presque l'âge des montagnes.
+^paléontologue | Je reconstruis des animaux disparus, os après os.
+^géologue | Chaque caillou raconte une très vieille histoire.
+^volcanologue | Je surveille les volcans et je préviens les habitants.
+^océanographe | Je descends là où la lumière ne va plus.
+^biologiste | J'étudie tout ce qui vit, même le tout petit.
+^chimiste | Je mélange avec des lunettes et des gants. Toujours !
+= En route vers les étoiles | Dix, neuf, huit… Sur la base de lancement, tout le monde retient son souffle. | La fusée n'est plus qu'un point brillant. Bon voyage !
+^astronaute$ | Là-haut, je dors attaché, sinon je flotte !
+^mathématici | Je calcule la route. Un petit écart, et on rate la Lune.
+^physicien | Je me demande pourquoi les choses tombent.
+^soud | J'assemble les métaux avec une étincelle.
+^technicien.*de maintenance | Je contrôle tout, puis je contrôle encore.
+^cosmonaute | Vu d'en haut, on ne voit aucune frontière.
+= Le village des mains habiles | Au village, on fabrique tout soi-même. Même la cloche de la chèvre ! | Le marché ferme. Il ne reste qu'un petit bol bleu. Il est pour toi.
+^poti | Mes mains tournent la terre, et un bol apparaît.
+^souffl.*verre | Je souffle dans le verre brûlant, tout doucement.
+^vanni | Je tresse l'osier. Un brin dessus, un brin dessous.
+^tisserand | Mes fils se croisent et deviennent un tissu.
+^savonni | Mon savon sent la lavande. Il ne se mange pas !
+^bougiste | Je trempe la mèche, encore et encore.
+= La ferme aux mille matins | Cocorico ! À la ferme, le réveil a des plumes. | Les bêtes sont couchées. La fermière aussi. Chut…
+^éleveu | Mes bêtes connaissent ma voix.
+^agricult | Je sème, j'attends, je récolte. Surtout, j'attends !
+^berg(er|ère) | Je compte mes moutons sans m'endormir.
+^meuni..?r?e?$ | Je transforme le grain en farine.
+^tondeur de moutons | Je coupe la laine. Le mouton repart tout léger.
+^maréchal-ferrant | Je mets des chaussures aux chevaux.
+= Le grand marché du samedi | Les étals sont montés. Il ne manque plus que les odeurs. | Les paniers sont lourds, les étals sont vides. À samedi prochain !
+^(crieur|crieuse) de marché | Ils sont beaux, mes radis ! Ils sont beaux !
+^herboriste | Je connais le thym, la menthe et la verveine par leur parfum.
+^(cueilleur|cueilleuse) | Je cueille sans abîmer la branche.
+^(torréfacteur|torréfactrice) | Je grille les grains jusqu'à ce qu'ils craquent.
+^épici | J'ai du sel, du fil, du riz, et le reste !
+^(producteur|productrice) de miel | Une cuillère de miel, c'est des milliers de fleurs visitées.
+= Six métiers pour un gâteau d'anniversaire | Demain, c'est l'anniversaire d'Hugo. Chut, c'est un secret ! | Surprise ! Hugo a soufflé les bougies, et tout le monde a fait un vœu.
+^organisat.*anniversaires | Je cache les ballons derrière la porte.
+^(chef|cheffe) pâtissi | Trois étages, pas un de moins !
+^(gonfleur|gonfleuse) de ballons | Pfff… pfff… et surtout pas POP !
+^confis | Je cuis le sucre en rubans colorés.
+^(fabricant|fabricante) de jouets | Je teste les jouets. Quel dur travail !
+^conteu(r|se)$ | Et moi, j'offre une histoire.
+= Le journal du potager | « Une citrouille a disparu ! » Au journal du potager, tout le monde court. | La citrouille était partie en vacances. La vérité tient en une ligne.
+^journaliste | Je vérifie avant d'écrire.
+^reporter | Je vais voir sur place, même sous la pluie.
+^(rédacteur|rédactrice) en chef | Je choisis ce qui passera en première page.
+^graphiste | Je range les images et les mots pour qu'on lise bien.
+^dessinat.*BD | Je raconte en petites cases.
+^marchande? de journaux | Demandez le journal ! Tout frais de ce matin !
+= La mairie a perdu ses clés | La porte de la mairie est fermée, et tout le monde attend dehors. | La clé était… dans la poche du maire. On vote pour en rire !
+^serruri..?r?e?$ | J'écoute la serrure avant de la tourner.
+^maire$ | Je décide avec les autres, jamais tout seul.
+^(conseiller|conseillère) municipal | Je lève la main pour dire oui, ou non.
+^urbaniste | J'imagine où mettre les arbres, les bancs et les écoles.
+^éboueu | Sans moi, la ville sentirait la vieille chaussette !
+^(employé|employée) de mairie | J'écris les naissances dans un grand registre.
+= Le tribunal des chaussettes | Une chaussette rouge accuse la machine à laver. L'affaire est sérieuse. | La machine est innocente ! La chaussette dormait sous le lit.
+^juge | J'écoute tout le monde avant de décider.
+^avocat | Je parle pour ceux qui n'osent pas.
+^greffi | Je note tout ce qui se dit.
+^détective privé | Je cherche l'indice que personne n'a vu.
+^interprète | Je traduis pour que chacun comprenne.
+^médiat | J'aide les gens fâchés à se reparler.
+= Le grand hôtel aux cent fenêtres | Un voyageur arrive avec une valise qui fait « coin-coin ». | Le canard a eu sa chambre, avec baignoire. Il a laissé une très bonne note.
+^hôteli | Bienvenue ! Vous préférez la vue sur la mer ou sur la lune ?
+^bagagiste | Je porte les valises, même celles qui bougent.
+^(femme|valet) de chambre | Je fais le lit au carré, sans un pli.
+^concierge | Je sais où tout se trouve. Demandez-moi !
+^guide touristique | Suivez mon parapluie jaune !
+^(maître d'hôtel|gouvernant) | Une fourchette à gauche, un couteau à droite.
+= Les mots qui soignent | Ce matin, Tom a une boule dans la gorge. Il ne sait pas pourquoi. | La boule a fondu. En parler, c'était déjà la moitié du remède.
+^psychologue | Je t'écoute, et je ne me moque jamais.
+^orthophoniste | On joue avec les sons, et les mots reviennent.
+^(aide-soignant|auxiliaire de vie) | J'aide ceux qui ne peuvent pas tout faire seuls.
+^assist.*social | Je cherche avec toi qui peut aider.
+^éducat | J'aide chacun à trouver sa place.
+^kinésithérapeute | Je réapprends aux muscles à bouger.
+= Le corps, cette drôle de machine | « Pourquoi mon genou craque ? » demande Priya. Six spécialistes accourent. | Priya connaît maintenant six métiers, et son genou ne craque plus. Il chante !
+^dentiste | Deux minutes de brossage, matin et soir !
+^(opticien|ophtalmologue) | Lis-moi la plus petite ligne. Et celle d'en dessous ?
+^cardiologue | Ton cœur est gros comme ton poing.
+^radiologue | Je photographie l'intérieur de ton corps.
+^podologue | Je m'occupe des pieds, ces grands oubliés.
+^diététici | Un peu de tout, beaucoup de couleurs dans l'assiette !
+= Les gardiens des animaux | Une loutre a appris à ouvrir sa porte. Le parc est en émoi ! | La loutre est rentrée toute seule, à l'heure du poisson.
+^soign.*animali | Je connais le caractère de chacun.
+^gardi.*de zoo | Je nettoie, je nourris, je veille.
+^soign.*dauphins | Je leur parle avec des gestes.
+^(dresseur|dresseuse) de chiens | Je félicite quand c'est bien. C'est plus efficace que gronder.
+^vétérinaire de campagne | Je soigne les vaches, les chèvres et une oie très fâchée.
+^palefren | Je brosse les chevaux jusqu'à ce qu'ils brillent.
+= L'usine à idées | Dans l'usine, une machine fabrique des chaises… à trois pieds ! | On garde les chaises à trois pieds : elles ne sont jamais bancales. Vérifie !
+^designer | Je cherche une forme belle et facile à utiliser.
+^ouvri.*usine | Je connais ma machine comme ma poche.
+^contrôl.*qualité | Je teste. Pas de défaut ? C'est parti !
+^logistici | Je trouve le bon chemin pour chaque colis.
+^caristes? | Je conduis un chariot qui soulève des montagnes de cartons.
+^emball | Un carton, du papier, un ruban. Hop !
+= Le dernier train pour la mer | Il reste une minute. Sur le quai, une petite fille court avec son seau. | Le train sent la crème solaire. La petite fille voit la mer la première.
+^(contrôleur|contrôleuse) de train | Bonjour, votre billet s'il vous plaît !
+^aiguilleu | Je déplace les rails pour que le train prenne la bonne voie.
+^(caissier|caissière)$ | Un billet pour la mer, et un sourire en plus.
+^(maître-nageur|maîtresse-nageuse) | Je surveille la baignade, sans quitter l'eau des yeux.
+^surf | J'attends la bonne vague. Pas celle-ci… Celle-là !
+^garde.*du littoral | Je protège les dunes et les oiseaux qui y dorment.
+= La cuisine en grand secret | Le critique le plus grognon de la ville vient dîner ce soir. | Le critique a demandé… la recette de la purée. Victoire !
+^(chef|cheffe) de cuisine | Je goûte tout. Tout !
+^commis de cuisine | J'épluche, j'apprends, je regarde.
+^second de cuisine | Je sais tout faire, au cas où.
+^pizzaïol | Ma pâte tourne au-dessus de ma tête.
+^(serveur|serveuse) | Trois assiettes sur un bras. Admirez !
+^nutritionniste | Je veille à ce que ce soit bon… et bon pour toi.
+= Les métiers d'il y a longtemps | Au grenier, Mei trouve une boîte de vieux outils. À qui étaient-ils ? | Mei referme la boîte. Demain, elle demandera à sa grand-mère de tout lui montrer.
+^rémouleu | J'allais de rue en rue aiguiser les couteaux.
+^ramoneu | Je nettoyais les cheminées. Quel nez noir !
+^charron | Je fabriquais les roues des charrettes.
+^lavandière | Je lavais le linge à la rivière, à genoux, en chantant.
+^(crieur|crieuse) publi | Je lisais les nouvelles à voix haute sur la place.
+^chiffonni | Je ramassais les vieux tissus pour en faire du papier.
+= Les artistes de la couleur | La ville est toute grise. Le maire a une idée et six pots de peinture. | La ville a maintenant un mur bleu, une porte rouge, et des habitants de bonne humeur.
+^vitraillist | Le soleil passe dans mes vitres et se colore.
+^enlumin | Je peignais les livres avec de l'or.
+^brod | Mon aiguille dessine avec du fil.
+^styliste | J'imagine les habits de l'année prochaine.
+^(coiffeur|coiffeuse) | On coupe juste un peu… ou beaucoup ?
+^tapissi | Je redonne une jeunesse aux vieux fauteuils.
+= Le trésor des bijoutiers | Une pierre brute roule sous la table. Elle ne ressemble à rien. | Taillée, polie, montée, elle brille. Et si tu étais une pierre, toi aussi ?
+^bijouti | Je travaille avec une loupe et beaucoup de patience.
+^antiquaire | Cet objet a deux cents ans, et il me le raconte.
+^brocant | Je chine, je trouve, je revends.
+^restaura.*meubles | Je répare sans effacer le passé.
+^(encadreur|encadreuse) | Je choisis le cadre qui fait oublier le cadre.
+^commissaire-prise | Une fois… deux fois… trois fois… adjugé !
+= Compter, peser, prévoir | La caisse de la kermesse ne tombe pas juste. Il manque un euro ! | L'euro avait roulé sous la table. Les comptes sont bons.
+^comptable | Je note ce qui entre et ce qui sort.
+^banqui | Je garde l'argent en sûreté et je conseille.
+^économiste | J'essaie de comprendre pourquoi les prix montent.
+^statistici | Je range les réponses pour voir ce qu'elles disent.
+^(assureur|assureuse) | Je prévois ce qu'on espère ne jamais voir arriver.
+^notaire | J'écris les promesses importantes.
+= La planète a de bons amis | Une bouteille vide roule jusqu'à la rivière. Stop ! | La bouteille est devenue un arrosoir. La rivière dit merci, à sa façon.
+^écologue | J'étudie comment les êtres vivants dépendent les uns des autres.
+^recycleu | Ce que tu jettes, j'en fais autre chose.
+^(maître|maîtresse) compost | Mes épluchures deviennent de la bonne terre.
+^(agent|agente) de propreté | Je rends la rue belle avant ton réveil.
+^chargée? d'environnement | Je cherche comment abîmer moins la nature.
+^(conseiller|conseillère) énergie | J'éteins, j'isole, j'économise.
+= Dans les coulisses d'Internet | Un message part de l'ordinateur de Sofia. Où passe-t-il ? | Le message est arrivé en moins d'une seconde. Tout ce monde pour un « coucou » !
+^technicien.*réseau | Je branche les câbles qui relient les villes.
+^(développeur|développeuse) | J'écris le code des sites que tu visites.
+^spécialiste en cyber | Je ferme les portes aux voleurs de mots de passe.
+^webdesigner | Je dessine des pages claires.
+^data scientist | Je cherche des idées dans des montagnes de nombres.
+^documentaliste | Je vérifie d'où vient l'information.
+= Les métiers qui font peur… au début | « Moi, je n'oserais jamais ! » dit Noé. Six courageux lui répondent. | Noé a compris : le courage, c'est surtout de bien se préparer.
+^parachutiste | Je vérifie mon parachute deux fois.
+^alpiniste | Je monte lentement. Le sommet ne bouge pas.
+^(plongeur sous-marin|plongeuse sous-marine) | Sous l'eau, j'avance à deux et je surveille mon air.
+^pilote d'hélicoptère | Je me pose là où il n'y a pas de route.
+^grut | Je travaille tout en haut, avec des gestes tout petits.
+^cordi|^apicult.*urbain | Mes ruches sont sur les toits, au-dessus des voitures.
+= Ceux qui montrent le chemin | Le vieux plan est déchiré. Il manque juste l'endroit du trésor ! | Le trésor ? Une vue immense, tout en haut. Personne n'a pu l'emporter.
+^cartographe$ | Je dessine le monde vu d'en haut.
+^géomètre | Je mesure les terrains au centimètre près.
+^géographe | J'étudie comment les gens vivent sur la Terre.
+^explorat(eur|rice)$ | Je note tout dans un carnet.
+^navigat | Le soleil, une montre, et je sais où je suis.
+^guide de safari | On regarde, on ne dérange pas.
+= Un métier pas comme les autres | Au potager, certains ont inventé leur propre métier. Et ça marche ! | Et toi, quel métier inventeras-tu ? Dessine-le, il existera peut-être un jour.
+^réveill.*tournesols | Chaque matin, je murmure : « C'est l'heure, tournez-vous ! »
+^chucho.*salades | Je dis des mots doux aux laitues.
+^dompt.*puces | Elles sautent, je note la hauteur.
+^livr.*sourires | Aucun colis. Juste un sourire, livré à domicile.
+^inspect.*tartines | Trop de confiture ? Jamais !
+^gardi.*goûter | Personne ne touche aux biscuits avant quatre heures.
+= Quand je serai grand, je serai tout | Aya ne sait pas quoi choisir. Pilote ? Danseuse ? Vétérinaire ? | « On peut avoir plusieurs vies de travail », dit Riko. Aya a déjà commencé la première : apprendre.
+^danseu(r|se)$ | Je danse, puis j'apprends aux autres à danser.
+^historien | Je cherche ce qui s'est vraiment passé.
+^poète|^poétesse$ | Je cherche le mot qui manque.
+^économi|^chercheu | Je pose des questions qui n'ont pas encore de réponse.
+^guide de parc|^guide de montagne | Je fais aimer ce que j'aime.
+^profess.*des écoles | J'apprends encore, tous les jours, avec mes élèves.
