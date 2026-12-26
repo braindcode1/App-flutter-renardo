@@ -1,4 +1,5 @@
 """Les gabarits : chaque livre devient une suite de pages {classe, html, voix, texte}."""
+from functools import lru_cache
 import html as H, random
 from catalogue import *
 import jeux as J
@@ -566,14 +567,23 @@ def recueil(l):
     return r + [fin(l, ['Quel moment as-tu préféré ?', 'Et toi, qu’aurais-tu fait ?', 'À qui vas-tu raconter cette histoire ?', 'Quelle question te reste-t-il ?'][len(l['titre']) % 4])]
 
 
-GENRES = {'chanson': lambda l: __import__('chants').chanson(l), 'fable': lambda l: __import__('chants').fable(l), 'saga': lambda l: __import__('saga').episode(l), 'recueil': recueil, 'serie': serie, 'vf': potager, 'lecon': lecon, 'miam': miam, 'menu': menu, 'metiers': metier, 'pays': pays_, 'arbres': arbres_, 'jeux': lambda l: J.livre_jeux(l), 'coloriage': lambda l: J.livre_coloriage(l)}
+GENRES = {'poesie': lambda l: __import__('voyages').poesie(l), 'amis': lambda l: __import__('voyages').amis(l), 'chanson': lambda l: __import__('chants').chanson(l), 'fable': lambda l: __import__('chants').fable(l), 'saga': lambda l: __import__('saga').episode(l), 'recueil': recueil, 'serie': serie, 'vf': potager, 'lecon': lecon, 'miam': miam, 'menu': menu, 'metiers': metier, 'pays': pays_, 'arbres': arbres_, 'jeux': lambda l: J.livre_jeux(l), 'coloriage': lambda l: J.livre_coloriage(l)}
 
 
 def fabrique(l):
-    pg = GENRES[l['genre']](l)
+    pg = (GENRES.get(l['genre']) or __import__('nouveaux').GENRES_SAVOIR[l['genre']])(l)
     if not pg[0]['voix'] and l['lecons'] and scenes(l['lecons'][0]):
         pg[0]['voix'] = [scenes(l['lecons'][0])[0]['voix']]
+    for p in pg:  # une page muette dont le texte exact a déjà été dit quelque part : on reprend cette voix
+        if not p['voix'] and p['texte'] and (v := dits().get(__import__('voix').dit(p['texte']))):
+            p['voix'] = [v]
     return pg
+
+
+@lru_cache(None)
+def dits():
+    d = ICI / 'voix'
+    return {t: d / f'{k}.mp3' for q in json.loads((d / 'lots.json').read_text()) for k, t in q if k.startswith('page-') and (d / f'{k}.mp3').exists()}
 
 
 def document(l, pg):

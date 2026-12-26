@@ -119,6 +119,91 @@ def lots():
     return r + [q]
 
 
+# La deuxième série : l'atelier de lecture en grand, les poèmes restés sans voix, les nouveaux rayons, et quelques histoires lues en entier.
+RAYONS2 = {
+    'dico': "Les dictionnaires. Un mot, un dessin, et on comprend tout. Ouvre au hasard, tu verras !",
+    'dico-langues': "Les dictionnaires de langues. Un mot en français, le même ailleurs, et comment on le dit.",
+    'aliments': "L'histoire des aliments. La carotte a voyagé avant d'arriver dans ta soupe. Écoute-la raconter !",
+    'mega': "Les méga livres de Riko. Un tome par classe, et des codes secrets cachés dans les pages. Chut !",
+    'france': "La France. Des régions, des grandes villes, et un train qui part tout de suite.",
+    'elections': "Les élections. Une urne, une enveloppe, et chaque voix compte pareil.",
+    'facile': "C'est facile ! L'électricité, l'ordinateur, la musique… Riko explique tout, même ce qui avait l'air compliqué.",
+}
+LECTURE2 = {
+    'lire-syllabe': "Deux lettres se donnent la main. Quel son font-elles ensemble ?",
+    'lire-machine': "La machine à syllabes ! Tourne les roues, et lis ce qui sort.",
+    'lire-outils': "Les petits mots malins ! On les voit partout. Apprends-les par cœur, comme des copains.",
+    'lire-histoire': "Tu connais assez de mots. Et si tu lisais une vraie page ?",
+    'lire-tape': "Tape dans tes mains, une fois par syllabe. Combien en as-tu compté ?",
+    'lire-rime': "Quels sont les deux mots qui riment ?",
+    'lire-mot-du-jour': "Voici ton mot du jour. Essaie de le dire trois fois avant ce soir !",
+    'lire-pause': "Tes yeux ont bien travaillé. On fait une petite pause ?",
+    'lire-ecoute': "Écoute d'abord. Ensuite, c'est toi qui lis.",
+    'codes-bienvenue': "Tu as trouvé un code secret dans un livre ? Écris-le ici !",
+    'codes-oui': "Code accepté ! Un cadeau t'attend dans le grand monde.",
+    'codes-non': "Hum… Ce code ne marche pas. Retourne voir dans le livre, et cherche encore !",
+    'codes-deja': "Celui-là, tu l'as déjà trouvé. Quel détective !",
+}
+SYLLABES = {c: 'a e i o u é ou'.split() for c in 'm l r s f v n j t p b d'.split()} | {c: 'a o u ou'.split() for c in 'cg'} | {'ch': 'a i o u ou'.split()}
+OUTILS = """le: Le chat dort. | la: La lune brille. | les: Les amis arrivent. | un: Un lapin saute. | une: Une fleur pousse. | des: Des oiseaux chantent. | et: Toi et moi. | est: Il est content. | il: Il rit. | elle: Elle court.
+je: Je lis. | tu: Tu joues. | nous: Nous chantons. | vous: Vous dansez. | ils: Ils mangent. | dans: Dans la forêt. | sur: Sur la table. | sous: Sous le lit. | avec: Avec Riko. | pour: Pour maman.
+pas: Je ne dors pas. | plus: Encore plus haut. | mais: Petit, mais fort. | ou: Fromage ou dessert ? | où: Où es-tu ? | qui: Qui est là ? | que: Que fais-tu ? | quand: Quand il pleut. | comme: Comme un roi. | aussi: Moi aussi !
+mon: Mon livre. | ma: Ma maison. | mes: Mes chaussures. | ton: Ton cahier. | son: Son chapeau. | ce: Ce matin. | cette: Cette histoire. | très: Très grand. | bien: Bien joué ! | tout: Tout doux.
+petit: Un petit pas. | grand: Un grand saut. | chez: Chez moi. | puis: Puis il part. | alors: Alors, on y va ? | toujours: Toujours ensemble. | jamais: Jamais sans toi. | beaucoup: Beaucoup de neige. | parce que: Parce que je t'aime. | aujourd'hui: Aujourd'hui, je lis tout seul."""
+MOTS2 = ('riz lait sel pain miel ail noix crabe cas-sis ca-ca-o cour-ge cour-get-te dat-te din-de en-di-ve é-pi-nard frai-se gre-na-de ha-ri-cot lai-tue ma-nioc men-the mû-re myr-til-le o-ri-gan pa-nais pas-tè-que pê-che per-sil '
+         'pi-ment pis-ta-che pom-me po-ti-ron ro-ma-rin seiche a-man-de an-chois as-per-ge ba-si-lic bis-cuit can-nel-le').split()
+HISTOIRES = ('super-heros-01 super-heros-19 manga-01 manga-22 bd-01 bd-28 vegefruites-01 vegefruites-31 enquetes-01 enquetes-25 contes-01 contes-17 nature-01 sciences-15 sciences-27 histoire-01 histoire-29 monde-01 cultures-31 miamonde-01 '
+             'metiers-01 metiers-31 maths-01 langues-01 arts-03 arts-39 emotions-01 jeux-01 princesses-01 princesses-31 carnets-01 langues-monde-01 religions-01 religions-30 ia-01 saga-01 fables-01 mega-01').split()
+
+
+def parle(t, noms=()):
+    """Le texte d'une page, tel qu'on le dit : sans « Noé : », sans barres de vers, sans parenthèses de solutions."""
+    t = re.sub(r'\s+', ' ', t.replace('\u202f', ' ').replace('\xa0', ' ').replace(' / ', '\n').replace('’', "'"))
+    t = re.sub(r'\? :', '?', t).replace('Au prochain épisode : ', 'Au prochain épisode, ')
+    t = re.sub(r"(^|(?<=[.!?…»] ))[A-ZÉ][\w' -]{1,22} : (?=[A-ZÉÀÊÇ¡«])", ' ', t)
+    t = re.sub(r"([!?.…]) ?\.(?=\s|$)", r'\1', t).replace(':?', '?')
+    return re.sub(r' {2,}', ' ', t).strip()
+
+
+def dit(t):
+    return parle(re.sub(r"\s*\(C.est (vrai|faux)[\s\u202f\xa0]*!\)|(Les images dans l.ordre|L.ordre des images|Réponses)[\s\u202f\xa0]*:.*", '', t, flags=re.S))
+
+
+COMMUNES = json.loads((V / 'communes.json').read_text()) if (V / 'communes.json').exists() else []
+
+
+def lots2():
+    import pages, voyages
+    L = {l['id']: l for l in json.loads((ICI / 'livres.json').read_text())}
+    m = [(f'rayon-{k}', t) for k, t in RAYONS2.items()] + list(LECTURE2.items())
+    m += [(f"syl-{re.sub('é', 'ee', c + v)}", f"{c.upper()}, {v}. {c + v}.") for c, vs in SYLLABES.items() for v in vs]
+    m += [(f"outil-{re.sub(r'[^a-z]', '', x.split(':')[0].replace('ù', 'uu').replace('è', 'e'))}", f"{x.split(': ')[0].capitalize()}. {x.split(': ')[1]}") for l in OUTILS.splitlines() for x in l.split(' | ')]
+    nu = lambda w: w.translate(str.maketrans('éèêû', 'eeeu', '-'))
+    m += [(f'mot-{nu(w)}', (f"{w.replace('-', '… ').capitalize()}. " if '-' in w else '') + f"{w.replace('-', '').capitalize()} !") for w in MOTS2]
+    for c, st in voyages.POEMES:
+        if c['cle'] in 'avril papillon-lamartine albatros boheme ulysse'.split():
+            q = [('0', f"{c['titre']}. {c['auteur']}."), *[(str(k), '\n'.join(x)) for k, x in enumerate(voyages.morceaux(st), 1)], ('a', c['astuce'].replace('*', ''))]
+            m += [(f"poesie-{c['cle']}-{k}", t) for k, t in q if not (V / f"poesie-{c['cle']}-{k}.mp3").exists()]
+    r, vus = [], set()
+    for i, t in enumerate(COMMUNES):  # des consignes qui reviennent dans beaucoup de livres : une seule voix pour toutes
+        vus.add(t)
+        r.append((f'page-commune-{i}', t))
+    for i in HISTOIRES:
+        for k, p in enumerate(pages.fabrique(L[i])):
+            t = dit(p['texte'])
+            if p['voix'] or not t or t.startswith('Les solutions') or t in vus:
+                continue
+            vus.add(t)
+            r.append((f'page-{i}-{k}', t))
+    lots_, q = [], []
+    for nom, t in m + r:
+        if q and sum(len(x[1]) + 4 for x in q) + len(t) > 2300:
+            lots_.append(q)
+            q = []
+        q.append((nom, t.replace('’', "'")))
+    return lots_ + [q]
+
+
 def couper(n, f):
     q = json.loads((V / 'lots.json').read_text())[n]
     d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
@@ -159,14 +244,30 @@ def couper(n, f):
 
 
 def chercher(debut):
-    """L'enregistrement dont le texte commence ainsi : son lien, dans l'historique de la session."""
-    d = json.dumps(debut, ensure_ascii=False)[1:60].split('\\')[0].rstrip('"')
+    """L'enregistrement dont le texte commence ainsi : son lien, dans l'historique de la session. Une réponse peut porter
+    plusieurs enregistrements : on suit le numéro de celui dont le texte est le bon."""
+    def blocs(x):
+        if isinstance(x, dict):
+            yield x
+            x = list(x.values())
+        if isinstance(x, list):
+            for y in x:
+                yield from blocs(y)
+        elif isinstance(x, str) and x.startswith('{') and 'generation_links' in x:
+            try:
+                yield from blocs(json.loads(x))
+            except ValueError:
+                pass
+    d = debut[:60]
     for f in sorted((Path.home() / '.claude/projects').rglob('*.jsonl'), key=lambda f: -f.stat().st_mtime)[:2]:
         for l in reversed(f.read_text(errors='ignore').splitlines()):
-            if 'fallback_download_url' in l and d in l:
-                u = re.findall(r'fallback_download_url[\\"]+:[\\"]+(https://storage[^"\\]+)', l)
-                if u:
-                    return u[0].replace('\\u0026', '&')
+            if 'fallback_download_url' not in l:
+                continue
+            tout = list(blocs(json.loads(l)))
+            n = next((x['id'] for x in tout if x.get('id') and str(x.get('prompt', '')).startswith(d)), None)
+            u = next((x['fallback_download_url'] for x in tout if x.get('generation_id') == n and x.get('fallback_download_url')), None) if n else None
+            if u:
+                return u
 
 
 if __name__ == '__main__':
@@ -181,6 +282,11 @@ if __name__ == '__main__':
             subprocess.run(['curl', '-sfL', '-o', str(f), u], check=True)
             print('lot', n)
             couper(n, str(f))
+        sys.exit()
+    if sys.argv[1] == 'suite':  # ajoute la deuxième série à la suite des lots déjà enregistrés (une seule fois)
+        r = json.loads((V / 'lots.json').read_text())
+        assert not any(k.startswith('syl-') for q in r for k, _ in q), 'déjà ajoutée'
+        (V / 'lots.json').write_text(json.dumps(r + lots2(), ensure_ascii=False, indent=0))
         sys.exit()
     if sys.argv[1] == 'textes':
         V.mkdir(exist_ok=True)

@@ -1,0 +1,16 @@
+{"ecole": [
+ {"mot": "CAROTTE", "genre": "envers", "gain": "l’arc de ballons", "cadeau": "arc-ballons"},
+ {"mot": "CABANE", "genre": "images", "gain": "la fontaine", "cadeau": "fontaine"},
+ {"mot": "SECRET", "genre": "poeme", "gain": "la tribune", "cadeau": "tribune", "vers": ["Sous le grand escalier,", "Entre deux vieux cahiers,", "Clignote une lumière.", "Regarde sans parler :", "Elle veut t’emmener", "Tout au fond du mystère."]},
+ {"mot": "TERRIER", "genre": "nombres", "gain": "le tunnel tronc", "cadeau": "tunnel-tronc"},
+ {"mot": "CITROUILLE", "genre": "miroir", "gain": "la maison citrouille", "cadeau": "maison-citrouille"},
+ {"mot": "MANEGE", "genre": "images", "gain": "le carrousel", "cadeau": "carrousel"},
+ {"mot": "PHARE", "genre": "poeme", "gain": "le phare", "cadeau": "phare", "vers": ["Pas un bruit sur la mer,", "Haute et droite, une tour", "Allume son œil clair.", "Rentre, petit bateau,", "Elle t’attend au port."]},
+ {"mot": "DRAGON", "genre": "nombres", "gain": "le dragon de bois", "cadeau": "dragon-bois"}],
+"tomes": [
+ {"mot": "RIKO", "genre": "images", "gain": "le marque-page d’or du CP", "cadeau": "page-1"},
+ {"mot": "PLUME", "genre": "envers", "gain": "le marque-page d’or du CE1", "cadeau": "page-2"},
+ {"mot": "BOUSSOLE", "genre": "nombres", "gain": "le marque-page d’or du CE2", "cadeau": "page-3"},
+ {"mot": "LANTERNE", "genre": "miroir", "gain": "le marque-page d’or du CM1", "cadeau": "page-4"},
+ {"mot": "PLANETE", "genre": "images", "gain": "le marque-page d’or du CM2", "cadeau": "page-5"},
+ {"mot": "SAVOIR", "genre": "poeme", "gain": "le marque-page d’or de la sixième", "cadeau": "page-6", "vers": ["Sixième, nous voilà !", "Avec un sac trop grand,", "Vingt nouveaux camarades,", "Onze ans, ou à peu près,", "Ils entrent, ils sourient :", "Rien n’est perdu d’avance."]}]}

@@ -40,7 +40,7 @@ def emballe(l, pg, dos, sortie):
             a, b = web(i, 900, 72), audio(p['voix'], t)
             blocs += [a, b]
             tete.append({'i': len(a), 'a': len(b), 't': p['texte'], **({'k': k[str(len(tete))]} if str(len(tete)) in k else {})})
-    h = json.dumps({'id': l['id'], 'titre': l['titre'], 'pages': tete}, ensure_ascii=False).encode()
+    h = json.dumps({'id': l['id'], 'titre': l['titre'], 'pages': tete, **({'aide': pg[0]['aide']} if pg[0].get('aide') else {})}, ensure_ascii=False).encode()
     d = b'RIKOLIV1' + struct.pack('<I', len(h)) + h + b''.join(blocs)
     (sortie / f'{l["id"]}.livre').write_bytes(d)
     ims = [Image.open(i).convert('RGB').resize((900, 1200), Image.LANCZOS) for i in im]

@@ -73,7 +73,19 @@ def trous(vers, pas, k0=0):
 
 
 def vers_(st, classe=''):
-    return f'<div class="carte poeme ajuste {classe}">' + '<p class="vide"></p>'.join(''.join(f'<p>{x}</p>' for x in s) for s in st) + '</div>'
+    n = sum(map(len, st))
+    return f'<div class="carte poeme ajuste {"court" if n < 7 else "moyen" if n < 13 else ""} {classe}">' + '<p class="vide"></p>'.join(''.join(f'<p>{x}</p>' for x in s) for s in st) + '</div>'
+
+
+def morceaux(st):
+    """Une image et une voix par morceau du poème."""
+    plat = sum(st, [])
+    mor = [s for s in st] if len(st) > 1 else [plat[k:k + 2] for k in range(0, len(plat), 2)]
+    mor = [sum(mor[k:k + 2], []) for k in range(0, len(mor), 2)] if len(mor) > 6 else mor
+    r = []
+    for s in mor:  # un vers tout seul suit le morceau d'avant
+        r = r[:-1] + [r[-1] + s] if r and len(s) == 1 else r + [s]
+    return r
 
 
 def poesie(l):
@@ -90,12 +102,11 @@ def poesie(l):
         return illustration(d, [perso(ami, '!' if k % 2 else 'x' * 95, k), perso('riko', 'x' * 95 if k % 2 else '!', k)])
     r = [couverture(l, image=im(sum(map(ord, cle)))) if im(0) else couverture(l, [perso(ami, '!', 0), perso('riko', '!', 1)], d)]
     r[0]['voix'] = list(dite(f'poesie-{cle}-0'))
-    plat = sum(st, [])
-    r.append(P('vers', f'<div class="f"><h2>{e_(esp(c["titre"]))}</h2><p class="cons">{e_(sig)}</p>{vers_([[e_(esp(x)) for x in s] for s in st])}</div>', dite(f'poesie-{cle}'), ' / '.join(plat)))
+    plat, mor = sum(st, []), morceaux(st)
+    tout_dit = [x for k in range(len(mor)) for x in dite(f'poesie-{cle}-{k + 1}')]
+    tout_dit = tout_dit if len(tout_dit) == len(mor) else ()
+    r.append(P('vers', f'<div class="f"><h2>{e_(esp(c["titre"]))}</h2><p class="cons">{e_(sig)}</p>{vers_([[e_(esp(x)) for x in s] for s in st])}</div>', tout_dit, ' / '.join(plat)))
     # une image par morceau : ce que l'on voit, on le retient
-    mor = [s for s in st] if len(st) > 1 else [plat[k:k + 2] for k in range(0, len(plat), 2)]
-    if len(mor) > 6:
-        mor = [sum(mor[k:k + 2], []) for k in range(0, len(mor), 2)]
     for k, s in enumerate(mor):
         r.append(P('grand kar' if max(map(len, s)) < 48 and len(s) < 6 else 'recit kar', vue(k) + '<div class="txt ajuste">' + ''.join(f'<p>{e_(esp(x))}</p>' for x in s) + '</div>', dite(f'poesie-{cle}-{k + 1}'), ' / '.join(s)))
     r.append(P('', '<div class="f"><h2>Par cœur, comme un pro</h2><p class="cons">Cinq étapes. Toujours les mêmes. Et ça marche !</p><div class="gestes petits">' + ''.join(
@@ -245,7 +256,7 @@ def amis(l):
     np = PROFS[prof]
     # deux voyages dans la même langue n'apprennent pas les mêmes mots en plus
     deja = sum(x[4] == lg for x in AMIS[:i])
-    extra = M[6:] and (M[6:] * 3)[deja % 4:deja % 4 + 2] or M[5:6]
+    extra = M[6:] and (M[6:] * 3)[deja % 4:deja % 4 + 2] or M[5:6] or M[-1:]
     bonjour, merci = M[0], M[1] if lg != 'bm' else M[0]
     ami = M[2] if lg != 'bm' else M[1]
     eau, bon = (M[3], M[4]) if lg != 'bm' else (M[2], M[3])
@@ -292,9 +303,9 @@ def amis(l):
     mel = ch[:]
     while mel == ch:
         rnd.shuffle(mel)
-    r.append(P('', '<div class="f"><h2>Relie les mots</h2><p class="cons">Chaque mot a perdu sa traduction. Aide-les !</p><div class="relie"><div>' + ''.join(f'<p class="ajuste">{e_(m[0])}</p>' for m in ch) + '</div><div>' + ''.join(f'<p class="ajuste">{e_(esp(m[2]))}</p>' for m in mel) + '</div></div></div>', (), 'Relie chaque mot à sa traduction. ' + ', '.join(m[0] for m in ch)))
+    r.append(P('', '<div class="f"><h2>Relie les mots</h2><p class="cons">Chaque mot a perdu sa traduction. Aide-les !</p><div class="relie"><div>' + ''.join(f'<p>{e_(m[0])}</p>' for m in ch) + '</div><div>' + ''.join(f'<p>{e_(esp(m[2]))}</p>' for m in mel) + '</div></div></div>', (), 'Relie chaque mot à sa traduction. ' + ', '.join(m[0] for m in ch)))
     tous = list(dict.fromkeys(mots + extra))
-    r.append(P('', f'<div class="f"><h2>L’aide {de if np[0] not in "AE" else "d’"}{np}</h2>'.replace(f'{de}{np}', f'de {np}') + f'<p class="cons">Tous les mots du voyage. Reviens ici quand tu veux.</p>{table_mots(tous[:8])}</div>', clips(tous[:8]), 'Tous les mots du voyage. ' + ' '.join(f'{m} : {s}.' for m, d, s, _ in tous)))
+    r.append(P('', f'<div class="f"><h2>L’aide {de if np[0] not in "AE" else "d’"}{np}</h2>'.replace(f'{de}{np}', f'de {np}') + f'<p class="cons">Tous les mots du voyage. Reviens ici quand tu veux.</p>{table_mots(tous[:7]).replace('mots','mots serres',1)}</div>', clips(tous[:7]), 'Tous les mots du voyage. ' + ' '.join(f'{m} : {s}.' for m, d, s, _ in tous)))
     r.append(P('', f'<div class="ill arr">{img(pay, "fond")}<div class="act">{img(k_)}{img(perso("riko", "!", 1))}</div></div>' + bulles([('Riko', adieu[0], adieu[2]), (nom, 'Au revoir, mon ami !', 'en français !')]) + f'<div class="txt ajuste bas"><p>{e_(esp(chute))}</p></div>', clips([adieu]), f'Riko : {adieu[0]} ({adieu[2]}). {nom} : Au revoir, mon ami ! {chute}'))
     # le bouton Aide de l'application : tous les mots du voyage, dits par le professeur
     r[0]['aide'] = {'prof': prof, 'nom': np, 'mots': [[m, d, s, *( [x] if x else [])] for m, d, s, x in tous]}

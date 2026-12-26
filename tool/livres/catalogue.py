@@ -35,8 +35,19 @@ CATS = [
     ('saga', 'La saga des cinq éléments', 'Cinq saisons, cinq boss et une brume', '#3F9A3A', '#F2E27A'),
     ('chansons', 'Chansons et karaoké', 'Des paroles qui s’allument et des gestes à faire', '#D4447A', '#FFE4EE'),
     ('fables', 'Les fables de La Fontaine', 'Des animaux qui en savent long', '#9A5B12', '#FBEBD0'),
+    ('poesie', 'Poèmes par cœur', 'Des poèmes à dire, et une phrase-astuce pour ne plus les oublier', '#6C5BB8', '#ECE8FB'),
+    ('amis', 'Riko et ses amis du monde', 'Un pays, un ami, une langue, une ville à visiter et une recette', '#14809C', '#DDF3F8'),
     ('coloriages', 'Coloriages', 'Des histoires à finir avec tes crayons', '#137A8B', '#E0F4F6'),
+    # les rayons du savoir (nouveaux.py) : autant de livres que de sujets, pas forcément cinquante
+    ('dico', 'Mon dictionnaire', 'Chaque mot a son dessin et sa définition', '#24508F', '#E3ECFA'),
+    ('dico-langues', 'Dictionnaires de langues', 'Le mot, comment on le dit, ce qu’il veut dire', '#8A3FA0', '#F3E4F8'),
+    ('aliments', 'L’histoire des aliments', 'D’où vient ce que tu manges ?', '#4B7F1B', '#EBF5DA'),
+    ('mega', 'Les méga livres de Riko', 'Un tome par classe, et toute l’école en secrets', '#B3261E', '#FCE6DC'),
+    ('france', 'La France', 'Ses régions, ses villes, ses capitales', '#1D4E9E', '#E2EBFA'),
+    ('elections', 'Les élections', 'Choisir ensemble, ça s’apprend', '#3C4F76', '#E7ECF6'),
+    ('facile', 'C’est facile !', 'De grands sujets expliqués aux enfants', '#0B7A75', '#FFF3D6'),
 ]
+SAVOIR = ['dico', 'dico-langues', 'aliments', 'mega', 'france', 'elections', 'facile']
 NOMS_CATS = {c[0]: c for c in CATS}
 HEROS_VF = 'breakers-origin-story healers-rescue-mission warriors-final-stand legends-throne-claim rse-04-brigade-verte feu-11-origin-story-carotte feu-18-restaurant-sauve cc-04-frigo-sauve rse-05-2050-zero-dechet humour_omar_epinard_popeye cm-07-carotte-arbitre-finale cm-10-carotte-remplace-mbappe cc-10-pomme-vs-ultraprocess feu-17-zero-gaspi-marge feu-20-restaurant-zero-dechet'.split()
 MANGA_VF = 'cm-01-secret-bleus cm-04-tomate-predit-scores cm-05-pays-legumes cm-06-5-legumes-bleus cm-08-oignon-pleure cm-02-brocoli-staff-medical cm-03-ail-vestiaire absurde_champions_league_potager_frigo feu-08-predibot-chef bc-06-startup-3-employes-6-agents'.split()
@@ -215,6 +226,9 @@ def construire():
     import chants
     pose('chansons', chants.livres_chansons())
     pose('fables', chants.livres_fables())
+    import voyages
+    pose('poesie', voyages.livres_poesie())
+    pose('amis', voyages.livres_amis())
     ordre = {c[0]: i for i, c in enumerate(CATS)}
     LIVRES.sort(key=lambda l: (ordre[l['cat']], l['id']))
     if manq:
@@ -315,10 +329,15 @@ if __name__ == '__main__':
         # la difficulté monte avec les saisons : ce rayon-là n'a pas les huit tranches d'âge
         LIVRES.append({'id': f'saga-{k + 1:02}', 'cat': 'saga', 'age': ['7', '8', '9', '10', '11+'][e['s'] - 1], 'genre': 'saga', 'src': k, 'titre': e['titre'], 'resume': e['resume'],
                        'persos': [FAM[h]['nom'] for h in e['heros']] + [e['rival'], 'Riko'], 'lecons': [FAM[h]['num'] for h in e['heros']], 'saison': e['s'], 'episode_saga': e['e']})
+    from nouveaux import RAYONS
+    for cat, f in RAYONS:
+        r = sorted(f(), key=lambda l: AGES.index(l['age'])) if cat != 'mega' else f()
+        LIVRES.extend({'id': f'{cat}-{k:02}', 'cat': cat, **l} for k, l in enumerate(r, 1))
+        print(cat, len(r))
     assert len({l['titre'] for l in LIVRES}) == len(LIVRES), [t for t, v in Counter(l['titre'] for l in LIVRES).items() if v > 1]
-    assert n == 50 * (len(CATS) - 1) and len(LIVRES) == n + 60
-    c = Counter((l['cat'], l['age']) for l in LIVRES if l['cat'] != 'saga')
-    assert all(6 <= v <= 7 for v in c.values()) and len(c) == 8 * (len(CATS) - 1)
+    assert n == 50 * (len(CATS) - 1 - len(SAVOIR))
+    c = Counter((l['cat'], l['age']) for l in LIVRES if l['cat'] not in ('saga', *SAVOIR))
+    assert all(6 <= v <= 7 for v in c.values()) and len(c) == 8 * (len(CATS) - 1 - len(SAVOIR))
     t = Counter(l['titre'] for l in LIVRES)
     print('titres en double :', [k for k, v in t.items() if v > 1])
     print(Counter(l['genre'] for l in LIVRES), 'épisodes', sum(l['genre'] == 'serie' for l in LIVRES))

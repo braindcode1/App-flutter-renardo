@@ -44,8 +44,9 @@ LECON_CHANT = 592 if 592 in g.LECONS else 111
 
 
 def dessin(nom, k):
-    p = DESSINS / f'{nom}-{k}.webp'
-    return p if p.exists() else None
+    """Le dessin k ; quand il y en a moins de quatre, ils reviennent à tour de rôle."""
+    v = [p for p in (DESSINS / f'{nom}-{j}.webp' for j in (1, 2, 3, 4)) if p.exists()]
+    return v[(k - 1) % len(v)] if v else None
 
 
 def morceau(cle, son, a, b):

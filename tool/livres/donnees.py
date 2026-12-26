@@ -39,6 +39,10 @@ SERIE = {e['id']: e for n in range(1, 13) for e in lire(SITE / f'src/data/serie/
 VOIX_TEXTES = lire(VOIX / 'index.json')
 RESS = lire(DEPOTS / 'print-foodie-studio/src/lib/jeux-menu/ressources.json')
 FICHES = {p['slug']: p for p in lire(VF / 'fiches-personnages.json')['personnages']}
+for _f in FICHES.values():  # Kevin Kiwi parle anglais dans sa fiche : dans les livres en français, sa phrase est traduite
+    for _k, _v in _f.items():
+        if isinstance(_v, str) and 'outside doesn' in _v:
+            _f[_k] = 'Les amis, l’extérieur ne compte pas. C’est l’intérieur qui compte. Croyez-moi.'
 HISTOIRES = {h['slug']: h for h in RESS['histoires']}
 DEVINETTES = lire(STOCK / 'resources/menu-enfant/devinettes-50.json')
 FILMS = set()
