@@ -627,32 +627,35 @@ void main() {
     await t.pumpWidget(const SizedBox());
   });
 
-  test('chaque fête a sa musique, et elle ne remplace que celle de l\'accueil', () async {
+  test('chaque fête a sa musique, et elle ne remplace que celle de l\'accueil', () {
     for (final f in Fete.values) {
       final m = File('assets/${f.musique}');
       expect(m.existsSync(), isTrue, reason: f.name);
       expect(m.lengthSync(), inInclusiveRange(150000, 600000), reason: f.name);
     }
+    // sans attendre le lecteur : ce qu'on entend change tout de suite, et la file peut venir de l'horloge d'un test d'écran
     final m = Musique.instance;
-    addTearDown(() async {
-      await m.habiller(null);
-      await m.changer(Musique.accueil);
+    addTearDown(() {
+      m.habiller(null);
+      m.changer(Musique.accueil);
     });
-    await m.changer(Musique.accueil);
-    await m.habiller(Fete.noel.musique);
+    m.changer(Musique.accueil);
+    m.habiller(Fete.noel.musique);
     expect(m.entendue, 'musique/fetes/noel.mp3');
-    await m.changer('musique/reflexion.mp3');
+    m.changer('musique/reflexion.mp3');
     expect(m.entendue, 'musique/reflexion.mp3'); // un jeu garde sa boucle
-    await m.changer(null);
+    m.changer(null);
     expect(m.entendue, isNull); // un clip : silence
-    await m.changer(Musique.accueil);
-    await m.habiller(null);
+    m.changer(Musique.accueil);
+    m.habiller(null);
     expect(m.entendue, Musique.accueil);
   });
 
   testWidgets('la musique de l\'application suit la date, les réglages et l\'aperçu', (t) async {
     ecran(t);
-    addTearDown(() => Musique.instance.habiller(null));
+    addTearDown(() {
+      Musique.instance.habiller(null);
+    });
     Progres.maintenant = () => DateTime(2027, 3, 28, 10); // Pâques
     final p = await enfant();
     await t.pumpWidget(MaterialApp(home: Demarrage(contenu: contenu, progres: p)));
@@ -660,13 +663,13 @@ void main() {
     expect(Musique.instance.theme, Fete.paques.musique);
     await p.allumerFete(Fete.paques, false);
     await t.pump();
-    expect(Musique.instance.theme, isNull);
+    expect(Musique.instance.theme, Fete.printemps.musique); // Pâques coupé : le printemps continue
     Fetes.apercu.value = Fete.noel;
     await t.pump();
     expect(Musique.instance.theme, Fete.noel.musique);
     Fetes.apercu.value = null;
     await t.pump();
-    expect(Musique.instance.theme, isNull);
+    expect(Musique.instance.theme, Fete.printemps.musique);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 1));
   });
