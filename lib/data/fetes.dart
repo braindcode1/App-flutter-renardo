@@ -45,7 +45,7 @@ enum Fete {
   String get voix => 'fete-$name';
 
   /// La boucle de l'accueil pendant la fête (relative à `assets/`).
-  String get musique => 'musique/fetes/$name.mp3';
+  String get musique => 'musique/fetes/$name.ogg';
 
   /// Du premier jour de décor au dernier (compris), pour l'édition qui commence en [annee].
   (DateTime, DateTime) periode(int annee) => switch (this) {
