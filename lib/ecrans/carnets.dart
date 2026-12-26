@@ -225,7 +225,7 @@ class _EcranCarnetsState extends State<EcranCarnets> {
                               parents ? 'cahier-parents' : 'cahier-vacances',
                               Image.asset(c.couverture, fit: BoxFit.cover, excludeFromSemantics: true),
                               parents ? 'Le cahier des parents' : 'Le cahier de vacances',
-                              'Du ${c.de} ${n.suivant == null || n.suivant == NiveauScolaire.sixieme ? 'à la' : 'au'} ${c.vers}',
+                              c.passage.replaceFirst('d', 'D'),
                               () async {
                                 if (parents && !await accordAdulte(context, p, raison: 'Ce cahier montre les réponses : il est pour les parents.')) return;
                                 if (!context.mounted) return;

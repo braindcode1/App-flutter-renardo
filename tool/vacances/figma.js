@@ -18,7 +18,7 @@ const debords = [];
 function texte(s, { t = T, f = 'Nunito', g = 'SemiBold', c = ENCRE, l = null, a = 'LEFT', h = 1.3 } = {}) {
   const x = figma.createText();
   x.fontName = { family: f, style: g };
-  x.characters = String(s).replace(/\u202f/g, '\u00a0').replace(/ → /g, ' : ');
+  x.characters = String(s).replace(/\u202f/g, '\u00a0').replace(/ → /g, ' : ').replace(/ ([?!:;»€%°])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
   x.fontSize = t; x.fills = plein(c); x.lineHeight = { unit: 'PERCENT', value: h * 100 }; x.textAlignHorizontal = a;
   if (l) { x.textAutoResize = 'HEIGHT'; x.resize(l, x.height); }
   return x;
@@ -126,7 +126,7 @@ function schema(s, c, l) {
 // ———————————————————————————————————————————————— Les pages
 let y0 = 0, col = 0, pages = [], numero = 0, pied = '';
 function nouvelle(nom, fond = '#FFFFFF') {
-  const f = figma.createFrame(); f.name = nom; f.resize(W, H); f.fills = plein(fond); f.clipsContent = true; f.x = col++ * (W + 40); f.y = y0;
+  const f = figma.createFrame(); f.name = nom; f.resize(W, H); f.fills = plein(fond); f.clipsContent = true; f.x = col % 10 * (W + 40); f.y = y0 + Math.floor(col++ / 10) * (H + 40);
   figma.currentPage.appendChild(f); pages.push(f); return f;
 }
 function bas(f, no, c) { const p = pastille(String(no), c, 27, true); pose(f, p, W / 2 - 13.5, H - 36); pose(f, texte(pied, { t: 9, c: DOUX }), M, H - 29); }
@@ -283,7 +283,7 @@ const jeux = {
 pied = `L'école de Riko · Cahier de vacances ${C.de} vers ${C.vers}`;
 {
   const f = nouvelle('1 – Couverture'); numero = 1; f.fills = [{ type: 'IMAGE', imageHash: IMG['livre-' + cle], scaleMode: 'FILL' }];
-  const b = boite('VERTICAL', { l: 510, ecart: 2, px: 20, py: 14, fond: '#FFFFFF', rayon: 28, nom: 'Titre', centre: true }); met(b, titre('L\'école de Riko', { t: 17, c: ACCENT }), titre('Mon cahier de vacances', { t: 39 }), titre(`Du ${C.de} ${AU} ${C.vers}`, { t: 27, c: ACCENT })); pose(f, b, 42, 28);
+  const b = boite('VERTICAL', { l: 510, ecart: 2, px: 20, py: 14, fond: '#FFFFFF', rayon: 28, nom: 'Titre', centre: true }); met(b, titre('L\'école de Riko', { t: 17, c: ACCENT }), titre('Mon cahier de vacances', { t: 39 }), titre(`${C.de === '6e' ? 'De la' : 'Du'} ${C.de} ${AU} ${C.vers}`, { t: 27, c: ACCENT })); pose(f, b, 42, 28);
   const p = etiquette('Des leçons, des jeux et 8 aventures', ACCENT, 17); pose(f, p, 0, H - 62); p.x = (W - p.width) / 2;
 }
 numero = 3; // Les pages 2 (Mon année) et 3 (Mes cartes secrètes) sont faites par l'application.
@@ -291,7 +291,7 @@ let sommaire; const cS = ACCENT;
 page('Bienvenue !', 'Avant de partir', cS, 'riko', (z, c) => {
   met(z, texte('Bonjour, c\'est Riko ! Dix minutes par jour, et le reste du temps, on joue.', { l: L })); sommaire = boite('VERTICAL', { l: L, ecart: 8, nom: 'Sommaire' }); met(z, sommaire);
   const s = carte(c, 'Suivi'); met(s, titre('Une étoile à colorier pour chaque leçon et chaque aventure', { t: 16, c, l: LC })); for (let k = 0; k < 2; k++) { const r = boite('HORIZONTAL', { ecart: 7.5, nom: 'Étoiles' }); for (let i = 0; i < 11; i++) { const e = figma.createStar(); e.resize(37, 37); e.innerRadius = .5; e.cornerRadius = 2; e.fills = plein('#FFFFFF'); e.strokes = plein(c); e.strokeWeight = 2; met(r, e); } met(s, r); } met(z, s);
-}, { max: 0 });
+}, { max: 0, i: 17, h: 175 });
 const pageSommaire = pages[pages.length - 1];
 const rev = (i) => lecon(C.pages[i], `Je révise ${MONDE} ${C.de}`), prep = (i) => lecon(C.prep[i], `Je prépare ${MON} ${C.vers}`), aventure = (i) => activite(C.act[i]);
 const debutRev = numero + 1;
@@ -321,10 +321,10 @@ for (const [t, s, c, l] of [['Je révise', `Ce que tu as appris en ${C.de}`, '#7
 const enfant = pages.map((f) => f.id), numeros = pages.map((f) => parseInt(f.name, 10));
 
 // ———————————————————————————————————————————————— Le cahier des parents
-pages = []; col = 0; y0 = H + 160; numero = 1; T = 14.5; pied = `L'école de Riko · Cahier des parents ${C.de} vers ${C.vers}`; const P = '#3E4C6B';
+y0 = Math.ceil(col / 10) * (H + 40) + 120; pages = []; col = 0; numero = 1; T = 14.5; pied = `L'école de Riko · Cahier des parents ${C.de} vers ${C.vers}`; const P = '#3E4C6B';
 {
   const f = nouvelle('1 – Couverture des parents', clair(ACCENT, .16)); pose(f, scene(23, W, 470), 0, 190);
-  const b = boite('VERTICAL', { l: 510, ecart: 3, px: 20, py: 16, fond: '#FFFFFF', rayon: 28, nom: 'Titre', centre: true }); met(b, titre('L\'école de Riko', { t: 17, c: ACCENT }), titre('Le cahier des parents', { t: 41 }), titre(`Vacances · du ${C.de} ${AU} ${C.vers}`, { t: 24, c: ACCENT })); pose(f, b, 42, 34);
+  const b = boite('VERTICAL', { l: 510, ecart: 3, px: 20, py: 16, fond: '#FFFFFF', rayon: 28, nom: 'Titre', centre: true }); met(b, titre('L\'école de Riko', { t: 17, c: ACCENT }), titre('Le cahier des parents', { t: 41 }), titre(`Vacances · ${C.de === '6e' ? 'de la' : 'du'} ${C.de} ${AU} ${C.vers}`, { t: 24, c: ACCENT })); pose(f, b, 42, 34);
   const p = boite('VERTICAL', { l: 460, ecart: 7, nom: 'Contenu', centre: true }); met(p, titre('Les résultats de votre enfant, toutes les réponses,', { t: 18 }), titre('le programme des 8 semaines et les 8 aventures', { t: 18 })); pose(f, p, (W - 460) / 2, 700);
 }
 numero = 2; // La page 2 (les résultats de l'enfant) est faite par l'application.
@@ -336,7 +336,7 @@ page('Accompagner sans stress', 'Pour vous, les parents', P, 'riko', (z, c) => {
 });
 page('Le programme des 8 semaines', 'À votre rythme', P, 'riko', (z, c) => {
   const R = C.pages.map((p) => [p.t, ou[p.i]]), S = C.prep.map((p) => [p.t, ou[p.i]]), A = C.act.map((a) => [a.t, ouAct[a.t]]), sem = [[R[0], R[1]], [R[2], R[3]], [R[4], S[0]], [S[1], S[2]], [S[3], S[4]], [S[5], S[6]], [S[7]], [S[8]]];
-  met(z, texte('Une proposition, à adapter librement. Cochez ce qui est fait.', { l: L })); sem.forEach((l, i) => {
+  met(z, texte('Une proposition, à adapter librement à vos vacances.', { l: L })); sem.forEach((l, i) => {
     const r = boite('HORIZONTAL', { l: L, ecart: 13, px: 13, py: 6, fond: '#FFFFFF', rayon: 16, trait: clair(c, .3), centre: true, nom: 'Semaine ' + (i + 1) }), k = boite('VERTICAL', { l: L - 80, ecart: 2 }); for (const [t, n] of l) met(k, texte(`☐ ${t} · page ${n}`.replace('☐ ', ''), { t: 14, l: L - 80 })); met(k, texte(`Aventure : ${A[i][0]} · page ${A[i][1]}`, { t: 14, c: '#23804A', g: 'Bold', l: L - 80 })); met(z, met(r, pastille(String(i + 1), c, 38, true), k));
   }); z.itemSpacing = 10;
 });
@@ -353,7 +353,11 @@ for (const k of [0, 4]) page('Préparer les 8 aventures', `Aventures ${k + 1} à
 {
   const cartes = [...C.pages, ...C.prep].map((p) => { const c = MAT[p.m][0], e = carte(c, p.t, { ecart: 3, py: 9 }); met(e, titre(`Page ${ou[p.i]} · ${p.t}`, { t: 15.5, c })); for (const b of p.b) if (b.k === 'ex') { const s = `${b.t} : ` + b.i.map((q, i) => `${'abcdefghijkl'[i]}.\u00a0${q[1].replace(/ /g, b.i.length > 2 && q[1].length < 22 ? '\u00a0' : ' ')}`).join(' ; '), x = texte(s, { t: 13.5, l: LC }); x.setRangeFontName(0, b.t.length, { family: 'Nunito', style: 'ExtraBold' }); met(e, x); } else if (b.k === 'libre') met(e, texte(`${b.t} : votre enfant écrit librement. Relisez ensemble les majuscules, les points et les accords.`, { t: 13.5, l: LC })); return e; });
   // Les pages sont équilibrées : pas de réponse toute seule à la fin.
-  const tout = cartes.reduce((a, x) => a + x.height + 11, 0), nb = Math.ceil(tout / (BAS - 90)), cible = Math.min(BAS - 90, tout / nb + 45);
+  const tout = cartes.reduce((a, x) => a + x.height + 11, 0);
+  let nb = Math.ceil(tout / (BAS - 90));
+  const compte = (m) => { let n = 1, r = m; for (const x of cartes) { if (x.height > r) { n++; r = m; } r -= x.height + 11; } return n; };
+  if (compte(BAS - 90) > nb) nb++;
+  let cible = tout / nb; while (compte(cible) > nb && cible < BAS - 90) cible += 8; cible = Math.min(cible, BAS - 90);
   while (cartes.length) { const g = []; let r = cible; while (cartes.length && cartes[0].height + (g.length ? 11 : 0) <= r) { r -= cartes[0].height + (g.length ? 11 : 0); g.push(cartes.shift()); } if (!g.length) { debords.push(['réponse trop longue', cartes[0].name]); g.push(cartes.shift()); } const f = nouvelle(`${++numero} – Toutes les réponses`), z = zoneDe(f, enTete(f, { t: 'Toutes les réponses', sur: 'Les résultats des exercices', c: P, img: 'maths' }), 11); met(z, ...g); bas(f, numero, P); etale(z, 20); }
 }
 page('Les solutions des jeux', 'Les résultats des jeux', JEU, 'coeur', (z, c) => {

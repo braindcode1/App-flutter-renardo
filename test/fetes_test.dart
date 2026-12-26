@@ -339,9 +339,19 @@ void main() {
         if (n == NiveauScolaire.cp || n == NiveauScolaire.ce2 || n == NiveauScolaire.sixieme) await photo(t, 'cahier-$nom-${n.name}');
       }
     }
+    expect([for (final n in NiveauScolaire.values) CahierVacances(n).passage], ['du CP au CE1', 'du CE1 au CE2', 'du CE2 au CM1', 'du CM1 au CM2', 'du CM2 à la 6e', 'de la 6e à la 5e']);
+    for (final n in NiveauScolaire.values) {
+      for (final parents in const [false, true]) {
+        final pages = await t.runAsync(CahierVacances(n, parents: parents).pages);
+        expect(pages!.length, parents ? greaterThan(9) : greaterThan(54), reason: '${n.name} parents: $parents');
+        expect(pages.first, CahierVacances(n, parents: parents).couverture);
+      }
+    }
     await t.pumpWidget(page(EcranCahier(progres: p, niveau: NiveauScolaire.ce2, contenu: contenu, parents: true)));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 300));
     expect(t.takeException(), isNull);
+    await photo(t, 'cahier-parents');
     await t.pumpWidget(const SizedBox());
   });
 }

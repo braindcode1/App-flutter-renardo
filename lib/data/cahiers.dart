@@ -19,7 +19,10 @@ class CahierVacances {
 
   String get de => niveau.classe.court;
   String get vers => niveau.suivant?.classe.court ?? '5e';
-  String get nom => '${parents ? 'Cahier des parents' : 'Cahier de vacances'} : du $de ${(niveau.suivant ?? NiveauScolaire.sixieme) == NiveauScolaire.sixieme ? 'à la' : 'au'} $vers';
+  String get nom => '${parents ? 'Cahier des parents' : 'Cahier de vacances'} : $passage';
+
+  /// « du CP au CE1 », « du CM2 à la 6e », « de la 6e à la 5e ».
+  String get passage => '${niveau == NiveauScolaire.sixieme ? 'de la' : 'du'} $de ${niveau.index >= NiveauScolaire.cm2.index ? 'à la' : 'au'} $vers';
   String get fichier => '${parents ? 'Cahier-des-parents' : 'Cahier-de-vacances'}-$de-$vers';
   String get _debut => 'assets/livres-vacances/${parents ? 'parents-' : ''}${niveau.name}-';
   String get couverture => page(1);
