@@ -30,7 +30,7 @@
 Fin : la recette et sa liste, puis 8 secondes du prochain épisode.
 
 ## Ce que chaque épisode relie dans l'application
-Une **recette** de La cantine · sa **liste de courses** · la **fiche** de son aliment · un **cours** · un **jeu**. Tout est dans `s01.json` ; les quantités, les allergènes et les valeurs viennent des données de l'application (`recettes.json`, `aliments.json`), jamais du scénario.
+Une **recette** de La cantine · sa **liste de courses** · la **fiche** de son aliment · un **cours** · un **jeu**. Tout est dans `s01.json` (saison 1, tournée) et `s02.json` (saison 2, fiches prêtes, pas encore de voix) ; les quantités, les allergènes et les valeurs viennent des données de l'application (`recettes.json`, `aliments.json`), jamais du scénario.
 
 ## Les douze saisons (30 épisodes chacune)
 | Saison | Titre | Ce qu'on apprend | Où en est Fadasse |
