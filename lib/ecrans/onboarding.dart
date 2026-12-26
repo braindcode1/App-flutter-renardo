@@ -8,7 +8,10 @@ import '../data/accessoires.dart';
 import '../data/eleves.dart';
 import '../data/personnages.dart';
 import '../data/profils.dart';
+import '../data/anniversaire.dart';
+import '../data/fetes.dart';
 import '../data/progres.dart';
+import 'anniversaire.dart';
 import '../data/scolarite.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
@@ -375,6 +378,19 @@ class _ParcoursState extends State<Parcours> {
                         fillColor: Colors.white,
                         border: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
                         enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
+                      ),
+                    ),
+                  ),
+                  Entree(
+                    ordre: 4,
+                    child: ListenableBuilder(
+                      listenable: widget.progres,
+                      builder: (context, _) => OutlinedButton.icon(
+                        key: const Key('mon-anniversaire'),
+                        style: OutlinedButton.styleFrom(backgroundColor: Colors.white, foregroundColor: Fete.anniversaire.couleur, side: BorderSide(color: Fete.anniversaire.couleur, width: 2.5), minimumSize: const Size(0, 54), textStyle: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19)),
+                        icon: const Icon(Icons.cake_rounded, size: 28),
+                        label: Text(switch (widget.progres.naissance) { final n? => 'Mon anniversaire : ${dateAnniversaire(n)}', null => 'Mon anniversaire' }),
+                        onPressed: () => demanderAnniversaire(context, widget.progres),
                       ),
                     ),
                   ),

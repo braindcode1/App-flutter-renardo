@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/saisons.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 
@@ -16,7 +17,9 @@ import '../widgets/carte_collection.dart';
 import '../widgets/carte_devoir.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/carte_perfect.dart';
+import '../widgets/carte_fete.dart';
 import '../widgets/carte_noel.dart';
+import 'saison.dart';
 import '../widgets/carte_ultra.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/fin_du_jeu.dart';
@@ -72,10 +75,12 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                 padding: const EdgeInsets.fromLTRB(18, 4, 18, 14),
                 sliver: SliverList.list(children: [
                   _Vitrine(toutes.where((f) => f.complete).firstOrNull ?? toutes.first, reunies: reunies),
-                  if (widget.progres.carteNoel case final n?) ...[
+                  if (widget.progres.carteDeDuel case final n?) ...[
                     const SizedBox(height: 16),
-                    Center(child: SizedBox(width: 232, child: CarteRelief(aura: ElementCarte.feu, enfant: (p, t) => CarteNoel(n)))),
+                    Center(child: SizedBox(width: 232, child: CarteRelief(aura: ElementCarte.feu, enfant: (p, t) => n is PouvoirNoel ? CarteNoel(n) : CarteFeteVue(n as CarteFete)))),
                   ],
+                  const SizedBox(height: 12),
+                  GrosBouton(key: const Key('cartes-fetes'), texte: 'Mes cartes de fête', sousTexte: 'Une à chaque fête et à chaque saison', icone: Icons.celebration_rounded, couleur: widget.progres.saison.fete.couleur, onTap: () => EcranSaison.ouvrir(context, widget.progres)),
                   const SizedBox(height: 16),
                   GrosBouton(key: const Key('duel'), texte: 'Duel contre Riko', sousTexte: '${widget.progres.duelsGagnes} duel${widget.progres.duelsGagnes > 1 ? 's' : ''} gagné${widget.progres.duelsGagnes > 1 ? 's' : ''}', icone: Icons.sports_kabaddi_rounded, couleur: ElementCarte.feu.couleur, onTap: () => Navigator.of(context).push(_page(EcranDuel(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
@@ -741,10 +746,10 @@ class _EcranDuelState extends State<EcranDuel> {
                 noel = !noel;
                 magie = false;
               });
-              if (noel) _dire([duel.noel!.clip]);
+              if (noel) _dire([?duel.noel!.clip]);
             },
             icon: Icon(noel ? Icons.check_circle_rounded : Icons.ac_unit_rounded, size: 22),
-            label: Text('Carte de Noël : ${duel.noel!.nom}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
+            label: Text('${duel.noel!.etiquette} : ${duel.noel!.nom}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
           ),
         ),
       const SizedBox(height: 8),

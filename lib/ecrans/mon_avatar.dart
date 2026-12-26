@@ -49,7 +49,7 @@ class _EcranMonAvatarState extends State<EcranMonAvatar> {
       final png = (await image.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List();
       final dossier = await getTemporaryDirectory(), nom = 'mon-avatar-${widget.eleve.id}';
       final glb = File('${dossier.path}/$nom.glb'), carte = File('${dossier.path}/$nom.png');
-      await glb.writeAsBytes(await fichierAvatar(widget.eleve, tenue, croissance: widget.progres.niveauScolaire?.index ?? 0), flush: true);
+      await glb.writeAsBytes(await fichierAvatar(widget.eleve, tenue, croissance: Equipe.classeAvatar.value), flush: true);
       await carte.writeAsBytes(png, flush: true);
       await SharePlus.instance.share(ShareParams(files: [XFile(glb.path, mimeType: 'model/gltf-binary'), XFile(carte.path, mimeType: 'image/png')], text: prompt, subject: 'Mon avatar'));
     } catch (_) {

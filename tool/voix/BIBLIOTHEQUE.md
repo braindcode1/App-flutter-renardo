@@ -713,7 +713,7 @@
 - `ecole-visite` : C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.
 - `ecole-fin` : Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?
 
-## fete (9)
+## fete (16)
 
 - `fete-annee` : C'est la fête de l'école ! Aujourd'hui, on danse, on rit, et on dit bravo à tout le monde !
 - `fete-rentree` : C'est la rentrée ! Ton cartable est prêt ? Moi, j'ai hâte de commencer !
@@ -723,6 +723,13 @@
 - `fete-peres` : C'est la fête des pères ! Fais un gros câlin à ton papa, ou à celui qui prend soin de toi.
 - `fete-grandsMeres` : C'est la fête des grands-mères ! Demande-lui de te raconter une histoire de son enfance.
 - `fete-grandsPeres` : C'est la fête des grands-pères ! Demande-lui à quoi il jouait quand il était petit.
+- `fete-nouvelAn` : Bonne année ! Regarde les feux d'artifice ! Et toi, quel est ton vœu ?
+- `fete-hiver` : Voici l'hiver ! Mets ton bonnet et tes gants. Qui fait un bonhomme de neige avec moi ?
+- `fete-printemps` : C'est le printemps ! Les fleurs s'ouvrent, et les oiseaux chantent. Tu les entends ?
+- `fete-ete` : C'est l'été ! Le soleil brille : mets ton chapeau, et bois beaucoup d'eau !
+- `fete-automne` : Voilà l'automne ! Les feuilles deviennent rouges et dorées. Viens, on saute dedans !
+- `fete-carte` : Une carte spéciale, rien que pour toi ! Touche-la pour l'ouvrir.
+- `fete-anniversaire` : Joyeux anniversaire ! C'est ta journée pleine de cadeaux ! Et on commence par ta carte : elle t'offre un super-pouvoir !
 - `fete-pere-noel` : Ho ! Ho ! Ho ! Joyeux Noël, les enfants ! Avez-vous été gentils avec Riko ?
 
 ## fin (5)
@@ -2017,3 +2024,19 @@
 - `avatar-douce-karate` (7 voix) : Hi-ya ! Karaté !
 - `avatar-douce-equilibre` (7 voix) : Je tiens en équilibre.
 - `avatar-douce-elephant` (7 voix) : Pouêt ! Un éléphant !
+
+## anniversaire (8)
+
+- `anniversaire-grandi` : Voici ton super-pouvoir ! Et regarde… ton personnage a grandi !
+- `anniversaire-date` : Quel jour est ton anniversaire ? Demande à un adulte !
+- `anniversaire-cp` : La bougie bouclier ! Elle te protège.
+- `anniversaire-ce1` : Le ballon géant ! Tu gagnes les égalités.
+- `anniversaire-ce2` : L'arc-en-ciel surprise ! Il échange les forces.
+- `anniversaire-cm1` : Le gâteau double ! Ta victoire compte deux fois.
+- `anniversaire-cm2` : L'étoile des vœux ! Elle veille sur toi.
+- `anniversaire-sixieme` : La couronne de lumière ! Ta victoire compte double.
+
+## saison (2)
+
+- `saison-bilan` : La saison est finie ! Regarde tout ce que tu as réussi.
+- `saison-objectifs` : Voici tes trois objectifs de la saison. Réussis-les, et ta carte passera du bronze à l'argent, puis à l'or !

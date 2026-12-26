@@ -1,7 +1,10 @@
+import 'anniversaire.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'saisons.dart';
 
 /// Étoiles gagnées par activité (0 à 3), gardées sur l'appareil uniquement.
 /// Aucune donnée ne quitte le téléphone : pas de compte, pas de serveur.
@@ -207,6 +210,7 @@ class Progres extends ChangeNotifier {
     final debut = cleJour(DateTime(m.year, m.month, m.day - 27));
     final l = {for (final e in journal) if (e.compareTo(debut) >= 0) e}..add('$_aujourdhui|$fait');
     await _prefs.setStringList(cle('journal_v1'), l.toList());
+    await noterSaison(fait);
   }
 
   /// Le défi tiré pour aujourd'hui (leçon, jeu), s'il l'a déjà été.
@@ -243,7 +247,7 @@ class Progres extends ChangeNotifier {
   }
 
   Future<void> toutEffacer() async {
-    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'scolarite_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1']) {
+    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1', 'devoirs_v1', 'ultras_v1', 'duels_v1', 'niveau_scolaire_v1', 'scolarite_v1', 'coop_v1', 'parcours_jour_v1', 'atelier_pratique_v1', ...SaisonsDeRiko.cles, ...AnniversaireDeRiko.cles]) {
       await _prefs.remove(cle(c));
     }
     await _prefs.remove(cle(_cleJeux));

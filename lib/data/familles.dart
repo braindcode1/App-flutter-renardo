@@ -8,7 +8,7 @@ import 'cartes.dart';
 import 'contenu.dart';
 import 'devoirs.dart';
 import 'monde.dart';
-import 'noel.dart';
+import 'saisons.dart';
 import 'perfection.dart';
 import 'progres.dart';
 
@@ -310,7 +310,7 @@ class Duel {
     final familles = FamilleCartes.toutes(album);
     magies = CarteMagique.toutes(album, familles).where((m) => m.gagnee).toList();
     supreme = album.progres.finVue;
-    noel = album.progres.carteNoel;
+    noel = album.progres.carteDeDuel;
     cachees = album.progres.cartesCachees.length;
     final mesFamilles = [for (final f in familles) if (f.gagnees.isNotEmpty) f];
     final amis = {for (final f in mesFamilles) if (f.gagnees.contains(Membre.animal)) (Album.catalogue['${f.num}'] as Map)['fiche'] as String};
@@ -342,8 +342,8 @@ class Duel {
 
   /// Avec la carte suprême, la carte magique se joue à chaque manche.
   late final bool supreme;
-  /// La carte de Noël de Riko, si l'enfant l'a ouverte : une fois par duel, à la place de la carte magique.
-  late final PouvoirNoel? noel;
+  /// La carte de Noël ou de la saison, si l'enfant l'a ouverte : une fois par duel, à la place de la carte magique.
+  late final PouvoirCarte? noel;
   bool noelJoue = false;
   bool get noelPret => noel != null && !noelJoue;
 

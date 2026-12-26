@@ -131,7 +131,7 @@ class SceneRenardeau extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ValueListenableBuilder(valueListenable: Equipe.guide, builder: (context, guide, _) => _SuitLaTenue(perso: perso ?? guide, controleur: controleur, child: ValueListenableBuilder(valueListenable: Equipe.classeAvatar, builder: (context, classe, _) => _scene(guide, classe))));
 
-  Widget _scene(String guide, int classe) => _SuitLeDoigt(
+  Widget _scene(String guide, num classe) => _SuitLeDoigt(
         controleur: controleur,
         child: SceneWeb(
           key: ValueKey(Equipe.de(perso ?? guide) is Eleve ? "${perso ?? guide}-$classe" : perso ?? guide), // un autre personnage : une nouvelle scène

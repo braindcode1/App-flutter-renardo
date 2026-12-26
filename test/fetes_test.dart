@@ -20,12 +20,18 @@ import 'package:renardeau/data/devoirs.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/app/rappels.dart';
 import 'package:renardeau/data/familles.dart';
+import 'package:renardeau/data/anniversaire.dart';
 import 'package:renardeau/data/fetes.dart';
+import 'package:renardeau/data/personnages.dart';
+import 'package:renardeau/data/saisons.dart';
 import 'package:renardeau/data/noel.dart';
 import 'package:renardeau/data/passage.dart';
 import 'package:renardeau/data/perfection.dart';
 import 'package:renardeau/ecrans/carnets.dart';
+import 'package:renardeau/ecrans/anniversaire.dart';
 import 'package:renardeau/ecrans/cahier.dart';
+import 'package:renardeau/ecrans/saison.dart';
+import 'package:renardeau/ecrans/theme_fete.dart';
 import 'package:renardeau/ecrans/fetes.dart';
 import 'package:renardeau/ecrans/jeu_cartes.dart';
 import 'package:renardeau/ecrans/noel.dart';
@@ -116,7 +122,8 @@ void main() {
     expect(Calendrier.rentree(2027), DateTime(2027, 9, 2));
     for (var a = 2026; a < 2045; a++) {
       for (final (i, f) in Fete.values.indexed) {
-        for (final g in Fete.values.skip(i + 1)) {
+        // les saisons remplissent les jours sans fête ; l'anniversaire tombe n'importe quand
+        for (final g in Fete.values.skip(i + 1).where((g) => !g.saison && !f.saison && f != Fete.anniversaire)) {
           final (a1, b1) = f.periode(a);
           final (a2, b2) = g.periode(a);
           expect(b1.isBefore(a2) || b2.isBefore(a1), isTrue, reason: '$f et $g en $a');
@@ -131,13 +138,13 @@ void main() {
     Progres.maintenant = () => DateTime(2026, 12, 10, 9);
     expect(p.feteDuJour, Fete.noel);
     await p.allumerFete(Fete.noel, false);
-    expect(p.feteDuJour, isNull);
+    expect(p.feteDuJour, Fete.automne, reason: 'la saison reste');
     expect(p.carteNoelAOuvrir, isFalse);
     Fetes.apercu.value = Fete.paques;
     expect(p.feteDuJour, Fete.paques);
     Fetes.apercu.value = null;
     Progres.maintenant = () => DateTime(2027, 2, 10);
-    expect(p.feteDuJour, isNull);
+    expect(p.feteDuJour, Fete.hiver);
   });
 
   test('la carte de Noël s\'ouvre le 25, une fois par an, avec le pouvoir de la classe', () async {
@@ -201,17 +208,20 @@ void main() {
     expect(Rappels.programmeNoel(p, d), isEmpty);
   });
 
-  testWidgets('l\'accueil se déguise : huit fêtes, sur trois tailles d\'écran', (t) async {
+  testWidgets('l\'accueil se déguise à chaque fête et à chaque saison, sur trois tailles d\'écran', (t) async {
     for (final f in Fete.values) {
       final p = await enfant();
-      final j = f.jour(2027);
+      if (f == Fete.anniversaire) await p.changerNaissance('', (mois: 4, jour: 14));
+      final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 12)) : f.jour(2027);
       Progres.maintenant = () => DateTime(j.year, j.month, j.day, 10);
       for (final (nom, taille) in const [('', Size(412, 915)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
         ecran(t, taille);
         await t.pumpWidget(RepaintBoundary(key: cadre, child: RenardeauApp(key: UniqueKey(), contenu: contenu, progres: p)));
         await t.pump(const Duration(milliseconds: 400));
         await t.pump(const Duration(milliseconds: 400));
-        expect(find.byKey(Key('banniere-${f.name}')), findsOneWidget);
+        expect(p.feteDuJour, f);
+        expect(find.byKey(Key('banniere-${f.name}')), f.saison ? findsNothing : findsOneWidget);
+        expect(find.byKey(const Key('ma-saison-accueil')), findsOneWidget);
         expect(t.takeException(), isNull, reason: '$f $taille');
         if (nom != '-petit') await photo(t, 'fete-${f.name}$nom');
       }
@@ -219,13 +229,33 @@ void main() {
     await t.pumpWidget(const SizedBox());
   });
 
-  testWidgets('sans fête, l\'accueil est comme avant', (t) async {
+  testWidgets('sans fête, pas de grande bannière : juste la saison, et la question de l\'anniversaire', (t) async {
     ecran(t);
     Progres.maintenant = () => DateTime(2027, 2, 10);
     final p = await enfant();
     await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
     await t.pump(const Duration(milliseconds: 400));
     expect(find.byWidgetPredicate((w) => w.key.toString().contains('banniere')), findsNothing);
+    expect(find.byKey(const Key('ma-saison-accueil')), findsOneWidget);
+    await t.ensureVisible(find.byKey(const Key('dire-anniversaire')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('dire-anniversaire')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('mois-2')));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('jour-29')), findsOneWidget);
+    expect(find.byKey(const Key('jour-30')), findsNothing);
+    await t.ensureVisible(find.byKey(const Key('jour-10')));
+    await t.tap(find.byKey(const Key('jour-10')));
+    await t.pumpAndSettle();
+    await t.ensureVisible(find.byKey(const Key('date-choisie')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('date-choisie')));
+    await t.pumpAndSettle();
+    expect(p.naissance, (mois: 2, jour: 10));
+    expect(find.byKey(const Key('dire-anniversaire')), findsNothing);
+    expect(find.byKey(const Key('banniere-anniversaire')), findsOneWidget, reason: 'c\'est aujourd\'hui');
+    await t.pumpWidget(const SizedBox());
   });
 
   testWidgets('Parents : allumer, éteindre, voir un aperçu', (t) async {
@@ -405,5 +435,239 @@ void main() {
     expect(t.takeException(), isNull);
     await photo(t, 'cahier-parents');
     await t.pumpWidget(const SizedBox());
+  });
+
+  test('l\'anniversaire : du jour J à la veille du thème suivant ; le personnage remplace Riko, la carte le fait grandir', () async {
+    final p = await enfant();
+    await p.changerNaissance('', (mois: 11, jour: 20));
+    Progres.maintenant = () => DateTime(2026, 11, 19, 12);
+    Equipe.lire(p);
+    expect((p.feteDuJour, Equipe.guide.value, p.carteFeteAOuvrir(Fete.anniversaire)), (Fete.automne, 'riko', false));
+    Progres.maintenant = () => DateTime(2026, 11, 20, 12);
+    Equipe.lire(p);
+    expect((p.feteDuJour, p.themeAVoir, p.carteFeteAOuvrir(Fete.anniversaire)), (Fete.anniversaire, Fete.anniversaire, true));
+    expect(Equipe.estEleve(Equipe.guide.value), isTrue, reason: 'l\'enfant est à la place de Riko');
+    final avant = Equipe.classeAvatar.value;
+    final c = await p.ouvrirCarteDeClasse(Fete.anniversaire, 'lina');
+    expect((c.pouvoir, c.eleve), (PouvoirAnniversaire.ce2, 'lina'));
+    expect((p.carteDe(Fete.anniversaire)?.eleve, p.carteDeDuel?.nom), ('lina', PouvoirAnniversaire.ce2.nom));
+    Equipe.lire(p);
+    expect(Equipe.classeAvatar.value, avant + .5);
+    Progres.maintenant = () => DateTime(2026, 11, 30, 12);
+    expect(p.feteDuJour, Fete.anniversaire, reason: 'jusqu\'au prochain thème');
+    Progres.maintenant = () => DateTime(2026, 12, 2, 12);
+    Equipe.lire(p);
+    expect((p.feteDuJour, Equipe.guide.value), (Fete.noel, 'riko'));
+    for (final x in PouvoirAnniversaire.values) {
+      expect(File(x.image).existsSync() && File('assets/voix/${x.clip}.mp3').existsSync(), isTrue, reason: x.name);
+    }
+    for (final v in const ['saison-bilan', 'saison-objectifs', 'fete-carte', 'anniversaire-grandi', 'anniversaire-date']) {
+      expect(File('assets/voix/$v.mp3').existsSync(), isTrue, reason: v);
+    }
+    // Né un 29 février : fêté le 28 les autres années.
+    await p.changerNaissance('', (mois: 2, jour: 29));
+    Progres.maintenant = () => DateTime(2027, 2, 28, 12);
+    expect(p.feteDuJour, Fete.anniversaire);
+  });
+
+  test('la saison : trois objectifs, la carte monte de métal, puis le bilan au changement', () async {
+    Progres.maintenant = () => DateTime(2026, 7, 10, 12);
+    final p = await enfant();
+    Progres.maintenant = () => DateTime(2027, 1, 20, 12);
+    final s = p.saison;
+    expect((s.fete, p.carteSaisonAOuvrir(s)), (Fete.hiver, false));
+    for (var i = 0; i < ObjectifSaison.jeux.but; i++) {
+      await p.noterSaison('jeu:test$i');
+    }
+    expect(p.bilanDe(s).reussis, 1);
+    expect(p.carteSaisonAOuvrir(s), isTrue);
+    expect((await p.ouvrirCarteFete(s.fete, s.annee)).metal, Metal.bronze);
+    expect(p.carteSaisonAOuvrir(s), isFalse);
+    Progres.maintenant = () => s.suivante.debut.add(const Duration(hours: 12));
+    expect(p.bilanAVoir?.id, s.id);
+    expect(p.bilanDe(s).reussis, 1, reason: 'le bilan garde tout');
+    await p.voirBilan(p.bilanAVoir!);
+    expect(p.bilanAVoir, isNull);
+  });
+
+  testWidgets('chaque thème a son ouverture, sa carte ou ses objectifs', (t) async {
+    for (final f in Fete.values.where((f) => f != Fete.noel && f != Fete.anniversaire && f != Fete.rentree)) {
+      for (final (nom, taille) in const [('', Size(412, 915)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
+        final p = await enfant();
+        final j = f.saison ? f.periode(2027).$1.add(const Duration(days: 12)) : f.jour(2027);
+        Progres.maintenant = () => DateTime(j.year, j.month, j.day, 10);
+        expect((p.feteDuJour, p.themeAVoir), (f, f));
+        ecran(t, taille);
+        var fini = false;
+        await t.pumpWidget(page(EcranTheme(progres: p, fete: f, onFini: () => fini = true)));
+        await t.pump(const Duration(milliseconds: 600));
+        expect(t.takeException(), isNull, reason: '$f $taille');
+        if (nom.isEmpty || f == Fete.nouvelAn) await photo(t, 'theme-${f.name}$nom-1');
+        await t.tap(find.byKey(const Key('theme-suite')));
+        await t.pumpAndSettle();
+        if (!f.saison) {
+          if (nom.isEmpty && f == Fete.nouvelAn) await photo(t, 'theme-${f.name}-2');
+          await t.tap(find.byKey(const Key('carte-a-ouvrir')));
+          await t.pumpAndSettle();
+          expect(p.carteDe(f), isNotNull, reason: f.name);
+        }
+        expect(t.takeException(), isNull, reason: '$f $taille');
+        if (nom.isEmpty) await photo(t, 'theme-${f.name}-3');
+        await t.tap(find.byKey(const Key('theme-fini')));
+        expect(fini, isTrue);
+      }
+    }
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('le spectacle d\'anniversaire : la chanson, le cadeau, la carte de chaque classe, le personnage grandit', (t) async {
+    for (final (n, taille) in [for (final n in NiveauScolaire.values) (n, const Size(412, 915)), (NiveauScolaire.ce2, const Size(320, 568)), (NiveauScolaire.ce2, const Size(1180, 820))]) {
+      final petit = taille.width == 412 ? '' : '-${taille.width.round()}', photos = n == NiveauScolaire.ce2;
+      Progres.maintenant = () => DateTime(2027, 4, 14, 10);
+      final p = await enfant(const {}, n);
+      await p.changerNaissance('', (mois: 4, jour: 14));
+      ecran(t, taille);
+      await t.runAsync(() => Chanson.de(Fete.anniversaire));
+      var fini = false;
+      await t.pumpWidget(page(EcranAnniversaire(progres: p, onFini: () => fini = true)));
+      await t.pump(const Duration(milliseconds: 600));
+      if (photos) await photo(t, 'anniv$petit-1');
+      await t.tap(find.byKey(const Key('anniversaire-chanson')));
+      await t.pump();
+      await t.pump(const Duration(milliseconds: 100));
+      expect(t.takeException(), isNull, reason: '$n $taille');
+      await t.pump(const Duration(seconds: 26));
+      if (photos) await photo(t, 'anniv$petit-2');
+      await t.tap(find.byKey(const Key('passer-chanson')));
+      await t.pumpAndSettle();
+      if (photos) await photo(t, 'anniv$petit-3');
+      await t.tap(find.byKey(const Key('carte-a-ouvrir')));
+      await t.pumpAndSettle();
+      expect(p.carteDe(Fete.anniversaire)?.pouvoir, PouvoirAnniversaire.de(n));
+      expect(t.takeException(), isNull, reason: '$n $taille');
+      await photo(t, 'anniv$petit-4-${n.name}');
+      await t.tap(find.byKey(const Key('anniversaire-grandir')));
+      await t.pumpAndSettle();
+      if (photos) await photo(t, 'anniv$petit-5');
+      expect(t.takeException(), isNull, reason: '$n $taille');
+      await t.tap(find.byKey(const Key('anniversaire-fini')));
+      expect(fini, isTrue);
+      await t.pumpWidget(const SizedBox());
+    }
+  });
+
+  testWidgets('la rentrée : le thème, la carte de chaque classe et son pouvoir, le personnage a grandi', (t) async {
+    for (final (n, taille) in [for (final n in NiveauScolaire.values) (n, const Size(412, 915)), (NiveauScolaire.ce2, const Size(320, 568)), (NiveauScolaire.ce2, const Size(1180, 820))]) {
+      final petit = taille.width == 412 ? '' : '-${taille.width.round()}', photos = n == NiveauScolaire.ce2;
+      Progres.maintenant = () => DateTime(2027, 9, 2, 10);
+      final p = await enfant(const {}, n);
+      expect((p.feteDuJour, p.themeAVoir, p.carteFeteAOuvrir(Fete.rentree)), (Fete.rentree, Fete.rentree, true));
+      ecran(t, taille);
+      if (Chanson.existe(Fete.rentree)) await t.runAsync(() => Chanson.de(Fete.rentree));
+      var fini = false;
+      await t.pumpWidget(page(EcranTheme.pour(Fete.rentree, p, () => fini = true)));
+      await t.pump(const Duration(milliseconds: 600));
+      if (photos) await photo(t, 'rentree$petit-1');
+      if (Chanson.existe(Fete.rentree)) {
+        await t.tap(find.byKey(const Key('anniversaire-chanson')));
+        await t.pump(const Duration(seconds: 1));
+        await t.tap(find.byKey(const Key('passer-chanson')));
+      } else {
+        await t.tap(find.byKey(const Key('anniversaire-suite')));
+      }
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('carte-a-ouvrir')));
+      await t.pumpAndSettle();
+      final c = p.carteDe(Fete.rentree)!;
+      expect((c.pouvoir, c.eleve == null, File(c.pouvoir!.image).existsSync()), (PouvoirRentree.de(n), false, true));
+      expect((p.carteDeDuel?.nom, p.carteDeDuel?.etiquette), (PouvoirRentree.de(n).nom, 'Carte de la rentrée'), reason: 'elle se joue dans les duels');
+      expect(t.takeException(), isNull, reason: '$n $taille');
+      await photo(t, 'rentree$petit-4-${n.name}');
+      await t.tap(find.byKey(const Key('anniversaire-grandir')));
+      await t.pumpAndSettle();
+      if (photos) await photo(t, 'rentree$petit-5');
+      expect(t.takeException(), isNull, reason: '$n $taille');
+      expect(p.bonusCroissance, 0, reason: 'sa classe l\'a déjà fait grandir');
+      await t.tap(find.byKey(const Key('anniversaire-fini')));
+      expect(fini, isTrue);
+      await t.pumpWidget(const SizedBox());
+    }
+  });
+
+  testWidgets('« Ma saison » et le bilan', (t) async {
+    for (final (nom, taille) in const [('', Size(412, 2300)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
+      ecran(t, taille);
+      Progres.maintenant = () => DateTime(2027, 1, 1, 12);
+      final p = await enfant();
+      await p.ouvrirCarteFete(Fete.nouvelAn, Fete.nouvelAn.edition(Progres.maintenant())!);
+      Progres.maintenant = () => DateTime(2027, 1, 20, 12);
+      for (var i = 0; i < ObjectifSaison.jeux.but; i++) {
+        await p.noterSaison('jeu:test$i');
+      }
+      for (var i = 0; i < 9; i++) {
+        await p.noterSaison('lecon:$i');
+      }
+      final s = p.saison;
+      await p.ouvrirCarteFete(s.fete, s.annee);
+      await t.pumpWidget(page(EcranSaison(progres: p)));
+      await t.pumpAndSettle();
+      expect(t.takeException(), isNull, reason: '$taille');
+      if (nom.isEmpty) await photo(t, 'ma-saison');
+      Progres.maintenant = () => s.suivante.debut.add(const Duration(hours: 12));
+      var fini = false;
+      await t.pumpWidget(page(EcranSaison(progres: p, finie: p.bilanAVoir, onFini: () => fini = true)));
+      await t.pumpAndSettle();
+      if (nom.isEmpty) await photo(t, 'bilan-saison');
+      await t.scrollUntilVisible(find.byKey(const Key('bilan-fini')), 200, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
+      expect(t.takeException(), isNull, reason: '$taille');
+      await t.tap(find.byKey(const Key('bilan-fini')));
+      expect(fini, isTrue);
+    }
+    await t.pumpWidget(const SizedBox());
+  });
+
+  test('chaque fête a sa musique, et elle ne remplace que celle de l\'accueil', () async {
+    for (final f in Fete.values) {
+      final m = File('assets/${f.musique}');
+      expect(m.existsSync(), isTrue, reason: f.name);
+      expect(m.lengthSync(), inInclusiveRange(150000, 600000), reason: f.name);
+    }
+    final m = Musique.instance;
+    addTearDown(() async {
+      await m.habiller(null);
+      await m.changer(Musique.accueil);
+    });
+    await m.changer(Musique.accueil);
+    await m.habiller(Fete.noel.musique);
+    expect(m.entendue, 'musique/fetes/noel.mp3');
+    await m.changer('musique/reflexion.mp3');
+    expect(m.entendue, 'musique/reflexion.mp3'); // un jeu garde sa boucle
+    await m.changer(null);
+    expect(m.entendue, isNull); // un clip : silence
+    await m.changer(Musique.accueil);
+    await m.habiller(null);
+    expect(m.entendue, Musique.accueil);
+  });
+
+  testWidgets('la musique de l\'application suit la date, les réglages et l\'aperçu', (t) async {
+    ecran(t);
+    addTearDown(() => Musique.instance.habiller(null));
+    Progres.maintenant = () => DateTime(2027, 3, 28, 10); // Pâques
+    final p = await enfant();
+    await t.pumpWidget(MaterialApp(home: Demarrage(contenu: contenu, progres: p)));
+    await t.pump();
+    expect(Musique.instance.theme, Fete.paques.musique);
+    await p.allumerFete(Fete.paques, false);
+    await t.pump();
+    expect(Musique.instance.theme, isNull);
+    Fetes.apercu.value = Fete.noel;
+    await t.pump();
+    expect(Musique.instance.theme, Fete.noel.musique);
+    Fetes.apercu.value = null;
+    await t.pump();
+    expect(Musique.instance.theme, isNull);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 1));
   });
 }

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -6,6 +8,7 @@ import 'app/theme.dart';
 import 'widgets/controle_overlay.dart';
 import 'data/cartes.dart';
 import 'data/contenu.dart';
+import 'data/fetes.dart';
 import 'data/kits.dart';
 import 'data/monde.dart';
 import 'data/controle_parental.dart';
@@ -24,10 +27,13 @@ import 'ecrans/scolarite.dart';
 import 'ecrans/visite.dart';
 import 'widgets/decor_fete.dart';
 import 'widgets/sons.dart';
+import 'ecrans/saison.dart';
+import 'ecrans/theme_fete.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
 import 'data/devoirs.dart';
 import 'data/personnages.dart';
+import 'data/saisons.dart';
 
 /// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
 final clefNavigation = GlobalKey<NavigatorState>();
@@ -90,15 +96,35 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   bool noelVu = false;
   bool get noel => !noelVu && Voix.disponible && (widget.progres.spectacleNoelAVoir || widget.progres.carteNoelAOuvrir);
 
+  /// Le bilan de la saison finie, ou l'ouverture du thème du jour : un seul à chaque ouverture, une fois par an et par enfant.
+  /// Pas avant la visite guidée d'un nouvel enfant.
+  bool themeVu = false;
+  bool get _peutOuvrir => !themeVu && !noelVu && Voix.disponible && !widget.progres.visite;
+
   @override
   void initState() {
     super.initState();
+    Fetes.apercu.addListener(_deguiser);
     WidgetsBinding.instance.addObserver(this);
+    _habit.addListener(_habiller);
+    _habiller();
     if (widget.progres.musique) Musique.instance.jouer();
+  }
+
+  /// L'aperçu de l'anniversaire, ou un nouveau jour : le personnage de l'enfant prend la place de Riko, ou la rend.
+  void _deguiser() => Equipe.lire(widget.progres);
+
+  /// La musique suit la fête du jour, les réglages des parents et leur « Aperçu ».
+  late final _habit = Listenable.merge([widget.progres, Fetes.apercu]);
+  void _habiller() {
+    final m = widget.progres.feteDuJour?.musique;
+    if (m != Musique.instance.theme) unawaited(Musique.instance.habiller(m));
   }
 
   @override
   void dispose() {
+    _habit.removeListener(_habiller);
+    Fetes.apercu.removeListener(_deguiser);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -107,6 +133,8 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
+      _deguiser();
+      _habiller(); // le jour a peut-être changé
       if (widget.progres.musique && !ControleParental(widget.progres).limiteAtteinte) Musique.instance.jouer();
     } else {
       Musique.instance.arreter();
@@ -153,6 +181,21 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
                       if (mounted) setState(() => noelVu = true);
                     },
                   )
+                : _peutOuvrir && widget.progres.bilanAVoir != null
+                ? EcranSaison(
+                    key: const ValueKey('bilan'),
+                    progres: widget.progres,
+                    finie: widget.progres.bilanAVoir,
+                    onFini: () async {
+                      if (widget.progres.bilanAVoir case final s?) await widget.progres.voirBilan(s);
+                      if (mounted) setState(() {});
+                    },
+                  )
+                : _peutOuvrir && widget.progres.themeAVoir != null
+                ? EcranTheme.pour(widget.progres.themeAVoir!, widget.progres, () async {
+                    if (widget.progres.feteDuJour case final f?) await widget.progres.voirTheme(f);
+                    if (mounted) setState(() => themeVu = true);
+                  }, key: const ValueKey('theme'))
                 : Coquille(key: const ValueKey('app'), contenu: widget.contenu, progres: widget.progres, ongletInitial: widget.ongletInitial),
       );
 }

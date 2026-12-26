@@ -4,11 +4,13 @@ import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/controle_parental.dart';
+import '../data/anniversaire.dart';
 import '../data/profils.dart';
 import '../data/progres.dart';
 import '../data/scolarite.dart';
 import '../widgets/communs.dart';
 import '../widgets/saisie_code.dart';
+import 'anniversaire.dart';
 import 'scolarite.dart';
 
 /// Le portrait d'un enfant : une image officielle de Renardeau dans sa couleur.
@@ -144,6 +146,13 @@ class EcranEnfants extends StatelessWidget {
                           (final n?, final s?) => '${n.libelle} fini : passer en ${s.nom} ?',
                         }),
                         onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranScolarite(contenu: contenu, progres: progres, id: p.id))),
+                      ),
+                      TextButton.icon(
+                        key: Key('anniversaire-${p.rang}'),
+                        style: TextButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 6)),
+                        icon: const Icon(Icons.cake_rounded, size: 20),
+                        label: Text(switch (progres.naissanceDe(p.id)) { final n? => 'Anniversaire : ${dateAnniversaire(n)}', null => 'Ajouter son anniversaire' }),
+                        onPressed: () => demanderAnniversaire(context, progres, profil: p.id),
                       ),
                     ]),
                   ),

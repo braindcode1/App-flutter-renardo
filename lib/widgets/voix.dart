@@ -232,8 +232,8 @@ class Voix extends ChangeNotifier {
   }
 }
 
-/// La musique de fond : des boucles incluses dans l'application, une douce pour l'accueil et les leçons, et une par
-/// ambiance de jeu ([changer]). Elle baisse quand Renardeau parle, et se coupe dans l'espace Parents et quand
+/// La musique de fond : des boucles incluses dans l'application, une douce pour l'accueil et les leçons (celle du
+/// [theme] les jours de fête : grelots à Noël…), et une par ambiance de jeu ([changer]). Elle baisse quand Renardeau parle, et se coupe dans l'espace Parents et quand
 /// l'application passe à l'arrière-plan.
 class Musique {
   Musique._();
@@ -251,6 +251,17 @@ class Musique {
   /// La boucle choisie (relative à `assets/`), ou null : silence.
   String? get piste => _piste;
   String? _piste = accueil;
+
+  /// La boucle de la fête du jour (assets/musique/fetes/) : elle remplace celle de l'accueil, jamais celle d'un jeu.
+  String? get theme => _theme;
+  String? _theme;
+  Future<void> habiller(String? theme) {
+    _theme = theme;
+    return _appliquer();
+  }
+
+  /// Ce qu'on entend vraiment : la boucle choisie, habillée par la fête.
+  String? get entendue => _piste == accueil ? _theme ?? accueil : _piste;
 
   Future<void> jouer() {
     _voulue = true;
@@ -271,14 +282,14 @@ class Musique {
   /// Un changement à la fois : ouvrir puis fermer un jeu très vite ne laisse jamais la mauvaise boucle.
   Future<void> _appliquer() => _file = _file.then((_) => _faire());
 
-  double get _niveau => Voix.instance.enCours != null && !Voix.instance.enPause ? volumeVoix : (_enCours == accueil ? volume : volumeJeu);
+  double get _niveau => Voix.instance.enCours != null && !Voix.instance.enPause ? volumeVoix : (_piste == accueil ? volume : volumeJeu);
 
   void _suivreLaVoix() {
     if (_enCours != null) _lecteur?.setVolume(_niveau).ignore();
   }
 
   Future<void> _faire() async {
-    final cible = _voulue && Voix.disponible ? _piste : null;
+    final cible = _voulue && Voix.disponible ? entendue : null;
     if (cible == _enCours) return;
     try {
       if (_lecteur == null) {
