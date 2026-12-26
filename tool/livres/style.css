@@ -190,3 +190,4 @@ ol.et b{font-family:Baloo;color:var(--c)}
 .saga .act:not(.zoom){align-items:flex-start;overflow:hidden}.saga .act:not(.zoom) img{height:122%;max-height:none;max-width:52%;object-position:top}
 .ill>.fond{transform:scale(1.05)}.txt .t{font-size:1.3em}
 .grand .ill .act{inset:70px 30px 0}
+.saga .bande .dit{max-height:100%;overflow:hidden}

@@ -4,7 +4,6 @@ from pages import *
 S = TRAVAIL / 'essai'
 S.mkdir(exist_ok=True)
 L = {l['id']: l for l in lire(ICI / 'livres.json')}
-L['saga-12'] = dict(id='saga-12', cat='saga', age='7', genre='saga', src=0, titre='Le trône de cailloux', resume='', persos=[], lecons=[50, 46, 47, 53, 49])
 t = []
 for i in sys.argv[1:]:
     pg = fabrique(L[i])

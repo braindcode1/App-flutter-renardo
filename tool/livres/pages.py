@@ -15,7 +15,7 @@ ELEVES = {'Lina', 'Noé', 'Sofia'}
 
 def esp(t):
     """Espaces insécables du français : pas de « ! » tout seul en début de ligne."""
-    t = re.sub(r' ([!?;:»])', '\u00a0\\1', re.sub('</?[bi]>', '', str(t)).replace('\u202f', '\u00a0'))
+    t = re.sub(r' ([!?;:»])', '\u00a0\\1', re.sub('</?[bi]>', '', str(t)).replace('Renardeau', 'Riko').replace('\u202f', '\u00a0'))
     return re.sub(r'« ', '«\u00a0', t).replace("'", '’')
 
 
@@ -263,7 +263,9 @@ def album(l, e):
 
 
 def question_serie(e):
-    q = MISSIONS[e['id']]['q']
+    q = MISSIONS[e['id']].get('q')
+    if not q:
+        return 'Et toi, qu’aurais-tu fait ?'
     return f'Vrai ou faux ? {q[1]}\n(C’est {"vrai" if q[2] else "faux"} !)'
 
 
@@ -323,7 +325,7 @@ DECOR_MAT = {'geographie': 'decor-montagne.jpg', 'biologie': 'decor-foret-printe
              'art': 'decor-musee.jpg', 'maths': 'decor-ecole-foret.jpg', 'francais': 'decor-bibliotheque.jpg', 'anglais': 'decor-ville.jpg', 'espagnol': 'decor-marche.jpg', 'langues': 'decor-scene-fete.jpg', 'cultures': 'decor-scene-fete.jpg', 'sport': 'decor-jardin-fleurs.jpg', 'emc': 'decor-ville.jpg'}
 PROFS = {x['matiere']: x['id'] for x in lire(SITE / 'src/data/equipe.json') if x.get('matiere') and x['id'] in POSES}
 GAMINS = ['adam', 'awa', 'aya', 'chloe', 'emma', 'fatou', 'hugo', 'ibrahim', 'ines', 'jade', 'kenji', 'leo', 'lina', 'lucas', 'lucia', 'malik', 'mei', 'nathan', 'noe', 'priya', 'rayan', 'samuel', 'sofia', 'tom', 'zoe']
-JOLIS = dict(zip(GAMINS, 'Adam Awa Aya Chloé Emma Fatou Hugo Ibrahim Inès Jade Kenji Léo Lina Lucas Lucia Malik Mei Nathan Noé Priya Rayan Samuel Sofia Tom Zoé'.split()))
+JOLIS = dict(zip(GAMINS, 'Adam Awa Aya Chloé Emma Fatou Hugo Ibrahim Inès Jade Kenji Léo Lina Lucas Lucia Malik Mei Nathan Noé Priya Rayan Samuel Sofia Tom Zoé'.split()), yuki='Yuki', arjun='Arjun', wei='Wei')
 OUVERTURES = ['{e} a trouvé une question dans sa poche. Elle était un peu froissée. « {t} », disait-elle.', 'Ce matin-là, {e} arriva la première idée sous le bras : « {t} ». Il ne restait plus qu’à la déplier.',
               'Il pleuvait. {e} regardait les gouttes et pensait à une seule chose : « {t} ».', 'Au fond du cartable de {e}, il y avait un goûter, un caillou, et ce titre : « {t} ».',
               '{e} pose toujours trois questions avant le petit-déjeuner. Voici la troisième : « {t} ».', 'Le tableau était vide. {e} y écrivit un titre, juste pour voir : « {t} ».',
@@ -442,14 +444,11 @@ CARTES_VF = RESS['cartes']
 ALCOOL = re.compile(r'vin\b|bière|rhum|cognac|calvados|whisky|vodka|liqueur|champagne|cidre|kirsch|marsala|porto', re.I)
 
 
-def carte_metier(rx, pris):
+def carte_metier(rx, pris, k=0):
     r = re.compile(rx, re.I)
     c = [x for x in CARTES_VF if x.get('metier') and r.search(x['metier']) and x['slug'] not in pris and not ALCOOL.search(x['ingredient'] + x['nom']) and vf(x['slug'])]
     c.sort(key=lambda x: (not re.match(r'(légume|fruit)', x['famille']), x['slug']))
-    return c[0] if c else None
-
-
-PRIS_M = set()
+    return c[k % min(len(c), 3)] if c else None
 
 
 def metier(l):
@@ -457,8 +456,9 @@ def metier(l):
     a, rnd = RANG[l['age']], random.Random(l['id'])
     gens = []
     for rx, ph in g['gens']:
-        c = carte_metier(rx, PRIS_M) or carte_metier(rx, {x['slug'] for x, _ in gens})
-        PRIS_M.add(c['slug'])
+        c = carte_metier(rx, {x['slug'] for x, _ in gens}, l['src'])
+        if not c:  # le seul personnage de ce métier est déjà dans le livre
+            continue
         gens.append((c, ph))
     l['persos'] = [c['nom'] for c, _ in gens]
     r = [couverture(l, image=vf(gens[0][0]['slug']), contient=True)]

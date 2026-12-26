@@ -21,7 +21,6 @@ def livre(i):
 if __name__ == '__main__':
     ids = sys.argv[1:]
     L = {l['id']: l for l in lire(ICI / 'livres.json')}
-    L['saga-12'] = dict(titre='Le trône de cailloux', cat='saga', age='7')
     with ProcessPoolExecutor() as ex:
         P_ = list(ex.map(livre, ids))
     cats = {c[0]: c[1] for c in CATS}

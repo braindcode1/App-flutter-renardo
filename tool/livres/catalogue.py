@@ -304,9 +304,15 @@ if __name__ == '__main__':
     for l in LIVRES:
         if l['id'] == 'carnets-09':
             l['titre'] = 'Dix bonjours autour du monde'
-    assert len({l['titre'] for l in LIVRES}) == len(LIVRES)
-    assert len(LIVRES) == 50 * (len(CATS) - 1)
-    c = Counter((l['cat'], l['age']) for l in LIVRES)
+    from saga import FAM, SAISONS, lis_saga
+    n = len(LIVRES)
+    for k, e in enumerate(lis_saga()):
+        # la difficulté monte avec les saisons : ce rayon-là n'a pas les huit tranches d'âge
+        LIVRES.append({'id': f'saga-{k + 1:02}', 'cat': 'saga', 'age': ['7', '8', '9', '10', '11+'][e['s'] - 1], 'genre': 'saga', 'src': k, 'titre': e['titre'], 'resume': e['resume'],
+                       'persos': [FAM[h]['nom'] for h in e['heros']] + [e['rival'], 'Riko'], 'lecons': [FAM[h]['num'] for h in e['heros']], 'saison': e['s'], 'episode_saga': e['e']})
+    assert len({l['titre'] for l in LIVRES}) == len(LIVRES), [t for t, v in Counter(l['titre'] for l in LIVRES).items() if v > 1]
+    assert n == 50 * (len(CATS) - 1) and len(LIVRES) == n + 60
+    c = Counter((l['cat'], l['age']) for l in LIVRES if l['cat'] != 'saga')
     assert all(6 <= v <= 7 for v in c.values()) and len(c) == 8 * (len(CATS) - 1)
     t = Counter(l['titre'] for l in LIVRES)
     print('titres en double :', [k for k, v in t.items() if v > 1])

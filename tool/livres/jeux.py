@@ -333,6 +333,8 @@ def nom_couleur(c):
 
 def mosaique(l, rnd, a, i):
     o = outils()
+    if not im(i):
+        return None
     src = Image.open(im(i)).convert('RGBA')
     src = src.crop(src.getbbox())
     n = [9, 10, 13, 15, 17, 19, 21, 23][a]

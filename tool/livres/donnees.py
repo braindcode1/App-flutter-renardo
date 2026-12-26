@@ -92,6 +92,10 @@ def scenes(num):
         im = EX / str(num) / f'{k}.jpg'
         v = dos / 'voix' / f"{s['clip']}.mp3"
         r.append({'titre': s.get('chapitre') or '', 'texte': re.sub(r'\s*\[[^\]]*\]\s*', ' ', re.sub('<[^>]+>', '', s.get('texte') or '')).strip(), 'image': (image_lecon(num) if encadree(str(im)) else str(im)) if im.exists() else None, 'voix': str(v) if v.exists() else None})
+    for s in r:
+        if 'Renardeau' in s['texte']:
+            # l'ancien nom de Riko : le texte est corrigé, et la voix qui le dit n'est pas reprise
+            s.update(texte=s['texte'].replace('Renardeau', 'Riko').replace('sweat bleu', 'sweat vert'), voix=None)
     return r
 
 
