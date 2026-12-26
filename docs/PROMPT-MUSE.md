@@ -9,7 +9,7 @@ mais Google ou une marque peut demander leur retrait. Le mieux est d'avoir un av
 ---
 
 ```text
-Tu pilotes mon navigateur pour préparer la publication de l'application Android « L'école de Riko » sur Google Play.
+Tu pilotes mon navigateur pour préparer puis publier l'application Android « L'école de Riko » sur Google Play.
 Je suis devant l'écran. Package : com.braindcode.renardeau.payant (c'est la version payante, à ne pas confondre avec
 com.braindcode.renardeau, une autre application : n'y touche pas).
 
@@ -17,6 +17,7 @@ RÈGLES
 - Ne tape jamais un mot de passe, un code, un e-mail, un prix ou un moyen de paiement : arrête-toi, je le fais.
 - Ne clique sur aucun bouton qui publie, envoie en examen, déploie, paie ou supprime sans me montrer d'abord ce qui
   va partir et attendre mon « oui » écrit.
+- Ne lance aucune publicité payante et n'active aucune option payante.
 - N'invente rien. Si une question n'est pas prévue ici, ou si la page ne ressemble pas à la description, dis-moi ce
   que tu vois et demande-moi.
 - Ne touche ni aux autres applications, ni aux utilisateurs et autorisations, ni aux paiements du compte.
@@ -29,6 +30,32 @@ Ouvre https://github.com/braindcode1/App-flutter-renardo/releases/tag/payant-lat
 Les textes sont ici (bouton « Raw » pour les copier), sur la branche claude/renardeau-payant :
 https://github.com/braindcode1/App-flutter-renardo/tree/claude/renardeau-payant/play
 (fr-FR/title.txt, fr-FR/short-description.txt, fr-FR/full-description.txt et NOTES-DE-VERSION.txt).
+Télécharge aussi les vidéos (ouvre le lien, puis « Enregistrer la vidéo ») :
+- A. VIDÉO BROCHURE, horizontale, 7 min 30 : https://renardeau-aventure-apprend.lovable.app/presentation-riko/brochure.mp4
+- B. VIDÉO TIKTOK, verticale, 7 min 30 : https://renardeau-aventure-apprend.lovable.app/presentation-riko/presentation.mp4
+- C. RIKO CHAQUE JOUR, verticale, 37 s : https://renardeau-aventure-apprend.lovable.app/presentation-riko/riko-chaque-jour.mp4
+- D. LA BIBLIOTHÈQUE, verticale, 1 min : https://renardeau-aventure-apprend.lovable.app/bibliotheque-riko/presentation.mp4
+
+ÉTAPE 1 BIS : publier les vidéos
+1. YouTube : ouvre https://studio.youtube.com sur la chaîne « L'école de Riko » (@lecolederiko). Vérifie le nom de la chaîne.
+   Mets en ligne A, B, C et D. Visibilité : publique. Aucune limite d'âge. Aucune monétisation ni publicité.
+   Public : YouTube demande si la vidéo est « conçue pour les enfants ». Lis-moi la question, c'est moi qui réponds.
+   Si YouTube signale un droit d'auteur, arrête-toi et montre-le-moi.
+   - A, titre : L'école de Riko : visite complète de l'application (CP à la 6e)
+   - B, titre : L'école de Riko : une journée dans l'application
+   - C, titre : Riko chaque jour : un nouveau sujet chaque matin
+   - D, titre : La bibliothèque de Riko : plus de 1 500 livres pour enfants
+   Description des quatre : « L'école de Riko, l'application pour apprendre en jouant du CP à la 6e : 765 leçons, 220 jeux et
+   plus de 1 500 livres. Sans publicité, sans abonnement, sans compte. » puis, à la ligne :
+   https://play.google.com/store/apps/details?id=com.braindcode.renardeau.payant (seulement si cette page s'ouvre ; sinon,
+   ajoute le lien après la publication) et https://renardeau-aventure-apprend.lovable.app
+   Donne-moi les quatre liens YouTube : A et B servent à l'étape 4.
+2. TikTok : ouvre https://www.tiktok.com/tiktokstudio/upload sur mon compte (@michael.kebailali2, ou son nouveau nom).
+   Mets en ligne B. Si TikTok refuse la durée, dis-le-moi et mets C à la place.
+   Légende : « Bienvenue à L'école de Riko ! Des leçons, des jeux et des livres, du CP à la 6e. 🐰
+   #ecole #primaire #apprendreenjouant #parents #lecture »
+3. YouTube et TikTok demandent si la vidéo contient des éléments créés par IA (voix, images) : lis-moi la question, je réponds.
+4. Avant chaque clic sur « Publier », montre-moi la vidéo, le titre et le compte, et attends mon « oui ».
 
 ÉTAPE 2 : l'application dans la console
 Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant.
@@ -36,6 +63,7 @@ Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant
 - Si elle n'existe pas : « Créer une application ». Nom : L'école de Riko. Langue : français (France). Application (pas
   un jeu). Payante. Montre-moi les déclarations avant de les cocher, puis attends mon « oui » avant « Créer ».
   Attention : une application publiée gratuitement ne peut plus devenir payante. Vérifie bien « Payante ».
+- Pays : voir l'étape 4 BIS.
 - Prix : demande-moi le prix, je le tape. Si la console réclame un profil de paiement, arrête-toi : c'est à moi.
 
 ÉTAPE 3 : contenu de l'application (Règles > Contenu de l'application)
@@ -58,19 +86,48 @@ Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant
 - Liens externes : une page montre nos publications ; les boutons vers TikTok, YouTube, Instagram, Facebook et le
   magasin s'ouvrent dans une autre application, après une question réservée à l'adulte. Aucun module de ces réseaux
   n'est dans l'application. Si une question porte sur ces liens, dis-le ainsi et montre-moi la question.
-- Contenu créé par une IA dans l'application : non. L'application explique ce qu'est une IA, elle n'en contient pas.
+- IA : l'application ne contient aucune IA et ne génère rien ; elle explique seulement ce qu'est une IA. En revanche, des
+  voix et des images ont été préparées avec des outils d'IA. Si une question porte là-dessus, montre-la-moi.
 - Actualités, santé, finance, administration : non.
 
 ÉTAPE 4 : fiche Play Store principale
 - Nom, description courte, description complète : copie les fichiers de l'étape 1 sans rien changer.
 - Icône : play-icon.png. Image de présentation : play-feature-graphic.png. Téléphone : play-phone-01 à 08 dans l'ordre.
   Tablettes 7 et 10 pouces : play-tablette-01 à 08 dans l'ordre, les mêmes dans les deux cases.
-- Vidéo de présentation : Google accepte une seule vidéo, par un lien YouTube. Demande-moi le lien. La vidéo doit être
-  publique ou non répertoriée, sans publicité, sans limite d'âge. Si je n'ai pas de lien, laisse la case vide.
+- Vidéo de présentation : Google accepte une seule vidéo par fiche, par un lien YouTube. Mets la vidéo A (brochure).
+  La vidéo B (TikTok) va sur la fiche « français (Canada) », juste en dessous : les deux seront ainsi sur Google Play.
+- Texte alternatif des images, si la console le propose, dans l'ordre :
+  Téléphone : 1 L'accueil de Riko et le parcours du jour · 2 Une leçon en vidéo avec Riko · 3 Un jeu pour retenir la leçon ·
+  4 La bibliothèque et ses livres pour enfants · 5 Riko explore le monde de la Terre · 6 L'album des cartes gagnées ·
+  7 Le sujet du jour de Riko · 8 L'espace parents et les progrès de l'enfant.
+  Tablette : 1 Un livre lu à voix haute · 2 L'atelier pour apprendre à lire · 3 Les dessins animés de Riko · 4 Un match de
+  football à la récré · 5 L'auto-école pour apprendre la route · 6 Des jeux à imprimer et à fabriquer · 7 La cantine et ses
+  recettes · 8 Les fêtes du monde.
+- Traductions : ajoute « français (Canada) – fr-CA » avec les mêmes textes et les mêmes images, et la vidéo B.
+  N'ajoute pas d'autre langue : l'application parle français.
 - Si le menu « Play Shorts » existe (vidéos courtes debout, aujourd'hui aux États-Unis et sur invitation), dis-le-moi
   sans rien envoyer.
+- Balises (5 au maximum) : choisis dans la liste de Google celles qui décrivent vraiment l'application, par exemple
+  éducation, apprentissage pour enfants, lecture, mathématiques, jeux éducatifs. Montre-moi les cinq avant d'enregistrer.
 - Catégorie : Éducation. Site : https://renardeau-aventure-apprend.lovable.app. E-mail de contact : je le tape.
 Enregistre en brouillon.
+
+ÉTAPE 4 BIS : les pays francophones (Production > Pays et régions)
+Coche ces 30 pays. Google y accepte les applications payantes (liste officielle, version 2026/01) :
+- Europe : France, Belgique, Suisse, Luxembourg, Monaco.
+- Amérique : Canada, Haïti.
+- Maghreb et Proche-Orient : Maroc, Algérie, Tunisie, Liban.
+- Afrique : Bénin, Burkina Faso, Cameroun, Comores, Congo-Brazzaville, Congo-Kinshasa, Côte d'Ivoire, Djibouti, Gabon,
+  Guinée, Mali, Maurice, Niger, Rwanda, Sénégal, Seychelles, Tchad, Togo.
+- Océanie : Vanuatu.
+Coche aussi « Reste du monde » : c'est la seule façon d'avoir Madagascar, Burundi, Mauritanie, République centrafricaine,
+Guinée équatoriale et Andorre. Cette case ajoute aussi une vingtaine d'autres petits pays : montre-la-moi avant de cocher.
+La Guadeloupe, la Martinique, la Guyane, La Réunion, la Polynésie et la Nouvelle-Calédonie n'ont pas de case à part dans
+cette liste : si tu en vois une, coche-la.
+Si un pays manque ou réclame une obligation (impôts, identité du vendeur, avis officiel), n'invente rien : note-le.
+Prix par pays : pars du prix que je tape en euros, laisse Google convertir, puis montre-moi le tableau. Demande-moi si je
+veux un prix plus doux au Maghreb et en Afrique.
+Active la distribution sur tablettes et Chromebook si la console la propose, sauf si elle affiche une incompatibilité.
 
 ÉTAPE 5 : la version
 Tests > Tests internes > Créer une version.
@@ -80,15 +137,39 @@ Tests > Tests internes > Créer une version.
 - Testeurs : je tape les adresses. Montre-moi les avertissements, puis attends mon « oui » avant de lancer le test interne.
 J'installe alors l'application sur mon téléphone et je l'essaie avec le son.
 
-ÉTAPE 6 : la production, seulement quand je dis « l'essai est bon »
-- Si la console demande un test fermé avant la production (12 testeurs pendant 14 jours pour certains comptes
-  personnels), dis-le-moi et aide-moi à le préparer.
-- Sinon : Production > Créer une version > reprendre la version testée. Pays : demande-moi.
-- « Vérifier la version » : note toutes les erreurs et tous les avertissements.
-- Arrête-toi avant « Envoyer pour examen », montre-moi le récapitulatif et attends mon « oui ».
+ÉTAPE 6 : publier, quand je dis « l'essai est bon »
+- Si la console demande un test fermé avant la production (comptes personnels créés après le 13 novembre 2023 : 12 testeurs
+  inscrits 14 jours de suite), dis-le-moi, prépare ce test, puis arrête-toi : on ne peut pas passer outre.
+- Sinon : Production > Créer une version > reprendre la version testée, avec les pays de l'étape 4 BIS.
+- « Vérifier la version » : corrige ce que ce prompt prévoit, montre-moi le reste (erreurs et avertissements).
+- Publication gérée : laisse-la désactivée, pour que l'application sorte dès que Google l'accepte.
+- Montre-moi le récapitulatif. À mon « oui », clique sur « Envoyer pour examen » : l'application est alors publiée après
+  l'accord de Google.
 
-À LA FIN, donne-moi : le numéro de version envoyé, l'état (test interne, examen, production), les rubriques encore
-incomplètes, et tous les avertissements affichés.
+ÉTAPE 7 : la visibilité (le jour de la sortie, puis chaque mois)
+Le jour de la sortie :
+- Ouvre la page du magasin et vérifie : titre, 8 images, vidéo, prix, pays. Ajoute son lien sous les vidéos YouTube.
+- « Approuvé par les enseignants » : il n'y a pas de formulaire connu. Google choisit parmi les applications dont le public
+  cible comprend des enfants. Vérifie seulement que l'étape 3 est complète, et dis-moi si la console en parle.
+- Codes promotionnels (Monétiser > Promotions) : 500 par trimestre au maximum pour une application payante. Propose-moi un
+  premier lot de 50 pour des enseignants et des parents. N'offre jamais un code contre un avis ou une note.
+- Avis : montre-moi chaque nouvel avis avec une réponse polie et courte. Je dis « oui » avant l'envoi. Jamais d'info privée.
+- Liens de suivi : crée une URL de campagne par source (tiktok, youtube, instagram, facebook, site) et donne-les-moi.
+Après deux à quatre semaines, dès qu'il y a assez de visites :
+- Rapport d'acquisition : donne-moi les 10 recherches qui amènent le plus de monde et le taux d'installation par pays.
+- Fiches personnalisées (50 au maximum) : propose-m'en trois, par mots recherchés, si ces mots amènent du monde :
+  « apprendre à lire », « jeux éducatifs CP CE1 », « leçons CM1 CM2 ». Mets en premier l'image qui correspond.
+- Tests A/B de la fiche : un seul changement à la fois. D'abord l'image 1, puis l'icône, puis la description courte.
+  Laisse tourner au moins 7 jours et montre-moi le résultat avant d'appliquer.
+- Promotion de prix (application payante) : 10 % au moins, 1 à 14 jours, 30 jours entre deux promotions. Propose-moi la
+  rentrée et Noël. Je décide.
+- Contenus promotionnels : si le menu existe pour cette application, dis-le-moi, sinon passe.
+- Android Vitals : signale-moi les plantages et les blocages au-dessus des seuils affichés par Google.
+Interdit, Google peut retirer l'application : faux avis, avis achetés, listes de mots-clés, « n° 1 », « meilleure
+application », prix ou promotion dans le titre, l'icône ou les images, émojis dans le titre, noms d'autres marques.
+
+À LA FIN, donne-moi : le numéro de version envoyé, l'état (test interne, examen, production), les pays ouverts, les liens
+YouTube et TikTok, les rubriques encore incomplètes, et tous les avertissements affichés.
 ```
 
 ---

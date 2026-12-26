@@ -219,21 +219,43 @@ const HANCHES = [0.25, 35.42, 7.87]; // leur place dans la pose de départ du mo
 /**
  * Calcule les gestes sur le squelette de `racine`. `clip(nom)` → THREE.AnimationClip (gardé), ou null si ce geste
  * n'existe pas ou si le squelette n'est pas celui attendu. `repos` : l'animation de repos du modèle, qui sert de base.
+ * `film` : pour une vidéo, { ips: 60, doux: 0.04 } calcule plus d'images et arrondit les à-coups ; l'application garde 24.
  */
-export function creerGestes(racine, repos) {
+export function creerGestes(racine, repos, film = {}) {
   const faits = {};
   let atelier = null;
   return {
     clip(nom) {
       if (!Object.hasOwn(GESTES, nom)) return null;
-      atelier ??= preparer(racine, repos);
+      atelier ??= preparer(racine, repos, film);
       faits[nom] ??= atelier(nom);
       return faits[nom];
     },
   };
 }
 
-function preparer(racine, repos) {
+/** Moyenne en cloche (`s` : sa largeur, en images) : les cassures et les tremblements disparaissent, la durée ne change pas. */
+function arrondir(v, n, taille, s, boucle) {
+  const l = Math.ceil(s * 2.5), r = new Float32Array(v.length), len = boucle ? n - 1 : n;
+  for (let i = 0; i < n; i++) {
+    let somme = 0;
+    // près des bouts, la cloche rétrécit : la première et la dernière image restent exactes
+    const portee = boucle ? l : min(l, i, n - 1 - i);
+    for (let j = -portee; j <= portee; j++) {
+      const w = Math.exp(-(j * j) / (2 * s * s)), o = (boucle ? (i + j + len * 8) % len : i + j) * taille;
+      let signe = 1;
+      if (taille === 4) { let d = 0; for (let k = 0; k < 4; k++) d += v[o + k] * v[i * 4 + k]; if (d < 0) signe = -1; }
+      for (let k = 0; k < taille; k++) r[i * taille + k] += v[o + k] * w * signe;
+      somme += w;
+    }
+    const div = taille === 4 ? Math.hypot(...r.subarray(i * 4, i * 4 + 4)) : somme;
+    for (let k = 0; k < taille; k++) r[i * taille + k] /= div;
+  }
+  return r;
+}
+
+function preparer(racine, repos, { ips = 24, doux: rondeur = 0 } = {}) {
+  const parImage = 24 / ips; // les limites de vitesse sont écrites pour 24 images par seconde
   // une copie des os seuls, dans leur pose de départ : la scène en cours n'est jamais touchée
   const vrai = racine.getObjectByName('mixamorigHips');
   const base = new THREE.Group();
@@ -348,7 +370,7 @@ function preparer(racine, repos) {
     while(continu-ancienneVrille[cote]<-PI)continu+=2*PI;
     continu=Math.max(-PI*.79,Math.min(PI*.79,continu));
     // La pronation ne peut pas se retourner d'un demi-tour en une image.
-    continu=ancienneVrille[cote]+Math.max(-.37,Math.min(.37,continu-ancienneVrille[cote]));
+    continu=ancienneVrille[cote]+Math.max(-.37*parImage,Math.min(.37*parImage,continu-ancienneVrille[cote]));
     proposeVrille[cote]=continu;
     orienter(avant, q.setFromAxisAngle(axe, continu * .5).clone().multiply(monde(avant)));
     orienter(main, voulu);
@@ -367,7 +389,7 @@ function preparer(racine, repos) {
   }
 
   return (nom) => {
-    const g = GESTES[nom], pas = 1 / 24, n = Math.round(g.duree / pas) + 1;
+    const g = GESTES[nom], pas = 1 / ips, n = Math.round(g.duree / pas) + 1;
     const temps = new Float32Array(n), val = Object.fromEntries(noms.map((o) => [o, new Float32Array(n * 4)])), lieux = new Float32Array(n * 3);
     const positions = Object.fromEntries(pistes.filter((o) => o !== 'Hips').map((o) => [o, null]));
     ancienneVrille.G=ancienneVrille.D=proposeVrille.G=proposeVrille.D=0;
@@ -434,7 +456,7 @@ function preparer(racine, repos) {
     // plusieurs images, sans modifier la durée du geste ou les positions des pieds.
     for(const o of noms){
       if(!/Hand|ForeArm|Arm|Shoulder|Head|UpLeg|Leg|Foot|Neck/.test(o))continue;
-      const v=val[o], cap=(/Hand|ForeArm/.test(o)?23:20)*RAD;
+      const v=val[o], cap=(/Hand|ForeArm/.test(o)?23:20)*RAD*parImage;
       const limiter=(de,a)=>{q.fromArray(v,de*4);q2.fromArray(v,a*4);const angle=q.angleTo(q2);if(angle>cap){q.slerp(q2,cap/angle).toArray(v,a*4);}};
       if(g.boucle){
         const len=n-1;
@@ -450,6 +472,17 @@ function preparer(racine, repos) {
         }
       }
       for(let i=1;i<n;i++){q.fromArray(v,i*4);q2.fromArray(v,(i-1)*4);if(q.dot(q2)<0){for(let k=0;k<4;k++)v[i*4+k]*=-1;}}
+    }
+    if (rondeur) {
+      // une boucle dont la fin ne tombe pas juste rejoint son début sur le dernier quart de seconde
+      if (g.boucle) for (let i = 0; i < n; i++) {
+        const k = doux(1 - (n - 1 - i) * pas / min(0.3, g.duree * 0.12));
+        if (!k) continue;
+        for (const o of noms) q.fromArray(val[o], i * 4).slerp(q2.fromArray(val[o], 0), k).toArray(val[o], i * 4);
+        for (let a = 0; a < 3; a++) lieux[i * 3 + a] += (lieux[a] - lieux[i * 3 + a]) * k;
+      }
+      for (const o of noms) val[o] = arrondir(val[o], n, 4, rondeur / pas, g.boucle);
+      lieux.set(arrondir(lieux, n, 3, rondeur / pas, g.boucle));
     }
     const tracks = noms.map((o) => new THREE.QuaternionKeyframeTrack(`${os[o].name}.quaternion`, temps, val[o]));
     tracks.push(new THREE.VectorKeyframeTrack(`${bassin.name}.position`, temps, lieux));

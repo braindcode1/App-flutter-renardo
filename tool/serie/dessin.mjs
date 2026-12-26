@@ -13,7 +13,7 @@
 import { createServer } from 'http'; import { existsSync, readFileSync, mkdtempSync, rmSync, writeFileSync } from 'fs'; import { createRequire } from 'module'
 import { resolve, relative, dirname, join } from 'path'; import { fileURLToPath, pathToFileURL } from 'url'; import { spawn, execFileSync } from 'child_process'; import { tmpdir } from 'os'
 const ici = dirname(fileURLToPath(import.meta.url)), rac = resolve(ici, '../..'), { chromium } = createRequire(import.meta.url)('playwright')
-const [sc, so, temps] = process.argv.slice(2), N = +process.env.N || 4, F = 24, S = (await import(pathToFileURL(resolve(sc)))).default
+const [sc, so, temps] = process.argv.slice(2), N = +process.env.N || 4, F = +process.env.IPS || (process.env.REPRISE ? 24 : 30), S = (await import(pathToFileURL(resolve(sc)))).default
 const duree = f => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])
 const enveloppe = f => { const b = execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-ac', '1', '-ar', '12000', '-f', 's16le', '-'], { maxBuffer: 1e9 }), n = 12000 / F, r = []; for (let i = 0; i < b.length / 2; i += n) { let s = 0, k = 0; for (let j = i; j < i + n && j < b.length / 2; j++, k++) s += b.readInt16LE(j * 2) ** 2; r.push(Math.sqrt(s / k) / 32768) } const m = Math.max(...r); return r.map(x => +Math.min(1, x / m * 1.25).toFixed(2)) }
 const MOTS = JSON.parse(readFileSync(join(S.voix, 'mots.json'))), pub = {}; let n = 0; const urls = {}, url = f => { if (f == 'feuille' || f.startsWith('objet:')) return f; if (!existsSync(f)) throw 'absent : ' + f; return urls[f] ??= (() => { const k = `/f/${n++}.${f.split('.').pop()}`; pub[k] = f; return k })() }

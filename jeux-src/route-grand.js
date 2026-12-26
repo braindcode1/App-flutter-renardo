@@ -93,13 +93,12 @@ export function creerRoute(S, V) {
 
   // ---- ce qui s'affiche : la mission, sa flèche, la balise au-dessus du but
   const css = document.createElement('style'); css.textContent = `#broute{position:fixed;right:24px;top:198px;width:66px;height:66px;border-radius:50%;border:4px solid #fff;background:#2864b7;box-shadow:0 5px 0 #0004;padding:0;display:grid;place-items:center}#broute img{width:42px;height:42px}
-.enmission #mission{display:none!important}.parle #broute,.cine #broute,.parle #rmission,.cine #rmission{opacity:0;pointer-events:none}#rmission{position:fixed;left:12px;right:104px;top:150px;width:fit-content;max-width:330px;display:none;align-items:center;gap:9px;background:#163a6bee;color:#fff;border:3px solid #ffd23d;border-radius:22px;padding:8px 14px 8px 8px;text-align:left;font:inherit;line-height:1.15;z-index:3}#rmission.la{display:flex}#rmission svg{width:34px;height:34px;flex:none}#rmission b{display:block;font-size:17px}#rmission small{font-size:14px}`; document.head.append(css);
+.enmission #mission{display:none!important}.parle #broute,.cine #broute,.parle #rmission,.cine #rmission{opacity:0;pointer-events:none}`; document.head.append(css);
   const bouton = document.createElement('button'); bouton.id = 'broute'; bouton.setAttribute('aria-label', 'La route : véhicules et missions'); bouton.innerHTML = `<img src="${imagePanneau('ab25')}" alt="">`; document.body.append(bouton);
-  const carton = document.createElement('button'); carton.id = 'rmission'; carton.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 41 41 24 32 7 41z" fill="#ffd23d" stroke="#7a3f00" stroke-width="3" stroke-linejoin="round"/></svg><span><b></b><small></small></span>'; document.body.append(carton);
+  const carton = document.createElement('button'); carton.id = 'rmission'; const pastille = S.guide.pastille(carton); document.body.append(carton);
   const balise = new THREE.Mesh(new THREE.ConeGeometry(0.9, 1.8, 20).rotateX(Math.PI), new THREE.MeshBasicMaterial({ color: '#ffd23d', toneMapped: false })), disque = new THREE.Mesh(new THREE.RingGeometry(1.6, 2.2, 40).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffd23d', toneMapped: false })); balise.visible = disque.visible = false; monde.groupe.add(balise, disque);
   function montrer() {
-    const e = etape(); carton.classList.toggle('la', !!e); document.body.classList.toggle('enmission', !!e); if (!e) { balise.visible = disque.visible = false; return; }
-    carton.querySelector('b').textContent = enCours.m.titre; carton.querySelector('small').textContent = e.sorte === 'panneaux' ? `${e.texte} (${enCours.n} sur ${e.n})` : e.texte;
+    const e = etape(); document.body.classList.toggle('enmission', !!e); if (!e) { balise.visible = disque.visible = false; S.guide.suivre(null); pastille(null, 0); }
   }
   carton.onclick = () => { if (S.occupe()) return; if (etape()?.sorte === 'examen') void examen(); else void parler(`route-${enCours.m.id}${enCours.i ? `-${enCours.i + 1}` : ''}`); };
   async function examen() {
@@ -138,7 +137,7 @@ export function creerRoute(S, V) {
     if (e.sorte === 'examen') { if (S.donnees.permis) reussir(); else if (!enCours.demande) { enCours.demande = true; void examen(); } return; }
     if (!c) return; const d = Math.hypot(c.x - joueur.x, c.z - joueur.z), y = P.hauteur(c.x, c.z);
     balise.visible = true; balise.position.set(c.x, y + (e.sorte === 'rond' ? 6 : 4.6) + Math.sin(t * 3) * 0.3, c.z); balise.rotation.y = t * 2; disque.visible = e.sorte === 'garer'; if (disque.visible) disque.position.set(c.x, y + 0.14, c.z);
-    carton.querySelector('svg').style.transform = `rotate(${(S.lacet() + Math.PI - Math.atan2(c.x - joueur.x, c.z - joueur.z)) * 180 / Math.PI}deg)`;
+    pastille({ texte: e.texte, compte: e.sorte === 'panneaux' ? `${enCours.n}/${e.n}` : '', cap: S.guide.suivre(c, dt) }, dt);
     const arrete = Math.abs(joueur.vitesse) < 0.6;
     if (e.sorte === 'arret' || e.sorte === 'garer') { const pres = d < (e.sorte === 'garer' ? 2.6 : 8); enCours.arret = pres && arrete ? enCours.arret + dt : 0; if (enCours.arret > 1) { silence = 0; if (e.sorte === 'garer') { void parler('route-garer'); reussir('Bien garé !'); } else reussir('Bel arrêt !'); } return; }
     if (e.sorte === 'rond') {
