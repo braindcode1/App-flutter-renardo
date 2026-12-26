@@ -66,6 +66,9 @@ class Chanson {
     return _toutes[nom] ??= Chanson(nom, titre, await _lire(nom), coffre: coffre, ouverture: ouverture);
   }
 
+  /// Le nom du fichier de la chanson d'une fête : c'est aussi celui de son clip.
+  static String? nomDe(Fete? f) => switch (f) { Fete.noel => 'noel-de-riko', Fete.annee => 'un-pas-de-plus', _ => _desFetes[f]?.$1 };
+
   static const _desFetes = {
     Fete.anniversaire: ('joyeux-anniversaire', 'Joyeux anniversaire !', 71.1, 80.1),
     Fete.nouvelAn: ('bonne-annee', 'Bonne année !', 62.1, 67.3),

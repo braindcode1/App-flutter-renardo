@@ -15,7 +15,7 @@ class ClipRiko {
   const ClipRiko({required this.id, required this.titre, required this.rayon, required this.artiste, required this.resume, required this.duree, required this.paroles, this.film, this.affiche});
   final String id, titre, artiste, resume;
 
-  /// « ecole » (la série) ou « cantine » (Miamonde).
+  /// « ecole » (la série), « cantine » (Miamonde) ou « fetes » (les fêtes et les saisons).
   final String rayon;
   final int duree;
   final List<String> paroles;

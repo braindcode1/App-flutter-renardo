@@ -5,10 +5,12 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
+import '../data/fetes.dart';
 import '../data/matieres.dart';
 import '../data/musique.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
+import '../widgets/choeur.dart';
 import 'fiche_jeu.dart';
 import 'histoires.dart';
 
@@ -106,11 +108,13 @@ class _EcranMusiqueState extends State<EcranMusique> {
           final aimes = Juke.aimes(widget.progres), jeuxM = jeuxDeMusique(widget.contenu);
           final clips = [for (final c in j.prets) if (_rayon == 'tout' || _rayon == c.rayon || (_rayon == 'aimes' && aimes.contains(c.id))) c];
           final suite = _rayon == 'tout';
+          // Sur la scène : le clip de la fête ou de la saison, sinon la chanson de l'école.
+          final chant = Chanson.nomDe(widget.progres.feteDuJour), vedette = j.prets.where((c) => c.id == chant).firstOrNull ?? j.prets.firstOrNull;
           return LayoutBuilder(builder: (context, l) {
             final large = l.maxWidth >= 720, marge = large ? ((l.maxWidth - 1040) / 2).clamp(24, double.infinity).toDouble() : 16.0, colonnes = large ? 2 : 1, utile = l.maxWidth - 2 * marge;
             Widget grille(List<Widget> x) => Wrap(spacing: 18, runSpacing: 22, children: [for (final w in x) SizedBox(width: (utile - 18 * (colonnes - 1)) / colonnes, child: w)]);
             return ListView(key: const Key('page-musique'), padding: const EdgeInsets.only(bottom: 36), children: [
-              if (suite && j.prets.isNotEmpty) _Scene(clip: j.prets.first, regarder: () => unawaited(_regarder(j.prets.first))),
+              if (suite && vedette != null) _Scene(clip: vedette, regarder: () => unawaited(_regarder(vedette))),
               _Rayons(choisi: _rayon, marge: marge, choisir: (r) => setState(() => _rayon = r)),
               if (_rayon != 'jeux')
                 Padding(
@@ -216,7 +220,7 @@ class _Rayons extends StatelessWidget {
         scrollDirection: Axis.horizontal,
         padding: EdgeInsets.fromLTRB(marge, 12, marge, 16),
         child: Row(children: [
-          for (final (id, nom, icone) in const [('tout', 'Tout', Icons.apps_rounded), ('ecole', 'L\'école', Icons.school_rounded), ('cantine', 'La cantine', Icons.restaurant_rounded), ('jeux', 'Les jeux', Icons.piano_rounded), ('aimes', 'J\'aime', Icons.favorite_rounded)])
+          for (final (id, nom, icone) in const [('tout', 'Tout', Icons.apps_rounded), ('ecole', 'L\'école', Icons.school_rounded), ('cantine', 'La cantine', Icons.restaurant_rounded), ('fetes', 'Les fêtes', Icons.celebration_rounded), ('jeux', 'Les jeux', Icons.piano_rounded), ('aimes', 'J\'aime', Icons.favorite_rounded)])
             Padding(
               padding: const EdgeInsets.only(right: 9),
               child: Semantics(
@@ -269,7 +273,7 @@ class _CarteClip extends StatelessWidget {
       ),
       const SizedBox(height: 10),
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        CircleAvatar(radius: 25, backgroundColor: c.rayon == 'cantine' ? const Color(0xFFF2A33A) : const Color(0xFF3E9A72), child: Icon(c.rayon == 'cantine' ? Icons.restaurant_rounded : Icons.school_rounded, color: Colors.white, size: 29)),
+        CircleAvatar(radius: 25, backgroundColor: switch (c.rayon) { 'cantine' => const Color(0xFFF2A33A), 'fetes' => const Color(0xFF9A5BD6), _ => const Color(0xFF3E9A72) }, child: Icon(switch (c.rayon) { 'cantine' => Icons.restaurant_rounded, 'fetes' => Icons.celebration_rounded, _ => Icons.school_rounded }, color: Colors.white, size: 29)),
         const SizedBox(width: 11),
         Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(c.titre, style: _titre.copyWith(fontSize: 21)), Text(c.artiste, style: _texte)])),
         IconButton(key: Key('aimer-${c.id}'), tooltip: aime ? 'Je n\'aime plus' : 'J\'aime', constraints: const BoxConstraints(minWidth: 50, minHeight: 50), onPressed: aimer, icon: Icon(aime ? Icons.favorite_rounded : Icons.favorite_border_rounded, size: 32, color: aime ? const Color(0xFFFF5C7A) : Colors.white)),

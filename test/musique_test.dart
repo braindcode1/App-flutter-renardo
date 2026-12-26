@@ -40,14 +40,17 @@ void main() {
     return Progres.charger();
   }
 
-  test('les deux premiers clips ont leur film, leur affiche et leurs paroles', () {
-    expect(juke.prets.map((c) => c.id), ['ecole-de-riko', 'miamonde']);
+  test('les onze clips ont leur affiche et leurs paroles ; un clip sans film attend derrière le rideau', () {
+    expect(juke.prets.map((c) => c.id), containsAll(['ecole-de-riko', 'miamonde']));
+    expect(juke.clips.map((c) => c.id), ['ecole-de-riko', 'miamonde', 'c-est-la-rentree', 'joyeux-anniversaire', 'bonne-annee', 'vive-l-hiver', 'vive-le-printemps', 'plouf-c-est-l-ete', 'marche-dans-les-feuilles', 'noel-de-riko', 'un-pas-de-plus']);
     for (final c in juke.clips) {
       expect(File(c.image).existsSync(), isTrue, reason: c.id);
       expect(c.paroles, isNotEmpty);
-      expect(c.film!.adresse.scheme, 'https');
-      expect(c.film!.sha256, hasLength(64));
-      expect(const {'ecole', 'cantine'}, contains(c.rayon));
+      if (c.film case final f?) {
+        expect(f.adresse.scheme, 'https');
+        expect(f.sha256, hasLength(64));
+      }
+      expect(const {'ecole', 'cantine', 'fetes'}, contains(c.rayon));
     }
   });
 
@@ -56,7 +59,7 @@ void main() {
     clips.add({...clips.first as Map<String, dynamic>, 'id': 'nouveau', 'film': {'chemin': 'https://ailleurs.example/x.mp4'}});
     final k = Juke(jsonEncode(j));
     expect(k.clips.last.film, isNull);
-    expect(k.enRepetition.single.id, 'nouveau');
+    expect(k.enRepetition.last.id, 'nouveau');
     clips.add(clips.first);
     expect(() => Juke(jsonEncode(j)), throwsFormatException);
   });
