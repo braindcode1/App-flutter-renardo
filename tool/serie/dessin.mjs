@@ -53,6 +53,7 @@ for (const p of S.scenes) {
 }
 const D = t0, page = readFileSync(join(ici, 'dessin.html'), 'utf8').replace('__S__', () => JSON.stringify({ scenes: S.scenes, F, Q: +process.env.Q || .75 }))
 const T = { js: 'text/javascript', glb: 'model/gltf-binary', jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', ttf: 'font/ttf' }
+for (const x of [S.musique, ...son.map(x => x.f)]) if (!existsSync(x)) { console.log('SON ABSENT', x); process.exit(1) }   // avant de tourner, pas après
 const srv = createServer((q, a) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u == '/') return a.writeHead(200, { 'content-type': 'text/html;charset=utf-8' }).end(page)
   const f = pub[u] || (u.startsWith('/three/') ? rac + '/jeux-src/node_modules' + u : u.startsWith('/serie/') ? ici + u.slice(6) : u.startsWith('/jeux/') ? rac + '/jeux-src/' + u.slice(6) : u.startsWith('/glb/') ? rac + '/tool' + u : u.startsWith('/kit/') ? rac + '/tool/campagne' + u : null)
   if (!f || !existsSync(f)) return a.writeHead(404).end(); a.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }).end(readFileSync(f)) })
