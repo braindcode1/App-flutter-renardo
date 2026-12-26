@@ -67,7 +67,8 @@ export function creerGourmand(S) {
     const monde = S.monde, [x, z] = plan.temple, corps = await brut('chateau-gateau'); if (S.monde !== monde) return; if (corps) S.poser(corps, x, z, 0, -0.05); S.mur(x, z, 6);
     const e = S.horsFilm(S.texte('Le château-gâteau', 'la grande cuisine', '#c2459b')); e.position.set(x, plan.hauteur(x, z) + 13.4, z); monde.groupe.add(e);
     S.objet(x, z + 7.8, 2.8, ['Entrer', 'La grande cuisine'], async () => {
-      sons.clic(); const G = S.donnees.gourmand, n = G?.cuisinees || 0, r = await S.dialogue('Le château-gâteau', n ? `Tu as déjà ${n} carte${n > 1 ? 's' : ''}-recette${n > 1 ? 's' : ''} ! On fait quoi ?` : 'Bienvenue dans la grande cuisine ! On fait quoi ?', ['Cuisiner', 'Voir la chaîne de cuisine', 'Mes cartes-recettes', 'Les recettes du monde']);
+      sons.clic(); const G = S.donnees.gourmand, film = (S.donnees.films || []).some((f) => f.id === 'gourmand'), n = G?.cuisinees || 0, r = await S.dialogue('Le château-gâteau', n ? `Tu as déjà ${n} carte${n > 1 ? 's' : ''}-recette${n > 1 ? 's' : ''} ! On fait quoi ?` : 'Bienvenue dans la grande cuisine ! On fait quoi ?', ['Cuisiner', 'Voir la chaîne de cuisine', 'Mes cartes-recettes', 'Les recettes du monde', ...(film ? ['Le film du pays Gourmand'] : [])]);
+      if (film && r === 4) return S.envoyer('film', { id: 'gourmand' });
       partir([{ ou: 'cuisiner' }, { ou: 'chaine' }, { ou: 'cartes' }, { ou: 'pays' }][r] || { ou: 'cuisiner' });
     }, { icone: 'etoile', type: 'temple' });
   }

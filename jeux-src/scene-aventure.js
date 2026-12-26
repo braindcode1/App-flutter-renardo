@@ -856,7 +856,7 @@ async function accueillir(id) {
 /** Une question ou une phrase, avec un ou deux gros boutons ; renvoie le numéro du bouton. */
 /** `question` : true pour vrai ou faux (vert et rouge), 'choix' pour des réponses de la même couleur, l'une sous l'autre. */
 function dialogue(qui, phrase, boutons, question = '') {
-  parle = true; majInterface(); parler(phrase); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', !!question); p.classList.toggle('choix', question === 'choix'); const b = $('#choix'); b.replaceChildren();
+  parle = true; majInterface(); parler(phrase); const p = $('#parole'); ecrire($('#qui'), qui); ecrire($('#phrase'), phrase); p.classList.toggle('question', !!question); p.classList.toggle('choix', question === 'choix' || boutons.length > 3); const b = $('#choix'); b.replaceChildren();
   p.classList.add('la'); if (joueur.geste <= 0 && !question) pilote.jouer('Listening_Gesture', { boucle: true });
   return new Promise((ok) => boutons.forEach((t, i) => { const x = ecrire(document.createElement('button'), t); x.className = question === 'choix' ? 'egal' : i && !question ? 'second' : question && i ? 'faux' : ''; x.onclick = () => { sons.clic(); parler(''); p.classList.remove('la'); parle = false; majInterface(); pilote.jouer(REPOS); ok(i); }; b.append(x); }));
 }
