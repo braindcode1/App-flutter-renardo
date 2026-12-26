@@ -22,6 +22,7 @@ import '../widgets/ecouter.dart';
 import '../widgets/fete.dart';
 import '../widgets/perfect.dart';
 import '../widgets/equipe.dart';
+import '../widgets/mini_jeu_attente.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
 import 'jeu_cartes.dart';
@@ -37,21 +38,12 @@ Future<void> sortirPdf(BuildContext context, Progres progres, {required String n
   final avance = ValueNotifier<double>(0);
   final navigateur = Navigator.of(context);
   final messages = ScaffoldMessenger.of(context);
-  final attente = DialogRoute<void>(
-    context: context,
-    barrierDismissible: false,
-    builder: (_) => PopScope(
-      canPop: false,
-      child: AlertDialog(
-        backgroundColor: Colors.white,
-        title: const Text('Je prépare les feuilles…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800)),
-        content: ValueListenableBuilder(valueListenable: avance, builder: (_, v, _) => LinearProgressIndicator(value: v == 0 ? null : v, minHeight: 10, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair)),
-      ),
-    ),
-  );
+  final cle = GlobalKey<_AttentePdfState>();
+  final attente = DialogRoute<void>(context: context, barrierDismissible: false, useSafeArea: false, builder: (_) => _AttentePdf(key: cle, avance: avance));
   navigateur.push(attente);
   try {
     final pdf = await fabriquer((v) => avance.value = v);
+    await cle.currentState?.finirAttente(rate: pdf.isEmpty);
     if (attente.isActive) navigateur.removeRoute(attente);
     if (pdf.isEmpty) return;
     await (imprimer ? Sortie.imprimer(pdf, nom, couche: couche) : Sortie.telecharger(pdf, nom));
@@ -59,6 +51,37 @@ Future<void> sortirPdf(BuildContext context, Progres progres, {required String n
     if (attente.isActive) navigateur.removeRoute(attente);
     messages.showSnackBar(const SnackBar(content: Text('Les feuilles n\'ont pas pu être préparées sur ce téléphone.')));
   }
+}
+
+/// La petite fenêtre d'avancement ; si c'est long, elle laisse la place au petit jeu.
+class _AttentePdf extends StatefulWidget {
+  const _AttentePdf({super.key, required this.avance});
+  final ValueNotifier<double> avance;
+  @override
+  State<_AttentePdf> createState() => _AttentePdfState();
+}
+
+class _AttentePdfState extends State<_AttentePdf> with AttenteJouee {
+  @override
+  void initState() {
+    super.initState();
+    commencerAttente();
+  }
+
+  @override
+  Widget build(BuildContext context) => PopScope(
+        canPop: false,
+        child: ValueListenableBuilder(
+          valueListenable: widget.avance,
+          builder: (_, v, _) => jeu
+              ? Material(child: vueDuJeu(v, nom: 'Ton PDF', suite: 'À toi de jouer !'))
+              : AlertDialog(
+                  backgroundColor: Colors.white,
+                  title: const Text('Je prépare les feuilles…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800)),
+                  content: LinearProgressIndicator(value: v == 0 ? null : v, minHeight: 10, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair),
+                ),
+        ),
+      );
 }
 
 /// Les deux gestes, côte à côte : imprimer et télécharger.

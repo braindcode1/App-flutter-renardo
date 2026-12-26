@@ -10,11 +10,11 @@ import '../app/theme.dart';
 import 'anim.dart';
 import 'sons.dart';
 
-/// « Attrape les 7 éléments » : le petit jeu montré pendant qu'une vidéo se télécharge. On touche les bulles, Riko
+/// « Attrape les 7 éléments » : le petit jeu montré pendant qu'une vidéo se télécharge ou qu'un livre se prépare. On touche les bulles, Riko
 /// saute, l'élément se range en haut. Une manche dure dix secondes, on ne peut pas perdre, et la barre du bas montre le
 /// vrai téléchargement. Il ne retarde jamais une vidéo : dès qu'elle est prête, il s'efface.
 class MiniJeuAttente extends StatefulWidget {
-  const MiniJeuAttente({super.key, required this.avance, this.pret = false, this.nom = 'Le film', this.hasard});
+  const MiniJeuAttente({super.key, required this.avance, this.pret = false, this.nom = 'Le film', this.suite = 'Installe-toi bien…', this.hasard});
 
   /// La part déjà téléchargée, de 0 à 1.
   final double avance;
@@ -22,6 +22,9 @@ class MiniJeuAttente extends StatefulWidget {
   /// La vidéo est prête : Riko fait la fête, puis elle commence.
   final bool pret;
   final String nom;
+
+  /// Écrit sous « Le film est prêt ! ».
+  final String suite;
   final Random? hasard;
   String get estPret => '$nom est ${nom.startsWith('La ') ? 'prête' : 'prêt'}';
 
@@ -33,6 +36,49 @@ class MiniJeuAttente extends StatefulWidget {
 
   @override
   State<MiniJeuAttente> createState() => MiniJeuAttenteState();
+}
+
+/// Un écran qui prépare un livre ou un PDF : le petit jeu s'ouvre si l'attente dure, dit « prêt », puis s'efface.
+mixin AttenteJouee<T extends StatefulWidget> on State<T> {
+  bool jeu = false, _pret = false;
+  Timer? _patience;
+
+  void commencerAttente() {
+    _patience?.cancel();
+    jeu = _pret = false;
+    _patience = Timer(MiniJeuAttente.patience, () {
+      if (mounted) setState(() => jeu = true);
+    });
+  }
+
+  /// À attendre quand tout est prêt. Si le jeu n'est pas ouvert, on n'attend pas. [rate] : le jeu s'efface tout de suite.
+  Future<void> finirAttente({bool rate = false}) async {
+    _patience?.cancel();
+    if (!mounted || !jeu) return;
+    if (!rate) {
+      setState(() => _pret = true);
+      await Future<void>.delayed(MiniJeuAttente.annonce);
+      if (!mounted) return;
+    }
+    setState(() => jeu = false);
+  }
+
+  @override
+  void dispose() {
+    _patience?.cancel();
+    super.dispose();
+  }
+
+  /// Le jeu, qui garde la forme d'un téléphone sur une tablette.
+  Widget vueDuJeu(double avance, {required String nom, String suite = 'Bonne lecture !'}) => ColoredBox(
+        color: const Color(0xFF16243F),
+        child: Center(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: MediaQuery.sizeOf(context).height * .75),
+            child: MiniJeuAttente(avance: avance, pret: _pret, nom: nom, suite: suite),
+          ),
+        ),
+      );
 }
 
 /// Les éléments, dans l'ordre de la chanson du générique.
@@ -368,7 +414,7 @@ class _Peintre extends CustomPainter {
     }
     if (!couche) {
       _texte(c, pret ? '${j.widget.estPret} !' : 'Attrape les 7 éléments !', Offset(pret ? l / 2 : l / 2 + 34, 142), pret ? 42 : 33, couleur: _jaune);
-      _texte(c, pret ? 'Installe-toi bien…' : 'Touche les bulles', Offset(pret ? l / 2 : l / 2 + 34, 180), 20);
+      _texte(c, pret ? j.widget.suite : 'Touche les bulles', Offset(pret ? l / 2 : l / 2 + 34, 180), 20);
     }
     if (couche && pret) _texte(c, '${j.widget.estPret} !', Offset(l / 2, 128), 46, couleur: _jaune);
     for (final e in Element7.values) {

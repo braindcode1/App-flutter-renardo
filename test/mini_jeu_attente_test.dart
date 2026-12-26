@@ -8,9 +8,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/app/impression.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/videos_site.dart';
+import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/ecrans/album.dart';
+import 'package:renardeau/ecrans/fabrication.dart';
 import 'package:renardeau/ecrans/histoires.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/mini_jeu_attente.dart';
 import 'package:renardeau/widgets/sons.dart';
@@ -87,6 +92,97 @@ void main() {
       expect(t.takeException(), isNull);
     });
   }
+
+  group('pendant la préparation d\'un PDF', () {
+    late List<String> sortis;
+    late Completer<Uint8List> fini;
+    late void Function(double) avancer;
+    setUp(() {
+      sortis = [];
+      final avant = Sortie.telecharger;
+      Sortie.telecharger = (_, nom) async => sortis.add(nom);
+      addTearDown(() => Sortie.telecharger = avant);
+    });
+    // à créer dans le test : sa pendule est celle du test
+    Widget livre() {
+      fini = Completer();
+      return MaterialApp(
+          theme: themeRenardeau(),
+          home: EcranFabrication(titre: 'Cahier', fichier: 'Cahier-CP', pages: 60, couverture: const SizedBox(), imprimer: false, couche: false, fabriquer: (_, av) {
+            avancer = av;
+            return fini.future;
+          }),
+        );
+    }
+
+    testWidgets('un livre long ouvre le jeu ; prêt, il s\'enregistre tout seul', (t) async {
+      await t.pumpWidget(livre());
+      await t.pump(const Duration(milliseconds: 600));
+      expect(find.byType(MiniJeuAttente), findsNothing);
+      await t.pump(const Duration(milliseconds: 700));
+      avancer(.42);
+      await t.pump();
+      if (Platform.environment['CAPTURES'] case final d?) {
+        await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 1500)));
+        t.state<MiniJeuAttenteState>(find.byType(MiniJeuAttente)).avancer(1);
+        await t.pump();
+        await t.runAsync(() async {
+          final i = await t.renderObject<RenderRepaintBoundary>(find.byType(RepaintBoundary).first).toImage(pixelRatio: 2);
+          File('$d/attente-livre.png').writeAsBytesSync((await i.toByteData(format: ui.ImageByteFormat.png))!.buffer.asUint8List());
+        });
+      }
+      final jeu = t.widget<MiniJeuAttente>(find.byType(MiniJeuAttente));
+      expect((jeu.avance, jeu.pret, jeu.estPret), (.42, false, 'Ton livre est prêt'));
+      fini.complete(Uint8List(1200000));
+      await t.pump();
+      await t.pump();
+      expect(t.widget<MiniJeuAttente>(find.byType(MiniJeuAttente)).pret, isTrue);
+      expect(sortis, isEmpty);
+      await t.pump(MiniJeuAttente.annonce);
+      await t.pump();
+      expect(find.byType(MiniJeuAttente), findsNothing);
+      expect(find.text('60 pages · 1,2 Mo'), findsOneWidget);
+      expect(sortis, ['Cahier-CP']);
+    });
+
+    testWidgets('un livre raté efface le jeu et le dit', (t) async {
+      await t.pumpWidget(livre());
+      await t.pump(const Duration(milliseconds: 1300));
+      expect(find.byType(MiniJeuAttente), findsOneWidget);
+      fini.completeError(StateError('mémoire'));
+      await t.pump();
+      await t.pump();
+      expect(find.byType(MiniJeuAttente), findsNothing);
+      expect(find.text('Ce livre n\'a pas pu être préparé'), findsOneWidget);
+    });
+
+    for (final reussi in [true, false]) {
+      testWidgets('les feuilles à imprimer aussi (${reussi ? 'réussies' : 'ratées'})', (t) async {
+        SharedPreferences.setMockInitialValues({});
+        final p = await Progres.charger();
+        fini = Completer();
+        await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => sortirPdf(c, p, nom: 'Album', imprimer: false, fabriquer: (_) => fini.future), child: const Text('sortir'))))));
+        await t.tap(find.text('sortir'));
+        await t.pumpAndSettle();
+        final [a, b] = [for (final m in RegExp(r'\d+').allMatches(t.widget<Text>(find.textContaining('Combien font')).data!)) int.parse(m[0]!)];
+        await t.enterText(find.byKey(const Key('porte-reponse')), '${a * b}');
+        await t.tap(find.text('Valider'));
+        await t.pump();
+        await t.pump(const Duration(milliseconds: 300));
+        expect(find.text('Je prépare les feuilles…'), findsOneWidget);
+        await t.pump(const Duration(milliseconds: 1300));
+        expect(find.byType(MiniJeuAttente), findsOneWidget);
+        expect(t.getSize(find.byType(MiniJeuAttente)).height, t.view.physicalSize.height / t.view.devicePixelRatio, reason: 'tout l\'écran');
+        reussi ? fini.complete(Uint8List(10)) : fini.completeError(StateError('mémoire'));
+        await t.pump();
+        await t.pump(MiniJeuAttente.annonce);
+        await t.pumpAndSettle();
+        expect(find.byType(MiniJeuAttente), findsNothing);
+        expect(find.text('sortir'), findsOneWidget);
+        expect(sortis, reussi ? ['Album'] : isEmpty);
+      });
+    }
+  });
 
   group('pendant un vrai téléchargement', () {
     late Completer<File> arrivee;

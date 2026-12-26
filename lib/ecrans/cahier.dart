@@ -20,6 +20,7 @@ import '../data/scolarite.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/carte_perfect.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/mini_jeu_attente.dart';
 import '../widgets/voix.dart';
 import 'album.dart' show Sorties;
 import 'fabrication.dart';
@@ -45,7 +46,7 @@ class EcranCahier extends StatefulWidget {
   State<EcranCahier> createState() => _EcranCahierState();
 }
 
-class _EcranCahierState extends State<EcranCahier> {
+class _EcranCahierState extends State<EcranCahier> with AttenteJouee {
   late final cahier = CahierVacances(widget.niveau, parents: widget.parents);
   late final annee = AnneeFinie(Album(widget.contenu!, widget.progres), widget.niveau);
   final _pages = PageController(viewportFraction: .86);
@@ -64,11 +65,14 @@ class _EcranCahierState extends State<EcranCahier> {
   /// Les pages arrivent d'Internet la première fois ; ensuite, le cahier s'ouvre sans connexion.
   Future<void> _chercher() async {
     setState(() => rate = false);
+    if (!Version.horsLigne) commencerAttente();
     try {
       if (!widget.parents) unawaited(DessinPerfect.preparer(Perfection.eleveChoisi.id));
       final l = await Paquets.ouvrir(cahier.paquet, annule: () => !mounted, avance: (x) => mounted ? setState(() => recu = x) : null);
+      await finirAttente();
       if (mounted) setState(() => images = l);
     } on Object {
+      await finirAttente(rate: true);
       if (mounted) setState(() => rate = true);
     }
   }
@@ -132,7 +136,7 @@ class _EcranCahierState extends State<EcranCahier> {
     return Scaffold(
       backgroundColor: Color.lerp(couleur, Colors.white, .8),
       appBar: AppBar(backgroundColor: couleur, foregroundColor: Colors.white, title: FittedBox(child: Text(cahier.nom, style: t.titleLarge!.copyWith(color: Colors.white)))),
-      body: SafeArea(
+      body: jeu ? vueDuJeu(recu, nom: 'Ton cahier') : SafeArea(
         child: Column(children: [
           const SizedBox(height: 12),
           Expanded(
