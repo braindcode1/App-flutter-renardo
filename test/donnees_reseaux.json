@@ -1,0 +1,443 @@
+{
+"version": 20270112,
+"site": "https://renardeau-aventure-apprend.lovable.app/",
+"heure": 7,
+"debut": "2027-01-01",
+"reseaux": [
+{
+"id": "tiktok",
+"lien": "https://www.tiktok.com/@michael.kebailali2",
+"bio": "Apprendre en jouant, du CP à la 6e.\nUn petit pas chaque jour, avec Riko et sa bande."
+},
+{
+"id": "youtube",
+"lien": "https://www.youtube.com/@lecolederiko",
+"bio": "Bienvenue à L'école de Riko ! Des leçons courtes, des quiz, des jeux à fabriquer et des conseils pour les parents, du CP à la 6e. Une vidéo chaque jour."
+},
+{
+"id": "instagram",
+"lien": "https://www.instagram.com/lecolederiko",
+"bio": "Apprendre en jouant, du CP à la 6e\nLeçons, quiz, jeux à fabriquer\nUn petit pas chaque jour"
+},
+{
+"id": "facebook",
+"lien": "https://www.facebook.com/profile.php?id=61597672996538",
+"bio": "L'école de Riko aide les enfants du CP à la 6e à apprendre en jouant. Chaque jour : une leçon, un jeu ou un conseil pour les parents."
+}
+],
+"listes": [
+{
+"id": "livres",
+"nom": "Livres",
+"serie": "Les livres de Riko"
+},
+{
+"id": "astuce",
+"nom": "Astuces",
+"serie": "Les astuces du lundi"
+},
+{
+"id": "cours",
+"nom": "Cours",
+"serie": "Les cours du mardi"
+},
+{
+"id": "fait-main",
+"nom": "Fait main",
+"serie": "Les jeux à fabriquer"
+},
+{
+"id": "conseil",
+"nom": "Conseils",
+"serie": "Les conseils du jeudi"
+},
+{
+"id": "quiz",
+"nom": "Quiz",
+"serie": "Vrai ou faux ?"
+},
+{
+"id": "jeu",
+"nom": "Jeux",
+"serie": "Les jeux du samedi"
+},
+{
+"id": "parents",
+"nom": "Parents",
+"serie": "Pour les parents"
+},
+{
+"id": "devoir",
+"nom": "Devoirs",
+"serie": "Le devoir du jour"
+}
+],
+"presentation": {
+"telephone": {
+"chemin": "/presentation-riko/presentation.mp4?v=ba19b428",
+"affiche": "/presentation-riko/affiche.webp"
+},
+"brochure": {
+"chemin": "/presentation-riko/brochure.mp4?v=ad49adb1",
+"affiche": "/presentation-riko/brochure-affiche.webp"
+}
+},
+"prochain": {
+"date": "2027-01-13",
+"ouvre": "2027-01-13T06:00:00.000Z",
+"theme": "Mercredi : jeux manuels"
+},
+"publications": [
+{
+"id": "livre-012",
+"date": "2027-01-12",
+"liste": "livres",
+"titre": "Comprendre une histoire",
+"accroche": "Une leçon de CE1, et une famille de cartes à gagner !",
+"texte": "Comprendre qui fait quoi dans un texte, deviner ce qui n'est pas écrit, et lire avec le ton. À la clé : Hibou, Figue, Espagne, le chêne vert… et Ibrahim en Ultra Instinct.\n\nLe conseil : Après une histoire du soir, demandez : « Qui est il, ici ? » C'est un excellent entraînement à la compréhension.",
+"video": "/atelier/livre-012.mp4",
+"post": "/atelier/livre-012-post.jpg",
+"story": "/atelier/livre-012-story.jpg",
+"couverture": "/atelier/feed-livre-012.webp",
+"large": "/atelier/feed-large-livre-012.webp"
+},
+{
+"id": "devoir-012",
+"date": "2027-01-12",
+"liste": "devoir",
+"titre": "Je m'oriente avec un plan",
+"accroche": "Un chat peut-il t'aider à trouver ton chemin ?",
+"texte": "Noé présente son devoir : Je m'oriente avec un plan.\n\nUn plan, c'est un lieu vu d'en haut, comme si j'étais un oiseau. D'abord, je cherche où je suis.\nEnsuite, je tourne mon plan : ce qui est devant moi doit être en haut. On dit que j'oriente le plan.\nJe choisis des repères qui ne bougent pas. Un chat, ça se sauve : mauvais repère !",
+"video": "/atelier/devoir-012.mp4",
+"post": "/atelier/devoir-012-post.jpg",
+"story": "/atelier/couv-devoir-012.jpg",
+"couverture": "/atelier/feed-devoir-012.webp",
+"large": "/atelier/feed-large-devoir-012.webp"
+},
+{
+"id": "2027-01-12",
+"date": "2027-01-12",
+"liste": "cours",
+"titre": "Le calendrier",
+"accroche": "Une année, c'est 12 mois. Une semaine, c'est 7 jours. Une journée, c'est 24 heures !",
+"texte": "Une année, c'est 12 mois. Une semaine, c'est 7 jours. Une journée, c'est 24 heures !\n\n• Une année a douze mois.\n• Une semaine a sept jours.\n• Une journée dure vingt-quatre heures.\n\nPour les parents : Le calendrier de la cuisine est parfait pour repérer les anniversaires de la famille.",
+"video": "/__l5e/assets-v1/95765abc-eb40-4769-9c57-8229444898b5/video-2027-01-12.mp4",
+"post": "/__l5e/assets-v1/a9dfd8b2-075d-43c1-a137-42a69b7d418c/post-2027-01-12.jpg",
+"story": "/__l5e/assets-v1/ae9b95fa-1507-4015-9511-fe6460f1ee38/story-2027-01-12.jpg",
+"couverture": "/atelier/feed-2027-01-12.webp",
+"large": "/atelier/feed-large-2027-01-12.webp"
+},
+{
+"id": "livre-011",
+"date": "2027-01-11",
+"liste": "livres",
+"titre": "La carte nature",
+"accroche": "Fais ton devoir, et la nature t'offre une carte !",
+"texte": "La carte nature se gagne en faisant le devoir de la leçon. Au dos : son pays, sa saison et ses secrets.\n\nLe conseil : Demandez à l'enfant de lire le dos de sa carte à voix haute.",
+"video": "/atelier/livre-011.mp4",
+"post": "/atelier/livre-011-post.jpg",
+"story": "/atelier/livre-011-story.jpg",
+"couverture": "/atelier/feed-livre-011.webp",
+"large": "/atelier/feed-large-livre-011.webp"
+},
+{
+"id": "devoir-011",
+"date": "2027-01-11",
+"liste": "devoir",
+"titre": "Raconter avec des images",
+"accroche": "Peut-on raconter une histoire sans écrire ?",
+"texte": "Inès présente son devoir : Raconter avec des images.\n\nJe peux vous raconter une histoire presque sans mots. Mon secret : la bande dessinée !\nCase un : un chat regarde une pelote. Case deux : il saute ! Case trois : il est tout emmêlé.\nEntre deux cases, il manque un moment. C'est une ellipse, et c'est le lecteur qui l'imagine !",
+"video": "/atelier/devoir-011.mp4",
+"post": "/atelier/devoir-011-post.jpg",
+"story": "/atelier/couv-devoir-011.jpg",
+"couverture": "/atelier/feed-devoir-011.webp",
+"large": "/atelier/feed-large-devoir-011.webp"
+},
+{
+"id": "2027-01-11",
+"date": "2027-01-11",
+"liste": "astuce",
+"titre": "Le sommeil, les dents et l'hygiène",
+"accroche": "Dents brossées, mains lavées, et au lit : demain, je serai en pleine forme !",
+"texte": "Dents brossées, mains lavées, et au lit : demain, je serai en pleine forme !\n\n• Brosse-toi les dents deux fois par jour pendant deux minutes.\n• Dors bien et lave-toi les mains avec du savon pour chasser les microbes.\n\nPour les parents : Un rituel du soir régulier (sans écran, brossage des dents, lecture) aide l'enfant à s'endormir plus facilement.",
+"video": "/__l5e/assets-v1/0a68700c-b46b-4c39-9923-41d9373d2d6a/video-2027-01-11.mp4",
+"post": "/__l5e/assets-v1/800c829c-fe69-480c-b7cb-4d18b9537eae/post-2027-01-11.jpg",
+"story": "/__l5e/assets-v1/466d3a2b-3fba-4884-95fe-527afbd7668d/story-2027-01-11.jpg",
+"couverture": "/atelier/feed-2027-01-11.webp",
+"large": "/atelier/feed-large-2027-01-11.webp"
+},
+{
+"id": "livre-010",
+"date": "2027-01-10",
+"liste": "livres",
+"titre": "Le carnet du parent, CE1",
+"accroche": "Les réponses, les conseils et les notes pour l'année de CE1.",
+"texte": "Mêmes pages que le carnet de l'enfant, avec les réponses en vert, un conseil par leçon, la note sur vingt et les diplômes de CE1.\n\nLe conseil : Notez d'abord ce qui est réussi, puis choisissez une seule chose à revoir.",
+"video": "/atelier/livre-010.mp4",
+"post": "/atelier/livre-010-post.jpg",
+"story": "/atelier/livre-010-story.jpg",
+"couverture": "/atelier/feed-livre-010.webp",
+"large": "/atelier/feed-large-livre-010.webp"
+},
+{
+"id": "devoir-010",
+"date": "2027-01-10",
+"liste": "devoir",
+"titre": "Égaux en droit, égaux en dignité",
+"accroche": "Être égaux, c'est être tous pareils ?",
+"texte": "Fatou présente son devoir : Égaux en droit, égaux en dignité.\n\nAutour d'une table, l'un porte des lunettes, une autre est en fauteuil roulant. On est tous différents !\nPourtant, on a tous la même dignité : chaque personne a de la valeur et mérite le respect.\nÉgal ne veut pas dire pareil ! Une rampe pour un fauteuil, ce n'est pas un cadeau : c'est juste.",
+"video": "/atelier/devoir-010.mp4",
+"post": "/atelier/devoir-010-post.jpg",
+"story": "/atelier/couv-devoir-010.jpg",
+"couverture": "/atelier/feed-devoir-010.webp",
+"large": "/atelier/feed-large-devoir-010.webp"
+},
+{
+"id": "2027-01-10",
+"date": "2027-01-10",
+"liste": "parents",
+"titre": "L'I.A., c'est à deux",
+"accroche": "Un adulte reste à côté : c'est la règle d'or de nos activités sur l'I.A.",
+"texte": "Un adulte reste à côté : c'est la règle d'or de nos activités sur l'I.A.\n\n• Un adulte reste à côté : c'est la règle d'or de nos activités sur l'I.A.\n\nLe petit plus : Plus les indices sont précis, moins on se trompe. C'est vrai pour toi comme pour l'IA !\n\nEt chez vous, comment ça se passe ?",
+"video": "/__l5e/assets-v1/f420037f-dc0e-4bdc-b76c-7dc0b695e53b/video-2027-01-10.mp4",
+"post": "/__l5e/assets-v1/eeca9cfa-dc74-4324-b724-6df3da81fff8/post-2027-01-10.jpg",
+"story": "/__l5e/assets-v1/c9bb7a62-15f2-406a-956f-693668d7fa0d/story-2027-01-10.jpg",
+"couverture": "/atelier/feed-2027-01-10.webp",
+"large": "/atelier/feed-large-2027-01-10.webp"
+},
+{
+"id": "livre-009",
+"date": "2027-01-09",
+"liste": "livres",
+"titre": "Voyage dans l'espace",
+"accroche": "On joue, et on gagne la carte de l'élément !",
+"texte": "Range les huit planètes, de la plus proche à la plus éloignée du Soleil : touche le nom de la bonne planète. Attention, les tailles et les distances ne sont pas à l'échelle. C'est le jeu de la leçon « Les huit planètes » (La Terre et l'espace, CM1). Le gagner donne la carte de l'élément Éther.\n\nLe conseil : Le jeu s'ouvre après la leçon : l'enfant apprend d'abord, il joue ensuite.",
+"video": "/atelier/livre-009.mp4",
+"post": "/atelier/livre-009-post.jpg",
+"story": "/atelier/livre-009-story.jpg",
+"couverture": "/atelier/feed-livre-009.webp",
+"large": "/atelier/feed-large-livre-009.webp"
+},
+{
+"id": "devoir-009",
+"date": "2027-01-09",
+"liste": "devoir",
+"titre": "Le memory des lampions",
+"accroche": "Combien de lumières peux-tu retenir ?",
+"texte": "Lucía présente son jeu : Le memory des lampions.\n\nRouge, bleu, jaune… Des lampions s'allument l'un après l'autre. Il faut bien les regarder !\nEnsuite, on les touche dans le même ordre. À chaque manche réussie, la suite s'allonge !\nMon astuce : je répète les couleurs dans ma tête. Ce jeu fait travailler la mémoire et l'attention.",
+"video": "/atelier/devoir-009.mp4",
+"post": "/atelier/devoir-009-post.jpg",
+"story": "/atelier/couv-devoir-009.jpg",
+"couverture": "/atelier/feed-devoir-009.webp",
+"large": "/atelier/feed-large-devoir-009.webp"
+},
+{
+"id": "2027-01-09",
+"date": "2027-01-09",
+"liste": "jeu",
+"titre": "Les briques de Riko",
+"accroche": "Remplis des lignes !",
+"texte": "Remplis des lignes !\n\n• La règle du jeu : une ligne pleine disparaît. Range les pièces pour remplir des lignes !\n\nLe petit plus : Un bon jeu a peu de règles. Si tu ne peux pas l'expliquer en trois phrases, enlève une règle !\n\nTu relèves le défi ?",
+"video": "/__l5e/assets-v1/f220f266-e8ad-43a9-80c3-b9a7f05d3c29/video-2027-01-09.mp4",
+"post": "/__l5e/assets-v1/94ca7f28-b991-43ac-93e9-17df1ffc5e5f/post-2027-01-09.jpg",
+"story": "/__l5e/assets-v1/a35d4bc7-c788-4439-a555-dca19ef2d6ac/story-2027-01-09.jpg",
+"couverture": "/atelier/feed-2027-01-09.webp",
+"large": "/atelier/feed-large-2027-01-09.webp"
+},
+{
+"id": "livre-008",
+"date": "2027-01-08",
+"liste": "livres",
+"titre": "Vrai ou faux : à quoi sert cet objet ?",
+"accroche": "Une cuillère sert à écrire. Vrai ou faux ?",
+"texte": "Réponses : 1. Une cuillère sert à écrire. Faux. 2. Un parapluie protège de la pluie. Vrai. Et avec toutes les familles de la matière « La technologie », tu gagnes sa carte magique !\n\nLe conseil : Demandez toujours « pourquoi ? » : expliquer sa réponse aide à retenir.",
+"video": "/atelier/livre-008.mp4",
+"post": "/atelier/livre-008-post.jpg",
+"story": "/atelier/livre-008-story.jpg",
+"couverture": "/atelier/feed-livre-008.webp",
+"large": "/atelier/feed-large-livre-008.webp"
+},
+{
+"id": "devoir-008",
+"date": "2027-01-08",
+"liste": "devoir",
+"titre": "Un objet qui consomme de l'énergie",
+"accroche": "Et si le carburant de mon vélo, c'était mon goûter ?",
+"texte": "Aya présente son devoir : Un objet qui consomme de l'énergie.\n\nPour éclairer, bouger ou chauffer, un objet a besoin d'énergie. Mais d'où vient-elle ?\nLa lampe de poche utilise une pile. Mon vélo, lui, avance grâce à mes muscles, donc à ce que je mange !\nLe vent, l'eau et le Soleil sont des énergies renouvelables : la nature les renouvelle sans cesse.",
+"video": "/atelier/devoir-008.mp4",
+"post": "/atelier/devoir-008-post.jpg",
+"story": "/atelier/couv-devoir-008.jpg",
+"couverture": "/atelier/feed-devoir-008.webp",
+"large": "/atelier/feed-large-devoir-008.webp"
+},
+{
+"id": "2027-01-08",
+"date": "2027-01-08",
+"liste": "quiz",
+"titre": "La neige tombe quand il fait très chaud.",
+"accroche": "Vrai ou faux ?",
+"texte": "« La neige tombe quand il fait très chaud. » Vrai ou faux ?\n\nQui a trouvé, chez vous : les petits ou les grands ? La réponse est dans la vidéo.\n\nLe savais-tu ? Les cristaux de neige ont presque toujours six branches ou six côtés.",
+"video": "/__l5e/assets-v1/05e351d2-8f2d-4c65-acfc-b15121563089/video-2027-01-08.mp4",
+"post": "/__l5e/assets-v1/72498525-e14c-46c9-9d78-17f815fd6710/post-2027-01-08.jpg",
+"story": "/__l5e/assets-v1/6fa6a77f-d759-4300-a8f4-801161dfcba9/story-2027-01-08.jpg",
+"couverture": "/atelier/feed-2027-01-08.webp",
+"large": "/atelier/feed-large-2027-01-08.webp"
+},
+{
+"id": "livre-007",
+"date": "2027-01-07",
+"liste": "livres",
+"titre": "Mon carnet de CP",
+"accroche": "Toute l'année de CP, sans écran !",
+"texte": "121 leçons, leurs quiz, leurs devoirs et les places pour coller les cartes : 340 pages pour la classe de CP.\n\nLe conseil : Dix à quinze minutes par jour suffisent : une leçon, un quiz, un devoir.",
+"video": "/atelier/livre-007.mp4",
+"post": "/atelier/livre-007-post.jpg",
+"story": "/atelier/livre-007-story.jpg",
+"couverture": "/atelier/feed-livre-007.webp",
+"large": "/atelier/feed-large-livre-007.webp"
+},
+{
+"id": "devoir-007",
+"date": "2027-01-07",
+"liste": "devoir",
+"titre": "Slovénie",
+"accroche": "Un pays où l'on peint les maisons des abeilles ?",
+"texte": "Sofia présente un pays : Slovénie.\n\nJe vous emmène en Slovénie, en Europe. Sa capitale a un nom amusant à dire : Ljubljana !\nLà-bas, on parle slovène et on paie en euros, comme chez nous.\nCe que j'adore, c'est qu'on y peint des façades de ruches. Les abeilles ont de la chance !",
+"video": "/atelier/devoir-007.mp4",
+"post": "/atelier/devoir-007-post.jpg",
+"story": "/atelier/couv-devoir-007.jpg",
+"couverture": "/atelier/feed-devoir-007.webp",
+"large": "/atelier/feed-large-devoir-007.webp"
+},
+{
+"id": "2027-01-07",
+"date": "2027-01-07",
+"liste": "conseil",
+"titre": "Respecter les autres : la politesse",
+"accroche": "Bonjour, s'il te plaît, merci : avec ces mots magiques, tout le monde sourit !",
+"texte": "Bonjour, s'il te plaît, merci : avec ces mots magiques, tout le monde sourit !\n\n• Bonjour, s'il te plaît, merci, pardon et au revoir sont des mots magiques.\n• Être poli, c'est respecter les autres.\n\nPour les parents : Les enfants copient nos manières : dites vous-même « merci » et « s'il te plaît » à votre enfant.",
+"video": "/__l5e/assets-v1/5eb08b86-ce19-4456-93e8-f8fd6197706a/video-2027-01-07.mp4",
+"post": "/__l5e/assets-v1/b7be2e18-784b-4e83-a131-6a027bbe1723/post-2027-01-07.jpg",
+"story": "/__l5e/assets-v1/5b510318-65c6-4845-9789-d0d01d45d51b/story-2027-01-07.jpg",
+"couverture": "/atelier/feed-2027-01-07.webp",
+"large": "/atelier/feed-large-2027-01-07.webp"
+},
+{
+"id": "livre-006",
+"date": "2027-01-06",
+"liste": "livres",
+"titre": "L'avion du tour du monde",
+"accroche": "Plie, vise et fais le tour du monde !",
+"texte": "À plier, en 10 minutes. Pose des feuilles par terre : chacune est un continent. Lance ton avion. Là où il atterrit, nomme un pays, un animal ou une ville : tu gagnes un point.\n\nLe conseil : Le matériel : la feuille imprimée, rien d'autre que tes mains ! Un adulte aide pour les ciseaux.",
+"video": "/atelier/livre-006.mp4",
+"post": "/atelier/livre-006-post.jpg",
+"story": "/atelier/livre-006-story.jpg",
+"couverture": "/atelier/feed-livre-006.webp",
+"large": "/atelier/feed-large-livre-006.webp"
+},
+{
+"id": "devoir-006",
+"date": "2027-01-06",
+"liste": "devoir",
+"titre": "Cherche l'intrus",
+"accroche": "Une chaussure chez les fruits : qui l'a mise là ?",
+"texte": "Lucía présente son jeu : Cherche l'intrus.\n\nUne machine range quatre objets ensemble, mais elle s'est trompée une fois. À nous de l'aider !\nOn cherche ce que trois objets ont en commun, puis on touche l'intrus : celui qui ne va pas avec eux.\nMon piège préféré : rouge, bleu, lundi, vert. Vous avez trouvé ? Lundi, c'est un jour !",
+"video": "/atelier/devoir-006.mp4",
+"post": "/atelier/devoir-006-post.jpg",
+"story": "/atelier/couv-devoir-006.jpg",
+"couverture": "/atelier/feed-devoir-006.webp",
+"large": "/atelier/feed-large-devoir-006.webp"
+},
+{
+"id": "2027-01-06",
+"date": "2027-01-06",
+"liste": "fait-main",
+"titre": "La roue des saisons",
+"accroche": "Tourne, et l'année défile",
+"texte": "Fait main du mercredi : La roue des saisons\n\nTourne, et l'année défile\n\n• Découpe les deux grands disques.\n• Découpe la fenêtre du disque du dessus.\n• Avec un adulte, fais un petit trou au centre des deux disques.\n• Pose le disque à fenêtre sur l'autre, et passe l'attache dans les trous.\n• Ouvre l'attache derrière, et tourne !\n\nIl te faut : des ciseaux à bouts ronds, une attache parisienne.\n\nPour les parents : Fabriquer, découper, plier : les mains travaillent, et la tête retient mieux.",
+"video": "/__l5e/assets-v1/77fa2e5a-9bd3-4093-a2f8-40495a2a8e9f/video-2027-01-06.mp4",
+"post": "/__l5e/assets-v1/020dc929-378f-4b10-be91-fb2ab818b7a2/post-2027-01-06.jpg",
+"story": "/__l5e/assets-v1/ccf02e5d-0eae-43e3-a59d-a9f185f4b3d9/story-2027-01-06.jpg",
+"couverture": "/atelier/feed-2027-01-06.webp",
+"large": "/atelier/feed-large-2027-01-06.webp"
+},
+{
+"id": "livre-005",
+"date": "2027-01-05",
+"liste": "livres",
+"titre": "Mes premiers problèmes",
+"accroche": "Une leçon de CP, et une famille de cartes à gagner !",
+"texte": "Résoudre un problème d'addition, de soustraction ou de « fois ». À la clé : Mulot, Noisette, Canada, le bouleau à papier… et Lucas en Ultra Instinct.\n\nLe conseil : Dessiner un problème, ce n'est pas tricher : c'est la meilleure façon de le comprendre.",
+"video": "/atelier/livre-005.mp4",
+"post": "/atelier/livre-005-post.jpg",
+"story": "/atelier/livre-005-story.jpg",
+"couverture": "/atelier/feed-livre-005.webp",
+"large": "/atelier/feed-large-livre-005.webp"
+},
+{
+"id": "devoir-005",
+"date": "2027-01-05",
+"liste": "devoir",
+"titre": "Pourquoi le jour et la nuit ?",
+"accroche": "Où va le Soleil quand il fait nuit ?",
+"texte": "Zoé présente son devoir : Pourquoi le jour et la nuit ?\n\nUne lampe, une balle, et voilà : j'ai le Soleil et la Terre dans ma chambre !\nJe colle une gommette sur la balle : c'est ma ville. La lampe éclaire seulement une moitié de la balle.\nJe fais tourner la balle. La gommette entre dans la lumière, puis elle passe dans l'ombre : c'est la nuit !",
+"video": "/atelier/devoir-005.mp4",
+"post": "/atelier/devoir-005-post.jpg",
+"story": "/atelier/couv-devoir-005.jpg",
+"couverture": "/atelier/feed-devoir-005.webp",
+"large": "/atelier/feed-large-devoir-005.webp"
+},
+{
+"id": "2027-01-05",
+"date": "2027-01-05",
+"liste": "cours",
+"titre": "Les fêtes : los Reyes, el Día de Muertos",
+"accroche": "En Espagne, les cadeaux arrivent le 6 janvier avec trois rois très élégants !",
+"texte": "En Espagne, les cadeaux arrivent le 6 janvier avec trois rois très élégants !\n\n• Le six janvier, en Espagne, los Reyes Magos apportent des cadeaux aux enfants.\n• Au Mexique, le jour des Morts est une fête joyeuse pleine de fleurs orange.\n\nPour les parents : Faites le lien avec la galette des rois, fêtée à la même période en France : comparer aide à retenir.",
+"video": "/__l5e/assets-v1/6863b670-2c39-4ac7-8eb3-74dc2e206568/video-2027-01-05.mp4",
+"post": "/__l5e/assets-v1/ce314959-fb65-4f6e-adaf-d3fda0adba8b/post-2027-01-05.jpg",
+"story": "/__l5e/assets-v1/06c815a0-9ad1-4676-ba0d-82b2e779a604/story-2027-01-05.jpg",
+"couverture": "/atelier/feed-2027-01-05.webp",
+"large": "/atelier/feed-large-2027-01-05.webp"
+},
+{
+"id": "livre-004",
+"date": "2027-01-04",
+"liste": "livres",
+"titre": "Trois étoiles, trois cartes",
+"accroche": "Chaque leçon cache des cartes. Voici comment les gagner !",
+"texte": "Une étoile au quiz : la carte de l'animal. Deux étoiles : le Végéfruité. Trois étoiles : le pays.\n\nLe conseil : Une question ratée ? L'enfant peut recommencer le quiz autant qu'il veut.",
+"video": "/atelier/livre-004.mp4",
+"post": "/atelier/livre-004-post.jpg",
+"story": "/atelier/livre-004-story.jpg",
+"couverture": "/atelier/feed-livre-004.webp",
+"large": "/atelier/feed-large-livre-004.webp"
+},
+{
+"id": "devoir-004",
+"date": "2027-01-04",
+"liste": "devoir",
+"titre": "Riches et pauvres : les inégalités dans le monde",
+"accroche": "Pourquoi certains ont beaucoup, et d'autres si peu ?",
+"texte": "Jade présente son devoir : Riches et pauvres : les inégalités dans le monde.\n\nUne inégalité, c'est quand certaines personnes ont beaucoup plus que d'autres.\nIl y en a entre les pays, mais aussi dans un même pays, et même dans une même ville !\nÊtre pauvre n'est pas une faute. Cela peut venir d'une maladie, d'une sécheresse ou du manque de travail.",
+"video": "/atelier/devoir-004.mp4",
+"post": "/atelier/devoir-004-post.jpg",
+"story": "/atelier/couv-devoir-004.jpg",
+"couverture": "/atelier/feed-devoir-004.webp",
+"large": "/atelier/feed-large-devoir-004.webp"
+},
+{
+"id": "2027-01-04",
+"date": "2027-01-04",
+"liste": "astuce",
+"titre": "Je révise un peu, plusieurs jours",
+"accroche": "Un peu chaque jour, c'est plus fort que tout d'un coup la veille !",
+"texte": "Un peu chaque jour, c'est plus fort que tout d'un coup la veille !\n\n• Mon cerveau oublie un peu chaque jour, c'est normal.\n• Je révise un peu, plusieurs jours, et je retiens beaucoup mieux.\n\nPour les parents : Quelques minutes de révision, réparties sur plusieurs jours, valent mieux qu'une longue séance la veille. Le trajet vers l'école est un bon moment pour réciter.",
+"video": "/__l5e/assets-v1/b34a74b3-dfe3-469b-a7c5-b16e4b15faab/video-2027-01-04.mp4",
+"post": "/__l5e/assets-v1/f370eb6f-7e17-4cd7-ab0a-ea839f5c5658/post-2027-01-04.jpg",
+"story": "/__l5e/assets-v1/4adfc8ec-7f39-4020-b958-1e224351ba2c/story-2027-01-04.jpg",
+"couverture": "/atelier/feed-2027-01-04.webp",
+"large": "/atelier/feed-large-2027-01-04.webp"
+}
+]
+}

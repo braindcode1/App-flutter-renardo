@@ -1,11 +1,11 @@
 """Remonte les deux vidéos dans l'ordre d'une journée (fil.py), avec un chemin que Riko suit du début à la fin.
     python3 fil_monter.py <dossier> <dossier des vidéos d'avant l'auto-école> <sortie> [presentation|brochure]
-Le dossier contient ph, vh, pa, va, pb, vb, pl, vl en .mp4 (fil.py puis filmer.cjs). Le son est le même pour les deux ; --planche s'arrête au plan de montage."""
+Le dossier contient ph, vh, pa, va, pb, vb, pl, vl, pr, vr en .mp4 (fil.py puis filmer.cjs). Le son est le même pour les deux ; --planche s'arrête au plan de montage."""
 import os, subprocess, sys
 import numpy as np
 from PIL import Image
 from fil_bande import bande
-from fil import ETAPES, AUTO, DUREE_AUTO, BIBLIO, DUREE_BIBLIO, LIRE, DUREE_LIRE, VOIX_A, IPS, VJ
+from fil import ETAPES, AUTO, DUREE_AUTO, BIBLIO, DUREE_BIBLIO, LIRE, DUREE_LIRE, SUIVRE, DUREE_SUIVRE, VOIX_A, IPS, VJ
 D, P, O = sys.argv[1:4]; R = os.path.dirname(os.path.abspath(__file__)) + '/../../../'; H = 44100; A = R + 'assets/'
 # les passages gardés : de, à (s, pour le son), puis pour chaque vidéo la première et la dernière image propres (sans la transition d'avant ni celle d'après)
 Q = {'intro': (0, 15.2, (0, 0), (367, 357)), 'classes': (15.25, 73.6, (376, 374), (1771, 1761)), 'salle-ia': (282.5, 295.65, (6790, 6798), (7095, 7095)), 'ateliers': (299.15, 310.8, (7188, 7180), (7440, 7457)),
@@ -15,8 +15,8 @@ Q = {'intro': (0, 15.2, (0, 0), (367, 357)), 'classes': (15.25, 73.6, (376, 374)
 if os.path.exists(P + '/chiffres.txt'):    # les vidéos d'avant sont passées par chiffres.py : l'intro et les jeux à fabriquer y sont plus longs
     from chiffres import DEC_INTRO, decale
     Q = {n: ((0, 15.2 + DEC_INTRO / IPS, d, tuple(x + DEC_INTRO for x in f)) if n == 'intro' else (de + decale(round((de + .1) * IPS)) / IPS, au + decale(round(au * IPS)) / IPS, tuple(x + decale(x) for x in d), tuple(x + decale(x) for x in f))) for n, (de, au, d, f) in Q.items()}
-SUITE = [['classes', 'salle-ia', 'ateliers'], ['eleves', 'jeux'], ['cantine', 'miamonde'], ['monde', 'AUTO', 'histoires'], ['cartes', 'duel'], ['BIBLIO', 'LIRE', 'parents'], ['annee']]
-PAGE = {'AUTO': (AUTO, DUREE_AUTO, 'a'), 'BIBLIO': (BIBLIO, DUREE_BIBLIO, 'b'), 'LIRE': (LIRE, DUREE_LIRE, 'l')}   # voix, durée, dernière lettre du film
+SUITE = [['classes', 'salle-ia', 'ateliers'], ['eleves', 'jeux'], ['cantine', 'miamonde'], ['monde', 'AUTO', 'histoires'], ['cartes', 'duel'], ['BIBLIO', 'LIRE', 'parents'], ['annee', 'SUIVRE']]
+PAGE = {'AUTO': (AUTO, DUREE_AUTO, 'a'), 'BIBLIO': (BIBLIO, DUREE_BIBLIO, 'b'), 'LIRE': (LIRE, DUREE_LIRE, 'l'), 'SUIVRE': (SUIVRE, DUREE_SUIVRE, 'r')}   # voix, durée, dernière lettre du film
 PLAN = [('intro', None)]             # (passage, étape) ; ('CARTE', k) pour la carte d'étape
 for k, l in enumerate(SUITE): PLAN += [('CARTE', k)] + [(n, k) for n in l]
 PLAN.append(('fin', None))

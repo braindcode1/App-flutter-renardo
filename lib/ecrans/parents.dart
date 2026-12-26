@@ -18,6 +18,7 @@ import 'enfants.dart';
 import 'cahier.dart';
 import 'fetes.dart';
 import 'onboarding.dart';
+import 'reseaux.dart';
 import 'telechargements.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/saisie_code.dart';
@@ -177,6 +178,17 @@ class Parents extends StatelessWidget {
         Carte(
           padding: EdgeInsets.zero,
           child: Column(children: [
+          if (!Version.horsLigne) ...[
+            ListTile(
+              key: const Key('reseaux'),
+              leading: const _Pastille(Icons.play_circle_rounded, Couleurs.rouge),
+              title: const Text('Nos réseaux et nos vidéos', style: TextStyle(fontWeight: FontWeight.w800)),
+              subtitle: const Text('Un sujet chaque jour à 7 h, sur TikTok, YouTube, Instagram et Facebook'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranReseaux(progres: progres))),
+            ),
+            const Divider(height: 1, indent: 72),
+          ],
           ListTile(
             key: const Key('bilan'),
             leading: const _Pastille(Icons.insights_rounded, Couleurs.violet),

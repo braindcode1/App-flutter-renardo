@@ -50,14 +50,14 @@ def pages(S, C):
     ec('p-008', P(8) + F(9, 70, 40, 960, 201) + tt(100, 62, 100, f'{NB["jeux"]} jeux, dont 204 en 3D.'))
     ec('p-009', P(9) + F(10, 60, 60, 832, 345) + tt(110, 75, 270, NB['fabriquer'])
        + f'<div class="a" style="left:1240px;top:680px;width:300px;height:300px;border-radius:50%;border:10px solid #FFC83D;background:radial-gradient(circle at 50% 38%,#fff,#fff0 66%),#6B45C6;overflow:hidden;box-shadow:0 18px 34px #0009"><img src="{A}eleves/lina.webp" style="position:absolute;left:22px;top:6px;width:236px"></div><div class="pu" style="left:1165px;top:950px;width:450px;height:80px;background:#6B45C6">Son avatar en 3D</div>')
-    # 18 — les cartes magiques
+    # 19 — les cartes magiques
     M = 'ia maths francais histoire geographie biologie chimie terre anglais art musique cultures evar techno sport logique emc apprendre securite argent espagnol citoyennete contes monde cuisine temps langues'.split(); assert len(M) == NB['magiques'] == len(set(M))
     o = ''
     for x0, l, rangs in ((30, M[:13], (3, 3, 3, 4)), (1262, M[13:], (3, 3, 4, 4))):
         k = 0
         for r, nb in enumerate(rangs):
             for j in range(nb): o += f'<div class="ca" style="left:{x0 + (628 - nb * 132 - (nb - 1) * 26) / 2 + j * 158:.0f}px;top:{56 + r * 195}px;width:132px;height:184px;border-radius:9px"><img src="{CT}magie-{l[k]}-r.jpg"></div>'; k += 1
-    ec('p-017', f'<img class="fd" src="{FIG}f16.jpg">{o}<div class="ca" style="left:702px;top:72px;width:516px;height:720px;border-radius:34px;box-shadow:0 0 40px #FFC83D88"><img src="{CT}supreme-r.jpg"></div>' + tt(256, 852, 84, f'{NB["magiques"]} cartes magiques, 1 carte suprême.') + '<div class="a" style="left:160px;top:962px;width:1600px;text-align:center;color:#fff;font:700 36px/1.3 Nunito">Une matière complète donne sa carte magique. Toutes les matières : Riko se transforme.</div>')
+    ec('p-018', f'<img class="fd" src="{FIG}f16.jpg">{o}<div class="ca" style="left:702px;top:72px;width:516px;height:720px;border-radius:34px;box-shadow:0 0 40px #FFC83D88"><img src="{CT}supreme-r.jpg"></div>' + tt(256, 852, 84, f'{NB["magiques"]} cartes magiques, 1 carte suprême.') + '<div class="a" style="left:160px;top:962px;width:1600px;text-align:center;color:#fff;font:700 36px/1.3 Nunito">Une matière complète donne sa carte magique. Toutes les matières : Riko se transforme.</div>')
     # les trois photos des élèves (page 2 de la vidéo), déjà dessinées par eleves.py
     import re
     t = open(S + '/fil/B/p2.html').read(); t = re.sub(r'<script>const T0.*?</script>', '', t, flags=re.S); t = re.sub(r'<img [^>]*src="[^"]*/(vide2|p-001)\.jpg"[^>]*>', '', t)

@@ -41,6 +41,7 @@ import 'quiz.dart';
 import 'personnages.dart';
 import 'parcours_jour.dart';
 import 'recre.dart';
+import 'reseaux.dart';
 import 'scolarite.dart';
 
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
@@ -107,6 +108,7 @@ class Accueil extends StatelessWidget {
                 if (aRevoir.isNotEmpty) ...[espace, _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)],
               ],
             ),
+            CarteReseaux(progres: progres),
             _Etape(
               numero: 2,
               titre: 'Je choisis ma matière',
@@ -141,6 +143,7 @@ class Accueil extends StatelessWidget {
                     BoutonPersonnage(key: const Key('choisir-perso'), progres: progres),
                     const SizedBox(height: 10),
                     _BoutonPresentation(onTap: presenter),
+                    const BoutonVideoPresentation(),
                   ]),
                 ),
               ],

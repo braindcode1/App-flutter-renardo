@@ -94,6 +94,9 @@ class Progres extends ChangeNotifier {
   /// La visite de la page d'un cours est à faire à la prochaine leçon ouverte.
   bool get visiteCours => _prefs.getBool('visite_cours_v1') ?? false;
   Future<void> terminerVisiteCours() => _prefs.setBool('visite_cours_v1', false);
+  /// La visite de « Riko chaque jour » : à la première ouverture de la page, puis avec son bouton d'aide.
+  bool get visiteReseaux => !(_prefs.getBool('visite_reseaux_vue_v1') ?? false);
+  Future<void> terminerVisiteReseaux() => _prefs.setBool('visite_reseaux_vue_v1', true);
   Future<void> _changerVisite(bool v) async {
     await _prefs.setBool('visite_v1', v);
     notifyListeners();

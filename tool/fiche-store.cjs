@@ -1,4 +1,5 @@
 // Habille les vrais écrans (build/store/brut, voir tool/captures-store.sh) pour la fiche Google Play : une phrase, Riko, l'appareil.
+//   SEULES=09 node tool/fiche-store.cjs : seulement les vues dont le nom commence ainsi, sans toucher aux autres ni à la bannière.
 //   node tool/fiche-store.cjs  →  play/captures/ (téléphone, 1080 × 1920) et play/tablette/ (1920 × 1080)
 // Riko : ses images officielles (assets/renardeau), jamais redessinées.
 const fs = require('fs'), path = require('path');
@@ -13,12 +14,18 @@ const VUES = [
   { nom: '06-cartes', ecran: '05-cartes', titre: 'Une leçon réussie, une carte gagnée', sous: 'En bronze, en argent ou en or', pose: 'eleve-trophee', fond: ['#E0A21B', '#A86A05'] },
   { nom: '07-recre', ecran: '13-recre', titre: 'C’est la récré !', sous: 'Cinq sports, seul ou à deux, avec ton avatar', pose: 'eleve-livre', sans: true, fond: ['#1593A5', '#0A5866'] },
   { nom: '08-parents', ecran: '11-parents', titre: 'Parents, vous gardez la main', sous: 'Sans publicité, sans abonnement, sans compte', pose: 'famille', fond: ['#2B4A6F', '#182C47'] },
+  // « Riko chaque jour » : VUES=build/store/brut RATIO=3 flutter test test/reseaux_test.dart --plain-name store
+  { nom: '09-chaque-jour', ecran: 'jour', titre: 'Chaque matin, une surprise !', sous: 'Un nouveau sujet s’ouvre à 7 h', pose: 'applaudit', fond: ['#5A3FB5', '#1B2A63'] },
+  { nom: '10-cadenas', ecran: 'tiktok', titre: 'Un cadenas s’ouvre chaque jour', sous: 'Jeux, quiz, astuces et cours, toute l’année', pose: 'eleve-marche', fond: ['#E8487F', '#9A1560'] },
+  { nom: '11-videos', ecran: 'youtube', titre: 'Toutes les vidéos de Riko', sous: 'Pour en sortir, un adulte ouvre la porte', pose: 'famille', fond: ['#1593A5', '#0A5866'] },
 ];
+const SEULES = process.env.SEULES?.split(','), choisies = VUES.filter((v) => !SEULES || SEULES.some((s) => v.nom.startsWith(s)));
+const fichier = (v, large) => path.join(brut, `${v.nom > '09' ? (large ? 'store-10h' : 'store-tel') : large ? '10h' : 'tel'}-${v.ecran}.png`);
 const lire = (f, t) => `data:${t};base64,${fs.readFileSync(f).toString('base64')}`;
 const police = lire(path.join(R, 'assets/fonts/Baloo2-800.ttf'), 'font/ttf'), nunito = lire(path.join(R, 'assets/fonts/Nunito-800.ttf'), 'font/ttf');
 
 const page = (v, large) => {
-  const f = path.join(brut, `${large ? '10h' : 'tel'}-${v.ecran}.png`);
+  const f = fichier(v, large);
   return `<!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:B;src:url(${police})}@font-face{font-family:N;src:url(${nunito})}
 *{box-sizing:border-box;margin:0}body{width:${large ? 1920 : 1080}px;height:${large ? 1080 : 1920}px;overflow:hidden;position:relative;background:linear-gradient(${large ? 115 : 170}deg,${v.fond[0]},${v.fond[1]});color:#fff;font-family:N}
@@ -34,10 +41,10 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
   const nav = await chromium.launch();
   for (const large of [false, true]) {
     const dossier = path.join(R, large ? 'play/tablette' : 'play/captures');
-    fs.rmSync(dossier, { recursive: true, force: true }); fs.mkdirSync(dossier, { recursive: true });
+    if (!SEULES) fs.rmSync(dossier, { recursive: true, force: true }); fs.mkdirSync(dossier, { recursive: true });
     const p = await nav.newPage({ viewport: large ? { width: 1920, height: 1080 } : { width: 1080, height: 1920 } });
-    for (const v of VUES) {
-      if (!fs.existsSync(path.join(brut, `${large ? '10h' : 'tel'}-${v.ecran}.png`))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
+    for (const v of choisies) {
+      if (!fs.existsSync(fichier(v, large))) { console.log('absent :', v.nom, large ? '(tablette)' : ''); continue; }
       await p.setContent(page(v, large)); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);
       const coupe = await p.evaluate(() => document.querySelector('.t').getBoundingClientRect().bottom);
       if (!large && coupe > 440) console.log('titre trop long :', v.nom, coupe);
@@ -45,6 +52,7 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
     }
     await p.close();
   }
+  if (SEULES) return nav.close();
   // la bannière (1024 × 500) : Riko, sa famille et des profs
   const b = await nav.newPage({ viewport: { width: 1024, height: 500 } });
   const image = (f) => lire(path.join(R, f), 'image/webp');
