@@ -244,7 +244,7 @@ void main() {
       await poser(t, EcranPublication(reseaux: janvier, publication: janvier.duJour.first), taille: taille);
       await vue(t, '$nom-publication');
       if (nom == 'store-tel') {
-        await poser(t, const CarteRiko(liste: 'cours', titre: 'Mardi\n12 janvier', numero: 0, ferme: 'à 7 h'), taille: const Size(300, 400));
+        await poser(t, const Material(child: CarteRiko(liste: 'cours', titre: 'Mardi\n12 janvier', numero: 0, ferme: 'à 7 h')), taille: const Size(300, 400));
         await vue(t, 'store-cadenas');
       }
     });
