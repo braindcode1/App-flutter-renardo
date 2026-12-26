@@ -61,7 +61,7 @@ class CarteLecteurVue extends StatelessWidget {
                       ]),
                     ),
                   ),
-                  Positioned(left: 8, top: 8, child: _Pastille('${carte.livres} livres', f, Icons.auto_stories_rounded)),
+                  Positioned(left: 8, top: 8, child: _Pastille(carte.enLivres, f, Icons.auto_stories_rounded)),
                   if (moi) Positioned(right: 8, top: 8, child: _Pastille(eleve.nom, f, eleve.fille ? Icons.castle_rounded : Icons.local_fire_department_rounded)),
                   // l'enfant est aussi sur les cartes des compagnons : c'est lui qui a le pouvoir
                   if (!moi)
@@ -106,7 +106,7 @@ class DosLecteur extends StatelessWidget {
   Widget build(BuildContext context) {
     final f = carte.niveau.flamme;
     return Semantics(
-      label: prete ? 'Une carte t\'attend. Touche-la !' : 'Carte ${carte.numero}, à ${carte.livres} livres lus',
+      label: prete ? 'Une carte t\'attend. Touche-la !' : 'Carte ${carte.numero}, à ${carte.enLivres} lus',
       child: ExcludeSemantics(
         child: ALEchelle(
           child: Container(
@@ -118,7 +118,7 @@ class DosLecteur extends StatelessWidget {
             child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
               Icon(prete ? Icons.auto_stories_rounded : Icons.lock_rounded, size: 120, color: prete ? const Color(0xFFFFE9A0) : Colors.white38),
               const SizedBox(height: 14),
-              Text(prete ? 'Touche-moi !' : '${carte.livres} livres', style: titreCarte.copyWith(fontSize: 34, color: Colors.white)),
+              Text(prete ? 'Touche-moi !' : carte.enLivres, style: titreCarte.copyWith(fontSize: 34, color: Colors.white)),
             ]),
           ),
         ),
@@ -269,7 +269,7 @@ class _FetePalierState extends State<FetePalier> with SingleTickerProviderStateM
                             child: SizedBox(
                               width: 400,
                               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                                Text('${c.livres} livres lus\u00a0!', key: const Key('palier'), textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 38, color: const Color(0xFFFFD23F), shadows: const [Shadow(color: Colors.black54, offset: Offset(0, 3))])),
+                                Text('${c.enLivres} lus\u00a0!', key: const Key('palier'), textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 38, color: const Color(0xFFFFD23F), shadows: const [Shadow(color: Colors.black54, offset: Offset(0, 3))])),
                                 Text(c.transformation ? 'Tu deviens ${n.nom(widget.eleve)}\u00a0!' : 'Un nouveau super-pouvoir', textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 23, color: Colors.white)),
                                 const SizedBox(height: 14),
                                 if (fini)

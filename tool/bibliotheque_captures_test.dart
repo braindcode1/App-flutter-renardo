@@ -1,6 +1,9 @@
 import 'dart:io';
+import 'dart:math';
+import 'dart:ui' show ImageByteFormat;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderRepaintBoundary;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/tablette.dart';
@@ -42,6 +45,8 @@ const tailles = {
 };
 const duStore = {'tel': (Size(1080, 2160), 2.625), '10h': (Size(2560, 1600), 2.0)};
 const seule = String.fromEnvironment('TAILLE'), seul = String.fromEnvironment('ECRAN');
+/// FILM=<dossier> : les mêmes écrans en mouvement, vingt-quatre images par seconde, pour la vidéo (tool/livres/film.mjs).
+const film = String.fromEnvironment('FILM');
 const dossier = String.fromEnvironment('LIVRES', defaultValue: 'en-ligne/bibliotheque'), store = String.fromEnvironment('STORE') == 'oui';
 
 void main() {
@@ -79,6 +84,12 @@ void main() {
 
   final ecrans = <String, (Widget Function(Progres), Future<void> Function(WidgetTester)?)>{
     'bibliotheque': ((p) => EcranBibliotheque(contenu: contenu, progres: p), null),
+    // pour la fiche Google Play : les étagères pleines, et une fable
+    'etageres': ((p) => EcranBibliotheque(contenu: contenu, progres: p), (t) async {
+      await t.drag(find.byType(CustomScrollView).first, Offset(0, t.view.physicalSize.aspectRatio > 1 ? -90 : -150));
+      await t.pump(const Duration(milliseconds: 500));
+    }),
+    'fable': ((p) => liseuse(p, 'fables-01', 2), null),
     'chercher': ((p) => EcranBibliotheque(contenu: contenu, progres: p, famille: 'histoires'), (t) async {
       await t.enterText(find.byType(TextField).first, 'dragon');
       await t.pump(const Duration(milliseconds: 500));
@@ -123,6 +134,21 @@ void main() {
     }),
   };
 
+  /// Les plans de la vidéo : l'écran, sa durée en images, et ce que fait le doigt à chaque image.
+  final plans = <String, (Widget Function(Progres), int, Future<void> Function(WidgetTester, int)?)>{
+    'etageres': ((p) => EcranBibliotheque(contenu: contenu, progres: p), 144, (t, i) async {
+      final s = t.state<ScrollableState>(find.descendant(of: find.byType(CustomScrollView).first, matching: find.byType(Scrollable)).first).position;
+      if (i > 20) s.jumpTo((s.pixels + 13 * Curves.easeInOut.transform(min(1, (i - 20) / 30))).clamp(0, s.maxScrollExtent));
+    }),
+    'fable': ((p) => liseuse(p, 'fables-01', 1), 150, (t, i) async {
+      if (i % 44 == 22) await t.tap(find.byKey(const Key('page-apres')));
+    }),
+    'karaoke': ((p) => liseuse(p, 'chansons-01', 1), 144, null),
+    'fete-g': ((p) => FetePalier(carte: CarteLecteur.magie, eleve: eleves.firstWhere((e) => !e.fille), livres: b.livres.take(12).toList(), progres: p), 204, null),
+    'fete-f': ((p) => FetePalier(carte: CarteLecteur.serment, eleve: eleves.firstWhere((e) => e.fille), livres: b.livres.take(12).toList(), progres: p), 204, null),
+    'fiche': ((p) => EcranFicheLivre(livre: l('princesses-01'), biblio: b, contenu: contenu, progres: p), 60, null),
+  };
+
   Future<void> images(WidgetTester t) async {
     for (var i = 0; i < 2; i++) {
       await t.runAsync(() async {
@@ -132,6 +158,53 @@ void main() {
       });
       await t.pump(const Duration(milliseconds: 500));
     }
+  }
+
+  if (film.isNotEmpty) {
+    for (final MapEntry(key: nom, value: (ecran, n, geste)) in plans.entries) {
+      if (seul.isNotEmpty && !seul.split(',').contains(nom)) continue;
+      testWidgets('film-$nom', (t) async {
+        t.view.physicalSize = const Size(620, 1240);
+        t.view.devicePixelRatio = 620 / 411;
+        addTearDown(t.view.reset);
+        Bibliotheque.prete = b;
+        // ignore: invalid_use_of_visible_for_testing_member
+        SharedPreferences.setMockInitialValues({'accueil_vu_v1': true, 'surnom_v1': 'Super Lapin', 'livres_geste_v1': true});
+        final p = await Progres.charger();
+        debugDisableShadows = false;
+        Anim.actives = true;
+        final cle = GlobalKey();
+        await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: ecran(p))));
+        await t.runAsync(() async {
+          for (final e in find.byType(Image, skipOffstage: false).evaluate()) {
+            await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+          }
+        });
+        Directory('$film/$nom').createSync(recursive: true);
+        for (var i = 0; i < n; i++) {
+          await geste?.call(t, i);
+          await t.pump(Duration(microseconds: 1000000 ~/ 24));
+          await t.runAsync(() async {
+            for (final e in find.byType(Image).evaluate()) {
+              await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+            }
+            // l'horloge des essais ne bat pas en vrai : la chanson avance d'une image à la fois
+            for (final e in find.byType(CustomPaint).evaluate()) {
+              if ((e.widget as CustomPaint).painter case final Chant c) {
+                c.temps.value = 2700 + i * 1000 ~/ 24;
+                (e.renderObject!.owner!).flushPaint();
+              }
+            }
+            final im = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 620 / 411);
+            File('$film/$nom/${'$i'.padLeft(3, '0')}.png').writeAsBytesSync((await im.toByteData(format: ImageByteFormat.png))!.buffer.asUint8List());
+          });
+        }
+        debugDisableShadows = true;
+        await t.pumpWidget(const SizedBox.shrink());
+        await t.pump(const Duration(seconds: 10));
+      });
+    }
+    return;
   }
 
   for (final MapEntry(key: taille, value: (dp, densite)) in (store ? duStore : tailles).entries) {
@@ -146,7 +219,7 @@ void main() {
         // ignore: invalid_use_of_visible_for_testing_member
         SharedPreferences.setMockInitialValues({
           'accueil_vu_v1': true, 'surnom_v1': 'Super Lapin', 'livres_geste_v1': nom != 'liseuse-geste',
-          'livres_lus_v1': nom == 'pouvoirs' ? [for (final l in b.livres.take(612)) l.id] : lus, 'cartes_lecteur_v1': nom == 'pouvoirs' ? 11 : 0, 'livres_aimes_v1': ['manga-10', 'fables-01'], 'livres_a_lire_v1': ['mega-01', 'amis-03'], 'livres_pages_v1': ['manga-10:4'],
+          'livres_lus_v1': nom == 'pouvoirs' ? [for (final l in b.livres.take(612)) l.id] : (nom == 'etageres' ? const <String>[] : lus), 'cartes_lecteur_v1': nom == 'pouvoirs' ? 11 : 0, 'livres_aimes_v1': ['manga-10', 'fables-01'], 'livres_a_lire_v1': [if (nom != 'etageres') ...['mega-01', 'amis-03']], 'livres_pages_v1': [if (nom != 'etageres') 'manga-10:4'],
         });
         final p = await Progres.charger();
         await p.motReussi('banane');
