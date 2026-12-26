@@ -1,0 +1,39 @@
+{
+  "titre": "La chaise du nuage",
+  "lecon": 210,
+  "Narrateur": {
+    "n1": "C'était le jour du grand repas. Il y avait trente chaises, et trente assiettes. Et plus rien dedans. Au-dessus, un nuage avait l'air très plein.",
+    "n2": "Il avait tout emporté. Il avait seulement oublié une chose. Une cuillère.",
+    "s1": {
+      "texte": "Dans mon assiette, j'invite toutes les familles d'aliments !",
+      "voix": "cours-210",
+      "phrases": [
+        1
+      ]
+    },
+    "n4": {
+      "texte": "Avant de cuisiner, je file au lavabo : de l'eau, du savon, et on frotte !",
+      "de": "m01e02/n4"
+    },
+    "n3": "Il pleuvait, mais doucement. Et partout où il pleuvait, les couleurs revenaient.",
+    "n7": "La trentième chaise trouva quelqu'un pour s'asseoir. Elle était un peu mouillée. Personne ne dit rien.",
+    "n8": "Un nuage reprit du dessert. Deux fois."
+  },
+  "Noé": {
+    "o1": "Fadasse ! C'est toi qui as pris le repas ?",
+    "o2": "Tiens. C'est la mienne. On mange ensemble ?",
+    "o5": "Surtout avec toi. Il restait une chaise. C'était la tienne.",
+    "o3": "À toi d'abord, Fadasse. Une petite bouchée."
+  },
+  "Fadasse": {
+    "f1": "Oui. Tout. C'est à moi. Voilà… Et maintenant, on fait quoi ?",
+    "f3": "Je n'en ai pas. Personne ne m'en a jamais donné.",
+    "f4": "Ensemble ? Avec tout le monde ? Même… avec moi ?",
+    "f5": "Oh. C'est bleu. C'est doux. Et ça pique un tout petit peu. Oh !",
+    "f2": "Il en reste ? C'est… c'est pour un ami."
+  },
+  "Potiron": {
+    "p1": "Le fromage blanc, le miel, la vanille. Toi, tu mélanges.",
+    "p2": "Les myrtilles, et les physalis coupés en deux. Et la plus grande part, on la garde pour le nuage."
+  }
+}

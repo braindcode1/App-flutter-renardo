@@ -3,7 +3,7 @@
 import { existsSync } from 'node:fs'
 import { resolve, join } from 'node:path'
 import { prof, chose } from './commun.mjs'
-export const MAP = Object.freeze({tomate:'tomatina',carotte:'carotin',citron:'citronella',fraise:'fraisie',pomme:'pommeline',petitpois:'pisette',brocoli:'broco',poire:'poirella',champignon:'champi',orange:'orangine',aubergine:'aubergina',citrouille:'chef-potiron',myrtille:'myrtillou',banane:'bananette',concombre:'concombrine',mais:'cornelio',betterave:'betteravine',epinard:'epinardo',kiwi:'kevin-kiwi',courgette:'zara',avocat:'aguacata',lentille:'leontine'})
+export const MAP = Object.freeze({tomate:'tomatina',carotte:'carotin',citron:'citronella',fraise:'fraisie',pomme:'pommeline',petitpois:'pisette',brocoli:'broco',poire:'poirella',champignon:'champi',orange:'orangine',aubergine:'aubergina',citrouille:'chef-potiron',myrtille:'myrtillou',banane:'bananette',concombre:'concombrine',mais:'cornelio',betterave:'betteravine',epinard:'epinardo',kiwi:'kevin-kiwi',courgette:'zara',avocat:'aguacata',lentille:'leontine','pois-chiche':'chicho','farine-de-ble':'petit-grain',violette:'violette',poireau:'poireau',cacahuete:'cacahuete',chocolat:'cacao',menthe:'menta'})
 const base=process.env.MIAMONDE_HD?resolve(process.env.MIAMONDE_HD):null
 const asset=(id)=>base&&existsSync(join(base,id+'.glb'))?join(base,id+'.glb'):null
 export function profM(id,place,o={}){
