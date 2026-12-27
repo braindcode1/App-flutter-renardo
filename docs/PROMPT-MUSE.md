@@ -67,14 +67,14 @@ Ouvre https://play.google.com/console et cherche com.braindcode.renardeau.payant
 - Prix : demande-moi le prix, je le tape. Si la console réclame un profil de paiement, arrête-toi : c'est à moi.
 
 ÉTAPE 2 BIS : les classes et les enfants à débloquer (Monétiser avec Play > Produits > Produits ponctuels)
-L'application s'achète 9,90 € et comprend un enfant et une classe. Le reste se paie une seule fois : 9 produits.
+L'application s'achète 9,90 € et comprend un enfant et une classe. Le reste se paie une seule fois : 8 produits.
 La console n'accepte ces produits qu'après l'envoi d'un fichier .aab qui contient la facturation Google : si elle le
 réclame, fais d'abord l'étape 5 (test interne), puis reviens ici.
 - Si la console réclame un profil de paiement ou un compte marchand, arrête-toi : c'est à moi.
-- Crée ces 9 produits. L'identifiant doit être recopié exactement : il ne se change plus jamais et ne se réutilise pas.
+- Crée ces 8 produits. L'identifiant doit être recopié exactement : il ne se change plus jamais et ne se réutilise pas.
   Pour chacun : option d'achat « Acheter » (jamais « Louer »), quantité multiple désactivée, compatible avec les anciennes
   versions de la facturation si la case existe.
-  Prix : 14,90 € TTC pour chacun. Je tape le premier prix, tu me montres les 8 autres avant de les enregistrer.
+  Prix : 14,90 € TTC pour chacun. Je tape le premier prix, tu me montres les 7 autres avant de les enregistrer.
 
   Identifiant      | Nom                       | Description
   classe_cp        | La classe de CP           | Toutes les leçons, les quiz et les jeux du CP, pour toute la famille.
@@ -82,7 +82,6 @@ réclame, fais d'abord l'étape 5 (test interne), puis reviens ici.
   classe_ce2       | La classe de CE2          | Toutes les leçons, les quiz et les jeux du CE2, pour toute la famille.
   classe_cm1       | La classe de CM1          | Toutes les leçons, les quiz et les jeux du CM1, pour toute la famille.
   classe_cm2       | Le CM2, et la 6e offerte  | Les leçons, les quiz et les jeux du CM2 et de la sixième, pour toute la famille.
-  classe_sixieme   | La classe de 6e           | Toutes les leçons, les quiz et les jeux de la sixième, pour toute la famille.
   enfant_2         | Un 2e enfant              | Sa progression à lui, et sa première classe offerte.
   enfant_3         | Un 3e enfant              | Sa progression à lui, et sa première classe offerte.
   enfant_4         | Un 4e enfant              | Sa progression à lui, et sa première classe offerte.
@@ -90,11 +89,11 @@ réclame, fais d'abord l'étape 5 (test interne), puis reviens ici.
 - Pays : les mêmes que l'application. Montre-moi les prix convertis avant d'enregistrer. Un prix plus doux au Maghreb et en
   Afrique : demande-moi.
 - Si la console demande une catégorie de taxe, une adresse ou une déclaration, lis-moi la question.
-- À mon « oui », active les 9 produits. Un produit qui n'est pas « Actif » n'apparaît pas dans l'application.
+- À mon « oui », active les 8 produits. Un produit qui n'est pas « Actif » n'apparaît pas dans l'application.
 - Essai sans payer : Paramètres > Tests de licence. Je tape l'adresse du compte de mon téléphone. Réponse : LICENSED.
 - Essai à faire avec moi, avec l'application installée depuis le lien de test interne (jamais depuis le fichier APK de GitHub :
   les achats n'y marchent pas) : Espace Parents > « Classes et enfants à ajouter ».
-  1. les 9 prix s'affichent ; 2. j'achète le CM2 avec la carte de test : l'animation et le film se lancent, le CM2 ET la 6e
+  1. les 8 prix s'affichent (la 6e n'a pas de prix : elle s'ouvre avec le CM2) ; 2. j'achète le CM2 avec la carte de test : l'animation et le film se lancent, le CM2 ET la 6e
   s'ouvrent ; 3. j'ajoute un 2e enfant : il choisit sa première classe, offerte ; 4. je désinstalle, je réinstalle, je
   touche « Retrouver mes achats » : tout revient. Note ce qui ne marche pas.
 - Anciens acheteurs : une application déjà utilisée reste complète après la mise à jour. Si l'un d'eux change de téléphone et
@@ -107,7 +106,7 @@ réclame, fais d'abord l'étape 5 (test interne), puis reviens ici.
   doit s'afficher et parler de « L'école de Riko »).
 - Accès à l'application : tout est disponible sans identifiant. Un code parental peut être créé par l'adulte dans
   l'application ; il n'y en a pas au départ.
-- Annonces : non. Identifiant publicitaire : non. Achats intégrés : oui, 9 produits à paiement unique, sans abonnement.
+- Annonces : non. Identifiant publicitaire : non. Achats intégrés : oui, 8 produits à paiement unique, sans abonnement.
 - Public cible : 6-8 ans et 9-12 ans. Programme Familles : montre-moi chaque engagement avant de cocher.
 - Classification du contenu : catégorie Éducation / Référence. Violence, peur, sexualité, langage grossier, drogue,
   jeux d'argent, position : non. Achats dans l'application : OUI (voir l'étape 2 BIS).

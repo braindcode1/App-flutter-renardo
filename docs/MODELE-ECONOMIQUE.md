@@ -11,7 +11,7 @@ Toujours ouverts : la bibliothèque, les histoires, la récré, l'avatar, le Gra
 
 ## Les règles
 - **La classe comprise** est la première choisie pour l'enfant. Elle se corrige pendant 7 jours, puis ne change plus.
-- **La 6e offerte** vient du CM2 *acheté* (`classe_cm2`). Un enfant dont la classe comprise est le CM2 n'a pas la 6e.
+- **La 6e n'a pas de prix.** Elle s'ouvre seulement avec le CM2 : quand il est acheté (`classe_cm2`), ou quand il est la classe comprise. Un enfant qui choisit la 6e au départ reçoit donc aussi le CM2.
 - **Les jeux suivent leur classe** : un jeu est dans les classes de toutes les leçons qui le proposent (`leconsDuJeu`). Classe fermée,
   jeu fermé. Classe ouverte, il s'ouvre après sa leçon, comme avant. Les jeux sans leçon s'ouvrent avec le nombre d'activités.
 - **Une famille d'avant** (application déjà utilisée quand la version 1.22.0 arrive) garde tout. La version sans Internet aussi.
@@ -20,7 +20,7 @@ Toujours ouverts : la bibliothèque, les histoires, la récré, l'avatar, le Gra
   achats est derrière la porte parentale (règles « Familles » de Google Play).
 
 ## Dans le code
-- `lib/data/boutique.dart` : les 9 identifiants (ne jamais les renommer), les droits (`Acces`), Google Play (`GooglePlay`, `Boutique`).
+- `lib/data/boutique.dart` : les 8 identifiants (ne jamais les renommer), les droits (`Acces`), Google Play (`GooglePlay`, `Boutique`).
 - `lib/ecrans/boutique.dart` : leçon d'une autre classe, page des achats, ajout d'un enfant, fête de déblocage et son film.
 - Porte unique : `EcranActivite` et `EcranDevoir` ; pour les jeux, `JeuxOuverts.ouvert`.
 - Les films : `tool/serie/deblocages.mjs`, rangés sur le site dans `/deblocages-riko/`. Sans Internet, l'animation suffit.

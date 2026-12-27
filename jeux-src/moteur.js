@@ -201,6 +201,9 @@ function boutons(liste) {
   touches = {};
   bas.hidden = liste.length === 0;
   bas.classList.toggle('serre', liste.length > 3);
+  const coin = liste.length === 1 && liste[0].classe === 'bleu ecoute';
+  bas.classList.toggle('coin', coin);
+  document.body.classList.toggle('coin', coin);
   return liste.map((b) => {
     const el = document.createElement('button');
     el.className = `gros ${b.classe || ''}`;

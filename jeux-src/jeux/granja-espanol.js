@@ -1,3 +1,4 @@
+import { niveau, nbChoix, direEs, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/granja-espanol.js
 // Jeu — La granja : les animaux de la ferme en espagnol (après la leçon 183 « Los animales de la granja »).
@@ -146,6 +147,8 @@ export default {
     };
 
     // ---------- déroulé
+    // CP : on entend le nom avant de le toucher ; CM1 et plus : quatre noms ; CM2 et 6e : plus aucun mot français
+    const niv = niveau(api);
     const ordre = api.melanger(fiches);
     const tirage = [...ordre, ordre[api.hasard(5)]].slice(0, MANCHES);
     let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], els = [], precedent = null, aRevoir=null;
@@ -178,14 +181,15 @@ export default {
       precedent = a;
       ecrire('¿ ... ?');
       api.apres(0.35, () => montrer(a));
-      choix = api.melanger([a, ...api.melanger(fiches.filter((f) => f !== a)).slice(0, 2)]);
+      choix = api.melanger([a, ...api.melanger(fiches.filter((f) => f !== a)).slice(0, nbChoix(niv) - 1)]);
       bon = choix.indexOf(a);
-      const classes = ['texte', 'texte vert', 'texte bleu'];
+      const classes = ['texte', 'texte vert', 'texte bleu', 'texte violet'];
       els = api.boutons(choix.map((c, i) => ({ html: c.es, classe: classes[i], touche: String(i + 1), action: () => choisir(i) })));
       hud.consigne(`Animal ${manche + 1} / ${MANCHES} — choisis son nom en espagnol`);
-      const q = deja ? 'Il revient ! Tu te souviens de son nom ?' : '¿Quién es? Qui est-ce ?';
+      const q = niv === 1 ? `Écoute : « ${a.es} ». Touche ce nom\u00a0!` : niv >= 5 ? '¿Quién es?' : deja ? 'Il revient ! Tu te souviens de son nom ?' : '¿Quién es? Qui est-ce ?';
       hud.question(a.ami ? q : `${q} (${a.fr})`);
-      api.dire(deja ? 'Il revient ! Tu te souviens de son nom en espagnol ?' : 'Qui est-ce ? Choisis son nom en espagnol.');
+      if (niv === 1) direEs(api, a.es, 0.5);
+      else api.dire(deja ? 'Il revient ! Tu te souviens de son nom en espagnol ?' : 'Qui est-ce ? Choisis son nom en espagnol.');
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       api.apres(0.9, () => { ouvert = true; exposer(); });
     };
@@ -196,6 +200,7 @@ export default {
       exposer();
       const a = tirage[manche];
       const c = choix[i];
+      direEs(api, a.es, APRES);
       hud.temps((manche + 1) / MANCHES);
       ecrire(a.es);
       if (els[bon]) els[bon].style.background = '#2E8B57';
@@ -222,7 +227,7 @@ export default {
     };
 
     api.touchable(renard.groupe, () => {
-      if (ouvert) { api.dire('Qui est-ce ? Choisis son nom en espagnol.'); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
+      if (ouvert) { if (niv === 1) direEs(api, tirage[manche].es); else api.dire('Qui est-ce ? Choisis son nom en espagnol.'); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
     });
 
     api.boutons([]);

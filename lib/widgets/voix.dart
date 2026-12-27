@@ -28,7 +28,7 @@ class Voix extends ChangeNotifier {
   final Map<String, String> _boucheDe = {};
 
   /// Les enregistrements des « Langues du monde », dits par une voix de la langue : `zh-ni-hao`, `pt-ola`…
-  static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi)-[a-z0-9-]+$');
+  static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi|el|ru)-[a-z0-9-]+$');
 
   /// Les morceaux de l'atelier des mots (« ba », « ch », « le ») : ils se jouent par leur nom, jamais à la place d'une phrase.
   static final morceau = RegExp(r'^(syl|son|outil)-');

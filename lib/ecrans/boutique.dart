@@ -188,7 +188,7 @@ class _EcranBoutiqueState extends State<EcranBoutique> {
                 ),
                 if (widget.voulue case final v? when !p.classeOuverte(v) && !p.accesComplet) ...[
                   const SizedBox(height: 12),
-                  Text('${v.classe.libelle} n\'est pas encore ouverte. Les classes déjà ouvertes continuent.', key: const Key('classe-voulue'), style: const TextStyle(fontWeight: FontWeight.w800, color: Couleurs.rouge)),
+                  Text('${v.classe.libelle} n\'est pas encore ouverte.${v == NiveauScolaire.sixieme ? ' Elle s\'ouvre avec le CM2.' : ''} Les classes déjà ouvertes continuent.', key: const Key('classe-voulue'), style: const TextStyle(fontWeight: FontWeight.w800, color: Couleurs.rouge)),
                 ],
                 if (!p.accesComplet) ...[
                   const SizedBox(height: 18),
@@ -241,7 +241,7 @@ class _EcranBoutiqueState extends State<EcranBoutique> {
   Widget _ligneClasse(NiveauScolaire n) {
     // chaque enfant l'a déjà (achetée, ou sa classe comprise) : rien à payer
     final ouverte = p.profils.every((x) => p.classeOuvertePour(x.id, n)), achetee = p.achats.any((a) => Produits.ouvre(a).contains(n));
-    final offerteA = [for (final x in p.profils) if (p.classeOffertePour(x.id) == n) x.nom];
+    final offerteA = [for (final x in p.profils) if (p.classeOffertePour(x.id) case final o? when Produits.avec(o).contains(n)) x.nom];
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Carte(
@@ -263,11 +263,13 @@ class _EcranBoutiqueState extends State<EcranBoutique> {
                   decoration: BoxDecoration(color: Couleurs.or, borderRadius: BorderRadius.circular(20)),
                   child: const Text('+ la 6e offerte', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Couleurs.encre)),
                 ),
-              if (!ouverte && n == NiveauScolaire.sixieme && !p.classeOuverte(NiveauScolaire.cm2))
-                const Text('Offerte avec le CM2', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: Couleurs.violet)),
+              if (!ouverte && n == NiveauScolaire.sixieme)
+                const Text('Offerte avec le CM2', key: Key('sixieme-avec-cm2'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: Couleurs.violet)),
             ]),
           ),
-          if (ouverte) const Icon(Icons.check_circle_rounded, color: Couleurs.sapin, size: 30) else _prix(Produits.classe(n), () => _classe(n)),
+          if (ouverte) const Icon(Icons.check_circle_rounded, color: Couleurs.sapin, size: 30)
+          // la sixième n'a pas de prix : elle s'ouvre avec le CM2
+          else if (n != NiveauScolaire.sixieme) _prix(Produits.classe(n), () => _classe(n)),
         ]),
       ),
     );
@@ -307,7 +309,15 @@ Future<void> ajouterEnfant(BuildContext context, Progres p) async {
 
 /// Les films des déblocages, sur le site : un par classe, et un pour l'arrivée d'un enfant (tool/serie/deblocages.mjs).
 abstract final class FilmsDeblocage {
-  static const tailles = <String, (int, String)>{};
+  static const tailles = <String, (int, String)>{
+    'cp': (1324771, '11966227a3c6d9dd7290c0c695c0257a9461cc18cbd507262dc050d28c37fecf'),
+    'ce1': (1471599, 'c755bdd0592fb10f7f80c9ca014bc479cde1be301dc892fe6987601b839e9341'),
+    'ce2': (1505763, 'c1f0cd45464c4c9631302c1269e263559ef0b227c0579995d9a6684e83028a76'),
+    'cm1': (1235156, '14544105b1ecedfed7ec0730cb485c0a0bfe8d300949821588bcab4f3c55d940'),
+    'cm2': (2047984, '699ee8fd3e8ee446fe513ec47f8b9ec90cb3c6305b670c1ccd7dde136ef8c842'),
+    'sixieme': (1378415, 'df767f92f19c84fd85f16da677c74d125421db59ad7fb01fb6d8943e853ebaff'),
+    'enfant': (1537954, '7c6b089ba2dd79a8c0dbfd2a90102c40ca60aa98b2540a6aba499f99ae4aed99'),
+  };
 
   static VideoSite? de(String nom) => switch (tailles[nom]) {
         final (int, String) t => VideoSite(nom: 'debloque-$nom', adresse: Uri.https(VideoSite.siteActuel, '/deblocages-riko/$nom.mp4'), taille: t.$1, sha256: t.$2),

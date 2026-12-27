@@ -1,3 +1,4 @@
+import { niveau, direEs, boutonEcoute, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/casa-pieces.js
 // Jeu — Mi casa : les pièces de la maison en espagnol (leçon 184).
@@ -130,6 +131,8 @@ export default {
     // quatre places (bas gauche, bas droite, haut gauche, haut droite), les pièces mélangées une fois par partie
     const POSITIONS = [{ x: -1.35, y0: 0 }, { x: 1.35, y0: 0 }, { x: -1.35, y0: 2.15 }, { x: 1.35, y0: 2.15 }];
     const SLOTS=[[-.62,-.48],[.05,-.43],[.62,-.48],[-.62,-1.03],[.05,-1.02],[.62,-1.02]];
+    // CP et CE1 : la réponse en français ; CM1 : plus de français ; CM2 et 6e : on écoute le nom de l'objet sans le lire
+    const niv = niveau(api);
     const places = api.melanger(PIECES).map((piece, i) => {
       const { x, y0 } = POSITIONS[i];
       const g = new THREE.Group();
@@ -144,7 +147,7 @@ export default {
       boite(.035,.46,.045,'#FFF8EC',-.58,1.2,-1.46,g);boite(.51,.035,.045,'#FFF8EC',-.58,1.2,-1.46,g);
       for(const dx of [-.32,.32])boite(.12,.58,.055,piece.couleur,-.58+dx,1.2,-1.44,g);
       const tapis=new THREE.Mesh(new THREE.PlaneGeometry(1.02,.68),matiere(THREE,piece.couleur,'tissu',[2,2],.94));tapis.rotation.x=-Math.PI/2;tapis.position.set(-.42,.125,-.65);g.add(tapis);
-      const pan = panneau(piece.es, piece.couleur, '#FFF8EC');
+      const pan = panneau(niv === 1 || niv === 2 ? `${piece.es} = ${piece.fr}` : piece.es, piece.couleur, '#FFF8EC');
       pan.position.set(0, 1.72, 0.04);
       g.add(pan);
       scene.add(g);
@@ -173,7 +176,7 @@ export default {
     let manche = -1, juste = 0, ouvert = false, bon = -1, faux = -1, courant = [], ami = null;
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
-      api.dire(`Où ranger ${tirage[manche].fr} ? Touche la bonne pièce.`);
+      direEs(api, tirage[manche].es);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
     });
 
@@ -220,6 +223,7 @@ export default {
     };
 
     const finir = () => {
+      api.boutons([]);
       hud.question(null);
       hud.consigne('');
       api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
@@ -234,8 +238,9 @@ export default {
       bon = places.findIndex((p) => p.piece.id === o.piece);
       faux = places.findIndex((p) => p.piece.id !== o.piece && !o.aussi.includes(p.piece.id));
       hud.consigne(`Objet ${manche + 1} / ${MANCHES} — touche la bonne pièce`);
-      hud.question(`¿Dónde va ${o.es}? (${o.fr})`);
-      api.dire(`Où ranger ${o.fr} ? Lis les panneaux et touche la bonne pièce.`);
+      hud.question(niv >= 5 ? 'Écoute, puis range l\'objet : ¿dónde va?' : niv === 4 ? `¿Dónde va ${o.es}?` : `¿Dónde va ${o.es}? (${o.fr})`);
+      direEs(api, o.es);
+      api.boutons(boutonEcoute(() => ouvert && direEs(api, o.es)));
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       courant = await sortir(o);
       api.apres(0.4, () => { ouvert = true; exposer(); });
@@ -250,6 +255,7 @@ export default {
       const bonne = placeDe(o.piece);
       const exact = pl === bonne;
       const accepte = o.aussi.includes(pl.piece.id);
+      direEs(api, (accepte ? pl : bonne).piece.es, APRES);
       hud.temps((manche + 1) / MANCHES);
       api.tween(pl.pan.scale, { x: 1.15, y: 1.15 }, 0.15, 'sortie').then(() => api.tween(pl.pan.scale, { x: 1, y: 1 }, 0.4, 'rebond'));
       if (exact || accepte) {

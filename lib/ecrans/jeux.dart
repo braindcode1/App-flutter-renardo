@@ -10,6 +10,7 @@ import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
@@ -409,7 +410,7 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _lancer() async {
     try {
-      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots});
+      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots, 'classe': widget.progres.niveauScolaire?.age});
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))

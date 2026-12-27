@@ -2,6 +2,7 @@
 // Un mot anglais est joué ; trois pierres flottent, chacune avec une image : la bonne vient s'ajouter au pont et
 // Renardeau avance d'un pas. Une manche sur quatre, c'est l'inverse : une image s'allume, trois boutons font entendre
 // trois mots, puis l'enfant touche la pierre du bon mot. 8 pierres pour atteindre l'autre rive. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites } from '../anglais.js';
 import { textureSol, enseigne } from '../decor-studio.js';
 
@@ -101,7 +102,9 @@ export default {
     const reflets=XS.map(x=>{const r=new THREE.Mesh(new THREE.RingGeometry(.69,.78,40),new THREE.MeshBasicMaterial({color:'#d2e7ec',transparent:true,opacity:.45,side:THREE.DoubleSide}));r.rotation.x=-Math.PI/2;r.position.set(x,.023,0);scene.add(r);return r;});
 
     // ---------- les mots de la partie : d'abord ceux des activités déjà faites
-    const cibles = prefererFaites(api, MOTS, PIERRES);
+    // CP : des mots courts, traduits au début ; CM1 et plus : images de la même famille ; CM2 et 6e : surtout trois mots à comparer
+    const niv = niveau(api), aEnvers = (m) => (niv === 1 ? false : niv >= 5 ? m % 3 !== 0 : niv === 4 ? m % 2 === 1 : m % 4 === 3);
+    const cibles = prefererFaites(api, niv === 1 ? MOTS.filter((x) => x.en.length <= 6 && !x.en.includes(' ')) : MOTS, PIERRES);
     let cible = null, trio = [], inverse = false, pose = 0;
     const ecouterTrio = () => trio.forEach((mot, i) => api.apres(i * 1.7, () => k.ecouter(mot.en)));
 
@@ -112,8 +115,11 @@ export default {
       fin: (j, t) => `${j} pierre${j > 1 ? 's' : ''} trouvée${j > 1 ? 's' : ''} du premier coup sur ${t}. Une image aide à comprendre un mot anglais !`,
       async manche(m) {
         cible = cibles[m];
-        inverse = m % 4 === 3;
-        trio = api.melanger([cible, ...api.melanger(MOTS.filter((x) => x !== cible)).slice(0, 2)]);
+        inverse = aEnvers(m);
+        const autres = api.melanger(MOTS.filter((x) => x !== cible));
+        if (niv >= 4) autres.sort((a, b) => (b.act === cible.act) - (a.act === cible.act));
+        else if (niv === 1) autres.sort((a, b) => (a.act === cible.act) - (b.act === cible.act));
+        trio = api.melanger([cible, ...autres.slice(0, 2)]);
         pierres.forEach((p, i) => {
           p.mot = trio[i];
           p.dessus.material = k.image(p.mot.nom, p.mot.en);
@@ -132,9 +138,9 @@ export default {
         await api.attendre(0.45);
         return inverse
           ? { consigne: 'Écoute les trois mots : touche la pierre portant le bon numéro.', ecoute: ecouterTrio }
-          : { consigne: 'Écoute le mot anglais, puis touche la bonne image !', ecoute: () => k.ecouter(cible.en) };
+          : { consigne: niv === 1 && m < 4 ? `« ${cible.en} » : c'est ${cible.fr}. Touche la bonne image !` : 'Écoute le mot anglais, puis touche la bonne image !', ecoute: () => k.ecouter(cible.en) };
       },
-      boutons: (m, ecoute) => (m % 4 === 3
+      boutons: (m, ecoute) => (aEnvers(m)
         ? [0, 1, 2].map((i) => ({ html: `🔊 ${i + 1}`, classe: `${CLASSES[i]} texte`, action: () => k.ecouter(trio[i].en), touche: String(i + 1) }))
         : [{ html: '🔊 Réécouter', classe: 'bleu texte', action: ecoute, touche: ' ' }]),
       verifier: (i) => (pierres[i].mot === cible

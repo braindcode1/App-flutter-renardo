@@ -122,20 +122,23 @@ void main() {
     expect(p.prochaineLecon(contenu).ageMin, 8);
   });
 
-  test('le CM2 acheté offre la sixième, pas l\'inverse, ni le CM2 compris au départ', () async {
+  test('le CM2 et la sixième s\'ouvrent ensemble, achetés ou compris au départ ; la sixième seule n\'est pas en vente', () async {
     final p = await neuve();
     await p.changerNiveauScolaire('', NiveauScolaire.cp);
     await p.garderAchats({'classe_cm2'});
     expect(ages(p), {6, 10, 11});
     await p.garderAchats({'classe_sixieme'});
-    expect(ages(p), {6, 11});
+    expect(ages(p), {6}, reason: 'la sixième n\'a pas de prix');
     final q = await neuve();
     await q.changerNiveauScolaire('', NiveauScolaire.cm2);
-    expect(ages(q), {10});
+    expect(ages(q), {10, 11});
+    final r = await neuve();
+    await r.changerNiveauScolaire('', NiveauScolaire.sixieme);
+    expect(ages(r), {10, 11});
   });
 
   test('les identifiants de Google Play sont fixés', () {
-    expect(Produits.tous, {'classe_cp', 'classe_ce1', 'classe_ce2', 'classe_cm1', 'classe_cm2', 'classe_sixieme', 'enfant_2', 'enfant_3', 'enfant_4'});
+    expect(Produits.tous, {'classe_cp', 'classe_ce1', 'classe_ce2', 'classe_cm1', 'classe_cm2', 'enfant_2', 'enfant_3', 'enfant_4'});
   });
 
   test('un enfant de plus : une place achetée, et sa première classe comprise', () async {
@@ -207,6 +210,8 @@ void main() {
     await Boutique.demarrer(p, magasin: m);
     await montrer(t, EcranBoutique(contenu: contenu, progres: p));
     expect(find.text('14,90 €'), findsWidgets);
+    expect(find.byKey(const Key('acheter-classe_sixieme')), findsNothing);
+    expect(find.byKey(const Key('sixieme-avec-cm2')), findsOneWidget);
     await capture(t, 'boutique');
     // annulé : rien ne s'ouvre
     m.reponse = Etat.annule;

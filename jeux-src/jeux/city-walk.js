@@ -6,6 +6,7 @@
 // the park. », puis « Thank you so much! » et « You're welcome. ».
 // Le chemin est calculé par le code : il ne repasse jamais par le même carrefour et finit au musée.
 // La ville (rues, maisons, musée, parc, arbres) est dessinée en code avec des formes simples. Pas de chrono.
+import { niveau } from '../langues.js';
 import { outils, partie, nb } from '../anglais.js';
 
 const S = 6; // distance entre deux carrefours (mètres)
@@ -284,8 +285,9 @@ export default {
         }
         bon = chemin.seq[m];
         montrer();
-        const d = DIRS[bon];
-        return { consigne: `On te répond : « ${d.en} » Touche la bonne flèche.`, ecoute: () => out.ecouter(d.en) };
+        const d = DIRS[bon], niv = niveau(api);
+        // CP et CE1 : la traduction ; CM1 et plus : on écoute sans lire
+        return { consigne: niv >= 4 ? 'Écoute la réponse, puis touche la bonne flèche.' : `On te répond : « ${d.en} »${niv && niv < 3 ? ` (${d.fr})` : ''} Touche la bonne flèche.`, ecoute: () => out.ecouter(d.en) };
       },
       boutons(m,rejouer){return [{html:'🔊 Écouter',classe:'bleu texte',action:rejouer,touche:' '},...['←','↑','→'].map((html,i)=>({html,action:()=>jeu.toucher(i),touche:['ArrowLeft','ArrowUp','ArrowRight'][i]}))];},
       verifier(i) {

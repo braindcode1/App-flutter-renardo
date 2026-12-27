@@ -3,6 +3,7 @@
 // quatre panneaux. Il glisse dans le saladier. Erreur : Renardeau dit l'étape en français et la consigne est rejouée.
 // Recette des pancakes (activité 85), puis celle du shortbread si l'activité 93 est faite ; « Bake for 20 minutes » :
 // Renardeau fait cuire lui-même, la plaque de biscuits apparaît. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie } from '../anglais.js';
 import { decorCuisine } from '../decor-langues-studio.js';
 
@@ -124,7 +125,9 @@ export default {
           p.g.rotation.y = -Math.PI / 2;
           await api.tween(p.g.rotation, { y: 0 }, 0.25, 'sortie');
         }));
-        return { consigne: etape.en, ecoute: () => k.ecouter(etape.en) };
+        // CP et CE1 : la traduction ; CM1 et plus : on écoute sans lire
+        const niv = niveau(api);
+        return { consigne: niv >= 4 ? 'Écoute la recette : que faut-il ?' : niv && niv < 3 ? `${etape.en} ${etape.fr}` : etape.en, ecoute: () => k.ecouter(etape.en) };
       },
       verifier(i) {
         const nom = panneaux[i].nom;

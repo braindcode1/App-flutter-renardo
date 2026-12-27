@@ -3,6 +3,7 @@
 // wagons portent des morceaux de la phrase anglaise, mélangés sur la voie de garage. L'enfant les touche dans l'ordre :
 // chacun s'accroche derrière la locomotive. Phrase complète : le train part et la phrase anglaise est jouée.
 // Un wagon mal placé revient doucement sur la voie de garage, avec un indice. 6 phrases. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites } from '../anglais.js';
 import { decorGare } from '../decor-langues-studio.js';
 
@@ -109,7 +110,9 @@ export default {
       return { g, caisse, panneau, texte, rang, garage: true };
     };
 
-    const cibles = prefererFaites(api, PHRASES, MANCHES);
+    // CP et CE1 : les phrases les plus courtes, avec le modèle à écouter ; CM2 et 6e : les plus longues
+    const niv = niveau(api), parTaille = [...PHRASES].sort((a, b) => a.en.length - b.en.length);
+    const cibles = prefererFaites(api, niv && niv < 3 ? parTaille.slice(0, 8) : niv >= 5 ? parTaille.slice(-8) : PHRASES, MANCHES);
     const jeu = partie(api, {
       total: MANCHES,
       titre: 'Phrase',
@@ -126,7 +129,7 @@ export default {
         // le train revient en gare
         train.position.z = 9;
         await api.tween(train.position, { z: 0 }, 1.4, 'sortie');
-        return { consigne: phrase.fr, ecoute: () => api.dire(phrase.fr) };
+        return { consigne: phrase.fr, ecoute: () => (niv && niv < 3 ? k.ecouter(phrase.en) : api.dire(phrase.fr)) };
       },
       verifier: (i) => (wagons[i].texte === phrase.morceaux[pose]
         ? { juste: true, fini: pose + 1 === phrase.morceaux.length }

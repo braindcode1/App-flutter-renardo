@@ -1,6 +1,7 @@
 // Jeu — Les écritures du monde (« Le monde et nous », leçon 641 « Les écritures du monde », CE1 et plus).
 // 1) une montgolfière porte un mot : l'enfant reconnaît son écriture ; 2) il trie des étiquettes : toutes celles d'une même écriture.
 // Les mots sont affichés avec les polices du téléphone. Si une écriture n'y est pas, elle est laissée de côté : jamais de carré vide.
+import { niveau, nbChoix } from '../langues.js';
 import { creerPanneau, boutons } from '../panneau.js';
 import { avecVoix } from '../voix-jeu.js';
 
@@ -99,9 +100,15 @@ export default {
     // la place de chaque montgolfière reconnue, en deux rangs au fond
     const place = (i) => (i < 4 ? [-1.65 + i * 1.1, 1.95, -1.6] : [-1.1 + (i - 4) * 1.1, 0.95, -2.2]);
 
+    // Le mot reconnu se dit dans sa langue (assets/voix : « ar-mot-soleil »…) ; le braille et le latin se lisent en français.
+    const CLIPS = { arabe: 'ar', chinoise: 'zh', devanagari: 'hi', grecque: 'el', cyrillique: 'ru' };
+    const clip = (k, n) => (CLIPS[k] ? `${CLIPS[k]}-mot-${SENS[n]}` : '');
+    m.zone.addEventListener('pointerdown', (e) => { const c = e.target.closest('[data-son]'); if (c) api.ecouter(c.dataset.son); });
+    // CP : cinq écritures, deux choix ; CM1 et plus : quatre choix, sans autre exemple en CM2 et en 6e
+    const niv = niveau(api);
     let temps = 0;
     return m.lancer(async () => {
-      const tour = api.melanger(cles), RANGS = Math.min(3, cles.length - 1), TOTAL = tour.length + RANGS;
+      const tour = api.melanger(cles).slice(0, niv === 1 ? 5 : 9), RANGS = Math.min(3, cles.length - 1), TOTAL = tour.length + RANGS;
       hud.consigne('Les écritures du monde');
       question('Il existe beaucoup de façons d’écrire. Chaque montgolfière porte un mot : reconnais son écriture !');
       await m.bouton1('On s’envole !');
@@ -114,15 +121,17 @@ export default {
         b.position.set(0.75, -0.6, 0.6);
         b.scale.setScalar(1.25);
         api.tween(b.position, { y: 0.75 }, 0.9, 'sortie');
-        const autres = api.melanger(cles.filter((x) => x !== k)).slice(0, 2);
-        m.panneau(`<div class="carte mot">${mot(k, n)}</div>${boutons(api.melanger([k, ...autres]).map((x) => [x, ECRITURES[x].nom, '#23324A']), { hauteur: 64, taille: innerWidth < 380 ? 15 : 18 })}${boutons([['exemple','Voir un autre mot','#7754BC']],{hauteur:42,taille:16})}`);
+        const autres = api.melanger(cles.filter((x) => x !== k)).slice(0, nbChoix(niv) - 1);
+        m.panneau(`<div class="carte mot">${mot(k, n)}</div>${boutons(api.melanger([k, ...autres]).map((x) => [x, ECRITURES[x].nom, '#23324A']), { hauteur: niv >= 4 ? 52 : 64, colonnes: niv >= 4 ? 2 : undefined, taille: innerWidth < 380 ? 15 : 18 })}${niv >= 5 ? '' : boutons([['exemple','Voir un autre mot','#7754BC']],{hauteur:42,taille:16})}`);
         let bien=true;for(;;){const c=await m.clic(null,k);if(c===k)break;
           if(c==='exemple'){m.zone.querySelector('.mot').innerHTML=mot(k,n)+`<div style="font:700 19px/1.1 inherit">Autre mot : ${mot(k,(n+1)%SENS.length)}</div>`;m.bouton(c).disabled=true;continue;}
           bien=false;m.bouton(c).disabled=true;m.verdict(false,compare(ECRITURES[c]));
         }
         m.manche(bien, TOTAL);
         m.verdict(true, cest(e));
-        m.panneau(`<div class="carte mot">${mot(k, n)}<div>Ce mot veut dire « ${SENS[n]} ». ${e.savoir}</div></div>${boutons([['ok', 'Montgolfière, envole-toi !', '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.17), taille: 21 })}`);
+        const dit = clip(k, n);
+        if (dit) api.apres(1.2, () => api.ecouter(dit));
+        m.panneau(`<div class="carte mot"${dit ? ` data-son="${dit}" style="cursor:pointer"` : ''}>${mot(k, n)}<div>${dit ? '🔊 ' : ''}Ce mot veut dire « ${SENS[n]} ». ${e.savoir}</div></div>${boutons([['ok', 'Montgolfière, envole-toi !', '#2E8B57']], { hauteur: Math.min(84, innerHeight * 0.17), taille: 21 })}`);
         await m.clic(['ok']);
         const [x, y, z] = place(i);
         ciel.push({ b, y, i });
@@ -147,6 +156,7 @@ export default {
           const c = await m.clic(null, [...reste][0]), [x, n] = c.split('-');
           m.bouton(c).disabled = true;
           if (reste.delete(c)) {
+            if (clip(k, +n)) api.ecouter(clip(k, +n));
             m.bouton(c).classList.add('juste');
             if (reste.size) { hud.bandeau('Oui !', '#2E8B57', 700); hud.question(`Oui, « ${SENS[n]} » ! Encore une étiquette : ${e.nom.toLowerCase()}.`); }
           } else {

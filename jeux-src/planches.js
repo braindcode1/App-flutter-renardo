@@ -1,3 +1,4 @@
+import { direEs, boutonEcoute, APRES } from './langues.js';
 // planches.js — déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières
 // (espagnol, sciences, EMC, arts, technologie). Comme anglais.js pour les jeux d'anglais : chaque jeu garde son
 // décor et ses manches, et ce fichier gère le tableau, les planches, Renardeau, les explications et la fin.
@@ -182,6 +183,7 @@ export function partiePlanches(api, o) {
   };
 
   const finir = () => {
+    api.boutons([]);
     hud.consigne('');
     const f = o.fin(juste, total);
     hud.question(f.phrase);
@@ -190,6 +192,9 @@ export function partiePlanches(api, o) {
     api.dire(f.dire);
     api.terminer(etoiles, f.phrase);
   };
+
+  /** La question : dite en français, ou entendue dans la langue du jeu (`son`). */
+  const dire = (m) => (m.son ? direEs(api, m.son) : api.dire(m.dire || m.question));
 
   const nouvelle = async () => {
     manche++;
@@ -218,7 +223,8 @@ export function partiePlanches(api, o) {
     }
     if (m.avant) await m.avant();
     api.jouer(['Talk_with_Hands_Open', 'Talk_with_Right_Hand_Open', 'Talk_with_Left_Hand_Raised'][manche % 3]);
-    api.dire(m.dire || m.question);
+    dire(m);
+    api.boutons(m.son ? boutonEcoute(() => ouvert && dire(m)) : []);
     await api.attendre(0.5);
     api.jouer('Listening_Gesture');
     ouvert = true;
@@ -252,6 +258,7 @@ export function partiePlanches(api, o) {
       api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
       api.dire(`Pas tout à fait ! ${m.explication}`);
     }
+    if (m.sonApres) direEs(api, m.sonApres, APRES);
     void (async () => {
       if(!ok && m.reessayer){
         // Option explicite par manche : l'enfant fait lui-même la correction.
@@ -272,7 +279,7 @@ export function partiePlanches(api, o) {
   // toucher Renardeau fait réentendre la question
   api.touchable(renard.groupe, () => {
     const m = o.manches[manche];
-    if (ouvert && m) api.dire(m.dire || m.question);
+    if (ouvert && m) dire(m);
   });
 
   placer(0);

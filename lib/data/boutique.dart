@@ -17,15 +17,19 @@ abstract final class Produits {
   /// La place du 2e, du 3e et du 4e enfant ; chacune comprend la première classe de cet enfant.
   static String enfant(int place) => 'enfant_$place';
 
-  static final classes = {for (final n in NiveauScolaire.values) classe(n): n};
+  /// Les classes en vente. La sixième n'a pas de prix : elle s'ouvre seulement avec le CM2.
+  static final classes = {for (final n in NiveauScolaire.values) if (n != NiveauScolaire.sixieme) classe(n): n};
   static final enfants = [for (var i = 2; i <= Profils.maximum; i++) enfant(i)];
   static final tous = {...classes.keys, ...enfants};
 
-  /// Ce qu'un achat ouvre : le CM2 offre la sixième.
+  /// Le CM2 et la sixième vont toujours ensemble, achetés ou compris au départ.
+  static Set<NiveauScolaire> avec(NiveauScolaire n) =>
+      n == NiveauScolaire.cm2 || n == NiveauScolaire.sixieme ? const {NiveauScolaire.cm2, NiveauScolaire.sixieme} : {n};
+
+  /// Ce qu'un achat ouvre.
   static Set<NiveauScolaire> ouvre(String id) => switch (classes[id]) {
         null => const {},
-        NiveauScolaire.cm2 => const {NiveauScolaire.cm2, NiveauScolaire.sixieme},
-        final n => {n},
+        final n => avec(n),
       };
 }
 
@@ -60,7 +64,7 @@ extension Acces on Progres {
 
   /// Les classes achetées servent à toute la famille ; la classe offerte, à son enfant.
   Set<NiveauScolaire> classesOuvertesPour(String id) =>
-      accesComplet ? {...NiveauScolaire.values} : {?classeOffertePour(id), for (final a in achats) ...Produits.ouvre(a)};
+      accesComplet ? {...NiveauScolaire.values} : {if (classeOffertePour(id) case final n?) ...Produits.avec(n), for (final a in achats) ...Produits.ouvre(a)};
 
   bool classeOuvertePour(String id, NiveauScolaire n) => classesOuvertesPour(id).contains(n);
   bool classeOuverte(NiveauScolaire n) => classesOuvertesPour(profilActif).contains(n);

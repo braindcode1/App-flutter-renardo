@@ -4,6 +4,7 @@
 // L'enfant touche la bonne horloge parmi trois (dessinées en code) : Renardeau avance d'un pas vers le loup.
 // À la fin : « Dinner time! », le loup saute et rit, Renardeau repart en courant (« Let's run! »).
 // Pas de chrono ; une erreur est expliquée en français, puis le loup redit l'heure.
+import { niveau } from '../langues.js';
 import { partie, outils } from '../anglais.js';
 import { POLICE } from '../textes.js';
 
@@ -125,8 +126,10 @@ export default {
       { h: 12, en: 'I eat lunch at noon.', clip: 'en-i-eat-lunch-at-noon', dit: 'noon : midi, 12 heures' },
       reveil,
     ];
+    // CP et CE1 : l'heure est écrite sous l'horloge ; CM1 : deux manches d'aide ; CM2 et 6e : on lit les aiguilles, heures voisines
+    const niv = niveau(api), aidees = [4, 8, 6, 4, 2, 0, 0][niv];
     const generiques = api.melanger([1, 2, 3, 4, 5, 6, 9, 10, 11]).slice(0, TOTAL - speciaux.length)
-      .map((h) => ({ h, en: `It's ${MOTS[h]} o'clock.`, clip: '', dit: `${MOTS[h]} o'clock : ${heures(h)}` }));
+      .map((h) => ({ h, en: `It's ${MOTS[h]} o'clock.`, clip: `en-its-${MOTS[h]}-oclock`, dit: `${MOTS[h]} o'clock : ${heures(h)}` }));
     const tirage = api.melanger([...speciaux, ...generiques]);
 
     let q = null, choix = [], pas = 0, jeton = 0, premier = true;
@@ -168,16 +171,16 @@ export default {
       fin: (juste, total) => `${juste} heure${juste > 1 ? 's' : ''} sur ${total} du premier coup. What's the time? It's eight o'clock : il est huit heures !`,
       async manche(m) {
         q = tirage[m];
-        choix=choixHoraires(q.h,api.melanger,m>=4);
-        window.__wolfTime={heure:q.h,choix:[...choix],chiffres:m<4,pas};
+        choix=choixHoraires(q.h,api.melanger,m>=aidees);
+        window.__wolfTime={heure:q.h,choix:[...choix],chiffres:m<aidees,pas};
         horloges.forEach((k, i) => {
-          dessiner(k, choix[i],m<4);
+          dessiner(k, choix[i],m<aidees);
           k.g.rotation.set(0, 0, 0);
           k.g.scale.setScalar(0.01);
           api.tween(k.g.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond');
         });
         await api.attendre(0.3);
-        return { consigne: "What's the time, Mr Wolf? Écoute le loup, puis touche la bonne horloge.", ecoute };
+        return { consigne: "What's the time, Mr Wolf? Écoute le loup, puis touche la bonne horloge." + (niv === 1 ? ` ${heures(q.h)}` : ''), ecoute };
       },
       boutons(m,rejouer){return [{html:'🔊 Réécouter',classe:'bleu texte',action:rejouer,touche:' '},...horloges.map((k,i)=>({html:String(i+1),action:()=>jeu.toucher(i),touche:String(i+1)}))];},
       verifier(i) {
@@ -209,7 +212,7 @@ export default {
         // Dinner time! : le loup saute et rit, Renardeau repart en courant
         hud.question("Dinner time! L'heure du dîner… Let's run! On court !");
         loup?.jouer('Saut');
-        api.ecouter('', 'Dinner time!');
+        api.ecouter('en-dinner-time', 'Dinner time!');
         await api.attendre(1.6);
         api.ecouter('en-lets-run', "Let's run!");
         await api.tween(renard.groupe.rotation, { y: -Math.PI / 2 }, 0.25);

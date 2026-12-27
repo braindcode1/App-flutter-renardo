@@ -28,6 +28,8 @@ esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, fo
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
+  // CLASSE=6 à 11 : l'âge de la classe, comme l'application (niveaux des jeux de langues, voir langues.js)
+  if (p === '/config.json' && process.env.CLASSE) { r.writeHead(200, { 'content-type': 'application/json' }); return r.end(JSON.stringify({ ...JSON.parse(fs.readFileSync(path.join(__dirname, 'config-test.json'))), classe: Number(process.env.CLASSE) })); }
   if (p === '/3d/renardeau.glb') { const perso = new URLSearchParams(q.url.split('?')[1]).get('perso') || process.env.PERSO; // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
     r.writeHead(200, { 'content-type': 'model/gltf-binary' });
     if (fs.existsSync(path.join(racine, '3d', 'eleves', `${perso}.bin`))) return r.end(Buffer.concat([perso, 'pull-0', 'commun'].map((n) => fs.readFileSync(path.join(racine, '3d', 'eleves', `${n}.bin`))))); // un élève, cheveux blancs : l'application les colore

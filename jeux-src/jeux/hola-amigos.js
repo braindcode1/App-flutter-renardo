@@ -1,3 +1,4 @@
+import { niveau, direEs, boutonEcoute, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/hola-amigos.js
 // Jeu — ¡Hola, los animales! (espagnol, après la leçon 177 « Hola, adiós : saluer en espagnol »).
@@ -54,6 +55,10 @@ export default {
     api.cadrer({ debout: [[0, 3.1, 11], [0, 3.1, 0]], couche: [[0, 3.6, 12.5], [0, 2.4, 1]] });
     api.boutons([]);
 
+    // CP : deux saluts ; CM1 : on écoute sans lire ; CM2 et 6e : on cherche aussi le mot espagnol
+    const niv = niveau(api), NP = niv === 1 ? 2 : 3;
+    const enEspagnol = (m) => niv === 6 || (niv === 5 && m % 2 === 1);
+
     // la colline où montent les animaux
     const terre = matiere(THREE,'#B98352','pierre',[9,3],.95);
     const colline = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.25, HAUT, 48),
@@ -82,6 +87,9 @@ export default {
       const c = document.createElement('canvas');
       c.width = 640; c.height = 116;
       const g = c.getContext('2d');
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      const ecrire = (texte) => {
       g.fillStyle = '#8A5A33';
       g.fillRect(0, 0, c.width, c.height);
       g.fillStyle = '#FFF8EC';
@@ -93,17 +101,18 @@ export default {
       g.fillStyle = '#23324A';
       g.textAlign = 'center';
       g.textBaseline = 'middle';
-      ajuster(g, s.fr, c.width - 80, 62);
-      g.fillText(s.fr, c.width / 2, c.height / 2 + 3);
-      const tex = new THREE.CanvasTexture(c);
-      tex.colorSpace = THREE.SRGBColorSpace;
+      ajuster(g, texte, c.width - 80, 62);
+      g.fillText(texte, c.width / 2, c.height / 2 + 3);
+      tex.needsUpdate = true;
+      };
+      ecrire(s.fr);
       const face = new THREE.MeshBasicMaterial({ map: tex });
       const m = new THREE.Mesh(new THREE.BoxGeometry(2.9, 0.52, 0.08), [bois, bois, bois, bois, face, bois]);
       m.position.set(0, Y[i], PZ);
       m.castShadow = true;
       scene.add(m);
       api.touchable(m, () => choisir(i));
-      return { m, face, cible: Y[i] };
+      return { m, face, cible: Y[i], ecrire };
     });
 
     // la bulle où s'écrit le mot espagnol
@@ -210,7 +219,8 @@ export default {
     };
 
     // trois saluts de chaque sorte (au moins deux), dans le désordre
-    const tirage = api.melanger([0, 0, 0, 1, 1, 1, 2, 2]);
+    const tirage = api.melanger(NP === 2 ? [0, 0, 0, 0, 1, 1, 1, 1] : [0, 0, 0, 1, 1, 1, 2, 2]);
+    planches.forEach((p, i) => { p.m.visible = i < NP; });
     let manche = -1, juste = 0, ouvert = false, courant = null;
 
     const proj = (x, y, z) => {
@@ -222,11 +232,12 @@ export default {
       window['__hola-amigos'] = {
         ouvert, manche,
         bon: manche >= 0 && manche < MANCHES ? tirage[manche] : -1,
-        points: planches.map((p) => proj(0, p.cible, PZ + 0.04)),
+        points: planches.slice(0, NP).map((p) => proj(0, p.cible, PZ + 0.04)),
       };
     };
 
     const finir = () => {
+      api.boutons([]);
       bulle.visible = false;
       hud.consigne('');
       hud.question('¡Hola! = Salut !  ¡Adiós! = Au revoir !');
@@ -247,8 +258,10 @@ export default {
       courant = { s, q, nom };
       hud.consigne(`Animal ${manche + 1} / ${MANCHES}`);
       // les planches changent de place
-      const ordre = api.melanger([0, 1, 2]);
+      const ordre = api.melanger([0, 1, 2].slice(0, NP));
       planches.forEach((p, i) => {
+        if (i >= NP) return;
+        p.ecrire(enEspagnol(manche) ? SALUTS[i].es : SALUTS[i].fr);
         p.face.color.set('#ffffff');
         p.m.rotation.z = 0;
         p.cible = Y[ordre[i]];
@@ -258,15 +271,17 @@ export default {
         });
       });
       await arriver(q);
-      dessinerBulle(s.es);
-      hud.question('« '+s.es+' » • touche Riko pour réécouter.');
+      const envers = enEspagnol(manche);
+      dessinerBulle(envers ? s.fr : niv >= 4 ? '¿ ? 🔊' : s.es);
+      hud.question(envers ? `« ${s.fr} » : comment le dire en espagnol ?` : niv >= 4 ? 'Écoute bien, puis touche la bonne planche.' : '« '+s.es+' » • touche 🔊 pour réécouter.');
       bulle.visible = true;
       bulle.scale.setScalar(0.01);
       api.tween(bulle.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond');
       q?.ami?.jouer('Coucou');
       api.jouer('Listening_Gesture');
-      hud.consigne(`Animal ${manche + 1} / ${MANCHES} — que veut dire ce mot ?`);
-      api.dire(`${cap(nom)} dit : ${s.son} ! Que veut dire ce mot ?`);
+      hud.consigne(`Animal ${manche + 1} / ${MANCHES} — ${envers ? 'trouve le mot espagnol' : 'que veut dire ce mot ?'}`);
+      if (!envers) direEs(api, s.es);
+      api.boutons(envers ? [] : boutonEcoute(() => ouvert && direEs(api, s.es)));
       await api.attendre(0.6);
       ouvert = true;
       exposer();
@@ -280,9 +295,10 @@ export default {
     };
 
     const choisir = (i) => {
-      if (!ouvert) return;
+      if (!ouvert || i >= NP) return;
       ouvert = false;
       exposer();
+      direEs(api, courant.s.es, APRES);
       const { s, q } = courant;
       const bon = tirage[manche];
       hud.temps((manche + 1) / MANCHES);
@@ -314,7 +330,7 @@ export default {
     // toucher Renardeau fait réentendre le mot
     api.touchable(renard.groupe, () => {
       if (!ouvert || !courant) return;
-      api.dire(`${cap(courant.nom)} dit : ${courant.s.son}.`);
+      if (!enEspagnol(manche)) direEs(api, courant.s.es);
       courant.q?.ami?.jouer('Coucou');
     });
 
