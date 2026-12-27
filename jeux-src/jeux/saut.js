@@ -1,4 +1,4 @@
-// Jeu — Saute, Renardeau ! : un seul bouton, on saute par-dessus les champignons et on attrape les étoiles en l'air.
+// Jeu — Saute, Riko ! : un seul bouton, on saute par-dessus les champignons et on attrape les étoiles en l'air.
 // Idée sur l'IA : une machine apprend en essayant beaucoup de fois et en corrigeant ses erreurs.
 import { matiere, solPrairie, eclairage } from './decor-studio-store.js';
 
@@ -28,7 +28,7 @@ export default {
     hud.consigne('Saute par-dessus les champignons !');
     api.dire("Une machine apprend en essayant beaucoup de fois et en corrigeant ses erreurs. Toi aussi ! Appuie sur le gros bouton pour sauter par-dessus les champignons et attraper les étoiles.");
 
-    // ombre ronde au sol, dessinée en code : elle rétrécit quand Renardeau monte (aide à lire le saut)
+    // ombre ronde au sol, dessinée en code : elle rétrécit quand Riko monte (aide à lire le saut)
     const ombre = new THREE.Mesh(new THREE.CircleGeometry(0.55, 24), new THREE.MeshBasicMaterial({ color: '#23324A', transparent: true, opacity: 0.32, depthWrite: false }));
     ombre.rotation.x = -Math.PI / 2;
     ombre.position.y = 0.03;
@@ -128,7 +128,7 @@ export default {
 
     return (dt) => {
       const avant = temps;
-      // petits pas de 0,02 s : même si l'image saccade, aucun champignon ne « traverse » Renardeau
+      // petits pas de 0,02 s : même si l'image saccade, aucun champignon ne « traverse » Riko
       for (let reste = dt; reste > 1e-6 && !api.etat.fini; reste -= 0.02) pas(Math.min(0.02, reste));
       const avanc=chemin(temps)-chemin(avant);api.defiler(avanc);
       for(const b of balises){b.position.z+=avanc;if(b.position.z>8)b.position.z-=45;}

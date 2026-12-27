@@ -5,16 +5,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/personnages.dart';
-import 'package:renardeau/ecrans/vestiaire.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/personnages.dart';
+import 'package:riko/ecrans/vestiaire.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures du choix du personnage et de ses vêtements. La 3D est remplacée par le portrait ; TENUES : un dossier de portraits
@@ -26,7 +26,7 @@ void main() {
 
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     Anim.actives = false;
     SceneWeb.actif = false;
     for (final (famille, fichiers) in const [
@@ -58,7 +58,7 @@ void main() {
     t.view.physicalSize = taille * 2.5;
     t.view.devicePixelRatio = 2.5;
     addTearDown(t.view.reset);
-    await t.pumpWidget(RepaintBoundary(key: cadre, child: DefaultAssetBundle(bundle: _Portraits(tenues, tenue == null ? null : guide), child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: ecran(p)))));
+    await t.pumpWidget(RepaintBoundary(key: cadre, child: DefaultAssetBundle(bundle: _Portraits(tenues, tenue == null ? null : guide), child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: ecran(p)))));
     if (onglet != null) {
       await t.tap(find.byKey(Key('onglet-$onglet')));
       await t.pumpAndSettle();

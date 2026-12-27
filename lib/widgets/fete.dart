@@ -275,7 +275,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
                 ),
               ),
           ],
-          _renardeau(s, sansCarte),
+          _riko(s, sansCarte),
           if (widget.montage case final m? when t >= _montage) Positioned.fill(child: _acteMontage(m, s, marge)),
           if (widget.monde case final m? when t >= _monde) Positioned.fill(child: _acteMonde(m, s, marge, coin)),
           Positioned(
@@ -425,7 +425,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
         Positioned(
           right: 6,
           bottom: 100 + MediaQuery.paddingOf(context).bottom + sin(_boucle.value * 2 * pi * 8).abs() * 12,
-          child: Transform.translate(offset: Offset(220 * (1 - k(_monde + 1.8, .8, Curves.elasticOut)), 0), child: Renardeau('eleve-trophee', hauteur: min(200, h * .22))),
+          child: Transform.translate(offset: Offset(220 * (1 - k(_monde + 1.8, .8, Curves.elasticOut)), 0), child: Riko('eleve-trophee', hauteur: min(200, h * .22))),
         ),
       ]),
     );
@@ -496,7 +496,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
         Positioned(
           left: -4,
           bottom: 158 + MediaQuery.paddingOf(context).bottom + sin(_boucle.value * 16 * pi).abs() * 10,
-          child: Transform.translate(offset: Offset(-220 * (1 - k(d + fin + .7, .8, Curves.elasticOut)), 0), child: Renardeau('eleve-trophee', hauteur: min(170, h * .19))),
+          child: Transform.translate(offset: Offset(-220 * (1 - k(d + fin + .7, .8, Curves.elasticOut)), 0), child: Riko('eleve-trophee', hauteur: min(170, h * .19))),
         ),
         // les quatre gestes s'allument l'un après l'autre
         Positioned(
@@ -524,8 +524,8 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
 
   static const _drapeaux = ['fr', 'jp', 'br', 'ma', 'ca', 'in', 'au', 'sn'];
 
-  /// Renardeau (l'image officielle) bondit dans la scène et saute de joie.
-  Widget _renardeau(Size s, bool seul) {
+  /// Riko (l'image officielle) bondit dans la scène et saute de joie.
+  Widget _riko(Size s, bool seul) {
     final p = k(seul ? _score + .1 : _carte + .7, .8, Curves.elasticOut);
     final trophee = (widget.etoiles ?? 3) == 3;
     // l'image qui applaudit est un buste : plus petite, posée derrière le bouton
@@ -538,7 +538,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
       child: IgnorePointer(
         child: Transform.translate(
           offset: Offset(seul ? 0 : -220 * (1 - p), (seul ? 420 * (1 - p) : 0) - saut),
-          child: Transform.rotate(angle: seul ? 0 : .5 * (1 - p), child: Renardeau(trophee ? 'eleve-trophee' : 'applaudit', hauteur: haut)),
+          child: Transform.rotate(angle: seul ? 0 : .5 * (1 - p), child: Riko(trophee ? 'eleve-trophee' : 'applaudit', hauteur: haut)),
         ),
       ),
     );

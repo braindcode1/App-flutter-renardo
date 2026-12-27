@@ -1,4 +1,4 @@
-# Images à réaliser pour l'application Renardeau
+# Images à réaliser pour l'application Riko
 
 ## Règles absolues, pour toutes les images
 - Aucun texte, aucune lettre, aucun chiffre lisible, aucun logo, aucune signature : cahiers, panneaux, cartes, partitions, écrans et étiquettes restent vierges ou couverts de simples traits. Les notes de musique dessinées sont permises.

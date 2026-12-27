@@ -11,7 +11,7 @@ export default {
     api.cadrer({ debout: [[0, 4.4, 10.5], [0, 1.2, 0]], couche: [[0, 3.2, 8], [0, 1.5, 0]] });
     renard.groupe.position.set(0, 0, -1.15);
     api.jouer('Idle_11');
-    // le poussin, compagnon de Renardeau : il réagit aux réponses (on peut aussi le toucher)
+    // le poussin, compagnon de Riko : il réagit aux réponses (on peut aussi le toucher)
     const ami = await api.animal('poussin', { taille: 0.85, position: [-1.35, 0, -1.1], tourne: 0.3, toucher: true });
     bacStudio(api,-1.5,2,'#2E8B57','ANIMAL');
     bacStudio(api,1.5,2,'#2864B7','OBJET');

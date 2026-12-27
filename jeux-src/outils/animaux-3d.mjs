@@ -1,4 +1,4 @@
-// Générateur des 10 animaux 3D officiels de Renardeau (version 2).
+// Générateur des 10 animaux 3D officiels de Riko (version 2).
 // Copié tel quel depuis le projet Lovable du propriétaire de l'application
 // (projet a400b76c-b486-44e9-9819-91cc9f5ab591, fichier animaux-3d-v2/gen-v2.mjs).
 // Ne pas modifier les modèles ici sans l'accord du propriétaire.

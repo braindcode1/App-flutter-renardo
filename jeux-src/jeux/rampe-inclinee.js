@@ -59,7 +59,7 @@ export default {
     }
     scene.add(caisse);
 
-    // Renardeau attend sur le quai
+    // Riko attend sur le quai
     renard.groupe.position.set(0, H, -1.0);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

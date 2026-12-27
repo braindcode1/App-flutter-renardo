@@ -1,7 +1,7 @@
 // Jeu — La montgolfière des phrases (anglais, activité 83) : traduire une petite phrase entière, pas seulement un mot.
 // Une phrase anglaise est jouée (avec une image quand il y en a une) ; trois ballons montent, chacun avec une traduction
 // française. Le bon ballon s'accroche à la montgolfière, qui monte d'un cran. Un mauvais ballon s'envole sans éclater,
-// Renardeau lit la bonne traduction et la phrase est rejouée. 8 phrases pour atteindre les nuages. Jamais de micro.
+// Riko lit la bonne traduction et la phrase est rejouée. 8 phrases pour atteindre les nuages. Jamais de micro.
 import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites, couper } from '../anglais.js';
 import { decorMontgolfiere } from '../decor-langues-studio.js';
@@ -66,7 +66,7 @@ export default {
     }
     ballon.position.set(-0.95, DEPART + 1.4, -1.5);
     scene.add(ballon);
-    // Renardeau dans la nacelle : on voit sa tête et ses épaules
+    // Riko dans la nacelle : on voit sa tête et ses épaules
     renard.groupe.scale.setScalar(0.72);
     renard.groupe.position.set(0, 0.43, 0.03);
     renard.groupe.rotation.y = 0.25;

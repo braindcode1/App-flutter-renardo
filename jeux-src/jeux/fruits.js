@@ -18,11 +18,11 @@ export default {
     const DUREE = 60, SEUIL3 = 20, SEUIL2 = 10;
     const CONSIGNE = 'Coupe les fruits avec ton doigt !';
 
-    // ---------- Renardeau, en bas à gauche, devant le plan des fruits : on le voit toujours
+    // ---------- Riko, en bas à gauche, devant le plan des fruits : on le voit toujours
     renard.groupe.position.set(-1.22, 0, 3.4);
     renard.groupe.rotation.y = 0.35;
     api.jouer('Idle_11');
-    // la fraise, compagne de Renardeau, posée au sol (pas touchable, pour ne pas gêner les coupes)
+    // la fraise, compagne de Riko, posée au sol (pas touchable, pour ne pas gêner les coupes)
     const ami = await api.objet('fraise', { taille: 0.55, position: [-0.5, 0, 3.75], tourne: -0.2 });
 
     // ---------- deux paniers en osier dessinés en code : les fruits en sautent

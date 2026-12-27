@@ -31,7 +31,7 @@ def texte_page(n):
 def image(n):
     if isinstance(n, int) and os.path.exists(f'{NEUF}/p-{n - 1:03d}.png'): return Image.open(f'{NEUF}/p-{n - 1:03d}.png').convert('RGB').resize((2400, 1350), Image.LANCZOS)
     return Image.open(f'{D}/page-{n}.png' if isinstance(n, str) else glob.glob(f'{D}/pages/p-{n - 1:03d}.*')[0]).convert('RGB').resize((2400, 1350), Image.LANCZOS)
-tete = Image.open(R + 'assets/renardeau/renardeau-tete.webp').convert('RGBA'); W = PdfWriter(); num = 0; I = P + '/brochure-riko/'; z = 2400 / 1280
+tete = Image.open(R + 'assets/riko/riko-tete.webp').convert('RGBA'); W = PdfWriter(); num = 0; I = P + '/brochure-riko/'; z = 2400 / 1280
 def ajoute(n, k=None, u=0):
     global num; num += 1; im = image(n)
     if k is not None:

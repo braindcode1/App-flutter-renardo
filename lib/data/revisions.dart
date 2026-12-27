@@ -23,7 +23,7 @@ class QuestionARevoir {
   bool get reponse => lecon.reponses[question];
 }
 
-/// Les révisions de Renardeau : une question ratée revient le lendemain, puis 3 jours et 7 jours après chaque bonne
+/// Les révisions de Riko : une question ratée revient le lendemain, puis 3 jours et 7 jours après chaque bonne
 /// réponse. Après trois bonnes réponses de suite, elle est acquise. Une erreur la ramène au début.
 extension Revisions on Progres {
   static const delais = [1, 3, 7];

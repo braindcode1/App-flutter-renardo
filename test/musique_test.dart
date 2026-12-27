@@ -6,15 +6,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/musique.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/histoires.dart';
-import 'package:renardeau/ecrans/musique.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/musique.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/histoires.dart';
+import 'package:riko/ecrans/musique.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 String lire(String f) => File(f).readAsStringSync();
@@ -71,7 +71,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await avec();
     int? onglet;
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranMusique(contenu: contenu, progres: p, allerA: (i) => onglet = i, juke: juke)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranMusique(contenu: contenu, progres: p, allerA: (i) => onglet = i, juke: juke)));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('ecouter-clip')).hitTestable(), findsOneWidget);
     final page = find.byType(Scrollable).first;
@@ -114,7 +114,7 @@ void main() {
 
   testWidgets('un clip s\'ouvre en grand, et la boucle de l\'application se tait', (t) async {
     final p = await avec(), avant = Musique.instance.piste;
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranMusique(contenu: contenu, progres: p, allerA: (_) {}, juke: juke)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranMusique(contenu: contenu, progres: p, allerA: (_) {}, juke: juke)));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('ecouter-clip')));
     await t.pump();
@@ -135,7 +135,7 @@ void main() {
         ..devicePixelRatio = 1;
       addTearDown(t.view.reset);
       final p = await avec(), cle = GlobalKey();
-      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: EcranMusique(contenu: contenu, progres: p, allerA: (_) {}, juke: juke))));
+      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: EcranMusique(contenu: contenu, progres: p, allerA: (_) {}, juke: juke))));
       await t.runAsync(() async {
         for (final e in find.byType(Image).evaluate()) {
           await precacheImage((e.widget as Image).image, e);

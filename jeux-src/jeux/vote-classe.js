@@ -1,6 +1,6 @@
 // jeux/vote-classe.js
 // Jeu — On vote ! (EMC, après la leçon 249 « Le vote et la majorité »).
-// Les animaux de la classe votent pour une sortie. Renardeau ouvre l'urne et compte les bulletins un par un.
+// Les animaux de la classe votent pour une sortie. Riko ouvre l'urne et compte les bulletins un par un.
 // Chaque bulletin, blanc dans l'urne (le vote est secret), prend la couleur de son choix et rejoint sa pile.
 // L'enfant trouve la sortie qui gagne, ou compte les voix d'une pile, ou tous les bulletins. Toute erreur est
 // expliquée. Il n'y a pas de chrono ni de vies. L'urne, les piles et les panneaux sont dessinés en code.
@@ -99,7 +99,7 @@ export default {
       }
     };
 
-    // Renardeau et les animaux électeurs
+    // Riko et les animaux électeurs
     renard.groupe.position.set(-1.9, 0, 3.0);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.35;

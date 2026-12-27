@@ -3,16 +3,16 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/fiche_jeu.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/fiche_jeu.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures du store des jeux et de la page d'un jeu : build/captures/store-*.png
@@ -20,7 +20,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 Future<void> _preparer(WidgetTester t) async {
   Anim.actives = false;
   Voix.disponible = false;
-  Renardeau3D.actif = false;
+  Riko3D.actif = false;
   EcranJeu.actif = false;
   await t.runAsync(() async {
     for (final (famille, fichiers) in const [('Baloo2', ['Baloo2-600', 'Baloo2-700', 'Baloo2-800']), ('Nunito', ['Nunito-400', 'Nunito-600', 'Nunito-700', 'Nunito-800'])]) {
@@ -68,7 +68,7 @@ void main() {
       if (touches.firstOrNull case final f? when f.startsWith('fiche:')) {
         accueil = FicheJeu(jeu: jeux.firstWhere((j) => j.id == f.substring(6)), contenu: contenu, progres: p, onActivites: () {});
       }
-      await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: accueil));
+      await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: accueil));
       await t.pumpAndSettle();
       for (final k in touches.where((k) => !k.startsWith('fiche:'))) {
         final f = find.byKey(Key(k));

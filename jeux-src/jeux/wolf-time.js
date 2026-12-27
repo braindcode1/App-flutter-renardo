@@ -1,8 +1,8 @@
 // jeux/wolf-time.js
 // Jeu d'anglais — What's the time, Mr Wolf? (après la leçon 87).
 // Le loup officiel (compagnon drôle, jamais effrayant) répond à « What's the time? » par une heure juste en anglais.
-// L'enfant touche la bonne horloge parmi trois (dessinées en code) : Renardeau avance d'un pas vers le loup.
-// À la fin : « Dinner time! », le loup saute et rit, Renardeau repart en courant (« Let's run! »).
+// L'enfant touche la bonne horloge parmi trois (dessinées en code) : Riko avance d'un pas vers le loup.
+// À la fin : « Dinner time! », le loup saute et rit, Riko repart en courant (« Let's run! »).
 // Pas de chrono ; une erreur est expliquée en français, puis le loup redit l'heure.
 import { niveau } from '../langues.js';
 import { partie, outils } from '../anglais.js';
@@ -22,7 +22,7 @@ export default {
     api.foret(false);
     api.cadrer({ debout: [[0, 3.2, 10.5], [0, 3.2, 0]], couche: [[0, 3.4, 9.5], [0, 2.9, 0]] });
 
-    // ---------- chemin de pierres entre Renardeau et le loup
+    // ---------- chemin de pierres entre Riko et le loup
     const DEPART = -2.0, ARRIVEE = 0.95, Z = 1.5;
     const PAS = (ARRIVEE - DEPART) / TOTAL;
     const chemin = new THREE.Mesh(new THREE.PlaneGeometry(5.6, 1.1), new THREE.MeshLambertMaterial({ color: '#f1d9a7' }));
@@ -110,7 +110,7 @@ export default {
     };
     [12, 3, 6].forEach((h, i) => dessiner(horloges[i], h));
 
-    // ---------- Renardeau (personnage principal) et le loup (compagnon)
+    // ---------- Riko (personnage principal) et le loup (compagnon)
     renard.groupe.position.set(DEPART, 0, Z);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.6, 0);
@@ -135,7 +135,7 @@ export default {
     let q = null, choix = [], pas = 0, jeton = 0, premier = true;
     window.__wolfTime={};
 
-    /** Renardeau demande l'heure, puis le loup répond (enregistrement s'il existe, sinon voix anglaise du téléphone). */
+    /** Riko demande l'heure, puis le loup répond (enregistrement s'il existe, sinon voix anglaise du téléphone). */
     const ecoute = () => {
       const j = ++jeton;
       const r = q;
@@ -209,7 +209,7 @@ export default {
       },
       async reussie(m) {
         if (m !== TOTAL - 1) return;
-        // Dinner time! : le loup saute et rit, Renardeau repart en courant
+        // Dinner time! : le loup saute et rit, Riko repart en courant
         hud.question("Dinner time! L'heure du dîner… Let's run! On court !");
         loup?.jouer('Saut');
         api.ecouter('en-dinner-time', 'Dinner time!');

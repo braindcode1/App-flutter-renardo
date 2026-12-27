@@ -43,7 +43,7 @@ class MatiereEcole {
   /// Modèle 3D du bâtiment (`assets/3d/carte/<modele>.glb` ; dessiné en code s'il manque).
   final String modele;
 
-  /// Ce que Renardeau dit en présentant la salle (clip `salle-<id>` de assets/voix/index.json s'il existe).
+  /// Ce que Riko dit en présentant la salle (clip `salle-<id>` de assets/voix/index.json s'il existe).
   final String presentation;
 
   /// Petit mot écrit sur la façade du bâtiment dessiné en code.
@@ -78,7 +78,7 @@ class Activite {
         legende = j['legende'] as String? ?? '',
         anglais = [for (final p in (j['anglais'] as List?) ?? const []) PaireAnglaise(p[0] as String, p[1] as String, (p as List).length > 2 ? p[2] as String : null)];
   final int num, chap;
-  /// Ce que Renardeau dit à voix haute : l'idée, en mots courts et simples.
+  /// Ce que Riko dit à voix haute : l'idée, en mots courts et simples.
   String get parole => voix.isEmpty ? bulle : '$bulle $voix';
 
   final String titre, pose, age, duree, bulle, voix, apprendre, explication, savais, magique, type, conseil;
@@ -222,7 +222,7 @@ class Contenu {
     try {
       tutos = VideoSite.tutos(await b.loadString('assets/data/tutos-jeux.json'));
     } catch (_) {
-      // pas de tutoriel : la règle écrite et dite par Renardeau
+      // pas de tutoriel : la règle écrite et dite par Riko
     }
     return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos, devoirs: devoirs, tutos: tutos);
   }
@@ -250,7 +250,7 @@ class Salle {
       );
 }
 
-/// Classes et liens du site des Ateliers de Renardeau (src/lib/univers.ts du site).
+/// Classes et liens du site de l'école de Riko (src/lib/univers.ts du site).
 class Classe {
   const Classe(this.court, this.libelle, this.cycle, [this.titre, this.age]);
   final String court, libelle, cycle;

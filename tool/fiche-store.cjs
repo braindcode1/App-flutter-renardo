@@ -3,7 +3,7 @@
 //   node tool/fiche-store.cjs  →  play/captures/ (téléphone, 1080 × 1920) et play/tablette/ (1920 × 1080)
 //   node tool/fiche-store.cjs livres  →  play/bibliotheque/captures et tablette : la bibliothèque de Riko (écrans bruts :
 //   flutter test tool/bibliotheque_captures_test.dart --dart-define=STORE=oui --dart-define=LIVRES=… --update-goldens)
-// Riko : ses images officielles (assets/renardeau), jamais redessinées.
+// Riko : ses images officielles (assets/riko), jamais redessinées.
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const R = path.join(__dirname, '..'), brut = path.join(R, 'build/store/brut');
@@ -55,7 +55,7 @@ h1{font:800 ${large ? 92 : 104}px/1 B;text-wrap:balance;letter-spacing:-1px}p{fo
 .a{position:absolute;background:#10151F;box-shadow:0 34px 80px rgba(0,0,0,.42);${large ? 'left:700px;top:112px;padding:20px;border-radius:44px;width:1370px' : 'left:170px;top:440px;padding:16px;border-radius:66px;width:740px'}}
 .a img{display:block;width:100%;border-radius:${large ? 26 : 52}px}
 .r{position:absolute;filter:drop-shadow(0 14px 18px rgba(0,0,0,.38));${large ? 'left:190px;bottom:-14px;height:560px' : 'left:14px;bottom:-14px;height:530px'}}
-</style><div class="a"><img src="${lire(f, 'image/png')}"></div><div class="t"><h1>${v.titre}</h1><p>${v.sous}</p></div>${v.sans && !large ? '' : `<img class="r" src="${lire(path.join(R, `assets/renardeau/renardeau-${v.pose}.webp`), 'image/webp')}">`}`;
+</style><div class="a"><img src="${lire(f, 'image/png')}"></div><div class="t"><h1>${v.titre}</h1><p>${v.sous}</p></div>${v.sans && !large ? '' : `<img class="r" src="${lire(path.join(R, `assets/riko/riko-${v.pose}.webp`), 'image/webp')}">`}`;
 };
 
 (async () => {
@@ -85,7 +85,7 @@ p{position:absolute;left:54px;top:258px;font-size:33px;line-height:1.2}
 .r{position:absolute;right:26px;bottom:-8px;height:472px;filter:drop-shadow(0 12px 14px rgba(0,0,0,.3))}</style>
 <h1>L’école<br><b>de Riko</b></h1><p>J’apprends, puis je joue !<br>Du CP à la sixième</p>
 <div class="p">${['souris', 'ours', 'loup', 'tomate', 'brocoli'].map((n) => `<img src="${image(`assets/profs/${n}.webp`)}">`).join('')}</div>
-<img class="r" src="${image('assets/renardeau/renardeau-famille.webp')}">`);
+<img class="r" src="${image('assets/riko/riko-famille.webp')}">`);
   await b.evaluate(() => document.fonts.ready); await b.waitForTimeout(150);
   await b.screenshot({ path: path.join(R, 'play/feature-graphic.png') });
   await nav.close();

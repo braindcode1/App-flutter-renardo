@@ -3,9 +3,9 @@
 // Un quadrillage de 4 × 4 cases est dessiné en code. Le robot animé officiel part de l'anneau orange.
 // L'enfant écrit une suite de flèches, c'est l'algorithme, avec les gros boutons. Le bouton vert lance le programme.
 // Le robot exécute les flèches une par une et dans l'ordre, jusqu'à l'étoile (objet officiel).
-// Si le robot se cogne, s'arrête trop tôt ou dépasse l'étoile, Renardeau explique ce qui s'est passé.
+// Si le robot se cogne, s'arrête trop tôt ou dépasse l'étoile, Riko explique ce qui s'est passé.
 // L'enfant corrige alors son programme : il est gardé, et ⌫ efface la dernière flèche.
-// Après deux essais, Renardeau montre un programme qui marche.
+// Après deux essais, Riko montre un programme qui marche.
 // Pas de chrono et pas de vies.
 // Si le modèle du robot ne se charge pas, un simple pion (cylindre et cône) le remplace sur la grille.
 import { atelierTechnique } from '../decor-technique-studio.js';
@@ -75,7 +75,7 @@ export default {
     etoile.visible = false;
     scene.add(etoile);
 
-    // ---------- Renardeau, à droite derrière la grille
+    // ---------- Riko, à droite derrière la grille
     renard.groupe.position.set(2.7, 0, -2.6);
     renard.groupe.rotation.y = -0.5;
     renard.groupe.scale.setScalar(0.9);
@@ -309,7 +309,7 @@ export default {
         exposer();
         return;
       }
-      // deuxième essai manqué : Renardeau montre un programme qui marche
+      // deuxième essai manqué : Riko montre un programme qui marche
       hud.consigne('Regarde le robot');
       programme = [...solution];
       hud.question('Regarde : voici un programme qui marche.');

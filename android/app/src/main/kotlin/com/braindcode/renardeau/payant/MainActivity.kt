@@ -9,7 +9,7 @@ class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         // l'écran reste allumé pendant une vidéo de cours (lib/widgets/video_cours.dart)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "renardeau/ecran").setMethodCallHandler { appel, retour ->
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "riko/ecran").setMethodCallHandler { appel, retour ->
             if (appel.method == "garder") {
                 if (appel.arguments == true) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
                 else window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)

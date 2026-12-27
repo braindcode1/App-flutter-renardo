@@ -166,7 +166,7 @@ export default {
     anneau.position.set(0, -1, 0);
     scene.add(anneau);
 
-    // ---------- Renardeau, au milieu, aide au marché
+    // ---------- Riko, au milieu, aide au marché
     renard.groupe.position.set(0, 0, 3.5);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

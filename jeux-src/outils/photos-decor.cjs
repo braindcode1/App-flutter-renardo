@@ -5,9 +5,9 @@ const mondes = ['arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'harmonie'].filte
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.webp': 'image/webp', '.ttf': 'font/ttf', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg' };
 // seuls les fichiers de assets/, listés au départ, sont servis (et seulement à cette machine)
 const FICHIERS = new Map(fs.readdirSync(A, { recursive: true }).map((f) => [f.split(path.sep).join('/'), path.join(A, f)]));
-const demande = (p) => (p === '/' ? 'jeux/aventure.html' : p.startsWith('/polices/') ? 'fonts/Baloo2-800.ttf' : p.startsWith('/3d/') || p.startsWith('/renardeau/') || p.startsWith('/voix/') ? p.slice(1) : p.startsWith('/musique/') ? `musique/aventure${p.slice(8)}` : `jeux${p}`);
+const demande = (p) => (p === '/' ? 'jeux/aventure.html' : p.startsWith('/polices/') ? 'fonts/Baloo2-800.ttf' : p.startsWith('/3d/') || p.startsWith('/riko/') || p.startsWith('/voix/') ? p.slice(1) : p.startsWith('/musique/') ? `musique/aventure${p.slice(8)}` : `jeux${p}`);
 const srv = http.createServer((q, r) => { const f = FICHIERS.get(demande(decodeURI(q.url.split('?')[0]))); if (!f) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
-const SAC = { pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], vu: true, tuto: true, famille: [], moteurs: {}, baskets: 0, ressorts: 0, contes: ['arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'ile', 'harmonie', 'famille'] };
+const SAC = { pieces: 0, depense: 0, karts: [], kart: 'riko', artefacts: [], coupes: [], vu: true, tuto: true, famille: [], moteurs: {}, baskets: 0, ressorts: 0, contes: ['arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'ile', 'harmonie', 'famille'] };
 void (async () => {
   fs.mkdirSync(dossier, { recursive: true }); await new Promise((ok) => srv.listen(0, '127.0.0.1', ok));
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), page = await nav.newPage({ viewport: { width: 412, height: 732 } });

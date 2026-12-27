@@ -236,7 +236,7 @@ export default {
     });
     const bosse = (t) => api.tween(t.g.scale, { x: 1.08, y: 1.08, z: 1.08 }, 0.1).then(() => api.tween(t.g.scale, { x: 1, y: 1, z: 1 }, 0.3, 'rebond'));
 
-    // ---------- Renardeau, à gauche du pot
+    // ---------- Riko, à gauche du pot
     renard.groupe.position.set(-2.15, 0, -0.8);
     renard.groupe.rotation.set(0, 0.35, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

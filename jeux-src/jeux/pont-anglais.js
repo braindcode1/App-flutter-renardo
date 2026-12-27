@@ -1,6 +1,6 @@
 // Jeu — Le pont des mots (anglais, activité 84) : on comprend un mot anglais en l'associant à une image.
 // Un mot anglais est joué ; trois pierres flottent, chacune avec une image : la bonne vient s'ajouter au pont et
-// Renardeau avance d'un pas. Une manche sur quatre, c'est l'inverse : une image s'allume, trois boutons font entendre
+// Riko avance d'un pas. Une manche sur quatre, c'est l'inverse : une image s'allume, trois boutons font entendre
 // trois mots, puis l'enfant touche la pierre du bon mot. 8 pierres pour atteindre l'autre rive. Jamais de micro.
 import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites } from '../anglais.js';
@@ -60,7 +60,7 @@ export default {
       scene.add(sapin);
     }
 
-    // ---------- Renardeau, de dos, face à la rivière ; la caméra le suit
+    // ---------- Riko, de dos, face à la rivière ; la caméra le suit
     let zr = BORD + 0.6;
     renard.groupe.position.set(0, 0, zr);
     renard.groupe.rotation.y = Math.PI;
@@ -179,7 +179,7 @@ export default {
       },
       async reussie(m) {
         if (m < PIERRES - 1) return;
-        // la dernière pierre : Renardeau saute sur l'autre rive
+        // la dernière pierre : Riko saute sur l'autre rive
         api.jouer('Hop_with_Arms_Raised');
         api.tween(vue, { z: loin - 0.8 }, 1, 'entreeSortie');
         await api.tween(renard.groupe.position, { z: loin - 0.8 }, 1, 'entreeSortie');

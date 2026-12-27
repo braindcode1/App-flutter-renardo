@@ -6,34 +6,34 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/explication.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/data/matieres.dart';
-import 'package:renardeau/ecrans/accueil.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
-import 'package:renardeau/ecrans/parents.dart';
-import 'package:renardeau/ecrans/presentation.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/ecrans/video_lecon.dart';
-import 'package:renardeau/ecrans/visite.dart';
-import 'package:renardeau/widgets/geste.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/serveur.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anglais.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/ecouter.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_renardeau.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/explication.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/data/matieres.dart';
+import 'package:riko/ecrans/accueil.dart';
+import 'package:riko/ecrans/onboarding.dart';
+import 'package:riko/ecrans/parents.dart';
+import 'package:riko/ecrans/presentation.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/ecrans/video_lecon.dart';
+import 'package:riko/ecrans/visite.dart';
+import 'package:riko/widgets/geste.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/serveur.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anglais.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/ecouter.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_riko.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 late Contenu contenu;
@@ -47,7 +47,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
   });
@@ -78,7 +78,7 @@ void main() {
       for (final j in jeux) {
         expect(File('jeux-src/jeux/${j.id}.js').existsSync(), isTrue, reason: j.id);
         expect(File('jeux-src/jeux/index.js').readAsStringSync(), contains("'./${j.id}.js'"), reason: j.id);
-        expect(contenu.chapitres.any((c) => c.pose == j.pose) || File('assets/renardeau/renardeau-${j.pose}.webp').existsSync(), isTrue, reason: j.pose);
+        expect(contenu.chapitres.any((c) => c.pose == j.pose) || File('assets/riko/riko-${j.pose}.webp').existsSync(), isTrue, reason: j.pose);
         if (j.activite != null) expect(contenu.activites.any((a) => a.num == j.activite), isTrue, reason: j.id);
       }
     });
@@ -128,11 +128,11 @@ void main() {
       expect(formes('paupieres'), ['hautG', 'hautD', 'basG', 'basD']);
     });
 
-    test('chaque geste ajouté de Renardeau existe dans la scène, et inversement', () {
+    test('chaque geste ajouté de Riko existe dans la scène, et inversement', () {
       final source = File('jeux-src/gestes.js').readAsStringSync();
       final table = source.substring(source.indexOf('export const GESTES'), source.indexOf('\n};\n'));
       expect([for (final m in RegExp(r'^  (\w+): \{', multiLine: true).allMatches(table)) m[1]], Animations3D.gestes);
-      final scene = File('assets/jeux/scene-renardeau.bundle.js').readAsStringSync();
+      final scene = File('assets/jeux/scene-riko.bundle.js').readAsStringSync();
       for (final g in Animations3D.gestes) {
         expect(scene, contains(g));
       }
@@ -166,16 +166,16 @@ void main() {
       expect(ServeurJeux.fichier('/3d/objets-anim/../../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/autre.html'), isNull);
-      // scène de Renardeau et fond de leçon
+      // scène de Riko et fond de leçon
       expect(ServeurJeux.fichier('/scene'), 'assets/jeux/scene.html');
-      expect(ServeurJeux.fichier('/scene-renardeau.bundle.js'), 'assets/jeux/scene-renardeau.bundle.js');
+      expect(ServeurJeux.fichier('/scene-riko.bundle.js'), 'assets/jeux/scene-riko.bundle.js');
       expect(ServeurJeux.fichier('/fond/histoire/cours-42.webp'), 'assets/images/histoire/cours-42.webp');
       expect(ServeurJeux.fichier('/fond/../data/x.webp'), isNull);
       expect(ServeurJeux.fichier('/fond/autre/x.webp'), isNull);
       expect(ServeurJeux.adresseFond('assets/images/histoire/cours-42.webp'), '/fond/histoire/cours-42.webp');
-      expect(ServeurJeux.adresseFond('assets/renardeau/renardeau-tete.webp'), isNull);
+      expect(ServeurJeux.adresseFond('assets/riko/riko-tete.webp'), isNull);
       expect(ServeurJeux.adresseFond(null), isNull);
-      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/profs/gestes.bin', for (final p in personnages) ...['assets/3d/profs/${p.id}.bin', p.image]]) {
+      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-riko.bundle.js', 'assets/3d/profs/gestes.bin', for (final p in personnages) ...['assets/3d/profs/${p.id}.bin', p.image]]) {
         expect(File(f).existsSync(), isTrue, reason: f);
       }
       for (final a in contenu.activites.where((a) => a.image != null)) {
@@ -183,19 +183,19 @@ void main() {
       }
     });
 
-    test('le contrôleur de Renardeau garde les commandes jusqu\'à ce que la scène soit prête', () {
-      final c = ControleurRenardeau()
+    test('le contrôleur de Riko garde les commandes jusqu\'à ce que la scène soit prête', () {
+      final c = ControleurRiko()
         ..jouer(Animations3D.coucou, boucle: false)
         ..jouer(Animations3D.repos)
         ..parler(3.456)
         ..reagir(true)
         ..fond(couleur: const Color(0xFFE8731A), image: 'assets/images/histoire/cours-42.webp');
       expect(c.journal, [
-        'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})',
-        'window.renardeau.jouer("Idle_11",{})',
-        startsWith('window.renardeau.parler(3.46,{'),
-        'window.renardeau.reagir(true)',
-        'window.renardeau.fond({"couleur":"#e8731a","image":"/fond/histoire/cours-42.webp"})',
+        'window.riko.jouer("Wave_One_Hand",{"boucle":false})',
+        'window.riko.jouer("Idle_11",{})',
+        startsWith('window.riko.parler(3.46,{'),
+        'window.riko.reagir(true)',
+        'window.riko.fond({"couleur":"#e8731a","image":"/fond/histoire/cours-42.webp"})',
       ]);
     });
 
@@ -356,9 +356,9 @@ void main() {
         Equipe.tenues.value = const {};
       });
       final p = await progresAvec({});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p));
       expect(find.textContaining('Coucou'), findsOneWidget);
-      expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
+      expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Riko en grand');
       expect(find.text(pagesAccueil.first.texte), findsOneWidget);
       for (var i = 0; i < pagesAccueil.length + pagesAvatar.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
@@ -408,7 +408,7 @@ void main() {
         Equipe.tenues.value = const {};
       });
       final p = await progresAvec({});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p));
       for (var i = 0; i < pagesAccueil.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
@@ -442,7 +442,7 @@ void main() {
     testWidgets('présentation et visite : le doigt tourne les pages, un bouton revient en arrière', (t) async {
       telephone(t);
       final p = await progresAvec({});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p));
       await t.pumpAndSettle();
       expect(find.byKey(const Key('page-avant')), findsNothing);
       await t.fling(find.byKey(const Key('suivant')), const Offset(-300, 0), 1200);
@@ -500,7 +500,7 @@ void main() {
     testWidgets('la visite se passe d\'un appui, et se revoit depuis l\'espace Parents', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p, ongletInitial: 4));
       await t.pumpAndSettle();
       expect(find.byKey(const Key('visite')), findsNothing, reason: 'pas de visite imposée à qui connaît déjà l\'application');
       final revoir = find.byKey(const Key('revoir-tutoriel'));
@@ -527,7 +527,7 @@ void main() {
       expect(total, contenu.activites.length);
     });
 
-    testWidgets('accueil : Renardeau au centre, les matières et les jeux, puis sa visite en 3D', (t) async {
+    testWidgets('accueil : Riko au centre, les matières et les jeux, puis sa visite en 3D', (t) async {
       telephone(t);
       final p = await progresAvec({});
       var onglet = -1;
@@ -541,7 +541,7 @@ void main() {
       double y(Finder f) => t.getTopLeft(f).dy;
       expect(y(find.text('Bonjour\u00a0!')), lessThan(60));
       expect(y(find.byKey(const Key('jouer'))), greaterThan(y(find.byKey(const Key('etape-1')))));
-      for (final (i, cle) in const ['jouer', 'renardeau-centre', 'aventure', 'bibliotheque', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
+      for (final (i, cle) in const ['jouer', 'riko-centre', 'aventure', 'bibliotheque', 'ouvrir-recre', 'musique', 'ouvrir-cantine', 'album'].indexed) {
         await t.scrollUntilVisible(find.byKey(Key('etape-${i + 1}')), 250, scrollable: find.byType(Scrollable).first);
         expect(find.descendant(of: find.byKey(Key('etape-${i + 1}')), matching: find.byKey(Key(cle), skipOffstage: false), skipOffstage: false), findsOneWidget, reason: 'étape ${i + 1}');
         if (i == 4) expect(find.byKey(const Key('salle-ia'), skipOffstage: false), findsOneWidget);
@@ -716,7 +716,7 @@ void main() {
       expect(find.byKey(const Key('lecon-animee')), findsOneWidget);
       expect(find.byKey(const Key('image-lecon')), findsOneWidget);
       expect(find.byKey(const Key('lecon-sous-titre')), findsOneWidget);
-      expect(find.text("Renardeau t'explique"), findsNothing, reason: 'le long texte est remplacé par l\'animation');
+      expect(find.text("Riko t'explique"), findsNothing, reason: 'le long texte est remplacé par l\'animation');
       await t.tap(find.byKey(const Key('lecon-animee')));
       await t.pump();
       // le secret se découvre en touchant la carte
@@ -800,18 +800,18 @@ void main() {
       expect(find.text('Bravo, champion !'), findsOneWidget);
     });
 
-    testWidgets('Renardeau 3D : changer d\'animation la rejoue dans la même scène', (t) async {
-      final c = ControleurRenardeau();
-      Widget ecran(String anim) => MaterialApp(home: Scaffold(body: Renardeau3D(controleur: c, animation: anim, pose2d: 'tableau', hauteur: 200)));
+    testWidgets('Riko 3D : changer d\'animation la rejoue dans la même scène', (t) async {
+      final c = ControleurRiko();
+      Widget ecran(String anim) => MaterialApp(home: Scaffold(body: Riko3D(controleur: c, animation: anim, pose2d: 'tableau', hauteur: 200)));
       await t.pumpWidget(ecran(Animations3D.coucou));
       final scene = t.state(find.byType(SceneWeb));
       await t.pumpWidget(ecran(Animations3D.bravo));
       expect(t.state(find.byType(SceneWeb)), same(scene), reason: 'la scène n\'est pas recréée');
-      expect(c.journal, ['window.renardeau.jouer("Wave_One_Hand",{})', 'window.renardeau.jouer("Victory_Cheer",{})']);
+      expect(c.journal, ['window.riko.jouer("Wave_One_Hand",{})', 'window.riko.jouer("Victory_Cheer",{})']);
       expect(find.byType(Image), findsOneWidget, reason: 'image 2D officielle sans WebView');
     });
 
-    testWidgets('Renardeau t\'explique : plein écran, voix, pause, sous-titres, rejouer, fermer', (t) async {
+    testWidgets('Riko t\'explique : plein écran, voix, pause, sous-titres, rejouer, fermer', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
       final a = contenu.activites.firstWhere((a) => a.image != null);
@@ -851,9 +851,9 @@ void main() {
       expect(find.byKey(const Key('tout-ecouter')), findsOneWidget);
     });
 
-    testWidgets('Renardeau t\'explique : il parle pendant la lecture, fait coucou à la fin, puis revient', (t) async {
+    testWidgets('Riko t\'explique : il parle pendant la lecture, fait coucou à la fin, puis revient', (t) async {
       telephone(t);
-      final c = ControleurRenardeau();
+      final c = ControleurRiko();
       const parole = 'Bonjour ! Aujourd\'hui, on apprend une chose. Une I.A. peut se tromper.';
       await t.pumpWidget(MaterialApp(
         home: Builder(
@@ -863,12 +863,12 @@ void main() {
       await t.tap(find.text('ouvrir'));
       await t.pumpAndSettle();
       expect(EcranExplication.phrases(parole), hasLength(3));
-      expect(c.journal.first, startsWith('window.renardeau.fond('));
-      expect(c.journal, contains(startsWith('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))},')));
+      expect(c.journal.first, startsWith('window.riko.fond('));
+      expect(c.journal, contains(startsWith('window.riko.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))},')));
       expect(c.journal.where((j) => j.contains('Wave_One_Hand')), isEmpty);
       // sans moteur vocal, la durée estimée fait foi
       await t.pump(Duration(milliseconds: (Voix.estimation(parole) * 1000).round() + 1000));
-      expect(c.journal.last, 'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})');
+      expect(c.journal.last, 'window.riko.jouer("Wave_One_Hand",{"boucle":false})');
       expect(find.byType(EcranExplication), findsOneWidget);
       await t.pump(const Duration(seconds: 3));
       await t.pumpAndSettle();
@@ -928,7 +928,7 @@ void main() {
       expect(find.byType(EcranJeu), findsOneWidget);
     });
 
-    testWidgets('Renardeau présente chaque jeu ouvert, depuis l\'accueil aussi', (t) async {
+    testWidgets('Riko présente chaque jeu ouvert, depuis l\'accueil aussi', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
       await p.noter(1, 3);
@@ -940,7 +940,7 @@ void main() {
       final jeu = jeux.first;
       unawaited(FicheJeu.ouvrir(page, jeu: jeu, contenu: contenu, progres: p, versActivites: () {}));
       await t.pumpAndSettle();
-      final renard = t.widget<Renardeau3D>(find.byKey(const Key('presentateur')));
+      final renard = t.widget<Riko3D>(find.byKey(const Key('presentateur')));
       expect(renard.suitVoix, isTrue);
       expect(find.text(jeu.regle), findsOneWidget);
       await t.tap(find.byKey(const Key('jouer')));
@@ -948,25 +948,25 @@ void main() {
       expect(t.widget<EcranJeu>(find.byType(EcranJeu)).regleDite, isFalse); // rien n'a été entendu : le jeu dira la règle
     });
 
-    testWidgets('Renardeau dit ce que la voix lit, et se tait avec elle', (t) async {
-      final c = ControleurRenardeau();
+    testWidgets('Riko dit ce que la voix lit, et se tait avec elle', (t) async {
+      final c = ControleurRiko();
       final v = Voix.instance;
       addTearDown(() => v.enCours = null);
       v.enCours = 'Bonjour les enfants';
       await c.suivre();
-      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), contains('"bouche":"D"'))); // la voix n'a pas commencé
+      expect(c.journal.last, allOf(startsWith('window.riko.parler('), contains('"bouche":"D"'))); // la voix n'a pas commencé
       v.sonne = true;
       await c.suivre();
-      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), isNot(contains('bouche')))); // voix du téléphone
+      expect(c.journal.last, allOf(startsWith('window.riko.parler('), isNot(contains('bouche')))); // voix du téléphone
       v.enCours = null;
       await c.suivre();
-      expect(c.journal.last, 'window.renardeau.jouer("Idle_11",{})');
+      expect(c.journal.last, 'window.riko.jouer("Idle_11",{})');
     });
 
     testWidgets('un jeu fermé explique comment l\'ouvrir, un jeu ouvert enregistre la partie', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p, ongletInitial: 2));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('vers-circuit')));
       await t.pumpAndSettle();

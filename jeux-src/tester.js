@@ -1,6 +1,6 @@
 // Lance UN jeu dans un vrai navigateur (Chromium sans écran) pour vérifier qu'il démarre, se joue et se termine.
 //   node tester.js <id>            → capture dans captures-test/<id>.png, messages et erreurs affichés
-//   node tester.js scene           → la scène de Renardeau (scene-renardeau.js) ; scénario : scene-renardeau.test.js
+//   node tester.js scene           → la scène de Riko (scene-riko.js) ; scénario : scene-riko.test.js
 //   node tester.js circuit         → le circuit des jeux (scene-circuit.js) ; scénario : scene-circuit.test.js
 //   node tester.js aventure        → le grand monde (scene-aventure.js) ; scénario : scene-aventure.test.js
 //   node tester.js carte           → la carte « Mon école » (scene-carte.js) ; scénario : scene-carte.test.js
@@ -16,7 +16,7 @@ const racine = path.join(__dirname, '..', 'assets');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `jeu-${id}-`));
 // pages pilotées par l'application (pas des jeux) : source, page, adresse, scénario
 const PAGES = {
-  scene: { source: 'scene-renardeau.js', html: 'scene.html', adresse: '/?cadre=plein&entree', scenario: 'scene-renardeau.test.js' },
+  scene: { source: 'scene-riko.js', html: 'scene.html', adresse: '/?cadre=plein&entree', scenario: 'scene-riko.test.js' },
   circuit: { source: 'scene-circuit.js', html: 'circuit.html', adresse: '/', scenario: 'scene-circuit.test.js' },
   aventure: { source: 'scene-aventure.js', html: 'aventure.html', adresse: '/', scenario: 'scene-aventure.test.js' },
   carte: { source: 'scene-carte.js', html: 'carte.html', adresse: '/?vite', scenario: 'scene-carte.test.js' },
@@ -30,7 +30,7 @@ const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   // CLASSE=6 à 11 : l'âge de la classe, comme l'application (niveaux des jeux de langues, voir langues.js)
   if (p === '/config.json' && process.env.CLASSE) { r.writeHead(200, { 'content-type': 'application/json' }); return r.end(JSON.stringify({ ...JSON.parse(fs.readFileSync(path.join(__dirname, 'config-test.json'))), classe: Number(process.env.CLASSE) })); }
-  if (p === '/3d/renardeau.glb') { const perso = new URLSearchParams(q.url.split('?')[1]).get('perso') || process.env.PERSO; // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
+  if (p === '/3d/riko.glb') { const perso = new URLSearchParams(q.url.split('?')[1]).get('perso') || process.env.PERSO; // le personnage (PERSO=<id>, sinon Riko), puis les gestes communs à tous
     r.writeHead(200, { 'content-type': 'model/gltf-binary' });
     if (fs.existsSync(path.join(racine, '3d', 'eleves', `${perso}.bin`))) return r.end(Buffer.concat([perso, 'pull-0', 'commun'].map((n) => fs.readFileSync(path.join(racine, '3d', 'eleves', `${n}.bin`))))); // un élève, cheveux blancs : l'application les colore
     return r.end(Buffer.concat([perso || 'riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d', 'profs', `${n}.bin`)))));
@@ -42,10 +42,10 @@ const srv = http.createServer((q, r) => {
     // CARTE_VIDE=1 : aucun modèle, pour vérifier les replis dessinés en code
     return r.end(process.env.CARTE_VIDE ? '[]' : JSON.stringify(fs.readdirSync(path.join(racine, '3d', 'carte')).filter((n) => n.endsWith('.glb')).map((n) => n.slice(0, -4))));
   }
-  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte|scene-aventure)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
+  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-riko|scene-circuit|scene-carte|scene-aventure)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
     : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : scene && /^\/musique\/[a-z]+\.ogg$/.test(p) ? path.join(racine, 'musique', 'aventure', p.slice(9)) : /^\/musique\/([a-z-]+\/)?[a-z0-9-]+\.(mp3|ogg|json)$/.test(p) ? path.join(racine, p) : p === '/cartes/cartes.json' ? path.join(racine, 'data', 'cartes.json') : /^\/cartes\/(carte|vege)-\d+\.webp$/.test(p) ? path.join(racine, p) : /^\/voix\/(contes\/)?[a-z0-9-]+\.mp3$/.test(p) ? path.join(racine, p) : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
     : p === '/gsap.min.js' ? path.join(racine, 'jeux', p) : /^\/(profs|carnets|cantine\/[ar])\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, p)
-    : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/aventure\/(mat\/)?[a-z-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
+    : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/aventure\/(mat\/)?[a-z-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/riko\/riko-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);

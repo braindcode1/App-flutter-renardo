@@ -31,7 +31,7 @@ const scenes = {
     await page.evaluate(() => window.carte.parler(9, { bouche: 'D7/w4x'.repeat(30), debut: Date.now() }));
     await page.waitForTimeout(2600);
   },
-  /** Le grand monde : Renardeau sur le chemin du temple de la Terre. */
+  /** Le grand monde : Riko sur le chemin du temple de la Terre. */
   async aventure(page) {
     await aventure(page, 'terre');
     await page.evaluate((z) => window.aventure.placer(0, z, Math.PI), 24);
@@ -46,13 +46,13 @@ const scenes = {
     await page.waitForTimeout(2500);
   },
   async accueil(page) {
-    await page.evaluate(() => window.renardeau.jouer('Wave_One_Hand', { boucle: true }));
+    await page.evaluate(() => window.riko.jouer('Wave_One_Hand', { boucle: true }));
     await page.waitForTimeout(1700);
   },
   async mouton(page) { await scenes.accueil(page); },
   async lecon(page) {
-    await page.evaluate((image) => window.renardeau.fond({ couleur: '#FFF8EC', image }), donnees.fond.replace('assets/images/', '/fond/'));
-    await page.evaluate(() => { window.renardeau.jouer('Idle_11'); window.renardeau.presenter('Idee'); window.renardeau.parler(12, { bouche: 'D7/w4x'.repeat(40), debut: Date.now() }); });
+    await page.evaluate((image) => window.riko.fond({ couleur: '#FFF8EC', image }), donnees.fond.replace('assets/images/', '/fond/'));
+    await page.evaluate(() => { window.riko.jouer('Idle_11'); window.riko.presenter('Idee'); window.riko.parler(12, { bouche: 'D7/w4x'.repeat(40), debut: Date.now() }); });
     await page.waitForTimeout(3700);
   },
   async circuit(page) {

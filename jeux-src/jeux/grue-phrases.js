@@ -1,8 +1,8 @@
 // Jeu — La grue des phrases (CM1, ouvert par l'activité 118 « Le complément qu'on peut déplacer »).
 // Une phrase est posée sur le quai en gros blocs (un bloc = un bouton). L'enfant choisit le morceau qu'on peut
-// déplacer (phrases 1 à 4) ou enlever (phrases 5 à 8) sans abîmer la phrase : la grue de Renardeau le soulève et le
+// déplacer (phrases 1 à 4) ou enlever (phrases 5 à 8) sans abîmer la phrase : la grue de Riko le soulève et le
 // pose à l'autre bout, ou le jette dans la benne, et la phrase transformée est relue. Autre bloc : la grue le soulève à
-// peine, la phrase « boite », la voix lit la phrase abîmée et Renardeau explique. Phrases écrites pour le jeu, sur le
+// peine, la phrase « boite », la voix lit la phrase abîmée et Riko explique. Phrases écrites pour le jeu, sur le
 // modèle de la leçon 118. La grue, le quai, la benne et les blocs sont dessinés en code ; les mots aussi.
 import { decorGrue } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, trembler, majuscule } from './francais.js';
@@ -65,7 +65,7 @@ export default {
     benne.visible = false;
     scene.add(benne);
 
-    // ---------- la grue : tour, cabine (Renardeau la conduit), flèche, chariot, câble et crochet
+    // ---------- la grue : tour, cabine (Riko la conduit), flèche, chariot, câble et crochet
     const X_TOUR = -2.05, X_REPOS = 1.2;
     const tour = o.boite(0.32, 4.6, 0.32, CHARTE.or);
     tour.position.set(X_TOUR, Y_QUAI + 2.3, -1.4);

@@ -7,16 +7,16 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/feuilles_kits.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/feuilles_kits.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 
 /// Dessine toutes les feuilles A4 des jeux à fabriquer, en JPEG, pour le livre des jeux (tool/carnets/jeux.py).
 /// SORTIE=dossier PART=0/2 flutter test tool/carnets/jeux_test.dart ; écrit `feuilles/<id>-<page>.jpg` et `jeux-<part>.json`.
@@ -25,7 +25,7 @@ void main() {
   final dossier = Platform.environment['SORTIE'] ?? 'build/carnets/jeux';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     Anim.actives = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -66,7 +66,7 @@ void main() {
         ..physicalSize = Size(tailleFeuille.width * ici.length, tailleFeuille.height)
         ..devicePixelRatio = 1;
       addTearDown(t.view.reset);
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Material(color: Colors.white, child: Row(children: [for (final (_, f, cle) in ici) RepaintBoundary(key: cle, child: f)]))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Material(color: Colors.white, child: Row(children: [for (final (_, f, cle) in ici) RepaintBoundary(key: cle, child: f)]))));
       await t.runAsync(() async {
         for (final e in find.byType(Image).evaluate().toList()) {
           await precacheImage((e.widget as Image).image, e, onError: (o, _) => fail('${k.id} : $o'));

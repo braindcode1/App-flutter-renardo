@@ -2,15 +2,15 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/rappels.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/defi.dart';
-import 'package:renardeau/data/parcours_jour.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/classes.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/rappels.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/defi.dart';
+import 'package:riko/data/parcours_jour.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/classes.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {

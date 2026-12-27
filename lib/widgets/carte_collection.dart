@@ -69,7 +69,7 @@ class TeteRonde extends StatelessWidget {
           child: ColoredBox(
             color: fond,
             child: perso.id == 'riko'
-                ? Image.asset('assets/renardeau/renardeau-tete.webp', fit: BoxFit.contain)
+                ? Image.asset('assets/riko/riko-tete.webp', fit: BoxFit.contain)
                 : OverflowBox(maxHeight: double.infinity, maxWidth: double.infinity, alignment: Alignment.topCenter, child: Buste(perso, hauteur: taille * 1.02, part: .44)),
           ),
         ),
@@ -753,7 +753,7 @@ class FeuilleDiplome extends StatelessWidget {
                   SizedBox(
                     width: 318,
                     child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                      Image.asset('assets/renardeau/renardeau-$pose.webp', height: 430, fit: BoxFit.contain),
+                      Image.asset('assets/riko/riko-$pose.webp', height: 430, fit: BoxFit.contain),
                       const SizedBox(height: 4),
                       SizedBox(width: 168, height: 196, child: CustomPaint(painter: _Sceau(metal, couleur), child: Padding(padding: const EdgeInsets.only(bottom: 44), child: Center(child: Column(mainAxisSize: MainAxisSize.min, children: [
                         Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i <= metal.index; i++) Icon(Icons.star_rounded, size: 26, color: metal.sombre)]),
@@ -825,7 +825,7 @@ class FeuilleDiplome extends StatelessWidget {
   }
 }
 
-/// Le papier du diplôme : cadre de la matière, filet de métal, rayons derrière Renardeau, coins ornés.
+/// Le papier du diplôme : cadre de la matière, filet de métal, rayons derrière Riko, coins ornés.
 class _Parchemin extends CustomPainter {
   const _Parchemin(this.couleur, this.metal);
   final Color couleur;
@@ -843,7 +843,7 @@ class _Parchemin extends CustomPainter {
       ..drawRRect(papier, Paint()..shader = const RadialGradient(radius: .8, colors: [Color(0xFFFFFEFA), Color(0xFFFFF4DC)]).createShader(tout))
       ..save()
       ..clipRRect(papier);
-    // le soleil derrière Renardeau
+    // le soleil derrière Riko
     const c = Offset(219, 302);
     for (var i = 0; i < 24; i++) {
       final a = i * pi / 12;
@@ -964,7 +964,7 @@ extension FeuillesAlbum on Album {
     return [for (final c in l.take(6)) c.$1.image];
   }
 
-  /// Le grand diplôme, toujours disponible : le score total Renardeau.
+  /// Le grand diplôme, toujours disponible : le score total Riko.
   FeuilleDiplome get grandDiplome => FeuilleDiplome(
         titre: 'École de Riko',
         joueurs: _joueurs(gagnees),

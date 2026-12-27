@@ -1,5 +1,5 @@
-"""Remplace le nom « Renardeau » par « Riko » dans les textes visibles et dits. Les noms techniques (classes, fichiers,
-identifiants de jeux, canal « Renardeau ») ne changent pas. Relançable sans effet. Les vrais renards des fables restent."""
+"""Remplace le nom « Riko » par « Riko » dans les textes visibles et dits. Les noms techniques (classes, fichiers,
+identifiants de jeux, canal « Riko ») ne changent pas. Relançable sans effet. Les vrais renards des fables restent."""
 import glob
 import json
 import re
@@ -9,23 +9,23 @@ R = Path(__file__).resolve().parents[2]
 PRECIS = [
     ("Je suis un petit renard très curieux", "Je suis un petit lapin très curieux"),
     ("trois gestes que même un petit renard peut apprendre", "trois gestes que même un petit lapin peut apprendre"),
-    ("Une publicité, c'est un renardeau qui te chuchote", "Une publicité, c'est un petit malin qui te chuchote"),
+    ("Une publicité, c'est un riko qui te chuchote", "Une publicité, c'est un petit malin qui te chuchote"),
     ("Ce renard-là n'est pas moi, promis !", "Ce renard-là n'est pas de mon école, promis !"),
-    ("Chez les Renardeau, ", "Chez les Riko, "),
-    ("Le village des Renardeau", "Le village de Riko"),
-    ("les Ateliers de Renardeau", "L'école de Riko"),
-    ("Les Ateliers de Renardeau", "L'école de Riko"),
+    ("Chez les Riko, ", "Chez les Riko, "),
+    ("Le village des Riko", "Le village de Riko"),
+    ("l'école de Riko", "L'école de Riko"),
+    ("L'école de Riko", "L'école de Riko"),
     ("Super Renard", "Super Lapin"),
     ("Maître renard", "Conseiller de l'école"),
     ("🦊", "🐰"),
 ]
-TECHNIQUE = {"Renardeau", "Renardeau 3D :"}  # chaînes entières : canal JavaScript et journal
+TECHNIQUE = {"Riko", "Riko 3D :"}  # chaînes entières : canal JavaScript et journal
 
 
 def texte(s):
     for a, b in PRECIS:
         s = s.replace(a, b).replace(a.replace("'", "\\'"), b.replace("'", "\\'"))
-    return re.sub(r"\bRenardeau\b(?!3D|\()", "Riko", s)
+    return re.sub(r"\bRiko\b(?!3D|\()", "Riko", s)
 
 
 CHAINE = re.compile(r"//[^\n]*|/\*.*?\*/|'(?:\\.|[^'\\\n])*'|\"(?:\\.|[^\"\\\n])*\"|`(?:\\.|[^`\\])*`", re.S)

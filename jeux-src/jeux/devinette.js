@@ -1,5 +1,5 @@
 // Jeu — Devine ce que je décris : bien décrire pour être compris (l'idée du « prompt »).
-// Renardeau décrit un objet en une phrase ; l'enfant touche le bon objet parmi trois.
+// Riko décrit un objet en une phrase ; l'enfant touche le bon objet parmi trois.
 import { matiere, solPrairie, eclairage, anneau as anneauDecorBrut, pastille } from './decor-studio-store.js';
 
 const OBJETS = {
@@ -51,7 +51,7 @@ export default {
     const bordMusee=anneauDecorBrut(THREE,3.38,.025,'#C6A15F',.025,.18);bordMusee.position.z=.6;scene.add(bordMusee);
 
     api.cadrer({ debout: [[0, 5.0, 11], [0, 2.35, 0]], couche: [[0, 3.4, 8.2], [0, 1.5, 0]] });
-    // une petite estrade dessinée en code : Renardeau reste visible derrière l'objet du milieu
+    // une petite estrade dessinée en code : Riko reste visible derrière l'objet du milieu
     const EST = 0.85;
     const estrade = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.1, EST, 28), matiere(THREE,'#355E4B','bois',[3,1]));
     estrade.position.set(0, EST / 2, -1.5);
@@ -184,7 +184,7 @@ export default {
     const bouton = () => api.boutons([{ html: '🔊', classe: 'bleu', action: () => { if (ouvert) { api.dire(phrase); api.jouer('Talk_with_Hands_Open'); } }, touche: ' ' }, ...X.map((_,i)=>({html:String(i+1),classe:['bleu','or','violet'][i],action:()=>choisir(i),touche:String(i+1)}))]);
     bouton();
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu avant la première devinette
+    // on laisse à Riko le temps de dire l'idée du jeu avant la première devinette
     api.apres(3.2, nouvelle);
 
     return (dt) => {

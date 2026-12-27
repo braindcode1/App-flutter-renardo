@@ -30,7 +30,7 @@ jobs:
           rate=0; mkdir -p planches
           git fetch -q --depth 1 origin claude/lecons-maths-sciences:refs/scenarios
           git fetch -q --depth 1 origin claude/amazing-bohr-8oa55n
-          (cd jeux-src && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/renardeau-lecon.js)
+          (cd jeux-src && npx esbuild scene-lecon-hf.js --bundle --minify --format=iife --target=es2020 --outfile=/tmp/riko-lecon.js)
           while read -r num prof; do
             P=; if ! git cat-file -e "FETCH_HEAD:projets-riko/$num" 2>/dev/null; then
               P=$PWD/build/projets; bash tool/riko/projet-lecon.sh "$num" "$P" refs/scenarios < /dev/null || { echo "::warning::leçon $num : projet incomplet"; rate=1; continue; }

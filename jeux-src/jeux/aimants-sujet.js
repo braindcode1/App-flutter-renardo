@@ -112,7 +112,7 @@ export default {
       aimant.userData.libre = true;
     };
 
-    // ---------- Renardeau et un poussin compagnon
+    // ---------- Riko et un poussin compagnon
     renard.groupe.position.set(0, 0, 1.0);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

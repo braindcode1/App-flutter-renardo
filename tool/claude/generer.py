@@ -1,7 +1,7 @@
 """Génère avec l'API Claude les nouveaux cours (plan-cours.json) et les jeux 3D (jeux-a-creer.json, 90 idées).
 
 Coût réduit : Message Batches (-50 %), consignes communes mises en cache, sorties JSON structurées.
-La clé n'est JAMAIS écrite dans le dépôt : elle est lue dans RENARDEAU_API_KEY, sinon ANTHROPIC_API_KEY. Une clé « utilisateur » qui n'est
+La clé n'est JAMAIS écrite dans le dépôt : elle est lue dans RIKO_API_KEY, sinon ANTHROPIC_API_KEY. Une clé « utilisateur » qui n'est
 liée à aucun espace de travail demande en plus --espace wrkspc_… (ou ANTHROPIC_WORKSPACE_ID).
 
   python3 tool/claude/generer.py cours            # les chapitres absents de ia-enfants.json, en un lot, attend la fin
@@ -72,9 +72,9 @@ def compter(e, cle, usage, lot):
 
 
 def client(args):
-    cle = os.environ.get("RENARDEAU_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+    cle = os.environ.get("RIKO_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
     if not cle:
-        sys.exit("RENARDEAU_API_KEY (ou ANTHROPIC_API_KEY) manquante : ne jamais la mettre dans le dépôt.")
+        sys.exit("RIKO_API_KEY (ou ANTHROPIC_API_KEY) manquante : ne jamais la mettre dans le dépôt.")
     import anthropic  # seulement quand l'API est appelée : --simuler fonctionne sans le SDK
     espace = args.espace or os.environ.get("ANTHROPIC_WORKSPACE_ID")
     return anthropic.Anthropic(api_key=cle, default_headers={"anthropic-workspace-id": espace} if espace else None, max_retries=4)
@@ -154,11 +154,11 @@ def systeme_cours():
     for a in exemples:
         a.pop("image", None)
     return (
-        "Tu rédiges des leçons pour « Renardeau », une application française pour enfants de 6 à 11 ans (CP au CM2), "
-        "utilisée avec un adulte. Renardeau est un renardeau qui explique ; les animaux de la forêt l'accompagnent.\n"
+        "Tu rédiges des leçons pour « Riko », une application française pour enfants de 6 à 11 ans (CP au CM2), "
+        "utilisée avec un adulte. Riko est un lapin qui explique ; les animaux de la forêt l'accompagnent.\n"
         "Règles : français impeccable ; contenu exact et conforme aux programmes officiels de l'Éducation nationale pour la "
         "classe indiquée ; phrases courtes, tutoiement, ton bienveillant ; aucune donnée personnelle ; aucune marque.\n"
-        "Champs : bulle (1 phrase de Renardeau), apprendre (objectif), explication (80 à 140 mots, mots clés en <b>gras</b>, "
+        "Champs : bulle (1 phrase de Riko), apprendre (objectif), explication (80 à 140 mots, mots clés en <b>gras</b>, "
         "exemples concrets), savais (le savais-tu, un fait vrai et vérifiable), etapes (3 actions à faire avec l'adulte, la "
         "dernière est « Réponds aux phrases : vrai ou faux ? »), magique (une demande qu'un adulte peut faire à une I.A. pour "
         "prolonger la leçon), conseil (pour l'adulte), items (5 affirmations courtes) et reponses (5 booléens, au moins 2 vrais "
@@ -425,7 +425,7 @@ def cmd_integrer_jeux(c, e, args):
 
 def systeme_reponses():
     return (
-        "Un enfant de 6 à 11 ans et un adulte utilisent ensemble l'application française « Renardeau » (« L'IA pour les "
+        "Un enfant de 6 à 11 ans et un adulte utilisent ensemble l'application française « Riko » (« L'IA pour les "
         "enfants »). À la fin de chaque leçon, ils tapent une « phrase magique » à une intelligence artificielle. Tu es "
         "cette intelligence artificielle : réponds à la phrase, exactement comme tu le ferais, pour que l'application "
         "puisse montrer ta réponse sans connexion.\n"

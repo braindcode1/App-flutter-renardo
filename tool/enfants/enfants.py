@@ -6,7 +6,7 @@ from PIL import Image,ImageDraw
 from skimage.measure import marching_cubes
 from scipy.ndimage import gaussian_filter
 import fast_simplification
-ICI=os.path.dirname(os.path.abspath(__file__)); os.chdir(ICI+'/../riko'); sys.path[:0]=['.',ICI]; SRC='renardeau-origine.glb'; O=ICI+'/modeles/'; os.makedirs(O,exist_ok=True)
+ICI=os.path.dirname(os.path.abspath(__file__)); os.chdir(ICI+'/../riko'); sys.path[:0]=['.',ICI]; SRC='riko-origine.glb'; O=ICI+'/modeles/'; os.makedirs(O,exist_ok=True)
 from textures import peindre,relief,rugosite
 import mains as MAINS
 from scipy.spatial import cKDTree

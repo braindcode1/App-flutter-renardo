@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/controle_parental.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
+import 'package:riko/data/controle_parental.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<ControleParental> nouveau([Map<String, Object> valeurs = const {}]) async {

@@ -265,7 +265,7 @@ export default {
       }
     }
 
-    // ---------- Renardeau et la fraise compagnon, devant le tableau, sous la grille
+    // ---------- Riko et la fraise compagnon, devant le tableau, sous la grille
     renard.groupe.position.set(-1.35, 0, 2);
     renard.groupe.scale.setScalar(0.7);
     renard.groupe.rotation.set(0, 0.25, 0);

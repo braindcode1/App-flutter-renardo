@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import 'voix.dart';
 
-/// Gros bouton haut-parleur : Renardeau lit le texte à voix haute.
+/// Gros bouton haut-parleur : Riko lit le texte à voix haute.
 /// Un second appui arrête la lecture. Sans enregistrement, le bouton n'est pas montré.
 class BoutonEcouter extends StatelessWidget {
   const BoutonEcouter(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 52, this.clip});
@@ -39,12 +39,12 @@ class BoutonEcouter extends StatelessWidget {
       );
 }
 
-/// Bulle de parole de Renardeau, avec son bouton « écouter ».
+/// Bulle de parole de Riko, avec son bouton « écouter ».
 class Bulle extends StatelessWidget {
   const Bulle(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 19, this.clip, this.lu});
   final String? clip;
 
-  /// Ce que Renardeau dit, si c'est plus long que le texte montré.
+  /// Ce que Riko dit, si c'est plus long que le texte montré.
   final String? lu;
   final String texte;
   final Color couleur;
@@ -66,7 +66,7 @@ class Bulle extends StatelessWidget {
       );
 }
 
-/// Sous-titre court et lisible, sous Renardeau en grand (le texte reste accessible sans prendre tout l'écran).
+/// Sous-titre court et lisible, sous Riko en grand (le texte reste accessible sans prendre tout l'écran).
 class SousTitre extends StatelessWidget {
   const SousTitre(this.texte, {super.key, this.couleur = Couleurs.orange, this.ecouter = true});
   final String texte;

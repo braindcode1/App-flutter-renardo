@@ -1,5 +1,5 @@
 // Jeu — Le voyage des capitales : la capitale, c'est la ville où se trouvent le gouvernement et le parlement d'un
-// pays ; ce n'est pas toujours la plus grande ville. Renardeau annonce un pays, le globe tourne vers lui (pays
+// pays ; ce n'est pas toujours la plus grande ville. Riko annonce un pays, le globe tourne vers lui (pays
 // illuminé, épingle sur la capitale) et l'enfant choisit parmi trois capitales.
 import { creerMonde, ciel, estrade } from '../monde.js';
 
@@ -37,7 +37,7 @@ export default {
     const cercle=new THREE.Mesh(new THREE.TorusGeometry(3.0,.026,8,90),new THREE.MeshBasicMaterial({color:'#c7a86c'}));cercle.position.set(0,1.0,-.9);scene.add(cercle);
     const cachets=[];
     for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.CircleGeometry(.115,20),new THREE.MeshBasicMaterial({color:'#7a8191'}));m.position.set(-1.35+i*.30,-2.16,-.02);scene.add(m);cachets.push(m);}
-    // Renardeau commente, en bas à gauche, devant le globe (il ne cache jamais le pays montré, toujours au centre)
+    // Riko commente, en bas à gauche, devant le globe (il ne cache jamais le pays montré, toujours au centre)
     // (tout près de la caméra : le globe agrandi, jusqu'à 2,2 fois, ne l'avale jamais)
     const SOL = -1.34, X = -0.88, Z = 7.5;
     estrade(api, X, SOL, Z, 0.3);
@@ -142,7 +142,7 @@ export default {
     };
 
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu (et au globe de faire son tour) avant le premier voyage
+    // on laisse à Riko le temps de dire l'idée du jeu (et au globe de faire son tour) avant le premier voyage
     api.apres(4.2, nouvelle);
     return (dt) => monde.maj(dt);
   },

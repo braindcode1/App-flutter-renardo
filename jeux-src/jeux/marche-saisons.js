@@ -247,7 +247,7 @@ export default {
       },
     };
 
-    // ---------- Renardeau et le panier compagnon
+    // ---------- Riko et le panier compagnon
     renard.groupe.position.set(-1.95, 0, 0.6);
     renard.groupe.rotation.y = 0.35;
     renard.groupe.scale.setScalar(0.92);

@@ -58,7 +58,7 @@ class _FilmPermisState extends State<FilmPermis> with SingleTickerProviderStateM
       WidgetsBinding.instance.addPostFrameCallback((_) => _sortir());
       return;
     }
-    for (final i in [for (final (id, _) in _RouteDeNuit.bord) 'assets/jeux/images/panneau-$id.webp', widget.qui.photo, 'assets/renardeau/renardeau-eleve-trophee.webp']) {
+    for (final i in [for (final (id, _) in _RouteDeNuit.bord) 'assets/jeux/images/panneau-$id.webp', widget.qui.photo, 'assets/riko/riko-eleve-trophee.webp']) {
       unawaited(precacheImage(AssetImage(i), context, onError: (_, _) {}));
     }
     unawaited(_partir());

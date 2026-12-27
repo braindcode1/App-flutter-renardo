@@ -1,8 +1,8 @@
 // jeux/thermometre.js
 // Jeu — Le thermomètre (leçon 227 « Mesurer la température avec un thermomètre »).
 // Un grand thermomètre est dessiné en code. Il est gradué de −10 °C à 40 °C, avec un trait tous les 5 degrés.
-// Renardeau annonce une situation (« Il neige : −5 °C »). L'enfant fait monter ou descendre le liquide rouge
-// avec les flèches, puis il valide. Une erreur est toujours expliquée, et Renardeau règle le bon niveau.
+// Riko annonce une situation (« Il neige : −5 °C »). L'enfant fait monter ou descendre le liquide rouge
+// avec les flèches, puis il valide. Une erreur est toujours expliquée, et Riko règle le bon niveau.
 // Il n'y a ni chrono, ni vies. La partie compte 8 manches.
 import { materiauGrain } from '../decor-sciences-studio.js';
 import { enseigne } from '../decor-studio.js';
@@ -111,7 +111,7 @@ export default {
     fleche.visible = false;
     scene.add(fleche);
 
-    // ---------- petits signes du temps qu'il fait (soleil, flocon, nuage), à côté de Renardeau
+    // ---------- petits signes du temps qu'il fait (soleil, flocon, nuage), à côté de Riko
     const soleil = new THREE.Group();
     soleil.add(new THREE.Mesh(new THREE.SphereGeometry(0.38, 24, 16), lam('#F2B33D', { emissive: '#7a5200' })));
     for (let i = 0; i < 8; i++) {
@@ -155,7 +155,7 @@ export default {
       }
     };
 
-    // ---------- Renardeau, tourné vers le thermomètre
+    // ---------- Riko, tourné vers le thermomètre
     renard.groupe.position.set(-1.7, 0, 0.6);
     renard.groupe.scale.setScalar(0.95);
     renard.groupe.rotation.y = 0.35;

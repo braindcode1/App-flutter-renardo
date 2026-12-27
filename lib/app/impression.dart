@@ -62,7 +62,7 @@ Future<ui.Image> rendre(BuildContext context, Widget dessin, Size taille, {requi
     container: limite,
     child: MediaQuery(
       data: MediaQueryData(size: taille, devicePixelRatio: echelle),
-      child: Directionality(textDirection: TextDirection.ltr, child: Theme(data: themeRenardeau(), child: ColoredBox(color: Colors.white, child: SizedBox.fromSize(size: taille, child: dessin)))),
+      child: Directionality(textDirection: TextDirection.ltr, child: Theme(data: themeRiko(), child: ColoredBox(color: Colors.white, child: SizedBox.fromSize(size: taille, child: dessin)))),
     ),
   ).attachToRenderTree(fabrique);
   fabrique
@@ -84,7 +84,7 @@ typedef CarteAImprimer = ({Widget recto, Widget verso, List<String> images});
 CarteAImprimer carteDeLecon(CarteAlbum c, Metal m) => (recto: RectoCarte(c, m), verso: VersoFiche(c), images: c.images);
 CarteAImprimer carteDePays(Pays p) => (recto: RectoPays(p), verso: VersoPays(p), images: [p.paysage, p.ville, p.drapeau]);
 
-CarteAImprimer carteDeKit(Kit k) => (recto: RectoKit(k), verso: VersoKit(k), images: [k.image, 'assets/renardeau/renardeau-tete.webp']);
+CarteAImprimer carteDeKit(Kit k) => (recto: RectoKit(k), verso: VersoKit(k), images: [k.image, 'assets/riko/riko-tete.webp']);
 
 /// Des coins de 3 mm, comme les vraies cartes : le bord de la carte, un peu agrandi dessous, remplit ses coins très ronds.
 Widget _coins(Widget carte) => ClipRRect(
@@ -124,7 +124,7 @@ Future<Uint8List> pdfCartes(BuildContext context, List<CarteAImprimer> cartes, {
 
 /// La carte du monde en affiche, sur une feuille A4 couchée.
 Future<Uint8List> pdfPlanisphere(BuildContext context, AfficheMonde affiche) async {
-  final image = pw.MemoryImage(await dessiner(context, affiche, tailleDiplome, echelle: 2.6, assets: const ['assets/renardeau/renardeau-eleve-trophee.webp']));
+  final image = pw.MemoryImage(await dessiner(context, affiche, tailleDiplome, echelle: 2.6, assets: const ['assets/riko/riko-eleve-trophee.webp']));
   final doc = pw.Document(title: 'Le monde de Riko')
     ..addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
   return doc.save();
@@ -199,10 +199,10 @@ Future<Uint8List> pdfAlbum(BuildContext context, Album album, List<Salle> salles
     doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
   }
 
-  if (couverture) await ajouter(CouvertureAlbum(album: album), const ['assets/renardeau/renardeau-eleve-trophee.webp']);
+  if (couverture) await ajouter(CouvertureAlbum(album: album), const ['assets/riko/riko-eleve-trophee.webp']);
   for (final (i, p) in pages.indexed) {
     if (!context.mounted) return Uint8List(0);
-    await ajouter(p, {'assets/renardeau/renardeau-tete.webp', for (final (c, m) in p.places) ...[c.prof.image, if (m != null) c.image]}.toList());
+    await ajouter(p, {'assets/riko/riko-tete.webp', for (final (c, m) in p.places) ...[c.prof.image, if (m != null) c.image]}.toList());
     avance?.call((i + 1) / pages.length);
   }
   return doc.save();
@@ -232,7 +232,7 @@ Future<Uint8List> pdfDePages(BuildContext context, String titre, int total, (Wid
 }
 
 /// Un ou plusieurs diplômes, un par feuille A4 couchée.
-Future<Uint8List> dessinerDiplome(BuildContext context, FeuilleDiplome d, {double echelle = 2, int qualite = 90}) => dessiner(context, d, tailleDiplome, echelle: echelle, qualite: qualite, assets: ['assets/renardeau/renardeau-${d.pose}.webp', ...d.joueurs]);
+Future<Uint8List> dessinerDiplome(BuildContext context, FeuilleDiplome d, {double echelle = 2, int qualite = 90}) => dessiner(context, d, tailleDiplome, echelle: echelle, qualite: qualite, assets: ['assets/riko/riko-${d.pose}.webp', ...d.joueurs]);
 
 Future<Uint8List> pdfDiplomes(BuildContext context, List<FeuilleDiplome> diplomes, {double echelle = 2, int qualite = 90, void Function(double)? avance}) async {
   final doc = pw.Document(title: 'Diplômes de Riko');
@@ -250,8 +250,8 @@ Future<Uint8List> pdfKits(BuildContext context, List<Kit> liste, {void Function(
   final doc = pw.Document(title: 'Les jeux en papier de Riko');
   final pages = [
     for (final k in liste) ...[
-      (ModeEmploi(k) as Widget, [k.image, 'assets/renardeau/renardeau-eleve-marche.webp']),
-      for (final f in feuillesDuKit(k)) (f as Widget, [...f.images, 'assets/renardeau/renardeau-tete.webp']),
+      (ModeEmploi(k) as Widget, [k.image, 'assets/riko/riko-eleve-marche.webp']),
+      for (final f in feuillesDuKit(k)) (f as Widget, [...f.images, 'assets/riko/riko-tete.webp']),
     ],
   ];
   for (final (i, (page, assets)) in pages.indexed) {
@@ -270,7 +270,7 @@ Future<Uint8List> pdfAlbumKits(BuildContext context, Progres progres, {void Func
   for (var i = 0; i < pages; i++) {
     if (!context.mounted) return Uint8List(0);
     final p = PageAlbumKits(progres: progres, page: i);
-    final image = pw.MemoryImage(await dessiner(context, p, tailleFeuille, echelle: 2.2, assets: [for (final k in p.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
+    final image = pw.MemoryImage(await dessiner(context, p, tailleFeuille, echelle: 2.2, assets: [for (final k in p.liste) k.image, 'assets/riko/riko-tete.webp', 'assets/riko/riko-eleve-trophee.webp']));
     doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
     avance?.call((i + 1) / pages);
   }

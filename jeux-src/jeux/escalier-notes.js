@@ -1,4 +1,4 @@
-// Jeu — L'escalier des notes (musique, « La portée et la clé de sol »). Renardeau monte ou descend selon la note
+// Jeu — L'escalier des notes (musique, « La portée et la clé de sol »). Riko monte ou descend selon la note
 // entendue ; ensuite l'enfant pose la note sur la portée.
 import { creerMusique, COULEUR_NOTE, nomNote } from '../musique.js';
 

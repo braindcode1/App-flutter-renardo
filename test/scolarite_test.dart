@@ -7,22 +7,22 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/rappels.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/scolarite.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/ecrans/fete_classe.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
-import 'package:renardeau/ecrans/scolarite.dart';
-import 'package:renardeau/ecrans/store.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/rappels.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/scolarite.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/ecrans/fete_classe.dart';
+import 'package:riko/ecrans/onboarding.dart';
+import 'package:riko/ecrans/scolarite.dart';
+import 'package:riko/ecrans/store.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -74,8 +74,8 @@ void main() {
     });
   }
 
-  Widget application(Progres p, {int onglet = 0}) => RepaintBoundary(key: cadre, child: RenardeauApp(contenu: contenu, progres: p, ongletInitial: onglet));
-  Widget page(Widget w) => RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w));
+  Widget application(Progres p, {int onglet = 0}) => RepaintBoundary(key: cadre, child: RikoApp(contenu: contenu, progres: p, ongletInitial: onglet));
+  Widget page(Widget w) => RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: w));
 
   Future<void> repondreAuCalcul(WidgetTester t) async {
     final question = t.widgetList<Text>(find.textContaining('Combien font')).first.data!;

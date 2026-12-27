@@ -1,6 +1,6 @@
 // Jeu — Le pont de la paix (« Le monde et nous », leçon 643 « Se disputer, puis se réconcilier », CE2).
 // Une dispute, trois phrases : celle qui apaise pose une planche du pont. Une phrase qui blesse est expliquée, sans rien casser.
-// Le pont fini, Renardeau et le hérisson (modèles officiels) se retrouvent. Pont, rivière et collines sont dessinés en code.
+// Le pont fini, Riko et le hérisson (modèles officiels) se retrouvent. Pont, rivière et collines sont dessinés en code.
 import { creerPanneau, boutons } from '../panneau.js';
 import { avecVoix } from '../voix-jeu.js';
 

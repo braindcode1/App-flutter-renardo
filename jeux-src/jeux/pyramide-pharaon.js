@@ -138,7 +138,7 @@ export default {
       api.tween(p.bloc.scale, { x: 1, y: 1, z: 1 }, 0.35, 'elastique');
     };
 
-    // Renardeau, à gauche devant la pyramide
+    // Riko, à gauche devant la pyramide
     renard.groupe.position.set(-1.35, 0, 3.2);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.2, 0);

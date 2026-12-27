@@ -2,10 +2,10 @@ import { niveau, nbChoix, direEs, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/cuerpo-renardeau.js
 // Jeu — El cuerpo : les parties du corps en espagnol (après la leçon 194 « El cuerpo »).
-// Renardeau montre une partie de son corps : une flèche et un anneau dorés la désignent, et il fait un geste.
+// Riko montre une partie de son corps : une flèche et un anneau dorés la désignent, et il fait un geste.
 // L'enfant touche le mot espagnol parmi quatre gros boutons. Les mots espagnols sont écrits ; la voix française
 // ne les lit pas telle quelle : elle donne une prononciation en syllabes. Pas de chrono, pas de vies.
-// La flèche et l'anneau sont des formes simples three.js. Renardeau n'est jamais modifié.
+// La flèche et l'anneau sont des formes simples three.js. Riko n'est jamais modifié.
 const PARTIES = [
   { id: 'cabeza', es: 'la cabeza', fr: 'la tête', montre: 'sa tête', son: 'la ca-bé-ssa', geste: 'Agree_Gesture', cx: 0, cy: 0.78, r: 0.2 },
   { id: 'brazos', es: 'los brazos', fr: 'les bras', montre: 'ses bras', son: 'losse bra-sosse', geste: 'Wave_One_Hand', cx: 0.2, cy: 0.5, r: 0.09 },

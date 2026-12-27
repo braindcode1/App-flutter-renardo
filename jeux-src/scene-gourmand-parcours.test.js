@@ -8,7 +8,7 @@ module.exports = async page => {
   const calme = m => page.waitForFunction(m=>{const e=window.aventure.etat();return e.monde===m&&!e.transition&&document.querySelector('#attente').classList.contains('fini')},m,{timeout:90000});
   const G=structuredClone(gourmand); G.defi={recette:G.recettes[0].id,jeu:'crepe-party'};
   const d=donnees({monde:'grand',films:[],gourmand:G});d.sac.contes.push('gourmand');
-  await page.evaluate(d=>{window.__auditEnvois=[];const a=window.Renardeau;window.Renardeau={postMessage(m){window.__auditEnvois.push(JSON.parse(m));a?.postMessage(m)}};void window.aventure.maj(d)},d);
+  await page.evaluate(d=>{window.__auditEnvois=[];const a=window.Riko;window.Riko={postMessage(m){window.__auditEnvois.push(JSON.parse(m));a?.postMessage(m)}};void window.aventure.maj(d)},d);
   await calme('grand');
   assert(!(await page.locator('#gmission').isVisible()),'défi gourmand absent du Grand Monde');
   const q=await page.evaluate(()=>window.aventure.grand().plan().portes.find(q=>q.id==='gourmand'));

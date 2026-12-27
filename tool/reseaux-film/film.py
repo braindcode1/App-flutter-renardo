@@ -25,7 +25,7 @@ def page(v):
             i = Image.open(B / f'store-long-{n}.png').convert('RGB'); i.resize((w, round(i.height * w / i.width)), Image.LANCZOS).save(s, quality=92)
         return u(s)
     titres = ''.join(f'<div class="ti" id="ti{i}">' + ''.join(f'<span>{m}</span>' for m in t.split('|')) + '</div>' for i, (_, t, _p) in enumerate(TITRES))
-    rikos = ''.join(f'<img class="ri" id="ri{i}" src="{u(R / f"assets/renardeau/renardeau-{p}.webp")}">' for i, (_, _t, p) in enumerate(TITRES))
+    rikos = ''.join(f'<img class="ri" id="ri{i}" src="{u(R / f"assets/riko/riko-{p}.webp")}">' for i, (_, _t, p) in enumerate(TITRES))
     sous = ''.join(f'<div class="so" id="so{i}"><b>{t}</b></div>' for i, (_, t) in enumerate(SOUS))
     ecrans = ''.join(f'<div class="ec" id="{n}"><img class="lo" src="{ecran(n)}"><div class="ba"><img src="{ecran(n)}"></div></div>' for n in ['tiktok', 'youtube', 'instagram', 'facebook', 'publication'])
     logos = ''.join(f'<div class="lg" style="background:{c}"><img src="{u(R / f"assets/reseaux/{n}.webp")}"></div>' for n, c in [('tiktok', '#111'), ('youtube', '#E6002E'), ('instagram', 'linear-gradient(45deg,#F58529,#DD2A7B,#7A36C9)'), ('facebook', '#1469DB')])
@@ -46,7 +46,7 @@ def page(v):
 </style><div id=s>{''.join(f'<div class="fo" id="fo{i}" style="background:linear-gradient(165deg,{c});opacity:{int(i == 0)}"></div>' for i, c in enumerate(FONDS))}<div class=ra></div>{titres}
 <div id=ph><div id=vu>{ecrans}</div></div><div class=ca id=ca><div id=ro style="position:absolute;inset:0;transform-style:preserve-3d"><img src="{u(B / 'store-cadenas.png')}"><img id=ca2 src="{u(COUV)}"></div></div>
 {rikos}<div id=on></div><svg id=ma viewBox="0 0 24 24"><path fill="#fff" stroke="#23324A" stroke-width=".7" d="M9 11.24V7.5a2.5 2.5 0 0 1 5 0v3.74c1.21-.81 2-2.18 2-3.74a4.5 4.5 0 0 0-9 0c0 1.56.79 2.93 2 3.74zm9.84 4.63-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6a1.5 1.5 0 0 0-3 0v10.74l-3.43-.72c-.08-.01-.15-.03-.24-.03-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/></svg>{sous}
-<div id=fi><div class=ra></div><h1>L’école<br>de Riko</h1><p>Un nouveau sujet<br>tous les matins, à 7 h</p><div id=lg>{logos}</div><img id=fr src="{u(R / 'assets/renardeau/renardeau-applaudit.webp')}"></div></div>
+<div id=fi><div class=ra></div><h1>L’école<br>de Riko</h1><p>Un nouveau sujet<br>tous les matins, à 7 h</p><div id=lg>{logos}</div><img id=fr src="{u(R / 'assets/riko/riko-applaudit.webp')}"></div></div>
 <script src="{u(GSAP)}"></script><script>
 const E={e};
 // la rangée de cartes, posée à part pour pouvoir glisser

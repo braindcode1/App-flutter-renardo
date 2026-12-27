@@ -8,13 +8,13 @@ import '../data/contenu.dart';
 import '../data/personnages.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
-import '../widgets/renardeau3d.dart';
-import '../widgets/scene_renardeau.dart';
+import '../widgets/riko3d.dart';
+import '../widgets/scene_riko.dart';
 import '../widgets/voix.dart';
 
 /// La « vidéo » d'une leçon : un petit dessin animé joué en direct dans
 /// l'application, sans fichier vidéo (rien à télécharger, presque rien à
-/// stocker). Renardeau (en 3D) présente la leçon avec la voix
+/// stocker). Riko (en 3D) présente la leçon avec la voix
 /// enregistrée du cours, l'illustration de la leçon bouge doucement (effet
 /// « caméra »), les mots importants rebondissent, des feuilles tombent et des
 /// lucioles volent. À la fin : « Le savais-tu ? » puis « À toi de jouer ! ».
@@ -67,8 +67,8 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
   late final AnimationController boucle = AnimationController(vsync: this, duration: const Duration(seconds: 8));
   bool voixLancee = false, enPause = false;
 
-  /// Un seul Renardeau en 3D du début à la fin : il se déplace d'une scène à l'autre, et dit le cours.
-  final renard = ControleurRenardeau();
+  /// Un seul Riko en 3D du début à la fin : il se déplace d'une scène à l'autre, et dit le cours.
+  final renard = ControleurRiko();
   Scene? _geste;
 
 
@@ -219,7 +219,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
             _fond(s),
             Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: ForetAnimee(boucle.value, couleur: clair)))),
             if (s == Scene.titre) _titre(w, h),
-            _renardeau(s, w, h),
+            _riko(s, w, h),
             if (s == Scene.recit) ..._recit(w, h),
             if (s == Scene.savais) _savais(w, h),
             if (s == Scene.fin) _fin(w, h),
@@ -363,9 +363,9 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
     ]);
   }
 
-  /// Renardeau en 3D (l'image officielle s'il n'est pas disponible) : au centre pour le titre et la fin, à gauche
+  /// Riko en 3D (l'image officielle s'il n'est pas disponible) : au centre pour le titre et la fin, à gauche
   /// pendant le récit, à droite pour « Le savais-tu ? ». Il glisse d'une place à l'autre sans être rechargé.
-  Widget _renardeau(Scene s, double w, double h) {
+  Widget _riko(Scene s, double w, double h) {
     final haut = h * .4, large = min(w * .62, haut * .8);
     final (x, bas) = switch (s) {
       Scene.titre => ((w - large) / 2, 8.0),
@@ -381,7 +381,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
       bottom: bas,
       width: large,
       height: haut,
-      child: IgnorePointer(child: Renardeau3D(perso: Equipe.presentateur(widget.chapitre.matiere), controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
+      child: IgnorePointer(child: Riko3D(perso: Equipe.presentateur(widget.chapitre.matiere), controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
     );
   }
 }

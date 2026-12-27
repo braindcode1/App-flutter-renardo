@@ -145,7 +145,7 @@ class CarteMagique extends StatelessWidget {
         Text('CARTE MAGIQUE', style: _t(27, _or).copyWith(letterSpacing: 1.5)),
         Text('du conducteur malin', style: _t(16, Colors.white)),
         const SizedBox(height: 8),
-        Expanded(child: Image.asset('assets/renardeau/renardeau-eleve-trophee.webp', fit: BoxFit.contain)),
+        Expanded(child: Image.asset('assets/riko/riko-eleve-trophee.webp', fit: BoxFit.contain)),
         const SizedBox(height: 8),
         SizedBox(height: 48, child: FittedBox(child: Text(qui.nom.isEmpty ? '……………' : qui.nom, style: _t(38, Colors.white)))),
         const SizedBox(height: 4),
@@ -216,7 +216,7 @@ class _Reflet extends CustomPainter {
 class FeuillePermis extends StatelessWidget {
   const FeuillePermis(this.qui, {super.key});
   final Titulaire qui;
-  List<String> get images => [qui.photo, 'assets/renardeau/renardeau-eleve-trophee.webp'];
+  List<String> get images => [qui.photo, 'assets/riko/riko-eleve-trophee.webp'];
 
   Widget _aDecouper(double largeur, Widget carte) => Container(width: largeur, padding: const EdgeInsets.all(6), decoration: BoxDecoration(border: Border.all(color: const Color(0xFFB9B2A6), width: 1.2), borderRadius: BorderRadius.circular(34)), child: carte);
 

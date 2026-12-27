@@ -4,7 +4,7 @@
 // Manches 1 à 4 : quatre mois manquent (« ? »). L'enfant les replace dans l'ordre en choisissant le bon nom.
 // Manches 5 à 8 : un mois brille, l'enfant trouve le mois juste avant ou juste après (avec le passage
 // décembre → janvier). Les réponses sont calculées par le code. Une erreur est toujours expliquée.
-// Pas de chrono, pas de vies. Les stands, flèches et la place sont dessinés en code ; seuls Renardeau et la
+// Pas de chrono, pas de vies. Les stands, flèches et la place sont dessinés en code ; seuls Riko et la
 // montre (objet animé officiel) sont des modèles.
 export const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 const TEINTES = ['#2864B7', '#2E8B57', '#F2B33D', '#E8731A'];
@@ -151,7 +151,7 @@ export default {
     const haloQ = halo('#F2B33D');
     const haloR = halo('#2E8B57');
 
-    // ---------- Renardeau au centre, la montre à côté de lui
+    // ---------- Riko au centre, la montre à côté de lui
     renard.groupe.position.set(0, 0, 0.3);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

@@ -192,7 +192,7 @@ export default {
     scene.add(train);
     let roule = false;
 
-    // ---------- Renardeau et la montre (objet animé officiel, compagnon)
+    // ---------- Riko et la montre (objet animé officiel, compagnon)
     renard.groupe.position.set(2.3, 0, 3.7);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, -0.35, 0);

@@ -9,7 +9,7 @@ L'histoire de chaque épisode est dans `s01.txt` … `s12.txt` (une saison par f
 ## L'histoire
 - Un vrai dessin animé pour enfants de 6 à 11 ans : un problème concret, des essais drôles, une découverte (la leçon, exacte), une émotion à la fin. Poésie et humour, phrases courtes, français simple. 6 scènes environ, 2 à 2 min 40 de film.
 - Style : narrateur tendre et précis. S'inspirer d'un esprit, ne rien copier (aucun nom, réplique, pouvoir ou musique d'une œuvre existante).
-- Héros : Lina (questions), Noé (faim, rêveur), un ou deux professeurs ou amis. Jamais de renard ni de Renardeau, ni dans le texte ni à l'image. Aucune marque. Rien d'effrayant.
+- Héros : Lina (questions), Noé (faim, rêveur), un ou deux professeurs ou amis. Jamais de renard ni de Riko, ni dans le texte ni à l'image. Aucune marque. Rien d'effrayant.
 - Fidélité à la leçon : vérifier chaque affirmation. Rien d'inventé en science.
 - Solène dit une phrase à la fin. Le dernier plan : `{ titre: 'À dimanche !', petit: 'Épisode N+1 : <titre>', d: 3 }`.
 

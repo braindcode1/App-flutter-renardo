@@ -296,7 +296,7 @@ export default {
       api.tween(g.position, { x: vers.x, y: vers.y, z: vers.z }, 0.45, 'lineaire').then(() => scene.remove(g));
     };
 
-    // ---------- Renardeau, en retrait à gauche
+    // ---------- Riko, en retrait à gauche
     renard.groupe.position.set(-1.5, 0, -1.4);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.4;

@@ -8,12 +8,12 @@ import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';
 
 import '../jeux/serveur.dart';
 
-/// Pilote d'une scène three.js servie par l'application (scène de Renardeau, circuit des jeux) : les commandes
+/// Pilote d'une scène three.js servie par l'application (scène de Riko, circuit des jeux) : les commandes
 /// `window.<objet>.<commande>(…)` envoyées avant que la scène soit prête sont gardées puis rejouées dans l'ordre.
 class ControleurScene {
   ControleurScene(this.objet);
 
-  /// Nom de l'objet JavaScript qui reçoit les commandes (`window.renardeau`, `window.circuit`).
+  /// Nom de l'objet JavaScript qui reçoit les commandes (`window.riko`, `window.circuit`).
   final String objet;
   WebViewController? _web;
   bool _pret = false, _dort = false;
@@ -71,7 +71,7 @@ class ControleurScene {
 
 /// Une scène three.js dans une seule WebView persistante, servie par le serveur local de l'application. Tant que la
 /// scène charge, [chargement] est affiché ; si WebGL ou la page échouent (ou dans les tests), [repli] la remplace.
-/// Messages de la page (canal « Renardeau ») : `pret` et `erreur` sont gérés ici, les autres vont à [onMessage].
+/// Messages de la page (canal « Riko ») : `pret` et `erreur` sont gérés ici, les autres vont à [onMessage].
 class SceneWeb extends StatefulWidget {
   const SceneWeb({super.key, required this.controleur, required this.adresse, required this.repli, this.chargement, this.onMessage, this.delai = const Duration(seconds: 20)});
   final ControleurScene controleur;
@@ -137,7 +137,7 @@ class _SceneWebState extends State<SceneWeb> with WidgetsBindingObserver {
       final c = WebViewController.fromPlatformCreationParams(parametres())
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(Colors.transparent)
-        ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => _recevoir(m.message))
+        ..addJavaScriptChannel('Riko', onMessageReceived: (m) => _recevoir(m.message))
         // la scène ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
       if (c.platform case final AndroidWebViewController a) await a.setMediaPlaybackRequiresUserGesture(false);

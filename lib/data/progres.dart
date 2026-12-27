@@ -106,7 +106,7 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Renardeau a déjà présenté « Mon école » (à la première ouverture de la carte).
+  /// Riko a déjà présenté « Mon école » (à la première ouverture de la carte).
   bool get ecoleVue => _prefs.getBool('ecole_v1') ?? false;
   Future<void> marquerEcoleVue() => _prefs.setBool('ecole_v1', true);
 
@@ -148,7 +148,7 @@ class Progres extends ChangeNotifier {
       };
   Future<void> garderReglagesAventure(Object? r) => _prefs.setString('aventure_reglages_v1', jsonEncode(trierReglages(r)));
 
-  /// Renardeau lit les textes tout seul à l'ouverture d'un écran.
+  /// Riko lit les textes tout seul à l'ouverture d'un écran.
   bool get lectureAuto => _prefs.getBool(_cleVoix) ?? true;
   Future<void> changerLectureAuto(bool v) async {
     await _prefs.setBool(_cleVoix, v);

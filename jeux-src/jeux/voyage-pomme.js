@@ -167,7 +167,7 @@ export default {
     const aller = (n, d = 0.9) => api.tween(grp.position, { x: S[n][0], y: S[n][1] }, d, 'entreeSortie');
     const reduire = (k, d = 0.4) => api.tween(grp.scale, { x: k, y: k, z: k }, d, 'rebond');
 
-    // ---------- Renardeau, sur un petit socle à gauche du tableau
+    // ---------- Riko, sur un petit socle à gauche du tableau
     const socle = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.55, 0.15, 28), new THREE.MeshLambertMaterial({ color: '#D9CDB8' }));
     socle.position.set(-2.05, 0.075, 0.4);
     socle.receiveShadow = true;

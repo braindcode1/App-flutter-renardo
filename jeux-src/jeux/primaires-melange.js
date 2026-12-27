@@ -1,7 +1,7 @@
 // jeux/primaires-melange.js
 // Jeu — Le mélange des couleurs (arts plastiques, après la leçon « Mélanger les couleurs »).
 // Trois pots de couleurs primaires (rouge, jaune, bleu) sont posés devant l'enfant, et un grand bocal en verre est
-// au fond. Le tableau de Renardeau montre la couleur à fabriquer (orange, vert ou violet). L'enfant touche deux pots :
+// au fond. Le tableau de Riko montre la couleur à fabriquer (orange, vert ou violet). L'enfant touche deux pots :
 // chacun lance une goutte de peinture dans le bocal, et les deux couleurs se mélangent sous ses yeux.
 // 9 manches, sans chrono ni vies. Une erreur est toujours expliquée (« Rouge et bleu, ça fait du violet. Pour faire
 // du vert, mélange le jaune et le bleu. »). Pots, bocal, chevalet et tableau sont dessinés en code avec des formes
@@ -193,7 +193,7 @@ export default {
     scene.add(chevalet);
     dessinerTableau(null);
 
-    // ---------- Renardeau, à gauche du bocal
+    // ---------- Riko, à gauche du bocal
     renard.groupe.position.set(-2.3, 0, -1.2);
     renard.groupe.rotation.y = 0.35;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

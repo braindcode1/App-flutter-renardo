@@ -5,27 +5,27 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/carnets_pdf.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/livre_cartes.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/carnets.dart';
-import 'package:renardeau/ecrans/fabrication.dart';
-import 'package:renardeau/ecrans/livre_cartes.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/pages_livre.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/carnets_pdf.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/livre_cartes.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/carnets.dart';
+import 'package:riko/ecrans/fabrication.dart';
+import 'package:riko/ecrans/livre_cartes.dart';
+import 'package:riko/ecrans/onboarding.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/pages_livre.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures du livre des cartes et des carnets, et PDF d'essai fabriqués comme sur le téléphone.
@@ -36,7 +36,7 @@ void main() {
   final dossier = Platform.environment['CAPTURES'] ?? '${Directory.current.path}/captures/carnets';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     Anim.actives = false;
     String lire(String f) => File(f).readAsStringSync();
@@ -90,7 +90,7 @@ void main() {
       ..physicalSize = taille * 3
       ..devicePixelRatio = 3;
     addTearDown(t.view.reset);
-    await t.pumpWidget(MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w));
+    await t.pumpWidget(MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRiko(), home: w));
     await t.pump(const Duration(milliseconds: 500));
   }
 

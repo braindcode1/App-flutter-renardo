@@ -41,7 +41,7 @@ enum Fete {
 
   String get image => 'assets/fetes/fete-$_image.webp';
   String get fond => 'assets/fetes/$_fond.webp';
-  String get riko => _riko == null ? 'assets/renardeau/renardeau-cartable.webp' : 'assets/fetes/$_riko.webp';
+  String get riko => _riko == null ? 'assets/riko/riko-cartable.webp' : 'assets/fetes/$_riko.webp';
   String get voix => 'fete-$name';
 
   /// La boucle de l'accueil pendant la fête (relative à `assets/`).

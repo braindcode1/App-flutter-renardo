@@ -18,7 +18,7 @@ import '../widgets/carte_devoir.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/perfect.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
@@ -147,7 +147,7 @@ class _DevoirState extends State<_Devoir> {
               Expanded(
                 child: ListView(key: ValueKey('page-$i-$aide'), padding: const EdgeInsets.fromLTRB(18, 8, 18, 18), children: [
                   // le professeur reste à l'écran pendant tout le devoir : il dit lui-même chaque phrase
-                  Renardeau3D(key: const Key('prof-devoir'), perso: prof, suitVoix: true, hauteur: etape == EtapeDevoir.fini ? 150 : 190, animation: etape == EtapeDevoir.fini ? Animations3D.leverLesBras : Animations3D.coucou, pose2d: etape == EtapeDevoir.fini ? 'eleve-trophee' : a.pose, montre: Animations3D.montrerEnBas),
+                  Riko3D(key: const Key('prof-devoir'), perso: prof, suitVoix: true, hauteur: etape == EtapeDevoir.fini ? 150 : 190, animation: etape == EtapeDevoir.fini ? Animations3D.leverLesBras : Animations3D.coucou, pose2d: etape == EtapeDevoir.fini ? 'eleve-trophee' : a.pose, montre: Animations3D.montrerEnBas),
                   const SizedBox(height: 8),
                   ...(aide ? _aide(context) : _page(context)),
                 ]),

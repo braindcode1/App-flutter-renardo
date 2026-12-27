@@ -1,5 +1,5 @@
 """Monte la vidéo tutoriel d'un jeu : python3 tool/tuto-jeux/monter.py <id> …
-Le vrai jeu filmé (filmer.cjs) dans un téléphone, à côté : le titre, l'icône et la règle, dite par Renardeau (assets/voix/jeu-<id>.mp3).
+Le vrai jeu filmé (filmer.cjs) dans un téléphone, à côté : le titre, l'icône et la règle, dite par Riko (assets/voix/jeu-<id>.mp3).
 → build/tuto-jeux/tuto-<id>.mp4 (1280 × 720) et build/tuto-jeux/<id>/planche.jpg pour la relecture.
 """
 import html
@@ -75,7 +75,7 @@ def onde(nom):
 
 
 def sons_du_jeu(film, T, voix, sortie):
-    """Les sons joués par le jeu, à leur heure ; ils baissent pendant que Renardeau parle."""
+    """Les sons joués par le jeu, à leur heure ; ils baissent pendant que Riko parle."""
     H = 48000
     piste = np.zeros(int(T * H) + 1, np.float32)
     n = film['images'] / 20

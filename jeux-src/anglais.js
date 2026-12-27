@@ -153,7 +153,7 @@ export function partie(api, o) {
   hud.temps(0);
   api.dire(o.idee);
   exposer();
-  // on laisse à Renardeau le temps de dire l'idée du jeu avant la première manche
+  // on laisse à Riko le temps de dire l'idée du jeu avant la première manche
   api.apres(4.2, nouvelle);
   return { toucher };
 }

@@ -15,7 +15,7 @@ import 'anniversaire.dart';
 import 'boutique.dart';
 import 'scolarite.dart';
 
-/// Le portrait d'un enfant : une image officielle de Renardeau dans sa couleur.
+/// Le portrait d'un enfant : une image officielle de Riko dans sa couleur.
 class Portrait extends StatelessWidget {
   const Portrait(this.profil, {super.key, this.taille = 56});
   final Profil profil;
@@ -26,7 +26,7 @@ class Portrait extends StatelessWidget {
         height: taille,
         padding: EdgeInsets.all(taille * .06),
         decoration: BoxDecoration(color: Colors.white, shape: BoxShape.circle, border: Border.all(color: profil.couleur, width: 3)),
-        child: ClipOval(child: Renardeau(profil.pose, hauteur: taille)),
+        child: ClipOval(child: Riko(profil.pose, hauteur: taille)),
       );
 }
 

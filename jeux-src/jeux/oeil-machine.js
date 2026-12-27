@@ -91,7 +91,7 @@ export default {
       }
     }
 
-    // Renardeau devant la boîte, assez petit pour ne pas cacher la rangée du bas
+    // Riko devant la boîte, assez petit pour ne pas cacher la rangée du bas
     renard.groupe.position.set(0, 0, 2.6);
     renard.groupe.scale.setScalar(0.7);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

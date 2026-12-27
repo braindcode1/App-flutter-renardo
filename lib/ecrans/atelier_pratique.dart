@@ -301,7 +301,7 @@ class _EcranLaboratoireState extends State<EcranLaboratoire> {
                     ),
                     const SizedBox(width: 6),
                     Image.asset(
-                      'assets/renardeau/renardeau-eleve-tablette.webp',
+                      'assets/riko/riko-eleve-tablette.webp',
                       height: 110,
                       width: 86,
                       fit: BoxFit.contain,
@@ -860,7 +860,7 @@ class _EcranExercicePratiqueState extends State<EcranExercicePratique> {
                 right: widget.imageLecon == null ? 0 : -5,
                 bottom: 0,
                 child: Image.asset(
-                  'assets/renardeau/renardeau-reflechit.webp',
+                  'assets/riko/riko-reflechit.webp',
                   width: widget.imageLecon == null ? 80 : 49,
                   height: widget.imageLecon == null ? 95 : 60,
                   fit: BoxFit.contain,
@@ -1436,7 +1436,7 @@ class _EcranExercicePratiqueState extends State<EcranExercicePratique> {
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
       Image.asset(
-        'assets/renardeau/renardeau-applaudit.webp',
+        'assets/riko/riko-applaudit.webp',
         height: 146,
         fit: BoxFit.contain,
         excludeFromSemantics: true,

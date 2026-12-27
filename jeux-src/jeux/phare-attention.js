@@ -3,7 +3,7 @@
 // Le phare est la « lampe » de l'attention : il éclaire bien une chose à la fois. À chaque manche, quatre objets
 // flottent devant le fjord. L'enfant touche seulement la cible annoncée (les étoiles, puis les poissons à mi-partie)
 // et laisse passer les distractions, qui gigotent pour attirer l'œil. Toucher une distraction n'est jamais grave :
-// Renardeau explique ce que c'était et invite à ramener doucement la lampe sur la cible. Pas de chrono, pas de vies.
+// Riko explique ce que c'était et invite à ramener doucement la lampe sur la cible. Pas de chrono, pas de vies.
 // Décor (phare, île, fjord, halos) dessiné en code ; objets officiels uniquement ; compagnon : le canard officiel.
 const MANCHES = 8;
 const NOMS = {
@@ -83,7 +83,7 @@ export default {
     const but = new THREE.Vector3(), dir = new THREE.Vector3(), HAUT = new THREE.Vector3(0, 1, 0);
     let visee = null, angle = 0;
 
-    // ---------- Renardeau et son ami le canard
+    // ---------- Riko et son ami le canard
     renard.groupe.position.set(0, 0, 3.5);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

@@ -2,15 +2,15 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/aventure_cartes.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/serveur.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/aventure_cartes.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/serveur.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {

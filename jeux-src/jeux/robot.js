@@ -1,5 +1,5 @@
-// Jeu — Je programme Renardeau : une machine fait exactement ce qu'on lui dit, dans l'ordre.
-// L'enfant compose une suite de flèches, puis Renardeau l'exécute case par case jusqu'à l'étoile.
+// Jeu — Je programme Riko : une machine fait exactement ce qu'on lui dit, dans l'ordre.
+// L'enfant compose une suite de flèches, puis Riko l'exécute case par case jusqu'à l'étoile.
 // Plateaux dessinés à la main : D = départ, E = étoile, C = champignon (case interdite), . = case libre.
 import { matiere, solPrairie, eclairage, anneau, pastille } from './decor-studio-store.js';
 
@@ -115,7 +115,7 @@ export default {
       api.terminer(etoiles, `${reussis} niveau${reussis > 1 ? 'x' : ''} sur ${NIVEAUX.length} ! Une machine fait exactement ce que dit ton programme.`);
     };
 
-    /** Renardeau joue le programme, une flèche après l'autre. Renvoie 'etoile', 'dehors', 'champignon' ou 'ailleurs'. */
+    /** Riko joue le programme, une flèche après l'autre. Renvoie 'etoile', 'dehors', 'champignon' ou 'ailleurs'. */
     const executer = async () => {
       for(const t of traces)plateau.remove(t);traces=[];
       let { c, r } = depart;dernierPas=0;
@@ -168,7 +168,7 @@ export default {
       await api.tween(renard.groupe.position, { x: pos(depart.c, depart.r)[0], z: pos(depart.c, depart.r)[1] }, 0.45, 'entreeSortie');
       await tourner(0);
       if (ratesNiveau >= RATES_MAX) {
-        // pour que la partie avance toujours : Renardeau montre la solution, le niveau n'est pas compté
+        // pour que la partie avance toujours : Riko montre la solution, le niveau n'est pas compté
         hud.bandeau('Regarde la solution !', '#7754BC', 1500);
         api.dire('Regarde : voici un programme qui marche.');
         programme = [...NIVEAUX[niveau].solution];

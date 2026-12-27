@@ -6,16 +6,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/permis.dart';
-import 'package:renardeau/widgets/permis_riko.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/auto_ecole.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/permis.dart';
+import 'package:riko/widgets/permis_riko.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/auto_ecole.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -55,7 +55,7 @@ void main() {
   }
 
   Widget cadre(GlobalKey cle, Widget page, [double echelle = 1]) => RepaintBoundary(
-      key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: page));
+      key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: page));
   void ecran(WidgetTester t, Size s) {
     t.view
       ..physicalSize = s
@@ -175,7 +175,7 @@ void main() {
 
   testWidgets('la feuille du permis à découper', (t) async {
     ecran(t, const Size(1123, 794));
-    final cle = GlobalKey(), qui = Titulaire(nom: 'Lina', photo: 'assets/renardeau/renardeau-eleve-marche.webp', score: 19, date: DateTime(2027, 3, 1), missions: 18, panneaux: 142, classe: 'CM2');
+    final cle = GlobalKey(), qui = Titulaire(nom: 'Lina', photo: 'assets/riko/riko-eleve-marche.webp', score: 19, date: DateTime(2027, 3, 1), missions: 18, panneaux: 142, classe: 'CM2');
     await t.pumpWidget(cadre(cle, FeuillePermis(qui)));
     await t.pumpAndSettle();
     await photo(t, cle, 'permis-feuille');

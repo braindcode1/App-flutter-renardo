@@ -1,4 +1,4 @@
-// La vidéo d'une leçon en motion design (outil, rien n'est embarqué dans l'application) : à droite, Renardeau en 3D
+// La vidéo d'une leçon en motion design (outil, rien n'est embarqué dans l'application) : à droite, Riko en 3D
 // (modèle officiel, jamais modifié) explique comme un professeur avec ses gestes ; à gauche, la carte de la leçon :
 // les images de la banque de la leçon, des étiquettes, des compteurs et des transitions bleu-blanc-rouge, synchronisés
 // mot à mot sur la voix. Sous la carte, les sous-titres s'allument au fil des mots.
@@ -7,7 +7,7 @@
 // sont figés), si bien que chaque rendu donne exactement la même vidéo. Données : /timeline.json
 // (jeux-src/outils/lecon-video-preparer.mjs), images /banque/<nom>, objets animés /objets/<nom>.glb (facultatifs).
 import * as THREE from 'three';
-import { charger, normaliser, ombreDouce, piloteRenardeau, animateur } from './commun.js';
+import { charger, normaliser, ombreDouce, piloteRiko, animateur } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 
 // ---------- temps et hasard figés
@@ -248,7 +248,7 @@ function construireDecor() {
   majs.push((t) => taches.forEach((c) => { c.d.style.transform = `translate(${c.x + Math.sin(t * c.v + c.p) * 60}px, ${c.y + Math.cos(t * c.v * 0.8 + c.p) * 40}px)`; }));
 }
 
-// ---------- la scène 3D : Renardeau et l'objet animé de la scène
+// ---------- la scène 3D : Riko et l'objet animé de la scène
 async function construire3D() {
   const toile = $('#scene3d');
   renderer = new THREE.WebGLRenderer({ canvas: toile, antialias: true, alpha: true, preserveDrawingBuffer: true });
@@ -281,12 +281,12 @@ async function construire3D() {
   sol.receiveShadow = true;
   scene3d.add(sol, ombreDouce());
 
-  const gltf = await charger('/3d/renardeau.glb');
+  const gltf = await charger('/3d/riko.glb');
   const groupe = normaliser(gltf.scene, 1.7);
   groupe.rotation.y = -0.22; // un peu tourné vers la carte, comme un professeur devant son tableau
   scene3d.add(groupe);
   const regler = await poserBouche(gltf.scene);
-  pilote = piloteRenardeau(gltf, { vivant: false });
+  pilote = piloteRiko(gltf, { vivant: false });
   if (regler) pilote.levres = animerBouche(regler);
   pilote.lancer('Idle_11', true);
 

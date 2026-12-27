@@ -1,5 +1,5 @@
 // Jeu — La machine à remonter le temps : on range l'histoire en cinq grandes périodes.
-// Renardeau est debout sur une machine à remonter le temps (plateforme, anneaux lumineux, cadrans : tout dessiné en code).
+// Riko est debout sur une machine à remonter le temps (plateforme, anneaux lumineux, cadrans : tout dessiné en code).
 // Un évènement s'affiche ; l'enfant choisit sa période parmi cinq gros boutons-images. Si c'est juste, la machine
 // s'illumine, ses anneaux tournent, le curseur file sur la frise et l'image de la période apparaît dans le grand hublot.
 // Les illustrations sont des fichiers de l'application (/images/periode-*.webp) ; une couleur de secours les remplace.
@@ -83,7 +83,7 @@ export default {
       lampes.push(l);
     }
 
-    // ---------- trois anneaux lumineux autour de Renardeau (au repos : posés à plat, à trois hauteurs)
+    // ---------- trois anneaux lumineux autour de Riko (au repos : posés à plat, à trois hauteurs)
     const anneaux = [
       { r: 1.35, y: 0.75, c: '#F2B33D' },
       { r: 1.5, y: 1.45, c: '#5fd4ff' },
@@ -426,10 +426,10 @@ export default {
       }
     };
 
-    // toucher Renardeau : il relit l'évènement
+    // toucher Riko : il relit l'évènement
     api.touchable(renard.groupe, () => { if (ouvert) { dire(ev.texte); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); } });
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu avant le premier évènement
+    // on laisse à Riko le temps de dire l'idée du jeu avant le premier évènement
     api.apres(5, nouvelle);
 
     let t = 0;

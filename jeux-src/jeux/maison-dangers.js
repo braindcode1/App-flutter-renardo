@@ -8,7 +8,7 @@ const Y = 0.94; // dessus du plan de travail
 
 const IDEE = "La cuisine, c'est génial, mais certaines choses sont très chaudes. Le couteau, le four et le feu, c'est toujours avec un adulte.";
 
-// Ce que Renardeau dit quand l'enfant touche une chose qui est sûre.
+// Ce que Riko dit quand l'enfant touche une chose qui est sûre.
 const SUR = {
   casserole: "La queue de cette casserole est tournée vers l'intérieur.",
   plaque: "Cette plaque n'a pas servi : elle est froide.",
@@ -223,7 +223,7 @@ export default {
     plat.visible = false;
     scene.add(plat);
 
-    // Renardeau, derrière l'îlot ; une tasse compagnon sur le plan de travail (décor seulement)
+    // Riko, derrière l'îlot ; une tasse compagnon sur le plan de travail (décor seulement)
     renard.groupe.position.set(-0.15, 0, -2.4);
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Idle_11');

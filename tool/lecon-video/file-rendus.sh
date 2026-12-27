@@ -12,7 +12,7 @@ while [ $SECONDS -lt $fin ]; do
   if [ -z "$n" ]; then vide=$((vide+1)); [ $vide -gt 60 ] && break; sleep 20; continue; fi
   vide=0; d=$SECONDS; mp4=$n/hf/renders/lecon-$n.mp4
   if (cd "$racine" && node tool/lecon-video/hf/generer.mjs $n) > $n/generer.log 2>&1 && (cd $n/hf && npx --yes hyperframes@0.7.44 render -f 30 -q standard -w 4 -o renders/lecon-$n.mp4 > ../rendu.log 2>&1 9>&-) && [ -s $mp4 ]; then
-    (cd "$racine" && python3 tool/lecon-video/controle.py --reparer build/lecon-video/$mp4) || { touch $n/rendu-echec; echo "lecon $n : Renardeau absent, à revoir"; continue; }
+    (cd "$racine" && python3 tool/lecon-video/controle.py --reparer build/lecon-video/$mp4) || { touch $n/rendu-echec; echo "lecon $n : Riko absent, à revoir"; continue; }
     ffmpeg -v error -y -i $mp4 -vf "fps=9/$(ffprobe -v error -show_entries format=duration -of csv=p=0 $mp4),scale=560:-1,tile=3x3" -frames:v 1 $n/planche.png
     touch $n/rendu-ok; echo "lecon $n ok $((SECONDS-d)) s"
   else touch $n/rendu-echec; echo "lecon $n ECHEC : voir build/lecon-video/$n/rendu.log"; fi

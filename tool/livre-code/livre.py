@@ -54,7 +54,7 @@ def balise(src, style='', cls=''):
     return f'<img src="{src}" class="{cls}" style="{style}" alt="">'
 
 
-RIKO = {n: f'renardeau/renardeau-{n}.webp' for n in ('tete', 'applaudit', 'reflechit', 'tableau', 'eleve-tablette', 'eleve-trophee', 'eleve-livre', 'eleve-marche', 'cartable', 'famille', 'lecture')}
+RIKO = {n: f'riko/riko-{n}.webp' for n in ('tete', 'applaudit', 'reflechit', 'tableau', 'eleve-tablette', 'eleve-trophee', 'eleve-livre', 'eleve-marche', 'cartable', 'famille', 'lecture')}
 
 
 class Livre:

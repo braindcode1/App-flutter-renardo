@@ -4,8 +4,8 @@
 // étapes numérotées, d'abord vides. Trois recettes à la suite : crêpes, salade de fruits, pain.
 // L'enfant touche, parmi les gros boutons, l'étape qui vient ensuite. Le code vérifie chaque choix avec les
 // étapes qui doivent être faites avant. Quand deux étapes peuvent se faire dans n'importe quel ordre, les deux
-// sont acceptées, et Renardeau le dit. Une erreur est expliquée et le bouton choisi disparaît. Pas de chrono.
-// Couteau, four et feu : toujours avec un adulte (écrit dans les étapes et dit par Renardeau).
+// sont acceptées, et Riko le dit. Une erreur est expliquée et le bouton choisi disparaît. Pas de chrono.
+// Couteau, four et feu : toujours avec un adulte (écrit dans les étapes et dit par Riko).
 
 const RECETTES = [
   {
@@ -123,7 +123,7 @@ export default {
       scene.add(decor);
     };
 
-    // ---------- Renardeau, à côté de la table
+    // ---------- Riko, à côté de la table
     renard.groupe.position.set(-1.5, 0, 2.2);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, 0.35, 0);

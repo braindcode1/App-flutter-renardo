@@ -50,7 +50,7 @@ enum Collection {
   /// Les profs dessinés en ronde au dos des cartes (identifiants de `personnages`).
   final List<String> equipe;
   /// Les images du dos, à charger avant d'imprimer.
-  List<String> get imagesDos => ['assets/renardeau/renardeau-tete.webp', for (final id in equipe) Equipe.de(id).image];
+  List<String> get imagesDos => ['assets/riko/riko-tete.webp', for (final id in equipe) Equipe.de(id).image];
   /// Les titres du dos des cartes (tool/cartes/fiches.txt).
   List<(String, IconData)> get rubriques => this == foret
       ? const [('Il vit', Icons.forest_rounded), ('Il mange', Icons.restaurant_rounded), ('Sa taille', Icons.straighten_rounded), ('Sa vie', Icons.hourglass_bottom_rounded), ('Le savais-tu ?', Icons.lightbulb_rounded)]
@@ -200,7 +200,7 @@ class Album {
   int combien(Metal m) => gagnees.where((g) => g.$2 == m).length;
   late final List<DiplomeMatiere> diplomes = [for (final s in contenu.salles) diplome(s)];
 
-  /// Le score total Renardeau, et d'où il vient.
+  /// Le score total Riko, et d'où il vient.
   late final List<(String, int)> detailScore = [
     ('Étoiles des leçons', progres.total * 10),
     ('Étoiles des jeux', progres.etoilesJeux * 5),

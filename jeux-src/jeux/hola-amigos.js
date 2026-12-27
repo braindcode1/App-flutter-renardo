@@ -159,7 +159,7 @@ export default {
       texBulle.needsUpdate = true;
     };
 
-    // Renardeau sur la colline, tourné vers l'animal
+    // Riko sur la colline, tourné vers l'animal
     renard.groupe.position.set(-1.35, HAUT, 3.0);
     renard.groupe.scale.setScalar(0.75);
     renard.groupe.rotation.y = 0.35;
@@ -327,7 +327,7 @@ export default {
       }
     };
 
-    // toucher Renardeau fait réentendre le mot
+    // toucher Riko fait réentendre le mot
     api.touchable(renard.groupe, () => {
       if (!ouvert || !courant) return;
       if (!enEspagnol(manche)) direEs(api, courant.s.es);

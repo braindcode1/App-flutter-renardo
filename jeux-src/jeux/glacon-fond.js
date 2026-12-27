@@ -1,7 +1,7 @@
 // jeux/glacon-fond.js
 // Jeu — Le glaçon voyageur (chimie, après la leçon 218 « L'eau qui gèle et la glace qui fond »).
 // Sur une table de laboratoire dessinée en code, une coupelle de verre contient de la glace, de l'eau liquide ou
-// de la vapeur. Renardeau demande un état ; l'enfant appuie sur « Chauffer » ou « Refroidir ». Chaque appui fait
+// de la vapeur. Riko demande un état ; l'enfant appuie sur « Chauffer » ou « Refroidir ». Chaque appui fait
 // changer l'eau d'un seul état (glace ⇄ eau ⇄ vapeur), le thermomètre montre la température (0 °C, 100 °C).
 // Une erreur est toujours expliquée. Pas de chrono, pas de vies. 8 manches.
 const NOMS = ['de la glace', "de l'eau liquide", 'de la vapeur'];
@@ -202,7 +202,7 @@ export default {
       texTh.needsUpdate = true;
     };
 
-    // ---------- Renardeau et sa tasse compagnon
+    // ---------- Riko et sa tasse compagnon
     renard.groupe.position.set(-1.85, 0, 2.2);
     renard.groupe.rotation.y = 0.35;
     let tasse = null;

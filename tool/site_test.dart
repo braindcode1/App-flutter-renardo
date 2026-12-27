@@ -6,43 +6,43 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/controle_parental.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/album.dart';
-import 'package:renardeau/ecrans/bilan.dart';
-import 'package:renardeau/ecrans/classes.dart';
-import 'package:renardeau/ecrans/controle_parental.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/ecrans/equipe.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/ecrans/tutoriel_kit.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/carte_kit.dart';
-import 'package:renardeau/widgets/carte_pays.dart';
-import 'package:renardeau/widgets/communs.dart';
-import 'package:renardeau/widgets/fete.dart';
-import 'package:renardeau/widgets/feuilles_kits.dart';
-import 'package:renardeau/widgets/limite_temps.dart';
-import 'package:renardeau/widgets/montage.dart';
-import 'package:renardeau/widgets/ouverture_jeu.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/saisie_code.dart';
-import 'package:renardeau/widgets/sons.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/controle_parental.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/album.dart';
+import 'package:riko/ecrans/bilan.dart';
+import 'package:riko/ecrans/classes.dart';
+import 'package:riko/ecrans/controle_parental.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/ecrans/equipe.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/ecrans/tutoriel_kit.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/carte_kit.dart';
+import 'package:riko/widgets/carte_pays.dart';
+import 'package:riko/widgets/communs.dart';
+import 'package:riko/widgets/fete.dart';
+import 'package:riko/widgets/feuilles_kits.dart';
+import 'package:riko/widgets/limite_temps.dart';
+import 'package:riko/widgets/montage.dart';
+import 'package:riko/widgets/ouverture_jeu.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/saisie_code.dart';
+import 'package:riko/widgets/sons.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Les captures du site (`build/site/`, 1080 × 2340) : les vrais écrans, avec une famille d'exemple.
@@ -53,7 +53,7 @@ void main() {
   setUpAll(() async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
@@ -127,7 +127,7 @@ void main() {
     await t.pumpWidget(const SizedBox());
   }
 
-  Widget app(Widget e) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: e);
+  Widget app(Widget e) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: e);
   Future<void> voir(WidgetTester t, String cle, {double haut = 120}) async {
     final f = find.byKey(Key(cle));
     await t.scrollUntilVisible(f, 200, scrollable: find.byType(Scrollable).first);
@@ -149,10 +149,10 @@ void main() {
 
   testWidgets('accueil avec révisions', (t) async {
     final p = await famille();
-    await capturer(t, 'accueil-revisions', RenardeauApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 420));
+    await capturer(t, 'accueil-revisions', RikoApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 420));
   });
   testWidgets('accueil en haut', (t) async {
-    await capturer(t, 'accueil', RenardeauApp(contenu: contenu, progres: await collection()), haut: 2160);
+    await capturer(t, 'accueil', RikoApp(contenu: contenu, progres: await collection()), haut: 2160);
   });
   testWidgets('cartes à gagner', (t) async {
     final p = await collection();
@@ -179,7 +179,7 @@ void main() {
       for (final k in kits.where((k) => voulus?.contains(k.id) ?? true)) {
         final pages = [ModeEmploi(k), ...feuillesDuKit(k)];
         for (final (i, w) in pages.indexed) {
-          final assets = w is FeuilleKit ? [...w.images, 'assets/renardeau/renardeau-tete.webp'] : [k.image, 'assets/renardeau/renardeau-eleve-marche.webp'];
+          final assets = w is FeuilleKit ? [...w.images, 'assets/riko/riko-tete.webp'] : [k.image, 'assets/riko/riko-eleve-marche.webp'];
           File('build/site/kits/${k.id}-$i.jpg').writeAsBytesSync(await dessiner(c, w, tailleFeuille, echelle: 1.5, assets: assets));
         }
       }
@@ -244,7 +244,7 @@ void main() {
     Anim.actives = true;
     addTearDown(() => Anim.actives = false);
     final j = jeux.firstWhere((x) => x.id == 'chateau');
-    await filmer(t, 'jeu-ouverture', Scaffold(backgroundColor: const Color(0xFFBFE6FF), body: Stack(children: [Positioned.fill(child: Image.asset(j.affiche, fit: BoxFit.cover)), Positioned.fill(child: OuvertureJeu(jeu: j, pret: true))])), secondes: 3.9, prets: [RectoJeu(j), VersoJeu(j), Renardeau(j.pose, hauteur: 60)]);
+    await filmer(t, 'jeu-ouverture', Scaffold(backgroundColor: const Color(0xFFBFE6FF), body: Stack(children: [Positioned.fill(child: Image.asset(j.affiche, fit: BoxFit.cover)), Positioned.fill(child: OuvertureJeu(jeu: j, pret: true))])), secondes: 3.9, prets: [RectoJeu(j), VersoJeu(j), Riko(j.pose, hauteur: 60)]);
   });
   for (final k in kits) {
     testWidgets('jeu fini : ${k.id}', (t) async {
@@ -255,7 +255,7 @@ void main() {
       })));
       final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
       final j = jeux.firstWhere((x) => x.id == k.jeu);
-      await filmer(t, 'fin-${k.id}', Scaffold(body: Fete(titre: 'Champion !', couleur: j.couleur, etoiles: 3, phrase: 'Tu as tout réussi !', montage: MontageFete(kit: k, papier: papier))), secondes: 12.2, brut: true, prets: [RectoKit(k), VersoKit(k), const Renardeau('eleve-trophee', hauteur: 60)]);
+      await filmer(t, 'fin-${k.id}', Scaffold(body: Fete(titre: 'Champion !', couleur: j.couleur, etoiles: 3, phrase: 'Tu as tout réussi !', montage: MontageFete(kit: k, papier: papier))), secondes: 12.2, brut: true, prets: [RectoKit(k), VersoKit(k), const Riko('eleve-trophee', hauteur: 60)]);
     });
   }
   testWidgets('écrans des jeux en papier', (t) async {
@@ -286,7 +286,7 @@ void main() {
     await p.noter(54, 3);
     await capturer(t, 'kit-ma-carte', app(EcranKit(kit: chateau, contenu: contenu, progres: p)), avant: () => voir(t, 'kit-fabrique', haut: 760));
     await capturer(t, 'jeu-fiche-kit', app(Scaffold(backgroundColor: Couleurs.creme, body: FicheJeu(jeu: jeux.firstWhere((x) => x.id == 'chateau'), contenu: contenu, progres: p, onActivites: () {}))));
-    await capturer(t, 'jeux-accueil', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+    await capturer(t, 'jeux-accueil', RikoApp(contenu: contenu, progres: p, ongletInitial: 2));
     await capturer(t, 'album-jeux', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.jeux)), avant: () => voir(t, 'album-jeux-imprimer', haut: 330));
     await capturer(t, 'cours-jeu', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 54))), avant: () => voir(t, 'cartes-du-jeu', haut: 420));
     await capturer(t, 'cours-jeu-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 58))), avant: () => voir(t, 'cartes-du-jeu', haut: 420));
@@ -315,7 +315,7 @@ void main() {
     await t.runAsync(() async {
       for (var i = 0; i < PageAlbumKits.pages(p); i++) {
         final page = PageAlbumKits(progres: p, page: i);
-        File('build/site/album-jeux-page-$i.jpg').writeAsBytesSync(await dessiner(c, page, tailleFeuille, echelle: 1.2, assets: [for (final k in page.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
+        File('build/site/album-jeux-page-$i.jpg').writeAsBytesSync(await dessiner(c, page, tailleFeuille, echelle: 1.2, assets: [for (final k in page.liste) k.image, 'assets/riko/riko-tete.webp', 'assets/riko/riko-eleve-trophee.webp']));
       }
     });
   });
@@ -339,7 +339,7 @@ void main() {
       t.view.devicePixelRatio = 1.3125;
       addTearDown(t.view.reset);
       final cle = GlobalKey();
-      await t.pumpWidget(RepaintBoundary(key: cle, child: app(Scaffold(body: Wrap(children: [Image.asset(k.image, width: 50), for (final r in ['eleve-marche', 'tableau', 'eleve-trophee']) Renardeau(r, hauteur: 60)])))));
+      await t.pumpWidget(RepaintBoundary(key: cle, child: app(Scaffold(body: Wrap(children: [Image.asset(k.image, width: 50), for (final r in ['eleve-marche', 'tableau', 'eleve-trophee']) Riko(r, hauteur: 60)])))));
       await t.runAsync(() async {
         for (final i in find.byType(Image).evaluate()) {
           await precacheImage((i.widget as Image).image, i, onError: (_, _) {});
@@ -413,7 +413,7 @@ void main() {
       await vide();
       await t.runAsync(() async {
         for (final (i, f) in feuillesDuKit(k).indexed) {
-          File('build/site/modeles/${k.modele}-$i.jpg').writeAsBytesSync(await dessiner(c, f, tailleFeuille, echelle: .75, assets: [...f.images, 'assets/renardeau/renardeau-tete.webp']));
+          File('build/site/modeles/${k.modele}-$i.jpg').writeAsBytesSync(await dessiner(c, f, tailleFeuille, echelle: .75, assets: [...f.images, 'assets/riko/riko-tete.webp']));
         }
       });
     }
@@ -435,7 +435,7 @@ void main() {
         body: Wrap(children: [
           SizedBox(width: 200, child: fete.recto),
           SizedBox(width: 100, child: fete.verso),
-          for (final r in ['eleve-trophee', 'applaudit']) Renardeau(r, hauteur: 60),
+          for (final r in ['eleve-trophee', 'applaudit']) Riko(r, hauteur: 60),
           for (final d in ['fr', 'jp', 'br', 'ma', 'ca', 'in', 'au', 'sn']) Drapeau(Monde.de(d), largeur: 30),
         ]),
       )));
@@ -464,7 +464,7 @@ void main() {
   });
   testWidgets('enfants', (t) async {
     final p = await famille();
-    await capturer(t, 'qui-joue', RenardeauApp(contenu: contenu, progres: p), avant: () => t.tap(find.byKey(const Key('changer-enfant'))));
+    await capturer(t, 'qui-joue', RikoApp(contenu: contenu, progres: p), avant: () => t.tap(find.byKey(const Key('changer-enfant'))));
   });
   testWidgets('gestion des enfants', (t) async {
     await capturer(t, 'mes-enfants', app(EcranEnfants(contenu: contenu, progres: await famille())));
@@ -492,7 +492,7 @@ void main() {
   });
   for (final (nom, onglet) in const [('ma-classe', 3), ('parents', 4)]) {
     testWidgets(nom, (t) async {
-      await capturer(t, nom, RenardeauApp(contenu: contenu, progres: await famille(), ongletInitial: onglet));
+      await capturer(t, nom, RikoApp(contenu: contenu, progres: await famille(), ongletInitial: onglet));
     });
   }
 
@@ -504,7 +504,7 @@ void main() {
     for (final id in const ['terre', 'histoire', 'citoyennete']) {
       await capturer(t, 'equipe-$id', app(EcranEquipe(salle: contenu.salles.firstWhere((s) => s.id == id), contenu: contenu, progres: p)));
     }
-    await capturer(t, 'accueil-album', RenardeauApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 90));
+    await capturer(t, 'accueil-album', RikoApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 90));
   });
   const visites = ['fr', 'eg', 'jp', 'br', 'ke', 'in', 'us', 'ma', 'is', 'sn', 'au', 'gr', 'es', 'dz', 'it', 'ca'];
   testWidgets('monde', (t) async {
@@ -559,7 +559,7 @@ void main() {
     Future<void> image(String nom, Widget w, Size taille, List<String> assets) async => t.runAsync(() async {
           if (ctx.mounted) File('build/cartes-video/$nom.jpg').writeAsBytesSync(await dessiner(ctx, w, taille, echelle: taille.width > 800 ? 1.2 : 2.4, assets: assets));
         });
-    const tete = 'assets/renardeau/renardeau-tete.webp';
+    const tete = 'assets/riko/riko-tete.webp';
     for (final (a, cle, n) in [for (final n in [24, 48, 78, 36, 155, 332]) (f, '$n', n), for (final n in [1, 30, 95, 340]) (v, 'vege-$n', n)]) {
       final c = a.deLecon(contenu.activites.firstWhere((x) => x.num == n))!;
       await image('c-$cle', RectoCarte(c, n == 332 ? Metal.argent : Metal.or), tailleCarte, c.images);
@@ -580,8 +580,8 @@ void main() {
     await image('dos-vege', const VersoCarte(Collection.vege), tailleCarte, Collection.vege.imagesDos);
     await image('dos-monde', const VersoMonde(), tailleCarte, [tete]);
     final d = f.feuille(f.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')));
-    await image('diplome', d, tailleDiplome, ['assets/renardeau/renardeau-eleve-trophee.webp', ...d.joueurs]);
-    await image('affiche', AfficheMonde(conquis: {for (final x in Monde.pays) if (x.code != 'xx') x.code}, surnom: 'Léo'), tailleDiplome, ['assets/renardeau/renardeau-eleve-trophee.webp']);
+    await image('diplome', d, tailleDiplome, ['assets/riko/riko-eleve-trophee.webp', ...d.joueurs]);
+    await image('affiche', AfficheMonde(conquis: {for (final x in Monde.pays) if (x.code != 'xx') x.code}, surnom: 'Léo'), tailleDiplome, ['assets/riko/riko-eleve-trophee.webp']);
   });
   testWidgets('épreuve de la capitale', (t) async {
     final p = await collection();

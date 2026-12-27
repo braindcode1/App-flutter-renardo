@@ -6,17 +6,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/ateliers_pratiques.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/atelier_pratique.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/ateliers_pratiques.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/atelier_pratique.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -25,7 +25,7 @@ void main() {
   setUpAll(() async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     contenu = Contenu.depuisJson(
       File('assets/data/ia-enfants.json').readAsStringSync(),
@@ -213,7 +213,7 @@ void main() {
       final p = await progress();
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: EcranLaboratoire(contenu: contenu, progres: p),
         ),
       );
@@ -247,7 +247,7 @@ void main() {
       final d = atelierParLecon[701]!;
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           builder: (context, child) => MediaQuery(
             data: MediaQuery.of(
               context,
@@ -323,7 +323,7 @@ void main() {
       final p = await progress();
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: EcranActivite(
             contenu: contenu,
             progres: p,
@@ -360,7 +360,7 @@ void main() {
         await t.pumpWidget(
           MaterialApp(
             key: ValueKey(n),
-            theme: themeRenardeau(),
+            theme: themeRiko(),
             home: ecran(n, p),
           ),
         );
@@ -398,7 +398,7 @@ void main() {
       final p = await progress();
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: EcranLaboratoire(contenu: contenu, progres: p),
         ),
       );
@@ -449,7 +449,7 @@ void main() {
           key: cadre,
           child: MaterialApp(
             key: UniqueKey(),
-            theme: themeRenardeau(),
+            theme: themeRiko(),
             debugShowCheckedModeBanner: false,
             home: w,
           ),

@@ -12,8 +12,8 @@
 Branche de départ pour les tâches de la section 2 : `claude/lecons-animees`. Chaque session travaille sur **sa propre branche**
 (`claude/lecons-animees-<tâche>`) créée depuis celle-ci, ne touche **que ses fichiers**, et ne pousse ni ne fusionne sur
 `main` sans l'accord du propriétaire. Commits en français. Aucune clé dans le dépôt (la clé API est lue dans
-`RENARDEAU_API_KEY`, jamais affichée). Respecter `jeux-src/CONSIGNES.md` : aucune IA, aucun réseau, aucun traceur, aucun
-micro dans l'application ; Renardeau et les animaux : images et modèles officiels seulement, jamais redessinés.
+`RIKO_API_KEY`, jamais affichée). Respecter `jeux-src/CONSIGNES.md` : aucune IA, aucun réseau, aucun traceur, aucun
+micro dans l'application ; Riko et les animaux : images et modèles officiels seulement, jamais redessinés.
 
 ## 1. Ce qui est fait et validé sur l'exemple (activité 34 « Qui décide dans mon pays ? »)
 
@@ -21,9 +21,9 @@ Le code est **générique** : il s'applique déjà aux 346 leçons. Il ne reste 
 
 | Demande | Réalisation | Fichiers |
 |---|---|---|
-| Une animation à la place du texte | `LeconAnimee` : l'illustration de la leçon filmée (zoom et glissement qui changent à chaque phrase), les mots en gras de l'explication qui rebondissent un par un, un sous-titre court qui suit la voix enregistrée `cours-NN.mp3`, feuilles et lucioles, bouton « Regarder / Revoir la leçon », plein écran avec Renardeau 3D (`EcranVideoLecon`). Le texte reste disponible, replié : « Le texte de la leçon (pour l'adulte) ». « Le savais-tu ? » devient une carte à retourner. L'étape « Lis le texte… » s'affiche « Regarde la leçon animée… » (`etapeAffichee`, sans modifier `ia-enfants.json`). | `lib/widgets/lecon_animee.dart`, `lib/ecrans/activite.dart` |
+| Une animation à la place du texte | `LeconAnimee` : l'illustration de la leçon filmée (zoom et glissement qui changent à chaque phrase), les mots en gras de l'explication qui rebondissent un par un, un sous-titre court qui suit la voix enregistrée `cours-NN.mp3`, feuilles et lucioles, bouton « Regarder / Revoir la leçon », plein écran avec Riko 3D (`EcranVideoLecon`). Le texte reste disponible, replié : « Le texte de la leçon (pour l'adulte) ». « Le savais-tu ? » devient une carte à retourner. L'étape « Lis le texte… » s'affiche « Regarde la leçon animée… » (`etapeAffichee`, sans modifier `ia-enfants.json`). | `lib/widgets/lecon_animee.dart`, `lib/ecrans/activite.dart` |
 | La réponse de l'I.A. à la phrase magique, enregistrée | Bouton « Voir la réponse de l'I.A. » : la réponse s'écrit lettre après lettre dans une bulle « L'I.A. répond », avec lecture à voix haute et la mention « Une I.A. peut se tromper : vérifie avec un adulte ». Aucune connexion, rien à copier. | `assets/data/reponses-ia.json` (réponses **relues**), `Contenu.depuisJson(reponsesIa:)` |
-| Le quiz sur sa propre page | `EcranQuiz` : une question à la fois, gros boutons Vrai / Faux (104 px), pastilles de progression ; bonne réponse → Renardeau fête, confettis, bouton qui rebondit ; erreur → le bouton choisi tremble doucement, « Presque ! Ce n'est pas grave », la bonne réponse est montrée ; résultat : étoiles, rappel des 5 phrases avec leur réponse, « Refaire le quiz ». | `lib/ecrans/quiz.dart` |
+| Le quiz sur sa propre page | `EcranQuiz` : une question à la fois, gros boutons Vrai / Faux (104 px), pastilles de progression ; bonne réponse → Riko fête, confettis, bouton qui rebondit ; erreur → le bouton choisi tremble doucement, « Presque ! Ce n'est pas grave », la bonne réponse est montrée ; résultat : étoiles, rappel des 5 phrases avec leur réponse, « Refaire le quiz ». | `lib/ecrans/quiz.dart` |
 
 Vérifications faites : `flutter analyze` (seulement les avis de dépréciation habituels), `flutter test` vert (nouveaux
 tests : leçon animée + secret + réponse I.A. + ouverture du quiz ; quiz complet avec une erreur → 2 étoiles ; contrôle de
@@ -38,9 +38,9 @@ la relecture est indispensable. 157 réponses dépassent 180 mots : à raccourci
 
 ## 1 bis. Vidéos de cours (300 leçons) : méthode retenue
 
-Comparaison faite sur la leçon 34 (73,7 s, mêmes images Lovable, même voix Simon `eleven_v4`, même Renardeau 3D) :
+Comparaison faite sur la leçon 34 (73,7 s, mêmes images Lovable, même voix Simon `eleven_v4`, même Riko 3D) :
 
-| | A. Moteur Renardeau (`tool/lecon-video/rendre.mjs`) | B. HyperFrames (dépôt `video`, `videos/renardeau-lecons/generer.mjs`) |
+| | A. Moteur Riko (`tool/lecon-video/rendre.mjs`) | B. HyperFrames (dépôt `video`, `videos/renardeau-lecons/generer.mjs`) |
 |---|---|---|
 | Rendu (conteneur 4 cœurs, sans GPU) | 599 s, un seul processus | 601 s, 4 workers (la 3D en logiciel est le goulot) |
 | Fichier | 23 Mo | 42 Mo (qualité « standard ») |
@@ -59,7 +59,7 @@ Chaîne par leçon :
 5. Dans le dépôt `video`, lancer `node videos/renardeau-lecons/generer.mjs <NN>` puis `npx hyperframes render` dans `videos/renardeau-lecon-<NN>/`.
 
 Points à surveiller :
-- **Objets 3D Lovable** : `.glb` et `.zip` n'ont pas de lien de téléchargement. Relier le projet Lovable « Renardeau 3D Co-op » à GitHub pour les récupérer.
+- **Objets 3D Lovable** : `.glb` et `.zip` n'ont pas de lien de téléchargement. Relier le projet Lovable « Riko 3D Co-op » à GitHub pour les récupérer.
 - **Données de la page** : les données de la leçon vont dans `assets/lecon.js`, jamais en script en ligne, car HyperFrames change l'ordre des scripts.
 - **Application** : aucune vidéo dans le dépôt ni dans l'application. Les vidéos sont sur le site ; l'application les télécharge
   au premier appui et les garde (`lib/data/videos_site.dart`). C'est sa seule connexion à Internet. Sans vidéo ou sans
@@ -84,7 +84,7 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
 | Images Lovable | `images.py lot <L>` (texte pour Lovable), `images.py placer <png>…`, `images.py manquantes <L>` | `build/lecon-video/<NN>/images/*.webp` |
 | Voix Simon | un appel ElevenLabs par scène, puis `voix.py importer <NN> <id1>,<id2>,…` | `<NN>/voix/scene-K.mp3`, `mots.json` |
 | Timeline | `node jeux-src/outils/lecon-video-preparer.mjs <NN>` | `build/lecon-video/<NN>/timeline.json`, `bande-son.wav` |
-| 3D (une fois) | `cd jeux-src && npm ci && npm run build:lecon-hf` | `build/lecon-video/renardeau-lecon.js` |
+| 3D (une fois) | `cd jeux-src && npm ci && npm run build:lecon-hf` | `build/lecon-video/riko-lecon.js` |
 | Projet HyperFrames | `node tool/lecon-video/hf/generer.mjs <NN>` | `build/lecon-video/<NN>/hf/` |
 | Rendu | dans `build/lecon-video/<NN>/hf/` : `npx --yes hyperframes@0.7.44 lint`, puis `npx --yes hyperframes@0.7.44 render -f 30 -q standard -w 4 -o renders/lecon-<NN>.mp4` | MP4 1280 × 720 |
 
@@ -115,7 +115,7 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
   `assets/data/videos-cours.json` (chemin, taille, empreinte). Le champ `site` est l'adresse des vidéos. Une vidéo du site ne
   doit plus être supprimée tant qu'une version publiée de l'application la lit.
 - `file-rendus.sh` : file unique des rendus (leçons marquées `pret`), avec contrôle et planche de 9 images.
-- `controle.py [--reparer] <mp4>` : trouve et répare les images où Renardeau manque.
+- `controle.py [--reparer] <mp4>` : trouve et répare les images où Riko manque.
 - `avancement.py <DEBUT> <FIN>` : met à jour le tableau d'avancement.
 - `prompt-201-300.md` : message de départ complet et à jour, à adapter pour une autre tranche.
 
@@ -129,7 +129,7 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
 ### Message de départ (session 1 : DEBUT=1, FIN=100 ; session 2 : DEBUT=101, FIN=200)
 
 ```
-Tu produis les vidéos de cours de Renardeau, leçons DEBUT à FIN (dépôt braindcode1/App-flutter-renardo).
+Tu produis les vidéos de cours de Riko, leçons DEBUT à FIN (dépôt braindcode1/App-flutter-renardo).
 Lis d'abord agent.md, sections 1 bis et 1 ter : la méthode et les outils y sont. Tout est dans ce dépôt.
 
 Règles :
@@ -138,7 +138,7 @@ Règles :
 - Chaque MP4 terminé est déposé comme fichier de la pré-release GitHub « lecons-video » (crée-la si absente,
   prerelease true, sur claude/lecons-animees), nom lecon-NN.mp4. C'est le seul endroit où les vidéos survivent.
 - Aucune clé dans un fichier, un commit ou un log. Aucune IA, réseau, traceur ou micro dans l'app (jeux-src/CONSIGNES.md).
-- Ne génère aucune vidéo Higgsfield. Ne dessine jamais Renardeau ni un renard en code.
+- Ne génère aucune vidéo Higgsfield. Ne dessine jamais Riko ni un renard en code.
 
 Démarrage :
 1. cd jeux-src && npm ci && npm run build:lecon-hf
@@ -157,7 +157,7 @@ Pour chaque leçon, dans l'ordre (saute la 34, déjà faite) :
 4. node jeux-src/outils/lecon-video-preparer.mjs <NN>
 5. node tool/lecon-video/hf/generer.mjs <NN>, puis dans build/lecon-video/<NN>/hf : lint (0 erreur) et rendu en
    arrière-plan. Un seul rendu à la fois ; prépare la leçon suivante pendant ce temps.
-6. Contrôle : planche de 9 images (ffmpeg). Regarde-la : Renardeau visible, sous-titres lisibles, images à leur place.
+6. Contrôle : planche de 9 images (ffmpeg). Regarde-la : Riko visible, sous-titres lisibles, images à leur place.
 7. Dépose le MP4 dans la pré-release lecons-video. Commit (storyboard relu, voix, mots.json), message en français.
 
 Tiens à jour tool/lecon-video/avancement-DEBUT-FIN.md : leçon, statut (fait / repli d'image / problème), durée,

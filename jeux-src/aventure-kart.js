@@ -4,7 +4,7 @@ import { graine } from './aventure-plan.js';
 
 /** Les karts du garage : le premier est offert, les autres s'ouvrent avec des pièces. `v` : vitesse, `t` : tenue de route. */
 export const KARTS = [
-  { id: 'renardeau', nom: 'Le kart de Riko', prix: 0, ch: 60, v: 11, t: 2.5, fichier: 'circuit/kart-renardeau' },
+  { id: 'riko', nom: 'Le kart de Riko', prix: 0, ch: 60, v: 11, t: 2.5, fichier: 'circuit/kart-riko' },
   { id: 'foret', nom: 'Le kart de la forêt', prix: 60, ch: 70, v: 11.5, t: 2.8, fichier: 'aventure/kart-foret' },
   { id: 'feu', nom: 'Le bolide de feu', prix: 120, ch: 110, v: 13, t: 2.2, fichier: 'aventure/kart-feu' },
   { id: 'eau', nom: 'Le kart des vagues', prix: 180, ch: 85, v: 12, t: 2.8, fichier: 'aventure/kart-eau' },
@@ -15,7 +15,7 @@ export const KARTS = [
 export const MOTEUR = { prix: [40, 80, 140], ch: 20, v: 0.8 };
 export const chevaux = (k, n = 0) => k.ch + MOTEUR.ch * n;
 export const vitesseDe = (k, n = 0) => k.v + MOTEUR.v * n;
-/** L'équipement de Renardeau : courir plus vite, sauter plus haut. */
+/** L'équipement de Riko : courir plus vite, sauter plus haut. */
 export const EQUIPEMENT = {
   baskets: { nom: 'Les baskets de vent', mots: ['Pour courir plus vite', 'Encore plus vite', 'Plus vite que le lièvre'], prix: [30, 70, 130], gain: 0.65 },
   ressorts: { nom: 'Les semelles à ressorts', mots: ['Pour sauter plus haut, et une deuxième fois en l\'air', 'Encore plus haut', 'Jusqu\'aux nuages'], prix: [30, 70, 130], gain: 0.95 },

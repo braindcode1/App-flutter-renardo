@@ -7,11 +7,11 @@ import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/geste.dart';
-import '../widgets/renardeau3d.dart';
-import '../widgets/scene_renardeau.dart';
+import '../widgets/riko3d.dart';
+import '../widgets/scene_riko.dart';
 import '../widgets/voix.dart';
 
-/// Une étape de la visite : ce que dit Renardeau, et le vrai bouton qu'il montre.
+/// Une étape de la visite : ce que dit Riko, et le vrai bouton qu'il montre.
 class EtapeVisite {
   const EtapeVisite({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, required this.icone, this.cible, this.geste = Geste.toucher, this.sansVoix = false, this.clip});
   final String titre, texte, animation, pose;
@@ -83,7 +83,7 @@ List<EtapeVisite> etapesVisiteReseaux({required bool ouvert, required bool ferme
 ];
 
 /// Le tutoriel, posé par-dessus la vraie application : l'écran s'assombrit, le bouton expliqué reste éclairé, et
-/// Renardeau en dit une phrase. Toucher le bouton éclairé, ou « Suivant », passe à la suite (rien ne s'ouvre).
+/// Riko en dit une phrase. Toucher le bouton éclairé, ou « Suivant », passe à la suite (rien ne s'ouvre).
 class VisiteGuidee extends StatefulWidget {
   const VisiteGuidee({super.key, required this.progres, required this.racine, required this.onFini, this.etapes = etapesVisite, this.page = false});
   final Progres progres;
@@ -102,7 +102,7 @@ class VisiteGuidee extends StatefulWidget {
 class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderStateMixin {
   int i = 0;
   Rect? trou;
-  final renard = ControleurRenardeau();
+  final renard = ControleurRiko();
   final _minuteurs = <Timer>[];
 
   /// Le bouton pour lequel l'accueil a défilé : à la fin, la page revient en haut.
@@ -164,7 +164,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
     if (r != trou) setState(() => trou = r);
   }
 
-  /// Éclaire le bouton de l'étape (en faisant défiler l'accueil s'il est caché), puis Renardeau en parle.
+  /// Éclaire le bouton de l'étape (en faisant défiler l'accueil s'il est caché), puis Riko en parle.
   Future<void> _montrer() async {
     if (!mounted) return;
     final e = etape.cible == null ? null : _trouver(etape.cible!);
@@ -277,7 +277,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
               top: main.dy - MainQuiMontre.taille / 2,
               child: MainQuiMontre(e.geste, key: ValueKey('main-$i'), couleur: e.couleur, renversee: main.dy > c.maxHeight - 100),
             ),
-          // une seule bulle pour toute la visite : la scène 3D de Renardeau n'est jamais rechargée
+          // une seule bulle pour toute la visite : la scène 3D de Riko n'est jamais rechargée
           AnimatedAlign(
             duration: duree,
             curve: Curves.easeInOutCubic,
@@ -309,7 +309,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
         child: SingleChildScrollView(
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Row(children: [
-              SizedBox(width: 118, child: Renardeau3D(controleur: renard, animation: e.animation, pose2d: e.pose, hauteur: 160)),
+              SizedBox(width: 118, child: Riko3D(controleur: renard, animation: e.animation, pose2d: e.pose, hauteur: 160)),
               const SizedBox(width: 8),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [

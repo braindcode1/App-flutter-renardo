@@ -312,7 +312,7 @@ export default {
     socle.position.set(0.95, 0, 3.1);
     scene.add(socle);
 
-    // Renardeau, à gauche du socle, et une vache compagnon près de la campagne
+    // Riko, à gauche du socle, et une vache compagnon près de la campagne
     renard.groupe.position.set(-1.45, 0, 4.2);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.35, 0);

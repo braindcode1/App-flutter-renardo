@@ -1,6 +1,6 @@
 // jeux/alerte-volcan.js
 // Jeu — Alerte volcan (Terre et espace, après la leçon « Les volcans »).
-// Le volcan sculpté officiel fume au loin, derrière un petit village. À chaque manche, Renardeau pose une question.
+// Le volcan sculpté officiel fume au loin, derrière un petit village. À chaque manche, Riko pose une question.
 // Une manche sur deux porte sur la leçon (magma, lave, cratère, éruption effusive ou explosive, volcanologues).
 // L'autre porte sur les bons gestes (écouter les consignes, partir avec un adulte, se protéger des cendres).
 // L'enfant touche un gros bouton. Une erreur est toujours expliquée. Personne n'est blessé.
@@ -152,7 +152,7 @@ export default {
       if (effet === 'fumee') force = Math.min(3, force + 0.5);
     };
 
-    // ---------- Renardeau et un compagnon
+    // ---------- Riko et un compagnon
     renard.groupe.position.set(-1.8, 0, 1);
     renard.groupe.scale.setScalar(0.9);
     renard.groupe.rotation.set(0, 0.25, 0);

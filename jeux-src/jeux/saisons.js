@@ -44,7 +44,7 @@ export default {
     renard.groupe.position.set(0, 0, 2);
     renard.groupe.scale.setScalar(1.05);
     api.jouer('Wave_One_Hand');
-    // l'arbre, compagnon de Renardeau, vit toutes les saisons avec lui (on peut le toucher)
+    // l'arbre, compagnon de Riko, vit toutes les saisons avec lui (on peut le toucher)
     const ami = await api.objet('arbre', { taille: 0.8, position: [1.3, 0, 2.3], tourne: -0.3, toucher: true });
 
     // un panneau : image carrée, bord crème, large bande en bas pour le nom de la saison

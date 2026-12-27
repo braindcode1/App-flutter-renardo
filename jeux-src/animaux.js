@@ -1,6 +1,6 @@
 // Compagnons 3D des jeux : les 18 animaux officiels du propriétaire de l'application
 // (assets/3d/animaux/<nom>.glb, produits par outils/animaux-3d.mjs, et les 8 animaux de la forêt par outils/animaux-3d-v3.mjs) et ses 36 objets animés
-// (assets/3d/objets-anim/<nom>.glb, produits par outils/objets-3d.mjs). Renardeau reste le personnage principal.
+// (assets/3d/objets-anim/<nom>.glb, produits par outils/objets-3d.mjs). Riko reste le personnage principal.
 // Chaque animal ou objet a 10 animations intégrées : Repos (par défaut, en boucle) et Coucou, Saut, Danse, Bravo, Oups,
 // Roulade, Gigote, ClinOeil, FouRire, toujours jouées UNE seule fois puis retour en douceur à Repos
 // (pas de récompense qui tourne sans fin).

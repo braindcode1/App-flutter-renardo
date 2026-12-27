@@ -1,6 +1,6 @@
 """Qui présente quoi : python3 tool/riko/plan.py [matiere …]  → « <num> <prof> » par ligne, pour les vidéos à refaire.
 
-La liste part de tool/riko/videos-avant.json (les vidéos avec Renardeau). Une vidéo déjà dans assets/data/videos-cours.json avec le
+La liste part de tool/riko/videos-avant.json (les vidéos avec Riko). Une vidéo déjà dans assets/data/videos-cours.json avec le
 bon prof (champ `prof`) n'est pas redonnée, sauf avec --tout.
 """
 import json, re, sys

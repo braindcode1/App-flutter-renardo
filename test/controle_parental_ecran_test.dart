@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/controle_parental.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/controle_parental.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/widgets/controle_overlay.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/controle_parental.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/controle_parental.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/widgets/controle_overlay.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progres> progresAvec(Map<String, Object> valeurs) async {
@@ -40,7 +40,7 @@ void main() {
   Future<void> application(WidgetTester t, Progres p) async {
     final clef = GlobalKey<NavigatorState>();
     await t.pumpWidget(MaterialApp(
-      theme: themeRenardeau(),
+      theme: themeRiko(),
       navigatorKey: clef,
       builder: (context, child) => ControleOverlay(progres: p, navigatorKey: clef, child: child!),
       home: Scaffold(body: Builder(builder: (context) => TextButton(onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const Scaffold(body: Text('Une leçon')))), child: const Text('Accueil')))),
@@ -87,7 +87,7 @@ void main() {
 
   testWidgets('le code se crée après la porte parentale, puis la limite se règle', (t) async {
     final p = await progresAvec({});
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: ControleParentalEcran(progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: ControleParentalEcran(progres: p)));
     await t.pumpAndSettle();
     expect(find.text('Choisissez un code parent'), findsNothing);
     await porte(t);
@@ -106,7 +106,7 @@ void main() {
     final p = await progresAvec({'surnom_v1': 'Léo', 'parental_limite_min_v1': 30});
     await p.ajouterProfil('Zoé');
     await ControleParental(p).definirCode('2468');
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => changerEnfant(c, p), child: const Text('changer'))))));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => changerEnfant(c, p), child: const Text('changer'))))));
     await t.tap(find.text('changer'));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('joueur-1')));

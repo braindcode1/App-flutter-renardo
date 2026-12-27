@@ -3,35 +3,35 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/cantine.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/chaine.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/gourmand.dart';
-import 'package:renardeau/data/histoires.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/aventure.dart';
-import 'package:renardeau/ecrans/cantine.dart';
-import 'package:renardeau/ecrans/chaine.dart';
-import 'package:renardeau/ecrans/courses.dart';
-import 'package:renardeau/ecrans/cuisiner.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/mini_jeux.dart';
-import 'package:renardeau/ecrans/recettes.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/serveur.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/cantine.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/chaine.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/gourmand.dart';
+import 'package:riko/data/histoires.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/aventure.dart';
+import 'package:riko/ecrans/cantine.dart';
+import 'package:riko/ecrans/chaine.dart';
+import 'package:riko/ecrans/courses.dart';
+import 'package:riko/ecrans/cuisiner.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/mini_jeux.dart';
+import 'package:riko/ecrans/recettes.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/serveur.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -39,7 +39,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
@@ -113,6 +113,12 @@ void main() {
     expect((sac['piste'] as Map)['theme'], 'eau');
     expect([sac['baskets'], sac['moteurs'], sac['famille'], sac['tuto']], [3, {'foret': 2}, ['papi'], false]);
     expect(EtatAventure.trierSac('n\'importe quoi'), isEmpty);
+    // Une ancienne sauvegarde garde son premier kart, son moteur et sa famille sous le nouveau nom.
+    final ancien = EtatAventure.trierSac({'kart': 'renardeau', 'karts': ['renardeau', 'feu'], 'famille': ['renardeau'], 'moteurs': {'renardeau': 2}});
+    expect(ancien['kart'], 'riko');
+    expect(ancien['karts'], ['riko', 'feu']);
+    expect(ancien['famille'], ['riko']);
+    expect(ancien['moteurs'], {'riko': 2});
     expect(EtatAventure.trierSac({'pieces': -5})['pieces'], 0);
     final mesJeux = d['mesJeux']! as List;
     expect(mesJeux, isNotEmpty);
@@ -255,7 +261,7 @@ void main() {
 
   testWidgets('la classe se choisit dans la fiche parentale de chaque enfant', (t) async {
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranEnfants(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('niveau-0')));
     await t.pumpAndSettle();
@@ -268,7 +274,7 @@ void main() {
 
   testWidgets('un message de fin seul sauvegarde la mission, puis un sac ancien ne l’efface pas', (t) async {
     final p = await avec(), c = ControleurAventure();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
     await t.pumpAndSettle();
     final e = t.state<EcranAventureState>(find.byType(EcranAventure));
     e.recevoir({'type': 'mission', 'id': 's12e30'});
@@ -286,7 +292,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await avec(), c = ControleurAventure();
     int? onglet;
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (i) => onglet = i, controleur: c)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAventure(contenu: contenu, progres: p, allerA: (i) => onglet = i, controleur: c)));
     await t.pumpAndSettle();
     expect(c.journal.where((x) => x.startsWith('window.aventure.maj(')), hasLength(1));
     final e = t.state<EcranAventureState>(find.byType(EcranAventure));
@@ -369,7 +375,7 @@ void main() {
     final p = await avec(), c = ControleurAventure();
     Chaine.programme.value = Chaine(File('assets/data/miamonde.json').readAsStringSync());
     addTearDown(() => Chaine.programme.value = null);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {}, controleur: c)));
     await t.pumpAndSettle();
     final e = t.state<EcranAventureState>(find.byType(EcranAventure)), avant = c.journal.length;
     e.recevoir({'type': 'cantine', 'ou': 'donnees'});
@@ -416,7 +422,7 @@ void main() {
 
   testWidgets('sans 3D, les mêmes leçons restent accessibles', (t) async {
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {})));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {})));
     await t.pumpAndSettle();
     expect(find.text('Les cinq mondes'), findsOneWidget);
     await t.tap(find.byType(ListTile).first);

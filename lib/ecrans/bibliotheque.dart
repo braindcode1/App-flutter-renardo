@@ -59,7 +59,7 @@ class BoutonBibliotheque extends StatelessWidget {
                     ),
                     if (s.data case final b?)
                       for (final (i, l) in _devant(b).indexed) Positioned(left: 14 + i * 76, bottom: 18 + (i == 1 ? 8 : 0), child: Transform.rotate(angle: const [-.09, 0.0, .08][i], child: CouvertureLivre(l, largeur: 92))),
-                    const Positioned(right: 4, bottom: -6, child: Renardeau('eleve-livre', hauteur: 176, perso: 'riko')),
+                    const Positioned(right: 4, bottom: -6, child: Riko('eleve-livre', hauteur: 176, perso: 'riko')),
                   ]),
                 ),
               ]),
@@ -217,7 +217,7 @@ class _Entete extends StatelessWidget {
         decoration: const BoxDecoration(color: Couleurs.sapin, borderRadius: BorderRadius.vertical(bottom: Radius.circular(30))),
         padding: EdgeInsets.only(top: MediaQuery.paddingOf(context).top),
         child: Stack(children: [
-          const Positioned(right: 0, bottom: -4, child: Renardeau('eleve-livre', hauteur: 136, perso: 'riko')),
+          const Positioned(right: 0, bottom: -4, child: Riko('eleve-livre', hauteur: 136, perso: 'riko')),
           Padding(
             padding: const EdgeInsets.fromLTRB(6, 6, 118, 16),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

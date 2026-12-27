@@ -1,4 +1,4 @@
-// « Cinq petits riens » : les contes de l'aventure, joués en 3D dans le monde lui-même, en plein écran. Renardeau raconte en voix
+// « Cinq petits riens » : les contes de l'aventure, joués en 3D dans le monde lui-même, en plein écran. Riko raconte en voix
 // off, on ne le voit pas. Le héros de chaque conte est minuscule : une graine, une étincelle, une goutte, un mot, une question.
 // `v` : un enregistrement de sa voix (assets/voix/). Sans `v`, la phrase est nouvelle : son fichier attendu est contes/<conte>-<n>
 // (ou contes/<nom>, pour une phrase ajoutée après coup) et, tant qu'il n'existe pas, elle se lit en sous-titre, au rythme de la lecture (liste : node outils/contes-voix.mjs).

@@ -119,7 +119,7 @@ export default {
       api.touchable(g, () => choisir(p.vivant));
     }
 
-    // ---------- Renardeau, à gauche du tapis
+    // ---------- Riko, à gauche du tapis
     renard.groupe.position.set(-1.55, 0, -1.0);
     renard.groupe.rotation.y = 0.45;
     api.touchable(renard.groupe, () => {

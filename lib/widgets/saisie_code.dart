@@ -130,7 +130,7 @@ class _SaisieCodeState extends State<_SaisieCode> {
           padding: const EdgeInsets.fromLTRB(22, 8, 22, 18),
           child: Column(
             children: [
-              const ClipOval(child: Renardeau('tete', hauteur: 96)),
+              const ClipOval(child: Riko('tete', hauteur: 96)),
               const SizedBox(height: 10),
               Text(widget.titre, textAlign: TextAlign.center, style: t.headlineSmall),
               if (widget.sousTitre != null) ...[

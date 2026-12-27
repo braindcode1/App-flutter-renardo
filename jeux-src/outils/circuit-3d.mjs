@@ -6,9 +6,9 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import fs from 'fs';
 
-// RENARDEAU — CARTE DES JEUX (circuit) : piste, îles thématiques, stands de jeu et kart sans pilote.
+// RIKO — CARTE DES JEUX (circuit) : piste, îles thématiques, stands de jeu et kart sans pilote.
 // Même méthode que animaux-3d-v2, objets-3d et carte-3d : formes simples three.js 0.160, GLTFExporter, GLB autonomes.
-// Avant = +z. Sol à y = 0, origine au centre du sol. Aucun texte, aucune texture. Renardeau n'est jamais dessiné ici.
+// Avant = +z. Sol à y = 0, origine au centre du sol. Aucun texte, aucune texture. Riko n'est jamais dessiné ici.
 globalThis.FileReader = class {
   readAsArrayBuffer(b){ b.arrayBuffer().then(r=>{ this.result=r; this.onloadend&&this.onloadend(); }); }
   readAsDataURL(b){ b.arrayBuffer().then(r=>{ this.result='data:'+b.type+';base64,'+Buffer.from(r).toString('base64'); this.onloadend&&this.onloadend(); }); }
@@ -538,7 +538,7 @@ def('coupe',root=>{ const C=grp('Coupe',[0,0,0],root);
 // ============================================================
 // 4) VÉHICULE : kart sans pilote (siège vide, ancre « Siege »)
 // ============================================================
-def('kart-renardeau',root=>{ const K=grp('Kart',[0,0,0],root), C=grp('Corps',[0,0,0],K), OR=ORANGE, WL='#d9a066';
+def('kart-riko',root=>{ const K=grp('Kart',[0,0,0],root), C=grp('Corps',[0,0,0],K), OR=ORANGE, WL='#d9a066';
   // châssis en bois, caisse orange, nez crème
   box(WL,[0.74,0.1,1.5],[0,0.21,0],C,null,0.05); box(OR,[0.8,0.26,1.16],[0,0.36,-0.05],C,null,0.07);
   sph(CREAM,[0,0.34,0.58],[0.36,0.17,0.34],C); sph(OR,[0,0.45,0.36],[0.3,0.11,0.2],C); box(CREAM,[0.18,0.02,0.34],[0,0.492,0.14],C,null,0.008);

@@ -4,7 +4,7 @@
 // le verbe d'action (Entoure ou Souligne), puis touche le bon solide, en respectant l'ordre demandé.
 // Certaines consignes sont des pièges d'ordre : « Avant de souligner la boule, entoure le cube. »
 // Après une erreur, l'erreur est expliquée et les mots importants de la consigne s'éclairent.
-// À la fin de chaque consigne, Renardeau relit et vérifie le travail. Pas de chrono, pas de vies.
+// À la fin de chaque consigne, Riko relit et vérifie le travail. Pas de chrono, pas de vies.
 // Tout est calculé par le code : 4 formes, 4 couleurs et 4 tailles différentes, donc chaque description
 // (« le cube », « le rouge », « le plus petit », « le plus grand ») désigne un seul solide.
 const FORMES = [
@@ -267,7 +267,7 @@ export default {
         api.apres(0.5, () => { if (!fini) { ouvert = true; exposer(); } });
         return;
       }
-      // consigne finie : Renardeau relit et vérifie le travail
+      // consigne finie : Riko relit et vérifie le travail
       if (erreurs === 0) hud.score(++juste);
       hud.temps((m + 1) / MANCHES);
       hud.bandeau(erreurs === 0 ? 'Bravo !' : 'Bien joué !', '#2E8B57', 900);

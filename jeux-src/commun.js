@@ -1,14 +1,14 @@
-// Outils partagés par le moteur des jeux (moteur.js), la scène de Renardeau (scene-renardeau.js) et le circuit des
+// Outils partagés par le moteur des jeux (moteur.js), la scène de Riko (scene-riko.js) et le circuit des
 // jeux (scene-circuit.js).
 import * as THREE from 'three';
 import { creerGestes, GESTES } from './gestes.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
-/** Message vers l'application Flutter (canal « Renardeau ») ; gardé aussi dans window.__messages pour les tests. */
+/** Message vers l'application Flutter (canal « Riko ») ; gardé aussi dans window.__messages pour les tests. */
 export const envoyer = (type, data = {}) => {
   const msg = JSON.stringify({ type, ...data });
-  if (window.Renardeau) window.Renardeau.postMessage(msg);
+  if (window.Riko) window.Riko.postMessage(msg);
   (window.__messages ||= []).push(msg);
 };
 
@@ -105,11 +105,11 @@ export function creerAnimateur() {
 
 export const REPOS = 'Idle_11';
 export const PAROLES = ['Talk_with_Hands_Open', 'Talk_with_Left_Hand_Raised', 'Talk_with_Right_Hand_Open'];
-/** Animations de Renardeau jouées en boucle ; toutes les autres sont jouées une fois, puis la suite s'enchaîne. */
+/** Animations de Riko jouées en boucle ; toutes les autres sont jouées une fois, puis la suite s'enchaîne. */
 export const BOUCLES = new Set([REPOS, 'Walking', 'Running', 'Listening_Gesture', ...PAROLES]);
 
 const X = new THREE.Vector3(1, 0, 0), Y = new THREE.Vector3(0, 1, 0), Z = new THREE.Vector3(0, 0, 1);
-/** Gestes de réponse quand l'enfant touche Renardeau (ceux de gestes.js et ceux du modèle). */
+/** Gestes de réponse quand l'enfant touche Riko (ceux de gestes.js et ceux du modèle). */
 export const TOUCHERS = ['Grimace', 'Rire', 'Surpris', 'GrimaceJoues', 'Coeur', 'Bisou', 'TopLa', 'JouesGonflees', 'Chatouilles', 'LeverLaMain', 'Hop_with_Arms_Raised', 'Agree_Gesture'];
 /** Petits gestes qu'il fait tout seul quand il attend. */
 const ATTENTES = ['LeverLaMain', 'Reflechir', 'Idee', 'PouceLeve', 'Timide', 'Bailler', 'JouesGonflees'];
@@ -129,7 +129,7 @@ const FETES = new Set([...BRAVOS, 'Motivational_Cheer', 'Hop_with_Arms_Raised', 
  * regard qui suit un point. Tout est ajouté image par image par-dessus l'animation en cours ; le fichier du modèle
  * n'est jamais modifié. Appeler `avant()` puis `mixer.update()` puis `apres(dt, nom de l'animation en cours)`.
  */
-export function vieRenardeau(racine) {
+export function vieRiko(racine) {
   racine.updateWorldMatrix(true, true);
   const inverse = racine.getWorldQuaternion(new THREE.Quaternion()).invert();
   const os = {};
@@ -195,13 +195,13 @@ export function vieRenardeau(racine) {
 }
 
 /**
- * Pilote des animations d'origine du modèle officiel de Renardeau (gltf chargé, jamais modifié) : fondus, parole
+ * Pilote des animations d'origine du modèle officiel de Riko (gltf chargé, jamais modifié) : fondus, parole
  * pendant un temps donné (les trois gestes au hasard), gestes enchaînés, retour au repos. Chaque animation lancée
  * est signalée à l'application (message « animation »). Appeler `maj(dt)` à chaque image.
  */
-export function piloteRenardeau(gltf, { fondu = 0.35, vivant = false } = {}) {
+export function piloteRiko(gltf, { fondu = 0.35, vivant = false } = {}) {
   const mixer = new THREE.AnimationMixer(gltf.scene);
-  const vie = vieRenardeau(gltf.scene);
+  const vie = vieRiko(gltf.scene);
   const actions = {};
   for (const clip of gltf.animations) actions[clip.name] = mixer.clipAction(clip);
   if (!actions[REPOS]) throw new Error(`animation ${REPOS} absente`);

@@ -17,15 +17,15 @@ import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/geste.dart';
 import '../widgets/podium.dart';
-import '../widgets/renardeau3d.dart';
-import '../widgets/scene_renardeau.dart';
+import '../widgets/riko3d.dart';
+import '../widgets/scene_riko.dart';
 import '../widgets/voix.dart';
 import 'scolarite.dart';
 import 'recre.dart';
 
-/// Une page racontée par Renardeau.
-class PageRenardeau {
-  const PageRenardeau({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone, this.demo});
+/// Une page racontée par Riko.
+class PageRiko {
+  const PageRiko({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone, this.demo});
   final String titre, texte, animation, pose;
   final Color couleur;
   final IconData? icone;
@@ -36,64 +36,64 @@ class PageRenardeau {
 
 /// Tout ce que Riko raconte à la première ouverture : son école en images animées (jeux-src/demo.js) pendant qu'il parle.
 const pagesAccueil = [
-  PageRenardeau(titre: 'Bienvenue à l\'école !', texte: 'Coucou, moi, c\'est Riko ! Bienvenue dans mon école.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, demo: 'bonjour'),
-  PageRenardeau(titre: 'Un prof par matière', texte: 'Ici, chaque matière a son prof. Il t\'explique la leçon en vidéo, tout doucement.', animation: Animations3D.presenterADroite, pose: 'tableau', couleur: Couleurs.bleu, demo: 'profs'),
-  PageRenardeau(titre: 'Apprends, puis joue !', texte: 'Quand tu as compris, tu gagnes un jeu. Et il y en a cent quatre-vingt-seize !', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.rouge, demo: 'jeux'),
-  PageRenardeau(titre: 'Pars à l\'aventure', texte: 'Avec moi, pars explorer six mondes, et découvre les fêtes et les langues de toute la Terre.', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, demo: 'mondes'),
-  PageRenardeau(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
+  PageRiko(titre: 'Bienvenue à l\'école !', texte: 'Coucou, moi, c\'est Riko ! Bienvenue dans mon école.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, demo: 'bonjour'),
+  PageRiko(titre: 'Un prof par matière', texte: 'Ici, chaque matière a son prof. Il t\'explique la leçon en vidéo, tout doucement.', animation: Animations3D.presenterADroite, pose: 'tableau', couleur: Couleurs.bleu, demo: 'profs'),
+  PageRiko(titre: 'Apprends, puis joue !', texte: 'Quand tu as compris, tu gagnes un jeu. Et il y en a cent quatre-vingt-seize !', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.rouge, demo: 'jeux'),
+  PageRiko(titre: 'Pars à l\'aventure', texte: 'Avec moi, pars explorer six mondes, et découvre les fêtes et les langues de toute la Terre.', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, demo: 'mondes'),
+  PageRiko(titre: 'Collectionne les cartes', texte: 'À chaque leçon réussie, tu gagnes une carte pour ta collection.', animation: Animations3D.montrerEnHaut, pose: 'applaudit', couleur: Couleurs.violet, demo: 'cartes'),
   pageBibliotheque,
   pageCantine,
   pageCarnets,
   pageMontee,
   pageFetes,
-  PageRenardeau(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
+  PageRiko(titre: 'Et pour les parents', texte: 'Et pour vous, les parents : pas de publicité, pas d\'abonnement, pas de compte. Et c\'est vous qui choisissez le temps d\'écran.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert, demo: 'parents'),
 ];
 
 /// La bibliothèque : lire tout seul, ou écouter.
-const pageBibliotheque = PageRenardeau(titre: 'Ma bibliothèque', texte: 'Et voici ma bibliothèque ! Des héros, des mangas, des fables et des chansons. Tu lis tout seul, ou tu écoutes.', animation: Animations3D.presenterADroite, pose: 'lecture', couleur: Couleurs.sapin, demo: 'livres');
+const pageBibliotheque = PageRiko(titre: 'Ma bibliothèque', texte: 'Et voici ma bibliothèque ! Des héros, des mangas, des fables et des chansons. Tu lis tout seul, ou tu écoutes.', animation: Animations3D.presenterADroite, pose: 'lecture', couleur: Couleurs.sapin, demo: 'livres');
 
 /// La cantine : cuisiner ensemble, avec le menu, les recettes et la liste de courses.
-const pageCantine = PageRenardeau(titre: 'À table !', texte: 'À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.orange, demo: 'cantine');
+const pageCantine = PageRiko(titre: 'À table !', texte: 'À la cantine, découvre les aliments, et cuisine avec tes parents. Il y a mille cinq cents recettes !', animation: Animations3D.presenterADroite, pose: 'famille', couleur: Couleurs.orange, demo: 'cantine');
 
 /// La grande fête de fin d'année, et le passage de classe.
-const pageMontee = PageRenardeau(titre: 'Monte de classe !', texte: 'À la fin de l\'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.bleu, demo: 'montee');
+const pageMontee = PageRiko(titre: 'Monte de classe !', texte: 'À la fin de l\'année, on fait une grande fête ! Tu gagnes un superkart, et tu montes de classe.', animation: Animations3D.hourra, pose: 'eleve-trophee', couleur: Couleurs.bleu, demo: 'montee');
 
 /// Les jours de fête : Noël, Pâques, la rentrée…
-const pageFetes = PageRenardeau(titre: 'Les jours de fête', texte: 'Et les jours de fête, toute l\'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.noel, demo: 'fetes');
+const pageFetes = PageRiko(titre: 'Les jours de fête', texte: 'Et les jours de fête, toute l\'école se déguise ! Noël, Pâques, la rentrée… Il y a toujours une surprise.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.noel, demo: 'fetes');
 
 /// Les deux carnets en papier, pour travailler sans écran.
-const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');
+const pageCarnets = PageRiko(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');
 
 /// L'enfant construit son avatar : il choisit un élève, puis l'habille avec ce qui est offert au départ. Il le garde comme guide.
 const pagesAvatar = [
-  PageRenardeau(titre: 'Crée ton avatar', texte: 'Maintenant, crée ton avatar ! Touche un visage, et regarde-le arriver.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.violet),
-  PageRenardeau(titre: 'Habille ton avatar', texte: 'Habille-le comme tu veux ! Choisis sa couleur et ses accessoires. Avec tes leçons, tu vas en gagner d\'autres.', animation: Animations3D.saute, pose: 'applaudit', couleur: Couleurs.violet),
+  PageRiko(titre: 'Crée ton avatar', texte: 'Maintenant, crée ton avatar ! Touche un visage, et regarde-le arriver.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.violet),
+  PageRiko(titre: 'Habille ton avatar', texte: 'Habille-le comme tu veux ! Choisis sa couleur et ses accessoires. Avec tes leçons, tu vas en gagner d\'autres.', animation: Animations3D.saute, pose: 'applaudit', couleur: Couleurs.violet),
 ];
 
-/// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
+/// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Riko dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
 const pagesCreerJeu = [
-  PageRenardeau(titre: 'Un jeu, ça se fabrique !', texte: 'Mes jeux ne sont pas apparus par magie. Des adultes les ont fabriqués avec l\'aide d\'une I.A. Je te montre comment, en cinq étapes.', animation: Animations3D.coucou, pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.sports_esports_rounded),
-  PageRenardeau(titre: '1. Trouve ton idée', texte: 'Qui est le héros ? Quel est le but ? Dessine ton jeu sur une feuille. Si tu peux l\'expliquer en trois phrases, ton idée est prête.', animation: Animations3D.idee, pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.lightbulb_rounded),
-  PageRenardeau(titre: '2. Écris les règles', texte: 'Un jeu, c\'est des règles simples. Par exemple : une ligne pleine disparaît. Un fruit coupé donne un point. À zéro vie, la partie s\'arrête.', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.rule_rounded),
-  PageRenardeau(titre: '3. Décris-le à l\'I.A.', texte: 'Avec un adulte, explique ton jeu à l\'I.A., une petite chose à la fois. Plus tu es précis, mieux elle écrit le programme. Et tes secrets restent secrets !', animation: Animations3D.parleGauche, pose: 'dictee', couleur: Couleurs.violet, icone: Icons.chat_rounded),
-  PageRenardeau(titre: '4. Joue et cherche les erreurs', texte: 'L\'I.A. peut se tromper. Alors on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas. Ces erreurs s\'appellent des bugs.', animation: Animations3D.reflechir, pose: 'erreur', couleur: Couleurs.rouge, icone: Icons.bug_report_rounded),
-  PageRenardeau(titre: '5. Corrige et recommence', texte: 'Dis à l\'I.A. ce qu\'il faut changer, une seule chose à la fois. Puis rejoue. C\'est toi, avec l\'adulte, qui décides quand le jeu est réussi.', animation: Animations3D.daccord, pose: 'applaudit', couleur: Couleurs.vert, icone: Icons.build_rounded),
-  PageRenardeau(titre: 'À toi de créer !', texte: 'Dans le chapitre « Je crée mon jeu avec l\'I.A. », trois activités t\'apprennent tout ça. Chacune ouvre un de mes nouveaux jeux : les briques, les fruits et les karts !', animation: Animations3D.danse, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.star_rounded),
+  PageRiko(titre: 'Un jeu, ça se fabrique !', texte: 'Mes jeux ne sont pas apparus par magie. Des adultes les ont fabriqués avec l\'aide d\'une I.A. Je te montre comment, en cinq étapes.', animation: Animations3D.coucou, pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.sports_esports_rounded),
+  PageRiko(titre: '1. Trouve ton idée', texte: 'Qui est le héros ? Quel est le but ? Dessine ton jeu sur une feuille. Si tu peux l\'expliquer en trois phrases, ton idée est prête.', animation: Animations3D.idee, pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.lightbulb_rounded),
+  PageRiko(titre: '2. Écris les règles', texte: 'Un jeu, c\'est des règles simples. Par exemple : une ligne pleine disparaît. Un fruit coupé donne un point. À zéro vie, la partie s\'arrête.', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.rule_rounded),
+  PageRiko(titre: '3. Décris-le à l\'I.A.', texte: 'Avec un adulte, explique ton jeu à l\'I.A., une petite chose à la fois. Plus tu es précis, mieux elle écrit le programme. Et tes secrets restent secrets !', animation: Animations3D.parleGauche, pose: 'dictee', couleur: Couleurs.violet, icone: Icons.chat_rounded),
+  PageRiko(titre: '4. Joue et cherche les erreurs', texte: 'L\'I.A. peut se tromper. Alors on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas. Ces erreurs s\'appellent des bugs.', animation: Animations3D.reflechir, pose: 'erreur', couleur: Couleurs.rouge, icone: Icons.bug_report_rounded),
+  PageRiko(titre: '5. Corrige et recommence', texte: 'Dis à l\'I.A. ce qu\'il faut changer, une seule chose à la fois. Puis rejoue. C\'est toi, avec l\'adulte, qui décides quand le jeu est réussi.', animation: Animations3D.daccord, pose: 'applaudit', couleur: Couleurs.vert, icone: Icons.build_rounded),
+  PageRiko(titre: 'À toi de créer !', texte: 'Dans le chapitre « Je crée mon jeu avec l\'I.A. », trois activités t\'apprennent tout ça. Chacune ouvre un de mes nouveaux jeux : les briques, les fruits et les karts !', animation: Animations3D.danse, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.star_rounded),
 ];
 
-/// La règle des cartes, racontée par Renardeau (bouton « Comment on joue ? » de l'album).
+/// La règle des cartes, racontée par Riko (bouton « Comment on joue ? » de l'album).
 const pagesCartes = [
-  PageRenardeau(titre: 'Gagne tes cartes', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.style_rounded),
-  PageRenardeau(titre: 'Complète ton équipe', texte: 'Chaque matière est une équipe. Équipe complète, diplôme gagné !', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.groups_rounded),
-  PageRenardeau(titre: 'Joue à deux', texte: 'Chacun retourne une carte. Choisis une force : le plus grand nombre gagne les deux cartes. Et tu peux utiliser un pouvoir à chaque manche !', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.violet, icone: Icons.bolt_rounded),
-  PageRenardeau(titre: 'Pars à la conquête du monde', texte: 'Tes leçons en or ouvrent les pays du monde. Touche un pays, trouve sa capitale, et il est à toi !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.bleu, icone: Icons.public_rounded),
+  PageRiko(titre: 'Gagne tes cartes', texte: 'Chaque leçon te fait gagner une carte. Avec trois étoiles, elle devient une carte en or ! Collectionne les animaux ou les Végéfruités.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.style_rounded),
+  PageRiko(titre: 'Complète ton équipe', texte: 'Chaque matière est une équipe. Équipe complète, diplôme gagné !', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.groups_rounded),
+  PageRiko(titre: 'Joue à deux', texte: 'Chacun retourne une carte. Choisis une force : le plus grand nombre gagne les deux cartes. Et tu peux utiliser un pouvoir à chaque manche !', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.violet, icone: Icons.bolt_rounded),
+  PageRiko(titre: 'Pars à la conquête du monde', texte: 'Tes leçons en or ouvrent les pays du monde. Touche un pays, trouve sa capitale, et il est à toi !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.bleu, icone: Icons.public_rounded),
 ];
 
-/// Des pages racontées par Renardeau, avec le choix du surnom à la première ouverture.
+/// Des pages racontées par Riko, avec le choix du surnom à la première ouverture.
 class Parcours extends StatefulWidget {
   const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.demanderClasse = false, this.creerAvatar = false, this.etiquette = 'Bienvenue'});
-  final List<PageRenardeau> pages;
+  final List<PageRiko> pages;
   final Progres progres;
   final VoidCallback onFini;
   final bool demanderSurnom;
@@ -153,8 +153,8 @@ class _ParcoursState extends State<Parcours> {
     if (pages.any((p) => p.demo != null) && etapeAvatar < 0) renard.demo(surSurnom || surClasse ? null : pages[i].demo);
   }
 
-  /// Renardeau en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
-  final renard = ControleurRenardeau();
+  /// Riko en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
+  final renard = ControleurRiko();
 
   void _lire() {
     if (!widget.progres.lectureAuto || !mounted) return;
@@ -314,7 +314,7 @@ class _ParcoursState extends State<Parcours> {
                 child: const Text('Passer', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
               ),
             ]),
-            // Renardeau en grand : une seule scène 3D pour toutes les pages, l'animation change en fondu
+            // Riko en grand : une seule scène 3D pour toutes les pages, l'animation change en fondu
             Expanded(
               child: SizedBox.expand( // toute la largeur pour la scène
               child: Stack(alignment: Alignment.center, children: [
@@ -326,7 +326,7 @@ class _ParcoursState extends State<Parcours> {
                 ),
                 if (etapeAvatar >= 0) Positioned.fill(child: _podium()) else Positioned.fill(
                   child: LayoutBuilder(
-                    builder: (context, c) => Renardeau3D(controleur: renard, animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight),
+                    builder: (context, c) => Riko3D(controleur: renard, animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight),
                   ),
                 ),
                 // la première page montre le geste pour avancer

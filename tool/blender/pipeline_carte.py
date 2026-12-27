@@ -1,4 +1,4 @@
-# Pipeline Blender pour les modèles de la carte de Renardeau (assets/3d/carte/*.glb).
+# Pipeline Blender pour les modèles de la carte de Riko (assets/3d/carte/*.glb).
 # À lancer dans Blender (onglet Scripting ou via le serveur MCP) :
 #   exec(open(r"...\outils\pipeline_carte.py", encoding="utf-8").read()); traiter_tout(SRC, DST)
 #

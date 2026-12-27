@@ -210,7 +210,7 @@ export default {
       return g;
     }
 
-    // ---------- Renardeau derrière le chantier
+    // ---------- Riko derrière le chantier
     renard.groupe.position.set(0, 0, -2.2);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

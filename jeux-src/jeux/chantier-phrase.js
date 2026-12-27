@@ -5,7 +5,7 @@
 // Chaque brique touchée est vérifiée par le code : elle est acceptée si la phrase commencée correspond au début d'un
 // des ordres corrects. Tous les ordres corrects sont acceptés (« Tom et Léa jouent. » comme « Léa et Tom jouent. »).
 // Une erreur est toujours expliquée (majuscule, point, sens). Pas de chrono, pas de vies.
-// Décor (sol, planches, cônes, grue, briques) dessiné en code avec des formes simples ; Renardeau est le seul personnage.
+// Décor (sol, planches, cônes, grue, briques) dessiné en code avec des formes simples ; Riko est le seul personnage.
 
 const MANCHES = 8;
 const IDEE = 'Une phrase commence par une majuscule, finit par un signe de ponctuation et a un sens.';
@@ -149,7 +149,7 @@ export default {
     const pplan=new THREE.Mesh(new THREE.PlaneGeometry(3.2,.72),new THREE.MeshBasicMaterial({map:ptex}));pplan.position.set(0,2.3,-2.9);scene.add(pplan);
     for(const x of [-1.25,1.25]){const piedPlan=new THREE.Mesh(new THREE.BoxGeometry(.13,2.1,.14),mat('#725334'));piedPlan.position.set(x,1.05,-3.02);scene.add(piedPlan);}
     const afficherPlan=(pose,total)=>{pg.fillStyle='#174A74';pg.fillRect(0,0,640,144);pg.fillStyle='#F1E8D6';pg.font='bold 30px sans-serif';pg.textAlign='center';pg.fillText('PLAN DE LA PHRASE',320,40);for(let i=0;i<total;i++){pg.fillStyle=i<pose?'#F2B33D':'#5C7C96';const w=560/Math.max(1,total);pg.fillRect(40+i*w,70,w-5,43);}ptex.needsUpdate=true;};afficherPlan(0,4);
-    // ---------- Renardeau, le maçon, derrière l'échafaudage
+    // ---------- Riko, le maçon, derrière l'échafaudage
     renard.groupe.position.set(0, 0, -1.9);
     renard.groupe.scale.setScalar(1.1);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

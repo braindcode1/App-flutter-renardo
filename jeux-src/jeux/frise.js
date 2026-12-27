@@ -1,5 +1,5 @@
 // Jeu — La frise magique : les cinq grandes périodes de l'histoire (convention en Europe), rangées dans l'ordre.
-// Une longue frise est posée au sol devant Renardeau, avec cinq cases : à gauche le plus ancien, à droite le plus récent.
+// Une longue frise est posée au sol devant Riko, avec cinq cases : à gauche le plus ancien, à droite le plus récent.
 // Cinq cartes-objets flottent dans le désordre ; l'enfant touche une carte, puis sa case sur la frise.
 // Trois manches : 1) les cartes portent le nom de la période ; 2) ce sont les cases qui le portent ; 3) sans aide.
 // Les illustrations sont des fichiers de l'application (/images/periode-*.webp) ; une couleur de secours les remplace
@@ -173,7 +173,7 @@ export default {
       api.touchable(g, () => choisir(k));
       return { k, g, cadre, nom, place: null, posee: false, base: new THREE.Vector3() };
     });
-    // les places des cartes en attente : trois en haut, deux en bas à gauche (Renardeau est en bas à droite)
+    // les places des cartes en attente : trois en haut, deux en bas à gauche (Riko est en bas à droite)
     const PLACES = [[-1.9, 4.78], [0, 4.78], [1.9, 4.78], [-1.9, 2.62], [0, 2.62]];
     const S = 1.1; // taille des cartes en attente
 

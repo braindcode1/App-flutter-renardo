@@ -1,6 +1,6 @@
 // jeux/qui-dans-conte.js
 // Jeu — Qui est-ce dans le conte ? (contes, après la leçon « Les contes de Perrault »).
-// Renardeau donne un indice (une chaussure de verre, des bottes, des cailloux…). Quatre objets, un par conte, tournent
+// Riko donne un indice (une chaussure de verre, des bottes, des cailloux…). Quatre objets, un par conte, tournent
 // sur des socles. L'enfant touche le bon objet, puis choisit le titre du conte avec les gros boutons.
 // Tous les objets sont dessinés en code avec des formes simples : aucun personnage n'est dessiné.
 // Pas de chrono, pas de vies ; une erreur est toujours expliquée.
@@ -227,7 +227,7 @@ export default {
       poste.objet = o;
     };
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(0, 0, 4.4);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

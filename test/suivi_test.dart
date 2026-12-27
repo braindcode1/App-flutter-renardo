@@ -2,13 +2,13 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/ateliers_pratiques.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/ecrans/suivi.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/ateliers_pratiques.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/ecrans/suivi.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -111,7 +111,7 @@ void main() {
     final p = await exemple();
     await t.pumpWidget(
       MaterialApp(
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         home: EcranSuivi(contenu: c, progres: p),
       ),
     );
@@ -137,7 +137,7 @@ void main() {
     ]);
     await t.pumpWidget(
       MaterialApp(
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         debugShowCheckedModeBanner: false,
         home: EcranSuivi(contenu: c, progres: p),
       ),

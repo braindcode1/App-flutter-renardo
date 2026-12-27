@@ -140,7 +140,7 @@ export default {
       return { g, slots };
     };
 
-    // ---------- Renardeau et le petit train compagnon
+    // ---------- Riko et le petit train compagnon
     renard.groupe.position.set(-1.3, 0, 2.8);
     renard.groupe.rotation.y = 0.25;
     renard.groupe.scale.setScalar(0.9);

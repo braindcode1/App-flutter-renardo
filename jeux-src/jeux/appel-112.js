@@ -6,7 +6,7 @@ import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // adulte, appeler le 112, dire où l'on est et ce qui se passe, ne pas raccrocher le premier), secourir (ne pas
 // déplacer, parler, couvrir, attendre). Rappel final : on n'appelle jamais le 112 pour jouer.
 // Trois panneaux « Étape 1, 2, 3 » se dévoilent (PROTÉGER, ALERTER, SECOURIR) et un grand téléphone dessiné en code
-// montre l'appel. Pas de chrono, pas de vies ; chaque erreur est expliquée. Seuls modèles : Renardeau et le poussin.
+// montre l'appel. Pas de chrono, pas de vies ; chaque erreur est expliquée. Seuls modèles : Riko et le poussin.
 const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
 const MOTS = [
@@ -244,7 +244,7 @@ export default {
       api.etinceler(new THREE.Vector3(p.g.position.x, 0.7, 3.1), p.e.couleur);
     };
 
-    // ---------- Renardeau et le poussin compagnon
+    // ---------- Riko et le poussin compagnon
     renard.groupe.position.set(-1.3, 0, 1.2);
     renard.groupe.rotation.set(0, 0.25, 0);
     renard.groupe.scale.setScalar(0.95);

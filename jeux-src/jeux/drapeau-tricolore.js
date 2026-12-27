@@ -38,7 +38,7 @@ export default {
     const decor = scenePlanches(api);
     const socle=new THREE.Mesh(new THREE.CylinderGeometry(.20,.29,.10,18),new THREE.MeshLambertMaterial({color:'#b8b2a1'}));socle.position.set(PLACE[0]-.45,PLACE[1]+.05,PLACE[2]);scene.add(socle);
     const pommeau=new THREE.Mesh(new THREE.SphereGeometry(.055,12,8),new THREE.MeshLambertMaterial({color:'#e3b65b'}));pommeau.position.set(PLACE[0]-.45,PLACE[1]+1.36,PLACE[2]);scene.add(pommeau);
-    // le mât et le drapeau 3D, à droite de Renardeau
+    // le mât et le drapeau 3D, à droite de Riko
     const mat = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.05, 1.35, 10), new THREE.MeshLambertMaterial({ color: '#D0D4DA' }));
     mat.position.set(PLACE[0] - 0.45, PLACE[1] + 0.675, PLACE[2]);
     scene.add(mat);

@@ -129,7 +129,7 @@ class EcranQuiJoue extends StatelessWidget {
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: 560),
                   child: Column(children: [
-                    const Renardeau('applaudit', hauteur: 130),
+                    const Riko('applaudit', hauteur: 130),
                     Text('Qui joue ?', style: Theme.of(context).textTheme.headlineLarge),
                     const Text('Touche ton portrait pour aller dans ta classe.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
                     const SizedBox(height: 8),
@@ -367,7 +367,7 @@ class CartePassage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
         onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranPassage(contenu: contenu, progres: progres, versClasse: versClasse))),
         child: Row(children: [
-          const Renardeau('eleve-trophee', hauteur: 92),
+          const Riko('eleve-trophee', hauteur: 92),
           const SizedBox(width: 10),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -455,7 +455,7 @@ class _EcranPassageState extends State<EcranPassage> {
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 520),
                 child: Column(key: ValueKey(n), children: [
-                  Entree(child: Renardeau(n == null ? 'eleve-trophee' : 'applaudit', hauteur: 210)),
+                  Entree(child: Riko(n == null ? 'eleve-trophee' : 'applaudit', hauteur: 210)),
                   const SizedBox(height: 10),
                   Entree(
                     ordre: 1,
@@ -541,7 +541,7 @@ class CarteChoisirClasse extends StatelessWidget {
         couleur: Couleurs.orangeClair,
         onTap: () => _choisir(context),
         child: Row(children: [
-          const Renardeau('cartable', hauteur: 84),
+          const Riko('cartable', hauteur: 84),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

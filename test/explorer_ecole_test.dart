@@ -4,16 +4,16 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/ecole.dart';
-import 'package:renardeau/ecrans/explorer_ecole.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/ecole.dart';
+import 'package:riko/ecrans/explorer_ecole.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -100,7 +100,7 @@ void main() {
       final p = await progress();
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: Scaffold(
             body: MonEcole(contenu: contenu, progres: p),
           ),
@@ -132,7 +132,7 @@ void main() {
     await p.changerNiveauScolaire(p.profilActif, NiveauScolaire.cp);
     await t.pumpWidget(
       MaterialApp(
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         debugShowCheckedModeBanner: false,
         home: EcranExplorerEcole(contenu: contenu, progres: p),
       ),

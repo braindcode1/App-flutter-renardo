@@ -102,7 +102,7 @@ export default {
       const [x,y]=PLACES[o.place];label.position.set(x,y-.07,-.97);scene.add(label);
     }
 
-    // ---------- Renardeau devant l'étagère
+    // ---------- Riko devant l'étagère
     renard.groupe.position.set(-1.6,.18,2.8);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

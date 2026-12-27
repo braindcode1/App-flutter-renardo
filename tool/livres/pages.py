@@ -16,7 +16,7 @@ ELEVES = {'Lina', 'Noé', 'Sofia'}
 
 def esp(t):
     """Espaces insécables du français : pas de « ! » tout seul en début de ligne."""
-    t = re.sub(r' ([!?;:»])', '\u00a0\\1', re.sub('</?[bi]>', '', str(t)).replace('Renardeau', 'Riko').replace('\u202f', '\u00a0'))
+    t = re.sub(r' ([!?;:»])', '\u00a0\\1', re.sub('</?[bi]>', '', str(t)).replace('Riko', 'Riko').replace('\u202f', '\u00a0'))
     return re.sub(r'« ', '«\u00a0', t).replace("'", '’')
 
 

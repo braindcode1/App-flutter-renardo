@@ -1,5 +1,5 @@
 // Jeu — Les paysages : un paysage, c'est ce qu'on voit d'un endroit.
-// Renardeau lit un indice ; trois cartes postales sont proposées, l'enfant touche la bonne, puis son nom s'affiche.
+// Riko lit un indice ; trois cartes postales sont proposées, l'enfant touche la bonne, puis son nom s'affiche.
 // Les illustrations sont des fichiers de l'application (/images/paysage-*.webp) ; une couleur de secours les remplace
 // si le chargement échoue. Les cadres des cartes postales sont dessinés en code.
 const PAYSAGES = {
@@ -78,7 +78,7 @@ export default {
     renard.groupe.position.set(1.75, 0, 1.6);
     renard.groupe.scale.setScalar(1.3);
     api.jouer('Wave_One_Hand');
-    // la vache de la campagne accompagne Renardeau et réagit aux réponses
+    // la vache de la campagne accompagne Riko et réagit aux réponses
     const ami = await api.animal('vache', { taille: 1.0, position: [0.35, 0, 2.3], tourne: 0.25 });
 
     // dimensions d'une carte postale : image carrée (comme les illustrations), large bord bas pour écrire le nom
@@ -119,7 +119,7 @@ export default {
       noms[id] = new THREE.MeshBasicMaterial({ map: t, transparent: true });
     }
 
-    // deux poteaux en bois portent les trois cartes postales : deux en haut, une en bas à gauche (Renardeau est à droite)
+    // deux poteaux en bois portent les trois cartes postales : deux en haut, une en bas à gauche (Riko est à droite)
     const PLACES = [[-1.68, 5.75], [1.68, 5.75], [-1.68, 2.05]];
     for (const x of [-1.68, 1.68]) {
       const poteau = new THREE.Mesh(new THREE.BoxGeometry(0.24, 7.3, 0.16), new THREE.MeshLambertMaterial({ color: '#8a5a33' }));
@@ -243,7 +243,7 @@ export default {
 
     api.boutons([{ html: '🔊', classe: 'bleu', action: redire, touche: ' ' },{html:'Autre indice',classe:'texte violet',action:indiceBis,touche:'i'}]);
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu avant le premier indice
+    // on laisse à Riko le temps de dire l'idée du jeu avant le premier indice
     api.apres(4.2, nouvelle);
 
     // les cartes se balancent un tout petit peu, comme accrochées au panneau

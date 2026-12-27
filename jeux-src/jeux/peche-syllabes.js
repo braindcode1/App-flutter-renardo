@@ -1,5 +1,5 @@
 // Jeu — La pêche aux syllabes (CP, ouvert par l'activité 100 « Les sons et les lettres »).
-// Renardeau pêche au bout d'un ponton. Une image montre un mot, Renardeau le dit ; des poissons (objet officiel)
+// Riko pêche au bout d'un ponton. Une image montre un mot, Riko le dit ; des poissons (objet officiel)
 // portent des syllabes écrites en code. Manches 1 à 6 : pêcher la première syllabe du mot. Manches 7 à 10
 // (« J'assemble ») : toucher les deux syllabes du mot dans l'ordre. Découpages de l'oral, comme dans la leçon.
 // Images : /images/fr-<mot>.webp ; l'étang, le ponton et le seau sont dessinés en code.

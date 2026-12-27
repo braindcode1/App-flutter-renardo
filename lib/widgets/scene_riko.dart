@@ -9,9 +9,9 @@ import 'communs.dart';
 import 'scene_web.dart';
 import 'voix.dart';
 
-/// Une scène où Renardeau parle : ses gestes et ses lèvres suivent la voix de l'application.
-mixin RenardeauQuiParle on ControleurScene {
-  /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
+/// Une scène où Riko parle : ses gestes et ses lèvres suivent la voix de l'application.
+mixin RikoQuiParle on ControleurScene {
+  /// Riko parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
   /// piste [bouche] d'un enregistrement (voir [Voix.bouche]) dont [depuis] secondes sont déjà passées ; sans
   /// piste, elles font des syllabes.
   void parler(double secondes, {String? bouche, double depuis = 0}) => envoyer('parler', [
@@ -22,7 +22,7 @@ mixin RenardeauQuiParle on ControleurScene {
   /// Piste d'une seule image, bouche fermée.
   static const _fermee = 'D';
 
-  /// Lit [texte] avec la voix de l'application pendant que Renardeau parle. Renvoie la durée de la lecture en
+  /// Lit [texte] avec la voix de l'application pendant que Riko parle. Renvoie la durée de la lecture en
   /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation.
   Future<double> lire(String texte, {String? clip}) async {
     final duree = Voix.estimation(texte);
@@ -33,7 +33,7 @@ mixin RenardeauQuiParle on ControleurScene {
     return reelle ?? duree;
   }
 
-  /// Après une pause : Renardeau reprend la parole où la voix en est ; [reste] secondes si elle ne le dit pas.
+  /// Après une pause : Riko reprend la parole où la voix en est ; [reste] secondes si elle ne le dit pas.
   Future<void> reprendre(double reste) async {
     if (await _suivreLaVoix() == null) parler(reste);
   }
@@ -51,17 +51,17 @@ mixin RenardeauQuiParle on ControleurScene {
   void presenter(String? geste) => envoyer('presenter', [geste]);
 }
 
-/// Pilote de la scène 3D de Renardeau (jeux-src/scene-renardeau.js). Les commandes envoyées avant que la scène
+/// Pilote de la scène 3D de Riko (jeux-src/scene-riko.js). Les commandes envoyées avant que la scène
 /// soit prête sont gardées puis rejouées dans l'ordre : on peut appeler [jouer] ou [parler] tout de suite.
-class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
-  ControleurRenardeau() : super('renardeau');
+class ControleurRiko extends ControleurScene with RikoQuiParle {
+  ControleurRiko() : super('riko');
 
   /// Joue une animation d'origine du modèle ou un geste ajouté ; [boucle] null : la scène choisit (repos et parole en boucle).
   void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
 
   bool _raconte = false;
 
-  /// Renardeau dit tout ce que la voix de l'application lit, d'où que vienne la lecture (voir [Renardeau3D.suitVoix]).
+  /// Riko dit tout ce que la voix de l'application lit, d'où que vienne la lecture (voir [Riko3D.suitVoix]).
   Future<void> suivre() async {
     final v = Voix.instance, texte = v.enCours;
     if (texte == null || v.enPause) {
@@ -70,20 +70,20 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
       return;
     }
     _raconte = true;
-    if (!v.sonne) return parler(Voix.estimation(texte), bouche: RenardeauQuiParle._fermee);
+    if (!v.sonne) return parler(Voix.estimation(texte), bouche: RikoQuiParle._fermee);
     if (await _suivreLaVoix() == null && v.enCours == texte) parler(Voix.estimation(texte));
   }
 
   /// Bravo (réponse juste) ou encouragement, joué une seule fois.
   void reagir(bool juste) => envoyer('reagir', [juste]);
 
-  /// Renardeau tourne la tête vers le doigt : [x] et [y] de -1 à 1 depuis le centre (droite et haut positifs).
+  /// Riko tourne la tête vers le doigt : [x] et [y] de -1 à 1 depuis le centre (droite et haut positifs).
   /// Sans effet tant que la scène n'est pas prête (un ancien geste n'est jamais rejoué).
   void regarder(double x, double y) {
     if (pret) envoyer('regarder', [double.parse(x.toStringAsFixed(2)), double.parse(y.toStringAsFixed(2))]);
   }
 
-  /// L'enfant touche Renardeau : sa queue remue et, au repos, il répond par un geste.
+  /// L'enfant touche Riko : sa queue remue et, au repos, il répond par un geste.
   void toucher() {
     if (pret) envoyer('toucher', []);
   }
@@ -104,21 +104,21 @@ class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
       ]);
 }
 
-/// Renardeau en 3D dans une seule WebView persistante : le modèle officiel est chargé une fois, puis les
+/// Riko en 3D dans une seule WebView persistante : le modèle officiel est chargé une fois, puis les
 /// animations s'enchaînent en fondu. Tant que la scène charge, ou si WebGL ou le modèle échouent, l'image
 /// officielle 2D ([pose2d]) est affichée à sa place.
-class SceneRenardeau extends StatelessWidget {
-  const SceneRenardeau({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d, this.perso});
+class SceneRiko extends StatelessWidget {
+  const SceneRiko({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d, this.perso});
 
   /// Le personnage à montrer (prof de la matière) ; null : le guide choisi par l'enfant.
   final String? perso;
-  final ControleurRenardeau controleur;
+  final ControleurRiko controleur;
   final String pose2d;
 
   /// Plein écran (place gardée pour les boutons) plutôt qu'un encadré.
   final bool plein;
 
-  /// Renardeau arrive en marchant puis fait coucou.
+  /// Riko arrive en marchant puis fait coucou.
   final bool entree;
 
   /// Hauteur de l'image 2D de repli (par défaut : toute la place disponible).
@@ -138,17 +138,17 @@ class SceneRenardeau extends StatelessWidget {
           controleur: controleur,
           adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree, perso: perso ?? guide),
           repli: LayoutBuilder(
-            builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, perso: perso, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
+            builder: (context, c) => Center(child: Flotte(child: Riko(pose2d, perso: perso, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
           ),
         ),
       );
 }
 
-/// Observe le doigt sans prendre le geste (les boutons et le défilement marchent comme avant) : Renardeau le suit
+/// Observe le doigt sans prendre le geste (les boutons et le défilement marchent comme avant) : Riko le suit
 /// du regard, et réagit à une touche brève et immobile.
 class _SuitLeDoigt extends StatefulWidget {
   const _SuitLeDoigt({required this.controleur, required this.child});
-  final ControleurRenardeau controleur;
+  final ControleurRiko controleur;
   final Widget child;
   @override
   State<_SuitLeDoigt> createState() => _SuitLeDoigtState();
@@ -190,7 +190,7 @@ class _SuitLeDoigtState extends State<_SuitLeDoigt> {
 class _SuitLaTenue extends StatefulWidget {
   const _SuitLaTenue({required this.perso, required this.controleur, required this.child});
   final String perso;
-  final ControleurRenardeau controleur;
+  final ControleurRiko controleur;
   final Widget child;
 
   @override

@@ -15,7 +15,7 @@ shutil.copytree(SRC + '/fonts', R + 'fonts')
 s = tutoie(open(SRC + '/sdk.js', encoding='utf-8').read())
 i, j = s.index('    debut: function (slug) {'), s.index("  /* ---------- Outils de dessin")
 s = s[:i] + "    debut: function () {}, fin: function () { return Promise.resolve(null); } // rien ne quitte le téléphone\n  };\n\n" + s[j:]
-s = s.replace("try { if (window.parent && window.parent !== window) window.parent.postMessage(m, '*'); } catch (e) {}", "try { if (window.Renardeau) window.Renardeau.postMessage(JSON.stringify(m)); } catch (e) {}")
+s = s.replace("try { if (window.parent && window.parent !== window) window.parent.postMessage(m, '*'); } catch (e) {}", "try { if (window.Riko) window.Riko.postMessage(JSON.stringify(m)); } catch (e) {}")
 s = re.sub(r"\n\s*try \{ if \(window\.FeuGameHost.*", '', s)
 s = s.replace("if (q.get('retour')) { try { window.top.location.href = q.get('retour'); } catch (e) { location.href = q.get('retour'); } } else moi.accueil();", '').replace('Voir les autres jeux', 'Retour à la cantine')
 s = s.replace("p.accueil(); requestAnimationFrame(p._boucle);", "p.accueil(); window.dormir = function (dort) { if (dort) p.pause(); }; requestAnimationFrame(p._boucle);")

@@ -1,6 +1,6 @@
 // jeux/emotions-amis.js
 // Jeu — La météo des émotions (EMC, après la leçon 237 « Joie, peur, colère, tristesse »).
-// Un animal ami entre sur le tapis. Renardeau raconte ce qui lui arrive, et l'animal bouge.
+// Un animal ami entre sur le tapis. Riko raconte ce qui lui arrive, et l'animal bouge.
 // L'enfant touche l'émotion : joie (soleil), tristesse (pluie), colère (orage) ou peur (brouillard).
 // La météo de l'émotion apparaît ensuite au-dessus de l'animal, dessinée en code avec des formes simples.
 // 8 manches, pas de chrono, pas de vies. Une erreur est toujours expliquée, avec douceur.
@@ -69,7 +69,7 @@ export default {
       const m=new THREE.Mesh(new THREE.SphereGeometry(.35,16,10),new THREE.MeshLambertMaterial({color:c}));m.scale.set(1,.26,.85);m.position.set(x,.16,z);scene.add(m);coussins.push(m);
     }
 
-    // Renardeau à gauche, tourné vers son ami
+    // Riko à gauche, tourné vers son ami
     renard.groupe.position.set(-0.95, 0, 0.4);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.35;

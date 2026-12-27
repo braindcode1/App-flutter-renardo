@@ -2,10 +2,10 @@
 // Dans un atelier, trois grandes tables portent chacune une maquette : la Mésopotamie (le Tigre et l'Euphrate), l'Égypte
 // (le Nil), la Grèce (la mer Égée). Huit objets arrivent un à un sur un tapis roulant ; l'enfant touche la bonne table
 // (ou le gros bouton). Bonne réponse : l'objet s'illumine et va remplir la table. Erreur : l'objet revient doucement
-// sur le tapis et Renardeau donne un indice. Dernière manche : remettre trois évènements dans l'ordre.
+// sur le tapis et Riko donne un indice. Dernière manche : remettre trois évènements dans l'ordre.
 // Faits utilisés : uniquement ceux du programme (BO n° 22 du 28 mai 2026) fournis avec la mission.
 // Images de l'application : /images/ecriture-*.webp (couleur de secours si elles manquent). Tout le reste est dessiné en code.
-// Aucun personnage dessiné : Renardeau est le seul. Pas de chronomètre.
+// Aucun personnage dessiné : Riko est le seul. Pas de chronomètre.
 
 import { textureSol, enseigne } from '../decor-studio.js';
 
@@ -224,12 +224,12 @@ export default {
     }
     let vitesseTapis = 0;
 
-    // ---------- Renardeau, à droite du tapis
+    // ---------- Riko, à droite du tapis
     renard.groupe.position.set(2.05, 0, 3.35);
     renard.groupe.rotation.y = -0.45;
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
-    // la plume, compagne de Renardeau à l'atelier des scribes (on peut la toucher)
+    // la plume, compagne de Riko à l'atelier des scribes (on peut la toucher)
     const ami = await api.objet('plume', { taille: 1.0, position: [0.8, 0, 4.3], tourne: -0.2, toucher: true });
 
     // ---------- les cartes-objets : illustration carrée et nom en dessous

@@ -123,7 +123,7 @@ class FeuilleKit extends StatelessWidget {
                 top: 7 * _u,
                 height: 13 * _u,
                 child: Row(children: [
-                  const Renardeau('tete', hauteur: 50),
+                  const Riko('tete', hauteur: 50),
                   const SizedBox(width: 10),
                   Expanded(child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(titre, style: titreCarte.copyWith(fontSize: 27)))),
                   const SizedBox(width: 14),
@@ -203,7 +203,7 @@ class ModeEmploi extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(width: 12),
-                const Renardeau('eleve-marche', hauteur: 230),
+                const Riko('eleve-marche', hauteur: 230),
               ]),
             ),
             const SizedBox(height: 12),
@@ -752,10 +752,10 @@ List<FeuilleKit> _oie(Kit k) {
       titre: '${k.titre} : le plateau',
       page: k.modele == 'parcours' ? '1 / 3' : '1 / 2',
       legende: false,
-      images: const ['assets/kits/decor-parcours.webp', 'assets/renardeau/renardeau-eleve-trophee.webp'],
+      images: const ['assets/kits/decor-parcours.webp', 'assets/riko/riko-eleve-trophee.webp'],
       dessous: [
         _image('assets/kits/decor-parcours.webp', const Rect.fromLTWH(8, 24, 194, 262), forme: Path()..addRRect(RRect.fromRectAndRadius(const Rect.fromLTWH(8, 24, 194, 262), const Radius.circular(8))), voile: .25),
-        Positioned(right: 14 * _u, top: 26 * _u, child: const Renardeau('eleve-trophee', hauteur: 21 * _u)),
+        Positioned(right: 14 * _u, top: 26 * _u, child: const Riko('eleve-trophee', hauteur: 21 * _u)),
       ],
       dessin: (p) {
         final route = Path()..moveTo(place(0).dx, place(0).dy);

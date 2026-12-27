@@ -625,7 +625,7 @@ class _Bientot extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(20, 28, 20, 12),
         child: Column(children: [
-          Image.asset('assets/renardeau/renardeau-eleve-marche.webp', height: 150),
+          Image.asset('assets/riko/riko-eleve-marche.webp', height: 150),
           const SizedBox(height: 10),
           Text(reseaux.publications.isEmpty ? 'Tout s\'ouvre ${reseaux.prochain == null ? 'bientôt' : Publication.enToutesLettres(reseaux.prochain!.date)}, à 7 h !' : 'Pas encore de vidéo ici. Reviens bientôt !', textAlign: TextAlign.center, style: _gras.copyWith(fontSize: 21)),
           if (reseaux.publications.isEmpty) const BoutonVideoPresentation(),
@@ -827,7 +827,7 @@ class CarteRiko extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final (etiquette, clair, fonce) = _styles[liste] ?? _styles['jeu']!;
-    final ami = ferme != null ? 'assets/renardeau/renardeau-eleve-marche.webp' : 'assets/profs/${_amis[numero.abs() % _amis.length]}.webp';
+    final ami = ferme != null ? 'assets/riko/riko-eleve-marche.webp' : 'assets/profs/${_amis[numero.abs() % _amis.length]}.webp';
     final perso = Image.asset(ami, fit: BoxFit.contain, alignment: Alignment.bottomCenter, excludeFromSemantics: true);
     return CustomPaint(
       painter: _Rayons(clair, fonce),

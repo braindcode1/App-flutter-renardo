@@ -1,16 +1,16 @@
 import { direEs, boutonEcoute, APRES } from './langues.js';
 // planches.js — déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières
 // (espagnol, sciences, EMC, arts, technologie). Comme anglais.js pour les jeux d'anglais : chaque jeu garde son
-// décor et ses manches, et ce fichier gère le tableau, les planches, Renardeau, les explications et la fin.
+// décor et ses manches, et ce fichier gère le tableau, les planches, Riko, les explications et la fin.
 //
-// Mise en page (téléphone debout) : le tableau d'images en haut (y ≈ 3,6), Renardeau à gauche sur son estrade,
+// Mise en page (téléphone debout) : le tableau d'images en haut (y ≈ 3,6), Riko à gauche sur son estrade,
 // les planches de réponse devant (z = 5). Trois réponses : trois planches l'une sous l'autre ; quatre : deux
 // colonnes. Il n'y a ni chrono ni vies : une erreur est toujours expliquée, puis on passe à la suite.
 //
 // Manche : {
 //   dessin(g, l, h)   dessine l'image du tableau (canvas 2D, 640 × 400) ; facultatif,
 //   question          la question écrite (cartouche du haut),
-//   dire              ce que Renardeau lit (sinon la question),
+//   dire              ce que Riko lit (sinon la question),
 //   choix             2 à 4 textes de planches,
 //   bon               rang de la bonne réponse dans `choix`,
 //   explication       phrase dite après la réponse (juste ou non),
@@ -21,7 +21,7 @@ const POLICE = '"Nunito", "Trebuchet MS", Arial, sans-serif';
 const PZ = 5.0;
 const Y3 = [1.72, 1.08, 0.44];
 const C4 = [[-0.79, 1.5], [0.79, 1.5], [-0.79, 0.82], [0.79, 0.82]];
-/** Dessus de la colline, et place d'un compagnon (objet ou animal) à côté de Renardeau. */
+/** Dessus de la colline, et place d'un compagnon (objet ou animal) à côté de Riko. */
 export const HAUT = 2.0;
 export const PLACE = [0.9, HAUT, 3.0];
 export const TL = 640, TH = 400;
@@ -67,7 +67,7 @@ function texture(THREE, c) {
   return tex;
 }
 
-/** Prépare la scène commune : clairière, estrade de Renardeau, tableau. Renvoie de quoi le jeu ajoute son décor. */
+/** Prépare la scène commune : clairière, estrade de Riko, tableau. Renvoie de quoi le jeu ajoute son décor. */
 export function scenePlanches(api, { fond = null, herbe = '#7CC65A', tableau = true } = {}) {
   const { THREE, scene, renard } = api;
   api.foret(false);
@@ -76,7 +76,7 @@ export function scenePlanches(api, { fond = null, herbe = '#7CC65A', tableau = t
   if (fond) scene.background = new THREE.Color(fond);
   const bois = new THREE.MeshLambertMaterial({ color: '#8A5A33' });
 
-  // la colline : Renardeau à gauche, un compagnon (objet, animal, ampoule…) à droite, en PLACE
+  // la colline : Riko à gauche, un compagnon (objet, animal, ampoule…) à droite, en PLACE
   const terre = new THREE.MeshLambertMaterial({ color: '#B98352' });
   const colline = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.25, HAUT, 48),
     [terre, new THREE.MeshLambertMaterial({ color: herbe }), terre]);
@@ -276,7 +276,7 @@ export function partiePlanches(api, o) {
     })();
   };
 
-  // toucher Renardeau fait réentendre la question
+  // toucher Riko fait réentendre la question
   api.touchable(renard.groupe, () => {
     const m = o.manches[manche];
     if (ouvert && m) dire(m);

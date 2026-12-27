@@ -63,5 +63,5 @@ if __name__ == '__main__':
     ecrire('videos-cours.json', lecons)
     ecrire('tutos-jeux.json', tutos)
     print(f"{nl} leçons sur {len(lecons['videos'])}, {len(films)} tutoriels sur {len(tutos['videos'])}")
-    print('leçons encore avec Renardeau :', ' '.join(k for k, v in lecons['videos'].items() if 'prof' not in v))
-    print('tutoriels encore avec Renardeau :', ' '.join(k for k, v in tutos['videos'].items() if not v['chemin'].startswith('https')))
+    print('leçons encore avec Riko :', ' '.join(k for k, v in lecons['videos'].items() if 'prof' not in v))
+    print('tutoriels encore avec Riko :', ' '.join(k for k, v in tutos['videos'].items() if not v['chemin'].startswith('https')))

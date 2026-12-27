@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/widgets/scene_web.dart';
+import 'package:riko/widgets/scene_web.dart';
 
 void main() {
   testWidgets('la scène ne dessine que si son écran et l’application sont actifs', (t) async {

@@ -26,7 +26,7 @@ assert(M.doux < 1.5); assert(M.champion > M.doux); assert(courir('champion', 11,
 { const c = creerCourse(280, 11, { niveau: 'doux', hasard: graine(9) }); c.lancer('pomme', { d: 0, cote: 0 }); let vu = null; for (let i = 0; i < 90 && !vu; i++) vu = c.avancer(1 / 30, { d: 0, cote: 0 }).evenements.find((x) => x.type === 'touche'); assert.equal(vu.objet, 'pomme'); assert.notEqual(vu.qui, 'toi'); assert(c.amis[vu.qui].etourdi > 0); }
 { const c = creerCourse(280, 11, { niveau: 'doux', hasard: graine(9) }); c.miels.push({ de: 0, d: 20, cote: 0, vie: 9, libre: 0 }); const e = c.avancer(1 / 30, { d: 20, cote: 0.2, protege: true }).evenements.find((x) => x.type === 'touche'); assert.deepEqual([e.qui, e.protege], ['toi', true]); }
 for (let p = 1; p <= 4; p++) for (let i = 0; i < 40; i++) assert(OBJETS[tirage(p, graine(p * 100 + i))]);
-assert.deepEqual(classementCoupe([['Renardeau', 'Lapin', 'Ours', 'Loup'], ['Lapin', 'Renardeau', 'Loup', 'Ours']])[0], { nom: 'Renardeau', points: 17 });
+assert.deepEqual(classementCoupe([['Riko', 'Lapin', 'Ours', 'Loup'], ['Lapin', 'Riko', 'Loup', 'Ours']])[0], { nom: 'Riko', points: 17 });
 
 // les vilains : on saute dessus, on les évite, l'étoile les renvoie, la Piquante ne se laisse pas marcher dessus
 const loin = { x: 50, z: 50, air: 0, vy: 0 };

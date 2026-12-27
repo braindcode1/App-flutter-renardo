@@ -1,7 +1,7 @@
 // Jeu — Le collier des accords (CE2, ouvert par l'activité 113 « Les accords dans le groupe nominal »).
 // Une image est montrée une fois (singulier) ou trois fois (pluriel). Le début du groupe nominal est déjà enfilé ;
 // l'enfant complète la chaîne perle par perle (perle : objet officiel « bille ») en choisissant la bonne forme.
-// Erreur : la perle rebondit et Renardeau dit la règle en une phrase. À la fin, la chaîne s'illumine et la voix lit
+// Erreur : la perle rebondit et Riko dit la règle en une phrase. À la fin, la chaîne s'illumine et la voix lit
 // le groupe. Mots écrits en code ; images /images/fr-<nom>.webp ; le fil et la table sont dessinés en code.
 import { decorCollier } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, rebondir, majuscule } from './francais.js';

@@ -10,13 +10,13 @@ import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'livre.dart';
 import 'explorer_ecole.dart';
 
-/// Ce que Renardeau dit en présentant son école (clip → phrase).
+/// Ce que Riko dit en présentant son école (clip → phrase).
 const phrasesEcole = {
   'ecole-intro': "Bienvenue à l'école de Riko ! Et ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
   'ecole-visite': "C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.",
@@ -24,18 +24,18 @@ const phrasesEcole = {
 };
 
 /// « Mon école » : la carte 3D du village scolaire, une salle de classe par matière, avec les résultats de
-/// chaque classe. Toucher une salle : Renardeau y marche, la présente, et sa feuille s'ouvre en bas. Si la 3D
+/// chaque classe. Toucher une salle : Riko y marche, la présente, et sa feuille s'ouvre en bas. Si la 3D
 /// n'est pas disponible (ou pendant son chargement), une grille de cartes 2D donne les mêmes salles : les leçons
 /// restent toujours accessibles.
 ///
-/// Renardeau présente son école à la première ouverture ; le petit drapeau lance la visite, classe par classe. Tout ce
+/// Riko présente son école à la première ouverture ; le petit drapeau lance la visite, classe par classe. Tout ce
 /// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe).
 class MonEcole extends StatefulWidget {
   const MonEcole({super.key, required this.contenu, required this.progres, this.visible = false});
   final Contenu contenu;
   final Progres progres;
 
-  /// L'onglet est à l'écran : Renardeau accueille l'enfant la première fois, et se tait quand on s'en va.
+  /// L'onglet est à l'écran : Riko accueille l'enfant la première fois, et se tait quand on s'en va.
   final bool visible;
 
   @override
@@ -131,7 +131,7 @@ class _MonEcoleState extends State<MonEcole> {
     carte.ensemble();
   }
 
-  /// La première fois : Renardeau, en gros plan, souhaite la bienvenue, puis montre toutes ses classes.
+  /// La première fois : Riko, en gros plan, souhaite la bienvenue, puis montre toutes ses classes.
   Future<void> _accueillir() async {
     if (widget.progres.ecoleVue || !widget.progres.lectureAuto) return;
     unawaited(widget.progres.marquerEcoleVue());
@@ -182,7 +182,7 @@ class _MonEcoleState extends State<MonEcole> {
     _parle = false;
   }
 
-  /// Renardeau présente la salle (enregistrement `salle-<id>`), et sa feuille s'ouvre.
+  /// Riko présente la salle (enregistrement `salle-<id>`), et sa feuille s'ouvre.
   Future<void> _ouvrir(Salle salle, {bool depuisCarte = false}) async {
     final tour = _nouveauTour();
     carte.presenter(null);
@@ -240,7 +240,7 @@ class _MonEcoleState extends State<MonEcole> {
   }
 }
 
-/// Pendant la visite : la classe présentée, ce que Renardeau en dit, et les boutons arrêter, entrer et suivante.
+/// Pendant la visite : la classe présentée, ce que Riko en dit, et les boutons arrêter, entrer et suivante.
 class _BandeauVisite extends StatelessWidget {
   const _BandeauVisite({required this.salle, required this.numero, required this.total, required this.arreter, required this.entrer, required this.suivante, required this.derniere});
   final Salle? salle;
@@ -393,7 +393,7 @@ class _CarteSalle extends StatelessWidget {
         Expanded(
           child: Container(
             decoration: BoxDecoration(color: couleurHex(salle.matiere.clair), borderRadius: BorderRadius.circular(16)),
-            child: Image.asset(Equipe.de(Equipe.presentateur(salle.id, toujours: true)).image, fit: BoxFit.contain, errorBuilder: (_, __, ___) => Renardeau(salle.matiere.pose, hauteur: 90)),
+            child: Image.asset(Equipe.de(Equipe.presentateur(salle.id, toujours: true)).image, fit: BoxFit.contain, errorBuilder: (_, __, ___) => Riko(salle.matiere.pose, hauteur: 90)),
           ),
         ),
         const SizedBox(height: 6),
@@ -424,7 +424,7 @@ class _Barre extends StatelessWidget {
       );
 }
 
-/// Feuille du bas d'une salle : Renardeau, niveau atteint, leçons, étoiles, jeux, note, et « Entrer dans la classe ».
+/// Feuille du bas d'une salle : Riko, niveau atteint, leçons, étoiles, jeux, note, et « Entrer dans la classe ».
 class FeuilleSalle extends StatelessWidget {
   const FeuilleSalle({super.key, required this.salle, required this.contenu, required this.progres});
   final Salle salle;
@@ -452,7 +452,7 @@ class FeuilleSalle extends StatelessWidget {
               Text(s.encouragement, style: const TextStyle(fontWeight: FontWeight.w700)),
             ]),
           ),
-          Renardeau(m.pose, hauteur: 96),
+          Riko(m.pose, hauteur: 96),
         ]),
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [

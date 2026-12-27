@@ -4,9 +4,9 @@
 // L'enfant les range dans le bac « Besoin » ou dans le bac « Envie ». Il peut utiliser les gros boutons, toucher un bac
 // ou glisser le doigt vers la gauche ou la droite.
 // Certaines cartes dépendent de la situation, comme un manteau ou des chaussures. Pour elles, les deux choix sont
-// acceptés, et Renardeau explique pourquoi.
+// acceptés, et Riko explique pourquoi.
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée. Les cartes et les bacs sont dessinés en code ;
-// les seuls modèles sont Renardeau et des objets officiels (pomme, gobelet, bonbon, voiture, bille, crayon).
+// les seuls modèles sont Riko et des objets officiels (pomme, gobelet, bonbon, voiture, bille, crayon).
 
 export const CARTES = [
   // besoins
@@ -118,7 +118,7 @@ export default {
     }
 
     const neutre=new THREE.Group();const tapis=new THREE.Mesh(new THREE.CylinderGeometry(.48,.52,.12,24),mat('#526D7E'));tapis.position.y=.06;neutre.add(tapis);const nLabel=new THREE.Mesh(new THREE.PlaneGeometry(.86,.34),new THREE.MeshBasicMaterial({map:texteTexture('ÇA DÉPEND',{w:384,h:152,fond:'#FFF8EC',couleur:'#526D7E',taille:57,cx:192,largeur:360,maxLignes:1})}));nLabel.position.set(0,.27,.39);neutre.add(nLabel);neutre.position.set(0,0,2);scene.add(neutre);BACS.deux={x:0,couleur:'#526D7E',groupe:neutre};api.touchable(neutre,()=>repondre('deux'));
-    // ---------- Renardeau, entre les deux bacs, un peu en arrière
+    // ---------- Riko, entre les deux bacs, un peu en arrière
     renard.groupe.position.set(0, 0, -1);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -244,7 +244,7 @@ export default {
       {html:'Ça dépend',classe:'bleu texte',action:()=>repondre('deux'),touche:'ArrowDown'},
     ]);
     api.glisser((sens) => { if (sens === 'gauche') repondre('besoin'); else if (sens === 'droite') repondre('envie'); });
-    // toucher Renardeau fait relire la carte
+    // toucher Riko fait relire la carte
     api.touchable(renard.groupe, () => {
       if (ouvert) { api.dire(`${tirage[manche].texte}. Besoin ou envie ?`); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
     });

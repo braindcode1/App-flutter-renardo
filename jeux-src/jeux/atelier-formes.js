@@ -1,10 +1,10 @@
 import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/atelier-formes.js
 // Jeu — L'atelier des formes (arts plastiques, après la leçon 260 « Lignes et formes »).
-// Renardeau décrit un tableau sans sujet précis (« Trois lignes ondulées bleues, en bas »). L'enfant touche le bon
+// Riko décrit un tableau sans sujet précis (« Trois lignes ondulées bleues, en bas »). L'enfant touche le bon
 // dessin parmi 4 gros boutons (droite, courbe, brisée, ondulée, rond, carré, rectangle, triangle). Le bon élément se
 // trace alors sur la toile du chevalet. Au bout de 4 éléments, le tableau est encadré. Deux tableaux, 8 manches.
-// Au 2e tableau, Renardeau décrit sans donner le nom (« une ligne qui fait des pointes »).
+// Au 2e tableau, Riko décrit sans donner le nom (« une ligne qui fait des pointes »).
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée, puis l'enfant réessaie.
 // Chevalet, toile, cadre et dessins : formes simples three.js. Aucun personnage dessiné en code.
 const ID = 'atelier-formes';
@@ -173,13 +173,13 @@ export default {
     ] };
     const PAIRES = [[A, B], [Cc, D]];
     const tableaux = api.melanger(PAIRES[api.hasard(PAIRES.length)]);
-    // 1er tableau : Renardeau donne le nom ; 2e tableau : il décrit sans le nom
+    // 1er tableau : Riko donne le nom ; 2e tableau : il décrit sans le nom
     const sequence = [
       ...api.melanger(tableaux[0].elements).map((e) => ({ e, texte: e.dit })),
       ...api.melanger(tableaux[1].elements).map((e) => ({ e, texte: e.devine })),
     ];
 
-    // ---------- Renardeau et une fleur compagnon
+    // ---------- Riko et une fleur compagnon
     renard.groupe.position.set(-0.8, 0, 2.2);
     renard.groupe.scale.setScalar(0.75);
     renard.groupe.rotation.set(0, 0.2, 0);

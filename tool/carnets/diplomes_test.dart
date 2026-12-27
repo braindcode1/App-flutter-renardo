@@ -7,20 +7,20 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:image/image.dart' as img;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/carnets_pdf.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/carnets_pdf.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Dessine les vrais diplômes de l'application, à remplir au stylo, pour les carnets à imprimer : un par classe et par
@@ -31,7 +31,7 @@ void main() {
   final dossier = Platform.environment['SORTIE'] ?? 'build/carnets/cartes';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -86,7 +86,7 @@ void main() {
     for (final MapEntry(key: nom, value: d) in feuilles.entries) {
       if (File('$dossier/$nom.jpg').existsSync()) continue;
       final k = GlobalKey();
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Material(child: RepaintBoundary(key: k, child: d))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Material(child: RepaintBoundary(key: k, child: d))));
       await t.runAsync(() async {
         for (final e in find.byType(Image).evaluate().toList()) {
           await precacheImage((e.widget as Image).image, e, onError: (_, _) {});

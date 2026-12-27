@@ -201,7 +201,7 @@ export default {
       }
     }
 
-    // ---------- Renardeau et le cochon tirelire
+    // ---------- Riko et le cochon tirelire
     renard.groupe.position.set(-1.3, 0, 1);
     renard.groupe.scale.setScalar(0.72);
     renard.groupe.rotation.set(0, 0.35, 0);

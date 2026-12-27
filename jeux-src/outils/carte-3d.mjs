@@ -1,4 +1,4 @@
-// Générateur des 41 modèles 3D de la carte d'école de Renardeau (10 salles, 25 décors, 6 élèves).
+// Générateur des 41 modèles 3D de la carte d'école de Riko (10 salles, 25 décors, 6 élèves).
 // Copié tel quel depuis le projet Lovable du propriétaire de l'application
 // (projet a400b76c-b486-44e9-9819-91cc9f5ab591, fichier carte-3d/gen-carte.mjs,
 //  commit 46b78d198bb03e745cae749e585fb31f9fd2f857).
@@ -14,7 +14,7 @@ import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeom
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import fs from 'fs';
 
-// RENARDEAU — CARTE 3D DE L'ÉCOLE : salles de classe, décors et élèves.
+// RIKO — CARTE 3D DE L'ÉCOLE : salles de classe, décors et élèves.
 // Même méthode que animaux-3d-v2 et objets-3d : formes simples three.js 0.160, GLTFExporter, GLB autonomes.
 // Avant = +z (porte des salles, visage des élèves). Sol à y = 0, origine au centre du sol.
 globalThis.FileReader = class {

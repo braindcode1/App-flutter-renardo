@@ -161,7 +161,7 @@ export default {
       scene.add(fleche);
     }
 
-    // ---------- Renardeau et une fleur compagne
+    // ---------- Riko et une fleur compagne
     renard.groupe.position.set(0, 0, 3);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

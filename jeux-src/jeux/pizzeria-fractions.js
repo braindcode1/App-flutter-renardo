@@ -4,7 +4,7 @@
 // L'enfant touche des parts pour les choisir (elles se soulèvent), puis appuie sur « Servir ».
 // La réponse est calculée par le code : k parts sur n sont justes si k/n = la fraction commandée
 // (2 parts sur 4 sont donc acceptées pour 1/2). Une erreur est expliquée, l'enfant réessaie ; après
-// deux essais, Renardeau montre la solution. Pas de chrono, pas de vies.
+// deux essais, Riko montre la solution. Pas de chrono, pas de vies.
 // La pizza, la table et le four sont dessinés en code ; les clients sont des animaux officiels.
 
 const ORDRES = [
@@ -65,7 +65,7 @@ export default {
     const mosaique=new THREE.Group();
     for(let i=0;i<10;i++){const a=(i/9-.5)*Math.PI;const m=new THREE.Mesh(new THREE.BoxGeometry(.22,.07,.07),new THREE.MeshLambertMaterial({color:i%2?'#e7d8bd':'#c36e52'}));m.position.set(CX+Math.sin(a)*1.66,.51,CZ+Math.cos(a)*1.66);m.rotation.y=a;mosaique.add(m);}scene.add(mosaique);
 
-    // ---------- Renardeau le pizzaiolo, et deux clients (animaux officiels)
+    // ---------- Riko le pizzaiolo, et deux clients (animaux officiels)
     renard.groupe.position.set(-1.45, 0, -0.9);
     renard.groupe.rotation.set(0, 0.35, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

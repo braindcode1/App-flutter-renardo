@@ -4,7 +4,7 @@
 // ou un nageur fatigué en mer. L'enfant touche le panneau du métier qui peut aider. Chaque métier est écrit et dit au
 // féminin et au masculin. Ensuite, trois manches portent sur les numéros d'urgence (15, 17, 18, 112).
 // Il n'y a ni chrono ni vies. Une erreur est toujours expliquée. Aucun accident n'est montré : les problèmes sont
-// seulement racontés. Les stands, les panneaux et le mur sont dessinés en code. Renardeau et le poussin sont des
+// seulement racontés. Les stands, les panneaux et le mur sont dessinés en code. Riko et le poussin sont des
 // modèles officiels.
 
 const METIERS = {
@@ -166,7 +166,7 @@ export default {
       await api.tween(p.panneau.scale, { y: 1 }, 0.35, 'rebond');
     };
 
-    // ---------- Renardeau et le poussin compagnon
+    // ---------- Riko et le poussin compagnon
     renard.groupe.position.set(0, 0, 3.6);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

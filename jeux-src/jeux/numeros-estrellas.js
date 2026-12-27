@@ -3,7 +3,7 @@ import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.j
 // jeux/numeros-estrellas.js
 // Jeu — Los números : les nombres de 1 à 10 en espagnol (après la leçon 179 « Les nombres de 1 à 10 »).
 // Le mot espagnol est écrit au tableau (« tres »), avec sa prononciation à la française (« tréss »).
-// Renardeau la lit : sa voix est française, donc il lit la prononciation et pas le mot espagnol.
+// Riko la lit : sa voix est française, donc il lit la prononciation et pas le mot espagnol.
 // L'enfant touche le tas qui a autant d'étoiles. Les étoiles sont rangées comme un cadre à dix cases :
 // cinq en haut, cinq en bas. Huit manches, pas de chrono, pas de vies. Une erreur est toujours expliquée.
 // Les étoiles sont l'objet officiel « etoile ». Les panneaux, le mur et le tableau sont des formes simples.

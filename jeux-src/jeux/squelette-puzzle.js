@@ -1,7 +1,7 @@
 // jeux/squelette-puzzle.js
 // Jeu — Le puzzle du squelette (biologie, après la leçon 207 « Le squelette et les muscles »).
 // Un squelette en formes simples, dessiné en code sur un tableau vert. Seule la colonne vertébrale est en place.
-// À chaque manche, Renardeau présente un os (crâne, côtes, bassin, bras, jambe) sur une carte ronde.
+// À chaque manche, Riko présente un os (crâne, côtes, bassin, bras, jambe) sur une carte ronde.
 // L'enfant touche le rond « ? » où il va. Une erreur est expliquée, puis l'os rejoint quand même sa place.
 // Quand un bras est posé, un muscle rouge apparaît et plie le coude : les muscles font bouger les os.
 // Pas de chrono, pas de vies : 7 manches.
@@ -180,7 +180,7 @@ export default {
       api.touchable(m, () => choisir(i));
     });
 
-    // ---------- Renardeau et la carte où il présente l'os
+    // ---------- Riko et la carte où il présente l'os
     renard.groupe.position.set(1.18, 0, 0.5);
     renard.groupe.scale.setScalar(0.72);
     renard.groupe.rotation.y = -0.35;

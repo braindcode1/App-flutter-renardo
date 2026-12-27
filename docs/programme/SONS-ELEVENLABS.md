@@ -17,7 +17,7 @@ Une seule génération par son, sans achat de crédits. Volume aligné sur les a
 
 Utilisés : tous les bruitages d'animaux et d'objets dans le memory des sons, le compte à rebours au départ du karaoké,
 les applaudissements à la fin réussie des jeux de musique, `ambiance-scene` et `ambiance-monde` en fond de cinq jeux du programme.
-- `assets/musique/histoires/` : 56 phrases dites par la voix de Renardeau pour les comptines et les histoires de « La fabrique
+- `assets/musique/histoires/` : 56 phrases dites par la voix de Riko pour les comptines et les histoires de « La fabrique
   à chansons » (textes dans `textes.json`). Les prénoms des cartes ne sont pas dits : ils sont écrits à l'écran.
 
 Pas encore utilisés : `faux-depart` et `ambiance-musique` (non inclus dans l'application).

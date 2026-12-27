@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/version.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/accueil.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/version.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/accueil.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/voix.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

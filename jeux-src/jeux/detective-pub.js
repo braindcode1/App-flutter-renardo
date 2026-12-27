@@ -257,7 +257,7 @@ export default {
       if (mascotteVisible) mascotte?.jouer('Danse');
     };
 
-    // ---------- Renardeau, le détective
+    // ---------- Riko, le détective
     renard.groupe.position.set(-1.15, 0, 3);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, 0.35, 0);

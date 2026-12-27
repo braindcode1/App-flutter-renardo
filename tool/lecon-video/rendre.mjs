@@ -54,7 +54,7 @@ await page.goto('http://lecon.local/');
 const infos = await page.evaluate(() => window.pret);
 console.log(`leçon ${num} : ${infos.total} s, objets 3D : ${infos.objets.join(', ') || 'aucun'}`);
 
-// rendu séquentiel depuis 0 (Renardeau et ses gestes avancent image par image)
+// rendu séquentiel depuis 0 (Riko et ses gestes avancent image par image)
 async function jusqua(t, pas = 1 / ips) {
   let courant = await page.evaluate(() => window.__t || 0);
   while (courant + pas < t) { courant += pas; await page.evaluate((x) => { window.__t = x; window.rendre(x); }, courant); }

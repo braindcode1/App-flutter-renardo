@@ -1,11 +1,11 @@
-// Moteur commun des jeux 3D de Renardeau (three.js, embarqué dans l'application : aucun accès à Internet).
-// Modèles : uniquement les fichiers officiels du projet (renardeau.glb et ses animations, objets fournis,
+// Moteur commun des jeux 3D de Riko (three.js, embarqué dans l'application : aucun accès à Internet).
+// Modèles : uniquement les fichiers officiels du projet (riko.glb et ses animations, objets fournis,
 // animaux et objets animés du propriétaire dans animaux.js).
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { creerCompagnons } from './animaux.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { envoyer, charger, normaliser, vieRenardeau, varier, tempsLisse, veiller, qualiteAuto } from './commun.js';
+import { envoyer, charger, normaliser, vieRiko, varier, tempsLisse, veiller, qualiteAuto } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { creerGestes } from './gestes.js';
 
@@ -64,13 +64,13 @@ const copie = (nom) => { const o = modeles[nom].clone(true); o.userData.nom = no
 const touchables = new Map();
 const animaux = creerCompagnons({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
-// ---------- Renardeau : ses animations d'origine et les gestes ajoutés (gestes.js)
+// ---------- Riko : ses animations d'origine et les gestes ajoutés (gestes.js)
 const renard = { groupe: null, mixer: null, vie: null, gestes: null, actions: {}, courante: null, demande: null };
-async function chargerRenardeau() {
-  const g = await charger('/3d/renardeau.glb');
+async function chargerRiko() {
+  const g = await charger('/3d/riko.glb');
   renard.groupe = normaliser(g.scene, 1.7);
   renard.mixer = new THREE.AnimationMixer(g.scene);
-  renard.vie = vieRenardeau(g.scene);
+  renard.vie = vieRiko(g.scene);
   for (const clip of g.animations) renard.actions[clip.name] = renard.mixer.clipAction(clip);
   renard.gestes = creerGestes(g.scene, g.animations.find((c) => c.name === 'Idle_11'));
   const regler = await poserBouche(g.scene);
@@ -319,7 +319,7 @@ export const api = {
   /** foret(true) : herbe + chemin à 3 couloirs + sapins ; foret(false) : clairière sans chemin ni brouillard. */
   foret, defiler,
   chargerObjets, copie,
-  /** Renardeau : api.renard.groupe (THREE.Group, 1,7 m, regarde vers +z = la caméra). */
+  /** Riko : api.renard.groupe (THREE.Group, 1,7 m, regarde vers +z = la caméra). */
   renard, jouer,
   /**
    * Animal compagnon : `const ami = await api.animal('vache', { taille: 0.9, position: [x, 0, z], tourne: 0 })`.
@@ -338,7 +338,7 @@ export const api = {
   /** glisser((sens) => …) : sens = 'gauche' | 'droite' | 'haut' | 'bas'. */
   glisser: (f) => { surGlisser = f; },
   tween, apres, attendre, etinceler,
-  /** Renardeau dit la phrase si elle est enregistrée (sinon « réussi » ou « pas tout à fait ») : toujours l'écrire aussi à l'écran. */
+  /** Riko dit la phrase si elle est enregistrée (sinon « réussi » ou « pas tout à fait ») : toujours l'écrire aussi à l'écran. */
   dire: (texte) => envoyer('dire', { texte }),
   /**
    * Fait entendre un enregistrement en anglais (assets/voix/<nom>.mp3, par exemple 'en-cat').
@@ -383,7 +383,7 @@ export async function lancer(jeux) {
     hud.question(null);
     hud.jauge(null);
     api.config = await fetch('/config.json').then((r) => r.json()).catch(() => ({}));
-    await chargerRenardeau();
+    await chargerRiko();
     const maj = await jeu.creer(api);
     const reserve = await prechauffer();
     $('#chargement').remove();

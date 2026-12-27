@@ -51,7 +51,7 @@ export default {
     await Promise.all([1, 2, 3, 4, 5, 6].map((k) => decor(`aventure/maison-${k}`, 5.4, rues.filter(([i]) => i % 6 === k - 1).flatMap(([, s]) => [[-9.6, s, Math.PI / 2], [10.4, s + 5, -Math.PI / 2]]).filter(([, s]) => libre(s)))));
     await Promise.all([decor('aventure/feuillu-1', 4.2, rues.map(([, s]) => [-6.2, s + 6]).filter(([, s]) => libre(s))), decor('aventure/buisson-1', 1.1, [...rues.map(([, s]) => [6.4, s + 0.5]), [-1.6, RP.s], [1.7, RP.s - 1.4], [0.6, RP.s + 2]])]);
     // ---------- les véhicules : Riko, et les voitures qui passent
-    const moi = new THREE.Group(), corps = new THREE.Group(); moi.add(corps); scene.add(moi); const kart = await modeleOfficiel(THREE, 'circuit/kart-renardeau', 2.3, { emprise: true, rotation: Math.PI }); if (kart) corps.add(kart.groupe);
+    const moi = new THREE.Group(), corps = new THREE.Group(); moi.add(corps); scene.add(moi); const kart = await modeleOfficiel(THREE, 'circuit/kart-riko', 2.3, { emprise: true, rotation: Math.PI }); if (kart) corps.add(kart.groupe);
     corps.add(renard.groupe); renard.groupe.scale.setScalar(0.8); renard.groupe.position.set(0, 0.15, 0.3); renard.groupe.rotation.y = Math.PI; api.jouer('Idle_11');
     const auto = async (f) => { const g = new THREE.Group(), m = await modeleOfficiel(THREE, f, 2.7, { emprise: true, rotation: -Math.PI / 2 }); if (m) g.add(m.groupe); g.visible = false; scene.add(g); return g; }; // rotation : l'avant vers −z
     const [bleue, nuage, feu] = await Promise.all(['aventure/kart-eau', 'aventure/kart-nuage', 'aventure/kart-feu'].map(auto));

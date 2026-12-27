@@ -38,7 +38,7 @@ window.preparerBande = (hauteur) => {
   const k = hauteur / H, sortie = toile2d(Math.round((L - X) * k), hauteur), ctx = sortie.getContext('2d'), peindre = fond(), scene = document.getElementById('scene3d');
   ctx.imageSmoothingQuality = 'high';
   window.bande = (t) => {
-    window.__renardeau.rendre(t);
+    window.__riko.rendre(t);
     ctx.setTransform(k, 0, 0, k, -X * k, 0);
     const ombre = peindre(ctx, t);
     ctx.drawImage(scene, X, 0); ombre();

@@ -1,6 +1,6 @@
 // jeux/perdu-trouve.js
 // Jeu — Si je suis perdu (sécurité, après la leçon 371).
-// Au parc, Renardeau ne voit plus son adulte. À chaque situation, l'enfant choisit le bon réflexe parmi trois
+// Au parc, Riko ne voit plus son adulte. À chaque situation, l'enfant choisit le bon réflexe parmi trois
 // gros boutons : s'arrêter et respirer, demander de l'aide à une personne de confiance, dire son prénom et son nom,
 // ne suivre personne, choisir un point de rendez-vous. Ton rassurant, pas de chrono, pas de vies.
 // Une erreur est toujours expliquée, puis la même situation est reproposée.
@@ -188,7 +188,7 @@ export default {
     banc.rotation.set(0, -0.3, 0);
     scene.add(banc);
 
-    // Renardeau, au milieu de l'allée
+    // Riko, au milieu de l'allée
     renard.groupe.position.set(0, 0, 4);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 

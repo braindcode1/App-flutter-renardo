@@ -205,7 +205,7 @@ class _StoreJeuxState extends State<StoreJeux> {
                     filled: true,
                     fillColor: const Color(0xFFF1F3F7),
                     contentPadding: const EdgeInsets.symmetric(vertical: 13),
-                    prefixIcon: const Padding(padding: EdgeInsets.fromLTRB(10, 5, 6, 5), child: Renardeau('tete', hauteur: 36)),
+                    prefixIcon: const Padding(padding: EdgeInsets.fromLTRB(10, 5, 6, 5), child: Riko('tete', hauteur: 36)),
                     suffixIcon: f.mots.isEmpty
                         ? const Icon(Icons.search_rounded, color: _gris)
                         : IconButton(
@@ -387,7 +387,7 @@ class _StoreJeuxState extends State<StoreJeux> {
   Widget _rien() => const Padding(
         padding: EdgeInsets.all(28),
         child: Column(children: [
-          Renardeau('reflechit', hauteur: 150),
+          Riko('reflechit', hauteur: 150),
           SizedBox(height: 10),
           Text('Je ne trouve rien. Enlève un filtre pour voir plus de jeux.', textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: Couleurs.encre)),
         ]),
@@ -485,7 +485,7 @@ class BandeauCreer extends StatelessWidget {
                   ]),
                 ),
               ),
-              Renardeau('eleve-tablette', hauteur: petit ? 122 : 168),
+              Riko('eleve-tablette', hauteur: petit ? 122 : 168),
             ]),
           ),
         ),
@@ -586,9 +586,9 @@ class RangJeux extends StatelessWidget {
 
 /// L'affiche du jeu en bandeau 16:9.
 class AfficheLarge extends StatelessWidget {
-  const AfficheLarge({super.key, required this.jeu, this.renardeau = false, this.rayon = 20});
+  const AfficheLarge({super.key, required this.jeu, this.riko = false, this.rayon = 20});
   final Jeu jeu;
-  final bool renardeau;
+  final bool riko;
   final double rayon;
   @override
   Widget build(BuildContext context) => ClipRRect(
@@ -599,7 +599,7 @@ class AfficheLarge extends StatelessWidget {
             builder: (context, c) => Stack(fit: StackFit.expand, children: [
               DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(colors: [Color.lerp(jeu.couleur, Colors.white, .5)!, jeu.couleur]))),
               Image.asset(jeu.affiche, fit: BoxFit.cover, excludeFromSemantics: true, errorBuilder: (_, _, _) => Align(alignment: const Alignment(.6, 0), child: Icon(jeu.icone, color: Colors.white, size: c.maxHeight * .55))),
-              if (renardeau) Positioned(left: c.maxWidth * .03, bottom: 0, child: Flotte(amplitude: 4, child: Renardeau(jeu.pose, hauteur: c.maxHeight * .72))),
+              if (riko) Positioned(left: c.maxWidth * .03, bottom: 0, child: Flotte(amplitude: 4, child: Riko(jeu.pose, hauteur: c.maxHeight * .72))),
             ]),
           ),
         ),
@@ -622,7 +622,7 @@ class _ALaUne extends StatelessWidget {
             borderRadius: BorderRadius.circular(20),
             onTap: onTap,
             child: Column(children: [
-              AfficheLarge(jeu: jeu, renardeau: true),
+              AfficheLarge(jeu: jeu, riko: true),
               const SizedBox(height: 10),
               Row(children: [
                 const SizedBox(width: 4),
@@ -723,7 +723,7 @@ class CarteVideo extends StatelessWidget {
         borderRadius: BorderRadius.circular(18),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Stack(children: [
-            AfficheLarge(jeu: jeu, renardeau: true, rayon: petite ? 16 : 0),
+            AfficheLarge(jeu: jeu, riko: true, rayon: petite ? 16 : 0),
             Positioned.fill(child: Center(child: Container(width: petite ? 50 : 68, height: petite ? 50 : 68, decoration: BoxDecoration(color: Couleurs.orange, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 4), boxShadow: const [BoxShadow(blurRadius: 10, color: Colors.black38)]), child: Icon(Icons.play_arrow_rounded, color: Colors.white, size: petite ? 32 : 44)))),
             if (d != null)
               Positioned(

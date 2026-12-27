@@ -4,24 +4,24 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/album.dart';
-import 'package:renardeau/ecrans/equipe.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/carte_pays.dart';
-import 'package:renardeau/widgets/cartes_a_gagner.dart';
-import 'package:renardeau/widgets/fete.dart';
-import 'package:renardeau/widgets/globe.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/album.dart';
+import 'package:riko/ecrans/equipe.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/carte_pays.dart';
+import 'package:riko/widgets/cartes_a_gagner.dart';
+import 'package:riko/widgets/fete.dart';
+import 'package:riko/widgets/globe.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -29,7 +29,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     Monde.lire(File('assets/data/monde.json').readAsStringSync(), File('assets/data/contours.json').readAsStringSync());
@@ -68,7 +68,7 @@ void main() {
     expect(p.collection, Collection.foret);
   });
 
-  test('étoiles : bronze, argent, or ; diplôme et carte de Renardeau par matière', () async {
+  test('étoiles : bronze, argent, or ; diplôme et carte de Riko par matière', () async {
     final salle = contenu.salles.firstWhere((s) => s.id == 'citoyennete');
     final [n1, n2, n3] = [for (final a in salle.activites) a.num];
     var a = Album(contenu, await avec(['$n1:1', '$n2:2']));
@@ -83,7 +83,7 @@ void main() {
 
   testWidgets('le PDF a un recto et un verso par feuille de neuf cartes, et un diplôme par page', (t) async {
     final a = Album(contenu, await avec([for (var n = 1; n <= 10; n++) '$n:${n % 3 + 1}']));
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: const Scaffold()));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: const Scaffold()));
     final c = t.element(find.byType(Scaffold));
     Uint8List? cartes, diplome, album;
     await t.runAsync(() async {
@@ -91,7 +91,7 @@ void main() {
       if (!c.mounted) return;
       album = await pdfAlbum(c, a, [contenu.salles.first]);
       if (!c.mounted) return;
-      diplome = await pdfDiplomes(c, [FeuilleDiplome(titre: 'École de Renardeau', surnom: 'Léo', texte: 'a gagné 10 cartes.', metal: Metal.or, date: DateTime(2026, 12, 23))]);
+      diplome = await pdfDiplomes(c, [FeuilleDiplome(titre: 'École de Riko', surnom: 'Léo', texte: 'a gagné 10 cartes.', metal: Metal.or, date: DateTime(2026, 12, 23))]);
     });
     int pages(Uint8List p) => RegExp(r'/Type\s*/Page[^s]').allMatches(latin1.decode(p)).length;
     expect(pages(cartes!), 4);
@@ -105,7 +105,7 @@ void main() {
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final p = await avec(['1:3', '34:2']);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)));
     await t.pumpAndSettle();
     expect(find.text('50'), findsOneWidget);
     final liste = find.byType(Scrollable).first;
@@ -126,7 +126,7 @@ void main() {
   testWidgets('finir un quiz donne la carte de la leçon', (t) async {
     final p = await avec([]);
     final a = contenu.activites.firstWhere((a) => a.num == 34);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranQuiz(activite: a, progres: p, couleur: Colors.blue, clair: Colors.white, contenu: contenu)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranQuiz(activite: a, progres: p, couleur: Colors.blue, clair: Colors.white, contenu: contenu)));
     for (var i = 0; i < a.items.length; i++) {
       await t.pumpAndSettle();
       final bon = find.byKey(Key(a.reponses[i] ? 'quiz-vrai' : 'quiz-faux'));
@@ -147,7 +147,7 @@ void main() {
     final salle = contenu.salles.firstWhere((s) => s.id == 'citoyennete');
     final [n1, n2, n3] = [for (final a in salle.activites) a.num];
     final p = await avec(['$n1:3', '$n2:3']);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEquipe(salle: salle, contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranEquipe(salle: salle, contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('equipe-complete')), findsNothing);
     expect(find.text('Capitaine en argent'), findsOneWidget);
@@ -207,7 +207,7 @@ void main() {
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final p = await avec(['1:3']);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)));
     await t.pumpAndSettle();
     Future<void> choisir() async {
       await t.scrollUntilVisible(find.byKey(const Key('continent-Afrique')), 200, scrollable: find.byType(Scrollable).first);
@@ -245,7 +245,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await avec([]);
     final lecon = contenu.activites.first;
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: ListView(children: [
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: ListView(children: [
       CartesAGagner(contenu: contenu, progres: p, lecon: lecon, couleur: Colors.blue),
     ]))));
     await t.pumpAndSettle();
@@ -274,7 +274,7 @@ void main() {
       final p = await avec(['1:$etoiles']);
       bool? choisir;
       Fete fete() => CarteGagnee.fete(contenu: contenu, progres: p, activite: contenu.activites.first, avant: 0, etoiles: etoiles, couleur: Colors.brown, score: (etoiles + 2, 5));
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Builder(builder: (c) => TextButton(onPressed: () async => choisir = await Fete.montrer(c, fete()), child: const Text('fin')))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Builder(builder: (c) => TextButton(onPressed: () async => choisir = await Fete.montrer(c, fete()), child: const Text('fin')))));
       await t.tap(find.text('fin'));
       await t.pumpAndSettle();
       expect(find.byType(Fete), findsNothing, reason: 'animations coupées : pas de fête');
@@ -320,7 +320,7 @@ void main() {
 
   testWidgets('le diplôme se dessine aussi à la taille d\'un téléphone (une ombre trop complexe le figeait)', (t) async {
     final a = Album(contenu, await avec(['1:3']));
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: const Scaffold()));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: const Scaffold()));
     final c = t.element(find.byType(Scaffold));
     await t.runAsync(() async => expect(await dessiner(c, a.grandDiplome, const Size(350, 247.5), echelle: 2.6), isNotEmpty));
   }, timeout: const Timeout(Duration(seconds: 40)));

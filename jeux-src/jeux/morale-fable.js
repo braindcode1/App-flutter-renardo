@@ -181,7 +181,7 @@ export default {
       } catch (e) { /* la table reste vide */ }
     }
 
-    // ---------- Renardeau, conteur sur le côté de la scène
+    // ---------- Riko, conteur sur le côté de la scène
     renard.groupe.position.set(-2.4, SOL, -1.0);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.35, 0);

@@ -65,7 +65,7 @@ class BoutonParcoursJour extends StatelessWidget {
                 padding: const EdgeInsets.all(14),
                 child: Row(
                   children: [
-                    const Renardeau('cartable', hauteur: 90),
+                    const Riko('cartable', hauteur: 90),
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(
@@ -328,7 +328,7 @@ class EcranParcoursJour extends StatelessWidget {
                             ),
                           ),
                           const SizedBox(width: 10),
-                          const Renardeau('eleve-marche', hauteur: 88),
+                          const Riko('eleve-marche', hauteur: 88),
                         ],
                       ),
                     ),
@@ -340,7 +340,7 @@ class EcranParcoursJour extends StatelessWidget {
                       numero: 0,
                       couleur: Couleurs.violet,
                       icone: Icons.psychology_rounded,
-                      image: 'assets/renardeau/renardeau-reflechit.webp',
+                      image: 'assets/riko/riko-reflechit.webp',
                       titre: 'Je réveille ma mémoire',
                       detail: questions.isEmpty
                           ? 'Tes souvenirs d’aujourd’hui sont revus.'

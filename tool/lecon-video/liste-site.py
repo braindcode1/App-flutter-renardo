@@ -17,7 +17,7 @@ if not site.startswith('https://'):
 
 
 def lire(l):
-    with urllib.request.urlopen(urllib.request.Request(site + l['video'], headers={'User-Agent': 'Renardeau-outils/1.0'}), timeout=60) as r:
+    with urllib.request.urlopen(urllib.request.Request(site + l['video'], headers={'User-Agent': 'Riko-outils/1.0'}), timeout=60) as r:
         if r.headers.get_content_type() != 'video/mp4':
             sys.exit(f"leçon {l['num']} : ce n'est pas une vidéo MP4")
         d = r.read()

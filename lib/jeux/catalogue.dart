@@ -23,8 +23,8 @@ class Jeu {
   /// « Je crée mon jeu avec l'IA » (sinon le jeu s'ouvre au [seuil]).
   final int? activite;
 
-  /// Affiche du jeu (image carrée, tiers inférieur gauche laissé libre pour Renardeau), déduite de l'id. Si elle
-  /// manque, l'application et le circuit dessinent une affiche de repli (couleur du jeu, icône, Renardeau 2D).
+  /// Affiche du jeu (image carrée, tiers inférieur gauche laissé libre pour Riko), déduite de l'id. Si elle
+  /// manque, l'application et le circuit dessinent une affiche de repli (couleur du jeu, icône, Riko 2D).
   String get affiche => cheminAffiche(id);
 
   /// Icône du jeu (objet seul, fond transparent) ; si elle manque, [icone] sur la couleur du jeu.

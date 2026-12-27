@@ -3,20 +3,20 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/video_lecon.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/video_lecon.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Maquettes : captures des vrais écrans, avec les vraies polices et une
-/// progression d'exemple. Renardeau y apparaît avec son image officielle 2D
+/// progression d'exemple. Riko y apparaît avec son image officielle 2D
 /// (la 3D tourne dans une WebView, absente des tests) ; les captures des jeux
 /// 3D sont faites dans un vrai navigateur (jeux-src/test-navigateur.js).
 /// flutter test tool/captures_test.dart --update-goldens  → captures/*.png
@@ -26,7 +26,7 @@ void main() {
   setUpAll(() async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     for (final (famille, fichiers) in const [
@@ -83,17 +83,17 @@ void main() {
     await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../captures/$nom.png'));
   }
 
-  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: home);
+  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: home);
 
   testWidgets('01-bienvenue', (t) async {
     final p = await progres(avance: false);
-    await capturer(t, '01-bienvenue', RenardeauApp(contenu: contenu, progres: p));
+    await capturer(t, '01-bienvenue', RikoApp(contenu: contenu, progres: p));
   });
   testWidgets('02-tutoriel', (t) async {
     final p = await progres(avance: false);
     await p.marquerAccueilVu();
     await p.demanderVisite();
-    await capturer(t, '02-tutoriel', RenardeauApp(contenu: contenu, progres: p), avant: () async {
+    await capturer(t, '02-tutoriel', RikoApp(contenu: contenu, progres: p), avant: () async {
       for (var i = 0; i < 3; i++) {
         await t.tap(find.byKey(const Key('visite-suivant')));
         await t.pumpAndSettle();
@@ -103,12 +103,12 @@ void main() {
   for (final (nom, onglet, hauteur) in const [('03-accueil', 0, 3300.0), ('04-activites', 1, 2340.0), ('05-jeux', 2, 2340.0), ('08-ma-classe', 3, 2340.0), ('09-parents', 4, 2340.0)]) {
     testWidgets(nom, (t) async {
       final p = await progres();
-      await capturer(t, nom, RenardeauApp(contenu: contenu, progres: p, ongletInitial: onglet), hauteur: hauteur);
+      await capturer(t, nom, RikoApp(contenu: contenu, progres: p, ongletInitial: onglet), hauteur: hauteur);
     });
   }
   testWidgets('10-jeu-presente', (t) async {
     final p = await progres();
-    await capturer(t, '10-jeu-presente', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () async {
+    await capturer(t, '10-jeu-presente', RikoApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () async {
       await t.tap(find.byKey(const Key('vers-circuit')));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('jeu-course')));

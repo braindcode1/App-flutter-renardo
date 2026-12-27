@@ -6,19 +6,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/parcours_jour.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/parcours_jour.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Rend l'interface Flutter réelle à la taille d'un téléphone (pas une maquette).
@@ -28,7 +28,7 @@ void main() {
   setUpAll(() async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     contenu = Contenu.depuisJson(
       File('assets/data/ia-enfants.json').readAsStringSync(),
@@ -101,7 +101,7 @@ void main() {
       await t.pumpWidget(
         RepaintBoundary(
           key: capture,
-          child: RenardeauApp(contenu: contenu, progres: p, ongletInitial: 0),
+          child: RikoApp(contenu: contenu, progres: p, ongletInitial: 0),
         ),
       );
       Future<void> enregistrer(String nom) async {

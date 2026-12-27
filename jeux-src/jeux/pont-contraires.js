@@ -2,10 +2,10 @@
 // Jeu — Le pont des contraires (français, leçon 104 « Les contraires et les familles de mots »).
 // Une rivière coule vers l'enfant. Un mot est écrit sur le panneau de la rive gauche ; trois planches flottent
 // sur l'eau. L'enfant touche la planche qui porte le contraire du mot : elle vole se poser sur le pont et
-// Renardeau avance d'un pas. Les pièges sont des mots de la même famille (« colle »), des mots avec « re »
+// Riko avance d'un pas. Les pièges sont des mots de la même famille (« colle »), des mots avec « re »
 // (« recoller », c'est coller encore) ou les contraires d'un autre mot. Une erreur est expliquée, puis l'enfant
 // réessaie. Pas de chrono, pas de vies. Le score compte les planches trouvées du premier coup.
-// Décor dessiné en code (eau, planches, panneau, poteaux) ; modèles : Renardeau et le canard officiel.
+// Décor dessiné en code (eau, planches, panneau, poteaux) ; modèles : Riko et le canard officiel.
 
 // t : 're' (re = encore), 'famille' (même famille), 'pareil' (veut presque dire la même chose),
 // 'autre' (contraire d'un autre mot, donné dans `de`).
@@ -140,7 +140,7 @@ export default {
       scene.add(pied);
     }
 
-    // ---------- Renardeau sur la rive gauche, le canard sur l'eau
+    // ---------- Riko sur la rive gauche, le canard sur l'eau
     renard.groupe.position.set(-3.0, 0, Z_PONT);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -193,7 +193,7 @@ export default {
       api.tween(q.g.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.5, 'entreeSortie').then(() => { scene.remove(q.g); q.tex.dispose(); });
     };
 
-    /** Renardeau marche jusqu'à x (de profil), puis se retourne vers l'enfant. */
+    /** Riko marche jusqu'à x (de profil), puis se retourne vers l'enfant. */
     async function marcher(x, y) {
       const g = renard.groupe;
       const dx = x - g.position.x;

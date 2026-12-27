@@ -6,21 +6,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/fin_du_jeu.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/fin_du_jeu.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Filme la fin du jeu, image par image : tool/fin_video.sh (24 images par seconde, FORMAT=9x16 ou 16x9).
@@ -29,7 +29,7 @@ void main() {
   final dossier = Platform.environment['SORTIE'] ?? 'build/fin.rgba';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -76,7 +76,7 @@ void main() {
       ..devicePixelRatio = large ? 1.5 : 2.25;
     addTearDown(t.view.reset);
     final fin = FinDuJeu.de(Album(contenu, await progres()));
-    Widget page(Widget w) => RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w));
+    Widget page(Widget w) => RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: w));
     // les images d'abord, pour qu'aucune ne manque au début
     await t.pumpWidget(page(const Scaffold()));
     await t.runAsync(() async {

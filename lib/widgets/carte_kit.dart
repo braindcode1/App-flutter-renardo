@@ -91,7 +91,7 @@ class VersoKit extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
         child: Column(children: [
           Row(children: [
-            const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau('tete', hauteur: 48))),
+            const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Riko('tete', hauteur: 48))),
             const SizedBox(width: 8),
             Expanded(child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(kit.titre, style: titreCarte.copyWith(fontSize: 21, color: Colors.white)))),
           ]),
@@ -157,7 +157,7 @@ class VersoJeu extends StatelessWidget {
         fond: jeu.couleur,
         child: Stack(alignment: Alignment.center, children: [
           Icon(jeu.icone, size: 230, color: Colors.white12),
-          Container(width: 150, height: 150, padding: const EdgeInsets.all(6), decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or)), child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau('tete', hauteur: 138)))),
+          Container(width: 150, height: 150, padding: const EdgeInsets.all(6), decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or)), child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Riko('tete', hauteur: 138)))),
         ]),
       );
 }
@@ -229,7 +229,7 @@ class PageAlbumKits extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(36, 34, 36, 26),
           child: Column(children: [
             Row(children: [
-              const Renardeau('eleve-trophee', hauteur: 150),
+              const Riko('eleve-trophee', hauteur: 150),
               const SizedBox(width: 20),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

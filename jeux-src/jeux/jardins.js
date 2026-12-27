@@ -1,4 +1,4 @@
-// Jeu — Les jardins du roi (histoire, CM1) : Renardeau se promène dans des jardins à la française, avec le château
+// Jeu — Les jardins du roi (histoire, CM1) : Riko se promène dans des jardins à la française, avec le château
 // de Versailles au fond. Aux carrefours, l'enfant choisit une allée (gauche / tout droit / droite). Trois emblèmes sont
 // cachés (salamandre de François Ier, parchemin de l'édit de Nantes d'Henri IV, Soleil de Louis XIV) : chacun ouvre
 // une question. Les allées forment une grille sans cul-de-sac ; une flèche dorée aide l'enfant s'il tourne en rond.
@@ -140,7 +140,7 @@ export default {
         scene.add(c);
       }
     }
-    // bosquets d'arbres ronds autour des jardins (on les voit quand Renardeau tourne)
+    // bosquets d'arbres ronds autour des jardins (on les voit quand Riko tourne)
     const tronc = new THREE.CylinderGeometry(0.18, 0.24, 1.4, 8);
     const houppe = new THREE.SphereGeometry(1.25, 12, 10);
     const verts = ['#2E8B57', '#3AA565', '#1F5B45'];
@@ -248,14 +248,14 @@ export default {
     fleche.visible = false;
     scene.add(fleche);
 
-    // ---------- Renardeau
+    // ---------- Riko
     let noeud = [...depart], cap = 0, lacet = Math.PI;
     const lacetDe = (k) => Math.atan2(VECT[k][0], VECT[k][1]);
     renard.groupe.position.set(XS[noeud[0]], 0, ZS[noeud[1]]);
     renard.groupe.rotation.y = lacet;
     api.jouer('Wave_One_Hand');
 
-    // caméra derrière Renardeau, qui suit son regard
+    // caméra derrière Riko, qui suit son regard
     const vue = { recul: 6.4, haut: 4.3, avant: 5, cibleY: 0.6 };
     const vueChateau = { recul: 6.4, haut: 3.8, avant: 8, cibleY: 2.5 };
     let vueCible = vue;
@@ -319,7 +319,7 @@ export default {
       fleche.visible = aide;
       if (aide) {
         const k = (cap + SENS[conseil]) % 4;
-        // tout droit, la flèche est posée plus loin pour ne pas être cachée par Renardeau
+        // tout droit, la flèche est posée plus loin pour ne pas être cachée par Riko
         const loin = conseil === 1 ? 4.3 : 2.1;
         fleche.position.set(XS[noeud[0]] + VECT[k][0] * loin, 0.06, ZS[noeud[1]] + VECT[k][1] * loin);
         fleche.rotation.set(-Math.PI / 2, 0, lacetDe(k) + Math.PI);
@@ -347,7 +347,7 @@ export default {
       pub();
       fleche.visible = false;
       cap = (cap + SENS[i]) % 4;
-      // Renardeau se tourne, puis marche jusqu'au carrefour suivant
+      // Riko se tourne, puis marche jusqu'au carrefour suivant
       let cible = lacetDe(cap), dep = renard.groupe.rotation.y;
       while (cible - dep > Math.PI) cible -= 2 * Math.PI;
       while (cible - dep < -Math.PI) cible += 2 * Math.PI;
@@ -445,7 +445,7 @@ export default {
       pub();
       api.boutons([]);
       hud.consigne('Regarde le château, au bout des jardins !');
-      // Renardeau se tourne vers le château
+      // Riko se tourne vers le château
       let cible = Math.PI, dep = renard.groupe.rotation.y;
       while (cible - dep > Math.PI) cible -= 2 * Math.PI;
       while (cible - dep < -Math.PI) cible += 2 * Math.PI;

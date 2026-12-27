@@ -58,7 +58,7 @@ class Classes extends StatelessWidget {
             const SizedBox(height: 18),
             Row(
               children: [
-                Renardeau(pose, hauteur: 56),
+                Riko(pose, hauteur: 56),
                 const SizedBox(width: 10),
                 Text(cycle, style: t.headlineSmall!.copyWith(color: couleur)),
               ],
@@ -290,7 +290,7 @@ class Score extends StatelessWidget {
       bord: Couleurs.or,
       child: Row(
         children: [
-          Renardeau(pose, hauteur: 92),
+          Riko(pose, hauteur: 92),
           const SizedBox(width: 10),
           Expanded(
             child: Column(
@@ -417,7 +417,7 @@ class _EcranClasseState extends State<EcranClasse> {
               padding: const EdgeInsets.only(top: 30),
               child: Column(
                 children: [
-                  const Renardeau('reflechit', hauteur: 110),
+                  const Riko('reflechit', hauteur: 110),
                   Text(
                     filtre == 2 ? 'Pas encore de cours fait ici : à toi de jouer !' : 'Bravo, tous les cours sont faits !',
                     style: t.titleMedium,

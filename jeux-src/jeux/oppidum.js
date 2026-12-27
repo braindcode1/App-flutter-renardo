@@ -1,13 +1,13 @@
 // Jeu — Bâtis ta cité : une cité grecque et un oppidum celte s'organisent autour de lieux qui ont chacun un rôle.
 // Niveau 1, Athènes (activité 76) : sur un terrain avec une colline haute, une colline en pente et une plaine, l'enfant
 // touche un panneau-bâtiment (le temple, l'Assemblée, le marché), puis sa place (l'Acropole, la Pnyx, l'agora).
-// Chaque lieu bien placé fait dire son rôle à Renardeau. Puis une question : qui peut voter à l'Assemblée ?
+// Chaque lieu bien placé fait dire son rôle à Riko. Puis une question : qui peut voter à l'Assemblée ?
 // Niveau 2, l'oppidum celte (ouvert par l'activité 77) : sur une colline boisée, l'enfant choisit ce qui protège la ville
 // (le rempart), où vivent les familles (les maisons), où l'on travaille le fer (la forge), puis accueille un chariot
 // d'amphores venu de Massalia. Aucun combat ni siège : le rempart protège, il n'est jamais attaqué.
 // Faits utilisés : uniquement ceux du programme (BO n° 22 du 28 mai 2026) fournis avec la mission.
 // Images de l'application : /images/lieu-*.webp (couleur de secours si elles manquent). Le reste est dessiné en code.
-// Aucun personnage dessiné : Renardeau est le seul (les « silhouettes » de la question du vote sont des cartes écrites).
+// Aucun personnage dessiné : Riko est le seul (les « silhouettes » de la question du vote sont des cartes écrites).
 // api.config.faites (numéros des activités terminées, envoyés par l'application) ouvre le niveau 2 si 77 y figure ;
 // sans cette liste (tests, aperçu), les deux niveaux sont joués.
 
@@ -119,7 +119,7 @@ export default {
     };
     const INCLINE = -0.75; // panneaux et cartes penchés vers l'enfant (la caméra regarde d'en haut)
 
-    // ---------- sol et Renardeau
+    // ---------- sol et Riko
     const gazon=textureSol(THREE,'#a9c46a','#667b42');gazon.repeat.set(12,12);
     const sol = new THREE.Mesh(new THREE.PlaneGeometry(40, 40),new THREE.MeshStandardMaterial({map:gazon,roughness:1}));
     sol.rotation.x = -Math.PI / 2;

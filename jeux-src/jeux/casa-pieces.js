@@ -2,9 +2,9 @@ import { niveau, direEs, boutonEcoute, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/casa-pieces.js
 // Jeu — Mi casa : les pièces de la maison en espagnol (leçon 184).
-// Renardeau emménage. Une maison de poupée ouverte montre quatre pièces, chacune avec son panneau en espagnol :
+// Riko emménage. Une maison de poupée ouverte montre quatre pièces, chacune avec son panneau en espagnol :
 // la cocina (la cuisine), el dormitorio (la chambre), el salón (le salon), el comedor (la salle à manger).
-// À chaque manche, un objet animé officiel (lit, table, tasse, lampe…) apparaît à côté de Renardeau ; l'enfant
+// À chaque manche, un objet animé officiel (lit, table, tasse, lampe…) apparaît à côté de Riko ; l'enfant
 // touche la pièce où le ranger. La réponse, c'est la pièce (dessinée en code) : l'objet animé n'est qu'un compagnon
 // qui part ensuite se ranger. Une erreur est toujours expliquée. Pas de chrono, pas de vies.
 const PIECES = [
@@ -158,7 +158,7 @@ export default {
     });
     const placeDe = (id) => places.find((p) => p.piece.id === id);
 
-    // ---------- Renardeau et son carton de déménagement
+    // ---------- Riko et son carton de déménagement
     renard.groupe.position.set(-1.1, 0, 4.5);
     renard.groupe.rotation.y = 0.35;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Talk_with_Right_Hand_Open' });
@@ -191,7 +191,7 @@ export default {
       };
     };
 
-    /** Fait apparaître l'objet animé à côté de Renardeau ; renvoie ce qu'il a ajouté à la scène (pour le déplacer). */
+    /** Fait apparaître l'objet animé à côté de Riko ; renvoie ce qu'il a ajouté à la scène (pour le déplacer). */
     const sortir = async (o) => {
       const avant = new Set(scene.children);
       ami = null;

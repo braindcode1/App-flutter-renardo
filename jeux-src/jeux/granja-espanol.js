@@ -116,7 +116,7 @@ export default {
     panneau.rotation.y = -0.15;
     scene.add(panneau);
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(-1.25, 0, 1.8);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.y = 0.45;

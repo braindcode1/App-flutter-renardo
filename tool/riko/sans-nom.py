@@ -1,6 +1,6 @@
-"""Retire « Renardeau » des leçons 15, 18 et 22 avant refaire.mjs : python3 tool/riko/sans-nom.py <num>   (et de la leçon 178)
-15 et 18 : « Chez Renardeau, » est coupé (voix et image) et le sous-titre est réécrit. 22 : la scène sur la tenue du renard est retirée.
-178 : « Par exemple : Me llamo Renardeau ! » est coupé, jusqu'au volet de la scène suivante.
+"""Retire « Riko » des leçons 15, 18 et 22 avant refaire.mjs : python3 tool/riko/sans-nom.py <num>   (et de la leçon 178)
+15 et 18 : « Chez Riko, » est coupé (voix et image) et le sous-titre est réécrit. 22 : la scène sur la tenue du renard est retirée.
+178 : « Par exemple : Me llamo Riko ! » est coupé, jusqu'au volet de la scène suivante.
 Entrées : build/riko/avant-<num>.mp4, build/lecon-video/<num>/timeline.json. Sortie : build/riko/coupe-<num>.mp4 et timeline.json à jour.
 """
 import json
@@ -20,7 +20,7 @@ if not origine.exists():
     origine.write_text(tl.read_text())
 T = json.loads(origine.read_text())
 W, H, IPS, SR = 960, 540, 24, 48000
-i, s = next((i, s) for i, s in enumerate(T['scenes']) if any('Renardeau' in m[0] for m in s['mots']))
+i, s = next((i, s) for i, s in enumerate(T['scenes']) if any('Riko' in m[0] for m in s['mots']))
 mots = s['mots']
 if n == '22':
     a, b = s['debut'] - .55, T['scenes'][i + 1]['debut'] - .55

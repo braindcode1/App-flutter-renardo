@@ -1,18 +1,18 @@
-// Scène « Renardeau » : le modèle 3D officiel (assets/3d/renardeau.glb, jamais modifié) en grand, piloté par
+// Scène « Riko » : le modèle 3D officiel (assets/3d/riko.glb, jamais modifié) en grand, piloté par
 // l'application Flutter. Ce n'est pas un jeu : une seule page, chargée une fois, qui enchaîne les animations
 // d'origine et les gestes ajoutés (gestes.js) en fondu sans jamais recharger le modèle.
 //
-// Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
+// Commandes (Flutter → page, par runJavaScript) : window.riko.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
 // .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }), .habiller({ cheveux, pull, tenue, lunettes, porte }).
 // .demo(nom) : la présentation animée autour de lui (demo.js).
-// Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
+// Messages (page → Flutter, canal « Riko ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { demo } from './demo.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, BRAVOS, REPOS } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRiko, boucleImages, qualiteAuto, BRAVOS, REPOS } from './commun.js';
 
 const HAUTEUR = 1.7;
 
@@ -60,9 +60,9 @@ const commandes = {
   demo(nom = null) { void demo(nom); },
   /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
   regarder(x, y) { if (pilote && entreeFinie) pilote.regarder(x, y); },
-  /** L'enfant touche Renardeau : sa queue remue et il répond par un geste. */
+  /** L'enfant touche Riko : sa queue remue et il répond par un geste. */
   toucher() { if (pilote && entreeFinie) pilote.toucher(); },
-  /** Fond : une couleur (#rrggbb) et/ou une image de la leçon (adresse locale /fond/…), floutée derrière Renardeau. */
+  /** Fond : une couleur (#rrggbb) et/ou une image de la leçon (adresse locale /fond/…), floutée derrière Riko. */
   fond({ couleur = null, image = null } = {}) {
     document.body.style.background = couleur || 'transparent';
     const img = $('#image');
@@ -70,9 +70,9 @@ const commandes = {
     if (image && /^\/fond\/[a-z0-9/-]+\.webp$/.test(image)) img.style.backgroundImage = `url(${image})`;
   },
 };
-window.renardeau = commandes;
+window.riko = commandes;
 
-// ---------- cadrage : Renardeau en entier, le plus grand possible, en portrait comme en paysage
+// ---------- cadrage : Riko en entier, le plus grand possible, en portrait comme en paysage
 const cible = new THREE.Vector3();
 const base = new THREE.Vector3();
 function cadrer() {
@@ -80,7 +80,7 @@ function cadrer() {
   renderer.setSize(w, h, false);
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
-  // part de la hauteur occupée par Renardeau ; en plein écran on garde de la place pour la barre du haut et les boutons
+  // part de la hauteur occupée par Riko ; en plein écran on garde de la place pour la barre du haut et les boutons
   const part = plein ? (w < h ? 0.6 : 0.72) : 0.9;
   const largeur = 1.08; // bras écartés et queue : assez large pour les gestes
   const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
@@ -246,7 +246,7 @@ async function demarrer() {
     preparerScene();
     const demande = new URLSearchParams(location.search), perso = demande.get('perso'), lunettes = demande.get('lunettes');
     // un élève arrive avec tout le vestiaire : on montre ou on cache sans le recharger
-    const gltf = await charger(`/3d/renardeau.glb${perso ? `?perso=${perso}${lunettes ? '&tout=1' : ''}` : ''}`);
+    const gltf = await charger(`/3d/riko.glb${perso ? `?perso=${perso}${lunettes ? '&tout=1' : ''}` : ''}`);
     corps = gltf.scene;
     if (lunettes) lumiereDouce();
     if (lunettes) montrer(lunettes === '1', (demande.get('porte') || '').split(',').filter(Boolean));
@@ -254,7 +254,7 @@ async function demarrer() {
     scene.add(groupe);
     preparerConfettis();
     const regler = await poserBouche(gltf.scene);
-    pilote = piloteRenardeau(gltf, { vivant: true });
+    pilote = piloteRiko(gltf, { vivant: true });
     if (regler) pilote.levres = animerBouche(regler);
     boucleImages(renderer, image, 0.05, qualiteAuto(renderer));
     if (entreeFinie) {

@@ -1,9 +1,9 @@
 // jeux/facteur-quartier.js
 // Jeu — Le facteur du quartier (géographie, après la leçon « Le chemin de l'école »).
-// Un plan simple du quartier, vu de dessus. Renardeau porte une lettre de la poste jusqu'à l'école, la mairie ou la
+// Un plan simple du quartier, vu de dessus. Riko porte une lettre de la poste jusqu'à l'école, la mairie ou la
 // boulangerie. À chaque carrefour, l'enfant choisit : à gauche, tout droit ou à droite.
-// Le plan tourne pour que Renardeau marche toujours vers le haut de l'écran : sa gauche est la gauche de l'enfant.
-// Le chemin parcouru est dessiné par une flèche orange, du départ à l'arrivée. À l'arrivée, Renardeau raconte le trajet
+// Le plan tourne pour que Riko marche toujours vers le haut de l'écran : sa gauche est la gauche de l'enfant.
+// Le chemin parcouru est dessiné par une flèche orange, du départ à l'arrivée. À l'arrivée, Riko raconte le trajet
 // dans l'ordre, avec les repères (fontaine, feu, grand arbre, parc, passage piéton).
 // Les bons choix sont calculés par le code (plus court chemin). S'il y a plusieurs chemins aussi courts, ils sont tous
 // acceptés. Pas de chrono, pas de vies. Tout le décor est fait de formes simples three.js.
@@ -242,7 +242,7 @@ export default {
     monde.add(enveloppe);
     let porte = true;
 
-    // Renardeau, sur le plan
+    // Riko, sur le plan
     monde.add(renard.groupe);
     renard.groupe.scale.setScalar(0.55);
     const vue = { a: 0, regard: 0 };
@@ -292,7 +292,7 @@ export default {
       const mieux = Math.min(...couts);
       bons = couts.map((c, k) => (c === mieux ? k : -1)).filter((k) => k >= 0);
     };
-    /** Où est la destination, vue par Renardeau. */
+    /** Où est la destination, vue par Riko. */
     const cote = () => {
       const [cx, cz] = xz(cible.i, cible.j), [x, z] = xz(ici.i, ici.j);
       const dx = cx - x, dz = cz - z, f = DIRS[h], r = DIRS[(h + 1) % 4];
@@ -336,7 +336,7 @@ export default {
       porte = true;
       enveloppe.visible = true;
       if (m > 0) {
-        // Renardeau fait demi-tour pour repartir dans la rue d'où il vient
+        // Riko fait demi-tour pour repartir dans la rue d'où il vient
         h = (h + 2) % 4;
         api.jouer('Walking');
         await api.tween(vue, { a: vue.a + Math.PI }, 0.8, 'entreeSortie');

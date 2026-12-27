@@ -4,16 +4,16 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
-import 'package:renardeau/ecrans/visite.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/onboarding.dart';
+import 'package:riko/ecrans/visite.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// La première ouverture, page par page : `flutter test tool/premiere_test.dart --update-goldens` → build/premiere/.
@@ -73,7 +73,7 @@ void main() {
       addTearDown(() => SceneWeb.rendu = null);
       // ignore: invalid_use_of_visible_for_testing_member
       SharedPreferences.setMockInitialValues({});
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: await Progres.charger()));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: await Progres.charger()));
       Future<void> photo(String nom) async {
         for (var i = 0; i < 2; i++) {
           await t.runAsync(() async {
@@ -83,7 +83,7 @@ void main() {
           });
           await t.pump(const Duration(milliseconds: 500));
         }
-        await expectLater(find.byType(RenardeauApp), matchesGoldenFile('../build/premiere/$taille-$nom.png'));
+        await expectLater(find.byType(RikoApp), matchesGoldenFile('../build/premiere/$taille-$nom.png'));
       }
 
       for (demo = 0; demo <= pagesAccueil.length + pagesAvatar.length;) {

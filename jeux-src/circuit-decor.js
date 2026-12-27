@@ -1,6 +1,6 @@
 // Décor du circuit dessiné en code (formes douces three.js) : c'est le REPLI de chaque modèle de
 // assets/3d/circuit/<nom>.glb tant qu'il n'existe pas. Uniquement des décors et le véhicule : jamais de personnage
-// ni d'animal dessiné en code (Renardeau est toujours le modèle officiel).
+// ni d'animal dessiné en code (Riko est toujours le modèle officiel).
 import * as THREE from 'three';
 
 export const CHARTE = { orange: '#E8731A', vert: '#2E8B57', bleu: '#2864B7', violet: '#7754BC', rouge: '#C0392B', or: '#F2B33D', sapin: '#1F5B45', encre: '#23324A', creme: '#FFF8EC' };
@@ -103,8 +103,8 @@ export function etoilesGagnees(n) {
 /** Éclat d'étoile pour la séquence de présentation. */
 export const texEclat = () => toile(64, 64, (ctx) => etoile(ctx, 32, 32, 28, true));
 
-/** Affiche de repli (l'affiche du jeu manque) : dégradé de la couleur du jeu, Renardeau officiel 2D, titre. */
-export function afficheRepli({ titre, couleur }, renardeau, taille = 512) {
+/** Affiche de repli (l'affiche du jeu manque) : dégradé de la couleur du jeu, Riko officiel 2D, titre. */
+export function afficheRepli({ titre, couleur }, riko, taille = 512) {
   return toile(taille, taille, (ctx, l) => {
     const c = new THREE.Color(couleur);
     const g = ctx.createLinearGradient(0, 0, l, l);
@@ -122,9 +122,9 @@ export function afficheRepli({ titre, couleur }, renardeau, taille = 512) {
     }
     ctx.globalAlpha = 1;
     for (let i = 0; i < 3; i++) etoile(ctx, l * (0.62 + i * 0.12), l * 0.2 + (i % 2) * l * 0.06, l * 0.05, true);
-    if (renardeau?.complete && renardeau.naturalWidth) {
-      const h = l * 0.6, w = (h * renardeau.naturalWidth) / renardeau.naturalHeight;
-      ctx.drawImage(renardeau, l * 0.04, l - h - l * 0.03, w, h);
+    if (riko?.complete && riko.naturalWidth) {
+      const h = l * 0.6, w = (h * riko.naturalWidth) / riko.naturalHeight;
+      ctx.drawImage(riko, l * 0.04, l - h - l * 0.03, w, h);
     }
     ctx.font = `800 ${Math.round(l * 0.085)}px Baloo2, system-ui, sans-serif`;
     ctx.textAlign = 'right';
@@ -433,8 +433,8 @@ function standJeu() {
   return g;
 }
 
-/** Kart dessiné en code (repli de kart-renardeau) : ancre « Siege » pour asseoir Renardeau. */
-function kartRenardeau() {
+/** Kart dessiné en code (repli de kart-riko) : ancre « Siege » pour asseoir Riko. */
+function kartRiko() {
   const g = new THREE.Group();
   g.add(placer(maille(new THREE.BoxGeometry(1.25, 0.5, 2.0), CHARTE.orange, { rugosite: 0.4 }), 0, 0.48, 0));
   const nez = maille(new THREE.CapsuleGeometry(0.42, 0.7, 6, 16), CHARTE.orange, { rugosite: 0.4 });
@@ -442,7 +442,7 @@ function kartRenardeau() {
   nez.scale.set(1.25, 1, 0.8);
   nez.position.set(0, 0.45, 0.85);
   g.add(nez, placer(boite(1.36, 0.18, 0.5, CHARTE.creme), 0, 0.28, 1.25));
-  // flancs hauts : cachent les jambes de Renardeau assis
+  // flancs hauts : cachent les jambes de Riko assis
   for (const s of [-1, 1]) g.add(placer(boite(0.16, 0.55, 1.4, CHARTE.creme), s * 0.6, 0.88, -0.25));
   g.add(placer(boite(1.2, 0.8, 0.16, CHARTE.creme), 0, 0.95, -0.95));
   g.add(placer(boite(1.5, 0.08, 0.4, CHARTE.encre), 0, 1.45, -1.05));
@@ -650,7 +650,7 @@ export const FABRIQUES = {
   'medaille-argent': () => medaille('#cfd6e0'),
   'medaille-bronze': () => medaille('#c98a52'),
   coupe,
-  'kart-renardeau': kartRenardeau,
+  'kart-riko': kartRiko,
   ...Object.fromEntries(Object.entries(REPERES).map(([nom, f]) => [`ile-${nom}`, f])),
 };
 

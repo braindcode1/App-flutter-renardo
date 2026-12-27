@@ -108,7 +108,7 @@ class Parents extends StatelessWidget {
     return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
       children: [
-        // En-tête : Renardeau en famille et le tableau de bord de l'enfant.
+        // En-tête : Riko en famille et le tableau de bord de l'enfant.
         Container(
           decoration: BoxDecoration(
             gradient: const LinearGradient(colors: [Couleurs.sapin, Color(0xFF2E7D5B)], begin: Alignment.topLeft, end: Alignment.bottomRight),
@@ -134,7 +134,7 @@ class Parents extends StatelessWidget {
                       ],
                     ),
                   ),
-                  const Renardeau('famille', hauteur: 92),
+                  const Riko('famille', hauteur: 92),
                 ],
               ),
               const SizedBox(height: 12),

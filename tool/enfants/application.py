@@ -63,7 +63,7 @@ def taches(p,c):
     """La capuche et les épaules : les restes gris de l'ancien col prennent la couleur du pull (pas les cordons, clairs)."""
     from PIL import ImageDraw
     from scipy.ndimage import distance_transform_edt
-    g,B=lire('renardeau-origine.glb'); q=g['meshes'][0]['primitives'][0]; P=acc(g,B,q['attributes']['POSITION'])[:,:3]/32767; U=acc(g,B,q['attributes']['TEXCOORD_0'])/65535; T=acc(g,B,q['indices']).reshape(-1,3).astype(int); im=np.asarray(Image.open(p).convert('RGB')).astype(float); H=len(im); m=Image.new('L',(H,H)); d=ImageDraw.Draw(m)
+    g,B=lire('origine.glb'); q=g['meshes'][0]['primitives'][0]; P=acc(g,B,q['attributes']['POSITION'])[:,:3]/32767; U=acc(g,B,q['attributes']['TEXCOORD_0'])/65535; T=acc(g,B,q['indices']).reshape(-1,3).astype(int); im=np.asarray(Image.open(p).convert('RGB')).astype(float); H=len(im); m=Image.new('L',(H,H)); d=ImageDraw.Draw(m)
     for t in T[(P[T][:,:,1]>-.02).all(1)&(P[T][:,:,1]<.30).all(1)]: d.polygon([tuple(U[i]*H) for i in t],fill=255)
     c=E.hx(c)*255; n=lambda a:a/np.maximum(np.linalg.norm(a,axis=-1,keepdims=True),1); mal=(np.asarray(m)>0)&((n(im)*n(c)).sum(-1)<.965)&(im.max(-1)<150)
     # le dos, là où passait la queue du modèle : la même teinte que le reste du pull

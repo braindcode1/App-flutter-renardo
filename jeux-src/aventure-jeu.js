@@ -1,5 +1,5 @@
 // Le jeu par-dessus le monde : sauter, les petits vilains, les pouvoirs, les objets à lancer, la course contre l'ordinateur
-// et la coupe, l'île de l'enfant et ses décors. `S` (scene-aventure.js) prête le monde, Renardeau, le kart et les effets.
+// et la coupe, l'île de l'enfant et ses décors. `S` (scene-aventure.js) prête le monde, Riko, le kart et les effets.
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { creerVilain, VILAINS, CHEFS, PAR_MONDE } from './aventure-vilains.js';
@@ -15,7 +15,7 @@ const ARC = ['#ff6b6b', '#ffb347', '#ffe35c', '#7fe08a', '#5cb8ff', '#b48cff'];
 const RANG = ['1er', '2e', '3e', '4e'];
 const AMIS = { lapin: 'Lapin', ours: 'Ours', canard: 'Canard', loup: 'Loup', castor: 'Castor', souris: 'Souris' };
 /** Combien de temps dure chaque pouvoir (secondes). */
-const DUREE = { etoile: 9, renardeau: 11, fleur: 25 };
+const DUREE = { etoile: 9, riko: 11, fleur: 25 };
 export const MONDES_COUPE = ['terre', 'feu', 'eau', 'vent', 'air'];
 
 export function creerJeu(S) {
@@ -23,7 +23,7 @@ export function creerJeu(S) {
   Object.assign(joueur, { air: 0, vy: 0, choc: 0 }); Object.assign(kart, { objetTenu: null, bulle: 0, etourdi: 0 });
   const pouvoir = { type: null, reste: 0 };
   let vilains = [], tirs = [], pieges = [], course = null, coupe = null, reglage = { niveau: 'doux', monde: 'terre' }, appui = 0, aura = null, bulle = null, mini = null, ambiance = null, roue = 0;
-  const invincible = () => pouvoir.type === 'etoile' || pouvoir.type === 'renardeau';
+  const invincible = () => pouvoir.type === 'etoile' || pouvoir.type === 'riko';
 
   // ---------------------------------------------------------------- la musique suit ce qui se passe
   function ecouter() {
@@ -36,7 +36,7 @@ export function creerJeu(S) {
   function donner(type) {
     pouvoir.type = type; pouvoir.reste = DUREE[type]; sons.avaler(); S.geste(null);
     if (type === 'etoile') { kart.etoile = DUREE.etoile; S.bandeau('Étoile arc-en-ciel !', 'Rien ne peut t\'arrêter'); }
-    if (type === 'renardeau') { kart.etoile = DUREE.renardeau; S.bandeau('Le petit Riko !', 'Invincible, et les pièces viennent à toi'); if (!mini) { mini = cloner(S.modeleRenardeau()); mini.scale.multiplyScalar(0.34); const m = new THREE.AnimationMixer(mini); m.clipAction(S.animations().find((a) => a.name === 'Running')).play(); mini.userData.mixer = m; } S.scene.add(mini); }
+    if (type === 'riko') { kart.etoile = DUREE.riko; S.bandeau('Le petit Riko !', 'Invincible, et les pièces viennent à toi'); if (!mini) { mini = cloner(S.modeleRiko()); mini.scale.multiplyScalar(0.34); const m = new THREE.AnimationMixer(mini); m.clipAction(S.animations().find((a) => a.name === 'Running')).play(); mini.userData.mixer = m; } S.scene.add(mini); }
     if (type === 'fleur') S.bandeau('Fleur de lumière !', 'Lance des boules de lumière');
     for (const c of ARC) S.eclabousser(joueur.x, joueur.y + 1.2, joueur.z, c, 8); majBoutons();
   }
@@ -48,7 +48,7 @@ export function creerJeu(S) {
     aura.visible = invincible() && !(pouvoir.reste < 2 && Math.floor(t * 8) % 2); aura.position.set(joueur.x, y, joueur.z); aura.scale.setScalar(r + Math.sin(t * 9) * 0.05); aura.material.uniforms.c.value.setHSL((t * 0.7) % 1, 0.95, 0.6);
     kart.bulle = Math.max(0, kart.bulle - dt); bulle.visible = kart.actif && kart.bulle > 0; bulle.position.copy(aura.position); bulle.scale.setScalar(2.05 + Math.sin(t * 3) * 0.05);
     if (invincible() && Math.floor(t * 14) !== roue) { roue = Math.floor(t * 14); S.eclabousser(joueur.x, y, joueur.z, ARC[roue % 6], 2); }
-    if (mini && pouvoir.type === 'renardeau') { const a = t * 1.9; mini.position.set(joueur.x + Math.cos(a) * r * 1.15, joueur.y + (kart.actif ? 0.9 : 0.05) + Math.abs(Math.sin(t * 6)) * 0.12, joueur.z + Math.sin(a) * r * 1.15); mini.rotation.y = -a; mini.userData.mixer.update(dt); }
+    if (mini && pouvoir.type === 'riko') { const a = t * 1.9; mini.position.set(joueur.x + Math.cos(a) * r * 1.15, joueur.y + (kart.actif ? 0.9 : 0.05) + Math.abs(Math.sin(t * 6)) * 0.12, joueur.z + Math.sin(a) * r * 1.15); mini.rotation.y = -a; mini.userData.mixer.update(dt); }
     const j = $('#pouvoir'); j.classList.toggle('la', !!pouvoir.type); if (pouvoir.type) { j.style.setProperty('--r', `${Math.max(0, pouvoir.reste / DUREE[pouvoir.type]) * 360}deg`); if (j.dataset.t !== pouvoir.type) { j.dataset.t = pouvoir.type; j.innerHTML = image(pouvoir.type); } }
   }
 
@@ -110,7 +110,7 @@ export function creerJeu(S) {
   }
   async function utiliser() { // l'objet du kart
     const n = kart.objetTenu; if (!n || S.occupe() || !kart.actif) return; kart.objetTenu = null; majBoutons();
-    if (n === 'bulle') { kart.bulle = 22; sons.bulle(); return; } if (n === 'turbo') { kart.turbo = 2; sons.turbo(); return; } if (n === 'etoile' || n === 'renardeau') return donner(n);
+    if (n === 'bulle') { kart.bulle = 22; sons.bulle(); return; } if (n === 'turbo') { kart.turbo = 2; sons.turbo(); return; } if (n === 'etoile' || n === 'riko') return donner(n);
     if (n === 'pomme') sons.lancer(); else sons.colle();
     if (course?.partie) { course.c.lancer(n, { d: course.d, cote: course.cote }); return; }
     const m = await objet3d(n === 'pomme' ? 'pomme-de-pin' : 'pot-de-miel', n === 'pomme' ? 0.75 : 0.7); S.monde.groupe.add(m); const a = Math.sin(joueur.cap), b = Math.cos(joueur.cap);
@@ -127,7 +127,7 @@ export function creerJeu(S) {
   /** Ce que donne une boîte surprise. */
   function surprise(x, y, z) {
     sons.eclat(); for (const c of ARC) S.eclabousser(x, y, z, c, 7);
-    if (!kart.actif) { const t = ['pieces', 'fleur', 'etoile', 'renardeau'][Math.floor(Math.random() * 4)]; if (t === 'pieces') { S.gagnerPieces(10); S.bandeau('10 pièces !', 'Bonne pioche'); } else donner(t); return; }
+    if (!kart.actif) { const t = ['pieces', 'fleur', 'etoile', 'riko'][Math.floor(Math.random() * 4)]; if (t === 'pieces') { S.gagnerPieces(10); S.bandeau('10 pièces !', 'Bonne pioche'); } else donner(t); return; }
     if (kart.objetTenu) { S.gagnerPieces(3); return; } kart.objetTenu = tirage(course?.partie ? course.place : 0); const o = OBJETS[kart.objetTenu]; if (!course) S.bandeau(o.nom, o.mot); majBoutons();
   }
   function etourdir() { kart.etourdi = 1.3; joueur.vitesse *= 0.2; sons.toucher(); for (const c of ['#ffe35c', '#ffffff']) S.eclabousser(joueur.x, joueur.y + 1.6, joueur.z, c, 10); }
@@ -210,7 +210,7 @@ export function creerJeu(S) {
   }
 
   // ---------------------------------------------------------------- les boutons
-  const image = (n) => ({ pomme: '<img src="/aventure/obj-pomme.webp" alt="">', miel: '<img src="/aventure/obj-miel.webp" alt="">', fleur: '<img src="/aventure/obj-fleur.webp" alt="">', renardeau: '<img src="/renardeau/renardeau-tete.webp" alt="">', etoile: '<svg viewBox="0 0 48 48"><defs><linearGradient id="arc"><stop stop-color="#ff6b6b"/><stop offset=".35" stop-color="#ffe35c"/><stop offset=".65" stop-color="#7fe08a"/><stop offset="1" stop-color="#5cb8ff"/></linearGradient></defs><path d="m24 3 6.500 13.500 14.500 1.700-10.700 10.100L37 43l-13-7.200L11 43l2.700-14.700L3 18.200l14.500-1.700z" fill="url(#arc)" stroke="#fff" stroke-width="2.500"/></svg>', bulle: '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="#8fdcff88" stroke="#fff" stroke-width="3"/><path d="M13 20a12 12 0 0 1 9-8" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>', turbo: '<svg viewBox="0 0 48 48"><path d="M9 8l15 16L9 40V29l6-5-6-5zM24 8l16 16-16 16V29l5-5-5-5z" fill="#ffb02e" stroke="#fff" stroke-width="2.500"/></svg>' }[n] || '');
+  const image = (n) => ({ pomme: '<img src="/aventure/obj-pomme.webp" alt="">', miel: '<img src="/aventure/obj-miel.webp" alt="">', fleur: '<img src="/aventure/obj-fleur.webp" alt="">', riko: '<img src="/riko/riko-tete.webp" alt="">', etoile: '<svg viewBox="0 0 48 48"><defs><linearGradient id="arc"><stop stop-color="#ff6b6b"/><stop offset=".35" stop-color="#ffe35c"/><stop offset=".65" stop-color="#7fe08a"/><stop offset="1" stop-color="#5cb8ff"/></linearGradient></defs><path d="m24 3 6.500 13.500 14.500 1.700-10.700 10.100L37 43l-13-7.200L11 43l2.700-14.700L3 18.200l14.500-1.700z" fill="url(#arc)" stroke="#fff" stroke-width="2.500"/></svg>', bulle: '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="#8fdcff88" stroke="#fff" stroke-width="3"/><path d="M13 20a12 12 0 0 1 9-8" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>', turbo: '<svg viewBox="0 0 48 48"><path d="M9 8l15 16L9 40V29l6-5-6-5zM24 8l16 16-16 16V29l5-5-5-5z" fill="#ffb02e" stroke="#fff" stroke-width="2.500"/></svg>' }[n] || '');
   function majBoutons() {
     const s = $('#sauter'), l = $('#lancer'); s.classList.toggle('kart', kart.actif); s.classList.toggle('vide', kart.actif && !kart.objetTenu); s.dataset.objet = kart.actif ? kart.objetTenu || '' : ''; s.innerHTML = kart.actif ? image(kart.objetTenu) || '<span>?</span>' : '<svg viewBox="0 0 48 48"><path d="M24 5 41 24H31v9H17v-9H7z" fill="#fff"/><path d="M15 41h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>';
     s.setAttribute('aria-label', kart.actif ? (kart.objetTenu ? `Utiliser : ${OBJETS[kart.objetTenu].nom}` : 'Pas encore d\'objet') : 'Sauter'); l.classList.toggle('la', !kart.actif && pouvoir.type === 'fleur'); if (!l.innerHTML) l.innerHTML = image('fleur');
@@ -220,7 +220,7 @@ export function creerJeu(S) {
     peupler, inviter, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
     bouton() { if (kart.actif) void utiliser(); else sauter(); }, lacher,
     vilains: () => vilains.filter((x) => x.v.type !== 'roi').length, vilainProche: () => vilains.filter((x) => x.v.type !== 'roi' && !x.v.parti).map(({ v }) => ({ x: v.x, z: v.z, d: Math.hypot(v.x - joueur.x, v.z - joueur.z) })).sort((a, b) => a.d - b.d)[0] || null,
-    enCourse: () => course, aimant: () => pouvoir.type === 'renardeau', invincible,
+    enCourse: () => course, aimant: () => pouvoir.type === 'riko', invincible,
     etat: () => ({ air: joueur.air, pouvoir: pouvoir.type, objet: kart.objetTenu, bulle: kart.bulle, vilains: vilains.map((x) => ({ type: x.v.type, x: x.v.x, z: x.v.z, parti: x.v.parti > 0 })), course: course && { d: course.d, place: course.place, tour: course.tour, partie: course.partie, L: course.c.L, but: course.c.but }, coupe: coupe && { i: coupe.i } }),
     essai: { tenir(n) { kart.objetTenu = n; majBoutons(); }, avancerCourse(d) { if (course) course.d += d; } },
     maj(dt, t) { majSaut(dt); majVilains(dt, t); majTirs(dt); majPouvoir(dt, t); courir(dt); kart.etourdi = Math.max(0, kart.etourdi - dt); if (Math.floor(t * 3) !== Math.floor((t - dt) * 3) && ambiance !== 'victoire') ecouter(); },

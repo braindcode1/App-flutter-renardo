@@ -214,7 +214,7 @@ class Histoires {
     _demande = DateTime.now();
     final c = client()
       ..connectionTimeout = const Duration(seconds: 10)
-      ..userAgent = 'Renardeau';
+      ..userAgent = 'Riko';
     try {
       final r = await (await c.getUrl(Uri.parse(catalogue))).close().timeout(const Duration(seconds: 10));
       if (r.statusCode != HttpStatus.ok) return;

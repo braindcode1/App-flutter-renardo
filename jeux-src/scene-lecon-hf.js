@@ -1,5 +1,5 @@
-// Renardeau 3D pour une composition HyperFrames (dépôt PrendsTaPart/video) : outil de fabrication des vidéos de leçons,
-// rien n'est embarqué dans l'application. Construit par `npm run build:lecon-hf` → renardeau-lecon.js.
+// Riko 3D pour une composition HyperFrames (dépôt PrendsTaPart/video) : outil de fabrication des vidéos de leçons,
+// rien n'est embarqué dans l'application. Construit par `npm run build:lecon-hf` → riko-lecon.js.
 //
 // HyperFrames rend les images dans le désordre, sur plusieurs processus : la scène doit donner la même image pour un
 // même instant, d'où qu'on vienne. Au chargement, on joue donc toute la leçon une fois, image par image (gestes,
@@ -7,9 +7,9 @@
 // forme du visage ; ensuite, chaque image (événement `hf-seek` de HyperFrames) n'a plus qu'à reposer la pose enregistrée.
 //
 // Page : <canvas id="scene3d">, window.LECON = la timeline de la leçon (jeux-src/outils/lecon-video-preparer.mjs),
-// fichiers assets/3d/renardeau.glb, assets/3d/bouche.json et, facultatifs, assets/objets/<nom>.glb.
+// fichiers assets/3d/riko.glb, assets/3d/bouche.json et, facultatifs, assets/objets/<nom>.glb.
 import * as THREE from 'three';
-import { charger, normaliser, ombreDouce, piloteRenardeau } from './commun.js';
+import { charger, normaliser, ombreDouce, piloteRiko } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 
 const IPS = 30;
@@ -78,12 +78,12 @@ async function preparer() {
   sol.receiveShadow = true;
   scene.add(sol, ombreDouce());
 
-  const gltf = await charger('assets/3d/renardeau.glb');
+  const gltf = await charger('assets/3d/riko.glb');
   const groupe = normaliser(gltf.scene, 1.7);
   groupe.rotation.y = -0.22;
   scene.add(groupe);
   const regler = await poserBouche(gltf.scene, 'assets/3d/bouche.json');
-  const pilote = piloteRenardeau(gltf, { vivant: false });
+  const pilote = piloteRiko(gltf, { vivant: false });
   if (regler) pilote.levres = animerBouche(regler);
   pilote.lancer('Idle_11', true);
 
@@ -104,7 +104,7 @@ async function preparer() {
     } catch { /* objet absent */ }
   }
 
-  // le programme de Renardeau, comme dans la version image par image (scene-lecon.js)
+  // le programme de Riko, comme dans la version image par image (scene-lecon.js)
   const actions = [];
   const ajouter = (t, faire) => actions.push({ t, faire });
   if (scenes[0].entree === 'coucou') ajouter(0.05, () => pilote.lancer('Wave_One_Hand', false));
@@ -155,10 +155,10 @@ async function preparer() {
   }
   window.addEventListener('hf-seek', (e) => rendre(e.detail?.time));
   rendre(window.__hfThreeTime || 0);
-  window.__renardeau = { rendre, images: n, objets: objets.map((o) => o.nom) };
+  window.__riko = { rendre, images: n, objets: objets.map((o) => o.nom) };
 }
 
-preparer().catch((e) => console.error('Renardeau 3D :', e)).finally(() => {
+preparer().catch((e) => console.error('Riko 3D :', e)).finally(() => {
   window.__hfTimelinesBuilding = false;
   window.dispatchEvent(new Event('hf-timelines-built'));
 });

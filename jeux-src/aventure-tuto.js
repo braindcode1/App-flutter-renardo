@@ -1,5 +1,5 @@
 // Les premiers pas : on apprend le joystick, la vue, le saut, le bouton d'action et le kart en les faisant, un geste à la fois.
-// Renardeau explique (voix : assets/voix/, sinon la phrase se lit). Chaque étape attend que l'enfant ait réussi ; on peut passer.
+// Riko explique (voix : assets/voix/, sinon la phrase se lit). Chaque étape attend que l'enfant ait réussi ; on peut passer.
 import { sons, voix, dire } from './circuit-sons.js';
 import { ETAPES, voixTuto } from './aventure-tuto-textes.js';
 import PRETES from './aventure-contes-voix.js';

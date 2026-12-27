@@ -5,9 +5,9 @@ set -euo pipefail
 cd "$(dirname "$0")/../.."; R=$PWD; n=$1; prof=$2; O=$R/build/neuves; h=$O/$n; rm -rf "$h"; mkdir -p "$h"
 if [ -n "${PROJET:-}" ]; then cp -r "$PROJET/$n/." "$h/"; else git archive FETCH_HEAD "projets-riko/$n" | tar -x --strip-components=2 -C "$h"; fi
 mkdir -p "$h"/assets/{3d,fonts,vendor,audio,objets} "$h/renders"
-cat "assets/3d/profs/$prof.bin" assets/3d/profs/gestes.bin > "$h/assets/3d/renardeau.glb"
+cat "assets/3d/profs/$prof.bin" assets/3d/profs/gestes.bin > "$h/assets/3d/riko.glb"
 cp assets/3d/bouche.json "$h/assets/3d/"; cp assets/fonts/{Baloo2-700,Baloo2-800,Nunito-600}.ttf "$h/assets/fonts/"
-cp tool/lecon-video/hf/gsap.min.js "$h/assets/vendor/"; cp "${SCENE:-/tmp/renardeau-lecon.js}" "$h/assets/vendor/renardeau-lecon.js"
+cp tool/lecon-video/hf/gsap.min.js "$h/assets/vendor/"; cp "${SCENE:-/tmp/riko-lecon.js}" "$h/assets/vendor/riko-lecon.js"
 ffmpeg -nostdin -v error -y -i "$h/assets/bande-son.opus" -c:a pcm_s16le -ar 48000 "$h/assets/audio/bande-son.wav"
 (cd "$h" && timeout 5400 npx --yes hyperframes@0.7.44 render -f 24 -q standard -w 4 -o "renders/l.mp4" < /dev/null > "$O/$n.log" 2>&1) || { tail -c 1500 "$O/$n.log"; exit 1; }
 # CONTROLE=1 : répare les images où le prof manque, avant de compresser (il faut numpy)

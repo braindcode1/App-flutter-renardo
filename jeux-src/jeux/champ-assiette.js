@@ -210,7 +210,7 @@ export default {
       api.etinceler(new THREE.Vector3(POS_AMI[0], 0.6, POS_AMI[2]), '#FFF8EC');
     };
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(1.95, 0, 0.6);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, -0.35, 0);

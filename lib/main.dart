@@ -55,12 +55,12 @@ Future<void> main() async {
   await CarteDevoir.charger();
   await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
-  runApp(RenardeauApp(contenu: contenu, progres: progres));
+  runApp(RikoApp(contenu: contenu, progres: progres));
   unawaited(Boutique.demarrer(progres)); // retrouve les achats faits avec ce compte Google
 }
 
-class RenardeauApp extends StatelessWidget {
-  const RenardeauApp({super.key, required this.contenu, required this.progres, this.ongletInitial = 0});
+class RikoApp extends StatelessWidget {
+  const RikoApp({super.key, required this.contenu, required this.progres, this.ongletInitial = 0});
   final Contenu contenu;
   final Progres progres;
   final int ongletInitial;
@@ -69,7 +69,7 @@ class RenardeauApp extends StatelessWidget {
   Widget build(BuildContext context) => MaterialApp(
         title: 'L\'école de Riko',
         debugShowCheckedModeBanner: false,
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
         navigatorKey: clefNavigation,
         builder: (context, child) => TexteTablette(child: ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!)),
@@ -77,7 +77,7 @@ class RenardeauApp extends StatelessWidget {
       );
 }
 
-/// Première ouverture : Renardeau se présente, puis explique l'application.
+/// Première ouverture : Riko se présente, puis explique l'application.
 class Demarrage extends StatefulWidget {
   const Demarrage({super.key, required this.contenu, required this.progres, this.ongletInitial = 0});
   final Contenu contenu;
@@ -308,7 +308,7 @@ class _CoquilleState extends State<Coquille> {
   }
 }
 
-/// L'animation de début : Renardeau arrive en sautant, dit bonjour, et
+/// L'animation de début : Riko arrive en sautant, dit bonjour, et
 /// l'application s'ouvre. Un appui passe tout de suite à la suite.
 class Ouverture extends StatefulWidget {
   const Ouverture({super.key, required this.onFini});
@@ -358,7 +358,7 @@ class _OuvertureState extends State<Ouverture> with SingleTickerProviderStateMix
                 offset: Offset(0, 260 * (1 - saut.value)),
                 child: Transform.rotate(
                   angle: .12 * (bascule.value < .5 ? bascule.value : 1 - bascule.value) * 2,
-                  child: Transform.scale(scale: .4 + .6 * saut.value.clamp(0, 1.2), child: Image.asset('assets/renardeau/renardeau-eleve-marche.webp', height: 260)),
+                  child: Transform.scale(scale: .4 + .6 * saut.value.clamp(0, 1.2), child: Image.asset('assets/riko/riko-eleve-marche.webp', height: 260)),
                 ),
               ),
               const SizedBox(height: 18),

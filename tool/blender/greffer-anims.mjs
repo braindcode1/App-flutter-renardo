@@ -1,5 +1,5 @@
 // Greffe les animations d'un GLB (exporté de Blender) sur le GLB d'origine, sans toucher à son maillage,
-// sa peau ni ses textures. Indispensable pour Renardeau : la bouche animée de l'appli (assets/3d/bouche.json)
+// sa peau ni ses textures. Indispensable pour Riko : la bouche animée de l'appli (assets/3d/bouche.json)
 // ne s'accroche que si le maillage a exactement le nombre de sommets et d'indices d'origine.
 // Les nœuds sont retrouvés par leur nom (poses de repos vérifiées identiques).
 // Usage : node greffer-anims.mjs origine.glb animations.glb sortie.glb

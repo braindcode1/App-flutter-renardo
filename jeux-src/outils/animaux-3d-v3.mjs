@@ -1,11 +1,11 @@
-// Générateur des 8 animaux de la forêt, copié du dépôt renardeau-3d-co-op (animaux-3d-v3/gen-v3.mjs).
+// Générateur des 8 animaux de la forêt, copié du dépôt riko-3d-co-op (animaux-3d-v3/gen-v3.mjs).
 // L’écureuil est gris au ventre blanc, comme dans les ressources officielles.
 import * as THREE from 'three';
 import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
 import fs from 'fs';
 import {sphere, softCone, role, face as faceStudio, sourire, peintureVentre, finitionGLB, details} from './animaux-finition.mjs';
 
-// RENARDEAU — ANIMAUX DE LA FORÊT (version 3). Même principe que animaux-3d-v2/gen-v2.mjs.
+// RIKO — ANIMAUX DE LA FORÊT (version 3). Même principe que animaux-3d-v2/gen-v2.mjs.
 globalThis.FileReader = class {
   readAsArrayBuffer(b){ b.arrayBuffer().then(r=>{ this.result=r; this.onloadend&&this.onloadend(); }); }
   readAsDataURL(b){ b.arrayBuffer().then(r=>{ this.result='data:'+b.type+';base64,'+Buffer.from(r).toString('base64'); this.onloadend&&this.onloadend(); }); }

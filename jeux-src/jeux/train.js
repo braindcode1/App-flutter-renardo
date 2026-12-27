@@ -54,13 +54,13 @@ export default {
       fondMat.color.set('#ffffff');
       fondMat.needsUpdate = true;
     }, undefined, () => {});
-    // panneau carré (comme l'image), tourné vers la caméra, derrière Renardeau ; le bas s'enfonce dans le sol
+    // panneau carré (comme l'image), tourné vers la caméra, derrière Riko ; le bas s'enfonce dans le sol
     const fond = new THREE.Mesh(new THREE.PlaneGeometry(8, 8), fondMat);
     fond.position.set(0, 0.82, -4.2);
     fond.rotation.x = -0.6;
     scene.add(fond);
 
-    // Renardeau se tient derrière le plateau, devant le décor : il ne cache ni les rails ni les gares
+    // Riko se tient derrière le plateau, devant le décor : il ne cache ni les rails ni les gares
     renard.groupe.scale.setScalar(0.9);
     renard.groupe.position.set(1.75, 0, -3.25);
     renard.groupe.rotation.y = -0.15;

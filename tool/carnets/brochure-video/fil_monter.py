@@ -55,7 +55,7 @@ def flux(f, l, h, i0, n):
     while len(b := p.stdout.read(t)) == t: yield np.frombuffer(b, np.uint8).reshape(h, l, 3)
 def monter(nom):
     vert = nom == 'presentation'; j = 0 if vert else 1; L, l = (720, 1280) if vert else (1280, 720); F = 10
-    tete = Image.open(A + 'renardeau/renardeau-tete.webp').convert('RGBA'); th = 62 if vert else 50; tete = tete.resize((round(tete.width * th / tete.height), th), Image.LANCZOS)
+    tete = Image.open(A + 'riko/riko-tete.webp').convert('RGBA'); th = 62 if vert else 50; tete = tete.resize((round(tete.width * th / tete.height), th), Image.LANCZOS)
     cl, ch = (L, l) if vert else (1184, 666); cx, cy = (0, 0) if vert else (48, 0); bx, by = (40, 1128) if vert else (0, 667)
     yy, xx = np.mgrid[0:l, 0:L]; ray = np.hypot(xx - L / 2, yy - l / 2).astype(np.float32); rm = ray.max() + 40
     x = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{L}x{l}', '-r', str(IPS), '-i', '-', '-f', 'f32le', '-ac', '1', '-ar', str(H), '-i', D + '/fil.raw', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-tune', 'animation', '-crf', '26', '-c:a', 'aac', '-b:a', '112k', '-movflags', '+faststart', '-map_metadata', '-1', f'{O}/{nom}.mp4'], stdin=subprocess.PIPE)

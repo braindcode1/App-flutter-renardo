@@ -3,8 +3,8 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/accessoires.dart';
-import 'package:renardeau/data/eleves.dart';
+import 'package:riko/data/accessoires.dart';
+import 'package:riko/data/eleves.dart';
 
 final _accessoires = File('assets/3d/eleves/accessoires.bin').readAsBytesSync();
 final _plus = File('assets/3d/eleves/accessoires-plus.bin').readAsBytesSync();

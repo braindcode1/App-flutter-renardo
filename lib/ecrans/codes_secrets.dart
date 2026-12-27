@@ -71,7 +71,7 @@ class _EcranCodesSecretsState extends State<EcranCodesSecrets> {
                       padding: const EdgeInsets.all(16),
                       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                         Row(children: [
-                          const Renardeau('reflechit', hauteur: 92, perso: 'riko'),
+                          const Riko('reflechit', hauteur: 92, perso: 'riko'),
                           const SizedBox(width: 12),
                           Expanded(child: Text('Tu as trouvé un code secret dans un livre\u00a0? Écris-le ici\u00a0!', style: Theme.of(context).textTheme.titleLarge)),
                         ]),

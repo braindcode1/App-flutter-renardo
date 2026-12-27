@@ -5,7 +5,7 @@
 // et la barre du projet avance. Une question de calcul suit chaque choix : le total, ou le nombre de semaines
 // qui restent avec 2 € par semaine. Le code calcule toutes les réponses.
 // Aucun choix n'est jugé : les étoiles ne dépendent que des calculs. Aucun argent réel, aucun achat.
-// Tout est dessiné en code avec des formes simples (table, tirelire, pièces, cerf-volant), sauf Renardeau et
+// Tout est dessiné en code avec des formes simples (table, tirelire, pièces, cerf-volant), sauf Riko et
 // les petites envies (objets officiels).
 export const PRIX = 12;
 export const PAR_SEMAINE = 2;
@@ -158,7 +158,7 @@ export default {
       await api.tween(m.position, { y: pileY(i) }, 0.4, 'entreeSortie');
     };
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(-1.2, 0, 0.3);
     renard.groupe.rotation.y = 0.2;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -373,7 +373,7 @@ export default {
 
     return (dt) => {
       temps += dt;
-      // les pièces de la semaine flottent au-dessus de Renardeau en attendant le choix
+      // les pièces de la semaine flottent au-dessus de Riko en attendant le choix
       pieces.forEach((p, k) => { p.position.y = 2.05 + Math.sin(temps * 3 + k * 1.3) * 0.05; });
       if (envieMesh) envieMesh.rotation.y += dt * 0.8;
       voile.rotation.z = Math.sin(temps * 1.4) * 0.06;

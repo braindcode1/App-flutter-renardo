@@ -14,7 +14,7 @@ import '../data/videos_site.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/saisie_code.dart';
 import '../widgets/sons.dart';
 import '../widgets/video_cours.dart';
@@ -65,7 +65,7 @@ class _ClasseFermeeState extends State<ClasseFermee> {
         child: Colonne(
           largeur: 560,
           child: ListView(padding: const EdgeInsets.fromLTRB(22, 8, 22, 24), children: [
-            const Center(child: Renardeau('eleve-marche', hauteur: 190)),
+            const Center(child: Riko('eleve-marche', hauteur: 190)),
             const SizedBox(height: 14),
             Center(child: _Medaillon(texte: n?.libelle ?? '?', couleur: couleur, ferme: true)),
             const SizedBox(height: 14),
@@ -200,7 +200,7 @@ class _EcranBoutiqueState extends State<EcranBoutique> {
                   const SizedBox(height: 8),
                   Carte(
                     child: Row(children: [
-                      const Renardeau('famille', hauteur: 64),
+                      const Riko('famille', hauteur: 64),
                       const SizedBox(width: 12),
                       Expanded(
                         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -419,7 +419,7 @@ class _FeteDeblocageState extends State<FeteDeblocage> with SingleTickerProvider
                             },
                           ),
                           const SizedBox(height: 26),
-                          Renardeau3D(animation: Animations3D.danse, pose2d: 'applaudit', hauteur: c.maxHeight * .5),
+                          Riko3D(animation: Animations3D.danse, pose2d: 'applaudit', hauteur: c.maxHeight * .5),
                           Text(widget.enfant != null ? 'Bienvenue ${widget.enfant} !' : 'La classe est ouverte !', key: const Key('titre-deblocage'), textAlign: TextAlign.center, style: t.headlineMedium),
                           if (widget.enfant != null && n != null) Text('Première classe : ${n.classe.libelle}, offerte', textAlign: TextAlign.center, style: t.titleMedium),
                           if (widget.enfant == null && n == NiveauScolaire.cm2) Text('Et la sixième est offerte !', key: const Key('sixieme-offerte'), textAlign: TextAlign.center, style: t.titleMedium),

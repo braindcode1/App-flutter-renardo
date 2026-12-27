@@ -1,5 +1,5 @@
 // Carte « Mon école » (node tester.js carte ; CARTE_VIDE=1 pour les replis dessinés en code) : neuf salles (dont
-// une générique), toucher une salle → message « salle », Renardeau y marche et la présente, parole, salle
+// une générique), toucher une salle → message « salle », Riko y marche et la présente, parole, salle
 // terminée fêtée, glisser et zoomer, paysage. Captures dans captures-test/carte-*.png.
 const path = require('path');
 
@@ -42,7 +42,7 @@ module.exports = async (page) => {
   await attendre('"nom":"MontrerEnHaut"');
   await attendre('"nom":"Wave_One_Hand"');
   await page.screenshot({ path: path.join(dossier, `carte-presente${vide}.png`) });
-  // une salle terminée : Renardeau y court et l'acclame
+  // une salle terminée : Riko y court et l'acclame
   await page.evaluate(() => window.carte.choisir('citoyennete'));
   await attendre('"type":"arrivee","id":"citoyennete"');
   await attendre('"nom":"Victory_Cheer"');

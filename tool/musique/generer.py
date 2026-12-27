@@ -119,7 +119,7 @@ AIRS = {
         'A-/F4/1.5 lou-/G4/.5 et-/A4/1 te,/A4/1', 'gen-/G4/.5 tille/F4/.5 a-/G4/.5 lou-/A4/.5 et-/F4/1 te,/C4/1', 'A-/F4/1.5 lou-/G4/.5 et-/A4/1 te,/A4/1', 'je/G4/.5 te/F4/.5 plu-/G4/.5 me-/A4/.5 rai !/F4/2'], ['F', 'C/F', 'F', 'C/F']),
     'ode-a-la-joie': ("L'Ode à la joie (à jouer ou à fredonner)", 108, 4, 'Ludwig van Beethoven, domaine public', 'CM1', [
         'la/E4/1 la/E4/1 la/F4/1 la/G4/1', 'la/G4/1 la/F4/1 la/E4/1 la/D4/1', 'la/C4/1 la/C4/1 la/D4/1 la/E4/1', 'la/E4/1.5 la/D4/.5 la/D4/2', 'la/E4/1 la/E4/1 la/F4/1 la/G4/1', 'la/G4/1 la/F4/1 la/E4/1 la/D4/1', 'la/C4/1 la/C4/1 la/D4/1 la/E4/1', 'la/D4/1.5 la/C4/.5 la/C4/2'], 'C G C G C G C G/C'),
-    'la-chanson-de-la-foret': ('La chanson de la forêt', 108, 4, 'air et paroles originaux des Ateliers de Renardeau', 'CP', [
+    'la-chanson-de-la-foret': ('La chanson de la forêt', 108, 4, 'air et paroles originaux de L’école de Riko', 'CP', [
         'Dans/G4/1 la/E4/1 fo-/G4/1 rêt,/C5/1', "j'en-/A4/1 tends/G4/1 le/F4/1 vent,/E4/1", 'Il/D4/1 chan-/E4/1 te/F4/1 dou-/G4/1 ce-/A4/1 ment,/G4/3', 'Et/G4/1 les/E4/1 oi-/G4/1 seaux,/C5/1', 'en/A4/1 vol-/G4/1 ti-/F4/1 geant,/E4/1', 'Chan-/D4/1 tent/E4/1 le/F4/1 prin-/D4/1 temps !/C4/4'], 'C F G F/C C F G C'),
 }
 TRIADES = {'C': 'C3 E3 G3', 'F': 'F3 A3 C4', 'G': 'G3 B3 D4', 'D': 'D3 F#3 A3', 'Am': 'A3 C4 E4', 'E': 'E3 G#3 B3', 'Dm': 'D3 F3 A3', 'Bb': 'Bb3 D4 F4'}

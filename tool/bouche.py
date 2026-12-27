@@ -1,6 +1,6 @@
-"""Fabrique le visage mobile de Renardeau : python3 tool/bouche.py  → assets/3d/bouche.json
+"""Fabrique le visage mobile de Riko : python3 tool/bouche.py  → assets/3d/bouche.json
 
-Le modèle officiel (assets/3d/renardeau.glb) a la bouche sculptée fermée. Il n'est PAS modifié : ce script le lit et
+Le modèle officiel (assets/3d/riko.glb) a la bouche sculptée fermée. Il n'est PAS modifié : ce script le lit et
 écrit à côté une pièce que la scène pose dessus (jeux-src/bouche.js) :
   - `visage` : les triangles du museau, affinés et ouverts le long du pli des lèvres (même texture, mêmes os) ;
   - `interieur` et `langue` : ce qu'on voit quand la bouche s'ouvre ;
@@ -159,7 +159,7 @@ def haut_du_visage(A, T, os_):
 
 
 def main():
-    A, T, image = lire(RACINE / 'tool/riko/renardeau-origine.glb')
+    A, T, image = lire(RACINE / 'tool/riko/origine.glb')
     nb_sommets, nb_indices = len(A['POSITION']), T.size
     q = A['POSITION']
     P = tout = np.stack([q[:, 0], -q[:, 2], q[:, 1]], 1) * E + DECAL

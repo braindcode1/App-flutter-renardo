@@ -2,20 +2,20 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/bilan.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/controle_parental.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/ecrans/accueil.dart';
-import 'package:renardeau/ecrans/bilan.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/bilan.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/controle_parental.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/ecrans/accueil.dart';
+import 'package:riko/ecrans/bilan.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -23,7 +23,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
   });
   final lundi = DateTime(2026, 12, 21, 17);
@@ -111,7 +111,7 @@ void main() {
     telephone(t);
     final p = await neuf({'surnom_v1': 'Léo'});
     final a = contenu.activites.firstWhere((a) => a.num == 34);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranQuiz(activite: a, progres: p, couleur: Colors.blue, clair: Colors.white)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranQuiz(activite: a, progres: p, couleur: Colors.blue, clair: Colors.white)));
     await t.pumpAndSettle();
     await t.ensureVisible(find.byKey(Key(a.reponses[0] ? 'quiz-faux' : 'quiz-vrai')));
     await t.tap(find.byKey(Key(a.reponses[0] ? 'quiz-faux' : 'quiz-vrai')));
@@ -119,7 +119,7 @@ void main() {
     expect(p.revisions.single.question, 0);
 
     jour(1);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (_) {}))));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (_) {}))));
     await t.pumpAndSettle();
     await t.scrollUntilVisible(find.byKey(const Key('revisions')), 200, scrollable: find.byType(Scrollable).first);
     await t.ensureVisible(find.byKey(const Key('revisions')));
@@ -149,10 +149,10 @@ void main() {
   testWidgets('bilan et enfants tiennent sur un petit téléphone', (t) async {
     telephone(t);
     final p = await neuf();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranBilan(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranBilan(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     expect(find.textContaining('Rien cette semaine'), findsOneWidget);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranEnfants(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranEnfants(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('ajouter-enfant')));
     await t.pumpAndSettle();

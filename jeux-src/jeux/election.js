@@ -1,5 +1,5 @@
 // Jeu — La grande élection de la forêt : les vraies règles de l'élection présidentielle française (deux tours),
-// avec quatre candidats imaginaires. Renardeau commente la soirée électorale ; l'enfant vote, dépouille, revote.
+// avec quatre candidats imaginaires. Riko commente la soirée électorale ; l'enfant vote, dépouille, revote.
 // Aucune personne réelle, aucun parti : les teintes des affiches sont de simples pastels pour distinguer les candidats.
 import { POLICE, etiquette as etiquetteTexte } from '../textes.js';
 
@@ -69,7 +69,7 @@ export default {
       const bande=boite(.46,.20,.08,c);bande.position.set(-.46+j*.46,7.53,-3.4);scene.add(bande);
     }
     // Caméra horizontale : la « scène » (affiches, isoloir, urne, tableau) est à z = 0, en haut de l'écran ;
-    // Renardeau et ce que l'enfant tient en main sont devant, à z = 6, en bas de l'écran.
+    // Riko et ce que l'enfant tient en main sont devant, à z = 6, en bas de l'écran.
     api.cadrer({ debout: [[0, 3.4, 12], [0, 3.4, 0]], couche: [[0, 3.6, 13.5], [0, 3.4, 0]] });
     renard.groupe.position.set(-1.05, 0, 6);
     renard.groupe.scale.setScalar(1);
@@ -241,7 +241,7 @@ export default {
       api.tween(c.nombre.position, { y: BASE + n * UNITE + 0.3 }, 0.3, 'rebond');
     };
 
-    // ---------- ce que l'enfant tient en main (devant, à droite de Renardeau)
+    // ---------- ce que l'enfant tient en main (devant, à droite de Riko)
     const MAIN = 0.78, ZM = 6;
     const faireSigne = (texte) => {
       const g = new THREE.Group();
@@ -305,7 +305,7 @@ export default {
     // ---------- la voix du commentateur
     const PAROLE = ['Talk_with_Hands_Open', 'Talk_with_Right_Hand_Open', 'Talk_with_Left_Hand_Raised'];
     let fil = 0, voix = 0;
-    /** Renardeau dit la phrase (voix + cartouche) ; renvoie sa durée estimée, en secondes. */
+    /** Riko dit la phrase (voix + cartouche) ; renvoie sa durée estimée, en secondes. */
     const dire = (texte, anim) => {
       const moi = ++voix;
       hud.question(texte);
@@ -416,7 +416,7 @@ export default {
       cacher(signeIsoloir);
       await cacher(panneau);
       for (const c of liste) c.cadre.visible = false;
-      // l'isoloir : le rideau se ferme, Renardeau se retourne
+      // l'isoloir : le rideau se ferme, Riko se retourne
       montrer(isoloir);
       api.tween(bulletin.position, { y: 1.5 }, 0.4);
       enveloppe.position.set(MAIN, 0.58, ZM + 0.02);
@@ -485,7 +485,7 @@ export default {
       await parole;
     }
 
-    /** L'urne quitte la table et vient devant, à côté de Renardeau ; le tableau des résultats apparaît. */
+    /** L'urne quitte la table et vient devant, à côté de Riko ; le tableau des résultats apparaît. */
     async function ouvrirTableau(colonnes) {
       for (const c of candidats) {
         c.colonne.visible = colonnes.includes(c);

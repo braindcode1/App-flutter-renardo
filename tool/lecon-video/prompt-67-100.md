@@ -1,4 +1,4 @@
-Tu produis les vidéos de cours de Renardeau, leçons 67 à 100 : 34 vidéos, voix comprises.
+Tu produis les vidéos de cours de Riko, leçons 67 à 100 : 34 vidéos, voix comprises.
 Mika valide les dépenses décrites ici, dans leurs limites. Réponds-lui en français, avec des mots simples.
 
 # Où travailler
@@ -16,7 +16,7 @@ Mika valide les dépenses décrites ici, dans leurs limites. Réponds-lui en fra
 # Règles absolues
 
 - Aucune clé ni mot de passe dans un fichier, un commit ou un message.
-- Ne dessine et ne génère jamais Renardeau, ni un renard. N'utilise pas Higgsfield.
+- Ne dessine et ne génère jamais Riko, ni un renard. N'utilise pas Higgsfield.
 - Ne modifie pas l'application ni assets/data/ia-enfants.json.
 - N'achète jamais de crédits. Ne relance jamais une génération de voix pour réessayer : elle est facturée deux fois.
 - Ne publie rien : ni site, ni application.
@@ -27,7 +27,7 @@ Mika valide les dépenses décrites ici, dans leurs limites. Réponds-lui en fra
 1. ElevenLabs. Le connecteur « ElevenLabs » a répondu « Not Found » (404) dans d'autres sessions ; un second, « Elevenlabs MCP », est connecté. Cherche les outils des deux avec ToolSearch (« elevenlabs ») et garde celui qui répond à une simple lecture du solde. Si aucun ne répond, dis-le tout de suite à Mika, avec l'erreur exacte, et avance sur les images.
 2. Lis le solde. Budget : 17 400 crédits environ avec la remise de 50 % (0,5 crédit par caractère), 34 700 au tarif normal. Plafond absolu : 36 000 crédits.
 3. Vérifie que la voix « Simon - Voix Radio », voice_id mvhJVdVoTWVUtL4keT7W, existe sur ce compte. N'utilise pas une autre voix : si elle est introuvable, arrête les voix et demande à Mika.
-4. Crée un flow « Renardeau, voix 67 à 100 » (1 000 éléments au maximum) et note son identifiant dans le fichier d'avancement.
+4. Crée un flow « Riko, voix 67 à 100 » (1 000 éléments au maximum) et note son identifiant dans le fichier d'avancement.
 5. cd jeux-src && npm ci && npm run build:lecon-hf (une seule fois par machine).
 
 # Voix
@@ -53,7 +53,7 @@ Mika valide les dépenses décrites ici, dans leurs limites. Réponds-lui en fra
 3. node tool/lecon-video/hf/generer.mjs <NN> : aucun « mot introuvable » ni « image absente ». Puis dans build/lecon-video/<NN>/hf : npx --yes hyperframes@0.7.44 lint, 0 erreur.
 4. touch build/lecon-video/<NN>/pret
 5. Rendu : bash tool/lecon-video/file-rendus.sh en arrière-plan, une seule file à la fois. Elle s'arrête après 100 minutes : relance-la.
-6. Regarde planche.png : Renardeau visible, sous-titres lisibles, étiquettes non coupées, images à leur place.
+6. Regarde planche.png : Riko visible, sous-titres lisibles, étiquettes non coupées, images à leur place.
 
 Pendant un rendu (environ 10 minutes), prépare les leçons suivantes. Rendus : environ 6 heures en tout.
 

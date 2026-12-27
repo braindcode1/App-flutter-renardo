@@ -14,15 +14,15 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/voix.dart';
 
-/// Renardeau parle : son image officielle et une bulle (lue à voix haute si
+/// Riko parle : son image officielle et une bulle (lue à voix haute si
 /// la lecture automatique est activée).
-class _Renardeau extends StatelessWidget {
-  const _Renardeau(this.texte, {required this.pose, this.couleur = Couleurs.violet});
+class _Riko extends StatelessWidget {
+  const _Riko(this.texte, {required this.pose, this.couleur = Couleurs.violet});
   final String texte, pose;
   final Color couleur;
   @override
   Widget build(BuildContext context) => Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-        Flotte(amplitude: 4, child: Renardeau(pose, hauteur: 96)),
+        Flotte(amplitude: 4, child: Riko(pose, hauteur: 96)),
         const SizedBox(width: 6),
         // pas de « ! » ou de « ? » seul en début de ligne
         Expanded(child: Bulle(texte.replaceAll(' !', '\u00a0!').replaceAll(' ?', '\u00a0?'), couleur: couleur, taille: 17)),
@@ -114,7 +114,7 @@ class _AtelierState extends State<Atelier> {
                 return Colonne(child: ListView(
                   padding: const EdgeInsets.fromLTRB(18, 6, 18, 28),
                   children: [
-                    const _Renardeau(_intro, pose: 'eleve-tablette'),
+                    const _Riko(_intro, pose: 'eleve-tablette'),
                     const SizedBox(height: 14),
                     GrosBouton(key: const Key('creer-jeu'), texte: 'Créer un nouveau jeu', icone: Icons.add_circle_rounded, couleur: Couleurs.violet, onTap: _creer),
                     const SizedBox(height: 18),
@@ -365,7 +365,7 @@ class _CreerJeuState extends State<CreerJeu> {
                 key: ValueKey('etape-$etape'),
                 padding: const EdgeInsets.fromLTRB(18, 4, 18, 18),
                 children: [
-                  _Renardeau(_consigne, pose: _pose, couleur: couleur),
+                  _Riko(_consigne, pose: _pose, couleur: couleur),
                   const SizedBox(height: 14),
                   ...switch (etape) {
                     0 => _modeles(),
@@ -779,7 +779,7 @@ class _InviterJoueurState extends State<InviterJoueur> {
           padding: const EdgeInsets.fromLTRB(18, 6, 18, 24),
           children: pour == null
               ? [
-                  const _Renardeau(_qui, pose: 'famille', couleur: Couleurs.orange),
+                  const _Riko(_qui, pose: 'famille', couleur: Couleurs.orange),
                   const SizedBox(height: 16),
                   for (final (id, nom, _, pose) in _choix) ...[
                     Carte(
@@ -790,7 +790,7 @@ class _InviterJoueurState extends State<InviterJoueur> {
                         if (widget.progres.lectureAuto) Voix.instance.direClip('atelier-$id');
                       },
                       child: Row(children: [
-                        Renardeau(pose, hauteur: 70),
+                        Riko(pose, hauteur: 70),
                         const SizedBox(width: 12),
                         Expanded(child: Text(nom, style: t.titleLarge)),
                         const Icon(Icons.chevron_right_rounded, color: Couleurs.orange, size: 40),
@@ -806,7 +806,7 @@ class _InviterJoueurState extends State<InviterJoueur> {
                   const SizedBox(height: 12),
                   Center(child: ClipRRect(borderRadius: BorderRadius.circular(20), child: Image.asset(couvertureDe(widget.jeu.image).chemin, width: 150, height: 150, fit: BoxFit.cover))),
                   const SizedBox(height: 14),
-                  _Renardeau(_bonjour, pose: 'applaudit', couleur: Couleurs.vert),
+                  _Riko(_bonjour, pose: 'applaudit', couleur: Couleurs.vert),
                   const SizedBox(height: 18),
                   GrosBouton(
                     key: const Key('je-joue'),
@@ -853,7 +853,7 @@ class _EcranJeuAtelierState extends State<EcranJeuAtelier> {
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))
-        ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => recevoir(m.message))
+        ..addJavaScriptChannel('Riko', onMessageReceived: (m) => recevoir(m.message))
         // le jeu ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
       await c.loadRequest(s.adresse('atelier'));
@@ -905,7 +905,7 @@ class _EcranJeuAtelierState extends State<EcranJeuAtelier> {
               child: SizedBox(
                 width: 310,
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  const Renardeau('applaudit', hauteur: 140),
+                  const Riko('applaudit', hauteur: 140),
                   Text('Fin du jeu !', key: const Key('fin-atelier'), style: Theme.of(context).textTheme.headlineMedium),
                   const SizedBox(height: 6),
                   Text(phrase, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
@@ -946,7 +946,7 @@ class _EcranJeuAtelierState extends State<EcranJeuAtelier> {
               child: Padding(
                 padding: const EdgeInsets.all(24),
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  Flotte(child: Renardeau(erreur ? 'erreur' : 'eleve-tablette', hauteur: 190)),
+                  Flotte(child: Riko(erreur ? 'erreur' : 'eleve-tablette', hauteur: 190)),
                   const SizedBox(height: 12),
                   Bulle(erreur ? 'Oups, ce jeu ne se lance pas sur cet appareil.' : 'Voici le jeu « ${widget.jeu.titre} » !', couleur: Couleurs.violet),
                 ]),

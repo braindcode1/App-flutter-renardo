@@ -3,7 +3,7 @@
 // Des cartes arrivent une par une : nom de famille, adresse, mot de passe, couleur préférée, animal préféré…
 // L'enfant met au coffre ce qu'on n'écrit jamais à une IA, et laisse dehors ce qu'il peut dire.
 // Deux gros boutons, pas de chrono, pas de vies. Une erreur est toujours expliquée, puis la carte va à la bonne place.
-// Décor dessiné en code (coffre, panneau, tapis) ; personnages : Renardeau et une souris officielle.
+// Décor dessiné en code (coffre, panneau, tapis) ; personnages : Riko et une souris officielle.
 
 // e : l'explication, qui dit aussi où va la carte.
 import { decorCoffre } from '../decor-exploration-studio.js';
@@ -157,7 +157,7 @@ export default {
     affiche.add(titre);
     scene.add(affiche);
 
-    // ---------- Renardeau au centre, une souris près du coffre
+    // ---------- Riko au centre, une souris près du coffre
     renard.groupe.position.set(0, 0, -0.6);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     const ami = await api.animal('souris', { taille: 0.45, position: [-0.5, 0, 2.4], tourne: 0.3 });

@@ -23,7 +23,7 @@ class Kit {
   const Kit({required this.id, required this.intro, required this.jeu, required this.titre, required this.accroche, required this.fabrique, required this.age, required this.minutes, required this.materiel, required this.etapes, required this.regle, this.contenu = '', String? modele}) : modele = modele ?? id;
   final String id, titre, accroche, regle;
 
-  /// Ce que Renardeau dit pour commencer (les étapes et la règle sont lues ensuite).
+  /// Ce que Riko dit pour commencer (les étapes et la règle sont lues ensuite).
   final String intro;
 
   /// Le patron utilisé (lib/widgets/modeles_kits.dart), et ce que ce jeu écrit dessus (tool/kits/kits.txt).

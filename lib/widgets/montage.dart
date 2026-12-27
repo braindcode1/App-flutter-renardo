@@ -916,7 +916,7 @@ Future<List<ui.Image>> papierDuKit(BuildContext context, Kit k) async {
   final r = <ui.Image>[];
   for (final f in feuillesDuKit(k)) {
     if (!context.mounted) break;
-    r.add(await rendre(context, f, tailleFeuille, echelle: 1.3, assets: [...f.images, 'assets/renardeau/renardeau-tete.webp']));
+    r.add(await rendre(context, f, tailleFeuille, echelle: 1.3, assets: [...f.images, 'assets/riko/riko-tete.webp']));
   }
   return r;
 }

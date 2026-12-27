@@ -142,7 +142,7 @@ export default {
       noms.push(nom);
     });
 
-    // ---------- Renardeau et la poule qui a compté les votes
+    // ---------- Riko et la poule qui a compté les votes
     renard.groupe.position.set(1.95, 0, 0.45);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, -0.35, 0);

@@ -116,7 +116,7 @@ export default {
       return { g, nour };
     });
 
-    // Renardeau, à gauche, tourné vers l'animal
+    // Riko, à gauche, tourné vers l'animal
     renard.groupe.position.set(-1.75, 0, -0.5);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.3;

@@ -31,12 +31,12 @@
   {
    "clip": "scene-2",
    "chapitre": "Me llamo",
-   "texte": "[warmly] Pour dire ton prénom, tu dis : Me llamo. Ça veut dire : je m'appelle. Par exemple : Me llamo Renardeau !",
+   "texte": "[warmly] Pour dire ton prénom, tu dis : Me llamo. Ça veut dire : je m'appelle. Par exemple : Me llamo Riko !",
    "image": "lecon-178-me-llamo",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Renardeau",
+     "au": "Riko",
      "geste": "PresenterEcran"
     }
    ],
@@ -51,8 +51,8 @@
     },
     {
      "type": "badge",
-     "au": "Renardeau",
-     "texte": "Me llamo Renardeau",
+     "au": "Riko",
+     "texte": "Me llamo Riko",
      "x": 0.3,
      "y": 0.78,
      "couleur": "#2F9E6E"

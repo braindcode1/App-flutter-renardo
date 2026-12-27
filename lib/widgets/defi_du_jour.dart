@@ -40,7 +40,7 @@ class CarteDefi extends StatelessWidget {
         children: [
           Row(
             children: [
-              Renardeau(lecon && jeu ? 'eleve-trophee' : 'applaudit', hauteur: 72),
+              Riko(lecon && jeu ? 'eleve-trophee' : 'applaudit', hauteur: 72),
               const SizedBox(width: 8),
               Expanded(
                 child: Column(
@@ -354,7 +354,7 @@ class BoutonDefi extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                const Renardeau('tete', hauteur: 44),
+                const Riko('tete', hauteur: 44),
                 const SizedBox(width: 6),
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

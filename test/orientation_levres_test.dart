@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/eleves.dart';
+import 'package:riko/data/eleves.dart';
 
 import 'portrait_mobile_v12_test.dart' show G, glb;
 

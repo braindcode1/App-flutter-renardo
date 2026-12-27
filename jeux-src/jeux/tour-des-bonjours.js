@@ -57,7 +57,7 @@ export default {
     const entendre = (l) => { if (son) api.ecouter(LANGUES[l].clip); };
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
 
-    // le globe sur son pied (dessinés en code), Renardeau le présente
+    // le globe sur son pied (dessinés en code), Riko le présente
     const R = 0.98, C = [0.62, 1.4, 0];
     const monde = creerMonde(api, { rayon: R, position: C, depart: [20, 10] });
     const metal = new THREE.MeshLambertMaterial({ color: '#F2B33D' });

@@ -1,17 +1,17 @@
-// Scène « circuit des jeux » : la carte isométrique où Renardeau (modèle officiel assets/3d/renardeau.glb, jamais
+// Scène « circuit des jeux » : la carte isométrique où Riko (modèle officiel assets/3d/riko.glb, jamais
 // modifié) conduit son kart jusqu'au stand de chaque jeu. Chargée une fois dans une WebView persistante, pilotée par
 // l'application Flutter (lib/ecrans/jeux.dart).
 //
 // Commandes (Flutter → page, par runJavaScript) : window.circuit.donnees(d), .choisir(id), .passer(), .fermer(),
 // .son(actif), .centrer(id).
 //   d = { iles: [{ id, nom }], stands: [{ id, titre, ile, couleur, ouvert, etoiles, record, animation, affiche, pose }],
-//         modeles: ['kart-renardeau', …] (modèles présents dans assets/3d/circuit/), son: bool, dernier: id | null }
-// Messages (page → Flutter, canal « Renardeau ») : pret, carte { stands, modeles }, stand { id, ouvert },
+//         modeles: ['kart-riko', …] (modèles présents dans assets/3d/circuit/), son: bool, dernier: id | null }
+// Messages (page → Flutter, canal « Riko ») : pret, carte { stands, modeles }, stand { id, ouvert },
 // fiche { id } (fin de la séquence de présentation, ou séquence passée d'un toucher), debloque { id }, erreur { message }.
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { envoyer, charger, normaliser, animateur, vieRenardeau, veiller, tempsLisse, qualiteAuto } from './commun.js';
+import { envoyer, charger, normaliser, animateur, vieRiko, veiller, tempsLisse, qualiteAuto } from './commun.js';
 import { planifier, surChemin, animationDuStand, COTE } from './circuit-plan.js';
 import { FABRIQUES, SOLS, CHARTE, ruban, bordure, etiquette, etoilesGagnees, afficheRepli, texEclat, guirlande, nuage, cadenas, mat, toile } from './circuit-decor.js';
 import { sons, debloquer, regler } from './circuit-sons.js';
@@ -32,7 +32,7 @@ const TAILLES = {
   'plaque-turbo': { e: 2.4 }, 'boite-surprise': { h: 0.9 }, 'piece-etoile': { h: 0.8 }, 'ballon-geant': { h: 4.4 }, tribune: { e: 6 },
   'drapeau-controle': { h: 2.6 }, cones: { h: 0.75 }, 'pneus-empiles': { h: 0.9 }, 'panneau-fleche': { h: 1.7 },
   'stand-jeu': { e: 3.6 }, 'medaille-or': { h: 0.8 }, 'medaille-argent': { h: 0.8 }, 'medaille-bronze': { h: 0.8 }, coupe: { h: 2.0 },
-  'kart-renardeau': { e: 2.3 },
+  'kart-riko': { e: 2.3 },
 };
 const tailleIle = { e: 6.5 };
 /** Médaille selon les étoiles gagnées. */
@@ -173,12 +173,12 @@ function toucher(x, y) {
   if (touche) commandes.choisir(touche.object.userData.id);
 }
 
-// ---------------------------------------------------------------- Renardeau et son kart
+// ---------------------------------------------------------------- Riko et son kart
 
 async function chargerRenard() {
-  const gltf = await charger('/3d/renardeau.glb');
+  const gltf = await charger('/3d/riko.glb');
   const groupe = normaliser(gltf.scene, RENARD_H);
-  const vie = vieRenardeau(gltf.scene);
+  const vie = vieRiko(gltf.scene);
   const anim = animateur(gltf.scene, gltf.animations, REPOS, 0.25);
   const { mixer, jouer, actions } = anim;
   if (!actions[REPOS]) throw new Error('animation Idle_11 absente');
@@ -187,12 +187,12 @@ async function chargerRenard() {
 }
 
 function construireKart() {
-  const k = instance('kart-renardeau');
+  const k = instance('kart-riko');
   kart = { objet: k.objet, anim: k.anim, siege: k.objet.getObjectByName('Siege'), roues: k.objet.userData.roues || [] };
   scene.add(kart.objet);
 }
 
-/** Place le kart sur la piste (abscisse s) et Renardeau sur son siège (ou en course à côté s'il n'y a pas de siège). */
+/** Place le kart sur la piste (abscisse s) et Riko sur son siège (ou en course à côté s'il n'y a pas de siège). */
 function placerKart(s, sens = 1) {
   const p = surChemin(plan.chemin, s);
   const cap = Math.atan2(p.dx * sens, p.dz * sens);
@@ -249,22 +249,22 @@ function croiser(a, b) {
 
 // ---------------------------------------------------------------- construction de la carte
 
-const texRenardeau = new Map();
-function imageRenardeau(pose, rappel) {
-  if (!texRenardeau.has(pose)) {
+const texRiko = new Map();
+function imageRiko(pose, rappel) {
+  if (!texRiko.has(pose)) {
     const img = new Image();
-    img.src = /^[a-z-]+$/.test(pose) ? `/renardeau/renardeau-${pose}.webp` : '';
-    texRenardeau.set(pose, { img, rappels: [] });
-    img.onload = () => { for (const f of texRenardeau.get(pose).rappels) f(); };
+    img.src = /^[a-z-]+$/.test(pose) ? `/riko/riko-${pose}.webp` : '';
+    texRiko.set(pose, { img, rappels: [] });
+    img.onload = () => { for (const f of texRiko.get(pose).rappels) f(); };
   }
-  const t = texRenardeau.get(pose);
+  const t = texRiko.get(pose);
   if (rappel && !t.img.complete) t.rappels.push(rappel);
   return t.img;
 }
 
 /** Texture de l'affiche d'un stand : l'affiche du jeu réduite (256 px) ou l'affiche de repli. */
 function texAffiche(d, poser2) {
-  const repli = () => poser2(afficheRepli(d, imageRenardeau(d.pose, repli), 256));
+  const repli = () => poser2(afficheRepli(d, imageRiko(d.pose, repli), 256));
   repli();
   if (!d.affiche || !/^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(d.affiche)) return;
   const img = new Image();
@@ -606,8 +606,8 @@ function majEclats(dt) {
 }
 
 // ---------------------------------------------------------------- séquence de présentation (« hyperframe »)
-// Images-clés (s) : 0 → 0,8 la caméra plonge vers le stand pendant que Renardeau descend du kart ; 0,55 → 0,95 le
-// fond se teinte ; 0,6 → 1,3 l'affiche grandit jusqu'au plein écran (parallaxe : fond, affiche, éclats) ; 0,95 Renardeau
+// Images-clés (s) : 0 → 0,8 la caméra plonge vers le stand pendant que Riko descend du kart ; 0,55 → 0,95 le
+// fond se teinte ; 0,6 → 1,3 l'affiche grandit jusqu'au plein écran (parallaxe : fond, affiche, éclats) ; 0,95 Riko
 // passe devant l'affiche (coin bas gauche, laissé libre) et joue l'animation du jeu ; 1,1 le titre rebondit ;
 // 2,6 fin → message « fiche ». Un toucher saute à la fin.
 
@@ -669,7 +669,7 @@ function lancerSequence(id) {
     };
     img.src = s.d.affiche;
   } else {
-    hf.affiche.material.map = afficheRepli(s.d, null, 512); // Renardeau 3D se pose devant
+    hf.affiche.material.map = afficheRepli(s.d, null, 512); // Riko 3D se pose devant
     hf.affiche.material.needsUpdate = true;
   }
   renard.etat = 'pied';
@@ -691,7 +691,7 @@ function majSequence(dt) {
   vue.zoom = q.zoom0 + (Math.min(ZOOM.max, q.zoom0 * 2) - q.zoom0) * k1;
   vue.cible.lerpVectors(q.cible0, q.s.groupe.position, k1);
   cadrer();
-  // 2. Renardeau saute du kart devant le stand
+  // 2. Riko saute du kart devant le stand
   if (!q.renardDevant) {
     const k = lisse(fenetre(t, 0, 0.5));
     renard.groupe.position.lerpVectors(q.pied, q.devant, k);
@@ -719,7 +719,7 @@ function majSequence(dt) {
     sons.eclat();
   }
   if (t >= 1.1 && !q.titre) { q.titre = true; $('#titre').hidden = false; }
-  // 5. Renardeau passe devant l'affiche et joue l'animation du jeu
+  // 5. Riko passe devant l'affiche et joue l'animation du jeu
   if (t >= 0.95 && !q.renardDevant) {
     q.renardDevant = true;
     hf.scene.add(renard.groupe);
@@ -787,7 +787,7 @@ const commandes = {
     }
     if (sequence?.enCours) { sequence.t = HF.duree; majSequence(0); }
   },
-  /** La fiche est fermée : l'affiche disparaît, Renardeau remonte dans son kart. */
+  /** La fiche est fermée : l'affiche disparaît, Riko remonte dans son kart. */
   fermer: differer(() => finirSequence()),
   /** Son activé ou coupé (préférence de l'application). */
   son(actif) {

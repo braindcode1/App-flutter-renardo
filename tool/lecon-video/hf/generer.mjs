@@ -1,12 +1,12 @@
-// Leçons animées de Renardeau en HyperFrames : node tool/lecon-video/hf/generer.mjs <num> [dossier de sortie]
+// Leçons animées de Riko en HyperFrames : node tool/lecon-video/hf/generer.mjs <num> [dossier de sortie]
 //
-// Entrée (dépôt Renardeau, braindcode1/App-flutter-renardo) :
+// Entrée (dépôt Riko, braindcode1/App-flutter-renardo) :
 //   build/lecon-video/<num>/timeline.json et bande-son.wav  ← node jeux-src/outils/lecon-video-preparer.mjs <num>
-//   build/lecon-video/renardeau-lecon.js                   ← Renardeau 3D seekable (jeux-src/scene-lecon-hf.js)
+//   build/lecon-video/riko-lecon.js                   ← Riko 3D seekable (jeux-src/scene-lecon-hf.js)
 //   build/lecon-video/<num>/images/*.png|webp, objets/*.glb ← banque d'images et objets 3D Lovable de la leçon
-//   assets/3d/renardeau.glb, assets/3d/bouche.json, assets/fonts/ (modèle et polices officiels, jamais modifiés)
+//   assets/3d/riko.glb, assets/3d/bouche.json, assets/fonts/ (modèle et polices officiels, jamais modifiés)
 // Sortie : build/lecon-video/<num>/hf/ (index.html + assets/), à rendre avec npx hyperframes render.
-// Toute l'animation 2D est une timeline GSAP (window.__timelines.main) ; Renardeau suit l'événement hf-seek.
+// Toute l'animation 2D est une timeline GSAP (window.__timelines.main) ; Riko suit l'événement hf-seek.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
@@ -40,10 +40,10 @@ const insecable = (x) => x.replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '
 
 // ---------- fichiers
 for (const d of ['assets/3d', 'assets/fonts', 'assets/images', 'assets/objets', 'assets/vendor', 'assets/audio']) mkdirSync(join(projet, d), { recursive: true });
-if (existsSync(join(renardo, 'assets/3d/renardeau.glb'))) copyFileSync(join(renardo, 'assets/3d/renardeau.glb'), join(projet, 'assets/3d/renardeau.glb')); // absent ici : le prof est posé par rendre-neuve.sh
+if (existsSync(join(renardo, 'assets/3d/riko.glb'))) copyFileSync(join(renardo, 'assets/3d/riko.glb'), join(projet, 'assets/3d/riko.glb')); // absent ici : le prof est posé par rendre-neuve.sh
 copyFileSync(join(renardo, 'assets/3d/bouche.json'), join(projet, 'assets/3d/bouche.json'));
 for (const f of ['Baloo2-700.ttf', 'Baloo2-800.ttf', 'Nunito-600.ttf']) copyFileSync(join(renardo, 'assets/fonts', f), join(projet, 'assets/fonts', f));
-copyFileSync(join(build, '..', 'renardeau-lecon.js'), join(projet, 'assets/vendor/renardeau-lecon.js'));
+copyFileSync(join(build, '..', 'riko-lecon.js'), join(projet, 'assets/vendor/riko-lecon.js'));
 copyFileSync(join(ici, 'gsap.min.js'), join(projet, 'assets/vendor/gsap.min.js'));
 copyFileSync(join(build, 'bande-son.wav'), join(projet, 'assets/audio/bande-son.wav'));
 const couverture = JSON.parse(readFileSync(join(renardo, 'assets/data/ia-enfants.json'), 'utf8')).activites.find((a) => String(a.num) === String(num))?.image || 'assets/images/ia/cours-34.webp';
@@ -267,7 +267,7 @@ const page = `<!doctype html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1280, height=720" />
-    <title>Renardeau — leçon ${num} : ${echap(L.titre)}</title>
+    <title>Riko — leçon ${num} : ${echap(L.titre)}</title>
     <script src="assets/vendor/gsap.min.js"></script>
     <style>
 ${readFileSync(join(ici, 'style.css'), 'utf8').replace('--matiere: #2B6CD4', `--matiere: ${L.couleur}`)}
@@ -279,7 +279,7 @@ ${readFileSync(join(ici, 'style.css'), 'utf8').replace('--matiere: #2B6CD4', `--
       <audio id="bande-son" src="assets/audio/bande-son.wav" data-start="0" data-duration="${T}" data-track-index="10" data-volume="1"></audio>
     </div>
     <script src="assets/lecon.js"></script>
-    <script src="assets/vendor/renardeau-lecon.js"></script>
+    <script src="assets/vendor/riko-lecon.js"></script>
     <script>
       window.__timelines = window.__timelines || {};
       var tl = gsap.timeline({ paused: true });
@@ -295,6 +295,6 @@ const donnees = { total: T, scenes: S.map(({ debut, duree, mots, bouche, entree,
 writeFileSync(join(projet, 'assets/lecon.js'), `window.LECON = ${JSON.stringify(donnees)};\n`);
 writeFileSync(join(projet, 'index.html'), page);
 copyFileSync(join(ici, 'hyperframes.json'), join(projet, 'hyperframes.json'));
-writeFileSync(join(projet, 'package.json'), JSON.stringify({ name: `renardeau-lecon-${num}`, private: true, type: 'module' }, null, 2) + '\n');
-writeFileSync(join(projet, 'meta.json'), JSON.stringify({ id: `renardeau-lecon-${num}`, name: `renardeau-lecon-${num}`, createdAt: new Date().toISOString() }) + '\n');
+writeFileSync(join(projet, 'package.json'), JSON.stringify({ name: `riko-lecon-${num}`, private: true, type: 'module' }, null, 2) + '\n');
+writeFileSync(join(projet, 'meta.json'), JSON.stringify({ id: `riko-lecon-${num}`, name: `riko-lecon-${num}`, createdAt: new Date().toISOString() }) + '\n');
 console.log(`${projet} : ${S.length} scènes, ${T} s, ${tl.length} animations`);

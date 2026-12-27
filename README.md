@@ -1,4 +1,4 @@
-# Renardeau — l'IA des enfants (application Flutter)
+# Riko — l'IA des enfants (application Flutter)
 
 L'école de Riko est une application Flutter pour les 6–11 ans, à utiliser avec un adulte. Le catalogue embarque actuellement **765 activités pédagogiques**, 27 matières actives du CP à la 6e, 196 mini-jeux dans le catalogue principal et 360 missions d'aventure. Les cartes, les devoirs, les personnages, les carnets imprimables, le jeu de création, la cantine FoodEatUp et la récréation complètent le parcours d'apprentissage.
 
@@ -7,12 +7,12 @@ La progression se calcule localement à partir des activités et des jeux réuss
 ## Principes
 - **Aucune IA dans l'application**, aucun compte, aucune publicité, aucun traceur. Les étoiles et le surnom
   restent sur l'appareil (`shared_preferences`).
-- **Pas de micro** : Renardeau parle avec ses enregistrements (`assets/voix/`, jamais la voix du téléphone), il n'écoute jamais. En anglais,
+- **Pas de micro** : Riko parle avec ses enregistrements (`assets/voix/`, jamais la voix du téléphone), il n'écoute jamais. En anglais,
   l'enfant écoute les enregistrements `assets/voix/en-*.mp3` et répète s'il le veut : rien n'est enregistré.
 - **Porte parentale** avant les liens extérieurs, les opérations de téléchargement/impression sensibles et les parties à deux téléphones. Le contrôle parental peut définir un code et une limite par enfant.
 - **Réseau** : les jeux embarqués sont servis localement. Les vidéos et le catalogue d'histoires peuvent être reçus depuis le site dans la version Internet ; la récréation entre deux appareils utilise le réseau Wi-Fi local, sans compte ni messagerie libre.
-- **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
-  (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets
+- **Mascotte officielle uniquement** : images de `assets/riko/` et modèle 3D `assets/3d/riko.glb`
+  (avec ses animations d'origine) repris du projet de l'école de Riko, jamais redessinés. Les objets
   3D de `assets/3d/objets/` viennent du même projet.
 - **Laboratoire des savoirs** : un atelier par leçon (765, toutes matières et classes). Les 60 ateliers initiaux restent intacts ; 55 autres sont rédigés spécifiquement, 53 travaillent les paires linguistiques, 44 reconstituent les étapes d'un carnet et 538 manipulent des notions du texte officiel. Les compléments dérivent exclusivement du contenu embarqué, pas des réponses aux quiz ; ils ne sont pas tous relus individuellement. Les réussites restent locales, sans créditer les étoiles du quiz. Le catalogue est virtualisé, filtrable par matière, classe, recherche et geste. Régénérer avec `python3 tool/generer_ateliers.py` après mise à jour des leçons.
 - **Mon atelier de jeux** (onglet Jeux) : l'enfant fabrique un petit jeu (vrai ou faux, quiz à 3 réponses, remettre
@@ -25,7 +25,7 @@ La progression se calcule localement à partir des activités et des jeux réuss
 | Dossier | Contenu |
 | --- | --- |
 | `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et visite guidée des boutons |
-| `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Renardeau 3D, porte parentale |
+| `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Riko 3D, porte parentale |
 | `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
 | `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` ; `planches.js` : déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières (comme `anglais.js`) |
 | `assets/jeux/` | page et bundle des jeux, construits par `npm run build` dans `jeux-src/` |
@@ -63,11 +63,11 @@ La version sans Internet garde la permission Android INTERNET : les jeux 3D pass
 ## Les voix
 Une phrase sans enregistrement est écrite à l'écran, en silence, et n'a pas de bouton « écouter ».
 `python3 tool/voix/generer_voix.py --simuler` compte ce qui manque et son coût ; `tool/voix/phrases.json` contient les
-phrases fixes des écrans. Les phrases qui changent à chaque partie de jeu ne sont pas enregistrables : Renardeau dit
+phrases fixes des écrans. Les phrases qui changent à chaque partie de jeu ne sont pas enregistrables : Riko dit
 seulement si c'est réussi ou non (`Voix.reagir`).
 
-## Le visage et les gestes de Renardeau
-Le modèle officiel (`assets/3d/renardeau.glb`) a la bouche fermée et n'est jamais modifié. `jeux-src/bouche.js` pose
+## Le visage et les gestes de Riko
+Le modèle officiel (`assets/3d/riko.glb`) a la bouche fermée et n'est jamais modifié. `jeux-src/bouche.js` pose
 dessus une bouche mobile, réutilisable dans toute scène : `poserBouche(modele)` puis `animerBouche(regler)`.
 ```bash
 python3 tool/bouche.py     # la pièce 3D et ses formes (bouche, langue, sourcils, paupières) → assets/3d/bouche.json
@@ -75,7 +75,7 @@ python3 tool/bouches.py    # les pistes labiales → assets/voix/bouches.json : 
 ```
 Les pistes suivent les mots : les formes de bouche viennent des règles de prononciation de
 [TalkingHead](https://github.com/met4citizen/TalkingHead) (licence MIT, outil de fabrication seulement), calées sur
-le son de chaque enregistrement. `Renardeau3D(suitVoix: true)` dit tout ce que la voix de l'application lit : il
+le son de chaque enregistrement. `Riko3D(suitVoix: true)` dit tout ce que la voix de l'application lit : il
 présente ainsi chaque leçon, chaque leçon en vidéo et chaque jeu.
 Pendant un enregistrement, les lèvres suivent sa piste ; le reste du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
 
@@ -89,7 +89,7 @@ squelette du modèle à sa première utilisation. Pour en ajouter un : une entr�
 ## Mon école : ajouter une matière (ou des chapitres)
 La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est écrit en dur :
 - chaque chapitre porte `"matiere": "<id>"` ; une matière décrite dans la section `matieres` (id, titre, couleur,
-  clair, modele `salle-<id>`, pose 2D de Renardeau, `presentation` dite par Renardeau, `embleme` écrit sur la façade)
+  clair, modele `salle-<id>`, pose 2D de Riko, `presentation` dite par Riko, `embleme` écrit sur la façade)
   devient une salle de classe dès qu'elle a au moins un chapitre, dans l'ordre de la section `matieres` ;
 - `maths` et `geometrie` sont déjà prévues : il suffit de mettre `"matiere": "maths"` ou `"matiere": "geometrie"` sur
   les nouveaux chapitres ;
@@ -99,9 +99,9 @@ La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est é
   calculée uniquement avec les étoiles des activités) sont dans `lib/data/ecole.dart` ;
 - la présentation de chaque salle est un enregistrement `salle-<id>` de `assets/voix/`, mot pour mot sa `presentation`
   (un test le vérifie).
-À la première ouverture, Renardeau présente son école ; le petit drapeau lance la visite, classe par classe.
+À la première ouverture, Riko présente son école ; le petit drapeau lance la visite, classe par classe.
 La carte s'agrandit toute seule (trois salles par rangée, six en paysage, chemin en serpentin) et la vue d'ensemble
-montre toujours toutes les classes ; elle s'approche quand Renardeau en présente une. Un modèle `salle-<id>.glb` absent est
+montre toujours toutes les classes ; elle s'approche quand Riko en présente une. Un modèle `salle-<id>.glb` absent est
 remplacé par un bâtiment dessiné en code.
 
 ## Publication
@@ -112,7 +112,7 @@ remplacé par un bâtiment dessiné en code.
 3. Première publication : `docs/PROMPT-MUSE.md`. Mises à jour : MCP ReleaseSync (aperçu, accord, envoi).
 
 ## À valider avant publication
-- Accord de la propriétaire des Ateliers de Renardeau (et d'Emma) pour l'usage de la mascotte, du modèle 3D
+- Accord de la propriétaire de l'école de Riko (et d'Emma) pour l'usage de la mascotte, du modèle 3D
   et des objets 3D dans cette application.
 - La politique de confidentialité du site doit mentionner l'application.
 - Le rendu 3D (WebView) et la voix doivent être essayés sur un vrai téléphone Android : ils ne peuvent pas

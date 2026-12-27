@@ -1,5 +1,5 @@
-name: renardeau
-description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
+name: riko
+description: "L'école de Riko : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
 version: 1.22.0+27
 
@@ -41,7 +41,7 @@ flutter:
     # vidéos de cours, dans la version sans Internet seulement (tool/videos-hors-ligne.py)
     - path: assets/videos-cours/
       flavors: [horsligne]
-    - assets/renardeau/
+    - assets/riko/
     - assets/data/
     - assets/3d/
     - assets/3d/profs/gestes.bin

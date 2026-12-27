@@ -468,7 +468,7 @@ class _ChoixCollection extends StatelessWidget {
       ]);
 }
 
-/// Le score total Renardeau, son détail, et le compte des cartes par métal.
+/// Le score total Riko, son détail, et le compte des cartes par métal.
 class _Score extends StatelessWidget {
   const _Score(this.a);
   final Album a;
@@ -481,7 +481,7 @@ class _Score extends StatelessWidget {
         ),
         child: Column(children: [
           Row(children: [
-            const Renardeau('eleve-trophee', hauteur: 112),
+            const Riko('eleve-trophee', hauteur: 112),
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

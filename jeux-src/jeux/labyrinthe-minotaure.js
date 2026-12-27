@@ -1,10 +1,10 @@
 // jeux/labyrinthe-minotaure.js
 // Jeu — Le fil d'Ariane (contes et mythes, après la leçon 403 « Ulysse et le Minotaure »).
 // Un labyrinthe vu de haut, généré puis vérifié par le code : tout est relié, le chemin vers le centre existe,
-// il est assez long et il a des carrefours. Renardeau joue Thésée. L'enfant le guide avec les flèches (ou en
+// il est assez long et il a des carrefours. Riko joue Thésée. L'enfant le guide avec les flèches (ou en
 // glissant le doigt) : le fil rouge se déroule derrière lui et s'enroule s'il revient sur ses pas. Au centre, il
 // prend l'étoile et répond à une question : Thésée ou Ulysse ? Puis il suit le fil pour ressortir.
-// Le Minotaure n'est jamais montré : Renardeau raconte. Pas de chrono, pas de vies.
+// Le Minotaure n'est jamais montré : Riko raconte. Pas de chrono, pas de vies.
 const ID = 'labyrinthe-minotaure';
 const MANCHES = 6;
 const TAILLES = [3, 3, 5, 5, 5, 5];
@@ -447,7 +447,7 @@ export default {
       }
     }
 
-    // début : le premier labyrinthe est prêt pendant que Renardeau présente le jeu
+    // début : le premier labyrinthe est prêt pendant que Riko présente le jeu
     preparer(0);
     renard.groupe.rotation.set(0, 0, 0);
     api.jouer('Wave_One_Hand');

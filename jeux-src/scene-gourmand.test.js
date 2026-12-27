@@ -4,7 +4,7 @@ const path = require('path'), assert = require('assert'), { donnees, gourmand } 
 module.exports = async (page) => {
   const d = donnees({ monde: 'gourmand', films: [] }), quoi = (process.env.QUOI || 'recettes,menus,courses,aliments,jeux,chateau,large').split(','); if (!quoi.includes('film')) d.sac.contes.push('gourmand');
   const demandes = () => page.evaluate(() => window.__envois || []);
-  await page.evaluate(() => { window.__envois = []; const a = window.Renardeau; window.Renardeau = { postMessage: (m) => { window.__envois.push(JSON.parse(m)); a?.postMessage?.(m); } }; });
+  await page.evaluate(() => { window.__envois = []; const a = window.Riko; window.Riko = { postMessage: (m) => { window.__envois.push(JSON.parse(m)); a?.postMessage?.(m); } }; });
   await page.evaluate((x) => { void window.aventure.maj(x); }, d); // la cantine n'est pas encore lue : le monde la demande, puis elle arrive
   await page.waitForFunction(() => window.__envois.some((m) => m.type === 'cantine' && m.ou === 'donnees'), null, { timeout: 30000 }); d.gourmand = gourmand; await page.evaluate((x) => { void window.aventure.maj(x); }, d);
   await page.waitForFunction(() => document.querySelector('#attente').classList.contains('fini'), null, { timeout: 60000 }); const photo = (n) => page.screenshot({ path: path.join(__dirname, 'captures-test', `gourmand-${n}.png`) });

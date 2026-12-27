@@ -3,7 +3,7 @@
 // Un instrument dessiné en code (formes simples three.js) tourne doucement sur un socle. L'enfant choisit sa
 // famille avec trois gros boutons (ou en touchant une caisse) : cordes, vents ou percussions.
 // L'instrument vole ensuite dans la bonne caisse. Une erreur est toujours expliquée.
-// Pas de chrono, pas de vies. Aucun personnage n'est dessiné en code : seul Renardeau est un modèle 3D.
+// Pas de chrono, pas de vies. Aucun personnage n'est dessiné en code : seul Riko est un modèle 3D.
 export const FAMILLES = [
   { id: 'cordes', nom: 'Cordes', couleur: '#E8731A', classe: 'texte', emoji: '🎻' },
   { id: 'vents', nom: 'Vents', couleur: '#2864B7', classe: 'bleu texte', emoji: '🎺' },

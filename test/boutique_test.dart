@@ -7,19 +7,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/boutique.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/scolarite.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/boutique.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/boutique.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/scolarite.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/boutique.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class FauxMagasin implements Magasin {
@@ -76,7 +76,7 @@ void main() {
     t.view.physicalSize = const Size(1080, 2280);
     t.view.devicePixelRatio = 2.6;
     addTearDown(t.view.reset);
-    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w)));
+    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: w)));
     await t.pumpAndSettle();
   }
 

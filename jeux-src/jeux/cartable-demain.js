@@ -4,7 +4,7 @@
 // L'enfant touche celles qui vont dans le cartable, laisse le reste, puis appuie sur « C'est prêt ».
 // Une affaire inutile touchée ou un oubli : l'erreur est expliquée, puis on continue. Pas de chrono, pas de vies.
 // Tout ce qui est attendu est calculé par le code à partir de l'emploi du temps.
-// Modèles : Renardeau, objets officiels (crayon, voiture, domino, bille), objet animé « cartable » (décor seulement).
+// Modèles : Riko, objets officiels (crayon, voiture, domino, bille), objet animé « cartable » (décor seulement).
 // Livres, cahier, sac de sport, gomme, règle, tableau et chambre sont dessinés en code avec des formes simples.
 
 const N = 6;
@@ -308,7 +308,7 @@ export default {
       return g;
     };
 
-    // ---------- Renardeau et le cartable (objet animé : décor qui réagit, jamais une réponse)
+    // ---------- Riko et le cartable (objet animé : décor qui réagit, jamais une réponse)
     const SAC = new THREE.Vector3(1.8, 0.9, -0.3);
     renard.groupe.position.set(-1.8, 0, -0.3);
     renard.groupe.scale.setScalar(0.75);

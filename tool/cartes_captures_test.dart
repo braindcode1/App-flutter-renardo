@@ -5,26 +5,26 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/devoir.dart';
-import 'package:renardeau/ecrans/jeu_cartes.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/carte_devoir.dart';
-import 'package:renardeau/widgets/carte_ultra.dart';
-import 'package:renardeau/widgets/fin_du_jeu.dart';
-import 'package:renardeau/widgets/perfect.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/devoir.dart';
+import 'package:riko/ecrans/jeu_cartes.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/carte_devoir.dart';
+import 'package:riko/widgets/carte_ultra.dart';
+import 'package:riko/widgets/fin_du_jeu.dart';
+import 'package:riko/widgets/perfect.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures du jeu des cartes et des devoirs (écrans pour le site et les stores).
@@ -34,7 +34,7 @@ void main() {
   final dossier = Platform.environment['CAPTURES'] ?? '${Directory.current.path}/captures/cartes';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -93,7 +93,7 @@ void main() {
       ..physicalSize = const Size(824, 1830)
       ..devicePixelRatio = 2;
     addTearDown(t.view.reset);
-    await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w));
+    await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: w));
     await t.pump(const Duration(milliseconds: 500));
   }
 

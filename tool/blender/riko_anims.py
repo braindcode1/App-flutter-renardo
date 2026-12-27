@@ -1,4 +1,4 @@
-# Améliore les animations de renardeau.glb dans Blender, sans toucher au maillage ni aux textures.
+# Améliore les animations de riko.glb dans Blender, sans toucher au maillage ni aux textures.
 #
 # Constat sur le modèle d'origine : le squelette a une queue (Tail1-3), des oreilles (Ear1-2), une mâchoire
 # (Jaw) et des doigts, tous liés au maillage, mais AUCUNE des 16 animations ne les fait bouger (48 pistes :
@@ -7,7 +7,7 @@
 #
 # Ce script :
 #   1. ajoute à chaque clip une queue qui ondule (vague qui descend la queue), des oreilles vivantes, la bouche
-#      qui bouge quand Renardeau parle ou se réjouit, et des doigts légèrement repliés ;
+#      qui bouge quand Riko parle ou se réjouit, et des doigts légèrement repliés ;
 #      tout est périodique sur la durée du clip : les boucles restent parfaites ;
 #   2. referme les coutures (raccord en douceur des dernières images sur la première pose) et retire la dérive ;
 #   3. ajoute trois clips courts : « Oui », « Non », « Tete_penchee » (sur la base de Idle_11) ;

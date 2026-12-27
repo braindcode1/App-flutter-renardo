@@ -168,6 +168,6 @@ export function surChemin(chemin, s) {
   return { x: p.x + (q.x - p.x) * t, y: p.y + (q.y - p.y) * t, z: p.z + (q.z - p.z) * t, dx: (q.x - p.x) / l, dz: (q.z - p.z) / l };
 }
 
-/** Animation de Renardeau devant un stand : celle reçue si le modèle l'a, sinon la valeur par défaut. */
+/** Animation de Riko devant un stand : celle reçue si le modèle l'a, sinon la valeur par défaut. */
 export const ANIMATION_DEFAUT = 'Hop_with_Arms_Raised';
 export const animationDuStand = (stand, connues) => (stand && connues.includes(stand.animation) ? stand.animation : ANIMATION_DEFAUT);

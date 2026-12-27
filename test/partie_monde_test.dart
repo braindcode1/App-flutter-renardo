@@ -5,12 +5,12 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/amis.dart';
-import 'package:renardeau/jeux/partie_en_ligne.dart';
-import 'package:renardeau/jeux/partie_monde.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/amis.dart';
+import 'package:riko/jeux/partie_en_ligne.dart';
+import 'package:riko/jeux/partie_monde.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Personnage qui(String id) => personnages.followedBy(eleves).firstWhere((p) => p.id == id);

@@ -1,6 +1,6 @@
 // Jeu — Qui travaille où ? : découvrir les institutions françaises (mairie, Assemblée nationale, Sénat, Élysée).
-// Renardeau est le commentateur : il pose chaque question à voix haute, l'enfant touche le bon panneau,
-// puis Renardeau commente (une erreur est toujours expliquée avec la bonne réponse). Pas de chrono, pas de vies.
+// Riko est le commentateur : il pose chaque question à voix haute, l'enfant touche le bon panneau,
+// puis Riko commente (une erreur est toujours expliquée avec la bonne réponse). Pas de chrono, pas de vies.
 // Les images des panneaux viennent du serveur local (/images/<nom>.webp) ; une couleur de secours les remplace
 // si le chargement échoue. Cadres, étiquettes et socles sont dessinés en code.
 const LIEUX = [
@@ -9,7 +9,7 @@ const LIEUX = [
   { id: 'senat', nom: 'Le Sénat', cetait: 'le Sénat', couleur: '#7754BC', secours: '#C2B0E3' },
   { id: 'elysee', nom: "L'Élysée", cetait: "l'Élysée", couleur: '#F2B33D', secours: '#F8DDA6' },
 ];
-// q : la question lue par Renardeau ; r : le bon panneau ; fait : ce que Renardeau explique ensuite (toujours).
+// q : la question lue par Riko ; r : le bon panneau ; fait : ce que Riko explique ensuite (toujours).
 const QUESTIONS = [
   { q: 'Où travaille le maire ?', r: 'mairie', fait: 'Le maire travaille à la mairie. Il dirige la commune avec le conseil municipal.' },
   { q: 'Où va-t-on pour se marier ?', r: 'mairie', fait: 'On se marie à la mairie.' },
@@ -150,7 +150,7 @@ export default {
     });
     await Promise.all(attentes);
 
-    // Renardeau, le commentateur, devant et au milieu ; le toucher fait répéter la question
+    // Riko, le commentateur, devant et au milieu ; le toucher fait répéter la question
     renard.groupe.position.set(0, 0, 5.2);
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Wave_One_Hand');
@@ -218,7 +218,7 @@ export default {
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Talk_with_Right_Hand_Open' });
         api.apres(5, nouvelle);
       } else {
-        // l'erreur est expliquée gentiment : le panneau touché rougit, le bon est montré, Renardeau dit pourquoi
+        // l'erreur est expliquée gentiment : le panneau touché rougit, le bon est montré, Riko dit pourquoi
         const faux = panneaux[i];
         faux.matCadre.color.set('#C0392B');
         api.tween(faux.g.rotation, { z: 0.07 }, 0.1, 'sortie').then(() => api.tween(faux.g.rotation, { z: 0 }, 0.4, 'elastique'));
@@ -238,7 +238,7 @@ export default {
     hud.temps(0);
     api.dire(`Qui travaille où ? ${IDEE}`);
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu avant la première question
+    // on laisse à Riko le temps de dire l'idée du jeu avant la première question
     api.apres(7, nouvelle);
 
     return () => {};
