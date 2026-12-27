@@ -697,7 +697,7 @@ class LigneJeu extends StatelessWidget {
       icone: IconeJeu(jeu: jeu, ouvert: ouvert, taille: 70),
       titre: jeu.titre,
       sousTitre: [nomMatiere(ileDuJeu(jeu, contenu)), logiqueDuJeu(jeu.id).nom, ?classe?.court].join(' · '),
-      bas: ouvert ? Etoiles(progres.etoilesJeu(jeu.id), taille: 18) : const Text('À débloquer', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: Couleurs.rouge)),
+      bas: ouvert ? Etoiles(progres.etoilesJeu(jeu.id), taille: 18) : Text(progres.jeuDeSesClasses(jeu, contenu) ? 'À débloquer' : 'Autre classe', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: Couleurs.rouge)),
       bouton: ouvert ? 'Jouer' : 'Voir',
       couleur: ouvert ? jeu.couleur : _gris,
       onTap: onTap,

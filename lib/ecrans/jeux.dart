@@ -251,7 +251,7 @@ class _Chargement extends StatelessWidget {
 
 /// Phrase qui explique comment ouvrir un jeu fermé, et l'activité à faire s'il y en a une précise.
 (String, Activite?) commentOuvrir(Jeu jeu, Contenu contenu, Progres progres) {
-  final liee = jeu.activite == null ? null : contenu.activites.where((a) => a.num == jeu.activite).firstOrNull;
+  final liee = progres.leconQuiOuvre(jeu, contenu);
   if (liee != null) {
     return ('Ce jeu est encore fermé. Fais l\'activité « ${liee.titre} », dans le chapitre « ${contenu.chapitre(liee.chap).titre.replaceAll('IA', 'I.A.')} », pour l\'ouvrir !', liee);
   }

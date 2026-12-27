@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../data/boutique.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
@@ -287,9 +288,36 @@ Map<int, Jeu> jeuxDesCours(Contenu contenu) => _jeuxDesCours[contenu] ??= () {
     }();
 final _jeuxDesCours = Expando<Map<int, Jeu>>();
 
+/// Les leçons qui proposent ce jeu, la sienne comprise.
+List<Activite> leconsDuJeu(Jeu j, Contenu contenu) {
+  final parLecon = jeuxDesCours(contenu);
+  return [for (final a in contenu.activites) if (a.num == j.activite || parLecon[a.num] == j) a];
+}
+
+/// Les jeux d'une classe : ceux que ses leçons ouvrent.
+Set<Jeu> jeuxDeLaClasse(int age, Contenu contenu) => {
+      for (final j in jeux)
+        if (j.activite != null && leconsDuJeu(j, contenu).any((a) => a.ageMin == age)) j,
+    };
+
 extension JeuxOuverts on Progres {
   /// Le jeu est ouvert : par sa leçon, par le nombre d'activités, ou par une autre leçon qui le propose.
-  bool ouvert(Jeu j, Contenu contenu) => jeuOuvert(j.seuil, activite: j.activite) || jeuxDesCours(contenu).entries.any((e) => e.value == j && faite(e.key));
+  /// Un jeu suit sa leçon : il est dans les classes de toutes les leçons qui le proposent (docs/MODELE-ECONOMIQUE.md). Classe
+  /// fermée, jeu fermé, même si la leçon avait été faite.
+  bool ouvert(Jeu j, Contenu contenu) =>
+      jeuDeSesClasses(j, contenu) &&
+      (jeuOuvert(j.seuil, activite: j.activite) || leconsDuJeu(j, contenu).any((a) => faite(a.num) && leconOuverte(a)));
+
+  /// Le jeu est dans une classe ouverte. Les jeux sans leçon s'ouvrent avec le nombre d'activités, dans toutes les classes.
+  bool jeuDeSesClasses(Jeu j, Contenu contenu) => accesComplet || j.activite == null || leconsDuJeu(j, contenu).any(leconOuverte);
+
+  /// La leçon qui ouvre le jeu : la sienne, ou celle d'une classe ouverte qui le propose aussi.
+  Activite? leconQuiOuvre(Jeu j, Contenu contenu) {
+    if (j.activite == null) return null;
+    final lecons = leconsDuJeu(j, contenu), sienne = lecons.where((a) => a.num == j.activite).firstOrNull;
+    if (sienne == null || leconOuverte(sienne)) return sienne;
+    return lecons.where(leconOuverte).firstOrNull ?? sienne;
+  }
 }
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles

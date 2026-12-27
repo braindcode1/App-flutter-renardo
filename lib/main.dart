@@ -7,6 +7,7 @@ import 'app/tablette.dart';
 import 'app/theme.dart';
 import 'app/version.dart';
 import 'widgets/controle_overlay.dart';
+import 'data/boutique.dart';
 import 'data/cartes.dart';
 import 'data/contenu.dart';
 import 'data/fetes.dart';
@@ -47,6 +48,7 @@ Future<void> main() async {
   Sons.permis = () => progres.sonsCircuit;
   Equipe.lire(progres);
   progres.addListener(() => Equipe.lire(progres)); // un autre enfant : son guide
+  await progres.preparerAcces(); // une application déjà utilisée garde toutes ses classes
   await progres.preparerScolarite();
   await Album.charger();
   await chargerKits();
@@ -54,6 +56,7 @@ Future<void> main() async {
   await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
+  unawaited(Boutique.demarrer(progres)); // retrouve les achats faits avec ce compte Google
 }
 
 class RenardeauApp extends StatelessWidget {

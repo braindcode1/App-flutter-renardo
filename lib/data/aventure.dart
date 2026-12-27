@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'boutique.dart';
 import '../jeux/catalogue.dart';
 import 'aventure_cartes.dart';
 import 'contenu.dart';
@@ -200,7 +201,9 @@ extension Aventure on Progres {
 List<Activite> leconsDuMonde(MondeElement m, Contenu contenu) => [for (final s in contenu.salles) if (m.matieres.contains(s.id)) ...s.activites];
 
 /// Les six pierres d'un village : jusqu'à deux leçons réussies, puis les suivantes (la première est conseillée).
-List<Map<String, Object?>> pierresDuVillage(List<Activite> lecons, Progres progres, {int combien = 6}) {
+List<Map<String, Object?>> pierresDuVillage(List<Activite> toutes, Progres progres, {int combien = 6}) {
+  // les classes ouvertes seulement ; un village qui n'en a aucune montre ses leçons, et la page dit « une autre classe »
+  final ouvertes = toutes.where(progres.leconOuverte).toList(), lecons = ouvertes.isEmpty ? toutes : ouvertes;
   final faites = [for (final a in lecons) if (progres.faite(a.num)) a], reste = [for (final a in lecons) if (!progres.faite(a.num)) a];
   final niveau = progres.niveauScolaire;
   if (niveau != null) {
@@ -252,7 +255,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
         'titre': j.titre,
         'salle': salleDe[j.activite] ?? 'arbre',
         'etoiles': progres.etoilesJeu(j.id),
-        if (!progres.ouvert(j, contenu)) ...j.activite != null ? {'num': j.activite} : {'manque': j.seuil - progres.terminees},
+        if (!progres.ouvert(j, contenu)) ...j.activite != null ? {'num': progres.leconQuiOuvre(j, contenu)?.num ?? j.activite} : {'manque': j.seuil - progres.terminees},
       },
   ];
 }

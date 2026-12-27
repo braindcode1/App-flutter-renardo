@@ -1,3 +1,4 @@
+import 'boutique.dart';
 import 'aventure.dart';
 import 'aventure_cartes.dart';
 import 'cantine.dart';
@@ -157,8 +158,9 @@ class PasseportProgression {
     bool cristal,
   ) {
     final niveau = progres.niveauScolaire;
+    final ouvertes = lecons.where(progres.leconOuverte).toList();
     final c = [
-      for (final l in lecons)
+      for (final l in ouvertes.isEmpty ? lecons : ouvertes)
         if ((familles[l.num] ?? (progres.faite(l.num) ? 5 : 0)) < 5) l,
     ];
     // Les familles déjà avancées sont à finir en priorité, à niveau égal.

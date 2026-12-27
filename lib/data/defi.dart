@@ -1,4 +1,5 @@
 import '../jeux/catalogue.dart';
+import 'boutique.dart';
 import 'contenu.dart';
 import 'parcours_jour.dart';
 import 'progres.dart';
@@ -40,7 +41,7 @@ class Defi {
     final graine = jour.year * 372 + jour.month * 31 + jour.day;
     final aFaire = [
       for (final a in c.parcours)
-        if (!p.faite(a.num)) a,
+        if (!p.faite(a.num) && p.leconOuverte(a)) a,
     ];
     final lecons = aFaire.isEmpty ? c.activites : aFaire.take(6).toList();
     final lecon = lecons[graine % lecons.length];

@@ -18,6 +18,7 @@ import '../widgets/saisie_code.dart';
 import 'cahier.dart';
 import 'enfants.dart';
 import 'fete_classe.dart';
+import 'boutique.dart';
 
 /// La couleur de chaque classe, la même partout.
 Color couleurDeClasse(NiveauScolaire n) => const [Couleurs.orange, Couleurs.vert, Couleurs.bleu, Couleurs.rouge, Couleurs.sapin, Couleurs.violet][n.index];
@@ -102,7 +103,7 @@ Future<NiveauScolaire?> demanderClasse(BuildContext context, {required String ti
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Text(titre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 4),
-            const Text('Ses leçons et ses jeux passeront devant. Les autres classes restent ouvertes.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w600)),
+            const Text('Ses leçons et ses jeux passeront devant.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w600)),
             const SizedBox(height: 16),
             ChoixClasse(choisie: actuelle, onChoix: (n) => Navigator.of(context).pop(n)),
           ]),
@@ -226,7 +227,9 @@ class EcranScolarite extends StatelessWidget {
         ],
       ),
     );
-    if (ok ?? false) await progres.passerEn(p.id, s.niveau);
+    if (!(ok ?? false)) return;
+    await progres.passerEn(p.id, s.niveau);
+    if (context.mounted) await ouvrirSiFermee(context, contenu, progres, p.id, s.niveau);
   }
 
   @override
@@ -258,7 +261,9 @@ class EcranScolarite extends StatelessWidget {
                           label: Text(n == null ? 'Choisir la classe' : 'Corriger la classe'),
                           onPressed: () async {
                             final c = await demanderClasse(context, titre: 'En quelle classe est ${p.nom} ?', actuelle: n);
-                            if (c != null) await progres.changerNiveauScolaire(id, c);
+                            if (c == null) return;
+                            await progres.changerNiveauScolaire(id, c);
+                            if (context.mounted) await ouvrirSiFermee(context, contenu, progres, id, c);
                           },
                         ),
                       ]),
@@ -419,6 +424,7 @@ class _EcranPassageState extends State<EcranPassage> {
     final p = widget.progres, annee = AnneeFinie(Album(widget.contenu, p), ancien), vers = s.cle == 'finir' ? null : s.niveau;
     await p.feterClasse(ancien, vers, parfaite: annee.parfaite);
     await p.passerEn(p.profilActif, s.niveau);
+    if (mounted) await ouvrirSiFermee(context, widget.contenu, p, p.profilActif, s.niveau);
     if (!mounted) return;
     setState(() {
       nouveau = s.niveau;

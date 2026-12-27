@@ -28,13 +28,16 @@ import 'quiz.dart';
 import 'video_lecon.dart';
 import 'visite.dart';
 import '../data/personnages.dart';
+import '../data/boutique.dart';
+import 'boutique.dart';
 
 export 'quiz.dart' show etoilesQuiz;
 
 /// Le texte de la leçon est remplacé par l'animation : « Lis le texte » devient « Regarde la leçon ».
 String etapeAffichee(String etape) => etape.replaceFirst(RegExp(r"^Lis (le texte|ce texte|la leçon|l'explication)"), 'Regarde la leçon animée');
 
-class EcranActivite extends StatefulWidget {
+/// Une leçon. Celle d'une classe fermée montre la page « une autre classe », et s'ouvre toute seule après le déblocage.
+class EcranActivite extends StatelessWidget {
   const EcranActivite({super.key, required this.contenu, required this.progres, required this.activite, this.dureeVoix});
   final Contenu contenu;
 
@@ -50,10 +53,25 @@ class EcranActivite extends StatefulWidget {
   }
 
   @override
-  State<EcranActivite> createState() => _EcranActiviteState();
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) => progres.leconOuverte(activite)
+            ? _Lecon(contenu: contenu, progres: progres, activite: activite, dureeVoix: dureeVoix)
+            : ClasseFermee(contenu: contenu, progres: progres, activite: activite),
+      );
 }
 
-class _EcranActiviteState extends State<EcranActivite> {
+class _Lecon extends StatefulWidget {
+  const _Lecon({required this.contenu, required this.progres, required this.activite, this.dureeVoix});
+  final Contenu contenu;
+  final Duration? dureeVoix;
+  final Progres progres;
+  final Activite activite;
+  @override
+  State<_Lecon> createState() => _LeconState();
+}
+
+class _LeconState extends State<_Lecon> {
   late final a = widget.activite;
   late final prof = Equipe.presentateur(widget.contenu.chapitres.where((c) => c.n == a.chap).firstOrNull?.matiere);
   late final chap = widget.contenu.chapitre(a.chap);

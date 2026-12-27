@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/boutique.dart';
+import 'boutique.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/devoirs.dart';
@@ -37,16 +39,29 @@ enum EtapeDevoir {
 /// Le devoir d'une leçon. Le professeur est toujours là : le bouton « Demander de l'aide » suit toujours le même fil,
 /// avec les voix déjà enregistrées : « Je suis là pour t'aider », « Écoute bien, je te réexplique », la voix du cours,
 /// « C'est plus clair ? », « À toi maintenant ! ».
-class EcranDevoir extends StatefulWidget {
+class EcranDevoir extends StatelessWidget {
   const EcranDevoir({super.key, required this.activite, required this.contenu, required this.progres});
   final Activite activite;
   final Contenu contenu;
   final Progres progres;
   @override
-  State<EcranDevoir> createState() => _EcranDevoirState();
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) =>
+            progres.leconOuverte(activite) ? _Devoir(activite: activite, contenu: contenu, progres: progres) : ClasseFermee(contenu: contenu, progres: progres, activite: activite),
+      );
 }
 
-class _EcranDevoirState extends State<EcranDevoir> {
+class _Devoir extends StatefulWidget {
+  const _Devoir({required this.activite, required this.contenu, required this.progres});
+  final Activite activite;
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  State<_Devoir> createState() => _DevoirState();
+}
+
+class _DevoirState extends State<_Devoir> {
   late final a = widget.activite;
   late final chap = widget.contenu.chapitre(a.chap);
   late final couleur = couleurHex(chap.couleur), clair = couleurHex(chap.clair);
