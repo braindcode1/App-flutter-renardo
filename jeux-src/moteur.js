@@ -160,6 +160,9 @@ function placerJauge() {
 /** N'écrit que ce qui change : beaucoup de jeux mettent l'affichage à jour à chaque image, et chaque écriture refait la mise en page. */
 const ecrire = (el, t) => { if (el.textContent !== String(t)) el.textContent = t; };
 
+/** L'application lit la question affichée si elle a son enregistrement (« dit-q-… »), sinon silence. Un court délai : certaines questions changent plusieurs fois de suite. */
+const lireQuestion = () => { clearTimeout(hud.l2); hud.l2 = setTimeout(() => envoyer('lire', { texte: hud.q || '' }), 120); };
+
 const hud = {
   /** Score affiché en haut à gauche (⭐ n). */
   score(n) { etat.score = n; ecrire($('#score'), `⭐ ${n}`); },
@@ -170,7 +173,7 @@ const hud = {
   /** Petite consigne sous la barre du haut. */
   consigne(t) { ecrire($('#consigne'), t); },
   /** Grand cartouche blanc (question, phrase à lire) ; `null` le cache. */
-  question(t) { if (hud.q === t) return; hud.q = t; $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); },
+  question(t) { if (hud.q === t) return; hud.q = t; $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); lireQuestion(); },
   /** Jauge violette avec un texte (« La machine apprend : 3 / 12 ») ; `null` la cache. */
   jauge(texte, ratio = 0) { const j = `${texte} ${ratio.toFixed(3)}`; if (hud.j === j) return; hud.j = j; $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; placerJauge(); } },
   /** Message qui rebondit au milieu de l'écran (« Bravo ! »). Vert par défaut, rouge '#C0392B' pour une erreur. */

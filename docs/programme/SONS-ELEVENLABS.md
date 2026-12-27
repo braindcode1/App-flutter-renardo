@@ -58,3 +58,8 @@ Deux listes, écrites par `node jeux-src/phrases.mjs` puis `python3 tool/voix/a_
 Pour chaque son : `assets/voix/<nom>.mp3`, une ligne dans `assets/voix/index.json` (pour un mot étranger : la valeur `affiche`), et la bouche
 dans `bouches.json` pour la voix de Simon. Ensuite relancer `a_enregistrer.py`. Les boutons pour écouter apparaissent tout seuls dans les leçons ;
 dans « Le tour des bonjours », quand les dix bonjours sont là. Faire relire les mots par une personne qui parle la langue.
+
+## Les questions des quiz et des jeux (27 décembre 2026)
+
+2 733 voix de Simon (une seule prise) : toutes les phrases « vrai ou faux » (`quiz-<leçon>-<rang>`), les questions des jeux (`dit-q-…`) et les dialogues
+45 à 49 du Grand Monde. `test/voix_test.dart` vérifie que chaque phrase de quiz a sa voix, avec son texte exact.

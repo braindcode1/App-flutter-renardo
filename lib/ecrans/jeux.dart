@@ -447,10 +447,12 @@ class _EcranJeuState extends State<EcranJeu> {
             _consigneDite = true;
             if (widget.regleDite) return;
             Voix.instance.direClip('jeu-${widget.jeu.id}');
-          } else {
+          } else if (Voix.instance.enCours != '${m['texte']}') {
             Voix.instance.reagir('${m['texte']}');
           }
         }
+      case 'lire':
+        if (widget.progres.lectureAuto) await _lireQuestion('${m['texte'] ?? ''}');
       case 'clip':
         // jeux de langues : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
         final nom = '${m['nom'] ?? ''}';
@@ -458,11 +460,26 @@ class _EcranJeuState extends State<EcranJeu> {
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':
+        _question = '';
         final etoiles = (m['etoiles'] as num? ?? 1).toInt().clamp(1, 3);
         final score = (m['score'] as num? ?? 0).toInt();
         final record = await widget.progres.noterJeu(widget.jeu.id, etoiles: etoiles, score: score);
         if (mounted) await _resultat(etoiles, '${m['phrase'] ?? ''}', record);
     }
+  }
+
+  /// La question affichée par le jeu, à lire dès que la voix en cours a fini (la consigne, « Bravo ! »).
+  String _question = '';
+
+  /// Lit la question du jeu si elle a son propre enregistrement (« dit-q-… ») ; sinon, silence : elle est écrite à l'écran.
+  Future<void> _lireQuestion(String texte) async {
+    _question = texte;
+    final voix = Voix.instance;
+    if (!(voix.clipPour(texte)?.startsWith('dit-q-') ?? false)) return;
+    while (mounted && _question == texte && voix.enCours != null && voix.enCours != texte && !(voix.clipPour(voix.enCours!)?.startsWith('dit-q-') ?? false)) {
+      await Future<void>.delayed(const Duration(milliseconds: 150));
+    }
+    if (mounted && _question == texte && voix.enCours != texte) await voix.dire(texte);
   }
 
   late final kit = Kit.duJeu(widget.jeu.id);

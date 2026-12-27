@@ -48,6 +48,16 @@ void main() {
     }
   });
 
+  test('toutes les phrases des quiz ont leur voix, avec leur texte exact', () {
+    final contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+    final dites = {for (final t in index.values) '$t'.trim()};
+    for (final a in contenu.activites.where((a) => a.type == 'vraifaux')) {
+      for (final i in a.items) {
+        expect(dites, contains(i.replaceAll('IA', 'I.A.').trim()), reason: 'leçon ${a.num}');
+      }
+    }
+  });
+
   test('les phrases fixes à enregistrer sont exactement celles des écrans', () {
     expect(phrases['accueil'], phraseAccueil);
     final ecrans = ['atelier', 'quiz'].map((e) => File('lib/ecrans/$e.dart').readAsStringSync().replaceAll(r"\'", "'")).join();

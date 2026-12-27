@@ -919,6 +919,11 @@ void main() {
       await etat.recevoir('{"type":"clip","nom":"en-cat","texte":"cat"}');
       // ignore: avoid_dynamic_calls
       await etat.recevoir('{"type":"clip","nom":"../autre","texte":"x"}');
+      // la question affichée : lue si elle est enregistrée, sinon silence
+      // ignore: avoid_dynamic_calls
+      await etat.recevoir('{"type":"lire","texte":"Une question sans enregistrement"}');
+      // ignore: avoid_dynamic_calls
+      await etat.recevoir('{"type":"lire","texte":""}');
       await t.pump();
       expect(find.byType(EcranJeu), findsOneWidget);
     });
