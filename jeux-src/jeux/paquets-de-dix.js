@@ -68,7 +68,7 @@ export default {
       pommes.push(o);
     }
 
-    // ---------- Renardeau, à droite du tas
+    // ---------- Riko, à droite du tas
     renard.groupe.position.set(2.3, 0, -2.6);
     renard.groupe.rotation.y = -0.45;
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

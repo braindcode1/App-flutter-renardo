@@ -1,5 +1,5 @@
 // jeux/potager-aires.js
-// Jeu — Le potager de Renardeau : les aires (maths, après la leçon 164 « Les aires »).
+// Jeu — Le potager de Riko : les aires (maths, après la leçon 164 « Les aires »).
 // Sur un quadrillage de 6 × 5 carreaux, l'enfant touche un carreau : le potager s'agrandit depuis le coin orange
 // jusqu'à ce carreau. Il doit obtenir l'aire demandée en carreaux. Tout rectangle qui convient est accepté.
 // Ensuite, une clôture fait le tour du potager : l'enfant compte ses morceaux (le périmètre).
@@ -76,7 +76,7 @@ export default {
     coin.castShadow = true;
     scene.add(coin);
 
-    // ---------- Renardeau et ses compagnons, derrière le potager
+    // ---------- Riko et ses compagnons, derrière le potager
     renard.groupe.position.set(0, 0, -2.8);
     renard.groupe.scale.setScalar(1.25);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -244,7 +244,7 @@ export default {
       poule?.reagir(false);
       api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
       if (erreurs >= 2) {
-        // après deux essais, Renardeau montre un potager qui convient
+        // après deux essais, Riko montre un potager qui convient
         api.boutons([]);
         api.apres(3, () => {
           const s = sols(cible).sort((p, q) => (Math.abs(p[0] - w) + Math.abs(p[1] - h)) - (Math.abs(q[0] - w) + Math.abs(q[1] - h)))[0];

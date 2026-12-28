@@ -69,7 +69,7 @@ export default {
       return m;
     };
 
-    // ---------- piste et estrade de Renardeau
+    // ---------- piste et estrade de Riko
     scene.add(plan(3.9,2.5,lambert('#23324A'),.008,.1,Z),plan(3.75,2.35,materiauGrain(THREE,'#eee8d8','#b9b19e','grain',3,2),.012,.1,Z));
     for(let i=0;i<7;i++){const rep=plan(.035,.13,new THREE.MeshBasicMaterial({color:'#577078'}),.017,-1.45+i*.5,Z+1.02);scene.add(rep);}
     scene.add(boite(2.2, 0.6, 1.3, '#1F5B45', 0, 0.3, -2.6));

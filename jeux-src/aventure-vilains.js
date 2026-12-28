@@ -1,4 +1,4 @@
-// Les petits vilains de brume : ils se promènent, boudent, et courent après Renardeau. On saute dessus, et ils retrouvent
+// Les petits vilains de brume : ils se promènent, boudent, et courent après Riko. On saute dessus, et ils retrouvent
 // le sourire. Aucun dessin ici : seulement leurs déplacements et ce qui se passe quand on les touche. Testé par aventure-course.test.mjs.
 export const VILAINS = {
   nuage: { nom: 'Le Boudeur', haut: 1.15, r: 0.62, v: 1.5, pieces: 3 },

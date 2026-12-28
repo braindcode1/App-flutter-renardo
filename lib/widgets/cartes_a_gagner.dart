@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../data/boutique.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
@@ -67,7 +68,10 @@ class LigneLecon extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(a.titre, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, height: 1.2)),
+                Row(children: [
+                  if (!album.progres.leconOuverte(a)) const Padding(padding: EdgeInsets.only(right: 5), child: Icon(Icons.lock_rounded, size: 17, color: Color(0xFF5B6275), semanticLabel: 'Autre classe')),
+                  Expanded(child: Text(a.titre, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, height: 1.2))),
+                ]),
                 const SizedBox(height: 2),
                 Text(
                   'Leçon ${a.num} · ${a.duree} · ${a.quiz ? 'quiz' : 'activité'}',

@@ -38,20 +38,20 @@ class ServeurJeux {
     // ses musiques (tool/musique-aventure/composer.py)
     if (chemin == '/missions.json') return 'assets/data/missions.json';
     if (RegExp(r'^/musique/[a-z]+\.ogg$').hasMatch(chemin)) return 'assets/musique/aventure${chemin.substring(8)}';
-    // la voix de Renardeau qui raconte les contes
+    // la voix de Riko qui raconte les contes
     if (chemin == '/voix/bouches.json') return 'assets/voix/bouches.json'; // les lèvres des joueurs de la récré
     if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js', '/scene-choeur.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
-    // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
+    if (const ['/jeu.bundle.js', '/scene-riko.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js', '/scene-recre.bundle.js', '/scene-choeur.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Riko 2D officiel des affiches de repli
     // la présentation de la première ouverture (jeux-src/demo.js)
     if (chemin == '/gsap.min.js') return 'assets/jeux/gsap.min.js';
     if (RegExp(r'^/(profs|carnets|bibliotheque|cantine/[ar])/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/circuit') return 'assets/jeux/circuit.html';
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
-    if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/riko/riko-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
     if (RegExp(r'^/3d/tenue/pull-[0-9]\.webp$').hasMatch(chemin)) return 'assets/3d/eleves/${chemin.substring(10, 16)}.bin'; // le pull d'un élève
-    if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Renardeau
+    if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Riko
     if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/|aventure/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // jeux de musique : notes, boucles et chansons, avec les paroles minutées
@@ -60,7 +60,7 @@ class ServeurJeux {
     if (chemin == '/cartes/cartes.json') return 'assets/data/cartes.json';
     if (RegExp(r'^/cartes/(carte|vege)-[0-9]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/cartes/(ultra/(eleve|magie)-[a-z0-9-]+|devoirs/[a-z0-9-]+)\.webp$').hasMatch(chemin)) return 'assets$chemin';
-    // fond de la scène de Renardeau : l'illustration de la leçon
+    // fond de la scène de Riko : l'illustration de la leçon
     final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|musique|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes|cultures|langues|evar)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
     if (fond != null) return 'assets/images/${fond.group(1)}';
     return null;
@@ -77,13 +77,13 @@ class ServeurJeux {
   static Future<ServeurJeux>? _partage;
   static Future<Uint8List>? _profsCommun;
 
-  /// Serveur commun à toutes les scènes de Renardeau, démarré une fois et gardé ouvert.
+  /// Serveur commun à toutes les scènes de Riko, démarré une fois et gardé ouvert.
   static Future<ServeurJeux> partage() => _partage ??= demarrer(const {}).catchError((Object e) {
         _partage = null;
         throw e;
       });
 
-  /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
+  /// Adresse de la scène de Riko (`cadre` : plein | boite ; `entree` : il arrive en marchant).
   /// Pour un élève, dit à la scène ce qu'il porte : elle reçoit tous les accessoires, et montre les bons.
   static String lunettes(String? perso) => switch (Equipe.de(perso ?? Equipe.guide.value)) {
         final Eleve e => '&lunettes=${Equipe.tenue(e).lunettes ? 1 : 0}&porte=${[for (final a in Equipe.tenue(e).accessoires.entries) '${a.key}_${a.value.id}'].join(',')}',
@@ -125,7 +125,7 @@ class ServeurJeux {
   /// Adresse du circuit des jeux.
   Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');
 
-  /// Noms (sans extension) des fichiers embarqués d'un dossier, ex. `assets/3d/circuit/` → {kart-renardeau, …}.
+  /// Noms (sans extension) des fichiers embarqués d'un dossier, ex. `assets/3d/circuit/` → {kart-riko, …}.
   static Future<Set<String>> fichiers(String dossier, String extension, [AssetBundle? bundle]) async {
     final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
     return {
@@ -146,7 +146,7 @@ class ServeurJeux {
       if (q.uri.path == '/config.json' || q.uri.path == '/3d/carte/liste.json') {
         r.headers.set('content-type', _types['json']!);
         r.add(utf8.encode(jsonEncode(q.uri.path == '/config.json' ? config : await modelesCarte())));
-      } else if (q.uri.path == '/3d/renardeau.glb') {
+      } else if (q.uri.path == '/3d/riko.glb') {
         // le personnage : celui demandé, sinon le guide choisi ; son fichier, puis les gestes communs à tous
         r.headers.set('content-type', _types['glb']!);
         r.headers.set('cache-control', 'no-store');

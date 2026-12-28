@@ -238,7 +238,7 @@ export default {
       return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
     };
 
-    // ---------- Renardeau et une petite fraise compagne
+    // ---------- Riko et une petite fraise compagne
     renard.groupe.position.set(-1.2, 0, 1.0);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, 0.25, 0);

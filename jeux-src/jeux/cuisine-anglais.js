@@ -1,8 +1,9 @@
-// Jeu — La cuisine de Renardeau (anglais, activités 85 et 93) : comprendre une consigne en anglais, c'est savoir quoi faire.
+// Jeu — La cuisine de Riko (anglais, activités 85 et 93) : comprendre une consigne en anglais, c'est savoir quoi faire.
 // Une étape de recette est jouée en anglais (« Add the milk. ») ; l'enfant touche le bon ingrédient ou ustensile parmi
-// quatre panneaux. Il glisse dans le saladier. Erreur : Renardeau dit l'étape en français et la consigne est rejouée.
+// quatre panneaux. Il glisse dans le saladier. Erreur : Riko dit l'étape en français et la consigne est rejouée.
 // Recette des pancakes (activité 85), puis celle du shortbread si l'activité 93 est faite ; « Bake for 20 minutes » :
-// Renardeau fait cuire lui-même, la plaque de biscuits apparaît. Jamais de micro.
+// Riko fait cuire lui-même, la plaque de biscuits apparaît. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie } from '../anglais.js';
 import { decorCuisine } from '../decor-langues-studio.js';
 
@@ -124,7 +125,9 @@ export default {
           p.g.rotation.y = -Math.PI / 2;
           await api.tween(p.g.rotation, { y: 0 }, 0.25, 'sortie');
         }));
-        return { consigne: etape.en, ecoute: () => k.ecouter(etape.en) };
+        // CP et CE1 : la traduction ; CM1 et plus : on écoute sans lire
+        const niv = niveau(api);
+        return { consigne: niv >= 4 ? 'Écoute la recette : que faut-il ?' : niv && niv < 3 ? `${etape.en} ${etape.fr}` : etape.en, ecoute: () => k.ecouter(etape.en) };
       },
       verifier(i) {
         const nom = panneaux[i].nom;
@@ -136,7 +139,7 @@ export default {
         return { juste: false, explication: `${etape.en.replace(/\.$/, '')} : ${etape.fr[0].toLowerCase()}${etape.fr.slice(1)} Ça, c'est ${OBJETS[nom][1]} ; il faut ${et(reste)}.` };
       },
       async bien(i) {
-        // une copie de l'image glisse dans le saladier ; Renardeau mélange
+        // une copie de l'image glisse dans le saladier ; Riko mélange
         const p = panneaux[i];
         p.libre = false;
         p.g.userData.cadre.material.color.set('#2E8B57');
@@ -174,7 +177,7 @@ export default {
           await api.tween(pile.scale, { x: 1, y: 1, z: 1 }, 0.6, 'rebond');
           api.etinceler(pile.position.clone().add(new THREE.Vector3(0, 0.5, 0)));
         } else {
-          // « Bake for 20 minutes » : Renardeau fait cuire, la plaque de biscuits apparaît
+          // « Bake for 20 minutes » : Riko fait cuire, la plaque de biscuits apparaît
           k.ecouter('Bake for 20 minutes.');
           api.hud.question('Bake for 20 minutes.');
           await api.attendre(1.6);

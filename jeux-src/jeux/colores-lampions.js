@@ -1,3 +1,4 @@
+import { niveau, nbChoix } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/colores-lampions.js
 // Jeu — Los colores (espagnol, après la leçon 181). Un lampion s'allume dans une couleur : l'enfant touche le mot
@@ -62,16 +63,26 @@ export default {
     };
 
     const tirage = [...api.melanger(COULEURS), ...api.melanger(COULEURS)].slice(0, 8);
-    const manches = tirage.map((c) => {
-      const autres = api.melanger(COULEURS.filter((x) => x !== c)).slice(0, 3);
+    // CP et CE1 : on entend le mot avant de le chercher ; CM2 et 6e : on mélange deux couleurs dites en espagnol
+    const niv = niveau(api), MELANGES = { naranja: ['rojo', 'amarillo'], verde: ['azul', 'amarillo'], morado: ['rojo', 'azul'] };
+    const manches = tirage.map((c, i) => {
+      const melange = (niv === 6 || (niv === 5 && i % 2 === 0)) && MELANGES[c.es];
+      const autres = api.melanger(COULEURS.filter((x) => x !== c && !(melange && melange.includes(x.es)))).slice(0, nbChoix(niv, 4) - 1);
       const choix = api.melanger([c, ...autres]);
       return {
-        question: 'Couleur : '+c.fr+'. Comment dit-on en espagnol ?',
+        question: melange ? `${melange[0]} + ${melange[1]} = ?` : niv === 1 || niv === 2 ? `Écoute « ${c.es} » : c'est ${c.fr}. Touche ce mot\u00a0!` : niv >= 4 ? '¿Qué color es?' : 'Couleur : '+c.fr+'. Comment dit-on en espagnol ?',
+        son: niv === 1 || niv === 2 ? c.es : null, sonApres: c.es,
         dire: 'Le lampion est '+c.fr+'. Comment dit-on cette couleur en espagnol ?',
         choix: choix.map((x) => x.es),
         bon: choix.indexOf(c),
         explication: `${c.fr.charAt(0).toUpperCase() + c.fr.slice(1)}, en espagnol, c'est ${c.dit}.`,
         dessin(g, l, h) {
+          if (melange) {
+            g.fillStyle = '#20304F'; g.fillRect(0, 0, l, h);
+            melange.forEach((es, k) => { g.fillStyle = COULEURS.find((x) => x.es === es).hex; g.beginPath(); g.arc(l * (k ? 0.68 : 0.32), h / 2, 74, 0, Math.PI * 2); g.fill(); });
+            ecrire(g, '+', l / 2, h / 2, 80, 90, '#FFF8EC');
+            return;
+          }
           g.fillStyle = '#20304F';
           g.fillRect(0, 0, l, h);
           const lumiere=g.createRadialGradient(l/2-36,h/2-60,5,l/2,h/2-15,150);lumiere.addColorStop(0,'#FFF8EC');lumiere.addColorStop(.24,c.hex);lumiere.addColorStop(1,c.hex);g.fillStyle=lumiere;
@@ -88,10 +99,11 @@ export default {
           arrondi(g, l / 2 - 50, h - 78, 100, 26, 8);
           g.fill();
           // Un libellé français évite de pénaliser les enfants daltoniens : l'objectif est le vocabulaire.
-          g.fillStyle='#FFF8EC';arrondi(g,l/2-105,h-54,210,42,12);g.fill();ecrire(g,c.fr,l/2,h-32,190,42,'#23324A');
+          if (niv < 4) {g.fillStyle='#FFF8EC';arrondi(g,l/2-105,h-54,210,42,12);g.fill();ecrire(g,c.fr,l/2,h-32,190,42,'#23324A');}
         },
-        async avant() { await allumer(c.hex); },
+        async avant() { if (!melange) await allumer(c.hex); },
         async apres(ok) {
+          if (melange) await allumer(c.hex);
           api.hud.question(c.fr+' = '+c.es);
           await api.attendre(ok?1.2:1.8);
           await eteindre();

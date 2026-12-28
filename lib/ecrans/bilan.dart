@@ -98,7 +98,7 @@ class EcranBilan extends StatelessWidget {
           Carte(
             couleur: Couleurs.papier,
             child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Renardeau('lecture', hauteur: 84),
+              const Riko('lecture', hauteur: 84),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

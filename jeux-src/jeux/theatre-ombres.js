@@ -99,7 +99,7 @@ export default {
     ombreTige.visible = false;
     banc.add(ombreTige);
 
-    // Renardeau, devant à droite, tourné vers le théâtre
+    // Riko, devant à droite, tourné vers le théâtre
     renard.groupe.position.set(1.0, 0, 2.6);
     renard.groupe.rotation.y = -0.35;
     renard.groupe.scale.setScalar(0.8);

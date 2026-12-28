@@ -70,7 +70,7 @@ o.append(f'''
 ## Tout ce qu'il faut produire
 
 - {nl} leçons écrites avec leur quiz, et {nl} réponses de l'I.A. enregistrées.
-- {nl} images de leçon, dans `assets/images/<matière>/cours-N.webp`. Jamais Renardeau ni un renard dessiné dans l'image.
+- {nl} images de leçon, dans `assets/images/<matière>/cours-N.webp`. Jamais Riko ni un renard dessiné dans l'image.
 - {nl} voix de leçon et {nl} vidéos de cours.
 - {nj} icônes de jeu, {nj} affiches, {3 * nj} captures d'écran (prises toutes seules) et {nj} vidéos tutoriel.
 - 2 icônes de matière, 1 salle 3D et 4 voix de présentation.

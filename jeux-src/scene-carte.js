@@ -1,21 +1,21 @@
 // Carte « Mon école » : un village scolaire en 2.5D (vue isométrique, caméra orthographique à 35°), piloté par
 // l'application Flutter. Une salle de classe par matière, placée automatiquement le long d'un chemin en serpentin :
 // la carte s'agrandit toute seule quand on ajoute des matières (aucune salle n'est écrite en dur ici). La vue
-// d'ensemble montre toujours toutes les classes à la fois ; la caméra s'approche quand Renardeau en présente une.
+// d'ensemble montre toujours toutes les classes à la fois ; la caméra s'approche quand Riko en présente une.
 //
 // Commandes (Flutter → page) : window.carte.maj(salles) (données des salles, à chaque changement de progression),
-// .choisir(id) (Renardeau marche jusqu'à la salle et la présente), .parler(secondes, { bouche, debut }) (il parle, ses
+// .choisir(id) (Riko marche jusqu'à la salle et la présente), .parler(secondes, { bouche, debut }) (il parle, ses
 // lèvres suivent la piste de l'enregistrement), .gros() (gros plan sur lui), .ensemble() (toutes les classes).
-// Messages (page → Flutter, canal « Renardeau ») : pret { modeles, replis }, salle { id } (l'enfant a touché une
-// salle), arrivee { id } (Renardeau est devant la salle), animation { nom }, erreur { message }.
+// Messages (page → Flutter, canal « Riko ») : pret { modeles, replis }, salle { id } (l'enfant a touché une
+// salle), arrivee { id } (Riko est devant la salle), animation { nom }, erreur { message }.
 //
-// Modèles : Renardeau officiel (/3d/renardeau.glb, jamais modifié) ; décor, salles et élèves dans /3d/carte/<nom>.glb
+// Modèles : Riko officiel (/3d/riko.glb, jamais modifié) ; décor, salles et élèves dans /3d/carte/<nom>.glb
 // (liste des fichiers présents : /3d/carte/liste.json). Chaque modèle absent ou illisible est remplacé
 // automatiquement : décor et bâtiments dessinés en code (carte-decor.js), élèves remplacés par les animaux et objets
 // animés officiels. La carte est donc complète même sans aucun fichier dans assets/3d/carte/.
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, piloteRenardeau, boucleImages, qualiteAuto } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, piloteRiko, boucleImages, qualiteAuto } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { creerCompagnons } from './animaux.js';
 import { DECOR, batiment, dessinerPanneau, confettis, textureCanvas, mat } from './carte-decor.js';
@@ -30,7 +30,7 @@ const HAUSSE = THREE.MathUtils.degToRad(46);
 const HAUTEUR_RENARD = 2.3;
 const TUILES = ['tuile-herbe', 'tuile-chemin', 'tuile-chemin-virage', 'tuile-chemin-croisement', 'tuile-eau'];
 // Échelle des modèles de assets/3d/carte/ (faits pour des tuiles de 2 unités) : le décor est agrandi, les salles
-// davantage (leurs portes de 0,6 deviennent 1,8 m, à la taille de Renardeau et des élèves).
+// davantage (leurs portes de 0,6 deviennent 1,8 m, à la taille de Riko et des élèves).
 const ECHELLE_DECOR = 1.7;
 const ECHELLES = { banc: 1.15, cloture: 1.05, pont: 1.4, nuage: 2.5, 'etoile-geante': 2, 'bac-a-sable': 1.2, toboggan: 1.5 };
 const ECHELLE_SALLE = 2.5;
@@ -495,7 +495,7 @@ function hauteurSol(p) {
   return dz < 1.6 ? 0.55 * Math.cos(((dz / 1.6) * Math.PI) / 2) : 0;
 }
 
-// ---------- Renardeau sur la carte : il marche le long du chemin jusqu'à une salle et la présente
+// ---------- Riko sur la carte : il marche le long du chemin jusqu'à une salle et la présente
 const deplacement = { points: [], vitesse: 1.6, salle: null };
 let parleFin = 0, levres = null; // fin de la parole demandée pendant la marche, et sa piste labiale
 let ici = { s: 0, salle: null };
@@ -724,7 +724,7 @@ function viser(p, haut = 0) {
 }
 
 function majCamera(dt) {
-  // en portrait : le panneau de la classe reste sous l'en-tête, et Renardeau au-dessus de la feuille ou du bandeau
+  // en portrait : le panneau de la classe reste sous l'en-tête, et Riko au-dessus de la feuille ou du bandeau
   if (suivre && renard && deplacement.points.length) viser(renard.position, innerWidth < innerHeight ? -0.05 : 0.06);
   cible.lerp(cibleVoulue, 1 - Math.exp(-dt * 4));
   camera.zoom += (zoom - camera.zoom) * (1 - Math.exp(-dt * 8));
@@ -744,7 +744,7 @@ function majCamera(dt) {
   }
 }
 
-/** La classe `a` est juste devant la classe `b` : son panneau cacherait Renardeau à la porte de `b`. */
+/** La classe `a` est juste devant la classe `b` : son panneau cacherait Riko à la porte de `b`. */
 const devant = (a, b) => a.z - b.z > 1 && a.z - b.z < ECART * C * 1.5 && Math.abs(a.x - b.x) < PAS * C * 0.6;
 
 /** Tout dézoomé : la vue d'ensemble se recentre, les classes ne sortent jamais de l'écran. */
@@ -811,7 +811,7 @@ function choisir(id) {
   allerA(id);
 }
 
-/** Reconstruit le village (nouvelle classe, écran tourné) ; Renardeau reste devant la même salle. */
+/** Reconstruit le village (nouvelle classe, écran tourné) ; Riko reste devant la même salle. */
 function refaire() {
   batiments.clear();
   construire();
@@ -838,7 +838,7 @@ window.carte = {
     if (!memes) {
       refaire();
       if (premiere) {
-        // à l'ouverture : la classe en cours, Renardeau devant sa porte qui fait coucou
+        // à l'ouverture : la classe en cours, Riko devant sa porte qui fait coucou
         const enCours = salles.find((s) => !s.finie) || salles[salles.length - 1];
         if (enCours) allerA(enCours.id, { instantane: true });
         voirEnsemble();
@@ -863,9 +863,9 @@ window.carte = {
     const p = b.place.centre.clone().setY(1.5).project(camera);
     return { x: ((p.x + 1) / 2) * innerWidth, y: ((1 - p.y) / 2) * innerHeight };
   },
-  /** Renardeau marche jusqu'à la salle et la présente. */
+  /** Riko marche jusqu'à la salle et la présente. */
   choisir: differer((id) => choisir(id)),
-  /** Renardeau parle pendant `secondes` (dès qu'il est arrivé), puis fait coucou. Ses lèvres suivent `bouche`, la
+  /** Riko parle pendant `secondes` (dès qu'il est arrivé), puis fait coucou. Ses lèvres suivent `bouche`, la
    *  piste labiale de l'enregistrement commencé à l'instant `debut` (Date.now()). */
   parler: differer((secondes, { bouche = null, debut = null } = {}) => {
     const s = Math.max(0, Number(secondes) || 0);
@@ -875,7 +875,7 @@ window.carte = {
   }),
   /** Le geste par lequel il montre ce dont il parle ; null : aucun. */
   presenter: differer((geste) => pilote.presenter(geste)),
-  /** Gros plan sur Renardeau. */
+  /** Gros plan sur Riko. */
   gros: differer(() => { approcher(3.6); viser(renard.position.clone().setY(0), -0.12); }),
   /** Toutes les classes à l'écran. */
   ensemble: differer(() => voirEnsemble()),
@@ -933,11 +933,11 @@ async function demarrer() {
   try {
     preparerScene();
     await Promise.race([document.fonts?.load('800 40px Baloo2'), new Promise((ok) => setTimeout(ok, 1500))]).catch(() => {});
-    const [gltf] = await Promise.all([charger('/3d/renardeau.glb'), chargerModeles()]);
+    const [gltf] = await Promise.all([charger('/3d/riko.glb'), chargerModeles()]);
     renard = normaliser(gltf.scene, HAUTEUR_RENARD);
     renard.add(ombreDouce(1.2, 0.9));
     scene.add(renard);
-    pilote = piloteRenardeau(gltf);
+    pilote = piloteRiko(gltf);
     const regler = await poserBouche(gltf.scene); // la bouche mobile ; sans elle, la carte marche comme avant
     if (regler) pilote.levres = animerBouche(regler);
     pilote.lancer('Idle_11', true);

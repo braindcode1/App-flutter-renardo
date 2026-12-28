@@ -195,7 +195,7 @@ export default {
     const repere = anneau('#2E8B57');
     const placer = (a, k) => { a.position.set(cases[k].x, cases[k].y, 0.13); a.visible = true; };
 
-    // ---------- Renardeau, à droite devant la mosaïque
+    // ---------- Riko, à droite devant la mosaïque
     renard.groupe.position.set(1.55, 0, 2.6);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, -0.35, 0);
@@ -380,7 +380,7 @@ export default {
       }
     }
 
-    // toucher Renardeau : il redit la consigne
+    // toucher Riko : il redit la consigne
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
       if(type==='motif'){const k=manques[iCase];const m=miroirsCase(k).find(x=>!vides.has(x));if(m!==undefined)placer(repere,m);}
@@ -388,7 +388,7 @@ export default {
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
     });
 
-    // ---------- présentation : un premier motif entier pendant que Renardeau présente le jeu
+    // ---------- présentation : un premier motif entier pendant que Riko présente le jeu
     hud.consigne('La mosaïque romaine');
     hud.question(nb(IDEE));
     hud.temps(0);

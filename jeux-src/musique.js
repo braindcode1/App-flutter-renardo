@@ -81,7 +81,7 @@ export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = n
     }
   }
 
-  // ---------- décor : clairière, estrade ronde, lampions officiels, Renardeau et un ami
+  // ---------- décor : clairière, estrade ronde, lampions officiels, Riko et un ami
   api.foret(false);
   api.cadrer(cadre || { debout: [[0, 1.4, 6.4], [0, 0.0, 0]], couche: [[1.9, 1.7, 6.2], [1.9, 1.25, 0]] });
   const estrade = new THREE.Mesh(new THREE.CylinderGeometry(2.5, 2.7, 0.24, 40), new THREE.MeshLambertMaterial({ color: sol }));

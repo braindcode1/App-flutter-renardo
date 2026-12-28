@@ -130,7 +130,7 @@ export default {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
     decorApprentissage(api, 'metamorphose');
-    // caméra horizontale : frise en haut, cartes au milieu, Renardeau en bas, au premier plan
+    // caméra horizontale : frise en haut, cartes au milieu, Riko en bas, au premier plan
     api.cadrer({ debout: [[0, 2.4, 11], [0, 2.4, 0]], couche: [[0, 2.6, 8.5], [0, 2.3, 0]] });
 
     // le papillon officiel (seul modèle 3D d'animal du jeu) ; si le fichier manque, la carte garde un symbole
@@ -197,7 +197,7 @@ export default {
     plateau.position.set(0, 1.1, CHOIX_Z);
     scene.add(table, plateau);
 
-    // ---------- Renardeau, au premier plan, sous les cartes
+    // ---------- Riko, au premier plan, sous les cartes
     renard.groupe.position.set(0, 0, 4);
     renard.groupe.scale.setScalar(0.78);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

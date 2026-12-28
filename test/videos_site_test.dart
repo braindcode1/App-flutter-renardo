@@ -3,10 +3,10 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/recre.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/recre.dart';
 
 void main() {
   late Directory dossier;

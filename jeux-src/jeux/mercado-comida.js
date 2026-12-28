@@ -1,3 +1,4 @@
+import { niveau, direEs, APRES } from '../langues.js';
 import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // jeux/mercado-comida.js
 // Jeu — El mercado (espagnol, leçon 190 « La comida : ce que j'aime manger »).
@@ -165,12 +166,14 @@ export default {
     anneau.position.set(0, -1, 0);
     scene.add(anneau);
 
-    // ---------- Renardeau, au milieu, aide au marché
+    // ---------- Riko, au milieu, aide au marché
     renard.groupe.position.set(0, 0, 3.5);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
 
     // ---------- déroulé
+    // CP et CE1 : l'aide en français ; CM1 : sans la prononciation écrite ; CM2 et 6e : on écoute sans lire
+    const niv = niveau(api);
     const tirage=tirageMarche(api.melanger);
     let manche = -1, juste = 0, ouvert = false, fini = false, bon = -1, client = null, demande = null, temps = 0, erreur=false;
 
@@ -187,7 +190,7 @@ export default {
 
     const redire = () => {
       if (!ouvert || !demande) return;
-      api.dire(demande.dit);
+      direEs(api, demande.es);
       client?.ami?.jouer('Coucou');
       api.jouer('Listening_Gesture', { boucle: false, puis: 'Idle_11' });
     };
@@ -245,14 +248,15 @@ export default {
       const debut = adore ? '¡Me encanta' : '¡Me gusta';
       const sonDebut = adore ? 'mé ènn-cann-ta' : 'mé gouss-ta';
       demande = {
-        a,
-        ecrit: nb(`${client.nom} : « ${debut} ${a.es}! » (${sonDebut} ${a.son})`),
+        a, es: `${debut} ${a.es}!`,
+        ecrit: nb(niv >= 5 ? `${client.nom} parle. Écoute bien : que veut-il ?`.replace('La poule parle. Écoute bien : que veut-il', 'La poule parle. Écoute bien : que veut-elle')
+          : `${client.nom} : « ${debut} ${a.es}! »${niv === 4 ? '' : niv && niv < 3 ? ` (${a.fr})` : ` (${sonDebut} ${a.son})`}`),
         dit: `${client.nom} dit : ${sonDebut}, ${a.son} !`,
       };
       anneau.position.set(client.x, 0.02, client.z);
       hud.consigne(`Client ${manche + 1} / ${MANCHES} : touche le bon aliment`);
       hud.question(demande.ecrit);
-      api.dire(demande.dit);
+      direEs(api, demande.es);
       client.ami?.jouer('Coucou');
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       api.apres(0.6, () => { ouvert = true; exposer(); });
@@ -265,6 +269,7 @@ export default {
       const p = postes[bon];
       const a = p.a;
       const c = client;
+      direEs(api, a.es, APRES);
       hud.temps((manche + 1) / MANCHES);
       api.tween(p.caisse.position, { y: p.y + 0.3 }, 0.2, 'sortie').then(() => api.tween(p.caisse.position, { y: p.y }, 0.4, 'rebond'));
       if (i === bon) {
@@ -286,7 +291,7 @@ export default {
         hud.question(nb(`« No me gusta ${faux.a.es}. » Ici, c'est ${faux.a.fr}. ${majuscule(a.es)}, c'est ${a.fr} !`));
         api.dire(`Ici, c'est ${faux.a.fr} : ${faux.a.son}. Et ${a.son}, c'est ${a.fr}. Regarde le panier !`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        erreur=true;api.apres(3,()=>{hud.question(demande.ecrit);ouvert=true;exposer();});
+        erreur=true;api.apres(3.4,()=>{hud.question(demande.ecrit);ouvert=true;exposer();});
       }
     };
 

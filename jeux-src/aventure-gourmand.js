@@ -58,7 +58,7 @@ export function creerGourmand(S) {
       }); }
     }));
     // l'hôte du lieu : un végéfruité de l'école
-    const [perso, nom, mot] = F.hote, g = await charger(`/3d/renardeau.glb?perso=${perso}`).catch(() => null); if (!g || !la()) return;
+    const [perso, nom, mot] = F.hote, g = await charger(`/3d/riko.glb?perso=${perso}`).catch(() => null); if (!g || !la()) return;
     const c = cloner(g.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.7), x = l.x + (l.cote > 0 ? -2.4 : 2.4), z = l.z + 1.2, mx = new THREE.AnimationMixer(o), an = g.animations.find((k) => k.name === 'Wave_One_Hand') || g.animations[0]; S.poser(o, x, z, 0); S.mur(x, z, 0.4); o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); if (an) mx.clipAction(an).play(); monde.mixers.push(mx); monde.lointains.push({ o, m: mx, d: 46, x, z });
     S.objet(x, z + 0.5, 1.6, ['Parler', nom], async () => { sons.clic(); await S.dialogue(nom, mot, ['Merci !']); }, { icone: 'coeur', type: 'ami' });
   }
@@ -83,7 +83,7 @@ export function creerGourmand(S) {
     const monde = S.monde, x = 7, z = 13.4, cap = -0.62, corps = await brut('maison-m-cuisine'); if (!corps || monde.plan !== plan || S.monde !== monde) return; corps.scale.setScalar(0.74);
     S.poser(corps, x, z, cap, -0.03); S.mur(x, z, 2.5); const px = x + Math.sin(cap) * 3.5, pz = z + Math.cos(cap) * 3.5, entrer = () => { sons.clic(); return S.aller('gourmand'); };
     const e = S.horsFilm(S.texte('La cantine', 'le pays Gourmand', '#e07a1f')); e.position.set(x, plan.base + 6, z); e.scale.multiplyScalar(0.75); monde.groupe.add(e); S.objet(px, pz, 2.2, ['Entrer', 'Le pays Gourmand'], entrer, { icone: 'gourmand', type: 'arche', monde: 'gourmand' });
-    void (async () => { const g = await charger('/3d/renardeau.glb?perso=fraise').catch(() => null); if (!g || S.monde !== monde) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.6), fx = px - 1.5, fz = pz - 1.3, mx = new THREE.AnimationMixer(o), an = g.animations.find((k) => k.name === 'Wave_One_Hand') || g.animations[0]; o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); S.poser(o, fx, fz, -0.3); S.mur(fx, fz, 0.35); if (an) mx.clipAction(an).play(); monde.mixers.push(mx); })();
+    void (async () => { const g = await charger('/3d/riko.glb?perso=fraise').catch(() => null); if (!g || S.monde !== monde) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.6), fx = px - 1.5, fz = pz - 1.3, mx = new THREE.AnimationMixer(o), an = g.animations.find((k) => k.name === 'Wave_One_Hand') || g.animations[0]; o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); S.poser(o, fx, fz, -0.3); S.mur(fx, fz, 0.35); if (an) mx.clipAction(an).play(); monde.mixers.push(mx); })();
   }
 
   /** Construit le pays : appelé par la scène quand le sol est prêt. */

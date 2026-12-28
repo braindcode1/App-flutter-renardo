@@ -1,5 +1,5 @@
 // Jeu — La voie romaine (activité « La Gaule romaine », CE2) : l'enfant construit une route romaine entre deux bornes.
-// Il pose une dalle (gros bouton ou toucher l'emplacement), puis Renardeau pose une question sur la Gaule romaine.
+// Il pose une dalle (gros bouton ou toucher l'emplacement), puis Riko pose une question sur la Gaule romaine.
 // Une bonne réponse fait avancer la route d'une dalle de plus ; une erreur est expliquée, puis la route avance quand même.
 // Les monuments (aqueduc, thermes, pont du Gard, forum) sont des formes simples dessinées en code.
 // Seule image : le fond de décor /images/decor-campagne-romaine.webp (couleur de ciel en secours). Pas de chrono, pas de vies.
@@ -259,7 +259,7 @@ export default {
     }
     for (const m of Object.values(monuments)) { m.visible = false; scene.add(m); }
 
-    // ---------- Renardeau marche à côté de la route, à gauche
+    // ---------- Riko marche à côté de la route, à gauche
     const XR = -1.75;
     renard.groupe.position.set(XR, 0, zDalle(0) + 0.6);
     renard.groupe.rotation.y = 0.3;
@@ -268,7 +268,7 @@ export default {
     // ---------- interface
     const PAROLE = ['Talk_with_Hands_Open', 'Talk_with_Right_Hand_Open', 'Talk_with_Left_Hand_Raised'];
     let voix = 0;
-    /** Renardeau dit la phrase (voix + cartouche) ; renvoie sa durée estimée, en secondes. */
+    /** Riko dit la phrase (voix + cartouche) ; renvoie sa durée estimée, en secondes. */
     const dire = (texte, anim) => {
       const moi = ++voix;
       hud.question(texte);
@@ -288,7 +288,7 @@ export default {
       hud.temps(posees / DALLES);
     };
 
-    /** Pose la dalle suivante : elle tombe du ciel, Renardeau avance à côté. */
+    /** Pose la dalle suivante : elle tombe du ciel, Riko avance à côté. */
     const poserDalle = async () => {
       const d = dalles[posees++];
       cible.visible = false;
@@ -297,7 +297,7 @@ export default {
       await api.tween(d.position, { y: 0 }, 0.32, 'rebond');
       api.etinceler(V(0, 0.3, d.position.z), '#F2B33D');
       majTexte();
-      // Renardeau marche jusqu'à la nouvelle dalle
+      // Riko marche jusqu'à la nouvelle dalle
       renard.groupe.rotation.y = Math.PI;
       api.jouer('Walking');
       await api.tween(renard.groupe.position, { z: d.position.z + 0.2 }, 0.45, 'lineaire');

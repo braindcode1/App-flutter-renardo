@@ -1,5 +1,5 @@
 import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { dedup, prune, weld, simplify, textureCompress, quantize, resample } from '@gltf-transform/functions'; import { MeshoptSimplifier } from 'meshoptimizer'; import sharp from 'sharp'; import fs from 'fs';
-const io = new NodeIO().registerExtensions(ALL_EXTENSIONS), d = await io.read('/home/user/appli/assets/3d/renardeau.glb'), R = d.getRoot();
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS), d = await io.read('/home/user/appli/assets/3d/riko.glb'), R = d.getRoot();
 const G = ['Idle_11', 'Walking', 'Running', 'Wave_One_Hand', 'Agree_Gesture', 'Victory_Cheer', 'Bubble_Dance', 'Talk_with_Hands_Open', 'Clapping_Run', 'Listening_Gesture'];
 for (const a of R.listAnimations()) if (!G.includes(a.getName())) a.dispose();
 for (const m of R.listMeshes()) for (const p of m.listPrimitives()) { p.setAttribute('TANGENT', null); console.log(p.getMaterial()?.getName(), p.getIndices().getCount() / 3, p.listTargets().length); }

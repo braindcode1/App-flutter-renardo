@@ -12,11 +12,11 @@ export const OBJETS = {
   bulle: { nom: 'La bulle', mot: 'Elle te protège une fois.' },
   turbo: { nom: 'Le turbo', mot: 'Fonce !' },
   etoile: { nom: "L'étoile arc-en-ciel", mot: 'Rien ne peut t\'arrêter !' },
-  renardeau: { nom: 'Le petit Riko', mot: 'Ton porte-bonheur : invincible, et les pièces viennent à toi !' },
+  riko: { nom: 'Le petit Riko', mot: 'Ton porte-bonheur : invincible, et les pièces viennent à toi !' },
 };
 /** Un objet tiré au sort : plus on est loin derrière, plus il est puissant. */
 export function tirage(place, hasard = Math.random) {
-  const sac = { 1: ['miel', 'miel', 'bulle', 'bulle', 'pomme'], 2: ['pomme', 'pomme', 'miel', 'bulle', 'turbo'], 3: ['pomme', 'pomme', 'turbo', 'turbo', 'bulle', 'etoile'], 4: ['pomme', 'turbo', 'etoile', 'renardeau', 'renardeau'] }[place] || ['pomme', 'miel', 'bulle', 'turbo', 'etoile', 'renardeau'];
+  const sac = { 1: ['miel', 'miel', 'bulle', 'bulle', 'pomme'], 2: ['pomme', 'pomme', 'miel', 'bulle', 'turbo'], 3: ['pomme', 'pomme', 'turbo', 'turbo', 'bulle', 'etoile'], 4: ['pomme', 'turbo', 'etoile', 'riko', 'riko'] }[place] || ['pomme', 'miel', 'bulle', 'turbo', 'etoile', 'riko'];
   return sac[Math.floor(hasard() * sac.length)];
 }
 export const POINTS = [10, 7, 5, 3];

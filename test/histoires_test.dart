@@ -6,14 +6,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/histoires.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/histoires.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/histoires.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/histoires.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 String lire(String f) => File(f).readAsStringSync();
@@ -188,7 +188,7 @@ void main() {
       addTearDown(t.view.reset);
       Progres.maintenant = () => DateTime(2026, 12, 28, 10);
       final p = (await t.runAsync(progres))!, h = Histoires(jsonEncode(catalogue(['s01e01'], ['s01e02']))), cle = GlobalKey<NavigatorState>();
-      await t.pumpWidget(MaterialApp(navigatorKey: cle, debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: EcranHistoires(contenu: contenu, progres: p, allerA: (_) {}, histoires: h)));
+      await t.pumpWidget(MaterialApp(navigatorKey: cle, debugShowCheckedModeBanner: false, theme: themeRiko(), home: EcranHistoires(contenu: contenu, progres: p, allerA: (_) {}, histoires: h)));
       Future<void> images() async {
         await t.runAsync(() async {
           for (final i in find.byType(Image).evaluate()) {

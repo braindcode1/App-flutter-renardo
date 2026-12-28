@@ -24,7 +24,7 @@ import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import 'activite.dart';
 import 'aventure.dart';
 import 'bibliotheque.dart';
@@ -46,7 +46,7 @@ import 'recre.dart';
 import 'reseaux.dart';
 import 'scolarite.dart';
 
-/// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
+/// Ce que Riko dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
 const phraseAccueil = "Bonjour ! Bienvenue à l'école de Riko. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.";
 
 /// L'accueil : « Bonjour », puis un chemin en huit étapes numérotées (sept sans Internet), et tous les cours au bout.
@@ -137,9 +137,9 @@ class Accueil extends StatelessWidget {
                         button: true,
                         label: 'Riko te présente l\'appli',
                         child: GestureDetector(
-                          key: const Key('renardeau-centre'),
+                          key: const Key('riko-centre'),
                           onTap: presenter,
-                          child: Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: hauteur),
+                          child: Riko3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: hauteur),
                         ),
                       ),
                     ),
@@ -244,7 +244,7 @@ class Accueil extends StatelessWidget {
               couleur: Couleurs.orangeClair,
               onTap: () => allerA(1),
               child: Row(children: [
-                const Renardeau('cartable', hauteur: 84),
+                const Riko('cartable', hauteur: 84),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -288,7 +288,7 @@ class _Bonjour extends StatelessWidget {
                 child: GestureDetector(key: const Key('changer-enfant'), onTap: () => changerEnfant(context, progres), child: Portrait(progres.profil, taille: 54)),
               ),
               const SizedBox(width: 10),
-            ] else ...[const Renardeau('tete', hauteur: 58), const SizedBox(width: 8)],
+            ] else ...[const Riko('tete', hauteur: 58), const SizedBox(width: 8)],
             Expanded(child: Text(progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!', style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: Colors.white, fontSize: 30, height: 1.1))),
             BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
           ]),
@@ -408,7 +408,7 @@ class _CarteRevisions extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
         onTap: onTap,
         child: Row(children: [
-          const Renardeau('reflechit', hauteur: 76),
+          const Riko('reflechit', hauteur: 76),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -473,7 +473,7 @@ class _Ronde extends StatelessWidget {
       });
 }
 
-/// Une matière en petite bulle flottante, autour de Renardeau.
+/// Une matière en petite bulle flottante, autour de Riko.
 class _BulleMatiere extends StatelessWidget {
   const _BulleMatiere({required this.matiere, required this.ordre, required this.rond, required this.onTap});
   final Matiere matiere;
@@ -520,7 +520,7 @@ class _BulleMatiere extends StatelessWidget {
       );
 }
 
-/// La bulle de Renardeau : il présente, à tour de rôle, chaque matière puis les jeux.
+/// La bulle de Riko : il présente, à tour de rôle, chaque matière puis les jeux.
 class _BulleParole extends StatefulWidget {
   const _BulleParole({required this.contenu, required this.matieres, this.niveau});
   final NiveauScolaire? niveau;
@@ -639,7 +639,7 @@ class _CarteMatiere extends StatelessWidget {
               child: Stack(fit: StackFit.expand, children: [
                 Container(color: matiere.clair),
                 if (image != null) Image.asset(image, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
-                if (image == null) Align(alignment: Alignment.bottomRight, child: Renardeau(matiere.pose, hauteur: 90)),
+                if (image == null) Align(alignment: Alignment.bottomRight, child: Riko(matiere.pose, hauteur: 90)),
                 Positioned(
                   left: 8,
                   top: 8,

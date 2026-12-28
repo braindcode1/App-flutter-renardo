@@ -1,4 +1,4 @@
-// Les gestes ajoutés à Renardeau. Le modèle officiel (renardeau.glb) garde ses quinze animations d'origine et n'est
+// Les gestes ajoutés à Riko. Le modèle officiel (riko.glb) garde ses quinze animations d'origine et n'est
 // jamais modifié ; ici, chaque nouveau geste est décrit par ce que font les mains, la tête et le corps, puis calculé
 // sur le squelette du modèle (bras et jambes par cinématique inverse, doigts compris) à sa première utilisation.
 //

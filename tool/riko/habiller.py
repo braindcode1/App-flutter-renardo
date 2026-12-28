@@ -1,8 +1,9 @@
+# Le maillage de départ (tool/riko/origine.glb) a été retiré du dépôt : les personnages finis sont dans assets/3d/profs.
 """Habille une copie du modèle officiel : mêmes sommets, mêmes os, mêmes gestes, même bouche ; seules la peinture, les oreilles et la queue changent."""
 import json,struct,sys,pickle,io,numpy as np
 from PIL import Image,ImageDraw
 from equipe import EQUIPE,FAMILLE
-SRC='/tmp/claude-0/s/853853883817/scratchpad/payant/tool/riko/renardeau-origine.glb'
+SRC='tool/riko/origine.glb'
 def habiller(C):
     I=C['id']; b=open(SRC,'rb').read(); n=struct.unpack('<I',b[12:16])[0]; g=json.loads(b[20:20+n]); B=np.frombuffer(b[28+n:],'u1').copy(); E=bytearray(); bv,ac=g['bufferViews'],g['accessors']
     prim=g['meshes'][0]['primitives'][0]; A=prim['attributes']; V=bv[ac[A['POSITION']]['bufferView']]; N=ac[A['POSITION']]['count']; S=V['byteStride']

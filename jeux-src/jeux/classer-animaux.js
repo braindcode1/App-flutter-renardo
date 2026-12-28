@@ -99,7 +99,7 @@ export default {
     bord.position.set(PRES.x, 0.04, PRES.z);
     scene.add(estrade, bord);
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(-1.6, 0, 2.4);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.3;

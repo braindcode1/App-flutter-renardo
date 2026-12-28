@@ -1,6 +1,6 @@
 // jeux/horloge-village.js
 // Jeu — L'horloge du village : lire l'heure sur une horloge à aiguilles (leçon 146 « Lire l'heure », maths).
-// Renardeau dit une heure. L'enfant règle l'horloge de la tour avec quatre gros boutons :
+// Riko dit une heure. L'enfant règle l'horloge de la tour avec quatre gros boutons :
 // la petite aiguille (bleue) montre l'heure, la grande (orange) les minutes, de quart d'heure en quart d'heure.
 // Comme sur une vraie horloge, les deux aiguilles sont liées : la petite avance aussi entre deux heures.
 // Manches : heures justes, puis demi-heures, un quart d'heure, et deux durées (« le goûter dure 30 minutes »).
@@ -143,7 +143,7 @@ export default {
     axe.position.set(0, CY, 0.89);
     scene.add(axe);
 
-    // ---------- Renardeau et une poule du village
+    // ---------- Riko et une poule du village
     renard.groupe.position.set(0, 0, 2.4);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

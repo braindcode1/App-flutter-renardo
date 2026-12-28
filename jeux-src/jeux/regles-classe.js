@@ -1,9 +1,9 @@
 // jeux/regles-classe.js
 // Jeu — Les règles de la classe (EMC, après la leçon 239).
 // Une salle de classe dessinée en code : un mur, un parquet et deux portes. La porte verte veut dire « respectueux »,
-// la porte rouge « pas respectueux ». Renardeau lit une situation de classe. L'enfant touche une porte ou un gros bouton.
-// Renardeau marche jusqu'à la porte choisie. Si la réponse est juste, la porte s'ouvre. Sinon, elle reste fermée et
-// Renardeau explique pourquoi. Il y a 8 situations, sans chrono et sans vies. Une erreur est toujours expliquée.
+// la porte rouge « pas respectueux ». Riko lit une situation de classe. L'enfant touche une porte ou un gros bouton.
+// Riko marche jusqu'à la porte choisie. Si la réponse est juste, la porte s'ouvre. Sinon, elle reste fermée et
+// Riko explique pourquoi. Il y a 8 situations, sans chrono et sans vies. Une erreur est toujours expliquée.
 const COMPORTEMENTS = [
   { t: 'Lina lève le doigt pour demander la parole.', ok: true, pourquoi: 'Lever le doigt, c\'est laisser chacun parler à son tour.' },
   { t: 'Hugo écoute quand un camarade parle.', ok: true, pourquoi: 'Écouter les autres, c\'est les respecter.' },
@@ -150,7 +150,7 @@ export default {
       return { ...p, pivot, pan };
     });
 
-    // ---------- Renardeau
+    // ---------- Riko
     const BASE = { x: 0, z: 2.8 };
     renard.groupe.position.set(BASE.x, 0, BASE.z);
     renard.groupe.scale.setScalar(0.9);
@@ -207,7 +207,7 @@ export default {
       const q = tirage[manche];
       const p = portes[i];
       const bonne = p.ok === q.ok;
-      // Renardeau marche jusqu'à la porte choisie
+      // Riko marche jusqu'à la porte choisie
       const dx = p.x - BASE.x, dz = -0.4 - BASE.z;
       api.jouer('Walking');
       api.tween(renard.groupe.rotation, { y: Math.atan2(dx, dz) }, 0.3);
@@ -234,7 +234,7 @@ export default {
         api.dire(`Pas tout à fait. ${verdict}. ${q.pourquoi}`);
       }
       await api.attendre(bonne ? 4.5 : 6);
-      // la porte se referme, Renardeau revient au milieu
+      // la porte se referme, Riko revient au milieu
       api.tween(p.pivot.rotation, { y: 0 }, 0.5, 'entreeSortie');
       api.jouer('Walking');
       api.tween(renard.groupe.rotation, { y: Math.atan2(-dx, -dz) }, 0.3);

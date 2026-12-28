@@ -223,7 +223,7 @@ export default {
     const gBoule = new THREE.SphereGeometry(0.11, 10, 8);
     const matBoue = new THREE.MeshLambertMaterial({ color: EAUX[0].couleur });
 
-    // ---------- Renardeau et un canard compagnon
+    // ---------- Riko et un canard compagnon
     renard.groupe.position.set(-2.0, 0, 1.2);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.35;
@@ -455,7 +455,7 @@ export default {
       }
     };
 
-    // ---------- début : Renardeau présente l'idée de la leçon
+    // ---------- début : Riko présente l'idée de la leçon
     api.boutons([]);
     hud.score(0);
     hud.temps(0);

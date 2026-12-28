@@ -230,7 +230,7 @@ export default {
       PIONS[id] = pion;
     }
 
-    // ---------- Renardeau, devant, qui guide
+    // ---------- Riko, devant, qui guide
     renard.groupe.position.set(0, 0, 6.3);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

@@ -1,6 +1,6 @@
 // jeux/colonnes-romaines.js
 // Jeu — Les colonnes romaines (histoire, après la leçon « Les siècles en chiffres romains »).
-// Renardeau demande un siècle (de 1 à 21). L'enfant pose des blocs I, V et X sur le haut d'un petit temple
+// Riko demande un siècle (de 1 à 21). L'enfant pose des blocs I, V et X sur le haut d'un petit temple
 // (dessiné en code) pour écrire ce siècle en chiffres romains, puis touche Valider. Le code calcule la bonne
 // écriture (IV, IX, XIV, XIX…) et l'explique. Une frise des grandes périodes montre où se trouve le siècle.
 // Pas de chrono, pas de vies : une seule proposition par siècle, l'erreur est toujours expliquée.
@@ -181,7 +181,7 @@ export default {
     };
     const vider = () => { for (const b of blocs) ecarter(b); blocs.length = 0; };
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(-1.35, 0.45, 0.4);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

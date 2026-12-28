@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import '../jeux/catalogue.dart';
+import 'boutique.dart';
 import 'contenu.dart';
 import 'profils.dart';
 import 'progres.dart';
@@ -59,9 +60,12 @@ class ParcoursJour {
       // Une ancienne version ou une donnée illisible ne bloque jamais l'école.
     }
     final associes = jeuxDesCours(c);
-    final avecJeu = c.parcours
+    final tousAvecJeu = c.parcours
         .where((a) => associes.containsKey(a.num))
         .toList();
+    // seulement les classes ouvertes ; aucune encore choisie : la page de la leçon demande la classe
+    final ouvertes = tousAvecJeu.where(p.leconOuverte).toList();
+    final avecJeu = ouvertes.isEmpty ? tousAvecJeu : ouvertes;
     final nouvelles = avecJeu.where((a) => !p.faite(a.num)).toList();
     final choix = nouvelles.isNotEmpty ? nouvelles : avecJeu;
     final ordre = {for (final (i, a) in choix.indexed) a.num: i};

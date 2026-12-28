@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/profs_mobile.dart';
+import 'package:riko/data/profs_mobile.dart';
 
 (int, Map<String, dynamic>) entete(Uint8List b) {
   final n = ByteData.sublistView(b).getUint32(12, Endian.little);

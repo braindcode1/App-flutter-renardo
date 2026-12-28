@@ -243,7 +243,7 @@ export default {
       });
     }
 
-    // ---------- Renardeau devant l'échiquier
+    // ---------- Riko devant l'échiquier
     renard.groupe.position.set(0, 0, 3.75);
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

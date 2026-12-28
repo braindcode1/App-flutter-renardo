@@ -4,7 +4,7 @@
 // 18 (pompiers), 112 (urgence européenne), 119 (enfance en danger), 114 (personnes sourdes, par SMS).
 // Le 112 est accepté pour toute urgence vitale. Trois manches portent sur l'appel lui-même :
 // dire qui, où, quoi ; répondre sans raccrocher ; ne jamais appeler pour jouer.
-// Ton rassurant : aucune image d'accident, seulement Renardeau, un poussin compagnon et un grand téléphone dessiné en code.
+// Ton rassurant : aucune image d'accident, seulement Riko, un poussin compagnon et un grand téléphone dessiné en code.
 // Pas de chrono, pas de vies ; chaque erreur est expliquée.
 
 export const NUMEROS = {
@@ -133,7 +133,7 @@ export default {
     scene.add(telephone, socle);
     afficher('Urgence', '?', 'appel gratuit', '#E8731A');
 
-    // ---------- Renardeau et un poussin compagnon
+    // ---------- Riko et un poussin compagnon
     renard.groupe.position.set(-1.15, 0, 0.3);
     renard.groupe.rotation.set(0, 0.25, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

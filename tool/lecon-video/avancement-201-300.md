@@ -6,7 +6,7 @@
 - Rendus : aucun (il faut les voix d'abord).
 
 ## Crédits
-- ElevenLabs : 0 crédit utilisé. Flow « Renardeau, voix 201 à 300 » : pas encore créé, faute de connecteur.
+- ElevenLabs : 0 crédit utilisé. Flow « Riko, voix 201 à 300 » : pas encore créé, faute de connecteur.
 - Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 : pas encore demandé.
 
 ## Images

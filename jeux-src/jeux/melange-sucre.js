@@ -1,11 +1,11 @@
 // jeux/melange-sucre.js
 // Jeu — Où est passé le sucre ? (chimie, après la leçon 223 « Le sucre disparaît-il dans l'eau ? »).
-// Un grand verre d'eau est posé sur une table, dessinée en code. À chaque manche, Renardeau présente une chose
+// Un grand verre d'eau est posé sur une table, dessinée en code. À chaque manche, Riko présente une chose
 // au-dessus du verre : sucre, sel, sable, bille… L'enfant devine d'abord avec deux gros boutons : « ça se dissout »
 // ou « ça ne se dissout pas ». Ensuite, on verse et on mélange à la cuillère.
 // Le sucre et le sel deviennent invisibles mais restent dans l'eau. Le sable, la bille et le caillou restent visibles.
 // Le crayon flotte. Une erreur est toujours expliquée. Il n'y a ni chrono ni vies.
-// Modèles 3D : Renardeau, la bille et le crayon officiels. Le reste (verre, eau, grains, sucre, caillou, cuillère,
+// Modèles 3D : Riko, la bille et le crayon officiels. Le reste (verre, eau, grains, sucre, caillou, cuillère,
 // table) est fait de formes simples three.js.
 import { bancSciences, materiauGrain } from '../decor-sciences-studio.js';
 import { enseigne } from '../decor-studio.js';
@@ -30,7 +30,7 @@ const MATIERES = [
 const MANCHES = 8;
 const IDEE = "Le sucre ne disparaît pas dans l'eau : il se dissout. On ne le voit plus, mais il est toujours là, car l'eau devient sucrée.";
 
-// verre (au centre de la table, à droite de Renardeau)
+// verre (au centre de la table, à droite de Riko)
 const GX = 0.6, GZ = 0.3;
 const TABLE = 0.9, FOND = 0.98, SURFACE = 2.05, BORD = 2.4, RAYON = 0.66;
 const HAUT = 2.85; // hauteur où la chose attend, au-dessus du verre
@@ -98,7 +98,7 @@ export default {
     cuillere.visible = false;
     scene.add(cuillere);
 
-    // ---------- Renardeau, à gauche de la table, tourné vers le verre
+    // ---------- Riko, à gauche de la table, tourné vers le verre
     renard.groupe.position.set(-1.4, 0, 0);
     renard.groupe.scale.setScalar(0.95);
     renard.groupe.rotation.y = 0.35;

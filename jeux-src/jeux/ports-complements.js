@@ -1,7 +1,7 @@
 // Jeu — Les trois ports (CM2, ouvert par l'activité 124 « Quand ? Où ? Pourquoi ? Les compléments circonstanciels »).
-// Renardeau garde un phare. Un voilier arrive avec une phrase sur sa voile ; le complément à classer est surligné en or.
+// Riko garde un phare. Un voilier arrive avec une phrase sur sa voile ; le complément à classer est surligné en or.
 // L'enfant l'envoie au port « Quand ? » (temps), « Où ? » (lieu) ou « Pourquoi ? » (cause) : la lanterne du port
-// (objet officiel « lampion ») s'allume. Erreur : le voilier hésite et Renardeau pose la question à voix haute.
+// (objet officiel « lampion ») s'allume. Erreur : le voilier hésite et Riko pose la question à voix haute.
 // Voiliers 9 à 12 : plusieurs compléments, à envoyer l'un après l'autre. Phrases tirées de la leçon 124 ou écrites
 // pour le jeu. Le phare, l'eau, les quais et le voilier sont dessinés en code ; les mots aussi.
 import { decorPorts } from '../decor-langues-studio.js';
@@ -65,7 +65,7 @@ export default {
     scene.fog = null;
     api.cadrer({ debout: [[0, 5.0, 10.4], [0, 1.9, -1.2]], couche: [[0, 5.0, 12], [0, 1.9, -1.2]] });
 
-    // ---------- la baie, l'îlot du phare (Renardeau en est le gardien)
+    // ---------- la baie, l'îlot du phare (Riko en est le gardien)
     const eau=o.sol(90, 90, '#3FA7D6');
     const ilot = o.cylindre(1.0, 1.2, 0.4, '#9AA3B2', 20);
     ilot.position.set(-2.0, 0.2, -1.4);

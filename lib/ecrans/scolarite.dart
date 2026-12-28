@@ -18,6 +18,7 @@ import '../widgets/saisie_code.dart';
 import 'cahier.dart';
 import 'enfants.dart';
 import 'fete_classe.dart';
+import 'boutique.dart';
 
 /// La couleur de chaque classe, la même partout.
 Color couleurDeClasse(NiveauScolaire n) => const [Couleurs.orange, Couleurs.vert, Couleurs.bleu, Couleurs.rouge, Couleurs.sapin, Couleurs.violet][n.index];
@@ -102,7 +103,7 @@ Future<NiveauScolaire?> demanderClasse(BuildContext context, {required String ti
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Text(titre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 4),
-            const Text('Ses leçons et ses jeux passeront devant. Les autres classes restent ouvertes.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w600)),
+            const Text('Ses leçons et ses jeux passeront devant.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w600)),
             const SizedBox(height: 16),
             ChoixClasse(choisie: actuelle, onChoix: (n) => Navigator.of(context).pop(n)),
           ]),
@@ -128,7 +129,7 @@ class EcranQuiJoue extends StatelessWidget {
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: 560),
                   child: Column(children: [
-                    const Renardeau('applaudit', hauteur: 130),
+                    const Riko('applaudit', hauteur: 130),
                     Text('Qui joue ?', style: Theme.of(context).textTheme.headlineLarge),
                     const Text('Touche ton portrait pour aller dans ta classe.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
                     const SizedBox(height: 8),
@@ -226,7 +227,9 @@ class EcranScolarite extends StatelessWidget {
         ],
       ),
     );
-    if (ok ?? false) await progres.passerEn(p.id, s.niveau);
+    if (!(ok ?? false)) return;
+    await progres.passerEn(p.id, s.niveau);
+    if (context.mounted) await ouvrirSiFermee(context, contenu, progres, p.id, s.niveau);
   }
 
   @override
@@ -258,7 +261,9 @@ class EcranScolarite extends StatelessWidget {
                           label: Text(n == null ? 'Choisir la classe' : 'Corriger la classe'),
                           onPressed: () async {
                             final c = await demanderClasse(context, titre: 'En quelle classe est ${p.nom} ?', actuelle: n);
-                            if (c != null) await progres.changerNiveauScolaire(id, c);
+                            if (c == null) return;
+                            await progres.changerNiveauScolaire(id, c);
+                            if (context.mounted) await ouvrirSiFermee(context, contenu, progres, id, c);
                           },
                         ),
                       ]),
@@ -362,7 +367,7 @@ class CartePassage extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
         onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranPassage(contenu: contenu, progres: progres, versClasse: versClasse))),
         child: Row(children: [
-          const Renardeau('eleve-trophee', hauteur: 92),
+          const Riko('eleve-trophee', hauteur: 92),
           const SizedBox(width: 10),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -419,6 +424,7 @@ class _EcranPassageState extends State<EcranPassage> {
     final p = widget.progres, annee = AnneeFinie(Album(widget.contenu, p), ancien), vers = s.cle == 'finir' ? null : s.niveau;
     await p.feterClasse(ancien, vers, parfaite: annee.parfaite);
     await p.passerEn(p.profilActif, s.niveau);
+    if (mounted) await ouvrirSiFermee(context, widget.contenu, p, p.profilActif, s.niveau);
     if (!mounted) return;
     setState(() {
       nouveau = s.niveau;
@@ -449,7 +455,7 @@ class _EcranPassageState extends State<EcranPassage> {
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 520),
                 child: Column(key: ValueKey(n), children: [
-                  Entree(child: Renardeau(n == null ? 'eleve-trophee' : 'applaudit', hauteur: 210)),
+                  Entree(child: Riko(n == null ? 'eleve-trophee' : 'applaudit', hauteur: 210)),
                   const SizedBox(height: 10),
                   Entree(
                     ordre: 1,
@@ -535,7 +541,7 @@ class CarteChoisirClasse extends StatelessWidget {
         couleur: Couleurs.orangeClair,
         onTap: () => _choisir(context),
         child: Row(children: [
-          const Renardeau('cartable', hauteur: 84),
+          const Riko('cartable', hauteur: 84),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

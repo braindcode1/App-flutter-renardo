@@ -1,7 +1,7 @@
 // jeux/orchestre-chef.js
 // Jeu — Chef d'orchestre (arts, leçon 270 « L'orchestre et le chef »).
-// Renardeau dirige un petit orchestre de quatre animaux musiciens : le lion au tambour (percussions), le canard à la
-// trompette (cuivres), le mouton au violon (cordes) et le cochon à la flûte (bois). Renardeau lit une partition simple
+// Riko dirige un petit orchestre de quatre animaux musiciens : le lion au tambour (percussions), le canard à la
+// trompette (cuivres), le mouton au violon (cordes) et le cochon à la flûte (bois). Riko lit une partition simple
 // (« d'abord le tambour, puis la flûte… »). L'enfant touche les musiciens dans l'ordre pour faire jouer le morceau.
 // Une erreur est toujours expliquée et l'enfant peut réessayer. Pas de chrono, pas de vies.
 // Les instruments, les estrades et le rideau sont dessinés en code ; les musiciens sont les animaux officiels.
@@ -181,7 +181,7 @@ export default {
       if(p.ami)api.touchable(p.ami.groupe,()=>choisir(postes.indexOf(p)));
     }));
 
-    // ---------- Renardeau, le chef, sur son estrade
+    // ---------- Riko, le chef, sur son estrade
     renard.groupe.position.set(0, 0.25, 3.6);
     renard.groupe.scale.setScalar(0.9);
     api.boutons([]);
@@ -235,7 +235,7 @@ export default {
       }
     };
 
-    /** Le musicien joue : il saute ou danse, son instrument grossit, des notes s'envolent. Renardeau se tourne vers lui. */
+    /** Le musicien joue : il saute ou danse, son instrument grossit, des notes s'envolent. Riko se tourne vers lui. */
     const fairejouer = (i, saut = true) => {
       const p=postes[i];sonRepere(i);projecteur.position.set(p.x,p.haut+1.6,p.z+.4);projecteur.intensity=2.3;
       api.tween(projecteur,{intensity:0},.8,'sortie');p.ami?.jouer(saut ? 'Saut' : 'Danse');
@@ -322,7 +322,7 @@ export default {
       }
     };
 
-    // toucher Renardeau : il relit la partition
+    // toucher Riko : il relit la partition
     api.touchable(renard.groupe, () => {
       if (ouvert) { api.dire(lecture()); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
     });

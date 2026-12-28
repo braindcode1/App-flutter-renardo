@@ -5,20 +5,20 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/livre_recettes_pdf.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cantine.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/cantine.dart';
-import 'package:renardeau/ecrans/cuisiner.dart';
-import 'package:renardeau/ecrans/livre_recettes.dart';
-import 'package:renardeau/ecrans/mini_jeux.dart';
-import 'package:renardeau/ecrans/recettes.dart';
-import 'package:renardeau/jeux/serveur.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/livre_recettes_pdf.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cantine.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/cantine.dart';
+import 'package:riko/ecrans/cuisiner.dart';
+import 'package:riko/ecrans/livre_recettes.dart';
+import 'package:riko/ecrans/mini_jeux.dart';
+import 'package:riko/ecrans/recettes.dart';
+import 'package:riko/jeux/serveur.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -150,7 +150,7 @@ void main() {
           EcranMiniJeu(jeu: miniJeux.first, progres: p),
           EcranCuisiner(cantine: c, progres: p),
         ].indexed) {
-          await t.pumpWidget(MaterialApp(key: ValueKey(i), theme: themeRenardeau(), home: w));
+          await t.pumpWidget(MaterialApp(key: ValueKey(i), theme: themeRiko(), home: w));
           await t.pump(const Duration(seconds: 1));
           expect(t.takeException(), isNull, reason: '${w.runtimeType}');
           // jusqu'en bas de la page
@@ -167,7 +167,7 @@ void main() {
 
     testWidgets('chercher une recette', (t) async {
       final p = await Progres.charger();
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranRecettes(cantine: c, progres: p)));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranRecettes(cantine: c, progres: p)));
       expect(find.text('1499 recettes'), findsOneWidget);
       await t.enterText(find.byKey(const Key('chercher-recette')), 'CRÊPE');
       await t.pump(const Duration(seconds: 1));
@@ -182,7 +182,7 @@ void main() {
       final p = await Progres.charger();
       Equipe.lire(p);
       final r = c.recettes.firstWhere((r) => r.aliments.length == 4 && r.etapes.length == 4);
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCuisiner(cantine: c, progres: p, recette: r, hasard: Random(3))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranCuisiner(cantine: c, progres: p, recette: r, hasard: Random(3))));
       await t.pump(const Duration(seconds: 1));
       Future<void> touche(String cle) async {
         await t.ensureVisible(find.byKey(Key(cle)));

@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/personnages.dart';
 
-/// Riko en image (assets/renardeau/), dans une pose ; un autre personnage n'a qu'une image, celle de l'équipe.
-class Renardeau extends StatelessWidget {
-  const Renardeau(this.pose, {super.key, this.hauteur = 120, this.perso});
+/// Riko en image (assets/riko/), dans une pose ; un autre personnage n'a qu'une image, celle de l'équipe.
+class Riko extends StatelessWidget {
+  const Riko(this.pose, {super.key, this.hauteur = 120, this.perso});
   final String pose;
   final double hauteur;
 
@@ -16,7 +16,7 @@ class Renardeau extends StatelessWidget {
         valueListenable: Equipe.guide,
         builder: (context, guide, _) {
           final p = Equipe.de(perso ?? guide);
-          return Image.asset(p.id == 'riko' || pose == 'famille' ? 'assets/renardeau/renardeau-$pose.webp' : p.image, height: hauteur, fit: BoxFit.contain, semanticLabel: p.nom);
+          return Image.asset(p.id == 'riko' || pose == 'famille' ? 'assets/riko/riko-$pose.webp' : p.image, height: hauteur, fit: BoxFit.contain, semanticLabel: p.nom);
         },
       );
 }
@@ -61,7 +61,7 @@ class Invitation extends StatelessWidget {
           borderRadius: const BorderRadius.vertical(top: Radius.circular(22)),
           child: CustomPaint(
             painter: _Rayons(clair, Color.lerp(couleur, Colors.white, .62)!),
-            child: SizedBox(width: double.infinity, height: 190, child: Align(alignment: Alignment.bottomCenter, child: ExcludeSemantics(child: Renardeau(pose, hauteur: 176)))),
+            child: SizedBox(width: double.infinity, height: 190, child: Align(alignment: Alignment.bottomCenter, child: ExcludeSemantics(child: Riko(pose, hauteur: 176)))),
           ),
         ),
         Padding(

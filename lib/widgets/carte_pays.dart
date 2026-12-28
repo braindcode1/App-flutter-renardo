@@ -180,7 +180,7 @@ class VersoMonde extends StatelessWidget {
               height: 88,
               padding: const EdgeInsets.all(5),
               decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or)),
-              child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau('tete', hauteur: 78))),
+              child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Riko('tete', hauteur: 78))),
             ),
           ]),
         ),
@@ -211,7 +211,7 @@ class AfficheMonde extends StatelessWidget {
                     SizedBox(
                       height: 128,
                       child: Row(children: [
-                        const Renardeau('eleve-trophee', hauteur: 126),
+                        const Riko('eleve-trophee', hauteur: 126),
                         const SizedBox(width: 18),
                         Expanded(
                           child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [

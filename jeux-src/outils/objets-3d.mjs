@@ -1,4 +1,4 @@
-// Générateur des 36 objets 3D animés officiels de Renardeau.
+// Générateur des 36 objets 3D animés officiels de Riko.
 // Copié tel quel depuis le projet Lovable du propriétaire de l'application
 // (projet a400b76c-b486-44e9-9819-91cc9f5ab591, fichier objets-3d/gen-objets.mjs).
 // Seule adaptation : ce commentaire d'en-tête. Le code ci-dessous est identique à l'original (three.js de

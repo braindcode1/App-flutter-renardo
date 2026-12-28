@@ -73,7 +73,7 @@ export default {
     await m.charger([...Object.keys(RYTHMES), ...Object.keys(MELODIES), 'basse-1', 'accords-guitare'].map((b) => `boucles/${b}.ogg`));
     const boutons = (o, couleurs, sous = {}) => `<div class="rang" style="flex-direction:column">${Object.entries(o).map(([k, n], i) => `<button class="mb grand" style="--c:${couleurs[i]}" data-k="${k}">${n}${sous[k] ? `<small>${sous[k]}</small>` : ''}</button>`).join('')}</div>`;
 
-    // ---------- la scène des cartes : Renardeau raconte, au fond ; les personnages jouent devant
+    // ---------- la scène des cartes : Riko raconte, au fond ; les personnages jouent devant
     let decor = [];
     const vider = () => {
       for (const a of decor) api.scene.remove(a.groupe);
@@ -87,7 +87,7 @@ export default {
     };
     const sol = api.scene.children.find((o) => o.geometry?.parameters?.width === 140);
     const sapins = api.scene.children.filter((o) => o.isGroup && o.children[0]?.geometry?.type === 'CylinderGeometry');
-    /** Installe le lieu : couleur du ciel, couleur du sol, sapins ou non. Renardeau raconte derrière les personnages. */
+    /** Installe le lieu : couleur du ciel, couleur du sol, sapins ou non. Riko raconte derrière les personnages. */
     const planter = (couleur, terre = '#8fd16a', foret = true) => {
       atelier.visible=false;api.scene.background.set(couleur);
       for (const o of decorFixe.splice(0)) api.scene.remove(o);

@@ -6,29 +6,29 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pdf/pdf.dart' show TtfParser;
-import 'package:renardeau/app/carnets_pdf.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/livre_cartes.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/carnets.dart';
-import 'package:renardeau/ecrans/fabrication.dart';
-import 'package:renardeau/ecrans/jeu_cartes.dart';
-import 'package:renardeau/ecrans/livre_cartes.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/carte_ultra.dart';
-import 'package:renardeau/widgets/pages_livre.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/carnets_pdf.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/livre_cartes.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/carnets.dart';
+import 'package:riko/ecrans/fabrication.dart';
+import 'package:riko/ecrans/jeu_cartes.dart';
+import 'package:riko/ecrans/livre_cartes.dart';
+import 'package:riko/ecrans/onboarding.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/carte_ultra.dart';
+import 'package:riko/widgets/pages_livre.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -42,7 +42,7 @@ void main() {
       await police.load();
     }
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -183,7 +183,7 @@ void main() {
         ..devicePixelRatio = 1;
       addTearDown(t.view.reset);
       final p = await avec();
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranLivreCartes(contenu: contenu, progres: p)));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranLivreCartes(contenu: contenu, progres: p)));
       await t.pump();
       expect(find.byKey(const Key('page-0')), findsOneWidget);
       // couverture, règles, sommaire, élément, matière, familles
@@ -216,7 +216,7 @@ void main() {
       expect(find.byKey(const Key('livre-imprimer')), findsNWidgets(2), reason: 'le bouton du haut, et celui de la page');
       expect(t.takeException(), isNull);
 
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCarnets(contenu: contenu, progres: p)));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranCarnets(contenu: contenu, progres: p)));
       await t.pump();
       final liste = find.byType(Scrollable).first;
       for (final cle in const ['classe-6e', 'livre-eleve', 'livre-parent', 'livre-cartes', 'livre-diplomes', 'livre-jeux', 'vers-livre', 'tuto-carnets']) {
@@ -226,7 +226,7 @@ void main() {
         expect(t.takeException(), isNull, reason: cle);
       }
       for (final l in Livre.values.where((l) => l != Livre.jeux)) {
-        await t.pumpWidget(MaterialApp(key: UniqueKey(), theme: themeRenardeau(), home: EcranLivre(livre: l, classe: desClasses.last, contenu: contenu, progres: p)));
+        await t.pumpWidget(MaterialApp(key: UniqueKey(), theme: themeRiko(), home: EcranLivre(livre: l, classe: desClasses.last, contenu: contenu, progres: p)));
         await t.pump();
         final ici = find.byType(Scrollable).first;
         await t.scrollUntilVisible(find.byKey(const Key('matiere-ia')), 150, scrollable: ici);
@@ -248,7 +248,7 @@ void main() {
       ..devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranLivreCartes(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranLivreCartes(contenu: contenu, progres: p)));
     await t.drag(find.byType(PageView), const Offset(-300, 0));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('page-1')), findsOneWidget);
@@ -274,7 +274,7 @@ void main() {
       ..devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCarnets(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranCarnets(contenu: contenu, progres: p)));
     await t.scrollUntilVisible(find.byKey(const Key('livre-parent')), 150, scrollable: find.byType(Scrollable).first);
     await t.ensureVisible(find.byKey(const Key('livre-parent')));
     await t.pumpAndSettle();
@@ -292,7 +292,7 @@ void main() {
     late void Function(double) avancer;
     await t.pumpWidget(MaterialApp(
       key: UniqueKey(),
-      theme: themeRenardeau(),
+      theme: themeRiko(),
       home: EcranFabrication(
         titre: 'Carnet du parent · CP',
         fichier: 'Carnet-CP-parent',

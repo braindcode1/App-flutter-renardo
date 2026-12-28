@@ -27,7 +27,7 @@ class CadeauDeClasse {
     NiveauScolaire.ce2: CadeauDeClasse(kart: 'eau', nomKart: 'Le superkart des vagues', imageKart: _magie('maths'), baskets: true, artefact: 'fontaine', nomArtefact: 'La fontaine à l\'étoile', imageArtefact: _magie('chimie')),
     NiveauScolaire.cm1: CadeauDeClasse(kart: 'vent', nomKart: 'Le superkart du vent', imageKart: _magie('francais'), baskets: false, artefact: 'phare', nomArtefact: 'Le phare', imageArtefact: _magie('securite')),
     NiveauScolaire.cm2: CadeauDeClasse(kart: 'nuage', nomKart: 'Le superkart des nuages', imageKart: _magie('terre'), baskets: true, artefact: 'fusee-jeu', nomArtefact: 'La fusée de jeu', imageArtefact: _magie('ia')),
-    NiveauScolaire.sixieme: CadeauDeClasse(kart: 'renardeau', nomKart: 'Le superkart de Riko', imageKart: 'assets/fetes/superkart-riko.webp', baskets: false, artefact: 'chateau', nomArtefact: 'Le château', imageArtefact: _magie('histoire')),
+    NiveauScolaire.sixieme: CadeauDeClasse(kart: 'riko', nomKart: 'Le superkart de Riko', imageKart: 'assets/fetes/superkart-riko.webp', baskets: false, artefact: 'chateau', nomArtefact: 'Le château', imageArtefact: _magie('histoire')),
   };
   static CadeauDeClasse de(NiveauScolaire n) => _tous[n]!;
 }
@@ -112,7 +112,7 @@ extension Passage on Progres {
       final sac = Map<String, Object?>.of(e.sac);
       List<String> plus(String k, String x) => {...?(sac[k] as List?)?.cast<String>(), x}.toList();
       int un(String k) => (((sac[k] as num?)?.toInt() ?? 0) + 1).clamp(0, 3);
-      if (c.kart != 'renardeau') sac['karts'] = plus('karts', c.kart);
+      if (c.kart != 'riko') sac['karts'] = plus('karts', c.kart);
       // un superkart : le moteur est déjà renforcé
       sac['moteurs'] = {...?(sac['moteurs'] as Map?)?.cast<String, Object?>(), c.kart: 3};
       sac['kart'] = c.kart;

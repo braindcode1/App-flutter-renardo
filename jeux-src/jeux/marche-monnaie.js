@@ -1,9 +1,9 @@
 // jeux/marche-monnaie.js
-// Jeu — Le marché de Renardeau (maths, leçon 135 « La monnaie »).
+// Jeu — Le marché de Riko (maths, leçon 135 « La monnaie »).
 // Un animal achète un objet de 1 à 20 €. L'enfant pose des pièces (1 €, 2 €) et des billets (5 €, 10 €) dessinés
 // en code pour faire le prix juste. Toutes les façons de faire la somme sont acceptées. Dans les trois dernières
 // manches, le client donne un billet et l'enfant rend la monnaie. Trop d'argent : l'erreur est expliquée, on reprend.
-// Pas de chrono, pas de vies. Aucun personnage dessiné en code : Renardeau, animaux et objets officiels seulement.
+// Pas de chrono, pas de vies. Aucun personnage dessiné en code : Riko, animaux et objets officiels seulement.
 const VALEURS = [1, 2, 5, 10];
 const MANCHES = 8;
 const ARTICLES = [
@@ -215,7 +215,7 @@ export default {
       posees = [];
     };
 
-    // ---------- Renardeau (le marchand) et les clients
+    // ---------- Riko (le marchand) et les clients
     renard.groupe.position.set(-1.85, 0, 0.5);
     renard.groupe.rotation.set(0, 0.35, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

@@ -1,10 +1,11 @@
+import { niveau, nbChoix, direEs, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/cuerpo-renardeau.js
 // Jeu — El cuerpo : les parties du corps en espagnol (après la leçon 194 « El cuerpo »).
-// Renardeau montre une partie de son corps : une flèche et un anneau dorés la désignent, et il fait un geste.
+// Riko montre une partie de son corps : une flèche et un anneau dorés la désignent, et il fait un geste.
 // L'enfant touche le mot espagnol parmi quatre gros boutons. Les mots espagnols sont écrits ; la voix française
 // ne les lit pas telle quelle : elle donne une prononciation en syllabes. Pas de chrono, pas de vies.
-// La flèche et l'anneau sont des formes simples three.js. Renardeau n'est jamais modifié.
+// La flèche et l'anneau sont des formes simples three.js. Riko n'est jamais modifié.
 const PARTIES = [
   { id: 'cabeza', es: 'la cabeza', fr: 'la tête', montre: 'sa tête', son: 'la ca-bé-ssa', geste: 'Agree_Gesture', cx: 0, cy: 0.78, r: 0.2 },
   { id: 'brazos', es: 'los brazos', fr: 'les bras', montre: 'ses bras', son: 'losse bra-sosse', geste: 'Wave_One_Hand', cx: 0.2, cy: 0.5, r: 0.09 },
@@ -85,12 +86,14 @@ export default {
       }
     }
 
+    // CP : on entend le mot avant de le toucher ; CM2 et 6e : les cinq mots, sans le français
+    const niv = niveau(api);
     let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], temps = 0;
     const exposer = () => { window.__cuerpo = { ouvert, manche, bon, choix: choix.map(c=>c.id), partie:tirage[manche]?.id, osTrouves:bones.size, osActif:!!(tirage[manche]&&pointsOs[tirage[manche].id][0]) }; };
     exposer();
 
     api.touchable(renard.groupe, () => {
-      if (ouvert) { const p = tirage[manche]; api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`); montrer(p); }
+      if (ouvert) { const p = tirage[manche]; if (niv === 1) direEs(api, p.es); else api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`); montrer(p); }
     });
 
     const finir = () => {
@@ -109,6 +112,7 @@ export default {
       ouvert = false;
       exposer();
       const p = tirage[manche];
+      direEs(api, p.es, APRES);
       hud.temps((manche + 1) / MANCHES);
       if (i === bon) {
         hud.score(++juste);
@@ -128,17 +132,18 @@ export default {
       }
     };
 
-    const COULEURS = ['', 'vert', 'bleu', 'violet'];
+    const COULEURS = ['', 'vert', 'bleu', 'violet', ''];
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
       const p = tirage[manche];
-      choix = api.melanger([p, ...api.melanger(PARTIES.filter((x) => x !== p)).slice(0, 3)]);
+      choix = api.melanger([p, ...api.melanger(PARTIES.filter((x) => x !== p)).slice(0, niv >= 5 ? 4 : nbChoix(niv, 4) - 1)]);
       bon = choix.indexOf(p);
       api.boutons(choix.map((c, k) => ({ html: c.es, classe: `texte ${COULEURS[k]}`, action: () => choisir(k), touche: String(k + 1) })));
       hud.consigne(`Mot ${manche + 1} / ${MANCHES} — touche le mot espagnol`);
-      hud.question(`Riko montre ${p.montre}. En espagnol ?`);
-      api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`);
+      hud.question(niv >= 5 ? 'Regarde ce que montre Riko : ¿qué es?' : niv === 1 ? `Écoute : « ${p.es} », ${p.fr}. Touche ce mot\u00a0!` : `Riko montre ${p.montre}. En espagnol ?`);
+      if (niv === 1) direEs(api, p.es, 0.3);
+      else api.dire(`Riko montre ${p.montre}. Touche le mot espagnol.`);
       montrer(p);
       api.apres(0.6, () => { ouvert = true; exposer(); });
     };

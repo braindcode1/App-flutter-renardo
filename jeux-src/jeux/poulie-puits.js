@@ -1,10 +1,10 @@
 // jeux/poulie-puits.js
 // Jeu — La poulie du puits (technologie, leçon 290 « La poulie »).
 // Un puits dessiné en code : un seau monte sans poulie, avec une poulie fixe, ou avec deux poulies dont une monte avec le seau.
-// À chaque manche, Renardeau pose une question (sens de la traction, effort, longueur de corde). L'enfant répond avec de
+// À chaque manche, Riko pose une question (sens de la traction, effort, longueur de corde). L'enfant répond avec de
 // gros boutons. Ensuite, le seau monte : une flèche rouge montre le sens de la traction et la jauge montre l'effort.
 // Pas de chrono, pas de vies. Les formes (puits, seau, roues, corde) sont des géométries three.js.
-// Renardeau et le poussin sont des modèles officiels.
+// Riko et le poussin sont des modèles officiels.
 import { courTechnique } from '../decor-technique-studio.js';
 import { materiauGrain } from '../decor-sciences-studio.js';
 const QUESTIONS = [
@@ -255,7 +255,7 @@ export default {
       await api.tween(prog, { t: 1 }, 2, 'entreeSortie');
     };
 
-    // ---------- Renardeau et un compagnon
+    // ---------- Riko et un compagnon
     renard.groupe.position.set(1.8, 0, 0.3);
     renard.groupe.scale.setScalar(0.9);
     renard.groupe.rotation.y = -0.35;

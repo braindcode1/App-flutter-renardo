@@ -2,7 +2,7 @@
 // Manche 1 « Les doléances » : des feuilles de cahier arrivent sur le pupitre ; l'enfant dit si c'est une vraie plainte
 // de 1789 ou non (2 boutons). Chaque réponse est expliquée. Les vraies plaintes rejoignent le cahier de doléances.
 // Manche 2 « La frise de 1789 » : remettre dans l'ordre 4 évènements de l'année avec des boutons.
-// Aucun personnage dessiné (Renardeau est le seul), aucune violence : la prise de la Bastille n'est qu'une phrase.
+// Aucun personnage dessiné (Riko est le seul), aucune violence : la prise de la Bastille n'est qu'une phrase.
 // Faits utilisés : uniquement ceux du programme (BO n° 22 du 28 mai 2026) fournis avec la mission.
 // Feuilles, table, cahier, frise et étiquettes sont dessinés en code ; seule l'image de fond est chargée.
 
@@ -195,7 +195,7 @@ export default {
     // la ligne de la frise, derrière les cases
     const tige = boite(0.12, 4.4, 0.08, '#F2B33D'); tige.position.set(-1.6, 3.65, 0.25); frise.add(tige);
 
-    // ---------- Renardeau, à gauche devant la table ; le toucher fait répéter
+    // ---------- Riko, à gauche devant la table ; le toucher fait répéter
     renard.groupe.position.set(-2.2, 0, 1.9);
     renard.groupe.scale.setScalar(0.88);
     renard.groupe.rotation.y = 0.35;
@@ -328,7 +328,7 @@ export default {
       reprise=false;
       hud.temps((FEUILLES + place + 1) / MAX);
       hud.bandeau(juste ? 'Bravo !' : `D'abord : ${ev.date}`, juste ? '#2E8B57' : '#C0392B', 1600);
-      // le cartouche garde un texte court (il ne doit pas cacher la frise) ; Renardeau dit l'explication complète
+      // le cartouche garde un texte court (il ne doit pas cacher la frise) ; Riko dit l'explication complète
       hud.question(juste ? ev.court : `Pas encore ! D'abord : ${ev.court}`);
       repeter = ev.fait;
       api.dire(juste ? `Bravo ! ${ev.fait}` : `Pas encore ! Il faut d'abord ceci. ${ev.fait}`);

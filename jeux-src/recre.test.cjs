@@ -6,7 +6,7 @@ const types = { js: 'text/javascript', html: 'text/html', json: 'application/jso
 const srv = http.createServer((q, r) => {
   const u = new URL(q.url, 'http://x'), id = u.searchParams.get('perso'), bin = (n) => fs.readFileSync(`${A}/3d/${n}.bin`); let o;
   try {
-    if (u.pathname === '/3d/renardeau.glb') o = process.env.GLB ? fs.readFileSync(`${process.env.GLB}/${id}.glb`) : fs.existsSync(`${A}/3d/eleves/${id}.bin`) ? Buffer.concat([bin(`eleves/${id}`), bin('eleves/pull-2'), bin('eleves/commun')]) : Buffer.concat([bin(`profs/${id}`), bin('profs/gestes')]);
+    if (u.pathname === '/3d/riko.glb') o = process.env.GLB ? fs.readFileSync(`${process.env.GLB}/${id}.glb`) : fs.existsSync(`${A}/3d/eleves/${id}.bin`) ? Buffer.concat([bin(`eleves/${id}`), bin('eleves/pull-2'), bin('eleves/commun')]) : Buffer.concat([bin(`profs/${id}`), bin('profs/gestes')]);
     else o = fs.readFileSync({ '/recre': `${A}/jeux/recre.html`, '/scene-recre.bundle.js': `${A}/jeux/scene-recre.bundle.js`, '/polices/Baloo2-ExtraBold.ttf': `${A}/fonts/Baloo2-800.ttf`, '/3d/bouche.json': `${A}/3d/bouche.json` }[u.pathname]);
   } catch { r.statusCode = 404; return r.end(); }
   r.setHeader('content-type', types[u.pathname === '/recre' ? 'html' : u.pathname.split('.').pop()]); r.end(o);

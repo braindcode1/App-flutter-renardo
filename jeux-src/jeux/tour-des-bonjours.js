@@ -1,6 +1,7 @@
 // Jeu — Le tour des bonjours (« Le monde et nous », leçon 633 « Bonjour en dix langues », CP).
 // Un bonjour s'affiche : l'enfant choisit sa langue, puis le globe tourne vers des pays où on la parle.
 // « Montre-moi où » fait tourner le globe avant la réponse, sans rien enlever. Ni chrono, ni vies, ni drapeau.
+import { niveau, nbChoix } from '../langues.js';
 import { creerPanneau, boutons } from '../panneau.js';
 import { avecVoix } from '../voix-jeu.js';
 import { creerMonde } from '../monde.js';
@@ -56,7 +57,7 @@ export default {
     const entendre = (l) => { if (son) api.ecouter(LANGUES[l].clip); };
     document.head.append(Object.assign(document.createElement('style'), { textContent: STYLE }));
 
-    // le globe sur son pied (dessinés en code), Renardeau le présente
+    // le globe sur son pied (dessinés en code), Riko le présente
     const R = 0.98, C = [0.62, 1.4, 0];
     const monde = creerMonde(api, { rayon: R, position: C, depart: [20, 10] });
     const metal = new THREE.MeshLambertMaterial({ color: '#F2B33D' });
@@ -88,7 +89,9 @@ export default {
       question('Partout, on se dit bonjour, mais pas avec les mêmes mots. Trouve la langue de chaque bonjour !');
       monde.tournerVers(20, 10, 4, 1);
       await m.bouton1('Je pars !');
-      const tour = api.melanger(TOUTES), carnet=[];
+      // CP : six bonjours et deux choix ; CM1 et plus : quatre choix ; CM2 et 6e : on écoute, le mot n'est écrit qu'après
+      const niv = niveau(api), reste = api.melanger(TOUTES.filter((x) => x !== 'portugais' && x !== 'espagnol'));
+      const tour = api.melanger(['portugais', 'espagnol', ...reste.slice(0, [8, 4, 6, 8, 8, 8, 8][niv])]), carnet=[];
       for (const [i, l] of tour.entries()) {
         const { mot, ou, centre, savoir, epingles = [centre] } = LANGUES[l];
         monde.eteindre();
@@ -96,8 +99,8 @@ export default {
         hud.question('Dans quelle langue dit-on ce bonjour ?');
         entendre(l);
         // olá et hola se ressemblent : on les compare plus tard, jamais dans les mêmes choix
-        const autres = api.melanger(TOUTES.filter((x) => x !== l && !(['portugais', 'espagnol'].includes(l) && ['portugais', 'espagnol'].includes(x)))).slice(0, 2);
-        m.panneau(bulle(l) + boutons(api.melanger([l, ...autres]).map((x) => [x, maj1(x)]), { hauteur: Math.min(74, innerHeight * 0.15), taille: innerWidth < 380 || (innerWidth > innerHeight && innerWidth < 700) ? 17 : 20 }) + boutons([...(son ? [['son', 'Réécoute', '#0E7490']] : []), ['ou', son ? 'Où est-ce ?' : 'Montre-moi où sur le globe', '#23324A']], { hauteur: Math.min(52, innerHeight * 0.115), taille: 18 }));
+        const autres = api.melanger(TOUTES.filter((x) => x !== l && !(['portugais', 'espagnol'].includes(l) && ['portugais', 'espagnol'].includes(x)))).slice(0, nbChoix(niv) - 1);
+        m.panneau((son && niv >= 5 ? '<div class="carte bj"><b>🔊 ?</b><small>Écoute bien.</small></div>' : bulle(l)) + boutons(api.melanger([l, ...autres]).map((x) => [x, maj1(x)]), { colonnes: niv >= 4 ? 2 : undefined, hauteur: Math.min(niv >= 4 ? 52 : 74, innerHeight * 0.15), taille: innerWidth < 380 || (innerWidth > innerHeight && innerWidth < 700) ? 17 : 20 }) + boutons([...(son ? [['son', 'Réécoute', '#0E7490']] : []), ['ou', son ? 'Où est-ce ?' : 'Montre-moi où sur le globe', '#23324A']], { hauteur: Math.min(52, innerHeight * 0.115), taille: 18 }));
         let premier = true;
         for (;;) {
           const k = await m.clic(null, l);

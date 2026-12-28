@@ -1,4 +1,4 @@
-// Jeu — La course de karts : Renardeau pilote un petit kart sur une piste qui tourne, contre trois karts.
+// Jeu — La course de karts : Riko pilote un petit kart sur une piste qui tourne, contre trois karts.
 // Idée sur l'IA : les adversaires sont pilotés par l'ordinateur, qui suit des règles simples écrites d'avance
 // (« reste au milieu de la route », « contourne le champignon »). C'est comme ça qu'on fabrique les concurrents d'un jeu.
 // La piste et le podium sont procéduraux ; Riko, ses karts, étoiles et champignons viennent des modèles officiels.
@@ -179,7 +179,7 @@ export default {
       g.add(corps);corps.add(anime.groupe);scene.add(g);anime.jouer('Repos');
       return {g,corps,roues:[],volant:null,anime,officiel:true};
     }
-    const moi = await kartOfficiel('circuit/kart-renardeau','#E8731A',false,Math.PI);
+    const moi = await kartOfficiel('circuit/kart-riko','#E8731A',false,Math.PI);
     // Riko conserve son vrai modèle, orienté vers le sens de course.
     moi.corps.add(renard.groupe);
     renard.groupe.scale.setScalar(moi.officiel ? 0.80 : 0.90);

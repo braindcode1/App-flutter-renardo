@@ -1,6 +1,6 @@
 // Jeu — La grotte aux peintures (histoire, CE2) : au Paléolithique, les humains ont peint des animaux et des mains
 // sur les parois des grottes : c'est l'art pariétal.
-// La grotte est sombre. L'enfant glisse le doigt pour déplacer la lueur que porte Renardeau ; une peinture cachée
+// La grotte est sombre. L'enfant glisse le doigt pour déplacer la lueur que porte Riko ; une peinture cachée
 // s'éclaire quand la lueur passe dessus, et on la touche pour la découvrir. Quatre peintures, pas de chrono.
 // Images : fichiers de l'application (/images/paroi-grotte.webp, /images/peinture-*.webp) ; la lueur, le sol et les
 // contours sont dessinés en code. Une couleur de secours remplace une image qui ne se charge pas.
@@ -11,7 +11,7 @@ const PEINTURES = {
   main: { nom: 'Une main !', phrase: 'Une main ! Les humains ont aussi peint des mains sur les parois des grottes.' },
 };
 const NOMS = Object.keys(PEINTURES);
-// six cachettes possibles sur la paroi (au-dessus de Renardeau), quatre sont tirées à chaque partie
+// six cachettes possibles sur la paroi (au-dessus de Riko), quatre sont tirées à chaque partie
 const CACHETTES = [[-1.3, 6.05], [1.3, 6.05], [-1.3, 4.5], [1.3, 4.5], [-1.3, 2.95], [1.3, 2.95]];
 const TAILLE = 1.3; // côté d'une peinture, en mètres
 const Z_LUEUR = 0.75; // la lueur flotte devant la paroi
@@ -106,12 +106,12 @@ export default {
     lueur.position.set(0, 1.4, Z_LUEUR);
     scene.add(lueur);
     const cible = new THREE.Vector3(0, 1.4, Z_LUEUR);
-    // une petite lumière douce près de Renardeau, pour qu'on le voie dans le noir
+    // une petite lumière douce près de Riko, pour qu'on le voie dans le noir
     const veilleuse = new THREE.PointLight('#ffb26b', 4, 3.2, 1.2);
     veilleuse.position.set(0, 2.2, 4.4);
     scene.add(veilleuse);
 
-    // ---------- Renardeau, en bas, sous la lueur qu'il porte
+    // ---------- Riko, en bas, sous la lueur qu'il porte
     renard.groupe.position.set(0, 0, 2.6);
     api.jouer('Idle_11');
 
@@ -295,7 +295,7 @@ export default {
       lueur.position.lerp(cible, Math.min(1, dt * 9));
       lumiere.intensity = 9 + Math.sin(t * 7) * 0.5 + Math.sin(t * 13) * 0.3;
       grandHalo.scale.setScalar(2.4 + Math.sin(t * 5) * 0.08);
-      // Renardeau marche sous la lueur et se tourne un peu vers elle
+      // Riko marche sous la lueur et se tourne un peu vers elle
       const vise = Math.max(-1.8, Math.min(1.8, lueur.position.x * 0.75));
       const dx = vise - renard.groupe.position.x;
       renard.groupe.position.x += dx * Math.min(1, dt * 3);

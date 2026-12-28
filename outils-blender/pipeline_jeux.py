@@ -1,4 +1,4 @@
-# Pipeline Blender (sans fenêtre) pour les modèles des jeux de Renardeau :
+# Pipeline Blender (sans fenêtre) pour les modèles des jeux de Riko :
 #   assets/3d/circuit, assets/3d/objets, assets/3d/objets-anim, assets/3d/animaux.
 # Lancement, un modèle par processus :
 #   blender.exe -b --factory-startup -P pipeline_jeux.py -- <source.glb> <sortie.glb> <rapport.json>

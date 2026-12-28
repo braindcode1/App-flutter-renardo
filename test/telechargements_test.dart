@@ -4,16 +4,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/app/version.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/histoires.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/parents.dart';
-import 'package:renardeau/ecrans/telechargements.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/app/version.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/histoires.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/parents.dart';
+import 'package:riko/ecrans/telechargements.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 String lire(String p) => File(p).readAsStringSync();
@@ -104,7 +104,7 @@ void main() {
         await t.pumpWidget(
           MaterialApp(
             debugShowCheckedModeBanner: false,
-            theme: themeRenardeau(),
+            theme: themeRiko(),
             home: EcranTelechargements(
               contenu: contenu,
               progres: p,
@@ -189,7 +189,7 @@ void main() {
     final p = (await t.runAsync(Progres.charger))!;
     await t.pumpWidget(
       MaterialApp(
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         home: Parents(contenu: contenu, progres: p),
       ),
     );

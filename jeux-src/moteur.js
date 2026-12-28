@@ -1,11 +1,11 @@
-// Moteur commun des jeux 3D de Renardeau (three.js, embarqué dans l'application : aucun accès à Internet).
-// Modèles : uniquement les fichiers officiels du projet (renardeau.glb et ses animations, objets fournis,
+// Moteur commun des jeux 3D de Riko (three.js, embarqué dans l'application : aucun accès à Internet).
+// Modèles : uniquement les fichiers officiels du projet (riko.glb et ses animations, objets fournis,
 // animaux et objets animés du propriétaire dans animaux.js).
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { creerCompagnons } from './animaux.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { envoyer, charger, normaliser, vieRenardeau, varier, tempsLisse, veiller, qualiteAuto } from './commun.js';
+import { envoyer, charger, normaliser, vieRiko, varier, tempsLisse, veiller, qualiteAuto } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { creerGestes } from './gestes.js';
 
@@ -64,13 +64,13 @@ const copie = (nom) => { const o = modeles[nom].clone(true); o.userData.nom = no
 const touchables = new Map();
 const animaux = creerCompagnons({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
-// ---------- Renardeau : ses animations d'origine et les gestes ajoutés (gestes.js)
+// ---------- Riko : ses animations d'origine et les gestes ajoutés (gestes.js)
 const renard = { groupe: null, mixer: null, vie: null, gestes: null, actions: {}, courante: null, demande: null };
-async function chargerRenardeau() {
-  const g = await charger('/3d/renardeau.glb');
+async function chargerRiko() {
+  const g = await charger('/3d/riko.glb');
   renard.groupe = normaliser(g.scene, 1.7);
   renard.mixer = new THREE.AnimationMixer(g.scene);
-  renard.vie = vieRenardeau(g.scene);
+  renard.vie = vieRiko(g.scene);
   for (const clip of g.animations) renard.actions[clip.name] = renard.mixer.clipAction(clip);
   renard.gestes = creerGestes(g.scene, g.animations.find((c) => c.name === 'Idle_11'));
   const regler = await poserBouche(g.scene);
@@ -160,6 +160,9 @@ function placerJauge() {
 /** N'écrit que ce qui change : beaucoup de jeux mettent l'affichage à jour à chaque image, et chaque écriture refait la mise en page. */
 const ecrire = (el, t) => { if (el.textContent !== String(t)) el.textContent = t; };
 
+/** L'application lit la question affichée si elle a son enregistrement (« dit-q-… »), sinon silence. Un court délai : certaines questions changent plusieurs fois de suite. */
+const lireQuestion = () => { clearTimeout(hud.l2); hud.l2 = setTimeout(() => envoyer('lire', { texte: hud.q || '' }), 120); };
+
 const hud = {
   /** Score affiché en haut à gauche (⭐ n). */
   score(n) { etat.score = n; ecrire($('#score'), `⭐ ${n}`); },
@@ -170,7 +173,7 @@ const hud = {
   /** Petite consigne sous la barre du haut. */
   consigne(t) { ecrire($('#consigne'), t); },
   /** Grand cartouche blanc (question, phrase à lire) ; `null` le cache. */
-  question(t) { if (hud.q === t) return; hud.q = t; $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); },
+  question(t) { if (hud.q === t) return; hud.q = t; $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); lireQuestion(); },
   /** Jauge violette avec un texte (« La machine apprend : 3 / 12 ») ; `null` la cache. */
   jauge(texte, ratio = 0) { const j = `${texte} ${ratio.toFixed(3)}`; if (hud.j === j) return; hud.j = j; $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; placerJauge(); } },
   /** Message qui rebondit au milieu de l'écran (« Bravo ! »). Vert par défaut, rouge '#C0392B' pour une erreur. */
@@ -198,6 +201,9 @@ function boutons(liste) {
   touches = {};
   bas.hidden = liste.length === 0;
   bas.classList.toggle('serre', liste.length > 3);
+  const coin = liste.length === 1 && liste[0].classe === 'bleu ecoute';
+  bas.classList.toggle('coin', coin);
+  document.body.classList.toggle('coin', coin);
   return liste.map((b) => {
     const el = document.createElement('button');
     el.className = `gros ${b.classe || ''}`;
@@ -313,7 +319,7 @@ export const api = {
   /** foret(true) : herbe + chemin à 3 couloirs + sapins ; foret(false) : clairière sans chemin ni brouillard. */
   foret, defiler,
   chargerObjets, copie,
-  /** Renardeau : api.renard.groupe (THREE.Group, 1,7 m, regarde vers +z = la caméra). */
+  /** Riko : api.renard.groupe (THREE.Group, 1,7 m, regarde vers +z = la caméra). */
   renard, jouer,
   /**
    * Animal compagnon : `const ami = await api.animal('vache', { taille: 0.9, position: [x, 0, z], tourne: 0 })`.
@@ -332,7 +338,7 @@ export const api = {
   /** glisser((sens) => …) : sens = 'gauche' | 'droite' | 'haut' | 'bas'. */
   glisser: (f) => { surGlisser = f; },
   tween, apres, attendre, etinceler,
-  /** Renardeau dit la phrase si elle est enregistrée (sinon « réussi » ou « pas tout à fait ») : toujours l'écrire aussi à l'écran. */
+  /** Riko dit la phrase si elle est enregistrée (sinon « réussi » ou « pas tout à fait ») : toujours l'écrire aussi à l'écran. */
   dire: (texte) => envoyer('dire', { texte }),
   /**
    * Fait entendre un enregistrement en anglais (assets/voix/<nom>.mp3, par exemple 'en-cat').
@@ -377,7 +383,7 @@ export async function lancer(jeux) {
     hud.question(null);
     hud.jauge(null);
     api.config = await fetch('/config.json').then((r) => r.json()).catch(() => ({}));
-    await chargerRenardeau();
+    await chargerRiko();
     const maj = await jeu.creer(api);
     const reserve = await prechauffer();
     $('#chargement').remove();

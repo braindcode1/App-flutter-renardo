@@ -54,7 +54,7 @@ import granjaEspanol from './granja-espanol.js';
 import casaPieces from './casa-pieces.js';
 import semanaTrain from './semana-train.js';
 import tiempoMeteo from './tiempo-meteo.js';
-import cuerpoRenardeau from './cuerpo-renardeau.js';
+import cuerpoRiko from './cuerpo-renardeau.js';
 import grainePlante from './graine-plante.js';
 import menuAnimaux from './menu-animaux.js';
 import cyclePoule from './cycle-poule.js';
@@ -82,7 +82,7 @@ import ecransMalins from './ecrans-malins.js';
 import primairesMelange from './primaires-melange.js';
 import chaudFroid from './chaud-froid.js';
 import rythmeTambour from './rythme-tambour.js';
-import museeRenardeau from './musee-renardeau.js';
+import museeRiko from './musee-renardeau.js';
 import famillesInstruments from './familles-instruments.js';
 import aiguGrave from './aigu-grave.js';
 import orchestreChef from './orchestre-chef.js';
@@ -121,7 +121,7 @@ import stationMeteo from './station-meteo.js';
 import voyagePlanetes from './voyage-planetes.js';
 import alerteVolcan from './alerte-volcan.js';
 import petitPaleontologue from './petit-paleontologue.js';
-import gymRenardeau from './gym-renardeau.js';
+import gymRiko from './gym-renardeau.js';
 import oeilMachine from './oeil-machine.js';
 import troisSources from './trois-sources.js';
 import coffreSecrets from './coffre-secrets.js';
@@ -146,7 +146,7 @@ import palaisMemoire from './palais-memoire.js';
 import jardinRevisions from './jardin-revisions.js';
 import cartableDemain from './cartable-demain.js';
 import consignePiege from './consigne-piege.js';
-import traverseRenardeau from './traverse-renardeau.js';
+import traverseRiko from './traverse-renardeau.js';
 import permisVelo from './permis-velo.js';
 import perduTrouve from './perdu-trouve.js';
 import maisonDangers from './maison-dangers.js';
@@ -207,5 +207,5 @@ import marquesVoitures from './marques-voitures.js';
 import conduiteRiko from './conduite-riko.js';
 export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais, pecheSyllabes, caissesMots, collierAccords, gruePhrases, portsComplements, solides, atelier, vivantOuPas, circuitAmpoule,
   amisIa, atelierPrompt, chatbotAgent, priseMcp,
-  holaAmigos, numerosEstrellas, coloresLampions, granjaEspanol, casaPieces, semanaTrain, tiempoMeteo, cuerpoRenardeau, grainePlante, menuAnimaux, cyclePoule, milieuxAnimaux, squelettePuzzle, assietteEquilibree, chaineAlimentaire, classerAnimaux, troisEtats, glaconFond, flotteCoule, filtreEau, melangeSucre, thermometre, cycleEau, pictogrammes, emotionsAmis, reglesClasse, deviseRepublique, drapeauTricolore, coopererPont, voteClasse, nonHarcelement, ecransMalins, primairesMelange, chaudFroid, rythmeTambour, museeRenardeau, famillesInstruments, aiguGrave, orchestreChef, grottePeinte, objetFonction, matieresObjets, conducteurIsolant, levierBalance, engrenages, pouliePuits, robotChemin, capteursRobot, puzzleImages, mercadoComida, jardinierPlante, metamorphose, voyagePomme, triDechets, appel112, atelierFormes, rampeInclinee, paquetsDeDix, marcheMonnaie, fuseeTables, pizzeriaFractions, balanceKilos, horlogeVillage, diagrammeForet, miroirMagique, roueHasard, potagerAires, villeCampagne, champAssiette, theatreOmbres, stationMeteo, voyagePlanetes, alerteVolcan, petitPaleontologue, gymRenardeau, oeilMachine, troisSources, coffreSecrets, rondeDesMois, mosaiqueRomaine, colonnesRomaines, pyramidePharaon, wolfTime, cityWalk, chantierPhrase, pontContraires, aimantsSujet, gareDesTemps, facteurQuartier, enqueteForet, sudokuFruits, derniereEtoile, cheminCavalier, echecEtMat, phareAttention, palaisMemoire, jardinRevisions, cartableDemain, consignePiege, traverseRenardeau, permisVelo, perduTrouve, maisonDangers, numerosUrgence, besoinEnvie, justePrix, tirelireProjet, detectivePub, kermesseEcole, laboSaveurs, marcheSaisons, recetteOrdre, frigoMalin, conteEnOrdre, quiDansConte, moraleFable, labyrintheMinotaure, grandForumMetiers, karaoke, fabriqueChanson, studioBoucles, pianoMagique, guitareFeuCamp, fluteCharmeur, batterieTonnerre, quiFaitCeSon, memorySons, dicteeRythmes, escalierNotes, xylophoneCouleurs, tourMondeMusiques, musiqueHumeur, proprietesAngles, marchePourcentages, balanceInconnue, theatreRepliques, microscopeCellules, abeillePollen, colonneLiquides, metropoleBatisseur, eauRobinet, assembleeDelegues, terreSaisons, mercadoPregunta, tourDesBonjours, pontDeLaPaix, ecrituresDuMonde, valiseDuVoyageur, calendrierDesFetes, courseDuZodiaque,
+  holaAmigos, numerosEstrellas, coloresLampions, granjaEspanol, casaPieces, semanaTrain, tiempoMeteo, cuerpoRiko, grainePlante, menuAnimaux, cyclePoule, milieuxAnimaux, squelettePuzzle, assietteEquilibree, chaineAlimentaire, classerAnimaux, troisEtats, glaconFond, flotteCoule, filtreEau, melangeSucre, thermometre, cycleEau, pictogrammes, emotionsAmis, reglesClasse, deviseRepublique, drapeauTricolore, coopererPont, voteClasse, nonHarcelement, ecransMalins, primairesMelange, chaudFroid, rythmeTambour, museeRiko, famillesInstruments, aiguGrave, orchestreChef, grottePeinte, objetFonction, matieresObjets, conducteurIsolant, levierBalance, engrenages, pouliePuits, robotChemin, capteursRobot, puzzleImages, mercadoComida, jardinierPlante, metamorphose, voyagePomme, triDechets, appel112, atelierFormes, rampeInclinee, paquetsDeDix, marcheMonnaie, fuseeTables, pizzeriaFractions, balanceKilos, horlogeVillage, diagrammeForet, miroirMagique, roueHasard, potagerAires, villeCampagne, champAssiette, theatreOmbres, stationMeteo, voyagePlanetes, alerteVolcan, petitPaleontologue, gymRiko, oeilMachine, troisSources, coffreSecrets, rondeDesMois, mosaiqueRomaine, colonnesRomaines, pyramidePharaon, wolfTime, cityWalk, chantierPhrase, pontContraires, aimantsSujet, gareDesTemps, facteurQuartier, enqueteForet, sudokuFruits, derniereEtoile, cheminCavalier, echecEtMat, phareAttention, palaisMemoire, jardinRevisions, cartableDemain, consignePiege, traverseRiko, permisVelo, perduTrouve, maisonDangers, numerosUrgence, besoinEnvie, justePrix, tirelireProjet, detectivePub, kermesseEcole, laboSaveurs, marcheSaisons, recetteOrdre, frigoMalin, conteEnOrdre, quiDansConte, moraleFable, labyrintheMinotaure, grandForumMetiers, karaoke, fabriqueChanson, studioBoucles, pianoMagique, guitareFeuCamp, fluteCharmeur, batterieTonnerre, quiFaitCeSon, memorySons, dicteeRythmes, escalierNotes, xylophoneCouleurs, tourMondeMusiques, musiqueHumeur, proprietesAngles, marchePourcentages, balanceInconnue, theatreRepliques, microscopeCellules, abeillePollen, colonneLiquides, metropoleBatisseur, eauRobinet, assembleeDelegues, terreSaisons, mercadoPregunta, tourDesBonjours, pontDeLaPaix, ecrituresDuMonde, valiseDuVoyageur, calendrierDesFetes, courseDuZodiaque,
   panneauxRoute, permisRiko, marquesVoitures, conduiteRiko];

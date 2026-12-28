@@ -7,15 +7,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/tablette.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/app/version.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/reseaux.dart';
-import 'package:renardeau/ecrans/reseaux.dart';
-import 'package:renardeau/ecrans/visite.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/tablette.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/app/version.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/reseaux.dart';
+import 'package:riko/ecrans/reseaux.dart';
+import 'package:riko/ecrans/visite.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Pour regarder les écrans avec les vraies images : VUES=dossier flutter test test/reseaux_test.dart
@@ -60,9 +60,9 @@ void main() {
             if (p.date.day > 11) lire(ResizeImage(NetworkImage('${p.post}'), width: 900)),
           ],
           for (final p in janvier.presentation.values) lire(NetworkImage('${p.affiche}')),
-          for (final f in ['assets/reseaux', 'assets/renardeau', 'assets/profs'])
+          for (final f in ['assets/reseaux', 'assets/riko', 'assets/profs'])
             for (final x in Directory(f).listSync().whereType<File>())
-              if (!x.path.startsWith('assets/renardeau') || x.path.contains('eleve-marche')) lire(AssetImage(x.path)),
+              if (!x.path.startsWith('assets/riko') || x.path.contains('eleve-marche')) lire(AssetImage(x.path)),
         ]));
   }
 
@@ -71,7 +71,7 @@ void main() {
     t.view.physicalSize = taille * 2;
     t.view.devicePixelRatio = 2;
     addTearDown(t.view.reset);
-    await t.pumpWidget(RepaintBoundary(key: const Key('vue'), child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (_, x) => TexteTablette(child: x!), home: w)));
+    await t.pumpWidget(RepaintBoundary(key: const Key('vue'), child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (_, x) => TexteTablette(child: x!), home: w)));
     await t.pump();
   }
 
@@ -265,7 +265,7 @@ void main() {
   for (final (nom, page, taille) in [('visite-couchee', janvier, const Size(1280, 800)), ('visite', janvier, const Size(390, 844)), ('visite-petit', janvier, const Size(320, 568)), ('visite-avant', defaut, const Size(390, 844))]) {
     testWidgets('la visite guidée de la première ouverture, $nom', (t) async {
       Voix.disponible = false;
-      Renardeau3D.actif = false;
+      Riko3D.actif = false;
       SharedPreferences.setMockInitialValues({});
       final p = Progres(await SharedPreferences.getInstance());
       await poser(t, EcranReseaux(reseaux: page, progres: p), taille: taille);

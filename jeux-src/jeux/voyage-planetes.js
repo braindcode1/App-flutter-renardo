@@ -4,7 +4,7 @@
 // Manches 1 à 8 : l'enfant range les planètes, de la plus proche à la plus éloignée du Soleil, en touchant le bon nom.
 // Pluton apparaît parfois parmi les choix : c'est une planète naine depuis 2006.
 // Manches 9 et 10 : rocheuse ou géante ? Une erreur est toujours expliquée. Pas de chrono, pas de vies.
-// Tailles et distances ne sont pas à l'échelle, et Renardeau le dit au début.
+// Tailles et distances ne sont pas à l'échelle, et Riko le dit au début.
 import { decorPlanetes } from '../decor-exploration-studio.js';
 import { cielDegrade, themeHud, hasardLocal } from '../pilotes-visuels.js';
 
@@ -207,7 +207,7 @@ export default {
       return poste;
     });
 
-    // ---------- Renardeau sur sa plateforme spatiale, en bas à gauche
+    // ---------- Riko sur sa plateforme spatiale, en bas à gauche
     const socle = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.7, 0.12, 40), new THREE.MeshLambertMaterial({ color: '#2864B7' }));
     socle.position.set(-1.45,-3.86,0.3);
     const bord = new THREE.Mesh(new THREE.TorusGeometry(0.64, 0.035, 8, 48), new THREE.MeshBasicMaterial({ color: '#F2B33D' }));
@@ -247,7 +247,7 @@ export default {
       api.tween(po.g.rotation, { z: 0.3 }, 0.1, 'sortie').then(() => api.tween(po.g.rotation, { z: 0 }, 0.5, 'elastique'));
     };
 
-    /** La planète part des mains de Renardeau et vole jusqu'à son orbite. */
+    /** La planète part des mains de Riko et vole jusqu'à son orbite. */
     const poserPlanete = (k) => {
       const po = postes[k];
       po.place = true;

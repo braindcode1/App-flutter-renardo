@@ -193,7 +193,7 @@ export default {
       base.copy(fin);
     };
 
-    // ---------- Renardeau, en bas au milieu, devant le paysage
+    // ---------- Riko, en bas au milieu, devant le paysage
     renard.groupe.position.set(0, 0, 2.6);
     renard.groupe.scale.setScalar(0.75);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Talk_with_Hands_Open' });

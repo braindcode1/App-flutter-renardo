@@ -3,7 +3,7 @@
 Mis à jour le 22/12/2026 à 18 h (UTC), montage 301 à 325 terminé.
 
 - **Crédits ElevenLabs** : compte « starter » (40 000 par mois, remise MCP de 50 % jusqu'au 31/12/2026, aucun crédit ajouté). Environ 0,5 crédit par caractère, soit environ 540 crédits par leçon. Solde partagé avec la session 201-300 : environ 13 000 crédits restants à 13 h 50. Le compte se recharge le 22/01/2027. Il manque environ 30 000 crédits pour finir les 100 leçons.
-- **Flow ElevenLabs** : uiLsOQj26hT0Ev0yezqx (« Renardeau, voix 301 à 400 »).
+- **Flow ElevenLabs** : uiLsOQj26hT0Ev0yezqx (« Riko, voix 301 à 400 »).
 - **Voix faites** : 301 à 325 (une génération par scène, aucune relance). Les ids de chaque voix sont dans les commits.
 - **Scénarios relus** : 301 à 400 (tous en statut « relu »). Corrections : 305 s8 (vêtements absents de l'explication), 306 s8 (« de gauche à droite »), 314 s1, s4 et s8, 315 s6.
 - **Images réutilisées** (au lieu d'être refaites) : 302-campagne et 303-campagne ← 38-campagne ; 303-ville et 307-ville ← 38-ville ; 304-littoral ← 38-littoral ; 315-robinet ← 256-robinet ; 316-drapeau-europe ← 67-drapeau-europe (12 étoiles comptées) ; 320-sablier ← 43-sablier ; 342-course ← 209-course ; 346-dormir ← 88-dormir.

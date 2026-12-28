@@ -6,27 +6,27 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/rappels.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/controle_parental.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/bilan.dart';
-import 'package:renardeau/ecrans/classes.dart';
-import 'package:renardeau/ecrans/controle_parental.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/rappels.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/controle_parental.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/bilan.dart';
+import 'package:riko/ecrans/classes.dart';
+import 'package:riko/ecrans/controle_parental.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Les vrais écrans de la brochure (1080 × 2160) : SORTIE=dossier flutter test tool/carnets/brochure_captures_test.dart
@@ -39,7 +39,7 @@ void main() {
   setUpAll(() async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     EcranJeu.actif = false;
     Rappels.actif = false;
@@ -100,7 +100,7 @@ void main() {
       await t.pump(const Duration(milliseconds: 600));
     }
 
-    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: page(p))));
+    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: page(p))));
     await t.pump(const Duration(milliseconds: 600));
     if (avant != null) await avant();
     await images();

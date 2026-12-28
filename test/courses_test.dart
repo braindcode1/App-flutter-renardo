@@ -3,17 +3,17 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/livre_recettes_pdf.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cantine.dart';
-import 'package:renardeau/data/courses.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/courses.dart';
-import 'package:renardeau/ecrans/recettes.dart';
-import 'package:renardeau/jeux/liste_famille.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/livre_recettes_pdf.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cantine.dart';
+import 'package:riko/data/courses.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/courses.dart';
+import 'package:riko/ecrans/recettes.dart';
+import 'package:riko/jeux/liste_famille.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Cantine lire() => Cantine.lire(File('assets/data/recettes.json').readAsStringSync(), File('assets/data/aliments.json').readAsStringSync());
@@ -146,7 +146,7 @@ void main() {
         addTearDown(t.platformDispatcher.clearTextScaleFactorTestValue);
         final p = await Progres.charger();
         final courses = (await t.runAsync(() => Courses.charger(c, p.prefs)))!;
-        await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCourses(cantine: c, progres: p)));
+        await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranCourses(cantine: c, progres: p)));
         await t.pump();
         expect(find.text('Ta liste est vide'), findsOneWidget);
         final longue = c.recettes.reduce((a, b) => a.nom.length > b.nom.length ? a : b);
@@ -182,13 +182,13 @@ void main() {
         expect(courses.nombre(legume), avant + 1);
         await t.tap(find.byKey(const Key('ajout-fini')));
         await t.pumpAndSettle();
-        await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranFamilleCourses(courses: courses)));
+        await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranFamilleCourses(courses: courses)));
         await t.pump();
         expect(find.byKey(const Key('famille-creer')), findsOneWidget);
         expect(t.takeException(), isNull);
         // la recette : le calcul pour tout le plat, puis dans la liste
         final r = c.recettes[900];
-        await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranRecette(cantine: c, recette: r, progres: p)));
+        await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranRecette(cantine: c, recette: r, progres: p)));
         final fiche = find.descendant(of: find.byKey(const Key('fiche-recette')), matching: find.byType(Scrollable)).first;
         await t.scrollUntilVisible(find.byKey(const Key('mettre-courses')), 200, scrollable: fiche);
         await t.ensureVisible(find.byKey(const Key('mettre-courses')));

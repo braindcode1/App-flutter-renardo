@@ -1,6 +1,6 @@
 // Le plan des mondes de l'aventure « Riko et les six éléments », sans aucun dessin : où sont les villages, les
 // chemins, le temple, les îlots, et la hauteur du sol en chaque point. Testé par aventure-plan.test.mjs.
-// Repère : y vers le haut, Renardeau arrive au sud (z positif) et marche vers le nord (z négatif). Mètres.
+// Repère : y vers le haut, Riko arrive au sud (z positif) et marche vers le nord (z négatif). Mètres.
 
 // `vent` et `air` sont d'anciens noms, gardés car ils sont écrits dans les sauvegardes : `vent` est le monde de l'Air,
 // `air` celui de l'Éther (le ciel des étoiles), et `harmonie` le jardin du sixième élément, l'Amour.

@@ -80,7 +80,7 @@ class _EcranKitsState extends State<EcranKits> {
         padding: const EdgeInsets.fromLTRB(18, 8, 18, 14),
         sliver: SliverList.list(children: [
           Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-            const Flotte(amplitude: 4, child: Renardeau('eleve-marche', hauteur: 104)),
+            const Flotte(amplitude: 4, child: Riko('eleve-marche', hauteur: 104)),
             const SizedBox(width: 8),
             Expanded(child: Bulle(gagnes.isEmpty ? 'Termine un de ces jeux, et gagne le même en papier !' : 'Bravo ! Imprime ton jeu avec un adulte, puis fabrique-le.', lu: 'Bienvenue dans mon atelier ! Termine un jeu, et gagne le même en papier. Tu l\'imprimes, tu le fabriques, et tu joues avec tes amis !', clip: 'kits-page', couleur: Couleurs.orange, taille: 16.5)),
           ]),

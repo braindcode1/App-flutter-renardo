@@ -1,15 +1,16 @@
 // jeux/city-walk.js
 // Jeu d'anglais « Where is the museum? » (après la leçon 96 « Excuse me, where is the museum? »).
-// Une petite ville vue de haut. Renardeau demande poliment son chemin (Excuse me, please. Can you tell me the way to
+// Une petite ville vue de haut. Riko demande poliment son chemin (Excuse me, please. Can you tell me the way to
 // the museum?). À chaque carrefour, on lui répond « Turn left. », « Turn right. » ou « Go straight ahead. ». L'enfant
-// touche la bonne flèche et Renardeau avance. Après 8 carrefours, il arrive au musée, à côté du parc : « It's next to
+// touche la bonne flèche et Riko avance. Après 8 carrefours, il arrive au musée, à côté du parc : « It's next to
 // the park. », puis « Thank you so much! » et « You're welcome. ».
 // Le chemin est calculé par le code : il ne repasse jamais par le même carrefour et finit au musée.
 // La ville (rues, maisons, musée, parc, arbres) est dessinée en code avec des formes simples. Pas de chrono.
+import { niveau } from '../langues.js';
 import { outils, partie, nb } from '../anglais.js';
 
 const S = 6; // distance entre deux carrefours (mètres)
-const AVANT = 1.8; // Renardeau attend à 1,8 m avant le carrefour
+const AVANT = 1.8; // Riko attend à 1,8 m avant le carrefour
 const B = 11; // la ville va de -B à +B carrefours
 const MANCHES = 8;
 // les trois flèches : à gauche, tout droit, à droite (même ordre que les panneaux au sol)
@@ -59,7 +60,7 @@ export default {
     const chemin = tracer(api);
     const noeudsM = chemin.noeuds.map(([i, j]) => [i * S, j * S]);
 
-    // ---------- la ville (repère « ville » : elle tourne et glisse pour que Renardeau regarde toujours vers le haut)
+    // ---------- la ville (repère « ville » : elle tourne et glisse pour que Riko regarde toujours vers le haut)
     const sol = new THREE.Mesh(new THREE.PlaneGeometry(320, 320), out.mat('#8fd16a'));
     sol.rotation.set(-Math.PI / 2, 0, 0);
     sol.receiveShadow = true;
@@ -181,7 +182,7 @@ export default {
       ville.add(tronc, feuillage);
     }
 
-    // le musée (façade à colonnes, fronton, inscription MUSEUM), tourné vers Renardeau qui arrive
+    // le musée (façade à colonnes, fronton, inscription MUSEUM), tourné vers Riko qui arrive
     const musee = new THREE.Group();
     const marche1 = out.boite(2.6, 0.16, 2.2, '#D9CDB8');
     marche1.position.set(0, 0.08, 0);
@@ -213,7 +214,7 @@ export default {
     musee.rotation.set(0, chemin.phis[MANCHES], 0);
     ville.add(musee);
 
-    // ---------- Renardeau, toujours au même endroit de l'écran ; c'est la ville qui bouge autour de lui
+    // ---------- Riko, toujours au même endroit de l'écran ; c'est la ville qui bouge autour de lui
     const pose = { x: 0, z: AVANT, phi: 0 };
     const placer = () => {
       const th = -pose.phi, c = Math.cos(th), s = Math.sin(th);
@@ -272,7 +273,7 @@ export default {
       fin: (juste, total) => `Musée trouvé ! ${juste} sur ${total} du premier coup. Turn left, turn right, go straight ahead !`,
       async manche(m) {
         if (m === 0) {
-          // Renardeau se tourne vers la ville et demande poliment son chemin
+          // Riko se tourne vers la ville et demande poliment son chemin
           api.tween(renard.groupe.rotation, { y: Math.PI }, 0.6, 'entreeSortie');
           await api.attendre(3.5);
           hud.question(nb('« Excuse me, please. Can you tell me the way to the museum? »'));
@@ -284,8 +285,9 @@ export default {
         }
         bon = chemin.seq[m];
         montrer();
-        const d = DIRS[bon];
-        return { consigne: `On te répond : « ${d.en} » Touche la bonne flèche.`, ecoute: () => out.ecouter(d.en) };
+        const d = DIRS[bon], niv = niveau(api);
+        // CP et CE1 : la traduction ; CM1 et plus : on écoute sans lire
+        return { consigne: niv >= 4 ? 'Écoute la réponse, puis touche la bonne flèche.' : `On te répond : « ${d.en} »${niv && niv < 3 ? ` (${d.fr})` : ''} Touche la bonne flèche.`, ecoute: () => out.ecouter(d.en) };
       },
       boutons(m,rejouer){return [{html:'🔊 Écouter',classe:'bleu texte',action:rejouer,touche:' '},...['←','↑','→'].map((html,i)=>({html,action:()=>jeu.toucher(i),touche:['ArrowLeft','ArrowUp','ArrowRight'][i]}))];},
       verifier(i) {
@@ -299,7 +301,7 @@ export default {
         api.etinceler(new THREE.Vector3(p.position.x, 0.4, p.position.z));
         await api.attendre(0.35);
         cacher();
-        // Renardeau court jusqu'au carrefour, tourne, puis repart jusqu'au carrefour suivant
+        // Riko court jusqu'au carrefour, tourne, puis repart jusqu'au carrefour suivant
         const n = etape;
         const N = noeudsM[n], N2 = noeudsM[n + 1];
         const phi2 = chemin.phis[n + 1];

@@ -196,7 +196,7 @@ export default {
       },
     };
 
-    // ---------- Renardeau, à gauche de la table
+    // ---------- Riko, à gauche de la table
     renard.groupe.position.set(-1.0, 0, 0.45);
     renard.groupe.rotation.set(0, 0.4, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

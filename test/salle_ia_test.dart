@@ -6,15 +6,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/histoires.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/salle_ia.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/histoires.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/salle_ia.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Le livre des histoires, avec ou sans le film « C'est quoi, une IA ? » reçu du site.
@@ -66,7 +66,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await avec();
     int? onglet;
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranSalleIa(contenu: contenu, progres: p, allerA: (i) => onglet = i, histoires: histoiresIa(film: false))));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranSalleIa(contenu: contenu, progres: p, allerA: (i) => onglet = i, histoires: histoiresIa(film: false))));
     await t.pumpAndSettle();
     expect(find.text('Le film arrive avec Internet'), findsOneWidget);
     final ferme = jeux.firstWhere((j) => jeuxIa.contains(j.id) && !p.ouvert(j, contenu));
@@ -82,7 +82,7 @@ void main() {
         ..devicePixelRatio = 1;
       addTearDown(t.view.reset);
       final p = await avec(), cle = GlobalKey();
-      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: EcranSalleIa(key: Key(nom), contenu: contenu, progres: p, allerA: (_) {}, histoires: histoiresIa()))));
+      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: EcranSalleIa(key: Key(nom), contenu: contenu, progres: p, allerA: (_) {}, histoires: histoiresIa()))));
       await t.runAsync(() async {
         for (final e in find.byType(Image).evaluate()) {
           await precacheImage((e.widget as Image).image, e);

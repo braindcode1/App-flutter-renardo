@@ -49,7 +49,7 @@ class Livre extends StatelessWidget {
   }
 }
 
-/// Un chapitre et ses activités (titre, accroche, Renardeau, étoiles de chaque activité).
+/// Un chapitre et ses activités (titre, accroche, Riko, étoiles de chaque activité).
 class CarteChapitre extends StatelessWidget {
   const CarteChapitre({
     super.key,
@@ -114,7 +114,7 @@ class CarteChapitre extends StatelessWidget {
                     ),
                   ),
                 ),
-                Renardeau(chapitre.pose, hauteur: 104),
+                Riko(chapitre.pose, hauteur: 104),
               ],
             ),
           ),
@@ -154,7 +154,7 @@ class Diplome extends StatelessWidget {
     bord: Couleurs.or,
     child: Row(
       children: [
-        const Renardeau('eleve-trophee', hauteur: 110),
+        const Riko('eleve-trophee', hauteur: 110),
         const SizedBox(width: 12),
         Expanded(
           child: Column(

@@ -1,4 +1,4 @@
-// Le monde de Renardeau : un vrai globe terrestre en 3D, partagé par les jeux de géographie.
+// Le monde de Riko : un vrai globe terrestre en 3D, partagé par les jeux de géographie.
 // Données : Natural Earth 1:110m (domaine public), via le paquet npm « world-atlas » (countries-110m.json, ISC),
 // décodées par « topojson-client » (ISC). Tout est embarqué dans le bundle : aucun appel réseau à l'exécution.
 // Les pays sont dessinés sur une texture équirectangulaire 2048 × 1024 (océans bleus, frontières fines) ; une
@@ -483,7 +483,7 @@ export function ciel(api) {
   return etoiles;
 }
 
-/** Petite estrade ronde (dessinée en code) sur laquelle Renardeau se tient ; renvoie le groupe. */
+/** Petite estrade ronde (dessinée en code) sur laquelle Riko se tient ; renvoie le groupe. */
 export function estrade(api, x, y, z, r = 0.8) {
   const { THREE, scene } = api;
   const g = new THREE.Group();

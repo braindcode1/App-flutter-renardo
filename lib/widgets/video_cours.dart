@@ -11,7 +11,7 @@ import '../data/videos_site.dart';
 import 'mini_jeu_attente.dart';
 import 'voix.dart';
 
-/// La vidéo de cours d'une leçon, présentée par Renardeau : incluse dans la version sans Internet ; dans l'autre, téléchargée
+/// La vidéo de cours d'une leçon, présentée par Riko : incluse dans la version sans Internet ; dans l'autre, téléchargée
 /// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
@@ -262,7 +262,7 @@ class _PleinEcranState extends State<_PleinEcran> {
 
 /// L'écran du téléphone reste allumé pendant la vidéo (MainActivity.kt).
 class EcranAllume {
-  static const _canal = MethodChannel('renardeau/ecran');
+  static const _canal = MethodChannel('riko/ecran');
   static bool _allume = false;
 
   static void garder(bool oui) {

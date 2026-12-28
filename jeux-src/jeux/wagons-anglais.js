@@ -1,8 +1,9 @@
 // Jeu — Le train des phrases (anglais, activité 92) : en anglais, les mots ne sont pas toujours dans le même ordre
-// qu'en français ; on construit la phrase dans le bon ordre. La phrase française s'affiche (Renardeau la lit) ; les
+// qu'en français ; on construit la phrase dans le bon ordre. La phrase française s'affiche (Riko la lit) ; les
 // wagons portent des morceaux de la phrase anglaise, mélangés sur la voie de garage. L'enfant les touche dans l'ordre :
 // chacun s'accroche derrière la locomotive. Phrase complète : le train part et la phrase anglaise est jouée.
 // Un wagon mal placé revient doucement sur la voie de garage, avec un indice. 6 phrases. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites } from '../anglais.js';
 import { decorGare } from '../decor-langues-studio.js';
 
@@ -52,7 +53,7 @@ export default {
     quai.position.set((XT + XG) / 2 + 0.05, 0.12, -6);
     scene.add(quai);
 
-    // ---------- la locomotive, dessinée en code, avec Renardeau au poste de conduite
+    // ---------- la locomotive, dessinée en code, avec Riko au poste de conduite
     const train = new THREE.Group();
     const loco = new THREE.Group();
     const corps = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 1.3, 16), k.mat('#C0392B'));
@@ -86,7 +87,7 @@ export default {
     const avancement=k.etiquette(['0 / 3 mots'],1.6,.65,{fond:'#FFF8EC'});
     avancement.rotation.x=-1;avancement.position.set(XT,1.95,LOCO-.95);train.add(avancement);
     api.jouer('Wave_One_Hand');
-    // un petit train jouet, compagnon de Renardeau, attend au bout du quai (on peut le toucher)
+    // un petit train jouet, compagnon de Riko, attend au bout du quai (on peut le toucher)
     const ami = await api.objet('train', { taille: 0.85, position: [0.05, 0.25, 4.1], tourne: 0, toucher: true });
 
     // ---------- les wagons : une caisse de couleur et, dessus, un grand panneau avec le morceau de phrase anglaise
@@ -109,7 +110,9 @@ export default {
       return { g, caisse, panneau, texte, rang, garage: true };
     };
 
-    const cibles = prefererFaites(api, PHRASES, MANCHES);
+    // CP et CE1 : les phrases les plus courtes, avec le modèle à écouter ; CM2 et 6e : les plus longues
+    const niv = niveau(api), parTaille = [...PHRASES].sort((a, b) => a.en.length - b.en.length);
+    const cibles = prefererFaites(api, niv && niv < 3 ? parTaille.slice(0, 8) : niv >= 5 ? parTaille.slice(-8) : PHRASES, MANCHES);
     const jeu = partie(api, {
       total: MANCHES,
       titre: 'Phrase',
@@ -126,7 +129,7 @@ export default {
         // le train revient en gare
         train.position.z = 9;
         await api.tween(train.position, { z: 0 }, 1.4, 'sortie');
-        return { consigne: phrase.fr, ecoute: () => api.dire(phrase.fr) };
+        return { consigne: phrase.fr, ecoute: () => (niv && niv < 3 ? k.ecouter(phrase.en) : api.dire(phrase.fr)) };
       },
       verifier: (i) => (wagons[i].texte === phrase.morceaux[pose]
         ? { juste: true, fini: pose + 1 === phrase.morceaux.length }

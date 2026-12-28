@@ -5,19 +5,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/app/rappels.dart';
-import 'package:renardeau/data/defi.dart';
-import 'package:renardeau/ecrans/classes.dart';
-import 'package:renardeau/ecrans/ecole.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/parents.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/app/rappels.dart';
+import 'package:riko/data/defi.dart';
+import 'package:riko/ecrans/classes.dart';
+import 'package:riko/ecrans/ecole.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/parents.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures de la page « Ma classe » avec des étoiles d'exemple.
@@ -29,7 +29,7 @@ void main() {
 
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     Anim.actives = false;
     SceneWeb.actif = false;
     EcranJeu.actif = false;
@@ -102,7 +102,7 @@ void main() {
       child: MaterialApp(
         key: ValueKey('onglet-$i-${page.runtimeType}'),
         debugShowCheckedModeBanner: false,
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         home: Scaffold(
           body: SafeArea(bottom: false, child: page),
           bottomNavigationBar: NavigationBar(
@@ -129,7 +129,7 @@ void main() {
         key: cadre,
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: Scaffold(
             body: SafeArea(
               child: Classes(contenu: contenu, progres: progres),
@@ -194,7 +194,7 @@ void main() {
         key: cadre,
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           key: const ValueKey('notif'),
           home: ApercuNotification(r.first.$3, TextesRappel.suivants[2]),
         ),
@@ -226,7 +226,7 @@ class ApercuNotification extends StatelessWidget {
             ),
             const SizedBox(width: 10),
             Text(
-              'Renardeau · $quand',
+              'Riko · $quand',
               style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: Color(0xFF5B5563)),
             ),
             const Spacer(),
@@ -257,7 +257,7 @@ class ApercuNotification extends StatelessWidget {
             ),
             if (!ouverte) ...[
               const SizedBox(width: 10),
-              ClipOval(child: Image.memory(File('android/app/src/main/res/drawable-nodpi/renardeau_notif.png').readAsBytesSync(), width: 48, height: 48)),
+              ClipOval(child: Image.memory(File('android/app/src/main/res/drawable-nodpi/riko_notif.png').readAsBytesSync(), width: 48, height: 48)),
             ],
           ],
         ),

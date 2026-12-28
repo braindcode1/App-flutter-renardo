@@ -137,11 +137,11 @@ class _OuvertureJeuState extends State<OuvertureJeu> with TickerProviderStateMix
           child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), boxShadow: const [BoxShadow(color: Colors.black45, blurRadius: 26, offset: Offset(0, 14))]), child: dos ? VersoJeu(jeu) : RectoJeu(jeu)),
         ),
       ),
-      // Renardeau, l'image officielle, bondit dans un coin
+      // Riko, l'image officielle, bondit dans un coin
       Positioned(
         right: 4,
         bottom: 12 + sin(_boucle.value * 14 * pi).abs() * 10,
-        child: Transform.translate(offset: Offset(260 * (1 - k(1.0, .8, Curves.elasticOut)), 0), child: Renardeau(jeu.pose, hauteur: min(210, h * .24))),
+        child: Transform.translate(offset: Offset(260 * (1 - k(1.0, .8, Curves.elasticOut)), 0), child: Riko(jeu.pose, hauteur: min(210, h * .24))),
       ),
       for (final (i, mot) in const ['3', '2', '1', 'Partez !'].indexed)
         if (t >= 1.35 + i * .4 && (i == 3 || t < 1.75 + i * .4))

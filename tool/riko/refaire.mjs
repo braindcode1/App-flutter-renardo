@@ -54,7 +54,7 @@ const serveur = createServer((q, r) => {
   if (u === '/') return r.setHeader('content-type', 'text/html'), r.end(page0);
   if (u === '/scene.js') return r.end(js);
   if (u === '/bande.js') return r.end(readFileSync(join(R, 'jeux-src/scene-prof.js')));
-  if (u === '/assets/3d/renardeau.glb') return r.end(Buffer.concat([prof, 'gestes'].map((f) => readFileSync(join(R, `assets/3d/profs/${f}.bin`)))));
+  if (u === '/assets/3d/riko.glb') return r.end(Buffer.concat([prof, 'gestes'].map((f) => readFileSync(join(R, `assets/3d/profs/${f}.bin`)))));
   if (u === '/assets/3d/bouche.json') return createReadStream(join(R, 'assets/3d/bouche.json')).pipe(r);
   const objet = u.match(/^\/assets\/objets\/([\w-]+)\.glb$/)?.[1];
   for (const f of objet ? [join(B, 'objets', `${objet}.glb`), join(R, 'tool/riko/objets', `${objet}.glb`)] : []) if (existsSync(f)) return createReadStream(f).pipe(r);
@@ -65,9 +65,9 @@ const nav = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-
 const page = await nav.newPage();
 page.on('pageerror', (e) => console.error(String(e)));
 await page.goto(`http://127.0.0.1:${serveur.address().port}/`);
-await page.waitForFunction(() => window.__renardeau || window.__hfTimelinesBuilding === false, null, { timeout: 120000 });
+await page.waitForFunction(() => window.__riko || window.__hfTimelinesBuilding === false, null, { timeout: 120000 });
 const manque = T.scenes.map((s) => s.objet).filter(Boolean).filter((o, i, t) => t.indexOf(o) === i);
-const presents = await page.evaluate(() => window.__renardeau.objets);
+const presents = await page.evaluate(() => window.__riko.objets);
 if (manque.some((o) => !presents.includes(o))) { console.error(`lecon ${num} : objet 3D absent (${manque.filter((o) => !presents.includes(o))}), à revoir`); await nav.close(); process.exit(4); }
 const [l, h] = await page.evaluate((h) => window.preparerBande(h), info.height);
 const apres = join(S, `lecon-${num}.mp4`), x = info.width - l, f = Math.round(info.width / 80);

@@ -171,7 +171,7 @@ const page0 = `<!doctype html><meta charset=utf-8><style>${css}
 <script>var tl=gsap.timeline({paused:true});${tl.join('\n')}
 tl.to({},{duration:${T}},0);
 const riko=document.getElementById('riko').getContext('2d'),scene=document.getElementById('scene3d');
-window.aller=(t)=>{tl.seek(t,false);window.__renardeau.rendre(t);riko.clearRect(0,0,520,720);riko.drawImage(scene,0,0);};</script>`;
+window.aller=(t)=>{tl.seek(t,false);window.__riko.rendre(t);riko.clearRect(0,0,520,720);riko.drawImage(scene,0,0);};</script>`;
 
 const scene = execFileSync(join(MODULES, '.bin/esbuild'), ['scene-lecon-hf.js', '--bundle', '--minify', '--format=iife', '--target=es2020'], { cwd: join(R, 'jeux-src'), env: { ...process.env, NODE_PATH: MODULES }, maxBuffer: 1 << 28 });
 const TYPES = { jpg: 'image/jpeg', png: 'image/png', ttf: 'font/ttf', json: 'application/json' };
@@ -181,7 +181,7 @@ const serveur = createServer((q, r) => {
   if (u === '/scene.js') return r.end(scene);
   if (u === '/gsap.js') return rendre(join(R, 'tool/lecon-video/hf/gsap.min.js'));
   if (u === '/fond.jpg') return rendre(join(R, 'tool/riko/cartes-video', V.fond));
-  if (u === '/assets/3d/renardeau.glb') return r.end(Buffer.concat(['riko', 'gestes'].map((f) => readFileSync(join(R, `assets/3d/profs/${f}.bin`)))));
+  if (u === '/assets/3d/riko.glb') return r.end(Buffer.concat(['riko', 'gestes'].map((f) => readFileSync(join(R, `assets/3d/profs/${f}.bin`)))));
   if (u === '/assets/3d/bouche.json') return rendre(join(R, 'assets/3d/bouche.json'));
   for (const f of [join(R, 'assets/fonts', nom), join(R, 'build/cartes-video', `${nom}.jpg`), join(R, 'build/site', `${nom}.png`)]) if (/^\/(polices|i)\//.test(u) && existsSync(f)) return rendre(f);
   if (u !== '/favicon.ico') console.error('absent :', u);
@@ -192,7 +192,7 @@ const nav = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-
 const page = await nav.newPage({ viewport: { width: 1280, height: 720 } });
 page.on('pageerror', (e) => console.error(String(e))); page.on('console', (m) => { if (m.type() === 'error' || /GSAP/.test(m.text())) console.error(m.text()); });
 await page.goto(`http://127.0.0.1:${serveur.address().port}/`);
-await page.waitForFunction(() => window.__renardeau, null, { timeout: 120000 });
+await page.waitForFunction(() => window.__riko, null, { timeout: 120000 });
 await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map((i) => i.decode())]));
 const photo = async (t) => { await page.evaluate((x) => window.aller(x), t); return page.screenshot({ type: 'jpeg', quality: 96 }); };
 if (process.env.ESSAI) {

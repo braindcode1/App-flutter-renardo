@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Vidéos animées des leçons de Renardeau (MP4 vertical 720 × 1280, 25 i/s).
+"""Vidéos animées des leçons de Riko (MP4 vertical 720 × 1280, 25 i/s).
 
 Chaque vidéo raconte une leçon de assets/data/ia-enfants.json :
-1. titre : Renardeau (image officielle) arrive en sautillant, le titre rebondit ;
+1. titre : Riko (image officielle) arrive en sautillant, le titre rebondit ;
 2. récit : l'illustration de la leçon bouge doucement (zoom et glissement),
-   Renardeau sautille quand il parle, la voix enregistrée du cours
+   Riko sautille quand il parle, la voix enregistrée du cours
    (assets/voix/cours-NNN.mp3) est sous-titrée phrase par phrase et les mots
    importants de l'explication rebondissent à l'écran ;
 3. « Le savais-tu ? » ;
@@ -127,7 +127,7 @@ class Video:
     def renard(self, pose, h):
         cle = (pose, int(h))
         if cle not in self.renards:
-            im = Image.open(R / f"assets/renardeau/renardeau-{pose}.webp").convert("RGBA")
+            im = Image.open(R / f"assets/riko/riko-{pose}.webp").convert("RGBA")
             self.renards[cle] = im.resize((int(im.width * h / im.height), int(h)), Image.LANCZOS)
         return self.renards[cle]
 
@@ -249,7 +249,7 @@ class Video:
                 fond = OR if i % 3 == 0 else ((255, 255, 255) if i % 3 == 1 else self.clair)
                 bulle(d, (x - 18, y - 4, x + w + 18, y + f.size * 1.25), fond + (245,), (0, 0, 0, 0), 22, 0)
                 d.text((x, y - f.size * .08), m, font=f, fill=ENCRE if i % 3 == 0 else self.coul)
-            # Renardeau qui parle
+            # Riko qui parle
             entre = ease_back((t - INTRO) / .8)
             self.coller_renard(cadre, a["pose"], 380, 150 - (1 - entre) * 300, 1060, t, k < .98)
             # sous-titre
@@ -300,7 +300,7 @@ class Video:
             d.rectangle((x, y, x + 12, y + 7), fill=c + (230,))
         self.coller_renard(cadre, "eleve-trophee", 560, L / 2, H - 150, t, False)
         fb = police(FONT_X, 34)
-        self.texte_centre(d, "Les Ateliers de Renardeau", H - 110, fb, (255, 255, 255), ombre=False)
+        self.texte_centre(d, "L'école de Riko", H - 110, fb, (255, 255, 255), ombre=False)
         return cadre
 
     def faire(self, sortie):

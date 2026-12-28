@@ -3,16 +3,16 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/atelier.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/atelier.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/atelier.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/atelier.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<Progres> progresAvec(Map<String, Object> valeurs) async {
@@ -35,7 +35,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     EcranJeuAtelier.actif = false;
   });
@@ -350,7 +350,7 @@ void main() {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
       final contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
-      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+      await t.pumpWidget(RikoApp(contenu: contenu, progres: p, ongletInitial: 2));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('vers-circuit')));
       await t.pumpAndSettle();

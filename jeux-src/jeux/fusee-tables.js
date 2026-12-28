@@ -88,7 +88,7 @@ export default {
     flamme.visible = false;
     scene.add(flamme);
 
-    // ---------- Renardeau, à gauche, tourné vers la fusée
+    // ---------- Riko, à gauche, tourné vers la fusée
     renard.groupe.position.set(-1.5, 0, 0.8);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.35, 0);

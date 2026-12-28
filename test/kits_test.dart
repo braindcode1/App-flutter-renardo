@@ -4,22 +4,22 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/tutoriel_kit.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/feuilles_kits.dart';
-import 'package:renardeau/widgets/montage.dart';
-import 'package:renardeau/widgets/ouverture_jeu.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/tutoriel_kit.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/feuilles_kits.dart';
+import 'package:riko/widgets/montage.dart';
+import 'package:riko/widgets/ouverture_jeu.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -27,7 +27,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     lireKits(File('assets/data/kits.json').readAsStringSync());
@@ -104,7 +104,7 @@ void main() {
     t.view.devicePixelRatio = 2.625;
     addTearDown(t.view.reset);
     final p = await avec(['chateau:3:9']);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranKits(contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranKits(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
     expect(find.text('1 jeu gagné sur ${kits.length}, et ton avatar en 3D !'), findsOneWidget);
     await t.tap(find.byKey(const Key('kit-chateau')));
@@ -141,7 +141,7 @@ void main() {
     final p = await avec(['chateau:1:2']);
     for (final k in kits) {
       expect(k.tempos, hasLength(k.etapes.length), reason: k.id);
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: TutorielKit(key: ValueKey(k.id), kit: k, papier: const [], progres: p)));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: TutorielKit(key: ValueKey(k.id), kit: k, papier: const [], progres: p)));
       await t.pumpAndSettle();
       String lu() => t.widget<Text>(find.byKey(const Key('tuto-texte'))).data!.replaceAll('\u00a0', ' ');
       expect(lu(), k.intro);
@@ -159,7 +159,7 @@ void main() {
   });
 
   testWidgets('le document : le mode d\'emploi puis les patrons', (t) async {
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: const Scaffold()));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: const Scaffold()));
     final c = t.element(find.byType(Scaffold));
     final Uint8List pdf = (await t.runAsync(() => pdfKits(c, [kits.firstWhere((k) => k.id == 'de')])))!;
     expect(RegExp(r'/Type\s*/Page[^s]').allMatches(latin1.decode(pdf)), hasLength(2));

@@ -1,7 +1,8 @@
+# Le maillage de départ (tool/riko/origine.glb) a été retiré du dépôt : les personnages finis sont dans assets/3d/profs.
 import bpy,sys,math,bmesh; sys.path.insert(0,'.')
 from mathutils import Vector,Matrix,Euler
 from equipe import EQUIPE,FAMILLE; from textures import peindre,relief,rugosite,hx
-SRC='/tmp/claude-0/s/853853883817/scratchpad/payant/tool/riko/renardeau-origine.glb'
+SRC='tool/riko/origine.glb'
 C=next(c for c in EQUIPE+[FAMILLE] if c['id']==sys.argv[1]); I=C['id']
 peindre('tex1.webp',f'sortie/{I}-corps.png',C['poil'],C['pull'],C['texte']); peindre('tex3.webp',f'sortie/{I}-mains.png',C['poil'],C['pull'])
 relief('tex0.webp',f'sortie/{I}-relief.png'); rugosite('tex2.webp',f'sortie/{I}-rug.png')

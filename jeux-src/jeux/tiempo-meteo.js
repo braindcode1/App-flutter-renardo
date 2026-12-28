@@ -1,3 +1,4 @@
+import { niveau, nbChoix } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/tiempo-meteo.js
 // Jeu — ¿Qué tiempo hace? (espagnol, après la leçon 189). Le ciel du tableau change (soleil, nuages, pluie, neige,
@@ -118,22 +119,27 @@ export default {
     try { parapluie = await api.objet('parapluie', { taille: 0.9, position: [0.9, 2.0, 3.0], tourne: -0.3 }); } catch { parapluie = null; }
     // Toutes les cinq météos, y compris le vent, sont rencontrées à chaque partie.
     const tirage=[...api.melanger(METEOS),...api.melanger(METEOS).slice(0,3)];
-    const manches = tirage.map((m) => {
-      const autres = api.melanger(METEOS.filter((x) => x !== m)).slice(0, 2);
+    // CP : on entend la réponse, deux choix ; CM2 et 6e : on écoute la phrase espagnole et on trouve ce qu'elle veut dire
+    const niv = niveau(api);
+    const manches = tirage.map((m, i) => {
+      const ecoute = niv === 6 || (niv === 5 && i % 2 === 0);
+      const autres = api.melanger(METEOS.filter((x) => x !== m)).slice(0, nbChoix(niv) - 1);
       const choix = api.melanger([m, ...autres]);
       return {
-        question: '¿Qué tiempo hace? Quel temps fait-il ?',
+        question: ecoute ? 'Écoute la météo en espagnol : que veut-elle dire ?' : niv === 1 ? `Écoute : « ${m.es} ». Touche cette phrase\u00a0!` : niv >= 4 ? '¿Qué tiempo hace?' : '¿Qué tiempo hace? Quel temps fait-il ?',
+        son: ecoute || niv === 1 ? m.es : '¿Qué tiempo hace?', sonApres: m.es,
         dire: 'Ké tiempo assé ? Regarde le ciel, et touche la bonne phrase.',
-        choix: choix.map((x) => x.es),
+        choix: choix.map((x) => (ecoute ? x.fr : x.es)),
         bon: choix.indexOf(m),
         explication: `${m.fr.charAt(0).toUpperCase() + m.fr.slice(1)} : en espagnol, on dit ${m.dit}.`,
-        dessin(g, l, h) { dessinerCiel(g, l, h, m); ecrire(g, '?', l - 50, 50, 80, 70, '#23324A'); },
+        dessin(g, l, h) { if (ecoute) { g.fillStyle = '#BFE6FF'; g.fillRect(0, 0, l, h); ecrire(g, '🔊', l / 2, h / 2, 200, 130, '#23324A'); return; } dessinerCiel(g, l, h, m); ecrire(g, '?', l - 50, 50, 80, 70, '#23324A'); },
         async avant() {
+          if (ecoute) { regler('sol'); window.__meteoType = m.type; return; }
           regler(m.type);
           void api.tween(scene.background, { r: new THREE.Color(m.ciel).r, g: new THREE.Color(m.ciel).g, b: new THREE.Color(m.ciel).b }, 0.6, 'sortie');
           await api.attendre(0.3);
         },
-        async apres(ok) { parapluie?.reagir(ok);api.hud.question(m.es+' = '+m.fr); },
+        async apres(ok) { if (ecoute) regler(m.type); parapluie?.reagir(ok);api.hud.question(m.es+' = '+m.fr); },
       };
     });
     partiePlanches(api, {

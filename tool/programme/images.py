@@ -13,7 +13,7 @@ lots = [('musique, icônes et affiches', [l for l in L if l['matiere'] == 'musiq
         ('CP à CM1, et Mon corps et les autres', [l for l in L if l['matiere'] == 'evar' or l['matiere'] != 'musique' and l['classe'] not in ('6e', 'CM2')])]
 assert sum(len(x) for _, x in lots) == len(L)
 cases = [(f"icone-{j['id']}", j['icone']) for j in J] + [('matiere-musique', p['salles'][0]['icone'].replace(' dans un rond', '')), ('matiere-evar', p['salles'][1]['icone'].replace(' dans un rond', ''))]
-o = ['''# Images à réaliser pour l'application Renardeau
+o = ['''# Images à réaliser pour l'application Riko
 
 ## Règles absolues, pour toutes les images
 - Aucun texte, aucune lettre, aucun chiffre lisible, aucun logo, aucune signature : cahiers, panneaux, cartes, partitions, écrans et étiquettes restent vierges ou couverts de simples traits. Les notes de musique dessinées sont permises.

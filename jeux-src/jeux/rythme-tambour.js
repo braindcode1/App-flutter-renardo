@@ -131,7 +131,7 @@ export default {
     };
     const griser = () => { for (const d of disques) d.material.color.set(GRIS); };
 
-    // ---------- Renardeau
+    // ---------- Riko
     renard.groupe.position.set(-1.6, 0, 0.6);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.45;

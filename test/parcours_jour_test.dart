@@ -3,23 +3,23 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/parcours_jour.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/revisions.dart';
-import 'package:renardeau/ecrans/accueil.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/parcours_jour.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/parcours_jour.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/revisions.dart';
+import 'package:riko/ecrans/accueil.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/parcours_jour.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -29,7 +29,7 @@ void main() {
   setUpAll(() {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     contenu = Contenu.depuisJson(
       File('assets/data/ia-enfants.json').readAsStringSync(),
@@ -156,7 +156,7 @@ void main() {
       Progres.maintenant = () => DateTime(2026, 12, 25);
       await t.pumpWidget(
         MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: Scaffold(
             body: Accueil(contenu: contenu, progres: p, allerA: (_) {}),
           ),

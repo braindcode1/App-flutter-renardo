@@ -48,10 +48,11 @@ import { ROUTE } from './objets-route.js'   // la route : véhicules, panneaux, 
 import { IA } from './objets-ia.js'   // le film « C'est quoi, une IA ? »
 import { S02 } from './objets-s02.js'   // Miamonde, saison 2
 import { MIAM } from './objets-miam.js'   // Miamonde, à partir de l'épisode 3
+import { JOURNAL } from './objets-journal.js'   // le journal « L'école de Riko en 7 jours »
 import { S06 } from './objets-s06.js'   // les objets de la saison 6 : le port
 export const OBJETS = {
   ...CLIPS, ...ROUTE, ...IA, ...MIAM, ...S02,
-  ...S06,
+  ...S06, ...JOURNAL,
   gateau: () => { const e = [m(cyl(.24, .24, .02), '#f4efe6', [0, .01, 0]), m(cyl(.19, .19, .11), '#e9a86b', [0, .075, 0]), m(cyl(.197, .197, .04), '#ff9ec4', [0, .145, 0]), m(cyl(.018, .018, .13), '#7fd0ff', [0, .23, 0])]; for (let i = 0; i < 9; i++) { const a = i / 9 * 6.283; e.push(m(new T.SphereGeometry(.026, 16, 12), i % 2 ? '#fff6e8' : '#e8304a', [Math.cos(a) * .15, .178, Math.sin(a) * .15])) } const f = m(new T.SphereGeometry(.026, 12, 12), new T.MeshBasicMaterial({ color: '#ffd25a' }), [0, .32, 0]); f.castShadow = false; const g = G(...e, f); g.userData.vit = t => f.scale.set(1, 1.7 + Math.sin(t * 11) * .25, 1); return g },
   orbe: x => { const c = new T.Color(x.couleur), b = m(new T.SphereGeometry(.13, 32, 24), new T.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: x.lueur ?? 1.1, roughness: .25 }), [0, .13, 0]), a = m(new T.TorusGeometry(.19, .009, 10, 48), new T.MeshBasicMaterial({ color: '#fff6d8' }), [0, .13, 0]); a.castShadow = false; const g = G(b, a); g.userData.vit = t => { a.rotation.set(t * 1.3, t * .9, 0) }; return g },
   pancarte: x => { const c = document.createElement('canvas'); c.width = 640; c.height = 300; const g = c.getContext('2d'); g.fillStyle = x.fond || '#4fb667'; g.fillRect(0, 0, 640, 300); g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 14; g.strokeRect(22, 22, 596, 256); g.fillStyle = '#fff'; g.font = '190px B, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(x.texte, 320, 162); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; const b = '#8a5a32', f = m(new T.PlaneGeometry(.84, .39), new T.MeshStandardMaterial({ map: t, roughness: .6 }), [0, 1.18, .046]); return G(m(cyl(.035, .045, 1.05), b, [0, .52, 0]), m(new T.BoxGeometry(.92, .47, .08), b, [0, 1.18, 0]), f, m(new T.DodecahedronGeometry(.11, 1), '#8d8a80', [.09, .03, .05]), m(new T.DodecahedronGeometry(.08, 1), '#a8a498', [-.09, .02, .06])) },

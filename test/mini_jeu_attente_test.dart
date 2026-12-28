@@ -8,19 +8,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/album.dart';
-import 'package:renardeau/ecrans/fabrication.dart';
-import 'package:renardeau/ecrans/histoires.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/album.dart';
+import 'package:riko/ecrans/fabrication.dart';
+import 'package:riko/ecrans/histoires.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/mini_jeu_attente.dart';
-import 'package:renardeau/widgets/sons.dart';
-import 'package:renardeau/widgets/video_cours.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/mini_jeu_attente.dart';
+import 'package:riko/widgets/sons.dart';
+import 'package:riko/widgets/video_cours.dart';
+import 'package:riko/widgets/voix.dart';
 // ignore: depend_on_referenced_packages
 import 'package:video_player_platform_interface/video_player_platform_interface.dart';
 
@@ -45,7 +45,7 @@ void main() {
       final sons = <String>[], cle = GlobalKey();
       Sons.temoin = sons.add;
       addTearDown(() => Sons.temoin = null);
-      Widget jeu(double avance, {bool pret = false}) => RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: Scaffold(body: Center(child: ConstrainedBox(constraints: BoxConstraints(maxWidth: nom == 'lecon' ? 999 : taille.height * .75), child: MiniJeuAttente(avance: avance, pret: pret, nom: nom == 'lecon' ? 'La vidéo' : 'Le film', hasard: Random(4)))))));
+      Widget jeu(double avance, {bool pret = false}) => RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: Scaffold(body: Center(child: ConstrainedBox(constraints: BoxConstraints(maxWidth: nom == 'lecon' ? 999 : taille.height * .75), child: MiniJeuAttente(avance: avance, pret: pret, nom: nom == 'lecon' ? 'La vidéo' : 'Le film', hasard: Random(4)))))));
       Future<void> photo(String moment) async {
         await t.pump();
         final sortie = Platform.environment['CAPTURES'];
@@ -107,7 +107,7 @@ void main() {
     Widget livre() {
       fini = Completer();
       return MaterialApp(
-          theme: themeRenardeau(),
+          theme: themeRiko(),
           home: EcranFabrication(titre: 'Cahier', fichier: 'Cahier-CP', pages: 60, couverture: const SizedBox(), imprimer: false, couche: false, fabriquer: (_, av) {
             avancer = av;
             return fini.future;
@@ -161,7 +161,7 @@ void main() {
         SharedPreferences.setMockInitialValues({});
         final p = await Progres.charger();
         fini = Completer();
-        await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => sortirPdf(c, p, nom: 'Album', imprimer: false, fabriquer: (_) => fini.future), child: const Text('sortir'))))));
+        await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => sortirPdf(c, p, nom: 'Album', imprimer: false, fabriquer: (_) => fini.future), child: const Text('sortir'))))));
         await t.tap(find.text('sortir'));
         await t.pumpAndSettle();
         final [a, b] = [for (final m in RegExp(r'\d+').allMatches(t.widget<Text>(find.textContaining('Combien font')).data!)) int.parse(m[0]!)];
@@ -192,7 +192,7 @@ void main() {
 
     testWidgets('un film qui se fait attendre ouvre le jeu ; « Fermer » marche toujours ; sans Internet, le jeu s\'efface', (t) async {
       lent();
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Builder(builder: (context) => TextButton(onPressed: () => EcranFilm.ouvrir(context, film, titre: 'Un film'), child: const Text('ouvrir')))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Builder(builder: (context) => TextButton(onPressed: () => EcranFilm.ouvrir(context, film, titre: 'Un film'), child: const Text('ouvrir')))));
       await t.tap(find.text('ouvrir'));
       await t.pump();
       await t.pump(const Duration(milliseconds: 600));
@@ -215,7 +215,7 @@ void main() {
       final lecteur = _Lecteur(), avant = VideoPlayerPlatform.instance;
       VideoPlayerPlatform.instance = lecteur;
       addTearDown(() => VideoPlayerPlatform.instance = avant);
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranFilm(video: film, titre: 'Un film')));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranFilm(video: film, titre: 'Un film')));
       await t.pump(const Duration(milliseconds: 1500));
       expect(t.widget<MiniJeuAttente>(find.byType(MiniJeuAttente)).pret, isFalse);
       arrivee.complete(File('film.mp4'));
@@ -235,7 +235,7 @@ void main() {
     testWidgets('la vidéo d\'une leçon aussi, sans déborder de son cadre', (t) async {
       lent();
       var secours = false;
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: ListView(children: [VideoCours(video: film, titre: 'Une leçon', couleur: Couleurs.bleu, secours: () => secours = true)]))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: ListView(children: [VideoCours(video: film, titre: 'Une leçon', couleur: Couleurs.bleu, secours: () => secours = true)]))));
       await t.tap(find.byKey(const Key('video-cours')));
       await t.pump();
       await t.pump(const Duration(milliseconds: 1500));

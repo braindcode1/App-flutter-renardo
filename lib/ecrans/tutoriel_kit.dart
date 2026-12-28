@@ -8,11 +8,11 @@ import '../data/kits.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/montage.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/sons.dart';
 import '../widgets/voix.dart';
 
-/// Un moment du tutoriel : ce que Renardeau dit, et la partie du montage qu'il montre.
+/// Un moment du tutoriel : ce que Riko dit, et la partie du montage qu'il montre.
 class _Moment {
   const _Moment(this.titre, this.texte, this.clip, this.de, this.a, this.geste, {this.photo = false, this.son});
   final String titre, texte, clip, geste;
@@ -21,7 +21,7 @@ class _Moment {
   final String? son;
 }
 
-/// « Renardeau te montre » : il présente le jeu en papier, fait chaque étape sous les yeux de l'enfant pendant que sa
+/// « Riko te montre » : il présente le jeu en papier, fait chaque étape sous les yeux de l'enfant pendant que sa
 /// voix l'explique, puis raconte la règle. On avance tout seul après la voix, ou avec les gros boutons.
 class TutorielKit extends StatefulWidget {
   const TutorielKit({super.key, required this.kit, required this.papier, required this.progres});
@@ -153,11 +153,11 @@ class _TutorielKitState extends State<TutorielKit> with TickerProviderStateMixin
                   ),
                 ),
               ),
-              // Renardeau en 3D explique, et ce qu'il dit reste écrit à côté
+              // Riko en 3D explique, et ce qu'il dit reste écrit à côté
               SizedBox(
                 height: (place.maxHeight * .3).clamp(170, 260),
                 child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                  SizedBox(width: place.maxWidth * .36, child: Renardeau3D(key: const Key('presentateur'), pose2d: dernier ? 'eleve-trophee' : (i == 0 ? 'eleve-marche' : 'tableau'), animation: m.geste, hauteur: (place.maxHeight * .3).clamp(170, 260), suitVoix: true, montre: m.geste)),
+                  SizedBox(width: place.maxWidth * .36, child: Riko3D(key: const Key('presentateur'), pose2d: dernier ? 'eleve-trophee' : (i == 0 ? 'eleve-marche' : 'tableau'), animation: m.geste, hauteur: (place.maxHeight * .3).clamp(170, 260), suitVoix: true, montre: m.geste)),
                   Expanded(
                     child: Container(
                       margin: const EdgeInsets.fromLTRB(4, 0, 14, 12),

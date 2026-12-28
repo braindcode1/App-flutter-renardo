@@ -6,7 +6,7 @@
 // Partie 2 : l'enfant frotte l'écran pour enlever les taches de saleté sur une grande main (3 manches). Chaque
 // manche part d'un moment où l'on se lave les mains (avant de manger, après avoir joué dehors…).
 // Pas de chrono, pas de vies. Le lavabo, le robinet, le savon, la serviette et la main sont dessinés en code avec des
-// formes simples. Seul Renardeau est un modèle 3D.
+// formes simples. Seul Riko est un modèle 3D.
 
 const ETAPES = [
   { id: 'mouiller', nom: 'Mouiller', classe: 'bleu', raison: "D'abord, on mouille ses mains sous l'eau.", fait: "Mouille bien tes mains sous l'eau." },
@@ -165,7 +165,7 @@ export default {
       bulles.push({ m, t: 0 });
     };
 
-    // ---------- Renardeau, à gauche, devant
+    // ---------- Riko, à gauche, devant
     renard.groupe.position.set(-1.35, 0, 2.2);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, 0.35, 0);

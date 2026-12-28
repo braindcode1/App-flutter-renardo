@@ -40,7 +40,7 @@ def telecharger(url, empreinte, f):
     for essai in range(4):
         try:
             # le site refuse le nom de programme par défaut de Python
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Renardeau'}), timeout=120) as r, f.open('wb') as s:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Riko'}), timeout=120) as r, f.open('wb') as s:
                 shutil.copyfileobj(r, s)
             if sha(f) == empreinte:
                 return

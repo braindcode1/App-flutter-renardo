@@ -34,7 +34,7 @@ h1{position:absolute;left:76px;top:46px;font:800 86px/1 B;letter-spacing:-1px;wh
 #scene3d{position:absolute;left:1210px;top:90px;filter:drop-shadow(0 14px 16px rgba(0,0,0,.22))}
 </style>${PLANS.map((p) => `<div class="plan" style="background:linear-gradient(115deg,${p.fond[0]},${p.fond[1]})"><h1>${p.titre}</h1>${p.corps}</div>`).join('')}
 <canvas id="scene3d" width="740" height="990"></canvas>
-<script>window.LECON=${JSON.stringify(T)};</script><script src="/build/lecon-video/renardeau-lecon.js"></script>
+<script>window.LECON=${JSON.stringify(T)};</script><script src="/build/lecon-video/riko-lecon.js"></script>
 <script>
 const D=${JSON.stringify([...D, T.total])},plans=[...document.querySelectorAll('.plan')],b=(x)=>Math.min(1,Math.max(0,x)),dos=(x)=>1+2.4*(x-1)**3+1.4*(x-1)**2,doux=(x)=>1-(1-x)**3;
 const cache=new Map();const charge=(u)=>{if(!cache.has(u)){const i=new Image();i.src=u;cache.set(u,i.decode().then(()=>u));}return cache.get(u);};
@@ -49,13 +49,13 @@ window.image=async(t)=>{
     const f=p.querySelector('.fin');if(f)f.style.transform='scale('+(.6+.4*dos(b((u-.1)/.6)))+')';
     for(const m of p.querySelectorAll('[data-film]')){const im=m.tagName==='IMG'?m:m.querySelector('img'),n=1+(Number(m.dataset.de)+Math.max(0,Math.floor((u-(m.tagName==='IMG'?(D[i+1]-D[i])/2:0))*20)))%m.dataset.n;im.src=await charge(m.dataset.film+'f-'+String(n).padStart(5,'0')+'.jpg');await im.decode();}
   }
-  window.__renardeau.rendre(t);
+  window.__riko.rendre(t);
 };
 </script>`;
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   if (p === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end(html); }
-  if (p === '/assets/3d/renardeau.glb') return r.end(Buffer.concat(['riko', 'gestes'].map((x) => fs.readFileSync(path.join(R, `assets/3d/profs/${x}.bin`))))); // Riko et les gestes communs
+  if (p === '/assets/3d/riko.glb') return r.end(Buffer.concat(['riko', 'gestes'].map((x) => fs.readFileSync(path.join(R, `assets/3d/profs/${x}.bin`))))); // Riko et les gestes communs
   const f = path.join(R, p);
   if (!f.startsWith(R) || !fs.existsSync(f)) { console.error('absent', p); r.writeHead(404); return r.end(); }
   r.writeHead(200); fs.createReadStream(f).pipe(r);
@@ -66,7 +66,7 @@ srv.listen(0, '127.0.0.1', async () => {
     const p = await nav.newPage({ viewport: { width: 1920, height: 1080 } });
     p.on('pageerror', (e) => console.error(String(e))); p.on('console', (m) => m.type() === 'error' && console.error(m.text()));
     await p.goto(`http://127.0.0.1:${srv.address().port}/`);
-    await p.waitForFunction(() => window.__renardeau && [...document.images].every((i) => i.complete), null, { timeout: Number(process.env.ATTENTE || 180000) });
+    await p.waitForFunction(() => window.__riko && [...document.images].every((i) => i.complete), null, { timeout: Number(process.env.ATTENTE || 180000) });
     return p;
   };
   const prendre = async (p, t, f) => { await p.evaluate((x) => window.image(x), t); await p.screenshot({ path: f, type: 'jpeg', quality: 93 }); };

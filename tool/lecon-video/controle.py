@@ -1,8 +1,8 @@
-"""Contrôle d'une vidéo de cours : images où Renardeau manque (clignotement).
+"""Contrôle d'une vidéo de cours : images où Riko manque (clignotement).
 
 python3 tool/lecon-video/controle.py [--reparer] [--prof] <mp4>…
---prof : la leçon est présentée par un professeur (autres couleurs) : on cherche ses traits foncés au lieu de l'orange de Renardeau.
-HyperFrames filme la vidéo en 4 morceaux ; la première image d'un morceau est parfois prise avant que Renardeau y soit
+--prof : la leçon est présentée par un professeur (autres couleurs) : on cherche ses traits foncés au lieu de l'orange de Riko.
+HyperFrames filme la vidéo en 4 morceaux ; la première image d'un morceau est parfois prise avant que Riko y soit
 dessiné. --reparer remplace ces images isolées par la suivante, puis contrôle de nouveau. Code de sortie 1 s'il en reste.
 """
 import os
@@ -65,5 +65,5 @@ if __name__ == "__main__":
             print(f"{f} : images {a} remplacées")
             n, a = absences(f)
         mauvais += bool(a)
-        print(f"{f} : {n} images, Renardeau absent de {len(a)}" + (f" : {a[:40]}" if a else ""))
+        print(f"{f} : {n} images, Riko absent de {len(a)}" + (f" : {a[:40]}" if a else ""))
     sys.exit(bool(mauvais))

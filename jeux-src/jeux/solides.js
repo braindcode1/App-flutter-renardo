@@ -1,6 +1,6 @@
 // Jeu — Les solides : reconnaître le cube, le pavé droit, la boule, le cylindre, le cône et la pyramide
 // (programme de mathématiques du CP et du CE1 : « reconnaître et nommer quelques solides »).
-// Quatre solides dessinés en code tournent doucement sur des socles ; Renardeau donne un nom ou un indice
+// Quatre solides dessinés en code tournent doucement sur des socles ; Riko donne un nom ou un indice
 // (« il roule et n'a aucun sommet »), l'enfant touche le bon solide. Une erreur est toujours expliquée.
 // Pas de chrono, pas de vies. Les formes sont des géométries three.js : aucun personnage n'est dessiné en code.
 import { decorSolides } from '../decor-langues-studio.js';
@@ -13,7 +13,7 @@ const SOLIDES = [
   { id: 'cone', nom: 'le cône', couleur: '#7754BC', fait: 'Le cône a un disque plat, une face courbe et un seul sommet, sa pointe.' },
   { id: 'pyramide', nom: 'la pyramide', couleur: '#F2B33D', fait: 'Cette pyramide a une base carrée et 4 faces triangulaires qui se rejoignent au sommet.' },
 ];
-// q : ce que dit Renardeau ; r : le bon solide.
+// q : ce que dit Riko ; r : le bon solide.
 const QUESTIONS = [
   { q: 'Touche le cube.', r: 'cube' },
   { q: 'Toutes ses faces sont des carrés pareils. Qui est-ce ?', r: 'cube' },
@@ -169,7 +169,7 @@ export default {
     hud.temps(0);
     hud.score(0);
     api.dire(`Les solides ! ${IDEE}`);
-    // quatre solides pour commencer, qui tournent pendant que Renardeau présente le jeu
+    // quatre solides pour commencer, qui tournent pendant que Riko présente le jeu
     api.melanger(SOLIDES).slice(0, 4).forEach((s, i) => poser(postes[i], s));
     exposer();
     api.apres(6, nouvelle);

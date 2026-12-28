@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Couleurs de la charte Renardeau (site des Ateliers de Renardeau).
+/// Couleurs de la charte Riko (site de l'école de Riko).
 abstract final class Couleurs {
   static const creme = Color(0xFFFFF8EC);
   static const orange = Color(0xFFE8731A);
@@ -18,7 +18,7 @@ abstract final class Couleurs {
 
 Color couleurHex(String hex) => Color(int.parse('FF${hex.replaceFirst('#', '')}', radix: 16));
 
-ThemeData themeRenardeau() {
+ThemeData themeRiko() {
   final base = ThemeData(
     useMaterial3: true,
     colorScheme: ColorScheme.fromSeed(seedColor: Couleurs.orange, primary: Couleurs.orange, secondary: Couleurs.sapin, surface: Couleurs.creme),

@@ -4,24 +4,24 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/bibliotheque.dart';
-import 'package:renardeau/data/cartes_lecteur.dart';
-import 'package:renardeau/data/codes_secrets.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/perfection.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/saisons.dart';
-import 'package:renardeau/ecrans/bibliotheque.dart';
-import 'package:renardeau/ecrans/fin_livre.dart';
-import 'package:renardeau/ecrans/liseuse.dart';
-import 'package:renardeau/ecrans/pouvoirs_lecteur.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_lecteur.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/bibliotheque.dart';
+import 'package:riko/data/cartes_lecteur.dart';
+import 'package:riko/data/codes_secrets.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/perfection.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/saisons.dart';
+import 'package:riko/ecrans/bibliotheque.dart';
+import 'package:riko/ecrans/fin_livre.dart';
+import 'package:riko/ecrans/liseuse.dart';
+import 'package:riko/ecrans/pouvoirs_lecteur.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_lecteur.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// La bibliothèque de Riko : le catalogue, la liseuse, « J'ai lu ce livre ! », les codes secrets et les cartes du grand lecteur.
@@ -57,7 +57,7 @@ void main() {
     t.view.physicalSize = const Size(412, 915);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: w));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: w));
     await t.pump(const Duration(seconds: 1));
   }
 

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/lecture.dart';
+import 'package:riko/data/lecture.dart';
 
 void main() {
   String c(String m) => Syllabes.couper(m).join('-');

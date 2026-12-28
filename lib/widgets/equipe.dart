@@ -32,7 +32,7 @@ class Joueur extends StatelessWidget {
             decoration: BoxDecoration(shape: BoxShape.circle, gradient: m == null ? null : _reflet(m), color: m == null ? const Color(0x33FFFFFF) : null, border: m == null ? Border.all(color: _gris, width: 2) : null),
             child: m == null
                 ? Center(child: Text(carte.numero, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: taille * .32, color: Colors.white)))
-                : ClipOval(child: Image.asset(carte.image, fit: BoxFit.cover, errorBuilder: (_, _, _) => const ColoredBox(color: Couleurs.papier, child: Renardeau('applaudit')))),
+                : ClipOval(child: Image.asset(carte.image, fit: BoxFit.cover, errorBuilder: (_, _, _) => const ColoredBox(color: Couleurs.papier, child: Riko('applaudit')))),
           ),
           const SizedBox(height: 3),
           Container(
@@ -153,7 +153,7 @@ class CouvertureAlbum extends StatelessWidget {
                     Text('Les équipes de', style: _gros.copyWith(fontSize: 46, color: const Color(0xFFFFE9A8))),
                     Text('Riko', style: _gros.copyWith(fontSize: 116)),
                     const Spacer(),
-                    const Renardeau('eleve-trophee', hauteur: 430),
+                    const Riko('eleve-trophee', hauteur: 430),
                     const Spacer(),
                     if (album.progres.surnom.isEmpty)
                       Container(width: 460, height: 80, alignment: Alignment.topLeft, padding: const EdgeInsets.all(8), decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(16)), child: const Text('L\'album de', style: TextStyle(fontFamily: 'Nunito', fontWeight: FontWeight.w700, fontSize: 18, color: Couleurs.encre)))

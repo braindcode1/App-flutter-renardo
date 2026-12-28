@@ -6,11 +6,11 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
-import '../widgets/renardeau3d.dart';
-import '../widgets/scene_renardeau.dart';
+import '../widgets/riko3d.dart';
+import '../widgets/scene_riko.dart';
 import '../widgets/voix.dart';
 
-/// « Renardeau t'explique » : Renardeau en 3D occupe tout l'écran, l'illustration de la leçon en fond, et il parle
+/// « Riko t'explique » : Riko en 3D occupe tout l'écran, l'illustration de la leçon en fond, et il parle
 /// pendant que la voix du cours est lue. Pas de gros texte : un sous-titre court, à activer (accessibilité, adultes).
 /// Aucun micro : l'enfant écoute seulement.
 class EcranExplication extends StatefulWidget {
@@ -28,7 +28,7 @@ class EcranExplication extends StatefulWidget {
 
   /// Image 2D officielle montrée pendant le chargement de la 3D, ou si elle n'est pas disponible.
   final String pose2d;
-  final ControleurRenardeau? controleur;
+  final ControleurRiko? controleur;
 
   /// Ouverture en fondu, avec un léger zoom.
   static Route<void> route(EcranExplication ecran) => PageRouteBuilder<void>(
@@ -51,7 +51,7 @@ class EcranExplication extends StatefulWidget {
 }
 
 class _EcranExplicationState extends State<EcranExplication> {
-  late final controleur = widget.controleur ?? ControleurRenardeau();
+  late final controleur = widget.controleur ?? ControleurRiko();
   late final phrases = EcranExplication.phrases(widget.parole);
   static const _pas = Duration(milliseconds: 200);
 
@@ -118,7 +118,7 @@ class _EcranExplicationState extends State<EcranExplication> {
     }
   }
 
-  /// Fin de l'explication : Renardeau fait coucou, puis on revient à l'activité.
+  /// Fin de l'explication : Riko fait coucou, puis on revient à l'activité.
   void _finir() {
     if (!mounted) return;
     final tour = _tour;
@@ -179,7 +179,7 @@ class _EcranExplicationState extends State<EcranExplication> {
             imageFilter: ImageFilter.blur(sigmaX: 14, sigmaY: 14),
             child: Image.asset(image, key: const Key('fond-explication'), fit: BoxFit.cover, color: Colors.white24, colorBlendMode: BlendMode.lighten),
           ),
-        SceneRenardeau(controleur: controleur, pose2d: widget.pose2d, plein: true, entree: true),
+        SceneRiko(controleur: controleur, pose2d: widget.pose2d, plein: true, entree: true),
         SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 14),

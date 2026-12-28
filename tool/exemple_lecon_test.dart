@@ -5,19 +5,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// La leçon d'exemple, à valider avant de généraliser (voir agent.md) : captures des vrais écrans et images de la
-/// leçon animée et du quiz, avec les vraies polices. Renardeau y apparaît en image officielle 2D (la 3D tourne dans
+/// leçon animée et du quiz, avec les vraies polices. Riko y apparaît en image officielle 2D (la 3D tourne dans
 /// une WebView, absente des tests).
 ///   flutter test tool/exemple_lecon_test.dart --dart-define=SORTIE=/chemin --dart-define=LECON=34 --dart-define=VOIX_MS=11311
 ///   puis tool/videos/exemple_video.sh /chemin 34 → lecon-34.mp4 et quiz-34.mp4
@@ -31,7 +31,7 @@ void main() {
 
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     final ia = File('assets/data/reponses-ia.json');
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync(), reponsesIa: ia.existsSync() ? ia.readAsStringSync() : null);
@@ -85,7 +85,7 @@ void main() {
     return n;
   }
 
-  Widget app(Widget home) => RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: home));
+  Widget app(Widget home) => RepaintBoundary(key: cadre, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: home));
 
   void telephone(WidgetTester t) {
     t.view.physicalSize = const Size(1080, 2340);

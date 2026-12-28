@@ -18,7 +18,7 @@ import '../data/scolarite.dart';
 /// Un texte de notification : titre et message.
 typedef TexteRappel = ({String titre, String texte});
 
-/// Ce que Renardeau dit à 17 h. Le jour même, il nomme la leçon et le jeu du défi ; les jours suivants, une des
+/// Ce que Riko dit à 17 h. Le jour même, il nomme la leçon et le jeu du défi ; les jours suivants, une des
 /// phrases ci-dessous (le défi de demain n'est tiré que demain). Jamais de reproche : une invitation.
 abstract final class TextesRappel {
   static TexteRappel duJour(Defi d, int serie) => (
@@ -76,7 +76,7 @@ abstract final class Rappels {
       channelDescription: 'En juin, Riko propose la classe suivante. Un adulte décide.',
       icon: 'ic_stat_defi',
       color: const Color(0xFFE8731A),
-      largeIcon: const DrawableResourceAndroidBitmap('renardeau_notif'),
+      largeIcon: const DrawableResourceAndroidBitmap('riko_notif'),
       styleInformation: BigTextStyleInformation(t.texte),
       category: AndroidNotificationCategory.reminder,
     ),
@@ -132,10 +132,10 @@ abstract final class Rappels {
       priority: Priority.defaultPriority,
       icon: 'ic_stat_defi',
       color: Color(0xFFE8731A),
-      largeIcon: const DrawableResourceAndroidBitmap('renardeau_notif'),
+      largeIcon: const DrawableResourceAndroidBitmap('riko_notif'),
       styleInformation: BigPictureStyleInformation(
         const DrawableResourceAndroidBitmap('defi_banniere'),
-        largeIcon: const DrawableResourceAndroidBitmap('renardeau_notif'),
+        largeIcon: const DrawableResourceAndroidBitmap('riko_notif'),
         hideExpandedLargeIcon: true,
         contentTitle: t.titre,
         summaryText: t.texte,

@@ -6,7 +6,7 @@ Une session **relit** sa part et **refait** ce qui manque ou ce qui est raté. E
 
 ## Règles pour toutes les sessions
 - Lire la branche `claude/renardeau-payant`. Ne rien pousser dessus, ni sur `main` : la session principale rassemble tout.
-- Pour chaque vidéo de sa part : elle existe, durée image = durée son (à 0,2 s près), au moins 45 s pour une leçon et 15 s pour un tutoriel, et 6 images regardées : bon prof, aucun renard, aucun nom « Renardeau » à l'écran, bouche et gestes vivants, texte lisible.
+- Pour chaque vidéo de sa part : elle existe, durée image = durée son (à 0,2 s près), au moins 45 s pour une leçon et 15 s pour un tutoriel, et 6 images regardées : bon prof, aucun renard, aucun nom « Riko » à l'écran, bouche et gestes vivants, texte lisible.
 - Refaire une leçon : `cd jeux-src && npm ci`, `bash tool/riko/voix.sh`, puis `node tool/riko/refaire.mjs <num> <prof>` (environ 3 à 6 minutes). Leçon neuve (407–439, 477–492, 570–577, 588–591) : `tool/riko/rendre-neuve.sh`. Tutoriel : `filmer.cjs <jeu> 20`, `monter.py <jeu>`, `niveau.py <jeu>` dans `tool/tuto-jeux`.
 - Remplacer une vidéo : `curl` ou `gh api` vers la version videos-riko si la session en a le droit ; sinon donner la liste à la session principale.
 - **Interdit** : ElevenLabs, Lovable, Google Play, toute API payante, toute fusion, changer un numéro, un titre ou un texte de leçon.
@@ -26,7 +26,7 @@ Une session **relit** sa part et **refait** ce qui manque ou ce qui est raté. E
 | 9 | Terre, chimie, sport | champignon, citron, orange | 53 | 217–236, 317–346, 540–542 |
 | 10 | Art, musique, contes, méthodes | aubergine, petitpois, citrouille, poire | 52 | 257–276, 357–366, 397–406, 570–577, 588–591 |
 
-Leçons à part : 15, 18 et 22 (`sans-nom.py`, le nom « Renardeau » est coupé), 34 (`SANS_OBJETS=1`).
+Leçons à part : 15, 18 et 22 (`sans-nom.py`, le nom « Riko » est coupé), 34 (`SANS_OBJETS=1`).
 
 ## 10 h 40 : dix sessions pour les tutoriels des jeux
 | Session | Jeux |

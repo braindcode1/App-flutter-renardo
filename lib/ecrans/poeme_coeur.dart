@@ -41,7 +41,7 @@ class EcranPoemes extends StatelessWidget {
                 child: ListView(padding: EdgeInsets.fromLTRB(16, 14, 16, 24 + MediaQuery.paddingOf(context).bottom), children: [
                   Carte(
                     child: Row(children: [
-                      const Renardeau('reflechit', hauteur: 96, perso: 'riko'),
+                      const Riko('reflechit', hauteur: 96, perso: 'riko'),
                       const SizedBox(width: 12),
                       Expanded(child: Text('«\u00a0Mais où est donc Ornicar\u00a0?\u00a0» Une phrase drôle, et on n\'oublie plus. Chaque poème a la sienne.', style: Theme.of(context).textTheme.bodyLarge)),
                     ]),
@@ -207,7 +207,7 @@ class _EcranPoemeState extends State<EcranPoeme> {
           ],
         ),
       _ => (
-          regarde ? _vers(total) : Center(child: Column(children: [const Renardeau('lecture', hauteur: 180, perso: 'riko'), const SizedBox(height: 8), Text(livre?.titre ?? '', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall)])),
+          regarde ? _vers(total) : Center(child: Column(children: [const Riko('lecture', hauteur: 180, perso: 'riko'), const SizedBox(height: 8), Text(livre?.titre ?? '', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineSmall)])),
           'À toi\u00a0! Récite-le tout haut à quelqu\'un que tu aimes. C\'est vous deux qui décidez si c\'est réussi.',
           [
             _b('regarder', regarde ? 'Cacher' : 'Un petit coup d\'œil', regarde ? Icons.visibility_off_rounded : Icons.visibility_rounded, Couleurs.bleu, () => setState(() => regarde = !regarde)),
@@ -263,7 +263,7 @@ class _EcranPoemeState extends State<EcranPoeme> {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 460),
               child: Column(children: [
-                const Renardeau('applaudit', hauteur: 200, perso: 'riko'),
+                const Riko('applaudit', hauteur: 200, perso: 'riko'),
                 const SizedBox(height: 10),
                 Text('Tu le sais par cœur\u00a0!', key: const Key('par-coeur'), textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineLarge),
                 const SizedBox(height: 8),

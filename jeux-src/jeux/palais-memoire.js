@@ -1,7 +1,7 @@
 // jeux/palais-memoire.js
 // Jeu — Le palais de la mémoire (apprendre à apprendre, après la leçon « Je retiens en me posant des questions »).
-// Renardeau range des objets dans les pièces d'une maison dessinée en code. L'enfant regarde, puis appuie sur
-// « J'ai retenu » : les toits se ferment, comme on ferme son cahier. Renardeau demande où est chaque objet.
+// Riko range des objets dans les pièces d'une maison dessinée en code. L'enfant regarde, puis appuie sur
+// « J'ai retenu » : les toits se ferment, comme on ferme son cahier. Riko demande où est chaque objet.
 // L'enfant répond de mémoire, puis on vérifie : le toit de la bonne pièce se soulève. D'abord 3 objets, puis 5.
 // Pas de chrono, pas de vies. Une erreur est toujours expliquée.
 
@@ -120,7 +120,7 @@ export default {
       return api.tween(t.position, { y: Y_TOIT }, 0.45, 'sortie');
     };
 
-    // ---------- Renardeau devant la maison
+    // ---------- Riko devant la maison
     renard.groupe.position.set(0, 0, 3.4);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
@@ -146,7 +146,7 @@ export default {
       html: `<span style="display:block;font-size:clamp(13px,4.2vw,20px);line-height:1.04;overflow-wrap:anywhere">${p.titre}</span>`, classe: `${p.classe} texte`, action: () => choisir(i), touche: String(i + 1),
     })));
 
-    /** Renardeau range les objets : chaque pièce reçoit au plus deux objets, toutes sont utilisées dès 4 objets. */
+    /** Riko range les objets : chaque pièce reçoit au plus deux objets, toutes sont utilisées dès 4 objets. */
     async function ranger(objs) {
       const n = objs.length;
       let lieux = api.melanger([0, 1, 2, 3]).slice(0, Math.min(n, 4));

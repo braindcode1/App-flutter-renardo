@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/boutique.dart';
+import 'boutique.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/devoirs.dart';
@@ -16,7 +18,7 @@ import '../widgets/carte_devoir.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/perfect.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
@@ -37,16 +39,29 @@ enum EtapeDevoir {
 /// Le devoir d'une leçon. Le professeur est toujours là : le bouton « Demander de l'aide » suit toujours le même fil,
 /// avec les voix déjà enregistrées : « Je suis là pour t'aider », « Écoute bien, je te réexplique », la voix du cours,
 /// « C'est plus clair ? », « À toi maintenant ! ».
-class EcranDevoir extends StatefulWidget {
+class EcranDevoir extends StatelessWidget {
   const EcranDevoir({super.key, required this.activite, required this.contenu, required this.progres});
   final Activite activite;
   final Contenu contenu;
   final Progres progres;
   @override
-  State<EcranDevoir> createState() => _EcranDevoirState();
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) =>
+            progres.leconOuverte(activite) ? _Devoir(activite: activite, contenu: contenu, progres: progres) : ClasseFermee(contenu: contenu, progres: progres, activite: activite),
+      );
 }
 
-class _EcranDevoirState extends State<EcranDevoir> {
+class _Devoir extends StatefulWidget {
+  const _Devoir({required this.activite, required this.contenu, required this.progres});
+  final Activite activite;
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  State<_Devoir> createState() => _DevoirState();
+}
+
+class _DevoirState extends State<_Devoir> {
   late final a = widget.activite;
   late final chap = widget.contenu.chapitre(a.chap);
   late final couleur = couleurHex(chap.couleur), clair = couleurHex(chap.clair);
@@ -132,7 +147,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
               Expanded(
                 child: ListView(key: ValueKey('page-$i-$aide'), padding: const EdgeInsets.fromLTRB(18, 8, 18, 18), children: [
                   // le professeur reste à l'écran pendant tout le devoir : il dit lui-même chaque phrase
-                  Renardeau3D(key: const Key('prof-devoir'), perso: prof, suitVoix: true, hauteur: etape == EtapeDevoir.fini ? 150 : 190, animation: etape == EtapeDevoir.fini ? Animations3D.leverLesBras : Animations3D.coucou, pose2d: etape == EtapeDevoir.fini ? 'eleve-trophee' : a.pose, montre: Animations3D.montrerEnBas),
+                  Riko3D(key: const Key('prof-devoir'), perso: prof, suitVoix: true, hauteur: etape == EtapeDevoir.fini ? 150 : 190, animation: etape == EtapeDevoir.fini ? Animations3D.leverLesBras : Animations3D.coucou, pose2d: etape == EtapeDevoir.fini ? 'eleve-trophee' : a.pose, montre: Animations3D.montrerEnBas),
                   const SizedBox(height: 8),
                   ...(aide ? _aide(context) : _page(context)),
                 ]),

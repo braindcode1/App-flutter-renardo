@@ -209,7 +209,7 @@ export default {
     const groupes = [gT, gP, gG];
     const HAUTS = [new THREE.Vector3(-2.2, 3.3, -0.6), new THREE.Vector3(0, 2.4, -0.6), new THREE.Vector3(2.2, 3.1, -0.6)];
 
-    // ---------- Renardeau et un petit nuage compagnon (décor)
+    // ---------- Riko et un petit nuage compagnon (décor)
     renard.groupe.position.set(-1.1, 0, 3.6);
     renard.groupe.scale.setScalar(0.8);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

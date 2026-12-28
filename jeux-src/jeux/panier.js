@@ -6,7 +6,7 @@ const BON = { pomme: 'Une pomme', bonbon: 'Un bonbon', crepe: 'Une crêpe' };
 const PAS_BON = { bille: 'Une bille', crayon: 'Un crayon', domino: 'Un domino' };
 const DUREE = 50;
 const COLONNES = [-1.45, 0, 1.45];
-const Z = 0.6; // les objets tombent juste devant Renardeau, dans la boîte
+const Z = 0.6; // les objets tombent juste devant Riko, dans la boîte
 const HAUT = 6.6; // hauteur de départ (cachée par le haut de l'écran)
 const BORD = 0.8; // hauteur du bord de la boîte : c'est là qu'un objet est attrapé
 
@@ -82,7 +82,7 @@ export default {
     const droite = () => { colonne = Math.min(2, colonne + 1); };
     api.boutons([{ html: '◀', action: gauche, touche: 'ArrowLeft' }, { html: '▶', action: droite, touche: 'ArrowRight' }]);
     api.glisser((sens) => (sens === 'gauche' ? gauche() : sens === 'droite' ? droite() : null));
-    // pour le test automatique seulement (?vite) : ce qui tombe et où est Renardeau
+    // pour le test automatique seulement (?vite) : ce qui tombe et où est Riko
     if (new URLSearchParams(location.search).has('vite')) window.__panier = { tombent, total, colonne: () => colonne };
 
     const etoiles = () => (score >= SEUIL3 ? 3 : score >= SEUIL2 ? 2 : 1);
@@ -92,7 +92,7 @@ export default {
     return (dt) => {
       temps += dt;
       hud.temps(1 - temps / DUREE);
-      // Renardeau glisse vers sa colonne, penché du côté où il va ; la boîte le suit
+      // Riko glisse vers sa colonne, penché du côté où il va ; la boîte le suit
       const cible = COLONNES[colonne];
       pistes.forEach((r,i)=>r.material.color.set(i===colonne?'#F2B33D':'#FFF8EC'));
       const g = renard.groupe;

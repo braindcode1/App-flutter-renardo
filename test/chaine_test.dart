@@ -6,16 +6,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cantine.dart';
-import 'package:renardeau/data/chaine.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/cantine.dart';
-import 'package:renardeau/ecrans/chaine.dart';
-import 'package:renardeau/ecrans/histoires.dart';
-import 'package:renardeau/ecrans/recettes.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cantine.dart';
+import 'package:riko/data/chaine.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/cantine.dart';
+import 'package:riko/ecrans/chaine.dart';
+import 'package:riko/ecrans/histoires.dart';
+import 'package:riko/ecrans/recettes.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 String lire(String f) => File(f).readAsStringSync();
@@ -93,7 +93,7 @@ void main() {
       addTearDown(t.view.reset);
       final p = await avec(), cle = GlobalKey();
       int? lecon;
-      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: EcranChaine(cantine: c, progres: p, chaine: Chaine(jsonEncode(programme())), onLecon: (_, n) => lecon = n))));
+      await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: EcranChaine(cantine: c, progres: p, chaine: Chaine(jsonEncode(programme())), onLecon: (_, n) => lecon = n))));
       Future<void> voir(String k) async {
         for (var i = 0; i < 40 && find.byKey(Key(k)).evaluate().isEmpty; i++) {
           await t.drag(find.byKey(const Key('chaine')), const Offset(0, -260));
@@ -159,7 +159,7 @@ void main() {
     Chaine.programme.value = Chaine(jsonEncode(programme()));
     addTearDown(() => Chaine.programme.value = null);
     final p = await avec();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranCantine(cantine: c, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranCantine(cantine: c, progres: p)));
     await t.pumpAndSettle();
     await t.ensureVisible(find.byKey(const Key('cantine-chaine')));
     await t.pumpAndSettle();

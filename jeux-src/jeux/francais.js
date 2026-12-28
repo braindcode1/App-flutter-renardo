@@ -172,7 +172,7 @@ export async function outils(api) {
 }
 
 /**
- * Déroulé commun d'une partie : intro, questions à gros boutons, réactions de Renardeau, score et fin.
+ * Déroulé commun d'une partie : intro, questions à gros boutons, réactions de Riko, score et fin.
  *   const p = partie(api, { total: 10, seuils: [8, 5] });
  *   await p.intro('Idée du jeu. Consigne.');           // la première phrase dite : la consigne enregistrée
  *   const erreurs = await p.demander({ choix, bon, quandBon, quandFaux });
@@ -185,7 +185,7 @@ export function partie(api, { total, seuils }) {
   const exposer = () => { window.__fr = { ...e }; };
   let repondre = null;
 
-  /** Renardeau dit une phrase (affichée dans le cartouche si `afficher`) ; attend le temps de la lire. */
+  /** Riko dit une phrase (affichée dans le cartouche si `afficher`) ; attend le temps de la lire. */
   async function dire(texte, { afficher = true, attendre = true } = {}) {
     if (afficher) hud.question(nb(texte));
     api.dire(parle(texte));

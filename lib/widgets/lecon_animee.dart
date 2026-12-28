@@ -21,7 +21,7 @@ class LeconAnimee extends StatefulWidget {
   final Duration? dureeVoix;
   final Color couleur, clair;
 
-  /// Ouvre la version plein écran (Renardeau en 3D, « Le savais-tu ? », « À toi de jouer ! »).
+  /// Ouvre la version plein écran (Riko en 3D, « Le savais-tu ? », « À toi de jouer ! »).
   final VoidCallback? pleinEcran;
 
   @override

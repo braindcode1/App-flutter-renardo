@@ -1,5 +1,5 @@
-# Cinématique « Bienvenue dans mon école » : Renardeau présente l'école, sur sa voix ecole-intro.mp3.
-# Construit la scène à partir des GLB de l'appli, anime caméra, Renardeau (clips + lèvres sur la voix),
+# Cinématique « Bienvenue dans mon école » : Riko présente l'école, sur sa voix ecole-intro.mp3.
+# Construit la scène à partir des GLB de l'appli, anime caméra, Riko (clips + lèvres sur la voix),
 # salles, élèves et décor, puis enregistre le .blend. Rendu ensuite avec rendre_cinematique.py.
 #   blender -b --factory-startup -P cinematique_ecole.py -- <dossier du dépôt> <sortie.blend>
 import bpy, sys, os, json, math, random, mathutils
@@ -119,9 +119,9 @@ for nom, loc, rz, clip in (('eleve-1', (-8.4, 0.9, 0), -0.3, 'Repos'), ('eleve-2
     g, objs = importer(f'carte/{nom}.glb', loc, rz, 1.15)
     boucler(objs, clip, decalage=int(loc[0] * 11))
 
-# ---------- Renardeau ----------
+# ---------- Riko ----------
 RENARD = mathutils.Vector((-0.6, 0.7, 0))
-gR, objsR = importer('renardeau.glb', tuple(RENARD), 0, 1.0, nom='Renardeau')
+gR, objsR = importer('riko.glb', tuple(RENARD), 0, 1.0, nom='Riko')
 for o in objsR:
     if o.name.startswith('Icosphere'):
         o.hide_render = True; o.hide_viewport = True
@@ -168,7 +168,7 @@ for i, ch in enumerate(code + 'A'):
 tl = ad.nla_tracks.new(); tl.name = 'Levres'
 stl = tl.strips.new('Levres', VOIX_DEBUT, levres); stl.action_slot = slot
 
-# ---------- caméra : vue aérienne → Renardeau → les classes → le drapeau → vue d'ensemble ----------
+# ---------- caméra : vue aérienne → Riko → les classes → le drapeau → vue d'ensemble ----------
 cible = bpy.data.objects.new('Cible', None); sc.collection.objects.link(cible)
 cam = bpy.data.objects.new('Camera', bpy.data.cameras.new('Camera')); sc.collection.objects.link(cam)
 cam.data.lens = 35; cam.data.clip_end = 300; sc.camera = cam

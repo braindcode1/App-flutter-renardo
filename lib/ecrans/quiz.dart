@@ -12,7 +12,7 @@ import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/fete.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
 
@@ -20,7 +20,7 @@ import 'album.dart';
 int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total - 1 ? 2 : 1);
 
 /// Le quiz d'une leçon, sur sa propre page : une question à la fois, deux gros boutons « Vrai » et « Faux »,
-/// et une animation à chaque réponse (Renardeau fête la bonne réponse avec des confettis ; après une erreur, il
+/// et une animation à chaque réponse (Riko fête la bonne réponse avec des confettis ; après une erreur, il
 /// encourage et montre la bonne réponse, sans jamais se moquer). À la fin : les étoiles, notées dans les progrès.
 class EcranQuiz extends StatefulWidget {
   const EcranQuiz({super.key, required Activite this.activite, required this.progres, required this.couleur, required this.clair, this.contenu}) : revisions = const [];
@@ -185,7 +185,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
       key: ValueKey('question-$i'),
       padding: const EdgeInsets.fromLTRB(18, 0, 18, 24),
       children: [
-        Renardeau3D(key: const Key('quiz-renardeau'), perso: prof, animation: anim, pose2d: r == null ? 'reflechit' : (juste ? 'applaudit' : 'tableau'), hauteur: 190),
+        Riko3D(key: const Key('quiz-riko'), perso: prof, animation: anim, pose2d: r == null ? 'reflechit' : (juste ? 'applaudit' : 'tableau'), hauteur: 190),
         Entree(
           key: ValueKey('carte-$i'),
           dx: 60,
@@ -288,7 +288,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
         key: const ValueKey('resultat'),
         padding: const EdgeInsets.fromLTRB(18, 0, 18, 24),
         children: [
-          Renardeau3D(perso: prof, animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 210),
+          Riko3D(perso: prof, animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 210),
           Text(etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !', key: const Key('quiz-fin'), textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
           Text('$justes bonne${justes > 1 ? 's' : ''} réponse${justes > 1 ? 's' : ''} sur $total', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
           const SizedBox(height: 6),

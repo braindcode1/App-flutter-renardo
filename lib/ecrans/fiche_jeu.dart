@@ -15,7 +15,7 @@ import '../widgets/carte_kit.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/jeu_du_cours.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
@@ -28,7 +28,7 @@ import 'store.dart';
 Activite? leconDuJeu(Jeu jeu, Contenu contenu) => jeu.activite == null ? null : contenu.activites.where((a) => a.num == jeu.activite).firstOrNull;
 
 /// La page d'un jeu, comme dans un store : la vidéo « Comment jouer ? » en haut, l'icône et le bouton « Jouer », les
-/// écrans du jeu, sa règle dite par Renardeau, le cours qui va avec, et des jeux du même genre.
+/// écrans du jeu, sa règle dite par Riko, le cours qui va avec, et des jeux du même genre.
 class FicheJeu extends StatefulWidget {
   const FicheJeu({super.key, required this.jeu, required this.contenu, required this.progres, required this.onActivites, this.video = false});
   final Jeu jeu;
@@ -79,7 +79,7 @@ class _FicheJeuState extends State<FicheJeu> {
     super.initState();
     Voix.instance.addListener(_surVoix);
     if (!widget.progres.lectureAuto || widget.video) return;
-    // Renardeau présente le jeu, ou dit comment l'ouvrir, avec la voix enregistrée
+    // Riko présente le jeu, ou dit comment l'ouvrir, avec la voix enregistrée
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       final ouvert = widget.progres.ouvert(jeu, widget.contenu);
@@ -129,13 +129,13 @@ class _FicheJeuState extends State<FicheJeu> {
                   padding: const EdgeInsets.fromLTRB(4, 2, 16, 2),
                   child: Row(children: [
                     IconButton(key: const Key('retour-store'), tooltip: 'Retour', iconSize: 30, icon: const Icon(Icons.arrow_back_rounded, color: Couleurs.encre), onPressed: () => Navigator.of(context).pop()),
-                    const Renardeau('tete', hauteur: 34),
+                    const Riko('tete', hauteur: 34),
                     const SizedBox(width: 8),
                     const Expanded(child: Text('Le store des jeux', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19, color: Couleurs.encre))),
                   ]),
                 ),
                 Expanded(
-                  // tout est construit d'un coup : Renardeau, plus bas, parle dès l'ouverture
+                  // tout est construit d'un coup : Riko, plus bas, parle dès l'ouverture
                   child: SingleChildScrollView(padding: const EdgeInsets.only(bottom: 32), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Padding(padding: const EdgeInsets.symmetric(horizontal: 14), child: _enTete(ouvert)),
                     const SizedBox(height: 16),
@@ -149,9 +149,9 @@ class _FicheJeuState extends State<FicheJeu> {
                     const TitreRang('À propos de ce jeu'),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 18),
-                      // Renardeau en 3D présente le jeu : il dit la règle avec la voix enregistrée
+                      // Riko en 3D présente le jeu : il dit la règle avec la voix enregistrée
                       child: Row(children: [
-                        SizedBox(width: 104, child: Renardeau3D(key: const Key('presentateur'), pose2d: jeu.pose, hauteur: 158, suitVoix: true, montre: Animations3D.presenterAGauche)),
+                        SizedBox(width: 104, child: Riko3D(key: const Key('presentateur'), pose2d: jeu.pose, hauteur: 158, suitVoix: true, montre: Animations3D.presenterAGauche)),
                         const SizedBox(width: 8),
                         Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
                       ]),
@@ -184,7 +184,7 @@ class _FicheJeuState extends State<FicheJeu> {
       return VideoCours(key: const Key('tuto-jeu'), video: tuto, titre: jeu.titre, image: jeu.affiche, appel: 'Comment jouer ?', genre: 'Tutoriel du jeu', couleur: jeu.couleur, depart: widget.video, secours: () => setState(() => _illisible = true));
     }
     return Column(children: [
-      AfficheLarge(key: const Key('fiche-affiche'), jeu: jeu, renardeau: true),
+      AfficheLarge(key: const Key('fiche-affiche'), jeu: jeu, riko: true),
       if (_illisible) TextButton.icon(key: const Key('tuto-reessayer'), onPressed: () => setState(() => _illisible = false), icon: const Icon(Icons.wifi_off_rounded), label: const Text("La vidéo n'est pas arrivée. Réessayer")),
     ]);
   }

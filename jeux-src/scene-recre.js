@@ -9,7 +9,7 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, REPOS } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRiko, boucleImages, qualiteAuto, REPOS } from './commun.js';
 import { creerVoix } from './recre-voix.js';
 import { arrete, balle, billesDepart, BUT, CERCLE, dedans, MANCHES, POINTS, rouler, sortie, TERRAINS, trajet } from './recre-regles.js';
 
@@ -86,11 +86,11 @@ function ballon(genre, r) {
 
 // ---------- les personnages
 async function amener(i, id, tenue = '') {
-  const gltf = await charger(`/3d/renardeau.glb?perso=${encodeURIComponent(id)}${tenue ? `&tenue=${encodeURIComponent(tenue)}` : ''}`);
+  const gltf = await charger(`/3d/riko.glb?perso=${encodeURIComponent(id)}${tenue ? `&tenue=${encodeURIComponent(tenue)}` : ''}`);
   if (perso[i]) scene.remove(perso[i].groupe);
   const groupe = new THREE.Group(), corps = normaliser(gltf.scene, 1.7), ombre = ombreDouce(1.1, 0.9);
   groupe.add(corps, ombre); groupe.rotation.y = i ? 0 : PI; scene.add(groupe);
-  const bouche = await poserBouche(gltf.scene).catch(() => null), pilote = piloteRenardeau(gltf, { vivant: true });
+  const bouche = await poserBouche(gltf.scene).catch(() => null), pilote = piloteRiko(gltf, { vivant: true });
   if (bouche) pilote.levres = animerBouche(bouche);
   pilote.lancer(REPOS, true);
   const mainDroite = gltf.scene.getObjectByName('mixamorigRightHand') || gltf.scene.getObjectByName('RightHand');

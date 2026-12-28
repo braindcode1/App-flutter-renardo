@@ -1,5 +1,5 @@
-// La famille Renardeau. Chaque proche est une copie allégée du modèle officiel (assets/3d/aventure/famille.glb, fait par
-// tool/blender/famille.mjs) : mêmes animations, autre taille, autres couleurs, et un accessoire. Renardeau, lui, reste toujours le modèle
+// La famille Riko. Chaque proche est une copie allégée du modèle officiel (assets/3d/aventure/famille.glb, fait par
+// tool/blender/famille.mjs) : mêmes animations, autre taille, autres couleurs, et un accessoire. Riko, lui, reste toujours le modèle
 // officiel, sans aucune retouche. Demandé par Mika le 23/12/2026.
 import * as THREE from 'three';
 
@@ -12,7 +12,7 @@ export const FAMILLE = [
   { id: 'maman', nom: 'Maman Églantine', role: 'la maman', g: 2, avec: 'papa', t: 2.05, tete: 0.88, pull: '#c43d5e', poil: '#cfa678', acc: ['fleur', 'foulard'], mot: 'Je dirige l\'école de la forêt. J\'adore les questions difficiles.' },
   { id: 'tonton', nom: 'Tonton Basile', role: 'l\'oncle', g: 2, de: ['papi', 'mamie'], avec: 'tata', t: 2.1, tete: 0.86, pull: '#17375e', poil: '#80624a', acc: ['capitaine', 'moustache'], couleurs: { moustache: '#4a3323' }, mot: 'J\'ai fait le tour du monde en bateau. Deux fois, parce que j\'avais oublié mon chapeau.' },
   { id: 'tata', nom: 'Tata Capucine', role: 'la tante', g: 2, avec: 'tonton', t: 1.98, tete: 0.88, pull: '#e39a1f', poil: '#d8b48a', acc: ['paille'], mot: 'Dans mon potager, les Végéfruités ont tous un prénom.' },
-  { id: 'renardeau', nom: 'Riko', role: 'toi', g: 3, de: ['papa', 'maman'], t: 1.7 },
+  { id: 'riko', nom: 'Riko', role: 'toi', g: 3, de: ['papa', 'maman'], t: 1.7 },
   { id: 'soeur', nom: 'Luciole', role: 'la petite sœur', g: 3, de: ['papa', 'maman'], t: 1.36, tete: 1.12, pull: '#2f6bd8', poil: '#d9bb92', acc: ['noeud'], mot: 'Pourquoi le ciel est bleu ? Et pourquoi pas vert ? Et pourquoi pourquoi ?' },
   { id: 'bebe', nom: 'Noisette', role: 'le petit frère', g: 3, de: ['papa', 'maman'], t: 0.98, tete: 1.3, pull: '#f3e3b4', poil: '#e6d3b5', acc: ['bonnet'], mot: 'Gaga. Areu. (Il veut dire : bonjour.)' },
   { id: 'tilleul', nom: 'Tilleul', role: 'le grand cousin', g: 3, de: ['tonton', 'tata'], t: 1.86, tete: 0.94, pull: '#3f9e86', poil: '#9c7a58', acc: ['casquette'], mot: 'Je suis champion de kart. Enfin… champion de la rue. Enfin… de l\'impasse.' },

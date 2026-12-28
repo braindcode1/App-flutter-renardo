@@ -208,7 +208,7 @@ export default {
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         api.apres(2.2, nouvelle);
       } else {
-        // l'erreur est expliquée : seul le bon drapeau reste levé et Renardeau le décrit (couleurs et sens) ;
+        // l'erreur est expliquée : seul le bon drapeau reste levé et Riko le décrit (couleurs et sens) ;
         // pas de bandeau au milieu de l'écran ici, il cacherait le drapeau qu'on veut montrer
         hud.question(explication);
         dire(explication);
@@ -218,7 +218,7 @@ export default {
     };
 
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu avant la première question
+    // on laisse à Riko le temps de dire l'idée du jeu avant la première question
     api.apres(4.2, nouvelle);
 
     // le vent : chaque drapeau ondule de plus en plus fort en s'éloignant du mât

@@ -140,7 +140,7 @@ export default {
       } catch (e) { amis[id] = null; }
     }));
 
-    // Renardeau attend sur l'autre rive
+    // Riko attend sur l'autre rive
     renard.groupe.position.set(1.6, 0, -4.7);
     renard.groupe.rotation.y = -0.25;
     renard.groupe.scale.setScalar(0.85);

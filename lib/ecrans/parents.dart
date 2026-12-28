@@ -4,6 +4,8 @@ import '../app/rappels.dart';
 import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
+import '../data/boutique.dart';
+import 'boutique.dart';
 import '../data/contenu.dart';
 import '../data/controle_parental.dart';
 import '../data/profils.dart';
@@ -106,7 +108,7 @@ class Parents extends StatelessWidget {
     return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
       children: [
-        // En-tête : Renardeau en famille et le tableau de bord de l'enfant.
+        // En-tête : Riko en famille et le tableau de bord de l'enfant.
         Container(
           decoration: BoxDecoration(
             gradient: const LinearGradient(colors: [Couleurs.sapin, Color(0xFF2E7D5B)], begin: Alignment.topLeft, end: Alignment.bottomRight),
@@ -132,7 +134,7 @@ class Parents extends StatelessWidget {
                       ],
                     ),
                   ),
-                  const Renardeau('famille', hauteur: 92),
+                  const Riko('famille', hauteur: 92),
                 ],
               ),
               const SizedBox(height: 12),
@@ -228,6 +230,20 @@ class Parents extends StatelessWidget {
             },
           ),
           const Divider(height: 1, indent: 72),
+          if (!progres.accesComplet) ...[
+            ListTile(
+              key: const Key('classes-a-debloquer'),
+              leading: const _Pastille(Icons.lock_open_rounded, Couleurs.violet),
+              title: const Text('Classes et enfants à ajouter', style: TextStyle(fontWeight: FontWeight.w800)),
+              subtitle: Text('Ouvertes : ${[for (final n in NiveauScolaire.values) if (progres.classeOuverte(n)) n.libelle].join(', ')}'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () async {
+                if (!await accordAdulte(context, progres, raison: 'Les classes sont choisies par un adulte.') || !context.mounted) return;
+                await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranBoutique(contenu: contenu, progres: progres)));
+              },
+            ),
+            const Divider(height: 1, indent: 72),
+          ],
           ListTile(
             key: const Key('controle-parental'),
             leading: const _Pastille(Icons.timer_rounded, Couleurs.sapin),
@@ -478,7 +494,7 @@ class Parents extends StatelessWidget {
         ),
         const SizedBox(height: 16),
         const Center(
-          child: Text('L\'école de Riko · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
+          child: Text('L\'école de Riko · version $version · sans abonnement ni publicité', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
         ),
       ],
     ));
@@ -521,7 +537,7 @@ class Parents extends StatelessWidget {
         'Liens vers l\'extérieur',
         'Les boutons vers TikTok, YouTube, Instagram, Facebook et le magasin ouvrent une autre application, seulement après une question réservée aux adultes. Ces services ont leurs propres règles et leur âge minimum. Aucun de leurs outils n\'est dans l\'application.',
       ),
-    ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
+    ('Achats', 'L\'application comprend une première classe. Une autre classe, ou un enfant de plus, se paie une seule fois, sans abonnement, après une question réservée aux adultes. Google Play gère le paiement et garde la liste des achats : l\'application ne voit aucune donnée bancaire. Une application achetée avant les classes à débloquer reste complète.'),
     ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),
   ];
 }

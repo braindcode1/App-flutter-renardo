@@ -11,7 +11,7 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { animerBouche, poserBouche } from './bouche.js';
-import { boucleImages, charger, creerRendu, envoyer, normaliser, ombreDouce, piloteRenardeau, qualiteAuto, REPOS } from './commun.js';
+import { boucleImages, charger, creerRendu, envoyer, normaliser, ombreDouce, piloteRiko, qualiteAuto, REPOS } from './commun.js';
 import { battementDe, lignesDe, partDeChant, pas, placeDeRonde } from './choeur-danses.js';
 import { costumer } from './choeur-costumes.js';
 
@@ -143,9 +143,9 @@ function faireConfettis() {
 }
 
 async function amener(p) {
-  const gltf = await charger(`/3d/renardeau.glb?perso=${p.id}`), corps = normaliser(gltf.scene, p.h); if (fete) costumer(gltf.scene, p, fete, troupe.indexOf(p));
+  const gltf = await charger(`/3d/riko.glb?perso=${p.id}`), corps = normaliser(gltf.scene, p.h); if (fete) costumer(gltf.scene, p, fete, troupe.indexOf(p));
   p.groupe = new THREE.Group(); p.groupe.add(corps, ombreDouce(1.05, 0.85)); p.groupe.position.set(p.x, (p.y || 0) + 0.02, p.z); scene.add(p.groupe);
-  const bouche = await poserBouche(gltf.scene).catch(() => null); p.pilote = piloteRenardeau(gltf, { vivant: true });
+  const bouche = await poserBouche(gltf.scene).catch(() => null); p.pilote = piloteRiko(gltf, { vivant: true });
   if (bouche) p.pilote.levres = animerBouche(bouche);
   p.pilote.lancer(REPOS, true);
 }

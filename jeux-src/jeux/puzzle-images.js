@@ -136,7 +136,7 @@ export default {
       scene.add(pied);
     }
 
-    // Renardeau, petit, en bas à gauche ; un poussin compagnon à droite
+    // Riko, petit, en bas à gauche ; un poussin compagnon à droite
     renard.groupe.position.set(-1.55, 0, 1.6);
     renard.groupe.scale.setScalar(0.62);
     renard.groupe.rotation.y = 0.35;

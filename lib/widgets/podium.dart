@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/personnages.dart';
-import 'renardeau3d.dart';
+import 'riko3d.dart';
 
 /// Le personnage en 3D sur son podium, sous un projecteur de sa couleur. [bas] : ce qui se pose devant le podium.
 class Podium extends StatelessWidget {
@@ -26,7 +26,7 @@ class Podium extends StatelessWidget {
             right: 56,
             top: 0,
             bottom: c.maxHeight - sol - pieds,
-            child: Renardeau3D(key: ValueKey('podium-${perso.id}'), animation: animation, hauteur: sol + pieds, perso: perso.id),
+            child: Riko3D(key: ValueKey('podium-${perso.id}'), animation: animation, hauteur: sol + pieds, perso: perso.id),
           ),
           if (gauche != null) Positioned(left: 8, child: gauche!),
           if (droite != null) Positioned(right: 8, child: droite!),

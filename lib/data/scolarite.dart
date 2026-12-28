@@ -1,3 +1,4 @@
+import 'boutique.dart';
 import '../data/contenu.dart';
 import 'profils.dart';
 import 'progres.dart';
@@ -79,9 +80,9 @@ extension Scolarite on Progres {
   List<NiveauScolaire> get classesApres => [for (final n in NiveauScolaire.values) if (n.index > (niveauScolaire?.index ?? 99)) n];
 
   /// La prochaine leçon : dans sa classe d'abord, puis celles de sa classe à consolider (moins de trois étoiles), puis les
-  /// autres. Sans classe choisie : l'ordre de l'école.
+  /// autres, parmi les classes ouvertes. Sans classe choisie : l'ordre de l'école.
   Activite prochaineLecon(Contenu c) {
-    final age = niveauScolaire?.age, siennes = [for (final a in c.parcours) if (a.ageMin == age) a];
-    return siennes.where((a) => !faite(a.num)).firstOrNull ?? siennes.where((a) => etoiles(a.num) < 3).firstOrNull ?? c.parcours.where((a) => !faite(a.num)).firstOrNull ?? c.parcours.last;
+    final age = niveauScolaire?.age, siennes = [for (final a in c.parcours) if (a.ageMin == age && leconOuverte(a)) a];
+    return siennes.where((a) => !faite(a.num)).firstOrNull ?? siennes.where((a) => etoiles(a.num) < 3).firstOrNull ?? c.parcours.where((a) => !faite(a.num) && leconOuverte(a)).firstOrNull ?? siennes.firstOrNull ?? c.parcours.last;
   }
 }

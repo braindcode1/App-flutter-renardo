@@ -2,7 +2,7 @@
 // dit où il est, une dizaine de fois par seconde ; ici, on montre les autres. Rien d'autre ne s'échange : ni prénom, ni texte, ni son.
 // Messages reçus : { t: 'la', n, p, u, nom, voix } un ami arrive, { t: 'e', n, e } sa place, { t: 'mot', n, id, texte }, { t: 'part', n }, { t: 'fin' }.
 import * as THREE from 'three';
-import { charger, normaliser, piloteRenardeau, REPOS } from './commun.js';
+import { charger, normaliser, piloteRiko, REPOS } from './commun.js';
 import { KARTS } from './aventure-kart.js';
 import { voix, dire, sons } from './circuit-sons.js';
 
@@ -20,10 +20,10 @@ export function creerAmis(S) {
 
   async function habiller(a) {
     try {
-      const g = await charger(`/3d/renardeau.glb?perso=${encodeURIComponent(a.p)}&tenue=${encodeURIComponent(a.u)}`);
+      const g = await charger(`/3d/riko.glb?perso=${encodeURIComponent(a.p)}&tenue=${encodeURIComponent(a.u)}`);
       if (!amis.has(a.n) || amis.get(a.n) !== a) return;
       a.corps = normaliser(g.scene, 1.7);
-      a.pilote = piloteRenardeau(g, { fondu: 0.22 });
+      a.pilote = piloteRiko(g, { fondu: 0.22 });
       a.pilote.jouer(REPOS);
       a.groupe.add(a.corps);
     } catch (e) {

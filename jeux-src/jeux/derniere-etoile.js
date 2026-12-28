@@ -2,7 +2,7 @@
 // Jeu — La dernière étoile (logique, après la leçon « Choisir une bonne stratégie »).
 // Jeu de Nim contre la souris : chacun son tour, on prend 1, 2 ou 3 étoiles ; celui qui prend la dernière gagne.
 // Manches 1 et 2 : on essaie, on observe (la souris joue au hasard, sauf à la fin où elle prend tout ce qui reste).
-// Ensuite Renardeau montre la stratégie : laisser 4 étoiles (ou 8) à l'autre. Le code calcule le bon coup à chaque tour.
+// Ensuite Riko montre la stratégie : laisser 4 étoiles (ou 8) à l'autre. Le code calcule le bon coup à chaque tour.
 // Pas de chrono, pas de vies. Les étoiles sont l'objet officiel « etoile » ; le plateau est dessiné en code.
 const MANCHES = 6;
 const ANIMAL = 'la souris';
@@ -26,7 +26,7 @@ export default {
     // Douze petits clous de bordure dorés.
     const clous=[];for(let i=0;i<6;i++)for(let z of [1.84,4.06]){const a=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.025,8),new THREE.MeshBasicMaterial({color:'#f9d984'}));a.position.set(-1.9+i*.76,.108,z);scene.add(a);clous.push(a);}
 
-    // Renardeau à gauche, la souris à droite, tournés vers le plateau
+    // Riko à gauche, la souris à droite, tournés vers le plateau
     renard.groupe.position.set(-1.9, 0, -0.8);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.3;
@@ -170,7 +170,7 @@ export default {
       nouvelleManche();
     };
 
-    /** Après deux manches d'essai, Renardeau montre la stratégie des multiples de 4. */
+    /** Après deux manches d'essai, Riko montre la stratégie des multiples de 4. */
     const expliquer = async () => {
       hud.consigne("L'astuce de Riko");
       poserEtoiles(4);

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Les jeux de Renardeau</title>
+<title>Les jeux de Riko</title>
 <style>
 @font-face { font-family: Baloo2; font-weight: 800; src: url(/polices/Baloo2-ExtraBold.ttf); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
@@ -27,6 +27,10 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; fon
 .gros.bleu { background: #2864B7; box-shadow: 0 8px 0 #183f77; }
 .gros.violet { background: #7754BC; box-shadow: 0 8px 0 #4b3380; }
 .gros.encre { background: #23324A; box-shadow: 0 8px 0 #0f1826; }
+/* le 🔊 des jeux de langues : un petit bouton en haut à droite, pour ne rien cacher du jeu */
+#bas.coin { top: 5px; bottom: auto; left: auto; right: 12px; }
+#bas.coin .gros { flex: none; width: 92px; height: 48px; font-size: 27px; border-radius: 22px; box-shadow: 0 5px 0 #183f77; }
+body.coin #haut { right: 116px; }
 #bas.serre { gap: 8px; }
 #bas.serre .gros { height: 78px; font-size: 38px; border-radius: 22px; }
 #bas.serre .gros.texte { font-size: 22px; }
@@ -46,6 +50,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; fon
   #jauge { top: 108px; left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); font-size: 21px; }
   #bas { left: max(14px, 50% - 500px); right: max(14px, 50% - 500px); }
   #bandeau { font-size: 40px; }
+  #bas.coin { left: auto; right: 12px; }
 }
 @media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
   #question { left: max(14px, 50% - 620px); right: max(14px, 50% - 620px); padding: 10px 22px; font-size: 25px; }

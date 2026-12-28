@@ -186,7 +186,7 @@ export function creerGrand(S) {
     if (toile) return; const R = 8.1, H = 8.4; toile = new THREE.CylinderGeometry(R, R, H, 40, 1, true, Math.PI / 2, Math.PI).translate(0, H / 2, 0); const u = toile.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 3 - 1, COUPE + 0.004 + u.getY(i) * (1 - COUPE - 0.008));
     plancher = new THREE.CylinderGeometry(R + 0.1, R + 0.35, 0.3, 40).translate(0, 0.02, 0); const p = plancher.attributes.position, q = plancher.attributes.uv; for (let i = 0; i < p.count; i++) q.setXY(i, p.getX(i) / 9, 0.01 + (0.5 - p.getZ(i) / R * 0.5) * (COUPE - 0.03));
   }
-  const cherPerso = (id) => { if (!persos.has(id)) persos.set(id, charger(`/3d/renardeau.glb?perso=${id}`).catch(() => null)); return persos.get(id); };
+  const cherPerso = (id) => { if (!persos.has(id)) persos.set(id, charger(`/3d/riko.glb?perso=${id}`).catch(() => null)); return persos.get(id); };
   const lu = (id) => S.donnees.contes.includes(`grand-${id}`);
 
   /** La clairière d'un épisode : le décor, les objets et le personnage du dessin animé. On y découvre l'histoire, le film et la mission. */

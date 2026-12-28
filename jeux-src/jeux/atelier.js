@@ -254,7 +254,7 @@ export default {
     }
 
     // ======================================================================================
-    // Quiz et ordre : des panneaux dans une clairière, Renardeau en bas de l'écran
+    // Quiz et ordre : des panneaux dans une clairière, Riko en bas de l'écran
     api.foret(false);
     api.cadrer({ debout: [[0, 4.2, 11], [0, 3.6, 0]], couche: [[0, 3.6, 12], [0, 3.2, 0]] });
     api.boutons([]);
@@ -263,8 +263,8 @@ export default {
     renard.groupe.scale.setScalar(0.72);
     api.jouer('Wave_One_Hand');
 
-    /** Les places des panneaux : une colonne entre la question (en haut) et Renardeau (en bas). */
-    // plan des panneaux : assez près de la caméra pour qu'aucun ne passe sous l'herbe, derrière Renardeau
+    /** Les places des panneaux : une colonne entre la question (en haut) et Riko (en bas). */
+    // plan des panneaux : assez près de la caméra pour qu'aucun ne passe sous l'herbe, derrière Riko
     const ZP = Math.min(3.6, pieds.z - 0.6);
     const HAUT = 232, BAS = Math.max(HAUT + 300, ecran(pieds.clone().setY(1.75 * 0.72 + 0.1))[1] - 6);
     const places = (nbre, hMax, ecart) => {

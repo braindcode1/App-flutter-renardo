@@ -1,5 +1,5 @@
 // jeux/traverse-renardeau.js
-// Jeu — Traverse avec Renardeau (sécurité, leçon 367 « Traverser la rue avec un adulte »).
+// Jeu — Traverse avec Riko (sécurité, leçon 367 « Traverser la rue avec un adulte »).
 // Au passage piéton, l'enfant choisit les gestes dans l'ordre : s'arrêter, donner la main à l'adulte,
 // regarder à gauche, à droite, encore à gauche, écouter, traverser en marchant. Ensuite, sur l'autre trottoir,
 // on marche côté maisons. Les voitures (objet officiel) arrivent loin et s'arrêtent avant les bandes blanches :
@@ -101,7 +101,7 @@ export default {
       scene.add(voitureA, voitureB);
     } catch (e) { voitureA = voitureB = null; }
 
-    // ---------- Renardeau et l'adulte (Papi Mouton)
+    // ---------- Riko et l'adulte (Papi Mouton)
     const FACE = 0, ROUTE = Math.PI, GAUCHE = Math.PI + 0.8, DROITE = Math.PI - 0.8;
     renard.groupe.position.set(0, 0.12, 4.9);
     renard.groupe.rotation.set(0, ROUTE, 0);
@@ -117,7 +117,7 @@ export default {
       delta = Math.atan2(Math.sin(delta), Math.cos(delta));
       return api.tween(o.rotation, { y: o.rotation.y + delta }, d, 'entreeSortie');
     };
-    /** Ondes bleues autour de la tête de Renardeau (il écoute). */
+    /** Ondes bleues autour de la tête de Riko (il écoute). */
     const ondes = () => {
       const p = renard.groupe.position;
       for (let k = 0; k < 2; k++) {
@@ -272,7 +272,7 @@ export default {
       }
     };
 
-    // Toucher Renardeau fait réentendre la question
+    // Toucher Riko fait réentendre la question
     api.touchable(renard.groupe, () => { if (ouvert && m >= 0 && m < MANCHES.length) { api.dire(MANCHES[m].q); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); } });
 
     api.boutons([]);
@@ -283,7 +283,7 @@ export default {
     api.dire(`Traverse avec Riko ! ${IDEE} Papi Mouton est l'adulte qui t'accompagne.`);
     exposer();
 
-    // Renardeau arrive au bord du trottoir, puis se tourne vers l'enfant
+    // Riko arrive au bord du trottoir, puis se tourne vers l'enfant
     api.jouer('Walking');
     api.tween(renard.groupe.position, { z: 2.0 }, 3, 'lineaire').then(async () => {
       api.jouer('Idle_11');

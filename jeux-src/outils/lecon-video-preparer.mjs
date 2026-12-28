@@ -1,7 +1,7 @@
 // Prépare la vidéo d'une leçon : node jeux-src/outils/lecon-video-preparer.mjs 34
 // Lit tool/lecon-video/<num>/storyboard.json et voix/ (un enregistrement par scène et ses temps mot à mot, donnés par
 // ElevenLabs), puis écrit dans build/lecon-video/<num>/ :
-//   timeline.json : chaque scène à sa place dans la vidéo, ses mots datés et la piste labiale de Renardeau ;
+//   timeline.json : chaque scène à sa place dans la vidéo, ses mots datés et la piste labiale de Riko ;
 //   bande-son.wav : la voix, scène après scène, sur la musique douce de la leçon.
 // La piste labiale suit le format de tool/bouches.py (un caractère par 1/20 s = ouverture × 8 + forme), mais chaque
 // mot garde ses formes de bouche (règles de TalkingHead) réparties sur sa durée exacte, au lieu d'un alignement appris.

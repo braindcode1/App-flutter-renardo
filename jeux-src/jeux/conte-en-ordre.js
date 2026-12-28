@@ -156,7 +156,7 @@ export default {
       return { groupe, cadre, face, ctx: c.getContext('2d'), tex, etape: -1, texte: null, eliminee: false };
     });
 
-    // ---------- personnages : Renardeau et les héros des contes (animaux officiels)
+    // ---------- personnages : Riko et les héros des contes (animaux officiels)
     renard.groupe.position.set(-1.5, 0, 0.6);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.25, 0);
@@ -385,7 +385,7 @@ export default {
       api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, phrase);
     }
 
-    // toucher Renardeau : il lit les tableaux proposés (pour les petits lecteurs)
+    // toucher Riko : il lit les tableaux proposés (pour les petits lecteurs)
     api.touchable(renard.groupe, () => {
       if (!ouvert) return;
       const textes = cartes.filter((ca) => ca.groupe.visible && !ca.eliminee).map((ca) => `${ca.texte[0]} ${ca.texte[1]}`);

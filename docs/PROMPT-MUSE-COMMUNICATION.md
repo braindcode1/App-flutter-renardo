@@ -47,7 +47,7 @@ A2. Les commentaires et les messages (réseaux et avis Google Play)
 - Lis les nouveaux. Classe-les : question, compliment, problème, critique, indésirable.
 - Prépare une réponse courte pour chacun, en vouvoyant les parents, avec le prénom affiché s'il y en a un :
   · Compliment : « Merci beaucoup ! Riko est ravi. Quelle activité votre enfant préfère-t-il ? »
-  · Prix : « L'application s'achète une seule fois : sans abonnement, sans publicité. » Ajoute le lien, sans écrire le prix.
+  · Prix : « L'application comprend un enfant et une classe. Une autre classe ou un autre enfant s'ajoute par un achat unique, et le CM2 offre la 6e. Sans abonnement, sans publicité. » Ajoute le lien, sans écrire le prix.
   · Âge : « Du CP à la 6e, et des livres dès 3 ans avec un adulte. »
   · Internet : « Les leçons et les jeux marchent sans connexion. Les vidéos et les livres se téléchargent une fois. »
   · iPhone : « L'application est sur Android pour le moment. »

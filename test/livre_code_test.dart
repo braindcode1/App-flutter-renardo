@@ -6,17 +6,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/impression.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/paquets.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/fabrication.dart';
-import 'package:renardeau/ecrans/lecture.dart';
-import 'package:renardeau/ecrans/livre_code.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/sons.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/impression.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/paquets.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/fabrication.dart';
+import 'package:riko/ecrans/lecture.dart';
+import 'package:riko/ecrans/livre_code.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/sons.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Le livre du code de la route, et la lecture à l'écran de tous les livres.
@@ -55,7 +55,7 @@ void main() {
   }
 
   Widget cadre(GlobalKey cle, Widget page, [double echelle = 1]) => RepaintBoundary(
-      key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: page));
+      key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (c, w) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(echelle)), child: w!), home: page));
   void ecran(WidgetTester t, Size s) {
     t.view
       ..physicalSize = s

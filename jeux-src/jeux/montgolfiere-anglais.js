@@ -1,7 +1,8 @@
 // Jeu — La montgolfière des phrases (anglais, activité 83) : traduire une petite phrase entière, pas seulement un mot.
 // Une phrase anglaise est jouée (avec une image quand il y en a une) ; trois ballons montent, chacun avec une traduction
 // française. Le bon ballon s'accroche à la montgolfière, qui monte d'un cran. Un mauvais ballon s'envole sans éclater,
-// Renardeau lit la bonne traduction et la phrase est rejouée. 8 phrases pour atteindre les nuages. Jamais de micro.
+// Riko lit la bonne traduction et la phrase est rejouée. 8 phrases pour atteindre les nuages. Jamais de micro.
+import { niveau } from '../langues.js';
 import { outils, partie, prefererFaites, couper } from '../anglais.js';
 import { decorMontgolfiere } from '../decor-langues-studio.js';
 
@@ -65,7 +66,7 @@ export default {
     }
     ballon.position.set(-0.95, DEPART + 1.4, -1.5);
     scene.add(ballon);
-    // Renardeau dans la nacelle : on voit sa tête et ses épaules
+    // Riko dans la nacelle : on voit sa tête et ses épaules
     renard.groupe.scale.setScalar(0.72);
     renard.groupe.position.set(0, 0.43, 0.03);
     renard.groupe.rotation.y = 0.25;
@@ -109,7 +110,9 @@ export default {
       return { g, texte, p, libre: true };
     };
 
-    const cibles = prefererFaites(api, PHRASES, MANCHES);
+    // CP : deux ballons et des phrases courtes ; CM1 et plus : on écoute sans lire ; CM2 et 6e : phrases longues, sans image
+    const niv = niveau(api), mots = (p) => p.en.split(' ').length;
+    const cibles = prefererFaites(api, niv === 1 ? PHRASES.filter((p) => mots(p) <= 2) : niv === 6 ? PHRASES.filter((p) => mots(p) >= 3) : PHRASES, MANCHES);
     let attaches = 0;
 
     const jeu = partie(api, {
@@ -124,14 +127,14 @@ export default {
         const autres=[];
         for(const p of api.melanger(PHRASES.filter(p=>p.groupe!==cible.groupe&&p.fr!==cible.fr))){
           if(!autres.some(q=>q.groupe===p.groupe||q.fr===p.fr)) autres.push(p);
-          if(autres.length===2)break;
+          if(autres.length===(niv===1?1:2))break;
         }
         ballons = api.melanger([cible, ...autres]).map(fabriquer);
         if (cible.image) tableau.userData.montrer(cible.image, cible.en);
-        tableau.visible = !!cible.image;
+        tableau.visible = !!cible.image && niv < 5;
         // les ballons montent lentement, puis attendent l'enfant (pas de chronomètre)
         await Promise.all(ballons.map((b, i) => api.tween(b.g.position, { y: vue.y - 0.85 + (i % 2) * 0.25 }, 2.2 + i * 0.2, 'sortie')));
-        return { consigne: `Écoute : ${cible.en}`, ecoute: () => k.ecouter(cible.en) };
+        return { consigne: niv >= 4 ? 'Écoute bien la phrase anglaise !' : `Écoute : ${cible.en}`, ecoute: () => k.ecouter(cible.en) };
       },
       verifier: (i) => (ballons[i].p === cible
         ? { juste: true, fini: true }

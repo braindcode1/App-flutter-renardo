@@ -71,7 +71,7 @@ class DosNoel extends StatelessWidget {
                 width: 128,
                 height: 128,
                 decoration: BoxDecoration(shape: BoxShape.circle, color: _rouge, border: Border.all(color: _blanc, width: 8)),
-                child: Padding(padding: const EdgeInsets.all(14), child: Image.asset('assets/renardeau/renardeau-tete.webp', fit: BoxFit.contain)),
+                child: Padding(padding: const EdgeInsets.all(14), child: Image.asset('assets/riko/riko-tete.webp', fit: BoxFit.contain)),
               ),
             ),
             if (texte != null)

@@ -183,7 +183,7 @@ export default {
       return { g, r: bx.getSize(new THREE.Vector3()).y / 2 };
     };
 
-    // ---------- Renardeau à droite du bassin, tourné vers lui
+    // ---------- Riko à droite du bassin, tourné vers lui
     renard.groupe.position.set(1.6, 0, 0.9);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.y = -0.35;

@@ -1,4 +1,4 @@
-# Géographie avec Renardeau — programme, cours et jeux
+# Géographie avec Riko — programme, cours et jeux
 
 ## Source officielle
 Programme d'histoire-géographie du cycle 2, annexe 3 de l'arrêté du 22 avril 2026 (BO n° 22 du 28 mai 2026),
@@ -41,7 +41,7 @@ erreur présentée comme vraie. Les images générées (Lovable) servent seuleme
 ## Cours et jeux imaginés pour la suite (non réalisés)
 | Classe | Cours | Jeu 3D | Images et décors |
 | --- | --- | --- | --- |
-| CP, thème 1 | Le plan de ma classe ; mon trajet jusqu'à l'école | « Le plan de la classe » : poser les meubles sur un plan vu de dessus ; « Le chemin de l'école » : guider Renardeau avec gauche / droite / devant | salle de classe, cour, rue (à dessiner en code) |
+| CP, thème 1 | Le plan de ma classe ; mon trajet jusqu'à l'école | « Le plan de la classe » : poser les meubles sur un plan vu de dessus ; « Le chemin de l'école » : guider Riko avec gauche / droite / devant | salle de classe, cour, rue (à dessiner en code) |
 | CP, thème 2 | Du globe au planisphère ; nord, sud, est, ouest | « La boussole » : faire tourner le globe vers le nord, le sud… ; « Déplie la Terre » : le globe s'ouvre en planisphère | — (globe du jeu) |
 | CE1, thème 1 | Les grandes villes du monde ; ville ou village ? | « Les lumières de la Terre » : retrouver une ville très peuplée par continent | vues de ville et de village |
 | CE1, thème 2 | Chaud, tempéré, froid ; forêt, prairie, désert ; montagne, plaine, plateau, vallée ; fleuve ou rivière | « La valise » : choisir les habits selon la zone climatique ; « Le relief » : modeler montagne, plaine, plateau et vallée ; « Au fil du fleuve » : descendre l'Amazone, le Nil, le Mississippi | forêt tropicale, savane, désert froid, cinq massifs (Andes, Alpes, Atlas, Himalaya, Rocheuses) |

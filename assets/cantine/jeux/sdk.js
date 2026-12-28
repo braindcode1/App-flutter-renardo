@@ -122,7 +122,7 @@
   var Hote = {
     dire: function (type, donnees) {
       var m = Object.assign({ source: 'feu-game', type: type }, donnees || {});
-      try { if (window.Renardeau) window.Renardeau.postMessage(JSON.stringify(m)); } catch (e) {}
+      try { if (window.Riko) window.Riko.postMessage(JSON.stringify(m)); } catch (e) {}
     },
     debut: function () {}, fin: function () { return Promise.resolve(null); } // rien ne quitte le téléphone
   };

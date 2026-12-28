@@ -1,7 +1,7 @@
 // Jeu — Les trois caisses (CE1, ouvert par l'activité 107 « Noms, verbes, adjectifs »).
-// Renardeau tient un étal de marché. Une étiquette-mot glisse sur la planche, Renardeau la lit ; l'enfant la range
+// Riko tient un étal de marché. Une étiquette-mot glisse sur la planche, Riko la lit ; l'enfant la range
 // dans la caisse des noms (orange, une boîte officielle), des verbes (verte, une flèche dessinée) ou des adjectifs
-// (bleue, une étoile officielle). Erreur : l'étiquette revient et Renardeau donne une phrase-test. Pas de chrono.
+// (bleue, une étoile officielle). Erreur : l'étiquette revient et Riko donne une phrase-test. Pas de chrono.
 // Mots tirés des leçons 103 à 108 ; images /images/fr-<nom>.webp montrées seulement avec leur nom.
 import { decorMarche } from '../decor-langues-studio.js';
 import { CHARTE, outils, partie, rebondir, majuscule } from './francais.js';
@@ -56,7 +56,7 @@ export default {
     scene.fog = null;
     api.cadrer({ debout: [[0, 4.3, 9.3], [0, 2.45, 0]], couche: [[0, 4.2, 12], [0, 2.5, 0]] });
 
-    // ---------- le marché : pavés, étal (planches et toile rayée), Renardeau derrière
+    // ---------- le marché : pavés, étal (planches et toile rayée), Riko derrière
     o.sol(60, 60, '#E9D7B4');
     const etal = new THREE.Group();
     const comptoir = o.boite(5.6, 0.14, 1.1, '#A06A38');

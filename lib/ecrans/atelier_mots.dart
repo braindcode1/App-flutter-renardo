@@ -444,7 +444,7 @@ class _EcranPartieMotsState extends State<EcranPartieMots> {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 460),
             child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Renardeau(reussies * 2 >= n ? 'applaudit' : 'lecture', hauteur: 190, perso: 'riko'),
+              Riko(reussies * 2 >= n ? 'applaudit' : 'lecture', hauteur: 190, perso: 'riko'),
               const SizedBox(height: 10),
               Text(reussies == n ? 'Tout juste\u00a0!' : 'Bien joué\u00a0!', style: Theme.of(context).textTheme.headlineLarge),
               const SizedBox(height: 6),

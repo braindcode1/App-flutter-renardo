@@ -41,7 +41,7 @@ def image(chemin, cote, fond=None):
     return 'file://' + sortie
 
 
-riko = lambda pose, cote=520: image(f'assets/renardeau/renardeau-{pose}.webp', cote)
+riko = lambda pose, cote=520: image(f'assets/riko/riko-{pose}.webp', cote)
 photo = lambda j, cote=560: image(j['image'], cote, 'jpg')
 recto_verso = lambda j: 'recto verso' in j['etapes'][0]
 

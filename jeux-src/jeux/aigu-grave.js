@@ -1,6 +1,6 @@
 // jeux/aigu-grave.js
 // Jeu — Aigu ou grave ? (arts, éducation musicale : leçon 268 « Son aigu, son grave »).
-// Renardeau fait entendre un petit motif de trois notes, fabriqué par WebAudio. Il n'y a aucun fichier son.
+// Riko fait entendre un petit motif de trois notes, fabriqué par WebAudio. Il n'y a aucun fichier son.
 // L'enfant dit si le son est aigu ou grave, ou bien fort ou doux.
 // Une haute « échelle des sons » est dessinée en code, comme un xylophone debout : les barres longues en bas pour le
 // grave, les barres courtes en haut pour l'aigu. Après chaque réponse, une étoile montre la hauteur du son.
@@ -176,7 +176,7 @@ export default {
     etoile.scale.setScalar(0.01);
     scene.add(etoile);
 
-    // ---------- Renardeau et ses compagnons
+    // ---------- Riko et ses compagnons
     renard.groupe.position.set(-0.3, 0, 1.4);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

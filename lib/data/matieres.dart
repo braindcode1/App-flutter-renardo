@@ -6,12 +6,12 @@ import 'contenu.dart';
 /// La clé de sol (assets/fonts/Musique.ttf, un seul dessin tiré de Noto Music, licence OFL).
 const cleDeSol = IconData(0xE001, fontFamily: 'Musique');
 
-/// Une matière de l'application : un groupe de chapitres que Renardeau présente sur l'accueil.
+/// Une matière de l'application : un groupe de chapitres que Riko présente sur l'accueil.
 class Matiere {
   const Matiere({required this.id, required this.court, required this.titre, required this.accroche, required this.presentation, required this.couleur, required this.clair, required this.pose, required this.icone, this.regroupe = const {}});
   final String id, court, titre, accroche, pose;
 
-  /// Ce que dit Renardeau quand il présente la matière (enregistré : `presente-<id>` dans assets/voix/).
+  /// Ce que dit Riko quand il présente la matière (enregistré : `presente-<id>` dans assets/voix/).
   final String presentation;
   final Color couleur, clair;
   final IconData icone;
@@ -35,7 +35,7 @@ class Matiere {
   }
 }
 
-/// Les matières, dans l'ordre où Renardeau les présente (l'I.A. en dernier : ses cours sont pour la sixième).
+/// Les matières, dans l'ordre où Riko les présente (l'I.A. en dernier : ses cours sont pour la sixième).
 const matieres = <Matiere>[
   Matiere(
     id: 'monde',

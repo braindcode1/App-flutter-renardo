@@ -23,7 +23,7 @@ export default {
     api.cadrer({ debout: [[0, 5.2, 10.5], [0, 2.1, 0.4]], couche: [[0, 3.6, 8.4], [0, 1.2, 0.6]] });
     renard.groupe.position.set(-1.0, 0, 0.2);
     api.jouer('Talk_with_Hands_Open');
-    // la souris, compagne de Renardeau : elle réagit aux réponses
+    // la souris, compagne de Riko : elle réagit aux réponses
     const ami = await api.animal('souris', { taille: 0.9, position: [-2.45, 0, 0.9], tourne: 0.4 });
 
     // le tapis de rangement, dessiné en code (violet, bord or, quatre cases crème)
@@ -39,7 +39,7 @@ export default {
     plat(4.72, 1.54, '#7754BC', 0.035);
     const cases = XS.map((x,i) => { const c = plat(1.04, 1.2, '#FFF8EC', 0.05); c.position.x = x;
       enseigne(THREE,scene,String(i+1),x,.18,Z+.68,.30,.15,'#504579');return c; });
-    // la machine qui range : une boîte avec une lampe et une antenne, à côté de Renardeau
+    // la machine qui range : une boîte avec une lampe et une antenne, à côté de Riko
     const machine = new THREE.Group();
     const boite = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.5, 1), new THREE.MeshStandardMaterial({ color: '#2864B7',roughness:.42,metalness:.16 }));
     boite.position.y = 0.75; boite.castShadow = true;

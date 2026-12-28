@@ -1,8 +1,9 @@
+import { niveau, direEs, boutonEcoute, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/numeros-estrellas.js
 // Jeu — Los números : les nombres de 1 à 10 en espagnol (après la leçon 179 « Les nombres de 1 à 10 »).
 // Le mot espagnol est écrit au tableau (« tres »), avec sa prononciation à la française (« tréss »).
-// Renardeau la lit : sa voix est française, donc il lit la prononciation et pas le mot espagnol.
+// Riko la lit : sa voix est française, donc il lit la prononciation et pas le mot espagnol.
 // L'enfant touche le tas qui a autant d'étoiles. Les étoiles sont rangées comme un cadre à dix cases :
 // cinq en haut, cinq en bas. Huit manches, pas de chrono, pas de vies. Une erreur est toujours expliquée.
 // Les étoiles sont l'objet officiel « etoile ». Les panneaux, le mur et le tableau sont des formes simples.
@@ -151,14 +152,25 @@ export default {
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     api.boutons([]);
 
+    // CP : de 1 à 5 et deux tas ; CE1 : tas bien différents ; CM1 : nombres voisins ; CM2 : on écoute sans lire ;
+    // 6e : une manche sur deux, une petite addition dite en espagnol.
+    const niv = niveau(api), NT = niv === 1 ? 2 : 3, sansLire = niv >= 5;
+    rangees.forEach((r, k) => { r.g.visible = k < NT; });
+    const somme = (m) => { const n = tirage[m].n; return niv === 6 && m % 2 === 1 && n > 1 ? [NOMBRES[Math.floor(n / 2) - 1], NOMBRES[Math.ceil(n / 2) - 1]] : null; };
+    const direNombre = () => {
+      const s = somme(manche);
+      if (!s) { direEs(api, tirage[manche].mot); return; }
+      const tour = manche;
+      direEs(api, s[0].mot);
+      api.apres(1.5, () => { if (ouvert && manche === tour) direEs(api, s[1].mot); });
+    };
     // Toujours rencontrer les bornes 1 et 10 ; six autres nombres différents par partie.
-    const tirage=api.melanger([NOMBRES[0],NOMBRES[9],...api.melanger(NOMBRES.slice(1,9)).slice(0,MANCHES-2)]);
+    const tirage=niv === 1 ? [...api.melanger(NOMBRES.slice(0, 5)), ...api.melanger(NOMBRES.slice(0, 5)).slice(0, 3)] : api.melanger([NOMBRES[0],NOMBRES[9],...api.melanger(NOMBRES.slice(1,9)).slice(0,MANCHES-2)]);
     let manche = -1, juste = 0, ouvert = false, bon = -1, temps = 0;
 
     const reDire = () => {
       if (!ouvert) return;
-      const q = tirage[manche];
-      api.dire(`Trouve ${q.dit}. Touche le tas qui a ce nombre d'étoiles.`);
+      direNombre();
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
     };
     api.touchable(renard.groupe, reDire);
@@ -167,7 +179,7 @@ export default {
     const exposer = () => {
       window[CLE] = {
         ouvert, bon, manche, total: MANCHES, nombre:tirage[manche]?.n??0,
-        points: rangees.map((r) => {
+        points: rangees.slice(0, NT).map((r) => {
           const v = new THREE.Vector3(0, r.y, 0.1).project(camera);
           return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
         }),
@@ -175,6 +187,7 @@ export default {
     };
 
     const finir = () => {
+      api.boutons([]);
       hud.question(null);
       hud.consigne('');
       ecrire('¡Bravo!', 'uno → diez');
@@ -190,29 +203,33 @@ export default {
       if (manche >= MANCHES) return finir();
       const q = tirage[manche];
       // On met deux autres tas proches du bon nombre : il faut vraiment compter.
-      const autres = api.melanger(NOMBRES.filter((x) => x.n !== q.n && Math.abs(x.n - q.n) <= 3)).slice(0, 2);
+      const autres = api.melanger(NOMBRES.filter((x) => { const e = Math.abs(x.n - q.n); return niv === 1 ? e > 0 && x.n <= 5 : niv === 2 ? e >= 2 : e > 0 && e <= (niv >= 4 ? 2 : 3); })).slice(0, NT - 1);
       const choix = api.melanger([q, ...autres]);
       rangees.forEach((r, k) => {
+        if (k >= NT) return;
         r.panMat.color.set('#FFF8EC');
         r.bordMat.color.set(r.couleur);
         poserTas(r, choix[k].n);
       });
       bon = choix.indexOf(q);
-      ecrire(q.mot, `on dit : ${q.dit}`);
+      const s = somme(manche);
+      ecrire(s ? s.map((x) => x.mot).join(' + ') : sansLire ? '🔊 ¿ ?' : q.mot, s ? '= ?' : sansLire ? 'écoute bien' : niv >= 3 ? '' : `on dit : ${q.dit}`);
+      api.boutons(boutonEcoute(reDire));
       api.tween(tableau.scale, { x: 1.12, y: 1.12 }, 0.15, 'sortie').then(() => api.tween(tableau.scale, { x: 1, y: 1 }, 0.35, 'rebond'));
       hud.question(null);
-      hud.consigne(`Manche ${manche + 1} / ${MANCHES} — « ${q.mot} » : touche le bon tas`);
-      api.dire(`Trouve ${q.dit}. Touche le tas qui a ce nombre d'étoiles.`);
+      hud.consigne(`Manche ${manche + 1} / ${MANCHES} — ${s ? 'compte en espagnol' : sansLire ? 'écoute le nombre' : `« ${q.mot} »`} : touche le bon tas`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.apres(0.8, () => { ouvert = true; exposer(); });
+      api.apres(0.8, () => { ouvert = true; exposer(); direNombre(); });
     };
 
     const choisir = (k) => {
-      if (!ouvert || k < 0) return;
+      if (!ouvert || k < 0 || k >= NT) return;
       ouvert = false;
       exposer();
       const q = tirage[manche];
       const r = rangees[bon];
+      ecrire(q.mot, `= ${q.n}`);
+      direEs(api, q.mot, APRES);
       hud.temps((manche + 1) / MANCHES);
       r.bordMat.color.set('#F2B33D');
       api.tween(r.g.position, { z: 0.45 }, 0.2, 'sortie').then(() => api.tween(r.g.position, { z: 0 }, 0.45, 'rebond'));
@@ -244,7 +261,8 @@ export default {
     hud.temps(0);
     hud.score(0);
     ecrire('¡Hola!', 'uno, dos, tres…');
-    rangees.forEach((r, k) => poserTas(r, k + 1));
+    rangees.forEach((r, k) => { if (k < NT) poserTas(r, k + 1); });
+    ['uno', 'dos', 'tres'].slice(0, NT).forEach((mot, k) => direEs(api, mot, 4 + k * 1.3));
     exposer();
     api.dire(IDEE_DITE);
     api.apres(9, nouvelle);

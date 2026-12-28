@@ -318,7 +318,7 @@ export default {
       api.etinceler(velo.localToWorld(new THREE.Vector3(...POINTS[id])));
     };
 
-    // ---------- Renardeau, moniteur de la piste, et un petit poussin
+    // ---------- Riko, moniteur de la piste, et un petit poussin
     renard.groupe.position.set(-1.6, 0, -1.6);
     renard.groupe.rotation.set(0, 0.35, 0);
     renard.groupe.scale.setScalar(0.95);

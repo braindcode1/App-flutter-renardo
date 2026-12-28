@@ -1,5 +1,5 @@
-// « Riko et les six éléments » : le grand monde de l'application. L'enfant dirige Renardeau (modèle officiel
-// assets/3d/renardeau.glb, jamais modifié) dans la forêt de l'Arbre-Livre et cinq mondes. Pilotée par
+// « Riko et les six éléments » : le grand monde de l'application. L'enfant dirige Riko (modèle officiel
+// assets/3d/riko.glb, jamais modifié) dans la forêt de l'Arbre-Livre et cinq mondes. Pilotée par
 // lib/ecrans/aventure.dart ; les lieux viennent de aventure-plan.js, le décor de aventure-decor.js.
 //
 // Commandes (Flutter → page) : window.aventure.maj(donnees), .son(actif), .pause(oui).
@@ -9,12 +9,12 @@
 //     sac: { pieces, depense (étoiles dépensées), karts, kart, artefacts, coupes, vu, piste: { r, theme, poses } },
 //     mondes: { terre: { faites, total, villages: [{ id, nom, modele, animal, couleur, faites, total,
 //       pierres: [{ num, titre, metal|null, guide }], jeu: { id, titre } | null }], questions: [{ lecon, q, phrase, vrai }] } } }
-// Messages (page → Flutter, canal « Renardeau ») : pret, monde { id }, pierre { num }, jeu { id }, maison, atelier { monde },
+// Messages (page → Flutter, canal « Riko ») : pret, monde { id }, pierre { num }, jeu { id }, maison, atelier { monde },
 //   reponse { lecon, question, juste }, ami { id }, eclat { id }, enigme { id }, cristal { id }, sac { sac }, erreur { message }.
 import { CHEFS } from './aventure-vilains.js';
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
-import { envoyer, charger, normaliser, creerRendu, piloteRenardeau, boucleImages, animateur, creerAnimateur, ombreDouce, REPOS } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, piloteRiko, boucleImages, animateur, creerAnimateur, ombreDouce, REPOS } from './commun.js';
 import { planifier, pierresDuVillage, graine, melanger, EPREUVES, MELANGES, ELEMENTS } from './aventure-plan.js';
 import * as D from './aventure-decor.js';
 import * as M from './aventure-matieres.js';
@@ -264,7 +264,7 @@ async function quai(plan) {
   const e = plan.monde, ilot = plan.ilots.find((i) => i.type === 'papier'), a = donnees.papier.includes(e), [nom, titre] = PAPIER[e];
   tresor(plan, ilot, `${e}-tresor2`);
   let v;
-  if (e === 'terre') v = (await modele('circuit/kart-renardeau', 2.4, true))?.objet; else if (e === 'feu') v = (await modele('objets-anim/train', 1.7))?.objet; else v = D.VEHICULES[e]();
+  if (e === 'terre') v = (await modele('circuit/kart-riko', 2.4, true))?.objet; else if (e === 'feu') v = (await modele('objets-anim/train', 1.7))?.objet; else v = D.VEHICULES[e]();
   if (!v || monde.plan !== plan) return;
   const dir = [ilot.x - ilot.quai[0], ilot.z - ilot.quai[1]], l = Math.hypot(...dir), cap = Math.atan2(dir[0], dir[1]);
   const lieu = (s) => [ilot.quai[0] + dir[0] * s / l, ilot.quai[1] + dir[1] * s / l], bord = [3.1, l - ilot.rayon + 0.4], yv = e === 'eau' ? plan.mer + 0.1 : plan.base;
@@ -543,7 +543,7 @@ function texte(titre, sous, couleur) {
   const m = new THREE.CanvasTexture(c); m.colorSpace = THREE.SRGBColorSpace; const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: m, transparent: true, fog: false })); s.scale.set(5.4, 1.69, 1); return s;
 }
 
-// ---------------------------------------------------------------- Renardeau et la caméra
+// ---------------------------------------------------------------- Riko et la caméra
 
 function geste(nom) { pilote.jouer(nom, { boucle: false }); joueur.geste = 1.1; }
 const regarder = (o) => { joueur.cap = Math.atan2(o.x - joueur.x, o.z - joueur.z); };
@@ -562,7 +562,7 @@ function conduire(dt, force, mx, my) {
   if (!kart.vehicule || kart.vehicule.ch) sons.moteur(joueur.vitesse, { pousse: but > joueur.vitesse + 0.3, herbe: !route, derape: Math.abs(kart.penche) > 0.6 && joueur.vitesse > 6 });
   if (joueur.vitesse > 3 && (kart.roule += dt) > 0.09) { kart.roule = 0; const c = kart.etoile > 0 ? ['#ff6b6b', '#ffe35c', '#7fe08a', '#5cb8ff', '#b48cff'][Math.floor(temps * 12) % 5] : kart.turbo > 0 ? '#ffb02e' : D.STYLES[monde.plan.monde].chemin; if (route ? kart.turbo > 0 || kart.etoile > 0 || Math.abs(kart.penche) > 0.45 : true) eclabousser(joueur.x - Math.sin(joueur.cap) * 1.2, joueur.y + 0.25, joueur.z - Math.cos(joueur.cap) * 1.2, c, 5); }
 }
-async function prendreKart(id = donnees.kart || 'renardeau') {
+async function prendreKart(id = donnees.kart || 'riko') {
   const w = VEHICULES.find((x) => x.id === id), k = w || K.KARTS.find((x) => x.id === id) || K.KARTS[0]; if (w) k.fichier = `vehicule:${w.id}`;
   if (kart.fichier !== k.fichier) {
     const m = w ? { objet: creerVehicule(w.id), anim: null } : (await modele(k.fichier, 2.7, true)) || (await modele(K.KARTS[0].fichier, 2.7, true)); if (!m) return;
@@ -699,7 +699,7 @@ function garage() {
       b.onclick = () => { if (n > 2) return; if (payer(e.prix[n])) { donnees[id] = n + 1; garder(); dit(`${e.nom} : niveau ${n + 1} !`); dessiner(); } }; l.append(b);
     }
     for (const k of K.KARTS) {
-      const a = k.prix === 0 || donnees.karts.includes(k.id), ici = (donnees.kart || 'renardeau') === k.id, n = donnees.moteurs[k.id] || 0, b = document.createElement('div'); b.className = `kart ${ici ? 'ici' : a ? '' : 'ferme'}`;
+      const a = k.prix === 0 || donnees.karts.includes(k.id), ici = (donnees.kart || 'riko') === k.id, n = donnees.moteurs[k.id] || 0, b = document.createElement('div'); b.className = `kart ${ici ? 'ici' : a ? '' : 'ferme'}`;
       b.innerHTML = `<img src="/aventure/kart-${k.id}.webp" alt=""><span><b>${k.nom}</b><i><u style="width:${Math.min(100, (K.vitesseDe(k, n) - 9) * 14.5)}%"></u></i><small>${K.chevaux(k, n)} chevaux</small></span><p><button class="prendre">${ici ? 'choisi' : a ? 'prendre' : `${k.prix} pièces`}</button>${a && n < 3 ? `<button class="moteur">+${K.MOTEUR.ch} ch · ${K.MOTEUR.prix[n]} ●</button>` : a ? '<small>moteur au maximum</small>' : ''}</p>`;
       b.querySelector('.prendre').onclick = () => { if (!a) { if (!payer(k.prix)) return; donnees.karts.push(k.id); dit(`${k.nom} est à toi !`); } else sons.piece(); donnees.kart = k.id; garder(); dessiner(); if (kart.actif) void prendreKart(); };
       const m = b.querySelector('.moteur'); if (m) m.onclick = () => { if (!payer(K.MOTEUR.prix[n])) return; donnees.moteurs[k.id] = n + 1; garder(); dit(`Moteur renforcé : ${K.chevaux(k, n + 1)} chevaux !`); dessiner(); if (kart.actif && kart.id === k.id) void prendreKart(); };
@@ -1009,7 +1009,7 @@ let prete = false;
 window.aventure = {
   /** Les données de l'enfant. La première fois : le monde se construit. Ensuite (retour d'une leçon) : il se met à jour. */
   async maj(d) {
-    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, devoirs: 0, missions: [], tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
+    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'riko', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, devoirs: 0, missions: [], tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
     if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto', 'devoirs', 'missions', 'position']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
     if (!avant) reglages.lire(d.reglages); const recu = rangerCadeaux(); missions?.choisir();
     if (!demarre) { demarre = true; const { ouverture, lieu } = d; await construire(lieu ? 'grand' : donnees.monde || 'arbre', true); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); prete = true;
@@ -1051,7 +1051,7 @@ async function demarrer() {
   ambiance = new THREE.HemisphereLight('#ffffff', '#7a8a5a', 0.95); soleil = new THREE.DirectionalLight('#ffffff', 3.1); soleil.castShadow = true; soleil.shadow.mapSize.set(1024, 1024); Object.assign(soleil.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 60 }); soleil.shadow.bias = -0.0006; soleil.shadow.normalBias = 0.05;
   scene.add(ambiance, soleil, soleil.target);
   await document.fonts?.load('800 40px Baloo2').catch(() => {});
-  const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
+  const g = await charger('/3d/riko.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRiko(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
   const S = {
     asseoir, pres: (n) => { const a = amis.liste().find((x) => x.n === n); if (!a || a.monde !== monde.id) return; for (let k = 0; k < 16; k++) { const t = k * Math.PI / 4, r = 2.4 + Math.floor(k / 8) * 1.6, x = a.x + Math.sin(t) * r, z = a.z + Math.cos(t) * r; if (auSec(x, z) && !monde.murs.some(([mx, mz, mr]) => Math.hypot(mx - x, mz - z) < mr + 0.6)) { window.aventure.placer(x, z, Math.atan2(a.x - x, a.z - z)); return; } } }, lacher: () => { lacherManche(); touches.clear(); }, get amis() { return amis; }, get reglages() { return reglages; },
     D, animer, sons, retirer, quitterKart, get missions() { return missions; }, get cinema() { return cinema; }, get tuto() { return tuto; },
@@ -1059,7 +1059,7 @@ async function demarrer() {
     recadrer: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; cam.cible.set(joueur.x, joueur.y + 1.45, joueur.z); camera.position.set(joueur.x + Math.sin(cam.lacet) * 8, joueur.y + 4, joueur.z + Math.cos(cam.lacet) * 8); },
     menage: () => { acteurs = acteurs.filter((a) => { let q = a.objet; while (q.parent) q = q.parent; return q === scene || equipe.some((e) => e.objet === a.objet); }); }, panneau: D.panneau, couleur: (e) => D.COULEURS[e] || '#e8731a',
     get monde() { return monde; }, get donnees() { return donnees; }, get jeu() { return jeu; }, repeindre: D.repeindre, parure: D.parure, etoile: () => modeleEtoile && cloner(modeleEtoile), lacet: () => cam.lacet, regarde: () => cam.libre > 0, equipe: () => equipe, parleAvec: () => parle, ecureuil: () => { const o = monde.objets.find((x) => x.type === 'ami'); if (o) eclabousser(o.x, sol(o.x, o.z) + 2, o.z, '#ffd84a', 30); }, occupe: () => parle || transition, parle: (o) => { parle = o; majInterface(); }, transition: (o) => { transition = o; },
-    modeleRenardeau: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
+    modeleRiko: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
     derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
   Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'grand' ? 'dans le Grand Monde' : id === 'harmonie' ? "dans le jardin de l'Amour" : D_NOM(id).replace('Le', 'dans le')) }); reglages = creerReglages(S); amis = creerAmis(S); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); S.guide = guide = creerGuide(S); missions = creerMissions(S); grand = creerGrand(S); gourmand = creerGourmand(S); pouvoirs = creerEpreuvesPouvoirs(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };

@@ -4,19 +4,19 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/ecole.dart';
-import 'package:renardeau/data/matieres.dart' as app;
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/ecole.dart';
-import 'package:renardeau/ecrans/livre.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/circuit.dart';
-import 'package:renardeau/jeux/serveur.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/ecole.dart';
+import 'package:riko/data/matieres.dart' as app;
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/ecole.dart';
+import 'package:riko/ecrans/livre.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/circuit.dart';
+import 'package:riko/jeux/serveur.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 late Contenu contenu;
@@ -92,7 +92,7 @@ void main() {
       expect(contenu.salles.fold(0, (n, s) => n + s.activites.length), contenu.activites.length);
       for (final m in contenu.matieres) {
         expect(m.presentation, isNotEmpty, reason: m.id);
-        expect(File('assets/renardeau/renardeau-${m.pose}.webp').existsSync(), isTrue, reason: m.pose);
+        expect(File('assets/riko/riko-${m.pose}.webp').existsSync(), isTrue, reason: m.pose);
         expect(m.modele, anyOf('salle-${m.id}', 'salle-libre'), reason: m.id);
         expect(File('assets/3d/carte/${m.modele}.glb').existsSync(), isTrue, reason: m.modele);
       }
@@ -164,7 +164,7 @@ void main() {
       expect(ServeurJeux.fichier('/carte'), 'assets/jeux/carte.html');
       expect(ServeurJeux.fichier('/scene-carte.bundle.js'), 'assets/jeux/scene-carte.bundle.js');
       expect(ServeurJeux.fichier('/3d/carte/salle-ia.glb'), 'assets/3d/carte/salle-ia.glb');
-      expect(ServeurJeux.fichier('/3d/carte/../renardeau.glb'), isNull);
+      expect(ServeurJeux.fichier('/3d/carte/../riko.glb'), isNull);
       expect(File('assets/jeux/scene-carte.bundle.js').existsSync(), isTrue);
       expect(File('pubspec.yaml').readAsStringSync(), contains('- assets/3d/carte/'));
     });
@@ -228,7 +228,7 @@ void main() {
       expect(find.byType(EcranActivite), findsOneWidget);
     });
 
-    test('Renardeau présente l\'école et chaque classe avec sa voix enregistrée, jamais celle du téléphone', () {
+    test('Riko présente l\'école et chaque classe avec sa voix enregistrée, jamais celle du téléphone', () {
       final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
       final bouches = jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>;
       final phrases = {...phrasesEcole, for (final s in contenu.salles) 'salle-${s.id}': s.matiere.presentation};
@@ -242,7 +242,7 @@ void main() {
       }
     });
 
-    testWidgets('la première fois Renardeau accueille, puis le drapeau lance la visite de toutes les classes', (t) async {
+    testWidgets('la première fois Riko accueille, puis le drapeau lance la visite de toutes les classes', (t) async {
       telephone(t);
       final p = await progresAvec({});
       Widget ecole(bool visible) => MaterialApp(home: Scaffold(body: MonEcole(contenu: contenu, progres: p, visible: visible)));

@@ -15,7 +15,7 @@ SITE = 'https://renardeau-aventure-apprend.lovable.app'
 
 def releve(j):
     # le site refuse le nom de programme par défaut de Python
-    with urllib.request.urlopen(urllib.request.Request(SITE + j['tuto']['video'], headers={'User-Agent': 'Renardeau'}), timeout=60) as r:
+    with urllib.request.urlopen(urllib.request.Request(SITE + j['tuto']['video'], headers={'User-Agent': 'Riko'}), timeout=60) as r:
         o = r.read()
     if o[4:8] != b'ftyp':
         raise SystemExit(f"{j['id']} : ce n'est pas une vidéo")

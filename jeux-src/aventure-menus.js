@@ -161,8 +161,8 @@ export function creerMenus(S) {
 
   // ---------------------------------------------------------------- l'arbre généalogique : chaque portrait à sa place, puis le quiz de la famille
   function arbre() {
-    ouvrir("L'arbre de la famille", 'Touche un portrait, puis sa place dans l\'arbre', 'genealogie'); let main = null; const places = new Set(['renardeau']), a = el('div', 'arbre'), reserve = el('div', 'portraits'), rang = ['L\'arrière-grand-mère', 'Les grands-parents', 'Les parents, l\'oncle et la tante', 'Les enfants'];
-    const img = (id) => { const i = el('img'); i.src = id === 'renardeau' ? '/renardeau/renardeau-tete.webp' : `/aventure/fam-${id}.webp`; i.alt = membre(id).nom; return i; };
+    ouvrir("L'arbre de la famille", 'Touche un portrait, puis sa place dans l\'arbre', 'genealogie'); let main = null; const places = new Set(['riko']), a = el('div', 'arbre'), reserve = el('div', 'portraits'), rang = ['L\'arrière-grand-mère', 'Les grands-parents', 'Les parents, l\'oncle et la tante', 'Les enfants'];
+    const img = (id) => { const i = el('img'); i.src = id === 'riko' ? '/riko/riko-tete.webp' : `/aventure/fam-${id}.webp`; i.alt = membre(id).nom; return i; };
     const dessiner = () => {
       a.replaceChildren(); rang.forEach((r, g) => { a.append(el('h2', '', r)); const l = el('div', 'rang'); for (const m of FAMILLE.filter((x) => x.g === g)) { const b = el('button', places.has(m.id) ? 'mis' : ''); b.dataset.id = m.id; if (places.has(m.id)) b.append(img(m.id), el('small', '', m.nom)); else b.append(el('i', '', '?'), el('small', '', m.role.replace(/^l'|^la |^le /, ''))); b.onclick = () => poser(m.id); l.append(b); } a.append(l); });
       reserve.replaceChildren(...FAMILLE.filter((m) => !places.has(m.id)).sort((x, y) => (x.id < y.id ? -1 : 1)).map((m) => { const b = el('button', main === m.id ? 'ici' : ''); b.dataset.p = m.id; b.append(img(m.id), el('small', '', m.nom)); b.onclick = () => { main = m.id; sons.clic(); $('#fsous').textContent = `${m.nom} : « ${m.mot} »`; dessiner(); }; return b; }));

@@ -86,7 +86,7 @@ export default {
     axe.add(trait);
     scene.add(axe);
 
-    // ---------- Renardeau et un poussin compagnon, sous le miroir
+    // ---------- Riko et un poussin compagnon, sous le miroir
     renard.groupe.position.set(0.3, 0, 2.5);
     renard.groupe.scale.setScalar(0.8);
     const ami = await api.animal('poussin', { taille: 0.5, position: [-1.0, 0, 2.4], tourne: 0.3 });

@@ -19,7 +19,7 @@ import '../widgets/carte_collection.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/pages_livre.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/saisie_code.dart';
 import 'album.dart' show Sorties;
 import 'cahier.dart';
@@ -33,10 +33,10 @@ import 'onboarding.dart';
 
 /// Le tutoriel des carnets, en quatre étapes, raconté par Riko.
 const pagesCarnets = [
-  PageRenardeau(titre: '1. Imprime', texte: 'Avec un adulte, choisis ta classe et imprime ton carnet.', animation: Animations3D.coucou, pose: 'eleve-livre', couleur: Couleurs.orange, icone: Icons.print_rounded),
-  PageRenardeau(titre: '2. Découpe', texte: 'Imprime tes cartes en recto verso, puis découpe-les en suivant les pointillés.', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.content_cut_rounded),
-  PageRenardeau(titre: '3. Colle', texte: 'Ta leçon est réussie ? Colle ta carte à sa place dans ton carnet !', animation: Animations3D.bravo, pose: 'applaudit', couleur: Couleurs.vert, icone: Icons.style_rounded),
-  PageRenardeau(titre: '4. Compare', texte: 'Ton parent regarde les réponses dans son carnet, et il te met une note.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.violet, icone: Icons.grading_rounded),
+  PageRiko(titre: '1. Imprime', texte: 'Avec un adulte, choisis ta classe et imprime ton carnet.', animation: Animations3D.coucou, pose: 'eleve-livre', couleur: Couleurs.orange, icone: Icons.print_rounded),
+  PageRiko(titre: '2. Découpe', texte: 'Imprime tes cartes en recto verso, puis découpe-les en suivant les pointillés.', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.content_cut_rounded),
+  PageRiko(titre: '3. Colle', texte: 'Ta leçon est réussie ? Colle ta carte à sa place dans ton carnet !', animation: Animations3D.bravo, pose: 'applaudit', couleur: Couleurs.vert, icone: Icons.style_rounded),
+  PageRiko(titre: '4. Compare', texte: 'Ton parent regarde les réponses dans son carnet, et il te met une note.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.violet, icone: Icons.grading_rounded),
 ];
 
 /// Les livres de la bibliothèque, pour la classe choisie.

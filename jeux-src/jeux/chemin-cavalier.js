@@ -148,7 +148,7 @@ export default {
       return g;
     };
 
-    // ---------- Renardeau, derrière l'échiquier
+    // ---------- Riko, derrière l'échiquier
     renard.groupe.position.set(-1.5, 0, -3.3);
     renard.groupe.scale.setScalar(0.82);
     renard.groupe.rotation.set(0, 0.25, 0);

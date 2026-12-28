@@ -4,7 +4,7 @@
 // L'enfant touche la bonne : ne pas se moquer, aider, en parler à un adulte.
 // Chaque réponse est expliquée. Il n'y a ni chrono ni vies : c'est un jeu de réflexion.
 // Les panneaux et leur support sont des formes three.js. Le texte est dessiné sur un canvas.
-// Le seul personnage est Renardeau.
+// Le seul personnage est Riko.
 
 const SITUATIONS = [
   {
@@ -191,7 +191,7 @@ export default {
     const rappel = ['Je ne me moque pas.', 'J\'aide celui qu\'on embête.', 'J\'en parle à un adulte.'];
     const montrerRappel = () => panneaux.forEach((p, k) => dessiner(p, rappel[k], 'neutre', COULEURS[k]));
 
-    // ---------- Renardeau, à gauche du tableau
+    // ---------- Riko, à gauche du tableau
     renard.groupe.position.set(-2.2, 0, 0.6);
     renard.groupe.scale.setScalar(0.7);
     renard.groupe.rotation.y = 0.3;

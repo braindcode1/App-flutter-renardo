@@ -1,6 +1,6 @@
 // jeux/assiette-equilibree.js
 // Jeu — L'assiette équilibrée (biologie, après la leçon « Manger équilibré »).
-// Renardeau prépare un repas. À chaque manche, il demande ce qu'il faut pour que l'assiette soit équilibrée :
+// Riko prépare un repas. À chaque manche, il demande ce qu'il faut pour que l'assiette soit équilibrée :
 // un féculent, un légume, la famille viande-poisson-œuf, des fruits, de l'eau, et le sucré avec modération.
 // L'enfant répond avec les gros boutons du bas. Leurs couleurs sont celles des socles où les aliments attendent.
 // Le bon aliment saute ensuite dans sa part de l'assiette. Les aliments animés (pain, fruits, chocolat) sont des
@@ -157,7 +157,7 @@ export default {
       eau: { x: SX + 0.05, y: 0, z: 0.55, k: 0.9 },
     };
 
-    // ---------- Renardeau, derrière les aliments
+    // ---------- Riko, derrière les aliments
     renard.groupe.position.set(0, 0, -3.2);
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

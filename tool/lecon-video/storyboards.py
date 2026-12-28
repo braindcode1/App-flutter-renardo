@@ -7,7 +7,7 @@
 Pour chaque leçon, l'API rédige le texte que Simon dira (fidèle à l'explication de la leçon), découpe en scènes, choisit
 les animations ancrées sur les mots et liste les images à faire créer par Lovable. Ce sont des BROUILLONS : chaque
 session relit le texte (exactitude, âge) avant d'enregistrer la voix (voir agent.md, partie 1 ter).
-La clé est lue dans RENARDEAU_API_KEY : jamais écrite, jamais affichée.
+La clé est lue dans RIKO_API_KEY : jamais écrite, jamais affichée.
 """
 import argparse
 import json
@@ -88,8 +88,8 @@ def exemple_34():
 
 def systeme():
     return (
-        "Tu prépares la vidéo de cours d'une leçon de l'application française « Renardeau » (enfants de 6 à 11 ans). "
-        "Dans la vidéo, Renardeau (un renardeau 3D, à droite de l'écran) explique la leçon comme un maître d'école, avec la "
+        "Tu prépares la vidéo de cours d'une leçon de l'application française « Riko » (enfants de 6 à 11 ans). "
+        "Dans la vidéo, Riko (un lapin 3D, à droite de l'écran) explique la leçon comme un maître d'école, avec la "
         "voix de Simon (ElevenLabs, eleven_v4). À gauche, une grande carte montre une illustration par idée, avec du motion "
         "design (badges, compteurs, puces…) qui apparaît au moment où Simon prononce le mot. Sous la carte, les sous-titres.\n\n"
         "TEXTE (champ « texte » de chaque scène) :\n"
@@ -121,7 +121,7 @@ def systeme():
         "(haut : y 0.06 à 0.3, bas : y 0.75 à 0.8 ; x 0.05 à 0.8) ; deux éléments visibles en même temps ne se chevauchent pas. "
         "Couleurs : #E8731A orange, #2F9E6E vert, #7A4FC9 violet, #2B6CD4 bleu, #E0393E rouge. Les champs inutiles d'un type "
         "valent null.\n"
-        f"Gestes de Renardeau (0 à 2 par scène) : {', '.join(GESTES)} ; Hourra ou DeuxPouces à la fin.\n\n"
+        f"Gestes de Riko (0 à 2 par scène) : {', '.join(GESTES)} ; Hourra ou DeuxPouces à la fin.\n\n"
         "EXEMPLE VALIDÉ (leçon 34 « Qui décide dans mon pays ? »), à imiter pour le rythme et la densité :\n" + exemple_34()
     )
 

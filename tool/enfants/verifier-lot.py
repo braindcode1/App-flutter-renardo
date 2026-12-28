@@ -43,7 +43,7 @@ for f in F:
     if sum(p['dessin'].get('type')=='image' and str(p['dessin'].get('src',v['lecon']))==str(v['lecon']) for p in P)>(6 if v['serie']=='devoir' else 3): e("image du cours répétée : mettre de vrais dessins animés")
     for k,p in enumerate(P):
         if len(p['texte'])>215: E.append(f'{i} page {k} : {len(p["texte"])} lettres (215 au plus)')
-        if re.search(r'<|&nbsp|\*\*|renardeau',p['texte'],re.I): E.append(f'{i} page {k} : balise ou ancien nom')
+        if re.search(r'<|&nbsp|\*\*|riko',p['texte'],re.I): E.append(f'{i} page {k} : balise ou ancien nom')
         if re.search(r'[,:;]$',p['texte']) or not re.search(r'[.!?…»)]$',p['texte']): E.append(f'{i} page {k} : phrase coupée')
         dessin(i,k,p['dessin'])
 print('\n'.join(E)); print(f'lot {lot} : {len(F)} vidéos, {len(E)} erreur(s)'); sys.exit(bool(E))

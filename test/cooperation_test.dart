@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/cooperation.dart';
-import 'package:renardeau/jeux/cooperation.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/cooperation.dart';
+import 'package:riko/jeux/cooperation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -100,7 +100,7 @@ void main() {
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final p = await Progres.charger();
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: CarteCooperation(progres: p))));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Scaffold(body: CarteCooperation(progres: p))));
     Future<void> tap(String cle) async {
       final w = find.byKey(Key(cle));
       await t.ensureVisible(w);

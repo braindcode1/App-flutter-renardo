@@ -7,7 +7,7 @@ import '../data/progres.dart';
 import 'communs.dart';
 import 'saisie_code.dart';
 
-/// Écran plein « temps terminé » : Renardeau s'arrête à la limite choisie par les parents.
+/// Écran plein « temps terminé » : Riko s'arrête à la limite choisie par les parents.
 /// Seul un adulte, avec le code parent, peut donner du temps ou passer à un autre enfant.
 class EcranLimite extends StatelessWidget {
   const EcranLimite({super.key, required this.progres});
@@ -59,7 +59,7 @@ class EcranLimite extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  const Renardeau('famille', hauteur: 230),
+                  const Riko('famille', hauteur: 230),
                   const SizedBox(height: 22),
                   Text('C\'est fini pour aujourd\'hui !', textAlign: TextAlign.center, style: t.headlineMedium),
                   const SizedBox(height: 10),

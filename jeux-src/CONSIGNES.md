@@ -1,4 +1,4 @@
-# Écrire un jeu 3D pour l'application Renardeau
+# Écrire un jeu 3D pour l'application Riko
 
 Application pour enfants de 6 à 10 ans (« L'IA pour les enfants »), utilisée avec un adulte. Les jeux sont des
 scènes three.js embarquées dans l'application Flutter (WebView, aucun accès à Internet).
@@ -8,7 +8,7 @@ scènes three.js embarquées dans l'application Flutter (WebView, aucun accès �
   `creer` prépare la scène ; la fonction renvoyée est appelée à chaque image (`dt` en secondes de jeu).
 - `jeux/<id>.test.js` : `module.exports = async (page) => { … }` — les gestes Playwright d'une partie complète
   (le jeu tourne en accéléré ×4 pendant le test). Le test attend ensuite le message « fin ».
-- Rien d'autre : ne modifie ni `moteur.js`, ni `commun.js`, ni `scene-renardeau.js` (la scène plein écran de Renardeau,
+- Rien d'autre : ne modifie ni `moteur.js`, ni `commun.js`, ni `scene-riko.js` (la scène plein écran de Riko,
   pilotée par l'application), ni `scene-carte.js` / `carte-decor.js` (la carte « Mon école »), ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
   Ne lance ni `npm run build`, ni `flutter`, ni `git`.
 
@@ -17,7 +17,7 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
 - Décor : `api.foret(true|false)`, caméra `api.cadrer({ debout: [[pos],[cible]], couche: [[pos],[cible]] })`.
   Le téléphone est tenu DEBOUT (412 × 870) : à 10,5 m de distance, on voit environ 3 m de chaque côté du centre.
   Le haut de l'écran (150 px) est pris par le score et la consigne, le bas (130 px) par les gros boutons.
-- Renardeau : `api.renard.groupe` (1,7 m de haut, regarde vers +z), `api.jouer('<animation>')`. Animations d'origine :
+- Riko : `api.renard.groupe` (1,7 m de haut, regarde vers +z), `api.jouer('<animation>')`. Animations d'origine :
   Running, Walking, Agree_Gesture, Clapping_Run, Confused_Scratch, Hop_with_Arms_Raised, Idle_11, Talk_with_Hands_Open,
   Talk_with_Left_Hand_Raised, Talk_with_Right_Hand_Open, Wave_One_Hand, Bubble_Dance, Listening_Gesture,
   Motivational_Cheer, Victory_Cheer.
@@ -32,7 +32,7 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
   à réessayer) une seule fois, puis revient à `Repos` en fondu. `ami?.jouer(nom)` : Coucou, Saut, Danse, Bravo, Oups,
   Roulade, Gigote, ClinOeil, FouRire (une fois chacune). `toucher: true` : l'enfant le touche pour revoir Coucou, Danse,
   ClinOeil ou FouRire. Renvoie `null` si le modèle ne charge pas : écris toujours `ami?.` (le jeu continue sans lui).
-  Ce sont des compagnons : Renardeau reste le personnage principal. Jamais de récompense qui tourne en boucle.
+  Ce sont des compagnons : Riko reste le personnage principal. Jamais de récompense qui tourne en boucle.
 - Objets animés officiels (les 36 objets 3D du propriétaire, `assets/3d/objets-anim/`, produits par
   `outils/objets-3d.mjs`) : pain, banane, orange, citron, fraise, melon, chocolat, lit, tasse, table, cle, sac-a-dos,
   cartable, ciseaux, lampe, regle, coffre, nuage, fleur, arbre, feuille, plume, nid, train, avion, fusee, robot, poupee,
@@ -46,13 +46,13 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
   `api.touchable(objet, fn)` (toucher un objet 3D), `api.glisser(fn)`.
 - Animation : `api.tween(cible, vers, durée, ease)` (eases : lineaire, sortie, entreeSortie, rebond, elastique),
   `api.apres(s, fn)`, `await api.attendre(s)`, `api.etinceler(position, couleur)`.
-- Voix : `api.dire('phrase')` (Renardeau lit) ; `api.ecouter('en-cat', 'cat')` fait entendre un enregistrement
+- Voix : `api.dire('phrase')` (Riko lit) ; `api.ecouter('en-cat', 'cat')` fait entendre un enregistrement
   en anglais (`assets/voix/en-*.mp3`, voix anglaise du téléphone en secours). Les jeux d'anglais partagent
   `anglais.js` (panneaux, images `en-*`, déroulé des manches) : ne recopie pas ce code dans un jeu. Fin : `api.terminer(étoiles 1..3, 'phrase courte')`, une seule fois.
 
 ## Règles (non négociables)
-- Modèles 3D : UNIQUEMENT Renardeau, les objets officiels, les 18 animaux et les objets animés officiels ci-dessus (fichiers du projet ;
-  ne jamais générer, redessiner ni modifier Renardeau). Tout le reste (sol, paniers, cases, portes,
+- Modèles 3D : UNIQUEMENT Riko, les objets officiels, les 18 animaux et les objets animés officiels ci-dessus (fichiers du projet ;
+  ne jamais générer, redessiner ni modifier Riko). Tout le reste (sol, paniers, cases, portes,
   socles) est dessiné en code avec des formes simples three.js. Ne dessine jamais un personnage ou un animal en code,
   ne télécharge rien, aucune requête réseau, aucune image externe.
 - Pas de micro, pas de saisie de texte, pas de données personnelles. Aucune IA dans le jeu.
@@ -62,7 +62,7 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
 - Couleurs de la charte : orange #E8731A, vert #2E8B57, bleu #2864B7, violet #7754BC, rouge #C0392B, or #F2B33D,
   sapin #1F5B45, encre #23324A, crème #FFF8EC.
 - Une partie dure 1 à 2 minutes et se termine TOUJOURS par `api.terminer(...)` (1 étoile au minimum, 3 pour un
-  très bon résultat). `api.hud.score(n)` doit refléter le résultat. Renardeau réagit (bravo, hésitation).
+  très bon résultat). `api.hud.score(n)` doit refléter le résultat. Riko réagit (bravo, hésitation).
 - Le jeu illustre une idée sur l'IA, dite en une phrase simple et vraie au début (`api.dire`) et rappelée dans la
   phrase de fin. N'affirme rien de faux ou d'exagéré sur l'IA.
 - Rien ne doit dépasser de l'écran tenu debout ; rien d'important sous les boutons ni sous la consigne.
@@ -70,7 +70,7 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
 ## Vérifier (obligatoire avant de répondre)
 `cd /home/user/app-flutter-renardo/jeux-src && node tester.js <id>` → doit afficher `"pret": true`, un objet `fin`,
 `"erreurs": []`. Regarde ensuite les captures `captures-test/<id>.png` et `captures-test/<id>-partie.png` avec l'outil
-de lecture d'image et corrige le cadrage (objets coupés, cachés par Renardeau ou par l'interface).
+de lecture d'image et corrige le cadrage (objets coupés, cachés par Riko ou par l'interface).
 
 ## Ta réponse finale (rien d'autre, pas de fichier de plus)
 Un bloc JSON : `{ "id", "titre" (≤ 30 caractères), "accroche" (≤ 28 caractères), "regle" (1 ou 2 phrases lues à

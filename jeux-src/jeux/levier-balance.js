@@ -86,7 +86,7 @@ export default {
     for(const x of [-2.31,2.31])for(const z of [-.22,.22]){const b=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,.02,12),boulonMat);b.position.set(x,.15,z);barre.add(b);}
     scene.add(planche);
 
-    // ---------- Renardeau, derrière la balançoire
+    // ---------- Riko, derrière la balançoire
     renard.groupe.position.set(0, 0, -3);
     renard.groupe.scale.setScalar(0.9);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

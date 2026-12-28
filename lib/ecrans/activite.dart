@@ -16,7 +16,7 @@ import '../widgets/ecouter.dart';
 import '../widgets/jeu_du_cours.dart';
 import '../widgets/lecon_animee.dart';
 import '../widgets/perfect.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
@@ -28,13 +28,16 @@ import 'quiz.dart';
 import 'video_lecon.dart';
 import 'visite.dart';
 import '../data/personnages.dart';
+import '../data/boutique.dart';
+import 'boutique.dart';
 
 export 'quiz.dart' show etoilesQuiz;
 
 /// Le texte de la leçon est remplacé par l'animation : « Lis le texte » devient « Regarde la leçon ».
 String etapeAffichee(String etape) => etape.replaceFirst(RegExp(r"^Lis (le texte|ce texte|la leçon|l'explication)"), 'Regarde la leçon animée');
 
-class EcranActivite extends StatefulWidget {
+/// Une leçon. Celle d'une classe fermée montre la page « une autre classe », et s'ouvre toute seule après le déblocage.
+class EcranActivite extends StatelessWidget {
   const EcranActivite({super.key, required this.contenu, required this.progres, required this.activite, this.dureeVoix});
   final Contenu contenu;
 
@@ -50,10 +53,25 @@ class EcranActivite extends StatefulWidget {
   }
 
   @override
-  State<EcranActivite> createState() => _EcranActiviteState();
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) => progres.leconOuverte(activite)
+            ? _Lecon(contenu: contenu, progres: progres, activite: activite, dureeVoix: dureeVoix)
+            : ClasseFermee(contenu: contenu, progres: progres, activite: activite),
+      );
 }
 
-class _EcranActiviteState extends State<EcranActivite> {
+class _Lecon extends StatefulWidget {
+  const _Lecon({required this.contenu, required this.progres, required this.activite, this.dureeVoix});
+  final Contenu contenu;
+  final Duration? dureeVoix;
+  final Progres progres;
+  final Activite activite;
+  @override
+  State<_Lecon> createState() => _LeconState();
+}
+
+class _LeconState extends State<_Lecon> {
   late final a = widget.activite;
   late final prof = Equipe.presentateur(widget.contenu.chapitres.where((c) => c.n == a.chap).firstOrNull?.matiere);
   late final chap = widget.contenu.chapitre(a.chap);
@@ -109,7 +127,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 child: SizedBox(
                   width: 300,
                   child: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Renardeau3D(perso: prof, animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
+                    Riko3D(perso: prof, animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
                     Text(nb == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     const SizedBox(height: 4),
                     Row(mainAxisSize: MainAxisSize.min, children: [
@@ -167,7 +185,7 @@ class _EcranActiviteState extends State<EcranActivite> {
   @override
   void initState() {
     super.initState();
-    // avec une vidéo de cours, Renardeau ne lit pas toute la leçon avant : il la raconte dans la vidéo
+    // avec une vidéo de cours, Riko ne lit pas toute la leçon avant : il la raconte dans la vidéo
     if (widget.progres.lectureAuto && a.video == null && !visite) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
   }
 
@@ -237,8 +255,8 @@ class _EcranActiviteState extends State<EcranActivite> {
                 BandeauAtelierPratique(defi: defi, progres: widget.progres, ouvrir: () => _atelierPratique(defi), catalogue: _laboratoire),
               ],
               const SizedBox(height: 10),
-              // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
-              Renardeau3D(key: const Key('presentateur'), perso: prof, animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
+              // Riko en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
+              Riko3D(key: const Key('presentateur'), perso: prof, animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),
               ListenableBuilder(listenable: widget.progres, builder: (_, _) => EtapesDuCours(jeu: jeu, quiz: a.quiz, faite: widget.progres.faite(a.num), ouvert: widget.progres.ouvert(jeu, widget.contenu), couleur: couleur, clair: clair, versJeu: _voirJeu)),
               const SizedBox(height: 12),
@@ -351,7 +369,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 bord: clair,
                 padding: const EdgeInsets.all(12),
                 child: Row(children: [
-                  ClipOval(child: Container(color: Couleurs.orangeClair, child: const Renardeau('tete', hauteur: 54))),
+                  ClipOval(child: Container(color: Couleurs.orangeClair, child: const Riko('tete', hauteur: 54))),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -422,7 +440,7 @@ class _Etape extends StatelessWidget {
       );
 }
 
-/// « Le savais-tu ? » : une carte fermée qui se retourne quand on la touche, et Renardeau lit le secret.
+/// « Le savais-tu ? » : une carte fermée qui se retourne quand on la touche, et Riko lit le secret.
 class _SavaisTu extends StatefulWidget {
   const _SavaisTu({super.key, required this.texte});
   final String texte;

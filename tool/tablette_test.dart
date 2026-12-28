@@ -4,36 +4,36 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/tablette.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/carnets.dart';
-import 'package:renardeau/ecrans/livre_cartes.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/album.dart';
-import 'package:renardeau/ecrans/atelier.dart';
-import 'package:renardeau/ecrans/bilan.dart';
-import 'package:renardeau/ecrans/classes.dart';
-import 'package:renardeau/ecrans/devoir.dart';
-import 'package:renardeau/ecrans/ecole.dart';
-import 'package:renardeau/ecrans/enfants.dart';
-import 'package:renardeau/ecrans/explication.dart';
-import 'package:renardeau/ecrans/fiche_jeu.dart';
-import 'package:renardeau/ecrans/jeu_cartes.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/personnages.dart';
-import 'package:renardeau/ecrans/quiz.dart';
-import 'package:renardeau/ecrans/video_lecon.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/tablette.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/carnets.dart';
+import 'package:riko/ecrans/livre_cartes.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/album.dart';
+import 'package:riko/ecrans/atelier.dart';
+import 'package:riko/ecrans/bilan.dart';
+import 'package:riko/ecrans/classes.dart';
+import 'package:riko/ecrans/devoir.dart';
+import 'package:riko/ecrans/ecole.dart';
+import 'package:riko/ecrans/enfants.dart';
+import 'package:riko/ecrans/explication.dart';
+import 'package:riko/ecrans/fiche_jeu.dart';
+import 'package:riko/ecrans/jeu_cartes.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/personnages.dart';
+import 'package:riko/ecrans/quiz.dart';
+import 'package:riko/ecrans/video_lecon.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Tous les écrans sur tablette, debout et couchée : `flutter test tool/tablette_test.dart --update-goldens`
@@ -90,16 +90,16 @@ void main() {
     return Progres.charger();
   }
 
-  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (_, e) => TexteTablette(child: e!), home: home);
+  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (_, e) => TexteTablette(child: e!), home: home);
   Activite lecon(int n) => contenu.activites.firstWhere((a) => a.num == n);
 
   final ecrans = <String, Widget Function(Progres)>{
-    'accueil': (p) => RenardeauApp(contenu: contenu, progres: p),
-    'ecole': (p) => RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1),
-    'jeux': (p) => RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2),
-    'ma-classe': (p) => RenardeauApp(contenu: contenu, progres: p, ongletInitial: 3),
-    'parents': (p) => RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4),
-    'bienvenue': (p) => RenardeauApp(contenu: contenu, progres: p),
+    'accueil': (p) => RikoApp(contenu: contenu, progres: p),
+    'ecole': (p) => RikoApp(contenu: contenu, progres: p, ongletInitial: 1),
+    'jeux': (p) => RikoApp(contenu: contenu, progres: p, ongletInitial: 2),
+    'ma-classe': (p) => RikoApp(contenu: contenu, progres: p, ongletInitial: 3),
+    'parents': (p) => RikoApp(contenu: contenu, progres: p, ongletInitial: 4),
+    'bienvenue': (p) => RikoApp(contenu: contenu, progres: p),
     'activite': (p) => app(EcranActivite(contenu: contenu, progres: p, activite: lecon(717))),
     'explication': (p) => app(EcranExplication(parole: lecon(717).parole, image: lecon(717).image, pose2d: lecon(717).pose)),
     'video': (p) => app(EcranVideoLecon(activite: lecon(327), chapitre: contenu.chapitre(lecon(327).chap))),

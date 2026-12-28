@@ -400,7 +400,7 @@ Texte de référence : Programme d'éducation musicale, cycles 2 et 3.
 ## Tout ce qu'il faut produire
 
 - 223 leçons écrites avec leur quiz, et 223 réponses de l'I.A. enregistrées.
-- 223 images de leçon, dans `assets/images/<matière>/cours-N.webp`. Jamais Renardeau ni un renard dessiné dans l'image.
+- 223 images de leçon, dans `assets/images/<matière>/cours-N.webp`. Jamais Riko ni un renard dessiné dans l'image.
 - 223 voix de leçon et 223 vidéos de cours.
 - 26 icônes de jeu, 26 affiches, 78 captures d'écran (prises toutes seules) et 26 vidéos tutoriel.
 - 2 icônes de matière, 1 salle 3D et 4 voix de présentation.

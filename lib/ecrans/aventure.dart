@@ -50,7 +50,7 @@ class ControleurAventure extends ControleurScene {
   void pause(bool oui) => envoyer('pause', [oui]);
 }
 
-/// « Riko et les six éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
+/// « Riko et les six éléments » : l'enfant dirige Riko dans la forêt et les cinq mondes. Une pierre ouvre sa
 /// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
 /// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
 class EcranAventure extends StatefulWidget {
@@ -400,7 +400,7 @@ class EcranMaison extends StatelessWidget {
                   label: Text(nom),
                 ),
               ),
-            const Align(alignment: Alignment(-.75, .97), child: Renardeau('eleve-marche', hauteur: 210)),
+            const Align(alignment: Alignment(-.75, .97), child: Riko('eleve-marche', hauteur: 210)),
             Align(alignment: const Alignment(-.5, .4), child: BoutonPersonnage(key: const Key('choisir-perso-aventure'), progres: progres)),
             Align(
               alignment: const Alignment(.8, .95),

@@ -69,7 +69,7 @@ List<(Ile, List<Jeu>)> jeuxParIle(Contenu contenu, [List<Jeu> liste = jeux]) => 
         if (liste.where((j) => ileDuJeu(j, contenu) == ile).toList() case final dedans when dedans.isNotEmpty) (ile, dedans),
     ];
 
-/// Animation d'origine de Renardeau (assets/3d/renardeau.glb) devant le stand de chaque jeu, choisie selon le thème.
+/// Animation d'origine de Riko (assets/3d/riko.glb) devant le stand de chaque jeu, choisie selon le thème.
 const animationsJeux = <String, String>{
   'course': 'Clapping_Run', 'tri': 'Talk_with_Hands_Open', 'intrus': 'Confused_Scratch', 'memoire': 'Talk_with_Left_Hand_Raised',
   'portes': 'Agree_Gesture', 'lucioles': 'Bubble_Dance', 'devinette': 'Listening_Gesture', 'paires': 'Agree_Gesture',

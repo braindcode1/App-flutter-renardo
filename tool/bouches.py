@@ -1,4 +1,4 @@
-"""Pistes labiales de Renardeau : python3 tool/bouches.py [--neuves]  → assets/voix/bouches.json
+"""Pistes labiales de Riko : python3 tool/bouches.py [--neuves]  → assets/voix/bouches.json
 --neuves : seulement les voix sans piste (le modèle s'apprend sur elles et sur une voix sur huit), en moins d'une minute.
 
 Pour chaque enregistrement ElevenLabs (assets/voix/*.mp3), la bouche à lui donner 20 fois par seconde :

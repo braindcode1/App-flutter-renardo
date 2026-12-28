@@ -1,10 +1,10 @@
 // Jeu — Le tour du monde : la Terre est une boule ; le globe la montre comme elle est, avec ses continents et ses océans.
-// Renardeau demande un continent ou un océan ; l'enfant fait tourner le globe avec son doigt, puis le touche.
+// Riko demande un continent ou un océan ; l'enfant fait tourner le globe avec son doigt, puis le touche.
 import { creerMonde, ciel, estrade, CONTINENTS, OCEANS } from '../monde.js';
 
 const MANCHES = 10;
 const maj1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
-// ce que Renardeau demande : sept continents, cinq océans
+// ce que Riko demande : sept continents, cinq océans
 const CIBLES = [
   ...Object.entries(CONTINENTS).map(([cle, c]) => ({ cle, ...c, ocean: false, demande: `Touche ${c.le}\u00a0!` })),
   ...Object.entries(OCEANS).map(([cle, o]) => ({ cle, ...o, ocean: true, demande: `Où est ${o.le}\u00a0?` })),
@@ -31,7 +31,7 @@ export default {
     const repere=new THREE.Object3D();
     for(let i=0;i<32;i++){const a=i/32*Math.PI*2;repere.position.set(Math.sin(a)*3.42,.85+Math.cos(a)*3.42,-.59);repere.rotation.z=-a;repere.updateMatrix();graduations.setMatrixAt(i,repere.matrix);}
     scene.add(graduations);
-    // Renardeau présente, sous le globe, sur sa petite estrade
+    // Riko présente, sous le globe, sur sa petite estrade
     const SOL = -4.42;
     estrade(api, 0, SOL, 4, 0.95);
     renard.groupe.position.set(0, SOL, 4);
@@ -126,7 +126,7 @@ export default {
     });
 
     exposer();
-    // on laisse à Renardeau le temps de dire l'idée du jeu (et au globe de faire son tour) avant la première question
+    // on laisse à Riko le temps de dire l'idée du jeu (et au globe de faire son tour) avant la première question
     api.apres(4, nouvelle);
     return (dt) => monde.maj(dt);
   },

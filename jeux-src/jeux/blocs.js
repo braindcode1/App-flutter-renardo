@@ -1,4 +1,4 @@
-// Jeu — Les briques de Renardeau : des pièces de cubes tombent dans un puits ; une ligne pleine disparaît.
+// Jeu — Les briques de Riko : des pièces de cubes tombent dans un puits ; une ligne pleine disparaît.
 // Idée sur l'IA : un programme suit des règles simples, toujours les mêmes — c'est avec elles qu'on fabrique un jeu.
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { matiere, solPrairie, eclairage } from './decor-studio-store.js';
@@ -87,7 +87,7 @@ export default {
       return rots;
     });
 
-    // ----- le panneau « Après » au-dessus de Renardeau : la pièce suivante
+    // ----- le panneau « Après » au-dessus de Riko : la pièce suivante
     const PX = 1.68, PY = 3.02;
     boite(1.14, 1.3, 0.08, '#1F5B45', PX, PY, -0.3);
     boite(1.0, 1.16, 0.08, '#FFF8EC', PX, PY, -0.27);

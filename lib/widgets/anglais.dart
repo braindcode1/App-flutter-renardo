@@ -13,7 +13,7 @@ class ListeAnglais extends StatelessWidget {
   final List<PaireAnglaise> paires;
   final Color couleur;
 
-  /// Ce que fait un appui (par défaut : Renardeau joue l'enregistrement).
+  /// Ce que fait un appui (par défaut : Riko joue l'enregistrement).
   final ValueChanged<PaireAnglaise>? ecouter;
 
   void _jouer(PaireAnglaise p) => (ecouter ?? (p) => Voix.instance.direClip(p.clip))(p);

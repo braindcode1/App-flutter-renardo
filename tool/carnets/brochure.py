@@ -69,7 +69,7 @@ for i, (n, l, c) in enumerate([('CP', 103, '#D5452F'), ('CE1', 95, ORANGE), ('CE
     h = 210 + i * 92; x = 330 + i * 250; y = 960 - h
     R(x, y, 238, h, c, r=16, ombre=1, g='livre'); R(x, y + h - 34, 238, 12, '#FFFFFF', o=.35, g='livre')
     T(x, y + 26, 238, n, 84, '#FFFFFF', al='center', g='livre'); T(x, y + 116, 238, f'{l} leçons', 32, '#FFFFFF', 'N', 'center', g='livre')
-puce(1628, 208, 'En bonus', NUIT, OR, 30, 146 + 34, g='bonus'); I(60, 560, 260, 410, A + 'renardeau/renardeau-eleve-marche.webp', mode='trim', g='perso')
+puce(1628, 208, 'En bonus', NUIT, OR, 30, 146 + 34, g='bonus'); I(60, 560, 260, 410, A + 'riko/riko-eleve-marche.webp', mode='trim', g='perso')
 
 # 4 — les professeurs
 page(VERT, 'profs')
@@ -223,13 +223,13 @@ CL = [('cp', 'CP', '#D5452F'), ('ce1', 'CE1', ORANGE), ('ce2', 'CE2', '#D9960F')
 def carnet(x, y, w, titre_, sous, c, img, vraie, g, kt=.17):
     h = w * 1.414; f = CO + vraie + '.jpg'
     if os.path.exists(f): I(x, y, w, h, f, r=12, ombre=1, g=g, net=2)
-    else: R(x, y, w, h, c, r=14, ombre=1, g=g); I(x + w * .08, y + w * .44, w * .84, w * .9, img, r=10, mode='trim' if 'renardeau' in img else 'cover', g=g)
+    else: R(x, y, w, h, c, r=14, ombre=1, g=g); I(x + w * .08, y + w * .44, w * .84, w * .9, img, r=10, mode='trim' if 'riko' in img else 'cover', g=g)
     R(x, y, w * .055, h, '#000000', o=.18, g=g)
     if not os.path.exists(f): T(x + w * .06, y + w * .07, w * .92, titre_, w * kt, '#FFFFFF', al='center', g=g); T(x + w * .06, y + w * .25, w * .92, sous, w * .1, '#FFFFFF', 'N', 'center', g=g)
     else: R(x + w * .055, y + w * .06, w * .945, w * .3, c, g=g); T(x + w * .06, y + w * .085, w * .92, titre_, w * kt * .88, '#FFFFFF', al='center', g=g); T(x + w * .06, y + w * .235, w * .92, sous, w * .085, '#FFFFFF', 'N', 'center', lh=1.1, g=g)
 IL = ['eleve-marche', 'lecture', 'eleve-livre', 'applaudit', 'eleve-tablette', 'eleve-trophee']
-for i, (k, n, c) in enumerate(CL): carnet(110 + (i % 3) * 262, 200 + (i // 3) * 375, 240, 'Mon carnet', n, c, A + f'renardeau/renardeau-{IL[i]}.webp', 'carnet-' + k, 'carnet')
-carnet(1010, 220, 440, 'Carnet des parents', 'Avec les réponses', VERT, A + 'renardeau/renardeau-famille.webp', 'carnet-parent', 'parent', .1)
+for i, (k, n, c) in enumerate(CL): carnet(110 + (i % 3) * 262, 200 + (i // 3) * 375, 240, 'Mon carnet', n, c, A + f'riko/riko-{IL[i]}.webp', 'carnet-' + k, 'carnet')
+carnet(1010, 220, 440, 'Carnet des parents', 'Avec les réponses', VERT, A + 'riko/riko-famille.webp', 'carnet-parent', 'parent', .1)
 for i, (n, r) in enumerate([('animal-1-r', -8), ('vege-1-r', 6), ('ultra-1-r', -3)]): carte([1520, 1690, 1590][i], [215, 270, 500][i], 200, n, r, 'carte')
 T(1490, 800, 400, "Cartes à découper,\nà coller.", 42, al='center', lh=1.1, g='carte')
 corps(1012, 860, 460, "On compare, puis on met une note.", t=32); corps(114, 965, 780, "Le carnet de l'élève, classe par classe.", t=34)

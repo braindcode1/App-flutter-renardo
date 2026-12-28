@@ -8,7 +8,7 @@ import 'package:flutter/services.dart';
 /// La voix de l'application : uniquement des enregistrements rangés dans `assets/voix/`, rien n'est téléchargé.
 /// Jamais la voix du téléphone : une phrase sans enregistrement reste écrite à l'écran, en silence, et son bouton
 /// « écouter » n'est pas montré ([existe]). Phrases à enregistrer : `python3 tool/voix/manquantes.py`.
-/// L'application n'écoute jamais l'enfant : pas de micro (règle du projet Renardeau).
+/// L'application n'écoute jamais l'enfant : pas de micro (règle du projet Riko).
 class Voix extends ChangeNotifier {
   Voix._();
   static final instance = Voix._();
@@ -28,7 +28,7 @@ class Voix extends ChangeNotifier {
   final Map<String, String> _boucheDe = {};
 
   /// Les enregistrements des « Langues du monde », dits par une voix de la langue : `zh-ni-hao`, `pt-ola`…
-  static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi)-[a-z0-9-]+$');
+  static final motEtranger = RegExp(r'^(es|it|pt|de|ar|zh|ja|sw|hi|el|ru)-[a-z0-9-]+$');
 
   /// Les morceaux de l'atelier des mots (« ba », « ch », « le ») : ils se jouent par leur nom, jamais à la place d'une phrase.
   static final morceau = RegExp(r'^(syl|son|outil)-');
@@ -161,7 +161,7 @@ class Voix extends ChangeNotifier {
   }
 
   /// Une phrase dite par un jeu. Beaucoup changent à chaque partie et ne peuvent pas être enregistrées : elles sont
-  /// écrites à l'écran, et Renardeau dit seulement si c'est réussi ou non.
+  /// écrites à l'écran, et Riko dit seulement si c'est réussi ou non.
   Future<void> reagir(String texte) async {
     if (!disponible) return;
     await preparer();
@@ -236,7 +236,7 @@ class Voix extends ChangeNotifier {
 }
 
 /// La musique de fond : des boucles incluses dans l'application, une douce pour l'accueil et les leçons (celle du
-/// [theme] les jours de fête : grelots à Noël…), et une par ambiance de jeu ([changer]). Elle baisse quand Renardeau parle, et se coupe dans l'espace Parents et quand
+/// [theme] les jours de fête : grelots à Noël…), et une par ambiance de jeu ([changer]). Elle baisse quand Riko parle, et se coupe dans l'espace Parents et quand
 /// l'application passe à l'arrière-plan.
 class Musique {
   Musique._();

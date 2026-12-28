@@ -78,7 +78,7 @@ class _EcranFinLivreState extends State<EcranFinLivre> {
         if (id.startsWith('m')) {
           final e = (await Chaine.charger(actualiser: false)).emissions.where((e) => e.id == id).firstOrNull;
           if (e?.film case final film?) {
-            o.add((cle: 'emission', sorte: 'L\'épisode de la cuisine', titre: e!.titre, image: e.affiche == null || Version.horsLigne ? const Renardeau('famille', hauteur: 80) : Image.network('${e.affiche}', fit: BoxFit.cover, errorBuilder: (_, _, _) => const Renardeau('famille', hauteur: 80)), couleur: const Color(0xFFC9560C), icone: Icons.play_arrow_rounded, ouvrir: () async {
+            o.add((cle: 'emission', sorte: 'L\'épisode de la cuisine', titre: e!.titre, image: e.affiche == null || Version.horsLigne ? const Riko('famille', hauteur: 80) : Image.network('${e.affiche}', fit: BoxFit.cover, errorBuilder: (_, _, _) => const Riko('famille', hauteur: 80)), couleur: const Color(0xFFC9560C), icone: Icons.play_arrow_rounded, ouvrir: () async {
               if (await EcranFilm.ouvrir(context, film, titre: e.titre) == true) await p.marquerHistoire(e.id);
             }));
           }
@@ -114,11 +114,11 @@ class _EcranFinLivreState extends State<EcranFinLivre> {
             final tout = <SuiteLivre>[
               for (final n in l.lecons.take(3))
                 if (widget.contenu.activites.where((a) => a.num == n).firstOrNull case final a?)
-                  (cle: 'lecon-$n', sorte: 'La leçon', titre: a.titre, image: a.image == null ? Renardeau(a.pose, hauteur: 80, perso: 'riko') : Image.asset(a.image!, fit: BoxFit.cover, cacheWidth: 300, errorBuilder: (_, _, _) => const Renardeau('tableau', hauteur: 80, perso: 'riko')), couleur: Couleurs.vert, icone: Icons.play_arrow_rounded, ouvrir: () => EcranActivite.numero(context, widget.contenu, p, n)),
+                  (cle: 'lecon-$n', sorte: 'La leçon', titre: a.titre, image: a.image == null ? Riko(a.pose, hauteur: 80, perso: 'riko') : Image.asset(a.image!, fit: BoxFit.cover, cacheWidth: 300, errorBuilder: (_, _, _) => const Riko('tableau', hauteur: 80, perso: 'riko')), couleur: Couleurs.vert, icone: Icons.play_arrow_rounded, ouvrir: () => EcranActivite.numero(context, widget.contenu, p, n)),
               ...suites,
               if (pays != null) (cle: 'pays', sorte: 'Le pays', titre: pays.nom, image: Center(child: Drapeau(pays, largeur: 70)), couleur: Couleurs.bleu, icone: Icons.public_rounded, ouvrir: () => unawaited(voirPays(context, p, pays))),
               if (poeme != null) (cle: 'par-coeur', sorte: 'Un poème par cœur', titre: 'Apprends-le avec sa phrase-astuce', image: CouvertureLivre(l, largeur: 60), couleur: Couleurs.violet, icone: Icons.favorite_rounded, ouvrir: () => _pousser(EcranPoeme(poeme: poeme, biblio: widget.biblio, progres: p))),
-              (cle: 'mots', sorte: 'L\'atelier des mots', titre: 'Joue avec les mots de ce livre', image: const Renardeau('dictee', hauteur: 80, perso: 'riko'), couleur: Couleurs.orange, icone: Icons.extension_rounded, ouvrir: () => _pousser(EcranAtelierMots(biblio: widget.biblio, contenu: widget.contenu, progres: p, livre: l, pages: [for (final x in widget.ouvert.pages.skip(1)) x.texte]))),
+              (cle: 'mots', sorte: 'L\'atelier des mots', titre: 'Joue avec les mots de ce livre', image: const Riko('dictee', hauteur: 80, perso: 'riko'), couleur: Couleurs.orange, icone: Icons.extension_rounded, ouvrir: () => _pousser(EcranAtelierMots(biblio: widget.biblio, contenu: widget.contenu, progres: p, livre: l, pages: [for (final x in widget.ouvert.pages.skip(1)) x.texte]))),
             ];
             return Center(
               child: ConstrainedBox(
@@ -295,7 +295,7 @@ class _EcranBravoLivreState extends State<EcranBravoLivre> with TickerProviderSt
               Text('Tu as lu «\u00a0${widget.livre.titre}\u00a0».', textAlign: TextAlign.center, style: _titre.copyWith(fontSize: 21, color: Colors.white)),
               Text(palier ? 'Nouvelle médaille\u00a0: $lus livres\u00a0!' : 'Ça fait $lus livre${lus > 1 ? 's' : ''}\u00a0!', key: const Key('combien-lus'), textAlign: TextAlign.center, style: _titre.copyWith(fontSize: 21, color: palier ? const Color(0xFFFFD23F) : Colors.white)),
             ]);
-            final riko = Entree(dx: 90, ordre: 10, child: Renardeau('applaudit', hauteur: min(210, place.maxHeight * .25), perso: 'riko'));
+            final riko = Entree(dx: 90, ordre: 10, child: Riko('applaudit', hauteur: min(210, place.maxHeight * .25), perso: 'riko'));
             final bouton = Row(children: [
               Expanded(
                 child: carte != null

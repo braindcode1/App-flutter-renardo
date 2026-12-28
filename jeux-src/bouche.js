@@ -1,4 +1,4 @@
-// Le visage mobile de Renardeau. Le modèle officiel (renardeau.glb) a la bouche sculptée fermée et n'est jamais
+// Le visage mobile de Riko. Le modèle officiel (riko.glb) a la bouche sculptée fermée et n'est jamais
 // modifié : on pose dessus, une fois chargé, la pièce fabriquée par tool/bouche.py (/3d/bouche.json) — le museau
 // ouvert le long du pli des lèvres, l'intérieur de la bouche, la langue, les sourcils et les paupières.
 import * as THREE from 'three';
@@ -25,7 +25,7 @@ function geometrie(p) {
 }
 
 /**
- * Les paupières sont peintes de la couleur de Renardeau : pour un autre personnage, on leur donne celle de sa peau autour des
+ * Les paupières sont peintes de la couleur de Riko : pour un autre personnage, on leur donne celle de sa peau autour des
  * yeux, lue dans son image (à défaut, elles restent comme elles sont). Leurs ombres peintes sont gardées.
  */
 function teindrePaupieres(paupieres, front, image) {
@@ -61,7 +61,7 @@ function visageEleve(racine) {
 
 /**
  * Pose le visage mobile sur le modèle chargé. Renvoie `regler({ ouvert, hausse, … })` (formes de tool/bouche.py, de
- * 0 à 1, 0 si absentes), ou null si la pièce manque ou ne va pas avec ce modèle : Renardeau garde alors sa bouche fermée d'origine.
+ * 0 à 1, 0 si absentes), ou null si la pièce manque ou ne va pas avec ce modèle : Riko garde alors sa bouche fermée d'origine.
  */
 export async function poserBouche(racine, adresse = '/3d/bouche.json') {
   const eleve = visageEleve(racine);
@@ -149,7 +149,7 @@ function visageDe(nom, t) {
 }
 
 /**
- * Les lèvres, les sourcils et les paupières de Renardeau. `parler(piste, debut)` : suit la piste labiale d'un enregistrement (tool/bouches.py)
+ * Les lèvres, les sourcils et les paupières de Riko. `parler(piste, debut)` : suit la piste labiale d'un enregistrement (tool/bouches.py)
  * commencé à l'instant `debut` (Date.now()) ; sans piste (silence), des syllabes inventées tant que la
  * parole dure. Le reste du temps : l'expression qui va avec l'animation en cours. Il cligne des yeux tout seul.
  * `maj` à chaque image.

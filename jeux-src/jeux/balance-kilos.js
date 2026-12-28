@@ -2,9 +2,9 @@
 // Jeu — La balance du marché (maths, leçon 145 « Grammes et kilogrammes »).
 // Une balance à plateaux, dessinée en code, est posée sur un étal du marché. Sur le plateau de gauche, un produit
 // et sa masse (« Le poisson : 700 g »). L'enfant pose des masses de 100 g, 200 g, 500 g ou 1 kg sur le plateau de
-// droite jusqu'à l'équilibre. Toute combinaison juste est acceptée. Si c'est trop lourd, la balance penche, Renardeau
+// droite jusqu'à l'équilibre. Toute combinaison juste est acceptée. Si c'est trop lourd, la balance penche, Riko
 // explique et retire la dernière masse. Pas de chrono, pas de vies. Rappel : 1 kg = 1 000 g.
-// Seuls modèles 3D : Renardeau, les objets officiels (produits) et le panier animé (compagnon) ; le reste est en code.
+// Seuls modèles 3D : Riko, les objets officiels (produits) et le panier animé (compagnon) ; le reste est en code.
 
 const NB = '\u00a0';
 const MASSES = [
@@ -235,7 +235,7 @@ export default {
       charge.d = 0;
     };
 
-    // ---------- Renardeau et le panier compagnon
+    // ---------- Riko et le panier compagnon
     renard.groupe.position.set(-0.6, 0, 2.1);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.25, 0);

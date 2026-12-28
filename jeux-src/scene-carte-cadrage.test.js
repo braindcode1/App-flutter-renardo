@@ -1,5 +1,5 @@
 // Cadrage de la classe présentée (SCENARIO=scene-carte-cadrage.test.js node tester.js carte) : en portrait, elle reste
-// sous l'en-tête et au-dessus de la feuille ou du bandeau de visite, pendant que Renardeau est à sa porte.
+// sous l'en-tête et au-dessus de la feuille ou du bandeau de visite, pendant que Riko est à sa porte.
 const SALLES = require('./scene-carte-salles.cjs');
 
 module.exports = async (page) => {

@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/jeux_mots.dart';
-import 'package:renardeau/data/bibliotheque.dart';
-import 'package:renardeau/data/lecture.dart';
+import 'package:riko/data/jeux_mots.dart';
+import 'package:riko/data/bibliotheque.dart';
+import 'package:riko/data/lecture.dart';
 
 void main() {
   final b = Bibliotheque(File('assets/data/bibliotheque.json').readAsStringSync());

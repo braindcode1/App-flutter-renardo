@@ -1,6 +1,6 @@
 // jeux/trois-etats.js
 // Jeu — Solide, liquide ou gaz ? (chimie, après la leçon 217 « Solide, liquide ou gaz ? »).
-// Un objet ou une substance apparaît sur l'estrade, à côté de Renardeau. L'enfant le range dans l'un des
+// Un objet ou une substance apparaît sur l'estrade, à côté de Riko. L'enfant le range dans l'un des
 // trois bocaux fermés : SOLIDE, LIQUIDE ou GAZ. Il touche le bocal ou le gros bouton. Neuf manches, trois de
 // chaque sorte. Une erreur est toujours expliquée, et l'objet va quand même dans le bon bocal.
 // Pas de chrono, pas de vies. Verres, ballon, bulles, pneu, glaçon et bocaux sont de simples formes three.js.
@@ -45,7 +45,7 @@ export default {
     const lam = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
     const ombre = (o) => o.traverse((m) => { if (m.isMesh && !m.material.transparent) m.castShadow = true; });
 
-    // ---------- estrade : Renardeau et l'objet à ranger
+    // ---------- estrade : Riko et l'objet à ranger
     const HAUT = 1.5;
     const estrade = new THREE.Mesh(new THREE.BoxGeometry(5.8, 1.4, 2.6), lam('#C9A77C'));
     estrade.position.set(0, 0.7, -2.4);

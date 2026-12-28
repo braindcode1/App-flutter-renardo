@@ -1,4 +1,4 @@
-"""Voix de Renardeau (ElevenLabs, voix « Simon - Voix Radio », modèle eleven_v4) pour les clips qui manquent.
+"""Voix de Riko (ElevenLabs, voix « Simon - Voix Radio », modèle eleven_v4) pour les clips qui manquent.
 
 L'application n'a plus de voix du téléphone : une phrase sans enregistrement est muette et n'a pas de bouton « écouter ».
 Ordre, du plus utile au moins utile : cours, jeux et salles ; phrases fixes (phrases.json : accueil, atelier, réactions) ;

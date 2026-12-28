@@ -7,23 +7,23 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:image/image.dart' as img;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_collection.dart';
-import 'package:renardeau/widgets/carte_devoir.dart';
-import 'package:renardeau/widgets/carte_pays.dart';
-import 'package:renardeau/widgets/carte_ultra.dart';
-import 'package:renardeau/widgets/perfect.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_collection.dart';
+import 'package:riko/widgets/carte_devoir.dart';
+import 'package:riko/widgets/carte_pays.dart';
+import 'package:riko/widgets/carte_ultra.dart';
+import 'package:riko/widgets/perfect.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Dessine toutes les cartes, recto et verso, en JPEG, pour le livre et les carnets à imprimer (tool/carnets/).
@@ -33,7 +33,7 @@ void main() {
   final dossier = Platform.environment['SORTIE'] ?? 'build/carnets/cartes';
   setUpAll(() async {
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -97,7 +97,7 @@ void main() {
     for (var d = 0; d < aFaire.length; d += lot) {
       final ici = [for (final x in aFaire.where((x) => x.$1.startsWith(RegExp(Platform.environment['SEULES'] ?? ''))).skip(d).take(lot)) if (!File('$dossier/${x.$1}.jpg').existsSync()) (x, GlobalKey())];
       if (ici.isEmpty) continue;
-      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Material(color: Colors.white, child: Wrap(children: [for (final (x, k) in ici) RepaintBoundary(key: k, child: ColoredBox(color: Colors.white, child: SizedBox.fromSize(size: tailleCarte, child: x.$2)))]))));
+      await t.pumpWidget(MaterialApp(theme: themeRiko(), home: Material(color: Colors.white, child: Wrap(children: [for (final (x, k) in ici) RepaintBoundary(key: k, child: ColoredBox(color: Colors.white, child: SizedBox.fromSize(size: tailleCarte, child: x.$2)))]))));
       await t.runAsync(() async {
         for (final e in find.byType(Image).evaluate().toList()) {
           await precacheImage((e.widget as Image).image, e, onError: (_, _) {});

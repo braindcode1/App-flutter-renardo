@@ -10,6 +10,7 @@ import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
@@ -22,7 +23,7 @@ import '../widgets/ecouter.dart';
 import '../widgets/fete.dart';
 import '../widgets/montage.dart';
 import '../widgets/ouverture_jeu.dart';
-import '../widgets/renardeau3d.dart';
+import '../widgets/riko3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'atelier.dart';
@@ -43,7 +44,7 @@ class ControleurCircuit extends ControleurScene {
   void son(bool actif) => envoyer('son', [actif]);
 }
 
-/// La page « Jeux » : le store des jeux et, d'un appui, le circuit des jeux en 3D, en plein écran. Renardeau conduit son kart jusqu'au stand choisi,
+/// La page « Jeux » : le store des jeux et, d'un appui, le circuit des jeux en 3D, en plein écran. Riko conduit son kart jusqu'au stand choisi,
 /// une courte séquence présente le jeu, puis sa fiche s'ouvre. Si la 3D n'est pas disponible (ou dans les tests),
 /// une grille des affiches rangées par île la remplace : on peut toujours ouvrir un jeu.
 class SalleDeJeux extends StatefulWidget {
@@ -241,7 +242,7 @@ class _Chargement extends StatelessWidget {
         color: Color(0xFF69C3EE),
         child: Center(
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            Flotte(child: Renardeau('eleve-trophee', hauteur: 200)),
+            Flotte(child: Riko('eleve-trophee', hauteur: 200)),
             SizedBox(height: 12),
             Text('Riko prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
           ]),
@@ -251,7 +252,7 @@ class _Chargement extends StatelessWidget {
 
 /// Phrase qui explique comment ouvrir un jeu fermé, et l'activité à faire s'il y en a une précise.
 (String, Activite?) commentOuvrir(Jeu jeu, Contenu contenu, Progres progres) {
-  final liee = jeu.activite == null ? null : contenu.activites.where((a) => a.num == jeu.activite).firstOrNull;
+  final liee = progres.leconQuiOuvre(jeu, contenu);
   if (liee != null) {
     return ('Ce jeu est encore fermé. Fais l\'activité « ${liee.titre} », dans le chapitre « ${contenu.chapitre(liee.chap).titre.replaceAll('IA', 'I.A.')} », pour l\'ouvrir !', liee);
   }
@@ -260,12 +261,12 @@ class _Chargement extends StatelessWidget {
 }
 
 /// L'affiche d'un jeu (`assets/jeux/affiches/affiche-<id>.webp`) ; si elle manque : dégradé de la couleur du jeu, son
-/// icône et Renardeau 2D officiel. [renardeau] : Renardeau (image officielle de la pose du jeu) se pose en bas à gauche,
+/// icône et Riko 2D officiel. [riko] : Riko (image officielle de la pose du jeu) se pose en bas à gauche,
 /// là où l'affiche laisse la place, avec un petit flottement.
 class AfficheJeu extends StatelessWidget {
-  const AfficheJeu({super.key, required this.jeu, this.ouvert = true, this.renardeau = false, this.rayon = 24});
+  const AfficheJeu({super.key, required this.jeu, this.ouvert = true, this.riko = false, this.rayon = 24});
   final Jeu jeu;
-  final bool ouvert, renardeau;
+  final bool ouvert, riko;
   final double rayon;
 
   @override
@@ -273,13 +274,13 @@ class AfficheJeu extends StatelessWidget {
         aspectRatio: 1,
         child: LayoutBuilder(builder: (context, c) {
           final cote = c.maxWidth;
-          Widget image = Image.asset(jeu.affiche, fit: BoxFit.cover, errorBuilder: (context, _, _) => _AfficheRepli(jeu: jeu, renardeau: !renardeau, cote: cote));
+          Widget image = Image.asset(jeu.affiche, fit: BoxFit.cover, errorBuilder: (context, _, _) => _AfficheRepli(jeu: jeu, riko: !riko, cote: cote));
           if (!ouvert) image = ColorFiltered(colorFilter: const ColorFilter.matrix([.33, .33, .33, 0, 20, .33, .33, .33, 0, 20, .33, .33, .33, 0, 20, 0, 0, 0, 1, 0]), child: image);
           return ClipRRect(
             borderRadius: BorderRadius.circular(rayon),
             child: Stack(fit: StackFit.expand, children: [
               image,
-              if (renardeau) Positioned(left: cote * .02, bottom: 0, child: Flotte(amplitude: 5, child: Renardeau(jeu.pose, hauteur: cote * .5))),
+              if (riko) Positioned(left: cote * .02, bottom: 0, child: Flotte(amplitude: 5, child: Riko(jeu.pose, hauteur: cote * .5))),
               if (!ouvert) Center(child: Icon(Icons.lock_rounded, color: Colors.white, size: cote * .3, shadows: const [Shadow(blurRadius: 12, color: Colors.black38)])),
             ]),
           );
@@ -288,9 +289,9 @@ class AfficheJeu extends StatelessWidget {
 }
 
 class _AfficheRepli extends StatelessWidget {
-  const _AfficheRepli({required this.jeu, required this.renardeau, required this.cote});
+  const _AfficheRepli({required this.jeu, required this.riko, required this.cote});
   final Jeu jeu;
-  final bool renardeau;
+  final bool riko;
   final double cote;
   @override
   Widget build(BuildContext context) => DecoratedBox(
@@ -298,7 +299,7 @@ class _AfficheRepli extends StatelessWidget {
         decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color.lerp(jeu.couleur, Colors.white, .45)!, jeu.couleur])),
         child: Stack(children: [
           Positioned(right: cote * .06, top: cote * .06, child: Icon(jeu.icone, color: Colors.white, size: cote * .36)),
-          if (renardeau) Positioned(left: cote * .03, bottom: 0, child: Renardeau(jeu.pose, hauteur: cote * .55)),
+          if (riko) Positioned(left: cote * .03, bottom: 0, child: Riko(jeu.pose, hauteur: cote * .55)),
         ]),
       );
 }
@@ -382,7 +383,7 @@ class EcranJeu extends StatefulWidget {
   final Contenu contenu;
   final Progres progres;
 
-  /// Renardeau vient de dire la règle en entier : le jeu ne la répète pas à l'ouverture.
+  /// Riko vient de dire la règle en entier : le jeu ne la répète pas à l'ouverture.
   final bool regleDite;
 
   /// Coupé dans les tests (pas de WebView).
@@ -409,11 +410,11 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _lancer() async {
     try {
-      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots});
+      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'faites': widget.progres.faites, 'mots': Voix.instance.mots, 'classe': widget.progres.niveauScolaire?.age});
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))
-        ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => recevoir(m.message))
+        ..addJavaScriptChannel('Riko', onMessageReceived: (m) => recevoir(m.message))
         // le jeu ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
       await c.loadRequest(s.adresse(widget.jeu.id));
@@ -447,10 +448,12 @@ class _EcranJeuState extends State<EcranJeu> {
             _consigneDite = true;
             if (widget.regleDite) return;
             Voix.instance.direClip('jeu-${widget.jeu.id}');
-          } else {
+          } else if (Voix.instance.enCours != '${m['texte']}') {
             Voix.instance.reagir('${m['texte']}');
           }
         }
+      case 'lire':
+        if (widget.progres.lectureAuto) await _lireQuestion('${m['texte'] ?? ''}');
       case 'clip':
         // jeux de langues : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
         final nom = '${m['nom'] ?? ''}';
@@ -458,11 +461,26 @@ class _EcranJeuState extends State<EcranJeu> {
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':
+        _question = '';
         final etoiles = (m['etoiles'] as num? ?? 1).toInt().clamp(1, 3);
         final score = (m['score'] as num? ?? 0).toInt();
         final record = await widget.progres.noterJeu(widget.jeu.id, etoiles: etoiles, score: score);
         if (mounted) await _resultat(etoiles, '${m['phrase'] ?? ''}', record);
     }
+  }
+
+  /// La question affichée par le jeu, à lire dès que la voix en cours a fini (la consigne, « Bravo ! »).
+  String _question = '';
+
+  /// Lit la question du jeu si elle a son propre enregistrement (« dit-q-… ») ; sinon, silence : elle est écrite à l'écran.
+  Future<void> _lireQuestion(String texte) async {
+    _question = texte;
+    final voix = Voix.instance;
+    if (!(voix.clipPour(texte)?.startsWith('dit-q-') ?? false)) return;
+    while (mounted && _question == texte && voix.enCours != null && voix.enCours != texte && !(voix.clipPour(voix.enCours!)?.startsWith('dit-q-') ?? false)) {
+      await Future<void>.delayed(const Duration(milliseconds: 150));
+    }
+    if (mounted && _question == texte && voix.enCours != texte) await voix.dire(texte);
   }
 
   late final kit = Kit.duJeu(widget.jeu.id);
@@ -512,7 +530,7 @@ class _EcranJeuState extends State<EcranJeu> {
                 child: SizedBox(
                   width: 310,
                   child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Renardeau3D(animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 170),
+                    Riko3D(animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 170),
                     Text(etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     Row(mainAxisSize: MainAxisSize.min, children: [
                       for (var i = 0; i < 3; i++) Entree(ordre: 3 + i * 3, echelle: 0, dy: 0, child: Icon(i < etoiles ? Icons.star_rounded : Icons.star_outline_rounded, color: Couleurs.or, size: 56)),
@@ -580,7 +598,7 @@ class _EcranJeuState extends State<EcranJeu> {
               child: Padding(
                 padding: const EdgeInsets.all(24),
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  Flotte(child: Renardeau(erreur ? 'erreur' : widget.jeu.pose, hauteur: 190)),
+                  Flotte(child: Riko(erreur ? 'erreur' : widget.jeu.pose, hauteur: 190)),
                   const SizedBox(height: 12),
                   Bulle(erreur ? 'Oups, ce jeu ne se lance pas sur cet appareil.' : widget.jeu.regle, couleur: widget.jeu.couleur),
                 ]),

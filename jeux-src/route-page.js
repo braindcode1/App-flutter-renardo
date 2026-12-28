@@ -55,7 +55,7 @@ export function creerPage(o) {
   const EXEMPLES = { danger: ['a1a', 'a13a', 'a4'], interdiction: ['b1', 'b14'], obligation: ['b21-1', 'b22a', 'b21a1'], indication: ['c20a', 'c1a', 'c12'], priorite: ['ab1', 'ab3a', 'ab4'] };
   function etape(e) {
     if (e.sorte === 'panneaux') { const L = (e.codes || (e.familles ? EXEMPLES[e.familles[0]] : [])).filter((id) => PANNEAUX.some((p) => p.id === id)).slice(0, 3); return `<div class="e ${L.length > 1 ? 'trois' : ''}">${L.length ? L.map((id) => img(id)).join('') : `<span>${I.nouveau}</span>`}${e.n > 1 ? `<i class="n">${e.n}</i>` : ''}</div>`; }
-    if (e.sorte === 'examen') return '<div class="e"><img src="/renardeau/renardeau-eleve-trophee.webp" alt=""></div>';
+    if (e.sorte === 'examen') return '<div class="e"><img src="/riko/riko-eleve-trophee.webp" alt=""></div>';
     return `<div class="e">${img(e.sorte === 'rond' ? 'ab25' : e.sorte === 'garer' ? 'c1a' : e.code)}</div>`;
   }
   function missions(corps) {

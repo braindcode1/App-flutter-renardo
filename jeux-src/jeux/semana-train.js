@@ -1,3 +1,4 @@
+import { niveau, direEs, APRES } from '../langues.js';
 import { matiere, solPrairie, eclairage, pastille } from './decor-studio-store.js';
 // jeux/semana-train.js
 // Jeu — El tren de la semana : remettre les wagons du train dans l'ordre des jours en espagnol
@@ -139,7 +140,7 @@ export default {
       return { g, slots };
     };
 
-    // ---------- Renardeau et le petit train compagnon
+    // ---------- Riko et le petit train compagnon
     renard.groupe.position.set(-1.3, 0, 2.8);
     renard.groupe.rotation.y = 0.25;
     renard.groupe.scale.setScalar(0.9);
@@ -150,11 +151,20 @@ export default {
     const reponses = api.melanger([0, 1, 2, 3, 4, 5, 6]);
     const restants=reponses.filter(j=>j!==reponses[6]);
     reponses.push(restants[api.hasard(restants.length)]); // tirage borné même avec un hasard constant
+    // CP : « quel jour vient après ? », deux choix et le français ; CM1 et plus : quatre choix ; CM2 et 6e : on écoute les wagons
+    const niv = niveau(api), nb = [3, 2, 3, 3, 4, 4, 4][niv];
     const tirage = reponses.map((a) => {
-      const ps = [0, 1, 2].filter((p) => a - p >= 0 && a - p <= 4);
+      const possibles = [0, 1, 2].filter((p) => a - p >= 0 && a - p <= 4);
+      const ps = niv === 1 && a >= 2 ? [2] : possibles;
       const p = ps[api.hasard(ps.length)];
       return { a, p, s: a - p };
     });
+
+    /** Les jours déjà sur le train, dits dans l'ordre par la voix espagnole. */
+    const direTrain = () => {
+      const m = tirage[manche], tour = manche;
+      [0, 1, 2].filter((p) => p !== m.p).forEach((p, k) => api.apres(0.1 + k * 1.5, () => { if (manche === tour && (ouvert || !k)) direEs(api, JOURS[m.s + p].es); }));
+    };
 
     const textes = (m) => {
       const J = JOURS;
@@ -181,7 +191,7 @@ export default {
     };
 
     api.touchable(renard.groupe, () => {
-      if (ouvert) { api.dire(textes(tirage[manche]).dit); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
+      if (ouvert) { direTrain(); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
     });
 
     const finir = () => {
@@ -215,14 +225,14 @@ export default {
       // le bon jour, le jour voisin le plus proche (hors du train), et un autre au hasard
       const pool = JOURS.map((_, i) => i).filter((i) => i < m.s || i > m.s + 2);
       pool.sort((u, v) => Math.abs(u - m.a) - Math.abs(v - m.a));
-      choix = api.melanger([m.a, pool[0], api.melanger(pool.slice(1))[0]]);
-      const couleurs = ['bleu texte', 'vert texte', 'violet texte'];
-      api.boutons(choix.map((j, k) => ({ html: JOURS[j].es, classe: couleurs[k], action: () => choisir(k), touche: String(k + 1) })));
+      choix = api.melanger([m.a, pool[0], ...api.melanger(pool.slice(1))].slice(0, nb));
+      const couleurs = ['bleu texte', 'vert texte', 'violet texte', 'texte'];
+      api.boutons(choix.map((j, k) => ({ html: niv && niv < 3 ? `${JOURS[j].es}<br><small>${JOURS[j].fr}</small>` : JOURS[j].es, classe: couleurs[k], action: () => choisir(k), touche: String(k + 1) })));
 
       const tx = textes(m);
       hud.consigne(`Wagon ${manche + 1} / ${MANCHES} — touche le jour qui manque`);
-      hud.question(tx.ecrit);
-      api.dire(tx.dit);
+      hud.question(niv >= 5 ? 'Écoute les jours du train : lequel manque ?' : tx.ecrit);
+      direTrain();
       api.jouer(manche % 2 ? 'Talk_with_Left_Hand_Raised' : 'Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
       api.apres(1.5, () => { ouvert = true; exposer(); });
       exposer();
@@ -237,6 +247,7 @@ export default {
       const t = train;
       const x = PLACES[m.p];
       const tx = textes(m);
+      direEs(api, JOURS[m.a].es, APRES);
       hud.temps((manche + 1) / MANCHES);
 
       const poserBon = async () => {

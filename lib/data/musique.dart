@@ -104,7 +104,7 @@ class Juke {
     const attente = Duration(seconds: 10);
     final c = Histoires.client()
       ..connectionTimeout = attente
-      ..userAgent = 'Renardeau';
+      ..userAgent = 'Riko';
     try {
       final r = await (await c.getUrl(Uri.parse(catalogue))).close().timeout(attente);
       if (r.statusCode != HttpStatus.ok) return;

@@ -8,41 +8,41 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
+import 'package:riko/app/theme.dart';
 import 'package:crypto/crypto.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/data/paquets.dart';
-import 'package:renardeau/data/cahiers.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/app/rappels.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/anniversaire.dart';
-import 'package:renardeau/data/fetes.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/saisons.dart';
-import 'package:renardeau/data/noel.dart';
-import 'package:renardeau/data/passage.dart';
-import 'package:renardeau/data/perfection.dart';
-import 'package:renardeau/ecrans/carnets.dart';
-import 'package:renardeau/ecrans/anniversaire.dart';
-import 'package:renardeau/ecrans/cahier.dart';
-import 'package:renardeau/ecrans/saison.dart';
-import 'package:renardeau/ecrans/theme_fete.dart';
-import 'package:renardeau/ecrans/fetes.dart';
-import 'package:renardeau/ecrans/jeu_cartes.dart';
-import 'package:renardeau/ecrans/noel.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/carte_noel.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/choeur.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/data/paquets.dart';
+import 'package:riko/data/cahiers.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/app/rappels.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/anniversaire.dart';
+import 'package:riko/data/fetes.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/saisons.dart';
+import 'package:riko/data/noel.dart';
+import 'package:riko/data/passage.dart';
+import 'package:riko/data/perfection.dart';
+import 'package:riko/ecrans/carnets.dart';
+import 'package:riko/ecrans/anniversaire.dart';
+import 'package:riko/ecrans/cahier.dart';
+import 'package:riko/ecrans/saison.dart';
+import 'package:riko/ecrans/theme_fete.dart';
+import 'package:riko/ecrans/fetes.dart';
+import 'package:riko/ecrans/jeu_cartes.dart';
+import 'package:riko/ecrans/noel.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/carte_noel.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/choeur.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -89,7 +89,7 @@ void main() {
     addTearDown(t.view.reset);
   }
 
-  Widget page(Widget w) => RepaintBoundary(key: cadre, child: MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: w));
+  Widget page(Widget w) => RepaintBoundary(key: cadre, child: MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRiko(), home: w));
 
   Future<void> photo(WidgetTester t, String nom) async {
     final dossier = Platform.environment['CAPTURES'];
@@ -216,7 +216,7 @@ void main() {
       Progres.maintenant = () => DateTime(j.year, j.month, j.day, 10);
       for (final (nom, taille) in const [('', Size(412, 915)), ('-petit', Size(320, 568)), ('-tablette', Size(1180, 820))]) {
         ecran(t, taille);
-        await t.pumpWidget(RepaintBoundary(key: cadre, child: RenardeauApp(key: UniqueKey(), contenu: contenu, progres: p)));
+        await t.pumpWidget(RepaintBoundary(key: cadre, child: RikoApp(key: UniqueKey(), contenu: contenu, progres: p)));
         await t.pump(const Duration(milliseconds: 400));
         await t.pump(const Duration(milliseconds: 400));
         expect(p.feteDuJour, f);
@@ -233,7 +233,7 @@ void main() {
     ecran(t);
     Progres.maintenant = () => DateTime(2027, 2, 10);
     final p = await enfant();
-    await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+    await t.pumpWidget(RikoApp(contenu: contenu, progres: p));
     await t.pump(const Duration(milliseconds: 400));
     expect(find.byWidgetPredicate((w) => w.key.toString().contains('banniere')), findsNothing);
     expect(find.byKey(const Key('ma-saison-accueil')), findsOneWidget);

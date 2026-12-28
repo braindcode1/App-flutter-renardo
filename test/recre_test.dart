@@ -5,21 +5,21 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/accessoires.dart';
-import 'package:renardeau/data/avatar.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/avatar.dart';
-import 'package:renardeau/ecrans/mon_avatar.dart';
-import 'package:renardeau/ecrans/recre.dart';
-import 'package:renardeau/jeux/mon_avatar.dart';
-import 'package:renardeau/jeux/partie_en_ligne.dart';
-import 'package:renardeau/jeux/recre.dart';
-import 'package:renardeau/jeux/serveur.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/accessoires.dart';
+import 'package:riko/data/avatar.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/avatar.dart';
+import 'package:riko/ecrans/mon_avatar.dart';
+import 'package:riko/ecrans/recre.dart';
+import 'package:riko/jeux/mon_avatar.dart';
+import 'package:riko/jeux/partie_en_ligne.dart';
+import 'package:riko/jeux/recre.dart';
+import 'package:riko/jeux/serveur.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Eleve eleve(String id) => eleves.firstWhere((e) => e.id == id);
@@ -37,7 +37,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await Progres.charger();
     Equipe.lire(p);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: page(p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: page(p)));
     return p;
   }
 

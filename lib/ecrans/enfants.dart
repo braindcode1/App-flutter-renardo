@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/boutique.dart';
 import '../data/contenu.dart';
 import '../data/controle_parental.dart';
 import '../data/anniversaire.dart';
@@ -11,9 +12,10 @@ import '../data/scolarite.dart';
 import '../widgets/communs.dart';
 import '../widgets/saisie_code.dart';
 import 'anniversaire.dart';
+import 'boutique.dart';
 import 'scolarite.dart';
 
-/// Le portrait d'un enfant : une image officielle de Renardeau dans sa couleur.
+/// Le portrait d'un enfant : une image officielle de Riko dans sa couleur.
 class Portrait extends StatelessWidget {
   const Portrait(this.profil, {super.key, this.taille = 56});
   final Profil profil;
@@ -24,7 +26,7 @@ class Portrait extends StatelessWidget {
         height: taille,
         padding: EdgeInsets.all(taille * .06),
         decoration: BoxDecoration(color: Colors.white, shape: BoxShape.circle, border: Border.all(color: profil.couleur, width: 3)),
-        child: ClipOval(child: Renardeau(profil.pose, hauteur: taille)),
+        child: ClipOval(child: Riko(profil.pose, hauteur: taille)),
       );
 }
 
@@ -122,7 +124,7 @@ class EcranEnfants extends StatelessWidget {
         body: ListenableBuilder(
           listenable: progres,
           builder: (context, _) => Colonne(child: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
-            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps. Sa classe choisit ses cours et ses jeux, sans fermer les autres.', style: Theme.of(context).textTheme.bodyMedium),
+            Text('Chaque enfant a ses étoiles, ses jeux, ses défis, ses révisions et sa limite de temps. Sa classe choisit ses cours et ses jeux.', style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 14),
             for (final p in progres.profils) ...[
               Carte(
@@ -177,14 +179,10 @@ class EcranEnfants extends StatelessWidget {
                 style: FilledButton.styleFrom(backgroundColor: Couleurs.sapin, padding: const EdgeInsets.symmetric(vertical: 14)),
                 icon: const Icon(Icons.person_add_rounded),
                 label: const Text('Ajouter un enfant'),
-                onPressed: () async {
-                  final s = await _surnom(context, 'Surnom de l\'enfant', '');
-                  if (s == null) return;
-                  final id = await progres.ajouterProfil(s);
-                  if (id == null || !context.mounted) return;
-                  final n = await demanderClasse(context, titre: s.trim().isEmpty ? 'Quelle est sa classe ?' : 'En quelle classe est ${s.trim()} ?');
-                  if (n != null) await progres.changerNiveauScolaire(id, n);
-                },
+                // une place est libre, ou la page des classes propose la suivante
+                onPressed: () => progres.profils.length < progres.placesEnfants
+                    ? ajouterEnfant(context, progres)
+                    : Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranBoutique(contenu: contenu, progres: progres))),
               ),
             if (progres.profils.length == 1) ...[
               const SizedBox(height: 18),

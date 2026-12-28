@@ -36,7 +36,7 @@ Ne modifie AUCUN autre fichier : ni `ia-enfants.json`, ni `reponses-ia.json`, ni
 ## Règles de l'application
 - Elle s'adresse à des enfants : contenu rassurant, aucune marque, aucun lien, aucune donnée personnelle demandée, aucune expérience dangereuse. Feu, électricité du secteur, produits ménagers : jamais.
 - Aucun micro. Un jeu ne remplace jamais une leçon.
-- Renardeau peut parler dans `bulle`. Ne le dessine pas, ne génère aucune image.
+- Riko peut parler dans `bulle`. Ne le dessine pas, ne génère aucune image.
 - Dépôt public : aucune clé, aucune donnée personnelle, aucun nom de modèle.
 
 ## Contrôle

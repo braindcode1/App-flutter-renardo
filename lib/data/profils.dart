@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' show Color;
 
 import '../app/theme.dart';
+import 'boutique.dart';
 import 'progres.dart';
 import 'scolarite.dart';
 
@@ -60,6 +61,7 @@ extension Profils on Progres {
       await prefs.remove(cle);
     } else {
       await prefs.setString(cle, niveau.name);
+      await offrirClasse(id, niveau); // sa première classe est comprise
       await noterAnnee(id, niveau, annee ?? Scolarite.anneeDe(Progres.maintenant()));
     }
     rafraichir();
@@ -74,7 +76,7 @@ extension Profils on Progres {
   /// Ajoute un enfant et rend son identifiant (null s'il n'y a plus de place).
   Future<String?> ajouterProfil(String surnom) async {
     final ids = _ids.skip(1).toList();
-    if (ids.length + 1 >= maximum) return null;
+    if (ids.length + 1 >= placesEnfants) return null;
     var n = 2;
     while (ids.contains('p$n')) {
       n++;

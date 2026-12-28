@@ -60,7 +60,7 @@ export function creerPoses(S, plan) {
     for (let x = -5; x < 5.6; x += 1.6) { mur(x, -3.4, 0.75); mur(x, -9.2, 0.8); } for (const a of [-1, 1]) for (let z = -8; z < -3.6; z += 1.6) mur(a * 5.8, z, 0.8); for (const [x, z] of [[-3.6, 0.7], [0.2, 2.1], [3.7, 0.2]]) mur(x, z, 1.25);
     const marche = await brut('marche'); if (marche && la()) { S.poser(marche, ...place(l, -11.2, 5), l.cap + 1.15); for (const [x, z] of [[-13.2, 7.4], [-12.2, 5], [-11, 2.4]]) mur(x, z, 1.5); }
     { const [x, z] = place(l, -8.2, 6.2); S.objet(x, z, 2.4, ['Ouvrir', 'Ma liste de courses'], () => { sons.clic(); S.envoyer('cantine', { ou: 'courses' }); }, { icone: 'livre', type: 'courses' }); }
-    const p = await charger('/3d/renardeau.glb?perso=fraise').catch(() => null); if (!la()) return; const [cx, cz] = place(l, -0.9, -4.6);
+    const p = await charger('/3d/riko.glb?perso=fraise').catch(() => null); if (!la()) return; const [cx, cz] = place(l, -0.9, -4.6);
     if (p) { const c = cloner(p.scene); c.updateMatrixWorld(true); const o = normaliser(c, 1.95), mx = new AnimationMixer(o), a = p.animations.find((q) => q.name === 'Wave_One_Hand') || p.animations[0]; S.poser(o, cx, cz, l.cap, 0.26); o.traverse((k) => { if (k.isMesh) k.frustumCulled = false; }); if (a) mx.clipAction(a).play(); monde.mixers.push(mx); monde.lointains.push({ o, m: mx, d: 60, x: cx, z: cz }); }
     const enseigne = S.horsFilm(S.texte('Le restaurant', 'chez Fraisie', S.couleur(l.pays))); enseigne.position.set(l.x, plan.hauteur(l.x, l.z) + 11, l.z); monde.groupe.add(enseigne); let assiette = null;
     const [ox, oz] = place(l, -0.9, -1.6); S.objet(ox, oz, 2.4, ['Commander', 'Le restaurant'], async () => {

@@ -1,5 +1,5 @@
 // Jeu — Le chantier du château : au Moyen Âge (XIe-XIIIe siècles), un seigneur domine une seigneurie depuis son château fort.
-// L'enfant construit le château pièce par pièce sur une colline : Renardeau décrit une pièce, l'enfant choisit son nom,
+// L'enfant construit le château pièce par pièce sur une colline : Riko décrit une pièce, l'enfant choisit son nom,
 // la pièce (formes simples dessinées en code) s'empile en s'animant. Dernière question : les redevances.
 // Décor de fond : /images/decor-village-medieval.webp (fichier de l'application), couleur de secours si l'image manque.
 // Aucune attaque, aucun soldat, aucune arme.
@@ -56,7 +56,7 @@ export default {
       return o;
     };
 
-    // ---------- caméra, sol, Renardeau
+    // ---------- caméra, sol, Riko
     scene.fog = null;
     api.cadrer({ debout: [[0, 3.5, 9.3], [0, 1.45, 0]], couche: [[0, 4.4, 11.5], [0, 1.6, 0]] });
     const herbe = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), mat('#97c450'));

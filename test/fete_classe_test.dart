@@ -7,24 +7,24 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/perfection.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/passage.dart';
-import 'package:renardeau/data/profils.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/scolarite.dart';
-import 'package:renardeau/ecrans/fete_classe.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/choeur.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/perfection.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/passage.dart';
+import 'package:riko/data/profils.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/scolarite.dart';
+import 'package:riko/ecrans/fete_classe.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/choeur.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -72,7 +72,7 @@ void main() {
   Future<FeteDeClasseState> ouvrir(WidgetTester t, Progres p, NiveauScolaire n, NiveauScolaire? vers, Acte acte) async {
     final a = AnneeFinie(Album(contenu, p), n);
     await t.runAsync(Chanson.charger);
-    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: FeteDeClasse(annee: a, vers: vers, prenom: 'Léna', depart: acte))));
+    await t.pumpWidget(RepaintBoundary(key: cadre, child: MaterialApp(key: UniqueKey(), debugShowCheckedModeBanner: false, theme: themeRiko(), home: FeteDeClasse(annee: a, vers: vers, prenom: 'Léna', depart: acte))));
     await t.pump();
     return t.state(find.byType(FeteDeClasse));
   }

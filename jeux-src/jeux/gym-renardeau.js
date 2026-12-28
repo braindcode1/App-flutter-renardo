@@ -1,6 +1,6 @@
 // jeux/gym-renardeau.js
-// Jeu — La gym de Renardeau (sport, après la leçon « Danser et suivre un rythme »).
-// Renardeau montre un enchaînement de mouvements avec ses animations d'origine.
+// Jeu — La gym de Riko (sport, après la leçon « Danser et suivre un rythme »).
+// Riko montre un enchaînement de mouvements avec ses animations d'origine.
 // Le tambour bat un coup à chaque mouvement, toujours au même rythme.
 // L'enfant retient la suite, puis touche les cartes des mouvements dans l'ordre.
 // Le public (un mouton et un cochon) regarde en silence et applaudit à la fin.
@@ -46,7 +46,7 @@ export default {
       api.tween(anneauMat, { opacity: 0.25 }, 0.5, 'sortie');
     };
 
-    // ---------- cartes au-dessus de Renardeau : « ? » numérotés, ou le mouvement (mot écrit sur la couleur du bouton)
+    // ---------- cartes au-dessus de Riko : « ? » numérotés, ou le mouvement (mot écrit sur la couleur du bouton)
     const texture = (fond, haut, grand, couleur = '#FFFFFF') => {
       const c = document.createElement('canvas');
       c.width = c.height = 256;
@@ -96,7 +96,7 @@ export default {
       if (pop) { c.g.scale.set(0.6, 0.6, 0.6); api.tween(c.g.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond'); }
     };
 
-    // ---------- Renardeau sur l'estrade, le tambour à côté, le public devant
+    // ---------- Riko sur l'estrade, le tambour à côté, le public devant
     renard.groupe.position.set(0, 0.16, 0);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
     const [tambour, mouton, cochon] = await Promise.all([

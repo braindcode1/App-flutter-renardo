@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'boutique.dart';
 import '../jeux/catalogue.dart';
 import 'aventure_cartes.dart';
 import 'contenu.dart';
@@ -82,7 +83,7 @@ class EtatAventure {
   String monde;
   final Set<String> cristaux, eclats, enigmes, amis;
 
-  /// Le sac de Renardeau : pièces, karts, artefacts achetés, sa piste et son île (la scène 3D le remplit, voir [trierSac]).
+  /// Le sac de Riko : pièces, karts, artefacts achetés, sa piste et son île (la scène 3D le remplit, voir [trierSac]).
   Map<String, Object?> sac;
 
   /// Point de reprise local ; jamais de coordonnées non finies ni hors des limites du Grand Monde.
@@ -100,10 +101,12 @@ class EtatAventure {
   /// Ne garde du sac que ce que le jeu connaît, avec des nombres raisonnables.
   static Map<String, Object?> trierSac(Object? brut) {
     if (brut is! Map) return {};
+    // Le premier kart et l'enfant de la famille ont changé de nom : une ancienne sauvegarde garde tout.
+    String nom(String e) => e == 'renardeau' ? 'riko' : e;
     int n(String c) => (brut[c] is num ? (brut[c] as num).toInt() : 0).clamp(0, 999999);
     List<String> l(String c) => <String>{
       if (brut[c] case final List x)
-        for (final e in x) if (e is String && e.length < 60) e,
+        for (final e in x) if (e is String && e.length < 60) nom(e),
     }.take(200).toList();
     // Les identifiants sont validés avant déduplication ; la grammaire borne naturellement le volume.
     // Ne jamais tronquer les découvertes valides : il y a déjà 360 épisodes et les mondes.
@@ -116,14 +119,14 @@ class EtatAventure {
       'depense': n('depense'),
       'devoirs': n('devoirs').clamp(0, 5000),
       'karts': l('karts'),
-      'kart': brut['kart'] is String ? brut['kart'] : 'renardeau',
+      'kart': brut['kart'] is String ? nom(brut['kart'] as String) : 'riko',
       'artefacts': l('artefacts'),
       'coupes': l('coupes'),
       'contes': valides('contes', conteValide),
       'famille': l('famille'),
       'baskets': n('baskets').clamp(0, 3),
       'ressorts': n('ressorts').clamp(0, 3),
-      'moteurs': {if (brut['moteurs'] case final Map m) for (final k in m.keys.take(20)) if (k is String && m[k] is num) k: (m[k] as num).toInt().clamp(0, 3)},
+      'moteurs': {if (brut['moteurs'] case final Map m) for (final k in m.keys.take(20)) if (k is String && m[k] is num) nom(k): (m[k] as num).toInt().clamp(0, 3)},
       'missions': valides('missions', missionValide),
       'tuto': brut['tuto'] == true,
       'vu': brut['vu'] == true,
@@ -200,7 +203,9 @@ extension Aventure on Progres {
 List<Activite> leconsDuMonde(MondeElement m, Contenu contenu) => [for (final s in contenu.salles) if (m.matieres.contains(s.id)) ...s.activites];
 
 /// Les six pierres d'un village : jusqu'à deux leçons réussies, puis les suivantes (la première est conseillée).
-List<Map<String, Object?>> pierresDuVillage(List<Activite> lecons, Progres progres, {int combien = 6}) {
+List<Map<String, Object?>> pierresDuVillage(List<Activite> toutes, Progres progres, {int combien = 6}) {
+  // les classes ouvertes seulement ; un village qui n'en a aucune montre ses leçons, et la page dit « une autre classe »
+  final ouvertes = toutes.where(progres.leconOuverte).toList(), lecons = ouvertes.isEmpty ? toutes : ouvertes;
   final faites = [for (final a in lecons) if (progres.faite(a.num)) a], reste = [for (final a in lecons) if (!progres.faite(a.num)) a];
   final niveau = progres.niveauScolaire;
   if (niveau != null) {
@@ -252,7 +257,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
         'titre': j.titre,
         'salle': salleDe[j.activite] ?? 'arbre',
         'etoiles': progres.etoilesJeu(j.id),
-        if (!progres.ouvert(j, contenu)) ...j.activite != null ? {'num': j.activite} : {'manque': j.seuil - progres.terminees},
+        if (!progres.ouvert(j, contenu)) ...j.activite != null ? {'num': progres.leconQuiOuvre(j, contenu)?.num ?? j.activite} : {'manque': j.seuil - progres.terminees},
       },
   ];
 }

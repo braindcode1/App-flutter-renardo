@@ -291,7 +291,7 @@ export default {
     anneau.userData.base = 1;
     scene.add(anneau);
 
-    // ---------- Renardeau et la lampe compagnon
+    // ---------- Riko et la lampe compagnon
     renard.groupe.position.set(-1.4, 0, 3.5);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.y = 0.35;

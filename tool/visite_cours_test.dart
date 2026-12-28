@@ -4,20 +4,20 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/visite.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/visite.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Captures de la visite de la page de cours : captures/visite-cours-NN.png
@@ -27,7 +27,7 @@ void main() {
   testWidgets('visite', (t) async {
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     EcranJeu.actif = false;
     await t.runAsync(() async {
       for (final (famille, fichiers) in const [
@@ -65,7 +65,7 @@ void main() {
     await t.pumpWidget(
       MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: themeRenardeau(),
+        theme: themeRiko(),
         home: EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == lecon)),
       ),
     );

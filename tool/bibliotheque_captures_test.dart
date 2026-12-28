@@ -6,27 +6,27 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show RenderRepaintBoundary;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/tablette.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/bibliotheque.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/jeux_mots.dart';
-import 'package:renardeau/data/lecture.dart';
-import 'package:renardeau/data/cartes_lecteur.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/atelier_mots.dart';
-import 'package:renardeau/ecrans/bibliotheque.dart';
-import 'package:renardeau/ecrans/codes_secrets.dart';
-import 'package:renardeau/ecrans/fiche_livre.dart';
-import 'package:renardeau/ecrans/fin_livre.dart';
-import 'package:renardeau/ecrans/liseuse.dart';
-import 'package:renardeau/ecrans/poeme_coeur.dart';
-import 'package:renardeau/ecrans/pouvoirs_lecteur.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_lecteur.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/tablette.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/bibliotheque.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/jeux_mots.dart';
+import 'package:riko/data/lecture.dart';
+import 'package:riko/data/cartes_lecteur.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/atelier_mots.dart';
+import 'package:riko/ecrans/bibliotheque.dart';
+import 'package:riko/ecrans/codes_secrets.dart';
+import 'package:riko/ecrans/fiche_livre.dart';
+import 'package:riko/ecrans/fin_livre.dart';
+import 'package:riko/ecrans/liseuse.dart';
+import 'package:riko/ecrans/poeme_coeur.dart';
+import 'package:riko/ecrans/pouvoirs_lecteur.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_lecteur.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Tous les écrans de la bibliothèque, sur téléphones et tablettes, debout et couchés :
@@ -174,7 +174,7 @@ void main() {
         debugDisableShadows = false;
         Anim.actives = true;
         final cle = GlobalKey();
-        await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: ecran(p))));
+        await t.pumpWidget(RepaintBoundary(key: cle, child: MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), home: ecran(p))));
         await t.runAsync(() async {
           for (final e in find.byType(Image, skipOffstage: false).evaluate()) {
             await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
@@ -226,7 +226,7 @@ void main() {
         await p.motReussi('citron');
         debugDisableShadows = false;
         Anim.actives = nom.startsWith('fete');
-        await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (_, e) => TexteTablette(child: e!), home: ecran(p)));
+        await t.pumpWidget(MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (_, e) => TexteTablette(child: e!), home: ecran(p)));
         await t.pump(const Duration(seconds: 1));
         await images(t);
         if (geste != null) {

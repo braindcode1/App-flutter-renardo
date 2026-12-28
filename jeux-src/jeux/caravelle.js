@@ -1,7 +1,7 @@
 // Jeu — La caravelle : apprendre à naviguer avec une boussole (activité « Les grands voyages », CM1).
-// Renardeau est à bord d'une caravelle dessinée en code. Une consigne donne un cap (« Cap à l'est ! ») ; l'enfant tourne
+// Riko est à bord d'une caravelle dessinée en code. Une consigne donne un cap (« Cap à l'est ! ») ; l'enfant tourne
 // le bateau avec ↺ / ↻ jusqu'à ce que la flèche orange de la boussole montre ce cap, puis appuie sur ⛵ : une île apparaît
-// droit devant, le bateau y va et Renardeau ramasse une étoile. Aucune arme, aucun débarquement, aucune rencontre.
+// droit devant, le bateau y va et Riko ramasse une étoile. Aucune arme, aucun débarquement, aucune rencontre.
 // Images de l'application : /images/decor-ocean.webp (fond), /images/objet-boussole.webp (boussole) ; secours en code.
 const DIRECTIONS = ['nord', 'nord-est', 'est', 'sud-est', 'sud', 'sud-ouest', 'ouest', 'nord-ouest']; // tous les 45°
 const CAP_TEXTE = { nord: 'Cap au nord !', est: "Cap à l'est !", sud: 'Cap au sud !', ouest: "Cap à l'ouest !" };
@@ -106,7 +106,7 @@ export default {
     const bande = new THREE.Mesh(coqueGeo, new THREE.MeshLambertMaterial({ color: '#F2B33D' }));
     bande.scale.set(1.02, 0.12, 1.01);
     bande.position.y = 0.5;
-    // château arrière : Renardeau y est debout, au-dessus des voiles qui sont devant lui
+    // château arrière : Riko y est debout, au-dessus des voiles qui sont devant lui
     const chateau = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.42, 0.95), bois);
     chateau.position.set(0, 0.81, 0.95);
     chateau.castShadow = true;
@@ -153,7 +153,7 @@ export default {
       const m=new THREE.Mesh(new THREE.CircleGeometry(.23+i*.026,12),ecume);
       m.rotation.x=-Math.PI/2;m.scale.set(1.1,.38,1);m.position.set((i%2?1:-1)*(.35+i*.035),.025,1.42+i*.23);sillage.add(m);
     }scene.add(sillage);
-    // Renardeau, debout sur le château arrière, toujours tourné vers l'enfant
+    // Riko, debout sur le château arrière, toujours tourné vers l'enfant
     bateau.add(renard.groupe);
     renard.groupe.scale.setScalar(0.72);
     renard.groupe.position.set(0, 1.03, 0.95);
@@ -301,7 +301,7 @@ export default {
       // le bateau avance jusqu'au bord de l'île
       const arrivee = bateau.position.clone().addScaledVector(dir, DIST - 1.9);
       await api.tween(bateau.position, { x: arrivee.x, z: arrivee.z }, 1.6, 'entreeSortie');
-      // Renardeau ramasse l'étoile
+      // Riko ramasse l'étoile
       const e = ile.userData.etoile;
       const pos = e.getWorldPosition(new THREE.Vector3());
       api.etinceler(pos);
@@ -355,9 +355,9 @@ export default {
       sillage.rotation.y=-angle;sillage.position.set(bateau.position.x,0,bateau.position.z);ecume.opacity=attend ? .20 : .50;
       bateau.rotation.z = Math.sin(t * 1.6) * 0.03; // il se balance sur les vagues
       bateau.position.y = Math.sin(t * 2.1) * 0.04;
-      renard.groupe.rotation.y = angle; // Renardeau regarde toujours l'enfant
+      renard.groupe.rotation.y = angle; // Riko regarde toujours l'enfant
       fleche.rotation.z = -angle;
-      // cap au sud : les voiles passent devant Renardeau, on les rend un peu transparentes pour le voir
+      // cap au sud : les voiles passent devant Riko, on les rend un peu transparentes pour le voir
       voileMat.opacity = 1 - 0.5 * Math.max(0, -Math.cos(angle));
       bandeVoile.material.opacity = voileMat.opacity;
       fanion.rotation.x = Math.sin(t * 6) * 0.15;

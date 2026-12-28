@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/personnages.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/personnages.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/personnages.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/personnages.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/riko3d.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   setUp(() {
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     Anim.actives = false;
     SharedPreferences.setMockInitialValues({});
   });
@@ -22,7 +22,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await Progres.charger();
     Equipe.lire(p);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranPersonnages(progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranPersonnages(progres: p)));
     expect(find.byKey(const Key('vetements')), findsNothing); // Riko est un prof
 
     await t.tap(find.byKey(const Key('onglet-eleves')));

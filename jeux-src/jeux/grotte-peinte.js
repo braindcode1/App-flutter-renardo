@@ -1,5 +1,5 @@
 // jeux/grotte-peinte.js
-// Jeu — La grotte peinte (histoire des arts, après la leçon 272 « L'art des cavernes : Lascaux »). La grotte est sombre : la lampe de Renardeau
+// Jeu — La grotte peinte (histoire des arts, après la leçon 272 « L'art des cavernes : Lascaux »). La grotte est sombre : la lampe de Riko
 // éclaire la paroi (le tableau) et fait apparaître des peintures préhistoriques — mains, points, traits, signes —
 // dessinées en code. Après chaque découverte, une question sur l'art des premiers hommes.
 import { scenePlanches, partiePlanches, ecrire, PLACE } from '../planches.js';
@@ -62,7 +62,7 @@ export default {
       a.rotation.z=Math.PI;a.position.set(-3.3+i*.94,6.65-h*.3,-.25);scene.add(a);
     }
     scene.fog = null;
-    // la grotte : l'ambiance s'assombrit, la lampe de Renardeau éclaire la paroi
+    // la grotte : l'ambiance s'assombrit, la lampe de Riko éclaire la paroi
     const ombre = new THREE.Mesh(new THREE.PlaneGeometry(30, 20), new THREE.MeshBasicMaterial({ color: '#1A120C' }));
     ombre.position.set(0, 4, -3);
     scene.add(ombre);

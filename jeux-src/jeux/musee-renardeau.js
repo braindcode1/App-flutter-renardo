@@ -1,6 +1,6 @@
 // jeux/musee-renardeau.js
 // Jeu — Au musée (arts plastiques, après la leçon « Le portrait »).
-// Renardeau fait visiter un musée dessiné en code. Chaque tableau est une petite vitrine encadrée :
+// Riko fait visiter un musée dessiné en code. Chaque tableau est une petite vitrine encadrée :
 // un portrait (un animal officiel qui pose devant un médaillon), un paysage (collines, mer ou montagnes
 // dessinées avec des formes simples) ou une nature morte (objets officiels posés sur une table).
 // L'enfant choisit avec trois gros boutons : Portrait, Paysage, Nature morte. Une erreur est toujours expliquée.
@@ -245,7 +245,7 @@ export default {
       return { type, X, g, ami: null, fait: `Une nature morte montre des objets posés : ici, ${lister(noms)}.` };
     });
 
-    // ---------- Renardeau, à gauche du tableau, sous le cadre
+    // ---------- Riko, à gauche du tableau, sous le cadre
     renard.groupe.position.set(-.94, 0, 0.6);
     renard.groupe.scale.setScalar(0.75);
     renard.groupe.rotation.y = 0;

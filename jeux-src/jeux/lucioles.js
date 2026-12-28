@@ -31,7 +31,7 @@ export default {
 
     api.cadrer({ debout: [[0, 4.4, 10.5], [0, 1.2, 0]], couche: [[0, 3.4, 11.5], [0, 1.4, 0]] });
 
-    // Renardeau et son bocal, en bas de l'écran (il n'y a pas de boutons : on touche les bêtes)
+    // Riko et son bocal, en bas de l'écran (il n'y a pas de boutons : on touche les bêtes)
     renard.groupe.position.set(-0.85, 0, 4.2);
     renard.groupe.rotation.y = 0.25;
     api.jouer('Idle_11');
@@ -64,7 +64,7 @@ export default {
     api.dire('Pour reconnaître une chose, une machine doit bien regarder ce qui la rend différente des autres. Toi aussi, regarde bien avant de toucher ! Touche les lucioles, et laisse voler les papillons.');
     api.boutons([]);
 
-    // La zone de vol est définie sur l'ÉCRAN (jamais sous le score ni la consigne, jamais sur Renardeau ni tout en bas),
+    // La zone de vol est définie sur l'ÉCRAN (jamais sous le score ni la consigne, jamais sur Riko ni tout en bas),
     // puis reportée dans la scène sur un plan vertical : les bêtes restent donc toujours dans l'écran, debout ou couché.
     const rayon = new THREE.Raycaster();
     const ndc = new THREE.Vector2();

@@ -6,7 +6,7 @@ import 'dart:math';
 import 'package:crypto/crypto.dart';
 import 'package:path_provider/path_provider.dart';
 
-/// Une vidéo rangée sur le site de Renardeau : un cours (assets/data/videos-cours.json), un devoir
+/// Une vidéo rangée sur le site de Riko : un cours (assets/data/videos-cours.json), un devoir
 /// (assets/data/videos-devoirs.json) ou le tutoriel d'un jeu
 /// (assets/data/tutos-jeux.json).
 class VideoSite {
@@ -185,7 +185,7 @@ class VideothequeSite {
     final partiel = File('${f.path}.${DateTime.now().microsecondsSinceEpoch}.partiel');
     final client = _client()
       ..connectionTimeout = attente
-      ..userAgent = 'Renardeau';
+      ..userAgent = 'Riko';
     final sortie = partiel.openWrite();
     // Une connexion bloquée doit pouvoir s'arrêter rapidement, même si aucun morceau
     // n'arrive. La fonction de vérification est aussi appelée avant la publication du fichier.

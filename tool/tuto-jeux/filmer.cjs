@@ -46,12 +46,12 @@ for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/'], [
 }
 // Riko joue : son fichier, puis les gestes communs à tous les personnages (comme lib/jeux/serveur.dart)
 fs.writeFileSync(path.join(tmp, 'riko.glb'), Buffer.concat(['riko', 'gestes'].map((n) => fs.readFileSync(path.join(racine, '3d/profs', `${n}.bin`)))));
-servis.set('/3d/renardeau.glb', path.join(tmp, 'riko.glb'));
+servis.set('/3d/riko.glb', path.join(tmp, 'riko.glb'));
 if (recre) { servis.set('/recre', path.join(racine, 'jeux/recre.html')); servis.set('/scene-recre.bundle.js', path.join(tmp, 'jeu.bundle.js')); }
 const eleve = recre && new Map([0, 2].map((i) => [RECRE[recre][i], path.join(process.env.ELEVES || '', `${RECRE[recre][i]}.glb`)]));
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
-  const f = recre && p === '/3d/renardeau.glb' ? eleve.get(new URL(q.url, 'http://x').searchParams.get('perso')) : p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : servis.get(p);
+  const f = recre && p === '/3d/riko.glb' ? eleve.get(new URL(q.url, 'http://x').searchParams.get('perso')) : p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : servis.get(p);
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);

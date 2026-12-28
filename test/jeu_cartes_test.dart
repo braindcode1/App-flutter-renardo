@@ -5,27 +5,27 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/devoirs.dart';
-import 'package:renardeau/data/videos_site.dart';
-import 'package:renardeau/data/familles.dart';
-import 'package:renardeau/data/kits.dart';
-import 'package:renardeau/data/monde.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/devoir.dart';
-import 'package:renardeau/ecrans/jeu_cartes.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_devoir.dart';
-import 'package:renardeau/widgets/carte_ultra.dart';
-import 'package:renardeau/widgets/fin_du_jeu.dart';
-import 'package:renardeau/widgets/perfect.dart';
-import 'package:renardeau/widgets/renardeau3d.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/devoirs.dart';
+import 'package:riko/data/videos_site.dart';
+import 'package:riko/data/familles.dart';
+import 'package:riko/data/kits.dart';
+import 'package:riko/data/monde.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/devoir.dart';
+import 'package:riko/ecrans/jeu_cartes.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_devoir.dart';
+import 'package:riko/widgets/carte_ultra.dart';
+import 'package:riko/widgets/fin_du_jeu.dart';
+import 'package:riko/widgets/perfect.dart';
+import 'package:riko/widgets/riko3d.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -42,7 +42,7 @@ void main() {
     }
     Anim.actives = false;
     Voix.disponible = false;
-    Renardeau3D.actif = false;
+    Riko3D.actif = false;
     SceneWeb.actif = false;
     String lire(String f) => File(f).readAsStringSync();
     contenu = Contenu.depuisJson(lire('assets/data/ia-enfants.json'));
@@ -196,7 +196,7 @@ void main() {
       addTearDown(t.view.reset);
       final p = await reunie(12);
       Future<void> page(Widget w) async {
-        await t.pumpWidget(MaterialApp(key: UniqueKey(), theme: themeRenardeau(), home: w));
+        await t.pumpWidget(MaterialApp(key: UniqueKey(), theme: themeRiko(), home: w));
         await t.pump(const Duration(milliseconds: 600));
       }
 
@@ -253,7 +253,7 @@ void main() {
     }
     final p = await avec();
     for (final (num, vue) in [(12, findsOneWidget), (700, findsNothing)]) {
-      await t.pumpWidget(MaterialApp(key: ValueKey(num), theme: themeRenardeau(), home: EcranDevoir(activite: c.activites.firstWhere((a) => a.num == num), contenu: c, progres: p)));
+      await t.pumpWidget(MaterialApp(key: ValueKey(num), theme: themeRiko(), home: EcranDevoir(activite: c.activites.firstWhere((a) => a.num == num), contenu: c, progres: p)));
       await t.pump(const Duration(milliseconds: 400));
       expect(find.byKey(const Key('video-devoir')), vue);
       expect(t.takeException(), isNull);
@@ -268,7 +268,7 @@ void main() {
     addTearDown(t.view.reset);
     final p = await avec();
     final a = contenu.activites.firstWhere((a) => a.num == 12);
-    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranDevoir(activite: a, contenu: contenu, progres: p)));
+    await t.pumpWidget(MaterialApp(theme: themeRiko(), home: EcranDevoir(activite: a, contenu: contenu, progres: p)));
     await t.pump(const Duration(milliseconds: 400));
     expect(find.byKey(const Key('demander-aide')), findsOneWidget);
     for (var pas = 0; pas < 40 && !p.devoirFait(12); pas++) {

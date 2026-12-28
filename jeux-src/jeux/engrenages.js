@@ -176,7 +176,7 @@ export default {
     /** Sens de la roue bleue avec k roues au milieu : chaque roue tourne à l'envers de sa voisine. */
     const sensFinal = (k) => sens0 * ((k + 1) % 2 === 0 ? 1 : -1);
 
-    // ---------- Renardeau et le robot compagnon
+    // ---------- Riko et le robot compagnon
     renard.groupe.position.set(0, 0, 3);
     renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });

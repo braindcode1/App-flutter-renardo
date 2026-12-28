@@ -226,7 +226,7 @@ export default {
       pop(p, 0);
     }
 
-    // ---------- Renardeau tient le stand, les animaux font la queue
+    // ---------- Riko tient le stand, les animaux font la queue
     renard.groupe.position.set(-2.3, 0, 1.3);
     renard.groupe.scale.setScalar(0.85);
     renard.groupe.rotation.set(0, 0.4, 0);

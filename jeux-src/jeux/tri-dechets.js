@@ -3,8 +3,8 @@ import { decorApprentissage } from '../decor-apprentissages-studio.js';
 // Jeu — Le centre de tri (chimie, leçon 236 « Trier et recycler les matériaux »).
 // Des déchets arrivent sur un tapis roulant dessiné en code. L'enfant choisit le bon bac : verre,
 // emballages et papiers, compost ou le reste. Les bacs ont tous la même couleur, avec une étiquette :
-// leurs couleurs changent selon les communes, Renardeau le rappelle. Pas de chrono, pas de vies.
-// Une erreur est toujours expliquée. Modèles : Renardeau et les objets officiels ; le reste en formes simples.
+// leurs couleurs changent selon les communes, Riko le rappelle. Pas de chrono, pas de vies.
+// Une erreur est toujours expliquée. Modèles : Riko et les objets officiels ; le reste en formes simples.
 
 const BACS = [
   { nom: 'Verre', bouton: 'Verre', etiquette: ['VERRE'], dans: 'au conteneur à verre' },
@@ -174,7 +174,7 @@ export default {
     // deux déchets de chaque famille, mélangés
     const tirage = api.melanger([0, 1, 2, 3].flatMap((b) => api.melanger(DECHETS.filter((d) => d.bac === b)).slice(0, 2)));
 
-    // ---------- Renardeau, au bout du tapis
+    // ---------- Riko, au bout du tapis
     renard.groupe.position.set(2.35, 0, -2.6);
     renard.groupe.rotation.set(0, -0.5, 0);
     renard.groupe.scale.setScalar(1.15);

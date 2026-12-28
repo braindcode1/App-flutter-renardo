@@ -3,7 +3,7 @@ import json, os, sys
 S = sys.argv[1]; B = S + '/livre/brochure'; E = S + '/enfants'; A = E + '/assets/'; ICI = os.path.dirname(os.path.abspath(__file__)); f = 'file://'
 s = json.load(open(B + '/script.json')); s = s if isinstance(s, list) else s['scenes']
 sc = [{k: x[k] for k in ('id', 'duree', 'mots')} for x in s]
-rac = dict(cartes=f + S + '/livre/cartes/', perso=f + S + '/com/fig/', renard=f + A + 'renardeau/renardeau-', ultra=f + A + 'cartes/ultra/', kits=f + A + 'kits/', jeux=f + A + 'jeux/', play=f + E + '/play/captures/', ecrans=f + B + '/ecrans/', cap=f + S + '/captures-cartes/', carnets=f + '/home/user/for-t-vote-et-voyages/src/assets/nature/')
+rac = dict(cartes=f + S + '/livre/cartes/', perso=f + S + '/com/fig/', renard=f + A + 'riko/riko-', ultra=f + A + 'cartes/ultra/', kits=f + A + 'kits/', jeux=f + A + 'jeux/', play=f + E + '/play/captures/', ecrans=f + B + '/ecrans/', cap=f + S + '/captures-cartes/', carnets=f + '/home/user/for-t-vote-et-voyages/src/assets/nature/')
 LIVRES = [x for x in sorted(os.listdir(ICI + '/livres')) if x.endswith(('.webp', '.jpg', '.png'))][:6]
 sup = next(x[:-4] for x in os.listdir(S + '/livre/cartes') if x.startswith('supreme'))
 pol = ''.join(f"@font-face{{font-family:{n};font-weight:{w};src:url('{f}{A}fonts/{n}-{w}.ttf')}}" for n, w in [('Baloo2', 800), ('Nunito', 600), ('Nunito', 700)])

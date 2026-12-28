@@ -26,7 +26,7 @@ const demande = (p) =>
       ? 'jeux/aventure.html'
       : p.startsWith('/polices/')
         ? 'fonts/Baloo2-800.ttf'
-        : /^\/(3d|renardeau|voix)\//.test(p)
+        : /^\/(3d|riko|voix)\//.test(p)
           ? p.slice(1)
           : p === '/missions.json'
             ? 'data/missions.json'
@@ -38,7 +38,7 @@ const srv = http.createServer((q, r) => {
   const u = new URL(q.url, 'http://x'),
     id = u.searchParams.get('perso') || 'riko';
   if (u.pathname.startsWith('/voix/')) dites.push(u.pathname);
-  if (u.pathname === '/3d/renardeau.glb') {
+  if (u.pathname === '/3d/riko.glb') {
     r.writeHead(200, { 'content-type': T['.glb'] });
     return r.end(
       Buffer.concat(

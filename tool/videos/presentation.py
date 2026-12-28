@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Vidéo de présentation de l'application Renardeau (format vertical 1080×1920, 25 i/s).
+"""Vidéo de présentation de l'application Riko (format vertical 1080×1920, 25 i/s).
 
 Montage fait uniquement avec ce qui existe déjà dans le dépôt, sans aucun service payant :
   - captures des vrais écrans (tool/captures_test.dart → captures/*.png) ;
   - captures des scènes 3D et des jeux (jeux-src/tester.js → jeux-src/captures-test/*.png) ;
-  - illustrations des leçons, poses de Renardeau, voix enregistrées et musique (assets/).
+  - illustrations des leçons, poses de Riko, voix enregistrées et musique (assets/).
   - un extrait de la vidéo d'une leçon (videos/cours-07.mp4, faite par faire_videos.py), s'il existe.
 
-Usage : python3 tool/videos/presentation.py  →  videos/presentation-renardeau.mp4
+Usage : python3 tool/videos/presentation.py  →  videos/presentation-riko.mp4
 """
 import math
 import random
@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 R = Path(__file__).resolve().parents[2]
 W, H, FPS = 1080, 1920, 25
-SORTIE = R / "videos" / "presentation-renardeau.mp4"
+SORTIE = R / "videos" / "presentation-riko.mp4"
 POLICE = str(R / "assets/fonts/Baloo2-800.ttf")
 POLICE2 = str(R / "assets/fonts/Nunito-800.ttf")
 ORANGE, BLEU, CREME, NUIT = (232, 115, 26), (34, 84, 184), (255, 246, 232), (28, 34, 52)
@@ -142,8 +142,8 @@ def poser_telephone(im, ecran, t, d, **kw):
     im.alpha_composite(cadre, (x, y))
 
 
-def renardeau(im, pose, t, x, y, taille, saut=True):
-    r = img(R / f"assets/renardeau/renardeau-{pose}.webp")
+def riko(im, pose, t, x, y, taille, saut=True):
+    r = img(R / f"assets/riko/riko-{pose}.webp")
     r = r.resize((taille, int(r.height * taille / r.width)))
     k = rebond(t / 0.6)
     if k <= 0.02:
@@ -186,11 +186,11 @@ def sc_titre(t, d):
     for i in range(14):  # rayons de soleil qui tournent
         a = t * 0.25 + i * math.pi / 7
         dr.polygon([(W / 2, 760), (W / 2 + 1600 * math.cos(a), 760 + 1600 * math.sin(a)), (W / 2 + 1600 * math.cos(a + 0.14), 760 + 1600 * math.sin(a + 0.14))], fill=(255, 220, 160, 60))
-    renardeau(im, "applaudit", t, W / 2, 1300, 760)
+    riko(im, "applaudit", t, W / 2, 1300, 760)
     if t > 0.7:
         k = rebond((t - 0.7) / 0.5)
         f = police(int(170 * k) or 1)
-        txt = "Renardeau"
+        txt = "Riko"
         x = (W - dr.textlength(txt, font=f)) / 2
         dr.text((x + 5, 1360 + 7), txt, font=f, fill=(120, 50, 0, 120))
         dr.text((x, 1360), txt, font=f, fill=(255, 255, 255))
@@ -206,7 +206,7 @@ def sc_ecran(fond, titre, ecran, pose=None, pan=True):
             poser_telephone(im, ecran, t, d, pan=pan)
         bandeau(im, titre, t)
         if pose:
-            renardeau(im, pose, t - 0.4, 175, H - 30, 300)
+            riko(im, pose, t - 0.4, 175, H - 30, 300)
         return im
     return f
 
@@ -270,7 +270,7 @@ def sc_jeux(images):
             x = int((W - cadre.width) / 2 + (1 - glisse) * W * 0.9)
             im.alpha_composite(ombre, (x - 40, 330 - 40))
             im.alpha_composite(cadre, (x, 330))
-        renardeau(im, "eleve-marche", t - 0.3, 170, H - 30, 300)
+        riko(im, "eleve-marche", t - 0.3, 170, H - 30, 300)
         return im
     return f
 
@@ -278,14 +278,14 @@ def sc_jeux(images):
 def sc_fin(t, d):
     im = FONDS["orange"].copy().convert("RGBA")
     confettis(im, t)
-    renardeau(im, "eleve-trophee", t, W / 2, 1250, 700)
+    riko(im, "eleve-trophee", t, W / 2, 1250, 700)
     dr = ImageDraw.Draw(im)
     if t > 0.6:
         k = rebond((t - 0.6) / 0.5)
         f = police(int(150 * k) or 1)
-        x = (W - dr.textlength("Renardeau", font=f)) / 2
-        dr.text((x + 5, 1310), "Renardeau", font=f, fill=(120, 50, 0, 120))
-        dr.text((x, 1303), "Renardeau", font=f, fill=(255, 255, 255))
+        x = (W - dr.textlength("Riko", font=f)) / 2
+        dr.text((x + 5, 1310), "Riko", font=f, fill=(120, 50, 0, 120))
+        dr.text((x, 1303), "Riko", font=f, fill=(255, 255, 255))
     if t > 1.2:
         y = texte_centre(dr, 1510, "Cours, vidéos et jeux 3D", 64)
         texte_centre(dr, y + 10, "L'I.A. toujours avec un adulte", 50, gras=False)
@@ -305,12 +305,12 @@ def main():
     # (fonction, durée, voix ou None) — la durée suit la voix quand il y en a une
     plan = [
         (sc_titre, None, "intro"),
-        (sc_ecran("creme", "Coucou, moi c'est Renardeau !", capture("01-bienvenue.png"), pan=False), None, "page-01"),
-        (sc_ecran("orange", "Renardeau au centre de l'accueil", capture("03-accueil.png")), None, "page-04"),
+        (sc_ecran("creme", "Coucou, moi c'est Riko !", capture("01-bienvenue.png"), pan=False), None, "page-01"),
+        (sc_ecran("orange", "Riko au centre de l'accueil", capture("03-accueil.png")), None, "page-04"),
         (sc_ecran("bleu", "Il te fait la visite en 3D", capj("scene-partie") or capj("scene"), pan=False), 3.6, None),
         (sc_matieres, 5.0, None),
         (sc_ecran("vert", "Mon école en 3D", capj("carte-partie") or capj("carte") or capture("04-activites.png"), pan=False), 3.4, None),
-        (sc_ecran("bleu", "Renardeau lit chaque leçon", capture("06-activite.png"), pose="lecture"), None, "cours-07"),
+        (sc_ecran("bleu", "Riko lit chaque leçon", capture("06-activite.png"), pose="lecture"), None, "cours-07"),
         (sc_video_lecon(frames), 7.0, None),
         (sc_ecran("violet", "Le circuit des jeux", capj("circuit-portrait") or capj("circuit-partie") or capture("05-jeux.png"), pan=False), None, "jeux-intro"),
         (sc_jeux(jeux), 2.0 * max(1, len(jeux)), None),
@@ -345,7 +345,7 @@ def main():
     ff.stdin.close()
     ff.wait()
 
-    # bande-son : musique douce en fond (baissée sous la voix) + voix de Renardeau
+    # bande-son : musique douce en fond (baissée sous la voix) + voix de Riko
     entrees = ["-i", str(muet), "-stream_loop", "-1", "-i", str(VOIX / "musique.mp3")]
     filtres = [f"[1:a]atrim=0:{total:.2f},volume=0.16,afade=t=in:d=1,afade=t=out:st={total - 2:.2f}:d=2[mus]"]
     etiquettes = ["[mus]"]

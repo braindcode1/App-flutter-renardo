@@ -406,7 +406,7 @@ class _HeroPasseport extends StatelessWidget {
               ),
               child: ClipOval(
                 child: Image.asset(
-                  'assets/renardeau/renardeau-tete.webp',
+                  'assets/riko/riko-tete.webp',
                   fit: BoxFit.contain,
                   errorBuilder: (_, _, _) => const Icon(
                     Icons.explore_rounded,

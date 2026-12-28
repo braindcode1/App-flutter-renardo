@@ -101,7 +101,7 @@ export default {
       return k;
     };
 
-    // ---------- Renardeau et un petit compagnon
+    // ---------- Riko et un petit compagnon
     renard.groupe.position.set(1.25, 0, 1.6);
     renard.groupe.scale.setScalar(0.8);
     renard.groupe.rotation.set(0, -0.35, 0);
@@ -268,7 +268,7 @@ export default {
       });
     };
 
-    // ---------- présentation : une roue d'essai tourne pendant que Renardeau explique
+    // ---------- présentation : une roue d'essai tourne pendant que Riko explique
     hud.consigne('La roue du hasard');
     hud.question(IDEE);
     hud.temps(0);

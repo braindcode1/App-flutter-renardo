@@ -9,8 +9,8 @@ import '../data/matieres.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
-import '../widgets/renardeau3d.dart';
-import '../widgets/scene_renardeau.dart';
+import '../widgets/riko3d.dart';
+import '../widgets/scene_riko.dart';
 import '../widgets/voix.dart';
 import 'explication.dart';
 import 'livre.dart';
@@ -34,7 +34,7 @@ class EtapePresentation {
   final bool jeux;
 }
 
-/// « Renardeau te présente l'appli » : Renardeau en 3D, en plein écran, fait la visite de toutes les matières
+/// « Riko te présente l'appli » : Riko en 3D, en plein écran, fait la visite de toutes les matières
 /// puis des jeux. Chaque phrase est enregistrée (`presente-…` dans assets/voix/). L'enfant peut avancer, reculer,
 /// mettre en pause, ou ouvrir directement ce qui lui plaît.
 class EcranPresentation extends StatefulWidget {
@@ -44,7 +44,7 @@ class EcranPresentation extends StatefulWidget {
 
   /// Ouvre l'onglet des jeux (la page se ferme d'abord).
   final VoidCallback? versJeux;
-  final ControleurRenardeau? controleur;
+  final ControleurRiko? controleur;
 
   /// Les étapes de la visite, construites à partir du contenu réel.
   static List<EtapePresentation> etapes(Contenu contenu, String surnom) {
@@ -94,7 +94,7 @@ class EcranPresentation extends StatefulWidget {
 }
 
 class _EcranPresentationState extends State<EcranPresentation> {
-  late final controleur = widget.controleur ?? ControleurRenardeau();
+  late final controleur = widget.controleur ?? ControleurRiko();
   late final etapes = EcranPresentation.etapes(widget.contenu, widget.progres.surnom);
   int index = 0;
   bool enPause = false;
@@ -111,7 +111,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
     });
   }
 
-  /// Montre l'étape [i] : fond, geste, puis Renardeau la raconte ; l'étape suivante vient toute seule.
+  /// Montre l'étape [i] : fond, geste, puis Riko la raconte ; l'étape suivante vient toute seule.
   Future<void> _montrer(int i) async {
     final tour = ++_tour;
     _suite?.cancel();
@@ -207,7 +207,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
               child: Image.asset(e.image!, fit: BoxFit.cover, width: double.infinity, height: double.infinity, color: Colors.white24, colorBlendMode: BlendMode.lighten, errorBuilder: (_, _, _) => const SizedBox.shrink()),
             ),
           ),
-        SceneRenardeau(controleur: controleur, perso: Equipe.guide.value, pose2d: e.matiere?.pose ?? 'eleve-marche', plein: true, entree: true),
+        SceneRiko(controleur: controleur, perso: Equipe.guide.value, pose2d: e.matiere?.pose ?? 'eleve-marche', plein: true, entree: true),
         SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 14),
@@ -257,7 +257,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
   }
 }
 
-/// La carte d'une étape : ce que Renardeau présente, avec un bouton pour y aller.
+/// La carte d'une étape : ce que Riko présente, avec un bouton pour y aller.
 class _Bulle extends StatelessWidget {
   const _Bulle({super.key, required this.etape, required this.contenu, required this.progres, required this.onOuvrir});
   final EtapePresentation etape;

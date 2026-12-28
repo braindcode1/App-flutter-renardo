@@ -3,7 +3,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/data/finition_profs.dart';
+import 'package:riko/data/finition_profs.dart';
 
 Map<String, dynamic> entete(Uint8List b) =>
     jsonDecode(

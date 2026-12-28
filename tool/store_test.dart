@@ -4,35 +4,35 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:renardeau/app/tablette.dart';
-import 'package:renardeau/app/theme.dart';
-import 'package:renardeau/data/aventure.dart';
-import 'package:renardeau/data/cantine.dart';
-import 'package:renardeau/data/cartes.dart';
-import 'package:renardeau/data/contenu.dart';
-import 'package:renardeau/data/eleves.dart';
-import 'package:renardeau/data/histoires.dart';
-import 'package:renardeau/data/permis.dart';
-import 'package:renardeau/data/progres.dart';
-import 'package:renardeau/ecrans/activite.dart';
-import 'package:renardeau/ecrans/album.dart';
-import 'package:renardeau/ecrans/auto_ecole.dart';
-import 'package:renardeau/ecrans/aventure.dart';
-import 'package:renardeau/ecrans/cantine.dart';
-import 'package:renardeau/ecrans/explication.dart';
-import 'package:renardeau/ecrans/histoires.dart';
-import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/kits.dart';
-import 'package:renardeau/ecrans/personnages.dart';
-import 'package:renardeau/ecrans/recre.dart';
-import 'package:renardeau/jeux/catalogue.dart';
-import 'package:renardeau/jeux/circuit.dart';
-import 'package:renardeau/jeux/recre.dart';
-import 'package:renardeau/main.dart';
-import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/carte_ecole.dart';
-import 'package:renardeau/widgets/scene_web.dart';
-import 'package:renardeau/widgets/voix.dart';
+import 'package:riko/app/tablette.dart';
+import 'package:riko/app/theme.dart';
+import 'package:riko/data/aventure.dart';
+import 'package:riko/data/cantine.dart';
+import 'package:riko/data/cartes.dart';
+import 'package:riko/data/contenu.dart';
+import 'package:riko/data/eleves.dart';
+import 'package:riko/data/histoires.dart';
+import 'package:riko/data/permis.dart';
+import 'package:riko/data/progres.dart';
+import 'package:riko/ecrans/activite.dart';
+import 'package:riko/ecrans/album.dart';
+import 'package:riko/ecrans/auto_ecole.dart';
+import 'package:riko/ecrans/aventure.dart';
+import 'package:riko/ecrans/cantine.dart';
+import 'package:riko/ecrans/explication.dart';
+import 'package:riko/ecrans/histoires.dart';
+import 'package:riko/ecrans/jeux.dart';
+import 'package:riko/ecrans/kits.dart';
+import 'package:riko/ecrans/personnages.dart';
+import 'package:riko/ecrans/recre.dart';
+import 'package:riko/jeux/catalogue.dart';
+import 'package:riko/jeux/circuit.dart';
+import 'package:riko/jeux/recre.dart';
+import 'package:riko/main.dart';
+import 'package:riko/widgets/anim.dart';
+import 'package:riko/widgets/carte_ecole.dart';
+import 'package:riko/widgets/scene_web.dart';
+import 'package:riko/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Les vrais écrans de la fiche Google Play : `tool/captures-store.sh`.
@@ -167,7 +167,7 @@ void main() {
     await t.pump(const Duration(seconds: 10));
   }
 
-  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), builder: (_, e) => TexteTablette(child: e!), home: home);
+  Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRiko(), builder: (_, e) => TexteTablette(child: e!), home: home);
 
   for (final (nom, scene) in const [('01-aventure', 'aventure'), ('02-course', 'course')]) {
     testWidgets(nom, (t) async {
@@ -184,22 +184,22 @@ void main() {
   });
   testWidgets('03-ecole', (t) async {
     final p = await progres();
-    await capturer(t, '03-ecole', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole'});
+    await capturer(t, '03-ecole', RikoApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole'});
   });
   testWidgets('08-accueil', (t) async {
     final p = await progres();
-    await capturer(t, '08-accueil', RenardeauApp(contenu: contenu, progres: p), {'renardeau': 'accueil'});
+    await capturer(t, '08-accueil', RikoApp(contenu: contenu, progres: p), {'riko': 'accueil'});
   });
   testWidgets('04-lecon', (t) async {
     final a = lecon(contenu);
-    await capturer(t, '04-lecon', app(EcranExplication(parole: a.parole, image: a.image, couleur: couleurHex(contenu.chapitre(a.chap).couleur), pose2d: a.pose)), {'renardeau': 'lecon'}, avant: () async {
+    await capturer(t, '04-lecon', app(EcranExplication(parole: a.parole, image: a.image, couleur: couleurHex(contenu.chapitre(a.chap).couleur), pose2d: a.pose)), {'riko': 'lecon'}, avant: () async {
       await t.tap(find.byKey(const Key('sous-titres')));
       await t.pump();
     });
   });
   testWidgets('07-circuit', (t) async {
     final p = await progres();
-    await capturer(t, '07-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit'});
+    await capturer(t, '07-circuit', RikoApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit'});
   });
   for (final (nom, id) in const [('06-jeu-zodiaque', 'course-du-zodiaque'), ('09-jeu-pizzas', 'pizzeria-fractions')]) {
     testWidgets(nom, (t) async {
@@ -209,15 +209,15 @@ void main() {
   }
   testWidgets('10-personnages', (t) async {
     final p = await progres();
-    await capturer(t, '10-personnages', app(EcranPersonnages(progres: p)), {'renardeau': 'accueil'});
+    await capturer(t, '10-personnages', app(EcranPersonnages(progres: p)), {'riko': 'accueil'});
   });
   testWidgets('11-parents', (t) async {
     final p = await progres();
-    await capturer(t, '11-parents', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4), {});
+    await capturer(t, '11-parents', RikoApp(contenu: contenu, progres: p, ongletInitial: 4), {});
   });
   testWidgets('12-activite', (t) async {
     final p = await progres();
-    await capturer(t, '12-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 717))), {'renardeau': 'mouton'});
+    await capturer(t, '12-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 717))), {'riko': 'mouton'});
   });
   testWidgets('13-recre', (t) async {
     Eleve eleve(String id) => eleves.firstWhere((e) => e.id == id);
